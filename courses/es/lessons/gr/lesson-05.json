@@ -1,0 +1,509 @@
+{
+ "id": "lesson5",
+ "title": "Μάθημα 5",
+ "subtitle": "¿A quién?, a πριν από πρόσωπα, estar sentado και θηλυκό γένος",
+ "intro": "Πέμπτο μάθημα: η ερώτηση ¿a quién?, το a πριν από πρόσωπα, κάθομαι και το θηλυκό γένος με -a.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Διάλογοι / προτάσεις",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Quién está sentado y pregunta? El profesor está sentado y pregunta.",
+       "lv": "Ποιος κάθεται και ρωτάει; Ο δάσκαλος κάθεται και ρωτάει."
+      },
+      {
+       "id": "d.2",
+       "es": "¿Quién está de pie y responde? El alumno está de pie y responde.",
+       "lv": "Ποιος στέκεται και απαντάει; Ο μαθητής στέκεται και απαντάει."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Cómo responde el alumno? El alumno responde bien.",
+       "lv": "Πώς απαντάει ο μαθητής; Ο μαθητής απαντάει καλά."
+      },
+      {
+       "id": "d.4",
+       "es": "¿A quién elogia el profesor? El profesor elogia al alumno.",
+       "lv": "Ποιον επαινεί ο δάσκαλος; Ο δάσκαλος επαινεί τον μαθητή."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Cómo es el alumno? El alumno es pequeño.",
+       "lv": "Πώς είναι ο μαθητής; Ο μαθητής είναι μικρός."
+      },
+      {
+       "id": "d.6",
+       "es": "¿El alumno es pequeño o grande? Es pequeño.",
+       "lv": "Ο μαθητής είναι μικρός ή μεγάλος; Είναι μικρός."
+      },
+      {
+       "id": "d.7",
+       "es": "¿A quién pregunta la profesora? La profesora pregunta a la alumna.",
+       "lv": "Ποιον ρωτάει η δασκάλα; Η δασκάλα ρωτάει τη μαθήτρια."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Cómo responde la alumna? La alumna responde mal.",
+       "lv": "Πώς απαντάει η μαθήτρια; Η μαθήτρια απαντάει άσχημα."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Qué hace la profesora? Reprende a la alumna.",
+       "lv": "Τι κάνει η δασκάλα; Μαλώνει τη μαθήτρια."
+      },
+      {
+       "id": "d.10",
+       "es": "La alumna no es pequeña, es grande.",
+       "lv": "Η μαθήτρια δεν είναι μικρή, είναι μεγάλη."
+      },
+      {
+       "id": "d.11",
+       "es": "Un niño juega. El niño es obediente.",
+       "lv": "Ένα παιδί παίζει. Το παιδί είναι υπάκουο."
+      },
+      {
+       "id": "d.12",
+       "es": "La madre ama al niño. El padre elogia al niño.",
+       "lv": "Η μητέρα αγαπάει το παιδί. Ο πατέρας επαινεί το παιδί."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Λεξιλόγιο",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "estar sentado",
+       "lv": "κάθομαι",
+       "ipa": "εσΤΑΡ σεν-ΤΑδο"
+      },
+      {
+       "id": "v.2",
+       "es": "preguntar",
+       "lv": "ρωτώ",
+       "ipa": "πρεγουν-ΤΑΡ"
+      },
+      {
+       "id": "v.3",
+       "es": "el profesor",
+       "lv": "ο δάσκαλος",
+       "ipa": "ελ προφεΣΟΡ"
+      },
+      {
+       "id": "v.4",
+       "es": "bien",
+       "lv": "καλά",
+       "ipa": "μπιεν"
+      },
+      {
+       "id": "v.5",
+       "es": "¿a quién?",
+       "lv": "ποιον; σε ποιον; (για ανθρώπους)",
+       "ipa": "α κιεν"
+      },
+      {
+       "id": "v.6",
+       "es": "elogiar",
+       "lv": "επαινώ",
+       "ipa": "ελοΧΙΑΡ"
+      },
+      {
+       "id": "v.7",
+       "es": "el alumno",
+       "lv": "ο μαθητής",
+       "ipa": "ελ αΛΟΥΜνο"
+      },
+      {
+       "id": "v.8",
+       "es": "pequeño",
+       "lv": "μικρός",
+       "ipa": "πεΚΕνιο"
+      },
+      {
+       "id": "v.9",
+       "es": "grande",
+       "lv": "μεγάλος",
+       "ipa": "ΓΚΡΑΝντε"
+      },
+      {
+       "id": "v.10",
+       "es": "la profesora",
+       "lv": "η δασκάλα",
+       "ipa": "λα προφεΣΟρα"
+      },
+      {
+       "id": "v.11",
+       "es": "la alumna",
+       "lv": "η μαθήτρια",
+       "ipa": "λα αΛΟΥΜνα"
+      },
+      {
+       "id": "v.12",
+       "es": "mal",
+       "lv": "άσχημα",
+       "ipa": "μαλ"
+      },
+      {
+       "id": "v.13",
+       "es": "reprender",
+       "lv": "μαλώνω",
+       "ipa": "ρρεπρενΝΤΕΡ"
+      },
+      {
+       "id": "v.14",
+       "es": "o",
+       "lv": "ή",
+       "ipa": "ο"
+      },
+      {
+       "id": "v.15",
+       "es": "el niño",
+       "lv": "το παιδί",
+       "ipa": "ελ ΝΙνιο"
+      },
+      {
+       "id": "v.16",
+       "es": "obediente",
+       "lv": "υπάκουος",
+       "ipa": "οβεΔΙΕΝ-τε"
+      },
+      {
+       "id": "v.17",
+       "es": "la madre",
+       "lv": "η μητέρα",
+       "ipa": "λα ΜΑδρε"
+      },
+      {
+       "id": "v.18",
+       "es": "amar",
+       "lv": "αγαπώ",
+       "ipa": "αΜΑΡ"
+      },
+      {
+       "id": "v.19",
+       "es": "el padre",
+       "lv": "ο πατέρας",
+       "ipa": "ελ ΠΑδρε"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Προφορά",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Αν η λέξη τελειώνει σε φωνήεν, n ή s, τονίζεται η προτελευταία συλλαβή: *alumno* (αΛΟΥΜνο), *pequeño* (πεΚΕνιο). Αν η λέξη τελειώνει σε άλλο σύμφωνο, τονίζεται η τελευταία συλλαβή: *profesor* (προφεΣΟΡ), *amar* (αΜΑΡ)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Αν ο τόνος πέφτει αλλού, τον γράφουμε με σημάδι: *quién*, *también*."
+      },
+      {
+       "id": "i.3",
+       "lv": "Το γράμμα d ανάμεσα σε φωνήεντα ακούγεται μαλακά, όπως το ελληνικό δ: *sentado* (σεν-ΤΑδο)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Γραμματική",
+   "groups": [
+    {
+     "title": "1. Ποιος; Ποιον; Σε ποιον;",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Στα ελληνικά με το «ποιος;» ή «τι;» ρωτάμε για το υποκείμενο, και με το «ποιον;», «σε ποιον;» ή «τι;» για το αντικείμενο."
+      },
+      {
+       "id": "g1.2",
+       "lv": "Στα ισπανικά, όταν μιλάμε για ανθρώπους, ρωτάμε για το υποκείμενο με *¿quién?* και για το αντικείμενο με *¿a quién?*. Για πράγματα ρωτάμε *¿qué?*."
+      },
+      {
+       "id": "g1.3",
+       "es": "¿Quién pregunta? — El profesor.",
+       "lv": "Ποιος ρωτάει; — Ο δάσκαλος."
+      },
+      {
+       "id": "g1.4",
+       "es": "¿A quién elogia el profesor? — Al alumno.",
+       "lv": "Ποιον επαινεί ο δάσκαλος; — Τον μαθητή."
+      },
+      {
+       "id": "g1.5",
+       "es": "¿Qué coge el profesor? — Un libro.",
+       "lv": "Τι παίρνει ο δάσκαλος; — Ένα βιβλίο."
+      }
+     ]
+    },
+    {
+     "title": "2. *a* πριν από πρόσωπα",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Αν η πράξη στρέφεται σε συγκεκριμένο άνθρωπο, πριν από αυτόν μπαίνει *a*. Πριν από πράγματα δεν μπαίνει *a*. Το *a* + *el* γίνεται μία λέξη: *al*, όπως στα ελληνικά σε + τον = στον."
+      },
+      {
+       "id": "g2.2",
+       "es": "El padre elogia al niño.",
+       "lv": "Ο πατέρας επαινεί το παιδί."
+      },
+      {
+       "id": "g2.3",
+       "es": "La madre ama a la niña.",
+       "lv": "Η μητέρα αγαπάει το κορίτσι."
+      },
+      {
+       "id": "g2.4",
+       "es": "El padre coge el libro.",
+       "lv": "Ο πατέρας παίρνει το βιβλίο."
+      }
+     ]
+    },
+    {
+     "title": "3. *estar sentado* — κάθομαι",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "yo estoy sentado",
+       "lv": "εγώ κάθομαι"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú estás sentado",
+       "lv": "εσύ κάθεσαι"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella está sentado / sentada",
+       "lv": "αυτός / αυτή κάθεται"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros estamos sentados",
+       "lv": "εμείς καθόμαστε"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros estáis sentados",
+       "lv": "εσείς κάθεστε"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas están sentados / sentadas",
+       "lv": "αυτοί / αυτές κάθονται"
+      },
+      {
+       "id": "g3.7",
+       "lv": "Η γυναίκα λέει: *estoy sentada*."
+      }
+     ],
+     "id": "g-sent"
+    },
+    {
+     "title": "4. *preguntar a*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Ρωτάω κάποιον: *preguntar a*. Και εδώ πριν από το πρόσωπο μπαίνει *a*."
+      },
+      {
+       "id": "g4.2",
+       "es": "¿A quién pregunta el profesor?",
+       "lv": "Ποιον ρωτάει ο δάσκαλος;"
+      },
+      {
+       "id": "g4.3",
+       "es": "El profesor pregunta al alumno.",
+       "lv": "Ο δάσκαλος ρωτάει τον μαθητή."
+      }
+     ]
+    },
+    {
+     "title": "5. Θηλυκό γένος με -a",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Πολλές λέξεις σχηματίζουν το θηλυκό με -a."
+      },
+      {
+       "id": "g5.2",
+       "es": "el profesor → la profesora",
+       "lv": "ο δάσκαλος → η δασκάλα"
+      },
+      {
+       "id": "g5.3",
+       "es": "el alumno → la alumna",
+       "lv": "ο μαθητής → η μαθήτρια"
+      },
+      {
+       "id": "g5.4",
+       "es": "el niño → la niña",
+       "lv": "το αγόρι → το κορίτσι"
+      }
+     ]
+    },
+    {
+     "title": "6. *bien* και *bueno*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Τα *bien* και *mal* απαντούν στην ερώτηση «πώς;»: *responde bien*. Τα *bueno* και *malo* λένε τι λογής είναι κάποιος ή κάτι: *un alumno bueno*."
+      }
+     ]
+    },
+    {
+     "title": "7. Σειρά των λέξεων",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Στην καταφατική πρόταση η σειρά είναι συνήθως: υποκείμενο — ρήμα — τα υπόλοιπα. Η λέξη *después* μπορεί να μπει στην αρχή της πρότασης ή μετά το ρήμα."
+      },
+      {
+       "id": "g7.2",
+       "es": "Después la niña sale y trabaja.",
+       "lv": "Μετά το κορίτσι βγαίνει έξω και δουλεύει."
+      },
+      {
+       "id": "g7.3",
+       "es": "La niña sale después y trabaja.",
+       "lv": "Το κορίτσι βγαίνει μετά έξω και δουλεύει."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Μετάφρασε",
+   "intro": "Πες το στα ισπανικά. Μετά η κάρτα δείχνει την απάντηση.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Ποιον αγαπάει ο πατέρας;",
+       "es": "¿A quién ama el padre?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ποιον επαινεί η δασκάλα;",
+       "es": "¿A quién elogia la profesora?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Τι παίρνεις;",
+       "es": "¿Qué coges?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Ποιον ρωτάς;",
+       "es": "¿A quién preguntas?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Ποιον μαλώνει ο δάσκαλος;",
+       "es": "¿A quién reprende el profesor?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Ο δάσκαλος ρωτάει τον μαθητή.",
+       "es": "El profesor pregunta al alumno."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Πώς απαντάει ο μαθητής;",
+       "es": "¿Cómo responde el alumno?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Ο μαθητής απαντάει άσχημα.",
+       "es": "El alumno responde mal."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Απαντάει άσχημα η μαθήτρια;",
+       "es": "¿Responde mal la alumna?",
+       "also": [
+        "¿La alumna responde mal?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Όχι, η μαθήτρια δεν απαντάει άσχημα, απαντάει καλά.",
+       "es": "No, la alumna no responde mal, responde bien."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Το κορίτσι παίρνει το στιλό, το μολύβι και το μαχαίρι.",
+       "es": "La niña coge el bolígrafo, el lápiz y el cuchillo.",
+       "also": [
+        "La niña coge un bolígrafo, un lápiz y un cuchillo."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Αφήνει κάτω το μαχαίρι και το στιλό.",
+       "es": "Deja el cuchillo y el bolígrafo.",
+       "also": [
+        "Ella deja el cuchillo y el bolígrafo."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Το κορίτσι βγαίνει έξω και δουλεύει.",
+       "es": "La niña sale y trabaja."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Πώς είναι το παιδί;",
+       "es": "¿Cómo es el niño?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Το παιδί είναι υπάκουο.",
+       "es": "El niño es obediente."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Ο πατέρας και η μητέρα αγαπούν το παιδί.",
+       "es": "El padre y la madre aman al niño."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,549 @@
+{
+ "id": "lesson14",
+ "title": "Μάθημα 14",
+ "subtitle": "tener que, querer, gustar",
+ "intro": "Δέκατο τέταρτο μάθημα: tener que (πρέπει), querer (θέλω) και gustar (μου αρέσει).",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Κείμενο / Ανάγνωση",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo tengo que estudiar porque quiero avanzar.",
+       "lv": "Εγώ πρέπει να μελετάω, γιατί θέλω να προοδεύσω."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú tienes que estudiar porque quieres avanzar.",
+       "lv": "Εσύ πρέπει να μελετάς, γιατί θέλεις να προοδεύσεις."
+      },
+      {
+       "id": "d.3",
+       "es": "Él tiene que estudiar porque quiere avanzar.",
+       "lv": "Αυτός πρέπει να μελετάει, γιατί θέλει να προοδεύσει."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella tiene que estudiar porque quiere avanzar.",
+       "lv": "Αυτή πρέπει να μελετάει, γιατί θέλει να προοδεύσει."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño tiene que estudiar porque quiere avanzar.",
+       "lv": "Το παιδί πρέπει να μελετάει, γιατί θέλει να προοδεύσει."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros tenemos que estudiar porque queremos avanzar.",
+       "lv": "Εμείς πρέπει να μελετάμε, γιατί θέλουμε να προοδεύσουμε."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros tenéis que estudiar porque queréis avanzar.",
+       "lv": "Εσείς πρέπει να μελετάτε, γιατί θέλετε να προοδεύσετε."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos tienen que estudiar porque quieren avanzar.",
+       "lv": "Αυτοί πρέπει να μελετούν, γιατί θέλουν να προοδεύσουν."
+      },
+      {
+       "id": "d.9",
+       "es": "Yo no quiero comer la sopa porque no me gusta.",
+       "lv": "Εγώ δεν θέλω να φάω τη σούπα, γιατί δεν μου αρέσει."
+      },
+      {
+       "id": "d.10",
+       "es": "Tú no quieres comer la sopa porque no te gusta.",
+       "lv": "Εσύ δεν θέλεις να φας τη σούπα, γιατί δεν σου αρέσει."
+      },
+      {
+       "id": "d.11",
+       "es": "Él no quiere comer la sopa porque no le gusta.",
+       "lv": "Αυτός δεν θέλει να φάει τη σούπα, γιατί δεν του αρέσει."
+      },
+      {
+       "id": "d.12",
+       "es": "Ella no quiere comer la sopa porque no le gusta.",
+       "lv": "Αυτή δεν θέλει να φάει τη σούπα, γιατί δεν της αρέσει."
+      },
+      {
+       "id": "d.13",
+       "es": "El niño no quiere comer la sopa porque no le gusta.",
+       "lv": "Το παιδί δεν θέλει να φάει τη σούπα, γιατί δεν του αρέσει."
+      },
+      {
+       "id": "d.14",
+       "es": "Nosotros no queremos comer la sopa porque no nos gusta.",
+       "lv": "Εμείς δεν θέλουμε να φάμε τη σούπα, γιατί δεν μας αρέσει."
+      },
+      {
+       "id": "d.15",
+       "es": "Vosotros no queréis comer la sopa porque no os gusta.",
+       "lv": "Εσείς δεν θέλετε να φάτε τη σούπα, γιατί δεν σας αρέσει."
+      },
+      {
+       "id": "d.16",
+       "es": "Ellos no quieren comer la sopa porque no les gusta.",
+       "lv": "Αυτοί δεν θέλουν να φάνε τη σούπα, γιατί δεν τους αρέσει."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Λεξιλόγιο",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "tener que",
+       "lv": "πρέπει να, είμαι αναγκασμένος να",
+       "ipa": "τεΝΕΡ κε"
+      },
+      {
+       "id": "v.2",
+       "es": "yo tengo que",
+       "lv": "εγώ πρέπει να (κάνω κάτι)"
+      },
+      {
+       "id": "v.3",
+       "es": "tú tienes que",
+       "lv": "εσύ πρέπει να (κάνεις κάτι)"
+      },
+      {
+       "id": "v.4",
+       "es": "él tiene que",
+       "lv": "αυτός πρέπει να (κάνει κάτι)"
+      },
+      {
+       "id": "v.5",
+       "es": "ella tiene que",
+       "lv": "αυτή πρέπει να (κάνει κάτι)"
+      },
+      {
+       "id": "v.6",
+       "es": "nosotros tenemos que",
+       "lv": "εμείς πρέπει να (κάνουμε κάτι)"
+      },
+      {
+       "id": "v.7",
+       "es": "vosotros tenéis que",
+       "lv": "εσείς πρέπει να (κάνετε κάτι)"
+      },
+      {
+       "id": "v.8",
+       "es": "ellos tienen que",
+       "lv": "αυτοί πρέπει να (κάνουν κάτι)"
+      },
+      {
+       "id": "v.9",
+       "es": "estudiar",
+       "lv": "μελετώ, διαβάζω",
+       "ipa": "εστουΔΙΑΡ"
+      },
+      {
+       "id": "v.10",
+       "es": "avanzar",
+       "lv": "προοδεύω, προχωρώ",
+       "ipa": "αβανΘΑΡ"
+      },
+      {
+       "id": "v.11",
+       "es": "querer",
+       "lv": "θέλω",
+       "ipa": "κεΡΕΡ"
+      },
+      {
+       "id": "v.12",
+       "es": "yo quiero",
+       "lv": "εγώ θέλω"
+      },
+      {
+       "id": "v.13",
+       "es": "tú quieres",
+       "lv": "εσύ θέλεις"
+      },
+      {
+       "id": "v.14",
+       "es": "él quiere",
+       "lv": "αυτός θέλει"
+      },
+      {
+       "id": "v.15",
+       "es": "ella quiere",
+       "lv": "αυτή θέλει"
+      },
+      {
+       "id": "v.16",
+       "es": "nosotros queremos",
+       "lv": "εμείς θέλουμε"
+      },
+      {
+       "id": "v.17",
+       "es": "vosotros queréis",
+       "lv": "εσείς θέλετε"
+      },
+      {
+       "id": "v.18",
+       "es": "ellos quieren",
+       "lv": "αυτοί / αυτές θέλουν"
+      },
+      {
+       "id": "v.19",
+       "es": "gustar",
+       "lv": "αρέσω (σε κάποιον)",
+       "ipa": "γκουσΤΑΡ"
+      },
+      {
+       "id": "v.20",
+       "es": "me gusta",
+       "lv": "μου αρέσει",
+       "ipa": "με ΓΚΟΥΣτα"
+      },
+      {
+       "id": "v.21",
+       "es": "no me gusta",
+       "lv": "δεν μου αρέσει",
+       "ipa": "νο με ΓΚΟΥΣτα"
+      },
+      {
+       "id": "v.22",
+       "es": "la sopa",
+       "lv": "η σούπα",
+       "ipa": "λα ΣΟπα"
+      },
+      {
+       "id": "v.23",
+       "es": "comer",
+       "lv": "τρώω",
+       "ipa": "κοΜΕΡ"
+      },
+      {
+       "id": "v.24",
+       "es": "me",
+       "lv": "σε μένα, μου",
+       "ipa": "με"
+      },
+      {
+       "id": "v.25",
+       "es": "te",
+       "lv": "σε σένα, σου",
+       "ipa": "τε"
+      },
+      {
+       "id": "v.26",
+       "es": "le",
+       "lv": "σε αυτόν, σε αυτήν· του, της",
+       "ipa": "λε"
+      },
+      {
+       "id": "v.27",
+       "es": "nos",
+       "lv": "σε εμάς, μας",
+       "ipa": "νος"
+      },
+      {
+       "id": "v.28",
+       "es": "os",
+       "lv": "σε εσάς, σας",
+       "ipa": "ος"
+      },
+      {
+       "id": "v.29",
+       "es": "les",
+       "lv": "σε αυτούς, σε αυτές· τους",
+       "ipa": "λες"
+      },
+      {
+       "id": "v.30",
+       "es": "porque",
+       "lv": "γιατί, επειδή",
+       "ipa": "ΠΟΡκε"
+      },
+      {
+       "id": "v.31",
+       "es": "hoy",
+       "lv": "σήμερα",
+       "ipa": "οϊ"
+      },
+      {
+       "id": "v.32",
+       "es": "comprar",
+       "lv": "αγοράζω",
+       "ipa": "κομ-ΠΡΑΡ"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Γραμματική",
+   "groups": [
+    {
+     "title": "*tener que* — πρέπει να",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "Το *tener que* + βασικός τύπος του ρήματος σημαίνει «πρέπει να». Το ελληνικό «πρέπει» μένει πάντα ίδιο, στα ισπανικά όμως ο τύπος αλλάζει κατά πρόσωπο. «Πρέπει να μελετήσω», «πρέπει να γράψεις» λέγονται στα ισπανικά: *tengo que estudiar*, *tienes que escribir*."
+      },
+      {
+       "id": "g1.1",
+       "es": "yo tengo que estudiar",
+       "lv": "εγώ πρέπει να μελετήσω"
+      },
+      {
+       "id": "g1.2",
+       "es": "tú tienes que estudiar",
+       "lv": "εσύ πρέπει να μελετήσεις"
+      },
+      {
+       "id": "g1.3",
+       "es": "él / ella tiene que estudiar",
+       "lv": "αυτός / αυτή πρέπει να μελετήσει"
+      },
+      {
+       "id": "g1.4",
+       "es": "nosotros tenemos que estudiar",
+       "lv": "εμείς πρέπει να μελετήσουμε"
+      },
+      {
+       "id": "g1.5",
+       "es": "vosotros tenéis que estudiar",
+       "lv": "εσείς πρέπει να μελετήσετε"
+      },
+      {
+       "id": "g1.6",
+       "es": "ellos / ellas tienen que estudiar",
+       "lv": "αυτοί / αυτές πρέπει να μελετήσουν"
+      }
+     ],
+     "id": "g-tq"
+    },
+    {
+     "title": "*querer* — θέλω",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Στην τονισμένη συλλαβή το e γίνεται ie, όπως στο *cerrar*."
+      },
+      {
+       "id": "g2.1",
+       "es": "yo quiero",
+       "lv": "εγώ θέλω"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú quieres",
+       "lv": "εσύ θέλεις"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella quiere",
+       "lv": "αυτός / αυτή θέλει"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros queremos",
+       "lv": "εμείς θέλουμε"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros queréis",
+       "lv": "εσείς θέλετε"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas quieren",
+       "lv": "αυτοί / αυτές θέλουν"
+      }
+     ],
+     "id": "g-querer"
+    },
+    {
+     "title": "*gustar* — μου αρέσει",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Το *gustar* λειτουργεί όπως το ελληνικό «μου αρέσει»: αυτός στον οποίο αρέσει κάτι δηλώνεται με τα *me, te, le, nos, os, les* (μου, σου, του ...), και αυτό που αρέσει είναι το υποκείμενο."
+      },
+      {
+       "id": "g3.2",
+       "es": "Me gusta la sopa.",
+       "lv": "Μου αρέσει η σούπα."
+      },
+      {
+       "id": "g3.3",
+       "es": "No le gusta la sopa.",
+       "lv": "Δεν του αρέσει η σούπα."
+      },
+      {
+       "id": "g3.4",
+       "es": "Nos gustan las flores.",
+       "lv": "Μας αρέσουν τα λουλούδια."
+      },
+      {
+       "id": "g3.5",
+       "lv": "Αν αυτό που αρέσει είναι στον πληθυντικό, λέμε *gustan*."
+      }
+     ],
+     "id": "g-gustar"
+    },
+    {
+     "title": "Σημαντικό",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Στα ελληνικά λέμε «πρέπει να μελετήσω», «πρέπει να γράψεις», «πρέπει να έρθει». Στα ισπανικά σε τέτοιες προτάσεις χρησιμοποιούμε το *tener que*."
+      },
+      {
+       "id": "g4.2",
+       "es": "Tengo que estudiar.",
+       "lv": "Πρέπει να μελετήσω."
+      },
+      {
+       "id": "g4.3",
+       "es": "Tienes que escribir la carta.",
+       "lv": "Πρέπει να γράψεις το γράμμα."
+      },
+      {
+       "id": "g4.4",
+       "es": "Tiene que venir hoy.",
+       "lv": "Πρέπει να έρθει σήμερα."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Προφορά",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Τα γράμματα qu προφέρονται κ: *querer* (κεΡΕΡ), *quiero* (ΚΙΕρο)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Το γράμμα g πριν από a, o και u ακούγεται γκ στην αρχή της λέξης και γ ανάμεσα σε φωνήεντα: *gusta* (ΓΚΟΥΣτα)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Το γράμμα z στην Ισπανία προφέρεται θ: *avanzar* (αβανΘΑΡ)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Το γράμμα h δεν προφέρεται, και το oy ακούγεται όπως το όι στη λέξη «ρολόι»: *hoy* (οϊ)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Μετάφρασε",
+   "intro": "Πες το στα ισπανικά. Μετά η κάρτα δείχνει την απάντηση.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Ποιος θέλει να μελετάει με επιμέλεια;",
+       "es": "¿Quién quiere estudiar con aplicación?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Όλοι οι μαθητές θέλουν να μελετούν με επιμέλεια.",
+       "es": "Todos los alumnos quieren estudiar con aplicación."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Ποιος πρέπει να έρθει σήμερα;",
+       "es": "¿Quién tiene que venir hoy?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Πρέπει να έρθω σήμερα.",
+       "es": "Tengo que venir hoy.",
+       "also": [
+        "Hoy tengo que venir."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Πρέπει να γράψεις το γράμμα.",
+       "es": "Tienes que escribir la carta."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Ποιος πρέπει να μελετάει με επιμέλεια;",
+       "es": "¿Quién tiene que estudiar con aplicación?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Οι μαθητές πρέπει να μελετούν με επιμέλεια.",
+       "es": "Los alumnos tienen que estudiar con aplicación."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Δεν θέλω να φάω τη σούπα, γιατί δεν μου αρέσει.",
+       "es": "No quiero comer la sopa porque no me gusta."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Ποιος θέλει να φάει τη σούπα;",
+       "es": "¿Quién quiere comer la sopa?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Η Ισαμπέλ θέλει να φάει τη σούπα.",
+       "es": "Isabel quiere comer la sopa."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Ποιος πρέπει να διαβάσει το βιβλίο;",
+       "es": "¿Quién tiene que leer el libro?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Ο αδελφός πρέπει να διαβάσει το βιβλίο.",
+       "es": "El hermano tiene que leer el libro."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Δεν θέλω να τραγουδήσω.",
+       "es": "No quiero cantar."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Ο πατέρας πρέπει να αγοράσει ένα τραπέζι.",
+       "es": "El padre tiene que comprar una mesa."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

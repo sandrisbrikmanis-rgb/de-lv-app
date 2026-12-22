@@ -1,0 +1,82 @@
+{
+ "k1.5": null,
+ "k2.5": null,
+ "k3.5": null,
+ "k4.5": null,
+ "k1.6": {
+  "es": "ellos / ellas / ustedes vienen",
+  "lv": "αυτοί / αυτές έρχονται / εσείς έρχεστε"
+ },
+ "k2.6": {
+  "es": "ellos / ellas / ustedes van",
+  "lv": "αυτοί / αυτές πηγαίνουν / εσείς πηγαίνετε"
+ },
+ "k4.6": {
+  "es": "ellos / ellas / ustedes cantan",
+  "lv": "αυτοί / αυτές τραγουδούν / εσείς τραγουδάτε"
+ },
+ "g-stav": {
+  "title": "*estar parado* — στέκομαι"
+ },
+ "k3.1": {
+  "es": "yo estoy parado",
+  "lv": "εγώ στέκομαι (γυναίκα: *estoy parada*)"
+ },
+ "k3.2": {
+  "es": "tú estás parado"
+ },
+ "k3.3": {
+  "es": "él está parado / ella está parada"
+ },
+ "k3.4": {
+  "es": "nosotros estamos parados"
+ },
+ "k3.6": {
+  "es": "ellos / ustedes están parados",
+  "lv": "αυτοί στέκονται / εσείς στέκεστε (μόνο γυναίκες: *paradas*)"
+ },
+ "p.1": {
+  "es": "¿Estás parado? Sí, estoy parado."
+ },
+ "p.2": {
+  "es": "¿Está Alberto parado? Sí, está parado."
+ },
+ "p.3": {
+  "es": "¿Está Marta parada? Sí, está parada."
+ },
+ "p.5": {
+  "es": "¿Van ustedes? Sí, vamos."
+ },
+ "p.6": {
+  "es": "¿Quién está parado y canta? Alberto y Marta están parados y cantan."
+ },
+ "v.5": {
+  "es": "estar parado",
+  "ipa": "εσΤΑΡ παΡΑδο"
+ },
+ "g2.9": null,
+ "g2.10": {
+  "es": "ellos / ellas / ustedes → -an"
+ },
+ "g6.5": {
+  "lv": "Στο Μεξικό δεν χρησιμοποιούν το *vosotros*. Σε πολλά άτομα λένε πάντα *ustedes*, και το ρήμα έχει τον ίδιο τύπο όπως μετά το *ellos*: *ustedes vienen* — εσείς έρχεστε."
+ },
+ "t.7": {
+  "es": "¿Está él parado?",
+  "also": [
+   "¿Está parado?"
+  ]
+ },
+ "t.8": {
+  "es": "Sí, él está parado.",
+  "also": [
+   "Sí, está parado."
+  ]
+ },
+ "t.10": {
+  "es": "¿Van ustedes?",
+  "also": [
+   "¿Ustedes van?"
+  ]
+ }
+}

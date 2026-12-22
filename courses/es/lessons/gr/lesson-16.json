@@ -1,0 +1,788 @@
+{
+ "id": "lesson16",
+ "title": "Μάθημα 16",
+ "subtitle": "σε ποιον; — a, le / les, dar, acercarse",
+ "intro": "Δέκατο έκτο μάθημα: σε ποιον; (a, al, le, les), dar, acercarse και ασκήσεις.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Κείμενο / Ανάγνωση",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿A quién le regala el padre un libro?",
+       "lv": "Σε ποιον χαρίζει ο πατέρας ένα βιβλίο;"
+      },
+      {
+       "id": "d.2",
+       "es": "El padre le regala un libro al hijo.",
+       "lv": "Ο πατέρας χαρίζει ένα βιβλίο στον γιο."
+      },
+      {
+       "id": "d.3",
+       "es": "El padre les regala libros a los hijos.",
+       "lv": "Ο πατέρας χαρίζει βιβλία στους γιους."
+      },
+      {
+       "id": "d.4",
+       "es": "¿A quién se acerca la madre?",
+       "lv": "Ποιον πλησιάζει η μητέρα;"
+      },
+      {
+       "id": "d.5",
+       "es": "La madre se acerca a la hija.",
+       "lv": "Η μητέρα πλησιάζει την κόρη."
+      },
+      {
+       "id": "d.6",
+       "es": "La madre se acerca a las hijas.",
+       "lv": "Η μητέρα πλησιάζει τις κόρες."
+      },
+      {
+       "id": "d.7",
+       "es": "¿A quién le da la granjera pan y leche?",
+       "lv": "Σε ποιον δίνει η αγρότισσα ψωμί και γάλα;"
+      },
+      {
+       "id": "d.8",
+       "es": "La granjera le da pan y leche al niño.",
+       "lv": "Η αγρότισσα δίνει ψωμί και γάλα στο παιδί."
+      },
+      {
+       "id": "d.9",
+       "es": "La granjera les da pan y leche a los niños.",
+       "lv": "Η αγρότισσα δίνει ψωμί και γάλα στα παιδιά."
+      },
+      {
+       "id": "d.10",
+       "es": "¿A quién obedecen los niños?",
+       "lv": "Σε ποιον υπακούν τα παιδιά;"
+      },
+      {
+       "id": "d.11",
+       "es": "Obedecen a los padres.",
+       "lv": "Υπακούν στους γονείς."
+      },
+      {
+       "id": "d.12",
+       "es": "¿A quién obedece el perro?",
+       "lv": "Σε ποιον υπακούει ο σκύλος;"
+      },
+      {
+       "id": "d.13",
+       "es": "El perro obedece al granjero.",
+       "lv": "Ο σκύλος υπακούει στον αγρότη."
+      },
+      {
+       "id": "d.14",
+       "es": "¿A quién pertenecen los campos, los prados y los bosques?",
+       "lv": "Σε ποιον ανήκουν τα χωράφια, τα λιβάδια και τα δάση;"
+      },
+      {
+       "id": "d.15",
+       "es": "Los campos, los prados y los bosques pertenecen a los campesinos y a las campesinas.",
+       "lv": "Τα χωράφια, τα λιβάδια και τα δάση ανήκουν στους χωρικούς και στις χωρικές."
+      },
+      {
+       "id": "d.16",
+       "es": "¿A quién sigue el perro?",
+       "lv": "Ποιον ακολουθεί ο σκύλος;"
+      },
+      {
+       "id": "d.17",
+       "es": "El perro sigue al cazador.",
+       "lv": "Ο σκύλος ακολουθεί τον κυνηγό."
+      },
+      {
+       "id": "d.18",
+       "es": "El perro es fiel al cazador.",
+       "lv": "Ο σκύλος είναι πιστός στον κυνηγό."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Λεξιλόγιο",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "¿a quién?",
+       "lv": "σε ποιον; ποιον;",
+       "ipa": "α ΚΙΕΝ"
+      },
+      {
+       "id": "v.2",
+       "es": "regalar",
+       "lv": "χαρίζω",
+       "ipa": "ρεγαΛΑΡ"
+      },
+      {
+       "id": "v.3",
+       "es": "al hijo",
+       "lv": "στον γιο",
+       "ipa": "αλ Ιχο"
+      },
+      {
+       "id": "v.4",
+       "es": "a los hijos",
+       "lv": "στους γιους",
+       "ipa": "α λος Ιχος"
+      },
+      {
+       "id": "v.5",
+       "es": "acercarse",
+       "lv": "πλησιάζω",
+       "ipa": "αθερΚΑΡσε"
+      },
+      {
+       "id": "v.6",
+       "es": "yo me acerco",
+       "lv": "εγώ πλησιάζω",
+       "ipa": "γιο με αΘΕΡκο"
+      },
+      {
+       "id": "v.7",
+       "es": "tú te acercas",
+       "lv": "εσύ πλησιάζεις",
+       "ipa": "του τε αΘΕΡκας"
+      },
+      {
+       "id": "v.8",
+       "es": "dar",
+       "lv": "δίνω",
+       "ipa": "νταρ"
+      },
+      {
+       "id": "v.9",
+       "es": "yo doy",
+       "lv": "εγώ δίνω",
+       "ipa": "γιο ντοϊ"
+      },
+      {
+       "id": "v.10",
+       "es": "tú das",
+       "lv": "εσύ δίνεις",
+       "ipa": "του ντας"
+      },
+      {
+       "id": "v.11",
+       "es": "él da",
+       "lv": "αυτός δίνει",
+       "ipa": "ελ ντα"
+      },
+      {
+       "id": "v.12",
+       "es": "la granjera",
+       "lv": "η αγρότισσα (που έχει φάρμα)",
+       "ipa": "λα γκρανΧΕρα"
+      },
+      {
+       "id": "v.13",
+       "es": "el pan",
+       "lv": "το ψωμί",
+       "ipa": "ελ παν"
+      },
+      {
+       "id": "v.14",
+       "es": "la leche",
+       "lv": "το γάλα",
+       "ipa": "λα ΛΕτσε"
+      },
+      {
+       "id": "v.15",
+       "es": "obedecer",
+       "lv": "υπακούω",
+       "ipa": "οβεδεΘΕΡ"
+      },
+      {
+       "id": "v.16",
+       "es": "el granjero",
+       "lv": "ο αγρότης (που έχει φάρμα)",
+       "ipa": "ελ γκρανΧΕρο"
+      },
+      {
+       "id": "v.17",
+       "es": "pertenecer",
+       "lv": "ανήκω",
+       "ipa": "περτενεΘΕΡ"
+      },
+      {
+       "id": "v.18",
+       "es": "el campo",
+       "lv": "το χωράφι",
+       "ipa": "ελ ΚΑΜ-πο"
+      },
+      {
+       "id": "v.19",
+       "es": "los campos",
+       "lv": "τα χωράφια",
+       "ipa": "λος ΚΑΜ-πος"
+      },
+      {
+       "id": "v.20",
+       "es": "el prado",
+       "lv": "το λιβάδι",
+       "ipa": "ελ ΠΡΑδο"
+      },
+      {
+       "id": "v.21",
+       "es": "los prados",
+       "lv": "τα λιβάδια",
+       "ipa": "λος ΠΡΑδος"
+      },
+      {
+       "id": "v.22",
+       "es": "el bosque",
+       "lv": "το δάσος",
+       "ipa": "ελ ΜΠΟΣκε"
+      },
+      {
+       "id": "v.23",
+       "es": "los bosques",
+       "lv": "τα δάση",
+       "ipa": "λος ΜΠΟΣκες"
+      },
+      {
+       "id": "v.24",
+       "es": "el campesino",
+       "lv": "ο χωρικός",
+       "ipa": "ελ καμ-πεΣΙνο"
+      },
+      {
+       "id": "v.25",
+       "es": "la campesina",
+       "lv": "η χωρική",
+       "ipa": "λα καμ-πεΣΙνα"
+      },
+      {
+       "id": "v.26",
+       "es": "seguir",
+       "lv": "ακολουθώ",
+       "ipa": "σεΓΚΙΡ"
+      },
+      {
+       "id": "v.27",
+       "es": "el cazador",
+       "lv": "ο κυνηγός",
+       "ipa": "ελ καθαΔΟΡ"
+      },
+      {
+       "id": "v.28",
+       "es": "fiel",
+       "lv": "πιστός",
+       "ipa": "φιελ"
+      },
+      {
+       "id": "v.29",
+       "es": "le",
+       "lv": "σε αυτόν, σε αυτήν· του, της",
+       "ipa": "λε"
+      },
+      {
+       "id": "v.30",
+       "es": "les",
+       "lv": "σε αυτούς, σε αυτές· τους",
+       "ipa": "λες"
+      },
+      {
+       "id": "v.31",
+       "es": "los padres",
+       "lv": "οι γονείς (επίσης: οι πατέρες)",
+       "ipa": "λος ΠΑδρες"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Γραμματική",
+   "groups": [
+    {
+     "title": "Σε ποιον; — *¿a quién?*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Στα ισπανικά το ουσιαστικό δεν αλλάζει. Το ελληνικό «σε ποιον;» εκφράζεται με την πρόθεση *a*: *¿a quién?* — σε ποιον;"
+      },
+      {
+       "id": "g1.2",
+       "es": "¿A quién le da pan la granjera?",
+       "lv": "Σε ποιον δίνει ψωμί η αγρότισσα;"
+      },
+      {
+       "id": "g1.3",
+       "es": "La granjera le da pan al niño.",
+       "lv": "Η αγρότισσα δίνει ψωμί στο παιδί."
+      }
+     ],
+     "id": "g-aquien"
+    },
+    {
+     "title": "Ενικός",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Το *a* + *el* ενώνονται σε μία λέξη, *al*, όπως στα ελληνικά σε + τον = στον. Το *a la* μένει δύο λέξεις."
+      },
+      {
+       "id": "g2.1",
+       "es": "el hijo → al hijo",
+       "lv": "ο γιος → στον γιο"
+      },
+      {
+       "id": "g2.2",
+       "es": "la hija → a la hija",
+       "lv": "η κόρη → στην κόρη"
+      },
+      {
+       "id": "g2.3",
+       "es": "el niño → al niño",
+       "lv": "το παιδί → στο παιδί"
+      },
+      {
+       "id": "g2.4",
+       "es": "un hijo → a un hijo",
+       "lv": "ένας γιος → σε έναν γιο"
+      },
+      {
+       "id": "g2.5",
+       "es": "una madre → a una madre",
+       "lv": "μια μητέρα → σε μια μητέρα"
+      }
+     ],
+     "id": "g-vsk"
+    },
+    {
+     "title": "Πληθυντικός",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Στον πληθυντικό το *a* δεν ενώνεται με το άρθρο."
+      },
+      {
+       "id": "g3.1",
+       "es": "los hijos → a los hijos",
+       "lv": "οι γιοι → στους γιους"
+      },
+      {
+       "id": "g3.2",
+       "es": "las hijas → a las hijas",
+       "lv": "οι κόρες → στις κόρες"
+      },
+      {
+       "id": "g3.3",
+       "es": "los niños → a los niños",
+       "lv": "τα παιδιά → στα παιδιά"
+      }
+     ],
+     "id": "g-dsk"
+    },
+    {
+     "title": "*le* και *les*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Όταν δίνουμε, χαρίζουμε ή λέμε κάτι σε κάποιον, στα ισπανικά πριν από το ρήμα μπαίνει συνήθως και το *le* (του, της) ή το *les* (τους) — ακόμα κι αν το ίδιο πρόσωπο αναφέρεται στο τέλος της πρότασης. Μοιάζει με το ελληνικό «του δίνω του παιδιού ψωμί»."
+      },
+      {
+       "id": "g4.2",
+       "es": "El padre le regala un libro al hijo.",
+       "lv": "Ο πατέρας χαρίζει ένα βιβλίο στον γιο."
+      },
+      {
+       "id": "g4.3",
+       "es": "El padre les regala libros a los hijos.",
+       "lv": "Ο πατέρας χαρίζει βιβλία στους γιους."
+      }
+     ],
+     "id": "g-le"
+    },
+    {
+     "title": "Ποιον; και σε ποιον; για ανθρώπους",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Για ανθρώπους, στα ισπανικά τόσο το «ποιον;» όσο και το «σε ποιον;» λέγονται με *a* (μαθήματα 5 και 8). Γι’ αυτό λέμε *llamar al hijo* — φωνάζω τον γιο, και επίσης *acercarse al hijo* — πλησιάζω τον γιο, πηγαίνω κοντά στον γιο."
+      },
+      {
+       "id": "g5.2",
+       "es": "El padre llama al hijo.",
+       "lv": "Ο πατέρας φωνάζει τον γιο."
+      },
+      {
+       "id": "g5.3",
+       "es": "El padre se acerca al hijo.",
+       "lv": "Ο πατέρας πλησιάζει τον γιο."
+      }
+     ],
+     "id": "g-kokam"
+    },
+    {
+     "title": "*dar* — δίνω",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "Στο πρώτο πρόσωπο το *dar* γίνεται *doy*, οι υπόλοιποι τύποι είναι ομαλοί."
+      },
+      {
+       "id": "g6.1",
+       "es": "yo doy",
+       "lv": "εγώ δίνω"
+      },
+      {
+       "id": "g6.2",
+       "es": "tú das",
+       "lv": "εσύ δίνεις"
+      },
+      {
+       "id": "g6.3",
+       "es": "él / ella da",
+       "lv": "αυτός / αυτή δίνει"
+      },
+      {
+       "id": "g6.4",
+       "es": "nosotros damos",
+       "lv": "εμείς δίνουμε"
+      },
+      {
+       "id": "g6.5",
+       "es": "vosotros dais",
+       "lv": "εσείς δίνετε"
+      },
+      {
+       "id": "g6.6",
+       "es": "ellos / ellas dan",
+       "lv": "αυτοί / αυτές δίνουν"
+      }
+     ],
+     "id": "g-dar"
+    },
+    {
+     "title": "*acercarse* — πλησιάζω",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Αυτοπαθές ρήμα (όπως το *sentarse*, μάθημα 5)· μετά από αυτό έρχεται το *a*: *acercarse a* — πλησιάζω κάποιον."
+      },
+      {
+       "id": "g7.1",
+       "es": "yo me acerco",
+       "lv": "εγώ πλησιάζω"
+      },
+      {
+       "id": "g7.2",
+       "es": "tú te acercas",
+       "lv": "εσύ πλησιάζεις"
+      },
+      {
+       "id": "g7.3",
+       "es": "él / ella se acerca",
+       "lv": "αυτός / αυτή πλησιάζει"
+      },
+      {
+       "id": "g7.4",
+       "es": "nosotros nos acercamos",
+       "lv": "εμείς πλησιάζουμε"
+      },
+      {
+       "id": "g7.5",
+       "es": "vosotros os acercáis",
+       "lv": "εσείς πλησιάζετε"
+      },
+      {
+       "id": "g7.6",
+       "es": "ellos / ellas se acercan",
+       "lv": "αυτοί / αυτές πλησιάζουν"
+      }
+     ],
+     "id": "g-acercarse"
+    },
+    {
+     "title": "Τύποι που πρέπει να θυμάσαι",
+     "items": [
+      {
+       "id": "g8.1",
+       "es": "seguir → yo sigo, tú sigues, él sigue",
+       "lv": "ακολουθώ (e → i, όπως το *decir*)"
+      },
+      {
+       "id": "g8.2",
+       "es": "obedecer → yo obedezco, tú obedeces",
+       "lv": "υπακούω"
+      },
+      {
+       "id": "g8.3",
+       "es": "pertenecer → pertenece, pertenecen",
+       "lv": "ανήκω"
+      }
+     ],
+     "id": "g-formas"
+    },
+    {
+     "title": "Χωρίς άρθρο",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Λέξεις που χρησιμοποιούνται συχνά χωρίς άρθρο: *pan* (ψωμί), *leche* (γάλα)."
+      },
+      {
+       "id": "g9.2",
+       "es": "La granjera da pan y leche.",
+       "lv": "Η αγρότισσα δίνει ψωμί και γάλα."
+      }
+     ],
+     "id": "g-bez"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Προφορά",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Τα γράμματα gu πριν από e και i προφέρονται γκ, το u δεν ακούγεται: *seguir* (σεΓΚΙΡ), *sigue* (ΣΙγκε)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Το γράμμα c πριν από e και i και το γράμμα z στην Ισπανία προφέρονται θ: *obedecer* (οβεδεΘΕΡ), *cazador* (καθαΔΟΡ)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Το γράμμα j προφέρεται χ: *granjero* (γκρανΧΕρο), *hijo* (Ιχο)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Το γράμμα h δεν προφέρεται: *hijo* (Ιχο)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Το ie ακούγεται σε μία συλλαβή, με πολύ σύντομο ι: *fiel* (φιελ)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Άσκηση",
+   "intro": "Για ανθρώπους, στα ισπανικά τόσο το «ποιον;» όσο και το «σε ποιον;» λέγονται με *a*: *al* (a + el) ή *a la*.",
+   "groups": [
+    {
+     "title": "Βάλε *al* ή *a la*",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "es": "El padre llama ... hombre.",
+       "answer": "El padre llama al hombre."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "es": "El padre llama ... mujer.",
+       "answer": "El padre llama a la mujer."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "es": "El padre llama ... niño.",
+       "answer": "El padre llama al niño."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "es": "El padre llama ... hijo.",
+       "answer": "El padre llama al hijo."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "es": "El padre llama ... joven.",
+       "answer": "El padre llama a la joven."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "es": "El padre llama ... tía.",
+       "answer": "El padre llama a la tía."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "es": "El padre se acerca ... granjero.",
+       "answer": "El padre se acerca al granjero."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "es": "El padre se acerca ... hija.",
+       "answer": "El padre se acerca a la hija."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "es": "El padre se acerca ... granjera.",
+       "answer": "El padre se acerca a la granjera."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "es": "El padre se acerca ... profesor.",
+       "answer": "El padre se acerca al profesor."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "es": "El padre se acerca ... carpintero.",
+       "answer": "El padre se acerca al carpintero."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "es": "El padre se acerca ... profesora.",
+       "answer": "El padre se acerca a la profesora."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "es": "El padre se acerca ... niña.",
+       "answer": "El padre se acerca a la niña."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "es": "El padre se acerca ... cazador.",
+       "answer": "El padre se acerca al cazador."
+      }
+     ]
+    },
+    {
+     "title": "Βάλε στον πληθυντικό",
+     "items": [
+      {
+       "id": "u.1",
+       "es": "El padre llama al hombre, a la mujer, al niño, al hijo, a la joven, a la tía. → El padre llama a los hombres, a las mujeres, a los niños, a los hijos, a las jóvenes, a las tías.",
+       "lv": "ενικός → πληθυντικός"
+      },
+      {
+       "id": "u.2",
+       "es": "El padre se acerca al granjero, a la hija, a la granjera, al profesor, al carpintero, a la profesora, a la niña, al cazador. → El padre se acerca a los granjeros, a las hijas, a las granjeras, a los profesores, a los carpinteros, a las profesoras, a las niñas, a los cazadores.",
+       "lv": "ενικός → πληθυντικός"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Μετάφρασε",
+   "intro": "Πες το στα ισπανικά. Μετά η κάρτα δείχνει την απάντηση.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Ποιον φωνάζει ο πατέρας;",
+       "es": "¿A quién llama el padre?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Φωνάζει τον γιο και την κόρη.",
+       "es": "Llama al hijo y a la hija."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Σε ποιον ανήκει αυτό το δάσος;",
+       "es": "¿A quién pertenece este bosque?",
+       "also": [
+        "¿De quién es este bosque?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Αυτό το δάσος ανήκει στον χωρικό.",
+       "es": "Este bosque pertenece al campesino.",
+       "also": [
+        "Este bosque es del campesino."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Σε ποιον υπακούει ο σκύλος;",
+       "es": "¿A quién obedece el perro?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Ο σκύλος υπακούει στους αγρότες και στις αγρότισσες.",
+       "es": "El perro obedece a los granjeros y a las granjeras."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Πόσα σκυλιά έχει ο κυνηγός;",
+       "es": "¿Cuántos perros tiene el cazador?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Ο κυνηγός έχει πέντε σκυλιά.",
+       "es": "El cazador tiene cinco perros."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Πώς είναι ο σκύλος;",
+       "es": "¿Cómo es el perro?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ο σκύλος είναι πιστός.",
+       "es": "El perro es fiel."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Πώς είναι τα σκυλιά;",
+       "es": "¿Cómo son los perros?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Τα σκυλιά είναι πιστά.",
+       "es": "Los perros son fieles."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Ποιος πλησιάζει τους μαθητές και τις μαθήτριες;",
+       "es": "¿Quién se acerca a los alumnos y a las alumnas?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Ο δάσκαλος πλησιάζει τους μαθητές και τις μαθήτριες.",
+       "es": "El profesor se acerca a los alumnos y a las alumnas."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

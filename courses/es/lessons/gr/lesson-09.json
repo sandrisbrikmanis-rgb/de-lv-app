@@ -1,0 +1,557 @@
+{
+ "id": "lesson9",
+ "title": "Μάθημα 9",
+ "subtitle": "Πολλά πράγματα, este / aquel, ενικός και πληθυντικός",
+ "intro": "Ένατο μάθημα: πληθυντικός των ουσιαστικών, οι δεικτικές αντωνυμίες este και aquel, ασκήσεις και μετάφραση.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Διάλογοι / προτάσεις",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Aquí hay varios cuadernos.",
+       "lv": "Εδώ υπάρχουν αρκετά τετράδια."
+      },
+      {
+       "id": "d.2",
+       "es": "Allí hay varios lápices.",
+       "lv": "Εκεί υπάρχουν αρκετά μολύβια."
+      },
+      {
+       "id": "d.3",
+       "es": "Cojo un cuaderno.",
+       "lv": "Παίρνω ένα τετράδιο."
+      },
+      {
+       "id": "d.4",
+       "es": "Abro el cuaderno.",
+       "lv": "Ανοίγω το τετράδιο."
+      },
+      {
+       "id": "d.5",
+       "es": "Cojo también un lápiz.",
+       "lv": "Παίρνω και ένα μολύβι."
+      },
+      {
+       "id": "d.6",
+       "es": "Le saco punta al lápiz.",
+       "lv": "Ξύνω το μολύβι."
+      },
+      {
+       "id": "d.7",
+       "es": "Me siento y escribo despacio.",
+       "lv": "Κάθομαι και γράφω αργά."
+      },
+      {
+       "id": "d.8",
+       "es": "Escribo rápido.",
+       "lv": "Γράφω γρήγορα."
+      },
+      {
+       "id": "d.9",
+       "es": "Ya no escribo.",
+       "lv": "Δεν γράφω πια."
+      },
+      {
+       "id": "d.10",
+       "es": "Cierro el cuaderno.",
+       "lv": "Κλείνω το τετράδιο."
+      },
+      {
+       "id": "d.11",
+       "es": "Dejo el lápiz.",
+       "lv": "Αφήνω κάτω το μολύβι."
+      },
+      {
+       "id": "d.12",
+       "es": "Estoy sentado tranquilamente.",
+       "lv": "Κάθομαι ήσυχα."
+      },
+      {
+       "id": "d.13",
+       "es": "Esta carta es larga.",
+       "lv": "Αυτό το γράμμα είναι μακρύ."
+      },
+      {
+       "id": "d.14",
+       "es": "Este libro es grueso.",
+       "lv": "Αυτό το βιβλίο είναι χοντρό."
+      },
+      {
+       "id": "d.15",
+       "es": "Este cuenco está limpio.",
+       "lv": "Αυτό το μπολ είναι καθαρό."
+      },
+      {
+       "id": "d.16",
+       "es": "Estas cartas son largas.",
+       "lv": "Αυτά τα γράμματα είναι μακριά."
+      },
+      {
+       "id": "d.17",
+       "es": "Aquella carta es corta.",
+       "lv": "Εκείνο το γράμμα είναι σύντομο."
+      },
+      {
+       "id": "d.18",
+       "es": "Aquel libro es fino.",
+       "lv": "Εκείνο το βιβλίο είναι λεπτό."
+      },
+      {
+       "id": "d.19",
+       "es": "Aquel cuenco está sucio.",
+       "lv": "Εκείνο το μπολ είναι βρόμικο."
+      },
+      {
+       "id": "d.20",
+       "es": "Aquellas cartas son cortas.",
+       "lv": "Εκείνα τα γράμματα είναι σύντομα."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Λεξιλόγιο",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "varios, varias",
+       "lv": "αρκετοί, αρκετές",
+       "ipa": "ΜΠΑριος, ΜΠΑριας"
+      },
+      {
+       "id": "v.2",
+       "es": "también",
+       "lv": "επίσης, και",
+       "ipa": "ταμΜΠΙΕΝ"
+      },
+      {
+       "id": "v.3",
+       "es": "despacio",
+       "lv": "αργά",
+       "ipa": "ντεσΠΑθιο"
+      },
+      {
+       "id": "v.4",
+       "es": "rápido",
+       "lv": "γρήγορα",
+       "ipa": "ΡΡΑπιδο"
+      },
+      {
+       "id": "v.5",
+       "es": "más",
+       "lv": "περισσότερο, πιο",
+       "ipa": "μας"
+      },
+      {
+       "id": "v.6",
+       "es": "ya no",
+       "lv": "δεν … πια",
+       "ipa": "για νο"
+      },
+      {
+       "id": "v.7",
+       "es": "cerrar",
+       "lv": "κλείνω",
+       "ipa": "θεΡΡΑΡ"
+      },
+      {
+       "id": "v.8",
+       "es": "cierro",
+       "lv": "εγώ κλείνω",
+       "ipa": "ΘΙΕρρο"
+      },
+      {
+       "id": "v.9",
+       "es": "tranquilamente",
+       "lv": "ήσυχα",
+       "ipa": "τραν-κιλαΜΕΝ-τε"
+      },
+      {
+       "id": "v.10",
+       "es": "este, esta",
+       "lv": "αυτός, αυτή (εδώ)",
+       "ipa": "ΕΣτε, ΕΣτα"
+      },
+      {
+       "id": "v.11",
+       "es": "aquel, aquella",
+       "lv": "εκείνος, εκείνη (πιο μακριά)",
+       "ipa": "αΚΕΛ, αΚΕγια"
+      },
+      {
+       "id": "v.12",
+       "es": "la carta",
+       "lv": "το γράμμα, η επιστολή",
+       "ipa": "λα ΚΑΡτα"
+      },
+      {
+       "id": "v.13",
+       "es": "las cartas",
+       "lv": "τα γράμματα",
+       "ipa": "λας ΚΑΡτας"
+      },
+      {
+       "id": "v.14",
+       "es": "largo",
+       "lv": "μακρύς",
+       "ipa": "ΛΑΡγο"
+      },
+      {
+       "id": "v.15",
+       "es": "corto",
+       "lv": "κοντός, σύντομος",
+       "ipa": "ΚΟΡτο"
+      },
+      {
+       "id": "v.16",
+       "es": "limpio",
+       "lv": "καθαρός",
+       "ipa": "ΛΙΜ-πιο"
+      },
+      {
+       "id": "v.17",
+       "es": "sucio",
+       "lv": "βρόμικος",
+       "ipa": "ΣΟΥθιο"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Γραμματική",
+   "groups": [
+    {
+     "title": "Δεικτικές αντωνυμίες",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Το *este* (αυτός) δείχνει κάτι κοντινό, το *aquel* (εκείνος) κάτι πιο μακρινό. Συμφωνούν με το ουσιαστικό στο γένος και στον αριθμό. Υπάρχει και το *ese* (αυτός) — για κάτι που είναι κοντά σε αυτόν που ακούει."
+      },
+      {
+       "id": "g1.2",
+       "es": "este, esta, estos, estas",
+       "lv": "αυτός, αυτή, αυτοί, αυτές"
+      },
+      {
+       "id": "g1.3",
+       "es": "aquel, aquella, aquellos, aquellas",
+       "lv": "εκείνος, εκείνη, εκείνοι, εκείνες"
+      }
+     ]
+    },
+    {
+     "title": "Ενικός",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "este lápiz",
+       "lv": "αυτό το μολύβι"
+      },
+      {
+       "id": "g2.2",
+       "es": "aquella goma de borrar",
+       "lv": "εκείνη η γόμα"
+      },
+      {
+       "id": "g2.3",
+       "es": "este cuaderno",
+       "lv": "αυτό το τετράδιο"
+      },
+      {
+       "id": "g2.4",
+       "lv": "Στα ισπανικά οι τύποι μένουν ίδιοι και στο αντικείμενο: *Cojo este lápiz.*"
+      }
+     ],
+     "id": "g-vsk"
+    },
+    {
+     "title": "Πληθυντικός",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "estos lápices",
+       "lv": "αυτά τα μολύβια"
+      },
+      {
+       "id": "g3.2",
+       "es": "aquellas gomas de borrar",
+       "lv": "εκείνες οι γόμες"
+      },
+      {
+       "id": "g3.3",
+       "es": "estos cuadernos",
+       "lv": "αυτά τα τετράδια"
+      }
+     ]
+    },
+    {
+     "title": "Χωρίς άρθρο",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Όταν πριν από το ουσιαστικό υπάρχει δεικτική αντωνυμία ή αριθμητικό, δεν μπαίνει άρθρο. Εδώ τα ισπανικά διαφέρουν από τα ελληνικά, όπου λέμε «αυτό το μολύβι». Εξαίρεση: μετά τα *todos*, *todas* μπαίνει άρθρο."
+      },
+      {
+       "id": "g4.2",
+       "es": "muchos cuadernos, varios niños, algunos libros",
+       "lv": "πολλά τετράδια, αρκετά παιδιά, μερικά βιβλία"
+      },
+      {
+       "id": "g4.3",
+       "es": "este alumno, aquella alumna, esta ventana, aquellos cuchillos",
+       "lv": "αυτός ο μαθητής, εκείνη η μαθήτρια, αυτό το παράθυρο, εκείνα τα μαχαίρια"
+      },
+      {
+       "id": "g4.4",
+       "es": "todos los lápices",
+       "lv": "όλα τα μολύβια"
+      }
+     ]
+    },
+    {
+     "title": "*cerrar* — κλείνω",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "Στην τονισμένη συλλαβή το e γίνεται ie, όπως στο *sentarse*."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo cierro",
+       "lv": "εγώ κλείνω"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú cierras",
+       "lv": "εσύ κλείνεις"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella cierra",
+       "lv": "αυτός / αυτή κλείνει"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros cerramos",
+       "lv": "εμείς κλείνουμε"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros cerráis",
+       "lv": "εσείς κλείνετε"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas cierran",
+       "lv": "αυτοί / αυτές κλείνουν"
+      }
+     ],
+     "id": "g-cerrar"
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Άσκηση",
+   "intro": "Μετάτρεψε την πρόταση: 1) αυτός, 2) εμείς, 3) ουσιαστικό στον πληθυντικό.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "Cojo un cuaderno. → Coge un cuaderno. → Cogemos un cuaderno. → Cojo cuadernos.",
+       "lv": "εγώ → αυτός → εμείς → ουσιαστικό στον πληθυντικό"
+      },
+      {
+       "id": "u.2",
+       "es": "Abro el cuaderno. → Abre el cuaderno. → Abrimos el cuaderno. → Abro los cuadernos.",
+       "lv": "εγώ → αυτός → εμείς → ουσιαστικό στον πληθυντικό"
+      },
+      {
+       "id": "u.3",
+       "es": "Cojo también un lápiz. → Coge también un lápiz. → Cogemos también un lápiz. → Cojo también lápices.",
+       "lv": "εγώ → αυτός → εμείς → ουσιαστικό στον πληθυντικό"
+      },
+      {
+       "id": "u.4",
+       "es": "Le saco punta al lápiz. → Le saca punta al lápiz. → Le sacamos punta al lápiz. → Les saco punta a los lápices.",
+       "lv": "εγώ → αυτός → εμείς → ουσιαστικό στον πληθυντικό"
+      },
+      {
+       "id": "u.5",
+       "es": "Me siento y escribo despacio. → Se sienta y escribe despacio. → Nos sentamos y escribimos despacio. → Me siento y escribo despacio.",
+       "lv": "εγώ → αυτός → εμείς → ουσιαστικό στον πληθυντικό"
+      },
+      {
+       "id": "u.6",
+       "es": "Escribo rápido. → Escribe rápido. → Escribimos rápido. → Escribo rápido.",
+       "lv": "εγώ → αυτός → εμείς → ουσιαστικό στον πληθυντικό"
+      },
+      {
+       "id": "u.7",
+       "es": "Cierro el cuaderno. → Cierra el cuaderno. → Cerramos el cuaderno. → Cierro los cuadernos.",
+       "lv": "εγώ → αυτός → εμείς → ουσιαστικό στον πληθυντικό"
+      },
+      {
+       "id": "u.8",
+       "es": "Dejo el lápiz. → Deja el lápiz. → Dejamos el lápiz. → Dejo los lápices.",
+       "lv": "εγώ → αυτός → εμείς → ουσιαστικό στον πληθυντικό"
+      },
+      {
+       "id": "u.9",
+       "es": "Estoy sentado tranquilamente. → Está sentado tranquilamente. → Estamos sentados tranquilamente. → Estoy sentado tranquilamente.",
+       "lv": "εγώ → αυτός → εμείς → ουσιαστικό στον πληθυντικό"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Μετάφρασε",
+   "intro": "Πες το στα ισπανικά. Μετά η κάρτα δείχνει την απάντηση.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Το κορίτσι κάθεται και γράφει ένα γράμμα.",
+       "es": "La niña se sienta y escribe una carta."
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Είναι σύντομο το γράμμα;",
+       "es": "¿Es corta la carta?",
+       "also": [
+        "¿La carta es corta?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Όχι, το γράμμα δεν είναι σύντομο, είναι μακρύ.",
+       "es": "No, la carta no es corta, es larga."
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Τι κάνετε;",
+       "es": "¿Qué hacéis?",
+       "also": [
+        "¿Qué hacen ustedes?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Καθόμαστε και διαβάζουμε.",
+       "es": "Estamos sentados y leemos."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Πάμπλο, κάθισε και διάβασε!",
+       "es": "Pablo, ¡siéntate y lee!"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Κύριε δάσκαλε, καθίστε και διαβάστε!",
+       "es": "Señor profesor, ¡siéntese y lea!"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Πώς γράφουν τα παιδιά;",
+       "es": "¿Cómo escriben los niños?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Γράφουν γρήγορα ή αργά;",
+       "es": "¿Escriben rápido o despacio?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Γράφουν πολύ αργά.",
+       "es": "Escriben muy despacio."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Πώς είναι αυτό το πιάτο;",
+       "es": "¿Cómo está este plato?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Αυτό το πιάτο δεν είναι καθαρό, είναι βρόμικο.",
+       "es": "Este plato no está limpio, está sucio."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Είναι τα γράμματα μακριά ή σύντομα;",
+       "es": "¿Las cartas son largas o cortas?",
+       "also": [
+        "¿Son largas o cortas las cartas?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Άνα, ξύσε αυτό το μολύβι!",
+       "es": "Ana, ¡sácale punta a este lápiz!"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Κύριε δάσκαλε, παρακαλώ, ξύστε αυτό το μολύβι!",
+       "es": "Señor profesor, ¡sáquele punta a este lápiz, por favor!"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Άφησε κάτω εκείνο το μολύβι!",
+       "es": "¡Deja aquel lápiz!"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Κλείσε το παράθυρο!",
+       "es": "¡Cierra la ventana!"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Τι κάνει επιτέλους το κορίτσι;",
+       "es": "¿Qué hace la niña por fin?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Κλείνει το παράθυρο και βγαίνει έξω.",
+       "es": "Cierra la ventana y sale.",
+       "also": [
+        "Ella cierra la ventana y sale."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

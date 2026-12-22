@@ -1,0 +1,750 @@
+{
+ "id": "lesson15",
+ "title": "Μάθημα 15",
+ "subtitle": "deber, poder, comer, φρούτα",
+ "intro": "Δέκατο πέμπτο μάθημα: deber (πρέπει, υποχρέωση), poder (μου επιτρέπεται), comer (τρώω) και τα ονόματα των φρούτων.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Κείμενο / Ανάγνωση",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo no debo coger el cuchillo porque no puedo pelar la manzana.",
+       "lv": "Εγώ δεν πρέπει να πάρω το μαχαίρι, γιατί δεν μου επιτρέπεται να ξεφλουδίσω το μήλο."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú no debes coger el cuchillo porque no puedes pelar la manzana.",
+       "lv": "Εσύ δεν πρέπει να πάρεις το μαχαίρι, γιατί δεν σου επιτρέπεται να ξεφλουδίσεις το μήλο."
+      },
+      {
+       "id": "d.3",
+       "es": "Él no debe coger el cuchillo porque no puede pelar la manzana.",
+       "lv": "Αυτός δεν πρέπει να πάρει το μαχαίρι, γιατί δεν του επιτρέπεται να ξεφλουδίσει το μήλο."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella no debe coger el cuchillo porque no puede pelar la manzana.",
+       "lv": "Αυτή δεν πρέπει να πάρει το μαχαίρι, γιατί δεν της επιτρέπεται να ξεφλουδίσει το μήλο."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño no debe coger el cuchillo porque no puede pelar la manzana.",
+       "lv": "Το παιδί δεν πρέπει να πάρει το μαχαίρι, γιατί δεν του επιτρέπεται να ξεφλουδίσει το μήλο."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros no debemos coger el cuchillo porque no podemos pelar la manzana.",
+       "lv": "Εμείς δεν πρέπει να πάρουμε το μαχαίρι, γιατί δεν μας επιτρέπεται να ξεφλουδίσουμε το μήλο."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros no debéis coger el cuchillo porque no podéis pelar la manzana.",
+       "lv": "Εσείς δεν πρέπει να πάρετε το μαχαίρι, γιατί δεν σας επιτρέπεται να ξεφλουδίσετε το μήλο."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos no deben coger el cuchillo porque no pueden pelar la manzana.",
+       "lv": "Αυτοί δεν πρέπει να πάρουν το μαχαίρι, γιατί δεν τους επιτρέπεται να ξεφλουδίσουν το μήλο."
+      },
+      {
+       "id": "d.9",
+       "es": "Federico, ¿ves las manzanas allí?",
+       "lv": "Φεδερίκο, βλέπεις τα μήλα εκεί;"
+      },
+      {
+       "id": "d.10",
+       "es": "¿Puedo coger un cuchillo?",
+       "lv": "Μπορώ να πάρω ένα μαχαίρι;"
+      },
+      {
+       "id": "d.11",
+       "es": "Sí, ¡coge un cuchillo!",
+       "lv": "Ναι, πάρε ένα μαχαίρι!"
+      },
+      {
+       "id": "d.12",
+       "es": "¿Qué hace el niño?",
+       "lv": "Τι κάνει το αγόρι;"
+      },
+      {
+       "id": "d.13",
+       "es": "Coge un cuchillo.",
+       "lv": "Παίρνει ένα μαχαίρι."
+      },
+      {
+       "id": "d.14",
+       "es": "¿Puede Luis pelar una manzana?",
+       "lv": "Μπορεί ο Λουίς να ξεφλουδίσει ένα μήλο;"
+      },
+      {
+       "id": "d.15",
+       "es": "Sí, puede pelar una manzana.",
+       "lv": "Ναι, μπορεί να ξεφλουδίσει ένα μήλο."
+      },
+      {
+       "id": "d.16",
+       "es": "¿Pueden Carmen y Roberto también pelar una manzana y partirla por la mitad?",
+       "lv": "Μπορούν και η Κάρμεν και ο Ρομπέρτο να ξεφλουδίσουν ένα μήλο και να το κόψουν στα δύο;"
+      },
+      {
+       "id": "d.17",
+       "es": "Sí, pueden pelar la manzana y partirla por la mitad.",
+       "lv": "Ναι, μπορούν να ξεφλουδίσουν το μήλο και να το κόψουν στα δύο."
+      },
+      {
+       "id": "d.18",
+       "es": "¿Qué les gusta comer a los niños?",
+       "lv": "Τι αρέσει στα παιδιά να τρώνε;"
+      },
+      {
+       "id": "d.19",
+       "es": "A los niños les gusta comer manzanas, peras, ciruelas y cerezas.",
+       "lv": "Στα παιδιά αρέσει να τρώνε μήλα, αχλάδια, δαμάσκηνα και κεράσια."
+      },
+      {
+       "id": "d.20",
+       "es": "¡Come la manzana!",
+       "lv": "Φάε το μήλο!"
+      },
+      {
+       "id": "d.21",
+       "es": "¿Qué hace Lucía?",
+       "lv": "Τι κάνει η Λουσία;"
+      },
+      {
+       "id": "d.22",
+       "es": "Come la manzana.",
+       "lv": "Τρώει το μήλο."
+      },
+      {
+       "id": "d.23",
+       "es": "Señora García, ¡coma usted también una manzana!",
+       "lv": "Κυρία Γκαρσία, φάτε κι Εσείς ένα μήλο!"
+      },
+      {
+       "id": "d.24",
+       "es": "Mamá, ¿podemos comer estas peras?",
+       "lv": "Μαμά, μπορούμε να φάμε αυτά τα αχλάδια;"
+      },
+      {
+       "id": "d.25",
+       "es": "No, niños, no debéis comer estas peras; no están maduras, están verdes.",
+       "lv": "Όχι, παιδιά, αυτά τα αχλάδια δεν πρέπει να τα φάτε· δεν είναι ώριμα, είναι άγουρα."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Λεξιλόγιο",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "deber",
+       "lv": "πρέπει, οφείλω",
+       "ipa": "ντεΒΕΡ"
+      },
+      {
+       "id": "v.2",
+       "es": "yo debo",
+       "lv": "εγώ πρέπει να (κάνω κάτι)"
+      },
+      {
+       "id": "v.3",
+       "es": "tú debes",
+       "lv": "εσύ πρέπει να (κάνεις κάτι)"
+      },
+      {
+       "id": "v.4",
+       "es": "él debe",
+       "lv": "αυτός πρέπει να (κάνει κάτι)"
+      },
+      {
+       "id": "v.5",
+       "es": "ella debe",
+       "lv": "αυτή πρέπει να (κάνει κάτι)"
+      },
+      {
+       "id": "v.6",
+       "es": "nosotros debemos",
+       "lv": "εμείς πρέπει να (κάνουμε κάτι)"
+      },
+      {
+       "id": "v.7",
+       "es": "vosotros debéis",
+       "lv": "εσείς πρέπει να (κάνετε κάτι)"
+      },
+      {
+       "id": "v.8",
+       "es": "ellos deben",
+       "lv": "αυτοί / αυτές πρέπει, οφείλουν"
+      },
+      {
+       "id": "v.9",
+       "es": "poder",
+       "lv": "μπορώ, μου επιτρέπεται",
+       "ipa": "ποΔΕΡ"
+      },
+      {
+       "id": "v.10",
+       "es": "yo puedo",
+       "lv": "εγώ μπορώ, μου επιτρέπεται"
+      },
+      {
+       "id": "v.11",
+       "es": "tú puedes",
+       "lv": "εσύ μπορείς, σου επιτρέπεται"
+      },
+      {
+       "id": "v.12",
+       "es": "él puede",
+       "lv": "αυτός μπορεί, του επιτρέπεται"
+      },
+      {
+       "id": "v.13",
+       "es": "ella puede",
+       "lv": "αυτή μπορεί, της επιτρέπεται"
+      },
+      {
+       "id": "v.14",
+       "es": "nosotros podemos",
+       "lv": "εμείς μπορούμε, μας επιτρέπεται"
+      },
+      {
+       "id": "v.15",
+       "es": "vosotros podéis",
+       "lv": "εσείς μπορείτε, σας επιτρέπεται"
+      },
+      {
+       "id": "v.16",
+       "es": "ellos pueden",
+       "lv": "αυτοί / αυτές μπορούν, τους επιτρέπεται"
+      },
+      {
+       "id": "v.17",
+       "es": "no",
+       "lv": "δεν, όχι",
+       "ipa": "νο"
+      },
+      {
+       "id": "v.18",
+       "es": "el cuchillo",
+       "lv": "το μαχαίρι",
+       "ipa": "ελ κουΤΣΙγιο"
+      },
+      {
+       "id": "v.19",
+       "es": "la manzana",
+       "lv": "το μήλο",
+       "ipa": "λα μανΘΑνα"
+      },
+      {
+       "id": "v.20",
+       "es": "las manzanas",
+       "lv": "τα μήλα",
+       "ipa": "λας μανΘΑνας"
+      },
+      {
+       "id": "v.21",
+       "es": "pelar",
+       "lv": "ξεφλουδίζω",
+       "ipa": "πεΛΑΡ"
+      },
+      {
+       "id": "v.22",
+       "es": "partir por la mitad",
+       "lv": "κόβω στα δύο",
+       "ipa": "παρΤΙΡ πορ λα μιΤΑΔ"
+      },
+      {
+       "id": "v.23",
+       "es": "la pera",
+       "lv": "το αχλάδι",
+       "ipa": "λα ΠΕρα"
+      },
+      {
+       "id": "v.24",
+       "es": "las peras",
+       "lv": "τα αχλάδια",
+       "ipa": "λας ΠΕρας"
+      },
+      {
+       "id": "v.25",
+       "es": "la ciruela",
+       "lv": "το δαμάσκηνο",
+       "ipa": "λα θιΡΟΥΕλα"
+      },
+      {
+       "id": "v.26",
+       "es": "las ciruelas",
+       "lv": "τα δαμάσκηνα",
+       "ipa": "λας θιΡΟΥΕλας"
+      },
+      {
+       "id": "v.27",
+       "es": "la cereza",
+       "lv": "το κεράσι",
+       "ipa": "λα θεΡΕθα"
+      },
+      {
+       "id": "v.28",
+       "es": "las cerezas",
+       "lv": "τα κεράσια",
+       "ipa": "λας θεΡΕθας"
+      },
+      {
+       "id": "v.29",
+       "es": "me gusta comer",
+       "lv": "μου αρέσει να τρώω",
+       "ipa": "με ΓΚΟΥΣτα κοΜΕΡ"
+      },
+      {
+       "id": "v.30",
+       "es": "maduro, madura",
+       "lv": "ώριμος, ώριμη",
+       "ipa": "μαΔΟΥρο, μαΔΟΥρα"
+      },
+      {
+       "id": "v.31",
+       "es": "verde",
+       "lv": "άγουρος (επίσης: πράσινος)",
+       "ipa": "ΜΠΕΡδε"
+      },
+      {
+       "id": "v.32",
+       "es": "coger",
+       "lv": "παίρνω",
+       "ipa": "κοΧΕΡ"
+      },
+      {
+       "id": "v.33",
+       "es": "yo cojo",
+       "lv": "εγώ παίρνω",
+       "ipa": "γιο ΚΟχο"
+      },
+      {
+       "id": "v.34",
+       "es": "tú coges",
+       "lv": "εσύ παίρνεις",
+       "ipa": "του ΚΟχες"
+      },
+      {
+       "id": "v.35",
+       "es": "él coge",
+       "lv": "αυτός παίρνει",
+       "ipa": "ελ ΚΟχε"
+      },
+      {
+       "id": "v.36",
+       "es": "comer",
+       "lv": "τρώω",
+       "ipa": "κοΜΕΡ"
+      },
+      {
+       "id": "v.37",
+       "es": "yo como",
+       "lv": "εγώ τρώω"
+      },
+      {
+       "id": "v.38",
+       "es": "tú comes",
+       "lv": "εσύ τρως"
+      },
+      {
+       "id": "v.39",
+       "es": "él come",
+       "lv": "αυτός τρώει"
+      },
+      {
+       "id": "v.40",
+       "es": "nosotros comemos",
+       "lv": "εμείς τρώμε"
+      },
+      {
+       "id": "v.41",
+       "es": "vosotros coméis",
+       "lv": "εσείς τρώτε"
+      },
+      {
+       "id": "v.42",
+       "es": "ellos comen",
+       "lv": "αυτοί / αυτές τρώνε"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Γραμματική",
+   "groups": [
+    {
+     "title": "*deber* — πρέπει (υποχρέωση)",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "Το *deber* + βασικός τύπος του ρήματος σημαίνει «πρέπει» με την έννοια της υποχρέωσης: κάνουμε κάτι επειδή αυτό είναι το σωστό ή επειδή το ζητάει κάποιος άλλος."
+      }
+     ],
+     "id": "g-deber"
+    },
+    {
+     "title": "Σύγκριση",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "tener que",
+       "lv": "πρέπει από ανάγκη"
+      },
+      {
+       "id": "g2.2",
+       "es": "deber",
+       "lv": "πρέπει από υποχρέωση, οφείλω"
+      },
+      {
+       "id": "g2.3",
+       "es": "Tengo que estudiar.",
+       "lv": "Πρέπει να μελετήσω, γιατί είναι αναγκαίο."
+      },
+      {
+       "id": "g2.4",
+       "es": "Debo estudiar.",
+       "lv": "Πρέπει να μελετήσω, γιατί είναι υποχρέωσή μου."
+      }
+     ],
+     "id": "g-salid"
+    },
+    {
+     "title": "Οι τύποι του *deber*",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Το *deber* είναι ομαλό ρήμα σε -er, όπως το *comer*."
+      },
+      {
+       "id": "g3.1",
+       "es": "yo debo",
+       "lv": "εγώ πρέπει, οφείλω"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú debes",
+       "lv": "εσύ πρέπει, οφείλεις"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella debe",
+       "lv": "αυτός / αυτή πρέπει, οφείλει"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros debemos",
+       "lv": "εμείς πρέπει, οφείλουμε"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros debéis",
+       "lv": "εσείς πρέπει, οφείλετε"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas deben",
+       "lv": "αυτοί / αυτές πρέπει, οφείλουν"
+      }
+     ],
+     "id": "g-deberf"
+    },
+    {
+     "title": "*poder* — μπορώ, μου επιτρέπεται",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Το *poder* το ξέρεις ήδη από το μάθημα 10 με τη σημασία «είμαι ικανός». Όπως και το ελληνικό «μπορώ», σημαίνει επίσης «μου επιτρέπεται»: *¿Puedo comer?* — Μπορώ να φάω; Στην τονισμένη συλλαβή το o γίνεται ue, αλλά στους τύπους *nosotros* και *vosotros* μένει o."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo puedo",
+       "lv": "εγώ μπορώ, μου επιτρέπεται"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú puedes",
+       "lv": "εσύ μπορείς, σου επιτρέπεται"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella puede",
+       "lv": "αυτός / αυτή μπορεί, επιτρέπεται να"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros podemos",
+       "lv": "εμείς μπορούμε, μας επιτρέπεται"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros podéis",
+       "lv": "εσείς μπορείτε, σας επιτρέπεται"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas pueden",
+       "lv": "αυτοί / αυτές μπορούν, τους επιτρέπεται"
+      }
+     ],
+     "id": "g-poder"
+    },
+    {
+     "title": "*comer* — τρώω",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "Το *comer* κλίνεται έτσι."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo como",
+       "lv": "εγώ τρώω"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú comes",
+       "lv": "εσύ τρως"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella come",
+       "lv": "αυτός / αυτή τρώει"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros comemos",
+       "lv": "εμείς τρώμε"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros coméis",
+       "lv": "εσείς τρώτε"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas comen",
+       "lv": "αυτοί / αυτές τρώνε"
+      }
+     ],
+     "id": "g-comer"
+    },
+    {
+     "title": "Κάτι που μου αρέσει να κάνω",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Για κάτι που κάνουμε ευχαρίστως λέμε στα ισπανικά *me gusta* + βασικός τύπος του ρήματος (όπως στο μάθημα 14). Στα ελληνικά λέμε «μου αρέσει να…»."
+      },
+      {
+       "id": "g6.2",
+       "es": "Me gusta comer cerezas.",
+       "lv": "Μου αρέσει να τρώω κεράσια."
+      },
+      {
+       "id": "g6.3",
+       "es": "A los niños les gusta comer peras.",
+       "lv": "Στα παιδιά αρέσει να τρώνε αχλάδια."
+      }
+     ],
+     "id": "g-gusta"
+    },
+    {
+     "title": "*partir por la mitad*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Το «κόβω στα δύο» είναι στα ισπανικά *partir por la mitad*. Αν δεν ξαναλέμε τη λέξη «μήλο», προσθέτουμε στον βασικό τύπο το *la* (το): *partirla* — να το κόψω."
+      },
+      {
+       "id": "g7.2",
+       "es": "Parto la manzana por la mitad.",
+       "lv": "Κόβω το μήλο στα δύο."
+      },
+      {
+       "id": "g7.3",
+       "es": "Puedo partirla por la mitad.",
+       "lv": "Μπορώ να το κόψω στα δύο."
+      }
+     ],
+     "id": "g-partir"
+    },
+    {
+     "title": "Ώριμος — *estar maduro*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Το αν ένα φρούτο είναι ώριμο ή άγουρο είναι κατάσταση που αλλάζει, γι’ αυτό χρησιμοποιούμε το *estar* (όπως στο μάθημα 10)."
+      },
+      {
+       "id": "g8.2",
+       "es": "La pera está madura.",
+       "lv": "Το αχλάδι είναι ώριμο."
+      },
+      {
+       "id": "g8.3",
+       "es": "Las peras están verdes.",
+       "lv": "Τα αχλάδια είναι άγουρα."
+      }
+     ],
+     "id": "g-maduro"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Προφορά",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Τα γράμματα ch ακούγονται σαν ελληνικό τσ, μόνο λίγο πιο παχύ: *cuchillo* (κουΤΣΙγιο)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Τα γράμματα ll προφέρονται γι: *cuchillo* (κουΤΣΙγιο)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Το γράμμα c πριν από e και i και το γράμμα z στην Ισπανία προφέρονται θ: *cereza* (θεΡΕθα), *ciruela* (θιΡΟΥΕλα), *manzana* (μανΘΑνα)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Το γράμμα v προφέρεται όπως το b, στην αρχή της λέξης μπ: *verde* (ΜΠΕΡδε)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Το γράμμα g πριν από e και i ακούγεται χ: *coges* (ΚΟχες)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Μετάφρασε",
+   "intro": "Πες το στα ισπανικά. Μετά η κάρτα δείχνει την απάντηση.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Ποιος είναι υγιής, ποιος μπορεί να δουλέψει;",
+       "es": "¿Quién está sano, quién puede trabajar?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ο Πέδρο είναι υγιής, μπορεί να δουλέψει.",
+       "es": "Pedro está sano, puede trabajar."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Μπορεί ο παππούς να δουλέψει;",
+       "es": "¿Puede trabajar el abuelo?",
+       "also": [
+        "¿El abuelo puede trabajar?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Όχι, ο παππούς δεν μπορεί να δουλέψει, γιατί είναι άρρωστος.",
+       "es": "No, el abuelo no puede trabajar porque está enfermo."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Μαμά, μπορώ να φάω τα δαμάσκηνα;",
+       "es": "Mamá, ¿puedo comer las ciruelas?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Όχι, τα δαμάσκηνα δεν πρέπει να τα φας, είναι άγουρα.",
+       "es": "No, no debes comer las ciruelas, están verdes."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Τρως ένα μήλο ή ένα αχλάδι;",
+       "es": "¿Comes una manzana o una pera?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Τρώω ένα αχλάδι.",
+       "es": "Como una pera."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Τι γεύση έχει το αχλάδι;",
+       "es": "¿Qué tal está la pera?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Το αχλάδι είναι πολύ νόστιμο.",
+       "es": "La pera está muy buena."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Ποιος πρέπει να μελετήσει;",
+       "es": "¿Quién tiene que estudiar?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Ο μαθητής πρέπει να μελετήσει.",
+       "es": "El alumno tiene que estudiar."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Θέλει να προοδεύσει;",
+       "es": "¿Quiere avanzar?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Ναι, θέλει να προοδεύσει.",
+       "es": "Sí, quiere avanzar."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Μπορεί το παιδί να πάρει το μαχαίρι;",
+       "es": "¿Puede coger el cuchillo el niño?",
+       "also": [
+        "¿El niño puede coger el cuchillo?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Το παιδί δεν πρέπει να πάρει το μαχαίρι, γιατί το μαχαίρι είναι κοφτερό.",
+       "es": "El niño no debe coger el cuchillo porque el cuchillo está afilado."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

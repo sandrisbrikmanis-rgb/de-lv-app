@@ -1,0 +1,695 @@
+{
+ "id": "lesson10",
+ "title": "Μάθημα 10",
+ "subtitle": "ser και estar, poder, υγεία, ηλικία και επαγγέλματα",
+ "intro": "Δέκατο μάθημα: ser και estar, poder, τύποι της προστακτικής, υγεία, ηλικία και επαγγέλματα.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Διάλογοι / προτάσεις",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo estoy sano.",
+       "lv": "Είμαι υγιής."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú estás sano.",
+       "lv": "Είσαι υγιής."
+      },
+      {
+       "id": "d.3",
+       "es": "Él está sano.",
+       "lv": "Αυτός είναι υγιής."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella está sana.",
+       "lv": "Αυτή είναι υγιής."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño está sano.",
+       "lv": "Το παιδί είναι υγιές."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros estamos sanos.",
+       "lv": "Εμείς είμαστε υγιείς."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros estáis sanos.",
+       "lv": "Εσείς είστε υγιείς."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos están sanos.",
+       "lv": "Αυτοί είναι υγιείς."
+      },
+      {
+       "id": "d.9",
+       "es": "Yo puedo trabajar.",
+       "lv": "Εγώ μπορώ να δουλέψω."
+      },
+      {
+       "id": "d.10",
+       "es": "Tú puedes trabajar.",
+       "lv": "Εσύ μπορείς να δουλέψεις."
+      },
+      {
+       "id": "d.11",
+       "es": "Él puede trabajar.",
+       "lv": "Αυτός μπορεί να δουλέψει."
+      },
+      {
+       "id": "d.12",
+       "es": "Ella puede trabajar.",
+       "lv": "Αυτή μπορεί να δουλέψει."
+      },
+      {
+       "id": "d.13",
+       "es": "El niño puede trabajar.",
+       "lv": "Το παιδί μπορεί να δουλέψει."
+      },
+      {
+       "id": "d.14",
+       "es": "Nosotros podemos trabajar.",
+       "lv": "Εμείς μπορούμε να δουλέψουμε."
+      },
+      {
+       "id": "d.15",
+       "es": "Vosotros podéis trabajar.",
+       "lv": "Εσείς μπορείτε να δουλέψετε."
+      },
+      {
+       "id": "d.16",
+       "es": "Ellos pueden trabajar.",
+       "lv": "Αυτοί μπορούν να δουλέψουν."
+      },
+      {
+       "id": "d.17",
+       "es": "Óscar, ¡que estés sano!",
+       "lv": "Όσκαρ, να είσαι υγιής!"
+      },
+      {
+       "id": "d.18",
+       "es": "Óscar y Pedro, ¡que estéis sanos!",
+       "lv": "Όσκαρ και Πέδρο, να είστε υγιείς!"
+      },
+      {
+       "id": "d.19",
+       "es": "Señora García, ¡que esté sana!",
+       "lv": "Κυρία Γκαρσία, να είστε υγιής!"
+      },
+      {
+       "id": "d.20",
+       "es": "Soy un niño.",
+       "lv": "Είμαι αγόρι."
+      },
+      {
+       "id": "d.21",
+       "es": "Eres una niña.",
+       "lv": "Είσαι κορίτσι."
+      },
+      {
+       "id": "d.22",
+       "es": "Él es alumno.",
+       "lv": "Αυτός είναι μαθητής."
+      },
+      {
+       "id": "d.23",
+       "es": "Ella es alumna.",
+       "lv": "Αυτή είναι μαθήτρια."
+      },
+      {
+       "id": "d.24",
+       "es": "¿Qué es el profesor? El profesor es un hombre.",
+       "lv": "Τι είναι ο δάσκαλος; Ο δάσκαλος είναι άντρας."
+      },
+      {
+       "id": "d.25",
+       "es": "¿Quién es un hombre? El profesor es un hombre.",
+       "lv": "Ποιος είναι άντρας; Ο δάσκαλος είναι άντρας."
+      },
+      {
+       "id": "d.26",
+       "es": "¿Qué es la profesora? La profesora es una mujer.",
+       "lv": "Τι είναι η δασκάλα; Η δασκάλα είναι γυναίκα."
+      },
+      {
+       "id": "d.27",
+       "es": "¿Quién es una mujer? La profesora es una mujer.",
+       "lv": "Ποια είναι γυναίκα; Η δασκάλα είναι γυναίκα."
+      },
+      {
+       "id": "d.28",
+       "es": "¿Quién está sano? Yo estoy sano. Nosotros estamos sanos.",
+       "lv": "Ποιος είναι υγιής; Εγώ είμαι υγιής. Εμείς είμαστε υγιείς."
+      },
+      {
+       "id": "d.29",
+       "es": "¿Está sano el abuelo? No, el abuelo está enfermo. No puede trabajar.",
+       "lv": "Είναι υγιής ο παππούς; Όχι, ο παππούς είναι άρρωστος. Δεν μπορεί να δουλέψει."
+      },
+      {
+       "id": "d.30",
+       "es": "La abuela está sana. Puede trabajar.",
+       "lv": "Η γιαγιά είναι υγιής. Μπορεί να δουλέψει."
+      },
+      {
+       "id": "d.31",
+       "es": "Luis y Pedro, ¿estáis sanos? Sí, estamos sanos. Podemos estudiar con aplicación.",
+       "lv": "Λουίς και Πέδρο, είστε υγιείς; Ναι, είμαστε υγιείς. Μπορούμε να μελετάμε με επιμέλεια."
+      },
+      {
+       "id": "d.32",
+       "es": "Todos los niños están sanos. Pueden estudiar con aplicación.",
+       "lv": "Όλα τα παιδιά είναι υγιή. Μπορούν να μελετούν με επιμέλεια."
+      },
+      {
+       "id": "d.33",
+       "es": "Adrián, ¿cuántos años tienes? Tengo diez años.",
+       "lv": "Αδριάν, πόσων χρονών είσαι; Είμαι δέκα χρονών."
+      },
+      {
+       "id": "d.34",
+       "es": "¿Cuántos años tiene Ana? Ana tiene ocho años.",
+       "lv": "Πόσων χρονών είναι η Άνα; Η Άνα είναι οχτώ χρονών."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Λεξιλόγιο",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "sano",
+       "lv": "υγιής",
+       "ipa": "ΣΑνο"
+      },
+      {
+       "id": "v.2",
+       "es": "estoy sano",
+       "lv": "είμαι υγιής",
+       "ipa": "εσΤΟΪ ΣΑνο"
+      },
+      {
+       "id": "v.3",
+       "es": "estás",
+       "lv": "εσύ είσαι",
+       "ipa": "εσΤΑΣ"
+      },
+      {
+       "id": "v.4",
+       "es": "estamos",
+       "lv": "εμείς είμαστε",
+       "ipa": "εσΤΑμος"
+      },
+      {
+       "id": "v.5",
+       "es": "estáis",
+       "lv": "εσείς είστε",
+       "ipa": "εσΤΑΪΣ"
+      },
+      {
+       "id": "v.6",
+       "es": "poder",
+       "lv": "μπορώ",
+       "ipa": "ποΔΕΡ"
+      },
+      {
+       "id": "v.7",
+       "es": "puedo",
+       "lv": "εγώ μπορώ",
+       "ipa": "ΠΟΥΕδο"
+      },
+      {
+       "id": "v.8",
+       "es": "puedes",
+       "lv": "εσύ μπορείς",
+       "ipa": "ΠΟΥΕδες"
+      },
+      {
+       "id": "v.9",
+       "es": "puede",
+       "lv": "αυτός μπορεί",
+       "ipa": "ΠΟΥΕδε"
+      },
+      {
+       "id": "v.10",
+       "es": "podemos",
+       "lv": "εμείς μπορούμε",
+       "ipa": "ποΔΕμος"
+      },
+      {
+       "id": "v.11",
+       "es": "podéis",
+       "lv": "εσείς μπορείτε",
+       "ipa": "ποΔΕΪΣ"
+      },
+      {
+       "id": "v.12",
+       "es": "pueden",
+       "lv": "αυτοί μπορούν",
+       "ipa": "ΠΟΥΕδεν"
+      },
+      {
+       "id": "v.13",
+       "es": "¡que estés sano!",
+       "lv": "να είσαι υγιής!",
+       "ipa": "κε εσΤΕΣ ΣΑνο"
+      },
+      {
+       "id": "v.14",
+       "es": "¡que estéis sanos!",
+       "lv": "να είστε υγιείς!",
+       "ipa": "κε εσΤΕΪΣ ΣΑνος"
+      },
+      {
+       "id": "v.15",
+       "es": "¡que esté sano!",
+       "lv": "να είστε υγιής! (ευγενικά)",
+       "ipa": "κε εσΤΕ ΣΑνο"
+      },
+      {
+       "id": "v.16",
+       "es": "el niño",
+       "lv": "το αγόρι· το παιδί",
+       "ipa": "ελ ΝΙνιο"
+      },
+      {
+       "id": "v.17",
+       "es": "el hombre",
+       "lv": "ο άντρας, ο σύζυγος",
+       "ipa": "ελ ΟΜμπρε"
+      },
+      {
+       "id": "v.18",
+       "es": "la mujer",
+       "lv": "η γυναίκα, η σύζυγος",
+       "ipa": "λα μουΧΕΡ"
+      },
+      {
+       "id": "v.19",
+       "es": "el abuelo",
+       "lv": "ο παππούς",
+       "ipa": "ελ αΒΟΥΕλο"
+      },
+      {
+       "id": "v.20",
+       "es": "la abuela",
+       "lv": "η γιαγιά",
+       "ipa": "λα αΒΟΥΕλα"
+      },
+      {
+       "id": "v.21",
+       "es": "enfermo",
+       "lv": "άρρωστος",
+       "ipa": "ενΦΕΡμο"
+      },
+      {
+       "id": "v.22",
+       "es": "aplicado",
+       "lv": "εργατικός",
+       "ipa": "απλιΚΑδο"
+      },
+      {
+       "id": "v.23",
+       "es": "con aplicación",
+       "lv": "επιμελώς",
+       "ipa": "κον απλικαΘΙΟΝ"
+      },
+      {
+       "id": "v.24",
+       "es": "estudiar",
+       "lv": "μελετώ, διαβάζω",
+       "ipa": "εστουΔΙΑΡ"
+      },
+      {
+       "id": "v.25",
+       "es": "viejo",
+       "lv": "ηλικιωμένος, γέρος",
+       "ipa": "ΜΠΙΕχο"
+      },
+      {
+       "id": "v.26",
+       "es": "el año",
+       "lv": "ο χρόνος, το έτος",
+       "ipa": "ελ Ανιο"
+      },
+      {
+       "id": "v.27",
+       "es": "los años",
+       "lv": "τα χρόνια",
+       "ipa": "λος Ανιος"
+      },
+      {
+       "id": "v.28",
+       "es": "¿cuántos años tienes?",
+       "lv": "πόσων χρονών είσαι;",
+       "ipa": "ΚΟΥΑΝ-τος Ανιος ΤΙΕνες"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Προφορά",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Το ισπανικό o ακούγεται πάντα καθαρό και σύντομο, όπως το ελληνικό ο στις λέξεις «όλο», «νερό»: *poder* (ποΔΕΡ), *todo* (ΤΟδο)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Τα ισπανικά φωνήεντα δεν έχουν μάκρος: όλα είναι σύντομα, και στην τονισμένη συλλαβή: *sano* (ΣΑνο), *año* (Ανιο)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Το e προφέρεται πάντα μέτρια ανοιχτό, όπως το ελληνικό ε: *enfermo* (ενΦΕΡμο), *mujer* (μουΧΕΡ)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Η δίφθογγος ue προφέρεται σε μία συλλαβή: *puedo* (ΠΟΥΕδο), *abuelo* (αΒΟΥΕλο)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Γραμματική",
+   "groups": [
+    {
+     "title": "*ser* και *estar*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Στο ελληνικό «είμαι» αντιστοιχούν στα ισπανικά δύο ρήματα. *ser* — τι ή ποιος είναι κάποιος (άνθρωπος, επάγγελμα, μόνιμη ιδιότητα): *Soy un niño. Es alumno.* *estar* — πώς νιώθει ή πού βρίσκεται: *Estoy sano. El abuelo está enfermo.*"
+      }
+     ]
+    },
+    {
+     "title": "*ser* — ενεστώτας",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "yo soy",
+       "lv": "εγώ είμαι"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú eres",
+       "lv": "εσύ είσαι"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella es",
+       "lv": "αυτός / αυτή είναι"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros somos",
+       "lv": "εμείς είμαστε"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros sois",
+       "lv": "εσείς είστε"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas son",
+       "lv": "αυτοί / αυτές είναι"
+      }
+     ],
+     "id": "g-ser"
+    },
+    {
+     "title": "*estar* — ενεστώτας",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "yo estoy",
+       "lv": "εγώ είμαι"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú estás",
+       "lv": "εσύ είσαι"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella está",
+       "lv": "αυτός / αυτή είναι"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros estamos",
+       "lv": "εμείς είμαστε"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros estáis",
+       "lv": "εσείς είστε"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas están",
+       "lv": "αυτοί / αυτές είναι"
+      }
+     ],
+     "id": "g-estar"
+    },
+    {
+     "title": "*ser* — προστακτική",
+     "items": [
+      {
+       "id": "g4.1",
+       "es": "¡sé!, ¡sed!, ¡sea!",
+       "lv": "να είσαι!, να είστε! (σε φίλους), να είστε! (ευγενικά)"
+      },
+      {
+       "id": "g4.2",
+       "lv": "Η ευχή «να είσαι υγιής!» λέγεται στα ισπανικά με *que*: *¡Que estés sano!* Προς το παρόν μάθε αυτόν τον τύπο σαν έτοιμη φράση."
+      }
+     ],
+     "id": "g-imp"
+    },
+    {
+     "title": "*poder* — μπορώ",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "Το *poder* κλίνεται ανώμαλα: στην τονισμένη συλλαβή το o γίνεται ue."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo puedo",
+       "lv": "εγώ μπορώ"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú puedes",
+       "lv": "εσύ μπορείς"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella puede",
+       "lv": "αυτός / αυτή μπορεί"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros podemos",
+       "lv": "εμείς μπορούμε"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros podéis",
+       "lv": "εσείς μπορείτε"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas pueden",
+       "lv": "αυτοί / αυτές μπορούν"
+      }
+     ],
+     "id": "g-poder"
+    },
+    {
+     "title": "Ηλικία",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Την ηλικία τη λέμε στα ισπανικά με το *tener* — «έχω»: *Tengo diez años.* — Είμαι δέκα χρονών (κατά λέξη: έχω δέκα χρόνια). Το *tener* θα το μάθεις ολόκληρο στο μάθημα 11."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Μετάφρασε",
+   "intro": "Πες το στα ισπανικά. Μετά η κάρτα δείχνει την απάντηση.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Είσαι υγιής;",
+       "es": "¿Estás sano?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ναι, είμαι υγιής.",
+       "es": "Sí, estoy sano.",
+       "also": [
+        "Sí, yo estoy sano."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Είναι υγιής ο Πάμπλο;",
+       "es": "¿Está sano Pablo?",
+       "also": [
+        "¿Pablo está sano?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Όχι, ο Πάμπλο δεν είναι υγιής, είναι άρρωστος.",
+       "es": "No, Pablo no está sano, está enfermo."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Μπορεί να δουλέψει;",
+       "es": "¿Puede trabajar?",
+       "also": [
+        "¿Puede él trabajar?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Όχι, δεν μπορεί να δουλέψει.",
+       "es": "No, no puede trabajar."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Είναι ηλικιωμένος ο παππούς;",
+       "es": "¿Es viejo el abuelo?",
+       "also": [
+        "¿El abuelo es viejo?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Ναι, είναι πολύ ηλικιωμένος.",
+       "es": "Sí, es muy viejo."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Ο παππούς και η γιαγιά είναι πολύ ηλικιωμένοι.",
+       "es": "El abuelo y la abuela son muy viejos."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Πόσων χρονών είναι ο Αδριάν;",
+       "es": "¿Cuántos años tiene Adrián?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Ο Αδριάν είναι εννιά χρονών.",
+       "es": "Adrián tiene nueve años."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Ποιος είσαι;",
+       "es": "¿Quién eres?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Είμαι άντρας.",
+       "es": "Soy un hombre."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Είναι δάσκαλος;",
+       "es": "¿Es profesor?",
+       "also": [
+        "¿Él es profesor?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Όχι, είναι εργάτης.",
+       "es": "No, es obrero."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Τι είναι ο δάσκαλος;",
+       "es": "¿Qué es el profesor?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Ο δάσκαλος είναι άντρας.",
+       "es": "El profesor es un hombre."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Τι είναι η δασκάλα;",
+       "es": "¿Qué es la profesora?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Η δασκάλα είναι γυναίκα.",
+       "es": "La profesora es una mujer."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Ποιος μπορεί να δουλέψει;",
+       "es": "¿Quién puede trabajar?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Όλοι μπορούμε να δουλέψουμε.",
+       "es": "Todos podemos trabajar."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

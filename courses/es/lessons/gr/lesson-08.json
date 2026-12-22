@@ -1,0 +1,793 @@
+{
+ "id": "lesson8",
+ "title": "Μάθημα 8",
+ "subtitle": "Αυτοπαθή ρήματα, e → i / ie και a πριν από πρόσωπα",
+ "intro": "Όγδοο μάθημα: αυτοπαθή ρήματα, e → i και e → ie, το a πριν από πρόσωπα και επαγγέλματα.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Διάλογοι / προτάσεις",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "El profesor viene. Todos los alumnos se levantan y saludan al profesor. Dicen: «¡Buenos días, señor profesor!».",
+       "lv": "Ο δάσκαλος έρχεται. Όλοι οι μαθητές σηκώνονται και χαιρετούν τον δάσκαλο. Λένε: «Καλημέρα, κύριε δάσκαλε!»"
+      },
+      {
+       "id": "d.2",
+       "es": "El profesor saluda a los alumnos y dice: «Niños, ¡sentaos!».",
+       "lv": "Ο δάσκαλος χαιρετάει τους μαθητές και λέει: «Παιδιά, καθίστε!»"
+      },
+      {
+       "id": "d.3",
+       "es": "Los alumnos se sientan y cogen los libros y los cuadernos.",
+       "lv": "Οι μαθητές κάθονται και παίρνουν τα βιβλία και τα τετράδια."
+      },
+      {
+       "id": "d.4",
+       "es": "El profesor pregunta a los alumnos, pero Pablo habla muy bajo.",
+       "lv": "Ο δάσκαλος ρωτάει τους μαθητές, αλλά ο Πάμπλο μιλάει πολύ σιγά."
+      },
+      {
+       "id": "d.5",
+       "es": "El profesor dice: «Pablo, ¡no hables bajo, habla alto!».",
+       "lv": "Ο δάσκαλος λέει: «Πάμπλο, μη μιλάς σιγά, μίλα δυνατά!»"
+      },
+      {
+       "id": "d.6",
+       "es": "Ahora Pablo habla alto, todos los alumnos hablan alto.",
+       "lv": "Τώρα ο Πάμπλο μιλάει δυνατά, όλοι οι μαθητές μιλούν δυνατά."
+      },
+      {
+       "id": "d.7",
+       "es": "El profesor dice: «Luis, ¡coge el libro y lee!».",
+       "lv": "Ο δάσκαλος λέει: «Λουίς, πάρε το βιβλίο και διάβασε!»"
+      },
+      {
+       "id": "d.8",
+       "es": "Luis no lee bien, lee mal.",
+       "lv": "Ο Λουίς δεν διαβάζει καλά, διαβάζει άσχημα."
+      },
+      {
+       "id": "d.9",
+       "es": "Dos alumnos no leen en voz alta. Leen en voz baja.",
+       "lv": "Δύο μαθητές δεν διαβάζουν δυνατά. Διαβάζουν σιγά."
+      },
+      {
+       "id": "d.10",
+       "es": "El profesor dice: «¡Leed en voz alta y claro!».",
+       "lv": "Ο δάσκαλος λέει: «Διαβάστε δυνατά και καθαρά!»"
+      },
+      {
+       "id": "d.11",
+       "es": "Ahora todos los alumnos leen en voz alta y claro.",
+       "lv": "Τώρα όλοι οι μαθητές διαβάζουν δυνατά και καθαρά."
+      },
+      {
+       "id": "d.12",
+       "es": "Después los alumnos escriben.",
+       "lv": "Μετά οι μαθητές γράφουν."
+      },
+      {
+       "id": "d.13",
+       "es": "Por fin el profesor cuenta una historia y los alumnos escuchan.",
+       "lv": "Επιτέλους ο δάσκαλος διηγείται μια ιστορία και οι μαθητές ακούν."
+      },
+      {
+       "id": "d.14",
+       "es": "Es el obrero. Son dos obreros.",
+       "lv": "Είναι ο εργάτης. Είναι δύο εργάτες."
+      },
+      {
+       "id": "d.15",
+       "es": "Es el molinero. Son tres molineros.",
+       "lv": "Είναι ο μυλωνάς. Είναι τρεις μυλωνάδες."
+      },
+      {
+       "id": "d.16",
+       "es": "Es el carpintero. Son algunos carpinteros.",
+       "lv": "Είναι ο ξυλουργός. Είναι μερικοί ξυλουργοί."
+      },
+      {
+       "id": "d.17",
+       "es": "Es el panadero. Son muchos panaderos.",
+       "lv": "Είναι ο φούρναρης. Είναι πολλοί φουρνάρηδες."
+      },
+      {
+       "id": "d.18",
+       "es": "Es el sastre. Son los sastres.",
+       "lv": "Είναι ο ράφτης. Είναι οι ράφτες."
+      },
+      {
+       "id": "d.19",
+       "es": "Es el jardinero. Son los jardineros.",
+       "lv": "Είναι ο κηπουρός. Είναι οι κηπουροί."
+      },
+      {
+       "id": "d.20",
+       "es": "Es un zapatero. Son zapateros.",
+       "lv": "Είναι ένας τσαγκάρης. Είναι τσαγκάρηδες."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Λεξιλόγιο",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "todos",
+       "lv": "όλοι",
+       "ipa": "ΤΟδος"
+      },
+      {
+       "id": "v.2",
+       "es": "levantarse",
+       "lv": "σηκώνομαι",
+       "ipa": "λεβαν-ΤΑΡσε"
+      },
+      {
+       "id": "v.3",
+       "es": "se levantan",
+       "lv": "αυτοί σηκώνονται",
+       "ipa": "σε λεΒΑΝ-ταν"
+      },
+      {
+       "id": "v.4",
+       "es": "saludar",
+       "lv": "χαιρετώ",
+       "ipa": "σαλουΔΑΡ"
+      },
+      {
+       "id": "v.5",
+       "es": "buenos días",
+       "lv": "καλημέρα",
+       "ipa": "ΜΠΟΥΕνος ΝΤΙας"
+      },
+      {
+       "id": "v.6",
+       "es": "bueno",
+       "lv": "καλός",
+       "ipa": "ΜΠΟΥΕνο"
+      },
+      {
+       "id": "v.7",
+       "es": "la mañana",
+       "lv": "το πρωί",
+       "ipa": "λα μαΝΙΑνα"
+      },
+      {
+       "id": "v.8",
+       "es": "el señor",
+       "lv": "ο κύριος",
+       "ipa": "ελ σεΝΙΟΡ"
+      },
+      {
+       "id": "v.9",
+       "es": "los niños",
+       "lv": "τα παιδιά",
+       "ipa": "λος ΝΙνιος"
+      },
+      {
+       "id": "v.10",
+       "es": "¡sentaos!",
+       "lv": "καθίστε!",
+       "ipa": "σεν-ΤΑος"
+      },
+      {
+       "id": "v.11",
+       "es": "se sientan",
+       "lv": "αυτοί κάθονται",
+       "ipa": "σε ΣΙΕΝ-ταν"
+      },
+      {
+       "id": "v.12",
+       "es": "decir",
+       "lv": "λέω",
+       "ipa": "ντεΘΙΡ"
+      },
+      {
+       "id": "v.13",
+       "es": "dice",
+       "lv": "λέει",
+       "ipa": "ΝΤΙθε"
+      },
+      {
+       "id": "v.14",
+       "es": "hablar",
+       "lv": "μιλώ",
+       "ipa": "αΒΛΑΡ"
+      },
+      {
+       "id": "v.15",
+       "es": "habla",
+       "lv": "αυτός μιλά",
+       "ipa": "Αβλα"
+      },
+      {
+       "id": "v.16",
+       "es": "muy",
+       "lv": "πολύ",
+       "ipa": "μουι"
+      },
+      {
+       "id": "v.17",
+       "es": "en voz baja",
+       "lv": "σιγά",
+       "ipa": "εν μποθ ΜΠΑχα"
+      },
+      {
+       "id": "v.18",
+       "es": "en voz alta",
+       "lv": "δυνατά",
+       "ipa": "εν μποθ ΑΛτα"
+      },
+      {
+       "id": "v.19",
+       "es": "ahora",
+       "lv": "τώρα",
+       "ipa": "αΟρα"
+      },
+      {
+       "id": "v.20",
+       "es": "leer",
+       "lv": "διαβάζω",
+       "ipa": "λεΕΡ"
+      },
+      {
+       "id": "v.21",
+       "es": "¡lee!",
+       "lv": "διάβασε!",
+       "ipa": "ΛΕε"
+      },
+      {
+       "id": "v.22",
+       "es": "claro",
+       "lv": "καθαρά, κατανοητά",
+       "ipa": "ΚΛΑρο"
+      },
+      {
+       "id": "v.23",
+       "es": "escribir",
+       "lv": "γράφω",
+       "ipa": "εσκριΒΙΡ"
+      },
+      {
+       "id": "v.24",
+       "es": "por fin",
+       "lv": "επιτέλους",
+       "ipa": "πορ φιν"
+      },
+      {
+       "id": "v.25",
+       "es": "contar",
+       "lv": "διηγούμαι· επίσης μετρώ",
+       "ipa": "κον-ΤΑΡ"
+      },
+      {
+       "id": "v.26",
+       "es": "la historia",
+       "lv": "η ιστορία",
+       "ipa": "λα ισΤΟΡια"
+      },
+      {
+       "id": "v.27",
+       "es": "escuchar",
+       "lv": "ακούω προσεκτικά",
+       "ipa": "εσκουΤΣΑΡ"
+      },
+      {
+       "id": "v.28",
+       "es": "escuchan",
+       "lv": "αυτοί ακούν",
+       "ipa": "εσΚΟΥτσαν"
+      },
+      {
+       "id": "v.29",
+       "es": "muchos",
+       "lv": "πολλοί",
+       "ipa": "ΜΟΥτσος"
+      },
+      {
+       "id": "v.30",
+       "es": "el obrero",
+       "lv": "ο εργάτης",
+       "ipa": "ελ οΒΡΕρο"
+      },
+      {
+       "id": "v.31",
+       "es": "el molinero",
+       "lv": "ο μυλωνάς",
+       "ipa": "ελ μολιΝΕρο"
+      },
+      {
+       "id": "v.32",
+       "es": "el carpintero",
+       "lv": "ο ξυλουργός",
+       "ipa": "ελ καρπιν-ΤΕρο"
+      },
+      {
+       "id": "v.33",
+       "es": "el panadero",
+       "lv": "ο φούρναρης",
+       "ipa": "ελ παναΔΕρο"
+      },
+      {
+       "id": "v.34",
+       "es": "el sastre",
+       "lv": "ο ράφτης",
+       "ipa": "ελ ΣΑΣτρε"
+      },
+      {
+       "id": "v.35",
+       "es": "el jardinero",
+       "lv": "ο κηπουρός",
+       "ipa": "ελ χαρδιΝΕρο"
+      },
+      {
+       "id": "v.36",
+       "es": "el zapatero",
+       "lv": "ο τσαγκάρης",
+       "ipa": "ελ θαπαΤΕρο"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Προφορά",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Τα γράμματα ll και y πριν από φωνήεν ακούγονται σχεδόν όπως το γι στη λέξη «γιαγιά»· στη λέξη *muy* (μουι) το y στο τέλος ακούγεται ι."
+      },
+      {
+       "id": "i.2",
+       "lv": "Το γράμμα h δεν ακούγεται ούτε μέσα στη λέξη: *ahora* (αΟρα)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Το γράμμα c πριν από e και i και το γράμμα z στην Ισπανία προφέρονται θ: *decir* (ντεΘΙΡ), *voz* (μποθ), *zapatero* (θαπαΤΕρο)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Δύο φωνήεντα στη σειρά ανήκουν συνήθως σε δύο συλλαβές: *leer* (λε-ΕΡ), *lee* (ΛΕ-ε)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Γραμματική",
+   "groups": [
+    {
+     "title": "1. e → i και e → ie",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "Σε μερικά ρήματα το e της τονισμένης συλλαβής γίνεται i ή ie. Στους τύπους *nosotros* και *vosotros* ο τόνος πέφτει στην κατάληξη και το e μένει."
+      },
+      {
+       "id": "g1.1",
+       "es": "yo digo",
+       "lv": "εγώ λέω"
+      },
+      {
+       "id": "g1.2",
+       "es": "tú dices",
+       "lv": "εσύ λες"
+      },
+      {
+       "id": "g1.3",
+       "es": "él / ella dice",
+       "lv": "αυτός / αυτή λέει"
+      },
+      {
+       "id": "g1.4",
+       "es": "nosotros decimos",
+       "lv": "εμείς λέμε"
+      },
+      {
+       "id": "g1.5",
+       "es": "vosotros decís",
+       "lv": "εσείς λέτε"
+      },
+      {
+       "id": "g1.6",
+       "es": "ellos / ellas dicen",
+       "lv": "αυτοί / αυτές λένε"
+      },
+      {
+       "id": "g1.7",
+       "lv": "Το *decir* είναι ανώμαλο: *yo digo*. Το ίδιο και με e → ie: *sentarse* — *me siento*, *te sientas* (μάθημα 6)."
+      }
+     ],
+     "id": "g-decir"
+    },
+    {
+     "title": "2. Ρήματα σε -ir",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Τα ρήματα σε -ir έχουν τις καταλήξεις -o, -es, -e, -imos, -ís, -en."
+      },
+      {
+       "id": "g2.1",
+       "es": "yo escribo",
+       "lv": "εγώ γράφω"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú escribes",
+       "lv": "εσύ γράφεις"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella escribe",
+       "lv": "αυτός / αυτή γράφει"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros escribimos",
+       "lv": "εμείς γράφουμε"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros escribís",
+       "lv": "εσείς γράφετε"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas escriben",
+       "lv": "αυτοί / αυτές γράφουν"
+      }
+     ],
+     "id": "g-ir"
+    },
+    {
+     "title": "3. Αυτοπαθή ρήματα",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Στα ελληνικά τέτοια ρήματα έχουν συχνά δική τους κατάληξη: σηκώνω, αλλά σηκώνομαι. Στα ισπανικά προσθέτουμε στο ρήμα *me, te, se, nos, os, se* — όπως και στο *sentarse* στο μάθημα 6."
+      },
+      {
+       "id": "g3.1",
+       "es": "yo me levanto",
+       "lv": "εγώ σηκώνομαι"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú te levantas",
+       "lv": "εσύ σηκώνεσαι"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella se levanta",
+       "lv": "αυτός / αυτή σηκώνεται"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros nos levantamos",
+       "lv": "εμείς σηκωνόμαστε"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros os levantáis",
+       "lv": "εσείς σηκώνεστε"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas se levantan",
+       "lv": "αυτοί / αυτές σηκώνονται"
+      },
+      {
+       "id": "g3.7",
+       "lv": "Στην προστακτική τα *te, os, se* γράφονται μαζί με το ρήμα: *¡siéntate!* (εσύ), *¡sentaos!* (εσείς), *¡siéntese!* (Εσείς, ευγενικά)."
+      }
+     ],
+     "id": "g-refl"
+    },
+    {
+     "title": "4. Προστακτική",
+     "items": [
+      {
+       "id": "g4.1",
+       "es": "¡habla!, ¡lee!, ¡escribe!, ¡di!",
+       "lv": "μίλα!, διάβασε!, γράψε!, πες!"
+      },
+      {
+       "id": "g4.2",
+       "es": "¡hablad!, ¡leed!, ¡escribid!, ¡decid!",
+       "lv": "μιλήστε!, διαβάστε!, γράψτε!, πείτε!"
+      },
+      {
+       "id": "g4.3",
+       "lv": "Η αρνητική προστακτική έχει άλλον τύπο: *¡No hables bajo!* — Μη μιλάς σιγά! Προς το παρόν μάθε αυτόν τον τύπο σαν έτοιμη φράση."
+      }
+     ],
+     "id": "g-pav"
+    },
+    {
+     "title": "5. *contar* — μετρώ και διηγούμαι",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Το *contar* σημαίνει και μετρώ και διηγούμαι: *cuenta los platos* — μετράει τα πιάτα· *cuenta una historia* — διηγείται μια ιστορία."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Άσκηση",
+   "intro": "Πριν από πρόσωπο μπαίνει *a* (*al*, *a la*), πριν από πράγμα μόνο το άρθρο.",
+   "groups": [
+    {
+     "title": "Βάλε *al*, *a la*, *el* ή *la*",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "es": "El niño saluda ... profesor.",
+       "answer": "El niño saluda al profesor."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "es": "El niño saluda ... profesora.",
+       "answer": "El niño saluda a la profesora."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "es": "El niño saluda ... joven.",
+       "answer": "El niño saluda a la joven."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "es": "El niño saluda ... alumno.",
+       "answer": "El niño saluda al alumno."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "es": "El niño saluda ... alumna.",
+       "answer": "El niño saluda a la alumna."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "es": "El alumno coge ... cubo.",
+       "answer": "El alumno coge el cubo."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "es": "El alumno coge ... plato.",
+       "answer": "El alumno coge el plato."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "es": "El alumno coge ... martillo.",
+       "answer": "El alumno coge el martillo."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "es": "El alumno coge ... llave.",
+       "answer": "El alumno coge la llave."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "es": "El alumno coge ... cuenco.",
+       "answer": "El alumno coge el cuenco."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "es": "El alumno coge ... aguja.",
+       "answer": "El alumno coge la aguja."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "es": "El alumno coge ... cuchillo.",
+       "answer": "El alumno coge el cuchillo."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "es": "El alumno coge ... espejo.",
+       "answer": "El alumno coge el espejo."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "es": "El alumno coge ... libro.",
+       "answer": "El alumno coge el libro."
+      },
+      {
+       "id": "f.15",
+       "type": "fill",
+       "es": "El alumno coge ... cuaderno.",
+       "answer": "El alumno coge el cuaderno."
+      },
+      {
+       "id": "f.16",
+       "type": "fill",
+       "es": "El alumno coge ... lápiz.",
+       "answer": "El alumno coge el lápiz."
+      },
+      {
+       "id": "f.17",
+       "type": "fill",
+       "es": "El alumno coge ... bolígrafo.",
+       "answer": "El alumno coge el bolígrafo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Μετάφρασε",
+   "intro": "Πες το στα ισπανικά. Μετά η κάρτα δείχνει την απάντηση.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Χαιρέτησε τον δάσκαλο και τη δασκάλα!",
+       "es": "¡Saluda al profesor y a la profesora!"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ποιον χαιρετάς;",
+       "es": "¿A quién saludas?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Χαιρετάω τη νεαρή.",
+       "es": "Saludo a la joven.",
+       "also": [
+        "Yo saludo a la joven."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Ανοίξτε όλα τα παράθυρα!",
+       "es": "¡Abrid todas las ventanas!"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Ανοίγουμε όλα τα παράθυρα.",
+       "es": "Abrimos todas las ventanas.",
+       "also": [
+        "Nosotros abrimos todas las ventanas."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Άνοιξες το παράθυρο;",
+       "es": "¿Has abierto la ventana?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Όχι, δεν άνοιξα το παράθυρο.",
+       "es": "No, no he abierto la ventana."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Όλοι οι μαθητές κάθονται.",
+       "es": "Todos los alumnos se sientan."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Πάμπλο, κάθισε!",
+       "es": "Pablo, ¡siéntate!"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Παιδιά, καθίστε!",
+       "es": "Niños, ¡sentaos!"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Μη μιλάς σιγά!",
+       "es": "¡No hables bajo!",
+       "also": [
+        "¡No hables en voz baja!"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Πώς μιλάει;",
+       "es": "¿Cómo habla?",
+       "also": [
+        "¿Cómo habla él?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Όλοι οι μαθητές μιλούν δυνατά.",
+       "es": "Todos los alumnos hablan alto.",
+       "also": [
+        "Todos los alumnos hablan en voz alta."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Ποιος διαβάζει δυνατά;",
+       "es": "¿Quién lee en voz alta?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Η μαθήτρια διαβάζει δυνατά και καθαρά.",
+       "es": "La alumna lee en voz alta y claro."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Διάβασε καλά!",
+       "es": "¡Lee bien!"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Διαβάστε καλά!",
+       "es": "¡Leed bien!"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Ο Λουίς γράφει καλά, αλλά η Άνα γράφει άσχημα.",
+       "es": "Luis escribe bien, pero Ana escribe mal."
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Κυρία Γκαρσία, παρακαλώ, τραγουδήστε ένα τραγούδι!",
+       "es": "Señora García, ¡cante una canción, por favor!"
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Κύριε δάσκαλε, παρακαλώ, καθίστε!",
+       "es": "Señor profesor, ¡siéntese, por favor!"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

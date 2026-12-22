@@ -1,0 +1,715 @@
+{
+ "id": "lesson12",
+ "title": "Μάθημα 12",
+ "subtitle": "Βαθμοί σύγκρισης, que / como, ηλικία, επίθετα και χρώματα",
+ "intro": "Δωδέκατο μάθημα: βαθμοί σύγκρισης, que και como, ηλικία, επίθετα και χρώματα.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Διάλογοι / προτάσεις",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Cómo te llamas? Me llamo Luis Hoyos.",
+       "lv": "Πώς σε λένε; Με λένε Λουίς Όγιος."
+      },
+      {
+       "id": "d.2",
+       "es": "¿Cuántos hermanos tienes, Luis? Tengo un hermano.",
+       "lv": "Πόσους αδελφούς έχεις, Λουίς; Έχω έναν αδελφό."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Cómo se llama? Se llama Mario.",
+       "lv": "Πώς τον λένε; Τον λένε Μάριο."
+      },
+      {
+       "id": "d.4",
+       "es": "¿Es alto Mario? No, es más bajo que yo.",
+       "lv": "Είναι ψηλός ο Μάριο; Όχι, είναι κοντύτερος από μένα."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Cuántos años tienes? Tengo doce años.",
+       "lv": "Πόσων χρονών είσαι; Είμαι δώδεκα χρονών."
+      },
+      {
+       "id": "d.6",
+       "es": "¿Cuántos años tiene Mario? Mario tiene diez años.",
+       "lv": "Πόσων χρονών είναι ο Μάριο; Ο Μάριο είναι δέκα χρονών."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Cuántas hermanas tienes? Tengo dos hermanas.",
+       "lv": "Πόσες αδελφές έχεις; Έχω δύο αδελφές."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Cómo se llaman? Se llaman Isabel e Inés.",
+       "lv": "Πώς τις λένε; Τις λένε Ισαμπέλ και Ινές."
+      },
+      {
+       "id": "d.9",
+       "es": "Inés es mayor que yo; tiene trece años.",
+       "lv": "Η Ινές είναι μεγαλύτερη από μένα· είναι δεκατριών χρονών."
+      },
+      {
+       "id": "d.10",
+       "es": "Tiene la misma edad que mi primo.",
+       "lv": "Έχει την ίδια ηλικία με τον ξάδελφό μου."
+      },
+      {
+       "id": "d.11",
+       "es": "¿Quién es el mayor? La abuela es la mayor.",
+       "lv": "Ποιος είναι ο μεγαλύτερος απ’ όλους; Η γιαγιά είναι η μεγαλύτερη απ’ όλους."
+      },
+      {
+       "id": "d.12",
+       "es": "¿Quién es mayor, la profesora o el profesor?",
+       "lv": "Ποιος είναι μεγαλύτερος, η δασκάλα ή ο δάσκαλος;"
+      },
+      {
+       "id": "d.13",
+       "es": "La profesora tiene la misma edad que el profesor.",
+       "lv": "Η δασκάλα έχει την ίδια ηλικία με τον δάσκαλο."
+      },
+      {
+       "id": "d.14",
+       "es": "¿Quién es la menor? Isabel es la menor.",
+       "lv": "Ποια είναι η μικρότερη απ’ όλους; Η Ισαμπέλ είναι η μικρότερη."
+      },
+      {
+       "id": "d.15",
+       "es": "El hermano es perezoso, pero la hermana es aplicada.",
+       "lv": "Ο αδελφός είναι τεμπέλης, αλλά η αδελφή είναι εργατική."
+      },
+      {
+       "id": "d.16",
+       "es": "El alumno es bajo, pero el profesor es alto.",
+       "lv": "Ο μαθητής είναι κοντός, αλλά ο δάσκαλος είναι ψηλός."
+      },
+      {
+       "id": "d.17",
+       "es": "La alumna es joven, pero la profesora es mayor.",
+       "lv": "Η μαθήτρια είναι νέα, αλλά η δασκάλα είναι ηλικιωμένη."
+      },
+      {
+       "id": "d.18",
+       "es": "El hijo está sano, pero la hija está enferma.",
+       "lv": "Ο γιος είναι υγιής, αλλά η κόρη είναι άρρωστη."
+      },
+      {
+       "id": "d.19",
+       "es": "El bolígrafo es azul, el lápiz es marrón.",
+       "lv": "Το στιλό είναι μπλε, το μολύβι είναι καφέ."
+      },
+      {
+       "id": "d.20",
+       "es": "La regla es amarilla, la goma de borrar es gris.",
+       "lv": "Ο χάρακας είναι κίτρινος, η γόμα είναι γκρίζα."
+      },
+      {
+       "id": "d.21",
+       "es": "El árbol es verde, la flor es roja.",
+       "lv": "Το δέντρο είναι πράσινο, το λουλούδι είναι κόκκινο."
+      },
+      {
+       "id": "d.22",
+       "es": "La tinta es negra, la tiza es blanca.",
+       "lv": "Το μελάνι είναι μαύρο, η κιμωλία είναι άσπρη."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Λεξιλόγιο",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "llamarse",
+       "lv": "λέγομαι, ονομάζομαι",
+       "ipa": "γιαΜΑΡσε"
+      },
+      {
+       "id": "v.2",
+       "es": "¿cómo te llamas?",
+       "lv": "πώς σε λένε;",
+       "ipa": "ΚΟμο τε ΓΙΑμας"
+      },
+      {
+       "id": "v.3",
+       "es": "me llamo",
+       "lv": "με λένε",
+       "ipa": "με ΓΙΑμο"
+      },
+      {
+       "id": "v.4",
+       "es": "el hoyo",
+       "lv": "ο λάκκος",
+       "ipa": "ελ Ογιο"
+      },
+      {
+       "id": "v.5",
+       "es": "¿cuántos?, ¿cuántas?",
+       "lv": "πόσοι;, πόσες;",
+       "ipa": "ΚΟΥΑΝ-τος, ΚΟΥΑΝ-τας"
+      },
+      {
+       "id": "v.6",
+       "es": "alto",
+       "lv": "ψηλός (στο ανάστημα)",
+       "ipa": "ΑΛτο"
+      },
+      {
+       "id": "v.7",
+       "es": "bajo",
+       "lv": "κοντός (στο ανάστημα)",
+       "ipa": "ΜΠΑχο"
+      },
+      {
+       "id": "v.8",
+       "es": "más bajo que yo",
+       "lv": "κοντύτερος από μένα",
+       "ipa": "μας ΜΠΑχο κε γιο"
+      },
+      {
+       "id": "v.9",
+       "es": "mayor",
+       "lv": "μεγαλύτερος (στην ηλικία)",
+       "ipa": "μαΓΙΟΡ"
+      },
+      {
+       "id": "v.10",
+       "es": "joven",
+       "lv": "νέος",
+       "ipa": "ΧΟβεν"
+      },
+      {
+       "id": "v.11",
+       "es": "menor",
+       "lv": "μικρότερος (στην ηλικία)",
+       "ipa": "μεΝΟΡ"
+      },
+      {
+       "id": "v.12",
+       "es": "la misma edad que",
+       "lv": "την ίδια ηλικία με",
+       "ipa": "λα ΜΙΣμα εΔΑΔ κε"
+      },
+      {
+       "id": "v.13",
+       "es": "mi",
+       "lv": "μου (δικός μου, δική μου)",
+       "ipa": "μι"
+      },
+      {
+       "id": "v.14",
+       "es": "el primo",
+       "lv": "ο ξάδελφος",
+       "ipa": "ελ ΠΡΙμο"
+      },
+      {
+       "id": "v.15",
+       "es": "el mayor, la mayor",
+       "lv": "ο μεγαλύτερος, η μεγαλύτερη απ’ όλους",
+       "ipa": "ελ μαΓΙΟΡ, λα μαΓΙΟΡ"
+      },
+      {
+       "id": "v.16",
+       "es": "el menor, la menor",
+       "lv": "ο μικρότερος, η μικρότερη απ’ όλους",
+       "ipa": "ελ μεΝΟΡ, λα μεΝΟΡ"
+      },
+      {
+       "id": "v.17",
+       "es": "perezoso",
+       "lv": "τεμπέλης",
+       "ipa": "περεΘΟσο"
+      },
+      {
+       "id": "v.18",
+       "es": "aplicado",
+       "lv": "εργατικός",
+       "ipa": "απλιΚΑδο"
+      },
+      {
+       "id": "v.19",
+       "es": "azul",
+       "lv": "μπλε",
+       "ipa": "αΘΟΥΛ"
+      },
+      {
+       "id": "v.20",
+       "es": "marrón",
+       "lv": "καφέ",
+       "ipa": "μαΡΡΟΝ"
+      },
+      {
+       "id": "v.21",
+       "es": "amarillo",
+       "lv": "κίτρινος",
+       "ipa": "αμαΡΙγιο"
+      },
+      {
+       "id": "v.22",
+       "es": "la regla",
+       "lv": "ο χάρακας",
+       "ipa": "λα ΡΡΕγλα"
+      },
+      {
+       "id": "v.23",
+       "es": "gris",
+       "lv": "γκρίζος",
+       "ipa": "γκρις"
+      },
+      {
+       "id": "v.24",
+       "es": "el árbol",
+       "lv": "το δέντρο",
+       "ipa": "ελ ΑΡβολ"
+      },
+      {
+       "id": "v.25",
+       "es": "verde",
+       "lv": "πράσινος",
+       "ipa": "ΜΠΕΡδε"
+      },
+      {
+       "id": "v.26",
+       "es": "la flor",
+       "lv": "το λουλούδι",
+       "ipa": "λα φλορ"
+      },
+      {
+       "id": "v.27",
+       "es": "rojo",
+       "lv": "κόκκινος",
+       "ipa": "ΡΡοχο"
+      },
+      {
+       "id": "v.28",
+       "es": "la tinta",
+       "lv": "το μελάνι",
+       "ipa": "λα ΤΙΝ-τα"
+      },
+      {
+       "id": "v.29",
+       "es": "la tiza",
+       "lv": "η κιμωλία",
+       "ipa": "λα ΤΙθα"
+      },
+      {
+       "id": "v.30",
+       "es": "blanco",
+       "lv": "άσπρος",
+       "ipa": "ΜΠΛΑΝ-κο"
+      },
+      {
+       "id": "v.31",
+       "es": "negro",
+       "lv": "μαύρος",
+       "ipa": "ΝΕγρο"
+      },
+      {
+       "id": "v.32",
+       "es": "el hijo, la hija",
+       "lv": "ο γιος, η κόρη",
+       "ipa": "ελ Ιχο, λα Ιχα"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Προφορά",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Τα γράμματα ll προφέρονται σχεδόν όπως το γι στη λέξη «γιαγιά»: *llamarse* (γιαΜΑΡσε), *amarillo* (αμαΡΙγιο)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Το γράμμα r στην αρχή της λέξης και το rr προφέρονται με πολλά χτυπήματα της γλώσσας: *rojo* (ΡΡοχο), *marrón* (μαΡΡΟΝ)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Το γράμμα y πριν από φωνήεν ακούγεται γι: *mayor* (μαΓΙΟΡ), *hoyo* (Ογιο)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Γραμματική",
+   "groups": [
+    {
+     "title": "Συγκριτικός βαθμός",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Ο συγκριτικός σχηματίζεται με το *más* (πιο, περισσότερο) ή το *menos* (λιγότερο) πριν από το επίθετο. Η σύγκριση γίνεται με το *que* (από, παρά)."
+      },
+      {
+       "id": "g1.2",
+       "es": "alto — más alto",
+       "lv": "ψηλός — ψηλότερος"
+      },
+      {
+       "id": "g1.3",
+       "es": "bajo — más bajo",
+       "lv": "κοντός — κοντύτερος"
+      },
+      {
+       "id": "g1.4",
+       "es": "Mario es más bajo que yo.",
+       "lv": "Ο Μάριο είναι κοντύτερος από μένα."
+      }
+     ]
+    },
+    {
+     "title": "Ισότητα: *tan ... como*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Την ισότητα την εκφράζουμε με το *tan ... como* (τόσο ... όσο). Για την ηλικία λέμε *la misma edad que* ή *tantos años como*."
+      },
+      {
+       "id": "g2.2",
+       "es": "Inés es tan alta como mi primo.",
+       "lv": "Η Ινές είναι τόσο ψηλή όσο και ο ξάδελφός μου."
+      },
+      {
+       "id": "g2.3",
+       "es": "Inés tiene la misma edad que mi primo.",
+       "lv": "Η Ινές έχει την ίδια ηλικία με τον ξάδελφό μου."
+      }
+     ]
+    },
+    {
+     "title": "Υπερθετικός βαθμός",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Ο υπερθετικός σχηματίζεται με το οριστικό άρθρο και το *más*, όπως στα ελληνικά «ο πιο ψηλός»: *el más alto, la más alta*."
+      },
+      {
+       "id": "g3.2",
+       "es": "Isabel es la más joven.",
+       "lv": "Η Ισαμπέλ είναι η πιο νέα."
+      },
+      {
+       "id": "g3.3",
+       "es": "La abuela es la mayor.",
+       "lv": "Η γιαγιά είναι η μεγαλύτερη απ’ όλους."
+      }
+     ]
+    },
+    {
+     "title": "Ηλικία: *mayor* και *menor*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Για την ηλικία των ανθρώπων λέμε συνήθως *mayor* (μεγαλύτερος) και *menor* (μικρότερος), όχι *más viejo*."
+      },
+      {
+       "id": "g4.2",
+       "es": "Inés es mayor que yo.",
+       "lv": "Η Ινές είναι μεγαλύτερη από μένα."
+      }
+     ]
+    },
+    {
+     "title": "Ανώμαλοι βαθμοί σύγκρισης",
+     "items": [
+      {
+       "id": "g5.1",
+       "es": "bueno — mejor — el mejor",
+       "lv": "καλός — καλύτερος — ο καλύτερος"
+      },
+      {
+       "id": "g5.2",
+       "es": "malo — peor — el peor",
+       "lv": "κακός — χειρότερος — ο χειρότερος"
+      },
+      {
+       "id": "g5.3",
+       "es": "grande — mayor — el mayor",
+       "lv": "μεγάλος — μεγαλύτερος — ο μεγαλύτερος (και στην ηλικία)"
+      },
+      {
+       "id": "g5.4",
+       "es": "pequeño — menor — el menor",
+       "lv": "μικρός — μικρότερος — ο μικρότερος (και στην ηλικία)"
+      },
+      {
+       "id": "g5.5",
+       "es": "mucho — más — el que más",
+       "lv": "πολύ — περισσότερο — περισσότερο απ’ όλους"
+      },
+      {
+       "id": "g5.6",
+       "es": "poco — menos — el que menos",
+       "lv": "λίγο — λιγότερο — λιγότερο απ’ όλους"
+      }
+     ],
+     "id": "g-irr"
+    },
+    {
+     "title": "Χρώματα",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Τα χρώματα είναι επίθετα και συμφωνούν με το ουσιαστικό: *la flor es roja, el árbol es verde*. Οι λέξεις που τελειώνουν σε -e ή σε σύμφωνο (verde, azul, gris, marrón) δεν αλλάζουν στο γένος."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Μετάφρασε",
+   "intro": "Πες το στα ισπανικά. Μετά η κάρτα δείχνει την απάντηση.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Ποιος είναι μεγαλύτερος, εσύ ή εγώ;",
+       "es": "¿Quién es mayor, tú o yo?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Εσύ είσαι μεγαλύτερος από μένα.",
+       "es": "Eres mayor que yo.",
+       "also": [
+        "Tú eres mayor que yo."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Ποιος είναι ο μεγαλύτερος απ’ όλους;",
+       "es": "¿Quién es el mayor?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Ο Πάμπλο είναι ο μεγαλύτερος απ’ όλους.",
+       "es": "Pablo es el mayor."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Πώς σε λένε;",
+       "es": "¿Cómo te llamas?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Με λένε Χαβιέρ.",
+       "es": "Me llamo Javier."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Πώς τον λένε;",
+       "es": "¿Cómo se llama?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Τον λένε Χουάν.",
+       "es": "Se llama Juan."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Πώς σας λένε;",
+       "es": "¿Cómo se llama usted?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Πόσων χρονών είστε;",
+       "es": "¿Cuántos años tiene usted?",
+       "also": [
+        "¿Cuántos años tiene?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Είμαι 20 χρονών.",
+       "es": "Tengo veinte años.",
+       "also": [
+        "Tengo 20 años."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Είναι ψηλός ο Μάριο;",
+       "es": "¿Es alto Mario?",
+       "also": [
+        "¿Mario es alto?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Όχι, ο Μάριο δεν είναι ψηλός, ο Ροδόλφο είναι ψηλότερος.",
+       "es": "No, Mario no es alto, Rodolfo es más alto."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Ποιος είναι ο ψηλότερος απ’ όλους;",
+       "es": "¿Quién es el más alto?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Ο Πέδρο είναι ο ψηλότερος απ’ όλους.",
+       "es": "Pedro es el más alto."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Πόσων χρονών είναι η μητέρα;",
+       "es": "¿Cuántos años tiene la madre?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Η μητέρα έχει την ίδια ηλικία με τον πατέρα.",
+       "es": "La madre tiene la misma edad que el padre."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Πόσες αδελφές έχεις;",
+       "es": "¿Cuántas hermanas tienes?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Έχω τρεις αδελφές.",
+       "es": "Tengo tres hermanas."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Πώς τις λένε;",
+       "es": "¿Cómo se llaman?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Τις λένε Ισαμπέλ, Μάρτα και Άλμα.",
+       "es": "Se llaman Isabel, Marta y Alma."
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Πόσους αδελφούς έχετε;",
+       "es": "¿Cuántos hermanos tiene usted?"
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Έχω έναν αδελφό.",
+       "es": "Tengo un hermano."
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Τι χρώμα έχει το μελάνι;",
+       "es": "¿De qué color es la tinta?",
+       "also": [
+        "¿Cómo es la tinta?"
+       ]
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "Είναι μαύρο.",
+       "es": "Es negra."
+      },
+      {
+       "id": "t.26",
+       "type": "translate",
+       "lv": "Τι χρώμα έχει η κιμωλία;",
+       "es": "¿De qué color es la tiza?",
+       "also": [
+        "¿Cómo es la tiza?"
+       ]
+      },
+      {
+       "id": "t.27",
+       "type": "translate",
+       "lv": "Είναι άσπρη.",
+       "es": "Es blanca."
+      },
+      {
+       "id": "t.28",
+       "type": "translate",
+       "lv": "Τι χρώμα έχουν τα λουλούδια;",
+       "es": "¿De qué color son las flores?",
+       "also": [
+        "¿Cómo son las flores?"
+       ]
+      },
+      {
+       "id": "t.29",
+       "type": "translate",
+       "lv": "Είναι μπλε, κόκκινα, κίτρινα και άσπρα.",
+       "es": "Son azules, rojas, amarillas y blancas."
+      },
+      {
+       "id": "t.30",
+       "type": "translate",
+       "lv": "Είναι υγιής ο αδελφός;",
+       "es": "¿Está sano el hermano?",
+       "also": [
+        "¿El hermano está sano?"
+       ]
+      },
+      {
+       "id": "t.31",
+       "type": "translate",
+       "lv": "Ναι, ο αδελφός είναι υγιής, αλλά η αδελφή είναι άρρωστη.",
+       "es": "Sí, el hermano está sano, pero la hermana está enferma."
+      },
+      {
+       "id": "t.32",
+       "type": "translate",
+       "lv": "Είστε ευτυχισμένοι;",
+       "es": "¿Sois felices?",
+       "also": [
+        "¿Son ustedes felices?"
+       ]
+      },
+      {
+       "id": "t.33",
+       "type": "translate",
+       "lv": "Ναι, είμαστε ευτυχισμένοι, γιατί είμαστε υγιείς.",
+       "es": "Sí, somos felices porque estamos sanos."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

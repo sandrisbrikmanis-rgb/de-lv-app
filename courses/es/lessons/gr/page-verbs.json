@@ -1,0 +1,516 @@
+{
+ "id": "pageVerbs",
+ "title": "Τα βασικά για τα ρήματα",
+ "subtitle": "-ar, -er, -ir· ρήματα των μαθημάτων 1 και 2",
+ "intro": "Τα ρήματα των μαθημάτων 1 και 2 και οι τύποι τους στον ενεστώτα.",
+ "sections": [
+  {
+   "key": "grupas",
+   "title": "Τρεις ομάδες",
+   "groups": [
+    {
+     "title": "Καταλήξεις",
+     "items": [
+      {
+       "id": "r.0",
+       "lv": "Ο βασικός τύπος του ισπανικού ρήματος τελειώνει σε -ar, -er ή -ir. Στον ενεστώτα η κατάληξη αλλάζει ανάλογα με το ποιος κάνει κάτι."
+      },
+      {
+       "id": "r.1",
+       "es": "cant- + -o, -as, -a, -amos, -áis, -an",
+       "lv": "cantar — τραγουδώ",
+       "rule": "-ar"
+      },
+      {
+       "id": "r.2",
+       "es": "respond- + -o, -es, -e, -emos, -éis, -en",
+       "lv": "responder — απαντώ",
+       "rule": "-er"
+      },
+      {
+       "id": "r.3",
+       "es": "viv- + -o, -es, -e, -imos, -ís, -en",
+       "lv": "vivir — ζω",
+       "rule": "-ir"
+      },
+      {
+       "id": "r.4",
+       "lv": "Μερικά ρήματα που χρησιμοποιούνται συχνά έχουν ανώμαλους τύπους: *venir*, *ir*, *estar*, *hacer*, *jugar*. Αυτούς πρέπει να τους μάθεις."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l1",
+   "title": "Ρήματα του μαθήματος 1",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v1.1",
+       "es": "venir",
+       "lv": "έρχομαι"
+      },
+      {
+       "id": "v1.2",
+       "es": "ir",
+       "lv": "πηγαίνω"
+      },
+      {
+       "id": "v1.3",
+       "es": "estar de pie",
+       "lv": "στέκομαι"
+      },
+      {
+       "id": "v1.4",
+       "es": "cantar",
+       "lv": "τραγουδώ"
+      }
+     ]
+    },
+    {
+     "title": "*venir*",
+     "items": [
+      {
+       "id": "venir.1",
+       "es": "yo vengo",
+       "lv": "εγώ έρχομαι"
+      },
+      {
+       "id": "venir.2",
+       "es": "tú vienes",
+       "lv": "εσύ έρχεσαι"
+      },
+      {
+       "id": "venir.3",
+       "es": "él / ella viene",
+       "lv": "αυτός / αυτή έρχεται"
+      },
+      {
+       "id": "venir.4",
+       "es": "nosotros venimos",
+       "lv": "εμείς ερχόμαστε"
+      },
+      {
+       "id": "venir.5",
+       "es": "vosotros venís",
+       "lv": "εσείς έρχεστε"
+      },
+      {
+       "id": "venir.6",
+       "es": "ellos / ellas vienen",
+       "lv": "αυτοί / αυτές έρχονται"
+      }
+     ],
+     "id": "g-venir"
+    },
+    {
+     "title": "*ir*",
+     "items": [
+      {
+       "id": "ir.1",
+       "es": "yo voy",
+       "lv": "εγώ πηγαίνω"
+      },
+      {
+       "id": "ir.2",
+       "es": "tú vas",
+       "lv": "εσύ πηγαίνεις"
+      },
+      {
+       "id": "ir.3",
+       "es": "él / ella va",
+       "lv": "αυτός / αυτή πηγαίνει"
+      },
+      {
+       "id": "ir.4",
+       "es": "nosotros vamos",
+       "lv": "εμείς πηγαίνουμε"
+      },
+      {
+       "id": "ir.5",
+       "es": "vosotros vais",
+       "lv": "εσείς πηγαίνετε"
+      },
+      {
+       "id": "ir.6",
+       "es": "ellos / ellas van",
+       "lv": "αυτοί / αυτές πηγαίνουν"
+      }
+     ],
+     "id": "g-ir"
+    },
+    {
+     "title": "*estar de pie*",
+     "items": [
+      {
+       "id": "estar.1",
+       "es": "yo estoy de pie",
+       "lv": "εγώ στέκομαι"
+      },
+      {
+       "id": "estar.2",
+       "es": "tú estás de pie",
+       "lv": "εσύ στέκεσαι"
+      },
+      {
+       "id": "estar.3",
+       "es": "él / ella está de pie",
+       "lv": "αυτός / αυτή στέκεται"
+      },
+      {
+       "id": "estar.4",
+       "es": "nosotros estamos de pie",
+       "lv": "εμείς στεκόμαστε"
+      },
+      {
+       "id": "estar.5",
+       "es": "vosotros estáis de pie",
+       "lv": "εσείς στέκεστε"
+      },
+      {
+       "id": "estar.6",
+       "es": "ellos / ellas están de pie",
+       "lv": "αυτοί / αυτές στέκονται"
+      }
+     ],
+     "id": "g-estar"
+    },
+    {
+     "title": "*cantar*",
+     "items": [
+      {
+       "id": "cantar.1",
+       "es": "yo canto",
+       "lv": "εγώ τραγουδώ"
+      },
+      {
+       "id": "cantar.2",
+       "es": "tú cantas",
+       "lv": "εσύ τραγουδάς"
+      },
+      {
+       "id": "cantar.3",
+       "es": "él / ella canta",
+       "lv": "αυτός / αυτή τραγουδάει"
+      },
+      {
+       "id": "cantar.4",
+       "es": "nosotros cantamos",
+       "lv": "εμείς τραγουδάμε"
+      },
+      {
+       "id": "cantar.5",
+       "es": "vosotros cantáis",
+       "lv": "εσείς τραγουδάτε"
+      },
+      {
+       "id": "cantar.6",
+       "es": "ellos / ellas cantan",
+       "lv": "αυτοί / αυτές τραγουδούν"
+      }
+     ],
+     "id": "g-cantar"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Ρήματα του μαθήματος 2",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v2.1",
+       "es": "jugar",
+       "lv": "παίζω"
+      },
+      {
+       "id": "v2.2",
+       "es": "trabajar",
+       "lv": "δουλεύω"
+      },
+      {
+       "id": "v2.3",
+       "es": "preguntar",
+       "lv": "ρωτώ"
+      },
+      {
+       "id": "v2.4",
+       "es": "responder",
+       "lv": "απαντώ"
+      },
+      {
+       "id": "v2.5",
+       "es": "hacer cuentas",
+       "lv": "κάνω πράξεις (αριθμητική)"
+      },
+      {
+       "id": "v2.6",
+       "es": "dibujar",
+       "lv": "ζωγραφίζω"
+      },
+      {
+       "id": "v2.7",
+       "es": "hacer",
+       "lv": "κάνω"
+      }
+     ]
+    },
+    {
+     "title": "*jugar*",
+     "items": [
+      {
+       "id": "jugar.1",
+       "es": "yo juego",
+       "lv": "εγώ παίζω"
+      },
+      {
+       "id": "jugar.2",
+       "es": "tú juegas",
+       "lv": "εσύ παίζεις"
+      },
+      {
+       "id": "jugar.3",
+       "es": "él / ella juega",
+       "lv": "αυτός / αυτή παίζει"
+      },
+      {
+       "id": "jugar.4",
+       "es": "nosotros jugamos",
+       "lv": "εμείς παίζουμε"
+      },
+      {
+       "id": "jugar.5",
+       "es": "vosotros jugáis",
+       "lv": "εσείς παίζετε"
+      },
+      {
+       "id": "jugar.6",
+       "es": "ellos / ellas juegan",
+       "lv": "αυτοί / αυτές παίζουν"
+      }
+     ],
+     "id": "g-jugar"
+    },
+    {
+     "title": "*trabajar*",
+     "items": [
+      {
+       "id": "trabajar.1",
+       "es": "yo trabajo",
+       "lv": "εγώ δουλεύω"
+      },
+      {
+       "id": "trabajar.2",
+       "es": "tú trabajas",
+       "lv": "εσύ δουλεύεις"
+      },
+      {
+       "id": "trabajar.3",
+       "es": "él / ella trabaja",
+       "lv": "αυτός / αυτή δουλεύει"
+      },
+      {
+       "id": "trabajar.4",
+       "es": "nosotros trabajamos",
+       "lv": "εμείς δουλεύουμε"
+      },
+      {
+       "id": "trabajar.5",
+       "es": "vosotros trabajáis",
+       "lv": "εσείς δουλεύετε"
+      },
+      {
+       "id": "trabajar.6",
+       "es": "ellos / ellas trabajan",
+       "lv": "αυτοί / αυτές δουλεύουν"
+      }
+     ],
+     "id": "g-trabajar"
+    },
+    {
+     "title": "*preguntar*",
+     "items": [
+      {
+       "id": "preguntar.1",
+       "es": "yo pregunto",
+       "lv": "εγώ ρωτώ"
+      },
+      {
+       "id": "preguntar.2",
+       "es": "tú preguntas",
+       "lv": "εσύ ρωτάς"
+      },
+      {
+       "id": "preguntar.3",
+       "es": "él / ella pregunta",
+       "lv": "αυτός / αυτή ρωτάει"
+      },
+      {
+       "id": "preguntar.4",
+       "es": "nosotros preguntamos",
+       "lv": "εμείς ρωτάμε"
+      },
+      {
+       "id": "preguntar.5",
+       "es": "vosotros preguntáis",
+       "lv": "εσείς ρωτάτε"
+      },
+      {
+       "id": "preguntar.6",
+       "es": "ellos / ellas preguntan",
+       "lv": "αυτοί / αυτές ρωτούν"
+      }
+     ],
+     "id": "g-preguntar"
+    },
+    {
+     "title": "*responder*",
+     "items": [
+      {
+       "id": "responder.1",
+       "es": "yo respondo",
+       "lv": "εγώ απαντώ"
+      },
+      {
+       "id": "responder.2",
+       "es": "tú respondes",
+       "lv": "εσύ απαντάς"
+      },
+      {
+       "id": "responder.3",
+       "es": "él / ella responde",
+       "lv": "αυτός / αυτή απαντάει"
+      },
+      {
+       "id": "responder.4",
+       "es": "nosotros respondemos",
+       "lv": "εμείς απαντάμε"
+      },
+      {
+       "id": "responder.5",
+       "es": "vosotros respondéis",
+       "lv": "εσείς απαντάτε"
+      },
+      {
+       "id": "responder.6",
+       "es": "ellos / ellas responden",
+       "lv": "αυτοί / αυτές απαντούν"
+      }
+     ],
+     "id": "g-responder"
+    },
+    {
+     "title": "*hacer cuentas*",
+     "items": [
+      {
+       "id": "cuentas.1",
+       "es": "yo hago cuentas",
+       "lv": "εγώ κάνω πράξεις"
+      },
+      {
+       "id": "cuentas.2",
+       "es": "tú haces cuentas",
+       "lv": "εσύ κάνεις πράξεις"
+      },
+      {
+       "id": "cuentas.3",
+       "es": "él / ella hace cuentas",
+       "lv": "αυτός / αυτή κάνει πράξεις"
+      },
+      {
+       "id": "cuentas.4",
+       "es": "nosotros hacemos cuentas",
+       "lv": "εμείς κάνουμε πράξεις"
+      },
+      {
+       "id": "cuentas.5",
+       "es": "vosotros hacéis cuentas",
+       "lv": "εσείς κάνετε πράξεις"
+      },
+      {
+       "id": "cuentas.6",
+       "es": "ellos / ellas hacen cuentas",
+       "lv": "αυτοί / αυτές κάνουν πράξεις"
+      }
+     ],
+     "id": "g-cuentas"
+    },
+    {
+     "title": "*dibujar*",
+     "items": [
+      {
+       "id": "dibujar.1",
+       "es": "yo dibujo",
+       "lv": "εγώ ζωγραφίζω"
+      },
+      {
+       "id": "dibujar.2",
+       "es": "tú dibujas",
+       "lv": "εσύ ζωγραφίζεις"
+      },
+      {
+       "id": "dibujar.3",
+       "es": "él / ella dibuja",
+       "lv": "αυτός / αυτή ζωγραφίζει"
+      },
+      {
+       "id": "dibujar.4",
+       "es": "nosotros dibujamos",
+       "lv": "εμείς ζωγραφίζουμε"
+      },
+      {
+       "id": "dibujar.5",
+       "es": "vosotros dibujáis",
+       "lv": "εσείς ζωγραφίζετε"
+      },
+      {
+       "id": "dibujar.6",
+       "es": "ellos / ellas dibujan",
+       "lv": "αυτοί / αυτές ζωγραφίζουν"
+      }
+     ],
+     "id": "g-dibujar"
+    },
+    {
+     "title": "*hacer*",
+     "items": [
+      {
+       "id": "hacer.1",
+       "es": "yo hago",
+       "lv": "εγώ κάνω"
+      },
+      {
+       "id": "hacer.2",
+       "es": "tú haces",
+       "lv": "εσύ κάνεις"
+      },
+      {
+       "id": "hacer.3",
+       "es": "él / ella hace",
+       "lv": "αυτός / αυτή κάνει"
+      },
+      {
+       "id": "hacer.4",
+       "es": "nosotros hacemos",
+       "lv": "εμείς κάνουμε"
+      },
+      {
+       "id": "hacer.5",
+       "es": "vosotros hacéis",
+       "lv": "εσείς κάνετε"
+      },
+      {
+       "id": "hacer.6",
+       "es": "ellos / ellas hacen",
+       "lv": "αυτοί / αυτές κάνουν"
+      }
+     ],
+     "id": "g-hacer"
+    }
+   ]
+  }
+ ]
+}

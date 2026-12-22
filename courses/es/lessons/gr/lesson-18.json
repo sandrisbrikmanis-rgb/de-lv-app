@@ -1,0 +1,796 @@
+{
+ "id": "lesson18",
+ "title": "Μάθημα 18",
+ "subtitle": "¿adónde? / ¿dónde?, a / en / sobre",
+ "intro": "Δέκατο όγδοο μάθημα: ¿adónde? (προς τα πού;) και ¿dónde? (πού;), οι προθέσεις a, en, sobre και junto a.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Κείμενο / Ανάγνωση",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Adónde vas?",
+       "lv": "Πού πηγαίνεις;"
+      },
+      {
+       "id": "d.2",
+       "es": "Voy a la mesa.",
+       "lv": "Πηγαίνω στο τραπέζι."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Dónde estás?",
+       "lv": "Πού στέκεσαι;"
+      },
+      {
+       "id": "d.4",
+       "es": "Estoy de pie junto a la mesa.",
+       "lv": "Στέκομαι δίπλα στο τραπέζι."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Qué llevas?",
+       "lv": "Τι κουβαλάς;"
+      },
+      {
+       "id": "d.6",
+       "es": "Llevo una cesta con manzanas.",
+       "lv": "Κουβαλάω ένα καλάθι με μήλα."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Dónde pones la cesta?",
+       "lv": "Πού βάζεις το καλάθι;"
+      },
+      {
+       "id": "d.8",
+       "es": "Pongo la cesta en el banco.",
+       "lv": "Βάζω το καλάθι πάνω στον πάγκο."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Dónde está la cesta?",
+       "lv": "Πού βρίσκεται το καλάθι;"
+      },
+      {
+       "id": "d.10",
+       "es": "La cesta está en el banco.",
+       "lv": "Το καλάθι βρίσκεται πάνω στον πάγκο."
+      },
+      {
+       "id": "d.11",
+       "es": "En el suelo hay una cesta pequeña.",
+       "lv": "Στο πάτωμα υπάρχει ένα καλαθάκι."
+      },
+      {
+       "id": "d.12",
+       "es": "¿Dónde pones diez manzanas?",
+       "lv": "Πού βάζεις δέκα μήλα;"
+      },
+      {
+       "id": "d.13",
+       "es": "Pongo diez manzanas en la cesta pequeña.",
+       "lv": "Βάζω δέκα μήλα μέσα στο καλαθάκι."
+      },
+      {
+       "id": "d.14",
+       "es": "¿Dónde están las manzanas?",
+       "lv": "Πού είναι τα μήλα;"
+      },
+      {
+       "id": "d.15",
+       "es": "Las manzanas están en la cesta pequeña.",
+       "lv": "Τα μήλα είναι μέσα στο καλαθάκι."
+      },
+      {
+       "id": "d.16",
+       "es": "En el suelo hay un cubo con agua.",
+       "lv": "Στο πάτωμα υπάρχει ένας κουβάς με νερό."
+      },
+      {
+       "id": "d.17",
+       "es": "¡Echa el agua en la jarra!",
+       "lv": "Ρίξε το νερό στην κανάτα!"
+      },
+      {
+       "id": "d.18",
+       "es": "¿Dónde echas el agua?",
+       "lv": "Πού ρίχνεις το νερό;"
+      },
+      {
+       "id": "d.19",
+       "es": "Echo el agua en la jarra.",
+       "lv": "Ρίχνω το νερό στην κανάτα."
+      },
+      {
+       "id": "d.20",
+       "es": "¿Dónde está el agua ahora?",
+       "lv": "Πού είναι τώρα το νερό;"
+      },
+      {
+       "id": "d.21",
+       "es": "El agua está ahora en la jarra.",
+       "lv": "Το νερό είναι τώρα μέσα στην κανάτα."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Λεξιλόγιο",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "¿adónde?",
+       "lv": "πού; (προς τα πού;)",
+       "ipa": "αΔΟΝντε"
+      },
+      {
+       "id": "v.2",
+       "es": "¿dónde?",
+       "lv": "πού;",
+       "ipa": "ΝΤΟΝντε"
+      },
+      {
+       "id": "v.3",
+       "es": "llevar",
+       "lv": "κουβαλώ",
+       "ipa": "γιεΒΑΡ"
+      },
+      {
+       "id": "v.4",
+       "es": "yo llevo",
+       "lv": "εγώ κουβαλώ",
+       "ipa": "γιο ΓΙΕβο"
+      },
+      {
+       "id": "v.5",
+       "es": "tú llevas",
+       "lv": "εσύ κουβαλάς",
+       "ipa": "του ΓΙΕβας"
+      },
+      {
+       "id": "v.6",
+       "es": "él / ella lleva",
+       "lv": "αυτός / αυτή κουβαλάει",
+       "ipa": "ελ / Εγια ΓΙΕβα"
+      },
+      {
+       "id": "v.7",
+       "es": "la cesta",
+       "lv": "το καλάθι",
+       "ipa": "λα ΘΕΣτα"
+      },
+      {
+       "id": "v.8",
+       "es": "las cestas",
+       "lv": "τα καλάθια",
+       "ipa": "λας ΘΕΣτας"
+      },
+      {
+       "id": "v.9",
+       "es": "la cesta pequeña",
+       "lv": "το καλαθάκι",
+       "ipa": "λα ΘΕΣτα πεΚΕνια"
+      },
+      {
+       "id": "v.10",
+       "es": "poner",
+       "lv": "βάζω, τοποθετώ",
+       "ipa": "ποΝΕΡ"
+      },
+      {
+       "id": "v.11",
+       "es": "yo pongo",
+       "lv": "εγώ βάζω",
+       "ipa": "γιο ΠΟΝγκο"
+      },
+      {
+       "id": "v.12",
+       "es": "meter",
+       "lv": "βάζω μέσα",
+       "ipa": "μεΤΕΡ"
+      },
+      {
+       "id": "v.13",
+       "es": "el agua",
+       "lv": "το νερό",
+       "ipa": "ελ Αγουα"
+      },
+      {
+       "id": "v.14",
+       "es": "echar",
+       "lv": "χύνω, ρίχνω (υγρό)",
+       "ipa": "εΤΣΑΡ"
+      },
+      {
+       "id": "v.15",
+       "es": "la jarra",
+       "lv": "η κανάτα",
+       "ipa": "λα ΧΑρρα"
+      },
+      {
+       "id": "v.16",
+       "es": "las jarras",
+       "lv": "οι κανάτες",
+       "ipa": "λας ΧΑρρας"
+      },
+      {
+       "id": "v.17",
+       "es": "ahora",
+       "lv": "τώρα",
+       "ipa": "αΟρα"
+      },
+      {
+       "id": "v.18",
+       "es": "junto a",
+       "lv": "δίπλα σε, κοντά σε",
+       "ipa": "ΧΟΥΝ-το α"
+      },
+      {
+       "id": "v.19",
+       "es": "en",
+       "lv": "σε, μέσα σε, πάνω σε",
+       "ipa": "εν"
+      },
+      {
+       "id": "v.20",
+       "es": "sobre",
+       "lv": "πάνω σε",
+       "ipa": "ΣΟβρε"
+      },
+      {
+       "id": "v.21",
+       "es": "a",
+       "lv": "σε, προς (κατεύθυνση)",
+       "ipa": "α"
+      },
+      {
+       "id": "v.22",
+       "es": "la mesa",
+       "lv": "το τραπέζι",
+       "ipa": "λα ΜΕσα"
+      },
+      {
+       "id": "v.23",
+       "es": "el banco",
+       "lv": "ο πάγκος, το παγκάκι",
+       "ipa": "ελ ΜΠΑΝ-κο"
+      },
+      {
+       "id": "v.24",
+       "es": "el suelo",
+       "lv": "το πάτωμα",
+       "ipa": "ελ ΣΟΥΕλο"
+      },
+      {
+       "id": "v.25",
+       "es": "el cubo",
+       "lv": "ο κουβάς",
+       "ipa": "ελ ΚΟΥβο"
+      },
+      {
+       "id": "v.26",
+       "es": "la mochila",
+       "lv": "η σάκα (του σχολείου)",
+       "ipa": "λα μοΤΣΙλα"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Γραμματική",
+   "groups": [
+    {
+     "title": "*¿adónde?* και *¿dónde?*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Στα ελληνικά λέμε και στις δύο περιπτώσεις «πού;» και «σε»: πηγαίνω στο δάσος, είμαι στο δάσος. Στα ισπανικά η πρόθεση αλλάζει: για την κατεύθυνση *a*, για τη θέση *en*."
+      }
+     ],
+     "id": "g-ad"
+    },
+    {
+     "title": "Προς τα πού; — *¿adónde?* → *a*",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Αν η πράξη δείχνει κατεύθυνση (πηγαίνω, έρχομαι, τρέχω κάπου), ρωτάμε *¿adónde?* και χρησιμοποιούμε *a* (*a* + *el* = *al*)."
+      },
+      {
+       "id": "g2.1",
+       "es": "Voy a la mesa.",
+       "lv": "Πηγαίνω στο τραπέζι."
+      },
+      {
+       "id": "g2.2",
+       "es": "Los niños van al bosque.",
+       "lv": "Τα παιδιά πηγαίνουν στο δάσος."
+      },
+      {
+       "id": "g2.3",
+       "es": "La granjera va a la cocina.",
+       "lv": "Η αγρότισσα πηγαίνει στην κουζίνα."
+      }
+     ],
+     "id": "g-a"
+    },
+    {
+     "title": "Πού; — *¿dónde?* → *en*",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Αν η πράξη δείχνει τη θέση, ρωτάμε *¿dónde?* και χρησιμοποιούμε *en*. Το *en* σημαίνει και «πάνω σε» και «μέσα σε»."
+      },
+      {
+       "id": "g3.1",
+       "es": "La cesta está en el banco.",
+       "lv": "Το καλάθι βρίσκεται πάνω στον πάγκο."
+      },
+      {
+       "id": "g3.2",
+       "es": "Las manzanas están en la cesta pequeña.",
+       "lv": "Τα μήλα είναι μέσα στο καλαθάκι."
+      },
+      {
+       "id": "g3.3",
+       "es": "El agua está en la jarra.",
+       "lv": "Το νερό είναι μέσα στην κανάτα."
+      }
+     ],
+     "id": "g-en"
+    },
+    {
+     "title": "Βάζω, βάζω μέσα, ρίχνω — επίσης *en*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Μετά τα *poner* (βάζω), *meter* (βάζω μέσα) και *echar* (ρίχνω) λέμε στα ισπανικά *en* και ρωτάμε *¿dónde?*, αν και υπάρχει κίνηση προς κάποιο σημείο."
+      },
+      {
+       "id": "g4.2",
+       "es": "Pongo la cesta en el banco.",
+       "lv": "Βάζω το καλάθι πάνω στον πάγκο."
+      },
+      {
+       "id": "g4.3",
+       "es": "Echo el agua en la jarra.",
+       "lv": "Ρίχνω το νερό μέσα στην κανάτα."
+      },
+      {
+       "id": "g4.4",
+       "es": "Meto los cuadernos en la mochila.",
+       "lv": "Βάζω τα τετράδια μέσα στη σάκα."
+      }
+     ],
+     "id": "g-poner"
+    },
+    {
+     "title": "*junto a* και *sobre*",
+     "items": [
+      {
+       "id": "g5.1",
+       "es": "junto a la mesa",
+       "lv": "δίπλα στο τραπέζι"
+      },
+      {
+       "id": "g5.2",
+       "es": "junto al árbol",
+       "lv": "δίπλα στο δέντρο"
+      },
+      {
+       "id": "g5.3",
+       "es": "sobre el armario",
+       "lv": "πάνω στην ντουλάπα"
+      },
+      {
+       "id": "g5.4",
+       "lv": "Το *sobre* το χρησιμοποιούμε όταν πρέπει να πούμε καθαρά ότι κάτι είναι από πάνω: το *en el armario* μπορεί να σημαίνει και «μέσα στην ντουλάπα»."
+      }
+     ],
+     "id": "g-junto"
+    },
+    {
+     "title": "Ρήματα με *¿adónde?*",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "Αυτά τα ρήματα δείχνουν συχνά κατεύθυνση: μετά από αυτά έρχεται *a*."
+      },
+      {
+       "id": "g6.1",
+       "es": "ir",
+       "lv": "πηγαίνω"
+      },
+      {
+       "id": "g6.2",
+       "es": "venir",
+       "lv": "έρχομαι"
+      },
+      {
+       "id": "g6.3",
+       "es": "correr",
+       "lv": "τρέχω"
+      },
+      {
+       "id": "g6.4",
+       "es": "volar",
+       "lv": "πετώ"
+      },
+      {
+       "id": "g6.5",
+       "es": "saltar",
+       "lv": "πηδώ"
+      },
+      {
+       "id": "g6.6",
+       "es": "subir",
+       "lv": "ανεβαίνω"
+      }
+     ],
+     "id": "g-virz"
+    },
+    {
+     "title": "Ρήματα με *¿dónde?*",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Αυτά τα ρήματα δείχνουν συχνά θέση: μετά από αυτά έρχεται *en*."
+      },
+      {
+       "id": "g7.1",
+       "es": "estar",
+       "lv": "είμαι, βρίσκομαι"
+      },
+      {
+       "id": "g7.2",
+       "es": "trabajar",
+       "lv": "δουλεύω"
+      },
+      {
+       "id": "g7.3",
+       "es": "vivir",
+       "lv": "ζω"
+      },
+      {
+       "id": "g7.4",
+       "es": "estar sentado",
+       "lv": "κάθομαι"
+      },
+      {
+       "id": "g7.5",
+       "es": "jugar",
+       "lv": "παίζω"
+      },
+      {
+       "id": "g7.6",
+       "es": "buscar",
+       "lv": "ψάχνω"
+      }
+     ],
+     "id": "g-vieta"
+    },
+    {
+     "title": "*el agua*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Το *agua* είναι λέξη θηλυκού γένους, αλλά στον ενικό παίρνει μπροστά *el*, γιατί αρχίζει με τονισμένο a (βλ. τη σελίδα «Άρθρα»). Στον πληθυντικό — *las aguas*."
+      }
+     ],
+     "id": "g-agua"
+    },
+    {
+     "title": "Λέξεις για υλικά",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Οι λέξεις για υλικά (νερό, γάλα κ.λπ.) χρησιμοποιούνται συνήθως χωρίς άρθρο."
+      },
+      {
+       "id": "g9.2",
+       "es": "Bebo leche.",
+       "lv": "Πίνω γάλα."
+      },
+      {
+       "id": "g9.3",
+       "es": "En el cubo hay agua.",
+       "lv": "Στον κουβά έχει νερό."
+      },
+      {
+       "id": "g9.4",
+       "lv": "Αν μιλάμε για συγκεκριμένη ποσότητα του υλικού, βάζουμε άρθρο."
+      },
+      {
+       "id": "g9.5",
+       "es": "Echo el agua en la jarra.",
+       "lv": "Ρίχνω το νερό στην κανάτα."
+      }
+     ],
+     "id": "g-viela"
+    },
+    {
+     "title": "*en* + θέση στα ελληνικά",
+     "items": [
+      {
+       "id": "g10.1",
+       "lv": "Το *en* + θέση αντιστοιχεί στα ελληνικά συνήθως στο «σε»: στον, στην, στο."
+      },
+      {
+       "id": "g10.2",
+       "es": "en el cubo",
+       "lv": "στον κουβά"
+      },
+      {
+       "id": "g10.3",
+       "es": "en la habitación",
+       "lv": "στο δωμάτιο"
+      }
+     ],
+     "id": "g-lok"
+    },
+    {
+     "title": "*poner* και *llevar*",
+     "items": [
+      {
+       "id": "g11.0",
+       "lv": "Στο πρώτο πρόσωπο το *poner* γίνεται *pongo*, οι υπόλοιποι τύποι είναι ομαλοί. Το *llevar* κλίνεται όπως το *cantar*."
+      },
+      {
+       "id": "g11.1",
+       "es": "yo pongo",
+       "lv": "εγώ βάζω"
+      },
+      {
+       "id": "g11.2",
+       "es": "tú pones",
+       "lv": "εσύ βάζεις"
+      },
+      {
+       "id": "g11.3",
+       "es": "él / ella pone",
+       "lv": "αυτός / αυτή βάζει"
+      },
+      {
+       "id": "g11.4",
+       "es": "nosotros ponemos",
+       "lv": "εμείς βάζουμε"
+      },
+      {
+       "id": "g11.5",
+       "es": "vosotros ponéis",
+       "lv": "εσείς βάζετε"
+      },
+      {
+       "id": "g11.6",
+       "es": "ellos / ellas ponen",
+       "lv": "αυτοί / αυτές βάζουν"
+      }
+     ],
+     "id": "g-pongo"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Προφορά",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Στη λέξη *¿adónde?* τονίζεται η δεύτερη συλλαβή: αΔΟΝντε."
+      },
+      {
+       "id": "i.2",
+       "lv": "Τα γράμματα ll προφέρονται γι: *llevar* (γιεΒΑΡ)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Τα γράμματα ch ακούγονται σαν παχύ τσ: *echar* (εΤΣΑΡ), *mochila* (μοΤΣΙλα)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Το γράμμα j προφέρεται χ: *jarra* (ΧΑρρα), *junto* (ΧΟΥΝ-το)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Το γράμμα h δεν προφέρεται: *ahora* (αΟρα)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Άσκηση",
+   "intro": "Προς τα πού; — *a* (*al*), πού; — *en*. Απάντησε στην ερώτηση.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "¿Adónde va la niña? (el bosque, el jardín, el prado, el patio) → La niña va al bosque, al jardín, al prado, al patio.",
+       "lv": "ερώτηση → απάντηση"
+      },
+      {
+       "id": "u.2",
+       "es": "¿Dónde juega? (el bosque, el jardín, el prado, el patio) → Juega en el bosque, en el jardín, en el prado, en el patio.",
+       "lv": "ερώτηση → απάντηση"
+      },
+      {
+       "id": "u.3",
+       "es": "¿Adónde va la granjera? (la cocina, la habitación, la sala, el sótano) → La granjera va a la cocina, a la habitación, a la sala, al sótano.",
+       "lv": "ερώτηση → απάντηση"
+      },
+      {
+       "id": "u.4",
+       "es": "¿Dónde trabaja? (la cocina, la habitación, la sala, el sótano) → Trabaja en la cocina, en la habitación, en la sala, en el sótano.",
+       "lv": "ερώτηση → απάντηση"
+      },
+      {
+       "id": "u.5",
+       "es": "¿Dónde pones el plato? (el banco, la silla, la mesa, el alféizar) → Pongo el plato en el banco, en la silla, en la mesa, en el alféizar.",
+       "lv": "ερώτηση → απάντηση"
+      },
+      {
+       "id": "u.6",
+       "es": "¿Dónde está el plato? (el banco, la silla, la mesa, el alféizar) → El plato está en el banco, en la silla, en la mesa, en el alféizar.",
+       "lv": "ερώτηση → απάντηση"
+      },
+      {
+       "id": "u.7",
+       "es": "¿Adónde va el hombre? (esta ventana, aquella mesa, la pared, el árbol) → El hombre va a esta ventana, a aquella mesa, a la pared, al árbol.",
+       "lv": "ερώτηση → απάντηση"
+      },
+      {
+       "id": "u.8",
+       "es": "¿Dónde está el hombre? (esta ventana, aquella mesa, la pared, el árbol) → El hombre está junto a esta ventana, junto a aquella mesa, junto a la pared, junto al árbol.",
+       "lv": "ερώτηση → απάντηση"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Μετάφρασε",
+   "intro": "Πες το στα ισπανικά. Μετά η κάρτα δείχνει την απάντηση.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Πού έρχεται ο επιστάτης;",
+       "es": "¿Adónde viene el conserje?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Έρχεται στο δωμάτιο.",
+       "es": "Viene a la habitación."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Πού δουλεύει;",
+       "es": "¿Dónde trabaja?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Δουλεύει στο δωμάτιο.",
+       "es": "Trabaja en la habitación."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Ο άντρας βάζει τον πάγκο δίπλα στο παράθυρο.",
+       "es": "El hombre pone el banco junto a la ventana."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Ο πάγκος βρίσκεται δίπλα στο παράθυρο.",
+       "es": "El banco está junto a la ventana."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Τα παιδιά πηγαίνουν στο δάσος.",
+       "es": "Los niños van al bosque."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Μαζεύουν μούρα στο δάσος.",
+       "es": "Recogen bayas en el bosque.",
+       "also": [
+        "En el bosque recogen bayas."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Βρίσκουν πολλά μούρα στο δάσος.",
+       "es": "Encuentran muchas bayas en el bosque.",
+       "also": [
+        "En el bosque encuentran muchas bayas."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Η μητέρα βάζει το καλάθι πάνω στην ντουλάπα.",
+       "es": "La madre pone la cesta sobre el armario."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Το καλάθι βρίσκεται πάνω στην ντουλάπα.",
+       "es": "La cesta está sobre el armario."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Ο μαθητής βάζει τα τετράδια μέσα στη σάκα.",
+       "es": "El alumno mete los cuadernos en la mochila."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Πού είναι τα τετράδια;",
+       "es": "¿Dónde están los cuadernos?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Τα τετράδια είναι τώρα μέσα στη σάκα.",
+       "es": "Los cuadernos están ahora en la mochila.",
+       "also": [
+        "Ahora los cuadernos están en la mochila."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Πού πηγαίνει ο δάσκαλος;",
+       "es": "¿Adónde va el profesor?"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Πηγαίνει στην τάξη.",
+       "es": "Va al aula.",
+       "also": [
+        "Va a clase."
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Πού κάθεται ο δάσκαλος;",
+       "es": "¿Dónde está sentado el profesor?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Ο δάσκαλος κάθεται στην τάξη.",
+       "es": "El profesor está sentado en el aula."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

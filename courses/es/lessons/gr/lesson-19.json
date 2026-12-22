@@ -1,0 +1,875 @@
+{
+ "id": "lesson19",
+ "title": "Μάθημα 19",
+ "subtitle": "delante de, detrás de, debajo de, encima de, al lado de, entre",
+ "intro": "Δέκατο ένατο μάθημα: delante de, detrás de, debajo de, encima de, al lado de και entre — προς τα πού; και πού;",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Κείμενο / Ανάγνωση",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Adónde va la mujer?",
+       "lv": "Πού πηγαίνει η γυναίκα;"
+      },
+      {
+       "id": "d.2",
+       "es": "Se pone delante del espejo.",
+       "lv": "Πηγαίνει μπροστά στον καθρέφτη."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Dónde está?",
+       "lv": "Πού στέκεται;"
+      },
+      {
+       "id": "d.4",
+       "es": "Está delante del espejo.",
+       "lv": "Στέκεται μπροστά στον καθρέφτη."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Adónde lanza el niño la pelota?",
+       "lv": "Πού πετάει το παιδί την μπάλα;"
+      },
+      {
+       "id": "d.6",
+       "es": "Lanza la pelota detrás del armario.",
+       "lv": "Πετάει την μπάλα πίσω από την ντουλάπα."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Dónde está la pelota?",
+       "lv": "Πού βρίσκεται η μπάλα;"
+      },
+      {
+       "id": "d.8",
+       "es": "La pelota está detrás del armario.",
+       "lv": "Η μπάλα βρίσκεται πίσω από την ντουλάπα."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Dónde pone el niño el cubo?",
+       "lv": "Πού βάζει το αγόρι τον κουβά;"
+      },
+      {
+       "id": "d.10",
+       "es": "Pone el cubo debajo del banco.",
+       "lv": "Βάζει τον κουβά κάτω από τον πάγκο."
+      },
+      {
+       "id": "d.11",
+       "es": "¿Dónde está el cubo?",
+       "lv": "Πού βρίσκεται ο κουβάς;"
+      },
+      {
+       "id": "d.12",
+       "es": "El cubo está debajo del banco.",
+       "lv": "Ο κουβάς βρίσκεται κάτω από τον πάγκο."
+      },
+      {
+       "id": "d.13",
+       "es": "¿Dónde cuelga el padre el cuadro?",
+       "lv": "Πού κρεμάει ο πατέρας την εικόνα;"
+      },
+      {
+       "id": "d.14",
+       "es": "Cuelga el cuadro encima del piano.",
+       "lv": "Κρεμάει την εικόνα πάνω από το πιάνο."
+      },
+      {
+       "id": "d.15",
+       "es": "¿Dónde está el cuadro?",
+       "lv": "Πού κρέμεται η εικόνα;"
+      },
+      {
+       "id": "d.16",
+       "es": "El cuadro está encima del piano.",
+       "lv": "Η εικόνα κρέμεται πάνω από το πιάνο."
+      },
+      {
+       "id": "d.17",
+       "es": "¿Dónde se sienta el niño?",
+       "lv": "Πού πηγαίνει να καθίσει το αγόρι;"
+      },
+      {
+       "id": "d.18",
+       "es": "Se sienta al lado del abuelo y de la abuela.",
+       "lv": "Πηγαίνει να καθίσει δίπλα στον παππού και στη γιαγιά."
+      },
+      {
+       "id": "d.19",
+       "es": "¿Dónde está sentado?",
+       "lv": "Πού κάθεται;"
+      },
+      {
+       "id": "d.20",
+       "es": "Está sentado al lado del abuelo y de la abuela.",
+       "lv": "Κάθεται δίπλα στον παππού και στη γιαγιά."
+      },
+      {
+       "id": "d.21",
+       "es": "¿Dónde pone la granjera la silla?",
+       "lv": "Πού βάζει η αγρότισσα την καρέκλα;"
+      },
+      {
+       "id": "d.22",
+       "es": "Pone la silla entre el piano y el espejo.",
+       "lv": "Βάζει την καρέκλα ανάμεσα στο πιάνο και στον καθρέφτη."
+      },
+      {
+       "id": "d.23",
+       "es": "¿Dónde está la silla?",
+       "lv": "Πού βρίσκεται η καρέκλα;"
+      },
+      {
+       "id": "d.24",
+       "es": "La silla está entre el piano y el espejo.",
+       "lv": "Η καρέκλα βρίσκεται ανάμεσα στο πιάνο και στον καθρέφτη."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Λεξιλόγιο",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "delante de",
+       "lv": "μπροστά",
+       "ipa": "ντεΛΑΝ-τε ντε"
+      },
+      {
+       "id": "v.2",
+       "es": "detrás de",
+       "lv": "πίσω από",
+       "ipa": "ντεΤΡΑΣ ντε"
+      },
+      {
+       "id": "v.3",
+       "es": "debajo de",
+       "lv": "κάτω από",
+       "ipa": "ντεΒΑχο ντε"
+      },
+      {
+       "id": "v.4",
+       "es": "encima de",
+       "lv": "πάνω από, πάνω σε",
+       "ipa": "ενΘΙμα ντε"
+      },
+      {
+       "id": "v.5",
+       "es": "al lado de",
+       "lv": "δίπλα σε",
+       "ipa": "αλ ΛΑδο ντε"
+      },
+      {
+       "id": "v.6",
+       "es": "entre",
+       "lv": "ανάμεσα σε",
+       "ipa": "ΕΝ-τρε"
+      },
+      {
+       "id": "v.7",
+       "es": "lanzar",
+       "lv": "ρίχνω, πετώ",
+       "ipa": "λανΘΑΡ"
+      },
+      {
+       "id": "v.8",
+       "es": "poner",
+       "lv": "βάζω, τοποθετώ",
+       "ipa": "ποΝΕΡ"
+      },
+      {
+       "id": "v.9",
+       "es": "el espejo",
+       "lv": "ο καθρέφτης",
+       "ipa": "ελ εσΠΕχο"
+      },
+      {
+       "id": "v.10",
+       "es": "el armario",
+       "lv": "η ντουλάπα",
+       "ipa": "ελ αρΜΑριο"
+      },
+      {
+       "id": "v.11",
+       "es": "el cubo",
+       "lv": "ο κουβάς",
+       "ipa": "ελ ΚΟΥβο"
+      },
+      {
+       "id": "v.12",
+       "es": "el banco",
+       "lv": "ο πάγκος, το παγκάκι",
+       "ipa": "ελ ΜΠΑΝ-κο"
+      },
+      {
+       "id": "v.13",
+       "es": "el cuadro",
+       "lv": "η εικόνα, ο πίνακας ζωγραφικής",
+       "ipa": "ελ ΚΟΥΑδρο"
+      },
+      {
+       "id": "v.14",
+       "es": "el piano",
+       "lv": "το πιάνο",
+       "ipa": "ελ ΠΙΑνο"
+      },
+      {
+       "id": "v.15",
+       "es": "el abuelo",
+       "lv": "ο παππούς",
+       "ipa": "ελ αΒΟΥΕλο"
+      },
+      {
+       "id": "v.16",
+       "es": "la abuela",
+       "lv": "η γιαγιά",
+       "ipa": "λα αΒΟΥΕλα"
+      },
+      {
+       "id": "v.17",
+       "es": "la silla",
+       "lv": "η καρέκλα",
+       "ipa": "λα ΣΙγια"
+      },
+      {
+       "id": "v.18",
+       "es": "colgar",
+       "lv": "κρεμάω· κρέμομαι",
+       "ipa": "κολΓΑΡ"
+      },
+      {
+       "id": "v.19",
+       "es": "la valla",
+       "lv": "ο φράχτης",
+       "ipa": "λα ΜΠΑγια"
+      },
+      {
+       "id": "v.20",
+       "es": "el puente",
+       "lv": "η γέφυρα",
+       "ipa": "ελ ΠΟΥΕΝ-τε"
+      },
+      {
+       "id": "v.21",
+       "es": "cruzar",
+       "lv": "διασχίζω, περνάω απέναντι",
+       "ipa": "κρουΘΑΡ"
+      },
+      {
+       "id": "v.22",
+       "es": "plantar",
+       "lv": "φυτεύω",
+       "ipa": "πλαν-ΤΑΡ"
+      },
+      {
+       "id": "v.23",
+       "es": "el arbusto",
+       "lv": "ο θάμνος",
+       "ipa": "ελ αρΒΟΥΣτο"
+      },
+      {
+       "id": "v.24",
+       "es": "crecer",
+       "lv": "μεγαλώνω, φυτρώνω",
+       "ipa": "κρεΘΕΡ"
+      },
+      {
+       "id": "v.25",
+       "es": "el molino",
+       "lv": "ο μύλος",
+       "ipa": "ελ μοΛΙνο"
+      },
+      {
+       "id": "v.26",
+       "es": "el granero",
+       "lv": "ο αχυρώνας",
+       "ipa": "ελ γκραΝΕρο"
+      },
+      {
+       "id": "v.27",
+       "es": "el estanque",
+       "lv": "η λιμνούλα",
+       "ipa": "ελ εσΤΑΝ-κε"
+      },
+      {
+       "id": "v.28",
+       "es": "el jardín",
+       "lv": "ο κήπος",
+       "ipa": "ελ χαρΔΙΝ"
+      },
+      {
+       "id": "v.29",
+       "es": "el campo",
+       "lv": "το χωράφι",
+       "ipa": "ελ ΚΑΜ-πο"
+      },
+      {
+       "id": "v.30",
+       "es": "el cenador",
+       "lv": "το κιόσκι (του κήπου)",
+       "ipa": "ελ θεΝΑδορ"
+      },
+      {
+       "id": "v.31",
+       "es": "la pared",
+       "lv": "ο τοίχος",
+       "ipa": "λα παΡΕΔ"
+      },
+      {
+       "id": "v.32",
+       "es": "el mapa",
+       "lv": "ο χάρτης",
+       "ipa": "ελ ΜΑπα"
+      },
+      {
+       "id": "v.33",
+       "es": "el país",
+       "lv": "η χώρα",
+       "ipa": "ελ παΪΣ"
+      },
+      {
+       "id": "v.34",
+       "es": "la ciudad",
+       "lv": "η πόλη",
+       "ipa": "λα θιουΔΑΔ"
+      },
+      {
+       "id": "v.35",
+       "es": "la montaña",
+       "lv": "το βουνό",
+       "ipa": "λα μον-ΤΑνια"
+      },
+      {
+       "id": "v.36",
+       "es": "el lago",
+       "lv": "η λίμνη",
+       "ipa": "ελ ΛΑγο"
+      },
+      {
+       "id": "v.37",
+       "es": "el río",
+       "lv": "το ποτάμι",
+       "ipa": "ελ ΡΡΙο"
+      },
+      {
+       "id": "v.38",
+       "es": "mostrar",
+       "lv": "δείχνω",
+       "ipa": "μοσΤΡΑΡ"
+      },
+      {
+       "id": "v.39",
+       "es": "nombrar",
+       "lv": "ονομάζω",
+       "ipa": "νομΜΠΡΑΡ"
+      },
+      {
+       "id": "v.40",
+       "es": "así",
+       "lv": "έτσι",
+       "ipa": "αΣΙ"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Γραμματική",
+   "groups": [
+    {
+     "title": "Προθέσεις",
+     "items": [
+      {
+       "id": "g1.1",
+       "es": "delante de",
+       "lv": "μπροστά"
+      },
+      {
+       "id": "g1.2",
+       "es": "detrás de",
+       "lv": "πίσω από"
+      },
+      {
+       "id": "g1.3",
+       "es": "debajo de",
+       "lv": "κάτω από"
+      },
+      {
+       "id": "g1.4",
+       "es": "encima de",
+       "lv": "πάνω από, πάνω σε"
+      },
+      {
+       "id": "g1.5",
+       "es": "al lado de",
+       "lv": "δίπλα σε"
+      },
+      {
+       "id": "g1.6",
+       "es": "entre",
+       "lv": "ανάμεσα σε"
+      },
+      {
+       "id": "g1.7",
+       "lv": "Όλες, εκτός από το *entre*, τελειώνουν σε *de*. Το *de* + *el* ενώνονται σε μία λέξη, *del*: *delante del espejo*, αλλά *delante de la mesa*."
+      }
+     ],
+     "id": "g-priev"
+    },
+    {
+     "title": "Προς τα πού; και πού; — η ίδια πρόθεση",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Στα ισπανικά το ουσιαστικό δεν αλλάζει, και σε αυτές τις εκφράσεις η πρόθεση είναι ίδια για το «προς τα πού;» και για το «πού;». Αν υπάρχει κίνηση, το δείχνει το ρήμα: *pone* (βάζει), *se sienta* (πηγαίνει και κάθεται) — προς τα πού; *está* (είναι, βρίσκεται), *está sentado* (κάθεται ήδη) — πού;"
+      },
+      {
+       "id": "g2.2",
+       "es": "Pone el cubo debajo del banco.",
+       "lv": "Βάζει τον κουβά κάτω από τον πάγκο."
+      },
+      {
+       "id": "g2.3",
+       "es": "El cubo está debajo del banco.",
+       "lv": "Ο κουβάς βρίσκεται κάτω από τον πάγκο."
+      },
+      {
+       "id": "g2.4",
+       "es": "Se sienta al lado del abuelo.",
+       "lv": "Πηγαίνει να καθίσει δίπλα στον παππού."
+      },
+      {
+       "id": "g2.5",
+       "es": "Está sentado al lado del abuelo.",
+       "lv": "Κάθεται δίπλα στον παππού."
+      }
+     ],
+     "id": "g-kurp"
+    },
+    {
+     "title": "Περίληψη: προς τα πού;",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "Va a la habitación.",
+       "lv": "Πηγαίνει στο δωμάτιο."
+      },
+      {
+       "id": "g3.2",
+       "es": "Va al piano.",
+       "lv": "Πηγαίνει στο πιάνο."
+      },
+      {
+       "id": "g3.3",
+       "es": "Va al patio.",
+       "lv": "Πηγαίνει στην αυλή."
+      },
+      {
+       "id": "g3.4",
+       "es": "Se pone delante de la pizarra.",
+       "lv": "Πηγαίνει μπροστά στον πίνακα."
+      },
+      {
+       "id": "g3.5",
+       "es": "Va detrás de la valla.",
+       "lv": "Πηγαίνει πίσω από τον φράχτη."
+      },
+      {
+       "id": "g3.6",
+       "es": "Se pone debajo del árbol.",
+       "lv": "Πηγαίνει κάτω από το δέντρο."
+      },
+      {
+       "id": "g3.7",
+       "es": "Cruza el puente.",
+       "lv": "Περνάει τη γέφυρα."
+      },
+      {
+       "id": "g3.8",
+       "es": "Se sienta al lado del cenador.",
+       "lv": "Πηγαίνει να καθίσει δίπλα στο κιόσκι."
+      },
+      {
+       "id": "g3.9",
+       "es": "Se sienta entre el hermano y la hermana.",
+       "lv": "Πηγαίνει να καθίσει ανάμεσα στον αδελφό και στην αδελφή."
+      }
+     ],
+     "id": "g-kopkurp"
+    },
+    {
+     "title": "Περίληψη: πού;",
+     "items": [
+      {
+       "id": "g4.1",
+       "es": "Está en la habitación.",
+       "lv": "Είναι στο δωμάτιο."
+      },
+      {
+       "id": "g4.2",
+       "es": "Está junto al piano.",
+       "lv": "Είναι δίπλα στο πιάνο."
+      },
+      {
+       "id": "g4.3",
+       "es": "Está en el patio.",
+       "lv": "Είναι στην αυλή."
+      },
+      {
+       "id": "g4.4",
+       "es": "Está delante de la pizarra.",
+       "lv": "Στέκεται μπροστά στον πίνακα."
+      },
+      {
+       "id": "g4.5",
+       "es": "Está detrás de la valla.",
+       "lv": "Είναι πίσω από τον φράχτη."
+      },
+      {
+       "id": "g4.6",
+       "es": "Está debajo del árbol.",
+       "lv": "Είναι κάτω από το δέντρο."
+      },
+      {
+       "id": "g4.7",
+       "es": "Está sobre el puente.",
+       "lv": "Είναι πάνω στη γέφυρα."
+      },
+      {
+       "id": "g4.8",
+       "es": "Está sentado al lado del cenador.",
+       "lv": "Κάθεται δίπλα στο κιόσκι."
+      },
+      {
+       "id": "g4.9",
+       "es": "Está sentado entre el hermano y la hermana.",
+       "lv": "Κάθεται ανάμεσα στον αδελφό και στην αδελφή."
+      }
+     ],
+     "id": "g-kopkur"
+    },
+    {
+     "title": "*ir* / *entrar* / *acercarse*",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "*ir* — πηγαίνω (απλώς προχωρώ προς κάπου)· *entrar en* — μπαίνω· *acercarse a* — πλησιάζω· *salir de* — βγαίνω."
+      },
+      {
+       "id": "g5.2",
+       "es": "El alumno va a la escuela.",
+       "lv": "Ο μαθητής πηγαίνει στο σχολείο."
+      },
+      {
+       "id": "g5.3",
+       "es": "El profesor entra en el aula.",
+       "lv": "Ο δάσκαλος μπαίνει στην τάξη."
+      },
+      {
+       "id": "g5.4",
+       "es": "Salimos de casa.",
+       "lv": "Βγαίνουμε από το σπίτι."
+      },
+      {
+       "id": "g5.5",
+       "es": "El alumno se acerca a la pizarra.",
+       "lv": "Ο μαθητής πλησιάζει τον πίνακα."
+      }
+     ],
+     "id": "g-entrar"
+    },
+    {
+     "title": "*el mapa*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Το *mapa* τελειώνει σε -a, αλλά είναι αρσενικού γένους, όπως και ο χάρτης: *el mapa*, *los mapas*."
+      }
+     ],
+     "id": "g-mapa"
+    },
+    {
+     "title": "*mostrar*, *colgar* — o → ue",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Στην τονισμένη συλλαβή το o γίνεται ue (όπως στα *poder*, *volver*)."
+      },
+      {
+       "id": "g7.1",
+       "es": "yo muestro",
+       "lv": "εγώ δείχνω"
+      },
+      {
+       "id": "g7.2",
+       "es": "tú muestras",
+       "lv": "εσύ δείχνεις"
+      },
+      {
+       "id": "g7.3",
+       "es": "él / ella muestra",
+       "lv": "αυτός / αυτή δείχνει"
+      },
+      {
+       "id": "g7.4",
+       "es": "nosotros mostramos",
+       "lv": "εμείς δείχνουμε"
+      },
+      {
+       "id": "g7.5",
+       "es": "vosotros mostráis",
+       "lv": "εσείς δείχνετε"
+      },
+      {
+       "id": "g7.6",
+       "es": "ellos / ellas muestran",
+       "lv": "αυτοί / αυτές δείχνουν"
+      },
+      {
+       "id": "g7.7",
+       "es": "yo cuelgo, tú cuelgas, él cuelga",
+       "lv": "εγώ κρεμάω, εσύ κρεμάς, αυτός κρεμάει"
+      }
+     ],
+     "id": "g-mostrar"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Προφορά",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Στη λέξη *detrás* τονίζεται η τελευταία συλλαβή: ντεΤΡΑΣ."
+      },
+      {
+       "id": "i.2",
+       "lv": "Το γράμμα j προφέρεται χ: *debajo* (ντεΒΑχο), *espejo* (εσΠΕχο)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Τα γράμματα ll προφέρονται γι: *silla* (ΣΙγια), *valla* (ΜΠΑγια)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Το ñ ακούγεται όπως το νι στη λέξη «εννιά»: *montaña* (μον-ΤΑνια)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Το γράμμα r στην αρχή της λέξης προφέρεται με πολλά χτυπήματα της γλώσσας: *río* (ΡΡΙο)."
+      },
+      {
+       "id": "i.6",
+       "lv": "Το γράμμα c πριν από e και i στην Ισπανία προφέρεται θ: *encima* (ενΘΙμα), *crecer* (κρεΘΕΡ)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Άσκηση",
+   "intro": "Η πρόθεση είναι ίδια για το «προς τα πού;» και για το «πού;». Θυμήσου: *a* + *el* = *al*, *de* + *el* = *del*.",
+   "groups": [
+    {
+     "title": "Προς τα πού; — βάλε *al*, *del* ή *el*",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "es": "Ana va ... jardín.",
+       "answer": "Ana va al jardín."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "es": "Ana va ... estanque.",
+       "answer": "Ana va al estanque."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "es": "Ana se pone delante ... molino.",
+       "answer": "Ana se pone delante del molino."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "es": "Ana va detrás ... granero.",
+       "answer": "Ana va detrás del granero."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "es": "Ana va ... campo.",
+       "answer": "Ana va al campo."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "es": "Ana cruza ... puente.",
+       "answer": "Ana cruza el puente."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "es": "Ana se sienta debajo ... árbol.",
+       "answer": "Ana se sienta debajo del árbol."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "es": "Ana se sienta entre el arbusto y ... cenador.",
+       "answer": "Ana se sienta entre el arbusto y el cenador."
+      }
+     ]
+    },
+    {
+     "title": "Πού; — βάλε *el*, *al* ή *del*",
+     "items": [
+      {
+       "id": "f.9",
+       "type": "fill",
+       "es": "Ana está a menudo en ... jardín.",
+       "answer": "Ana está a menudo en el jardín."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "es": "Ana está a menudo junto ... estanque.",
+       "answer": "Ana está a menudo junto al estanque."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "es": "Ana está a menudo delante ... molino.",
+       "answer": "Ana está a menudo delante del molino."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "es": "Ana está a menudo detrás ... granero.",
+       "answer": "Ana está a menudo detrás del granero."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "es": "Ana está a menudo en ... campo.",
+       "answer": "Ana está a menudo en el campo."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "es": "Ana está a menudo sobre ... puente.",
+       "answer": "Ana está a menudo sobre el puente."
+      },
+      {
+       "id": "f.15",
+       "type": "fill",
+       "es": "Ana está a menudo debajo ... árbol.",
+       "answer": "Ana está a menudo debajo del árbol."
+      },
+      {
+       "id": "f.16",
+       "type": "fill",
+       "es": "Ana está a menudo entre el arbusto y ... cenador.",
+       "answer": "Ana está a menudo entre el arbusto y el cenador."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Μετάφρασε",
+   "intro": "Πες το στα ισπανικά. Μετά η κάρτα δείχνει την απάντηση.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Ο δάσκαλος μπαίνει στην τάξη.",
+       "es": "El profesor entra en el aula.",
+       "also": [
+        "El profesor viene al aula."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Έχει έναν χάρτη στο χέρι.",
+       "es": "Tiene un mapa en la mano."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Κρεμάει τον χάρτη στον τοίχο.",
+       "es": "Cuelga el mapa en la pared."
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Δείχνει στους μαθητές και στις μαθήτριες πολλές χώρες, πόλεις, βουνά, λίμνες και ποτάμια.",
+       "es": "Les muestra a los alumnos y a las alumnas muchos países, ciudades, montañas, lagos y ríos.",
+       "also": [
+        "Muestra a los alumnos y a las alumnas muchos países, ciudades, montañas, lagos y ríos."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Μετά ο δάσκαλος φωνάζει έναν μαθητή.",
+       "es": "Luego el profesor llama a un alumno.",
+       "also": [
+        "Después el profesor llama a un alumno."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Ο μαθητής πλησιάζει τον χάρτη.",
+       "es": "El alumno se acerca al mapa."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Μένει όρθιος μπροστά στον χάρτη.",
+       "es": "Se queda de pie delante del mapa."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Ονομάζει και δείχνει στον δάσκαλο τις πόλεις, τα βουνά και τα ποτάμια.",
+       "es": "Nombra y le muestra al profesor las ciudades, las montañas y los ríos.",
+       "also": [
+        "Nombra y muestra al profesor las ciudades, las montañas y los ríos."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Έτσι δουλεύει ο δάσκαλος στην τάξη.",
+       "es": "Así trabaja el profesor en el aula."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

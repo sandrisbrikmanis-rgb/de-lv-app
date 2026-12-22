@@ -1,0 +1,726 @@
+{
+ "id": "lesson11",
+ "title": "Μάθημα 11",
+ "subtitle": "tener, ningún / ninguna, κτήση και σύνθετα ουσιαστικά",
+ "intro": "Ενδέκατο μάθημα: tener, άρνηση με ningún, πώς εκφράζουμε την κτήση, ουσιαστικό + de + ουσιαστικό και η σειρά των λέξεων με το porque.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Διάλογοι / προτάσεις",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo tengo un hermano.",
+       "lv": "Εγώ έχω έναν αδελφό."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú tienes un hermano.",
+       "lv": "Εσύ έχεις έναν αδελφό."
+      },
+      {
+       "id": "d.3",
+       "es": "Él tiene un hermano.",
+       "lv": "Αυτός έχει έναν αδελφό."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella tiene un hermano.",
+       "lv": "Αυτή έχει έναν αδελφό."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño tiene un hermano.",
+       "lv": "Το παιδί έχει έναν αδελφό."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros tenemos un hermano.",
+       "lv": "Εμείς έχουμε έναν αδελφό."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros tenéis un hermano.",
+       "lv": "Εσείς έχετε έναν αδελφό."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos tienen un hermano.",
+       "lv": "Αυτοί έχουν έναν αδελφό."
+      },
+      {
+       "id": "d.9",
+       "es": "Yo no tengo ningún hermano.",
+       "lv": "Εγώ δεν έχω κανέναν αδελφό."
+      },
+      {
+       "id": "d.10",
+       "es": "Tú no tienes ningún hermano.",
+       "lv": "Εσύ δεν έχεις κανέναν αδελφό."
+      },
+      {
+       "id": "d.11",
+       "es": "Él no tiene ningún hermano.",
+       "lv": "Αυτός δεν έχει κανέναν αδελφό."
+      },
+      {
+       "id": "d.12",
+       "es": "Ella no tiene ningún hermano.",
+       "lv": "Αυτή δεν έχει κανέναν αδελφό."
+      },
+      {
+       "id": "d.13",
+       "es": "El niño no tiene ningún hermano.",
+       "lv": "Το παιδί δεν έχει κανέναν αδελφό."
+      },
+      {
+       "id": "d.14",
+       "es": "Nosotros no tenemos ningún hermano.",
+       "lv": "Εμείς δεν έχουμε κανέναν αδελφό."
+      },
+      {
+       "id": "d.15",
+       "es": "Vosotros no tenéis ningún hermano.",
+       "lv": "Εσείς δεν έχετε κανέναν αδελφό."
+      },
+      {
+       "id": "d.16",
+       "es": "Ellos no tienen ningún hermano.",
+       "lv": "Αυτοί δεν έχουν κανέναν αδελφό."
+      },
+      {
+       "id": "d.17",
+       "es": "Tengo una habitación.",
+       "lv": "Έχω ένα δωμάτιο."
+      },
+      {
+       "id": "d.18",
+       "es": "La habitación no es grande, pero es luminosa y cálida.",
+       "lv": "Το δωμάτιο δεν είναι μεγάλο, αλλά είναι φωτεινό και ζεστό."
+      },
+      {
+       "id": "d.19",
+       "es": "La habitación tiene una ventana.",
+       "lv": "Το δωμάτιο έχει ένα παράθυρο."
+      },
+      {
+       "id": "d.20",
+       "es": "La ventana es ancha.",
+       "lv": "Το παράθυρο είναι φαρδύ."
+      },
+      {
+       "id": "d.21",
+       "es": "Tienes un escritorio.",
+       "lv": "Έχεις ένα γραφείο."
+      },
+      {
+       "id": "d.22",
+       "es": "Allí hay tres libros.",
+       "lv": "Εκεί υπάρχουν τρία βιβλία."
+      },
+      {
+       "id": "d.23",
+       "es": "Ana tiene un bolígrafo, un lápiz y una goma de borrar.",
+       "lv": "Η Άνα έχει ένα στιλό, ένα μολύβι και μια γόμα."
+      },
+      {
+       "id": "d.24",
+       "es": "Ana escribe y pregunta: «Pedro, ¿tú también escribes?».",
+       "lv": "Η Άνα γράφει και ρωτάει: «Πέδρο, γράφεις κι εσύ;»"
+      },
+      {
+       "id": "d.25",
+       "es": "Pedro responde: «No puedo escribir. No tengo cuaderno, ni lápiz, ni goma de borrar».",
+       "lv": "Ο Πέδρο απαντάει: «Δεν μπορώ να γράψω. Δεν έχω ούτε τετράδιο, ούτε μολύβι, ούτε γόμα.»"
+      },
+      {
+       "id": "d.26",
+       "es": "Ana dice: «Toma este cuaderno y este lápiz. Trabajamos juntos».",
+       "lv": "Η Άνα λέει: «Πάρε αυτό το τετράδιο και αυτό το μολύβι. Θα δουλέψουμε μαζί.»"
+      },
+      {
+       "id": "d.27",
+       "es": "Ana y Pedro trabajan juntos a menudo.",
+       "lv": "Η Άνα και ο Πέδρο δουλεύουν συχνά μαζί."
+      },
+      {
+       "id": "d.28",
+       "es": "Son amigos.",
+       "lv": "Είναι φίλοι."
+      },
+      {
+       "id": "d.29",
+       "es": "¿Qué tienes? Tengo un armario, una mesa y dos sillas.",
+       "lv": "Τι έχεις; Έχω μια ντουλάπα, ένα τραπέζι και δύο καρέκλες."
+      },
+      {
+       "id": "d.30",
+       "es": "¿Qué tenéis? Tenemos una lámpara de mesa, un estante para libros y un mapa.",
+       "lv": "Τι έχετε; Έχουμε μια επιτραπέζια λάμπα, ένα ράφι για βιβλία και έναν χάρτη."
+      },
+      {
+       "id": "d.31",
+       "es": "¿Quién es feliz?",
+       "lv": "Ποιος είναι ευτυχισμένος;"
+      },
+      {
+       "id": "d.32",
+       "es": "Soy feliz porque tengo un padre y una madre.",
+       "lv": "Είμαι ευτυχισμένος, γιατί έχω πατέρα και μητέρα."
+      },
+      {
+       "id": "d.33",
+       "es": "Somos felices porque tenemos hermanos y hermanas.",
+       "lv": "Είμαστε ευτυχισμένοι, γιατί έχουμε αδελφούς και αδελφές."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Λεξιλόγιο",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "yo tengo",
+       "lv": "εγώ έχω",
+       "ipa": "γιο ΤΕΝγκο"
+      },
+      {
+       "id": "v.2",
+       "es": "tú tienes",
+       "lv": "εσύ έχεις",
+       "ipa": "του ΤΙΕνες"
+      },
+      {
+       "id": "v.3",
+       "es": "él tiene",
+       "lv": "αυτός έχει",
+       "ipa": "ελ ΤΙΕνε"
+      },
+      {
+       "id": "v.4",
+       "es": "nosotros tenemos",
+       "lv": "εμείς έχουμε",
+       "ipa": "νοΣΟτρος τεΝΕμος"
+      },
+      {
+       "id": "v.5",
+       "es": "vosotros tenéis",
+       "lv": "εσείς έχετε",
+       "ipa": "μποΣΟτρος τεΝΕΪΣ"
+      },
+      {
+       "id": "v.6",
+       "es": "ellos tienen",
+       "lv": "αυτοί έχουν",
+       "ipa": "Εγιος ΤΙΕνεν"
+      },
+      {
+       "id": "v.7",
+       "es": "el hermano",
+       "lv": "ο αδελφός",
+       "ipa": "ελ ερΜΑνο"
+      },
+      {
+       "id": "v.8",
+       "es": "los hermanos",
+       "lv": "οι αδελφοί",
+       "ipa": "λος ερΜΑνος"
+      },
+      {
+       "id": "v.9",
+       "es": "la habitación",
+       "lv": "το δωμάτιο",
+       "ipa": "λα αβιταΘΙΟΝ"
+      },
+      {
+       "id": "v.10",
+       "es": "no es",
+       "lv": "δεν είναι",
+       "ipa": "νο ες"
+      },
+      {
+       "id": "v.11",
+       "es": "grande",
+       "lv": "μεγάλος",
+       "ipa": "ΓΚΡΑΝντε"
+      },
+      {
+       "id": "v.12",
+       "es": "luminoso",
+       "lv": "φωτεινός",
+       "ipa": "λουμιΝΟσο"
+      },
+      {
+       "id": "v.13",
+       "es": "cálido",
+       "lv": "ζεστός",
+       "ipa": "ΚΑλιδο"
+      },
+      {
+       "id": "v.14",
+       "es": "ancho",
+       "lv": "φαρδύς",
+       "ipa": "ΑΝ-τσο"
+      },
+      {
+       "id": "v.15",
+       "es": "el escritorio",
+       "lv": "το γραφείο (έπιπλο)",
+       "ipa": "ελ εσκριΤΟΡιο"
+      },
+      {
+       "id": "v.16",
+       "es": "allí",
+       "lv": "εκεί",
+       "ipa": "αΓΙ"
+      },
+      {
+       "id": "v.17",
+       "es": "ningún, ninguna",
+       "lv": "κανένας, καμία",
+       "ipa": "νινΓΚΟΥΝ, νινΓΚΟΥνα"
+      },
+      {
+       "id": "v.18",
+       "es": "juntos",
+       "lv": "μαζί",
+       "ipa": "ΧΟΥΝ-τος"
+      },
+      {
+       "id": "v.19",
+       "es": "a menudo",
+       "lv": "συχνά",
+       "ipa": "α μεΝΟΥδο"
+      },
+      {
+       "id": "v.20",
+       "es": "el amigo",
+       "lv": "ο φίλος",
+       "ipa": "ελ αΜΙγο"
+      },
+      {
+       "id": "v.21",
+       "es": "los amigos",
+       "lv": "οι φίλοι",
+       "ipa": "λος αΜΙγος"
+      },
+      {
+       "id": "v.22",
+       "es": "el armario",
+       "lv": "η ντουλάπα",
+       "ipa": "ελ αρΜΑριο"
+      },
+      {
+       "id": "v.23",
+       "es": "la silla",
+       "lv": "η καρέκλα",
+       "ipa": "λα ΣΙγια"
+      },
+      {
+       "id": "v.24",
+       "es": "las sillas",
+       "lv": "οι καρέκλες",
+       "ipa": "λας ΣΙγιας"
+      },
+      {
+       "id": "v.25",
+       "es": "la lámpara de mesa",
+       "lv": "η επιτραπέζια λάμπα",
+       "ipa": "λα ΛΑΜ-παρα ντε ΜΕσα"
+      },
+      {
+       "id": "v.26",
+       "es": "el estante para libros",
+       "lv": "το ράφι για βιβλία",
+       "ipa": "ελ εσΤΑΝ-τε ΠΑρα ΛΙβρος"
+      },
+      {
+       "id": "v.27",
+       "es": "el mapa",
+       "lv": "ο (γεωγραφικός) χάρτης",
+       "ipa": "ελ ΜΑπα"
+      },
+      {
+       "id": "v.28",
+       "es": "la goma de borrar",
+       "lv": "η γόμα",
+       "ipa": "λα ΓΚΟμα ντε μποΡΡΑΡ"
+      },
+      {
+       "id": "v.29",
+       "es": "feliz",
+       "lv": "ευτυχισμένος",
+       "ipa": "φεΛΙΘ"
+      },
+      {
+       "id": "v.30",
+       "es": "porque",
+       "lv": "γιατί, επειδή",
+       "ipa": "ΠΟΡκε"
+      },
+      {
+       "id": "v.31",
+       "es": "la hermana",
+       "lv": "η αδελφή",
+       "ipa": "λα ερΜΑνα"
+      },
+      {
+       "id": "v.32",
+       "es": "las hermanas",
+       "lv": "οι αδελφές",
+       "ipa": "λας ερΜΑνας"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Προφορά",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Το γράμμα h δεν προφέρεται ούτε στην αρχή της λέξης: *hermano* (ερΜΑνο), *habitación* (αβιταΘΙΟΝ)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Το γράμμα z στο τέλος της λέξης στην Ισπανία προφέρεται θ: *feliz* (φεΛΙΘ)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Οι δίφθογγοι ue και ie προφέρονται σε μία συλλαβή: *tienes* (ΤΙΕνες), *juntos* (ΧΟΥΝ-τος) — το j όπως χ."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Γραμματική",
+   "groups": [
+    {
+     "title": "*tener* — κτήση",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "Με το *tener* εκφράζουμε στα ισπανικά την κτήση, ακριβώς όπως με το ελληνικό «έχω»: έχω, έχεις, έχει κ.λπ."
+      },
+      {
+       "id": "g1.1",
+       "es": "yo tengo",
+       "lv": "εγώ έχω"
+      },
+      {
+       "id": "g1.2",
+       "es": "tú tienes",
+       "lv": "εσύ έχεις"
+      },
+      {
+       "id": "g1.3",
+       "es": "él / ella tiene",
+       "lv": "αυτός / αυτή έχει"
+      },
+      {
+       "id": "g1.4",
+       "es": "nosotros tenemos",
+       "lv": "εμείς έχουμε"
+      },
+      {
+       "id": "g1.5",
+       "es": "vosotros tenéis",
+       "lv": "εσείς έχετε"
+      },
+      {
+       "id": "g1.6",
+       "es": "ellos / ellas tienen",
+       "lv": "αυτοί / αυτές έχουν"
+      }
+     ],
+     "id": "g-tener"
+    },
+    {
+     "title": "Αυτός που έχει κάτι είναι το υποκείμενο",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Όπως και στα ελληνικά, αυτός που έχει κάτι είναι το υποκείμενο της πρότασης (εγώ, ο πατέρας) και το πράγμα είναι το αντικείμενο."
+      },
+      {
+       "id": "g2.2",
+       "es": "Tengo una mesa.",
+       "lv": "Έχω ένα τραπέζι."
+      },
+      {
+       "id": "g2.3",
+       "es": "El padre tiene un libro.",
+       "lv": "Ο πατέρας έχει ένα βιβλίο."
+      },
+      {
+       "id": "g2.4",
+       "es": "Tienen un lápiz.",
+       "lv": "Έχουν ένα μολύβι."
+      },
+      {
+       "id": "g2.5",
+       "lv": "Το ίδιο συμβαίνει και στα αγγλικά: *I have a book*."
+      }
+     ]
+    },
+    {
+     "title": "*tener* — προστακτική",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "¡ten paciencia!",
+       "lv": "έχε υπομονή! (σε έναν φίλο)"
+      },
+      {
+       "id": "g3.2",
+       "es": "¡tened paciencia!",
+       "lv": "έχετε υπομονή! (σε φίλους)"
+      },
+      {
+       "id": "g3.3",
+       "es": "Señora García, ¡tenga paciencia!",
+       "lv": "Κυρία Γκαρσία, έχετε υπομονή!"
+      }
+     ],
+     "id": "g-ten"
+    },
+    {
+     "title": "Άρνηση με *ningún*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Στα ισπανικά, όπως και στα ελληνικά, μπορεί να υπάρχει διπλή άρνηση: *no* πριν από το ρήμα και *ningún* ή *ninguna* πριν από το ουσιαστικό, όπως «δεν έχω κανέναν»."
+      },
+      {
+       "id": "g4.2",
+       "es": "No tengo ningún hermano.",
+       "lv": "Εγώ δεν έχω κανέναν αδελφό."
+      },
+      {
+       "id": "g4.3",
+       "es": "No tengo ninguna hermana.",
+       "lv": "Δεν έχω καμία αδελφή."
+      },
+      {
+       "id": "g4.4",
+       "lv": "Συχνά το *ningún* παραλείπεται: *No tengo hermanos.* — Δεν έχω αδελφούς. Πολλές λέξεις με άρνηση τις συνδέουμε με το *ni* (ούτε): *No tengo cuaderno, ni lápiz.*"
+      }
+     ]
+    },
+    {
+     "title": "Σειρά των λέξεων με το *porque*",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Το *porque* σημαίνει «γιατί, επειδή». Μετά από αυτό η σειρά των λέξεων δεν αλλάζει."
+      },
+      {
+       "id": "g5.2",
+       "es": "Soy feliz porque tengo hermanos.",
+       "lv": "Είμαι ευτυχισμένος, γιατί έχω αδελφούς."
+      },
+      {
+       "id": "g5.3",
+       "es": "Somos felices porque tenemos hermanas.",
+       "lv": "Είμαστε ευτυχισμένοι, γιατί έχουμε αδελφές."
+      }
+     ]
+    },
+    {
+     "title": "Σύνθετα ουσιαστικά",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Εκεί όπου τα γερμανικά έχουν σύνθετο ουσιαστικό, στα ισπανικά υπάρχει συνήθως ουσιαστικό + *de* (ή *para*) + ουσιαστικό. Το γένος το ορίζει το πρώτο ουσιαστικό."
+      },
+      {
+       "id": "g6.2",
+       "es": "la lámpara + la mesa = la lámpara de mesa",
+       "lv": "η επιτραπέζια λάμπα"
+      },
+      {
+       "id": "g6.3",
+       "es": "la goma + borrar = la goma de borrar",
+       "lv": "η γόμα"
+      },
+      {
+       "id": "g6.4",
+       "es": "el estante + los libros = el estante para libros",
+       "lv": "το ράφι για βιβλία"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Μετάφρασε",
+   "intro": "Πες το στα ισπανικά. Μετά η κάρτα δείχνει την απάντηση.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Τι έχεις;",
+       "es": "¿Qué tienes?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Έχω βιβλία.",
+       "es": "Tengo libros."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Πώς είναι τα βιβλία;",
+       "es": "¿Cómo son los libros?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Τα βιβλία είναι χοντρά.",
+       "es": "Los libros son gruesos."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Κυρία Γκαρσία, έχετε τετράδια;",
+       "es": "Señora García, ¿tiene usted cuadernos?",
+       "also": [
+        "Señora García, ¿tiene cuadernos?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Δεν έχω κανένα τετράδιο.",
+       "es": "No tengo ningún cuaderno.",
+       "also": [
+        "No tengo cuadernos."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Ο Πέδρο δεν έχει κανένα μολύβι και καμία γόμα.",
+       "es": "Pedro no tiene ningún lápiz ni ninguna goma de borrar.",
+       "also": [
+        "Pedro no tiene lápiz ni goma de borrar."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Πώς είναι το δωμάτιο;",
+       "es": "¿Cómo es la habitación?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Το δωμάτιο είναι μεγάλο, φωτεινό και ζεστό.",
+       "es": "La habitación es grande, luminosa y cálida."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Έχεις γραφείο;",
+       "es": "¿Tienes un escritorio?",
+       "also": [
+        "¿Tienes escritorio?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Ναι, έχω ένα γραφείο και μια επιτραπέζια λάμπα.",
+       "es": "Sí, tengo un escritorio y una lámpara de mesa."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Τι έχει ο δάσκαλος;",
+       "es": "¿Qué tiene el profesor?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Ο δάσκαλος έχει πολλά βιβλία και ένα ράφι για βιβλία.",
+       "es": "El profesor tiene muchos libros y un estante para libros."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Ποιος είναι ευτυχισμένος;",
+       "es": "¿Quién es feliz?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Το παιδί είναι ευτυχισμένο, γιατί έχει πατέρα και μητέρα.",
+       "es": "El niño es feliz porque tiene un padre y una madre."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Τι κάνει η Άνα;",
+       "es": "¿Qué hace Ana?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Γράφει.",
+       "es": "Escribe.",
+       "also": [
+        "Ella escribe."
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Γράφει και ο Πέδρο;",
+       "es": "¿Pedro también escribe?",
+       "also": [
+        "¿Escribe también Pedro?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Όχι, ο Πέδρο δεν γράφει, ζωγραφίζει.",
+       "es": "No, Pedro no escribe, dibuja."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Στέκονται;",
+       "es": "¿Están de pie?",
+       "also": [
+        "¿Ellos están de pie?"
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Όχι, κάθονται και μελετούν.",
+       "es": "No, se sientan y estudian."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

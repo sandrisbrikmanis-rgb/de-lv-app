@@ -1,0 +1,909 @@
+{
+ "id": "lesson13",
+ "title": "Μάθημα 13",
+ "subtitle": "El cuerpo — μέρη του σώματος, γυμναστική, cada και πληθυντικός",
+ "intro": "Δέκατο τρίτο μάθημα: το σώμα, τα μέρη του σώματος, γυμναστική, αυτοπαθή ρήματα και πληθυντικός.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Κείμενο / Ανάγνωση",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "La persona tiene una cabeza, un cuello, un torso, dos brazos, dos manos, dos piernas y dos pies.",
+       "lv": "Ο άνθρωπος έχει ένα κεφάλι, έναν λαιμό, έναν κορμό, δύο χέρια, δύο παλάμες, δύο πόδια και δύο πέλματα."
+      },
+      {
+       "id": "d.2",
+       "es": "¿Cómo es la cabeza? La cabeza es redonda.",
+       "lv": "Πώς είναι το κεφάλι; Το κεφάλι είναι στρογγυλό."
+      },
+      {
+       "id": "d.3",
+       "es": "El cuello es corto.",
+       "lv": "Ο λαιμός είναι κοντός."
+      },
+      {
+       "id": "d.4",
+       "es": "El torso es largo.",
+       "lv": "Ο κορμός είναι μακρύς."
+      },
+      {
+       "id": "d.5",
+       "es": "El brazo también es largo.",
+       "lv": "Και το χέρι είναι μακρύ."
+      },
+      {
+       "id": "d.6",
+       "es": "La mano es pequeña.",
+       "lv": "Η παλάμη είναι μικρή."
+      },
+      {
+       "id": "d.7",
+       "es": "La pierna es gruesa.",
+       "lv": "Το πόδι είναι χοντρό."
+      },
+      {
+       "id": "d.8",
+       "es": "El pie es fino.",
+       "lv": "Το πέλμα είναι λεπτό."
+      },
+      {
+       "id": "d.9",
+       "es": "El pecho está delante, pero la espalda está detrás.",
+       "lv": "Το στήθος είναι μπροστά, αλλά η πλάτη είναι πίσω."
+      },
+      {
+       "id": "d.10",
+       "es": "Cada mano tiene cinco dedos.",
+       "lv": "Κάθε παλάμη έχει πέντε δάχτυλα."
+      },
+      {
+       "id": "d.11",
+       "es": "Las dos manos tienen diez dedos.",
+       "lv": "Οι δύο παλάμες έχουν δέκα δάχτυλα."
+      },
+      {
+       "id": "d.12",
+       "es": "Cada pie tiene cinco dedos.",
+       "lv": "Κάθε πέλμα έχει πέντε δάχτυλα."
+      },
+      {
+       "id": "d.13",
+       "es": "Los dos pies tienen diez dedos.",
+       "lv": "Τα δύο πέλματα έχουν δέκα δάχτυλα."
+      },
+      {
+       "id": "d.14",
+       "es": "Cada dedo tiene una uña.",
+       "lv": "Κάθε δάχτυλο έχει ένα νύχι."
+      },
+      {
+       "id": "d.15",
+       "es": "Me corto y me limpio las uñas a menudo.",
+       "lv": "Κόβω και καθαρίζω συχνά τα νύχια μου."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Λεξιλόγιο",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "el cuerpo",
+       "lv": "το σώμα",
+       "ipa": "ελ ΚΟΥΕΡπο"
+      },
+      {
+       "id": "v.2",
+       "es": "la persona",
+       "lv": "ο άνθρωπος",
+       "ipa": "λα περΣΟνα"
+      },
+      {
+       "id": "v.3",
+       "es": "la cabeza",
+       "lv": "το κεφάλι",
+       "ipa": "λα καΒΕθα"
+      },
+      {
+       "id": "v.4",
+       "es": "el cuello",
+       "lv": "ο λαιμός",
+       "ipa": "ελ ΚΟΥΕγιο"
+      },
+      {
+       "id": "v.5",
+       "es": "el torso",
+       "lv": "ο κορμός",
+       "ipa": "ελ ΤΟΡσο"
+      },
+      {
+       "id": "v.6",
+       "es": "el brazo",
+       "lv": "το χέρι, το μπράτσο",
+       "ipa": "ελ ΜΠΡΑθο"
+      },
+      {
+       "id": "v.7",
+       "es": "la mano, las manos",
+       "lv": "η παλάμη (το χέρι), οι παλάμες",
+       "ipa": "λα ΜΑνο, λας ΜΑνος"
+      },
+      {
+       "id": "v.8",
+       "es": "la pierna, las piernas",
+       "lv": "το πόδι (η γάμπα), τα πόδια",
+       "ipa": "λα ΠΙΕΡνα, λας ΠΙΕΡνας"
+      },
+      {
+       "id": "v.9",
+       "es": "el pie, los pies",
+       "lv": "το πέλμα (το πόδι κάτω), τα πέλματα",
+       "ipa": "ελ πιε, λος πιες"
+      },
+      {
+       "id": "v.10",
+       "es": "redondo",
+       "lv": "στρογγυλός",
+       "ipa": "ρρεΔΟΝντο"
+      },
+      {
+       "id": "v.11",
+       "es": "largo",
+       "lv": "μακρύς",
+       "ipa": "ΛΑΡγο"
+      },
+      {
+       "id": "v.12",
+       "es": "corto",
+       "lv": "κοντός, σύντομος",
+       "ipa": "ΚΟΡτο"
+      },
+      {
+       "id": "v.13",
+       "es": "grueso",
+       "lv": "χοντρός",
+       "ipa": "ΓΚΡΟΥΕσο"
+      },
+      {
+       "id": "v.14",
+       "es": "fino",
+       "lv": "λεπτός",
+       "ipa": "ΦΙνο"
+      },
+      {
+       "id": "v.15",
+       "es": "el pecho",
+       "lv": "το στήθος",
+       "ipa": "ελ ΠΕτσο"
+      },
+      {
+       "id": "v.16",
+       "es": "delante",
+       "lv": "μπροστά",
+       "ipa": "ντεΛΑΝ-τε"
+      },
+      {
+       "id": "v.17",
+       "es": "la espalda",
+       "lv": "η πλάτη",
+       "ipa": "λα εσΠΑΛντα"
+      },
+      {
+       "id": "v.18",
+       "es": "detrás",
+       "lv": "πίσω",
+       "ipa": "ντεΤΡΑΣ"
+      },
+      {
+       "id": "v.19",
+       "es": "¿dónde?",
+       "lv": "πού;",
+       "ipa": "ΝΤΟΝντε"
+      },
+      {
+       "id": "v.20",
+       "es": "cada",
+       "lv": "κάθε",
+       "ipa": "ΚΑδα"
+      },
+      {
+       "id": "v.21",
+       "es": "el dedo",
+       "lv": "το δάχτυλο",
+       "ipa": "ελ ΝΤΕδο"
+      },
+      {
+       "id": "v.22",
+       "es": "el dedo del pie",
+       "lv": "το δάχτυλο του ποδιού",
+       "ipa": "ελ ΝΤΕδο ντελ πιε"
+      },
+      {
+       "id": "v.23",
+       "es": "los dos, ambos",
+       "lv": "και οι δύο",
+       "ipa": "λος ντος, ΑΜμπος"
+      },
+      {
+       "id": "v.24",
+       "es": "la uña, las uñas",
+       "lv": "το νύχι, τα νύχια",
+       "ipa": "λα ΟΥνια, λας ΟΥνιας"
+      },
+      {
+       "id": "v.25",
+       "es": "cortar",
+       "lv": "κόβω",
+       "ipa": "κορΤΑΡ"
+      },
+      {
+       "id": "v.26",
+       "es": "limpiar",
+       "lv": "καθαρίζω",
+       "ipa": "λιμ-ΠΙΑΡ"
+      },
+      {
+       "id": "v.27",
+       "es": "hacer gimnasia",
+       "lv": "γυμνάζομαι",
+       "ipa": "αΘΕΡ χιμΝΑσια"
+      },
+      {
+       "id": "v.28",
+       "es": "levantar",
+       "lv": "σηκώνω",
+       "ipa": "λεβαν-ΤΑΡ"
+      },
+      {
+       "id": "v.29",
+       "es": "dar",
+       "lv": "δίνω",
+       "ipa": "νταρ"
+      },
+      {
+       "id": "v.30",
+       "es": "el paso",
+       "lv": "το βήμα",
+       "ipa": "ελ ΠΑσο"
+      },
+      {
+       "id": "v.31",
+       "es": "quedarse",
+       "lv": "μένω",
+       "ipa": "κεΔΑΡσε"
+      },
+      {
+       "id": "v.32",
+       "es": "darse la vuelta",
+       "lv": "γυρίζω προς τα πίσω",
+       "ipa": "ΝΤΑΡσε λα ΜΠΟΥΕΛτα"
+      },
+      {
+       "id": "v.33",
+       "es": "estirar",
+       "lv": "τεντώνω",
+       "ipa": "εστιΡΑΡ"
+      },
+      {
+       "id": "v.34",
+       "es": "bajar",
+       "lv": "κατεβάζω",
+       "ipa": "μπαΧΑΡ"
+      },
+      {
+       "id": "v.35",
+       "es": "girar",
+       "lv": "γυρίζω, στρέφω",
+       "ipa": "χιΡΑΡ"
+      },
+      {
+       "id": "v.36",
+       "es": "a la izquierda",
+       "lv": "αριστερά",
+       "ipa": "α λα ιθΚΙΕΡδα"
+      },
+      {
+       "id": "v.37",
+       "es": "a la derecha",
+       "lv": "δεξιά",
+       "ipa": "α λα ντεΡΕτσα"
+      },
+      {
+       "id": "v.38",
+       "es": "mantener",
+       "lv": "κρατώ",
+       "ipa": "μαν-τεΝΕΡ"
+      },
+      {
+       "id": "v.39",
+       "es": "recto",
+       "lv": "ίσιος",
+       "ipa": "ΡΡΕΚτο"
+      },
+      {
+       "id": "v.40",
+       "es": "respirar",
+       "lv": "αναπνέω",
+       "ipa": "ρρεσπιΡΑΡ"
+      },
+      {
+       "id": "v.41",
+       "es": "hondo",
+       "lv": "βαθιά",
+       "ipa": "ΟΝντο"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Προφορά",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Το γράμμα z στην Ισπανία προφέρεται θ: *cabeza* (καΒΕθα), *brazo* (ΜΠΡΑθο), *izquierda* (ιθΚΙΕΡδα)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Το γράμμα g πριν από e και i προφέρεται χ: *gimnasia* (χιμΝΑσια), *girar* (χιΡΑΡ)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Οι δίφθογγοι ue και ie προφέρονται σε μία συλλαβή: *cuello* (ΚΟΥΕγιο), *pierna* (ΠΙΕΡνα), *vuelta* (ΜΠΟΥΕΛτα)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Το γράμμα h δεν προφέρεται: *hondo* (ΟΝντο), *hacer* (αΘΕΡ)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Γραμματική",
+   "groups": [
+    {
+     "title": "e → ie και o → ue στον ενεστώτα",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Όπως στα *tener*, *poder* και *contar*, έτσι και σε μερικά άλλα ρήματα αλλάζει το φωνήεν του θέματος στην τονισμένη συλλαβή."
+      },
+      {
+       "id": "g1.2",
+       "es": "mantener — mantengo, mantienes, mantiene",
+       "lv": "κρατώ — εγώ κρατώ, εσύ κρατάς, αυτός κρατάει"
+      },
+      {
+       "id": "g1.3",
+       "es": "cerrar — cierro, cierras, cierra",
+       "lv": "κλείνω — εγώ κλείνω, εσύ κλείνεις, αυτός κλείνει"
+      },
+      {
+       "id": "g1.4",
+       "es": "contar — cuento, cuentas, cuenta",
+       "lv": "μετρώ — εγώ μετρώ, εσύ μετράς, αυτός μετράει"
+      }
+     ]
+    },
+    {
+     "title": "Αυτοπαθές ρήμα: *darse la vuelta* — γυρίζω προς τα πίσω",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "yo me doy la vuelta",
+       "lv": "εγώ γυρίζω προς τα πίσω"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú te das la vuelta",
+       "lv": "εσύ γυρίζεις προς τα πίσω"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella se da la vuelta",
+       "lv": "αυτός / αυτή γυρίζει προς τα πίσω"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros nos damos la vuelta",
+       "lv": "εμείς γυρίζουμε προς τα πίσω"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros os dais la vuelta",
+       "lv": "εσείς γυρίζετε προς τα πίσω"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas se dan la vuelta",
+       "lv": "αυτοί / αυτές γυρίζουν προς τα πίσω"
+      }
+     ],
+     "id": "g-vuelta"
+    },
+    {
+     "title": "Προστακτική με το *darse la vuelta*",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "¡date la vuelta!",
+       "lv": "γύρισε προς τα πίσω!"
+      },
+      {
+       "id": "g3.2",
+       "es": "¡daos la vuelta!",
+       "lv": "γυρίστε προς τα πίσω! (σε φίλους)"
+      },
+      {
+       "id": "g3.3",
+       "es": "Señora García, ¡dese la vuelta!",
+       "lv": "Κυρία Γκαρσία, γυρίστε προς τα πίσω!"
+      }
+     ],
+     "id": "g-pav1"
+    },
+    {
+     "title": "*respirar* — αναπνέω",
+     "items": [
+      {
+       "id": "g4.1",
+       "es": "yo respiro",
+       "lv": "εγώ αναπνέω"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú respiras",
+       "lv": "εσύ αναπνέεις"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella respira",
+       "lv": "αυτός / αυτή αναπνέει"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros respiramos",
+       "lv": "εμείς αναπνέουμε"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros respiráis",
+       "lv": "εσείς αναπνέετε"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas respiran",
+       "lv": "αυτοί / αυτές αναπνέουν"
+      }
+     ],
+     "id": "g-resp"
+    },
+    {
+     "title": "Προστακτική με το *respirar*",
+     "items": [
+      {
+       "id": "g5.1",
+       "es": "Pablo, ¡respira hondo!",
+       "lv": "Πάμπλο, πάρε βαθιά αναπνοή!"
+      },
+      {
+       "id": "g5.2",
+       "es": "Pablo y Pedro, ¡respirad hondo!",
+       "lv": "Πάμπλο και Πέδρο, πάρτε βαθιά αναπνοή!"
+      },
+      {
+       "id": "g5.3",
+       "es": "Señora García, ¡respire hondo!",
+       "lv": "Κυρία Γκαρσία, πάρτε βαθιά αναπνοή!"
+      }
+     ],
+     "id": "g-pav2"
+    },
+    {
+     "title": "Μέρη του σώματος",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Με τα μέρη του σώματος χρησιμοποιούμε στα ισπανικά συνήθως το άρθρο, όχι *mi*, *tu*: *Me corto las uñas.* — Κόβω τα νύχια μου. *Levanto la mano.* — Σηκώνω το χέρι."
+      }
+     ]
+    },
+    {
+     "title": "*cada* — κάθε",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Το *cada*, όπως και το ελληνικό «κάθε», δεν αλλάζει ούτε στο γένος ούτε στον αριθμό."
+      },
+      {
+       "id": "g7.2",
+       "es": "cada dedo, cada mano, cada pie",
+       "lv": "κάθε δάχτυλο, κάθε παλάμη, κάθε πέλμα"
+      },
+      {
+       "id": "g7.3",
+       "lv": "Το «όλοι», «όλες», «όλα» είναι *todos los*, *todas las*: *todos los dedos* — όλα τα δάχτυλα."
+      }
+     ]
+    },
+    {
+     "title": "Πληθυντικός με -s",
+     "items": [
+      {
+       "id": "g8.1",
+       "es": "el brazo — los brazos",
+       "lv": "το χέρι — τα χέρια"
+      },
+      {
+       "id": "g8.2",
+       "es": "la mano — las manos",
+       "lv": "η παλάμη — οι παλάμες"
+      },
+      {
+       "id": "g8.3",
+       "es": "el pie — los pies",
+       "lv": "το πέλμα — τα πέλματα"
+      },
+      {
+       "id": "g8.4",
+       "es": "la pierna — las piernas",
+       "lv": "το πόδι — τα πόδια"
+      }
+     ]
+    },
+    {
+     "title": "Πληθυντικός με -es",
+     "items": [
+      {
+       "id": "g9.1",
+       "es": "el árbol — los árboles",
+       "lv": "το δέντρο — τα δέντρα"
+      },
+      {
+       "id": "g9.2",
+       "es": "la mujer — las mujeres",
+       "lv": "η γυναίκα — οι γυναίκες"
+      },
+      {
+       "id": "g9.3",
+       "es": "la flor — las flores",
+       "lv": "το λουλούδι — τα λουλούδια"
+      },
+      {
+       "id": "g9.4",
+       "es": "la pared — las paredes",
+       "lv": "ο τοίχος — οι τοίχοι"
+      }
+     ]
+    },
+    {
+     "title": "Θηλυκό γένος με -a",
+     "items": [
+      {
+       "id": "g10.1",
+       "lv": "Οι λέξεις θηλυκού γένους σε -a παίρνουν στον πληθυντικό -s."
+      },
+      {
+       "id": "g10.2",
+       "es": "el profesor — la profesora — las profesoras",
+       "lv": "ο δάσκαλος — η δασκάλα — οι δασκάλες"
+      },
+      {
+       "id": "g10.3",
+       "es": "el alumno — la alumna — las alumnas",
+       "lv": "ο μαθητής — η μαθήτρια — οι μαθήτριες"
+      },
+      {
+       "id": "g10.4",
+       "es": "el obrero — la obrera — las obreras",
+       "lv": "ο εργάτης — η εργάτρια — οι εργάτριες"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Άσκηση",
+   "intro": "Μετάτρεψε την πρόταση: εγώ → αυτός → εμείς.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "Levanto las piernas. → Levanta las piernas. → Levantamos las piernas.",
+       "lv": "εγώ → αυτός → εμείς"
+      },
+      {
+       "id": "u.2",
+       "es": "Levanto los brazos. → Levanta los brazos. → Levantamos los brazos.",
+       "lv": "εγώ → αυτός → εμείς"
+      },
+      {
+       "id": "u.3",
+       "es": "Doy dos pasos. → Da dos pasos. → Damos dos pasos.",
+       "lv": "εγώ → αυτός → εμείς"
+      },
+      {
+       "id": "u.4",
+       "es": "Me quedo de pie. → Se queda de pie. → Nos quedamos de pie.",
+       "lv": "εγώ → αυτός → εμείς"
+      },
+      {
+       "id": "u.5",
+       "es": "Me doy la vuelta. → Se da la vuelta. → Nos damos la vuelta.",
+       "lv": "εγώ → αυτός → εμείς"
+      },
+      {
+       "id": "u.6",
+       "es": "Estiro un brazo. → Estira un brazo. → Estiramos un brazo.",
+       "lv": "εγώ → αυτός → εμείς"
+      },
+      {
+       "id": "u.7",
+       "es": "Estiro los dos brazos. → Estira los dos brazos. → Estiramos los dos brazos.",
+       "lv": "εγώ → αυτός → εμείς"
+      },
+      {
+       "id": "u.8",
+       "es": "Bajo los dos brazos. → Baja los dos brazos. → Bajamos los dos brazos.",
+       "lv": "εγώ → αυτός → εμείς"
+      },
+      {
+       "id": "u.9",
+       "es": "Giro la cabeza a la izquierda. → Gira la cabeza a la izquierda. → Giramos la cabeza a la izquierda.",
+       "lv": "εγώ → αυτός → εμείς"
+      },
+      {
+       "id": "u.10",
+       "es": "Giro la cabeza a la derecha. → Gira la cabeza a la derecha. → Giramos la cabeza a la derecha.",
+       "lv": "εγώ → αυτός → εμείς"
+      },
+      {
+       "id": "u.11",
+       "es": "Mantengo la cabeza recta. → Mantiene la cabeza recta. → Mantenemos la cabeza recta.",
+       "lv": "εγώ → αυτός → εμείς"
+      },
+      {
+       "id": "u.12",
+       "es": "Respiro hondo. → Respira hondo. → Respiramos hondo.",
+       "lv": "εγώ → αυτός → εμείς"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Μετάφρασε",
+   "intro": "Πες το στα ισπανικά. Μετά η κάρτα δείχνει την απάντηση.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Πόσα χέρια έχει ο άνθρωπος;",
+       "es": "¿Cuántos brazos tiene una persona?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Πόσα πόδια έχεις;",
+       "es": "¿Cuántas piernas tienes?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Πώς είναι το κεφάλι;",
+       "es": "¿Cómo es la cabeza?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Πώς είναι ο κορμός;",
+       "es": "¿Cómo es el torso?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Πώς είναι το χέρι;",
+       "es": "¿Cómo es el brazo?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Πώς είναι το πόδι;",
+       "es": "¿Cómo es la pierna?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Το χέρι είναι μικρό, αλλά το πόδι είναι μεγάλο.",
+       "es": "El brazo es pequeño, pero la pierna es grande."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Πού είναι το στήθος;",
+       "es": "¿Dónde está el pecho?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Πού είναι η πλάτη;",
+       "es": "¿Dónde está la espalda?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Το στήθος είναι μπροστά, η πλάτη είναι πίσω.",
+       "es": "El pecho está delante, la espalda está detrás."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Πόσα δάχτυλα έχει η παλάμη;",
+       "es": "¿Cuántos dedos tiene la mano?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Η παλάμη έχει πέντε δάχτυλα.",
+       "es": "La mano tiene cinco dedos."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Πόσα δάχτυλα έχουν οι δύο παλάμες;",
+       "es": "¿Cuántos dedos tienen las dos manos?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Οι δύο παλάμες έχουν δέκα δάχτυλα.",
+       "es": "Las dos manos tienen diez dedos."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Τι έχει το δάχτυλο;",
+       "es": "¿Qué tiene el dedo?"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Το δάχτυλο έχει ένα νύχι.",
+       "es": "El dedo tiene una uña."
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Τι κάνεις;",
+       "es": "¿Qué haces?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Κόβω και καθαρίζω τα νύχια μου.",
+       "es": "Me corto y me limpio las uñas."
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Τι κάνει ο Πάμπλο;",
+       "es": "¿Qué hace Pablo?"
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Γυμνάζεται.",
+       "es": "Hace gimnasia."
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Πώς γυμνάζονται;",
+       "es": "¿Cómo hacen gimnasia?"
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Σηκώνουν τα πόδια και τα χέρια.",
+       "es": "Levantan las piernas y los brazos."
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Τεντώνουν και τα δύο χέρια.",
+       "es": "Estiran los dos brazos.",
+       "also": [
+        "Estiran ambos brazos."
+       ]
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Κατεβάζουν και τα δύο χέρια.",
+       "es": "Bajan los dos brazos.",
+       "also": [
+        "Bajan ambos brazos."
+       ]
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "Γυρίζουν το κεφάλι δεξιά.",
+       "es": "Giran la cabeza a la derecha."
+      },
+      {
+       "id": "t.26",
+       "type": "translate",
+       "lv": "Ποιος αναπνέει βαθιά;",
+       "es": "¿Quién respira hondo?"
+      },
+      {
+       "id": "t.27",
+       "type": "translate",
+       "lv": "Ο Χαβιέρ και η Άνα αναπνέουν βαθιά.",
+       "es": "Javier y Ana respiran hondo."
+      },
+      {
+       "id": "t.28",
+       "type": "translate",
+       "lv": "Γυμνάζεται και ο Ρομπέρτο;",
+       "es": "¿Roberto también hace gimnasia?",
+       "also": [
+        "¿Hace gimnasia también Roberto?"
+       ]
+      },
+      {
+       "id": "t.29",
+       "type": "translate",
+       "lv": "Όχι, ο Ρομπέρτο και ο Χουάν δεν γυμνάζονται.",
+       "es": "No, Roberto y Juan no hacen gimnasia."
+      },
+      {
+       "id": "t.30",
+       "type": "translate",
+       "lv": "Ρομπέρτο, κάνε γυμναστική!",
+       "es": "Roberto, ¡haz gimnasia!"
+      },
+      {
+       "id": "t.31",
+       "type": "translate",
+       "lv": "Ρομπέρτο και Χουάν, κάντε γυμναστική!",
+       "es": "Roberto y Juan, ¡haced gimnasia!"
+      },
+      {
+       "id": "t.32",
+       "type": "translate",
+       "lv": "Κυρία Γκαρσία, κάντε γυμναστική!",
+       "es": "Señora García, ¡haga gimnasia!"
+      },
+      {
+       "id": "t.33",
+       "type": "translate",
+       "lv": "Κάντε δύο βήματα και μετά μείνετε όρθιος!",
+       "es": "¡Dé dos pasos y después quédese de pie!"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

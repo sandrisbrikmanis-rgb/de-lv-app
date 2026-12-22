@@ -1,0 +1,875 @@
+{
+ "id": "lesson20",
+ "title": "Μάθημα 20",
+ "subtitle": "la casa, όροφοι, de (από τι), al / del",
+ "intro": "Εικοστό μάθημα: το σπίτι, οι όροφοι, τα τακτικά αριθμητικά, το υλικό με de και οι χρονικές λέξεις.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Κείμενο / Ανάγνωση",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Esta casa es alta.",
+       "lv": "Αυτό το σπίτι είναι ψηλό."
+      },
+      {
+       "id": "d.2",
+       "es": "Tiene tres plantas.",
+       "lv": "Έχει τρεις ορόφους."
+      },
+      {
+       "id": "d.3",
+       "es": "En los muros hay ventanas y puertas.",
+       "lv": "Στους εξωτερικούς τοίχους υπάρχουν παράθυρα και πόρτες."
+      },
+      {
+       "id": "d.4",
+       "es": "Los muros son de piedra.",
+       "lv": "Οι εξωτερικοί τοίχοι είναι από πέτρα."
+      },
+      {
+       "id": "d.5",
+       "es": "Las paredes y las puertas son de madera.",
+       "lv": "Οι εσωτερικοί τοίχοι και οι πόρτες είναι από ξύλο."
+      },
+      {
+       "id": "d.6",
+       "es": "Las ventanas son de vidrio.",
+       "lv": "Τα παράθυρα είναι από γυαλί."
+      },
+      {
+       "id": "d.7",
+       "es": "En la casa hay diez pisos.",
+       "lv": "Στο σπίτι υπάρχουν δέκα διαμερίσματα."
+      },
+      {
+       "id": "d.8",
+       "es": "Cada piso tiene tres habitaciones, un recibidor y una cocina.",
+       "lv": "Κάθε διαμέρισμα έχει τρία δωμάτια, ένα χολ και μια κουζίνα."
+      },
+      {
+       "id": "d.9",
+       "es": "Debajo del tejado está el desván.",
+       "lv": "Κάτω από τη στέγη είναι η σοφίτα."
+      },
+      {
+       "id": "d.10",
+       "es": "Debajo de la casa está el sótano.",
+       "lv": "Κάτω από το σπίτι είναι το υπόγειο."
+      },
+      {
+       "id": "d.11",
+       "es": "Sobre el tejado hay tres chimeneas.",
+       "lv": "Πάνω στη στέγη υπάρχουν τρεις καμινάδες."
+      },
+      {
+       "id": "d.12",
+       "es": "El deshollinador sube al tejado y limpia las chimeneas.",
+       "lv": "Ο καπνοδοχοκαθαριστής ανεβαίνει στη στέγη και καθαρίζει τις καμινάδες."
+      },
+      {
+       "id": "d.13",
+       "es": "La ciudad tiene muchas casas.",
+       "lv": "Η πόλη έχει πολλά σπίτια."
+      },
+      {
+       "id": "d.14",
+       "es": "En las casas hay muchos pisos.",
+       "lv": "Στα σπίτια υπάρχουν πολλά διαμερίσματα."
+      },
+      {
+       "id": "d.15",
+       "es": "En los pisos viven muchas personas.",
+       "lv": "Στα διαμερίσματα ζουν πολλοί άνθρωποι."
+      },
+      {
+       "id": "d.16",
+       "es": "Todas las personas trabajan.",
+       "lv": "Όλοι οι άνθρωποι δουλεύουν."
+      },
+      {
+       "id": "d.17",
+       "es": "Todas las personas tienen que trabajar.",
+       "lv": "Όλοι οι άνθρωποι πρέπει να δουλεύουν."
+      },
+      {
+       "id": "d.18",
+       "es": "Vivimos en la cuarta planta.",
+       "lv": "Μένουμε στον τέταρτο όροφο."
+      },
+      {
+       "id": "d.19",
+       "es": "Tengo que subir la leña a la cuarta planta.",
+       "lv": "Πρέπει να ανεβάσω τα ξύλα στον τέταρτο όροφο."
+      },
+      {
+       "id": "d.20",
+       "es": "Llevo la leña a la cocina.",
+       "lv": "Κουβαλάω τα ξύλα στην κουζίνα."
+      },
+      {
+       "id": "d.21",
+       "es": "Meto la leña en la estufa.",
+       "lv": "Βάζω τα ξύλα μέσα στη σόμπα."
+      },
+      {
+       "id": "d.22",
+       "es": "Enciendo la leña.",
+       "lv": "Ανάβω τα ξύλα."
+      },
+      {
+       "id": "d.23",
+       "es": "Pronto la leña arde con una llama clara y brillante.",
+       "lv": "Σύντομα τα ξύλα καίγονται με φωτεινή, λαμπερή φλόγα."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Λεξιλόγιο",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "la casa",
+       "lv": "το σπίτι",
+       "ipa": "λα ΚΑσα"
+      },
+      {
+       "id": "v.2",
+       "es": "la planta",
+       "lv": "ο όροφος",
+       "ipa": "λα ΠΛΑΝ-τα"
+      },
+      {
+       "id": "v.3",
+       "es": "el muro",
+       "lv": "ο εξωτερικός τοίχος, το τείχος",
+       "ipa": "ελ ΜΟΥρο"
+      },
+      {
+       "id": "v.4",
+       "es": "la piedra",
+       "lv": "η πέτρα",
+       "ipa": "λα ΠΙΕδρα"
+      },
+      {
+       "id": "v.5",
+       "es": "la madera",
+       "lv": "το ξύλο (υλικό)",
+       "ipa": "λα μαΔΕρα"
+      },
+      {
+       "id": "v.6",
+       "es": "la leña",
+       "lv": "τα ξύλα (για τη φωτιά)",
+       "ipa": "λα ΛΕνια"
+      },
+      {
+       "id": "v.7",
+       "es": "el vidrio",
+       "lv": "το γυαλί",
+       "ipa": "ελ ΜΠΙδριο"
+      },
+      {
+       "id": "v.8",
+       "es": "de vidrio",
+       "lv": "από γυαλί",
+       "ipa": "ντε ΜΠΙδριο"
+      },
+      {
+       "id": "v.9",
+       "es": "el piso",
+       "lv": "το διαμέρισμα",
+       "ipa": "ελ ΠΙσο"
+      },
+      {
+       "id": "v.10",
+       "es": "el recibidor",
+       "lv": "το χολ",
+       "ipa": "ελ ρρεθιβιΔΟΡ"
+      },
+      {
+       "id": "v.11",
+       "es": "la cocina",
+       "lv": "η κουζίνα",
+       "ipa": "λα κοΘΙνα"
+      },
+      {
+       "id": "v.12",
+       "es": "el tejado",
+       "lv": "η στέγη",
+       "ipa": "ελ τεΧΑδο"
+      },
+      {
+       "id": "v.13",
+       "es": "el desván",
+       "lv": "η σοφίτα",
+       "ipa": "ελ ντεσΒΑΝ"
+      },
+      {
+       "id": "v.14",
+       "es": "el sótano",
+       "lv": "το υπόγειο",
+       "ipa": "ελ ΣΟτανο"
+      },
+      {
+       "id": "v.15",
+       "es": "la chimenea",
+       "lv": "η καμινάδα",
+       "ipa": "λα τσιμεΝΕα"
+      },
+      {
+       "id": "v.16",
+       "es": "el deshollinador",
+       "lv": "ο καπνοδοχοκαθαριστής",
+       "ipa": "ελ ντεσογιναΔΟΡ"
+      },
+      {
+       "id": "v.17",
+       "es": "la ciudad",
+       "lv": "η πόλη",
+       "ipa": "λα θιουΔΑΔ"
+      },
+      {
+       "id": "v.18",
+       "es": "vivir",
+       "lv": "ζω",
+       "ipa": "μπιΒΙΡ"
+      },
+      {
+       "id": "v.19",
+       "es": "llevar",
+       "lv": "κουβαλώ",
+       "ipa": "γιεΒΑΡ"
+      },
+      {
+       "id": "v.20",
+       "es": "subir",
+       "lv": "ανεβάζω· ανεβαίνω",
+       "ipa": "σουΒΙΡ"
+      },
+      {
+       "id": "v.21",
+       "es": "meter",
+       "lv": "βάζω μέσα",
+       "ipa": "μεΤΕΡ"
+      },
+      {
+       "id": "v.22",
+       "es": "la estufa",
+       "lv": "η σόμπα, ο φούρνος",
+       "ipa": "λα εσΤΟΥφα"
+      },
+      {
+       "id": "v.23",
+       "es": "encender",
+       "lv": "ανάβω",
+       "ipa": "ενθενΝΤΕΡ"
+      },
+      {
+       "id": "v.24",
+       "es": "pronto",
+       "lv": "σύντομα",
+       "ipa": "ΠΡΟΝ-το"
+      },
+      {
+       "id": "v.25",
+       "es": "arder",
+       "lv": "καίω, καίγομαι",
+       "ipa": "αρΔΕΡ"
+      },
+      {
+       "id": "v.26",
+       "es": "la llama",
+       "lv": "η φλόγα",
+       "ipa": "λα ΓΙΑμα"
+      },
+      {
+       "id": "v.27",
+       "es": "claro",
+       "lv": "φωτεινός",
+       "ipa": "ΚΛΑρο"
+      },
+      {
+       "id": "v.28",
+       "es": "brillante",
+       "lv": "λαμπερός",
+       "ipa": "μπριΓΙΑΝ-τε"
+      },
+      {
+       "id": "v.29",
+       "es": "la puerta",
+       "lv": "η πόρτα",
+       "ipa": "λα ΠΟΥΕΡτα"
+      },
+      {
+       "id": "v.30",
+       "es": "la ventana",
+       "lv": "το παράθυρο",
+       "ipa": "λα μπεν-ΤΑνα"
+      },
+      {
+       "id": "v.31",
+       "es": "la persona",
+       "lv": "ο άνθρωπος",
+       "ipa": "λα περΣΟνα"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Γραμματική",
+   "groups": [
+    {
+     "title": "Όροφος και διαμέρισμα",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Στην Ισπανία ο όροφος λέγεται *la planta* και το διαμέρισμα *el piso*. Στο Μεξικό ο όροφος λέγεται *el piso* και το διαμέρισμα *el departamento*."
+      },
+      {
+       "id": "g1.2",
+       "es": "Vivimos en la cuarta planta.",
+       "lv": "Μένουμε στον τέταρτο όροφο."
+      },
+      {
+       "id": "g1.3",
+       "es": "El piso tiene tres habitaciones.",
+       "lv": "Το διαμέρισμα έχει τρία δωμάτια."
+      }
+     ],
+     "id": "g-stavs"
+    },
+    {
+     "title": "Τακτικά αριθμητικά",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Το τακτικό αριθμητικό συμφωνεί με το ουσιαστικό στο γένος: *el cuarto piso*, *la cuarta planta*. Τα *primero* και *tercero* πριν από ουσιαστικό αρσενικού γένους χάνουν το -o: *el primer piso*, *el tercer piso*."
+      },
+      {
+       "id": "g2.2",
+       "es": "primero, primera",
+       "lv": "πρώτος, πρώτη"
+      },
+      {
+       "id": "g2.3",
+       "es": "segundo, segunda",
+       "lv": "δεύτερος, δεύτερη"
+      },
+      {
+       "id": "g2.4",
+       "es": "tercero, tercera",
+       "lv": "τρίτος, τρίτη"
+      },
+      {
+       "id": "g2.5",
+       "es": "cuarto, cuarta",
+       "lv": "τέταρτος, τέταρτη"
+      },
+      {
+       "id": "g2.6",
+       "es": "quinto, quinta",
+       "lv": "πέμπτος, πέμπτη"
+      }
+     ],
+     "id": "g-karta"
+    },
+    {
+     "title": "Από τι; — *de* + υλικό",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Το υλικό από το οποίο είναι φτιαγμένο κάτι το λέμε με *de*, χωρίς άρθρο: *¿De qué son los muros?* — Από τι είναι οι τοίχοι;"
+      },
+      {
+       "id": "g3.2",
+       "es": "Los muros son de piedra.",
+       "lv": "Οι εξωτερικοί τοίχοι είναι από πέτρα."
+      },
+      {
+       "id": "g3.3",
+       "es": "Las puertas son de madera.",
+       "lv": "Οι πόρτες είναι από ξύλο."
+      },
+      {
+       "id": "g3.4",
+       "es": "Las ventanas son de vidrio.",
+       "lv": "Τα παράθυρα είναι από γυαλί."
+      }
+     ],
+     "id": "g-de"
+    },
+    {
+     "title": "Πότε; — χρονικές λέξεις",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Το «πότε;» στα ισπανικά είναι *¿cuándo?*. Χρονικές λέξεις που χρησιμοποιούνται συχνά:"
+      },
+      {
+       "id": "g4.2",
+       "es": "de día",
+       "lv": "τη μέρα"
+      },
+      {
+       "id": "g4.3",
+       "es": "de noche",
+       "lv": "τη νύχτα"
+      },
+      {
+       "id": "g4.4",
+       "es": "en verano",
+       "lv": "το καλοκαίρι"
+      },
+      {
+       "id": "g4.5",
+       "es": "en enero",
+       "lv": "τον Ιανουάριο"
+      },
+      {
+       "id": "g4.6",
+       "es": "hace tres días",
+       "lv": "πριν από τρεις μέρες"
+      }
+     ],
+     "id": "g-kad"
+    },
+    {
+     "title": "Πρόθεση + άρθρο",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Στα ισπανικά μόνο δύο προθέσεις ενώνονται με το άρθρο: *a* + *el* = *al*, *de* + *el* = *del*. Οι υπόλοιπες μένουν χωριστά."
+      },
+      {
+       "id": "g5.2",
+       "es": "a el tejado → al tejado",
+       "lv": "στη στέγη (προς τα πού;)"
+      },
+      {
+       "id": "g5.3",
+       "es": "debajo de el tejado → debajo del tejado",
+       "lv": "κάτω από τη στέγη"
+      },
+      {
+       "id": "g5.4",
+       "es": "a la cocina, de la casa",
+       "lv": "στην κουζίνα, από το σπίτι"
+      },
+      {
+       "id": "g5.5",
+       "es": "en el piso",
+       "lv": "στο διαμέρισμα (το en δεν ενώνεται)"
+      }
+     ],
+     "id": "g-al"
+    },
+    {
+     "title": "Ουσιαστικό + *de* + ουσιαστικό",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Οι γερμανικές σύνθετες λέξεις εκφράζονται στα ισπανικά συχνά με *de*. Στα ελληνικά λέμε συνήθως «του», «της» ή «από»: η πόρτα του σπιτιού. Το γένος το ορίζει η πρώτη λέξη (μάθημα 11). Μερικές είναι μία μόνο λέξη."
+      },
+      {
+       "id": "g6.2",
+       "es": "la puerta de la casa",
+       "lv": "η πόρτα του σπιτιού"
+      },
+      {
+       "id": "g6.3",
+       "es": "la casa de piedra",
+       "lv": "το πέτρινο σπίτι"
+      },
+      {
+       "id": "g6.4",
+       "es": "el deshollinador",
+       "lv": "ο καπνοδοχοκαθαριστής"
+      },
+      {
+       "id": "g6.5",
+       "es": "la abuela",
+       "lv": "η γιαγιά"
+      }
+     ],
+     "id": "g-salikt"
+    },
+    {
+     "title": "*encender* — ανάβω",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Στην τονισμένη συλλαβή το e γίνεται ie (όπως στα *querer*, *cerrar*)."
+      },
+      {
+       "id": "g7.1",
+       "es": "yo enciendo",
+       "lv": "εγώ ανάβω"
+      },
+      {
+       "id": "g7.2",
+       "es": "tú enciendes",
+       "lv": "εσύ ανάβεις"
+      },
+      {
+       "id": "g7.3",
+       "es": "él / ella enciende",
+       "lv": "αυτός / αυτή ανάβει"
+      },
+      {
+       "id": "g7.4",
+       "es": "nosotros encendemos",
+       "lv": "εμείς ανάβουμε"
+      },
+      {
+       "id": "g7.5",
+       "es": "vosotros encendéis",
+       "lv": "εσείς ανάβετε"
+      },
+      {
+       "id": "g7.6",
+       "es": "ellos / ellas encienden",
+       "lv": "αυτοί / αυτές ανάβουν"
+      }
+     ],
+     "id": "g-encender"
+    },
+    {
+     "title": "*llevar* και *subir*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "*llevar* — κουβαλάω (κάπου), *subir* — ανεβάζω ή ανεβαίνω. Κλίνονται όπως τα *cantar* και *vivir* αντίστοιχα."
+      },
+      {
+       "id": "g8.2",
+       "es": "Subo la leña a la cuarta planta.",
+       "lv": "Ανεβάζω τα ξύλα στον τέταρτο όροφο."
+      },
+      {
+       "id": "g8.3",
+       "es": "El deshollinador sube al tejado.",
+       "lv": "Ο καπνοδοχοκαθαριστής ανεβαίνει στη στέγη."
+      }
+     ],
+     "id": "g-subir"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Προφορά",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Το γράμμα h δεν προφέρεται: *deshollinador* (ντεσογιναΔΟΡ)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Τα γράμματα ll προφέρονται γι: *llama* (ΓΙΑμα), *brillante* (μπριΓΙΑΝ-τε)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Το γράμμα v προφέρεται όπως το b: μπ στην αρχή της λέξης και β ανάμεσα σε φωνήεντα: *vidrio* (ΜΠΙδριο), *vivir* (μπιΒΙΡ)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Τα γράμματα ch ακούγονται σαν παχύ τσ: *chimenea* (τσιμεΝΕα)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Το γράμμα c πριν από e και i στην Ισπανία προφέρεται θ: *cocina* (κοΘΙνα), *encender* (ενθενΝΤΕΡ)."
+      },
+      {
+       "id": "i.6",
+       "lv": "Το γράμμα j προφέρεται χ: *tejado* (τεΧΑδο)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Άσκηση",
+   "intro": "Πού; — *en*, προς τα πού; — *a* (*al*). Θυμήσου: *de* + *el* = *del*.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "es": "El lobo vive ... el bosque.",
+       "answer": "El lobo vive en el bosque."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "es": "Este hombre vive ... la casa.",
+       "answer": "Este hombre vive en la casa."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "es": "El deshollinador está ... el tejado.",
+       "answer": "El deshollinador está en el tejado."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "es": "El granjero trabaja ... el campo.",
+       "answer": "El granjero trabaja en el campo."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "es": "La granjera trabaja ... el prado.",
+       "answer": "La granjera trabaja en el prado."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "es": "El leñador sierra la madera ... el granero.",
+       "answer": "El leñador sierra la madera en el granero."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "es": "El alumno pone el vaso ... la cómoda.",
+       "answer": "El alumno pone el vaso en la cómoda."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "es": "El cazador va ... bosque.",
+       "answer": "El cazador va al bosque."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "es": "El gato se mete debajo ... banco.",
+       "answer": "El gato se mete debajo del banco."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "es": "La pelota rueda debajo ... armario.",
+       "answer": "La pelota rueda debajo del armario."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "es": "Este hombre cruza ... puente.",
+       "answer": "Este hombre cruza el puente."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "es": "Aquel hombre está debajo ... puente.",
+       "answer": "Aquel hombre está debajo del puente."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "es": "Hay un espejo ... la pared.",
+       "answer": "Hay un espejo en la pared."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "es": "El hermano pone el jarrón delante ... espejo.",
+       "answer": "El hermano pone el jarrón delante del espejo."
+      },
+      {
+       "id": "f.15",
+       "type": "fill",
+       "es": "Al niño le gusta ir ... la calle.",
+       "answer": "Al niño le gusta ir a la calle."
+      },
+      {
+       "id": "f.16",
+       "type": "fill",
+       "es": "Al niño le gusta jugar ... la calle.",
+       "answer": "Al niño le gusta jugar en la calle."
+      },
+      {
+       "id": "f.17",
+       "type": "fill",
+       "es": "Al niño le gusta jugar ... el jardín.",
+       "answer": "Al niño le gusta jugar en el jardín."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Μετάφρασε",
+   "intro": "Πες το στα ισπανικά. Μετά η κάρτα δείχνει την απάντηση.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Τι είναι ψηλό;",
+       "es": "¿Qué es alto?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Πόσους ορόφους έχει το σπίτι;",
+       "es": "¿Cuántas plantas tiene la casa?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Πού υπάρχουν παράθυρα και πόρτες;",
+       "es": "¿Dónde hay ventanas y puertas?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Από τι είναι οι τοίχοι;",
+       "es": "¿De qué son los muros?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Από τι είναι οι πόρτες;",
+       "es": "¿De qué son las puertas?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Από τι είναι τα παράθυρα;",
+       "es": "¿De qué son las ventanas?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Πού υπάρχουν δέκα διαμερίσματα;",
+       "es": "¿Dónde hay diez pisos?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Τι έχει κάθε διαμέρισμα;",
+       "es": "¿Qué tiene cada piso?",
+       "also": [
+        "¿Qué hay en cada piso?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Πού είναι το υπόγειο;",
+       "es": "¿Dónde está el sótano?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Πού είναι η σοφίτα;",
+       "es": "¿Dónde está el desván?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Πού υπάρχουν τρεις καμινάδες;",
+       "es": "¿Dónde hay tres chimeneas?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Πού ανεβαίνει ο καπνοδοχοκαθαριστής;",
+       "es": "¿Adónde sube el deshollinador?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Πού στέκεται;",
+       "es": "¿Dónde está?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Τι κάνει αυτός;",
+       "es": "¿Qué hace?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Τι έχει η πόλη;",
+       "es": "¿Qué tiene la ciudad?"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Πού υπάρχουν πολλά διαμερίσματα;",
+       "es": "¿Dónde hay muchos pisos?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Πού ζουν πολλοί άνθρωποι;",
+       "es": "¿Dónde viven muchas personas?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Ποιος δουλεύει;",
+       "es": "¿Quién trabaja?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Ποιος πρέπει να δουλέψει;",
+       "es": "¿Quién tiene que trabajar?"
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Σε ποιον όροφο μένεις;",
+       "es": "¿En qué planta vives?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Πού πρέπει να πας τα ξύλα;",
+       "es": "¿Adónde tienes que llevar la leña?"
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Πού βάζεις τα ξύλα;",
+       "es": "¿Dónde metes la leña?"
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Τι ανάβεις;",
+       "es": "¿Qué enciendes?"
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Τι καίγεται με φωτεινή φλόγα;",
+       "es": "¿Qué arde con una llama clara?"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,794 @@
+{
+ "id": "lesson21",
+ "title": "Μάθημα 21",
+ "subtitle": "¿de dónde? / ¿adónde? / ¿dónde?, de / desde / con",
+ "intro": "Εικοστό πρώτο μάθημα: ¿de dónde? (από πού;), ¿adónde? και ¿dónde?, οι προθέσεις de, desde και con.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Κείμενο / Ανάγνωση",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Los leñadores trabajan en el granero.",
+       "lv": "Οι ξυλοκόποι δουλεύουν στον αχυρώνα."
+      },
+      {
+       "id": "d.2",
+       "es": "Sierran y parten leña.",
+       "lv": "Πριονίζουν και σκίζουν ξύλα."
+      },
+      {
+       "id": "d.3",
+       "es": "Tienen sierras y hachas.",
+       "lv": "Έχουν πριόνια και τσεκούρια."
+      },
+      {
+       "id": "d.4",
+       "es": "Dos hombres sierran con una sierra; un hombre parte la leña con un hacha.",
+       "lv": "Δύο άντρες πριονίζουν με ένα πριόνι· ένας άντρας σκίζει τα ξύλα με ένα τσεκούρι."
+      },
+      {
+       "id": "d.5",
+       "es": "El padre está en el campo.",
+       "lv": "Ο πατέρας είναι στο χωράφι."
+      },
+      {
+       "id": "d.6",
+       "es": "Viene del campo.",
+       "lv": "Έρχεται από το χωράφι."
+      },
+      {
+       "id": "d.7",
+       "es": "Tiene un hacha en la mano.",
+       "lv": "Έχει ένα τσεκούρι στο χέρι."
+      },
+      {
+       "id": "d.8",
+       "es": "Quiere ir al granero.",
+       "lv": "Θέλει να πάει στον αχυρώνα."
+      },
+      {
+       "id": "d.9",
+       "es": "Quiere ayudar a los leñadores.",
+       "lv": "Θέλει να βοηθήσει τους ξυλοκόπους."
+      },
+      {
+       "id": "d.10",
+       "es": "Un hombre baja de la montaña.",
+       "lv": "Ένας άντρας κατεβαίνει από το βουνό."
+      },
+      {
+       "id": "d.11",
+       "es": "Cruza el puente y llega al patio.",
+       "lv": "Περνάει τη γέφυρα και φτάνει στην αυλή."
+      },
+      {
+       "id": "d.12",
+       "es": "Quiere hablar con el padre.",
+       "lv": "Θέλει να μιλήσει με τον πατέρα."
+      },
+      {
+       "id": "d.13",
+       "es": "La madre sale de casa.",
+       "lv": "Η μητέρα βγαίνει από το σπίτι."
+      },
+      {
+       "id": "d.14",
+       "es": "Va al patio y llama al padre.",
+       "lv": "Πηγαίνει στην αυλή και φωνάζει τον πατέρα."
+      },
+      {
+       "id": "d.15",
+       "es": "El padre sale del granero.",
+       "lv": "Ο πατέρας βγαίνει από τον αχυρώνα."
+      },
+      {
+       "id": "d.16",
+       "es": "Saluda al hombre y entra con él en la habitación.",
+       "lv": "Χαιρετάει τον άντρα και μπαίνει μαζί του στο δωμάτιο."
+      },
+      {
+       "id": "d.17",
+       "es": "La granjera sale de la cocina.",
+       "lv": "Η αγρότισσα βγαίνει από την κουζίνα."
+      },
+      {
+       "id": "d.18",
+       "es": "Tiene que ir a buscar leche.",
+       "lv": "Πρέπει να πάει να φέρει γάλα."
+      },
+      {
+       "id": "d.19",
+       "es": "Corre al sótano.",
+       "lv": "Τρέχει στο υπόγειο."
+      },
+      {
+       "id": "d.20",
+       "es": "Coge la leche.",
+       "lv": "Παίρνει το γάλα."
+      },
+      {
+       "id": "d.21",
+       "es": "Sube del sótano con un cubo.",
+       "lv": "Ανεβαίνει από το υπόγειο με έναν κουβά."
+      },
+      {
+       "id": "d.22",
+       "es": "Vuelve a la cocina.",
+       "lv": "Γυρίζει στην κουζίνα."
+      },
+      {
+       "id": "d.23",
+       "es": "Trabaja con aplicación en la cocina.",
+       "lv": "Δουλεύει με επιμέλεια στην κουζίνα."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Λεξιλόγιο",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "el leñador",
+       "lv": "ο ξυλοκόπος",
+       "ipa": "ελ λενιαΔΟΡ"
+      },
+      {
+       "id": "v.2",
+       "es": "serrar",
+       "lv": "πριονίζω",
+       "ipa": "σεΡΡΑΡ"
+      },
+      {
+       "id": "v.3",
+       "es": "partir leña",
+       "lv": "σκίζω ξύλα",
+       "ipa": "παρΤΙΡ ΛΕνια"
+      },
+      {
+       "id": "v.4",
+       "es": "el hacha",
+       "lv": "το τσεκούρι",
+       "ipa": "ελ Ατσα"
+      },
+      {
+       "id": "v.5",
+       "es": "de",
+       "lv": "νο",
+       "ipa": "ντε"
+      },
+      {
+       "id": "v.6",
+       "es": "desde",
+       "lv": "από (από κάποιο μέρος)",
+       "ipa": "ΝΤΕΣδε"
+      },
+      {
+       "id": "v.7",
+       "es": "con",
+       "lv": "με",
+       "ipa": "κον"
+      },
+      {
+       "id": "v.8",
+       "es": "ayudar",
+       "lv": "βοηθώ",
+       "ipa": "αγιουΔΑΡ"
+      },
+      {
+       "id": "v.9",
+       "es": "salir de",
+       "lv": "βγαίνω από",
+       "ipa": "σαΛΙΡ ντε"
+      },
+      {
+       "id": "v.10",
+       "es": "yo salgo",
+       "lv": "εγώ βγαίνω",
+       "ipa": "γιο ΣΑΛγο"
+      },
+      {
+       "id": "v.11",
+       "es": "tú sales",
+       "lv": "εσύ βγαίνεις",
+       "ipa": "του ΣΑλες"
+      },
+      {
+       "id": "v.12",
+       "es": "él sale",
+       "lv": "αυτός βγαίνει",
+       "ipa": "ελ ΣΑλε"
+      },
+      {
+       "id": "v.13",
+       "es": "bajar de",
+       "lv": "κατεβαίνω από",
+       "ipa": "μπαΧΑΡ ντε"
+      },
+      {
+       "id": "v.14",
+       "es": "llamar",
+       "lv": "φωνάζω, καλώ",
+       "ipa": "γιαΜΑΡ"
+      },
+      {
+       "id": "v.15",
+       "es": "ir a buscar",
+       "lv": "πάω να φέρω",
+       "ipa": "ιρ α μπουσΚΑΡ"
+      },
+      {
+       "id": "v.16",
+       "es": "correr",
+       "lv": "τρέχω, βιάζομαι",
+       "ipa": "κοΡΡΕΡ"
+      },
+      {
+       "id": "v.17",
+       "es": "volver",
+       "lv": "γυρίζω, επιστρέφω",
+       "ipa": "μπολΒΕΡ"
+      },
+      {
+       "id": "v.18",
+       "es": "encontrar",
+       "lv": "βρίσκω",
+       "ipa": "εν-κον-ΤΡΑΡ"
+      },
+      {
+       "id": "v.19",
+       "es": "ver",
+       "lv": "βλέπω",
+       "ipa": "μπερ"
+      },
+      {
+       "id": "v.20",
+       "es": "tú ves",
+       "lv": "εσύ βλέπεις",
+       "ipa": "του μπες"
+      },
+      {
+       "id": "v.21",
+       "es": "él ve",
+       "lv": "αυτός βλέπει",
+       "ipa": "ελ μπε"
+      },
+      {
+       "id": "v.22",
+       "es": "con aplicación",
+       "lv": "επιμελώς",
+       "ipa": "κον απλικαΘΙΟΝ"
+      },
+      {
+       "id": "v.23",
+       "es": "el granero",
+       "lv": "ο αχυρώνας",
+       "ipa": "ελ γκραΝΕρο"
+      },
+      {
+       "id": "v.24",
+       "es": "el campo",
+       "lv": "το χωράφι",
+       "ipa": "ελ ΚΑΜ-πο"
+      },
+      {
+       "id": "v.25",
+       "es": "la montaña",
+       "lv": "το βουνό",
+       "ipa": "λα μον-ΤΑνια"
+      },
+      {
+       "id": "v.26",
+       "es": "el puente",
+       "lv": "η γέφυρα",
+       "ipa": "ελ ΠΟΥΕΝ-τε"
+      },
+      {
+       "id": "v.27",
+       "es": "el patio",
+       "lv": "η αυλή",
+       "ipa": "ελ ΠΑτιο"
+      },
+      {
+       "id": "v.28",
+       "es": "el sótano",
+       "lv": "το υπόγειο",
+       "ipa": "ελ ΣΟτανο"
+      },
+      {
+       "id": "v.29",
+       "es": "la cocina",
+       "lv": "η κουζίνα",
+       "ipa": "λα κοΘΙνα"
+      },
+      {
+       "id": "v.30",
+       "es": "la leche",
+       "lv": "το γάλα",
+       "ipa": "λα ΛΕτσε"
+      },
+      {
+       "id": "v.31",
+       "es": "el cubo",
+       "lv": "ο κουβάς",
+       "ipa": "ελ ΚΟΥβο"
+      },
+      {
+       "id": "v.32",
+       "es": "la sierra",
+       "lv": "το πριόνι",
+       "ipa": "λα ΣΙΕρρα"
+      },
+      {
+       "id": "v.33",
+       "es": "llegar",
+       "lv": "φτάνω",
+       "ipa": "γιεΓΑΡ"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Γραμματική",
+   "groups": [
+    {
+     "title": "*de*, *desde*, *con*",
+     "items": [
+      {
+       "id": "g1.1",
+       "es": "de",
+       "lv": "από, του / της"
+      },
+      {
+       "id": "g1.2",
+       "es": "desde",
+       "lv": "από (κάποιο μέρος, κάποια στιγμή και μετά)"
+      },
+      {
+       "id": "g1.3",
+       "es": "con",
+       "lv": "με"
+      },
+      {
+       "id": "g1.4",
+       "es": "con el hombre",
+       "lv": "με τον άντρα"
+      },
+      {
+       "id": "g1.5",
+       "es": "del campo",
+       "lv": "από το χωράφι"
+      },
+      {
+       "id": "g1.6",
+       "es": "de la cocina",
+       "lv": "από την κουζίνα"
+      },
+      {
+       "id": "g1.7",
+       "lv": "Το ουσιαστικό μετά την πρόθεση δεν αλλάζει. *de* + *el* = *del* (μαθήματα 19 και 20)."
+      }
+     ],
+     "id": "g-de"
+    },
+    {
+     "title": "Από πού; — *¿de dónde?*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Στα γερμανικά το «από» είναι δύο λέξεις (aus και von), στα ισπανικά, όπως και στα ελληνικά, φτάνει μία — *de*. Το πώς γίνεται η κίνηση το δείχνει το ρήμα: *salir de* — βγαίνω από, *sacar de* — βγάζω από, *bajar de* — κατεβαίνω από, *quitar de* — παίρνω, κατεβάζω από."
+      },
+      {
+       "id": "g2.2",
+       "es": "La granjera está en la cocina.",
+       "lv": "Η αγρότισσα είναι στην κουζίνα."
+      },
+      {
+       "id": "g2.3",
+       "es": "¿De dónde sale?",
+       "lv": "Από πού βγαίνει;"
+      },
+      {
+       "id": "g2.4",
+       "es": "Sale de la cocina.",
+       "lv": "Βγαίνει από την κουζίνα."
+      },
+      {
+       "id": "g2.5",
+       "es": "El libro está en el armario.",
+       "lv": "Το βιβλίο είναι μέσα στην ντουλάπα."
+      },
+      {
+       "id": "g2.6",
+       "es": "Saco el libro del armario.",
+       "lv": "Βγάζω το βιβλίο από την ντουλάπα."
+      },
+      {
+       "id": "g2.7",
+       "es": "El niño está en el tejado.",
+       "lv": "Το αγόρι είναι πάνω στη στέγη."
+      },
+      {
+       "id": "g2.8",
+       "es": "Baja del tejado.",
+       "lv": "Κατεβαίνει από τη στέγη."
+      },
+      {
+       "id": "g2.9",
+       "es": "Quito el libro del armario.",
+       "lv": "Κατεβάζω το βιβλίο από την ντουλάπα."
+      }
+     ],
+     "id": "g-dedonde"
+    },
+    {
+     "title": "*¿de dónde?* / *¿adónde?* / *¿dónde?*",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "¿De dónde viene? — Viene del campo.",
+       "lv": "Από πού έρχεται; — Από το χωράφι."
+      },
+      {
+       "id": "g3.2",
+       "es": "¿Adónde va? — Va al granero.",
+       "lv": "Πού πηγαίνει; — Στον αχυρώνα."
+      },
+      {
+       "id": "g3.3",
+       "es": "¿Dónde trabaja? — Trabaja en el granero.",
+       "lv": "Πού δουλεύει; — Στον αχυρώνα."
+      }
+     ],
+     "id": "g-trisj"
+    },
+    {
+     "title": "Από κάποιον άνθρωπο — *de casa de*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Όταν έρχομαι από κάποιον (από το σπίτι του), στα ισπανικά λέω *de casa de*: *Venimos de casa del amigo.* — Ερχόμαστε από το σπίτι του φίλου."
+      }
+     ],
+     "id": "g-casade"
+    },
+    {
+     "title": "Υλικό",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Το υλικό από το οποίο είναι φτιαγμένο κάτι το λέμε με *de* (μάθημα 20)."
+      },
+      {
+       "id": "g5.2",
+       "es": "Las puertas son de madera.",
+       "lv": "Οι πόρτες είναι από ξύλο."
+      },
+      {
+       "id": "g5.3",
+       "es": "Las ventanas son de vidrio.",
+       "lv": "Τα παράθυρα είναι από γυαλί."
+      },
+      {
+       "id": "g5.4",
+       "es": "Las almohadas son de plumas.",
+       "lv": "Τα μαξιλάρια είναι από πούπουλα."
+      },
+      {
+       "id": "g5.5",
+       "es": "Con la lana se hace ropa.",
+       "lv": "Από το μαλλί φτιάχνουν ρούχα."
+      }
+     ],
+     "id": "g-mat"
+    },
+    {
+     "title": "*volver* και *volver a*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Το *volver* σημαίνει «γυρίζω, επιστρέφω». Το *volver a* + βασικός τύπος του ρήματος σημαίνει «κάνω κάτι ξανά» (μάθημα 17)."
+      },
+      {
+       "id": "g6.2",
+       "es": "Vuelve a la cocina.",
+       "lv": "Γυρίζει στην κουζίνα."
+      },
+      {
+       "id": "g6.3",
+       "es": "Vuelve a trabajar.",
+       "lv": "Δουλεύει ξανά."
+      }
+     ],
+     "id": "g-volver"
+    },
+    {
+     "title": "*salir* — βγαίνω",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Στο πρώτο πρόσωπο το *salir* γίνεται *salgo*, οι υπόλοιποι τύποι είναι ομαλοί (όπως στο *vivir*)."
+      },
+      {
+       "id": "g7.1",
+       "es": "yo salgo",
+       "lv": "εγώ βγαίνω"
+      },
+      {
+       "id": "g7.2",
+       "es": "tú sales",
+       "lv": "εσύ βγαίνεις"
+      },
+      {
+       "id": "g7.3",
+       "es": "él / ella sale",
+       "lv": "αυτός / αυτή βγαίνει"
+      },
+      {
+       "id": "g7.4",
+       "es": "nosotros salimos",
+       "lv": "εμείς βγαίνουμε"
+      },
+      {
+       "id": "g7.5",
+       "es": "vosotros salís",
+       "lv": "εσείς βγαίνετε"
+      },
+      {
+       "id": "g7.6",
+       "es": "ellos / ellas salen",
+       "lv": "αυτοί / αυτές βγαίνουν"
+      }
+     ],
+     "id": "g-salir"
+    },
+    {
+     "title": "*el hacha*, *un hacha*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Το *hacha* είναι λέξη θηλυκού γένους, αλλά, όπως και στο *el agua*, στον ενικό λέμε *el hacha*, *un hacha*. Στον πληθυντικό — *las hachas*."
+      }
+     ],
+     "id": "g-hacha"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Προφορά",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Το γράμμα h δεν προφέρεται, αλλά το ch ακούγεται σαν παχύ τσ: *hacha* (Ατσα)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Το ñ ακούγεται όπως το νι στη λέξη «εννιά»: *leñador* (λενιαΔΟΡ)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Τα γράμματα ll προφέρονται γι: *llegar* (γιεΓΑΡ), *llamar* (γιαΜΑΡ)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Τα γράμματα rr προφέρονται με πολλά χτυπήματα της γλώσσας: *serrar* (σεΡΡΑΡ), *correr* (κοΡΡΕΡ)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Το γράμμα j προφέρεται χ: *bajar* (μπαΧΑΡ)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Άσκηση",
+   "intro": "Απάντησε σύμφωνα με το κείμενο ανάγνωσης.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "¿De dónde viene el padre? → El padre viene del campo.",
+       "lv": "ερώτηση → απάντηση"
+      },
+      {
+       "id": "u.2",
+       "es": "¿Adónde quiere ir? → Quiere ir al granero.",
+       "lv": "ερώτηση → απάντηση"
+      },
+      {
+       "id": "u.3",
+       "es": "¿Dónde habla con los leñadores? → Habla con los leñadores en el granero.",
+       "lv": "ερώτηση → απάντηση"
+      },
+      {
+       "id": "u.4",
+       "es": "¿De dónde baja el hombre? → El hombre baja de la montaña.",
+       "lv": "ερώτηση → απάντηση"
+      },
+      {
+       "id": "u.5",
+       "es": "¿Adónde llega? → Llega al patio.",
+       "lv": "ερώτηση → απάντηση"
+      },
+      {
+       "id": "u.6",
+       "es": "¿Dónde encuentra al padre? → Encuentra al padre en el patio.",
+       "lv": "ερώτηση → απάντηση"
+      },
+      {
+       "id": "u.7",
+       "es": "¿De dónde sale la madre? → La madre sale de casa.",
+       "lv": "ερώτηση → απάντηση"
+      },
+      {
+       "id": "u.8",
+       "es": "¿Adónde va? → Va al patio.",
+       "lv": "ερώτηση → απάντηση"
+      },
+      {
+       "id": "u.9",
+       "es": "¿Dónde ve al hombre? → Ve al hombre en el patio.",
+       "lv": "ερώτηση → απάντηση"
+      },
+      {
+       "id": "u.10",
+       "es": "¿De dónde sale la granjera? → La granjera sale de la cocina.",
+       "lv": "ερώτηση → απάντηση"
+      },
+      {
+       "id": "u.11",
+       "es": "¿Adónde corre? → Corre al sótano.",
+       "lv": "ερώτηση → απάντηση"
+      },
+      {
+       "id": "u.12",
+       "es": "¿Dónde hay un cubo con leche? → Hay un cubo con leche en el sótano.",
+       "lv": "ερώτηση → απάντηση"
+      },
+      {
+       "id": "u.13",
+       "es": "¿De dónde sube? → Sube del sótano.",
+       "lv": "ερώτηση → απάντηση"
+      },
+      {
+       "id": "u.14",
+       "es": "¿Adónde vuelve? → Vuelve a la cocina.",
+       "lv": "ερώτηση → απάντηση"
+      },
+      {
+       "id": "u.15",
+       "es": "¿Dónde trabaja con aplicación? → Trabaja con aplicación en la cocina.",
+       "lv": "ερώτηση → απάντηση"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Μετάφρασε",
+   "intro": "Πες το στα ισπανικά. Μετά η κάρτα δείχνει την απάντηση.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Όλα τα τετράδια είναι μέσα στη σάκα.",
+       "es": "Todos los cuadernos están en la mochila."
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Βγάζω τα τετράδια από τη σάκα.",
+       "es": "Saco los cuadernos de la mochila."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Βγάζω το ρολόι από την τσέπη.",
+       "es": "Saco el reloj del bolsillo."
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Ένας κουβάς με γάλα βρίσκεται στο υπόγειο.",
+       "es": "Hay un cubo con leche en el sótano.",
+       "also": [
+        "El cubo con leche está en el sótano."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Βγάζω τον κουβά από το υπόγειο.",
+       "es": "Saco el cubo del sótano.",
+       "also": [
+        "Subo el cubo del sótano."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Βγάζω τον σκούφο από το κεφάλι.",
+       "es": "Me quito el gorro de la cabeza.",
+       "also": [
+        "Me quito el gorro."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Η εικόνα κρέμεται στον τοίχο.",
+       "es": "El cuadro está en la pared.",
+       "also": [
+        "El cuadro cuelga de la pared."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Ο πατέρας κατεβάζει την εικόνα από τον τοίχο.",
+       "es": "El padre quita el cuadro de la pared."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Οι παρτιτούρες βρίσκονται πάνω στο πιάνο.",
+       "es": "Las partituras están sobre el piano.",
+       "also": [
+        "Las partituras están en el piano."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Παίρνω τις παρτιτούρες από το πιάνο.",
+       "es": "Quito las partituras del piano."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Ερχόμαστε από το σπίτι του φίλου.",
+       "es": "Venimos de casa del amigo."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Ερχόμαστε από το σπίτι της φίλης.",
+       "es": "Venimos de casa de la amiga."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Ερχόμαστε από το σπίτι του δασκάλου.",
+       "es": "Venimos de casa del profesor."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Όλοι έρχονται από το σπίτι του φίλου, της φίλης και του δασκάλου.",
+       "es": "Todos vienen de casa del amigo, de la amiga y del profesor."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
