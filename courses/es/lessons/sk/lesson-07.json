@@ -1,0 +1,454 @@
+{
+ "id": "lesson7",
+ "title": "Lekcia 7",
+ "subtitle": "Rozkazovací spôsob, forma oslovenia a množné číslo",
+ "intro": "Siedma lekcia: rozkazovací spôsob, forma oslovenia a množné číslo.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialógy / vety",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Luis, ¡canta una canción! ¿Qué haces? Canto una canción.",
+       "lv": "Luis, spievaj pesničku! Čo robíš? Spievam pesničku."
+      },
+      {
+       "id": "d.2",
+       "es": "Luis y Elena, ¡cantad una canción! ¿Qué hacéis? Cantamos una canción.",
+       "lv": "Luis a Elena, spievajte pesničku! Čo robíte? Spievame pesničku."
+      },
+      {
+       "id": "d.3",
+       "es": "Señora García, ¡cante una canción, por favor! ¿Qué hace usted? Canto una canción.",
+       "lv": "Pani García, spievajte, prosím, pesničku! Čo robíte? Spievam pesničku."
+      },
+      {
+       "id": "d.4",
+       "es": "Luis, ¡cuenta los platos! ¿Qué hace Luis? Cuenta los platos.",
+       "lv": "Luis, počítaj taniere! Čo robí Luis? Počíta taniere."
+      },
+      {
+       "id": "d.5",
+       "es": "Luis y Elena, ¡contad los platos! ¿Qué hacen Luis y Elena? Cuentan los platos.",
+       "lv": "Luis a Elena, počítajte taniere! Čo robia Luis a Elena? Počítajú taniere."
+      },
+      {
+       "id": "d.6",
+       "es": "Señora García, ¡cuente los platos, por favor!",
+       "lv": "Pani García, počítajte, prosím, taniere!"
+      },
+      {
+       "id": "d.7",
+       "es": "Luis, ¡abre la ventana! ¿Qué hace Luis? Abre la ventana.",
+       "lv": "Luis, otvor okno! Čo robí Luis? Otvára okno."
+      },
+      {
+       "id": "d.8",
+       "es": "Luis y Elena, ¡abrid las ventanas! ¿Qué hacen Luis y Elena? Abren las ventanas.",
+       "lv": "Luis a Elena, otvorte okná! Čo robia Luis a Elena? Otvárajú okná."
+      },
+      {
+       "id": "d.9",
+       "es": "Señora García, ¡abra todas las ventanas, por favor!",
+       "lv": "Pani García, otvorte, prosím, všetky okná!"
+      },
+      {
+       "id": "d.10",
+       "es": "La señora García abre todas las ventanas.",
+       "lv": "Pani García otvára všetky okná."
+      },
+      {
+       "id": "d.11",
+       "es": "Es el espejo. Son los espejos.",
+       "lv": "Je to zrkadlo. Sú to zrkadlá."
+      },
+      {
+       "id": "d.12",
+       "es": "Es el trapo. Son los trapos.",
+       "lv": "Je to handra. Sú to handry."
+      },
+      {
+       "id": "d.13",
+       "es": "Es la pala de cavar. Son las palas de cavar.",
+       "lv": "Je to rýľ. Sú to rýle."
+      },
+      {
+       "id": "d.14",
+       "es": "Es la escoba. Son las escobas.",
+       "lv": "Je to metla. Sú to metly."
+      },
+      {
+       "id": "d.15",
+       "es": "Es la pala. Son las palas.",
+       "lv": "Je to lopatka. Sú to lopatky."
+      },
+      {
+       "id": "d.16",
+       "es": "Es el cuenco. Son los cuencos.",
+       "lv": "Je to misa. Sú to misy."
+      },
+      {
+       "id": "d.17",
+       "es": "Es la habitación. Son las habitaciones.",
+       "lv": "Je to izba. Sú to izby."
+      },
+      {
+       "id": "d.18",
+       "es": "Es la orilla. Son las orillas.",
+       "lv": "Je to breh. Sú to brehy."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Slová",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "cantar",
+       "lv": "spievať",
+       "ipa": "kanTAR"
+      },
+      {
+       "id": "v.2",
+       "es": "¡canta!",
+       "lv": "spievaj!",
+       "ipa": "KANta"
+      },
+      {
+       "id": "v.3",
+       "es": "¡cantad!",
+       "lv": "spievajte! (priateľom)",
+       "ipa": "kanTAD"
+      },
+      {
+       "id": "v.4",
+       "es": "¡cante usted!",
+       "lv": "spievajte! (zdvorilo)",
+       "ipa": "KANte usTED"
+      },
+      {
+       "id": "v.5",
+       "es": "la canción",
+       "lv": "pesnička",
+       "ipa": "la kanTHJON"
+      },
+      {
+       "id": "v.6",
+       "es": "usted",
+       "lv": "Vy",
+       "ipa": "usTED"
+      },
+      {
+       "id": "v.7",
+       "es": "contar",
+       "lv": "počítať",
+       "ipa": "konTAR"
+      },
+      {
+       "id": "v.8",
+       "es": "la señora",
+       "lv": "pani",
+       "ipa": "la seŇOra"
+      },
+      {
+       "id": "v.9",
+       "es": "abrir",
+       "lv": "otvárať, otvoriť",
+       "ipa": "aBRIR"
+      },
+      {
+       "id": "v.10",
+       "es": "la ventana",
+       "lv": "okno",
+       "ipa": "la benTAna"
+      },
+      {
+       "id": "v.11",
+       "es": "todos, todas",
+       "lv": "všetci, všetky",
+       "ipa": "TOdos, TOdas"
+      },
+      {
+       "id": "v.12",
+       "es": "el espejo",
+       "lv": "zrkadlo",
+       "ipa": "el esPEcho"
+      },
+      {
+       "id": "v.13",
+       "es": "el trapo",
+       "lv": "handra",
+       "ipa": "el TRApo"
+      },
+      {
+       "id": "v.14",
+       "es": "la pala de cavar",
+       "lv": "rýľ",
+       "ipa": "la PAla de kaBAR"
+      },
+      {
+       "id": "v.15",
+       "es": "la escoba",
+       "lv": "metla",
+       "ipa": "la esKOba"
+      },
+      {
+       "id": "v.16",
+       "es": "la pala",
+       "lv": "lopatka",
+       "ipa": "la PAla"
+      },
+      {
+       "id": "v.17",
+       "es": "el cuenco",
+       "lv": "misa",
+       "ipa": "el KUENko"
+      },
+      {
+       "id": "v.18",
+       "es": "la habitación",
+       "lv": "izba",
+       "ipa": "la abitaTHJON"
+      },
+      {
+       "id": "v.19",
+       "es": "la orilla",
+       "lv": "breh",
+       "ipa": "la oRIja"
+      },
+      {
+       "id": "v.20",
+       "es": "por favor",
+       "lv": "prosím",
+       "ipa": "por faBOR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Výslovnosť",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Písmeno c pred a, o a u a pred spoluhláskou sa vyslovuje ako k: *canta* (KANta), *escoba* (esKOba), *cuenco* (KUENko)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Písmeno c pred e a i sa v Španielsku vyslovuje ako th: *canción* (kanTHJON), *habitación* (abitaTHJON)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Písmeno d na konci slova sa vyslovuje veľmi slabo: *usted* (usTED), *cantad* (kanTAD)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "1. Rozkaz: *tú*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Rozkaz pre jednu osobu (*tú*) je zvyčajne rovnaký ako tvar slovesa pre *él* v prítomnom čase."
+      },
+      {
+       "id": "g1.2",
+       "es": "¡canta!, ¡cuenta!, ¡abre!, ¡responde!",
+       "lv": "spievaj!, počítaj!, otvor!, odpovedz!"
+      },
+      {
+       "id": "g1.3",
+       "lv": "Niektoré slovesá majú krátky rozkaz a ten sa treba naučiť."
+      },
+      {
+       "id": "g1.4",
+       "es": "¡ven!, ¡ve!, ¡haz!, ¡sal!",
+       "lv": "príď! (venir), choď! (ir), urob! (hacer), choď von! (salir)"
+      }
+     ]
+    },
+    {
+     "title": "2. Rozkaz: *vosotros*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Rozkaz pre viacerých priateľov: namiesto -r základného tvaru sa píše -d. Zámeno sa nehovorí."
+      },
+      {
+       "id": "g2.2",
+       "es": "¡cantad!, ¡contad!, ¡abrid!, ¡responded!, ¡venid!, ¡id!",
+       "lv": "spievajte!, počítajte!, otvorte!, odpovedzte!, príďte!, choďte!"
+      }
+     ],
+     "id": "g-vos"
+    },
+    {
+     "title": "3. Forma oslovenia *usted*",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Pri zdvorilom oslovení majú slovesá na -ar príponu -e, slovesá na -er a -ir príponu -a. *usted* môže stáť za slovesom."
+      },
+      {
+       "id": "g3.2",
+       "es": "¡cante usted!, ¡cuente!, ¡abra!, ¡responda!, ¡venga!, ¡vaya!",
+       "lv": "spievajte!, počítajte!, otvorte!, odpovedzte!, príďte!, choďte! (zdvorilo)"
+      },
+      {
+       "id": "g3.3",
+       "lv": "Pri zdvorilom oslovení viacerých ľudí sa pridáva -n: *¡canten!, ¡abran!*. S *usted* a *ustedes* má sloveso rovnaký tvar ako s *él* a *ellos*: *¿Qué hace usted?*"
+      }
+     ],
+     "id": "g-usted"
+    },
+    {
+     "title": "4. o → ue: *contar*",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "V prízvučnej slabike je namiesto o dvojhláska ue, podobne ako pri *jugar* (u → ue)."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo cuento",
+       "lv": "ja počítam"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú cuentas",
+       "lv": "ty počítaš"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella cuenta",
+       "lv": "on / ona počíta"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros contamos",
+       "lv": "my počítame"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros contáis",
+       "lv": "vy počítate"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas cuentan",
+       "lv": "oni / ony počítajú"
+      }
+     ],
+     "id": "g-contar"
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Cvičenie",
+   "intro": "Povedz tvary rozkazu: ty, vy (priatelia), Vy (zdvorilo).",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "preguntar: ¡pregunta! / ¡preguntad! / ¡pregunte!",
+       "lv": "pýtať sa — ty / vy (priatelia) / Vy (zdvorilo)"
+      },
+      {
+       "id": "u.2",
+       "es": "responder: ¡responde! / ¡responded! / ¡responda!",
+       "lv": "odpovedať — ty / vy (priatelia) / Vy (zdvorilo)"
+      },
+      {
+       "id": "u.3",
+       "es": "elogiar: ¡elogia! / ¡elogiad! / ¡elogie!",
+       "lv": "chváliť — ty / vy (priatelia) / Vy (zdvorilo)"
+      },
+      {
+       "id": "u.4",
+       "es": "amar: ¡ama! / ¡amad! / ¡ame!",
+       "lv": "milovať — ty / vy (priatelia) / Vy (zdvorilo)"
+      },
+      {
+       "id": "u.5",
+       "es": "contar: ¡cuenta! / ¡contad! / ¡cuente!",
+       "lv": "počítať — ty / vy (priatelia) / Vy (zdvorilo)"
+      },
+      {
+       "id": "u.6",
+       "es": "mostrar: ¡muestra! / ¡mostrad! / ¡muestre!",
+       "lv": "ukazovať — ty / vy (priatelia) / Vy (zdvorilo)"
+      },
+      {
+       "id": "u.7",
+       "es": "dibujar: ¡dibuja! / ¡dibujad! / ¡dibuje!",
+       "lv": "kresliť — ty / vy (priatelia) / Vy (zdvorilo)"
+      },
+      {
+       "id": "u.8",
+       "es": "hacer cuentas: ¡haz cuentas! / ¡haced cuentas! / ¡haga cuentas!",
+       "lv": "počítať (príklady) — ty / vy (priatelia) / Vy (zdvorilo)"
+      },
+      {
+       "id": "u.9",
+       "es": "trabajar: ¡trabaja! / ¡trabajad! / ¡trabaje!",
+       "lv": "pracovať — ty / vy (priatelia) / Vy (zdvorilo)"
+      },
+      {
+       "id": "u.10",
+       "es": "venir: ¡ven! / ¡venid! / ¡venga!",
+       "lv": "prísť — ty / vy (priatelia) / Vy (zdvorilo)"
+      },
+      {
+       "id": "u.11",
+       "es": "ir: ¡ve! / ¡id! / ¡vaya!",
+       "lv": "ísť — ty / vy (priatelia) / Vy (zdvorilo)"
+      },
+      {
+       "id": "u.12",
+       "es": "estar de pie: ¡estate de pie! / ¡estad de pie! / ¡esté de pie!",
+       "lv": "stáť — ty / vy (priatelia) / Vy (zdvorilo)"
+      },
+      {
+       "id": "u.13",
+       "es": "abrir: ¡abre! / ¡abrid! / ¡abra!",
+       "lv": "otvoriť — ty / vy (priatelia) / Vy (zdvorilo)"
+      },
+      {
+       "id": "u.14",
+       "es": "cantar: ¡canta! / ¡cantad! / ¡cante!",
+       "lv": "spievať — ty / vy (priatelia) / Vy (zdvorilo)"
+      },
+      {
+       "id": "u.15",
+       "es": "hacer: ¡haz! / ¡haced! / ¡haga!",
+       "lv": "robiť — ty / vy (priatelia) / Vy (zdvorilo)"
+      },
+      {
+       "id": "u.16",
+       "es": "coger: ¡coge! / ¡coged! / ¡coja!",
+       "lv": "brať — ty / vy (priatelia) / Vy (zdvorilo)"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

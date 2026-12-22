@@ -1,0 +1,310 @@
+{
+ "id": "pagePronouns",
+ "title": "Zámená",
+ "subtitle": "yo, tú, él …; me, te, lo, la …; me, te, le …",
+ "intro": "Tvary zámen: kto? (podmet), koho? čo? a komu? (predmet) a tvar po predložke.",
+ "sections": [
+  {
+   "key": "kas",
+   "title": "Kto? — podmet",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.1",
+       "es": "yo",
+       "lv": "es"
+      },
+      {
+       "id": "n.2",
+       "es": "tú",
+       "lv": "ty"
+      },
+      {
+       "id": "n.3",
+       "es": "él",
+       "lv": "on"
+      },
+      {
+       "id": "n.4",
+       "es": "ella",
+       "lv": "ona"
+      },
+      {
+       "id": "n.5",
+       "es": "usted",
+       "lv": "Vy (zdvorilo, jednej osobe)"
+      },
+      {
+       "id": "n.6",
+       "es": "nosotros, nosotras",
+       "lv": "my"
+      },
+      {
+       "id": "n.7",
+       "es": "vosotros, vosotras",
+       "lv": "vy"
+      },
+      {
+       "id": "n.8",
+       "es": "ellos",
+       "lv": "oni"
+      },
+      {
+       "id": "n.9",
+       "es": "ellas",
+       "lv": "ony"
+      },
+      {
+       "id": "n.10",
+       "es": "ustedes",
+       "lv": "Vy (zdvorilo, viacerým osobám)"
+      },
+      {
+       "id": "n.11",
+       "lv": "Ak hovoríme o veci, v španielčine sa zámeno ako podmet vynecháva: *Está aquí.* — Je to tu."
+      },
+      {
+       "id": "n.12",
+       "lv": "*nosotras*, *vosotras* sa hovorí, ak sú to samé ženy."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ko",
+   "title": "Koho? Čo? — priamy predmet",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.1",
+       "es": "me",
+       "lv": "ma, mňa"
+      },
+      {
+       "id": "a.2",
+       "es": "te",
+       "lv": "ťa, teba"
+      },
+      {
+       "id": "a.3",
+       "es": "lo",
+       "lv": "jeho, ho (muža); ho (vec mužského rodu)"
+      },
+      {
+       "id": "a.4",
+       "es": "la",
+       "lv": "ju (ženu); ju (vec ženského rodu)"
+      },
+      {
+       "id": "a.5",
+       "es": "nos",
+       "lv": "nás"
+      },
+      {
+       "id": "a.6",
+       "es": "os",
+       "lv": "vy"
+      },
+      {
+       "id": "a.7",
+       "es": "los",
+       "lv": "ich"
+      },
+      {
+       "id": "a.8",
+       "es": "las",
+       "lv": "ich (samé ženy alebo veci ženského rodu)"
+      },
+      {
+       "id": "a.9",
+       "es": "lo, la",
+       "lv": "Vás (zdvorilo: *usted*)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kam",
+   "title": "Komu? — nepriamy predmet",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "me",
+       "lv": "mne / mi"
+      },
+      {
+       "id": "d.2",
+       "es": "te",
+       "lv": "tebe / ti"
+      },
+      {
+       "id": "d.3",
+       "es": "le",
+       "lv": "jemu / mu, jej, Vám (zdvorilo)"
+      },
+      {
+       "id": "d.4",
+       "es": "nos",
+       "lv": "nám"
+      },
+      {
+       "id": "d.5",
+       "es": "os",
+       "lv": "vám"
+      },
+      {
+       "id": "d.6",
+       "es": "les",
+       "lv": "im, Vám (zdvorilo)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "priev",
+   "title": "Po predložke",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Po predložke (*para*, *con*, *de*, *a* …) sa používajú tieto tvary."
+      },
+      {
+       "id": "p.1",
+       "es": "para mí",
+       "lv": "pre mňa"
+      },
+      {
+       "id": "p.2",
+       "es": "para ti",
+       "lv": "pre teba"
+      },
+      {
+       "id": "p.3",
+       "es": "para él, para ella",
+       "lv": "jemu, jej / mu, jej"
+      },
+      {
+       "id": "p.4",
+       "es": "para usted",
+       "lv": "pre Vás"
+      },
+      {
+       "id": "p.5",
+       "es": "para nosotros",
+       "lv": "nám"
+      },
+      {
+       "id": "p.6",
+       "es": "para vosotros",
+       "lv": "vám"
+      },
+      {
+       "id": "p.7",
+       "es": "para ellos, para ellas",
+       "lv": "im"
+      },
+      {
+       "id": "p.8",
+       "es": "conmigo, contigo",
+       "lv": "so mnou, s tebou (17. lekcia)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izvele",
+   "title": "Ako si vybrať tvar?",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.1",
+       "es": "yo, tú, él …",
+       "lv": "kto to robí? — podmet",
+       "rule": "kto?"
+      },
+      {
+       "id": "k.2",
+       "es": "me, te, lo, la …",
+       "lv": "koho? čo? — priamy predmet",
+       "rule": "koho? čo?"
+      },
+      {
+       "id": "k.3",
+       "es": "me, te, le, les …",
+       "lv": "komu? — nepriamy predmet",
+       "rule": "komu?"
+      },
+      {
+       "id": "k.4",
+       "lv": "Podmet sa v španielčine často vynecháva, lebo už prípona slovesa ukazuje, kto to robí: *Canto.* — Spievam."
+      },
+      {
+       "id": "k.5",
+       "lv": "*me*, *te*, *lo*, *le* … stoja pred slovesom: *Te veo.* K neurčitku a rozkazu sa pripájajú na konci slova: *Quiero verte.* — Chcem ťa vidieť."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "piemeri",
+   "title": "Príklady",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e.1",
+       "es": "Te veo.",
+       "lv": "Vidím ťa."
+      },
+      {
+       "id": "e.2",
+       "es": "Lo veo.",
+       "lv": "Vidím ho."
+      },
+      {
+       "id": "e.3",
+       "es": "La veo.",
+       "lv": "Vidím ju."
+      },
+      {
+       "id": "e.4",
+       "es": "Te ayudo.",
+       "lv": "Pomáham ti."
+      },
+      {
+       "id": "e.5",
+       "es": "Le doy un libro.",
+       "lv": "Dávam mu knihu."
+      },
+      {
+       "id": "e.6",
+       "es": "Os damos las gracias.",
+       "lv": "Ďakujeme vám."
+      },
+      {
+       "id": "e.7",
+       "es": "Me gusta la sopa.",
+       "lv": "Chutí mi polievka."
+      },
+      {
+       "id": "e.8",
+       "lv": "Pozri sa na sloveso a opýtaj sa: koho? čo? alebo komu? *ver* (vidieť) — koho? čo?, *dar* (dať) — komu?"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

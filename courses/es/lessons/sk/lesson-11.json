@@ -1,0 +1,726 @@
+{
+ "id": "lesson11",
+ "title": "Lekcia 11",
+ "subtitle": "tener, ningún / ninguna, vlastníctvo a zložené podstatné mená",
+ "intro": "Jedenásta lekcia: tener, zápor s ningún, vyjadrenie vlastníctva, podstatné meno + de + podstatné meno a slovosled s porque.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialógy / vety",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo tengo un hermano.",
+       "lv": "Ja mám brata."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú tienes un hermano.",
+       "lv": "Ty máš brata."
+      },
+      {
+       "id": "d.3",
+       "es": "Él tiene un hermano.",
+       "lv": "On má brata."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella tiene un hermano.",
+       "lv": "Ona má brata."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño tiene un hermano.",
+       "lv": "Dieťa má brata."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros tenemos un hermano.",
+       "lv": "My máme brata."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros tenéis un hermano.",
+       "lv": "Vy máte brata."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos tienen un hermano.",
+       "lv": "Oni majú brata."
+      },
+      {
+       "id": "d.9",
+       "es": "Yo no tengo ningún hermano.",
+       "lv": "Ja nemám žiadneho brata."
+      },
+      {
+       "id": "d.10",
+       "es": "Tú no tienes ningún hermano.",
+       "lv": "Ty nemáš žiadneho brata."
+      },
+      {
+       "id": "d.11",
+       "es": "Él no tiene ningún hermano.",
+       "lv": "On nemá žiadneho brata."
+      },
+      {
+       "id": "d.12",
+       "es": "Ella no tiene ningún hermano.",
+       "lv": "Ona nemá žiadneho brata."
+      },
+      {
+       "id": "d.13",
+       "es": "El niño no tiene ningún hermano.",
+       "lv": "Dieťa nemá žiadneho brata."
+      },
+      {
+       "id": "d.14",
+       "es": "Nosotros no tenemos ningún hermano.",
+       "lv": "My nemáme žiadneho brata."
+      },
+      {
+       "id": "d.15",
+       "es": "Vosotros no tenéis ningún hermano.",
+       "lv": "Vy nemáte žiadneho brata."
+      },
+      {
+       "id": "d.16",
+       "es": "Ellos no tienen ningún hermano.",
+       "lv": "Oni nemajú žiadneho brata."
+      },
+      {
+       "id": "d.17",
+       "es": "Tengo una habitación.",
+       "lv": "Mám izbu."
+      },
+      {
+       "id": "d.18",
+       "es": "La habitación no es grande, pero es luminosa y cálida.",
+       "lv": "Izba nie je veľká, ale je svetlá a teplá."
+      },
+      {
+       "id": "d.19",
+       "es": "La habitación tiene una ventana.",
+       "lv": "Izba má okno."
+      },
+      {
+       "id": "d.20",
+       "es": "La ventana es ancha.",
+       "lv": "Okno je široké."
+      },
+      {
+       "id": "d.21",
+       "es": "Tienes un escritorio.",
+       "lv": "Máš písací stôl."
+      },
+      {
+       "id": "d.22",
+       "es": "Allí hay tres libros.",
+       "lv": "Tam ležia tri knihy."
+      },
+      {
+       "id": "d.23",
+       "es": "Ana tiene un bolígrafo, un lápiz y una goma de borrar.",
+       "lv": "Ana má pero, ceruzku a gumu."
+      },
+      {
+       "id": "d.24",
+       "es": "Ana escribe y pregunta: «Pedro, ¿tú también escribes?».",
+       "lv": "Ana píše a pýta sa: „Pedro, píšeš aj ty?“"
+      },
+      {
+       "id": "d.25",
+       "es": "Pedro responde: «No puedo escribir. No tengo cuaderno, ni lápiz, ni goma de borrar».",
+       "lv": "Pedro odpovedá: „Nemôžem písať. Nemám zošit ani ceruzku, ani gumu.“"
+      },
+      {
+       "id": "d.26",
+       "es": "Ana dice: «Toma este cuaderno y este lápiz. Trabajamos juntos».",
+       "lv": "Ana hovorí: „Vezmi si tento zošit a túto ceruzku. Budeme pracovať spolu.“"
+      },
+      {
+       "id": "d.27",
+       "es": "Ana y Pedro trabajan juntos a menudo.",
+       "lv": "Ana a Pedro často pracujú spolu."
+      },
+      {
+       "id": "d.28",
+       "es": "Son amigos.",
+       "lv": "Sú priatelia."
+      },
+      {
+       "id": "d.29",
+       "es": "¿Qué tienes? Tengo un armario, una mesa y dos sillas.",
+       "lv": "Čo máš? Mám skriňu, stôl a dve stoličky."
+      },
+      {
+       "id": "d.30",
+       "es": "¿Qué tenéis? Tenemos una lámpara de mesa, un estante para libros y un mapa.",
+       "lv": "Čo máte? Máme stolovú lampu, policu na knihy a mapu."
+      },
+      {
+       "id": "d.31",
+       "es": "¿Quién es feliz?",
+       "lv": "Kto je šťastný?"
+      },
+      {
+       "id": "d.32",
+       "es": "Soy feliz porque tengo un padre y una madre.",
+       "lv": "Som šťastný, lebo mám otca a matku."
+      },
+      {
+       "id": "d.33",
+       "es": "Somos felices porque tenemos hermanos y hermanas.",
+       "lv": "Sme šťastní, lebo máme bratov a sestry."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Slová",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "yo tengo",
+       "lv": "ja mám",
+       "ipa": "jo TENgo"
+      },
+      {
+       "id": "v.2",
+       "es": "tú tienes",
+       "lv": "ty máš",
+       "ipa": "tu TJEnes"
+      },
+      {
+       "id": "v.3",
+       "es": "él tiene",
+       "lv": "on má",
+       "ipa": "el TJEne"
+      },
+      {
+       "id": "v.4",
+       "es": "nosotros tenemos",
+       "lv": "my máme",
+       "ipa": "noSOtros teNEmos"
+      },
+      {
+       "id": "v.5",
+       "es": "vosotros tenéis",
+       "lv": "vy máte",
+       "ipa": "boSOtros teNEJS"
+      },
+      {
+       "id": "v.6",
+       "es": "ellos tienen",
+       "lv": "oni majú",
+       "ipa": "Ejos TJEnen"
+      },
+      {
+       "id": "v.7",
+       "es": "el hermano",
+       "lv": "brat",
+       "ipa": "el erMAno"
+      },
+      {
+       "id": "v.8",
+       "es": "los hermanos",
+       "lv": "bratia",
+       "ipa": "los erMAnos"
+      },
+      {
+       "id": "v.9",
+       "es": "la habitación",
+       "lv": "izba",
+       "ipa": "la abitaTHJON"
+      },
+      {
+       "id": "v.10",
+       "es": "no es",
+       "lv": "nie je",
+       "ipa": "no es"
+      },
+      {
+       "id": "v.11",
+       "es": "grande",
+       "lv": "veľký",
+       "ipa": "GRANde"
+      },
+      {
+       "id": "v.12",
+       "es": "luminoso",
+       "lv": "svetlý",
+       "ipa": "lumiNOso"
+      },
+      {
+       "id": "v.13",
+       "es": "cálido",
+       "lv": "teplý",
+       "ipa": "KAlido"
+      },
+      {
+       "id": "v.14",
+       "es": "ancho",
+       "lv": "široký",
+       "ipa": "ANčo"
+      },
+      {
+       "id": "v.15",
+       "es": "el escritorio",
+       "lv": "písací stôl",
+       "ipa": "el eskriTORjo"
+      },
+      {
+       "id": "v.16",
+       "es": "allí",
+       "lv": "tam",
+       "ipa": "aJI"
+      },
+      {
+       "id": "v.17",
+       "es": "ningún, ninguna",
+       "lv": "žiadny, žiadna",
+       "ipa": "nynGUN, nynGUna"
+      },
+      {
+       "id": "v.18",
+       "es": "juntos",
+       "lv": "spolu",
+       "ipa": "CHUNtos"
+      },
+      {
+       "id": "v.19",
+       "es": "a menudo",
+       "lv": "často",
+       "ipa": "a meNUdo"
+      },
+      {
+       "id": "v.20",
+       "es": "el amigo",
+       "lv": "priateľ",
+       "ipa": "el aMIgo"
+      },
+      {
+       "id": "v.21",
+       "es": "los amigos",
+       "lv": "priatelia",
+       "ipa": "los aMIgos"
+      },
+      {
+       "id": "v.22",
+       "es": "el armario",
+       "lv": "skriňa",
+       "ipa": "el arMArjo"
+      },
+      {
+       "id": "v.23",
+       "es": "la silla",
+       "lv": "stolička",
+       "ipa": "la SIja"
+      },
+      {
+       "id": "v.24",
+       "es": "las sillas",
+       "lv": "stoličky",
+       "ipa": "las SIjas"
+      },
+      {
+       "id": "v.25",
+       "es": "la lámpara de mesa",
+       "lv": "stolová lampa",
+       "ipa": "la LAMpara de MEsa"
+      },
+      {
+       "id": "v.26",
+       "es": "el estante para libros",
+       "lv": "polica na knihy",
+       "ipa": "el esTANte PAra LIbros"
+      },
+      {
+       "id": "v.27",
+       "es": "el mapa",
+       "lv": "mapa",
+       "ipa": "el MApa"
+      },
+      {
+       "id": "v.28",
+       "es": "la goma de borrar",
+       "lv": "guma (na gumovanie)",
+       "ipa": "la GOma de boRRAR"
+      },
+      {
+       "id": "v.29",
+       "es": "feliz",
+       "lv": "šťastný",
+       "ipa": "feLITH"
+      },
+      {
+       "id": "v.30",
+       "es": "porque",
+       "lv": "lebo, pretože",
+       "ipa": "PORke"
+      },
+      {
+       "id": "v.31",
+       "es": "la hermana",
+       "lv": "sestra",
+       "ipa": "la erMAna"
+      },
+      {
+       "id": "v.32",
+       "es": "las hermanas",
+       "lv": "sestry",
+       "ipa": "las erMAnas"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Výslovnosť",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Písmeno h sa nevyslovuje ani na začiatku slova: *hermano* (erMAno), *habitación* (abitaTHJON)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Písmeno z na konci slova sa v Španielsku vyslovuje ako th: *feliz* (feLITH)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Dvojhlásky ue a ie sa vyslovujú v jednej slabike: *tienes* (TJEnes), *juntos* (CHUNtos) — j ako ch."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "*tener* — vlastníctvo",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "Slovesom *tener* sa v španielčine vyjadruje vlastníctvo. Používa sa rovnako ako slovenské „mať“: mám, máš, má atď."
+      },
+      {
+       "id": "g1.1",
+       "es": "yo tengo",
+       "lv": "ja mám"
+      },
+      {
+       "id": "g1.2",
+       "es": "tú tienes",
+       "lv": "ty máš"
+      },
+      {
+       "id": "g1.3",
+       "es": "él / ella tiene",
+       "lv": "on / ona má"
+      },
+      {
+       "id": "g1.4",
+       "es": "nosotros tenemos",
+       "lv": "my máme"
+      },
+      {
+       "id": "g1.5",
+       "es": "vosotros tenéis",
+       "lv": "vy máte"
+      },
+      {
+       "id": "g1.6",
+       "es": "ellos / ellas tienen",
+       "lv": "oni / ony majú"
+      }
+     ],
+     "id": "g-tener"
+    },
+    {
+     "title": "Vlastník je podmetom vety",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Rovnako ako v slovenčine je ten, kto niečo má, podmetom vety (ja, otec) a vec je predmetom. Na rozdiel od slovenčiny sa však predmet v španielčine nemení."
+      },
+      {
+       "id": "g2.2",
+       "es": "Tengo una mesa.",
+       "lv": "Mám stôl."
+      },
+      {
+       "id": "g2.3",
+       "es": "El padre tiene un libro.",
+       "lv": "Otec má knihu."
+      },
+      {
+       "id": "g2.4",
+       "es": "Tienen un lápiz.",
+       "lv": "Majú ceruzku."
+      },
+      {
+       "id": "g2.5",
+       "lv": "Rovnako je to v angličtine: *I have a book*."
+      }
+     ]
+    },
+    {
+     "title": "*tener* — rozkaz",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "¡ten paciencia!",
+       "lv": "maj trpezlivosť! (ty)"
+      },
+      {
+       "id": "g3.2",
+       "es": "¡tened paciencia!",
+       "lv": "majte trpezlivosť! (vy)"
+      },
+      {
+       "id": "g3.3",
+       "es": "Señora García, ¡tenga paciencia!",
+       "lv": "Pani García, majte trpezlivosť!"
+      }
+     ],
+     "id": "g-ten"
+    },
+    {
+     "title": "Zápor s *ningún*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "V španielčine, tak ako v slovenčine, môže byť dvojitý zápor: *no* pred slovesom a *ningún* alebo *ninguna* pred podstatným menom."
+      },
+      {
+       "id": "g4.2",
+       "es": "No tengo ningún hermano.",
+       "lv": "Ja nemám žiadneho brata."
+      },
+      {
+       "id": "g4.3",
+       "es": "No tengo ninguna hermana.",
+       "lv": "Nemám žiadnu sestru."
+      },
+      {
+       "id": "g4.4",
+       "lv": "*ningún* sa často vynecháva: *No tengo hermanos.* — Nemám bratov. Viac záporných slov sa spája pomocou *ni*: *No tengo cuaderno, ni lápiz.*"
+      }
+     ]
+    },
+    {
+     "title": "Slovosled s *porque*",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "*porque* znamená „lebo, pretože“. Slovosled sa po ňom nemení."
+      },
+      {
+       "id": "g5.2",
+       "es": "Soy feliz porque tengo hermanos.",
+       "lv": "Som šťastný, lebo mám bratov."
+      },
+      {
+       "id": "g5.3",
+       "es": "Somos felices porque tenemos hermanas.",
+       "lv": "Sme šťastní, lebo máme sestry."
+      }
+     ]
+    },
+    {
+     "title": "Zložené podstatné mená",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Nemeckým zloženým podstatným menám v španielčine zvyčajne zodpovedá podstatné meno + *de* (alebo *para*) + podstatné meno. Rod určuje prvé podstatné meno."
+      },
+      {
+       "id": "g6.2",
+       "es": "la lámpara + la mesa = la lámpara de mesa",
+       "lv": "stolová lampa"
+      },
+      {
+       "id": "g6.3",
+       "es": "la goma + borrar = la goma de borrar",
+       "lv": "guma (na gumovanie)"
+      },
+      {
+       "id": "g6.4",
+       "es": "el estante + los libros = el estante para libros",
+       "lv": "polica na knihy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Prelož",
+   "intro": "Povedz to po španielsky. Odpoveď sa potom zobrazí na kartičke.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Čo máš?",
+       "es": "¿Qué tienes?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Mám knihy.",
+       "es": "Tengo libros."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Aké sú knihy?",
+       "es": "¿Cómo son los libros?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Knihy sú hrubé.",
+       "es": "Los libros son gruesos."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Pani García, máte zošity?",
+       "es": "Señora García, ¿tiene usted cuadernos?",
+       "also": [
+        "Señora García, ¿tiene cuadernos?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Nemám žiadny zošit.",
+       "es": "No tengo ningún cuaderno.",
+       "also": [
+        "No tengo cuadernos."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Pedro nemá žiadnu ceruzku ani žiadnu gumu.",
+       "es": "Pedro no tiene ningún lápiz ni ninguna goma de borrar.",
+       "also": [
+        "Pedro no tiene lápiz ni goma de borrar."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Aká je izba?",
+       "es": "¿Cómo es la habitación?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Izba je veľká, svetlá a teplá.",
+       "es": "La habitación es grande, luminosa y cálida."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Máš písací stôl?",
+       "es": "¿Tienes un escritorio?",
+       "also": [
+        "¿Tienes escritorio?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Áno, mám písací stôl a stolovú lampu.",
+       "es": "Sí, tengo un escritorio y una lámpara de mesa."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Čo má učiteľ?",
+       "es": "¿Qué tiene el profesor?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Učiteľ má veľa kníh a policu na knihy.",
+       "es": "El profesor tiene muchos libros y un estante para libros."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Kto je šťastný?",
+       "es": "¿Quién es feliz?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Dieťa je šťastné, lebo má otca a matku.",
+       "es": "El niño es feliz porque tiene un padre y una madre."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Čo robí Ana?",
+       "es": "¿Qué hace Ana?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Píše.",
+       "es": "Escribe.",
+       "also": [
+        "Ella escribe."
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Píše aj Pedro?",
+       "es": "¿Pedro también escribe?",
+       "also": [
+        "¿Escribe también Pedro?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Nie, Pedro nepíše, kreslí.",
+       "es": "No, Pedro no escribe, dibuja."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Stoja?",
+       "es": "¿Están de pie?",
+       "also": [
+        "¿Ellos están de pie?"
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Nie, sadajú si a učia sa.",
+       "es": "No, se sientan y estudian."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

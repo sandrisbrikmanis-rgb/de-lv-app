@@ -1,0 +1,509 @@
+{
+ "id": "lesson5",
+ "title": "Lekcia 5",
+ "subtitle": "¿A quién?, a pred osobami, estar sentado a ženský rod",
+ "intro": "Piata lekcia: otázka ¿a quién?, a pred osobami, sedieť a ženský rod na -a.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialógy / vety",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Quién está sentado y pregunta? El profesor está sentado y pregunta.",
+       "lv": "Kto sedí a pýta sa? Učiteľ sedí a pýta sa."
+      },
+      {
+       "id": "d.2",
+       "es": "¿Quién está de pie y responde? El alumno está de pie y responde.",
+       "lv": "Kto stojí a odpovedá? Žiak stojí a odpovedá."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Cómo responde el alumno? El alumno responde bien.",
+       "lv": "Ako odpovedá žiak? Žiak odpovedá dobre."
+      },
+      {
+       "id": "d.4",
+       "es": "¿A quién elogia el profesor? El profesor elogia al alumno.",
+       "lv": "Koho chváli učiteľ? Učiteľ chváli žiaka."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Cómo es el alumno? El alumno es pequeño.",
+       "lv": "Aký je žiak? Žiak je malý."
+      },
+      {
+       "id": "d.6",
+       "es": "¿El alumno es pequeño o grande? Es pequeño.",
+       "lv": "Je žiak malý alebo veľký? Je malý."
+      },
+      {
+       "id": "d.7",
+       "es": "¿A quién pregunta la profesora? La profesora pregunta a la alumna.",
+       "lv": "Koho sa pýta učiteľka? Učiteľka sa pýta žiačky."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Cómo responde la alumna? La alumna responde mal.",
+       "lv": "Ako odpovedá žiačka? Žiačka odpovedá zle."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Qué hace la profesora? Reprende a la alumna.",
+       "lv": "Čo robí učiteľka? Karhá žiačku."
+      },
+      {
+       "id": "d.10",
+       "es": "La alumna no es pequeña, es grande.",
+       "lv": "Žiačka nie je malá, je veľká."
+      },
+      {
+       "id": "d.11",
+       "es": "Un niño juega. El niño es obediente.",
+       "lv": "Dieťa sa hrá. Dieťa je poslušné."
+      },
+      {
+       "id": "d.12",
+       "es": "La madre ama al niño. El padre elogia al niño.",
+       "lv": "Matka miluje dieťa. Otec chváli dieťa."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Slová",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "estar sentado",
+       "lv": "sedieť",
+       "ipa": "esTAR senTAdo"
+      },
+      {
+       "id": "v.2",
+       "es": "preguntar",
+       "lv": "pýtať sa",
+       "ipa": "pregunTAR"
+      },
+      {
+       "id": "v.3",
+       "es": "el profesor",
+       "lv": "učiteľ",
+       "ipa": "el profeSOR"
+      },
+      {
+       "id": "v.4",
+       "es": "bien",
+       "lv": "dobre",
+       "ipa": "bjen"
+      },
+      {
+       "id": "v.5",
+       "es": "¿a quién?",
+       "lv": "koho? komu? (o človeku)",
+       "ipa": "a kjen"
+      },
+      {
+       "id": "v.6",
+       "es": "elogiar",
+       "lv": "chváliť",
+       "ipa": "eloCHJAR"
+      },
+      {
+       "id": "v.7",
+       "es": "el alumno",
+       "lv": "žiak",
+       "ipa": "el aLUMno"
+      },
+      {
+       "id": "v.8",
+       "es": "pequeño",
+       "lv": "malý",
+       "ipa": "peKEňo"
+      },
+      {
+       "id": "v.9",
+       "es": "grande",
+       "lv": "veľký",
+       "ipa": "GRANde"
+      },
+      {
+       "id": "v.10",
+       "es": "la profesora",
+       "lv": "učiteľka",
+       "ipa": "la profeSOra"
+      },
+      {
+       "id": "v.11",
+       "es": "la alumna",
+       "lv": "žiačka",
+       "ipa": "la aLUMna"
+      },
+      {
+       "id": "v.12",
+       "es": "mal",
+       "lv": "zle",
+       "ipa": "mal"
+      },
+      {
+       "id": "v.13",
+       "es": "reprender",
+       "lv": "karhať",
+       "ipa": "rreprenDER"
+      },
+      {
+       "id": "v.14",
+       "es": "o",
+       "lv": "alebo",
+       "ipa": "o"
+      },
+      {
+       "id": "v.15",
+       "es": "el niño",
+       "lv": "dieťa",
+       "ipa": "el NYňo"
+      },
+      {
+       "id": "v.16",
+       "es": "obediente",
+       "lv": "poslušný",
+       "ipa": "obeDJENte"
+      },
+      {
+       "id": "v.17",
+       "es": "la madre",
+       "lv": "matka",
+       "ipa": "la MAdre"
+      },
+      {
+       "id": "v.18",
+       "es": "amar",
+       "lv": "milovať",
+       "ipa": "aMAR"
+      },
+      {
+       "id": "v.19",
+       "es": "el padre",
+       "lv": "otec",
+       "ipa": "el PAdre"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Výslovnosť",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Ak sa slovo končí na samohlásku, n alebo s, prízvuk je na predposlednej slabike: *alumno* (aLUMno), *pequeño* (peKEňo). Ak sa slovo končí na inú spoluhlásku, prízvuk je na poslednej slabike: *profesor* (profeSOR), *amar* (aMAR)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Ak je prízvuk inde, píše sa znamienko prízvuku: *quién*, *también*."
+      },
+      {
+       "id": "i.3",
+       "lv": "Písmeno d medzi samohláskami znie jemne, takmer ako th v anglickom slove „this“: *sentado* (senTAdo)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "1. Kto? Koho? Komu?",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "V slovenčine podmet odpovedá na otázku kto? alebo čo?, predmet na otázku koho?, čo? alebo komu?."
+      },
+      {
+       "id": "g1.2",
+       "lv": "Ak ide o ľudí, v španielčine sa na podmet pýtame *¿quién?*, na predmet *¿a quién?*. Na veci sa pýtame *¿qué?*."
+      },
+      {
+       "id": "g1.3",
+       "es": "¿Quién pregunta? — El profesor.",
+       "lv": "Kto sa pýta? — Učiteľ."
+      },
+      {
+       "id": "g1.4",
+       "es": "¿A quién elogia el profesor? — Al alumno.",
+       "lv": "Koho chváli učiteľ? — Žiaka."
+      },
+      {
+       "id": "g1.5",
+       "es": "¿Qué coge el profesor? — Un libro.",
+       "lv": "Čo berie učiteľ? — Knihu."
+      }
+     ]
+    },
+    {
+     "title": "2. *a* pred osobami",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Ak dej smeruje na konkrétneho človeka, kladie sa pred neho *a*. Pred veci sa *a* nekladie. *a* + *el* splýva: *al*."
+      },
+      {
+       "id": "g2.2",
+       "es": "El padre elogia al niño.",
+       "lv": "Otec chváli dieťa."
+      },
+      {
+       "id": "g2.3",
+       "es": "La madre ama a la niña.",
+       "lv": "Matka miluje dievča."
+      },
+      {
+       "id": "g2.4",
+       "es": "El padre coge el libro.",
+       "lv": "Otec berie knihu."
+      }
+     ]
+    },
+    {
+     "title": "3. *estar sentado* — sedieť",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "yo estoy sentado",
+       "lv": "ja sedím"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú estás sentado",
+       "lv": "ty sedíš"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella está sentado / sentada",
+       "lv": "on / ona sedí"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros estamos sentados",
+       "lv": "my sedíme"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros estáis sentados",
+       "lv": "vy sedíte"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas están sentados / sentadas",
+       "lv": "oni / ony sedia"
+      },
+      {
+       "id": "g3.7",
+       "lv": "Žena povie: *estoy sentada*."
+      }
+     ],
+     "id": "g-sent"
+    },
+    {
+     "title": "4. *preguntar a*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Pýtať sa niekoho: *preguntar a*. Aj tu sa pred človeka kladie *a*."
+      },
+      {
+       "id": "g4.2",
+       "es": "¿A quién pregunta el profesor?",
+       "lv": "Koho sa pýta učiteľ?"
+      },
+      {
+       "id": "g4.3",
+       "es": "El profesor pregunta al alumno.",
+       "lv": "Učiteľ sa pýta žiaka."
+      }
+     ]
+    },
+    {
+     "title": "5. Ženský rod na -a",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Mnohé slová tvoria ženský rod pomocou -a."
+      },
+      {
+       "id": "g5.2",
+       "es": "el profesor → la profesora",
+       "lv": "učiteľ → učiteľka"
+      },
+      {
+       "id": "g5.3",
+       "es": "el alumno → la alumna",
+       "lv": "žiak → žiačka"
+      },
+      {
+       "id": "g5.4",
+       "es": "el niño → la niña",
+       "lv": "chlapec → dievča"
+      }
+     ]
+    },
+    {
+     "title": "6. *bien* a *bueno*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*bien* a *mal* odpovedajú na otázku ako?: *responde bien*. *bueno* a *malo* odpovedajú na otázku aký?: *un alumno bueno*."
+      }
+     ]
+    },
+    {
+     "title": "7. Slovosled",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "V oznamovacej vete je zvyčajne poradie: podmet — sloveso — ostatné. Slovo *después* môže stáť na začiatku vety alebo za slovesom."
+      },
+      {
+       "id": "g7.2",
+       "es": "Después la niña sale y trabaja.",
+       "lv": "Potom ide dievča von a pracuje."
+      },
+      {
+       "id": "g7.3",
+       "es": "La niña sale después y trabaja.",
+       "lv": "Dievča ide potom von a pracuje."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Prelož",
+   "intro": "Povedz to po španielsky. Odpoveď sa potom zobrazí na kartičke.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Koho miluje otec?",
+       "es": "¿A quién ama el padre?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Koho chváli učiteľka?",
+       "es": "¿A quién elogia la profesora?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Čo berieš?",
+       "es": "¿Qué coges?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Koho sa pýtaš?",
+       "es": "¿A quién preguntas?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Koho karhá učiteľ?",
+       "es": "¿A quién reprende el profesor?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Učiteľ sa pýta žiaka.",
+       "es": "El profesor pregunta al alumno."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Ako odpovedá žiak?",
+       "es": "¿Cómo responde el alumno?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Žiak odpovedá zle.",
+       "es": "El alumno responde mal."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Odpovedá žiačka zle?",
+       "es": "¿Responde mal la alumna?",
+       "also": [
+        "¿La alumna responde mal?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Nie, žiačka neodpovedá zle, odpovedá dobre.",
+       "es": "No, la alumna no responde mal, responde bien."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Dievča berie pero, ceruzku a nôž.",
+       "es": "La niña coge el bolígrafo, el lápiz y el cuchillo.",
+       "also": [
+        "La niña coge un bolígrafo, un lápiz y un cuchillo."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Odkladá nôž a pero.",
+       "es": "Deja el cuchillo y el bolígrafo.",
+       "also": [
+        "Ella deja el cuchillo y el bolígrafo."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Dievča ide von a pracuje.",
+       "es": "La niña sale y trabaja."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Aké je dieťa?",
+       "es": "¿Cómo es el niño?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Dieťa je poslušné.",
+       "es": "El niño es obediente."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Otec a matka milujú dieťa.",
+       "es": "El padre y la madre aman al niño."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

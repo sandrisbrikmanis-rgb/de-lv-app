@@ -1,0 +1,516 @@
+{
+ "id": "pageVerbs",
+ "title": "Základy slovies",
+ "subtitle": "-ar, -er, -ir; slovesá z 1. a 2. lekcie",
+ "intro": "Slovesá z 1. a 2. lekcie a ich tvary v prítomnom čase.",
+ "sections": [
+  {
+   "key": "grupas",
+   "title": "Tri skupiny",
+   "groups": [
+    {
+     "title": "Prípony",
+     "items": [
+      {
+       "id": "r.0",
+       "lv": "Základný tvar španielskeho slovesa sa končí na -ar, -er alebo -ir. V prítomnom čase sa prípona mení podľa toho, kto to robí."
+      },
+      {
+       "id": "r.1",
+       "es": "cant- + -o, -as, -a, -amos, -áis, -an",
+       "lv": "cantar — spievať",
+       "rule": "-ar"
+      },
+      {
+       "id": "r.2",
+       "es": "respond- + -o, -es, -e, -emos, -éis, -en",
+       "lv": "responder — odpovedať",
+       "rule": "-er"
+      },
+      {
+       "id": "r.3",
+       "es": "viv- + -o, -es, -e, -imos, -ís, -en",
+       "lv": "vivir — žiť, bývať",
+       "rule": "-ir"
+      },
+      {
+       "id": "r.4",
+       "lv": "Niektoré často používané slovesá majú nepravidelné tvary: *venir*, *ir*, *estar*, *hacer*, *jugar*. Treba sa ich naučiť."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l1",
+   "title": "Slovesá z 1. lekcie",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v1.1",
+       "es": "venir",
+       "lv": "prichádzať / prísť"
+      },
+      {
+       "id": "v1.2",
+       "es": "ir",
+       "lv": "ísť"
+      },
+      {
+       "id": "v1.3",
+       "es": "estar de pie",
+       "lv": "stáť"
+      },
+      {
+       "id": "v1.4",
+       "es": "cantar",
+       "lv": "spievať"
+      }
+     ]
+    },
+    {
+     "title": "*venir*",
+     "items": [
+      {
+       "id": "venir.1",
+       "es": "yo vengo",
+       "lv": "ja prichádzam"
+      },
+      {
+       "id": "venir.2",
+       "es": "tú vienes",
+       "lv": "ty prichádzaš"
+      },
+      {
+       "id": "venir.3",
+       "es": "él / ella viene",
+       "lv": "on / ona prichádza"
+      },
+      {
+       "id": "venir.4",
+       "es": "nosotros venimos",
+       "lv": "my prichádzame"
+      },
+      {
+       "id": "venir.5",
+       "es": "vosotros venís",
+       "lv": "vy prichádzate"
+      },
+      {
+       "id": "venir.6",
+       "es": "ellos / ellas vienen",
+       "lv": "oni / ony prichádzajú"
+      }
+     ],
+     "id": "g-venir"
+    },
+    {
+     "title": "*ir*",
+     "items": [
+      {
+       "id": "ir.1",
+       "es": "yo voy",
+       "lv": "ja idem"
+      },
+      {
+       "id": "ir.2",
+       "es": "tú vas",
+       "lv": "ty ideš"
+      },
+      {
+       "id": "ir.3",
+       "es": "él / ella va",
+       "lv": "on / ona ide"
+      },
+      {
+       "id": "ir.4",
+       "es": "nosotros vamos",
+       "lv": "my ideme"
+      },
+      {
+       "id": "ir.5",
+       "es": "vosotros vais",
+       "lv": "vy idete"
+      },
+      {
+       "id": "ir.6",
+       "es": "ellos / ellas van",
+       "lv": "oni / ony idú"
+      }
+     ],
+     "id": "g-ir"
+    },
+    {
+     "title": "*estar de pie*",
+     "items": [
+      {
+       "id": "estar.1",
+       "es": "yo estoy de pie",
+       "lv": "ja stojím"
+      },
+      {
+       "id": "estar.2",
+       "es": "tú estás de pie",
+       "lv": "ty stojíš"
+      },
+      {
+       "id": "estar.3",
+       "es": "él / ella está de pie",
+       "lv": "on / ona stojí"
+      },
+      {
+       "id": "estar.4",
+       "es": "nosotros estamos de pie",
+       "lv": "my stojíme"
+      },
+      {
+       "id": "estar.5",
+       "es": "vosotros estáis de pie",
+       "lv": "vy stojíte"
+      },
+      {
+       "id": "estar.6",
+       "es": "ellos / ellas están de pie",
+       "lv": "oni / ony stoja"
+      }
+     ],
+     "id": "g-estar"
+    },
+    {
+     "title": "*cantar*",
+     "items": [
+      {
+       "id": "cantar.1",
+       "es": "yo canto",
+       "lv": "ja spievam"
+      },
+      {
+       "id": "cantar.2",
+       "es": "tú cantas",
+       "lv": "ty spievaš"
+      },
+      {
+       "id": "cantar.3",
+       "es": "él / ella canta",
+       "lv": "on / ona spieva"
+      },
+      {
+       "id": "cantar.4",
+       "es": "nosotros cantamos",
+       "lv": "my spievame"
+      },
+      {
+       "id": "cantar.5",
+       "es": "vosotros cantáis",
+       "lv": "vy spievate"
+      },
+      {
+       "id": "cantar.6",
+       "es": "ellos / ellas cantan",
+       "lv": "oni / ony spievajú"
+      }
+     ],
+     "id": "g-cantar"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Slovesá z 2. lekcie",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v2.1",
+       "es": "jugar",
+       "lv": "hrať (sa)"
+      },
+      {
+       "id": "v2.2",
+       "es": "trabajar",
+       "lv": "pracovať"
+      },
+      {
+       "id": "v2.3",
+       "es": "preguntar",
+       "lv": "pýtať sa"
+      },
+      {
+       "id": "v2.4",
+       "es": "responder",
+       "lv": "odpovedať"
+      },
+      {
+       "id": "v2.5",
+       "es": "hacer cuentas",
+       "lv": "počítať (príklady)"
+      },
+      {
+       "id": "v2.6",
+       "es": "dibujar",
+       "lv": "kresliť"
+      },
+      {
+       "id": "v2.7",
+       "es": "hacer",
+       "lv": "robiť"
+      }
+     ]
+    },
+    {
+     "title": "*jugar*",
+     "items": [
+      {
+       "id": "jugar.1",
+       "es": "yo juego",
+       "lv": "ja sa hrám"
+      },
+      {
+       "id": "jugar.2",
+       "es": "tú juegas",
+       "lv": "ty sa hráš"
+      },
+      {
+       "id": "jugar.3",
+       "es": "él / ella juega",
+       "lv": "on / ona sa hrá"
+      },
+      {
+       "id": "jugar.4",
+       "es": "nosotros jugamos",
+       "lv": "my sa hráme"
+      },
+      {
+       "id": "jugar.5",
+       "es": "vosotros jugáis",
+       "lv": "vy sa hráte"
+      },
+      {
+       "id": "jugar.6",
+       "es": "ellos / ellas juegan",
+       "lv": "oni / ony sa hrajú"
+      }
+     ],
+     "id": "g-jugar"
+    },
+    {
+     "title": "*trabajar*",
+     "items": [
+      {
+       "id": "trabajar.1",
+       "es": "yo trabajo",
+       "lv": "ja pracujem"
+      },
+      {
+       "id": "trabajar.2",
+       "es": "tú trabajas",
+       "lv": "ty pracuješ"
+      },
+      {
+       "id": "trabajar.3",
+       "es": "él / ella trabaja",
+       "lv": "on / ona pracuje"
+      },
+      {
+       "id": "trabajar.4",
+       "es": "nosotros trabajamos",
+       "lv": "my pracujeme"
+      },
+      {
+       "id": "trabajar.5",
+       "es": "vosotros trabajáis",
+       "lv": "vy pracujete"
+      },
+      {
+       "id": "trabajar.6",
+       "es": "ellos / ellas trabajan",
+       "lv": "oni / ony pracujú"
+      }
+     ],
+     "id": "g-trabajar"
+    },
+    {
+     "title": "*preguntar*",
+     "items": [
+      {
+       "id": "preguntar.1",
+       "es": "yo pregunto",
+       "lv": "ja sa pýtam"
+      },
+      {
+       "id": "preguntar.2",
+       "es": "tú preguntas",
+       "lv": "ty sa pýtaš"
+      },
+      {
+       "id": "preguntar.3",
+       "es": "él / ella pregunta",
+       "lv": "on / ona sa pýta"
+      },
+      {
+       "id": "preguntar.4",
+       "es": "nosotros preguntamos",
+       "lv": "my sa pýtame"
+      },
+      {
+       "id": "preguntar.5",
+       "es": "vosotros preguntáis",
+       "lv": "vy sa pýtate"
+      },
+      {
+       "id": "preguntar.6",
+       "es": "ellos / ellas preguntan",
+       "lv": "oni / ony sa pýtajú"
+      }
+     ],
+     "id": "g-preguntar"
+    },
+    {
+     "title": "*responder*",
+     "items": [
+      {
+       "id": "responder.1",
+       "es": "yo respondo",
+       "lv": "ja odpovedám"
+      },
+      {
+       "id": "responder.2",
+       "es": "tú respondes",
+       "lv": "ty odpovedáš"
+      },
+      {
+       "id": "responder.3",
+       "es": "él / ella responde",
+       "lv": "on / ona odpovedá"
+      },
+      {
+       "id": "responder.4",
+       "es": "nosotros respondemos",
+       "lv": "my odpovedáme"
+      },
+      {
+       "id": "responder.5",
+       "es": "vosotros respondéis",
+       "lv": "vy odpovedáte"
+      },
+      {
+       "id": "responder.6",
+       "es": "ellos / ellas responden",
+       "lv": "oni / ony odpovedajú"
+      }
+     ],
+     "id": "g-responder"
+    },
+    {
+     "title": "*hacer cuentas*",
+     "items": [
+      {
+       "id": "cuentas.1",
+       "es": "yo hago cuentas",
+       "lv": "ja počítam"
+      },
+      {
+       "id": "cuentas.2",
+       "es": "tú haces cuentas",
+       "lv": "ty počítaš"
+      },
+      {
+       "id": "cuentas.3",
+       "es": "él / ella hace cuentas",
+       "lv": "on / ona počíta"
+      },
+      {
+       "id": "cuentas.4",
+       "es": "nosotros hacemos cuentas",
+       "lv": "my počítame"
+      },
+      {
+       "id": "cuentas.5",
+       "es": "vosotros hacéis cuentas",
+       "lv": "vy počítate"
+      },
+      {
+       "id": "cuentas.6",
+       "es": "ellos / ellas hacen cuentas",
+       "lv": "oni / ony počítajú"
+      }
+     ],
+     "id": "g-cuentas"
+    },
+    {
+     "title": "*dibujar*",
+     "items": [
+      {
+       "id": "dibujar.1",
+       "es": "yo dibujo",
+       "lv": "ja kreslím"
+      },
+      {
+       "id": "dibujar.2",
+       "es": "tú dibujas",
+       "lv": "ty kreslíš"
+      },
+      {
+       "id": "dibujar.3",
+       "es": "él / ella dibuja",
+       "lv": "on / ona kreslí"
+      },
+      {
+       "id": "dibujar.4",
+       "es": "nosotros dibujamos",
+       "lv": "my kreslíme"
+      },
+      {
+       "id": "dibujar.5",
+       "es": "vosotros dibujáis",
+       "lv": "vy kreslíte"
+      },
+      {
+       "id": "dibujar.6",
+       "es": "ellos / ellas dibujan",
+       "lv": "oni / ony kreslia"
+      }
+     ],
+     "id": "g-dibujar"
+    },
+    {
+     "title": "*hacer*",
+     "items": [
+      {
+       "id": "hacer.1",
+       "es": "yo hago",
+       "lv": "ja robím"
+      },
+      {
+       "id": "hacer.2",
+       "es": "tú haces",
+       "lv": "ty robíš"
+      },
+      {
+       "id": "hacer.3",
+       "es": "él / ella hace",
+       "lv": "on / ona robí"
+      },
+      {
+       "id": "hacer.4",
+       "es": "nosotros hacemos",
+       "lv": "my robíme"
+      },
+      {
+       "id": "hacer.5",
+       "es": "vosotros hacéis",
+       "lv": "vy robíte"
+      },
+      {
+       "id": "hacer.6",
+       "es": "ellos / ellas hacen",
+       "lv": "oni / ony robia"
+      }
+     ],
+     "id": "g-hacer"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,510 @@
+{
+ "id": "lesson2",
+ "title": "Lekcia 2",
+ "subtitle": "Dialógy, slová, výslovnosť, gramatika a preklad",
+ "intro": "Druhá lekcia: dialógy, slová, výslovnosť, gramatika a preklad. Opakujú sa tu aj slová z 1. lekcie.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialógy / vety",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Juegas? No, no juego, trabajo.",
+       "lv": "Hráš sa? Nie, nehrám sa, pracujem."
+      },
+      {
+       "id": "d.2",
+       "es": "Pablo no pregunta, trabaja.",
+       "lv": "Pablo sa nepýta, pracuje."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Trabajas? No, no trabajo, canto.",
+       "lv": "Pracuješ? Nie, nepracujem, spievam."
+      },
+      {
+       "id": "d.4",
+       "es": "¿Qué hace Pablo? Juega.",
+       "lv": "Čo robí Pablo? Hrá sa."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Qué hace María? Canta.",
+       "lv": "Čo robí María? Spieva."
+      },
+      {
+       "id": "d.6",
+       "es": "Pablo juega, pero María canta.",
+       "lv": "Pablo sa hrá, ale María spieva."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Cantáis? No, no cantamos, trabajamos.",
+       "lv": "Spievate? Nie, nespievame, pracujeme."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Qué hacen Pablo y María? Preguntan. No responden.",
+       "lv": "Čo robia Pablo a María? Pýtajú sa. Neodpovedajú."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Quién trabaja? Nosotros trabajamos. Hacemos cuentas y dibujamos.",
+       "lv": "Kto pracuje? My pracujeme. Počítame a kreslíme."
+      },
+      {
+       "id": "d.10",
+       "es": "Vienen, preguntan, responden, trabajan, juegan, cantan, van.",
+       "lv": "Prichádzajú, pýtajú sa, odpovedajú, pracujú, hrajú sa, spievajú, idú."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Slová",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "jugar",
+       "ipa": "chuGAR",
+       "lv": "hrať sa; hrať"
+      },
+      {
+       "id": "v.2",
+       "es": "no",
+       "ipa": "no",
+       "lv": "nie"
+      },
+      {
+       "id": "v.3",
+       "es": "no",
+       "ipa": "no",
+       "lv": "nie, ne-"
+      },
+      {
+       "id": "v.4",
+       "es": "trabajar",
+       "ipa": "trabaCHAR",
+       "lv": "pracovať"
+      },
+      {
+       "id": "v.5",
+       "es": "preguntar",
+       "ipa": "pregunTAR",
+       "lv": "pýtať sa"
+      },
+      {
+       "id": "v.6",
+       "es": "¿qué hace?",
+       "ipa": "ke Athe",
+       "lv": "čo robí?"
+      },
+      {
+       "id": "v.7",
+       "es": "¿qué hacen?",
+       "ipa": "ke Athen",
+       "lv": "čo robia?"
+      },
+      {
+       "id": "v.8",
+       "es": "pero",
+       "ipa": "PEro",
+       "lv": "ale"
+      },
+      {
+       "id": "v.9",
+       "es": "responder",
+       "ipa": "responDER",
+       "lv": "odpovedať"
+      },
+      {
+       "id": "v.10",
+       "es": "hacer cuentas",
+       "ipa": "aTHER KUENtas",
+       "lv": "počítať (príklady)"
+      },
+      {
+       "id": "v.11",
+       "es": "dibujar",
+       "ipa": "dybuCHAR",
+       "lv": "kresliť"
+      },
+      {
+       "id": "v.12",
+       "es": "María",
+       "ipa": "maRIa",
+       "lv": "María"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Výslovnosť",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Písmeno j znie ako slovenské ch: *jugar* (chuGAR), *trabajar* (trabaCHAR), *dibujar* (dybuCHAR)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Písmeno h sa nevyslovuje: *hacer* (aTHER)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Písmeno c pred e a i sa v Španielsku vyslovuje so špičkou jazyka medzi zubami, ako th v anglickom slove „think“. V zátvorkách to zapisujeme ako th: *hace* (Athe)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Písmeno g pred a, o a u znie ako slovenské g: *jugar*, *pregunta*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "1. Slovesá na -er",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Slovesá na -er majú prípony -o, -es, -e, -emos, -éis, -en. Slovesá na -ar (ako *trabajar*) majú rovnaké prípony ako *cantar*."
+      }
+     ]
+    },
+    {
+     "id": "g-resp",
+     "title": "*responder*",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "yo respondo",
+       "lv": "ja odpovedám"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú respondes",
+       "lv": "ty odpovedáš"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella responde",
+       "lv": "on / ona odpovedá"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros respondemos",
+       "lv": "my odpovedáme"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros respondéis",
+       "lv": "vy odpovedáte"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas responden",
+       "lv": "oni / ony odpovedajú"
+      }
+     ]
+    },
+    {
+     "title": "*trabajar*",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "yo trabajo",
+       "lv": "ja pracujem"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú trabajas",
+       "lv": "ty pracuješ"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella trabaja",
+       "lv": "on / ona pracuje"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros trabajamos",
+       "lv": "my pracujeme"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros trabajáis",
+       "lv": "vy pracujete"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas trabajan",
+       "lv": "oni / ony pracujú"
+      }
+     ]
+    },
+    {
+     "title": "*hacer* — robiť",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Nepravidelný je len tvar *yo hago*."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo hago",
+       "lv": "ja robím"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú haces",
+       "lv": "ty robíš"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella hace",
+       "lv": "on / ona robí"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros hacemos",
+       "lv": "my robíme"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros hacéis",
+       "lv": "vy robíte"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas hacen",
+       "lv": "oni / ony robia"
+      }
+     ]
+    },
+    {
+     "title": "*jugar* — hrať sa",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "V prízvučnej slabike je namiesto u dvojhláska ue. V tvaroch *nosotros* a *vosotros* je prízvuk na prípone, preto tam zostáva u."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo juego",
+       "lv": "ja sa hrám"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú juegas",
+       "lv": "ty sa hráš"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella juega",
+       "lv": "on / ona sa hrá"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros jugamos",
+       "lv": "my sa hráme"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros jugáis",
+       "lv": "vy sa hráte"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas juegan",
+       "lv": "oni / ony sa hrajú"
+      }
+     ]
+    },
+    {
+     "title": "2. Opytovacie slovo",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "V opytovacích vetách, ktoré sa začínajú opytovacím slovom, napríklad čo? kto? ktorý? prečo?, stojí sloveso hneď za opytovacím slovom. Opytovacie slová majú znamienko prízvuku: *qué*, *quién*."
+      },
+      {
+       "id": "g6.2",
+       "es": "¿Qué haces?",
+       "lv": "Čo robíš?"
+      },
+      {
+       "id": "g6.3",
+       "es": "¿Qué hace él?",
+       "lv": "Čo robí on?"
+      },
+      {
+       "id": "g6.4",
+       "es": "¿Qué hace ella?",
+       "lv": "Čo robí ona?"
+      },
+      {
+       "id": "g6.5",
+       "es": "¿Qué hacen ellos?",
+       "lv": "Čo robia oni / ony?"
+      }
+     ]
+    },
+    {
+     "title": "3. Zápor s no",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Zápor *no* sa kladie priamo pred sloveso."
+      },
+      {
+       "id": "g7.2",
+       "es": "Él no viene.",
+       "lv": "On neprichádza."
+      },
+      {
+       "id": "g7.3",
+       "es": "No cantan.",
+       "lv": "Nespievajú."
+      },
+      {
+       "id": "g7.4",
+       "lv": "V odpovedi môže byť *no* dvakrát: prvé znamená „nie“, druhé „ne-“."
+      },
+      {
+       "id": "g7.5",
+       "es": "No, no juego.",
+       "lv": "Nie, nehrám sa."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Prelož",
+   "intro": "Povedz to po španielsky. Odpoveď sa potom zobrazí na kartičke.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kto sa pýta?",
+       "es": "¿Quién pregunta?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Pablo sa pýta.",
+       "es": "Pablo pregunta."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Oni sa pýtajú.",
+       "es": "Ellos preguntan.",
+       "also": [
+        "Preguntan."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Odpovedá Pablo?",
+       "es": "¿Responde Pablo?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Nie, neodpovedá, pýta sa.",
+       "es": "No, él no responde, pregunta.",
+       "also": [
+        "No, no responde, pregunta."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Spievajú Pablo a María?",
+       "es": "¿Cantan Pablo y María?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Nie, nespievajú, počítajú.",
+       "es": "No, no cantan, hacen cuentas.",
+       "also": [
+        "No, ellos no cantan, hacen cuentas."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Čo robíš?",
+       "es": "¿Qué haces?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Stojím a spievam.",
+       "es": "Estoy de pie y canto."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Kreslíte?",
+       "es": "¿Dibujáis?",
+       "also": [
+        "¿Dibujáis vosotros?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Áno, kreslíme, ale María sa hrá.",
+       "es": "Sí, dibujamos, pero María juega."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Čo robíte?",
+       "es": "¿Qué hacéis?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Prichádzame a odpovedáme.",
+       "es": "Venimos y respondemos."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Kto ide?",
+       "es": "¿Quién va?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "My ideme.",
+       "es": "Nosotros vamos."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

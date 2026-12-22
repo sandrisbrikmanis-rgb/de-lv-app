@@ -1,0 +1,344 @@
+{
+ "id": "pagePronunciation",
+ "title": "Výslovnosť: samohlásky a prízvuk",
+ "subtitle": "a, e, i, o, u; prízvuk; dvojhlásky",
+ "intro": "V španielčine je len päť samohlások a vždy znejú krátko a jasne. Najdôležitejšie je vedieť, ktorá slabika je prízvučná.",
+ "sections": [
+  {
+   "key": "patskani",
+   "title": "Samohlásky",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.0",
+       "lv": "Španielske samohlásky nikdy nie sú dlhé ako slovenské á, é, í. Dĺžka samohlásky nemení význam. Prízvučná slabika je v zátvorkách napísaná veľkými písmenami."
+      },
+      {
+       "id": "v.1",
+       "es": "casa",
+       "lv": "dom",
+       "ipa": "KAsa"
+      },
+      {
+       "id": "v.2",
+       "es": "mesa",
+       "lv": "stôl",
+       "ipa": "MEsa"
+      },
+      {
+       "id": "v.3",
+       "es": "libro",
+       "lv": "kniha",
+       "ipa": "LIbro"
+      },
+      {
+       "id": "v.4",
+       "es": "ojo",
+       "lv": "oko",
+       "ipa": "Ocho"
+      },
+      {
+       "id": "v.5",
+       "es": "uno",
+       "lv": "jeden",
+       "ipa": "Uno"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "uzsvars",
+   "title": "Kde je prízvuk?",
+   "groups": [
+    {
+     "title": "1. Slovo sa končí na samohlásku, n alebo s",
+     "items": [
+      {
+       "id": "u1.0",
+       "lv": "Prízvuk je na predposlednej slabike."
+      },
+      {
+       "id": "u1.1",
+       "es": "casa",
+       "lv": "dom",
+       "ipa": "KAsa"
+      },
+      {
+       "id": "u1.2",
+       "es": "hablan",
+       "lv": "oni hovoria",
+       "ipa": "Ablan"
+      },
+      {
+       "id": "u1.3",
+       "es": "libros",
+       "lv": "knihy",
+       "ipa": "LIbros"
+      }
+     ]
+    },
+    {
+     "title": "2. Slovo sa končí na inú spoluhlásku",
+     "items": [
+      {
+       "id": "u2.0",
+       "lv": "Prízvuk je na poslednej slabike."
+      },
+      {
+       "id": "u2.1",
+       "es": "hablar",
+       "lv": "hovoriť",
+       "ipa": "aBLAR"
+      },
+      {
+       "id": "u2.2",
+       "es": "ciudad",
+       "lv": "mesto",
+       "ipa": "thjuDAD"
+      },
+      {
+       "id": "u2.3",
+       "es": "papel",
+       "lv": "papier",
+       "ipa": "paPEL"
+      }
+     ]
+    },
+    {
+     "title": "3. Znamienko prízvuku",
+     "items": [
+      {
+       "id": "u3.0",
+       "lv": "Ak sa slovo neriadi 1. a 2. pravidlom, nad prízvučnú samohlásku sa píše znamienko (´)."
+      },
+      {
+       "id": "u3.1",
+       "es": "café",
+       "lv": "káva",
+       "ipa": "kaFE"
+      },
+      {
+       "id": "u3.2",
+       "es": "lápiz",
+       "lv": "ceruzka",
+       "ipa": "LApith"
+      },
+      {
+       "id": "u3.3",
+       "es": "árbol",
+       "lv": "strom",
+       "ipa": "ARbol"
+      },
+      {
+       "id": "u3.4",
+       "es": "canción",
+       "lv": "pesnička",
+       "ipa": "kanTHJON"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "zime",
+   "title": "Znamienko prízvuku mení význam",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "z.1",
+       "es": "tú — tu",
+       "lv": "ty — tvoj"
+      },
+      {
+       "id": "z.2",
+       "es": "él — el",
+       "lv": "on — člen"
+      },
+      {
+       "id": "z.3",
+       "es": "sí — si",
+       "lv": "áno — ak"
+      },
+      {
+       "id": "z.4",
+       "es": "sé — se",
+       "lv": "viem — sa, si"
+      },
+      {
+       "id": "z.5",
+       "es": "qué — que",
+       "lv": "čo? — že"
+      },
+      {
+       "id": "z.6",
+       "lv": "Opytovacie slová majú v otázke vždy znamienko prízvuku: *¿qué?*, *¿quién?*, *¿dónde?*, *¿cuándo?*, *¿cómo?*, *¿cuánto?*"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "divskani",
+   "title": "Dvojhlásky",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "w.0",
+       "lv": "Ak i alebo u stojí vedľa a, e alebo o, obe samohlásky znejú v jednej slabike."
+      },
+      {
+       "id": "w.1",
+       "es": "hay",
+       "lv": "je, nachádza sa",
+       "ipa": "aj"
+      },
+      {
+       "id": "w.2",
+       "es": "seis",
+       "lv": "šesť",
+       "ipa": "sejs"
+      },
+      {
+       "id": "w.3",
+       "es": "hoy",
+       "lv": "dnes",
+       "ipa": "oj"
+      },
+      {
+       "id": "w.4",
+       "es": "auto",
+       "lv": "auto",
+       "ipa": "Auto"
+      },
+      {
+       "id": "w.5",
+       "es": "Europa",
+       "lv": "Európa",
+       "ipa": "euROpa"
+      },
+      {
+       "id": "w.6",
+       "es": "viene",
+       "lv": "on prichádza",
+       "ipa": "BJEne"
+      },
+      {
+       "id": "w.7",
+       "es": "puerta",
+       "lv": "dvere",
+       "ipa": "PUERta"
+      },
+      {
+       "id": "w.8",
+       "es": "gracias",
+       "lv": "ďakujem",
+       "ipa": "GRAthjas"
+      },
+      {
+       "id": "w.9",
+       "es": "radio",
+       "lv": "rádio",
+       "ipa": "RRAdjo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "atsevisk",
+   "title": "Dve samohlásky oddelene",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "x.0",
+       "lv": "Ak je nad i alebo u znamienko prízvuku, obe samohlásky znejú v samostatných slabikách."
+      },
+      {
+       "id": "x.1",
+       "es": "día",
+       "lv": "deň",
+       "ipa": "DYa"
+      },
+      {
+       "id": "x.2",
+       "es": "río",
+       "lv": "rieka",
+       "ipa": "RRIo"
+      },
+      {
+       "id": "x.3",
+       "es": "país",
+       "lv": "krajina",
+       "ipa": "paIS"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "lekcijas",
+   "title": "Poznámky k výslovnosti z 1. a 2. lekcie",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "l.1",
+       "lv": "Písmeno v sa vyslovuje rovnako ako b: *venir* (beNYR)."
+      },
+      {
+       "id": "l.2",
+       "lv": "Písmená ll sa vyslovujú ako j: *ella* (Eja)."
+      },
+      {
+       "id": "l.3",
+       "lv": "Písmená qu sa vyslovujú ako k: *quién* (kjen)."
+      },
+      {
+       "id": "l.4",
+       "lv": "Písmeno j sa vyslovuje ako ch: *jugar* (chuGAR), *trabajar* (trabaCHAR)."
+      },
+      {
+       "id": "l.5",
+       "lv": "Písmeno h sa nevyslovuje: *hacer* (aTHER)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kopsavilkums",
+   "title": "Zhrnutie",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s.1",
+       "lv": "5 samohlások — a, e, i, o, u — vždy krátko a jasne."
+      },
+      {
+       "id": "s.2",
+       "lv": "Na konci samohláska, n alebo s → prízvuk na predposlednej slabike."
+      },
+      {
+       "id": "s.3",
+       "lv": "Na konci iná spoluhláska → prízvuk na poslednej slabike."
+      },
+      {
+       "id": "s.4",
+       "lv": "Inak prízvuk ukazuje znamienko: *café*, *lápiz*."
+      },
+      {
+       "id": "s.5",
+       "lv": "i a u vedľa a, e, o → jedna slabika; *día*, *río* → dve slabiky."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

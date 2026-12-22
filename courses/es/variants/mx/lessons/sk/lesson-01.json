@@ -1,0 +1,82 @@
+{
+ "k1.5": null,
+ "k2.5": null,
+ "k3.5": null,
+ "k4.5": null,
+ "k1.6": {
+  "es": "ellos / ellas / ustedes vienen",
+  "lv": "oni / ony prichádzajú, vy prichádzate"
+ },
+ "k2.6": {
+  "es": "ellos / ellas / ustedes van",
+  "lv": "oni / ony idú, vy idete"
+ },
+ "k4.6": {
+  "es": "ellos / ellas / ustedes cantan",
+  "lv": "oni / ony spievajú, vy spievate"
+ },
+ "g-stav": {
+  "title": "*estar parado* — stáť"
+ },
+ "k3.1": {
+  "es": "yo estoy parado",
+  "lv": "ja stojím (žena: *estoy parada*)"
+ },
+ "k3.2": {
+  "es": "tú estás parado"
+ },
+ "k3.3": {
+  "es": "él está parado / ella está parada"
+ },
+ "k3.4": {
+  "es": "nosotros estamos parados"
+ },
+ "k3.6": {
+  "es": "ellos / ustedes están parados",
+  "lv": "oni stoja, vy stojíte (len ženy: *paradas*)"
+ },
+ "p.1": {
+  "es": "¿Estás parado? Sí, estoy parado."
+ },
+ "p.2": {
+  "es": "¿Está Alberto parado? Sí, está parado."
+ },
+ "p.3": {
+  "es": "¿Está Marta parada? Sí, está parada."
+ },
+ "p.5": {
+  "es": "¿Van ustedes? Sí, vamos."
+ },
+ "p.6": {
+  "es": "¿Quién está parado y canta? Alberto y Marta están parados y cantan."
+ },
+ "v.5": {
+  "es": "estar parado",
+  "ipa": "esTAR paRAdo"
+ },
+ "g2.9": null,
+ "g2.10": {
+  "es": "ellos / ellas / ustedes → -an"
+ },
+ "g6.5": {
+  "lv": "V Mexiku sa *vosotros* nepoužíva. Viacerým ľuďom sa vždy hovorí *ustedes* a sloveso má rovnaký tvar ako po *ellos*: *ustedes vienen* — vy prichádzate."
+ },
+ "t.7": {
+  "es": "¿Está él parado?",
+  "also": [
+   "¿Está parado?"
+  ]
+ },
+ "t.8": {
+  "es": "Sí, él está parado.",
+  "also": [
+   "Sí, está parado."
+  ]
+ },
+ "t.10": {
+  "es": "¿Van ustedes?",
+  "also": [
+   "¿Ustedes van?"
+  ]
+ }
+}
