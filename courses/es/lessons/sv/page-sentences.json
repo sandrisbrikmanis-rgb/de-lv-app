@@ -1,0 +1,247 @@
+{
+ "id": "pageSentences",
+ "title": "Satsbyggnad",
+ "subtitle": "¿ ? ¡ !, fråga, no",
+ "intro": "En spansk fråga märks på frågetecknen och satsmelodin. Verbet står ofta först, men ordföljden kan också vara densamma som i ett påstående.",
+ "sections": [
+  {
+   "key": "zimes",
+   "title": "Tecknen ¿ ? och ¡ !",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "z.1",
+       "lv": "På spanska skriver man frågetecken och utropstecken även i början av satsen — upp och ner: *¿Vienes?* *¡Ven!*"
+      },
+      {
+       "id": "z.2",
+       "es": "¿Vienes?",
+       "lv": "Kommer du?"
+      },
+      {
+       "id": "z.3",
+       "es": "¡Canta!",
+       "lv": "Sjung!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautajums",
+   "title": "Fråga",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "j.0",
+       "lv": "I en fråga kan ordföljden vara oförändrad, eller så ställs verbet först, som på svenska. Något särskilt frågeord behövs inte."
+      },
+      {
+       "id": "j.1",
+       "es": "Tú vienes.",
+       "lv": "Du kommer."
+      },
+      {
+       "id": "j.2",
+       "es": "¿Vienes tú?",
+       "lv": "Kommer du?"
+      },
+      {
+       "id": "j.3",
+       "es": "¿Tú vienes?",
+       "lv": "Kommer du?"
+      },
+      {
+       "id": "j.4",
+       "es": "Él canta.",
+       "lv": "Han sjunger."
+      },
+      {
+       "id": "j.5",
+       "es": "¿Canta él?",
+       "lv": "Sjunger han?"
+      },
+      {
+       "id": "j.6",
+       "es": "¿Estás de pie? Sí, estoy de pie.",
+       "lv": "Står du? Ja, jag står."
+      },
+      {
+       "id": "j.7",
+       "es": "¿Vais vosotros? Sí, vamos.",
+       "lv": "Går ni? Ja, vi går."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izlaiz",
+   "title": "Pronomenet utelämnas ofta",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.0",
+       "lv": "Verbets ändelse visar redan vem som gör något, och därför utelämnas *yo*, *tú*, *él* … ofta. Man använder dem när man vill betona något eller vara tydligare."
+      },
+      {
+       "id": "i.1",
+       "es": "Canto.",
+       "lv": "Jag sjunger."
+      },
+      {
+       "id": "i.2",
+       "es": "¿Vienes?",
+       "lv": "Kommer du?"
+      },
+      {
+       "id": "i.3",
+       "es": "Él canta, pero ella trabaja.",
+       "lv": "Han sjunger, men hon arbetar."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautvardi",
+   "title": "Frågor med frågeord",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "q.0",
+       "lv": "Om en fråga börjar med ett frågeord (*¿qué?*, *¿quién?* …) står verbet direkt efter det. Frågeordet har alltid accent."
+      },
+      {
+       "id": "q.1",
+       "es": "¿Qué haces?",
+       "lv": "Vad gör du?"
+      },
+      {
+       "id": "q.2",
+       "es": "¿Qué hace él?",
+       "lv": "Vad gör han?"
+      },
+      {
+       "id": "q.3",
+       "es": "¿Qué hace ella?",
+       "lv": "Vad gör hon?"
+      },
+      {
+       "id": "q.4",
+       "es": "¿Qué hacen ellos?",
+       "lv": "Vad gör de?"
+      },
+      {
+       "id": "q.5",
+       "es": "¿Quién canta?",
+       "lv": "Vem sjunger?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "noliegums",
+   "title": "Nekande med *no*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.0",
+       "lv": "*no* står före verbet (på tyska står *nicht* efter det, precis som ”inte” på svenska)."
+      },
+      {
+       "id": "n.1",
+       "es": "No juego.",
+       "lv": "Jag leker inte."
+      },
+      {
+       "id": "n.2",
+       "es": "Pablo no pregunta.",
+       "lv": "Pablo frågar inte."
+      },
+      {
+       "id": "n.3",
+       "es": "No viene.",
+       "lv": "Han kommer inte."
+      },
+      {
+       "id": "n.4",
+       "es": "No cantan.",
+       "lv": "De sjunger inte."
+      },
+      {
+       "id": "n.5",
+       "lv": "I ett svar heter både ”nej” och ”inte” *no*, så det blir ofta två *no*: *¿Juegas? No, no juego.* — Leker du? Nej, jag leker inte."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Meningar från lektion 2",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "es": "¿Juegas? No, no juego, trabajo.",
+       "lv": "Leker du? Nej, jag leker inte, jag arbetar."
+      },
+      {
+       "id": "t.2",
+       "es": "Pablo no pregunta, trabaja.",
+       "lv": "Pablo frågar inte, han arbetar."
+      },
+      {
+       "id": "t.3",
+       "es": "¿Trabajas? No, no trabajo, canto.",
+       "lv": "Arbetar du? Nej, jag arbetar inte, jag sjunger."
+      },
+      {
+       "id": "t.4",
+       "es": "¿Qué hace Pablo? Juega.",
+       "lv": "Vad gör Pablo? Han leker."
+      },
+      {
+       "id": "t.5",
+       "es": "¿Qué hace María? Canta.",
+       "lv": "Vad gör María? Hon sjunger."
+      },
+      {
+       "id": "t.6",
+       "es": "Pablo juega, pero María canta.",
+       "lv": "Pablo leker, men María sjunger."
+      },
+      {
+       "id": "t.7",
+       "es": "¿Cantáis? No, no cantamos, trabajamos.",
+       "lv": "Sjunger ni? Nej, vi sjunger inte, vi arbetar."
+      },
+      {
+       "id": "t.8",
+       "es": "¿Qué hacen Pablo y María? Preguntan. No responden.",
+       "lv": "Vad gör Pablo och María? De frågar. De svarar inte."
+      },
+      {
+       "id": "t.9",
+       "es": "¿Quién trabaja? Nosotros trabajamos. Hacemos cuentas y dibujamos.",
+       "lv": "Vem arbetar? Vi arbetar. Vi räknar och ritar."
+      },
+      {
+       "id": "t.10",
+       "es": "Vienen, preguntan, responden, trabajan, juegan, cantan, van.",
+       "lv": "De kommer, frågar, svarar, arbetar, leker, sjunger och går."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

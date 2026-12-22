@@ -1,0 +1,793 @@
+{
+ "id": "lesson8",
+ "title": "Lektion 8",
+ "subtitle": "Reflexiva verb, e → i / ie och a före personer",
+ "intro": "Åttonde lektionen: reflexiva verb, e → i och e → ie, a före personer samt yrken.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialoger / meningar",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "El profesor viene. Todos los alumnos se levantan y saludan al profesor. Dicen: «¡Buenos días, señor profesor!».",
+       "lv": "Läraren kommer. Alla elever reser sig och hälsar på läraren. De säger: ”God morgon, herr lärare!”"
+      },
+      {
+       "id": "d.2",
+       "es": "El profesor saluda a los alumnos y dice: «Niños, ¡sentaos!».",
+       "lv": "Läraren hälsar på eleverna och säger: ”Barn, sätt er!”"
+      },
+      {
+       "id": "d.3",
+       "es": "Los alumnos se sientan y cogen los libros y los cuadernos.",
+       "lv": "Eleverna sätter sig och tar böckerna och skrivhäftena."
+      },
+      {
+       "id": "d.4",
+       "es": "El profesor pregunta a los alumnos, pero Pablo habla muy bajo.",
+       "lv": "Läraren frågar eleverna, men Pablo talar mycket tyst."
+      },
+      {
+       "id": "d.5",
+       "es": "El profesor dice: «Pablo, ¡no hables bajo, habla alto!».",
+       "lv": "Läraren säger: ”Pablo, tala inte tyst, tala högt!”"
+      },
+      {
+       "id": "d.6",
+       "es": "Ahora Pablo habla alto, todos los alumnos hablan alto.",
+       "lv": "Nu talar Pablo högt, alla elever talar högt."
+      },
+      {
+       "id": "d.7",
+       "es": "El profesor dice: «Luis, ¡coge el libro y lee!».",
+       "lv": "Läraren säger: ”Luis, ta boken och läs!”"
+      },
+      {
+       "id": "d.8",
+       "es": "Luis no lee bien, lee mal.",
+       "lv": "Luis läser inte bra, han läser dåligt."
+      },
+      {
+       "id": "d.9",
+       "es": "Dos alumnos no leen en voz alta. Leen en voz baja.",
+       "lv": "Två elever läser inte högt. De läser tyst."
+      },
+      {
+       "id": "d.10",
+       "es": "El profesor dice: «¡Leed en voz alta y claro!».",
+       "lv": "Läraren säger: ”Läs högt och tydligt!”"
+      },
+      {
+       "id": "d.11",
+       "es": "Ahora todos los alumnos leen en voz alta y claro.",
+       "lv": "Nu läser alla elever högt och tydligt."
+      },
+      {
+       "id": "d.12",
+       "es": "Después los alumnos escriben.",
+       "lv": "Sedan skriver eleverna."
+      },
+      {
+       "id": "d.13",
+       "es": "Por fin el profesor cuenta una historia y los alumnos escuchan.",
+       "lv": "Till slut berättar läraren en historia, och eleverna lyssnar."
+      },
+      {
+       "id": "d.14",
+       "es": "Es el obrero. Son dos obreros.",
+       "lv": "Det är arbetaren. Det är två arbetare."
+      },
+      {
+       "id": "d.15",
+       "es": "Es el molinero. Son tres molineros.",
+       "lv": "Det är mjölnaren. Det är tre mjölnare."
+      },
+      {
+       "id": "d.16",
+       "es": "Es el carpintero. Son algunos carpinteros.",
+       "lv": "Det är snickaren. Det är några snickare."
+      },
+      {
+       "id": "d.17",
+       "es": "Es el panadero. Son muchos panaderos.",
+       "lv": "Det är bagaren. Det är många bagare."
+      },
+      {
+       "id": "d.18",
+       "es": "Es el sastre. Son los sastres.",
+       "lv": "Det är skräddaren. Det är skräddarna."
+      },
+      {
+       "id": "d.19",
+       "es": "Es el jardinero. Son los jardineros.",
+       "lv": "Det är trädgårdsmästaren. Det är trädgårdsmästarna."
+      },
+      {
+       "id": "d.20",
+       "es": "Es un zapatero. Son zapateros.",
+       "lv": "Det är en skomakare. Det är skomakare."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Ord",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "todos",
+       "lv": "alla",
+       "ipa": "TÅdås"
+      },
+      {
+       "id": "v.2",
+       "es": "levantarse",
+       "lv": "stiga upp, resa sig",
+       "ipa": "lebanTARse"
+      },
+      {
+       "id": "v.3",
+       "es": "se levantan",
+       "lv": "de reser sig, de stiger upp",
+       "ipa": "se leBANtan"
+      },
+      {
+       "id": "v.4",
+       "es": "saludar",
+       "lv": "hälsa på",
+       "ipa": "saloDAR"
+      },
+      {
+       "id": "v.5",
+       "es": "buenos días",
+       "lv": "god morgon",
+       "ipa": "BOEnås DIas"
+      },
+      {
+       "id": "v.6",
+       "es": "bueno",
+       "lv": "god",
+       "ipa": "BOEnå"
+      },
+      {
+       "id": "v.7",
+       "es": "la mañana",
+       "lv": "morgonen",
+       "ipa": "la maNJAna"
+      },
+      {
+       "id": "v.8",
+       "es": "el señor",
+       "lv": "herrn",
+       "ipa": "el seNJÅR"
+      },
+      {
+       "id": "v.9",
+       "es": "los niños",
+       "lv": "barnen",
+       "ipa": "lås NInjås"
+      },
+      {
+       "id": "v.10",
+       "es": "¡sentaos!",
+       "lv": "sätt er!",
+       "ipa": "senTAås"
+      },
+      {
+       "id": "v.11",
+       "es": "se sientan",
+       "lv": "de sätter sig",
+       "ipa": "se SIENtan"
+      },
+      {
+       "id": "v.12",
+       "es": "decir",
+       "lv": "säga",
+       "ipa": "deTHIR"
+      },
+      {
+       "id": "v.13",
+       "es": "dice",
+       "lv": "säger",
+       "ipa": "DIthe"
+      },
+      {
+       "id": "v.14",
+       "es": "hablar",
+       "lv": "tala",
+       "ipa": "aBLAR"
+      },
+      {
+       "id": "v.15",
+       "es": "habla",
+       "lv": "han talar",
+       "ipa": "Abla"
+      },
+      {
+       "id": "v.16",
+       "es": "muy",
+       "lv": "mycket",
+       "ipa": "moi"
+      },
+      {
+       "id": "v.17",
+       "es": "en voz baja",
+       "lv": "tyst, lågt",
+       "ipa": "en båth BAha"
+      },
+      {
+       "id": "v.18",
+       "es": "en voz alta",
+       "lv": "högt",
+       "ipa": "en båth ALta"
+      },
+      {
+       "id": "v.19",
+       "es": "ahora",
+       "lv": "nu",
+       "ipa": "aÅra"
+      },
+      {
+       "id": "v.20",
+       "es": "leer",
+       "lv": "läsa",
+       "ipa": "leER"
+      },
+      {
+       "id": "v.21",
+       "es": "¡lee!",
+       "lv": "läs!",
+       "ipa": "LEe"
+      },
+      {
+       "id": "v.22",
+       "es": "claro",
+       "lv": "tydligt, klart",
+       "ipa": "KLArå"
+      },
+      {
+       "id": "v.23",
+       "es": "escribir",
+       "lv": "skriva",
+       "ipa": "eskriBIR"
+      },
+      {
+       "id": "v.24",
+       "es": "por fin",
+       "lv": "äntligen",
+       "ipa": "pår fin"
+      },
+      {
+       "id": "v.25",
+       "es": "contar",
+       "lv": "berätta; även räkna",
+       "ipa": "kånTAR"
+      },
+      {
+       "id": "v.26",
+       "es": "la historia",
+       "lv": "historien, berättelsen",
+       "ipa": "la isTÅRia"
+      },
+      {
+       "id": "v.27",
+       "es": "escuchar",
+       "lv": "lyssna",
+       "ipa": "eskoTCHAR"
+      },
+      {
+       "id": "v.28",
+       "es": "escuchan",
+       "lv": "de lyssnar",
+       "ipa": "esKOtchan"
+      },
+      {
+       "id": "v.29",
+       "es": "muchos",
+       "lv": "många",
+       "ipa": "MOtchås"
+      },
+      {
+       "id": "v.30",
+       "es": "el obrero",
+       "lv": "arbetaren",
+       "ipa": "el åBRErå"
+      },
+      {
+       "id": "v.31",
+       "es": "el molinero",
+       "lv": "mjölnaren",
+       "ipa": "el måliNErå"
+      },
+      {
+       "id": "v.32",
+       "es": "el carpintero",
+       "lv": "snickaren",
+       "ipa": "el karpinTErå"
+      },
+      {
+       "id": "v.33",
+       "es": "el panadero",
+       "lv": "bagaren",
+       "ipa": "el panaDErå"
+      },
+      {
+       "id": "v.34",
+       "es": "el sastre",
+       "lv": "skräddaren",
+       "ipa": "el SAStre"
+      },
+      {
+       "id": "v.35",
+       "es": "el jardinero",
+       "lv": "trädgårdsmästaren",
+       "ipa": "el hardiNErå"
+      },
+      {
+       "id": "v.36",
+       "es": "el zapatero",
+       "lv": "skomakaren",
+       "ipa": "el thapaTErå"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uttal",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Bokstäverna ll, och y före vokal, låter nästan som j i ”ja”. I *muy* (moi) låter y i slutet som i."
+      },
+      {
+       "id": "i.2",
+       "lv": "Bokstaven h är stum även inne i ord: *ahora* (aÅra)."
+      },
+      {
+       "id": "i.3",
+       "lv": "I Spanien uttalas c före e och i samt z som th: *decir* (deTHIR), *voz* (båth), *zapatero* (thapaTErå)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Två starka vokaler (a, e, o) bredvid varandra hör oftast till två stavelser: *leer* (le-ER), *lee* (LE-e)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatik",
+   "groups": [
+    {
+     "title": "1. e → i och e → ie",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "Några verb har i eller ie i stället för e i den betonade stavelsen. I formerna för *nosotros* och *vosotros* ligger betoningen på ändelsen, och e står kvar."
+      },
+      {
+       "id": "g1.1",
+       "es": "yo digo",
+       "lv": "jag säger"
+      },
+      {
+       "id": "g1.2",
+       "es": "tú dices",
+       "lv": "du säger"
+      },
+      {
+       "id": "g1.3",
+       "es": "él / ella dice",
+       "lv": "han / hon säger"
+      },
+      {
+       "id": "g1.4",
+       "es": "nosotros decimos",
+       "lv": "vi säger"
+      },
+      {
+       "id": "g1.5",
+       "es": "vosotros decís",
+       "lv": "ni säger"
+      },
+      {
+       "id": "g1.6",
+       "es": "ellos / ellas dicen",
+       "lv": "de säger"
+      },
+      {
+       "id": "g1.7",
+       "lv": "*decir* är oregelbundet: *yo digo*. På liknande sätt e → ie: *sentarse* — *me siento*, *te sientas* (lektion 6)."
+      }
+     ],
+     "id": "g-decir"
+    },
+    {
+     "title": "2. Verb på -ir",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Verb på -ir har ändelserna -o, -es, -e, -imos, -ís, -en."
+      },
+      {
+       "id": "g2.1",
+       "es": "yo escribo",
+       "lv": "jag skriver"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú escribes",
+       "lv": "du skriver"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella escribe",
+       "lv": "han / hon skriver"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros escribimos",
+       "lv": "vi skriver"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros escribís",
+       "lv": "ni skriver"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas escriben",
+       "lv": "de skriver"
+      }
+     ],
+     "id": "g-ir"
+    },
+    {
+     "title": "3. Reflexiva verb",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Även svenskan har reflexiva verb: jag reser mig, du reser dig. På spanska använder man orden *me, te, se, nos, os, se* tillsammans med verbet — precis som vid *sentarse* i lektion 6."
+      },
+      {
+       "id": "g3.1",
+       "es": "yo me levanto",
+       "lv": "jag reser mig"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú te levantas",
+       "lv": "du reser dig"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella se levanta",
+       "lv": "han / hon reser sig"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros nos levantamos",
+       "lv": "vi reser oss"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros os levantáis",
+       "lv": "ni reser er"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas se levantan",
+       "lv": "de reser sig"
+      },
+      {
+       "id": "g3.7",
+       "lv": "I imperativ skrivs *te, os, se* ihop med verbet: *¡siéntate!* (du), *¡sentaos!* (ni), *¡siéntese!* (Ni, artigt)."
+      }
+     ],
+     "id": "g-refl"
+    },
+    {
+     "title": "4. Imperativ",
+     "items": [
+      {
+       "id": "g4.1",
+       "es": "¡habla!, ¡lee!, ¡escribe!, ¡di!",
+       "lv": "tala!, läs!, skriv!, säg!"
+      },
+      {
+       "id": "g4.2",
+       "es": "¡hablad!, ¡leed!, ¡escribid!, ¡decid!",
+       "lv": "tala!, läs!, skriv!, säg! (till vänner)"
+      },
+      {
+       "id": "g4.3",
+       "lv": "En nekande uppmaning har en annan form: *¡No hables bajo!* — Tala inte tyst! Lär dig den formen som en fras så länge."
+      }
+     ],
+     "id": "g-pav"
+    },
+    {
+     "title": "5. *contar* — räkna och berätta",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "*contar* betyder både räkna och berätta: *cuenta los platos* — han räknar tallrikarna; *cuenta una historia* — han berättar en historia."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Övning",
+   "intro": "Före en person står *a* (*al*, *a la*), före en sak bara artikeln.",
+   "groups": [
+    {
+     "title": "Sätt in *al*, *a la*, *el* eller *la*",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "es": "El niño saluda ... profesor.",
+       "answer": "El niño saluda al profesor."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "es": "El niño saluda ... profesora.",
+       "answer": "El niño saluda a la profesora."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "es": "El niño saluda ... joven.",
+       "answer": "El niño saluda a la joven."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "es": "El niño saluda ... alumno.",
+       "answer": "El niño saluda al alumno."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "es": "El niño saluda ... alumna.",
+       "answer": "El niño saluda a la alumna."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "es": "El alumno coge ... cubo.",
+       "answer": "El alumno coge el cubo."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "es": "El alumno coge ... plato.",
+       "answer": "El alumno coge el plato."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "es": "El alumno coge ... martillo.",
+       "answer": "El alumno coge el martillo."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "es": "El alumno coge ... llave.",
+       "answer": "El alumno coge la llave."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "es": "El alumno coge ... cuenco.",
+       "answer": "El alumno coge el cuenco."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "es": "El alumno coge ... aguja.",
+       "answer": "El alumno coge la aguja."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "es": "El alumno coge ... cuchillo.",
+       "answer": "El alumno coge el cuchillo."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "es": "El alumno coge ... espejo.",
+       "answer": "El alumno coge el espejo."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "es": "El alumno coge ... libro.",
+       "answer": "El alumno coge el libro."
+      },
+      {
+       "id": "f.15",
+       "type": "fill",
+       "es": "El alumno coge ... cuaderno.",
+       "answer": "El alumno coge el cuaderno."
+      },
+      {
+       "id": "f.16",
+       "type": "fill",
+       "es": "El alumno coge ... lápiz.",
+       "answer": "El alumno coge el lápiz."
+      },
+      {
+       "id": "f.17",
+       "type": "fill",
+       "es": "El alumno coge ... bolígrafo.",
+       "answer": "El alumno coge el bolígrafo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Översätt",
+   "intro": "Säg på spanska. Efteråt ser du svaret på kortet.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Hälsa på läraren och lärarinnan!",
+       "es": "¡Saluda al profesor y a la profesora!"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Vem hälsar du på?",
+       "es": "¿A quién saludas?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Jag hälsar på den unga kvinnan.",
+       "es": "Saludo a la joven.",
+       "also": [
+        "Yo saludo a la joven."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Öppna alla fönster (till flera)!",
+       "es": "¡Abrid todas las ventanas!"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Vi öppnar alla fönster.",
+       "es": "Abrimos todas las ventanas.",
+       "also": [
+        "Nosotros abrimos todas las ventanas."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Har du öppnat fönstret?",
+       "es": "¿Has abierto la ventana?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Nej, jag har inte öppnat fönstret.",
+       "es": "No, no he abierto la ventana."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Alla elever sätter sig.",
+       "es": "Todos los alumnos se sientan."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Pablo, sätt dig!",
+       "es": "Pablo, ¡siéntate!"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Barn, sätt er!",
+       "es": "Niños, ¡sentaos!"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Tala inte tyst!",
+       "es": "¡No hables bajo!",
+       "also": [
+        "¡No hables en voz baja!"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Hur talar han?",
+       "es": "¿Cómo habla?",
+       "also": [
+        "¿Cómo habla él?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Alla elever talar högt.",
+       "es": "Todos los alumnos hablan alto.",
+       "also": [
+        "Todos los alumnos hablan en voz alta."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Vem läser högt?",
+       "es": "¿Quién lee en voz alta?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Skolflickan läser högt och tydligt.",
+       "es": "La alumna lee en voz alta y claro."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Läs bra!",
+       "es": "¡Lee bien!"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Läs bra (till flera)!",
+       "es": "¡Leed bien!"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Luis skriver bra, men Ana skriver dåligt.",
+       "es": "Luis escribe bien, pero Ana escribe mal."
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Fru García, var snäll och sjung en sång!",
+       "es": "Señora García, ¡cante una canción, por favor!"
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Herr lärare, var så god och sätt Er!",
+       "es": "Señor profesor, ¡siéntese, por favor!"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,788 @@
+{
+ "id": "lesson16",
+ "title": "Lektion 16",
+ "subtitle": "till vem? — a, le / les, dar, acercarse",
+ "intro": "Sextonde lektionen: till vem? (a, al, le, les), dar, acercarse och övningar.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Text / Läsning",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿A quién le regala el padre un libro?",
+       "lv": "Till vem ger pappan en bok i present?"
+      },
+      {
+       "id": "d.2",
+       "es": "El padre le regala un libro al hijo.",
+       "lv": "Pappan ger sonen en bok i present."
+      },
+      {
+       "id": "d.3",
+       "es": "El padre les regala libros a los hijos.",
+       "lv": "Pappan ger sönerna böcker i present."
+      },
+      {
+       "id": "d.4",
+       "es": "¿A quién se acerca la madre?",
+       "lv": "Vem är det mamman närmar sig?"
+      },
+      {
+       "id": "d.5",
+       "es": "La madre se acerca a la hija.",
+       "lv": "Mamman närmar sig dottern."
+      },
+      {
+       "id": "d.6",
+       "es": "La madre se acerca a las hijas.",
+       "lv": "Mamman närmar sig döttrarna."
+      },
+      {
+       "id": "d.7",
+       "es": "¿A quién le da la granjera pan y leche?",
+       "lv": "Till vem ger lantbrukaren bröd och mjölk?"
+      },
+      {
+       "id": "d.8",
+       "es": "La granjera le da pan y leche al niño.",
+       "lv": "Lantbrukaren ger barnet bröd och mjölk."
+      },
+      {
+       "id": "d.9",
+       "es": "La granjera les da pan y leche a los niños.",
+       "lv": "Lantbrukaren ger barnen bröd och mjölk."
+      },
+      {
+       "id": "d.10",
+       "es": "¿A quién obedecen los niños?",
+       "lv": "Vem är det barnen lyder?"
+      },
+      {
+       "id": "d.11",
+       "es": "Obedecen a los padres.",
+       "lv": "De lyder föräldrarna."
+      },
+      {
+       "id": "d.12",
+       "es": "¿A quién obedece el perro?",
+       "lv": "Vem är det hunden lyder?"
+      },
+      {
+       "id": "d.13",
+       "es": "El perro obedece al granjero.",
+       "lv": "Hunden lyder lantbrukaren."
+      },
+      {
+       "id": "d.14",
+       "es": "¿A quién pertenecen los campos, los prados y los bosques?",
+       "lv": "Vem tillhör fälten, ängarna och skogarna?"
+      },
+      {
+       "id": "d.15",
+       "es": "Los campos, los prados y los bosques pertenecen a los campesinos y a las campesinas.",
+       "lv": "Fälten, ängarna och skogarna tillhör bönderna och bondkvinnorna."
+      },
+      {
+       "id": "d.16",
+       "es": "¿A quién sigue el perro?",
+       "lv": "Vem är det hunden följer?"
+      },
+      {
+       "id": "d.17",
+       "es": "El perro sigue al cazador.",
+       "lv": "Hunden följer jägaren."
+      },
+      {
+       "id": "d.18",
+       "es": "El perro es fiel al cazador.",
+       "lv": "Hunden är jägaren trogen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Ord",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "¿a quién?",
+       "lv": "vem?, till vem?",
+       "ipa": "a KIEN"
+      },
+      {
+       "id": "v.2",
+       "es": "regalar",
+       "lv": "skänka, ge i gåva",
+       "ipa": "regaLAR"
+      },
+      {
+       "id": "v.3",
+       "es": "al hijo",
+       "lv": "(till) sonen",
+       "ipa": "al Ihå"
+      },
+      {
+       "id": "v.4",
+       "es": "a los hijos",
+       "lv": "(till) sönerna",
+       "ipa": "a lås Ihås"
+      },
+      {
+       "id": "v.5",
+       "es": "acercarse",
+       "lv": "närma sig",
+       "ipa": "atherKARse"
+      },
+      {
+       "id": "v.6",
+       "es": "yo me acerco",
+       "lv": "jag närmar mig",
+       "ipa": "jå me aTHERkå"
+      },
+      {
+       "id": "v.7",
+       "es": "tú te acercas",
+       "lv": "du närmar dig",
+       "ipa": "to te aTHERkas"
+      },
+      {
+       "id": "v.8",
+       "es": "dar",
+       "lv": "ge",
+       "ipa": "dar"
+      },
+      {
+       "id": "v.9",
+       "es": "yo doy",
+       "lv": "jag ger",
+       "ipa": "jå dåj"
+      },
+      {
+       "id": "v.10",
+       "es": "tú das",
+       "lv": "du ger",
+       "ipa": "to das"
+      },
+      {
+       "id": "v.11",
+       "es": "él da",
+       "lv": "han ger",
+       "ipa": "el da"
+      },
+      {
+       "id": "v.12",
+       "es": "la granjera",
+       "lv": "lantbrukaren (kvinna)",
+       "ipa": "la granHEra"
+      },
+      {
+       "id": "v.13",
+       "es": "el pan",
+       "lv": "brödet",
+       "ipa": "el pan"
+      },
+      {
+       "id": "v.14",
+       "es": "la leche",
+       "lv": "mjölken",
+       "ipa": "la LEtche"
+      },
+      {
+       "id": "v.15",
+       "es": "obedecer",
+       "lv": "lyda",
+       "ipa": "åbedeTHER"
+      },
+      {
+       "id": "v.16",
+       "es": "el granjero",
+       "lv": "lantbrukaren",
+       "ipa": "el granHErå"
+      },
+      {
+       "id": "v.17",
+       "es": "pertenecer",
+       "lv": "tillhöra",
+       "ipa": "perteneTHER"
+      },
+      {
+       "id": "v.18",
+       "es": "el campo",
+       "lv": "fältet, åkern",
+       "ipa": "el KAMpå"
+      },
+      {
+       "id": "v.19",
+       "es": "los campos",
+       "lv": "fälten, åkrarna",
+       "ipa": "lås KAMpås"
+      },
+      {
+       "id": "v.20",
+       "es": "el prado",
+       "lv": "ängen",
+       "ipa": "el PRAdå"
+      },
+      {
+       "id": "v.21",
+       "es": "los prados",
+       "lv": "ängarna",
+       "ipa": "lås PRAdås"
+      },
+      {
+       "id": "v.22",
+       "es": "el bosque",
+       "lv": "skogen",
+       "ipa": "el BÅSke"
+      },
+      {
+       "id": "v.23",
+       "es": "los bosques",
+       "lv": "skogarna",
+       "ipa": "lås BÅSkes"
+      },
+      {
+       "id": "v.24",
+       "es": "el campesino",
+       "lv": "bonden",
+       "ipa": "el kampeSInå"
+      },
+      {
+       "id": "v.25",
+       "es": "la campesina",
+       "lv": "bondkvinnan",
+       "ipa": "la kampeSIna"
+      },
+      {
+       "id": "v.26",
+       "es": "seguir",
+       "lv": "följa",
+       "ipa": "seGHIR"
+      },
+      {
+       "id": "v.27",
+       "es": "el cazador",
+       "lv": "jägaren",
+       "ipa": "el kathaDÅR"
+      },
+      {
+       "id": "v.28",
+       "es": "fiel",
+       "lv": "trogen",
+       "ipa": "fiel"
+      },
+      {
+       "id": "v.29",
+       "es": "le",
+       "lv": "honom, henne",
+       "ipa": "le"
+      },
+      {
+       "id": "v.30",
+       "es": "les",
+       "lv": "dem",
+       "ipa": "les"
+      },
+      {
+       "id": "v.31",
+       "es": "los padres",
+       "lv": "föräldrarna (även: fäderna)",
+       "ipa": "lås PAdres"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatik",
+   "groups": [
+    {
+     "title": "Till vem? — *¿a quién?*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "På spanska ändras inte substantivet. ”Till vem?” uttrycks med prepositionen *a*: *¿a quién?* — till vem?"
+      },
+      {
+       "id": "g1.2",
+       "es": "¿A quién le da pan la granjera?",
+       "lv": "Till vem ger lantbrukaren bröd?"
+      },
+      {
+       "id": "g1.3",
+       "es": "La granjera le da pan al niño.",
+       "lv": "Lantbrukaren ger barnet bröd."
+      }
+     ],
+     "id": "g-aquien"
+    },
+    {
+     "title": "Singular",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "*a* + *el* dras ihop till ett ord, *al*. *a la* förblir två ord."
+      },
+      {
+       "id": "g2.1",
+       "es": "el hijo → al hijo",
+       "lv": "sonen → till sonen"
+      },
+      {
+       "id": "g2.2",
+       "es": "la hija → a la hija",
+       "lv": "dottern → till dottern"
+      },
+      {
+       "id": "g2.3",
+       "es": "el niño → al niño",
+       "lv": "barnet → till barnet"
+      },
+      {
+       "id": "g2.4",
+       "es": "un hijo → a un hijo",
+       "lv": "en son → till en son"
+      },
+      {
+       "id": "g2.5",
+       "es": "una madre → a una madre",
+       "lv": "en mamma → till en mamma"
+      }
+     ],
+     "id": "g-vsk"
+    },
+    {
+     "title": "Plural",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "I plural dras *a* inte ihop med artikeln."
+      },
+      {
+       "id": "g3.1",
+       "es": "los hijos → a los hijos",
+       "lv": "sönerna → till sönerna"
+      },
+      {
+       "id": "g3.2",
+       "es": "las hijas → a las hijas",
+       "lv": "döttrarna → till döttrarna"
+      },
+      {
+       "id": "g3.3",
+       "es": "los niños → a los niños",
+       "lv": "barnen → till barnen"
+      }
+     ],
+     "id": "g-dsk"
+    },
+    {
+     "title": "*le* och *les*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "När man ger, skänker eller säger något till någon lägger man på spanska oftast till *le* (honom, henne) eller *les* (dem) före verbet — även om samma person nämns i slutet av satsen."
+      },
+      {
+       "id": "g4.2",
+       "es": "El padre le regala un libro al hijo.",
+       "lv": "Pappan ger sonen en bok i present."
+      },
+      {
+       "id": "g4.3",
+       "es": "El padre les regala libros a los hijos.",
+       "lv": "Pappan ger sönerna böcker i present."
+      }
+     ],
+     "id": "g-le"
+    },
+    {
+     "title": "Direkt och indirekt objekt om personer",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "När det gäller personer har både direkt och indirekt objekt *a* på spanska (lektion 5 och 8). Därför heter det *llamar al hijo* — ropa på sonen, och *acercarse al hijo* — närma sig sonen."
+      },
+      {
+       "id": "g5.2",
+       "es": "El padre llama al hijo.",
+       "lv": "Pappan ropar på sonen."
+      },
+      {
+       "id": "g5.3",
+       "es": "El padre se acerca al hijo.",
+       "lv": "Pappan närmar sig sonen."
+      }
+     ],
+     "id": "g-kokam"
+    },
+    {
+     "title": "*dar* — ge",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "Jag-formen av *dar* är *doy*, de andra formerna är vanliga."
+      },
+      {
+       "id": "g6.1",
+       "es": "yo doy",
+       "lv": "jag ger"
+      },
+      {
+       "id": "g6.2",
+       "es": "tú das",
+       "lv": "du ger"
+      },
+      {
+       "id": "g6.3",
+       "es": "él / ella da",
+       "lv": "han / hon ger"
+      },
+      {
+       "id": "g6.4",
+       "es": "nosotros damos",
+       "lv": "vi ger"
+      },
+      {
+       "id": "g6.5",
+       "es": "vosotros dais",
+       "lv": "ni ger"
+      },
+      {
+       "id": "g6.6",
+       "es": "ellos / ellas dan",
+       "lv": "de ger"
+      }
+     ],
+     "id": "g-dar"
+    },
+    {
+     "title": "*acercarse* — närma sig",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Ett reflexivt verb (som *sentarse*, lektion 5); efter det kommer *a*: *acercarse a* — närma sig någon."
+      },
+      {
+       "id": "g7.1",
+       "es": "yo me acerco",
+       "lv": "jag närmar mig"
+      },
+      {
+       "id": "g7.2",
+       "es": "tú te acercas",
+       "lv": "du närmar dig"
+      },
+      {
+       "id": "g7.3",
+       "es": "él / ella se acerca",
+       "lv": "han / hon närmar sig"
+      },
+      {
+       "id": "g7.4",
+       "es": "nosotros nos acercamos",
+       "lv": "vi närmar oss"
+      },
+      {
+       "id": "g7.5",
+       "es": "vosotros os acercáis",
+       "lv": "ni närmar er"
+      },
+      {
+       "id": "g7.6",
+       "es": "ellos / ellas se acercan",
+       "lv": "de närmar sig"
+      }
+     ],
+     "id": "g-acercarse"
+    },
+    {
+     "title": "Former att lära sig utantill",
+     "items": [
+      {
+       "id": "g8.1",
+       "es": "seguir → yo sigo, tú sigues, él sigue",
+       "lv": "följa (e → i, som *decir*)"
+      },
+      {
+       "id": "g8.2",
+       "es": "obedecer → yo obedezco, tú obedeces",
+       "lv": "lyda"
+      },
+      {
+       "id": "g8.3",
+       "es": "pertenecer → pertenece, pertenecen",
+       "lv": "tillhöra"
+      }
+     ],
+     "id": "g-formas"
+    },
+    {
+     "title": "Utan artikel",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Ord som ofta används utan artikel: *pan* (bröd), *leche* (mjölk)."
+      },
+      {
+       "id": "g9.2",
+       "es": "La granjera da pan y leche.",
+       "lv": "Lantbrukaren ger bröd och mjölk."
+      }
+     ],
+     "id": "g-bez"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uttal",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Bokstäverna gu före e och i uttalas som g i ”gå”, och u är stumt. Inom parentes skriver vi gh: *seguir* (seGHIR), *sigue* (SIghe)."
+      },
+      {
+       "id": "i.2",
+       "lv": "I Spanien uttalas c före e och i samt z som th: *obedecer* (åbedeTHER), *cazador* (kathaDÅR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Bokstaven j uttalas som ett starkt h: *granjero* (granHErå), *hijo* (Ihå)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Bokstaven h uttalas inte: *hijo* (Ihå)."
+      },
+      {
+       "id": "i.5",
+       "lv": "ie uttalas i en enda stavelse, nästan som je: *fiel* (fiel)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Övning",
+   "intro": "När det gäller personer använder man på spanska *a* för både direkt och indirekt objekt: *al* (a + el) eller *a la*.",
+   "groups": [
+    {
+     "title": "Sätt in *al* eller *a la*",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "es": "El padre llama ... hombre.",
+       "answer": "El padre llama al hombre."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "es": "El padre llama ... mujer.",
+       "answer": "El padre llama a la mujer."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "es": "El padre llama ... niño.",
+       "answer": "El padre llama al niño."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "es": "El padre llama ... hijo.",
+       "answer": "El padre llama al hijo."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "es": "El padre llama ... joven.",
+       "answer": "El padre llama a la joven."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "es": "El padre llama ... tía.",
+       "answer": "El padre llama a la tía."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "es": "El padre se acerca ... granjero.",
+       "answer": "El padre se acerca al granjero."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "es": "El padre se acerca ... hija.",
+       "answer": "El padre se acerca a la hija."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "es": "El padre se acerca ... granjera.",
+       "answer": "El padre se acerca a la granjera."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "es": "El padre se acerca ... profesor.",
+       "answer": "El padre se acerca al profesor."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "es": "El padre se acerca ... carpintero.",
+       "answer": "El padre se acerca al carpintero."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "es": "El padre se acerca ... profesora.",
+       "answer": "El padre se acerca a la profesora."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "es": "El padre se acerca ... niña.",
+       "answer": "El padre se acerca a la niña."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "es": "El padre se acerca ... cazador.",
+       "answer": "El padre se acerca al cazador."
+      }
+     ]
+    },
+    {
+     "title": "Gör om till plural",
+     "items": [
+      {
+       "id": "u.1",
+       "es": "El padre llama al hombre, a la mujer, al niño, al hijo, a la joven, a la tía. → El padre llama a los hombres, a las mujeres, a los niños, a los hijos, a las jóvenes, a las tías.",
+       "lv": "singular → plural"
+      },
+      {
+       "id": "u.2",
+       "es": "El padre se acerca al granjero, a la hija, a la granjera, al profesor, al carpintero, a la profesora, a la niña, al cazador. → El padre se acerca a los granjeros, a las hijas, a las granjeras, a los profesores, a los carpinteros, a las profesoras, a las niñas, a los cazadores.",
+       "lv": "singular → plural"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Översätt",
+   "intro": "Säg på spanska. Efteråt ser du svaret på kortet.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Vem ropar pappan på?",
+       "es": "¿A quién llama el padre?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Han ropar på sonen och dottern.",
+       "es": "Llama al hijo y a la hija."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Vem tillhör den här skogen?",
+       "es": "¿A quién pertenece este bosque?",
+       "also": [
+        "¿De quién es este bosque?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Den här skogen tillhör bonden.",
+       "es": "Este bosque pertenece al campesino.",
+       "also": [
+        "Este bosque es del campesino."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Vem är det hunden lyder?",
+       "es": "¿A quién obedece el perro?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Hunden lyder lantbrukarna, både männen och kvinnorna.",
+       "es": "El perro obedece a los granjeros y a las granjeras."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Hur många hundar har jägaren?",
+       "es": "¿Cuántos perros tiene el cazador?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Jägaren har fem hundar.",
+       "es": "El cazador tiene cinco perros."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Hur är hunden?",
+       "es": "¿Cómo es el perro?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Hunden är trogen.",
+       "es": "El perro es fiel."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Hur är hundarna?",
+       "es": "¿Cómo son los perros?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Hundarna är trogna.",
+       "es": "Los perros son fieles."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Vem närmar sig skolpojkarna och skolflickorna?",
+       "es": "¿Quién se acerca a los alumnos y a las alumnas?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Läraren närmar sig skolpojkarna och skolflickorna.",
+       "es": "El profesor se acerca a los alumnos y a las alumnas."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

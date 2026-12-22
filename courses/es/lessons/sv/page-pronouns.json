@@ -1,0 +1,310 @@
+{
+ "id": "pagePronouns",
+ "title": "Pronomen",
+ "subtitle": "yo, tú, él …; me, te, lo, la …; me, te, le …",
+ "intro": "Pronomenens former: subjekt (vem?), direkt objekt (vem? vad?) och indirekt objekt (till vem?) samt formen efter preposition.",
+ "sections": [
+  {
+   "key": "kas",
+   "title": "Vem? — subjekt",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.1",
+       "es": "yo",
+       "lv": "es"
+      },
+      {
+       "id": "n.2",
+       "es": "tú",
+       "lv": "du"
+      },
+      {
+       "id": "n.3",
+       "es": "él",
+       "lv": "han"
+      },
+      {
+       "id": "n.4",
+       "es": "ella",
+       "lv": "hon"
+      },
+      {
+       "id": "n.5",
+       "es": "usted",
+       "lv": "Ni (artigt, till en person)"
+      },
+      {
+       "id": "n.6",
+       "es": "nosotros, nosotras",
+       "lv": "vi"
+      },
+      {
+       "id": "n.7",
+       "es": "vosotros, vosotras",
+       "lv": "ni"
+      },
+      {
+       "id": "n.8",
+       "es": "ellos",
+       "lv": "de"
+      },
+      {
+       "id": "n.9",
+       "es": "ellas",
+       "lv": "de (bara kvinnor)"
+      },
+      {
+       "id": "n.10",
+       "es": "ustedes",
+       "lv": "Ni (artigt, till flera personer)"
+      },
+      {
+       "id": "n.11",
+       "lv": "När ”den” eller ”det” är subjekt har spanskan normalt inget eget pronomen — det utelämnas: *Está aquí.* — Den är här."
+      },
+      {
+       "id": "n.12",
+       "lv": "*nosotras*, *vosotras* säger man om alla är kvinnor."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ko",
+   "title": "Vem? Vad? — direkt objekt",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.1",
+       "es": "me",
+       "lv": "mig"
+      },
+      {
+       "id": "a.2",
+       "es": "te",
+       "lv": "dig"
+      },
+      {
+       "id": "a.3",
+       "es": "lo",
+       "lv": "honom, den / det (maskulint ord)"
+      },
+      {
+       "id": "a.4",
+       "es": "la",
+       "lv": "henne, den / det (feminint ord)"
+      },
+      {
+       "id": "a.5",
+       "es": "nos",
+       "lv": "oss"
+      },
+      {
+       "id": "a.6",
+       "es": "os",
+       "lv": "ni"
+      },
+      {
+       "id": "a.7",
+       "es": "los",
+       "lv": "dem"
+      },
+      {
+       "id": "a.8",
+       "es": "las",
+       "lv": "dem (bara kvinnor eller feminina ord)"
+      },
+      {
+       "id": "a.9",
+       "es": "lo, la",
+       "lv": "Er (artigt: *usted*)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kam",
+   "title": "Till vem? — indirekt objekt",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "me",
+       "lv": "mig"
+      },
+      {
+       "id": "d.2",
+       "es": "te",
+       "lv": "dig"
+      },
+      {
+       "id": "d.3",
+       "es": "le",
+       "lv": "(till) honom, henne, Er (artigt)"
+      },
+      {
+       "id": "d.4",
+       "es": "nos",
+       "lv": "oss"
+      },
+      {
+       "id": "d.5",
+       "es": "os",
+       "lv": "er"
+      },
+      {
+       "id": "d.6",
+       "es": "les",
+       "lv": "(till) dem, Er (artigt)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "priev",
+   "title": "Efter preposition",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Efter en preposition (*para*, *con*, *de*, *a* …) använder man de här formerna."
+      },
+      {
+       "id": "p.1",
+       "es": "para mí",
+       "lv": "för mig, till mig"
+      },
+      {
+       "id": "p.2",
+       "es": "para ti",
+       "lv": "för dig, till dig"
+      },
+      {
+       "id": "p.3",
+       "es": "para él, para ella",
+       "lv": "honom, henne"
+      },
+      {
+       "id": "p.4",
+       "es": "para usted",
+       "lv": "för Er, till Er"
+      },
+      {
+       "id": "p.5",
+       "es": "para nosotros",
+       "lv": "oss"
+      },
+      {
+       "id": "p.6",
+       "es": "para vosotros",
+       "lv": "er"
+      },
+      {
+       "id": "p.7",
+       "es": "para ellos, para ellas",
+       "lv": "dem"
+      },
+      {
+       "id": "p.8",
+       "es": "conmigo, contigo",
+       "lv": "med mig, med dig (lektion 17)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izvele",
+   "title": "Hur väljer man rätt form?",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.1",
+       "es": "yo, tú, él …",
+       "lv": "vem gör något? — subjekt",
+       "rule": "vem?"
+      },
+      {
+       "id": "k.2",
+       "es": "me, te, lo, la …",
+       "lv": "vem? vad? — direkt objekt",
+       "rule": "vem? vad?"
+      },
+      {
+       "id": "k.3",
+       "es": "me, te, le, les …",
+       "lv": "till vem? — indirekt objekt",
+       "rule": "vem?, till vem?"
+      },
+      {
+       "id": "k.4",
+       "lv": "Subjektet utelämnas ofta på spanska, eftersom verbets ändelse redan visar vem som gör något: *Canto.* — Jag sjunger."
+      },
+      {
+       "id": "k.5",
+       "lv": "*me*, *te*, *lo*, *le* … står före verbet: *Te veo.* Vid grundform och imperativ hängs de på i slutet av verbet: *Quiero verte.* — Jag vill se dig."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "piemeri",
+   "title": "Exempel",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e.1",
+       "es": "Te veo.",
+       "lv": "Jag ser dig."
+      },
+      {
+       "id": "e.2",
+       "es": "Lo veo.",
+       "lv": "Jag ser honom."
+      },
+      {
+       "id": "e.3",
+       "es": "La veo.",
+       "lv": "Jag ser henne."
+      },
+      {
+       "id": "e.4",
+       "es": "Te ayudo.",
+       "lv": "Jag hjälper dig."
+      },
+      {
+       "id": "e.5",
+       "es": "Le doy un libro.",
+       "lv": "Jag ger honom en bok."
+      },
+      {
+       "id": "e.6",
+       "es": "Os damos las gracias.",
+       "lv": "Vi tackar er."
+      },
+      {
+       "id": "e.7",
+       "es": "Me gusta la sopa.",
+       "lv": "Jag tycker om soppan."
+      },
+      {
+       "id": "e.8",
+       "lv": "Titta på verbet och fråga: vem / vad? eller till vem? *ver* (se) — vem / vad?, *dar* (ge) — till vem?"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

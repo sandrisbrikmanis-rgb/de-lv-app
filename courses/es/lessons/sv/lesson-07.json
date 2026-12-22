@@ -1,0 +1,454 @@
+{
+ "id": "lesson7",
+ "title": "Lektion 7",
+ "subtitle": "Imperativ, artigt tilltal och plural",
+ "intro": "Sjunde lektionen: imperativ, artigt tilltal och plural.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialoger / meningar",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Luis, ¡canta una canción! ¿Qué haces? Canto una canción.",
+       "lv": "Luis, sjung en sång! Vad gör du? Jag sjunger en sång."
+      },
+      {
+       "id": "d.2",
+       "es": "Luis y Elena, ¡cantad una canción! ¿Qué hacéis? Cantamos una canción.",
+       "lv": "Luis och Elena, sjung en sång! Vad gör ni? Vi sjunger en sång."
+      },
+      {
+       "id": "d.3",
+       "es": "Señora García, ¡cante una canción, por favor! ¿Qué hace usted? Canto una canción.",
+       "lv": "Fru García, var snäll och sjung en sång! Vad gör Ni? Jag sjunger en sång."
+      },
+      {
+       "id": "d.4",
+       "es": "Luis, ¡cuenta los platos! ¿Qué hace Luis? Cuenta los platos.",
+       "lv": "Luis, räkna tallrikarna! Vad gör Luis? Han räknar tallrikarna."
+      },
+      {
+       "id": "d.5",
+       "es": "Luis y Elena, ¡contad los platos! ¿Qué hacen Luis y Elena? Cuentan los platos.",
+       "lv": "Luis och Elena, räkna tallrikarna! Vad gör Luis och Elena? De räknar tallrikarna."
+      },
+      {
+       "id": "d.6",
+       "es": "Señora García, ¡cuente los platos, por favor!",
+       "lv": "Fru García, var snäll och räkna tallrikarna!"
+      },
+      {
+       "id": "d.7",
+       "es": "Luis, ¡abre la ventana! ¿Qué hace Luis? Abre la ventana.",
+       "lv": "Luis, öppna fönstret! Vad gör Luis? Han öppnar fönstret."
+      },
+      {
+       "id": "d.8",
+       "es": "Luis y Elena, ¡abrid las ventanas! ¿Qué hacen Luis y Elena? Abren las ventanas.",
+       "lv": "Luis och Elena, öppna fönstren! Vad gör Luis och Elena? De öppnar fönstren."
+      },
+      {
+       "id": "d.9",
+       "es": "Señora García, ¡abra todas las ventanas, por favor!",
+       "lv": "Fru García, var snäll och öppna alla fönster!"
+      },
+      {
+       "id": "d.10",
+       "es": "La señora García abre todas las ventanas.",
+       "lv": "Fru García öppnar alla fönster."
+      },
+      {
+       "id": "d.11",
+       "es": "Es el espejo. Son los espejos.",
+       "lv": "Det är spegeln. Det är speglarna."
+      },
+      {
+       "id": "d.12",
+       "es": "Es el trapo. Son los trapos.",
+       "lv": "Det är trasan. Det är trasorna."
+      },
+      {
+       "id": "d.13",
+       "es": "Es la pala de cavar. Son las palas de cavar.",
+       "lv": "Det är spaden. Det är spadarna."
+      },
+      {
+       "id": "d.14",
+       "es": "Es la escoba. Son las escobas.",
+       "lv": "Det är kvasten. Det är kvastarna."
+      },
+      {
+       "id": "d.15",
+       "es": "Es la pala. Son las palas.",
+       "lv": "Det är skyffeln. Det är skyfflarna."
+      },
+      {
+       "id": "d.16",
+       "es": "Es el cuenco. Son los cuencos.",
+       "lv": "Det är skålen. Det är skålarna."
+      },
+      {
+       "id": "d.17",
+       "es": "Es la habitación. Son las habitaciones.",
+       "lv": "Det är rummet. Det är rummen."
+      },
+      {
+       "id": "d.18",
+       "es": "Es la orilla. Son las orillas.",
+       "lv": "Det är stranden. Det är stränderna."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Ord",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "cantar",
+       "lv": "sjunga",
+       "ipa": "kanTAR"
+      },
+      {
+       "id": "v.2",
+       "es": "¡canta!",
+       "lv": "sjung!",
+       "ipa": "KANta"
+      },
+      {
+       "id": "v.3",
+       "es": "¡cantad!",
+       "lv": "sjung! (till vänner)",
+       "ipa": "kanTAD"
+      },
+      {
+       "id": "v.4",
+       "es": "¡cante usted!",
+       "lv": "sjung! (artigt)",
+       "ipa": "KANte osTED"
+      },
+      {
+       "id": "v.5",
+       "es": "la canción",
+       "lv": "sången",
+       "ipa": "la kanTHIÅN"
+      },
+      {
+       "id": "v.6",
+       "es": "usted",
+       "lv": "Ni (artigt)",
+       "ipa": "osTED"
+      },
+      {
+       "id": "v.7",
+       "es": "contar",
+       "lv": "räkna",
+       "ipa": "kånTAR"
+      },
+      {
+       "id": "v.8",
+       "es": "la señora",
+       "lv": "frun, damen",
+       "ipa": "la seNJÅra"
+      },
+      {
+       "id": "v.9",
+       "es": "abrir",
+       "lv": "öppna",
+       "ipa": "aBRIR"
+      },
+      {
+       "id": "v.10",
+       "es": "la ventana",
+       "lv": "fönstret",
+       "ipa": "la benTAna"
+      },
+      {
+       "id": "v.11",
+       "es": "todos, todas",
+       "lv": "alla",
+       "ipa": "TÅdås, TÅdas"
+      },
+      {
+       "id": "v.12",
+       "es": "el espejo",
+       "lv": "spegeln",
+       "ipa": "el esPEhå"
+      },
+      {
+       "id": "v.13",
+       "es": "el trapo",
+       "lv": "trasan",
+       "ipa": "el TRApå"
+      },
+      {
+       "id": "v.14",
+       "es": "la pala de cavar",
+       "lv": "spaden",
+       "ipa": "la PAla de kaBAR"
+      },
+      {
+       "id": "v.15",
+       "es": "la escoba",
+       "lv": "kvasten",
+       "ipa": "la esKÅba"
+      },
+      {
+       "id": "v.16",
+       "es": "la pala",
+       "lv": "skyffeln",
+       "ipa": "la PAla"
+      },
+      {
+       "id": "v.17",
+       "es": "el cuenco",
+       "lv": "skålen",
+       "ipa": "el KOENkå"
+      },
+      {
+       "id": "v.18",
+       "es": "la habitación",
+       "lv": "rummet",
+       "ipa": "la abitaTHIÅN"
+      },
+      {
+       "id": "v.19",
+       "es": "la orilla",
+       "lv": "stranden",
+       "ipa": "la åRIja"
+      },
+      {
+       "id": "v.20",
+       "es": "por favor",
+       "lv": "tack; snälla",
+       "ipa": "pår faBÅR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uttal",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Bokstaven c före a, o och u och före konsonant uttalas som k: *canta* (KANta), *escoba* (esKÅba), *cuenco* (KOENkå)."
+      },
+      {
+       "id": "i.2",
+       "lv": "I Spanien uttalas c före e och i som th: *canción* (kanTHIÅN), *habitación* (abitaTHIÅN)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Bokstaven d i slutet av ett ord uttalas mycket svagt: *usted* (osTED), *cantad* (kanTAD)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatik",
+   "groups": [
+    {
+     "title": "1. Uppmaning: *tú*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "En uppmaning till en person (*tú*) är oftast likadan som verbets *él*-form i presens."
+      },
+      {
+       "id": "g1.2",
+       "es": "¡canta!, ¡cuenta!, ¡abre!, ¡responde!",
+       "lv": "sjung!, räkna!, öppna!, svara!"
+      },
+      {
+       "id": "g1.3",
+       "lv": "Några verb har en kort imperativform som man måste lära sig."
+      },
+      {
+       "id": "g1.4",
+       "es": "¡ven!, ¡ve!, ¡haz!, ¡sal!",
+       "lv": "kom! (venir), gå! (ir), gör! (hacer), gå ut! (salir)"
+      }
+     ]
+    },
+    {
+     "title": "2. Uppmaning: *vosotros*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Uppmaning till flera vänner: man byter ut grundformens -r mot -d. Pronomenet sägs inte ut."
+      },
+      {
+       "id": "g2.2",
+       "es": "¡cantad!, ¡contad!, ¡abrid!, ¡responded!, ¡venid!, ¡id!",
+       "lv": "sjung!, räkna!, öppna!, svara!, kom!, gå! (till vänner)"
+      }
+     ],
+     "id": "g-vos"
+    },
+    {
+     "title": "3. Tilltalsformen *usted*",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Vid artigt tilltal får verb på -ar ändelsen -e, och verb på -er och -ir får -a. *usted* kan stå efter verbet."
+      },
+      {
+       "id": "g3.2",
+       "es": "¡cante usted!, ¡cuente!, ¡abra!, ¡responda!, ¡venga!, ¡vaya!",
+       "lv": "sjung!, räkna!, öppna!, svara!, kom!, gå! (artigt)"
+      },
+      {
+       "id": "g3.3",
+       "lv": "När man talar artigt till flera personer lägger man till -n: *¡canten!, ¡abran!*. Med *usted* och *ustedes* har verbet samma form som med *él* och *ellos*: *¿Qué hace usted?*"
+      }
+     ],
+     "id": "g-usted"
+    },
+    {
+     "title": "4. o → ue: *contar*",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "I betonad stavelse står ue i stället för o, på samma sätt som i *jugar* (u → ue)."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo cuento",
+       "lv": "jag räknar"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú cuentas",
+       "lv": "du räknar"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella cuenta",
+       "lv": "han / hon räknar"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros contamos",
+       "lv": "vi räknar"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros contáis",
+       "lv": "ni räknar"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas cuentan",
+       "lv": "de räknar"
+      }
+     ],
+     "id": "g-contar"
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Övning",
+   "intro": "Säg imperativformerna: du, ni (vänner), Ni (artigt).",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "preguntar: ¡pregunta! / ¡preguntad! / ¡pregunte!",
+       "lv": "fråga — du / ni (vänner) / Ni (artigt)"
+      },
+      {
+       "id": "u.2",
+       "es": "responder: ¡responde! / ¡responded! / ¡responda!",
+       "lv": "svara — du / ni (vänner) / Ni (artigt)"
+      },
+      {
+       "id": "u.3",
+       "es": "elogiar: ¡elogia! / ¡elogiad! / ¡elogie!",
+       "lv": "berömma — du / ni (vänner) / Ni (artigt)"
+      },
+      {
+       "id": "u.4",
+       "es": "amar: ¡ama! / ¡amad! / ¡ame!",
+       "lv": "älska — du / ni (vänner) / Ni (artigt)"
+      },
+      {
+       "id": "u.5",
+       "es": "contar: ¡cuenta! / ¡contad! / ¡cuente!",
+       "lv": "räkna (saker) — du / ni (vänner) / Ni (artigt)"
+      },
+      {
+       "id": "u.6",
+       "es": "mostrar: ¡muestra! / ¡mostrad! / ¡muestre!",
+       "lv": "visa — du / ni (vänner) / Ni (artigt)"
+      },
+      {
+       "id": "u.7",
+       "es": "dibujar: ¡dibuja! / ¡dibujad! / ¡dibuje!",
+       "lv": "rita — du / ni (vänner) / Ni (artigt)"
+      },
+      {
+       "id": "u.8",
+       "es": "hacer cuentas: ¡haz cuentas! / ¡haced cuentas! / ¡haga cuentas!",
+       "lv": "räkna (lösa räkneuppgifter) — du / ni (vänner) / Ni (artigt)"
+      },
+      {
+       "id": "u.9",
+       "es": "trabajar: ¡trabaja! / ¡trabajad! / ¡trabaje!",
+       "lv": "arbeta — du / ni (vänner) / Ni (artigt)"
+      },
+      {
+       "id": "u.10",
+       "es": "venir: ¡ven! / ¡venid! / ¡venga!",
+       "lv": "komma — du / ni (vänner) / Ni (artigt)"
+      },
+      {
+       "id": "u.11",
+       "es": "ir: ¡ve! / ¡id! / ¡vaya!",
+       "lv": "gå — du / ni (vänner) / Ni (artigt)"
+      },
+      {
+       "id": "u.12",
+       "es": "estar de pie: ¡estate de pie! / ¡estad de pie! / ¡esté de pie!",
+       "lv": "stå — du / ni (vänner) / Ni (artigt)"
+      },
+      {
+       "id": "u.13",
+       "es": "abrir: ¡abre! / ¡abrid! / ¡abra!",
+       "lv": "öppna — du / ni (vänner) / Ni (artigt)"
+      },
+      {
+       "id": "u.14",
+       "es": "cantar: ¡canta! / ¡cantad! / ¡cante!",
+       "lv": "sjunga — du / ni (vänner) / Ni (artigt)"
+      },
+      {
+       "id": "u.15",
+       "es": "hacer: ¡haz! / ¡haced! / ¡haga!",
+       "lv": "göra — du / ni (vänner) / Ni (artigt)"
+      },
+      {
+       "id": "u.16",
+       "es": "coger: ¡coge! / ¡coged! / ¡coja!",
+       "lv": "ta — du / ni (vänner) / Ni (artigt)"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

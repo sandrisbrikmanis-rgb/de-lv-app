@@ -1,0 +1,545 @@
+{
+ "id": "lesson3",
+ "title": "Lektion 3",
+ "subtitle": "Dialoger, ord, uttal, grammatik och översättning",
+ "intro": "Tredje lektionen: dialoger, ord, uttal, grammatik och översättning.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialoger / meningar",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Quién hace cuentas y dibuja? Nosotros hacemos cuentas y dibujamos.",
+       "lv": "Vem räknar och ritar? Vi räknar och ritar."
+      },
+      {
+       "id": "d.2",
+       "es": "¿Quién viene? Pablo y Ana vienen.",
+       "lv": "Vem kommer? Pablo och Ana kommer."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Qué hay aquí? Aquí hay una mesa.",
+       "lv": "Vad står här? Här står ett bord."
+      },
+      {
+       "id": "d.4",
+       "es": "¿Qué hay allí? Allí hay un banco.",
+       "lv": "Vad står där? Där står en bänk."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Qué hay aquí? Aquí hay un libro.",
+       "lv": "Vad ligger här? Här ligger en bok."
+      },
+      {
+       "id": "d.6",
+       "es": "¿Qué hay allí? Allí hay un cuaderno.",
+       "lv": "Vad ligger där? Där ligger ett skrivhäfte."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Qué cuelga aquí? Aquí cuelga un cuadro.",
+       "lv": "Vad hänger här? Här hänger en bild."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Qué cuelga allí? Allí cuelga una pizarra.",
+       "lv": "Vad hänger där? Där hänger en tavla."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Cómo es el libro? El libro es grueso.",
+       "lv": "Hur är boken? Boken är tjock."
+      },
+      {
+       "id": "d.10",
+       "es": "¿Cómo es el cuaderno? El cuaderno es fino.",
+       "lv": "Hur är skrivhäftet? Skrivhäftet är tunt."
+      },
+      {
+       "id": "d.11",
+       "es": "¿Cómo es el banco? El banco es bajo.",
+       "lv": "Hur är bänken? Bänken är låg."
+      },
+      {
+       "id": "d.12",
+       "es": "¿Cómo es la mesa? La mesa es alta.",
+       "lv": "Hur är bordet? Bordet är högt."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Ord",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "quién",
+       "lv": "vem",
+       "ipa": "kien"
+      },
+      {
+       "id": "v.2",
+       "es": "qué",
+       "lv": "vad",
+       "ipa": "ke"
+      },
+      {
+       "id": "v.3",
+       "es": "aquí",
+       "lv": "här",
+       "ipa": "aKI"
+      },
+      {
+       "id": "v.4",
+       "es": "allí",
+       "lv": "där",
+       "ipa": "aJI"
+      },
+      {
+       "id": "v.5",
+       "es": "la mesa",
+       "lv": "bordet",
+       "ipa": "la MEsa"
+      },
+      {
+       "id": "v.6",
+       "es": "una mesa",
+       "lv": "bordet",
+       "ipa": "Ona MEsa"
+      },
+      {
+       "id": "v.7",
+       "es": "el banco",
+       "lv": "bänken",
+       "ipa": "el BANkå"
+      },
+      {
+       "id": "v.8",
+       "es": "un banco",
+       "lv": "bänken",
+       "ipa": "on BANkå"
+      },
+      {
+       "id": "v.9",
+       "es": "hay",
+       "lv": "det finns, det är",
+       "ipa": "aj"
+      },
+      {
+       "id": "v.10",
+       "es": "¿hay un libro aquí?",
+       "lv": "finns / ligger det en bok här?",
+       "ipa": "aj on LIbrå aKI"
+      },
+      {
+       "id": "v.11",
+       "es": "el libro",
+       "lv": "boken",
+       "ipa": "el LIbrå"
+      },
+      {
+       "id": "v.12",
+       "es": "un libro",
+       "lv": "boken",
+       "ipa": "on LIbrå"
+      },
+      {
+       "id": "v.13",
+       "es": "colgar",
+       "lv": "hänga",
+       "ipa": "kålGAR"
+      },
+      {
+       "id": "v.14",
+       "es": "cuelga",
+       "lv": "hänger",
+       "ipa": "KOELga"
+      },
+      {
+       "id": "v.15",
+       "es": "el cuadro",
+       "lv": "bilden",
+       "ipa": "el KOAdrå"
+      },
+      {
+       "id": "v.16",
+       "es": "un cuadro",
+       "lv": "bilden",
+       "ipa": "on KOAdrå"
+      },
+      {
+       "id": "v.17",
+       "es": "la pizarra",
+       "lv": "tavlan (skrivtavlan)",
+       "ipa": "la piTHArra"
+      },
+      {
+       "id": "v.18",
+       "es": "una pizarra",
+       "lv": "tavlan (skrivtavlan)",
+       "ipa": "Ona piTHArra"
+      },
+      {
+       "id": "v.19",
+       "es": "¿cómo es?",
+       "lv": "hur är han / hon / den / det?",
+       "ipa": "KÅmå es"
+      },
+      {
+       "id": "v.20",
+       "es": "es",
+       "lv": "ir",
+       "ipa": "es"
+      },
+      {
+       "id": "v.21",
+       "es": "grueso",
+       "lv": "tjock",
+       "ipa": "GROEså"
+      },
+      {
+       "id": "v.22",
+       "es": "el cuaderno",
+       "lv": "skrivhäftet",
+       "ipa": "el koaDERnå"
+      },
+      {
+       "id": "v.23",
+       "es": "un cuaderno",
+       "lv": "skrivhäftet",
+       "ipa": "on koaDERnå"
+      },
+      {
+       "id": "v.24",
+       "es": "fino",
+       "lv": "tunn, smal",
+       "ipa": "FInå"
+      },
+      {
+       "id": "v.25",
+       "es": "bajo",
+       "lv": "låg",
+       "ipa": "BAhå"
+      },
+      {
+       "id": "v.26",
+       "es": "alto",
+       "lv": "hög",
+       "ipa": "ALtå"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uttal",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Bokstaven h uttalas inte, och ay låter som aj i ”maj”: *hay* (aj)."
+      },
+      {
+       "id": "i.2",
+       "lv": "ue och ua uttalas snabbt, i en enda stavelse: *grueso* (GROEså), *cuelga* (KOELga), *cuadro* (KOAdrå)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Bokstäverna rr uttalas med flera slag med tungspetsen. I Spanien uttalas z som th i det engelska ordet ”think”: *pizarra* (piTHArra)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Bokstaven j uttalas som ett starkt h: *bajo* (BAhå)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatik",
+   "groups": [
+    {
+     "title": "1. Subjektet",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Subjektet svarar på frågan *¿quién?* eller *¿qué?*. Med *quién* frågar man om personer, med *qué* om saker."
+      },
+      {
+       "id": "g1.2",
+       "es": "¿Quién canta? — Ella canta.",
+       "lv": "Vem sjunger? — Hon sjunger."
+      },
+      {
+       "id": "g1.3",
+       "es": "¿Qué hay aquí? — Aquí hay un libro.",
+       "lv": "Vad ligger här? — Här ligger en bok."
+      }
+     ]
+    },
+    {
+     "title": "2. Artiklar",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Spanskan har två genus: maskulinum och femininum. Före substantivet står oftast en artikel. På svenska sitter den bestämda artikeln i stället i slutet av ordet. Svenskans en och ett hjälper dig inte att gissa genus på spanska: *la mesa* — bordet, *el banco* — bänken."
+      },
+      {
+       "id": "g2.2",
+       "es": "el libro — los libros",
+       "lv": "bestämd artikel, maskulinum"
+      },
+      {
+       "id": "g2.3",
+       "es": "la mesa — las mesas",
+       "lv": "bestämd artikel, femininum"
+      },
+      {
+       "id": "g2.4",
+       "es": "un libro — unos libros",
+       "lv": "obestämd artikel, maskulinum: en bok — några böcker"
+      },
+      {
+       "id": "g2.5",
+       "es": "una mesa — unas mesas",
+       "lv": "obestämd artikel, femininum: ett bord — några bord"
+      },
+      {
+       "id": "g2.6",
+       "lv": "Mer om artiklarna finns på grammatiksidan ”Artiklar”."
+      }
+     ]
+    },
+    {
+     "title": "3. Egennamn",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Före egennamn används ingen artikel."
+      },
+      {
+       "id": "g3.2",
+       "es": "Luis juega, pero María canta.",
+       "lv": "Luis leker, men María sjunger."
+      }
+     ]
+    },
+    {
+     "title": "4. Verbets plats",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "I ett påstående kommer oftast subjektet först och sedan verbet. Om satsen börjar med *aquí* eller *allí* står verbet ofta direkt efter."
+      },
+      {
+       "id": "g4.2",
+       "es": "Aquí cuelga un cuadro.",
+       "lv": "Här hänger en bild."
+      },
+      {
+       "id": "g4.3",
+       "es": "El cuadro cuelga aquí.",
+       "lv": "Bilden hänger här."
+      }
+     ]
+    },
+    {
+     "title": "5. stå / ligga / hänga",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "På tyska säger man, precis som på svenska, om ett föremål står, ligger eller hänger. På spanska säger man oftast bara *hay* — det finns."
+      },
+      {
+       "id": "g5.2",
+       "es": "Aquí hay una mesa.",
+       "lv": "Här står ett bord."
+      },
+      {
+       "id": "g5.3",
+       "es": "Aquí hay un libro.",
+       "lv": "Här ligger en bok."
+      },
+      {
+       "id": "g5.4",
+       "lv": "Om ett föremål hänger kan man säga *cuelga*."
+      },
+      {
+       "id": "g5.5",
+       "es": "Allí cuelga una pizarra.",
+       "lv": "Där hänger en tavla."
+      },
+      {
+       "id": "g5.6",
+       "lv": "Efter *hay* används oftast *un* eller *una*, inte *el* eller *la*. Formen *hay* ändras inte heller i plural: *hay dos libros*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Översätt",
+   "intro": "Säg på spanska. Efteråt ser du svaret på kortet.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Räknar du?",
+       "es": "¿Haces cuentas?",
+       "also": [
+        "¿Tú haces cuentas?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Nej, jag räknar inte, jag ritar.",
+       "es": "No, no hago cuentas, dibujo."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Vad står där?",
+       "es": "¿Qué hay allí?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Där står ett bord.",
+       "es": "Allí hay una mesa."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Vad ligger här?",
+       "es": "¿Qué hay aquí?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Här ligger en bok.",
+       "es": "Aquí hay un libro."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Är boken tunn?",
+       "es": "¿Es fino el libro?",
+       "also": [
+        "¿El libro es fino?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Nej, boken är tjock.",
+       "es": "No, el libro es grueso."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Vad är tunt?",
+       "es": "¿Qué es fino?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Skrivhäftet är tunt.",
+       "es": "El cuaderno es fino."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Hur är bänken?",
+       "es": "¿Cómo es el banco?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Bänken är låg.",
+       "es": "El banco es bajo."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Hur är bordet?",
+       "es": "¿Cómo es la mesa?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Bordet är högt.",
+       "es": "La mesa es alta."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Finns / ligger det ett skrivhäfte där?",
+       "es": "¿Hay un cuaderno allí?",
+       "also": [
+        "¿Allí hay un cuaderno?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Ja, där ligger ett skrivhäfte.",
+       "es": "Sí, allí hay un cuaderno."
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Kommer Pablo?",
+       "es": "¿Viene Pablo?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Nej, Pablo kommer inte, han står.",
+       "es": "No, Pablo no viene, está de pie."
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Vad hänger här?",
+       "es": "¿Qué cuelga aquí?"
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Här hänger en bild.",
+       "es": "Aquí cuelga un cuadro."
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Vad hänger där?",
+       "es": "¿Qué cuelga allí?"
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Där hänger en tavla.",
+       "es": "Allí cuelga una pizarra."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

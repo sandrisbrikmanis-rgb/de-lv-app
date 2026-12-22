@@ -1,0 +1,794 @@
+{
+ "id": "lesson21",
+ "title": "Lektion 21",
+ "subtitle": "¿de dónde? / ¿adónde? / ¿dónde?, de / desde / con",
+ "intro": "Tjugoförsta lektionen: ¿de dónde? (varifrån?), ¿adónde? och ¿dónde?, prepositionerna de, desde och con.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Text / Läsning",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Los leñadores trabajan en el granero.",
+       "lv": "Vedhuggarna arbetar i ladan."
+      },
+      {
+       "id": "d.2",
+       "es": "Sierran y parten leña.",
+       "lv": "De sågar och hugger ved."
+      },
+      {
+       "id": "d.3",
+       "es": "Tienen sierras y hachas.",
+       "lv": "De har sågar och yxor."
+      },
+      {
+       "id": "d.4",
+       "es": "Dos hombres sierran con una sierra; un hombre parte la leña con un hacha.",
+       "lv": "Två män sågar med en såg; en man hugger ved med en yxa."
+      },
+      {
+       "id": "d.5",
+       "es": "El padre está en el campo.",
+       "lv": "Pappan är på fältet."
+      },
+      {
+       "id": "d.6",
+       "es": "Viene del campo.",
+       "lv": "Han kommer från fältet."
+      },
+      {
+       "id": "d.7",
+       "es": "Tiene un hacha en la mano.",
+       "lv": "Han har en yxa i handen."
+      },
+      {
+       "id": "d.8",
+       "es": "Quiere ir al granero.",
+       "lv": "Han vill gå till ladan."
+      },
+      {
+       "id": "d.9",
+       "es": "Quiere ayudar a los leñadores.",
+       "lv": "Han vill hjälpa vedhuggarna."
+      },
+      {
+       "id": "d.10",
+       "es": "Un hombre baja de la montaña.",
+       "lv": "En man kommer ner från berget."
+      },
+      {
+       "id": "d.11",
+       "es": "Cruza el puente y llega al patio.",
+       "lv": "Han går över bron och kommer fram till gården."
+      },
+      {
+       "id": "d.12",
+       "es": "Quiere hablar con el padre.",
+       "lv": "Han vill tala med pappan."
+      },
+      {
+       "id": "d.13",
+       "es": "La madre sale de casa.",
+       "lv": "Mamman kommer ut ur huset."
+      },
+      {
+       "id": "d.14",
+       "es": "Va al patio y llama al padre.",
+       "lv": "Hon går ut på gården och ropar på pappan."
+      },
+      {
+       "id": "d.15",
+       "es": "El padre sale del granero.",
+       "lv": "Pappan kommer ut ur ladan."
+      },
+      {
+       "id": "d.16",
+       "es": "Saluda al hombre y entra con él en la habitación.",
+       "lv": "Han hälsar på mannen och går in i rummet med honom."
+      },
+      {
+       "id": "d.17",
+       "es": "La granjera sale de la cocina.",
+       "lv": "Lantbrukaren kommer ut ur köket."
+      },
+      {
+       "id": "d.18",
+       "es": "Tiene que ir a buscar leche.",
+       "lv": "Hon måste gå och hämta mjölk."
+      },
+      {
+       "id": "d.19",
+       "es": "Corre al sótano.",
+       "lv": "Hon skyndar sig till källaren."
+      },
+      {
+       "id": "d.20",
+       "es": "Coge la leche.",
+       "lv": "Hon tar mjölken."
+      },
+      {
+       "id": "d.21",
+       "es": "Sube del sótano con un cubo.",
+       "lv": "Hon kommer upp ur källaren med en hink."
+      },
+      {
+       "id": "d.22",
+       "es": "Vuelve a la cocina.",
+       "lv": "Hon går tillbaka till köket."
+      },
+      {
+       "id": "d.23",
+       "es": "Trabaja con aplicación en la cocina.",
+       "lv": "Hon arbetar flitigt i köket."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Ord",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "el leñador",
+       "lv": "vedhuggaren",
+       "ipa": "el lenjaDÅR"
+      },
+      {
+       "id": "v.2",
+       "es": "serrar",
+       "lv": "såga",
+       "ipa": "seRRAR"
+      },
+      {
+       "id": "v.3",
+       "es": "partir leña",
+       "lv": "hugga ved",
+       "ipa": "parTIR LEnja"
+      },
+      {
+       "id": "v.4",
+       "es": "el hacha",
+       "lv": "yxan",
+       "ipa": "el Atcha"
+      },
+      {
+       "id": "v.5",
+       "es": "de",
+       "lv": "nå",
+       "ipa": "de"
+      },
+      {
+       "id": "v.6",
+       "es": "desde",
+       "lv": "från (en plats)",
+       "ipa": "DESde"
+      },
+      {
+       "id": "v.7",
+       "es": "con",
+       "lv": "med",
+       "ipa": "kån"
+      },
+      {
+       "id": "v.8",
+       "es": "ayudar",
+       "lv": "hjälpa",
+       "ipa": "ajoDAR"
+      },
+      {
+       "id": "v.9",
+       "es": "salir de",
+       "lv": "gå ut ur, komma ut ur",
+       "ipa": "saLIR de"
+      },
+      {
+       "id": "v.10",
+       "es": "yo salgo",
+       "lv": "jag går ut",
+       "ipa": "jå SALgå"
+      },
+      {
+       "id": "v.11",
+       "es": "tú sales",
+       "lv": "du går ut",
+       "ipa": "to SAles"
+      },
+      {
+       "id": "v.12",
+       "es": "él sale",
+       "lv": "han går ut",
+       "ipa": "el SAle"
+      },
+      {
+       "id": "v.13",
+       "es": "bajar de",
+       "lv": "gå ner från, klättra ner från",
+       "ipa": "baHAR de"
+      },
+      {
+       "id": "v.14",
+       "es": "llamar",
+       "lv": "ropa",
+       "ipa": "jaMAR"
+      },
+      {
+       "id": "v.15",
+       "es": "ir a buscar",
+       "lv": "gå och hämta",
+       "ipa": "ir a bosKAR"
+      },
+      {
+       "id": "v.16",
+       "es": "correr",
+       "lv": "springa, skynda sig",
+       "ipa": "kåRRER"
+      },
+      {
+       "id": "v.17",
+       "es": "volver",
+       "lv": "återvända, gå tillbaka",
+       "ipa": "bålBER"
+      },
+      {
+       "id": "v.18",
+       "es": "encontrar",
+       "lv": "hitta",
+       "ipa": "enkånTRAR"
+      },
+      {
+       "id": "v.19",
+       "es": "ver",
+       "lv": "se",
+       "ipa": "ber"
+      },
+      {
+       "id": "v.20",
+       "es": "tú ves",
+       "lv": "du ser",
+       "ipa": "to bes"
+      },
+      {
+       "id": "v.21",
+       "es": "él ve",
+       "lv": "han ser",
+       "ipa": "el be"
+      },
+      {
+       "id": "v.22",
+       "es": "con aplicación",
+       "lv": "flitigt",
+       "ipa": "kån aplikaTHIÅN"
+      },
+      {
+       "id": "v.23",
+       "es": "el granero",
+       "lv": "ladan",
+       "ipa": "el graNErå"
+      },
+      {
+       "id": "v.24",
+       "es": "el campo",
+       "lv": "fältet",
+       "ipa": "el KAMpå"
+      },
+      {
+       "id": "v.25",
+       "es": "la montaña",
+       "lv": "berget",
+       "ipa": "la månTAnja"
+      },
+      {
+       "id": "v.26",
+       "es": "el puente",
+       "lv": "bron",
+       "ipa": "el POENte"
+      },
+      {
+       "id": "v.27",
+       "es": "el patio",
+       "lv": "gården",
+       "ipa": "el PAtiå"
+      },
+      {
+       "id": "v.28",
+       "es": "el sótano",
+       "lv": "källaren",
+       "ipa": "el SÅtanå"
+      },
+      {
+       "id": "v.29",
+       "es": "la cocina",
+       "lv": "köket",
+       "ipa": "la kåTHIna"
+      },
+      {
+       "id": "v.30",
+       "es": "la leche",
+       "lv": "mjölken",
+       "ipa": "la LEtche"
+      },
+      {
+       "id": "v.31",
+       "es": "el cubo",
+       "lv": "hinken",
+       "ipa": "el KObå"
+      },
+      {
+       "id": "v.32",
+       "es": "la sierra",
+       "lv": "sågen",
+       "ipa": "la SIErra"
+      },
+      {
+       "id": "v.33",
+       "es": "llegar",
+       "lv": "komma fram, anlända",
+       "ipa": "jeGAR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatik",
+   "groups": [
+    {
+     "title": "*de*, *desde*, *con*",
+     "items": [
+      {
+       "id": "g1.1",
+       "es": "de",
+       "lv": "från, ur, av"
+      },
+      {
+       "id": "g1.2",
+       "es": "desde",
+       "lv": "från (en plats), sedan"
+      },
+      {
+       "id": "g1.3",
+       "es": "con",
+       "lv": "med"
+      },
+      {
+       "id": "g1.4",
+       "es": "con el hombre",
+       "lv": "med mannen"
+      },
+      {
+       "id": "g1.5",
+       "es": "del campo",
+       "lv": "från fältet"
+      },
+      {
+       "id": "g1.6",
+       "es": "de la cocina",
+       "lv": "från köket"
+      },
+      {
+       "id": "g1.7",
+       "lv": "Substantivet efter prepositionen ändras inte. *de* + *el* = *del* (lektion 19 och 20)."
+      }
+     ],
+     "id": "g-de"
+    },
+    {
+     "title": "Varifrån? — *¿de dónde?*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "På tyska finns det två ord för ”från” (aus och von), på spanska räcker det med ett — *de*. Verbet visar hur rörelsen sker: *salir de* — gå ut ur, *sacar de* — ta ut ur, *bajar de* — gå ner från, *quitar de* — ta bort från."
+      },
+      {
+       "id": "g2.2",
+       "es": "La granjera está en la cocina.",
+       "lv": "Lantbrukaren är i köket."
+      },
+      {
+       "id": "g2.3",
+       "es": "¿De dónde sale?",
+       "lv": "Varifrån kommer hon ut?"
+      },
+      {
+       "id": "g2.4",
+       "es": "Sale de la cocina.",
+       "lv": "Hon kommer ut ur köket."
+      },
+      {
+       "id": "g2.5",
+       "es": "El libro está en el armario.",
+       "lv": "Boken är i skåpet."
+      },
+      {
+       "id": "g2.6",
+       "es": "Saco el libro del armario.",
+       "lv": "Jag tar ut boken ur skåpet."
+      },
+      {
+       "id": "g2.7",
+       "es": "El niño está en el tejado.",
+       "lv": "Pojken är på taket."
+      },
+      {
+       "id": "g2.8",
+       "es": "Baja del tejado.",
+       "lv": "Han klättrar ner från taket."
+      },
+      {
+       "id": "g2.9",
+       "es": "Quito el libro del armario.",
+       "lv": "Jag tar ner boken från skåpet."
+      }
+     ],
+     "id": "g-dedonde"
+    },
+    {
+     "title": "*¿de dónde?* / *¿adónde?* / *¿dónde?*",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "¿De dónde viene? — Viene del campo.",
+       "lv": "Varifrån kommer han? — Från fältet."
+      },
+      {
+       "id": "g3.2",
+       "es": "¿Adónde va? — Va al granero.",
+       "lv": "Vart går han? — Till ladan."
+      },
+      {
+       "id": "g3.3",
+       "es": "¿Dónde trabaja? — Trabaja en el granero.",
+       "lv": "Var arbetar han? — I ladan."
+      }
+     ],
+     "id": "g-trisj"
+    },
+    {
+     "title": "Från en person — *de casa de*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Om man kommer från någon (hemifrån den personen) säger man på spanska *de casa de*: *Venimos de casa del amigo.* — Vi kommer från vännen."
+      }
+     ],
+     "id": "g-casade"
+    },
+    {
+     "title": "Material",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Det material som något är gjort av anges med *de* (lektion 20)."
+      },
+      {
+       "id": "g5.2",
+       "es": "Las puertas son de madera.",
+       "lv": "Dörrarna är av trä."
+      },
+      {
+       "id": "g5.3",
+       "es": "Las ventanas son de vidrio.",
+       "lv": "Fönstren är av glas."
+      },
+      {
+       "id": "g5.4",
+       "es": "Las almohadas son de plumas.",
+       "lv": "Kuddarna är av fjädrar."
+      },
+      {
+       "id": "g5.5",
+       "es": "Con la lana se hace ropa.",
+       "lv": "Av ull gör man kläder."
+      }
+     ],
+     "id": "g-mat"
+    },
+    {
+     "title": "*volver* och *volver a*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*volver* betyder ”återvända, gå tillbaka”. *volver a* + verbets grundform betyder ”göra något igen” (lektion 17)."
+      },
+      {
+       "id": "g6.2",
+       "es": "Vuelve a la cocina.",
+       "lv": "Hon går tillbaka till köket."
+      },
+      {
+       "id": "g6.3",
+       "es": "Vuelve a trabajar.",
+       "lv": "Hon arbetar igen."
+      }
+     ],
+     "id": "g-volver"
+    },
+    {
+     "title": "*salir* — gå ut",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Jag-formen av *salir* är *salgo*, de andra formerna är vanliga (som *vivir*)."
+      },
+      {
+       "id": "g7.1",
+       "es": "yo salgo",
+       "lv": "jag går ut"
+      },
+      {
+       "id": "g7.2",
+       "es": "tú sales",
+       "lv": "du går ut"
+      },
+      {
+       "id": "g7.3",
+       "es": "él / ella sale",
+       "lv": "han / hon går ut"
+      },
+      {
+       "id": "g7.4",
+       "es": "nosotros salimos",
+       "lv": "vi går ut"
+      },
+      {
+       "id": "g7.5",
+       "es": "vosotros salís",
+       "lv": "ni går ut"
+      },
+      {
+       "id": "g7.6",
+       "es": "ellos / ellas salen",
+       "lv": "de går ut"
+      }
+     ],
+     "id": "g-salir"
+    },
+    {
+     "title": "*el hacha*, *un hacha*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "*hacha* är ett feminint ord, men precis som *el agua* heter det i singular *el hacha*, *un hacha*. Plural — *las hachas*."
+      }
+     ],
+     "id": "g-hacha"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uttal",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Bokstaven h uttalas inte, men ch låter som tch i ”match”: *hacha* (Atcha)."
+      },
+      {
+       "id": "i.2",
+       "lv": "ñ låter som nj i ”njuta”: *leñador* (lenjaDÅR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Bokstäverna ll uttalas som j: *llegar* (jeGAR), *llamar* (jaMAR)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Bokstäverna rr uttalas med flera slag med tungspetsen: *serrar* (seRRAR), *correr* (kåRRER)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Bokstaven j uttalas som ett starkt h: *bajar* (baHAR)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Övning",
+   "intro": "Svara utifrån lästexten.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "¿De dónde viene el padre? → El padre viene del campo.",
+       "lv": "fråga → svar"
+      },
+      {
+       "id": "u.2",
+       "es": "¿Adónde quiere ir? → Quiere ir al granero.",
+       "lv": "fråga → svar"
+      },
+      {
+       "id": "u.3",
+       "es": "¿Dónde habla con los leñadores? → Habla con los leñadores en el granero.",
+       "lv": "fråga → svar"
+      },
+      {
+       "id": "u.4",
+       "es": "¿De dónde baja el hombre? → El hombre baja de la montaña.",
+       "lv": "fråga → svar"
+      },
+      {
+       "id": "u.5",
+       "es": "¿Adónde llega? → Llega al patio.",
+       "lv": "fråga → svar"
+      },
+      {
+       "id": "u.6",
+       "es": "¿Dónde encuentra al padre? → Encuentra al padre en el patio.",
+       "lv": "fråga → svar"
+      },
+      {
+       "id": "u.7",
+       "es": "¿De dónde sale la madre? → La madre sale de casa.",
+       "lv": "fråga → svar"
+      },
+      {
+       "id": "u.8",
+       "es": "¿Adónde va? → Va al patio.",
+       "lv": "fråga → svar"
+      },
+      {
+       "id": "u.9",
+       "es": "¿Dónde ve al hombre? → Ve al hombre en el patio.",
+       "lv": "fråga → svar"
+      },
+      {
+       "id": "u.10",
+       "es": "¿De dónde sale la granjera? → La granjera sale de la cocina.",
+       "lv": "fråga → svar"
+      },
+      {
+       "id": "u.11",
+       "es": "¿Adónde corre? → Corre al sótano.",
+       "lv": "fråga → svar"
+      },
+      {
+       "id": "u.12",
+       "es": "¿Dónde hay un cubo con leche? → Hay un cubo con leche en el sótano.",
+       "lv": "fråga → svar"
+      },
+      {
+       "id": "u.13",
+       "es": "¿De dónde sube? → Sube del sótano.",
+       "lv": "fråga → svar"
+      },
+      {
+       "id": "u.14",
+       "es": "¿Adónde vuelve? → Vuelve a la cocina.",
+       "lv": "fråga → svar"
+      },
+      {
+       "id": "u.15",
+       "es": "¿Dónde trabaja con aplicación? → Trabaja con aplicación en la cocina.",
+       "lv": "fråga → svar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Översätt",
+   "intro": "Säg på spanska. Efteråt ser du svaret på kortet.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Alla skrivhäften är i skolväskan.",
+       "es": "Todos los cuadernos están en la mochila."
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Jag tar skrivhäftena ur skolväskan.",
+       "es": "Saco los cuadernos de la mochila."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Jag tar upp klockan ur fickan.",
+       "es": "Saco el reloj del bolsillo."
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "En hink med mjölk står i källaren.",
+       "es": "Hay un cubo con leche en el sótano.",
+       "also": [
+        "El cubo con leche está en el sótano."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Jag bär hinken ut ur källaren.",
+       "es": "Saco el cubo del sótano.",
+       "also": [
+        "Subo el cubo del sótano."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Jag tar av mössan från huvudet.",
+       "es": "Me quito el gorro de la cabeza.",
+       "also": [
+        "Me quito el gorro."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Bilden hänger på väggen.",
+       "es": "El cuadro está en la pared.",
+       "also": [
+        "El cuadro cuelga de la pared."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Pappan tar ner bilden från väggen.",
+       "es": "El padre quita el cuadro de la pared."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Noterna ligger på pianot.",
+       "es": "Las partituras están sobre el piano.",
+       "also": [
+        "Las partituras están en el piano."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Jag tar noterna från pianot.",
+       "es": "Quito las partituras del piano."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Vi kommer från vännen.",
+       "es": "Venimos de casa del amigo."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Vi kommer från väninnan.",
+       "es": "Venimos de casa de la amiga."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Vi kommer från läraren.",
+       "es": "Venimos de casa del profesor."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Alla kommer från vännen, från väninnan, från läraren.",
+       "es": "Todos vienen de casa del amigo, de la amiga y del profesor."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

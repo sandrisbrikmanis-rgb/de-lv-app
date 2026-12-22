@@ -1,0 +1,827 @@
+{
+ "id": "lesson6",
+ "title": "Lektion 6",
+ "subtitle": "Tal, plural och substantivens pluralformer",
+ "intro": "Sjätte lektionen: tal, plural, diftonger och substantivens pluralformer.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialoger / meningar",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Aquí hay un lápiz.",
+       "lv": "Här ligger en blyertspenna."
+      },
+      {
+       "id": "d.2",
+       "es": "Allí hay algunos cuchillos.",
+       "lv": "Där ligger några knivar."
+      },
+      {
+       "id": "d.3",
+       "es": "Eduardo coge un cuchillo, dos cuchillos, tres cuchillos.",
+       "lv": "Eduardo tar en kniv, två knivar, tre knivar."
+      },
+      {
+       "id": "d.4",
+       "es": "Deja otra vez los cuchillos.",
+       "lv": "Han lägger ner knivarna igen."
+      },
+      {
+       "id": "d.5",
+       "es": "Todos los cuchillos están afilados.",
+       "lv": "Alla knivarna är vassa."
+      },
+      {
+       "id": "d.6",
+       "es": "Después coge otra vez un cuchillo.",
+       "lv": "Sedan tar han en kniv igen."
+      },
+      {
+       "id": "d.7",
+       "es": "Abre la navaja.",
+       "lv": "Han öppnar fällkniven."
+      },
+      {
+       "id": "d.8",
+       "es": "Coge el lápiz.",
+       "lv": "Han tar blyertspennan."
+      },
+      {
+       "id": "d.9",
+       "es": "Le saca punta al lápiz.",
+       "lv": "Han vässar blyertspennan."
+      },
+      {
+       "id": "d.10",
+       "es": "Deja la navaja.",
+       "lv": "Han lägger ner fällkniven."
+      },
+      {
+       "id": "d.11",
+       "es": "Se sienta y dibuja.",
+       "lv": "Han sätter sig och ritar."
+      },
+      {
+       "id": "d.12",
+       "es": "¿Qué dibuja? Dibuja una llave.",
+       "lv": "Vad ritar han? Han ritar en nyckel."
+      },
+      {
+       "id": "d.13",
+       "es": "Teresa dibuja una ventana y una pizarra.",
+       "lv": "Teresa ritar ett fönster och en tavla."
+      },
+      {
+       "id": "d.14",
+       "es": "Ana dibuja un jardín.",
+       "lv": "Ana ritar en trädgård."
+      },
+      {
+       "id": "d.15",
+       "es": "Aquí hay cuatro cucharas.",
+       "lv": "Här finns fyra skedar."
+      },
+      {
+       "id": "d.16",
+       "es": "Allí hay cinco agujas.",
+       "lv": "Där finns fem nålar."
+      },
+      {
+       "id": "d.17",
+       "es": "Teresa viene y cuenta las cucharas: es una cuchara; son dos, tres, cuatro cucharas.",
+       "lv": "Teresa kommer och räknar skedarna: det är en sked; det är två, tre, fyra skedar."
+      },
+      {
+       "id": "d.18",
+       "es": "Ana cuenta las agujas: es una aguja; son dos, tres, cuatro, cinco agujas.",
+       "lv": "Ana räknar nålarna: det är en nål; det är två, tre, fyra, fem nålar."
+      },
+      {
+       "id": "d.19",
+       "es": "¿Cuántas agujas hay aquí? Aquí hay una aguja. Allí hay dos, tres, cuatro agujas.",
+       "lv": "Hur många nålar finns det här? Här finns en nål. Där finns två, tre, fyra nålar."
+      },
+      {
+       "id": "d.20",
+       "es": "Aquí hay cinco llaves. Allí hay seis cucharas.",
+       "lv": "Här finns fem nycklar. Där finns sex skedar."
+      },
+      {
+       "id": "d.21",
+       "es": "¿Qué es esto? Es un martillo. Son cinco martillos.",
+       "lv": "Vad är det? Det är en hammare. Det är fem hammare."
+      },
+      {
+       "id": "d.22",
+       "es": "Es una tapa. Son seis tapas.",
+       "lv": "Det är ett lock. Det är sex lock."
+      },
+      {
+       "id": "d.23",
+       "es": "Es un cubo. Son siete cubos.",
+       "lv": "Det är en hink. Det är sju hinkar."
+      },
+      {
+       "id": "d.24",
+       "es": "Es un plato. Son ocho platos.",
+       "lv": "Det är en tallrik. Det är åtta tallrikar."
+      },
+      {
+       "id": "d.25",
+       "es": "Es un coche. Son nueve coches.",
+       "lv": "Det är en bil. Det är nio bilar."
+      },
+      {
+       "id": "d.26",
+       "es": "Es un trineo. Son diez trineos.",
+       "lv": "Det är en släde. Det är tio slädar."
+      },
+      {
+       "id": "d.27",
+       "es": "¿Cómo son las cosas?",
+       "lv": "Hur är sakerna?"
+      },
+      {
+       "id": "d.28",
+       "es": "El martillo es pequeño. Los martillos son pequeños.",
+       "lv": "Hammaren är liten. Hammarna är små."
+      },
+      {
+       "id": "d.29",
+       "es": "La tapa es grande. Las tapas son grandes.",
+       "lv": "Locket är stort. Locken är stora."
+      },
+      {
+       "id": "d.30",
+       "es": "El cubo está lleno. Los cubos están llenos.",
+       "lv": "Hinken är full. Hinkarna är fulla."
+      },
+      {
+       "id": "d.31",
+       "es": "El plato está vacío. Los platos están vacíos.",
+       "lv": "Tallriken är tom. Tallrikarna är tomma."
+      },
+      {
+       "id": "d.32",
+       "es": "El coche es pesado. Los coches son pesados.",
+       "lv": "Bilen är tung. Bilarna är tunga."
+      },
+      {
+       "id": "d.33",
+       "es": "El trineo es ligero. Los trineos son ligeros.",
+       "lv": "Släden är lätt. Slädarna är lätta."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Ord",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "hay",
+       "lv": "det finns, det är",
+       "ipa": "aj"
+      },
+      {
+       "id": "v.3",
+       "es": "algunos, algunas",
+       "lv": "några",
+       "ipa": "alGOnås, alGOnas"
+      },
+      {
+       "id": "v.4",
+       "es": "dejar",
+       "lv": "lägga ner, lägga ifrån sig",
+       "ipa": "deHAR"
+      },
+      {
+       "id": "v.5",
+       "es": "otra vez",
+       "lv": "igen",
+       "ipa": "Åtra beth"
+      },
+      {
+       "id": "v.6",
+       "es": "abrir",
+       "lv": "öppna",
+       "ipa": "aBRIR"
+      },
+      {
+       "id": "v.7",
+       "es": "la navaja",
+       "lv": "fällkniven",
+       "ipa": "la naBAha"
+      },
+      {
+       "id": "v.8",
+       "es": "sacar punta",
+       "lv": "vässa",
+       "ipa": "saKAR PONta"
+      },
+      {
+       "id": "v.9",
+       "es": "le saca punta",
+       "lv": "han vässar",
+       "ipa": "le SAka PONta"
+      },
+      {
+       "id": "v.10",
+       "es": "sentarse",
+       "lv": "sätta sig",
+       "ipa": "senTARse"
+      },
+      {
+       "id": "v.11",
+       "es": "se sienta",
+       "lv": "sätter sig",
+       "ipa": "se SIENta"
+      },
+      {
+       "id": "v.12",
+       "es": "la llave",
+       "lv": "nyckeln",
+       "ipa": "la JAbe"
+      },
+      {
+       "id": "v.13",
+       "es": "la ventana",
+       "lv": "fönstret",
+       "ipa": "la benTAna"
+      },
+      {
+       "id": "v.14",
+       "es": "la pizarra",
+       "lv": "tavlan (skrivtavlan)",
+       "ipa": "la piTHArra"
+      },
+      {
+       "id": "v.15",
+       "es": "el jardín",
+       "lv": "trädgården",
+       "ipa": "el harDIN"
+      },
+      {
+       "id": "v.16",
+       "es": "la cuchara",
+       "lv": "skeden",
+       "ipa": "la koTCHAra"
+      },
+      {
+       "id": "v.17",
+       "es": "contar",
+       "lv": "räkna",
+       "ipa": "kånTAR"
+      },
+      {
+       "id": "v.18",
+       "es": "la aguja",
+       "lv": "nålen",
+       "ipa": "la aGOha"
+      },
+      {
+       "id": "v.19",
+       "es": "¿qué es esto?",
+       "lv": "vad är det?",
+       "ipa": "ke es EStå"
+      },
+      {
+       "id": "v.20",
+       "es": "el martillo",
+       "lv": "hammaren",
+       "ipa": "el marTIjå"
+      },
+      {
+       "id": "v.21",
+       "es": "los martillos",
+       "lv": "hammarna",
+       "ipa": "lås marTIjås"
+      },
+      {
+       "id": "v.22",
+       "es": "la tapa",
+       "lv": "locket",
+       "ipa": "la TApa"
+      },
+      {
+       "id": "v.23",
+       "es": "el plato",
+       "lv": "tallriken",
+       "ipa": "el PLAtå"
+      },
+      {
+       "id": "v.24",
+       "es": "el coche",
+       "lv": "bilen",
+       "ipa": "el KÅtche"
+      },
+      {
+       "id": "v.25",
+       "es": "el trineo",
+       "lv": "släden",
+       "ipa": "el triNEå"
+      },
+      {
+       "id": "v.26",
+       "es": "la cosa",
+       "lv": "saken",
+       "ipa": "la KÅsa"
+      },
+      {
+       "id": "v.27",
+       "es": "las cosas",
+       "lv": "sakerna",
+       "ipa": "las KÅsas"
+      },
+      {
+       "id": "v.28",
+       "es": "¿cómo son las cosas?",
+       "lv": "hur är sakerna?",
+       "ipa": "KÅmå sån las KÅsas"
+      },
+      {
+       "id": "v.29",
+       "es": "lleno",
+       "lv": "full",
+       "ipa": "JEnå"
+      },
+      {
+       "id": "v.30",
+       "es": "vacío",
+       "lv": "tom",
+       "ipa": "baTHIå"
+      },
+      {
+       "id": "v.31",
+       "es": "pesado",
+       "lv": "tung",
+       "ipa": "peSAdå"
+      },
+      {
+       "id": "v.32",
+       "es": "ligero",
+       "lv": "lätt",
+       "ipa": "liHErå"
+      },
+      {
+       "id": "v.33",
+       "es": "el cubo",
+       "lv": "hinken",
+       "ipa": "el KObå"
+      },
+      {
+       "id": "v.34",
+       "es": "¿cuántos?, ¿cuántas?",
+       "lv": "hur många?",
+       "ipa": "KOANtås, KOANtas"
+      },
+      {
+       "id": "v.35",
+       "es": "¿cuántas agujas?",
+       "lv": "hur många nålar?",
+       "ipa": "KOANtas aGOhas"
+      },
+      {
+       "id": "v.36",
+       "es": "aquí, allí",
+       "lv": "här, där",
+       "ipa": "aKI, aJI"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uttal",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Diftongerna ie, ue och ua uttalas i en enda stavelse: *siete* (SIEte), *nueve* (NOEbe), *cuatro* (KOAtrå)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Diftongen ei uttalas som ej i ”nej”: *seis* (sejs)."
+      },
+      {
+       "id": "i.3",
+       "lv": "I Spanien uttalas c före e och i samt z som th: *cinco* (THINkå), *diez* (dieth), *lápiz* (LApith)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Bokstaven j uttalas som ett starkt h: *jardín* (harDIN), *aguja* (aGOha)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatik",
+   "groups": [
+    {
+     "title": "Talen 1–10",
+     "items": [
+      {
+       "id": "g1.1",
+       "es": "uno",
+       "lv": "",
+       "ipa": "Onå"
+      },
+      {
+       "id": "g1.2",
+       "es": "dos",
+       "lv": "",
+       "ipa": "dås"
+      },
+      {
+       "id": "g1.3",
+       "es": "tres",
+       "lv": "",
+       "ipa": "tres"
+      },
+      {
+       "id": "g1.4",
+       "es": "cuatro",
+       "lv": "",
+       "ipa": "KOAtrå"
+      },
+      {
+       "id": "g1.5",
+       "es": "cinco",
+       "lv": "",
+       "ipa": "THINkå"
+      },
+      {
+       "id": "g1.6",
+       "es": "seis",
+       "lv": "",
+       "ipa": "sejs"
+      },
+      {
+       "id": "g1.7",
+       "es": "siete",
+       "lv": "",
+       "ipa": "SIEte"
+      },
+      {
+       "id": "g1.8",
+       "es": "ocho",
+       "lv": "",
+       "ipa": "Åtchå"
+      },
+      {
+       "id": "g1.9",
+       "es": "nueve",
+       "lv": "",
+       "ipa": "NOEbe"
+      },
+      {
+       "id": "g1.10",
+       "es": "diez",
+       "lv": "",
+       "ipa": "dieth"
+      }
+     ],
+     "id": "g-num"
+    },
+    {
+     "title": "Ett: *un*, *una*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Tillsammans med ett substantiv heter talet ett *un* i maskulinum och *una* i femininum. När man räknar säger man *uno*."
+      },
+      {
+       "id": "g2.2",
+       "es": "un alumno",
+       "lv": "en elev"
+      },
+      {
+       "id": "g2.3",
+       "es": "una alumna",
+       "lv": "en skolflicka"
+      },
+      {
+       "id": "g2.4",
+       "es": "un niño",
+       "lv": "ett barn"
+      }
+     ]
+    },
+    {
+     "title": "*es* och *son*",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Verbet har en form för singular och en för plural: *es — son*, *está — están*."
+      },
+      {
+       "id": "g3.2",
+       "es": "El alumno es pequeño. Los alumnos son pequeños.",
+       "lv": "Eleven är liten. Eleverna är små."
+      }
+     ]
+    },
+    {
+     "title": "Vad är det?",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "På svenska säger man ”det är” både i singular och i plural. På spanska frågar man *¿Qué es esto?* och svarar med *es* (singular) eller *son* (plural)."
+      },
+      {
+       "id": "g4.2",
+       "es": "Es un martillo.",
+       "lv": "Det är en hammare."
+      },
+      {
+       "id": "g4.3",
+       "es": "Es una aguja.",
+       "lv": "Det är en nål."
+      },
+      {
+       "id": "g4.4",
+       "es": "Son martillos.",
+       "lv": "Det är hammare."
+      },
+      {
+       "id": "g4.5",
+       "es": "Son agujas.",
+       "lv": "Det är nålar."
+      }
+     ]
+    },
+    {
+     "title": "Släden",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Precis som det svenska ordet släde används *el trineo* både i singular och i plural: *un trineo, diez trineos*."
+      }
+     ]
+    },
+    {
+     "title": "Plural",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Ord som slutar på vokal får -s. Ord som slutar på konsonant får -es. z blir c, och accenten försvinner ibland."
+      },
+      {
+       "id": "g6.2",
+       "es": "el plato → los platos",
+       "lv": "tallriken → tallrikarna"
+      },
+      {
+       "id": "g6.3",
+       "es": "la llave → las llaves",
+       "lv": "nyckeln → nycklarna"
+      },
+      {
+       "id": "g6.4",
+       "es": "el lápiz → los lápices",
+       "lv": "blyertspennan → blyertspennorna"
+      },
+      {
+       "id": "g6.5",
+       "es": "el jardín → los jardines",
+       "lv": "trädgården → trädgårdarna"
+      },
+      {
+       "id": "g6.6",
+       "lv": "I plural utelämnar man ofta den obestämda artikeln: *Es un coche. — Son coches.*"
+      }
+     ]
+    },
+    {
+     "title": "Hur många?",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*¿cuántos?* används före maskulina ord, *¿cuántas?* före feminina."
+      },
+      {
+       "id": "g7.2",
+       "es": "¿Cuántos platos?",
+       "lv": "Hur många tallrikar?"
+      },
+      {
+       "id": "g7.3",
+       "es": "¿Cuántas agujas?",
+       "lv": "Hur många nålar?"
+      }
+     ]
+    },
+    {
+     "title": "*sentarse* — sätta sig",
+     "items": [
+      {
+       "id": "g8.0",
+       "lv": "*se* betyder ”sig”. I betonad stavelse står ie i stället för e."
+      },
+      {
+       "id": "g8.1",
+       "es": "yo me siento",
+       "lv": "jag sätter mig"
+      },
+      {
+       "id": "g8.2",
+       "es": "tú te sientas",
+       "lv": "du sätter dig"
+      },
+      {
+       "id": "g8.3",
+       "es": "él / ella se sienta",
+       "lv": "han / hon sätter sig"
+      },
+      {
+       "id": "g8.4",
+       "es": "nosotros nos sentamos",
+       "lv": "vi sätter oss"
+      },
+      {
+       "id": "g8.5",
+       "es": "vosotros os sentáis",
+       "lv": "ni sätter er"
+      },
+      {
+       "id": "g8.6",
+       "es": "ellos / ellas se sientan",
+       "lv": "de sätter sig"
+      }
+     ],
+     "id": "g-sent"
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Översätt",
+   "intro": "Säg på spanska. Efteråt ser du svaret på kortet.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Pablo tar en blyertspenna och ritar.",
+       "es": "Pablo coge un lápiz y dibuja."
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Vad ritar han?",
+       "es": "¿Qué dibuja?",
+       "also": [
+        "¿Qué dibuja él?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Han ritar en hink.",
+       "es": "Dibuja un cubo.",
+       "also": [
+        "Él dibuja un cubo."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Vem ritar en bil?",
+       "es": "¿Quién dibuja un coche?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Flickan ritar en släde.",
+       "es": "La niña dibuja un trineo."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Hur många nålar finns det här?",
+       "es": "¿Cuántas agujas hay aquí?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Här finns sex nålar.",
+       "es": "Aquí hay seis agujas."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Hur många tallrikar?",
+       "es": "¿Cuántos platos?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Jag tar tre nålar.",
+       "es": "Cojo tres agujas."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Jag lägger ner två nålar.",
+       "es": "Dejo dos agujas."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Vem räknar knivarna och tallrikarna?",
+       "es": "¿Quién cuenta los cuchillos y los platos?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Det är ett lock.",
+       "es": "Es una tapa.",
+       "also": [
+        "Esto es una tapa."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Det är lock.",
+       "es": "Son tapas.",
+       "also": [
+        "Estas son tapas."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Det är en blyertspenna.",
+       "es": "Es un lápiz.",
+       "also": [
+        "Esto es un lápiz."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Det är blyertspennor.",
+       "es": "Son lápices.",
+       "also": [
+        "Estos son lápices."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Vad gör läraren?",
+       "es": "¿Qué hace el profesor?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Läraren tar en kniv och vässar blyertspennan.",
+       "es": "El profesor coge un cuchillo y le saca punta al lápiz."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Vad är det?",
+       "es": "¿Qué es esto?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Det är en penna.",
+       "es": "Es un bolígrafo.",
+       "also": [
+        "Esto es un bolígrafo."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Hur är pennan?",
+       "es": "¿Cómo es el bolígrafo?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Pennan är svart.",
+       "es": "El bolígrafo es negro."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

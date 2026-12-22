@@ -1,0 +1,504 @@
+{
+ "id": "pageConsonants",
+ "title": "Konsonanter och bokstavskombinationer",
+ "subtitle": "h, j, g, c, z, qu, ll, ñ, r, b/v, ch",
+ "intro": "Några spanska konsonanter och bokstavskombinationer låter annorlunda än en svensk väntar sig. Här är de viktigaste exemplen för nybörjare.",
+ "sections": [
+  {
+   "key": "h",
+   "title": "h",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "h.0",
+       "lv": "Bokstaven h uttalas inte på spanska."
+      },
+      {
+       "id": "h.1",
+       "es": "hola",
+       "lv": "hej",
+       "ipa": "Åla"
+      },
+      {
+       "id": "h.2",
+       "es": "hombre",
+       "lv": "mannen",
+       "ipa": "ÅMbre"
+      },
+      {
+       "id": "h.3",
+       "es": "hacer",
+       "lv": "göra",
+       "ipa": "aTHER"
+      },
+      {
+       "id": "h.4",
+       "es": "ahora",
+       "lv": "nu",
+       "ipa": "aÅra"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "j",
+   "title": "j, ge, gi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "j.0",
+       "lv": "Bokstaven j, och g före e och i, låter som svenskt h, men mycket starkare. Ljudet väser långt bak i munnen."
+      },
+      {
+       "id": "j.1",
+       "es": "jugar",
+       "lv": "leka, spela",
+       "ipa": "hoGAR"
+      },
+      {
+       "id": "j.2",
+       "es": "hijo",
+       "lv": "son",
+       "ipa": "Ihå"
+      },
+      {
+       "id": "j.3",
+       "es": "gente",
+       "lv": "folk, människor",
+       "ipa": "HENte"
+      },
+      {
+       "id": "j.4",
+       "es": "girar",
+       "lv": "vrida, svänga",
+       "ipa": "hiRAR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "g",
+   "title": "ga, go, gu, gue, gui, güe",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "g.0",
+       "lv": "Före a, o, u och konsonanter låter g som i ”gå”. I kombinationerna gue och gui är u stumt; om u ska uttalas skriver man ü."
+      },
+      {
+       "id": "g.1",
+       "es": "gato",
+       "lv": "katt",
+       "ipa": "GAtå"
+      },
+      {
+       "id": "g.2",
+       "es": "gusta",
+       "lv": "tycker om (egentligen: faller i smaken)",
+       "ipa": "GOSta"
+      },
+      {
+       "id": "g.3",
+       "es": "seguir",
+       "lv": "följa",
+       "ipa": "seGHIR"
+      },
+      {
+       "id": "g.4",
+       "es": "guitarra",
+       "lv": "gitarr",
+       "ipa": "ghiTArra"
+      },
+      {
+       "id": "g.5",
+       "es": "pingüino",
+       "lv": "pingvin",
+       "ipa": "pinGOInå"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "c",
+   "title": "c och z",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "c.0",
+       "lv": "ca, co, cu låter som k. I Spanien uttalas ce, ci och z med tungspetsen mellan tänderna, som th i det engelska ordet ”think”; inom parentes skriver vi det th."
+      },
+      {
+       "id": "c.1",
+       "es": "casa",
+       "lv": "huset",
+       "ipa": "KAsa"
+      },
+      {
+       "id": "c.2",
+       "es": "cuchillo",
+       "lv": "kniven",
+       "ipa": "koTCHIjå"
+      },
+      {
+       "id": "c.3",
+       "es": "cinco",
+       "lv": "fem",
+       "ipa": "THINkå"
+      },
+      {
+       "id": "c.4",
+       "es": "cereza",
+       "lv": "körsbäret",
+       "ipa": "theREtha"
+      },
+      {
+       "id": "c.5",
+       "es": "zapato",
+       "lv": "sko",
+       "ipa": "thaPAtå"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "qu",
+   "title": "qu",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "q.0",
+       "lv": "qu låter som k, och u är stumt (på tyska låter qu som kv)."
+      },
+      {
+       "id": "q.1",
+       "es": "que",
+       "lv": "att",
+       "ipa": "ke"
+      },
+      {
+       "id": "q.2",
+       "es": "quién",
+       "lv": "vem?",
+       "ipa": "kien"
+      },
+      {
+       "id": "q.3",
+       "es": "aquí",
+       "lv": "här",
+       "ipa": "aKI"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ll",
+   "title": "ll och y",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "l.0",
+       "lv": "ll, och y före vokal, låter som j i ”ja”. Ordet *y* (och) låter som i."
+      },
+      {
+       "id": "l.1",
+       "es": "llamar",
+       "lv": "ropa",
+       "ipa": "jaMAR"
+      },
+      {
+       "id": "l.2",
+       "es": "calle",
+       "lv": "gata",
+       "ipa": "KAje"
+      },
+      {
+       "id": "l.3",
+       "es": "yo",
+       "lv": "es",
+       "ipa": "för, eftersom"
+      },
+      {
+       "id": "l.4",
+       "es": "playa",
+       "lv": "strand",
+       "ipa": "PLAja"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "n",
+   "title": "ñ",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.0",
+       "lv": "ñ låter som nj i ”njuta”."
+      },
+      {
+       "id": "n.1",
+       "es": "niño",
+       "lv": "barnet",
+       "ipa": "NInjå"
+      },
+      {
+       "id": "n.2",
+       "es": "año",
+       "lv": "året",
+       "ipa": "Anjå"
+      },
+      {
+       "id": "n.3",
+       "es": "España",
+       "lv": "Spanien",
+       "ipa": "esPAnja"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "r",
+   "title": "r och rr",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "r.0",
+       "lv": "Ett enkelt r inne i ett ord — ett slag med tungspetsen. rr, och r i början av ett ord — flera slag. Det ändrar betydelsen."
+      },
+      {
+       "id": "r.1",
+       "es": "pero",
+       "lv": "men",
+       "ipa": "PErå"
+      },
+      {
+       "id": "r.2",
+       "es": "perro",
+       "lv": "hund",
+       "ipa": "PErrå"
+      },
+      {
+       "id": "r.3",
+       "es": "caro",
+       "lv": "dyr",
+       "ipa": "KArå"
+      },
+      {
+       "id": "r.4",
+       "es": "carro",
+       "lv": "kärra",
+       "ipa": "KArrå"
+      },
+      {
+       "id": "r.5",
+       "es": "rojo",
+       "lv": "röd",
+       "ipa": "RRåhå"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "bv",
+   "title": "b och v",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "b.0",
+       "lv": "b och v låter likadant — som svenskt b. Mellan vokaler sluts läpparna inte helt, och därför är ljudet mjukare."
+      },
+      {
+       "id": "b.1",
+       "es": "vaso",
+       "lv": "glas",
+       "ipa": "BAså"
+      },
+      {
+       "id": "b.2",
+       "es": "bueno",
+       "lv": "god",
+       "ipa": "BOEnå"
+      },
+      {
+       "id": "b.3",
+       "es": "vivir",
+       "lv": "bo, leva",
+       "ipa": "biBIR"
+      },
+      {
+       "id": "b.4",
+       "es": "lobo",
+       "lv": "varg",
+       "ipa": "LÅbå"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ch",
+   "title": "ch",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "ch.0",
+       "lv": "ch låter som tch i ”match”."
+      },
+      {
+       "id": "ch.1",
+       "es": "chico",
+       "lv": "kille",
+       "ipa": "TCHIkå"
+      },
+      {
+       "id": "ch.2",
+       "es": "leche",
+       "lv": "mjölken",
+       "ipa": "LEtche"
+      },
+      {
+       "id": "ch.3",
+       "es": "noche",
+       "lv": "natten",
+       "ipa": "NÅtche"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "d",
+   "title": "d och s",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.0",
+       "lv": "d i slutet av ord och mellan vokaler är mycket mjukt. s låter alltid som svenskt s, aldrig tonande (som i tyska *Rose* — ros)."
+      },
+      {
+       "id": "d.1",
+       "es": "usted",
+       "lv": "Ni (artigt)",
+       "ipa": "osTED"
+      },
+      {
+       "id": "d.2",
+       "es": "nada",
+       "lv": "ingenting",
+       "ipa": "NAda"
+      },
+      {
+       "id": "d.3",
+       "es": "rosa",
+       "lv": "ros",
+       "ipa": "RRåsa"
+      },
+      {
+       "id": "d.4",
+       "es": "mesa",
+       "lv": "bordet",
+       "ipa": "MEsa"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "x",
+   "title": "x",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "x.0",
+       "lv": "x låter oftast som ks. I ordet *México* uttalas x som ett starkt h."
+      },
+      {
+       "id": "x.1",
+       "es": "taxi",
+       "lv": "taxi",
+       "ipa": "TAKsi"
+      },
+      {
+       "id": "x.2",
+       "es": "examen",
+       "lv": "prov, examen",
+       "ipa": "ekSAmen"
+      },
+      {
+       "id": "x.3",
+       "es": "México",
+       "lv": "Mexiko",
+       "ipa": "MEhikå"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kopsavilkums",
+   "title": "Sammanfattning",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s.1",
+       "lv": "*h* → uttalas inte"
+      },
+      {
+       "id": "s.2",
+       "lv": "*j*, *ge*, *gi* → starkt h"
+      },
+      {
+       "id": "s.3",
+       "lv": "*ce*, *ci*, *z* → th"
+      },
+      {
+       "id": "s.4",
+       "lv": "*qu* → k"
+      },
+      {
+       "id": "s.5",
+       "lv": "*ll*, *y* → j"
+      },
+      {
+       "id": "s.6",
+       "lv": "*ñ* → nj"
+      },
+      {
+       "id": "s.7",
+       "lv": "*rr* → flera slag med tungspetsen"
+      },
+      {
+       "id": "s.8",
+       "lv": "*v* → b"
+      },
+      {
+       "id": "s.9",
+       "lv": "*ch* → tch"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

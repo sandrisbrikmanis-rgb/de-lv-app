@@ -1,0 +1,549 @@
+{
+ "id": "lesson14",
+ "title": "Lektion 14",
+ "subtitle": "tener que, querer, gustar",
+ "intro": "Fjortonde lektionen: tener que (måste), querer (vilja) och gustar (tycka om).",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Text / Läsning",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo tengo que estudiar porque quiero avanzar.",
+       "lv": "Jag måste studera, för jag vill komma framåt."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú tienes que estudiar porque quieres avanzar.",
+       "lv": "Du måste studera, för du vill komma framåt."
+      },
+      {
+       "id": "d.3",
+       "es": "Él tiene que estudiar porque quiere avanzar.",
+       "lv": "Han måste studera, för han vill komma framåt."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella tiene que estudiar porque quiere avanzar.",
+       "lv": "Hon måste studera, för hon vill komma framåt."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño tiene que estudiar porque quiere avanzar.",
+       "lv": "Barnet måste studera, för det vill komma framåt."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros tenemos que estudiar porque queremos avanzar.",
+       "lv": "Vi måste studera, för vi vill komma framåt."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros tenéis que estudiar porque queréis avanzar.",
+       "lv": "Ni måste studera, för ni vill komma framåt."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos tienen que estudiar porque quieren avanzar.",
+       "lv": "De måste studera, för de vill komma framåt."
+      },
+      {
+       "id": "d.9",
+       "es": "Yo no quiero comer la sopa porque no me gusta.",
+       "lv": "Jag vill inte äta soppan, för jag tycker inte om den."
+      },
+      {
+       "id": "d.10",
+       "es": "Tú no quieres comer la sopa porque no te gusta.",
+       "lv": "Du vill inte äta soppan, för du tycker inte om den."
+      },
+      {
+       "id": "d.11",
+       "es": "Él no quiere comer la sopa porque no le gusta.",
+       "lv": "Han vill inte äta soppan, för han tycker inte om den."
+      },
+      {
+       "id": "d.12",
+       "es": "Ella no quiere comer la sopa porque no le gusta.",
+       "lv": "Hon vill inte äta soppan, för hon tycker inte om den."
+      },
+      {
+       "id": "d.13",
+       "es": "El niño no quiere comer la sopa porque no le gusta.",
+       "lv": "Barnet vill inte äta soppan, för det tycker inte om den."
+      },
+      {
+       "id": "d.14",
+       "es": "Nosotros no queremos comer la sopa porque no nos gusta.",
+       "lv": "Vi vill inte äta soppan, för vi tycker inte om den."
+      },
+      {
+       "id": "d.15",
+       "es": "Vosotros no queréis comer la sopa porque no os gusta.",
+       "lv": "Ni vill inte äta soppan, för ni tycker inte om den."
+      },
+      {
+       "id": "d.16",
+       "es": "Ellos no quieren comer la sopa porque no les gusta.",
+       "lv": "De vill inte äta soppan, för de tycker inte om den."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Ord",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "tener que",
+       "lv": "måste, vara tvungen att",
+       "ipa": "teNER ke"
+      },
+      {
+       "id": "v.2",
+       "es": "yo tengo que",
+       "lv": "jag måste"
+      },
+      {
+       "id": "v.3",
+       "es": "tú tienes que",
+       "lv": "du måste"
+      },
+      {
+       "id": "v.4",
+       "es": "él tiene que",
+       "lv": "han måste"
+      },
+      {
+       "id": "v.5",
+       "es": "ella tiene que",
+       "lv": "hon måste"
+      },
+      {
+       "id": "v.6",
+       "es": "nosotros tenemos que",
+       "lv": "vi måste"
+      },
+      {
+       "id": "v.7",
+       "es": "vosotros tenéis que",
+       "lv": "ni måste"
+      },
+      {
+       "id": "v.8",
+       "es": "ellos tienen que",
+       "lv": "de måste"
+      },
+      {
+       "id": "v.9",
+       "es": "estudiar",
+       "lv": "studera, lära sig",
+       "ipa": "estoDIAR"
+      },
+      {
+       "id": "v.10",
+       "es": "avanzar",
+       "lv": "komma framåt",
+       "ipa": "abanTHAR"
+      },
+      {
+       "id": "v.11",
+       "es": "querer",
+       "lv": "vilja",
+       "ipa": "keRER"
+      },
+      {
+       "id": "v.12",
+       "es": "yo quiero",
+       "lv": "jag vill"
+      },
+      {
+       "id": "v.13",
+       "es": "tú quieres",
+       "lv": "du vill"
+      },
+      {
+       "id": "v.14",
+       "es": "él quiere",
+       "lv": "han vill"
+      },
+      {
+       "id": "v.15",
+       "es": "ella quiere",
+       "lv": "hon vill"
+      },
+      {
+       "id": "v.16",
+       "es": "nosotros queremos",
+       "lv": "vi vill"
+      },
+      {
+       "id": "v.17",
+       "es": "vosotros queréis",
+       "lv": "ni vill"
+      },
+      {
+       "id": "v.18",
+       "es": "ellos quieren",
+       "lv": "de vill"
+      },
+      {
+       "id": "v.19",
+       "es": "gustar",
+       "lv": "tycka om, falla i smaken",
+       "ipa": "gosTAR"
+      },
+      {
+       "id": "v.20",
+       "es": "me gusta",
+       "lv": "jag tycker om",
+       "ipa": "me GOSta"
+      },
+      {
+       "id": "v.21",
+       "es": "no me gusta",
+       "lv": "jag tycker inte om",
+       "ipa": "nå me GOSta"
+      },
+      {
+       "id": "v.22",
+       "es": "la sopa",
+       "lv": "soppan",
+       "ipa": "la SÅpa"
+      },
+      {
+       "id": "v.23",
+       "es": "comer",
+       "lv": "äta",
+       "ipa": "kåMER"
+      },
+      {
+       "id": "v.24",
+       "es": "me",
+       "lv": "mig",
+       "ipa": "me"
+      },
+      {
+       "id": "v.25",
+       "es": "te",
+       "lv": "dig",
+       "ipa": "te"
+      },
+      {
+       "id": "v.26",
+       "es": "le",
+       "lv": "honom, henne",
+       "ipa": "le"
+      },
+      {
+       "id": "v.27",
+       "es": "nos",
+       "lv": "oss",
+       "ipa": "nås"
+      },
+      {
+       "id": "v.28",
+       "es": "os",
+       "lv": "er",
+       "ipa": "ås"
+      },
+      {
+       "id": "v.29",
+       "es": "les",
+       "lv": "dem",
+       "ipa": "les"
+      },
+      {
+       "id": "v.30",
+       "es": "porque",
+       "lv": "för, eftersom",
+       "ipa": "PÅRke"
+      },
+      {
+       "id": "v.31",
+       "es": "hoy",
+       "lv": "i dag",
+       "ipa": "åj"
+      },
+      {
+       "id": "v.32",
+       "es": "comprar",
+       "lv": "köpa",
+       "ipa": "kåmPRAR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatik",
+   "groups": [
+    {
+     "title": "*tener que* — måste",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "*tener que* + verbets grundform betyder ”måste”, ”vara tvungen att”. ”Jag måste studera” och ”du måste skriva” heter på spanska: *tengo que estudiar*, *tienes que escribir*."
+      },
+      {
+       "id": "g1.1",
+       "es": "yo tengo que estudiar",
+       "lv": "jag måste studera"
+      },
+      {
+       "id": "g1.2",
+       "es": "tú tienes que estudiar",
+       "lv": "du måste studera"
+      },
+      {
+       "id": "g1.3",
+       "es": "él / ella tiene que estudiar",
+       "lv": "han / hon måste studera"
+      },
+      {
+       "id": "g1.4",
+       "es": "nosotros tenemos que estudiar",
+       "lv": "vi måste studera"
+      },
+      {
+       "id": "g1.5",
+       "es": "vosotros tenéis que estudiar",
+       "lv": "ni måste studera"
+      },
+      {
+       "id": "g1.6",
+       "es": "ellos / ellas tienen que estudiar",
+       "lv": "de måste studera"
+      }
+     ],
+     "id": "g-tq"
+    },
+    {
+     "title": "*querer* — vilja",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "I betonad stavelse står ie i stället för e, på samma sätt som i *cerrar*."
+      },
+      {
+       "id": "g2.1",
+       "es": "yo quiero",
+       "lv": "jag vill"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú quieres",
+       "lv": "du vill"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella quiere",
+       "lv": "han / hon vill"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros queremos",
+       "lv": "vi vill"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros queréis",
+       "lv": "ni vill"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas quieren",
+       "lv": "de vill"
+      }
+     ],
+     "id": "g-querer"
+    },
+    {
+     "title": "*gustar* — tycka om",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "*gustar* fungerar tvärtom mot ”tycka om”, ungefär som i ”det passar mig”. Den som tycker om något är *me, te, le, nos, os, les* (mig, dig, honom ...), och det man tycker om är subjekt i satsen."
+      },
+      {
+       "id": "g3.2",
+       "es": "Me gusta la sopa.",
+       "lv": "Jag tycker om soppan."
+      },
+      {
+       "id": "g3.3",
+       "es": "No le gusta la sopa.",
+       "lv": "Han tycker inte om soppan."
+      },
+      {
+       "id": "g3.4",
+       "es": "Nos gustan las flores.",
+       "lv": "Vi tycker om blommorna."
+      },
+      {
+       "id": "g3.5",
+       "lv": "Om det man tycker om står i plural säger man *gustan*."
+      }
+     ],
+     "id": "g-gustar"
+    },
+    {
+     "title": "Viktigt",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "På svenska säger man ”jag måste studera”, ”du måste skriva”, ”han måste komma”. I sådana satser använder man *tener que* på spanska."
+      },
+      {
+       "id": "g4.2",
+       "es": "Tengo que estudiar.",
+       "lv": "Jag måste studera."
+      },
+      {
+       "id": "g4.3",
+       "es": "Tienes que escribir la carta.",
+       "lv": "Du måste skriva brevet."
+      },
+      {
+       "id": "g4.4",
+       "es": "Tiene que venir hoy.",
+       "lv": "Han måste komma i dag."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uttal",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Bokstäverna qu uttalas som k i ”ko”, även före e och i: *querer* (keRER), *quiero* (KIErå)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Bokstaven g före a, o och u låter som g i ”gå”: *gusta* (GOSta)."
+      },
+      {
+       "id": "i.3",
+       "lv": "I Spanien uttalas z som th: *avanzar* (abanTHAR)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Bokstaven h uttalas inte, och oy låter som det svenska utropet ”oj”: *hoy* (åj)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Översätt",
+   "intro": "Säg på spanska. Efteråt ser du svaret på kortet.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Vem vill studera flitigt?",
+       "es": "¿Quién quiere estudiar con aplicación?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Alla elever vill studera flitigt.",
+       "es": "Todos los alumnos quieren estudiar con aplicación."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Vem måste komma i dag?",
+       "es": "¿Quién tiene que venir hoy?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Jag måste komma i dag.",
+       "es": "Tengo que venir hoy.",
+       "also": [
+        "Hoy tengo que venir."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Du måste skriva brevet.",
+       "es": "Tienes que escribir la carta."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Vem måste studera flitigt?",
+       "es": "¿Quién tiene que estudiar con aplicación?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Eleverna måste studera flitigt.",
+       "es": "Los alumnos tienen que estudiar con aplicación."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Jag vill inte äta soppan, för jag tycker inte om den.",
+       "es": "No quiero comer la sopa porque no me gusta."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Vem vill äta soppan?",
+       "es": "¿Quién quiere comer la sopa?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Isabel vill äta soppan.",
+       "es": "Isabel quiere comer la sopa."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Vem måste läsa boken?",
+       "es": "¿Quién tiene que leer el libro?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Brodern måste läsa boken.",
+       "es": "El hermano tiene que leer el libro."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Jag vill inte sjunga.",
+       "es": "No quiero cantar."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Pappan måste köpa ett bord.",
+       "es": "El padre tiene que comprar una mesa."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

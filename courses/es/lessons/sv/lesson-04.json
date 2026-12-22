@@ -1,0 +1,590 @@
+{
+ "id": "lesson4",
+ "title": "Lektion 4",
+ "subtitle": "Direkt objekt, coger, salir och adjektiv",
+ "intro": "Fjärde lektionen: direkt objekt, verben coger och salir samt adjektiv.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialoger / meningar",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Pablo viene y coge un bolígrafo.",
+       "lv": "Pablo kommer och tar en penna."
+      },
+      {
+       "id": "d.2",
+       "es": "Muestra el bolígrafo.",
+       "lv": "Han visar pennan."
+      },
+      {
+       "id": "d.3",
+       "es": "Pregunta: «¿Cómo es el bolígrafo?»",
+       "lv": "Han frågar: ”Hur är pennan?”"
+      },
+      {
+       "id": "d.4",
+       "es": "Elena responde: «El bolígrafo es negro».",
+       "lv": "Elena svarar: ”Pennan är svart.”"
+      },
+      {
+       "id": "d.5",
+       "es": "¿Es blanco el bolígrafo? No, el bolígrafo no es blanco, es negro.",
+       "lv": "Är pennan vit? Nej, pennan är inte vit, den är svart."
+      },
+      {
+       "id": "d.6",
+       "es": "María viene y coge un lápiz.",
+       "lv": "María kommer och tar en blyertspenna."
+      },
+      {
+       "id": "d.7",
+       "es": "Pregunta: «¿Cómo está el lápiz?»",
+       "lv": "Hon frågar: ”Hur är blyertspennan?”"
+      },
+      {
+       "id": "d.8",
+       "es": "Elena responde: «El lápiz está afilado».",
+       "lv": "Elena svarar: ”Blyertspennan är vass.”"
+      },
+      {
+       "id": "d.9",
+       "es": "¿Está despuntado el lápiz? No, el lápiz no está despuntado, está afilado.",
+       "lv": "Är blyertspennan trubbig? Nej, blyertspennan är inte trubbig, den är vass."
+      },
+      {
+       "id": "d.10",
+       "es": "¿Qué deja la niña? Deja el lápiz.",
+       "lv": "Vad lägger flickan ner? Hon lägger ner blyertspennan."
+      },
+      {
+       "id": "d.11",
+       "es": "¿Qué coges? Cojo un cuchillo.",
+       "lv": "Vad tar du? Jag tar en kniv."
+      },
+      {
+       "id": "d.12",
+       "es": "¿Cómo está el cuchillo? El cuchillo está afilado.",
+       "lv": "Hur är kniven? Kniven är vass."
+      },
+      {
+       "id": "d.13",
+       "es": "¿Está desafilado el cuchillo? No, no está desafilado, está afilado.",
+       "lv": "Är kniven slö? Nej, den är inte slö, den är vass."
+      },
+      {
+       "id": "d.14",
+       "es": "¿Qué dejas? Dejo el cuchillo, el lápiz y el bolígrafo.",
+       "lv": "Vad lägger du ner? Jag lägger ner kniven, blyertspennan och pennan."
+      },
+      {
+       "id": "d.15",
+       "es": "Después salgo y trabajo.",
+       "lv": "Sedan går jag ut och arbetar."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Ord",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "coger",
+       "lv": "ta",
+       "ipa": "kåHER"
+      },
+      {
+       "id": "v.2",
+       "es": "él coge",
+       "lv": "han tar",
+       "ipa": "el KÅhe"
+      },
+      {
+       "id": "v.3",
+       "es": "el bolígrafo",
+       "lv": "pennan",
+       "ipa": "el båLIgrafå"
+      },
+      {
+       "id": "v.4",
+       "es": "un bolígrafo",
+       "lv": "en penna",
+       "ipa": "on båLIgrafå"
+      },
+      {
+       "id": "v.5",
+       "es": "mostrar",
+       "lv": "visa",
+       "ipa": "måsTRAR"
+      },
+      {
+       "id": "v.6",
+       "es": "muestra",
+       "lv": "visar",
+       "ipa": "MOEStra"
+      },
+      {
+       "id": "v.7",
+       "es": "negro",
+       "lv": "svart",
+       "ipa": "NEgrå"
+      },
+      {
+       "id": "v.8",
+       "es": "blanco",
+       "lv": "vit",
+       "ipa": "BLANkå"
+      },
+      {
+       "id": "v.9",
+       "es": "el lápiz",
+       "lv": "blyertspennan",
+       "ipa": "el LApith"
+      },
+      {
+       "id": "v.10",
+       "es": "un lápiz",
+       "lv": "en blyertspenna",
+       "ipa": "on LApith"
+      },
+      {
+       "id": "v.11",
+       "es": "despuntado",
+       "lv": "trubbig (om en blyertspenna)",
+       "ipa": "desponTAdå"
+      },
+      {
+       "id": "v.13",
+       "es": "dejar",
+       "lv": "lägga ner, lägga ifrån sig",
+       "ipa": "deHAR"
+      },
+      {
+       "id": "v.14",
+       "es": "deja",
+       "lv": "lägger ner",
+       "ipa": "DEha"
+      },
+      {
+       "id": "v.15",
+       "es": "la niña",
+       "lv": "flickan",
+       "ipa": "la NInja"
+      },
+      {
+       "id": "v.16",
+       "es": "el cuchillo",
+       "lv": "kniven",
+       "ipa": "el koTCHIjå"
+      },
+      {
+       "id": "v.17",
+       "es": "un cuchillo",
+       "lv": "en kniv",
+       "ipa": "on koTCHIjå"
+      },
+      {
+       "id": "v.18",
+       "es": "afilado",
+       "lv": "vass",
+       "ipa": "afiLAdå"
+      },
+      {
+       "id": "v.19",
+       "es": "desafilado",
+       "lv": "slö, trubbig",
+       "ipa": "desafiLAdå"
+      },
+      {
+       "id": "v.20",
+       "es": "después",
+       "lv": "sedan, därefter",
+       "ipa": "desPOES"
+      },
+      {
+       "id": "v.21",
+       "es": "fuera",
+       "lv": "ute, ut",
+       "ipa": "FOEra"
+      },
+      {
+       "id": "v.22",
+       "es": "salir",
+       "lv": "gå ut",
+       "ipa": "saLIR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uttal",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Bokstaven g före e och i uttalas som ett starkt h: *coger* (kåHER), *coge* (KÅhe). Före a, o och u låter den som g i ”gå”: *negro* (NEgrå)."
+      },
+      {
+       "id": "i.2",
+       "lv": "ch uttalas som tch i ”match”: *cuchillo* (koTCHIjå)."
+      },
+      {
+       "id": "i.3",
+       "lv": "I Spanien uttalas z som th i det engelska ordet ”think”: *lápiz* (LApith)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Bokstaven ñ låter som nj i ”njuta”: *niña* (NInja)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatik",
+   "groups": [
+    {
+     "title": "1. Direkt objekt",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Precis som på svenska ändras varken substantivet eller artikeln när de blir objekt: pennan → jag tar pennan."
+      },
+      {
+       "id": "g1.2",
+       "es": "El bolígrafo es negro.",
+       "lv": "Pennan är svart."
+      },
+      {
+       "id": "g1.3",
+       "es": "Pablo coge el bolígrafo.",
+       "lv": "Pablo tar pennan."
+      },
+      {
+       "id": "g1.4",
+       "es": "La niña deja el cuchillo.",
+       "lv": "Flickan lägger ner kniven."
+      }
+     ],
+     "id": "g-tp"
+    },
+    {
+     "title": "2. *coger* — ta",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "I formen för *yo* skriver man j i stället för g, så att ljudet förblir detsamma: *cojo*."
+      },
+      {
+       "id": "g2.1",
+       "es": "yo cojo",
+       "lv": "jag tar"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú coges",
+       "lv": "du tar"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella coge",
+       "lv": "han / hon tar"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros cogemos",
+       "lv": "vi tar"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros cogéis",
+       "lv": "ni tar"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas cogen",
+       "lv": "de tar"
+      }
+     ],
+     "id": "g-coger"
+    },
+    {
+     "title": "3. Pronomen",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "él",
+       "lv": "han (maskulinum)"
+      },
+      {
+       "id": "g3.2",
+       "es": "ella",
+       "lv": "hon (femininum)"
+      },
+      {
+       "id": "g3.3",
+       "es": "ellos / ellas",
+       "lv": "de (plural)"
+      },
+      {
+       "id": "g3.4",
+       "lv": "Neutrum finns inte för spanska substantiv. När man talar om saker utelämnar man oftast pronomenet: *¿Cómo es el libro? Es pequeño.*"
+      }
+     ]
+    },
+    {
+     "title": "4. *salir* — gå ut",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Formen för *yo* har ett g: *salgo*."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo salgo",
+       "lv": "jag går ut"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú sales",
+       "lv": "du går ut"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella sale",
+       "lv": "han / hon går ut"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros salimos",
+       "lv": "vi går ut"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros salís",
+       "lv": "ni går ut"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas salen",
+       "lv": "de går ut"
+      }
+     ]
+    },
+    {
+     "title": "5. Adjektiv",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "På spanska rättar sig adjektivet efter substantivets genus och numerus: -o i maskulinum, -a i femininum, och i plural lägger man till -s."
+      },
+      {
+       "id": "g5.2",
+       "es": "el bolígrafo es pequeño",
+       "lv": "pennan är liten"
+      },
+      {
+       "id": "g5.3",
+       "es": "la niña es pequeña",
+       "lv": "flickan är liten"
+      },
+      {
+       "id": "g5.4",
+       "es": "el cuchillo es pequeño",
+       "lv": "kniven är liten"
+      },
+      {
+       "id": "g5.5",
+       "es": "los cuchillos son pequeños",
+       "lv": "knivarna är små"
+      },
+      {
+       "id": "g5.6",
+       "lv": "Adjektiv som slutar på -e ändras inte efter genus: *el lápiz es grande, la mesa es grande*."
+      }
+     ],
+     "id": "g-ipv"
+    },
+    {
+     "title": "6. Nekande med *no*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Även tillsammans med ett adjektiv står *no* före verbet."
+      },
+      {
+       "id": "g6.2",
+       "es": "El bolígrafo no es blanco.",
+       "lv": "Pennan är inte vit."
+      },
+      {
+       "id": "g6.3",
+       "es": "El cuchillo no está afilado.",
+       "lv": "Kniven är inte vass."
+      }
+     ],
+     "id": "g-no"
+    },
+    {
+     "title": "7. *es* och *está*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "För en bestående egenskap säger man *es*: *El bolígrafo es negro.* För ett tillstånd som kan förändras säger man *está*: *El cuchillo está afilado.* Mer om detta i lektion 10."
+      }
+     ],
+     "id": "g-ser"
+    },
+    {
+     "title": "8. Flickan — *la niña*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "På tyska är ordet för flicka neutrum (*das Mädchen*), på spanska är det femininum: *la niña*. Förminskningsord bildas på spanska med -ito, -ita, och genus ändras inte: *la mesa* → *la mesita* (litet bord)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Översätt",
+   "intro": "Säg på spanska. Efteråt ser du svaret på kortet.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Flickan tar en penna.",
+       "es": "La niña coge un bolígrafo."
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Pennan är inte vit, den är svart.",
+       "es": "El bolígrafo no es blanco, es negro."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Pablo tar en blyertspenna.",
+       "es": "Pablo coge un lápiz."
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Hur är blyertspennan?",
+       "es": "¿Cómo está el lápiz?",
+       "also": [
+        "¿Cómo es el lápiz?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Är blyertspennan vass?",
+       "es": "¿Está afilado el lápiz?",
+       "also": [
+        "¿El lápiz está afilado?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Tar han en kniv?",
+       "es": "¿Coge un cuchillo?",
+       "also": [
+        "¿Coge él un cuchillo?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Nej, han tar en blyertspenna.",
+       "es": "No, coge un lápiz.",
+       "also": [
+        "No, él coge un lápiz."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Han lägger ner blyertspennan.",
+       "es": "Deja el lápiz.",
+       "also": [
+        "Él deja el lápiz."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Är kniven slö?",
+       "es": "¿Está desafilado el cuchillo?",
+       "also": [
+        "¿El cuchillo está desafilado?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Nej, den är vass.",
+       "es": "No, está afilado."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Vad gör flickan?",
+       "es": "¿Qué hace la niña?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Hon går ut och arbetar.",
+       "es": "Sale y trabaja.",
+       "also": [
+        "Ella sale y trabaja."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Vad visar Elena?",
+       "es": "¿Qué muestra Elena?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Elena visar en bok.",
+       "es": "Elena muestra un libro."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Hur är boken?",
+       "es": "¿Cómo es el libro?"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Boken är liten.",
+       "es": "El libro es pequeño."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

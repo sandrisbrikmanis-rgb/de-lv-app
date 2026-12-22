@@ -1,0 +1,344 @@
+{
+ "id": "pagePronunciation",
+ "title": "Uttal: vokaler och betoning",
+ "subtitle": "a, e, i, o, u; betoning; diftonger",
+ "intro": "Spanskan har bara fem vokaler, och de låter alltid korta och tydliga. Det viktigaste är att veta vilken stavelse som är betonad.",
+ "sections": [
+  {
+   "key": "patskani",
+   "title": "Vokaler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.0",
+       "lv": "Spanska vokaler är aldrig långa som i de svenska orden ”tak”, ”vit” och ”stå”. Vokalens längd ändrar inte betydelsen. Den betonade stavelsen skrivs med stora bokstäver inom parentes."
+      },
+      {
+       "id": "v.1",
+       "es": "casa",
+       "lv": "huset",
+       "ipa": "KAsa"
+      },
+      {
+       "id": "v.2",
+       "es": "mesa",
+       "lv": "bordet",
+       "ipa": "MEsa"
+      },
+      {
+       "id": "v.3",
+       "es": "libro",
+       "lv": "boken",
+       "ipa": "LIbrå"
+      },
+      {
+       "id": "v.4",
+       "es": "ojo",
+       "lv": "öga",
+       "ipa": "Åhå"
+      },
+      {
+       "id": "v.5",
+       "es": "uno",
+       "lv": "ett",
+       "ipa": "Onå"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "uzsvars",
+   "title": "Var ligger betoningen?",
+   "groups": [
+    {
+     "title": "1. Ordet slutar på vokal, n eller s",
+     "items": [
+      {
+       "id": "u1.0",
+       "lv": "Betoningen ligger på näst sista stavelsen."
+      },
+      {
+       "id": "u1.1",
+       "es": "casa",
+       "lv": "huset",
+       "ipa": "KAsa"
+      },
+      {
+       "id": "u1.2",
+       "es": "hablan",
+       "lv": "de talar",
+       "ipa": "Ablan"
+      },
+      {
+       "id": "u1.3",
+       "es": "libros",
+       "lv": "böcker",
+       "ipa": "LIbrås"
+      }
+     ]
+    },
+    {
+     "title": "2. Ordet slutar på en annan konsonant",
+     "items": [
+      {
+       "id": "u2.0",
+       "lv": "Betoningen ligger på sista stavelsen."
+      },
+      {
+       "id": "u2.1",
+       "es": "hablar",
+       "lv": "tala",
+       "ipa": "aBLAR"
+      },
+      {
+       "id": "u2.2",
+       "es": "ciudad",
+       "lv": "staden",
+       "ipa": "thioDAD"
+      },
+      {
+       "id": "u2.3",
+       "es": "papel",
+       "lv": "papper",
+       "ipa": "paPEL"
+      }
+     ]
+    },
+    {
+     "title": "3. Accent",
+     "items": [
+      {
+       "id": "u3.0",
+       "lv": "Om ett ord inte följer regel 1 och 2 skriver man en accent (´) på den betonade vokalen."
+      },
+      {
+       "id": "u3.1",
+       "es": "café",
+       "lv": "kaffe",
+       "ipa": "kaFE"
+      },
+      {
+       "id": "u3.2",
+       "es": "lápiz",
+       "lv": "blyertspennan",
+       "ipa": "LApith"
+      },
+      {
+       "id": "u3.3",
+       "es": "árbol",
+       "lv": "trädet",
+       "ipa": "ARbål"
+      },
+      {
+       "id": "u3.4",
+       "es": "canción",
+       "lv": "sången",
+       "ipa": "kanTHIÅN"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "zime",
+   "title": "Accenten ändrar betydelsen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "z.1",
+       "es": "tú — tu",
+       "lv": "du — din"
+      },
+      {
+       "id": "z.2",
+       "es": "él — el",
+       "lv": "han — artikel"
+      },
+      {
+       "id": "z.3",
+       "es": "sí — si",
+       "lv": "ja — om"
+      },
+      {
+       "id": "z.4",
+       "es": "sé — se",
+       "lv": "jag vet — sig"
+      },
+      {
+       "id": "z.5",
+       "es": "qué — que",
+       "lv": "vad? — att"
+      },
+      {
+       "id": "z.6",
+       "lv": "Frågeord i en fråga har alltid accent: *¿qué?*, *¿quién?*, *¿dónde?*, *¿cuándo?*, *¿cómo?*, *¿cuánto?*"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "divskani",
+   "title": "Diftonger",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "w.0",
+       "lv": "Om i eller u står bredvid a, e eller o uttalas båda vokalerna i en och samma stavelse."
+      },
+      {
+       "id": "w.1",
+       "es": "hay",
+       "lv": "det finns, det är",
+       "ipa": "aj"
+      },
+      {
+       "id": "w.2",
+       "es": "seis",
+       "lv": "sex",
+       "ipa": "sejs"
+      },
+      {
+       "id": "w.3",
+       "es": "hoy",
+       "lv": "i dag",
+       "ipa": "åj"
+      },
+      {
+       "id": "w.4",
+       "es": "auto",
+       "lv": "bil",
+       "ipa": "Aotå"
+      },
+      {
+       "id": "w.5",
+       "es": "Europa",
+       "lv": "Europa",
+       "ipa": "eoRÅpa"
+      },
+      {
+       "id": "w.6",
+       "es": "viene",
+       "lv": "han kommer",
+       "ipa": "BIEne"
+      },
+      {
+       "id": "w.7",
+       "es": "puerta",
+       "lv": "dörren",
+       "ipa": "POERta"
+      },
+      {
+       "id": "w.8",
+       "es": "gracias",
+       "lv": "tack",
+       "ipa": "GRAthias"
+      },
+      {
+       "id": "w.9",
+       "es": "radio",
+       "lv": "radio",
+       "ipa": "RRAdiå"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "atsevisk",
+   "title": "Två vokaler var för sig",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "x.0",
+       "lv": "Om i eller u har accent uttalas de båda vokalerna i skilda stavelser."
+      },
+      {
+       "id": "x.1",
+       "es": "día",
+       "lv": "dagen",
+       "ipa": "DIa"
+      },
+      {
+       "id": "x.2",
+       "es": "río",
+       "lv": "floden",
+       "ipa": "RRIå"
+      },
+      {
+       "id": "x.3",
+       "es": "país",
+       "lv": "landet",
+       "ipa": "paIS"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "lekcijas",
+   "title": "Uttalsanmärkningar till lektion 1 och 2",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "l.1",
+       "lv": "Bokstaven v uttalas likadant som b: *venir* (beNIR)."
+      },
+      {
+       "id": "l.2",
+       "lv": "Bokstäverna ll uttalas som j: *ella* (Eja)."
+      },
+      {
+       "id": "l.3",
+       "lv": "Bokstäverna qu uttalas som k i ”ko”: *quién* (kien)."
+      },
+      {
+       "id": "l.4",
+       "lv": "Bokstaven j uttalas som ett starkt h: *jugar* (hoGAR), *trabajar* (trabaHAR)."
+      },
+      {
+       "id": "l.5",
+       "lv": "Bokstaven h uttalas inte: *hacer* (aTHER)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kopsavilkums",
+   "title": "Sammanfattning",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s.1",
+       "lv": "5 vokaler — a, e, i, o, u — alltid korta och tydliga."
+      },
+      {
+       "id": "s.2",
+       "lv": "Vokal, n eller s i slutet → betoning på näst sista stavelsen."
+      },
+      {
+       "id": "s.3",
+       "lv": "En annan konsonant i slutet → betoning på sista stavelsen."
+      },
+      {
+       "id": "s.4",
+       "lv": "Annars visar accenten betoningen: *café*, *lápiz*."
+      },
+      {
+       "id": "s.5",
+       "lv": "i och u bredvid a, e, o → en stavelse; *día*, *río* → två stavelser."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
