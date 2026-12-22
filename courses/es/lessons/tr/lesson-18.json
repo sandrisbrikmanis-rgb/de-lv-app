@@ -1,0 +1,796 @@
+{
+ "id": "lesson18",
+ "title": "Ders 18",
+ "subtitle": "¿adónde? / ¿dónde?, a / en / sobre",
+ "intro": "On sekizinci ders: ¿adónde? (nereye?) ve ¿dónde? (nerede?), a, en, sobre ve junto a edatları.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Metin / Okuma",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Adónde vas?",
+       "lv": "Nereye gidiyorsun?"
+      },
+      {
+       "id": "d.2",
+       "es": "Voy a la mesa.",
+       "lv": "Masanın yanına gidiyorum."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Dónde estás?",
+       "lv": "Nerede duruyorsun?"
+      },
+      {
+       "id": "d.4",
+       "es": "Estoy de pie junto a la mesa.",
+       "lv": "Masanın yanında duruyorum."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Qué llevas?",
+       "lv": "Ne taşıyorsun?"
+      },
+      {
+       "id": "d.6",
+       "es": "Llevo una cesta con manzanas.",
+       "lv": "İçinde elmalar olan bir sepet taşıyorum."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Dónde pones la cesta?",
+       "lv": "Sepeti nereye koyuyorsun?"
+      },
+      {
+       "id": "d.8",
+       "es": "Pongo la cesta en el banco.",
+       "lv": "Sepeti bankın üstüne koyuyorum."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Dónde está la cesta?",
+       "lv": "Sepet nerede duruyor?"
+      },
+      {
+       "id": "d.10",
+       "es": "La cesta está en el banco.",
+       "lv": "Sepet bankın üstünde duruyor."
+      },
+      {
+       "id": "d.11",
+       "es": "En el suelo hay una cesta pequeña.",
+       "lv": "Yerde küçük bir sepet var."
+      },
+      {
+       "id": "d.12",
+       "es": "¿Dónde pones diez manzanas?",
+       "lv": "On elmayı nereye koyuyorsun?"
+      },
+      {
+       "id": "d.13",
+       "es": "Pongo diez manzanas en la cesta pequeña.",
+       "lv": "On elmayı küçük sepete koyuyorum."
+      },
+      {
+       "id": "d.14",
+       "es": "¿Dónde están las manzanas?",
+       "lv": "Elmalar nerede?"
+      },
+      {
+       "id": "d.15",
+       "es": "Las manzanas están en la cesta pequeña.",
+       "lv": "Elmalar küçük sepette."
+      },
+      {
+       "id": "d.16",
+       "es": "En el suelo hay un cubo con agua.",
+       "lv": "Yerde bir kova su var."
+      },
+      {
+       "id": "d.17",
+       "es": "¡Echa el agua en la jarra!",
+       "lv": "Suyu sürahiye dök!"
+      },
+      {
+       "id": "d.18",
+       "es": "¿Dónde echas el agua?",
+       "lv": "Suyu nereye döküyorsun?"
+      },
+      {
+       "id": "d.19",
+       "es": "Echo el agua en la jarra.",
+       "lv": "Suyu sürahiye döküyorum."
+      },
+      {
+       "id": "d.20",
+       "es": "¿Dónde está el agua ahora?",
+       "lv": "Su şimdi nerede?"
+      },
+      {
+       "id": "d.21",
+       "es": "El agua está ahora en la jarra.",
+       "lv": "Su şimdi sürahide."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Kelimeler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "¿adónde?",
+       "lv": "nereye?",
+       "ipa": "aDONde"
+      },
+      {
+       "id": "v.2",
+       "es": "¿dónde?",
+       "lv": "nerede?",
+       "ipa": "DONde"
+      },
+      {
+       "id": "v.3",
+       "es": "llevar",
+       "lv": "taşımak",
+       "ipa": "yeBAR"
+      },
+      {
+       "id": "v.4",
+       "es": "yo llevo",
+       "lv": "ben taşıyorum",
+       "ipa": "yo YEbo"
+      },
+      {
+       "id": "v.5",
+       "es": "tú llevas",
+       "lv": "sen taşıyorsun",
+       "ipa": "tu YEbas"
+      },
+      {
+       "id": "v.6",
+       "es": "él / ella lleva",
+       "lv": "o taşıyor",
+       "ipa": "el / Eya YEba"
+      },
+      {
+       "id": "v.7",
+       "es": "la cesta",
+       "lv": "sepet",
+       "ipa": "la THESta"
+      },
+      {
+       "id": "v.8",
+       "es": "las cestas",
+       "lv": "sepetler",
+       "ipa": "las THEStas"
+      },
+      {
+       "id": "v.9",
+       "es": "la cesta pequeña",
+       "lv": "küçük sepet",
+       "ipa": "la THESta peKEnya"
+      },
+      {
+       "id": "v.10",
+       "es": "poner",
+       "lv": "koymak",
+       "ipa": "poNER"
+      },
+      {
+       "id": "v.11",
+       "es": "yo pongo",
+       "lv": "ben koyuyorum",
+       "ipa": "yo PONgo"
+      },
+      {
+       "id": "v.12",
+       "es": "meter",
+       "lv": "içine koymak, sokmak",
+       "ipa": "meTER"
+      },
+      {
+       "id": "v.13",
+       "es": "el agua",
+       "lv": "su",
+       "ipa": "el Agua"
+      },
+      {
+       "id": "v.14",
+       "es": "echar",
+       "lv": "dökmek",
+       "ipa": "eÇAR"
+      },
+      {
+       "id": "v.15",
+       "es": "la jarra",
+       "lv": "sürahi",
+       "ipa": "la HArra"
+      },
+      {
+       "id": "v.16",
+       "es": "las jarras",
+       "lv": "sürahiler",
+       "ipa": "las HArras"
+      },
+      {
+       "id": "v.17",
+       "es": "ahora",
+       "lv": "şimdi",
+       "ipa": "aOra"
+      },
+      {
+       "id": "v.18",
+       "es": "junto a",
+       "lv": "yanında, bitişiğinde",
+       "ipa": "HUNto a"
+      },
+      {
+       "id": "v.19",
+       "es": "en",
+       "lv": "-de/-da; üstünde, içinde",
+       "ipa": "en"
+      },
+      {
+       "id": "v.20",
+       "es": "sobre",
+       "lv": "üstünde",
+       "ipa": "SObre"
+      },
+      {
+       "id": "v.21",
+       "es": "a",
+       "lv": "-e/-a (yön)",
+       "ipa": "a"
+      },
+      {
+       "id": "v.22",
+       "es": "la mesa",
+       "lv": "masa",
+       "ipa": "la MEsa"
+      },
+      {
+       "id": "v.23",
+       "es": "el banco",
+       "lv": "bank",
+       "ipa": "el BANko"
+      },
+      {
+       "id": "v.24",
+       "es": "el suelo",
+       "lv": "yer, zemin",
+       "ipa": "el SUElo"
+      },
+      {
+       "id": "v.25",
+       "es": "el cubo",
+       "lv": "kova",
+       "ipa": "el KUbo"
+      },
+      {
+       "id": "v.26",
+       "es": "la mochila",
+       "lv": "okul çantası",
+       "ipa": "la moÇİla"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Dilbilgisi",
+   "groups": [
+    {
+     "title": "*¿adónde?* ve *¿dónde?*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "İspanyolcada isim değişmez. Nereye gidildiğini ve nerede bulunulduğunu edat gösterir: yön için *a*, yer için *en*."
+      }
+     ],
+     "id": "g-ad"
+    },
+    {
+     "title": "Nereye? — *¿adónde?* → *a*",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Eylem yön bildiriyorsa (bir yere gitmek, gelmek, koşmak), *¿adónde?* diye sorulur ve *a* kullanılır (*a* + *el* = *al*)."
+      },
+      {
+       "id": "g2.1",
+       "es": "Voy a la mesa.",
+       "lv": "Masanın yanına gidiyorum."
+      },
+      {
+       "id": "g2.2",
+       "es": "Los niños van al bosque.",
+       "lv": "Çocuklar ormana gidiyor."
+      },
+      {
+       "id": "g2.3",
+       "es": "La granjera va a la cocina.",
+       "lv": "Çiftçi kadın mutfağa gidiyor."
+      }
+     ],
+     "id": "g-a"
+    },
+    {
+     "title": "Nerede? — *¿dónde?* → *en*",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Eylem bulunulan yeri bildiriyorsa *¿dónde?* diye sorulur ve *en* kullanılır. *en* hem “üstünde” hem “içinde” anlamına gelir."
+      },
+      {
+       "id": "g3.1",
+       "es": "La cesta está en el banco.",
+       "lv": "Sepet bankın üstünde duruyor."
+      },
+      {
+       "id": "g3.2",
+       "es": "Las manzanas están en la cesta pequeña.",
+       "lv": "Elmalar küçük sepette."
+      },
+      {
+       "id": "g3.3",
+       "es": "El agua está en la jarra.",
+       "lv": "Su sürahide."
+      }
+     ],
+     "id": "g-en"
+    },
+    {
+     "title": "Koymak, içine koymak, dökmek — yine *en*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "*poner* (koymak), *meter* (içine koymak) ve *echar* (dökmek) fiillerinden sonra İspanyolcada *en* denir ve *¿dónde?* diye sorulur, oysa Türkçede “nereye?” diye sorarız."
+      },
+      {
+       "id": "g4.2",
+       "es": "Pongo la cesta en el banco.",
+       "lv": "Sepeti bankın üstüne koyuyorum."
+      },
+      {
+       "id": "g4.3",
+       "es": "Echo el agua en la jarra.",
+       "lv": "Suyu sürahinin içine döküyorum."
+      },
+      {
+       "id": "g4.4",
+       "es": "Meto los cuadernos en la mochila.",
+       "lv": "Defterleri çantaya koyuyorum."
+      }
+     ],
+     "id": "g-poner"
+    },
+    {
+     "title": "*junto a* ve *sobre*",
+     "items": [
+      {
+       "id": "g5.1",
+       "es": "junto a la mesa",
+       "lv": "masanın yanında"
+      },
+      {
+       "id": "g5.2",
+       "es": "junto al árbol",
+       "lv": "ağacın yanında"
+      },
+      {
+       "id": "g5.3",
+       "es": "sobre el armario",
+       "lv": "dolabın üstünde"
+      },
+      {
+       "id": "g5.4",
+       "lv": "*sobre*, bir şeyin üstte olduğunu açıkça söylemek gerektiğinde kullanılır: *en el armario* “dolabın içinde” anlamına da gelebilir."
+      }
+     ],
+     "id": "g-junto"
+    },
+    {
+     "title": "*¿adónde?* ile fiiller",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "Bu fiiller çoğu zaman yön bildirir: onlardan sonra *a* gelir."
+      },
+      {
+       "id": "g6.1",
+       "es": "ir",
+       "lv": "gitmek"
+      },
+      {
+       "id": "g6.2",
+       "es": "venir",
+       "lv": "gelmek"
+      },
+      {
+       "id": "g6.3",
+       "es": "correr",
+       "lv": "koşmak"
+      },
+      {
+       "id": "g6.4",
+       "es": "volar",
+       "lv": "uçmak"
+      },
+      {
+       "id": "g6.5",
+       "es": "saltar",
+       "lv": "zıplamak, atlamak"
+      },
+      {
+       "id": "g6.6",
+       "es": "subir",
+       "lv": "yukarı çıkmak"
+      }
+     ],
+     "id": "g-virz"
+    },
+    {
+     "title": "*¿dónde?* ile fiiller",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Bu fiiller çoğu zaman yer bildirir: onlardan sonra *en* gelir."
+      },
+      {
+       "id": "g7.1",
+       "es": "estar",
+       "lv": "olmak, bulunmak"
+      },
+      {
+       "id": "g7.2",
+       "es": "trabajar",
+       "lv": "çalışmak"
+      },
+      {
+       "id": "g7.3",
+       "es": "vivir",
+       "lv": "yaşamak"
+      },
+      {
+       "id": "g7.4",
+       "es": "estar sentado",
+       "lv": "oturmak, oturur durumda olmak"
+      },
+      {
+       "id": "g7.5",
+       "es": "jugar",
+       "lv": "oynamak"
+      },
+      {
+       "id": "g7.6",
+       "es": "buscar",
+       "lv": "aramak"
+      }
+     ],
+     "id": "g-vieta"
+    },
+    {
+     "title": "*el agua*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "*agua* dişil bir kelimedir, ama vurgulu a ile başladığı için tekilde önüne *el* gelir (bkz. “Artikeller” sayfası). Çoğulu: *las aguas*."
+      }
+     ],
+     "id": "g-agua"
+    },
+    {
+     "title": "Madde adları",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Madde adları genellikle artikelsiz kullanılır."
+      },
+      {
+       "id": "g9.2",
+       "es": "Bebo leche.",
+       "lv": "Süt içiyorum."
+      },
+      {
+       "id": "g9.3",
+       "es": "En el cubo hay agua.",
+       "lv": "Kovada su var."
+      },
+      {
+       "id": "g9.4",
+       "lv": "Belirli bir miktardan söz ediliyorsa artikel kullanılır."
+      },
+      {
+       "id": "g9.5",
+       "es": "Echo el agua en la jarra.",
+       "lv": "Suyu sürahiye döküyorum."
+      }
+     ],
+     "id": "g-viela"
+    },
+    {
+     "title": "Türkçede *en* + yer",
+     "items": [
+      {
+       "id": "g10.1",
+       "lv": "*en* + yer, Türkçede çoğunlukla -de/-da ekiyle söylenir."
+      },
+      {
+       "id": "g10.2",
+       "es": "en el cubo",
+       "lv": "kovada"
+      },
+      {
+       "id": "g10.3",
+       "es": "en la habitación",
+       "lv": "odada"
+      }
+     ],
+     "id": "g-lok"
+    },
+    {
+     "title": "*poner* ve *llevar*",
+     "items": [
+      {
+       "id": "g11.0",
+       "lv": "*poner* fiilinin “ben” biçimi *pongo* olur, diğer biçimler düzenlidir. *llevar* fiili *cantar* gibi çekilir."
+      },
+      {
+       "id": "g11.1",
+       "es": "yo pongo",
+       "lv": "ben koyuyorum"
+      },
+      {
+       "id": "g11.2",
+       "es": "tú pones",
+       "lv": "sen koyuyorsun"
+      },
+      {
+       "id": "g11.3",
+       "es": "él / ella pone",
+       "lv": "o koyuyor"
+      },
+      {
+       "id": "g11.4",
+       "es": "nosotros ponemos",
+       "lv": "biz koyuyoruz"
+      },
+      {
+       "id": "g11.5",
+       "es": "vosotros ponéis",
+       "lv": "siz koyuyorsunuz"
+      },
+      {
+       "id": "g11.6",
+       "es": "ellos / ellas ponen",
+       "lv": "onlar koyuyor"
+      }
+     ],
+     "id": "g-pongo"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Telaffuz",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "*¿adónde?* kelimesinde vurgulu hece DON hecesidir: aDONde."
+      },
+      {
+       "id": "i.2",
+       "lv": "ll harfleri y gibi okunur: *llevar* (yeBAR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "ch harfleri ç gibi okunur: *echar* (eÇAR), *mochila* (moÇİla)."
+      },
+      {
+       "id": "i.4",
+       "lv": "j harfi h gibi okunur: *jarra* (HArra), *junto* (HUNto)."
+      },
+      {
+       "id": "i.5",
+       "lv": "h harfi okunmaz: *ahora* (aOra)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Alıştırma",
+   "intro": "Nereye? — *a* (*al*), nerede? — *en*. Soruya cevap ver.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "¿Adónde va la niña? (el bosque, el jardín, el prado, el patio) → La niña va al bosque, al jardín, al prado, al patio.",
+       "lv": "soru → cevap"
+      },
+      {
+       "id": "u.2",
+       "es": "¿Dónde juega? (el bosque, el jardín, el prado, el patio) → Juega en el bosque, en el jardín, en el prado, en el patio.",
+       "lv": "soru → cevap"
+      },
+      {
+       "id": "u.3",
+       "es": "¿Adónde va la granjera? (la cocina, la habitación, la sala, el sótano) → La granjera va a la cocina, a la habitación, a la sala, al sótano.",
+       "lv": "soru → cevap"
+      },
+      {
+       "id": "u.4",
+       "es": "¿Dónde trabaja? (la cocina, la habitación, la sala, el sótano) → Trabaja en la cocina, en la habitación, en la sala, en el sótano.",
+       "lv": "soru → cevap"
+      },
+      {
+       "id": "u.5",
+       "es": "¿Dónde pones el plato? (el banco, la silla, la mesa, el alféizar) → Pongo el plato en el banco, en la silla, en la mesa, en el alféizar.",
+       "lv": "soru → cevap"
+      },
+      {
+       "id": "u.6",
+       "es": "¿Dónde está el plato? (el banco, la silla, la mesa, el alféizar) → El plato está en el banco, en la silla, en la mesa, en el alféizar.",
+       "lv": "soru → cevap"
+      },
+      {
+       "id": "u.7",
+       "es": "¿Adónde va el hombre? (esta ventana, aquella mesa, la pared, el árbol) → El hombre va a esta ventana, a aquella mesa, a la pared, al árbol.",
+       "lv": "soru → cevap"
+      },
+      {
+       "id": "u.8",
+       "es": "¿Dónde está el hombre? (esta ventana, aquella mesa, la pared, el árbol) → El hombre está junto a esta ventana, junto a aquella mesa, junto a la pared, junto al árbol.",
+       "lv": "soru → cevap"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Çevir",
+   "intro": "İspanyolca söyle. Cevap daha sonra kartta görünür.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Hademe nereye geliyor?",
+       "es": "¿Adónde viene el conserje?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Odaya geliyor.",
+       "es": "Viene a la habitación."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Nerede çalışıyor?",
+       "es": "¿Dónde trabaja?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Odada çalışıyor.",
+       "es": "Trabaja en la habitación."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Adam bankı pencerenin yanına koyuyor.",
+       "es": "El hombre pone el banco junto a la ventana."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Bank pencerenin yanında duruyor.",
+       "es": "El banco está junto a la ventana."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Çocuklar ormana gidiyor.",
+       "es": "Los niños van al bosque."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Ormanda yemiş topluyorlar.",
+       "es": "Recogen bayas en el bosque.",
+       "also": [
+        "En el bosque recogen bayas."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Ormanda çok yemiş buluyorlar.",
+       "es": "Encuentran muchas bayas en el bosque.",
+       "also": [
+        "En el bosque encuentran muchas bayas."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Anne sepeti dolabın üstüne koyuyor.",
+       "es": "La madre pone la cesta sobre el armario."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Sepet dolabın üstünde duruyor.",
+       "es": "La cesta está sobre el armario."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Öğrenci defterleri çantaya koyuyor.",
+       "es": "El alumno mete los cuadernos en la mochila."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Defterler nerede?",
+       "es": "¿Dónde están los cuadernos?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Defterler şimdi çantada.",
+       "es": "Los cuadernos están ahora en la mochila.",
+       "also": [
+        "Ahora los cuadernos están en la mochila."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Öğretmen nereye gidiyor?",
+       "es": "¿Adónde va el profesor?"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Sınıfa gidiyor.",
+       "es": "Va al aula.",
+       "also": [
+        "Va a clase."
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Öğretmen nerede oturuyor?",
+       "es": "¿Dónde está sentado el profesor?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Öğretmen sınıfta oturuyor.",
+       "es": "El profesor está sentado en el aula."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

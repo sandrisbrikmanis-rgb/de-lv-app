@@ -1,0 +1,557 @@
+{
+ "id": "lesson9",
+ "title": "Ders 9",
+ "subtitle": "Birden fazla eşya, este / aquel, tekil ve çoğul",
+ "intro": "Dokuzuncu ders: isimlerin çoğulu, este ve aquel işaret zamirleri, alıştırmalar ve çeviri.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Diyaloglar / cümleler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Aquí hay varios cuadernos.",
+       "lv": "Burada birkaç defter var."
+      },
+      {
+       "id": "d.2",
+       "es": "Allí hay varios lápices.",
+       "lv": "Orada birkaç kurşun kalem var."
+      },
+      {
+       "id": "d.3",
+       "es": "Cojo un cuaderno.",
+       "lv": "Bir defter alıyorum."
+      },
+      {
+       "id": "d.4",
+       "es": "Abro el cuaderno.",
+       "lv": "Defteri açıyorum."
+      },
+      {
+       "id": "d.5",
+       "es": "Cojo también un lápiz.",
+       "lv": "Bir kurşun kalem de alıyorum."
+      },
+      {
+       "id": "d.6",
+       "es": "Le saco punta al lápiz.",
+       "lv": "Kurşun kalemin ucunu açıyorum."
+      },
+      {
+       "id": "d.7",
+       "es": "Me siento y escribo despacio.",
+       "lv": "Yerime oturuyorum ve yavaş yazıyorum."
+      },
+      {
+       "id": "d.8",
+       "es": "Escribo rápido.",
+       "lv": "Hızlı yazıyorum."
+      },
+      {
+       "id": "d.9",
+       "es": "Ya no escribo.",
+       "lv": "Artık yazmıyorum."
+      },
+      {
+       "id": "d.10",
+       "es": "Cierro el cuaderno.",
+       "lv": "Defteri kapatıyorum."
+      },
+      {
+       "id": "d.11",
+       "es": "Dejo el lápiz.",
+       "lv": "Kurşun kalemi bırakıyorum."
+      },
+      {
+       "id": "d.12",
+       "es": "Estoy sentado tranquilamente.",
+       "lv": "Sakin sakin oturuyorum."
+      },
+      {
+       "id": "d.13",
+       "es": "Esta carta es larga.",
+       "lv": "Bu mektup uzun."
+      },
+      {
+       "id": "d.14",
+       "es": "Este libro es grueso.",
+       "lv": "Bu kitap kalın."
+      },
+      {
+       "id": "d.15",
+       "es": "Este cuenco está limpio.",
+       "lv": "Bu kâse temiz."
+      },
+      {
+       "id": "d.16",
+       "es": "Estas cartas son largas.",
+       "lv": "Bu mektuplar uzun."
+      },
+      {
+       "id": "d.17",
+       "es": "Aquella carta es corta.",
+       "lv": "O mektup kısa."
+      },
+      {
+       "id": "d.18",
+       "es": "Aquel libro es fino.",
+       "lv": "O kitap ince."
+      },
+      {
+       "id": "d.19",
+       "es": "Aquel cuenco está sucio.",
+       "lv": "O kâse kirli."
+      },
+      {
+       "id": "d.20",
+       "es": "Aquellas cartas son cortas.",
+       "lv": "O mektuplar kısa."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Kelimeler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "varios, varias",
+       "lv": "birkaç, çeşitli",
+       "ipa": "BAryos, BAryas"
+      },
+      {
+       "id": "v.2",
+       "es": "también",
+       "lv": "de, da",
+       "ipa": "tamBYEN"
+      },
+      {
+       "id": "v.3",
+       "es": "despacio",
+       "lv": "yavaş",
+       "ipa": "desPAthyo"
+      },
+      {
+       "id": "v.4",
+       "es": "rápido",
+       "lv": "hızlı",
+       "ipa": "RRApido"
+      },
+      {
+       "id": "v.5",
+       "es": "más",
+       "lv": "daha, daha çok",
+       "ipa": "mas"
+      },
+      {
+       "id": "v.6",
+       "es": "ya no",
+       "lv": "artık değil, artık … -me/-ma",
+       "ipa": "ya no"
+      },
+      {
+       "id": "v.7",
+       "es": "cerrar",
+       "lv": "kapatmak",
+       "ipa": "theRRAR"
+      },
+      {
+       "id": "v.8",
+       "es": "cierro",
+       "lv": "kapatıyorum",
+       "ipa": "THYErro"
+      },
+      {
+       "id": "v.9",
+       "es": "tranquilamente",
+       "lv": "sakince",
+       "ipa": "trankilaMENte"
+      },
+      {
+       "id": "v.10",
+       "es": "este, esta",
+       "lv": "bu",
+       "ipa": "ESte, ESta"
+      },
+      {
+       "id": "v.11",
+       "es": "aquel, aquella",
+       "lv": "o (uzaktaki)",
+       "ipa": "aKEL, aKEya"
+      },
+      {
+       "id": "v.12",
+       "es": "la carta",
+       "lv": "mektup",
+       "ipa": "la KARta"
+      },
+      {
+       "id": "v.13",
+       "es": "las cartas",
+       "lv": "mektuplar",
+       "ipa": "las KARtas"
+      },
+      {
+       "id": "v.14",
+       "es": "largo",
+       "lv": "uzun",
+       "ipa": "LARgo"
+      },
+      {
+       "id": "v.15",
+       "es": "corto",
+       "lv": "kısa",
+       "ipa": "KORto"
+      },
+      {
+       "id": "v.16",
+       "es": "limpio",
+       "lv": "temiz",
+       "ipa": "LİMpyo"
+      },
+      {
+       "id": "v.17",
+       "es": "sucio",
+       "lv": "kirli",
+       "ipa": "SUthyo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Dilbilgisi",
+   "groups": [
+    {
+     "title": "İşaret zamirleri",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "*este* (bu) yakındakini, *aquel* (o) daha uzaktakini gösterir. Cinsiyet ve sayı bakımından isme uyarlar. Bir de *ese* (şu) vardır; dinleyene yakın olanı gösterir."
+      },
+      {
+       "id": "g1.2",
+       "es": "este, esta, estos, estas",
+       "lv": "bu (tekil: eril, dişil), bu (çoğul: eril, dişil)"
+      },
+      {
+       "id": "g1.3",
+       "es": "aquel, aquella, aquellos, aquellas",
+       "lv": "o (tekil: eril, dişil), o (çoğul: eril, dişil)"
+      }
+     ]
+    },
+    {
+     "title": "Tekil",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "este lápiz",
+       "lv": "bu kurşun kalem"
+      },
+      {
+       "id": "g2.2",
+       "es": "aquella goma de borrar",
+       "lv": "o silgi"
+      },
+      {
+       "id": "g2.3",
+       "es": "este cuaderno",
+       "lv": "bu defter"
+      },
+      {
+       "id": "g2.4",
+       "lv": "İspanyolcada nesne durumunda da biçimler aynıdır: *Cojo este lápiz.*"
+      }
+     ],
+     "id": "g-vsk"
+    },
+    {
+     "title": "Çoğul",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "estos lápices",
+       "lv": "bu kurşun kalemler"
+      },
+      {
+       "id": "g3.2",
+       "es": "aquellas gomas de borrar",
+       "lv": "o silgiler"
+      },
+      {
+       "id": "g3.3",
+       "es": "estos cuadernos",
+       "lv": "bu defterler"
+      }
+     ]
+    },
+    {
+     "title": "Artikel kullanılmaz",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "İsmin önünde bir işaret kelimesi veya sayı varsa artikel kullanılmaz. İstisna: *todos*, *todas* kelimelerinden sonra artikel kullanılır."
+      },
+      {
+       "id": "g4.2",
+       "es": "muchos cuadernos, varios niños, algunos libros",
+       "lv": "birçok defter, birkaç çocuk, bazı kitaplar"
+      },
+      {
+       "id": "g4.3",
+       "es": "este alumno, aquella alumna, esta ventana, aquellos cuchillos",
+       "lv": "bu öğrenci, o kız öğrenci, bu pencere, o bıçaklar"
+      },
+      {
+       "id": "g4.4",
+       "es": "todos los lápices",
+       "lv": "bütün kurşun kalemler"
+      }
+     ]
+    },
+    {
+     "title": "*cerrar* — kapatmak",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "Vurgulu hecede e yerine ie gelir, tıpkı *sentarse* fiilinde olduğu gibi."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo cierro",
+       "lv": "kapatıyorum"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú cierras",
+       "lv": "sen kapatıyorsun"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella cierra",
+       "lv": "o kapatıyor"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros cerramos",
+       "lv": "biz kapatıyoruz"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros cerráis",
+       "lv": "siz kapatıyorsunuz"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas cierran",
+       "lv": "onlar kapatıyor"
+      }
+     ],
+     "id": "g-cerrar"
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Alıştırma",
+   "intro": "Cümleyi değiştir: 1) o, 2) biz, 3) isim çoğul.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "Cojo un cuaderno. → Coge un cuaderno. → Cogemos un cuaderno. → Cojo cuadernos.",
+       "lv": "ben → o → biz → çoğul isim"
+      },
+      {
+       "id": "u.2",
+       "es": "Abro el cuaderno. → Abre el cuaderno. → Abrimos el cuaderno. → Abro los cuadernos.",
+       "lv": "ben → o → biz → çoğul isim"
+      },
+      {
+       "id": "u.3",
+       "es": "Cojo también un lápiz. → Coge también un lápiz. → Cogemos también un lápiz. → Cojo también lápices.",
+       "lv": "ben → o → biz → çoğul isim"
+      },
+      {
+       "id": "u.4",
+       "es": "Le saco punta al lápiz. → Le saca punta al lápiz. → Le sacamos punta al lápiz. → Les saco punta a los lápices.",
+       "lv": "ben → o → biz → çoğul isim"
+      },
+      {
+       "id": "u.5",
+       "es": "Me siento y escribo despacio. → Se sienta y escribe despacio. → Nos sentamos y escribimos despacio. → Me siento y escribo despacio.",
+       "lv": "ben → o → biz → çoğul isim"
+      },
+      {
+       "id": "u.6",
+       "es": "Escribo rápido. → Escribe rápido. → Escribimos rápido. → Escribo rápido.",
+       "lv": "ben → o → biz → çoğul isim"
+      },
+      {
+       "id": "u.7",
+       "es": "Cierro el cuaderno. → Cierra el cuaderno. → Cerramos el cuaderno. → Cierro los cuadernos.",
+       "lv": "ben → o → biz → çoğul isim"
+      },
+      {
+       "id": "u.8",
+       "es": "Dejo el lápiz. → Deja el lápiz. → Dejamos el lápiz. → Dejo los lápices.",
+       "lv": "ben → o → biz → çoğul isim"
+      },
+      {
+       "id": "u.9",
+       "es": "Estoy sentado tranquilamente. → Está sentado tranquilamente. → Estamos sentados tranquilamente. → Estoy sentado tranquilamente.",
+       "lv": "ben → o → biz → çoğul isim"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Çevir",
+   "intro": "İspanyolca söyle. Cevap daha sonra kartta görünür.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kız yerine oturuyor ve bir mektup yazıyor.",
+       "es": "La niña se sienta y escribe una carta."
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Mektup kısa mı?",
+       "es": "¿Es corta la carta?",
+       "also": [
+        "¿La carta es corta?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Hayır, mektup kısa değil, uzun.",
+       "es": "No, la carta no es corta, es larga."
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Ne yapıyorsunuz?",
+       "es": "¿Qué hacéis?",
+       "also": [
+        "¿Qué hacen ustedes?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Oturuyoruz ve okuyoruz.",
+       "es": "Estamos sentados y leemos."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Pablo, otur ve oku!",
+       "es": "Pablo, ¡siéntate y lee!"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Öğretmenim, oturun ve okuyun!",
+       "es": "Señor profesor, ¡siéntese y lea!"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Çocuklar nasıl yazıyor?",
+       "es": "¿Cómo escriben los niños?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Hızlı mı yoksa yavaş mı yazıyorlar?",
+       "es": "¿Escriben rápido o despacio?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Çok yavaş yazıyorlar.",
+       "es": "Escriben muy despacio."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Bu tabak nasıl?",
+       "es": "¿Cómo está este plato?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Bu tabak temiz değil, kirli.",
+       "es": "Este plato no está limpio, está sucio."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Mektuplar uzun mu yoksa kısa mı?",
+       "es": "¿Las cartas son largas o cortas?",
+       "also": [
+        "¿Son largas o cortas las cartas?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Ana, bu kurşun kalemin ucunu aç!",
+       "es": "Ana, ¡sácale punta a este lápiz!"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Öğretmenim, lütfen bu kurşun kalemin ucunu açın!",
+       "es": "Señor profesor, ¡sáquele punta a este lápiz, por favor!"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "O kurşun kalemi bırak!",
+       "es": "¡Deja aquel lápiz!"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Pencereyi kapat!",
+       "es": "¡Cierra la ventana!"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Kız sonunda ne yapıyor?",
+       "es": "¿Qué hace la niña por fin?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Pencereyi kapatıyor ve dışarı çıkıyor.",
+       "es": "Cierra la ventana y sale.",
+       "also": [
+        "Ella cierra la ventana y sale."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

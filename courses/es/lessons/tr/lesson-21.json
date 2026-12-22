@@ -1,0 +1,794 @@
+{
+ "id": "lesson21",
+ "title": "Ders 21",
+ "subtitle": "¿de dónde? / ¿adónde? / ¿dónde?, de / desde / con",
+ "intro": "Yirmi birinci ders: ¿de dónde? (nereden?), ¿adónde? ve ¿dónde?, de, desde ve con edatları.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Metin / Okuma",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Los leñadores trabajan en el granero.",
+       "lv": "Oduncular ambarda çalışıyor."
+      },
+      {
+       "id": "d.2",
+       "es": "Sierran y parten leña.",
+       "lv": "Odun kesiyorlar ve yarıyorlar."
+      },
+      {
+       "id": "d.3",
+       "es": "Tienen sierras y hachas.",
+       "lv": "Testereleri ve baltaları var."
+      },
+      {
+       "id": "d.4",
+       "es": "Dos hombres sierran con una sierra; un hombre parte la leña con un hacha.",
+       "lv": "İki adam bir testereyle odun kesiyor; bir adam baltayla odun yarıyor."
+      },
+      {
+       "id": "d.5",
+       "es": "El padre está en el campo.",
+       "lv": "Baba tarlada."
+      },
+      {
+       "id": "d.6",
+       "es": "Viene del campo.",
+       "lv": "Tarladan geliyor."
+      },
+      {
+       "id": "d.7",
+       "es": "Tiene un hacha en la mano.",
+       "lv": "Elinde bir balta var."
+      },
+      {
+       "id": "d.8",
+       "es": "Quiere ir al granero.",
+       "lv": "Ambara gitmek istiyor."
+      },
+      {
+       "id": "d.9",
+       "es": "Quiere ayudar a los leñadores.",
+       "lv": "Odunculara yardım etmek istiyor."
+      },
+      {
+       "id": "d.10",
+       "es": "Un hombre baja de la montaña.",
+       "lv": "Bir adam dağdan iniyor."
+      },
+      {
+       "id": "d.11",
+       "es": "Cruza el puente y llega al patio.",
+       "lv": "Köprüden geçiyor ve avluya varıyor."
+      },
+      {
+       "id": "d.12",
+       "es": "Quiere hablar con el padre.",
+       "lv": "Babayla konuşmak istiyor."
+      },
+      {
+       "id": "d.13",
+       "es": "La madre sale de casa.",
+       "lv": "Anne evden çıkıyor."
+      },
+      {
+       "id": "d.14",
+       "es": "Va al patio y llama al padre.",
+       "lv": "Avluya gidiyor ve babayı çağırıyor."
+      },
+      {
+       "id": "d.15",
+       "es": "El padre sale del granero.",
+       "lv": "Baba ambardan çıkıyor."
+      },
+      {
+       "id": "d.16",
+       "es": "Saluda al hombre y entra con él en la habitación.",
+       "lv": "Adama selam veriyor ve onunla birlikte odaya giriyor."
+      },
+      {
+       "id": "d.17",
+       "es": "La granjera sale de la cocina.",
+       "lv": "Çiftçi kadın mutfaktan çıkıyor."
+      },
+      {
+       "id": "d.18",
+       "es": "Tiene que ir a buscar leche.",
+       "lv": "Süt getirmesi gerek."
+      },
+      {
+       "id": "d.19",
+       "es": "Corre al sótano.",
+       "lv": "Bodruma koşuyor."
+      },
+      {
+       "id": "d.20",
+       "es": "Coge la leche.",
+       "lv": "Sütü alıyor."
+      },
+      {
+       "id": "d.21",
+       "es": "Sube del sótano con un cubo.",
+       "lv": "Bir kovayla bodrumdan yukarı çıkıyor."
+      },
+      {
+       "id": "d.22",
+       "es": "Vuelve a la cocina.",
+       "lv": "Mutfağa geri dönüyor."
+      },
+      {
+       "id": "d.23",
+       "es": "Trabaja con aplicación en la cocina.",
+       "lv": "Mutfakta gayretle çalışıyor."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Kelimeler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "el leñador",
+       "lv": "oduncu",
+       "ipa": "el lenyaDOR"
+      },
+      {
+       "id": "v.2",
+       "es": "serrar",
+       "lv": "testereyle kesmek",
+       "ipa": "seRRAR"
+      },
+      {
+       "id": "v.3",
+       "es": "partir leña",
+       "lv": "odun yarmak",
+       "ipa": "parTİR LEnya"
+      },
+      {
+       "id": "v.4",
+       "es": "el hacha",
+       "lv": "balta",
+       "ipa": "el Aça"
+      },
+      {
+       "id": "v.5",
+       "es": "de",
+       "lv": "no",
+       "ipa": "de"
+      },
+      {
+       "id": "v.6",
+       "es": "desde",
+       "lv": "-den/-dan (bir yerden)",
+       "ipa": "DESde"
+      },
+      {
+       "id": "v.7",
+       "es": "con",
+       "lv": "ile",
+       "ipa": "kon"
+      },
+      {
+       "id": "v.8",
+       "es": "ayudar",
+       "lv": "yardım etmek",
+       "ipa": "ayuDAR"
+      },
+      {
+       "id": "v.9",
+       "es": "salir de",
+       "lv": "-den çıkmak, dışarı çıkmak",
+       "ipa": "saLİR de"
+      },
+      {
+       "id": "v.10",
+       "es": "yo salgo",
+       "lv": "ben çıkıyorum",
+       "ipa": "yo SALgo"
+      },
+      {
+       "id": "v.11",
+       "es": "tú sales",
+       "lv": "sen çıkıyorsun",
+       "ipa": "tu SAles"
+      },
+      {
+       "id": "v.12",
+       "es": "él sale",
+       "lv": "o (erkek) çıkıyor",
+       "ipa": "el SAle"
+      },
+      {
+       "id": "v.13",
+       "es": "bajar de",
+       "lv": "-den aşağı inmek",
+       "ipa": "baHAR de"
+      },
+      {
+       "id": "v.14",
+       "es": "llamar",
+       "lv": "çağırmak",
+       "ipa": "yaMAR"
+      },
+      {
+       "id": "v.15",
+       "es": "ir a buscar",
+       "lv": "gidip getirmek",
+       "ipa": "ir a busKAR"
+      },
+      {
+       "id": "v.16",
+       "es": "correr",
+       "lv": "koşmak, acele etmek",
+       "ipa": "koRRER"
+      },
+      {
+       "id": "v.17",
+       "es": "volver",
+       "lv": "geri dönmek",
+       "ipa": "bolBER"
+      },
+      {
+       "id": "v.18",
+       "es": "encontrar",
+       "lv": "bulmak",
+       "ipa": "enkonTRAR"
+      },
+      {
+       "id": "v.19",
+       "es": "ver",
+       "lv": "görmek",
+       "ipa": "ber"
+      },
+      {
+       "id": "v.20",
+       "es": "tú ves",
+       "lv": "sen görüyorsun",
+       "ipa": "tu bes"
+      },
+      {
+       "id": "v.21",
+       "es": "él ve",
+       "lv": "o (erkek) görüyor",
+       "ipa": "el be"
+      },
+      {
+       "id": "v.22",
+       "es": "con aplicación",
+       "lv": "gayretle",
+       "ipa": "kon aplikaTHYON"
+      },
+      {
+       "id": "v.23",
+       "es": "el granero",
+       "lv": "ambar",
+       "ipa": "el graNEro"
+      },
+      {
+       "id": "v.24",
+       "es": "el campo",
+       "lv": "tarla",
+       "ipa": "el KAMpo"
+      },
+      {
+       "id": "v.25",
+       "es": "la montaña",
+       "lv": "dağ",
+       "ipa": "la monTAnya"
+      },
+      {
+       "id": "v.26",
+       "es": "el puente",
+       "lv": "köprü",
+       "ipa": "el PUENte"
+      },
+      {
+       "id": "v.27",
+       "es": "el patio",
+       "lv": "avlu",
+       "ipa": "el PAtyo"
+      },
+      {
+       "id": "v.28",
+       "es": "el sótano",
+       "lv": "bodrum",
+       "ipa": "el SOtano"
+      },
+      {
+       "id": "v.29",
+       "es": "la cocina",
+       "lv": "mutfak",
+       "ipa": "la koTHİna"
+      },
+      {
+       "id": "v.30",
+       "es": "la leche",
+       "lv": "süt",
+       "ipa": "la LEçe"
+      },
+      {
+       "id": "v.31",
+       "es": "el cubo",
+       "lv": "kova",
+       "ipa": "el KUbo"
+      },
+      {
+       "id": "v.32",
+       "es": "la sierra",
+       "lv": "testere",
+       "ipa": "la SYErra"
+      },
+      {
+       "id": "v.33",
+       "es": "llegar",
+       "lv": "varmak, ulaşmak",
+       "ipa": "yeGAR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Dilbilgisi",
+   "groups": [
+    {
+     "title": "*de*, *desde*, *con*",
+     "items": [
+      {
+       "id": "g1.1",
+       "es": "de",
+       "lv": "-den/-dan"
+      },
+      {
+       "id": "g1.2",
+       "es": "desde",
+       "lv": "-den/-dan (bir yerden); -den beri"
+      },
+      {
+       "id": "g1.3",
+       "es": "con",
+       "lv": "ile"
+      },
+      {
+       "id": "g1.4",
+       "es": "con el hombre",
+       "lv": "adamla"
+      },
+      {
+       "id": "g1.5",
+       "es": "del campo",
+       "lv": "tarladan"
+      },
+      {
+       "id": "g1.6",
+       "es": "de la cocina",
+       "lv": "mutfaktan"
+      },
+      {
+       "id": "g1.7",
+       "lv": "Edattan sonra isim değişmez. *de* + *el* = *del* (19. ve 20. ders)."
+      }
+     ],
+     "id": "g-de"
+    },
+    {
+     "title": "Nereden? — *¿de dónde?*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Almancada “-den/-dan” için iki kelime vardır (aus ve von), İspanyolcada tek kelime yeter — *de*. Hareketin nasıl olduğunu fiil gösterir: *salir de* — -den çıkmak, *sacar de* — içinden çıkarmak, *bajar de* — -den aşağı inmek, *quitar de* — üstünden almak."
+      },
+      {
+       "id": "g2.2",
+       "es": "La granjera está en la cocina.",
+       "lv": "Çiftçi kadın mutfakta."
+      },
+      {
+       "id": "g2.3",
+       "es": "¿De dónde sale?",
+       "lv": "Nereden çıkıyor?"
+      },
+      {
+       "id": "g2.4",
+       "es": "Sale de la cocina.",
+       "lv": "Mutfaktan çıkıyor."
+      },
+      {
+       "id": "g2.5",
+       "es": "El libro está en el armario.",
+       "lv": "Kitap dolapta."
+      },
+      {
+       "id": "g2.6",
+       "es": "Saco el libro del armario.",
+       "lv": "Kitabı dolaptan çıkarıyorum."
+      },
+      {
+       "id": "g2.7",
+       "es": "El niño está en el tejado.",
+       "lv": "Erkek çocuk çatıda."
+      },
+      {
+       "id": "g2.8",
+       "es": "Baja del tejado.",
+       "lv": "Çatıdan iniyor."
+      },
+      {
+       "id": "g2.9",
+       "es": "Quito el libro del armario.",
+       "lv": "Kitabı dolabın üstünden alıyorum."
+      }
+     ],
+     "id": "g-dedonde"
+    },
+    {
+     "title": "*¿de dónde?* / *¿adónde?* / *¿dónde?*",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "¿De dónde viene? — Viene del campo.",
+       "lv": "Nereden geliyor? — Tarladan geliyor."
+      },
+      {
+       "id": "g3.2",
+       "es": "¿Adónde va? — Va al granero.",
+       "lv": "Nereye gidiyor? — Ambara gidiyor."
+      },
+      {
+       "id": "g3.3",
+       "es": "¿Dónde trabaja? — Trabaja en el granero.",
+       "lv": "Nerede çalışıyor? — Ambarda çalışıyor."
+      }
+     ],
+     "id": "g-trisj"
+    },
+    {
+     "title": "Birinin yanından — *de casa de*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Birinin yanından (evinden) geliniyorsa İspanyolcada *de casa de* denir: *Venimos de casa del amigo.* — Arkadaşın yanından geliyoruz."
+      }
+     ],
+     "id": "g-casade"
+    },
+    {
+     "title": "Malzeme",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Bir şeyin yapıldığı malzeme *de* ile söylenir (20. ders)."
+      },
+      {
+       "id": "g5.2",
+       "es": "Las puertas son de madera.",
+       "lv": "Kapılar ahşaptan."
+      },
+      {
+       "id": "g5.3",
+       "es": "Las ventanas son de vidrio.",
+       "lv": "Pencereler camdan."
+      },
+      {
+       "id": "g5.4",
+       "es": "Las almohadas son de plumas.",
+       "lv": "Yastıklar kuş tüyünden."
+      },
+      {
+       "id": "g5.5",
+       "es": "Con la lana se hace ropa.",
+       "lv": "Yünden giysi yapılır."
+      }
+     ],
+     "id": "g-mat"
+    },
+    {
+     "title": "*volver* ve *volver a*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*volver* “geri dönmek” demektir. *volver a* + mastar “bir şeyi tekrar yapmak” demektir (17. ders)."
+      },
+      {
+       "id": "g6.2",
+       "es": "Vuelve a la cocina.",
+       "lv": "Mutfağa geri dönüyor."
+      },
+      {
+       "id": "g6.3",
+       "es": "Vuelve a trabajar.",
+       "lv": "O (kadın) tekrar çalışıyor."
+      }
+     ],
+     "id": "g-volver"
+    },
+    {
+     "title": "*salir* — çıkmak",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "*salir* fiilinin “ben” biçimi *salgo* olur, diğer biçimler düzenlidir (*vivir* gibi)."
+      },
+      {
+       "id": "g7.1",
+       "es": "yo salgo",
+       "lv": "ben çıkıyorum"
+      },
+      {
+       "id": "g7.2",
+       "es": "tú sales",
+       "lv": "sen çıkıyorsun"
+      },
+      {
+       "id": "g7.3",
+       "es": "él / ella sale",
+       "lv": "o çıkıyor"
+      },
+      {
+       "id": "g7.4",
+       "es": "nosotros salimos",
+       "lv": "biz çıkıyoruz"
+      },
+      {
+       "id": "g7.5",
+       "es": "vosotros salís",
+       "lv": "siz çıkıyorsunuz"
+      },
+      {
+       "id": "g7.6",
+       "es": "ellos / ellas salen",
+       "lv": "onlar çıkıyor"
+      }
+     ],
+     "id": "g-salir"
+    },
+    {
+     "title": "*el hacha*, *un hacha*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "*hacha* dişil bir kelimedir, ama *el agua* gibi tekilde *el hacha*, *un hacha* denir. Çoğulu: *las hachas*."
+      }
+     ],
+     "id": "g-hacha"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Telaffuz",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "h harfi okunmaz, ama ch harfleri ç gibi okunur: *hacha* (Aça)."
+      },
+      {
+       "id": "i.2",
+       "lv": "ñ, ny gibi okunur: *leñador* (lenyaDOR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "ll harfleri y gibi okunur: *llegar* (yeGAR), *llamar* (yaMAR)."
+      },
+      {
+       "id": "i.4",
+       "lv": "rr harfleri dil birkaç kez titretilerek okunur: *serrar* (seRRAR), *correr* (koRRER)."
+      },
+      {
+       "id": "i.5",
+       "lv": "j harfi h gibi okunur: *bajar* (baHAR)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Alıştırma",
+   "intro": "Okuma metnine göre cevap ver.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "¿De dónde viene el padre? → El padre viene del campo.",
+       "lv": "soru → cevap"
+      },
+      {
+       "id": "u.2",
+       "es": "¿Adónde quiere ir? → Quiere ir al granero.",
+       "lv": "soru → cevap"
+      },
+      {
+       "id": "u.3",
+       "es": "¿Dónde habla con los leñadores? → Habla con los leñadores en el granero.",
+       "lv": "soru → cevap"
+      },
+      {
+       "id": "u.4",
+       "es": "¿De dónde baja el hombre? → El hombre baja de la montaña.",
+       "lv": "soru → cevap"
+      },
+      {
+       "id": "u.5",
+       "es": "¿Adónde llega? → Llega al patio.",
+       "lv": "soru → cevap"
+      },
+      {
+       "id": "u.6",
+       "es": "¿Dónde encuentra al padre? → Encuentra al padre en el patio.",
+       "lv": "soru → cevap"
+      },
+      {
+       "id": "u.7",
+       "es": "¿De dónde sale la madre? → La madre sale de casa.",
+       "lv": "soru → cevap"
+      },
+      {
+       "id": "u.8",
+       "es": "¿Adónde va? → Va al patio.",
+       "lv": "soru → cevap"
+      },
+      {
+       "id": "u.9",
+       "es": "¿Dónde ve al hombre? → Ve al hombre en el patio.",
+       "lv": "soru → cevap"
+      },
+      {
+       "id": "u.10",
+       "es": "¿De dónde sale la granjera? → La granjera sale de la cocina.",
+       "lv": "soru → cevap"
+      },
+      {
+       "id": "u.11",
+       "es": "¿Adónde corre? → Corre al sótano.",
+       "lv": "soru → cevap"
+      },
+      {
+       "id": "u.12",
+       "es": "¿Dónde hay un cubo con leche? → Hay un cubo con leche en el sótano.",
+       "lv": "soru → cevap"
+      },
+      {
+       "id": "u.13",
+       "es": "¿De dónde sube? → Sube del sótano.",
+       "lv": "soru → cevap"
+      },
+      {
+       "id": "u.14",
+       "es": "¿Adónde vuelve? → Vuelve a la cocina.",
+       "lv": "soru → cevap"
+      },
+      {
+       "id": "u.15",
+       "es": "¿Dónde trabaja con aplicación? → Trabaja con aplicación en la cocina.",
+       "lv": "soru → cevap"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Çevir",
+   "intro": "İspanyolca söyle. Cevap daha sonra kartta görünür.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Bütün defterler çantada.",
+       "es": "Todos los cuadernos están en la mochila."
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Defterleri çantadan çıkarıyorum.",
+       "es": "Saco los cuadernos de la mochila."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Saati cebimden çıkarıyorum.",
+       "es": "Saco el reloj del bolsillo."
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Bodrumda bir kova süt duruyor.",
+       "es": "Hay un cubo con leche en el sótano.",
+       "also": [
+        "El cubo con leche está en el sótano."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Kovayı bodrumdan çıkarıyorum.",
+       "es": "Saco el cubo del sótano.",
+       "also": [
+        "Subo el cubo del sótano."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Şapkayı başımdan çıkarıyorum.",
+       "es": "Me quito el gorro de la cabeza.",
+       "also": [
+        "Me quito el gorro."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Resim duvarda asılı.",
+       "es": "El cuadro está en la pared.",
+       "also": [
+        "El cuadro cuelga de la pared."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Baba resmi duvardan indiriyor.",
+       "es": "El padre quita el cuadro de la pared."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Notalar piyanonun üstünde duruyor.",
+       "es": "Las partituras están sobre el piano.",
+       "also": [
+        "Las partituras están en el piano."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Notaları piyanonun üstünden alıyorum.",
+       "es": "Quito las partituras del piano."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Arkadaşın yanından geliyoruz.",
+       "es": "Venimos de casa del amigo."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Kız arkadaşın yanından geliyoruz.",
+       "es": "Venimos de casa de la amiga."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Öğretmenin yanından geliyoruz.",
+       "es": "Venimos de casa del profesor."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Herkes arkadaşın yanından, kız arkadaşın yanından, öğretmenin yanından geliyor.",
+       "es": "Todos vienen de casa del amigo, de la amiga y del profesor."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

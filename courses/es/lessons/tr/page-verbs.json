@@ -1,0 +1,516 @@
+{
+ "id": "pageVerbs",
+ "title": "Fiillerin temelleri",
+ "subtitle": "-ar, -er, -ir; 1. ve 2. dersin fiilleri",
+ "intro": "1. ve 2. dersin fiilleri ve şimdiki zaman biçimleri.",
+ "sections": [
+  {
+   "key": "grupas",
+   "title": "Üç grup",
+   "groups": [
+    {
+     "title": "Ekler",
+     "items": [
+      {
+       "id": "r.0",
+       "lv": "İspanyolca fiilin mastarı -ar, -er veya -ir ile biter. Şimdiki zamanda bu ek, işi yapan kişiye göre değişir."
+      },
+      {
+       "id": "r.1",
+       "es": "cant- + -o, -as, -a, -amos, -áis, -an",
+       "lv": "cantar — şarkı söylemek",
+       "rule": "-ar"
+      },
+      {
+       "id": "r.2",
+       "es": "respond- + -o, -es, -e, -emos, -éis, -en",
+       "lv": "responder — cevap vermek",
+       "rule": "-er"
+      },
+      {
+       "id": "r.3",
+       "es": "viv- + -o, -es, -e, -imos, -ís, -en",
+       "lv": "vivir — yaşamak",
+       "rule": "-ir"
+      },
+      {
+       "id": "r.4",
+       "lv": "Sık kullanılan bazı fiillerin biçimleri düzensizdir: *venir*, *ir*, *estar*, *hacer*, *jugar*. Bunlar ezberlenmelidir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l1",
+   "title": "1. dersin fiilleri",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v1.1",
+       "es": "venir",
+       "lv": "gelmek"
+      },
+      {
+       "id": "v1.2",
+       "es": "ir",
+       "lv": "gitmek"
+      },
+      {
+       "id": "v1.3",
+       "es": "estar de pie",
+       "lv": "durmak, ayakta durmak"
+      },
+      {
+       "id": "v1.4",
+       "es": "cantar",
+       "lv": "şarkı söylemek"
+      }
+     ]
+    },
+    {
+     "title": "*venir*",
+     "items": [
+      {
+       "id": "venir.1",
+       "es": "yo vengo",
+       "lv": "ben geliyorum"
+      },
+      {
+       "id": "venir.2",
+       "es": "tú vienes",
+       "lv": "sen geliyorsun"
+      },
+      {
+       "id": "venir.3",
+       "es": "él / ella viene",
+       "lv": "o geliyor"
+      },
+      {
+       "id": "venir.4",
+       "es": "nosotros venimos",
+       "lv": "biz geliyoruz"
+      },
+      {
+       "id": "venir.5",
+       "es": "vosotros venís",
+       "lv": "siz geliyorsunuz"
+      },
+      {
+       "id": "venir.6",
+       "es": "ellos / ellas vienen",
+       "lv": "onlar geliyor"
+      }
+     ],
+     "id": "g-venir"
+    },
+    {
+     "title": "*ir*",
+     "items": [
+      {
+       "id": "ir.1",
+       "es": "yo voy",
+       "lv": "ben gidiyorum"
+      },
+      {
+       "id": "ir.2",
+       "es": "tú vas",
+       "lv": "sen gidiyorsun"
+      },
+      {
+       "id": "ir.3",
+       "es": "él / ella va",
+       "lv": "o gidiyor"
+      },
+      {
+       "id": "ir.4",
+       "es": "nosotros vamos",
+       "lv": "biz gidiyoruz"
+      },
+      {
+       "id": "ir.5",
+       "es": "vosotros vais",
+       "lv": "siz gidiyorsunuz"
+      },
+      {
+       "id": "ir.6",
+       "es": "ellos / ellas van",
+       "lv": "onlar gidiyor"
+      }
+     ],
+     "id": "g-ir"
+    },
+    {
+     "title": "*estar de pie*",
+     "items": [
+      {
+       "id": "estar.1",
+       "es": "yo estoy de pie",
+       "lv": "ben ayakta duruyorum"
+      },
+      {
+       "id": "estar.2",
+       "es": "tú estás de pie",
+       "lv": "sen ayakta duruyorsun"
+      },
+      {
+       "id": "estar.3",
+       "es": "él / ella está de pie",
+       "lv": "o ayakta duruyor"
+      },
+      {
+       "id": "estar.4",
+       "es": "nosotros estamos de pie",
+       "lv": "biz ayakta duruyoruz"
+      },
+      {
+       "id": "estar.5",
+       "es": "vosotros estáis de pie",
+       "lv": "siz ayakta duruyorsunuz"
+      },
+      {
+       "id": "estar.6",
+       "es": "ellos / ellas están de pie",
+       "lv": "onlar ayakta duruyor"
+      }
+     ],
+     "id": "g-estar"
+    },
+    {
+     "title": "*cantar*",
+     "items": [
+      {
+       "id": "cantar.1",
+       "es": "yo canto",
+       "lv": "ben şarkı söylüyorum"
+      },
+      {
+       "id": "cantar.2",
+       "es": "tú cantas",
+       "lv": "sen şarkı söylüyorsun"
+      },
+      {
+       "id": "cantar.3",
+       "es": "él / ella canta",
+       "lv": "o şarkı söylüyor"
+      },
+      {
+       "id": "cantar.4",
+       "es": "nosotros cantamos",
+       "lv": "biz şarkı söylüyoruz"
+      },
+      {
+       "id": "cantar.5",
+       "es": "vosotros cantáis",
+       "lv": "siz şarkı söylüyorsunuz"
+      },
+      {
+       "id": "cantar.6",
+       "es": "ellos / ellas cantan",
+       "lv": "onlar şarkı söylüyor"
+      }
+     ],
+     "id": "g-cantar"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "2. dersin fiilleri",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v2.1",
+       "es": "jugar",
+       "lv": "oynamak"
+      },
+      {
+       "id": "v2.2",
+       "es": "trabajar",
+       "lv": "çalışmak"
+      },
+      {
+       "id": "v2.3",
+       "es": "preguntar",
+       "lv": "sormak"
+      },
+      {
+       "id": "v2.4",
+       "es": "responder",
+       "lv": "cevap vermek"
+      },
+      {
+       "id": "v2.5",
+       "es": "hacer cuentas",
+       "lv": "hesap yapmak"
+      },
+      {
+       "id": "v2.6",
+       "es": "dibujar",
+       "lv": "resim çizmek"
+      },
+      {
+       "id": "v2.7",
+       "es": "hacer",
+       "lv": "yapmak"
+      }
+     ]
+    },
+    {
+     "title": "*jugar*",
+     "items": [
+      {
+       "id": "jugar.1",
+       "es": "yo juego",
+       "lv": "ben oynuyorum"
+      },
+      {
+       "id": "jugar.2",
+       "es": "tú juegas",
+       "lv": "sen oynuyorsun"
+      },
+      {
+       "id": "jugar.3",
+       "es": "él / ella juega",
+       "lv": "o oynuyor"
+      },
+      {
+       "id": "jugar.4",
+       "es": "nosotros jugamos",
+       "lv": "biz oynuyoruz"
+      },
+      {
+       "id": "jugar.5",
+       "es": "vosotros jugáis",
+       "lv": "siz oynuyorsunuz"
+      },
+      {
+       "id": "jugar.6",
+       "es": "ellos / ellas juegan",
+       "lv": "onlar oynuyor"
+      }
+     ],
+     "id": "g-jugar"
+    },
+    {
+     "title": "*trabajar*",
+     "items": [
+      {
+       "id": "trabajar.1",
+       "es": "yo trabajo",
+       "lv": "ben çalışıyorum"
+      },
+      {
+       "id": "trabajar.2",
+       "es": "tú trabajas",
+       "lv": "sen çalışıyorsun"
+      },
+      {
+       "id": "trabajar.3",
+       "es": "él / ella trabaja",
+       "lv": "o çalışıyor"
+      },
+      {
+       "id": "trabajar.4",
+       "es": "nosotros trabajamos",
+       "lv": "biz çalışıyoruz"
+      },
+      {
+       "id": "trabajar.5",
+       "es": "vosotros trabajáis",
+       "lv": "siz çalışıyorsunuz"
+      },
+      {
+       "id": "trabajar.6",
+       "es": "ellos / ellas trabajan",
+       "lv": "onlar çalışıyor"
+      }
+     ],
+     "id": "g-trabajar"
+    },
+    {
+     "title": "*preguntar*",
+     "items": [
+      {
+       "id": "preguntar.1",
+       "es": "yo pregunto",
+       "lv": "ben soruyorum"
+      },
+      {
+       "id": "preguntar.2",
+       "es": "tú preguntas",
+       "lv": "sen soruyorsun"
+      },
+      {
+       "id": "preguntar.3",
+       "es": "él / ella pregunta",
+       "lv": "o soruyor"
+      },
+      {
+       "id": "preguntar.4",
+       "es": "nosotros preguntamos",
+       "lv": "biz soruyoruz"
+      },
+      {
+       "id": "preguntar.5",
+       "es": "vosotros preguntáis",
+       "lv": "siz soruyorsunuz"
+      },
+      {
+       "id": "preguntar.6",
+       "es": "ellos / ellas preguntan",
+       "lv": "onlar soruyor"
+      }
+     ],
+     "id": "g-preguntar"
+    },
+    {
+     "title": "*responder*",
+     "items": [
+      {
+       "id": "responder.1",
+       "es": "yo respondo",
+       "lv": "ben cevap veriyorum"
+      },
+      {
+       "id": "responder.2",
+       "es": "tú respondes",
+       "lv": "sen cevap veriyorsun"
+      },
+      {
+       "id": "responder.3",
+       "es": "él / ella responde",
+       "lv": "o cevap veriyor"
+      },
+      {
+       "id": "responder.4",
+       "es": "nosotros respondemos",
+       "lv": "biz cevap veriyoruz"
+      },
+      {
+       "id": "responder.5",
+       "es": "vosotros respondéis",
+       "lv": "siz cevap veriyorsunuz"
+      },
+      {
+       "id": "responder.6",
+       "es": "ellos / ellas responden",
+       "lv": "onlar cevap veriyor"
+      }
+     ],
+     "id": "g-responder"
+    },
+    {
+     "title": "*hacer cuentas*",
+     "items": [
+      {
+       "id": "cuentas.1",
+       "es": "yo hago cuentas",
+       "lv": "ben hesap yapıyorum"
+      },
+      {
+       "id": "cuentas.2",
+       "es": "tú haces cuentas",
+       "lv": "sen hesap yapıyorsun"
+      },
+      {
+       "id": "cuentas.3",
+       "es": "él / ella hace cuentas",
+       "lv": "o hesap yapıyor"
+      },
+      {
+       "id": "cuentas.4",
+       "es": "nosotros hacemos cuentas",
+       "lv": "biz hesap yapıyoruz"
+      },
+      {
+       "id": "cuentas.5",
+       "es": "vosotros hacéis cuentas",
+       "lv": "siz hesap yapıyorsunuz"
+      },
+      {
+       "id": "cuentas.6",
+       "es": "ellos / ellas hacen cuentas",
+       "lv": "onlar hesap yapıyor"
+      }
+     ],
+     "id": "g-cuentas"
+    },
+    {
+     "title": "*dibujar*",
+     "items": [
+      {
+       "id": "dibujar.1",
+       "es": "yo dibujo",
+       "lv": "ben resim çiziyorum"
+      },
+      {
+       "id": "dibujar.2",
+       "es": "tú dibujas",
+       "lv": "sen resim çiziyorsun"
+      },
+      {
+       "id": "dibujar.3",
+       "es": "él / ella dibuja",
+       "lv": "o resim çiziyor"
+      },
+      {
+       "id": "dibujar.4",
+       "es": "nosotros dibujamos",
+       "lv": "biz resim çiziyoruz"
+      },
+      {
+       "id": "dibujar.5",
+       "es": "vosotros dibujáis",
+       "lv": "siz resim çiziyorsunuz"
+      },
+      {
+       "id": "dibujar.6",
+       "es": "ellos / ellas dibujan",
+       "lv": "onlar resim çiziyor"
+      }
+     ],
+     "id": "g-dibujar"
+    },
+    {
+     "title": "*hacer*",
+     "items": [
+      {
+       "id": "hacer.1",
+       "es": "yo hago",
+       "lv": "ben yapıyorum"
+      },
+      {
+       "id": "hacer.2",
+       "es": "tú haces",
+       "lv": "sen yapıyorsun"
+      },
+      {
+       "id": "hacer.3",
+       "es": "él / ella hace",
+       "lv": "o yapıyor"
+      },
+      {
+       "id": "hacer.4",
+       "es": "nosotros hacemos",
+       "lv": "biz yapıyoruz"
+      },
+      {
+       "id": "hacer.5",
+       "es": "vosotros hacéis",
+       "lv": "siz yapıyorsunuz"
+      },
+      {
+       "id": "hacer.6",
+       "es": "ellos / ellas hacen",
+       "lv": "onlar yapıyor"
+      }
+     ],
+     "id": "g-hacer"
+    }
+   ]
+  }
+ ]
+}

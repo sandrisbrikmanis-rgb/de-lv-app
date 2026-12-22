@@ -1,0 +1,793 @@
+{
+ "id": "lesson8",
+ "title": "Ders 8",
+ "subtitle": "Dönüşlü fiiller, e → i / ie ve kişilerden önce a",
+ "intro": "Sekizinci ders: dönüşlü fiiller, e → i ve e → ie, kişilerden önce a ve meslekler.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Diyaloglar / cümleler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "El profesor viene. Todos los alumnos se levantan y saludan al profesor. Dicen: «¡Buenos días, señor profesor!».",
+       "lv": "Öğretmen geliyor. Bütün öğrenciler ayağa kalkıyor ve öğretmene selam veriyor. “Günaydın, öğretmenim!” diyorlar."
+      },
+      {
+       "id": "d.2",
+       "es": "El profesor saluda a los alumnos y dice: «Niños, ¡sentaos!».",
+       "lv": "Öğretmen öğrencilere selam veriyor ve “Çocuklar, oturun!” diyor."
+      },
+      {
+       "id": "d.3",
+       "es": "Los alumnos se sientan y cogen los libros y los cuadernos.",
+       "lv": "Öğrenciler yerlerine oturuyor ve kitapları ve defterleri alıyor."
+      },
+      {
+       "id": "d.4",
+       "es": "El profesor pregunta a los alumnos, pero Pablo habla muy bajo.",
+       "lv": "Öğretmen öğrencilere soruyor ama Pablo çok alçak sesle konuşuyor."
+      },
+      {
+       "id": "d.5",
+       "es": "El profesor dice: «Pablo, ¡no hables bajo, habla alto!».",
+       "lv": "Öğretmen “Pablo, alçak sesle konuşma, yüksek sesle konuş!” diyor."
+      },
+      {
+       "id": "d.6",
+       "es": "Ahora Pablo habla alto, todos los alumnos hablan alto.",
+       "lv": "Şimdi Pablo yüksek sesle konuşuyor, bütün öğrenciler yüksek sesle konuşuyor."
+      },
+      {
+       "id": "d.7",
+       "es": "El profesor dice: «Luis, ¡coge el libro y lee!».",
+       "lv": "Öğretmen “Luis, kitabı al ve oku!” diyor."
+      },
+      {
+       "id": "d.8",
+       "es": "Luis no lee bien, lee mal.",
+       "lv": "Luis iyi okumuyor, kötü okuyor."
+      },
+      {
+       "id": "d.9",
+       "es": "Dos alumnos no leen en voz alta. Leen en voz baja.",
+       "lv": "İki öğrenci yüksek sesle okumuyor. Alçak sesle okuyorlar."
+      },
+      {
+       "id": "d.10",
+       "es": "El profesor dice: «¡Leed en voz alta y claro!».",
+       "lv": "Öğretmen “Yüksek sesle ve anlaşılır biçimde okuyun!” diyor."
+      },
+      {
+       "id": "d.11",
+       "es": "Ahora todos los alumnos leen en voz alta y claro.",
+       "lv": "Şimdi bütün öğrenciler yüksek sesle ve anlaşılır biçimde okuyor."
+      },
+      {
+       "id": "d.12",
+       "es": "Después los alumnos escriben.",
+       "lv": "Sonra öğrenciler yazıyor."
+      },
+      {
+       "id": "d.13",
+       "es": "Por fin el profesor cuenta una historia y los alumnos escuchan.",
+       "lv": "Sonunda öğretmen bir hikâye anlatıyor ve öğrenciler dinliyor."
+      },
+      {
+       "id": "d.14",
+       "es": "Es el obrero. Son dos obreros.",
+       "lv": "Bu, işçi. Bunlar iki işçi."
+      },
+      {
+       "id": "d.15",
+       "es": "Es el molinero. Son tres molineros.",
+       "lv": "Bu, değirmenci. Bunlar üç değirmenci."
+      },
+      {
+       "id": "d.16",
+       "es": "Es el carpintero. Son algunos carpinteros.",
+       "lv": "Bu, marangoz. Bunlar birkaç marangoz."
+      },
+      {
+       "id": "d.17",
+       "es": "Es el panadero. Son muchos panaderos.",
+       "lv": "Bu, fırıncı. Bunlar birçok fırıncı."
+      },
+      {
+       "id": "d.18",
+       "es": "Es el sastre. Son los sastres.",
+       "lv": "Bu, terzi. Bunlar terziler."
+      },
+      {
+       "id": "d.19",
+       "es": "Es el jardinero. Son los jardineros.",
+       "lv": "Bu, bahçıvan. Bunlar bahçıvanlar."
+      },
+      {
+       "id": "d.20",
+       "es": "Es un zapatero. Son zapateros.",
+       "lv": "Bu bir ayakkabıcı. Bunlar ayakkabıcı."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Kelimeler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "todos",
+       "lv": "hepsi, herkes",
+       "ipa": "TOdos"
+      },
+      {
+       "id": "v.2",
+       "es": "levantarse",
+       "lv": "kalkmak, ayağa kalkmak",
+       "ipa": "lebanTARse"
+      },
+      {
+       "id": "v.3",
+       "es": "se levantan",
+       "lv": "kalkıyorlar, ayağa kalkıyorlar",
+       "ipa": "se leBANtan"
+      },
+      {
+       "id": "v.4",
+       "es": "saludar",
+       "lv": "selam vermek, selamlamak",
+       "ipa": "saluDAR"
+      },
+      {
+       "id": "v.5",
+       "es": "buenos días",
+       "lv": "günaydın",
+       "ipa": "BUEnos Dİas"
+      },
+      {
+       "id": "v.6",
+       "es": "bueno",
+       "lv": "iyi",
+       "ipa": "BUEno"
+      },
+      {
+       "id": "v.7",
+       "es": "la mañana",
+       "lv": "sabah",
+       "ipa": "la maNYAna"
+      },
+      {
+       "id": "v.8",
+       "es": "el señor",
+       "lv": "bey, beyefendi",
+       "ipa": "el seNYOR"
+      },
+      {
+       "id": "v.9",
+       "es": "los niños",
+       "lv": "çocuklar",
+       "ipa": "los Nİnyos"
+      },
+      {
+       "id": "v.10",
+       "es": "¡sentaos!",
+       "lv": "oturun!",
+       "ipa": "senTAos"
+      },
+      {
+       "id": "v.11",
+       "es": "se sientan",
+       "lv": "yerlerine oturuyorlar",
+       "ipa": "se SYENtan"
+      },
+      {
+       "id": "v.12",
+       "es": "decir",
+       "lv": "söylemek, demek",
+       "ipa": "deTHİR"
+      },
+      {
+       "id": "v.13",
+       "es": "dice",
+       "lv": "söylüyor, diyor",
+       "ipa": "Dİthe"
+      },
+      {
+       "id": "v.14",
+       "es": "hablar",
+       "lv": "konuşmak",
+       "ipa": "aBLAR"
+      },
+      {
+       "id": "v.15",
+       "es": "habla",
+       "lv": "o konuşuyor",
+       "ipa": "Abla"
+      },
+      {
+       "id": "v.16",
+       "es": "muy",
+       "lv": "çok",
+       "ipa": "mui"
+      },
+      {
+       "id": "v.17",
+       "es": "en voz baja",
+       "lv": "alçak sesle, sessizce",
+       "ipa": "en both BAha"
+      },
+      {
+       "id": "v.18",
+       "es": "en voz alta",
+       "lv": "yüksek sesle",
+       "ipa": "en both ALta"
+      },
+      {
+       "id": "v.19",
+       "es": "ahora",
+       "lv": "şimdi",
+       "ipa": "aOra"
+      },
+      {
+       "id": "v.20",
+       "es": "leer",
+       "lv": "okumak",
+       "ipa": "leER"
+      },
+      {
+       "id": "v.21",
+       "es": "¡lee!",
+       "lv": "oku!",
+       "ipa": "LEe"
+      },
+      {
+       "id": "v.22",
+       "es": "claro",
+       "lv": "açık, anlaşılır biçimde",
+       "ipa": "KLAro"
+      },
+      {
+       "id": "v.23",
+       "es": "escribir",
+       "lv": "yazmak",
+       "ipa": "eskriBİR"
+      },
+      {
+       "id": "v.24",
+       "es": "por fin",
+       "lv": "sonunda",
+       "ipa": "por fin"
+      },
+      {
+       "id": "v.25",
+       "es": "contar",
+       "lv": "anlatmak; ayrıca: saymak",
+       "ipa": "konTAR"
+      },
+      {
+       "id": "v.26",
+       "es": "la historia",
+       "lv": "hikâye",
+       "ipa": "la isTORya"
+      },
+      {
+       "id": "v.27",
+       "es": "escuchar",
+       "lv": "dinlemek",
+       "ipa": "eskuÇAR"
+      },
+      {
+       "id": "v.28",
+       "es": "escuchan",
+       "lv": "onlar dinliyor",
+       "ipa": "esKUçan"
+      },
+      {
+       "id": "v.29",
+       "es": "muchos",
+       "lv": "birçok",
+       "ipa": "MUços"
+      },
+      {
+       "id": "v.30",
+       "es": "el obrero",
+       "lv": "işçi",
+       "ipa": "el oBREro"
+      },
+      {
+       "id": "v.31",
+       "es": "el molinero",
+       "lv": "değirmenci",
+       "ipa": "el moliNEro"
+      },
+      {
+       "id": "v.32",
+       "es": "el carpintero",
+       "lv": "marangoz",
+       "ipa": "el karpinTEro"
+      },
+      {
+       "id": "v.33",
+       "es": "el panadero",
+       "lv": "fırıncı",
+       "ipa": "el panaDEro"
+      },
+      {
+       "id": "v.34",
+       "es": "el sastre",
+       "lv": "terzi",
+       "ipa": "el SAStre"
+      },
+      {
+       "id": "v.35",
+       "es": "el jardinero",
+       "lv": "bahçıvan",
+       "ipa": "el hardiNEro"
+      },
+      {
+       "id": "v.36",
+       "es": "el zapatero",
+       "lv": "ayakkabıcı",
+       "ipa": "el thapaTEro"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Telaffuz",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "ll ve ünlüden önceki y hemen hemen Türkçedeki y gibi okunur; *muy* (mui) kelimesinin sonunda ise i gibi okunur."
+      },
+      {
+       "id": "i.2",
+       "lv": "h harfi kelimenin ortasında da okunmaz: *ahora* (aOra)."
+      },
+      {
+       "id": "i.3",
+       "lv": "e ve i’den önce c ile z harfi İspanya’da th gibi okunur: *decir* (deTHİR), *voz* (both), *zapatero* (thapaTEro)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Yan yana iki ünlü genellikle iki ayrı hecededir: *leer* (le-ER), *lee* (LE-e)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Dilbilgisi",
+   "groups": [
+    {
+     "title": "1. e → i ve e → ie",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "Bazı fiillerde vurgulu hecedeki e yerine i veya ie gelir. *nosotros* ve *vosotros* biçimlerinde vurgu ektedir ve e kalır."
+      },
+      {
+       "id": "g1.1",
+       "es": "yo digo",
+       "lv": "ben söylüyorum"
+      },
+      {
+       "id": "g1.2",
+       "es": "tú dices",
+       "lv": "sen söylüyorsun"
+      },
+      {
+       "id": "g1.3",
+       "es": "él / ella dice",
+       "lv": "o söylüyor"
+      },
+      {
+       "id": "g1.4",
+       "es": "nosotros decimos",
+       "lv": "biz söylüyoruz"
+      },
+      {
+       "id": "g1.5",
+       "es": "vosotros decís",
+       "lv": "siz söylüyorsunuz"
+      },
+      {
+       "id": "g1.6",
+       "es": "ellos / ellas dicen",
+       "lv": "onlar söylüyor"
+      },
+      {
+       "id": "g1.7",
+       "lv": "*decir* düzensizdir: *yo digo*. e → ie değişimi de buna benzer: *sentarse* — *me siento*, *te sientas* (6. ders)."
+      }
+     ],
+     "id": "g-decir"
+    },
+    {
+     "title": "2. -ir ile biten fiiller",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "-ir ile biten fiillerin ekleri -o, -es, -e, -imos, -ís, -en’dir."
+      },
+      {
+       "id": "g2.1",
+       "es": "yo escribo",
+       "lv": "ben yazıyorum"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú escribes",
+       "lv": "sen yazıyorsun"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella escribe",
+       "lv": "o yazıyor"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros escribimos",
+       "lv": "biz yazıyoruz"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros escribís",
+       "lv": "siz yazıyorsunuz"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas escriben",
+       "lv": "onlar yazıyor"
+      }
+     ],
+     "id": "g-ir"
+    },
+    {
+     "title": "3. Dönüşlü fiiller",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Türkçede dönüşlü fiillerin kendi eki vardır: yıkamak → yıkanmak. İspanyolcada fiile *me, te, se, nos, os, se* eklenir — tıpkı 6. dersteki *sentarse* gibi."
+      },
+      {
+       "id": "g3.1",
+       "es": "yo me levanto",
+       "lv": "ben ayağa kalkıyorum"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú te levantas",
+       "lv": "sen ayağa kalkıyorsun"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella se levanta",
+       "lv": "o ayağa kalkıyor"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros nos levantamos",
+       "lv": "biz ayağa kalkıyoruz"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros os levantáis",
+       "lv": "siz ayağa kalkıyorsunuz"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas se levantan",
+       "lv": "onlar ayağa kalkıyor"
+      },
+      {
+       "id": "g3.7",
+       "lv": "Emirde *te, os, se* fiille bitişik yazılır: *¡siéntate!* (sen), *¡sentaos!* (siz), *¡siéntese!* (Siz, kibarca)."
+      }
+     ],
+     "id": "g-refl"
+    },
+    {
+     "title": "4. Emir",
+     "items": [
+      {
+       "id": "g4.1",
+       "es": "¡habla!, ¡lee!, ¡escribe!, ¡di!",
+       "lv": "konuş!, oku!, yaz!, söyle!"
+      },
+      {
+       "id": "g4.2",
+       "es": "¡hablad!, ¡leed!, ¡escribid!, ¡decid!",
+       "lv": "konuşun!, okuyun!, yazın!, söyleyin!"
+      },
+      {
+       "id": "g4.3",
+       "lv": "Olumsuz emrin biçimi farklıdır: *¡No hables bajo!* — Alçak sesle konuşma! Bu biçimi şimdilik kalıp olarak öğren."
+      }
+     ],
+     "id": "g-pav"
+    },
+    {
+     "title": "5. *contar* — saymak ve anlatmak",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "*contar* hem saymak hem anlatmak demektir: *cuenta los platos* — tabakları sayıyor; *cuenta una historia* — bir hikâye anlatıyor."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Alıştırma",
+   "intro": "Kişiden önce *a* (*al*, *a la*) konur, eşyadan önce yalnızca artikel.",
+   "groups": [
+    {
+     "title": "*al*, *a la*, *el* veya *la* koy",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "es": "El niño saluda ... profesor.",
+       "answer": "El niño saluda al profesor."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "es": "El niño saluda ... profesora.",
+       "answer": "El niño saluda a la profesora."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "es": "El niño saluda ... joven.",
+       "answer": "El niño saluda a la joven."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "es": "El niño saluda ... alumno.",
+       "answer": "El niño saluda al alumno."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "es": "El niño saluda ... alumna.",
+       "answer": "El niño saluda a la alumna."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "es": "El alumno coge ... cubo.",
+       "answer": "El alumno coge el cubo."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "es": "El alumno coge ... plato.",
+       "answer": "El alumno coge el plato."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "es": "El alumno coge ... martillo.",
+       "answer": "El alumno coge el martillo."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "es": "El alumno coge ... llave.",
+       "answer": "El alumno coge la llave."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "es": "El alumno coge ... cuenco.",
+       "answer": "El alumno coge el cuenco."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "es": "El alumno coge ... aguja.",
+       "answer": "El alumno coge la aguja."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "es": "El alumno coge ... cuchillo.",
+       "answer": "El alumno coge el cuchillo."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "es": "El alumno coge ... espejo.",
+       "answer": "El alumno coge el espejo."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "es": "El alumno coge ... libro.",
+       "answer": "El alumno coge el libro."
+      },
+      {
+       "id": "f.15",
+       "type": "fill",
+       "es": "El alumno coge ... cuaderno.",
+       "answer": "El alumno coge el cuaderno."
+      },
+      {
+       "id": "f.16",
+       "type": "fill",
+       "es": "El alumno coge ... lápiz.",
+       "answer": "El alumno coge el lápiz."
+      },
+      {
+       "id": "f.17",
+       "type": "fill",
+       "es": "El alumno coge ... bolígrafo.",
+       "answer": "El alumno coge el bolígrafo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Çevir",
+   "intro": "İspanyolca söyle. Cevap daha sonra kartta görünür.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Erkek öğretmene ve kadın öğretmene selam ver!",
+       "es": "¡Saluda al profesor y a la profesora!"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Kime selam veriyorsun?",
+       "es": "¿A quién saludas?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Genç kadına selam veriyorum.",
+       "es": "Saludo a la joven.",
+       "also": [
+        "Yo saludo a la joven."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Bütün pencereleri açın!",
+       "es": "¡Abrid todas las ventanas!"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Bütün pencereleri açıyoruz.",
+       "es": "Abrimos todas las ventanas.",
+       "also": [
+        "Nosotros abrimos todas las ventanas."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Pencereyi açtın mı?",
+       "es": "¿Has abierto la ventana?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Hayır, pencereyi açmadım.",
+       "es": "No, no he abierto la ventana."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Bütün öğrenciler yerlerine oturuyor.",
+       "es": "Todos los alumnos se sientan."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Pablo, otur!",
+       "es": "Pablo, ¡siéntate!"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Çocuklar, oturun!",
+       "es": "Niños, ¡sentaos!"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Alçak sesle konuşma!",
+       "es": "¡No hables bajo!",
+       "also": [
+        "¡No hables en voz baja!"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "O nasıl konuşuyor?",
+       "es": "¿Cómo habla?",
+       "also": [
+        "¿Cómo habla él?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Bütün öğrenciler yüksek sesle konuşuyor.",
+       "es": "Todos los alumnos hablan alto.",
+       "also": [
+        "Todos los alumnos hablan en voz alta."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Kim yüksek sesle okuyor?",
+       "es": "¿Quién lee en voz alta?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Kız öğrenci yüksek sesle ve anlaşılır biçimde okuyor.",
+       "es": "La alumna lee en voz alta y claro."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "İyi oku!",
+       "es": "¡Lee bien!"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "İyi okuyun!",
+       "es": "¡Leed bien!"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Luis iyi yazıyor ama Ana kötü yazıyor.",
+       "es": "Luis escribe bien, pero Ana escribe mal."
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Bayan García, lütfen bir şarkı söyleyin!",
+       "es": "Señora García, ¡cante una canción, por favor!"
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Öğretmenim, lütfen oturun!",
+       "es": "Señor profesor, ¡siéntese, por favor!"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

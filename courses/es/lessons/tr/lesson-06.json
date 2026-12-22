@@ -1,0 +1,827 @@
+{
+ "id": "lesson6",
+ "title": "Ders 6",
+ "subtitle": "Sayılar, çoğul ve isimlerin çoğul biçimleri",
+ "intro": "Altıncı ders: sayılar, çoğul, çift ünlüler ve isimlerin çoğul biçimleri.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Diyaloglar / cümleler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Aquí hay un lápiz.",
+       "lv": "Burada bir kurşun kalem var."
+      },
+      {
+       "id": "d.2",
+       "es": "Allí hay algunos cuchillos.",
+       "lv": "Orada birkaç bıçak var."
+      },
+      {
+       "id": "d.3",
+       "es": "Eduardo coge un cuchillo, dos cuchillos, tres cuchillos.",
+       "lv": "Eduardo bir bıçak, iki bıçak, üç bıçak alıyor."
+      },
+      {
+       "id": "d.4",
+       "es": "Deja otra vez los cuchillos.",
+       "lv": "Bıçakları yine bırakıyor."
+      },
+      {
+       "id": "d.5",
+       "es": "Todos los cuchillos están afilados.",
+       "lv": "Bütün bıçaklar keskin."
+      },
+      {
+       "id": "d.6",
+       "es": "Después coge otra vez un cuchillo.",
+       "lv": "Sonra yine bir bıçak alıyor."
+      },
+      {
+       "id": "d.7",
+       "es": "Abre la navaja.",
+       "lv": "Çakıyı açıyor."
+      },
+      {
+       "id": "d.8",
+       "es": "Coge el lápiz.",
+       "lv": "Kurşun kalemi alıyor."
+      },
+      {
+       "id": "d.9",
+       "es": "Le saca punta al lápiz.",
+       "lv": "Kurşun kalemin ucunu açıyor."
+      },
+      {
+       "id": "d.10",
+       "es": "Deja la navaja.",
+       "lv": "Çakıyı bırakıyor."
+      },
+      {
+       "id": "d.11",
+       "es": "Se sienta y dibuja.",
+       "lv": "Yerine oturuyor ve resim çiziyor."
+      },
+      {
+       "id": "d.12",
+       "es": "¿Qué dibuja? Dibuja una llave.",
+       "lv": "Ne çiziyor? Bir anahtar çiziyor."
+      },
+      {
+       "id": "d.13",
+       "es": "Teresa dibuja una ventana y una pizarra.",
+       "lv": "Teresa bir pencere ve bir yazı tahtası çiziyor."
+      },
+      {
+       "id": "d.14",
+       "es": "Ana dibuja un jardín.",
+       "lv": "Ana bir bahçe çiziyor."
+      },
+      {
+       "id": "d.15",
+       "es": "Aquí hay cuatro cucharas.",
+       "lv": "Burada dört kaşık var."
+      },
+      {
+       "id": "d.16",
+       "es": "Allí hay cinco agujas.",
+       "lv": "Orada beş iğne var."
+      },
+      {
+       "id": "d.17",
+       "es": "Teresa viene y cuenta las cucharas: es una cuchara; son dos, tres, cuatro cucharas.",
+       "lv": "Teresa geliyor ve kaşıkları sayıyor: bu bir kaşık; bunlar iki, üç, dört kaşık."
+      },
+      {
+       "id": "d.18",
+       "es": "Ana cuenta las agujas: es una aguja; son dos, tres, cuatro, cinco agujas.",
+       "lv": "Ana iğneleri sayıyor: bu bir iğne; bunlar iki, üç, dört, beş iğne."
+      },
+      {
+       "id": "d.19",
+       "es": "¿Cuántas agujas hay aquí? Aquí hay una aguja. Allí hay dos, tres, cuatro agujas.",
+       "lv": "Burada kaç iğne var? Burada bir iğne var. Orada iki, üç, dört iğne var."
+      },
+      {
+       "id": "d.20",
+       "es": "Aquí hay cinco llaves. Allí hay seis cucharas.",
+       "lv": "Burada beş anahtar var. Orada altı kaşık var."
+      },
+      {
+       "id": "d.21",
+       "es": "¿Qué es esto? Es un martillo. Son cinco martillos.",
+       "lv": "Bu ne? Bu bir çekiç. Bunlar beş çekiç."
+      },
+      {
+       "id": "d.22",
+       "es": "Es una tapa. Son seis tapas.",
+       "lv": "Bu bir kapak. Bunlar altı kapak."
+      },
+      {
+       "id": "d.23",
+       "es": "Es un cubo. Son siete cubos.",
+       "lv": "Bu bir kova. Bunlar yedi kova."
+      },
+      {
+       "id": "d.24",
+       "es": "Es un plato. Son ocho platos.",
+       "lv": "Bu bir tabak. Bunlar sekiz tabak."
+      },
+      {
+       "id": "d.25",
+       "es": "Es un coche. Son nueve coches.",
+       "lv": "Bu bir araba. Bunlar dokuz araba."
+      },
+      {
+       "id": "d.26",
+       "es": "Es un trineo. Son diez trineos.",
+       "lv": "Bu bir kızak. Bunlar on kızak."
+      },
+      {
+       "id": "d.27",
+       "es": "¿Cómo son las cosas?",
+       "lv": "Eşyalar nasıl?"
+      },
+      {
+       "id": "d.28",
+       "es": "El martillo es pequeño. Los martillos son pequeños.",
+       "lv": "Çekiç küçük. Çekiçler küçük."
+      },
+      {
+       "id": "d.29",
+       "es": "La tapa es grande. Las tapas son grandes.",
+       "lv": "Kapak büyük. Kapaklar büyük."
+      },
+      {
+       "id": "d.30",
+       "es": "El cubo está lleno. Los cubos están llenos.",
+       "lv": "Kova dolu. Kovalar dolu."
+      },
+      {
+       "id": "d.31",
+       "es": "El plato está vacío. Los platos están vacíos.",
+       "lv": "Tabak boş. Tabaklar boş."
+      },
+      {
+       "id": "d.32",
+       "es": "El coche es pesado. Los coches son pesados.",
+       "lv": "Araba ağır. Arabalar ağır."
+      },
+      {
+       "id": "d.33",
+       "es": "El trineo es ligero. Los trineos son ligeros.",
+       "lv": "Kızak hafif. Kızaklar hafif."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Kelimeler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "hay",
+       "lv": "var, bulunuyor",
+       "ipa": "ai"
+      },
+      {
+       "id": "v.3",
+       "es": "algunos, algunas",
+       "lv": "birkaç, bazı",
+       "ipa": "alGUnos, alGUnas"
+      },
+      {
+       "id": "v.4",
+       "es": "dejar",
+       "lv": "bırakmak",
+       "ipa": "deHAR"
+      },
+      {
+       "id": "v.5",
+       "es": "otra vez",
+       "lv": "yine, tekrar",
+       "ipa": "Otra beth"
+      },
+      {
+       "id": "v.6",
+       "es": "abrir",
+       "lv": "açmak",
+       "ipa": "aBRİR"
+      },
+      {
+       "id": "v.7",
+       "es": "la navaja",
+       "lv": "çakı",
+       "ipa": "la naBAha"
+      },
+      {
+       "id": "v.8",
+       "es": "sacar punta",
+       "lv": "ucunu açmak, sivriltmek",
+       "ipa": "saKAR PUNta"
+      },
+      {
+       "id": "v.9",
+       "es": "le saca punta",
+       "lv": "ucunu açıyor",
+       "ipa": "le SAka PUNta"
+      },
+      {
+       "id": "v.10",
+       "es": "sentarse",
+       "lv": "oturmak, yerine oturmak",
+       "ipa": "senTARse"
+      },
+      {
+       "id": "v.11",
+       "es": "se sienta",
+       "lv": "yerine oturuyor",
+       "ipa": "se SYENta"
+      },
+      {
+       "id": "v.12",
+       "es": "la llave",
+       "lv": "anahtar",
+       "ipa": "la YAbe"
+      },
+      {
+       "id": "v.13",
+       "es": "la ventana",
+       "lv": "pencere",
+       "ipa": "la benTAna"
+      },
+      {
+       "id": "v.14",
+       "es": "la pizarra",
+       "lv": "yazı tahtası",
+       "ipa": "la piTHArra"
+      },
+      {
+       "id": "v.15",
+       "es": "el jardín",
+       "lv": "bahçe",
+       "ipa": "el harDİN"
+      },
+      {
+       "id": "v.16",
+       "es": "la cuchara",
+       "lv": "kaşık",
+       "ipa": "la kuÇAra"
+      },
+      {
+       "id": "v.17",
+       "es": "contar",
+       "lv": "saymak",
+       "ipa": "konTAR"
+      },
+      {
+       "id": "v.18",
+       "es": "la aguja",
+       "lv": "iğne",
+       "ipa": "la aGUha"
+      },
+      {
+       "id": "v.19",
+       "es": "¿qué es esto?",
+       "lv": "bu ne?",
+       "ipa": "ke es ESto"
+      },
+      {
+       "id": "v.20",
+       "es": "el martillo",
+       "lv": "çekiç",
+       "ipa": "el marTİyo"
+      },
+      {
+       "id": "v.21",
+       "es": "los martillos",
+       "lv": "çekiçler",
+       "ipa": "los marTİyos"
+      },
+      {
+       "id": "v.22",
+       "es": "la tapa",
+       "lv": "kapak",
+       "ipa": "la TApa"
+      },
+      {
+       "id": "v.23",
+       "es": "el plato",
+       "lv": "tabak",
+       "ipa": "el PLAto"
+      },
+      {
+       "id": "v.24",
+       "es": "el coche",
+       "lv": "araba",
+       "ipa": "el KOçe"
+      },
+      {
+       "id": "v.25",
+       "es": "el trineo",
+       "lv": "kızak",
+       "ipa": "el triNEo"
+      },
+      {
+       "id": "v.26",
+       "es": "la cosa",
+       "lv": "şey, eşya",
+       "ipa": "la KOsa"
+      },
+      {
+       "id": "v.27",
+       "es": "las cosas",
+       "lv": "şeyler, eşyalar",
+       "ipa": "las KOsas"
+      },
+      {
+       "id": "v.28",
+       "es": "¿cómo son las cosas?",
+       "lv": "eşyalar nasıl?",
+       "ipa": "KOmo son las KOsas"
+      },
+      {
+       "id": "v.29",
+       "es": "lleno",
+       "lv": "dolu",
+       "ipa": "YEno"
+      },
+      {
+       "id": "v.30",
+       "es": "vacío",
+       "lv": "boş",
+       "ipa": "baTHİo"
+      },
+      {
+       "id": "v.31",
+       "es": "pesado",
+       "lv": "ağır",
+       "ipa": "peSAdo"
+      },
+      {
+       "id": "v.32",
+       "es": "ligero",
+       "lv": "hafif",
+       "ipa": "liHEro"
+      },
+      {
+       "id": "v.33",
+       "es": "el cubo",
+       "lv": "kova",
+       "ipa": "el KUbo"
+      },
+      {
+       "id": "v.34",
+       "es": "¿cuántos?, ¿cuántas?",
+       "lv": "kaç?",
+       "ipa": "KUANtos, KUANtas"
+      },
+      {
+       "id": "v.35",
+       "es": "¿cuántas agujas?",
+       "lv": "kaç iğne?",
+       "ipa": "KUANtas aGUhas"
+      },
+      {
+       "id": "v.36",
+       "es": "aquí, allí",
+       "lv": "burada, orada",
+       "ipa": "aKİ, aYİ"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Telaffuz",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "ie, ue ve ua çift ünlüleri tek hecede okunur: *siete* (SYEte), *nueve* (NUEbe), *cuatro* (KUAtro)."
+      },
+      {
+       "id": "i.2",
+       "lv": "ei çift ünlüsü “hey” kelimesindeki ey gibi okunur: *seis* (seis)."
+      },
+      {
+       "id": "i.3",
+       "lv": "e ve i’den önce c ile z harfi İspanya’da th gibi okunur: *cinco* (THİNko), *diez* (dyeth), *lápiz* (LApith)."
+      },
+      {
+       "id": "i.4",
+       "lv": "j harfi güçlü bir h gibi okunur: *jardín* (harDİN), *aguja* (aGUha)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Dilbilgisi",
+   "groups": [
+    {
+     "title": "1–10 arası sayılar",
+     "items": [
+      {
+       "id": "g1.1",
+       "es": "uno",
+       "lv": "",
+       "ipa": "Uno"
+      },
+      {
+       "id": "g1.2",
+       "es": "dos",
+       "lv": "",
+       "ipa": "dos"
+      },
+      {
+       "id": "g1.3",
+       "es": "tres",
+       "lv": "",
+       "ipa": "tres"
+      },
+      {
+       "id": "g1.4",
+       "es": "cuatro",
+       "lv": "",
+       "ipa": "KUAtro"
+      },
+      {
+       "id": "g1.5",
+       "es": "cinco",
+       "lv": "",
+       "ipa": "THİNko"
+      },
+      {
+       "id": "g1.6",
+       "es": "seis",
+       "lv": "",
+       "ipa": "seis"
+      },
+      {
+       "id": "g1.7",
+       "es": "siete",
+       "lv": "",
+       "ipa": "SYEte"
+      },
+      {
+       "id": "g1.8",
+       "es": "ocho",
+       "lv": "",
+       "ipa": "Oço"
+      },
+      {
+       "id": "g1.9",
+       "es": "nueve",
+       "lv": "",
+       "ipa": "NUEbe"
+      },
+      {
+       "id": "g1.10",
+       "es": "diez",
+       "lv": "",
+       "ipa": "dyeth"
+      }
+     ],
+     "id": "g-num"
+    },
+    {
+     "title": "Bir: *un*, *una*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "İsimle birlikte “bir” sayısı erilde *un*, dişilde *una* olur. Sayarken *uno* denir."
+      },
+      {
+       "id": "g2.2",
+       "es": "un alumno",
+       "lv": "bir öğrenci"
+      },
+      {
+       "id": "g2.3",
+       "es": "una alumna",
+       "lv": "bir kız öğrenci"
+      },
+      {
+       "id": "g2.4",
+       "es": "un niño",
+       "lv": "bir çocuk"
+      }
+     ]
+    },
+    {
+     "title": "*es* ve *son*",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Fiilin tekil ve çoğul biçimi vardır: *es — son*, *está — están*."
+      },
+      {
+       "id": "g3.2",
+       "es": "El alumno es pequeño. Los alumnos son pequeños.",
+       "lv": "Öğrenci küçük. Öğrenciler küçük."
+      }
+     ]
+    },
+    {
+     "title": "Bu ne?",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Türkçede “bu” ve “bunlar” deriz. İspanyolcada *¿Qué es esto?* diye sorulur ve *es* veya *son* ile cevap verilir."
+      },
+      {
+       "id": "g4.2",
+       "es": "Es un martillo.",
+       "lv": "Bu bir çekiç."
+      },
+      {
+       "id": "g4.3",
+       "es": "Es una aguja.",
+       "lv": "Bu bir iğne."
+      },
+      {
+       "id": "g4.4",
+       "es": "Son martillos.",
+       "lv": "Bunlar çekiç."
+      },
+      {
+       "id": "g4.5",
+       "es": "Son agujas.",
+       "lv": "Bunlar iğne."
+      }
+     ]
+    },
+    {
+     "title": "Kızak",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Türkçede sayıdan sonra isim tekil kalır, İspanyolcada ise birden büyük sayılardan sonra çoğul olur: *un trineo, diez trineos*. *el trineo* hem tekil hem çoğul kullanılır."
+      }
+     ]
+    },
+    {
+     "title": "Çoğul",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Ünlüyle biten kelimelere -s eklenir. Ünsüzle biten kelimelere -es eklenir. z harfi c olur, vurgu işareti ise bazen düşer."
+      },
+      {
+       "id": "g6.2",
+       "es": "el plato → los platos",
+       "lv": "tabak → tabaklar"
+      },
+      {
+       "id": "g6.3",
+       "es": "la llave → las llaves",
+       "lv": "anahtar → anahtarlar"
+      },
+      {
+       "id": "g6.4",
+       "es": "el lápiz → los lápices",
+       "lv": "kurşun kalem → kurşun kalemler"
+      },
+      {
+       "id": "g6.5",
+       "es": "el jardín → los jardines",
+       "lv": "bahçe → bahçeler"
+      },
+      {
+       "id": "g6.6",
+       "lv": "Belirsiz anlamda, çoğulda çoğu zaman artikel kullanılmaz: *Es un coche. — Son coches.*"
+      }
+     ]
+    },
+    {
+     "title": "Kaç?",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*¿cuántos?* eril kelimelerden önce, *¿cuántas?* dişil kelimelerden önce söylenir."
+      },
+      {
+       "id": "g7.2",
+       "es": "¿Cuántos platos?",
+       "lv": "Kaç tabak?"
+      },
+      {
+       "id": "g7.3",
+       "es": "¿Cuántas agujas?",
+       "lv": "Kaç iğne?"
+      }
+     ]
+    },
+    {
+     "title": "*sentarse* — oturmak, yerine oturmak",
+     "items": [
+      {
+       "id": "g8.0",
+       "lv": "*se* “kendini” demektir. Vurgulu hecede e yerine ie gelir."
+      },
+      {
+       "id": "g8.1",
+       "es": "yo me siento",
+       "lv": "ben yerime oturuyorum"
+      },
+      {
+       "id": "g8.2",
+       "es": "tú te sientas",
+       "lv": "sen yerine oturuyorsun"
+      },
+      {
+       "id": "g8.3",
+       "es": "él / ella se sienta",
+       "lv": "o yerine oturuyor"
+      },
+      {
+       "id": "g8.4",
+       "es": "nosotros nos sentamos",
+       "lv": "biz yerimize oturuyoruz"
+      },
+      {
+       "id": "g8.5",
+       "es": "vosotros os sentáis",
+       "lv": "siz yerinize oturuyorsunuz"
+      },
+      {
+       "id": "g8.6",
+       "es": "ellos / ellas se sientan",
+       "lv": "onlar yerlerine oturuyor"
+      }
+     ],
+     "id": "g-sent"
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Çevir",
+   "intro": "İspanyolca söyle. Cevap daha sonra kartta görünür.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Pablo bir kurşun kalem alıyor ve resim çiziyor.",
+       "es": "Pablo coge un lápiz y dibuja."
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ne çiziyor?",
+       "es": "¿Qué dibuja?",
+       "also": [
+        "¿Qué dibuja él?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Bir kova çiziyor.",
+       "es": "Dibuja un cubo.",
+       "also": [
+        "Él dibuja un cubo."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Kim araba çiziyor?",
+       "es": "¿Quién dibuja un coche?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Kız bir kızak çiziyor.",
+       "es": "La niña dibuja un trineo."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Burada kaç iğne var?",
+       "es": "¿Cuántas agujas hay aquí?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Burada altı iğne var.",
+       "es": "Aquí hay seis agujas."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Kaç tabak?",
+       "es": "¿Cuántos platos?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Üç iğne alıyorum.",
+       "es": "Cojo tres agujas."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "İki iğne bırakıyorum.",
+       "es": "Dejo dos agujas."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Bıçakları ve tabakları kim sayıyor?",
+       "es": "¿Quién cuenta los cuchillos y los platos?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Bu bir kapak.",
+       "es": "Es una tapa.",
+       "also": [
+        "Esto es una tapa."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Bunlar kapak.",
+       "es": "Son tapas.",
+       "also": [
+        "Estas son tapas."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Bu bir kurşun kalem.",
+       "es": "Es un lápiz.",
+       "also": [
+        "Esto es un lápiz."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Bunlar kurşun kalem.",
+       "es": "Son lápices.",
+       "also": [
+        "Estos son lápices."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Öğretmen ne yapıyor?",
+       "es": "¿Qué hace el profesor?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Öğretmen bir bıçak alıyor ve kurşun kalemin ucunu açıyor.",
+       "es": "El profesor coge un cuchillo y le saca punta al lápiz."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Bu ne?",
+       "es": "¿Qué es esto?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Bu bir tükenmez kalem.",
+       "es": "Es un bolígrafo.",
+       "also": [
+        "Esto es un bolígrafo."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Tükenmez kalem nasıl?",
+       "es": "¿Cómo es el bolígrafo?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Tükenmez kalem siyah.",
+       "es": "El bolígrafo es negro."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,510 @@
+{
+ "id": "lesson2",
+ "title": "Ders 2",
+ "subtitle": "Diyaloglar, kelimeler, telaffuz, dilbilgisi ve çeviri",
+ "intro": "İkinci ders: diyaloglar, kelimeler, telaffuz, dilbilgisi ve çeviri. Burada 1. dersin kelimeleri de tekrarlanır.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Diyaloglar / cümleler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Juegas? No, no juego, trabajo.",
+       "lv": "Oynuyor musun? Hayır, oynamıyorum, çalışıyorum."
+      },
+      {
+       "id": "d.2",
+       "es": "Pablo no pregunta, trabaja.",
+       "lv": "Pablo sormuyor, çalışıyor."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Trabajas? No, no trabajo, canto.",
+       "lv": "Çalışıyor musun? Hayır, çalışmıyorum, şarkı söylüyorum."
+      },
+      {
+       "id": "d.4",
+       "es": "¿Qué hace Pablo? Juega.",
+       "lv": "Pablo ne yapıyor? Oynuyor."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Qué hace María? Canta.",
+       "lv": "María ne yapıyor? Şarkı söylüyor."
+      },
+      {
+       "id": "d.6",
+       "es": "Pablo juega, pero María canta.",
+       "lv": "Pablo oynuyor ama María şarkı söylüyor."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Cantáis? No, no cantamos, trabajamos.",
+       "lv": "Şarkı mı söylüyorsunuz? Hayır, şarkı söylemiyoruz, çalışıyoruz."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Qué hacen Pablo y María? Preguntan. No responden.",
+       "lv": "Pablo ve María ne yapıyor? Soruyorlar. Cevap vermiyorlar."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Quién trabaja? Nosotros trabajamos. Hacemos cuentas y dibujamos.",
+       "lv": "Kim çalışıyor? Biz çalışıyoruz. Hesap yapıyoruz ve resim çiziyoruz."
+      },
+      {
+       "id": "d.10",
+       "es": "Vienen, preguntan, responden, trabajan, juegan, cantan, van.",
+       "lv": "Geliyorlar, soruyorlar, cevap veriyorlar, çalışıyorlar, oynuyorlar, şarkı söylüyorlar, gidiyorlar."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Kelimeler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "jugar",
+       "ipa": "huGAR",
+       "lv": "oynamak; oyun oynamak"
+      },
+      {
+       "id": "v.2",
+       "es": "no",
+       "ipa": "no",
+       "lv": "hayır"
+      },
+      {
+       "id": "v.3",
+       "es": "no",
+       "ipa": "no",
+       "lv": "değil, -me/-ma"
+      },
+      {
+       "id": "v.4",
+       "es": "trabajar",
+       "ipa": "trabaHAR",
+       "lv": "çalışmak"
+      },
+      {
+       "id": "v.5",
+       "es": "preguntar",
+       "ipa": "pregunTAR",
+       "lv": "sormak"
+      },
+      {
+       "id": "v.6",
+       "es": "¿qué hace?",
+       "ipa": "ke Athe",
+       "lv": "ne yapıyor?"
+      },
+      {
+       "id": "v.7",
+       "es": "¿qué hacen?",
+       "ipa": "ke Athen",
+       "lv": "ne yapıyorlar?"
+      },
+      {
+       "id": "v.8",
+       "es": "pero",
+       "ipa": "PEro",
+       "lv": "ama"
+      },
+      {
+       "id": "v.9",
+       "es": "responder",
+       "ipa": "responDER",
+       "lv": "cevap vermek"
+      },
+      {
+       "id": "v.10",
+       "es": "hacer cuentas",
+       "ipa": "aTHER KUENtas",
+       "lv": "hesap yapmak"
+      },
+      {
+       "id": "v.11",
+       "es": "dibujar",
+       "ipa": "dibuHAR",
+       "lv": "resim çizmek"
+      },
+      {
+       "id": "v.12",
+       "es": "María",
+       "ipa": "maRİa",
+       "lv": "María"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Telaffuz",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "j harfi Türkçedeki j gibi değil, h gibi, ama daha güçlü okunur: *jugar* (huGAR), *trabajar* (trabaHAR), *dibujar* (dibuHAR)."
+      },
+      {
+       "id": "i.2",
+       "lv": "h harfi okunmaz: *hacer* (aTHER)."
+      },
+      {
+       "id": "i.3",
+       "lv": "c harfi e ve i’den önce İspanya’da dilin ucu dişlerin arasına getirilerek, İngilizce “think” kelimesindeki th gibi okunur. Parantez içinde bunu th ile yazıyoruz: *hace* (Athe)."
+      },
+      {
+       "id": "i.4",
+       "lv": "g harfi a, o ve u’dan önce Türkçedeki g gibi okunur: *jugar*, *pregunta*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Dilbilgisi",
+   "groups": [
+    {
+     "title": "1. -er ile biten fiiller",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "-er ile biten fiillerin ekleri -o, -es, -e, -emos, -éis, -en’dir. -ar ile biten fiillerin (örneğin *trabajar*) ekleri *cantar* fiilininkilerle aynıdır."
+      }
+     ]
+    },
+    {
+     "id": "g-resp",
+     "title": "*responder*",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "yo respondo",
+       "lv": "ben cevap veriyorum"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú respondes",
+       "lv": "sen cevap veriyorsun"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella responde",
+       "lv": "o cevap veriyor"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros respondemos",
+       "lv": "biz cevap veriyoruz"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros respondéis",
+       "lv": "siz cevap veriyorsunuz"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas responden",
+       "lv": "onlar cevap veriyor"
+      }
+     ]
+    },
+    {
+     "title": "*trabajar*",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "yo trabajo",
+       "lv": "ben çalışıyorum"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú trabajas",
+       "lv": "sen çalışıyorsun"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella trabaja",
+       "lv": "o çalışıyor"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros trabajamos",
+       "lv": "biz çalışıyoruz"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros trabajáis",
+       "lv": "siz çalışıyorsunuz"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas trabajan",
+       "lv": "onlar çalışıyor"
+      }
+     ]
+    },
+    {
+     "title": "*hacer* — yapmak",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Yalnızca *yo hago* biçimi düzensizdir."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo hago",
+       "lv": "ben yapıyorum"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú haces",
+       "lv": "sen yapıyorsun"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella hace",
+       "lv": "o yapıyor"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros hacemos",
+       "lv": "biz yapıyoruz"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros hacéis",
+       "lv": "siz yapıyorsunuz"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas hacen",
+       "lv": "onlar yapıyor"
+      }
+     ]
+    },
+    {
+     "title": "*jugar* — oynamak",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "Vurgulu hecede u yerine ue gelir. *nosotros* ve *vosotros* biçimlerinde vurgu ektedir, bu yüzden orada u kalır."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo juego",
+       "lv": "ben oynuyorum"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú juegas",
+       "lv": "sen oynuyorsun"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella juega",
+       "lv": "o oynuyor"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros jugamos",
+       "lv": "biz oynuyoruz"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros jugáis",
+       "lv": "siz oynuyorsunuz"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas juegan",
+       "lv": "onlar oynuyor"
+      }
+     ]
+    },
+    {
+     "title": "2. Soru kelimesi",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Ne? kim? hangi? neden? gibi bir soru kelimesiyle başlayan sorularda fiil hemen soru kelimesinden sonra gelir. Soru kelimeleri vurgu işareti taşır: *qué*, *quién*."
+      },
+      {
+       "id": "g6.2",
+       "es": "¿Qué haces?",
+       "lv": "Ne yapıyorsun?"
+      },
+      {
+       "id": "g6.3",
+       "es": "¿Qué hace él?",
+       "lv": "O (erkek) ne yapıyor?"
+      },
+      {
+       "id": "g6.4",
+       "es": "¿Qué hace ella?",
+       "lv": "O (kadın) ne yapıyor?"
+      },
+      {
+       "id": "g6.5",
+       "es": "¿Qué hacen ellos?",
+       "lv": "Onlar ne yapıyor?"
+      }
+     ]
+    },
+    {
+     "title": "3. no ile olumsuzluk",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Olumsuzluk bildiren *no* doğrudan fiilin önüne gelir."
+      },
+      {
+       "id": "g7.2",
+       "es": "Él no viene.",
+       "lv": "O gelmiyor."
+      },
+      {
+       "id": "g7.3",
+       "es": "No cantan.",
+       "lv": "Onlar şarkı söylemiyor."
+      },
+      {
+       "id": "g7.4",
+       "lv": "Cevapta *no* iki kez geçebilir: birincisi “hayır” demektir, ikincisi ise fiildeki “-me/-ma” olumsuzluk ekinin karşılığıdır."
+      },
+      {
+       "id": "g7.5",
+       "es": "No, no juego.",
+       "lv": "Hayır, oynamıyorum."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Çevir",
+   "intro": "İspanyolca söyle. Cevap daha sonra kartta görünür.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kim soruyor?",
+       "es": "¿Quién pregunta?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Pablo soruyor.",
+       "es": "Pablo pregunta."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Onlar soruyor.",
+       "es": "Ellos preguntan.",
+       "also": [
+        "Preguntan."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Pablo cevap veriyor mu?",
+       "es": "¿Responde Pablo?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Hayır, o cevap vermiyor, soruyor.",
+       "es": "No, él no responde, pregunta.",
+       "also": [
+        "No, no responde, pregunta."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Pablo ve María şarkı mı söylüyor?",
+       "es": "¿Cantan Pablo y María?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Hayır, şarkı söylemiyorlar, hesap yapıyorlar.",
+       "es": "No, no cantan, hacen cuentas.",
+       "also": [
+        "No, ellos no cantan, hacen cuentas."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Ne yapıyorsun?",
+       "es": "¿Qué haces?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Ayakta duruyorum ve şarkı söylüyorum.",
+       "es": "Estoy de pie y canto."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Resim mi çiziyorsunuz?",
+       "es": "¿Dibujáis?",
+       "also": [
+        "¿Dibujáis vosotros?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Evet, resim çiziyoruz ama María oynuyor.",
+       "es": "Sí, dibujamos, pero María juega."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Ne yapıyorsunuz?",
+       "es": "¿Qué hacéis?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Geliyoruz ve cevap veriyoruz.",
+       "es": "Venimos y respondemos."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Kim gidiyor?",
+       "es": "¿Quién va?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Biz gidiyoruz.",
+       "es": "Nosotros vamos."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

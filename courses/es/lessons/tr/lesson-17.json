@@ -1,0 +1,752 @@
+{
+ "id": "lesson17",
+ "title": "Ders 17",
+ "subtitle": "con, ¿con qué? / ¿con quién?, volver a",
+ "intro": "On yedinci ders: con (ile), ¿con qué? / ¿con quién?, conmigo / contigo ve volver a (tekrar).",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Metin / Okuma",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "El niño tiene una pala.",
+       "lv": "Erkek çocuğun bir küreği var."
+      },
+      {
+       "id": "d.2",
+       "es": "Quiere cavar un hoyo.",
+       "lv": "Bir çukur kazmak istiyor."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Con qué cava el hoyo?",
+       "lv": "Çukuru neyle kazıyor?"
+      },
+      {
+       "id": "d.4",
+       "es": "Cava el hoyo con la pala.",
+       "lv": "Çukuru kürekle kazıyor."
+      },
+      {
+       "id": "d.5",
+       "es": "La niña tiene una pelota.",
+       "lv": "Kızın bir topu var."
+      },
+      {
+       "id": "d.6",
+       "es": "La niña juega con la pelota.",
+       "lv": "Kız topla oynuyor."
+      },
+      {
+       "id": "d.7",
+       "es": "Lanza la pelota.",
+       "lv": "Topu atıyor."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Con qué vuelve a atrapar la pelota la niña?",
+       "lv": "Kız topu neyle tekrar yakalıyor?"
+      },
+      {
+       "id": "d.9",
+       "es": "La niña vuelve a atrapar la pelota con las manos.",
+       "lv": "Kız topu elleriyle tekrar yakalıyor."
+      },
+      {
+       "id": "d.10",
+       "es": "El conserje tiene una escoba.",
+       "lv": "Hademenin bir süpürgesi var."
+      },
+      {
+       "id": "d.11",
+       "es": "¿Con qué barre el suelo?",
+       "lv": "Yeri neyle süpürüyor?"
+      },
+      {
+       "id": "d.12",
+       "es": "Barre el suelo con la escoba.",
+       "lv": "Yeri süpürgeyle süpürüyor."
+      },
+      {
+       "id": "d.13",
+       "es": "La conserje tiene un trapo.",
+       "lv": "Kadın hademenin bir bezi var."
+      },
+      {
+       "id": "d.14",
+       "es": "Quita el polvo con el trapo.",
+       "lv": "Tozu bezle siliyor."
+      },
+      {
+       "id": "d.15",
+       "es": "¿Quién ayuda a la conserje?",
+       "lv": "Kadın hademeye kim yardım ediyor?"
+      },
+      {
+       "id": "d.16",
+       "es": "La hermana ayuda a la conserje.",
+       "lv": "Kız kardeş kadın hademeye yardım ediyor."
+      },
+      {
+       "id": "d.17",
+       "es": "La conserje le da las gracias a la hermana.",
+       "lv": "Kadın hademe kız kardeşe teşekkür ediyor."
+      },
+      {
+       "id": "d.18",
+       "es": "¿Con quién habla el hermano?",
+       "lv": "Erkek kardeş kiminle konuşuyor?"
+      },
+      {
+       "id": "d.19",
+       "es": "Habla con el amigo, con la amiga, con la niña.",
+       "lv": "Arkadaşla, kız arkadaşla, kızla konuşuyor."
+      },
+      {
+       "id": "d.20",
+       "es": "Habla con los amigos, con las amigas, con las niñas.",
+       "lv": "Arkadaşlarla, kız arkadaşlarla, kızlarla konuşuyor."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Kelimeler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "la pala",
+       "lv": "kürek",
+       "ipa": "la PAla"
+      },
+      {
+       "id": "v.2",
+       "es": "el hoyo",
+       "lv": "çukur",
+       "ipa": "el Oyo"
+      },
+      {
+       "id": "v.3",
+       "es": "cavar",
+       "lv": "kazmak",
+       "ipa": "kaBAR"
+      },
+      {
+       "id": "v.4",
+       "es": "¿con qué?",
+       "lv": "neyle? (eşyalar için)",
+       "ipa": "kon KE"
+      },
+      {
+       "id": "v.5",
+       "es": "la pelota",
+       "lv": "top",
+       "ipa": "la peLOta"
+      },
+      {
+       "id": "v.6",
+       "es": "lanzar",
+       "lv": "atmak",
+       "ipa": "lanTHAR"
+      },
+      {
+       "id": "v.7",
+       "es": "atrapar",
+       "lv": "yakalamak",
+       "ipa": "atraPAR"
+      },
+      {
+       "id": "v.8",
+       "es": "volver a atrapar",
+       "lv": "tekrar yakalamak",
+       "ipa": "bolBER a atraPAR"
+      },
+      {
+       "id": "v.9",
+       "es": "otra vez",
+       "lv": "yine, tekrar",
+       "ipa": "Otra beth"
+      },
+      {
+       "id": "v.10",
+       "es": "el conserje",
+       "lv": "hademe",
+       "ipa": "el konSERhe"
+      },
+      {
+       "id": "v.11",
+       "es": "la conserje",
+       "lv": "kadın hademe",
+       "ipa": "la konSERhe"
+      },
+      {
+       "id": "v.12",
+       "es": "la escoba",
+       "lv": "süpürge",
+       "ipa": "la esKOba"
+      },
+      {
+       "id": "v.13",
+       "es": "barrer",
+       "lv": "süpürgeyle süpürmek",
+       "ipa": "baRRER"
+      },
+      {
+       "id": "v.14",
+       "es": "el suelo",
+       "lv": "yer, zemin",
+       "ipa": "el SUElo"
+      },
+      {
+       "id": "v.15",
+       "es": "el trapo",
+       "lv": "bez",
+       "ipa": "el TRApo"
+      },
+      {
+       "id": "v.16",
+       "es": "limpiar",
+       "lv": "temizlemek, silmek",
+       "ipa": "limPYAR"
+      },
+      {
+       "id": "v.17",
+       "es": "quitar el polvo",
+       "lv": "tozu silmek",
+       "ipa": "kiTAR el POLbo"
+      },
+      {
+       "id": "v.18",
+       "es": "ayudar",
+       "lv": "yardım etmek",
+       "ipa": "ayuDAR"
+      },
+      {
+       "id": "v.19",
+       "es": "dar las gracias",
+       "lv": "teşekkür etmek",
+       "ipa": "dar las GRAthyas"
+      },
+      {
+       "id": "v.20",
+       "es": "el amigo",
+       "lv": "arkadaş (erkek)",
+       "ipa": "el aMİgo"
+      },
+      {
+       "id": "v.21",
+       "es": "la amiga",
+       "lv": "kız arkadaş",
+       "ipa": "la aMİga"
+      },
+      {
+       "id": "v.22",
+       "es": "las amigas",
+       "lv": "kız arkadaşlar",
+       "ipa": "las aMİgas"
+      },
+      {
+       "id": "v.23",
+       "es": "con",
+       "lv": "ile",
+       "ipa": "kon"
+      },
+      {
+       "id": "v.24",
+       "es": "¿con quién?",
+       "lv": "kiminle? (kişiler için)",
+       "ipa": "kon KYEN"
+      },
+      {
+       "id": "v.25",
+       "es": "el polvo",
+       "lv": "toz",
+       "ipa": "el POLbo"
+      },
+      {
+       "id": "v.26",
+       "es": "el hermano",
+       "lv": "erkek kardeş",
+       "ipa": "el erMAno"
+      },
+      {
+       "id": "v.27",
+       "es": "la hermana",
+       "lv": "kız kardeş",
+       "ipa": "la erMAna"
+      },
+      {
+       "id": "v.28",
+       "es": "conmigo, contigo",
+       "lv": "benimle, seninle",
+       "ipa": "konMİgo, konTİgo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Dilbilgisi",
+   "groups": [
+    {
+     "title": "*con* — ile",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "*con* edatı “ile” demektir. Ondan sonra isim değişmez: *con el amigo* — arkadaşla, *con los amigos* — arkadaşlarla."
+      }
+     ],
+     "id": "g-con"
+    },
+    {
+     "title": "*¿con quién?* / *¿con qué?*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "İspanyolcada, Türkçede olduğu gibi, iki ayrı soru vardır: *¿con quién?* — kiminle? (kişiler için), *¿con qué?* — neyle? (eşyalar için)."
+      },
+      {
+       "id": "g2.2",
+       "es": "¿Con quién habla el hermano?",
+       "lv": "Erkek kardeş kiminle konuşuyor?"
+      },
+      {
+       "id": "g2.3",
+       "es": "¿Con qué cava el niño el hoyo?",
+       "lv": "Erkek çocuk çukuru neyle kazıyor?"
+      }
+     ],
+     "id": "g-conq"
+    },
+    {
+     "title": "*con* + isim",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "con la pala",
+       "lv": "kürekle"
+      },
+      {
+       "id": "g3.2",
+       "es": "con la pelota",
+       "lv": "topla"
+      },
+      {
+       "id": "g3.3",
+       "es": "con la escoba",
+       "lv": "süpürgeyle"
+      },
+      {
+       "id": "g3.4",
+       "es": "con el trapo",
+       "lv": "bezle"
+      },
+      {
+       "id": "g3.5",
+       "es": "con la amiga",
+       "lv": "kız arkadaşla"
+      },
+      {
+       "id": "g3.6",
+       "es": "con la hermana",
+       "lv": "kız kardeşle"
+      },
+      {
+       "id": "g3.7",
+       "es": "con las manos",
+       "lv": "ellerle"
+      },
+      {
+       "id": "g3.8",
+       "es": "con los amigos",
+       "lv": "arkadaşlarla"
+      },
+      {
+       "id": "g3.9",
+       "es": "con las amigas",
+       "lv": "kız arkadaşlarla"
+      },
+      {
+       "id": "g3.10",
+       "es": "con las niñas",
+       "lv": "kızlarla"
+      }
+     ],
+     "id": "g-conl"
+    },
+    {
+     "title": "*conmigo*, *contigo*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "*con* + *yo* birleşince *conmigo* (benimle), *con* + *tú* birleşince *contigo* (seninle) olur. Diğer biçimler düzenlidir: *con él*, *con ella*, *con nosotros*, *con ellos*."
+      },
+      {
+       "id": "g4.2",
+       "es": "¿Juegas conmigo?",
+       "lv": "Benimle oynar mısın?"
+      },
+      {
+       "id": "g4.3",
+       "es": "Sí, juego contigo.",
+       "lv": "Evet, seninle oynarım."
+      }
+     ],
+     "id": "g-conmigo"
+    },
+    {
+     "title": "*volver a* — tekrar",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "*volver a* + mastar “bir şeyi tekrar yapmak” demektir. Vurgulu hecede o yerine ue gelir (*poder* gibi)."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo vuelvo a atrapar",
+       "lv": "ben tekrar yakalıyorum"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú vuelves a atrapar",
+       "lv": "sen tekrar yakalıyorsun"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella vuelve a atrapar",
+       "lv": "o tekrar yakalıyor"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros volvemos a atrapar",
+       "lv": "biz tekrar yakalıyoruz"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros volvéis a atrapar",
+       "lv": "siz tekrar yakalıyorsunuz"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas vuelven a atrapar",
+       "lv": "onlar tekrar yakalıyor"
+      }
+     ],
+     "id": "g-volver"
+    },
+    {
+     "title": "Düzenli fiiller",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*cavar*, *lanzar*, *atrapar*, *ayudar*, *limpiar* ve *quitar* fiilleri *cantar* gibi (1. ders), *barrer* ise *comer* gibi çekilir."
+      },
+      {
+       "id": "g6.2",
+       "es": "yo lanzo, tú lanzas, él lanza",
+       "lv": "ben atıyorum, sen atıyorsun, o atıyor"
+      },
+      {
+       "id": "g6.3",
+       "es": "yo barro, tú barres, él barre",
+       "lv": "ben süpürüyorum, sen süpürüyorsun, o süpürüyor"
+      }
+     ],
+     "id": "g-parastie"
+    },
+    {
+     "title": "*barrer* / *limpiar*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*barrer* ve *limpiar* fiillerinin ikisi de temizlikle ilgilidir, ama kullanımları farklıdır: biri süpürgeyle süpürmek, öteki silmek demektir."
+      },
+      {
+       "id": "g7.2",
+       "es": "barrer",
+       "lv": "süpürgeyle süpürmek"
+      },
+      {
+       "id": "g7.3",
+       "es": "Barremos con la escoba.",
+       "lv": "Süpürgeyle süpürüyoruz."
+      },
+      {
+       "id": "g7.4",
+       "es": "limpiar, quitar el polvo",
+       "lv": "bezle silmek, tozu silmek"
+      },
+      {
+       "id": "g7.5",
+       "es": "Quitamos el polvo.",
+       "lv": "Tozu siliyoruz."
+      },
+      {
+       "id": "g7.6",
+       "es": "Limpiamos la pizarra.",
+       "lv": "Yazı tahtasını siliyoruz."
+      }
+     ],
+     "id": "g-barrer"
+    },
+    {
+     "title": "Teşekkür etmek ve yardım etmek",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "*ayudar* ve *dar las gracias* ile kişi *a* kullanılarak söylenir: *ayudar a la conserje* — kadın hademeye yardım etmek, *dar las gracias a la hermana* — kız kardeşe teşekkür etmek."
+      }
+     ],
+     "id": "g-ayudar"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Telaffuz",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "v harfi b gibi okunur: *cavar* (kaBAR), *volver* (bolBER)."
+      },
+      {
+       "id": "i.2",
+       "lv": "rr harfleri dil birkaç kez titretilerek okunur: *barrer* (baRRER)."
+      },
+      {
+       "id": "i.3",
+       "lv": "j harfi h gibi okunur: *conserje* (konSERhe)."
+      },
+      {
+       "id": "i.4",
+       "lv": "z harfi İspanya’da th gibi okunur: *lanzar* (lanTHAR), *vez* (beth)."
+      },
+      {
+       "id": "i.5",
+       "lv": "qu harfleri k gibi okunur: *quitar* (kiTAR), *¿con qué?* (kon KE)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Alıştırma",
+   "intro": "Önce tekil, sonra çoğul cevap ver.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "¿A quién ve el granjero? (el cazador, el molinero, el carpintero) → El granjero ve al cazador, al molinero, al carpintero. → El granjero ve a los cazadores, a los molineros, a los carpinteros.",
+       "lv": "soru → tekil → çoğul"
+      },
+      {
+       "id": "u.2",
+       "es": "¿Qué ve el granjero? (la escoba, la pala, el jardín) → El granjero ve la escoba, la pala, el jardín. → El granjero ve las escobas, las palas, los jardines.",
+       "lv": "soru → tekil → çoğul"
+      },
+      {
+       "id": "u.3",
+       "es": "¿Con quién habla el granjero? (el primo, la prima, la niña) → El granjero habla con el primo, con la prima, con la niña. → El granjero habla con los primos, con las primas, con las niñas.",
+       "lv": "soru → tekil → çoğul"
+      },
+      {
+       "id": "u.4",
+       "es": "¿Con qué trabaja el granjero? (la pala, esta hacha, aquella sierra) → El granjero trabaja con la pala, con esta hacha, con aquella sierra. → El granjero trabaja con las palas, con estas hachas, con aquellas sierras.",
+       "lv": "soru → tekil → çoğul"
+      },
+      {
+       "id": "u.5",
+       "es": "¿A quién ayuda el granjero? (este carpintero, aquella mujer, la joven) → El granjero ayuda a este carpintero, a aquella mujer, a la joven. → El granjero ayuda a estos carpinteros, a aquellas mujeres, a las jóvenes.",
+       "lv": "soru → tekil → çoğul"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Çevir",
+   "intro": "İspanyolca söyle. Cevap daha sonra kartta görünür.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Hangisi daha geniş, kapı mı pencere mi?",
+       "es": "¿Qué es más ancho, la puerta o la ventana?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Kapı pencereden daha geniş.",
+       "es": "La puerta es más ancha que la ventana."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kız neyi siliyor?",
+       "es": "¿Qué limpia la niña?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Kız yazı tahtasını siliyor.",
+       "es": "La niña limpia la pizarra."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Kız tozu neyle siliyor?",
+       "es": "¿Con qué quita la niña el polvo?",
+       "also": [
+        "¿Con qué quita el polvo la niña?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Kız kiminle konuşuyor?",
+       "es": "¿Con quién habla la niña?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Bahçıvanla konuşuyor.",
+       "es": "Habla con el jardinero."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Arkadaşla mı konuşuyor?",
+       "es": "¿Habla con el amigo?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Hayır, arkadaşlarla konuşuyor.",
+       "es": "No, habla con los amigos."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Erkek çocuk kime yardım ediyor?",
+       "es": "¿A quién ayuda el niño?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Bahçıvana yardım ediyor.",
+       "es": "Ayuda al jardinero."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Kâğıdı neyle ikiye kesiyor?",
+       "es": "¿Con qué corta el papel por la mitad?",
+       "also": [
+        "¿Con qué corta el papel?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Kâğıdı makasla ikiye kesiyor.",
+       "es": "Corta el papel por la mitad con las tijeras.",
+       "also": [
+        "Corta el papel con las tijeras."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Erkek kardeş neyle resim çiziyor?",
+       "es": "¿Con qué dibuja el hermano?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Kurşun kalemle ve tebeşirle çiziyor.",
+       "es": "Dibuja con el lápiz y con la tiza."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Küreği neyle tutuyorsun?",
+       "es": "¿Con qué sostienes la pala?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Küreği elle tutuyorum.",
+       "es": "Sostengo la pala con la mano."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Neyle çalışırız?",
+       "es": "¿Con qué trabajamos?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Ellerle çalışırız.",
+       "es": "Trabajamos con las manos."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Neyle görürüz?",
+       "es": "¿Con qué vemos?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Gözlerle görürüz.",
+       "es": "Vemos con los ojos."
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Neyle duyarız?",
+       "es": "¿Con qué oímos?"
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Kulaklarla duyarız.",
+       "es": "Oímos con los oídos.",
+       "also": [
+        "Oímos con las orejas."
+       ]
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Erkek kardeş kiminle gidiyor?",
+       "es": "¿Con quién va el hermano?"
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "Erkek kardeş babayla, anneyle, öğretmenle, amcayla, teyzeyle, erkek kuzenle, kız kuzenle gidiyor.",
+       "es": "El hermano va con el padre, con la madre, con el profesor, con el tío, con la tía, con el primo, con la prima."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

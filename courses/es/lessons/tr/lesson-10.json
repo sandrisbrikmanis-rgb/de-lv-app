@@ -1,0 +1,695 @@
+{
+ "id": "lesson10",
+ "title": "Ders 10",
+ "subtitle": "ser ve estar, poder, sağlık, yaş ve meslekler",
+ "intro": "Onuncu ders: ser ve estar, poder, emir biçimleri, sağlık, yaş ve meslekler.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Diyaloglar / cümleler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo estoy sano.",
+       "lv": "Ben sağlıklıyım."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú estás sano.",
+       "lv": "Sen sağlıklısın."
+      },
+      {
+       "id": "d.3",
+       "es": "Él está sano.",
+       "lv": "O (erkek) sağlıklı."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella está sana.",
+       "lv": "O (kadın) sağlıklı."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño está sano.",
+       "lv": "Çocuk sağlıklı."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros estamos sanos.",
+       "lv": "Biz sağlıklıyız."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros estáis sanos.",
+       "lv": "Siz sağlıklısınız."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos están sanos.",
+       "lv": "Onlar sağlıklı."
+      },
+      {
+       "id": "d.9",
+       "es": "Yo puedo trabajar.",
+       "lv": "Ben çalışabilirim."
+      },
+      {
+       "id": "d.10",
+       "es": "Tú puedes trabajar.",
+       "lv": "Sen çalışabilirsin."
+      },
+      {
+       "id": "d.11",
+       "es": "Él puede trabajar.",
+       "lv": "O (erkek) çalışabilir."
+      },
+      {
+       "id": "d.12",
+       "es": "Ella puede trabajar.",
+       "lv": "O (kadın) çalışabilir."
+      },
+      {
+       "id": "d.13",
+       "es": "El niño puede trabajar.",
+       "lv": "Çocuk çalışabilir."
+      },
+      {
+       "id": "d.14",
+       "es": "Nosotros podemos trabajar.",
+       "lv": "Biz çalışabiliriz."
+      },
+      {
+       "id": "d.15",
+       "es": "Vosotros podéis trabajar.",
+       "lv": "Siz çalışabilirsiniz."
+      },
+      {
+       "id": "d.16",
+       "es": "Ellos pueden trabajar.",
+       "lv": "Onlar çalışabilir."
+      },
+      {
+       "id": "d.17",
+       "es": "Óscar, ¡que estés sano!",
+       "lv": "Óscar, sağlıklı ol!"
+      },
+      {
+       "id": "d.18",
+       "es": "Óscar y Pedro, ¡que estéis sanos!",
+       "lv": "Óscar ve Pedro, sağlıklı olun!"
+      },
+      {
+       "id": "d.19",
+       "es": "Señora García, ¡que esté sana!",
+       "lv": "Bayan García, sağlıklı olun!"
+      },
+      {
+       "id": "d.20",
+       "es": "Soy un niño.",
+       "lv": "Ben bir erkek çocuğum."
+      },
+      {
+       "id": "d.21",
+       "es": "Eres una niña.",
+       "lv": "Sen bir kızsın."
+      },
+      {
+       "id": "d.22",
+       "es": "Él es alumno.",
+       "lv": "O (erkek) öğrenci."
+      },
+      {
+       "id": "d.23",
+       "es": "Ella es alumna.",
+       "lv": "O (kız) öğrenci."
+      },
+      {
+       "id": "d.24",
+       "es": "¿Qué es el profesor? El profesor es un hombre.",
+       "lv": "Öğretmen nedir? Öğretmen bir erkektir."
+      },
+      {
+       "id": "d.25",
+       "es": "¿Quién es un hombre? El profesor es un hombre.",
+       "lv": "Kim erkektir? Öğretmen erkektir."
+      },
+      {
+       "id": "d.26",
+       "es": "¿Qué es la profesora? La profesora es una mujer.",
+       "lv": "Kadın öğretmen nedir? Kadın öğretmen bir kadındır."
+      },
+      {
+       "id": "d.27",
+       "es": "¿Quién es una mujer? La profesora es una mujer.",
+       "lv": "Kim kadındır? Kadın öğretmen kadındır."
+      },
+      {
+       "id": "d.28",
+       "es": "¿Quién está sano? Yo estoy sano. Nosotros estamos sanos.",
+       "lv": "Kim sağlıklı? Ben sağlıklıyım. Biz sağlıklıyız."
+      },
+      {
+       "id": "d.29",
+       "es": "¿Está sano el abuelo? No, el abuelo está enfermo. No puede trabajar.",
+       "lv": "Dede sağlıklı mı? Hayır, dede hasta. Çalışamaz."
+      },
+      {
+       "id": "d.30",
+       "es": "La abuela está sana. Puede trabajar.",
+       "lv": "Büyükanne sağlıklı. Çalışabilir."
+      },
+      {
+       "id": "d.31",
+       "es": "Luis y Pedro, ¿estáis sanos? Sí, estamos sanos. Podemos estudiar con aplicación.",
+       "lv": "Luis ve Pedro, sağlıklı mısınız? Evet, sağlıklıyız. Gayretle ders çalışabiliriz."
+      },
+      {
+       "id": "d.32",
+       "es": "Todos los niños están sanos. Pueden estudiar con aplicación.",
+       "lv": "Bütün çocuklar sağlıklı. Gayretle ders çalışabilirler."
+      },
+      {
+       "id": "d.33",
+       "es": "Adrián, ¿cuántos años tienes? Tengo diez años.",
+       "lv": "Adrián, kaç yaşındasın? On yaşındayım."
+      },
+      {
+       "id": "d.34",
+       "es": "¿Cuántos años tiene Ana? Ana tiene ocho años.",
+       "lv": "Ana kaç yaşında? Ana sekiz yaşında."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Kelimeler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "sano",
+       "lv": "sağlıklı",
+       "ipa": "SAno"
+      },
+      {
+       "id": "v.2",
+       "es": "estoy sano",
+       "lv": "ben sağlıklıyım",
+       "ipa": "esTOİ SAno"
+      },
+      {
+       "id": "v.3",
+       "es": "estás",
+       "lv": "sen …-sin",
+       "ipa": "esTAS"
+      },
+      {
+       "id": "v.4",
+       "es": "estamos",
+       "lv": "biz …-iz",
+       "ipa": "esTAmos"
+      },
+      {
+       "id": "v.5",
+       "es": "estáis",
+       "lv": "siz …-siniz",
+       "ipa": "esTAİS"
+      },
+      {
+       "id": "v.6",
+       "es": "poder",
+       "lv": "-ebilmek, yapabilmek",
+       "ipa": "poDER"
+      },
+      {
+       "id": "v.7",
+       "es": "puedo",
+       "lv": "ben yapabilirim",
+       "ipa": "PUEdo"
+      },
+      {
+       "id": "v.8",
+       "es": "puedes",
+       "lv": "sen yapabilirsin",
+       "ipa": "PUEdes"
+      },
+      {
+       "id": "v.9",
+       "es": "puede",
+       "lv": "o yapabilir",
+       "ipa": "PUEde"
+      },
+      {
+       "id": "v.10",
+       "es": "podemos",
+       "lv": "biz yapabiliriz",
+       "ipa": "poDEmos"
+      },
+      {
+       "id": "v.11",
+       "es": "podéis",
+       "lv": "siz yapabilirsiniz",
+       "ipa": "poDEİS"
+      },
+      {
+       "id": "v.12",
+       "es": "pueden",
+       "lv": "onlar yapabilir",
+       "ipa": "PUEden"
+      },
+      {
+       "id": "v.13",
+       "es": "¡que estés sano!",
+       "lv": "sağlıklı ol!",
+       "ipa": "ke esTES SAno"
+      },
+      {
+       "id": "v.14",
+       "es": "¡que estéis sanos!",
+       "lv": "sağlıklı olun!",
+       "ipa": "ke esTEİS SAnos"
+      },
+      {
+       "id": "v.15",
+       "es": "¡que esté sano!",
+       "lv": "sağlıklı olun! (kibarca)",
+       "ipa": "ke esTE SAno"
+      },
+      {
+       "id": "v.16",
+       "es": "el niño",
+       "lv": "erkek çocuk; çocuk",
+       "ipa": "el Nİnyo"
+      },
+      {
+       "id": "v.17",
+       "es": "el hombre",
+       "lv": "adam, erkek",
+       "ipa": "el OMbre"
+      },
+      {
+       "id": "v.18",
+       "es": "la mujer",
+       "lv": "kadın, eş",
+       "ipa": "la muHER"
+      },
+      {
+       "id": "v.19",
+       "es": "el abuelo",
+       "lv": "dede",
+       "ipa": "el aBUElo"
+      },
+      {
+       "id": "v.20",
+       "es": "la abuela",
+       "lv": "büyükanne",
+       "ipa": "la aBUEla"
+      },
+      {
+       "id": "v.21",
+       "es": "enfermo",
+       "lv": "hasta",
+       "ipa": "enFERmo"
+      },
+      {
+       "id": "v.22",
+       "es": "aplicado",
+       "lv": "çalışkan",
+       "ipa": "apliKAdo"
+      },
+      {
+       "id": "v.23",
+       "es": "con aplicación",
+       "lv": "gayretle",
+       "ipa": "kon aplikaTHYON"
+      },
+      {
+       "id": "v.24",
+       "es": "estudiar",
+       "lv": "öğrenmek, ders çalışmak",
+       "ipa": "estuDYAR"
+      },
+      {
+       "id": "v.25",
+       "es": "viejo",
+       "lv": "yaşlı, eski",
+       "ipa": "BYEho"
+      },
+      {
+       "id": "v.26",
+       "es": "el año",
+       "lv": "yıl",
+       "ipa": "el Anyo"
+      },
+      {
+       "id": "v.27",
+       "es": "los años",
+       "lv": "yıllar",
+       "ipa": "los Anyos"
+      },
+      {
+       "id": "v.28",
+       "es": "¿cuántos años tienes?",
+       "lv": "kaç yaşındasın?",
+       "ipa": "KUANtos Anyos TYEnes"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Telaffuz",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "İspanyolca o, Türkçedeki o gibi her zaman kısa ve nettir, “fon” ve “foto” kelimelerinde olduğu gibi: *poder* (poDER), *todo* (TOdo)."
+      },
+      {
+       "id": "i.2",
+       "lv": "İspanyolcada uzun ünlü yoktur: bütün ünlüler, vurgulu hecede bile kısadır: *sano* (SAno), *año* (Anyo)."
+      },
+      {
+       "id": "i.3",
+       "lv": "e her zaman orta açıklıkta okunur — ne çok kapalı ne çok açık: *enfermo* (enFERmo), *mujer* (muHER)."
+      },
+      {
+       "id": "i.4",
+       "lv": "ue çift ünlüsü tek hecede okunur: *puedo* (PUEdo), *abuelo* (aBUElo)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Dilbilgisi",
+   "groups": [
+    {
+     "title": "*ser* ve *estar*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Türkçedeki “olmak” fiilinin ve -im, -sin, -dir gibi eklerin karşılığı İspanyolcada iki fiildir. *ser* — birinin kim veya ne olduğu (kişi, meslek, kalıcı özellik): *Soy un niño. Es alumno.* *estar* — kendini nasıl hissettiği veya nerede olduğu: *Estoy sano. El abuelo está enfermo.*"
+      }
+     ]
+    },
+    {
+     "title": "*ser* — şimdiki zaman",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "yo soy",
+       "lv": "ben …-im"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú eres",
+       "lv": "sen …-sin"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella es",
+       "lv": "o …-dir"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros somos",
+       "lv": "biz …-iz"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros sois",
+       "lv": "siz …-siniz"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas son",
+       "lv": "onlar …-dir"
+      }
+     ],
+     "id": "g-ser"
+    },
+    {
+     "title": "*estar* — şimdiki zaman",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "yo estoy",
+       "lv": "ben …-im"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú estás",
+       "lv": "sen …-sin"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella está",
+       "lv": "o …-dir"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros estamos",
+       "lv": "biz …-iz"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros estáis",
+       "lv": "siz …-siniz"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas están",
+       "lv": "onlar …-dir"
+      }
+     ],
+     "id": "g-estar"
+    },
+    {
+     "title": "*ser* — emir",
+     "items": [
+      {
+       "id": "g4.1",
+       "es": "¡sé!, ¡sed!, ¡sea!",
+       "lv": "ol!, olun! (arkadaşlara), olun! (kibarca)"
+      },
+      {
+       "id": "g4.2",
+       "lv": "“Sağlıklı ol!” dileği İspanyolcada *que* ile söylenir: *¡Que estés sano!* Bu biçimi şimdilik kalıp olarak öğren."
+      }
+     ],
+     "id": "g-imp"
+    },
+    {
+     "title": "*poder* — -ebilmek, yapabilmek",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "*poder* düzensiz çekilir: vurgulu hecede o yerine ue gelir."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo puedo",
+       "lv": "ben yapabilirim"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú puedes",
+       "lv": "sen yapabilirsin"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella puede",
+       "lv": "o yapabilir"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros podemos",
+       "lv": "biz yapabiliriz"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros podéis",
+       "lv": "siz yapabilirsiniz"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas pueden",
+       "lv": "onlar yapabilir"
+      }
+     ],
+     "id": "g-poder"
+    },
+    {
+     "title": "Yaş",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Yaş İspanyolcada *tener* — “sahip olmak” fiiliyle söylenir: *Tengo diez años.* — On yaşındayım. *tener* fiilinin tamamını 11. derste öğreneceksin."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Çevir",
+   "intro": "İspanyolca söyle. Cevap daha sonra kartta görünür.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Sağlıklı mısın?",
+       "es": "¿Estás sano?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Evet, sağlıklıyım.",
+       "es": "Sí, estoy sano.",
+       "also": [
+        "Sí, yo estoy sano."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Pablo sağlıklı mı?",
+       "es": "¿Está sano Pablo?",
+       "also": [
+        "¿Pablo está sano?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Hayır, Pablo sağlıklı değil, hasta.",
+       "es": "No, Pablo no está sano, está enfermo."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "O çalışabilir mi?",
+       "es": "¿Puede trabajar?",
+       "also": [
+        "¿Puede él trabajar?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Hayır, o çalışamaz.",
+       "es": "No, no puede trabajar."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Dede yaşlı mı?",
+       "es": "¿Es viejo el abuelo?",
+       "also": [
+        "¿El abuelo es viejo?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Evet, o çok yaşlı.",
+       "es": "Sí, es muy viejo."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Dede ve büyükanne çok yaşlı.",
+       "es": "El abuelo y la abuela son muy viejos."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Adrián kaç yaşında?",
+       "es": "¿Cuántos años tiene Adrián?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Adrián dokuz yaşında.",
+       "es": "Adrián tiene nueve años."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Sen kimsin?",
+       "es": "¿Quién eres?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Ben bir erkeğim.",
+       "es": "Soy un hombre."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "O öğretmen mi?",
+       "es": "¿Es profesor?",
+       "also": [
+        "¿Él es profesor?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Hayır, o bir işçi.",
+       "es": "No, es obrero."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Öğretmen nedir?",
+       "es": "¿Qué es el profesor?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Öğretmen bir erkektir.",
+       "es": "El profesor es un hombre."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Kadın öğretmen nedir?",
+       "es": "¿Qué es la profesora?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Kadın öğretmen bir kadındır.",
+       "es": "La profesora es una mujer."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Kim çalışabilir?",
+       "es": "¿Quién puede trabajar?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Hepimiz çalışabiliriz.",
+       "es": "Todos podemos trabajar."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

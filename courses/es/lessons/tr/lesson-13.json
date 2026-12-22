@@ -1,0 +1,909 @@
+{
+ "id": "lesson13",
+ "title": "Ders 13",
+ "subtitle": "El cuerpo — vücudun bölümleri, jimnastik, cada ve çoğul",
+ "intro": "On üçüncü ders: vücut, vücudun bölümleri, jimnastik, dönüşlü fiiller ve çoğul.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Metin / Okuma",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "La persona tiene una cabeza, un cuello, un torso, dos brazos, dos manos, dos piernas y dos pies.",
+       "lv": "İnsanın bir başı, bir boynu, bir gövdesi, iki kolu, iki eli, iki bacağı ve iki ayağı var."
+      },
+      {
+       "id": "d.2",
+       "es": "¿Cómo es la cabeza? La cabeza es redonda.",
+       "lv": "Baş nasıl? Baş yuvarlak."
+      },
+      {
+       "id": "d.3",
+       "es": "El cuello es corto.",
+       "lv": "Boyun kısa."
+      },
+      {
+       "id": "d.4",
+       "es": "El torso es largo.",
+       "lv": "Gövde uzun."
+      },
+      {
+       "id": "d.5",
+       "es": "El brazo también es largo.",
+       "lv": "Kol da uzun."
+      },
+      {
+       "id": "d.6",
+       "es": "La mano es pequeña.",
+       "lv": "El küçük."
+      },
+      {
+       "id": "d.7",
+       "es": "La pierna es gruesa.",
+       "lv": "Bacak kalın."
+      },
+      {
+       "id": "d.8",
+       "es": "El pie es fino.",
+       "lv": "Ayak ince."
+      },
+      {
+       "id": "d.9",
+       "es": "El pecho está delante, pero la espalda está detrás.",
+       "lv": "Göğüs önde ama sırt arkada."
+      },
+      {
+       "id": "d.10",
+       "es": "Cada mano tiene cinco dedos.",
+       "lv": "Her elin beş parmağı var."
+      },
+      {
+       "id": "d.11",
+       "es": "Las dos manos tienen diez dedos.",
+       "lv": "İki elin on parmağı var."
+      },
+      {
+       "id": "d.12",
+       "es": "Cada pie tiene cinco dedos.",
+       "lv": "Her ayağın beş parmağı var."
+      },
+      {
+       "id": "d.13",
+       "es": "Los dos pies tienen diez dedos.",
+       "lv": "İki ayağın on parmağı var."
+      },
+      {
+       "id": "d.14",
+       "es": "Cada dedo tiene una uña.",
+       "lv": "Her parmağın bir tırnağı var."
+      },
+      {
+       "id": "d.15",
+       "es": "Me corto y me limpio las uñas a menudo.",
+       "lv": "Tırnaklarımı sık sık kesiyorum ve temizliyorum."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Kelimeler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "el cuerpo",
+       "lv": "vücut",
+       "ipa": "el KUERpo"
+      },
+      {
+       "id": "v.2",
+       "es": "la persona",
+       "lv": "insan",
+       "ipa": "la perSOna"
+      },
+      {
+       "id": "v.3",
+       "es": "la cabeza",
+       "lv": "baş, kafa",
+       "ipa": "la kaBEtha"
+      },
+      {
+       "id": "v.4",
+       "es": "el cuello",
+       "lv": "boyun",
+       "ipa": "el KUEyo"
+      },
+      {
+       "id": "v.5",
+       "es": "el torso",
+       "lv": "gövde",
+       "ipa": "el TORso"
+      },
+      {
+       "id": "v.6",
+       "es": "el brazo",
+       "lv": "kol",
+       "ipa": "el BRAtho"
+      },
+      {
+       "id": "v.7",
+       "es": "la mano, las manos",
+       "lv": "el, eller",
+       "ipa": "la MAno, las MAnos"
+      },
+      {
+       "id": "v.8",
+       "es": "la pierna, las piernas",
+       "lv": "bacak, bacaklar",
+       "ipa": "la PYERna, las PYERnas"
+      },
+      {
+       "id": "v.9",
+       "es": "el pie, los pies",
+       "lv": "ayak, ayaklar",
+       "ipa": "el pye, los pyes"
+      },
+      {
+       "id": "v.10",
+       "es": "redondo",
+       "lv": "yuvarlak",
+       "ipa": "rreDONdo"
+      },
+      {
+       "id": "v.11",
+       "es": "largo",
+       "lv": "uzun",
+       "ipa": "LARgo"
+      },
+      {
+       "id": "v.12",
+       "es": "corto",
+       "lv": "kısa",
+       "ipa": "KORto"
+      },
+      {
+       "id": "v.13",
+       "es": "grueso",
+       "lv": "kalın",
+       "ipa": "GRUEso"
+      },
+      {
+       "id": "v.14",
+       "es": "fino",
+       "lv": "ince",
+       "ipa": "Fİno"
+      },
+      {
+       "id": "v.15",
+       "es": "el pecho",
+       "lv": "göğüs",
+       "ipa": "el PEço"
+      },
+      {
+       "id": "v.16",
+       "es": "delante",
+       "lv": "önde",
+       "ipa": "deLANte"
+      },
+      {
+       "id": "v.17",
+       "es": "la espalda",
+       "lv": "sırt",
+       "ipa": "la esPALda"
+      },
+      {
+       "id": "v.18",
+       "es": "detrás",
+       "lv": "arkada",
+       "ipa": "deTRAS"
+      },
+      {
+       "id": "v.19",
+       "es": "¿dónde?",
+       "lv": "nerede?",
+       "ipa": "DONde"
+      },
+      {
+       "id": "v.20",
+       "es": "cada",
+       "lv": "her",
+       "ipa": "KAda"
+      },
+      {
+       "id": "v.21",
+       "es": "el dedo",
+       "lv": "parmak",
+       "ipa": "el DEdo"
+      },
+      {
+       "id": "v.22",
+       "es": "el dedo del pie",
+       "lv": "ayak parmağı",
+       "ipa": "el DEdo del pye"
+      },
+      {
+       "id": "v.23",
+       "es": "los dos, ambos",
+       "lv": "her ikisi",
+       "ipa": "los dos, AMbos"
+      },
+      {
+       "id": "v.24",
+       "es": "la uña, las uñas",
+       "lv": "tırnak, tırnaklar",
+       "ipa": "la Unya, las Unyas"
+      },
+      {
+       "id": "v.25",
+       "es": "cortar",
+       "lv": "kesmek",
+       "ipa": "korTAR"
+      },
+      {
+       "id": "v.26",
+       "es": "limpiar",
+       "lv": "temizlemek",
+       "ipa": "limPYAR"
+      },
+      {
+       "id": "v.27",
+       "es": "hacer gimnasia",
+       "lv": "jimnastik yapmak",
+       "ipa": "aTHER himNAsya"
+      },
+      {
+       "id": "v.28",
+       "es": "levantar",
+       "lv": "kaldırmak",
+       "ipa": "lebanTAR"
+      },
+      {
+       "id": "v.29",
+       "es": "dar",
+       "lv": "vermek",
+       "ipa": "dar"
+      },
+      {
+       "id": "v.30",
+       "es": "el paso",
+       "lv": "adım",
+       "ipa": "el PAso"
+      },
+      {
+       "id": "v.31",
+       "es": "quedarse",
+       "lv": "kalmak",
+       "ipa": "keDARse"
+      },
+      {
+       "id": "v.32",
+       "es": "darse la vuelta",
+       "lv": "arkasını dönmek",
+       "ipa": "DARse la BUELta"
+      },
+      {
+       "id": "v.33",
+       "es": "estirar",
+       "lv": "uzatmak, germek",
+       "ipa": "estiRAR"
+      },
+      {
+       "id": "v.34",
+       "es": "bajar",
+       "lv": "indirmek",
+       "ipa": "baHAR"
+      },
+      {
+       "id": "v.35",
+       "es": "girar",
+       "lv": "çevirmek, döndürmek",
+       "ipa": "hiRAR"
+      },
+      {
+       "id": "v.36",
+       "es": "a la izquierda",
+       "lv": "sola",
+       "ipa": "a la ithKYERda"
+      },
+      {
+       "id": "v.37",
+       "es": "a la derecha",
+       "lv": "sağa",
+       "ipa": "a la deREça"
+      },
+      {
+       "id": "v.38",
+       "es": "mantener",
+       "lv": "tutmak",
+       "ipa": "manteNER"
+      },
+      {
+       "id": "v.39",
+       "es": "recto",
+       "lv": "düz, dik",
+       "ipa": "RREKto"
+      },
+      {
+       "id": "v.40",
+       "es": "respirar",
+       "lv": "nefes almak",
+       "ipa": "rrespiRAR"
+      },
+      {
+       "id": "v.41",
+       "es": "hondo",
+       "lv": "derin",
+       "ipa": "ONdo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Telaffuz",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "z harfi İspanya’da th gibi okunur: *cabeza* (kaBEtha), *brazo* (BRAtho), *izquierda* (ithKYERda)."
+      },
+      {
+       "id": "i.2",
+       "lv": "g harfi e ve i’den önce h gibi okunur: *gimnasia* (himNAsya), *girar* (hiRAR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "ue ve ie çift ünlüleri tek hecede okunur: *cuello* (KUEyo), *pierna* (PYERna), *vuelta* (BUELta)."
+      },
+      {
+       "id": "i.4",
+       "lv": "h harfi okunmaz: *hondo* (ONdo), *hacer* (aTHER)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Dilbilgisi",
+   "groups": [
+    {
+     "title": "Şimdiki zamanda e → ie ve o → ue",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "*tener*, *poder* ve *contar* gibi, bazı fiillerde vurgulu hecedeki kök ünlüsü değişir."
+      },
+      {
+       "id": "g1.2",
+       "es": "mantener — mantengo, mantienes, mantiene",
+       "lv": "tutmak — ben tutuyorum, sen tutuyorsun, o tutuyor"
+      },
+      {
+       "id": "g1.3",
+       "es": "cerrar — cierro, cierras, cierra",
+       "lv": "kapatmak — ben kapatıyorum, sen kapatıyorsun, o kapatıyor"
+      },
+      {
+       "id": "g1.4",
+       "es": "contar — cuento, cuentas, cuenta",
+       "lv": "saymak — ben sayıyorum, sen sayıyorsun, o sayıyor"
+      }
+     ]
+    },
+    {
+     "title": "Dönüşlü fiil: *darse la vuelta* — arkasını dönmek",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "yo me doy la vuelta",
+       "lv": "ben arkamı dönüyorum"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú te das la vuelta",
+       "lv": "sen arkanı dönüyorsun"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella se da la vuelta",
+       "lv": "o arkasını dönüyor"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros nos damos la vuelta",
+       "lv": "biz arkamızı dönüyoruz"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros os dais la vuelta",
+       "lv": "siz arkanızı dönüyorsunuz"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas se dan la vuelta",
+       "lv": "onlar arkasını dönüyor"
+      }
+     ],
+     "id": "g-vuelta"
+    },
+    {
+     "title": "*darse la vuelta* ile emir",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "¡date la vuelta!",
+       "lv": "arkanı dön!"
+      },
+      {
+       "id": "g3.2",
+       "es": "¡daos la vuelta!",
+       "lv": "arkanızı dönün! (arkadaşlara)"
+      },
+      {
+       "id": "g3.3",
+       "es": "Señora García, ¡dese la vuelta!",
+       "lv": "Bayan García, arkanızı dönün!"
+      }
+     ],
+     "id": "g-pav1"
+    },
+    {
+     "title": "*respirar* — nefes almak",
+     "items": [
+      {
+       "id": "g4.1",
+       "es": "yo respiro",
+       "lv": "ben nefes alıyorum"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú respiras",
+       "lv": "sen nefes alıyorsun"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella respira",
+       "lv": "o nefes alıyor"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros respiramos",
+       "lv": "biz nefes alıyoruz"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros respiráis",
+       "lv": "siz nefes alıyorsunuz"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas respiran",
+       "lv": "onlar nefes alıyor"
+      }
+     ],
+     "id": "g-resp"
+    },
+    {
+     "title": "*respirar* ile emir",
+     "items": [
+      {
+       "id": "g5.1",
+       "es": "Pablo, ¡respira hondo!",
+       "lv": "Pablo, derin nefes al!"
+      },
+      {
+       "id": "g5.2",
+       "es": "Pablo y Pedro, ¡respirad hondo!",
+       "lv": "Pablo ve Pedro, derin nefes alın!"
+      },
+      {
+       "id": "g5.3",
+       "es": "Señora García, ¡respire hondo!",
+       "lv": "Bayan García, derin nefes alın!"
+      }
+     ],
+     "id": "g-pav2"
+    },
+    {
+     "title": "Vücudun bölümleri",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "İspanyolcada vücudun bölümleriyle genellikle *mi*, *tu* değil, artikel kullanılır: *Me corto las uñas.* — Tırnaklarımı kesiyorum. *Levanto la mano.* — Elimi kaldırıyorum."
+      }
+     ]
+    },
+    {
+     "title": "*cada* — her",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*cada* ne cinsiyete ne sayıya göre değişir."
+      },
+      {
+       "id": "g7.2",
+       "es": "cada dedo, cada mano, cada pie",
+       "lv": "her parmak, her el, her ayak"
+      },
+      {
+       "id": "g7.3",
+       "lv": "“Bütün” *todos los*, *todas las* demektir: *todos los dedos* — bütün parmaklar."
+      }
+     ]
+    },
+    {
+     "title": "-s ile çoğul",
+     "items": [
+      {
+       "id": "g8.1",
+       "es": "el brazo — los brazos",
+       "lv": "kol — kollar"
+      },
+      {
+       "id": "g8.2",
+       "es": "la mano — las manos",
+       "lv": "el — eller"
+      },
+      {
+       "id": "g8.3",
+       "es": "el pie — los pies",
+       "lv": "ayak — ayaklar"
+      },
+      {
+       "id": "g8.4",
+       "es": "la pierna — las piernas",
+       "lv": "bacak — bacaklar"
+      }
+     ]
+    },
+    {
+     "title": "-es ile çoğul",
+     "items": [
+      {
+       "id": "g9.1",
+       "es": "el árbol — los árboles",
+       "lv": "ağaç — ağaçlar"
+      },
+      {
+       "id": "g9.2",
+       "es": "la mujer — las mujeres",
+       "lv": "kadın — kadınlar"
+      },
+      {
+       "id": "g9.3",
+       "es": "la flor — las flores",
+       "lv": "çiçek — çiçekler"
+      },
+      {
+       "id": "g9.4",
+       "es": "la pared — las paredes",
+       "lv": "duvar — duvarlar"
+      }
+     ]
+    },
+    {
+     "title": "-a ile dişil isimler",
+     "items": [
+      {
+       "id": "g10.1",
+       "lv": "-a ile biten dişil kelimeler çoğulda -s alır."
+      },
+      {
+       "id": "g10.2",
+       "es": "el profesor — la profesora — las profesoras",
+       "lv": "erkek öğretmen — kadın öğretmen — kadın öğretmenler"
+      },
+      {
+       "id": "g10.3",
+       "es": "el alumno — la alumna — las alumnas",
+       "lv": "erkek öğrenci — kız öğrenci — kız öğrenciler"
+      },
+      {
+       "id": "g10.4",
+       "es": "el obrero — la obrera — las obreras",
+       "lv": "erkek işçi — kadın işçi — kadın işçiler"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Alıştırma",
+   "intro": "Cümleyi değiştir: ben → o → biz.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "Levanto las piernas. → Levanta las piernas. → Levantamos las piernas.",
+       "lv": "ben → o → biz"
+      },
+      {
+       "id": "u.2",
+       "es": "Levanto los brazos. → Levanta los brazos. → Levantamos los brazos.",
+       "lv": "ben → o → biz"
+      },
+      {
+       "id": "u.3",
+       "es": "Doy dos pasos. → Da dos pasos. → Damos dos pasos.",
+       "lv": "ben → o → biz"
+      },
+      {
+       "id": "u.4",
+       "es": "Me quedo de pie. → Se queda de pie. → Nos quedamos de pie.",
+       "lv": "ben → o → biz"
+      },
+      {
+       "id": "u.5",
+       "es": "Me doy la vuelta. → Se da la vuelta. → Nos damos la vuelta.",
+       "lv": "ben → o → biz"
+      },
+      {
+       "id": "u.6",
+       "es": "Estiro un brazo. → Estira un brazo. → Estiramos un brazo.",
+       "lv": "ben → o → biz"
+      },
+      {
+       "id": "u.7",
+       "es": "Estiro los dos brazos. → Estira los dos brazos. → Estiramos los dos brazos.",
+       "lv": "ben → o → biz"
+      },
+      {
+       "id": "u.8",
+       "es": "Bajo los dos brazos. → Baja los dos brazos. → Bajamos los dos brazos.",
+       "lv": "ben → o → biz"
+      },
+      {
+       "id": "u.9",
+       "es": "Giro la cabeza a la izquierda. → Gira la cabeza a la izquierda. → Giramos la cabeza a la izquierda.",
+       "lv": "ben → o → biz"
+      },
+      {
+       "id": "u.10",
+       "es": "Giro la cabeza a la derecha. → Gira la cabeza a la derecha. → Giramos la cabeza a la derecha.",
+       "lv": "ben → o → biz"
+      },
+      {
+       "id": "u.11",
+       "es": "Mantengo la cabeza recta. → Mantiene la cabeza recta. → Mantenemos la cabeza recta.",
+       "lv": "ben → o → biz"
+      },
+      {
+       "id": "u.12",
+       "es": "Respiro hondo. → Respira hondo. → Respiramos hondo.",
+       "lv": "ben → o → biz"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Çevir",
+   "intro": "İspanyolca söyle. Cevap daha sonra kartta görünür.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "İnsanın kaç kolu var?",
+       "es": "¿Cuántos brazos tiene una persona?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Kaç bacağın var?",
+       "es": "¿Cuántas piernas tienes?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Baş nasıl?",
+       "es": "¿Cómo es la cabeza?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Gövde nasıl?",
+       "es": "¿Cómo es el torso?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Kol nasıl?",
+       "es": "¿Cómo es el brazo?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Bacak nasıl?",
+       "es": "¿Cómo es la pierna?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Kol küçük ama bacak büyük.",
+       "es": "El brazo es pequeño, pero la pierna es grande."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Göğüs nerede?",
+       "es": "¿Dónde está el pecho?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Sırt nerede?",
+       "es": "¿Dónde está la espalda?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Göğüs önde, sırt arkada.",
+       "es": "El pecho está delante, la espalda está detrás."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Elin kaç parmağı var?",
+       "es": "¿Cuántos dedos tiene la mano?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Elin beş parmağı var.",
+       "es": "La mano tiene cinco dedos."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "İki elin kaç parmağı var?",
+       "es": "¿Cuántos dedos tienen las dos manos?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "İki elin on parmağı var.",
+       "es": "Las dos manos tienen diez dedos."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Parmağın neyi var?",
+       "es": "¿Qué tiene el dedo?"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Parmağın bir tırnağı var.",
+       "es": "El dedo tiene una uña."
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Ne yapıyorsun?",
+       "es": "¿Qué haces?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Tırnaklarımı kesiyorum ve temizliyorum.",
+       "es": "Me corto y me limpio las uñas."
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Pablo ne yapıyor?",
+       "es": "¿Qué hace Pablo?"
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "O jimnastik yapıyor.",
+       "es": "Hace gimnasia."
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Onlar nasıl jimnastik yapıyor?",
+       "es": "¿Cómo hacen gimnasia?"
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Bacaklarını ve kollarını kaldırıyorlar.",
+       "es": "Levantan las piernas y los brazos."
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "İki kollarını da uzatıyorlar.",
+       "es": "Estiran los dos brazos.",
+       "also": [
+        "Estiran ambos brazos."
+       ]
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "İki kollarını da indiriyorlar.",
+       "es": "Bajan los dos brazos.",
+       "also": [
+        "Bajan ambos brazos."
+       ]
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "Başlarını sağa çeviriyorlar.",
+       "es": "Giran la cabeza a la derecha."
+      },
+      {
+       "id": "t.26",
+       "type": "translate",
+       "lv": "Kim derin nefes alıyor?",
+       "es": "¿Quién respira hondo?"
+      },
+      {
+       "id": "t.27",
+       "type": "translate",
+       "lv": "Javier ve Ana derin nefes alıyor.",
+       "es": "Javier y Ana respiran hondo."
+      },
+      {
+       "id": "t.28",
+       "type": "translate",
+       "lv": "Roberto da jimnastik yapıyor mu?",
+       "es": "¿Roberto también hace gimnasia?",
+       "also": [
+        "¿Hace gimnasia también Roberto?"
+       ]
+      },
+      {
+       "id": "t.29",
+       "type": "translate",
+       "lv": "Hayır, Roberto ve Juan jimnastik yapmıyor.",
+       "es": "No, Roberto y Juan no hacen gimnasia."
+      },
+      {
+       "id": "t.30",
+       "type": "translate",
+       "lv": "Roberto, jimnastik yap!",
+       "es": "Roberto, ¡haz gimnasia!"
+      },
+      {
+       "id": "t.31",
+       "type": "translate",
+       "lv": "Roberto ve Juan, jimnastik yapın!",
+       "es": "Roberto y Juan, ¡haced gimnasia!"
+      },
+      {
+       "id": "t.32",
+       "type": "translate",
+       "lv": "Bayan García, jimnastik yapın!",
+       "es": "Señora García, ¡haga gimnasia!"
+      },
+      {
+       "id": "t.33",
+       "type": "translate",
+       "lv": "İki adım atın ve sonra olduğunuz yerde durun!",
+       "es": "¡Dé dos pasos y después quédese de pie!"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

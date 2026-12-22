@@ -1,0 +1,715 @@
+{
+ "id": "lesson12",
+ "title": "Ders 12",
+ "subtitle": "Karşılaştırma dereceleri, que / como, yaş, sıfatlar ve renkler",
+ "intro": "On ikinci ders: karşılaştırma dereceleri, que ve como, yaş, sıfatlar ve renkler.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Diyaloglar / cümleler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Cómo te llamas? Me llamo Luis Hoyos.",
+       "lv": "Adın ne? Adım Luis Hoyos."
+      },
+      {
+       "id": "d.2",
+       "es": "¿Cuántos hermanos tienes, Luis? Tengo un hermano.",
+       "lv": "Kaç erkek kardeşin var, Luis? Bir erkek kardeşim var."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Cómo se llama? Se llama Mario.",
+       "lv": "Onun adı ne? Onun adı Mario."
+      },
+      {
+       "id": "d.4",
+       "es": "¿Es alto Mario? No, es más bajo que yo.",
+       "lv": "Mario uzun boylu mu? Hayır, o benden kısa."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Cuántos años tienes? Tengo doce años.",
+       "lv": "Kaç yaşındasın? On iki yaşındayım."
+      },
+      {
+       "id": "d.6",
+       "es": "¿Cuántos años tiene Mario? Mario tiene diez años.",
+       "lv": "Mario kaç yaşında? Mario on yaşında."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Cuántas hermanas tienes? Tengo dos hermanas.",
+       "lv": "Kaç kız kardeşin var? İki kız kardeşim var."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Cómo se llaman? Se llaman Isabel e Inés.",
+       "lv": "Onların adları ne? Adları Isabel ve Inés."
+      },
+      {
+       "id": "d.9",
+       "es": "Inés es mayor que yo; tiene trece años.",
+       "lv": "Inés benden büyük; o on üç yaşında."
+      },
+      {
+       "id": "d.10",
+       "es": "Tiene la misma edad que mi primo.",
+       "lv": "O, erkek kuzenimle aynı yaşta."
+      },
+      {
+       "id": "d.11",
+       "es": "¿Quién es el mayor? La abuela es la mayor.",
+       "lv": "En yaşlı kim? En yaşlı olan büyükanne."
+      },
+      {
+       "id": "d.12",
+       "es": "¿Quién es mayor, la profesora o el profesor?",
+       "lv": "Kim daha yaşlı, kadın öğretmen mi, erkek öğretmen mi?"
+      },
+      {
+       "id": "d.13",
+       "es": "La profesora tiene la misma edad que el profesor.",
+       "lv": "Kadın öğretmen, erkek öğretmenle aynı yaşta."
+      },
+      {
+       "id": "d.14",
+       "es": "¿Quién es la menor? Isabel es la menor.",
+       "lv": "En küçük kim? En küçük olan Isabel."
+      },
+      {
+       "id": "d.15",
+       "es": "El hermano es perezoso, pero la hermana es aplicada.",
+       "lv": "Erkek kardeş tembel ama kız kardeş çalışkan."
+      },
+      {
+       "id": "d.16",
+       "es": "El alumno es bajo, pero el profesor es alto.",
+       "lv": "Öğrenci kısa boylu ama öğretmen uzun boylu."
+      },
+      {
+       "id": "d.17",
+       "es": "La alumna es joven, pero la profesora es mayor.",
+       "lv": "Kız öğrenci genç ama kadın öğretmen yaşlı."
+      },
+      {
+       "id": "d.18",
+       "es": "El hijo está sano, pero la hija está enferma.",
+       "lv": "Oğul sağlıklı ama kız evlat hasta."
+      },
+      {
+       "id": "d.19",
+       "es": "El bolígrafo es azul, el lápiz es marrón.",
+       "lv": "Tükenmez kalem mavi, kurşun kalem kahverengi."
+      },
+      {
+       "id": "d.20",
+       "es": "La regla es amarilla, la goma de borrar es gris.",
+       "lv": "Cetvel sarı, silgi gri."
+      },
+      {
+       "id": "d.21",
+       "es": "El árbol es verde, la flor es roja.",
+       "lv": "Ağaç yeşil, çiçek kırmızı."
+      },
+      {
+       "id": "d.22",
+       "es": "La tinta es negra, la tiza es blanca.",
+       "lv": "Mürekkep siyah, tebeşir beyaz."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Kelimeler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "llamarse",
+       "lv": "adı … olmak",
+       "ipa": "yaMARse"
+      },
+      {
+       "id": "v.2",
+       "es": "¿cómo te llamas?",
+       "lv": "adın ne?",
+       "ipa": "KOmo te YAmas"
+      },
+      {
+       "id": "v.3",
+       "es": "me llamo",
+       "lv": "benim adım",
+       "ipa": "me YAmo"
+      },
+      {
+       "id": "v.4",
+       "es": "el hoyo",
+       "lv": "çukur",
+       "ipa": "el Oyo"
+      },
+      {
+       "id": "v.5",
+       "es": "¿cuántos?, ¿cuántas?",
+       "lv": "kaç?",
+       "ipa": "KUANtos, KUANtas"
+      },
+      {
+       "id": "v.6",
+       "es": "alto",
+       "lv": "uzun boylu",
+       "ipa": "ALto"
+      },
+      {
+       "id": "v.7",
+       "es": "bajo",
+       "lv": "kısa boylu",
+       "ipa": "BAho"
+      },
+      {
+       "id": "v.8",
+       "es": "más bajo que yo",
+       "lv": "benden kısa",
+       "ipa": "mas BAho ke yo"
+      },
+      {
+       "id": "v.9",
+       "es": "mayor",
+       "lv": "yaşça daha büyük",
+       "ipa": "maYOR"
+      },
+      {
+       "id": "v.10",
+       "es": "joven",
+       "lv": "genç",
+       "ipa": "HOben"
+      },
+      {
+       "id": "v.11",
+       "es": "menor",
+       "lv": "yaşça daha küçük",
+       "ipa": "meNOR"
+      },
+      {
+       "id": "v.12",
+       "es": "la misma edad que",
+       "lv": "ile aynı yaşta",
+       "ipa": "la MİSma eDAD ke"
+      },
+      {
+       "id": "v.13",
+       "es": "mi",
+       "lv": "benim",
+       "ipa": "mi"
+      },
+      {
+       "id": "v.14",
+       "es": "el primo",
+       "lv": "erkek kuzen",
+       "ipa": "el PRİmo"
+      },
+      {
+       "id": "v.15",
+       "es": "el mayor, la mayor",
+       "lv": "yaşça en büyük",
+       "ipa": "el maYOR, la maYOR"
+      },
+      {
+       "id": "v.16",
+       "es": "el menor, la menor",
+       "lv": "yaşça en küçük",
+       "ipa": "el meNOR, la meNOR"
+      },
+      {
+       "id": "v.17",
+       "es": "perezoso",
+       "lv": "tembel",
+       "ipa": "pereTHOso"
+      },
+      {
+       "id": "v.18",
+       "es": "aplicado",
+       "lv": "çalışkan",
+       "ipa": "apliKAdo"
+      },
+      {
+       "id": "v.19",
+       "es": "azul",
+       "lv": "mavi",
+       "ipa": "aTHUL"
+      },
+      {
+       "id": "v.20",
+       "es": "marrón",
+       "lv": "kahverengi",
+       "ipa": "maRRON"
+      },
+      {
+       "id": "v.21",
+       "es": "amarillo",
+       "lv": "sarı",
+       "ipa": "amaRİyo"
+      },
+      {
+       "id": "v.22",
+       "es": "la regla",
+       "lv": "cetvel",
+       "ipa": "la RREgla"
+      },
+      {
+       "id": "v.23",
+       "es": "gris",
+       "lv": "gri",
+       "ipa": "gris"
+      },
+      {
+       "id": "v.24",
+       "es": "el árbol",
+       "lv": "ağaç",
+       "ipa": "el ARbol"
+      },
+      {
+       "id": "v.25",
+       "es": "verde",
+       "lv": "yeşil",
+       "ipa": "BERde"
+      },
+      {
+       "id": "v.26",
+       "es": "la flor",
+       "lv": "çiçek",
+       "ipa": "la flor"
+      },
+      {
+       "id": "v.27",
+       "es": "rojo",
+       "lv": "kırmızı",
+       "ipa": "RRoho"
+      },
+      {
+       "id": "v.28",
+       "es": "la tinta",
+       "lv": "mürekkep",
+       "ipa": "la TİNta"
+      },
+      {
+       "id": "v.29",
+       "es": "la tiza",
+       "lv": "tebeşir",
+       "ipa": "la Tİtha"
+      },
+      {
+       "id": "v.30",
+       "es": "blanco",
+       "lv": "beyaz",
+       "ipa": "BLANko"
+      },
+      {
+       "id": "v.31",
+       "es": "negro",
+       "lv": "siyah",
+       "ipa": "NEgro"
+      },
+      {
+       "id": "v.32",
+       "es": "el hijo, la hija",
+       "lv": "oğul, kız evlat",
+       "ipa": "el İho, la İha"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Telaffuz",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "ll harfleri hemen hemen Türkçedeki y gibi okunur: *llamarse* (yaMARse), *amarillo* (amaRİyo)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Kelime başındaki r ve rr dil birkaç kez titretilerek okunur: *rojo* (RRoho), *marrón* (maRRON)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Ünlüden önceki y, Türkçedeki y gibi okunur: *mayor* (maYOR), *hoyo* (Oyo)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Dilbilgisi",
+   "groups": [
+    {
+     "title": "Üstünlük derecesi",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Üstünlük derecesi, sıfattan önce *más* (daha) veya *menos* (daha az) getirilerek yapılır. Karşılaştırma *que* ile yapılır (Türkçede -den/-dan)."
+      },
+      {
+       "id": "g1.2",
+       "es": "alto — más alto",
+       "lv": "uzun — daha uzun"
+      },
+      {
+       "id": "g1.3",
+       "es": "bajo — más bajo",
+       "lv": "kısa — daha kısa"
+      },
+      {
+       "id": "g1.4",
+       "es": "Mario es más bajo que yo.",
+       "lv": "Mario benden kısa."
+      }
+     ]
+    },
+    {
+     "title": "Eşitlik: *tan ... como*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Eşitlik *tan ... como* (… kadar) ile söylenir. Yaş için *la misma edad que* veya *tantos años como* denir."
+      },
+      {
+       "id": "g2.2",
+       "es": "Inés es tan alta como mi primo.",
+       "lv": "Inés, erkek kuzenim kadar uzun boylu."
+      },
+      {
+       "id": "g2.3",
+       "es": "Inés tiene la misma edad que mi primo.",
+       "lv": "Inés, erkek kuzenimle aynı yaşta."
+      }
+     ]
+    },
+    {
+     "title": "En üstünlük derecesi",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "En üstünlük derecesi belirli artikel ve *más* ile yapılır: *el más alto, la más alta*."
+      },
+      {
+       "id": "g3.2",
+       "es": "Isabel es la más joven.",
+       "lv": "En genç olan Isabel."
+      },
+      {
+       "id": "g3.3",
+       "es": "La abuela es la mayor.",
+       "lv": "En yaşlı olan büyükanne."
+      }
+     ]
+    },
+    {
+     "title": "Yaş: *mayor* ve *menor*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "İnsanların yaşından söz ederken genellikle *más viejo* değil, *mayor* (yaşça daha büyük) ve *menor* (yaşça daha küçük) denir."
+      },
+      {
+       "id": "g4.2",
+       "es": "Inés es mayor que yo.",
+       "lv": "Inés benden büyük."
+      }
+     ]
+    },
+    {
+     "title": "Düzensiz karşılaştırma dereceleri",
+     "items": [
+      {
+       "id": "g5.1",
+       "es": "bueno — mejor — el mejor",
+       "lv": "iyi — daha iyi — en iyi"
+      },
+      {
+       "id": "g5.2",
+       "es": "malo — peor — el peor",
+       "lv": "kötü — daha kötü — en kötü"
+      },
+      {
+       "id": "g5.3",
+       "es": "grande — mayor — el mayor",
+       "lv": "büyük (yaşlı) — daha büyük (daha yaşlı) — en büyük (en yaşlı)"
+      },
+      {
+       "id": "g5.4",
+       "es": "pequeño — menor — el menor",
+       "lv": "küçük (genç) — daha küçük (daha genç) — en küçük (en genç)"
+      },
+      {
+       "id": "g5.5",
+       "es": "mucho — más — el que más",
+       "lv": "çok — daha çok — en çok"
+      },
+      {
+       "id": "g5.6",
+       "es": "poco — menos — el que menos",
+       "lv": "az — daha az — en az"
+      }
+     ],
+     "id": "g-irr"
+    },
+    {
+     "title": "Renkler",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Renkler sıfattır ve isme uyar: *la flor es roja, el árbol es verde*. -e veya ünsüzle bitenler (verde, azul, gris, marrón) cinsiyete göre değişmez."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Çevir",
+   "intro": "İspanyolca söyle. Cevap daha sonra kartta görünür.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kim daha büyük, sen mi, ben mi?",
+       "es": "¿Quién es mayor, tú o yo?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Sen benden büyüksün.",
+       "es": "Eres mayor que yo.",
+       "also": [
+        "Tú eres mayor que yo."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Yaşça en büyük kim?",
+       "es": "¿Quién es el mayor?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Yaşça en büyük olan Pablo.",
+       "es": "Pablo es el mayor."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Adın ne?",
+       "es": "¿Cómo te llamas?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Adım Javier.",
+       "es": "Me llamo Javier."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Onun (erkek) adı ne?",
+       "es": "¿Cómo se llama?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Onun adı Juan.",
+       "es": "Se llama Juan."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Sizin adınız ne?",
+       "es": "¿Cómo se llama usted?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Siz kaç yaşındasınız?",
+       "es": "¿Cuántos años tiene usted?",
+       "also": [
+        "¿Cuántos años tiene?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Ben 20 yaşındayım.",
+       "es": "Tengo veinte años.",
+       "also": [
+        "Tengo 20 años."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Mario uzun boylu mu?",
+       "es": "¿Es alto Mario?",
+       "also": [
+        "¿Mario es alto?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Hayır, Mario uzun boylu değil, Rodolfo daha uzun boylu.",
+       "es": "No, Mario no es alto, Rodolfo es más alto."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "En uzun boylu kim?",
+       "es": "¿Quién es el más alto?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "En uzun boylu olan Pedro.",
+       "es": "Pedro es el más alto."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Anne kaç yaşında?",
+       "es": "¿Cuántos años tiene la madre?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Anne, babayla aynı yaşta.",
+       "es": "La madre tiene la misma edad que el padre."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Kaç kız kardeşin var?",
+       "es": "¿Cuántas hermanas tienes?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Üç kız kardeşim var.",
+       "es": "Tengo tres hermanas."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Onların (kızların) adları ne?",
+       "es": "¿Cómo se llaman?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Adları Isabel, Marta ve Alma.",
+       "es": "Se llaman Isabel, Marta y Alma."
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Kaç erkek kardeşiniz var?",
+       "es": "¿Cuántos hermanos tiene usted?"
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Bir erkek kardeşim var.",
+       "es": "Tengo un hermano."
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Mürekkep ne renk?",
+       "es": "¿De qué color es la tinta?",
+       "also": [
+        "¿Cómo es la tinta?"
+       ]
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "Siyah.",
+       "es": "Es negra."
+      },
+      {
+       "id": "t.26",
+       "type": "translate",
+       "lv": "Tebeşir ne renk?",
+       "es": "¿De qué color es la tiza?",
+       "also": [
+        "¿Cómo es la tiza?"
+       ]
+      },
+      {
+       "id": "t.27",
+       "type": "translate",
+       "lv": "Beyaz.",
+       "es": "Es blanca."
+      },
+      {
+       "id": "t.28",
+       "type": "translate",
+       "lv": "Çiçekler ne renk?",
+       "es": "¿De qué color son las flores?",
+       "also": [
+        "¿Cómo son las flores?"
+       ]
+      },
+      {
+       "id": "t.29",
+       "type": "translate",
+       "lv": "Mavi, kırmızı, sarı ve beyaz.",
+       "es": "Son azules, rojas, amarillas y blancas."
+      },
+      {
+       "id": "t.30",
+       "type": "translate",
+       "lv": "Erkek kardeş sağlıklı mı?",
+       "es": "¿Está sano el hermano?",
+       "also": [
+        "¿El hermano está sano?"
+       ]
+      },
+      {
+       "id": "t.31",
+       "type": "translate",
+       "lv": "Evet, erkek kardeş sağlıklı ama kız kardeş hasta.",
+       "es": "Sí, el hermano está sano, pero la hermana está enferma."
+      },
+      {
+       "id": "t.32",
+       "type": "translate",
+       "lv": "Mutlu musunuz?",
+       "es": "¿Sois felices?",
+       "also": [
+        "¿Son ustedes felices?"
+       ]
+      },
+      {
+       "id": "t.33",
+       "type": "translate",
+       "lv": "Evet, mutluyuz, çünkü sağlıklıyız.",
+       "es": "Sí, somos felices porque estamos sanos."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

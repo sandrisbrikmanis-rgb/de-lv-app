@@ -1,0 +1,545 @@
+{
+ "id": "lesson3",
+ "title": "Ders 3",
+ "subtitle": "Diyaloglar, kelimeler, telaffuz, dilbilgisi ve çeviri",
+ "intro": "Üçüncü ders: diyaloglar, kelimeler, telaffuz, dilbilgisi ve çeviri.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Diyaloglar / cümleler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Quién hace cuentas y dibuja? Nosotros hacemos cuentas y dibujamos.",
+       "lv": "Kim hesap yapıp resim çiziyor? Biz hesap yapıp resim çiziyoruz."
+      },
+      {
+       "id": "d.2",
+       "es": "¿Quién viene? Pablo y Ana vienen.",
+       "lv": "Kim geliyor? Pablo ve Ana geliyor."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Qué hay aquí? Aquí hay una mesa.",
+       "lv": "Burada ne var? Burada bir masa var."
+      },
+      {
+       "id": "d.4",
+       "es": "¿Qué hay allí? Allí hay un banco.",
+       "lv": "Orada ne var? Orada bir bank var."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Qué hay aquí? Aquí hay un libro.",
+       "lv": "Burada ne var? Burada bir kitap var."
+      },
+      {
+       "id": "d.6",
+       "es": "¿Qué hay allí? Allí hay un cuaderno.",
+       "lv": "Orada ne var? Orada bir defter var."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Qué cuelga aquí? Aquí cuelga un cuadro.",
+       "lv": "Burada ne asılı? Burada bir resim asılı."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Qué cuelga allí? Allí cuelga una pizarra.",
+       "lv": "Orada ne asılı? Orada bir yazı tahtası asılı."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Cómo es el libro? El libro es grueso.",
+       "lv": "Kitap nasıl? Kitap kalın."
+      },
+      {
+       "id": "d.10",
+       "es": "¿Cómo es el cuaderno? El cuaderno es fino.",
+       "lv": "Defter nasıl? Defter ince."
+      },
+      {
+       "id": "d.11",
+       "es": "¿Cómo es el banco? El banco es bajo.",
+       "lv": "Bank nasıl? Bank alçak."
+      },
+      {
+       "id": "d.12",
+       "es": "¿Cómo es la mesa? La mesa es alta.",
+       "lv": "Masa nasıl? Masa yüksek."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Kelimeler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "quién",
+       "lv": "kim (kişiler için)",
+       "ipa": "kyen"
+      },
+      {
+       "id": "v.2",
+       "es": "qué",
+       "lv": "ne (eşyalar için)",
+       "ipa": "ke"
+      },
+      {
+       "id": "v.3",
+       "es": "aquí",
+       "lv": "burada",
+       "ipa": "aKİ"
+      },
+      {
+       "id": "v.4",
+       "es": "allí",
+       "lv": "orada",
+       "ipa": "aYİ"
+      },
+      {
+       "id": "v.5",
+       "es": "la mesa",
+       "lv": "masa",
+       "ipa": "la MEsa"
+      },
+      {
+       "id": "v.6",
+       "es": "una mesa",
+       "lv": "masa",
+       "ipa": "Una MEsa"
+      },
+      {
+       "id": "v.7",
+       "es": "el banco",
+       "lv": "bank",
+       "ipa": "el BANko"
+      },
+      {
+       "id": "v.8",
+       "es": "un banco",
+       "lv": "bank",
+       "ipa": "un BANko"
+      },
+      {
+       "id": "v.9",
+       "es": "hay",
+       "lv": "var, bulunuyor",
+       "ipa": "ai"
+      },
+      {
+       "id": "v.10",
+       "es": "¿hay un libro aquí?",
+       "lv": "burada bir kitap var mı?",
+       "ipa": "ai un Lİbro aKİ"
+      },
+      {
+       "id": "v.11",
+       "es": "el libro",
+       "lv": "kitap",
+       "ipa": "el Lİbro"
+      },
+      {
+       "id": "v.12",
+       "es": "un libro",
+       "lv": "kitap",
+       "ipa": "un Lİbro"
+      },
+      {
+       "id": "v.13",
+       "es": "colgar",
+       "lv": "asılı durmak",
+       "ipa": "kolGAR"
+      },
+      {
+       "id": "v.14",
+       "es": "cuelga",
+       "lv": "asılı duruyor",
+       "ipa": "KUELga"
+      },
+      {
+       "id": "v.15",
+       "es": "el cuadro",
+       "lv": "resim",
+       "ipa": "el KUAdro"
+      },
+      {
+       "id": "v.16",
+       "es": "un cuadro",
+       "lv": "resim",
+       "ipa": "un KUAdro"
+      },
+      {
+       "id": "v.17",
+       "es": "la pizarra",
+       "lv": "yazı tahtası",
+       "ipa": "la piTHArra"
+      },
+      {
+       "id": "v.18",
+       "es": "una pizarra",
+       "lv": "yazı tahtası",
+       "ipa": "Una piTHArra"
+      },
+      {
+       "id": "v.19",
+       "es": "¿cómo es?",
+       "lv": "nasıl?",
+       "ipa": "KOmo es"
+      },
+      {
+       "id": "v.20",
+       "es": "es",
+       "lv": "ir",
+       "ipa": "es"
+      },
+      {
+       "id": "v.21",
+       "es": "grueso",
+       "lv": "kalın",
+       "ipa": "GRUEso"
+      },
+      {
+       "id": "v.22",
+       "es": "el cuaderno",
+       "lv": "defter",
+       "ipa": "el kuaDERno"
+      },
+      {
+       "id": "v.23",
+       "es": "un cuaderno",
+       "lv": "defter",
+       "ipa": "un kuaDERno"
+      },
+      {
+       "id": "v.24",
+       "es": "fino",
+       "lv": "ince",
+       "ipa": "Fİno"
+      },
+      {
+       "id": "v.25",
+       "es": "bajo",
+       "lv": "alçak",
+       "ipa": "BAho"
+      },
+      {
+       "id": "v.26",
+       "es": "alto",
+       "lv": "yüksek",
+       "ipa": "ALto"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Telaffuz",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "h harfi okunmaz, ay ise ai gibi okunur: *hay* (ai)."
+      },
+      {
+       "id": "i.2",
+       "lv": "ue ve ua hızlıca, tek hecede okunur: *grueso* (GRUEso), *cuelga* (KUELga), *cuadro* (KUAdro)."
+      },
+      {
+       "id": "i.3",
+       "lv": "rr harfleri dil birkaç kez titretilerek okunur. z harfi İspanya’da İngilizce “think” kelimesindeki th gibi okunur: *pizarra* (piTHArra)."
+      },
+      {
+       "id": "i.4",
+       "lv": "j harfi güçlü bir h gibi okunur: *bajo* (BAho)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Dilbilgisi",
+   "groups": [
+    {
+     "title": "1. Özne",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Özne *¿quién?* (kim?) veya *¿qué?* (ne?) sorusuna cevap verir. *quién* ile kişiler, *qué* ile eşyalar sorulur."
+      },
+      {
+       "id": "g1.2",
+       "es": "¿Quién canta? — Ella canta.",
+       "lv": "Kim şarkı söylüyor? — O (kadın) şarkı söylüyor."
+      },
+      {
+       "id": "g1.3",
+       "es": "¿Qué hay aquí? — Aquí hay un libro.",
+       "lv": "Burada ne var? — Burada bir kitap var."
+      }
+     ]
+    },
+    {
+     "title": "2. Artikeller",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "İspanyolcada isimlerin iki cinsiyeti vardır: eril ve dişil. İsmin önünde genellikle bir artikel bulunur; bu artikel çevrilmez. Türkçede isimlerin cinsiyeti ve artikeli yoktur, bu yüzden her ismi artikeliyle birlikte öğren: *la mesa* — masa, *el banco* — bank."
+      },
+      {
+       "id": "g2.2",
+       "es": "el libro — los libros",
+       "lv": "belirli artikel, eril"
+      },
+      {
+       "id": "g2.3",
+       "es": "la mesa — las mesas",
+       "lv": "belirli artikel, dişil"
+      },
+      {
+       "id": "g2.4",
+       "es": "un libro — unos libros",
+       "lv": "belirsiz artikel, eril: bir kitap — birkaç kitap"
+      },
+      {
+       "id": "g2.5",
+       "es": "una mesa — unas mesas",
+       "lv": "belirsiz artikel, dişil: bir masa — birkaç masa"
+      },
+      {
+       "id": "g2.6",
+       "lv": "Artikeller hakkında daha fazla bilgi “Artikeller” adlı dilbilgisi sayfasındadır."
+      }
+     ]
+    },
+    {
+     "title": "3. Özel isimler",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Özel isimlerin önünde artikel kullanılmaz."
+      },
+      {
+       "id": "g3.2",
+       "es": "Luis juega, pero María canta.",
+       "lv": "Luis oynuyor ama María şarkı söylüyor."
+      }
+     ]
+    },
+    {
+     "title": "4. Fiilin yeri",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Düz cümlede genellikle önce özne, sonra fiil gelir. Cümle *aquí* veya *allí* ile başlarsa fiil çoğu zaman hemen ondan sonra gelir."
+      },
+      {
+       "id": "g4.2",
+       "es": "Aquí cuelga un cuadro.",
+       "lv": "Burada bir resim asılı."
+      },
+      {
+       "id": "g4.3",
+       "es": "El cuadro cuelga aquí.",
+       "lv": "Resim burada asılı."
+      }
+     ]
+    },
+    {
+     "title": "5. durmak / bulunmak / asılı olmak",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Almancada bir eşyanın dik mi durduğu, yatık mı olduğu, yoksa asılı mı olduğu söylenir. İspanyolcada ise genellikle sadece *hay* denir — var, bulunuyor."
+      },
+      {
+       "id": "g5.2",
+       "es": "Aquí hay una mesa.",
+       "lv": "Burada bir masa var."
+      },
+      {
+       "id": "g5.3",
+       "es": "Aquí hay un libro.",
+       "lv": "Burada bir kitap var."
+      },
+      {
+       "id": "g5.4",
+       "lv": "Eşya asılıysa *cuelga* denebilir."
+      },
+      {
+       "id": "g5.5",
+       "es": "Allí cuelga una pizarra.",
+       "lv": "Orada bir yazı tahtası asılı."
+      },
+      {
+       "id": "g5.6",
+       "lv": "*hay* kelimesinden sonra genellikle *el* veya *la* değil, *un* veya *una* kullanılır. *hay* biçimi çoğulda da değişmez: *hay dos libros*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Çevir",
+   "intro": "İspanyolca söyle. Cevap daha sonra kartta görünür.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Hesap mı yapıyorsun?",
+       "es": "¿Haces cuentas?",
+       "also": [
+        "¿Tú haces cuentas?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Hayır, hesap yapmıyorum, resim çiziyorum.",
+       "es": "No, no hago cuentas, dibujo."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Orada ne var?",
+       "es": "¿Qué hay allí?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Orada bir masa var.",
+       "es": "Allí hay una mesa."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Burada ne var?",
+       "es": "¿Qué hay aquí?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Burada bir kitap var.",
+       "es": "Aquí hay un libro."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Kitap ince mi?",
+       "es": "¿Es fino el libro?",
+       "also": [
+        "¿El libro es fino?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Hayır, kitap kalın.",
+       "es": "No, el libro es grueso."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Ne ince?",
+       "es": "¿Qué es fino?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Defter ince.",
+       "es": "El cuaderno es fino."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Bank nasıl?",
+       "es": "¿Cómo es el banco?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Bank alçak.",
+       "es": "El banco es bajo."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Masa nasıl?",
+       "es": "¿Cómo es la mesa?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Masa yüksek.",
+       "es": "La mesa es alta."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Orada bir defter var mı?",
+       "es": "¿Hay un cuaderno allí?",
+       "also": [
+        "¿Allí hay un cuaderno?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Evet, orada bir defter var.",
+       "es": "Sí, allí hay un cuaderno."
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Pablo geliyor mu?",
+       "es": "¿Viene Pablo?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Hayır, Pablo gelmiyor, ayakta duruyor.",
+       "es": "No, Pablo no viene, está de pie."
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Burada ne asılı?",
+       "es": "¿Qué cuelga aquí?"
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Burada bir resim asılı.",
+       "es": "Aquí cuelga un cuadro."
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Orada ne asılı?",
+       "es": "¿Qué cuelga allí?"
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Orada bir yazı tahtası asılı.",
+       "es": "Allí cuelga una pizarra."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

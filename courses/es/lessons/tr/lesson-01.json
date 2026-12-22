@@ -1,0 +1,561 @@
+{
+ "id": "lesson1",
+ "title": "Ders 1",
+ "subtitle": "Şimdiki zamanda fiiller, kelimeler, dilbilgisi ve çeviri",
+ "intro": "Birinci ders: şimdiki zamanda fiiller, kelimeler, telaffuz, dilbilgisi ve çeviri.",
+ "sections": [
+  {
+   "key": "verbi",
+   "title": "Şimdiki zamanda fiiller",
+   "intro": "Fiiller ve şimdiki zaman çekimleri.",
+   "groups": [
+    {
+     "title": "*venir* — gelmek",
+     "items": [
+      {
+       "id": "k1.1",
+       "es": "yo vengo",
+       "lv": "ben geliyorum"
+      },
+      {
+       "id": "k1.2",
+       "es": "tú vienes",
+       "lv": "sen geliyorsun"
+      },
+      {
+       "id": "k1.3",
+       "es": "él / ella viene",
+       "lv": "o geliyor"
+      },
+      {
+       "id": "k1.4",
+       "es": "nosotros venimos",
+       "lv": "biz geliyoruz"
+      },
+      {
+       "id": "k1.5",
+       "es": "vosotros venís",
+       "lv": "siz geliyorsunuz"
+      },
+      {
+       "id": "k1.6",
+       "es": "ellos / ellas vienen",
+       "lv": "onlar geliyor"
+      }
+     ]
+    },
+    {
+     "title": "*ir* — gitmek",
+     "items": [
+      {
+       "id": "k2.1",
+       "es": "yo voy",
+       "lv": "ben gidiyorum"
+      },
+      {
+       "id": "k2.2",
+       "es": "tú vas",
+       "lv": "sen gidiyorsun"
+      },
+      {
+       "id": "k2.3",
+       "es": "él / ella va",
+       "lv": "o gidiyor"
+      },
+      {
+       "id": "k2.4",
+       "es": "nosotros vamos",
+       "lv": "biz gidiyoruz"
+      },
+      {
+       "id": "k2.5",
+       "es": "vosotros vais",
+       "lv": "siz gidiyorsunuz"
+      },
+      {
+       "id": "k2.6",
+       "es": "ellos / ellas van",
+       "lv": "onlar gidiyor"
+      }
+     ]
+    },
+    {
+     "id": "g-stav",
+     "title": "*estar de pie* — ayakta durmak",
+     "items": [
+      {
+       "id": "k3.1",
+       "es": "yo estoy de pie",
+       "lv": "ben ayakta duruyorum"
+      },
+      {
+       "id": "k3.2",
+       "es": "tú estás de pie",
+       "lv": "sen ayakta duruyorsun"
+      },
+      {
+       "id": "k3.3",
+       "es": "él / ella está de pie",
+       "lv": "o ayakta duruyor"
+      },
+      {
+       "id": "k3.4",
+       "es": "nosotros estamos de pie",
+       "lv": "biz ayakta duruyoruz"
+      },
+      {
+       "id": "k3.5",
+       "es": "vosotros estáis de pie",
+       "lv": "siz ayakta duruyorsunuz"
+      },
+      {
+       "id": "k3.6",
+       "es": "ellos / ellas están de pie",
+       "lv": "onlar ayakta duruyor"
+      }
+     ]
+    },
+    {
+     "title": "*cantar* — şarkı söylemek",
+     "items": [
+      {
+       "id": "k4.1",
+       "es": "yo canto",
+       "lv": "ben şarkı söylüyorum"
+      },
+      {
+       "id": "k4.2",
+       "es": "tú cantas",
+       "lv": "sen şarkı söylüyorsun"
+      },
+      {
+       "id": "k4.3",
+       "es": "él / ella canta",
+       "lv": "o şarkı söylüyor"
+      },
+      {
+       "id": "k4.4",
+       "es": "nosotros cantamos",
+       "lv": "biz şarkı söylüyoruz"
+      },
+      {
+       "id": "k4.5",
+       "es": "vosotros cantáis",
+       "lv": "siz şarkı söylüyorsunuz"
+      },
+      {
+       "id": "k4.6",
+       "es": "ellos / ellas cantan",
+       "lv": "onlar şarkı söylüyor"
+      }
+     ]
+    },
+    {
+     "title": "Örnekler",
+     "items": [
+      {
+       "id": "p.1",
+       "es": "¿Estás de pie? Sí, estoy de pie.",
+       "lv": "Ayakta mı duruyorsun? Evet, ayakta duruyorum."
+      },
+      {
+       "id": "p.2",
+       "es": "¿Está Alberto de pie? Sí, está de pie.",
+       "lv": "Alberto ayakta mı duruyor? Evet, ayakta duruyor."
+      },
+      {
+       "id": "p.3",
+       "es": "¿Está Marta de pie? Sí, está de pie.",
+       "lv": "Marta ayakta mı duruyor? Evet, ayakta duruyor."
+      },
+      {
+       "id": "p.4",
+       "es": "¿Quién viene y canta? Alberto y Marta vienen y cantan.",
+       "lv": "Kim gelip şarkı söylüyor? Alberto ve Marta gelip şarkı söylüyor."
+      },
+      {
+       "id": "p.5",
+       "es": "¿Vais vosotros? Sí, vamos.",
+       "lv": "Siz gidiyor musunuz? Evet, gidiyoruz."
+      },
+      {
+       "id": "p.6",
+       "es": "¿Quién está de pie y canta? Alberto y Marta están de pie y cantan.",
+       "lv": "Kim ayakta durup şarkı söylüyor? Alberto ve Marta ayakta durup şarkı söylüyor."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Kelimeler",
+   "intro": "Kelimelerin yaklaşık okunuşu parantez içinde Türkçe harflerle verilmiştir. Vurgulu hece büyük harflerle yazılmıştır. Bu, sonraki dersler için de geçerlidir.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "nosotros",
+       "ipa": "noSOtros",
+       "lv": "biz"
+      },
+      {
+       "id": "v.2",
+       "lv": "İspanyolca ünlüler her zaman kısa ve nettir. *nosotros* kelimesindeki o harfi, “foto” kelimesindeki o gibi okunur."
+      },
+      {
+       "id": "v.3",
+       "es": "venir",
+       "ipa": "beNİR",
+       "lv": "gelmek"
+      },
+      {
+       "id": "v.4",
+       "es": "ir",
+       "ipa": "ir",
+       "lv": "gitmek"
+      },
+      {
+       "id": "v.5",
+       "es": "estar de pie",
+       "ipa": "esTAR de PYE",
+       "lv": "durmak, ayakta durmak"
+      },
+      {
+       "id": "v.6",
+       "es": "cantar",
+       "ipa": "kanTAR",
+       "lv": "şarkı söylemek"
+      },
+      {
+       "id": "v.7",
+       "es": "tú vienes",
+       "ipa": "tu BYEnes",
+       "lv": "sen geliyorsun"
+      },
+      {
+       "id": "v.8",
+       "es": "él viene",
+       "ipa": "el BYEne",
+       "lv": "o (erkek) geliyor"
+      },
+      {
+       "id": "v.9",
+       "es": "ella viene",
+       "ipa": "Eya BYEne",
+       "lv": "o (kadın) geliyor"
+      },
+      {
+       "id": "v.10",
+       "es": "¿quién?",
+       "ipa": "kyen",
+       "lv": "kim?"
+      },
+      {
+       "id": "v.11",
+       "es": "sí",
+       "ipa": "si",
+       "lv": "evet"
+      },
+      {
+       "id": "v.12",
+       "es": "y",
+       "ipa": "i",
+       "lv": "ve"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Telaffuz",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Kelimelerin doğru okunuşu derslerde Türkçe harflerle gösterilmiştir."
+      },
+      {
+       "id": "i.2",
+       "lv": "v harfi b gibi okunur: *venir* (beNİR), *vienes* (BYEnes)."
+      },
+      {
+       "id": "i.3",
+       "lv": "ll harfleri hemen hemen Türkçedeki y gibi okunur: *ella* (Eya)."
+      },
+      {
+       "id": "i.4",
+       "lv": "qu harfleri k gibi okunur: *quién* (kyen)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Dilbilgisi",
+   "groups": [
+    {
+     "title": "Mastar",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Fiilin temel biçimidir. İspanyolcada mastar -ar, -er veya -ir ile biter."
+      },
+      {
+       "id": "g1.2",
+       "es": "venir, ir, estar, cantar",
+       "lv": "gelmek, gitmek, olmak, şarkı söylemek"
+      }
+     ]
+    },
+    {
+     "title": "Şimdiki zaman ekleri",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Mastardan -ar ekini çıkar ve kişi ekini getir. Örnek: *cantar* → *cant* + ek."
+      },
+      {
+       "id": "g2.2",
+       "es": "cant + o = canto",
+       "lv": "ben şarkı söylüyorum"
+      },
+      {
+       "id": "g2.3",
+       "es": "cant + as = cantas",
+       "lv": "sen şarkı söylüyorsun"
+      },
+      {
+       "id": "g2.4",
+       "es": "cant + a = canta",
+       "lv": "o şarkı söylüyor"
+      },
+      {
+       "id": "g2.5",
+       "es": "yo → -o",
+       "lv": ""
+      },
+      {
+       "id": "g2.6",
+       "es": "tú → -as",
+       "lv": ""
+      },
+      {
+       "id": "g2.7",
+       "es": "él / ella → -a",
+       "lv": ""
+      },
+      {
+       "id": "g2.8",
+       "es": "nosotros → -amos",
+       "lv": ""
+      },
+      {
+       "id": "g2.9",
+       "es": "vosotros → -áis",
+       "lv": ""
+      },
+      {
+       "id": "g2.10",
+       "es": "ellos / ellas → -an",
+       "lv": ""
+      },
+      {
+       "id": "g2.11",
+       "lv": "*venir*, *ir* ve *estar* düzensiz fiillerdir. Biçimlerini dersin başındaki tablolardan öğren."
+      }
+     ]
+    },
+    {
+     "title": "Örnekler",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "yo canto",
+       "lv": "ben şarkı söylüyorum"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú cantas",
+       "lv": "sen şarkı söylüyorsun"
+      },
+      {
+       "id": "g3.3",
+       "es": "él canta",
+       "lv": "o (erkek) şarkı söylüyor"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros cantamos",
+       "lv": "biz şarkı söylüyoruz"
+      }
+     ]
+    },
+    {
+     "title": "Soru cümleleri",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "İspanyolca soru cümlesinde fiil çoğu zaman başa gelir. Soruyu tonlama ve işaretler de gösterir: sorunun başında ¿, sonunda ? bulunur."
+      },
+      {
+       "id": "g4.2",
+       "es": "Tú vienes. ¿Vienes tú?",
+       "lv": "Sen geliyorsun. Sen geliyor musun?"
+      },
+      {
+       "id": "g4.3",
+       "es": "él canta — ¿canta él?",
+       "lv": "o şarkı söylüyor — o şarkı söylüyor mu?"
+      }
+     ]
+    },
+    {
+     "title": "Zamir çoğu zaman söylenmez",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Türkçede olduğu gibi, işi kimin yaptığını zaten fiilin eki gösterir. Bu yüzden *yo*, *tú*, *nosotros* vb. çoğu zaman söylenmez."
+      },
+      {
+       "id": "g5.2",
+       "es": "¿Vienes? Sí, vengo.",
+       "lv": "Geliyor musun? Evet, geliyorum."
+      }
+     ]
+    },
+    {
+     "title": "Kişi zamirlerinde fark",
+     "items": [
+      {
+       "id": "g6.1",
+       "es": "él viene",
+       "lv": "o (erkek) geliyor"
+      },
+      {
+       "id": "g6.2",
+       "es": "ella viene",
+       "lv": "o (kadın) geliyor"
+      },
+      {
+       "id": "g6.3",
+       "es": "ellos vienen",
+       "lv": "onlar geliyor (yalnızca erkekler ya da erkeklerle kadınlar birlikte)"
+      },
+      {
+       "id": "g6.4",
+       "es": "ellas vienen",
+       "lv": "onlar geliyor (yalnızca kadınlar)"
+      },
+      {
+       "id": "g6.5",
+       "lv": "*vosotros*, konuşulan kişiler birden fazlaysa kullanılır: *vosotros venís* — siz geliyorsunuz. Hepsi kadınsa *vosotras* denir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Çevir",
+   "intro": "İspanyolca söyle. Cevap daha sonra kartta görünür.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Geliyor musun?",
+       "es": "¿Vienes?",
+       "also": [
+        "¿Vienes tú?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Evet, geliyorum.",
+       "es": "Sí, vengo.",
+       "also": [
+        "Sí, yo vengo."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kim şarkı söylüyor?",
+       "es": "¿Quién canta?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Marta şarkı söylüyor.",
+       "es": "Marta canta."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Onlar gidiyor mu?",
+       "es": "¿Van ellos?",
+       "also": [
+        "¿Van?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Evet, onlar gidiyor.",
+       "es": "Sí, ellos van.",
+       "also": [
+        "Sí, van."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "O ayakta mı duruyor?",
+       "es": "¿Está él de pie?",
+       "also": [
+        "¿Está de pie?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Evet, o ayakta duruyor.",
+       "es": "Sí, él está de pie.",
+       "also": [
+        "Sí, está de pie."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Biz gidiyoruz.",
+       "es": "Nosotros vamos."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Siz gidiyor musunuz?",
+       "es": "¿Vais vosotros?",
+       "also": [
+        "¿Vais?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Alberto ve Marta geliyor ve gidiyor.",
+       "es": "Alberto y Marta vienen y van."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

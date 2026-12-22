@@ -1,0 +1,454 @@
+{
+ "id": "lesson7",
+ "title": "Ders 7",
+ "subtitle": "Emir kipi, hitap biçimi ve çoğul",
+ "intro": "Yedinci ders: emir kipi, hitap biçimi ve çoğul.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Diyaloglar / cümleler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Luis, ¡canta una canción! ¿Qué haces? Canto una canción.",
+       "lv": "Luis, bir şarkı söyle! Ne yapıyorsun? Bir şarkı söylüyorum."
+      },
+      {
+       "id": "d.2",
+       "es": "Luis y Elena, ¡cantad una canción! ¿Qué hacéis? Cantamos una canción.",
+       "lv": "Luis ve Elena, bir şarkı söyleyin! Ne yapıyorsunuz? Bir şarkı söylüyoruz."
+      },
+      {
+       "id": "d.3",
+       "es": "Señora García, ¡cante una canción, por favor! ¿Qué hace usted? Canto una canción.",
+       "lv": "Bayan García, lütfen bir şarkı söyleyin! Siz ne yapıyorsunuz? Bir şarkı söylüyorum."
+      },
+      {
+       "id": "d.4",
+       "es": "Luis, ¡cuenta los platos! ¿Qué hace Luis? Cuenta los platos.",
+       "lv": "Luis, tabakları say! Luis ne yapıyor? Tabakları sayıyor."
+      },
+      {
+       "id": "d.5",
+       "es": "Luis y Elena, ¡contad los platos! ¿Qué hacen Luis y Elena? Cuentan los platos.",
+       "lv": "Luis ve Elena, tabakları sayın! Luis ve Elena ne yapıyor? Tabakları sayıyorlar."
+      },
+      {
+       "id": "d.6",
+       "es": "Señora García, ¡cuente los platos, por favor!",
+       "lv": "Bayan García, lütfen tabakları sayın!"
+      },
+      {
+       "id": "d.7",
+       "es": "Luis, ¡abre la ventana! ¿Qué hace Luis? Abre la ventana.",
+       "lv": "Luis, pencereyi aç! Luis ne yapıyor? Pencereyi açıyor."
+      },
+      {
+       "id": "d.8",
+       "es": "Luis y Elena, ¡abrid las ventanas! ¿Qué hacen Luis y Elena? Abren las ventanas.",
+       "lv": "Luis ve Elena, pencereleri açın! Luis ve Elena ne yapıyor? Pencereleri açıyorlar."
+      },
+      {
+       "id": "d.9",
+       "es": "Señora García, ¡abra todas las ventanas, por favor!",
+       "lv": "Bayan García, lütfen bütün pencereleri açın!"
+      },
+      {
+       "id": "d.10",
+       "es": "La señora García abre todas las ventanas.",
+       "lv": "Bayan García bütün pencereleri açıyor."
+      },
+      {
+       "id": "d.11",
+       "es": "Es el espejo. Son los espejos.",
+       "lv": "Bu ayna. Bunlar aynalar."
+      },
+      {
+       "id": "d.12",
+       "es": "Es el trapo. Son los trapos.",
+       "lv": "Bu bez. Bunlar bezler."
+      },
+      {
+       "id": "d.13",
+       "es": "Es la pala de cavar. Son las palas de cavar.",
+       "lv": "Bu kürek. Bunlar kürekler."
+      },
+      {
+       "id": "d.14",
+       "es": "Es la escoba. Son las escobas.",
+       "lv": "Bu süpürge. Bunlar süpürgeler."
+      },
+      {
+       "id": "d.15",
+       "es": "Es la pala. Son las palas.",
+       "lv": "Bu küçük kürek. Bunlar küçük kürekler."
+      },
+      {
+       "id": "d.16",
+       "es": "Es el cuenco. Son los cuencos.",
+       "lv": "Bu kâse. Bunlar kâseler."
+      },
+      {
+       "id": "d.17",
+       "es": "Es la habitación. Son las habitaciones.",
+       "lv": "Bu oda. Bunlar odalar."
+      },
+      {
+       "id": "d.18",
+       "es": "Es la orilla. Son las orillas.",
+       "lv": "Bu kıyı. Bunlar kıyılar."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Kelimeler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "cantar",
+       "lv": "şarkı söylemek",
+       "ipa": "kanTAR"
+      },
+      {
+       "id": "v.2",
+       "es": "¡canta!",
+       "lv": "şarkı söyle!",
+       "ipa": "KANta"
+      },
+      {
+       "id": "v.3",
+       "es": "¡cantad!",
+       "lv": "şarkı söyleyin! (arkadaşlara)",
+       "ipa": "kanTAD"
+      },
+      {
+       "id": "v.4",
+       "es": "¡cante usted!",
+       "lv": "şarkı söyleyin! (kibarca)",
+       "ipa": "KANte usTED"
+      },
+      {
+       "id": "v.5",
+       "es": "la canción",
+       "lv": "şarkı",
+       "ipa": "la kanTHYON"
+      },
+      {
+       "id": "v.6",
+       "es": "usted",
+       "lv": "Siz",
+       "ipa": "usTED"
+      },
+      {
+       "id": "v.7",
+       "es": "contar",
+       "lv": "saymak",
+       "ipa": "konTAR"
+      },
+      {
+       "id": "v.8",
+       "es": "la señora",
+       "lv": "bayan, hanımefendi",
+       "ipa": "la seNYOra"
+      },
+      {
+       "id": "v.9",
+       "es": "abrir",
+       "lv": "açmak",
+       "ipa": "aBRİR"
+      },
+      {
+       "id": "v.10",
+       "es": "la ventana",
+       "lv": "pencere",
+       "ipa": "la benTAna"
+      },
+      {
+       "id": "v.11",
+       "es": "todos, todas",
+       "lv": "bütün, hepsi",
+       "ipa": "TOdos, TOdas"
+      },
+      {
+       "id": "v.12",
+       "es": "el espejo",
+       "lv": "ayna",
+       "ipa": "el esPEho"
+      },
+      {
+       "id": "v.13",
+       "es": "el trapo",
+       "lv": "bez",
+       "ipa": "el TRApo"
+      },
+      {
+       "id": "v.14",
+       "es": "la pala de cavar",
+       "lv": "kürek",
+       "ipa": "la PAla de kaBAR"
+      },
+      {
+       "id": "v.15",
+       "es": "la escoba",
+       "lv": "süpürge",
+       "ipa": "la esKOba"
+      },
+      {
+       "id": "v.16",
+       "es": "la pala",
+       "lv": "küçük kürek",
+       "ipa": "la PAla"
+      },
+      {
+       "id": "v.17",
+       "es": "el cuenco",
+       "lv": "kâse",
+       "ipa": "el KUENko"
+      },
+      {
+       "id": "v.18",
+       "es": "la habitación",
+       "lv": "oda",
+       "ipa": "la abitaTHYON"
+      },
+      {
+       "id": "v.19",
+       "es": "la orilla",
+       "lv": "kıyı",
+       "ipa": "la oRİya"
+      },
+      {
+       "id": "v.20",
+       "es": "por favor",
+       "lv": "lütfen",
+       "ipa": "por faBOR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Telaffuz",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "c harfi a, o ve u’dan önce ve ünsüzlerden önce k gibi okunur: *canta* (KANta), *escoba* (esKOba), *cuenco* (KUENko)."
+      },
+      {
+       "id": "i.2",
+       "lv": "c harfi e ve i’den önce İspanya’da th gibi okunur: *canción* (kanTHYON), *habitación* (abitaTHYON)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Kelime sonundaki d çok hafif okunur: *usted* (usTED), *cantad* (kanTAD)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Dilbilgisi",
+   "groups": [
+    {
+     "title": "1. Emir: *tú*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Tek bir kişiye verilen emir (*tú*) genellikle fiilin şimdiki zamandaki *él* biçimiyle aynıdır."
+      },
+      {
+       "id": "g1.2",
+       "es": "¡canta!, ¡cuenta!, ¡abre!, ¡responde!",
+       "lv": "şarkı söyle!, say!, aç!, cevap ver!"
+      },
+      {
+       "id": "g1.3",
+       "lv": "Bazı fiillerin emir biçimi kısadır ve ezberlenmelidir."
+      },
+      {
+       "id": "g1.4",
+       "es": "¡ven!, ¡ve!, ¡haz!, ¡sal!",
+       "lv": "gel! (venir), git! (ir), yap! (hacer), dışarı çık! (salir)"
+      }
+     ]
+    },
+    {
+     "title": "2. Emir: *vosotros*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Birkaç arkadaşa verilen emirde mastarın sonundaki -r yerine -d yazılır. Zamir söylenmez."
+      },
+      {
+       "id": "g2.2",
+       "es": "¡cantad!, ¡contad!, ¡abrid!, ¡responded!, ¡venid!, ¡id!",
+       "lv": "şarkı söyleyin!, sayın!, açın!, cevap verin!, gelin!, gidin!"
+      }
+     ],
+     "id": "g-vos"
+    },
+    {
+     "title": "3. *usted* ile hitap",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Kibarca hitap ederken -ar ile biten fiiller -e, -er ve -ir ile biten fiiller ise -a ekini alır. *usted* fiilden sonra konabilir."
+      },
+      {
+       "id": "g3.2",
+       "es": "¡cante usted!, ¡cuente!, ¡abra!, ¡responda!, ¡venga!, ¡vaya!",
+       "lv": "şarkı söyleyin!, sayın!, açın!, cevap verin!, gelin!, gidin! (kibarca)"
+      },
+      {
+       "id": "g3.3",
+       "lv": "Birden fazla kişiye kibarca hitap ederken -n eklenir: *¡canten!, ¡abran!*. *usted* ve *ustedes* ile fiil, *él* ve *ellos* ile aynı biçimdedir: *¿Qué hace usted?*"
+      }
+     ],
+     "id": "g-usted"
+    },
+    {
+     "title": "4. o → ue: *contar*",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Vurgulu hecede o yerine ue gelir, tıpkı *jugar* fiilinde olduğu gibi (u → ue)."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo cuento",
+       "lv": "ben sayıyorum"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú cuentas",
+       "lv": "sen sayıyorsun"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella cuenta",
+       "lv": "o sayıyor"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros contamos",
+       "lv": "biz sayıyoruz"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros contáis",
+       "lv": "siz sayıyorsunuz"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas cuentan",
+       "lv": "onlar sayıyor"
+      }
+     ],
+     "id": "g-contar"
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Alıştırma",
+   "intro": "Emir biçimlerini söyle: sen, siz (arkadaşlara), Siz (kibarca).",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "preguntar: ¡pregunta! / ¡preguntad! / ¡pregunte!",
+       "lv": "sormak — sen / siz (arkadaşlara) / Siz (kibarca)"
+      },
+      {
+       "id": "u.2",
+       "es": "responder: ¡responde! / ¡responded! / ¡responda!",
+       "lv": "cevap vermek — sen / siz (arkadaşlara) / Siz (kibarca)"
+      },
+      {
+       "id": "u.3",
+       "es": "elogiar: ¡elogia! / ¡elogiad! / ¡elogie!",
+       "lv": "övmek — sen / siz (arkadaşlara) / Siz (kibarca)"
+      },
+      {
+       "id": "u.4",
+       "es": "amar: ¡ama! / ¡amad! / ¡ame!",
+       "lv": "sevmek — sen / siz (arkadaşlara) / Siz (kibarca)"
+      },
+      {
+       "id": "u.5",
+       "es": "contar: ¡cuenta! / ¡contad! / ¡cuente!",
+       "lv": "saymak — sen / siz (arkadaşlara) / Siz (kibarca)"
+      },
+      {
+       "id": "u.6",
+       "es": "mostrar: ¡muestra! / ¡mostrad! / ¡muestre!",
+       "lv": "göstermek — sen / siz (arkadaşlara) / Siz (kibarca)"
+      },
+      {
+       "id": "u.7",
+       "es": "dibujar: ¡dibuja! / ¡dibujad! / ¡dibuje!",
+       "lv": "resim çizmek — sen / siz (arkadaşlara) / Siz (kibarca)"
+      },
+      {
+       "id": "u.8",
+       "es": "hacer cuentas: ¡haz cuentas! / ¡haced cuentas! / ¡haga cuentas!",
+       "lv": "hesap yapmak — sen / siz (arkadaşlara) / Siz (kibarca)"
+      },
+      {
+       "id": "u.9",
+       "es": "trabajar: ¡trabaja! / ¡trabajad! / ¡trabaje!",
+       "lv": "çalışmak — sen / siz (arkadaşlara) / Siz (kibarca)"
+      },
+      {
+       "id": "u.10",
+       "es": "venir: ¡ven! / ¡venid! / ¡venga!",
+       "lv": "gelmek — sen / siz (arkadaşlara) / Siz (kibarca)"
+      },
+      {
+       "id": "u.11",
+       "es": "ir: ¡ve! / ¡id! / ¡vaya!",
+       "lv": "gitmek — sen / siz (arkadaşlara) / Siz (kibarca)"
+      },
+      {
+       "id": "u.12",
+       "es": "estar de pie: ¡estate de pie! / ¡estad de pie! / ¡esté de pie!",
+       "lv": "ayakta durmak — sen / siz (arkadaşlara) / Siz (kibarca)"
+      },
+      {
+       "id": "u.13",
+       "es": "abrir: ¡abre! / ¡abrid! / ¡abra!",
+       "lv": "açmak — sen / siz (arkadaşlara) / Siz (kibarca)"
+      },
+      {
+       "id": "u.14",
+       "es": "cantar: ¡canta! / ¡cantad! / ¡cante!",
+       "lv": "şarkı söylemek — sen / siz (arkadaşlara) / Siz (kibarca)"
+      },
+      {
+       "id": "u.15",
+       "es": "hacer: ¡haz! / ¡haced! / ¡haga!",
+       "lv": "yapmak — sen / siz (arkadaşlara) / Siz (kibarca)"
+      },
+      {
+       "id": "u.16",
+       "es": "coger: ¡coge! / ¡coged! / ¡coja!",
+       "lv": "almak — sen / siz (arkadaşlara) / Siz (kibarca)"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

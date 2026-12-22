@@ -1,0 +1,470 @@
+{
+ "id": "pageArticles",
+ "title": "Artikeller",
+ "subtitle": "el, la, los, las, un, una",
+ "intro": "Türkçede artikel ve isim cinsiyeti yoktur. Bu yüzden İspanyolca isimleri en iyisi artikelleriyle birlikte öğrenmektir.",
+ "sections": [
+  {
+   "key": "piemeri",
+   "title": "Artikel örnekleri",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a1.1",
+       "es": "la mesa",
+       "lv": "masa"
+      },
+      {
+       "id": "a1.2",
+       "es": "la puerta",
+       "lv": "kapı"
+      },
+      {
+       "id": "a1.3",
+       "es": "el cuchillo",
+       "lv": "bıçak"
+      },
+      {
+       "id": "a1.4",
+       "es": "la niña",
+       "lv": "kız"
+      }
+     ]
+    },
+    {
+     "title": "Artikel biçimleri",
+     "items": [
+      {
+       "id": "a2.0",
+       "lv": "İspanyolcada yalnızca iki cinsiyet vardır: eril ve dişil."
+      },
+      {
+       "id": "a2.1",
+       "es": "el libro — los libros",
+       "lv": "eril: kitap — kitaplar"
+      },
+      {
+       "id": "a2.2",
+       "es": "la casa — las casas",
+       "lv": "dişil: ev — evler"
+      },
+      {
+       "id": "a2.3",
+       "es": "un libro — unos libros",
+       "lv": "(herhangi) bir kitap — birkaç kitap"
+      },
+      {
+       "id": "a2.4",
+       "es": "una casa — unas casas",
+       "lv": "(herhangi) bir ev — birkaç ev"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "el",
+   "title": "Çoğunlukla EL",
+   "intro": "Erkek kişiler, günler, aylar, mevsimlerin çoğu ve belirli eklerle biten kelimeler çoğunlukla EL alır.",
+   "groups": [
+    {
+     "title": "Kurallar",
+     "items": [
+      {
+       "id": "b1.1",
+       "rule": "-o",
+       "es": "el libro, el perro",
+       "lv": "çoğunlukla EL, ama her zaman değil"
+      },
+      {
+       "id": "b1.2",
+       "rule": "-or",
+       "es": "el color, el amor",
+       "lv": ""
+      },
+      {
+       "id": "b1.3",
+       "rule": "-aje",
+       "es": "el viaje, el mensaje",
+       "lv": ""
+      },
+      {
+       "id": "b1.4",
+       "rule": "erkek kişiler",
+       "es": "el hombre, el padre",
+       "lv": ""
+      },
+      {
+       "id": "b1.5",
+       "rule": "erkeklerin meslekleri",
+       "es": "el profesor, el médico",
+       "lv": ""
+      },
+      {
+       "id": "b1.6",
+       "rule": "araba markaları",
+       "es": "el BMW, el Mercedes",
+       "lv": "çünkü *el coche* — araba"
+      },
+      {
+       "id": "b1.7",
+       "rule": "günler",
+       "es": "el lunes, el martes",
+       "lv": ""
+      },
+      {
+       "id": "b1.8",
+       "rule": "aylar",
+       "es": "(el) agosto, (el) diciembre",
+       "lv": "cümlede genellikle artikelsiz: *en agosto* — ağustosta"
+      },
+      {
+       "id": "b1.9",
+       "rule": "mevsimler",
+       "es": "el verano, el invierno",
+       "lv": "ama *la primavera* — ilkbahar"
+      },
+      {
+       "id": "b1.10",
+       "rule": "isim olarak renkler",
+       "es": "el rojo, el azul",
+       "lv": "kırmızı renk, mavi renk"
+      }
+     ]
+    },
+    {
+     "title": "Örnekler",
+     "items": [
+      {
+       "id": "b2.1",
+       "es": "el hombre",
+       "lv": "erkek, adam"
+      },
+      {
+       "id": "b2.2",
+       "es": "el padre",
+       "lv": "baba"
+      },
+      {
+       "id": "b2.3",
+       "es": "el lunes",
+       "lv": "pazartesi"
+      },
+      {
+       "id": "b2.4",
+       "es": "el verano",
+       "lv": "yaz"
+      },
+      {
+       "id": "b2.5",
+       "es": "el profesor",
+       "lv": "öğretmen"
+      },
+      {
+       "id": "b2.6",
+       "es": "el ordenador",
+       "lv": "bilgisayar"
+      },
+      {
+       "id": "b2.7",
+       "es": "el libro",
+       "lv": "kitap"
+      },
+      {
+       "id": "b2.8",
+       "es": "el viaje",
+       "lv": "yolculuk"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "la",
+   "title": "Çoğunlukla LA",
+   "intro": "Kadın kişiler ve -a, -ción, -sión, -dad, -tad, -tud, -umbre ile biten kelimeler çoğunlukla LA alır.",
+   "groups": [
+    {
+     "title": "Kurallar",
+     "items": [
+      {
+       "id": "c1.1",
+       "rule": "-a",
+       "es": "la casa, la mesa",
+       "lv": "çoğunlukla LA, ama her zaman değil"
+      },
+      {
+       "id": "c1.2",
+       "rule": "-ción",
+       "es": "la canción, la estación",
+       "lv": ""
+      },
+      {
+       "id": "c1.3",
+       "rule": "-sión",
+       "es": "la televisión",
+       "lv": ""
+      },
+      {
+       "id": "c1.4",
+       "rule": "-dad",
+       "es": "la ciudad, la universidad",
+       "lv": ""
+      },
+      {
+       "id": "c1.5",
+       "rule": "-tad",
+       "es": "la libertad",
+       "lv": ""
+      },
+      {
+       "id": "c1.6",
+       "rule": "-tud",
+       "es": "la juventud",
+       "lv": ""
+      },
+      {
+       "id": "c1.7",
+       "rule": "-umbre",
+       "es": "la costumbre",
+       "lv": ""
+      },
+      {
+       "id": "c1.8",
+       "rule": "kadın kişiler",
+       "es": "la mujer, la madre",
+       "lv": ""
+      },
+      {
+       "id": "c1.9",
+       "rule": "kadınların meslekleri",
+       "es": "la profesora, la médica",
+       "lv": ""
+      },
+      {
+       "id": "c1.10",
+       "rule": "motosiklet markaları",
+       "es": "la Harley-Davidson, la Yamaha",
+       "lv": "çünkü *la moto* — motosiklet"
+      },
+      {
+       "id": "c1.11",
+       "rule": "harfler",
+       "es": "la a, la be",
+       "lv": "a harfi, b harfi"
+      }
+     ]
+    },
+    {
+     "title": "Örnekler",
+     "items": [
+      {
+       "id": "c2.1",
+       "es": "la mujer",
+       "lv": "kadın"
+      },
+      {
+       "id": "c2.2",
+       "es": "la madre",
+       "lv": "anne"
+      },
+      {
+       "id": "c2.3",
+       "es": "la casa",
+       "lv": "ev"
+      },
+      {
+       "id": "c2.4",
+       "es": "la canción",
+       "lv": "şarkı"
+      },
+      {
+       "id": "c2.5",
+       "es": "la ciudad",
+       "lv": "şehir"
+      },
+      {
+       "id": "c2.6",
+       "es": "la universidad",
+       "lv": "üniversite"
+      },
+      {
+       "id": "c2.7",
+       "es": "la libertad",
+       "lv": "özgürlük"
+      },
+      {
+       "id": "c2.8",
+       "es": "la televisión",
+       "lv": "televizyon"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "dsk",
+   "title": "Çoğulda LOS ve LAS",
+   "intro": "Çoğulda *el*, *los* olur; *la* ise *las* olur. Grupta hem erkekler hem kadınlar varsa *los* denir.",
+   "groups": [
+    {
+     "title": "Kurallar",
+     "items": [
+      {
+       "id": "d1.1",
+       "rule": "ünlü + s",
+       "es": "la mesa → las mesas",
+       "lv": "masa → masalar"
+      },
+      {
+       "id": "d1.2",
+       "rule": "ünsüz + es",
+       "es": "el color → los colores",
+       "lv": "renk → renkler"
+      },
+      {
+       "id": "d1.3",
+       "rule": "z, c olur",
+       "es": "el lápiz → los lápices",
+       "lv": "kurşun kalem → kurşun kalemler"
+      },
+      {
+       "id": "d1.4",
+       "rule": "-ción: vurgu işareti düşer",
+       "es": "la canción → las canciones",
+       "lv": "şarkı → şarkılar"
+      },
+      {
+       "id": "d1.5",
+       "rule": "değişmez",
+       "es": "el lunes → los lunes",
+       "lv": "pazartesi → pazartesiler"
+      }
+     ]
+    },
+    {
+     "title": "Örnekler",
+     "items": [
+      {
+       "id": "d2.1",
+       "es": "los padres",
+       "lv": "anne baba"
+      },
+      {
+       "id": "d2.2",
+       "es": "los niños",
+       "lv": "çocuklar (erkek ve kız çocuklar birlikte de)"
+      },
+      {
+       "id": "d2.3",
+       "es": "las niñas",
+       "lv": "kızlar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "agua",
+   "title": "Neden *el agua*?",
+   "intro": "*agua* (su) kelimesi dişildir. Böyle bir kelime vurgulu a veya ha ile başlıyorsa, tekilde hemen önüne *la* yerine *el*, *una* yerine de genellikle *un* gelir. Sıfat dişil kalır.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e1.1",
+       "es": "el agua fría — las aguas",
+       "lv": "soğuk su — sular"
+      },
+      {
+       "id": "e1.2",
+       "es": "el águila — un águila — las águilas",
+       "lv": "kartal — (herhangi) bir kartal — kartallar"
+      },
+      {
+       "id": "e1.3",
+       "es": "el hambre",
+       "lv": "açlık"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "iznemumi",
+   "title": "Önemli istisnalar / artikeliyle ezberlenecekler",
+   "intro": "Bazı kelimelerde artikel, kelimenin sonuna bakarak kesin olarak anlaşılamaz. En iyisi bunları artikelleriyle birlikte öğrenmektir.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "f1.1",
+       "es": "el día",
+       "lv": "gün"
+      },
+      {
+       "id": "f1.2",
+       "es": "el problema",
+       "lv": "sorun, problem"
+      },
+      {
+       "id": "f1.3",
+       "es": "el mapa",
+       "lv": "harita"
+      },
+      {
+       "id": "f1.4",
+       "es": "el idioma",
+       "lv": "dil, lisan"
+      },
+      {
+       "id": "f1.5",
+       "es": "el sofá",
+       "lv": "kanepe"
+      },
+      {
+       "id": "f1.6",
+       "es": "la mano",
+       "lv": "el"
+      },
+      {
+       "id": "f1.7",
+       "es": "la foto",
+       "lv": "fotoğraf"
+      },
+      {
+       "id": "f1.8",
+       "es": "la flor",
+       "lv": "çiçek"
+      },
+      {
+       "id": "f1.9",
+       "es": "la noche",
+       "lv": "gece"
+      },
+      {
+       "id": "f1.10",
+       "es": "la leche",
+       "lv": "süt"
+      },
+      {
+       "id": "f1.11",
+       "es": "el coche",
+       "lv": "araba"
+      },
+      {
+       "id": "f1.12",
+       "es": "la sartén",
+       "lv": "tava"
+      },
+      {
+       "id": "f1.13",
+       "lv": "Kelime sonları ve kelime grupları artikeli tahmin etmeye yardım eder, ama bunlar %100 kesin bir kural değildir. Emin değilsen kelimeyi artikeliyle birlikte öğren."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

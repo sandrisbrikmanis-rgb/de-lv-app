@@ -1,0 +1,875 @@
+{
+ "id": "lesson20",
+ "title": "Ders 20",
+ "subtitle": "la casa, katlar, de (neyden), al / del",
+ "intro": "Yirminci ders: ev, katlar, sıra sayıları, de ile malzeme ve zaman ifadeleri.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Metin / Okuma",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Esta casa es alta.",
+       "lv": "Bu ev yüksek."
+      },
+      {
+       "id": "d.2",
+       "es": "Tiene tres plantas.",
+       "lv": "Üç katı var."
+      },
+      {
+       "id": "d.3",
+       "es": "En los muros hay ventanas y puertas.",
+       "lv": "Dış duvarlarda pencereler ve kapılar var."
+      },
+      {
+       "id": "d.4",
+       "es": "Los muros son de piedra.",
+       "lv": "Dış duvarlar taştan."
+      },
+      {
+       "id": "d.5",
+       "es": "Las paredes y las puertas son de madera.",
+       "lv": "İç duvarlar ve kapılar ahşaptan."
+      },
+      {
+       "id": "d.6",
+       "es": "Las ventanas son de vidrio.",
+       "lv": "Pencereler camdan."
+      },
+      {
+       "id": "d.7",
+       "es": "En la casa hay diez pisos.",
+       "lv": "Evde on daire var."
+      },
+      {
+       "id": "d.8",
+       "es": "Cada piso tiene tres habitaciones, un recibidor y una cocina.",
+       "lv": "Her dairede üç oda, bir antre ve bir mutfak var."
+      },
+      {
+       "id": "d.9",
+       "es": "Debajo del tejado está el desván.",
+       "lv": "Çatının altında tavan arası var."
+      },
+      {
+       "id": "d.10",
+       "es": "Debajo de la casa está el sótano.",
+       "lv": "Evin altında bodrum var."
+      },
+      {
+       "id": "d.11",
+       "es": "Sobre el tejado hay tres chimeneas.",
+       "lv": "Çatının üstünde üç baca var."
+      },
+      {
+       "id": "d.12",
+       "es": "El deshollinador sube al tejado y limpia las chimeneas.",
+       "lv": "Baca temizleyicisi çatıya çıkıyor ve bacaları temizliyor."
+      },
+      {
+       "id": "d.13",
+       "es": "La ciudad tiene muchas casas.",
+       "lv": "Şehirde çok ev var."
+      },
+      {
+       "id": "d.14",
+       "es": "En las casas hay muchos pisos.",
+       "lv": "Evlerde çok daire var."
+      },
+      {
+       "id": "d.15",
+       "es": "En los pisos viven muchas personas.",
+       "lv": "Dairelerde çok insan yaşıyor."
+      },
+      {
+       "id": "d.16",
+       "es": "Todas las personas trabajan.",
+       "lv": "Bütün insanlar çalışıyor."
+      },
+      {
+       "id": "d.17",
+       "es": "Todas las personas tienen que trabajar.",
+       "lv": "Bütün insanlar çalışmak zorunda."
+      },
+      {
+       "id": "d.18",
+       "es": "Vivimos en la cuarta planta.",
+       "lv": "Dördüncü katta oturuyoruz."
+      },
+      {
+       "id": "d.19",
+       "es": "Tengo que subir la leña a la cuarta planta.",
+       "lv": "Odunu dördüncü kata çıkarmam gerek."
+      },
+      {
+       "id": "d.20",
+       "es": "Llevo la leña a la cocina.",
+       "lv": "Odunu mutfağa taşıyorum."
+      },
+      {
+       "id": "d.21",
+       "es": "Meto la leña en la estufa.",
+       "lv": "Odunu sobaya koyuyorum."
+      },
+      {
+       "id": "d.22",
+       "es": "Enciendo la leña.",
+       "lv": "Odunu yakıyorum."
+      },
+      {
+       "id": "d.23",
+       "es": "Pronto la leña arde con una llama clara y brillante.",
+       "lv": "Az sonra odun açık renkli, parlak bir alevle yanıyor."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Kelimeler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "la casa",
+       "lv": "ev",
+       "ipa": "la KAsa"
+      },
+      {
+       "id": "v.2",
+       "es": "la planta",
+       "lv": "kat",
+       "ipa": "la PLANta"
+      },
+      {
+       "id": "v.3",
+       "es": "el muro",
+       "lv": "duvar, dış duvar",
+       "ipa": "el MUro"
+      },
+      {
+       "id": "v.4",
+       "es": "la piedra",
+       "lv": "taş",
+       "ipa": "la PYEdra"
+      },
+      {
+       "id": "v.5",
+       "es": "la madera",
+       "lv": "ahşap, tahta (malzeme)",
+       "ipa": "la maDEra"
+      },
+      {
+       "id": "v.6",
+       "es": "la leña",
+       "lv": "odun",
+       "ipa": "la LEnya"
+      },
+      {
+       "id": "v.7",
+       "es": "el vidrio",
+       "lv": "cam",
+       "ipa": "el Bİdryo"
+      },
+      {
+       "id": "v.8",
+       "es": "de vidrio",
+       "lv": "camdan",
+       "ipa": "de Bİdryo"
+      },
+      {
+       "id": "v.9",
+       "es": "el piso",
+       "lv": "daire",
+       "ipa": "el Pİso"
+      },
+      {
+       "id": "v.10",
+       "es": "el recibidor",
+       "lv": "antre",
+       "ipa": "el rrethibiDOR"
+      },
+      {
+       "id": "v.11",
+       "es": "la cocina",
+       "lv": "mutfak",
+       "ipa": "la koTHİna"
+      },
+      {
+       "id": "v.12",
+       "es": "el tejado",
+       "lv": "çatı",
+       "ipa": "el teHAdo"
+      },
+      {
+       "id": "v.13",
+       "es": "el desván",
+       "lv": "tavan arası",
+       "ipa": "el desBAN"
+      },
+      {
+       "id": "v.14",
+       "es": "el sótano",
+       "lv": "bodrum",
+       "ipa": "el SOtano"
+      },
+      {
+       "id": "v.15",
+       "es": "la chimenea",
+       "lv": "baca",
+       "ipa": "la çimeNEa"
+      },
+      {
+       "id": "v.16",
+       "es": "el deshollinador",
+       "lv": "baca temizleyicisi",
+       "ipa": "el desoyinaDOR"
+      },
+      {
+       "id": "v.17",
+       "es": "la ciudad",
+       "lv": "şehir",
+       "ipa": "la thyuDAD"
+      },
+      {
+       "id": "v.18",
+       "es": "vivir",
+       "lv": "yaşamak",
+       "ipa": "biBİR"
+      },
+      {
+       "id": "v.19",
+       "es": "llevar",
+       "lv": "taşımak",
+       "ipa": "yeBAR"
+      },
+      {
+       "id": "v.20",
+       "es": "subir",
+       "lv": "yukarı çıkarmak, yukarı çıkmak",
+       "ipa": "suBİR"
+      },
+      {
+       "id": "v.21",
+       "es": "meter",
+       "lv": "içine koymak, sokmak",
+       "ipa": "meTER"
+      },
+      {
+       "id": "v.22",
+       "es": "la estufa",
+       "lv": "soba",
+       "ipa": "la esTUfa"
+      },
+      {
+       "id": "v.23",
+       "es": "encender",
+       "lv": "yakmak, tutuşturmak",
+       "ipa": "enthenDER"
+      },
+      {
+       "id": "v.24",
+       "es": "pronto",
+       "lv": "yakında",
+       "ipa": "PRONto"
+      },
+      {
+       "id": "v.25",
+       "es": "arder",
+       "lv": "yanmak",
+       "ipa": "arDER"
+      },
+      {
+       "id": "v.26",
+       "es": "la llama",
+       "lv": "alev",
+       "ipa": "la YAma"
+      },
+      {
+       "id": "v.27",
+       "es": "claro",
+       "lv": "aydınlık",
+       "ipa": "KLAro"
+      },
+      {
+       "id": "v.28",
+       "es": "brillante",
+       "lv": "parlak",
+       "ipa": "briYANte"
+      },
+      {
+       "id": "v.29",
+       "es": "la puerta",
+       "lv": "kapı",
+       "ipa": "la PUERta"
+      },
+      {
+       "id": "v.30",
+       "es": "la ventana",
+       "lv": "pencere",
+       "ipa": "la benTAna"
+      },
+      {
+       "id": "v.31",
+       "es": "la persona",
+       "lv": "insan",
+       "ipa": "la perSOna"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Dilbilgisi",
+   "groups": [
+    {
+     "title": "Kat ve daire",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "İspanya’da kat *la planta*, daire *el piso* demektir. Meksika’da kat *el piso*, daire *el departamento* demektir."
+      },
+      {
+       "id": "g1.2",
+       "es": "Vivimos en la cuarta planta.",
+       "lv": "Dördüncü katta oturuyoruz."
+      },
+      {
+       "id": "g1.3",
+       "es": "El piso tiene tres habitaciones.",
+       "lv": "Dairenin üç odası var."
+      }
+     ],
+     "id": "g-stavs"
+    },
+    {
+     "title": "Sıra sayıları",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Sıra sayısı cinsiyet bakımından isme uyar: *el cuarto piso*, *la cuarta planta*. *primero* ve *tercero*, eril bir isimden önce -o harfini kaybeder: *el primer piso*, *el tercer piso*."
+      },
+      {
+       "id": "g2.2",
+       "es": "primero, primera",
+       "lv": "birinci"
+      },
+      {
+       "id": "g2.3",
+       "es": "segundo, segunda",
+       "lv": "ikinci"
+      },
+      {
+       "id": "g2.4",
+       "es": "tercero, tercera",
+       "lv": "üçüncü"
+      },
+      {
+       "id": "g2.5",
+       "es": "cuarto, cuarta",
+       "lv": "dördüncü"
+      },
+      {
+       "id": "g2.6",
+       "es": "quinto, quinta",
+       "lv": "beşinci"
+      }
+     ],
+     "id": "g-karta"
+    },
+    {
+     "title": "Neyden? — *de* + malzeme",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Bir şeyin yapıldığı malzeme *de* ile, artikelsiz söylenir: *¿De qué son los muros?* — Duvarlar neyden yapılmış?"
+      },
+      {
+       "id": "g3.2",
+       "es": "Los muros son de piedra.",
+       "lv": "Dış duvarlar taştan."
+      },
+      {
+       "id": "g3.3",
+       "es": "Las puertas son de madera.",
+       "lv": "Kapılar ahşaptan."
+      },
+      {
+       "id": "g3.4",
+       "es": "Las ventanas son de vidrio.",
+       "lv": "Pencereler camdan."
+      }
+     ],
+     "id": "g-de"
+    },
+    {
+     "title": "Ne zaman? — zaman ifadeleri",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "İspanyolcada “ne zaman?” *¿cuándo?* demektir. Sık kullanılan zaman ifadeleri:"
+      },
+      {
+       "id": "g4.2",
+       "es": "de día",
+       "lv": "gündüz"
+      },
+      {
+       "id": "g4.3",
+       "es": "de noche",
+       "lv": "gece"
+      },
+      {
+       "id": "g4.4",
+       "es": "en verano",
+       "lv": "yazın"
+      },
+      {
+       "id": "g4.5",
+       "es": "en enero",
+       "lv": "ocakta"
+      },
+      {
+       "id": "g4.6",
+       "es": "hace tres días",
+       "lv": "üç gün önce"
+      }
+     ],
+     "id": "g-kad"
+    },
+    {
+     "title": "Edat + artikel",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "İspanyolcada artikelle yalnızca iki edat birleşir: *a* + *el* = *al*, *de* + *el* = *del*. Diğerleri ayrı kalır."
+      },
+      {
+       "id": "g5.2",
+       "es": "a el tejado → al tejado",
+       "lv": "çatıya (nereye?)"
+      },
+      {
+       "id": "g5.3",
+       "es": "debajo de el tejado → debajo del tejado",
+       "lv": "çatının altında"
+      },
+      {
+       "id": "g5.4",
+       "es": "a la cocina, de la casa",
+       "lv": "mutfağa, evden"
+      },
+      {
+       "id": "g5.5",
+       "es": "en el piso",
+       "lv": "dairede (en birleşmez)"
+      }
+     ],
+     "id": "g-al"
+    },
+    {
+     "title": "İsim + *de* + isim",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Almancadaki birleşik kelimeler ve Türkçedeki isim tamlamaları İspanyolcada çoğu zaman *de* ile söylenir. Cinsiyeti ilk kelime belirler (11. ders). Bazıları tek kelimedir."
+      },
+      {
+       "id": "g6.2",
+       "es": "la puerta de la casa",
+       "lv": "evin kapısı"
+      },
+      {
+       "id": "g6.3",
+       "es": "la casa de piedra",
+       "lv": "taş ev"
+      },
+      {
+       "id": "g6.4",
+       "es": "el deshollinador",
+       "lv": "baca temizleyicisi"
+      },
+      {
+       "id": "g6.5",
+       "es": "la abuela",
+       "lv": "büyükanne"
+      }
+     ],
+     "id": "g-salikt"
+    },
+    {
+     "title": "*encender* — yakmak",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Vurgulu hecede e yerine ie gelir (*querer*, *cerrar* gibi)."
+      },
+      {
+       "id": "g7.1",
+       "es": "yo enciendo",
+       "lv": "ben yakıyorum"
+      },
+      {
+       "id": "g7.2",
+       "es": "tú enciendes",
+       "lv": "sen yakıyorsun"
+      },
+      {
+       "id": "g7.3",
+       "es": "él / ella enciende",
+       "lv": "o yakıyor"
+      },
+      {
+       "id": "g7.4",
+       "es": "nosotros encendemos",
+       "lv": "biz yakıyoruz"
+      },
+      {
+       "id": "g7.5",
+       "es": "vosotros encendéis",
+       "lv": "siz yakıyorsunuz"
+      },
+      {
+       "id": "g7.6",
+       "es": "ellos / ellas encienden",
+       "lv": "onlar yakıyor"
+      }
+     ],
+     "id": "g-encender"
+    },
+    {
+     "title": "*llevar* ve *subir*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "*llevar* — (bir yere) taşımak, götürmek; *subir* — yukarı çıkarmak veya yukarı çıkmak. Biri *cantar*, öteki *vivir* gibi çekilir."
+      },
+      {
+       "id": "g8.2",
+       "es": "Subo la leña a la cuarta planta.",
+       "lv": "Odunu dördüncü kata çıkarıyorum."
+      },
+      {
+       "id": "g8.3",
+       "es": "El deshollinador sube al tejado.",
+       "lv": "Baca temizleyicisi çatıya çıkıyor."
+      }
+     ],
+     "id": "g-subir"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Telaffuz",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "h harfi okunmaz: *deshollinador* (desoyinaDOR)."
+      },
+      {
+       "id": "i.2",
+       "lv": "ll harfleri y gibi okunur: *llama* (YAma), *brillante* (briYANte)."
+      },
+      {
+       "id": "i.3",
+       "lv": "v harfi b gibi okunur: *vidrio* (Bİdryo), *vivir* (biBİR)."
+      },
+      {
+       "id": "i.4",
+       "lv": "ch harfleri ç gibi okunur: *chimenea* (çimeNEa)."
+      },
+      {
+       "id": "i.5",
+       "lv": "c harfi e ve i’den önce İspanya’da th gibi okunur: *cocina* (koTHİna), *encender* (enthenDER)."
+      },
+      {
+       "id": "i.6",
+       "lv": "j harfi h gibi okunur: *tejado* (teHAdo)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Alıştırma",
+   "intro": "Nerede? — *en*, nereye? — *a* (*al*). Unutma: *de* + *el* = *del*.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "es": "El lobo vive ... el bosque.",
+       "answer": "El lobo vive en el bosque."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "es": "Este hombre vive ... la casa.",
+       "answer": "Este hombre vive en la casa."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "es": "El deshollinador está ... el tejado.",
+       "answer": "El deshollinador está en el tejado."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "es": "El granjero trabaja ... el campo.",
+       "answer": "El granjero trabaja en el campo."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "es": "La granjera trabaja ... el prado.",
+       "answer": "La granjera trabaja en el prado."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "es": "El leñador sierra la madera ... el granero.",
+       "answer": "El leñador sierra la madera en el granero."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "es": "El alumno pone el vaso ... la cómoda.",
+       "answer": "El alumno pone el vaso en la cómoda."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "es": "El cazador va ... bosque.",
+       "answer": "El cazador va al bosque."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "es": "El gato se mete debajo ... banco.",
+       "answer": "El gato se mete debajo del banco."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "es": "La pelota rueda debajo ... armario.",
+       "answer": "La pelota rueda debajo del armario."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "es": "Este hombre cruza ... puente.",
+       "answer": "Este hombre cruza el puente."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "es": "Aquel hombre está debajo ... puente.",
+       "answer": "Aquel hombre está debajo del puente."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "es": "Hay un espejo ... la pared.",
+       "answer": "Hay un espejo en la pared."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "es": "El hermano pone el jarrón delante ... espejo.",
+       "answer": "El hermano pone el jarrón delante del espejo."
+      },
+      {
+       "id": "f.15",
+       "type": "fill",
+       "es": "Al niño le gusta ir ... la calle.",
+       "answer": "Al niño le gusta ir a la calle."
+      },
+      {
+       "id": "f.16",
+       "type": "fill",
+       "es": "Al niño le gusta jugar ... la calle.",
+       "answer": "Al niño le gusta jugar en la calle."
+      },
+      {
+       "id": "f.17",
+       "type": "fill",
+       "es": "Al niño le gusta jugar ... el jardín.",
+       "answer": "Al niño le gusta jugar en el jardín."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Çevir",
+   "intro": "İspanyolca söyle. Cevap daha sonra kartta görünür.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Ne yüksek?",
+       "es": "¿Qué es alto?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Evin kaç katı var?",
+       "es": "¿Cuántas plantas tiene la casa?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Nerede pencereler ve kapılar var?",
+       "es": "¿Dónde hay ventanas y puertas?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Dış duvarlar neyden yapılmış?",
+       "es": "¿De qué son los muros?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Kapılar neyden yapılmış?",
+       "es": "¿De qué son las puertas?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Pencereler neyden yapılmış?",
+       "es": "¿De qué son las ventanas?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Nerede on daire var?",
+       "es": "¿Dónde hay diez pisos?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Her dairede ne var?",
+       "es": "¿Qué tiene cada piso?",
+       "also": [
+        "¿Qué hay en cada piso?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Bodrum nerede?",
+       "es": "¿Dónde está el sótano?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Tavan arası nerede?",
+       "es": "¿Dónde está el desván?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Nerede üç baca var?",
+       "es": "¿Dónde hay tres chimeneas?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Baca temizleyicisi nereye çıkıyor?",
+       "es": "¿Adónde sube el deshollinador?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Nerede duruyor?",
+       "es": "¿Dónde está?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "O (erkek) ne yapıyor?",
+       "es": "¿Qué hace?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Şehrin neyi var?",
+       "es": "¿Qué tiene la ciudad?"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Nerede çok daire var?",
+       "es": "¿Dónde hay muchos pisos?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Çok insan nerede yaşıyor?",
+       "es": "¿Dónde viven muchas personas?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Kim çalışıyor?",
+       "es": "¿Quién trabaja?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Kim çalışmak zorunda?",
+       "es": "¿Quién tiene que trabajar?"
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Kaçıncı katta oturuyorsun?",
+       "es": "¿En qué planta vives?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Odunu nereye taşıman gerek?",
+       "es": "¿Adónde tienes que llevar la leña?"
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Odunu nereye koyuyorsun?",
+       "es": "¿Dónde metes la leña?"
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Neyi yakıyorsun?",
+       "es": "¿Qué enciendes?"
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Ne parlak bir alevle yanıyor?",
+       "es": "¿Qué arde con una llama clara?"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

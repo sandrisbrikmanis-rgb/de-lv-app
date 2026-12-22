@@ -1,0 +1,750 @@
+{
+ "id": "lesson15",
+ "title": "Ders 15",
+ "subtitle": "deber, poder, comer, meyveler",
+ "intro": "On beşinci ders: deber (-meli/-malı, yükümlülük), poder (izinli olmak, -ebilmek), comer (yemek) ve meyve adları.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Metin / Okuma",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo no debo coger el cuchillo porque no puedo pelar la manzana.",
+       "lv": "Bıçağı almamalıyım, çünkü elmayı soyamam."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú no debes coger el cuchillo porque no puedes pelar la manzana.",
+       "lv": "Bıçağı almamalısın, çünkü elmayı soyamazsın."
+      },
+      {
+       "id": "d.3",
+       "es": "Él no debe coger el cuchillo porque no puede pelar la manzana.",
+       "lv": "O (erkek) bıçağı almamalı, çünkü elmayı soyamaz."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella no debe coger el cuchillo porque no puede pelar la manzana.",
+       "lv": "O (kadın) bıçağı almamalı, çünkü elmayı soyamaz."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño no debe coger el cuchillo porque no puede pelar la manzana.",
+       "lv": "Çocuk bıçağı almamalı, çünkü elmayı soyamaz."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros no debemos coger el cuchillo porque no podemos pelar la manzana.",
+       "lv": "Bıçağı almamalıyız, çünkü elmayı soyamayız."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros no debéis coger el cuchillo porque no podéis pelar la manzana.",
+       "lv": "Bıçağı almamalısınız, çünkü elmayı soyamazsınız."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos no deben coger el cuchillo porque no pueden pelar la manzana.",
+       "lv": "Onlar bıçağı almamalı, çünkü elmayı soyamazlar."
+      },
+      {
+       "id": "d.9",
+       "es": "Federico, ¿ves las manzanas allí?",
+       "lv": "Federico, oradaki elmaları görüyor musun?"
+      },
+      {
+       "id": "d.10",
+       "es": "¿Puedo coger un cuchillo?",
+       "lv": "Bir bıçak alabilir miyim?"
+      },
+      {
+       "id": "d.11",
+       "es": "Sí, ¡coge un cuchillo!",
+       "lv": "Evet, bir bıçak al!"
+      },
+      {
+       "id": "d.12",
+       "es": "¿Qué hace el niño?",
+       "lv": "Erkek çocuk ne yapıyor?"
+      },
+      {
+       "id": "d.13",
+       "es": "Coge un cuchillo.",
+       "lv": "Bir bıçak alıyor."
+      },
+      {
+       "id": "d.14",
+       "es": "¿Puede Luis pelar una manzana?",
+       "lv": "Luis bir elma soyabilir mi?"
+      },
+      {
+       "id": "d.15",
+       "es": "Sí, puede pelar una manzana.",
+       "lv": "Evet, bir elma soyabilir."
+      },
+      {
+       "id": "d.16",
+       "es": "¿Pueden Carmen y Roberto también pelar una manzana y partirla por la mitad?",
+       "lv": "Carmen ve Roberto da bir elma soyup onu ikiye kesebilir mi?"
+      },
+      {
+       "id": "d.17",
+       "es": "Sí, pueden pelar la manzana y partirla por la mitad.",
+       "lv": "Evet, elmayı soyup ikiye kesebilirler."
+      },
+      {
+       "id": "d.18",
+       "es": "¿Qué les gusta comer a los niños?",
+       "lv": "Çocuklar ne yemeyi seviyor?"
+      },
+      {
+       "id": "d.19",
+       "es": "A los niños les gusta comer manzanas, peras, ciruelas y cerezas.",
+       "lv": "Çocuklar elma, armut, erik ve kiraz yemeyi seviyor."
+      },
+      {
+       "id": "d.20",
+       "es": "¡Come la manzana!",
+       "lv": "Elmayı ye!"
+      },
+      {
+       "id": "d.21",
+       "es": "¿Qué hace Lucía?",
+       "lv": "Lucía ne yapıyor?"
+      },
+      {
+       "id": "d.22",
+       "es": "Come la manzana.",
+       "lv": "Elmayı yiyor."
+      },
+      {
+       "id": "d.23",
+       "es": "Señora García, ¡coma usted también una manzana!",
+       "lv": "Bayan García, Siz de bir elma yiyin!"
+      },
+      {
+       "id": "d.24",
+       "es": "Mamá, ¿podemos comer estas peras?",
+       "lv": "Anne, bu armutları yiyebilir miyiz?"
+      },
+      {
+       "id": "d.25",
+       "es": "No, niños, no debéis comer estas peras; no están maduras, están verdes.",
+       "lv": "Hayır çocuklar, bu armutları yememelisiniz; olgun değiller, hamlar."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Kelimeler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "deber",
+       "lv": "-meli/-malı, yükümlü olmak",
+       "ipa": "deBER"
+      },
+      {
+       "id": "v.2",
+       "es": "yo debo",
+       "lv": "benim yapmam gerek, ben yapmak zorundayım"
+      },
+      {
+       "id": "v.3",
+       "es": "tú debes",
+       "lv": "senin yapman gerek, sen yapmak zorundasın"
+      },
+      {
+       "id": "v.4",
+       "es": "él debe",
+       "lv": "onun (erkek) yapması gerek, o yapmak zorunda"
+      },
+      {
+       "id": "v.5",
+       "es": "ella debe",
+       "lv": "onun (kadın) yapması gerek, o yapmak zorunda"
+      },
+      {
+       "id": "v.6",
+       "es": "nosotros debemos",
+       "lv": "bizim yapmamız gerek, biz yapmak zorundayız"
+      },
+      {
+       "id": "v.7",
+       "es": "vosotros debéis",
+       "lv": "sizin yapmanız gerek, siz yapmak zorundasınız"
+      },
+      {
+       "id": "v.8",
+       "es": "ellos deben",
+       "lv": "onlar yapmalı"
+      },
+      {
+       "id": "v.9",
+       "es": "poder",
+       "lv": "izinli olmak (ayrıca: -ebilmek)",
+       "ipa": "poDER"
+      },
+      {
+       "id": "v.10",
+       "es": "yo puedo",
+       "lv": "ben yapabilirim (iznim var)"
+      },
+      {
+       "id": "v.11",
+       "es": "tú puedes",
+       "lv": "sen yapabilirsin (iznin var)"
+      },
+      {
+       "id": "v.12",
+       "es": "él puede",
+       "lv": "o (erkek) yapabilir (izni var)"
+      },
+      {
+       "id": "v.13",
+       "es": "ella puede",
+       "lv": "o (kadın) yapabilir (izni var)"
+      },
+      {
+       "id": "v.14",
+       "es": "nosotros podemos",
+       "lv": "biz yapabiliriz (iznimiz var)"
+      },
+      {
+       "id": "v.15",
+       "es": "vosotros podéis",
+       "lv": "siz yapabilirsiniz (izniniz var)"
+      },
+      {
+       "id": "v.16",
+       "es": "ellos pueden",
+       "lv": "onlar yapabilir (izinleri var)"
+      },
+      {
+       "id": "v.17",
+       "es": "no",
+       "lv": "değil, -me/-ma",
+       "ipa": "no"
+      },
+      {
+       "id": "v.18",
+       "es": "el cuchillo",
+       "lv": "bıçak",
+       "ipa": "el kuÇİyo"
+      },
+      {
+       "id": "v.19",
+       "es": "la manzana",
+       "lv": "elma",
+       "ipa": "la manTHAna"
+      },
+      {
+       "id": "v.20",
+       "es": "las manzanas",
+       "lv": "elmalar",
+       "ipa": "las manTHAnas"
+      },
+      {
+       "id": "v.21",
+       "es": "pelar",
+       "lv": "soymak (kabuğunu)",
+       "ipa": "peLAR"
+      },
+      {
+       "id": "v.22",
+       "es": "partir por la mitad",
+       "lv": "ikiye kesmek",
+       "ipa": "parTİR por la miTAD"
+      },
+      {
+       "id": "v.23",
+       "es": "la pera",
+       "lv": "armut",
+       "ipa": "la PEra"
+      },
+      {
+       "id": "v.24",
+       "es": "las peras",
+       "lv": "armutlar",
+       "ipa": "las PEras"
+      },
+      {
+       "id": "v.25",
+       "es": "la ciruela",
+       "lv": "erik",
+       "ipa": "la thiRUEla"
+      },
+      {
+       "id": "v.26",
+       "es": "las ciruelas",
+       "lv": "erikler",
+       "ipa": "las thiRUElas"
+      },
+      {
+       "id": "v.27",
+       "es": "la cereza",
+       "lv": "kiraz",
+       "ipa": "la theREtha"
+      },
+      {
+       "id": "v.28",
+       "es": "las cerezas",
+       "lv": "kirazlar",
+       "ipa": "las theREthas"
+      },
+      {
+       "id": "v.29",
+       "es": "me gusta comer",
+       "lv": "yemeyi seviyorum",
+       "ipa": "me GUSta koMER"
+      },
+      {
+       "id": "v.30",
+       "es": "maduro, madura",
+       "lv": "olgun, olmuş",
+       "ipa": "maDUro, maDUra"
+      },
+      {
+       "id": "v.31",
+       "es": "verde",
+       "lv": "ham, olgunlaşmamış (ayrıca: yeşil)",
+       "ipa": "BERde"
+      },
+      {
+       "id": "v.32",
+       "es": "coger",
+       "lv": "almak",
+       "ipa": "koHER"
+      },
+      {
+       "id": "v.33",
+       "es": "yo cojo",
+       "lv": "ben alıyorum",
+       "ipa": "yo KOho"
+      },
+      {
+       "id": "v.34",
+       "es": "tú coges",
+       "lv": "sen alıyorsun",
+       "ipa": "tu KOhes"
+      },
+      {
+       "id": "v.35",
+       "es": "él coge",
+       "lv": "o (erkek) alıyor",
+       "ipa": "el KOhe"
+      },
+      {
+       "id": "v.36",
+       "es": "comer",
+       "lv": "yemek yemek, yemek",
+       "ipa": "koMER"
+      },
+      {
+       "id": "v.37",
+       "es": "yo como",
+       "lv": "ben yiyorum"
+      },
+      {
+       "id": "v.38",
+       "es": "tú comes",
+       "lv": "sen yiyorsun"
+      },
+      {
+       "id": "v.39",
+       "es": "él come",
+       "lv": "o (erkek) yiyor"
+      },
+      {
+       "id": "v.40",
+       "es": "nosotros comemos",
+       "lv": "biz yiyoruz"
+      },
+      {
+       "id": "v.41",
+       "es": "vosotros coméis",
+       "lv": "siz yiyorsunuz"
+      },
+      {
+       "id": "v.42",
+       "es": "ellos comen",
+       "lv": "onlar yiyor"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Dilbilgisi",
+   "groups": [
+    {
+     "title": "*deber* — -meli/-malı (yükümlülük)",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "*deber* + mastar, yükümlülük anlamında “-meli/-malı” demektir: böyle yapılmalıdır, çünkü doğru olan budur ya da başka biri bunu istiyordur."
+      }
+     ],
+     "id": "g-deber"
+    },
+    {
+     "title": "Karşılaştırma",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "tener que",
+       "lv": "zorunluluktan dolayı gerekmek"
+      },
+      {
+       "id": "g2.2",
+       "es": "deber",
+       "lv": "yükümlülük anlamında -meli, -malı"
+      },
+      {
+       "id": "g2.3",
+       "es": "Tengo que estudiar.",
+       "lv": "Ders çalışmam gerek, çünkü bu zorunlu."
+      },
+      {
+       "id": "g2.4",
+       "es": "Debo estudiar.",
+       "lv": "Ders çalışmalıyım, çünkü bu benim görevim."
+      }
+     ],
+     "id": "g-salid"
+    },
+    {
+     "title": "*deber* fiilinin biçimleri",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "*deber*, *comer* gibi, -er ile biten düzenli bir fiildir."
+      },
+      {
+       "id": "g3.1",
+       "es": "yo debo",
+       "lv": "ben yapmalıyım"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú debes",
+       "lv": "sen yapmalısın"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella debe",
+       "lv": "o yapmalı"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros debemos",
+       "lv": "biz yapmalıyız"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros debéis",
+       "lv": "siz yapmalısınız"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas deben",
+       "lv": "onlar yapmalı"
+      }
+     ],
+     "id": "g-deberf"
+    },
+    {
+     "title": "*poder* — izinli olmak",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "*poder* fiilini 10. dersten “-ebilmek” anlamıyla zaten biliyorsun. İspanyolcada aynı fiil, Türkçedeki -ebilmek gibi, izin de bildirir: *¿Puedo comer?* — Yiyebilir miyim? Vurgulu hecede o yerine ue gelir, ama *nosotros* ve *vosotros* biçiminde o kalır."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo puedo",
+       "lv": "ben yapabilirim (iznim var)"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú puedes",
+       "lv": "sen yapabilirsin (iznin var)"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella puede",
+       "lv": "o yapabilir (izni var)"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros podemos",
+       "lv": "biz yapabiliriz (iznimiz var)"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros podéis",
+       "lv": "siz yapabilirsiniz (izniniz var)"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas pueden",
+       "lv": "onlar yapabilir (izinleri var)"
+      }
+     ],
+     "id": "g-poder"
+    },
+    {
+     "title": "*comer* — yemek",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "*comer* şöyle çekilir."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo como",
+       "lv": "ben yiyorum"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú comes",
+       "lv": "sen yiyorsun"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella come",
+       "lv": "o yiyor"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros comemos",
+       "lv": "biz yiyoruz"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros coméis",
+       "lv": "siz yiyorsunuz"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas comen",
+       "lv": "onlar yiyor"
+      }
+     ],
+     "id": "g-comer"
+    },
+    {
+     "title": "Severek yapmak",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "“Bir şeyi yapmayı sevmek” İspanyolcada *me gusta* + mastar ile söylenir (14. derste olduğu gibi)."
+      },
+      {
+       "id": "g6.2",
+       "es": "Me gusta comer cerezas.",
+       "lv": "Kiraz yemeyi seviyorum."
+      },
+      {
+       "id": "g6.3",
+       "es": "A los niños les gusta comer peras.",
+       "lv": "Çocuklar armut yemeyi seviyor."
+      }
+     ],
+     "id": "g-gusta"
+    },
+    {
+     "title": "*partir por la mitad*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "“İkiye kesmek” İspanyolcada *partir por la mitad* demektir. Elmanın adı tekrar söylenmezse mastara *la* (onu) eklenir: *partirla* — onu kesmek."
+      },
+      {
+       "id": "g7.2",
+       "es": "Parto la manzana por la mitad.",
+       "lv": "Elmayı ikiye kesiyorum."
+      },
+      {
+       "id": "g7.3",
+       "es": "Puedo partirla por la mitad.",
+       "lv": "Onu ikiye kesebilirim."
+      }
+     ],
+     "id": "g-partir"
+    },
+    {
+     "title": "Olgun — *estar maduro*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Olgun ya da ham olmak değişen bir durumdur, bu yüzden *estar* kullanılır (10. derste olduğu gibi)."
+      },
+      {
+       "id": "g8.2",
+       "es": "La pera está madura.",
+       "lv": "Armut olgun."
+      },
+      {
+       "id": "g8.3",
+       "es": "Las peras están verdes.",
+       "lv": "Armutlar ham."
+      }
+     ],
+     "id": "g-maduro"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Telaffuz",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "ch harfleri Türkçedeki ç gibi okunur: *cuchillo* (kuÇİyo)."
+      },
+      {
+       "id": "i.2",
+       "lv": "ll harfleri y gibi okunur: *cuchillo* (kuÇİyo)."
+      },
+      {
+       "id": "i.3",
+       "lv": "e ve i’den önceki c ile z harfi İspanya’da th gibi okunur: *cereza* (theREtha), *ciruela* (thiRUEla), *manzana* (manTHAna)."
+      },
+      {
+       "id": "i.4",
+       "lv": "v harfi b gibi okunur: *verde* (BERde)."
+      },
+      {
+       "id": "i.5",
+       "lv": "g harfi e ve i’den önce h gibi okunur: *coges* (KOhes)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Çevir",
+   "intro": "İspanyolca söyle. Cevap daha sonra kartta görünür.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kim sağlıklı, kim çalışabilir?",
+       "es": "¿Quién está sano, quién puede trabajar?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Pedro sağlıklı, çalışabilir.",
+       "es": "Pedro está sano, puede trabajar."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Dede çalışabilir mi?",
+       "es": "¿Puede trabajar el abuelo?",
+       "also": [
+        "¿El abuelo puede trabajar?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Hayır, dede çalışamaz, çünkü o hasta.",
+       "es": "No, el abuelo no puede trabajar porque está enfermo."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Anne, erikleri yiyebilir miyim?",
+       "es": "Mamá, ¿puedo comer las ciruelas?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Hayır, erikleri yememelisin, ham onlar.",
+       "es": "No, no debes comer las ciruelas, están verdes."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Elma mı yiyorsun, armut mu?",
+       "es": "¿Comes una manzana o una pera?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Bir armut yiyorum.",
+       "es": "Como una pera."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Armudun tadı nasıl?",
+       "es": "¿Qué tal está la pera?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Armudun tadı çok güzel.",
+       "es": "La pera está muy buena."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kim ders çalışmak zorunda?",
+       "es": "¿Quién tiene que estudiar?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Öğrenci ders çalışmak zorunda.",
+       "es": "El alumno tiene que estudiar."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "O ilerlemek istiyor mu?",
+       "es": "¿Quiere avanzar?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Evet, ilerlemek istiyor.",
+       "es": "Sí, quiere avanzar."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Çocuk bıçağı alabilir mi?",
+       "es": "¿Puede coger el cuchillo el niño?",
+       "also": [
+        "¿El niño puede coger el cuchillo?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Çocuk bıçağı almamalı, çünkü bıçak keskin.",
+       "es": "El niño no debe coger el cuchillo porque el cuchillo está afilado."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "k1.5": null,
+ "k2.5": null,
+ "k3.5": null,
+ "k4.5": null,
+ "k1.6": {
+  "es": "ellos / ellas / ustedes vienen",
+  "lv": "onlar geliyor / siz geliyorsunuz"
+ },
+ "k2.6": {
+  "es": "ellos / ellas / ustedes van",
+  "lv": "onlar gidiyor / siz gidiyorsunuz"
+ },
+ "k4.6": {
+  "es": "ellos / ellas / ustedes cantan",
+  "lv": "onlar şarkı söylüyor / siz şarkı söylüyorsunuz"
+ },
+ "g-stav": {
+  "title": "*estar parado* — ayakta durmak"
+ },
+ "k3.1": {
+  "es": "yo estoy parado",
+  "lv": "ben ayakta duruyorum (kadın: *estoy parada*)"
+ },
+ "k3.2": {
+  "es": "tú estás parado"
+ },
+ "k3.3": {
+  "es": "él está parado / ella está parada"
+ },
+ "k3.4": {
+  "es": "nosotros estamos parados"
+ },
+ "k3.6": {
+  "es": "ellos / ustedes están parados",
+  "lv": "onlar ayakta duruyor / siz ayakta duruyorsunuz (yalnızca kadınlar: *paradas*)"
+ },
+ "p.1": {
+  "es": "¿Estás parado? Sí, estoy parado."
+ },
+ "p.2": {
+  "es": "¿Está Alberto parado? Sí, está parado."
+ },
+ "p.3": {
+  "es": "¿Está Marta parada? Sí, está parada."
+ },
+ "p.5": {
+  "es": "¿Van ustedes? Sí, vamos."
+ },
+ "p.6": {
+  "es": "¿Quién está parado y canta? Alberto y Marta están parados y cantan."
+ },
+ "v.5": {
+  "es": "estar parado",
+  "ipa": "esTAR paRAdo"
+ },
+ "g2.9": null,
+ "g2.10": {
+  "es": "ellos / ellas / ustedes → -an"
+ },
+ "g6.5": {
+  "lv": "Meksika’da *vosotros* kullanılmaz. Birden fazla kişiye her zaman *ustedes* denir ve fiil *ellos* ile aynı biçimdedir: *ustedes vienen* — siz geliyorsunuz."
+ },
+ "t.7": {
+  "es": "¿Está él parado?",
+  "also": [
+   "¿Está parado?"
+  ]
+ },
+ "t.8": {
+  "es": "Sí, él está parado.",
+  "also": [
+   "Sí, está parado."
+  ]
+ },
+ "t.10": {
+  "es": "¿Van ustedes?",
+  "also": [
+   "¿Ustedes van?"
+  ]
+ }
+}

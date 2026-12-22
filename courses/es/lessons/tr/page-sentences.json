@@ -1,0 +1,247 @@
+{
+ "id": "pageSentences",
+ "title": "Cümle yapısı",
+ "subtitle": "¿ ? ¡ !, soru, no",
+ "intro": "İspanyolcada soruyu soru işaretleri ve tonlama gösterir. Fiil çoğu zaman öne gelir, ama kelime sırası düz cümledeki gibi de kalabilir.",
+ "sections": [
+  {
+   "key": "zimes",
+   "title": "¿ ? ve ¡ ! işaretleri",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "z.1",
+       "lv": "İspanyolcada soru ve ünlem işareti cümlenin başına da — ters olarak — yazılır: *¿Vienes?* *¡Ven!*"
+      },
+      {
+       "id": "z.2",
+       "es": "¿Vienes?",
+       "lv": "Geliyor musun?"
+      },
+      {
+       "id": "z.3",
+       "es": "¡Canta!",
+       "lv": "Şarkı söyle!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautajums",
+   "title": "Soru",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "j.0",
+       "lv": "Soruda kelime sırası aynı kalabilir ya da fiil öne geçer. Türkçedeki “mı/mi” gibi bir soru ekine İspanyolcada gerek yoktur."
+      },
+      {
+       "id": "j.1",
+       "es": "Tú vienes.",
+       "lv": "Sen geliyorsun."
+      },
+      {
+       "id": "j.2",
+       "es": "¿Vienes tú?",
+       "lv": "Geliyor musun?"
+      },
+      {
+       "id": "j.3",
+       "es": "¿Tú vienes?",
+       "lv": "Geliyor musun?"
+      },
+      {
+       "id": "j.4",
+       "es": "Él canta.",
+       "lv": "O (erkek) şarkı söylüyor."
+      },
+      {
+       "id": "j.5",
+       "es": "¿Canta él?",
+       "lv": "O (erkek) şarkı söylüyor mu?"
+      },
+      {
+       "id": "j.6",
+       "es": "¿Estás de pie? Sí, estoy de pie.",
+       "lv": "Ayakta mı duruyorsun? Evet, ayakta duruyorum."
+      },
+      {
+       "id": "j.7",
+       "es": "¿Vais vosotros? Sí, vamos.",
+       "lv": "Siz gidiyor musunuz? Evet, gidiyoruz."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izlaiz",
+   "title": "Zamir çoğu zaman atılır",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.0",
+       "lv": "Fiilin eki işi kimin yaptığını zaten gösterir, bu yüzden *yo*, *tú*, *él* … çoğu zaman söylenmez. Bunlar, vurgu yapmak veya daha açık konuşmak gerektiğinde kullanılır."
+      },
+      {
+       "id": "i.1",
+       "es": "Canto.",
+       "lv": "Şarkı söylüyorum."
+      },
+      {
+       "id": "i.2",
+       "es": "¿Vienes?",
+       "lv": "Geliyor musun?"
+      },
+      {
+       "id": "i.3",
+       "es": "Él canta, pero ella trabaja.",
+       "lv": "O (erkek) şarkı söylüyor ama o (kadın) çalışıyor."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautvardi",
+   "title": "Soru kelimesiyle sorular",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "q.0",
+       "lv": "Soru bir soru kelimesiyle başlıyorsa (*¿qué?*, *¿quién?* …), fiil hemen ondan sonra gelir. Soru kelimesinde her zaman vurgu işareti vardır."
+      },
+      {
+       "id": "q.1",
+       "es": "¿Qué haces?",
+       "lv": "Ne yapıyorsun?"
+      },
+      {
+       "id": "q.2",
+       "es": "¿Qué hace él?",
+       "lv": "O (erkek) ne yapıyor?"
+      },
+      {
+       "id": "q.3",
+       "es": "¿Qué hace ella?",
+       "lv": "O (kadın) ne yapıyor?"
+      },
+      {
+       "id": "q.4",
+       "es": "¿Qué hacen ellos?",
+       "lv": "Onlar ne yapıyor?"
+      },
+      {
+       "id": "q.5",
+       "es": "¿Quién canta?",
+       "lv": "Kim şarkı söylüyor?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "noliegums",
+   "title": "*no* ile olumsuzluk",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.0",
+       "lv": "*no* fiilden önce gelir (Almancada *nicht* ondan sonra gelir)."
+      },
+      {
+       "id": "n.1",
+       "es": "No juego.",
+       "lv": "Oynamıyorum."
+      },
+      {
+       "id": "n.2",
+       "es": "Pablo no pregunta.",
+       "lv": "Pablo sormuyor."
+      },
+      {
+       "id": "n.3",
+       "es": "No viene.",
+       "lv": "O gelmiyor."
+      },
+      {
+       "id": "n.4",
+       "es": "No cantan.",
+       "lv": "Onlar şarkı söylemiyor."
+      },
+      {
+       "id": "n.5",
+       "lv": "Cevapta hem “hayır” hem de “-me/-ma” olumsuzluğu *no* ile söylenir, bu yüzden çoğu zaman iki *no* vardır: *¿Juegas? No, no juego.* — Oynuyor musun? Hayır, oynamıyorum."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "2. dersten cümleler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "es": "¿Juegas? No, no juego, trabajo.",
+       "lv": "Oynuyor musun? Hayır, oynamıyorum, çalışıyorum."
+      },
+      {
+       "id": "t.2",
+       "es": "Pablo no pregunta, trabaja.",
+       "lv": "Pablo sormuyor, çalışıyor."
+      },
+      {
+       "id": "t.3",
+       "es": "¿Trabajas? No, no trabajo, canto.",
+       "lv": "Çalışıyor musun? Hayır, çalışmıyorum, şarkı söylüyorum."
+      },
+      {
+       "id": "t.4",
+       "es": "¿Qué hace Pablo? Juega.",
+       "lv": "Pablo ne yapıyor? Oynuyor."
+      },
+      {
+       "id": "t.5",
+       "es": "¿Qué hace María? Canta.",
+       "lv": "María ne yapıyor? Şarkı söylüyor."
+      },
+      {
+       "id": "t.6",
+       "es": "Pablo juega, pero María canta.",
+       "lv": "Pablo oynuyor ama María şarkı söylüyor."
+      },
+      {
+       "id": "t.7",
+       "es": "¿Cantáis? No, no cantamos, trabajamos.",
+       "lv": "Şarkı mı söylüyorsunuz? Hayır, şarkı söylemiyoruz, çalışıyoruz."
+      },
+      {
+       "id": "t.8",
+       "es": "¿Qué hacen Pablo y María? Preguntan. No responden.",
+       "lv": "Pablo ve María ne yapıyor? Soruyorlar. Cevap vermiyorlar."
+      },
+      {
+       "id": "t.9",
+       "es": "¿Quién trabaja? Nosotros trabajamos. Hacemos cuentas y dibujamos.",
+       "lv": "Kim çalışıyor? Biz çalışıyoruz. Hesap yapıyoruz ve resim çiziyoruz."
+      },
+      {
+       "id": "t.10",
+       "es": "Vienen, preguntan, responden, trabajan, juegan, cantan, van.",
+       "lv": "Geliyorlar, soruyorlar, cevap veriyorlar, çalışıyorlar, oynuyorlar, şarkı söylüyorlar ve gidiyorlar."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

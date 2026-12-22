@@ -1,0 +1,549 @@
+{
+ "id": "lesson14",
+ "title": "Ders 14",
+ "subtitle": "tener que, querer, gustar",
+ "intro": "On dördüncü ders: tener que (gerekmek, zorunda olmak), querer (istemek) ve gustar (hoşuna gitmek).",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Metin / Okuma",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo tengo que estudiar porque quiero avanzar.",
+       "lv": "Benim ders çalışmam gerek, çünkü ilerlemek istiyorum."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú tienes que estudiar porque quieres avanzar.",
+       "lv": "Senin ders çalışman gerek, çünkü ilerlemek istiyorsun."
+      },
+      {
+       "id": "d.3",
+       "es": "Él tiene que estudiar porque quiere avanzar.",
+       "lv": "Onun (erkek) ders çalışması gerek, çünkü ilerlemek istiyor."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella tiene que estudiar porque quiere avanzar.",
+       "lv": "Onun (kadın) ders çalışması gerek, çünkü ilerlemek istiyor."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño tiene que estudiar porque quiere avanzar.",
+       "lv": "Çocuğun ders çalışması gerek, çünkü ilerlemek istiyor."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros tenemos que estudiar porque queremos avanzar.",
+       "lv": "Bizim ders çalışmamız gerek, çünkü ilerlemek istiyoruz."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros tenéis que estudiar porque queréis avanzar.",
+       "lv": "Sizin ders çalışmanız gerek, çünkü ilerlemek istiyorsunuz."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos tienen que estudiar porque quieren avanzar.",
+       "lv": "Onların ders çalışması gerek, çünkü ilerlemek istiyorlar."
+      },
+      {
+       "id": "d.9",
+       "es": "Yo no quiero comer la sopa porque no me gusta.",
+       "lv": "Ben çorbayı içmek istemiyorum, çünkü hoşuma gitmiyor."
+      },
+      {
+       "id": "d.10",
+       "es": "Tú no quieres comer la sopa porque no te gusta.",
+       "lv": "Sen çorbayı içmek istemiyorsun, çünkü hoşuna gitmiyor."
+      },
+      {
+       "id": "d.11",
+       "es": "Él no quiere comer la sopa porque no le gusta.",
+       "lv": "O (erkek) çorbayı içmek istemiyor, çünkü hoşuna gitmiyor."
+      },
+      {
+       "id": "d.12",
+       "es": "Ella no quiere comer la sopa porque no le gusta.",
+       "lv": "O (kadın) çorbayı içmek istemiyor, çünkü hoşuna gitmiyor."
+      },
+      {
+       "id": "d.13",
+       "es": "El niño no quiere comer la sopa porque no le gusta.",
+       "lv": "Çocuk çorbayı içmek istemiyor, çünkü hoşuna gitmiyor."
+      },
+      {
+       "id": "d.14",
+       "es": "Nosotros no queremos comer la sopa porque no nos gusta.",
+       "lv": "Biz çorbayı içmek istemiyoruz, çünkü hoşumuza gitmiyor."
+      },
+      {
+       "id": "d.15",
+       "es": "Vosotros no queréis comer la sopa porque no os gusta.",
+       "lv": "Siz çorbayı içmek istemiyorsunuz, çünkü hoşunuza gitmiyor."
+      },
+      {
+       "id": "d.16",
+       "es": "Ellos no quieren comer la sopa porque no les gusta.",
+       "lv": "Onlar çorbayı içmek istemiyor, çünkü hoşlarına gitmiyor."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Kelimeler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "tener que",
+       "lv": "gerekmek, -mek zorunda olmak",
+       "ipa": "teNER ke"
+      },
+      {
+       "id": "v.2",
+       "es": "yo tengo que",
+       "lv": "benim yapmam gerek, ben yapmak zorundayım"
+      },
+      {
+       "id": "v.3",
+       "es": "tú tienes que",
+       "lv": "senin yapman gerek, sen yapmak zorundasın"
+      },
+      {
+       "id": "v.4",
+       "es": "él tiene que",
+       "lv": "onun (erkek) yapması gerek, o yapmak zorunda"
+      },
+      {
+       "id": "v.5",
+       "es": "ella tiene que",
+       "lv": "onun (kadın) yapması gerek, o yapmak zorunda"
+      },
+      {
+       "id": "v.6",
+       "es": "nosotros tenemos que",
+       "lv": "bizim yapmamız gerek, biz yapmak zorundayız"
+      },
+      {
+       "id": "v.7",
+       "es": "vosotros tenéis que",
+       "lv": "sizin yapmanız gerek, siz yapmak zorundasınız"
+      },
+      {
+       "id": "v.8",
+       "es": "ellos tienen que",
+       "lv": "onların yapması gerek, onlar yapmak zorunda"
+      },
+      {
+       "id": "v.9",
+       "es": "estudiar",
+       "lv": "öğrenmek, ders çalışmak",
+       "ipa": "estuDYAR"
+      },
+      {
+       "id": "v.10",
+       "es": "avanzar",
+       "lv": "ilerlemek",
+       "ipa": "abanTHAR"
+      },
+      {
+       "id": "v.11",
+       "es": "querer",
+       "lv": "istemek",
+       "ipa": "keRER"
+      },
+      {
+       "id": "v.12",
+       "es": "yo quiero",
+       "lv": "ben istiyorum"
+      },
+      {
+       "id": "v.13",
+       "es": "tú quieres",
+       "lv": "sen istiyorsun"
+      },
+      {
+       "id": "v.14",
+       "es": "él quiere",
+       "lv": "o (erkek) istiyor"
+      },
+      {
+       "id": "v.15",
+       "es": "ella quiere",
+       "lv": "o (kadın) istiyor"
+      },
+      {
+       "id": "v.16",
+       "es": "nosotros queremos",
+       "lv": "biz istiyoruz"
+      },
+      {
+       "id": "v.17",
+       "es": "vosotros queréis",
+       "lv": "siz istiyorsunuz"
+      },
+      {
+       "id": "v.18",
+       "es": "ellos quieren",
+       "lv": "onlar istiyor"
+      },
+      {
+       "id": "v.19",
+       "es": "gustar",
+       "lv": "hoşuna gitmek, beğenmek",
+       "ipa": "gusTAR"
+      },
+      {
+       "id": "v.20",
+       "es": "me gusta",
+       "lv": "hoşuma gidiyor",
+       "ipa": "me GUSta"
+      },
+      {
+       "id": "v.21",
+       "es": "no me gusta",
+       "lv": "hoşuma gitmiyor",
+       "ipa": "no me GUSta"
+      },
+      {
+       "id": "v.22",
+       "es": "la sopa",
+       "lv": "çorba",
+       "ipa": "la SOpa"
+      },
+      {
+       "id": "v.23",
+       "es": "comer",
+       "lv": "yemek yemek, yemek",
+       "ipa": "koMER"
+      },
+      {
+       "id": "v.24",
+       "es": "me",
+       "lv": "bana",
+       "ipa": "me"
+      },
+      {
+       "id": "v.25",
+       "es": "te",
+       "lv": "sana",
+       "ipa": "te"
+      },
+      {
+       "id": "v.26",
+       "es": "le",
+       "lv": "ona",
+       "ipa": "le"
+      },
+      {
+       "id": "v.27",
+       "es": "nos",
+       "lv": "bize",
+       "ipa": "nos"
+      },
+      {
+       "id": "v.28",
+       "es": "os",
+       "lv": "size",
+       "ipa": "os"
+      },
+      {
+       "id": "v.29",
+       "es": "les",
+       "lv": "onlara",
+       "ipa": "les"
+      },
+      {
+       "id": "v.30",
+       "es": "porque",
+       "lv": "çünkü",
+       "ipa": "PORke"
+      },
+      {
+       "id": "v.31",
+       "es": "hoy",
+       "lv": "bugün",
+       "ipa": "oi"
+      },
+      {
+       "id": "v.32",
+       "es": "comprar",
+       "lv": "satın almak",
+       "ipa": "komPRAR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Dilbilgisi",
+   "groups": [
+    {
+     "title": "*tener que* — gerekmek, zorunda olmak",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "*tener que* + mastar “gerek”, “zorunda” anlamına gelir. Türkçede “ders çalışmam gerek”, “yazman gerek” deriz — İspanyolcada: *tengo que estudiar*, *tienes que escribir*."
+      },
+      {
+       "id": "g1.1",
+       "es": "yo tengo que estudiar",
+       "lv": "benim ders çalışmam gerek"
+      },
+      {
+       "id": "g1.2",
+       "es": "tú tienes que estudiar",
+       "lv": "senin ders çalışman gerek"
+      },
+      {
+       "id": "g1.3",
+       "es": "él / ella tiene que estudiar",
+       "lv": "onun ders çalışması gerek"
+      },
+      {
+       "id": "g1.4",
+       "es": "nosotros tenemos que estudiar",
+       "lv": "bizim ders çalışmamız gerek"
+      },
+      {
+       "id": "g1.5",
+       "es": "vosotros tenéis que estudiar",
+       "lv": "sizin ders çalışmanız gerek"
+      },
+      {
+       "id": "g1.6",
+       "es": "ellos / ellas tienen que estudiar",
+       "lv": "onların ders çalışması gerek"
+      }
+     ],
+     "id": "g-tq"
+    },
+    {
+     "title": "*querer* — istemek",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Vurgulu hecede e yerine ie gelir, tıpkı *cerrar* fiilinde olduğu gibi."
+      },
+      {
+       "id": "g2.1",
+       "es": "yo quiero",
+       "lv": "ben istiyorum"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú quieres",
+       "lv": "sen istiyorsun"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella quiere",
+       "lv": "o istiyor"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros queremos",
+       "lv": "biz istiyoruz"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros queréis",
+       "lv": "siz istiyorsunuz"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas quieren",
+       "lv": "onlar istiyor"
+      }
+     ],
+     "id": "g-querer"
+    },
+    {
+     "title": "*gustar* — hoşuna gitmek, beğenmek",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "*gustar* Türkçedeki “hoşuna gitmek” gibi kullanılır: beğenen kişi *me, te, le, nos, os, les* (bana, sana, ona ...) ile gösterilir, beğenilen şey ise cümlenin öznesidir."
+      },
+      {
+       "id": "g3.2",
+       "es": "Me gusta la sopa.",
+       "lv": "Çorba hoşuma gidiyor."
+      },
+      {
+       "id": "g3.3",
+       "es": "No le gusta la sopa.",
+       "lv": "Çorba onun hoşuna gitmiyor."
+      },
+      {
+       "id": "g3.4",
+       "es": "Nos gustan las flores.",
+       "lv": "Çiçekler hoşumuza gidiyor."
+      },
+      {
+       "id": "g3.5",
+       "lv": "Beğenilen şey çoğulsa *gustan* denir."
+      }
+     ],
+     "id": "g-gustar"
+    },
+    {
+     "title": "Önemli",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Türkçede sık sık “ders çalışmam gerek”, “yazman gerek”, “gelmek zorunda” deriz. İspanyolcada bu tür cümlelerde *tener que* kullanılır."
+      },
+      {
+       "id": "g4.2",
+       "es": "Tengo que estudiar.",
+       "lv": "Ders çalışmam gerek."
+      },
+      {
+       "id": "g4.3",
+       "es": "Tienes que escribir la carta.",
+       "lv": "Mektubu yazman gerek."
+      },
+      {
+       "id": "g4.4",
+       "es": "Tiene que venir hoy.",
+       "lv": "O bugün gelmek zorunda."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Telaffuz",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "qu harfleri k gibi okunur: *querer* (keRER), *quiero* (KYEro)."
+      },
+      {
+       "id": "i.2",
+       "lv": "g harfi a, o ve u’dan önce Türkçedeki g gibi okunur: *gusta* (GUSta)."
+      },
+      {
+       "id": "i.3",
+       "lv": "z harfi İspanya’da th gibi okunur: *avanzar* (abanTHAR)."
+      },
+      {
+       "id": "i.4",
+       "lv": "h harfi okunmaz, oy ise oi gibi okunur: *hoy* (oi)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Çevir",
+   "intro": "İspanyolca söyle. Cevap daha sonra kartta görünür.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kim gayretle ders çalışmak istiyor?",
+       "es": "¿Quién quiere estudiar con aplicación?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Bütün öğrenciler gayretle ders çalışmak istiyor.",
+       "es": "Todos los alumnos quieren estudiar con aplicación."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Bugün kim gelmek zorunda?",
+       "es": "¿Quién tiene que venir hoy?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Bugün ben gelmek zorundayım.",
+       "es": "Tengo que venir hoy.",
+       "also": [
+        "Hoy tengo que venir."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Mektubu yazman gerek.",
+       "es": "Tienes que escribir la carta."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Kim gayretle ders çalışmak zorunda?",
+       "es": "¿Quién tiene que estudiar con aplicación?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Öğrenciler gayretle ders çalışmak zorunda.",
+       "es": "Los alumnos tienen que estudiar con aplicación."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Çorbayı içmek istemiyorum, çünkü hoşuma gitmiyor.",
+       "es": "No quiero comer la sopa porque no me gusta."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Çorbayı kim içmek istiyor?",
+       "es": "¿Quién quiere comer la sopa?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Isabel çorbayı içmek istiyor.",
+       "es": "Isabel quiere comer la sopa."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kitabı kim okumak zorunda?",
+       "es": "¿Quién tiene que leer el libro?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Erkek kardeş kitabı okumak zorunda.",
+       "es": "El hermano tiene que leer el libro."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Şarkı söylemek istemiyorum.",
+       "es": "No quiero cantar."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Babanın bir masa alması gerek.",
+       "es": "El padre tiene que comprar una mesa."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

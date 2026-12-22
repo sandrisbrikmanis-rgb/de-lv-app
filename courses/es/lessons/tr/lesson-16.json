@@ -1,0 +1,788 @@
+{
+ "id": "lesson16",
+ "title": "Ders 16",
+ "subtitle": "kime? — a, le / les, dar, acercarse",
+ "intro": "On altıncı ders: kime? (a, al, le, les), dar, acercarse ve alıştırmalar.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Metin / Okuma",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿A quién le regala el padre un libro?",
+       "lv": "Baba kime bir kitap hediye ediyor?"
+      },
+      {
+       "id": "d.2",
+       "es": "El padre le regala un libro al hijo.",
+       "lv": "Baba oğluna bir kitap hediye ediyor."
+      },
+      {
+       "id": "d.3",
+       "es": "El padre les regala libros a los hijos.",
+       "lv": "Baba oğullarına kitap hediye ediyor."
+      },
+      {
+       "id": "d.4",
+       "es": "¿A quién se acerca la madre?",
+       "lv": "Anne kime yaklaşıyor?"
+      },
+      {
+       "id": "d.5",
+       "es": "La madre se acerca a la hija.",
+       "lv": "Anne kızına yaklaşıyor."
+      },
+      {
+       "id": "d.6",
+       "es": "La madre se acerca a las hijas.",
+       "lv": "Anne kızlarına yaklaşıyor."
+      },
+      {
+       "id": "d.7",
+       "es": "¿A quién le da la granjera pan y leche?",
+       "lv": "Çiftçi kadın kime ekmek ve süt veriyor?"
+      },
+      {
+       "id": "d.8",
+       "es": "La granjera le da pan y leche al niño.",
+       "lv": "Çiftçi kadın çocuğa ekmek ve süt veriyor."
+      },
+      {
+       "id": "d.9",
+       "es": "La granjera les da pan y leche a los niños.",
+       "lv": "Çiftçi kadın çocuklara ekmek ve süt veriyor."
+      },
+      {
+       "id": "d.10",
+       "es": "¿A quién obedecen los niños?",
+       "lv": "Çocuklar kimin sözünü dinliyor?"
+      },
+      {
+       "id": "d.11",
+       "es": "Obedecen a los padres.",
+       "lv": "Anne babalarının sözünü dinliyorlar."
+      },
+      {
+       "id": "d.12",
+       "es": "¿A quién obedece el perro?",
+       "lv": "Köpek kime itaat ediyor?"
+      },
+      {
+       "id": "d.13",
+       "es": "El perro obedece al granjero.",
+       "lv": "Köpek çiftçiye itaat ediyor."
+      },
+      {
+       "id": "d.14",
+       "es": "¿A quién pertenecen los campos, los prados y los bosques?",
+       "lv": "Tarlalar, çayırlar ve ormanlar kime ait?"
+      },
+      {
+       "id": "d.15",
+       "es": "Los campos, los prados y los bosques pertenecen a los campesinos y a las campesinas.",
+       "lv": "Tarlalar, çayırlar ve ormanlar köylülere ve köylü kadınlara ait."
+      },
+      {
+       "id": "d.16",
+       "es": "¿A quién sigue el perro?",
+       "lv": "Köpek kimi takip ediyor?"
+      },
+      {
+       "id": "d.17",
+       "es": "El perro sigue al cazador.",
+       "lv": "Köpek avcıyı takip ediyor."
+      },
+      {
+       "id": "d.18",
+       "es": "El perro es fiel al cazador.",
+       "lv": "Köpek avcıya sadık."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Kelimeler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "¿a quién?",
+       "lv": "kime?",
+       "ipa": "a KYEN"
+      },
+      {
+       "id": "v.2",
+       "es": "regalar",
+       "lv": "hediye etmek",
+       "ipa": "regaLAR"
+      },
+      {
+       "id": "v.3",
+       "es": "al hijo",
+       "lv": "oğula",
+       "ipa": "al İho"
+      },
+      {
+       "id": "v.4",
+       "es": "a los hijos",
+       "lv": "oğullara",
+       "ipa": "a los İhos"
+      },
+      {
+       "id": "v.5",
+       "es": "acercarse",
+       "lv": "yaklaşmak",
+       "ipa": "atherKARse"
+      },
+      {
+       "id": "v.6",
+       "es": "yo me acerco",
+       "lv": "ben yaklaşıyorum",
+       "ipa": "yo me aTHERko"
+      },
+      {
+       "id": "v.7",
+       "es": "tú te acercas",
+       "lv": "sen yaklaşıyorsun",
+       "ipa": "tu te aTHERkas"
+      },
+      {
+       "id": "v.8",
+       "es": "dar",
+       "lv": "vermek",
+       "ipa": "dar"
+      },
+      {
+       "id": "v.9",
+       "es": "yo doy",
+       "lv": "ben veriyorum",
+       "ipa": "yo doi"
+      },
+      {
+       "id": "v.10",
+       "es": "tú das",
+       "lv": "sen veriyorsun",
+       "ipa": "tu das"
+      },
+      {
+       "id": "v.11",
+       "es": "él da",
+       "lv": "o (erkek) veriyor",
+       "ipa": "el da"
+      },
+      {
+       "id": "v.12",
+       "es": "la granjera",
+       "lv": "çiftçi kadın",
+       "ipa": "la granHEra"
+      },
+      {
+       "id": "v.13",
+       "es": "el pan",
+       "lv": "ekmek",
+       "ipa": "el pan"
+      },
+      {
+       "id": "v.14",
+       "es": "la leche",
+       "lv": "süt",
+       "ipa": "la LEçe"
+      },
+      {
+       "id": "v.15",
+       "es": "obedecer",
+       "lv": "itaat etmek, söz dinlemek",
+       "ipa": "obedeTHER"
+      },
+      {
+       "id": "v.16",
+       "es": "el granjero",
+       "lv": "çiftçi",
+       "ipa": "el granHEro"
+      },
+      {
+       "id": "v.17",
+       "es": "pertenecer",
+       "lv": "ait olmak",
+       "ipa": "perteneTHER"
+      },
+      {
+       "id": "v.18",
+       "es": "el campo",
+       "lv": "tarla",
+       "ipa": "el KAMpo"
+      },
+      {
+       "id": "v.19",
+       "es": "los campos",
+       "lv": "tarlalar",
+       "ipa": "los KAMpos"
+      },
+      {
+       "id": "v.20",
+       "es": "el prado",
+       "lv": "çayır",
+       "ipa": "el PRAdo"
+      },
+      {
+       "id": "v.21",
+       "es": "los prados",
+       "lv": "çayırlar",
+       "ipa": "los PRAdos"
+      },
+      {
+       "id": "v.22",
+       "es": "el bosque",
+       "lv": "orman",
+       "ipa": "el BOSke"
+      },
+      {
+       "id": "v.23",
+       "es": "los bosques",
+       "lv": "ormanlar",
+       "ipa": "los BOSkes"
+      },
+      {
+       "id": "v.24",
+       "es": "el campesino",
+       "lv": "köylü",
+       "ipa": "el kampeSİno"
+      },
+      {
+       "id": "v.25",
+       "es": "la campesina",
+       "lv": "köylü kadın",
+       "ipa": "la kampeSİna"
+      },
+      {
+       "id": "v.26",
+       "es": "seguir",
+       "lv": "izlemek, takip etmek",
+       "ipa": "seGİR"
+      },
+      {
+       "id": "v.27",
+       "es": "el cazador",
+       "lv": "avcı",
+       "ipa": "el kathaDOR"
+      },
+      {
+       "id": "v.28",
+       "es": "fiel",
+       "lv": "sadık",
+       "ipa": "fyel"
+      },
+      {
+       "id": "v.29",
+       "es": "le",
+       "lv": "ona",
+       "ipa": "le"
+      },
+      {
+       "id": "v.30",
+       "es": "les",
+       "lv": "onlara",
+       "ipa": "les"
+      },
+      {
+       "id": "v.31",
+       "es": "los padres",
+       "lv": "anne baba (ayrıca: babalar)",
+       "ipa": "los PAdres"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Dilbilgisi",
+   "groups": [
+    {
+     "title": "Kime? — *¿a quién?*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "İspanyolcada isim değişmez. Türkçedeki “kime?” sorusu ve -e/-a eki, *a* edatıyla karşılanır: *¿a quién?* — kime?"
+      },
+      {
+       "id": "g1.2",
+       "es": "¿A quién le da pan la granjera?",
+       "lv": "Çiftçi kadın kime ekmek veriyor?"
+      },
+      {
+       "id": "g1.3",
+       "es": "La granjera le da pan al niño.",
+       "lv": "Çiftçi kadın çocuğa ekmek veriyor."
+      }
+     ],
+     "id": "g-aquien"
+    },
+    {
+     "title": "Tekil",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "*a* + *el* tek kelimede birleşir: *al*. *a la* ise iki kelime olarak kalır."
+      },
+      {
+       "id": "g2.1",
+       "es": "el hijo → al hijo",
+       "lv": "oğul → oğula"
+      },
+      {
+       "id": "g2.2",
+       "es": "la hija → a la hija",
+       "lv": "kız → kıza"
+      },
+      {
+       "id": "g2.3",
+       "es": "el niño → al niño",
+       "lv": "çocuk → çocuğa"
+      },
+      {
+       "id": "g2.4",
+       "es": "un hijo → a un hijo",
+       "lv": "bir oğul → bir oğula"
+      },
+      {
+       "id": "g2.5",
+       "es": "una madre → a una madre",
+       "lv": "bir anne → bir anneye"
+      }
+     ],
+     "id": "g-vsk"
+    },
+    {
+     "title": "Çoğul",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Çoğulda *a* artikelle birleşmez."
+      },
+      {
+       "id": "g3.1",
+       "es": "los hijos → a los hijos",
+       "lv": "oğullar → oğullara"
+      },
+      {
+       "id": "g3.2",
+       "es": "las hijas → a las hijas",
+       "lv": "kızlar → kızlara"
+      },
+      {
+       "id": "g3.3",
+       "es": "los niños → a los niños",
+       "lv": "çocuklar → çocuklara"
+      }
+     ],
+     "id": "g-dsk"
+    },
+    {
+     "title": "*le* ve *les*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Birine bir şey verilirken, hediye edilirken veya söylenirken İspanyolcada fiilden önce genellikle bir de *le* (ona) veya *les* (onlara) konur — o kişi cümlenin sonunda ayrıca söylense bile."
+      },
+      {
+       "id": "g4.2",
+       "es": "El padre le regala un libro al hijo.",
+       "lv": "Baba oğluna bir kitap hediye ediyor."
+      },
+      {
+       "id": "g4.3",
+       "es": "El padre les regala libros a los hijos.",
+       "lv": "Baba oğullarına kitap hediye ediyor."
+      }
+     ],
+     "id": "g-le"
+    },
+    {
+     "title": "Kişilerde kimi? ve kime?",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Kişiler için İspanyolcada hem “kimi?” hem “kime?” *a* ile söylenir (5. ve 8. ders). Bu yüzden *llamar al hijo* — oğlunu çağırmak, *acercarse al hijo* ise — oğluna yaklaşmak demektir."
+      },
+      {
+       "id": "g5.2",
+       "es": "El padre llama al hijo.",
+       "lv": "Baba oğlunu çağırıyor."
+      },
+      {
+       "id": "g5.3",
+       "es": "El padre se acerca al hijo.",
+       "lv": "Baba oğluna yaklaşıyor."
+      }
+     ],
+     "id": "g-kokam"
+    },
+    {
+     "title": "*dar* — vermek",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "*dar* fiilinin “ben” biçimi *doy* olur, diğer biçimler düzenlidir."
+      },
+      {
+       "id": "g6.1",
+       "es": "yo doy",
+       "lv": "ben veriyorum"
+      },
+      {
+       "id": "g6.2",
+       "es": "tú das",
+       "lv": "sen veriyorsun"
+      },
+      {
+       "id": "g6.3",
+       "es": "él / ella da",
+       "lv": "o veriyor"
+      },
+      {
+       "id": "g6.4",
+       "es": "nosotros damos",
+       "lv": "biz veriyoruz"
+      },
+      {
+       "id": "g6.5",
+       "es": "vosotros dais",
+       "lv": "siz veriyorsunuz"
+      },
+      {
+       "id": "g6.6",
+       "es": "ellos / ellas dan",
+       "lv": "onlar veriyor"
+      }
+     ],
+     "id": "g-dar"
+    },
+    {
+     "title": "*acercarse* — yaklaşmak",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Dönüşlü fiildir (*sentarse* gibi, 5. ders); ondan sonra *a* gelir: *acercarse a* — birine yaklaşmak."
+      },
+      {
+       "id": "g7.1",
+       "es": "yo me acerco",
+       "lv": "ben yaklaşıyorum"
+      },
+      {
+       "id": "g7.2",
+       "es": "tú te acercas",
+       "lv": "sen yaklaşıyorsun"
+      },
+      {
+       "id": "g7.3",
+       "es": "él / ella se acerca",
+       "lv": "o yaklaşıyor"
+      },
+      {
+       "id": "g7.4",
+       "es": "nosotros nos acercamos",
+       "lv": "biz yaklaşıyoruz"
+      },
+      {
+       "id": "g7.5",
+       "es": "vosotros os acercáis",
+       "lv": "siz yaklaşıyorsunuz"
+      },
+      {
+       "id": "g7.6",
+       "es": "ellos / ellas se acercan",
+       "lv": "onlar yaklaşıyor"
+      }
+     ],
+     "id": "g-acercarse"
+    },
+    {
+     "title": "Ezberlenecek biçimler",
+     "items": [
+      {
+       "id": "g8.1",
+       "es": "seguir → yo sigo, tú sigues, él sigue",
+       "lv": "takip etmek (e → i, *decir* gibi)"
+      },
+      {
+       "id": "g8.2",
+       "es": "obedecer → yo obedezco, tú obedeces",
+       "lv": "itaat etmek, söz dinlemek"
+      },
+      {
+       "id": "g8.3",
+       "es": "pertenecer → pertenece, pertenecen",
+       "lv": "ait olmak"
+      }
+     ],
+     "id": "g-formas"
+    },
+    {
+     "title": "Artikelsiz",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Sık sık artikelsiz kullanılan kelimeler: *pan* (ekmek), *leche* (süt)."
+      },
+      {
+       "id": "g9.2",
+       "es": "La granjera da pan y leche.",
+       "lv": "Çiftçi kadın ekmek ve süt veriyor."
+      }
+     ],
+     "id": "g-bez"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Telaffuz",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "gu harfleri e ve i’den önce g gibi okunur, u okunmaz: *seguir* (seGİR), *sigue* (Sİge)."
+      },
+      {
+       "id": "i.2",
+       "lv": "e ve i’den önceki c ile z harfi İspanya’da th gibi okunur: *obedecer* (obedeTHER), *cazador* (kathaDOR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "j harfi h gibi okunur: *granjero* (granHEro), *hijo* (İho)."
+      },
+      {
+       "id": "i.4",
+       "lv": "h harfi okunmaz: *hijo* (İho)."
+      },
+      {
+       "id": "i.5",
+       "lv": "ie, ye gibi okunur: *fiel* (fyel)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Alıştırma",
+   "intro": "Kişiler için hem “kimi?” hem “kime?” İspanyolcada *a* ile söylenir: *al* (a + el) veya *a la*.",
+   "groups": [
+    {
+     "title": "*al* veya *a la* koy",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "es": "El padre llama ... hombre.",
+       "answer": "El padre llama al hombre."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "es": "El padre llama ... mujer.",
+       "answer": "El padre llama a la mujer."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "es": "El padre llama ... niño.",
+       "answer": "El padre llama al niño."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "es": "El padre llama ... hijo.",
+       "answer": "El padre llama al hijo."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "es": "El padre llama ... joven.",
+       "answer": "El padre llama a la joven."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "es": "El padre llama ... tía.",
+       "answer": "El padre llama a la tía."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "es": "El padre se acerca ... granjero.",
+       "answer": "El padre se acerca al granjero."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "es": "El padre se acerca ... hija.",
+       "answer": "El padre se acerca a la hija."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "es": "El padre se acerca ... granjera.",
+       "answer": "El padre se acerca a la granjera."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "es": "El padre se acerca ... profesor.",
+       "answer": "El padre se acerca al profesor."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "es": "El padre se acerca ... carpintero.",
+       "answer": "El padre se acerca al carpintero."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "es": "El padre se acerca ... profesora.",
+       "answer": "El padre se acerca a la profesora."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "es": "El padre se acerca ... niña.",
+       "answer": "El padre se acerca a la niña."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "es": "El padre se acerca ... cazador.",
+       "answer": "El padre se acerca al cazador."
+      }
+     ]
+    },
+    {
+     "title": "Çoğula çevir",
+     "items": [
+      {
+       "id": "u.1",
+       "es": "El padre llama al hombre, a la mujer, al niño, al hijo, a la joven, a la tía. → El padre llama a los hombres, a las mujeres, a los niños, a los hijos, a las jóvenes, a las tías.",
+       "lv": "tekil → çoğul"
+      },
+      {
+       "id": "u.2",
+       "es": "El padre se acerca al granjero, a la hija, a la granjera, al profesor, al carpintero, a la profesora, a la niña, al cazador. → El padre se acerca a los granjeros, a las hijas, a las granjeras, a los profesores, a los carpinteros, a las profesoras, a las niñas, a los cazadores.",
+       "lv": "tekil → çoğul"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Çevir",
+   "intro": "İspanyolca söyle. Cevap daha sonra kartta görünür.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Baba kimi çağırıyor?",
+       "es": "¿A quién llama el padre?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Oğlunu ve kızını çağırıyor.",
+       "es": "Llama al hijo y a la hija."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Bu orman kime ait?",
+       "es": "¿A quién pertenece este bosque?",
+       "also": [
+        "¿De quién es este bosque?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Bu orman köylüye ait.",
+       "es": "Este bosque pertenece al campesino.",
+       "also": [
+        "Este bosque es del campesino."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Köpek kime itaat ediyor?",
+       "es": "¿A quién obedece el perro?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Köpek çiftçilere ve çiftçi kadınlara itaat ediyor.",
+       "es": "El perro obedece a los granjeros y a las granjeras."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Avcının kaç köpeği var?",
+       "es": "¿Cuántos perros tiene el cazador?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Avcının beş köpeği var.",
+       "es": "El cazador tiene cinco perros."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Köpek nasıl?",
+       "es": "¿Cómo es el perro?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Köpek sadık.",
+       "es": "El perro es fiel."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Köpekler nasıl?",
+       "es": "¿Cómo son los perros?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Köpekler sadık.",
+       "es": "Los perros son fieles."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Kim erkek ve kız öğrencilere yaklaşıyor?",
+       "es": "¿Quién se acerca a los alumnos y a las alumnas?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Öğretmen erkek ve kız öğrencilere yaklaşıyor.",
+       "es": "El profesor se acerca a los alumnos y a las alumnas."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,344 @@
+{
+ "id": "pagePronunciation",
+ "title": "Telaffuz: ünlüler ve vurgu",
+ "subtitle": "a, e, i, o, u; vurgu; çift ünlüler",
+ "intro": "İspanyolcada yalnızca beş ünlü vardır ve bunlar her zaman kısa ve net okunur. En önemlisi, hangi hecenin vurgulu olduğunu bilmektir.",
+ "sections": [
+  {
+   "key": "patskani",
+   "title": "Ünlüler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.0",
+       "lv": "İspanyolca ünlüler hiçbir zaman Türkçe “dağ” kelimesindeki a gibi uzatılmaz. Ünlünün uzunluğu anlamı değiştirmez. Vurgulu hece parantez içinde büyük harflerle yazılmıştır."
+      },
+      {
+       "id": "v.1",
+       "es": "casa",
+       "lv": "ev",
+       "ipa": "KAsa"
+      },
+      {
+       "id": "v.2",
+       "es": "mesa",
+       "lv": "masa",
+       "ipa": "MEsa"
+      },
+      {
+       "id": "v.3",
+       "es": "libro",
+       "lv": "kitap",
+       "ipa": "Lİbro"
+      },
+      {
+       "id": "v.4",
+       "es": "ojo",
+       "lv": "göz",
+       "ipa": "Oho"
+      },
+      {
+       "id": "v.5",
+       "es": "uno",
+       "lv": "bir",
+       "ipa": "Uno"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "uzsvars",
+   "title": "Vurgu nerede?",
+   "groups": [
+    {
+     "title": "1. Kelime ünlüyle, n veya s ile bitiyor",
+     "items": [
+      {
+       "id": "u1.0",
+       "lv": "Vurgu sondan bir önceki hecededir."
+      },
+      {
+       "id": "u1.1",
+       "es": "casa",
+       "lv": "ev",
+       "ipa": "KAsa"
+      },
+      {
+       "id": "u1.2",
+       "es": "hablan",
+       "lv": "onlar konuşuyor",
+       "ipa": "Ablan"
+      },
+      {
+       "id": "u1.3",
+       "es": "libros",
+       "lv": "kitaplar",
+       "ipa": "Lİbros"
+      }
+     ]
+    },
+    {
+     "title": "2. Kelime başka bir ünsüzle bitiyor",
+     "items": [
+      {
+       "id": "u2.0",
+       "lv": "Vurgu son hecededir."
+      },
+      {
+       "id": "u2.1",
+       "es": "hablar",
+       "lv": "konuşmak",
+       "ipa": "aBLAR"
+      },
+      {
+       "id": "u2.2",
+       "es": "ciudad",
+       "lv": "şehir",
+       "ipa": "thyuDAD"
+      },
+      {
+       "id": "u2.3",
+       "es": "papel",
+       "lv": "kâğıt",
+       "ipa": "paPEL"
+      }
+     ]
+    },
+    {
+     "title": "3. Vurgu işareti",
+     "items": [
+      {
+       "id": "u3.0",
+       "lv": "Kelime 1. ve 2. kurala uymuyorsa vurgulu ünlünün üstüne işaret (´) konur."
+      },
+      {
+       "id": "u3.1",
+       "es": "café",
+       "lv": "kahve",
+       "ipa": "kaFE"
+      },
+      {
+       "id": "u3.2",
+       "es": "lápiz",
+       "lv": "kurşun kalem",
+       "ipa": "LApith"
+      },
+      {
+       "id": "u3.3",
+       "es": "árbol",
+       "lv": "ağaç",
+       "ipa": "ARbol"
+      },
+      {
+       "id": "u3.4",
+       "es": "canción",
+       "lv": "şarkı",
+       "ipa": "kanTHYON"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "zime",
+   "title": "Vurgu işareti anlamı değiştirir",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "z.1",
+       "es": "tú — tu",
+       "lv": "sen — senin"
+      },
+      {
+       "id": "z.2",
+       "es": "él — el",
+       "lv": "o (erkek) — artikel"
+      },
+      {
+       "id": "z.3",
+       "es": "sí — si",
+       "lv": "evet — eğer"
+      },
+      {
+       "id": "z.4",
+       "es": "sé — se",
+       "lv": "biliyorum — kendini, kendine"
+      },
+      {
+       "id": "z.5",
+       "es": "qué — que",
+       "lv": "ne? — ki"
+      },
+      {
+       "id": "z.6",
+       "lv": "Soru kelimeleri soruda her zaman vurgu işaretiyle yazılır: *¿qué?*, *¿quién?*, *¿dónde?*, *¿cuándo?*, *¿cómo?*, *¿cuánto?*"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "divskani",
+   "title": "Çift ünlüler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "w.0",
+       "lv": "i veya u harfi a, e veya o harfinin yanındaysa iki ünlü tek hecede okunur."
+      },
+      {
+       "id": "w.1",
+       "es": "hay",
+       "lv": "var, bulunuyor",
+       "ipa": "ai"
+      },
+      {
+       "id": "w.2",
+       "es": "seis",
+       "lv": "altı",
+       "ipa": "seis"
+      },
+      {
+       "id": "w.3",
+       "es": "hoy",
+       "lv": "bugün",
+       "ipa": "oi"
+      },
+      {
+       "id": "w.4",
+       "es": "auto",
+       "lv": "araba, otomobil",
+       "ipa": "Auto"
+      },
+      {
+       "id": "w.5",
+       "es": "Europa",
+       "lv": "Avrupa",
+       "ipa": "euROpa"
+      },
+      {
+       "id": "w.6",
+       "es": "viene",
+       "lv": "o (erkek) geliyor",
+       "ipa": "BYEne"
+      },
+      {
+       "id": "w.7",
+       "es": "puerta",
+       "lv": "kapı",
+       "ipa": "PUERta"
+      },
+      {
+       "id": "w.8",
+       "es": "gracias",
+       "lv": "teşekkürler",
+       "ipa": "GRAthyas"
+      },
+      {
+       "id": "w.9",
+       "es": "radio",
+       "lv": "radyo",
+       "ipa": "RRAdyo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "atsevisk",
+   "title": "Ayrı ayrı okunan iki ünlü",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "x.0",
+       "lv": "i veya u üzerinde vurgu işareti varsa iki ünlü ayrı hecelerde okunur."
+      },
+      {
+       "id": "x.1",
+       "es": "día",
+       "lv": "gün",
+       "ipa": "Dİa"
+      },
+      {
+       "id": "x.2",
+       "es": "río",
+       "lv": "nehir",
+       "ipa": "RRİo"
+      },
+      {
+       "id": "x.3",
+       "es": "país",
+       "lv": "ülke",
+       "ipa": "paİS"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "lekcijas",
+   "title": "1. ve 2. dersin telaffuz notları",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "l.1",
+       "lv": "v harfi b gibi okunur: *venir* (beNİR)."
+      },
+      {
+       "id": "l.2",
+       "lv": "ll harfleri y gibi okunur: *ella* (Eya)."
+      },
+      {
+       "id": "l.3",
+       "lv": "qu harfleri k gibi okunur: *quién* (kyen)."
+      },
+      {
+       "id": "l.4",
+       "lv": "j harfi h gibi okunur: *jugar* (huGAR), *trabajar* (trabaHAR)."
+      },
+      {
+       "id": "l.5",
+       "lv": "h harfi okunmaz: *hacer* (aTHER)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kopsavilkums",
+   "title": "Özet",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s.1",
+       "lv": "5 ünlü — a, e, i, o, u — her zaman kısa ve net."
+      },
+      {
+       "id": "s.2",
+       "lv": "Sonda ünlü, n veya s → vurgu sondan bir önceki hecede."
+      },
+      {
+       "id": "s.3",
+       "lv": "Sonda başka bir ünsüz → vurgu son hecede."
+      },
+      {
+       "id": "s.4",
+       "lv": "Diğer durumlarda vurguyu işaret gösterir: *café*, *lápiz*."
+      },
+      {
+       "id": "s.5",
+       "lv": "a, e, o yanında i ve u → tek hece; *día*, *río* → iki hece."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

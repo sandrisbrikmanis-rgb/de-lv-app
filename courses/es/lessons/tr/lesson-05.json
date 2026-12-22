@@ -1,0 +1,509 @@
+{
+ "id": "lesson5",
+ "title": "Ders 5",
+ "subtitle": "¿A quién?, kişilerden önce a, estar sentado ve dişil isimler",
+ "intro": "Beşinci ders: ¿a quién? sorusu, kişilerden önce a, oturmak ve -a ile dişil isimler.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Diyaloglar / cümleler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Quién está sentado y pregunta? El profesor está sentado y pregunta.",
+       "lv": "Kim oturuyor ve soruyor? Öğretmen oturuyor ve soruyor."
+      },
+      {
+       "id": "d.2",
+       "es": "¿Quién está de pie y responde? El alumno está de pie y responde.",
+       "lv": "Kim ayakta duruyor ve cevap veriyor? Öğrenci ayakta duruyor ve cevap veriyor."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Cómo responde el alumno? El alumno responde bien.",
+       "lv": "Öğrenci nasıl cevap veriyor? Öğrenci iyi cevap veriyor."
+      },
+      {
+       "id": "d.4",
+       "es": "¿A quién elogia el profesor? El profesor elogia al alumno.",
+       "lv": "Öğretmen kimi övüyor? Öğretmen öğrenciyi övüyor."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Cómo es el alumno? El alumno es pequeño.",
+       "lv": "Öğrenci nasıl? Öğrenci küçük."
+      },
+      {
+       "id": "d.6",
+       "es": "¿El alumno es pequeño o grande? Es pequeño.",
+       "lv": "Öğrenci küçük mü, büyük mü? Küçük."
+      },
+      {
+       "id": "d.7",
+       "es": "¿A quién pregunta la profesora? La profesora pregunta a la alumna.",
+       "lv": "Kadın öğretmen kime soruyor? Kadın öğretmen kız öğrenciye soruyor."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Cómo responde la alumna? La alumna responde mal.",
+       "lv": "Kız öğrenci nasıl cevap veriyor? Kız öğrenci kötü cevap veriyor."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Qué hace la profesora? Reprende a la alumna.",
+       "lv": "Kadın öğretmen ne yapıyor? Kız öğrenciyi azarlıyor."
+      },
+      {
+       "id": "d.10",
+       "es": "La alumna no es pequeña, es grande.",
+       "lv": "Kız öğrenci küçük değil, büyük."
+      },
+      {
+       "id": "d.11",
+       "es": "Un niño juega. El niño es obediente.",
+       "lv": "Bir çocuk oynuyor. Çocuk uslu."
+      },
+      {
+       "id": "d.12",
+       "es": "La madre ama al niño. El padre elogia al niño.",
+       "lv": "Anne çocuğu seviyor. Baba çocuğu övüyor."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Kelimeler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "estar sentado",
+       "lv": "oturmak, oturur durumda olmak",
+       "ipa": "esTAR senTAdo"
+      },
+      {
+       "id": "v.2",
+       "es": "preguntar",
+       "lv": "sormak",
+       "ipa": "pregunTAR"
+      },
+      {
+       "id": "v.3",
+       "es": "el profesor",
+       "lv": "öğretmen",
+       "ipa": "el profeSOR"
+      },
+      {
+       "id": "v.4",
+       "es": "bien",
+       "lv": "iyi",
+       "ipa": "byen"
+      },
+      {
+       "id": "v.5",
+       "es": "¿a quién?",
+       "lv": "kimi? kime? (kişiler için)",
+       "ipa": "a kyen"
+      },
+      {
+       "id": "v.6",
+       "es": "elogiar",
+       "lv": "övmek",
+       "ipa": "eloHYAR"
+      },
+      {
+       "id": "v.7",
+       "es": "el alumno",
+       "lv": "öğrenci",
+       "ipa": "el aLUMno"
+      },
+      {
+       "id": "v.8",
+       "es": "pequeño",
+       "lv": "küçük",
+       "ipa": "peKEnyo"
+      },
+      {
+       "id": "v.9",
+       "es": "grande",
+       "lv": "büyük",
+       "ipa": "GRANde"
+      },
+      {
+       "id": "v.10",
+       "es": "la profesora",
+       "lv": "kadın öğretmen",
+       "ipa": "la profeSOra"
+      },
+      {
+       "id": "v.11",
+       "es": "la alumna",
+       "lv": "kız öğrenci",
+       "ipa": "la aLUMna"
+      },
+      {
+       "id": "v.12",
+       "es": "mal",
+       "lv": "kötü",
+       "ipa": "mal"
+      },
+      {
+       "id": "v.13",
+       "es": "reprender",
+       "lv": "azarlamak",
+       "ipa": "rreprenDER"
+      },
+      {
+       "id": "v.14",
+       "es": "o",
+       "lv": "veya, ya da",
+       "ipa": "o"
+      },
+      {
+       "id": "v.15",
+       "es": "el niño",
+       "lv": "çocuk",
+       "ipa": "el Nİnyo"
+      },
+      {
+       "id": "v.16",
+       "es": "obediente",
+       "lv": "uslu, söz dinleyen",
+       "ipa": "obeDYENte"
+      },
+      {
+       "id": "v.17",
+       "es": "la madre",
+       "lv": "anne",
+       "ipa": "la MAdre"
+      },
+      {
+       "id": "v.18",
+       "es": "amar",
+       "lv": "sevmek",
+       "ipa": "aMAR"
+      },
+      {
+       "id": "v.19",
+       "es": "el padre",
+       "lv": "baba",
+       "ipa": "el PAdre"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Telaffuz",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Kelime bir ünlüyle, n veya s ile bitiyorsa sondan bir önceki hece vurgulanır: *alumno* (aLUMno), *pequeño* (peKEnyo). Kelime başka bir ünsüzle bitiyorsa son hece vurgulanır: *profesor* (profeSOR), *amar* (aMAR)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Vurgu başka bir yerdeyse vurgu işareti yazılır: *quién*, *también*."
+      },
+      {
+       "id": "i.3",
+       "lv": "İki ünlü arasındaki d yumuşak, neredeyse İngilizce “this” kelimesindeki th gibi okunur: *sentado* (senTAdo)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Dilbilgisi",
+   "groups": [
+    {
+     "title": "1. Kim? Kimi? Kime?",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Özne “kim?” veya “ne?” sorusuna cevap verir. Nesne ise “kimi?”, “neyi?” veya “kime?” sorusuna cevap verir."
+      },
+      {
+       "id": "g1.2",
+       "lv": "İspanyolcada kişiler için özne *¿quién?*, nesne *¿a quién?* ile sorulur. Eşyalar için *¿qué?* diye sorulur."
+      },
+      {
+       "id": "g1.3",
+       "es": "¿Quién pregunta? — El profesor.",
+       "lv": "Kim soruyor? — Öğretmen."
+      },
+      {
+       "id": "g1.4",
+       "es": "¿A quién elogia el profesor? — Al alumno.",
+       "lv": "Öğretmen kimi övüyor? — Öğrenciyi."
+      },
+      {
+       "id": "g1.5",
+       "es": "¿Qué coge el profesor? — Un libro.",
+       "lv": "Öğretmen ne alıyor? — Bir kitap."
+      }
+     ]
+    },
+    {
+     "title": "2. Kişilerden önce *a*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Eylem belirli bir kişiye yönelikse o kişiden önce *a* konur. Eşyalardan önce *a* konmaz. *a* + *el* birleşir: *al*."
+      },
+      {
+       "id": "g2.2",
+       "es": "El padre elogia al niño.",
+       "lv": "Baba çocuğu övüyor."
+      },
+      {
+       "id": "g2.3",
+       "es": "La madre ama a la niña.",
+       "lv": "Anne kızı seviyor."
+      },
+      {
+       "id": "g2.4",
+       "es": "El padre coge el libro.",
+       "lv": "Baba kitabı alıyor."
+      }
+     ]
+    },
+    {
+     "title": "3. *estar sentado* — oturmak",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "yo estoy sentado",
+       "lv": "ben oturuyorum"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú estás sentado",
+       "lv": "sen oturuyorsun"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella está sentado / sentada",
+       "lv": "o oturuyor"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros estamos sentados",
+       "lv": "biz oturuyoruz"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros estáis sentados",
+       "lv": "siz oturuyorsunuz"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas están sentados / sentadas",
+       "lv": "onlar oturuyor"
+      },
+      {
+       "id": "g3.7",
+       "lv": "Kadın şöyle der: *estoy sentada*."
+      }
+     ],
+     "id": "g-sent"
+    },
+    {
+     "title": "4. *preguntar a*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Birine sormak: *preguntar a*. Burada da kişiden önce *a* konur."
+      },
+      {
+       "id": "g4.2",
+       "es": "¿A quién pregunta el profesor?",
+       "lv": "Öğretmen kime soruyor?"
+      },
+      {
+       "id": "g4.3",
+       "es": "El profesor pregunta al alumno.",
+       "lv": "Öğretmen öğrenciye soruyor."
+      }
+     ]
+    },
+    {
+     "title": "5. -a ile dişil isimler",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Birçok kelimenin dişil biçimi -a ile yapılır."
+      },
+      {
+       "id": "g5.2",
+       "es": "el profesor → la profesora",
+       "lv": "erkek öğretmen → kadın öğretmen"
+      },
+      {
+       "id": "g5.3",
+       "es": "el alumno → la alumna",
+       "lv": "erkek öğrenci → kız öğrenci"
+      },
+      {
+       "id": "g5.4",
+       "es": "el niño → la niña",
+       "lv": "erkek çocuk → kız çocuk"
+      }
+     ]
+    },
+    {
+     "title": "6. *bien* ve *bueno*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*bien* ve *mal* bir işin nasıl yapıldığını söyler: *responde bien*. *bueno* ve *malo* bir kişinin ya da şeyin nasıl olduğunu söyler: *un alumno bueno*."
+      }
+     ]
+    },
+    {
+     "title": "7. Kelime sırası",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Düz cümlede genellikle sıra şöyledir: özne — fiil — diğer ögeler. *después* kelimesi cümlenin başına veya fiilden sonraya konabilir."
+      },
+      {
+       "id": "g7.2",
+       "es": "Después la niña sale y trabaja.",
+       "lv": "Sonra kız dışarı çıkıyor ve çalışıyor."
+      },
+      {
+       "id": "g7.3",
+       "es": "La niña sale después y trabaja.",
+       "lv": "Kız sonra dışarı çıkıyor ve çalışıyor."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Çevir",
+   "intro": "İspanyolca söyle. Cevap daha sonra kartta görünür.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Baba kimi seviyor?",
+       "es": "¿A quién ama el padre?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Kadın öğretmen kimi övüyor?",
+       "es": "¿A quién elogia la profesora?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Ne alıyorsun?",
+       "es": "¿Qué coges?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Kime soruyorsun?",
+       "es": "¿A quién preguntas?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Öğretmen kimi azarlıyor?",
+       "es": "¿A quién reprende el profesor?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Öğretmen öğrenciye soruyor.",
+       "es": "El profesor pregunta al alumno."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Öğrenci nasıl cevap veriyor?",
+       "es": "¿Cómo responde el alumno?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Öğrenci kötü cevap veriyor.",
+       "es": "El alumno responde mal."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Kız öğrenci kötü mü cevap veriyor?",
+       "es": "¿Responde mal la alumna?",
+       "also": [
+        "¿La alumna responde mal?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Hayır, kız öğrenci kötü cevap vermiyor, iyi cevap veriyor.",
+       "es": "No, la alumna no responde mal, responde bien."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kız tükenmez kalemi, kurşun kalemi ve bıçağı alıyor.",
+       "es": "La niña coge el bolígrafo, el lápiz y el cuchillo.",
+       "also": [
+        "La niña coge un bolígrafo, un lápiz y un cuchillo."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Bıçağı ve tükenmez kalemi bırakıyor.",
+       "es": "Deja el cuchillo y el bolígrafo.",
+       "also": [
+        "Ella deja el cuchillo y el bolígrafo."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Kız dışarı çıkıyor ve çalışıyor.",
+       "es": "La niña sale y trabaja."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Çocuk nasıl?",
+       "es": "¿Cómo es el niño?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Çocuk uslu.",
+       "es": "El niño es obediente."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Baba ve anne çocuğu seviyor.",
+       "es": "El padre y la madre aman al niño."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,726 @@
+{
+ "id": "lesson11",
+ "title": "Ders 11",
+ "subtitle": "tener, ningún / ninguna, sahiplik ve birleşik isimler",
+ "intro": "On birinci ders: tener, ningún ile olumsuzluk, sahiplik bildirme, isim + de + isim ve porque ile kelime sırası.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Diyaloglar / cümleler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo tengo un hermano.",
+       "lv": "Benim bir erkek kardeşim var."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú tienes un hermano.",
+       "lv": "Senin bir erkek kardeşin var."
+      },
+      {
+       "id": "d.3",
+       "es": "Él tiene un hermano.",
+       "lv": "Onun (erkek) bir erkek kardeşi var."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella tiene un hermano.",
+       "lv": "Onun (kadın) bir erkek kardeşi var."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño tiene un hermano.",
+       "lv": "Çocuğun bir erkek kardeşi var."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros tenemos un hermano.",
+       "lv": "Bizim bir erkek kardeşimiz var."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros tenéis un hermano.",
+       "lv": "Sizin bir erkek kardeşiniz var."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos tienen un hermano.",
+       "lv": "Onların bir erkek kardeşi var."
+      },
+      {
+       "id": "d.9",
+       "es": "Yo no tengo ningún hermano.",
+       "lv": "Benim hiç erkek kardeşim yok."
+      },
+      {
+       "id": "d.10",
+       "es": "Tú no tienes ningún hermano.",
+       "lv": "Senin hiç erkek kardeşin yok."
+      },
+      {
+       "id": "d.11",
+       "es": "Él no tiene ningún hermano.",
+       "lv": "Onun (erkek) hiç erkek kardeşi yok."
+      },
+      {
+       "id": "d.12",
+       "es": "Ella no tiene ningún hermano.",
+       "lv": "Onun (kadın) hiç erkek kardeşi yok."
+      },
+      {
+       "id": "d.13",
+       "es": "El niño no tiene ningún hermano.",
+       "lv": "Çocuğun hiç erkek kardeşi yok."
+      },
+      {
+       "id": "d.14",
+       "es": "Nosotros no tenemos ningún hermano.",
+       "lv": "Bizim hiç erkek kardeşimiz yok."
+      },
+      {
+       "id": "d.15",
+       "es": "Vosotros no tenéis ningún hermano.",
+       "lv": "Sizin hiç erkek kardeşiniz yok."
+      },
+      {
+       "id": "d.16",
+       "es": "Ellos no tienen ningún hermano.",
+       "lv": "Onların hiç erkek kardeşi yok."
+      },
+      {
+       "id": "d.17",
+       "es": "Tengo una habitación.",
+       "lv": "Bir odam var."
+      },
+      {
+       "id": "d.18",
+       "es": "La habitación no es grande, pero es luminosa y cálida.",
+       "lv": "Oda büyük değil ama aydınlık ve sıcak."
+      },
+      {
+       "id": "d.19",
+       "es": "La habitación tiene una ventana.",
+       "lv": "Odanın bir penceresi var."
+      },
+      {
+       "id": "d.20",
+       "es": "La ventana es ancha.",
+       "lv": "Pencere geniş."
+      },
+      {
+       "id": "d.21",
+       "es": "Tienes un escritorio.",
+       "lv": "Bir yazı masan var."
+      },
+      {
+       "id": "d.22",
+       "es": "Allí hay tres libros.",
+       "lv": "Orada üç kitap var."
+      },
+      {
+       "id": "d.23",
+       "es": "Ana tiene un bolígrafo, un lápiz y una goma de borrar.",
+       "lv": "Ana’nın bir tükenmez kalemi, bir kurşun kalemi ve bir silgisi var."
+      },
+      {
+       "id": "d.24",
+       "es": "Ana escribe y pregunta: «Pedro, ¿tú también escribes?».",
+       "lv": "Ana yazıyor ve soruyor: “Pedro, sen de yazıyor musun?”"
+      },
+      {
+       "id": "d.25",
+       "es": "Pedro responde: «No puedo escribir. No tengo cuaderno, ni lápiz, ni goma de borrar».",
+       "lv": "Pedro cevap veriyor: “Yazamıyorum. Ne defterim ne kurşun kalemim ne de silgim var.”"
+      },
+      {
+       "id": "d.26",
+       "es": "Ana dice: «Toma este cuaderno y este lápiz. Trabajamos juntos».",
+       "lv": "Ana “Bu defteri ve bu kurşun kalemi al. Birlikte çalışırız.” diyor."
+      },
+      {
+       "id": "d.27",
+       "es": "Ana y Pedro trabajan juntos a menudo.",
+       "lv": "Ana ve Pedro sık sık birlikte çalışıyor."
+      },
+      {
+       "id": "d.28",
+       "es": "Son amigos.",
+       "lv": "Onlar arkadaş."
+      },
+      {
+       "id": "d.29",
+       "es": "¿Qué tienes? Tengo un armario, una mesa y dos sillas.",
+       "lv": "Neyin var? Bir dolabım, bir masam ve iki sandalyem var."
+      },
+      {
+       "id": "d.30",
+       "es": "¿Qué tenéis? Tenemos una lámpara de mesa, un estante para libros y un mapa.",
+       "lv": "Neyiniz var? Bir masa lambamız, bir kitap rafımız ve bir haritamız var."
+      },
+      {
+       "id": "d.31",
+       "es": "¿Quién es feliz?",
+       "lv": "Kim mutlu?"
+      },
+      {
+       "id": "d.32",
+       "es": "Soy feliz porque tengo un padre y una madre.",
+       "lv": "Mutluyum, çünkü bir babam ve bir annem var."
+      },
+      {
+       "id": "d.33",
+       "es": "Somos felices porque tenemos hermanos y hermanas.",
+       "lv": "Mutluyuz, çünkü erkek ve kız kardeşlerimiz var."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Kelimeler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "yo tengo",
+       "lv": "benim var",
+       "ipa": "yo TENgo"
+      },
+      {
+       "id": "v.2",
+       "es": "tú tienes",
+       "lv": "senin var",
+       "ipa": "tu TYEnes"
+      },
+      {
+       "id": "v.3",
+       "es": "él tiene",
+       "lv": "onun var",
+       "ipa": "el TYEne"
+      },
+      {
+       "id": "v.4",
+       "es": "nosotros tenemos",
+       "lv": "bizim var",
+       "ipa": "noSOtros teNEmos"
+      },
+      {
+       "id": "v.5",
+       "es": "vosotros tenéis",
+       "lv": "sizin var",
+       "ipa": "boSOtros teNEİS"
+      },
+      {
+       "id": "v.6",
+       "es": "ellos tienen",
+       "lv": "onların var",
+       "ipa": "Eyos TYEnen"
+      },
+      {
+       "id": "v.7",
+       "es": "el hermano",
+       "lv": "erkek kardeş",
+       "ipa": "el erMAno"
+      },
+      {
+       "id": "v.8",
+       "es": "los hermanos",
+       "lv": "erkek kardeşler",
+       "ipa": "los erMAnos"
+      },
+      {
+       "id": "v.9",
+       "es": "la habitación",
+       "lv": "oda",
+       "ipa": "la abitaTHYON"
+      },
+      {
+       "id": "v.10",
+       "es": "no es",
+       "lv": "değil",
+       "ipa": "no es"
+      },
+      {
+       "id": "v.11",
+       "es": "grande",
+       "lv": "büyük",
+       "ipa": "GRANde"
+      },
+      {
+       "id": "v.12",
+       "es": "luminoso",
+       "lv": "aydınlık",
+       "ipa": "lumiNOso"
+      },
+      {
+       "id": "v.13",
+       "es": "cálido",
+       "lv": "sıcak, ılık",
+       "ipa": "KAlido"
+      },
+      {
+       "id": "v.14",
+       "es": "ancho",
+       "lv": "geniş",
+       "ipa": "ANço"
+      },
+      {
+       "id": "v.15",
+       "es": "el escritorio",
+       "lv": "yazı masası",
+       "ipa": "el eskriTORyo"
+      },
+      {
+       "id": "v.16",
+       "es": "allí",
+       "lv": "orada",
+       "ipa": "aYİ"
+      },
+      {
+       "id": "v.17",
+       "es": "ningún, ninguna",
+       "lv": "hiç, hiçbir",
+       "ipa": "ninGUN, ninGUna"
+      },
+      {
+       "id": "v.18",
+       "es": "juntos",
+       "lv": "birlikte",
+       "ipa": "HUNtos"
+      },
+      {
+       "id": "v.19",
+       "es": "a menudo",
+       "lv": "sık sık",
+       "ipa": "a meNUdo"
+      },
+      {
+       "id": "v.20",
+       "es": "el amigo",
+       "lv": "arkadaş (erkek)",
+       "ipa": "el aMİgo"
+      },
+      {
+       "id": "v.21",
+       "es": "los amigos",
+       "lv": "arkadaşlar",
+       "ipa": "los aMİgos"
+      },
+      {
+       "id": "v.22",
+       "es": "el armario",
+       "lv": "dolap",
+       "ipa": "el arMAryo"
+      },
+      {
+       "id": "v.23",
+       "es": "la silla",
+       "lv": "sandalye",
+       "ipa": "la Sİya"
+      },
+      {
+       "id": "v.24",
+       "es": "las sillas",
+       "lv": "sandalyeler",
+       "ipa": "las Sİyas"
+      },
+      {
+       "id": "v.25",
+       "es": "la lámpara de mesa",
+       "lv": "masa lambası",
+       "ipa": "la LAMpara de MEsa"
+      },
+      {
+       "id": "v.26",
+       "es": "el estante para libros",
+       "lv": "kitap rafı",
+       "ipa": "el esTANte PAra Lİbros"
+      },
+      {
+       "id": "v.27",
+       "es": "el mapa",
+       "lv": "harita",
+       "ipa": "el MApa"
+      },
+      {
+       "id": "v.28",
+       "es": "la goma de borrar",
+       "lv": "silgi",
+       "ipa": "la GOma de boRRAR"
+      },
+      {
+       "id": "v.29",
+       "es": "feliz",
+       "lv": "mutlu",
+       "ipa": "feLİTH"
+      },
+      {
+       "id": "v.30",
+       "es": "porque",
+       "lv": "çünkü",
+       "ipa": "PORke"
+      },
+      {
+       "id": "v.31",
+       "es": "la hermana",
+       "lv": "kız kardeş",
+       "ipa": "la erMAna"
+      },
+      {
+       "id": "v.32",
+       "es": "las hermanas",
+       "lv": "kız kardeşler",
+       "ipa": "las erMAnas"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Telaffuz",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "h harfi kelimenin başında da okunmaz: *hermano* (erMAno), *habitación* (abitaTHYON)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Kelime sonundaki z İspanya’da th gibi okunur: *feliz* (feLİTH)."
+      },
+      {
+       "id": "i.3",
+       "lv": "ue ve ie çift ünlüleri tek hecede okunur: *tienes* (TYEnes), *juntos* (HUNtos) — j, h gibi."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Dilbilgisi",
+   "groups": [
+    {
+     "title": "*tener* — sahiplik",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "İspanyolcada sahiplik *tener* ile anlatılır. Türkçede bunu “var” ile söyleriz: benim var, senin var, onun var vb."
+      },
+      {
+       "id": "g1.1",
+       "es": "yo tengo",
+       "lv": "benim var"
+      },
+      {
+       "id": "g1.2",
+       "es": "tú tienes",
+       "lv": "senin var"
+      },
+      {
+       "id": "g1.3",
+       "es": "él / ella tiene",
+       "lv": "onun var"
+      },
+      {
+       "id": "g1.4",
+       "es": "nosotros tenemos",
+       "lv": "bizim var"
+      },
+      {
+       "id": "g1.5",
+       "es": "vosotros tenéis",
+       "lv": "sizin var"
+      },
+      {
+       "id": "g1.6",
+       "es": "ellos / ellas tienen",
+       "lv": "onların var"
+      }
+     ],
+     "id": "g-tener"
+    },
+    {
+     "title": "Türkçede “benim … var”, İspanyolcada özne",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Türkçede sahip olan kişi -in ekini alır (benim, babanın), sahip olunan şey ise öznedir. İspanyolcada sahip olan kişi özne, sahip olunan şey nesnedir."
+      },
+      {
+       "id": "g2.2",
+       "es": "Tengo una mesa.",
+       "lv": "Bir masam var."
+      },
+      {
+       "id": "g2.3",
+       "es": "El padre tiene un libro.",
+       "lv": "Babanın bir kitabı var."
+      },
+      {
+       "id": "g2.4",
+       "es": "Tienen un lápiz.",
+       "lv": "Onların bir kurşun kalemi var."
+      },
+      {
+       "id": "g2.5",
+       "lv": "İngilizcede de böyledir: *I have a book*."
+      }
+     ]
+    },
+    {
+     "title": "*tener* — emir",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "¡ten paciencia!",
+       "lv": "sabırlı ol!"
+      },
+      {
+       "id": "g3.2",
+       "es": "¡tened paciencia!",
+       "lv": "sabırlı olun! (arkadaşlara)"
+      },
+      {
+       "id": "g3.3",
+       "es": "Señora García, ¡tenga paciencia!",
+       "lv": "Bayan García, sabırlı olun!"
+      }
+     ],
+     "id": "g-ten"
+    },
+    {
+     "title": "*ningún* ile olumsuzluk",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "İspanyolcada, Türkçedeki “hiç … yok” gibi, çift olumsuzluk olabilir: fiilden önce *no*, isimden önce *ningún* veya *ninguna* gelir."
+      },
+      {
+       "id": "g4.2",
+       "es": "No tengo ningún hermano.",
+       "lv": "Benim hiç erkek kardeşim yok."
+      },
+      {
+       "id": "g4.3",
+       "es": "No tengo ninguna hermana.",
+       "lv": "Hiç kız kardeşim yok."
+      },
+      {
+       "id": "g4.4",
+       "lv": "Çoğu zaman *ningún* söylenmez: *No tengo hermanos.* — Kardeşim yok. Birden fazla olumsuz kelime *ni* ile bağlanır: *No tengo cuaderno, ni lápiz.*"
+      }
+     ]
+    },
+    {
+     "title": "*porque* ile kelime sırası",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "*porque* “çünkü” demektir. Ondan sonra kelime sırası değişmez."
+      },
+      {
+       "id": "g5.2",
+       "es": "Soy feliz porque tengo hermanos.",
+       "lv": "Mutluyum, çünkü erkek kardeşlerim var."
+      },
+      {
+       "id": "g5.3",
+       "es": "Somos felices porque tenemos hermanas.",
+       "lv": "Mutluyuz, çünkü kız kardeşlerimiz var."
+      }
+     ]
+    },
+    {
+     "title": "Birleşik isimler",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Almancadaki birleşik isimlerin ya da Türkçedeki “masa lambası” gibi tamlamaların yerine İspanyolcada genellikle isim + *de* (veya *para*) + isim kullanılır. Cinsiyeti ilk isim belirler."
+      },
+      {
+       "id": "g6.2",
+       "es": "la lámpara + la mesa = la lámpara de mesa",
+       "lv": "masa lambası"
+      },
+      {
+       "id": "g6.3",
+       "es": "la goma + borrar = la goma de borrar",
+       "lv": "silgi"
+      },
+      {
+       "id": "g6.4",
+       "es": "el estante + los libros = el estante para libros",
+       "lv": "kitap rafı"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Çevir",
+   "intro": "İspanyolca söyle. Cevap daha sonra kartta görünür.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Senin neyin var?",
+       "es": "¿Qué tienes?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Kitaplarım var.",
+       "es": "Tengo libros."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kitaplar nasıl?",
+       "es": "¿Cómo son los libros?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Kitaplar kalın.",
+       "es": "Los libros son gruesos."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Bayan García, defterleriniz var mı?",
+       "es": "Señora García, ¿tiene usted cuadernos?",
+       "also": [
+        "Señora García, ¿tiene cuadernos?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Hiç defterim yok.",
+       "es": "No tengo ningún cuaderno.",
+       "also": [
+        "No tengo cuadernos."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Pedro’nun hiç kurşun kalemi ve hiç silgisi yok.",
+       "es": "Pedro no tiene ningún lápiz ni ninguna goma de borrar.",
+       "also": [
+        "Pedro no tiene lápiz ni goma de borrar."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Oda nasıl?",
+       "es": "¿Cómo es la habitación?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Oda büyük, aydınlık ve sıcak.",
+       "es": "La habitación es grande, luminosa y cálida."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Yazı masan var mı?",
+       "es": "¿Tienes un escritorio?",
+       "also": [
+        "¿Tienes escritorio?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Evet, bir yazı masam ve bir masa lambam var.",
+       "es": "Sí, tengo un escritorio y una lámpara de mesa."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Öğretmenin neyi var?",
+       "es": "¿Qué tiene el profesor?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Öğretmenin çok kitabı ve bir kitap rafı var.",
+       "es": "El profesor tiene muchos libros y un estante para libros."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Kim mutlu?",
+       "es": "¿Quién es feliz?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Çocuk mutlu, çünkü onun bir babası ve bir annesi var.",
+       "es": "El niño es feliz porque tiene un padre y una madre."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Ana ne yapıyor?",
+       "es": "¿Qué hace Ana?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "O yazıyor.",
+       "es": "Escribe.",
+       "also": [
+        "Ella escribe."
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Pedro da yazıyor mu?",
+       "es": "¿Pedro también escribe?",
+       "also": [
+        "¿Escribe también Pedro?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Hayır, Pedro yazmıyor, resim çiziyor.",
+       "es": "No, Pedro no escribe, dibuja."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Onlar ayakta mı duruyor?",
+       "es": "¿Están de pie?",
+       "also": [
+        "¿Ellos están de pie?"
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Hayır, yerlerine oturuyorlar ve ders çalışıyorlar.",
+       "es": "No, se sientan y estudian."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
