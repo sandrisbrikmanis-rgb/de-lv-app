@@ -1,0 +1,715 @@
+{
+ "id": "lesson12",
+ "title": "12 pamoka",
+ "subtitle": "Laipsniavimas, que / como, amžius, būdvardžiai ir spalvos",
+ "intro": "Dvyliktoji pamoka: laipsniavimas, que ir como, amžius, būdvardžiai ir spalvos.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogai / sakiniai",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Cómo te llamas? Me llamo Luis Hoyos.",
+       "lv": "Kuo tu vardu? Mano vardas Luisas Ojosas."
+      },
+      {
+       "id": "d.2",
+       "es": "¿Cuántos hermanos tienes, Luis? Tengo un hermano.",
+       "lv": "Kiek tu turi brolių, Luisai? Aš turiu vieną brolį."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Cómo se llama? Se llama Mario.",
+       "lv": "Kuo jis vardu? Jo vardas Marijus."
+      },
+      {
+       "id": "d.4",
+       "es": "¿Es alto Mario? No, es más bajo que yo.",
+       "lv": "Ar Marijus aukštas? Ne, jis žemesnis už mane."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Cuántos años tienes? Tengo doce años.",
+       "lv": "Kiek tau metų? Man dvylika metų."
+      },
+      {
+       "id": "d.6",
+       "es": "¿Cuántos años tiene Mario? Mario tiene diez años.",
+       "lv": "Kiek metų Marijui? Marijui dešimt metų."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Cuántas hermanas tienes? Tengo dos hermanas.",
+       "lv": "Kiek tu turi seserų? Aš turiu dvi seseris."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Cómo se llaman? Se llaman Isabel e Inés.",
+       "lv": "Kuo jos vardu? Jų vardai Izabelė ir Inesa."
+      },
+      {
+       "id": "d.9",
+       "es": "Inés es mayor que yo; tiene trece años.",
+       "lv": "Inesa vyresnė už mane; jai trylika metų."
+      },
+      {
+       "id": "d.10",
+       "es": "Tiene la misma edad que mi primo.",
+       "lv": "Ji tokio pat amžiaus kaip mano pusbrolis."
+      },
+      {
+       "id": "d.11",
+       "es": "¿Quién es el mayor? La abuela es la mayor.",
+       "lv": "Kas vyriausias? Senelė yra vyriausia."
+      },
+      {
+       "id": "d.12",
+       "es": "¿Quién es mayor, la profesora o el profesor?",
+       "lv": "Kas vyresnis, mokytoja ar mokytojas?"
+      },
+      {
+       "id": "d.13",
+       "es": "La profesora tiene la misma edad que el profesor.",
+       "lv": "Mokytoja tokio pat amžiaus kaip mokytojas."
+      },
+      {
+       "id": "d.14",
+       "es": "¿Quién es la menor? Isabel es la menor.",
+       "lv": "Kas jauniausia? Izabelė yra jauniausia."
+      },
+      {
+       "id": "d.15",
+       "es": "El hermano es perezoso, pero la hermana es aplicada.",
+       "lv": "Brolis yra tingus, bet sesuo yra stropi."
+      },
+      {
+       "id": "d.16",
+       "es": "El alumno es bajo, pero el profesor es alto.",
+       "lv": "Mokinys yra žemas, bet mokytojas yra aukštas."
+      },
+      {
+       "id": "d.17",
+       "es": "La alumna es joven, pero la profesora es mayor.",
+       "lv": "Mokinė yra jauna, bet mokytoja yra vyresnio amžiaus."
+      },
+      {
+       "id": "d.18",
+       "es": "El hijo está sano, pero la hija está enferma.",
+       "lv": "Sūnus yra sveikas, bet duktė serga."
+      },
+      {
+       "id": "d.19",
+       "es": "El bolígrafo es azul, el lápiz es marrón.",
+       "lv": "Rašiklis yra mėlynas, pieštukas yra rudas."
+      },
+      {
+       "id": "d.20",
+       "es": "La regla es amarilla, la goma de borrar es gris.",
+       "lv": "Liniuotė yra geltona, trintukas yra pilkas."
+      },
+      {
+       "id": "d.21",
+       "es": "El árbol es verde, la flor es roja.",
+       "lv": "Medis yra žalias, gėlė yra raudona."
+      },
+      {
+       "id": "d.22",
+       "es": "La tinta es negra, la tiza es blanca.",
+       "lv": "Rašalas yra juodas, kreida yra balta."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Žodžiai",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "llamarse",
+       "lv": "vadintis, būti vardu",
+       "ipa": "jaMARse"
+      },
+      {
+       "id": "v.2",
+       "es": "¿cómo te llamas?",
+       "lv": "kuo tu vardu?",
+       "ipa": "KOmo te JAmas"
+      },
+      {
+       "id": "v.3",
+       "es": "me llamo",
+       "lv": "mano vardas",
+       "ipa": "me JAmo"
+      },
+      {
+       "id": "v.4",
+       "es": "el hoyo",
+       "lv": "duobė",
+       "ipa": "el Ojo"
+      },
+      {
+       "id": "v.5",
+       "es": "¿cuántos?, ¿cuántas?",
+       "lv": "kiek?",
+       "ipa": "KUANtos, KUANtas"
+      },
+      {
+       "id": "v.6",
+       "es": "alto",
+       "lv": "aukštas (apie ūgį)",
+       "ipa": "ALto"
+      },
+      {
+       "id": "v.7",
+       "es": "bajo",
+       "lv": "žemas (apie ūgį)",
+       "ipa": "BAcho"
+      },
+      {
+       "id": "v.8",
+       "es": "más bajo que yo",
+       "lv": "žemesnis už mane",
+       "ipa": "mas BAcho ke jo"
+      },
+      {
+       "id": "v.9",
+       "es": "mayor",
+       "lv": "vyresnis",
+       "ipa": "maJOR"
+      },
+      {
+       "id": "v.10",
+       "es": "joven",
+       "lv": "jaunas",
+       "ipa": "CHOben"
+      },
+      {
+       "id": "v.11",
+       "es": "menor",
+       "lv": "jaunesnis",
+       "ipa": "meNOR"
+      },
+      {
+       "id": "v.12",
+       "es": "la misma edad que",
+       "lv": "tokio pat amžiaus kaip",
+       "ipa": "la MISma eDAD ke"
+      },
+      {
+       "id": "v.13",
+       "es": "mi",
+       "lv": "mano",
+       "ipa": "mi"
+      },
+      {
+       "id": "v.14",
+       "es": "el primo",
+       "lv": "pusbrolis",
+       "ipa": "el PRImo"
+      },
+      {
+       "id": "v.15",
+       "es": "el mayor, la mayor",
+       "lv": "vyriausias, vyriausia",
+       "ipa": "el maJOR, la maJOR"
+      },
+      {
+       "id": "v.16",
+       "es": "el menor, la menor",
+       "lv": "jauniausias, jauniausia",
+       "ipa": "el meNOR, la meNOR"
+      },
+      {
+       "id": "v.17",
+       "es": "perezoso",
+       "lv": "tingus",
+       "ipa": "pereTHOso"
+      },
+      {
+       "id": "v.18",
+       "es": "aplicado",
+       "lv": "stropus",
+       "ipa": "apliKAdo"
+      },
+      {
+       "id": "v.19",
+       "es": "azul",
+       "lv": "mėlynas",
+       "ipa": "aTHUL"
+      },
+      {
+       "id": "v.20",
+       "es": "marrón",
+       "lv": "rudas",
+       "ipa": "maRRON"
+      },
+      {
+       "id": "v.21",
+       "es": "amarillo",
+       "lv": "geltonas",
+       "ipa": "amaRIjo"
+      },
+      {
+       "id": "v.22",
+       "es": "la regla",
+       "lv": "liniuotė",
+       "ipa": "la RREgla"
+      },
+      {
+       "id": "v.23",
+       "es": "gris",
+       "lv": "pilkas",
+       "ipa": "gris"
+      },
+      {
+       "id": "v.24",
+       "es": "el árbol",
+       "lv": "medis",
+       "ipa": "el ARbol"
+      },
+      {
+       "id": "v.25",
+       "es": "verde",
+       "lv": "žalias",
+       "ipa": "BERde"
+      },
+      {
+       "id": "v.26",
+       "es": "la flor",
+       "lv": "gėlė",
+       "ipa": "la flor"
+      },
+      {
+       "id": "v.27",
+       "es": "rojo",
+       "lv": "raudonas",
+       "ipa": "RRocho"
+      },
+      {
+       "id": "v.28",
+       "es": "la tinta",
+       "lv": "rašalas",
+       "ipa": "la TINta"
+      },
+      {
+       "id": "v.29",
+       "es": "la tiza",
+       "lv": "kreida",
+       "ipa": "la TItha"
+      },
+      {
+       "id": "v.30",
+       "es": "blanco",
+       "lv": "baltas",
+       "ipa": "BLANko"
+      },
+      {
+       "id": "v.31",
+       "es": "negro",
+       "lv": "juodas",
+       "ipa": "NEgro"
+      },
+      {
+       "id": "v.32",
+       "es": "el hijo, la hija",
+       "lv": "sūnus, duktė",
+       "ipa": "el Icho, la Icha"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Tarimas",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Raidės ll tariamos beveik kaip lietuvių j: *llamarse* (jaMARse), *amarillo* (amaRIjo)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Raidė r žodžio pradžioje ir rr tariamos keliais liežuvio virptelėjimais: *rojo* (RRocho), *marrón* (maRRON)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Raidė y prieš balsį skamba kaip j: *mayor* (maJOR), *hoyo* (Ojo)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "Aukštesnysis laipsnis",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Aukštesnysis laipsnis sudaromas su *más* (daugiau) arba *menos* (mažiau) prieš būdvardį. Lyginama su *que* (negu, už)."
+      },
+      {
+       "id": "g1.2",
+       "es": "alto — más alto",
+       "lv": "aukštas — aukštesnis"
+      },
+      {
+       "id": "g1.3",
+       "es": "bajo — más bajo",
+       "lv": "žemas — žemesnis"
+      },
+      {
+       "id": "g1.4",
+       "es": "Mario es más bajo que yo.",
+       "lv": "Marijus žemesnis už mane."
+      }
+     ]
+    },
+    {
+     "title": "Lygybė: *tan ... como*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Lygybė reiškiama su *tan ... como* (toks pat ... kaip). Apie amžių sakoma *la misma edad que* arba *tantos años como*."
+      },
+      {
+       "id": "g2.2",
+       "es": "Inés es tan alta como mi primo.",
+       "lv": "Inesa tokia pat aukšta kaip mano pusbrolis."
+      },
+      {
+       "id": "g2.3",
+       "es": "Inés tiene la misma edad que mi primo.",
+       "lv": "Inesa tokio pat amžiaus kaip mano pusbrolis."
+      }
+     ]
+    },
+    {
+     "title": "Aukščiausiasis laipsnis",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Aukščiausiasis laipsnis sudaromas su žymimuoju artikeliu ir *más*: *el más alto, la más alta*."
+      },
+      {
+       "id": "g3.2",
+       "es": "Isabel es la más joven.",
+       "lv": "Izabelė yra jauniausia."
+      },
+      {
+       "id": "g3.3",
+       "es": "La abuela es la mayor.",
+       "lv": "Senelė yra vyriausia."
+      }
+     ]
+    },
+    {
+     "title": "Amžius: *mayor* ir *menor*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Apie žmonių amžių paprastai sakoma *mayor* (vyresnis) ir *menor* (jaunesnis), o ne *más viejo*."
+      },
+      {
+       "id": "g4.2",
+       "es": "Inés es mayor que yo.",
+       "lv": "Inesa vyresnė už mane."
+      }
+     ]
+    },
+    {
+     "title": "Netaisyklingas laipsniavimas",
+     "items": [
+      {
+       "id": "g5.1",
+       "es": "bueno — mejor — el mejor",
+       "lv": "geras — geresnis — geriausias"
+      },
+      {
+       "id": "g5.2",
+       "es": "malo — peor — el peor",
+       "lv": "blogas — blogesnis — blogiausias"
+      },
+      {
+       "id": "g5.3",
+       "es": "grande — mayor — el mayor",
+       "lv": "didelis (vyresnio amžiaus) — didesnis (vyresnis) — didžiausias (vyriausias)"
+      },
+      {
+       "id": "g5.4",
+       "es": "pequeño — menor — el menor",
+       "lv": "mažas (jaunas) — mažesnis (jaunesnis) — mažiausias (jauniausias)"
+      },
+      {
+       "id": "g5.5",
+       "es": "mucho — más — el que más",
+       "lv": "daug — daugiau — daugiausia"
+      },
+      {
+       "id": "g5.6",
+       "es": "poco — menos — el que menos",
+       "lv": "mažai — mažiau — mažiausiai"
+      }
+     ],
+     "id": "g-irr"
+    },
+    {
+     "title": "Spalvos",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Spalvos yra būdvardžiai ir derinamos su daiktavardžiu: *la flor es roja, el árbol es verde*. Žodžiai, kurie baigiasi -e arba priebalsiu (verde, azul, gris, marrón), giminėmis nekaitomi."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Išversk",
+   "intro": "Pasakyk ispaniškai. Paskui kortelėje pamatysi atsakymą.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kas vyresnis, tu ar aš?",
+       "es": "¿Quién es mayor, tú o yo?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Tu vyresnis už mane.",
+       "es": "Eres mayor que yo.",
+       "also": [
+        "Tú eres mayor que yo."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kas vyriausias?",
+       "es": "¿Quién es el mayor?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Pablas yra vyriausias.",
+       "es": "Pablo es el mayor."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Kuo tu vardu?",
+       "es": "¿Cómo te llamas?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Mano vardas Chavjeras.",
+       "es": "Me llamo Javier."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Kuo jis vardu?",
+       "es": "¿Cómo se llama?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Jo vardas Chuanas.",
+       "es": "Se llama Juan."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Kuo Jūs vardu?",
+       "es": "¿Cómo se llama usted?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Kiek Jums metų?",
+       "es": "¿Cuántos años tiene usted?",
+       "also": [
+        "¿Cuántos años tiene?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Man 20 metų.",
+       "es": "Tengo veinte años.",
+       "also": [
+        "Tengo 20 años."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Ar Marijus aukštas?",
+       "es": "¿Es alto Mario?",
+       "also": [
+        "¿Mario es alto?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Ne, Marijus nėra aukštas, Rodolfas aukštesnis.",
+       "es": "No, Mario no es alto, Rodolfo es más alto."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Kas aukščiausias?",
+       "es": "¿Quién es el más alto?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Pedras yra aukščiausias.",
+       "es": "Pedro es el más alto."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Kiek metų motinai?",
+       "es": "¿Cuántos años tiene la madre?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Motina tokio pat amžiaus kaip tėvas.",
+       "es": "La madre tiene la misma edad que el padre."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Kiek tu turi seserų?",
+       "es": "¿Cuántas hermanas tienes?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Aš turiu tris seseris.",
+       "es": "Tengo tres hermanas."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Kuo jos vardu?",
+       "es": "¿Cómo se llaman?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Jų vardai Izabelė, Marta ir Alma.",
+       "es": "Se llaman Isabel, Marta y Alma."
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Kiek brolių Jūs turite?",
+       "es": "¿Cuántos hermanos tiene usted?"
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Aš turiu vieną brolį.",
+       "es": "Tengo un hermano."
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Kokios spalvos yra rašalas?",
+       "es": "¿De qué color es la tinta?",
+       "also": [
+        "¿Cómo es la tinta?"
+       ]
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "Jis juodas.",
+       "es": "Es negra."
+      },
+      {
+       "id": "t.26",
+       "type": "translate",
+       "lv": "Kokios spalvos yra kreida?",
+       "es": "¿De qué color es la tiza?",
+       "also": [
+        "¿Cómo es la tiza?"
+       ]
+      },
+      {
+       "id": "t.27",
+       "type": "translate",
+       "lv": "Ji balta.",
+       "es": "Es blanca."
+      },
+      {
+       "id": "t.28",
+       "type": "translate",
+       "lv": "Kokios spalvos yra gėlės?",
+       "es": "¿De qué color son las flores?",
+       "also": [
+        "¿Cómo son las flores?"
+       ]
+      },
+      {
+       "id": "t.29",
+       "type": "translate",
+       "lv": "Jos mėlynos, raudonos, geltonos ir baltos.",
+       "es": "Son azules, rojas, amarillas y blancas."
+      },
+      {
+       "id": "t.30",
+       "type": "translate",
+       "lv": "Ar brolis sveikas?",
+       "es": "¿Está sano el hermano?",
+       "also": [
+        "¿El hermano está sano?"
+       ]
+      },
+      {
+       "id": "t.31",
+       "type": "translate",
+       "lv": "Taip, brolis sveikas, bet sesuo serga.",
+       "es": "Sí, el hermano está sano, pero la hermana está enferma."
+      },
+      {
+       "id": "t.32",
+       "type": "translate",
+       "lv": "Ar jūs laimingi?",
+       "es": "¿Sois felices?",
+       "also": [
+        "¿Son ustedes felices?"
+       ]
+      },
+      {
+       "id": "t.33",
+       "type": "translate",
+       "lv": "Taip, mes laimingi, nes esame sveiki.",
+       "es": "Sí, somos felices porque estamos sanos."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

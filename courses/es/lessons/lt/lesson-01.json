@@ -1,0 +1,561 @@
+{
+ "id": "lesson1",
+ "title": "1 pamoka",
+ "subtitle": "Veiksmažodžiai esamuoju laiku, žodžiai, gramatika ir vertimas",
+ "intro": "Pirmoji pamoka: veiksmažodžiai esamuoju laiku, žodžiai, tarimas, gramatika ir vertimas.",
+ "sections": [
+  {
+   "key": "verbi",
+   "title": "Veiksmažodžiai esamuoju laiku",
+   "intro": "Veiksmažodžiai ir jų asmenavimas esamuoju laiku.",
+   "groups": [
+    {
+     "title": "*venir* — ateiti",
+     "items": [
+      {
+       "id": "k1.1",
+       "es": "yo vengo",
+       "lv": "aš ateinu"
+      },
+      {
+       "id": "k1.2",
+       "es": "tú vienes",
+       "lv": "tu ateini"
+      },
+      {
+       "id": "k1.3",
+       "es": "él / ella viene",
+       "lv": "jis / ji ateina"
+      },
+      {
+       "id": "k1.4",
+       "es": "nosotros venimos",
+       "lv": "mes ateiname"
+      },
+      {
+       "id": "k1.5",
+       "es": "vosotros venís",
+       "lv": "jūs ateinate"
+      },
+      {
+       "id": "k1.6",
+       "es": "ellos / ellas vienen",
+       "lv": "jie / jos ateina"
+      }
+     ]
+    },
+    {
+     "title": "*ir* — eiti",
+     "items": [
+      {
+       "id": "k2.1",
+       "es": "yo voy",
+       "lv": "aš einu"
+      },
+      {
+       "id": "k2.2",
+       "es": "tú vas",
+       "lv": "tu eini"
+      },
+      {
+       "id": "k2.3",
+       "es": "él / ella va",
+       "lv": "jis / ji eina"
+      },
+      {
+       "id": "k2.4",
+       "es": "nosotros vamos",
+       "lv": "mes einame"
+      },
+      {
+       "id": "k2.5",
+       "es": "vosotros vais",
+       "lv": "jūs einate"
+      },
+      {
+       "id": "k2.6",
+       "es": "ellos / ellas van",
+       "lv": "jie / jos eina"
+      }
+     ]
+    },
+    {
+     "id": "g-stav",
+     "title": "*estar de pie* — stovėti",
+     "items": [
+      {
+       "id": "k3.1",
+       "es": "yo estoy de pie",
+       "lv": "aš stoviu"
+      },
+      {
+       "id": "k3.2",
+       "es": "tú estás de pie",
+       "lv": "tu stovi"
+      },
+      {
+       "id": "k3.3",
+       "es": "él / ella está de pie",
+       "lv": "jis / ji stovi"
+      },
+      {
+       "id": "k3.4",
+       "es": "nosotros estamos de pie",
+       "lv": "mes stovime"
+      },
+      {
+       "id": "k3.5",
+       "es": "vosotros estáis de pie",
+       "lv": "jūs stovite"
+      },
+      {
+       "id": "k3.6",
+       "es": "ellos / ellas están de pie",
+       "lv": "jie / jos stovi"
+      }
+     ]
+    },
+    {
+     "title": "*cantar* — dainuoti",
+     "items": [
+      {
+       "id": "k4.1",
+       "es": "yo canto",
+       "lv": "aš dainuoju"
+      },
+      {
+       "id": "k4.2",
+       "es": "tú cantas",
+       "lv": "tu dainuoji"
+      },
+      {
+       "id": "k4.3",
+       "es": "él / ella canta",
+       "lv": "jis / ji dainuoja"
+      },
+      {
+       "id": "k4.4",
+       "es": "nosotros cantamos",
+       "lv": "mes dainuojame"
+      },
+      {
+       "id": "k4.5",
+       "es": "vosotros cantáis",
+       "lv": "jūs dainuojate"
+      },
+      {
+       "id": "k4.6",
+       "es": "ellos / ellas cantan",
+       "lv": "jie / jos dainuoja"
+      }
+     ]
+    },
+    {
+     "title": "Pavyzdžiai",
+     "items": [
+      {
+       "id": "p.1",
+       "es": "¿Estás de pie? Sí, estoy de pie.",
+       "lv": "Ar tu stovi? Taip, aš stoviu."
+      },
+      {
+       "id": "p.2",
+       "es": "¿Está Alberto de pie? Sí, está de pie.",
+       "lv": "Ar Albertas stovi? Taip, jis stovi."
+      },
+      {
+       "id": "p.3",
+       "es": "¿Está Marta de pie? Sí, está de pie.",
+       "lv": "Ar Marta stovi? Taip, ji stovi."
+      },
+      {
+       "id": "p.4",
+       "es": "¿Quién viene y canta? Alberto y Marta vienen y cantan.",
+       "lv": "Kas ateina ir dainuoja? Albertas ir Marta ateina ir dainuoja."
+      },
+      {
+       "id": "p.5",
+       "es": "¿Vais vosotros? Sí, vamos.",
+       "lv": "Ar jūs einate? Taip, mes einame."
+      },
+      {
+       "id": "p.6",
+       "es": "¿Quién está de pie y canta? Alberto y Marta están de pie y cantan.",
+       "lv": "Kas stovi ir dainuoja? Albertas ir Marta stovi ir dainuoja."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Žodžiai",
+   "intro": "Apytikslis žodžių tarimas skliaustuose užrašytas lietuviškomis raidėmis. Didžiosiomis raidėmis parašytas kirčiuotas skiemuo. Taip pat bus ir kitose pamokose.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "nosotros",
+       "ipa": "noSOtros",
+       "lv": "mes"
+      },
+      {
+       "id": "v.2",
+       "lv": "Ispanų balsiai visada trumpi ir aiškūs. Raidė o žodyje *nosotros* skamba kaip žodyje „foto“."
+      },
+      {
+       "id": "v.3",
+       "es": "venir",
+       "ipa": "beNIR",
+       "lv": "ateiti"
+      },
+      {
+       "id": "v.4",
+       "es": "ir",
+       "ipa": "ir",
+       "lv": "eiti"
+      },
+      {
+       "id": "v.5",
+       "es": "estar de pie",
+       "ipa": "esTAR de PJE",
+       "lv": "stovėti"
+      },
+      {
+       "id": "v.6",
+       "es": "cantar",
+       "ipa": "kanTAR",
+       "lv": "dainuoti"
+      },
+      {
+       "id": "v.7",
+       "es": "tú vienes",
+       "ipa": "tu BJEnes",
+       "lv": "tu ateini"
+      },
+      {
+       "id": "v.8",
+       "es": "él viene",
+       "ipa": "el BJEne",
+       "lv": "jis ateina"
+      },
+      {
+       "id": "v.9",
+       "es": "ella viene",
+       "ipa": "Eja BJEne",
+       "lv": "ji ateina"
+      },
+      {
+       "id": "v.10",
+       "es": "¿quién?",
+       "ipa": "kjen",
+       "lv": "kas?"
+      },
+      {
+       "id": "v.11",
+       "es": "sí",
+       "ipa": "si",
+       "lv": "taip"
+      },
+      {
+       "id": "v.12",
+       "es": "y",
+       "ipa": "i",
+       "lv": "ir"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Tarimas",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Taisyklingas žodžių tarimas, užrašytas lietuviškomis raidėmis, pateikiamas pamokose."
+      },
+      {
+       "id": "i.2",
+       "lv": "Raidė v tariama taip pat kaip b: *venir* (beNIR), *vienes* (BJEnes)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Raidės ll skamba beveik kaip lietuvių j: *ella* (Eja)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Raidės qu tariamos kaip k: *quién* (kjen)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "Bendratis",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Pagrindinė veiksmažodžio forma. Ispanų kalboje ji baigiasi -ar, -er arba -ir."
+      },
+      {
+       "id": "g1.2",
+       "es": "venir, ir, estar, cantar",
+       "lv": "ateiti, eiti, būti, dainuoti"
+      }
+     ]
+    },
+    {
+     "title": "Esamojo laiko galūnės",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Nuo veiksmažodžio bendraties atmetame -ar ir pridedame galūnę. Pavyzdys: *cantar* → *cant* + galūnė."
+      },
+      {
+       "id": "g2.2",
+       "es": "cant + o = canto",
+       "lv": "aš dainuoju"
+      },
+      {
+       "id": "g2.3",
+       "es": "cant + as = cantas",
+       "lv": "tu dainuoji"
+      },
+      {
+       "id": "g2.4",
+       "es": "cant + a = canta",
+       "lv": "jis / ji dainuoja"
+      },
+      {
+       "id": "g2.5",
+       "es": "yo → -o",
+       "lv": ""
+      },
+      {
+       "id": "g2.6",
+       "es": "tú → -as",
+       "lv": ""
+      },
+      {
+       "id": "g2.7",
+       "es": "él / ella → -a",
+       "lv": ""
+      },
+      {
+       "id": "g2.8",
+       "es": "nosotros → -amos",
+       "lv": ""
+      },
+      {
+       "id": "g2.9",
+       "es": "vosotros → -áis",
+       "lv": ""
+      },
+      {
+       "id": "g2.10",
+       "es": "ellos / ellas → -an",
+       "lv": ""
+      },
+      {
+       "id": "g2.11",
+       "lv": "*venir*, *ir* ir *estar* yra netaisyklingieji veiksmažodžiai. Jų formas išmok iš lentelių pamokos pradžioje."
+      }
+     ]
+    },
+    {
+     "title": "Pavyzdžiai",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "yo canto",
+       "lv": "aš dainuoju"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú cantas",
+       "lv": "tu dainuoji"
+      },
+      {
+       "id": "g3.3",
+       "es": "él canta",
+       "lv": "jis dainuoja"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros cantamos",
+       "lv": "mes dainuojame"
+      }
+     ]
+    },
+    {
+     "title": "Klausiamieji sakiniai",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Ispanų kalbos klausiamajame sakinyje veiksmažodis dažnai eina pirmas. Klausimą rodo ir intonacija bei ženklai: ¿ klausimo pradžioje ir ? pabaigoje."
+      },
+      {
+       "id": "g4.2",
+       "es": "Tú vienes. ¿Vienes tú?",
+       "lv": "Tu ateini. Ar tu ateini?"
+      },
+      {
+       "id": "g4.3",
+       "es": "él canta — ¿canta él?",
+       "lv": "jis dainuoja — ar jis dainuoja?"
+      }
+     ]
+    },
+    {
+     "title": "Įvardis dažnai praleidžiamas",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Jau veiksmažodžio galūnė parodo, kas atlieka veiksmą, todėl *yo*, *tú*, *nosotros* ir kt. dažnai praleidžiami."
+      },
+      {
+       "id": "g5.2",
+       "es": "¿Vienes? Sí, vengo.",
+       "lv": "Ar tu ateini? Taip, aš ateinu."
+      }
+     ]
+    },
+    {
+     "title": "Asmenų skirtumas",
+     "items": [
+      {
+       "id": "g6.1",
+       "es": "él viene",
+       "lv": "jis ateina"
+      },
+      {
+       "id": "g6.2",
+       "es": "ella viene",
+       "lv": "ji ateina"
+      },
+      {
+       "id": "g6.3",
+       "es": "ellos vienen",
+       "lv": "jie ateina (taip pat vyrai ir moterys kartu)"
+      },
+      {
+       "id": "g6.4",
+       "es": "ellas vienen",
+       "lv": "jos ateina"
+      },
+      {
+       "id": "g6.5",
+       "lv": "*vosotros* sakoma keliems žmonėms, su kuriais kalbama: *vosotros venís* — jūs ateinate. Jei visos yra moterys: *vosotras*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Išversk",
+   "intro": "Pasakyk ispaniškai. Paskui kortelėje pamatysi atsakymą.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Ar tu ateini?",
+       "es": "¿Vienes?",
+       "also": [
+        "¿Vienes tú?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Taip, aš ateinu.",
+       "es": "Sí, vengo.",
+       "also": [
+        "Sí, yo vengo."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kas dainuoja?",
+       "es": "¿Quién canta?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Marta dainuoja.",
+       "es": "Marta canta."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Ar jie eina?",
+       "es": "¿Van ellos?",
+       "also": [
+        "¿Van?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Taip, jie eina.",
+       "es": "Sí, ellos van.",
+       "also": [
+        "Sí, van."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Ar jis stovi?",
+       "es": "¿Está él de pie?",
+       "also": [
+        "¿Está de pie?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Taip, jis stovi.",
+       "es": "Sí, él está de pie.",
+       "also": [
+        "Sí, está de pie."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Mes einame.",
+       "es": "Nosotros vamos."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ar jūs einate?",
+       "es": "¿Vais vosotros?",
+       "also": [
+        "¿Vais?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Albertas ir Marta ateina ir eina.",
+       "es": "Alberto y Marta vienen y van."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

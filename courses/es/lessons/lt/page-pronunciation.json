@@ -1,0 +1,344 @@
+{
+ "id": "pagePronunciation",
+ "title": "Tarimas: balsiai ir kirtis",
+ "subtitle": "a, e, i, o, u; kirtis; dvibalsiai",
+ "intro": "Ispanų kalboje yra tik penki balsiai, ir jie visada skamba trumpai ir aiškiai. Svarbiausia žinoti, kuris skiemuo kirčiuojamas.",
+ "sections": [
+  {
+   "key": "patskani",
+   "title": "Balsiai",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.0",
+       "lv": "Ispanų balsiai niekada nebūna ilgi kaip lietuvių ą, ė, y ar ū. Balsio ilgumas nekeičia reikšmės. Kirčiuotas skiemuo skliaustuose rašomas didžiosiomis raidėmis."
+      },
+      {
+       "id": "v.1",
+       "es": "casa",
+       "lv": "namas",
+       "ipa": "KAsa"
+      },
+      {
+       "id": "v.2",
+       "es": "mesa",
+       "lv": "stalas",
+       "ipa": "MEsa"
+      },
+      {
+       "id": "v.3",
+       "es": "libro",
+       "lv": "knyga",
+       "ipa": "LIbro"
+      },
+      {
+       "id": "v.4",
+       "es": "ojo",
+       "lv": "akis",
+       "ipa": "Ocho"
+      },
+      {
+       "id": "v.5",
+       "es": "uno",
+       "lv": "vienas",
+       "ipa": "Uno"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "uzsvars",
+   "title": "Kur kirtis?",
+   "groups": [
+    {
+     "title": "1. Žodis baigiasi balsiu, n arba s",
+     "items": [
+      {
+       "id": "u1.0",
+       "lv": "Kirčiuojamas priešpaskutinis skiemuo."
+      },
+      {
+       "id": "u1.1",
+       "es": "casa",
+       "lv": "namas",
+       "ipa": "KAsa"
+      },
+      {
+       "id": "u1.2",
+       "es": "hablan",
+       "lv": "jie kalba",
+       "ipa": "Ablan"
+      },
+      {
+       "id": "u1.3",
+       "es": "libros",
+       "lv": "knygos",
+       "ipa": "LIbros"
+      }
+     ]
+    },
+    {
+     "title": "2. Žodis baigiasi kitu priebalsiu",
+     "items": [
+      {
+       "id": "u2.0",
+       "lv": "Kirčiuojamas paskutinis skiemuo."
+      },
+      {
+       "id": "u2.1",
+       "es": "hablar",
+       "lv": "kalbėti",
+       "ipa": "aBLAR"
+      },
+      {
+       "id": "u2.2",
+       "es": "ciudad",
+       "lv": "miestas",
+       "ipa": "thjuDAD"
+      },
+      {
+       "id": "u2.3",
+       "es": "papel",
+       "lv": "popierius",
+       "ipa": "paPEL"
+      }
+     ]
+    },
+    {
+     "title": "3. Kirčio ženklas",
+     "items": [
+      {
+       "id": "u3.0",
+       "lv": "Jei žodis neatitinka 1 ir 2 taisyklės, ant kirčiuoto balsio rašomas ženklas (´)."
+      },
+      {
+       "id": "u3.1",
+       "es": "café",
+       "lv": "kava",
+       "ipa": "kaFE"
+      },
+      {
+       "id": "u3.2",
+       "es": "lápiz",
+       "lv": "pieštukas",
+       "ipa": "LApith"
+      },
+      {
+       "id": "u3.3",
+       "es": "árbol",
+       "lv": "medis",
+       "ipa": "ARbol"
+      },
+      {
+       "id": "u3.4",
+       "es": "canción",
+       "lv": "daina",
+       "ipa": "kanTHJON"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "zime",
+   "title": "Kirčio ženklas keičia reikšmę",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "z.1",
+       "es": "tú — tu",
+       "lv": "tu — tavo"
+      },
+      {
+       "id": "z.2",
+       "es": "él — el",
+       "lv": "jis — artikelis"
+      },
+      {
+       "id": "z.3",
+       "es": "sí — si",
+       "lv": "taip — jei"
+      },
+      {
+       "id": "z.4",
+       "es": "sé — se",
+       "lv": "aš žinau — savęs, save (se)"
+      },
+      {
+       "id": "z.5",
+       "es": "qué — que",
+       "lv": "kas?, ką? — kad"
+      },
+      {
+       "id": "z.6",
+       "lv": "Klausiamieji žodžiai klausime visada turi kirčio ženklą: *¿qué?*, *¿quién?*, *¿dónde?*, *¿cuándo?*, *¿cómo?*, *¿cuánto?*"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "divskani",
+   "title": "Dvibalsiai",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "w.0",
+       "lv": "Jei i arba u yra šalia a, e ar o, abu balsiai priklauso vienam skiemeniui."
+      },
+      {
+       "id": "w.1",
+       "es": "hay",
+       "lv": "yra",
+       "ipa": "ai"
+      },
+      {
+       "id": "w.2",
+       "es": "seis",
+       "lv": "šeši",
+       "ipa": "seis"
+      },
+      {
+       "id": "w.3",
+       "es": "hoy",
+       "lv": "šiandien",
+       "ipa": "oi"
+      },
+      {
+       "id": "w.4",
+       "es": "auto",
+       "lv": "automobilis",
+       "ipa": "Auto"
+      },
+      {
+       "id": "w.5",
+       "es": "Europa",
+       "lv": "Europa",
+       "ipa": "euROpa"
+      },
+      {
+       "id": "w.6",
+       "es": "viene",
+       "lv": "jis ateina",
+       "ipa": "BJEne"
+      },
+      {
+       "id": "w.7",
+       "es": "puerta",
+       "lv": "durys",
+       "ipa": "PUERta"
+      },
+      {
+       "id": "w.8",
+       "es": "gracias",
+       "lv": "ačiū",
+       "ipa": "GRAthjas"
+      },
+      {
+       "id": "w.9",
+       "es": "radio",
+       "lv": "radijas",
+       "ipa": "RRAdjo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "atsevisk",
+   "title": "Du balsiai atskirai",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "x.0",
+       "lv": "Jei ant i arba u yra kirčio ženklas, abu balsiai priklauso atskiriems skiemenims."
+      },
+      {
+       "id": "x.1",
+       "es": "día",
+       "lv": "diena",
+       "ipa": "DIa"
+      },
+      {
+       "id": "x.2",
+       "es": "río",
+       "lv": "upė",
+       "ipa": "RRIo"
+      },
+      {
+       "id": "x.3",
+       "es": "país",
+       "lv": "šalis, valstybė",
+       "ipa": "paIS"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "lekcijas",
+   "title": "1 ir 2 pamokų tarimo pastabos",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "l.1",
+       "lv": "Raidė v tariama taip pat kaip b: *venir* (beNIR)."
+      },
+      {
+       "id": "l.2",
+       "lv": "Raidės ll tariamos kaip j: *ella* (Eja)."
+      },
+      {
+       "id": "l.3",
+       "lv": "Raidės qu tariamos kaip k: *quién* (kjen)."
+      },
+      {
+       "id": "l.4",
+       "lv": "Raidė j tariama kaip ch: *jugar* (chuGAR), *trabajar* (trabaCHAR)."
+      },
+      {
+       "id": "l.5",
+       "lv": "Raidė h netariama: *hacer* (aTHER)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kopsavilkums",
+   "title": "Santrauka",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s.1",
+       "lv": "5 balsiai — a, e, i, o, u — visada trumpi ir aiškūs."
+      },
+      {
+       "id": "s.2",
+       "lv": "Gale balsis, n arba s → kirčiuojamas priešpaskutinis skiemuo."
+      },
+      {
+       "id": "s.3",
+       "lv": "Gale kitas priebalsis → kirčiuojamas paskutinis skiemuo."
+      },
+      {
+       "id": "s.4",
+       "lv": "Kitais atvejais kirtį rodo ženklas: *café*, *lápiz*."
+      },
+      {
+       "id": "s.5",
+       "lv": "i ir u šalia a, e, o → vienas skiemuo; *día*, *río* → du skiemenys."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

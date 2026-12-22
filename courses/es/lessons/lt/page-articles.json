@@ -1,0 +1,470 @@
+{
+ "id": "pageArticles",
+ "title": "Artikeliai",
+ "subtitle": "el, la, los, las, un, una",
+ "intro": "Ispanų artikelis ne visada atitinka lietuviško žodžio giminę. Todėl daiktavardžius geriausia mokytis kartu su artikeliu.",
+ "sections": [
+  {
+   "key": "piemeri",
+   "title": "Artikelių pavyzdžiai",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a1.1",
+       "es": "la mesa",
+       "lv": "stalas"
+      },
+      {
+       "id": "a1.2",
+       "es": "la puerta",
+       "lv": "durys"
+      },
+      {
+       "id": "a1.3",
+       "es": "el cuchillo",
+       "lv": "peilis"
+      },
+      {
+       "id": "a1.4",
+       "es": "la niña",
+       "lv": "mergaitė"
+      }
+     ]
+    },
+    {
+     "title": "Artikelių formos",
+     "items": [
+      {
+       "id": "a2.0",
+       "lv": "Ispanų kalbos daiktavardžiai yra tik dviejų giminių: vyriškosios ir moteriškosios."
+      },
+      {
+       "id": "a2.1",
+       "es": "el libro — los libros",
+       "lv": "vyriškoji giminė: knyga — knygos"
+      },
+      {
+       "id": "a2.2",
+       "es": "la casa — las casas",
+       "lv": "moteriškoji giminė: namas — namai"
+      },
+      {
+       "id": "a2.3",
+       "es": "un libro — unos libros",
+       "lv": "(kažkokia) knyga — kelios knygos"
+      },
+      {
+       "id": "a2.4",
+       "es": "una casa — unas casas",
+       "lv": "(kažkoks) namas — keli namai"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "el",
+   "title": "Dažnai EL",
+   "intro": "Su EL dažnai vartojami vyriškosios lyties asmenys, dienos, mėnesiai, dauguma metų laikų ir žodžiai su tam tikromis galūnėmis.",
+   "groups": [
+    {
+     "title": "Taisyklės",
+     "items": [
+      {
+       "id": "b1.1",
+       "rule": "-o",
+       "es": "el libro, el perro",
+       "lv": "dažnai EL, bet ne visada"
+      },
+      {
+       "id": "b1.2",
+       "rule": "-or",
+       "es": "el color, el amor",
+       "lv": ""
+      },
+      {
+       "id": "b1.3",
+       "rule": "-aje",
+       "es": "el viaje, el mensaje",
+       "lv": ""
+      },
+      {
+       "id": "b1.4",
+       "rule": "vyriškosios lyties asmenys",
+       "es": "el hombre, el padre",
+       "lv": ""
+      },
+      {
+       "id": "b1.5",
+       "rule": "vyrų profesijos",
+       "es": "el profesor, el médico",
+       "lv": ""
+      },
+      {
+       "id": "b1.6",
+       "rule": "automobilių markės",
+       "es": "el BMW, el Mercedes",
+       "lv": "nes *el coche* — automobilis"
+      },
+      {
+       "id": "b1.7",
+       "rule": "dienos",
+       "es": "el lunes, el martes",
+       "lv": ""
+      },
+      {
+       "id": "b1.8",
+       "rule": "mėnesiai",
+       "es": "(el) agosto, (el) diciembre",
+       "lv": "sakinyje paprastai be artikelio: *en agosto* — rugpjūtį"
+      },
+      {
+       "id": "b1.9",
+       "rule": "metų laikai",
+       "es": "el verano, el invierno",
+       "lv": "bet *la primavera* — pavasaris"
+      },
+      {
+       "id": "b1.10",
+       "rule": "spalvos kaip daiktavardžiai",
+       "es": "el rojo, el azul",
+       "lv": "raudona spalva, mėlyna spalva"
+      }
+     ]
+    },
+    {
+     "title": "Pavyzdžiai",
+     "items": [
+      {
+       "id": "b2.1",
+       "es": "el hombre",
+       "lv": "vyras"
+      },
+      {
+       "id": "b2.2",
+       "es": "el padre",
+       "lv": "tėvas"
+      },
+      {
+       "id": "b2.3",
+       "es": "el lunes",
+       "lv": "pirmadienis"
+      },
+      {
+       "id": "b2.4",
+       "es": "el verano",
+       "lv": "vasara"
+      },
+      {
+       "id": "b2.5",
+       "es": "el profesor",
+       "lv": "mokytojas"
+      },
+      {
+       "id": "b2.6",
+       "es": "el ordenador",
+       "lv": "kompiuteris"
+      },
+      {
+       "id": "b2.7",
+       "es": "el libro",
+       "lv": "knyga"
+      },
+      {
+       "id": "b2.8",
+       "es": "el viaje",
+       "lv": "kelionė"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "la",
+   "title": "Dažnai LA",
+   "intro": "Su LA dažnai vartojami moteriškosios lyties asmenys ir žodžiai su galūnėmis -a, -ción, -sión, -dad, -tad, -tud, -umbre.",
+   "groups": [
+    {
+     "title": "Taisyklės",
+     "items": [
+      {
+       "id": "c1.1",
+       "rule": "-a",
+       "es": "la casa, la mesa",
+       "lv": "dažnai LA, bet ne visada"
+      },
+      {
+       "id": "c1.2",
+       "rule": "-ción",
+       "es": "la canción, la estación",
+       "lv": ""
+      },
+      {
+       "id": "c1.3",
+       "rule": "-sión",
+       "es": "la televisión",
+       "lv": ""
+      },
+      {
+       "id": "c1.4",
+       "rule": "-dad",
+       "es": "la ciudad, la universidad",
+       "lv": ""
+      },
+      {
+       "id": "c1.5",
+       "rule": "-tad",
+       "es": "la libertad",
+       "lv": ""
+      },
+      {
+       "id": "c1.6",
+       "rule": "-tud",
+       "es": "la juventud",
+       "lv": ""
+      },
+      {
+       "id": "c1.7",
+       "rule": "-umbre",
+       "es": "la costumbre",
+       "lv": ""
+      },
+      {
+       "id": "c1.8",
+       "rule": "moteriškosios lyties asmenys",
+       "es": "la mujer, la madre",
+       "lv": ""
+      },
+      {
+       "id": "c1.9",
+       "rule": "moterų profesijos",
+       "es": "la profesora, la médica",
+       "lv": ""
+      },
+      {
+       "id": "c1.10",
+       "rule": "motociklų markės",
+       "es": "la Harley-Davidson, la Yamaha",
+       "lv": "nes *la moto* — motociklas"
+      },
+      {
+       "id": "c1.11",
+       "rule": "raidės",
+       "es": "la a, la be",
+       "lv": "raidė a, raidė b"
+      }
+     ]
+    },
+    {
+     "title": "Pavyzdžiai",
+     "items": [
+      {
+       "id": "c2.1",
+       "es": "la mujer",
+       "lv": "moteris"
+      },
+      {
+       "id": "c2.2",
+       "es": "la madre",
+       "lv": "motina"
+      },
+      {
+       "id": "c2.3",
+       "es": "la casa",
+       "lv": "namas"
+      },
+      {
+       "id": "c2.4",
+       "es": "la canción",
+       "lv": "daina"
+      },
+      {
+       "id": "c2.5",
+       "es": "la ciudad",
+       "lv": "miestas"
+      },
+      {
+       "id": "c2.6",
+       "es": "la universidad",
+       "lv": "universitetas"
+      },
+      {
+       "id": "c2.7",
+       "es": "la libertad",
+       "lv": "laisvė"
+      },
+      {
+       "id": "c2.8",
+       "es": "la televisión",
+       "lv": "televizija"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "dsk",
+   "title": "Daugiskaitoje LOS ir LAS",
+   "intro": "Daugiskaitoje *el* virsta *los*, *la* — *las*. Jei grupėje yra ir vyrų, ir moterų, sakoma *los*.",
+   "groups": [
+    {
+     "title": "Taisyklės",
+     "items": [
+      {
+       "id": "d1.1",
+       "rule": "balsis + s",
+       "es": "la mesa → las mesas",
+       "lv": "stalas → stalai"
+      },
+      {
+       "id": "d1.2",
+       "rule": "priebalsis + es",
+       "es": "el color → los colores",
+       "lv": "spalva → spalvos"
+      },
+      {
+       "id": "d1.3",
+       "rule": "z virsta c",
+       "es": "el lápiz → los lápices",
+       "lv": "pieštukas → pieštukai"
+      },
+      {
+       "id": "d1.4",
+       "rule": "-ción: ženklas dingsta",
+       "es": "la canción → las canciones",
+       "lv": "daina → dainos"
+      },
+      {
+       "id": "d1.5",
+       "rule": "nesikeičia",
+       "es": "el lunes → los lunes",
+       "lv": "pirmadienis → pirmadieniai"
+      }
+     ]
+    },
+    {
+     "title": "Pavyzdžiai",
+     "items": [
+      {
+       "id": "d2.1",
+       "es": "los padres",
+       "lv": "tėvai (tėvas ir motina)"
+      },
+      {
+       "id": "d2.2",
+       "es": "los niños",
+       "lv": "vaikai (taip pat berniukai ir mergaitės kartu)"
+      },
+      {
+       "id": "d2.3",
+       "es": "las niñas",
+       "lv": "mergaitės"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "agua",
+   "title": "Kodėl *el agua*?",
+   "intro": "Žodis *agua* (vanduo) yra moteriškosios giminės. Jei toks žodis prasideda kirčiuotu a arba ha, vienaskaitoje prieš pat jį vietoj *la* sakoma *el*, o vietoj *una* paprastai sakoma *un*. Būdvardis lieka moteriškosios giminės.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e1.1",
+       "es": "el agua fría — las aguas",
+       "lv": "šaltas vanduo — vandenys"
+      },
+      {
+       "id": "e1.2",
+       "es": "el águila — un águila — las águilas",
+       "lv": "erelis — (kažkoks) erelis — ereliai"
+      },
+      {
+       "id": "e1.3",
+       "es": "el hambre",
+       "lv": "alkis"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "iznemumi",
+   "title": "Svarbios išimtys / reikia išmokti su artikeliu",
+   "intro": "Kai kurių žodžių artikelio negalima patikimai nustatyti pagal galūnę ar lietuviško žodžio giminę. Juos geriausia mokytis kartu su artikeliu.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "f1.1",
+       "es": "el día",
+       "lv": "diena"
+      },
+      {
+       "id": "f1.2",
+       "es": "el problema",
+       "lv": "problema"
+      },
+      {
+       "id": "f1.3",
+       "es": "el mapa",
+       "lv": "žemėlapis"
+      },
+      {
+       "id": "f1.4",
+       "es": "el idioma",
+       "lv": "kalba"
+      },
+      {
+       "id": "f1.5",
+       "es": "el sofá",
+       "lv": "sofa"
+      },
+      {
+       "id": "f1.6",
+       "es": "la mano",
+       "lv": "ranka, plaštaka"
+      },
+      {
+       "id": "f1.7",
+       "es": "la foto",
+       "lv": "nuotrauka"
+      },
+      {
+       "id": "f1.8",
+       "es": "la flor",
+       "lv": "gėlė"
+      },
+      {
+       "id": "f1.9",
+       "es": "la noche",
+       "lv": "naktis"
+      },
+      {
+       "id": "f1.10",
+       "es": "la leche",
+       "lv": "pienas"
+      },
+      {
+       "id": "f1.11",
+       "es": "el coche",
+       "lv": "automobilis"
+      },
+      {
+       "id": "f1.12",
+       "es": "la sartén",
+       "lv": "keptuvė"
+      },
+      {
+       "id": "f1.13",
+       "lv": "Galūnės ir žodžių grupės padeda atspėti artikelį, bet tai nėra 100 % patikima taisyklė. Jei abejoji, mokykis žodžio kartu su artikeliu."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

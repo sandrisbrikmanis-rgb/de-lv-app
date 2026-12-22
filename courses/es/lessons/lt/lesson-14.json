@@ -1,0 +1,549 @@
+{
+ "id": "lesson14",
+ "title": "14 pamoka",
+ "subtitle": "tener que, querer, gustar",
+ "intro": "Keturioliktoji pamoka: tener que (turėti ką daryti, reikėti), querer (norėti) ir gustar (patikti, būti skaniam).",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekstas / Skaitymas",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo tengo que estudiar porque quiero avanzar.",
+       "lv": "Aš turiu mokytis, nes noriu daryti pažangą."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú tienes que estudiar porque quieres avanzar.",
+       "lv": "Tu turi mokytis, nes nori daryti pažangą."
+      },
+      {
+       "id": "d.3",
+       "es": "Él tiene que estudiar porque quiere avanzar.",
+       "lv": "Jis turi mokytis, nes nori daryti pažangą."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella tiene que estudiar porque quiere avanzar.",
+       "lv": "Ji turi mokytis, nes nori daryti pažangą."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño tiene que estudiar porque quiere avanzar.",
+       "lv": "Vaikas turi mokytis, nes nori daryti pažangą."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros tenemos que estudiar porque queremos avanzar.",
+       "lv": "Mes turime mokytis, nes norime daryti pažangą."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros tenéis que estudiar porque queréis avanzar.",
+       "lv": "Jūs turite mokytis, nes norite daryti pažangą."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos tienen que estudiar porque quieren avanzar.",
+       "lv": "Jie turi mokytis, nes nori daryti pažangą."
+      },
+      {
+       "id": "d.9",
+       "es": "Yo no quiero comer la sopa porque no me gusta.",
+       "lv": "Aš nenoriu valgyti sriubos, nes ji man neskani."
+      },
+      {
+       "id": "d.10",
+       "es": "Tú no quieres comer la sopa porque no te gusta.",
+       "lv": "Tu nenori valgyti sriubos, nes ji tau neskani."
+      },
+      {
+       "id": "d.11",
+       "es": "Él no quiere comer la sopa porque no le gusta.",
+       "lv": "Jis nenori valgyti sriubos, nes ji jam neskani."
+      },
+      {
+       "id": "d.12",
+       "es": "Ella no quiere comer la sopa porque no le gusta.",
+       "lv": "Ji nenori valgyti sriubos, nes sriuba jai neskani."
+      },
+      {
+       "id": "d.13",
+       "es": "El niño no quiere comer la sopa porque no le gusta.",
+       "lv": "Vaikas nenori valgyti sriubos, nes ji jam neskani."
+      },
+      {
+       "id": "d.14",
+       "es": "Nosotros no queremos comer la sopa porque no nos gusta.",
+       "lv": "Mes nenorime valgyti sriubos, nes ji mums neskani."
+      },
+      {
+       "id": "d.15",
+       "es": "Vosotros no queréis comer la sopa porque no os gusta.",
+       "lv": "Jūs nenorite valgyti sriubos, nes ji jums neskani."
+      },
+      {
+       "id": "d.16",
+       "es": "Ellos no quieren comer la sopa porque no les gusta.",
+       "lv": "Jie nenori valgyti sriubos, nes ji jiems neskani."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Žodžiai",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "tener que",
+       "lv": "turėti (ką daryti), reikėti",
+       "ipa": "teNER ke"
+      },
+      {
+       "id": "v.2",
+       "es": "yo tengo que",
+       "lv": "aš turiu, man reikia"
+      },
+      {
+       "id": "v.3",
+       "es": "tú tienes que",
+       "lv": "tu turi, tau reikia"
+      },
+      {
+       "id": "v.4",
+       "es": "él tiene que",
+       "lv": "jis turi, jam reikia"
+      },
+      {
+       "id": "v.5",
+       "es": "ella tiene que",
+       "lv": "ji turi, jai reikia"
+      },
+      {
+       "id": "v.6",
+       "es": "nosotros tenemos que",
+       "lv": "mes turime, mums reikia"
+      },
+      {
+       "id": "v.7",
+       "es": "vosotros tenéis que",
+       "lv": "jūs turite, jums reikia"
+      },
+      {
+       "id": "v.8",
+       "es": "ellos tienen que",
+       "lv": "jie turi, jiems reikia"
+      },
+      {
+       "id": "v.9",
+       "es": "estudiar",
+       "lv": "mokytis",
+       "ipa": "estuDJAR"
+      },
+      {
+       "id": "v.10",
+       "es": "avanzar",
+       "lv": "daryti pažangą",
+       "ipa": "abanTHAR"
+      },
+      {
+       "id": "v.11",
+       "es": "querer",
+       "lv": "norėti",
+       "ipa": "keRER"
+      },
+      {
+       "id": "v.12",
+       "es": "yo quiero",
+       "lv": "aš noriu"
+      },
+      {
+       "id": "v.13",
+       "es": "tú quieres",
+       "lv": "tu nori"
+      },
+      {
+       "id": "v.14",
+       "es": "él quiere",
+       "lv": "jis nori"
+      },
+      {
+       "id": "v.15",
+       "es": "ella quiere",
+       "lv": "ji nori"
+      },
+      {
+       "id": "v.16",
+       "es": "nosotros queremos",
+       "lv": "mes norime"
+      },
+      {
+       "id": "v.17",
+       "es": "vosotros queréis",
+       "lv": "jūs norite"
+      },
+      {
+       "id": "v.18",
+       "es": "ellos quieren",
+       "lv": "jie / jos nori"
+      },
+      {
+       "id": "v.19",
+       "es": "gustar",
+       "lv": "patikti, būti skaniam",
+       "ipa": "gusTAR"
+      },
+      {
+       "id": "v.20",
+       "es": "me gusta",
+       "lv": "man patinka, man skanu",
+       "ipa": "me GUSta"
+      },
+      {
+       "id": "v.21",
+       "es": "no me gusta",
+       "lv": "man nepatinka, man neskanu",
+       "ipa": "no me GUSta"
+      },
+      {
+       "id": "v.22",
+       "es": "la sopa",
+       "lv": "sriuba",
+       "ipa": "la SOpa"
+      },
+      {
+       "id": "v.23",
+       "es": "comer",
+       "lv": "valgyti",
+       "ipa": "koMER"
+      },
+      {
+       "id": "v.24",
+       "es": "me",
+       "lv": "man",
+       "ipa": "me"
+      },
+      {
+       "id": "v.25",
+       "es": "te",
+       "lv": "tau",
+       "ipa": "te"
+      },
+      {
+       "id": "v.26",
+       "es": "le",
+       "lv": "jam, jai",
+       "ipa": "le"
+      },
+      {
+       "id": "v.27",
+       "es": "nos",
+       "lv": "mums",
+       "ipa": "nos"
+      },
+      {
+       "id": "v.28",
+       "es": "os",
+       "lv": "jums",
+       "ipa": "os"
+      },
+      {
+       "id": "v.29",
+       "es": "les",
+       "lv": "jiems, joms",
+       "ipa": "les"
+      },
+      {
+       "id": "v.30",
+       "es": "porque",
+       "lv": "nes",
+       "ipa": "PORke"
+      },
+      {
+       "id": "v.31",
+       "es": "hoy",
+       "lv": "šiandien",
+       "ipa": "oi"
+      },
+      {
+       "id": "v.32",
+       "es": "comprar",
+       "lv": "pirkti",
+       "ipa": "komPRAR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "*tener que* — turėti ką daryti",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "*tener que* + veiksmažodžio bendratis reiškia „turėti ką daryti“, „reikėti“. Lietuviškai sakome panašiai: „aš turiu mokytis“, „tu turi rašyti“ — ispaniškai: *tengo que estudiar*, *tienes que escribir*."
+      },
+      {
+       "id": "g1.1",
+       "es": "yo tengo que estudiar",
+       "lv": "aš turiu mokytis"
+      },
+      {
+       "id": "g1.2",
+       "es": "tú tienes que estudiar",
+       "lv": "tu turi mokytis"
+      },
+      {
+       "id": "g1.3",
+       "es": "él / ella tiene que estudiar",
+       "lv": "jis / ji turi mokytis"
+      },
+      {
+       "id": "g1.4",
+       "es": "nosotros tenemos que estudiar",
+       "lv": "mes turime mokytis"
+      },
+      {
+       "id": "g1.5",
+       "es": "vosotros tenéis que estudiar",
+       "lv": "jūs turite mokytis"
+      },
+      {
+       "id": "g1.6",
+       "es": "ellos / ellas tienen que estudiar",
+       "lv": "jie / jos turi mokytis"
+      }
+     ],
+     "id": "g-tq"
+    },
+    {
+     "title": "*querer* — norėti",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Kirčiuotame skiemenyje vietoj e yra ie, taip pat kaip *cerrar*."
+      },
+      {
+       "id": "g2.1",
+       "es": "yo quiero",
+       "lv": "aš noriu"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú quieres",
+       "lv": "tu nori"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella quiere",
+       "lv": "jis / ji nori"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros queremos",
+       "lv": "mes norime"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros queréis",
+       "lv": "jūs norite"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas quieren",
+       "lv": "jie / jos nori"
+      }
+     ],
+     "id": "g-querer"
+    },
+    {
+     "title": "*gustar* — patikti, būti skaniam",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "*gustar* vartojamas taip pat kaip lietuvių „patikti“: tas, kam patinka, yra *me, te, le, nos, os, les* (man, tau, jam ...), o tai, kas patinka, yra veiksnys."
+      },
+      {
+       "id": "g3.2",
+       "es": "Me gusta la sopa.",
+       "lv": "Man patinka sriuba."
+      },
+      {
+       "id": "g3.3",
+       "es": "No le gusta la sopa.",
+       "lv": "Jam nepatinka sriuba."
+      },
+      {
+       "id": "g3.4",
+       "es": "Nos gustan las flores.",
+       "lv": "Mums patinka gėlės."
+      },
+      {
+       "id": "g3.5",
+       "lv": "Jei tai, kas patinka, yra daugiskaita, sakoma *gustan*."
+      }
+     ],
+     "id": "g-gustar"
+    },
+    {
+     "title": "Svarbu",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Lietuviškai galima sakyti „turiu mokytis“ arba „man reikia mokytis“, „tu turi rašyti“ arba „tau reikia rašyti“. Ispaniškai tokiuose sakiniuose vartojama *tener que*."
+      },
+      {
+       "id": "g4.2",
+       "es": "Tengo que estudiar.",
+       "lv": "Aš turiu mokytis."
+      },
+      {
+       "id": "g4.3",
+       "es": "Tienes que escribir la carta.",
+       "lv": "Tu turi parašyti laišką."
+      },
+      {
+       "id": "g4.4",
+       "es": "Tiene que venir hoy.",
+       "lv": "Jis šiandien turi ateiti."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Tarimas",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Raidės qu tariamos kaip k: *querer* (keRER), *quiero* (KJEro)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Raidė g prieš a, o ir u skamba kaip lietuvių g: *gusta* (GUSta)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Raidė z Ispanijoje tariama kaip th: *avanzar* (abanTHAR)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Raidė h netariama, o oy skamba kaip oi: *hoy* (oi)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Išversk",
+   "intro": "Pasakyk ispaniškai. Paskui kortelėje pamatysi atsakymą.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kas nori stropiai mokytis?",
+       "es": "¿Quién quiere estudiar con aplicación?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Visi mokiniai nori stropiai mokytis.",
+       "es": "Todos los alumnos quieren estudiar con aplicación."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kas šiandien turi ateiti?",
+       "es": "¿Quién tiene que venir hoy?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Aš šiandien turiu ateiti.",
+       "es": "Tengo que venir hoy.",
+       "also": [
+        "Hoy tengo que venir."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Tu turi parašyti laišką.",
+       "es": "Tienes que escribir la carta."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Kas turi stropiai mokytis?",
+       "es": "¿Quién tiene que estudiar con aplicación?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Mokiniai turi stropiai mokytis.",
+       "es": "Los alumnos tienen que estudiar con aplicación."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Aš nenoriu valgyti sriubos, nes ji man neskani.",
+       "es": "No quiero comer la sopa porque no me gusta."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Kas nori valgyti sriubą?",
+       "es": "¿Quién quiere comer la sopa?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Izabelė nori valgyti sriubą.",
+       "es": "Isabel quiere comer la sopa."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kas turi perskaityti knygą?",
+       "es": "¿Quién tiene que leer el libro?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Brolis turi perskaityti knygą.",
+       "es": "El hermano tiene que leer el libro."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Aš nenoriu dainuoti.",
+       "es": "No quiero cantar."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Tėvas turi nupirkti stalą.",
+       "es": "El padre tiene que comprar una mesa."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

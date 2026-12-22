@@ -1,0 +1,750 @@
+{
+ "id": "lesson15",
+ "title": "15 pamoka",
+ "subtitle": "deber, poder, comer, vaisiai",
+ "intro": "Penkioliktoji pamoka: deber (privalėti, pareiga), poder (būti galima), comer (valgyti) ir vaisių pavadinimai.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekstas / Skaitymas",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo no debo coger el cuchillo porque no puedo pelar la manzana.",
+       "lv": "Man nereikėtų imti peilio, nes man negalima lupti obuolio."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú no debes coger el cuchillo porque no puedes pelar la manzana.",
+       "lv": "Tau nereikėtų imti peilio, nes tau negalima lupti obuolio."
+      },
+      {
+       "id": "d.3",
+       "es": "Él no debe coger el cuchillo porque no puede pelar la manzana.",
+       "lv": "Jam nereikėtų imti peilio, nes jam negalima lupti obuolio."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella no debe coger el cuchillo porque no puede pelar la manzana.",
+       "lv": "Jai nereikėtų imti peilio, nes jai negalima lupti obuolio."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño no debe coger el cuchillo porque no puede pelar la manzana.",
+       "lv": "Vaikui nereikėtų imti peilio, nes jam negalima lupti obuolio."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros no debemos coger el cuchillo porque no podemos pelar la manzana.",
+       "lv": "Mums nereikėtų imti peilio, nes mums negalima lupti obuolio."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros no debéis coger el cuchillo porque no podéis pelar la manzana.",
+       "lv": "Jums nereikėtų imti peilio, nes jums negalima lupti obuolio."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos no deben coger el cuchillo porque no pueden pelar la manzana.",
+       "lv": "Jiems nereikėtų imti peilio, nes jiems negalima lupti obuolio."
+      },
+      {
+       "id": "d.9",
+       "es": "Federico, ¿ves las manzanas allí?",
+       "lv": "Federikai, ar matai ten obuolius?"
+      },
+      {
+       "id": "d.10",
+       "es": "¿Puedo coger un cuchillo?",
+       "lv": "Ar man galima paimti peilį?"
+      },
+      {
+       "id": "d.11",
+       "es": "Sí, ¡coge un cuchillo!",
+       "lv": "Taip, imk peilį!"
+      },
+      {
+       "id": "d.12",
+       "es": "¿Qué hace el niño?",
+       "lv": "Ką daro berniukas?"
+      },
+      {
+       "id": "d.13",
+       "es": "Coge un cuchillo.",
+       "lv": "Jis ima peilį."
+      },
+      {
+       "id": "d.14",
+       "es": "¿Puede Luis pelar una manzana?",
+       "lv": "Ar Luisui galima nulupti obuolį?"
+      },
+      {
+       "id": "d.15",
+       "es": "Sí, puede pelar una manzana.",
+       "lv": "Taip, jam galima nulupti obuolį."
+      },
+      {
+       "id": "d.16",
+       "es": "¿Pueden Carmen y Roberto también pelar una manzana y partirla por la mitad?",
+       "lv": "Ar Karmen ir Robertui taip pat galima nulupti obuolį ir perpjauti jį pusiau?"
+      },
+      {
+       "id": "d.17",
+       "es": "Sí, pueden pelar la manzana y partirla por la mitad.",
+       "lv": "Taip, jiems galima nulupti obuolį ir perpjauti jį pusiau."
+      },
+      {
+       "id": "d.18",
+       "es": "¿Qué les gusta comer a los niños?",
+       "lv": "Ką vaikai mielai valgo?"
+      },
+      {
+       "id": "d.19",
+       "es": "A los niños les gusta comer manzanas, peras, ciruelas y cerezas.",
+       "lv": "Vaikai mielai valgo obuolius, kriaušes, slyvas ir vyšnias."
+      },
+      {
+       "id": "d.20",
+       "es": "¡Come la manzana!",
+       "lv": "Valgyk obuolį!"
+      },
+      {
+       "id": "d.21",
+       "es": "¿Qué hace Lucía?",
+       "lv": "Ką daro Lusija?"
+      },
+      {
+       "id": "d.22",
+       "es": "Come la manzana.",
+       "lv": "Ji valgo obuolį."
+      },
+      {
+       "id": "d.23",
+       "es": "Señora García, ¡coma usted también una manzana!",
+       "lv": "Ponia Garsija, valgykite ir Jūs obuolį!"
+      },
+      {
+       "id": "d.24",
+       "es": "Mamá, ¿podemos comer estas peras?",
+       "lv": "Mama, ar mums galima valgyti šias kriaušes?"
+      },
+      {
+       "id": "d.25",
+       "es": "No, niños, no debéis comer estas peras; no están maduras, están verdes.",
+       "lv": "Ne, vaikai, šių kriaušių jums nereikėtų valgyti; jos neprinokusios, jos žalios."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Žodžiai",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "deber",
+       "lv": "privalėti; reikėti (pareiga)",
+       "ipa": "deBER"
+      },
+      {
+       "id": "v.2",
+       "es": "yo debo",
+       "lv": "aš turiu, man reikia"
+      },
+      {
+       "id": "v.3",
+       "es": "tú debes",
+       "lv": "tu turi, tau reikia"
+      },
+      {
+       "id": "v.4",
+       "es": "él debe",
+       "lv": "jis turi, jam reikia"
+      },
+      {
+       "id": "v.5",
+       "es": "ella debe",
+       "lv": "ji turi, jai reikia"
+      },
+      {
+       "id": "v.6",
+       "es": "nosotros debemos",
+       "lv": "mes turime, mums reikia"
+      },
+      {
+       "id": "v.7",
+       "es": "vosotros debéis",
+       "lv": "jūs turite, jums reikia"
+      },
+      {
+       "id": "v.8",
+       "es": "ellos deben",
+       "lv": "jie / jos privalo"
+      },
+      {
+       "id": "v.9",
+       "es": "poder",
+       "lv": "būti galima, turėti leidimą (taip pat: galėti)",
+       "ipa": "poDER"
+      },
+      {
+       "id": "v.10",
+       "es": "yo puedo",
+       "lv": "man galima"
+      },
+      {
+       "id": "v.11",
+       "es": "tú puedes",
+       "lv": "tau galima"
+      },
+      {
+       "id": "v.12",
+       "es": "él puede",
+       "lv": "jam galima"
+      },
+      {
+       "id": "v.13",
+       "es": "ella puede",
+       "lv": "jai galima"
+      },
+      {
+       "id": "v.14",
+       "es": "nosotros podemos",
+       "lv": "mums galima"
+      },
+      {
+       "id": "v.15",
+       "es": "vosotros podéis",
+       "lv": "jums galima"
+      },
+      {
+       "id": "v.16",
+       "es": "ellos pueden",
+       "lv": "jiems / joms galima"
+      },
+      {
+       "id": "v.17",
+       "es": "no",
+       "lv": "ne (prieš veiksmažodį)",
+       "ipa": "no"
+      },
+      {
+       "id": "v.18",
+       "es": "el cuchillo",
+       "lv": "peilis",
+       "ipa": "el kuČIjo"
+      },
+      {
+       "id": "v.19",
+       "es": "la manzana",
+       "lv": "obuolys",
+       "ipa": "la manTHAna"
+      },
+      {
+       "id": "v.20",
+       "es": "las manzanas",
+       "lv": "obuoliai",
+       "ipa": "las manTHAnas"
+      },
+      {
+       "id": "v.21",
+       "es": "pelar",
+       "lv": "lupti",
+       "ipa": "peLAR"
+      },
+      {
+       "id": "v.22",
+       "es": "partir por la mitad",
+       "lv": "perpjauti pusiau",
+       "ipa": "parTIR por la miTAD"
+      },
+      {
+       "id": "v.23",
+       "es": "la pera",
+       "lv": "kriaušė",
+       "ipa": "la PEra"
+      },
+      {
+       "id": "v.24",
+       "es": "las peras",
+       "lv": "kriaušės",
+       "ipa": "las PEras"
+      },
+      {
+       "id": "v.25",
+       "es": "la ciruela",
+       "lv": "slyva",
+       "ipa": "la thiRUEla"
+      },
+      {
+       "id": "v.26",
+       "es": "las ciruelas",
+       "lv": "slyvos",
+       "ipa": "las thiRUElas"
+      },
+      {
+       "id": "v.27",
+       "es": "la cereza",
+       "lv": "vyšnia",
+       "ipa": "la theREtha"
+      },
+      {
+       "id": "v.28",
+       "es": "las cerezas",
+       "lv": "vyšnios",
+       "ipa": "las theREthas"
+      },
+      {
+       "id": "v.29",
+       "es": "me gusta comer",
+       "lv": "aš mielai valgau",
+       "ipa": "me GUSta koMER"
+      },
+      {
+       "id": "v.30",
+       "es": "maduro, madura",
+       "lv": "prinokęs, prinokusi",
+       "ipa": "maDUro, maDUra"
+      },
+      {
+       "id": "v.31",
+       "es": "verde",
+       "lv": "neprinokęs, neprinokusi (taip pat: žalias, žalia)",
+       "ipa": "BERde"
+      },
+      {
+       "id": "v.32",
+       "es": "coger",
+       "lv": "imti",
+       "ipa": "koCHER"
+      },
+      {
+       "id": "v.33",
+       "es": "yo cojo",
+       "lv": "aš imu",
+       "ipa": "jo KOcho"
+      },
+      {
+       "id": "v.34",
+       "es": "tú coges",
+       "lv": "tu imi",
+       "ipa": "tu KOches"
+      },
+      {
+       "id": "v.35",
+       "es": "él coge",
+       "lv": "jis ima",
+       "ipa": "el KOche"
+      },
+      {
+       "id": "v.36",
+       "es": "comer",
+       "lv": "valgyti",
+       "ipa": "koMER"
+      },
+      {
+       "id": "v.37",
+       "es": "yo como",
+       "lv": "aš valgau"
+      },
+      {
+       "id": "v.38",
+       "es": "tú comes",
+       "lv": "tu valgai"
+      },
+      {
+       "id": "v.39",
+       "es": "él come",
+       "lv": "jis valgo"
+      },
+      {
+       "id": "v.40",
+       "es": "nosotros comemos",
+       "lv": "mes valgome"
+      },
+      {
+       "id": "v.41",
+       "es": "vosotros coméis",
+       "lv": "jūs valgote"
+      },
+      {
+       "id": "v.42",
+       "es": "ellos comen",
+       "lv": "jie / jos valgo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "*deber* — privalėti (pareiga)",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "*deber* + veiksmažodžio bendratis reiškia „privalėti“ arba „reikėti“ pareigos prasme: taip reikia daryti, nes taip dera arba to reikalauja kas nors kitas. Neigiant dažnai tinka vertimas „nereikėtų“."
+      }
+     ],
+     "id": "g-deber"
+    },
+    {
+     "title": "Palyginimas",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "tener que",
+       "lv": "turėti ką daryti iš būtinybės"
+      },
+      {
+       "id": "g2.2",
+       "es": "deber",
+       "lv": "privalėti, reikėti (pareiga)"
+      },
+      {
+       "id": "g2.3",
+       "es": "Tengo que estudiar.",
+       "lv": "Aš turiu mokytis, nes tai būtina."
+      },
+      {
+       "id": "g2.4",
+       "es": "Debo estudiar.",
+       "lv": "Aš privalau mokytis, nes tai mano pareiga."
+      }
+     ],
+     "id": "g-salid"
+    },
+    {
+     "title": "*deber* formos",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "*deber* yra paprastas veiksmažodis su galūne -er, toks kaip *comer*."
+      },
+      {
+       "id": "g3.1",
+       "es": "yo debo",
+       "lv": "aš privalau"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú debes",
+       "lv": "tu privalai"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella debe",
+       "lv": "jis / ji privalo"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros debemos",
+       "lv": "mes privalome"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros debéis",
+       "lv": "jūs privalote"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas deben",
+       "lv": "jie / jos privalo"
+      }
+     ],
+     "id": "g-deberf"
+    },
+    {
+     "title": "*poder* — būti galima",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "*poder* jau pažįstamas iš 10 pamokos kaip „galėti“. Ispaniškai tas pats žodis reiškia ir „būti galima, turėti leidimą“: *¿Puedo comer?* — Ar man galima valgyti? Kirčiuotame skiemenyje vietoj o yra ue, bet formose *nosotros* ir *vosotros* lieka o."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo puedo",
+       "lv": "man galima"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú puedes",
+       "lv": "tau galima"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella puede",
+       "lv": "jam / jai galima"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros podemos",
+       "lv": "mums galima"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros podéis",
+       "lv": "jums galima"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas pueden",
+       "lv": "jiems / joms galima"
+      }
+     ],
+     "id": "g-poder"
+    },
+    {
+     "title": "*comer* — valgyti",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "*comer* asmenuojamas taip."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo como",
+       "lv": "aš valgau"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú comes",
+       "lv": "tu valgai"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella come",
+       "lv": "jis / ji valgo"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros comemos",
+       "lv": "mes valgome"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros coméis",
+       "lv": "jūs valgote"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas comen",
+       "lv": "jie / jos valgo"
+      }
+     ],
+     "id": "g-comer"
+    },
+    {
+     "title": "Mielai",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Vietoj žodžio „mielai“ ispaniškai sakoma *me gusta* + veiksmažodžio bendratis (kaip 14 pamokoje)."
+      },
+      {
+       "id": "g6.2",
+       "es": "Me gusta comer cerezas.",
+       "lv": "Aš mielai valgau vyšnias."
+      },
+      {
+       "id": "g6.3",
+       "es": "A los niños les gusta comer peras.",
+       "lv": "Vaikai mielai valgo kriaušes."
+      }
+     ],
+     "id": "g-gusta"
+    },
+    {
+     "title": "*partir por la mitad*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "„Perpjauti pusiau“ ispaniškai yra *partir por la mitad*. Jei obuolys dar kartą neįvardijamas, prie bendraties pridedama *la* (jį): *partirla* — perpjauti jį."
+      },
+      {
+       "id": "g7.2",
+       "es": "Parto la manzana por la mitad.",
+       "lv": "Aš perpjaunu obuolį pusiau."
+      },
+      {
+       "id": "g7.3",
+       "es": "Puedo partirla por la mitad.",
+       "lv": "Man galima jį perpjauti pusiau."
+      }
+     ],
+     "id": "g-partir"
+    },
+    {
+     "title": "Prinokęs — *estar maduro*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Prinokęs ar neprinokęs yra būsena, kuri keičiasi, todėl vartojamas *estar* (kaip 10 pamokoje)."
+      },
+      {
+       "id": "g8.2",
+       "es": "La pera está madura.",
+       "lv": "Kriaušė yra prinokusi."
+      },
+      {
+       "id": "g8.3",
+       "es": "Las peras están verdes.",
+       "lv": "Kriaušės yra neprinokusios."
+      }
+     ],
+     "id": "g-maduro"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Tarimas",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Ispanų ch skamba kaip lietuvių č: *cuchillo* (kuČIjo)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Raidės ll tariamos kaip j: *cuchillo* (kuČIjo)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Raidė c prieš e ir i bei raidė z Ispanijoje tariamos kaip th: *cereza* (theREtha), *ciruela* (thiRUEla), *manzana* (manTHAna)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Raidė v tariama kaip b: *verde* (BERde)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Raidė g prieš e ir i skamba kaip ch: *coges* (KOches)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Išversk",
+   "intro": "Pasakyk ispaniškai. Paskui kortelėje pamatysi atsakymą.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kas sveikas, kam galima dirbti?",
+       "es": "¿Quién está sano, quién puede trabajar?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Pedras sveikas, jam galima dirbti.",
+       "es": "Pedro está sano, puede trabajar."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Ar seneliui galima dirbti?",
+       "es": "¿Puede trabajar el abuelo?",
+       "also": [
+        "¿El abuelo puede trabajar?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Ne, seneliui negalima dirbti, nes jis serga.",
+       "es": "No, el abuelo no puede trabajar porque está enfermo."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Mama, ar man galima valgyti slyvas?",
+       "es": "Mamá, ¿puedo comer las ciruelas?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Ne, slyvų tau nereikėtų valgyti, jos neprinokusios.",
+       "es": "No, no debes comer las ciruelas, están verdes."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Ar tu valgai obuolį, ar kriaušę?",
+       "es": "¿Comes una manzana o una pera?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Aš valgau kriaušę.",
+       "es": "Como una pera."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Kokio skonio kriaušė?",
+       "es": "¿Qué tal está la pera?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Kriaušė labai skani.",
+       "es": "La pera está muy buena."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kas turi mokytis?",
+       "es": "¿Quién tiene que estudiar?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Mokinys turi mokytis.",
+       "es": "El alumno tiene que estudiar."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Ar jis nori daryti pažangą?",
+       "es": "¿Quiere avanzar?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Taip, jis nori daryti pažangą.",
+       "es": "Sí, quiere avanzar."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Ar vaikui galima imti peilį?",
+       "es": "¿Puede coger el cuchillo el niño?",
+       "also": [
+        "¿El niño puede coger el cuchillo?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Vaikui nereikėtų imti peilio, nes peilis aštrus.",
+       "es": "El niño no debe coger el cuchillo porque el cuchillo está afilado."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

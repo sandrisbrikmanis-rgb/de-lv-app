@@ -1,0 +1,509 @@
+{
+ "id": "lesson5",
+ "title": "5 pamoka",
+ "subtitle": "¿A quién?, a prieš žmones, estar sentado ir moteriškoji giminė",
+ "intro": "Penktoji pamoka: klausimas ¿a quién?, a prieš žmones, sėdėti ir moteriškoji giminė su -a.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogai / sakiniai",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Quién está sentado y pregunta? El profesor está sentado y pregunta.",
+       "lv": "Kas sėdi ir klausia? Mokytojas sėdi ir klausia."
+      },
+      {
+       "id": "d.2",
+       "es": "¿Quién está de pie y responde? El alumno está de pie y responde.",
+       "lv": "Kas stovi ir atsako? Mokinys stovi ir atsako."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Cómo responde el alumno? El alumno responde bien.",
+       "lv": "Kaip mokinys atsako? Mokinys atsako gerai."
+      },
+      {
+       "id": "d.4",
+       "es": "¿A quién elogia el profesor? El profesor elogia al alumno.",
+       "lv": "Ką giria mokytojas? Mokytojas giria mokinį."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Cómo es el alumno? El alumno es pequeño.",
+       "lv": "Koks yra mokinys? Mokinys yra mažas."
+      },
+      {
+       "id": "d.6",
+       "es": "¿El alumno es pequeño o grande? Es pequeño.",
+       "lv": "Mokinys mažas ar didelis? Jis mažas."
+      },
+      {
+       "id": "d.7",
+       "es": "¿A quién pregunta la profesora? La profesora pregunta a la alumna.",
+       "lv": "Ko klausia mokytoja? Mokytoja klausia mokinės."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Cómo responde la alumna? La alumna responde mal.",
+       "lv": "Kaip mokinė atsako? Mokinė atsako blogai."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Qué hace la profesora? Reprende a la alumna.",
+       "lv": "Ką daro mokytoja? Ji bara mokinę."
+      },
+      {
+       "id": "d.10",
+       "es": "La alumna no es pequeña, es grande.",
+       "lv": "Mokinė nėra maža, ji didelė."
+      },
+      {
+       "id": "d.11",
+       "es": "Un niño juega. El niño es obediente.",
+       "lv": "Vaikas žaidžia. Vaikas yra klusnus."
+      },
+      {
+       "id": "d.12",
+       "es": "La madre ama al niño. El padre elogia al niño.",
+       "lv": "Motina myli vaiką. Tėvas giria vaiką."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Žodžiai",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "estar sentado",
+       "lv": "sėdėti",
+       "ipa": "esTAR senTAdo"
+      },
+      {
+       "id": "v.2",
+       "es": "preguntar",
+       "lv": "klausti",
+       "ipa": "pregunTAR"
+      },
+      {
+       "id": "v.3",
+       "es": "el profesor",
+       "lv": "mokytojas",
+       "ipa": "el profeSOR"
+      },
+      {
+       "id": "v.4",
+       "es": "bien",
+       "lv": "gerai",
+       "ipa": "bjen"
+      },
+      {
+       "id": "v.5",
+       "es": "¿a quién?",
+       "lv": "ką? ko? kam? (apie žmogų)",
+       "ipa": "a kjen"
+      },
+      {
+       "id": "v.6",
+       "es": "elogiar",
+       "lv": "girti",
+       "ipa": "eloCHJAR"
+      },
+      {
+       "id": "v.7",
+       "es": "el alumno",
+       "lv": "mokinys",
+       "ipa": "el aLUMno"
+      },
+      {
+       "id": "v.8",
+       "es": "pequeño",
+       "lv": "mažas",
+       "ipa": "peKEnio"
+      },
+      {
+       "id": "v.9",
+       "es": "grande",
+       "lv": "didelis",
+       "ipa": "GRANde"
+      },
+      {
+       "id": "v.10",
+       "es": "la profesora",
+       "lv": "mokytoja",
+       "ipa": "la profeSOra"
+      },
+      {
+       "id": "v.11",
+       "es": "la alumna",
+       "lv": "mokinė",
+       "ipa": "la aLUMna"
+      },
+      {
+       "id": "v.12",
+       "es": "mal",
+       "lv": "blogai",
+       "ipa": "mal"
+      },
+      {
+       "id": "v.13",
+       "es": "reprender",
+       "lv": "barti",
+       "ipa": "rreprenDER"
+      },
+      {
+       "id": "v.14",
+       "es": "o",
+       "lv": "ar, arba",
+       "ipa": "o"
+      },
+      {
+       "id": "v.15",
+       "es": "el niño",
+       "lv": "vaikas",
+       "ipa": "el NInio"
+      },
+      {
+       "id": "v.16",
+       "es": "obediente",
+       "lv": "klusnus",
+       "ipa": "obeDJENte"
+      },
+      {
+       "id": "v.17",
+       "es": "la madre",
+       "lv": "motina",
+       "ipa": "la MAdre"
+      },
+      {
+       "id": "v.18",
+       "es": "amar",
+       "lv": "mylėti",
+       "ipa": "aMAR"
+      },
+      {
+       "id": "v.19",
+       "es": "el padre",
+       "lv": "tėvas",
+       "ipa": "el PAdre"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Tarimas",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Jei žodis baigiasi balsiu, n arba s, kirčiuojamas priešpaskutinis skiemuo: *alumno* (aLUMno), *pequeño* (peKEnio). Jei žodis baigiasi kitu priebalsiu, kirčiuojamas paskutinis skiemuo: *profesor* (profeSOR), *amar* (aMAR)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Jei kirtis yra kitur, rašomas kirčio ženklas: *quién*, *también*."
+      },
+      {
+       "id": "i.3",
+       "lv": "Raidė d tarp balsių skamba švelniai, beveik kaip th anglų kalbos žodyje „this“: *sentado* (senTAdo)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "1. Kas? Ką? Kam?",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Lietuvių kalboje veiksnys atsako į klausimą kas?, o papildinys — į klausimus ką?, ko? arba kam?."
+      },
+      {
+       "id": "g1.2",
+       "lv": "Ispaniškai apie žmones, kai klausiama veiksnio, sakoma *¿quién?*, kai papildinio — *¿a quién?*. Apie daiktus klausiama *¿qué?*."
+      },
+      {
+       "id": "g1.3",
+       "es": "¿Quién pregunta? — El profesor.",
+       "lv": "Kas klausia? — Mokytojas."
+      },
+      {
+       "id": "g1.4",
+       "es": "¿A quién elogia el profesor? — Al alumno.",
+       "lv": "Ką giria mokytojas? — Mokinį."
+      },
+      {
+       "id": "g1.5",
+       "es": "¿Qué coge el profesor? — Un libro.",
+       "lv": "Ką ima mokytojas? — Knygą."
+      }
+     ]
+    },
+    {
+     "title": "2. *a* prieš žmones",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Jei veiksmas nukreiptas į konkretų žmogų, prieš jį rašoma *a*. Prieš daiktus *a* nerašoma. *a* + *el* susilieja: *al*."
+      },
+      {
+       "id": "g2.2",
+       "es": "El padre elogia al niño.",
+       "lv": "Tėvas giria vaiką."
+      },
+      {
+       "id": "g2.3",
+       "es": "La madre ama a la niña.",
+       "lv": "Motina myli mergaitę."
+      },
+      {
+       "id": "g2.4",
+       "es": "El padre coge el libro.",
+       "lv": "Tėvas ima knygą."
+      }
+     ]
+    },
+    {
+     "title": "3. *estar sentado* — sėdėti",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "yo estoy sentado",
+       "lv": "aš sėdžiu"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú estás sentado",
+       "lv": "tu sėdi"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella está sentado / sentada",
+       "lv": "jis / ji sėdi"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros estamos sentados",
+       "lv": "mes sėdime"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros estáis sentados",
+       "lv": "jūs sėdite"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas están sentados / sentadas",
+       "lv": "jie / jos sėdi"
+      },
+      {
+       "id": "g3.7",
+       "lv": "Moteris sako: *estoy sentada*."
+      }
+     ],
+     "id": "g-sent"
+    },
+    {
+     "title": "4. *preguntar a*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Klausti ko nors (žmogaus): *preguntar a*. Ir čia prieš žmogų rašoma *a*."
+      },
+      {
+       "id": "g4.2",
+       "es": "¿A quién pregunta el profesor?",
+       "lv": "Ko klausia mokytojas?"
+      },
+      {
+       "id": "g4.3",
+       "es": "El profesor pregunta al alumno.",
+       "lv": "Mokytojas klausia mokinio."
+      }
+     ]
+    },
+    {
+     "title": "5. Moteriškoji giminė su -a",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Daugelio žodžių moteriškoji giminė sudaroma su -a."
+      },
+      {
+       "id": "g5.2",
+       "es": "el profesor → la profesora",
+       "lv": "mokytojas → mokytoja"
+      },
+      {
+       "id": "g5.3",
+       "es": "el alumno → la alumna",
+       "lv": "mokinys → mokinė"
+      },
+      {
+       "id": "g5.4",
+       "es": "el niño → la niña",
+       "lv": "berniukas → mergaitė"
+      }
+     ]
+    },
+    {
+     "title": "6. *bien* ir *bueno*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*bien* ir *mal* atsako į klausimą kaip?: *responde bien*. *bueno* ir *malo* atsako į klausimą koks?: *un alumno bueno*."
+      }
+     ]
+    },
+    {
+     "title": "7. Žodžių tvarka",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Tiesioginiame sakinyje paprastai: veiksnys — veiksmažodis — visa kita. Žodis *después* gali būti sakinio pradžioje arba po veiksmažodžio."
+      },
+      {
+       "id": "g7.2",
+       "es": "Después la niña sale y trabaja.",
+       "lv": "Paskui mergaitė išeina ir dirba."
+      },
+      {
+       "id": "g7.3",
+       "es": "La niña sale después y trabaja.",
+       "lv": "Mergaitė paskui išeina ir dirba."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Išversk",
+   "intro": "Pasakyk ispaniškai. Paskui kortelėje pamatysi atsakymą.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Ką myli tėvas?",
+       "es": "¿A quién ama el padre?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ką giria mokytoja?",
+       "es": "¿A quién elogia la profesora?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Ką tu imi?",
+       "es": "¿Qué coges?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Ko tu klausi?",
+       "es": "¿A quién preguntas?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Ką bara mokytojas?",
+       "es": "¿A quién reprende el profesor?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Mokytojas klausia mokinio.",
+       "es": "El profesor pregunta al alumno."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Kaip atsako mokinys?",
+       "es": "¿Cómo responde el alumno?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Mokinys atsako blogai.",
+       "es": "El alumno responde mal."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Ar mokinė atsako blogai?",
+       "es": "¿Responde mal la alumna?",
+       "also": [
+        "¿La alumna responde mal?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ne, mokinė neatsako blogai, ji atsako gerai.",
+       "es": "No, la alumna no responde mal, responde bien."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Mergaitė ima rašiklį, pieštuką ir peilį.",
+       "es": "La niña coge el bolígrafo, el lápiz y el cuchillo.",
+       "also": [
+        "La niña coge un bolígrafo, un lápiz y un cuchillo."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Ji padeda peilį ir rašiklį.",
+       "es": "Deja el cuchillo y el bolígrafo.",
+       "also": [
+        "Ella deja el cuchillo y el bolígrafo."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Mergaitė išeina ir dirba.",
+       "es": "La niña sale y trabaja."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Koks yra vaikas?",
+       "es": "¿Cómo es el niño?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Vaikas yra klusnus.",
+       "es": "El niño es obediente."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Tėvas ir motina myli vaiką.",
+       "es": "El padre y la madre aman al niño."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

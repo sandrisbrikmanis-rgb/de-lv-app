@@ -1,0 +1,793 @@
+{
+ "id": "lesson8",
+ "title": "8 pamoka",
+ "subtitle": "Sangrąžiniai veiksmažodžiai, e → i / ie ir a prieš žmones",
+ "intro": "Aštuntoji pamoka: sangrąžiniai veiksmažodžiai, e → i ir e → ie, a prieš žmones ir profesijos.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogai / sakiniai",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "El profesor viene. Todos los alumnos se levantan y saludan al profesor. Dicen: «¡Buenos días, señor profesor!».",
+       "lv": "Mokytojas ateina. Visi mokiniai atsistoja ir sveikina mokytoją. Jie sako: „Labas rytas, pone mokytojau!“"
+      },
+      {
+       "id": "d.2",
+       "es": "El profesor saluda a los alumnos y dice: «Niños, ¡sentaos!».",
+       "lv": "Mokytojas sveikina mokinius ir sako: „Vaikai, sėskitės!“"
+      },
+      {
+       "id": "d.3",
+       "es": "Los alumnos se sientan y cogen los libros y los cuadernos.",
+       "lv": "Mokiniai atsisėda ir ima knygas bei sąsiuvinius."
+      },
+      {
+       "id": "d.4",
+       "es": "El profesor pregunta a los alumnos, pero Pablo habla muy bajo.",
+       "lv": "Mokytojas klausia mokinių, bet Pablas kalba labai tyliai."
+      },
+      {
+       "id": "d.5",
+       "es": "El profesor dice: «Pablo, ¡no hables bajo, habla alto!».",
+       "lv": "Mokytojas sako: „Pablai, nekalbėk tyliai, kalbėk garsiai!“"
+      },
+      {
+       "id": "d.6",
+       "es": "Ahora Pablo habla alto, todos los alumnos hablan alto.",
+       "lv": "Dabar Pablas kalba garsiai, visi mokiniai kalba garsiai."
+      },
+      {
+       "id": "d.7",
+       "es": "El profesor dice: «Luis, ¡coge el libro y lee!».",
+       "lv": "Mokytojas sako: „Luisai, imk knygą ir skaityk!“"
+      },
+      {
+       "id": "d.8",
+       "es": "Luis no lee bien, lee mal.",
+       "lv": "Luisas neskaito gerai, jis skaito blogai."
+      },
+      {
+       "id": "d.9",
+       "es": "Dos alumnos no leen en voz alta. Leen en voz baja.",
+       "lv": "Du mokiniai neskaito garsiai. Jie skaito tyliai."
+      },
+      {
+       "id": "d.10",
+       "es": "El profesor dice: «¡Leed en voz alta y claro!».",
+       "lv": "Mokytojas sako: „Skaitykite garsiai ir aiškiai!“"
+      },
+      {
+       "id": "d.11",
+       "es": "Ahora todos los alumnos leen en voz alta y claro.",
+       "lv": "Dabar visi mokiniai skaito garsiai ir aiškiai."
+      },
+      {
+       "id": "d.12",
+       "es": "Después los alumnos escriben.",
+       "lv": "Paskui mokiniai rašo."
+      },
+      {
+       "id": "d.13",
+       "es": "Por fin el profesor cuenta una historia y los alumnos escuchan.",
+       "lv": "Pagaliau mokytojas pasakoja istoriją, o mokiniai klausosi."
+      },
+      {
+       "id": "d.14",
+       "es": "Es el obrero. Son dos obreros.",
+       "lv": "Tai darbininkas. Tai du darbininkai."
+      },
+      {
+       "id": "d.15",
+       "es": "Es el molinero. Son tres molineros.",
+       "lv": "Tai malūnininkas. Tai trys malūnininkai."
+      },
+      {
+       "id": "d.16",
+       "es": "Es el carpintero. Son algunos carpinteros.",
+       "lv": "Tai stalius. Tai keli staliai."
+      },
+      {
+       "id": "d.17",
+       "es": "Es el panadero. Son muchos panaderos.",
+       "lv": "Tai kepėjas. Tai daug kepėjų."
+      },
+      {
+       "id": "d.18",
+       "es": "Es el sastre. Son los sastres.",
+       "lv": "Tai siuvėjas. Tai siuvėjai."
+      },
+      {
+       "id": "d.19",
+       "es": "Es el jardinero. Son los jardineros.",
+       "lv": "Tai sodininkas. Tai sodininkai."
+      },
+      {
+       "id": "d.20",
+       "es": "Es un zapatero. Son zapateros.",
+       "lv": "Tai batsiuvys. Tai batsiuviai."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Žodžiai",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "todos",
+       "lv": "visi",
+       "ipa": "TOdos"
+      },
+      {
+       "id": "v.2",
+       "es": "levantarse",
+       "lv": "atsikelti, atsistoti",
+       "ipa": "lebanTARse"
+      },
+      {
+       "id": "v.3",
+       "es": "se levantan",
+       "lv": "atsikelia, atsistoja",
+       "ipa": "se leBANtan"
+      },
+      {
+       "id": "v.4",
+       "es": "saludar",
+       "lv": "sveikinti, sveikintis",
+       "ipa": "saluDAR"
+      },
+      {
+       "id": "v.5",
+       "es": "buenos días",
+       "lv": "labas rytas",
+       "ipa": "BUEnos DIas"
+      },
+      {
+       "id": "v.6",
+       "es": "bueno",
+       "lv": "geras",
+       "ipa": "BUEno"
+      },
+      {
+       "id": "v.7",
+       "es": "la mañana",
+       "lv": "rytas",
+       "ipa": "la maNIAna"
+      },
+      {
+       "id": "v.8",
+       "es": "el señor",
+       "lv": "ponas",
+       "ipa": "el seNIOR"
+      },
+      {
+       "id": "v.9",
+       "es": "los niños",
+       "lv": "vaikai",
+       "ipa": "los NInios"
+      },
+      {
+       "id": "v.10",
+       "es": "¡sentaos!",
+       "lv": "sėskitės!",
+       "ipa": "senTAos"
+      },
+      {
+       "id": "v.11",
+       "es": "se sientan",
+       "lv": "jie atsisėda",
+       "ipa": "se SJENtan"
+      },
+      {
+       "id": "v.12",
+       "es": "decir",
+       "lv": "sakyti",
+       "ipa": "deTHIR"
+      },
+      {
+       "id": "v.13",
+       "es": "dice",
+       "lv": "sako",
+       "ipa": "DIthe"
+      },
+      {
+       "id": "v.14",
+       "es": "hablar",
+       "lv": "kalbėti",
+       "ipa": "aBLAR"
+      },
+      {
+       "id": "v.15",
+       "es": "habla",
+       "lv": "jis kalba",
+       "ipa": "Abla"
+      },
+      {
+       "id": "v.16",
+       "es": "muy",
+       "lv": "labai",
+       "ipa": "mui"
+      },
+      {
+       "id": "v.17",
+       "es": "en voz baja",
+       "lv": "tyliai",
+       "ipa": "en both BAcha"
+      },
+      {
+       "id": "v.18",
+       "es": "en voz alta",
+       "lv": "garsiai",
+       "ipa": "en both ALta"
+      },
+      {
+       "id": "v.19",
+       "es": "ahora",
+       "lv": "dabar",
+       "ipa": "aOra"
+      },
+      {
+       "id": "v.20",
+       "es": "leer",
+       "lv": "skaityti",
+       "ipa": "leER"
+      },
+      {
+       "id": "v.21",
+       "es": "¡lee!",
+       "lv": "skaityk!",
+       "ipa": "LEe"
+      },
+      {
+       "id": "v.22",
+       "es": "claro",
+       "lv": "aiškiai, suprantamai",
+       "ipa": "KLAro"
+      },
+      {
+       "id": "v.23",
+       "es": "escribir",
+       "lv": "rašyti",
+       "ipa": "eskriBIR"
+      },
+      {
+       "id": "v.24",
+       "es": "por fin",
+       "lv": "pagaliau",
+       "ipa": "por fin"
+      },
+      {
+       "id": "v.25",
+       "es": "contar",
+       "lv": "pasakoti; taip pat skaičiuoti",
+       "ipa": "konTAR"
+      },
+      {
+       "id": "v.26",
+       "es": "la historia",
+       "lv": "istorija, pasakojimas",
+       "ipa": "la isTORja"
+      },
+      {
+       "id": "v.27",
+       "es": "escuchar",
+       "lv": "klausytis",
+       "ipa": "eskuČAR"
+      },
+      {
+       "id": "v.28",
+       "es": "escuchan",
+       "lv": "jie klausosi",
+       "ipa": "esKUčan"
+      },
+      {
+       "id": "v.29",
+       "es": "muchos",
+       "lv": "daug",
+       "ipa": "MUčos"
+      },
+      {
+       "id": "v.30",
+       "es": "el obrero",
+       "lv": "darbininkas",
+       "ipa": "el oBREro"
+      },
+      {
+       "id": "v.31",
+       "es": "el molinero",
+       "lv": "malūnininkas",
+       "ipa": "el moliNEro"
+      },
+      {
+       "id": "v.32",
+       "es": "el carpintero",
+       "lv": "stalius",
+       "ipa": "el karpinTEro"
+      },
+      {
+       "id": "v.33",
+       "es": "el panadero",
+       "lv": "kepėjas",
+       "ipa": "el panaDEro"
+      },
+      {
+       "id": "v.34",
+       "es": "el sastre",
+       "lv": "siuvėjas",
+       "ipa": "el SAStre"
+      },
+      {
+       "id": "v.35",
+       "es": "el jardinero",
+       "lv": "sodininkas",
+       "ipa": "el chardiNEro"
+      },
+      {
+       "id": "v.36",
+       "es": "el zapatero",
+       "lv": "batsiuvys",
+       "ipa": "el thapaTEro"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Tarimas",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Raidės ll ir y prieš balsį skamba beveik kaip lietuvių j, o žodžio *muy* (mui) gale y skamba kaip i."
+      },
+      {
+       "id": "i.2",
+       "lv": "Raidė h netariama ir žodžio viduryje: *ahora* (aOra)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Raidė c prieš e ir i bei raidė z Ispanijoje tariamos kaip th: *decir* (deTHIR), *voz* (both), *zapatero* (thapaTEro)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Du greta esantys balsiai paprastai priklauso dviem skiemenims: *leer* (le-ER), *lee* (LE-e)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "1. e → i ir e → ie",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "Kai kurių veiksmažodžių kirčiuotame skiemenyje vietoj e yra i arba ie. Formų *nosotros* ir *vosotros* kirtis yra galūnėje, todėl e lieka."
+      },
+      {
+       "id": "g1.1",
+       "es": "yo digo",
+       "lv": "aš sakau"
+      },
+      {
+       "id": "g1.2",
+       "es": "tú dices",
+       "lv": "tu sakai"
+      },
+      {
+       "id": "g1.3",
+       "es": "él / ella dice",
+       "lv": "jis / ji sako"
+      },
+      {
+       "id": "g1.4",
+       "es": "nosotros decimos",
+       "lv": "mes sakome"
+      },
+      {
+       "id": "g1.5",
+       "es": "vosotros decís",
+       "lv": "jūs sakote"
+      },
+      {
+       "id": "g1.6",
+       "es": "ellos / ellas dicen",
+       "lv": "jie / jos sako"
+      },
+      {
+       "id": "g1.7",
+       "lv": "*decir* yra netaisyklingas: *yo digo*. Panašiai e → ie: *sentarse* — *me siento*, *te sientas* (6 pamoka)."
+      }
+     ],
+     "id": "g-decir"
+    },
+    {
+     "title": "2. Veiksmažodžiai su -ir",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Veiksmažodžių su -ir galūnės yra -o, -es, -e, -imos, -ís, -en."
+      },
+      {
+       "id": "g2.1",
+       "es": "yo escribo",
+       "lv": "aš rašau"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú escribes",
+       "lv": "tu rašai"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella escribe",
+       "lv": "jis / ji rašo"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros escribimos",
+       "lv": "mes rašome"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros escribís",
+       "lv": "jūs rašote"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas escriben",
+       "lv": "jie / jos rašo"
+      }
+     ],
+     "id": "g-ir"
+    },
+    {
+     "title": "3. Sangrąžiniai veiksmažodžiai",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Lietuvių kalboje sangrąžiniai veiksmažodžiai turi dalelytę -s, -si arba -si-: keltis, keliasi, atsikelti. Ispaniškai prie veiksmažodžio pridedama *me, te, se, nos, os, se* — taip pat kaip *sentarse* 6 pamokoje."
+      },
+      {
+       "id": "g3.1",
+       "es": "yo me levanto",
+       "lv": "aš atsikeliu"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú te levantas",
+       "lv": "tu atsikeli"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella se levanta",
+       "lv": "jis / ji atsikelia"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros nos levantamos",
+       "lv": "mes atsikeliame"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros os levantáis",
+       "lv": "jūs atsikeliate"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas se levantan",
+       "lv": "jie / jos atsikelia"
+      },
+      {
+       "id": "g3.7",
+       "lv": "Liepiamojoje nuosakoje *te, os, se* rašomi kartu su veiksmažodžiu: *¡siéntate!* (tu), *¡sentaos!* (jūs), *¡siéntese!* (Jūs, mandagiai)."
+      }
+     ],
+     "id": "g-refl"
+    },
+    {
+     "title": "4. Liepiamoji nuosaka",
+     "items": [
+      {
+       "id": "g4.1",
+       "es": "¡habla!, ¡lee!, ¡escribe!, ¡di!",
+       "lv": "kalbėk!, skaityk!, rašyk!, sakyk!"
+      },
+      {
+       "id": "g4.2",
+       "es": "¡hablad!, ¡leed!, ¡escribid!, ¡decid!",
+       "lv": "kalbėkite!, skaitykite!, rašykite!, sakykite!"
+      },
+      {
+       "id": "g4.3",
+       "lv": "Neigiamas liepimas turi kitą formą: *¡No hables bajo!* — Nekalbėk tyliai! Šią formą kol kas išmok kaip frazę."
+      }
+     ],
+     "id": "g-pav"
+    },
+    {
+     "title": "5. *contar* — skaičiuoti ir pasakoti",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "*contar* reiškia ir skaičiuoti, ir pasakoti: *cuenta los platos* — skaičiuoja lėkštes; *cuenta una historia* — pasakoja istoriją."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Pratimas",
+   "intro": "Prieš žmogų rašoma *a* (*al*, *a la*), prieš daiktą — tik artikelis.",
+   "groups": [
+    {
+     "title": "Įrašyk *al*, *a la*, *el* arba *la*",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "es": "El niño saluda ... profesor.",
+       "answer": "El niño saluda al profesor."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "es": "El niño saluda ... profesora.",
+       "answer": "El niño saluda a la profesora."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "es": "El niño saluda ... joven.",
+       "answer": "El niño saluda a la joven."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "es": "El niño saluda ... alumno.",
+       "answer": "El niño saluda al alumno."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "es": "El niño saluda ... alumna.",
+       "answer": "El niño saluda a la alumna."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "es": "El alumno coge ... cubo.",
+       "answer": "El alumno coge el cubo."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "es": "El alumno coge ... plato.",
+       "answer": "El alumno coge el plato."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "es": "El alumno coge ... martillo.",
+       "answer": "El alumno coge el martillo."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "es": "El alumno coge ... llave.",
+       "answer": "El alumno coge la llave."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "es": "El alumno coge ... cuenco.",
+       "answer": "El alumno coge el cuenco."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "es": "El alumno coge ... aguja.",
+       "answer": "El alumno coge la aguja."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "es": "El alumno coge ... cuchillo.",
+       "answer": "El alumno coge el cuchillo."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "es": "El alumno coge ... espejo.",
+       "answer": "El alumno coge el espejo."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "es": "El alumno coge ... libro.",
+       "answer": "El alumno coge el libro."
+      },
+      {
+       "id": "f.15",
+       "type": "fill",
+       "es": "El alumno coge ... cuaderno.",
+       "answer": "El alumno coge el cuaderno."
+      },
+      {
+       "id": "f.16",
+       "type": "fill",
+       "es": "El alumno coge ... lápiz.",
+       "answer": "El alumno coge el lápiz."
+      },
+      {
+       "id": "f.17",
+       "type": "fill",
+       "es": "El alumno coge ... bolígrafo.",
+       "answer": "El alumno coge el bolígrafo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Išversk",
+   "intro": "Pasakyk ispaniškai. Paskui kortelėje pamatysi atsakymą.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Pasveikink mokytoją (vyrą) ir mokytoją (moterį)!",
+       "es": "¡Saluda al profesor y a la profesora!"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ką tu sveikini?",
+       "es": "¿A quién saludas?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Aš sveikinu merginą.",
+       "es": "Saludo a la joven.",
+       "also": [
+        "Yo saludo a la joven."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Atidarykite visus langus!",
+       "es": "¡Abrid todas las ventanas!"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Mes atidarome visus langus.",
+       "es": "Abrimos todas las ventanas.",
+       "also": [
+        "Nosotros abrimos todas las ventanas."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Ar tu atidarei langą?",
+       "es": "¿Has abierto la ventana?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Ne, aš neatidariau lango.",
+       "es": "No, no he abierto la ventana."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Visi mokiniai atsisėda.",
+       "es": "Todos los alumnos se sientan."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Pablai, sėskis!",
+       "es": "Pablo, ¡siéntate!"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Vaikai, sėskitės!",
+       "es": "Niños, ¡sentaos!"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Nekalbėk tyliai!",
+       "es": "¡No hables bajo!",
+       "also": [
+        "¡No hables en voz baja!"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Kaip jis kalba?",
+       "es": "¿Cómo habla?",
+       "also": [
+        "¿Cómo habla él?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Visi mokiniai kalba garsiai.",
+       "es": "Todos los alumnos hablan alto.",
+       "also": [
+        "Todos los alumnos hablan en voz alta."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Kas skaito garsiai?",
+       "es": "¿Quién lee en voz alta?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Mokinė skaito garsiai ir aiškiai.",
+       "es": "La alumna lee en voz alta y claro."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Skaityk gerai!",
+       "es": "¡Lee bien!"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Skaitykite gerai!",
+       "es": "¡Leed bien!"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Luisas rašo gerai, bet Ana rašo blogai.",
+       "es": "Luis escribe bien, pero Ana escribe mal."
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Ponia Garsija, prašom, dainuokite dainą!",
+       "es": "Señora García, ¡cante una canción, por favor!"
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Pone mokytojau, prašom atsisėsti!",
+       "es": "Señor profesor, ¡siéntese, por favor!"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

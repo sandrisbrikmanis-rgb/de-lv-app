@@ -1,0 +1,82 @@
+{
+ "k1.5": null,
+ "k2.5": null,
+ "k3.5": null,
+ "k4.5": null,
+ "k1.6": {
+  "es": "ellos / ellas / ustedes vienen",
+  "lv": "jie / jos ateina, jūs ateinate"
+ },
+ "k2.6": {
+  "es": "ellos / ellas / ustedes van",
+  "lv": "jie / jos eina, jūs einate"
+ },
+ "k4.6": {
+  "es": "ellos / ellas / ustedes cantan",
+  "lv": "jie / jos dainuoja, jūs dainuojate"
+ },
+ "g-stav": {
+  "title": "*estar parado* — stovėti"
+ },
+ "k3.1": {
+  "es": "yo estoy parado",
+  "lv": "aš stoviu (moteris: *estoy parada*)"
+ },
+ "k3.2": {
+  "es": "tú estás parado"
+ },
+ "k3.3": {
+  "es": "él está parado / ella está parada"
+ },
+ "k3.4": {
+  "es": "nosotros estamos parados"
+ },
+ "k3.6": {
+  "es": "ellos / ustedes están parados",
+  "lv": "jie stovi, jūs stovite (tik moterys: *paradas*)"
+ },
+ "p.1": {
+  "es": "¿Estás parado? Sí, estoy parado."
+ },
+ "p.2": {
+  "es": "¿Está Alberto parado? Sí, está parado."
+ },
+ "p.3": {
+  "es": "¿Está Marta parada? Sí, está parada."
+ },
+ "p.5": {
+  "es": "¿Van ustedes? Sí, vamos."
+ },
+ "p.6": {
+  "es": "¿Quién está parado y canta? Alberto y Marta están parados y cantan."
+ },
+ "v.5": {
+  "es": "estar parado",
+  "ipa": "esTAR paRAdo"
+ },
+ "g2.9": null,
+ "g2.10": {
+  "es": "ellos / ellas / ustedes → -an"
+ },
+ "g6.5": {
+  "lv": "Meksikoje *vosotros* nevartojama. Keliems žmonėms visada sakoma *ustedes*, o veiksmažodžio forma yra tokia pati kaip po *ellos*: *ustedes vienen* — jūs ateinate."
+ },
+ "t.7": {
+  "es": "¿Está él parado?",
+  "also": [
+   "¿Está parado?"
+  ]
+ },
+ "t.8": {
+  "es": "Sí, él está parado.",
+  "also": [
+   "Sí, está parado."
+  ]
+ },
+ "t.10": {
+  "es": "¿Van ustedes?",
+  "also": [
+   "¿Ustedes van?"
+  ]
+ }
+}

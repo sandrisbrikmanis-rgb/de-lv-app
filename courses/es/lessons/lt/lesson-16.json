@@ -1,0 +1,788 @@
+{
+ "id": "lesson16",
+ "title": "16 pamoka",
+ "subtitle": "kam? — a, le / les, dar, acercarse",
+ "intro": "Šešioliktoji pamoka: kam? (a, al, le, les), dar, acercarse ir pratimai.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekstas / Skaitymas",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿A quién le regala el padre un libro?",
+       "lv": "Kam tėvas dovanoja knygą?"
+      },
+      {
+       "id": "d.2",
+       "es": "El padre le regala un libro al hijo.",
+       "lv": "Tėvas dovanoja sūnui knygą."
+      },
+      {
+       "id": "d.3",
+       "es": "El padre les regala libros a los hijos.",
+       "lv": "Tėvas dovanoja sūnums knygas."
+      },
+      {
+       "id": "d.4",
+       "es": "¿A quién se acerca la madre?",
+       "lv": "Prie ko artėja motina?"
+      },
+      {
+       "id": "d.5",
+       "es": "La madre se acerca a la hija.",
+       "lv": "Motina artėja prie dukters."
+      },
+      {
+       "id": "d.6",
+       "es": "La madre se acerca a las hijas.",
+       "lv": "Motina artėja prie dukterų."
+      },
+      {
+       "id": "d.7",
+       "es": "¿A quién le da la granjera pan y leche?",
+       "lv": "Kam ūkininkė duoda duonos ir pieno?"
+      },
+      {
+       "id": "d.8",
+       "es": "La granjera le da pan y leche al niño.",
+       "lv": "Ūkininkė duoda vaikui duonos ir pieno."
+      },
+      {
+       "id": "d.9",
+       "es": "La granjera les da pan y leche a los niños.",
+       "lv": "Ūkininkė duoda vaikams duonos ir pieno."
+      },
+      {
+       "id": "d.10",
+       "es": "¿A quién obedecen los niños?",
+       "lv": "Kam paklūsta vaikai?"
+      },
+      {
+       "id": "d.11",
+       "es": "Obedecen a los padres.",
+       "lv": "Jie paklūsta tėvams."
+      },
+      {
+       "id": "d.12",
+       "es": "¿A quién obedece el perro?",
+       "lv": "Kam paklūsta šuo?"
+      },
+      {
+       "id": "d.13",
+       "es": "El perro obedece al granjero.",
+       "lv": "Šuo paklūsta ūkininkui."
+      },
+      {
+       "id": "d.14",
+       "es": "¿A quién pertenecen los campos, los prados y los bosques?",
+       "lv": "Kam priklauso laukai, pievos ir miškai?"
+      },
+      {
+       "id": "d.15",
+       "es": "Los campos, los prados y los bosques pertenecen a los campesinos y a las campesinas.",
+       "lv": "Laukai, pievos ir miškai priklauso valstiečiams ir valstietėms."
+      },
+      {
+       "id": "d.16",
+       "es": "¿A quién sigue el perro?",
+       "lv": "Ką seka šuo?"
+      },
+      {
+       "id": "d.17",
+       "es": "El perro sigue al cazador.",
+       "lv": "Šuo seka medžiotoją."
+      },
+      {
+       "id": "d.18",
+       "es": "El perro es fiel al cazador.",
+       "lv": "Šuo yra ištikimas medžiotojui."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Žodžiai",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "¿a quién?",
+       "lv": "kam?",
+       "ipa": "a KJEN"
+      },
+      {
+       "id": "v.2",
+       "es": "regalar",
+       "lv": "dovanoti",
+       "ipa": "regaLAR"
+      },
+      {
+       "id": "v.3",
+       "es": "al hijo",
+       "lv": "sūnui",
+       "ipa": "al Icho"
+      },
+      {
+       "id": "v.4",
+       "es": "a los hijos",
+       "lv": "sūnums",
+       "ipa": "a los Ichos"
+      },
+      {
+       "id": "v.5",
+       "es": "acercarse",
+       "lv": "artėti",
+       "ipa": "atherKARse"
+      },
+      {
+       "id": "v.6",
+       "es": "yo me acerco",
+       "lv": "aš artėju",
+       "ipa": "jo me aTHERko"
+      },
+      {
+       "id": "v.7",
+       "es": "tú te acercas",
+       "lv": "tu artėji",
+       "ipa": "tu te aTHERkas"
+      },
+      {
+       "id": "v.8",
+       "es": "dar",
+       "lv": "duoti",
+       "ipa": "dar"
+      },
+      {
+       "id": "v.9",
+       "es": "yo doy",
+       "lv": "aš duodu",
+       "ipa": "jo doi"
+      },
+      {
+       "id": "v.10",
+       "es": "tú das",
+       "lv": "tu duodi",
+       "ipa": "tu das"
+      },
+      {
+       "id": "v.11",
+       "es": "él da",
+       "lv": "jis duoda",
+       "ipa": "el da"
+      },
+      {
+       "id": "v.12",
+       "es": "la granjera",
+       "lv": "ūkininkė",
+       "ipa": "la granCHEra"
+      },
+      {
+       "id": "v.13",
+       "es": "el pan",
+       "lv": "duona",
+       "ipa": "el pan"
+      },
+      {
+       "id": "v.14",
+       "es": "la leche",
+       "lv": "pienas",
+       "ipa": "la LEče"
+      },
+      {
+       "id": "v.15",
+       "es": "obedecer",
+       "lv": "paklusti",
+       "ipa": "obedeTHER"
+      },
+      {
+       "id": "v.16",
+       "es": "el granjero",
+       "lv": "ūkininkas",
+       "ipa": "el granCHEro"
+      },
+      {
+       "id": "v.17",
+       "es": "pertenecer",
+       "lv": "priklausyti",
+       "ipa": "perteneTHER"
+      },
+      {
+       "id": "v.18",
+       "es": "el campo",
+       "lv": "laukas, dirva",
+       "ipa": "el KAMpo"
+      },
+      {
+       "id": "v.19",
+       "es": "los campos",
+       "lv": "laukai, dirvos",
+       "ipa": "los KAMpos"
+      },
+      {
+       "id": "v.20",
+       "es": "el prado",
+       "lv": "pieva",
+       "ipa": "el PRAdo"
+      },
+      {
+       "id": "v.21",
+       "es": "los prados",
+       "lv": "pievos",
+       "ipa": "los PRAdos"
+      },
+      {
+       "id": "v.22",
+       "es": "el bosque",
+       "lv": "miškas",
+       "ipa": "el BOSke"
+      },
+      {
+       "id": "v.23",
+       "es": "los bosques",
+       "lv": "miškai",
+       "ipa": "los BOSkes"
+      },
+      {
+       "id": "v.24",
+       "es": "el campesino",
+       "lv": "valstietis",
+       "ipa": "el kampeSIno"
+      },
+      {
+       "id": "v.25",
+       "es": "la campesina",
+       "lv": "valstietė",
+       "ipa": "la kampeSIna"
+      },
+      {
+       "id": "v.26",
+       "es": "seguir",
+       "lv": "sekti",
+       "ipa": "seGIR"
+      },
+      {
+       "id": "v.27",
+       "es": "el cazador",
+       "lv": "medžiotojas",
+       "ipa": "el kathaDOR"
+      },
+      {
+       "id": "v.28",
+       "es": "fiel",
+       "lv": "ištikimas",
+       "ipa": "fjel"
+      },
+      {
+       "id": "v.29",
+       "es": "le",
+       "lv": "jam, jai",
+       "ipa": "le"
+      },
+      {
+       "id": "v.30",
+       "es": "les",
+       "lv": "jiems, joms",
+       "ipa": "les"
+      },
+      {
+       "id": "v.31",
+       "es": "los padres",
+       "lv": "tėvai",
+       "ipa": "los PAdres"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "Kam? — *¿a quién?*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Ispanų kalboje daiktavardis nesikeičia. Lietuvių „kam?“ (naudininkas) reiškiamas prielinksniu *a*: *¿a quién?* — kam?"
+      },
+      {
+       "id": "g1.2",
+       "es": "¿A quién le da pan la granjera?",
+       "lv": "Kam ūkininkė duoda duonos?"
+      },
+      {
+       "id": "g1.3",
+       "es": "La granjera le da pan al niño.",
+       "lv": "Ūkininkė duoda vaikui duonos."
+      }
+     ],
+     "id": "g-aquien"
+    },
+    {
+     "title": "Vienaskaita",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "*a* + *el* susilieja į vieną žodį *al*. *a la* lieka du žodžiai."
+      },
+      {
+       "id": "g2.1",
+       "es": "el hijo → al hijo",
+       "lv": "sūnus → sūnui"
+      },
+      {
+       "id": "g2.2",
+       "es": "la hija → a la hija",
+       "lv": "duktė → dukteriai"
+      },
+      {
+       "id": "g2.3",
+       "es": "el niño → al niño",
+       "lv": "vaikas → vaikui"
+      },
+      {
+       "id": "g2.4",
+       "es": "un hijo → a un hijo",
+       "lv": "sūnus → kuriam nors sūnui"
+      },
+      {
+       "id": "g2.5",
+       "es": "una madre → a una madre",
+       "lv": "motina → kuriai nors motinai"
+      }
+     ],
+     "id": "g-vsk"
+    },
+    {
+     "title": "Daugiskaita",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Daugiskaitoje *a* nesusilieja su artikeliu."
+      },
+      {
+       "id": "g3.1",
+       "es": "los hijos → a los hijos",
+       "lv": "sūnūs → sūnums"
+      },
+      {
+       "id": "g3.2",
+       "es": "las hijas → a las hijas",
+       "lv": "dukterys → dukterims"
+      },
+      {
+       "id": "g3.3",
+       "es": "los niños → a los niños",
+       "lv": "vaikai → vaikams"
+      }
+     ],
+     "id": "g-dsk"
+    },
+    {
+     "title": "*le* ir *les*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Jei kam nors ką nors duodame, dovanojame ar sakome, ispaniškai prieš veiksmažodį paprastai dar pridedama *le* (jam, jai) arba *les* (jiems, joms) — net jei tas pats žmogus įvardijamas sakinio pabaigoje."
+      },
+      {
+       "id": "g4.2",
+       "es": "El padre le regala un libro al hijo.",
+       "lv": "Tėvas dovanoja sūnui knygą."
+      },
+      {
+       "id": "g4.3",
+       "es": "El padre les regala libros a los hijos.",
+       "lv": "Tėvas dovanoja sūnums knygas."
+      }
+     ],
+     "id": "g-le"
+    },
+    {
+     "title": "Ką? ir kam? apie žmones",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Kalbant apie žmones, ispaniškai ir „ką?“, ir „kam?“ sakoma su *a* (5 ir 8 pamokos). Todėl *llamar al hijo* — šaukti sūnų, ir *acercarse al hijo* — artėti prie sūnaus."
+      },
+      {
+       "id": "g5.2",
+       "es": "El padre llama al hijo.",
+       "lv": "Tėvas šaukia sūnų."
+      },
+      {
+       "id": "g5.3",
+       "es": "El padre se acerca al hijo.",
+       "lv": "Tėvas artėja prie sūnaus."
+      }
+     ],
+     "id": "g-kokam"
+    },
+    {
+     "title": "*dar* — duoti",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "*dar* forma „aš“ yra *doy*, kitos formos įprastos."
+      },
+      {
+       "id": "g6.1",
+       "es": "yo doy",
+       "lv": "aš duodu"
+      },
+      {
+       "id": "g6.2",
+       "es": "tú das",
+       "lv": "tu duodi"
+      },
+      {
+       "id": "g6.3",
+       "es": "él / ella da",
+       "lv": "jis / ji duoda"
+      },
+      {
+       "id": "g6.4",
+       "es": "nosotros damos",
+       "lv": "mes duodame"
+      },
+      {
+       "id": "g6.5",
+       "es": "vosotros dais",
+       "lv": "jūs duodate"
+      },
+      {
+       "id": "g6.6",
+       "es": "ellos / ellas dan",
+       "lv": "jie / jos duoda"
+      }
+     ],
+     "id": "g-dar"
+    },
+    {
+     "title": "*acercarse* — artėti",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Sangrąžinis veiksmažodis (kaip *sentarse*, 5 pamoka); po jo eina *a*: *acercarse a* — artėti prie ko nors."
+      },
+      {
+       "id": "g7.1",
+       "es": "yo me acerco",
+       "lv": "aš artėju"
+      },
+      {
+       "id": "g7.2",
+       "es": "tú te acercas",
+       "lv": "tu artėji"
+      },
+      {
+       "id": "g7.3",
+       "es": "él / ella se acerca",
+       "lv": "jis / ji artėja"
+      },
+      {
+       "id": "g7.4",
+       "es": "nosotros nos acercamos",
+       "lv": "mes artėjame"
+      },
+      {
+       "id": "g7.5",
+       "es": "vosotros os acercáis",
+       "lv": "jūs artėjate"
+      },
+      {
+       "id": "g7.6",
+       "es": "ellos / ellas se acercan",
+       "lv": "jie / jos artėja"
+      }
+     ],
+     "id": "g-acercarse"
+    },
+    {
+     "title": "Formos, kurias reikia įsiminti",
+     "items": [
+      {
+       "id": "g8.1",
+       "es": "seguir → yo sigo, tú sigues, él sigue",
+       "lv": "sekti (e → i, kaip *decir*)"
+      },
+      {
+       "id": "g8.2",
+       "es": "obedecer → yo obedezco, tú obedeces",
+       "lv": "paklusti"
+      },
+      {
+       "id": "g8.3",
+       "es": "pertenecer → pertenece, pertenecen",
+       "lv": "priklausyti"
+      }
+     ],
+     "id": "g-formas"
+    },
+    {
+     "title": "Be artikelio",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Žodžiai, kurie dažnai vartojami be artikelio: *pan* (duona), *leche* (pienas)."
+      },
+      {
+       "id": "g9.2",
+       "es": "La granjera da pan y leche.",
+       "lv": "Ūkininkė duoda duonos ir pieno."
+      }
+     ],
+     "id": "g-bez"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Tarimas",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Raidės gu prieš e ir i tariamos kaip g, u netariama: *seguir* (seGIR), *sigue* (SIge)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Raidė c prieš e ir i bei raidė z Ispanijoje tariamos kaip th: *obedecer* (obedeTHER), *cazador* (kathaDOR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Raidė j tariama kaip ch: *granjero* (granCHEro), *hijo* (Icho)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Raidė h netariama: *hijo* (Icho)."
+      },
+      {
+       "id": "i.5",
+       "lv": "ie skamba kaip je: *fiel* (fjel)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Pratimas",
+   "intro": "Kalbant apie žmones, ispaniškai ir „ką?“, ir „kam?“ sakoma su *a*: *al* (a + el) arba *a la*.",
+   "groups": [
+    {
+     "title": "Įrašyk *al* arba *a la*",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "es": "El padre llama ... hombre.",
+       "answer": "El padre llama al hombre."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "es": "El padre llama ... mujer.",
+       "answer": "El padre llama a la mujer."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "es": "El padre llama ... niño.",
+       "answer": "El padre llama al niño."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "es": "El padre llama ... hijo.",
+       "answer": "El padre llama al hijo."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "es": "El padre llama ... joven.",
+       "answer": "El padre llama a la joven."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "es": "El padre llama ... tía.",
+       "answer": "El padre llama a la tía."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "es": "El padre se acerca ... granjero.",
+       "answer": "El padre se acerca al granjero."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "es": "El padre se acerca ... hija.",
+       "answer": "El padre se acerca a la hija."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "es": "El padre se acerca ... granjera.",
+       "answer": "El padre se acerca a la granjera."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "es": "El padre se acerca ... profesor.",
+       "answer": "El padre se acerca al profesor."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "es": "El padre se acerca ... carpintero.",
+       "answer": "El padre se acerca al carpintero."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "es": "El padre se acerca ... profesora.",
+       "answer": "El padre se acerca a la profesora."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "es": "El padre se acerca ... niña.",
+       "answer": "El padre se acerca a la niña."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "es": "El padre se acerca ... cazador.",
+       "answer": "El padre se acerca al cazador."
+      }
+     ]
+    },
+    {
+     "title": "Paversk daugiskaita",
+     "items": [
+      {
+       "id": "u.1",
+       "es": "El padre llama al hombre, a la mujer, al niño, al hijo, a la joven, a la tía. → El padre llama a los hombres, a las mujeres, a los niños, a los hijos, a las jóvenes, a las tías.",
+       "lv": "vienaskaita → daugiskaita"
+      },
+      {
+       "id": "u.2",
+       "es": "El padre se acerca al granjero, a la hija, a la granjera, al profesor, al carpintero, a la profesora, a la niña, al cazador. → El padre se acerca a los granjeros, a las hijas, a las granjeras, a los profesores, a los carpinteros, a las profesoras, a las niñas, a los cazadores.",
+       "lv": "vienaskaita → daugiskaita"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Išversk",
+   "intro": "Pasakyk ispaniškai. Paskui kortelėje pamatysi atsakymą.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Ką šaukia tėvas?",
+       "es": "¿A quién llama el padre?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Jis šaukia sūnų ir dukterį.",
+       "es": "Llama al hijo y a la hija."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kam priklauso šis miškas?",
+       "es": "¿A quién pertenece este bosque?",
+       "also": [
+        "¿De quién es este bosque?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Šis miškas priklauso valstiečiui.",
+       "es": "Este bosque pertenece al campesino.",
+       "also": [
+        "Este bosque es del campesino."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Kam paklūsta šuo?",
+       "es": "¿A quién obedece el perro?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Šuo paklūsta ūkininkams ir ūkininkėms.",
+       "es": "El perro obedece a los granjeros y a las granjeras."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Kiek šunų turi medžiotojas?",
+       "es": "¿Cuántos perros tiene el cazador?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Medžiotojas turi penkis šunis.",
+       "es": "El cazador tiene cinco perros."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Koks yra šuo?",
+       "es": "¿Cómo es el perro?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Šuo ištikimas.",
+       "es": "El perro es fiel."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kokie yra šunys?",
+       "es": "¿Cómo son los perros?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Šunys ištikimi.",
+       "es": "Los perros son fieles."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Kas artėja prie mokinių (berniukų ir mergaičių)?",
+       "es": "¿Quién se acerca a los alumnos y a las alumnas?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Mokytojas artėja prie mokinių (berniukų ir mergaičių).",
+       "es": "El profesor se acerca a los alumnos y a las alumnas."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

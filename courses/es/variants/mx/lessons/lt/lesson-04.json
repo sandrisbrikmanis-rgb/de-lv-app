@@ -1,0 +1,118 @@
+{
+ "d.1": {
+  "es": "Pablo viene y toma una pluma."
+ },
+ "d.2": {
+  "es": "Muestra la pluma."
+ },
+ "d.3": {
+  "es": "Pregunta: «¿Cómo es la pluma?»"
+ },
+ "d.4": {
+  "es": "Elena responde: «La pluma es negra»."
+ },
+ "d.5": {
+  "es": "¿Es blanca la pluma? No, la pluma no es blanca, es negra."
+ },
+ "d.6": {
+  "es": "María viene y toma un lápiz."
+ },
+ "d.11": {
+  "es": "¿Qué tomas? Tomo un cuchillo."
+ },
+ "d.14": {
+  "es": "¿Qué dejas? Dejo el cuchillo, el lápiz y la pluma."
+ },
+ "v.1": {
+  "es": "tomar",
+  "ipa": "toMAR"
+ },
+ "v.2": {
+  "es": "él toma",
+  "ipa": "el TOma"
+ },
+ "v.3": {
+  "es": "la pluma",
+  "ipa": "la PLUma"
+ },
+ "v.4": {
+  "es": "una pluma",
+  "ipa": "Una PLUma"
+ },
+ "v.9": {
+  "ipa": "el LApis"
+ },
+ "v.10": {
+  "ipa": "un LApis"
+ },
+ "i.3": {
+  "lv": "Raidė z Meksikoje skamba kaip s: *lápiz* (LApis)."
+ },
+ "i.1": {
+  "lv": "Raidė g prieš e ir i tariama kaip lietuvių ch, prieš a, o ir u — kaip g: *negro* (NEgro), *agarrar* (agaRRAR)."
+ },
+ "g1.2": {
+  "es": "La pluma es negra."
+ },
+ "g1.3": {
+  "es": "Pablo toma la pluma."
+ },
+ "g-coger": {
+  "title": "2. *tomar* — imti"
+ },
+ "g2.0": {
+  "lv": "Meksikoje *coger* šia reikšme nesakoma, nes ten tai grubus žodis. Sakoma *tomar* arba *agarrar*. *tomar* yra taisyklingas veiksmažodis kaip *cantar*."
+ },
+ "g2.1": {
+  "es": "yo tomo"
+ },
+ "g2.2": {
+  "es": "tú tomas"
+ },
+ "g2.3": {
+  "es": "él / ella toma"
+ },
+ "g2.4": {
+  "es": "nosotros tomamos"
+ },
+ "g2.5": null,
+ "g2.6": {
+  "es": "ellos / ellas / ustedes toman",
+  "lv": "jie / jos ima, jūs imate"
+ },
+ "g4.5": null,
+ "g4.6": {
+  "es": "ellos / ellas / ustedes salen",
+  "lv": "jie / jos išeina, jūs išeinate"
+ },
+ "g5.2": {
+  "es": "la pluma es pequeña"
+ },
+ "g6.2": {
+  "es": "La pluma no es blanca."
+ },
+ "g7.1": {
+  "lv": "Apie nuolatinę savybę sakoma *es*: *La pluma es negra.* Apie būseną, kuri gali keistis, sakoma *está*: *El cuchillo está afilado.* Daugiau apie tai — 10 pamokoje."
+ },
+ "t.1": {
+  "es": "La niña toma una pluma."
+ },
+ "t.2": {
+  "es": "La pluma no es blanca, es negra."
+ },
+ "t.3": {
+  "es": "Pablo toma un lápiz."
+ },
+ "t.6": {
+  "es": "¿Toma un cuchillo?",
+  "also": [
+   "¿Toma él un cuchillo?"
+  ]
+ },
+ "t.7": {
+  "es": "No, toma un lápiz.",
+  "also": [
+   "No, él toma un lápiz."
+  ]
+ }
+}

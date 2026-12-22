@@ -1,0 +1,510 @@
+{
+ "id": "lesson2",
+ "title": "2 pamoka",
+ "subtitle": "Dialogai, žodžiai, tarimas, gramatika ir vertimas",
+ "intro": "Antroji pamoka: dialogai, žodžiai, tarimas, gramatika ir vertimas. Čia kartojami ir 1 pamokos žodžiai.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogai / sakiniai",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Juegas? No, no juego, trabajo.",
+       "lv": "Ar tu žaidi? Ne, aš nežaidžiu, aš dirbu."
+      },
+      {
+       "id": "d.2",
+       "es": "Pablo no pregunta, trabaja.",
+       "lv": "Pablas neklausia, jis dirba."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Trabajas? No, no trabajo, canto.",
+       "lv": "Ar tu dirbi? Ne, aš nedirbu, aš dainuoju."
+      },
+      {
+       "id": "d.4",
+       "es": "¿Qué hace Pablo? Juega.",
+       "lv": "Ką daro Pablas? Jis žaidžia."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Qué hace María? Canta.",
+       "lv": "Ką daro Marija? Ji dainuoja."
+      },
+      {
+       "id": "d.6",
+       "es": "Pablo juega, pero María canta.",
+       "lv": "Pablas žaidžia, bet Marija dainuoja."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Cantáis? No, no cantamos, trabajamos.",
+       "lv": "Ar jūs dainuojate? Ne, mes nedainuojame, mes dirbame."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Qué hacen Pablo y María? Preguntan. No responden.",
+       "lv": "Ką daro Pablas ir Marija? Jie klausia. Jie neatsako."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Quién trabaja? Nosotros trabajamos. Hacemos cuentas y dibujamos.",
+       "lv": "Kas dirba? Mes dirbame. Mes skaičiuojame ir piešiame."
+      },
+      {
+       "id": "d.10",
+       "es": "Vienen, preguntan, responden, trabajan, juegan, cantan, van.",
+       "lv": "Jie ateina, klausia, atsako, dirba, žaidžia, dainuoja, eina."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Žodžiai",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "jugar",
+       "ipa": "chuGAR",
+       "lv": "žaisti"
+      },
+      {
+       "id": "v.2",
+       "es": "no",
+       "ipa": "no",
+       "lv": "ne"
+      },
+      {
+       "id": "v.3",
+       "es": "no",
+       "ipa": "no",
+       "lv": "ne (prieš veiksmažodį)"
+      },
+      {
+       "id": "v.4",
+       "es": "trabajar",
+       "ipa": "trabaCHAR",
+       "lv": "dirbti"
+      },
+      {
+       "id": "v.5",
+       "es": "preguntar",
+       "ipa": "pregunTAR",
+       "lv": "klausti"
+      },
+      {
+       "id": "v.6",
+       "es": "¿qué hace?",
+       "ipa": "ke Athe",
+       "lv": "ką jis / ji daro?"
+      },
+      {
+       "id": "v.7",
+       "es": "¿qué hacen?",
+       "ipa": "ke Athen",
+       "lv": "ką jie / jos daro?"
+      },
+      {
+       "id": "v.8",
+       "es": "pero",
+       "ipa": "PEro",
+       "lv": "bet"
+      },
+      {
+       "id": "v.9",
+       "es": "responder",
+       "ipa": "responDER",
+       "lv": "atsakyti"
+      },
+      {
+       "id": "v.10",
+       "es": "hacer cuentas",
+       "ipa": "aTHER KUENtas",
+       "lv": "skaičiuoti (spręsti uždavinius)"
+      },
+      {
+       "id": "v.11",
+       "es": "dibujar",
+       "ipa": "dibuCHAR",
+       "lv": "piešti"
+      },
+      {
+       "id": "v.12",
+       "es": "María",
+       "ipa": "maRIa",
+       "lv": "Marija"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Tarimas",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Raidė j skamba kaip lietuvių ch, tik stipriau: *jugar* (chuGAR), *trabajar* (trabaCHAR), *dibujar* (dibuCHAR)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Raidė h netariama: *hacer* (aTHER)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Raidė c prieš e ir i Ispanijoje tariama liežuvio galiuką laikant tarp dantų, kaip th anglų kalbos žodyje „think“. Skliaustuose tai rašome th: *hace* (Athe)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Raidė g prieš a, o ir u skamba kaip lietuvių g: *jugar*, *pregunta*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "1. Veiksmažodžiai su -er",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Veiksmažodžių su -er galūnės yra -o, -es, -e, -emos, -éis, -en. Veiksmažodžių su -ar (kaip *trabajar*) galūnės yra tokios pačios kaip *cantar*."
+      }
+     ]
+    },
+    {
+     "id": "g-resp",
+     "title": "*responder*",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "yo respondo",
+       "lv": "aš atsakau"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú respondes",
+       "lv": "tu atsakai"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella responde",
+       "lv": "jis / ji atsako"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros respondemos",
+       "lv": "mes atsakome"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros respondéis",
+       "lv": "jūs atsakote"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas responden",
+       "lv": "jie / jos atsako"
+      }
+     ]
+    },
+    {
+     "title": "*trabajar*",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "yo trabajo",
+       "lv": "aš dirbu"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú trabajas",
+       "lv": "tu dirbi"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella trabaja",
+       "lv": "jis / ji dirba"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros trabajamos",
+       "lv": "mes dirbame"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros trabajáis",
+       "lv": "jūs dirbate"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas trabajan",
+       "lv": "jie / jos dirba"
+      }
+     ]
+    },
+    {
+     "title": "*hacer* — daryti",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Netaisyklinga yra tik forma *yo hago*."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo hago",
+       "lv": "aš darau"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú haces",
+       "lv": "tu darai"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella hace",
+       "lv": "jis / ji daro"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros hacemos",
+       "lv": "mes darome"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros hacéis",
+       "lv": "jūs darote"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas hacen",
+       "lv": "jie / jos daro"
+      }
+     ]
+    },
+    {
+     "title": "*jugar* — žaisti",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "Kirčiuotame skiemenyje vietoj u yra ue. Formų *nosotros* ir *vosotros* kirtis yra galūnėje, todėl ten lieka u."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo juego",
+       "lv": "aš žaidžiu"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú juegas",
+       "lv": "tu žaidi"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella juega",
+       "lv": "jis / ji žaidžia"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros jugamos",
+       "lv": "mes žaidžiame"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros jugáis",
+       "lv": "jūs žaidžiate"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas juegan",
+       "lv": "jie / jos žaidžia"
+      }
+     ]
+    },
+    {
+     "title": "2. Klausiamasis žodis",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Klausiamuosiuose sakiniuose, kurie prasideda klausiamuoju žodžiu, pavyzdžiui, ką? kas? kuris? kodėl?, veiksmažodis eina iškart po klausiamojo žodžio. Klausiamieji žodžiai turi kirčio ženklą: *qué*, *quién*."
+      },
+      {
+       "id": "g6.2",
+       "es": "¿Qué haces?",
+       "lv": "Ką tu darai?"
+      },
+      {
+       "id": "g6.3",
+       "es": "¿Qué hace él?",
+       "lv": "Ką jis daro?"
+      },
+      {
+       "id": "g6.4",
+       "es": "¿Qué hace ella?",
+       "lv": "Ką ji daro?"
+      },
+      {
+       "id": "g6.5",
+       "es": "¿Qué hacen ellos?",
+       "lv": "Ką jie / jos daro?"
+      }
+     ]
+    },
+    {
+     "title": "3. Neigimas su no",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Neiginys *no* rašomas prieš pat veiksmažodį."
+      },
+      {
+       "id": "g7.2",
+       "es": "Él no viene.",
+       "lv": "Jis neateina."
+      },
+      {
+       "id": "g7.3",
+       "es": "No cantan.",
+       "lv": "Jie nedainuoja."
+      },
+      {
+       "id": "g7.4",
+       "lv": "Atsakyme *no* gali būti du kartus: pirmasis reiškia „ne“ kaip atsakymą, antrasis — neiginį prieš veiksmažodį."
+      },
+      {
+       "id": "g7.5",
+       "es": "No, no juego.",
+       "lv": "Ne, aš nežaidžiu."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Išversk",
+   "intro": "Pasakyk ispaniškai. Paskui kortelėje pamatysi atsakymą.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kas klausia?",
+       "es": "¿Quién pregunta?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Pablas klausia.",
+       "es": "Pablo pregunta."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Jie klausia.",
+       "es": "Ellos preguntan.",
+       "also": [
+        "Preguntan."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Ar Pablas atsako?",
+       "es": "¿Responde Pablo?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Ne, jis neatsako, jis klausia.",
+       "es": "No, él no responde, pregunta.",
+       "also": [
+        "No, no responde, pregunta."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Ar Pablas ir Marija dainuoja?",
+       "es": "¿Cantan Pablo y María?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Ne, jie nedainuoja, jie skaičiuoja.",
+       "es": "No, no cantan, hacen cuentas.",
+       "also": [
+        "No, ellos no cantan, hacen cuentas."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Ką tu darai?",
+       "es": "¿Qué haces?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Aš stoviu ir dainuoju.",
+       "es": "Estoy de pie y canto."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ar jūs piešiate?",
+       "es": "¿Dibujáis?",
+       "also": [
+        "¿Dibujáis vosotros?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Taip, mes piešiame, bet Marija žaidžia.",
+       "es": "Sí, dibujamos, pero María juega."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Ką jūs darote?",
+       "es": "¿Qué hacéis?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Mes ateiname ir atsakome.",
+       "es": "Venimos y respondemos."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Kas eina?",
+       "es": "¿Quién va?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Mes einame.",
+       "es": "Nosotros vamos."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

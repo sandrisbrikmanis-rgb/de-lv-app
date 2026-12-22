@@ -1,0 +1,545 @@
+{
+ "id": "lesson3",
+ "title": "3 pamoka",
+ "subtitle": "Dialogai, žodžiai, tarimas, gramatika ir vertimas",
+ "intro": "Trečioji pamoka: dialogai, žodžiai, tarimas, gramatika ir vertimas.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogai / sakiniai",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Quién hace cuentas y dibuja? Nosotros hacemos cuentas y dibujamos.",
+       "lv": "Kas skaičiuoja ir piešia? Mes skaičiuojame ir piešiame."
+      },
+      {
+       "id": "d.2",
+       "es": "¿Quién viene? Pablo y Ana vienen.",
+       "lv": "Kas ateina? Pablas ir Ana ateina."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Qué hay aquí? Aquí hay una mesa.",
+       "lv": "Kas čia stovi? Čia stovi stalas."
+      },
+      {
+       "id": "d.4",
+       "es": "¿Qué hay allí? Allí hay un banco.",
+       "lv": "Kas ten stovi? Ten stovi suolas."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Qué hay aquí? Aquí hay un libro.",
+       "lv": "Kas čia yra? Čia yra knyga."
+      },
+      {
+       "id": "d.6",
+       "es": "¿Qué hay allí? Allí hay un cuaderno.",
+       "lv": "Kas ten yra? Ten yra sąsiuvinis."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Qué cuelga aquí? Aquí cuelga un cuadro.",
+       "lv": "Kas čia kabo? Čia kabo paveikslas."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Qué cuelga allí? Allí cuelga una pizarra.",
+       "lv": "Kas ten kabo? Ten kabo lenta."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Cómo es el libro? El libro es grueso.",
+       "lv": "Kokia yra knyga? Knyga yra stora."
+      },
+      {
+       "id": "d.10",
+       "es": "¿Cómo es el cuaderno? El cuaderno es fino.",
+       "lv": "Koks yra sąsiuvinis? Sąsiuvinis yra plonas."
+      },
+      {
+       "id": "d.11",
+       "es": "¿Cómo es el banco? El banco es bajo.",
+       "lv": "Koks yra suolas? Suolas yra žemas."
+      },
+      {
+       "id": "d.12",
+       "es": "¿Cómo es la mesa? La mesa es alta.",
+       "lv": "Koks yra stalas? Stalas yra aukštas."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Žodžiai",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "quién",
+       "lv": "kas (apie žmogų)",
+       "ipa": "kjen"
+      },
+      {
+       "id": "v.2",
+       "es": "qué",
+       "lv": "kas (apie daiktą)",
+       "ipa": "ke"
+      },
+      {
+       "id": "v.3",
+       "es": "aquí",
+       "lv": "čia",
+       "ipa": "aKI"
+      },
+      {
+       "id": "v.4",
+       "es": "allí",
+       "lv": "ten",
+       "ipa": "aJI"
+      },
+      {
+       "id": "v.5",
+       "es": "la mesa",
+       "lv": "stalas",
+       "ipa": "la MEsa"
+      },
+      {
+       "id": "v.6",
+       "es": "una mesa",
+       "lv": "stalas",
+       "ipa": "Una MEsa"
+      },
+      {
+       "id": "v.7",
+       "es": "el banco",
+       "lv": "suolas",
+       "ipa": "el BANko"
+      },
+      {
+       "id": "v.8",
+       "es": "un banco",
+       "lv": "suolas",
+       "ipa": "un BANko"
+      },
+      {
+       "id": "v.9",
+       "es": "hay",
+       "lv": "yra",
+       "ipa": "ai"
+      },
+      {
+       "id": "v.10",
+       "es": "¿hay un libro aquí?",
+       "lv": "ar čia yra knyga?",
+       "ipa": "ai un LIbro aKI"
+      },
+      {
+       "id": "v.11",
+       "es": "el libro",
+       "lv": "knyga",
+       "ipa": "el LIbro"
+      },
+      {
+       "id": "v.12",
+       "es": "un libro",
+       "lv": "knyga",
+       "ipa": "un LIbro"
+      },
+      {
+       "id": "v.13",
+       "es": "colgar",
+       "lv": "kaboti",
+       "ipa": "kolGAR"
+      },
+      {
+       "id": "v.14",
+       "es": "cuelga",
+       "lv": "kabo",
+       "ipa": "KUELga"
+      },
+      {
+       "id": "v.15",
+       "es": "el cuadro",
+       "lv": "paveikslas",
+       "ipa": "el KUAdro"
+      },
+      {
+       "id": "v.16",
+       "es": "un cuadro",
+       "lv": "paveikslas",
+       "ipa": "un KUAdro"
+      },
+      {
+       "id": "v.17",
+       "es": "la pizarra",
+       "lv": "lenta",
+       "ipa": "la piTHArra"
+      },
+      {
+       "id": "v.18",
+       "es": "una pizarra",
+       "lv": "lenta",
+       "ipa": "Una piTHArra"
+      },
+      {
+       "id": "v.19",
+       "es": "¿cómo es?",
+       "lv": "koks yra? kokia yra?",
+       "ipa": "KOmo es"
+      },
+      {
+       "id": "v.20",
+       "es": "es",
+       "lv": "ir",
+       "ipa": "es"
+      },
+      {
+       "id": "v.21",
+       "es": "grueso",
+       "lv": "storas",
+       "ipa": "GRUEso"
+      },
+      {
+       "id": "v.22",
+       "es": "el cuaderno",
+       "lv": "sąsiuvinis",
+       "ipa": "el kuaDERno"
+      },
+      {
+       "id": "v.23",
+       "es": "un cuaderno",
+       "lv": "sąsiuvinis",
+       "ipa": "un kuaDERno"
+      },
+      {
+       "id": "v.24",
+       "es": "fino",
+       "lv": "plonas",
+       "ipa": "FIno"
+      },
+      {
+       "id": "v.25",
+       "es": "bajo",
+       "lv": "žemas",
+       "ipa": "BAcho"
+      },
+      {
+       "id": "v.26",
+       "es": "alto",
+       "lv": "aukštas",
+       "ipa": "ALto"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Tarimas",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Raidė h netariama, o ay skamba kaip ai: *hay* (ai)."
+      },
+      {
+       "id": "i.2",
+       "lv": "ue ir ua tariami greitai, vienu skiemeniu: *grueso* (GRUEso), *cuelga* (KUELga), *cuadro* (KUAdro)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Raidės rr tariamos keliais liežuvio virptelėjimais. Raidė z Ispanijoje tariama kaip th anglų kalbos žodyje „think“: *pizarra* (piTHArra)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Raidė j tariama kaip lietuvių ch: *bajo* (BAcho)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "1. Veiksnys",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Veiksnys atsako į klausimą *¿quién?* arba *¿qué?*. Su *quién* klausiama apie žmones, su *qué* — apie daiktus."
+      },
+      {
+       "id": "g1.2",
+       "es": "¿Quién canta? — Ella canta.",
+       "lv": "Kas dainuoja? — Ji dainuoja."
+      },
+      {
+       "id": "g1.3",
+       "es": "¿Qué hay aquí? — Aquí hay un libro.",
+       "lv": "Kas čia yra? — Čia yra knyga."
+      }
+     ]
+    },
+    {
+     "title": "2. Artikeliai",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Ispanų kalbos daiktavardžiai yra dviejų giminių: vyriškosios ir moteriškosios. Prieš daiktavardį paprastai eina artikelis. Jis neverčiamas. Giminė dažnai nesutampa su lietuvių kalba: *la mesa* yra moteriškosios giminės, o stalas — vyriškosios. Tačiau *el banco* ir suolas abu yra vyriškosios giminės."
+      },
+      {
+       "id": "g2.2",
+       "es": "el libro — los libros",
+       "lv": "žymimasis artikelis, vyriškoji giminė"
+      },
+      {
+       "id": "g2.3",
+       "es": "la mesa — las mesas",
+       "lv": "žymimasis artikelis, moteriškoji giminė"
+      },
+      {
+       "id": "g2.4",
+       "es": "un libro — unos libros",
+       "lv": "nežymimasis artikelis, vyriškoji giminė: knyga — kelios knygos"
+      },
+      {
+       "id": "g2.5",
+       "es": "una mesa — unas mesas",
+       "lv": "nežymimasis artikelis, moteriškoji giminė: stalas — keli stalai"
+      },
+      {
+       "id": "g2.6",
+       "lv": "Daugiau apie artikelius — gramatikos puslapyje „Artikeliai“."
+      }
+     ]
+    },
+    {
+     "title": "3. Vardai",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Prieš asmenvardžius artikelis nevartojamas."
+      },
+      {
+       "id": "g3.2",
+       "es": "Luis juega, pero María canta.",
+       "lv": "Luisas žaidžia, bet Marija dainuoja."
+      }
+     ]
+    },
+    {
+     "title": "4. Veiksmažodžio vieta",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Tiesioginiame sakinyje paprastai pirma eina veiksnys, paskui veiksmažodis. Jei sakinys prasideda žodžiu *aquí* arba *allí*, veiksmažodis dažnai eina iškart po jo."
+      },
+      {
+       "id": "g4.2",
+       "es": "Aquí cuelga un cuadro.",
+       "lv": "Čia kabo paveikslas."
+      },
+      {
+       "id": "g4.3",
+       "es": "El cuadro cuelga aquí.",
+       "lv": "Paveikslas kabo čia."
+      }
+     ]
+    },
+    {
+     "title": "5. stovėti / būti / kaboti",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Vokiškai pasakoma, ar daiktas stovi, guli, ar kabo. Ispaniškai paprastai sakoma tiesiog *hay* — yra."
+      },
+      {
+       "id": "g5.2",
+       "es": "Aquí hay una mesa.",
+       "lv": "Čia stovi stalas."
+      },
+      {
+       "id": "g5.3",
+       "es": "Aquí hay un libro.",
+       "lv": "Čia yra knyga."
+      },
+      {
+       "id": "g5.4",
+       "lv": "Jei daiktas kabo, galima sakyti *cuelga*."
+      },
+      {
+       "id": "g5.5",
+       "es": "Allí cuelga una pizarra.",
+       "lv": "Ten kabo lenta."
+      },
+      {
+       "id": "g5.6",
+       "lv": "Po *hay* paprastai vartojamas *un* arba *una*, o ne *el* ar *la*. Forma *hay* nesikeičia ir daugiskaitoje: *hay dos libros*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Išversk",
+   "intro": "Pasakyk ispaniškai. Paskui kortelėje pamatysi atsakymą.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Ar tu skaičiuoji?",
+       "es": "¿Haces cuentas?",
+       "also": [
+        "¿Tú haces cuentas?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ne, aš neskaičiuoju, aš piešiu.",
+       "es": "No, no hago cuentas, dibujo."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kas ten stovi?",
+       "es": "¿Qué hay allí?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Ten stovi stalas.",
+       "es": "Allí hay una mesa."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Kas čia yra?",
+       "es": "¿Qué hay aquí?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Čia yra knyga.",
+       "es": "Aquí hay un libro."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Ar knyga plona?",
+       "es": "¿Es fino el libro?",
+       "also": [
+        "¿El libro es fino?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Ne, knyga stora.",
+       "es": "No, el libro es grueso."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Kas yra plonas?",
+       "es": "¿Qué es fino?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Sąsiuvinis yra plonas.",
+       "es": "El cuaderno es fino."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Koks yra suolas?",
+       "es": "¿Cómo es el banco?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Suolas yra žemas.",
+       "es": "El banco es bajo."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Koks yra stalas?",
+       "es": "¿Cómo es la mesa?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Stalas yra aukštas.",
+       "es": "La mesa es alta."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Ar ten yra sąsiuvinis?",
+       "es": "¿Hay un cuaderno allí?",
+       "also": [
+        "¿Allí hay un cuaderno?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Taip, ten yra sąsiuvinis.",
+       "es": "Sí, allí hay un cuaderno."
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Ar Pablas ateina?",
+       "es": "¿Viene Pablo?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Ne, Pablas neateina, jis stovi.",
+       "es": "No, Pablo no viene, está de pie."
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Kas čia kabo?",
+       "es": "¿Qué cuelga aquí?"
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Čia kabo paveikslas.",
+       "es": "Aquí cuelga un cuadro."
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Kas ten kabo?",
+       "es": "¿Qué cuelga allí?"
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Ten kabo lenta.",
+       "es": "Allí cuelga una pizarra."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

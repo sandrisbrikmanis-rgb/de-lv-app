@@ -1,0 +1,794 @@
+{
+ "id": "lesson21",
+ "title": "21 pamoka",
+ "subtitle": "¿de dónde? / ¿adónde? / ¿dónde?, de / desde / con",
+ "intro": "Dvidešimt pirmoji pamoka: ¿de dónde? (iš kur?), ¿adónde? ir ¿dónde?, prielinksniai de, desde ir con.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekstas / Skaitymas",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Los leñadores trabajan en el granero.",
+       "lv": "Malkų kirtėjai dirba daržinėje."
+      },
+      {
+       "id": "d.2",
+       "es": "Sierran y parten leña.",
+       "lv": "Jie pjauna ir skaldo malkas."
+      },
+      {
+       "id": "d.3",
+       "es": "Tienen sierras y hachas.",
+       "lv": "Jie turi pjūklų ir kirvių."
+      },
+      {
+       "id": "d.4",
+       "es": "Dos hombres sierran con una sierra; un hombre parte la leña con un hacha.",
+       "lv": "Du vyrai pjauna vienu pjūklu; vienas vyras skaldo malkas kirviu."
+      },
+      {
+       "id": "d.5",
+       "es": "El padre está en el campo.",
+       "lv": "Tėvas yra lauke."
+      },
+      {
+       "id": "d.6",
+       "es": "Viene del campo.",
+       "lv": "Jis ateina iš lauko."
+      },
+      {
+       "id": "d.7",
+       "es": "Tiene un hacha en la mano.",
+       "lv": "Jis turi rankoje kirvį."
+      },
+      {
+       "id": "d.8",
+       "es": "Quiere ir al granero.",
+       "lv": "Jis nori eiti į daržinę."
+      },
+      {
+       "id": "d.9",
+       "es": "Quiere ayudar a los leñadores.",
+       "lv": "Jis nori padėti malkų kirtėjams."
+      },
+      {
+       "id": "d.10",
+       "es": "Un hombre baja de la montaña.",
+       "lv": "Kažkoks vyras leidžiasi nuo kalno."
+      },
+      {
+       "id": "d.11",
+       "es": "Cruza el puente y llega al patio.",
+       "lv": "Jis eina per tiltą ir ateina į kiemą."
+      },
+      {
+       "id": "d.12",
+       "es": "Quiere hablar con el padre.",
+       "lv": "Jis nori kalbėti su tėvu."
+      },
+      {
+       "id": "d.13",
+       "es": "La madre sale de casa.",
+       "lv": "Motina išeina iš namų."
+      },
+      {
+       "id": "d.14",
+       "es": "Va al patio y llama al padre.",
+       "lv": "Ji eina į kiemą ir šaukia tėvą."
+      },
+      {
+       "id": "d.15",
+       "es": "El padre sale del granero.",
+       "lv": "Tėvas išeina iš daržinės."
+      },
+      {
+       "id": "d.16",
+       "es": "Saluda al hombre y entra con él en la habitación.",
+       "lv": "Jis pasveikina vyrą ir kartu su juo įeina į kambarį."
+      },
+      {
+       "id": "d.17",
+       "es": "La granjera sale de la cocina.",
+       "lv": "Ūkininkė išeina iš virtuvės."
+      },
+      {
+       "id": "d.18",
+       "es": "Tiene que ir a buscar leche.",
+       "lv": "Ji turi atnešti pieno."
+      },
+      {
+       "id": "d.19",
+       "es": "Corre al sótano.",
+       "lv": "Ji skuba į rūsį."
+      },
+      {
+       "id": "d.20",
+       "es": "Coge la leche.",
+       "lv": "Ji paima pieną."
+      },
+      {
+       "id": "d.21",
+       "es": "Sube del sótano con un cubo.",
+       "lv": "Ji lipa iš rūsio su kibiru."
+      },
+      {
+       "id": "d.22",
+       "es": "Vuelve a la cocina.",
+       "lv": "Ji grįžta į virtuvę."
+      },
+      {
+       "id": "d.23",
+       "es": "Trabaja con aplicación en la cocina.",
+       "lv": "Ji stropiai dirba virtuvėje."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Žodžiai",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "el leñador",
+       "lv": "malkų kirtėjas",
+       "ipa": "el leniaDOR"
+      },
+      {
+       "id": "v.2",
+       "es": "serrar",
+       "lv": "pjauti pjūklu",
+       "ipa": "seRRAR"
+      },
+      {
+       "id": "v.3",
+       "es": "partir leña",
+       "lv": "skaldyti malkas",
+       "ipa": "parTIR LEnia"
+      },
+      {
+       "id": "v.4",
+       "es": "el hacha",
+       "lv": "kirvis",
+       "ipa": "el Ača"
+      },
+      {
+       "id": "v.5",
+       "es": "de",
+       "lv": "no",
+       "ipa": "de"
+      },
+      {
+       "id": "v.6",
+       "es": "desde",
+       "lv": "nuo (kurios nors vietos)",
+       "ipa": "DESde"
+      },
+      {
+       "id": "v.7",
+       "es": "con",
+       "lv": "su",
+       "ipa": "kon"
+      },
+      {
+       "id": "v.8",
+       "es": "ayudar",
+       "lv": "padėti",
+       "ipa": "ajuDAR"
+      },
+      {
+       "id": "v.9",
+       "es": "salir de",
+       "lv": "išeiti iš",
+       "ipa": "saLIR de"
+      },
+      {
+       "id": "v.10",
+       "es": "yo salgo",
+       "lv": "aš išeinu",
+       "ipa": "jo SALgo"
+      },
+      {
+       "id": "v.11",
+       "es": "tú sales",
+       "lv": "tu išeini",
+       "ipa": "tu SAles"
+      },
+      {
+       "id": "v.12",
+       "es": "él sale",
+       "lv": "jis išeina",
+       "ipa": "el SAle"
+      },
+      {
+       "id": "v.13",
+       "es": "bajar de",
+       "lv": "nulipti, leistis nuo",
+       "ipa": "baCHAR de"
+      },
+      {
+       "id": "v.14",
+       "es": "llamar",
+       "lv": "šaukti",
+       "ipa": "jaMAR"
+      },
+      {
+       "id": "v.15",
+       "es": "ir a buscar",
+       "lv": "eiti ko nors atnešti, atnešti",
+       "ipa": "ir a busKAR"
+      },
+      {
+       "id": "v.16",
+       "es": "correr",
+       "lv": "bėgti, skubėti",
+       "ipa": "koRRER"
+      },
+      {
+       "id": "v.17",
+       "es": "volver",
+       "lv": "grįžti, eiti atgal",
+       "ipa": "bolBER"
+      },
+      {
+       "id": "v.18",
+       "es": "encontrar",
+       "lv": "rasti",
+       "ipa": "enkonTRAR"
+      },
+      {
+       "id": "v.19",
+       "es": "ver",
+       "lv": "matyti",
+       "ipa": "ber"
+      },
+      {
+       "id": "v.20",
+       "es": "tú ves",
+       "lv": "tu matai",
+       "ipa": "tu bes"
+      },
+      {
+       "id": "v.21",
+       "es": "él ve",
+       "lv": "jis mato",
+       "ipa": "el be"
+      },
+      {
+       "id": "v.22",
+       "es": "con aplicación",
+       "lv": "stropiai",
+       "ipa": "kon aplikaTHJON"
+      },
+      {
+       "id": "v.23",
+       "es": "el granero",
+       "lv": "daržinė",
+       "ipa": "el graNEro"
+      },
+      {
+       "id": "v.24",
+       "es": "el campo",
+       "lv": "laukas",
+       "ipa": "el KAMpo"
+      },
+      {
+       "id": "v.25",
+       "es": "la montaña",
+       "lv": "kalnas",
+       "ipa": "la monTAnia"
+      },
+      {
+       "id": "v.26",
+       "es": "el puente",
+       "lv": "tiltas",
+       "ipa": "el PUENte"
+      },
+      {
+       "id": "v.27",
+       "es": "el patio",
+       "lv": "kiemas",
+       "ipa": "el PAtjo"
+      },
+      {
+       "id": "v.28",
+       "es": "el sótano",
+       "lv": "rūsys",
+       "ipa": "el SOtano"
+      },
+      {
+       "id": "v.29",
+       "es": "la cocina",
+       "lv": "virtuvė",
+       "ipa": "la koTHIna"
+      },
+      {
+       "id": "v.30",
+       "es": "la leche",
+       "lv": "pienas",
+       "ipa": "la LEče"
+      },
+      {
+       "id": "v.31",
+       "es": "el cubo",
+       "lv": "kibiras",
+       "ipa": "el KUbo"
+      },
+      {
+       "id": "v.32",
+       "es": "la sierra",
+       "lv": "pjūklas",
+       "ipa": "la SJErra"
+      },
+      {
+       "id": "v.33",
+       "es": "llegar",
+       "lv": "atvykti, ateiti",
+       "ipa": "jeGAR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "*de*, *desde*, *con*",
+     "items": [
+      {
+       "id": "g1.1",
+       "es": "de",
+       "lv": "iš, nuo"
+      },
+      {
+       "id": "g1.2",
+       "es": "desde",
+       "lv": "nuo (kurios nors vietos, kurio nors laiko)"
+      },
+      {
+       "id": "g1.3",
+       "es": "con",
+       "lv": "su"
+      },
+      {
+       "id": "g1.4",
+       "es": "con el hombre",
+       "lv": "su vyru"
+      },
+      {
+       "id": "g1.5",
+       "es": "del campo",
+       "lv": "iš lauko"
+      },
+      {
+       "id": "g1.6",
+       "es": "de la cocina",
+       "lv": "iš virtuvės"
+      },
+      {
+       "id": "g1.7",
+       "lv": "Daiktavardis po prielinksnio nesikeičia. *de* + *el* = *del* (19 ir 20 pamokos)."
+      }
+     ],
+     "id": "g-de"
+    },
+    {
+     "title": "Iš kur? — *¿de dónde?*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Vokiškai yra du žodžiai (aus ir von), lietuviškai — taip pat du (iš ir nuo), o ispaniškai užtenka vieno — *de*. Kaip vyksta judėjimas, rodo veiksmažodis: *salir de* — išeiti iš, *sacar de* — išimti iš, *bajar de* — nulipti nuo, *quitar de* — nuimti nuo."
+      },
+      {
+       "id": "g2.2",
+       "es": "La granjera está en la cocina.",
+       "lv": "Ūkininkė yra virtuvėje."
+      },
+      {
+       "id": "g2.3",
+       "es": "¿De dónde sale?",
+       "lv": "Iš kur ji išeina?"
+      },
+      {
+       "id": "g2.4",
+       "es": "Sale de la cocina.",
+       "lv": "Ji išeina iš virtuvės."
+      },
+      {
+       "id": "g2.5",
+       "es": "El libro está en el armario.",
+       "lv": "Knyga yra spintoje."
+      },
+      {
+       "id": "g2.6",
+       "es": "Saco el libro del armario.",
+       "lv": "Aš išimu knygą iš spintos."
+      },
+      {
+       "id": "g2.7",
+       "es": "El niño está en el tejado.",
+       "lv": "Berniukas yra ant stogo."
+      },
+      {
+       "id": "g2.8",
+       "es": "Baja del tejado.",
+       "lv": "Jis lipa nuo stogo."
+      },
+      {
+       "id": "g2.9",
+       "es": "Quito el libro del armario.",
+       "lv": "Aš nuimu knygą nuo spintos."
+      }
+     ],
+     "id": "g-dedonde"
+    },
+    {
+     "title": "*¿de dónde?* / *¿adónde?* / *¿dónde?*",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "¿De dónde viene? — Viene del campo.",
+       "lv": "Iš kur jis ateina? — Iš lauko."
+      },
+      {
+       "id": "g3.2",
+       "es": "¿Adónde va? — Va al granero.",
+       "lv": "Kur link jis eina? — Į daržinę."
+      },
+      {
+       "id": "g3.3",
+       "es": "¿Dónde trabaja? — Trabaja en el granero.",
+       "lv": "Kur jis dirba? — Daržinėje."
+      }
+     ],
+     "id": "g-trisj"
+    },
+    {
+     "title": "Nuo kurio nors žmogaus — *de casa de*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Jei ateinama nuo kurio nors žmogaus (iš jo namų), ispaniškai sakoma *de casa de*: *Venimos de casa del amigo.* — Mes ateiname nuo draugo."
+      }
+     ],
+     "id": "g-casade"
+    },
+    {
+     "title": "Medžiaga",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Medžiaga, iš kurios kas nors padaryta, nurodoma su *de* (20 pamoka)."
+      },
+      {
+       "id": "g5.2",
+       "es": "Las puertas son de madera.",
+       "lv": "Durys yra iš medžio."
+      },
+      {
+       "id": "g5.3",
+       "es": "Las ventanas son de vidrio.",
+       "lv": "Langai yra iš stiklo."
+      },
+      {
+       "id": "g5.4",
+       "es": "Las almohadas son de plumas.",
+       "lv": "Pagalvės yra iš plunksnų."
+      },
+      {
+       "id": "g5.5",
+       "es": "Con la lana se hace ropa.",
+       "lv": "Iš vilnos gaminami drabužiai."
+      }
+     ],
+     "id": "g-mat"
+    },
+    {
+     "title": "*volver* ir *volver a*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*volver* reiškia „grįžti, eiti atgal“. *volver a* + veiksmažodžio bendratis reiškia „vėl ką nors daryti“ (17 pamoka)."
+      },
+      {
+       "id": "g6.2",
+       "es": "Vuelve a la cocina.",
+       "lv": "Ji grįžta į virtuvę."
+      },
+      {
+       "id": "g6.3",
+       "es": "Vuelve a trabajar.",
+       "lv": "Ji vėl dirba."
+      }
+     ],
+     "id": "g-volver"
+    },
+    {
+     "title": "*salir* — išeiti",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "*salir* forma „aš“ yra *salgo*, kitos formos įprastos (kaip *vivir*)."
+      },
+      {
+       "id": "g7.1",
+       "es": "yo salgo",
+       "lv": "aš išeinu"
+      },
+      {
+       "id": "g7.2",
+       "es": "tú sales",
+       "lv": "tu išeini"
+      },
+      {
+       "id": "g7.3",
+       "es": "él / ella sale",
+       "lv": "jis / ji išeina"
+      },
+      {
+       "id": "g7.4",
+       "es": "nosotros salimos",
+       "lv": "mes išeiname"
+      },
+      {
+       "id": "g7.5",
+       "es": "vosotros salís",
+       "lv": "jūs išeinate"
+      },
+      {
+       "id": "g7.6",
+       "es": "ellos / ellas salen",
+       "lv": "jie / jos išeina"
+      }
+     ],
+     "id": "g-salir"
+    },
+    {
+     "title": "*el hacha*, *un hacha*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "*hacha* yra moteriškosios giminės žodis, bet, kaip ir *el agua*, vienaskaitoje sakoma *el hacha*, *un hacha*. Daugiskaita — *las hachas*."
+      }
+     ],
+     "id": "g-hacha"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Tarimas",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Raidė h netariama, o ch skamba kaip č: *hacha* (Ača)."
+      },
+      {
+       "id": "i.2",
+       "lv": "ñ skamba kaip minkštasis n žodyje „ponia“: *leñador* (leniaDOR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Raidės ll tariamos kaip j: *llegar* (jeGAR), *llamar* (jaMAR)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Raidės rr tariamos keliais liežuvio virptelėjimais: *serrar* (seRRAR), *correr* (koRRER)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Raidė j tariama kaip ch: *bajar* (baCHAR)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Pratimas",
+   "intro": "Atsakyk pagal skaitymo tekstą.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "¿De dónde viene el padre? → El padre viene del campo.",
+       "lv": "klausimas → atsakymas"
+      },
+      {
+       "id": "u.2",
+       "es": "¿Adónde quiere ir? → Quiere ir al granero.",
+       "lv": "klausimas → atsakymas"
+      },
+      {
+       "id": "u.3",
+       "es": "¿Dónde habla con los leñadores? → Habla con los leñadores en el granero.",
+       "lv": "klausimas → atsakymas"
+      },
+      {
+       "id": "u.4",
+       "es": "¿De dónde baja el hombre? → El hombre baja de la montaña.",
+       "lv": "klausimas → atsakymas"
+      },
+      {
+       "id": "u.5",
+       "es": "¿Adónde llega? → Llega al patio.",
+       "lv": "klausimas → atsakymas"
+      },
+      {
+       "id": "u.6",
+       "es": "¿Dónde encuentra al padre? → Encuentra al padre en el patio.",
+       "lv": "klausimas → atsakymas"
+      },
+      {
+       "id": "u.7",
+       "es": "¿De dónde sale la madre? → La madre sale de casa.",
+       "lv": "klausimas → atsakymas"
+      },
+      {
+       "id": "u.8",
+       "es": "¿Adónde va? → Va al patio.",
+       "lv": "klausimas → atsakymas"
+      },
+      {
+       "id": "u.9",
+       "es": "¿Dónde ve al hombre? → Ve al hombre en el patio.",
+       "lv": "klausimas → atsakymas"
+      },
+      {
+       "id": "u.10",
+       "es": "¿De dónde sale la granjera? → La granjera sale de la cocina.",
+       "lv": "klausimas → atsakymas"
+      },
+      {
+       "id": "u.11",
+       "es": "¿Adónde corre? → Corre al sótano.",
+       "lv": "klausimas → atsakymas"
+      },
+      {
+       "id": "u.12",
+       "es": "¿Dónde hay un cubo con leche? → Hay un cubo con leche en el sótano.",
+       "lv": "klausimas → atsakymas"
+      },
+      {
+       "id": "u.13",
+       "es": "¿De dónde sube? → Sube del sótano.",
+       "lv": "klausimas → atsakymas"
+      },
+      {
+       "id": "u.14",
+       "es": "¿Adónde vuelve? → Vuelve a la cocina.",
+       "lv": "klausimas → atsakymas"
+      },
+      {
+       "id": "u.15",
+       "es": "¿Dónde trabaja con aplicación? → Trabaja con aplicación en la cocina.",
+       "lv": "klausimas → atsakymas"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Išversk",
+   "intro": "Pasakyk ispaniškai. Paskui kortelėje pamatysi atsakymą.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Visi sąsiuviniai yra kuprinėje.",
+       "es": "Todos los cuadernos están en la mochila."
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Aš išimu sąsiuvinius iš kuprinės.",
+       "es": "Saco los cuadernos de la mochila."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Aš išsitraukiu laikrodį iš kišenės.",
+       "es": "Saco el reloj del bolsillo."
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Kibiras su pienu stovi rūsyje.",
+       "es": "Hay un cubo con leche en el sótano.",
+       "also": [
+        "El cubo con leche está en el sótano."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Aš nešu kibirą iš rūsio.",
+       "es": "Saco el cubo del sótano.",
+       "also": [
+        "Subo el cubo del sótano."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Aš nusiimu kepurę nuo galvos.",
+       "es": "Me quito el gorro de la cabeza.",
+       "also": [
+        "Me quito el gorro."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Paveikslas kabo ant sienos.",
+       "es": "El cuadro está en la pared.",
+       "also": [
+        "El cuadro cuelga de la pared."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Tėvas nuima paveikslą nuo sienos.",
+       "es": "El padre quita el cuadro de la pared."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Natos guli ant pianino.",
+       "es": "Las partituras están sobre el piano.",
+       "also": [
+        "Las partituras están en el piano."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Aš nuimu natas nuo pianino.",
+       "es": "Quito las partituras del piano."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Mes ateiname nuo draugo.",
+       "es": "Venimos de casa del amigo."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Mes ateiname nuo draugės.",
+       "es": "Venimos de casa de la amiga."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Mes ateiname nuo mokytojo.",
+       "es": "Venimos de casa del profesor."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Visi ateina nuo draugo, nuo draugės, nuo mokytojo.",
+       "es": "Todos vienen de casa del amigo, de la amiga y del profesor."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

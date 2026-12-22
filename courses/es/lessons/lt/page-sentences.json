@@ -1,0 +1,247 @@
+{
+ "id": "pageSentences",
+ "title": "Sakinio sandara",
+ "subtitle": "¿ ? ¡ !, klausimas, no",
+ "intro": "Ispanų kalbos klausimą rodo klaustukai ir intonacija. Veiksmažodis dažnai eina pirmas, bet žodžių tvarka gali likti ir tokia pati kaip teiginyje.",
+ "sections": [
+  {
+   "key": "zimes",
+   "title": "Ženklai ¿ ? ir ¡ !",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "z.1",
+       "lv": "Ispaniškai klaustukas ir šauktukas rašomi ir sakinio pradžioje — apversti: *¿Vienes?* *¡Ven!*"
+      },
+      {
+       "id": "z.2",
+       "es": "¿Vienes?",
+       "lv": "Ar tu ateini?"
+      },
+      {
+       "id": "z.3",
+       "es": "¡Canta!",
+       "lv": "Dainuok!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautajums",
+   "title": "Klausimas",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "j.0",
+       "lv": "Klausime žodžių tvarka gali likti ta pati arba veiksmažodis atsiduria priekyje. Žodžio „ar“ atitikmens ispaniškai nereikia."
+      },
+      {
+       "id": "j.1",
+       "es": "Tú vienes.",
+       "lv": "Tu ateini."
+      },
+      {
+       "id": "j.2",
+       "es": "¿Vienes tú?",
+       "lv": "Ar tu ateini?"
+      },
+      {
+       "id": "j.3",
+       "es": "¿Tú vienes?",
+       "lv": "Ar tu ateini?"
+      },
+      {
+       "id": "j.4",
+       "es": "Él canta.",
+       "lv": "Jis dainuoja."
+      },
+      {
+       "id": "j.5",
+       "es": "¿Canta él?",
+       "lv": "Ar jis dainuoja?"
+      },
+      {
+       "id": "j.6",
+       "es": "¿Estás de pie? Sí, estoy de pie.",
+       "lv": "Ar tu stovi? Taip, aš stoviu."
+      },
+      {
+       "id": "j.7",
+       "es": "¿Vais vosotros? Sí, vamos.",
+       "lv": "Ar jūs einate? Taip, mes einame."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izlaiz",
+   "title": "Įvardis dažnai praleidžiamas",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.0",
+       "lv": "Jau veiksmažodžio galūnė parodo, kas atlieka veiksmą, todėl *yo*, *tú*, *él* … dažnai praleidžiami. Jie vartojami, kai reikia pabrėžti arba pasakyti aiškiau."
+      },
+      {
+       "id": "i.1",
+       "es": "Canto.",
+       "lv": "Aš dainuoju."
+      },
+      {
+       "id": "i.2",
+       "es": "¿Vienes?",
+       "lv": "Ar tu ateini?"
+      },
+      {
+       "id": "i.3",
+       "es": "Él canta, pero ella trabaja.",
+       "lv": "Jis dainuoja, bet ji dirba."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautvardi",
+   "title": "Klausimai su klausiamuoju žodžiu",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "q.0",
+       "lv": "Jei klausimas prasideda klausiamuoju žodžiu (*¿qué?*, *¿quién?* …), veiksmažodis eina iškart po jo. Klausiamasis žodis visada turi kirčio ženklą."
+      },
+      {
+       "id": "q.1",
+       "es": "¿Qué haces?",
+       "lv": "Ką tu darai?"
+      },
+      {
+       "id": "q.2",
+       "es": "¿Qué hace él?",
+       "lv": "Ką jis daro?"
+      },
+      {
+       "id": "q.3",
+       "es": "¿Qué hace ella?",
+       "lv": "Ką ji daro?"
+      },
+      {
+       "id": "q.4",
+       "es": "¿Qué hacen ellos?",
+       "lv": "Ką jie daro?"
+      },
+      {
+       "id": "q.5",
+       "es": "¿Quién canta?",
+       "lv": "Kas dainuoja?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "noliegums",
+   "title": "Neigimas su *no*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.0",
+       "lv": "*no* eina prieš veiksmažodį (vokiškai *nicht* eina po jo)."
+      },
+      {
+       "id": "n.1",
+       "es": "No juego.",
+       "lv": "Aš nežaidžiu."
+      },
+      {
+       "id": "n.2",
+       "es": "Pablo no pregunta.",
+       "lv": "Pablas neklausia."
+      },
+      {
+       "id": "n.3",
+       "es": "No viene.",
+       "lv": "Jis neateina."
+      },
+      {
+       "id": "n.4",
+       "es": "No cantan.",
+       "lv": "Jie / jos nedainuoja."
+      },
+      {
+       "id": "n.5",
+       "lv": "Ir atsakymas „ne“, ir neiginys prieš veiksmažodį ispaniškai yra *no*, todėl dažnai būna du *no*: *¿Juegas? No, no juego.* — Ar tu žaidi? Ne, aš nežaidžiu."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "2 pamokos sakiniai",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "es": "¿Juegas? No, no juego, trabajo.",
+       "lv": "Ar tu žaidi? Ne, aš nežaidžiu, aš dirbu."
+      },
+      {
+       "id": "t.2",
+       "es": "Pablo no pregunta, trabaja.",
+       "lv": "Pablas neklausia, jis dirba."
+      },
+      {
+       "id": "t.3",
+       "es": "¿Trabajas? No, no trabajo, canto.",
+       "lv": "Ar tu dirbi? Ne, aš nedirbu, aš dainuoju."
+      },
+      {
+       "id": "t.4",
+       "es": "¿Qué hace Pablo? Juega.",
+       "lv": "Ką daro Pablas? Jis žaidžia."
+      },
+      {
+       "id": "t.5",
+       "es": "¿Qué hace María? Canta.",
+       "lv": "Ką daro Marija? Ji dainuoja."
+      },
+      {
+       "id": "t.6",
+       "es": "Pablo juega, pero María canta.",
+       "lv": "Pablas žaidžia, bet Marija dainuoja."
+      },
+      {
+       "id": "t.7",
+       "es": "¿Cantáis? No, no cantamos, trabajamos.",
+       "lv": "Ar jūs dainuojate? Ne, mes nedainuojame, mes dirbame."
+      },
+      {
+       "id": "t.8",
+       "es": "¿Qué hacen Pablo y María? Preguntan. No responden.",
+       "lv": "Ką daro Pablas ir Marija? Jie klausia. Jie neatsako."
+      },
+      {
+       "id": "t.9",
+       "es": "¿Quién trabaja? Nosotros trabajamos. Hacemos cuentas y dibujamos.",
+       "lv": "Kas dirba? Mes dirbame. Mes skaičiuojame ir piešiame."
+      },
+      {
+       "id": "t.10",
+       "es": "Vienen, preguntan, responden, trabajan, juegan, cantan, van.",
+       "lv": "Jie ateina, klausia, atsako, dirba, žaidžia, dainuoja ir eina."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

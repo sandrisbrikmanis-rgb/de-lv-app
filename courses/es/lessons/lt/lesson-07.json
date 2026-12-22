@@ -1,0 +1,454 @@
+{
+ "id": "lesson7",
+ "title": "7 pamoka",
+ "subtitle": "Liepiamoji nuosaka, kreipimosi forma ir daugiskaita",
+ "intro": "Septintoji pamoka: liepiamoji nuosaka, kreipimosi forma ir daugiskaita.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogai / sakiniai",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Luis, ¡canta una canción! ¿Qué haces? Canto una canción.",
+       "lv": "Luisai, dainuok dainą! Ką tu darai? Aš dainuoju dainą."
+      },
+      {
+       "id": "d.2",
+       "es": "Luis y Elena, ¡cantad una canción! ¿Qué hacéis? Cantamos una canción.",
+       "lv": "Luisai ir Elena, dainuokite dainą! Ką jūs darote? Mes dainuojame dainą."
+      },
+      {
+       "id": "d.3",
+       "es": "Señora García, ¡cante una canción, por favor! ¿Qué hace usted? Canto una canción.",
+       "lv": "Ponia Garsija, prašom, dainuokite dainą! Ką Jūs darote? Aš dainuoju dainą."
+      },
+      {
+       "id": "d.4",
+       "es": "Luis, ¡cuenta los platos! ¿Qué hace Luis? Cuenta los platos.",
+       "lv": "Luisai, skaičiuok lėkštes! Ką daro Luisas? Jis skaičiuoja lėkštes."
+      },
+      {
+       "id": "d.5",
+       "es": "Luis y Elena, ¡contad los platos! ¿Qué hacen Luis y Elena? Cuentan los platos.",
+       "lv": "Luisai ir Elena, skaičiuokite lėkštes! Ką daro Luisas ir Elena? Jie skaičiuoja lėkštes."
+      },
+      {
+       "id": "d.6",
+       "es": "Señora García, ¡cuente los platos, por favor!",
+       "lv": "Ponia Garsija, prašom, skaičiuokite lėkštes!"
+      },
+      {
+       "id": "d.7",
+       "es": "Luis, ¡abre la ventana! ¿Qué hace Luis? Abre la ventana.",
+       "lv": "Luisai, atidaryk langą! Ką daro Luisas? Jis atidaro langą."
+      },
+      {
+       "id": "d.8",
+       "es": "Luis y Elena, ¡abrid las ventanas! ¿Qué hacen Luis y Elena? Abren las ventanas.",
+       "lv": "Luisai ir Elena, atidarykite langus! Ką daro Luisas ir Elena? Jie atidaro langus."
+      },
+      {
+       "id": "d.9",
+       "es": "Señora García, ¡abra todas las ventanas, por favor!",
+       "lv": "Ponia Garsija, prašom, atidarykite visus langus!"
+      },
+      {
+       "id": "d.10",
+       "es": "La señora García abre todas las ventanas.",
+       "lv": "Ponia Garsija atidaro visus langus."
+      },
+      {
+       "id": "d.11",
+       "es": "Es el espejo. Son los espejos.",
+       "lv": "Tai veidrodis. Tai veidrodžiai."
+      },
+      {
+       "id": "d.12",
+       "es": "Es el trapo. Son los trapos.",
+       "lv": "Tai šluostė. Tai šluostės."
+      },
+      {
+       "id": "d.13",
+       "es": "Es la pala de cavar. Son las palas de cavar.",
+       "lv": "Tai kastuvas. Tai kastuvai."
+      },
+      {
+       "id": "d.14",
+       "es": "Es la escoba. Son las escobas.",
+       "lv": "Tai šluota. Tai šluotos."
+      },
+      {
+       "id": "d.15",
+       "es": "Es la pala. Son las palas.",
+       "lv": "Tai kastuvėlis. Tai kastuvėliai."
+      },
+      {
+       "id": "d.16",
+       "es": "Es el cuenco. Son los cuencos.",
+       "lv": "Tai dubuo. Tai dubenys."
+      },
+      {
+       "id": "d.17",
+       "es": "Es la habitación. Son las habitaciones.",
+       "lv": "Tai kambarys. Tai kambariai."
+      },
+      {
+       "id": "d.18",
+       "es": "Es la orilla. Son las orillas.",
+       "lv": "Tai krantas. Tai krantai."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Žodžiai",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "cantar",
+       "lv": "dainuoti",
+       "ipa": "kanTAR"
+      },
+      {
+       "id": "v.2",
+       "es": "¡canta!",
+       "lv": "dainuok!",
+       "ipa": "KANta"
+      },
+      {
+       "id": "v.3",
+       "es": "¡cantad!",
+       "lv": "dainuokite! (draugams)",
+       "ipa": "kanTAD"
+      },
+      {
+       "id": "v.4",
+       "es": "¡cante usted!",
+       "lv": "dainuokite! (mandagiai)",
+       "ipa": "KANte usTED"
+      },
+      {
+       "id": "v.5",
+       "es": "la canción",
+       "lv": "daina",
+       "ipa": "la kanTHJON"
+      },
+      {
+       "id": "v.6",
+       "es": "usted",
+       "lv": "Jūs",
+       "ipa": "usTED"
+      },
+      {
+       "id": "v.7",
+       "es": "contar",
+       "lv": "skaičiuoti",
+       "ipa": "konTAR"
+      },
+      {
+       "id": "v.8",
+       "es": "la señora",
+       "lv": "ponia",
+       "ipa": "la seNIOra"
+      },
+      {
+       "id": "v.9",
+       "es": "abrir",
+       "lv": "atidaryti",
+       "ipa": "aBRIR"
+      },
+      {
+       "id": "v.10",
+       "es": "la ventana",
+       "lv": "langas",
+       "ipa": "la benTAna"
+      },
+      {
+       "id": "v.11",
+       "es": "todos, todas",
+       "lv": "visi, visos",
+       "ipa": "TOdos, TOdas"
+      },
+      {
+       "id": "v.12",
+       "es": "el espejo",
+       "lv": "veidrodis",
+       "ipa": "el esPEcho"
+      },
+      {
+       "id": "v.13",
+       "es": "el trapo",
+       "lv": "šluostė",
+       "ipa": "el TRApo"
+      },
+      {
+       "id": "v.14",
+       "es": "la pala de cavar",
+       "lv": "kastuvas",
+       "ipa": "la PAla de kaBAR"
+      },
+      {
+       "id": "v.15",
+       "es": "la escoba",
+       "lv": "šluota",
+       "ipa": "la esKOba"
+      },
+      {
+       "id": "v.16",
+       "es": "la pala",
+       "lv": "kastuvėlis",
+       "ipa": "la PAla"
+      },
+      {
+       "id": "v.17",
+       "es": "el cuenco",
+       "lv": "dubuo",
+       "ipa": "el KUENko"
+      },
+      {
+       "id": "v.18",
+       "es": "la habitación",
+       "lv": "kambarys",
+       "ipa": "la abitaTHJON"
+      },
+      {
+       "id": "v.19",
+       "es": "la orilla",
+       "lv": "krantas",
+       "ipa": "la oRIja"
+      },
+      {
+       "id": "v.20",
+       "es": "por favor",
+       "lv": "prašom, prašau",
+       "ipa": "por faBOR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Tarimas",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Raidė c prieš a, o ir u bei prieš priebalsį tariama kaip k: *canta* (KANta), *escoba* (esKOba), *cuenco* (KUENko)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Raidė c prieš e ir i Ispanijoje tariama kaip th: *canción* (kanTHJON), *habitación* (abitaTHJON)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Raidė d žodžio gale tariama labai silpnai: *usted* (usTED), *cantad* (kanTAD)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "1. Liepimas: *tú*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Liepimas vienam žmogui (*tú*) paprastai sutampa su veiksmažodžio esamojo laiko forma *él*."
+      },
+      {
+       "id": "g1.2",
+       "es": "¡canta!, ¡cuenta!, ¡abre!, ¡responde!",
+       "lv": "dainuok!, skaičiuok!, atidaryk!, atsakyk!"
+      },
+      {
+       "id": "g1.3",
+       "lv": "Kai kurių veiksmažodžių liepiamoji forma yra trumpa, ją reikia išmokti."
+      },
+      {
+       "id": "g1.4",
+       "es": "¡ven!, ¡ve!, ¡haz!, ¡sal!",
+       "lv": "ateik! (venir), eik! (ir), daryk! (hacer), išeik! (salir)"
+      }
+     ]
+    },
+    {
+     "title": "2. Liepimas: *vosotros*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Liepimas keliems draugams: vietoj bendraties -r rašoma -d. Įvardis nesakomas."
+      },
+      {
+       "id": "g2.2",
+       "es": "¡cantad!, ¡contad!, ¡abrid!, ¡responded!, ¡venid!, ¡id!",
+       "lv": "dainuokite!, skaičiuokite!, atidarykite!, atsakykite!, ateikite!, eikite!"
+      }
+     ],
+     "id": "g-vos"
+    },
+    {
+     "title": "3. Kreipimosi forma *usted*",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Mandagiai kreipiantis, -ar veiksmažodžių galūnė yra -e, o -er ir -ir veiksmažodžių — -a. *usted* gali eiti po veiksmažodžio."
+      },
+      {
+       "id": "g3.2",
+       "es": "¡cante usted!, ¡cuente!, ¡abra!, ¡responda!, ¡venga!, ¡vaya!",
+       "lv": "dainuokite!, skaičiuokite!, atidarykite!, atsakykite!, ateikite!, eikite! (mandagiai)"
+      },
+      {
+       "id": "g3.3",
+       "lv": "Mandagiai kreipiantis į kelis žmones pridedama -n: *¡canten!, ¡abran!*. Su *usted* ir *ustedes* vartojama ta pati veiksmažodžio forma kaip su *él* ir *ellos*: *¿Qué hace usted?*"
+      }
+     ],
+     "id": "g-usted"
+    },
+    {
+     "title": "4. o → ue: *contar*",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Kirčiuotame skiemenyje vietoj o yra ue, panašiai kaip *jugar* (u → ue)."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo cuento",
+       "lv": "aš skaičiuoju"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú cuentas",
+       "lv": "tu skaičiuoji"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella cuenta",
+       "lv": "jis / ji skaičiuoja"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros contamos",
+       "lv": "mes skaičiuojame"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros contáis",
+       "lv": "jūs skaičiuojate"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas cuentan",
+       "lv": "jie / jos skaičiuoja"
+      }
+     ],
+     "id": "g-contar"
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Pratimas",
+   "intro": "Pasakyk liepiamosios nuosakos formas: tu, jūs (draugams), Jūs (mandagiai).",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "preguntar: ¡pregunta! / ¡preguntad! / ¡pregunte!",
+       "lv": "klausti — tu / jūs (draugams) / Jūs (mandagiai)"
+      },
+      {
+       "id": "u.2",
+       "es": "responder: ¡responde! / ¡responded! / ¡responda!",
+       "lv": "atsakyti — tu / jūs (draugams) / Jūs (mandagiai)"
+      },
+      {
+       "id": "u.3",
+       "es": "elogiar: ¡elogia! / ¡elogiad! / ¡elogie!",
+       "lv": "girti — tu / jūs (draugams) / Jūs (mandagiai)"
+      },
+      {
+       "id": "u.4",
+       "es": "amar: ¡ama! / ¡amad! / ¡ame!",
+       "lv": "mylėti — tu / jūs (draugams) / Jūs (mandagiai)"
+      },
+      {
+       "id": "u.5",
+       "es": "contar: ¡cuenta! / ¡contad! / ¡cuente!",
+       "lv": "skaičiuoti (daiktus) — tu / jūs (draugams) / Jūs (mandagiai)"
+      },
+      {
+       "id": "u.6",
+       "es": "mostrar: ¡muestra! / ¡mostrad! / ¡muestre!",
+       "lv": "rodyti — tu / jūs (draugams) / Jūs (mandagiai)"
+      },
+      {
+       "id": "u.7",
+       "es": "dibujar: ¡dibuja! / ¡dibujad! / ¡dibuje!",
+       "lv": "piešti — tu / jūs (draugams) / Jūs (mandagiai)"
+      },
+      {
+       "id": "u.8",
+       "es": "hacer cuentas: ¡haz cuentas! / ¡haced cuentas! / ¡haga cuentas!",
+       "lv": "skaičiuoti (spręsti uždavinius) — tu / jūs (draugams) / Jūs (mandagiai)"
+      },
+      {
+       "id": "u.9",
+       "es": "trabajar: ¡trabaja! / ¡trabajad! / ¡trabaje!",
+       "lv": "dirbti — tu / jūs (draugams) / Jūs (mandagiai)"
+      },
+      {
+       "id": "u.10",
+       "es": "venir: ¡ven! / ¡venid! / ¡venga!",
+       "lv": "ateiti — tu / jūs (draugams) / Jūs (mandagiai)"
+      },
+      {
+       "id": "u.11",
+       "es": "ir: ¡ve! / ¡id! / ¡vaya!",
+       "lv": "eiti — tu / jūs (draugams) / Jūs (mandagiai)"
+      },
+      {
+       "id": "u.12",
+       "es": "estar de pie: ¡estate de pie! / ¡estad de pie! / ¡esté de pie!",
+       "lv": "stovėti — tu / jūs (draugams) / Jūs (mandagiai)"
+      },
+      {
+       "id": "u.13",
+       "es": "abrir: ¡abre! / ¡abrid! / ¡abra!",
+       "lv": "atidaryti — tu / jūs (draugams) / Jūs (mandagiai)"
+      },
+      {
+       "id": "u.14",
+       "es": "cantar: ¡canta! / ¡cantad! / ¡cante!",
+       "lv": "dainuoti — tu / jūs (draugams) / Jūs (mandagiai)"
+      },
+      {
+       "id": "u.15",
+       "es": "hacer: ¡haz! / ¡haced! / ¡haga!",
+       "lv": "daryti — tu / jūs (draugams) / Jūs (mandagiai)"
+      },
+      {
+       "id": "u.16",
+       "es": "coger: ¡coge! / ¡coged! / ¡coja!",
+       "lv": "imti — tu / jūs (draugams) / Jūs (mandagiai)"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

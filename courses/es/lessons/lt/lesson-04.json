@@ -1,0 +1,590 @@
+{
+ "id": "lesson4",
+ "title": "4 pamoka",
+ "subtitle": "Tiesioginis papildinys, coger, salir ir būdvardžiai",
+ "intro": "Ketvirtoji pamoka: tiesioginis papildinys, veiksmažodžiai coger ir salir, būdvardžiai.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogai / sakiniai",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Pablo viene y coge un bolígrafo.",
+       "lv": "Pablas ateina ir ima rašiklį."
+      },
+      {
+       "id": "d.2",
+       "es": "Muestra el bolígrafo.",
+       "lv": "Jis rodo rašiklį."
+      },
+      {
+       "id": "d.3",
+       "es": "Pregunta: «¿Cómo es el bolígrafo?»",
+       "lv": "Jis klausia: „Koks yra rašiklis?“"
+      },
+      {
+       "id": "d.4",
+       "es": "Elena responde: «El bolígrafo es negro».",
+       "lv": "Elena atsako: „Rašiklis yra juodas.“"
+      },
+      {
+       "id": "d.5",
+       "es": "¿Es blanco el bolígrafo? No, el bolígrafo no es blanco, es negro.",
+       "lv": "Ar rašiklis baltas? Ne, rašiklis nėra baltas, jis juodas."
+      },
+      {
+       "id": "d.6",
+       "es": "María viene y coge un lápiz.",
+       "lv": "Marija ateina ir ima pieštuką."
+      },
+      {
+       "id": "d.7",
+       "es": "Pregunta: «¿Cómo está el lápiz?»",
+       "lv": "Ji klausia: „Koks yra pieštukas?“"
+      },
+      {
+       "id": "d.8",
+       "es": "Elena responde: «El lápiz está afilado».",
+       "lv": "Elena atsako: „Pieštukas yra smailus.“"
+      },
+      {
+       "id": "d.9",
+       "es": "¿Está despuntado el lápiz? No, el lápiz no está despuntado, está afilado.",
+       "lv": "Ar pieštukas atbukęs? Ne, pieštukas nėra atbukęs, jis smailus."
+      },
+      {
+       "id": "d.10",
+       "es": "¿Qué deja la niña? Deja el lápiz.",
+       "lv": "Ką mergaitė padeda? Ji padeda pieštuką."
+      },
+      {
+       "id": "d.11",
+       "es": "¿Qué coges? Cojo un cuchillo.",
+       "lv": "Ką tu imi? Aš imu peilį."
+      },
+      {
+       "id": "d.12",
+       "es": "¿Cómo está el cuchillo? El cuchillo está afilado.",
+       "lv": "Koks yra peilis? Peilis yra aštrus."
+      },
+      {
+       "id": "d.13",
+       "es": "¿Está desafilado el cuchillo? No, no está desafilado, está afilado.",
+       "lv": "Ar peilis atšipęs? Ne, jis nėra atšipęs, jis aštrus."
+      },
+      {
+       "id": "d.14",
+       "es": "¿Qué dejas? Dejo el cuchillo, el lápiz y el bolígrafo.",
+       "lv": "Ką tu padedi? Aš padedu peilį, pieštuką ir rašiklį."
+      },
+      {
+       "id": "d.15",
+       "es": "Después salgo y trabajo.",
+       "lv": "Paskui aš išeinu ir dirbu."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Žodžiai",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "coger",
+       "lv": "imti",
+       "ipa": "koCHER"
+      },
+      {
+       "id": "v.2",
+       "es": "él coge",
+       "lv": "jis ima",
+       "ipa": "el KOche"
+      },
+      {
+       "id": "v.3",
+       "es": "el bolígrafo",
+       "lv": "rašiklis",
+       "ipa": "el boLIgrafo"
+      },
+      {
+       "id": "v.4",
+       "es": "un bolígrafo",
+       "lv": "rašiklį",
+       "ipa": "un boLIgrafo"
+      },
+      {
+       "id": "v.5",
+       "es": "mostrar",
+       "lv": "rodyti",
+       "ipa": "mosTRAR"
+      },
+      {
+       "id": "v.6",
+       "es": "muestra",
+       "lv": "rodo",
+       "ipa": "MUEStra"
+      },
+      {
+       "id": "v.7",
+       "es": "negro",
+       "lv": "juodas",
+       "ipa": "NEgro"
+      },
+      {
+       "id": "v.8",
+       "es": "blanco",
+       "lv": "baltas",
+       "ipa": "BLANko"
+      },
+      {
+       "id": "v.9",
+       "es": "el lápiz",
+       "lv": "pieštukas",
+       "ipa": "el LApith"
+      },
+      {
+       "id": "v.10",
+       "es": "un lápiz",
+       "lv": "pieštuką",
+       "ipa": "un LApith"
+      },
+      {
+       "id": "v.11",
+       "es": "despuntado",
+       "lv": "atbukęs (apie pieštuką)",
+       "ipa": "despunTAdo"
+      },
+      {
+       "id": "v.13",
+       "es": "dejar",
+       "lv": "padėti",
+       "ipa": "deCHAR"
+      },
+      {
+       "id": "v.14",
+       "es": "deja",
+       "lv": "padeda",
+       "ipa": "DEcha"
+      },
+      {
+       "id": "v.15",
+       "es": "la niña",
+       "lv": "mergaitė",
+       "ipa": "la NInia"
+      },
+      {
+       "id": "v.16",
+       "es": "el cuchillo",
+       "lv": "peilis",
+       "ipa": "el kuČIjo"
+      },
+      {
+       "id": "v.17",
+       "es": "un cuchillo",
+       "lv": "peilį",
+       "ipa": "un kuČIjo"
+      },
+      {
+       "id": "v.18",
+       "es": "afilado",
+       "lv": "aštrus, smailus",
+       "ipa": "afiLAdo"
+      },
+      {
+       "id": "v.19",
+       "es": "desafilado",
+       "lv": "atšipęs, neaštrus",
+       "ipa": "desafiLAdo"
+      },
+      {
+       "id": "v.20",
+       "es": "después",
+       "lv": "paskui, po to",
+       "ipa": "desPUES"
+      },
+      {
+       "id": "v.21",
+       "es": "fuera",
+       "lv": "lauke, į lauką",
+       "ipa": "FUEra"
+      },
+      {
+       "id": "v.22",
+       "es": "salir",
+       "lv": "išeiti",
+       "ipa": "saLIR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Tarimas",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Raidė g prieš e ir i tariama kaip lietuvių ch: *coger* (koCHER), *coge* (KOche). Prieš a, o ir u ji skamba kaip g: *negro* (NEgro)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Ispanų ch tariama kaip lietuvių č: *cuchillo* (kuČIjo)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Raidė z Ispanijoje tariama kaip th anglų kalbos žodyje „think“: *lápiz* (LApith)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Raidė ñ skamba kaip minkštasis lietuvių n žodyje „ponia“, todėl skliaustuose rašome ni: *niña* (NInia)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "1. Tiesioginis papildinys",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Lietuvių kalboje keičiasi papildinio galūnė: rašiklis → rašiklį. Ispanų kalboje daiktavardis ir artikelis nesikeičia."
+      },
+      {
+       "id": "g1.2",
+       "es": "El bolígrafo es negro.",
+       "lv": "Rašiklis yra juodas."
+      },
+      {
+       "id": "g1.3",
+       "es": "Pablo coge el bolígrafo.",
+       "lv": "Pablas ima rašiklį."
+      },
+      {
+       "id": "g1.4",
+       "es": "La niña deja el cuchillo.",
+       "lv": "Mergaitė padeda peilį."
+      }
+     ],
+     "id": "g-tp"
+    },
+    {
+     "title": "2. *coger* — imti",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Formoje *yo* vietoj g rašoma j, kad garsas liktų toks pat: *cojo*."
+      },
+      {
+       "id": "g2.1",
+       "es": "yo cojo",
+       "lv": "aš imu"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú coges",
+       "lv": "tu imi"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella coge",
+       "lv": "jis / ji ima"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros cogemos",
+       "lv": "mes imame"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros cogéis",
+       "lv": "jūs imate"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas cogen",
+       "lv": "jie / jos ima"
+      }
+     ],
+     "id": "g-coger"
+    },
+    {
+     "title": "3. Įvardžiai",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "él",
+       "lv": "jis (vyriškoji giminė)"
+      },
+      {
+       "id": "g3.2",
+       "es": "ella",
+       "lv": "ji (moteriškoji giminė)"
+      },
+      {
+       "id": "g3.3",
+       "es": "ellos / ellas",
+       "lv": "jie / jos (daugiskaita)"
+      },
+      {
+       "id": "g3.4",
+       "lv": "Bevardės giminės daiktavardžių ispanų kalboje nėra. Kalbant apie daiktą, įvardis paprastai nesakomas: *¿Cómo es el libro? Es pequeño.*"
+      }
+     ]
+    },
+    {
+     "title": "4. *salir* — išeiti",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Formoje *yo* yra g: *salgo*."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo salgo",
+       "lv": "aš išeinu"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú sales",
+       "lv": "tu išeini"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella sale",
+       "lv": "jis / ji išeina"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros salimos",
+       "lv": "mes išeiname"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros salís",
+       "lv": "jūs išeinate"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas salen",
+       "lv": "jie / jos išeina"
+      }
+     ]
+    },
+    {
+     "title": "5. Būdvardžiai",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Ispanų kalboje būdvardis derinamas su daiktavardžiu gimine ir skaičiumi: -o vyriškoji giminė, -a moteriškoji giminė, daugiskaitoje pridedama -s."
+      },
+      {
+       "id": "g5.2",
+       "es": "el bolígrafo es pequeño",
+       "lv": "rašiklis yra mažas"
+      },
+      {
+       "id": "g5.3",
+       "es": "la niña es pequeña",
+       "lv": "mergaitė yra maža"
+      },
+      {
+       "id": "g5.4",
+       "es": "el cuchillo es pequeño",
+       "lv": "peilis yra mažas"
+      },
+      {
+       "id": "g5.5",
+       "es": "los cuchillos son pequeños",
+       "lv": "peiliai yra maži"
+      },
+      {
+       "id": "g5.6",
+       "lv": "Būdvardžiai, kurie baigiasi -e, giminėmis nekaitomi: *el lápiz es grande, la mesa es grande*."
+      }
+     ],
+     "id": "g-ipv"
+    },
+    {
+     "title": "6. Neigimas su *no*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Ir su būdvardžiu *no* rašomas prieš veiksmažodį."
+      },
+      {
+       "id": "g6.2",
+       "es": "El bolígrafo no es blanco.",
+       "lv": "Rašiklis nėra baltas."
+      },
+      {
+       "id": "g6.3",
+       "es": "El cuchillo no está afilado.",
+       "lv": "Peilis nėra aštrus."
+      }
+     ],
+     "id": "g-no"
+    },
+    {
+     "title": "7. *es* ir *está*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Apie nuolatinę savybę sakoma *es*: *El bolígrafo es negro.* Apie būseną, kuri gali keistis, sakoma *está*: *El cuchillo está afilado.* Daugiau apie tai — 10 pamokoje."
+      }
+     ],
+     "id": "g-ser"
+    },
+    {
+     "title": "8. Mergaitė — *la niña*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Vokiškai mergaitė yra bevardės giminės (*das Mädchen*), ispaniškai — moteriškosios: *la niña*. Mažybiniai žodžiai ispaniškai sudaromi su -ito, -ita, o giminė nesikeičia: *la mesa* → *la mesita* (staliukas)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Išversk",
+   "intro": "Pasakyk ispaniškai. Paskui kortelėje pamatysi atsakymą.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Mergaitė ima rašiklį.",
+       "es": "La niña coge un bolígrafo."
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Rašiklis nėra baltas, jis juodas.",
+       "es": "El bolígrafo no es blanco, es negro."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Pablas ima pieštuką.",
+       "es": "Pablo coge un lápiz."
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Koks yra pieštukas?",
+       "es": "¿Cómo está el lápiz?",
+       "also": [
+        "¿Cómo es el lápiz?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Ar pieštukas smailus?",
+       "es": "¿Está afilado el lápiz?",
+       "also": [
+        "¿El lápiz está afilado?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Ar jis ima peilį?",
+       "es": "¿Coge un cuchillo?",
+       "also": [
+        "¿Coge él un cuchillo?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Ne, jis ima pieštuką.",
+       "es": "No, coge un lápiz.",
+       "also": [
+        "No, él coge un lápiz."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Jis padeda pieštuką.",
+       "es": "Deja el lápiz.",
+       "also": [
+        "Él deja el lápiz."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Ar peilis atšipęs?",
+       "es": "¿Está desafilado el cuchillo?",
+       "also": [
+        "¿El cuchillo está desafilado?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ne, jis aštrus.",
+       "es": "No, está afilado."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Ką daro mergaitė?",
+       "es": "¿Qué hace la niña?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Ji išeina ir dirba.",
+       "es": "Sale y trabaja.",
+       "also": [
+        "Ella sale y trabaja."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Ką rodo Elena?",
+       "es": "¿Qué muestra Elena?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Elena rodo knygą.",
+       "es": "Elena muestra un libro."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Kokia yra knyga?",
+       "es": "¿Cómo es el libro?"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Knyga yra maža.",
+       "es": "El libro es pequeño."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

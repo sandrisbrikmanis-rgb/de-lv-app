@@ -1,0 +1,875 @@
+{
+ "id": "lesson20",
+ "title": "20 pamoka",
+ "subtitle": "la casa, aukštai, de (iš ko), al / del",
+ "intro": "Dvidešimtoji pamoka: namas, aukštai, kelintiniai skaitvardžiai, medžiaga su de ir laiko žodžiai.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekstas / Skaitymas",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Esta casa es alta.",
+       "lv": "Šis namas yra aukštas."
+      },
+      {
+       "id": "d.2",
+       "es": "Tiene tres plantas.",
+       "lv": "Jis turi tris aukštus."
+      },
+      {
+       "id": "d.3",
+       "es": "En los muros hay ventanas y puertas.",
+       "lv": "Mūruose yra langai ir durys."
+      },
+      {
+       "id": "d.4",
+       "es": "Los muros son de piedra.",
+       "lv": "Mūrai yra iš akmens."
+      },
+      {
+       "id": "d.5",
+       "es": "Las paredes y las puertas son de madera.",
+       "lv": "Sienos ir durys yra iš medžio."
+      },
+      {
+       "id": "d.6",
+       "es": "Las ventanas son de vidrio.",
+       "lv": "Langai yra iš stiklo."
+      },
+      {
+       "id": "d.7",
+       "es": "En la casa hay diez pisos.",
+       "lv": "Name yra dešimt butų."
+      },
+      {
+       "id": "d.8",
+       "es": "Cada piso tiene tres habitaciones, un recibidor y una cocina.",
+       "lv": "Kiekviename bute yra trys kambariai, prieškambaris ir virtuvė."
+      },
+      {
+       "id": "d.9",
+       "es": "Debajo del tejado está el desván.",
+       "lv": "Po stogu yra palėpė."
+      },
+      {
+       "id": "d.10",
+       "es": "Debajo de la casa está el sótano.",
+       "lv": "Po namu yra rūsys."
+      },
+      {
+       "id": "d.11",
+       "es": "Sobre el tejado hay tres chimeneas.",
+       "lv": "Ant stogo yra trys kaminai."
+      },
+      {
+       "id": "d.12",
+       "es": "El deshollinador sube al tejado y limpia las chimeneas.",
+       "lv": "Kaminkrėtys lipa ant stogo ir valo kaminus."
+      },
+      {
+       "id": "d.13",
+       "es": "La ciudad tiene muchas casas.",
+       "lv": "Mieste yra daug namų."
+      },
+      {
+       "id": "d.14",
+       "es": "En las casas hay muchos pisos.",
+       "lv": "Namuose yra daug butų."
+      },
+      {
+       "id": "d.15",
+       "es": "En los pisos viven muchas personas.",
+       "lv": "Butuose gyvena daug žmonių."
+      },
+      {
+       "id": "d.16",
+       "es": "Todas las personas trabajan.",
+       "lv": "Visi žmonės dirba."
+      },
+      {
+       "id": "d.17",
+       "es": "Todas las personas tienen que trabajar.",
+       "lv": "Visi žmonės turi dirbti."
+      },
+      {
+       "id": "d.18",
+       "es": "Vivimos en la cuarta planta.",
+       "lv": "Mes gyvename ketvirtame aukšte."
+      },
+      {
+       "id": "d.19",
+       "es": "Tengo que subir la leña a la cuarta planta.",
+       "lv": "Aš turiu užnešti malkas į ketvirtą aukštą."
+      },
+      {
+       "id": "d.20",
+       "es": "Llevo la leña a la cocina.",
+       "lv": "Aš nešu malkas į virtuvę."
+      },
+      {
+       "id": "d.21",
+       "es": "Meto la leña en la estufa.",
+       "lv": "Aš dedu malkas į krosnį."
+      },
+      {
+       "id": "d.22",
+       "es": "Enciendo la leña.",
+       "lv": "Aš uždegu malkas."
+      },
+      {
+       "id": "d.23",
+       "es": "Pronto la leña arde con una llama clara y brillante.",
+       "lv": "Netrukus malkos dega šviesia, ryškia liepsna."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Žodžiai",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "la casa",
+       "lv": "namas",
+       "ipa": "la KAsa"
+      },
+      {
+       "id": "v.2",
+       "es": "la planta",
+       "lv": "aukštas",
+       "ipa": "la PLANta"
+      },
+      {
+       "id": "v.3",
+       "es": "el muro",
+       "lv": "mūras / siena",
+       "ipa": "el MUro"
+      },
+      {
+       "id": "v.4",
+       "es": "la piedra",
+       "lv": "akmuo",
+       "ipa": "la PJEdra"
+      },
+      {
+       "id": "v.5",
+       "es": "la madera",
+       "lv": "medis, mediena (medžiaga)",
+       "ipa": "la maDEra"
+      },
+      {
+       "id": "v.6",
+       "es": "la leña",
+       "lv": "malkos",
+       "ipa": "la LEnia"
+      },
+      {
+       "id": "v.7",
+       "es": "el vidrio",
+       "lv": "stiklas",
+       "ipa": "el BIdrjo"
+      },
+      {
+       "id": "v.8",
+       "es": "de vidrio",
+       "lv": "iš stiklo",
+       "ipa": "de BIdrjo"
+      },
+      {
+       "id": "v.9",
+       "es": "el piso",
+       "lv": "butas",
+       "ipa": "el PIso"
+      },
+      {
+       "id": "v.10",
+       "es": "el recibidor",
+       "lv": "prieškambaris",
+       "ipa": "el rrethibiDOR"
+      },
+      {
+       "id": "v.11",
+       "es": "la cocina",
+       "lv": "virtuvė",
+       "ipa": "la koTHIna"
+      },
+      {
+       "id": "v.12",
+       "es": "el tejado",
+       "lv": "stogas",
+       "ipa": "el teCHAdo"
+      },
+      {
+       "id": "v.13",
+       "es": "el desván",
+       "lv": "palėpė",
+       "ipa": "el desBAN"
+      },
+      {
+       "id": "v.14",
+       "es": "el sótano",
+       "lv": "rūsys",
+       "ipa": "el SOtano"
+      },
+      {
+       "id": "v.15",
+       "es": "la chimenea",
+       "lv": "kaminas",
+       "ipa": "la čimeNEa"
+      },
+      {
+       "id": "v.16",
+       "es": "el deshollinador",
+       "lv": "kaminkrėtys",
+       "ipa": "el desojinaDOR"
+      },
+      {
+       "id": "v.17",
+       "es": "la ciudad",
+       "lv": "miestas",
+       "ipa": "la thjuDAD"
+      },
+      {
+       "id": "v.18",
+       "es": "vivir",
+       "lv": "gyventi",
+       "ipa": "biBIR"
+      },
+      {
+       "id": "v.19",
+       "es": "llevar",
+       "lv": "nešti",
+       "ipa": "jeBAR"
+      },
+      {
+       "id": "v.20",
+       "es": "subir",
+       "lv": "užnešti, lipti aukštyn",
+       "ipa": "suBIR"
+      },
+      {
+       "id": "v.21",
+       "es": "meter",
+       "lv": "įdėti, įkišti",
+       "ipa": "meTER"
+      },
+      {
+       "id": "v.22",
+       "es": "la estufa",
+       "lv": "krosnis",
+       "ipa": "la esTUfa"
+      },
+      {
+       "id": "v.23",
+       "es": "encender",
+       "lv": "uždegti",
+       "ipa": "enthenDER"
+      },
+      {
+       "id": "v.24",
+       "es": "pronto",
+       "lv": "netrukus",
+       "ipa": "PRONto"
+      },
+      {
+       "id": "v.25",
+       "es": "arder",
+       "lv": "degti",
+       "ipa": "arDER"
+      },
+      {
+       "id": "v.26",
+       "es": "la llama",
+       "lv": "liepsna",
+       "ipa": "la JAma"
+      },
+      {
+       "id": "v.27",
+       "es": "claro",
+       "lv": "šviesus",
+       "ipa": "KLAro"
+      },
+      {
+       "id": "v.28",
+       "es": "brillante",
+       "lv": "ryškus, spindintis",
+       "ipa": "briJANte"
+      },
+      {
+       "id": "v.29",
+       "es": "la puerta",
+       "lv": "durys",
+       "ipa": "la PUERta"
+      },
+      {
+       "id": "v.30",
+       "es": "la ventana",
+       "lv": "langas",
+       "ipa": "la benTAna"
+      },
+      {
+       "id": "v.31",
+       "es": "la persona",
+       "lv": "žmogus",
+       "ipa": "la perSOna"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "Aukštas ir butas",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Ispanijoje namo aukštas yra *la planta*, o butas — *el piso*. Meksikoje aukštas yra *el piso*, o butas — *el departamento*."
+      },
+      {
+       "id": "g1.2",
+       "es": "Vivimos en la cuarta planta.",
+       "lv": "Mes gyvename ketvirtame aukšte."
+      },
+      {
+       "id": "g1.3",
+       "es": "El piso tiene tres habitaciones.",
+       "lv": "Bute yra trys kambariai."
+      }
+     ],
+     "id": "g-stavs"
+    },
+    {
+     "title": "Kelintiniai skaitvardžiai",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Kelintinis skaitvardis derinamas su daiktavardžio gimine: *el cuarto piso*, *la cuarta planta*. *primero* ir *tercero* prieš vyriškosios giminės daiktavardį netenka -o: *el primer piso*, *el tercer piso*."
+      },
+      {
+       "id": "g2.2",
+       "es": "primero, primera",
+       "lv": "pirmas, pirma"
+      },
+      {
+       "id": "g2.3",
+       "es": "segundo, segunda",
+       "lv": "antras, antra"
+      },
+      {
+       "id": "g2.4",
+       "es": "tercero, tercera",
+       "lv": "trečias, trečia"
+      },
+      {
+       "id": "g2.5",
+       "es": "cuarto, cuarta",
+       "lv": "ketvirtas, ketvirta"
+      },
+      {
+       "id": "g2.6",
+       "es": "quinto, quinta",
+       "lv": "penktas, penkta"
+      }
+     ],
+     "id": "g-karta"
+    },
+    {
+     "title": "Iš ko? — *de* + medžiaga",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Medžiaga, iš kurios kas nors padaryta, nurodoma su *de*, be artikelio: *¿De qué son los muros?* — Iš ko padaryti mūrai?"
+      },
+      {
+       "id": "g3.2",
+       "es": "Los muros son de piedra.",
+       "lv": "Mūrai yra iš akmens."
+      },
+      {
+       "id": "g3.3",
+       "es": "Las puertas son de madera.",
+       "lv": "Durys yra iš medžio."
+      },
+      {
+       "id": "g3.4",
+       "es": "Las ventanas son de vidrio.",
+       "lv": "Langai yra iš stiklo."
+      }
+     ],
+     "id": "g-de"
+    },
+    {
+     "title": "Kada? — laiko žodžiai",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Ispaniškai „kada?“ yra *¿cuándo?*. Dažnai vartojami laiko žodžiai:"
+      },
+      {
+       "id": "g4.2",
+       "es": "de día",
+       "lv": "dieną"
+      },
+      {
+       "id": "g4.3",
+       "es": "de noche",
+       "lv": "naktį"
+      },
+      {
+       "id": "g4.4",
+       "es": "en verano",
+       "lv": "vasarą"
+      },
+      {
+       "id": "g4.5",
+       "es": "en enero",
+       "lv": "sausį"
+      },
+      {
+       "id": "g4.6",
+       "es": "hace tres días",
+       "lv": "prieš tris dienas"
+      }
+     ],
+     "id": "g-kad"
+    },
+    {
+     "title": "Prielinksnis + artikelis",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Ispaniškai su artikeliu susilieja tik du prielinksniai: *a* + *el* = *al*, *de* + *el* = *del*. Kiti lieka atskirai."
+      },
+      {
+       "id": "g5.2",
+       "es": "a el tejado → al tejado",
+       "lv": "ant stogo (kur link?)"
+      },
+      {
+       "id": "g5.3",
+       "es": "debajo de el tejado → debajo del tejado",
+       "lv": "po stogu"
+      },
+      {
+       "id": "g5.4",
+       "es": "a la cocina, de la casa",
+       "lv": "į virtuvę, iš namo"
+      },
+      {
+       "id": "g5.5",
+       "es": "en el piso",
+       "lv": "bute (en nesusilieja)"
+      }
+     ],
+     "id": "g-al"
+    },
+    {
+     "title": "Daiktavardis + *de* + daiktavardis",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Ten, kur vokiškai vartojamas sudurtinis žodis, o lietuviškai — kilmininkas arba būdvardis (namo durys, akmeninis namas), ispaniškai dažnai sakoma su *de*. Giminę lemia pirmasis žodis (11 pamoka). Kai kurie yra vienas žodis."
+      },
+      {
+       "id": "g6.2",
+       "es": "la puerta de la casa",
+       "lv": "namo durys"
+      },
+      {
+       "id": "g6.3",
+       "es": "la casa de piedra",
+       "lv": "akmeninis namas"
+      },
+      {
+       "id": "g6.4",
+       "es": "el deshollinador",
+       "lv": "kaminkrėtys"
+      },
+      {
+       "id": "g6.5",
+       "es": "la abuela",
+       "lv": "senelė"
+      }
+     ],
+     "id": "g-salikt"
+    },
+    {
+     "title": "*encender* — uždegti",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Kirčiuotame skiemenyje vietoj e yra ie (kaip *querer*, *cerrar*)."
+      },
+      {
+       "id": "g7.1",
+       "es": "yo enciendo",
+       "lv": "aš uždegu"
+      },
+      {
+       "id": "g7.2",
+       "es": "tú enciendes",
+       "lv": "tu uždegi"
+      },
+      {
+       "id": "g7.3",
+       "es": "él / ella enciende",
+       "lv": "jis / ji uždega"
+      },
+      {
+       "id": "g7.4",
+       "es": "nosotros encendemos",
+       "lv": "mes uždegame"
+      },
+      {
+       "id": "g7.5",
+       "es": "vosotros encendéis",
+       "lv": "jūs uždegate"
+      },
+      {
+       "id": "g7.6",
+       "es": "ellos / ellas encienden",
+       "lv": "jie / jos uždega"
+      }
+     ],
+     "id": "g-encender"
+    },
+    {
+     "title": "*llevar* ir *subir*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "*llevar* — nešti (kur nors), *subir* — užnešti arba lipti aukštyn. Abu asmenuojami kaip *cantar* ir *vivir*."
+      },
+      {
+       "id": "g8.2",
+       "es": "Subo la leña a la cuarta planta.",
+       "lv": "Aš nešu malkas į ketvirtą aukštą."
+      },
+      {
+       "id": "g8.3",
+       "es": "El deshollinador sube al tejado.",
+       "lv": "Kaminkrėtys lipa ant stogo."
+      }
+     ],
+     "id": "g-subir"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Tarimas",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Raidė h netariama: *deshollinador* (desojinaDOR)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Raidės ll tariamos kaip j: *llama* (JAma), *brillante* (briJANte)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Raidė v tariama kaip b: *vidrio* (BIdrjo), *vivir* (biBIR)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Ispanų ch skamba kaip č: *chimenea* (čimeNEa)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Raidė c prieš e ir i Ispanijoje tariama kaip th: *cocina* (koTHIna), *encender* (enthenDER)."
+      },
+      {
+       "id": "i.6",
+       "lv": "Raidė j tariama kaip ch: *tejado* (teCHAdo)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Pratimas",
+   "intro": "Kur? — *en*, kur link? — *a* (*al*). Prisimink: *de* + *el* = *del*.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "es": "El lobo vive ... el bosque.",
+       "answer": "El lobo vive en el bosque."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "es": "Este hombre vive ... la casa.",
+       "answer": "Este hombre vive en la casa."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "es": "El deshollinador está ... el tejado.",
+       "answer": "El deshollinador está en el tejado."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "es": "El granjero trabaja ... el campo.",
+       "answer": "El granjero trabaja en el campo."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "es": "La granjera trabaja ... el prado.",
+       "answer": "La granjera trabaja en el prado."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "es": "El leñador sierra la madera ... el granero.",
+       "answer": "El leñador sierra la madera en el granero."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "es": "El alumno pone el vaso ... la cómoda.",
+       "answer": "El alumno pone el vaso en la cómoda."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "es": "El cazador va ... bosque.",
+       "answer": "El cazador va al bosque."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "es": "El gato se mete debajo ... banco.",
+       "answer": "El gato se mete debajo del banco."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "es": "La pelota rueda debajo ... armario.",
+       "answer": "La pelota rueda debajo del armario."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "es": "Este hombre cruza ... puente.",
+       "answer": "Este hombre cruza el puente."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "es": "Aquel hombre está debajo ... puente.",
+       "answer": "Aquel hombre está debajo del puente."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "es": "Hay un espejo ... la pared.",
+       "answer": "Hay un espejo en la pared."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "es": "El hermano pone el jarrón delante ... espejo.",
+       "answer": "El hermano pone el jarrón delante del espejo."
+      },
+      {
+       "id": "f.15",
+       "type": "fill",
+       "es": "Al niño le gusta ir ... la calle.",
+       "answer": "Al niño le gusta ir a la calle."
+      },
+      {
+       "id": "f.16",
+       "type": "fill",
+       "es": "Al niño le gusta jugar ... la calle.",
+       "answer": "Al niño le gusta jugar en la calle."
+      },
+      {
+       "id": "f.17",
+       "type": "fill",
+       "es": "Al niño le gusta jugar ... el jardín.",
+       "answer": "Al niño le gusta jugar en el jardín."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Išversk",
+   "intro": "Pasakyk ispaniškai. Paskui kortelėje pamatysi atsakymą.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kas aukštas?",
+       "es": "¿Qué es alto?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Kiek aukštų turi namas?",
+       "es": "¿Cuántas plantas tiene la casa?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kur yra langai ir durys?",
+       "es": "¿Dónde hay ventanas y puertas?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Iš ko padaryti mūrai?",
+       "es": "¿De qué son los muros?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Iš ko padarytos durys?",
+       "es": "¿De qué son las puertas?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Iš ko padaryti langai?",
+       "es": "¿De qué son las ventanas?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Kur yra dešimt butų?",
+       "es": "¿Dónde hay diez pisos?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Ką turi kiekvienas butas?",
+       "es": "¿Qué tiene cada piso?",
+       "also": [
+        "¿Qué hay en cada piso?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Kur yra rūsys?",
+       "es": "¿Dónde está el sótano?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Kur yra palėpė?",
+       "es": "¿Dónde está el desván?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kur yra trys kaminai?",
+       "es": "¿Dónde hay tres chimeneas?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Kur link lipa kaminkrėtys?",
+       "es": "¿Adónde sube el deshollinador?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Kur jis stovi?",
+       "es": "¿Dónde está?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Ką jis daro?",
+       "es": "¿Qué hace?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Ką turi miestas?",
+       "es": "¿Qué tiene la ciudad?"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Kur yra daug butų?",
+       "es": "¿Dónde hay muchos pisos?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Kur gyvena daug žmonių?",
+       "es": "¿Dónde viven muchas personas?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Kas dirba?",
+       "es": "¿Quién trabaja?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Kas turi dirbti?",
+       "es": "¿Quién tiene que trabajar?"
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Kuriame aukšte tu gyveni?",
+       "es": "¿En qué planta vives?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Kur link tu turi nešti malkas?",
+       "es": "¿Adónde tienes que llevar la leña?"
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Kur tu dedi malkas?",
+       "es": "¿Dónde metes la leña?"
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Ką tu uždegi?",
+       "es": "¿Qué enciendes?"
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Kas dega šviesiai?",
+       "es": "¿Qué arde con una llama clara?"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

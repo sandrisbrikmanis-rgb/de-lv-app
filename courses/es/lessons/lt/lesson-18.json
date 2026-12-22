@@ -1,0 +1,796 @@
+{
+ "id": "lesson18",
+ "title": "18 pamoka",
+ "subtitle": "¿adónde? / ¿dónde?, a / en / sobre",
+ "intro": "Aštuonioliktoji pamoka: ¿adónde? (kur link?) ir ¿dónde? (kur?), prielinksniai a, en, sobre ir junto a.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekstas / Skaitymas",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Adónde vas?",
+       "lv": "Kur link tu eini?"
+      },
+      {
+       "id": "d.2",
+       "es": "Voy a la mesa.",
+       "lv": "Aš einu prie stalo."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Dónde estás?",
+       "lv": "Kur tu stovi?"
+      },
+      {
+       "id": "d.4",
+       "es": "Estoy de pie junto a la mesa.",
+       "lv": "Aš stoviu prie stalo."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Qué llevas?",
+       "lv": "Ką tu neši?"
+      },
+      {
+       "id": "d.6",
+       "es": "Llevo una cesta con manzanas.",
+       "lv": "Aš nešu pintinę su obuoliais."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Dónde pones la cesta?",
+       "lv": "Kur tu pastatai pintinę?"
+      },
+      {
+       "id": "d.8",
+       "es": "Pongo la cesta en el banco.",
+       "lv": "Aš pastatau pintinę ant suolo."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Dónde está la cesta?",
+       "lv": "Kur stovi pintinė?"
+      },
+      {
+       "id": "d.10",
+       "es": "La cesta está en el banco.",
+       "lv": "Pintinė stovi ant suolo."
+      },
+      {
+       "id": "d.11",
+       "es": "En el suelo hay una cesta pequeña.",
+       "lv": "Ant grindų stovi pintinėlė."
+      },
+      {
+       "id": "d.12",
+       "es": "¿Dónde pones diez manzanas?",
+       "lv": "Kur tu dedi dešimt obuolių?"
+      },
+      {
+       "id": "d.13",
+       "es": "Pongo diez manzanas en la cesta pequeña.",
+       "lv": "Aš dedu dešimt obuolių į pintinėlę."
+      },
+      {
+       "id": "d.14",
+       "es": "¿Dónde están las manzanas?",
+       "lv": "Kur yra obuoliai?"
+      },
+      {
+       "id": "d.15",
+       "es": "Las manzanas están en la cesta pequeña.",
+       "lv": "Obuoliai yra pintinėlėje."
+      },
+      {
+       "id": "d.16",
+       "es": "En el suelo hay un cubo con agua.",
+       "lv": "Ant grindų stovi kibiras su vandeniu."
+      },
+      {
+       "id": "d.17",
+       "es": "¡Echa el agua en la jarra!",
+       "lv": "Įpilk vandenį į ąsotį!"
+      },
+      {
+       "id": "d.18",
+       "es": "¿Dónde echas el agua?",
+       "lv": "Kur tu pili vandenį?"
+      },
+      {
+       "id": "d.19",
+       "es": "Echo el agua en la jarra.",
+       "lv": "Aš pilu vandenį į ąsotį."
+      },
+      {
+       "id": "d.20",
+       "es": "¿Dónde está el agua ahora?",
+       "lv": "Kur dabar yra vanduo?"
+      },
+      {
+       "id": "d.21",
+       "es": "El agua está ahora en la jarra.",
+       "lv": "Vanduo dabar yra ąsotyje."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Žodžiai",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "¿adónde?",
+       "lv": "kur link?",
+       "ipa": "aDONde"
+      },
+      {
+       "id": "v.2",
+       "es": "¿dónde?",
+       "lv": "kur?",
+       "ipa": "DONde"
+      },
+      {
+       "id": "v.3",
+       "es": "llevar",
+       "lv": "nešti",
+       "ipa": "jeBAR"
+      },
+      {
+       "id": "v.4",
+       "es": "yo llevo",
+       "lv": "aš nešu",
+       "ipa": "jo JEbo"
+      },
+      {
+       "id": "v.5",
+       "es": "tú llevas",
+       "lv": "tu neši",
+       "ipa": "tu JEbas"
+      },
+      {
+       "id": "v.6",
+       "es": "él / ella lleva",
+       "lv": "jis / ji neša",
+       "ipa": "el / Eja JEba"
+      },
+      {
+       "id": "v.7",
+       "es": "la cesta",
+       "lv": "pintinė",
+       "ipa": "la THESta"
+      },
+      {
+       "id": "v.8",
+       "es": "las cestas",
+       "lv": "pintinės",
+       "ipa": "las THEStas"
+      },
+      {
+       "id": "v.9",
+       "es": "la cesta pequeña",
+       "lv": "pintinėlė",
+       "ipa": "la THESta peKEnia"
+      },
+      {
+       "id": "v.10",
+       "es": "poner",
+       "lv": "padėti, pastatyti, įdėti",
+       "ipa": "poNER"
+      },
+      {
+       "id": "v.11",
+       "es": "yo pongo",
+       "lv": "aš padedu",
+       "ipa": "jo PONgo"
+      },
+      {
+       "id": "v.12",
+       "es": "meter",
+       "lv": "įdėti, įkišti",
+       "ipa": "meTER"
+      },
+      {
+       "id": "v.13",
+       "es": "el agua",
+       "lv": "vanduo",
+       "ipa": "el Agua"
+      },
+      {
+       "id": "v.14",
+       "es": "echar",
+       "lv": "pilti",
+       "ipa": "eČAR"
+      },
+      {
+       "id": "v.15",
+       "es": "la jarra",
+       "lv": "ąsotis",
+       "ipa": "la CHArra"
+      },
+      {
+       "id": "v.16",
+       "es": "las jarras",
+       "lv": "ąsočiai",
+       "ipa": "las CHArras"
+      },
+      {
+       "id": "v.17",
+       "es": "ahora",
+       "lv": "dabar",
+       "ipa": "aOra"
+      },
+      {
+       "id": "v.18",
+       "es": "junto a",
+       "lv": "prie, šalia",
+       "ipa": "CHUNto a"
+      },
+      {
+       "id": "v.19",
+       "es": "en",
+       "lv": "ant; viduje (-je)",
+       "ipa": "en"
+      },
+      {
+       "id": "v.20",
+       "es": "sobre",
+       "lv": "ant (paviršiaus)",
+       "ipa": "SObre"
+      },
+      {
+       "id": "v.21",
+       "es": "a",
+       "lv": "į, prie (kryptis)",
+       "ipa": "a"
+      },
+      {
+       "id": "v.22",
+       "es": "la mesa",
+       "lv": "stalas",
+       "ipa": "la MEsa"
+      },
+      {
+       "id": "v.23",
+       "es": "el banco",
+       "lv": "suolas",
+       "ipa": "el BANko"
+      },
+      {
+       "id": "v.24",
+       "es": "el suelo",
+       "lv": "grindys",
+       "ipa": "el SUElo"
+      },
+      {
+       "id": "v.25",
+       "es": "el cubo",
+       "lv": "kibiras",
+       "ipa": "el KUbo"
+      },
+      {
+       "id": "v.26",
+       "es": "la mochila",
+       "lv": "kuprinė",
+       "ipa": "la moČIla"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "*¿adónde?* ir *¿dónde?*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Ispanų kalboje daiktavardis nesikeičia. Kur link einama ir kur esama, rodo prielinksnis: krypčiai *a*, vietai *en*."
+      }
+     ],
+     "id": "g-ad"
+    },
+    {
+     "title": "Kur link? — *¿adónde?* → *a*",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Jei veiksmas rodo kryptį (eiti, ateiti, bėgti kur nors), klausiama *¿adónde?* ir vartojama *a* (*a* + *el* = *al*)."
+      },
+      {
+       "id": "g2.1",
+       "es": "Voy a la mesa.",
+       "lv": "Aš einu prie stalo."
+      },
+      {
+       "id": "g2.2",
+       "es": "Los niños van al bosque.",
+       "lv": "Vaikai eina į mišką."
+      },
+      {
+       "id": "g2.3",
+       "es": "La granjera va a la cocina.",
+       "lv": "Ūkininkė eina į virtuvę."
+      }
+     ],
+     "id": "g-a"
+    },
+    {
+     "title": "Kur? — *¿dónde?* → *en*",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Jei veiksmas rodo buvimo vietą, klausiama *¿dónde?* ir vartojama *en*. *en* reiškia ir „ant“, ir „viduje“."
+      },
+      {
+       "id": "g3.1",
+       "es": "La cesta está en el banco.",
+       "lv": "Pintinė stovi ant suolo."
+      },
+      {
+       "id": "g3.2",
+       "es": "Las manzanas están en la cesta pequeña.",
+       "lv": "Obuoliai yra pintinėlėje."
+      },
+      {
+       "id": "g3.3",
+       "es": "El agua está en la jarra.",
+       "lv": "Vanduo yra ąsotyje."
+      }
+     ],
+     "id": "g-en"
+    },
+    {
+     "title": "Padėti, įdėti, įpilti — taip pat *en*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Po *poner* (padėti), *meter* (įdėti) ir *echar* (įpilti) ispaniškai sakoma *en* ir klausiama *¿dónde?*, nors lietuviškai vartojame „į“ su galininku: įdėti į kuprinę."
+      },
+      {
+       "id": "g4.2",
+       "es": "Pongo la cesta en el banco.",
+       "lv": "Aš pastatau pintinę ant suolo."
+      },
+      {
+       "id": "g4.3",
+       "es": "Echo el agua en la jarra.",
+       "lv": "Aš įpilu vandenį į ąsotį."
+      },
+      {
+       "id": "g4.4",
+       "es": "Meto los cuadernos en la mochila.",
+       "lv": "Aš įdedu sąsiuvinius į kuprinę."
+      }
+     ],
+     "id": "g-poner"
+    },
+    {
+     "title": "*junto a* ir *sobre*",
+     "items": [
+      {
+       "id": "g5.1",
+       "es": "junto a la mesa",
+       "lv": "prie stalo"
+      },
+      {
+       "id": "g5.2",
+       "es": "junto al árbol",
+       "lv": "prie medžio"
+      },
+      {
+       "id": "g5.3",
+       "es": "sobre el armario",
+       "lv": "ant spintos"
+      },
+      {
+       "id": "g5.4",
+       "lv": "*sobre* vartojama, kai reikia aiškiai pasakyti, kad kas nors yra ant viršaus: *en el armario* gali reikšti ir „spintoje“."
+      }
+     ],
+     "id": "g-junto"
+    },
+    {
+     "title": "Veiksmažodžiai su *¿adónde?*",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "Šie veiksmažodžiai dažnai rodo kryptį: po jų eina *a*."
+      },
+      {
+       "id": "g6.1",
+       "es": "ir",
+       "lv": "eiti"
+      },
+      {
+       "id": "g6.2",
+       "es": "venir",
+       "lv": "ateiti"
+      },
+      {
+       "id": "g6.3",
+       "es": "correr",
+       "lv": "bėgti"
+      },
+      {
+       "id": "g6.4",
+       "es": "volar",
+       "lv": "skristi"
+      },
+      {
+       "id": "g6.5",
+       "es": "saltar",
+       "lv": "šokti"
+      },
+      {
+       "id": "g6.6",
+       "es": "subir",
+       "lv": "lipti aukštyn"
+      }
+     ],
+     "id": "g-virz"
+    },
+    {
+     "title": "Veiksmažodžiai su *¿dónde?*",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Šie veiksmažodžiai dažnai rodo vietą: po jų eina *en*."
+      },
+      {
+       "id": "g7.1",
+       "es": "estar",
+       "lv": "būti"
+      },
+      {
+       "id": "g7.2",
+       "es": "trabajar",
+       "lv": "dirbti"
+      },
+      {
+       "id": "g7.3",
+       "es": "vivir",
+       "lv": "gyventi"
+      },
+      {
+       "id": "g7.4",
+       "es": "estar sentado",
+       "lv": "sėdėti"
+      },
+      {
+       "id": "g7.5",
+       "es": "jugar",
+       "lv": "žaisti"
+      },
+      {
+       "id": "g7.6",
+       "es": "buscar",
+       "lv": "ieškoti"
+      }
+     ],
+     "id": "g-vieta"
+    },
+    {
+     "title": "*el agua*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "*agua* yra moteriškosios giminės žodis, bet vienaskaitoje prieš jį rašoma *el*, nes žodis prasideda kirčiuotu a (žr. puslapį „Artikeliai“). Daugiskaita — *las aguas*."
+      }
+     ],
+     "id": "g-agua"
+    },
+    {
+     "title": "Medžiagų pavadinimai",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Medžiagų pavadinimai paprastai vartojami be artikelio."
+      },
+      {
+       "id": "g9.2",
+       "es": "Bebo leche.",
+       "lv": "Aš geriu pieną."
+      },
+      {
+       "id": "g9.3",
+       "es": "En el cubo hay agua.",
+       "lv": "Kibire yra vandens."
+      },
+      {
+       "id": "g9.4",
+       "lv": "Kalbant apie konkretų medžiagos kiekį, artikelis vartojamas."
+      },
+      {
+       "id": "g9.5",
+       "es": "Echo el agua en la jarra.",
+       "lv": "Aš pilu vandenį į ąsotį."
+      }
+     ],
+     "id": "g-viela"
+    },
+    {
+     "title": "*en* + vieta lietuviškai",
+     "items": [
+      {
+       "id": "g10.1",
+       "lv": "*en* + vieta lietuviškai dažnai yra vietininkas."
+      },
+      {
+       "id": "g10.2",
+       "es": "en el cubo",
+       "lv": "kibire"
+      },
+      {
+       "id": "g10.3",
+       "es": "en la habitación",
+       "lv": "kambaryje"
+      }
+     ],
+     "id": "g-lok"
+    },
+    {
+     "title": "*poner* ir *llevar*",
+     "items": [
+      {
+       "id": "g11.0",
+       "lv": "*poner* forma „aš“ yra *pongo*, kitos formos įprastos. *llevar* asmenuojamas kaip *cantar*."
+      },
+      {
+       "id": "g11.1",
+       "es": "yo pongo",
+       "lv": "aš padedu"
+      },
+      {
+       "id": "g11.2",
+       "es": "tú pones",
+       "lv": "tu padedi"
+      },
+      {
+       "id": "g11.3",
+       "es": "él / ella pone",
+       "lv": "jis / ji padeda"
+      },
+      {
+       "id": "g11.4",
+       "es": "nosotros ponemos",
+       "lv": "mes padedame"
+      },
+      {
+       "id": "g11.5",
+       "es": "vosotros ponéis",
+       "lv": "jūs padedate"
+      },
+      {
+       "id": "g11.6",
+       "es": "ellos / ellas ponen",
+       "lv": "jie / jos padeda"
+      }
+     ],
+     "id": "g-pongo"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Tarimas",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Žodyje *¿adónde?* kirčiuojamas skiemuo DON: aDONde."
+      },
+      {
+       "id": "i.2",
+       "lv": "Raidės ll tariamos kaip j: *llevar* (jeBAR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Ispanų ch skamba kaip č: *echar* (eČAR), *mochila* (moČIla)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Raidė j tariama kaip ch: *jarra* (CHArra), *junto* (CHUNto)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Raidė h netariama: *ahora* (aOra)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Pratimas",
+   "intro": "Kur link? — *a* (*al*), kur? — *en*. Atsakyk į klausimą.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "¿Adónde va la niña? (el bosque, el jardín, el prado, el patio) → La niña va al bosque, al jardín, al prado, al patio.",
+       "lv": "klausimas → atsakymas"
+      },
+      {
+       "id": "u.2",
+       "es": "¿Dónde juega? (el bosque, el jardín, el prado, el patio) → Juega en el bosque, en el jardín, en el prado, en el patio.",
+       "lv": "klausimas → atsakymas"
+      },
+      {
+       "id": "u.3",
+       "es": "¿Adónde va la granjera? (la cocina, la habitación, la sala, el sótano) → La granjera va a la cocina, a la habitación, a la sala, al sótano.",
+       "lv": "klausimas → atsakymas"
+      },
+      {
+       "id": "u.4",
+       "es": "¿Dónde trabaja? (la cocina, la habitación, la sala, el sótano) → Trabaja en la cocina, en la habitación, en la sala, en el sótano.",
+       "lv": "klausimas → atsakymas"
+      },
+      {
+       "id": "u.5",
+       "es": "¿Dónde pones el plato? (el banco, la silla, la mesa, el alféizar) → Pongo el plato en el banco, en la silla, en la mesa, en el alféizar.",
+       "lv": "klausimas → atsakymas"
+      },
+      {
+       "id": "u.6",
+       "es": "¿Dónde está el plato? (el banco, la silla, la mesa, el alféizar) → El plato está en el banco, en la silla, en la mesa, en el alféizar.",
+       "lv": "klausimas → atsakymas"
+      },
+      {
+       "id": "u.7",
+       "es": "¿Adónde va el hombre? (esta ventana, aquella mesa, la pared, el árbol) → El hombre va a esta ventana, a aquella mesa, a la pared, al árbol.",
+       "lv": "klausimas → atsakymas"
+      },
+      {
+       "id": "u.8",
+       "es": "¿Dónde está el hombre? (esta ventana, aquella mesa, la pared, el árbol) → El hombre está junto a esta ventana, junto a aquella mesa, junto a la pared, junto al árbol.",
+       "lv": "klausimas → atsakymas"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Išversk",
+   "intro": "Pasakyk ispaniškai. Paskui kortelėje pamatysi atsakymą.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kur link eina valytojas?",
+       "es": "¿Adónde viene el conserje?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Jis ateina į kambarį.",
+       "es": "Viene a la habitación."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kur jis dirba?",
+       "es": "¿Dónde trabaja?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Jis dirba kambaryje.",
+       "es": "Trabaja en la habitación."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Vyras pastato suolą prie lango.",
+       "es": "El hombre pone el banco junto a la ventana."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Suolas stovi prie lango.",
+       "es": "El banco está junto a la ventana."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Vaikai eina į mišką.",
+       "es": "Los niños van al bosque."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Jie miške renka uogas.",
+       "es": "Recogen bayas en el bosque.",
+       "also": [
+        "En el bosque recogen bayas."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Jie miške randa daug uogų.",
+       "es": "Encuentran muchas bayas en el bosque.",
+       "also": [
+        "En el bosque encuentran muchas bayas."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Motina pastato pintinę ant spintos.",
+       "es": "La madre pone la cesta sobre el armario."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Pintinė stovi ant spintos.",
+       "es": "La cesta está sobre el armario."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Mokinys sudeda sąsiuvinius į kuprinę.",
+       "es": "El alumno mete los cuadernos en la mochila."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Kur yra sąsiuviniai?",
+       "es": "¿Dónde están los cuadernos?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Sąsiuviniai dabar yra kuprinėje.",
+       "es": "Los cuadernos están ahora en la mochila.",
+       "also": [
+        "Ahora los cuadernos están en la mochila."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Kur link eina mokytojas?",
+       "es": "¿Adónde va el profesor?"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Jis eina į klasę.",
+       "es": "Va al aula.",
+       "also": [
+        "Va a clase."
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Kur sėdi mokytojas?",
+       "es": "¿Dónde está sentado el profesor?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Mokytojas sėdi klasėje.",
+       "es": "El profesor está sentado en el aula."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
