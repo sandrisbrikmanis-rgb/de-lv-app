@@ -1,0 +1,827 @@
+{
+ "id": "lesson6",
+ "title": "Leçon 6",
+ "subtitle": "Les nombres, le pluriel et les formes du pluriel des noms",
+ "intro": "Sixième leçon : les nombres, le pluriel, les diphtongues et les formes du pluriel des noms.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogues / phrases",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Aquí hay un lápiz.",
+       "lv": "Ici, il y a un crayon."
+      },
+      {
+       "id": "d.2",
+       "es": "Allí hay algunos cuchillos.",
+       "lv": "Là-bas, il y a quelques couteaux."
+      },
+      {
+       "id": "d.3",
+       "es": "Eduardo coge un cuchillo, dos cuchillos, tres cuchillos.",
+       "lv": "Eduardo prend un couteau, deux couteaux, trois couteaux."
+      },
+      {
+       "id": "d.4",
+       "es": "Deja otra vez los cuchillos.",
+       "lv": "Il repose les couteaux."
+      },
+      {
+       "id": "d.5",
+       "es": "Todos los cuchillos están afilados.",
+       "lv": "Tous les couteaux sont tranchants."
+      },
+      {
+       "id": "d.6",
+       "es": "Después coge otra vez un cuchillo.",
+       "lv": "Ensuite, il prend de nouveau un couteau."
+      },
+      {
+       "id": "d.7",
+       "es": "Abre la navaja.",
+       "lv": "Il ouvre le canif."
+      },
+      {
+       "id": "d.8",
+       "es": "Coge el lápiz.",
+       "lv": "Il prend le crayon."
+      },
+      {
+       "id": "d.9",
+       "es": "Le saca punta al lápiz.",
+       "lv": "Il taille le crayon."
+      },
+      {
+       "id": "d.10",
+       "es": "Deja la navaja.",
+       "lv": "Il pose le canif."
+      },
+      {
+       "id": "d.11",
+       "es": "Se sienta y dibuja.",
+       "lv": "Il s’assoit et dessine."
+      },
+      {
+       "id": "d.12",
+       "es": "¿Qué dibuja? Dibuja una llave.",
+       "lv": "Que dessine-t-il ? Il dessine une clé."
+      },
+      {
+       "id": "d.13",
+       "es": "Teresa dibuja una ventana y una pizarra.",
+       "lv": "Teresa dessine une fenêtre et un tableau."
+      },
+      {
+       "id": "d.14",
+       "es": "Ana dibuja un jardín.",
+       "lv": "Ana dessine un jardin."
+      },
+      {
+       "id": "d.15",
+       "es": "Aquí hay cuatro cucharas.",
+       "lv": "Ici, il y a quatre cuillères."
+      },
+      {
+       "id": "d.16",
+       "es": "Allí hay cinco agujas.",
+       "lv": "Là-bas, il y a cinq aiguilles."
+      },
+      {
+       "id": "d.17",
+       "es": "Teresa viene y cuenta las cucharas: es una cuchara; son dos, tres, cuatro cucharas.",
+       "lv": "Teresa vient et compte les cuillères : c’est une cuillère ; ce sont deux, trois, quatre cuillères."
+      },
+      {
+       "id": "d.18",
+       "es": "Ana cuenta las agujas: es una aguja; son dos, tres, cuatro, cinco agujas.",
+       "lv": "Ana compte les aiguilles : c’est une aiguille ; ce sont deux, trois, quatre, cinq aiguilles."
+      },
+      {
+       "id": "d.19",
+       "es": "¿Cuántas agujas hay aquí? Aquí hay una aguja. Allí hay dos, tres, cuatro agujas.",
+       "lv": "Combien d’aiguilles y a-t-il ici ? Ici, il y a une aiguille. Là-bas, il y a deux, trois, quatre aiguilles."
+      },
+      {
+       "id": "d.20",
+       "es": "Aquí hay cinco llaves. Allí hay seis cucharas.",
+       "lv": "Ici, il y a cinq clés. Là-bas, il y a six cuillères."
+      },
+      {
+       "id": "d.21",
+       "es": "¿Qué es esto? Es un martillo. Son cinco martillos.",
+       "lv": "Qu’est-ce que c’est ? C’est un marteau. Ce sont cinq marteaux."
+      },
+      {
+       "id": "d.22",
+       "es": "Es una tapa. Son seis tapas.",
+       "lv": "C’est un couvercle. Ce sont six couvercles."
+      },
+      {
+       "id": "d.23",
+       "es": "Es un cubo. Son siete cubos.",
+       "lv": "C’est un seau. Ce sont sept seaux."
+      },
+      {
+       "id": "d.24",
+       "es": "Es un plato. Son ocho platos.",
+       "lv": "C’est une assiette. Ce sont huit assiettes."
+      },
+      {
+       "id": "d.25",
+       "es": "Es un coche. Son nueve coches.",
+       "lv": "C’est une voiture. Ce sont neuf voitures."
+      },
+      {
+       "id": "d.26",
+       "es": "Es un trineo. Son diez trineos.",
+       "lv": "C’est un traîneau. Ce sont dix traîneaux."
+      },
+      {
+       "id": "d.27",
+       "es": "¿Cómo son las cosas?",
+       "lv": "Comment sont les choses ?"
+      },
+      {
+       "id": "d.28",
+       "es": "El martillo es pequeño. Los martillos son pequeños.",
+       "lv": "Le marteau est petit. Les marteaux sont petits."
+      },
+      {
+       "id": "d.29",
+       "es": "La tapa es grande. Las tapas son grandes.",
+       "lv": "Le couvercle est grand. Les couvercles sont grands."
+      },
+      {
+       "id": "d.30",
+       "es": "El cubo está lleno. Los cubos están llenos.",
+       "lv": "Le seau est plein. Les seaux sont pleins."
+      },
+      {
+       "id": "d.31",
+       "es": "El plato está vacío. Los platos están vacíos.",
+       "lv": "L’assiette est vide. Les assiettes sont vides."
+      },
+      {
+       "id": "d.32",
+       "es": "El coche es pesado. Los coches son pesados.",
+       "lv": "La voiture est lourde. Les voitures sont lourdes."
+      },
+      {
+       "id": "d.33",
+       "es": "El trineo es ligero. Los trineos son ligeros.",
+       "lv": "Le traîneau est léger. Les traîneaux sont légers."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Vocabulaire",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "hay",
+       "lv": "il y a",
+       "ipa": "aï"
+      },
+      {
+       "id": "v.3",
+       "es": "algunos, algunas",
+       "lv": "quelques, quelques-uns, quelques-unes",
+       "ipa": "al-GOU-noss, al-GOU-nass"
+      },
+      {
+       "id": "v.4",
+       "es": "dejar",
+       "lv": "poser, laisser",
+       "ipa": "dé-KHAR"
+      },
+      {
+       "id": "v.5",
+       "es": "otra vez",
+       "lv": "de nouveau, encore",
+       "ipa": "O-tra bèth"
+      },
+      {
+       "id": "v.6",
+       "es": "abrir",
+       "lv": "ouvrir",
+       "ipa": "a-BRIR"
+      },
+      {
+       "id": "v.7",
+       "es": "la navaja",
+       "lv": "le canif",
+       "ipa": "la na-BA-kha"
+      },
+      {
+       "id": "v.8",
+       "es": "sacar punta",
+       "lv": "tailler (un crayon)",
+       "ipa": "sa-KAR POUNN-ta"
+      },
+      {
+       "id": "v.9",
+       "es": "le saca punta",
+       "lv": "il le taille (le crayon)",
+       "ipa": "lé SA-ka POUNN-ta"
+      },
+      {
+       "id": "v.10",
+       "es": "sentarse",
+       "lv": "s’asseoir",
+       "ipa": "sènn-TAR-sé"
+      },
+      {
+       "id": "v.11",
+       "es": "se sienta",
+       "lv": "s’assoit",
+       "ipa": "sé SYÈNN-ta"
+      },
+      {
+       "id": "v.12",
+       "es": "la llave",
+       "lv": "la clé",
+       "ipa": "la YA-bé"
+      },
+      {
+       "id": "v.13",
+       "es": "la ventana",
+       "lv": "la fenêtre",
+       "ipa": "la bènn-TA-na"
+      },
+      {
+       "id": "v.14",
+       "es": "la pizarra",
+       "lv": "le tableau (de classe)",
+       "ipa": "la pi-THA-rra"
+      },
+      {
+       "id": "v.15",
+       "es": "el jardín",
+       "lv": "le jardin",
+       "ipa": "èl khar-DINN"
+      },
+      {
+       "id": "v.16",
+       "es": "la cuchara",
+       "lv": "la cuillère",
+       "ipa": "la kou-TCHA-ra"
+      },
+      {
+       "id": "v.17",
+       "es": "contar",
+       "lv": "compter",
+       "ipa": "konn-TAR"
+      },
+      {
+       "id": "v.18",
+       "es": "la aguja",
+       "lv": "l’aiguille",
+       "ipa": "la a-GOU-kha"
+      },
+      {
+       "id": "v.19",
+       "es": "¿qué es esto?",
+       "lv": "qu’est-ce que c’est ?",
+       "ipa": "ké èss ÈSS-to"
+      },
+      {
+       "id": "v.20",
+       "es": "el martillo",
+       "lv": "le marteau",
+       "ipa": "èl mar-TI-yo"
+      },
+      {
+       "id": "v.21",
+       "es": "los martillos",
+       "lv": "les marteaux",
+       "ipa": "loss mar-TI-yoss"
+      },
+      {
+       "id": "v.22",
+       "es": "la tapa",
+       "lv": "le couvercle",
+       "ipa": "la TA-pa"
+      },
+      {
+       "id": "v.23",
+       "es": "el plato",
+       "lv": "l’assiette",
+       "ipa": "èl PLA-to"
+      },
+      {
+       "id": "v.24",
+       "es": "el coche",
+       "lv": "la voiture",
+       "ipa": "èl KO-tché"
+      },
+      {
+       "id": "v.25",
+       "es": "el trineo",
+       "lv": "le traîneau",
+       "ipa": "èl tri-NÉ-o"
+      },
+      {
+       "id": "v.26",
+       "es": "la cosa",
+       "lv": "la chose",
+       "ipa": "la KO-sa"
+      },
+      {
+       "id": "v.27",
+       "es": "las cosas",
+       "lv": "les choses",
+       "ipa": "lass KO-sass"
+      },
+      {
+       "id": "v.28",
+       "es": "¿cómo son las cosas?",
+       "lv": "comment sont les choses ?",
+       "ipa": "KO-mo sonn lass KO-sass"
+      },
+      {
+       "id": "v.29",
+       "es": "lleno",
+       "lv": "plein",
+       "ipa": "YÉ-no"
+      },
+      {
+       "id": "v.30",
+       "es": "vacío",
+       "lv": "vide",
+       "ipa": "ba-THI-o"
+      },
+      {
+       "id": "v.31",
+       "es": "pesado",
+       "lv": "lourd",
+       "ipa": "pé-SA-do"
+      },
+      {
+       "id": "v.32",
+       "es": "ligero",
+       "lv": "léger",
+       "ipa": "li-KHÉ-ro"
+      },
+      {
+       "id": "v.33",
+       "es": "el cubo",
+       "lv": "le seau",
+       "ipa": "èl KOU-bo"
+      },
+      {
+       "id": "v.34",
+       "es": "¿cuántos?, ¿cuántas?",
+       "lv": "combien ?",
+       "ipa": "KOUANN-toss, KOUANN-tass"
+      },
+      {
+       "id": "v.35",
+       "es": "¿cuántas agujas?",
+       "lv": "combien d’aiguilles ?",
+       "ipa": "KOUANN-tass a-GOU-khass"
+      },
+      {
+       "id": "v.36",
+       "es": "aquí, allí",
+       "lv": "ici, là-bas",
+       "ipa": "a-KI, a-YI"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Prononciation",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Les diphtongues ie, ue et ua se prononcent en une seule syllabe : *siete* (SYÉ-té), *nueve* (NOUÉ-bé), *cuatro* (KOUA-tro)."
+      },
+      {
+       "id": "i.2",
+       "lv": "La diphtongue ei se prononce à peu près comme eil dans « soleil » : *seis* (séïss)."
+      },
+      {
+       "id": "i.3",
+       "lv": "En Espagne, la lettre c devant e et i et la lettre z se prononcent th : *cinco* (THINN-ko), *diez* (dyèth), *lápiz* (LA-pith)."
+      },
+      {
+       "id": "i.4",
+       "lv": "La lettre j se prononce kh : *jardín* (khar-DINN), *aguja* (a-GOU-kha)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammaire",
+   "groups": [
+    {
+     "title": "Les nombres de 1 à 10",
+     "items": [
+      {
+       "id": "g1.1",
+       "es": "uno",
+       "lv": "",
+       "ipa": "OU-no"
+      },
+      {
+       "id": "g1.2",
+       "es": "dos",
+       "lv": "",
+       "ipa": "doss"
+      },
+      {
+       "id": "g1.3",
+       "es": "tres",
+       "lv": "",
+       "ipa": "trèss"
+      },
+      {
+       "id": "g1.4",
+       "es": "cuatro",
+       "lv": "",
+       "ipa": "KOUA-tro"
+      },
+      {
+       "id": "g1.5",
+       "es": "cinco",
+       "lv": "",
+       "ipa": "THINN-ko"
+      },
+      {
+       "id": "g1.6",
+       "es": "seis",
+       "lv": "",
+       "ipa": "séïss"
+      },
+      {
+       "id": "g1.7",
+       "es": "siete",
+       "lv": "",
+       "ipa": "SYÉ-té"
+      },
+      {
+       "id": "g1.8",
+       "es": "ocho",
+       "lv": "",
+       "ipa": "O-tcho"
+      },
+      {
+       "id": "g1.9",
+       "es": "nueve",
+       "lv": "",
+       "ipa": "NOUÉ-bé"
+      },
+      {
+       "id": "g1.10",
+       "es": "diez",
+       "lv": "",
+       "ipa": "dyèth"
+      }
+     ],
+     "id": "g-num"
+    },
+    {
+     "title": "Un : *un*, *una*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Devant un nom, le nombre un se dit *un* au masculin et *una* au féminin, comme « un » et « une ». Quand on compte, on dit *uno*."
+      },
+      {
+       "id": "g2.2",
+       "es": "un alumno",
+       "lv": "un élève"
+      },
+      {
+       "id": "g2.3",
+       "es": "una alumna",
+       "lv": "une élève"
+      },
+      {
+       "id": "g2.4",
+       "es": "un niño",
+       "lv": "un enfant"
+      }
+     ]
+    },
+    {
+     "title": "*es* et *son*",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Le verbe a une forme au singulier et une au pluriel : *es — son*, *está — están*."
+      },
+      {
+       "id": "g3.2",
+       "es": "El alumno es pequeño. Los alumnos son pequeños.",
+       "lv": "L’élève est petit. Les élèves sont petits."
+      }
+     ]
+    },
+    {
+     "title": "Qu’est-ce que c’est ?",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Le français dit « c’est » et « ce sont ». En espagnol, on demande *¿Qué es esto?* et on répond avec *es* ou *son*, sans autre mot."
+      },
+      {
+       "id": "g4.2",
+       "es": "Es un martillo.",
+       "lv": "C’est un marteau."
+      },
+      {
+       "id": "g4.3",
+       "es": "Es una aguja.",
+       "lv": "C’est une aiguille."
+      },
+      {
+       "id": "g4.4",
+       "es": "Son martillos.",
+       "lv": "Ce sont des marteaux."
+      },
+      {
+       "id": "g4.5",
+       "es": "Son agujas.",
+       "lv": "Ce sont des aiguilles."
+      }
+     ]
+    },
+    {
+     "title": "Le traîneau",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Comme le mot français « traîneau », *el trineo* s’emploie au singulier et au pluriel : *un trineo, diez trineos*."
+      }
+     ]
+    },
+    {
+     "title": "Pluriel",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Aux mots qui se terminent par une voyelle, on ajoute -s. Aux mots qui se terminent par une consonne, on ajoute -es. Le z devient c, et l’accent écrit disparaît parfois."
+      },
+      {
+       "id": "g6.2",
+       "es": "el plato → los platos",
+       "lv": "l’assiette → les assiettes"
+      },
+      {
+       "id": "g6.3",
+       "es": "la llave → las llaves",
+       "lv": "la clé → les clés"
+      },
+      {
+       "id": "g6.4",
+       "es": "el lápiz → los lápices",
+       "lv": "le crayon → les crayons"
+      },
+      {
+       "id": "g6.5",
+       "es": "el jardín → los jardines",
+       "lv": "le jardin → les jardins"
+      },
+      {
+       "id": "g6.6",
+       "lv": "Au pluriel, l’espagnol se passe souvent d’article là où le français emploie « des » : *Es un coche. — Son coches.*"
+      }
+     ]
+    },
+    {
+     "title": "Combien ?",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "On dit *¿cuántos?* devant les mots masculins et *¿cuántas?* devant les mots féminins."
+      },
+      {
+       "id": "g7.2",
+       "es": "¿Cuántos platos?",
+       "lv": "Combien d’assiettes ?"
+      },
+      {
+       "id": "g7.3",
+       "es": "¿Cuántas agujas?",
+       "lv": "Combien d’aiguilles ?"
+      }
+     ]
+    },
+    {
+     "title": "*sentarse* — s’asseoir",
+     "items": [
+      {
+       "id": "g8.0",
+       "lv": "*se* correspond au « se » français. Dans la syllabe accentuée, e devient ie."
+      },
+      {
+       "id": "g8.1",
+       "es": "yo me siento",
+       "lv": "je m’assois"
+      },
+      {
+       "id": "g8.2",
+       "es": "tú te sientas",
+       "lv": "tu t’assois"
+      },
+      {
+       "id": "g8.3",
+       "es": "él / ella se sienta",
+       "lv": "il / elle s’assoit"
+      },
+      {
+       "id": "g8.4",
+       "es": "nosotros nos sentamos",
+       "lv": "nous nous asseyons"
+      },
+      {
+       "id": "g8.5",
+       "es": "vosotros os sentáis",
+       "lv": "vous vous asseyez"
+      },
+      {
+       "id": "g8.6",
+       "es": "ellos / ellas se sientan",
+       "lv": "ils / elles s’assoient"
+      }
+     ],
+     "id": "g-sent"
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Traduis",
+   "intro": "Dis-le en espagnol. La carte montre ensuite la réponse.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Pablo prend un crayon et dessine.",
+       "es": "Pablo coge un lápiz y dibuja."
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Que dessine-t-il ?",
+       "es": "¿Qué dibuja?",
+       "also": [
+        "¿Qué dibuja él?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Il dessine un seau.",
+       "es": "Dibuja un cubo.",
+       "also": [
+        "Él dibuja un cubo."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Qui dessine une voiture ?",
+       "es": "¿Quién dibuja un coche?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "La fille dessine un traîneau.",
+       "es": "La niña dibuja un trineo."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Combien d’aiguilles y a-t-il ici ?",
+       "es": "¿Cuántas agujas hay aquí?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Ici, il y a six aiguilles.",
+       "es": "Aquí hay seis agujas."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Combien d’assiettes ?",
+       "es": "¿Cuántos platos?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Je prends trois aiguilles.",
+       "es": "Cojo tres agujas."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Je pose deux aiguilles.",
+       "es": "Dejo dos agujas."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Qui compte les couteaux et les assiettes ?",
+       "es": "¿Quién cuenta los cuchillos y los platos?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "C’est un couvercle.",
+       "es": "Es una tapa.",
+       "also": [
+        "Esto es una tapa."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Ce sont des couvercles.",
+       "es": "Son tapas.",
+       "also": [
+        "Estas son tapas."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "C’est un crayon.",
+       "es": "Es un lápiz.",
+       "also": [
+        "Esto es un lápiz."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Ce sont des crayons.",
+       "es": "Son lápices.",
+       "also": [
+        "Estos son lápices."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Que fait le professeur ?",
+       "es": "¿Qué hace el profesor?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Le professeur prend un couteau et taille le crayon.",
+       "es": "El profesor coge un cuchillo y le saca punta al lápiz."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Qu’est-ce que c’est ?",
+       "es": "¿Qué es esto?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "C’est un stylo.",
+       "es": "Es un bolígrafo.",
+       "also": [
+        "Esto es un bolígrafo."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Comment est le stylo ?",
+       "es": "¿Cómo es el bolígrafo?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Le stylo est noir.",
+       "es": "El bolígrafo es negro."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,750 @@
+{
+ "id": "lesson15",
+ "title": "Leçon 15",
+ "subtitle": "deber, poder, comer, les fruits",
+ "intro": "Quinzième leçon : deber (devoir, obligation), poder (avoir le droit), comer (manger) et les noms de fruits.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Texte / Lecture",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo no debo coger el cuchillo porque no puedo pelar la manzana.",
+       "lv": "Je ne dois pas prendre le couteau, car je n’ai pas le droit d’éplucher la pomme."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú no debes coger el cuchillo porque no puedes pelar la manzana.",
+       "lv": "Tu ne dois pas prendre le couteau, car tu n’as pas le droit d’éplucher la pomme."
+      },
+      {
+       "id": "d.3",
+       "es": "Él no debe coger el cuchillo porque no puede pelar la manzana.",
+       "lv": "Il ne doit pas prendre le couteau, car il n’a pas le droit d’éplucher la pomme."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella no debe coger el cuchillo porque no puede pelar la manzana.",
+       "lv": "Elle ne doit pas prendre le couteau, car elle n’a pas le droit d’éplucher la pomme."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño no debe coger el cuchillo porque no puede pelar la manzana.",
+       "lv": "L’enfant ne doit pas prendre le couteau, car il n’a pas le droit d’éplucher la pomme."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros no debemos coger el cuchillo porque no podemos pelar la manzana.",
+       "lv": "Nous ne devons pas prendre le couteau, car nous n’avons pas le droit d’éplucher la pomme."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros no debéis coger el cuchillo porque no podéis pelar la manzana.",
+       "lv": "Vous ne devez pas prendre le couteau, car vous n’avez pas le droit d’éplucher la pomme."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos no deben coger el cuchillo porque no pueden pelar la manzana.",
+       "lv": "Ils ne doivent pas prendre le couteau, car ils n’ont pas le droit d’éplucher la pomme."
+      },
+      {
+       "id": "d.9",
+       "es": "Federico, ¿ves las manzanas allí?",
+       "lv": "Federico, vois-tu les pommes là-bas ?"
+      },
+      {
+       "id": "d.10",
+       "es": "¿Puedo coger un cuchillo?",
+       "lv": "Est-ce que je peux prendre un couteau ?"
+      },
+      {
+       "id": "d.11",
+       "es": "Sí, ¡coge un cuchillo!",
+       "lv": "Oui, prends un couteau !"
+      },
+      {
+       "id": "d.12",
+       "es": "¿Qué hace el niño?",
+       "lv": "Que fait le garçon ?"
+      },
+      {
+       "id": "d.13",
+       "es": "Coge un cuchillo.",
+       "lv": "Il prend un couteau."
+      },
+      {
+       "id": "d.14",
+       "es": "¿Puede Luis pelar una manzana?",
+       "lv": "Luis peut-il éplucher une pomme ?"
+      },
+      {
+       "id": "d.15",
+       "es": "Sí, puede pelar una manzana.",
+       "lv": "Oui, il peut éplucher une pomme."
+      },
+      {
+       "id": "d.16",
+       "es": "¿Pueden Carmen y Roberto también pelar una manzana y partirla por la mitad?",
+       "lv": "Carmen et Roberto peuvent-ils aussi éplucher une pomme et la couper en deux ?"
+      },
+      {
+       "id": "d.17",
+       "es": "Sí, pueden pelar la manzana y partirla por la mitad.",
+       "lv": "Oui, ils peuvent éplucher la pomme et la couper en deux."
+      },
+      {
+       "id": "d.18",
+       "es": "¿Qué les gusta comer a los niños?",
+       "lv": "Qu’est-ce que les enfants aiment manger ?"
+      },
+      {
+       "id": "d.19",
+       "es": "A los niños les gusta comer manzanas, peras, ciruelas y cerezas.",
+       "lv": "Les enfants aiment manger des pommes, des poires, des prunes et des cerises."
+      },
+      {
+       "id": "d.20",
+       "es": "¡Come la manzana!",
+       "lv": "Mange la pomme !"
+      },
+      {
+       "id": "d.21",
+       "es": "¿Qué hace Lucía?",
+       "lv": "Que fait Lucía ?"
+      },
+      {
+       "id": "d.22",
+       "es": "Come la manzana.",
+       "lv": "Elle mange la pomme."
+      },
+      {
+       "id": "d.23",
+       "es": "Señora García, ¡coma usted también una manzana!",
+       "lv": "Madame García, mangez une pomme, vous aussi !"
+      },
+      {
+       "id": "d.24",
+       "es": "Mamá, ¿podemos comer estas peras?",
+       "lv": "Maman, pouvons-nous manger ces poires ?"
+      },
+      {
+       "id": "d.25",
+       "es": "No, niños, no debéis comer estas peras; no están maduras, están verdes.",
+       "lv": "Non, les enfants, vous ne devez pas manger ces poires ; elles ne sont pas mûres, elles sont encore vertes."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Vocabulaire",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "deber",
+       "lv": "devoir, être obligé de",
+       "ipa": "dé-BÈR"
+      },
+      {
+       "id": "v.2",
+       "es": "yo debo",
+       "lv": "je dois"
+      },
+      {
+       "id": "v.3",
+       "es": "tú debes",
+       "lv": "tu dois"
+      },
+      {
+       "id": "v.4",
+       "es": "él debe",
+       "lv": "il doit"
+      },
+      {
+       "id": "v.5",
+       "es": "ella debe",
+       "lv": "elle doit"
+      },
+      {
+       "id": "v.6",
+       "es": "nosotros debemos",
+       "lv": "nous devons"
+      },
+      {
+       "id": "v.7",
+       "es": "vosotros debéis",
+       "lv": "vous devez"
+      },
+      {
+       "id": "v.8",
+       "es": "ellos deben",
+       "lv": "ils / elles doivent"
+      },
+      {
+       "id": "v.9",
+       "es": "poder",
+       "lv": "pouvoir, avoir le droit de",
+       "ipa": "po-DÈR"
+      },
+      {
+       "id": "v.10",
+       "es": "yo puedo",
+       "lv": "je peux, j’ai le droit"
+      },
+      {
+       "id": "v.11",
+       "es": "tú puedes",
+       "lv": "tu peux, tu as le droit"
+      },
+      {
+       "id": "v.12",
+       "es": "él puede",
+       "lv": "il peut, il a le droit"
+      },
+      {
+       "id": "v.13",
+       "es": "ella puede",
+       "lv": "elle peut, elle a le droit"
+      },
+      {
+       "id": "v.14",
+       "es": "nosotros podemos",
+       "lv": "nous pouvons, nous avons le droit"
+      },
+      {
+       "id": "v.15",
+       "es": "vosotros podéis",
+       "lv": "vous pouvez, vous avez le droit"
+      },
+      {
+       "id": "v.16",
+       "es": "ellos pueden",
+       "lv": "ils / elles peuvent, ils / elles ont le droit"
+      },
+      {
+       "id": "v.17",
+       "es": "no",
+       "lv": "ne … pas",
+       "ipa": "no"
+      },
+      {
+       "id": "v.18",
+       "es": "el cuchillo",
+       "lv": "le couteau",
+       "ipa": "èl kou-TCHI-yo"
+      },
+      {
+       "id": "v.19",
+       "es": "la manzana",
+       "lv": "la pomme",
+       "ipa": "la mann-THA-na"
+      },
+      {
+       "id": "v.20",
+       "es": "las manzanas",
+       "lv": "les pommes",
+       "ipa": "lass mann-THA-nass"
+      },
+      {
+       "id": "v.21",
+       "es": "pelar",
+       "lv": "éplucher, peler",
+       "ipa": "pé-LAR"
+      },
+      {
+       "id": "v.22",
+       "es": "partir por la mitad",
+       "lv": "couper en deux",
+       "ipa": "par-TIR por la mi-TAD"
+      },
+      {
+       "id": "v.23",
+       "es": "la pera",
+       "lv": "la poire",
+       "ipa": "la PÉ-ra"
+      },
+      {
+       "id": "v.24",
+       "es": "las peras",
+       "lv": "les poires",
+       "ipa": "lass PÉ-rass"
+      },
+      {
+       "id": "v.25",
+       "es": "la ciruela",
+       "lv": "la prune",
+       "ipa": "la thi-ROUÉ-la"
+      },
+      {
+       "id": "v.26",
+       "es": "las ciruelas",
+       "lv": "les prunes",
+       "ipa": "lass thi-ROUÉ-lass"
+      },
+      {
+       "id": "v.27",
+       "es": "la cereza",
+       "lv": "la cerise",
+       "ipa": "la thé-RÉ-tha"
+      },
+      {
+       "id": "v.28",
+       "es": "las cerezas",
+       "lv": "les cerises",
+       "ipa": "lass thé-RÉ-thass"
+      },
+      {
+       "id": "v.29",
+       "es": "me gusta comer",
+       "lv": "j’aime manger",
+       "ipa": "mé GOUSS-ta ko-MÈR"
+      },
+      {
+       "id": "v.30",
+       "es": "maduro, madura",
+       "lv": "mûr, mûre",
+       "ipa": "ma-DOU-ro, ma-DOU-ra"
+      },
+      {
+       "id": "v.31",
+       "es": "verde",
+       "lv": "pas mûr (aussi : vert)",
+       "ipa": "BÈR-dé"
+      },
+      {
+       "id": "v.32",
+       "es": "coger",
+       "lv": "prendre",
+       "ipa": "ko-KHÈR"
+      },
+      {
+       "id": "v.33",
+       "es": "yo cojo",
+       "lv": "je prends",
+       "ipa": "yo KO-kho"
+      },
+      {
+       "id": "v.34",
+       "es": "tú coges",
+       "lv": "tu prends",
+       "ipa": "tou KO-khèss"
+      },
+      {
+       "id": "v.35",
+       "es": "él coge",
+       "lv": "il prend",
+       "ipa": "èl KO-khé"
+      },
+      {
+       "id": "v.36",
+       "es": "comer",
+       "lv": "manger",
+       "ipa": "ko-MÈR"
+      },
+      {
+       "id": "v.37",
+       "es": "yo como",
+       "lv": "je mange"
+      },
+      {
+       "id": "v.38",
+       "es": "tú comes",
+       "lv": "tu manges"
+      },
+      {
+       "id": "v.39",
+       "es": "él come",
+       "lv": "il mange"
+      },
+      {
+       "id": "v.40",
+       "es": "nosotros comemos",
+       "lv": "nous mangeons"
+      },
+      {
+       "id": "v.41",
+       "es": "vosotros coméis",
+       "lv": "vous mangez"
+      },
+      {
+       "id": "v.42",
+       "es": "ellos comen",
+       "lv": "ils / elles mangent"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammaire",
+   "groups": [
+    {
+     "title": "*deber* — devoir (obligation)",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "*deber* + infinitif signifie « devoir » au sens d’une obligation : il faut le faire parce que cela convient ou parce que quelqu’un d’autre le demande."
+      }
+     ],
+     "id": "g-deber"
+    },
+    {
+     "title": "Comparaison",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "tener que",
+       "lv": "devoir par nécessité"
+      },
+      {
+       "id": "g2.2",
+       "es": "deber",
+       "lv": "devoir au sens d’une obligation morale"
+      },
+      {
+       "id": "g2.3",
+       "es": "Tengo que estudiar.",
+       "lv": "Je dois étudier, parce que c’est nécessaire."
+      },
+      {
+       "id": "g2.4",
+       "es": "Debo estudiar.",
+       "lv": "Je dois étudier, parce que c’est mon devoir."
+      }
+     ],
+     "id": "g-salid"
+    },
+    {
+     "title": "Les formes de *deber*",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "*deber* est un verbe régulier en -er, comme *comer*."
+      },
+      {
+       "id": "g3.1",
+       "es": "yo debo",
+       "lv": "je dois"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú debes",
+       "lv": "tu dois"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella debe",
+       "lv": "il / elle doit"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros debemos",
+       "lv": "nous devons"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros debéis",
+       "lv": "vous devez"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas deben",
+       "lv": "ils / elles doivent"
+      }
+     ],
+     "id": "g-deberf"
+    },
+    {
+     "title": "*poder* — avoir le droit",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Tu connais déjà *poder* (pouvoir) depuis la leçon 10. Comme en français, ce verbe exprime aussi la permission : *¿Puedo comer?* — Est-ce que je peux manger ? Dans la syllabe accentuée, o devient ue, mais les formes *nosotros* et *vosotros* gardent le o."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo puedo",
+       "lv": "je peux, j’ai le droit"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú puedes",
+       "lv": "tu peux, tu as le droit"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella puede",
+       "lv": "il / elle peut, il / elle a le droit"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros podemos",
+       "lv": "nous pouvons, nous avons le droit"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros podéis",
+       "lv": "vous pouvez, vous avez le droit"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas pueden",
+       "lv": "ils / elles peuvent, ils / elles ont le droit"
+      }
+     ],
+     "id": "g-poder"
+    },
+    {
+     "title": "*comer* — manger",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "*comer* se conjugue ainsi."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo como",
+       "lv": "je mange"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú comes",
+       "lv": "tu manges"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella come",
+       "lv": "il / elle mange"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros comemos",
+       "lv": "nous mangeons"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros coméis",
+       "lv": "vous mangez"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas comen",
+       "lv": "ils / elles mangent"
+      }
+     ],
+     "id": "g-comer"
+    },
+    {
+     "title": "Aimer faire quelque chose",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Pour dire « aimer faire quelque chose », l’espagnol emploie *me gusta* + infinitif (comme à la leçon 14)."
+      },
+      {
+       "id": "g6.2",
+       "es": "Me gusta comer cerezas.",
+       "lv": "J’aime manger des cerises."
+      },
+      {
+       "id": "g6.3",
+       "es": "A los niños les gusta comer peras.",
+       "lv": "Les enfants aiment manger des poires."
+      }
+     ],
+     "id": "g-gusta"
+    },
+    {
+     "title": "*partir por la mitad*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "« Couper en deux » se dit en espagnol *partir por la mitad*. Si l’on ne répète pas le mot « pomme », on ajoute *la* à la fin de l’infinitif : *partirla* — la couper."
+      },
+      {
+       "id": "g7.2",
+       "es": "Parto la manzana por la mitad.",
+       "lv": "Je coupe la pomme en deux."
+      },
+      {
+       "id": "g7.3",
+       "es": "Puedo partirla por la mitad.",
+       "lv": "Je peux la couper en deux."
+      }
+     ],
+     "id": "g-partir"
+    },
+    {
+     "title": "Mûr — *estar maduro*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Être mûr ou non est un état qui change ; on emploie donc *estar* (comme à la leçon 10)."
+      },
+      {
+       "id": "g8.2",
+       "es": "La pera está madura.",
+       "lv": "La poire est mûre."
+      },
+      {
+       "id": "g8.3",
+       "es": "Las peras están verdes.",
+       "lv": "Les poires ne sont pas mûres."
+      }
+     ],
+     "id": "g-maduro"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Prononciation",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Les lettres ch se prononcent tch, comme dans « tchèque » : *cuchillo* (kou-TCHI-yo)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Les lettres ll se prononcent y : *cuchillo* (kou-TCHI-yo)."
+      },
+      {
+       "id": "i.3",
+       "lv": "En Espagne, la lettre c devant e et i et la lettre z se prononcent th : *cereza* (thé-RÉ-tha), *ciruela* (thi-ROUÉ-la), *manzana* (mann-THA-na)."
+      },
+      {
+       "id": "i.4",
+       "lv": "La lettre v se prononce b : *verde* (BÈR-dé)."
+      },
+      {
+       "id": "i.5",
+       "lv": "La lettre g devant e et i se prononce kh : *coges* (KO-khèss)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Traduis",
+   "intro": "Dis-le en espagnol. La carte montre ensuite la réponse.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Qui est en bonne santé, qui peut travailler ?",
+       "es": "¿Quién está sano, quién puede trabajar?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Pedro est en bonne santé, il peut travailler.",
+       "es": "Pedro está sano, puede trabajar."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Le grand-père peut-il travailler ?",
+       "es": "¿Puede trabajar el abuelo?",
+       "also": [
+        "¿El abuelo puede trabajar?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Non, le grand-père ne peut pas travailler, car il est malade.",
+       "es": "No, el abuelo no puede trabajar porque está enfermo."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Maman, est-ce que je peux manger les prunes ?",
+       "es": "Mamá, ¿puedo comer las ciruelas?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Non, tu ne dois pas manger les prunes, elles ne sont pas mûres.",
+       "es": "No, no debes comer las ciruelas, están verdes."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Manges-tu une pomme ou une poire ?",
+       "es": "¿Comes una manzana o una pera?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Je mange une poire.",
+       "es": "Como una pera."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Quel goût a la poire ?",
+       "es": "¿Qué tal está la pera?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "La poire a très bon goût.",
+       "es": "La pera está muy buena."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Qui doit étudier ?",
+       "es": "¿Quién tiene que estudiar?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "L’élève doit étudier.",
+       "es": "El alumno tiene que estudiar."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Veut-il progresser ?",
+       "es": "¿Quiere avanzar?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Oui, il veut progresser.",
+       "es": "Sí, quiere avanzar."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "L’enfant peut-il prendre le couteau ?",
+       "es": "¿Puede coger el cuchillo el niño?",
+       "also": [
+        "¿El niño puede coger el cuchillo?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "L’enfant ne doit pas prendre le couteau, car le couteau est tranchant.",
+       "es": "El niño no debe coger el cuchillo porque el cuchillo está afilado."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,752 @@
+{
+ "id": "lesson17",
+ "title": "Leçon 17",
+ "subtitle": "con, ¿con qué? / ¿con quién?, volver a",
+ "intro": "Dix-septième leçon : con (avec), ¿con qué? / ¿con quién?, conmigo / contigo et volver a (de nouveau).",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Texte / Lecture",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "El niño tiene una pala.",
+       "lv": "Le garçon a une bêche."
+      },
+      {
+       "id": "d.2",
+       "es": "Quiere cavar un hoyo.",
+       "lv": "Il veut creuser un trou."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Con qué cava el hoyo?",
+       "lv": "Avec quoi creuse-t-il le trou ?"
+      },
+      {
+       "id": "d.4",
+       "es": "Cava el hoyo con la pala.",
+       "lv": "Il creuse le trou avec la bêche."
+      },
+      {
+       "id": "d.5",
+       "es": "La niña tiene una pelota.",
+       "lv": "La fille a un ballon."
+      },
+      {
+       "id": "d.6",
+       "es": "La niña juega con la pelota.",
+       "lv": "La fille joue avec le ballon."
+      },
+      {
+       "id": "d.7",
+       "es": "Lanza la pelota.",
+       "lv": "Elle lance le ballon."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Con qué vuelve a atrapar la pelota la niña?",
+       "lv": "Avec quoi la fille rattrape-t-elle le ballon ?"
+      },
+      {
+       "id": "d.9",
+       "es": "La niña vuelve a atrapar la pelota con las manos.",
+       "lv": "La fille rattrape le ballon avec les mains."
+      },
+      {
+       "id": "d.10",
+       "es": "El conserje tiene una escoba.",
+       "lv": "Le concierge a un balai."
+      },
+      {
+       "id": "d.11",
+       "es": "¿Con qué barre el suelo?",
+       "lv": "Avec quoi balaie-t-il le sol ?"
+      },
+      {
+       "id": "d.12",
+       "es": "Barre el suelo con la escoba.",
+       "lv": "Il balaie le sol avec le balai."
+      },
+      {
+       "id": "d.13",
+       "es": "La conserje tiene un trapo.",
+       "lv": "La concierge a un chiffon."
+      },
+      {
+       "id": "d.14",
+       "es": "Quita el polvo con el trapo.",
+       "lv": "Elle essuie la poussière avec le chiffon."
+      },
+      {
+       "id": "d.15",
+       "es": "¿Quién ayuda a la conserje?",
+       "lv": "Qui aide la concierge ?"
+      },
+      {
+       "id": "d.16",
+       "es": "La hermana ayuda a la conserje.",
+       "lv": "La sœur aide la concierge."
+      },
+      {
+       "id": "d.17",
+       "es": "La conserje le da las gracias a la hermana.",
+       "lv": "La concierge remercie la sœur."
+      },
+      {
+       "id": "d.18",
+       "es": "¿Con quién habla el hermano?",
+       "lv": "Avec qui le frère parle-t-il ?"
+      },
+      {
+       "id": "d.19",
+       "es": "Habla con el amigo, con la amiga, con la niña.",
+       "lv": "Il parle avec l’ami, avec l’amie, avec la fille."
+      },
+      {
+       "id": "d.20",
+       "es": "Habla con los amigos, con las amigas, con las niñas.",
+       "lv": "Il parle avec les amis, avec les amies, avec les filles."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Vocabulaire",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "la pala",
+       "lv": "la bêche",
+       "ipa": "la PA-la"
+      },
+      {
+       "id": "v.2",
+       "es": "el hoyo",
+       "lv": "le trou, la fosse",
+       "ipa": "èl O-yo"
+      },
+      {
+       "id": "v.3",
+       "es": "cavar",
+       "lv": "creuser",
+       "ipa": "ka-BAR"
+      },
+      {
+       "id": "v.4",
+       "es": "¿con qué?",
+       "lv": "avec quoi ? (pour une chose)",
+       "ipa": "konn KÉ"
+      },
+      {
+       "id": "v.5",
+       "es": "la pelota",
+       "lv": "le ballon, la balle",
+       "ipa": "la pé-LO-ta"
+      },
+      {
+       "id": "v.6",
+       "es": "lanzar",
+       "lv": "lancer, jeter",
+       "ipa": "lann-THAR"
+      },
+      {
+       "id": "v.7",
+       "es": "atrapar",
+       "lv": "attraper",
+       "ipa": "a-tra-PAR"
+      },
+      {
+       "id": "v.8",
+       "es": "volver a atrapar",
+       "lv": "rattraper, attraper de nouveau",
+       "ipa": "bol-BÈR a a-tra-PAR"
+      },
+      {
+       "id": "v.9",
+       "es": "otra vez",
+       "lv": "de nouveau, encore",
+       "ipa": "O-tra bèth"
+      },
+      {
+       "id": "v.10",
+       "es": "el conserje",
+       "lv": "le concierge (de l’école)",
+       "ipa": "èl konn-SÈR-khé"
+      },
+      {
+       "id": "v.11",
+       "es": "la conserje",
+       "lv": "la concierge (de l’école)",
+       "ipa": "la konn-SÈR-khé"
+      },
+      {
+       "id": "v.12",
+       "es": "la escoba",
+       "lv": "le balai",
+       "ipa": "la èss-KO-ba"
+      },
+      {
+       "id": "v.13",
+       "es": "barrer",
+       "lv": "balayer",
+       "ipa": "ba-RRÈR"
+      },
+      {
+       "id": "v.14",
+       "es": "el suelo",
+       "lv": "le sol",
+       "ipa": "èl SOUÉ-lo"
+      },
+      {
+       "id": "v.15",
+       "es": "el trapo",
+       "lv": "le chiffon",
+       "ipa": "èl TRA-po"
+      },
+      {
+       "id": "v.16",
+       "es": "limpiar",
+       "lv": "nettoyer, essuyer",
+       "ipa": "limm-PYAR"
+      },
+      {
+       "id": "v.17",
+       "es": "quitar el polvo",
+       "lv": "essuyer la poussière",
+       "ipa": "ki-TAR èl POL-bo"
+      },
+      {
+       "id": "v.18",
+       "es": "ayudar",
+       "lv": "aider",
+       "ipa": "a-you-DAR"
+      },
+      {
+       "id": "v.19",
+       "es": "dar las gracias",
+       "lv": "remercier",
+       "ipa": "dar lass GRA-thyass"
+      },
+      {
+       "id": "v.20",
+       "es": "el amigo",
+       "lv": "l’ami",
+       "ipa": "èl a-MI-go"
+      },
+      {
+       "id": "v.21",
+       "es": "la amiga",
+       "lv": "l’amie",
+       "ipa": "la a-MI-ga"
+      },
+      {
+       "id": "v.22",
+       "es": "las amigas",
+       "lv": "les amies",
+       "ipa": "lass a-MI-gass"
+      },
+      {
+       "id": "v.23",
+       "es": "con",
+       "lv": "avec",
+       "ipa": "konn"
+      },
+      {
+       "id": "v.24",
+       "es": "¿con quién?",
+       "lv": "avec qui ? (pour une personne)",
+       "ipa": "konn KYÈNN"
+      },
+      {
+       "id": "v.25",
+       "es": "el polvo",
+       "lv": "la poussière",
+       "ipa": "èl POL-bo"
+      },
+      {
+       "id": "v.26",
+       "es": "el hermano",
+       "lv": "le frère",
+       "ipa": "èl èr-MA-no"
+      },
+      {
+       "id": "v.27",
+       "es": "la hermana",
+       "lv": "la sœur",
+       "ipa": "la èr-MA-na"
+      },
+      {
+       "id": "v.28",
+       "es": "conmigo, contigo",
+       "lv": "avec moi, avec toi",
+       "ipa": "konn-MI-go, konn-TI-go"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammaire",
+   "groups": [
+    {
+     "title": "*con* — avec",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "La préposition *con* signifie « avec ». Le nom qui la suit ne change pas : *con el amigo* — avec l’ami, *con los amigos* — avec les amis."
+      }
+     ],
+     "id": "g-con"
+    },
+    {
+     "title": "*¿con quién?* / *¿con qué?*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Comme en français, il y a deux questions : *¿con quién?* (avec qui ?) pour les personnes et *¿con qué?* (avec quoi ?) pour les choses."
+      },
+      {
+       "id": "g2.2",
+       "es": "¿Con quién habla el hermano?",
+       "lv": "Avec qui le frère parle-t-il ?"
+      },
+      {
+       "id": "g2.3",
+       "es": "¿Con qué cava el niño el hoyo?",
+       "lv": "Avec quoi le garçon creuse-t-il le trou ?"
+      }
+     ],
+     "id": "g-conq"
+    },
+    {
+     "title": "*con* + nom",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "con la pala",
+       "lv": "avec la bêche"
+      },
+      {
+       "id": "g3.2",
+       "es": "con la pelota",
+       "lv": "avec le ballon"
+      },
+      {
+       "id": "g3.3",
+       "es": "con la escoba",
+       "lv": "avec le balai"
+      },
+      {
+       "id": "g3.4",
+       "es": "con el trapo",
+       "lv": "avec le chiffon"
+      },
+      {
+       "id": "g3.5",
+       "es": "con la amiga",
+       "lv": "avec l’amie"
+      },
+      {
+       "id": "g3.6",
+       "es": "con la hermana",
+       "lv": "avec la sœur"
+      },
+      {
+       "id": "g3.7",
+       "es": "con las manos",
+       "lv": "avec les mains"
+      },
+      {
+       "id": "g3.8",
+       "es": "con los amigos",
+       "lv": "avec les amis"
+      },
+      {
+       "id": "g3.9",
+       "es": "con las amigas",
+       "lv": "avec les amies"
+      },
+      {
+       "id": "g3.10",
+       "es": "con las niñas",
+       "lv": "avec les filles"
+      }
+     ],
+     "id": "g-conl"
+    },
+    {
+     "title": "*conmigo*, *contigo*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "*con* + *yo* donne *conmigo* (avec moi), *con* + *tú* donne *contigo* (avec toi). Les autres formes sont régulières : *con él*, *con ella*, *con nosotros*, *con ellos*."
+      },
+      {
+       "id": "g4.2",
+       "es": "¿Juegas conmigo?",
+       "lv": "Joues-tu avec moi ?"
+      },
+      {
+       "id": "g4.3",
+       "es": "Sí, juego contigo.",
+       "lv": "Oui, je joue avec toi."
+      }
+     ],
+     "id": "g-conmigo"
+    },
+    {
+     "title": "*volver a* — de nouveau",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "*volver a* + infinitif signifie « faire de nouveau », souvent re- en français (rattraper). Dans la syllabe accentuée, o devient ue (comme dans *poder*)."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo vuelvo a atrapar",
+       "lv": "je rattrape"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú vuelves a atrapar",
+       "lv": "tu rattrapes"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella vuelve a atrapar",
+       "lv": "il / elle rattrape"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros volvemos a atrapar",
+       "lv": "nous rattrapons"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros volvéis a atrapar",
+       "lv": "vous rattrapez"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas vuelven a atrapar",
+       "lv": "ils / elles rattrapent"
+      }
+     ],
+     "id": "g-volver"
+    },
+    {
+     "title": "Verbes réguliers",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*cavar*, *lanzar*, *atrapar*, *ayudar*, *limpiar* et *quitar* se conjuguent comme *cantar* (leçon 1) ; *barrer* se conjugue comme *comer*."
+      },
+      {
+       "id": "g6.2",
+       "es": "yo lanzo, tú lanzas, él lanza",
+       "lv": "je lance, tu lances, il lance"
+      },
+      {
+       "id": "g6.3",
+       "es": "yo barro, tú barres, él barre",
+       "lv": "je balaie, tu balaies, il balaie"
+      }
+     ],
+     "id": "g-parastie"
+    },
+    {
+     "title": "*barrer* / *limpiar*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*barrer* et *limpiar* servent tous deux à parler du ménage, mais leur emploi diffère : balayer avec un balai, nettoyer ou essuyer avec un chiffon."
+      },
+      {
+       "id": "g7.2",
+       "es": "barrer",
+       "lv": "balayer"
+      },
+      {
+       "id": "g7.3",
+       "es": "Barremos con la escoba.",
+       "lv": "Nous balayons avec le balai."
+      },
+      {
+       "id": "g7.4",
+       "es": "limpiar, quitar el polvo",
+       "lv": "essuyer avec un chiffon, essuyer la poussière"
+      },
+      {
+       "id": "g7.5",
+       "es": "Quitamos el polvo.",
+       "lv": "Nous essuyons la poussière."
+      },
+      {
+       "id": "g7.6",
+       "es": "Limpiamos la pizarra.",
+       "lv": "Nous essuyons le tableau."
+      }
+     ],
+     "id": "g-barrer"
+    },
+    {
+     "title": "Remercier et aider",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Après *ayudar* et *dar las gracias*, on met *a* devant la personne, alors que « aider » et « remercier » n’ont pas de préposition : *ayudar a la conserje* — aider la concierge, *dar las gracias a la hermana* — remercier la sœur."
+      }
+     ],
+     "id": "g-ayudar"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Prononciation",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "La lettre v se prononce b : *cavar* (ka-BAR), *volver* (bol-BÈR)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Les lettres rr se roulent avec plusieurs battements de la langue : *barrer* (ba-RRÈR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "La lettre j se prononce kh : *conserje* (konn-SÈR-khé)."
+      },
+      {
+       "id": "i.4",
+       "lv": "En Espagne, la lettre z se prononce th : *lanzar* (lann-THAR), *vez* (bèth)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Les lettres qu se prononcent k : *quitar* (ki-TAR), *¿con qué?* (konn KÉ)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Exercice",
+   "intro": "Réponds au singulier, puis au pluriel.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "¿A quién ve el granjero? (el cazador, el molinero, el carpintero) → El granjero ve al cazador, al molinero, al carpintero. → El granjero ve a los cazadores, a los molineros, a los carpinteros.",
+       "lv": "question → singulier → pluriel"
+      },
+      {
+       "id": "u.2",
+       "es": "¿Qué ve el granjero? (la escoba, la pala, el jardín) → El granjero ve la escoba, la pala, el jardín. → El granjero ve las escobas, las palas, los jardines.",
+       "lv": "question → singulier → pluriel"
+      },
+      {
+       "id": "u.3",
+       "es": "¿Con quién habla el granjero? (el primo, la prima, la niña) → El granjero habla con el primo, con la prima, con la niña. → El granjero habla con los primos, con las primas, con las niñas.",
+       "lv": "question → singulier → pluriel"
+      },
+      {
+       "id": "u.4",
+       "es": "¿Con qué trabaja el granjero? (la pala, esta hacha, aquella sierra) → El granjero trabaja con la pala, con esta hacha, con aquella sierra. → El granjero trabaja con las palas, con estas hachas, con aquellas sierras.",
+       "lv": "question → singulier → pluriel"
+      },
+      {
+       "id": "u.5",
+       "es": "¿A quién ayuda el granjero? (este carpintero, aquella mujer, la joven) → El granjero ayuda a este carpintero, a aquella mujer, a la joven. → El granjero ayuda a estos carpinteros, a aquellas mujeres, a las jóvenes.",
+       "lv": "question → singulier → pluriel"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Traduis",
+   "intro": "Dis-le en espagnol. La carte montre ensuite la réponse.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Qu’est-ce qui est plus large, la porte ou la fenêtre ?",
+       "es": "¿Qué es más ancho, la puerta o la ventana?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "La porte est plus large que la fenêtre.",
+       "es": "La puerta es más ancha que la ventana."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Qu’est-ce que la fille essuie ?",
+       "es": "¿Qué limpia la niña?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "La fille essuie le tableau.",
+       "es": "La niña limpia la pizarra."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Avec quoi la fille essuie-t-elle la poussière ?",
+       "es": "¿Con qué quita la niña el polvo?",
+       "also": [
+        "¿Con qué quita el polvo la niña?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Avec qui la fille parle-t-elle ?",
+       "es": "¿Con quién habla la niña?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Elle parle avec le jardinier.",
+       "es": "Habla con el jardinero."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Parle-t-elle avec l’ami ?",
+       "es": "¿Habla con el amigo?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Non, elle parle avec les amis.",
+       "es": "No, habla con los amigos."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Qui le garçon aide-t-il ?",
+       "es": "¿A quién ayuda el niño?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Il aide le jardinier.",
+       "es": "Ayuda al jardinero."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Avec quoi coupe-t-il le papier en deux ?",
+       "es": "¿Con qué corta el papel por la mitad?",
+       "also": [
+        "¿Con qué corta el papel?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Il coupe le papier en deux avec les ciseaux.",
+       "es": "Corta el papel por la mitad con las tijeras.",
+       "also": [
+        "Corta el papel con las tijeras."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Avec quoi le frère dessine-t-il ?",
+       "es": "¿Con qué dibuja el hermano?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Il dessine avec le crayon et avec la craie.",
+       "es": "Dibuja con el lápiz y con la tiza."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Avec quoi tiens-tu la bêche ?",
+       "es": "¿Con qué sostienes la pala?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Je tiens la bêche avec la main.",
+       "es": "Sostengo la pala con la mano."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Avec quoi travaillons-nous ?",
+       "es": "¿Con qué trabajamos?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Nous travaillons avec les mains.",
+       "es": "Trabajamos con las manos."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Avec quoi voyons-nous ?",
+       "es": "¿Con qué vemos?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Nous voyons avec les yeux.",
+       "es": "Vemos con los ojos."
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Avec quoi entendons-nous ?",
+       "es": "¿Con qué oímos?"
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Nous entendons avec les oreilles.",
+       "es": "Oímos con los oídos.",
+       "also": [
+        "Oímos con las orejas."
+       ]
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Avec qui le frère va-t-il ?",
+       "es": "¿Con quién va el hermano?"
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "Le frère va avec le père, avec la mère, avec le professeur, avec l’oncle, avec la tante, avec le cousin, avec la cousine.",
+       "es": "El hermano va con el padre, con la madre, con el profesor, con el tío, con la tía, con el primo, con la prima."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

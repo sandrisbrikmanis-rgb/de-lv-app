@@ -1,0 +1,82 @@
+{
+ "k1.5": null,
+ "k2.5": null,
+ "k3.5": null,
+ "k4.5": null,
+ "k1.6": {
+  "es": "ellos / ellas / ustedes vienen",
+  "lv": "ils / elles viennent, vous venez"
+ },
+ "k2.6": {
+  "es": "ellos / ellas / ustedes van",
+  "lv": "ils / elles vont, vous allez"
+ },
+ "k4.6": {
+  "es": "ellos / ellas / ustedes cantan",
+  "lv": "ils / elles chantent, vous chantez"
+ },
+ "g-stav": {
+  "title": "*estar parado* — être debout"
+ },
+ "k3.1": {
+  "es": "yo estoy parado",
+  "lv": "je suis debout (une femme : *estoy parada*)"
+ },
+ "k3.2": {
+  "es": "tú estás parado"
+ },
+ "k3.3": {
+  "es": "él está parado / ella está parada"
+ },
+ "k3.4": {
+  "es": "nosotros estamos parados"
+ },
+ "k3.6": {
+  "es": "ellos / ustedes están parados",
+  "lv": "ils sont debout, vous êtes debout (seulement des femmes : *paradas*)"
+ },
+ "p.1": {
+  "es": "¿Estás parado? Sí, estoy parado."
+ },
+ "p.2": {
+  "es": "¿Está Alberto parado? Sí, está parado."
+ },
+ "p.3": {
+  "es": "¿Está Marta parada? Sí, está parada."
+ },
+ "p.5": {
+  "es": "¿Van ustedes? Sí, vamos."
+ },
+ "p.6": {
+  "es": "¿Quién está parado y canta? Alberto y Marta están parados y cantan."
+ },
+ "v.5": {
+  "es": "estar parado",
+  "ipa": "èss-TAR pa-RA-do"
+ },
+ "g2.9": null,
+ "g2.10": {
+  "es": "ellos / ellas / ustedes → -an"
+ },
+ "g6.5": {
+  "lv": "Au Mexique, on n’emploie pas *vosotros*. À plusieurs personnes, on dit toujours *ustedes*, et le verbe a la même forme qu’après *ellos* : *ustedes vienen* — vous venez."
+ },
+ "t.7": {
+  "es": "¿Está él parado?",
+  "also": [
+   "¿Está parado?"
+  ]
+ },
+ "t.8": {
+  "es": "Sí, él está parado.",
+  "also": [
+   "Sí, está parado."
+  ]
+ },
+ "t.10": {
+  "es": "¿Van ustedes?",
+  "also": [
+   "¿Ustedes van?"
+  ]
+ }
+}

@@ -1,0 +1,590 @@
+{
+ "id": "lesson4",
+ "title": "Leçon 4",
+ "subtitle": "Le complément d’objet direct, coger, salir et les adjectifs",
+ "intro": "Quatrième leçon : le complément d’objet direct, les verbes coger et salir, et les adjectifs.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogues / phrases",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Pablo viene y coge un bolígrafo.",
+       "lv": "Pablo vient et prend un stylo."
+      },
+      {
+       "id": "d.2",
+       "es": "Muestra el bolígrafo.",
+       "lv": "Il montre le stylo."
+      },
+      {
+       "id": "d.3",
+       "es": "Pregunta: «¿Cómo es el bolígrafo?»",
+       "lv": "Il demande : « Comment est le stylo ? »"
+      },
+      {
+       "id": "d.4",
+       "es": "Elena responde: «El bolígrafo es negro».",
+       "lv": "Elena répond : « Le stylo est noir. »"
+      },
+      {
+       "id": "d.5",
+       "es": "¿Es blanco el bolígrafo? No, el bolígrafo no es blanco, es negro.",
+       "lv": "Le stylo est-il blanc ? Non, le stylo n’est pas blanc, il est noir."
+      },
+      {
+       "id": "d.6",
+       "es": "María viene y coge un lápiz.",
+       "lv": "María vient et prend un crayon."
+      },
+      {
+       "id": "d.7",
+       "es": "Pregunta: «¿Cómo está el lápiz?»",
+       "lv": "Elle demande : « Comment est le crayon ? »"
+      },
+      {
+       "id": "d.8",
+       "es": "Elena responde: «El lápiz está afilado».",
+       "lv": "Elena répond : « Le crayon est bien taillé. »"
+      },
+      {
+       "id": "d.9",
+       "es": "¿Está despuntado el lápiz? No, el lápiz no está despuntado, está afilado.",
+       "lv": "Le crayon est-il émoussé ? Non, le crayon n’est pas émoussé, il est bien taillé."
+      },
+      {
+       "id": "d.10",
+       "es": "¿Qué deja la niña? Deja el lápiz.",
+       "lv": "Que pose la fille ? Elle pose le crayon."
+      },
+      {
+       "id": "d.11",
+       "es": "¿Qué coges? Cojo un cuchillo.",
+       "lv": "Que prends-tu ? Je prends un couteau."
+      },
+      {
+       "id": "d.12",
+       "es": "¿Cómo está el cuchillo? El cuchillo está afilado.",
+       "lv": "Comment est le couteau ? Le couteau est tranchant."
+      },
+      {
+       "id": "d.13",
+       "es": "¿Está desafilado el cuchillo? No, no está desafilado, está afilado.",
+       "lv": "Le couteau est-il émoussé ? Non, il n’est pas émoussé, il est tranchant."
+      },
+      {
+       "id": "d.14",
+       "es": "¿Qué dejas? Dejo el cuchillo, el lápiz y el bolígrafo.",
+       "lv": "Que poses-tu ? Je pose le couteau, le crayon et le stylo."
+      },
+      {
+       "id": "d.15",
+       "es": "Después salgo y trabajo.",
+       "lv": "Ensuite, je sors et je travaille."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Vocabulaire",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "coger",
+       "lv": "prendre",
+       "ipa": "ko-KHÈR"
+      },
+      {
+       "id": "v.2",
+       "es": "él coge",
+       "lv": "il prend",
+       "ipa": "èl KO-khé"
+      },
+      {
+       "id": "v.3",
+       "es": "el bolígrafo",
+       "lv": "le stylo",
+       "ipa": "èl bo-LI-gra-fo"
+      },
+      {
+       "id": "v.4",
+       "es": "un bolígrafo",
+       "lv": "un stylo",
+       "ipa": "ounn bo-LI-gra-fo"
+      },
+      {
+       "id": "v.5",
+       "es": "mostrar",
+       "lv": "montrer",
+       "ipa": "moss-TRAR"
+      },
+      {
+       "id": "v.6",
+       "es": "muestra",
+       "lv": "montre",
+       "ipa": "MOUÈSS-tra"
+      },
+      {
+       "id": "v.7",
+       "es": "negro",
+       "lv": "noir",
+       "ipa": "NÉ-gro"
+      },
+      {
+       "id": "v.8",
+       "es": "blanco",
+       "lv": "blanc",
+       "ipa": "BLANN-ko"
+      },
+      {
+       "id": "v.9",
+       "es": "el lápiz",
+       "lv": "le crayon",
+       "ipa": "èl LA-pith"
+      },
+      {
+       "id": "v.10",
+       "es": "un lápiz",
+       "lv": "un crayon",
+       "ipa": "ounn LA-pith"
+      },
+      {
+       "id": "v.11",
+       "es": "despuntado",
+       "lv": "émoussé (pour un crayon)",
+       "ipa": "dèss-pounn-TA-do"
+      },
+      {
+       "id": "v.13",
+       "es": "dejar",
+       "lv": "poser, laisser",
+       "ipa": "dé-KHAR"
+      },
+      {
+       "id": "v.14",
+       "es": "deja",
+       "lv": "pose",
+       "ipa": "DÉ-kha"
+      },
+      {
+       "id": "v.15",
+       "es": "la niña",
+       "lv": "la fille, la fillette",
+       "ipa": "la NI-gna"
+      },
+      {
+       "id": "v.16",
+       "es": "el cuchillo",
+       "lv": "le couteau",
+       "ipa": "èl kou-TCHI-yo"
+      },
+      {
+       "id": "v.17",
+       "es": "un cuchillo",
+       "lv": "un couteau",
+       "ipa": "ounn kou-TCHI-yo"
+      },
+      {
+       "id": "v.18",
+       "es": "afilado",
+       "lv": "tranchant ; bien taillé, pointu",
+       "ipa": "a-fi-LA-do"
+      },
+      {
+       "id": "v.19",
+       "es": "desafilado",
+       "lv": "émoussé, qui ne coupe pas",
+       "ipa": "dé-sa-fi-LA-do"
+      },
+      {
+       "id": "v.20",
+       "es": "después",
+       "lv": "ensuite, puis",
+       "ipa": "dèss-POUÈSS"
+      },
+      {
+       "id": "v.21",
+       "es": "fuera",
+       "lv": "dehors",
+       "ipa": "FOUÉ-ra"
+      },
+      {
+       "id": "v.22",
+       "es": "salir",
+       "lv": "sortir",
+       "ipa": "sa-LIR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Prononciation",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "La lettre g devant e et i se prononce kh, comme la lettre j : *coger* (ko-KHÈR), *coge* (KO-khé). Devant a, o et u, elle se prononce comme g dans « gare » : *negro* (NÉ-gro)."
+      },
+      {
+       "id": "i.2",
+       "lv": "ch se prononce tch, comme dans « tchèque » : *cuchillo* (kou-TCHI-yo)."
+      },
+      {
+       "id": "i.3",
+       "lv": "En Espagne, la lettre z se prononce comme th dans le mot anglais « think » : *lápiz* (LA-pith)."
+      },
+      {
+       "id": "i.4",
+       "lv": "La lettre ñ se prononce comme gn dans « montagne » : *niña* (NI-gna)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammaire",
+   "groups": [
+    {
+     "title": "1. Le complément d’objet direct",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Comme en français, le nom et l’article ne changent pas quand ils deviennent complément d’objet : le stylo est noir → je prends le stylo."
+      },
+      {
+       "id": "g1.2",
+       "es": "El bolígrafo es negro.",
+       "lv": "Le stylo est noir."
+      },
+      {
+       "id": "g1.3",
+       "es": "Pablo coge el bolígrafo.",
+       "lv": "Pablo prend le stylo."
+      },
+      {
+       "id": "g1.4",
+       "es": "La niña deja el cuchillo.",
+       "lv": "La fille pose le couteau."
+      }
+     ],
+     "id": "g-tp"
+    },
+    {
+     "title": "2. *coger* — prendre",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "À la forme *yo*, on écrit j au lieu de g pour garder le même son : *cojo*."
+      },
+      {
+       "id": "g2.1",
+       "es": "yo cojo",
+       "lv": "je prends"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú coges",
+       "lv": "tu prends"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella coge",
+       "lv": "il / elle prend"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros cogemos",
+       "lv": "nous prenons"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros cogéis",
+       "lv": "vous prenez"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas cogen",
+       "lv": "ils / elles prennent"
+      }
+     ],
+     "id": "g-coger"
+    },
+    {
+     "title": "3. Les pronoms",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "él",
+       "lv": "il (masculin)"
+      },
+      {
+       "id": "g3.2",
+       "es": "ella",
+       "lv": "elle (féminin)"
+      },
+      {
+       "id": "g3.3",
+       "es": "ellos / ellas",
+       "lv": "ils / elles (pluriel)"
+      },
+      {
+       "id": "g3.4",
+       "lv": "Comme le français, l’espagnol n’a pas de genre neutre pour les noms. Quand on parle d’une chose, on omet en général le pronom : *¿Cómo es el libro? Es pequeño.*"
+      }
+     ]
+    },
+    {
+     "title": "4. *salir* — sortir",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "La forme *yo* contient un g : *salgo*."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo salgo",
+       "lv": "je sors"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú sales",
+       "lv": "tu sors"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella sale",
+       "lv": "il / elle sort"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros salimos",
+       "lv": "nous sortons"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros salís",
+       "lv": "vous sortez"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas salen",
+       "lv": "ils / elles sortent"
+      }
+     ]
+    },
+    {
+     "title": "5. Les adjectifs",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Comme en français, l’adjectif espagnol s’accorde en genre et en nombre avec le nom : -o au masculin, -a au féminin ; au pluriel, on ajoute -s."
+      },
+      {
+       "id": "g5.2",
+       "es": "el bolígrafo es pequeño",
+       "lv": "le stylo est petit"
+      },
+      {
+       "id": "g5.3",
+       "es": "la niña es pequeña",
+       "lv": "la fille est petite"
+      },
+      {
+       "id": "g5.4",
+       "es": "el cuchillo es pequeño",
+       "lv": "le couteau est petit"
+      },
+      {
+       "id": "g5.5",
+       "es": "los cuchillos son pequeños",
+       "lv": "les couteaux sont petits"
+      },
+      {
+       "id": "g5.6",
+       "lv": "Les adjectifs en -e ne changent pas selon le genre : *el lápiz es grande, la mesa es grande*."
+      }
+     ],
+     "id": "g-ipv"
+    },
+    {
+     "title": "6. La négation avec *no*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Avec un adjectif aussi, *no* se place devant le verbe."
+      },
+      {
+       "id": "g6.2",
+       "es": "El bolígrafo no es blanco.",
+       "lv": "Le stylo n’est pas blanc."
+      },
+      {
+       "id": "g6.3",
+       "es": "El cuchillo no está afilado.",
+       "lv": "Le couteau n’est pas tranchant."
+      }
+     ],
+     "id": "g-no"
+    },
+    {
+     "title": "7. *es* et *está*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Pour une qualité permanente, on dit *es* : *El bolígrafo es negro.* Pour un état qui peut changer, on dit *está* : *El cuchillo está afilado.* Tu en apprendras plus à la leçon 10."
+      }
+     ],
+     "id": "g-ser"
+    },
+    {
+     "title": "8. La fille — *la niña*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "En allemand, le mot « fille » est neutre (*das Mädchen*) ; en espagnol, il est féminin comme en français : *la niña*. L’espagnol forme les diminutifs avec -ito, -ita, et le genre ne change pas : *la mesa* → *la mesita* (petite table)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Traduis",
+   "intro": "Dis-le en espagnol. La carte montre ensuite la réponse.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "La fille prend un stylo.",
+       "es": "La niña coge un bolígrafo."
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Le stylo n’est pas blanc, il est noir.",
+       "es": "El bolígrafo no es blanco, es negro."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Pablo prend un crayon.",
+       "es": "Pablo coge un lápiz."
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Comment est le crayon ?",
+       "es": "¿Cómo está el lápiz?",
+       "also": [
+        "¿Cómo es el lápiz?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Le crayon est-il bien taillé ?",
+       "es": "¿Está afilado el lápiz?",
+       "also": [
+        "¿El lápiz está afilado?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Prend-il un couteau ?",
+       "es": "¿Coge un cuchillo?",
+       "also": [
+        "¿Coge él un cuchillo?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Non, il prend un crayon.",
+       "es": "No, coge un lápiz.",
+       "also": [
+        "No, él coge un lápiz."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Il pose le crayon.",
+       "es": "Deja el lápiz.",
+       "also": [
+        "Él deja el lápiz."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Le couteau est-il émoussé ?",
+       "es": "¿Está desafilado el cuchillo?",
+       "also": [
+        "¿El cuchillo está desafilado?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Non, il est tranchant.",
+       "es": "No, está afilado."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Que fait la fille ?",
+       "es": "¿Qué hace la niña?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Elle sort et travaille.",
+       "es": "Sale y trabaja.",
+       "also": [
+        "Ella sale y trabaja."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Que montre Elena ?",
+       "es": "¿Qué muestra Elena?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Elena montre un livre.",
+       "es": "Elena muestra un libro."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Comment est le livre ?",
+       "es": "¿Cómo es el libro?"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Le livre est petit.",
+       "es": "El libro es pequeño."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

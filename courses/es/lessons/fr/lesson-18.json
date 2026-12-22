@@ -1,0 +1,796 @@
+{
+ "id": "lesson18",
+ "title": "Leçon 18",
+ "subtitle": "¿adónde? / ¿dónde?, a / en / sobre",
+ "intro": "Dix-huitième leçon : ¿adónde? (vers où ?) et ¿dónde? (où ?), les prépositions a, en, sobre et junto a.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Texte / Lecture",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Adónde vas?",
+       "lv": "Où vas-tu ?"
+      },
+      {
+       "id": "d.2",
+       "es": "Voy a la mesa.",
+       "lv": "Je vais à la table."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Dónde estás?",
+       "lv": "Où es-tu ?"
+      },
+      {
+       "id": "d.4",
+       "es": "Estoy de pie junto a la mesa.",
+       "lv": "Je suis debout près de la table."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Qué llevas?",
+       "lv": "Que portes-tu ?"
+      },
+      {
+       "id": "d.6",
+       "es": "Llevo una cesta con manzanas.",
+       "lv": "Je porte un panier de pommes."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Dónde pones la cesta?",
+       "lv": "Où poses-tu le panier ?"
+      },
+      {
+       "id": "d.8",
+       "es": "Pongo la cesta en el banco.",
+       "lv": "Je pose le panier sur le banc."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Dónde está la cesta?",
+       "lv": "Où est le panier ?"
+      },
+      {
+       "id": "d.10",
+       "es": "La cesta está en el banco.",
+       "lv": "Le panier est posé sur le banc."
+      },
+      {
+       "id": "d.11",
+       "es": "En el suelo hay una cesta pequeña.",
+       "lv": "Par terre, il y a un petit panier."
+      },
+      {
+       "id": "d.12",
+       "es": "¿Dónde pones diez manzanas?",
+       "lv": "Où mets-tu dix pommes ?"
+      },
+      {
+       "id": "d.13",
+       "es": "Pongo diez manzanas en la cesta pequeña.",
+       "lv": "Je mets dix pommes dans le petit panier."
+      },
+      {
+       "id": "d.14",
+       "es": "¿Dónde están las manzanas?",
+       "lv": "Où sont les pommes ?"
+      },
+      {
+       "id": "d.15",
+       "es": "Las manzanas están en la cesta pequeña.",
+       "lv": "Les pommes sont dans le petit panier."
+      },
+      {
+       "id": "d.16",
+       "es": "En el suelo hay un cubo con agua.",
+       "lv": "Par terre, il y a un seau d’eau."
+      },
+      {
+       "id": "d.17",
+       "es": "¡Echa el agua en la jarra!",
+       "lv": "Verse l’eau dans la cruche !"
+      },
+      {
+       "id": "d.18",
+       "es": "¿Dónde echas el agua?",
+       "lv": "Où verses-tu l’eau ?"
+      },
+      {
+       "id": "d.19",
+       "es": "Echo el agua en la jarra.",
+       "lv": "Je verse l’eau dans la cruche."
+      },
+      {
+       "id": "d.20",
+       "es": "¿Dónde está el agua ahora?",
+       "lv": "Où est l’eau maintenant ?"
+      },
+      {
+       "id": "d.21",
+       "es": "El agua está ahora en la jarra.",
+       "lv": "L’eau est maintenant dans la cruche."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Vocabulaire",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "¿adónde?",
+       "lv": "où ? (vers où ?)",
+       "ipa": "a-DONN-dé"
+      },
+      {
+       "id": "v.2",
+       "es": "¿dónde?",
+       "lv": "où ?",
+       "ipa": "DONN-dé"
+      },
+      {
+       "id": "v.3",
+       "es": "llevar",
+       "lv": "porter",
+       "ipa": "yé-BAR"
+      },
+      {
+       "id": "v.4",
+       "es": "yo llevo",
+       "lv": "je porte",
+       "ipa": "yo YÉ-bo"
+      },
+      {
+       "id": "v.5",
+       "es": "tú llevas",
+       "lv": "tu portes",
+       "ipa": "tou YÉ-bass"
+      },
+      {
+       "id": "v.6",
+       "es": "él / ella lleva",
+       "lv": "il / elle porte",
+       "ipa": "èl / É-ya YÉ-ba"
+      },
+      {
+       "id": "v.7",
+       "es": "la cesta",
+       "lv": "le panier",
+       "ipa": "la THÈSS-ta"
+      },
+      {
+       "id": "v.8",
+       "es": "las cestas",
+       "lv": "les paniers",
+       "ipa": "lass THÈSS-tass"
+      },
+      {
+       "id": "v.9",
+       "es": "la cesta pequeña",
+       "lv": "le petit panier",
+       "ipa": "la THÈSS-ta pé-KÉ-gna"
+      },
+      {
+       "id": "v.10",
+       "es": "poner",
+       "lv": "poser, mettre",
+       "ipa": "po-NÈR"
+      },
+      {
+       "id": "v.11",
+       "es": "yo pongo",
+       "lv": "je pose",
+       "ipa": "yo PONN-go"
+      },
+      {
+       "id": "v.12",
+       "es": "meter",
+       "lv": "mettre dans, introduire",
+       "ipa": "mé-TÈR"
+      },
+      {
+       "id": "v.13",
+       "es": "el agua",
+       "lv": "l’eau",
+       "ipa": "èl A-goua"
+      },
+      {
+       "id": "v.14",
+       "es": "echar",
+       "lv": "verser",
+       "ipa": "é-TCHAR"
+      },
+      {
+       "id": "v.15",
+       "es": "la jarra",
+       "lv": "la cruche",
+       "ipa": "la KHA-rra"
+      },
+      {
+       "id": "v.16",
+       "es": "las jarras",
+       "lv": "les cruches",
+       "ipa": "lass KHA-rrass"
+      },
+      {
+       "id": "v.17",
+       "es": "ahora",
+       "lv": "maintenant",
+       "ipa": "a-O-ra"
+      },
+      {
+       "id": "v.18",
+       "es": "junto a",
+       "lv": "près de, à côté de",
+       "ipa": "KHOUNN-to a"
+      },
+      {
+       "id": "v.19",
+       "es": "en",
+       "lv": "sur, dans",
+       "ipa": "ènn"
+      },
+      {
+       "id": "v.20",
+       "es": "sobre",
+       "lv": "sur (à la surface)",
+       "ipa": "SO-bré"
+      },
+      {
+       "id": "v.21",
+       "es": "a",
+       "lv": "à, vers (direction)",
+       "ipa": "a"
+      },
+      {
+       "id": "v.22",
+       "es": "la mesa",
+       "lv": "la table",
+       "ipa": "la MÉ-sa"
+      },
+      {
+       "id": "v.23",
+       "es": "el banco",
+       "lv": "le banc",
+       "ipa": "èl BANN-ko"
+      },
+      {
+       "id": "v.24",
+       "es": "el suelo",
+       "lv": "le sol",
+       "ipa": "èl SOUÉ-lo"
+      },
+      {
+       "id": "v.25",
+       "es": "el cubo",
+       "lv": "le seau",
+       "ipa": "èl KOU-bo"
+      },
+      {
+       "id": "v.26",
+       "es": "la mochila",
+       "lv": "le cartable",
+       "ipa": "la mo-TCHI-la"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammaire",
+   "groups": [
+    {
+     "title": "*¿adónde?* et *¿dónde?*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "En espagnol, c’est la préposition qui montre où l’on va et où l’on se trouve : *a* pour la direction, *en* pour le lieu."
+      }
+     ],
+     "id": "g-ad"
+    },
+    {
+     "title": "Vers où ? — *¿adónde?* → *a*",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Si l’action indique une direction (aller, venir, courir quelque part), on demande *¿adónde?* et on emploie *a* (*a* + *el* = *al*)."
+      },
+      {
+       "id": "g2.1",
+       "es": "Voy a la mesa.",
+       "lv": "Je vais à la table."
+      },
+      {
+       "id": "g2.2",
+       "es": "Los niños van al bosque.",
+       "lv": "Les enfants vont dans la forêt."
+      },
+      {
+       "id": "g2.3",
+       "es": "La granjera va a la cocina.",
+       "lv": "La fermière va à la cuisine."
+      }
+     ],
+     "id": "g-a"
+    },
+    {
+     "title": "Où ? — *¿dónde?* → *en*",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Si l’action indique un lieu où l’on se trouve, on demande *¿dónde?* et on emploie *en*. *en* signifie aussi bien « sur » que « dans »."
+      },
+      {
+       "id": "g3.1",
+       "es": "La cesta está en el banco.",
+       "lv": "Le panier est posé sur le banc."
+      },
+      {
+       "id": "g3.2",
+       "es": "Las manzanas están en la cesta pequeña.",
+       "lv": "Les pommes sont dans le petit panier."
+      },
+      {
+       "id": "g3.3",
+       "es": "El agua está en la jarra.",
+       "lv": "L’eau est dans la cruche."
+      }
+     ],
+     "id": "g-en"
+    },
+    {
+     "title": "Poser, mettre, verser — aussi *en*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Après *poner* (poser), *meter* (mettre dans) et *echar* (verser), l’espagnol dit *en* et demande *¿dónde?*, bien qu’il y ait un mouvement."
+      },
+      {
+       "id": "g4.2",
+       "es": "Pongo la cesta en el banco.",
+       "lv": "Je pose le panier sur le banc."
+      },
+      {
+       "id": "g4.3",
+       "es": "Echo el agua en la jarra.",
+       "lv": "Je verse l’eau dans la cruche."
+      },
+      {
+       "id": "g4.4",
+       "es": "Meto los cuadernos en la mochila.",
+       "lv": "Je mets les cahiers dans le cartable."
+      }
+     ],
+     "id": "g-poner"
+    },
+    {
+     "title": "*junto a* et *sobre*",
+     "items": [
+      {
+       "id": "g5.1",
+       "es": "junto a la mesa",
+       "lv": "près de la table"
+      },
+      {
+       "id": "g5.2",
+       "es": "junto al árbol",
+       "lv": "près de l’arbre"
+      },
+      {
+       "id": "g5.3",
+       "es": "sobre el armario",
+       "lv": "sur l’armoire"
+      },
+      {
+       "id": "g5.4",
+       "lv": "On emploie *sobre* pour dire clairement que quelque chose est à la surface : *en el armario* peut aussi signifier « dans l’armoire »."
+      }
+     ],
+     "id": "g-junto"
+    },
+    {
+     "title": "Verbes avec *¿adónde?*",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "Ces verbes indiquent souvent une direction : ils sont suivis de *a*."
+      },
+      {
+       "id": "g6.1",
+       "es": "ir",
+       "lv": "aller"
+      },
+      {
+       "id": "g6.2",
+       "es": "venir",
+       "lv": "venir"
+      },
+      {
+       "id": "g6.3",
+       "es": "correr",
+       "lv": "courir"
+      },
+      {
+       "id": "g6.4",
+       "es": "volar",
+       "lv": "voler"
+      },
+      {
+       "id": "g6.5",
+       "es": "saltar",
+       "lv": "sauter"
+      },
+      {
+       "id": "g6.6",
+       "es": "subir",
+       "lv": "monter"
+      }
+     ],
+     "id": "g-virz"
+    },
+    {
+     "title": "Verbes avec *¿dónde?*",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Ces verbes indiquent souvent un lieu : ils sont suivis de *en*."
+      },
+      {
+       "id": "g7.1",
+       "es": "estar",
+       "lv": "être, se trouver"
+      },
+      {
+       "id": "g7.2",
+       "es": "trabajar",
+       "lv": "travailler"
+      },
+      {
+       "id": "g7.3",
+       "es": "vivir",
+       "lv": "vivre, habiter"
+      },
+      {
+       "id": "g7.4",
+       "es": "estar sentado",
+       "lv": "être assis"
+      },
+      {
+       "id": "g7.5",
+       "es": "jugar",
+       "lv": "jouer"
+      },
+      {
+       "id": "g7.6",
+       "es": "buscar",
+       "lv": "chercher"
+      }
+     ],
+     "id": "g-vieta"
+    },
+    {
+     "title": "*el agua*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "*agua* est un mot féminin, mais au singulier on met *el* devant, car le mot commence par un a accentué (voir la page « Les articles »). Au pluriel : *las aguas*."
+      }
+     ],
+     "id": "g-agua"
+    },
+    {
+     "title": "Les noms de matières",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Les noms de matières s’emploient en général sans article, là où le français dit « du », « de la »."
+      },
+      {
+       "id": "g9.2",
+       "es": "Bebo leche.",
+       "lv": "Je bois du lait."
+      },
+      {
+       "id": "g9.3",
+       "es": "En el cubo hay agua.",
+       "lv": "Il y a de l’eau dans le seau."
+      },
+      {
+       "id": "g9.4",
+       "lv": "Si l’on parle d’une quantité précise de la matière, on met l’article."
+      },
+      {
+       "id": "g9.5",
+       "es": "Echo el agua en la jarra.",
+       "lv": "Je verse l’eau dans la cruche."
+      }
+     ],
+     "id": "g-viela"
+    },
+    {
+     "title": "*en* + lieu en français",
+     "items": [
+      {
+       "id": "g10.1",
+       "lv": "*en* + lieu se traduit en français le plus souvent par « dans », « sur » ou « à »."
+      },
+      {
+       "id": "g10.2",
+       "es": "en el cubo",
+       "lv": "dans le seau"
+      },
+      {
+       "id": "g10.3",
+       "es": "en la habitación",
+       "lv": "dans la pièce"
+      }
+     ],
+     "id": "g-lok"
+    },
+    {
+     "title": "*poner* et *llevar*",
+     "items": [
+      {
+       "id": "g11.0",
+       "lv": "La forme « je » de *poner* est *pongo* ; les autres formes sont régulières. *llevar* se conjugue comme *cantar*."
+      },
+      {
+       "id": "g11.1",
+       "es": "yo pongo",
+       "lv": "je pose"
+      },
+      {
+       "id": "g11.2",
+       "es": "tú pones",
+       "lv": "tu poses"
+      },
+      {
+       "id": "g11.3",
+       "es": "él / ella pone",
+       "lv": "il / elle pose"
+      },
+      {
+       "id": "g11.4",
+       "es": "nosotros ponemos",
+       "lv": "nous posons"
+      },
+      {
+       "id": "g11.5",
+       "es": "vosotros ponéis",
+       "lv": "vous posez"
+      },
+      {
+       "id": "g11.6",
+       "es": "ellos / ellas ponen",
+       "lv": "ils / elles posent"
+      }
+     ],
+     "id": "g-pongo"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Prononciation",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Dans le mot *¿adónde?*, c’est la syllabe DONN qui est accentuée : a-DONN-dé."
+      },
+      {
+       "id": "i.2",
+       "lv": "Les lettres ll se prononcent y : *llevar* (yé-BAR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Les lettres ch se prononcent tch : *echar* (é-TCHAR), *mochila* (mo-TCHI-la)."
+      },
+      {
+       "id": "i.4",
+       "lv": "La lettre j se prononce kh : *jarra* (KHA-rra), *junto* (KHOUNN-to)."
+      },
+      {
+       "id": "i.5",
+       "lv": "La lettre h ne se prononce pas : *ahora* (a-O-ra)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Exercice",
+   "intro": "Vers où ? — *a* (*al*), où ? — *en*. Réponds à la question.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "¿Adónde va la niña? (el bosque, el jardín, el prado, el patio) → La niña va al bosque, al jardín, al prado, al patio.",
+       "lv": "question → réponse"
+      },
+      {
+       "id": "u.2",
+       "es": "¿Dónde juega? (el bosque, el jardín, el prado, el patio) → Juega en el bosque, en el jardín, en el prado, en el patio.",
+       "lv": "question → réponse"
+      },
+      {
+       "id": "u.3",
+       "es": "¿Adónde va la granjera? (la cocina, la habitación, la sala, el sótano) → La granjera va a la cocina, a la habitación, a la sala, al sótano.",
+       "lv": "question → réponse"
+      },
+      {
+       "id": "u.4",
+       "es": "¿Dónde trabaja? (la cocina, la habitación, la sala, el sótano) → Trabaja en la cocina, en la habitación, en la sala, en el sótano.",
+       "lv": "question → réponse"
+      },
+      {
+       "id": "u.5",
+       "es": "¿Dónde pones el plato? (el banco, la silla, la mesa, el alféizar) → Pongo el plato en el banco, en la silla, en la mesa, en el alféizar.",
+       "lv": "question → réponse"
+      },
+      {
+       "id": "u.6",
+       "es": "¿Dónde está el plato? (el banco, la silla, la mesa, el alféizar) → El plato está en el banco, en la silla, en la mesa, en el alféizar.",
+       "lv": "question → réponse"
+      },
+      {
+       "id": "u.7",
+       "es": "¿Adónde va el hombre? (esta ventana, aquella mesa, la pared, el árbol) → El hombre va a esta ventana, a aquella mesa, a la pared, al árbol.",
+       "lv": "question → réponse"
+      },
+      {
+       "id": "u.8",
+       "es": "¿Dónde está el hombre? (esta ventana, aquella mesa, la pared, el árbol) → El hombre está junto a esta ventana, junto a aquella mesa, junto a la pared, junto al árbol.",
+       "lv": "question → réponse"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Traduis",
+   "intro": "Dis-le en espagnol. La carte montre ensuite la réponse.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Où vient le concierge ?",
+       "es": "¿Adónde viene el conserje?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Il vient dans la pièce.",
+       "es": "Viene a la habitación."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Où travaille-t-il ?",
+       "es": "¿Dónde trabaja?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Il travaille dans la pièce.",
+       "es": "Trabaja en la habitación."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "L’homme place le banc près de la fenêtre.",
+       "es": "El hombre pone el banco junto a la ventana."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Le banc est près de la fenêtre.",
+       "es": "El banco está junto a la ventana."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Les enfants vont dans la forêt.",
+       "es": "Los niños van al bosque."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Ils cueillent des baies dans la forêt.",
+       "es": "Recogen bayas en el bosque.",
+       "also": [
+        "En el bosque recogen bayas."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Ils trouvent beaucoup de baies dans la forêt.",
+       "es": "Encuentran muchas bayas en el bosque.",
+       "also": [
+        "En el bosque encuentran muchas bayas."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "La mère pose le panier sur l’armoire.",
+       "es": "La madre pone la cesta sobre el armario."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Le panier est posé sur l’armoire.",
+       "es": "La cesta está sobre el armario."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "L’élève met les cahiers dans le cartable.",
+       "es": "El alumno mete los cuadernos en la mochila."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Où sont les cahiers ?",
+       "es": "¿Dónde están los cuadernos?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Les cahiers sont maintenant dans le cartable.",
+       "es": "Los cuadernos están ahora en la mochila.",
+       "also": [
+        "Ahora los cuadernos están en la mochila."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Où va le professeur ?",
+       "es": "¿Adónde va el profesor?"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Il va dans la classe.",
+       "es": "Va al aula.",
+       "also": [
+        "Va a clase."
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Où le professeur est-il assis ?",
+       "es": "¿Dónde está sentado el profesor?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Le professeur est assis dans la classe.",
+       "es": "El profesor está sentado en el aula."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

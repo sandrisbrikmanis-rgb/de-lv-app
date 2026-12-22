@@ -1,0 +1,344 @@
+{
+ "id": "pagePronunciation",
+ "title": "Prononciation : les voyelles et l’accent",
+ "subtitle": "a, e, i, o, u ; l’accent ; les diphtongues",
+ "intro": "L’espagnol n’a que cinq voyelles, toujours brèves et nettes. Le plus important est de savoir quelle syllabe est accentuée.",
+ "sections": [
+  {
+   "key": "patskani",
+   "title": "Les voyelles",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.0",
+       "lv": "Les voyelles espagnoles ne sont jamais longues ; elles ne sont jamais nasales non plus, contrairement aux voyelles de « bon » ou « vin ». La longueur de la voyelle ne change pas le sens. Entre parenthèses, la syllabe accentuée est en majuscules."
+      },
+      {
+       "id": "v.1",
+       "es": "casa",
+       "lv": "la maison",
+       "ipa": "KA-sa"
+      },
+      {
+       "id": "v.2",
+       "es": "mesa",
+       "lv": "la table",
+       "ipa": "MÉ-sa"
+      },
+      {
+       "id": "v.3",
+       "es": "libro",
+       "lv": "le livre",
+       "ipa": "LI-bro"
+      },
+      {
+       "id": "v.4",
+       "es": "ojo",
+       "lv": "l’œil",
+       "ipa": "O-kho"
+      },
+      {
+       "id": "v.5",
+       "es": "uno",
+       "lv": "un",
+       "ipa": "OU-no"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "uzsvars",
+   "title": "Où est l’accent ?",
+   "groups": [
+    {
+     "title": "1. Le mot se termine par une voyelle, n ou s",
+     "items": [
+      {
+       "id": "u1.0",
+       "lv": "L’accent est sur l’avant-dernière syllabe."
+      },
+      {
+       "id": "u1.1",
+       "es": "casa",
+       "lv": "la maison",
+       "ipa": "KA-sa"
+      },
+      {
+       "id": "u1.2",
+       "es": "hablan",
+       "lv": "ils parlent",
+       "ipa": "A-blann"
+      },
+      {
+       "id": "u1.3",
+       "es": "libros",
+       "lv": "livres",
+       "ipa": "LI-bross"
+      }
+     ]
+    },
+    {
+     "title": "2. Le mot se termine par une autre consonne",
+     "items": [
+      {
+       "id": "u2.0",
+       "lv": "L’accent est sur la dernière syllabe."
+      },
+      {
+       "id": "u2.1",
+       "es": "hablar",
+       "lv": "parler",
+       "ipa": "a-BLAR"
+      },
+      {
+       "id": "u2.2",
+       "es": "ciudad",
+       "lv": "la ville",
+       "ipa": "thyou-DAD"
+      },
+      {
+       "id": "u2.3",
+       "es": "papel",
+       "lv": "le papier",
+       "ipa": "pa-PÈL"
+      }
+     ]
+    },
+    {
+     "title": "3. L’accent écrit",
+     "items": [
+      {
+       "id": "u3.0",
+       "lv": "Si le mot ne suit pas les règles 1 et 2, on écrit un accent (´) sur la voyelle accentuée."
+      },
+      {
+       "id": "u3.1",
+       "es": "café",
+       "lv": "le café",
+       "ipa": "ka-FÉ"
+      },
+      {
+       "id": "u3.2",
+       "es": "lápiz",
+       "lv": "le crayon",
+       "ipa": "LA-pith"
+      },
+      {
+       "id": "u3.3",
+       "es": "árbol",
+       "lv": "l’arbre",
+       "ipa": "AR-bol"
+      },
+      {
+       "id": "u3.4",
+       "es": "canción",
+       "lv": "la chanson",
+       "ipa": "kann-THYONN"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "zime",
+   "title": "L’accent écrit change le sens",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "z.1",
+       "es": "tú — tu",
+       "lv": "tu — ton, ta"
+      },
+      {
+       "id": "z.2",
+       "es": "él — el",
+       "lv": "il — article (le)"
+      },
+      {
+       "id": "z.3",
+       "es": "sí — si",
+       "lv": "oui — si"
+      },
+      {
+       "id": "z.4",
+       "es": "sé — se",
+       "lv": "je sais — se"
+      },
+      {
+       "id": "z.5",
+       "es": "qué — que",
+       "lv": "que ?, quoi ? — que"
+      },
+      {
+       "id": "z.6",
+       "lv": "Dans une question, les mots interrogatifs portent toujours un accent écrit : *¿qué?*, *¿quién?*, *¿dónde?*, *¿cuándo?*, *¿cómo?*, *¿cuánto?*"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "divskani",
+   "title": "Les diphtongues",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "w.0",
+       "lv": "Si i ou u se trouve à côté de a, e ou o, les deux voyelles se prononcent en une seule syllabe."
+      },
+      {
+       "id": "w.1",
+       "es": "hay",
+       "lv": "il y a",
+       "ipa": "aï"
+      },
+      {
+       "id": "w.2",
+       "es": "seis",
+       "lv": "six",
+       "ipa": "séïss"
+      },
+      {
+       "id": "w.3",
+       "es": "hoy",
+       "lv": "aujourd’hui",
+       "ipa": "oï"
+      },
+      {
+       "id": "w.4",
+       "es": "auto",
+       "lv": "la voiture",
+       "ipa": "AOU-to"
+      },
+      {
+       "id": "w.5",
+       "es": "Europa",
+       "lv": "l’Europe",
+       "ipa": "éou-RO-pa"
+      },
+      {
+       "id": "w.6",
+       "es": "viene",
+       "lv": "il vient",
+       "ipa": "BYÉ-né"
+      },
+      {
+       "id": "w.7",
+       "es": "puerta",
+       "lv": "la porte",
+       "ipa": "POUÈR-ta"
+      },
+      {
+       "id": "w.8",
+       "es": "gracias",
+       "lv": "merci",
+       "ipa": "GRA-thyass"
+      },
+      {
+       "id": "w.9",
+       "es": "radio",
+       "lv": "la radio",
+       "ipa": "RRA-dyo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "atsevisk",
+   "title": "Deux voyelles séparées",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "x.0",
+       "lv": "Si i ou u porte un accent écrit, les deux voyelles se prononcent dans des syllabes séparées."
+      },
+      {
+       "id": "x.1",
+       "es": "día",
+       "lv": "le jour",
+       "ipa": "DI-a"
+      },
+      {
+       "id": "x.2",
+       "es": "río",
+       "lv": "la rivière, le fleuve",
+       "ipa": "RRI-o"
+      },
+      {
+       "id": "x.3",
+       "es": "país",
+       "lv": "le pays",
+       "ipa": "pa-ISS"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "lekcijas",
+   "title": "Notes de prononciation des leçons 1 et 2",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "l.1",
+       "lv": "La lettre v se prononce comme b : *venir* (bé-NIR)."
+      },
+      {
+       "id": "l.2",
+       "lv": "Les lettres ll se prononcent y : *ella* (É-ya)."
+      },
+      {
+       "id": "l.3",
+       "lv": "Les lettres qu se prononcent k, comme dans « qui » : *quién* (kyènn)."
+      },
+      {
+       "id": "l.4",
+       "lv": "La lettre j se prononce kh : *jugar* (khou-GAR), *trabajar* (tra-ba-KHAR)."
+      },
+      {
+       "id": "l.5",
+       "lv": "La lettre h ne se prononce pas : *hacer* (a-THÈR)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kopsavilkums",
+   "title": "Résumé",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s.1",
+       "lv": "5 voyelles — a, e, i, o, u — toujours brèves et nettes."
+      },
+      {
+       "id": "s.2",
+       "lv": "Voyelle, n ou s à la fin → accent sur l’avant-dernière syllabe."
+      },
+      {
+       "id": "s.3",
+       "lv": "Autre consonne à la fin → accent sur la dernière syllabe."
+      },
+      {
+       "id": "s.4",
+       "lv": "Sinon, un accent écrit indique la syllabe accentuée : *café*, *lápiz*."
+      },
+      {
+       "id": "s.5",
+       "lv": "i et u à côté de a, e, o → une seule syllabe ; *día*, *río* → deux syllabes."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

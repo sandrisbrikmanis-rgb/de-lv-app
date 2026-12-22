@@ -1,0 +1,875 @@
+{
+ "id": "lesson19",
+ "title": "Leçon 19",
+ "subtitle": "delante de, detrás de, debajo de, encima de, al lado de, entre",
+ "intro": "Dix-neuvième leçon : delante de, detrás de, debajo de, encima de, al lado de et entre — vers où ? et où ?",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Texte / Lecture",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Adónde va la mujer?",
+       "lv": "Où va la femme ?"
+      },
+      {
+       "id": "d.2",
+       "es": "Se pone delante del espejo.",
+       "lv": "Elle se met devant le miroir."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Dónde está?",
+       "lv": "Où est-elle ?"
+      },
+      {
+       "id": "d.4",
+       "es": "Está delante del espejo.",
+       "lv": "Elle est devant le miroir."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Adónde lanza el niño la pelota?",
+       "lv": "Où l’enfant lance-t-il le ballon ?"
+      },
+      {
+       "id": "d.6",
+       "es": "Lanza la pelota detrás del armario.",
+       "lv": "Il lance le ballon derrière l’armoire."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Dónde está la pelota?",
+       "lv": "Où est le ballon ?"
+      },
+      {
+       "id": "d.8",
+       "es": "La pelota está detrás del armario.",
+       "lv": "Le ballon est derrière l’armoire."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Dónde pone el niño el cubo?",
+       "lv": "Où le garçon pose-t-il le seau ?"
+      },
+      {
+       "id": "d.10",
+       "es": "Pone el cubo debajo del banco.",
+       "lv": "Il pose le seau sous le banc."
+      },
+      {
+       "id": "d.11",
+       "es": "¿Dónde está el cubo?",
+       "lv": "Où est le seau ?"
+      },
+      {
+       "id": "d.12",
+       "es": "El cubo está debajo del banco.",
+       "lv": "Le seau est sous le banc."
+      },
+      {
+       "id": "d.13",
+       "es": "¿Dónde cuelga el padre el cuadro?",
+       "lv": "Où le père accroche-t-il l’image ?"
+      },
+      {
+       "id": "d.14",
+       "es": "Cuelga el cuadro encima del piano.",
+       "lv": "Il accroche l’image au-dessus du piano."
+      },
+      {
+       "id": "d.15",
+       "es": "¿Dónde está el cuadro?",
+       "lv": "Où est l’image ?"
+      },
+      {
+       "id": "d.16",
+       "es": "El cuadro está encima del piano.",
+       "lv": "L’image est au-dessus du piano."
+      },
+      {
+       "id": "d.17",
+       "es": "¿Dónde se sienta el niño?",
+       "lv": "Où le garçon s’assoit-il ?"
+      },
+      {
+       "id": "d.18",
+       "es": "Se sienta al lado del abuelo y de la abuela.",
+       "lv": "Il s’assoit à côté du grand-père et de la grand-mère."
+      },
+      {
+       "id": "d.19",
+       "es": "¿Dónde está sentado?",
+       "lv": "Où est-il assis ?"
+      },
+      {
+       "id": "d.20",
+       "es": "Está sentado al lado del abuelo y de la abuela.",
+       "lv": "Il est assis à côté du grand-père et de la grand-mère."
+      },
+      {
+       "id": "d.21",
+       "es": "¿Dónde pone la granjera la silla?",
+       "lv": "Où la fermière met-elle la chaise ?"
+      },
+      {
+       "id": "d.22",
+       "es": "Pone la silla entre el piano y el espejo.",
+       "lv": "Elle met la chaise entre le piano et le miroir."
+      },
+      {
+       "id": "d.23",
+       "es": "¿Dónde está la silla?",
+       "lv": "Où est la chaise ?"
+      },
+      {
+       "id": "d.24",
+       "es": "La silla está entre el piano y el espejo.",
+       "lv": "La chaise est entre le piano et le miroir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Vocabulaire",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "delante de",
+       "lv": "devant",
+       "ipa": "dé-LANN-té dé"
+      },
+      {
+       "id": "v.2",
+       "es": "detrás de",
+       "lv": "derrière",
+       "ipa": "dé-TRASS dé"
+      },
+      {
+       "id": "v.3",
+       "es": "debajo de",
+       "lv": "sous",
+       "ipa": "dé-BA-kho dé"
+      },
+      {
+       "id": "v.4",
+       "es": "encima de",
+       "lv": "au-dessus de, sur",
+       "ipa": "ènn-THI-ma dé"
+      },
+      {
+       "id": "v.5",
+       "es": "al lado de",
+       "lv": "à côté de",
+       "ipa": "al LA-do dé"
+      },
+      {
+       "id": "v.6",
+       "es": "entre",
+       "lv": "entre",
+       "ipa": "ÈNN-tré"
+      },
+      {
+       "id": "v.7",
+       "es": "lanzar",
+       "lv": "lancer, jeter",
+       "ipa": "lann-THAR"
+      },
+      {
+       "id": "v.8",
+       "es": "poner",
+       "lv": "poser, mettre",
+       "ipa": "po-NÈR"
+      },
+      {
+       "id": "v.9",
+       "es": "el espejo",
+       "lv": "le miroir",
+       "ipa": "èl èss-PÉ-kho"
+      },
+      {
+       "id": "v.10",
+       "es": "el armario",
+       "lv": "l’armoire",
+       "ipa": "èl ar-MA-ryo"
+      },
+      {
+       "id": "v.11",
+       "es": "el cubo",
+       "lv": "le seau",
+       "ipa": "èl KOU-bo"
+      },
+      {
+       "id": "v.12",
+       "es": "el banco",
+       "lv": "le banc",
+       "ipa": "èl BANN-ko"
+      },
+      {
+       "id": "v.13",
+       "es": "el cuadro",
+       "lv": "l’image, le tableau (peinture)",
+       "ipa": "èl KOUA-dro"
+      },
+      {
+       "id": "v.14",
+       "es": "el piano",
+       "lv": "le piano",
+       "ipa": "èl PYA-no"
+      },
+      {
+       "id": "v.15",
+       "es": "el abuelo",
+       "lv": "le grand-père",
+       "ipa": "èl a-BOUÉ-lo"
+      },
+      {
+       "id": "v.16",
+       "es": "la abuela",
+       "lv": "la grand-mère",
+       "ipa": "la a-BOUÉ-la"
+      },
+      {
+       "id": "v.17",
+       "es": "la silla",
+       "lv": "la chaise",
+       "ipa": "la SI-ya"
+      },
+      {
+       "id": "v.18",
+       "es": "colgar",
+       "lv": "accrocher ; être accroché, pendre",
+       "ipa": "kol-GAR"
+      },
+      {
+       "id": "v.19",
+       "es": "la valla",
+       "lv": "la clôture",
+       "ipa": "la BA-ya"
+      },
+      {
+       "id": "v.20",
+       "es": "el puente",
+       "lv": "le pont",
+       "ipa": "èl POUÈNN-té"
+      },
+      {
+       "id": "v.21",
+       "es": "cruzar",
+       "lv": "traverser",
+       "ipa": "krou-THAR"
+      },
+      {
+       "id": "v.22",
+       "es": "plantar",
+       "lv": "planter",
+       "ipa": "plann-TAR"
+      },
+      {
+       "id": "v.23",
+       "es": "el arbusto",
+       "lv": "l’arbuste, le buisson",
+       "ipa": "èl ar-BOUSS-to"
+      },
+      {
+       "id": "v.24",
+       "es": "crecer",
+       "lv": "pousser, grandir",
+       "ipa": "kré-THÈR"
+      },
+      {
+       "id": "v.25",
+       "es": "el molino",
+       "lv": "le moulin",
+       "ipa": "èl mo-LI-no"
+      },
+      {
+       "id": "v.26",
+       "es": "el granero",
+       "lv": "la grange",
+       "ipa": "èl gra-NÉ-ro"
+      },
+      {
+       "id": "v.27",
+       "es": "el estanque",
+       "lv": "l’étang",
+       "ipa": "èl èss-TANN-ké"
+      },
+      {
+       "id": "v.28",
+       "es": "el jardín",
+       "lv": "le jardin",
+       "ipa": "èl khar-DINN"
+      },
+      {
+       "id": "v.29",
+       "es": "el campo",
+       "lv": "le champ",
+       "ipa": "èl KAMM-po"
+      },
+      {
+       "id": "v.30",
+       "es": "el cenador",
+       "lv": "la tonnelle",
+       "ipa": "èl thé-NA-dor"
+      },
+      {
+       "id": "v.31",
+       "es": "la pared",
+       "lv": "le mur",
+       "ipa": "la pa-RÈD"
+      },
+      {
+       "id": "v.32",
+       "es": "el mapa",
+       "lv": "la carte",
+       "ipa": "èl MA-pa"
+      },
+      {
+       "id": "v.33",
+       "es": "el país",
+       "lv": "le pays",
+       "ipa": "èl pa-ISS"
+      },
+      {
+       "id": "v.34",
+       "es": "la ciudad",
+       "lv": "la ville",
+       "ipa": "la thyou-DAD"
+      },
+      {
+       "id": "v.35",
+       "es": "la montaña",
+       "lv": "la montagne",
+       "ipa": "la monn-TA-gna"
+      },
+      {
+       "id": "v.36",
+       "es": "el lago",
+       "lv": "le lac",
+       "ipa": "èl LA-go"
+      },
+      {
+       "id": "v.37",
+       "es": "el río",
+       "lv": "la rivière, le fleuve",
+       "ipa": "èl RRI-o"
+      },
+      {
+       "id": "v.38",
+       "es": "mostrar",
+       "lv": "montrer",
+       "ipa": "moss-TRAR"
+      },
+      {
+       "id": "v.39",
+       "es": "nombrar",
+       "lv": "nommer",
+       "ipa": "nomm-BRAR"
+      },
+      {
+       "id": "v.40",
+       "es": "así",
+       "lv": "ainsi",
+       "ipa": "a-SI"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammaire",
+   "groups": [
+    {
+     "title": "Les prépositions",
+     "items": [
+      {
+       "id": "g1.1",
+       "es": "delante de",
+       "lv": "devant"
+      },
+      {
+       "id": "g1.2",
+       "es": "detrás de",
+       "lv": "derrière"
+      },
+      {
+       "id": "g1.3",
+       "es": "debajo de",
+       "lv": "sous"
+      },
+      {
+       "id": "g1.4",
+       "es": "encima de",
+       "lv": "au-dessus de, sur"
+      },
+      {
+       "id": "g1.5",
+       "es": "al lado de",
+       "lv": "à côté de"
+      },
+      {
+       "id": "g1.6",
+       "es": "entre",
+       "lv": "entre"
+      },
+      {
+       "id": "g1.7",
+       "lv": "Toutes ces prépositions, sauf *entre*, se terminent par *de*. *de* + *el* se contractent en un seul mot *del*, comme « du » : *delante del espejo*, mais *delante de la mesa*."
+      }
+     ],
+     "id": "g-priev"
+    },
+    {
+     "title": "Vers où ? et où ? — la même préposition",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Comme en français, la préposition est la même pour le mouvement et pour le lieu. C’est le verbe qui montre s’il y a un mouvement : *pone* (pose), *se sienta* (s’assoit) — vers où ? ; *está* (est, se trouve), *está sentado* (est assis) — où ?"
+      },
+      {
+       "id": "g2.2",
+       "es": "Pone el cubo debajo del banco.",
+       "lv": "Il pose le seau sous le banc."
+      },
+      {
+       "id": "g2.3",
+       "es": "El cubo está debajo del banco.",
+       "lv": "Le seau est sous le banc."
+      },
+      {
+       "id": "g2.4",
+       "es": "Se sienta al lado del abuelo.",
+       "lv": "Il s’assoit à côté du grand-père."
+      },
+      {
+       "id": "g2.5",
+       "es": "Está sentado al lado del abuelo.",
+       "lv": "Il est assis à côté du grand-père."
+      }
+     ],
+     "id": "g-kurp"
+    },
+    {
+     "title": "Résumé : vers où ?",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "Va a la habitación.",
+       "lv": "Il va dans la pièce."
+      },
+      {
+       "id": "g3.2",
+       "es": "Va al piano.",
+       "lv": "Il va vers le piano."
+      },
+      {
+       "id": "g3.3",
+       "es": "Va al patio.",
+       "lv": "Il va dans la cour."
+      },
+      {
+       "id": "g3.4",
+       "es": "Se pone delante de la pizarra.",
+       "lv": "Il se met devant le tableau."
+      },
+      {
+       "id": "g3.5",
+       "es": "Va detrás de la valla.",
+       "lv": "Il va derrière la clôture."
+      },
+      {
+       "id": "g3.6",
+       "es": "Se pone debajo del árbol.",
+       "lv": "Il se met sous l’arbre."
+      },
+      {
+       "id": "g3.7",
+       "es": "Cruza el puente.",
+       "lv": "Il traverse le pont."
+      },
+      {
+       "id": "g3.8",
+       "es": "Se sienta al lado del cenador.",
+       "lv": "Il s’assoit à côté de la tonnelle."
+      },
+      {
+       "id": "g3.9",
+       "es": "Se sienta entre el hermano y la hermana.",
+       "lv": "Il s’assoit entre le frère et la sœur."
+      }
+     ],
+     "id": "g-kopkurp"
+    },
+    {
+     "title": "Résumé : où ?",
+     "items": [
+      {
+       "id": "g4.1",
+       "es": "Está en la habitación.",
+       "lv": "Il est dans la pièce."
+      },
+      {
+       "id": "g4.2",
+       "es": "Está junto al piano.",
+       "lv": "Il est près du piano."
+      },
+      {
+       "id": "g4.3",
+       "es": "Está en el patio.",
+       "lv": "Il est dans la cour."
+      },
+      {
+       "id": "g4.4",
+       "es": "Está delante de la pizarra.",
+       "lv": "Il est devant le tableau."
+      },
+      {
+       "id": "g4.5",
+       "es": "Está detrás de la valla.",
+       "lv": "Il est derrière la clôture."
+      },
+      {
+       "id": "g4.6",
+       "es": "Está debajo del árbol.",
+       "lv": "Il est sous l’arbre."
+      },
+      {
+       "id": "g4.7",
+       "es": "Está sobre el puente.",
+       "lv": "Il est sur le pont."
+      },
+      {
+       "id": "g4.8",
+       "es": "Está sentado al lado del cenador.",
+       "lv": "Il est assis à côté de la tonnelle."
+      },
+      {
+       "id": "g4.9",
+       "es": "Está sentado entre el hermano y la hermana.",
+       "lv": "Il est assis entre le frère et la sœur."
+      }
+     ],
+     "id": "g-kopkur"
+    },
+    {
+     "title": "*ir* / *entrar* / *acercarse*",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "*ir* — aller ; *entrar en* — entrer dans ; *acercarse a* — s’approcher de ; *salir de* — sortir de."
+      },
+      {
+       "id": "g5.2",
+       "es": "El alumno va a la escuela.",
+       "lv": "L’élève va à l’école."
+      },
+      {
+       "id": "g5.3",
+       "es": "El profesor entra en el aula.",
+       "lv": "Le professeur entre dans la classe."
+      },
+      {
+       "id": "g5.4",
+       "es": "Salimos de casa.",
+       "lv": "Nous sortons de la maison."
+      },
+      {
+       "id": "g5.5",
+       "es": "El alumno se acerca a la pizarra.",
+       "lv": "L’élève s’approche du tableau."
+      }
+     ],
+     "id": "g-entrar"
+    },
+    {
+     "title": "*el mapa*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*mapa* se termine par -a, mais c’est un mot masculin, contrairement à « la carte » : *el mapa*, *los mapas*."
+      }
+     ],
+     "id": "g-mapa"
+    },
+    {
+     "title": "*mostrar*, *colgar* — o → ue",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Dans la syllabe accentuée, o devient ue (comme dans *poder*, *volver*)."
+      },
+      {
+       "id": "g7.1",
+       "es": "yo muestro",
+       "lv": "je montre"
+      },
+      {
+       "id": "g7.2",
+       "es": "tú muestras",
+       "lv": "tu montres"
+      },
+      {
+       "id": "g7.3",
+       "es": "él / ella muestra",
+       "lv": "il / elle montre"
+      },
+      {
+       "id": "g7.4",
+       "es": "nosotros mostramos",
+       "lv": "nous montrons"
+      },
+      {
+       "id": "g7.5",
+       "es": "vosotros mostráis",
+       "lv": "vous montrez"
+      },
+      {
+       "id": "g7.6",
+       "es": "ellos / ellas muestran",
+       "lv": "ils / elles montrent"
+      },
+      {
+       "id": "g7.7",
+       "es": "yo cuelgo, tú cuelgas, él cuelga",
+       "lv": "j’accroche, tu accroches, il accroche"
+      }
+     ],
+     "id": "g-mostrar"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Prononciation",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Dans le mot *detrás*, c’est la dernière syllabe qui est accentuée : dé-TRASS."
+      },
+      {
+       "id": "i.2",
+       "lv": "La lettre j se prononce kh : *debajo* (dé-BA-kho), *espejo* (èss-PÉ-kho)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Les lettres ll se prononcent y : *silla* (SI-ya), *valla* (BA-ya)."
+      },
+      {
+       "id": "i.4",
+       "lv": "ñ se prononce gn, comme dans « montagne » : *montaña* (monn-TA-gna)."
+      },
+      {
+       "id": "i.5",
+       "lv": "La lettre r au début du mot se roule avec plusieurs battements de la langue : *río* (RRI-o)."
+      },
+      {
+       "id": "i.6",
+       "lv": "En Espagne, la lettre c devant e et i se prononce th : *encima* (ènn-THI-ma), *crecer* (kré-THÈR)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Exercice",
+   "intro": "La préposition est la même pour « vers où ? » et pour « où ? ». Rappelle-toi : *a* + *el* = *al*, *de* + *el* = *del*.",
+   "groups": [
+    {
+     "title": "Vers où ? — complète avec *al*, *del* ou *el*",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "es": "Ana va ... jardín.",
+       "answer": "Ana va al jardín."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "es": "Ana va ... estanque.",
+       "answer": "Ana va al estanque."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "es": "Ana se pone delante ... molino.",
+       "answer": "Ana se pone delante del molino."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "es": "Ana va detrás ... granero.",
+       "answer": "Ana va detrás del granero."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "es": "Ana va ... campo.",
+       "answer": "Ana va al campo."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "es": "Ana cruza ... puente.",
+       "answer": "Ana cruza el puente."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "es": "Ana se sienta debajo ... árbol.",
+       "answer": "Ana se sienta debajo del árbol."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "es": "Ana se sienta entre el arbusto y ... cenador.",
+       "answer": "Ana se sienta entre el arbusto y el cenador."
+      }
+     ]
+    },
+    {
+     "title": "Où ? — complète avec *el*, *al* ou *del*",
+     "items": [
+      {
+       "id": "f.9",
+       "type": "fill",
+       "es": "Ana está a menudo en ... jardín.",
+       "answer": "Ana está a menudo en el jardín."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "es": "Ana está a menudo junto ... estanque.",
+       "answer": "Ana está a menudo junto al estanque."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "es": "Ana está a menudo delante ... molino.",
+       "answer": "Ana está a menudo delante del molino."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "es": "Ana está a menudo detrás ... granero.",
+       "answer": "Ana está a menudo detrás del granero."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "es": "Ana está a menudo en ... campo.",
+       "answer": "Ana está a menudo en el campo."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "es": "Ana está a menudo sobre ... puente.",
+       "answer": "Ana está a menudo sobre el puente."
+      },
+      {
+       "id": "f.15",
+       "type": "fill",
+       "es": "Ana está a menudo debajo ... árbol.",
+       "answer": "Ana está a menudo debajo del árbol."
+      },
+      {
+       "id": "f.16",
+       "type": "fill",
+       "es": "Ana está a menudo entre el arbusto y ... cenador.",
+       "answer": "Ana está a menudo entre el arbusto y el cenador."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Traduis",
+   "intro": "Dis-le en espagnol. La carte montre ensuite la réponse.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Le professeur entre dans la classe.",
+       "es": "El profesor entra en el aula.",
+       "also": [
+        "El profesor viene al aula."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Il a une carte à la main.",
+       "es": "Tiene un mapa en la mano."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Il accroche la carte au mur.",
+       "es": "Cuelga el mapa en la pared."
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Il montre aux élèves, garçons et filles, beaucoup de pays, de villes, de montagnes, de lacs et de rivières.",
+       "es": "Les muestra a los alumnos y a las alumnas muchos países, ciudades, montañas, lagos y ríos.",
+       "also": [
+        "Muestra a los alumnos y a las alumnas muchos países, ciudades, montañas, lagos y ríos."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Puis le professeur appelle un élève.",
+       "es": "Luego el profesor llama a un alumno.",
+       "also": [
+        "Después el profesor llama a un alumno."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "L’élève s’approche de la carte.",
+       "es": "El alumno se acerca al mapa."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Il reste debout devant la carte.",
+       "es": "Se queda de pie delante del mapa."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Il nomme et montre au professeur les villes, les montagnes et les rivières.",
+       "es": "Nombra y le muestra al profesor las ciudades, las montañas y los ríos.",
+       "also": [
+        "Nombra y muestra al profesor las ciudades, las montañas y los ríos."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Ainsi travaille le professeur dans la classe.",
+       "es": "Así trabaja el profesor en el aula."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,454 @@
+{
+ "id": "lesson7",
+ "title": "Leçon 7",
+ "subtitle": "L’impératif, la forme de politesse et le pluriel",
+ "intro": "Septième leçon : l’impératif, la forme de politesse et le pluriel.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogues / phrases",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Luis, ¡canta una canción! ¿Qué haces? Canto una canción.",
+       "lv": "Luis, chante une chanson ! Que fais-tu ? Je chante une chanson."
+      },
+      {
+       "id": "d.2",
+       "es": "Luis y Elena, ¡cantad una canción! ¿Qué hacéis? Cantamos una canción.",
+       "lv": "Luis et Elena, chantez une chanson ! Que faites-vous ? Nous chantons une chanson."
+      },
+      {
+       "id": "d.3",
+       "es": "Señora García, ¡cante una canción, por favor! ¿Qué hace usted? Canto una canción.",
+       "lv": "Madame García, chantez une chanson, s’il vous plaît ! Que faites-vous ? Je chante une chanson."
+      },
+      {
+       "id": "d.4",
+       "es": "Luis, ¡cuenta los platos! ¿Qué hace Luis? Cuenta los platos.",
+       "lv": "Luis, compte les assiettes ! Que fait Luis ? Il compte les assiettes."
+      },
+      {
+       "id": "d.5",
+       "es": "Luis y Elena, ¡contad los platos! ¿Qué hacen Luis y Elena? Cuentan los platos.",
+       "lv": "Luis et Elena, comptez les assiettes ! Que font Luis et Elena ? Ils comptent les assiettes."
+      },
+      {
+       "id": "d.6",
+       "es": "Señora García, ¡cuente los platos, por favor!",
+       "lv": "Madame García, comptez les assiettes, s’il vous plaît !"
+      },
+      {
+       "id": "d.7",
+       "es": "Luis, ¡abre la ventana! ¿Qué hace Luis? Abre la ventana.",
+       "lv": "Luis, ouvre la fenêtre ! Que fait Luis ? Il ouvre la fenêtre."
+      },
+      {
+       "id": "d.8",
+       "es": "Luis y Elena, ¡abrid las ventanas! ¿Qué hacen Luis y Elena? Abren las ventanas.",
+       "lv": "Luis et Elena, ouvrez les fenêtres ! Que font Luis et Elena ? Ils ouvrent les fenêtres."
+      },
+      {
+       "id": "d.9",
+       "es": "Señora García, ¡abra todas las ventanas, por favor!",
+       "lv": "Madame García, ouvrez toutes les fenêtres, s’il vous plaît !"
+      },
+      {
+       "id": "d.10",
+       "es": "La señora García abre todas las ventanas.",
+       "lv": "Madame García ouvre toutes les fenêtres."
+      },
+      {
+       "id": "d.11",
+       "es": "Es el espejo. Son los espejos.",
+       "lv": "C’est le miroir. Ce sont les miroirs."
+      },
+      {
+       "id": "d.12",
+       "es": "Es el trapo. Son los trapos.",
+       "lv": "C’est le chiffon. Ce sont les chiffons."
+      },
+      {
+       "id": "d.13",
+       "es": "Es la pala de cavar. Son las palas de cavar.",
+       "lv": "C’est la bêche. Ce sont les bêches."
+      },
+      {
+       "id": "d.14",
+       "es": "Es la escoba. Son las escobas.",
+       "lv": "C’est le balai. Ce sont les balais."
+      },
+      {
+       "id": "d.15",
+       "es": "Es la pala. Son las palas.",
+       "lv": "C’est la pelle. Ce sont les pelles."
+      },
+      {
+       "id": "d.16",
+       "es": "Es el cuenco. Son los cuencos.",
+       "lv": "C’est le bol. Ce sont les bols."
+      },
+      {
+       "id": "d.17",
+       "es": "Es la habitación. Son las habitaciones.",
+       "lv": "C’est la pièce. Ce sont les pièces."
+      },
+      {
+       "id": "d.18",
+       "es": "Es la orilla. Son las orillas.",
+       "lv": "C’est la rive. Ce sont les rives."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Vocabulaire",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "cantar",
+       "lv": "chanter",
+       "ipa": "kann-TAR"
+      },
+      {
+       "id": "v.2",
+       "es": "¡canta!",
+       "lv": "chante !",
+       "ipa": "KANN-ta"
+      },
+      {
+       "id": "v.3",
+       "es": "¡cantad!",
+       "lv": "chantez ! (plusieurs amis)",
+       "ipa": "kann-TAD"
+      },
+      {
+       "id": "v.4",
+       "es": "¡cante usted!",
+       "lv": "chantez ! (politesse)",
+       "ipa": "KANN-té ouss-TÈD"
+      },
+      {
+       "id": "v.5",
+       "es": "la canción",
+       "lv": "la chanson",
+       "ipa": "la kann-THYONN"
+      },
+      {
+       "id": "v.6",
+       "es": "usted",
+       "lv": "vous (politesse, une personne)",
+       "ipa": "ouss-TÈD"
+      },
+      {
+       "id": "v.7",
+       "es": "contar",
+       "lv": "compter",
+       "ipa": "konn-TAR"
+      },
+      {
+       "id": "v.8",
+       "es": "la señora",
+       "lv": "madame",
+       "ipa": "la sé-GNO-ra"
+      },
+      {
+       "id": "v.9",
+       "es": "abrir",
+       "lv": "ouvrir",
+       "ipa": "a-BRIR"
+      },
+      {
+       "id": "v.10",
+       "es": "la ventana",
+       "lv": "la fenêtre",
+       "ipa": "la bènn-TA-na"
+      },
+      {
+       "id": "v.11",
+       "es": "todos, todas",
+       "lv": "tous, toutes",
+       "ipa": "TO-doss, TO-dass"
+      },
+      {
+       "id": "v.12",
+       "es": "el espejo",
+       "lv": "le miroir",
+       "ipa": "èl èss-PÉ-kho"
+      },
+      {
+       "id": "v.13",
+       "es": "el trapo",
+       "lv": "le chiffon",
+       "ipa": "èl TRA-po"
+      },
+      {
+       "id": "v.14",
+       "es": "la pala de cavar",
+       "lv": "la bêche",
+       "ipa": "la PA-la dé ka-BAR"
+      },
+      {
+       "id": "v.15",
+       "es": "la escoba",
+       "lv": "le balai",
+       "ipa": "la èss-KO-ba"
+      },
+      {
+       "id": "v.16",
+       "es": "la pala",
+       "lv": "la pelle",
+       "ipa": "la PA-la"
+      },
+      {
+       "id": "v.17",
+       "es": "el cuenco",
+       "lv": "le bol",
+       "ipa": "èl KOUÈNN-ko"
+      },
+      {
+       "id": "v.18",
+       "es": "la habitación",
+       "lv": "la pièce, la chambre",
+       "ipa": "la a-bi-ta-THYONN"
+      },
+      {
+       "id": "v.19",
+       "es": "la orilla",
+       "lv": "la rive, le bord",
+       "ipa": "la o-RI-ya"
+      },
+      {
+       "id": "v.20",
+       "es": "por favor",
+       "lv": "s’il te plaît, s’il vous plaît",
+       "ipa": "por fa-BOR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Prononciation",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "La lettre c devant a, o et u et devant une consonne se prononce k : *canta* (KANN-ta), *escoba* (èss-KO-ba), *cuenco* (KOUÈNN-ko)."
+      },
+      {
+       "id": "i.2",
+       "lv": "En Espagne, la lettre c devant e et i se prononce th : *canción* (kann-THYONN), *habitación* (a-bi-ta-THYONN)."
+      },
+      {
+       "id": "i.3",
+       "lv": "À la fin d’un mot, la lettre d se prononce très faiblement : *usted* (ouss-TÈD), *cantad* (kann-TAD)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammaire",
+   "groups": [
+    {
+     "title": "1. L’impératif : *tú*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "L’impératif pour une seule personne (*tú*) est en général identique à la forme *él* du présent."
+      },
+      {
+       "id": "g1.2",
+       "es": "¡canta!, ¡cuenta!, ¡abre!, ¡responde!",
+       "lv": "chante !, compte !, ouvre !, réponds !"
+      },
+      {
+       "id": "g1.3",
+       "lv": "Pour quelques verbes, l’impératif est court et il faut l’apprendre."
+      },
+      {
+       "id": "g1.4",
+       "es": "¡ven!, ¡ve!, ¡haz!, ¡sal!",
+       "lv": "viens ! (venir), va ! (ir), fais ! (hacer), sors ! (salir)"
+      }
+     ]
+    },
+    {
+     "title": "2. L’impératif : *vosotros*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "L’impératif pour plusieurs amis : à l’infinitif, on remplace -r par -d. On ne dit pas le pronom."
+      },
+      {
+       "id": "g2.2",
+       "es": "¡cantad!, ¡contad!, ¡abrid!, ¡responded!, ¡venid!, ¡id!",
+       "lv": "chantez !, comptez !, ouvrez !, répondez !, venez !, allez !"
+      }
+     ],
+     "id": "g-vos"
+    },
+    {
+     "title": "3. La forme de politesse *usted*",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Quand on s’adresse poliment à quelqu’un, les verbes en -ar prennent la terminaison -e, les verbes en -er et en -ir prennent -a. On peut placer *usted* après le verbe."
+      },
+      {
+       "id": "g3.2",
+       "es": "¡cante usted!, ¡cuente!, ¡abra!, ¡responda!, ¡venga!, ¡vaya!",
+       "lv": "chantez !, comptez !, ouvrez !, répondez !, venez !, allez ! (politesse)"
+      },
+      {
+       "id": "g3.3",
+       "lv": "Pour s’adresser poliment à plusieurs personnes, on ajoute -n : *¡canten!, ¡abran!*. Avec *usted* et *ustedes*, le verbe a la même forme qu’avec *él* et *ellos* : *¿Qué hace usted?*"
+      }
+     ],
+     "id": "g-usted"
+    },
+    {
+     "title": "4. o → ue : *contar*",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Dans la syllabe accentuée, o devient ue, tout comme dans *jugar* (u → ue)."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo cuento",
+       "lv": "je compte"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú cuentas",
+       "lv": "tu comptes"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella cuenta",
+       "lv": "il / elle compte"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros contamos",
+       "lv": "nous comptons"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros contáis",
+       "lv": "vous comptez"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas cuentan",
+       "lv": "ils / elles comptent"
+      }
+     ],
+     "id": "g-contar"
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Exercice",
+   "intro": "Donne les formes de l’impératif : tu, vous (plusieurs amis), vous (politesse).",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "preguntar: ¡pregunta! / ¡preguntad! / ¡pregunte!",
+       "lv": "demander — tu / vous (plusieurs amis) / vous (politesse)"
+      },
+      {
+       "id": "u.2",
+       "es": "responder: ¡responde! / ¡responded! / ¡responda!",
+       "lv": "répondre — tu / vous (plusieurs amis) / vous (politesse)"
+      },
+      {
+       "id": "u.3",
+       "es": "elogiar: ¡elogia! / ¡elogiad! / ¡elogie!",
+       "lv": "féliciter — tu / vous (plusieurs amis) / vous (politesse)"
+      },
+      {
+       "id": "u.4",
+       "es": "amar: ¡ama! / ¡amad! / ¡ame!",
+       "lv": "aimer — tu / vous (plusieurs amis) / vous (politesse)"
+      },
+      {
+       "id": "u.5",
+       "es": "contar: ¡cuenta! / ¡contad! / ¡cuente!",
+       "lv": "compter — tu / vous (plusieurs amis) / vous (politesse)"
+      },
+      {
+       "id": "u.6",
+       "es": "mostrar: ¡muestra! / ¡mostrad! / ¡muestre!",
+       "lv": "montrer — tu / vous (plusieurs amis) / vous (politesse)"
+      },
+      {
+       "id": "u.7",
+       "es": "dibujar: ¡dibuja! / ¡dibujad! / ¡dibuje!",
+       "lv": "dessiner — tu / vous (plusieurs amis) / vous (politesse)"
+      },
+      {
+       "id": "u.8",
+       "es": "hacer cuentas: ¡haz cuentas! / ¡haced cuentas! / ¡haga cuentas!",
+       "lv": "calculer — tu / vous (plusieurs amis) / vous (politesse)"
+      },
+      {
+       "id": "u.9",
+       "es": "trabajar: ¡trabaja! / ¡trabajad! / ¡trabaje!",
+       "lv": "travailler — tu / vous (plusieurs amis) / vous (politesse)"
+      },
+      {
+       "id": "u.10",
+       "es": "venir: ¡ven! / ¡venid! / ¡venga!",
+       "lv": "venir — tu / vous (plusieurs amis) / vous (politesse)"
+      },
+      {
+       "id": "u.11",
+       "es": "ir: ¡ve! / ¡id! / ¡vaya!",
+       "lv": "aller — tu / vous (plusieurs amis) / vous (politesse)"
+      },
+      {
+       "id": "u.12",
+       "es": "estar de pie: ¡estate de pie! / ¡estad de pie! / ¡esté de pie!",
+       "lv": "être debout — tu / vous (plusieurs amis) / vous (politesse)"
+      },
+      {
+       "id": "u.13",
+       "es": "abrir: ¡abre! / ¡abrid! / ¡abra!",
+       "lv": "ouvrir — tu / vous (plusieurs amis) / vous (politesse)"
+      },
+      {
+       "id": "u.14",
+       "es": "cantar: ¡canta! / ¡cantad! / ¡cante!",
+       "lv": "chanter — tu / vous (plusieurs amis) / vous (politesse)"
+      },
+      {
+       "id": "u.15",
+       "es": "hacer: ¡haz! / ¡haced! / ¡haga!",
+       "lv": "faire — tu / vous (plusieurs amis) / vous (politesse)"
+      },
+      {
+       "id": "u.16",
+       "es": "coger: ¡coge! / ¡coged! / ¡coja!",
+       "lv": "prendre — tu / vous (plusieurs amis) / vous (politesse)"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

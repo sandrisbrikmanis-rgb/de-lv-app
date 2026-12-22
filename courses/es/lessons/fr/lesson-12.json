@@ -1,0 +1,715 @@
+{
+ "id": "lesson12",
+ "title": "Leçon 12",
+ "subtitle": "Les degrés de comparaison, que / como, l’âge, les adjectifs et les couleurs",
+ "intro": "Douzième leçon : les degrés de comparaison, que et como, l’âge, les adjectifs et les couleurs.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogues / phrases",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Cómo te llamas? Me llamo Luis Hoyos.",
+       "lv": "Comment t’appelles-tu ? Je m’appelle Luis Hoyos."
+      },
+      {
+       "id": "d.2",
+       "es": "¿Cuántos hermanos tienes, Luis? Tengo un hermano.",
+       "lv": "Combien de frères as-tu, Luis ? J’ai un frère."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Cómo se llama? Se llama Mario.",
+       "lv": "Comment s’appelle-t-il ? Il s’appelle Mario."
+      },
+      {
+       "id": "d.4",
+       "es": "¿Es alto Mario? No, es más bajo que yo.",
+       "lv": "Mario est-il grand ? Non, il est plus petit que moi."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Cuántos años tienes? Tengo doce años.",
+       "lv": "Quel âge as-tu ? J’ai douze ans."
+      },
+      {
+       "id": "d.6",
+       "es": "¿Cuántos años tiene Mario? Mario tiene diez años.",
+       "lv": "Quel âge a Mario ? Mario a dix ans."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Cuántas hermanas tienes? Tengo dos hermanas.",
+       "lv": "Combien de sœurs as-tu ? J’ai deux sœurs."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Cómo se llaman? Se llaman Isabel e Inés.",
+       "lv": "Comment s’appellent-elles ? Elles s’appellent Isabel et Inés."
+      },
+      {
+       "id": "d.9",
+       "es": "Inés es mayor que yo; tiene trece años.",
+       "lv": "Inés est plus âgée que moi ; elle a treize ans."
+      },
+      {
+       "id": "d.10",
+       "es": "Tiene la misma edad que mi primo.",
+       "lv": "Elle a le même âge que mon cousin."
+      },
+      {
+       "id": "d.11",
+       "es": "¿Quién es el mayor? La abuela es la mayor.",
+       "lv": "Qui est le plus âgé de tous ? La grand-mère est la plus âgée."
+      },
+      {
+       "id": "d.12",
+       "es": "¿Quién es mayor, la profesora o el profesor?",
+       "lv": "Qui est le plus âgé, la professeure ou le professeur ?"
+      },
+      {
+       "id": "d.13",
+       "es": "La profesora tiene la misma edad que el profesor.",
+       "lv": "La professeure a le même âge que le professeur."
+      },
+      {
+       "id": "d.14",
+       "es": "¿Quién es la menor? Isabel es la menor.",
+       "lv": "Qui est la plus jeune ? Isabel est la plus jeune."
+      },
+      {
+       "id": "d.15",
+       "es": "El hermano es perezoso, pero la hermana es aplicada.",
+       "lv": "Le frère est paresseux, mais la sœur est travailleuse."
+      },
+      {
+       "id": "d.16",
+       "es": "El alumno es bajo, pero el profesor es alto.",
+       "lv": "L’élève est petit, mais le professeur est grand."
+      },
+      {
+       "id": "d.17",
+       "es": "La alumna es joven, pero la profesora es mayor.",
+       "lv": "L’élève est jeune, mais la professeure est âgée."
+      },
+      {
+       "id": "d.18",
+       "es": "El hijo está sano, pero la hija está enferma.",
+       "lv": "Le fils est en bonne santé, mais la fille est malade."
+      },
+      {
+       "id": "d.19",
+       "es": "El bolígrafo es azul, el lápiz es marrón.",
+       "lv": "Le stylo est bleu, le crayon est marron."
+      },
+      {
+       "id": "d.20",
+       "es": "La regla es amarilla, la goma de borrar es gris.",
+       "lv": "La règle est jaune, la gomme est grise."
+      },
+      {
+       "id": "d.21",
+       "es": "El árbol es verde, la flor es roja.",
+       "lv": "L’arbre est vert, la fleur est rouge."
+      },
+      {
+       "id": "d.22",
+       "es": "La tinta es negra, la tiza es blanca.",
+       "lv": "L’encre est noire, la craie est blanche."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Vocabulaire",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "llamarse",
+       "lv": "s’appeler",
+       "ipa": "ya-MAR-sé"
+      },
+      {
+       "id": "v.2",
+       "es": "¿cómo te llamas?",
+       "lv": "comment t’appelles-tu ?",
+       "ipa": "KO-mo té YA-mass"
+      },
+      {
+       "id": "v.3",
+       "es": "me llamo",
+       "lv": "je m’appelle",
+       "ipa": "mé YA-mo"
+      },
+      {
+       "id": "v.4",
+       "es": "el hoyo",
+       "lv": "le trou, la fosse",
+       "ipa": "èl O-yo"
+      },
+      {
+       "id": "v.5",
+       "es": "¿cuántos?, ¿cuántas?",
+       "lv": "combien ?",
+       "ipa": "KOUANN-toss, KOUANN-tass"
+      },
+      {
+       "id": "v.6",
+       "es": "alto",
+       "lv": "grand (de taille)",
+       "ipa": "AL-to"
+      },
+      {
+       "id": "v.7",
+       "es": "bajo",
+       "lv": "petit (de taille)",
+       "ipa": "BA-kho"
+      },
+      {
+       "id": "v.8",
+       "es": "más bajo que yo",
+       "lv": "plus petit que moi",
+       "ipa": "mass BA-kho ké yo"
+      },
+      {
+       "id": "v.9",
+       "es": "mayor",
+       "lv": "plus âgé, aîné",
+       "ipa": "ma-YOR"
+      },
+      {
+       "id": "v.10",
+       "es": "joven",
+       "lv": "jeune",
+       "ipa": "KHO-bènn"
+      },
+      {
+       "id": "v.11",
+       "es": "menor",
+       "lv": "plus jeune, cadet",
+       "ipa": "mé-NOR"
+      },
+      {
+       "id": "v.12",
+       "es": "la misma edad que",
+       "lv": "le même âge que",
+       "ipa": "la MISS-ma é-DAD ké"
+      },
+      {
+       "id": "v.13",
+       "es": "mi",
+       "lv": "mon, ma",
+       "ipa": "mi"
+      },
+      {
+       "id": "v.14",
+       "es": "el primo",
+       "lv": "le cousin",
+       "ipa": "èl PRI-mo"
+      },
+      {
+       "id": "v.15",
+       "es": "el mayor, la mayor",
+       "lv": "le plus âgé, la plus âgée",
+       "ipa": "èl ma-YOR, la ma-YOR"
+      },
+      {
+       "id": "v.16",
+       "es": "el menor, la menor",
+       "lv": "le plus jeune, la plus jeune",
+       "ipa": "èl mé-NOR, la mé-NOR"
+      },
+      {
+       "id": "v.17",
+       "es": "perezoso",
+       "lv": "paresseux",
+       "ipa": "pé-ré-THO-so"
+      },
+      {
+       "id": "v.18",
+       "es": "aplicado",
+       "lv": "travailleur, appliqué",
+       "ipa": "a-pli-KA-do"
+      },
+      {
+       "id": "v.19",
+       "es": "azul",
+       "lv": "bleu",
+       "ipa": "a-THOUL"
+      },
+      {
+       "id": "v.20",
+       "es": "marrón",
+       "lv": "brun, marron",
+       "ipa": "ma-RRONN"
+      },
+      {
+       "id": "v.21",
+       "es": "amarillo",
+       "lv": "jaune",
+       "ipa": "a-ma-RI-yo"
+      },
+      {
+       "id": "v.22",
+       "es": "la regla",
+       "lv": "la règle",
+       "ipa": "la RRÉ-gla"
+      },
+      {
+       "id": "v.23",
+       "es": "gris",
+       "lv": "gris",
+       "ipa": "griss"
+      },
+      {
+       "id": "v.24",
+       "es": "el árbol",
+       "lv": "l’arbre",
+       "ipa": "èl AR-bol"
+      },
+      {
+       "id": "v.25",
+       "es": "verde",
+       "lv": "vert",
+       "ipa": "BÈR-dé"
+      },
+      {
+       "id": "v.26",
+       "es": "la flor",
+       "lv": "la fleur",
+       "ipa": "la flor"
+      },
+      {
+       "id": "v.27",
+       "es": "rojo",
+       "lv": "rouge",
+       "ipa": "RRO-kho"
+      },
+      {
+       "id": "v.28",
+       "es": "la tinta",
+       "lv": "l’encre",
+       "ipa": "la TINN-ta"
+      },
+      {
+       "id": "v.29",
+       "es": "la tiza",
+       "lv": "la craie",
+       "ipa": "la TI-tha"
+      },
+      {
+       "id": "v.30",
+       "es": "blanco",
+       "lv": "blanc",
+       "ipa": "BLANN-ko"
+      },
+      {
+       "id": "v.31",
+       "es": "negro",
+       "lv": "noir",
+       "ipa": "NÉ-gro"
+      },
+      {
+       "id": "v.32",
+       "es": "el hijo, la hija",
+       "lv": "le fils, la fille",
+       "ipa": "èl I-kho, la I-kha"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Prononciation",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Les lettres ll se prononcent presque comme y dans « yeux » : *llamarse* (ya-MAR-sé), *amarillo* (a-ma-RI-yo)."
+      },
+      {
+       "id": "i.2",
+       "lv": "La lettre r au début du mot et les lettres rr se roulent avec plusieurs battements de la langue : *rojo* (RRO-kho), *marrón* (ma-RRONN)."
+      },
+      {
+       "id": "i.3",
+       "lv": "La lettre y devant une voyelle se prononce comme y dans « yeux » : *mayor* (ma-YOR), *hoyo* (O-yo)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammaire",
+   "groups": [
+    {
+     "title": "Le comparatif",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Comme en français, le comparatif se forme avec *más* (plus) ou *menos* (moins) devant l’adjectif. On compare avec *que* (que)."
+      },
+      {
+       "id": "g1.2",
+       "es": "alto — más alto",
+       "lv": "grand — plus grand"
+      },
+      {
+       "id": "g1.3",
+       "es": "bajo — más bajo",
+       "lv": "petit — plus petit"
+      },
+      {
+       "id": "g1.4",
+       "es": "Mario es más bajo que yo.",
+       "lv": "Mario est plus petit que moi."
+      }
+     ]
+    },
+    {
+     "title": "L’égalité : *tan ... como*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "L’égalité s’exprime avec *tan ... como* (aussi … que). Pour l’âge, on dit *la misma edad que* ou *tantos años como*."
+      },
+      {
+       "id": "g2.2",
+       "es": "Inés es tan alta como mi primo.",
+       "lv": "Inés est aussi grande que mon cousin."
+      },
+      {
+       "id": "g2.3",
+       "es": "Inés tiene la misma edad que mi primo.",
+       "lv": "Inés a le même âge que mon cousin."
+      }
+     ]
+    },
+    {
+     "title": "Le superlatif",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Le superlatif se forme avec l’article défini et *más*, comme « le plus » : *el más alto, la más alta*."
+      },
+      {
+       "id": "g3.2",
+       "es": "Isabel es la más joven.",
+       "lv": "Isabel est la plus jeune."
+      },
+      {
+       "id": "g3.3",
+       "es": "La abuela es la mayor.",
+       "lv": "La grand-mère est la plus âgée."
+      }
+     ]
+    },
+    {
+     "title": "L’âge : *mayor* et *menor*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Pour l’âge des personnes, on dit en général *mayor* (plus âgé) et *menor* (plus jeune), et non *más viejo*."
+      },
+      {
+       "id": "g4.2",
+       "es": "Inés es mayor que yo.",
+       "lv": "Inés est plus âgée que moi."
+      }
+     ]
+    },
+    {
+     "title": "Les degrés de comparaison irréguliers",
+     "items": [
+      {
+       "id": "g5.1",
+       "es": "bueno — mejor — el mejor",
+       "lv": "bon — meilleur — le meilleur"
+      },
+      {
+       "id": "g5.2",
+       "es": "malo — peor — el peor",
+       "lv": "mauvais — pire — le pire"
+      },
+      {
+       "id": "g5.3",
+       "es": "grande — mayor — el mayor",
+       "lv": "grand (âgé) — plus grand (plus âgé) — le plus grand (le plus âgé)"
+      },
+      {
+       "id": "g5.4",
+       "es": "pequeño — menor — el menor",
+       "lv": "petit (jeune) — plus petit (plus jeune) — le plus petit (le plus jeune)"
+      },
+      {
+       "id": "g5.5",
+       "es": "mucho — más — el que más",
+       "lv": "beaucoup — plus — le plus"
+      },
+      {
+       "id": "g5.6",
+       "es": "poco — menos — el que menos",
+       "lv": "peu — moins — le moins"
+      }
+     ],
+     "id": "g-irr"
+    },
+    {
+     "title": "Les couleurs",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Les couleurs sont des adjectifs et s’accordent avec le nom : *la flor es roja, el árbol es verde*. Les mots en -e ou en consonne (verde, azul, gris, marrón) ne changent pas selon le genre."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Traduis",
+   "intro": "Dis-le en espagnol. La carte montre ensuite la réponse.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Qui est le plus âgé, toi ou moi ?",
+       "es": "¿Quién es mayor, tú o yo?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Tu es plus âgé que moi.",
+       "es": "Eres mayor que yo.",
+       "also": [
+        "Tú eres mayor que yo."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Qui est le plus âgé de tous ?",
+       "es": "¿Quién es el mayor?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Pablo est le plus âgé de tous.",
+       "es": "Pablo es el mayor."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Comment t’appelles-tu ?",
+       "es": "¿Cómo te llamas?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Je m’appelle Javier.",
+       "es": "Me llamo Javier."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Comment s’appelle-t-il ?",
+       "es": "¿Cómo se llama?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Il s’appelle Juan.",
+       "es": "Se llama Juan."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Comment vous appelez-vous (politesse) ?",
+       "es": "¿Cómo se llama usted?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Quel âge avez-vous (politesse) ?",
+       "es": "¿Cuántos años tiene usted?",
+       "also": [
+        "¿Cuántos años tiene?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "J’ai 20 ans.",
+       "es": "Tengo veinte años.",
+       "also": [
+        "Tengo 20 años."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Mario est-il grand ?",
+       "es": "¿Es alto Mario?",
+       "also": [
+        "¿Mario es alto?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Non, Mario n’est pas grand, Rodolfo est plus grand.",
+       "es": "No, Mario no es alto, Rodolfo es más alto."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Qui est le plus grand de tous ?",
+       "es": "¿Quién es el más alto?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Pedro est le plus grand de tous.",
+       "es": "Pedro es el más alto."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Quel âge a la mère ?",
+       "es": "¿Cuántos años tiene la madre?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "La mère a le même âge que le père.",
+       "es": "La madre tiene la misma edad que el padre."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Combien de sœurs as-tu ?",
+       "es": "¿Cuántas hermanas tienes?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "J’ai trois sœurs.",
+       "es": "Tengo tres hermanas."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Comment s’appellent-elles ?",
+       "es": "¿Cómo se llaman?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Elles s’appellent Isabel, Marta et Alma.",
+       "es": "Se llaman Isabel, Marta y Alma."
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Combien de frères avez-vous (politesse) ?",
+       "es": "¿Cuántos hermanos tiene usted?"
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "J’ai un frère.",
+       "es": "Tengo un hermano."
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "De quelle couleur est l’encre ?",
+       "es": "¿De qué color es la tinta?",
+       "also": [
+        "¿Cómo es la tinta?"
+       ]
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "Elle est noire.",
+       "es": "Es negra."
+      },
+      {
+       "id": "t.26",
+       "type": "translate",
+       "lv": "De quelle couleur est la craie ?",
+       "es": "¿De qué color es la tiza?",
+       "also": [
+        "¿Cómo es la tiza?"
+       ]
+      },
+      {
+       "id": "t.27",
+       "type": "translate",
+       "lv": "Elle est blanche.",
+       "es": "Es blanca."
+      },
+      {
+       "id": "t.28",
+       "type": "translate",
+       "lv": "De quelle couleur sont les fleurs ?",
+       "es": "¿De qué color son las flores?",
+       "also": [
+        "¿Cómo son las flores?"
+       ]
+      },
+      {
+       "id": "t.29",
+       "type": "translate",
+       "lv": "Elles sont bleues, rouges, jaunes et blanches.",
+       "es": "Son azules, rojas, amarillas y blancas."
+      },
+      {
+       "id": "t.30",
+       "type": "translate",
+       "lv": "Le frère est-il en bonne santé ?",
+       "es": "¿Está sano el hermano?",
+       "also": [
+        "¿El hermano está sano?"
+       ]
+      },
+      {
+       "id": "t.31",
+       "type": "translate",
+       "lv": "Oui, le frère est en bonne santé, mais la sœur est malade.",
+       "es": "Sí, el hermano está sano, pero la hermana está enferma."
+      },
+      {
+       "id": "t.32",
+       "type": "translate",
+       "lv": "Êtes-vous heureux (plusieurs amis) ?",
+       "es": "¿Sois felices?",
+       "also": [
+        "¿Son ustedes felices?"
+       ]
+      },
+      {
+       "id": "t.33",
+       "type": "translate",
+       "lv": "Oui, nous sommes heureux, car nous sommes en bonne santé.",
+       "es": "Sí, somos felices porque estamos sanos."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

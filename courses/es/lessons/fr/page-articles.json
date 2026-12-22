@@ -1,0 +1,470 @@
+{
+ "id": "pageArticles",
+ "title": "Les articles",
+ "subtitle": "el, la, los, las, un, una",
+ "intro": "Le genre d’un nom espagnol n’est pas toujours le même qu’en français. C’est pourquoi il vaut mieux apprendre les noms avec leur article.",
+ "sections": [
+  {
+   "key": "piemeri",
+   "title": "Exemples d’articles",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a1.1",
+       "es": "la mesa",
+       "lv": "la table"
+      },
+      {
+       "id": "a1.2",
+       "es": "la puerta",
+       "lv": "la porte"
+      },
+      {
+       "id": "a1.3",
+       "es": "el cuchillo",
+       "lv": "le couteau"
+      },
+      {
+       "id": "a1.4",
+       "es": "la niña",
+       "lv": "la fille, la fillette"
+      }
+     ]
+    },
+    {
+     "title": "Les formes de l’article",
+     "items": [
+      {
+       "id": "a2.0",
+       "lv": "Comme en français, il n’y a que deux genres en espagnol : le masculin et le féminin."
+      },
+      {
+       "id": "a2.1",
+       "es": "el libro — los libros",
+       "lv": "masculin : le livre — les livres"
+      },
+      {
+       "id": "a2.2",
+       "es": "la casa — las casas",
+       "lv": "féminin : la maison — les maisons"
+      },
+      {
+       "id": "a2.3",
+       "es": "un libro — unos libros",
+       "lv": "un livre — des livres"
+      },
+      {
+       "id": "a2.4",
+       "es": "una casa — unas casas",
+       "lv": "une maison — des maisons"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "el",
+   "title": "Souvent EL",
+   "intro": "EL s’emploie souvent avec les personnes de sexe masculin, les jours, les mois, la plupart des saisons et les mots qui ont certaines terminaisons.",
+   "groups": [
+    {
+     "title": "Règles",
+     "items": [
+      {
+       "id": "b1.1",
+       "rule": "-o",
+       "es": "el libro, el perro",
+       "lv": "souvent EL, mais pas toujours"
+      },
+      {
+       "id": "b1.2",
+       "rule": "-or",
+       "es": "el color, el amor",
+       "lv": ""
+      },
+      {
+       "id": "b1.3",
+       "rule": "-aje",
+       "es": "el viaje, el mensaje",
+       "lv": ""
+      },
+      {
+       "id": "b1.4",
+       "rule": "personnes de sexe masculin",
+       "es": "el hombre, el padre",
+       "lv": ""
+      },
+      {
+       "id": "b1.5",
+       "rule": "métiers exercés par des hommes",
+       "es": "el profesor, el médico",
+       "lv": ""
+      },
+      {
+       "id": "b1.6",
+       "rule": "marques de voitures",
+       "es": "el BMW, el Mercedes",
+       "lv": "parce que l’on dit *el coche* — la voiture"
+      },
+      {
+       "id": "b1.7",
+       "rule": "jours",
+       "es": "el lunes, el martes",
+       "lv": ""
+      },
+      {
+       "id": "b1.8",
+       "rule": "mois",
+       "es": "(el) agosto, (el) diciembre",
+       "lv": "en général sans article dans la phrase : *en agosto* — en août"
+      },
+      {
+       "id": "b1.9",
+       "rule": "saisons",
+       "es": "el verano, el invierno",
+       "lv": "mais *la primavera* — le printemps"
+      },
+      {
+       "id": "b1.10",
+       "rule": "couleurs employées comme noms",
+       "es": "el rojo, el azul",
+       "lv": "le rouge, le bleu"
+      }
+     ]
+    },
+    {
+     "title": "Exemples",
+     "items": [
+      {
+       "id": "b2.1",
+       "es": "el hombre",
+       "lv": "l’homme"
+      },
+      {
+       "id": "b2.2",
+       "es": "el padre",
+       "lv": "le père"
+      },
+      {
+       "id": "b2.3",
+       "es": "el lunes",
+       "lv": "le lundi"
+      },
+      {
+       "id": "b2.4",
+       "es": "el verano",
+       "lv": "l’été"
+      },
+      {
+       "id": "b2.5",
+       "es": "el profesor",
+       "lv": "le professeur"
+      },
+      {
+       "id": "b2.6",
+       "es": "el ordenador",
+       "lv": "l’ordinateur"
+      },
+      {
+       "id": "b2.7",
+       "es": "el libro",
+       "lv": "le livre"
+      },
+      {
+       "id": "b2.8",
+       "es": "el viaje",
+       "lv": "le voyage"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "la",
+   "title": "Souvent LA",
+   "intro": "LA s’emploie souvent avec les personnes de sexe féminin et les mots en -a, -ción, -sión, -dad, -tad, -tud, -umbre.",
+   "groups": [
+    {
+     "title": "Règles",
+     "items": [
+      {
+       "id": "c1.1",
+       "rule": "-a",
+       "es": "la casa, la mesa",
+       "lv": "souvent LA, mais pas toujours"
+      },
+      {
+       "id": "c1.2",
+       "rule": "-ción",
+       "es": "la canción, la estación",
+       "lv": ""
+      },
+      {
+       "id": "c1.3",
+       "rule": "-sión",
+       "es": "la televisión",
+       "lv": ""
+      },
+      {
+       "id": "c1.4",
+       "rule": "-dad",
+       "es": "la ciudad, la universidad",
+       "lv": ""
+      },
+      {
+       "id": "c1.5",
+       "rule": "-tad",
+       "es": "la libertad",
+       "lv": ""
+      },
+      {
+       "id": "c1.6",
+       "rule": "-tud",
+       "es": "la juventud",
+       "lv": ""
+      },
+      {
+       "id": "c1.7",
+       "rule": "-umbre",
+       "es": "la costumbre",
+       "lv": ""
+      },
+      {
+       "id": "c1.8",
+       "rule": "personnes de sexe féminin",
+       "es": "la mujer, la madre",
+       "lv": ""
+      },
+      {
+       "id": "c1.9",
+       "rule": "métiers exercés par des femmes",
+       "es": "la profesora, la médica",
+       "lv": ""
+      },
+      {
+       "id": "c1.10",
+       "rule": "marques de motos",
+       "es": "la Harley-Davidson, la Yamaha",
+       "lv": "parce que l’on dit *la moto* — la moto"
+      },
+      {
+       "id": "c1.11",
+       "rule": "lettres",
+       "es": "la a, la be",
+       "lv": "la lettre a, la lettre b"
+      }
+     ]
+    },
+    {
+     "title": "Exemples",
+     "items": [
+      {
+       "id": "c2.1",
+       "es": "la mujer",
+       "lv": "la femme"
+      },
+      {
+       "id": "c2.2",
+       "es": "la madre",
+       "lv": "la mère"
+      },
+      {
+       "id": "c2.3",
+       "es": "la casa",
+       "lv": "la maison"
+      },
+      {
+       "id": "c2.4",
+       "es": "la canción",
+       "lv": "la chanson"
+      },
+      {
+       "id": "c2.5",
+       "es": "la ciudad",
+       "lv": "la ville"
+      },
+      {
+       "id": "c2.6",
+       "es": "la universidad",
+       "lv": "l’université"
+      },
+      {
+       "id": "c2.7",
+       "es": "la libertad",
+       "lv": "la liberté"
+      },
+      {
+       "id": "c2.8",
+       "es": "la televisión",
+       "lv": "la télévision"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "dsk",
+   "title": "Au pluriel, LOS et LAS",
+   "intro": "Au pluriel, *el* devient *los* et *la* devient *las*. Si un groupe comprend des hommes et des femmes, on dit *los*.",
+   "groups": [
+    {
+     "title": "Règles",
+     "items": [
+      {
+       "id": "d1.1",
+       "rule": "voyelle + s",
+       "es": "la mesa → las mesas",
+       "lv": "la table → les tables"
+      },
+      {
+       "id": "d1.2",
+       "rule": "consonne + es",
+       "es": "el color → los colores",
+       "lv": "la couleur → les couleurs"
+      },
+      {
+       "id": "d1.3",
+       "rule": "z devient c",
+       "es": "el lápiz → los lápices",
+       "lv": "le crayon → les crayons"
+      },
+      {
+       "id": "d1.4",
+       "rule": "-ción : l’accent disparaît",
+       "es": "la canción → las canciones",
+       "lv": "la chanson → les chansons"
+      },
+      {
+       "id": "d1.5",
+       "rule": "ne change pas",
+       "es": "el lunes → los lunes",
+       "lv": "le lundi → les lundis"
+      }
+     ]
+    },
+    {
+     "title": "Exemples",
+     "items": [
+      {
+       "id": "d2.1",
+       "es": "los padres",
+       "lv": "les parents (le père et la mère)"
+      },
+      {
+       "id": "d2.2",
+       "es": "los niños",
+       "lv": "les enfants (aussi garçons et filles ensemble)"
+      },
+      {
+       "id": "d2.3",
+       "es": "las niñas",
+       "lv": "les filles"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "agua",
+   "title": "Pourquoi *el agua* ?",
+   "intro": "Le mot *agua* (eau) est féminin. Si un mot de ce type commence par a ou ha accentué, on dit au singulier, juste devant lui, *el* au lieu de *la*, et en général *un* au lieu de *una*. L’adjectif reste au féminin.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e1.1",
+       "es": "el agua fría — las aguas",
+       "lv": "l’eau froide — les eaux"
+      },
+      {
+       "id": "e1.2",
+       "es": "el águila — un águila — las águilas",
+       "lv": "l’aigle — un aigle — les aigles"
+      },
+      {
+       "id": "e1.3",
+       "es": "el hambre",
+       "lv": "la faim"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "iznemumi",
+   "title": "Exceptions importantes / à apprendre avec l’article",
+   "intro": "Pour certains mots, ni la terminaison ni le genre du mot français ne permettent de trouver l’article à coup sûr. Il vaut mieux les apprendre avec leur article.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "f1.1",
+       "es": "el día",
+       "lv": "le jour"
+      },
+      {
+       "id": "f1.2",
+       "es": "el problema",
+       "lv": "le problème"
+      },
+      {
+       "id": "f1.3",
+       "es": "el mapa",
+       "lv": "la carte de géographie"
+      },
+      {
+       "id": "f1.4",
+       "es": "el idioma",
+       "lv": "la langue"
+      },
+      {
+       "id": "f1.5",
+       "es": "el sofá",
+       "lv": "le canapé"
+      },
+      {
+       "id": "f1.6",
+       "es": "la mano",
+       "lv": "la main"
+      },
+      {
+       "id": "f1.7",
+       "es": "la foto",
+       "lv": "la photo"
+      },
+      {
+       "id": "f1.8",
+       "es": "la flor",
+       "lv": "la fleur"
+      },
+      {
+       "id": "f1.9",
+       "es": "la noche",
+       "lv": "la nuit"
+      },
+      {
+       "id": "f1.10",
+       "es": "la leche",
+       "lv": "le lait"
+      },
+      {
+       "id": "f1.11",
+       "es": "el coche",
+       "lv": "la voiture"
+      },
+      {
+       "id": "f1.12",
+       "es": "la sartén",
+       "lv": "la poêle"
+      },
+      {
+       "id": "f1.13",
+       "lv": "Les terminaisons et les groupes de mots aident à deviner l’article, mais ce ne sont pas des règles sûres à 100 %. Si tu n’es pas sûr, apprends le mot avec son article."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

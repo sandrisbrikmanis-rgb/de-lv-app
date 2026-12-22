@@ -1,0 +1,310 @@
+{
+ "id": "pagePronouns",
+ "title": "Les pronoms",
+ "subtitle": "yo, tú, él …; me, te, lo, la …; me, te, le …",
+ "intro": "Les formes des pronoms : le sujet, le complément d’objet direct (qui ? quoi ?) ou indirect (à qui ?) et la forme après une préposition.",
+ "sections": [
+  {
+   "key": "kas",
+   "title": "Qui est-ce qui ? — le sujet",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.1",
+       "es": "yo",
+       "lv": "èss"
+      },
+      {
+       "id": "n.2",
+       "es": "tú",
+       "lv": "tu"
+      },
+      {
+       "id": "n.3",
+       "es": "él",
+       "lv": "il"
+      },
+      {
+       "id": "n.4",
+       "es": "ella",
+       "lv": "elle"
+      },
+      {
+       "id": "n.5",
+       "es": "usted",
+       "lv": "vous (politesse, une personne)"
+      },
+      {
+       "id": "n.6",
+       "es": "nosotros, nosotras",
+       "lv": "nous"
+      },
+      {
+       "id": "n.7",
+       "es": "vosotros, vosotras",
+       "lv": "vous (plusieurs amis)"
+      },
+      {
+       "id": "n.8",
+       "es": "ellos",
+       "lv": "ils"
+      },
+      {
+       "id": "n.9",
+       "es": "ellas",
+       "lv": "elles"
+      },
+      {
+       "id": "n.10",
+       "es": "ustedes",
+       "lv": "vous (politesse, plusieurs personnes)"
+      },
+      {
+       "id": "n.11",
+       "lv": "L’espagnol n’a pas de pronom particulier pour parler d’une chose ; on l’omet : *Está aquí.* — Il est ici."
+      },
+      {
+       "id": "n.12",
+       "lv": "On dit *nosotras*, *vosotras* si ce sont toutes des femmes."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ko",
+   "title": "Qui ? Quoi ? — le complément d’objet direct",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.1",
+       "es": "me",
+       "lv": "me"
+      },
+      {
+       "id": "a.2",
+       "es": "te",
+       "lv": "te"
+      },
+      {
+       "id": "a.3",
+       "es": "lo",
+       "lv": "le (un homme ou une chose au masculin)"
+      },
+      {
+       "id": "a.4",
+       "es": "la",
+       "lv": "la (une femme ou une chose au féminin)"
+      },
+      {
+       "id": "a.5",
+       "es": "nos",
+       "lv": "nous"
+      },
+      {
+       "id": "a.6",
+       "es": "os",
+       "lv": "vous (plusieurs amis)"
+      },
+      {
+       "id": "a.7",
+       "es": "los",
+       "lv": "les (masculin)"
+      },
+      {
+       "id": "a.8",
+       "es": "las",
+       "lv": "les (féminin)"
+      },
+      {
+       "id": "a.9",
+       "es": "lo, la",
+       "lv": "vous (politesse : *usted*)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kam",
+   "title": "À qui ? — le complément d’objet indirect",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "me",
+       "lv": "me, à moi"
+      },
+      {
+       "id": "d.2",
+       "es": "te",
+       "lv": "te, à toi"
+      },
+      {
+       "id": "d.3",
+       "es": "le",
+       "lv": "lui, vous (politesse)"
+      },
+      {
+       "id": "d.4",
+       "es": "nos",
+       "lv": "nous, à nous"
+      },
+      {
+       "id": "d.5",
+       "es": "os",
+       "lv": "vous, à vous"
+      },
+      {
+       "id": "d.6",
+       "es": "les",
+       "lv": "leur, vous (politesse)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "priev",
+   "title": "Après une préposition",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Après une préposition (*para*, *con*, *de*, *a* …), on emploie ces formes."
+      },
+      {
+       "id": "p.1",
+       "es": "para mí",
+       "lv": "pour moi"
+      },
+      {
+       "id": "p.2",
+       "es": "para ti",
+       "lv": "pour toi"
+      },
+      {
+       "id": "p.3",
+       "es": "para él, para ella",
+       "lv": "lui, à lui, à elle"
+      },
+      {
+       "id": "p.4",
+       "es": "para usted",
+       "lv": "pour vous (politesse)"
+      },
+      {
+       "id": "p.5",
+       "es": "para nosotros",
+       "lv": "nous, à nous"
+      },
+      {
+       "id": "p.6",
+       "es": "para vosotros",
+       "lv": "vous, à vous"
+      },
+      {
+       "id": "p.7",
+       "es": "para ellos, para ellas",
+       "lv": "leur, à eux, à elles"
+      },
+      {
+       "id": "p.8",
+       "es": "conmigo, contigo",
+       "lv": "avec moi, avec toi (leçon 17)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izvele",
+   "title": "Comment choisir la forme ?",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.1",
+       "es": "yo, tú, él …",
+       "lv": "qui fait l’action ? — le sujet",
+       "rule": "qui ?"
+      },
+      {
+       "id": "k.2",
+       "es": "me, te, lo, la …",
+       "lv": "qui ? quoi ? — le complément d’objet direct",
+       "rule": "qui ? quoi ?"
+      },
+      {
+       "id": "k.3",
+       "es": "me, te, le, les …",
+       "lv": "à qui ? — le complément d’objet indirect",
+       "rule": "à qui ?"
+      },
+      {
+       "id": "k.4",
+       "lv": "En espagnol, on omet souvent le sujet, car la terminaison du verbe montre déjà qui fait l’action : *Canto.* — Je chante."
+      },
+      {
+       "id": "k.5",
+       "lv": "*me*, *te*, *lo*, *le* … se placent devant le verbe : *Te veo.* Avec l’infinitif et l’impératif, ils s’attachent à la fin du mot : *Quiero verte.* — Je veux te voir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "piemeri",
+   "title": "Exemples",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e.1",
+       "es": "Te veo.",
+       "lv": "Je te vois."
+      },
+      {
+       "id": "e.2",
+       "es": "Lo veo.",
+       "lv": "Je le vois (un homme)."
+      },
+      {
+       "id": "e.3",
+       "es": "La veo.",
+       "lv": "Je la vois (une femme)."
+      },
+      {
+       "id": "e.4",
+       "es": "Te ayudo.",
+       "lv": "Je t’aide."
+      },
+      {
+       "id": "e.5",
+       "es": "Le doy un libro.",
+       "lv": "Je lui donne un livre."
+      },
+      {
+       "id": "e.6",
+       "es": "Os damos las gracias.",
+       "lv": "Nous vous remercions."
+      },
+      {
+       "id": "e.7",
+       "es": "Me gusta la sopa.",
+       "lv": "J’aime la soupe. (La soupe me plaît.)"
+      },
+      {
+       "id": "e.8",
+       "lv": "Regarde le verbe et pose la question : qui ? quoi ? ou à qui ? *ver* (voir) — qui ? quoi ?, *dar* (donner) — à qui ?"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
