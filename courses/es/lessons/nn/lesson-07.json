@@ -1,0 +1,454 @@
+{
+ "id": "lesson7",
+ "title": "Leksjon 7",
+ "subtitle": "Imperativ, høfleg tiltale og fleirtal",
+ "intro": "Sjuande leksjon: imperativ, høfleg tiltale og fleirtal.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogar / setningar",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Luis, ¡canta una canción! ¿Qué haces? Canto una canción.",
+       "lv": "Luis, syng ein song! Kva gjer du? Eg syng ein song."
+      },
+      {
+       "id": "d.2",
+       "es": "Luis y Elena, ¡cantad una canción! ¿Qué hacéis? Cantamos una canción.",
+       "lv": "Luis og Elena, syng ein song! Kva gjer de? Vi syng ein song."
+      },
+      {
+       "id": "d.3",
+       "es": "Señora García, ¡cante una canción, por favor! ¿Qué hace usted? Canto una canción.",
+       "lv": "Fru García, syng ein song, er De snill! Kva gjer De? Eg syng ein song."
+      },
+      {
+       "id": "d.4",
+       "es": "Luis, ¡cuenta los platos! ¿Qué hace Luis? Cuenta los platos.",
+       "lv": "Luis, tel tallerkenane! Kva gjer Luis? Han tel tallerkenane."
+      },
+      {
+       "id": "d.5",
+       "es": "Luis y Elena, ¡contad los platos! ¿Qué hacen Luis y Elena? Cuentan los platos.",
+       "lv": "Luis og Elena, tel tallerkenane! Kva gjer Luis og Elena? Dei tel tallerkenane."
+      },
+      {
+       "id": "d.6",
+       "es": "Señora García, ¡cuente los platos, por favor!",
+       "lv": "Fru García, tel tallerkenane, er De snill!"
+      },
+      {
+       "id": "d.7",
+       "es": "Luis, ¡abre la ventana! ¿Qué hace Luis? Abre la ventana.",
+       "lv": "Luis, opne vindauget! Kva gjer Luis? Han opnar vindauget."
+      },
+      {
+       "id": "d.8",
+       "es": "Luis y Elena, ¡abrid las ventanas! ¿Qué hacen Luis y Elena? Abren las ventanas.",
+       "lv": "Luis og Elena, opne vindauga! Kva gjer Luis og Elena? Dei opnar vindauga."
+      },
+      {
+       "id": "d.9",
+       "es": "Señora García, ¡abra todas las ventanas, por favor!",
+       "lv": "Fru García, opne alle vindauga, er De snill!"
+      },
+      {
+       "id": "d.10",
+       "es": "La señora García abre todas las ventanas.",
+       "lv": "Fru García opnar alle vindauga."
+      },
+      {
+       "id": "d.11",
+       "es": "Es el espejo. Son los espejos.",
+       "lv": "Det er spegelen. Det er speglane."
+      },
+      {
+       "id": "d.12",
+       "es": "Es el trapo. Son los trapos.",
+       "lv": "Det er kluten. Det er klutane."
+      },
+      {
+       "id": "d.13",
+       "es": "Es la pala de cavar. Son las palas de cavar.",
+       "lv": "Det er spaden. Det er spadane."
+      },
+      {
+       "id": "d.14",
+       "es": "Es la escoba. Son las escobas.",
+       "lv": "Det er kosten. Det er kostane."
+      },
+      {
+       "id": "d.15",
+       "es": "Es la pala. Son las palas.",
+       "lv": "Det er den vesle spaden. Det er dei små spadane."
+      },
+      {
+       "id": "d.16",
+       "es": "Es el cuenco. Son los cuencos.",
+       "lv": "Det er bollen. Det er bollane."
+      },
+      {
+       "id": "d.17",
+       "es": "Es la habitación. Son las habitaciones.",
+       "lv": "Det er rommet. Det er romma."
+      },
+      {
+       "id": "d.18",
+       "es": "Es la orilla. Son las orillas.",
+       "lv": "Det er elvebreidda. Det er elvebreiddene."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Ord",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "cantar",
+       "lv": "syngje",
+       "ipa": "kanTAR"
+      },
+      {
+       "id": "v.2",
+       "es": "¡canta!",
+       "lv": "syng!",
+       "ipa": "KANta"
+      },
+      {
+       "id": "v.3",
+       "es": "¡cantad!",
+       "lv": "syng! (til vener)",
+       "ipa": "kanTAD"
+      },
+      {
+       "id": "v.4",
+       "es": "¡cante usted!",
+       "lv": "syng! (høfleg)",
+       "ipa": "KANte osTED"
+      },
+      {
+       "id": "v.5",
+       "es": "la canción",
+       "lv": "songen",
+       "ipa": "la kanTHIÅN"
+      },
+      {
+       "id": "v.6",
+       "es": "usted",
+       "lv": "De (høfleg)",
+       "ipa": "osTED"
+      },
+      {
+       "id": "v.7",
+       "es": "contar",
+       "lv": "telje",
+       "ipa": "kånTAR"
+      },
+      {
+       "id": "v.8",
+       "es": "la señora",
+       "lv": "fru, dama",
+       "ipa": "la seNJÅra"
+      },
+      {
+       "id": "v.9",
+       "es": "abrir",
+       "lv": "opne",
+       "ipa": "aBRIR"
+      },
+      {
+       "id": "v.10",
+       "es": "la ventana",
+       "lv": "vindauget",
+       "ipa": "la benTAna"
+      },
+      {
+       "id": "v.11",
+       "es": "todos, todas",
+       "lv": "alle",
+       "ipa": "TÅdås, TÅdas"
+      },
+      {
+       "id": "v.12",
+       "es": "el espejo",
+       "lv": "spegelen",
+       "ipa": "el esPEhå"
+      },
+      {
+       "id": "v.13",
+       "es": "el trapo",
+       "lv": "kluten",
+       "ipa": "el TRApå"
+      },
+      {
+       "id": "v.14",
+       "es": "la pala de cavar",
+       "lv": "spaden",
+       "ipa": "la PAla de kaBAR"
+      },
+      {
+       "id": "v.15",
+       "es": "la escoba",
+       "lv": "kosten",
+       "ipa": "la esKÅba"
+      },
+      {
+       "id": "v.16",
+       "es": "la pala",
+       "lv": "den vesle spaden",
+       "ipa": "la PAla"
+      },
+      {
+       "id": "v.17",
+       "es": "el cuenco",
+       "lv": "bollen",
+       "ipa": "el KOENkå"
+      },
+      {
+       "id": "v.18",
+       "es": "la habitación",
+       "lv": "rommet",
+       "ipa": "la abitaTHIÅN"
+      },
+      {
+       "id": "v.19",
+       "es": "la orilla",
+       "lv": "elvebreidda, strandkanten",
+       "ipa": "la åRIja"
+      },
+      {
+       "id": "v.20",
+       "es": "por favor",
+       "lv": "ver så snill",
+       "ipa": "pår faBÅR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uttale",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Bokstaven c framfor a, o og u og framfor konsonant blir uttala som k: *canta* (KANta), *escoba* (esKÅba), *cuenco* (KOENkå)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Bokstaven c framfor e og i blir i Spania uttala som th: *canción* (kanTHIÅN), *habitación* (abitaTHIÅN)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Bokstaven d til slutt i ordet blir uttala svært svakt: *usted* (osTED), *cantad* (kanTAD)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatikk",
+   "groups": [
+    {
+     "title": "1. Imperativ: *tú*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Imperativen til éin person (*tú*) er vanlegvis den same som *él*-forma av verbet i presens."
+      },
+      {
+       "id": "g1.2",
+       "es": "¡canta!, ¡cuenta!, ¡abre!, ¡responde!",
+       "lv": "syng!, tel!, opne!, svar!"
+      },
+      {
+       "id": "g1.3",
+       "lv": "Nokre verb har ein kort imperativ som ein må lære seg."
+      },
+      {
+       "id": "g1.4",
+       "es": "¡ven!, ¡ve!, ¡haz!, ¡sal!",
+       "lv": "kom! (venir), gå! (ir), gjer! (hacer), gå ut! (salir)"
+      }
+     ]
+    },
+    {
+     "title": "2. Imperativ: *vosotros*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Imperativ til fleire vener: I staden for -r i grunnforma skriv ein -d. Pronomenet seier ein ikkje."
+      },
+      {
+       "id": "g2.2",
+       "es": "¡cantad!, ¡contad!, ¡abrid!, ¡responded!, ¡venid!, ¡id!",
+       "lv": "syng!, tel!, opne!, svar!, kom!, gå! (til vener)"
+      }
+     ],
+     "id": "g-vos"
+    },
+    {
+     "title": "3. Den høflege forma *usted*",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "I høfleg tiltale har verb på -ar endinga -e, og verb på -er og -ir har endinga -a. *usted* kan stå etter verbet."
+      },
+      {
+       "id": "g3.2",
+       "es": "¡cante usted!, ¡cuente!, ¡abra!, ¡responda!, ¡venga!, ¡vaya!",
+       "lv": "syng!, tel!, opne!, svar!, kom!, gå! (høfleg)"
+      },
+      {
+       "id": "g3.3",
+       "lv": "I høfleg tiltale til fleire personar legg ein til -n: *¡canten!, ¡abran!*. Med *usted* og *ustedes* har verbet den same forma som med *él* og *ellos*: *¿Qué hace usted?*"
+      }
+     ],
+     "id": "g-usted"
+    },
+    {
+     "title": "4. o → ue: *contar*",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "I stavinga med trykk står ue i staden for o, på same måten som i *jugar* (u → ue)."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo cuento",
+       "lv": "eg tel"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú cuentas",
+       "lv": "du tel"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella cuenta",
+       "lv": "han / ho tel"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros contamos",
+       "lv": "vi tel"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros contáis",
+       "lv": "de tel"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas cuentan",
+       "lv": "dei tel"
+      }
+     ],
+     "id": "g-contar"
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Øving",
+   "intro": "Sei imperativformene: du, de (til vener), De (høfleg).",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "preguntar: ¡pregunta! / ¡preguntad! / ¡pregunte!",
+       "lv": "spørje — du / de (til vener) / De (høfleg)"
+      },
+      {
+       "id": "u.2",
+       "es": "responder: ¡responde! / ¡responded! / ¡responda!",
+       "lv": "svare — du / de (til vener) / De (høfleg)"
+      },
+      {
+       "id": "u.3",
+       "es": "elogiar: ¡elogia! / ¡elogiad! / ¡elogie!",
+       "lv": "rose — du / de (til vener) / De (høfleg)"
+      },
+      {
+       "id": "u.4",
+       "es": "amar: ¡ama! / ¡amad! / ¡ame!",
+       "lv": "elske — du / de (til vener) / De (høfleg)"
+      },
+      {
+       "id": "u.5",
+       "es": "contar: ¡cuenta! / ¡contad! / ¡cuente!",
+       "lv": "telje — du / de (til vener) / De (høfleg)"
+      },
+      {
+       "id": "u.6",
+       "es": "mostrar: ¡muestra! / ¡mostrad! / ¡muestre!",
+       "lv": "vise — du / de (til vener) / De (høfleg)"
+      },
+      {
+       "id": "u.7",
+       "es": "dibujar: ¡dibuja! / ¡dibujad! / ¡dibuje!",
+       "lv": "teikne — du / de (til vener) / De (høfleg)"
+      },
+      {
+       "id": "u.8",
+       "es": "hacer cuentas: ¡haz cuentas! / ¡haced cuentas! / ¡haga cuentas!",
+       "lv": "rekne — du / de (til vener) / De (høfleg)"
+      },
+      {
+       "id": "u.9",
+       "es": "trabajar: ¡trabaja! / ¡trabajad! / ¡trabaje!",
+       "lv": "arbeide — du / de (til vener) / De (høfleg)"
+      },
+      {
+       "id": "u.10",
+       "es": "venir: ¡ven! / ¡venid! / ¡venga!",
+       "lv": "kome — du / de (til vener) / De (høfleg)"
+      },
+      {
+       "id": "u.11",
+       "es": "ir: ¡ve! / ¡id! / ¡vaya!",
+       "lv": "gå — du / de (til vener) / De (høfleg)"
+      },
+      {
+       "id": "u.12",
+       "es": "estar de pie: ¡estate de pie! / ¡estad de pie! / ¡esté de pie!",
+       "lv": "stå — du / de (til vener) / De (høfleg)"
+      },
+      {
+       "id": "u.13",
+       "es": "abrir: ¡abre! / ¡abrid! / ¡abra!",
+       "lv": "opne — du / de (til vener) / De (høfleg)"
+      },
+      {
+       "id": "u.14",
+       "es": "cantar: ¡canta! / ¡cantad! / ¡cante!",
+       "lv": "syngje — du / de (til vener) / De (høfleg)"
+      },
+      {
+       "id": "u.15",
+       "es": "hacer: ¡haz! / ¡haced! / ¡haga!",
+       "lv": "gjere — du / de (til vener) / De (høfleg)"
+      },
+      {
+       "id": "u.16",
+       "es": "coger: ¡coge! / ¡coged! / ¡coja!",
+       "lv": "ta — du / de (til vener) / De (høfleg)"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

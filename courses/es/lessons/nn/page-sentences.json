@@ -1,0 +1,247 @@
+{
+ "id": "pageSentences",
+ "title": "Setningsbygnad",
+ "subtitle": "¿ ? ¡ !, spørsmål, no",
+ "intro": "Spanske spørsmål kjenner ein att på spørjeteikna og tonefallet. Verbet står ofte først, men ordstillinga kan også vere den same som i ei forteljande setning.",
+ "sections": [
+  {
+   "key": "zimes",
+   "title": "Teikna ¿ ? og ¡ !",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "z.1",
+       "lv": "På spansk skriv ein spørjeteikn og utropsteikn også først i setninga — opp ned: *¿Vienes?* *¡Ven!*"
+      },
+      {
+       "id": "z.2",
+       "es": "¿Vienes?",
+       "lv": "Kjem du?"
+      },
+      {
+       "id": "z.3",
+       "es": "¡Canta!",
+       "lv": "Syng!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautajums",
+   "title": "Spørsmål",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "j.0",
+       "lv": "I eit spørsmål kan ordstillinga vere den same, eller verbet kan stå først. Som på norsk treng ein ikkje noko eige spørjeord i ja/nei-spørsmål."
+      },
+      {
+       "id": "j.1",
+       "es": "Tú vienes.",
+       "lv": "Du kjem."
+      },
+      {
+       "id": "j.2",
+       "es": "¿Vienes tú?",
+       "lv": "Kjem du?"
+      },
+      {
+       "id": "j.3",
+       "es": "¿Tú vienes?",
+       "lv": "Kjem du?"
+      },
+      {
+       "id": "j.4",
+       "es": "Él canta.",
+       "lv": "Han syng."
+      },
+      {
+       "id": "j.5",
+       "es": "¿Canta él?",
+       "lv": "Syng han?"
+      },
+      {
+       "id": "j.6",
+       "es": "¿Estás de pie? Sí, estoy de pie.",
+       "lv": "Står du? Ja, eg står."
+      },
+      {
+       "id": "j.7",
+       "es": "¿Vais vosotros? Sí, vamos.",
+       "lv": "Går de? Ja, vi går."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izlaiz",
+   "title": "Pronomenet blir ofte sløyfa",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.0",
+       "lv": "Endinga på verbet viser alt kven som gjer det, og derfor sløyfar ein ofte *yo*, *tú*, *él* … Ein bruker dei når ein vil leggje vekt på noko eller seie det tydelegare."
+      },
+      {
+       "id": "i.1",
+       "es": "Canto.",
+       "lv": "Eg syng."
+      },
+      {
+       "id": "i.2",
+       "es": "¿Vienes?",
+       "lv": "Kjem du?"
+      },
+      {
+       "id": "i.3",
+       "es": "Él canta, pero ella trabaja.",
+       "lv": "Han syng, men ho arbeider."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautvardi",
+   "title": "Spørsmål med spørjeord",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "q.0",
+       "lv": "Når spørsmålet byrjar med eit spørjeord (*¿qué?*, *¿quién?* …), står verbet rett etterpå. Spørjeordet har alltid aksentteikn."
+      },
+      {
+       "id": "q.1",
+       "es": "¿Qué haces?",
+       "lv": "Kva gjer du?"
+      },
+      {
+       "id": "q.2",
+       "es": "¿Qué hace él?",
+       "lv": "Kva gjer han?"
+      },
+      {
+       "id": "q.3",
+       "es": "¿Qué hace ella?",
+       "lv": "Kva gjer ho?"
+      },
+      {
+       "id": "q.4",
+       "es": "¿Qué hacen ellos?",
+       "lv": "Kva gjer dei?"
+      },
+      {
+       "id": "q.5",
+       "es": "¿Quién canta?",
+       "lv": "Kven syng?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "noliegums",
+   "title": "Nekting med *no*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.0",
+       "lv": "*no* står framfor verbet (på norsk og tysk står «ikkje» og *nicht* vanlegvis etter)."
+      },
+      {
+       "id": "n.1",
+       "es": "No juego.",
+       "lv": "Eg leikar ikkje."
+      },
+      {
+       "id": "n.2",
+       "es": "Pablo no pregunta.",
+       "lv": "Pablo spør ikkje."
+      },
+      {
+       "id": "n.3",
+       "es": "No viene.",
+       "lv": "Han kjem ikkje."
+      },
+      {
+       "id": "n.4",
+       "es": "No cantan.",
+       "lv": "Dei syng ikkje."
+      },
+      {
+       "id": "n.5",
+       "lv": "I svar heiter både «nei» og «ikkje» *no*, og derfor står det ofte to *no*: *¿Juegas? No, no juego.* — Leikar du? Nei, eg leikar ikkje."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Setningar frå leksjon 2",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "es": "¿Juegas? No, no juego, trabajo.",
+       "lv": "Leikar du? Nei, eg leikar ikkje, eg arbeider."
+      },
+      {
+       "id": "t.2",
+       "es": "Pablo no pregunta, trabaja.",
+       "lv": "Pablo spør ikkje, han arbeider."
+      },
+      {
+       "id": "t.3",
+       "es": "¿Trabajas? No, no trabajo, canto.",
+       "lv": "Arbeider du? Nei, eg arbeider ikkje, eg syng."
+      },
+      {
+       "id": "t.4",
+       "es": "¿Qué hace Pablo? Juega.",
+       "lv": "Kva gjer Pablo? Han leikar."
+      },
+      {
+       "id": "t.5",
+       "es": "¿Qué hace María? Canta.",
+       "lv": "Kva gjer María? Ho syng."
+      },
+      {
+       "id": "t.6",
+       "es": "Pablo juega, pero María canta.",
+       "lv": "Pablo leikar, men María syng."
+      },
+      {
+       "id": "t.7",
+       "es": "¿Cantáis? No, no cantamos, trabajamos.",
+       "lv": "Syng de? Nei, vi syng ikkje, vi arbeider."
+      },
+      {
+       "id": "t.8",
+       "es": "¿Qué hacen Pablo y María? Preguntan. No responden.",
+       "lv": "Kva gjer Pablo og María? Dei spør. Dei svarar ikkje."
+      },
+      {
+       "id": "t.9",
+       "es": "¿Quién trabaja? Nosotros trabajamos. Hacemos cuentas y dibujamos.",
+       "lv": "Kven arbeider? Vi arbeider. Vi reknar og teiknar."
+      },
+      {
+       "id": "t.10",
+       "es": "Vienen, preguntan, responden, trabajan, juegan, cantan, van.",
+       "lv": "Dei kjem, spør, svarar, arbeider, leikar, syng og går."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

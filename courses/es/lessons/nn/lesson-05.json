@@ -1,0 +1,509 @@
+{
+ "id": "lesson5",
+ "title": "Leksjon 5",
+ "subtitle": "¿A quién?, a framfor personar, estar sentado og hokjønn",
+ "intro": "Femte leksjon: spørsmålet ¿a quién?, a framfor personar, sitje og hokjønn på -a.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogar / setningar",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Quién está sentado y pregunta? El profesor está sentado y pregunta.",
+       "lv": "Kven sit og spør? Læraren sit og spør."
+      },
+      {
+       "id": "d.2",
+       "es": "¿Quién está de pie y responde? El alumno está de pie y responde.",
+       "lv": "Kven står og svarar? Eleven står og svarar."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Cómo responde el alumno? El alumno responde bien.",
+       "lv": "Korleis svarar eleven? Eleven svarar godt."
+      },
+      {
+       "id": "d.4",
+       "es": "¿A quién elogia el profesor? El profesor elogia al alumno.",
+       "lv": "Kven roser læraren? Læraren roser eleven."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Cómo es el alumno? El alumno es pequeño.",
+       "lv": "Korleis er eleven? Eleven er liten."
+      },
+      {
+       "id": "d.6",
+       "es": "¿El alumno es pequeño o grande? Es pequeño.",
+       "lv": "Er eleven liten eller stor? Han er liten."
+      },
+      {
+       "id": "d.7",
+       "es": "¿A quién pregunta la profesora? La profesora pregunta a la alumna.",
+       "lv": "Kven spør lærarinna? Lærarinna spør skulejenta."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Cómo responde la alumna? La alumna responde mal.",
+       "lv": "Korleis svarar skulejenta? Skulejenta svarar dårleg."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Qué hace la profesora? Reprende a la alumna.",
+       "lv": "Kva gjer lærarinna? Ho skjenner på skulejenta."
+      },
+      {
+       "id": "d.10",
+       "es": "La alumna no es pequeña, es grande.",
+       "lv": "Skulejenta er ikkje lita, ho er stor."
+      },
+      {
+       "id": "d.11",
+       "es": "Un niño juega. El niño es obediente.",
+       "lv": "Eit barn leikar. Barnet er lydig."
+      },
+      {
+       "id": "d.12",
+       "es": "La madre ama al niño. El padre elogia al niño.",
+       "lv": "Mora elskar barnet. Faren roser barnet."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Ord",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "estar sentado",
+       "lv": "sitje",
+       "ipa": "esTAR senTAdå"
+      },
+      {
+       "id": "v.2",
+       "es": "preguntar",
+       "lv": "spørje",
+       "ipa": "pregonTAR"
+      },
+      {
+       "id": "v.3",
+       "es": "el profesor",
+       "lv": "læraren",
+       "ipa": "el pråfeSÅR"
+      },
+      {
+       "id": "v.4",
+       "es": "bien",
+       "lv": "godt",
+       "ipa": "bien"
+      },
+      {
+       "id": "v.5",
+       "es": "¿a quién?",
+       "lv": "kven? til kven? (om personar)",
+       "ipa": "a kien"
+      },
+      {
+       "id": "v.6",
+       "es": "elogiar",
+       "lv": "rose",
+       "ipa": "elåHIAR"
+      },
+      {
+       "id": "v.7",
+       "es": "el alumno",
+       "lv": "eleven",
+       "ipa": "el aLOMnå"
+      },
+      {
+       "id": "v.8",
+       "es": "pequeño",
+       "lv": "liten",
+       "ipa": "peKEnjå"
+      },
+      {
+       "id": "v.9",
+       "es": "grande",
+       "lv": "stor",
+       "ipa": "GRANde"
+      },
+      {
+       "id": "v.10",
+       "es": "la profesora",
+       "lv": "lærarinna",
+       "ipa": "la pråfeSÅra"
+      },
+      {
+       "id": "v.11",
+       "es": "la alumna",
+       "lv": "skulejenta",
+       "ipa": "la aLOMna"
+      },
+      {
+       "id": "v.12",
+       "es": "mal",
+       "lv": "dårleg",
+       "ipa": "mal"
+      },
+      {
+       "id": "v.13",
+       "es": "reprender",
+       "lv": "skjenne på",
+       "ipa": "rreprenDER"
+      },
+      {
+       "id": "v.14",
+       "es": "o",
+       "lv": "eller",
+       "ipa": "å"
+      },
+      {
+       "id": "v.15",
+       "es": "el niño",
+       "lv": "barnet",
+       "ipa": "el NInjå"
+      },
+      {
+       "id": "v.16",
+       "es": "obediente",
+       "lv": "lydig",
+       "ipa": "åbeDIENte"
+      },
+      {
+       "id": "v.17",
+       "es": "la madre",
+       "lv": "mora",
+       "ipa": "la MAdre"
+      },
+      {
+       "id": "v.18",
+       "es": "amar",
+       "lv": "elske",
+       "ipa": "aMAR"
+      },
+      {
+       "id": "v.19",
+       "es": "el padre",
+       "lv": "faren",
+       "ipa": "el PAdre"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uttale",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Når eit ord endar på vokal, n eller s, ligg trykket på den nest siste stavinga: *alumno* (aLOMnå), *pequeño* (peKEnjå). Når ordet endar på ein annan konsonant, ligg trykket på den siste stavinga: *profesor* (pråfeSÅR), *amar* (aMAR)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Når trykket ligg ein annan stad, skriv ein aksentteikn: *quién*, *también*."
+      },
+      {
+       "id": "i.3",
+       "lv": "Bokstaven d mellom vokalar er mjuk, nesten som th i det engelske ordet «this»: *sentado* (senTAdå)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatikk",
+   "groups": [
+    {
+     "title": "1. Kven? Kva? Til kven?",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Subjektet svarar på spørsmålet om kven eller kva som gjer noko. Objektet svarar på spørsmålet om kven eller kva handlinga er retta mot."
+      },
+      {
+       "id": "g1.2",
+       "lv": "Når det gjeld personar, spør ein på spansk *¿quién?* etter subjektet og *¿a quién?* etter objektet. Når det gjeld ting, spør ein *¿qué?*."
+      },
+      {
+       "id": "g1.3",
+       "es": "¿Quién pregunta? — El profesor.",
+       "lv": "Kven spør? — Læraren."
+      },
+      {
+       "id": "g1.4",
+       "es": "¿A quién elogia el profesor? — Al alumno.",
+       "lv": "Kven er det læraren roser? — Eleven."
+      },
+      {
+       "id": "g1.5",
+       "es": "¿Qué coge el profesor? — Un libro.",
+       "lv": "Kva tek læraren? — Ei bok."
+      }
+     ]
+    },
+    {
+     "title": "2. *a* framfor personar",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Når handlinga er retta mot ein bestemt person, set ein *a* framfor. Framfor ting set ein ikkje *a*. *a* + *el* smeltar saman: *al*."
+      },
+      {
+       "id": "g2.2",
+       "es": "El padre elogia al niño.",
+       "lv": "Faren roser barnet."
+      },
+      {
+       "id": "g2.3",
+       "es": "La madre ama a la niña.",
+       "lv": "Mora elskar jenta."
+      },
+      {
+       "id": "g2.4",
+       "es": "El padre coge el libro.",
+       "lv": "Faren tek boka."
+      }
+     ]
+    },
+    {
+     "title": "3. *estar sentado* — sitje",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "yo estoy sentado",
+       "lv": "eg sit"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú estás sentado",
+       "lv": "du sit"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella está sentado / sentada",
+       "lv": "han / ho sit"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros estamos sentados",
+       "lv": "vi sit"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros estáis sentados",
+       "lv": "de sit"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas están sentados / sentadas",
+       "lv": "dei sit"
+      },
+      {
+       "id": "g3.7",
+       "lv": "Ei kvinne seier: *estoy sentada*."
+      }
+     ],
+     "id": "g-sent"
+    },
+    {
+     "title": "4. *preguntar a*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Å spørje nokon heiter *preguntar a*. Her set ein også *a* framfor personen."
+      },
+      {
+       "id": "g4.2",
+       "es": "¿A quién pregunta el profesor?",
+       "lv": "Kven er det læraren spør?"
+      },
+      {
+       "id": "g4.3",
+       "es": "El profesor pregunta al alumno.",
+       "lv": "Læraren spør eleven."
+      }
+     ]
+    },
+    {
+     "title": "5. Hokjønn på -a",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Mange ord får hokjønnsform med -a."
+      },
+      {
+       "id": "g5.2",
+       "es": "el profesor → la profesora",
+       "lv": "læraren → lærarinna"
+      },
+      {
+       "id": "g5.3",
+       "es": "el alumno → la alumna",
+       "lv": "eleven → skulejenta"
+      },
+      {
+       "id": "g5.4",
+       "es": "el niño → la niña",
+       "lv": "guten → jenta"
+      }
+     ]
+    },
+    {
+     "title": "6. *bien* og *bueno*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*bien* og *mal* svarar på spørsmålet korleis noko blir gjort: *responde bien*. *bueno* og *malo* fortel korleis nokon eller noko er: *un alumno bueno*."
+      }
+     ]
+    },
+    {
+     "title": "7. Ordstilling",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "I ei forteljande setning er rekkjefølgja vanlegvis: subjekt — verb — resten. Ordet *después* kan stå først i setninga eller etter verbet."
+      },
+      {
+       "id": "g7.2",
+       "es": "Después la niña sale y trabaja.",
+       "lv": "Så går jenta ut og arbeider."
+      },
+      {
+       "id": "g7.3",
+       "es": "La niña sale después y trabaja.",
+       "lv": "Jenta går så ut og arbeider."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Omset",
+   "intro": "Sei det på spansk. Etterpå viser kortet svaret.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kven er det faren elskar?",
+       "es": "¿A quién ama el padre?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Kven er det lærarinna roser?",
+       "es": "¿A quién elogia la profesora?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kva tek du?",
+       "es": "¿Qué coges?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Kven spør du?",
+       "es": "¿A quién preguntas?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Kven skjenner læraren på?",
+       "es": "¿A quién reprende el profesor?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Læraren spør eleven.",
+       "es": "El profesor pregunta al alumno."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Korleis svarar eleven?",
+       "es": "¿Cómo responde el alumno?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Eleven svarar dårleg.",
+       "es": "El alumno responde mal."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Svarar skulejenta dårleg?",
+       "es": "¿Responde mal la alumna?",
+       "also": [
+        "¿La alumna responde mal?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Nei, skulejenta svarar ikkje dårleg, ho svarar godt.",
+       "es": "No, la alumna no responde mal, responde bien."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Jenta tek pennen, blyanten og kniven.",
+       "es": "La niña coge el bolígrafo, el lápiz y el cuchillo.",
+       "also": [
+        "La niña coge un bolígrafo, un lápiz y un cuchillo."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Ho legg frå seg kniven og pennen.",
+       "es": "Deja el cuchillo y el bolígrafo.",
+       "also": [
+        "Ella deja el cuchillo y el bolígrafo."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Jenta går ut og arbeider.",
+       "es": "La niña sale y trabaja."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Korleis er barnet?",
+       "es": "¿Cómo es el niño?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Barnet er lydig.",
+       "es": "El niño es obediente."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Faren og mora elskar barnet.",
+       "es": "El padre y la madre aman al niño."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

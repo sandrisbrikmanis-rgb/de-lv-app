@@ -1,0 +1,504 @@
+{
+ "id": "pageConsonants",
+ "title": "Konsonantar og bokstavkombinasjonar",
+ "subtitle": "h, j, g, c, z, qu, ll, ñ, r, b/v, ch",
+ "intro": "Nokre spanske konsonantar og bokstavkombinasjonar høyrest annleis ut enn ein nordmann ventar. Her er dei viktigaste døma for nybyrjarar.",
+ "sections": [
+  {
+   "key": "h",
+   "title": "h",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "h.0",
+       "lv": "Bokstaven h er stum på spansk."
+      },
+      {
+       "id": "h.1",
+       "es": "hola",
+       "lv": "hei",
+       "ipa": "Åla"
+      },
+      {
+       "id": "h.2",
+       "es": "hombre",
+       "lv": "mannen",
+       "ipa": "ÅMbre"
+      },
+      {
+       "id": "h.3",
+       "es": "hacer",
+       "lv": "gjere",
+       "ipa": "aTHER"
+      },
+      {
+       "id": "h.4",
+       "es": "ahora",
+       "lv": "no",
+       "ipa": "aÅra"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "j",
+   "title": "j, ge, gi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "j.0",
+       "lv": "Bokstaven j, og g framfor e og i, høyrest ut som norsk h, berre sterkare."
+      },
+      {
+       "id": "j.1",
+       "es": "jugar",
+       "lv": "leike, spele",
+       "ipa": "hoGAR"
+      },
+      {
+       "id": "j.2",
+       "es": "hijo",
+       "lv": "son",
+       "ipa": "Ihå"
+      },
+      {
+       "id": "j.3",
+       "es": "gente",
+       "lv": "folk",
+       "ipa": "HENte"
+      },
+      {
+       "id": "j.4",
+       "es": "girar",
+       "lv": "dreie",
+       "ipa": "hiRAR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "g",
+   "title": "ga, go, gu, gue, gui, güe",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "g.0",
+       "lv": "Framfor a, o, u og konsonantar høyrest g ut som norsk g i «gå». I kombinasjonane gue og gui er u stum; dersom u skal uttalast, skriv ein ü."
+      },
+      {
+       "id": "g.1",
+       "es": "gato",
+       "lv": "katt",
+       "ipa": "GAtå"
+      },
+      {
+       "id": "g.2",
+       "es": "gusta",
+       "lv": "likar; smakar godt",
+       "ipa": "GOSta"
+      },
+      {
+       "id": "g.3",
+       "es": "seguir",
+       "lv": "følgje (etter)",
+       "ipa": "seGIR"
+      },
+      {
+       "id": "g.4",
+       "es": "guitarra",
+       "lv": "gitar",
+       "ipa": "giTArra"
+      },
+      {
+       "id": "g.5",
+       "es": "pingüino",
+       "lv": "pingvin",
+       "ipa": "pinGOInå"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "c",
+   "title": "c og z",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "c.0",
+       "lv": "ca, co, cu høyrest ut som k. ce, ci og z blir i Spania uttala med tungespissen mellom tennene, som th i det engelske ordet «think»; i parentes skriv vi det som th."
+      },
+      {
+       "id": "c.1",
+       "es": "casa",
+       "lv": "huset",
+       "ipa": "KAsa"
+      },
+      {
+       "id": "c.2",
+       "es": "cuchillo",
+       "lv": "kniven",
+       "ipa": "koTSJIjå"
+      },
+      {
+       "id": "c.3",
+       "es": "cinco",
+       "lv": "fem",
+       "ipa": "THINkå"
+      },
+      {
+       "id": "c.4",
+       "es": "cereza",
+       "lv": "kirsebæret",
+       "ipa": "theREtha"
+      },
+      {
+       "id": "c.5",
+       "es": "zapato",
+       "lv": "sko",
+       "ipa": "thaPAtå"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "qu",
+   "title": "qu",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "q.0",
+       "lv": "qu høyrest ut som k, og u er stum (på tysk høyrest qu ut som kv)."
+      },
+      {
+       "id": "q.1",
+       "es": "que",
+       "lv": "at",
+       "ipa": "ke"
+      },
+      {
+       "id": "q.2",
+       "es": "quién",
+       "lv": "kven?",
+       "ipa": "kien"
+      },
+      {
+       "id": "q.3",
+       "es": "aquí",
+       "lv": "her",
+       "ipa": "aKI"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ll",
+   "title": "ll og y",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "l.0",
+       "lv": "ll, og y framfor vokal, høyrest ut som norsk j i «ja». Ordet *y* (og) høyrest ut som i."
+      },
+      {
+       "id": "l.1",
+       "es": "llamar",
+       "lv": "rope",
+       "ipa": "jaMAR"
+      },
+      {
+       "id": "l.2",
+       "es": "calle",
+       "lv": "gate",
+       "ipa": "KAje"
+      },
+      {
+       "id": "l.3",
+       "es": "yo",
+       "lv": "es",
+       "ipa": "fordi, for"
+      },
+      {
+       "id": "l.4",
+       "es": "playa",
+       "lv": "strand",
+       "ipa": "PLAja"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "n",
+   "title": "ñ",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.0",
+       "lv": "ñ høyrest ut som nj i «kampanje»."
+      },
+      {
+       "id": "n.1",
+       "es": "niño",
+       "lv": "barnet",
+       "ipa": "NInjå"
+      },
+      {
+       "id": "n.2",
+       "es": "año",
+       "lv": "året",
+       "ipa": "Anjå"
+      },
+      {
+       "id": "n.3",
+       "es": "España",
+       "lv": "Spania",
+       "ipa": "esPAnja"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "r",
+   "title": "r og rr",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "r.0",
+       "lv": "Éin r inne i ordet — eitt tungeslag. rr og r først i ordet — fleire tungeslag. Det endrar tydinga."
+      },
+      {
+       "id": "r.1",
+       "es": "pero",
+       "lv": "men",
+       "ipa": "PErå"
+      },
+      {
+       "id": "r.2",
+       "es": "perro",
+       "lv": "hund",
+       "ipa": "PErrå"
+      },
+      {
+       "id": "r.3",
+       "es": "caro",
+       "lv": "dyr (kostbar)",
+       "ipa": "KArå"
+      },
+      {
+       "id": "r.4",
+       "es": "carro",
+       "lv": "kjerre",
+       "ipa": "KArrå"
+      },
+      {
+       "id": "r.5",
+       "es": "rojo",
+       "lv": "raud",
+       "ipa": "RRåhå"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "bv",
+   "title": "b og v",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "b.0",
+       "lv": "b og v høyrest like ut — som norsk b. Mellom vokalar lukkar ikkje leppene seg heilt, og derfor er lyden mjukare."
+      },
+      {
+       "id": "b.1",
+       "es": "vaso",
+       "lv": "glas",
+       "ipa": "BAså"
+      },
+      {
+       "id": "b.2",
+       "es": "bueno",
+       "lv": "god",
+       "ipa": "BOEnå"
+      },
+      {
+       "id": "b.3",
+       "es": "vivir",
+       "lv": "bu, leve",
+       "ipa": "biBIR"
+      },
+      {
+       "id": "b.4",
+       "es": "lobo",
+       "lv": "ulv",
+       "ipa": "LÅbå"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ch",
+   "title": "ch",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "ch.0",
+       "lv": "ch høyrest ut som tsj i «Tsjekkia»."
+      },
+      {
+       "id": "ch.1",
+       "es": "chico",
+       "lv": "gut",
+       "ipa": "TSJIkå"
+      },
+      {
+       "id": "ch.2",
+       "es": "leche",
+       "lv": "mjølka",
+       "ipa": "LEtsje"
+      },
+      {
+       "id": "ch.3",
+       "es": "noche",
+       "lv": "natta",
+       "ipa": "NÅtsje"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "d",
+   "title": "d og s",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.0",
+       "lv": "d til slutt i ordet og mellom vokalar er svært mjuk. s høyrest alltid ut som norsk s, aldri som stemt z (på tysk *Rose* — rose)."
+      },
+      {
+       "id": "d.1",
+       "es": "usted",
+       "lv": "De (høfleg)",
+       "ipa": "osTED"
+      },
+      {
+       "id": "d.2",
+       "es": "nada",
+       "lv": "ingenting",
+       "ipa": "NAda"
+      },
+      {
+       "id": "d.3",
+       "es": "rosa",
+       "lv": "rose",
+       "ipa": "RRåsa"
+      },
+      {
+       "id": "d.4",
+       "es": "mesa",
+       "lv": "bordet",
+       "ipa": "MEsa"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "x",
+   "title": "x",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "x.0",
+       "lv": "x høyrest vanlegvis ut som ks. I ordet *México* blir x uttala som h."
+      },
+      {
+       "id": "x.1",
+       "es": "taxi",
+       "lv": "taxi",
+       "ipa": "TAKsi"
+      },
+      {
+       "id": "x.2",
+       "es": "examen",
+       "lv": "eksamen",
+       "ipa": "ekSAmen"
+      },
+      {
+       "id": "x.3",
+       "es": "México",
+       "lv": "Mexico",
+       "ipa": "MEhikå"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kopsavilkums",
+   "title": "Oversyn",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s.1",
+       "lv": "*h* → stum"
+      },
+      {
+       "id": "s.2",
+       "lv": "*j*, *ge*, *gi* → h"
+      },
+      {
+       "id": "s.3",
+       "lv": "*ce*, *ci*, *z* → th"
+      },
+      {
+       "id": "s.4",
+       "lv": "*qu* → k"
+      },
+      {
+       "id": "s.5",
+       "lv": "*ll*, *y* → j"
+      },
+      {
+       "id": "s.6",
+       "lv": "*ñ* → nj"
+      },
+      {
+       "id": "s.7",
+       "lv": "*rr* → fleire tungeslag"
+      },
+      {
+       "id": "s.8",
+       "lv": "*v* → b"
+      },
+      {
+       "id": "s.9",
+       "lv": "*ch* → tsj"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

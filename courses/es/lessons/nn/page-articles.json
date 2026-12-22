@@ -1,0 +1,470 @@
+{
+ "id": "pageArticles",
+ "title": "Artiklar",
+ "subtitle": "el, la, los, las, un, una",
+ "intro": "På norsk står den bundne artikkelen til slutt i ordet (huset), på spansk står han framfor. Kjønnet er heller ikkje alltid det same som på norsk. Derfor er det best å lære substantiva saman med artikkelen.",
+ "sections": [
+  {
+   "key": "piemeri",
+   "title": "Døme på artiklar",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a1.1",
+       "es": "la mesa",
+       "lv": "bordet"
+      },
+      {
+       "id": "a1.2",
+       "es": "la puerta",
+       "lv": "døra"
+      },
+      {
+       "id": "a1.3",
+       "es": "el cuchillo",
+       "lv": "kniven"
+      },
+      {
+       "id": "a1.4",
+       "es": "la niña",
+       "lv": "jenta"
+      }
+     ]
+    },
+    {
+     "title": "Former av artikkelen",
+     "items": [
+      {
+       "id": "a2.0",
+       "lv": "Spansk har berre to kjønn: hankjønn og hokjønn."
+      },
+      {
+       "id": "a2.1",
+       "es": "el libro — los libros",
+       "lv": "hankjønn: boka — bøkene"
+      },
+      {
+       "id": "a2.2",
+       "es": "la casa — las casas",
+       "lv": "hokjønn: huset — husa"
+      },
+      {
+       "id": "a2.3",
+       "es": "un libro — unos libros",
+       "lv": "ei bok — nokre bøker"
+      },
+      {
+       "id": "a2.4",
+       "es": "una casa — unas casas",
+       "lv": "eit hus — nokre hus"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "el",
+   "title": "Ofte EL",
+   "intro": "EL har ofte mannlege personar, dagar, månader, dei fleste årstidene og ord med visse endingar.",
+   "groups": [
+    {
+     "title": "Reglar",
+     "items": [
+      {
+       "id": "b1.1",
+       "rule": "-o",
+       "es": "el libro, el perro",
+       "lv": "ofte EL, men ikkje alltid"
+      },
+      {
+       "id": "b1.2",
+       "rule": "-or",
+       "es": "el color, el amor",
+       "lv": ""
+      },
+      {
+       "id": "b1.3",
+       "rule": "-aje",
+       "es": "el viaje, el mensaje",
+       "lv": ""
+      },
+      {
+       "id": "b1.4",
+       "rule": "mannlege personar",
+       "es": "el hombre, el padre",
+       "lv": ""
+      },
+      {
+       "id": "b1.5",
+       "rule": "yrke for menn",
+       "es": "el profesor, el médico",
+       "lv": ""
+      },
+      {
+       "id": "b1.6",
+       "rule": "bilmerke",
+       "es": "el BMW, el Mercedes",
+       "lv": "fordi det heiter *el coche* — bilen"
+      },
+      {
+       "id": "b1.7",
+       "rule": "dagar",
+       "es": "el lunes, el martes",
+       "lv": ""
+      },
+      {
+       "id": "b1.8",
+       "rule": "månader",
+       "es": "(el) agosto, (el) diciembre",
+       "lv": "i setningar vanlegvis utan artikkel: *en agosto* — i august"
+      },
+      {
+       "id": "b1.9",
+       "rule": "årstider",
+       "es": "el verano, el invierno",
+       "lv": "men *la primavera* — våren"
+      },
+      {
+       "id": "b1.10",
+       "rule": "fargar som substantiv",
+       "es": "el rojo, el azul",
+       "lv": "raudfargen, blåfargen"
+      }
+     ]
+    },
+    {
+     "title": "Døme",
+     "items": [
+      {
+       "id": "b2.1",
+       "es": "el hombre",
+       "lv": "mannen"
+      },
+      {
+       "id": "b2.2",
+       "es": "el padre",
+       "lv": "faren"
+      },
+      {
+       "id": "b2.3",
+       "es": "el lunes",
+       "lv": "måndagen"
+      },
+      {
+       "id": "b2.4",
+       "es": "el verano",
+       "lv": "sommaren"
+      },
+      {
+       "id": "b2.5",
+       "es": "el profesor",
+       "lv": "læraren"
+      },
+      {
+       "id": "b2.6",
+       "es": "el ordenador",
+       "lv": "datamaskina"
+      },
+      {
+       "id": "b2.7",
+       "es": "el libro",
+       "lv": "boka"
+      },
+      {
+       "id": "b2.8",
+       "es": "el viaje",
+       "lv": "reisa"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "la",
+   "title": "Ofte LA",
+   "intro": "LA har ofte kvinnelege personar og ord med endingane -a, -ción, -sión, -dad, -tad, -tud, -umbre.",
+   "groups": [
+    {
+     "title": "Reglar",
+     "items": [
+      {
+       "id": "c1.1",
+       "rule": "-a",
+       "es": "la casa, la mesa",
+       "lv": "ofte LA, men ikkje alltid"
+      },
+      {
+       "id": "c1.2",
+       "rule": "-ción",
+       "es": "la canción, la estación",
+       "lv": ""
+      },
+      {
+       "id": "c1.3",
+       "rule": "-sión",
+       "es": "la televisión",
+       "lv": ""
+      },
+      {
+       "id": "c1.4",
+       "rule": "-dad",
+       "es": "la ciudad, la universidad",
+       "lv": ""
+      },
+      {
+       "id": "c1.5",
+       "rule": "-tad",
+       "es": "la libertad",
+       "lv": ""
+      },
+      {
+       "id": "c1.6",
+       "rule": "-tud",
+       "es": "la juventud",
+       "lv": ""
+      },
+      {
+       "id": "c1.7",
+       "rule": "-umbre",
+       "es": "la costumbre",
+       "lv": ""
+      },
+      {
+       "id": "c1.8",
+       "rule": "kvinnelege personar",
+       "es": "la mujer, la madre",
+       "lv": ""
+      },
+      {
+       "id": "c1.9",
+       "rule": "yrke for kvinner",
+       "es": "la profesora, la médica",
+       "lv": ""
+      },
+      {
+       "id": "c1.10",
+       "rule": "motorsykkelmerke",
+       "es": "la Harley-Davidson, la Yamaha",
+       "lv": "fordi det heiter *la moto* — motorsykkelen"
+      },
+      {
+       "id": "c1.11",
+       "rule": "bokstavar",
+       "es": "la a, la be",
+       "lv": "bokstaven a, bokstaven b"
+      }
+     ]
+    },
+    {
+     "title": "Døme",
+     "items": [
+      {
+       "id": "c2.1",
+       "es": "la mujer",
+       "lv": "kvinna"
+      },
+      {
+       "id": "c2.2",
+       "es": "la madre",
+       "lv": "mora"
+      },
+      {
+       "id": "c2.3",
+       "es": "la casa",
+       "lv": "huset"
+      },
+      {
+       "id": "c2.4",
+       "es": "la canción",
+       "lv": "songen"
+      },
+      {
+       "id": "c2.5",
+       "es": "la ciudad",
+       "lv": "byen"
+      },
+      {
+       "id": "c2.6",
+       "es": "la universidad",
+       "lv": "universitetet"
+      },
+      {
+       "id": "c2.7",
+       "es": "la libertad",
+       "lv": "fridomen"
+      },
+      {
+       "id": "c2.8",
+       "es": "la televisión",
+       "lv": "fjernsynet"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "dsk",
+   "title": "I fleirtal LOS og LAS",
+   "intro": "I fleirtal blir *el* til *los* og *la* til *las*. Når det er både menn og kvinner i gruppa, seier ein *los*.",
+   "groups": [
+    {
+     "title": "Reglar",
+     "items": [
+      {
+       "id": "d1.1",
+       "rule": "vokal + s",
+       "es": "la mesa → las mesas",
+       "lv": "bordet → borda"
+      },
+      {
+       "id": "d1.2",
+       "rule": "konsonant + es",
+       "es": "el color → los colores",
+       "lv": "fargen → fargane"
+      },
+      {
+       "id": "d1.3",
+       "rule": "z blir til c",
+       "es": "el lápiz → los lápices",
+       "lv": "blyanten → blyantane"
+      },
+      {
+       "id": "d1.4",
+       "rule": "-ción: aksentteiknet fell bort",
+       "es": "la canción → las canciones",
+       "lv": "songen → songane"
+      },
+      {
+       "id": "d1.5",
+       "rule": "endrar seg ikkje",
+       "es": "el lunes → los lunes",
+       "lv": "måndagen → måndagane"
+      }
+     ]
+    },
+    {
+     "title": "Døme",
+     "items": [
+      {
+       "id": "d2.1",
+       "es": "los padres",
+       "lv": "foreldra (far og mor)"
+      },
+      {
+       "id": "d2.2",
+       "es": "los niños",
+       "lv": "borna (også gutar og jenter saman)"
+      },
+      {
+       "id": "d2.3",
+       "es": "las niñas",
+       "lv": "jentene"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "agua",
+   "title": "Kvifor *el agua*?",
+   "intro": "Ordet *agua* (vatn) er hokjønn. Når eit slikt ord byrjar på a eller ha med trykk, seier ein i eintal *el* i staden for *la* rett framfor ordet, og vanlegvis *un* i staden for *una*. Adjektivet blir ståande i hokjønn.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e1.1",
+       "es": "el agua fría — las aguas",
+       "lv": "det kalde vatnet — vatna"
+      },
+      {
+       "id": "e1.2",
+       "es": "el águila — un águila — las águilas",
+       "lv": "ørna — ei ørn — ørnene"
+      },
+      {
+       "id": "e1.3",
+       "es": "el hambre",
+       "lv": "svolten"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "iznemumi",
+   "title": "Viktige unntak / må lærast med artikkel",
+   "intro": "For nokre ord kan ein ikkje vere sikker på artikkelen ut frå endinga eller kjønnet på norsk. Dei er det best å lære saman med artikkelen.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "f1.1",
+       "es": "el día",
+       "lv": "dagen"
+      },
+      {
+       "id": "f1.2",
+       "es": "el problema",
+       "lv": "problemet"
+      },
+      {
+       "id": "f1.3",
+       "es": "el mapa",
+       "lv": "kartet"
+      },
+      {
+       "id": "f1.4",
+       "es": "el idioma",
+       "lv": "språket"
+      },
+      {
+       "id": "f1.5",
+       "es": "el sofá",
+       "lv": "sofaen"
+      },
+      {
+       "id": "f1.6",
+       "es": "la mano",
+       "lv": "handa"
+      },
+      {
+       "id": "f1.7",
+       "es": "la foto",
+       "lv": "fotografiet"
+      },
+      {
+       "id": "f1.8",
+       "es": "la flor",
+       "lv": "blomen"
+      },
+      {
+       "id": "f1.9",
+       "es": "la noche",
+       "lv": "natta"
+      },
+      {
+       "id": "f1.10",
+       "es": "la leche",
+       "lv": "mjølka"
+      },
+      {
+       "id": "f1.11",
+       "es": "el coche",
+       "lv": "bilen"
+      },
+      {
+       "id": "f1.12",
+       "es": "la sartén",
+       "lv": "steikjepanna"
+      },
+      {
+       "id": "f1.13",
+       "lv": "Endingar og ordgrupper hjelper deg å gjette artikkelen, men dei er ingen 100 % sikker regel. Er du i tvil, så lær ordet saman med artikkelen."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

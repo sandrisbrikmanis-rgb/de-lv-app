@@ -1,0 +1,726 @@
+{
+ "id": "lesson11",
+ "title": "Leksjon 11",
+ "subtitle": "tener, ningún / ninguna, eigedom og samansette substantiv",
+ "intro": "Ellevte leksjon: tener, nekting med ningún, å uttrykkje eigedom, substantiv + de + substantiv og ordstilling med porque.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogar / setningar",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo tengo un hermano.",
+       "lv": "Eg har ein bror."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú tienes un hermano.",
+       "lv": "Du har ein bror."
+      },
+      {
+       "id": "d.3",
+       "es": "Él tiene un hermano.",
+       "lv": "Han har ein bror."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella tiene un hermano.",
+       "lv": "Ho har ein bror."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño tiene un hermano.",
+       "lv": "Barnet har ein bror."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros tenemos un hermano.",
+       "lv": "Vi har ein bror."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros tenéis un hermano.",
+       "lv": "De har ein bror."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos tienen un hermano.",
+       "lv": "Dei har ein bror."
+      },
+      {
+       "id": "d.9",
+       "es": "Yo no tengo ningún hermano.",
+       "lv": "Eg har ingen bror."
+      },
+      {
+       "id": "d.10",
+       "es": "Tú no tienes ningún hermano.",
+       "lv": "Du har ingen bror."
+      },
+      {
+       "id": "d.11",
+       "es": "Él no tiene ningún hermano.",
+       "lv": "Han har ingen bror."
+      },
+      {
+       "id": "d.12",
+       "es": "Ella no tiene ningún hermano.",
+       "lv": "Ho har ingen bror."
+      },
+      {
+       "id": "d.13",
+       "es": "El niño no tiene ningún hermano.",
+       "lv": "Barnet har ingen bror."
+      },
+      {
+       "id": "d.14",
+       "es": "Nosotros no tenemos ningún hermano.",
+       "lv": "Vi har ingen bror."
+      },
+      {
+       "id": "d.15",
+       "es": "Vosotros no tenéis ningún hermano.",
+       "lv": "De har ingen bror."
+      },
+      {
+       "id": "d.16",
+       "es": "Ellos no tienen ningún hermano.",
+       "lv": "Dei har ingen bror."
+      },
+      {
+       "id": "d.17",
+       "es": "Tengo una habitación.",
+       "lv": "Eg har eit rom."
+      },
+      {
+       "id": "d.18",
+       "es": "La habitación no es grande, pero es luminosa y cálida.",
+       "lv": "Rommet er ikkje stort, men det er lyst og varmt."
+      },
+      {
+       "id": "d.19",
+       "es": "La habitación tiene una ventana.",
+       "lv": "Rommet har eit vindauge."
+      },
+      {
+       "id": "d.20",
+       "es": "La ventana es ancha.",
+       "lv": "Vindauget er breitt."
+      },
+      {
+       "id": "d.21",
+       "es": "Tienes un escritorio.",
+       "lv": "Du har eit skrivebord."
+      },
+      {
+       "id": "d.22",
+       "es": "Allí hay tres libros.",
+       "lv": "Der ligg det tre bøker."
+      },
+      {
+       "id": "d.23",
+       "es": "Ana tiene un bolígrafo, un lápiz y una goma de borrar.",
+       "lv": "Ana har ein penn, ein blyant og eit viskelêr."
+      },
+      {
+       "id": "d.24",
+       "es": "Ana escribe y pregunta: «Pedro, ¿tú también escribes?».",
+       "lv": "Ana skriv og spør: «Pedro, skriv du også?»"
+      },
+      {
+       "id": "d.25",
+       "es": "Pedro responde: «No puedo escribir. No tengo cuaderno, ni lápiz, ni goma de borrar».",
+       "lv": "Pedro svarar: «Eg kan ikkje skrive. Eg har verken skrivebok, blyant eller viskelêr.»"
+      },
+      {
+       "id": "d.26",
+       "es": "Ana dice: «Toma este cuaderno y este lápiz. Trabajamos juntos».",
+       "lv": "Ana seier: «Ta denne skriveboka og denne blyanten. Vi arbeider saman.»"
+      },
+      {
+       "id": "d.27",
+       "es": "Ana y Pedro trabajan juntos a menudo.",
+       "lv": "Ana og Pedro arbeider ofte saman."
+      },
+      {
+       "id": "d.28",
+       "es": "Son amigos.",
+       "lv": "Dei er vener."
+      },
+      {
+       "id": "d.29",
+       "es": "¿Qué tienes? Tengo un armario, una mesa y dos sillas.",
+       "lv": "Kva har du? Eg har eit skap, eit bord og to stolar."
+      },
+      {
+       "id": "d.30",
+       "es": "¿Qué tenéis? Tenemos una lámpara de mesa, un estante para libros y un mapa.",
+       "lv": "Kva har de? Vi har ei bordlampe, ei bokhylle og eit kart."
+      },
+      {
+       "id": "d.31",
+       "es": "¿Quién es feliz?",
+       "lv": "Kven er lykkeleg?"
+      },
+      {
+       "id": "d.32",
+       "es": "Soy feliz porque tengo un padre y una madre.",
+       "lv": "Eg er lykkeleg, for eg har ein far og ei mor."
+      },
+      {
+       "id": "d.33",
+       "es": "Somos felices porque tenemos hermanos y hermanas.",
+       "lv": "Vi er lykkelege, for vi har brør og systrer."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Ord",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "yo tengo",
+       "lv": "eg har",
+       "ipa": "jå TENgå"
+      },
+      {
+       "id": "v.2",
+       "es": "tú tienes",
+       "lv": "du har",
+       "ipa": "to TIEnes"
+      },
+      {
+       "id": "v.3",
+       "es": "él tiene",
+       "lv": "han har",
+       "ipa": "el TIEne"
+      },
+      {
+       "id": "v.4",
+       "es": "nosotros tenemos",
+       "lv": "vi har",
+       "ipa": "nåSÅtrås teNEmås"
+      },
+      {
+       "id": "v.5",
+       "es": "vosotros tenéis",
+       "lv": "de har",
+       "ipa": "båSÅtrås teNEIS"
+      },
+      {
+       "id": "v.6",
+       "es": "ellos tienen",
+       "lv": "dei har",
+       "ipa": "Ejås TIEnen"
+      },
+      {
+       "id": "v.7",
+       "es": "el hermano",
+       "lv": "broren",
+       "ipa": "el erMAnå"
+      },
+      {
+       "id": "v.8",
+       "es": "los hermanos",
+       "lv": "brørne",
+       "ipa": "lås erMAnås"
+      },
+      {
+       "id": "v.9",
+       "es": "la habitación",
+       "lv": "rommet",
+       "ipa": "la abitaTHIÅN"
+      },
+      {
+       "id": "v.10",
+       "es": "no es",
+       "lv": "er ikkje",
+       "ipa": "nå es"
+      },
+      {
+       "id": "v.11",
+       "es": "grande",
+       "lv": "stor",
+       "ipa": "GRANde"
+      },
+      {
+       "id": "v.12",
+       "es": "luminoso",
+       "lv": "lys",
+       "ipa": "lomiNÅså"
+      },
+      {
+       "id": "v.13",
+       "es": "cálido",
+       "lv": "varm",
+       "ipa": "KAlidå"
+      },
+      {
+       "id": "v.14",
+       "es": "ancho",
+       "lv": "brei",
+       "ipa": "ANtsjå"
+      },
+      {
+       "id": "v.15",
+       "es": "el escritorio",
+       "lv": "skrivebordet",
+       "ipa": "el eskriTÅRiå"
+      },
+      {
+       "id": "v.16",
+       "es": "allí",
+       "lv": "der",
+       "ipa": "aJI"
+      },
+      {
+       "id": "v.17",
+       "es": "ningún, ninguna",
+       "lv": "ingen, inga, inkje",
+       "ipa": "ninGON, ninGOna"
+      },
+      {
+       "id": "v.18",
+       "es": "juntos",
+       "lv": "saman",
+       "ipa": "HONtås"
+      },
+      {
+       "id": "v.19",
+       "es": "a menudo",
+       "lv": "ofte",
+       "ipa": "a meNOdå"
+      },
+      {
+       "id": "v.20",
+       "es": "el amigo",
+       "lv": "venen",
+       "ipa": "el aMIgå"
+      },
+      {
+       "id": "v.21",
+       "es": "los amigos",
+       "lv": "venene",
+       "ipa": "lås aMIgås"
+      },
+      {
+       "id": "v.22",
+       "es": "el armario",
+       "lv": "skapet",
+       "ipa": "el arMAriå"
+      },
+      {
+       "id": "v.23",
+       "es": "la silla",
+       "lv": "stolen",
+       "ipa": "la SIja"
+      },
+      {
+       "id": "v.24",
+       "es": "las sillas",
+       "lv": "stolane",
+       "ipa": "las SIjas"
+      },
+      {
+       "id": "v.25",
+       "es": "la lámpara de mesa",
+       "lv": "bordlampa",
+       "ipa": "la LAMpara de MEsa"
+      },
+      {
+       "id": "v.26",
+       "es": "el estante para libros",
+       "lv": "bokhylla",
+       "ipa": "el esTANte PAra LIbrås"
+      },
+      {
+       "id": "v.27",
+       "es": "el mapa",
+       "lv": "kartet",
+       "ipa": "el MApa"
+      },
+      {
+       "id": "v.28",
+       "es": "la goma de borrar",
+       "lv": "viskelêret",
+       "ipa": "la GÅma de båRRAR"
+      },
+      {
+       "id": "v.29",
+       "es": "feliz",
+       "lv": "lykkeleg",
+       "ipa": "feLITH"
+      },
+      {
+       "id": "v.30",
+       "es": "porque",
+       "lv": "fordi, for",
+       "ipa": "PÅRke"
+      },
+      {
+       "id": "v.31",
+       "es": "la hermana",
+       "lv": "systera",
+       "ipa": "la erMAna"
+      },
+      {
+       "id": "v.32",
+       "es": "las hermanas",
+       "lv": "systrene",
+       "ipa": "las erMAnas"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uttale",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Bokstaven h er stum også først i ordet: *hermano* (erMAnå), *habitación* (abitaTHIÅN)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Bokstaven z til slutt i ordet blir i Spania uttala som th: *feliz* (feLITH)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Diftongane ue og ie blir uttala i éi staving: *tienes* (TIEnes). I *juntos* (HONtås) høyrest j ut som h."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatikk",
+   "groups": [
+    {
+     "title": "*tener* — eigedom",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "Med *tener* seier ein på spansk kva nokon har. Ein bruker det som det norske «ha»: eg har, du har, han har osv."
+      },
+      {
+       "id": "g1.1",
+       "es": "yo tengo",
+       "lv": "eg har"
+      },
+      {
+       "id": "g1.2",
+       "es": "tú tienes",
+       "lv": "du har"
+      },
+      {
+       "id": "g1.3",
+       "es": "él / ella tiene",
+       "lv": "han / ho har"
+      },
+      {
+       "id": "g1.4",
+       "es": "nosotros tenemos",
+       "lv": "vi har"
+      },
+      {
+       "id": "g1.5",
+       "es": "vosotros tenéis",
+       "lv": "de har"
+      },
+      {
+       "id": "g1.6",
+       "es": "ellos / ellas tienen",
+       "lv": "dei har"
+      }
+     ],
+     "id": "g-tener"
+    },
+    {
+     "title": "Eigaren er subjekt",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Som på norsk er den som eig noko, subjektet i setninga (eg, faren), og tingen er objektet."
+      },
+      {
+       "id": "g2.2",
+       "es": "Tengo una mesa.",
+       "lv": "Eg har eit bord."
+      },
+      {
+       "id": "g2.3",
+       "es": "El padre tiene un libro.",
+       "lv": "Faren har ei bok."
+      },
+      {
+       "id": "g2.4",
+       "es": "Tienen un lápiz.",
+       "lv": "Dei har ein blyant."
+      },
+      {
+       "id": "g2.5",
+       "lv": "Slik er det også på engelsk: *I have a book*."
+      }
+     ]
+    },
+    {
+     "title": "*tener* — imperativ",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "¡ten paciencia!",
+       "lv": "ver tolmodig! (til éin)"
+      },
+      {
+       "id": "g3.2",
+       "es": "¡tened paciencia!",
+       "lv": "ver tolmodige! (til fleire)"
+      },
+      {
+       "id": "g3.3",
+       "es": "Señora García, ¡tenga paciencia!",
+       "lv": "Fru García, ver tolmodig!"
+      }
+     ],
+     "id": "g-ten"
+    },
+    {
+     "title": "Nekting med *ningún*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "I motsetnad til norsk kan spansk ha dobbel nekting: *no* framfor verbet og *ningún* eller *ninguna* framfor substantivet."
+      },
+      {
+       "id": "g4.2",
+       "es": "No tengo ningún hermano.",
+       "lv": "Eg har ingen bror."
+      },
+      {
+       "id": "g4.3",
+       "es": "No tengo ninguna hermana.",
+       "lv": "Eg har inga syster."
+      },
+      {
+       "id": "g4.4",
+       "lv": "Ofte sløyfar ein *ningún*: *No tengo hermanos.* — Eg har ikkje brør. Fleire nekta ord bind ein saman med *ni*: *No tengo cuaderno, ni lápiz.*"
+      }
+     ]
+    },
+    {
+     "title": "Ordstilling med *porque*",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "*porque* tyder «fordi, for». Ordstillinga etterpå er den same som i ei vanleg setning."
+      },
+      {
+       "id": "g5.2",
+       "es": "Soy feliz porque tengo hermanos.",
+       "lv": "Eg er lykkeleg, for eg har brør."
+      },
+      {
+       "id": "g5.3",
+       "es": "Somos felices porque tenemos hermanas.",
+       "lv": "Vi er lykkelege, for vi har systrer."
+      }
+     ]
+    },
+    {
+     "title": "Samansette substantiv",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Der norsk og tysk har eit samansett substantiv, har spansk vanlegvis substantiv + *de* (eller *para*) + substantiv. Det første substantivet avgjer kjønnet."
+      },
+      {
+       "id": "g6.2",
+       "es": "la lámpara + la mesa = la lámpara de mesa",
+       "lv": "bordlampa"
+      },
+      {
+       "id": "g6.3",
+       "es": "la goma + borrar = la goma de borrar",
+       "lv": "viskelêret"
+      },
+      {
+       "id": "g6.4",
+       "es": "el estante + los libros = el estante para libros",
+       "lv": "bokhylla"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Omset",
+   "intro": "Sei det på spansk. Etterpå viser kortet svaret.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kva har du?",
+       "es": "¿Qué tienes?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Eg har bøker.",
+       "es": "Tengo libros."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Korleis er bøkene?",
+       "es": "¿Cómo son los libros?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Bøkene er tjukke.",
+       "es": "Los libros son gruesos."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Fru García, har De skrivebøker?",
+       "es": "Señora García, ¿tiene usted cuadernos?",
+       "also": [
+        "Señora García, ¿tiene cuadernos?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Eg har ingen skrivebøker.",
+       "es": "No tengo ningún cuaderno.",
+       "also": [
+        "No tengo cuadernos."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Pedro har ingen blyant og ikkje noko viskelêr.",
+       "es": "Pedro no tiene ningún lápiz ni ninguna goma de borrar.",
+       "also": [
+        "Pedro no tiene lápiz ni goma de borrar."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Korleis er rommet?",
+       "es": "¿Cómo es la habitación?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Rommet er stort, lyst og varmt.",
+       "es": "La habitación es grande, luminosa y cálida."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Har du eit skrivebord?",
+       "es": "¿Tienes un escritorio?",
+       "also": [
+        "¿Tienes escritorio?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Ja, eg har eit skrivebord og ei bordlampe.",
+       "es": "Sí, tengo un escritorio y una lámpara de mesa."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Kva har læraren?",
+       "es": "¿Qué tiene el profesor?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Læraren har mange bøker og ei bokhylle.",
+       "es": "El profesor tiene muchos libros y un estante para libros."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Kven er lykkeleg?",
+       "es": "¿Quién es feliz?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Barnet er lykkeleg, for det har ein far og ei mor.",
+       "es": "El niño es feliz porque tiene un padre y una madre."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Kva gjer Ana?",
+       "es": "¿Qué hace Ana?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Ho skriv.",
+       "es": "Escribe.",
+       "also": [
+        "Ella escribe."
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Skriv Pedro også?",
+       "es": "¿Pedro también escribe?",
+       "also": [
+        "¿Escribe también Pedro?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Nei, Pedro skriv ikkje, han teiknar.",
+       "es": "No, Pedro no escribe, dibuja."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Står dei?",
+       "es": "¿Están de pie?",
+       "also": [
+        "¿Ellos están de pie?"
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Nei, dei set seg og studerer.",
+       "es": "No, se sientan y estudian."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,549 @@
+{
+ "id": "lesson14",
+ "title": "Leksjon 14",
+ "subtitle": "tener que, querer, gustar",
+ "intro": "Fjortande leksjon: tener que (måtte), querer (ville) og gustar (like).",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekst / Lesing",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo tengo que estudiar porque quiero avanzar.",
+       "lv": "Eg må studere, for eg vil kome vidare."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú tienes que estudiar porque quieres avanzar.",
+       "lv": "Du må studere, for du vil kome vidare."
+      },
+      {
+       "id": "d.3",
+       "es": "Él tiene que estudiar porque quiere avanzar.",
+       "lv": "Han må studere, for han vil kome vidare."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella tiene que estudiar porque quiere avanzar.",
+       "lv": "Ho må studere, for ho vil kome vidare."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño tiene que estudiar porque quiere avanzar.",
+       "lv": "Barnet må studere, for det vil kome vidare."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros tenemos que estudiar porque queremos avanzar.",
+       "lv": "Vi må studere, for vi vil kome vidare."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros tenéis que estudiar porque queréis avanzar.",
+       "lv": "De må studere, for de vil kome vidare."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos tienen que estudiar porque quieren avanzar.",
+       "lv": "Dei må studere, for dei vil kome vidare."
+      },
+      {
+       "id": "d.9",
+       "es": "Yo no quiero comer la sopa porque no me gusta.",
+       "lv": "Eg vil ikkje ete suppa, for eg likar henne ikkje."
+      },
+      {
+       "id": "d.10",
+       "es": "Tú no quieres comer la sopa porque no te gusta.",
+       "lv": "Du vil ikkje ete suppa, for du likar henne ikkje."
+      },
+      {
+       "id": "d.11",
+       "es": "Él no quiere comer la sopa porque no le gusta.",
+       "lv": "Han vil ikkje ete suppa, for han likar henne ikkje."
+      },
+      {
+       "id": "d.12",
+       "es": "Ella no quiere comer la sopa porque no le gusta.",
+       "lv": "Ho vil ikkje ete suppa, for ho likar henne ikkje."
+      },
+      {
+       "id": "d.13",
+       "es": "El niño no quiere comer la sopa porque no le gusta.",
+       "lv": "Barnet vil ikkje ete suppa, for det likar henne ikkje."
+      },
+      {
+       "id": "d.14",
+       "es": "Nosotros no queremos comer la sopa porque no nos gusta.",
+       "lv": "Vi vil ikkje ete suppa, for vi likar henne ikkje."
+      },
+      {
+       "id": "d.15",
+       "es": "Vosotros no queréis comer la sopa porque no os gusta.",
+       "lv": "De vil ikkje ete suppa, for de likar henne ikkje."
+      },
+      {
+       "id": "d.16",
+       "es": "Ellos no quieren comer la sopa porque no les gusta.",
+       "lv": "Dei vil ikkje ete suppa, for dei likar henne ikkje."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Glosar",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "tener que",
+       "lv": "måtte",
+       "ipa": "teNER ke"
+      },
+      {
+       "id": "v.2",
+       "es": "yo tengo que",
+       "lv": "eg må"
+      },
+      {
+       "id": "v.3",
+       "es": "tú tienes que",
+       "lv": "du må"
+      },
+      {
+       "id": "v.4",
+       "es": "él tiene que",
+       "lv": "han må"
+      },
+      {
+       "id": "v.5",
+       "es": "ella tiene que",
+       "lv": "ho må"
+      },
+      {
+       "id": "v.6",
+       "es": "nosotros tenemos que",
+       "lv": "vi må"
+      },
+      {
+       "id": "v.7",
+       "es": "vosotros tenéis que",
+       "lv": "de må"
+      },
+      {
+       "id": "v.8",
+       "es": "ellos tienen que",
+       "lv": "dei må"
+      },
+      {
+       "id": "v.9",
+       "es": "estudiar",
+       "lv": "studere, lære",
+       "ipa": "estoDIAR"
+      },
+      {
+       "id": "v.10",
+       "es": "avanzar",
+       "lv": "kome vidare",
+       "ipa": "abanTHAR"
+      },
+      {
+       "id": "v.11",
+       "es": "querer",
+       "lv": "ville",
+       "ipa": "keRER"
+      },
+      {
+       "id": "v.12",
+       "es": "yo quiero",
+       "lv": "eg vil"
+      },
+      {
+       "id": "v.13",
+       "es": "tú quieres",
+       "lv": "du vil"
+      },
+      {
+       "id": "v.14",
+       "es": "él quiere",
+       "lv": "han vil"
+      },
+      {
+       "id": "v.15",
+       "es": "ella quiere",
+       "lv": "ho vil"
+      },
+      {
+       "id": "v.16",
+       "es": "nosotros queremos",
+       "lv": "vi vil"
+      },
+      {
+       "id": "v.17",
+       "es": "vosotros queréis",
+       "lv": "de vil"
+      },
+      {
+       "id": "v.18",
+       "es": "ellos quieren",
+       "lv": "dei vil"
+      },
+      {
+       "id": "v.19",
+       "es": "gustar",
+       "lv": "like; smake godt",
+       "ipa": "gosTAR"
+      },
+      {
+       "id": "v.20",
+       "es": "me gusta",
+       "lv": "eg likar",
+       "ipa": "me GOSta"
+      },
+      {
+       "id": "v.21",
+       "es": "no me gusta",
+       "lv": "eg likar ikkje",
+       "ipa": "nå me GOSta"
+      },
+      {
+       "id": "v.22",
+       "es": "la sopa",
+       "lv": "suppa",
+       "ipa": "la SÅpa"
+      },
+      {
+       "id": "v.23",
+       "es": "comer",
+       "lv": "ete",
+       "ipa": "kåMER"
+      },
+      {
+       "id": "v.24",
+       "es": "me",
+       "lv": "meg",
+       "ipa": "me"
+      },
+      {
+       "id": "v.25",
+       "es": "te",
+       "lv": "deg",
+       "ipa": "te"
+      },
+      {
+       "id": "v.26",
+       "es": "le",
+       "lv": "han, henne (til han, til henne)",
+       "ipa": "le"
+      },
+      {
+       "id": "v.27",
+       "es": "nos",
+       "lv": "oss",
+       "ipa": "nås"
+      },
+      {
+       "id": "v.28",
+       "es": "os",
+       "lv": "dykk",
+       "ipa": "ås"
+      },
+      {
+       "id": "v.29",
+       "es": "les",
+       "lv": "dei (til dei)",
+       "ipa": "les"
+      },
+      {
+       "id": "v.30",
+       "es": "porque",
+       "lv": "fordi, for",
+       "ipa": "PÅRke"
+      },
+      {
+       "id": "v.31",
+       "es": "hoy",
+       "lv": "i dag",
+       "ipa": "åi"
+      },
+      {
+       "id": "v.32",
+       "es": "comprar",
+       "lv": "kjøpe",
+       "ipa": "kåmPRAR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatikk",
+   "groups": [
+    {
+     "title": "*tener que* — måtte",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "*tener que* + grunnforma av verbet tyder «måtte». På norsk seier vi «eg må studere», «du må skrive» — på spansk: *tengo que estudiar*, *tienes que escribir*."
+      },
+      {
+       "id": "g1.1",
+       "es": "yo tengo que estudiar",
+       "lv": "eg må studere"
+      },
+      {
+       "id": "g1.2",
+       "es": "tú tienes que estudiar",
+       "lv": "du må studere"
+      },
+      {
+       "id": "g1.3",
+       "es": "él / ella tiene que estudiar",
+       "lv": "han / ho må studere"
+      },
+      {
+       "id": "g1.4",
+       "es": "nosotros tenemos que estudiar",
+       "lv": "vi må studere"
+      },
+      {
+       "id": "g1.5",
+       "es": "vosotros tenéis que estudiar",
+       "lv": "de må studere"
+      },
+      {
+       "id": "g1.6",
+       "es": "ellos / ellas tienen que estudiar",
+       "lv": "dei må studere"
+      }
+     ],
+     "id": "g-tq"
+    },
+    {
+     "title": "*querer* — ville",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "I stavinga med trykk står ie i staden for e, som i *cerrar*."
+      },
+      {
+       "id": "g2.1",
+       "es": "yo quiero",
+       "lv": "eg vil"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú quieres",
+       "lv": "du vil"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella quiere",
+       "lv": "han / ho vil"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros queremos",
+       "lv": "vi vil"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros queréis",
+       "lv": "de vil"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas quieren",
+       "lv": "dei vil"
+      }
+     ],
+     "id": "g-querer"
+    },
+    {
+     "title": "*gustar* — like, smake godt",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "*gustar* fungerer omvendt av det norske «like»: Den som likar noko, er *me, te, le, nos, os, les* (meg, deg, han ...), og det ein likar, er subjektet i setninga."
+      },
+      {
+       "id": "g3.2",
+       "es": "Me gusta la sopa.",
+       "lv": "Eg likar suppa."
+      },
+      {
+       "id": "g3.3",
+       "es": "No le gusta la sopa.",
+       "lv": "Han likar ikkje suppa."
+      },
+      {
+       "id": "g3.4",
+       "es": "Nos gustan las flores.",
+       "lv": "Vi likar blomane."
+      },
+      {
+       "id": "g3.5",
+       "lv": "Når det ein likar, står i fleirtal, seier ein *gustan*."
+      }
+     ],
+     "id": "g-gustar"
+    },
+    {
+     "title": "Viktig",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "På norsk seier vi «eg må studere», «du må skrive», «han må kome». I slike setningar bruker ein *tener que* på spansk."
+      },
+      {
+       "id": "g4.2",
+       "es": "Tengo que estudiar.",
+       "lv": "Eg må studere."
+      },
+      {
+       "id": "g4.3",
+       "es": "Tienes que escribir la carta.",
+       "lv": "Du må skrive brevet."
+      },
+      {
+       "id": "g4.4",
+       "es": "Tiene que venir hoy.",
+       "lv": "Han må kome i dag."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uttale",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Bokstavane qu blir uttala som k: *querer* (keRER), *quiero* (KIErå)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Bokstaven g framfor a, o og u høyrest ut som norsk g i «gå»: *gusta* (GOSta)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Bokstaven z blir i Spania uttala som th: *avanzar* (abanTHAR)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Bokstaven h er stum, og oy høyrest ut som åi: *hoy* (åi)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Omset",
+   "intro": "Sei det på spansk. Etterpå viser kortet svaret.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kven vil studere flittig?",
+       "es": "¿Quién quiere estudiar con aplicación?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Alle elevane vil studere flittig.",
+       "es": "Todos los alumnos quieren estudiar con aplicación."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kven må kome i dag?",
+       "es": "¿Quién tiene que venir hoy?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Eg må kome i dag.",
+       "es": "Tengo que venir hoy.",
+       "also": [
+        "Hoy tengo que venir."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Du må skrive brevet.",
+       "es": "Tienes que escribir la carta."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Kven må studere flittig?",
+       "es": "¿Quién tiene que estudiar con aplicación?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Elevane må studere flittig.",
+       "es": "Los alumnos tienen que estudiar con aplicación."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Eg vil ikkje ete suppa, for eg likar henne ikkje.",
+       "es": "No quiero comer la sopa porque no me gusta."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Kven vil ete suppa?",
+       "es": "¿Quién quiere comer la sopa?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Isabel vil ete suppa.",
+       "es": "Isabel quiere comer la sopa."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kven må lese boka?",
+       "es": "¿Quién tiene que leer el libro?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Broren må lese boka.",
+       "es": "El hermano tiene que leer el libro."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Eg vil ikkje syngje.",
+       "es": "No quiero cantar."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Faren må kjøpe eit bord.",
+       "es": "El padre tiene que comprar una mesa."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

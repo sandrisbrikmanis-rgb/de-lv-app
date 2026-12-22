@@ -1,0 +1,310 @@
+{
+ "id": "pagePronouns",
+ "title": "Pronomen",
+ "subtitle": "yo, tú, él …; me, te, lo, la …; me, te, le …",
+ "intro": "Former av pronomena: subjekt, direkte og indirekte objekt og forma etter preposisjon.",
+ "sections": [
+  {
+   "key": "kas",
+   "title": "Kven? — subjekt",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.1",
+       "es": "yo",
+       "lv": "es"
+      },
+      {
+       "id": "n.2",
+       "es": "tú",
+       "lv": "du"
+      },
+      {
+       "id": "n.3",
+       "es": "él",
+       "lv": "han"
+      },
+      {
+       "id": "n.4",
+       "es": "ella",
+       "lv": "ho"
+      },
+      {
+       "id": "n.5",
+       "es": "usted",
+       "lv": "De (høfleg, til éin person)"
+      },
+      {
+       "id": "n.6",
+       "es": "nosotros, nosotras",
+       "lv": "vi"
+      },
+      {
+       "id": "n.7",
+       "es": "vosotros, vosotras",
+       "lv": "de"
+      },
+      {
+       "id": "n.8",
+       "es": "ellos",
+       "lv": "dei"
+      },
+      {
+       "id": "n.9",
+       "es": "ellas",
+       "lv": "dei (berre kvinner)"
+      },
+      {
+       "id": "n.10",
+       "es": "ustedes",
+       "lv": "De (høfleg, til fleire personar)"
+      },
+      {
+       "id": "n.11",
+       "lv": "Spansk har vanlegvis ikkje noko eige pronomen for «det» som subjekt — ein sløyfar det: *Está aquí.* — Det er her."
+      },
+      {
+       "id": "n.12",
+       "lv": "*nosotras*, *vosotras* seier ein når alle er kvinner."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ko",
+   "title": "Kven? Kva? — direkte objekt",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.1",
+       "es": "me",
+       "lv": "meg"
+      },
+      {
+       "id": "a.2",
+       "es": "te",
+       "lv": "deg"
+      },
+      {
+       "id": "a.3",
+       "es": "lo",
+       "lv": "han (ein mann), den, det (hankjønn)"
+      },
+      {
+       "id": "a.4",
+       "es": "la",
+       "lv": "henne (ei kvinne), den, det (hokjønn)"
+      },
+      {
+       "id": "a.5",
+       "es": "nos",
+       "lv": "oss"
+      },
+      {
+       "id": "a.6",
+       "es": "os",
+       "lv": "de"
+      },
+      {
+       "id": "a.7",
+       "es": "los",
+       "lv": "dei"
+      },
+      {
+       "id": "a.8",
+       "es": "las",
+       "lv": "dei (berre hokjønn)"
+      },
+      {
+       "id": "a.9",
+       "es": "lo, la",
+       "lv": "Dykk (høfleg: *usted*)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kam",
+   "title": "Til kven? — indirekte objekt",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "me",
+       "lv": "meg"
+      },
+      {
+       "id": "d.2",
+       "es": "te",
+       "lv": "deg"
+      },
+      {
+       "id": "d.3",
+       "es": "le",
+       "lv": "til han, til henne, til Dykk (høfleg)"
+      },
+      {
+       "id": "d.4",
+       "es": "nos",
+       "lv": "oss"
+      },
+      {
+       "id": "d.5",
+       "es": "os",
+       "lv": "dykk"
+      },
+      {
+       "id": "d.6",
+       "es": "les",
+       "lv": "til dei, til Dykk (høfleg)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "priev",
+   "title": "Etter preposisjon",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Etter ein preposisjon (*para*, *con*, *de*, *a* …) bruker ein desse formene."
+      },
+      {
+       "id": "p.1",
+       "es": "para mí",
+       "lv": "til meg, for meg"
+      },
+      {
+       "id": "p.2",
+       "es": "para ti",
+       "lv": "til deg, for deg"
+      },
+      {
+       "id": "p.3",
+       "es": "para él, para ella",
+       "lv": "han, henne (til han, til henne)"
+      },
+      {
+       "id": "p.4",
+       "es": "para usted",
+       "lv": "til Dykk, for Dykk"
+      },
+      {
+       "id": "p.5",
+       "es": "para nosotros",
+       "lv": "oss"
+      },
+      {
+       "id": "p.6",
+       "es": "para vosotros",
+       "lv": "dykk"
+      },
+      {
+       "id": "p.7",
+       "es": "para ellos, para ellas",
+       "lv": "dei (til dei)"
+      },
+      {
+       "id": "p.8",
+       "es": "conmigo, contigo",
+       "lv": "med meg, med deg (leksjon 17)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izvele",
+   "title": "Korleis vel ein forma?",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.1",
+       "es": "yo, tú, él …",
+       "lv": "kven gjer det? — subjekt",
+       "rule": "kven?"
+      },
+      {
+       "id": "k.2",
+       "es": "me, te, lo, la …",
+       "lv": "kven? kva? — direkte objekt",
+       "rule": "kven? kva?"
+      },
+      {
+       "id": "k.3",
+       "es": "me, te, le, les …",
+       "lv": "til kven? — indirekte objekt",
+       "rule": "til kven?"
+      },
+      {
+       "id": "k.4",
+       "lv": "Subjektet blir ofte sløyfa på spansk, fordi endinga på verbet alt viser kven som gjer det: *Canto.* — Eg syng."
+      },
+      {
+       "id": "k.5",
+       "lv": "*me*, *te*, *lo*, *le* … står framfor verbet: *Te veo.* Etter grunnforma og imperativen blir dei hengde på til slutt i verbet: *Quiero verte.* — Eg vil sjå deg."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "piemeri",
+   "title": "Døme",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e.1",
+       "es": "Te veo.",
+       "lv": "Eg ser deg."
+      },
+      {
+       "id": "e.2",
+       "es": "Lo veo.",
+       "lv": "Eg ser han."
+      },
+      {
+       "id": "e.3",
+       "es": "La veo.",
+       "lv": "Eg ser henne."
+      },
+      {
+       "id": "e.4",
+       "es": "Te ayudo.",
+       "lv": "Eg hjelper deg."
+      },
+      {
+       "id": "e.5",
+       "es": "Le doy un libro.",
+       "lv": "Eg gjev han ei bok."
+      },
+      {
+       "id": "e.6",
+       "es": "Os damos las gracias.",
+       "lv": "Vi takkar dykk."
+      },
+      {
+       "id": "e.7",
+       "es": "Me gusta la sopa.",
+       "lv": "Eg likar suppa."
+      },
+      {
+       "id": "e.8",
+       "lv": "Sjå på verbet og spør: kven eller kva? eller til kven? *ver* (sjå) — kven, kva?, *dar* (gje) — til kven?"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
