@@ -1,0 +1,827 @@
+{
+ "id": "lesson6",
+ "title": "Lecția 6",
+ "subtitle": "Numeralele, pluralul și formele de plural ale substantivelor",
+ "intro": "A șasea lecție: numeralele, pluralul, diftongii și formele de plural ale substantivelor.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialoguri / propoziții",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Aquí hay un lápiz.",
+       "lv": "Aici se află un creion."
+      },
+      {
+       "id": "d.2",
+       "es": "Allí hay algunos cuchillos.",
+       "lv": "Acolo se află câteva cuțite."
+      },
+      {
+       "id": "d.3",
+       "es": "Eduardo coge un cuchillo, dos cuchillos, tres cuchillos.",
+       "lv": "Eduardo ia un cuțit, două cuțite, trei cuțite."
+      },
+      {
+       "id": "d.4",
+       "es": "Deja otra vez los cuchillos.",
+       "lv": "El pune jos cuțitele din nou."
+      },
+      {
+       "id": "d.5",
+       "es": "Todos los cuchillos están afilados.",
+       "lv": "Toate cuțitele sunt ascuțite."
+      },
+      {
+       "id": "d.6",
+       "es": "Después coge otra vez un cuchillo.",
+       "lv": "Apoi el ia din nou un cuțit."
+      },
+      {
+       "id": "d.7",
+       "es": "Abre la navaja.",
+       "lv": "El deschide briceagul."
+      },
+      {
+       "id": "d.8",
+       "es": "Coge el lápiz.",
+       "lv": "El ia creionul."
+      },
+      {
+       "id": "d.9",
+       "es": "Le saca punta al lápiz.",
+       "lv": "El ascute creionul."
+      },
+      {
+       "id": "d.10",
+       "es": "Deja la navaja.",
+       "lv": "El pune jos briceagul."
+      },
+      {
+       "id": "d.11",
+       "es": "Se sienta y dibuja.",
+       "lv": "El se așază și desenează."
+      },
+      {
+       "id": "d.12",
+       "es": "¿Qué dibuja? Dibuja una llave.",
+       "lv": "Ce desenează? Desenează o cheie."
+      },
+      {
+       "id": "d.13",
+       "es": "Teresa dibuja una ventana y una pizarra.",
+       "lv": "Teresa desenează o fereastră și o tablă."
+      },
+      {
+       "id": "d.14",
+       "es": "Ana dibuja un jardín.",
+       "lv": "Ana desenează o grădină."
+      },
+      {
+       "id": "d.15",
+       "es": "Aquí hay cuatro cucharas.",
+       "lv": "Aici sunt patru linguri."
+      },
+      {
+       "id": "d.16",
+       "es": "Allí hay cinco agujas.",
+       "lv": "Acolo sunt cinci ace."
+      },
+      {
+       "id": "d.17",
+       "es": "Teresa viene y cuenta las cucharas: es una cuchara; son dos, tres, cuatro cucharas.",
+       "lv": "Teresa vine și numără lingurile: este o lingură; sunt două, trei, patru linguri."
+      },
+      {
+       "id": "d.18",
+       "es": "Ana cuenta las agujas: es una aguja; son dos, tres, cuatro, cinco agujas.",
+       "lv": "Ana numără acele: este un ac; sunt două, trei, patru, cinci ace."
+      },
+      {
+       "id": "d.19",
+       "es": "¿Cuántas agujas hay aquí? Aquí hay una aguja. Allí hay dos, tres, cuatro agujas.",
+       "lv": "Câte ace sunt aici? Aici este un ac. Acolo sunt două, trei, patru ace."
+      },
+      {
+       "id": "d.20",
+       "es": "Aquí hay cinco llaves. Allí hay seis cucharas.",
+       "lv": "Aici sunt cinci chei. Acolo sunt șase linguri."
+      },
+      {
+       "id": "d.21",
+       "es": "¿Qué es esto? Es un martillo. Son cinco martillos.",
+       "lv": "Ce este asta? Este un ciocan. Sunt cinci ciocane."
+      },
+      {
+       "id": "d.22",
+       "es": "Es una tapa. Son seis tapas.",
+       "lv": "Este un capac. Sunt șase capace."
+      },
+      {
+       "id": "d.23",
+       "es": "Es un cubo. Son siete cubos.",
+       "lv": "Este o găleată. Sunt șapte găleți."
+      },
+      {
+       "id": "d.24",
+       "es": "Es un plato. Son ocho platos.",
+       "lv": "Este o farfurie. Sunt opt farfurii."
+      },
+      {
+       "id": "d.25",
+       "es": "Es un coche. Son nueve coches.",
+       "lv": "Este o mașină. Sunt nouă mașini."
+      },
+      {
+       "id": "d.26",
+       "es": "Es un trineo. Son diez trineos.",
+       "lv": "Este o sanie. Sunt zece sănii."
+      },
+      {
+       "id": "d.27",
+       "es": "¿Cómo son las cosas?",
+       "lv": "Cum sunt lucrurile?"
+      },
+      {
+       "id": "d.28",
+       "es": "El martillo es pequeño. Los martillos son pequeños.",
+       "lv": "Ciocanul este mic. Ciocanele sunt mici."
+      },
+      {
+       "id": "d.29",
+       "es": "La tapa es grande. Las tapas son grandes.",
+       "lv": "Capacul este mare. Capacele sunt mari."
+      },
+      {
+       "id": "d.30",
+       "es": "El cubo está lleno. Los cubos están llenos.",
+       "lv": "Găleata este plină. Gălețile sunt pline."
+      },
+      {
+       "id": "d.31",
+       "es": "El plato está vacío. Los platos están vacíos.",
+       "lv": "Farfuria este goală. Farfuriile sunt goale."
+      },
+      {
+       "id": "d.32",
+       "es": "El coche es pesado. Los coches son pesados.",
+       "lv": "Mașina este grea. Mașinile sunt grele."
+      },
+      {
+       "id": "d.33",
+       "es": "El trineo es ligero. Los trineos son ligeros.",
+       "lv": "Sania este ușoară. Săniile sunt ușoare."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Cuvinte",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "hay",
+       "lv": "este, sunt, se află",
+       "ipa": "ai"
+      },
+      {
+       "id": "v.3",
+       "es": "algunos, algunas",
+       "lv": "câțiva, câteva",
+       "ipa": "alGUnos, alGUnas"
+      },
+      {
+       "id": "v.4",
+       "es": "dejar",
+       "lv": "a pune jos",
+       "ipa": "deHAR"
+      },
+      {
+       "id": "v.5",
+       "es": "otra vez",
+       "lv": "din nou",
+       "ipa": "Otra beth"
+      },
+      {
+       "id": "v.6",
+       "es": "abrir",
+       "lv": "a deschide",
+       "ipa": "aBRIR"
+      },
+      {
+       "id": "v.7",
+       "es": "la navaja",
+       "lv": "briceag",
+       "ipa": "la naBAha"
+      },
+      {
+       "id": "v.8",
+       "es": "sacar punta",
+       "lv": "a ascuți",
+       "ipa": "saKAR PUNta"
+      },
+      {
+       "id": "v.9",
+       "es": "le saca punta",
+       "lv": "el ascute",
+       "ipa": "le SAka PUNta"
+      },
+      {
+       "id": "v.10",
+       "es": "sentarse",
+       "lv": "a se așeza",
+       "ipa": "senTARse"
+      },
+      {
+       "id": "v.11",
+       "es": "se sienta",
+       "lv": "se așază",
+       "ipa": "se SIENta"
+      },
+      {
+       "id": "v.12",
+       "es": "la llave",
+       "lv": "cheie",
+       "ipa": "la IAbe"
+      },
+      {
+       "id": "v.13",
+       "es": "la ventana",
+       "lv": "fereastră",
+       "ipa": "la benTAna"
+      },
+      {
+       "id": "v.14",
+       "es": "la pizarra",
+       "lv": "tablă",
+       "ipa": "la piTHArra"
+      },
+      {
+       "id": "v.15",
+       "es": "el jardín",
+       "lv": "grădină",
+       "ipa": "el harDIN"
+      },
+      {
+       "id": "v.16",
+       "es": "la cuchara",
+       "lv": "lingură",
+       "ipa": "la kuCIAra"
+      },
+      {
+       "id": "v.17",
+       "es": "contar",
+       "lv": "a număra",
+       "ipa": "konTAR"
+      },
+      {
+       "id": "v.18",
+       "es": "la aguja",
+       "lv": "ac",
+       "ipa": "la aGUha"
+      },
+      {
+       "id": "v.19",
+       "es": "¿qué es esto?",
+       "lv": "ce este asta?",
+       "ipa": "ke es ESto"
+      },
+      {
+       "id": "v.20",
+       "es": "el martillo",
+       "lv": "ciocan",
+       "ipa": "el marTI-io"
+      },
+      {
+       "id": "v.21",
+       "es": "los martillos",
+       "lv": "ciocane",
+       "ipa": "los marTI-ios"
+      },
+      {
+       "id": "v.22",
+       "es": "la tapa",
+       "lv": "capac",
+       "ipa": "la TApa"
+      },
+      {
+       "id": "v.23",
+       "es": "el plato",
+       "lv": "farfurie",
+       "ipa": "el PLAto"
+      },
+      {
+       "id": "v.24",
+       "es": "el coche",
+       "lv": "mașină",
+       "ipa": "el KOce"
+      },
+      {
+       "id": "v.25",
+       "es": "el trineo",
+       "lv": "sanie",
+       "ipa": "el triNEo"
+      },
+      {
+       "id": "v.26",
+       "es": "la cosa",
+       "lv": "lucru",
+       "ipa": "la KOsa"
+      },
+      {
+       "id": "v.27",
+       "es": "las cosas",
+       "lv": "lucruri",
+       "ipa": "las KOsas"
+      },
+      {
+       "id": "v.28",
+       "es": "¿cómo son las cosas?",
+       "lv": "cum sunt lucrurile?",
+       "ipa": "KOmo son las KOsas"
+      },
+      {
+       "id": "v.29",
+       "es": "lleno",
+       "lv": "plin",
+       "ipa": "IEno"
+      },
+      {
+       "id": "v.30",
+       "es": "vacío",
+       "lv": "gol",
+       "ipa": "baTHIo"
+      },
+      {
+       "id": "v.31",
+       "es": "pesado",
+       "lv": "greu",
+       "ipa": "peSAdo"
+      },
+      {
+       "id": "v.32",
+       "es": "ligero",
+       "lv": "ușor",
+       "ipa": "liHEro"
+      },
+      {
+       "id": "v.33",
+       "es": "el cubo",
+       "lv": "găleată",
+       "ipa": "el KUbo"
+      },
+      {
+       "id": "v.34",
+       "es": "¿cuántos?, ¿cuántas?",
+       "lv": "câți?, câte?",
+       "ipa": "KUANtos, KUANtas"
+      },
+      {
+       "id": "v.35",
+       "es": "¿cuántas agujas?",
+       "lv": "câte ace?",
+       "ipa": "KUANtas aGUhas"
+      },
+      {
+       "id": "v.36",
+       "es": "aquí, allí",
+       "lv": "aici, acolo",
+       "ipa": "aKI, a-II"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronunție",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Diftongii ie, ue și ua se pronunță într-o singură silabă: *siete* (SIEte), *nueve* (NUEbe), *cuatro* (KUAtro)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Diftongul ei se pronunță ca ei din „trei”: *seis* (seis)."
+      },
+      {
+       "id": "i.3",
+       "lv": "În Spania, litera c înainte de e și i și litera z se pronunță th: *cinco* (THINko), *diez* (dieth), *lápiz* (LApith)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Litera j se pronunță ca h din „hrană”: *jardín* (harDIN), *aguja* (aGUha)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatică",
+   "groups": [
+    {
+     "title": "Numerele 1–10",
+     "items": [
+      {
+       "id": "g1.1",
+       "es": "uno",
+       "lv": "",
+       "ipa": "Uno"
+      },
+      {
+       "id": "g1.2",
+       "es": "dos",
+       "lv": "",
+       "ipa": "dos"
+      },
+      {
+       "id": "g1.3",
+       "es": "tres",
+       "lv": "",
+       "ipa": "tres"
+      },
+      {
+       "id": "g1.4",
+       "es": "cuatro",
+       "lv": "",
+       "ipa": "KUAtro"
+      },
+      {
+       "id": "g1.5",
+       "es": "cinco",
+       "lv": "",
+       "ipa": "THINko"
+      },
+      {
+       "id": "g1.6",
+       "es": "seis",
+       "lv": "",
+       "ipa": "seis"
+      },
+      {
+       "id": "g1.7",
+       "es": "siete",
+       "lv": "",
+       "ipa": "SIEte"
+      },
+      {
+       "id": "g1.8",
+       "es": "ocho",
+       "lv": "",
+       "ipa": "Ocio"
+      },
+      {
+       "id": "g1.9",
+       "es": "nueve",
+       "lv": "",
+       "ipa": "NUEbe"
+      },
+      {
+       "id": "g1.10",
+       "es": "diez",
+       "lv": "",
+       "ipa": "dieth"
+      }
+     ],
+     "id": "g-num"
+    },
+    {
+     "title": "Unu: *un*, *una*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Împreună cu un substantiv, numeralul „unu” este *un* la masculin și *una* la feminin. Când numărăm, spunem *uno*."
+      },
+      {
+       "id": "g2.2",
+       "es": "un alumno",
+       "lv": "un elev"
+      },
+      {
+       "id": "g2.3",
+       "es": "una alumna",
+       "lv": "o elevă"
+      },
+      {
+       "id": "g2.4",
+       "es": "un niño",
+       "lv": "un copil"
+      }
+     ]
+    },
+    {
+     "title": "*es* și *son*",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Verbul are o formă de singular și una de plural: *es — son*, *está — están*."
+      },
+      {
+       "id": "g3.2",
+       "es": "El alumno es pequeño. Los alumnos son pequeños.",
+       "lv": "Elevul este mic. Elevii sunt mici."
+      }
+     ]
+    },
+    {
+     "title": "Ce este asta?",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "În română spunem „este” sau „sunt”. În spaniolă întrebăm *¿Qué es esto?* și răspundem cu *es* sau *son*."
+      },
+      {
+       "id": "g4.2",
+       "es": "Es un martillo.",
+       "lv": "Este un ciocan."
+      },
+      {
+       "id": "g4.3",
+       "es": "Es una aguja.",
+       "lv": "Este un ac."
+      },
+      {
+       "id": "g4.4",
+       "es": "Son martillos.",
+       "lv": "Sunt ciocane."
+      },
+      {
+       "id": "g4.5",
+       "es": "Son agujas.",
+       "lv": "Sunt ace."
+      }
+     ]
+    },
+    {
+     "title": "Sania",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Ca și „sanie” în română, *el trineo* se folosește la singular și la plural: *un trineo, diez trineos*."
+      }
+     ]
+    },
+    {
+     "title": "Plural",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "La cuvintele terminate în vocală se adaugă -s. La cuvintele terminate în consoană se adaugă -es. z se transformă în c, iar accentul grafic dispare uneori."
+      },
+      {
+       "id": "g6.2",
+       "es": "el plato → los platos",
+       "lv": "farfurie → farfurii"
+      },
+      {
+       "id": "g6.3",
+       "es": "la llave → las llaves",
+       "lv": "cheie → chei"
+      },
+      {
+       "id": "g6.4",
+       "es": "el lápiz → los lápices",
+       "lv": "creion → creioane"
+      },
+      {
+       "id": "g6.5",
+       "es": "el jardín → los jardines",
+       "lv": "grădină → grădini"
+      },
+      {
+       "id": "g6.6",
+       "lv": "Când substantivul nehotărât este la plural, articolul adesea nu se folosește: *Es un coche. — Son coches.*"
+      }
+     ]
+    },
+    {
+     "title": "Câți? Câte?",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*¿cuántos?* se spune înaintea cuvintelor masculine, *¿cuántas?* — înaintea celor feminine."
+      },
+      {
+       "id": "g7.2",
+       "es": "¿Cuántos platos?",
+       "lv": "Câte farfurii?"
+      },
+      {
+       "id": "g7.3",
+       "es": "¿Cuántas agujas?",
+       "lv": "Câte ace?"
+      }
+     ]
+    },
+    {
+     "title": "*sentarse* — a se așeza",
+     "items": [
+      {
+       "id": "g8.0",
+       "lv": "*se* înseamnă „se”, adică „pe sine”. În silaba accentuată, e devine ie."
+      },
+      {
+       "id": "g8.1",
+       "es": "yo me siento",
+       "lv": "eu mă așez"
+      },
+      {
+       "id": "g8.2",
+       "es": "tú te sientas",
+       "lv": "tu te așezi"
+      },
+      {
+       "id": "g8.3",
+       "es": "él / ella se sienta",
+       "lv": "el / ea se așază"
+      },
+      {
+       "id": "g8.4",
+       "es": "nosotros nos sentamos",
+       "lv": "noi ne așezăm"
+      },
+      {
+       "id": "g8.5",
+       "es": "vosotros os sentáis",
+       "lv": "voi vă așezați"
+      },
+      {
+       "id": "g8.6",
+       "es": "ellos / ellas se sientan",
+       "lv": "ei / ele se așază"
+      }
+     ],
+     "id": "g-sent"
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Tradu",
+   "intro": "Spune în spaniolă. Apoi vezi răspunsul pe cartonaș.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Pablo ia un creion și desenează.",
+       "es": "Pablo coge un lápiz y dibuja."
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ce desenează el?",
+       "es": "¿Qué dibuja?",
+       "also": [
+        "¿Qué dibuja él?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "El desenează o găleată.",
+       "es": "Dibuja un cubo.",
+       "also": [
+        "Él dibuja un cubo."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Cine desenează o mașină?",
+       "es": "¿Quién dibuja un coche?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Fata desenează o sanie.",
+       "es": "La niña dibuja un trineo."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Câte ace sunt aici?",
+       "es": "¿Cuántas agujas hay aquí?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Aici sunt șase ace.",
+       "es": "Aquí hay seis agujas."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Câte farfurii?",
+       "es": "¿Cuántos platos?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Iau trei ace.",
+       "es": "Cojo tres agujas."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Pun jos două ace.",
+       "es": "Dejo dos agujas."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Cine numără cuțitele și farfuriile?",
+       "es": "¿Quién cuenta los cuchillos y los platos?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Este un capac.",
+       "es": "Es una tapa.",
+       "also": [
+        "Esto es una tapa."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Sunt capace.",
+       "es": "Son tapas.",
+       "also": [
+        "Estas son tapas."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Este un creion.",
+       "es": "Es un lápiz.",
+       "also": [
+        "Esto es un lápiz."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Sunt creioane.",
+       "es": "Son lápices.",
+       "also": [
+        "Estos son lápices."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Ce face profesorul?",
+       "es": "¿Qué hace el profesor?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Profesorul ia un cuțit și ascute creionul.",
+       "es": "El profesor coge un cuchillo y le saca punta al lápiz."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Ce este asta?",
+       "es": "¿Qué es esto?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Este un pix.",
+       "es": "Es un bolígrafo.",
+       "also": [
+        "Esto es un bolígrafo."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Cum este pixul?",
+       "es": "¿Cómo es el bolígrafo?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Pixul este negru.",
+       "es": "El bolígrafo es negro."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

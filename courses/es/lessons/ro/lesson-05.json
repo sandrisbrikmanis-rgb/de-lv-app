@@ -1,0 +1,509 @@
+{
+ "id": "lesson5",
+ "title": "Lecția 5",
+ "subtitle": "¿A quién?, a înaintea persoanelor, estar sentado și femininul",
+ "intro": "A cincea lecție: întrebarea ¿a quién?, a înaintea persoanelor, a sta jos și femininul în -a.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialoguri / propoziții",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Quién está sentado y pregunta? El profesor está sentado y pregunta.",
+       "lv": "Cine stă jos și întreabă? Profesorul stă jos și întreabă."
+      },
+      {
+       "id": "d.2",
+       "es": "¿Quién está de pie y responde? El alumno está de pie y responde.",
+       "lv": "Cine stă în picioare și răspunde? Elevul stă în picioare și răspunde."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Cómo responde el alumno? El alumno responde bien.",
+       "lv": "Cum răspunde elevul? Elevul răspunde bine."
+      },
+      {
+       "id": "d.4",
+       "es": "¿A quién elogia el profesor? El profesor elogia al alumno.",
+       "lv": "Pe cine laudă profesorul? Profesorul îl laudă pe elev."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Cómo es el alumno? El alumno es pequeño.",
+       "lv": "Cum este elevul? Elevul este mic."
+      },
+      {
+       "id": "d.6",
+       "es": "¿El alumno es pequeño o grande? Es pequeño.",
+       "lv": "Elevul este mic sau mare? Este mic."
+      },
+      {
+       "id": "d.7",
+       "es": "¿A quién pregunta la profesora? La profesora pregunta a la alumna.",
+       "lv": "Pe cine întreabă profesoara? Profesoara o întreabă pe elevă."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Cómo responde la alumna? La alumna responde mal.",
+       "lv": "Cum răspunde eleva? Eleva răspunde prost."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Qué hace la profesora? Reprende a la alumna.",
+       "lv": "Ce face profesoara? O ceartă pe elevă."
+      },
+      {
+       "id": "d.10",
+       "es": "La alumna no es pequeña, es grande.",
+       "lv": "Eleva nu este mică, este mare."
+      },
+      {
+       "id": "d.11",
+       "es": "Un niño juega. El niño es obediente.",
+       "lv": "Un copil se joacă. Copilul este ascultător."
+      },
+      {
+       "id": "d.12",
+       "es": "La madre ama al niño. El padre elogia al niño.",
+       "lv": "Mama iubește copilul. Tatăl laudă copilul."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Cuvinte",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "estar sentado",
+       "lv": "a sta jos, a ședea",
+       "ipa": "esTAR senTAdo"
+      },
+      {
+       "id": "v.2",
+       "es": "preguntar",
+       "lv": "a întreba",
+       "ipa": "pregunTAR"
+      },
+      {
+       "id": "v.3",
+       "es": "el profesor",
+       "lv": "profesor",
+       "ipa": "el profeSOR"
+      },
+      {
+       "id": "v.4",
+       "es": "bien",
+       "lv": "bine",
+       "ipa": "bien"
+      },
+      {
+       "id": "v.5",
+       "es": "¿a quién?",
+       "lv": "pe cine? cui? (despre oameni)",
+       "ipa": "a kien"
+      },
+      {
+       "id": "v.6",
+       "es": "elogiar",
+       "lv": "a lăuda",
+       "ipa": "eloHIAR"
+      },
+      {
+       "id": "v.7",
+       "es": "el alumno",
+       "lv": "elev",
+       "ipa": "el aLUMno"
+      },
+      {
+       "id": "v.8",
+       "es": "pequeño",
+       "lv": "mic",
+       "ipa": "peKEnio"
+      },
+      {
+       "id": "v.9",
+       "es": "grande",
+       "lv": "mare",
+       "ipa": "GRANde"
+      },
+      {
+       "id": "v.10",
+       "es": "la profesora",
+       "lv": "profesoară",
+       "ipa": "la profeSOra"
+      },
+      {
+       "id": "v.11",
+       "es": "la alumna",
+       "lv": "elevă",
+       "ipa": "la aLUMna"
+      },
+      {
+       "id": "v.12",
+       "es": "mal",
+       "lv": "rău, prost",
+       "ipa": "mal"
+      },
+      {
+       "id": "v.13",
+       "es": "reprender",
+       "lv": "a certa",
+       "ipa": "rreprenDER"
+      },
+      {
+       "id": "v.14",
+       "es": "o",
+       "lv": "sau",
+       "ipa": "o"
+      },
+      {
+       "id": "v.15",
+       "es": "el niño",
+       "lv": "copil",
+       "ipa": "el NInio"
+      },
+      {
+       "id": "v.16",
+       "es": "obediente",
+       "lv": "ascultător",
+       "ipa": "obeDIENte"
+      },
+      {
+       "id": "v.17",
+       "es": "la madre",
+       "lv": "mamă",
+       "ipa": "la MAdre"
+      },
+      {
+       "id": "v.18",
+       "es": "amar",
+       "lv": "a iubi",
+       "ipa": "aMAR"
+      },
+      {
+       "id": "v.19",
+       "es": "el padre",
+       "lv": "tată",
+       "ipa": "el PAdre"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronunție",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Dacă un cuvânt se termină în vocală, n sau s, se accentuează penultima silabă: *alumno* (aLUMno), *pequeño* (peKEnio). Dacă se termină în altă consoană, se accentuează ultima silabă: *profesor* (profeSOR), *amar* (aMAR)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Dacă accentul cade în altă parte, se scrie accentul grafic: *quién*, *también*."
+      },
+      {
+       "id": "i.3",
+       "lv": "Litera d între vocale se pronunță slab, aproape ca th din cuvântul englezesc „this”: *sentado* (senTAdo)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatică",
+   "groups": [
+    {
+     "title": "1. Cine? Pe cine? Cui?",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "În română, subiectul răspunde la întrebarea cine? sau ce?, iar complementul — la pe cine?, ce? sau cui?."
+      },
+      {
+       "id": "g1.2",
+       "lv": "În spaniolă, când este vorba de oameni, pentru subiect întrebăm *¿quién?*, iar pentru complement — *¿a quién?*. Pentru lucruri întrebăm *¿qué?*."
+      },
+      {
+       "id": "g1.3",
+       "es": "¿Quién pregunta? — El profesor.",
+       "lv": "Cine întreabă? — Profesorul."
+      },
+      {
+       "id": "g1.4",
+       "es": "¿A quién elogia el profesor? — Al alumno.",
+       "lv": "Pe cine laudă profesorul? — Pe elev."
+      },
+      {
+       "id": "g1.5",
+       "es": "¿Qué coge el profesor? — Un libro.",
+       "lv": "Ce ia profesorul? — O carte."
+      }
+     ]
+    },
+    {
+     "title": "2. *a* înaintea persoanelor",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Dacă acțiunea se îndreaptă spre o anumită persoană, înaintea ei se pune *a*, cam ca „pe” în română. Înaintea lucrurilor nu se pune *a*. *a* + *el* se contopesc: *al*."
+      },
+      {
+       "id": "g2.2",
+       "es": "El padre elogia al niño.",
+       "lv": "Tatăl laudă copilul."
+      },
+      {
+       "id": "g2.3",
+       "es": "La madre ama a la niña.",
+       "lv": "Mama o iubește pe fată."
+      },
+      {
+       "id": "g2.4",
+       "es": "El padre coge el libro.",
+       "lv": "Tatăl ia cartea."
+      }
+     ]
+    },
+    {
+     "title": "3. *estar sentado* — a sta jos",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "yo estoy sentado",
+       "lv": "eu stau jos"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú estás sentado",
+       "lv": "tu stai jos"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella está sentado / sentada",
+       "lv": "el / ea stă jos"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros estamos sentados",
+       "lv": "noi stăm jos"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros estáis sentados",
+       "lv": "voi stați jos"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas están sentados / sentadas",
+       "lv": "ei / ele stau jos"
+      },
+      {
+       "id": "g3.7",
+       "lv": "O femeie spune: *estoy sentada*."
+      }
+     ],
+     "id": "g-sent"
+    },
+    {
+     "title": "4. *preguntar a*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "A întreba pe cineva: *preguntar a*. Și aici se pune *a* înaintea persoanei."
+      },
+      {
+       "id": "g4.2",
+       "es": "¿A quién pregunta el profesor?",
+       "lv": "Pe cine întreabă profesorul?"
+      },
+      {
+       "id": "g4.3",
+       "es": "El profesor pregunta al alumno.",
+       "lv": "Profesorul îl întreabă pe elev."
+      }
+     ]
+    },
+    {
+     "title": "5. Femininul în -a",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "La multe cuvinte, femininul se formează cu -a."
+      },
+      {
+       "id": "g5.2",
+       "es": "el profesor → la profesora",
+       "lv": "profesor → profesoară"
+      },
+      {
+       "id": "g5.3",
+       "es": "el alumno → la alumna",
+       "lv": "elev → elevă"
+      },
+      {
+       "id": "g5.4",
+       "es": "el niño → la niña",
+       "lv": "băiat → fată"
+      }
+     ]
+    },
+    {
+     "title": "6. *bien* și *bueno*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*bien* și *mal* răspund la întrebarea cum?: *responde bien*. *bueno* și *malo* răspund la întrebarea ce fel de?: *un alumno bueno*."
+      }
+     ]
+    },
+    {
+     "title": "7. Ordinea cuvintelor",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "În propoziția enunțiativă, de obicei: subiectul — verbul — restul. Cuvântul *después* poate sta la începutul propoziției sau după verb."
+      },
+      {
+       "id": "g7.2",
+       "es": "Después la niña sale y trabaja.",
+       "lv": "Apoi fata iese afară și lucrează."
+      },
+      {
+       "id": "g7.3",
+       "es": "La niña sale después y trabaja.",
+       "lv": "Fata iese apoi afară și lucrează."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Tradu",
+   "intro": "Spune în spaniolă. Apoi vezi răspunsul pe cartonaș.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Pe cine iubește tatăl?",
+       "es": "¿A quién ama el padre?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Pe cine laudă profesoara?",
+       "es": "¿A quién elogia la profesora?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Ce iei?",
+       "es": "¿Qué coges?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Pe cine întrebi?",
+       "es": "¿A quién preguntas?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Pe cine ceartă profesorul?",
+       "es": "¿A quién reprende el profesor?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Profesorul îl întreabă pe elev.",
+       "es": "El profesor pregunta al alumno."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Cum răspunde elevul?",
+       "es": "¿Cómo responde el alumno?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Elevul răspunde prost.",
+       "es": "El alumno responde mal."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Eleva răspunde prost?",
+       "es": "¿Responde mal la alumna?",
+       "also": [
+        "¿La alumna responde mal?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Nu, eleva nu răspunde prost, ea răspunde bine.",
+       "es": "No, la alumna no responde mal, responde bien."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Fata ia pixul, creionul și cuțitul.",
+       "es": "La niña coge el bolígrafo, el lápiz y el cuchillo.",
+       "also": [
+        "La niña coge un bolígrafo, un lápiz y un cuchillo."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Ea pune jos cuțitul și pixul.",
+       "es": "Deja el cuchillo y el bolígrafo.",
+       "also": [
+        "Ella deja el cuchillo y el bolígrafo."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Fata iese afară și lucrează.",
+       "es": "La niña sale y trabaja."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Cum este copilul?",
+       "es": "¿Cómo es el niño?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Copilul este ascultător.",
+       "es": "El niño es obediente."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Tatăl și mama iubesc copilul.",
+       "es": "El padre y la madre aman al niño."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,454 @@
+{
+ "id": "lesson7",
+ "title": "Lecția 7",
+ "subtitle": "Imperativul, forma de politețe și pluralul",
+ "intro": "A șaptea lecție: imperativul, forma de politețe și pluralul.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialoguri / propoziții",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Luis, ¡canta una canción! ¿Qué haces? Canto una canción.",
+       "lv": "Luis, cântă un cântec! Ce faci? Cânt un cântec."
+      },
+      {
+       "id": "d.2",
+       "es": "Luis y Elena, ¡cantad una canción! ¿Qué hacéis? Cantamos una canción.",
+       "lv": "Luis și Elena, cântați un cântec! Ce faceți? Cântăm un cântec."
+      },
+      {
+       "id": "d.3",
+       "es": "Señora García, ¡cante una canción, por favor! ¿Qué hace usted? Canto una canción.",
+       "lv": "Doamnă García, cântați, vă rog, un cântec! Ce faceți dumneavoastră? Cânt un cântec."
+      },
+      {
+       "id": "d.4",
+       "es": "Luis, ¡cuenta los platos! ¿Qué hace Luis? Cuenta los platos.",
+       "lv": "Luis, numără farfuriile! Ce face Luis? El numără farfuriile."
+      },
+      {
+       "id": "d.5",
+       "es": "Luis y Elena, ¡contad los platos! ¿Qué hacen Luis y Elena? Cuentan los platos.",
+       "lv": "Luis și Elena, numărați farfuriile! Ce fac Luis și Elena? Ei numără farfuriile."
+      },
+      {
+       "id": "d.6",
+       "es": "Señora García, ¡cuente los platos, por favor!",
+       "lv": "Doamnă García, numărați, vă rog, farfuriile!"
+      },
+      {
+       "id": "d.7",
+       "es": "Luis, ¡abre la ventana! ¿Qué hace Luis? Abre la ventana.",
+       "lv": "Luis, deschide fereastra! Ce face Luis? El deschide fereastra."
+      },
+      {
+       "id": "d.8",
+       "es": "Luis y Elena, ¡abrid las ventanas! ¿Qué hacen Luis y Elena? Abren las ventanas.",
+       "lv": "Luis și Elena, deschideți ferestrele! Ce fac Luis și Elena? Ei deschid ferestrele."
+      },
+      {
+       "id": "d.9",
+       "es": "Señora García, ¡abra todas las ventanas, por favor!",
+       "lv": "Doamnă García, deschideți, vă rog, toate ferestrele!"
+      },
+      {
+       "id": "d.10",
+       "es": "La señora García abre todas las ventanas.",
+       "lv": "Doamna García deschide toate ferestrele."
+      },
+      {
+       "id": "d.11",
+       "es": "Es el espejo. Son los espejos.",
+       "lv": "Este oglinda. Sunt oglinzile."
+      },
+      {
+       "id": "d.12",
+       "es": "Es el trapo. Son los trapos.",
+       "lv": "Este cârpa. Sunt cârpele."
+      },
+      {
+       "id": "d.13",
+       "es": "Es la pala de cavar. Son las palas de cavar.",
+       "lv": "Este cazmaua. Sunt cazmalele."
+      },
+      {
+       "id": "d.14",
+       "es": "Es la escoba. Son las escobas.",
+       "lv": "Este mătura. Sunt măturile."
+      },
+      {
+       "id": "d.15",
+       "es": "Es la pala. Son las palas.",
+       "lv": "Este lopata. Sunt lopețile."
+      },
+      {
+       "id": "d.16",
+       "es": "Es el cuenco. Son los cuencos.",
+       "lv": "Este castronul. Sunt castroanele."
+      },
+      {
+       "id": "d.17",
+       "es": "Es la habitación. Son las habitaciones.",
+       "lv": "Este camera. Sunt camerele."
+      },
+      {
+       "id": "d.18",
+       "es": "Es la orilla. Son las orillas.",
+       "lv": "Este malul. Sunt malurile."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Cuvinte",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "cantar",
+       "lv": "a cânta",
+       "ipa": "kanTAR"
+      },
+      {
+       "id": "v.2",
+       "es": "¡canta!",
+       "lv": "cântă!",
+       "ipa": "KANta"
+      },
+      {
+       "id": "v.3",
+       "es": "¡cantad!",
+       "lv": "cântați! (prietenilor)",
+       "ipa": "kanTAD"
+      },
+      {
+       "id": "v.4",
+       "es": "¡cante usted!",
+       "lv": "cântați! (politicos)",
+       "ipa": "KANte usTED"
+      },
+      {
+       "id": "v.5",
+       "es": "la canción",
+       "lv": "cântec",
+       "ipa": "la kanTHION"
+      },
+      {
+       "id": "v.6",
+       "es": "usted",
+       "lv": "dumneavoastră",
+       "ipa": "usTED"
+      },
+      {
+       "id": "v.7",
+       "es": "contar",
+       "lv": "a număra",
+       "ipa": "konTAR"
+      },
+      {
+       "id": "v.8",
+       "es": "la señora",
+       "lv": "doamnă",
+       "ipa": "la seNIOra"
+      },
+      {
+       "id": "v.9",
+       "es": "abrir",
+       "lv": "a deschide",
+       "ipa": "aBRIR"
+      },
+      {
+       "id": "v.10",
+       "es": "la ventana",
+       "lv": "fereastră",
+       "ipa": "la benTAna"
+      },
+      {
+       "id": "v.11",
+       "es": "todos, todas",
+       "lv": "toți, toate",
+       "ipa": "TOdos, TOdas"
+      },
+      {
+       "id": "v.12",
+       "es": "el espejo",
+       "lv": "oglindă",
+       "ipa": "el esPEho"
+      },
+      {
+       "id": "v.13",
+       "es": "el trapo",
+       "lv": "cârpă",
+       "ipa": "el TRApo"
+      },
+      {
+       "id": "v.14",
+       "es": "la pala de cavar",
+       "lv": "cazma",
+       "ipa": "la PAla de kaBAR"
+      },
+      {
+       "id": "v.15",
+       "es": "la escoba",
+       "lv": "mătură",
+       "ipa": "la esKOba"
+      },
+      {
+       "id": "v.16",
+       "es": "la pala",
+       "lv": "lopată",
+       "ipa": "la PAla"
+      },
+      {
+       "id": "v.17",
+       "es": "el cuenco",
+       "lv": "castron",
+       "ipa": "el KUENko"
+      },
+      {
+       "id": "v.18",
+       "es": "la habitación",
+       "lv": "cameră",
+       "ipa": "la abitaTHION"
+      },
+      {
+       "id": "v.19",
+       "es": "la orilla",
+       "lv": "mal",
+       "ipa": "la oRI-ia"
+      },
+      {
+       "id": "v.20",
+       "es": "por favor",
+       "lv": "vă rog, te rog",
+       "ipa": "por faBOR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronunție",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Litera c înainte de a, o și u și înainte de consoană se pronunță k: *canta* (KANta), *escoba* (esKOba), *cuenco* (KUENko)."
+      },
+      {
+       "id": "i.2",
+       "lv": "În Spania, litera c înainte de e și i se pronunță th: *canción* (kanTHION), *habitación* (abitaTHION)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Litera d la sfârșitul cuvântului se pronunță foarte slab: *usted* (usTED), *cantad* (kanTAD)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatică",
+   "groups": [
+    {
+     "title": "1. Imperativul: *tú*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Imperativul pentru o singură persoană (*tú*) este de obicei identic cu forma verbului pentru *él* la prezent."
+      },
+      {
+       "id": "g1.2",
+       "es": "¡canta!, ¡cuenta!, ¡abre!, ¡responde!",
+       "lv": "cântă!, numără!, deschide!, răspunde!"
+      },
+      {
+       "id": "g1.3",
+       "lv": "Unele verbe au un imperativ scurt, care trebuie învățat."
+      },
+      {
+       "id": "g1.4",
+       "es": "¡ven!, ¡ve!, ¡haz!, ¡sal!",
+       "lv": "vino! (venir), mergi! (ir), fă! (hacer), ieși afară! (salir)"
+      }
+     ]
+    },
+    {
+     "title": "2. Imperativul: *vosotros*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Imperativul pentru mai mulți prieteni: în loc de -r de la infinitiv se scrie -d. Pronumele nu se spune."
+      },
+      {
+       "id": "g2.2",
+       "es": "¡cantad!, ¡contad!, ¡abrid!, ¡responded!, ¡venid!, ¡id!",
+       "lv": "cântați!, numărați!, deschideți!, răspundeți!, veniți!, mergeți!"
+      }
+     ],
+     "id": "g-vos"
+    },
+    {
+     "title": "3. Forma de politețe *usted*",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Când ne adresăm politicos, verbele în -ar au terminația -e, iar verbele în -er și -ir — terminația -a. *usted* poate sta după verb."
+      },
+      {
+       "id": "g3.2",
+       "es": "¡cante usted!, ¡cuente!, ¡abra!, ¡responda!, ¡venga!, ¡vaya!",
+       "lv": "cântați!, numărați!, deschideți!, răspundeți!, veniți!, mergeți! (politicos)"
+      },
+      {
+       "id": "g3.3",
+       "lv": "Când ne adresăm politicos mai multor persoane, se adaugă -n: *¡canten!, ¡abran!*. Cu *usted* și *ustedes*, verbul are aceeași formă ca și cu *él* și *ellos*: *¿Qué hace usted?*"
+      }
+     ],
+     "id": "g-usted"
+    },
+    {
+     "title": "4. o → ue: *contar*",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "În silaba accentuată, o devine ue, la fel ca la *jugar* (u → ue)."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo cuento",
+       "lv": "eu număr"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú cuentas",
+       "lv": "tu numeri"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella cuenta",
+       "lv": "el / ea numără"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros contamos",
+       "lv": "noi numărăm"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros contáis",
+       "lv": "voi numărați"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas cuentan",
+       "lv": "ei / ele numără"
+      }
+     ],
+     "id": "g-contar"
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Exercițiu",
+   "intro": "Spune formele de imperativ: tu, voi (prietenilor), dumneavoastră (politicos).",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "preguntar: ¡pregunta! / ¡preguntad! / ¡pregunte!",
+       "lv": "a întreba — tu / voi (prietenilor) / dumneavoastră (politicos)"
+      },
+      {
+       "id": "u.2",
+       "es": "responder: ¡responde! / ¡responded! / ¡responda!",
+       "lv": "a răspunde — tu / voi (prietenilor) / dumneavoastră (politicos)"
+      },
+      {
+       "id": "u.3",
+       "es": "elogiar: ¡elogia! / ¡elogiad! / ¡elogie!",
+       "lv": "a lăuda — tu / voi (prietenilor) / dumneavoastră (politicos)"
+      },
+      {
+       "id": "u.4",
+       "es": "amar: ¡ama! / ¡amad! / ¡ame!",
+       "lv": "a iubi — tu / voi (prietenilor) / dumneavoastră (politicos)"
+      },
+      {
+       "id": "u.5",
+       "es": "contar: ¡cuenta! / ¡contad! / ¡cuente!",
+       "lv": "a număra — tu / voi (prietenilor) / dumneavoastră (politicos)"
+      },
+      {
+       "id": "u.6",
+       "es": "mostrar: ¡muestra! / ¡mostrad! / ¡muestre!",
+       "lv": "a arăta — tu / voi (prietenilor) / dumneavoastră (politicos)"
+      },
+      {
+       "id": "u.7",
+       "es": "dibujar: ¡dibuja! / ¡dibujad! / ¡dibuje!",
+       "lv": "a desena — tu / voi (prietenilor) / dumneavoastră (politicos)"
+      },
+      {
+       "id": "u.8",
+       "es": "hacer cuentas: ¡haz cuentas! / ¡haced cuentas! / ¡haga cuentas!",
+       "lv": "a socoti — tu / voi (prietenilor) / dumneavoastră (politicos)"
+      },
+      {
+       "id": "u.9",
+       "es": "trabajar: ¡trabaja! / ¡trabajad! / ¡trabaje!",
+       "lv": "a lucra — tu / voi (prietenilor) / dumneavoastră (politicos)"
+      },
+      {
+       "id": "u.10",
+       "es": "venir: ¡ven! / ¡venid! / ¡venga!",
+       "lv": "a veni — tu / voi (prietenilor) / dumneavoastră (politicos)"
+      },
+      {
+       "id": "u.11",
+       "es": "ir: ¡ve! / ¡id! / ¡vaya!",
+       "lv": "a merge — tu / voi (prietenilor) / dumneavoastră (politicos)"
+      },
+      {
+       "id": "u.12",
+       "es": "estar de pie: ¡estate de pie! / ¡estad de pie! / ¡esté de pie!",
+       "lv": "a sta în picioare — tu / voi (prietenilor) / dumneavoastră (politicos)"
+      },
+      {
+       "id": "u.13",
+       "es": "abrir: ¡abre! / ¡abrid! / ¡abra!",
+       "lv": "a deschide — tu / voi (prietenilor) / dumneavoastră (politicos)"
+      },
+      {
+       "id": "u.14",
+       "es": "cantar: ¡canta! / ¡cantad! / ¡cante!",
+       "lv": "a cânta — tu / voi (prietenilor) / dumneavoastră (politicos)"
+      },
+      {
+       "id": "u.15",
+       "es": "hacer: ¡haz! / ¡haced! / ¡haga!",
+       "lv": "a face — tu / voi (prietenilor) / dumneavoastră (politicos)"
+      },
+      {
+       "id": "u.16",
+       "es": "coger: ¡coge! / ¡coged! / ¡coja!",
+       "lv": "a lua — tu / voi (prietenilor) / dumneavoastră (politicos)"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

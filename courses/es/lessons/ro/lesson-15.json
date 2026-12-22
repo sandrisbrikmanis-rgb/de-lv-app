@@ -1,0 +1,750 @@
+{
+ "id": "lesson15",
+ "title": "Lecția 15",
+ "subtitle": "deber, poder, comer, fructele",
+ "intro": "A cincisprezecea lecție: deber (a trebui, datorie), poder (a avea voie), comer (a mânca) și numele fructelor.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Text / Lectură",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo no debo coger el cuchillo porque no puedo pelar la manzana.",
+       "lv": "Eu nu trebuie să iau cuțitul pentru că nu am voie să cojesc mărul."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú no debes coger el cuchillo porque no puedes pelar la manzana.",
+       "lv": "Tu nu trebuie să iei cuțitul pentru că nu ai voie să cojești mărul."
+      },
+      {
+       "id": "d.3",
+       "es": "Él no debe coger el cuchillo porque no puede pelar la manzana.",
+       "lv": "El nu trebuie să ia cuțitul pentru că nu are voie să cojească mărul."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella no debe coger el cuchillo porque no puede pelar la manzana.",
+       "lv": "Ea nu trebuie să ia cuțitul pentru că nu are voie să cojească mărul."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño no debe coger el cuchillo porque no puede pelar la manzana.",
+       "lv": "Copilul nu trebuie să ia cuțitul pentru că nu are voie să cojească mărul."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros no debemos coger el cuchillo porque no podemos pelar la manzana.",
+       "lv": "Noi nu trebuie să luăm cuțitul pentru că nu avem voie să cojim mărul."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros no debéis coger el cuchillo porque no podéis pelar la manzana.",
+       "lv": "Voi nu trebuie să luați cuțitul pentru că nu aveți voie să cojiți mărul."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos no deben coger el cuchillo porque no pueden pelar la manzana.",
+       "lv": "Ei nu trebuie să ia cuțitul pentru că nu au voie să cojească mărul."
+      },
+      {
+       "id": "d.9",
+       "es": "Federico, ¿ves las manzanas allí?",
+       "lv": "Federico, vezi merele acolo?"
+      },
+      {
+       "id": "d.10",
+       "es": "¿Puedo coger un cuchillo?",
+       "lv": "Am voie să iau un cuțit?"
+      },
+      {
+       "id": "d.11",
+       "es": "Sí, ¡coge un cuchillo!",
+       "lv": "Da, ia un cuțit!"
+      },
+      {
+       "id": "d.12",
+       "es": "¿Qué hace el niño?",
+       "lv": "Ce face băiatul?"
+      },
+      {
+       "id": "d.13",
+       "es": "Coge un cuchillo.",
+       "lv": "El ia un cuțit."
+      },
+      {
+       "id": "d.14",
+       "es": "¿Puede Luis pelar una manzana?",
+       "lv": "Are voie Luis să cojească un măr?"
+      },
+      {
+       "id": "d.15",
+       "es": "Sí, puede pelar una manzana.",
+       "lv": "Da, el are voie să cojească un măr."
+      },
+      {
+       "id": "d.16",
+       "es": "¿Pueden Carmen y Roberto también pelar una manzana y partirla por la mitad?",
+       "lv": "Au voie și Carmen și Roberto să cojească un măr și să îl taie în două?"
+      },
+      {
+       "id": "d.17",
+       "es": "Sí, pueden pelar la manzana y partirla por la mitad.",
+       "lv": "Da, ei au voie să cojească mărul și să îl taie în două."
+      },
+      {
+       "id": "d.18",
+       "es": "¿Qué les gusta comer a los niños?",
+       "lv": "Ce le place copiilor să mănânce?"
+      },
+      {
+       "id": "d.19",
+       "es": "A los niños les gusta comer manzanas, peras, ciruelas y cerezas.",
+       "lv": "Copiilor le place să mănânce mere, pere, prune și cireșe."
+      },
+      {
+       "id": "d.20",
+       "es": "¡Come la manzana!",
+       "lv": "Mănâncă mărul!"
+      },
+      {
+       "id": "d.21",
+       "es": "¿Qué hace Lucía?",
+       "lv": "Ce face Lucía?"
+      },
+      {
+       "id": "d.22",
+       "es": "Come la manzana.",
+       "lv": "Ea mănâncă mărul."
+      },
+      {
+       "id": "d.23",
+       "es": "Señora García, ¡coma usted también una manzana!",
+       "lv": "Doamnă García, mâncați și dumneavoastră un măr!"
+      },
+      {
+       "id": "d.24",
+       "es": "Mamá, ¿podemos comer estas peras?",
+       "lv": "Mamă, avem voie să mâncăm aceste pere?"
+      },
+      {
+       "id": "d.25",
+       "es": "No, niños, no debéis comer estas peras; no están maduras, están verdes.",
+       "lv": "Nu, copii, nu trebuie să mâncați aceste pere; nu sunt coapte, sunt necoapte."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Cuvinte",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "deber",
+       "lv": "a trebui, a avea datoria",
+       "ipa": "deBER"
+      },
+      {
+       "id": "v.2",
+       "es": "yo debo",
+       "lv": "eu trebuie, eu trebuie să fac"
+      },
+      {
+       "id": "v.3",
+       "es": "tú debes",
+       "lv": "tu trebuie, tu trebuie să faci"
+      },
+      {
+       "id": "v.4",
+       "es": "él debe",
+       "lv": "el trebuie, el trebuie să facă"
+      },
+      {
+       "id": "v.5",
+       "es": "ella debe",
+       "lv": "ea trebuie, ea trebuie să facă"
+      },
+      {
+       "id": "v.6",
+       "es": "nosotros debemos",
+       "lv": "noi trebuie, noi trebuie să facem"
+      },
+      {
+       "id": "v.7",
+       "es": "vosotros debéis",
+       "lv": "voi trebuie, voi trebuie să faceți"
+      },
+      {
+       "id": "v.8",
+       "es": "ellos deben",
+       "lv": "ei / ele trebuie"
+      },
+      {
+       "id": "v.9",
+       "es": "poder",
+       "lv": "a avea voie (și: a putea)",
+       "ipa": "poDER"
+      },
+      {
+       "id": "v.10",
+       "es": "yo puedo",
+       "lv": "eu am voie"
+      },
+      {
+       "id": "v.11",
+       "es": "tú puedes",
+       "lv": "tu ai voie"
+      },
+      {
+       "id": "v.12",
+       "es": "él puede",
+       "lv": "el are voie"
+      },
+      {
+       "id": "v.13",
+       "es": "ella puede",
+       "lv": "ea are voie"
+      },
+      {
+       "id": "v.14",
+       "es": "nosotros podemos",
+       "lv": "noi avem voie"
+      },
+      {
+       "id": "v.15",
+       "es": "vosotros podéis",
+       "lv": "voi aveți voie"
+      },
+      {
+       "id": "v.16",
+       "es": "ellos pueden",
+       "lv": "ei / ele au voie"
+      },
+      {
+       "id": "v.17",
+       "es": "no",
+       "lv": "nu",
+       "ipa": "no"
+      },
+      {
+       "id": "v.18",
+       "es": "el cuchillo",
+       "lv": "cuțit",
+       "ipa": "el kuCI-io"
+      },
+      {
+       "id": "v.19",
+       "es": "la manzana",
+       "lv": "măr",
+       "ipa": "la manTHAna"
+      },
+      {
+       "id": "v.20",
+       "es": "las manzanas",
+       "lv": "mere",
+       "ipa": "las manTHAnas"
+      },
+      {
+       "id": "v.21",
+       "es": "pelar",
+       "lv": "a coji",
+       "ipa": "peLAR"
+      },
+      {
+       "id": "v.22",
+       "es": "partir por la mitad",
+       "lv": "a tăia în două",
+       "ipa": "parTIR por la miTAD"
+      },
+      {
+       "id": "v.23",
+       "es": "la pera",
+       "lv": "pară",
+       "ipa": "la PEra"
+      },
+      {
+       "id": "v.24",
+       "es": "las peras",
+       "lv": "pere",
+       "ipa": "las PEras"
+      },
+      {
+       "id": "v.25",
+       "es": "la ciruela",
+       "lv": "prună",
+       "ipa": "la thiRUEla"
+      },
+      {
+       "id": "v.26",
+       "es": "las ciruelas",
+       "lv": "prune",
+       "ipa": "las thiRUElas"
+      },
+      {
+       "id": "v.27",
+       "es": "la cereza",
+       "lv": "cireașă",
+       "ipa": "la theREtha"
+      },
+      {
+       "id": "v.28",
+       "es": "las cerezas",
+       "lv": "cireșe",
+       "ipa": "las theREthas"
+      },
+      {
+       "id": "v.29",
+       "es": "me gusta comer",
+       "lv": "îmi place să mănânc",
+       "ipa": "me GUSta koMER"
+      },
+      {
+       "id": "v.30",
+       "es": "maduro, madura",
+       "lv": "copt, coaptă",
+       "ipa": "maDUro, maDUra"
+      },
+      {
+       "id": "v.31",
+       "es": "verde",
+       "lv": "necopt (și: verde)",
+       "ipa": "BERde"
+      },
+      {
+       "id": "v.32",
+       "es": "coger",
+       "lv": "a lua",
+       "ipa": "koHER"
+      },
+      {
+       "id": "v.33",
+       "es": "yo cojo",
+       "lv": "eu iau",
+       "ipa": "io KOho"
+      },
+      {
+       "id": "v.34",
+       "es": "tú coges",
+       "lv": "tu iei",
+       "ipa": "tu KOhes"
+      },
+      {
+       "id": "v.35",
+       "es": "él coge",
+       "lv": "el ia",
+       "ipa": "el KOhe"
+      },
+      {
+       "id": "v.36",
+       "es": "comer",
+       "lv": "a mânca",
+       "ipa": "koMER"
+      },
+      {
+       "id": "v.37",
+       "es": "yo como",
+       "lv": "eu mănânc"
+      },
+      {
+       "id": "v.38",
+       "es": "tú comes",
+       "lv": "tu mănânci"
+      },
+      {
+       "id": "v.39",
+       "es": "él come",
+       "lv": "el mănâncă"
+      },
+      {
+       "id": "v.40",
+       "es": "nosotros comemos",
+       "lv": "noi mâncăm"
+      },
+      {
+       "id": "v.41",
+       "es": "vosotros coméis",
+       "lv": "voi mâncați"
+      },
+      {
+       "id": "v.42",
+       "es": "ellos comen",
+       "lv": "ei / ele mănâncă"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatică",
+   "groups": [
+    {
+     "title": "*deber* — a trebui (datorie)",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "*deber* + infinitivul înseamnă „a trebui” în sensul de datorie: trebuie făcut așa, pentru că așa se cuvine sau pentru că o cere altcineva."
+      }
+     ],
+     "id": "g-deber"
+    },
+    {
+     "title": "Comparație",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "tener que",
+       "lv": "a trebui din necesitate"
+      },
+      {
+       "id": "g2.2",
+       "es": "deber",
+       "lv": "a trebui în sensul de obligație"
+      },
+      {
+       "id": "g2.3",
+       "es": "Tengo que estudiar.",
+       "lv": "Trebuie să învăț, pentru că este necesar."
+      },
+      {
+       "id": "g2.4",
+       "es": "Debo estudiar.",
+       "lv": "Trebuie să învăț, pentru că este datoria mea."
+      }
+     ],
+     "id": "g-salid"
+    },
+    {
+     "title": "Formele verbului *deber*",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "*deber* este un verb regulat cu terminația -er, la fel ca *comer*."
+      },
+      {
+       "id": "g3.1",
+       "es": "yo debo",
+       "lv": "eu trebuie"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú debes",
+       "lv": "tu trebuie"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella debe",
+       "lv": "el / ea trebuie"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros debemos",
+       "lv": "noi trebuie"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros debéis",
+       "lv": "voi trebuie"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas deben",
+       "lv": "ei / ele trebuie"
+      }
+     ],
+     "id": "g-deberf"
+    },
+    {
+     "title": "*poder* — a avea voie",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "*poder* este deja cunoscut din lecția 10 cu sensul „a putea”. În spaniolă același cuvânt înseamnă și „a avea voie”: *¿Puedo comer?* — Am voie să mănânc? În silaba accentuată, o devine ue, dar la formele *nosotros* și *vosotros* rămâne o."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo puedo",
+       "lv": "eu am voie"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú puedes",
+       "lv": "tu ai voie"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella puede",
+       "lv": "el / ea are voie"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros podemos",
+       "lv": "noi avem voie"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros podéis",
+       "lv": "voi aveți voie"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas pueden",
+       "lv": "ei / ele au voie"
+      }
+     ],
+     "id": "g-poder"
+    },
+    {
+     "title": "*comer* — a mânca",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "*comer* se conjugă așa."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo como",
+       "lv": "eu mănânc"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú comes",
+       "lv": "tu mănânci"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella come",
+       "lv": "el / ea mănâncă"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros comemos",
+       "lv": "noi mâncăm"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros coméis",
+       "lv": "voi mâncați"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas comen",
+       "lv": "ei / ele mănâncă"
+      }
+     ],
+     "id": "g-comer"
+    },
+    {
+     "title": "„Îmi place să fac ceva”",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Pentru „îmi place să…”, în spaniolă se spune *me gusta* + infinitivul (ca în lecția 14)."
+      },
+      {
+       "id": "g6.2",
+       "es": "Me gusta comer cerezas.",
+       "lv": "Îmi place să mănânc cireșe."
+      },
+      {
+       "id": "g6.3",
+       "es": "A los niños les gusta comer peras.",
+       "lv": "Copiilor le place să mănânce pere."
+      }
+     ],
+     "id": "g-gusta"
+    },
+    {
+     "title": "*partir por la mitad*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "„A tăia în două” se spune în spaniolă *partir por la mitad*. Dacă mărul nu mai este numit încă o dată, la infinitiv se adaugă *la*: *partirla* — a-l tăia."
+      },
+      {
+       "id": "g7.2",
+       "es": "Parto la manzana por la mitad.",
+       "lv": "Tai mărul în două."
+      },
+      {
+       "id": "g7.3",
+       "es": "Puedo partirla por la mitad.",
+       "lv": "Am voie să îl tai în două."
+      }
+     ],
+     "id": "g-partir"
+    },
+    {
+     "title": "Copt — *estar maduro*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Copt sau necopt este o stare care se schimbă, de aceea se folosește *estar* (ca în lecția 10)."
+      },
+      {
+       "id": "g8.2",
+       "es": "La pera está madura.",
+       "lv": "Para este coaptă."
+      },
+      {
+       "id": "g8.3",
+       "es": "Las peras están verdes.",
+       "lv": "Perele sunt necoapte."
+      }
+     ],
+     "id": "g-maduro"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronunție",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Literele ch se pronunță ca c din „cer” sau ci din „ciocan”: *cuchillo* (kuCI-io)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Literele ll se pronunță ca i din „iarnă”: *cuchillo* (kuCI-io)."
+      },
+      {
+       "id": "i.3",
+       "lv": "În Spania, litera c înainte de e și i și litera z se pronunță th: *cereza* (theREtha), *ciruela* (thiRUEla), *manzana* (manTHAna)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Litera v se pronunță b: *verde* (BERde)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Litera g înainte de e și i se pronunță h: *coges* (KOhes)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Tradu",
+   "intro": "Spune în spaniolă. Apoi vezi răspunsul pe cartonaș.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Cine este sănătos, cine are voie să lucreze?",
+       "es": "¿Quién está sano, quién puede trabajar?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Pedro este sănătos, el are voie să lucreze.",
+       "es": "Pedro está sano, puede trabajar."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Bunicul are voie să lucreze?",
+       "es": "¿Puede trabajar el abuelo?",
+       "also": [
+        "¿El abuelo puede trabajar?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Nu, bunicul nu are voie să lucreze, pentru că este bolnav.",
+       "es": "No, el abuelo no puede trabajar porque está enfermo."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Mamă, am voie să mănânc prunele?",
+       "es": "Mamá, ¿puedo comer las ciruelas?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Nu, prunele nu trebuie să le mănânci, sunt necoapte.",
+       "es": "No, no debes comer las ciruelas, están verdes."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Mănânci un măr sau o pară?",
+       "es": "¿Comes una manzana o una pera?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Mănânc o pară.",
+       "es": "Como una pera."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Cum e para la gust?",
+       "es": "¿Qué tal está la pera?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Para are un gust foarte bun.",
+       "es": "La pera está muy buena."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Cine trebuie să învețe?",
+       "es": "¿Quién tiene que estudiar?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Elevul trebuie să învețe.",
+       "es": "El alumno tiene que estudiar."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "El vrea să progreseze?",
+       "es": "¿Quiere avanzar?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Da, el vrea să progreseze.",
+       "es": "Sí, quiere avanzar."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Copilul are voie să ia cuțitul?",
+       "es": "¿Puede coger el cuchillo el niño?",
+       "also": [
+        "¿El niño puede coger el cuchillo?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Copilul nu trebuie să ia cuțitul pentru că cuțitul este ascuțit.",
+       "es": "El niño no debe coger el cuchillo porque el cuchillo está afilado."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

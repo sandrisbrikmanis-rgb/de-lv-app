@@ -1,0 +1,875 @@
+{
+ "id": "lesson19",
+ "title": "Lecția 19",
+ "subtitle": "delante de, detrás de, debajo de, encima de, al lado de, entre",
+ "intro": "A nouăsprezecea lecție: delante de, detrás de, debajo de, encima de, al lado de și entre — încotro? și unde?",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Text / Lectură",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Adónde va la mujer?",
+       "lv": "Încotro merge femeia?"
+      },
+      {
+       "id": "d.2",
+       "es": "Se pone delante del espejo.",
+       "lv": "Ea se duce în fața oglinzii."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Dónde está?",
+       "lv": "Unde stă ea?"
+      },
+      {
+       "id": "d.4",
+       "es": "Está delante del espejo.",
+       "lv": "Ea stă în fața oglinzii."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Adónde lanza el niño la pelota?",
+       "lv": "Încotro aruncă băiatul mingea?"
+      },
+      {
+       "id": "d.6",
+       "es": "Lanza la pelota detrás del armario.",
+       "lv": "El aruncă mingea în spatele dulapului."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Dónde está la pelota?",
+       "lv": "Unde se află mingea?"
+      },
+      {
+       "id": "d.8",
+       "es": "La pelota está detrás del armario.",
+       "lv": "Mingea se află în spatele dulapului."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Dónde pone el niño el cubo?",
+       "lv": "Unde pune băiatul găleata?"
+      },
+      {
+       "id": "d.10",
+       "es": "Pone el cubo debajo del banco.",
+       "lv": "El pune găleata sub bancă."
+      },
+      {
+       "id": "d.11",
+       "es": "¿Dónde está el cubo?",
+       "lv": "Unde stă găleata?"
+      },
+      {
+       "id": "d.12",
+       "es": "El cubo está debajo del banco.",
+       "lv": "Găleata stă sub bancă."
+      },
+      {
+       "id": "d.13",
+       "es": "¿Dónde cuelga el padre el cuadro?",
+       "lv": "Unde agață tatăl tabloul?"
+      },
+      {
+       "id": "d.14",
+       "es": "Cuelga el cuadro encima del piano.",
+       "lv": "El agață tabloul deasupra pianului."
+      },
+      {
+       "id": "d.15",
+       "es": "¿Dónde está el cuadro?",
+       "lv": "Unde atârnă tabloul?"
+      },
+      {
+       "id": "d.16",
+       "es": "El cuadro está encima del piano.",
+       "lv": "Tabloul atârnă deasupra pianului."
+      },
+      {
+       "id": "d.17",
+       "es": "¿Dónde se sienta el niño?",
+       "lv": "Unde se așază băiatul?"
+      },
+      {
+       "id": "d.18",
+       "es": "Se sienta al lado del abuelo y de la abuela.",
+       "lv": "El se așază lângă bunic și bunică."
+      },
+      {
+       "id": "d.19",
+       "es": "¿Dónde está sentado?",
+       "lv": "Unde stă el așezat?"
+      },
+      {
+       "id": "d.20",
+       "es": "Está sentado al lado del abuelo y de la abuela.",
+       "lv": "El stă așezat lângă bunic și bunică."
+      },
+      {
+       "id": "d.21",
+       "es": "¿Dónde pone la granjera la silla?",
+       "lv": "Unde pune fermiera scaunul?"
+      },
+      {
+       "id": "d.22",
+       "es": "Pone la silla entre el piano y el espejo.",
+       "lv": "Ea pune scaunul între pian și oglindă."
+      },
+      {
+       "id": "d.23",
+       "es": "¿Dónde está la silla?",
+       "lv": "Unde stă scaunul?"
+      },
+      {
+       "id": "d.24",
+       "es": "La silla está entre el piano y el espejo.",
+       "lv": "Scaunul stă între pian și oglindă."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Cuvinte",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "delante de",
+       "lv": "în fața",
+       "ipa": "deLANte de"
+      },
+      {
+       "id": "v.2",
+       "es": "detrás de",
+       "lv": "în spatele",
+       "ipa": "deTRAS de"
+      },
+      {
+       "id": "v.3",
+       "es": "debajo de",
+       "lv": "sub",
+       "ipa": "deBAho de"
+      },
+      {
+       "id": "v.4",
+       "es": "encima de",
+       "lv": "deasupra, pe",
+       "ipa": "enTHIma de"
+      },
+      {
+       "id": "v.5",
+       "es": "al lado de",
+       "lv": "lângă",
+       "ipa": "al LAdo de"
+      },
+      {
+       "id": "v.6",
+       "es": "entre",
+       "lv": "între",
+       "ipa": "ENtre"
+      },
+      {
+       "id": "v.7",
+       "es": "lanzar",
+       "lv": "a arunca",
+       "ipa": "lanTHAR"
+      },
+      {
+       "id": "v.8",
+       "es": "poner",
+       "lv": "a pune, a așeza",
+       "ipa": "poNER"
+      },
+      {
+       "id": "v.9",
+       "es": "el espejo",
+       "lv": "oglindă",
+       "ipa": "el esPEho"
+      },
+      {
+       "id": "v.10",
+       "es": "el armario",
+       "lv": "dulap",
+       "ipa": "el arMArio"
+      },
+      {
+       "id": "v.11",
+       "es": "el cubo",
+       "lv": "găleată",
+       "ipa": "el KUbo"
+      },
+      {
+       "id": "v.12",
+       "es": "el banco",
+       "lv": "bancă",
+       "ipa": "el BANko"
+      },
+      {
+       "id": "v.13",
+       "es": "el cuadro",
+       "lv": "tablou",
+       "ipa": "el KUAdro"
+      },
+      {
+       "id": "v.14",
+       "es": "el piano",
+       "lv": "pian",
+       "ipa": "el PIAno"
+      },
+      {
+       "id": "v.15",
+       "es": "el abuelo",
+       "lv": "bunic",
+       "ipa": "el aBUElo"
+      },
+      {
+       "id": "v.16",
+       "es": "la abuela",
+       "lv": "bunică",
+       "ipa": "la aBUEla"
+      },
+      {
+       "id": "v.17",
+       "es": "la silla",
+       "lv": "scaun",
+       "ipa": "la SI-ia"
+      },
+      {
+       "id": "v.18",
+       "es": "colgar",
+       "lv": "a agăța; a atârna",
+       "ipa": "kolGAR"
+      },
+      {
+       "id": "v.19",
+       "es": "la valla",
+       "lv": "gard",
+       "ipa": "la BAia"
+      },
+      {
+       "id": "v.20",
+       "es": "el puente",
+       "lv": "pod",
+       "ipa": "el PUENte"
+      },
+      {
+       "id": "v.21",
+       "es": "cruzar",
+       "lv": "a traversa, a trece peste",
+       "ipa": "kruTHAR"
+      },
+      {
+       "id": "v.22",
+       "es": "plantar",
+       "lv": "a planta",
+       "ipa": "planTAR"
+      },
+      {
+       "id": "v.23",
+       "es": "el arbusto",
+       "lv": "tufiș",
+       "ipa": "el arBUSto"
+      },
+      {
+       "id": "v.24",
+       "es": "crecer",
+       "lv": "a crește",
+       "ipa": "kreTHER"
+      },
+      {
+       "id": "v.25",
+       "es": "el molino",
+       "lv": "moară",
+       "ipa": "el moLIno"
+      },
+      {
+       "id": "v.26",
+       "es": "el granero",
+       "lv": "șură",
+       "ipa": "el graNEro"
+      },
+      {
+       "id": "v.27",
+       "es": "el estanque",
+       "lv": "iaz",
+       "ipa": "el esTANke"
+      },
+      {
+       "id": "v.28",
+       "es": "el jardín",
+       "lv": "grădină",
+       "ipa": "el harDIN"
+      },
+      {
+       "id": "v.29",
+       "es": "el campo",
+       "lv": "câmp",
+       "ipa": "el KAMpo"
+      },
+      {
+       "id": "v.30",
+       "es": "el cenador",
+       "lv": "foișor",
+       "ipa": "el theNAdor"
+      },
+      {
+       "id": "v.31",
+       "es": "la pared",
+       "lv": "perete",
+       "ipa": "la paRED"
+      },
+      {
+       "id": "v.32",
+       "es": "el mapa",
+       "lv": "hartă",
+       "ipa": "el MApa"
+      },
+      {
+       "id": "v.33",
+       "es": "el país",
+       "lv": "țară",
+       "ipa": "el paIS"
+      },
+      {
+       "id": "v.34",
+       "es": "la ciudad",
+       "lv": "oraș",
+       "ipa": "la thiuDAD"
+      },
+      {
+       "id": "v.35",
+       "es": "la montaña",
+       "lv": "munte",
+       "ipa": "la monTAnia"
+      },
+      {
+       "id": "v.36",
+       "es": "el lago",
+       "lv": "lac",
+       "ipa": "el LAgo"
+      },
+      {
+       "id": "v.37",
+       "es": "el río",
+       "lv": "râu",
+       "ipa": "el RRIo"
+      },
+      {
+       "id": "v.38",
+       "es": "mostrar",
+       "lv": "a arăta",
+       "ipa": "mosTRAR"
+      },
+      {
+       "id": "v.39",
+       "es": "nombrar",
+       "lv": "a numi",
+       "ipa": "nomBRAR"
+      },
+      {
+       "id": "v.40",
+       "es": "así",
+       "lv": "așa",
+       "ipa": "aSI"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatică",
+   "groups": [
+    {
+     "title": "Prepoziții",
+     "items": [
+      {
+       "id": "g1.1",
+       "es": "delante de",
+       "lv": "în fața"
+      },
+      {
+       "id": "g1.2",
+       "es": "detrás de",
+       "lv": "în spatele"
+      },
+      {
+       "id": "g1.3",
+       "es": "debajo de",
+       "lv": "sub"
+      },
+      {
+       "id": "g1.4",
+       "es": "encima de",
+       "lv": "deasupra, pe"
+      },
+      {
+       "id": "g1.5",
+       "es": "al lado de",
+       "lv": "lângă"
+      },
+      {
+       "id": "g1.6",
+       "es": "entre",
+       "lv": "între"
+      },
+      {
+       "id": "g1.7",
+       "lv": "Toate, în afară de *entre*, se termină în *de*. *de* + *el* se contopesc într-un singur cuvânt, *del*: *delante del espejo*, dar *delante de la mesa*."
+      }
+     ],
+     "id": "g-priev"
+    },
+    {
+     "title": "Încotro? și unde? — aceeași prepoziție",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "În spaniolă substantivul nu își schimbă forma, iar prepoziția este aceeași la întrebările încotro? și unde?. Verbul arată dacă există mișcare: *pone* (pune), *se sienta* (se așază) — încotro?; *está* (este, se află), *está sentado* (stă jos) — unde?"
+      },
+      {
+       "id": "g2.2",
+       "es": "Pone el cubo debajo del banco.",
+       "lv": "El pune găleata sub bancă."
+      },
+      {
+       "id": "g2.3",
+       "es": "El cubo está debajo del banco.",
+       "lv": "Găleata stă sub bancă."
+      },
+      {
+       "id": "g2.4",
+       "es": "Se sienta al lado del abuelo.",
+       "lv": "El se așază lângă bunic."
+      },
+      {
+       "id": "g2.5",
+       "es": "Está sentado al lado del abuelo.",
+       "lv": "El stă așezat lângă bunic."
+      }
+     ],
+     "id": "g-kurp"
+    },
+    {
+     "title": "Rezumat: încotro?",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "Va a la habitación.",
+       "lv": "Merge în cameră."
+      },
+      {
+       "id": "g3.2",
+       "es": "Va al piano.",
+       "lv": "Merge la pian."
+      },
+      {
+       "id": "g3.3",
+       "es": "Va al patio.",
+       "lv": "Merge în curte."
+      },
+      {
+       "id": "g3.4",
+       "es": "Se pone delante de la pizarra.",
+       "lv": "Se duce în fața tablei."
+      },
+      {
+       "id": "g3.5",
+       "es": "Va detrás de la valla.",
+       "lv": "Merge în spatele gardului."
+      },
+      {
+       "id": "g3.6",
+       "es": "Se pone debajo del árbol.",
+       "lv": "Se duce sub copac."
+      },
+      {
+       "id": "g3.7",
+       "es": "Cruza el puente.",
+       "lv": "Trece peste pod."
+      },
+      {
+       "id": "g3.8",
+       "es": "Se sienta al lado del cenador.",
+       "lv": "Se așază lângă foișor."
+      },
+      {
+       "id": "g3.9",
+       "es": "Se sienta entre el hermano y la hermana.",
+       "lv": "Se așază între frate și soră."
+      }
+     ],
+     "id": "g-kopkurp"
+    },
+    {
+     "title": "Rezumat: unde?",
+     "items": [
+      {
+       "id": "g4.1",
+       "es": "Está en la habitación.",
+       "lv": "Este în cameră."
+      },
+      {
+       "id": "g4.2",
+       "es": "Está junto al piano.",
+       "lv": "Este lângă pian."
+      },
+      {
+       "id": "g4.3",
+       "es": "Está en el patio.",
+       "lv": "Este în curte."
+      },
+      {
+       "id": "g4.4",
+       "es": "Está delante de la pizarra.",
+       "lv": "Stă în fața tablei."
+      },
+      {
+       "id": "g4.5",
+       "es": "Está detrás de la valla.",
+       "lv": "Este în spatele gardului."
+      },
+      {
+       "id": "g4.6",
+       "es": "Está debajo del árbol.",
+       "lv": "Este sub copac."
+      },
+      {
+       "id": "g4.7",
+       "es": "Está sobre el puente.",
+       "lv": "Este pe pod."
+      },
+      {
+       "id": "g4.8",
+       "es": "Está sentado al lado del cenador.",
+       "lv": "Stă așezat lângă foișor."
+      },
+      {
+       "id": "g4.9",
+       "es": "Está sentado entre el hermano y la hermana.",
+       "lv": "Stă așezat între frate și soră."
+      }
+     ],
+     "id": "g-kopkur"
+    },
+    {
+     "title": "*ir* / *entrar* / *acercarse*",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "*ir* — a merge; *entrar en* — a intra în; *acercarse a* — a se apropia de; *salir de* — a ieși din."
+      },
+      {
+       "id": "g5.2",
+       "es": "El alumno va a la escuela.",
+       "lv": "Elevul merge la școală."
+      },
+      {
+       "id": "g5.3",
+       "es": "El profesor entra en el aula.",
+       "lv": "Profesorul intră în clasă."
+      },
+      {
+       "id": "g5.4",
+       "es": "Salimos de casa.",
+       "lv": "Ieșim din casă."
+      },
+      {
+       "id": "g5.5",
+       "es": "El alumno se acerca a la pizarra.",
+       "lv": "Elevul se apropie de tablă."
+      }
+     ],
+     "id": "g-entrar"
+    },
+    {
+     "title": "*el mapa*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*mapa* se termină în -a, dar este masculin: *el mapa*, *los mapas*."
+      }
+     ],
+     "id": "g-mapa"
+    },
+    {
+     "title": "*mostrar*, *colgar* — o → ue",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "În silaba accentuată, o devine ue (ca la *poder*, *volver*)."
+      },
+      {
+       "id": "g7.1",
+       "es": "yo muestro",
+       "lv": "eu arăt"
+      },
+      {
+       "id": "g7.2",
+       "es": "tú muestras",
+       "lv": "tu arăți"
+      },
+      {
+       "id": "g7.3",
+       "es": "él / ella muestra",
+       "lv": "el / ea arată"
+      },
+      {
+       "id": "g7.4",
+       "es": "nosotros mostramos",
+       "lv": "noi arătăm"
+      },
+      {
+       "id": "g7.5",
+       "es": "vosotros mostráis",
+       "lv": "voi arătați"
+      },
+      {
+       "id": "g7.6",
+       "es": "ellos / ellas muestran",
+       "lv": "ei / ele arată"
+      },
+      {
+       "id": "g7.7",
+       "es": "yo cuelgo, tú cuelgas, él cuelga",
+       "lv": "eu agăț, tu agăți, el agață"
+      }
+     ],
+     "id": "g-mostrar"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronunție",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "În cuvântul *detrás* este accentuată ultima silabă: deTRAS."
+      },
+      {
+       "id": "i.2",
+       "lv": "Litera j se pronunță h: *debajo* (deBAho), *espejo* (esPEho)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Literele ll se pronunță ca i din „iarnă”: *silla* (SI-ia), *valla* (BAia)."
+      },
+      {
+       "id": "i.4",
+       "lv": "ñ se pronunță aproape ca ni din „coniac”: *montaña* (monTAnia)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Litera r la începutul cuvântului se pronunță cu mai multe vibrații ale limbii: *río* (RRIo)."
+      },
+      {
+       "id": "i.6",
+       "lv": "În Spania, litera c înainte de e și i se pronunță th: *encima* (enTHIma), *crecer* (kreTHER)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Exercițiu",
+   "intro": "Prepoziția este aceeași la întrebările încotro? și unde?. Ține minte: *a* + *el* = *al*, *de* + *el* = *del*.",
+   "groups": [
+    {
+     "title": "Încotro? — completează cu *al*, *del* sau *el*",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "es": "Ana va ... jardín.",
+       "answer": "Ana va al jardín."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "es": "Ana va ... estanque.",
+       "answer": "Ana va al estanque."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "es": "Ana se pone delante ... molino.",
+       "answer": "Ana se pone delante del molino."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "es": "Ana va detrás ... granero.",
+       "answer": "Ana va detrás del granero."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "es": "Ana va ... campo.",
+       "answer": "Ana va al campo."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "es": "Ana cruza ... puente.",
+       "answer": "Ana cruza el puente."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "es": "Ana se sienta debajo ... árbol.",
+       "answer": "Ana se sienta debajo del árbol."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "es": "Ana se sienta entre el arbusto y ... cenador.",
+       "answer": "Ana se sienta entre el arbusto y el cenador."
+      }
+     ]
+    },
+    {
+     "title": "Unde? — completează cu *el*, *al* sau *del*",
+     "items": [
+      {
+       "id": "f.9",
+       "type": "fill",
+       "es": "Ana está a menudo en ... jardín.",
+       "answer": "Ana está a menudo en el jardín."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "es": "Ana está a menudo junto ... estanque.",
+       "answer": "Ana está a menudo junto al estanque."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "es": "Ana está a menudo delante ... molino.",
+       "answer": "Ana está a menudo delante del molino."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "es": "Ana está a menudo detrás ... granero.",
+       "answer": "Ana está a menudo detrás del granero."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "es": "Ana está a menudo en ... campo.",
+       "answer": "Ana está a menudo en el campo."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "es": "Ana está a menudo sobre ... puente.",
+       "answer": "Ana está a menudo sobre el puente."
+      },
+      {
+       "id": "f.15",
+       "type": "fill",
+       "es": "Ana está a menudo debajo ... árbol.",
+       "answer": "Ana está a menudo debajo del árbol."
+      },
+      {
+       "id": "f.16",
+       "type": "fill",
+       "es": "Ana está a menudo entre el arbusto y ... cenador.",
+       "answer": "Ana está a menudo entre el arbusto y el cenador."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Tradu",
+   "intro": "Spune în spaniolă. Apoi vezi răspunsul pe cartonaș.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Profesorul intră în clasă.",
+       "es": "El profesor entra en el aula.",
+       "also": [
+        "El profesor viene al aula."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "El are o hartă în mână.",
+       "es": "Tiene un mapa en la mano."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "El agață harta pe perete.",
+       "es": "Cuelga el mapa en la pared."
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "El le arată elevilor și elevelor multe țări, orașe, munți, lacuri și râuri.",
+       "es": "Les muestra a los alumnos y a las alumnas muchos países, ciudades, montañas, lagos y ríos.",
+       "also": [
+        "Muestra a los alumnos y a las alumnas muchos países, ciudades, montañas, lagos y ríos."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Apoi profesorul cheamă un elev.",
+       "es": "Luego el profesor llama a un alumno.",
+       "also": [
+        "Después el profesor llama a un alumno."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Elevul se apropie de hartă.",
+       "es": "El alumno se acerca al mapa."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "El se oprește în fața hărții.",
+       "es": "Se queda de pie delante del mapa."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "El îi numește și îi arată profesorului orașele, munții și râurile.",
+       "es": "Nombra y le muestra al profesor las ciudades, las montañas y los ríos.",
+       "also": [
+        "Nombra y muestra al profesor las ciudades, las montañas y los ríos."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Așa lucrează profesorul în clasă.",
+       "es": "Así trabaja el profesor en el aula."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

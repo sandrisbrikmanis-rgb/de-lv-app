@@ -1,0 +1,247 @@
+{
+ "id": "pageSentences",
+ "title": "Structura propoziției",
+ "subtitle": "¿ ? ¡ !, întrebarea, no",
+ "intro": "Întrebarea spaniolă este marcată prin semnele de întrebare și prin intonație. Verbul stă adesea la început, dar ordinea cuvintelor poate rămâne și aceeași ca în afirmație.",
+ "sections": [
+  {
+   "key": "zimes",
+   "title": "Semnele ¿ ? și ¡ !",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "z.1",
+       "lv": "În spaniolă, semnul întrebării și semnul exclamării se scriu și la începutul propoziției — răsturnate: *¿Vienes?* *¡Ven!*"
+      },
+      {
+       "id": "z.2",
+       "es": "¿Vienes?",
+       "lv": "Vii?"
+      },
+      {
+       "id": "z.3",
+       "es": "¡Canta!",
+       "lv": "Cântă!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautajums",
+   "title": "Întrebarea",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "j.0",
+       "lv": "În întrebare, ordinea cuvintelor poate rămâne aceeași sau verbul trece la început. Ca și în română, nu este nevoie de un cuvânt special pentru întrebare."
+      },
+      {
+       "id": "j.1",
+       "es": "Tú vienes.",
+       "lv": "Tu vii."
+      },
+      {
+       "id": "j.2",
+       "es": "¿Vienes tú?",
+       "lv": "Vii?"
+      },
+      {
+       "id": "j.3",
+       "es": "¿Tú vienes?",
+       "lv": "Vii?"
+      },
+      {
+       "id": "j.4",
+       "es": "Él canta.",
+       "lv": "El cântă."
+      },
+      {
+       "id": "j.5",
+       "es": "¿Canta él?",
+       "lv": "Cântă el?"
+      },
+      {
+       "id": "j.6",
+       "es": "¿Estás de pie? Sí, estoy de pie.",
+       "lv": "Stai în picioare? Da, stau în picioare."
+      },
+      {
+       "id": "j.7",
+       "es": "¿Vais vosotros? Sí, vamos.",
+       "lv": "Voi mergeți? Da, mergem."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izlaiz",
+   "title": "Pronumele se omite adesea",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.0",
+       "lv": "Terminația verbului arată deja cine face acțiunea, de aceea *yo*, *tú*, *él* … se omit adesea. Se folosesc când vrem să accentuăm sau să fim mai clari."
+      },
+      {
+       "id": "i.1",
+       "es": "Canto.",
+       "lv": "Cânt."
+      },
+      {
+       "id": "i.2",
+       "es": "¿Vienes?",
+       "lv": "Vii?"
+      },
+      {
+       "id": "i.3",
+       "es": "Él canta, pero ella trabaja.",
+       "lv": "El cântă, dar ea lucrează."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautvardi",
+   "title": "Întrebări cu un cuvânt interogativ",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "q.0",
+       "lv": "Dacă întrebarea începe cu un cuvânt interogativ (*¿qué?*, *¿quién?* …), verbul stă imediat după acesta. Cuvântul interogativ are întotdeauna accent grafic."
+      },
+      {
+       "id": "q.1",
+       "es": "¿Qué haces?",
+       "lv": "Ce faci?"
+      },
+      {
+       "id": "q.2",
+       "es": "¿Qué hace él?",
+       "lv": "Ce face el?"
+      },
+      {
+       "id": "q.3",
+       "es": "¿Qué hace ella?",
+       "lv": "Ce face ea?"
+      },
+      {
+       "id": "q.4",
+       "es": "¿Qué hacen ellos?",
+       "lv": "Ce fac ei?"
+      },
+      {
+       "id": "q.5",
+       "es": "¿Quién canta?",
+       "lv": "Cine cântă?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "noliegums",
+   "title": "Negația cu *no*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.0",
+       "lv": "*no* stă înaintea verbului, ca „nu” în română (în germană *nicht* stă după verb)."
+      },
+      {
+       "id": "n.1",
+       "es": "No juego.",
+       "lv": "Nu mă joc."
+      },
+      {
+       "id": "n.2",
+       "es": "Pablo no pregunta.",
+       "lv": "Pablo nu întreabă."
+      },
+      {
+       "id": "n.3",
+       "es": "No viene.",
+       "lv": "El nu vine."
+      },
+      {
+       "id": "n.4",
+       "es": "No cantan.",
+       "lv": "Ei / ele nu cântă."
+      },
+      {
+       "id": "n.5",
+       "lv": "În răspuns, atât „nu” ca replică, cât și „nu” dinaintea verbului se spun *no*, de aceea, ca și în română, *no* apare adesea de două ori: *¿Juegas? No, no juego.* — Te joci? Nu, nu mă joc."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Propoziții din lecția 2",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "es": "¿Juegas? No, no juego, trabajo.",
+       "lv": "Te joci? Nu, nu mă joc, lucrez."
+      },
+      {
+       "id": "t.2",
+       "es": "Pablo no pregunta, trabaja.",
+       "lv": "Pablo nu întreabă, el lucrează."
+      },
+      {
+       "id": "t.3",
+       "es": "¿Trabajas? No, no trabajo, canto.",
+       "lv": "Lucrezi? Nu, nu lucrez, cânt."
+      },
+      {
+       "id": "t.4",
+       "es": "¿Qué hace Pablo? Juega.",
+       "lv": "Ce face Pablo? Se joacă."
+      },
+      {
+       "id": "t.5",
+       "es": "¿Qué hace María? Canta.",
+       "lv": "Ce face María? Cântă."
+      },
+      {
+       "id": "t.6",
+       "es": "Pablo juega, pero María canta.",
+       "lv": "Pablo se joacă, dar María cântă."
+      },
+      {
+       "id": "t.7",
+       "es": "¿Cantáis? No, no cantamos, trabajamos.",
+       "lv": "Cântați? Nu, nu cântăm, lucrăm."
+      },
+      {
+       "id": "t.8",
+       "es": "¿Qué hacen Pablo y María? Preguntan. No responden.",
+       "lv": "Ce fac Pablo și María? Ei întreabă. Nu răspund."
+      },
+      {
+       "id": "t.9",
+       "es": "¿Quién trabaja? Nosotros trabajamos. Hacemos cuentas y dibujamos.",
+       "lv": "Cine lucrează? Noi lucrăm. Socotim și desenăm."
+      },
+      {
+       "id": "t.10",
+       "es": "Vienen, preguntan, responden, trabajan, juegan, cantan, van.",
+       "lv": "Ei vin, întreabă, răspund, lucrează, se joacă, cântă și merg."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

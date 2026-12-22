@@ -1,0 +1,557 @@
+{
+ "id": "lesson9",
+ "title": "Lecția 9",
+ "subtitle": "Mai multe obiecte, este / aquel, singular și plural",
+ "intro": "A noua lecție: pluralul substantivelor, pronumele demonstrative este și aquel, exerciții și traducere.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialoguri / propoziții",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Aquí hay varios cuadernos.",
+       "lv": "Aici se află mai multe caiete."
+      },
+      {
+       "id": "d.2",
+       "es": "Allí hay varios lápices.",
+       "lv": "Acolo se află mai multe creioane."
+      },
+      {
+       "id": "d.3",
+       "es": "Cojo un cuaderno.",
+       "lv": "Iau un caiet."
+      },
+      {
+       "id": "d.4",
+       "es": "Abro el cuaderno.",
+       "lv": "Deschid caietul."
+      },
+      {
+       "id": "d.5",
+       "es": "Cojo también un lápiz.",
+       "lv": "Iau și un creion."
+      },
+      {
+       "id": "d.6",
+       "es": "Le saco punta al lápiz.",
+       "lv": "Ascut creionul."
+      },
+      {
+       "id": "d.7",
+       "es": "Me siento y escribo despacio.",
+       "lv": "Mă așez și scriu încet."
+      },
+      {
+       "id": "d.8",
+       "es": "Escribo rápido.",
+       "lv": "Scriu repede."
+      },
+      {
+       "id": "d.9",
+       "es": "Ya no escribo.",
+       "lv": "Nu mai scriu."
+      },
+      {
+       "id": "d.10",
+       "es": "Cierro el cuaderno.",
+       "lv": "Închid caietul."
+      },
+      {
+       "id": "d.11",
+       "es": "Dejo el lápiz.",
+       "lv": "Pun jos creionul."
+      },
+      {
+       "id": "d.12",
+       "es": "Estoy sentado tranquilamente.",
+       "lv": "Stau jos liniștit."
+      },
+      {
+       "id": "d.13",
+       "es": "Esta carta es larga.",
+       "lv": "Această scrisoare este lungă."
+      },
+      {
+       "id": "d.14",
+       "es": "Este libro es grueso.",
+       "lv": "Această carte este groasă."
+      },
+      {
+       "id": "d.15",
+       "es": "Este cuenco está limpio.",
+       "lv": "Acest castron este curat."
+      },
+      {
+       "id": "d.16",
+       "es": "Estas cartas son largas.",
+       "lv": "Aceste scrisori sunt lungi."
+      },
+      {
+       "id": "d.17",
+       "es": "Aquella carta es corta.",
+       "lv": "Acea scrisoare este scurtă."
+      },
+      {
+       "id": "d.18",
+       "es": "Aquel libro es fino.",
+       "lv": "Acea carte este subțire."
+      },
+      {
+       "id": "d.19",
+       "es": "Aquel cuenco está sucio.",
+       "lv": "Acel castron este murdar."
+      },
+      {
+       "id": "d.20",
+       "es": "Aquellas cartas son cortas.",
+       "lv": "Acele scrisori sunt scurte."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Cuvinte",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "varios, varias",
+       "lv": "mai mulți, mai multe",
+       "ipa": "BArios, BArias"
+      },
+      {
+       "id": "v.2",
+       "es": "también",
+       "lv": "și, de asemenea",
+       "ipa": "tamBIEN"
+      },
+      {
+       "id": "v.3",
+       "es": "despacio",
+       "lv": "încet",
+       "ipa": "desPAthio"
+      },
+      {
+       "id": "v.4",
+       "es": "rápido",
+       "lv": "repede",
+       "ipa": "RRApido"
+      },
+      {
+       "id": "v.5",
+       "es": "más",
+       "lv": "mai, mai mult",
+       "ipa": "mas"
+      },
+      {
+       "id": "v.6",
+       "es": "ya no",
+       "lv": "nu mai",
+       "ipa": "ia no"
+      },
+      {
+       "id": "v.7",
+       "es": "cerrar",
+       "lv": "a închide",
+       "ipa": "theRRAR"
+      },
+      {
+       "id": "v.8",
+       "es": "cierro",
+       "lv": "eu închid",
+       "ipa": "THIErro"
+      },
+      {
+       "id": "v.9",
+       "es": "tranquilamente",
+       "lv": "liniștit",
+       "ipa": "trankilaMENte"
+      },
+      {
+       "id": "v.10",
+       "es": "este, esta",
+       "lv": "acest, această",
+       "ipa": "ESte, ESta"
+      },
+      {
+       "id": "v.11",
+       "es": "aquel, aquella",
+       "lv": "acel, acea (mai departe)",
+       "ipa": "aKEL, aKEia"
+      },
+      {
+       "id": "v.12",
+       "es": "la carta",
+       "lv": "scrisoare",
+       "ipa": "la KARta"
+      },
+      {
+       "id": "v.13",
+       "es": "las cartas",
+       "lv": "scrisori",
+       "ipa": "las KARtas"
+      },
+      {
+       "id": "v.14",
+       "es": "largo",
+       "lv": "lung",
+       "ipa": "LARgo"
+      },
+      {
+       "id": "v.15",
+       "es": "corto",
+       "lv": "scurt",
+       "ipa": "KORto"
+      },
+      {
+       "id": "v.16",
+       "es": "limpio",
+       "lv": "curat",
+       "ipa": "LIMpio"
+      },
+      {
+       "id": "v.17",
+       "es": "sucio",
+       "lv": "murdar",
+       "ipa": "SUthio"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatică",
+   "groups": [
+    {
+     "title": "Pronumele demonstrative",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "*este* (acest) arată ceva aflat aproape, *aquel* (acel) — ceva aflat mai departe. Ele se acordă cu substantivul în gen și număr. Există și *ese* (acela) — pentru ceva aflat aproape de ascultător."
+      },
+      {
+       "id": "g1.2",
+       "es": "este, esta, estos, estas",
+       "lv": "acest, această, acești, aceste"
+      },
+      {
+       "id": "g1.3",
+       "es": "aquel, aquella, aquellos, aquellas",
+       "lv": "acel, acea, acei, acele"
+      }
+     ]
+    },
+    {
+     "title": "Singular",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "este lápiz",
+       "lv": "acest creion"
+      },
+      {
+       "id": "g2.2",
+       "es": "aquella goma de borrar",
+       "lv": "acea radieră"
+      },
+      {
+       "id": "g2.3",
+       "es": "este cuaderno",
+       "lv": "acest caiet"
+      },
+      {
+       "id": "g2.4",
+       "lv": "În spaniolă, complementul direct are aceleași forme: *Cojo este lápiz.*"
+      }
+     ],
+     "id": "g-vsk"
+    },
+    {
+     "title": "Plural",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "estos lápices",
+       "lv": "aceste creioane"
+      },
+      {
+       "id": "g3.2",
+       "es": "aquellas gomas de borrar",
+       "lv": "acele radiere"
+      },
+      {
+       "id": "g3.3",
+       "es": "estos cuadernos",
+       "lv": "aceste caiete"
+      }
+     ]
+    },
+    {
+     "title": "Fără articol",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Dacă înaintea substantivului stă un demonstrativ sau un numeral, articolul nu se folosește. Excepție: după *todos*, *todas* se folosește articolul."
+      },
+      {
+       "id": "g4.2",
+       "es": "muchos cuadernos, varios niños, algunos libros",
+       "lv": "multe caiete, mai mulți copii, câteva cărți"
+      },
+      {
+       "id": "g4.3",
+       "es": "este alumno, aquella alumna, esta ventana, aquellos cuchillos",
+       "lv": "acest elev, acea elevă, această fereastră, acele cuțite"
+      },
+      {
+       "id": "g4.4",
+       "es": "todos los lápices",
+       "lv": "toate creioanele"
+      }
+     ]
+    },
+    {
+     "title": "*cerrar* — a închide",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "În silaba accentuată, e devine ie, la fel ca la *sentarse*."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo cierro",
+       "lv": "eu închid"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú cierras",
+       "lv": "tu închizi"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella cierra",
+       "lv": "el / ea închide"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros cerramos",
+       "lv": "noi închidem"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros cerráis",
+       "lv": "voi închideți"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas cierran",
+       "lv": "ei / ele închid"
+      }
+     ],
+     "id": "g-cerrar"
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Exercițiu",
+   "intro": "Transformă propoziția: 1) el, 2) noi, 3) substantivul la plural.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "Cojo un cuaderno. → Coge un cuaderno. → Cogemos un cuaderno. → Cojo cuadernos.",
+       "lv": "eu → el → noi → substantivul la plural"
+      },
+      {
+       "id": "u.2",
+       "es": "Abro el cuaderno. → Abre el cuaderno. → Abrimos el cuaderno. → Abro los cuadernos.",
+       "lv": "eu → el → noi → substantivul la plural"
+      },
+      {
+       "id": "u.3",
+       "es": "Cojo también un lápiz. → Coge también un lápiz. → Cogemos también un lápiz. → Cojo también lápices.",
+       "lv": "eu → el → noi → substantivul la plural"
+      },
+      {
+       "id": "u.4",
+       "es": "Le saco punta al lápiz. → Le saca punta al lápiz. → Le sacamos punta al lápiz. → Les saco punta a los lápices.",
+       "lv": "eu → el → noi → substantivul la plural"
+      },
+      {
+       "id": "u.5",
+       "es": "Me siento y escribo despacio. → Se sienta y escribe despacio. → Nos sentamos y escribimos despacio. → Me siento y escribo despacio.",
+       "lv": "eu → el → noi → substantivul la plural"
+      },
+      {
+       "id": "u.6",
+       "es": "Escribo rápido. → Escribe rápido. → Escribimos rápido. → Escribo rápido.",
+       "lv": "eu → el → noi → substantivul la plural"
+      },
+      {
+       "id": "u.7",
+       "es": "Cierro el cuaderno. → Cierra el cuaderno. → Cerramos el cuaderno. → Cierro los cuadernos.",
+       "lv": "eu → el → noi → substantivul la plural"
+      },
+      {
+       "id": "u.8",
+       "es": "Dejo el lápiz. → Deja el lápiz. → Dejamos el lápiz. → Dejo los lápices.",
+       "lv": "eu → el → noi → substantivul la plural"
+      },
+      {
+       "id": "u.9",
+       "es": "Estoy sentado tranquilamente. → Está sentado tranquilamente. → Estamos sentados tranquilamente. → Estoy sentado tranquilamente.",
+       "lv": "eu → el → noi → substantivul la plural"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Tradu",
+   "intro": "Spune în spaniolă. Apoi vezi răspunsul pe cartonaș.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Fata se așază și scrie o scrisoare.",
+       "es": "La niña se sienta y escribe una carta."
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Scrisoarea este scurtă?",
+       "es": "¿Es corta la carta?",
+       "also": [
+        "¿La carta es corta?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Nu, scrisoarea nu este scurtă, este lungă.",
+       "es": "No, la carta no es corta, es larga."
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Ce faceți?",
+       "es": "¿Qué hacéis?",
+       "also": [
+        "¿Qué hacen ustedes?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Stăm jos și citim.",
+       "es": "Estamos sentados y leemos."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Pablo, așază-te și citește!",
+       "es": "Pablo, ¡siéntate y lee!"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Domnule profesor, așezați-vă și citiți!",
+       "es": "Señor profesor, ¡siéntese y lea!"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Cum scriu copiii?",
+       "es": "¿Cómo escriben los niños?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Scriu repede sau încet?",
+       "es": "¿Escriben rápido o despacio?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Scriu foarte încet.",
+       "es": "Escriben muy despacio."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Cum este această farfurie?",
+       "es": "¿Cómo está este plato?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Această farfurie nu este curată, este murdară.",
+       "es": "Este plato no está limpio, está sucio."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Scrisorile sunt lungi sau scurte?",
+       "es": "¿Las cartas son largas o cortas?",
+       "also": [
+        "¿Son largas o cortas las cartas?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Ana, ascute acest creion!",
+       "es": "Ana, ¡sácale punta a este lápiz!"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Domnule profesor, vă rog, ascuțiți acest creion!",
+       "es": "Señor profesor, ¡sáquele punta a este lápiz, por favor!"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Pune jos creionul acela!",
+       "es": "¡Deja aquel lápiz!"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Închide fereastra!",
+       "es": "¡Cierra la ventana!"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Ce face fata în sfârșit?",
+       "es": "¿Qué hace la niña por fin?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Ea închide fereastra și iese afară.",
+       "es": "Cierra la ventana y sale.",
+       "also": [
+        "Ella cierra la ventana y sale."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

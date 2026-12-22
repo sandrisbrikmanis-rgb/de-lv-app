@@ -1,0 +1,545 @@
+{
+ "id": "lesson3",
+ "title": "Lecția 3",
+ "subtitle": "Dialoguri, cuvinte, pronunție, gramatică și traducere",
+ "intro": "A treia lecție: dialoguri, cuvinte, pronunție, gramatică și traducere.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialoguri / propoziții",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Quién hace cuentas y dibuja? Nosotros hacemos cuentas y dibujamos.",
+       "lv": "Cine socotește și desenează? Noi socotim și desenăm."
+      },
+      {
+       "id": "d.2",
+       "es": "¿Quién viene? Pablo y Ana vienen.",
+       "lv": "Cine vine? Pablo și Ana vin."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Qué hay aquí? Aquí hay una mesa.",
+       "lv": "Ce este aici? Aici este o masă."
+      },
+      {
+       "id": "d.4",
+       "es": "¿Qué hay allí? Allí hay un banco.",
+       "lv": "Ce este acolo? Acolo este o bancă."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Qué hay aquí? Aquí hay un libro.",
+       "lv": "Ce se află aici? Aici se află o carte."
+      },
+      {
+       "id": "d.6",
+       "es": "¿Qué hay allí? Allí hay un cuaderno.",
+       "lv": "Ce se află acolo? Acolo se află un caiet."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Qué cuelga aquí? Aquí cuelga un cuadro.",
+       "lv": "Ce atârnă aici? Aici atârnă un tablou."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Qué cuelga allí? Allí cuelga una pizarra.",
+       "lv": "Ce atârnă acolo? Acolo atârnă o tablă."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Cómo es el libro? El libro es grueso.",
+       "lv": "Cum este cartea? Cartea este groasă."
+      },
+      {
+       "id": "d.10",
+       "es": "¿Cómo es el cuaderno? El cuaderno es fino.",
+       "lv": "Cum este caietul? Caietul este subțire."
+      },
+      {
+       "id": "d.11",
+       "es": "¿Cómo es el banco? El banco es bajo.",
+       "lv": "Cum este banca? Banca este joasă."
+      },
+      {
+       "id": "d.12",
+       "es": "¿Cómo es la mesa? La mesa es alta.",
+       "lv": "Cum este masa? Masa este înaltă."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Cuvinte",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "quién",
+       "lv": "cine (despre oameni)",
+       "ipa": "kien"
+      },
+      {
+       "id": "v.2",
+       "es": "qué",
+       "lv": "ce (despre lucruri)",
+       "ipa": "ke"
+      },
+      {
+       "id": "v.3",
+       "es": "aquí",
+       "lv": "aici",
+       "ipa": "aKI"
+      },
+      {
+       "id": "v.4",
+       "es": "allí",
+       "lv": "acolo",
+       "ipa": "a-II"
+      },
+      {
+       "id": "v.5",
+       "es": "la mesa",
+       "lv": "masă",
+       "ipa": "la MEsa"
+      },
+      {
+       "id": "v.6",
+       "es": "una mesa",
+       "lv": "masă",
+       "ipa": "Una MEsa"
+      },
+      {
+       "id": "v.7",
+       "es": "el banco",
+       "lv": "bancă",
+       "ipa": "el BANko"
+      },
+      {
+       "id": "v.8",
+       "es": "un banco",
+       "lv": "bancă",
+       "ipa": "un BANko"
+      },
+      {
+       "id": "v.9",
+       "es": "hay",
+       "lv": "este, sunt, se află",
+       "ipa": "ai"
+      },
+      {
+       "id": "v.10",
+       "es": "¿hay un libro aquí?",
+       "lv": "este / se află aici o carte?",
+       "ipa": "ai un LIbro aKI"
+      },
+      {
+       "id": "v.11",
+       "es": "el libro",
+       "lv": "carte",
+       "ipa": "el LIbro"
+      },
+      {
+       "id": "v.12",
+       "es": "un libro",
+       "lv": "carte",
+       "ipa": "un LIbro"
+      },
+      {
+       "id": "v.13",
+       "es": "colgar",
+       "lv": "a atârna",
+       "ipa": "kolGAR"
+      },
+      {
+       "id": "v.14",
+       "es": "cuelga",
+       "lv": "atârnă",
+       "ipa": "KUELga"
+      },
+      {
+       "id": "v.15",
+       "es": "el cuadro",
+       "lv": "tablou",
+       "ipa": "el KUAdro"
+      },
+      {
+       "id": "v.16",
+       "es": "un cuadro",
+       "lv": "tablou",
+       "ipa": "un KUAdro"
+      },
+      {
+       "id": "v.17",
+       "es": "la pizarra",
+       "lv": "tablă",
+       "ipa": "la piTHArra"
+      },
+      {
+       "id": "v.18",
+       "es": "una pizarra",
+       "lv": "tablă",
+       "ipa": "Una piTHArra"
+      },
+      {
+       "id": "v.19",
+       "es": "¿cómo es?",
+       "lv": "cum este?",
+       "ipa": "KOmo es"
+      },
+      {
+       "id": "v.20",
+       "es": "es",
+       "lv": "ir",
+       "ipa": "es"
+      },
+      {
+       "id": "v.21",
+       "es": "grueso",
+       "lv": "gros",
+       "ipa": "GRUEso"
+      },
+      {
+       "id": "v.22",
+       "es": "el cuaderno",
+       "lv": "caiet",
+       "ipa": "el kuaDERno"
+      },
+      {
+       "id": "v.23",
+       "es": "un cuaderno",
+       "lv": "caiet",
+       "ipa": "un kuaDERno"
+      },
+      {
+       "id": "v.24",
+       "es": "fino",
+       "lv": "subțire",
+       "ipa": "FIno"
+      },
+      {
+       "id": "v.25",
+       "es": "bajo",
+       "lv": "jos, scund",
+       "ipa": "BAho"
+      },
+      {
+       "id": "v.26",
+       "es": "alto",
+       "lv": "înalt",
+       "ipa": "ALto"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronunție",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Litera h nu se pronunță, iar ay se pronunță ai: *hay* (ai)."
+      },
+      {
+       "id": "i.2",
+       "lv": "ue și ua se pronunță repede, într-o singură silabă: *grueso* (GRUEso), *cuelga* (KUELga), *cuadro* (KUAdro)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Literele rr se pronunță cu mai multe vibrații ale limbii. În Spania, litera z se pronunță ca th din cuvântul englezesc „think”: *pizarra* (piTHArra)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Litera j se pronunță ca h din „hrană”: *bajo* (BAho)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatică",
+   "groups": [
+    {
+     "title": "1. Subiectul",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Subiectul răspunde la întrebarea *¿quién?* sau *¿qué?*. Cu *quién* întrebăm despre oameni, cu *qué* — despre lucruri."
+      },
+      {
+       "id": "g1.2",
+       "es": "¿Quién canta? — Ella canta.",
+       "lv": "Cine cântă? — Ea cântă."
+      },
+      {
+       "id": "g1.3",
+       "es": "¿Qué hay aquí? — Aquí hay un libro.",
+       "lv": "Ce se află aici? — Aici se află o carte."
+      }
+     ]
+    },
+    {
+     "title": "2. Articolele",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "În spaniolă substantivul are două genuri: masculin și feminin; genul neutru nu există. Articolul stă de obicei înaintea substantivului, pe când în română articolul hotărât se adaugă la sfârșit (masă — masa). Genul coincide adesea cu cel din română, dar nu întotdeauna: *la mesa* — masa, *el banco* — banca."
+      },
+      {
+       "id": "g2.2",
+       "es": "el libro — los libros",
+       "lv": "articol hotărât, masculin"
+      },
+      {
+       "id": "g2.3",
+       "es": "la mesa — las mesas",
+       "lv": "articol hotărât, feminin"
+      },
+      {
+       "id": "g2.4",
+       "es": "un libro — unos libros",
+       "lv": "articol nehotărât, masculin: o carte — niște cărți"
+      },
+      {
+       "id": "g2.5",
+       "es": "una mesa — unas mesas",
+       "lv": "articol nehotărât, feminin: o masă — niște mese"
+      },
+      {
+       "id": "g2.6",
+       "lv": "Mai multe despre articole — pe pagina de gramatică „Articolele”."
+      }
+     ]
+    },
+    {
+     "title": "3. Numele proprii",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Înaintea numelor proprii nu se folosește articolul."
+      },
+      {
+       "id": "g3.2",
+       "es": "Luis juega, pero María canta.",
+       "lv": "Luis se joacă, dar María cântă."
+      }
+     ]
+    },
+    {
+     "title": "4. Locul verbului",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "În propoziția enunțiativă, de obicei primul este subiectul, apoi verbul. Dacă propoziția începe cu *aquí* sau *allí*, verbul urmează adesea imediat după acestea."
+      },
+      {
+       "id": "g4.2",
+       "es": "Aquí cuelga un cuadro.",
+       "lv": "Aici atârnă un tablou."
+      },
+      {
+       "id": "g4.3",
+       "es": "El cuadro cuelga aquí.",
+       "lv": "Tabloul atârnă aici."
+      }
+     ]
+    },
+    {
+     "title": "5. a sta / a se afla / a atârna",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "În germană se spune dacă un obiect stă în picioare, stă culcat sau atârnă. În spaniolă se spune de obicei simplu *hay* — este, se află."
+      },
+      {
+       "id": "g5.2",
+       "es": "Aquí hay una mesa.",
+       "lv": "Aici este o masă."
+      },
+      {
+       "id": "g5.3",
+       "es": "Aquí hay un libro.",
+       "lv": "Aici se află o carte."
+      },
+      {
+       "id": "g5.4",
+       "lv": "Dacă obiectul atârnă, se poate spune *cuelga*."
+      },
+      {
+       "id": "g5.5",
+       "es": "Allí cuelga una pizarra.",
+       "lv": "Acolo atârnă o tablă."
+      },
+      {
+       "id": "g5.6",
+       "lv": "După *hay* se folosește de obicei *un* sau *una*, nu *el* sau *la*. Forma *hay* nu se schimbă nici la plural: *hay dos libros*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Tradu",
+   "intro": "Spune în spaniolă. Apoi vezi răspunsul pe cartonaș.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Socotești?",
+       "es": "¿Haces cuentas?",
+       "also": [
+        "¿Tú haces cuentas?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Nu, nu socotesc, desenez.",
+       "es": "No, no hago cuentas, dibujo."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Ce este acolo?",
+       "es": "¿Qué hay allí?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Acolo este o masă.",
+       "es": "Allí hay una mesa."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Ce se află aici?",
+       "es": "¿Qué hay aquí?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Aici se află o carte.",
+       "es": "Aquí hay un libro."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Cartea este subțire?",
+       "es": "¿Es fino el libro?",
+       "also": [
+        "¿El libro es fino?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Nu, cartea este groasă.",
+       "es": "No, el libro es grueso."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Ce este subțire?",
+       "es": "¿Qué es fino?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Caietul este subțire.",
+       "es": "El cuaderno es fino."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Cum este banca?",
+       "es": "¿Cómo es el banco?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Banca este joasă.",
+       "es": "El banco es bajo."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Cum este masa?",
+       "es": "¿Cómo es la mesa?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Masa este înaltă.",
+       "es": "La mesa es alta."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Este / se află acolo un caiet?",
+       "es": "¿Hay un cuaderno allí?",
+       "also": [
+        "¿Allí hay un cuaderno?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Da, acolo se află un caiet.",
+       "es": "Sí, allí hay un cuaderno."
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Pablo vine?",
+       "es": "¿Viene Pablo?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Nu, Pablo nu vine, el stă în picioare.",
+       "es": "No, Pablo no viene, está de pie."
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Ce atârnă aici?",
+       "es": "¿Qué cuelga aquí?"
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Aici atârnă un tablou.",
+       "es": "Aquí cuelga un cuadro."
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Ce atârnă acolo?",
+       "es": "¿Qué cuelga allí?"
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Acolo atârnă o tablă.",
+       "es": "Allí cuelga una pizarra."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,875 @@
+{
+ "id": "lesson20",
+ "title": "Lecția 20",
+ "subtitle": "la casa, etajele, de (din ce), al / del",
+ "intro": "A douăzecea lecție: casa, etajele, numeralele ordinale, materialul cu de și cuvintele care exprimă timpul.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Text / Lectură",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Esta casa es alta.",
+       "lv": "Această casă este înaltă."
+      },
+      {
+       "id": "d.2",
+       "es": "Tiene tres plantas.",
+       "lv": "Ea are trei etaje."
+      },
+      {
+       "id": "d.3",
+       "es": "En los muros hay ventanas y puertas.",
+       "lv": "În ziduri sunt ferestre și uși."
+      },
+      {
+       "id": "d.4",
+       "es": "Los muros son de piedra.",
+       "lv": "Zidurile sunt din piatră."
+      },
+      {
+       "id": "d.5",
+       "es": "Las paredes y las puertas son de madera.",
+       "lv": "Pereții și ușile sunt din lemn."
+      },
+      {
+       "id": "d.6",
+       "es": "Las ventanas son de vidrio.",
+       "lv": "Ferestrele sunt din sticlă."
+      },
+      {
+       "id": "d.7",
+       "es": "En la casa hay diez pisos.",
+       "lv": "În casă sunt zece apartamente."
+      },
+      {
+       "id": "d.8",
+       "es": "Cada piso tiene tres habitaciones, un recibidor y una cocina.",
+       "lv": "Fiecare apartament are trei camere, un hol și o bucătărie."
+      },
+      {
+       "id": "d.9",
+       "es": "Debajo del tejado está el desván.",
+       "lv": "Sub acoperiș este podul."
+      },
+      {
+       "id": "d.10",
+       "es": "Debajo de la casa está el sótano.",
+       "lv": "Sub casă este pivnița."
+      },
+      {
+       "id": "d.11",
+       "es": "Sobre el tejado hay tres chimeneas.",
+       "lv": "Pe acoperiș sunt trei coșuri de fum."
+      },
+      {
+       "id": "d.12",
+       "es": "El deshollinador sube al tejado y limpia las chimeneas.",
+       "lv": "Coșarul urcă pe acoperiș și curăță coșurile de fum."
+      },
+      {
+       "id": "d.13",
+       "es": "La ciudad tiene muchas casas.",
+       "lv": "Orașul are multe case."
+      },
+      {
+       "id": "d.14",
+       "es": "En las casas hay muchos pisos.",
+       "lv": "În case sunt multe apartamente."
+      },
+      {
+       "id": "d.15",
+       "es": "En los pisos viven muchas personas.",
+       "lv": "În apartamente locuiesc mulți oameni."
+      },
+      {
+       "id": "d.16",
+       "es": "Todas las personas trabajan.",
+       "lv": "Toți oamenii lucrează."
+      },
+      {
+       "id": "d.17",
+       "es": "Todas las personas tienen que trabajar.",
+       "lv": "Toți oamenii trebuie să lucreze."
+      },
+      {
+       "id": "d.18",
+       "es": "Vivimos en la cuarta planta.",
+       "lv": "Locuim la etajul al patrulea."
+      },
+      {
+       "id": "d.19",
+       "es": "Tengo que subir la leña a la cuarta planta.",
+       "lv": "Trebuie să duc lemnele la etajul al patrulea."
+      },
+      {
+       "id": "d.20",
+       "es": "Llevo la leña a la cocina.",
+       "lv": "Duc lemnele în bucătărie."
+      },
+      {
+       "id": "d.21",
+       "es": "Meto la leña en la estufa.",
+       "lv": "Bag lemnele în sobă."
+      },
+      {
+       "id": "d.22",
+       "es": "Enciendo la leña.",
+       "lv": "Aprind lemnele."
+      },
+      {
+       "id": "d.23",
+       "es": "Pronto la leña arde con una llama clara y brillante.",
+       "lv": "Curând lemnele ard cu o flacără luminoasă și strălucitoare."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Cuvinte",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "la casa",
+       "lv": "casă",
+       "ipa": "la KAsa"
+      },
+      {
+       "id": "v.2",
+       "es": "la planta",
+       "lv": "etaj",
+       "ipa": "la PLANta"
+      },
+      {
+       "id": "v.3",
+       "es": "el muro",
+       "lv": "zid",
+       "ipa": "el MUro"
+      },
+      {
+       "id": "v.4",
+       "es": "la piedra",
+       "lv": "piatră",
+       "ipa": "la PIEdra"
+      },
+      {
+       "id": "v.5",
+       "es": "la madera",
+       "lv": "lemn (material)",
+       "ipa": "la maDEra"
+      },
+      {
+       "id": "v.6",
+       "es": "la leña",
+       "lv": "lemne de foc",
+       "ipa": "la LEnia"
+      },
+      {
+       "id": "v.7",
+       "es": "el vidrio",
+       "lv": "sticlă",
+       "ipa": "el BIdrio"
+      },
+      {
+       "id": "v.8",
+       "es": "de vidrio",
+       "lv": "din sticlă",
+       "ipa": "de BIdrio"
+      },
+      {
+       "id": "v.9",
+       "es": "el piso",
+       "lv": "apartament",
+       "ipa": "el PIso"
+      },
+      {
+       "id": "v.10",
+       "es": "el recibidor",
+       "lv": "hol",
+       "ipa": "el rrethibiDOR"
+      },
+      {
+       "id": "v.11",
+       "es": "la cocina",
+       "lv": "bucătărie",
+       "ipa": "la koTHIna"
+      },
+      {
+       "id": "v.12",
+       "es": "el tejado",
+       "lv": "acoperiș",
+       "ipa": "el teHAdo"
+      },
+      {
+       "id": "v.13",
+       "es": "el desván",
+       "lv": "pod (sub acoperiș)",
+       "ipa": "el desBAN"
+      },
+      {
+       "id": "v.14",
+       "es": "el sótano",
+       "lv": "pivniță",
+       "ipa": "el SOtano"
+      },
+      {
+       "id": "v.15",
+       "es": "la chimenea",
+       "lv": "coș de fum",
+       "ipa": "la cimeNEa"
+      },
+      {
+       "id": "v.16",
+       "es": "el deshollinador",
+       "lv": "coșar",
+       "ipa": "el deso-iinaDOR"
+      },
+      {
+       "id": "v.17",
+       "es": "la ciudad",
+       "lv": "oraș",
+       "ipa": "la thiuDAD"
+      },
+      {
+       "id": "v.18",
+       "es": "vivir",
+       "lv": "a locui, a trăi",
+       "ipa": "biBIR"
+      },
+      {
+       "id": "v.19",
+       "es": "llevar",
+       "lv": "a duce",
+       "ipa": "ieBAR"
+      },
+      {
+       "id": "v.20",
+       "es": "subir",
+       "lv": "a duce sus, a urca",
+       "ipa": "suBIR"
+      },
+      {
+       "id": "v.21",
+       "es": "meter",
+       "lv": "a pune înăuntru, a băga",
+       "ipa": "meTER"
+      },
+      {
+       "id": "v.22",
+       "es": "la estufa",
+       "lv": "sobă",
+       "ipa": "la esTUfa"
+      },
+      {
+       "id": "v.23",
+       "es": "encender",
+       "lv": "a aprinde",
+       "ipa": "enthenDER"
+      },
+      {
+       "id": "v.24",
+       "es": "pronto",
+       "lv": "curând",
+       "ipa": "PRONto"
+      },
+      {
+       "id": "v.25",
+       "es": "arder",
+       "lv": "a arde",
+       "ipa": "arDER"
+      },
+      {
+       "id": "v.26",
+       "es": "la llama",
+       "lv": "flacără",
+       "ipa": "la IAma"
+      },
+      {
+       "id": "v.27",
+       "es": "claro",
+       "lv": "luminos",
+       "ipa": "KLAro"
+      },
+      {
+       "id": "v.28",
+       "es": "brillante",
+       "lv": "strălucitor",
+       "ipa": "bri-IANte"
+      },
+      {
+       "id": "v.29",
+       "es": "la puerta",
+       "lv": "ușă",
+       "ipa": "la PUERta"
+      },
+      {
+       "id": "v.30",
+       "es": "la ventana",
+       "lv": "fereastră",
+       "ipa": "la benTAna"
+      },
+      {
+       "id": "v.31",
+       "es": "la persona",
+       "lv": "om",
+       "ipa": "la perSOna"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatică",
+   "groups": [
+    {
+     "title": "Etajul și apartamentul",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "În Spania, etajul se numește *la planta*, iar apartamentul — *el piso*. În Mexic, etajul se numește *el piso*, iar apartamentul — *el departamento*."
+      },
+      {
+       "id": "g1.2",
+       "es": "Vivimos en la cuarta planta.",
+       "lv": "Locuim la etajul al patrulea."
+      },
+      {
+       "id": "g1.3",
+       "es": "El piso tiene tres habitaciones.",
+       "lv": "Apartamentul are trei camere."
+      }
+     ],
+     "id": "g-stavs"
+    },
+    {
+     "title": "Numeralele ordinale",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Numeralul ordinal se acordă cu substantivul în gen: *el cuarto piso*, *la cuarta planta*. *primero* și *tercero* pierd -o înaintea unui substantiv masculin: *el primer piso*, *el tercer piso*."
+      },
+      {
+       "id": "g2.2",
+       "es": "primero, primera",
+       "lv": "primul, prima"
+      },
+      {
+       "id": "g2.3",
+       "es": "segundo, segunda",
+       "lv": "al doilea, a doua"
+      },
+      {
+       "id": "g2.4",
+       "es": "tercero, tercera",
+       "lv": "al treilea, a treia"
+      },
+      {
+       "id": "g2.5",
+       "es": "cuarto, cuarta",
+       "lv": "al patrulea, a patra"
+      },
+      {
+       "id": "g2.6",
+       "es": "quinto, quinta",
+       "lv": "al cincilea, a cincea"
+      }
+     ],
+     "id": "g-karta"
+    },
+    {
+     "title": "Din ce? — *de* + material",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Materialul din care este făcut ceva se numește cu *de*, fără articol: *¿De qué son los muros?* — Din ce sunt zidurile?"
+      },
+      {
+       "id": "g3.2",
+       "es": "Los muros son de piedra.",
+       "lv": "Zidurile sunt din piatră."
+      },
+      {
+       "id": "g3.3",
+       "es": "Las puertas son de madera.",
+       "lv": "Ușile sunt din lemn."
+      },
+      {
+       "id": "g3.4",
+       "es": "Las ventanas son de vidrio.",
+       "lv": "Ferestrele sunt din sticlă."
+      }
+     ],
+     "id": "g-de"
+    },
+    {
+     "title": "Când? — cuvinte care exprimă timpul",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "În spaniolă „când?” se spune *¿cuándo?*. Cuvinte des folosite care exprimă timpul:"
+      },
+      {
+       "id": "g4.2",
+       "es": "de día",
+       "lv": "ziua"
+      },
+      {
+       "id": "g4.3",
+       "es": "de noche",
+       "lv": "noaptea"
+      },
+      {
+       "id": "g4.4",
+       "es": "en verano",
+       "lv": "vara"
+      },
+      {
+       "id": "g4.5",
+       "es": "en enero",
+       "lv": "în ianuarie"
+      },
+      {
+       "id": "g4.6",
+       "es": "hace tres días",
+       "lv": "acum trei zile"
+      }
+     ],
+     "id": "g-kad"
+    },
+    {
+     "title": "Prepoziție + articol",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "În spaniolă doar două prepoziții se contopesc cu articolul: *a* + *el* = *al*, *de* + *el* = *del*. Celelalte rămân separate."
+      },
+      {
+       "id": "g5.2",
+       "es": "a el tejado → al tejado",
+       "lv": "pe acoperiș (încotro?)"
+      },
+      {
+       "id": "g5.3",
+       "es": "debajo de el tejado → debajo del tejado",
+       "lv": "sub acoperiș"
+      },
+      {
+       "id": "g5.4",
+       "es": "a la cocina, de la casa",
+       "lv": "în bucătărie, din casă"
+      },
+      {
+       "id": "g5.5",
+       "es": "en el piso",
+       "lv": "în apartament (en nu se contopește)"
+      }
+     ],
+     "id": "g-al"
+    },
+    {
+     "title": "Substantiv + *de* + substantiv",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Unde germana are cuvinte compuse, spaniola folosește adesea *de*, ca și româna: casă de piatră. Genul este dat de primul cuvânt (lecția 11). Unele sunt un singur cuvânt."
+      },
+      {
+       "id": "g6.2",
+       "es": "la puerta de la casa",
+       "lv": "ușa casei"
+      },
+      {
+       "id": "g6.3",
+       "es": "la casa de piedra",
+       "lv": "casă de piatră"
+      },
+      {
+       "id": "g6.4",
+       "es": "el deshollinador",
+       "lv": "coșar"
+      },
+      {
+       "id": "g6.5",
+       "es": "la abuela",
+       "lv": "bunică"
+      }
+     ],
+     "id": "g-salikt"
+    },
+    {
+     "title": "*encender* — a aprinde",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "În silaba accentuată, e devine ie (ca la *querer*, *cerrar*)."
+      },
+      {
+       "id": "g7.1",
+       "es": "yo enciendo",
+       "lv": "eu aprind"
+      },
+      {
+       "id": "g7.2",
+       "es": "tú enciendes",
+       "lv": "tu aprinzi"
+      },
+      {
+       "id": "g7.3",
+       "es": "él / ella enciende",
+       "lv": "el / ea aprinde"
+      },
+      {
+       "id": "g7.4",
+       "es": "nosotros encendemos",
+       "lv": "noi aprindem"
+      },
+      {
+       "id": "g7.5",
+       "es": "vosotros encendéis",
+       "lv": "voi aprindeți"
+      },
+      {
+       "id": "g7.6",
+       "es": "ellos / ellas encienden",
+       "lv": "ei / ele aprind"
+      }
+     ],
+     "id": "g-encender"
+    },
+    {
+     "title": "*llevar* și *subir*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "*llevar* — a duce (undeva), *subir* — a duce sus sau a urca. Se conjugă ca *cantar* și, respectiv, ca *vivir*."
+      },
+      {
+       "id": "g8.2",
+       "es": "Subo la leña a la cuarta planta.",
+       "lv": "Duc lemnele sus, la etajul al patrulea."
+      },
+      {
+       "id": "g8.3",
+       "es": "El deshollinador sube al tejado.",
+       "lv": "Coșarul urcă pe acoperiș."
+      }
+     ],
+     "id": "g-subir"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronunție",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Litera h nu se pronunță: *deshollinador* (deso-iinaDOR)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Literele ll se pronunță ca i din „iarnă”: *llama* (IAma), *brillante* (bri-IANte)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Litera v se pronunță b: *vidrio* (BIdrio), *vivir* (biBIR)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Literele ch se pronunță ca c din „cer” sau ci din „ciocan”: *chimenea* (cimeNEa)."
+      },
+      {
+       "id": "i.5",
+       "lv": "În Spania, litera c înainte de e și i se pronunță th: *cocina* (koTHIna), *encender* (enthenDER)."
+      },
+      {
+       "id": "i.6",
+       "lv": "Litera j se pronunță h: *tejado* (teHAdo)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Exercițiu",
+   "intro": "Unde? — *en*, încotro? — *a* (*al*). Ține minte: *de* + *el* = *del*.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "es": "El lobo vive ... el bosque.",
+       "answer": "El lobo vive en el bosque."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "es": "Este hombre vive ... la casa.",
+       "answer": "Este hombre vive en la casa."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "es": "El deshollinador está ... el tejado.",
+       "answer": "El deshollinador está en el tejado."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "es": "El granjero trabaja ... el campo.",
+       "answer": "El granjero trabaja en el campo."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "es": "La granjera trabaja ... el prado.",
+       "answer": "La granjera trabaja en el prado."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "es": "El leñador sierra la madera ... el granero.",
+       "answer": "El leñador sierra la madera en el granero."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "es": "El alumno pone el vaso ... la cómoda.",
+       "answer": "El alumno pone el vaso en la cómoda."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "es": "El cazador va ... bosque.",
+       "answer": "El cazador va al bosque."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "es": "El gato se mete debajo ... banco.",
+       "answer": "El gato se mete debajo del banco."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "es": "La pelota rueda debajo ... armario.",
+       "answer": "La pelota rueda debajo del armario."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "es": "Este hombre cruza ... puente.",
+       "answer": "Este hombre cruza el puente."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "es": "Aquel hombre está debajo ... puente.",
+       "answer": "Aquel hombre está debajo del puente."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "es": "Hay un espejo ... la pared.",
+       "answer": "Hay un espejo en la pared."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "es": "El hermano pone el jarrón delante ... espejo.",
+       "answer": "El hermano pone el jarrón delante del espejo."
+      },
+      {
+       "id": "f.15",
+       "type": "fill",
+       "es": "Al niño le gusta ir ... la calle.",
+       "answer": "Al niño le gusta ir a la calle."
+      },
+      {
+       "id": "f.16",
+       "type": "fill",
+       "es": "Al niño le gusta jugar ... la calle.",
+       "answer": "Al niño le gusta jugar en la calle."
+      },
+      {
+       "id": "f.17",
+       "type": "fill",
+       "es": "Al niño le gusta jugar ... el jardín.",
+       "answer": "Al niño le gusta jugar en el jardín."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Tradu",
+   "intro": "Spune în spaniolă. Apoi vezi răspunsul pe cartonaș.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Ce este înalt?",
+       "es": "¿Qué es alto?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Câte etaje are casa?",
+       "es": "¿Cuántas plantas tiene la casa?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Unde sunt ferestre și uși?",
+       "es": "¿Dónde hay ventanas y puertas?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Din ce sunt zidurile?",
+       "es": "¿De qué son los muros?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Din ce sunt ușile?",
+       "es": "¿De qué son las puertas?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Din ce sunt ferestrele?",
+       "es": "¿De qué son las ventanas?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Unde sunt zece apartamente?",
+       "es": "¿Dónde hay diez pisos?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Ce are fiecare apartament?",
+       "es": "¿Qué tiene cada piso?",
+       "also": [
+        "¿Qué hay en cada piso?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Unde este pivnița?",
+       "es": "¿Dónde está el sótano?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Unde este podul?",
+       "es": "¿Dónde está el desván?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Unde sunt trei coșuri de fum?",
+       "es": "¿Dónde hay tres chimeneas?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Încotro urcă coșarul?",
+       "es": "¿Adónde sube el deshollinador?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Unde stă el?",
+       "es": "¿Dónde está?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Ce face el?",
+       "es": "¿Qué hace?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Ce are orașul?",
+       "es": "¿Qué tiene la ciudad?"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Unde locuiesc mulți oameni?",
+       "es": "¿Dónde hay muchos pisos?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Unde trăiesc mulți oameni?",
+       "es": "¿Dónde viven muchas personas?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Cine lucrează?",
+       "es": "¿Quién trabaja?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Cine trebuie să lucreze?",
+       "es": "¿Quién tiene que trabajar?"
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "La ce etaj locuiești?",
+       "es": "¿En qué planta vives?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Încotro trebuie să duci lemnele?",
+       "es": "¿Adónde tienes que llevar la leña?"
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Încotro bagi lemnele?",
+       "es": "¿Dónde metes la leña?"
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Ce aprinzi?",
+       "es": "¿Qué enciendes?"
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Ce arde cu o flacără luminoasă?",
+       "es": "¿Qué arde con una llama clara?"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

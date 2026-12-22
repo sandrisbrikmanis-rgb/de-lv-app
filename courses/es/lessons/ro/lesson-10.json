@@ -1,0 +1,695 @@
+{
+ "id": "lesson10",
+ "title": "Lecția 10",
+ "subtitle": "ser și estar, poder, sănătatea, vârsta și profesiile",
+ "intro": "A zecea lecție: ser și estar, poder, formele de imperativ, sănătatea, vârsta și profesiile.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialoguri / propoziții",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo estoy sano.",
+       "lv": "Eu sunt sănătos."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú estás sano.",
+       "lv": "Tu ești sănătos."
+      },
+      {
+       "id": "d.3",
+       "es": "Él está sano.",
+       "lv": "El este sănătos."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella está sana.",
+       "lv": "Ea este sănătoasă."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño está sano.",
+       "lv": "Copilul este sănătos."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros estamos sanos.",
+       "lv": "Noi suntem sănătoși."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros estáis sanos.",
+       "lv": "Voi sunteți sănătoși."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos están sanos.",
+       "lv": "Ei sunt sănătoși."
+      },
+      {
+       "id": "d.9",
+       "es": "Yo puedo trabajar.",
+       "lv": "Eu pot lucra."
+      },
+      {
+       "id": "d.10",
+       "es": "Tú puedes trabajar.",
+       "lv": "Tu poți lucra."
+      },
+      {
+       "id": "d.11",
+       "es": "Él puede trabajar.",
+       "lv": "El poate lucra."
+      },
+      {
+       "id": "d.12",
+       "es": "Ella puede trabajar.",
+       "lv": "Ea poate lucra."
+      },
+      {
+       "id": "d.13",
+       "es": "El niño puede trabajar.",
+       "lv": "Copilul poate lucra."
+      },
+      {
+       "id": "d.14",
+       "es": "Nosotros podemos trabajar.",
+       "lv": "Noi putem lucra."
+      },
+      {
+       "id": "d.15",
+       "es": "Vosotros podéis trabajar.",
+       "lv": "Voi puteți lucra."
+      },
+      {
+       "id": "d.16",
+       "es": "Ellos pueden trabajar.",
+       "lv": "Ei pot lucra."
+      },
+      {
+       "id": "d.17",
+       "es": "Óscar, ¡que estés sano!",
+       "lv": "Óscar, fii sănătos!"
+      },
+      {
+       "id": "d.18",
+       "es": "Óscar y Pedro, ¡que estéis sanos!",
+       "lv": "Óscar și Pedro, fiți sănătoși!"
+      },
+      {
+       "id": "d.19",
+       "es": "Señora García, ¡que esté sana!",
+       "lv": "Doamnă García, fiți sănătoasă!"
+      },
+      {
+       "id": "d.20",
+       "es": "Soy un niño.",
+       "lv": "Sunt băiat."
+      },
+      {
+       "id": "d.21",
+       "es": "Eres una niña.",
+       "lv": "Ești fată."
+      },
+      {
+       "id": "d.22",
+       "es": "Él es alumno.",
+       "lv": "El este elev."
+      },
+      {
+       "id": "d.23",
+       "es": "Ella es alumna.",
+       "lv": "Ea este elevă."
+      },
+      {
+       "id": "d.24",
+       "es": "¿Qué es el profesor? El profesor es un hombre.",
+       "lv": "Ce este profesorul? Profesorul este bărbat."
+      },
+      {
+       "id": "d.25",
+       "es": "¿Quién es un hombre? El profesor es un hombre.",
+       "lv": "Cine este bărbat? Profesorul este bărbat."
+      },
+      {
+       "id": "d.26",
+       "es": "¿Qué es la profesora? La profesora es una mujer.",
+       "lv": "Ce este profesoara? Profesoara este femeie."
+      },
+      {
+       "id": "d.27",
+       "es": "¿Quién es una mujer? La profesora es una mujer.",
+       "lv": "Cine este femeie? Profesoara este femeie."
+      },
+      {
+       "id": "d.28",
+       "es": "¿Quién está sano? Yo estoy sano. Nosotros estamos sanos.",
+       "lv": "Cine este sănătos? Eu sunt sănătos. Noi suntem sănătoși."
+      },
+      {
+       "id": "d.29",
+       "es": "¿Está sano el abuelo? No, el abuelo está enfermo. No puede trabajar.",
+       "lv": "Bunicul este sănătos? Nu, bunicul este bolnav. Nu poate lucra."
+      },
+      {
+       "id": "d.30",
+       "es": "La abuela está sana. Puede trabajar.",
+       "lv": "Bunica este sănătoasă. Ea poate lucra."
+      },
+      {
+       "id": "d.31",
+       "es": "Luis y Pedro, ¿estáis sanos? Sí, estamos sanos. Podemos estudiar con aplicación.",
+       "lv": "Luis și Pedro, sunteți sănătoși? Da, suntem sănătoși. Putem învăța cu sârguință."
+      },
+      {
+       "id": "d.32",
+       "es": "Todos los niños están sanos. Pueden estudiar con aplicación.",
+       "lv": "Toți copiii sunt sănătoși. Ei pot învăța cu sârguință."
+      },
+      {
+       "id": "d.33",
+       "es": "Adrián, ¿cuántos años tienes? Tengo diez años.",
+       "lv": "Adrián, câți ani ai? Am zece ani."
+      },
+      {
+       "id": "d.34",
+       "es": "¿Cuántos años tiene Ana? Ana tiene ocho años.",
+       "lv": "Câți ani are Ana? Ana are opt ani."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Cuvinte",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "sano",
+       "lv": "sănătos",
+       "ipa": "SAno"
+      },
+      {
+       "id": "v.2",
+       "es": "estoy sano",
+       "lv": "eu sunt sănătos",
+       "ipa": "esTOI SAno"
+      },
+      {
+       "id": "v.3",
+       "es": "estás",
+       "lv": "tu ești",
+       "ipa": "esTAS"
+      },
+      {
+       "id": "v.4",
+       "es": "estamos",
+       "lv": "noi suntem",
+       "ipa": "esTAmos"
+      },
+      {
+       "id": "v.5",
+       "es": "estáis",
+       "lv": "voi sunteți",
+       "ipa": "esTAIS"
+      },
+      {
+       "id": "v.6",
+       "es": "poder",
+       "lv": "a putea",
+       "ipa": "poDER"
+      },
+      {
+       "id": "v.7",
+       "es": "puedo",
+       "lv": "eu pot",
+       "ipa": "PUEdo"
+      },
+      {
+       "id": "v.8",
+       "es": "puedes",
+       "lv": "tu poți",
+       "ipa": "PUEdes"
+      },
+      {
+       "id": "v.9",
+       "es": "puede",
+       "lv": "el poate",
+       "ipa": "PUEde"
+      },
+      {
+       "id": "v.10",
+       "es": "podemos",
+       "lv": "noi putem",
+       "ipa": "poDEmos"
+      },
+      {
+       "id": "v.11",
+       "es": "podéis",
+       "lv": "voi puteți",
+       "ipa": "poDEIS"
+      },
+      {
+       "id": "v.12",
+       "es": "pueden",
+       "lv": "ei pot",
+       "ipa": "PUEden"
+      },
+      {
+       "id": "v.13",
+       "es": "¡que estés sano!",
+       "lv": "fii sănătos!",
+       "ipa": "ke esTES SAno"
+      },
+      {
+       "id": "v.14",
+       "es": "¡que estéis sanos!",
+       "lv": "fiți sănătoși!",
+       "ipa": "ke esTEIS SAnos"
+      },
+      {
+       "id": "v.15",
+       "es": "¡que esté sano!",
+       "lv": "fiți sănătos! (politicos)",
+       "ipa": "ke esTE SAno"
+      },
+      {
+       "id": "v.16",
+       "es": "el niño",
+       "lv": "băiat; copil",
+       "ipa": "el NInio"
+      },
+      {
+       "id": "v.17",
+       "es": "el hombre",
+       "lv": "bărbat, soț",
+       "ipa": "el OMbre"
+      },
+      {
+       "id": "v.18",
+       "es": "la mujer",
+       "lv": "femeie, soție",
+       "ipa": "la muHER"
+      },
+      {
+       "id": "v.19",
+       "es": "el abuelo",
+       "lv": "bunic",
+       "ipa": "el aBUElo"
+      },
+      {
+       "id": "v.20",
+       "es": "la abuela",
+       "lv": "bunică",
+       "ipa": "la aBUEla"
+      },
+      {
+       "id": "v.21",
+       "es": "enfermo",
+       "lv": "bolnav",
+       "ipa": "enFERmo"
+      },
+      {
+       "id": "v.22",
+       "es": "aplicado",
+       "lv": "harnic",
+       "ipa": "apliKAdo"
+      },
+      {
+       "id": "v.23",
+       "es": "con aplicación",
+       "lv": "cu sârguință",
+       "ipa": "kon aplikaTHION"
+      },
+      {
+       "id": "v.24",
+       "es": "estudiar",
+       "lv": "a învăța",
+       "ipa": "estuDIAR"
+      },
+      {
+       "id": "v.25",
+       "es": "viejo",
+       "lv": "bătrân, vechi",
+       "ipa": "BIEho"
+      },
+      {
+       "id": "v.26",
+       "es": "el año",
+       "lv": "an",
+       "ipa": "el Anio"
+      },
+      {
+       "id": "v.27",
+       "es": "los años",
+       "lv": "ani",
+       "ipa": "los Anios"
+      },
+      {
+       "id": "v.28",
+       "es": "¿cuántos años tienes?",
+       "lv": "câți ani ai?",
+       "ipa": "KUANtos Anios TIEnes"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronunție",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "În spaniolă, o se pronunță întotdeauna curat, ca în „fond”, „foto”, și nu devine niciodată oa, ca în românescul „poate”: *poder* (poDER), *todo* (TOdo)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Vocalele spaniole nu au lungime: toate vocalele sunt scurte, chiar și în silaba accentuată: *sano* (SAno), *año* (Anio)."
+      },
+      {
+       "id": "i.3",
+       "lv": "e se pronunță întotdeauna la fel, nici prea închis, nici prea deschis, și nu se citește niciodată ie, cum citim e în românescul „el”: *enfermo* (enFERmo), *mujer* (muHER)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Diftongul ue se pronunță într-o singură silabă: *puedo* (PUEdo), *abuelo* (aBUElo)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatică",
+   "groups": [
+    {
+     "title": "*ser* și *estar*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Verbului românesc „a fi” îi corespund în spaniolă două verbe. *ser* — ce este cineva sau ceva (persoană, profesie, însușire permanentă): *Soy un niño. Es alumno.* *estar* — cum se simte sau unde se află: *Estoy sano. El abuelo está enfermo.*"
+      }
+     ]
+    },
+    {
+     "title": "*ser* — prezentul",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "yo soy",
+       "lv": "eu sunt"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú eres",
+       "lv": "tu ești"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella es",
+       "lv": "el / ea este"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros somos",
+       "lv": "noi suntem"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros sois",
+       "lv": "voi sunteți"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas son",
+       "lv": "ei / ele sunt"
+      }
+     ],
+     "id": "g-ser"
+    },
+    {
+     "title": "*estar* — prezentul",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "yo estoy",
+       "lv": "eu sunt"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú estás",
+       "lv": "tu ești"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella está",
+       "lv": "el / ea este"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros estamos",
+       "lv": "noi suntem"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros estáis",
+       "lv": "voi sunteți"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas están",
+       "lv": "ei / ele sunt"
+      }
+     ],
+     "id": "g-estar"
+    },
+    {
+     "title": "*ser* — imperativul",
+     "items": [
+      {
+       "id": "g4.1",
+       "es": "¡sé!, ¡sed!, ¡sea!",
+       "lv": "fii!, fiți! (prietenilor), fiți! (politicos)"
+      },
+      {
+       "id": "g4.2",
+       "lv": "Urarea „fii sănătos!” se spune în spaniolă cu *que*: *¡Que estés sano!* Deocamdată învață această formă ca pe o expresie."
+      }
+     ],
+     "id": "g-imp"
+    },
+    {
+     "title": "*poder* — a putea",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "*poder* se conjugă neregulat: în silaba accentuată, o devine ue."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo puedo",
+       "lv": "eu pot"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú puedes",
+       "lv": "tu poți"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella puede",
+       "lv": "el / ea poate"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros podemos",
+       "lv": "noi putem"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros podéis",
+       "lv": "voi puteți"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas pueden",
+       "lv": "ei / ele pot"
+      }
+     ],
+     "id": "g-poder"
+    },
+    {
+     "title": "Vârsta",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "În spaniolă vârsta se exprimă cu *tener* — „a avea”, ca în română: *Tengo diez años.* — Am zece ani. Verbul *tener* se învață complet în lecția 11."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Tradu",
+   "intro": "Spune în spaniolă. Apoi vezi răspunsul pe cartonaș.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Ești sănătos?",
+       "es": "¿Estás sano?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Da, sunt sănătos.",
+       "es": "Sí, estoy sano.",
+       "also": [
+        "Sí, yo estoy sano."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Pablo este sănătos?",
+       "es": "¿Está sano Pablo?",
+       "also": [
+        "¿Pablo está sano?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Nu, Pablo nu este sănătos, este bolnav.",
+       "es": "No, Pablo no está sano, está enfermo."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Poate el să lucreze?",
+       "es": "¿Puede trabajar?",
+       "also": [
+        "¿Puede él trabajar?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Nu, el nu poate lucra.",
+       "es": "No, no puede trabajar."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Bunicul este bătrân?",
+       "es": "¿Es viejo el abuelo?",
+       "also": [
+        "¿El abuelo es viejo?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Da, este foarte bătrân.",
+       "es": "Sí, es muy viejo."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Bunicul și bunica sunt foarte bătrâni.",
+       "es": "El abuelo y la abuela son muy viejos."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Câți ani are Adrián?",
+       "es": "¿Cuántos años tiene Adrián?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Adrián are nouă ani.",
+       "es": "Adrián tiene nueve años."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Cine ești?",
+       "es": "¿Quién eres?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Sunt un bărbat.",
+       "es": "Soy un hombre."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "El este profesor?",
+       "es": "¿Es profesor?",
+       "also": [
+        "¿Él es profesor?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Nu, el este muncitor.",
+       "es": "No, es obrero."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Ce este profesorul?",
+       "es": "¿Qué es el profesor?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Profesorul este un bărbat.",
+       "es": "El profesor es un hombre."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Ce este profesoara?",
+       "es": "¿Qué es la profesora?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Profesoara este o femeie.",
+       "es": "La profesora es una mujer."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Cine poate lucra?",
+       "es": "¿Quién puede trabajar?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Noi toți putem lucra.",
+       "es": "Todos podemos trabajar."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

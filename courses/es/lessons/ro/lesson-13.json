@@ -1,0 +1,909 @@
+{
+ "id": "lesson13",
+ "title": "Lecția 13",
+ "subtitle": "El cuerpo — părțile corpului, gimnastica, cada și pluralul",
+ "intro": "A treisprezecea lecție: corpul, părțile corpului, gimnastica, verbele reflexive și pluralul.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Text / Lectură",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "La persona tiene una cabeza, un cuello, un torso, dos brazos, dos manos, dos piernas y dos pies.",
+       "lv": "Omul are un cap, un gât, un trunchi, două brațe, două mâini, două picioare și două labe ale picioarelor."
+      },
+      {
+       "id": "d.2",
+       "es": "¿Cómo es la cabeza? La cabeza es redonda.",
+       "lv": "Cum este capul? Capul este rotund."
+      },
+      {
+       "id": "d.3",
+       "es": "El cuello es corto.",
+       "lv": "Gâtul este scurt."
+      },
+      {
+       "id": "d.4",
+       "es": "El torso es largo.",
+       "lv": "Trunchiul este lung."
+      },
+      {
+       "id": "d.5",
+       "es": "El brazo también es largo.",
+       "lv": "Și brațul este lung."
+      },
+      {
+       "id": "d.6",
+       "es": "La mano es pequeña.",
+       "lv": "Mâna este mică."
+      },
+      {
+       "id": "d.7",
+       "es": "La pierna es gruesa.",
+       "lv": "Piciorul este gros."
+      },
+      {
+       "id": "d.8",
+       "es": "El pie es fino.",
+       "lv": "Laba piciorului este subțire."
+      },
+      {
+       "id": "d.9",
+       "es": "El pecho está delante, pero la espalda está detrás.",
+       "lv": "Pieptul este în față, dar spatele este în spate."
+      },
+      {
+       "id": "d.10",
+       "es": "Cada mano tiene cinco dedos.",
+       "lv": "Fiecare mână are cinci degete."
+      },
+      {
+       "id": "d.11",
+       "es": "Las dos manos tienen diez dedos.",
+       "lv": "Cele două mâini au zece degete."
+      },
+      {
+       "id": "d.12",
+       "es": "Cada pie tiene cinco dedos.",
+       "lv": "Fiecare labă a piciorului are cinci degete."
+      },
+      {
+       "id": "d.13",
+       "es": "Los dos pies tienen diez dedos.",
+       "lv": "Cele două labe ale picioarelor au zece degete."
+      },
+      {
+       "id": "d.14",
+       "es": "Cada dedo tiene una uña.",
+       "lv": "Fiecare deget are o unghie."
+      },
+      {
+       "id": "d.15",
+       "es": "Me corto y me limpio las uñas a menudo.",
+       "lv": "Îmi tai și îmi curăț des unghiile."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Cuvinte",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "el cuerpo",
+       "lv": "corp",
+       "ipa": "el KUERpo"
+      },
+      {
+       "id": "v.2",
+       "es": "la persona",
+       "lv": "om",
+       "ipa": "la perSOna"
+      },
+      {
+       "id": "v.3",
+       "es": "la cabeza",
+       "lv": "cap",
+       "ipa": "la kaBEtha"
+      },
+      {
+       "id": "v.4",
+       "es": "el cuello",
+       "lv": "gât",
+       "ipa": "el KUEio"
+      },
+      {
+       "id": "v.5",
+       "es": "el torso",
+       "lv": "trunchi",
+       "ipa": "el TORso"
+      },
+      {
+       "id": "v.6",
+       "es": "el brazo",
+       "lv": "braț",
+       "ipa": "el BRAtho"
+      },
+      {
+       "id": "v.7",
+       "es": "la mano, las manos",
+       "lv": "mână, mâini",
+       "ipa": "la MAno, las MAnos"
+      },
+      {
+       "id": "v.8",
+       "es": "la pierna, las piernas",
+       "lv": "picior, picioare",
+       "ipa": "la PIERna, las PIERnas"
+      },
+      {
+       "id": "v.9",
+       "es": "el pie, los pies",
+       "lv": "laba piciorului, labele picioarelor",
+       "ipa": "el pie, los pies"
+      },
+      {
+       "id": "v.10",
+       "es": "redondo",
+       "lv": "rotund",
+       "ipa": "rreDONdo"
+      },
+      {
+       "id": "v.11",
+       "es": "largo",
+       "lv": "lung",
+       "ipa": "LARgo"
+      },
+      {
+       "id": "v.12",
+       "es": "corto",
+       "lv": "scurt",
+       "ipa": "KORto"
+      },
+      {
+       "id": "v.13",
+       "es": "grueso",
+       "lv": "gros",
+       "ipa": "GRUEso"
+      },
+      {
+       "id": "v.14",
+       "es": "fino",
+       "lv": "subțire",
+       "ipa": "FIno"
+      },
+      {
+       "id": "v.15",
+       "es": "el pecho",
+       "lv": "piept",
+       "ipa": "el PEcio"
+      },
+      {
+       "id": "v.16",
+       "es": "delante",
+       "lv": "în fața",
+       "ipa": "deLANte"
+      },
+      {
+       "id": "v.17",
+       "es": "la espalda",
+       "lv": "spate",
+       "ipa": "la esPALda"
+      },
+      {
+       "id": "v.18",
+       "es": "detrás",
+       "lv": "în spate",
+       "ipa": "deTRAS"
+      },
+      {
+       "id": "v.19",
+       "es": "¿dónde?",
+       "lv": "unde?",
+       "ipa": "DONde"
+      },
+      {
+       "id": "v.20",
+       "es": "cada",
+       "lv": "fiecare",
+       "ipa": "KAda"
+      },
+      {
+       "id": "v.21",
+       "es": "el dedo",
+       "lv": "deget",
+       "ipa": "el DEdo"
+      },
+      {
+       "id": "v.22",
+       "es": "el dedo del pie",
+       "lv": "deget de la picior",
+       "ipa": "el DEdo del pie"
+      },
+      {
+       "id": "v.23",
+       "es": "los dos, ambos",
+       "lv": "amândoi",
+       "ipa": "los dos, AMbos"
+      },
+      {
+       "id": "v.24",
+       "es": "la uña, las uñas",
+       "lv": "unghie, unghii",
+       "ipa": "la Unia, las Unias"
+      },
+      {
+       "id": "v.25",
+       "es": "cortar",
+       "lv": "a tăia",
+       "ipa": "korTAR"
+      },
+      {
+       "id": "v.26",
+       "es": "limpiar",
+       "lv": "a curăța",
+       "ipa": "limPIAR"
+      },
+      {
+       "id": "v.27",
+       "es": "hacer gimnasia",
+       "lv": "a face gimnastică",
+       "ipa": "aTHER himNAsia"
+      },
+      {
+       "id": "v.28",
+       "es": "levantar",
+       "lv": "a ridica",
+       "ipa": "lebanTAR"
+      },
+      {
+       "id": "v.29",
+       "es": "dar",
+       "lv": "a da",
+       "ipa": "dar"
+      },
+      {
+       "id": "v.30",
+       "es": "el paso",
+       "lv": "pas",
+       "ipa": "el PAso"
+      },
+      {
+       "id": "v.31",
+       "es": "quedarse",
+       "lv": "a rămâne",
+       "ipa": "keDARse"
+      },
+      {
+       "id": "v.32",
+       "es": "darse la vuelta",
+       "lv": "a se întoarce",
+       "ipa": "DARse la BUELta"
+      },
+      {
+       "id": "v.33",
+       "es": "estirar",
+       "lv": "a întinde",
+       "ipa": "estiRAR"
+      },
+      {
+       "id": "v.34",
+       "es": "bajar",
+       "lv": "a coborî",
+       "ipa": "baHAR"
+      },
+      {
+       "id": "v.35",
+       "es": "girar",
+       "lv": "a întoarce, a roti",
+       "ipa": "hiRAR"
+      },
+      {
+       "id": "v.36",
+       "es": "a la izquierda",
+       "lv": "la stânga",
+       "ipa": "a la ithKIERda"
+      },
+      {
+       "id": "v.37",
+       "es": "a la derecha",
+       "lv": "la dreapta",
+       "ipa": "a la deREcia"
+      },
+      {
+       "id": "v.38",
+       "es": "mantener",
+       "lv": "a ține",
+       "ipa": "manteNER"
+      },
+      {
+       "id": "v.39",
+       "es": "recto",
+       "lv": "drept",
+       "ipa": "RREKto"
+      },
+      {
+       "id": "v.40",
+       "es": "respirar",
+       "lv": "a respira",
+       "ipa": "rrespiRAR"
+      },
+      {
+       "id": "v.41",
+       "es": "hondo",
+       "lv": "adânc",
+       "ipa": "ONdo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronunție",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "În Spania, litera z se pronunță th: *cabeza* (kaBEtha), *brazo* (BRAtho), *izquierda* (ithKIERda)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Litera g înainte de e și i se pronunță h: *gimnasia* (himNAsia), *girar* (hiRAR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Diftongii ue și ie se pronunță într-o singură silabă: *cuello* (KUEio), *pierna* (PIERna), *vuelta* (BUELta)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Litera h nu se pronunță: *hondo* (ONdo), *hacer* (aTHER)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatică",
+   "groups": [
+    {
+     "title": "e → ie și o → ue la prezent",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "La fel ca la *tener*, *poder* și *contar*, la unele verbe vocala din rădăcină se schimbă în silaba accentuată."
+      },
+      {
+       "id": "g1.2",
+       "es": "mantener — mantengo, mantienes, mantiene",
+       "lv": "a ține — eu țin, tu ții, el ține"
+      },
+      {
+       "id": "g1.3",
+       "es": "cerrar — cierro, cierras, cierra",
+       "lv": "a închide — eu închid, tu închizi, el închide"
+      },
+      {
+       "id": "g1.4",
+       "es": "contar — cuento, cuentas, cuenta",
+       "lv": "a număra — eu număr, tu numeri, el numără"
+      }
+     ]
+    },
+    {
+     "title": "Verbul reflexiv: *darse la vuelta* — a se întoarce",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "yo me doy la vuelta",
+       "lv": "eu mă întorc"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú te das la vuelta",
+       "lv": "tu te întorci"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella se da la vuelta",
+       "lv": "el / ea se întoarce"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros nos damos la vuelta",
+       "lv": "noi ne întoarcem"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros os dais la vuelta",
+       "lv": "voi vă întoarceți"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas se dan la vuelta",
+       "lv": "ei / ele se întorc"
+      }
+     ],
+     "id": "g-vuelta"
+    },
+    {
+     "title": "Imperativul cu *darse la vuelta*",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "¡date la vuelta!",
+       "lv": "întoarce-te!"
+      },
+      {
+       "id": "g3.2",
+       "es": "¡daos la vuelta!",
+       "lv": "întoarceți-vă! (prietenilor)"
+      },
+      {
+       "id": "g3.3",
+       "es": "Señora García, ¡dese la vuelta!",
+       "lv": "Doamnă García, întoarceți-vă!"
+      }
+     ],
+     "id": "g-pav1"
+    },
+    {
+     "title": "*respirar* — a respira",
+     "items": [
+      {
+       "id": "g4.1",
+       "es": "yo respiro",
+       "lv": "eu respir"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú respiras",
+       "lv": "tu respiri"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella respira",
+       "lv": "el / ea respiră"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros respiramos",
+       "lv": "noi respirăm"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros respiráis",
+       "lv": "voi respirați"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas respiran",
+       "lv": "ei / ele respiră"
+      }
+     ],
+     "id": "g-resp"
+    },
+    {
+     "title": "Imperativul cu *respirar*",
+     "items": [
+      {
+       "id": "g5.1",
+       "es": "Pablo, ¡respira hondo!",
+       "lv": "Pablo, respiră adânc!"
+      },
+      {
+       "id": "g5.2",
+       "es": "Pablo y Pedro, ¡respirad hondo!",
+       "lv": "Pablo și Pedro, respirați adânc!"
+      },
+      {
+       "id": "g5.3",
+       "es": "Señora García, ¡respire hondo!",
+       "lv": "Doamnă García, respirați adânc!"
+      }
+     ],
+     "id": "g-pav2"
+    },
+    {
+     "title": "Părțile corpului",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Cu părțile corpului se folosește de obicei în spaniolă articolul, nu *mi*, *tu*: *Me corto las uñas.* — Îmi tai unghiile. *Levanto la mano.* — Ridic mâna."
+      }
+     ]
+    },
+    {
+     "title": "*cada* — fiecare",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*cada* nu se schimbă nici după gen, nici după număr."
+      },
+      {
+       "id": "g7.2",
+       "es": "cada dedo, cada mano, cada pie",
+       "lv": "fiecare deget, fiecare mână, fiecare labă a piciorului"
+      },
+      {
+       "id": "g7.3",
+       "lv": "„Toți”, „toate” se spune *todos los*, *todas las*: *todos los dedos* — toate degetele."
+      }
+     ]
+    },
+    {
+     "title": "Pluralul cu -s",
+     "items": [
+      {
+       "id": "g8.1",
+       "es": "el brazo — los brazos",
+       "lv": "braț — brațe"
+      },
+      {
+       "id": "g8.2",
+       "es": "la mano — las manos",
+       "lv": "mână — mâini"
+      },
+      {
+       "id": "g8.3",
+       "es": "el pie — los pies",
+       "lv": "laba piciorului — labele picioarelor"
+      },
+      {
+       "id": "g8.4",
+       "es": "la pierna — las piernas",
+       "lv": "picior — picioare"
+      }
+     ]
+    },
+    {
+     "title": "Pluralul cu -es",
+     "items": [
+      {
+       "id": "g9.1",
+       "es": "el árbol — los árboles",
+       "lv": "copac — copaci"
+      },
+      {
+       "id": "g9.2",
+       "es": "la mujer — las mujeres",
+       "lv": "femeie — femei"
+      },
+      {
+       "id": "g9.3",
+       "es": "la flor — las flores",
+       "lv": "floare — flori"
+      },
+      {
+       "id": "g9.4",
+       "es": "la pared — las paredes",
+       "lv": "perete — pereți"
+      }
+     ]
+    },
+    {
+     "title": "Femininul în -a",
+     "items": [
+      {
+       "id": "g10.1",
+       "lv": "Cuvintele feminine în -a primesc la plural -s."
+      },
+      {
+       "id": "g10.2",
+       "es": "el profesor — la profesora — las profesoras",
+       "lv": "profesor — profesoară — profesoare"
+      },
+      {
+       "id": "g10.3",
+       "es": "el alumno — la alumna — las alumnas",
+       "lv": "elev — elevă — eleve"
+      },
+      {
+       "id": "g10.4",
+       "es": "el obrero — la obrera — las obreras",
+       "lv": "muncitor — muncitoare — muncitoare"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Exercițiu",
+   "intro": "Transformă propoziția: eu → el → noi.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "Levanto las piernas. → Levanta las piernas. → Levantamos las piernas.",
+       "lv": "eu → el → noi"
+      },
+      {
+       "id": "u.2",
+       "es": "Levanto los brazos. → Levanta los brazos. → Levantamos los brazos.",
+       "lv": "eu → el → noi"
+      },
+      {
+       "id": "u.3",
+       "es": "Doy dos pasos. → Da dos pasos. → Damos dos pasos.",
+       "lv": "eu → el → noi"
+      },
+      {
+       "id": "u.4",
+       "es": "Me quedo de pie. → Se queda de pie. → Nos quedamos de pie.",
+       "lv": "eu → el → noi"
+      },
+      {
+       "id": "u.5",
+       "es": "Me doy la vuelta. → Se da la vuelta. → Nos damos la vuelta.",
+       "lv": "eu → el → noi"
+      },
+      {
+       "id": "u.6",
+       "es": "Estiro un brazo. → Estira un brazo. → Estiramos un brazo.",
+       "lv": "eu → el → noi"
+      },
+      {
+       "id": "u.7",
+       "es": "Estiro los dos brazos. → Estira los dos brazos. → Estiramos los dos brazos.",
+       "lv": "eu → el → noi"
+      },
+      {
+       "id": "u.8",
+       "es": "Bajo los dos brazos. → Baja los dos brazos. → Bajamos los dos brazos.",
+       "lv": "eu → el → noi"
+      },
+      {
+       "id": "u.9",
+       "es": "Giro la cabeza a la izquierda. → Gira la cabeza a la izquierda. → Giramos la cabeza a la izquierda.",
+       "lv": "eu → el → noi"
+      },
+      {
+       "id": "u.10",
+       "es": "Giro la cabeza a la derecha. → Gira la cabeza a la derecha. → Giramos la cabeza a la derecha.",
+       "lv": "eu → el → noi"
+      },
+      {
+       "id": "u.11",
+       "es": "Mantengo la cabeza recta. → Mantiene la cabeza recta. → Mantenemos la cabeza recta.",
+       "lv": "eu → el → noi"
+      },
+      {
+       "id": "u.12",
+       "es": "Respiro hondo. → Respira hondo. → Respiramos hondo.",
+       "lv": "eu → el → noi"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Tradu",
+   "intro": "Spune în spaniolă. Apoi vezi răspunsul pe cartonaș.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Câte brațe are omul?",
+       "es": "¿Cuántos brazos tiene una persona?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Câte picioare ai?",
+       "es": "¿Cuántas piernas tienes?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Cum este capul?",
+       "es": "¿Cómo es la cabeza?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Cum este trunchiul?",
+       "es": "¿Cómo es el torso?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Cum este brațul?",
+       "es": "¿Cómo es el brazo?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Cum este piciorul?",
+       "es": "¿Cómo es la pierna?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Brațul este mic, dar piciorul este mare.",
+       "es": "El brazo es pequeño, pero la pierna es grande."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Unde este pieptul?",
+       "es": "¿Dónde está el pecho?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Unde este spatele?",
+       "es": "¿Dónde está la espalda?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Pieptul este în față, spatele este în spate.",
+       "es": "El pecho está delante, la espalda está detrás."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Câte degete are mâna?",
+       "es": "¿Cuántos dedos tiene la mano?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Mâna are cinci degete.",
+       "es": "La mano tiene cinco dedos."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Câte degete au cele două mâini?",
+       "es": "¿Cuántos dedos tienen las dos manos?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Cele două mâini au zece degete.",
+       "es": "Las dos manos tienen diez dedos."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Ce are degetul?",
+       "es": "¿Qué tiene el dedo?"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Degetul are o unghie.",
+       "es": "El dedo tiene una uña."
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Ce faci?",
+       "es": "¿Qué haces?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Îmi tai și îmi curăț unghiile.",
+       "es": "Me corto y me limpio las uñas."
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Ce face Pablo?",
+       "es": "¿Qué hace Pablo?"
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Face gimnastică.",
+       "es": "Hace gimnasia."
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Cum fac ei gimnastică?",
+       "es": "¿Cómo hacen gimnasia?"
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Ei ridică picioarele și brațele.",
+       "es": "Levantan las piernas y los brazos."
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Ei întind ambele brațe.",
+       "es": "Estiran los dos brazos.",
+       "also": [
+        "Estiran ambos brazos."
+       ]
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Ei coboară ambele brațe.",
+       "es": "Bajan los dos brazos.",
+       "also": [
+        "Bajan ambos brazos."
+       ]
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "Ei întorc capul la dreapta.",
+       "es": "Giran la cabeza a la derecha."
+      },
+      {
+       "id": "t.26",
+       "type": "translate",
+       "lv": "Cine respiră adânc?",
+       "es": "¿Quién respira hondo?"
+      },
+      {
+       "id": "t.27",
+       "type": "translate",
+       "lv": "Javier și Ana respiră adânc.",
+       "es": "Javier y Ana respiran hondo."
+      },
+      {
+       "id": "t.28",
+       "type": "translate",
+       "lv": "Face și Roberto gimnastică?",
+       "es": "¿Roberto también hace gimnasia?",
+       "also": [
+        "¿Hace gimnasia también Roberto?"
+       ]
+      },
+      {
+       "id": "t.29",
+       "type": "translate",
+       "lv": "Nu, Roberto și Juan nu fac gimnastică.",
+       "es": "No, Roberto y Juan no hacen gimnasia."
+      },
+      {
+       "id": "t.30",
+       "type": "translate",
+       "lv": "Roberto, fă gimnastică!",
+       "es": "Roberto, ¡haz gimnasia!"
+      },
+      {
+       "id": "t.31",
+       "type": "translate",
+       "lv": "Roberto și Juan, faceți gimnastică!",
+       "es": "Roberto y Juan, ¡haced gimnasia!"
+      },
+      {
+       "id": "t.32",
+       "type": "translate",
+       "lv": "Doamnă García, faceți gimnastică!",
+       "es": "Señora García, ¡haga gimnasia!"
+      },
+      {
+       "id": "t.33",
+       "type": "translate",
+       "lv": "Faceți doi pași și apoi rămâneți pe loc!",
+       "es": "¡Dé dos pasos y después quédese de pie!"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

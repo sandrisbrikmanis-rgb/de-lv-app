@@ -1,0 +1,561 @@
+{
+ "id": "lesson1",
+ "title": "Lecția 1",
+ "subtitle": "Verbe la prezent, cuvinte, gramatică și traducere",
+ "intro": "Prima lecție: verbe la prezent, cuvinte, pronunție, gramatică și traducere.",
+ "sections": [
+  {
+   "key": "verbi",
+   "title": "Verbe la prezent",
+   "intro": "Verbele și conjugarea lor la prezent.",
+   "groups": [
+    {
+     "title": "*venir* — a veni",
+     "items": [
+      {
+       "id": "k1.1",
+       "es": "yo vengo",
+       "lv": "eu vin"
+      },
+      {
+       "id": "k1.2",
+       "es": "tú vienes",
+       "lv": "tu vii"
+      },
+      {
+       "id": "k1.3",
+       "es": "él / ella viene",
+       "lv": "el / ea vine"
+      },
+      {
+       "id": "k1.4",
+       "es": "nosotros venimos",
+       "lv": "noi venim"
+      },
+      {
+       "id": "k1.5",
+       "es": "vosotros venís",
+       "lv": "voi veniți"
+      },
+      {
+       "id": "k1.6",
+       "es": "ellos / ellas vienen",
+       "lv": "ei / ele vin"
+      }
+     ]
+    },
+    {
+     "title": "*ir* — a merge",
+     "items": [
+      {
+       "id": "k2.1",
+       "es": "yo voy",
+       "lv": "eu merg"
+      },
+      {
+       "id": "k2.2",
+       "es": "tú vas",
+       "lv": "tu mergi"
+      },
+      {
+       "id": "k2.3",
+       "es": "él / ella va",
+       "lv": "el / ea merge"
+      },
+      {
+       "id": "k2.4",
+       "es": "nosotros vamos",
+       "lv": "noi mergem"
+      },
+      {
+       "id": "k2.5",
+       "es": "vosotros vais",
+       "lv": "voi mergeți"
+      },
+      {
+       "id": "k2.6",
+       "es": "ellos / ellas van",
+       "lv": "ei / ele merg"
+      }
+     ]
+    },
+    {
+     "id": "g-stav",
+     "title": "*estar de pie* — a sta în picioare",
+     "items": [
+      {
+       "id": "k3.1",
+       "es": "yo estoy de pie",
+       "lv": "eu stau în picioare"
+      },
+      {
+       "id": "k3.2",
+       "es": "tú estás de pie",
+       "lv": "tu stai în picioare"
+      },
+      {
+       "id": "k3.3",
+       "es": "él / ella está de pie",
+       "lv": "el / ea stă în picioare"
+      },
+      {
+       "id": "k3.4",
+       "es": "nosotros estamos de pie",
+       "lv": "noi stăm în picioare"
+      },
+      {
+       "id": "k3.5",
+       "es": "vosotros estáis de pie",
+       "lv": "voi stați în picioare"
+      },
+      {
+       "id": "k3.6",
+       "es": "ellos / ellas están de pie",
+       "lv": "ei / ele stau în picioare"
+      }
+     ]
+    },
+    {
+     "title": "*cantar* — a cânta",
+     "items": [
+      {
+       "id": "k4.1",
+       "es": "yo canto",
+       "lv": "eu cânt"
+      },
+      {
+       "id": "k4.2",
+       "es": "tú cantas",
+       "lv": "tu cânți"
+      },
+      {
+       "id": "k4.3",
+       "es": "él / ella canta",
+       "lv": "el / ea cântă"
+      },
+      {
+       "id": "k4.4",
+       "es": "nosotros cantamos",
+       "lv": "noi cântăm"
+      },
+      {
+       "id": "k4.5",
+       "es": "vosotros cantáis",
+       "lv": "voi cântați"
+      },
+      {
+       "id": "k4.6",
+       "es": "ellos / ellas cantan",
+       "lv": "ei / ele cântă"
+      }
+     ]
+    },
+    {
+     "title": "Exemple",
+     "items": [
+      {
+       "id": "p.1",
+       "es": "¿Estás de pie? Sí, estoy de pie.",
+       "lv": "Stai în picioare? Da, stau în picioare."
+      },
+      {
+       "id": "p.2",
+       "es": "¿Está Alberto de pie? Sí, está de pie.",
+       "lv": "Alberto stă în picioare? Da, el stă în picioare."
+      },
+      {
+       "id": "p.3",
+       "es": "¿Está Marta de pie? Sí, está de pie.",
+       "lv": "Marta stă în picioare? Da, ea stă în picioare."
+      },
+      {
+       "id": "p.4",
+       "es": "¿Quién viene y canta? Alberto y Marta vienen y cantan.",
+       "lv": "Cine vine și cântă? Alberto și Marta vin și cântă."
+      },
+      {
+       "id": "p.5",
+       "es": "¿Vais vosotros? Sí, vamos.",
+       "lv": "Voi mergeți? Da, mergem."
+      },
+      {
+       "id": "p.6",
+       "es": "¿Quién está de pie y canta? Alberto y Marta están de pie y cantan.",
+       "lv": "Cine stă în picioare și cântă? Alberto și Marta stau în picioare și cântă."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Cuvinte",
+   "intro": "Pronunția aproximativă a cuvintelor este dată în paranteze, cu litere românești. Silaba accentuată este scrisă cu majuscule. Regula este valabilă și în lecțiile următoare.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "nosotros",
+       "ipa": "noSOtros",
+       "lv": "noi"
+      },
+      {
+       "id": "v.2",
+       "lv": "Vocalele spaniole sunt întotdeauna scurte și clare. Litera o din *nosotros* se pronunță ca în cuvântul „foto”."
+      },
+      {
+       "id": "v.3",
+       "es": "venir",
+       "ipa": "beNIR",
+       "lv": "a veni"
+      },
+      {
+       "id": "v.4",
+       "es": "ir",
+       "ipa": "ir",
+       "lv": "a merge"
+      },
+      {
+       "id": "v.5",
+       "es": "estar de pie",
+       "ipa": "esTAR de PIE",
+       "lv": "a sta în picioare"
+      },
+      {
+       "id": "v.6",
+       "es": "cantar",
+       "ipa": "kanTAR",
+       "lv": "a cânta"
+      },
+      {
+       "id": "v.7",
+       "es": "tú vienes",
+       "ipa": "tu BIEnes",
+       "lv": "tu vii"
+      },
+      {
+       "id": "v.8",
+       "es": "él viene",
+       "ipa": "el BIEne",
+       "lv": "el vine"
+      },
+      {
+       "id": "v.9",
+       "es": "ella viene",
+       "ipa": "Eia BIEne",
+       "lv": "ea vine"
+      },
+      {
+       "id": "v.10",
+       "es": "¿quién?",
+       "ipa": "kien",
+       "lv": "cine?"
+      },
+      {
+       "id": "v.11",
+       "es": "sí",
+       "ipa": "si",
+       "lv": "da"
+      },
+      {
+       "id": "v.12",
+       "es": "y",
+       "ipa": "i",
+       "lv": "și"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronunție",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Pronunția corectă a cuvintelor, notată cu litere românești, este dată în lecții."
+      },
+      {
+       "id": "i.2",
+       "lv": "Litera v se pronunță la fel ca b: *venir* (beNIR), *vienes* (BIEnes)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Literele ll se pronunță aproape ca i din „iarnă”: *ella* (Eia)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Literele qu se pronunță k, ca ch din „chem”: *quién* (kien)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatică",
+   "groups": [
+    {
+     "title": "Infinitivul",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Este forma de bază a verbului. În spaniolă se termină în -ar, -er sau -ir."
+      },
+      {
+       "id": "g1.2",
+       "es": "venir, ir, estar, cantar",
+       "lv": "a veni, a merge, a fi, a cânta"
+      }
+     ]
+    },
+    {
+     "title": "Terminațiile prezentului",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Se elimină -ar din infinitiv și se adaugă terminația. Exemplu: *cantar* → *cant* + terminație."
+      },
+      {
+       "id": "g2.2",
+       "es": "cant + o = canto",
+       "lv": "eu cânt"
+      },
+      {
+       "id": "g2.3",
+       "es": "cant + as = cantas",
+       "lv": "tu cânți"
+      },
+      {
+       "id": "g2.4",
+       "es": "cant + a = canta",
+       "lv": "el / ea cântă"
+      },
+      {
+       "id": "g2.5",
+       "es": "yo → -o",
+       "lv": ""
+      },
+      {
+       "id": "g2.6",
+       "es": "tú → -as",
+       "lv": ""
+      },
+      {
+       "id": "g2.7",
+       "es": "él / ella → -a",
+       "lv": ""
+      },
+      {
+       "id": "g2.8",
+       "es": "nosotros → -amos",
+       "lv": ""
+      },
+      {
+       "id": "g2.9",
+       "es": "vosotros → -áis",
+       "lv": ""
+      },
+      {
+       "id": "g2.10",
+       "es": "ellos / ellas → -an",
+       "lv": ""
+      },
+      {
+       "id": "g2.11",
+       "lv": "*venir*, *ir* și *estar* sunt verbe neregulate. Învață formele lor din tabelele de la începutul lecției."
+      }
+     ]
+    },
+    {
+     "title": "Exemple",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "yo canto",
+       "lv": "eu cânt"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú cantas",
+       "lv": "tu cânți"
+      },
+      {
+       "id": "g3.3",
+       "es": "él canta",
+       "lv": "el cântă"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros cantamos",
+       "lv": "noi cântăm"
+      }
+     ]
+    },
+    {
+     "title": "Propoziții interogative",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "În propoziția interogativă spaniolă, verbul stă adesea pe primul loc. Întrebarea este marcată și prin intonație și prin semne: ¿ la începutul întrebării și ? la sfârșit."
+      },
+      {
+       "id": "g4.2",
+       "es": "Tú vienes. ¿Vienes tú?",
+       "lv": "Tu vii. Tu vii?"
+      },
+      {
+       "id": "g4.3",
+       "es": "él canta — ¿canta él?",
+       "lv": "el cântă — cântă el?"
+      }
+     ]
+    },
+    {
+     "title": "Pronumele se omite adesea",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Terminația verbului arată deja cine face acțiunea, de aceea *yo*, *tú*, *nosotros* etc. se omit adesea, la fel ca în română."
+      },
+      {
+       "id": "g5.2",
+       "es": "¿Vienes? Sí, vengo.",
+       "lv": "Vii? Da, vin."
+      }
+     ]
+    },
+    {
+     "title": "Diferența de persoană",
+     "items": [
+      {
+       "id": "g6.1",
+       "es": "él viene",
+       "lv": "el vine"
+      },
+      {
+       "id": "g6.2",
+       "es": "ella viene",
+       "lv": "ea vine"
+      },
+      {
+       "id": "g6.3",
+       "es": "ellos vienen",
+       "lv": "ei vin (și bărbați și femei împreună)"
+      },
+      {
+       "id": "g6.4",
+       "es": "ellas vienen",
+       "lv": "ele vin"
+      },
+      {
+       "id": "g6.5",
+       "lv": "*vosotros* se spune mai multor persoane cu care vorbești: *vosotros venís* — voi veniți. Dacă toate sunt femei: *vosotras*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Tradu",
+   "intro": "Spune în spaniolă. Apoi vezi răspunsul pe cartonaș.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Vii?",
+       "es": "¿Vienes?",
+       "also": [
+        "¿Vienes tú?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Da, vin.",
+       "es": "Sí, vengo.",
+       "also": [
+        "Sí, yo vengo."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Cine cântă?",
+       "es": "¿Quién canta?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Marta cântă.",
+       "es": "Marta canta."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Ei merg?",
+       "es": "¿Van ellos?",
+       "also": [
+        "¿Van?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Da, ei merg.",
+       "es": "Sí, ellos van.",
+       "also": [
+        "Sí, van."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "El stă în picioare?",
+       "es": "¿Está él de pie?",
+       "also": [
+        "¿Está de pie?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Da, el stă în picioare.",
+       "es": "Sí, él está de pie.",
+       "also": [
+        "Sí, está de pie."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Noi mergem.",
+       "es": "Nosotros vamos."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Voi mergeți?",
+       "es": "¿Vais vosotros?",
+       "also": [
+        "¿Vais?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Alberto și Marta vin și merg.",
+       "es": "Alberto y Marta vienen y van."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

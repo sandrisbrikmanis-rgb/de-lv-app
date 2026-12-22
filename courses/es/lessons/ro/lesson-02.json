@@ -1,0 +1,510 @@
+{
+ "id": "lesson2",
+ "title": "Lecția 2",
+ "subtitle": "Dialoguri, cuvinte, pronunție, gramatică și traducere",
+ "intro": "A doua lecție: dialoguri, cuvinte, pronunție, gramatică și traducere. Aici se repetă și cuvintele din lecția 1.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialoguri / propoziții",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Juegas? No, no juego, trabajo.",
+       "lv": "Te joci? Nu, nu mă joc, lucrez."
+      },
+      {
+       "id": "d.2",
+       "es": "Pablo no pregunta, trabaja.",
+       "lv": "Pablo nu întreabă, el lucrează."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Trabajas? No, no trabajo, canto.",
+       "lv": "Lucrezi? Nu, nu lucrez, cânt."
+      },
+      {
+       "id": "d.4",
+       "es": "¿Qué hace Pablo? Juega.",
+       "lv": "Ce face Pablo? Se joacă."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Qué hace María? Canta.",
+       "lv": "Ce face María? Cântă."
+      },
+      {
+       "id": "d.6",
+       "es": "Pablo juega, pero María canta.",
+       "lv": "Pablo se joacă, dar María cântă."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Cantáis? No, no cantamos, trabajamos.",
+       "lv": "Cântați? Nu, nu cântăm, lucrăm."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Qué hacen Pablo y María? Preguntan. No responden.",
+       "lv": "Ce fac Pablo și María? Ei întreabă. Nu răspund."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Quién trabaja? Nosotros trabajamos. Hacemos cuentas y dibujamos.",
+       "lv": "Cine lucrează? Noi lucrăm. Socotim și desenăm."
+      },
+      {
+       "id": "d.10",
+       "es": "Vienen, preguntan, responden, trabajan, juegan, cantan, van.",
+       "lv": "Ei vin, întreabă, răspund, lucrează, se joacă, cântă, merg."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Cuvinte",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "jugar",
+       "ipa": "huGAR",
+       "lv": "a se juca; a juca"
+      },
+      {
+       "id": "v.2",
+       "es": "no",
+       "ipa": "no",
+       "lv": "nu"
+      },
+      {
+       "id": "v.3",
+       "es": "no",
+       "ipa": "no",
+       "lv": "nu"
+      },
+      {
+       "id": "v.4",
+       "es": "trabajar",
+       "ipa": "trabaHAR",
+       "lv": "a lucra"
+      },
+      {
+       "id": "v.5",
+       "es": "preguntar",
+       "ipa": "pregunTAR",
+       "lv": "a întreba"
+      },
+      {
+       "id": "v.6",
+       "es": "¿qué hace?",
+       "ipa": "ke Athe",
+       "lv": "ce face el / ea?"
+      },
+      {
+       "id": "v.7",
+       "es": "¿qué hacen?",
+       "ipa": "ke Athen",
+       "lv": "ce fac ei / ele?"
+      },
+      {
+       "id": "v.8",
+       "es": "pero",
+       "ipa": "PEro",
+       "lv": "dar"
+      },
+      {
+       "id": "v.9",
+       "es": "responder",
+       "ipa": "responDER",
+       "lv": "a răspunde"
+      },
+      {
+       "id": "v.10",
+       "es": "hacer cuentas",
+       "ipa": "aTHER KUENtas",
+       "lv": "a socoti"
+      },
+      {
+       "id": "v.11",
+       "es": "dibujar",
+       "ipa": "dibuHAR",
+       "lv": "a desena"
+      },
+      {
+       "id": "v.12",
+       "es": "María",
+       "ipa": "maRIa",
+       "lv": "María"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronunție",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Litera j se pronunță ca h din „hrană”, dar mai puternic: *jugar* (huGAR), *trabajar* (trabaHAR), *dibujar* (dibuHAR)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Litera h nu se pronunță: *hacer* (aTHER)."
+      },
+      {
+       "id": "i.3",
+       "lv": "În Spania, litera c înainte de e și i se pronunță cu vârful limbii între dinți, ca th din cuvântul englezesc „think”. În paranteze scriem th: *hace* (Athe)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Litera g înainte de a, o și u se pronunță ca g din „gară”: *jugar*, *pregunta*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatică",
+   "groups": [
+    {
+     "title": "1. Verbe în -er",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Verbele în -er au terminațiile -o, -es, -e, -emos, -éis, -en. Verbele în -ar (ca *trabajar*) au aceleași terminații ca *cantar*."
+      }
+     ]
+    },
+    {
+     "id": "g-resp",
+     "title": "*responder*",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "yo respondo",
+       "lv": "eu răspund"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú respondes",
+       "lv": "tu răspunzi"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella responde",
+       "lv": "el / ea răspunde"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros respondemos",
+       "lv": "noi răspundem"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros respondéis",
+       "lv": "voi răspundeți"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas responden",
+       "lv": "ei / ele răspund"
+      }
+     ]
+    },
+    {
+     "title": "*trabajar*",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "yo trabajo",
+       "lv": "eu lucrez"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú trabajas",
+       "lv": "tu lucrezi"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella trabaja",
+       "lv": "el / ea lucrează"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros trabajamos",
+       "lv": "noi lucrăm"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros trabajáis",
+       "lv": "voi lucrați"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas trabajan",
+       "lv": "ei / ele lucrează"
+      }
+     ]
+    },
+    {
+     "title": "*hacer* — a face",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Doar forma *yo hago* este neregulată."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo hago",
+       "lv": "eu fac"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú haces",
+       "lv": "tu faci"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella hace",
+       "lv": "el / ea face"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros hacemos",
+       "lv": "noi facem"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros hacéis",
+       "lv": "voi faceți"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas hacen",
+       "lv": "ei / ele fac"
+      }
+     ]
+    },
+    {
+     "title": "*jugar* — a se juca",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "În silaba accentuată, u devine ue. La formele *nosotros* și *vosotros* accentul cade pe terminație, de aceea acolo rămâne u."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo juego",
+       "lv": "eu mă joc"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú juegas",
+       "lv": "tu te joci"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella juega",
+       "lv": "el / ea se joacă"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros jugamos",
+       "lv": "noi ne jucăm"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros jugáis",
+       "lv": "voi vă jucați"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas juegan",
+       "lv": "ei / ele se joacă"
+      }
+     ]
+    },
+    {
+     "title": "2. Cuvântul interogativ",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "În întrebările care încep cu un cuvânt interogativ, de exemplu ce? cine? care? de ce?, verbul stă imediat după acest cuvânt. Cuvintele interogative au accent grafic: *qué*, *quién*."
+      },
+      {
+       "id": "g6.2",
+       "es": "¿Qué haces?",
+       "lv": "Ce faci?"
+      },
+      {
+       "id": "g6.3",
+       "es": "¿Qué hace él?",
+       "lv": "Ce face el?"
+      },
+      {
+       "id": "g6.4",
+       "es": "¿Qué hace ella?",
+       "lv": "Ce face ea?"
+      },
+      {
+       "id": "g6.5",
+       "es": "¿Qué hacen ellos?",
+       "lv": "Ce fac ei / ele?"
+      }
+     ]
+    },
+    {
+     "title": "3. Negația cu no",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Negația *no* se pune chiar înaintea verbului, ca „nu” în română."
+      },
+      {
+       "id": "g7.2",
+       "es": "Él no viene.",
+       "lv": "El nu vine."
+      },
+      {
+       "id": "g7.3",
+       "es": "No cantan.",
+       "lv": "Ei nu cântă."
+      },
+      {
+       "id": "g7.4",
+       "lv": "În răspuns, *no* poate apărea de două ori: o dată ca răspuns, o dată ca negație a verbului, la fel ca „nu” în română."
+      },
+      {
+       "id": "g7.5",
+       "es": "No, no juego.",
+       "lv": "Nu, nu mă joc."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Tradu",
+   "intro": "Spune în spaniolă. Apoi vezi răspunsul pe cartonaș.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Cine întreabă?",
+       "es": "¿Quién pregunta?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Pablo întreabă.",
+       "es": "Pablo pregunta."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Ei întreabă.",
+       "es": "Ellos preguntan.",
+       "also": [
+        "Preguntan."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Pablo răspunde?",
+       "es": "¿Responde Pablo?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Nu, el nu răspunde, el întreabă.",
+       "es": "No, él no responde, pregunta.",
+       "also": [
+        "No, no responde, pregunta."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Pablo și María cântă?",
+       "es": "¿Cantan Pablo y María?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Nu, ei nu cântă, ei socotesc.",
+       "es": "No, no cantan, hacen cuentas.",
+       "also": [
+        "No, ellos no cantan, hacen cuentas."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Ce faci?",
+       "es": "¿Qué haces?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Stau în picioare și cânt.",
+       "es": "Estoy de pie y canto."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Desenați?",
+       "es": "¿Dibujáis?",
+       "also": [
+        "¿Dibujáis vosotros?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Da, desenăm, dar María se joacă.",
+       "es": "Sí, dibujamos, pero María juega."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Ce faceți?",
+       "es": "¿Qué hacéis?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Venim și răspundem.",
+       "es": "Venimos y respondemos."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Cine merge?",
+       "es": "¿Quién va?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Noi mergem.",
+       "es": "Nosotros vamos."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

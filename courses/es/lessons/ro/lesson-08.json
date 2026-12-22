@@ -1,0 +1,793 @@
+{
+ "id": "lesson8",
+ "title": "Lecția 8",
+ "subtitle": "Verbe reflexive, e → i / ie și a înaintea persoanelor",
+ "intro": "A opta lecție: verbe reflexive, e → i și e → ie, a înaintea persoanelor și profesii.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialoguri / propoziții",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "El profesor viene. Todos los alumnos se levantan y saludan al profesor. Dicen: «¡Buenos días, señor profesor!».",
+       "lv": "Profesorul vine. Toți elevii se ridică și îl salută pe profesor. Ei spun: „Bună dimineața, domnule profesor!”"
+      },
+      {
+       "id": "d.2",
+       "es": "El profesor saluda a los alumnos y dice: «Niños, ¡sentaos!».",
+       "lv": "Profesorul îi salută pe elevi și spune: „Copii, așezați-vă!”"
+      },
+      {
+       "id": "d.3",
+       "es": "Los alumnos se sientan y cogen los libros y los cuadernos.",
+       "lv": "Elevii se așază și iau cărțile și caietele."
+      },
+      {
+       "id": "d.4",
+       "es": "El profesor pregunta a los alumnos, pero Pablo habla muy bajo.",
+       "lv": "Profesorul îi întreabă pe elevi, dar Pablo vorbește foarte încet."
+      },
+      {
+       "id": "d.5",
+       "es": "El profesor dice: «Pablo, ¡no hables bajo, habla alto!».",
+       "lv": "Profesorul spune: „Pablo, nu vorbi încet, vorbește tare!”"
+      },
+      {
+       "id": "d.6",
+       "es": "Ahora Pablo habla alto, todos los alumnos hablan alto.",
+       "lv": "Acum Pablo vorbește tare, toți elevii vorbesc tare."
+      },
+      {
+       "id": "d.7",
+       "es": "El profesor dice: «Luis, ¡coge el libro y lee!».",
+       "lv": "Profesorul spune: „Luis, ia cartea și citește!”"
+      },
+      {
+       "id": "d.8",
+       "es": "Luis no lee bien, lee mal.",
+       "lv": "Luis nu citește bine, el citește prost."
+      },
+      {
+       "id": "d.9",
+       "es": "Dos alumnos no leen en voz alta. Leen en voz baja.",
+       "lv": "Doi elevi nu citesc tare. Ei citesc încet."
+      },
+      {
+       "id": "d.10",
+       "es": "El profesor dice: «¡Leed en voz alta y claro!».",
+       "lv": "Profesorul spune: „Citiți tare și clar!”"
+      },
+      {
+       "id": "d.11",
+       "es": "Ahora todos los alumnos leen en voz alta y claro.",
+       "lv": "Acum toți elevii citesc tare și clar."
+      },
+      {
+       "id": "d.12",
+       "es": "Después los alumnos escriben.",
+       "lv": "Apoi elevii scriu."
+      },
+      {
+       "id": "d.13",
+       "es": "Por fin el profesor cuenta una historia y los alumnos escuchan.",
+       "lv": "La sfârșit, profesorul spune o poveste, iar elevii ascultă."
+      },
+      {
+       "id": "d.14",
+       "es": "Es el obrero. Son dos obreros.",
+       "lv": "Este muncitorul. Sunt doi muncitori."
+      },
+      {
+       "id": "d.15",
+       "es": "Es el molinero. Son tres molineros.",
+       "lv": "Este morarul. Sunt trei morari."
+      },
+      {
+       "id": "d.16",
+       "es": "Es el carpintero. Son algunos carpinteros.",
+       "lv": "Este tâmplarul. Sunt câțiva tâmplari."
+      },
+      {
+       "id": "d.17",
+       "es": "Es el panadero. Son muchos panaderos.",
+       "lv": "Este brutarul. Sunt mulți brutari."
+      },
+      {
+       "id": "d.18",
+       "es": "Es el sastre. Son los sastres.",
+       "lv": "Este croitorul. Sunt croitorii."
+      },
+      {
+       "id": "d.19",
+       "es": "Es el jardinero. Son los jardineros.",
+       "lv": "Este grădinarul. Sunt grădinarii."
+      },
+      {
+       "id": "d.20",
+       "es": "Es un zapatero. Son zapateros.",
+       "lv": "Este un cizmar. Sunt cizmari."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Cuvinte",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "todos",
+       "lv": "toți",
+       "ipa": "TOdos"
+      },
+      {
+       "id": "v.2",
+       "es": "levantarse",
+       "lv": "a se ridica",
+       "ipa": "lebanTARse"
+      },
+      {
+       "id": "v.3",
+       "es": "se levantan",
+       "lv": "se ridică",
+       "ipa": "se leBANtan"
+      },
+      {
+       "id": "v.4",
+       "es": "saludar",
+       "lv": "a saluta",
+       "ipa": "saluDAR"
+      },
+      {
+       "id": "v.5",
+       "es": "buenos días",
+       "lv": "bună dimineața",
+       "ipa": "BUEnos DIas"
+      },
+      {
+       "id": "v.6",
+       "es": "bueno",
+       "lv": "bun",
+       "ipa": "BUEno"
+      },
+      {
+       "id": "v.7",
+       "es": "la mañana",
+       "lv": "dimineață",
+       "ipa": "la maNIAna"
+      },
+      {
+       "id": "v.8",
+       "es": "el señor",
+       "lv": "domn",
+       "ipa": "el seNIOR"
+      },
+      {
+       "id": "v.9",
+       "es": "los niños",
+       "lv": "copii",
+       "ipa": "los NInios"
+      },
+      {
+       "id": "v.10",
+       "es": "¡sentaos!",
+       "lv": "așezați-vă!",
+       "ipa": "senTAos"
+      },
+      {
+       "id": "v.11",
+       "es": "se sientan",
+       "lv": "ei se așază",
+       "ipa": "se SIENtan"
+      },
+      {
+       "id": "v.12",
+       "es": "decir",
+       "lv": "a spune",
+       "ipa": "deTHIR"
+      },
+      {
+       "id": "v.13",
+       "es": "dice",
+       "lv": "spune",
+       "ipa": "DIthe"
+      },
+      {
+       "id": "v.14",
+       "es": "hablar",
+       "lv": "a vorbi",
+       "ipa": "aBLAR"
+      },
+      {
+       "id": "v.15",
+       "es": "habla",
+       "lv": "el vorbește",
+       "ipa": "Abla"
+      },
+      {
+       "id": "v.16",
+       "es": "muy",
+       "lv": "foarte",
+       "ipa": "mui"
+      },
+      {
+       "id": "v.17",
+       "es": "en voz baja",
+       "lv": "încet",
+       "ipa": "en both BAha"
+      },
+      {
+       "id": "v.18",
+       "es": "en voz alta",
+       "lv": "tare",
+       "ipa": "en both ALta"
+      },
+      {
+       "id": "v.19",
+       "es": "ahora",
+       "lv": "acum",
+       "ipa": "aOra"
+      },
+      {
+       "id": "v.20",
+       "es": "leer",
+       "lv": "a citi",
+       "ipa": "leER"
+      },
+      {
+       "id": "v.21",
+       "es": "¡lee!",
+       "lv": "citește!",
+       "ipa": "LEe"
+      },
+      {
+       "id": "v.22",
+       "es": "claro",
+       "lv": "clar",
+       "ipa": "KLAro"
+      },
+      {
+       "id": "v.23",
+       "es": "escribir",
+       "lv": "a scrie",
+       "ipa": "eskriBIR"
+      },
+      {
+       "id": "v.24",
+       "es": "por fin",
+       "lv": "în sfârșit, la sfârșit",
+       "ipa": "por fin"
+      },
+      {
+       "id": "v.25",
+       "es": "contar",
+       "lv": "a povesti; și: a număra",
+       "ipa": "konTAR"
+      },
+      {
+       "id": "v.26",
+       "es": "la historia",
+       "lv": "poveste",
+       "ipa": "la isTORia"
+      },
+      {
+       "id": "v.27",
+       "es": "escuchar",
+       "lv": "a asculta",
+       "ipa": "eskuCIAR"
+      },
+      {
+       "id": "v.28",
+       "es": "escuchan",
+       "lv": "ei ascultă",
+       "ipa": "esKUcian"
+      },
+      {
+       "id": "v.29",
+       "es": "muchos",
+       "lv": "mulți",
+       "ipa": "MUcios"
+      },
+      {
+       "id": "v.30",
+       "es": "el obrero",
+       "lv": "muncitor",
+       "ipa": "el oBREro"
+      },
+      {
+       "id": "v.31",
+       "es": "el molinero",
+       "lv": "morar",
+       "ipa": "el moliNEro"
+      },
+      {
+       "id": "v.32",
+       "es": "el carpintero",
+       "lv": "tâmplar",
+       "ipa": "el karpinTEro"
+      },
+      {
+       "id": "v.33",
+       "es": "el panadero",
+       "lv": "brutar",
+       "ipa": "el panaDEro"
+      },
+      {
+       "id": "v.34",
+       "es": "el sastre",
+       "lv": "croitor",
+       "ipa": "el SAStre"
+      },
+      {
+       "id": "v.35",
+       "es": "el jardinero",
+       "lv": "grădinar",
+       "ipa": "el hardiNEro"
+      },
+      {
+       "id": "v.36",
+       "es": "el zapatero",
+       "lv": "cizmar",
+       "ipa": "el thapaTEro"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronunție",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Literele ll și y înaintea unei vocale se pronunță aproape ca i din „iarnă”; în *muy* (mui), la sfârșit, y se aude ca i din „pui”."
+      },
+      {
+       "id": "i.2",
+       "lv": "Litera h nu se aude nici în interiorul cuvântului: *ahora* (aOra)."
+      },
+      {
+       "id": "i.3",
+       "lv": "În Spania, litera c înainte de e și i și litera z se pronunță th: *decir* (deTHIR), *voz* (both), *zapatero* (thapaTEro)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Două vocale alăturate sunt de obicei în două silabe: *leer* (le-ER), *lee* (LE-e)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatică",
+   "groups": [
+    {
+     "title": "1. e → i și e → ie",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "La unele verbe, în silaba accentuată e devine i sau ie. La formele *nosotros* și *vosotros* accentul cade pe terminație, iar e rămâne."
+      },
+      {
+       "id": "g1.1",
+       "es": "yo digo",
+       "lv": "eu spun"
+      },
+      {
+       "id": "g1.2",
+       "es": "tú dices",
+       "lv": "tu spui"
+      },
+      {
+       "id": "g1.3",
+       "es": "él / ella dice",
+       "lv": "el / ea spune"
+      },
+      {
+       "id": "g1.4",
+       "es": "nosotros decimos",
+       "lv": "noi spunem"
+      },
+      {
+       "id": "g1.5",
+       "es": "vosotros decís",
+       "lv": "voi spuneți"
+      },
+      {
+       "id": "g1.6",
+       "es": "ellos / ellas dicen",
+       "lv": "ei / ele spun"
+      },
+      {
+       "id": "g1.7",
+       "lv": "*decir* este neregulat: *yo digo*. La fel se schimbă e → ie: *sentarse* — *me siento*, *te sientas* (lecția 6)."
+      }
+     ],
+     "id": "g-decir"
+    },
+    {
+     "title": "2. Verbe în -ir",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Verbele în -ir au terminațiile -o, -es, -e, -imos, -ís, -en."
+      },
+      {
+       "id": "g2.1",
+       "es": "yo escribo",
+       "lv": "eu scriu"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú escribes",
+       "lv": "tu scrii"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella escribe",
+       "lv": "el / ea scrie"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros escribimos",
+       "lv": "noi scriem"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros escribís",
+       "lv": "voi scrieți"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas escriben",
+       "lv": "ei / ele scriu"
+      }
+     ],
+     "id": "g-ir"
+    },
+    {
+     "title": "3. Verbe reflexive",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Verbele reflexive funcționează ca în română: mă ridic, te ridici, se ridică. În spaniolă se adaugă la verb *me, te, se, nos, os, se* — la fel ca la *sentarse* în lecția 6."
+      },
+      {
+       "id": "g3.1",
+       "es": "yo me levanto",
+       "lv": "eu mă ridic"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú te levantas",
+       "lv": "tu te ridici"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella se levanta",
+       "lv": "el / ea se ridică"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros nos levantamos",
+       "lv": "noi ne ridicăm"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros os levantáis",
+       "lv": "voi vă ridicați"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas se levantan",
+       "lv": "ei / ele se ridică"
+      },
+      {
+       "id": "g3.7",
+       "lv": "La imperativ, *te, os, se* se scriu împreună cu verbul: *¡siéntate!* (tu), *¡sentaos!* (voi), *¡siéntese!* (dumneavoastră, politicos)."
+      }
+     ],
+     "id": "g-refl"
+    },
+    {
+     "title": "4. Imperativul",
+     "items": [
+      {
+       "id": "g4.1",
+       "es": "¡habla!, ¡lee!, ¡escribe!, ¡di!",
+       "lv": "vorbește!, citește!, scrie!, spune!"
+      },
+      {
+       "id": "g4.2",
+       "es": "¡hablad!, ¡leed!, ¡escribid!, ¡decid!",
+       "lv": "vorbiți!, citiți!, scrieți!, spuneți!"
+      },
+      {
+       "id": "g4.3",
+       "lv": "Imperativul negativ are altă formă: *¡No hables bajo!* — Nu vorbi încet! Deocamdată învață această formă ca pe o expresie."
+      }
+     ],
+     "id": "g-pav"
+    },
+    {
+     "title": "5. *contar* — a număra și a povesti",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "*contar* înseamnă atât a număra, cât și a povesti: *cuenta los platos* — numără farfuriile; *cuenta una historia* — spune o poveste."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Exercițiu",
+   "intro": "Înaintea unei persoane se pune *a* (*al*, *a la*), înaintea unui lucru — numai articolul.",
+   "groups": [
+    {
+     "title": "Completează cu *al*, *a la*, *el* sau *la*",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "es": "El niño saluda ... profesor.",
+       "answer": "El niño saluda al profesor."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "es": "El niño saluda ... profesora.",
+       "answer": "El niño saluda a la profesora."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "es": "El niño saluda ... joven.",
+       "answer": "El niño saluda a la joven."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "es": "El niño saluda ... alumno.",
+       "answer": "El niño saluda al alumno."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "es": "El niño saluda ... alumna.",
+       "answer": "El niño saluda a la alumna."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "es": "El alumno coge ... cubo.",
+       "answer": "El alumno coge el cubo."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "es": "El alumno coge ... plato.",
+       "answer": "El alumno coge el plato."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "es": "El alumno coge ... martillo.",
+       "answer": "El alumno coge el martillo."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "es": "El alumno coge ... llave.",
+       "answer": "El alumno coge la llave."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "es": "El alumno coge ... cuenco.",
+       "answer": "El alumno coge el cuenco."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "es": "El alumno coge ... aguja.",
+       "answer": "El alumno coge la aguja."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "es": "El alumno coge ... cuchillo.",
+       "answer": "El alumno coge el cuchillo."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "es": "El alumno coge ... espejo.",
+       "answer": "El alumno coge el espejo."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "es": "El alumno coge ... libro.",
+       "answer": "El alumno coge el libro."
+      },
+      {
+       "id": "f.15",
+       "type": "fill",
+       "es": "El alumno coge ... cuaderno.",
+       "answer": "El alumno coge el cuaderno."
+      },
+      {
+       "id": "f.16",
+       "type": "fill",
+       "es": "El alumno coge ... lápiz.",
+       "answer": "El alumno coge el lápiz."
+      },
+      {
+       "id": "f.17",
+       "type": "fill",
+       "es": "El alumno coge ... bolígrafo.",
+       "answer": "El alumno coge el bolígrafo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Tradu",
+   "intro": "Spune în spaniolă. Apoi vezi răspunsul pe cartonaș.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Salută-i pe profesor și pe profesoară!",
+       "es": "¡Saluda al profesor y a la profesora!"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Pe cine saluți?",
+       "es": "¿A quién saludas?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "O salut pe tânără.",
+       "es": "Saludo a la joven.",
+       "also": [
+        "Yo saludo a la joven."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Deschideți toate ferestrele!",
+       "es": "¡Abrid todas las ventanas!"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Deschidem toate ferestrele.",
+       "es": "Abrimos todas las ventanas.",
+       "also": [
+        "Nosotros abrimos todas las ventanas."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Ai deschis fereastra?",
+       "es": "¿Has abierto la ventana?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Nu, nu am deschis fereastra.",
+       "es": "No, no he abierto la ventana."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Toți elevii se așază.",
+       "es": "Todos los alumnos se sientan."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Pablo, așază-te!",
+       "es": "Pablo, ¡siéntate!"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Copii, așezați-vă!",
+       "es": "Niños, ¡sentaos!"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Nu vorbi încet!",
+       "es": "¡No hables bajo!",
+       "also": [
+        "¡No hables en voz baja!"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Cum vorbește el?",
+       "es": "¿Cómo habla?",
+       "also": [
+        "¿Cómo habla él?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Toți elevii vorbesc tare.",
+       "es": "Todos los alumnos hablan alto.",
+       "also": [
+        "Todos los alumnos hablan en voz alta."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Cine citește tare?",
+       "es": "¿Quién lee en voz alta?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Eleva citește tare și clar.",
+       "es": "La alumna lee en voz alta y claro."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Citește bine!",
+       "es": "¡Lee bien!"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Citiți bine!",
+       "es": "¡Leed bien!"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Luis scrie bine, dar Ana scrie prost.",
+       "es": "Luis escribe bien, pero Ana escribe mal."
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Doamnă García, vă rog, cântați un cântec!",
+       "es": "Señora García, ¡cante una canción, por favor!"
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Domnule profesor, vă rog, așezați-vă!",
+       "es": "Señor profesor, ¡siéntese, por favor!"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

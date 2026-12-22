@@ -1,0 +1,344 @@
+{
+ "id": "pagePronunciation",
+ "title": "Pronunția: vocalele și accentul",
+ "subtitle": "a, e, i, o, u; accentul; diftongii",
+ "intro": "Spaniola are doar cinci vocale, iar ele se pronunță întotdeauna scurt și clar. Cel mai important este să știi care silabă este accentuată.",
+ "sections": [
+  {
+   "key": "patskani",
+   "title": "Vocalele",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.0",
+       "lv": "Vocalele spaniole nu se lungesc niciodată, iar sunetele românești ă și â nu există în spaniolă. Lungimea vocalei nu schimbă sensul. În paranteze, silaba accentuată este scrisă cu majuscule."
+      },
+      {
+       "id": "v.1",
+       "es": "casa",
+       "lv": "casă",
+       "ipa": "KAsa"
+      },
+      {
+       "id": "v.2",
+       "es": "mesa",
+       "lv": "masă",
+       "ipa": "MEsa"
+      },
+      {
+       "id": "v.3",
+       "es": "libro",
+       "lv": "carte",
+       "ipa": "LIbro"
+      },
+      {
+       "id": "v.4",
+       "es": "ojo",
+       "lv": "ochi",
+       "ipa": "Oho"
+      },
+      {
+       "id": "v.5",
+       "es": "uno",
+       "lv": "unu",
+       "ipa": "Uno"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "uzsvars",
+   "title": "Unde cade accentul?",
+   "groups": [
+    {
+     "title": "1. Cuvântul se termină în vocală, n sau s",
+     "items": [
+      {
+       "id": "u1.0",
+       "lv": "Accentul cade pe penultima silabă."
+      },
+      {
+       "id": "u1.1",
+       "es": "casa",
+       "lv": "casă",
+       "ipa": "KAsa"
+      },
+      {
+       "id": "u1.2",
+       "es": "hablan",
+       "lv": "ei vorbesc",
+       "ipa": "Ablan"
+      },
+      {
+       "id": "u1.3",
+       "es": "libros",
+       "lv": "cărți",
+       "ipa": "LIbros"
+      }
+     ]
+    },
+    {
+     "title": "2. Cuvântul se termină în altă consoană",
+     "items": [
+      {
+       "id": "u2.0",
+       "lv": "Accentul cade pe ultima silabă."
+      },
+      {
+       "id": "u2.1",
+       "es": "hablar",
+       "lv": "a vorbi",
+       "ipa": "aBLAR"
+      },
+      {
+       "id": "u2.2",
+       "es": "ciudad",
+       "lv": "oraș",
+       "ipa": "thiuDAD"
+      },
+      {
+       "id": "u2.3",
+       "es": "papel",
+       "lv": "hârtie",
+       "ipa": "paPEL"
+      }
+     ]
+    },
+    {
+     "title": "3. Accentul grafic",
+     "items": [
+      {
+       "id": "u3.0",
+       "lv": "Dacă un cuvânt nu respectă regulile 1 și 2, pe vocala accentuată se scrie accentul grafic (´)."
+      },
+      {
+       "id": "u3.1",
+       "es": "café",
+       "lv": "cafea",
+       "ipa": "kaFE"
+      },
+      {
+       "id": "u3.2",
+       "es": "lápiz",
+       "lv": "creion",
+       "ipa": "LApith"
+      },
+      {
+       "id": "u3.3",
+       "es": "árbol",
+       "lv": "copac",
+       "ipa": "ARbol"
+      },
+      {
+       "id": "u3.4",
+       "es": "canción",
+       "lv": "cântec",
+       "ipa": "kanTHION"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "zime",
+   "title": "Accentul grafic schimbă sensul",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "z.1",
+       "es": "tú — tu",
+       "lv": "tu — tău"
+      },
+      {
+       "id": "z.2",
+       "es": "él — el",
+       "lv": "el — articol"
+      },
+      {
+       "id": "z.3",
+       "es": "sí — si",
+       "lv": "da — dacă"
+      },
+      {
+       "id": "z.4",
+       "es": "sé — se",
+       "lv": "știu — se"
+      },
+      {
+       "id": "z.5",
+       "es": "qué — que",
+       "lv": "ce? — că"
+      },
+      {
+       "id": "z.6",
+       "lv": "În întrebări, cuvintele interogative au întotdeauna accent grafic: *¿qué?*, *¿quién?*, *¿dónde?*, *¿cuándo?*, *¿cómo?*, *¿cuánto?*"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "divskani",
+   "title": "Diftongii",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "w.0",
+       "lv": "Dacă i sau u stă lângă a, e sau o, ambele vocale se pronunță într-o singură silabă."
+      },
+      {
+       "id": "w.1",
+       "es": "hay",
+       "lv": "este, sunt, se află",
+       "ipa": "ai"
+      },
+      {
+       "id": "w.2",
+       "es": "seis",
+       "lv": "șase",
+       "ipa": "seis"
+      },
+      {
+       "id": "w.3",
+       "es": "hoy",
+       "lv": "azi",
+       "ipa": "oi"
+      },
+      {
+       "id": "w.4",
+       "es": "auto",
+       "lv": "automobil",
+       "ipa": "Auto"
+      },
+      {
+       "id": "w.5",
+       "es": "Europa",
+       "lv": "Europa",
+       "ipa": "euROpa"
+      },
+      {
+       "id": "w.6",
+       "es": "viene",
+       "lv": "el vine",
+       "ipa": "BIEne"
+      },
+      {
+       "id": "w.7",
+       "es": "puerta",
+       "lv": "ușă",
+       "ipa": "PUERta"
+      },
+      {
+       "id": "w.8",
+       "es": "gracias",
+       "lv": "mulțumesc",
+       "ipa": "GRAthias"
+      },
+      {
+       "id": "w.9",
+       "es": "radio",
+       "lv": "radio",
+       "ipa": "RRAdio"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "atsevisk",
+   "title": "Două vocale separate",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "x.0",
+       "lv": "Dacă i sau u are accent grafic, cele două vocale se pronunță în silabe separate."
+      },
+      {
+       "id": "x.1",
+       "es": "día",
+       "lv": "zi",
+       "ipa": "DIa"
+      },
+      {
+       "id": "x.2",
+       "es": "río",
+       "lv": "râu",
+       "ipa": "RRIo"
+      },
+      {
+       "id": "x.3",
+       "es": "país",
+       "lv": "țară",
+       "ipa": "paIS"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "lekcijas",
+   "title": "Note de pronunție la lecțiile 1 și 2",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "l.1",
+       "lv": "Litera v se pronunță la fel ca b: *venir* (beNIR)."
+      },
+      {
+       "id": "l.2",
+       "lv": "Literele ll se pronunță ca i din „iarnă”: *ella* (Eia)."
+      },
+      {
+       "id": "l.3",
+       "lv": "Literele qu se pronunță k, ca ch din „chem”: *quién* (kien)."
+      },
+      {
+       "id": "l.4",
+       "lv": "Litera j se pronunță h: *jugar* (huGAR), *trabajar* (trabaHAR)."
+      },
+      {
+       "id": "l.5",
+       "lv": "Litera h nu se pronunță: *hacer* (aTHER)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kopsavilkums",
+   "title": "Rezumat",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s.1",
+       "lv": "5 vocale — a, e, i, o, u — întotdeauna scurte și clare."
+      },
+      {
+       "id": "s.2",
+       "lv": "Vocală, n sau s la sfârșit → accentul pe penultima silabă."
+      },
+      {
+       "id": "s.3",
+       "lv": "Altă consoană la sfârșit → accentul pe ultima silabă."
+      },
+      {
+       "id": "s.4",
+       "lv": "Altfel, accentul este arătat de semnul grafic: *café*, *lápiz*."
+      },
+      {
+       "id": "s.5",
+       "lv": "i și u lângă a, e, o → o singură silabă; *día*, *río* → două silabe."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

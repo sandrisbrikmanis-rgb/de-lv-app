@@ -1,0 +1,549 @@
+{
+ "id": "lesson14",
+ "title": "Lecția 14",
+ "subtitle": "tener que, querer, gustar",
+ "intro": "A paisprezecea lecție: tener que (a trebui), querer (a vrea) și gustar (a plăcea).",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Text / Lectură",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo tengo que estudiar porque quiero avanzar.",
+       "lv": "Eu trebuie să învăț pentru că vreau să progresez."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú tienes que estudiar porque quieres avanzar.",
+       "lv": "Tu trebuie să înveți pentru că vrei să progresezi."
+      },
+      {
+       "id": "d.3",
+       "es": "Él tiene que estudiar porque quiere avanzar.",
+       "lv": "El trebuie să învețe pentru că vrea să progreseze."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella tiene que estudiar porque quiere avanzar.",
+       "lv": "Ea trebuie să învețe pentru că vrea să progreseze."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño tiene que estudiar porque quiere avanzar.",
+       "lv": "Copilul trebuie să învețe pentru că vrea să progreseze."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros tenemos que estudiar porque queremos avanzar.",
+       "lv": "Noi trebuie să învățăm pentru că vrem să progresăm."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros tenéis que estudiar porque queréis avanzar.",
+       "lv": "Voi trebuie să învățați pentru că vreți să progresați."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos tienen que estudiar porque quieren avanzar.",
+       "lv": "Ei trebuie să învețe pentru că vor să progreseze."
+      },
+      {
+       "id": "d.9",
+       "es": "Yo no quiero comer la sopa porque no me gusta.",
+       "lv": "Eu nu vreau să mănânc supa pentru că nu îmi place."
+      },
+      {
+       "id": "d.10",
+       "es": "Tú no quieres comer la sopa porque no te gusta.",
+       "lv": "Tu nu vrei să mănânci supa pentru că nu îți place."
+      },
+      {
+       "id": "d.11",
+       "es": "Él no quiere comer la sopa porque no le gusta.",
+       "lv": "El nu vrea să mănânce supa pentru că nu îi place."
+      },
+      {
+       "id": "d.12",
+       "es": "Ella no quiere comer la sopa porque no le gusta.",
+       "lv": "Ea nu vrea să mănânce supa pentru că nu îi place."
+      },
+      {
+       "id": "d.13",
+       "es": "El niño no quiere comer la sopa porque no le gusta.",
+       "lv": "Copilul nu vrea să mănânce supa pentru că nu îi place."
+      },
+      {
+       "id": "d.14",
+       "es": "Nosotros no queremos comer la sopa porque no nos gusta.",
+       "lv": "Noi nu vrem să mâncăm supa pentru că nu ne place."
+      },
+      {
+       "id": "d.15",
+       "es": "Vosotros no queréis comer la sopa porque no os gusta.",
+       "lv": "Voi nu vreți să mâncați supa pentru că nu vă place."
+      },
+      {
+       "id": "d.16",
+       "es": "Ellos no quieren comer la sopa porque no les gusta.",
+       "lv": "Ei nu vor să mănânce supa pentru că nu le place."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Cuvinte",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "tener que",
+       "lv": "a trebui, a fi nevoit",
+       "ipa": "teNER ke"
+      },
+      {
+       "id": "v.2",
+       "es": "yo tengo que",
+       "lv": "eu trebuie, eu trebuie să fac"
+      },
+      {
+       "id": "v.3",
+       "es": "tú tienes que",
+       "lv": "tu trebuie, tu trebuie să faci"
+      },
+      {
+       "id": "v.4",
+       "es": "él tiene que",
+       "lv": "el trebuie, el trebuie să facă"
+      },
+      {
+       "id": "v.5",
+       "es": "ella tiene que",
+       "lv": "ea trebuie, ea trebuie să facă"
+      },
+      {
+       "id": "v.6",
+       "es": "nosotros tenemos que",
+       "lv": "noi trebuie, noi trebuie să facem"
+      },
+      {
+       "id": "v.7",
+       "es": "vosotros tenéis que",
+       "lv": "voi trebuie, voi trebuie să faceți"
+      },
+      {
+       "id": "v.8",
+       "es": "ellos tienen que",
+       "lv": "ei trebuie, ei trebuie să facă"
+      },
+      {
+       "id": "v.9",
+       "es": "estudiar",
+       "lv": "a învăța",
+       "ipa": "estuDIAR"
+      },
+      {
+       "id": "v.10",
+       "es": "avanzar",
+       "lv": "a merge înainte, a progresa",
+       "ipa": "abanTHAR"
+      },
+      {
+       "id": "v.11",
+       "es": "querer",
+       "lv": "a vrea",
+       "ipa": "keRER"
+      },
+      {
+       "id": "v.12",
+       "es": "yo quiero",
+       "lv": "eu vreau"
+      },
+      {
+       "id": "v.13",
+       "es": "tú quieres",
+       "lv": "tu vrei"
+      },
+      {
+       "id": "v.14",
+       "es": "él quiere",
+       "lv": "el vrea"
+      },
+      {
+       "id": "v.15",
+       "es": "ella quiere",
+       "lv": "ea vrea"
+      },
+      {
+       "id": "v.16",
+       "es": "nosotros queremos",
+       "lv": "noi vrem"
+      },
+      {
+       "id": "v.17",
+       "es": "vosotros queréis",
+       "lv": "voi vreți"
+      },
+      {
+       "id": "v.18",
+       "es": "ellos quieren",
+       "lv": "ei / ele vor"
+      },
+      {
+       "id": "v.19",
+       "es": "gustar",
+       "lv": "a plăcea",
+       "ipa": "gusTAR"
+      },
+      {
+       "id": "v.20",
+       "es": "me gusta",
+       "lv": "îmi place",
+       "ipa": "me GUSta"
+      },
+      {
+       "id": "v.21",
+       "es": "no me gusta",
+       "lv": "nu îmi place",
+       "ipa": "no me GUSta"
+      },
+      {
+       "id": "v.22",
+       "es": "la sopa",
+       "lv": "supă",
+       "ipa": "la SOpa"
+      },
+      {
+       "id": "v.23",
+       "es": "comer",
+       "lv": "a mânca",
+       "ipa": "koMER"
+      },
+      {
+       "id": "v.24",
+       "es": "me",
+       "lv": "îmi, mie",
+       "ipa": "me"
+      },
+      {
+       "id": "v.25",
+       "es": "te",
+       "lv": "îți, ție",
+       "ipa": "te"
+      },
+      {
+       "id": "v.26",
+       "es": "le",
+       "lv": "îi, lui, ei",
+       "ipa": "le"
+      },
+      {
+       "id": "v.27",
+       "es": "nos",
+       "lv": "ne, nouă",
+       "ipa": "nos"
+      },
+      {
+       "id": "v.28",
+       "es": "os",
+       "lv": "vă, vouă",
+       "ipa": "os"
+      },
+      {
+       "id": "v.29",
+       "es": "les",
+       "lv": "le, lor",
+       "ipa": "les"
+      },
+      {
+       "id": "v.30",
+       "es": "porque",
+       "lv": "pentru că, fiindcă",
+       "ipa": "PORke"
+      },
+      {
+       "id": "v.31",
+       "es": "hoy",
+       "lv": "azi",
+       "ipa": "oi"
+      },
+      {
+       "id": "v.32",
+       "es": "comprar",
+       "lv": "a cumpăra",
+       "ipa": "komPRAR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatică",
+   "groups": [
+    {
+     "title": "*tener que* — a trebui",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "*tener que* + infinitivul înseamnă „a trebui să”. În română „trebuie” rămâne neschimbat („trebuie să înveți”, „trebuie să învățăm”), dar în spaniolă verbul se conjugă: *tengo que estudiar*, *tienes que escribir*."
+      },
+      {
+       "id": "g1.1",
+       "es": "yo tengo que estudiar",
+       "lv": "eu trebuie să învăț"
+      },
+      {
+       "id": "g1.2",
+       "es": "tú tienes que estudiar",
+       "lv": "tu trebuie să înveți"
+      },
+      {
+       "id": "g1.3",
+       "es": "él / ella tiene que estudiar",
+       "lv": "el / ea trebuie să învețe"
+      },
+      {
+       "id": "g1.4",
+       "es": "nosotros tenemos que estudiar",
+       "lv": "noi trebuie să învățăm"
+      },
+      {
+       "id": "g1.5",
+       "es": "vosotros tenéis que estudiar",
+       "lv": "voi trebuie să învățați"
+      },
+      {
+       "id": "g1.6",
+       "es": "ellos / ellas tienen que estudiar",
+       "lv": "ei / ele trebuie să învețe"
+      }
+     ],
+     "id": "g-tq"
+    },
+    {
+     "title": "*querer* — a vrea",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "În silaba accentuată, e devine ie, la fel ca la *cerrar*."
+      },
+      {
+       "id": "g2.1",
+       "es": "yo quiero",
+       "lv": "eu vreau"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú quieres",
+       "lv": "tu vrei"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella quiere",
+       "lv": "el / ea vrea"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros queremos",
+       "lv": "noi vrem"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros queréis",
+       "lv": "voi vreți"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas quieren",
+       "lv": "ei / ele vor"
+      }
+     ],
+     "id": "g-querer"
+    },
+    {
+     "title": "*gustar* — a plăcea",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "*gustar* se folosește la fel ca „a plăcea” în română: persoana căreia îi place este *me, te, le, nos, os, les* (îmi, îți, îi ...), iar ceea ce place este subiectul propoziției."
+      },
+      {
+       "id": "g3.2",
+       "es": "Me gusta la sopa.",
+       "lv": "Îmi place supa."
+      },
+      {
+       "id": "g3.3",
+       "es": "No le gusta la sopa.",
+       "lv": "Lui nu îi place supa."
+      },
+      {
+       "id": "g3.4",
+       "es": "Nos gustan las flores.",
+       "lv": "Ne plac florile."
+      },
+      {
+       "id": "g3.5",
+       "lv": "Dacă ceea ce place este la plural, se spune *gustan*, ca „plac” în română."
+      }
+     ],
+     "id": "g-gustar"
+    },
+    {
+     "title": "Important",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "În română spunem „trebuie să învăț”, „trebuie să scrii”, „trebuie să vină”. În spaniolă, în astfel de propoziții se folosește *tener que*."
+      },
+      {
+       "id": "g4.2",
+       "es": "Tengo que estudiar.",
+       "lv": "Trebuie să învăț."
+      },
+      {
+       "id": "g4.3",
+       "es": "Tienes que escribir la carta.",
+       "lv": "Tu trebuie să scrii scrisoarea."
+      },
+      {
+       "id": "g4.4",
+       "es": "Tiene que venir hoy.",
+       "lv": "El trebuie să vină azi."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronunție",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Literele qu se pronunță k: *querer* (keRER), *quiero* (KIEro)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Litera g înainte de a, o și u se pronunță ca g din „gară”: *gusta* (GUSta)."
+      },
+      {
+       "id": "i.3",
+       "lv": "În Spania, litera z se pronunță th: *avanzar* (abanTHAR)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Litera h nu se pronunță, iar oy se pronunță oi: *hoy* (oi)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Tradu",
+   "intro": "Spune în spaniolă. Apoi vezi răspunsul pe cartonaș.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Cine vrea să învețe cu sârguință?",
+       "es": "¿Quién quiere estudiar con aplicación?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Toți elevii vor să învețe cu sârguință.",
+       "es": "Todos los alumnos quieren estudiar con aplicación."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Cine trebuie să vină azi?",
+       "es": "¿Quién tiene que venir hoy?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Eu trebuie să vin azi.",
+       "es": "Tengo que venir hoy.",
+       "also": [
+        "Hoy tengo que venir."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Tu trebuie să scrii scrisoarea.",
+       "es": "Tienes que escribir la carta."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Cine trebuie să învețe cu sârguință?",
+       "es": "¿Quién tiene que estudiar con aplicación?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Elevii trebuie să învețe cu sârguință.",
+       "es": "Los alumnos tienen que estudiar con aplicación."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Nu vreau să mănânc supa pentru că nu îmi place.",
+       "es": "No quiero comer la sopa porque no me gusta."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Cine vrea să mănânce supa?",
+       "es": "¿Quién quiere comer la sopa?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Isabel vrea să mănânce supa.",
+       "es": "Isabel quiere comer la sopa."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Cine trebuie să citească cartea?",
+       "es": "¿Quién tiene que leer el libro?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Fratele trebuie să citească cartea.",
+       "es": "El hermano tiene que leer el libro."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Nu vreau să cânt.",
+       "es": "No quiero cantar."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Tatăl trebuie să cumpere o masă.",
+       "es": "El padre tiene que comprar una mesa."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

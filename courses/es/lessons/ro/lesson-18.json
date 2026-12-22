@@ -1,0 +1,796 @@
+{
+ "id": "lesson18",
+ "title": "Lecția 18",
+ "subtitle": "¿adónde? / ¿dónde?, a / en / sobre",
+ "intro": "A optsprezecea lecție: ¿adónde? (încotro?) și ¿dónde? (unde?), prepozițiile a, en, sobre și junto a.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Text / Lectură",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Adónde vas?",
+       "lv": "Încotro mergi?"
+      },
+      {
+       "id": "d.2",
+       "es": "Voy a la mesa.",
+       "lv": "Merg la masă."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Dónde estás?",
+       "lv": "Unde stai?"
+      },
+      {
+       "id": "d.4",
+       "es": "Estoy de pie junto a la mesa.",
+       "lv": "Stau lângă masă."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Qué llevas?",
+       "lv": "Ce duci?"
+      },
+      {
+       "id": "d.6",
+       "es": "Llevo una cesta con manzanas.",
+       "lv": "Duc un coș cu mere."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Dónde pones la cesta?",
+       "lv": "Unde pui coșul?"
+      },
+      {
+       "id": "d.8",
+       "es": "Pongo la cesta en el banco.",
+       "lv": "Pun coșul pe bancă."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Dónde está la cesta?",
+       "lv": "Unde stă coșul?"
+      },
+      {
+       "id": "d.10",
+       "es": "La cesta está en el banco.",
+       "lv": "Coșul stă pe bancă."
+      },
+      {
+       "id": "d.11",
+       "es": "En el suelo hay una cesta pequeña.",
+       "lv": "Pe podea stă un coșuleț."
+      },
+      {
+       "id": "d.12",
+       "es": "¿Dónde pones diez manzanas?",
+       "lv": "Unde pui zece mere?"
+      },
+      {
+       "id": "d.13",
+       "es": "Pongo diez manzanas en la cesta pequeña.",
+       "lv": "Pun zece mere în coșuleț."
+      },
+      {
+       "id": "d.14",
+       "es": "¿Dónde están las manzanas?",
+       "lv": "Unde sunt merele?"
+      },
+      {
+       "id": "d.15",
+       "es": "Las manzanas están en la cesta pequeña.",
+       "lv": "Merele sunt în coșuleț."
+      },
+      {
+       "id": "d.16",
+       "es": "En el suelo hay un cubo con agua.",
+       "lv": "Pe podea stă o găleată cu apă."
+      },
+      {
+       "id": "d.17",
+       "es": "¡Echa el agua en la jarra!",
+       "lv": "Toarnă apa în ulcior!"
+      },
+      {
+       "id": "d.18",
+       "es": "¿Dónde echas el agua?",
+       "lv": "Unde torni apa?"
+      },
+      {
+       "id": "d.19",
+       "es": "Echo el agua en la jarra.",
+       "lv": "Torn apa în ulcior."
+      },
+      {
+       "id": "d.20",
+       "es": "¿Dónde está el agua ahora?",
+       "lv": "Unde este apa acum?"
+      },
+      {
+       "id": "d.21",
+       "es": "El agua está ahora en la jarra.",
+       "lv": "Apa este acum în ulcior."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Cuvinte",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "¿adónde?",
+       "lv": "încotro?",
+       "ipa": "aDONde"
+      },
+      {
+       "id": "v.2",
+       "es": "¿dónde?",
+       "lv": "unde?",
+       "ipa": "DONde"
+      },
+      {
+       "id": "v.3",
+       "es": "llevar",
+       "lv": "a duce",
+       "ipa": "ieBAR"
+      },
+      {
+       "id": "v.4",
+       "es": "yo llevo",
+       "lv": "eu duc",
+       "ipa": "io IEbo"
+      },
+      {
+       "id": "v.5",
+       "es": "tú llevas",
+       "lv": "tu duci",
+       "ipa": "tu IEbas"
+      },
+      {
+       "id": "v.6",
+       "es": "él / ella lleva",
+       "lv": "el / ea duce",
+       "ipa": "el / Eia IEba"
+      },
+      {
+       "id": "v.7",
+       "es": "la cesta",
+       "lv": "coș",
+       "ipa": "la THESta"
+      },
+      {
+       "id": "v.8",
+       "es": "las cestas",
+       "lv": "coșuri",
+       "ipa": "las THEStas"
+      },
+      {
+       "id": "v.9",
+       "es": "la cesta pequeña",
+       "lv": "coșuleț",
+       "ipa": "la THESta peKEnia"
+      },
+      {
+       "id": "v.10",
+       "es": "poner",
+       "lv": "a pune",
+       "ipa": "poNER"
+      },
+      {
+       "id": "v.11",
+       "es": "yo pongo",
+       "lv": "eu pun",
+       "ipa": "io PONgo"
+      },
+      {
+       "id": "v.12",
+       "es": "meter",
+       "lv": "a pune înăuntru, a băga",
+       "ipa": "meTER"
+      },
+      {
+       "id": "v.13",
+       "es": "el agua",
+       "lv": "apă",
+       "ipa": "el Agua"
+      },
+      {
+       "id": "v.14",
+       "es": "echar",
+       "lv": "a turna",
+       "ipa": "eCIAR"
+      },
+      {
+       "id": "v.15",
+       "es": "la jarra",
+       "lv": "ulcior",
+       "ipa": "la HArra"
+      },
+      {
+       "id": "v.16",
+       "es": "las jarras",
+       "lv": "ulcioare",
+       "ipa": "las HArras"
+      },
+      {
+       "id": "v.17",
+       "es": "ahora",
+       "lv": "acum",
+       "ipa": "aOra"
+      },
+      {
+       "id": "v.18",
+       "es": "junto a",
+       "lv": "lângă",
+       "ipa": "HUNto a"
+      },
+      {
+       "id": "v.19",
+       "es": "en",
+       "lv": "pe, în",
+       "ipa": "en"
+      },
+      {
+       "id": "v.20",
+       "es": "sobre",
+       "lv": "pe (deasupra)",
+       "ipa": "SObre"
+      },
+      {
+       "id": "v.21",
+       "es": "a",
+       "lv": "la, în (direcție)",
+       "ipa": "a"
+      },
+      {
+       "id": "v.22",
+       "es": "la mesa",
+       "lv": "masă",
+       "ipa": "la MEsa"
+      },
+      {
+       "id": "v.23",
+       "es": "el banco",
+       "lv": "bancă",
+       "ipa": "el BANko"
+      },
+      {
+       "id": "v.24",
+       "es": "el suelo",
+       "lv": "podea",
+       "ipa": "el SUElo"
+      },
+      {
+       "id": "v.25",
+       "es": "el cubo",
+       "lv": "găleată",
+       "ipa": "el KUbo"
+      },
+      {
+       "id": "v.26",
+       "es": "la mochila",
+       "lv": "ghiozdan",
+       "ipa": "la moCIla"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatică",
+   "groups": [
+    {
+     "title": "*¿adónde?* și *¿dónde?*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "În spaniolă substantivul nu își schimbă forma. Prepoziția arată încotro mergem și unde ne aflăm: pentru direcție *a*, pentru loc *en*."
+      }
+     ],
+     "id": "g-ad"
+    },
+    {
+     "title": "Încotro? — *¿adónde?* → *a*",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Dacă acțiunea arată o direcție (a merge, a veni, a alerga undeva), se întreabă *¿adónde?* și se folosește *a* (*a* + *el* = *al*)."
+      },
+      {
+       "id": "g2.1",
+       "es": "Voy a la mesa.",
+       "lv": "Merg la masă."
+      },
+      {
+       "id": "g2.2",
+       "es": "Los niños van al bosque.",
+       "lv": "Copiii merg în pădure."
+      },
+      {
+       "id": "g2.3",
+       "es": "La granjera va a la cocina.",
+       "lv": "Fermiera merge la bucătărie."
+      }
+     ],
+     "id": "g-a"
+    },
+    {
+     "title": "Unde? — *¿dónde?* → *en*",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Dacă acțiunea arată locul unde se află ceva, se întreabă *¿dónde?* și se folosește *en*. *en* înseamnă atât „pe”, cât și „în”."
+      },
+      {
+       "id": "g3.1",
+       "es": "La cesta está en el banco.",
+       "lv": "Coșul stă pe bancă."
+      },
+      {
+       "id": "g3.2",
+       "es": "Las manzanas están en la cesta pequeña.",
+       "lv": "Merele sunt în coșuleț."
+      },
+      {
+       "id": "g3.3",
+       "es": "El agua está en la jarra.",
+       "lv": "Apa este în ulcior."
+      }
+     ],
+     "id": "g-en"
+    },
+    {
+     "title": "A pune, a băga, a turna — tot *en*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "După *poner* (a pune), *meter* (a băga) și *echar* (a turna) în spaniolă se spune *en* și se întreabă *¿dónde?*, deși este vorba de o mișcare. La fel spunem în română: „Unde pui coșul? — Pe bancă.”"
+      },
+      {
+       "id": "g4.2",
+       "es": "Pongo la cesta en el banco.",
+       "lv": "Pun coșul pe bancă."
+      },
+      {
+       "id": "g4.3",
+       "es": "Echo el agua en la jarra.",
+       "lv": "Torn apa în ulcior."
+      },
+      {
+       "id": "g4.4",
+       "es": "Meto los cuadernos en la mochila.",
+       "lv": "Pun caietele în ghiozdan."
+      }
+     ],
+     "id": "g-poner"
+    },
+    {
+     "title": "*junto a* și *sobre*",
+     "items": [
+      {
+       "id": "g5.1",
+       "es": "junto a la mesa",
+       "lv": "lângă masă"
+      },
+      {
+       "id": "g5.2",
+       "es": "junto al árbol",
+       "lv": "lângă copac"
+      },
+      {
+       "id": "g5.3",
+       "es": "sobre el armario",
+       "lv": "pe dulap"
+      },
+      {
+       "id": "g5.4",
+       "lv": "*sobre* se folosește când trebuie spus clar că ceva se află deasupra: *en el armario* poate însemna și „în dulap”."
+      }
+     ],
+     "id": "g-junto"
+    },
+    {
+     "title": "Verbe cu *¿adónde?*",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "Aceste verbe arată adesea o direcție: după ele urmează *a*."
+      },
+      {
+       "id": "g6.1",
+       "es": "ir",
+       "lv": "a merge"
+      },
+      {
+       "id": "g6.2",
+       "es": "venir",
+       "lv": "a veni"
+      },
+      {
+       "id": "g6.3",
+       "es": "correr",
+       "lv": "a alerga"
+      },
+      {
+       "id": "g6.4",
+       "es": "volar",
+       "lv": "a zbura"
+      },
+      {
+       "id": "g6.5",
+       "es": "saltar",
+       "lv": "a sări"
+      },
+      {
+       "id": "g6.6",
+       "es": "subir",
+       "lv": "a urca"
+      }
+     ],
+     "id": "g-virz"
+    },
+    {
+     "title": "Verbe cu *¿dónde?*",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Aceste verbe arată adesea un loc: după ele urmează *en*."
+      },
+      {
+       "id": "g7.1",
+       "es": "estar",
+       "lv": "a fi, a se afla"
+      },
+      {
+       "id": "g7.2",
+       "es": "trabajar",
+       "lv": "a lucra"
+      },
+      {
+       "id": "g7.3",
+       "es": "vivir",
+       "lv": "a locui, a trăi"
+      },
+      {
+       "id": "g7.4",
+       "es": "estar sentado",
+       "lv": "a sta jos, a ședea"
+      },
+      {
+       "id": "g7.5",
+       "es": "jugar",
+       "lv": "a se juca, a juca"
+      },
+      {
+       "id": "g7.6",
+       "es": "buscar",
+       "lv": "a căuta"
+      }
+     ],
+     "id": "g-vieta"
+    },
+    {
+     "title": "*el agua*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "*agua* este un cuvânt feminin, dar la singular se pune înaintea lui *el*, pentru că începe cu a accentuat (vezi pagina „Articolele”). La plural — *las aguas*."
+      }
+     ],
+     "id": "g-agua"
+    },
+    {
+     "title": "Nume de materii",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Numele de materii stau de obicei fără articol."
+      },
+      {
+       "id": "g9.2",
+       "es": "Bebo leche.",
+       "lv": "Beau lapte."
+      },
+      {
+       "id": "g9.3",
+       "es": "En el cubo hay agua.",
+       "lv": "În găleată este apă."
+      },
+      {
+       "id": "g9.4",
+       "lv": "Dacă vorbim despre o anumită cantitate dintr-o materie, folosim articolul."
+      },
+      {
+       "id": "g9.5",
+       "es": "Echo el agua en la jarra.",
+       "lv": "Torn apa în ulcior."
+      }
+     ],
+     "id": "g-viela"
+    },
+    {
+     "title": "*en* + loc în română",
+     "items": [
+      {
+       "id": "g10.1",
+       "lv": "În română, *en* + loc se traduce de obicei prin „în” sau „pe”."
+      },
+      {
+       "id": "g10.2",
+       "es": "en el cubo",
+       "lv": "în găleată"
+      },
+      {
+       "id": "g10.3",
+       "es": "en la habitación",
+       "lv": "în cameră"
+      }
+     ],
+     "id": "g-lok"
+    },
+    {
+     "title": "*poner* și *llevar*",
+     "items": [
+      {
+       "id": "g11.0",
+       "lv": "La persoana „eu”, *poner* are forma *pongo*, celelalte forme sunt regulate. *llevar* se conjugă ca *cantar*."
+      },
+      {
+       "id": "g11.1",
+       "es": "yo pongo",
+       "lv": "eu pun"
+      },
+      {
+       "id": "g11.2",
+       "es": "tú pones",
+       "lv": "tu pui"
+      },
+      {
+       "id": "g11.3",
+       "es": "él / ella pone",
+       "lv": "el / ea pune"
+      },
+      {
+       "id": "g11.4",
+       "es": "nosotros ponemos",
+       "lv": "noi punem"
+      },
+      {
+       "id": "g11.5",
+       "es": "vosotros ponéis",
+       "lv": "voi puneți"
+      },
+      {
+       "id": "g11.6",
+       "es": "ellos / ellas ponen",
+       "lv": "ei / ele pun"
+      }
+     ],
+     "id": "g-pongo"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronunție",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "În cuvântul *¿adónde?* este accentuată silaba DON: aDONde."
+      },
+      {
+       "id": "i.2",
+       "lv": "Literele ll se pronunță ca i din „iarnă”: *llevar* (ieBAR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Literele ch se pronunță ca c din „cer” sau ci din „ciocan”: *echar* (eCIAR), *mochila* (moCIla)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Litera j se pronunță h: *jarra* (HArra), *junto* (HUNto)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Litera h nu se pronunță: *ahora* (aOra)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Exercițiu",
+   "intro": "Încotro? — *a* (*al*), unde? — *en*. Răspunde la întrebare.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "¿Adónde va la niña? (el bosque, el jardín, el prado, el patio) → La niña va al bosque, al jardín, al prado, al patio.",
+       "lv": "întrebare → răspuns"
+      },
+      {
+       "id": "u.2",
+       "es": "¿Dónde juega? (el bosque, el jardín, el prado, el patio) → Juega en el bosque, en el jardín, en el prado, en el patio.",
+       "lv": "întrebare → răspuns"
+      },
+      {
+       "id": "u.3",
+       "es": "¿Adónde va la granjera? (la cocina, la habitación, la sala, el sótano) → La granjera va a la cocina, a la habitación, a la sala, al sótano.",
+       "lv": "întrebare → răspuns"
+      },
+      {
+       "id": "u.4",
+       "es": "¿Dónde trabaja? (la cocina, la habitación, la sala, el sótano) → Trabaja en la cocina, en la habitación, en la sala, en el sótano.",
+       "lv": "întrebare → răspuns"
+      },
+      {
+       "id": "u.5",
+       "es": "¿Dónde pones el plato? (el banco, la silla, la mesa, el alféizar) → Pongo el plato en el banco, en la silla, en la mesa, en el alféizar.",
+       "lv": "întrebare → răspuns"
+      },
+      {
+       "id": "u.6",
+       "es": "¿Dónde está el plato? (el banco, la silla, la mesa, el alféizar) → El plato está en el banco, en la silla, en la mesa, en el alféizar.",
+       "lv": "întrebare → răspuns"
+      },
+      {
+       "id": "u.7",
+       "es": "¿Adónde va el hombre? (esta ventana, aquella mesa, la pared, el árbol) → El hombre va a esta ventana, a aquella mesa, a la pared, al árbol.",
+       "lv": "întrebare → răspuns"
+      },
+      {
+       "id": "u.8",
+       "es": "¿Dónde está el hombre? (esta ventana, aquella mesa, la pared, el árbol) → El hombre está junto a esta ventana, junto a aquella mesa, junto a la pared, junto al árbol.",
+       "lv": "întrebare → răspuns"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Tradu",
+   "intro": "Spune în spaniolă. Apoi vezi răspunsul pe cartonaș.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Încotro vine îngrijitorul?",
+       "es": "¿Adónde viene el conserje?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "El vine în cameră.",
+       "es": "Viene a la habitación."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Unde lucrează el?",
+       "es": "¿Dónde trabaja?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "El lucrează în cameră.",
+       "es": "Trabaja en la habitación."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Bărbatul pune banca lângă fereastră.",
+       "es": "El hombre pone el banco junto a la ventana."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Banca stă lângă fereastră.",
+       "es": "El banco está junto a la ventana."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Copiii merg în pădure.",
+       "es": "Los niños van al bosque."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "În pădure, ei culeg fructe de pădure.",
+       "es": "Recogen bayas en el bosque.",
+       "also": [
+        "En el bosque recogen bayas."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Ei găsesc în pădure multe fructe de pădure.",
+       "es": "Encuentran muchas bayas en el bosque.",
+       "also": [
+        "En el bosque encuentran muchas bayas."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Mama pune coșul pe dulap.",
+       "es": "La madre pone la cesta sobre el armario."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Coșul stă pe dulap.",
+       "es": "La cesta está sobre el armario."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Elevul pune caietele în ghiozdan.",
+       "es": "El alumno mete los cuadernos en la mochila."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Unde sunt caietele?",
+       "es": "¿Dónde están los cuadernos?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Caietele sunt acum în ghiozdan.",
+       "es": "Los cuadernos están ahora en la mochila.",
+       "also": [
+        "Ahora los cuadernos están en la mochila."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Încotro merge profesorul?",
+       "es": "¿Adónde va el profesor?"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "El merge în clasă.",
+       "es": "Va al aula.",
+       "also": [
+        "Va a clase."
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Unde stă așezat profesorul?",
+       "es": "¿Dónde está sentado el profesor?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Profesorul stă așezat în clasă.",
+       "es": "El profesor está sentado en el aula."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,788 @@
+{
+ "id": "lesson16",
+ "title": "Lecția 16",
+ "subtitle": "cui? — a, le / les, dar, acercarse",
+ "intro": "A șaisprezecea lecție: cui? (a, al, le, les), dar, acercarse și exerciții.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Text / Lectură",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿A quién le regala el padre un libro?",
+       "lv": "Cui îi dăruiește tatăl o carte?"
+      },
+      {
+       "id": "d.2",
+       "es": "El padre le regala un libro al hijo.",
+       "lv": "Tatăl îi dăruiește fiului o carte."
+      },
+      {
+       "id": "d.3",
+       "es": "El padre les regala libros a los hijos.",
+       "lv": "Tatăl le dăruiește fiilor cărți."
+      },
+      {
+       "id": "d.4",
+       "es": "¿A quién se acerca la madre?",
+       "lv": "De cine se apropie mama?"
+      },
+      {
+       "id": "d.5",
+       "es": "La madre se acerca a la hija.",
+       "lv": "Mama se apropie de fiică."
+      },
+      {
+       "id": "d.6",
+       "es": "La madre se acerca a las hijas.",
+       "lv": "Mama se apropie de fiice."
+      },
+      {
+       "id": "d.7",
+       "es": "¿A quién le da la granjera pan y leche?",
+       "lv": "Cui îi dă fermiera pâine și lapte?"
+      },
+      {
+       "id": "d.8",
+       "es": "La granjera le da pan y leche al niño.",
+       "lv": "Fermiera îi dă copilului pâine și lapte."
+      },
+      {
+       "id": "d.9",
+       "es": "La granjera les da pan y leche a los niños.",
+       "lv": "Fermiera le dă copiilor pâine și lapte."
+      },
+      {
+       "id": "d.10",
+       "es": "¿A quién obedecen los niños?",
+       "lv": "De cine ascultă copiii?"
+      },
+      {
+       "id": "d.11",
+       "es": "Obedecen a los padres.",
+       "lv": "Ei ascultă de părinți."
+      },
+      {
+       "id": "d.12",
+       "es": "¿A quién obedece el perro?",
+       "lv": "De cine ascultă câinele?"
+      },
+      {
+       "id": "d.13",
+       "es": "El perro obedece al granjero.",
+       "lv": "Câinele ascultă de fermier."
+      },
+      {
+       "id": "d.14",
+       "es": "¿A quién pertenecen los campos, los prados y los bosques?",
+       "lv": "Cui aparțin câmpurile, pajiștile și pădurile?"
+      },
+      {
+       "id": "d.15",
+       "es": "Los campos, los prados y los bosques pertenecen a los campesinos y a las campesinas.",
+       "lv": "Câmpurile, pajiștile și pădurile aparțin țăranilor și țărăncilor."
+      },
+      {
+       "id": "d.16",
+       "es": "¿A quién sigue el perro?",
+       "lv": "Pe cine urmează câinele?"
+      },
+      {
+       "id": "d.17",
+       "es": "El perro sigue al cazador.",
+       "lv": "Câinele îl urmează pe vânător."
+      },
+      {
+       "id": "d.18",
+       "es": "El perro es fiel al cazador.",
+       "lv": "Câinele îi este credincios vânătorului."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Cuvinte",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "¿a quién?",
+       "lv": "cui?",
+       "ipa": "a KIEN"
+      },
+      {
+       "id": "v.2",
+       "es": "regalar",
+       "lv": "a dărui",
+       "ipa": "regaLAR"
+      },
+      {
+       "id": "v.3",
+       "es": "al hijo",
+       "lv": "fiului",
+       "ipa": "al Iho"
+      },
+      {
+       "id": "v.4",
+       "es": "a los hijos",
+       "lv": "fiilor",
+       "ipa": "a los Ihos"
+      },
+      {
+       "id": "v.5",
+       "es": "acercarse",
+       "lv": "a se apropia",
+       "ipa": "atherKARse"
+      },
+      {
+       "id": "v.6",
+       "es": "yo me acerco",
+       "lv": "eu mă apropii",
+       "ipa": "io me aTHERko"
+      },
+      {
+       "id": "v.7",
+       "es": "tú te acercas",
+       "lv": "tu te apropii",
+       "ipa": "tu te aTHERkas"
+      },
+      {
+       "id": "v.8",
+       "es": "dar",
+       "lv": "a da",
+       "ipa": "dar"
+      },
+      {
+       "id": "v.9",
+       "es": "yo doy",
+       "lv": "eu dau",
+       "ipa": "io doi"
+      },
+      {
+       "id": "v.10",
+       "es": "tú das",
+       "lv": "tu dai",
+       "ipa": "tu das"
+      },
+      {
+       "id": "v.11",
+       "es": "él da",
+       "lv": "el dă",
+       "ipa": "el da"
+      },
+      {
+       "id": "v.12",
+       "es": "la granjera",
+       "lv": "fermieră",
+       "ipa": "la granHEra"
+      },
+      {
+       "id": "v.13",
+       "es": "el pan",
+       "lv": "pâine",
+       "ipa": "el pan"
+      },
+      {
+       "id": "v.14",
+       "es": "la leche",
+       "lv": "lapte",
+       "ipa": "la LEce"
+      },
+      {
+       "id": "v.15",
+       "es": "obedecer",
+       "lv": "a asculta (de cineva)",
+       "ipa": "obedeTHER"
+      },
+      {
+       "id": "v.16",
+       "es": "el granjero",
+       "lv": "fermier",
+       "ipa": "el granHEro"
+      },
+      {
+       "id": "v.17",
+       "es": "pertenecer",
+       "lv": "a aparține",
+       "ipa": "perteneTHER"
+      },
+      {
+       "id": "v.18",
+       "es": "el campo",
+       "lv": "câmp, ogor",
+       "ipa": "el KAMpo"
+      },
+      {
+       "id": "v.19",
+       "es": "los campos",
+       "lv": "câmpuri, ogoare",
+       "ipa": "los KAMpos"
+      },
+      {
+       "id": "v.20",
+       "es": "el prado",
+       "lv": "pajiște",
+       "ipa": "el PRAdo"
+      },
+      {
+       "id": "v.21",
+       "es": "los prados",
+       "lv": "pajiști",
+       "ipa": "los PRAdos"
+      },
+      {
+       "id": "v.22",
+       "es": "el bosque",
+       "lv": "pădure",
+       "ipa": "el BOSke"
+      },
+      {
+       "id": "v.23",
+       "es": "los bosques",
+       "lv": "păduri",
+       "ipa": "los BOSkes"
+      },
+      {
+       "id": "v.24",
+       "es": "el campesino",
+       "lv": "țăran",
+       "ipa": "el kampeSIno"
+      },
+      {
+       "id": "v.25",
+       "es": "la campesina",
+       "lv": "țărancă",
+       "ipa": "la kampeSIna"
+      },
+      {
+       "id": "v.26",
+       "es": "seguir",
+       "lv": "a urma",
+       "ipa": "seGHIR"
+      },
+      {
+       "id": "v.27",
+       "es": "el cazador",
+       "lv": "vânător",
+       "ipa": "el kathaDOR"
+      },
+      {
+       "id": "v.28",
+       "es": "fiel",
+       "lv": "credincios",
+       "ipa": "fiel"
+      },
+      {
+       "id": "v.29",
+       "es": "le",
+       "lv": "îi, lui, ei",
+       "ipa": "le"
+      },
+      {
+       "id": "v.30",
+       "es": "les",
+       "lv": "le, lor",
+       "ipa": "les"
+      },
+      {
+       "id": "v.31",
+       "es": "los padres",
+       "lv": "părinți (și: tați)",
+       "ipa": "los PAdres"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatică",
+   "groups": [
+    {
+     "title": "Cui? — *¿a quién?*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "În spaniolă substantivul nu își schimbă forma. Cazul dativ din română („cui?” — „băiatului”) se exprimă cu prepoziția *a*: *¿a quién?* — cui?"
+      },
+      {
+       "id": "g1.2",
+       "es": "¿A quién le da pan la granjera?",
+       "lv": "Cui îi dă fermiera pâine?"
+      },
+      {
+       "id": "g1.3",
+       "es": "La granjera le da pan al niño.",
+       "lv": "Fermiera îi dă copilului pâine."
+      }
+     ],
+     "id": "g-aquien"
+    },
+    {
+     "title": "Singular",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "*a* + *el* se contopesc într-un singur cuvânt, *al*. *a la* rămâne în două cuvinte."
+      },
+      {
+       "id": "g2.1",
+       "es": "el hijo → al hijo",
+       "lv": "fiul → fiului"
+      },
+      {
+       "id": "g2.2",
+       "es": "la hija → a la hija",
+       "lv": "fiica → fiicei"
+      },
+      {
+       "id": "g2.3",
+       "es": "el niño → al niño",
+       "lv": "copilul → copilului"
+      },
+      {
+       "id": "g2.4",
+       "es": "un hijo → a un hijo",
+       "lv": "un fiu → unui fiu"
+      },
+      {
+       "id": "g2.5",
+       "es": "una madre → a una madre",
+       "lv": "o mamă → unei mame"
+      }
+     ],
+     "id": "g-vsk"
+    },
+    {
+     "title": "Plural",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "La plural, *a* nu se contopește cu articolul."
+      },
+      {
+       "id": "g3.1",
+       "es": "los hijos → a los hijos",
+       "lv": "fiii → fiilor"
+      },
+      {
+       "id": "g3.2",
+       "es": "las hijas → a las hijas",
+       "lv": "fiicele → fiicelor"
+      },
+      {
+       "id": "g3.3",
+       "es": "los niños → a los niños",
+       "lv": "copiii → copiilor"
+      }
+     ],
+     "id": "g-dsk"
+    },
+    {
+     "title": "*le* și *les*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Când dăm, dăruim sau spunem ceva cuiva, în spaniolă se pune de obicei înaintea verbului și *le* (îi) sau *les* (le) — chiar dacă aceeași persoană este numită la sfârșitul propoziției. La fel este în română: îi dă copilului."
+      },
+      {
+       "id": "g4.2",
+       "es": "El padre le regala un libro al hijo.",
+       "lv": "Tatăl îi dăruiește fiului o carte."
+      },
+      {
+       "id": "g4.3",
+       "es": "El padre les regala libros a los hijos.",
+       "lv": "Tatăl le dăruiește fiilor cărți."
+      }
+     ],
+     "id": "g-le"
+    },
+    {
+     "title": "Pe cine? și cui? despre oameni",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Despre oameni, în spaniolă atât „pe cine?”, cât și „cui?” se exprimă cu *a* (lecțiile 5 și 8). De aceea spunem *llamar al hijo* — a-l chema pe fiu, dar și *acercarse al hijo* — a se apropia de fiu."
+      },
+      {
+       "id": "g5.2",
+       "es": "El padre llama al hijo.",
+       "lv": "Tatăl îl cheamă pe fiu."
+      },
+      {
+       "id": "g5.3",
+       "es": "El padre se acerca al hijo.",
+       "lv": "Tatăl se apropie de fiu."
+      }
+     ],
+     "id": "g-kokam"
+    },
+    {
+     "title": "*dar* — a da",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "La persoana „eu”, *dar* are forma *doy*, celelalte forme sunt regulate."
+      },
+      {
+       "id": "g6.1",
+       "es": "yo doy",
+       "lv": "eu dau"
+      },
+      {
+       "id": "g6.2",
+       "es": "tú das",
+       "lv": "tu dai"
+      },
+      {
+       "id": "g6.3",
+       "es": "él / ella da",
+       "lv": "el / ea dă"
+      },
+      {
+       "id": "g6.4",
+       "es": "nosotros damos",
+       "lv": "noi dăm"
+      },
+      {
+       "id": "g6.5",
+       "es": "vosotros dais",
+       "lv": "voi dați"
+      },
+      {
+       "id": "g6.6",
+       "es": "ellos / ellas dan",
+       "lv": "ei / ele dau"
+      }
+     ],
+     "id": "g-dar"
+    },
+    {
+     "title": "*acercarse* — a se apropia",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Verb reflexiv (ca *sentarse*, lecția 5); după el urmează *a*: *acercarse a* — a se apropia de cineva."
+      },
+      {
+       "id": "g7.1",
+       "es": "yo me acerco",
+       "lv": "eu mă apropii"
+      },
+      {
+       "id": "g7.2",
+       "es": "tú te acercas",
+       "lv": "tu te apropii"
+      },
+      {
+       "id": "g7.3",
+       "es": "él / ella se acerca",
+       "lv": "el / ea se apropie"
+      },
+      {
+       "id": "g7.4",
+       "es": "nosotros nos acercamos",
+       "lv": "noi ne apropiem"
+      },
+      {
+       "id": "g7.5",
+       "es": "vosotros os acercáis",
+       "lv": "voi vă apropiați"
+      },
+      {
+       "id": "g7.6",
+       "es": "ellos / ellas se acercan",
+       "lv": "ei / ele se apropie"
+      }
+     ],
+     "id": "g-acercarse"
+    },
+    {
+     "title": "Forme de memorat",
+     "items": [
+      {
+       "id": "g8.1",
+       "es": "seguir → yo sigo, tú sigues, él sigue",
+       "lv": "a urma (e → i, ca *decir*)"
+      },
+      {
+       "id": "g8.2",
+       "es": "obedecer → yo obedezco, tú obedeces",
+       "lv": "a asculta (de cineva)"
+      },
+      {
+       "id": "g8.3",
+       "es": "pertenecer → pertenece, pertenecen",
+       "lv": "a aparține"
+      }
+     ],
+     "id": "g-formas"
+    },
+    {
+     "title": "Fără articol",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Cuvinte folosite adesea fără articol: *pan* (pâine), *leche* (lapte)."
+      },
+      {
+       "id": "g9.2",
+       "es": "La granjera da pan y leche.",
+       "lv": "Fermiera dă pâine și lapte."
+      }
+     ],
+     "id": "g-bez"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronunție",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Literele gu înainte de e și i se pronunță gh, ca în „ghem”, iar u nu se pronunță: *seguir* (seGHIR), *sigue* (SIghe)."
+      },
+      {
+       "id": "i.2",
+       "lv": "În Spania, litera c înainte de e și i și litera z se pronunță th: *obedecer* (obedeTHER), *cazador* (kathaDOR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Litera j se pronunță h: *granjero* (granHEro), *hijo* (Iho)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Litera h nu se pronunță: *hijo* (Iho)."
+      },
+      {
+       "id": "i.5",
+       "lv": "ie se pronunță ca în „fier”: *fiel* (fiel)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Exercițiu",
+   "intro": "Despre oameni, atât „pe cine?”, cât și „cui?” se exprimă în spaniolă cu *a*: *al* (a + el) sau *a la*.",
+   "groups": [
+    {
+     "title": "Completează cu *al* sau *a la*",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "es": "El padre llama ... hombre.",
+       "answer": "El padre llama al hombre."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "es": "El padre llama ... mujer.",
+       "answer": "El padre llama a la mujer."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "es": "El padre llama ... niño.",
+       "answer": "El padre llama al niño."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "es": "El padre llama ... hijo.",
+       "answer": "El padre llama al hijo."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "es": "El padre llama ... joven.",
+       "answer": "El padre llama a la joven."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "es": "El padre llama ... tía.",
+       "answer": "El padre llama a la tía."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "es": "El padre se acerca ... granjero.",
+       "answer": "El padre se acerca al granjero."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "es": "El padre se acerca ... hija.",
+       "answer": "El padre se acerca a la hija."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "es": "El padre se acerca ... granjera.",
+       "answer": "El padre se acerca a la granjera."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "es": "El padre se acerca ... profesor.",
+       "answer": "El padre se acerca al profesor."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "es": "El padre se acerca ... carpintero.",
+       "answer": "El padre se acerca al carpintero."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "es": "El padre se acerca ... profesora.",
+       "answer": "El padre se acerca a la profesora."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "es": "El padre se acerca ... niña.",
+       "answer": "El padre se acerca a la niña."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "es": "El padre se acerca ... cazador.",
+       "answer": "El padre se acerca al cazador."
+      }
+     ]
+    },
+    {
+     "title": "Pune la plural",
+     "items": [
+      {
+       "id": "u.1",
+       "es": "El padre llama al hombre, a la mujer, al niño, al hijo, a la joven, a la tía. → El padre llama a los hombres, a las mujeres, a los niños, a los hijos, a las jóvenes, a las tías.",
+       "lv": "singular → plural"
+      },
+      {
+       "id": "u.2",
+       "es": "El padre se acerca al granjero, a la hija, a la granjera, al profesor, al carpintero, a la profesora, a la niña, al cazador. → El padre se acerca a los granjeros, a las hijas, a las granjeras, a los profesores, a los carpinteros, a las profesoras, a las niñas, a los cazadores.",
+       "lv": "singular → plural"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Tradu",
+   "intro": "Spune în spaniolă. Apoi vezi răspunsul pe cartonaș.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Pe cine cheamă tatăl?",
+       "es": "¿A quién llama el padre?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "El îi cheamă pe fiu și pe fiică.",
+       "es": "Llama al hijo y a la hija."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Cui aparține această pădure?",
+       "es": "¿A quién pertenece este bosque?",
+       "also": [
+        "¿De quién es este bosque?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Această pădure aparține țăranului.",
+       "es": "Este bosque pertenece al campesino.",
+       "also": [
+        "Este bosque es del campesino."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "De cine ascultă câinele?",
+       "es": "¿A quién obedece el perro?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Câinele ascultă de fermieri și de fermiere.",
+       "es": "El perro obedece a los granjeros y a las granjeras."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Câți câini are vânătorul?",
+       "es": "¿Cuántos perros tiene el cazador?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Vânătorul are cinci câini.",
+       "es": "El cazador tiene cinco perros."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Cum este câinele?",
+       "es": "¿Cómo es el perro?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Câinele este credincios.",
+       "es": "El perro es fiel."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Cum sunt câinii?",
+       "es": "¿Cómo son los perros?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Câinii sunt credincioși.",
+       "es": "Los perros son fieles."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Cine se apropie de elevi și eleve?",
+       "es": "¿Quién se acerca a los alumnos y a las alumnas?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Profesorul se apropie de elevi și eleve.",
+       "es": "El profesor se acerca a los alumnos y a las alumnas."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

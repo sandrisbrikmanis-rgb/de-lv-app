@@ -1,0 +1,590 @@
+{
+ "id": "lesson4",
+ "title": "Lecția 4",
+ "subtitle": "Complementul direct, coger, salir și adjectivele",
+ "intro": "A patra lecție: complementul direct, verbele coger și salir și adjectivele.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialoguri / propoziții",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Pablo viene y coge un bolígrafo.",
+       "lv": "Pablo vine și ia un pix."
+      },
+      {
+       "id": "d.2",
+       "es": "Muestra el bolígrafo.",
+       "lv": "El arată pixul."
+      },
+      {
+       "id": "d.3",
+       "es": "Pregunta: «¿Cómo es el bolígrafo?»",
+       "lv": "El întreabă: „Cum este pixul?”"
+      },
+      {
+       "id": "d.4",
+       "es": "Elena responde: «El bolígrafo es negro».",
+       "lv": "Elena răspunde: „Pixul este negru.”"
+      },
+      {
+       "id": "d.5",
+       "es": "¿Es blanco el bolígrafo? No, el bolígrafo no es blanco, es negro.",
+       "lv": "Pixul este alb? Nu, pixul nu este alb, este negru."
+      },
+      {
+       "id": "d.6",
+       "es": "María viene y coge un lápiz.",
+       "lv": "María vine și ia un creion."
+      },
+      {
+       "id": "d.7",
+       "es": "Pregunta: «¿Cómo está el lápiz?»",
+       "lv": "Ea întreabă: „Cum este creionul?”"
+      },
+      {
+       "id": "d.8",
+       "es": "Elena responde: «El lápiz está afilado».",
+       "lv": "Elena răspunde: „Creionul este ascuțit.”"
+      },
+      {
+       "id": "d.9",
+       "es": "¿Está despuntado el lápiz? No, el lápiz no está despuntado, está afilado.",
+       "lv": "Creionul este bont? Nu, creionul nu este bont, este ascuțit."
+      },
+      {
+       "id": "d.10",
+       "es": "¿Qué deja la niña? Deja el lápiz.",
+       "lv": "Ce pune jos fata? Ea pune jos creionul."
+      },
+      {
+       "id": "d.11",
+       "es": "¿Qué coges? Cojo un cuchillo.",
+       "lv": "Ce iei? Iau un cuțit."
+      },
+      {
+       "id": "d.12",
+       "es": "¿Cómo está el cuchillo? El cuchillo está afilado.",
+       "lv": "Cum este cuțitul? Cuțitul este ascuțit."
+      },
+      {
+       "id": "d.13",
+       "es": "¿Está desafilado el cuchillo? No, no está desafilado, está afilado.",
+       "lv": "Cuțitul este tocit? Nu, nu este tocit, este ascuțit."
+      },
+      {
+       "id": "d.14",
+       "es": "¿Qué dejas? Dejo el cuchillo, el lápiz y el bolígrafo.",
+       "lv": "Ce pui jos? Pun jos cuțitul, creionul și pixul."
+      },
+      {
+       "id": "d.15",
+       "es": "Después salgo y trabajo.",
+       "lv": "Apoi ies afară și lucrez."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Cuvinte",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "coger",
+       "lv": "a lua",
+       "ipa": "koHER"
+      },
+      {
+       "id": "v.2",
+       "es": "él coge",
+       "lv": "el ia",
+       "ipa": "el KOhe"
+      },
+      {
+       "id": "v.3",
+       "es": "el bolígrafo",
+       "lv": "pix",
+       "ipa": "el boLIgrafo"
+      },
+      {
+       "id": "v.4",
+       "es": "un bolígrafo",
+       "lv": "un pix",
+       "ipa": "un boLIgrafo"
+      },
+      {
+       "id": "v.5",
+       "es": "mostrar",
+       "lv": "a arăta",
+       "ipa": "mosTRAR"
+      },
+      {
+       "id": "v.6",
+       "es": "muestra",
+       "lv": "arată",
+       "ipa": "MUEStra"
+      },
+      {
+       "id": "v.7",
+       "es": "negro",
+       "lv": "negru",
+       "ipa": "NEgro"
+      },
+      {
+       "id": "v.8",
+       "es": "blanco",
+       "lv": "alb",
+       "ipa": "BLANko"
+      },
+      {
+       "id": "v.9",
+       "es": "el lápiz",
+       "lv": "creion",
+       "ipa": "el LApith"
+      },
+      {
+       "id": "v.10",
+       "es": "un lápiz",
+       "lv": "un creion",
+       "ipa": "un LApith"
+      },
+      {
+       "id": "v.11",
+       "es": "despuntado",
+       "lv": "bont (despre creion)",
+       "ipa": "despunTAdo"
+      },
+      {
+       "id": "v.13",
+       "es": "dejar",
+       "lv": "a pune jos",
+       "ipa": "deHAR"
+      },
+      {
+       "id": "v.14",
+       "es": "deja",
+       "lv": "pune jos",
+       "ipa": "DEha"
+      },
+      {
+       "id": "v.15",
+       "es": "la niña",
+       "lv": "fată",
+       "ipa": "la NInia"
+      },
+      {
+       "id": "v.16",
+       "es": "el cuchillo",
+       "lv": "cuțit",
+       "ipa": "el kuCI-io"
+      },
+      {
+       "id": "v.17",
+       "es": "un cuchillo",
+       "lv": "un cuțit",
+       "ipa": "un kuCI-io"
+      },
+      {
+       "id": "v.18",
+       "es": "afilado",
+       "lv": "ascuțit",
+       "ipa": "afiLAdo"
+      },
+      {
+       "id": "v.19",
+       "es": "desafilado",
+       "lv": "tocit, neascuțit",
+       "ipa": "desafiLAdo"
+      },
+      {
+       "id": "v.20",
+       "es": "después",
+       "lv": "apoi, după aceea",
+       "ipa": "desPUES"
+      },
+      {
+       "id": "v.21",
+       "es": "fuera",
+       "lv": "afară",
+       "ipa": "FUEra"
+      },
+      {
+       "id": "v.22",
+       "es": "salir",
+       "lv": "a ieși, a merge afară",
+       "ipa": "saLIR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronunție",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Litera g înainte de e și i se pronunță ca h din „hrană”: *coger* (koHER), *coge* (KOhe). Înainte de a, o și u se pronunță ca g din „gară”: *negro* (NEgro)."
+      },
+      {
+       "id": "i.2",
+       "lv": "ch se pronunță ca c din „cer” sau ci din „ciocan”: *cuchillo* (kuCI-io)."
+      },
+      {
+       "id": "i.3",
+       "lv": "În Spania, litera z se pronunță ca th din cuvântul englezesc „think”: *lápiz* (LApith)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Litera ñ se pronunță aproape ca ni din „coniac”, dar ca un singur sunet: *niña* (NInia)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatică",
+   "groups": [
+    {
+     "title": "1. Complementul direct",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Ca în română, substantivul și articolul nu își schimbă forma când devin complement direct: pixul este negru → iau pixul."
+      },
+      {
+       "id": "g1.2",
+       "es": "El bolígrafo es negro.",
+       "lv": "Pixul este negru."
+      },
+      {
+       "id": "g1.3",
+       "es": "Pablo coge el bolígrafo.",
+       "lv": "Pablo ia pixul."
+      },
+      {
+       "id": "g1.4",
+       "es": "La niña deja el cuchillo.",
+       "lv": "Fata pune jos cuțitul."
+      }
+     ],
+     "id": "g-tp"
+    },
+    {
+     "title": "2. *coger* — a lua",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "La forma *yo* se scrie j în loc de g, pentru ca sunetul să rămână același: *cojo*."
+      },
+      {
+       "id": "g2.1",
+       "es": "yo cojo",
+       "lv": "eu iau"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú coges",
+       "lv": "tu iei"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella coge",
+       "lv": "el / ea ia"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros cogemos",
+       "lv": "noi luăm"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros cogéis",
+       "lv": "voi luați"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas cogen",
+       "lv": "ei / ele iau"
+      }
+     ],
+     "id": "g-coger"
+    },
+    {
+     "title": "3. Pronumele",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "él",
+       "lv": "el (masculin)"
+      },
+      {
+       "id": "g3.2",
+       "es": "ella",
+       "lv": "ea (feminin)"
+      },
+      {
+       "id": "g3.3",
+       "es": "ellos / ellas",
+       "lv": "ei / ele (plural)"
+      },
+      {
+       "id": "g3.4",
+       "lv": "În spaniolă nu există genul neutru. Când vorbim despre un lucru, de obicei nu folosim pronumele: *¿Cómo es el libro? Es pequeño.*"
+      }
+     ]
+    },
+    {
+     "title": "4. *salir* — a ieși",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "La forma *yo* apare g: *salgo*."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo salgo",
+       "lv": "eu ies afară"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú sales",
+       "lv": "tu ieși afară"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella sale",
+       "lv": "el / ea iese afară"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros salimos",
+       "lv": "noi ieșim afară"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros salís",
+       "lv": "voi ieșiți afară"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas salen",
+       "lv": "ei / ele ies afară"
+      }
+     ]
+    },
+    {
+     "title": "5. Adjectivele",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "În spaniolă, ca și în română, adjectivul se acordă cu substantivul în gen și număr: -o la masculin, -a la feminin, iar la plural se adaugă -s."
+      },
+      {
+       "id": "g5.2",
+       "es": "el bolígrafo es pequeño",
+       "lv": "pixul este mic"
+      },
+      {
+       "id": "g5.3",
+       "es": "la niña es pequeña",
+       "lv": "fata este mică"
+      },
+      {
+       "id": "g5.4",
+       "es": "el cuchillo es pequeño",
+       "lv": "cuțitul este mic"
+      },
+      {
+       "id": "g5.5",
+       "es": "los cuchillos son pequeños",
+       "lv": "cuțitele sunt mici"
+      },
+      {
+       "id": "g5.6",
+       "lv": "Adjectivele terminate în -e nu se schimbă după gen: *el lápiz es grande, la mesa es grande*."
+      }
+     ],
+     "id": "g-ipv"
+    },
+    {
+     "title": "6. Negația cu *no*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Și cu un adjectiv, *no* se pune înaintea verbului."
+      },
+      {
+       "id": "g6.2",
+       "es": "El bolígrafo no es blanco.",
+       "lv": "Pixul nu este alb."
+      },
+      {
+       "id": "g6.3",
+       "es": "El cuchillo no está afilado.",
+       "lv": "Cuțitul nu este ascuțit."
+      }
+     ],
+     "id": "g-no"
+    },
+    {
+     "title": "7. *es* și *está*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Pentru o însușire permanentă se spune *es*: *El bolígrafo es negro.* Pentru o stare care se poate schimba se spune *está*: *El cuchillo está afilado.* Mai multe despre aceasta — în lecția 10."
+      }
+     ],
+     "id": "g-ser"
+    },
+    {
+     "title": "8. Fata — *la niña*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "În germană, cuvântul pentru „fată” este neutru (*das Mädchen*), în spaniolă este feminin: *la niña*. Diminutivele se formează în spaniolă cu -ito, -ita, iar genul nu se schimbă: *la mesa* → *la mesita* (măsuță)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Tradu",
+   "intro": "Spune în spaniolă. Apoi vezi răspunsul pe cartonaș.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Fata ia un pix.",
+       "es": "La niña coge un bolígrafo."
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Pixul nu este alb, este negru.",
+       "es": "El bolígrafo no es blanco, es negro."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Pablo ia un creion.",
+       "es": "Pablo coge un lápiz."
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Cum este creionul?",
+       "es": "¿Cómo está el lápiz?",
+       "also": [
+        "¿Cómo es el lápiz?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Creionul este ascuțit?",
+       "es": "¿Está afilado el lápiz?",
+       "also": [
+        "¿El lápiz está afilado?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "El ia un cuțit?",
+       "es": "¿Coge un cuchillo?",
+       "also": [
+        "¿Coge él un cuchillo?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Nu, el ia un creion.",
+       "es": "No, coge un lápiz.",
+       "also": [
+        "No, él coge un lápiz."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "El pune jos creionul.",
+       "es": "Deja el lápiz.",
+       "also": [
+        "Él deja el lápiz."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Cuțitul este tocit?",
+       "es": "¿Está desafilado el cuchillo?",
+       "also": [
+        "¿El cuchillo está desafilado?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Nu, este ascuțit.",
+       "es": "No, está afilado."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Ce face fata?",
+       "es": "¿Qué hace la niña?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Ea iese afară și lucrează.",
+       "es": "Sale y trabaja.",
+       "also": [
+        "Ella sale y trabaja."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Ce arată Elena?",
+       "es": "¿Qué muestra Elena?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Elena arată o carte.",
+       "es": "Elena muestra un libro."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Cum este cartea?",
+       "es": "¿Cómo es el libro?"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Cartea este mică.",
+       "es": "El libro es pequeño."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

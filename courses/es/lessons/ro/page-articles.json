@@ -1,0 +1,470 @@
+{
+ "id": "pageArticles",
+ "title": "Articolele",
+ "subtitle": "el, la, los, las, un, una",
+ "intro": "Genul din spaniolă nu coincide întotdeauna cu cel din română. De aceea este cel mai bine să înveți substantivele împreună cu articolul.",
+ "sections": [
+  {
+   "key": "piemeri",
+   "title": "Exemple de articole",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a1.1",
+       "es": "la mesa",
+       "lv": "masă"
+      },
+      {
+       "id": "a1.2",
+       "es": "la puerta",
+       "lv": "ușă"
+      },
+      {
+       "id": "a1.3",
+       "es": "el cuchillo",
+       "lv": "cuțit"
+      },
+      {
+       "id": "a1.4",
+       "es": "la niña",
+       "lv": "fată"
+      }
+     ]
+    },
+    {
+     "title": "Formele articolelor",
+     "items": [
+      {
+       "id": "a2.0",
+       "lv": "În spaniolă există doar două genuri: masculin și feminin."
+      },
+      {
+       "id": "a2.1",
+       "es": "el libro — los libros",
+       "lv": "masculin: carte — cărți"
+      },
+      {
+       "id": "a2.2",
+       "es": "la casa — las casas",
+       "lv": "feminin: casă — case"
+      },
+      {
+       "id": "a2.3",
+       "es": "un libro — unos libros",
+       "lv": "o carte (oarecare) — niște cărți"
+      },
+      {
+       "id": "a2.4",
+       "es": "una casa — unas casas",
+       "lv": "o casă (oarecare) — niște case"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "el",
+   "title": "Adesea EL",
+   "intro": "EL au adesea persoanele de sex masculin, zilele, lunile, majoritatea anotimpurilor și cuvintele cu anumite terminații.",
+   "groups": [
+    {
+     "title": "Reguli",
+     "items": [
+      {
+       "id": "b1.1",
+       "rule": "-o",
+       "es": "el libro, el perro",
+       "lv": "adesea EL, dar nu întotdeauna"
+      },
+      {
+       "id": "b1.2",
+       "rule": "-or",
+       "es": "el color, el amor",
+       "lv": ""
+      },
+      {
+       "id": "b1.3",
+       "rule": "-aje",
+       "es": "el viaje, el mensaje",
+       "lv": ""
+      },
+      {
+       "id": "b1.4",
+       "rule": "persoane de sex masculin",
+       "es": "el hombre, el padre",
+       "lv": ""
+      },
+      {
+       "id": "b1.5",
+       "rule": "profesii (bărbați)",
+       "es": "el profesor, el médico",
+       "lv": ""
+      },
+      {
+       "id": "b1.6",
+       "rule": "mărci de automobile",
+       "es": "el BMW, el Mercedes",
+       "lv": "pentru că *el coche* — mașină"
+      },
+      {
+       "id": "b1.7",
+       "rule": "zilele",
+       "es": "el lunes, el martes",
+       "lv": ""
+      },
+      {
+       "id": "b1.8",
+       "rule": "lunile",
+       "es": "(el) agosto, (el) diciembre",
+       "lv": "în propoziție, de obicei fără articol: *en agosto* — în august"
+      },
+      {
+       "id": "b1.9",
+       "rule": "anotimpurile",
+       "es": "el verano, el invierno",
+       "lv": "dar *la primavera* — primăvară"
+      },
+      {
+       "id": "b1.10",
+       "rule": "culorile ca substantive",
+       "es": "el rojo, el azul",
+       "lv": "culoarea roșie, culoarea albastră"
+      }
+     ]
+    },
+    {
+     "title": "Exemple",
+     "items": [
+      {
+       "id": "b2.1",
+       "es": "el hombre",
+       "lv": "bărbat"
+      },
+      {
+       "id": "b2.2",
+       "es": "el padre",
+       "lv": "tată"
+      },
+      {
+       "id": "b2.3",
+       "es": "el lunes",
+       "lv": "ziua de luni"
+      },
+      {
+       "id": "b2.4",
+       "es": "el verano",
+       "lv": "vară"
+      },
+      {
+       "id": "b2.5",
+       "es": "el profesor",
+       "lv": "profesor"
+      },
+      {
+       "id": "b2.6",
+       "es": "el ordenador",
+       "lv": "calculator"
+      },
+      {
+       "id": "b2.7",
+       "es": "el libro",
+       "lv": "carte"
+      },
+      {
+       "id": "b2.8",
+       "es": "el viaje",
+       "lv": "călătorie"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "la",
+   "title": "Adesea LA",
+   "intro": "LA au adesea persoanele de sex feminin și cuvintele cu terminațiile -a, -ción, -sión, -dad, -tad, -tud, -umbre.",
+   "groups": [
+    {
+     "title": "Reguli",
+     "items": [
+      {
+       "id": "c1.1",
+       "rule": "-a",
+       "es": "la casa, la mesa",
+       "lv": "adesea LA, dar nu întotdeauna"
+      },
+      {
+       "id": "c1.2",
+       "rule": "-ción",
+       "es": "la canción, la estación",
+       "lv": ""
+      },
+      {
+       "id": "c1.3",
+       "rule": "-sión",
+       "es": "la televisión",
+       "lv": ""
+      },
+      {
+       "id": "c1.4",
+       "rule": "-dad",
+       "es": "la ciudad, la universidad",
+       "lv": ""
+      },
+      {
+       "id": "c1.5",
+       "rule": "-tad",
+       "es": "la libertad",
+       "lv": ""
+      },
+      {
+       "id": "c1.6",
+       "rule": "-tud",
+       "es": "la juventud",
+       "lv": ""
+      },
+      {
+       "id": "c1.7",
+       "rule": "-umbre",
+       "es": "la costumbre",
+       "lv": ""
+      },
+      {
+       "id": "c1.8",
+       "rule": "persoane de sex feminin",
+       "es": "la mujer, la madre",
+       "lv": ""
+      },
+      {
+       "id": "c1.9",
+       "rule": "profesii (femei)",
+       "es": "la profesora, la médica",
+       "lv": ""
+      },
+      {
+       "id": "c1.10",
+       "rule": "mărci de motociclete",
+       "es": "la Harley-Davidson, la Yamaha",
+       "lv": "pentru că *la moto* — motocicletă"
+      },
+      {
+       "id": "c1.11",
+       "rule": "literele",
+       "es": "la a, la be",
+       "lv": "litera a, litera b"
+      }
+     ]
+    },
+    {
+     "title": "Exemple",
+     "items": [
+      {
+       "id": "c2.1",
+       "es": "la mujer",
+       "lv": "femeie"
+      },
+      {
+       "id": "c2.2",
+       "es": "la madre",
+       "lv": "mamă"
+      },
+      {
+       "id": "c2.3",
+       "es": "la casa",
+       "lv": "casă"
+      },
+      {
+       "id": "c2.4",
+       "es": "la canción",
+       "lv": "cântec"
+      },
+      {
+       "id": "c2.5",
+       "es": "la ciudad",
+       "lv": "oraș"
+      },
+      {
+       "id": "c2.6",
+       "es": "la universidad",
+       "lv": "universitate"
+      },
+      {
+       "id": "c2.7",
+       "es": "la libertad",
+       "lv": "libertate"
+      },
+      {
+       "id": "c2.8",
+       "es": "la televisión",
+       "lv": "televiziune"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "dsk",
+   "title": "Pluralul LOS și LAS",
+   "intro": "La plural, *el* devine *los*, iar *la* devine *las*. Dacă în grup sunt și bărbați, și femei, se spune *los*.",
+   "groups": [
+    {
+     "title": "Reguli",
+     "items": [
+      {
+       "id": "d1.1",
+       "rule": "vocală + s",
+       "es": "la mesa → las mesas",
+       "lv": "masă → mese"
+      },
+      {
+       "id": "d1.2",
+       "rule": "consoană + es",
+       "es": "el color → los colores",
+       "lv": "culoare → culori"
+      },
+      {
+       "id": "d1.3",
+       "rule": "z devine c",
+       "es": "el lápiz → los lápices",
+       "lv": "creion → creioane"
+      },
+      {
+       "id": "d1.4",
+       "rule": "-ción: accentul grafic dispare",
+       "es": "la canción → las canciones",
+       "lv": "cântec → cântece"
+      },
+      {
+       "id": "d1.5",
+       "rule": "nu se schimbă",
+       "es": "el lunes → los lunes",
+       "lv": "ziua de luni → zilele de luni"
+      }
+     ]
+    },
+    {
+     "title": "Exemple",
+     "items": [
+      {
+       "id": "d2.1",
+       "es": "los padres",
+       "lv": "părinți (tatăl și mama)"
+      },
+      {
+       "id": "d2.2",
+       "es": "los niños",
+       "lv": "copii (și băieți și fete împreună)"
+      },
+      {
+       "id": "d2.3",
+       "es": "las niñas",
+       "lv": "fete"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "agua",
+   "title": "De ce *el agua*?",
+   "intro": "Cuvântul *agua* (apă) este feminin. Dacă un astfel de cuvânt începe cu a sau ha accentuat, la singular, chiar înaintea lui, în loc de *la* se spune *el*, iar în loc de *una* se spune de obicei *un*. Adjectivul rămâne la feminin.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e1.1",
+       "es": "el agua fría — las aguas",
+       "lv": "apa rece — apele"
+      },
+      {
+       "id": "e1.2",
+       "es": "el águila — un águila — las águilas",
+       "lv": "acvila — o acvilă — acvilele"
+      },
+      {
+       "id": "e1.3",
+       "es": "el hambre",
+       "lv": "foame"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "iznemumi",
+   "title": "Excepții importante / de învățat împreună cu articolul",
+   "intro": "La unele cuvinte, articolul nu poate fi stabilit sigur după terminație sau după genul din română. Este cel mai bine să le înveți împreună cu articolul.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "f1.1",
+       "es": "el día",
+       "lv": "zi"
+      },
+      {
+       "id": "f1.2",
+       "es": "el problema",
+       "lv": "problemă"
+      },
+      {
+       "id": "f1.3",
+       "es": "el mapa",
+       "lv": "hartă geografică"
+      },
+      {
+       "id": "f1.4",
+       "es": "el idioma",
+       "lv": "limbă"
+      },
+      {
+       "id": "f1.5",
+       "es": "el sofá",
+       "lv": "canapea"
+      },
+      {
+       "id": "f1.6",
+       "es": "la mano",
+       "lv": "mână"
+      },
+      {
+       "id": "f1.7",
+       "es": "la foto",
+       "lv": "fotografie"
+      },
+      {
+       "id": "f1.8",
+       "es": "la flor",
+       "lv": "floare"
+      },
+      {
+       "id": "f1.9",
+       "es": "la noche",
+       "lv": "noapte"
+      },
+      {
+       "id": "f1.10",
+       "es": "la leche",
+       "lv": "lapte"
+      },
+      {
+       "id": "f1.11",
+       "es": "el coche",
+       "lv": "mașină"
+      },
+      {
+       "id": "f1.12",
+       "es": "la sartén",
+       "lv": "tigaie"
+      },
+      {
+       "id": "f1.13",
+       "lv": "Terminațiile și grupurile de cuvinte ajută la ghicirea articolului, dar nu sunt o regulă 100 % sigură. Dacă nu ești sigur, învață cuvântul împreună cu articolul."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
