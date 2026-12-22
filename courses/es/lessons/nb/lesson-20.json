@@ -1,0 +1,875 @@
+{
+ "id": "lesson20",
+ "title": "Leksjon 20",
+ "subtitle": "la casa, etasjer, de (av hva), al / del",
+ "intro": "Tjuende leksjon: huset, etasjer, ordenstall, materiale med de og tidsuttrykk.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekst / Lesing",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Esta casa es alta.",
+       "lv": "Dette huset er høyt."
+      },
+      {
+       "id": "d.2",
+       "es": "Tiene tres plantas.",
+       "lv": "Det har tre etasjer."
+      },
+      {
+       "id": "d.3",
+       "es": "En los muros hay ventanas y puertas.",
+       "lv": "I murene er det vinduer og dører."
+      },
+      {
+       "id": "d.4",
+       "es": "Los muros son de piedra.",
+       "lv": "Murene er av stein."
+      },
+      {
+       "id": "d.5",
+       "es": "Las paredes y las puertas son de madera.",
+       "lv": "Veggene og dørene er av tre."
+      },
+      {
+       "id": "d.6",
+       "es": "Las ventanas son de vidrio.",
+       "lv": "Vinduene er av glass."
+      },
+      {
+       "id": "d.7",
+       "es": "En la casa hay diez pisos.",
+       "lv": "I huset er det ti leiligheter."
+      },
+      {
+       "id": "d.8",
+       "es": "Cada piso tiene tres habitaciones, un recibidor y una cocina.",
+       "lv": "Hver leilighet har tre rom, en entré og et kjøkken."
+      },
+      {
+       "id": "d.9",
+       "es": "Debajo del tejado está el desván.",
+       "lv": "Under taket er loftet."
+      },
+      {
+       "id": "d.10",
+       "es": "Debajo de la casa está el sótano.",
+       "lv": "Under huset er kjelleren."
+      },
+      {
+       "id": "d.11",
+       "es": "Sobre el tejado hay tres chimeneas.",
+       "lv": "På taket er det tre skorsteiner."
+      },
+      {
+       "id": "d.12",
+       "es": "El deshollinador sube al tejado y limpia las chimeneas.",
+       "lv": "Feieren klatrer opp på taket og feier skorsteinene."
+      },
+      {
+       "id": "d.13",
+       "es": "La ciudad tiene muchas casas.",
+       "lv": "Byen har mange hus."
+      },
+      {
+       "id": "d.14",
+       "es": "En las casas hay muchos pisos.",
+       "lv": "I husene er det mange leiligheter."
+      },
+      {
+       "id": "d.15",
+       "es": "En los pisos viven muchas personas.",
+       "lv": "I leilighetene bor det mange mennesker."
+      },
+      {
+       "id": "d.16",
+       "es": "Todas las personas trabajan.",
+       "lv": "Alle mennesker arbeider."
+      },
+      {
+       "id": "d.17",
+       "es": "Todas las personas tienen que trabajar.",
+       "lv": "Alle mennesker må arbeide."
+      },
+      {
+       "id": "d.18",
+       "es": "Vivimos en la cuarta planta.",
+       "lv": "Vi bor i fjerde etasje."
+      },
+      {
+       "id": "d.19",
+       "es": "Tengo que subir la leña a la cuarta planta.",
+       "lv": "Jeg må bære veden opp i fjerde etasje."
+      },
+      {
+       "id": "d.20",
+       "es": "Llevo la leña a la cocina.",
+       "lv": "Jeg bærer veden til kjøkkenet."
+      },
+      {
+       "id": "d.21",
+       "es": "Meto la leña en la estufa.",
+       "lv": "Jeg legger veden i ovnen."
+      },
+      {
+       "id": "d.22",
+       "es": "Enciendo la leña.",
+       "lv": "Jeg tenner veden."
+      },
+      {
+       "id": "d.23",
+       "es": "Pronto la leña arde con una llama clara y brillante.",
+       "lv": "Snart brenner veden med en lys og klar flamme."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Gloser",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "la casa",
+       "lv": "hus",
+       "ipa": "la KAsa"
+      },
+      {
+       "id": "v.2",
+       "es": "la planta",
+       "lv": "etasje",
+       "ipa": "la PLANta"
+      },
+      {
+       "id": "v.3",
+       "es": "el muro",
+       "lv": "mur",
+       "ipa": "el MOrå"
+      },
+      {
+       "id": "v.4",
+       "es": "la piedra",
+       "lv": "stein",
+       "ipa": "la PJEdra"
+      },
+      {
+       "id": "v.5",
+       "es": "la madera",
+       "lv": "tre (materiale)",
+       "ipa": "la maDEra"
+      },
+      {
+       "id": "v.6",
+       "es": "la leña",
+       "lv": "ved",
+       "ipa": "la LEnja"
+      },
+      {
+       "id": "v.7",
+       "es": "el vidrio",
+       "lv": "glass",
+       "ipa": "el BIdriå"
+      },
+      {
+       "id": "v.8",
+       "es": "de vidrio",
+       "lv": "av glass",
+       "ipa": "de BIdriå"
+      },
+      {
+       "id": "v.9",
+       "es": "el piso",
+       "lv": "leilighet",
+       "ipa": "el PIså"
+      },
+      {
+       "id": "v.10",
+       "es": "el recibidor",
+       "lv": "entré",
+       "ipa": "el rrethibiDÅR"
+      },
+      {
+       "id": "v.11",
+       "es": "la cocina",
+       "lv": "kjøkken",
+       "ipa": "la kåTHIna"
+      },
+      {
+       "id": "v.12",
+       "es": "el tejado",
+       "lv": "tak",
+       "ipa": "el teHAdå"
+      },
+      {
+       "id": "v.13",
+       "es": "el desván",
+       "lv": "loft",
+       "ipa": "el desBAN"
+      },
+      {
+       "id": "v.14",
+       "es": "el sótano",
+       "lv": "kjeller",
+       "ipa": "el SÅtanå"
+      },
+      {
+       "id": "v.15",
+       "es": "la chimenea",
+       "lv": "skorstein",
+       "ipa": "la tsjimeNEa"
+      },
+      {
+       "id": "v.16",
+       "es": "el deshollinador",
+       "lv": "feier",
+       "ipa": "el desåjinaDÅR"
+      },
+      {
+       "id": "v.17",
+       "es": "la ciudad",
+       "lv": "by",
+       "ipa": "la thioDAD"
+      },
+      {
+       "id": "v.18",
+       "es": "vivir",
+       "lv": "å leve, å bo",
+       "ipa": "biBIR"
+      },
+      {
+       "id": "v.19",
+       "es": "llevar",
+       "lv": "å bære",
+       "ipa": "jeBAR"
+      },
+      {
+       "id": "v.20",
+       "es": "subir",
+       "lv": "å bære opp, å gå opp",
+       "ipa": "soBIR"
+      },
+      {
+       "id": "v.21",
+       "es": "meter",
+       "lv": "å legge inn i, å stikke inn i",
+       "ipa": "meTER"
+      },
+      {
+       "id": "v.22",
+       "es": "la estufa",
+       "lv": "ovn",
+       "ipa": "la esTOfa"
+      },
+      {
+       "id": "v.23",
+       "es": "encender",
+       "lv": "å tenne",
+       "ipa": "enthenDER"
+      },
+      {
+       "id": "v.24",
+       "es": "pronto",
+       "lv": "snart",
+       "ipa": "PRÅNtå"
+      },
+      {
+       "id": "v.25",
+       "es": "arder",
+       "lv": "å brenne",
+       "ipa": "arDER"
+      },
+      {
+       "id": "v.26",
+       "es": "la llama",
+       "lv": "flamme",
+       "ipa": "la JAma"
+      },
+      {
+       "id": "v.27",
+       "es": "claro",
+       "lv": "lys",
+       "ipa": "KLArå"
+      },
+      {
+       "id": "v.28",
+       "es": "brillante",
+       "lv": "klar, skinnende",
+       "ipa": "briJANte"
+      },
+      {
+       "id": "v.29",
+       "es": "la puerta",
+       "lv": "dør",
+       "ipa": "la POERta"
+      },
+      {
+       "id": "v.30",
+       "es": "la ventana",
+       "lv": "vindu",
+       "ipa": "la benTAna"
+      },
+      {
+       "id": "v.31",
+       "es": "la persona",
+       "lv": "menneske",
+       "ipa": "la perSÅna"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatikk",
+   "groups": [
+    {
+     "title": "Etasje og leilighet",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "I Spania heter etasje *la planta* og leilighet *el piso*. I Mexico heter etasje *el piso* og leilighet *el departamento*."
+      },
+      {
+       "id": "g1.2",
+       "es": "Vivimos en la cuarta planta.",
+       "lv": "Vi bor i fjerde etasje."
+      },
+      {
+       "id": "g1.3",
+       "es": "El piso tiene tres habitaciones.",
+       "lv": "Leiligheten har tre rom."
+      }
+     ],
+     "id": "g-stavs"
+    },
+    {
+     "title": "Ordenstall",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Ordenstallet retter seg etter substantivet i kjønn: *el cuarto piso*, *la cuarta planta*. *primero* og *tercero* mister -o foran et hankjønnsord: *el primer piso*, *el tercer piso*."
+      },
+      {
+       "id": "g2.2",
+       "es": "primero, primera",
+       "lv": "første"
+      },
+      {
+       "id": "g2.3",
+       "es": "segundo, segunda",
+       "lv": "andre"
+      },
+      {
+       "id": "g2.4",
+       "es": "tercero, tercera",
+       "lv": "tredje"
+      },
+      {
+       "id": "g2.5",
+       "es": "cuarto, cuarta",
+       "lv": "fjerde"
+      },
+      {
+       "id": "g2.6",
+       "es": "quinto, quinta",
+       "lv": "femte"
+      }
+     ],
+     "id": "g-karta"
+    },
+    {
+     "title": "Av hva? — *de* + materiale",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Materialet som noe er laget av, uttrykkes med *de*, uten artikkel: *¿De qué son los muros?* — Hva er murene laget av?"
+      },
+      {
+       "id": "g3.2",
+       "es": "Los muros son de piedra.",
+       "lv": "Murene er av stein."
+      },
+      {
+       "id": "g3.3",
+       "es": "Las puertas son de madera.",
+       "lv": "Dørene er av tre."
+      },
+      {
+       "id": "g3.4",
+       "es": "Las ventanas son de vidrio.",
+       "lv": "Vinduene er av glass."
+      }
+     ],
+     "id": "g-de"
+    },
+    {
+     "title": "Når? — tidsuttrykk",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "«Når?» heter på spansk *¿cuándo?*. Vanlige tidsuttrykk:"
+      },
+      {
+       "id": "g4.2",
+       "es": "de día",
+       "lv": "om dagen"
+      },
+      {
+       "id": "g4.3",
+       "es": "de noche",
+       "lv": "om natten"
+      },
+      {
+       "id": "g4.4",
+       "es": "en verano",
+       "lv": "om sommeren"
+      },
+      {
+       "id": "g4.5",
+       "es": "en enero",
+       "lv": "i januar"
+      },
+      {
+       "id": "g4.6",
+       "es": "hace tres días",
+       "lv": "for tre dager siden"
+      }
+     ],
+     "id": "g-kad"
+    },
+    {
+     "title": "Preposisjon + artikkel",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "På spansk er det bare to preposisjoner som trekkes sammen med artikkelen: *a* + *el* = *al*, *de* + *el* = *del*. De andre står for seg selv."
+      },
+      {
+       "id": "g5.2",
+       "es": "a el tejado → al tejado",
+       "lv": "til taket (hvor hen?)"
+      },
+      {
+       "id": "g5.3",
+       "es": "debajo de el tejado → debajo del tejado",
+       "lv": "under taket"
+      },
+      {
+       "id": "g5.4",
+       "es": "a la cocina, de la casa",
+       "lv": "til kjøkkenet, fra huset"
+      },
+      {
+       "id": "g5.5",
+       "es": "en el piso",
+       "lv": "i leiligheten (en trekkes ikke sammen)"
+      }
+     ],
+     "id": "g-al"
+    },
+    {
+     "title": "Substantiv + *de* + substantiv",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Norske og tyske sammensatte ord uttrykkes på spansk ofte med *de*. Det første ordet bestemmer kjønnet (leksjon 11). Noen er ett ord."
+      },
+      {
+       "id": "g6.2",
+       "es": "la puerta de la casa",
+       "lv": "husdøren"
+      },
+      {
+       "id": "g6.3",
+       "es": "la casa de piedra",
+       "lv": "steinhuset"
+      },
+      {
+       "id": "g6.4",
+       "es": "el deshollinador",
+       "lv": "feier"
+      },
+      {
+       "id": "g6.5",
+       "es": "la abuela",
+       "lv": "bestemor"
+      }
+     ],
+     "id": "g-salikt"
+    },
+    {
+     "title": "*encender* — å tenne",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "I trykksterk stavelse blir e til ie (som i *querer*, *cerrar*)."
+      },
+      {
+       "id": "g7.1",
+       "es": "yo enciendo",
+       "lv": "jeg tenner"
+      },
+      {
+       "id": "g7.2",
+       "es": "tú enciendes",
+       "lv": "du tenner"
+      },
+      {
+       "id": "g7.3",
+       "es": "él / ella enciende",
+       "lv": "han / hun tenner"
+      },
+      {
+       "id": "g7.4",
+       "es": "nosotros encendemos",
+       "lv": "vi tenner"
+      },
+      {
+       "id": "g7.5",
+       "es": "vosotros encendéis",
+       "lv": "dere tenner"
+      },
+      {
+       "id": "g7.6",
+       "es": "ellos / ellas encienden",
+       "lv": "de tenner"
+      }
+     ],
+     "id": "g-encender"
+    },
+    {
+     "title": "*llevar* og *subir*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "*llevar* — å bære (et sted hen), *subir* — å bære opp eller gå opp. De bøyes som *cantar* og *vivir*."
+      },
+      {
+       "id": "g8.2",
+       "es": "Subo la leña a la cuarta planta.",
+       "lv": "Jeg bærer veden opp i fjerde etasje."
+      },
+      {
+       "id": "g8.3",
+       "es": "El deshollinador sube al tejado.",
+       "lv": "Feieren klatrer opp på taket."
+      }
+     ],
+     "id": "g-subir"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uttale",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Bokstaven h uttales ikke: *deshollinador* (desåjinaDÅR)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Bokstavene ll uttales som j: *llama* (JAma), *brillante* (briJANte)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Bokstaven v uttales som b: *vidrio* (BIdriå), *vivir* (biBIR)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Bokstavene ch uttales som tsj: *chimenea* (tsjimeNEa)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Bokstaven c foran e og i uttales i Spania som th: *cocina* (kåTHIna), *encender* (enthenDER)."
+      },
+      {
+       "id": "i.6",
+       "lv": "Bokstaven j uttales som h: *tejado* (teHAdå)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Øvelse",
+   "intro": "Hvor? — *en*, hvor hen? — *a* (*al*). Husk: *de* + *el* = *del*.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "es": "El lobo vive ... el bosque.",
+       "answer": "El lobo vive en el bosque."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "es": "Este hombre vive ... la casa.",
+       "answer": "Este hombre vive en la casa."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "es": "El deshollinador está ... el tejado.",
+       "answer": "El deshollinador está en el tejado."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "es": "El granjero trabaja ... el campo.",
+       "answer": "El granjero trabaja en el campo."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "es": "La granjera trabaja ... el prado.",
+       "answer": "La granjera trabaja en el prado."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "es": "El leñador sierra la madera ... el granero.",
+       "answer": "El leñador sierra la madera en el granero."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "es": "El alumno pone el vaso ... la cómoda.",
+       "answer": "El alumno pone el vaso en la cómoda."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "es": "El cazador va ... bosque.",
+       "answer": "El cazador va al bosque."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "es": "El gato se mete debajo ... banco.",
+       "answer": "El gato se mete debajo del banco."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "es": "La pelota rueda debajo ... armario.",
+       "answer": "La pelota rueda debajo del armario."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "es": "Este hombre cruza ... puente.",
+       "answer": "Este hombre cruza el puente."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "es": "Aquel hombre está debajo ... puente.",
+       "answer": "Aquel hombre está debajo del puente."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "es": "Hay un espejo ... la pared.",
+       "answer": "Hay un espejo en la pared."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "es": "El hermano pone el jarrón delante ... espejo.",
+       "answer": "El hermano pone el jarrón delante del espejo."
+      },
+      {
+       "id": "f.15",
+       "type": "fill",
+       "es": "Al niño le gusta ir ... la calle.",
+       "answer": "Al niño le gusta ir a la calle."
+      },
+      {
+       "id": "f.16",
+       "type": "fill",
+       "es": "Al niño le gusta jugar ... la calle.",
+       "answer": "Al niño le gusta jugar en la calle."
+      },
+      {
+       "id": "f.17",
+       "type": "fill",
+       "es": "Al niño le gusta jugar ... el jardín.",
+       "answer": "Al niño le gusta jugar en el jardín."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Oversett",
+   "intro": "Si det på spansk. Etterpå ser du svaret på kortet.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Hva er høyt?",
+       "es": "¿Qué es alto?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Hvor mange etasjer har huset?",
+       "es": "¿Cuántas plantas tiene la casa?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Hvor er det vinduer og dører?",
+       "es": "¿Dónde hay ventanas y puertas?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Hva er murene laget av?",
+       "es": "¿De qué son los muros?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Hva er dørene laget av?",
+       "es": "¿De qué son las puertas?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Hva er vinduene laget av?",
+       "es": "¿De qué son las ventanas?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Hvor er det ti leiligheter?",
+       "es": "¿Dónde hay diez pisos?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Hva har hver leilighet?",
+       "es": "¿Qué tiene cada piso?",
+       "also": [
+        "¿Qué hay en cada piso?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Hvor er kjelleren?",
+       "es": "¿Dónde está el sótano?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Hvor er loftet?",
+       "es": "¿Dónde está el desván?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Hvor er det tre skorsteiner?",
+       "es": "¿Dónde hay tres chimeneas?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Hvor klatrer feieren hen?",
+       "es": "¿Adónde sube el deshollinador?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Hvor står han?",
+       "es": "¿Dónde está?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Hva gjør han?",
+       "es": "¿Qué hace?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Hva har byen?",
+       "es": "¿Qué tiene la ciudad?"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Hvor er det mange leiligheter?",
+       "es": "¿Dónde hay muchos pisos?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Hvor bor det mange mennesker?",
+       "es": "¿Dónde viven muchas personas?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Hvem arbeider?",
+       "es": "¿Quién trabaja?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Hvem må arbeide?",
+       "es": "¿Quién tiene que trabajar?"
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "I hvilken etasje bor du?",
+       "es": "¿En qué planta vives?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Hvor må du bære veden hen?",
+       "es": "¿Adónde tienes que llevar la leña?"
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Hvor legger du veden?",
+       "es": "¿Dónde metes la leña?"
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Hva tenner du?",
+       "es": "¿Qué enciendes?"
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Hva brenner med klar flamme?",
+       "es": "¿Qué arde con una llama clara?"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

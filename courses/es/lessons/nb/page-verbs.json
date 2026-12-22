@@ -1,0 +1,516 @@
+{
+ "id": "pageVerbs",
+ "title": "Grunnleggende om verb",
+ "subtitle": "-ar, -er, -ir; verbene i leksjon 1 og 2",
+ "intro": "Verbene i leksjon 1 og 2 og formene deres i presens.",
+ "sections": [
+  {
+   "key": "grupas",
+   "title": "Tre grupper",
+   "groups": [
+    {
+     "title": "Endelser",
+     "items": [
+      {
+       "id": "r.0",
+       "lv": "Spanske verb ender i grunnformen på -ar, -er eller -ir. I presens skifter endelsen etter hvem som gjør noe."
+      },
+      {
+       "id": "r.1",
+       "es": "cant- + -o, -as, -a, -amos, -áis, -an",
+       "lv": "cantar — å synge",
+       "rule": "-ar"
+      },
+      {
+       "id": "r.2",
+       "es": "respond- + -o, -es, -e, -emos, -éis, -en",
+       "lv": "responder — å svare",
+       "rule": "-er"
+      },
+      {
+       "id": "r.3",
+       "es": "viv- + -o, -es, -e, -imos, -ís, -en",
+       "lv": "vivir — å bo, å leve",
+       "rule": "-ir"
+      },
+      {
+       "id": "r.4",
+       "lv": "Noen vanlige verb har uregelmessige former: *venir*, *ir*, *estar*, *hacer*, *jugar*. De må læres utenat."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l1",
+   "title": "Verb i leksjon 1",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v1.1",
+       "es": "venir",
+       "lv": "å komme"
+      },
+      {
+       "id": "v1.2",
+       "es": "ir",
+       "lv": "å gå"
+      },
+      {
+       "id": "v1.3",
+       "es": "estar de pie",
+       "lv": "å stå"
+      },
+      {
+       "id": "v1.4",
+       "es": "cantar",
+       "lv": "å synge"
+      }
+     ]
+    },
+    {
+     "title": "*venir*",
+     "items": [
+      {
+       "id": "venir.1",
+       "es": "yo vengo",
+       "lv": "jeg kommer"
+      },
+      {
+       "id": "venir.2",
+       "es": "tú vienes",
+       "lv": "du kommer"
+      },
+      {
+       "id": "venir.3",
+       "es": "él / ella viene",
+       "lv": "han / hun kommer"
+      },
+      {
+       "id": "venir.4",
+       "es": "nosotros venimos",
+       "lv": "vi kommer"
+      },
+      {
+       "id": "venir.5",
+       "es": "vosotros venís",
+       "lv": "dere kommer"
+      },
+      {
+       "id": "venir.6",
+       "es": "ellos / ellas vienen",
+       "lv": "de kommer"
+      }
+     ],
+     "id": "g-venir"
+    },
+    {
+     "title": "*ir*",
+     "items": [
+      {
+       "id": "ir.1",
+       "es": "yo voy",
+       "lv": "jeg går"
+      },
+      {
+       "id": "ir.2",
+       "es": "tú vas",
+       "lv": "du går"
+      },
+      {
+       "id": "ir.3",
+       "es": "él / ella va",
+       "lv": "han / hun går"
+      },
+      {
+       "id": "ir.4",
+       "es": "nosotros vamos",
+       "lv": "vi går"
+      },
+      {
+       "id": "ir.5",
+       "es": "vosotros vais",
+       "lv": "dere går"
+      },
+      {
+       "id": "ir.6",
+       "es": "ellos / ellas van",
+       "lv": "de går"
+      }
+     ],
+     "id": "g-ir"
+    },
+    {
+     "title": "*estar de pie*",
+     "items": [
+      {
+       "id": "estar.1",
+       "es": "yo estoy de pie",
+       "lv": "jeg står"
+      },
+      {
+       "id": "estar.2",
+       "es": "tú estás de pie",
+       "lv": "du står"
+      },
+      {
+       "id": "estar.3",
+       "es": "él / ella está de pie",
+       "lv": "han / hun står"
+      },
+      {
+       "id": "estar.4",
+       "es": "nosotros estamos de pie",
+       "lv": "vi står"
+      },
+      {
+       "id": "estar.5",
+       "es": "vosotros estáis de pie",
+       "lv": "dere står"
+      },
+      {
+       "id": "estar.6",
+       "es": "ellos / ellas están de pie",
+       "lv": "de står"
+      }
+     ],
+     "id": "g-estar"
+    },
+    {
+     "title": "*cantar*",
+     "items": [
+      {
+       "id": "cantar.1",
+       "es": "yo canto",
+       "lv": "jeg synger"
+      },
+      {
+       "id": "cantar.2",
+       "es": "tú cantas",
+       "lv": "du synger"
+      },
+      {
+       "id": "cantar.3",
+       "es": "él / ella canta",
+       "lv": "han / hun synger"
+      },
+      {
+       "id": "cantar.4",
+       "es": "nosotros cantamos",
+       "lv": "vi synger"
+      },
+      {
+       "id": "cantar.5",
+       "es": "vosotros cantáis",
+       "lv": "dere synger"
+      },
+      {
+       "id": "cantar.6",
+       "es": "ellos / ellas cantan",
+       "lv": "de synger"
+      }
+     ],
+     "id": "g-cantar"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Verb i leksjon 2",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v2.1",
+       "es": "jugar",
+       "lv": "å spille, å leke"
+      },
+      {
+       "id": "v2.2",
+       "es": "trabajar",
+       "lv": "å arbeide"
+      },
+      {
+       "id": "v2.3",
+       "es": "preguntar",
+       "lv": "å spørre"
+      },
+      {
+       "id": "v2.4",
+       "es": "responder",
+       "lv": "å svare"
+      },
+      {
+       "id": "v2.5",
+       "es": "hacer cuentas",
+       "lv": "å regne"
+      },
+      {
+       "id": "v2.6",
+       "es": "dibujar",
+       "lv": "å tegne"
+      },
+      {
+       "id": "v2.7",
+       "es": "hacer",
+       "lv": "å gjøre"
+      }
+     ]
+    },
+    {
+     "title": "*jugar*",
+     "items": [
+      {
+       "id": "jugar.1",
+       "es": "yo juego",
+       "lv": "jeg spiller"
+      },
+      {
+       "id": "jugar.2",
+       "es": "tú juegas",
+       "lv": "du spiller"
+      },
+      {
+       "id": "jugar.3",
+       "es": "él / ella juega",
+       "lv": "han / hun spiller"
+      },
+      {
+       "id": "jugar.4",
+       "es": "nosotros jugamos",
+       "lv": "vi spiller"
+      },
+      {
+       "id": "jugar.5",
+       "es": "vosotros jugáis",
+       "lv": "dere spiller"
+      },
+      {
+       "id": "jugar.6",
+       "es": "ellos / ellas juegan",
+       "lv": "de spiller"
+      }
+     ],
+     "id": "g-jugar"
+    },
+    {
+     "title": "*trabajar*",
+     "items": [
+      {
+       "id": "trabajar.1",
+       "es": "yo trabajo",
+       "lv": "jeg arbeider"
+      },
+      {
+       "id": "trabajar.2",
+       "es": "tú trabajas",
+       "lv": "du arbeider"
+      },
+      {
+       "id": "trabajar.3",
+       "es": "él / ella trabaja",
+       "lv": "han / hun arbeider"
+      },
+      {
+       "id": "trabajar.4",
+       "es": "nosotros trabajamos",
+       "lv": "vi arbeider"
+      },
+      {
+       "id": "trabajar.5",
+       "es": "vosotros trabajáis",
+       "lv": "dere arbeider"
+      },
+      {
+       "id": "trabajar.6",
+       "es": "ellos / ellas trabajan",
+       "lv": "de arbeider"
+      }
+     ],
+     "id": "g-trabajar"
+    },
+    {
+     "title": "*preguntar*",
+     "items": [
+      {
+       "id": "preguntar.1",
+       "es": "yo pregunto",
+       "lv": "jeg spør"
+      },
+      {
+       "id": "preguntar.2",
+       "es": "tú preguntas",
+       "lv": "du spør"
+      },
+      {
+       "id": "preguntar.3",
+       "es": "él / ella pregunta",
+       "lv": "han / hun spør"
+      },
+      {
+       "id": "preguntar.4",
+       "es": "nosotros preguntamos",
+       "lv": "vi spør"
+      },
+      {
+       "id": "preguntar.5",
+       "es": "vosotros preguntáis",
+       "lv": "dere spør"
+      },
+      {
+       "id": "preguntar.6",
+       "es": "ellos / ellas preguntan",
+       "lv": "de spør"
+      }
+     ],
+     "id": "g-preguntar"
+    },
+    {
+     "title": "*responder*",
+     "items": [
+      {
+       "id": "responder.1",
+       "es": "yo respondo",
+       "lv": "jeg svarer"
+      },
+      {
+       "id": "responder.2",
+       "es": "tú respondes",
+       "lv": "du svarer"
+      },
+      {
+       "id": "responder.3",
+       "es": "él / ella responde",
+       "lv": "han / hun svarer"
+      },
+      {
+       "id": "responder.4",
+       "es": "nosotros respondemos",
+       "lv": "vi svarer"
+      },
+      {
+       "id": "responder.5",
+       "es": "vosotros respondéis",
+       "lv": "dere svarer"
+      },
+      {
+       "id": "responder.6",
+       "es": "ellos / ellas responden",
+       "lv": "de svarer"
+      }
+     ],
+     "id": "g-responder"
+    },
+    {
+     "title": "*hacer cuentas*",
+     "items": [
+      {
+       "id": "cuentas.1",
+       "es": "yo hago cuentas",
+       "lv": "jeg regner"
+      },
+      {
+       "id": "cuentas.2",
+       "es": "tú haces cuentas",
+       "lv": "du regner"
+      },
+      {
+       "id": "cuentas.3",
+       "es": "él / ella hace cuentas",
+       "lv": "han / hun regner"
+      },
+      {
+       "id": "cuentas.4",
+       "es": "nosotros hacemos cuentas",
+       "lv": "vi regner"
+      },
+      {
+       "id": "cuentas.5",
+       "es": "vosotros hacéis cuentas",
+       "lv": "dere regner"
+      },
+      {
+       "id": "cuentas.6",
+       "es": "ellos / ellas hacen cuentas",
+       "lv": "de regner"
+      }
+     ],
+     "id": "g-cuentas"
+    },
+    {
+     "title": "*dibujar*",
+     "items": [
+      {
+       "id": "dibujar.1",
+       "es": "yo dibujo",
+       "lv": "jeg tegner"
+      },
+      {
+       "id": "dibujar.2",
+       "es": "tú dibujas",
+       "lv": "du tegner"
+      },
+      {
+       "id": "dibujar.3",
+       "es": "él / ella dibuja",
+       "lv": "han / hun tegner"
+      },
+      {
+       "id": "dibujar.4",
+       "es": "nosotros dibujamos",
+       "lv": "vi tegner"
+      },
+      {
+       "id": "dibujar.5",
+       "es": "vosotros dibujáis",
+       "lv": "dere tegner"
+      },
+      {
+       "id": "dibujar.6",
+       "es": "ellos / ellas dibujan",
+       "lv": "de tegner"
+      }
+     ],
+     "id": "g-dibujar"
+    },
+    {
+     "title": "*hacer*",
+     "items": [
+      {
+       "id": "hacer.1",
+       "es": "yo hago",
+       "lv": "jeg gjør"
+      },
+      {
+       "id": "hacer.2",
+       "es": "tú haces",
+       "lv": "du gjør"
+      },
+      {
+       "id": "hacer.3",
+       "es": "él / ella hace",
+       "lv": "han / hun gjør"
+      },
+      {
+       "id": "hacer.4",
+       "es": "nosotros hacemos",
+       "lv": "vi gjør"
+      },
+      {
+       "id": "hacer.5",
+       "es": "vosotros hacéis",
+       "lv": "dere gjør"
+      },
+      {
+       "id": "hacer.6",
+       "es": "ellos / ellas hacen",
+       "lv": "de gjør"
+      }
+     ],
+     "id": "g-hacer"
+    }
+   ]
+  }
+ ]
+}

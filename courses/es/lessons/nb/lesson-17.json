@@ -1,0 +1,752 @@
+{
+ "id": "lesson17",
+ "title": "Leksjon 17",
+ "subtitle": "con, ¿con qué? / ¿con quién?, volver a",
+ "intro": "Syttende leksjon: con (med), ¿con qué? / ¿con quién?, conmigo / contigo og volver a (igjen).",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekst / Lesing",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "El niño tiene una pala.",
+       "lv": "Gutten har en spade."
+      },
+      {
+       "id": "d.2",
+       "es": "Quiere cavar un hoyo.",
+       "lv": "Han vil grave en grop."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Con qué cava el hoyo?",
+       "lv": "Hva graver han gropen med?"
+      },
+      {
+       "id": "d.4",
+       "es": "Cava el hoyo con la pala.",
+       "lv": "Han graver gropen med spaden."
+      },
+      {
+       "id": "d.5",
+       "es": "La niña tiene una pelota.",
+       "lv": "Jenta har en ball."
+      },
+      {
+       "id": "d.6",
+       "es": "La niña juega con la pelota.",
+       "lv": "Jenta leker med ballen."
+      },
+      {
+       "id": "d.7",
+       "es": "Lanza la pelota.",
+       "lv": "Hun kaster ballen."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Con qué vuelve a atrapar la pelota la niña?",
+       "lv": "Hva fanger jenta ballen igjen med?"
+      },
+      {
+       "id": "d.9",
+       "es": "La niña vuelve a atrapar la pelota con las manos.",
+       "lv": "Jenta fanger ballen igjen med hendene."
+      },
+      {
+       "id": "d.10",
+       "es": "El conserje tiene una escoba.",
+       "lv": "Vaktmesteren har en kost."
+      },
+      {
+       "id": "d.11",
+       "es": "¿Con qué barre el suelo?",
+       "lv": "Hva feier han gulvet med?"
+      },
+      {
+       "id": "d.12",
+       "es": "Barre el suelo con la escoba.",
+       "lv": "Han feier gulvet med kosten."
+      },
+      {
+       "id": "d.13",
+       "es": "La conserje tiene un trapo.",
+       "lv": "Den kvinnelige vaktmesteren har en klut."
+      },
+      {
+       "id": "d.14",
+       "es": "Quita el polvo con el trapo.",
+       "lv": "Hun tørker støv med kluten."
+      },
+      {
+       "id": "d.15",
+       "es": "¿Quién ayuda a la conserje?",
+       "lv": "Hvem hjelper vaktmesteren?"
+      },
+      {
+       "id": "d.16",
+       "es": "La hermana ayuda a la conserje.",
+       "lv": "Søsteren hjelper vaktmesteren."
+      },
+      {
+       "id": "d.17",
+       "es": "La conserje le da las gracias a la hermana.",
+       "lv": "Vaktmesteren takker søsteren."
+      },
+      {
+       "id": "d.18",
+       "es": "¿Con quién habla el hermano?",
+       "lv": "Hvem snakker broren med?"
+      },
+      {
+       "id": "d.19",
+       "es": "Habla con el amigo, con la amiga, con la niña.",
+       "lv": "Han snakker med vennen, med venninnen, med jenta."
+      },
+      {
+       "id": "d.20",
+       "es": "Habla con los amigos, con las amigas, con las niñas.",
+       "lv": "Han snakker med vennene, med venninnene, med jentene."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Gloser",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "la pala",
+       "lv": "spade",
+       "ipa": "la PAla"
+      },
+      {
+       "id": "v.2",
+       "es": "el hoyo",
+       "lv": "grop",
+       "ipa": "el Åjå"
+      },
+      {
+       "id": "v.3",
+       "es": "cavar",
+       "lv": "å grave",
+       "ipa": "kaBAR"
+      },
+      {
+       "id": "v.4",
+       "es": "¿con qué?",
+       "lv": "med hva? (om ting)",
+       "ipa": "kån KE"
+      },
+      {
+       "id": "v.5",
+       "es": "la pelota",
+       "lv": "ball",
+       "ipa": "la peLÅta"
+      },
+      {
+       "id": "v.6",
+       "es": "lanzar",
+       "lv": "å kaste",
+       "ipa": "lanTHAR"
+      },
+      {
+       "id": "v.7",
+       "es": "atrapar",
+       "lv": "å fange",
+       "ipa": "atraPAR"
+      },
+      {
+       "id": "v.8",
+       "es": "volver a atrapar",
+       "lv": "å fange igjen",
+       "ipa": "bålBER a atraPAR"
+      },
+      {
+       "id": "v.9",
+       "es": "otra vez",
+       "lv": "igjen",
+       "ipa": "Åtra beth"
+      },
+      {
+       "id": "v.10",
+       "es": "el conserje",
+       "lv": "vaktmester på en skole (mann)",
+       "ipa": "el kånSERhe"
+      },
+      {
+       "id": "v.11",
+       "es": "la conserje",
+       "lv": "vaktmester på en skole (kvinne)",
+       "ipa": "la kånSERhe"
+      },
+      {
+       "id": "v.12",
+       "es": "la escoba",
+       "lv": "kost",
+       "ipa": "la esKÅba"
+      },
+      {
+       "id": "v.13",
+       "es": "barrer",
+       "lv": "å feie med kost",
+       "ipa": "baRRER"
+      },
+      {
+       "id": "v.14",
+       "es": "el suelo",
+       "lv": "gulv",
+       "ipa": "el SOElå"
+      },
+      {
+       "id": "v.15",
+       "es": "el trapo",
+       "lv": "klut",
+       "ipa": "el TRApå"
+      },
+      {
+       "id": "v.16",
+       "es": "limpiar",
+       "lv": "å rengjøre, å tørke av",
+       "ipa": "limPJAR"
+      },
+      {
+       "id": "v.17",
+       "es": "quitar el polvo",
+       "lv": "å tørke støv",
+       "ipa": "kiTAR el PÅLbå"
+      },
+      {
+       "id": "v.18",
+       "es": "ayudar",
+       "lv": "å hjelpe",
+       "ipa": "ajoDAR"
+      },
+      {
+       "id": "v.19",
+       "es": "dar las gracias",
+       "lv": "å takke",
+       "ipa": "dar las GRAthias"
+      },
+      {
+       "id": "v.20",
+       "es": "el amigo",
+       "lv": "venn",
+       "ipa": "el aMIgå"
+      },
+      {
+       "id": "v.21",
+       "es": "la amiga",
+       "lv": "venninne",
+       "ipa": "la aMIga"
+      },
+      {
+       "id": "v.22",
+       "es": "las amigas",
+       "lv": "venninner",
+       "ipa": "las aMIgas"
+      },
+      {
+       "id": "v.23",
+       "es": "con",
+       "lv": "med",
+       "ipa": "kån"
+      },
+      {
+       "id": "v.24",
+       "es": "¿con quién?",
+       "lv": "med hvem? (om personer)",
+       "ipa": "kån KIEN"
+      },
+      {
+       "id": "v.25",
+       "es": "el polvo",
+       "lv": "støv",
+       "ipa": "el PÅLbå"
+      },
+      {
+       "id": "v.26",
+       "es": "el hermano",
+       "lv": "bror",
+       "ipa": "el erMAnå"
+      },
+      {
+       "id": "v.27",
+       "es": "la hermana",
+       "lv": "søster",
+       "ipa": "la erMAna"
+      },
+      {
+       "id": "v.28",
+       "es": "conmigo, contigo",
+       "lv": "med meg, med deg",
+       "ipa": "kånMIgå, kånTIgå"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatikk",
+   "groups": [
+    {
+     "title": "*con* — med",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Preposisjonen *con* betyr «med». Substantivet etter den endrer seg ikke: *con el amigo* — med vennen, *con los amigos* — med vennene."
+      }
+     ],
+     "id": "g-con"
+    },
+    {
+     "title": "*¿con quién?* / *¿con qué?*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Spansk har to måter å spørre «med …?» på: *¿con quién?* (med hvem?) om personer og *¿con qué?* (med hva?) om ting."
+      },
+      {
+       "id": "g2.2",
+       "es": "¿Con quién habla el hermano?",
+       "lv": "Hvem snakker broren med?"
+      },
+      {
+       "id": "g2.3",
+       "es": "¿Con qué cava el niño el hoyo?",
+       "lv": "Hva graver gutten gropen med?"
+      }
+     ],
+     "id": "g-conq"
+    },
+    {
+     "title": "*con* + substantiv",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "con la pala",
+       "lv": "med spaden"
+      },
+      {
+       "id": "g3.2",
+       "es": "con la pelota",
+       "lv": "med ballen"
+      },
+      {
+       "id": "g3.3",
+       "es": "con la escoba",
+       "lv": "med kosten"
+      },
+      {
+       "id": "g3.4",
+       "es": "con el trapo",
+       "lv": "med kluten"
+      },
+      {
+       "id": "g3.5",
+       "es": "con la amiga",
+       "lv": "med venninnen"
+      },
+      {
+       "id": "g3.6",
+       "es": "con la hermana",
+       "lv": "med søsteren"
+      },
+      {
+       "id": "g3.7",
+       "es": "con las manos",
+       "lv": "med hendene"
+      },
+      {
+       "id": "g3.8",
+       "es": "con los amigos",
+       "lv": "med vennene"
+      },
+      {
+       "id": "g3.9",
+       "es": "con las amigas",
+       "lv": "med venninnene"
+      },
+      {
+       "id": "g3.10",
+       "es": "con las niñas",
+       "lv": "med jentene"
+      }
+     ],
+     "id": "g-conl"
+    },
+    {
+     "title": "*conmigo*, *contigo*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "*con* + *yo* blir *conmigo* (med meg), *con* + *tú* blir *contigo* (med deg). De andre formene er regelmessige: *con él*, *con ella*, *con nosotros*, *con ellos*."
+      },
+      {
+       "id": "g4.2",
+       "es": "¿Juegas conmigo?",
+       "lv": "Leker du med meg?"
+      },
+      {
+       "id": "g4.3",
+       "es": "Sí, juego contigo.",
+       "lv": "Ja, jeg leker med deg."
+      }
+     ],
+     "id": "g-conmigo"
+    },
+    {
+     "title": "*volver a* — igjen",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "*volver a* + verbets grunnform betyr «å gjøre noe igjen». I trykksterk stavelse blir o til ue (som i *poder*)."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo vuelvo a atrapar",
+       "lv": "jeg fanger igjen"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú vuelves a atrapar",
+       "lv": "du fanger igjen"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella vuelve a atrapar",
+       "lv": "han / hun fanger igjen"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros volvemos a atrapar",
+       "lv": "vi fanger igjen"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros volvéis a atrapar",
+       "lv": "dere fanger igjen"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas vuelven a atrapar",
+       "lv": "de fanger igjen"
+      }
+     ],
+     "id": "g-volver"
+    },
+    {
+     "title": "Regelmessige verb",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*cavar*, *lanzar*, *atrapar*, *ayudar*, *limpiar* og *quitar* bøyes som *cantar* (leksjon 1); *barrer* — som *comer*."
+      },
+      {
+       "id": "g6.2",
+       "es": "yo lanzo, tú lanzas, él lanza",
+       "lv": "jeg kaster, du kaster, han kaster"
+      },
+      {
+       "id": "g6.3",
+       "es": "yo barro, tú barres, él barre",
+       "lv": "jeg feier, du feier, han feier"
+      }
+     ],
+     "id": "g-parastie"
+    },
+    {
+     "title": "*barrer* / *limpiar*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*barrer* og *limpiar* betyr begge å gjøre rent, men de brukes forskjellig."
+      },
+      {
+       "id": "g7.2",
+       "es": "barrer",
+       "lv": "å feie med kost"
+      },
+      {
+       "id": "g7.3",
+       "es": "Barremos con la escoba.",
+       "lv": "Vi feier med kosten."
+      },
+      {
+       "id": "g7.4",
+       "es": "limpiar, quitar el polvo",
+       "lv": "å tørke av med klut, å tørke støv"
+      },
+      {
+       "id": "g7.5",
+       "es": "Quitamos el polvo.",
+       "lv": "Vi tørker støv."
+      },
+      {
+       "id": "g7.6",
+       "es": "Limpiamos la pizarra.",
+       "lv": "Vi tørker av tavlen."
+      }
+     ],
+     "id": "g-barrer"
+    },
+    {
+     "title": "Å takke og å hjelpe",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Etter *ayudar* og *dar las gracias* står personen med *a*: *ayudar a la conserje* — å hjelpe vaktmesteren, *dar las gracias a la hermana* — å takke søsteren."
+      }
+     ],
+     "id": "g-ayudar"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uttale",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Bokstaven v uttales som b: *cavar* (kaBAR), *volver* (bålBER)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Bokstavene rr uttales med flere tungeslag: *barrer* (baRRER)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Bokstaven j uttales som h: *conserje* (kånSERhe)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Bokstaven z uttales i Spania som th: *lanzar* (lanTHAR), *vez* (beth)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Bokstavene qu uttales som en hard k: *quitar* (kiTAR), *¿con qué?* (kån KE)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Øvelse",
+   "intro": "Svar i entall og deretter i flertall.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "¿A quién ve el granjero? (el cazador, el molinero, el carpintero) → El granjero ve al cazador, al molinero, al carpintero. → El granjero ve a los cazadores, a los molineros, a los carpinteros.",
+       "lv": "spørsmål → entall → flertall"
+      },
+      {
+       "id": "u.2",
+       "es": "¿Qué ve el granjero? (la escoba, la pala, el jardín) → El granjero ve la escoba, la pala, el jardín. → El granjero ve las escobas, las palas, los jardines.",
+       "lv": "spørsmål → entall → flertall"
+      },
+      {
+       "id": "u.3",
+       "es": "¿Con quién habla el granjero? (el primo, la prima, la niña) → El granjero habla con el primo, con la prima, con la niña. → El granjero habla con los primos, con las primas, con las niñas.",
+       "lv": "spørsmål → entall → flertall"
+      },
+      {
+       "id": "u.4",
+       "es": "¿Con qué trabaja el granjero? (la pala, esta hacha, aquella sierra) → El granjero trabaja con la pala, con esta hacha, con aquella sierra. → El granjero trabaja con las palas, con estas hachas, con aquellas sierras.",
+       "lv": "spørsmål → entall → flertall"
+      },
+      {
+       "id": "u.5",
+       "es": "¿A quién ayuda el granjero? (este carpintero, aquella mujer, la joven) → El granjero ayuda a este carpintero, a aquella mujer, a la joven. → El granjero ayuda a estos carpinteros, a aquellas mujeres, a las jóvenes.",
+       "lv": "spørsmål → entall → flertall"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Oversett",
+   "intro": "Si det på spansk. Etterpå ser du svaret på kortet.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Hva er bredere, døren eller vinduet?",
+       "es": "¿Qué es más ancho, la puerta o la ventana?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Døren er bredere enn vinduet.",
+       "es": "La puerta es más ancha que la ventana."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Hva tørker jenta av?",
+       "es": "¿Qué limpia la niña?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Jenta tørker av tavlen.",
+       "es": "La niña limpia la pizarra."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Hva tørker jenta støvet av med?",
+       "es": "¿Con qué quita la niña el polvo?",
+       "also": [
+        "¿Con qué quita el polvo la niña?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Hvem snakker jenta med?",
+       "es": "¿Con quién habla la niña?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Hun snakker med gartneren.",
+       "es": "Habla con el jardinero."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Snakker hun med vennen?",
+       "es": "¿Habla con el amigo?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Nei, hun snakker med vennene.",
+       "es": "No, habla con los amigos."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Hvem er det gutten hjelper?",
+       "es": "¿A quién ayuda el niño?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Han hjelper gartneren.",
+       "es": "Ayuda al jardinero."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Hva skjærer han papiret i to med?",
+       "es": "¿Con qué corta el papel por la mitad?",
+       "also": [
+        "¿Con qué corta el papel?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Han skjærer papiret i to med saksen.",
+       "es": "Corta el papel por la mitad con las tijeras.",
+       "also": [
+        "Corta el papel con las tijeras."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Hva tegner broren med?",
+       "es": "¿Con qué dibuja el hermano?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Han tegner med blyanten og med krittet.",
+       "es": "Dibuja con el lápiz y con la tiza."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Hva holder du spaden med?",
+       "es": "¿Con qué sostienes la pala?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Jeg holder spaden med hånden.",
+       "es": "Sostengo la pala con la mano."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Hva arbeider vi med?",
+       "es": "¿Con qué trabajamos?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Vi arbeider med hendene.",
+       "es": "Trabajamos con las manos."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Hva ser vi med?",
+       "es": "¿Con qué vemos?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Vi ser med øynene.",
+       "es": "Vemos con los ojos."
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Hva hører vi med?",
+       "es": "¿Con qué oímos?"
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Vi hører med ørene.",
+       "es": "Oímos con los oídos.",
+       "also": [
+        "Oímos con las orejas."
+       ]
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Hvem går broren med?",
+       "es": "¿Con quién va el hermano?"
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "Broren går med faren, med moren, med læreren, med onkelen, med tanten, med fetteren, med kusinen.",
+       "es": "El hermano va con el padre, con la madre, con el profesor, con el tío, con la tía, con el primo, con la prima."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,909 @@
+{
+ "id": "lesson13",
+ "title": "Leksjon 13",
+ "subtitle": "El cuerpo — kroppsdeler, gymnastikk, cada og flertall",
+ "intro": "Trettende leksjon: kroppen, kroppsdeler, gymnastikk, refleksive verb og flertall.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekst / Lesing",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "La persona tiene una cabeza, un cuello, un torso, dos brazos, dos manos, dos piernas y dos pies.",
+       "lv": "Mennesket har et hode, en hals, en overkropp, to armer, to hender, to bein og to føtter."
+      },
+      {
+       "id": "d.2",
+       "es": "¿Cómo es la cabeza? La cabeza es redonda.",
+       "lv": "Hvordan er hodet? Hodet er rundt."
+      },
+      {
+       "id": "d.3",
+       "es": "El cuello es corto.",
+       "lv": "Halsen er kort."
+      },
+      {
+       "id": "d.4",
+       "es": "El torso es largo.",
+       "lv": "Overkroppen er lang."
+      },
+      {
+       "id": "d.5",
+       "es": "El brazo también es largo.",
+       "lv": "Armen er også lang."
+      },
+      {
+       "id": "d.6",
+       "es": "La mano es pequeña.",
+       "lv": "Hånden er liten."
+      },
+      {
+       "id": "d.7",
+       "es": "La pierna es gruesa.",
+       "lv": "Beinet er tykt."
+      },
+      {
+       "id": "d.8",
+       "es": "El pie es fino.",
+       "lv": "Foten er tynn."
+      },
+      {
+       "id": "d.9",
+       "es": "El pecho está delante, pero la espalda está detrás.",
+       "lv": "Brystet er foran, men ryggen er bak."
+      },
+      {
+       "id": "d.10",
+       "es": "Cada mano tiene cinco dedos.",
+       "lv": "Hver hånd har fem fingre."
+      },
+      {
+       "id": "d.11",
+       "es": "Las dos manos tienen diez dedos.",
+       "lv": "Begge hendene har til sammen ti fingre."
+      },
+      {
+       "id": "d.12",
+       "es": "Cada pie tiene cinco dedos.",
+       "lv": "Hver fot har fem tær."
+      },
+      {
+       "id": "d.13",
+       "es": "Los dos pies tienen diez dedos.",
+       "lv": "Begge føttene har til sammen ti tær."
+      },
+      {
+       "id": "d.14",
+       "es": "Cada dedo tiene una uña.",
+       "lv": "Hver finger har en negl."
+      },
+      {
+       "id": "d.15",
+       "es": "Me corto y me limpio las uñas a menudo.",
+       "lv": "Jeg klipper og rengjør neglene ofte."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Gloser",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "el cuerpo",
+       "lv": "kropp",
+       "ipa": "el KOERpå"
+      },
+      {
+       "id": "v.2",
+       "es": "la persona",
+       "lv": "menneske",
+       "ipa": "la perSÅna"
+      },
+      {
+       "id": "v.3",
+       "es": "la cabeza",
+       "lv": "hode",
+       "ipa": "la kaBEtha"
+      },
+      {
+       "id": "v.4",
+       "es": "el cuello",
+       "lv": "hals",
+       "ipa": "el KOEjå"
+      },
+      {
+       "id": "v.5",
+       "es": "el torso",
+       "lv": "overkropp",
+       "ipa": "el TÅRså"
+      },
+      {
+       "id": "v.6",
+       "es": "el brazo",
+       "lv": "arm",
+       "ipa": "el BRAthå"
+      },
+      {
+       "id": "v.7",
+       "es": "la mano, las manos",
+       "lv": "hånd, hender",
+       "ipa": "la MAnå, las MAnås"
+      },
+      {
+       "id": "v.8",
+       "es": "la pierna, las piernas",
+       "lv": "bein, bein (flertall)",
+       "ipa": "la PJERna, las PJERnas"
+      },
+      {
+       "id": "v.9",
+       "es": "el pie, los pies",
+       "lv": "fot, føtter",
+       "ipa": "el pje, lås pjes"
+      },
+      {
+       "id": "v.10",
+       "es": "redondo",
+       "lv": "rund",
+       "ipa": "rreDÅNdå"
+      },
+      {
+       "id": "v.11",
+       "es": "largo",
+       "lv": "lang",
+       "ipa": "LARgå"
+      },
+      {
+       "id": "v.12",
+       "es": "corto",
+       "lv": "kort",
+       "ipa": "KÅRtå"
+      },
+      {
+       "id": "v.13",
+       "es": "grueso",
+       "lv": "tykk",
+       "ipa": "GROEså"
+      },
+      {
+       "id": "v.14",
+       "es": "fino",
+       "lv": "tynn",
+       "ipa": "FInå"
+      },
+      {
+       "id": "v.15",
+       "es": "el pecho",
+       "lv": "bryst",
+       "ipa": "el PEtsjå"
+      },
+      {
+       "id": "v.16",
+       "es": "delante",
+       "lv": "foran",
+       "ipa": "deLANte"
+      },
+      {
+       "id": "v.17",
+       "es": "la espalda",
+       "lv": "rygg",
+       "ipa": "la esPALda"
+      },
+      {
+       "id": "v.18",
+       "es": "detrás",
+       "lv": "bak",
+       "ipa": "deTRAS"
+      },
+      {
+       "id": "v.19",
+       "es": "¿dónde?",
+       "lv": "hvor?",
+       "ipa": "DÅNde"
+      },
+      {
+       "id": "v.20",
+       "es": "cada",
+       "lv": "hver, hvert",
+       "ipa": "KAda"
+      },
+      {
+       "id": "v.21",
+       "es": "el dedo",
+       "lv": "finger",
+       "ipa": "el DEdå"
+      },
+      {
+       "id": "v.22",
+       "es": "el dedo del pie",
+       "lv": "tå",
+       "ipa": "el DEdå del pje"
+      },
+      {
+       "id": "v.23",
+       "es": "los dos, ambos",
+       "lv": "begge",
+       "ipa": "lås dås, AMbås"
+      },
+      {
+       "id": "v.24",
+       "es": "la uña, las uñas",
+       "lv": "negl, negler",
+       "ipa": "la Onja, las Onjas"
+      },
+      {
+       "id": "v.25",
+       "es": "cortar",
+       "lv": "å skjære, å klippe",
+       "ipa": "kårTAR"
+      },
+      {
+       "id": "v.26",
+       "es": "limpiar",
+       "lv": "å rengjøre",
+       "ipa": "limPJAR"
+      },
+      {
+       "id": "v.27",
+       "es": "hacer gimnasia",
+       "lv": "å turne",
+       "ipa": "aTHER himNAsia"
+      },
+      {
+       "id": "v.28",
+       "es": "levantar",
+       "lv": "å løfte",
+       "ipa": "lebanTAR"
+      },
+      {
+       "id": "v.29",
+       "es": "dar",
+       "lv": "å gi",
+       "ipa": "dar"
+      },
+      {
+       "id": "v.30",
+       "es": "el paso",
+       "lv": "skritt",
+       "ipa": "el PAså"
+      },
+      {
+       "id": "v.31",
+       "es": "quedarse",
+       "lv": "å bli, å forbli",
+       "ipa": "keDARse"
+      },
+      {
+       "id": "v.32",
+       "es": "darse la vuelta",
+       "lv": "å snu seg",
+       "ipa": "DARse la BOELta"
+      },
+      {
+       "id": "v.33",
+       "es": "estirar",
+       "lv": "å strekke ut",
+       "ipa": "estiRAR"
+      },
+      {
+       "id": "v.34",
+       "es": "bajar",
+       "lv": "å senke",
+       "ipa": "baHAR"
+      },
+      {
+       "id": "v.35",
+       "es": "girar",
+       "lv": "å snu, å vri",
+       "ipa": "hiRAR"
+      },
+      {
+       "id": "v.36",
+       "es": "a la izquierda",
+       "lv": "til venstre",
+       "ipa": "a la ithKIERda"
+      },
+      {
+       "id": "v.37",
+       "es": "a la derecha",
+       "lv": "til høyre",
+       "ipa": "a la deREtsja"
+      },
+      {
+       "id": "v.38",
+       "es": "mantener",
+       "lv": "å holde",
+       "ipa": "manteNER"
+      },
+      {
+       "id": "v.39",
+       "es": "recto",
+       "lv": "rett",
+       "ipa": "RREKtå"
+      },
+      {
+       "id": "v.40",
+       "es": "respirar",
+       "lv": "å puste",
+       "ipa": "rrespiRAR"
+      },
+      {
+       "id": "v.41",
+       "es": "hondo",
+       "lv": "dypt",
+       "ipa": "ÅNdå"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uttale",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Bokstaven z uttales i Spania som th: *cabeza* (kaBEtha), *brazo* (BRAthå), *izquierda* (ithKIERda)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Bokstaven g foran e og i uttales som h: *gimnasia* (himNAsia), *girar* (hiRAR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Diftongene ue og ie uttales i én stavelse: *cuello* (KOEjå), *pierna* (PJERna), *vuelta* (BOELta)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Bokstaven h uttales ikke: *hondo* (ÅNdå), *hacer* (aTHER)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatikk",
+   "groups": [
+    {
+     "title": "e → ie og o → ue i presens",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Akkurat som i *tener*, *poder* og *contar* endrer stammevokalen seg i trykksterk stavelse i noen verb."
+      },
+      {
+       "id": "g1.2",
+       "es": "mantener — mantengo, mantienes, mantiene",
+       "lv": "å holde — jeg holder, du holder, han holder"
+      },
+      {
+       "id": "g1.3",
+       "es": "cerrar — cierro, cierras, cierra",
+       "lv": "å lukke — jeg lukker, du lukker, han lukker"
+      },
+      {
+       "id": "g1.4",
+       "es": "contar — cuento, cuentas, cuenta",
+       "lv": "å telle — jeg teller, du teller, han teller"
+      }
+     ]
+    },
+    {
+     "title": "Refleksivt verb: *darse la vuelta* — å snu seg",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "yo me doy la vuelta",
+       "lv": "jeg snur meg"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú te das la vuelta",
+       "lv": "du snur deg"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella se da la vuelta",
+       "lv": "han / hun snur seg"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros nos damos la vuelta",
+       "lv": "vi snur oss"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros os dais la vuelta",
+       "lv": "dere snur dere"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas se dan la vuelta",
+       "lv": "de snur seg"
+      }
+     ],
+     "id": "g-vuelta"
+    },
+    {
+     "title": "Imperativ av *darse la vuelta*",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "¡date la vuelta!",
+       "lv": "snu deg!"
+      },
+      {
+       "id": "g3.2",
+       "es": "¡daos la vuelta!",
+       "lv": "snu dere! (til venner)"
+      },
+      {
+       "id": "g3.3",
+       "es": "Señora García, ¡dese la vuelta!",
+       "lv": "Fru García, snu Dem!"
+      }
+     ],
+     "id": "g-pav1"
+    },
+    {
+     "title": "*respirar* — å puste",
+     "items": [
+      {
+       "id": "g4.1",
+       "es": "yo respiro",
+       "lv": "jeg puster"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú respiras",
+       "lv": "du puster"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella respira",
+       "lv": "han / hun puster"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros respiramos",
+       "lv": "vi puster"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros respiráis",
+       "lv": "dere puster"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas respiran",
+       "lv": "de puster"
+      }
+     ],
+     "id": "g-resp"
+    },
+    {
+     "title": "Imperativ av *respirar*",
+     "items": [
+      {
+       "id": "g5.1",
+       "es": "Pablo, ¡respira hondo!",
+       "lv": "Pablo, pust dypt!"
+      },
+      {
+       "id": "g5.2",
+       "es": "Pablo y Pedro, ¡respirad hondo!",
+       "lv": "Pablo og Pedro, pust dypt!"
+      },
+      {
+       "id": "g5.3",
+       "es": "Señora García, ¡respire hondo!",
+       "lv": "Fru García, pust dypt!"
+      }
+     ],
+     "id": "g-pav2"
+    },
+    {
+     "title": "Kroppsdeler",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Om kroppsdeler bruker man på spansk vanligvis artikkelen, ikke *mi*, *tu*: *Me corto las uñas.* — Jeg klipper neglene (mine). *Levanto la mano.* — Jeg løfter hånden."
+      }
+     ]
+    },
+    {
+     "title": "*cada* — hver",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*cada* endrer seg verken etter kjønn eller tall."
+      },
+      {
+       "id": "g7.2",
+       "es": "cada dedo, cada mano, cada pie",
+       "lv": "hver finger, hver hånd, hver fot"
+      },
+      {
+       "id": "g7.3",
+       "lv": "«Alle» heter *todos los*, *todas las*: *todos los dedos* — alle fingrene."
+      }
+     ]
+    },
+    {
+     "title": "Flertall med -s",
+     "items": [
+      {
+       "id": "g8.1",
+       "es": "el brazo — los brazos",
+       "lv": "armen — armene"
+      },
+      {
+       "id": "g8.2",
+       "es": "la mano — las manos",
+       "lv": "hånden — hendene"
+      },
+      {
+       "id": "g8.3",
+       "es": "el pie — los pies",
+       "lv": "foten — føttene"
+      },
+      {
+       "id": "g8.4",
+       "es": "la pierna — las piernas",
+       "lv": "beinet — beina"
+      }
+     ]
+    },
+    {
+     "title": "Flertall med -es",
+     "items": [
+      {
+       "id": "g9.1",
+       "es": "el árbol — los árboles",
+       "lv": "treet — trærne"
+      },
+      {
+       "id": "g9.2",
+       "es": "la mujer — las mujeres",
+       "lv": "kvinnen — kvinnene"
+      },
+      {
+       "id": "g9.3",
+       "es": "la flor — las flores",
+       "lv": "blomsten — blomstene"
+      },
+      {
+       "id": "g9.4",
+       "es": "la pared — las paredes",
+       "lv": "veggen — veggene"
+      }
+     ]
+    },
+    {
+     "title": "Hunkjønn på -a",
+     "items": [
+      {
+       "id": "g10.1",
+       "lv": "Hunkjønnsord på -a får -s i flertall."
+      },
+      {
+       "id": "g10.2",
+       "es": "el profesor — la profesora — las profesoras",
+       "lv": "læreren — lærerinnen — lærerinnene"
+      },
+      {
+       "id": "g10.3",
+       "es": "el alumno — la alumna — las alumnas",
+       "lv": "skolegutten — skolejenta — skolejentene"
+      },
+      {
+       "id": "g10.4",
+       "es": "el obrero — la obrera — las obreras",
+       "lv": "arbeideren — den kvinnelige arbeideren — de kvinnelige arbeiderne"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Øvelse",
+   "intro": "Gjør om setningen: jeg → han → vi.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "Levanto las piernas. → Levanta las piernas. → Levantamos las piernas.",
+       "lv": "jeg → han → vi"
+      },
+      {
+       "id": "u.2",
+       "es": "Levanto los brazos. → Levanta los brazos. → Levantamos los brazos.",
+       "lv": "jeg → han → vi"
+      },
+      {
+       "id": "u.3",
+       "es": "Doy dos pasos. → Da dos pasos. → Damos dos pasos.",
+       "lv": "jeg → han → vi"
+      },
+      {
+       "id": "u.4",
+       "es": "Me quedo de pie. → Se queda de pie. → Nos quedamos de pie.",
+       "lv": "jeg → han → vi"
+      },
+      {
+       "id": "u.5",
+       "es": "Me doy la vuelta. → Se da la vuelta. → Nos damos la vuelta.",
+       "lv": "jeg → han → vi"
+      },
+      {
+       "id": "u.6",
+       "es": "Estiro un brazo. → Estira un brazo. → Estiramos un brazo.",
+       "lv": "jeg → han → vi"
+      },
+      {
+       "id": "u.7",
+       "es": "Estiro los dos brazos. → Estira los dos brazos. → Estiramos los dos brazos.",
+       "lv": "jeg → han → vi"
+      },
+      {
+       "id": "u.8",
+       "es": "Bajo los dos brazos. → Baja los dos brazos. → Bajamos los dos brazos.",
+       "lv": "jeg → han → vi"
+      },
+      {
+       "id": "u.9",
+       "es": "Giro la cabeza a la izquierda. → Gira la cabeza a la izquierda. → Giramos la cabeza a la izquierda.",
+       "lv": "jeg → han → vi"
+      },
+      {
+       "id": "u.10",
+       "es": "Giro la cabeza a la derecha. → Gira la cabeza a la derecha. → Giramos la cabeza a la derecha.",
+       "lv": "jeg → han → vi"
+      },
+      {
+       "id": "u.11",
+       "es": "Mantengo la cabeza recta. → Mantiene la cabeza recta. → Mantenemos la cabeza recta.",
+       "lv": "jeg → han → vi"
+      },
+      {
+       "id": "u.12",
+       "es": "Respiro hondo. → Respira hondo. → Respiramos hondo.",
+       "lv": "jeg → han → vi"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Oversett",
+   "intro": "Si det på spansk. Etterpå ser du svaret på kortet.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Hvor mange armer har mennesket?",
+       "es": "¿Cuántos brazos tiene una persona?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Hvor mange bein har du?",
+       "es": "¿Cuántas piernas tienes?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Hvordan er hodet?",
+       "es": "¿Cómo es la cabeza?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Hvordan er overkroppen?",
+       "es": "¿Cómo es el torso?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Hvordan er armen?",
+       "es": "¿Cómo es el brazo?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Hvordan er beinet?",
+       "es": "¿Cómo es la pierna?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Armen er liten, men beinet er stort.",
+       "es": "El brazo es pequeño, pero la pierna es grande."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Hvor er brystet?",
+       "es": "¿Dónde está el pecho?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Hvor er ryggen?",
+       "es": "¿Dónde está la espalda?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Brystet er foran, ryggen er bak.",
+       "es": "El pecho está delante, la espalda está detrás."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Hvor mange fingre har hånden?",
+       "es": "¿Cuántos dedos tiene la mano?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Hånden har fem fingre.",
+       "es": "La mano tiene cinco dedos."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Hvor mange fingre har to hender?",
+       "es": "¿Cuántos dedos tienen las dos manos?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "To hender har ti fingre.",
+       "es": "Las dos manos tienen diez dedos."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Hva har fingeren?",
+       "es": "¿Qué tiene el dedo?"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Fingeren har en negl.",
+       "es": "El dedo tiene una uña."
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Hva gjør du?",
+       "es": "¿Qué haces?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Jeg klipper og rengjør neglene.",
+       "es": "Me corto y me limpio las uñas."
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Hva gjør Pablo?",
+       "es": "¿Qué hace Pablo?"
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Han turner.",
+       "es": "Hace gimnasia."
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Hvordan turner de?",
+       "es": "¿Cómo hacen gimnasia?"
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "De løfter beina og armene.",
+       "es": "Levantan las piernas y los brazos."
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "De strekker ut begge armene.",
+       "es": "Estiran los dos brazos.",
+       "also": [
+        "Estiran ambos brazos."
+       ]
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "De senker begge armene.",
+       "es": "Bajan los dos brazos.",
+       "also": [
+        "Bajan ambos brazos."
+       ]
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "De snur hodet til høyre.",
+       "es": "Giran la cabeza a la derecha."
+      },
+      {
+       "id": "t.26",
+       "type": "translate",
+       "lv": "Hvem puster dypt?",
+       "es": "¿Quién respira hondo?"
+      },
+      {
+       "id": "t.27",
+       "type": "translate",
+       "lv": "Javier og Ana puster dypt.",
+       "es": "Javier y Ana respiran hondo."
+      },
+      {
+       "id": "t.28",
+       "type": "translate",
+       "lv": "Turner Roberto også?",
+       "es": "¿Roberto también hace gimnasia?",
+       "also": [
+        "¿Hace gimnasia también Roberto?"
+       ]
+      },
+      {
+       "id": "t.29",
+       "type": "translate",
+       "lv": "Nei, Roberto og Juan turner ikke.",
+       "es": "No, Roberto y Juan no hacen gimnasia."
+      },
+      {
+       "id": "t.30",
+       "type": "translate",
+       "lv": "Roberto, gjør gymnastikk!",
+       "es": "Roberto, ¡haz gimnasia!"
+      },
+      {
+       "id": "t.31",
+       "type": "translate",
+       "lv": "Roberto og Juan, gjør gymnastikk!",
+       "es": "Roberto y Juan, ¡haced gimnasia!"
+      },
+      {
+       "id": "t.32",
+       "type": "translate",
+       "lv": "Fru García, gjør gymnastikk!",
+       "es": "Señora García, ¡haga gimnasia!"
+      },
+      {
+       "id": "t.33",
+       "type": "translate",
+       "lv": "Ta to skritt, og bli så stående!",
+       "es": "¡Dé dos pasos y después quédese de pie!"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,750 @@
+{
+ "id": "lesson15",
+ "title": "Leksjon 15",
+ "subtitle": "deber, poder, comer, frukt",
+ "intro": "Femtende leksjon: deber (å skulle, plikt), poder (å få lov til), comer (å spise) og navn på frukt.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekst / Lesing",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo no debo coger el cuchillo porque no puedo pelar la manzana.",
+       "lv": "Jeg skal ikke ta kniven fordi jeg ikke får lov til å skrelle eplet."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú no debes coger el cuchillo porque no puedes pelar la manzana.",
+       "lv": "Du skal ikke ta kniven fordi du ikke får lov til å skrelle eplet."
+      },
+      {
+       "id": "d.3",
+       "es": "Él no debe coger el cuchillo porque no puede pelar la manzana.",
+       "lv": "Han skal ikke ta kniven fordi han ikke får lov til å skrelle eplet."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella no debe coger el cuchillo porque no puede pelar la manzana.",
+       "lv": "Hun skal ikke ta kniven fordi hun ikke får lov til å skrelle eplet."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño no debe coger el cuchillo porque no puede pelar la manzana.",
+       "lv": "Barnet skal ikke ta kniven fordi det ikke får lov til å skrelle eplet."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros no debemos coger el cuchillo porque no podemos pelar la manzana.",
+       "lv": "Vi skal ikke ta kniven fordi vi ikke får lov til å skrelle eplet."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros no debéis coger el cuchillo porque no podéis pelar la manzana.",
+       "lv": "Dere skal ikke ta kniven fordi dere ikke får lov til å skrelle eplet."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos no deben coger el cuchillo porque no pueden pelar la manzana.",
+       "lv": "De skal ikke ta kniven fordi de ikke får lov til å skrelle eplet."
+      },
+      {
+       "id": "d.9",
+       "es": "Federico, ¿ves las manzanas allí?",
+       "lv": "Federico, ser du eplene der?"
+      },
+      {
+       "id": "d.10",
+       "es": "¿Puedo coger un cuchillo?",
+       "lv": "Får jeg lov til å ta en kniv?"
+      },
+      {
+       "id": "d.11",
+       "es": "Sí, ¡coge un cuchillo!",
+       "lv": "Ja, ta en kniv!"
+      },
+      {
+       "id": "d.12",
+       "es": "¿Qué hace el niño?",
+       "lv": "Hva gjør gutten?"
+      },
+      {
+       "id": "d.13",
+       "es": "Coge un cuchillo.",
+       "lv": "Han tar en kniv."
+      },
+      {
+       "id": "d.14",
+       "es": "¿Puede Luis pelar una manzana?",
+       "lv": "Får Luis lov til å skrelle et eple?"
+      },
+      {
+       "id": "d.15",
+       "es": "Sí, puede pelar una manzana.",
+       "lv": "Ja, han får lov til å skrelle et eple."
+      },
+      {
+       "id": "d.16",
+       "es": "¿Pueden Carmen y Roberto también pelar una manzana y partirla por la mitad?",
+       "lv": "Får Carmen og Roberto også lov til å skrelle et eple og skjære det i to?"
+      },
+      {
+       "id": "d.17",
+       "es": "Sí, pueden pelar la manzana y partirla por la mitad.",
+       "lv": "Ja, de får lov til å skrelle eplet og skjære det i to."
+      },
+      {
+       "id": "d.18",
+       "es": "¿Qué les gusta comer a los niños?",
+       "lv": "Hva spiser barna gjerne?"
+      },
+      {
+       "id": "d.19",
+       "es": "A los niños les gusta comer manzanas, peras, ciruelas y cerezas.",
+       "lv": "Barna spiser gjerne epler, pærer, plommer og kirsebær."
+      },
+      {
+       "id": "d.20",
+       "es": "¡Come la manzana!",
+       "lv": "Spis eplet!"
+      },
+      {
+       "id": "d.21",
+       "es": "¿Qué hace Lucía?",
+       "lv": "Hva gjør Lucía?"
+      },
+      {
+       "id": "d.22",
+       "es": "Come la manzana.",
+       "lv": "Hun spiser eplet."
+      },
+      {
+       "id": "d.23",
+       "es": "Señora García, ¡coma usted también una manzana!",
+       "lv": "Fru García, spis et eple, De også!"
+      },
+      {
+       "id": "d.24",
+       "es": "Mamá, ¿podemos comer estas peras?",
+       "lv": "Mamma, får vi lov til å spise disse pærene?"
+      },
+      {
+       "id": "d.25",
+       "es": "No, niños, no debéis comer estas peras; no están maduras, están verdes.",
+       "lv": "Nei, barn, disse pærene skal dere ikke spise; de er ikke modne, de er umodne."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Gloser",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "deber",
+       "lv": "å skulle, å måtte (plikt)",
+       "ipa": "deBER"
+      },
+      {
+       "id": "v.2",
+       "es": "yo debo",
+       "lv": "jeg må"
+      },
+      {
+       "id": "v.3",
+       "es": "tú debes",
+       "lv": "du må"
+      },
+      {
+       "id": "v.4",
+       "es": "él debe",
+       "lv": "han må"
+      },
+      {
+       "id": "v.5",
+       "es": "ella debe",
+       "lv": "hun må"
+      },
+      {
+       "id": "v.6",
+       "es": "nosotros debemos",
+       "lv": "vi må"
+      },
+      {
+       "id": "v.7",
+       "es": "vosotros debéis",
+       "lv": "dere må"
+      },
+      {
+       "id": "v.8",
+       "es": "ellos deben",
+       "lv": "de skal, de må"
+      },
+      {
+       "id": "v.9",
+       "es": "poder",
+       "lv": "å få lov til (også: å kunne)",
+       "ipa": "påDER"
+      },
+      {
+       "id": "v.10",
+       "es": "yo puedo",
+       "lv": "jeg får lov til"
+      },
+      {
+       "id": "v.11",
+       "es": "tú puedes",
+       "lv": "du får lov til"
+      },
+      {
+       "id": "v.12",
+       "es": "él puede",
+       "lv": "han får lov til"
+      },
+      {
+       "id": "v.13",
+       "es": "ella puede",
+       "lv": "hun får lov til"
+      },
+      {
+       "id": "v.14",
+       "es": "nosotros podemos",
+       "lv": "vi får lov til"
+      },
+      {
+       "id": "v.15",
+       "es": "vosotros podéis",
+       "lv": "dere får lov til"
+      },
+      {
+       "id": "v.16",
+       "es": "ellos pueden",
+       "lv": "de får lov til"
+      },
+      {
+       "id": "v.17",
+       "es": "no",
+       "lv": "ikke",
+       "ipa": "nå"
+      },
+      {
+       "id": "v.18",
+       "es": "el cuchillo",
+       "lv": "kniv",
+       "ipa": "el koTSJIjå"
+      },
+      {
+       "id": "v.19",
+       "es": "la manzana",
+       "lv": "eple",
+       "ipa": "la manTHAna"
+      },
+      {
+       "id": "v.20",
+       "es": "las manzanas",
+       "lv": "epler",
+       "ipa": "las manTHAnas"
+      },
+      {
+       "id": "v.21",
+       "es": "pelar",
+       "lv": "å skrelle",
+       "ipa": "peLAR"
+      },
+      {
+       "id": "v.22",
+       "es": "partir por la mitad",
+       "lv": "å skjære i to",
+       "ipa": "parTIR pår la miTAD"
+      },
+      {
+       "id": "v.23",
+       "es": "la pera",
+       "lv": "pære",
+       "ipa": "la PEra"
+      },
+      {
+       "id": "v.24",
+       "es": "las peras",
+       "lv": "pærer",
+       "ipa": "las PEras"
+      },
+      {
+       "id": "v.25",
+       "es": "la ciruela",
+       "lv": "plomme",
+       "ipa": "la thiROEla"
+      },
+      {
+       "id": "v.26",
+       "es": "las ciruelas",
+       "lv": "plommer",
+       "ipa": "las thiROElas"
+      },
+      {
+       "id": "v.27",
+       "es": "la cereza",
+       "lv": "kirsebær",
+       "ipa": "la theREtha"
+      },
+      {
+       "id": "v.28",
+       "es": "las cerezas",
+       "lv": "kirsebær",
+       "ipa": "las theREthas"
+      },
+      {
+       "id": "v.29",
+       "es": "me gusta comer",
+       "lv": "jeg spiser gjerne",
+       "ipa": "me GOSta kåMER"
+      },
+      {
+       "id": "v.30",
+       "es": "maduro, madura",
+       "lv": "moden",
+       "ipa": "maDOrå, maDOra"
+      },
+      {
+       "id": "v.31",
+       "es": "verde",
+       "lv": "umoden (også: grønn)",
+       "ipa": "BERde"
+      },
+      {
+       "id": "v.32",
+       "es": "coger",
+       "lv": "å ta",
+       "ipa": "kåHER"
+      },
+      {
+       "id": "v.33",
+       "es": "yo cojo",
+       "lv": "jeg tar",
+       "ipa": "jå KÅhå"
+      },
+      {
+       "id": "v.34",
+       "es": "tú coges",
+       "lv": "du tar",
+       "ipa": "to KÅhes"
+      },
+      {
+       "id": "v.35",
+       "es": "él coge",
+       "lv": "han tar",
+       "ipa": "el KÅhe"
+      },
+      {
+       "id": "v.36",
+       "es": "comer",
+       "lv": "å spise",
+       "ipa": "kåMER"
+      },
+      {
+       "id": "v.37",
+       "es": "yo como",
+       "lv": "jeg spiser"
+      },
+      {
+       "id": "v.38",
+       "es": "tú comes",
+       "lv": "du spiser"
+      },
+      {
+       "id": "v.39",
+       "es": "él come",
+       "lv": "han spiser"
+      },
+      {
+       "id": "v.40",
+       "es": "nosotros comemos",
+       "lv": "vi spiser"
+      },
+      {
+       "id": "v.41",
+       "es": "vosotros coméis",
+       "lv": "dere spiser"
+      },
+      {
+       "id": "v.42",
+       "es": "ellos comen",
+       "lv": "de spiser"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatikk",
+   "groups": [
+    {
+     "title": "*deber* — å skulle, å måtte (plikt)",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "*deber* + verbets grunnform betyr «å skulle» eller «å måtte» i betydningen plikt: noe må gjøres fordi det hører seg til, eller fordi noen andre krever det."
+      }
+     ],
+     "id": "g-deber"
+    },
+    {
+     "title": "Sammenligning",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "tener que",
+       "lv": "å måtte av nødvendighet"
+      },
+      {
+       "id": "g2.2",
+       "es": "deber",
+       "lv": "å skulle, å måtte av plikt"
+      },
+      {
+       "id": "g2.3",
+       "es": "Tengo que estudiar.",
+       "lv": "Jeg må studere fordi det er nødvendig."
+      },
+      {
+       "id": "g2.4",
+       "es": "Debo estudiar.",
+       "lv": "Jeg må studere fordi det er min plikt."
+      }
+     ],
+     "id": "g-salid"
+    },
+    {
+     "title": "Formene av *deber*",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "*deber* er et regelmessig verb på -er, akkurat som *comer*."
+      },
+      {
+       "id": "g3.1",
+       "es": "yo debo",
+       "lv": "jeg skal, jeg må"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú debes",
+       "lv": "du skal, du må"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella debe",
+       "lv": "han / hun skal, må"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros debemos",
+       "lv": "vi skal, vi må"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros debéis",
+       "lv": "dere skal, dere må"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas deben",
+       "lv": "de skal, de må"
+      }
+     ],
+     "id": "g-deberf"
+    },
+    {
+     "title": "*poder* — å få lov til",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "*poder* kjenner du allerede fra leksjon 10 som «å kunne». På spansk betyr det samme ordet også «å få lov til»: *¿Puedo comer?* — Får jeg lov til å spise? I trykksterk stavelse blir o til ue, men i formene *nosotros* og *vosotros* blir o stående."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo puedo",
+       "lv": "jeg får lov til"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú puedes",
+       "lv": "du får lov til"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella puede",
+       "lv": "han / hun får lov til"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros podemos",
+       "lv": "vi får lov til"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros podéis",
+       "lv": "dere får lov til"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas pueden",
+       "lv": "de får lov til"
+      }
+     ],
+     "id": "g-poder"
+    },
+    {
+     "title": "*comer* — å spise",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "*comer* bøyes slik."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo como",
+       "lv": "jeg spiser"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú comes",
+       "lv": "du spiser"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella come",
+       "lv": "han / hun spiser"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros comemos",
+       "lv": "vi spiser"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros coméis",
+       "lv": "dere spiser"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas comen",
+       "lv": "de spiser"
+      }
+     ],
+     "id": "g-comer"
+    },
+    {
+     "title": "Gjerne",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "I stedet for ordet «gjerne» sier man på spansk *me gusta* + verbets grunnform (som i leksjon 14)."
+      },
+      {
+       "id": "g6.2",
+       "es": "Me gusta comer cerezas.",
+       "lv": "Jeg spiser gjerne kirsebær."
+      },
+      {
+       "id": "g6.3",
+       "es": "A los niños les gusta comer peras.",
+       "lv": "Barna spiser gjerne pærer."
+      }
+     ],
+     "id": "g-gusta"
+    },
+    {
+     "title": "*partir por la mitad*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "«Å skjære i to» heter på spansk *partir por la mitad*. Hvis man ikke nevner eplet en gang til, føyer man *la* (det) til grunnformen: *partirla* — å skjære det i to."
+      },
+      {
+       "id": "g7.2",
+       "es": "Parto la manzana por la mitad.",
+       "lv": "Jeg skjærer eplet i to."
+      },
+      {
+       "id": "g7.3",
+       "es": "Puedo partirla por la mitad.",
+       "lv": "Jeg får lov til å skjære det i to."
+      }
+     ],
+     "id": "g-partir"
+    },
+    {
+     "title": "Moden — *estar maduro*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Moden eller umoden er en tilstand som endrer seg, og derfor bruker man *estar* (som i leksjon 10)."
+      },
+      {
+       "id": "g8.2",
+       "es": "La pera está madura.",
+       "lv": "Pæren er moden."
+      },
+      {
+       "id": "g8.3",
+       "es": "Las peras están verdes.",
+       "lv": "Pærene er umodne."
+      }
+     ],
+     "id": "g-maduro"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uttale",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Bokstavene ch uttales som tsj: *cuchillo* (koTSJIjå)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Bokstavene ll uttales som j: *cuchillo* (koTSJIjå)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Bokstaven c foran e og i og bokstaven z uttales i Spania som th: *cereza* (theREtha), *ciruela* (thiROEla), *manzana* (manTHAna)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Bokstaven v uttales som b: *verde* (BERde)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Bokstaven g foran e og i uttales som h: *coges* (KÅhes)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Oversett",
+   "intro": "Si det på spansk. Etterpå ser du svaret på kortet.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Hvem er frisk, hvem får lov til å arbeide?",
+       "es": "¿Quién está sano, quién puede trabajar?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Pedro er frisk, han får lov til å arbeide.",
+       "es": "Pedro está sano, puede trabajar."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Får bestefaren lov til å arbeide?",
+       "es": "¿Puede trabajar el abuelo?",
+       "also": [
+        "¿El abuelo puede trabajar?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Nei, bestefaren får ikke lov til å arbeide fordi han er syk.",
+       "es": "No, el abuelo no puede trabajar porque está enfermo."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Mamma, får jeg lov til å spise plommene?",
+       "es": "Mamá, ¿puedo comer las ciruelas?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Nei, plommene skal du ikke spise, de er umodne.",
+       "es": "No, no debes comer las ciruelas, están verdes."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Spiser du et eple eller en pære?",
+       "es": "¿Comes una manzana o una pera?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Jeg spiser en pære.",
+       "es": "Como una pera."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Hvordan smaker pæren?",
+       "es": "¿Qué tal está la pera?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Pæren smaker veldig godt.",
+       "es": "La pera está muy buena."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Hvem må studere?",
+       "es": "¿Quién tiene que estudiar?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Eleven må studere.",
+       "es": "El alumno tiene que estudiar."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Vil han komme videre?",
+       "es": "¿Quiere avanzar?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Ja, han vil komme videre.",
+       "es": "Sí, quiere avanzar."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Får barnet lov til å ta kniven?",
+       "es": "¿Puede coger el cuchillo el niño?",
+       "also": [
+        "¿El niño puede coger el cuchillo?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Barnet skal ikke ta kniven fordi kniven er skarp.",
+       "es": "El niño no debe coger el cuchillo porque el cuchillo está afilado."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
