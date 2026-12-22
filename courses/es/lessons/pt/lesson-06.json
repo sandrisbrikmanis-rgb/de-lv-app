@@ -1,0 +1,827 @@
+{
+ "id": "lesson6",
+ "title": "Lição 6",
+ "subtitle": "Números, plural e formas do plural dos substantivos",
+ "intro": "Sexta lição: números, plural, ditongos e formas do plural dos substantivos.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Diálogos / frases",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Aquí hay un lápiz.",
+       "lv": "Aqui há um lápis."
+      },
+      {
+       "id": "d.2",
+       "es": "Allí hay algunos cuchillos.",
+       "lv": "Ali há algumas facas."
+      },
+      {
+       "id": "d.3",
+       "es": "Eduardo coge un cuchillo, dos cuchillos, tres cuchillos.",
+       "lv": "O Eduardo pega numa faca, em duas facas, em três facas."
+      },
+      {
+       "id": "d.4",
+       "es": "Deja otra vez los cuchillos.",
+       "lv": "Pousa outra vez as facas."
+      },
+      {
+       "id": "d.5",
+       "es": "Todos los cuchillos están afilados.",
+       "lv": "Todas as facas estão afiadas."
+      },
+      {
+       "id": "d.6",
+       "es": "Después coge otra vez un cuchillo.",
+       "lv": "Depois pega outra vez numa faca."
+      },
+      {
+       "id": "d.7",
+       "es": "Abre la navaja.",
+       "lv": "Abre o canivete."
+      },
+      {
+       "id": "d.8",
+       "es": "Coge el lápiz.",
+       "lv": "Pega no lápis."
+      },
+      {
+       "id": "d.9",
+       "es": "Le saca punta al lápiz.",
+       "lv": "Afia o lápis."
+      },
+      {
+       "id": "d.10",
+       "es": "Deja la navaja.",
+       "lv": "Pousa o canivete."
+      },
+      {
+       "id": "d.11",
+       "es": "Se sienta y dibuja.",
+       "lv": "Senta-se e desenha."
+      },
+      {
+       "id": "d.12",
+       "es": "¿Qué dibuja? Dibuja una llave.",
+       "lv": "O que desenha? Desenha uma chave."
+      },
+      {
+       "id": "d.13",
+       "es": "Teresa dibuja una ventana y una pizarra.",
+       "lv": "A Teresa desenha uma janela e um quadro."
+      },
+      {
+       "id": "d.14",
+       "es": "Ana dibuja un jardín.",
+       "lv": "A Ana desenha um jardim."
+      },
+      {
+       "id": "d.15",
+       "es": "Aquí hay cuatro cucharas.",
+       "lv": "Aqui há quatro colheres."
+      },
+      {
+       "id": "d.16",
+       "es": "Allí hay cinco agujas.",
+       "lv": "Ali há cinco agulhas."
+      },
+      {
+       "id": "d.17",
+       "es": "Teresa viene y cuenta las cucharas: es una cuchara; son dos, tres, cuatro cucharas.",
+       "lv": "A Teresa vem e conta as colheres: é uma colher; são duas, três, quatro colheres."
+      },
+      {
+       "id": "d.18",
+       "es": "Ana cuenta las agujas: es una aguja; son dos, tres, cuatro, cinco agujas.",
+       "lv": "A Ana conta as agulhas: é uma agulha; são duas, três, quatro, cinco agulhas."
+      },
+      {
+       "id": "d.19",
+       "es": "¿Cuántas agujas hay aquí? Aquí hay una aguja. Allí hay dos, tres, cuatro agujas.",
+       "lv": "Quantas agulhas há aqui? Aqui há uma agulha. Ali há duas, três, quatro agulhas."
+      },
+      {
+       "id": "d.20",
+       "es": "Aquí hay cinco llaves. Allí hay seis cucharas.",
+       "lv": "Aqui há cinco chaves. Ali há seis colheres."
+      },
+      {
+       "id": "d.21",
+       "es": "¿Qué es esto? Es un martillo. Son cinco martillos.",
+       "lv": "O que é isto? É um martelo. São cinco martelos."
+      },
+      {
+       "id": "d.22",
+       "es": "Es una tapa. Son seis tapas.",
+       "lv": "É uma tampa. São seis tampas."
+      },
+      {
+       "id": "d.23",
+       "es": "Es un cubo. Son siete cubos.",
+       "lv": "É um balde. São sete baldes."
+      },
+      {
+       "id": "d.24",
+       "es": "Es un plato. Son ocho platos.",
+       "lv": "É um prato. São oito pratos."
+      },
+      {
+       "id": "d.25",
+       "es": "Es un coche. Son nueve coches.",
+       "lv": "É um carro. São nove carros."
+      },
+      {
+       "id": "d.26",
+       "es": "Es un trineo. Son diez trineos.",
+       "lv": "É um trenó. São dez trenós."
+      },
+      {
+       "id": "d.27",
+       "es": "¿Cómo son las cosas?",
+       "lv": "Como são as coisas?"
+      },
+      {
+       "id": "d.28",
+       "es": "El martillo es pequeño. Los martillos son pequeños.",
+       "lv": "O martelo é pequeno. Os martelos são pequenos."
+      },
+      {
+       "id": "d.29",
+       "es": "La tapa es grande. Las tapas son grandes.",
+       "lv": "A tampa é grande. As tampas são grandes."
+      },
+      {
+       "id": "d.30",
+       "es": "El cubo está lleno. Los cubos están llenos.",
+       "lv": "O balde está cheio. Os baldes estão cheios."
+      },
+      {
+       "id": "d.31",
+       "es": "El plato está vacío. Los platos están vacíos.",
+       "lv": "O prato está vazio. Os pratos estão vazios."
+      },
+      {
+       "id": "d.32",
+       "es": "El coche es pesado. Los coches son pesados.",
+       "lv": "O carro é pesado. Os carros são pesados."
+      },
+      {
+       "id": "d.33",
+       "es": "El trineo es ligero. Los trineos son ligeros.",
+       "lv": "O trenó é leve. Os trenós são leves."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Palavras",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "hay",
+       "lv": "há",
+       "ipa": "ai"
+      },
+      {
+       "id": "v.3",
+       "es": "algunos, algunas",
+       "lv": "alguns, algumas",
+       "ipa": "alGUnos, alGUnas"
+      },
+      {
+       "id": "v.4",
+       "es": "dejar",
+       "lv": "pousar, deixar",
+       "ipa": "deHAR"
+      },
+      {
+       "id": "v.5",
+       "es": "otra vez",
+       "lv": "outra vez",
+       "ipa": "Otra beth"
+      },
+      {
+       "id": "v.6",
+       "es": "abrir",
+       "lv": "abrir",
+       "ipa": "aBRIR"
+      },
+      {
+       "id": "v.7",
+       "es": "la navaja",
+       "lv": "o canivete",
+       "ipa": "la naBAha"
+      },
+      {
+       "id": "v.8",
+       "es": "sacar punta",
+       "lv": "afiar (fazer o bico)",
+       "ipa": "saKAR PUNta"
+      },
+      {
+       "id": "v.9",
+       "es": "le saca punta",
+       "lv": "ele afia",
+       "ipa": "le SAka PUNta"
+      },
+      {
+       "id": "v.10",
+       "es": "sentarse",
+       "lv": "sentar-se",
+       "ipa": "senTARse"
+      },
+      {
+       "id": "v.11",
+       "es": "se sienta",
+       "lv": "senta-se",
+       "ipa": "se SIENta"
+      },
+      {
+       "id": "v.12",
+       "es": "la llave",
+       "lv": "a chave",
+       "ipa": "la YAbe"
+      },
+      {
+       "id": "v.13",
+       "es": "la ventana",
+       "lv": "a janela",
+       "ipa": "la benTAna"
+      },
+      {
+       "id": "v.14",
+       "es": "la pizarra",
+       "lv": "o quadro (da escola)",
+       "ipa": "la piTHArra"
+      },
+      {
+       "id": "v.15",
+       "es": "el jardín",
+       "lv": "o jardim",
+       "ipa": "el harDIN"
+      },
+      {
+       "id": "v.16",
+       "es": "la cuchara",
+       "lv": "a colher",
+       "ipa": "la kuTCHAra"
+      },
+      {
+       "id": "v.17",
+       "es": "contar",
+       "lv": "contar",
+       "ipa": "konTAR"
+      },
+      {
+       "id": "v.18",
+       "es": "la aguja",
+       "lv": "a agulha",
+       "ipa": "la aGUha"
+      },
+      {
+       "id": "v.19",
+       "es": "¿qué es esto?",
+       "lv": "o que é isto?",
+       "ipa": "ke es ESto"
+      },
+      {
+       "id": "v.20",
+       "es": "el martillo",
+       "lv": "o martelo",
+       "ipa": "el marTIyo"
+      },
+      {
+       "id": "v.21",
+       "es": "los martillos",
+       "lv": "os martelos",
+       "ipa": "los marTIyos"
+      },
+      {
+       "id": "v.22",
+       "es": "la tapa",
+       "lv": "a tampa",
+       "ipa": "la TApa"
+      },
+      {
+       "id": "v.23",
+       "es": "el plato",
+       "lv": "o prato",
+       "ipa": "el PLAto"
+      },
+      {
+       "id": "v.24",
+       "es": "el coche",
+       "lv": "o carro",
+       "ipa": "el KOtche"
+      },
+      {
+       "id": "v.25",
+       "es": "el trineo",
+       "lv": "o trenó",
+       "ipa": "el triNEo"
+      },
+      {
+       "id": "v.26",
+       "es": "la cosa",
+       "lv": "a coisa",
+       "ipa": "la KOssa"
+      },
+      {
+       "id": "v.27",
+       "es": "las cosas",
+       "lv": "as coisas",
+       "ipa": "las KOssas"
+      },
+      {
+       "id": "v.28",
+       "es": "¿cómo son las cosas?",
+       "lv": "como são as coisas?",
+       "ipa": "KOmo son las KOssas"
+      },
+      {
+       "id": "v.29",
+       "es": "lleno",
+       "lv": "cheio",
+       "ipa": "YEno"
+      },
+      {
+       "id": "v.30",
+       "es": "vacío",
+       "lv": "vazio",
+       "ipa": "baTHIo"
+      },
+      {
+       "id": "v.31",
+       "es": "pesado",
+       "lv": "pesado",
+       "ipa": "peSSAdo"
+      },
+      {
+       "id": "v.32",
+       "es": "ligero",
+       "lv": "leve",
+       "ipa": "liHEro"
+      },
+      {
+       "id": "v.33",
+       "es": "el cubo",
+       "lv": "o balde",
+       "ipa": "el KUbo"
+      },
+      {
+       "id": "v.34",
+       "es": "¿cuántos?, ¿cuántas?",
+       "lv": "quantos?, quantas?",
+       "ipa": "KUANtos, KUANtas"
+      },
+      {
+       "id": "v.35",
+       "es": "¿cuántas agujas?",
+       "lv": "quantas agulhas?",
+       "ipa": "KUANtas aGUhas"
+      },
+      {
+       "id": "v.36",
+       "es": "aquí, allí",
+       "lv": "aqui, ali",
+       "ipa": "aKI, aYI"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronúncia",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Os ditongos ie, ue e ua pronunciam-se numa só sílaba: *siete* (SIEte), *nueve* (NUEbe), *cuatro* (KUAtro)."
+      },
+      {
+       "id": "i.2",
+       "lv": "O ditongo ei pronuncia-se com um e claro, seguido de i: *seis* (seis)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Em Espanha, a letra c antes de e e i e a letra z pronunciam-se como th: *cinco* (THINko), *diez* (dieth), *lápiz* (LApith)."
+      },
+      {
+       "id": "i.4",
+       "lv": "A letra j pronuncia-se como um h aspirado forte: *jardín* (harDIN), *aguja* (aGUha)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramática",
+   "groups": [
+    {
+     "title": "Números 1–10",
+     "items": [
+      {
+       "id": "g1.1",
+       "es": "uno",
+       "lv": "",
+       "ipa": "Uno"
+      },
+      {
+       "id": "g1.2",
+       "es": "dos",
+       "lv": "",
+       "ipa": "dos"
+      },
+      {
+       "id": "g1.3",
+       "es": "tres",
+       "lv": "",
+       "ipa": "tres"
+      },
+      {
+       "id": "g1.4",
+       "es": "cuatro",
+       "lv": "",
+       "ipa": "KUAtro"
+      },
+      {
+       "id": "g1.5",
+       "es": "cinco",
+       "lv": "",
+       "ipa": "THINko"
+      },
+      {
+       "id": "g1.6",
+       "es": "seis",
+       "lv": "",
+       "ipa": "seis"
+      },
+      {
+       "id": "g1.7",
+       "es": "siete",
+       "lv": "",
+       "ipa": "SIEte"
+      },
+      {
+       "id": "g1.8",
+       "es": "ocho",
+       "lv": "",
+       "ipa": "Otcho"
+      },
+      {
+       "id": "g1.9",
+       "es": "nueve",
+       "lv": "",
+       "ipa": "NUEbe"
+      },
+      {
+       "id": "g1.10",
+       "es": "diez",
+       "lv": "",
+       "ipa": "dieth"
+      }
+     ],
+     "id": "g-num"
+    },
+    {
+     "title": "Um: *un*, *una*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Com um substantivo, o número um é *un* no masculino e *una* no feminino. Ao contar diz-se *uno*."
+      },
+      {
+       "id": "g2.2",
+       "es": "un alumno",
+       "lv": "um aluno"
+      },
+      {
+       "id": "g2.3",
+       "es": "una alumna",
+       "lv": "uma aluna"
+      },
+      {
+       "id": "g2.4",
+       "es": "un niño",
+       "lv": "uma criança"
+      }
+     ]
+    },
+    {
+     "title": "*es* e *son*",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "O verbo tem uma forma de singular e uma de plural: *es — son*, *está — están*."
+      },
+      {
+       "id": "g3.2",
+       "es": "El alumno es pequeño. Los alumnos son pequeños.",
+       "lv": "O aluno é pequeno. Os alunos são pequenos."
+      }
+     ]
+    },
+    {
+     "title": "O que é isto?",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Em espanhol pergunta-se *¿Qué es esto?* e responde-se com *es* ou *son*, tal como em português com «é» ou «são»."
+      },
+      {
+       "id": "g4.2",
+       "es": "Es un martillo.",
+       "lv": "É um martelo."
+      },
+      {
+       "id": "g4.3",
+       "es": "Es una aguja.",
+       "lv": "É uma agulha."
+      },
+      {
+       "id": "g4.4",
+       "es": "Son martillos.",
+       "lv": "São martelos."
+      },
+      {
+       "id": "g4.5",
+       "es": "Son agujas.",
+       "lv": "São agulhas."
+      }
+     ]
+    },
+    {
+     "title": "Trenó",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Tal como «trenó» em português, *el trineo* usa-se no singular e no plural: *un trineo, diez trineos*."
+      }
+     ]
+    },
+    {
+     "title": "Plural",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Às palavras terminadas em vogal acrescenta-se -s. Às palavras terminadas em consoante acrescenta-se -es. O z passa a c, e o acento gráfico às vezes desaparece."
+      },
+      {
+       "id": "g6.2",
+       "es": "el plato → los platos",
+       "lv": "o prato → os pratos"
+      },
+      {
+       "id": "g6.3",
+       "es": "la llave → las llaves",
+       "lv": "a chave → as chaves"
+      },
+      {
+       "id": "g6.4",
+       "es": "el lápiz → los lápices",
+       "lv": "o lápis → os lápis"
+      },
+      {
+       "id": "g6.5",
+       "es": "el jardín → los jardines",
+       "lv": "o jardim → os jardins"
+      },
+      {
+       "id": "g6.6",
+       "lv": "No plural, o artigo indefinido é muitas vezes omitido: *Es un coche. — Son coches.*"
+      }
+     ]
+    },
+    {
+     "title": "Quantos?",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*¿cuántos?* diz-se antes de palavras masculinas, *¿cuántas?* antes de palavras femininas."
+      },
+      {
+       "id": "g7.2",
+       "es": "¿Cuántos platos?",
+       "lv": "Quantos pratos?"
+      },
+      {
+       "id": "g7.3",
+       "es": "¿Cuántas agujas?",
+       "lv": "Quantas agulhas?"
+      }
+     ]
+    },
+    {
+     "title": "*sentarse* — sentar-se",
+     "items": [
+      {
+       "id": "g8.0",
+       "lv": "*se* significa «se», «a si mesmo». Na sílaba tónica, em vez de e há ie."
+      },
+      {
+       "id": "g8.1",
+       "es": "yo me siento",
+       "lv": "eu sento-me"
+      },
+      {
+       "id": "g8.2",
+       "es": "tú te sientas",
+       "lv": "tu sentas-te"
+      },
+      {
+       "id": "g8.3",
+       "es": "él / ella se sienta",
+       "lv": "ele / ela senta-se"
+      },
+      {
+       "id": "g8.4",
+       "es": "nosotros nos sentamos",
+       "lv": "nós sentamo-nos"
+      },
+      {
+       "id": "g8.5",
+       "es": "vosotros os sentáis",
+       "lv": "vocês sentam-se"
+      },
+      {
+       "id": "g8.6",
+       "es": "ellos / ellas se sientan",
+       "lv": "eles / elas sentam-se"
+      }
+     ],
+     "id": "g-sent"
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Traduz",
+   "intro": "Diz em espanhol. A resposta aparece depois no cartão.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "O Pablo pega num lápis e desenha.",
+       "es": "Pablo coge un lápiz y dibuja."
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "O que desenha ele?",
+       "es": "¿Qué dibuja?",
+       "also": [
+        "¿Qué dibuja él?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Desenha um balde.",
+       "es": "Dibuja un cubo.",
+       "also": [
+        "Él dibuja un cubo."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Quem desenha um carro?",
+       "es": "¿Quién dibuja un coche?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "A rapariga desenha um trenó.",
+       "es": "La niña dibuja un trineo."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Quantas agulhas há aqui?",
+       "es": "¿Cuántas agujas hay aquí?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Aqui há seis agulhas.",
+       "es": "Aquí hay seis agujas."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Quantos pratos?",
+       "es": "¿Cuántos platos?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Pego em três agulhas.",
+       "es": "Cojo tres agujas."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Pouso duas agulhas.",
+       "es": "Dejo dos agujas."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Quem conta as facas e os pratos?",
+       "es": "¿Quién cuenta los cuchillos y los platos?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "É uma tampa.",
+       "es": "Es una tapa.",
+       "also": [
+        "Esto es una tapa."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "São tampas.",
+       "es": "Son tapas.",
+       "also": [
+        "Estas son tapas."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "É um lápis.",
+       "es": "Es un lápiz.",
+       "also": [
+        "Esto es un lápiz."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "São lápis.",
+       "es": "Son lápices.",
+       "also": [
+        "Estos son lápices."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "O que faz o professor?",
+       "es": "¿Qué hace el profesor?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "O professor pega numa faca e afia o lápis.",
+       "es": "El profesor coge un cuchillo y le saca punta al lápiz."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "O que é isto?",
+       "es": "¿Qué es esto?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "É uma caneta.",
+       "es": "Es un bolígrafo.",
+       "also": [
+        "Esto es un bolígrafo."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Como é a caneta?",
+       "es": "¿Cómo es el bolígrafo?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "A caneta é preta.",
+       "es": "El bolígrafo es negro."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

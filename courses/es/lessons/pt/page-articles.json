@@ -1,0 +1,470 @@
+{
+ "id": "pageArticles",
+ "title": "Artigos",
+ "subtitle": "el, la, los, las, un, una",
+ "intro": "O artigo espanhol nem sempre coincide com o género em português. Por isso, o melhor é aprender os substantivos juntamente com o artigo.",
+ "sections": [
+  {
+   "key": "piemeri",
+   "title": "Exemplos de artigos",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a1.1",
+       "es": "la mesa",
+       "lv": "a mesa"
+      },
+      {
+       "id": "a1.2",
+       "es": "la puerta",
+       "lv": "a porta"
+      },
+      {
+       "id": "a1.3",
+       "es": "el cuchillo",
+       "lv": "a faca"
+      },
+      {
+       "id": "a1.4",
+       "es": "la niña",
+       "lv": "a rapariga"
+      }
+     ]
+    },
+    {
+     "title": "Formas dos artigos",
+     "items": [
+      {
+       "id": "a2.0",
+       "lv": "Em espanhol, os substantivos têm só dois géneros: masculino e feminino."
+      },
+      {
+       "id": "a2.1",
+       "es": "el libro — los libros",
+       "lv": "masculino: o livro — os livros"
+      },
+      {
+       "id": "a2.2",
+       "es": "la casa — las casas",
+       "lv": "feminino: a casa — as casas"
+      },
+      {
+       "id": "a2.3",
+       "es": "un libro — unos libros",
+       "lv": "um livro — uns livros"
+      },
+      {
+       "id": "a2.4",
+       "es": "una casa — unas casas",
+       "lv": "uma casa — umas casas"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "el",
+   "title": "Muitas vezes EL",
+   "intro": "EL usa-se muitas vezes com pessoas do sexo masculino, dias, meses, a maioria das estações do ano e palavras com determinadas terminações.",
+   "groups": [
+    {
+     "title": "Regras",
+     "items": [
+      {
+       "id": "b1.1",
+       "rule": "-o",
+       "es": "el libro, el perro",
+       "lv": "muitas vezes EL, mas nem sempre"
+      },
+      {
+       "id": "b1.2",
+       "rule": "-or",
+       "es": "el color, el amor",
+       "lv": ""
+      },
+      {
+       "id": "b1.3",
+       "rule": "-aje",
+       "es": "el viaje, el mensaje",
+       "lv": ""
+      },
+      {
+       "id": "b1.4",
+       "rule": "pessoas do sexo masculino",
+       "es": "el hombre, el padre",
+       "lv": ""
+      },
+      {
+       "id": "b1.5",
+       "rule": "profissões, para homens",
+       "es": "el profesor, el médico",
+       "lv": ""
+      },
+      {
+       "id": "b1.6",
+       "rule": "marcas de automóveis",
+       "es": "el BMW, el Mercedes",
+       "lv": "porque *el coche* — o carro"
+      },
+      {
+       "id": "b1.7",
+       "rule": "dias",
+       "es": "el lunes, el martes",
+       "lv": ""
+      },
+      {
+       "id": "b1.8",
+       "rule": "meses",
+       "es": "(el) agosto, (el) diciembre",
+       "lv": "na frase, normalmente sem artigo: *en agosto* — em agosto"
+      },
+      {
+       "id": "b1.9",
+       "rule": "estações do ano",
+       "es": "el verano, el invierno",
+       "lv": "mas *la primavera* — a primavera"
+      },
+      {
+       "id": "b1.10",
+       "rule": "cores como substantivos",
+       "es": "el rojo, el azul",
+       "lv": "o vermelho, o azul"
+      }
+     ]
+    },
+    {
+     "title": "Exemplos",
+     "items": [
+      {
+       "id": "b2.1",
+       "es": "el hombre",
+       "lv": "o homem"
+      },
+      {
+       "id": "b2.2",
+       "es": "el padre",
+       "lv": "o pai"
+      },
+      {
+       "id": "b2.3",
+       "es": "el lunes",
+       "lv": "a segunda-feira"
+      },
+      {
+       "id": "b2.4",
+       "es": "el verano",
+       "lv": "o verão"
+      },
+      {
+       "id": "b2.5",
+       "es": "el profesor",
+       "lv": "o professor"
+      },
+      {
+       "id": "b2.6",
+       "es": "el ordenador",
+       "lv": "o computador"
+      },
+      {
+       "id": "b2.7",
+       "es": "el libro",
+       "lv": "o livro"
+      },
+      {
+       "id": "b2.8",
+       "es": "el viaje",
+       "lv": "a viagem"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "la",
+   "title": "Muitas vezes LA",
+   "intro": "LA usa-se muitas vezes com pessoas do sexo feminino e palavras com as terminações -a, -ción, -sión, -dad, -tad, -tud, -umbre.",
+   "groups": [
+    {
+     "title": "Regras",
+     "items": [
+      {
+       "id": "c1.1",
+       "rule": "-a",
+       "es": "la casa, la mesa",
+       "lv": "muitas vezes LA, mas nem sempre"
+      },
+      {
+       "id": "c1.2",
+       "rule": "-ción",
+       "es": "la canción, la estación",
+       "lv": ""
+      },
+      {
+       "id": "c1.3",
+       "rule": "-sión",
+       "es": "la televisión",
+       "lv": ""
+      },
+      {
+       "id": "c1.4",
+       "rule": "-dad",
+       "es": "la ciudad, la universidad",
+       "lv": ""
+      },
+      {
+       "id": "c1.5",
+       "rule": "-tad",
+       "es": "la libertad",
+       "lv": ""
+      },
+      {
+       "id": "c1.6",
+       "rule": "-tud",
+       "es": "la juventud",
+       "lv": ""
+      },
+      {
+       "id": "c1.7",
+       "rule": "-umbre",
+       "es": "la costumbre",
+       "lv": ""
+      },
+      {
+       "id": "c1.8",
+       "rule": "pessoas do sexo feminino",
+       "es": "la mujer, la madre",
+       "lv": ""
+      },
+      {
+       "id": "c1.9",
+       "rule": "profissões, para mulheres",
+       "es": "la profesora, la médica",
+       "lv": ""
+      },
+      {
+       "id": "c1.10",
+       "rule": "marcas de motos",
+       "es": "la Harley-Davidson, la Yamaha",
+       "lv": "porque *la moto* — a moto"
+      },
+      {
+       "id": "c1.11",
+       "rule": "letras",
+       "es": "la a, la be",
+       "lv": "a letra a, a letra b"
+      }
+     ]
+    },
+    {
+     "title": "Exemplos",
+     "items": [
+      {
+       "id": "c2.1",
+       "es": "la mujer",
+       "lv": "a mulher"
+      },
+      {
+       "id": "c2.2",
+       "es": "la madre",
+       "lv": "a mãe"
+      },
+      {
+       "id": "c2.3",
+       "es": "la casa",
+       "lv": "a casa"
+      },
+      {
+       "id": "c2.4",
+       "es": "la canción",
+       "lv": "a canção"
+      },
+      {
+       "id": "c2.5",
+       "es": "la ciudad",
+       "lv": "a cidade"
+      },
+      {
+       "id": "c2.6",
+       "es": "la universidad",
+       "lv": "a universidade"
+      },
+      {
+       "id": "c2.7",
+       "es": "la libertad",
+       "lv": "a liberdade"
+      },
+      {
+       "id": "c2.8",
+       "es": "la televisión",
+       "lv": "a televisão"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "dsk",
+   "title": "No plural, LOS e LAS",
+   "intro": "No plural, *el* passa a *los* e *la* passa a *las*. Se num grupo há homens e mulheres, diz-se *los*.",
+   "groups": [
+    {
+     "title": "Regras",
+     "items": [
+      {
+       "id": "d1.1",
+       "rule": "vogal + s",
+       "es": "la mesa → las mesas",
+       "lv": "a mesa → as mesas"
+      },
+      {
+       "id": "d1.2",
+       "rule": "consoante + es",
+       "es": "el color → los colores",
+       "lv": "a cor → as cores"
+      },
+      {
+       "id": "d1.3",
+       "rule": "z passa a c",
+       "es": "el lápiz → los lápices",
+       "lv": "o lápis → os lápis"
+      },
+      {
+       "id": "d1.4",
+       "rule": "-ción: o acento desaparece",
+       "es": "la canción → las canciones",
+       "lv": "a canção → as canções"
+      },
+      {
+       "id": "d1.5",
+       "rule": "não muda",
+       "es": "el lunes → los lunes",
+       "lv": "a segunda-feira → as segundas-feiras"
+      }
+     ]
+    },
+    {
+     "title": "Exemplos",
+     "items": [
+      {
+       "id": "d2.1",
+       "es": "los padres",
+       "lv": "os pais (pai e mãe)"
+      },
+      {
+       "id": "d2.2",
+       "es": "los niños",
+       "lv": "as crianças (também rapazes e raparigas juntos)"
+      },
+      {
+       "id": "d2.3",
+       "es": "las niñas",
+       "lv": "as raparigas"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "agua",
+   "title": "Porquê *el agua*?",
+   "intro": "A palavra *agua* (água) é feminina. Se uma palavra assim começa por a ou ha tónicos, no singular, diretamente antes dela, diz-se *el* em vez de *la*, e normalmente *un* em vez de *una*. O adjetivo continua no feminino.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e1.1",
+       "es": "el agua fría — las aguas",
+       "lv": "a água fria — as águas"
+      },
+      {
+       "id": "e1.2",
+       "es": "el águila — un águila — las águilas",
+       "lv": "a águia — uma águia — as águias"
+      },
+      {
+       "id": "e1.3",
+       "es": "el hambre",
+       "lv": "a fome"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "iznemumi",
+   "title": "Exceções importantes / a aprender com o artigo",
+   "intro": "Em algumas palavras, o artigo não pode ser determinado com segurança pela terminação nem pelo género em português. É melhor aprendê-las juntamente com o artigo.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "f1.1",
+       "es": "el día",
+       "lv": "o dia"
+      },
+      {
+       "id": "f1.2",
+       "es": "el problema",
+       "lv": "o problema"
+      },
+      {
+       "id": "f1.3",
+       "es": "el mapa",
+       "lv": "o mapa"
+      },
+      {
+       "id": "f1.4",
+       "es": "el idioma",
+       "lv": "a língua, o idioma"
+      },
+      {
+       "id": "f1.5",
+       "es": "el sofá",
+       "lv": "o sofá"
+      },
+      {
+       "id": "f1.6",
+       "es": "la mano",
+       "lv": "a mão"
+      },
+      {
+       "id": "f1.7",
+       "es": "la foto",
+       "lv": "a fotografia"
+      },
+      {
+       "id": "f1.8",
+       "es": "la flor",
+       "lv": "a flor"
+      },
+      {
+       "id": "f1.9",
+       "es": "la noche",
+       "lv": "a noite"
+      },
+      {
+       "id": "f1.10",
+       "es": "la leche",
+       "lv": "o leite"
+      },
+      {
+       "id": "f1.11",
+       "es": "el coche",
+       "lv": "o carro"
+      },
+      {
+       "id": "f1.12",
+       "es": "la sartén",
+       "lv": "a frigideira"
+      },
+      {
+       "id": "f1.13",
+       "lv": "As terminações e os grupos de palavras ajudam a adivinhar o artigo, mas não são uma regra 100 % segura. Se não tiveres a certeza, aprende a palavra juntamente com o artigo."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

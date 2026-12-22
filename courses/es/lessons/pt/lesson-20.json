@@ -1,0 +1,875 @@
+{
+ "id": "lesson20",
+ "title": "Lição 20",
+ "subtitle": "la casa, os andares, de (de que material), al / del",
+ "intro": "Vigésima lição: a casa, os andares, os numerais ordinais, o material com de e expressões de tempo.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Texto / Leitura",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Esta casa es alta.",
+       "lv": "Esta casa é alta."
+      },
+      {
+       "id": "d.2",
+       "es": "Tiene tres plantas.",
+       "lv": "Tem três andares."
+      },
+      {
+       "id": "d.3",
+       "es": "En los muros hay ventanas y puertas.",
+       "lv": "Nos muros há janelas e portas."
+      },
+      {
+       "id": "d.4",
+       "es": "Los muros son de piedra.",
+       "lv": "Os muros são de pedra."
+      },
+      {
+       "id": "d.5",
+       "es": "Las paredes y las puertas son de madera.",
+       "lv": "As paredes e as portas são de madeira."
+      },
+      {
+       "id": "d.6",
+       "es": "Las ventanas son de vidrio.",
+       "lv": "As janelas são de vidro."
+      },
+      {
+       "id": "d.7",
+       "es": "En la casa hay diez pisos.",
+       "lv": "Na casa há dez apartamentos."
+      },
+      {
+       "id": "d.8",
+       "es": "Cada piso tiene tres habitaciones, un recibidor y una cocina.",
+       "lv": "Cada apartamento tem três quartos, uma entrada e uma cozinha."
+      },
+      {
+       "id": "d.9",
+       "es": "Debajo del tejado está el desván.",
+       "lv": "Debaixo do telhado fica o sótão."
+      },
+      {
+       "id": "d.10",
+       "es": "Debajo de la casa está el sótano.",
+       "lv": "Debaixo da casa fica a cave."
+      },
+      {
+       "id": "d.11",
+       "es": "Sobre el tejado hay tres chimeneas.",
+       "lv": "Em cima do telhado há três chaminés."
+      },
+      {
+       "id": "d.12",
+       "es": "El deshollinador sube al tejado y limpia las chimeneas.",
+       "lv": "O limpa-chaminés sobe ao telhado e limpa as chaminés."
+      },
+      {
+       "id": "d.13",
+       "es": "La ciudad tiene muchas casas.",
+       "lv": "A cidade tem muitas casas."
+      },
+      {
+       "id": "d.14",
+       "es": "En las casas hay muchos pisos.",
+       "lv": "Nas casas há muitos apartamentos."
+      },
+      {
+       "id": "d.15",
+       "es": "En los pisos viven muchas personas.",
+       "lv": "Nos apartamentos vivem muitas pessoas."
+      },
+      {
+       "id": "d.16",
+       "es": "Todas las personas trabajan.",
+       "lv": "Todas as pessoas trabalham."
+      },
+      {
+       "id": "d.17",
+       "es": "Todas las personas tienen que trabajar.",
+       "lv": "Todas as pessoas têm de trabalhar."
+      },
+      {
+       "id": "d.18",
+       "es": "Vivimos en la cuarta planta.",
+       "lv": "Vivemos no quarto andar."
+      },
+      {
+       "id": "d.19",
+       "es": "Tengo que subir la leña a la cuarta planta.",
+       "lv": "Tenho de levar a lenha para o quarto andar."
+      },
+      {
+       "id": "d.20",
+       "es": "Llevo la leña a la cocina.",
+       "lv": "Levo a lenha para a cozinha."
+      },
+      {
+       "id": "d.21",
+       "es": "Meto la leña en la estufa.",
+       "lv": "Meto a lenha no fogão."
+      },
+      {
+       "id": "d.22",
+       "es": "Enciendo la leña.",
+       "lv": "Acendo a lenha."
+      },
+      {
+       "id": "d.23",
+       "es": "Pronto la leña arde con una llama clara y brillante.",
+       "lv": "Em breve a lenha arde com uma chama clara e brilhante."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Palavras",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "la casa",
+       "lv": "a casa",
+       "ipa": "la KAssa"
+      },
+      {
+       "id": "v.2",
+       "es": "la planta",
+       "lv": "o andar",
+       "ipa": "la PLANta"
+      },
+      {
+       "id": "v.3",
+       "es": "el muro",
+       "lv": "o muro",
+       "ipa": "el MUro"
+      },
+      {
+       "id": "v.4",
+       "es": "la piedra",
+       "lv": "a pedra",
+       "ipa": "la PIEdra"
+      },
+      {
+       "id": "v.5",
+       "es": "la madera",
+       "lv": "a madeira",
+       "ipa": "la maDEra"
+      },
+      {
+       "id": "v.6",
+       "es": "la leña",
+       "lv": "a lenha",
+       "ipa": "la LEnha"
+      },
+      {
+       "id": "v.7",
+       "es": "el vidrio",
+       "lv": "o vidro",
+       "ipa": "el BIdrio"
+      },
+      {
+       "id": "v.8",
+       "es": "de vidrio",
+       "lv": "de vidro",
+       "ipa": "de BIdrio"
+      },
+      {
+       "id": "v.9",
+       "es": "el piso",
+       "lv": "o apartamento",
+       "ipa": "el PIsso"
+      },
+      {
+       "id": "v.10",
+       "es": "el recibidor",
+       "lv": "a entrada, o hall",
+       "ipa": "el rrethibiDOR"
+      },
+      {
+       "id": "v.11",
+       "es": "la cocina",
+       "lv": "a cozinha",
+       "ipa": "la koTHIna"
+      },
+      {
+       "id": "v.12",
+       "es": "el tejado",
+       "lv": "o telhado",
+       "ipa": "el teHAdo"
+      },
+      {
+       "id": "v.13",
+       "es": "el desván",
+       "lv": "o sótão",
+       "ipa": "el desBAN"
+      },
+      {
+       "id": "v.14",
+       "es": "el sótano",
+       "lv": "a cave",
+       "ipa": "el SOtano"
+      },
+      {
+       "id": "v.15",
+       "es": "la chimenea",
+       "lv": "a chaminé",
+       "ipa": "la tchimeNEa"
+      },
+      {
+       "id": "v.16",
+       "es": "el deshollinador",
+       "lv": "o limpa-chaminés",
+       "ipa": "el dessoyinaDOR"
+      },
+      {
+       "id": "v.17",
+       "es": "la ciudad",
+       "lv": "a cidade",
+       "ipa": "la thiuDAD"
+      },
+      {
+       "id": "v.18",
+       "es": "vivir",
+       "lv": "viver",
+       "ipa": "biBIR"
+      },
+      {
+       "id": "v.19",
+       "es": "llevar",
+       "lv": "levar",
+       "ipa": "yeBAR"
+      },
+      {
+       "id": "v.20",
+       "es": "subir",
+       "lv": "subir; levar para cima",
+       "ipa": "suBIR"
+      },
+      {
+       "id": "v.21",
+       "es": "meter",
+       "lv": "meter",
+       "ipa": "meTER"
+      },
+      {
+       "id": "v.22",
+       "es": "la estufa",
+       "lv": "o fogão",
+       "ipa": "la esTUfa"
+      },
+      {
+       "id": "v.23",
+       "es": "encender",
+       "lv": "acender",
+       "ipa": "enthenDER"
+      },
+      {
+       "id": "v.24",
+       "es": "pronto",
+       "lv": "em breve",
+       "ipa": "PRONto"
+      },
+      {
+       "id": "v.25",
+       "es": "arder",
+       "lv": "arder",
+       "ipa": "arDER"
+      },
+      {
+       "id": "v.26",
+       "es": "la llama",
+       "lv": "a chama",
+       "ipa": "la YAma"
+      },
+      {
+       "id": "v.27",
+       "es": "claro",
+       "lv": "claro",
+       "ipa": "KLAro"
+      },
+      {
+       "id": "v.28",
+       "es": "brillante",
+       "lv": "brilhante",
+       "ipa": "briYANte"
+      },
+      {
+       "id": "v.29",
+       "es": "la puerta",
+       "lv": "a porta",
+       "ipa": "la PUERta"
+      },
+      {
+       "id": "v.30",
+       "es": "la ventana",
+       "lv": "a janela",
+       "ipa": "la benTAna"
+      },
+      {
+       "id": "v.31",
+       "es": "la persona",
+       "lv": "o ser humano",
+       "ipa": "la perSOna"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramática",
+   "groups": [
+    {
+     "title": "Andar e apartamento",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Em Espanha, o andar é *la planta* e o apartamento é *el piso*. No México, o andar é *el piso* e o apartamento é *el departamento*."
+      },
+      {
+       "id": "g1.2",
+       "es": "Vivimos en la cuarta planta.",
+       "lv": "Vivemos no quarto andar."
+      },
+      {
+       "id": "g1.3",
+       "es": "El piso tiene tres habitaciones.",
+       "lv": "O apartamento tem três quartos."
+      }
+     ],
+     "id": "g-stavs"
+    },
+    {
+     "title": "Numerais ordinais",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "O numeral ordinal concorda com o substantivo em género: *el cuarto piso*, *la cuarta planta*. *primero* e *tercero* perdem o -o antes de um substantivo masculino: *el primer piso*, *el tercer piso*."
+      },
+      {
+       "id": "g2.2",
+       "es": "primero, primera",
+       "lv": "primeiro, primeira"
+      },
+      {
+       "id": "g2.3",
+       "es": "segundo, segunda",
+       "lv": "segundo, segunda"
+      },
+      {
+       "id": "g2.4",
+       "es": "tercero, tercera",
+       "lv": "terceiro, terceira"
+      },
+      {
+       "id": "g2.5",
+       "es": "cuarto, cuarta",
+       "lv": "quarto, quarta"
+      },
+      {
+       "id": "g2.6",
+       "es": "quinto, quinta",
+       "lv": "quinto, quinta"
+      }
+     ],
+     "id": "g-karta"
+    },
+    {
+     "title": "De que material? — *de* + material",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "O material de que algo é feito indica-se com *de*, sem artigo: *¿De qué son los muros?* — De que são os muros?"
+      },
+      {
+       "id": "g3.2",
+       "es": "Los muros son de piedra.",
+       "lv": "Os muros são de pedra."
+      },
+      {
+       "id": "g3.3",
+       "es": "Las puertas son de madera.",
+       "lv": "As portas são de madeira."
+      },
+      {
+       "id": "g3.4",
+       "es": "Las ventanas son de vidrio.",
+       "lv": "As janelas são de vidro."
+      }
+     ],
+     "id": "g-de"
+    },
+    {
+     "title": "Quando? — expressões de tempo",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Em espanhol, «quando?» é *¿cuándo?*. Expressões de tempo frequentes:"
+      },
+      {
+       "id": "g4.2",
+       "es": "de día",
+       "lv": "de dia"
+      },
+      {
+       "id": "g4.3",
+       "es": "de noche",
+       "lv": "à noite"
+      },
+      {
+       "id": "g4.4",
+       "es": "en verano",
+       "lv": "no verão"
+      },
+      {
+       "id": "g4.5",
+       "es": "en enero",
+       "lv": "em janeiro"
+      },
+      {
+       "id": "g4.6",
+       "es": "hace tres días",
+       "lv": "há três dias"
+      }
+     ],
+     "id": "g-kad"
+    },
+    {
+     "title": "Preposição + artigo",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Em espanhol, só duas preposições se contraem com o artigo: *a* + *el* = *al*, *de* + *el* = *del*. As outras ficam separadas."
+      },
+      {
+       "id": "g5.2",
+       "es": "a el tejado → al tejado",
+       "lv": "ao telhado (para onde?)"
+      },
+      {
+       "id": "g5.3",
+       "es": "debajo de el tejado → debajo del tejado",
+       "lv": "debaixo do telhado"
+      },
+      {
+       "id": "g5.4",
+       "es": "a la cocina, de la casa",
+       "lv": "para a cozinha, da casa"
+      },
+      {
+       "id": "g5.5",
+       "es": "en el piso",
+       "lv": "no apartamento (en não se contrai)"
+      }
+     ],
+     "id": "g-al"
+    },
+    {
+     "title": "Substantivo + *de* + substantivo",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "As palavras compostas alemãs exprimem-se muitas vezes em espanhol com *de*, tal como em português. O género é determinado pela primeira palavra (lição 11). Algumas são uma só palavra."
+      },
+      {
+       "id": "g6.2",
+       "es": "la puerta de la casa",
+       "lv": "a porta da casa"
+      },
+      {
+       "id": "g6.3",
+       "es": "la casa de piedra",
+       "lv": "a casa de pedra"
+      },
+      {
+       "id": "g6.4",
+       "es": "el deshollinador",
+       "lv": "o limpa-chaminés"
+      },
+      {
+       "id": "g6.5",
+       "es": "la abuela",
+       "lv": "a avó"
+      }
+     ],
+     "id": "g-salikt"
+    },
+    {
+     "title": "*encender* — acender",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Na sílaba tónica, em vez de e há ie (como em *querer*, *cerrar*)."
+      },
+      {
+       "id": "g7.1",
+       "es": "yo enciendo",
+       "lv": "eu acendo"
+      },
+      {
+       "id": "g7.2",
+       "es": "tú enciendes",
+       "lv": "tu acendes"
+      },
+      {
+       "id": "g7.3",
+       "es": "él / ella enciende",
+       "lv": "ele / ela acende"
+      },
+      {
+       "id": "g7.4",
+       "es": "nosotros encendemos",
+       "lv": "nós acendemos"
+      },
+      {
+       "id": "g7.5",
+       "es": "vosotros encendéis",
+       "lv": "vocês acendem"
+      },
+      {
+       "id": "g7.6",
+       "es": "ellos / ellas encienden",
+       "lv": "eles / elas acendem"
+      }
+     ],
+     "id": "g-encender"
+    },
+    {
+     "title": "*llevar* e *subir*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "*llevar* — levar (para algum lado), *subir* — levar para cima ou subir. Conjugam-se como *cantar* e *vivir*."
+      },
+      {
+       "id": "g8.2",
+       "es": "Subo la leña a la cuarta planta.",
+       "lv": "Levo a lenha para o quarto andar."
+      },
+      {
+       "id": "g8.3",
+       "es": "El deshollinador sube al tejado.",
+       "lv": "O limpa-chaminés sobe ao telhado."
+      }
+     ],
+     "id": "g-subir"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronúncia",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "A letra h não se pronuncia: *deshollinador* (dessoyinaDOR)."
+      },
+      {
+       "id": "i.2",
+       "lv": "As letras ll pronunciam-se como o i de «iate»: *llama* (YAma), *brillante* (briYANte)."
+      },
+      {
+       "id": "i.3",
+       "lv": "A letra v pronuncia-se como b: *vidrio* (BIdrio), *vivir* (biBIR)."
+      },
+      {
+       "id": "i.4",
+       "lv": "As letras ch soam como tch: *chimenea* (tchimeNEa)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Em Espanha, a letra c antes de e e i pronuncia-se como th: *cocina* (koTHIna), *encender* (enthenDER)."
+      },
+      {
+       "id": "i.6",
+       "lv": "A letra j pronuncia-se como h aspirado: *tejado* (teHAdo)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Exercício",
+   "intro": "Onde? — *en*, para onde? — *a* (*al*). Lembra-te: *de* + *el* = *del*.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "es": "El lobo vive ... el bosque.",
+       "answer": "El lobo vive en el bosque."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "es": "Este hombre vive ... la casa.",
+       "answer": "Este hombre vive en la casa."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "es": "El deshollinador está ... el tejado.",
+       "answer": "El deshollinador está en el tejado."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "es": "El granjero trabaja ... el campo.",
+       "answer": "El granjero trabaja en el campo."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "es": "La granjera trabaja ... el prado.",
+       "answer": "La granjera trabaja en el prado."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "es": "El leñador sierra la madera ... el granero.",
+       "answer": "El leñador sierra la madera en el granero."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "es": "El alumno pone el vaso ... la cómoda.",
+       "answer": "El alumno pone el vaso en la cómoda."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "es": "El cazador va ... bosque.",
+       "answer": "El cazador va al bosque."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "es": "El gato se mete debajo ... banco.",
+       "answer": "El gato se mete debajo del banco."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "es": "La pelota rueda debajo ... armario.",
+       "answer": "La pelota rueda debajo del armario."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "es": "Este hombre cruza ... puente.",
+       "answer": "Este hombre cruza el puente."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "es": "Aquel hombre está debajo ... puente.",
+       "answer": "Aquel hombre está debajo del puente."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "es": "Hay un espejo ... la pared.",
+       "answer": "Hay un espejo en la pared."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "es": "El hermano pone el jarrón delante ... espejo.",
+       "answer": "El hermano pone el jarrón delante del espejo."
+      },
+      {
+       "id": "f.15",
+       "type": "fill",
+       "es": "Al niño le gusta ir ... la calle.",
+       "answer": "Al niño le gusta ir a la calle."
+      },
+      {
+       "id": "f.16",
+       "type": "fill",
+       "es": "Al niño le gusta jugar ... la calle.",
+       "answer": "Al niño le gusta jugar en la calle."
+      },
+      {
+       "id": "f.17",
+       "type": "fill",
+       "es": "Al niño le gusta jugar ... el jardín.",
+       "answer": "Al niño le gusta jugar en el jardín."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Traduz",
+   "intro": "Diz em espanhol. A resposta aparece depois no cartão.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "O que é alto?",
+       "es": "¿Qué es alto?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Quantos andares tem a casa?",
+       "es": "¿Cuántas plantas tiene la casa?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Onde há janelas e portas?",
+       "es": "¿Dónde hay ventanas y puertas?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "De que são os muros?",
+       "es": "¿De qué son los muros?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "De que são as portas?",
+       "es": "¿De qué son las puertas?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "De que são as janelas?",
+       "es": "¿De qué son las ventanas?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Onde há dez apartamentos?",
+       "es": "¿Dónde hay diez pisos?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "O que tem cada apartamento?",
+       "es": "¿Qué tiene cada piso?",
+       "also": [
+        "¿Qué hay en cada piso?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Onde fica a cave?",
+       "es": "¿Dónde está el sótano?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Onde fica o sótão?",
+       "es": "¿Dónde está el desván?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Onde há três chaminés?",
+       "es": "¿Dónde hay tres chimeneas?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Para onde sobe o limpa-chaminés?",
+       "es": "¿Adónde sube el deshollinador?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Onde está ele?",
+       "es": "¿Dónde está?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "O que faz ele?",
+       "es": "¿Qué hace?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "O que tem a cidade?",
+       "es": "¿Qué tiene la ciudad?"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Onde há muitos apartamentos?",
+       "es": "¿Dónde hay muchos pisos?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Onde vivem muitas pessoas?",
+       "es": "¿Dónde viven muchas personas?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Quem trabalha?",
+       "es": "¿Quién trabaja?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Quem tem de trabalhar?",
+       "es": "¿Quién tiene que trabajar?"
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Em que andar moras?",
+       "es": "¿En qué planta vives?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Para onde tens de levar a lenha?",
+       "es": "¿Adónde tienes que llevar la leña?"
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Para onde metes a lenha?",
+       "es": "¿Dónde metes la leña?"
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "O que acendes?",
+       "es": "¿Qué enciendes?"
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "O que arde com uma chama clara?",
+       "es": "¿Qué arde con una llama clara?"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

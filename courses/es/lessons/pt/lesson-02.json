@@ -1,0 +1,510 @@
+{
+ "id": "lesson2",
+ "title": "Lição 2",
+ "subtitle": "Diálogos, palavras, pronúncia, gramática e tradução",
+ "intro": "Segunda lição: diálogos, palavras, pronúncia, gramática e tradução. Aqui repetem-se também palavras da lição 1.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Diálogos / frases",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Juegas? No, no juego, trabajo.",
+       "lv": "Brincas? Não, não brinco, trabalho."
+      },
+      {
+       "id": "d.2",
+       "es": "Pablo no pregunta, trabaja.",
+       "lv": "O Pablo não pergunta, trabalha."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Trabajas? No, no trabajo, canto.",
+       "lv": "Trabalhas? Não, não trabalho, canto."
+      },
+      {
+       "id": "d.4",
+       "es": "¿Qué hace Pablo? Juega.",
+       "lv": "O que faz o Pablo? Brinca."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Qué hace María? Canta.",
+       "lv": "O que faz a María? Canta."
+      },
+      {
+       "id": "d.6",
+       "es": "Pablo juega, pero María canta.",
+       "lv": "O Pablo brinca, mas a María canta."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Cantáis? No, no cantamos, trabajamos.",
+       "lv": "Vocês cantam? Não, não cantamos, trabalhamos."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Qué hacen Pablo y María? Preguntan. No responden.",
+       "lv": "O que fazem o Pablo e a María? Perguntam. Não respondem."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Quién trabaja? Nosotros trabajamos. Hacemos cuentas y dibujamos.",
+       "lv": "Quem trabalha? Nós trabalhamos. Fazemos contas e desenhamos."
+      },
+      {
+       "id": "d.10",
+       "es": "Vienen, preguntan, responden, trabajan, juegan, cantan, van.",
+       "lv": "Eles vêm, perguntam, respondem, trabalham, brincam, cantam, vão."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Palavras",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "jugar",
+       "ipa": "huGAR",
+       "lv": "brincar; jogar"
+      },
+      {
+       "id": "v.2",
+       "es": "no",
+       "ipa": "no",
+       "lv": "não"
+      },
+      {
+       "id": "v.3",
+       "es": "no",
+       "ipa": "no",
+       "lv": "não"
+      },
+      {
+       "id": "v.4",
+       "es": "trabajar",
+       "ipa": "trabaHAR",
+       "lv": "trabalhar"
+      },
+      {
+       "id": "v.5",
+       "es": "preguntar",
+       "ipa": "pregunTAR",
+       "lv": "perguntar"
+      },
+      {
+       "id": "v.6",
+       "es": "¿qué hace?",
+       "ipa": "ke Athe",
+       "lv": "o que faz ele / ela?"
+      },
+      {
+       "id": "v.7",
+       "es": "¿qué hacen?",
+       "ipa": "ke Athen",
+       "lv": "o que fazem eles / elas?"
+      },
+      {
+       "id": "v.8",
+       "es": "pero",
+       "ipa": "PEro",
+       "lv": "mas"
+      },
+      {
+       "id": "v.9",
+       "es": "responder",
+       "ipa": "responDER",
+       "lv": "responder"
+      },
+      {
+       "id": "v.10",
+       "es": "hacer cuentas",
+       "ipa": "aTHER KUENtas",
+       "lv": "fazer contas"
+      },
+      {
+       "id": "v.11",
+       "es": "dibujar",
+       "ipa": "dibuHAR",
+       "lv": "desenhar"
+      },
+      {
+       "id": "v.12",
+       "es": "María",
+       "ipa": "maRIa",
+       "lv": "María"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronúncia",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "A letra j soa como o h da palavra inglesa «house», mas mais forte. Entre parênteses escrevemos h, e esse h lê-se sempre: *jugar* (huGAR), *trabajar* (trabaHAR), *dibujar* (dibuHAR)."
+      },
+      {
+       "id": "i.2",
+       "lv": "A letra h não se pronuncia, tal como em português: *hacer* (aTHER)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Em Espanha, a letra c antes de e e i pronuncia-se com a ponta da língua entre os dentes, como th na palavra inglesa «think». Entre parênteses escrevemos th: *hace* (Athe)."
+      },
+      {
+       "id": "i.4",
+       "lv": "A letra g antes de a, o e u soa como em português na palavra «gato»: *jugar*, *pregunta*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramática",
+   "groups": [
+    {
+     "title": "1. Verbos em -er",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Os verbos em -er têm as terminações -o, -es, -e, -emos, -éis, -en. Os verbos em -ar (como *trabajar*) têm as mesmas terminações que *cantar*."
+      }
+     ]
+    },
+    {
+     "id": "g-resp",
+     "title": "*responder*",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "yo respondo",
+       "lv": "eu respondo"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú respondes",
+       "lv": "tu respondes"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella responde",
+       "lv": "ele / ela responde"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros respondemos",
+       "lv": "nós respondemos"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros respondéis",
+       "lv": "vocês respondem"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas responden",
+       "lv": "eles / elas respondem"
+      }
+     ]
+    },
+    {
+     "title": "*trabajar*",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "yo trabajo",
+       "lv": "eu trabalho"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú trabajas",
+       "lv": "tu trabalhas"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella trabaja",
+       "lv": "ele / ela trabalha"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros trabajamos",
+       "lv": "nós trabalhamos"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros trabajáis",
+       "lv": "vocês trabalham"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas trabajan",
+       "lv": "eles / elas trabalham"
+      }
+     ]
+    },
+    {
+     "title": "*hacer* — fazer",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "A única forma irregular é *yo hago*."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo hago",
+       "lv": "eu faço"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú haces",
+       "lv": "tu fazes"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella hace",
+       "lv": "ele / ela faz"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros hacemos",
+       "lv": "nós fazemos"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros hacéis",
+       "lv": "vocês fazem"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas hacen",
+       "lv": "eles / elas fazem"
+      }
+     ]
+    },
+    {
+     "title": "*jugar* — brincar, jogar",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "Na sílaba tónica, em vez de u há ue. Nas formas *nosotros* e *vosotros*, o acento recai na terminação; por isso, aí mantém-se o u."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo juego",
+       "lv": "eu brinco"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú juegas",
+       "lv": "tu brincas"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella juega",
+       "lv": "ele / ela brinca"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros jugamos",
+       "lv": "nós brincamos"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros jugáis",
+       "lv": "vocês brincam"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas juegan",
+       "lv": "eles / elas brincam"
+      }
+     ]
+    },
+    {
+     "title": "2. Palavra interrogativa",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Nas perguntas que começam por uma palavra interrogativa, por exemplo o quê? quem? qual? porquê?, o verbo vem logo a seguir à palavra interrogativa. As palavras interrogativas têm acento gráfico: *qué*, *quién*."
+      },
+      {
+       "id": "g6.2",
+       "es": "¿Qué haces?",
+       "lv": "O que fazes?"
+      },
+      {
+       "id": "g6.3",
+       "es": "¿Qué hace él?",
+       "lv": "O que faz ele?"
+      },
+      {
+       "id": "g6.4",
+       "es": "¿Qué hace ella?",
+       "lv": "O que faz ela?"
+      },
+      {
+       "id": "g6.5",
+       "es": "¿Qué hacen ellos?",
+       "lv": "O que fazem eles / elas?"
+      }
+     ]
+    },
+    {
+     "title": "3. Negação com no",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "A negação *no* coloca-se diretamente antes do verbo."
+      },
+      {
+       "id": "g7.2",
+       "es": "Él no viene.",
+       "lv": "Ele não vem."
+      },
+      {
+       "id": "g7.3",
+       "es": "No cantan.",
+       "lv": "Eles não cantam."
+      },
+      {
+       "id": "g7.4",
+       "lv": "Na resposta, *no* pode aparecer duas vezes, tal como «não» em português: o primeiro responde à pergunta, o segundo nega o verbo."
+      },
+      {
+       "id": "g7.5",
+       "es": "No, no juego.",
+       "lv": "Não, não brinco."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Traduz",
+   "intro": "Diz em espanhol. A resposta aparece depois no cartão.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Quem pergunta?",
+       "es": "¿Quién pregunta?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "O Pablo pergunta.",
+       "es": "Pablo pregunta."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Eles perguntam.",
+       "es": "Ellos preguntan.",
+       "also": [
+        "Preguntan."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "O Pablo responde?",
+       "es": "¿Responde Pablo?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Não, ele não responde, pergunta.",
+       "es": "No, él no responde, pregunta.",
+       "also": [
+        "No, no responde, pregunta."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "O Pablo e a María cantam?",
+       "es": "¿Cantan Pablo y María?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Não, não cantam, fazem contas.",
+       "es": "No, no cantan, hacen cuentas.",
+       "also": [
+        "No, ellos no cantan, hacen cuentas."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "O que fazes?",
+       "es": "¿Qué haces?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Estou de pé e canto.",
+       "es": "Estoy de pie y canto."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Vocês desenham?",
+       "es": "¿Dibujáis?",
+       "also": [
+        "¿Dibujáis vosotros?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Sim, desenhamos, mas a María brinca.",
+       "es": "Sí, dibujamos, pero María juega."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "O que fazem vocês?",
+       "es": "¿Qué hacéis?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Vimos e respondemos.",
+       "es": "Venimos y respondemos."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Quem vai?",
+       "es": "¿Quién va?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Nós vamos.",
+       "es": "Nosotros vamos."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,454 @@
+{
+ "id": "lesson7",
+ "title": "Lição 7",
+ "subtitle": "O imperativo, o tratamento de cortesia e o plural",
+ "intro": "Sétima lição: o imperativo, o tratamento de cortesia e o plural.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Diálogos / frases",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Luis, ¡canta una canción! ¿Qué haces? Canto una canción.",
+       "lv": "Luis, canta uma canção! O que fazes? Canto uma canção."
+      },
+      {
+       "id": "d.2",
+       "es": "Luis y Elena, ¡cantad una canción! ¿Qué hacéis? Cantamos una canción.",
+       "lv": "Luis e Elena, cantem uma canção! O que fazem vocês? Cantamos uma canção."
+      },
+      {
+       "id": "d.3",
+       "es": "Señora García, ¡cante una canción, por favor! ¿Qué hace usted? Canto una canción.",
+       "lv": "Senhora García, cante uma canção, por favor! O que faz a senhora? Canto uma canção."
+      },
+      {
+       "id": "d.4",
+       "es": "Luis, ¡cuenta los platos! ¿Qué hace Luis? Cuenta los platos.",
+       "lv": "Luis, conta os pratos! O que faz o Luis? Conta os pratos."
+      },
+      {
+       "id": "d.5",
+       "es": "Luis y Elena, ¡contad los platos! ¿Qué hacen Luis y Elena? Cuentan los platos.",
+       "lv": "Luis e Elena, contem os pratos! O que fazem o Luis e a Elena? Contam os pratos."
+      },
+      {
+       "id": "d.6",
+       "es": "Señora García, ¡cuente los platos, por favor!",
+       "lv": "Senhora García, conte os pratos, por favor!"
+      },
+      {
+       "id": "d.7",
+       "es": "Luis, ¡abre la ventana! ¿Qué hace Luis? Abre la ventana.",
+       "lv": "Luis, abre a janela! O que faz o Luis? Abre a janela."
+      },
+      {
+       "id": "d.8",
+       "es": "Luis y Elena, ¡abrid las ventanas! ¿Qué hacen Luis y Elena? Abren las ventanas.",
+       "lv": "Luis e Elena, abram as janelas! O que fazem o Luis e a Elena? Abrem as janelas."
+      },
+      {
+       "id": "d.9",
+       "es": "Señora García, ¡abra todas las ventanas, por favor!",
+       "lv": "Senhora García, abra todas as janelas, por favor!"
+      },
+      {
+       "id": "d.10",
+       "es": "La señora García abre todas las ventanas.",
+       "lv": "A senhora García abre todas as janelas."
+      },
+      {
+       "id": "d.11",
+       "es": "Es el espejo. Son los espejos.",
+       "lv": "É o espelho. São os espelhos."
+      },
+      {
+       "id": "d.12",
+       "es": "Es el trapo. Son los trapos.",
+       "lv": "É o pano. São os panos."
+      },
+      {
+       "id": "d.13",
+       "es": "Es la pala de cavar. Son las palas de cavar.",
+       "lv": "É a pá. São as pás."
+      },
+      {
+       "id": "d.14",
+       "es": "Es la escoba. Son las escobas.",
+       "lv": "É a vassoura. São as vassouras."
+      },
+      {
+       "id": "d.15",
+       "es": "Es la pala. Son las palas.",
+       "lv": "É a pá pequena. São as pás pequenas."
+      },
+      {
+       "id": "d.16",
+       "es": "Es el cuenco. Son los cuencos.",
+       "lv": "É a tigela. São as tigelas."
+      },
+      {
+       "id": "d.17",
+       "es": "Es la habitación. Son las habitaciones.",
+       "lv": "É o quarto. São os quartos."
+      },
+      {
+       "id": "d.18",
+       "es": "Es la orilla. Son las orillas.",
+       "lv": "É a margem. São as margens."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Palavras",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "cantar",
+       "lv": "cantar",
+       "ipa": "kanTAR"
+      },
+      {
+       "id": "v.2",
+       "es": "¡canta!",
+       "lv": "canta!",
+       "ipa": "KANta"
+      },
+      {
+       "id": "v.3",
+       "es": "¡cantad!",
+       "lv": "cantem! (a amigos)",
+       "ipa": "kanTAD"
+      },
+      {
+       "id": "v.4",
+       "es": "¡cante usted!",
+       "lv": "cante! (cortesia)",
+       "ipa": "KANte usTED"
+      },
+      {
+       "id": "v.5",
+       "es": "la canción",
+       "lv": "a canção",
+       "ipa": "la kanTHION"
+      },
+      {
+       "id": "v.6",
+       "es": "usted",
+       "lv": "o senhor, a senhora",
+       "ipa": "usTED"
+      },
+      {
+       "id": "v.7",
+       "es": "contar",
+       "lv": "contar",
+       "ipa": "konTAR"
+      },
+      {
+       "id": "v.8",
+       "es": "la señora",
+       "lv": "a senhora",
+       "ipa": "la seNHOra"
+      },
+      {
+       "id": "v.9",
+       "es": "abrir",
+       "lv": "abrir",
+       "ipa": "aBRIR"
+      },
+      {
+       "id": "v.10",
+       "es": "la ventana",
+       "lv": "a janela",
+       "ipa": "la benTAna"
+      },
+      {
+       "id": "v.11",
+       "es": "todos, todas",
+       "lv": "todos, todas",
+       "ipa": "TOdos, TOdas"
+      },
+      {
+       "id": "v.12",
+       "es": "el espejo",
+       "lv": "o espelho",
+       "ipa": "el esPEho"
+      },
+      {
+       "id": "v.13",
+       "es": "el trapo",
+       "lv": "o pano",
+       "ipa": "el TRApo"
+      },
+      {
+       "id": "v.14",
+       "es": "la pala de cavar",
+       "lv": "a pá",
+       "ipa": "la PAla de kaBAR"
+      },
+      {
+       "id": "v.15",
+       "es": "la escoba",
+       "lv": "a vassoura",
+       "ipa": "la esKOba"
+      },
+      {
+       "id": "v.16",
+       "es": "la pala",
+       "lv": "a pá pequena",
+       "ipa": "la PAla"
+      },
+      {
+       "id": "v.17",
+       "es": "el cuenco",
+       "lv": "a tigela",
+       "ipa": "el KUENko"
+      },
+      {
+       "id": "v.18",
+       "es": "la habitación",
+       "lv": "o quarto",
+       "ipa": "la abitaTHION"
+      },
+      {
+       "id": "v.19",
+       "es": "la orilla",
+       "lv": "a margem",
+       "ipa": "la oRIya"
+      },
+      {
+       "id": "v.20",
+       "es": "por favor",
+       "lv": "por favor",
+       "ipa": "por faBOR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronúncia",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "A letra c antes de a, o e u e antes de consoante pronuncia-se como k: *canta* (KANta), *escoba* (esKOba), *cuenco* (KUENko)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Em Espanha, a letra c antes de e e i pronuncia-se como th: *canción* (kanTHION), *habitación* (abitaTHION)."
+      },
+      {
+       "id": "i.3",
+       "lv": "A letra d no fim da palavra pronuncia-se muito fraca: *usted* (usTED), *cantad* (kanTAD)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramática",
+   "groups": [
+    {
+     "title": "1. Imperativo: *tú*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "O imperativo para uma pessoa (*tú*) é normalmente igual à forma *él* do verbo no presente, tal como em português: ele canta — canta!"
+      },
+      {
+       "id": "g1.2",
+       "es": "¡canta!, ¡cuenta!, ¡abre!, ¡responde!",
+       "lv": "canta!, conta!, abre!, responde!"
+      },
+      {
+       "id": "g1.3",
+       "lv": "Alguns verbos têm um imperativo curto, que é preciso aprender."
+      },
+      {
+       "id": "g1.4",
+       "es": "¡ven!, ¡ve!, ¡haz!, ¡sal!",
+       "lv": "vem! (venir), vai! (ir), faz! (hacer), sai! (salir)"
+      }
+     ]
+    },
+    {
+     "title": "2. Imperativo: *vosotros*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Imperativo para vários amigos: em vez do -r do infinitivo escreve-se -d. O pronome não se diz."
+      },
+      {
+       "id": "g2.2",
+       "es": "¡cantad!, ¡contad!, ¡abrid!, ¡responded!, ¡venid!, ¡id!",
+       "lv": "cantem!, contem!, abram!, respondam!, venham!, vão!"
+      }
+     ],
+     "id": "g-vos"
+    },
+    {
+     "title": "3. Tratamento de cortesia: *usted*",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "No tratamento de cortesia, os verbos em -ar têm a terminação -e; os verbos em -er e -ir têm a terminação -a. *usted* pode ficar depois do verbo."
+      },
+      {
+       "id": "g3.2",
+       "es": "¡cante usted!, ¡cuente!, ¡abra!, ¡responda!, ¡venga!, ¡vaya!",
+       "lv": "cante!, conte!, abra!, responda!, venha!, vá! (cortesia)"
+      },
+      {
+       "id": "g3.3",
+       "lv": "Para tratar várias pessoas com cortesia, acrescenta-se -n: *¡canten!, ¡abran!*. Com *usted* e *ustedes*, o verbo tem a mesma forma que com *él* e *ellos*: *¿Qué hace usted?*"
+      }
+     ],
+     "id": "g-usted"
+    },
+    {
+     "title": "4. o → ue: *contar*",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Na sílaba tónica, em vez de o há ue, tal como em *jugar* (u → ue)."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo cuento",
+       "lv": "eu conto"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú cuentas",
+       "lv": "tu contas"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella cuenta",
+       "lv": "ele / ela conta"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros contamos",
+       "lv": "nós contamos"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros contáis",
+       "lv": "vocês contam"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas cuentan",
+       "lv": "eles / elas contam"
+      }
+     ],
+     "id": "g-contar"
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Exercício",
+   "intro": "Diz as formas do imperativo: tu, vocês (amigos), o senhor / a senhora (cortesia).",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "preguntar: ¡pregunta! / ¡preguntad! / ¡pregunte!",
+       "lv": "perguntar — tu / vocês (amigos) / o senhor, a senhora (cortesia)"
+      },
+      {
+       "id": "u.2",
+       "es": "responder: ¡responde! / ¡responded! / ¡responda!",
+       "lv": "responder — tu / vocês (amigos) / o senhor, a senhora (cortesia)"
+      },
+      {
+       "id": "u.3",
+       "es": "elogiar: ¡elogia! / ¡elogiad! / ¡elogie!",
+       "lv": "elogiar — tu / vocês (amigos) / o senhor, a senhora (cortesia)"
+      },
+      {
+       "id": "u.4",
+       "es": "amar: ¡ama! / ¡amad! / ¡ame!",
+       "lv": "amar — tu / vocês (amigos) / o senhor, a senhora (cortesia)"
+      },
+      {
+       "id": "u.5",
+       "es": "contar: ¡cuenta! / ¡contad! / ¡cuente!",
+       "lv": "contar — tu / vocês (amigos) / o senhor, a senhora (cortesia)"
+      },
+      {
+       "id": "u.6",
+       "es": "mostrar: ¡muestra! / ¡mostrad! / ¡muestre!",
+       "lv": "mostrar — tu / vocês (amigos) / o senhor, a senhora (cortesia)"
+      },
+      {
+       "id": "u.7",
+       "es": "dibujar: ¡dibuja! / ¡dibujad! / ¡dibuje!",
+       "lv": "desenhar — tu / vocês (amigos) / o senhor, a senhora (cortesia)"
+      },
+      {
+       "id": "u.8",
+       "es": "hacer cuentas: ¡haz cuentas! / ¡haced cuentas! / ¡haga cuentas!",
+       "lv": "fazer contas — tu / vocês (amigos) / o senhor, a senhora (cortesia)"
+      },
+      {
+       "id": "u.9",
+       "es": "trabajar: ¡trabaja! / ¡trabajad! / ¡trabaje!",
+       "lv": "trabalhar — tu / vocês (amigos) / o senhor, a senhora (cortesia)"
+      },
+      {
+       "id": "u.10",
+       "es": "venir: ¡ven! / ¡venid! / ¡venga!",
+       "lv": "vir — tu / vocês (amigos) / o senhor, a senhora (cortesia)"
+      },
+      {
+       "id": "u.11",
+       "es": "ir: ¡ve! / ¡id! / ¡vaya!",
+       "lv": "ir — tu / vocês (amigos) / o senhor, a senhora (cortesia)"
+      },
+      {
+       "id": "u.12",
+       "es": "estar de pie: ¡estate de pie! / ¡estad de pie! / ¡esté de pie!",
+       "lv": "estar de pé — tu / vocês (amigos) / o senhor, a senhora (cortesia)"
+      },
+      {
+       "id": "u.13",
+       "es": "abrir: ¡abre! / ¡abrid! / ¡abra!",
+       "lv": "abrir — tu / vocês (amigos) / o senhor, a senhora (cortesia)"
+      },
+      {
+       "id": "u.14",
+       "es": "cantar: ¡canta! / ¡cantad! / ¡cante!",
+       "lv": "cantar — tu / vocês (amigos) / o senhor, a senhora (cortesia)"
+      },
+      {
+       "id": "u.15",
+       "es": "hacer: ¡haz! / ¡haced! / ¡haga!",
+       "lv": "fazer — tu / vocês (amigos) / o senhor, a senhora (cortesia)"
+      },
+      {
+       "id": "u.16",
+       "es": "coger: ¡coge! / ¡coged! / ¡coja!",
+       "lv": "pegar em — tu / vocês (amigos) / o senhor, a senhora (cortesia)"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

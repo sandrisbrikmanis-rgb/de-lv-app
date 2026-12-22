@@ -1,0 +1,794 @@
+{
+ "id": "lesson21",
+ "title": "Lição 21",
+ "subtitle": "¿de dónde? / ¿adónde? / ¿dónde?, de / desde / con",
+ "intro": "Vigésima primeira lição: ¿de dónde? (de onde?), ¿adónde? e ¿dónde?, as preposições de, desde e con.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Texto / Leitura",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Los leñadores trabajan en el granero.",
+       "lv": "Os lenhadores trabalham no celeiro."
+      },
+      {
+       "id": "d.2",
+       "es": "Sierran y parten leña.",
+       "lv": "Serram e racham lenha."
+      },
+      {
+       "id": "d.3",
+       "es": "Tienen sierras y hachas.",
+       "lv": "Têm serras e machados."
+      },
+      {
+       "id": "d.4",
+       "es": "Dos hombres sierran con una sierra; un hombre parte la leña con un hacha.",
+       "lv": "Dois homens serram com uma serra; um homem racha a lenha com um machado."
+      },
+      {
+       "id": "d.5",
+       "es": "El padre está en el campo.",
+       "lv": "O pai está no campo."
+      },
+      {
+       "id": "d.6",
+       "es": "Viene del campo.",
+       "lv": "Vem do campo."
+      },
+      {
+       "id": "d.7",
+       "es": "Tiene un hacha en la mano.",
+       "lv": "Tem um machado na mão."
+      },
+      {
+       "id": "d.8",
+       "es": "Quiere ir al granero.",
+       "lv": "Quer ir para o celeiro."
+      },
+      {
+       "id": "d.9",
+       "es": "Quiere ayudar a los leñadores.",
+       "lv": "Quer ajudar os lenhadores."
+      },
+      {
+       "id": "d.10",
+       "es": "Un hombre baja de la montaña.",
+       "lv": "Um homem desce da montanha."
+      },
+      {
+       "id": "d.11",
+       "es": "Cruza el puente y llega al patio.",
+       "lv": "Atravessa a ponte e chega ao pátio."
+      },
+      {
+       "id": "d.12",
+       "es": "Quiere hablar con el padre.",
+       "lv": "Quer falar com o pai."
+      },
+      {
+       "id": "d.13",
+       "es": "La madre sale de casa.",
+       "lv": "A mãe sai de casa."
+      },
+      {
+       "id": "d.14",
+       "es": "Va al patio y llama al padre.",
+       "lv": "Vai para o pátio e chama o pai."
+      },
+      {
+       "id": "d.15",
+       "es": "El padre sale del granero.",
+       "lv": "O pai sai do celeiro."
+      },
+      {
+       "id": "d.16",
+       "es": "Saluda al hombre y entra con él en la habitación.",
+       "lv": "Cumprimenta o homem e entra com ele no quarto."
+      },
+      {
+       "id": "d.17",
+       "es": "La granjera sale de la cocina.",
+       "lv": "A agricultora sai da cozinha."
+      },
+      {
+       "id": "d.18",
+       "es": "Tiene que ir a buscar leche.",
+       "lv": "Tem de ir buscar leite."
+      },
+      {
+       "id": "d.19",
+       "es": "Corre al sótano.",
+       "lv": "Corre para a cave."
+      },
+      {
+       "id": "d.20",
+       "es": "Coge la leche.",
+       "lv": "Pega no leite."
+      },
+      {
+       "id": "d.21",
+       "es": "Sube del sótano con un cubo.",
+       "lv": "Sobe da cave com um balde."
+      },
+      {
+       "id": "d.22",
+       "es": "Vuelve a la cocina.",
+       "lv": "Volta para a cozinha."
+      },
+      {
+       "id": "d.23",
+       "es": "Trabaja con aplicación en la cocina.",
+       "lv": "Trabalha com afinco na cozinha."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Palavras",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "el leñador",
+       "lv": "o lenhador",
+       "ipa": "el lenhaDOR"
+      },
+      {
+       "id": "v.2",
+       "es": "serrar",
+       "lv": "serrar",
+       "ipa": "seRRAR"
+      },
+      {
+       "id": "v.3",
+       "es": "partir leña",
+       "lv": "rachar lenha",
+       "ipa": "parTIR LEnha"
+      },
+      {
+       "id": "v.4",
+       "es": "el hacha",
+       "lv": "o machado",
+       "ipa": "el Atcha"
+      },
+      {
+       "id": "v.5",
+       "es": "de",
+       "lv": "no",
+       "ipa": "de"
+      },
+      {
+       "id": "v.6",
+       "es": "desde",
+       "lv": "de, desde (um lugar)",
+       "ipa": "DESde"
+      },
+      {
+       "id": "v.7",
+       "es": "con",
+       "lv": "com",
+       "ipa": "kon"
+      },
+      {
+       "id": "v.8",
+       "es": "ayudar",
+       "lv": "ajudar",
+       "ipa": "ayuDAR"
+      },
+      {
+       "id": "v.9",
+       "es": "salir de",
+       "lv": "sair de",
+       "ipa": "saLIR de"
+      },
+      {
+       "id": "v.10",
+       "es": "yo salgo",
+       "lv": "eu saio",
+       "ipa": "yo SALgo"
+      },
+      {
+       "id": "v.11",
+       "es": "tú sales",
+       "lv": "tu sais",
+       "ipa": "tu SAles"
+      },
+      {
+       "id": "v.12",
+       "es": "él sale",
+       "lv": "ele sai",
+       "ipa": "el SAle"
+      },
+      {
+       "id": "v.13",
+       "es": "bajar de",
+       "lv": "descer de",
+       "ipa": "baHAR de"
+      },
+      {
+       "id": "v.14",
+       "es": "llamar",
+       "lv": "chamar",
+       "ipa": "yaMAR"
+      },
+      {
+       "id": "v.15",
+       "es": "ir a buscar",
+       "lv": "ir buscar",
+       "ipa": "ir a busKAR"
+      },
+      {
+       "id": "v.16",
+       "es": "correr",
+       "lv": "correr",
+       "ipa": "koRRER"
+      },
+      {
+       "id": "v.17",
+       "es": "volver",
+       "lv": "voltar, regressar",
+       "ipa": "bolBER"
+      },
+      {
+       "id": "v.18",
+       "es": "encontrar",
+       "lv": "encontrar",
+       "ipa": "enkonTRAR"
+      },
+      {
+       "id": "v.19",
+       "es": "ver",
+       "lv": "ver",
+       "ipa": "ber"
+      },
+      {
+       "id": "v.20",
+       "es": "tú ves",
+       "lv": "tu vês",
+       "ipa": "tu bes"
+      },
+      {
+       "id": "v.21",
+       "es": "él ve",
+       "lv": "ele vê",
+       "ipa": "el be"
+      },
+      {
+       "id": "v.22",
+       "es": "con aplicación",
+       "lv": "com afinco",
+       "ipa": "kon aplikaTHION"
+      },
+      {
+       "id": "v.23",
+       "es": "el granero",
+       "lv": "o celeiro",
+       "ipa": "el graNEro"
+      },
+      {
+       "id": "v.24",
+       "es": "el campo",
+       "lv": "o campo",
+       "ipa": "el KAMpo"
+      },
+      {
+       "id": "v.25",
+       "es": "la montaña",
+       "lv": "a montanha",
+       "ipa": "la monTAnha"
+      },
+      {
+       "id": "v.26",
+       "es": "el puente",
+       "lv": "a ponte",
+       "ipa": "el PUENte"
+      },
+      {
+       "id": "v.27",
+       "es": "el patio",
+       "lv": "o pátio",
+       "ipa": "el PAtio"
+      },
+      {
+       "id": "v.28",
+       "es": "el sótano",
+       "lv": "a cave",
+       "ipa": "el SOtano"
+      },
+      {
+       "id": "v.29",
+       "es": "la cocina",
+       "lv": "a cozinha",
+       "ipa": "la koTHIna"
+      },
+      {
+       "id": "v.30",
+       "es": "la leche",
+       "lv": "o leite",
+       "ipa": "la LEtche"
+      },
+      {
+       "id": "v.31",
+       "es": "el cubo",
+       "lv": "o balde",
+       "ipa": "el KUbo"
+      },
+      {
+       "id": "v.32",
+       "es": "la sierra",
+       "lv": "a serra",
+       "ipa": "la SIErra"
+      },
+      {
+       "id": "v.33",
+       "es": "llegar",
+       "lv": "chegar",
+       "ipa": "yeGAR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramática",
+   "groups": [
+    {
+     "title": "*de*, *desde*, *con*",
+     "items": [
+      {
+       "id": "g1.1",
+       "es": "de",
+       "lv": "de"
+      },
+      {
+       "id": "g1.2",
+       "es": "desde",
+       "lv": "de, desde (um lugar, um momento)"
+      },
+      {
+       "id": "g1.3",
+       "es": "con",
+       "lv": "com"
+      },
+      {
+       "id": "g1.4",
+       "es": "con el hombre",
+       "lv": "com o homem"
+      },
+      {
+       "id": "g1.5",
+       "es": "del campo",
+       "lv": "do campo"
+      },
+      {
+       "id": "g1.6",
+       "es": "de la cocina",
+       "lv": "da cozinha"
+      },
+      {
+       "id": "g1.7",
+       "lv": "O substantivo não muda depois da preposição. *de* + *el* = *del* (lições 19 e 20)."
+      }
+     ],
+     "id": "g-de"
+    },
+    {
+     "title": "De onde? — *¿de dónde?*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Em alemão, «de» corresponde a duas palavras (aus e von); em espanhol basta uma — *de*. O verbo mostra como se faz o movimento: *salir de* — sair de, *sacar de* — tirar de dentro de, *bajar de* — descer de, *quitar de* — tirar de cima de."
+      },
+      {
+       "id": "g2.2",
+       "es": "La granjera está en la cocina.",
+       "lv": "A agricultora está na cozinha."
+      },
+      {
+       "id": "g2.3",
+       "es": "¿De dónde sale?",
+       "lv": "De onde sai ela?"
+      },
+      {
+       "id": "g2.4",
+       "es": "Sale de la cocina.",
+       "lv": "Sai da cozinha."
+      },
+      {
+       "id": "g2.5",
+       "es": "El libro está en el armario.",
+       "lv": "O livro está no armário."
+      },
+      {
+       "id": "g2.6",
+       "es": "Saco el libro del armario.",
+       "lv": "Tiro o livro de dentro do armário."
+      },
+      {
+       "id": "g2.7",
+       "es": "El niño está en el tejado.",
+       "lv": "O rapaz está no telhado."
+      },
+      {
+       "id": "g2.8",
+       "es": "Baja del tejado.",
+       "lv": "Desce do telhado."
+      },
+      {
+       "id": "g2.9",
+       "es": "Quito el libro del armario.",
+       "lv": "Tiro o livro de cima do armário."
+      }
+     ],
+     "id": "g-dedonde"
+    },
+    {
+     "title": "*¿de dónde?* / *¿adónde?* / *¿dónde?*",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "¿De dónde viene? — Viene del campo.",
+       "lv": "De onde vem ele? — Vem do campo."
+      },
+      {
+       "id": "g3.2",
+       "es": "¿Adónde va? — Va al granero.",
+       "lv": "Para onde vai ele? — Vai para o celeiro."
+      },
+      {
+       "id": "g3.3",
+       "es": "¿Dónde trabaja? — Trabaja en el granero.",
+       "lv": "Onde trabalha ele? — Trabalha no celeiro."
+      }
+     ],
+     "id": "g-trisj"
+    },
+    {
+     "title": "De junto de uma pessoa — *de casa de*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Quando se vem de estar com uma pessoa (de casa dela), diz-se em espanhol *de casa de*, tal como em português: *Venimos de casa del amigo.* — Vimos de casa do amigo."
+      }
+     ],
+     "id": "g-casade"
+    },
+    {
+     "title": "Material",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "O material de que algo é feito indica-se com *de* (lição 20)."
+      },
+      {
+       "id": "g5.2",
+       "es": "Las puertas son de madera.",
+       "lv": "As portas são de madeira."
+      },
+      {
+       "id": "g5.3",
+       "es": "Las ventanas son de vidrio.",
+       "lv": "As janelas são de vidro."
+      },
+      {
+       "id": "g5.4",
+       "es": "Las almohadas son de plumas.",
+       "lv": "As almofadas são de penas."
+      },
+      {
+       "id": "g5.5",
+       "es": "Con la lana se hace ropa.",
+       "lv": "Com a lã faz-se roupa."
+      }
+     ],
+     "id": "g-mat"
+    },
+    {
+     "title": "*volver* e *volver a*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*volver* significa «voltar, regressar». *volver a* + infinitivo significa «voltar a fazer algo» (lição 17)."
+      },
+      {
+       "id": "g6.2",
+       "es": "Vuelve a la cocina.",
+       "lv": "Volta para a cozinha."
+      },
+      {
+       "id": "g6.3",
+       "es": "Vuelve a trabajar.",
+       "lv": "Ela volta a trabalhar."
+      }
+     ],
+     "id": "g-volver"
+    },
+    {
+     "title": "*salir* — sair",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "*salir* tem na forma «eu» *salgo*; as outras formas são regulares (como *vivir*)."
+      },
+      {
+       "id": "g7.1",
+       "es": "yo salgo",
+       "lv": "eu saio"
+      },
+      {
+       "id": "g7.2",
+       "es": "tú sales",
+       "lv": "tu sais"
+      },
+      {
+       "id": "g7.3",
+       "es": "él / ella sale",
+       "lv": "ele / ela sai"
+      },
+      {
+       "id": "g7.4",
+       "es": "nosotros salimos",
+       "lv": "nós saímos"
+      },
+      {
+       "id": "g7.5",
+       "es": "vosotros salís",
+       "lv": "vocês saem"
+      },
+      {
+       "id": "g7.6",
+       "es": "ellos / ellas salen",
+       "lv": "eles / elas saem"
+      }
+     ],
+     "id": "g-salir"
+    },
+    {
+     "title": "*el hacha*, *un hacha*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "*hacha* é uma palavra feminina, mas, tal como *el agua*, no singular diz-se *el hacha*, *un hacha*. No plural — *las hachas*."
+      }
+     ],
+     "id": "g-hacha"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronúncia",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "A letra h não se pronuncia, mas ch soa como tch: *hacha* (Atcha)."
+      },
+      {
+       "id": "i.2",
+       "lv": "ñ soa como nh: *leñador* (lenhaDOR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "As letras ll pronunciam-se como o i de «iate»: *llegar* (yeGAR), *llamar* (yaMAR)."
+      },
+      {
+       "id": "i.4",
+       "lv": "As letras rr pronunciam-se com várias vibrações da ponta da língua: *serrar* (seRRAR), *correr* (koRRER)."
+      },
+      {
+       "id": "i.5",
+       "lv": "A letra j pronuncia-se como h aspirado: *bajar* (baHAR)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Exercício",
+   "intro": "Responde com base no texto de leitura.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "¿De dónde viene el padre? → El padre viene del campo.",
+       "lv": "pergunta → resposta"
+      },
+      {
+       "id": "u.2",
+       "es": "¿Adónde quiere ir? → Quiere ir al granero.",
+       "lv": "pergunta → resposta"
+      },
+      {
+       "id": "u.3",
+       "es": "¿Dónde habla con los leñadores? → Habla con los leñadores en el granero.",
+       "lv": "pergunta → resposta"
+      },
+      {
+       "id": "u.4",
+       "es": "¿De dónde baja el hombre? → El hombre baja de la montaña.",
+       "lv": "pergunta → resposta"
+      },
+      {
+       "id": "u.5",
+       "es": "¿Adónde llega? → Llega al patio.",
+       "lv": "pergunta → resposta"
+      },
+      {
+       "id": "u.6",
+       "es": "¿Dónde encuentra al padre? → Encuentra al padre en el patio.",
+       "lv": "pergunta → resposta"
+      },
+      {
+       "id": "u.7",
+       "es": "¿De dónde sale la madre? → La madre sale de casa.",
+       "lv": "pergunta → resposta"
+      },
+      {
+       "id": "u.8",
+       "es": "¿Adónde va? → Va al patio.",
+       "lv": "pergunta → resposta"
+      },
+      {
+       "id": "u.9",
+       "es": "¿Dónde ve al hombre? → Ve al hombre en el patio.",
+       "lv": "pergunta → resposta"
+      },
+      {
+       "id": "u.10",
+       "es": "¿De dónde sale la granjera? → La granjera sale de la cocina.",
+       "lv": "pergunta → resposta"
+      },
+      {
+       "id": "u.11",
+       "es": "¿Adónde corre? → Corre al sótano.",
+       "lv": "pergunta → resposta"
+      },
+      {
+       "id": "u.12",
+       "es": "¿Dónde hay un cubo con leche? → Hay un cubo con leche en el sótano.",
+       "lv": "pergunta → resposta"
+      },
+      {
+       "id": "u.13",
+       "es": "¿De dónde sube? → Sube del sótano.",
+       "lv": "pergunta → resposta"
+      },
+      {
+       "id": "u.14",
+       "es": "¿Adónde vuelve? → Vuelve a la cocina.",
+       "lv": "pergunta → resposta"
+      },
+      {
+       "id": "u.15",
+       "es": "¿Dónde trabaja con aplicación? → Trabaja con aplicación en la cocina.",
+       "lv": "pergunta → resposta"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Traduz",
+   "intro": "Diz em espanhol. A resposta aparece depois no cartão.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Todos os cadernos estão na mochila.",
+       "es": "Todos los cuadernos están en la mochila."
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Tiro os cadernos da mochila.",
+       "es": "Saco los cuadernos de la mochila."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Tiro o relógio do bolso.",
+       "es": "Saco el reloj del bolsillo."
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Há um balde com leite na cave.",
+       "es": "Hay un cubo con leche en el sótano.",
+       "also": [
+        "El cubo con leche está en el sótano."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Tiro o balde da cave.",
+       "es": "Saco el cubo del sótano.",
+       "also": [
+        "Subo el cubo del sótano."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Tiro o gorro da cabeça.",
+       "es": "Me quito el gorro de la cabeza.",
+       "also": [
+        "Me quito el gorro."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "A imagem está pendurada na parede.",
+       "es": "El cuadro está en la pared.",
+       "also": [
+        "El cuadro cuelga de la pared."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "O pai tira a imagem da parede.",
+       "es": "El padre quita el cuadro de la pared."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "As partituras estão em cima do piano.",
+       "es": "Las partituras están sobre el piano.",
+       "also": [
+        "Las partituras están en el piano."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Tiro as partituras do piano.",
+       "es": "Quito las partituras del piano."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Vimos de casa do amigo.",
+       "es": "Venimos de casa del amigo."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Vimos de casa da amiga.",
+       "es": "Venimos de casa de la amiga."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Vimos de casa do professor.",
+       "es": "Venimos de casa del profesor."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Todos vêm de casa do amigo, da amiga e do professor.",
+       "es": "Todos vienen de casa del amigo, de la amiga y del profesor."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

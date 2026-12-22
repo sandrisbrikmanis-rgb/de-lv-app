@@ -1,0 +1,310 @@
+{
+ "id": "pagePronouns",
+ "title": "Pronomes",
+ "subtitle": "yo, tú, él …; me, te, lo, la …; me, te, le …",
+ "intro": "Formas dos pronomes: quem? (sujeito), quem? / o quê? e a quem? (complementos) e a forma depois de preposição.",
+ "sections": [
+  {
+   "key": "kas",
+   "title": "Quem? — sujeito",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.1",
+       "es": "yo",
+       "lv": "es"
+      },
+      {
+       "id": "n.2",
+       "es": "tú",
+       "lv": "tu"
+      },
+      {
+       "id": "n.3",
+       "es": "él",
+       "lv": "ele"
+      },
+      {
+       "id": "n.4",
+       "es": "ella",
+       "lv": "ela"
+      },
+      {
+       "id": "n.5",
+       "es": "usted",
+       "lv": "o senhor, a senhora (cortesia, a uma pessoa)"
+      },
+      {
+       "id": "n.6",
+       "es": "nosotros, nosotras",
+       "lv": "nós"
+      },
+      {
+       "id": "n.7",
+       "es": "vosotros, vosotras",
+       "lv": "vocês"
+      },
+      {
+       "id": "n.8",
+       "es": "ellos",
+       "lv": "eles"
+      },
+      {
+       "id": "n.9",
+       "es": "ellas",
+       "lv": "elas"
+      },
+      {
+       "id": "n.10",
+       "es": "ustedes",
+       "lv": "os senhores, as senhoras (cortesia, a várias pessoas)"
+      },
+      {
+       "id": "n.11",
+       "lv": "Quando se fala de uma coisa, normalmente não se usa pronome sujeito — omite-se: *Está aquí.* — Está aqui."
+      },
+      {
+       "id": "n.12",
+       "lv": "*nosotras*, *vosotras* diz-se quando são todas mulheres."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ko",
+   "title": "Quem? O quê? — complemento direto",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.1",
+       "es": "me",
+       "lv": "me"
+      },
+      {
+       "id": "a.2",
+       "es": "te",
+       "lv": "te"
+      },
+      {
+       "id": "a.3",
+       "es": "lo",
+       "lv": "o (pessoa ou coisa, masculino)"
+      },
+      {
+       "id": "a.4",
+       "es": "la",
+       "lv": "a (pessoa ou coisa, feminino)"
+      },
+      {
+       "id": "a.5",
+       "es": "nos",
+       "lv": "nos"
+      },
+      {
+       "id": "a.6",
+       "es": "os",
+       "lv": "vocês"
+      },
+      {
+       "id": "a.7",
+       "es": "los",
+       "lv": "os"
+      },
+      {
+       "id": "a.8",
+       "es": "las",
+       "lv": "as"
+      },
+      {
+       "id": "a.9",
+       "es": "lo, la",
+       "lv": "o senhor, a senhora (cortesia: *usted*)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kam",
+   "title": "A quem? — complemento indireto",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "me",
+       "lv": "a mim, me"
+      },
+      {
+       "id": "d.2",
+       "es": "te",
+       "lv": "a ti, te"
+      },
+      {
+       "id": "d.3",
+       "es": "le",
+       "lv": "lhe (a ele, a ela; ao senhor, à senhora — cortesia)"
+      },
+      {
+       "id": "d.4",
+       "es": "nos",
+       "lv": "a nós, nos"
+      },
+      {
+       "id": "d.5",
+       "es": "os",
+       "lv": "a vocês, vos"
+      },
+      {
+       "id": "d.6",
+       "es": "les",
+       "lv": "lhes (a eles, a elas; aos senhores, às senhoras — cortesia)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "priev",
+   "title": "Depois de preposição",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Depois de preposição (*para*, *con*, *de*, *a* …) usam-se estas formas."
+      },
+      {
+       "id": "p.1",
+       "es": "para mí",
+       "lv": "para mim"
+      },
+      {
+       "id": "p.2",
+       "es": "para ti",
+       "lv": "para ti"
+      },
+      {
+       "id": "p.3",
+       "es": "para él, para ella",
+       "lv": "lhe (a ele, a ela)"
+      },
+      {
+       "id": "p.4",
+       "es": "para usted",
+       "lv": "para o senhor, para a senhora"
+      },
+      {
+       "id": "p.5",
+       "es": "para nosotros",
+       "lv": "a nós, nos"
+      },
+      {
+       "id": "p.6",
+       "es": "para vosotros",
+       "lv": "a vocês, vos"
+      },
+      {
+       "id": "p.7",
+       "es": "para ellos, para ellas",
+       "lv": "lhes (a eles, a elas)"
+      },
+      {
+       "id": "p.8",
+       "es": "conmigo, contigo",
+       "lv": "comigo, contigo (lição 17)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izvele",
+   "title": "Como escolher a forma?",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.1",
+       "es": "yo, tú, él …",
+       "lv": "quem faz? — sujeito",
+       "rule": "quem?"
+      },
+      {
+       "id": "k.2",
+       "es": "me, te, lo, la …",
+       "lv": "quem? o quê? — complemento direto",
+       "rule": "quem? o quê?"
+      },
+      {
+       "id": "k.3",
+       "es": "me, te, le, les …",
+       "lv": "a quem? — complemento indireto",
+       "rule": "a quem?"
+      },
+      {
+       "id": "k.4",
+       "lv": "O sujeito é muitas vezes omitido em espanhol, porque a terminação do verbo já mostra quem faz a ação: *Canto.* — Canto."
+      },
+      {
+       "id": "k.5",
+       "lv": "*me*, *te*, *lo*, *le* … ficam antes do verbo: *Te veo.* Depois do infinitivo e do imperativo, juntam-se ao fim da palavra, sem hífen: *Quiero verte.* — Quero ver-te."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "piemeri",
+   "title": "Exemplos",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e.1",
+       "es": "Te veo.",
+       "lv": "Vejo-te."
+      },
+      {
+       "id": "e.2",
+       "es": "Lo veo.",
+       "lv": "Vejo-o."
+      },
+      {
+       "id": "e.3",
+       "es": "La veo.",
+       "lv": "Vejo-a."
+      },
+      {
+       "id": "e.4",
+       "es": "Te ayudo.",
+       "lv": "Ajudo-te."
+      },
+      {
+       "id": "e.5",
+       "es": "Le doy un libro.",
+       "lv": "Dou-lhe um livro."
+      },
+      {
+       "id": "e.6",
+       "es": "Os damos las gracias.",
+       "lv": "Agradecemos-vos."
+      },
+      {
+       "id": "e.7",
+       "es": "Me gusta la sopa.",
+       "lv": "Gosto da sopa."
+      },
+      {
+       "id": "e.8",
+       "lv": "Olha para o verbo e pergunta: quem? o quê? ou a quem? *ver* (ver) — quem? o quê?, *dar* (dar) — a quem?"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

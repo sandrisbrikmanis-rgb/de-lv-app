@@ -1,0 +1,344 @@
+{
+ "id": "pagePronunciation",
+ "title": "Pronúncia: vogais e acento",
+ "subtitle": "a, e, i, o, u; acento; ditongos",
+ "intro": "Em espanhol há só cinco vogais, e soam sempre breves e claras. O mais importante é saber qual é a sílaba tónica.",
+ "sections": [
+  {
+   "key": "patskani",
+   "title": "Vogais",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.0",
+       "lv": "Ao contrário do português, as vogais átonas espanholas não se reduzem: o final soa o, e final soa e. As vogais também não se alongam; a duração não muda o significado. A sílaba tónica está escrita entre parênteses em maiúsculas."
+      },
+      {
+       "id": "v.1",
+       "es": "casa",
+       "lv": "a casa",
+       "ipa": "KAssa"
+      },
+      {
+       "id": "v.2",
+       "es": "mesa",
+       "lv": "a mesa",
+       "ipa": "MEssa"
+      },
+      {
+       "id": "v.3",
+       "es": "libro",
+       "lv": "o livro",
+       "ipa": "LIbro"
+      },
+      {
+       "id": "v.4",
+       "es": "ojo",
+       "lv": "olho",
+       "ipa": "Oho"
+      },
+      {
+       "id": "v.5",
+       "es": "uno",
+       "lv": "um",
+       "ipa": "Uno"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "uzsvars",
+   "title": "Onde está o acento?",
+   "groups": [
+    {
+     "title": "1. A palavra termina em vogal, n ou s",
+     "items": [
+      {
+       "id": "u1.0",
+       "lv": "A sílaba tónica é a penúltima."
+      },
+      {
+       "id": "u1.1",
+       "es": "casa",
+       "lv": "a casa",
+       "ipa": "KAssa"
+      },
+      {
+       "id": "u1.2",
+       "es": "hablan",
+       "lv": "eles falam",
+       "ipa": "Ablan"
+      },
+      {
+       "id": "u1.3",
+       "es": "libros",
+       "lv": "livros",
+       "ipa": "LIbros"
+      }
+     ]
+    },
+    {
+     "title": "2. A palavra termina noutra consoante",
+     "items": [
+      {
+       "id": "u2.0",
+       "lv": "A sílaba tónica é a última."
+      },
+      {
+       "id": "u2.1",
+       "es": "hablar",
+       "lv": "falar",
+       "ipa": "aBLAR"
+      },
+      {
+       "id": "u2.2",
+       "es": "ciudad",
+       "lv": "a cidade",
+       "ipa": "thiuDAD"
+      },
+      {
+       "id": "u2.3",
+       "es": "papel",
+       "lv": "papel",
+       "ipa": "paPEL"
+      }
+     ]
+    },
+    {
+     "title": "3. Acento gráfico",
+     "items": [
+      {
+       "id": "u3.0",
+       "lv": "Se a palavra não segue as regras 1 e 2, escreve-se o acento (´) sobre a vogal tónica."
+      },
+      {
+       "id": "u3.1",
+       "es": "café",
+       "lv": "café",
+       "ipa": "kaFE"
+      },
+      {
+       "id": "u3.2",
+       "es": "lápiz",
+       "lv": "o lápis",
+       "ipa": "LApith"
+      },
+      {
+       "id": "u3.3",
+       "es": "árbol",
+       "lv": "a árvore",
+       "ipa": "ARbol"
+      },
+      {
+       "id": "u3.4",
+       "es": "canción",
+       "lv": "a canção",
+       "ipa": "kanTHION"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "zime",
+   "title": "O acento gráfico muda o significado",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "z.1",
+       "es": "tú — tu",
+       "lv": "tu — teu"
+      },
+      {
+       "id": "z.2",
+       "es": "él — el",
+       "lv": "ele — artigo (o)"
+      },
+      {
+       "id": "z.3",
+       "es": "sí — si",
+       "lv": "sim — se (condição)"
+      },
+      {
+       "id": "z.4",
+       "es": "sé — se",
+       "lv": "eu sei — se (pronome)"
+      },
+      {
+       "id": "z.5",
+       "es": "qué — que",
+       "lv": "o quê? — que"
+      },
+      {
+       "id": "z.6",
+       "lv": "As palavras interrogativas numa pergunta têm sempre acento gráfico: *¿qué?*, *¿quién?*, *¿dónde?*, *¿cuándo?*, *¿cómo?*, *¿cuánto?*"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "divskani",
+   "title": "Ditongos",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "w.0",
+       "lv": "Se i ou u estão ao lado de a, e ou o, as duas vogais soam numa só sílaba."
+      },
+      {
+       "id": "w.1",
+       "es": "hay",
+       "lv": "há",
+       "ipa": "ai"
+      },
+      {
+       "id": "w.2",
+       "es": "seis",
+       "lv": "seis",
+       "ipa": "seis"
+      },
+      {
+       "id": "w.3",
+       "es": "hoy",
+       "lv": "hoje",
+       "ipa": "oi"
+      },
+      {
+       "id": "w.4",
+       "es": "auto",
+       "lv": "carro",
+       "ipa": "Auto"
+      },
+      {
+       "id": "w.5",
+       "es": "Europa",
+       "lv": "Europa",
+       "ipa": "euROpa"
+      },
+      {
+       "id": "w.6",
+       "es": "viene",
+       "lv": "ele vem",
+       "ipa": "BIEne"
+      },
+      {
+       "id": "w.7",
+       "es": "puerta",
+       "lv": "a porta",
+       "ipa": "PUERta"
+      },
+      {
+       "id": "w.8",
+       "es": "gracias",
+       "lv": "obrigado, obrigada",
+       "ipa": "GRAthias"
+      },
+      {
+       "id": "w.9",
+       "es": "radio",
+       "lv": "rádio",
+       "ipa": "RRAdio"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "atsevisk",
+   "title": "Duas vogais separadas",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "x.0",
+       "lv": "Se há acento gráfico no i ou no u, as duas vogais soam em sílabas separadas."
+      },
+      {
+       "id": "x.1",
+       "es": "día",
+       "lv": "o dia",
+       "ipa": "DIa"
+      },
+      {
+       "id": "x.2",
+       "es": "río",
+       "lv": "o rio",
+       "ipa": "RRIo"
+      },
+      {
+       "id": "x.3",
+       "es": "país",
+       "lv": "o país",
+       "ipa": "paIS"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "lekcijas",
+   "title": "Notas de pronúncia das lições 1 e 2",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "l.1",
+       "lv": "A letra v pronuncia-se como b: *venir* (beNIR)."
+      },
+      {
+       "id": "l.2",
+       "lv": "As letras ll pronunciam-se como o i de «iate»: *ella* (Eya)."
+      },
+      {
+       "id": "l.3",
+       "lv": "As letras qu pronunciam-se como k: *quién* (kien)."
+      },
+      {
+       "id": "l.4",
+       "lv": "A letra j pronuncia-se como h aspirado: *jugar* (huGAR), *trabajar* (trabaHAR)."
+      },
+      {
+       "id": "l.5",
+       "lv": "A letra h não se pronuncia, tal como em português: *hacer* (aTHER)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kopsavilkums",
+   "title": "Resumo",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s.1",
+       "lv": "5 vogais — a, e, i, o, u — sempre breves e claras."
+      },
+      {
+       "id": "s.2",
+       "lv": "Vogal, n ou s no fim → sílaba tónica: a penúltima."
+      },
+      {
+       "id": "s.3",
+       "lv": "Outra consoante no fim → sílaba tónica: a última."
+      },
+      {
+       "id": "s.4",
+       "lv": "Nos outros casos, o acento gráfico mostra a sílaba tónica: *café*, *lápiz*."
+      },
+      {
+       "id": "s.5",
+       "lv": "i e u ao lado de a, e, o → uma sílaba; *día*, *río* → duas sílabas."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

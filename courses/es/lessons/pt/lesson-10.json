@@ -1,0 +1,695 @@
+{
+ "id": "lesson10",
+ "title": "Lição 10",
+ "subtitle": "ser e estar, poder, saúde, idade e profissões",
+ "intro": "Décima lição: ser e estar, poder, formas do imperativo, saúde, idade e profissões.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Diálogos / frases",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo estoy sano.",
+       "lv": "Eu estou saudável."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú estás sano.",
+       "lv": "Tu estás saudável."
+      },
+      {
+       "id": "d.3",
+       "es": "Él está sano.",
+       "lv": "Ele está saudável."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella está sana.",
+       "lv": "Ela está saudável."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño está sano.",
+       "lv": "A criança está saudável."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros estamos sanos.",
+       "lv": "Nós estamos saudáveis."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros estáis sanos.",
+       "lv": "Vocês estão saudáveis."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos están sanos.",
+       "lv": "Eles estão saudáveis."
+      },
+      {
+       "id": "d.9",
+       "es": "Yo puedo trabajar.",
+       "lv": "Eu posso trabalhar."
+      },
+      {
+       "id": "d.10",
+       "es": "Tú puedes trabajar.",
+       "lv": "Tu podes trabalhar."
+      },
+      {
+       "id": "d.11",
+       "es": "Él puede trabajar.",
+       "lv": "Ele pode trabalhar."
+      },
+      {
+       "id": "d.12",
+       "es": "Ella puede trabajar.",
+       "lv": "Ela pode trabalhar."
+      },
+      {
+       "id": "d.13",
+       "es": "El niño puede trabajar.",
+       "lv": "A criança pode trabalhar."
+      },
+      {
+       "id": "d.14",
+       "es": "Nosotros podemos trabajar.",
+       "lv": "Nós podemos trabalhar."
+      },
+      {
+       "id": "d.15",
+       "es": "Vosotros podéis trabajar.",
+       "lv": "Vocês podem trabalhar."
+      },
+      {
+       "id": "d.16",
+       "es": "Ellos pueden trabajar.",
+       "lv": "Eles podem trabalhar."
+      },
+      {
+       "id": "d.17",
+       "es": "Óscar, ¡que estés sano!",
+       "lv": "Óscar, que estejas saudável!"
+      },
+      {
+       "id": "d.18",
+       "es": "Óscar y Pedro, ¡que estéis sanos!",
+       "lv": "Óscar e Pedro, que estejam saudáveis!"
+      },
+      {
+       "id": "d.19",
+       "es": "Señora García, ¡que esté sana!",
+       "lv": "Senhora García, que esteja saudável!"
+      },
+      {
+       "id": "d.20",
+       "es": "Soy un niño.",
+       "lv": "Sou um rapaz."
+      },
+      {
+       "id": "d.21",
+       "es": "Eres una niña.",
+       "lv": "És uma rapariga."
+      },
+      {
+       "id": "d.22",
+       "es": "Él es alumno.",
+       "lv": "Ele é aluno."
+      },
+      {
+       "id": "d.23",
+       "es": "Ella es alumna.",
+       "lv": "Ela é aluna."
+      },
+      {
+       "id": "d.24",
+       "es": "¿Qué es el profesor? El profesor es un hombre.",
+       "lv": "O que é o professor? O professor é um homem."
+      },
+      {
+       "id": "d.25",
+       "es": "¿Quién es un hombre? El profesor es un hombre.",
+       "lv": "Quem é um homem? O professor é um homem."
+      },
+      {
+       "id": "d.26",
+       "es": "¿Qué es la profesora? La profesora es una mujer.",
+       "lv": "O que é a professora? A professora é uma mulher."
+      },
+      {
+       "id": "d.27",
+       "es": "¿Quién es una mujer? La profesora es una mujer.",
+       "lv": "Quem é uma mulher? A professora é uma mulher."
+      },
+      {
+       "id": "d.28",
+       "es": "¿Quién está sano? Yo estoy sano. Nosotros estamos sanos.",
+       "lv": "Quem está saudável? Eu estou saudável. Nós estamos saudáveis."
+      },
+      {
+       "id": "d.29",
+       "es": "¿Está sano el abuelo? No, el abuelo está enfermo. No puede trabajar.",
+       "lv": "O avô está saudável? Não, o avô está doente. Não pode trabalhar."
+      },
+      {
+       "id": "d.30",
+       "es": "La abuela está sana. Puede trabajar.",
+       "lv": "A avó está saudável. Pode trabalhar."
+      },
+      {
+       "id": "d.31",
+       "es": "Luis y Pedro, ¿estáis sanos? Sí, estamos sanos. Podemos estudiar con aplicación.",
+       "lv": "Luis e Pedro, vocês estão saudáveis? Sim, estamos saudáveis. Podemos estudar com afinco."
+      },
+      {
+       "id": "d.32",
+       "es": "Todos los niños están sanos. Pueden estudiar con aplicación.",
+       "lv": "Todas as crianças estão saudáveis. Podem estudar com afinco."
+      },
+      {
+       "id": "d.33",
+       "es": "Adrián, ¿cuántos años tienes? Tengo diez años.",
+       "lv": "Adrián, quantos anos tens? Tenho dez anos."
+      },
+      {
+       "id": "d.34",
+       "es": "¿Cuántos años tiene Ana? Ana tiene ocho años.",
+       "lv": "Quantos anos tem a Ana? A Ana tem oito anos."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Palavras",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "sano",
+       "lv": "saudável",
+       "ipa": "SAno"
+      },
+      {
+       "id": "v.2",
+       "es": "estoy sano",
+       "lv": "eu estou saudável",
+       "ipa": "esTOI SAno"
+      },
+      {
+       "id": "v.3",
+       "es": "estás",
+       "lv": "tu és / tu estás",
+       "ipa": "esTAS"
+      },
+      {
+       "id": "v.4",
+       "es": "estamos",
+       "lv": "nós somos / nós estamos",
+       "ipa": "esTAmos"
+      },
+      {
+       "id": "v.5",
+       "es": "estáis",
+       "lv": "vocês são / vocês estão",
+       "ipa": "esTAIS"
+      },
+      {
+       "id": "v.6",
+       "es": "poder",
+       "lv": "poder",
+       "ipa": "poDER"
+      },
+      {
+       "id": "v.7",
+       "es": "puedo",
+       "lv": "eu posso",
+       "ipa": "PUEdo"
+      },
+      {
+       "id": "v.8",
+       "es": "puedes",
+       "lv": "tu podes",
+       "ipa": "PUEdes"
+      },
+      {
+       "id": "v.9",
+       "es": "puede",
+       "lv": "ele pode",
+       "ipa": "PUEde"
+      },
+      {
+       "id": "v.10",
+       "es": "podemos",
+       "lv": "nós podemos",
+       "ipa": "poDEmos"
+      },
+      {
+       "id": "v.11",
+       "es": "podéis",
+       "lv": "vocês podem",
+       "ipa": "poDEIS"
+      },
+      {
+       "id": "v.12",
+       "es": "pueden",
+       "lv": "eles podem",
+       "ipa": "PUEden"
+      },
+      {
+       "id": "v.13",
+       "es": "¡que estés sano!",
+       "lv": "que estejas saudável!",
+       "ipa": "ke esTES SAno"
+      },
+      {
+       "id": "v.14",
+       "es": "¡que estéis sanos!",
+       "lv": "que estejam saudáveis!",
+       "ipa": "ke esTEIS SAnos"
+      },
+      {
+       "id": "v.15",
+       "es": "¡que esté sano!",
+       "lv": "que esteja saudável! (cortesia)",
+       "ipa": "ke esTE SAno"
+      },
+      {
+       "id": "v.16",
+       "es": "el niño",
+       "lv": "o rapaz; a criança",
+       "ipa": "el NInho"
+      },
+      {
+       "id": "v.17",
+       "es": "el hombre",
+       "lv": "o marido, o homem",
+       "ipa": "el OMbre"
+      },
+      {
+       "id": "v.18",
+       "es": "la mujer",
+       "lv": "a esposa, a mulher",
+       "ipa": "la muHER"
+      },
+      {
+       "id": "v.19",
+       "es": "el abuelo",
+       "lv": "o avô",
+       "ipa": "el aBUElo"
+      },
+      {
+       "id": "v.20",
+       "es": "la abuela",
+       "lv": "a avó",
+       "ipa": "la aBUEla"
+      },
+      {
+       "id": "v.21",
+       "es": "enfermo",
+       "lv": "doente",
+       "ipa": "enFERmo"
+      },
+      {
+       "id": "v.22",
+       "es": "aplicado",
+       "lv": "aplicado, trabalhador",
+       "ipa": "apliKAdo"
+      },
+      {
+       "id": "v.23",
+       "es": "con aplicación",
+       "lv": "com afinco",
+       "ipa": "kon aplikaTHION"
+      },
+      {
+       "id": "v.24",
+       "es": "estudiar",
+       "lv": "aprender, estudar",
+       "ipa": "estuDIAR"
+      },
+      {
+       "id": "v.25",
+       "es": "viejo",
+       "lv": "velho",
+       "ipa": "BIEho"
+      },
+      {
+       "id": "v.26",
+       "es": "el año",
+       "lv": "o ano",
+       "ipa": "el Anho"
+      },
+      {
+       "id": "v.27",
+       "es": "los años",
+       "lv": "os anos",
+       "ipa": "los Anhos"
+      },
+      {
+       "id": "v.28",
+       "es": "¿cuántos años tienes?",
+       "lv": "quantos anos tens?",
+       "ipa": "KUANtos Anhos TIEnes"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronúncia",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Em português, o o final soa muitas vezes como u («todo»). O o espanhol soa sempre como o, também no fim da palavra e nas sílabas átonas: *poder* (poDER), *todo* (TOdo)."
+      },
+      {
+       "id": "i.2",
+       "lv": "As vogais espanholas não se alongam: são todas breves, também na sílaba tónica: *sano* (SAno), *año* (Anho)."
+      },
+      {
+       "id": "i.3",
+       "lv": "O e pronuncia-se sempre médio — nem muito aberto nem muito fechado — e nunca desaparece, ao contrário do que acontece muitas vezes em português: *enfermo* (enFERmo), *mujer* (muHER)."
+      },
+      {
+       "id": "i.4",
+       "lv": "O ditongo ue pronuncia-se numa só sílaba: *puedo* (PUEdo), *abuelo* (aBUElo)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramática",
+   "groups": [
+    {
+     "title": "*ser* e *estar*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Tal como o português, o espanhol tem dois verbos: ser e estar. *ser* — o que alguém é (pessoa, profissão, qualidade permanente): *Soy un niño. Es alumno.* *estar* — como alguém se sente ou onde se encontra: *Estoy sano. El abuelo está enfermo.*"
+      }
+     ]
+    },
+    {
+     "title": "*ser* — presente",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "yo soy",
+       "lv": "eu sou / eu estou"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú eres",
+       "lv": "tu és / tu estás"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella es",
+       "lv": "ele / ela é; ele / ela está"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros somos",
+       "lv": "nós somos / nós estamos"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros sois",
+       "lv": "vocês são / vocês estão"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas son",
+       "lv": "eles / elas são; eles / elas estão"
+      }
+     ],
+     "id": "g-ser"
+    },
+    {
+     "title": "*estar* — presente",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "yo estoy",
+       "lv": "eu sou / eu estou"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú estás",
+       "lv": "tu és / tu estás"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella está",
+       "lv": "ele / ela é; ele / ela está"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros estamos",
+       "lv": "nós somos / nós estamos"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros estáis",
+       "lv": "vocês são / vocês estão"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas están",
+       "lv": "eles / elas são; eles / elas estão"
+      }
+     ],
+     "id": "g-estar"
+    },
+    {
+     "title": "*ser* — imperativo",
+     "items": [
+      {
+       "id": "g4.1",
+       "es": "¡sé!, ¡sed!, ¡sea!",
+       "lv": "sê!, sejam! (a amigos), seja! (cortesia)"
+      },
+      {
+       "id": "g4.2",
+       "lv": "O voto «que estejas saudável!» diz-se em espanhol com *que*, tal como em português: *¡Que estés sano!* Por agora, aprende esta forma como uma frase feita."
+      }
+     ],
+     "id": "g-imp"
+    },
+    {
+     "title": "*poder* — poder",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "*poder* conjuga-se de forma irregular: na sílaba tónica, em vez de o há ue."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo puedo",
+       "lv": "eu posso"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú puedes",
+       "lv": "tu podes"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella puede",
+       "lv": "ele / ela pode"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros podemos",
+       "lv": "nós podemos"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros podéis",
+       "lv": "vocês podem"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas pueden",
+       "lv": "eles / elas podem"
+      }
+     ],
+     "id": "g-poder"
+    },
+    {
+     "title": "Idade",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Tal como em português, a idade diz-se com *tener* — «ter»: *Tengo diez años.* — Tenho dez anos. Vais aprender *tener* por completo na lição 11."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Traduz",
+   "intro": "Diz em espanhol. A resposta aparece depois no cartão.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Estás saudável?",
+       "es": "¿Estás sano?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Sim, estou saudável.",
+       "es": "Sí, estoy sano.",
+       "also": [
+        "Sí, yo estoy sano."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "O Pablo está saudável?",
+       "es": "¿Está sano Pablo?",
+       "also": [
+        "¿Pablo está sano?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Não, o Pablo não está saudável, está doente.",
+       "es": "No, Pablo no está sano, está enfermo."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Ele pode trabalhar?",
+       "es": "¿Puede trabajar?",
+       "also": [
+        "¿Puede él trabajar?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Não, ele não pode trabalhar.",
+       "es": "No, no puede trabajar."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "O avô é velho?",
+       "es": "¿Es viejo el abuelo?",
+       "also": [
+        "¿El abuelo es viejo?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Sim, ele é muito velho.",
+       "es": "Sí, es muy viejo."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "O avô e a avó são muito velhos.",
+       "es": "El abuelo y la abuela son muy viejos."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Quantos anos tem o Adrián?",
+       "es": "¿Cuántos años tiene Adrián?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "O Adrián tem nove anos.",
+       "es": "Adrián tiene nueve años."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Quem és tu?",
+       "es": "¿Quién eres?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Eu sou um homem.",
+       "es": "Soy un hombre."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Ele é professor?",
+       "es": "¿Es profesor?",
+       "also": [
+        "¿Él es profesor?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Não, ele é operário.",
+       "es": "No, es obrero."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "O que é o professor?",
+       "es": "¿Qué es el profesor?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "O professor é um homem.",
+       "es": "El profesor es un hombre."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "O que é a professora?",
+       "es": "¿Qué es la profesora?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "A professora é uma mulher.",
+       "es": "La profesora es una mujer."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Quem pode trabalhar?",
+       "es": "¿Quién puede trabajar?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Todos nós podemos trabalhar.",
+       "es": "Todos podemos trabajar."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
