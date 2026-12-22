@@ -1,0 +1,561 @@
+{
+ "id": "lesson1",
+ "title": "Õppetund 1",
+ "subtitle": "Verbid olevikus, sõnad, grammatika ja tõlkimine",
+ "intro": "Esimene õppetund: verbid olevikus, sõnad, hääldus, grammatika ja tõlkimine.",
+ "sections": [
+  {
+   "key": "verbi",
+   "title": "Verbid olevikus",
+   "intro": "Verbid ja nende pööramine olevikus.",
+   "groups": [
+    {
+     "title": "*venir* — tulema",
+     "items": [
+      {
+       "id": "k1.1",
+       "es": "yo vengo",
+       "lv": "ma tulen"
+      },
+      {
+       "id": "k1.2",
+       "es": "tú vienes",
+       "lv": "sa tuled"
+      },
+      {
+       "id": "k1.3",
+       "es": "él / ella viene",
+       "lv": "ta tuleb"
+      },
+      {
+       "id": "k1.4",
+       "es": "nosotros venimos",
+       "lv": "me tuleme"
+      },
+      {
+       "id": "k1.5",
+       "es": "vosotros venís",
+       "lv": "te tulete"
+      },
+      {
+       "id": "k1.6",
+       "es": "ellos / ellas vienen",
+       "lv": "nad tulevad"
+      }
+     ]
+    },
+    {
+     "title": "*ir* — minema",
+     "items": [
+      {
+       "id": "k2.1",
+       "es": "yo voy",
+       "lv": "ma lähen"
+      },
+      {
+       "id": "k2.2",
+       "es": "tú vas",
+       "lv": "sa lähed"
+      },
+      {
+       "id": "k2.3",
+       "es": "él / ella va",
+       "lv": "ta läheb"
+      },
+      {
+       "id": "k2.4",
+       "es": "nosotros vamos",
+       "lv": "me läheme"
+      },
+      {
+       "id": "k2.5",
+       "es": "vosotros vais",
+       "lv": "te lähete"
+      },
+      {
+       "id": "k2.6",
+       "es": "ellos / ellas van",
+       "lv": "nad lähevad"
+      }
+     ]
+    },
+    {
+     "id": "g-stav",
+     "title": "*estar de pie* — seisma",
+     "items": [
+      {
+       "id": "k3.1",
+       "es": "yo estoy de pie",
+       "lv": "ma seisan"
+      },
+      {
+       "id": "k3.2",
+       "es": "tú estás de pie",
+       "lv": "sa seisad"
+      },
+      {
+       "id": "k3.3",
+       "es": "él / ella está de pie",
+       "lv": "ta seisab"
+      },
+      {
+       "id": "k3.4",
+       "es": "nosotros estamos de pie",
+       "lv": "me seisame"
+      },
+      {
+       "id": "k3.5",
+       "es": "vosotros estáis de pie",
+       "lv": "te seisate"
+      },
+      {
+       "id": "k3.6",
+       "es": "ellos / ellas están de pie",
+       "lv": "nad seisavad"
+      }
+     ]
+    },
+    {
+     "title": "*cantar* — laulma",
+     "items": [
+      {
+       "id": "k4.1",
+       "es": "yo canto",
+       "lv": "ma laulan"
+      },
+      {
+       "id": "k4.2",
+       "es": "tú cantas",
+       "lv": "sa laulad"
+      },
+      {
+       "id": "k4.3",
+       "es": "él / ella canta",
+       "lv": "ta laulab"
+      },
+      {
+       "id": "k4.4",
+       "es": "nosotros cantamos",
+       "lv": "me laulame"
+      },
+      {
+       "id": "k4.5",
+       "es": "vosotros cantáis",
+       "lv": "te laulate"
+      },
+      {
+       "id": "k4.6",
+       "es": "ellos / ellas cantan",
+       "lv": "nad laulavad"
+      }
+     ]
+    },
+    {
+     "title": "Näited",
+     "items": [
+      {
+       "id": "p.1",
+       "es": "¿Estás de pie? Sí, estoy de pie.",
+       "lv": "Kas sa seisad? Jah, ma seisan."
+      },
+      {
+       "id": "p.2",
+       "es": "¿Está Alberto de pie? Sí, está de pie.",
+       "lv": "Kas Alberto seisab? Jah, ta seisab."
+      },
+      {
+       "id": "p.3",
+       "es": "¿Está Marta de pie? Sí, está de pie.",
+       "lv": "Kas Marta seisab? Jah, ta seisab."
+      },
+      {
+       "id": "p.4",
+       "es": "¿Quién viene y canta? Alberto y Marta vienen y cantan.",
+       "lv": "Kes tuleb ja laulab? Alberto ja Marta tulevad ja laulavad."
+      },
+      {
+       "id": "p.5",
+       "es": "¿Vais vosotros? Sí, vamos.",
+       "lv": "Kas te lähete? Jah, me läheme."
+      },
+      {
+       "id": "p.6",
+       "es": "¿Quién está de pie y canta? Alberto y Marta están de pie y cantan.",
+       "lv": "Kes seisab ja laulab? Alberto ja Marta seisavad ja laulavad."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Sõnad",
+   "intro": "Sõnade ligikaudne hääldus on antud sulgudes eesti tähtedega. Suurte tähtedega on kirjutatud rõhuline silp. Pea seda meeles ka järgmistes õppetundides.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "nosotros",
+       "ipa": "noSOtros",
+       "lv": "meie"
+      },
+      {
+       "id": "v.2",
+       "lv": "Hispaania täishäälikud on alati lühikesed ja selged. Täht o sõnas *nosotros* kõlab nagu sõnas „foto”."
+      },
+      {
+       "id": "v.3",
+       "es": "venir",
+       "ipa": "beNIR",
+       "lv": "tulema"
+      },
+      {
+       "id": "v.4",
+       "es": "ir",
+       "ipa": "ir",
+       "lv": "minema"
+      },
+      {
+       "id": "v.5",
+       "es": "estar de pie",
+       "ipa": "esTAR de PJE",
+       "lv": "seisma"
+      },
+      {
+       "id": "v.6",
+       "es": "cantar",
+       "ipa": "kanTAR",
+       "lv": "laulma"
+      },
+      {
+       "id": "v.7",
+       "es": "tú vienes",
+       "ipa": "tu BJEnes",
+       "lv": "sa tuled"
+      },
+      {
+       "id": "v.8",
+       "es": "él viene",
+       "ipa": "el BJEne",
+       "lv": "tema (mees) tuleb"
+      },
+      {
+       "id": "v.9",
+       "es": "ella viene",
+       "ipa": "Eja BJEne",
+       "lv": "tema (naine) tuleb"
+      },
+      {
+       "id": "v.10",
+       "es": "¿quién?",
+       "ipa": "kjen",
+       "lv": "kes?"
+      },
+      {
+       "id": "v.11",
+       "es": "sí",
+       "ipa": "si",
+       "lv": "jah"
+      },
+      {
+       "id": "v.12",
+       "es": "y",
+       "ipa": "i",
+       "lv": "ja"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Hääldus",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Sõnade õige hääldus on õppetundides antud eesti tähtedega."
+      },
+      {
+       "id": "i.2",
+       "lv": "Tähte v hääldatakse samamoodi nagu b: *venir* (beNIR), *vienes* (BJEnes)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Tähed ll kõlavad peaaegu nagu eesti j: *ella* (Eja)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Tähti qu hääldatakse nagu k: *quién* (kjen)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatika",
+   "groups": [
+    {
+     "title": "Infinitiiv",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "See on verbi põhivorm. Hispaania keeles on selle lõpp -ar, -er või -ir."
+      },
+      {
+       "id": "g1.2",
+       "es": "venir, ir, estar, cantar",
+       "lv": "tulema, minema, olema, laulma"
+      }
+     ]
+    },
+    {
+     "title": "Oleviku lõpud",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Võta verbi põhivormilt ära -ar ja lisa lõpp. Näide: *cantar* → *cant* + lõpp."
+      },
+      {
+       "id": "g2.2",
+       "es": "cant + o = canto",
+       "lv": "ma laulan"
+      },
+      {
+       "id": "g2.3",
+       "es": "cant + as = cantas",
+       "lv": "sa laulad"
+      },
+      {
+       "id": "g2.4",
+       "es": "cant + a = canta",
+       "lv": "ta laulab"
+      },
+      {
+       "id": "g2.5",
+       "es": "yo → -o",
+       "lv": ""
+      },
+      {
+       "id": "g2.6",
+       "es": "tú → -as",
+       "lv": ""
+      },
+      {
+       "id": "g2.7",
+       "es": "él / ella → -a",
+       "lv": ""
+      },
+      {
+       "id": "g2.8",
+       "es": "nosotros → -amos",
+       "lv": ""
+      },
+      {
+       "id": "g2.9",
+       "es": "vosotros → -áis",
+       "lv": ""
+      },
+      {
+       "id": "g2.10",
+       "es": "ellos / ellas → -an",
+       "lv": ""
+      },
+      {
+       "id": "g2.11",
+       "lv": "*venir*, *ir* ja *estar* on ebareeglipärased verbid. Õpi nende vormid ära õppetunni alguses olevatest tabelitest."
+      }
+     ]
+    },
+    {
+     "title": "Näited",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "yo canto",
+       "lv": "ma laulan"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú cantas",
+       "lv": "sa laulad"
+      },
+      {
+       "id": "g3.3",
+       "es": "él canta",
+       "lv": "ta laulab"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros cantamos",
+       "lv": "me laulame"
+      }
+     ]
+    },
+    {
+     "title": "Küsilaused",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Hispaania küsilauses on verb sageli esikohal. Küsimust näitavad ka intonatsioon ja märgid: ¿ küsimuse alguses ja ? lõpus."
+      },
+      {
+       "id": "g4.2",
+       "es": "Tú vienes. ¿Vienes tú?",
+       "lv": "Sa tuled. Kas sa tuled?"
+      },
+      {
+       "id": "g4.3",
+       "es": "él canta — ¿canta él?",
+       "lv": "ta laulab — kas ta laulab?"
+      }
+     ]
+    },
+    {
+     "title": "Asesõna jääb sageli ära",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Verbi lõpp juba näitab, kes midagi teeb, seetõttu jäetakse *yo*, *tú*, *nosotros* jt sageli ära."
+      },
+      {
+       "id": "g5.2",
+       "es": "¿Vienes? Sí, vengo.",
+       "lv": "Kas sa tuled? Jah, ma tulen."
+      }
+     ]
+    },
+    {
+     "title": "Isikute erinevus",
+     "items": [
+      {
+       "id": "g6.1",
+       "es": "él viene",
+       "lv": "tema (mees) tuleb"
+      },
+      {
+       "id": "g6.2",
+       "es": "ella viene",
+       "lv": "tema (naine) tuleb"
+      },
+      {
+       "id": "g6.3",
+       "es": "ellos vienen",
+       "lv": "nad tulevad (mehed või mehed ja naised koos)"
+      },
+      {
+       "id": "g6.4",
+       "es": "ellas vienen",
+       "lv": "nad tulevad (ainult naised)"
+      },
+      {
+       "id": "g6.5",
+       "lv": "*vosotros* öeldakse mitmele inimesele, kellega räägitakse: *vosotros venís* — te tulete. Kui kõik on naised: *vosotras*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Tõlgi",
+   "intro": "Ütle hispaania keeles. Seejärel näed kaardil vastust.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kas sa tuled?",
+       "es": "¿Vienes?",
+       "also": [
+        "¿Vienes tú?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Jah, ma tulen.",
+       "es": "Sí, vengo.",
+       "also": [
+        "Sí, yo vengo."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kes laulab?",
+       "es": "¿Quién canta?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Marta laulab.",
+       "es": "Marta canta."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Kas nad lähevad?",
+       "es": "¿Van ellos?",
+       "also": [
+        "¿Van?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Jah, nad lähevad.",
+       "es": "Sí, ellos van.",
+       "also": [
+        "Sí, van."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Kas ta seisab?",
+       "es": "¿Está él de pie?",
+       "also": [
+        "¿Está de pie?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Jah, ta seisab.",
+       "es": "Sí, él está de pie.",
+       "also": [
+        "Sí, está de pie."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Me läheme.",
+       "es": "Nosotros vamos."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Kas te lähete?",
+       "es": "¿Vais vosotros?",
+       "also": [
+        "¿Vais?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Alberto ja Marta tulevad ja lähevad.",
+       "es": "Alberto y Marta vienen y van."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,247 @@
+{
+ "id": "pageSentences",
+ "title": "Lauseehitus",
+ "subtitle": "¿ ? ¡ !, küsimus, no",
+ "intro": "Hispaania küsimust näitavad küsimärgid ja intonatsioon. Verb on sageli eespool, aga sõnajärg võib jääda ka samaks nagu väitlauses.",
+ "sections": [
+  {
+   "key": "zimes",
+   "title": "Märgid ¿ ? ja ¡ !",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "z.1",
+       "lv": "Hispaania keeles kirjutatakse küsimärk ja hüüumärk ka lause algusse — tagurpidi: *¿Vienes?* *¡Ven!*"
+      },
+      {
+       "id": "z.2",
+       "es": "¿Vienes?",
+       "lv": "Kas sa tuled?"
+      },
+      {
+       "id": "z.3",
+       "es": "¡Canta!",
+       "lv": "Laula!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautajums",
+   "title": "Küsimus",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "j.0",
+       "lv": "Küsimuses võib sõnajärg jääda samaks või astub verb ettepoole. Sõna „kas” ei ole hispaania keeles vaja."
+      },
+      {
+       "id": "j.1",
+       "es": "Tú vienes.",
+       "lv": "Sa tuled."
+      },
+      {
+       "id": "j.2",
+       "es": "¿Vienes tú?",
+       "lv": "Kas sa tuled?"
+      },
+      {
+       "id": "j.3",
+       "es": "¿Tú vienes?",
+       "lv": "Kas sa tuled?"
+      },
+      {
+       "id": "j.4",
+       "es": "Él canta.",
+       "lv": "Ta laulab."
+      },
+      {
+       "id": "j.5",
+       "es": "¿Canta él?",
+       "lv": "Kas ta laulab?"
+      },
+      {
+       "id": "j.6",
+       "es": "¿Estás de pie? Sí, estoy de pie.",
+       "lv": "Kas sa seisad? Jah, ma seisan."
+      },
+      {
+       "id": "j.7",
+       "es": "¿Vais vosotros? Sí, vamos.",
+       "lv": "Kas te lähete? Jah, me läheme."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izlaiz",
+   "title": "Asesõna jäetakse sageli ära",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.0",
+       "lv": "Verbi lõpp juba näitab, kes teeb, seetõttu jäetakse *yo*, *tú*, *él* … sageli ära. Neid kasutatakse siis, kui on vaja rõhutada või selgemalt öelda."
+      },
+      {
+       "id": "i.1",
+       "es": "Canto.",
+       "lv": "Ma laulan."
+      },
+      {
+       "id": "i.2",
+       "es": "¿Vienes?",
+       "lv": "Kas sa tuled?"
+      },
+      {
+       "id": "i.3",
+       "es": "Él canta, pero ella trabaja.",
+       "lv": "Tema (mees) laulab, aga tema (naine) töötab."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautvardi",
+   "title": "Küsimused küsisõnaga",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "q.0",
+       "lv": "Kui küsimus algab küsisõnaga (*¿qué?*, *¿quién?* …), on verb kohe selle järel. Küsisõnal on alati rõhumärk."
+      },
+      {
+       "id": "q.1",
+       "es": "¿Qué haces?",
+       "lv": "Mida sa teed?"
+      },
+      {
+       "id": "q.2",
+       "es": "¿Qué hace él?",
+       "lv": "Mida ta teeb?"
+      },
+      {
+       "id": "q.3",
+       "es": "¿Qué hace ella?",
+       "lv": "Mida ta teeb?"
+      },
+      {
+       "id": "q.4",
+       "es": "¿Qué hacen ellos?",
+       "lv": "Mida nad teevad?"
+      },
+      {
+       "id": "q.5",
+       "es": "¿Quién canta?",
+       "lv": "Kes laulab?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "noliegums",
+   "title": "Eitus sõnaga *no*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.0",
+       "lv": "*no* on verbi ees (saksa *nicht* on selle järel)."
+      },
+      {
+       "id": "n.1",
+       "es": "No juego.",
+       "lv": "Ma ei mängi."
+      },
+      {
+       "id": "n.2",
+       "es": "Pablo no pregunta.",
+       "lv": "Pablo ei küsi."
+      },
+      {
+       "id": "n.3",
+       "es": "No viene.",
+       "lv": "Ta ei tule."
+      },
+      {
+       "id": "n.4",
+       "es": "No cantan.",
+       "lv": "Nad ei laula."
+      },
+      {
+       "id": "n.5",
+       "lv": "Vastuses on mõlemad „ei”-d hispaania keeles *no*, seetõttu on sageli kaks *no*-d: *¿Juegas? No, no juego.* — Kas sa mängid? Ei, ma ei mängi."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "2. õppetunni laused",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "es": "¿Juegas? No, no juego, trabajo.",
+       "lv": "Kas sa mängid? Ei, ma ei mängi, ma töötan."
+      },
+      {
+       "id": "t.2",
+       "es": "Pablo no pregunta, trabaja.",
+       "lv": "Pablo ei küsi, ta töötab."
+      },
+      {
+       "id": "t.3",
+       "es": "¿Trabajas? No, no trabajo, canto.",
+       "lv": "Kas sa töötad? Ei, ma ei tööta, ma laulan."
+      },
+      {
+       "id": "t.4",
+       "es": "¿Qué hace Pablo? Juega.",
+       "lv": "Mida Pablo teeb? Ta mängib."
+      },
+      {
+       "id": "t.5",
+       "es": "¿Qué hace María? Canta.",
+       "lv": "Mida María teeb? Ta laulab."
+      },
+      {
+       "id": "t.6",
+       "es": "Pablo juega, pero María canta.",
+       "lv": "Pablo mängib, aga María laulab."
+      },
+      {
+       "id": "t.7",
+       "es": "¿Cantáis? No, no cantamos, trabajamos.",
+       "lv": "Kas te laulate? Ei, me ei laula, me töötame."
+      },
+      {
+       "id": "t.8",
+       "es": "¿Qué hacen Pablo y María? Preguntan. No responden.",
+       "lv": "Mida Pablo ja María teevad? Nad küsivad. Nad ei vasta."
+      },
+      {
+       "id": "t.9",
+       "es": "¿Quién trabaja? Nosotros trabajamos. Hacemos cuentas y dibujamos.",
+       "lv": "Kes töötab? Meie töötame. Me arvutame ja joonistame."
+      },
+      {
+       "id": "t.10",
+       "es": "Vienen, preguntan, responden, trabajan, juegan, cantan, van.",
+       "lv": "Nad tulevad, küsivad, vastavad, töötavad, mängivad, laulavad ja lähevad."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

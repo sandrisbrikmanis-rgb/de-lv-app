@@ -1,0 +1,549 @@
+{
+ "id": "lesson14",
+ "title": "Õppetund 14",
+ "subtitle": "tener que, querer, gustar",
+ "intro": "Neljateistkümnes õppetund: tener que (pidama, vaja olema), querer (tahtma) ja gustar (meeldima, maitsma).",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekst / Lugemine",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo tengo que estudiar porque quiero avanzar.",
+       "lv": "Ma pean õppima, sest ma tahan edasi jõuda."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú tienes que estudiar porque quieres avanzar.",
+       "lv": "Sa pead õppima, sest sa tahad edasi jõuda."
+      },
+      {
+       "id": "d.3",
+       "es": "Él tiene que estudiar porque quiere avanzar.",
+       "lv": "Tema (mees) peab õppima, sest ta tahab edasi jõuda."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella tiene que estudiar porque quiere avanzar.",
+       "lv": "Tema (naine) peab õppima, sest ta tahab edasi jõuda."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño tiene que estudiar porque quiere avanzar.",
+       "lv": "Laps peab õppima, sest ta tahab edasi jõuda."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros tenemos que estudiar porque queremos avanzar.",
+       "lv": "Me peame õppima, sest me tahame edasi jõuda."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros tenéis que estudiar porque queréis avanzar.",
+       "lv": "Te peate õppima, sest te tahate edasi jõuda."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos tienen que estudiar porque quieren avanzar.",
+       "lv": "Nad peavad õppima, sest nad tahavad edasi jõuda."
+      },
+      {
+       "id": "d.9",
+       "es": "Yo no quiero comer la sopa porque no me gusta.",
+       "lv": "Ma ei taha suppi süüa, sest see ei maitse mulle."
+      },
+      {
+       "id": "d.10",
+       "es": "Tú no quieres comer la sopa porque no te gusta.",
+       "lv": "Sa ei taha suppi süüa, sest see ei maitse sulle."
+      },
+      {
+       "id": "d.11",
+       "es": "Él no quiere comer la sopa porque no le gusta.",
+       "lv": "Tema (mees) ei taha suppi süüa, sest see ei maitse talle."
+      },
+      {
+       "id": "d.12",
+       "es": "Ella no quiere comer la sopa porque no le gusta.",
+       "lv": "Tema (naine) ei taha suppi süüa, sest see ei maitse talle."
+      },
+      {
+       "id": "d.13",
+       "es": "El niño no quiere comer la sopa porque no le gusta.",
+       "lv": "Laps ei taha suppi süüa, sest see ei maitse talle."
+      },
+      {
+       "id": "d.14",
+       "es": "Nosotros no queremos comer la sopa porque no nos gusta.",
+       "lv": "Me ei taha suppi süüa, sest see ei maitse meile."
+      },
+      {
+       "id": "d.15",
+       "es": "Vosotros no queréis comer la sopa porque no os gusta.",
+       "lv": "Te ei taha suppi süüa, sest see ei maitse teile."
+      },
+      {
+       "id": "d.16",
+       "es": "Ellos no quieren comer la sopa porque no les gusta.",
+       "lv": "Nad ei taha suppi süüa, sest see ei maitse neile."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Sõnad",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "tener que",
+       "lv": "pidama, vaja olema",
+       "ipa": "teNER ke"
+      },
+      {
+       "id": "v.2",
+       "es": "yo tengo que",
+       "lv": "ma pean, mul on vaja"
+      },
+      {
+       "id": "v.3",
+       "es": "tú tienes que",
+       "lv": "sa pead, sul on vaja"
+      },
+      {
+       "id": "v.4",
+       "es": "él tiene que",
+       "lv": "tema (mees) peab, tal on vaja"
+      },
+      {
+       "id": "v.5",
+       "es": "ella tiene que",
+       "lv": "tema (naine) peab, tal on vaja"
+      },
+      {
+       "id": "v.6",
+       "es": "nosotros tenemos que",
+       "lv": "me peame, meil on vaja"
+      },
+      {
+       "id": "v.7",
+       "es": "vosotros tenéis que",
+       "lv": "te peate, teil on vaja"
+      },
+      {
+       "id": "v.8",
+       "es": "ellos tienen que",
+       "lv": "nad peavad, neil on vaja"
+      },
+      {
+       "id": "v.9",
+       "es": "estudiar",
+       "lv": "õppima",
+       "ipa": "estuDJAR"
+      },
+      {
+       "id": "v.10",
+       "es": "avanzar",
+       "lv": "edasi jõudma",
+       "ipa": "abanTHAR"
+      },
+      {
+       "id": "v.11",
+       "es": "querer",
+       "lv": "tahtma",
+       "ipa": "keRER"
+      },
+      {
+       "id": "v.12",
+       "es": "yo quiero",
+       "lv": "ma tahan"
+      },
+      {
+       "id": "v.13",
+       "es": "tú quieres",
+       "lv": "sa tahad"
+      },
+      {
+       "id": "v.14",
+       "es": "él quiere",
+       "lv": "tema (mees) tahab"
+      },
+      {
+       "id": "v.15",
+       "es": "ella quiere",
+       "lv": "tema (naine) tahab"
+      },
+      {
+       "id": "v.16",
+       "es": "nosotros queremos",
+       "lv": "me tahame"
+      },
+      {
+       "id": "v.17",
+       "es": "vosotros queréis",
+       "lv": "te tahate"
+      },
+      {
+       "id": "v.18",
+       "es": "ellos quieren",
+       "lv": "nad tahavad"
+      },
+      {
+       "id": "v.19",
+       "es": "gustar",
+       "lv": "meeldima, maitsma",
+       "ipa": "gusTAR"
+      },
+      {
+       "id": "v.20",
+       "es": "me gusta",
+       "lv": "mulle meeldib, mulle maitseb",
+       "ipa": "me GUSta"
+      },
+      {
+       "id": "v.21",
+       "es": "no me gusta",
+       "lv": "mulle ei meeldi, mulle ei maitse",
+       "ipa": "no me GUSta"
+      },
+      {
+       "id": "v.22",
+       "es": "la sopa",
+       "lv": "supp",
+       "ipa": "la SOpa"
+      },
+      {
+       "id": "v.23",
+       "es": "comer",
+       "lv": "sööma",
+       "ipa": "koMER"
+      },
+      {
+       "id": "v.24",
+       "es": "me",
+       "lv": "mulle",
+       "ipa": "me"
+      },
+      {
+       "id": "v.25",
+       "es": "te",
+       "lv": "sulle",
+       "ipa": "te"
+      },
+      {
+       "id": "v.26",
+       "es": "le",
+       "lv": "talle",
+       "ipa": "le"
+      },
+      {
+       "id": "v.27",
+       "es": "nos",
+       "lv": "meile",
+       "ipa": "nos"
+      },
+      {
+       "id": "v.28",
+       "es": "os",
+       "lv": "teile",
+       "ipa": "os"
+      },
+      {
+       "id": "v.29",
+       "es": "les",
+       "lv": "neile",
+       "ipa": "les"
+      },
+      {
+       "id": "v.30",
+       "es": "porque",
+       "lv": "sest",
+       "ipa": "PORke"
+      },
+      {
+       "id": "v.31",
+       "es": "hoy",
+       "lv": "täna",
+       "ipa": "oi"
+      },
+      {
+       "id": "v.32",
+       "es": "comprar",
+       "lv": "ostma",
+       "ipa": "komPRAR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatika",
+   "groups": [
+    {
+     "title": "*tener que* — pidama",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "*tener que* + verbi põhivorm tähendab „pidama”, „vaja olema”. Eesti „ma pean õppima”, „sa pead kirjutama” on hispaania keeles: *tengo que estudiar*, *tienes que escribir*."
+      },
+      {
+       "id": "g1.1",
+       "es": "yo tengo que estudiar",
+       "lv": "ma pean õppima"
+      },
+      {
+       "id": "g1.2",
+       "es": "tú tienes que estudiar",
+       "lv": "sa pead õppima"
+      },
+      {
+       "id": "g1.3",
+       "es": "él / ella tiene que estudiar",
+       "lv": "ta peab õppima"
+      },
+      {
+       "id": "g1.4",
+       "es": "nosotros tenemos que estudiar",
+       "lv": "me peame õppima"
+      },
+      {
+       "id": "g1.5",
+       "es": "vosotros tenéis que estudiar",
+       "lv": "te peate õppima"
+      },
+      {
+       "id": "g1.6",
+       "es": "ellos / ellas tienen que estudiar",
+       "lv": "nad peavad õppima"
+      }
+     ],
+     "id": "g-tq"
+    },
+    {
+     "title": "*querer* — tahtma",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Rõhulises silbis on e asemel ie, nii nagu verbis *cerrar*."
+      },
+      {
+       "id": "g2.1",
+       "es": "yo quiero",
+       "lv": "ma tahan"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú quieres",
+       "lv": "sa tahad"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella quiere",
+       "lv": "ta tahab"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros queremos",
+       "lv": "me tahame"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros queréis",
+       "lv": "te tahate"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas quieren",
+       "lv": "nad tahavad"
+      }
+     ],
+     "id": "g-querer"
+    },
+    {
+     "title": "*gustar* — meeldima, maitsma",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Verbi *gustar* kasutatakse samamoodi nagu eesti „meeldima”, „maitsma”: see, kellele meeldib, on *me, te, le, nos, os, les* (mulle, sulle, talle ...), ja see, mis meeldib, on lause alus."
+      },
+      {
+       "id": "g3.2",
+       "es": "Me gusta la sopa.",
+       "lv": "Supp maitseb mulle."
+      },
+      {
+       "id": "g3.3",
+       "es": "No le gusta la sopa.",
+       "lv": "Supp ei maitse talle."
+      },
+      {
+       "id": "g3.4",
+       "es": "Nos gustan las flores.",
+       "lv": "Meile meeldivad lilled."
+      },
+      {
+       "id": "g3.5",
+       "lv": "Kui see, mis meeldib, on mitmuses, öeldakse *gustan*."
+      }
+     ],
+     "id": "g-gustar"
+    },
+    {
+     "title": "Tähtis",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Eesti keeles öeldakse „ma pean õppima”, „sa pead kirjutama”, „ta peab tulema”. Hispaania keeles kasutatakse sellistes lausetes väljendit *tener que*."
+      },
+      {
+       "id": "g4.2",
+       "es": "Tengo que estudiar.",
+       "lv": "Ma pean õppima."
+      },
+      {
+       "id": "g4.3",
+       "es": "Tienes que escribir la carta.",
+       "lv": "Sa pead kirja kirjutama."
+      },
+      {
+       "id": "g4.4",
+       "es": "Tiene que venir hoy.",
+       "lv": "Ta peab täna tulema."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Hääldus",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Tähti qu hääldatakse nagu k: *querer* (keRER), *quiero* (KJEro)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Täht g kõlab a, o ja u ees nagu heliline g: *gusta* (GUSta)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Tähte z hääldatakse Hispaanias nagu th: *avanzar* (abanTHAR)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Tähte h ei hääldata ja oy kõlab nagu oi: *hoy* (oi)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Tõlgi",
+   "intro": "Ütle hispaania keeles. Seejärel näed kaardil vastust.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kes tahab usinalt õppida?",
+       "es": "¿Quién quiere estudiar con aplicación?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Kõik õpilased tahavad usinalt õppida.",
+       "es": "Todos los alumnos quieren estudiar con aplicación."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kes peab täna tulema?",
+       "es": "¿Quién tiene que venir hoy?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Mina pean täna tulema.",
+       "es": "Tengo que venir hoy.",
+       "also": [
+        "Hoy tengo que venir."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Sa pead kirja kirjutama.",
+       "es": "Tienes que escribir la carta."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Kes peab usinalt õppima?",
+       "es": "¿Quién tiene que estudiar con aplicación?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Õpilased peavad usinalt õppima.",
+       "es": "Los alumnos tienen que estudiar con aplicación."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Ma ei taha suppi süüa, sest see ei maitse mulle.",
+       "es": "No quiero comer la sopa porque no me gusta."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Kes tahab suppi süüa?",
+       "es": "¿Quién quiere comer la sopa?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Isabel tahab suppi süüa.",
+       "es": "Isabel quiere comer la sopa."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kes peab raamatut lugema?",
+       "es": "¿Quién tiene que leer el libro?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Vend peab raamatut lugema.",
+       "es": "El hermano tiene que leer el libro."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Ma ei taha laulda.",
+       "es": "No quiero cantar."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Isa peab ühe laua ostma.",
+       "es": "El padre tiene que comprar una mesa."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

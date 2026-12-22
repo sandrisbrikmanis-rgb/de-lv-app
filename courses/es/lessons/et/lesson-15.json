@@ -1,0 +1,750 @@
+{
+ "id": "lesson15",
+ "title": "Õppetund 15",
+ "subtitle": "deber, poder, comer, puuviljad",
+ "intro": "Viieteistkümnes õppetund: deber (pidama, kohustus), poder (tohtima), comer (sööma) ja puuviljade nimetused.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekst / Lugemine",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo no debo coger el cuchillo porque no puedo pelar la manzana.",
+       "lv": "Ma ei peaks nuga võtma, sest ma ei tohi õuna koorida."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú no debes coger el cuchillo porque no puedes pelar la manzana.",
+       "lv": "Sa ei peaks nuga võtma, sest sa ei tohi õuna koorida."
+      },
+      {
+       "id": "d.3",
+       "es": "Él no debe coger el cuchillo porque no puede pelar la manzana.",
+       "lv": "Tema (mees) ei peaks nuga võtma, sest ta ei tohi õuna koorida."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella no debe coger el cuchillo porque no puede pelar la manzana.",
+       "lv": "Tema (naine) ei peaks nuga võtma, sest ta ei tohi õuna koorida."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño no debe coger el cuchillo porque no puede pelar la manzana.",
+       "lv": "Laps ei peaks nuga võtma, sest ta ei tohi õuna koorida."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros no debemos coger el cuchillo porque no podemos pelar la manzana.",
+       "lv": "Me ei peaks nuga võtma, sest me ei tohi õuna koorida."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros no debéis coger el cuchillo porque no podéis pelar la manzana.",
+       "lv": "Te ei peaks nuga võtma, sest te ei tohi õuna koorida."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos no deben coger el cuchillo porque no pueden pelar la manzana.",
+       "lv": "Nad ei peaks nuga võtma, sest nad ei tohi õuna koorida."
+      },
+      {
+       "id": "d.9",
+       "es": "Federico, ¿ves las manzanas allí?",
+       "lv": "Federico, kas sa näed seal õunu?"
+      },
+      {
+       "id": "d.10",
+       "es": "¿Puedo coger un cuchillo?",
+       "lv": "Kas ma tohin noa võtta?"
+      },
+      {
+       "id": "d.11",
+       "es": "Sí, ¡coge un cuchillo!",
+       "lv": "Jah, võta nuga!"
+      },
+      {
+       "id": "d.12",
+       "es": "¿Qué hace el niño?",
+       "lv": "Mida poiss teeb?"
+      },
+      {
+       "id": "d.13",
+       "es": "Coge un cuchillo.",
+       "lv": "Ta võtab noa."
+      },
+      {
+       "id": "d.14",
+       "es": "¿Puede Luis pelar una manzana?",
+       "lv": "Kas Luis tohib õuna ära koorida?"
+      },
+      {
+       "id": "d.15",
+       "es": "Sí, puede pelar una manzana.",
+       "lv": "Jah, ta tohib õuna ära koorida."
+      },
+      {
+       "id": "d.16",
+       "es": "¿Pueden Carmen y Roberto también pelar una manzana y partirla por la mitad?",
+       "lv": "Kas Carmen ja Roberto tohivad ka õuna ära koorida ja selle pooleks lõigata?"
+      },
+      {
+       "id": "d.17",
+       "es": "Sí, pueden pelar la manzana y partirla por la mitad.",
+       "lv": "Jah, nad tohivad õuna ära koorida ja selle pooleks lõigata."
+      },
+      {
+       "id": "d.18",
+       "es": "¿Qué les gusta comer a los niños?",
+       "lv": "Mida lapsed meelsasti söövad?"
+      },
+      {
+       "id": "d.19",
+       "es": "A los niños les gusta comer manzanas, peras, ciruelas y cerezas.",
+       "lv": "Lapsed söövad meelsasti õunu, pirne, ploome ja kirsse."
+      },
+      {
+       "id": "d.20",
+       "es": "¡Come la manzana!",
+       "lv": "Söö õun ära!"
+      },
+      {
+       "id": "d.21",
+       "es": "¿Qué hace Lucía?",
+       "lv": "Mida Lucía teeb?"
+      },
+      {
+       "id": "d.22",
+       "es": "Come la manzana.",
+       "lv": "Ta sööb õuna."
+      },
+      {
+       "id": "d.23",
+       "es": "Señora García, ¡coma usted también una manzana!",
+       "lv": "Proua García, sööge Teie ka õuna!"
+      },
+      {
+       "id": "d.24",
+       "es": "Mamá, ¿podemos comer estas peras?",
+       "lv": "Emme, kas me tohime neid pirne süüa?"
+      },
+      {
+       "id": "d.25",
+       "es": "No, niños, no debéis comer estas peras; no están maduras, están verdes.",
+       "lv": "Ei, lapsed, te ei peaks neid pirne sööma; need ei ole küpsed, need on toored."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Sõnad",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "deber",
+       "lv": "pidama, kohustatud olema",
+       "ipa": "deBER"
+      },
+      {
+       "id": "v.2",
+       "es": "yo debo",
+       "lv": "ma pean, mul on vaja"
+      },
+      {
+       "id": "v.3",
+       "es": "tú debes",
+       "lv": "sa pead, sul on vaja"
+      },
+      {
+       "id": "v.4",
+       "es": "él debe",
+       "lv": "tema (mees) peab, tal on vaja"
+      },
+      {
+       "id": "v.5",
+       "es": "ella debe",
+       "lv": "tema (naine) peab, tal on vaja"
+      },
+      {
+       "id": "v.6",
+       "es": "nosotros debemos",
+       "lv": "me peame, meil on vaja"
+      },
+      {
+       "id": "v.7",
+       "es": "vosotros debéis",
+       "lv": "te peate, teil on vaja"
+      },
+      {
+       "id": "v.8",
+       "es": "ellos deben",
+       "lv": "nad peavad"
+      },
+      {
+       "id": "v.9",
+       "es": "poder",
+       "lv": "tohtima (ka: saama, võima)",
+       "ipa": "poDER"
+      },
+      {
+       "id": "v.10",
+       "es": "yo puedo",
+       "lv": "ma tohin"
+      },
+      {
+       "id": "v.11",
+       "es": "tú puedes",
+       "lv": "sa tohid"
+      },
+      {
+       "id": "v.12",
+       "es": "él puede",
+       "lv": "ta tohib"
+      },
+      {
+       "id": "v.13",
+       "es": "ella puede",
+       "lv": "tema (naine) tohib"
+      },
+      {
+       "id": "v.14",
+       "es": "nosotros podemos",
+       "lv": "me tohime"
+      },
+      {
+       "id": "v.15",
+       "es": "vosotros podéis",
+       "lv": "te tohite"
+      },
+      {
+       "id": "v.16",
+       "es": "ellos pueden",
+       "lv": "nad tohivad"
+      },
+      {
+       "id": "v.17",
+       "es": "no",
+       "lv": "mitte, ei",
+       "ipa": "no"
+      },
+      {
+       "id": "v.18",
+       "es": "el cuchillo",
+       "lv": "nuga",
+       "ipa": "el kuTŠIjo"
+      },
+      {
+       "id": "v.19",
+       "es": "la manzana",
+       "lv": "õun",
+       "ipa": "la manTHAna"
+      },
+      {
+       "id": "v.20",
+       "es": "las manzanas",
+       "lv": "õunad",
+       "ipa": "las manTHAnas"
+      },
+      {
+       "id": "v.21",
+       "es": "pelar",
+       "lv": "koorima",
+       "ipa": "peLAR"
+      },
+      {
+       "id": "v.22",
+       "es": "partir por la mitad",
+       "lv": "pooleks lõikama",
+       "ipa": "parTIR por la miTAD"
+      },
+      {
+       "id": "v.23",
+       "es": "la pera",
+       "lv": "pirn",
+       "ipa": "la PEra"
+      },
+      {
+       "id": "v.24",
+       "es": "las peras",
+       "lv": "pirnid",
+       "ipa": "las PEras"
+      },
+      {
+       "id": "v.25",
+       "es": "la ciruela",
+       "lv": "ploom",
+       "ipa": "la thiRUEla"
+      },
+      {
+       "id": "v.26",
+       "es": "las ciruelas",
+       "lv": "ploomid",
+       "ipa": "las thiRUElas"
+      },
+      {
+       "id": "v.27",
+       "es": "la cereza",
+       "lv": "kirss",
+       "ipa": "la theREtha"
+      },
+      {
+       "id": "v.28",
+       "es": "las cerezas",
+       "lv": "kirsid",
+       "ipa": "las theREthas"
+      },
+      {
+       "id": "v.29",
+       "es": "me gusta comer",
+       "lv": "ma söön meelsasti",
+       "ipa": "me GUSta koMER"
+      },
+      {
+       "id": "v.30",
+       "es": "maduro, madura",
+       "lv": "küps, valminud",
+       "ipa": "maDUro, maDUra"
+      },
+      {
+       "id": "v.31",
+       "es": "verde",
+       "lv": "toores, valmimata (ka: roheline)",
+       "ipa": "BERde"
+      },
+      {
+       "id": "v.32",
+       "es": "coger",
+       "lv": "võtma",
+       "ipa": "koHER"
+      },
+      {
+       "id": "v.33",
+       "es": "yo cojo",
+       "lv": "ma võtan",
+       "ipa": "jo KOho"
+      },
+      {
+       "id": "v.34",
+       "es": "tú coges",
+       "lv": "sa võtad",
+       "ipa": "tu KOhes"
+      },
+      {
+       "id": "v.35",
+       "es": "él coge",
+       "lv": "ta võtab",
+       "ipa": "el KOhe"
+      },
+      {
+       "id": "v.36",
+       "es": "comer",
+       "lv": "sööma",
+       "ipa": "koMER"
+      },
+      {
+       "id": "v.37",
+       "es": "yo como",
+       "lv": "ma söön"
+      },
+      {
+       "id": "v.38",
+       "es": "tú comes",
+       "lv": "sa sööd"
+      },
+      {
+       "id": "v.39",
+       "es": "él come",
+       "lv": "ta sööb"
+      },
+      {
+       "id": "v.40",
+       "es": "nosotros comemos",
+       "lv": "me sööme"
+      },
+      {
+       "id": "v.41",
+       "es": "vosotros coméis",
+       "lv": "te sööte"
+      },
+      {
+       "id": "v.42",
+       "es": "ellos comen",
+       "lv": "nad söövad"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatika",
+   "groups": [
+    {
+     "title": "*deber* — pidama (kohustus)",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "*deber* + verbi põhivorm tähendab „pidama” kohustuse mõttes: nii tuleb teha, sest nii on kombeks või sest keegi teine käsib."
+      }
+     ],
+     "id": "g-deber"
+    },
+    {
+     "title": "Võrdlus",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "tener que",
+       "lv": "pidama vajaduse tõttu"
+      },
+      {
+       "id": "g2.2",
+       "es": "deber",
+       "lv": "pidama (kohustuse mõttes)"
+      },
+      {
+       "id": "g2.3",
+       "es": "Tengo que estudiar.",
+       "lv": "Ma pean õppima, sest see on vajalik."
+      },
+      {
+       "id": "g2.4",
+       "es": "Debo estudiar.",
+       "lv": "Ma pean õppima, sest see on minu kohus."
+      }
+     ],
+     "id": "g-salid"
+    },
+    {
+     "title": "Verbi *deber* vormid",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "*deber* on reeglipärane -er-lõpuline verb, nii nagu *comer*."
+      },
+      {
+       "id": "g3.1",
+       "es": "yo debo",
+       "lv": "ma pean"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú debes",
+       "lv": "sa pead"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella debe",
+       "lv": "ta peab"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros debemos",
+       "lv": "me peame"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros debéis",
+       "lv": "te peate"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas deben",
+       "lv": "nad peavad"
+      }
+     ],
+     "id": "g-deberf"
+    },
+    {
+     "title": "*poder* — tohtima",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "*poder* on tuttav juba 10. õppetunnist tähenduses „saama, võima”. Hispaania keeles tähendab sama sõna ka „tohtima”: *¿Puedo comer?* — Kas ma tohin süüa? Rõhulises silbis on o asemel ue, aga vormides *nosotros* ja *vosotros* jääb o."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo puedo",
+       "lv": "ma tohin"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú puedes",
+       "lv": "sa tohid"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella puede",
+       "lv": "ta tohib"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros podemos",
+       "lv": "me tohime"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros podéis",
+       "lv": "te tohite"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas pueden",
+       "lv": "nad tohivad"
+      }
+     ],
+     "id": "g-poder"
+    },
+    {
+     "title": "*comer* — sööma",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "*comer* pöördub nii."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo como",
+       "lv": "ma söön"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú comes",
+       "lv": "sa sööd"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella come",
+       "lv": "ta sööb"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros comemos",
+       "lv": "me sööme"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros coméis",
+       "lv": "te sööte"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas comen",
+       "lv": "nad söövad"
+      }
+     ],
+     "id": "g-comer"
+    },
+    {
+     "title": "Meelsasti",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Sõna „meelsasti” asemel öeldakse hispaania keeles *me gusta* + verbi põhivorm (nagu 14. õppetunnis)."
+      },
+      {
+       "id": "g6.2",
+       "es": "Me gusta comer cerezas.",
+       "lv": "Ma söön meelsasti kirsse."
+      },
+      {
+       "id": "g6.3",
+       "es": "A los niños les gusta comer peras.",
+       "lv": "Lapsed söövad meelsasti pirne."
+      }
+     ],
+     "id": "g-gusta"
+    },
+    {
+     "title": "*partir por la mitad*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "„Pooleks lõikama” on hispaania keeles *partir por la mitad*. Kui õuna uuesti ei nimetata, lisatakse põhivormile *la* (seda): *partirla* — seda lõikama."
+      },
+      {
+       "id": "g7.2",
+       "es": "Parto la manzana por la mitad.",
+       "lv": "Ma lõikan õuna pooleks."
+      },
+      {
+       "id": "g7.3",
+       "es": "Puedo partirla por la mitad.",
+       "lv": "Ma tohin selle pooleks lõigata."
+      }
+     ],
+     "id": "g-partir"
+    },
+    {
+     "title": "Küps — *estar maduro*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Küps või toores on muutuv seisund, seetõttu kasutatakse verbi *estar* (nagu 10. õppetunnis)."
+      },
+      {
+       "id": "g8.2",
+       "es": "La pera está madura.",
+       "lv": "Pirn on küps."
+      },
+      {
+       "id": "g8.3",
+       "es": "Las peras están verdes.",
+       "lv": "Pirnid on toored."
+      }
+     ],
+     "id": "g-maduro"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Hääldus",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Tähed ch kõlavad nagu tš sõnas „tšello”: *cuchillo* (kuTŠIjo)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Tähti ll hääldatakse nagu j: *cuchillo* (kuTŠIjo)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Tähte c e ja i ees ning tähte z hääldatakse Hispaanias nagu th: *cereza* (theREtha), *ciruela* (thiRUEla), *manzana* (manTHAna)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Tähte v hääldatakse nagu b: *verde* (BERde)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Täht g kõlab e ja i ees nagu h: *coges* (KOhes)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Tõlgi",
+   "intro": "Ütle hispaania keeles. Seejärel näed kaardil vastust.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kes on terve, kes tohib töötada?",
+       "es": "¿Quién está sano, quién puede trabajar?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Pedro on terve, ta tohib töötada.",
+       "es": "Pedro está sano, puede trabajar."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kas vanaisa tohib töötada?",
+       "es": "¿Puede trabajar el abuelo?",
+       "also": [
+        "¿El abuelo puede trabajar?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Ei, vanaisa ei tohi töötada, sest ta on haige.",
+       "es": "No, el abuelo no puede trabajar porque está enfermo."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Emme, kas ma tohin ploome süüa?",
+       "es": "Mamá, ¿puedo comer las ciruelas?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Ei, sa ei peaks ploome sööma, need on toored.",
+       "es": "No, no debes comer las ciruelas, están verdes."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Kas sa sööd õuna või pirni?",
+       "es": "¿Comes una manzana o una pera?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Ma söön pirni.",
+       "es": "Como una pera."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Kuidas pirn maitseb?",
+       "es": "¿Qué tal está la pera?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Pirn maitseb väga hästi.",
+       "es": "La pera está muy buena."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kes peab õppima?",
+       "es": "¿Quién tiene que estudiar?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Õpilane peab õppima.",
+       "es": "El alumno tiene que estudiar."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Kas ta tahab edasi jõuda?",
+       "es": "¿Quiere avanzar?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Jah, ta tahab edasi jõuda.",
+       "es": "Sí, quiere avanzar."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Kas laps tohib noa võtta?",
+       "es": "¿Puede coger el cuchillo el niño?",
+       "also": [
+        "¿El niño puede coger el cuchillo?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Laps ei peaks nuga võtma, sest nuga on terav.",
+       "es": "El niño no debe coger el cuchillo porque el cuchillo está afilado."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

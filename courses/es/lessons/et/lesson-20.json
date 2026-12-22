@@ -1,0 +1,875 @@
+{
+ "id": "lesson20",
+ "title": "Õppetund 20",
+ "subtitle": "la casa, korrused, de (millest), al / del",
+ "intro": "Kahekümnes õppetund: maja, korrused, järgarvud, materjal sõnaga de ja ajasõnad.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekst / Lugemine",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Esta casa es alta.",
+       "lv": "See maja on kõrge."
+      },
+      {
+       "id": "d.2",
+       "es": "Tiene tres plantas.",
+       "lv": "Sellel on kolm korrust."
+      },
+      {
+       "id": "d.3",
+       "es": "En los muros hay ventanas y puertas.",
+       "lv": "Müürides on aknad ja uksed."
+      },
+      {
+       "id": "d.4",
+       "es": "Los muros son de piedra.",
+       "lv": "Müürid on kivist."
+      },
+      {
+       "id": "d.5",
+       "es": "Las paredes y las puertas son de madera.",
+       "lv": "Seinad ja uksed on puidust."
+      },
+      {
+       "id": "d.6",
+       "es": "Las ventanas son de vidrio.",
+       "lv": "Aknad on klaasist."
+      },
+      {
+       "id": "d.7",
+       "es": "En la casa hay diez pisos.",
+       "lv": "Majas on kümme korterit."
+      },
+      {
+       "id": "d.8",
+       "es": "Cada piso tiene tres habitaciones, un recibidor y una cocina.",
+       "lv": "Igas korteris on kolm tuba, esik ja köök."
+      },
+      {
+       "id": "d.9",
+       "es": "Debajo del tejado está el desván.",
+       "lv": "Katuse all on pööning."
+      },
+      {
+       "id": "d.10",
+       "es": "Debajo de la casa está el sótano.",
+       "lv": "Maja all on kelder."
+      },
+      {
+       "id": "d.11",
+       "es": "Sobre el tejado hay tres chimeneas.",
+       "lv": "Katusel on kolm korstnat."
+      },
+      {
+       "id": "d.12",
+       "es": "El deshollinador sube al tejado y limpia las chimeneas.",
+       "lv": "Korstnapühkija ronib katusele ja puhastab korstnaid."
+      },
+      {
+       "id": "d.13",
+       "es": "La ciudad tiene muchas casas.",
+       "lv": "Linnas on palju maju."
+      },
+      {
+       "id": "d.14",
+       "es": "En las casas hay muchos pisos.",
+       "lv": "Majades on palju kortereid."
+      },
+      {
+       "id": "d.15",
+       "es": "En los pisos viven muchas personas.",
+       "lv": "Korterites elab palju inimesi."
+      },
+      {
+       "id": "d.16",
+       "es": "Todas las personas trabajan.",
+       "lv": "Kõik inimesed töötavad."
+      },
+      {
+       "id": "d.17",
+       "es": "Todas las personas tienen que trabajar.",
+       "lv": "Kõik inimesed peavad töötama."
+      },
+      {
+       "id": "d.18",
+       "es": "Vivimos en la cuarta planta.",
+       "lv": "Me elame neljandal korrusel."
+      },
+      {
+       "id": "d.19",
+       "es": "Tengo que subir la leña a la cuarta planta.",
+       "lv": "Ma pean küttepuud neljandale korrusele viima."
+      },
+      {
+       "id": "d.20",
+       "es": "Llevo la leña a la cocina.",
+       "lv": "Ma kannan küttepuud kööki."
+      },
+      {
+       "id": "d.21",
+       "es": "Meto la leña en la estufa.",
+       "lv": "Ma panen küttepuud ahju."
+      },
+      {
+       "id": "d.22",
+       "es": "Enciendo la leña.",
+       "lv": "Ma süütan puud."
+      },
+      {
+       "id": "d.23",
+       "es": "Pronto la leña arde con una llama clara y brillante.",
+       "lv": "Varsti põlevad puud heleda, särava leegiga."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Sõnad",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "la casa",
+       "lv": "maja",
+       "ipa": "la KAsa"
+      },
+      {
+       "id": "v.2",
+       "es": "la planta",
+       "lv": "korrus",
+       "ipa": "la PLANta"
+      },
+      {
+       "id": "v.3",
+       "es": "el muro",
+       "lv": "müür",
+       "ipa": "el MUro"
+      },
+      {
+       "id": "v.4",
+       "es": "la piedra",
+       "lv": "kivi",
+       "ipa": "la PJEdra"
+      },
+      {
+       "id": "v.5",
+       "es": "la madera",
+       "lv": "puit",
+       "ipa": "la maDEra"
+      },
+      {
+       "id": "v.6",
+       "es": "la leña",
+       "lv": "küttepuud",
+       "ipa": "la LEnja"
+      },
+      {
+       "id": "v.7",
+       "es": "el vidrio",
+       "lv": "klaas",
+       "ipa": "el BIdrjo"
+      },
+      {
+       "id": "v.8",
+       "es": "de vidrio",
+       "lv": "klaasist",
+       "ipa": "de BIdrjo"
+      },
+      {
+       "id": "v.9",
+       "es": "el piso",
+       "lv": "korter",
+       "ipa": "el PIso"
+      },
+      {
+       "id": "v.10",
+       "es": "el recibidor",
+       "lv": "esik",
+       "ipa": "el rrethibiDOR"
+      },
+      {
+       "id": "v.11",
+       "es": "la cocina",
+       "lv": "köök",
+       "ipa": "la koTHIna"
+      },
+      {
+       "id": "v.12",
+       "es": "el tejado",
+       "lv": "katus",
+       "ipa": "el teHAdo"
+      },
+      {
+       "id": "v.13",
+       "es": "el desván",
+       "lv": "pööning",
+       "ipa": "el desBAN"
+      },
+      {
+       "id": "v.14",
+       "es": "el sótano",
+       "lv": "kelder",
+       "ipa": "el SOtano"
+      },
+      {
+       "id": "v.15",
+       "es": "la chimenea",
+       "lv": "korsten",
+       "ipa": "la tšimeNEa"
+      },
+      {
+       "id": "v.16",
+       "es": "el deshollinador",
+       "lv": "korstnapühkija",
+       "ipa": "el desojinaDOR"
+      },
+      {
+       "id": "v.17",
+       "es": "la ciudad",
+       "lv": "linn",
+       "ipa": "la thjuDAD"
+      },
+      {
+       "id": "v.18",
+       "es": "vivir",
+       "lv": "elama",
+       "ipa": "biBIR"
+      },
+      {
+       "id": "v.19",
+       "es": "llevar",
+       "lv": "kandma",
+       "ipa": "jeBAR"
+      },
+      {
+       "id": "v.20",
+       "es": "subir",
+       "lv": "üles viima, üles minema",
+       "ipa": "suBIR"
+      },
+      {
+       "id": "v.21",
+       "es": "meter",
+       "lv": "sisse panema, sisse pistma",
+       "ipa": "meTER"
+      },
+      {
+       "id": "v.22",
+       "es": "la estufa",
+       "lv": "ahi",
+       "ipa": "la esTUfa"
+      },
+      {
+       "id": "v.23",
+       "es": "encender",
+       "lv": "süütama",
+       "ipa": "enthenDER"
+      },
+      {
+       "id": "v.24",
+       "es": "pronto",
+       "lv": "varsti",
+       "ipa": "PRONto"
+      },
+      {
+       "id": "v.25",
+       "es": "arder",
+       "lv": "põlema",
+       "ipa": "arDER"
+      },
+      {
+       "id": "v.26",
+       "es": "la llama",
+       "lv": "leek",
+       "ipa": "la JAma"
+      },
+      {
+       "id": "v.27",
+       "es": "claro",
+       "lv": "hele, valge",
+       "ipa": "KLAro"
+      },
+      {
+       "id": "v.28",
+       "es": "brillante",
+       "lv": "särav, ere",
+       "ipa": "briJANte"
+      },
+      {
+       "id": "v.29",
+       "es": "la puerta",
+       "lv": "uks",
+       "ipa": "la PUERta"
+      },
+      {
+       "id": "v.30",
+       "es": "la ventana",
+       "lv": "aken",
+       "ipa": "la benTAna"
+      },
+      {
+       "id": "v.31",
+       "es": "la persona",
+       "lv": "inimene",
+       "ipa": "la perSOna"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatika",
+   "groups": [
+    {
+     "title": "Korrus ja korter",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Hispaanias on korrus *la planta*, aga korter — *el piso*. Mehhikos on korrus *el piso*, aga korter — *el departamento*."
+      },
+      {
+       "id": "g1.2",
+       "es": "Vivimos en la cuarta planta.",
+       "lv": "Me elame neljandal korrusel."
+      },
+      {
+       "id": "g1.3",
+       "es": "El piso tiene tres habitaciones.",
+       "lv": "Korteris on kolm tuba."
+      }
+     ],
+     "id": "g-stavs"
+    },
+    {
+     "title": "Järgarvud",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Järgarv ühildub nimisõnaga soos: *el cuarto piso*, *la cuarta planta*. *primero* ja *tercero* kaotavad meessoost nimisõna ees lõpu -o: *el primer piso*, *el tercer piso*."
+      },
+      {
+       "id": "g2.2",
+       "es": "primero, primera",
+       "lv": "esimene"
+      },
+      {
+       "id": "g2.3",
+       "es": "segundo, segunda",
+       "lv": "teine"
+      },
+      {
+       "id": "g2.4",
+       "es": "tercero, tercera",
+       "lv": "kolmas"
+      },
+      {
+       "id": "g2.5",
+       "es": "cuarto, cuarta",
+       "lv": "neljas"
+      },
+      {
+       "id": "g2.6",
+       "es": "quinto, quinta",
+       "lv": "viies"
+      }
+     ],
+     "id": "g-karta"
+    },
+    {
+     "title": "Millest? — *de* + materjal",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Materjali, millest miski on tehtud, nimetatakse sõnaga *de*, ilma artiklita: *¿De qué son los muros?* — Millest on müürid?"
+      },
+      {
+       "id": "g3.2",
+       "es": "Los muros son de piedra.",
+       "lv": "Müürid on kivist."
+      },
+      {
+       "id": "g3.3",
+       "es": "Las puertas son de madera.",
+       "lv": "Uksed on puidust."
+      },
+      {
+       "id": "g3.4",
+       "es": "Las ventanas son de vidrio.",
+       "lv": "Aknad on klaasist."
+      }
+     ],
+     "id": "g-de"
+    },
+    {
+     "title": "Millal? — ajasõnad",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Hispaania keeles on „millal?” *¿cuándo?*. Sageli kasutatavad ajasõnad:"
+      },
+      {
+       "id": "g4.2",
+       "es": "de día",
+       "lv": "päeval"
+      },
+      {
+       "id": "g4.3",
+       "es": "de noche",
+       "lv": "öösel"
+      },
+      {
+       "id": "g4.4",
+       "es": "en verano",
+       "lv": "suvel"
+      },
+      {
+       "id": "g4.5",
+       "es": "en enero",
+       "lv": "jaanuaris"
+      },
+      {
+       "id": "g4.6",
+       "es": "hace tres días",
+       "lv": "kolm päeva tagasi"
+      }
+     ],
+     "id": "g-kad"
+    },
+    {
+     "title": "Eessõna + artikkel",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Hispaania keeles sulavad artikliga kokku ainult kaks eessõna: *a* + *el* = *al*, *de* + *el* = *del*. Ülejäänud jäävad lahku."
+      },
+      {
+       "id": "g5.2",
+       "es": "a el tejado → al tejado",
+       "lv": "katusele (kuhu?)"
+      },
+      {
+       "id": "g5.3",
+       "es": "debajo de el tejado → debajo del tejado",
+       "lv": "katuse all"
+      },
+      {
+       "id": "g5.4",
+       "es": "a la cocina, de la casa",
+       "lv": "kööki, majast"
+      },
+      {
+       "id": "g5.5",
+       "es": "en el piso",
+       "lv": "korteris (en ei sula kokku)"
+      }
+     ],
+     "id": "g-al"
+    },
+    {
+     "title": "Nimisõna + *de* + nimisõna",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Eesti ja saksa liitsõnu väljendatakse hispaania keeles sageli sõnaga *de*. Soo määrab esimene sõna (11. õppetund). Mõned on üks sõna."
+      },
+      {
+       "id": "g6.2",
+       "es": "la puerta de la casa",
+       "lv": "majauks"
+      },
+      {
+       "id": "g6.3",
+       "es": "la casa de piedra",
+       "lv": "kivimaja"
+      },
+      {
+       "id": "g6.4",
+       "es": "el deshollinador",
+       "lv": "korstnapühkija"
+      },
+      {
+       "id": "g6.5",
+       "es": "la abuela",
+       "lv": "vanaema"
+      }
+     ],
+     "id": "g-salikt"
+    },
+    {
+     "title": "*encender* — süütama",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Rõhulises silbis on e asemel ie (nagu verbides *querer*, *cerrar*)."
+      },
+      {
+       "id": "g7.1",
+       "es": "yo enciendo",
+       "lv": "ma süütan"
+      },
+      {
+       "id": "g7.2",
+       "es": "tú enciendes",
+       "lv": "sa süütad"
+      },
+      {
+       "id": "g7.3",
+       "es": "él / ella enciende",
+       "lv": "ta süütab"
+      },
+      {
+       "id": "g7.4",
+       "es": "nosotros encendemos",
+       "lv": "me süütame"
+      },
+      {
+       "id": "g7.5",
+       "es": "vosotros encendéis",
+       "lv": "te süütate"
+      },
+      {
+       "id": "g7.6",
+       "es": "ellos / ellas encienden",
+       "lv": "nad süütavad"
+      }
+     ],
+     "id": "g-encender"
+    },
+    {
+     "title": "*llevar* ja *subir*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "*llevar* — kandma, viima (kuhugi), *subir* — üles viima või üles minema. Need pöörduvad nagu *cantar* ja *vivir*."
+      },
+      {
+       "id": "g8.2",
+       "es": "Subo la leña a la cuarta planta.",
+       "lv": "Ma viin küttepuud neljandale korrusele."
+      },
+      {
+       "id": "g8.3",
+       "es": "El deshollinador sube al tejado.",
+       "lv": "Korstnapühkija ronib katusele."
+      }
+     ],
+     "id": "g-subir"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Hääldus",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Tähte h ei hääldata: *deshollinador* (desojinaDOR)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Tähti ll hääldatakse nagu j: *llama* (JAma), *brillante* (briJANte)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Tähte v hääldatakse nagu b: *vidrio* (BIdrjo), *vivir* (biBIR)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Tähed ch kõlavad nagu tš: *chimenea* (tšimeNEa)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Tähte c hääldatakse Hispaanias e ja i ees nagu th: *cocina* (koTHIna), *encender* (enthenDER)."
+      },
+      {
+       "id": "i.6",
+       "lv": "Tähte j hääldatakse nagu h: *tejado* (teHAdo)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Harjutus",
+   "intro": "Kus? — *en*, kuhu? — *a* (*al*). Jäta meelde: *de* + *el* = *del*.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "es": "El lobo vive ... el bosque.",
+       "answer": "El lobo vive en el bosque."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "es": "Este hombre vive ... la casa.",
+       "answer": "Este hombre vive en la casa."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "es": "El deshollinador está ... el tejado.",
+       "answer": "El deshollinador está en el tejado."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "es": "El granjero trabaja ... el campo.",
+       "answer": "El granjero trabaja en el campo."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "es": "La granjera trabaja ... el prado.",
+       "answer": "La granjera trabaja en el prado."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "es": "El leñador sierra la madera ... el granero.",
+       "answer": "El leñador sierra la madera en el granero."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "es": "El alumno pone el vaso ... la cómoda.",
+       "answer": "El alumno pone el vaso en la cómoda."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "es": "El cazador va ... bosque.",
+       "answer": "El cazador va al bosque."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "es": "El gato se mete debajo ... banco.",
+       "answer": "El gato se mete debajo del banco."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "es": "La pelota rueda debajo ... armario.",
+       "answer": "La pelota rueda debajo del armario."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "es": "Este hombre cruza ... puente.",
+       "answer": "Este hombre cruza el puente."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "es": "Aquel hombre está debajo ... puente.",
+       "answer": "Aquel hombre está debajo del puente."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "es": "Hay un espejo ... la pared.",
+       "answer": "Hay un espejo en la pared."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "es": "El hermano pone el jarrón delante ... espejo.",
+       "answer": "El hermano pone el jarrón delante del espejo."
+      },
+      {
+       "id": "f.15",
+       "type": "fill",
+       "es": "Al niño le gusta ir ... la calle.",
+       "answer": "Al niño le gusta ir a la calle."
+      },
+      {
+       "id": "f.16",
+       "type": "fill",
+       "es": "Al niño le gusta jugar ... la calle.",
+       "answer": "Al niño le gusta jugar en la calle."
+      },
+      {
+       "id": "f.17",
+       "type": "fill",
+       "es": "Al niño le gusta jugar ... el jardín.",
+       "answer": "Al niño le gusta jugar en el jardín."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Tõlgi",
+   "intro": "Ütle hispaania keeles. Seejärel näed kaardil vastust.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Mis on kõrge?",
+       "es": "¿Qué es alto?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Mitu korrust on majal?",
+       "es": "¿Cuántas plantas tiene la casa?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kus on aknad ja uksed?",
+       "es": "¿Dónde hay ventanas y puertas?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Millest on müürid?",
+       "es": "¿De qué son los muros?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Millest on uksed?",
+       "es": "¿De qué son las puertas?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Millest on aknad?",
+       "es": "¿De qué son las ventanas?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Kus on kümme korterit?",
+       "es": "¿Dónde hay diez pisos?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Mis igas korteris on?",
+       "es": "¿Qué tiene cada piso?",
+       "also": [
+        "¿Qué hay en cada piso?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Kus on kelder?",
+       "es": "¿Dónde está el sótano?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Kus on pööning?",
+       "es": "¿Dónde está el desván?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kus on kolm korstnat?",
+       "es": "¿Dónde hay tres chimeneas?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Kuhu korstnapühkija ronib?",
+       "es": "¿Adónde sube el deshollinador?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Kus ta seisab?",
+       "es": "¿Dónde está?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Mida ta teeb?",
+       "es": "¿Qué hace?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Mis linnal on?",
+       "es": "¿Qué tiene la ciudad?"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Kus on palju kortereid?",
+       "es": "¿Dónde hay muchos pisos?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Kus elab palju inimesi?",
+       "es": "¿Dónde viven muchas personas?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Kes töötab?",
+       "es": "¿Quién trabaja?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Kes peab töötama?",
+       "es": "¿Quién tiene que trabajar?"
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Mis korrusel sa elad?",
+       "es": "¿En qué planta vives?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Kuhu sa pead küttepuud viima?",
+       "es": "¿Adónde tienes que llevar la leña?"
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Kuhu sa küttepuud paned?",
+       "es": "¿Dónde metes la leña?"
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Mida sa süütad?",
+       "es": "¿Qué enciendes?"
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Mis põleb heledalt?",
+       "es": "¿Qué arde con una llama clara?"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

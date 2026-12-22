@@ -1,0 +1,794 @@
+{
+ "id": "lesson21",
+ "title": "Õppetund 21",
+ "subtitle": "¿de dónde? / ¿adónde? / ¿dónde?, de / desde / con",
+ "intro": "Kahekümne esimene õppetund: ¿de dónde? (kust?), ¿adónde? ja ¿dónde?, eessõnad de, desde ja con.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekst / Lugemine",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Los leñadores trabajan en el granero.",
+       "lv": "Puuraiujad töötavad küünis."
+      },
+      {
+       "id": "d.2",
+       "es": "Sierran y parten leña.",
+       "lv": "Nad saevad ja lõhuvad puid."
+      },
+      {
+       "id": "d.3",
+       "es": "Tienen sierras y hachas.",
+       "lv": "Neil on saed ja kirved."
+      },
+      {
+       "id": "d.4",
+       "es": "Dos hombres sierran con una sierra; un hombre parte la leña con un hacha.",
+       "lv": "Kaks meest saevad ühe saega; üks mees lõhub kirvega puid."
+      },
+      {
+       "id": "d.5",
+       "es": "El padre está en el campo.",
+       "lv": "Isa on põllul."
+      },
+      {
+       "id": "d.6",
+       "es": "Viene del campo.",
+       "lv": "Ta tuleb põllult."
+      },
+      {
+       "id": "d.7",
+       "es": "Tiene un hacha en la mano.",
+       "lv": "Tal on käes kirves."
+      },
+      {
+       "id": "d.8",
+       "es": "Quiere ir al granero.",
+       "lv": "Ta tahab küüni minna."
+      },
+      {
+       "id": "d.9",
+       "es": "Quiere ayudar a los leñadores.",
+       "lv": "Ta tahab puuraiujaid aidata."
+      },
+      {
+       "id": "d.10",
+       "es": "Un hombre baja de la montaña.",
+       "lv": "Üks mees tuleb mäelt alla."
+      },
+      {
+       "id": "d.11",
+       "es": "Cruza el puente y llega al patio.",
+       "lv": "Ta läheb üle silla ja jõuab õue."
+      },
+      {
+       "id": "d.12",
+       "es": "Quiere hablar con el padre.",
+       "lv": "Ta tahab isaga rääkida."
+      },
+      {
+       "id": "d.13",
+       "es": "La madre sale de casa.",
+       "lv": "Ema tuleb majast välja."
+      },
+      {
+       "id": "d.14",
+       "es": "Va al patio y llama al padre.",
+       "lv": "Ta läheb õue ja kutsub isa."
+      },
+      {
+       "id": "d.15",
+       "es": "El padre sale del granero.",
+       "lv": "Isa tuleb küünist välja."
+      },
+      {
+       "id": "d.16",
+       "es": "Saluda al hombre y entra con él en la habitación.",
+       "lv": "Ta tervitab meest ja läheb koos temaga tuppa."
+      },
+      {
+       "id": "d.17",
+       "es": "La granjera sale de la cocina.",
+       "lv": "Taluperenaine tuleb köögist välja."
+      },
+      {
+       "id": "d.18",
+       "es": "Tiene que ir a buscar leche.",
+       "lv": "Ta peab piima tooma."
+      },
+      {
+       "id": "d.19",
+       "es": "Corre al sótano.",
+       "lv": "Ta ruttab keldrisse."
+      },
+      {
+       "id": "d.20",
+       "es": "Coge la leche.",
+       "lv": "Ta võtab piima."
+      },
+      {
+       "id": "d.21",
+       "es": "Sube del sótano con un cubo.",
+       "lv": "Ta tuleb ämbriga keldrist üles."
+      },
+      {
+       "id": "d.22",
+       "es": "Vuelve a la cocina.",
+       "lv": "Ta läheb kööki tagasi."
+      },
+      {
+       "id": "d.23",
+       "es": "Trabaja con aplicación en la cocina.",
+       "lv": "Ta töötab köögis usinalt."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Sõnad",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "el leñador",
+       "lv": "puuraiuja",
+       "ipa": "el lenjaDOR"
+      },
+      {
+       "id": "v.2",
+       "es": "serrar",
+       "lv": "saagima",
+       "ipa": "seRRAR"
+      },
+      {
+       "id": "v.3",
+       "es": "partir leña",
+       "lv": "puid lõhkuma",
+       "ipa": "parTIR LEnja"
+      },
+      {
+       "id": "v.4",
+       "es": "el hacha",
+       "lv": "kirves",
+       "ipa": "el Atša"
+      },
+      {
+       "id": "v.5",
+       "es": "de",
+       "lv": "no",
+       "ipa": "de"
+      },
+      {
+       "id": "v.6",
+       "es": "desde",
+       "lv": "-st, -lt, alates (mingist kohast)",
+       "ipa": "DESde"
+      },
+      {
+       "id": "v.7",
+       "es": "con",
+       "lv": "-ga, koos",
+       "ipa": "kon"
+      },
+      {
+       "id": "v.8",
+       "es": "ayudar",
+       "lv": "aitama",
+       "ipa": "ajuDAR"
+      },
+      {
+       "id": "v.9",
+       "es": "salir de",
+       "lv": "välja minema, välja tulema",
+       "ipa": "saLIR de"
+      },
+      {
+       "id": "v.10",
+       "es": "yo salgo",
+       "lv": "ma lähen välja",
+       "ipa": "jo SALgo"
+      },
+      {
+       "id": "v.11",
+       "es": "tú sales",
+       "lv": "sa lähed välja",
+       "ipa": "tu SAles"
+      },
+      {
+       "id": "v.12",
+       "es": "él sale",
+       "lv": "ta läheb välja",
+       "ipa": "el SAle"
+      },
+      {
+       "id": "v.13",
+       "es": "bajar de",
+       "lv": "alla tulema, alla minema",
+       "ipa": "baHAR de"
+      },
+      {
+       "id": "v.14",
+       "es": "llamar",
+       "lv": "kutsuma, hüüdma",
+       "ipa": "jaMAR"
+      },
+      {
+       "id": "v.15",
+       "es": "ir a buscar",
+       "lv": "järele minema, tooma",
+       "ipa": "ir a busKAR"
+      },
+      {
+       "id": "v.16",
+       "es": "correr",
+       "lv": "jooksma, ruttama",
+       "ipa": "koRRER"
+      },
+      {
+       "id": "v.17",
+       "es": "volver",
+       "lv": "tagasi tulema, tagasi minema",
+       "ipa": "bolBER"
+      },
+      {
+       "id": "v.18",
+       "es": "encontrar",
+       "lv": "leidma",
+       "ipa": "enkonTRAR"
+      },
+      {
+       "id": "v.19",
+       "es": "ver",
+       "lv": "nägema",
+       "ipa": "ber"
+      },
+      {
+       "id": "v.20",
+       "es": "tú ves",
+       "lv": "sa näed",
+       "ipa": "tu bes"
+      },
+      {
+       "id": "v.21",
+       "es": "él ve",
+       "lv": "ta näeb",
+       "ipa": "el be"
+      },
+      {
+       "id": "v.22",
+       "es": "con aplicación",
+       "lv": "usinalt",
+       "ipa": "kon aplikaTHJON"
+      },
+      {
+       "id": "v.23",
+       "es": "el granero",
+       "lv": "küün",
+       "ipa": "el graNEro"
+      },
+      {
+       "id": "v.24",
+       "es": "el campo",
+       "lv": "põld",
+       "ipa": "el KAMpo"
+      },
+      {
+       "id": "v.25",
+       "es": "la montaña",
+       "lv": "mägi",
+       "ipa": "la monTAnja"
+      },
+      {
+       "id": "v.26",
+       "es": "el puente",
+       "lv": "sild",
+       "ipa": "el PUENte"
+      },
+      {
+       "id": "v.27",
+       "es": "el patio",
+       "lv": "õu",
+       "ipa": "el PAtjo"
+      },
+      {
+       "id": "v.28",
+       "es": "el sótano",
+       "lv": "kelder",
+       "ipa": "el SOtano"
+      },
+      {
+       "id": "v.29",
+       "es": "la cocina",
+       "lv": "köök",
+       "ipa": "la koTHIna"
+      },
+      {
+       "id": "v.30",
+       "es": "la leche",
+       "lv": "piim",
+       "ipa": "la LEtše"
+      },
+      {
+       "id": "v.31",
+       "es": "el cubo",
+       "lv": "ämber",
+       "ipa": "el KUbo"
+      },
+      {
+       "id": "v.32",
+       "es": "la sierra",
+       "lv": "saag",
+       "ipa": "la SJErra"
+      },
+      {
+       "id": "v.33",
+       "es": "llegar",
+       "lv": "jõudma, saabuma",
+       "ipa": "jeGAR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatika",
+   "groups": [
+    {
+     "title": "*de*, *desde*, *con*",
+     "items": [
+      {
+       "id": "g1.1",
+       "es": "de",
+       "lv": "-st, -lt, juurest"
+      },
+      {
+       "id": "g1.2",
+       "es": "desde",
+       "lv": "-st, -lt, alates (mingist kohast või ajast)"
+      },
+      {
+       "id": "g1.3",
+       "es": "con",
+       "lv": "-ga, koos"
+      },
+      {
+       "id": "g1.4",
+       "es": "con el hombre",
+       "lv": "mehega"
+      },
+      {
+       "id": "g1.5",
+       "es": "del campo",
+       "lv": "põllult"
+      },
+      {
+       "id": "g1.6",
+       "es": "de la cocina",
+       "lv": "köögist"
+      },
+      {
+       "id": "g1.7",
+       "lv": "Nimisõna eessõna järel ei muutu. *de* + *el* = *del* (19. ja 20. õppetund)."
+      }
+     ],
+     "id": "g-de"
+    },
+    {
+     "title": "Kust? — *¿de dónde?*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Saksa keeles on kaks sellist eessõna (aus ja von) ja eesti keeles kaks lõppu (-st ja -lt), hispaania keeles piisab ühest sõnast — *de*. Kuidas liikumine toimub, näitab verb: *salir de* — välja minema, *sacar de* — välja võtma, *bajar de* — alla tulema, *quitar de* — ära võtma."
+      },
+      {
+       "id": "g2.2",
+       "es": "La granjera está en la cocina.",
+       "lv": "Taluperenaine on köögis."
+      },
+      {
+       "id": "g2.3",
+       "es": "¿De dónde sale?",
+       "lv": "Kust ta välja tuleb?"
+      },
+      {
+       "id": "g2.4",
+       "es": "Sale de la cocina.",
+       "lv": "Ta tuleb köögist välja."
+      },
+      {
+       "id": "g2.5",
+       "es": "El libro está en el armario.",
+       "lv": "Raamat on kapis."
+      },
+      {
+       "id": "g2.6",
+       "es": "Saco el libro del armario.",
+       "lv": "Ma võtan raamatu kapist välja."
+      },
+      {
+       "id": "g2.7",
+       "es": "El niño está en el tejado.",
+       "lv": "Poiss on katusel."
+      },
+      {
+       "id": "g2.8",
+       "es": "Baja del tejado.",
+       "lv": "Ta tuleb katuselt alla."
+      },
+      {
+       "id": "g2.9",
+       "es": "Quito el libro del armario.",
+       "lv": "Ma võtan raamatu kapi pealt ära."
+      }
+     ],
+     "id": "g-dedonde"
+    },
+    {
+     "title": "*¿de dónde?* / *¿adónde?* / *¿dónde?*",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "¿De dónde viene? — Viene del campo.",
+       "lv": "Kust ta tuleb? — Põllult."
+      },
+      {
+       "id": "g3.2",
+       "es": "¿Adónde va? — Va al granero.",
+       "lv": "Kuhu ta läheb? — Küüni."
+      },
+      {
+       "id": "g3.3",
+       "es": "¿Dónde trabaja? — Trabaja en el granero.",
+       "lv": "Kus ta töötab? — Küünis."
+      }
+     ],
+     "id": "g-trisj"
+    },
+    {
+     "title": "Kellegi juurest — *de casa de*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Kui tullakse kellegi juurest (tema kodust), öeldakse hispaania keeles *de casa de*: *Venimos de casa del amigo.* — Me tuleme sõbra juurest."
+      }
+     ],
+     "id": "g-casade"
+    },
+    {
+     "title": "Materjal",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Materjali, millest miski on tehtud, nimetatakse sõnaga *de* (20. õppetund)."
+      },
+      {
+       "id": "g5.2",
+       "es": "Las puertas son de madera.",
+       "lv": "Uksed on puidust."
+      },
+      {
+       "id": "g5.3",
+       "es": "Las ventanas son de vidrio.",
+       "lv": "Aknad on klaasist."
+      },
+      {
+       "id": "g5.4",
+       "es": "Las almohadas son de plumas.",
+       "lv": "Padjad on sulgedest."
+      },
+      {
+       "id": "g5.5",
+       "es": "Con la lana se hace ropa.",
+       "lv": "Villast tehakse riideid."
+      }
+     ],
+     "id": "g-mat"
+    },
+    {
+     "title": "*volver* ja *volver a*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*volver* tähendab „tagasi tulema, tagasi minema”. *volver a* + verbi põhivorm tähendab „uuesti tegema” (17. õppetund)."
+      },
+      {
+       "id": "g6.2",
+       "es": "Vuelve a la cocina.",
+       "lv": "Ta läheb kööki tagasi."
+      },
+      {
+       "id": "g6.3",
+       "es": "Vuelve a trabajar.",
+       "lv": "Ta töötab jälle."
+      }
+     ],
+     "id": "g-volver"
+    },
+    {
+     "title": "*salir* — välja minema",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Verbi *salir* mina-vorm on *salgo*, ülejäänud vormid on reeglipärased (nagu *vivir*)."
+      },
+      {
+       "id": "g7.1",
+       "es": "yo salgo",
+       "lv": "ma lähen välja"
+      },
+      {
+       "id": "g7.2",
+       "es": "tú sales",
+       "lv": "sa lähed välja"
+      },
+      {
+       "id": "g7.3",
+       "es": "él / ella sale",
+       "lv": "ta läheb välja"
+      },
+      {
+       "id": "g7.4",
+       "es": "nosotros salimos",
+       "lv": "me läheme välja"
+      },
+      {
+       "id": "g7.5",
+       "es": "vosotros salís",
+       "lv": "te lähete välja"
+      },
+      {
+       "id": "g7.6",
+       "es": "ellos / ellas salen",
+       "lv": "nad lähevad välja"
+      }
+     ],
+     "id": "g-salir"
+    },
+    {
+     "title": "*el hacha*, *un hacha*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "*hacha* on naissoost sõna, aga nii nagu *el agua* puhul öeldakse ainsuses *el hacha*, *un hacha*. Mitmuses — *las hachas*."
+      }
+     ],
+     "id": "g-hacha"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Hääldus",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Tähte h ei hääldata, aga ch kõlab nagu tš: *hacha* (Atša)."
+      },
+      {
+       "id": "i.2",
+       "lv": "ñ kõlab nagu nj: *leñador* (lenjaDOR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Tähti ll hääldatakse nagu j: *llegar* (jeGAR), *llamar* (jaMAR)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Tähti rr hääldatakse mitme keelelöögiga: *serrar* (seRRAR), *correr* (koRRER)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Tähte j hääldatakse nagu h: *bajar* (baHAR)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Harjutus",
+   "intro": "Vasta lugemisteksti põhjal.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "¿De dónde viene el padre? → El padre viene del campo.",
+       "lv": "küsimus → vastus"
+      },
+      {
+       "id": "u.2",
+       "es": "¿Adónde quiere ir? → Quiere ir al granero.",
+       "lv": "küsimus → vastus"
+      },
+      {
+       "id": "u.3",
+       "es": "¿Dónde habla con los leñadores? → Habla con los leñadores en el granero.",
+       "lv": "küsimus → vastus"
+      },
+      {
+       "id": "u.4",
+       "es": "¿De dónde baja el hombre? → El hombre baja de la montaña.",
+       "lv": "küsimus → vastus"
+      },
+      {
+       "id": "u.5",
+       "es": "¿Adónde llega? → Llega al patio.",
+       "lv": "küsimus → vastus"
+      },
+      {
+       "id": "u.6",
+       "es": "¿Dónde encuentra al padre? → Encuentra al padre en el patio.",
+       "lv": "küsimus → vastus"
+      },
+      {
+       "id": "u.7",
+       "es": "¿De dónde sale la madre? → La madre sale de casa.",
+       "lv": "küsimus → vastus"
+      },
+      {
+       "id": "u.8",
+       "es": "¿Adónde va? → Va al patio.",
+       "lv": "küsimus → vastus"
+      },
+      {
+       "id": "u.9",
+       "es": "¿Dónde ve al hombre? → Ve al hombre en el patio.",
+       "lv": "küsimus → vastus"
+      },
+      {
+       "id": "u.10",
+       "es": "¿De dónde sale la granjera? → La granjera sale de la cocina.",
+       "lv": "küsimus → vastus"
+      },
+      {
+       "id": "u.11",
+       "es": "¿Adónde corre? → Corre al sótano.",
+       "lv": "küsimus → vastus"
+      },
+      {
+       "id": "u.12",
+       "es": "¿Dónde hay un cubo con leche? → Hay un cubo con leche en el sótano.",
+       "lv": "küsimus → vastus"
+      },
+      {
+       "id": "u.13",
+       "es": "¿De dónde sube? → Sube del sótano.",
+       "lv": "küsimus → vastus"
+      },
+      {
+       "id": "u.14",
+       "es": "¿Adónde vuelve? → Vuelve a la cocina.",
+       "lv": "küsimus → vastus"
+      },
+      {
+       "id": "u.15",
+       "es": "¿Dónde trabaja con aplicación? → Trabaja con aplicación en la cocina.",
+       "lv": "küsimus → vastus"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Tõlgi",
+   "intro": "Ütle hispaania keeles. Seejärel näed kaardil vastust.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kõik vihikud on koolikotis.",
+       "es": "Todos los cuadernos están en la mochila."
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ma võtan vihikud koolikotist välja.",
+       "es": "Saco los cuadernos de la mochila."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Ma võtan kella taskust välja.",
+       "es": "Saco el reloj del bolsillo."
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Ämber piimaga seisab keldris.",
+       "es": "Hay un cubo con leche en el sótano.",
+       "also": [
+        "El cubo con leche está en el sótano."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Ma kannan ämbri keldrist välja.",
+       "es": "Saco el cubo del sótano.",
+       "also": [
+        "Subo el cubo del sótano."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Ma võtan mütsi peast.",
+       "es": "Me quito el gorro de la cabeza.",
+       "also": [
+        "Me quito el gorro."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Pilt ripub seinal.",
+       "es": "El cuadro está en la pared.",
+       "also": [
+        "El cuadro cuelga de la pared."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Isa võtab pildi seinalt.",
+       "es": "El padre quita el cuadro de la pared."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Noodid on klaveril.",
+       "es": "Las partituras están sobre el piano.",
+       "also": [
+        "Las partituras están en el piano."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ma võtan noodid klaverilt.",
+       "es": "Quito las partituras del piano."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Me tuleme sõbra juurest.",
+       "es": "Venimos de casa del amigo."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Me tuleme sõbranna juurest.",
+       "es": "Venimos de casa de la amiga."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Me tuleme õpetaja juurest.",
+       "es": "Venimos de casa del profesor."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Kõik tulevad sõbra juurest, sõbranna juurest, õpetaja juurest.",
+       "es": "Todos vienen de casa del amigo, de la amiga y del profesor."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

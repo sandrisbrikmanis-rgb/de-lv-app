@@ -1,0 +1,516 @@
+{
+ "id": "pageVerbs",
+ "title": "Verbide alused",
+ "subtitle": "-ar, -er, -ir; 1. ja 2. õppetunni verbid",
+ "intro": "1. ja 2. õppetunni verbid ja nende vormid olevikus.",
+ "sections": [
+  {
+   "key": "grupas",
+   "title": "Kolm rühma",
+   "groups": [
+    {
+     "title": "Lõpud",
+     "items": [
+      {
+       "id": "r.0",
+       "lv": "Hispaania verbi põhivormi lõpp on -ar, -er või -ir. Olevikus muudetakse lõppu selle järgi, kes teeb."
+      },
+      {
+       "id": "r.1",
+       "es": "cant- + -o, -as, -a, -amos, -áis, -an",
+       "lv": "cantar — laulma",
+       "rule": "-ar"
+      },
+      {
+       "id": "r.2",
+       "es": "respond- + -o, -es, -e, -emos, -éis, -en",
+       "lv": "responder — vastama",
+       "rule": "-er"
+      },
+      {
+       "id": "r.3",
+       "es": "viv- + -o, -es, -e, -imos, -ís, -en",
+       "lv": "vivir — elama",
+       "rule": "-ir"
+      },
+      {
+       "id": "r.4",
+       "lv": "Mõne sageli kasutatava verbi vormid on ebareeglipärased: *venir*, *ir*, *estar*, *hacer*, *jugar*. Need tuleb pähe õppida."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l1",
+   "title": "1. õppetunni verbid",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v1.1",
+       "es": "venir",
+       "lv": "tulema"
+      },
+      {
+       "id": "v1.2",
+       "es": "ir",
+       "lv": "minema"
+      },
+      {
+       "id": "v1.3",
+       "es": "estar de pie",
+       "lv": "seisma"
+      },
+      {
+       "id": "v1.4",
+       "es": "cantar",
+       "lv": "laulma"
+      }
+     ]
+    },
+    {
+     "title": "*venir*",
+     "items": [
+      {
+       "id": "venir.1",
+       "es": "yo vengo",
+       "lv": "ma tulen"
+      },
+      {
+       "id": "venir.2",
+       "es": "tú vienes",
+       "lv": "sa tuled"
+      },
+      {
+       "id": "venir.3",
+       "es": "él / ella viene",
+       "lv": "ta tuleb"
+      },
+      {
+       "id": "venir.4",
+       "es": "nosotros venimos",
+       "lv": "me tuleme"
+      },
+      {
+       "id": "venir.5",
+       "es": "vosotros venís",
+       "lv": "te tulete"
+      },
+      {
+       "id": "venir.6",
+       "es": "ellos / ellas vienen",
+       "lv": "nad tulevad"
+      }
+     ],
+     "id": "g-venir"
+    },
+    {
+     "title": "*ir*",
+     "items": [
+      {
+       "id": "ir.1",
+       "es": "yo voy",
+       "lv": "ma lähen"
+      },
+      {
+       "id": "ir.2",
+       "es": "tú vas",
+       "lv": "sa lähed"
+      },
+      {
+       "id": "ir.3",
+       "es": "él / ella va",
+       "lv": "ta läheb"
+      },
+      {
+       "id": "ir.4",
+       "es": "nosotros vamos",
+       "lv": "me läheme"
+      },
+      {
+       "id": "ir.5",
+       "es": "vosotros vais",
+       "lv": "te lähete"
+      },
+      {
+       "id": "ir.6",
+       "es": "ellos / ellas van",
+       "lv": "nad lähevad"
+      }
+     ],
+     "id": "g-ir"
+    },
+    {
+     "title": "*estar de pie*",
+     "items": [
+      {
+       "id": "estar.1",
+       "es": "yo estoy de pie",
+       "lv": "ma seisan"
+      },
+      {
+       "id": "estar.2",
+       "es": "tú estás de pie",
+       "lv": "sa seisad"
+      },
+      {
+       "id": "estar.3",
+       "es": "él / ella está de pie",
+       "lv": "ta seisab"
+      },
+      {
+       "id": "estar.4",
+       "es": "nosotros estamos de pie",
+       "lv": "me seisame"
+      },
+      {
+       "id": "estar.5",
+       "es": "vosotros estáis de pie",
+       "lv": "te seisate"
+      },
+      {
+       "id": "estar.6",
+       "es": "ellos / ellas están de pie",
+       "lv": "nad seisavad"
+      }
+     ],
+     "id": "g-estar"
+    },
+    {
+     "title": "*cantar*",
+     "items": [
+      {
+       "id": "cantar.1",
+       "es": "yo canto",
+       "lv": "ma laulan"
+      },
+      {
+       "id": "cantar.2",
+       "es": "tú cantas",
+       "lv": "sa laulad"
+      },
+      {
+       "id": "cantar.3",
+       "es": "él / ella canta",
+       "lv": "ta laulab"
+      },
+      {
+       "id": "cantar.4",
+       "es": "nosotros cantamos",
+       "lv": "me laulame"
+      },
+      {
+       "id": "cantar.5",
+       "es": "vosotros cantáis",
+       "lv": "te laulate"
+      },
+      {
+       "id": "cantar.6",
+       "es": "ellos / ellas cantan",
+       "lv": "nad laulavad"
+      }
+     ],
+     "id": "g-cantar"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "2. õppetunni verbid",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v2.1",
+       "es": "jugar",
+       "lv": "mängima"
+      },
+      {
+       "id": "v2.2",
+       "es": "trabajar",
+       "lv": "töötama"
+      },
+      {
+       "id": "v2.3",
+       "es": "preguntar",
+       "lv": "küsima"
+      },
+      {
+       "id": "v2.4",
+       "es": "responder",
+       "lv": "vastama"
+      },
+      {
+       "id": "v2.5",
+       "es": "hacer cuentas",
+       "lv": "arvutama"
+      },
+      {
+       "id": "v2.6",
+       "es": "dibujar",
+       "lv": "joonistama"
+      },
+      {
+       "id": "v2.7",
+       "es": "hacer",
+       "lv": "tegema"
+      }
+     ]
+    },
+    {
+     "title": "*jugar*",
+     "items": [
+      {
+       "id": "jugar.1",
+       "es": "yo juego",
+       "lv": "ma mängin"
+      },
+      {
+       "id": "jugar.2",
+       "es": "tú juegas",
+       "lv": "sa mängid"
+      },
+      {
+       "id": "jugar.3",
+       "es": "él / ella juega",
+       "lv": "ta mängib"
+      },
+      {
+       "id": "jugar.4",
+       "es": "nosotros jugamos",
+       "lv": "me mängime"
+      },
+      {
+       "id": "jugar.5",
+       "es": "vosotros jugáis",
+       "lv": "te mängite"
+      },
+      {
+       "id": "jugar.6",
+       "es": "ellos / ellas juegan",
+       "lv": "nad mängivad"
+      }
+     ],
+     "id": "g-jugar"
+    },
+    {
+     "title": "*trabajar*",
+     "items": [
+      {
+       "id": "trabajar.1",
+       "es": "yo trabajo",
+       "lv": "ma töötan"
+      },
+      {
+       "id": "trabajar.2",
+       "es": "tú trabajas",
+       "lv": "sa töötad"
+      },
+      {
+       "id": "trabajar.3",
+       "es": "él / ella trabaja",
+       "lv": "ta töötab"
+      },
+      {
+       "id": "trabajar.4",
+       "es": "nosotros trabajamos",
+       "lv": "me töötame"
+      },
+      {
+       "id": "trabajar.5",
+       "es": "vosotros trabajáis",
+       "lv": "te töötate"
+      },
+      {
+       "id": "trabajar.6",
+       "es": "ellos / ellas trabajan",
+       "lv": "nad töötavad"
+      }
+     ],
+     "id": "g-trabajar"
+    },
+    {
+     "title": "*preguntar*",
+     "items": [
+      {
+       "id": "preguntar.1",
+       "es": "yo pregunto",
+       "lv": "ma küsin"
+      },
+      {
+       "id": "preguntar.2",
+       "es": "tú preguntas",
+       "lv": "sa küsid"
+      },
+      {
+       "id": "preguntar.3",
+       "es": "él / ella pregunta",
+       "lv": "ta küsib"
+      },
+      {
+       "id": "preguntar.4",
+       "es": "nosotros preguntamos",
+       "lv": "me küsime"
+      },
+      {
+       "id": "preguntar.5",
+       "es": "vosotros preguntáis",
+       "lv": "te küsite"
+      },
+      {
+       "id": "preguntar.6",
+       "es": "ellos / ellas preguntan",
+       "lv": "nad küsivad"
+      }
+     ],
+     "id": "g-preguntar"
+    },
+    {
+     "title": "*responder*",
+     "items": [
+      {
+       "id": "responder.1",
+       "es": "yo respondo",
+       "lv": "ma vastan"
+      },
+      {
+       "id": "responder.2",
+       "es": "tú respondes",
+       "lv": "sa vastad"
+      },
+      {
+       "id": "responder.3",
+       "es": "él / ella responde",
+       "lv": "ta vastab"
+      },
+      {
+       "id": "responder.4",
+       "es": "nosotros respondemos",
+       "lv": "me vastame"
+      },
+      {
+       "id": "responder.5",
+       "es": "vosotros respondéis",
+       "lv": "te vastate"
+      },
+      {
+       "id": "responder.6",
+       "es": "ellos / ellas responden",
+       "lv": "nad vastavad"
+      }
+     ],
+     "id": "g-responder"
+    },
+    {
+     "title": "*hacer cuentas*",
+     "items": [
+      {
+       "id": "cuentas.1",
+       "es": "yo hago cuentas",
+       "lv": "ma arvutan"
+      },
+      {
+       "id": "cuentas.2",
+       "es": "tú haces cuentas",
+       "lv": "sa arvutad"
+      },
+      {
+       "id": "cuentas.3",
+       "es": "él / ella hace cuentas",
+       "lv": "ta arvutab"
+      },
+      {
+       "id": "cuentas.4",
+       "es": "nosotros hacemos cuentas",
+       "lv": "me arvutame"
+      },
+      {
+       "id": "cuentas.5",
+       "es": "vosotros hacéis cuentas",
+       "lv": "te arvutate"
+      },
+      {
+       "id": "cuentas.6",
+       "es": "ellos / ellas hacen cuentas",
+       "lv": "nad arvutavad"
+      }
+     ],
+     "id": "g-cuentas"
+    },
+    {
+     "title": "*dibujar*",
+     "items": [
+      {
+       "id": "dibujar.1",
+       "es": "yo dibujo",
+       "lv": "ma joonistan"
+      },
+      {
+       "id": "dibujar.2",
+       "es": "tú dibujas",
+       "lv": "sa joonistad"
+      },
+      {
+       "id": "dibujar.3",
+       "es": "él / ella dibuja",
+       "lv": "ta joonistab"
+      },
+      {
+       "id": "dibujar.4",
+       "es": "nosotros dibujamos",
+       "lv": "me joonistame"
+      },
+      {
+       "id": "dibujar.5",
+       "es": "vosotros dibujáis",
+       "lv": "te joonistate"
+      },
+      {
+       "id": "dibujar.6",
+       "es": "ellos / ellas dibujan",
+       "lv": "nad joonistavad"
+      }
+     ],
+     "id": "g-dibujar"
+    },
+    {
+     "title": "*hacer*",
+     "items": [
+      {
+       "id": "hacer.1",
+       "es": "yo hago",
+       "lv": "ma teen"
+      },
+      {
+       "id": "hacer.2",
+       "es": "tú haces",
+       "lv": "sa teed"
+      },
+      {
+       "id": "hacer.3",
+       "es": "él / ella hace",
+       "lv": "ta teeb"
+      },
+      {
+       "id": "hacer.4",
+       "es": "nosotros hacemos",
+       "lv": "me teeme"
+      },
+      {
+       "id": "hacer.5",
+       "es": "vosotros hacéis",
+       "lv": "te teete"
+      },
+      {
+       "id": "hacer.6",
+       "es": "ellos / ellas hacen",
+       "lv": "nad teevad"
+      }
+     ],
+     "id": "g-hacer"
+    }
+   ]
+  }
+ ]
+}

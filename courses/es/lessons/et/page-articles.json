@@ -1,0 +1,470 @@
+{
+ "id": "pageArticles",
+ "title": "Artiklid",
+ "subtitle": "el, la, los, las, un, una",
+ "intro": "Eesti keeles ei ole artikleid ega grammatilist sugu, aga hispaania nimisõnal on alati sugu. Seepärast on nimisõnu kõige parem õppida koos artikliga.",
+ "sections": [
+  {
+   "key": "piemeri",
+   "title": "Artiklite näited",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a1.1",
+       "es": "la mesa",
+       "lv": "laud"
+      },
+      {
+       "id": "a1.2",
+       "es": "la puerta",
+       "lv": "uks"
+      },
+      {
+       "id": "a1.3",
+       "es": "el cuchillo",
+       "lv": "nuga"
+      },
+      {
+       "id": "a1.4",
+       "es": "la niña",
+       "lv": "tüdruk"
+      }
+     ]
+    },
+    {
+     "title": "Artiklite vormid",
+     "items": [
+      {
+       "id": "a2.0",
+       "lv": "Hispaania keeles on ainult kaks sugu: mees- ja naissugu."
+      },
+      {
+       "id": "a2.1",
+       "es": "el libro — los libros",
+       "lv": "meessugu: raamat — raamatud"
+      },
+      {
+       "id": "a2.2",
+       "es": "la casa — las casas",
+       "lv": "naissugu: maja — majad"
+      },
+      {
+       "id": "a2.3",
+       "es": "un libro — unos libros",
+       "lv": "(üks) raamat — mõned raamatud"
+      },
+      {
+       "id": "a2.4",
+       "es": "una casa — unas casas",
+       "lv": "(üks) maja — mõned majad"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "el",
+   "title": "Sageli EL",
+   "intro": "EL on sageli meesisikutel, nädalapäevadel, kuudel, enamikul aastaaegadel ja teatud lõppudega sõnadel.",
+   "groups": [
+    {
+     "title": "Reeglid",
+     "items": [
+      {
+       "id": "b1.1",
+       "rule": "-o",
+       "es": "el libro, el perro",
+       "lv": "sageli EL, aga mitte alati"
+      },
+      {
+       "id": "b1.2",
+       "rule": "-or",
+       "es": "el color, el amor",
+       "lv": ""
+      },
+      {
+       "id": "b1.3",
+       "rule": "-aje",
+       "es": "el viaje, el mensaje",
+       "lv": ""
+      },
+      {
+       "id": "b1.4",
+       "rule": "meesisikud",
+       "es": "el hombre, el padre",
+       "lv": ""
+      },
+      {
+       "id": "b1.5",
+       "rule": "meeste elukutsed",
+       "es": "el profesor, el médico",
+       "lv": ""
+      },
+      {
+       "id": "b1.6",
+       "rule": "automargid",
+       "es": "el BMW, el Mercedes",
+       "lv": "sest *el coche* — auto"
+      },
+      {
+       "id": "b1.7",
+       "rule": "nädalapäevad",
+       "es": "el lunes, el martes",
+       "lv": ""
+      },
+      {
+       "id": "b1.8",
+       "rule": "kuud",
+       "es": "(el) agosto, (el) diciembre",
+       "lv": "lauses tavaliselt ilma artiklita: *en agosto* — augustis"
+      },
+      {
+       "id": "b1.9",
+       "rule": "aastaajad",
+       "es": "el verano, el invierno",
+       "lv": "aga *la primavera* — kevad"
+      },
+      {
+       "id": "b1.10",
+       "rule": "värvid nimisõnadena",
+       "es": "el rojo, el azul",
+       "lv": "punane värv, sinine värv"
+      }
+     ]
+    },
+    {
+     "title": "Näited",
+     "items": [
+      {
+       "id": "b2.1",
+       "es": "el hombre",
+       "lv": "mees"
+      },
+      {
+       "id": "b2.2",
+       "es": "el padre",
+       "lv": "isa"
+      },
+      {
+       "id": "b2.3",
+       "es": "el lunes",
+       "lv": "esmaspäev"
+      },
+      {
+       "id": "b2.4",
+       "es": "el verano",
+       "lv": "suvi"
+      },
+      {
+       "id": "b2.5",
+       "es": "el profesor",
+       "lv": "õpetaja"
+      },
+      {
+       "id": "b2.6",
+       "es": "el ordenador",
+       "lv": "arvuti"
+      },
+      {
+       "id": "b2.7",
+       "es": "el libro",
+       "lv": "raamat"
+      },
+      {
+       "id": "b2.8",
+       "es": "el viaje",
+       "lv": "reis"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "la",
+   "title": "Sageli LA",
+   "intro": "LA on sageli naisisikutel ja sõnadel, mille lõpp on -a, -ción, -sión, -dad, -tad, -tud, -umbre.",
+   "groups": [
+    {
+     "title": "Reeglid",
+     "items": [
+      {
+       "id": "c1.1",
+       "rule": "-a",
+       "es": "la casa, la mesa",
+       "lv": "sageli LA, aga mitte alati"
+      },
+      {
+       "id": "c1.2",
+       "rule": "-ción",
+       "es": "la canción, la estación",
+       "lv": ""
+      },
+      {
+       "id": "c1.3",
+       "rule": "-sión",
+       "es": "la televisión",
+       "lv": ""
+      },
+      {
+       "id": "c1.4",
+       "rule": "-dad",
+       "es": "la ciudad, la universidad",
+       "lv": ""
+      },
+      {
+       "id": "c1.5",
+       "rule": "-tad",
+       "es": "la libertad",
+       "lv": ""
+      },
+      {
+       "id": "c1.6",
+       "rule": "-tud",
+       "es": "la juventud",
+       "lv": ""
+      },
+      {
+       "id": "c1.7",
+       "rule": "-umbre",
+       "es": "la costumbre",
+       "lv": ""
+      },
+      {
+       "id": "c1.8",
+       "rule": "naisisikud",
+       "es": "la mujer, la madre",
+       "lv": ""
+      },
+      {
+       "id": "c1.9",
+       "rule": "naiste elukutsed",
+       "es": "la profesora, la médica",
+       "lv": ""
+      },
+      {
+       "id": "c1.10",
+       "rule": "mootorrattamargid",
+       "es": "la Harley-Davidson, la Yamaha",
+       "lv": "sest *la moto* — mootorratas"
+      },
+      {
+       "id": "c1.11",
+       "rule": "tähed",
+       "es": "la a, la be",
+       "lv": "täht a, täht b"
+      }
+     ]
+    },
+    {
+     "title": "Näited",
+     "items": [
+      {
+       "id": "c2.1",
+       "es": "la mujer",
+       "lv": "naine"
+      },
+      {
+       "id": "c2.2",
+       "es": "la madre",
+       "lv": "ema"
+      },
+      {
+       "id": "c2.3",
+       "es": "la casa",
+       "lv": "maja"
+      },
+      {
+       "id": "c2.4",
+       "es": "la canción",
+       "lv": "laul"
+      },
+      {
+       "id": "c2.5",
+       "es": "la ciudad",
+       "lv": "linn"
+      },
+      {
+       "id": "c2.6",
+       "es": "la universidad",
+       "lv": "ülikool"
+      },
+      {
+       "id": "c2.7",
+       "es": "la libertad",
+       "lv": "vabadus"
+      },
+      {
+       "id": "c2.8",
+       "es": "la televisión",
+       "lv": "televisioon"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "dsk",
+   "title": "Mitmuses LOS ja LAS",
+   "intro": "Mitmuses saab *el*-ist *los* ja *la*-st *las*. Kui rühmas on nii mehi kui ka naisi, öeldakse *los*.",
+   "groups": [
+    {
+     "title": "Reeglid",
+     "items": [
+      {
+       "id": "d1.1",
+       "rule": "täishäälik + s",
+       "es": "la mesa → las mesas",
+       "lv": "laud → lauad"
+      },
+      {
+       "id": "d1.2",
+       "rule": "kaashäälik + es",
+       "es": "el color → los colores",
+       "lv": "värv → värvid"
+      },
+      {
+       "id": "d1.3",
+       "rule": "z muutub c-ks",
+       "es": "el lápiz → los lápices",
+       "lv": "pliiats → pliiatsid"
+      },
+      {
+       "id": "d1.4",
+       "rule": "-ción: rõhumärk kaob",
+       "es": "la canción → las canciones",
+       "lv": "laul → laulud"
+      },
+      {
+       "id": "d1.5",
+       "rule": "ei muutu",
+       "es": "el lunes → los lunes",
+       "lv": "esmaspäev → esmaspäevad"
+      }
+     ]
+    },
+    {
+     "title": "Näited",
+     "items": [
+      {
+       "id": "d2.1",
+       "es": "los padres",
+       "lv": "vanemad (isa ja ema)"
+      },
+      {
+       "id": "d2.2",
+       "es": "los niños",
+       "lv": "lapsed (ka poisid ja tüdrukud koos)"
+      },
+      {
+       "id": "d2.3",
+       "es": "las niñas",
+       "lv": "tüdrukud"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "agua",
+   "title": "Miks *el agua*?",
+   "intro": "Sõna *agua* (vesi) on naissoost. Kui selline sõna algab rõhulise a või ha-ga, öeldakse ainsuses vahetult selle ees *la* asemel *el* ja *una* asemel tavaliselt *un*. Omadussõna jääb naissoo vormi.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e1.1",
+       "es": "el agua fría — las aguas",
+       "lv": "külm vesi — veed"
+      },
+      {
+       "id": "e1.2",
+       "es": "el águila — un águila — las águilas",
+       "lv": "kotkas — (üks) kotkas — kotkad"
+      },
+      {
+       "id": "e1.3",
+       "es": "el hambre",
+       "lv": "nälg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "iznemumi",
+   "title": "Tähtsad erandid / tuleb õppida koos artikliga",
+   "intro": "Mõne sõna artiklit ei saa lõpu järgi kindlalt määrata. Neid on kõige parem õppida koos artikliga.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "f1.1",
+       "es": "el día",
+       "lv": "päev"
+      },
+      {
+       "id": "f1.2",
+       "es": "el problema",
+       "lv": "probleem"
+      },
+      {
+       "id": "f1.3",
+       "es": "el mapa",
+       "lv": "maakaart"
+      },
+      {
+       "id": "f1.4",
+       "es": "el idioma",
+       "lv": "keel"
+      },
+      {
+       "id": "f1.5",
+       "es": "el sofá",
+       "lv": "diivan"
+      },
+      {
+       "id": "f1.6",
+       "es": "la mano",
+       "lv": "käsi"
+      },
+      {
+       "id": "f1.7",
+       "es": "la foto",
+       "lv": "foto"
+      },
+      {
+       "id": "f1.8",
+       "es": "la flor",
+       "lv": "lill"
+      },
+      {
+       "id": "f1.9",
+       "es": "la noche",
+       "lv": "öö"
+      },
+      {
+       "id": "f1.10",
+       "es": "la leche",
+       "lv": "piim"
+      },
+      {
+       "id": "f1.11",
+       "es": "el coche",
+       "lv": "auto"
+      },
+      {
+       "id": "f1.12",
+       "es": "la sartén",
+       "lv": "pann"
+      },
+      {
+       "id": "f1.13",
+       "lv": "Lõpud ja sõnarühmad aitavad artiklit ära arvata, aga need ei ole 100% kindel reegel. Kui sa ei ole kindel, õpi sõna koos artikliga."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

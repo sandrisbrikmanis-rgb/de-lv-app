@@ -1,0 +1,504 @@
+{
+ "id": "pageConsonants",
+ "title": "Kaashäälikud ja täheühendid",
+ "subtitle": "h, j, g, c, z, qu, ll, ñ, r, b/v, ch",
+ "intro": "Mõned hispaania kaashäälikud ja täheühendid kõlavad teisiti, kui eestlane ootaks. Siin on algajale kõige tähtsamad näited.",
+ "sections": [
+  {
+   "key": "h",
+   "title": "h",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "h.0",
+       "lv": "Tähte h hispaania keeles ei hääldata."
+      },
+      {
+       "id": "h.1",
+       "es": "hola",
+       "lv": "tere",
+       "ipa": "Ola"
+      },
+      {
+       "id": "h.2",
+       "es": "hombre",
+       "lv": "mees",
+       "ipa": "OMbre"
+      },
+      {
+       "id": "h.3",
+       "es": "hacer",
+       "lv": "tegema",
+       "ipa": "aTHER"
+      },
+      {
+       "id": "h.4",
+       "es": "ahora",
+       "lv": "nüüd",
+       "ipa": "aOra"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "j",
+   "title": "j, ge, gi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "j.0",
+       "lv": "Täht j ning g e ja i ees kõlavad nagu eesti h, ainult tugevamalt."
+      },
+      {
+       "id": "j.1",
+       "es": "jugar",
+       "lv": "mängima",
+       "ipa": "huGAR"
+      },
+      {
+       "id": "j.2",
+       "es": "hijo",
+       "lv": "poeg",
+       "ipa": "Iho"
+      },
+      {
+       "id": "j.3",
+       "es": "gente",
+       "lv": "inimesed, rahvas",
+       "ipa": "HENte"
+      },
+      {
+       "id": "j.4",
+       "es": "girar",
+       "lv": "pöörama",
+       "ipa": "hiRAR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "g",
+   "title": "ga, go, gu, gue, gui, güe",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "g.0",
+       "lv": "a, o, u ja kaashäälikute ees kõlab g nagu heliline g. Ühendites gue ja gui u-d ei hääldata; kui u-d tuleb hääldada, kirjutatakse ü."
+      },
+      {
+       "id": "g.1",
+       "es": "gato",
+       "lv": "kass",
+       "ipa": "GAto"
+      },
+      {
+       "id": "g.2",
+       "es": "gusta",
+       "lv": "meeldib",
+       "ipa": "GUSta"
+      },
+      {
+       "id": "g.3",
+       "es": "seguir",
+       "lv": "järgnema",
+       "ipa": "seGIR"
+      },
+      {
+       "id": "g.4",
+       "es": "guitarra",
+       "lv": "kitarr",
+       "ipa": "giTArra"
+      },
+      {
+       "id": "g.5",
+       "es": "pingüino",
+       "lv": "pingviin",
+       "ipa": "pinGUIno"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "c",
+   "title": "c ja z",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "c.0",
+       "lv": "ca, co, cu kõlavad nagu k. ce, ci ja z hääldatakse Hispaanias nii, et keeleots on hammaste vahel, nagu th inglise sõnas „think”; sulgudes kirjutame selle th."
+      },
+      {
+       "id": "c.1",
+       "es": "casa",
+       "lv": "maja",
+       "ipa": "KAsa"
+      },
+      {
+       "id": "c.2",
+       "es": "cuchillo",
+       "lv": "nuga",
+       "ipa": "kuTŠIjo"
+      },
+      {
+       "id": "c.3",
+       "es": "cinco",
+       "lv": "viis",
+       "ipa": "THINko"
+      },
+      {
+       "id": "c.4",
+       "es": "cereza",
+       "lv": "kirss",
+       "ipa": "theREtha"
+      },
+      {
+       "id": "c.5",
+       "es": "zapato",
+       "lv": "king",
+       "ipa": "thaPAto"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "qu",
+   "title": "qu",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "q.0",
+       "lv": "qu kõlab nagu k, u-d ei hääldata (saksa keeles kõlab qu nagu kv)."
+      },
+      {
+       "id": "q.1",
+       "es": "que",
+       "lv": "et",
+       "ipa": "ke"
+      },
+      {
+       "id": "q.2",
+       "es": "quién",
+       "lv": "kes?",
+       "ipa": "kjen"
+      },
+      {
+       "id": "q.3",
+       "es": "aquí",
+       "lv": "siin",
+       "ipa": "aKI"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ll",
+   "title": "ll ja y",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "l.0",
+       "lv": "ll ning täishääliku ees olev y kõlavad nagu eesti j. Sõna *y* (ja) kõlab nagu i."
+      },
+      {
+       "id": "l.1",
+       "es": "llamar",
+       "lv": "kutsuma, hüüdma",
+       "ipa": "jaMAR"
+      },
+      {
+       "id": "l.2",
+       "es": "calle",
+       "lv": "tänav",
+       "ipa": "KAje"
+      },
+      {
+       "id": "l.3",
+       "es": "yo",
+       "lv": "es",
+       "ipa": "sest"
+      },
+      {
+       "id": "l.4",
+       "es": "playa",
+       "lv": "rand",
+       "ipa": "PLAja"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "n",
+   "title": "ñ",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.0",
+       "lv": "ñ kõlab nagu nj sõnas „kanjon”."
+      },
+      {
+       "id": "n.1",
+       "es": "niño",
+       "lv": "laps",
+       "ipa": "NInjo"
+      },
+      {
+       "id": "n.2",
+       "es": "año",
+       "lv": "aasta",
+       "ipa": "Anjo"
+      },
+      {
+       "id": "n.3",
+       "es": "España",
+       "lv": "Hispaania",
+       "ipa": "esPAnja"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "r",
+   "title": "r ja rr",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "r.0",
+       "lv": "Üks r sõna sees — üks keelelöök. rr ja r sõna alguses — mitu keelelööki. See muudab tähendust."
+      },
+      {
+       "id": "r.1",
+       "es": "pero",
+       "lv": "aga",
+       "ipa": "PEro"
+      },
+      {
+       "id": "r.2",
+       "es": "perro",
+       "lv": "koer",
+       "ipa": "PErro"
+      },
+      {
+       "id": "r.3",
+       "es": "caro",
+       "lv": "kallis",
+       "ipa": "KAro"
+      },
+      {
+       "id": "r.4",
+       "es": "carro",
+       "lv": "vanker",
+       "ipa": "KArro"
+      },
+      {
+       "id": "r.5",
+       "es": "rojo",
+       "lv": "punane",
+       "ipa": "RRoho"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "bv",
+   "title": "b ja v",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "b.0",
+       "lv": "b ja v kõlavad ühtemoodi — nagu heliline b. Täishäälikute vahel huuled päriselt ei sulgu, seetõttu on häälik pehmem."
+      },
+      {
+       "id": "b.1",
+       "es": "vaso",
+       "lv": "klaas",
+       "ipa": "BAso"
+      },
+      {
+       "id": "b.2",
+       "es": "bueno",
+       "lv": "hea",
+       "ipa": "BUEno"
+      },
+      {
+       "id": "b.3",
+       "es": "vivir",
+       "lv": "elama",
+       "ipa": "biBIR"
+      },
+      {
+       "id": "b.4",
+       "es": "lobo",
+       "lv": "hunt",
+       "ipa": "LObo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ch",
+   "title": "ch",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "ch.0",
+       "lv": "ch kõlab nagu tš sõnas „tšello”."
+      },
+      {
+       "id": "ch.1",
+       "es": "chico",
+       "lv": "poiss, noormees",
+       "ipa": "TŠIko"
+      },
+      {
+       "id": "ch.2",
+       "es": "leche",
+       "lv": "piim",
+       "ipa": "LEtše"
+      },
+      {
+       "id": "ch.3",
+       "es": "noche",
+       "lv": "öö",
+       "ipa": "NOtše"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "d",
+   "title": "d ja s",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.0",
+       "lv": "d on sõna lõpus ja täishäälikute vahel väga pehme. s kõlab alati nagu eesti s, mitte kunagi nagu heliline z (saksa *Rose* — roos)."
+      },
+      {
+       "id": "d.1",
+       "es": "usted",
+       "lv": "Teie",
+       "ipa": "usTED"
+      },
+      {
+       "id": "d.2",
+       "es": "nada",
+       "lv": "mitte midagi",
+       "ipa": "NAda"
+      },
+      {
+       "id": "d.3",
+       "es": "rosa",
+       "lv": "roos",
+       "ipa": "RRosa"
+      },
+      {
+       "id": "d.4",
+       "es": "mesa",
+       "lv": "laud",
+       "ipa": "MEsa"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "x",
+   "title": "x",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "x.0",
+       "lv": "x kõlab tavaliselt nagu ks. Sõnas *México* hääldatakse x nagu h."
+      },
+      {
+       "id": "x.1",
+       "es": "taxi",
+       "lv": "takso",
+       "ipa": "TAKsi"
+      },
+      {
+       "id": "x.2",
+       "es": "examen",
+       "lv": "eksam",
+       "ipa": "ekSAmen"
+      },
+      {
+       "id": "x.3",
+       "es": "México",
+       "lv": "Mehhiko",
+       "ipa": "MEhiko"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kopsavilkums",
+   "title": "Kokkuvõte",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s.1",
+       "lv": "*h* → ei hääldata"
+      },
+      {
+       "id": "s.2",
+       "lv": "*j*, *ge*, *gi* → h"
+      },
+      {
+       "id": "s.3",
+       "lv": "*ce*, *ci*, *z* → th"
+      },
+      {
+       "id": "s.4",
+       "lv": "*qu* → k"
+      },
+      {
+       "id": "s.5",
+       "lv": "*ll*, *y* → j"
+      },
+      {
+       "id": "s.6",
+       "lv": "*ñ* → nj"
+      },
+      {
+       "id": "s.7",
+       "lv": "*rr* → mitu keelelööki"
+      },
+      {
+       "id": "s.8",
+       "lv": "*v* → b"
+      },
+      {
+       "id": "s.9",
+       "lv": "*ch* → tš"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

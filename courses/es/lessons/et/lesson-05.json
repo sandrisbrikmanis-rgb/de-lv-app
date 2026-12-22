@@ -1,0 +1,509 @@
+{
+ "id": "lesson5",
+ "title": "Õppetund 5",
+ "subtitle": "¿A quién?, a inimeste ees, estar sentado ja naissugu",
+ "intro": "Viies õppetund: küsimus ¿a quién?, a inimeste ees, istuma ja naissugu lõpuga -a.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialoogid / laused",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Quién está sentado y pregunta? El profesor está sentado y pregunta.",
+       "lv": "Kes istub ja küsib? Õpetaja istub ja küsib."
+      },
+      {
+       "id": "d.2",
+       "es": "¿Quién está de pie y responde? El alumno está de pie y responde.",
+       "lv": "Kes seisab ja vastab? Õpilane seisab ja vastab."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Cómo responde el alumno? El alumno responde bien.",
+       "lv": "Kuidas õpilane vastab? Õpilane vastab hästi."
+      },
+      {
+       "id": "d.4",
+       "es": "¿A quién elogia el profesor? El profesor elogia al alumno.",
+       "lv": "Keda õpetaja kiidab? Õpetaja kiidab õpilast."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Cómo es el alumno? El alumno es pequeño.",
+       "lv": "Milline on õpilane? Õpilane on väike."
+      },
+      {
+       "id": "d.6",
+       "es": "¿El alumno es pequeño o grande? Es pequeño.",
+       "lv": "Kas õpilane on väike või suur? Ta on väike."
+      },
+      {
+       "id": "d.7",
+       "es": "¿A quién pregunta la profesora? La profesora pregunta a la alumna.",
+       "lv": "Kellelt õpetajanna küsib? Õpetajanna küsib koolitüdrukult."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Cómo responde la alumna? La alumna responde mal.",
+       "lv": "Kuidas koolitüdruk vastab? Koolitüdruk vastab halvasti."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Qué hace la profesora? Reprende a la alumna.",
+       "lv": "Mida õpetajanna teeb? Ta noomib koolitüdrukut."
+      },
+      {
+       "id": "d.10",
+       "es": "La alumna no es pequeña, es grande.",
+       "lv": "Koolitüdruk ei ole väike, ta on suur."
+      },
+      {
+       "id": "d.11",
+       "es": "Un niño juega. El niño es obediente.",
+       "lv": "Laps mängib. Laps on sõnakuulelik."
+      },
+      {
+       "id": "d.12",
+       "es": "La madre ama al niño. El padre elogia al niño.",
+       "lv": "Ema armastab last. Isa kiidab last."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Sõnad",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "estar sentado",
+       "lv": "istuma",
+       "ipa": "esTAR senTAdo"
+      },
+      {
+       "id": "v.2",
+       "es": "preguntar",
+       "lv": "küsima",
+       "ipa": "pregunTAR"
+      },
+      {
+       "id": "v.3",
+       "es": "el profesor",
+       "lv": "õpetaja",
+       "ipa": "el profeSOR"
+      },
+      {
+       "id": "v.4",
+       "es": "bien",
+       "lv": "hästi",
+       "ipa": "bjen"
+      },
+      {
+       "id": "v.5",
+       "es": "¿a quién?",
+       "lv": "keda? kellelt? kellele? (inimese kohta)",
+       "ipa": "a kjen"
+      },
+      {
+       "id": "v.6",
+       "es": "elogiar",
+       "lv": "kiitma",
+       "ipa": "eloHJAR"
+      },
+      {
+       "id": "v.7",
+       "es": "el alumno",
+       "lv": "õpilane, koolipoiss",
+       "ipa": "el aLUMno"
+      },
+      {
+       "id": "v.8",
+       "es": "pequeño",
+       "lv": "väike",
+       "ipa": "peKEnjo"
+      },
+      {
+       "id": "v.9",
+       "es": "grande",
+       "lv": "suur",
+       "ipa": "GRANde"
+      },
+      {
+       "id": "v.10",
+       "es": "la profesora",
+       "lv": "õpetajanna",
+       "ipa": "la profeSOra"
+      },
+      {
+       "id": "v.11",
+       "es": "la alumna",
+       "lv": "koolitüdruk, naisõpilane",
+       "ipa": "la aLUMna"
+      },
+      {
+       "id": "v.12",
+       "es": "mal",
+       "lv": "halvasti",
+       "ipa": "mal"
+      },
+      {
+       "id": "v.13",
+       "es": "reprender",
+       "lv": "noomima",
+       "ipa": "rreprenDER"
+      },
+      {
+       "id": "v.14",
+       "es": "o",
+       "lv": "või",
+       "ipa": "o"
+      },
+      {
+       "id": "v.15",
+       "es": "el niño",
+       "lv": "laps",
+       "ipa": "el NInjo"
+      },
+      {
+       "id": "v.16",
+       "es": "obediente",
+       "lv": "sõnakuulelik",
+       "ipa": "obeDJENte"
+      },
+      {
+       "id": "v.17",
+       "es": "la madre",
+       "lv": "ema",
+       "ipa": "la MAdre"
+      },
+      {
+       "id": "v.18",
+       "es": "amar",
+       "lv": "armastama",
+       "ipa": "aMAR"
+      },
+      {
+       "id": "v.19",
+       "es": "el padre",
+       "lv": "isa",
+       "ipa": "el PAdre"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Hääldus",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Kui sõna lõpus on täishäälik, n või s, on rõhk eelviimasel silbil: *alumno* (aLUMno), *pequeño* (peKEnjo). Kui sõna lõpus on mõni muu kaashäälik, on rõhk viimasel silbil: *profesor* (profeSOR), *amar* (aMAR)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Kui rõhk on mujal, kirjutatakse rõhumärk: *quién*, *también*."
+      },
+      {
+       "id": "i.3",
+       "lv": "Täht d kõlab täishäälikute vahel pehmelt, peaaegu nagu th inglise sõnas „this”: *sentado* (senTAdo)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatika",
+   "groups": [
+    {
+     "title": "1. Kes? Keda? Kellelt?",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Eesti keeles vastab alus küsimusele kes? või mis?, sihitis aga küsimusele keda? või mida?."
+      },
+      {
+       "id": "g1.2",
+       "lv": "Hispaania keeles küsitakse inimeste puhul aluse kohta *¿quién?*, sihitise kohta — *¿a quién?*. Asjade kohta küsitakse *¿qué?*."
+      },
+      {
+       "id": "g1.3",
+       "es": "¿Quién pregunta? — El profesor.",
+       "lv": "Kes küsib? — Õpetaja."
+      },
+      {
+       "id": "g1.4",
+       "es": "¿A quién elogia el profesor? — Al alumno.",
+       "lv": "Keda õpetaja kiidab? — Õpilast."
+      },
+      {
+       "id": "g1.5",
+       "es": "¿Qué coge el profesor? — Un libro.",
+       "lv": "Mille õpetaja võtab? — Raamatu."
+      }
+     ]
+    },
+    {
+     "title": "2. *a* inimeste ees",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Kui tegevus on suunatud kindlale inimesele, pannakse tema ette *a*. Asjade ette *a*-d ei panda. *a* + *el* sulavad kokku: *al*."
+      },
+      {
+       "id": "g2.2",
+       "es": "El padre elogia al niño.",
+       "lv": "Isa kiidab last."
+      },
+      {
+       "id": "g2.3",
+       "es": "La madre ama a la niña.",
+       "lv": "Ema armastab tüdrukut."
+      },
+      {
+       "id": "g2.4",
+       "es": "El padre coge el libro.",
+       "lv": "Isa võtab raamatu."
+      }
+     ]
+    },
+    {
+     "title": "3. *estar sentado* — istuma",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "yo estoy sentado",
+       "lv": "ma istun"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú estás sentado",
+       "lv": "sa istud"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella está sentado / sentada",
+       "lv": "ta istub"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros estamos sentados",
+       "lv": "me istume"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros estáis sentados",
+       "lv": "te istute"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas están sentados / sentadas",
+       "lv": "nad istuvad"
+      },
+      {
+       "id": "g3.7",
+       "lv": "Naine ütleb: *estoy sentada*."
+      }
+     ],
+     "id": "g-sent"
+    },
+    {
+     "title": "4. *preguntar a*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Kelleltki küsima on *preguntar a*. Ka siin pannakse inimese ette *a*."
+      },
+      {
+       "id": "g4.2",
+       "es": "¿A quién pregunta el profesor?",
+       "lv": "Kellelt õpetaja küsib?"
+      },
+      {
+       "id": "g4.3",
+       "es": "El profesor pregunta al alumno.",
+       "lv": "Õpetaja küsib õpilaselt."
+      }
+     ]
+    },
+    {
+     "title": "5. Naissugu lõpuga -a",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Paljude sõnade naissugu moodustatakse lõpuga -a."
+      },
+      {
+       "id": "g5.2",
+       "es": "el profesor → la profesora",
+       "lv": "õpetaja → õpetajanna"
+      },
+      {
+       "id": "g5.3",
+       "es": "el alumno → la alumna",
+       "lv": "õpilane → koolitüdruk"
+      },
+      {
+       "id": "g5.4",
+       "es": "el niño → la niña",
+       "lv": "poiss → tüdruk"
+      }
+     ]
+    },
+    {
+     "title": "6. *bien* ja *bueno*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*bien* ja *mal* vastavad küsimusele kuidas?: *responde bien*. *bueno* ja *malo* vastavad küsimusele milline?: *un alumno bueno*."
+      }
+     ]
+    },
+    {
+     "title": "7. Sõnajärg",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Väitlauses on tavaliselt: alus — verb — ülejäänu. Sõna *después* võib panna lause algusse või verbi järele."
+      },
+      {
+       "id": "g7.2",
+       "es": "Después la niña sale y trabaja.",
+       "lv": "Siis läheb tüdruk välja ja töötab."
+      },
+      {
+       "id": "g7.3",
+       "es": "La niña sale después y trabaja.",
+       "lv": "Tüdruk läheb siis välja ja töötab."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Tõlgi",
+   "intro": "Ütle hispaania keeles. Seejärel näed kaardil vastust.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Keda isa armastab?",
+       "es": "¿A quién ama el padre?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Keda õpetajanna kiidab?",
+       "es": "¿A quién elogia la profesora?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Mille sa võtad?",
+       "es": "¿Qué coges?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Kellelt sa küsid?",
+       "es": "¿A quién preguntas?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Keda õpetaja noomib?",
+       "es": "¿A quién reprende el profesor?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Õpetaja küsib õpilaselt.",
+       "es": "El profesor pregunta al alumno."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Kuidas õpilane vastab?",
+       "es": "¿Cómo responde el alumno?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Õpilane vastab halvasti.",
+       "es": "El alumno responde mal."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Kas koolitüdruk vastab halvasti?",
+       "es": "¿Responde mal la alumna?",
+       "also": [
+        "¿La alumna responde mal?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ei, koolitüdruk ei vasta halvasti, ta vastab hästi.",
+       "es": "No, la alumna no responde mal, responde bien."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Tüdruk võtab pastapliiatsi, pliiatsi ja noa.",
+       "es": "La niña coge el bolígrafo, el lápiz y el cuchillo.",
+       "also": [
+        "La niña coge un bolígrafo, un lápiz y un cuchillo."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Ta paneb noa ja pastapliiatsi maha.",
+       "es": "Deja el cuchillo y el bolígrafo.",
+       "also": [
+        "Ella deja el cuchillo y el bolígrafo."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Tüdruk läheb välja ja töötab.",
+       "es": "La niña sale y trabaja."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Milline on laps?",
+       "es": "¿Cómo es el niño?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Laps on sõnakuulelik.",
+       "es": "El niño es obediente."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Isa ja ema armastavad last.",
+       "es": "El padre y la madre aman al niño."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

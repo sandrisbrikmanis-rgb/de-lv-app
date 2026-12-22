@@ -1,0 +1,344 @@
+{
+ "id": "pagePronunciation",
+ "title": "Hääldus: täishäälikud ja rõhk",
+ "subtitle": "a, e, i, o, u; rõhk; diftongid",
+ "intro": "Hispaania keeles on ainult viis täishäälikut ja need kõlavad alati lühidalt ja selgelt. Kõige tähtsam on teada, milline silp on rõhuline.",
+ "sections": [
+  {
+   "key": "patskani",
+   "title": "Täishäälikud",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.0",
+       "lv": "Hispaania täishäälikud ei ole kunagi pikad nagu eesti aa, ee, ii. Täishääliku pikkus ei muuda tähendust. Rõhuline silp on sulgudes kirjutatud suurte tähtedega."
+      },
+      {
+       "id": "v.1",
+       "es": "casa",
+       "lv": "maja",
+       "ipa": "KAsa"
+      },
+      {
+       "id": "v.2",
+       "es": "mesa",
+       "lv": "laud",
+       "ipa": "MEsa"
+      },
+      {
+       "id": "v.3",
+       "es": "libro",
+       "lv": "raamat",
+       "ipa": "LIbro"
+      },
+      {
+       "id": "v.4",
+       "es": "ojo",
+       "lv": "silm",
+       "ipa": "Oho"
+      },
+      {
+       "id": "v.5",
+       "es": "uno",
+       "lv": "üks",
+       "ipa": "Uno"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "uzsvars",
+   "title": "Kus on rõhk?",
+   "groups": [
+    {
+     "title": "1. Sõna lõpus on täishäälik, n või s",
+     "items": [
+      {
+       "id": "u1.0",
+       "lv": "Rõhk on eelviimasel silbil."
+      },
+      {
+       "id": "u1.1",
+       "es": "casa",
+       "lv": "maja",
+       "ipa": "KAsa"
+      },
+      {
+       "id": "u1.2",
+       "es": "hablan",
+       "lv": "nad räägivad",
+       "ipa": "Ablan"
+      },
+      {
+       "id": "u1.3",
+       "es": "libros",
+       "lv": "raamatud",
+       "ipa": "LIbros"
+      }
+     ]
+    },
+    {
+     "title": "2. Sõna lõpus on muu kaashäälik",
+     "items": [
+      {
+       "id": "u2.0",
+       "lv": "Rõhk on viimasel silbil."
+      },
+      {
+       "id": "u2.1",
+       "es": "hablar",
+       "lv": "rääkima",
+       "ipa": "aBLAR"
+      },
+      {
+       "id": "u2.2",
+       "es": "ciudad",
+       "lv": "linn",
+       "ipa": "thjuDAD"
+      },
+      {
+       "id": "u2.3",
+       "es": "papel",
+       "lv": "paber",
+       "ipa": "paPEL"
+      }
+     ]
+    },
+    {
+     "title": "3. Rõhumärk",
+     "items": [
+      {
+       "id": "u3.0",
+       "lv": "Kui sõna ei järgi 1. ja 2. reeglit, kirjutatakse rõhulise täishääliku peale märk (´)."
+      },
+      {
+       "id": "u3.1",
+       "es": "café",
+       "lv": "kohv",
+       "ipa": "kaFE"
+      },
+      {
+       "id": "u3.2",
+       "es": "lápiz",
+       "lv": "pliiats",
+       "ipa": "LApith"
+      },
+      {
+       "id": "u3.3",
+       "es": "árbol",
+       "lv": "puu",
+       "ipa": "ARbol"
+      },
+      {
+       "id": "u3.4",
+       "es": "canción",
+       "lv": "laul",
+       "ipa": "kanTHJON"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "zime",
+   "title": "Rõhumärk muudab tähendust",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "z.1",
+       "es": "tú — tu",
+       "lv": "sina — sinu"
+      },
+      {
+       "id": "z.2",
+       "es": "él — el",
+       "lv": "tema — artikkel"
+      },
+      {
+       "id": "z.3",
+       "es": "sí — si",
+       "lv": "jah — kui"
+      },
+      {
+       "id": "z.4",
+       "es": "sé — se",
+       "lv": "ma tean — ennast, endale"
+      },
+      {
+       "id": "z.5",
+       "es": "qué — que",
+       "lv": "mis?, mida? — et"
+      },
+      {
+       "id": "z.6",
+       "lv": "Küsisõnadel on küsimuses alati rõhumärk: *¿qué?*, *¿quién?*, *¿dónde?*, *¿cuándo?*, *¿cómo?*, *¿cuánto?*"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "divskani",
+   "title": "Diftongid",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "w.0",
+       "lv": "Kui i või u on a, e või o kõrval, kõlavad mõlemad täishäälikud ühes silbis."
+      },
+      {
+       "id": "w.1",
+       "es": "hay",
+       "lv": "on, asub",
+       "ipa": "ai"
+      },
+      {
+       "id": "w.2",
+       "es": "seis",
+       "lv": "kuus",
+       "ipa": "seis"
+      },
+      {
+       "id": "w.3",
+       "es": "hoy",
+       "lv": "täna",
+       "ipa": "oi"
+      },
+      {
+       "id": "w.4",
+       "es": "auto",
+       "lv": "auto",
+       "ipa": "Auto"
+      },
+      {
+       "id": "w.5",
+       "es": "Europa",
+       "lv": "Euroopa",
+       "ipa": "euROpa"
+      },
+      {
+       "id": "w.6",
+       "es": "viene",
+       "lv": "tema (mees) tuleb",
+       "ipa": "BJEne"
+      },
+      {
+       "id": "w.7",
+       "es": "puerta",
+       "lv": "uks",
+       "ipa": "PUERta"
+      },
+      {
+       "id": "w.8",
+       "es": "gracias",
+       "lv": "aitäh",
+       "ipa": "GRAthjas"
+      },
+      {
+       "id": "w.9",
+       "es": "radio",
+       "lv": "raadio",
+       "ipa": "RRAdjo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "atsevisk",
+   "title": "Kaks täishäälikut eraldi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "x.0",
+       "lv": "Kui i või u peal on rõhumärk, kõlavad täishäälikud eri silpides."
+      },
+      {
+       "id": "x.1",
+       "es": "día",
+       "lv": "päev",
+       "ipa": "DIa"
+      },
+      {
+       "id": "x.2",
+       "es": "río",
+       "lv": "jõgi",
+       "ipa": "RRIo"
+      },
+      {
+       "id": "x.3",
+       "es": "país",
+       "lv": "maa, riik",
+       "ipa": "paIS"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "lekcijas",
+   "title": "1. ja 2. õppetunni hääldusmärkused",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "l.1",
+       "lv": "Tähte v hääldatakse samamoodi nagu b: *venir* (beNIR)."
+      },
+      {
+       "id": "l.2",
+       "lv": "Tähti ll hääldatakse nagu j: *ella* (Eja)."
+      },
+      {
+       "id": "l.3",
+       "lv": "Tähti qu hääldatakse nagu k: *quién* (kjen)."
+      },
+      {
+       "id": "l.4",
+       "lv": "Tähte j hääldatakse nagu h: *jugar* (huGAR), *trabajar* (trabaHAR)."
+      },
+      {
+       "id": "l.5",
+       "lv": "Tähte h ei hääldata: *hacer* (aTHER)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kopsavilkums",
+   "title": "Kokkuvõte",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s.1",
+       "lv": "5 täishäälikut — a, e, i, o, u — alati lühikesed ja selged."
+      },
+      {
+       "id": "s.2",
+       "lv": "Lõpus täishäälik, n või s → rõhk eelviimasel silbil."
+      },
+      {
+       "id": "s.3",
+       "lv": "Lõpus muu kaashäälik → rõhk viimasel silbil."
+      },
+      {
+       "id": "s.4",
+       "lv": "Muul juhul näitab rõhku märk: *café*, *lápiz*."
+      },
+      {
+       "id": "s.5",
+       "lv": "i ja u a, e, o kõrval → üks silp; *día*, *río* → kaks silpi."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

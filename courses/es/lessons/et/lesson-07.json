@@ -1,0 +1,454 @@
+{
+ "id": "lesson7",
+ "title": "Õppetund 7",
+ "subtitle": "Käskiv kõneviis, viisakas pöördumine ja mitmus",
+ "intro": "Seitsmes õppetund: käskiv kõneviis, viisakas pöördumine ja mitmus.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialoogid / laused",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Luis, ¡canta una canción! ¿Qué haces? Canto una canción.",
+       "lv": "Luis, laula üks laul! Mida sa teed? Ma laulan laulu."
+      },
+      {
+       "id": "d.2",
+       "es": "Luis y Elena, ¡cantad una canción! ¿Qué hacéis? Cantamos una canción.",
+       "lv": "Luis ja Elena, laulge üks laul! Mida te teete? Me laulame laulu."
+      },
+      {
+       "id": "d.3",
+       "es": "Señora García, ¡cante una canción, por favor! ¿Qué hace usted? Canto una canción.",
+       "lv": "Proua García, laulge palun üks laul! Mida Te teete? Ma laulan laulu."
+      },
+      {
+       "id": "d.4",
+       "es": "Luis, ¡cuenta los platos! ¿Qué hace Luis? Cuenta los platos.",
+       "lv": "Luis, loenda taldrikuid! Mida Luis teeb? Ta loendab taldrikuid."
+      },
+      {
+       "id": "d.5",
+       "es": "Luis y Elena, ¡contad los platos! ¿Qué hacen Luis y Elena? Cuentan los platos.",
+       "lv": "Luis ja Elena, loendage taldrikuid! Mida Luis ja Elena teevad? Nad loendavad taldrikuid."
+      },
+      {
+       "id": "d.6",
+       "es": "Señora García, ¡cuente los platos, por favor!",
+       "lv": "Proua García, loendage palun taldrikuid!"
+      },
+      {
+       "id": "d.7",
+       "es": "Luis, ¡abre la ventana! ¿Qué hace Luis? Abre la ventana.",
+       "lv": "Luis, tee aken lahti! Mida Luis teeb? Ta teeb akna lahti."
+      },
+      {
+       "id": "d.8",
+       "es": "Luis y Elena, ¡abrid las ventanas! ¿Qué hacen Luis y Elena? Abren las ventanas.",
+       "lv": "Luis ja Elena, tehke aknad lahti! Mida Luis ja Elena teevad? Nad teevad aknad lahti."
+      },
+      {
+       "id": "d.9",
+       "es": "Señora García, ¡abra todas las ventanas, por favor!",
+       "lv": "Proua García, tehke palun kõik aknad lahti!"
+      },
+      {
+       "id": "d.10",
+       "es": "La señora García abre todas las ventanas.",
+       "lv": "Proua García teeb kõik aknad lahti."
+      },
+      {
+       "id": "d.11",
+       "es": "Es el espejo. Son los espejos.",
+       "lv": "See on peegel. Need on peeglid."
+      },
+      {
+       "id": "d.12",
+       "es": "Es el trapo. Son los trapos.",
+       "lv": "See on lapp. Need on lapid."
+      },
+      {
+       "id": "d.13",
+       "es": "Es la pala de cavar. Son las palas de cavar.",
+       "lv": "See on labidas. Need on labidad."
+      },
+      {
+       "id": "d.14",
+       "es": "Es la escoba. Son las escobas.",
+       "lv": "See on luud. Need on luuad."
+      },
+      {
+       "id": "d.15",
+       "es": "Es la pala. Son las palas.",
+       "lv": "See on kühvel. Need on kühvlid."
+      },
+      {
+       "id": "d.16",
+       "es": "Es el cuenco. Son los cuencos.",
+       "lv": "See on kauss. Need on kausid."
+      },
+      {
+       "id": "d.17",
+       "es": "Es la habitación. Son las habitaciones.",
+       "lv": "See on tuba. Need on toad."
+      },
+      {
+       "id": "d.18",
+       "es": "Es la orilla. Son las orillas.",
+       "lv": "See on kallas. Need on kaldad."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Sõnad",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "cantar",
+       "lv": "laulma",
+       "ipa": "kanTAR"
+      },
+      {
+       "id": "v.2",
+       "es": "¡canta!",
+       "lv": "laula!",
+       "ipa": "KANta"
+      },
+      {
+       "id": "v.3",
+       "es": "¡cantad!",
+       "lv": "laulge! (sõpradele)",
+       "ipa": "kanTAD"
+      },
+      {
+       "id": "v.4",
+       "es": "¡cante usted!",
+       "lv": "laulge! (viisakalt)",
+       "ipa": "KANte usTED"
+      },
+      {
+       "id": "v.5",
+       "es": "la canción",
+       "lv": "laul",
+       "ipa": "la kanTHJON"
+      },
+      {
+       "id": "v.6",
+       "es": "usted",
+       "lv": "Teie",
+       "ipa": "usTED"
+      },
+      {
+       "id": "v.7",
+       "es": "contar",
+       "lv": "loendama",
+       "ipa": "konTAR"
+      },
+      {
+       "id": "v.8",
+       "es": "la señora",
+       "lv": "proua",
+       "ipa": "la seNJOra"
+      },
+      {
+       "id": "v.9",
+       "es": "abrir",
+       "lv": "avama, lahti tegema",
+       "ipa": "aBRIR"
+      },
+      {
+       "id": "v.10",
+       "es": "la ventana",
+       "lv": "aken",
+       "ipa": "la benTAna"
+      },
+      {
+       "id": "v.11",
+       "es": "todos, todas",
+       "lv": "kõik",
+       "ipa": "TOdos, TOdas"
+      },
+      {
+       "id": "v.12",
+       "es": "el espejo",
+       "lv": "peegel",
+       "ipa": "el esPEho"
+      },
+      {
+       "id": "v.13",
+       "es": "el trapo",
+       "lv": "lapp",
+       "ipa": "el TRApo"
+      },
+      {
+       "id": "v.14",
+       "es": "la pala de cavar",
+       "lv": "labidas",
+       "ipa": "la PAla de kaBAR"
+      },
+      {
+       "id": "v.15",
+       "es": "la escoba",
+       "lv": "luud",
+       "ipa": "la esKOba"
+      },
+      {
+       "id": "v.16",
+       "es": "la pala",
+       "lv": "kühvel, väike labidas",
+       "ipa": "la PAla"
+      },
+      {
+       "id": "v.17",
+       "es": "el cuenco",
+       "lv": "kauss",
+       "ipa": "el KUENko"
+      },
+      {
+       "id": "v.18",
+       "es": "la habitación",
+       "lv": "tuba",
+       "ipa": "la abitaTHJON"
+      },
+      {
+       "id": "v.19",
+       "es": "la orilla",
+       "lv": "kallas",
+       "ipa": "la oRIja"
+      },
+      {
+       "id": "v.20",
+       "es": "por favor",
+       "lv": "palun",
+       "ipa": "por faBOR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Hääldus",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Tähte c hääldatakse a, o ja u ees ning kaashääliku ees nagu k: *canta* (KANta), *escoba* (esKOba), *cuenco* (KUENko)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Tähte c hääldatakse Hispaanias e ja i ees nagu th: *canción* (kanTHJON), *habitación* (abitaTHJON)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Tähte d hääldatakse sõna lõpus väga nõrgalt: *usted* (usTED), *cantad* (kanTAD)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatika",
+   "groups": [
+    {
+     "title": "1. Käsk: *tú*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Käsk ühele inimesele (*tú*) on tavaliselt sama mis verbi vorm *él* olevikus."
+      },
+      {
+       "id": "g1.2",
+       "es": "¡canta!, ¡cuenta!, ¡abre!, ¡responde!",
+       "lv": "laula!, loenda!, ava!, vasta!"
+      },
+      {
+       "id": "g1.3",
+       "lv": "Mõnel verbil on käskiv vorm lühike ja see tuleb pähe õppida."
+      },
+      {
+       "id": "g1.4",
+       "es": "¡ven!, ¡ve!, ¡haz!, ¡sal!",
+       "lv": "tule! (venir), mine! (ir), tee! (hacer), mine välja! (salir)"
+      }
+     ]
+    },
+    {
+     "title": "2. Käsk: *vosotros*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Käsk mitmele sõbrale: põhivormi -r asemele kirjutatakse -d. Asesõna ei öelda."
+      },
+      {
+       "id": "g2.2",
+       "es": "¡cantad!, ¡contad!, ¡abrid!, ¡responded!, ¡venid!, ¡id!",
+       "lv": "laulge!, loendage!, avage!, vastake!, tulge!, minge!"
+      }
+     ],
+     "id": "g-vos"
+    },
+    {
+     "title": "3. Viisakas vorm *usted*",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Viisakas pöördumises on -ar-lõpuliste verbide lõpp -e, -er- ja -ir-lõpuliste verbide lõpp -a. *usted* võib seista verbi järel."
+      },
+      {
+       "id": "g3.2",
+       "es": "¡cante usted!, ¡cuente!, ¡abra!, ¡responda!, ¡venga!, ¡vaya!",
+       "lv": "laulge!, loendage!, avage!, vastake!, tulge!, minge! (viisakalt)"
+      },
+      {
+       "id": "g3.3",
+       "lv": "Viisakalt mitme inimese poole pöördudes lisatakse -n: *¡canten!, ¡abran!*. Asesõnadega *usted* ja *ustedes* on verbil sama vorm nagu asesõnadega *él* ja *ellos*: *¿Qué hace usted?*"
+      }
+     ],
+     "id": "g-usted"
+    },
+    {
+     "title": "4. o → ue: *contar*",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Rõhulises silbis on o asemel ue, nii nagu verbis *jugar* (u → ue)."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo cuento",
+       "lv": "ma loendan"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú cuentas",
+       "lv": "sa loendad"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella cuenta",
+       "lv": "ta loendab"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros contamos",
+       "lv": "me loendame"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros contáis",
+       "lv": "te loendate"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas cuentan",
+       "lv": "nad loendavad"
+      }
+     ],
+     "id": "g-contar"
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Harjutus",
+   "intro": "Nimeta käskiva kõneviisi vormid: sina, teie (sõpradele), Teie (viisakalt).",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "preguntar: ¡pregunta! / ¡preguntad! / ¡pregunte!",
+       "lv": "küsima — sina / teie (sõpradele) / Teie (viisakalt)"
+      },
+      {
+       "id": "u.2",
+       "es": "responder: ¡responde! / ¡responded! / ¡responda!",
+       "lv": "vastama — sina / teie (sõpradele) / Teie (viisakalt)"
+      },
+      {
+       "id": "u.3",
+       "es": "elogiar: ¡elogia! / ¡elogiad! / ¡elogie!",
+       "lv": "kiitma — sina / teie (sõpradele) / Teie (viisakalt)"
+      },
+      {
+       "id": "u.4",
+       "es": "amar: ¡ama! / ¡amad! / ¡ame!",
+       "lv": "armastama — sina / teie (sõpradele) / Teie (viisakalt)"
+      },
+      {
+       "id": "u.5",
+       "es": "contar: ¡cuenta! / ¡contad! / ¡cuente!",
+       "lv": "loendama — sina / teie (sõpradele) / Teie (viisakalt)"
+      },
+      {
+       "id": "u.6",
+       "es": "mostrar: ¡muestra! / ¡mostrad! / ¡muestre!",
+       "lv": "näitama — sina / teie (sõpradele) / Teie (viisakalt)"
+      },
+      {
+       "id": "u.7",
+       "es": "dibujar: ¡dibuja! / ¡dibujad! / ¡dibuje!",
+       "lv": "joonistama — sina / teie (sõpradele) / Teie (viisakalt)"
+      },
+      {
+       "id": "u.8",
+       "es": "hacer cuentas: ¡haz cuentas! / ¡haced cuentas! / ¡haga cuentas!",
+       "lv": "arvutama — sina / teie (sõpradele) / Teie (viisakalt)"
+      },
+      {
+       "id": "u.9",
+       "es": "trabajar: ¡trabaja! / ¡trabajad! / ¡trabaje!",
+       "lv": "töötama — sina / teie (sõpradele) / Teie (viisakalt)"
+      },
+      {
+       "id": "u.10",
+       "es": "venir: ¡ven! / ¡venid! / ¡venga!",
+       "lv": "tulema — sina / teie (sõpradele) / Teie (viisakalt)"
+      },
+      {
+       "id": "u.11",
+       "es": "ir: ¡ve! / ¡id! / ¡vaya!",
+       "lv": "minema — sina / teie (sõpradele) / Teie (viisakalt)"
+      },
+      {
+       "id": "u.12",
+       "es": "estar de pie: ¡estate de pie! / ¡estad de pie! / ¡esté de pie!",
+       "lv": "seisma — sina / teie (sõpradele) / Teie (viisakalt)"
+      },
+      {
+       "id": "u.13",
+       "es": "abrir: ¡abre! / ¡abrid! / ¡abra!",
+       "lv": "avama — sina / teie (sõpradele) / Teie (viisakalt)"
+      },
+      {
+       "id": "u.14",
+       "es": "cantar: ¡canta! / ¡cantad! / ¡cante!",
+       "lv": "laulma — sina / teie (sõpradele) / Teie (viisakalt)"
+      },
+      {
+       "id": "u.15",
+       "es": "hacer: ¡haz! / ¡haced! / ¡haga!",
+       "lv": "tegema — sina / teie (sõpradele) / Teie (viisakalt)"
+      },
+      {
+       "id": "u.16",
+       "es": "coger: ¡coge! / ¡coged! / ¡coja!",
+       "lv": "võtma — sina / teie (sõpradele) / Teie (viisakalt)"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
