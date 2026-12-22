@@ -1,0 +1,752 @@
+{
+ "id": "lesson17",
+ "title": "17. lecke",
+ "subtitle": "con, ¿con qué? / ¿con quién?, volver a",
+ "intro": "Tizenhetedik lecke: con (-val, -vel), ¿con qué? / ¿con quién?, conmigo / contigo és volver a (újra).",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Szöveg / Olvasás",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "El niño tiene una pala.",
+       "lv": "A fiúnak van egy ásója."
+      },
+      {
+       "id": "d.2",
+       "es": "Quiere cavar un hoyo.",
+       "lv": "Egy gödröt akar ásni."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Con qué cava el hoyo?",
+       "lv": "Mivel ássa a gödröt?"
+      },
+      {
+       "id": "d.4",
+       "es": "Cava el hoyo con la pala.",
+       "lv": "Az ásóval ássa a gödröt."
+      },
+      {
+       "id": "d.5",
+       "es": "La niña tiene una pelota.",
+       "lv": "A lánynak van egy labdája."
+      },
+      {
+       "id": "d.6",
+       "es": "La niña juega con la pelota.",
+       "lv": "A lány a labdával játszik."
+      },
+      {
+       "id": "d.7",
+       "es": "Lanza la pelota.",
+       "lv": "Eldobja a labdát."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Con qué vuelve a atrapar la pelota la niña?",
+       "lv": "Mivel kapja el újra a lány a labdát?"
+      },
+      {
+       "id": "d.9",
+       "es": "La niña vuelve a atrapar la pelota con las manos.",
+       "lv": "A lány a kezével kapja el újra a labdát."
+      },
+      {
+       "id": "d.10",
+       "es": "El conserje tiene una escoba.",
+       "lv": "Az iskolai takarítónak van egy seprűje."
+      },
+      {
+       "id": "d.11",
+       "es": "¿Con qué barre el suelo?",
+       "lv": "Mivel söpri a padlót?"
+      },
+      {
+       "id": "d.12",
+       "es": "Barre el suelo con la escoba.",
+       "lv": "A seprűvel söpri a padlót."
+      },
+      {
+       "id": "d.13",
+       "es": "La conserje tiene un trapo.",
+       "lv": "Az iskolai takarítónőnek van egy törlőrongya."
+      },
+      {
+       "id": "d.14",
+       "es": "Quita el polvo con el trapo.",
+       "lv": "A törlőronggyal törli le a port."
+      },
+      {
+       "id": "d.15",
+       "es": "¿Quién ayuda a la conserje?",
+       "lv": "Ki segít a takarítónőnek?"
+      },
+      {
+       "id": "d.16",
+       "es": "La hermana ayuda a la conserje.",
+       "lv": "A lánytestvér segít a takarítónőnek."
+      },
+      {
+       "id": "d.17",
+       "es": "La conserje le da las gracias a la hermana.",
+       "lv": "A takarítónő köszönetet mond a lánytestvérnek."
+      },
+      {
+       "id": "d.18",
+       "es": "¿Con quién habla el hermano?",
+       "lv": "Kivel beszél a fivér?"
+      },
+      {
+       "id": "d.19",
+       "es": "Habla con el amigo, con la amiga, con la niña.",
+       "lv": "A baráttal, a barátnővel, a lánnyal beszél."
+      },
+      {
+       "id": "d.20",
+       "es": "Habla con los amigos, con las amigas, con las niñas.",
+       "lv": "A barátokkal, a barátnőkkel, a lányokkal beszél."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Szavak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "la pala",
+       "lv": "az ásó",
+       "ipa": "lá PÁlá"
+      },
+      {
+       "id": "v.2",
+       "es": "el hoyo",
+       "lv": "a gödör",
+       "ipa": "el Ojo"
+      },
+      {
+       "id": "v.3",
+       "es": "cavar",
+       "lv": "ásni",
+       "ipa": "káBÁR"
+      },
+      {
+       "id": "v.4",
+       "es": "¿con qué?",
+       "lv": "mivel? (dolgokról)",
+       "ipa": "kon KE"
+      },
+      {
+       "id": "v.5",
+       "es": "la pelota",
+       "lv": "a labda",
+       "ipa": "lá peLOtá"
+      },
+      {
+       "id": "v.6",
+       "es": "lanzar",
+       "lv": "dobni",
+       "ipa": "lánTHÁR"
+      },
+      {
+       "id": "v.7",
+       "es": "atrapar",
+       "lv": "elkapni",
+       "ipa": "átráPÁR"
+      },
+      {
+       "id": "v.8",
+       "es": "volver a atrapar",
+       "lv": "újra elkapni",
+       "ipa": "bolBER á átráPÁR"
+      },
+      {
+       "id": "v.9",
+       "es": "otra vez",
+       "lv": "újra, ismét",
+       "ipa": "Otrá beth"
+      },
+      {
+       "id": "v.10",
+       "es": "el conserje",
+       "lv": "az iskolai takarító",
+       "ipa": "el konSZERhe"
+      },
+      {
+       "id": "v.11",
+       "es": "la conserje",
+       "lv": "az iskolai takarítónő",
+       "ipa": "lá konSZERhe"
+      },
+      {
+       "id": "v.12",
+       "es": "la escoba",
+       "lv": "a seprű",
+       "ipa": "lá eszKObá"
+      },
+      {
+       "id": "v.13",
+       "es": "barrer",
+       "lv": "seprűvel söpörni",
+       "ipa": "báRRER"
+      },
+      {
+       "id": "v.14",
+       "es": "el suelo",
+       "lv": "a padló",
+       "ipa": "el SZUElo"
+      },
+      {
+       "id": "v.15",
+       "es": "el trapo",
+       "lv": "a törlőrongy",
+       "ipa": "el TRÁpo"
+      },
+      {
+       "id": "v.16",
+       "es": "limpiar",
+       "lv": "tisztítani, törölni",
+       "ipa": "limPJÁR"
+      },
+      {
+       "id": "v.17",
+       "es": "quitar el polvo",
+       "lv": "letörölni a port",
+       "ipa": "kiTÁR el POLbo"
+      },
+      {
+       "id": "v.18",
+       "es": "ayudar",
+       "lv": "segíteni",
+       "ipa": "ájuDÁR"
+      },
+      {
+       "id": "v.19",
+       "es": "dar las gracias",
+       "lv": "megköszönni, köszönetet mondani",
+       "ipa": "dár lász GRÁthjász"
+      },
+      {
+       "id": "v.20",
+       "es": "el amigo",
+       "lv": "a barát",
+       "ipa": "el áMIgo"
+      },
+      {
+       "id": "v.21",
+       "es": "la amiga",
+       "lv": "a barátnő",
+       "ipa": "lá áMIgá"
+      },
+      {
+       "id": "v.22",
+       "es": "las amigas",
+       "lv": "a barátnők",
+       "ipa": "lász áMIgász"
+      },
+      {
+       "id": "v.23",
+       "es": "con",
+       "lv": "-val, -vel",
+       "ipa": "kon"
+      },
+      {
+       "id": "v.24",
+       "es": "¿con quién?",
+       "lv": "kivel? (emberekről)",
+       "ipa": "kon KJEN"
+      },
+      {
+       "id": "v.25",
+       "es": "el polvo",
+       "lv": "a por",
+       "ipa": "el POLbo"
+      },
+      {
+       "id": "v.26",
+       "es": "el hermano",
+       "lv": "a fivér",
+       "ipa": "el erMÁno"
+      },
+      {
+       "id": "v.27",
+       "es": "la hermana",
+       "lv": "a lánytestvér",
+       "ipa": "lá erMÁná"
+      },
+      {
+       "id": "v.28",
+       "es": "conmigo, contigo",
+       "lv": "velem, veled",
+       "ipa": "konMIgo, konTIgo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Nyelvtan",
+   "groups": [
+    {
+     "title": "*con* — -val, -vel",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "A *con* elöljárószónak a magyar -val, -vel rag felel meg. A főnév utána nem változik: *con el amigo* — a baráttal, *con los amigos* — a barátokkal."
+      }
+     ],
+     "id": "g-con"
+    },
+    {
+     "title": "*¿con quién?* / *¿con qué?*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "A kivel? és a mivel? kérdésnek a spanyolban is két forma felel meg: *¿con quién?* — emberekről, *¿con qué?* — dolgokról."
+      },
+      {
+       "id": "g2.2",
+       "es": "¿Con quién habla el hermano?",
+       "lv": "Kivel beszél a fivér?"
+      },
+      {
+       "id": "g2.3",
+       "es": "¿Con qué cava el niño el hoyo?",
+       "lv": "Mivel ássa a fiú a gödröt?"
+      }
+     ],
+     "id": "g-conq"
+    },
+    {
+     "title": "*con* + főnév",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "con la pala",
+       "lv": "az ásóval"
+      },
+      {
+       "id": "g3.2",
+       "es": "con la pelota",
+       "lv": "a labdával"
+      },
+      {
+       "id": "g3.3",
+       "es": "con la escoba",
+       "lv": "a seprűvel"
+      },
+      {
+       "id": "g3.4",
+       "es": "con el trapo",
+       "lv": "a törlőronggyal"
+      },
+      {
+       "id": "g3.5",
+       "es": "con la amiga",
+       "lv": "a barátnővel"
+      },
+      {
+       "id": "g3.6",
+       "es": "con la hermana",
+       "lv": "a lánytestvérrel"
+      },
+      {
+       "id": "g3.7",
+       "es": "con las manos",
+       "lv": "a kezekkel, kézzel"
+      },
+      {
+       "id": "g3.8",
+       "es": "con los amigos",
+       "lv": "a barátokkal"
+      },
+      {
+       "id": "g3.9",
+       "es": "con las amigas",
+       "lv": "a barátnőkkel"
+      },
+      {
+       "id": "g3.10",
+       "es": "con las niñas",
+       "lv": "a lányokkal"
+      }
+     ],
+     "id": "g-conl"
+    },
+    {
+     "title": "*conmigo*, *contigo*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "A *con* + *yo* alakja *conmigo* (velem), a *con* + *tú* alakja *contigo* (veled). A többi alak szabályos: *con él*, *con ella*, *con nosotros*, *con ellos*."
+      },
+      {
+       "id": "g4.2",
+       "es": "¿Juegas conmigo?",
+       "lv": "Játszol velem?"
+      },
+      {
+       "id": "g4.3",
+       "es": "Sí, juego contigo.",
+       "lv": "Igen, játszom veled."
+      }
+     ],
+     "id": "g-conmigo"
+    },
+    {
+     "title": "*volver a* — újra",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "A *volver a* + az ige alapalakja azt jelenti: „újra megtenni valamit”. A hangsúlyos szótagban o helyett ue áll (mint a *poder* igénél)."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo vuelvo a atrapar",
+       "lv": "én újra elkapok"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú vuelves a atrapar",
+       "lv": "te újra elkapsz"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella vuelve a atrapar",
+       "lv": "ő újra elkap"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros volvemos a atrapar",
+       "lv": "mi újra elkapunk"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros volvéis a atrapar",
+       "lv": "ti újra elkaptok"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas vuelven a atrapar",
+       "lv": "ők újra elkapnak"
+      }
+     ],
+     "id": "g-volver"
+    },
+    {
+     "title": "Szabályos igék",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "A *cavar*, *lanzar*, *atrapar*, *ayudar*, *limpiar* és *quitar* igét ugyanúgy ragozzuk, mint a *cantar* igét (1. lecke), a *barrer* igét pedig úgy, mint a *comer* igét."
+      },
+      {
+       "id": "g6.2",
+       "es": "yo lanzo, tú lanzas, él lanza",
+       "lv": "én dobok, te dobsz, ő dob"
+      },
+      {
+       "id": "g6.3",
+       "es": "yo barro, tú barres, él barre",
+       "lv": "én söprök, te söpörsz, ő söpör"
+      }
+     ],
+     "id": "g-parastie"
+    },
+    {
+     "title": "*barrer* / *limpiar*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "A *barrer* és a *limpiar* is takarítást jelent, de az első söprést, a második pedig törlést, tisztítást."
+      },
+      {
+       "id": "g7.2",
+       "es": "barrer",
+       "lv": "seprűvel söpörni"
+      },
+      {
+       "id": "g7.3",
+       "es": "Barremos con la escoba.",
+       "lv": "A seprűvel söprünk."
+      },
+      {
+       "id": "g7.4",
+       "es": "limpiar, quitar el polvo",
+       "lv": "ronggyal törölni, letörölni a port"
+      },
+      {
+       "id": "g7.5",
+       "es": "Quitamos el polvo.",
+       "lv": "Letöröljük a port."
+      },
+      {
+       "id": "g7.6",
+       "es": "Limpiamos la pizarra.",
+       "lv": "Letöröljük a táblát."
+      }
+     ],
+     "id": "g-barrer"
+    },
+    {
+     "title": "Megköszönni és segíteni",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Az *ayudar* és a *dar las gracias* után a személyt az *a* szóval nevezzük meg: *ayudar a la conserje* — segíteni a takarítónőnek, *dar las gracias a la hermana* — köszönetet mondani a lánytestvérnek."
+      }
+     ],
+     "id": "g-ayudar"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Kiejtés",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "A v betűt b-nek ejtjük: *cavar* (káBÁR), *volver* (bolBER)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Az rr-t a nyelvhegy több pergetésével ejtjük: *barrer* (báRRER)."
+      },
+      {
+       "id": "i.3",
+       "lv": "A j betűt h-nak ejtjük: *conserje* (konSZERhe)."
+      },
+      {
+       "id": "i.4",
+       "lv": "A z betűt Spanyolországban th-nak ejtik: *lanzar* (lánTHÁR), *vez* (beth)."
+      },
+      {
+       "id": "i.5",
+       "lv": "A qu betűkapcsolatot k-nak ejtjük: *quitar* (kiTÁR), *¿con qué?* (kon KE)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Gyakorlat",
+   "intro": "Válaszolj egyes számban, azután többes számban.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "¿A quién ve el granjero? (el cazador, el molinero, el carpintero) → El granjero ve al cazador, al molinero, al carpintero. → El granjero ve a los cazadores, a los molineros, a los carpinteros.",
+       "lv": "kérdés → egyes szám → többes szám"
+      },
+      {
+       "id": "u.2",
+       "es": "¿Qué ve el granjero? (la escoba, la pala, el jardín) → El granjero ve la escoba, la pala, el jardín. → El granjero ve las escobas, las palas, los jardines.",
+       "lv": "kérdés → egyes szám → többes szám"
+      },
+      {
+       "id": "u.3",
+       "es": "¿Con quién habla el granjero? (el primo, la prima, la niña) → El granjero habla con el primo, con la prima, con la niña. → El granjero habla con los primos, con las primas, con las niñas.",
+       "lv": "kérdés → egyes szám → többes szám"
+      },
+      {
+       "id": "u.4",
+       "es": "¿Con qué trabaja el granjero? (la pala, esta hacha, aquella sierra) → El granjero trabaja con la pala, con esta hacha, con aquella sierra. → El granjero trabaja con las palas, con estas hachas, con aquellas sierras.",
+       "lv": "kérdés → egyes szám → többes szám"
+      },
+      {
+       "id": "u.5",
+       "es": "¿A quién ayuda el granjero? (este carpintero, aquella mujer, la joven) → El granjero ayuda a este carpintero, a aquella mujer, a la joven. → El granjero ayuda a estos carpinteros, a aquellas mujeres, a las jóvenes.",
+       "lv": "kérdés → egyes szám → többes szám"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Fordítsd le",
+   "intro": "Mondd spanyolul! A kártyán utána látható a válasz.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Mi szélesebb, az ajtó vagy az ablak?",
+       "es": "¿Qué es más ancho, la puerta o la ventana?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Az ajtó szélesebb az ablaknál.",
+       "es": "La puerta es más ancha que la ventana."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Mit töröl le a lány?",
+       "es": "¿Qué limpia la niña?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "A lány letörli a táblát.",
+       "es": "La niña limpia la pizarra."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Mivel törli le a lány a port?",
+       "es": "¿Con qué quita la niña el polvo?",
+       "also": [
+        "¿Con qué quita el polvo la niña?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Kivel beszél a lány?",
+       "es": "¿Con quién habla la niña?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Ő a kertésszel beszél.",
+       "es": "Habla con el jardinero."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "A baráttal beszél?",
+       "es": "¿Habla con el amigo?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Nem, a barátokkal beszél.",
+       "es": "No, habla con los amigos."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Kinek segít a fiú?",
+       "es": "¿A quién ayuda el niño?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "A kertésznek segít.",
+       "es": "Ayuda al jardinero."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Mivel vágja ketté a papírt?",
+       "es": "¿Con qué corta el papel por la mitad?",
+       "also": [
+        "¿Con qué corta el papel?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Ollóval vágja ketté a papírt.",
+       "es": "Corta el papel por la mitad con las tijeras.",
+       "also": [
+        "Corta el papel con las tijeras."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Mivel rajzol a fivér?",
+       "es": "¿Con qué dibuja el hermano?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Ceruzával és krétával rajzol.",
+       "es": "Dibuja con el lápiz y con la tiza."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Mivel tartod az ásót?",
+       "es": "¿Con qué sostienes la pala?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Kézzel tartom az ásót.",
+       "es": "Sostengo la pala con la mano."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Mivel dolgozunk?",
+       "es": "¿Con qué trabajamos?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "A kezünkkel dolgozunk.",
+       "es": "Trabajamos con las manos."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Mivel látunk?",
+       "es": "¿Con qué vemos?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "A szemünkkel látunk.",
+       "es": "Vemos con los ojos."
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Mivel hallunk?",
+       "es": "¿Con qué oímos?"
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "A fülünkkel hallunk.",
+       "es": "Oímos con los oídos.",
+       "also": [
+        "Oímos con las orejas."
+       ]
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Kivel megy a fivér?",
+       "es": "¿Con quién va el hermano?"
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "A fivér az apával, az anyával, a tanárral, a nagybácsival, a nagynénivel, a fiú unokatestvérrel, a lány unokatestvérrel megy.",
+       "es": "El hermano va con el padre, con la madre, con el profesor, con el tío, con la tía, con el primo, con la prima."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

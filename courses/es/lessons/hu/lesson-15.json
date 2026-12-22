@@ -1,0 +1,750 @@
+{
+ "id": "lesson15",
+ "title": "15. lecke",
+ "subtitle": "deber, poder, comer, gyümölcsök",
+ "intro": "Tizenötödik lecke: deber (kell, kötelesség), poder (szabad), comer (enni) és a gyümölcsök neve.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Szöveg / Olvasás",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo no debo coger el cuchillo porque no puedo pelar la manzana.",
+       "lv": "Nem kellene elvennem a kést, mert nem szabad meghámoznom az almát."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú no debes coger el cuchillo porque no puedes pelar la manzana.",
+       "lv": "Nem kellene elvenned a kést, mert nem szabad meghámoznod az almát."
+      },
+      {
+       "id": "d.3",
+       "es": "Él no debe coger el cuchillo porque no puede pelar la manzana.",
+       "lv": "Neki (férfi) nem kellene elvennie a kést, mert nem szabad meghámoznia az almát."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella no debe coger el cuchillo porque no puede pelar la manzana.",
+       "lv": "Neki (nő) nem kellene elvennie a kést, mert nem szabad meghámoznia az almát."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño no debe coger el cuchillo porque no puede pelar la manzana.",
+       "lv": "A gyermeknek nem kellene elvennie a kést, mert nem szabad meghámoznia az almát."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros no debemos coger el cuchillo porque no podemos pelar la manzana.",
+       "lv": "Nem kellene elvennünk a kést, mert nem szabad meghámoznunk az almát."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros no debéis coger el cuchillo porque no podéis pelar la manzana.",
+       "lv": "Nem kellene elvennetek a kést, mert nem szabad meghámoznotok az almát."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos no deben coger el cuchillo porque no pueden pelar la manzana.",
+       "lv": "Nem kellene elvenniük a kést, mert nem szabad meghámozniuk az almát."
+      },
+      {
+       "id": "d.9",
+       "es": "Federico, ¿ves las manzanas allí?",
+       "lv": "Federico, látod ott az almákat?"
+      },
+      {
+       "id": "d.10",
+       "es": "¿Puedo coger un cuchillo?",
+       "lv": "Elvehetek egy kést?"
+      },
+      {
+       "id": "d.11",
+       "es": "Sí, ¡coge un cuchillo!",
+       "lv": "Igen, vegyél el egy kést!"
+      },
+      {
+       "id": "d.12",
+       "es": "¿Qué hace el niño?",
+       "lv": "Mit csinál a fiú?"
+      },
+      {
+       "id": "d.13",
+       "es": "Coge un cuchillo.",
+       "lv": "Elvesz egy kést."
+      },
+      {
+       "id": "d.14",
+       "es": "¿Puede Luis pelar una manzana?",
+       "lv": "Meghámozhat Luis egy almát?"
+      },
+      {
+       "id": "d.15",
+       "es": "Sí, puede pelar una manzana.",
+       "lv": "Igen, meghámozhat egy almát."
+      },
+      {
+       "id": "d.16",
+       "es": "¿Pueden Carmen y Roberto también pelar una manzana y partirla por la mitad?",
+       "lv": "Carmen és Roberto is meghámozhat egy almát, és kettévághatja?"
+      },
+      {
+       "id": "d.17",
+       "es": "Sí, pueden pelar la manzana y partirla por la mitad.",
+       "lv": "Igen, meghámozhatják és kettévághatják az almát."
+      },
+      {
+       "id": "d.18",
+       "es": "¿Qué les gusta comer a los niños?",
+       "lv": "Mit esznek szívesen a gyermekek?"
+      },
+      {
+       "id": "d.19",
+       "es": "A los niños les gusta comer manzanas, peras, ciruelas y cerezas.",
+       "lv": "A gyermekek szívesen esznek almát, körtét, szilvát és cseresznyét."
+      },
+      {
+       "id": "d.20",
+       "es": "¡Come la manzana!",
+       "lv": "Edd meg az almát!"
+      },
+      {
+       "id": "d.21",
+       "es": "¿Qué hace Lucía?",
+       "lv": "Mit csinál Lucía?"
+      },
+      {
+       "id": "d.22",
+       "es": "Come la manzana.",
+       "lv": "Megeszi az almát."
+      },
+      {
+       "id": "d.23",
+       "es": "Señora García, ¡coma usted también una manzana!",
+       "lv": "García asszony, egyen Ön is egy almát!"
+      },
+      {
+       "id": "d.24",
+       "es": "Mamá, ¿podemos comer estas peras?",
+       "lv": "Anya, megehetjük ezeket a körtéket?"
+      },
+      {
+       "id": "d.25",
+       "es": "No, niños, no debéis comer estas peras; no están maduras, están verdes.",
+       "lv": "Nem, gyerekek, ezeket a körtéket nem kellene megennetek; nem érettek, még éretlenek."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Szavak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "deber",
+       "lv": "kell, kötelessége valakinek",
+       "ipa": "deBER"
+      },
+      {
+       "id": "v.2",
+       "es": "yo debo",
+       "lv": "nekem kell, meg kell tennem"
+      },
+      {
+       "id": "v.3",
+       "es": "tú debes",
+       "lv": "neked kell, meg kell tenned"
+      },
+      {
+       "id": "v.4",
+       "es": "él debe",
+       "lv": "neki (férfi) kell, meg kell tennie"
+      },
+      {
+       "id": "v.5",
+       "es": "ella debe",
+       "lv": "neki (nő) kell, meg kell tennie"
+      },
+      {
+       "id": "v.6",
+       "es": "nosotros debemos",
+       "lv": "nekünk kell, meg kell tennünk"
+      },
+      {
+       "id": "v.7",
+       "es": "vosotros debéis",
+       "lv": "nektek kell, meg kell tennetek"
+      },
+      {
+       "id": "v.8",
+       "es": "ellos deben",
+       "lv": "nekik kell"
+      },
+      {
+       "id": "v.9",
+       "es": "poder",
+       "lv": "szabad (tudni is)",
+       "ipa": "poDER"
+      },
+      {
+       "id": "v.10",
+       "es": "yo puedo",
+       "lv": "nekem szabad"
+      },
+      {
+       "id": "v.11",
+       "es": "tú puedes",
+       "lv": "neked szabad"
+      },
+      {
+       "id": "v.12",
+       "es": "él puede",
+       "lv": "neki szabad"
+      },
+      {
+       "id": "v.13",
+       "es": "ella puede",
+       "lv": "neki (nő) szabad"
+      },
+      {
+       "id": "v.14",
+       "es": "nosotros podemos",
+       "lv": "nekünk szabad"
+      },
+      {
+       "id": "v.15",
+       "es": "vosotros podéis",
+       "lv": "nektek szabad"
+      },
+      {
+       "id": "v.16",
+       "es": "ellos pueden",
+       "lv": "nekik szabad"
+      },
+      {
+       "id": "v.17",
+       "es": "no",
+       "lv": "nem",
+       "ipa": "no"
+      },
+      {
+       "id": "v.18",
+       "es": "el cuchillo",
+       "lv": "a kés",
+       "ipa": "el kuCSIjo"
+      },
+      {
+       "id": "v.19",
+       "es": "la manzana",
+       "lv": "az alma",
+       "ipa": "lá mánTHÁná"
+      },
+      {
+       "id": "v.20",
+       "es": "las manzanas",
+       "lv": "az almák",
+       "ipa": "lász mánTHÁnász"
+      },
+      {
+       "id": "v.21",
+       "es": "pelar",
+       "lv": "hámozni",
+       "ipa": "peLÁR"
+      },
+      {
+       "id": "v.22",
+       "es": "partir por la mitad",
+       "lv": "kettévágni",
+       "ipa": "párTIR por lá miTÁD"
+      },
+      {
+       "id": "v.23",
+       "es": "la pera",
+       "lv": "a körte",
+       "ipa": "lá PErá"
+      },
+      {
+       "id": "v.24",
+       "es": "las peras",
+       "lv": "a körték",
+       "ipa": "lász PErász"
+      },
+      {
+       "id": "v.25",
+       "es": "la ciruela",
+       "lv": "a szilva",
+       "ipa": "lá thiRUElá"
+      },
+      {
+       "id": "v.26",
+       "es": "las ciruelas",
+       "lv": "a szilvák",
+       "ipa": "lász thiRUElász"
+      },
+      {
+       "id": "v.27",
+       "es": "la cereza",
+       "lv": "a cseresznye",
+       "ipa": "lá theREthá"
+      },
+      {
+       "id": "v.28",
+       "es": "las cerezas",
+       "lv": "a cseresznyék",
+       "ipa": "lász theREthász"
+      },
+      {
+       "id": "v.29",
+       "es": "me gusta comer",
+       "lv": "szívesen eszem",
+       "ipa": "me GUSZtá koMER"
+      },
+      {
+       "id": "v.30",
+       "es": "maduro, madura",
+       "lv": "érett",
+       "ipa": "máDUro, máDUrá"
+      },
+      {
+       "id": "v.31",
+       "es": "verde",
+       "lv": "éretlen (zöld is)",
+       "ipa": "BERde"
+      },
+      {
+       "id": "v.32",
+       "es": "coger",
+       "lv": "venni",
+       "ipa": "koHER"
+      },
+      {
+       "id": "v.33",
+       "es": "yo cojo",
+       "lv": "én veszek",
+       "ipa": "jo KOho"
+      },
+      {
+       "id": "v.34",
+       "es": "tú coges",
+       "lv": "te veszel",
+       "ipa": "tu KOhesz"
+      },
+      {
+       "id": "v.35",
+       "es": "él coge",
+       "lv": "ő vesz",
+       "ipa": "el KOhe"
+      },
+      {
+       "id": "v.36",
+       "es": "comer",
+       "lv": "enni",
+       "ipa": "koMER"
+      },
+      {
+       "id": "v.37",
+       "es": "yo como",
+       "lv": "én eszem"
+      },
+      {
+       "id": "v.38",
+       "es": "tú comes",
+       "lv": "te eszel"
+      },
+      {
+       "id": "v.39",
+       "es": "él come",
+       "lv": "ő eszik"
+      },
+      {
+       "id": "v.40",
+       "es": "nosotros comemos",
+       "lv": "mi eszünk"
+      },
+      {
+       "id": "v.41",
+       "es": "vosotros coméis",
+       "lv": "ti esztek"
+      },
+      {
+       "id": "v.42",
+       "es": "ellos comen",
+       "lv": "ők esznek"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Nyelvtan",
+   "groups": [
+    {
+     "title": "*deber* — kell (kötelesség)",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "A *deber* + az ige alapalakja kötelességet fejez ki: valamit meg kell tenni, mert úgy illik, vagy mert valaki más kéri."
+      }
+     ],
+     "id": "g-deber"
+    },
+    {
+     "title": "Összehasonlítás",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "tener que",
+       "lv": "kell (szükségből)"
+      },
+      {
+       "id": "g2.2",
+       "es": "deber",
+       "lv": "kell (kötelességből)"
+      },
+      {
+       "id": "g2.3",
+       "es": "Tengo que estudiar.",
+       "lv": "Tanulnom kell, mert szükséges."
+      },
+      {
+       "id": "g2.4",
+       "es": "Debo estudiar.",
+       "lv": "Tanulnom kell, mert ez a kötelességem."
+      }
+     ],
+     "id": "g-salid"
+    },
+    {
+     "title": "A *deber* alakjai",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "A *deber* szabályos -er végű ige, ugyanúgy, mint a *comer*."
+      },
+      {
+       "id": "g3.1",
+       "es": "yo debo",
+       "lv": "nekem kell"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú debes",
+       "lv": "neked kell"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella debe",
+       "lv": "neki kell"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros debemos",
+       "lv": "nekünk kell"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros debéis",
+       "lv": "nektek kell"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas deben",
+       "lv": "nekik kell"
+      }
+     ],
+     "id": "g-deberf"
+    },
+    {
+     "title": "*poder* — szabad",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "A *poder* igét a 10. leckéből már ismerjük „tudni” jelentésben. A spanyolban ugyanez a szó azt is jelenti: „szabad”, „-hat, -het”: *¿Puedo comer?* — Ehetek? A hangsúlyos szótagban o helyett ue áll, de a *nosotros* és a *vosotros* alakban megmarad az o."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo puedo",
+       "lv": "nekem szabad"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú puedes",
+       "lv": "neked szabad"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella puede",
+       "lv": "neki szabad"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros podemos",
+       "lv": "nekünk szabad"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros podéis",
+       "lv": "nektek szabad"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas pueden",
+       "lv": "nekik szabad"
+      }
+     ],
+     "id": "g-poder"
+    },
+    {
+     "title": "*comer* — enni",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "A *comer* ragozása a következő."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo como",
+       "lv": "én eszem"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú comes",
+       "lv": "te eszel"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella come",
+       "lv": "ő eszik"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros comemos",
+       "lv": "mi eszünk"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros coméis",
+       "lv": "ti esztek"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas comen",
+       "lv": "ők esznek"
+      }
+     ],
+     "id": "g-comer"
+    },
+    {
+     "title": "Szívesen",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "A „szívesen” szó helyett a spanyol ezt mondja: *me gusta* + az ige alapalakja (mint a 14. leckében)."
+      },
+      {
+       "id": "g6.2",
+       "es": "Me gusta comer cerezas.",
+       "lv": "Szívesen eszem cseresznyét."
+      },
+      {
+       "id": "g6.3",
+       "es": "A los niños les gusta comer peras.",
+       "lv": "A gyermekek szívesen esznek körtét."
+      }
+     ],
+     "id": "g-gusta"
+    },
+    {
+     "title": "*partir por la mitad*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "A „kettévágni” a spanyolban *partir por la mitad*. Ha az almát nem nevezzük meg újra, az alapalakhoz *la* (azt) járul: *partirla* — kettévágni azt."
+      },
+      {
+       "id": "g7.2",
+       "es": "Parto la manzana por la mitad.",
+       "lv": "Kettévágom az almát."
+      },
+      {
+       "id": "g7.3",
+       "es": "Puedo partirla por la mitad.",
+       "lv": "Kettévághatom."
+      }
+     ],
+     "id": "g-partir"
+    },
+    {
+     "title": "Érett — *estar maduro*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Az érett vagy éretlen változó állapot, ezért *estar* áll mellette (mint a 10. leckében)."
+      },
+      {
+       "id": "g8.2",
+       "es": "La pera está madura.",
+       "lv": "A körte érett."
+      },
+      {
+       "id": "g8.3",
+       "es": "Las peras están verdes.",
+       "lv": "A körték éretlenek."
+      }
+     ],
+     "id": "g-maduro"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Kiejtés",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "A ch betűkapcsolat úgy hangzik, mint a magyar cs: *cuchillo* (kuCSIjo)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Az ll betűkapcsolatot j-nek ejtjük: *cuchillo* (kuCSIjo)."
+      },
+      {
+       "id": "i.3",
+       "lv": "A c betűt e és i előtt, valamint a z betűt Spanyolországban th-nak ejtik: *cereza* (theREthá), *ciruela* (thiRUElá), *manzana* (mánTHÁná)."
+      },
+      {
+       "id": "i.4",
+       "lv": "A v betűt b-nek ejtjük: *verde* (BERde)."
+      },
+      {
+       "id": "i.5",
+       "lv": "A g betű e és i előtt h-nak hangzik: *coges* (KOhesz)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Fordítsd le",
+   "intro": "Mondd spanyolul! A kártyán utána látható a válasz.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Ki egészséges, ki dolgozhat?",
+       "es": "¿Quién está sano, quién puede trabajar?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Pedro egészséges, dolgozhat.",
+       "es": "Pedro está sano, puede trabajar."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Dolgozhat a nagyapa?",
+       "es": "¿Puede trabajar el abuelo?",
+       "also": [
+        "¿El abuelo puede trabajar?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Nem, a nagyapa nem dolgozhat, mert beteg.",
+       "es": "No, el abuelo no puede trabajar porque está enfermo."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Anya, megehetem a szilvákat?",
+       "es": "Mamá, ¿puedo comer las ciruelas?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Nem, a szilvákat nem kellene megenned, éretlenek.",
+       "es": "No, no debes comer las ciruelas, están verdes."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Almát vagy körtét eszel?",
+       "es": "¿Comes una manzana o una pera?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Egy körtét eszem.",
+       "es": "Como una pera."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Hogy ízlik a körte?",
+       "es": "¿Qué tal está la pera?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "A körte nagyon jól ízlik.",
+       "es": "La pera está muy buena."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kinek kell tanulnia?",
+       "es": "¿Quién tiene que estudiar?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "A tanulónak tanulnia kell.",
+       "es": "El alumno tiene que estudiar."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Előre akar jutni?",
+       "es": "¿Quiere avanzar?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Igen, előre akar jutni.",
+       "es": "Sí, quiere avanzar."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Elveheti a gyermek a kést?",
+       "es": "¿Puede coger el cuchillo el niño?",
+       "also": [
+        "¿El niño puede coger el cuchillo?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "A gyermeknek nem kellene elvennie a kést, mert a kés éles.",
+       "es": "El niño no debe coger el cuchillo porque el cuchillo está afilado."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

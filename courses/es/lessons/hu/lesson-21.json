@@ -1,0 +1,794 @@
+{
+ "id": "lesson21",
+ "title": "21. lecke",
+ "subtitle": "¿de dónde? / ¿adónde? / ¿dónde?, de / desde / con",
+ "intro": "Huszonegyedik lecke: ¿de dónde? (honnan?), ¿adónde? és ¿dónde?, a de, a desde és a con elöljárószó.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Szöveg / Olvasás",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Los leñadores trabajan en el granero.",
+       "lv": "A favágók a csűrben dolgoznak."
+      },
+      {
+       "id": "d.2",
+       "es": "Sierran y parten leña.",
+       "lv": "Fát fűrészelnek és hasogatnak."
+      },
+      {
+       "id": "d.3",
+       "es": "Tienen sierras y hachas.",
+       "lv": "Fűrészeik és baltáik vannak."
+      },
+      {
+       "id": "d.4",
+       "es": "Dos hombres sierran con una sierra; un hombre parte la leña con un hacha.",
+       "lv": "Két férfi egy fűrésszel fűrészel; egy férfi baltával hasogatja a fát."
+      },
+      {
+       "id": "d.5",
+       "es": "El padre está en el campo.",
+       "lv": "Az apa a mezőn van."
+      },
+      {
+       "id": "d.6",
+       "es": "Viene del campo.",
+       "lv": "A mezőről jön."
+      },
+      {
+       "id": "d.7",
+       "es": "Tiene un hacha en la mano.",
+       "lv": "Egy balta van a kezében."
+      },
+      {
+       "id": "d.8",
+       "es": "Quiere ir al granero.",
+       "lv": "A csűrbe akar menni."
+      },
+      {
+       "id": "d.9",
+       "es": "Quiere ayudar a los leñadores.",
+       "lv": "Segíteni akar a favágóknak."
+      },
+      {
+       "id": "d.10",
+       "es": "Un hombre baja de la montaña.",
+       "lv": "Egy férfi lejön a hegyről."
+      },
+      {
+       "id": "d.11",
+       "es": "Cruza el puente y llega al patio.",
+       "lv": "Átmegy a hídon, és az udvarra ér."
+      },
+      {
+       "id": "d.12",
+       "es": "Quiere hablar con el padre.",
+       "lv": "Az apával akar beszélni."
+      },
+      {
+       "id": "d.13",
+       "es": "La madre sale de casa.",
+       "lv": "Az anya kijön a házból."
+      },
+      {
+       "id": "d.14",
+       "es": "Va al patio y llama al padre.",
+       "lv": "Az udvarra megy, és hívja az apát."
+      },
+      {
+       "id": "d.15",
+       "es": "El padre sale del granero.",
+       "lv": "Az apa kijön a csűrből."
+      },
+      {
+       "id": "d.16",
+       "es": "Saluda al hombre y entra con él en la habitación.",
+       "lv": "Köszönti a férfit, és bemegy vele a szobába."
+      },
+      {
+       "id": "d.17",
+       "es": "La granjera sale de la cocina.",
+       "lv": "A gazdasszony kijön a konyhából."
+      },
+      {
+       "id": "d.18",
+       "es": "Tiene que ir a buscar leche.",
+       "lv": "Tejet kell hoznia."
+      },
+      {
+       "id": "d.19",
+       "es": "Corre al sótano.",
+       "lv": "A pincébe siet."
+      },
+      {
+       "id": "d.20",
+       "es": "Coge la leche.",
+       "lv": "Elveszi a tejet."
+      },
+      {
+       "id": "d.21",
+       "es": "Sube del sótano con un cubo.",
+       "lv": "Egy vödörrel jön fel a pincéből."
+      },
+      {
+       "id": "d.22",
+       "es": "Vuelve a la cocina.",
+       "lv": "Visszamegy a konyhába."
+      },
+      {
+       "id": "d.23",
+       "es": "Trabaja con aplicación en la cocina.",
+       "lv": "Szorgalmasan dolgozik a konyhában."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Szavak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "el leñador",
+       "lv": "a favágó",
+       "ipa": "el lenyáDOR"
+      },
+      {
+       "id": "v.2",
+       "es": "serrar",
+       "lv": "fűrészelni",
+       "ipa": "szeRRÁR"
+      },
+      {
+       "id": "v.3",
+       "es": "partir leña",
+       "lv": "fát hasogatni",
+       "ipa": "párTIR LEnyá"
+      },
+      {
+       "id": "v.4",
+       "es": "el hacha",
+       "lv": "a balta",
+       "ipa": "el Ácsá"
+      },
+      {
+       "id": "v.5",
+       "es": "de",
+       "lv": "no",
+       "ipa": "de"
+      },
+      {
+       "id": "v.6",
+       "es": "desde",
+       "lv": "-tól, -től (valamely helytől)",
+       "ipa": "DESZde"
+      },
+      {
+       "id": "v.7",
+       "es": "con",
+       "lv": "-val, -vel",
+       "ipa": "kon"
+      },
+      {
+       "id": "v.8",
+       "es": "ayudar",
+       "lv": "segíteni",
+       "ipa": "ájuDÁR"
+      },
+      {
+       "id": "v.9",
+       "es": "salir de",
+       "lv": "kimenni, kijönni valahonnan",
+       "ipa": "száLIR de"
+      },
+      {
+       "id": "v.10",
+       "es": "yo salgo",
+       "lv": "én kimegyek",
+       "ipa": "jo SZÁLgo"
+      },
+      {
+       "id": "v.11",
+       "es": "tú sales",
+       "lv": "te kimész",
+       "ipa": "tu SZÁlesz"
+      },
+      {
+       "id": "v.12",
+       "es": "él sale",
+       "lv": "ő kimegy",
+       "ipa": "el SZÁle"
+      },
+      {
+       "id": "v.13",
+       "es": "bajar de",
+       "lv": "lemenni, lejönni valahonnan",
+       "ipa": "báHÁR de"
+      },
+      {
+       "id": "v.14",
+       "es": "llamar",
+       "lv": "hívni",
+       "ipa": "jáMÁR"
+      },
+      {
+       "id": "v.15",
+       "es": "ir a buscar",
+       "lv": "elmenni valamiért, elhozni",
+       "ipa": "ir á buszKÁR"
+      },
+      {
+       "id": "v.16",
+       "es": "correr",
+       "lv": "futni, sietni",
+       "ipa": "koRRER"
+      },
+      {
+       "id": "v.17",
+       "es": "volver",
+       "lv": "visszatérni, visszamenni",
+       "ipa": "bolBER"
+      },
+      {
+       "id": "v.18",
+       "es": "encontrar",
+       "lv": "találni",
+       "ipa": "enkonTRÁR"
+      },
+      {
+       "id": "v.19",
+       "es": "ver",
+       "lv": "látni",
+       "ipa": "ber"
+      },
+      {
+       "id": "v.20",
+       "es": "tú ves",
+       "lv": "te látsz",
+       "ipa": "tu besz"
+      },
+      {
+       "id": "v.21",
+       "es": "él ve",
+       "lv": "ő lát",
+       "ipa": "el be"
+      },
+      {
+       "id": "v.22",
+       "es": "con aplicación",
+       "lv": "szorgalmasan",
+       "ipa": "kon áplikáTHJON"
+      },
+      {
+       "id": "v.23",
+       "es": "el granero",
+       "lv": "a csűr",
+       "ipa": "el gráNEro"
+      },
+      {
+       "id": "v.24",
+       "es": "el campo",
+       "lv": "a mező",
+       "ipa": "el KÁMpo"
+      },
+      {
+       "id": "v.25",
+       "es": "la montaña",
+       "lv": "a hegy",
+       "ipa": "lá monTÁnyá"
+      },
+      {
+       "id": "v.26",
+       "es": "el puente",
+       "lv": "a híd",
+       "ipa": "el PUENte"
+      },
+      {
+       "id": "v.27",
+       "es": "el patio",
+       "lv": "az udvar",
+       "ipa": "el PÁtio"
+      },
+      {
+       "id": "v.28",
+       "es": "el sótano",
+       "lv": "a pince",
+       "ipa": "el SZOtáno"
+      },
+      {
+       "id": "v.29",
+       "es": "la cocina",
+       "lv": "a konyha",
+       "ipa": "lá koTHIná"
+      },
+      {
+       "id": "v.30",
+       "es": "la leche",
+       "lv": "a tej",
+       "ipa": "lá LEcse"
+      },
+      {
+       "id": "v.31",
+       "es": "el cubo",
+       "lv": "a vödör",
+       "ipa": "el KUbo"
+      },
+      {
+       "id": "v.32",
+       "es": "la sierra",
+       "lv": "a fűrész",
+       "ipa": "lá SZJErrá"
+      },
+      {
+       "id": "v.33",
+       "es": "llegar",
+       "lv": "megérkezni, odaérni",
+       "ipa": "jeGÁR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Nyelvtan",
+   "groups": [
+    {
+     "title": "*de*, *desde*, *con*",
+     "items": [
+      {
+       "id": "g1.1",
+       "es": "de",
+       "lv": "-ból, -ből; -ról, -ről; -tól, -től"
+      },
+      {
+       "id": "g1.2",
+       "es": "desde",
+       "lv": "-tól, -től (valamely helytől, időponttól)"
+      },
+      {
+       "id": "g1.3",
+       "es": "con",
+       "lv": "-val, -vel"
+      },
+      {
+       "id": "g1.4",
+       "es": "con el hombre",
+       "lv": "a férfival"
+      },
+      {
+       "id": "g1.5",
+       "es": "del campo",
+       "lv": "a mezőről"
+      },
+      {
+       "id": "g1.6",
+       "es": "de la cocina",
+       "lv": "a konyhából"
+      },
+      {
+       "id": "g1.7",
+       "lv": "A főnév az elöljárószó után nem változik. *de* + *el* = *del* (19. és 20. lecke)."
+      }
+     ],
+     "id": "g-de"
+    },
+    {
+     "title": "Honnan? — *¿de dónde?*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "A németben itt két szó van (aus és von), a magyarban három rag (-ból, -ről, -tól), a spanyolban elég egyetlen szó: *de*. A mozgás módját az ige mutatja: *salir de* — kimenni valahonnan, *sacar de* — kivenni valamiből, *bajar de* — lejönni valamiről, *quitar de* — levenni valamiről."
+      },
+      {
+       "id": "g2.2",
+       "es": "La granjera está en la cocina.",
+       "lv": "A gazdasszony a konyhában van."
+      },
+      {
+       "id": "g2.3",
+       "es": "¿De dónde sale?",
+       "lv": "Honnan jön ki?"
+      },
+      {
+       "id": "g2.4",
+       "es": "Sale de la cocina.",
+       "lv": "A konyhából jön ki."
+      },
+      {
+       "id": "g2.5",
+       "es": "El libro está en el armario.",
+       "lv": "A könyv a szekrényben van."
+      },
+      {
+       "id": "g2.6",
+       "es": "Saco el libro del armario.",
+       "lv": "Kiveszem a könyvet a szekrényből."
+      },
+      {
+       "id": "g2.7",
+       "es": "El niño está en el tejado.",
+       "lv": "A fiú a tetőn van."
+      },
+      {
+       "id": "g2.8",
+       "es": "Baja del tejado.",
+       "lv": "Lejön a tetőről."
+      },
+      {
+       "id": "g2.9",
+       "es": "Quito el libro del armario.",
+       "lv": "Leveszem a könyvet a szekrényről."
+      }
+     ],
+     "id": "g-dedonde"
+    },
+    {
+     "title": "*¿de dónde?* / *¿adónde?* / *¿dónde?*",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "¿De dónde viene? — Viene del campo.",
+       "lv": "Honnan jön? — A mezőről."
+      },
+      {
+       "id": "g3.2",
+       "es": "¿Adónde va? — Va al granero.",
+       "lv": "Hová megy? — A csűrbe."
+      },
+      {
+       "id": "g3.3",
+       "es": "¿Dónde trabaja? — Trabaja en el granero.",
+       "lv": "Hol dolgozik? — A csűrben."
+      }
+     ],
+     "id": "g-trisj"
+    },
+    {
+     "title": "Valakitől — *de casa de*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Ha valaki egy másik embertől (az ő házából) jön, a spanyol a *de casa de* kifejezést használja: *Venimos de casa del amigo.* — A baráttól jövünk."
+      }
+     ],
+     "id": "g-casade"
+    },
+    {
+     "title": "Anyag",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Az anyagot, amelyből valami készült, a *de* szóval nevezzük meg (20. lecke)."
+      },
+      {
+       "id": "g5.2",
+       "es": "Las puertas son de madera.",
+       "lv": "Az ajtók fából vannak."
+      },
+      {
+       "id": "g5.3",
+       "es": "Las ventanas son de vidrio.",
+       "lv": "Az ablakok üvegből vannak."
+      },
+      {
+       "id": "g5.4",
+       "es": "Las almohadas son de plumas.",
+       "lv": "A párnák tollból vannak."
+      },
+      {
+       "id": "g5.5",
+       "es": "Con la lana se hace ropa.",
+       "lv": "A gyapjúból ruhát készítenek."
+      }
+     ],
+     "id": "g-mat"
+    },
+    {
+     "title": "*volver* és *volver a*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "A *volver* jelentése „visszatérni, visszamenni”. A *volver a* + az ige alapalakja azt jelenti: „újra megtenni valamit” (17. lecke)."
+      },
+      {
+       "id": "g6.2",
+       "es": "Vuelve a la cocina.",
+       "lv": "Visszamegy a konyhába."
+      },
+      {
+       "id": "g6.3",
+       "es": "Vuelve a trabajar.",
+       "lv": "Újra dolgozik."
+      }
+     ],
+     "id": "g-volver"
+    },
+    {
+     "title": "*salir* — kimenni",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "A *salir* ige „én” alakja *salgo*, a többi alak szabályos (mint a *vivir* igénél)."
+      },
+      {
+       "id": "g7.1",
+       "es": "yo salgo",
+       "lv": "én kimegyek"
+      },
+      {
+       "id": "g7.2",
+       "es": "tú sales",
+       "lv": "te kimész"
+      },
+      {
+       "id": "g7.3",
+       "es": "él / ella sale",
+       "lv": "ő kimegy"
+      },
+      {
+       "id": "g7.4",
+       "es": "nosotros salimos",
+       "lv": "mi kimegyünk"
+      },
+      {
+       "id": "g7.5",
+       "es": "vosotros salís",
+       "lv": "ti kimentek"
+      },
+      {
+       "id": "g7.6",
+       "es": "ellos / ellas salen",
+       "lv": "ők kimennek"
+      }
+     ],
+     "id": "g-salir"
+    },
+    {
+     "title": "*el hacha*, *un hacha*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Az *hacha* nőnemű szó, de egyes számban, akárcsak az *el agua* esetében, azt mondjuk: *el hacha*, *un hacha*. Többes számban: *las hachas*."
+      }
+     ],
+     "id": "g-hacha"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Kiejtés",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "A h betűt nem ejtjük ki, a ch viszont úgy hangzik, mint a magyar cs: *hacha* (Ácsá)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Az ñ úgy hangzik, mint a magyar ny: *leñador* (lenyáDOR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Az ll betűkapcsolatot j-nek ejtjük: *llegar* (jeGÁR), *llamar* (jáMÁR)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Az rr-t a nyelvhegy több pergetésével ejtjük: *serrar* (szeRRÁR), *correr* (koRRER)."
+      },
+      {
+       "id": "i.5",
+       "lv": "A j betűt h-nak ejtjük: *bajar* (báHÁR)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Gyakorlat",
+   "intro": "Válaszolj az olvasmány alapján.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "¿De dónde viene el padre? → El padre viene del campo.",
+       "lv": "kérdés → válasz"
+      },
+      {
+       "id": "u.2",
+       "es": "¿Adónde quiere ir? → Quiere ir al granero.",
+       "lv": "kérdés → válasz"
+      },
+      {
+       "id": "u.3",
+       "es": "¿Dónde habla con los leñadores? → Habla con los leñadores en el granero.",
+       "lv": "kérdés → válasz"
+      },
+      {
+       "id": "u.4",
+       "es": "¿De dónde baja el hombre? → El hombre baja de la montaña.",
+       "lv": "kérdés → válasz"
+      },
+      {
+       "id": "u.5",
+       "es": "¿Adónde llega? → Llega al patio.",
+       "lv": "kérdés → válasz"
+      },
+      {
+       "id": "u.6",
+       "es": "¿Dónde encuentra al padre? → Encuentra al padre en el patio.",
+       "lv": "kérdés → válasz"
+      },
+      {
+       "id": "u.7",
+       "es": "¿De dónde sale la madre? → La madre sale de casa.",
+       "lv": "kérdés → válasz"
+      },
+      {
+       "id": "u.8",
+       "es": "¿Adónde va? → Va al patio.",
+       "lv": "kérdés → válasz"
+      },
+      {
+       "id": "u.9",
+       "es": "¿Dónde ve al hombre? → Ve al hombre en el patio.",
+       "lv": "kérdés → válasz"
+      },
+      {
+       "id": "u.10",
+       "es": "¿De dónde sale la granjera? → La granjera sale de la cocina.",
+       "lv": "kérdés → válasz"
+      },
+      {
+       "id": "u.11",
+       "es": "¿Adónde corre? → Corre al sótano.",
+       "lv": "kérdés → válasz"
+      },
+      {
+       "id": "u.12",
+       "es": "¿Dónde hay un cubo con leche? → Hay un cubo con leche en el sótano.",
+       "lv": "kérdés → válasz"
+      },
+      {
+       "id": "u.13",
+       "es": "¿De dónde sube? → Sube del sótano.",
+       "lv": "kérdés → válasz"
+      },
+      {
+       "id": "u.14",
+       "es": "¿Adónde vuelve? → Vuelve a la cocina.",
+       "lv": "kérdés → válasz"
+      },
+      {
+       "id": "u.15",
+       "es": "¿Dónde trabaja con aplicación? → Trabaja con aplicación en la cocina.",
+       "lv": "kérdés → válasz"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Fordítsd le",
+   "intro": "Mondd spanyolul! A kártyán utána látható a válasz.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Minden füzet a táskában van.",
+       "es": "Todos los cuadernos están en la mochila."
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Kiveszem a füzeteket a táskából.",
+       "es": "Saco los cuadernos de la mochila."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kihúzom az órát a zsebemből.",
+       "es": "Saco el reloj del bolsillo."
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Egy vödör tej áll a pincében.",
+       "es": "Hay un cubo con leche en el sótano.",
+       "also": [
+        "El cubo con leche está en el sótano."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Kiviszem a vödröt a pincéből.",
+       "es": "Saco el cubo del sótano.",
+       "also": [
+        "Subo el cubo del sótano."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Leveszem a sapkát a fejemről.",
+       "es": "Me quito el gorro de la cabeza.",
+       "also": [
+        "Me quito el gorro."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "A kép a falon lóg.",
+       "es": "El cuadro está en la pared.",
+       "also": [
+        "El cuadro cuelga de la pared."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Az apa leveszi a képet a falról.",
+       "es": "El padre quita el cuadro de la pared."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "A kották a zongorán fekszenek.",
+       "es": "Las partituras están sobre el piano.",
+       "also": [
+        "Las partituras están en el piano."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Leveszem a kottákat a zongoráról.",
+       "es": "Quito las partituras del piano."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "A baráttól jövünk.",
+       "es": "Venimos de casa del amigo."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "A barátnőtől jövünk.",
+       "es": "Venimos de casa de la amiga."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "A tanártól jövünk.",
+       "es": "Venimos de casa del profesor."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Mindnyájan a baráttól, a barátnőtől, a tanártól jönnek.",
+       "es": "Todos vienen de casa del amigo, de la amiga y del profesor."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

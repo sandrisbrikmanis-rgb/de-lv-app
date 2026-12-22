@@ -1,0 +1,504 @@
+{
+ "id": "pageConsonants",
+ "title": "Mássalhangzók és betűkapcsolatok",
+ "subtitle": "h, j, g, c, z, qu, ll, ñ, r, b/v, ch",
+ "intro": "Néhány spanyol mássalhangzó és betűkapcsolat másképp hangzik, mint ahogy egy magyar várná. Itt vannak a legfontosabb példák kezdőknek.",
+ "sections": [
+  {
+   "key": "h",
+   "title": "h",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "h.0",
+       "lv": "A h betűt a spanyolban nem ejtjük ki."
+      },
+      {
+       "id": "h.1",
+       "es": "hola",
+       "lv": "szia, helló",
+       "ipa": "Olá"
+      },
+      {
+       "id": "h.2",
+       "es": "hombre",
+       "lv": "a férfi",
+       "ipa": "OMbre"
+      },
+      {
+       "id": "h.3",
+       "es": "hacer",
+       "lv": "csinálni",
+       "ipa": "áTHER"
+      },
+      {
+       "id": "h.4",
+       "es": "ahora",
+       "lv": "most",
+       "ipa": "áOrá"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "j",
+   "title": "j, ge, gi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "j.0",
+       "lv": "A j betű, valamint a g betű e és i előtt úgy hangzik, mint a magyar h, csak erősebben."
+      },
+      {
+       "id": "j.1",
+       "es": "jugar",
+       "lv": "játszani",
+       "ipa": "huGÁR"
+      },
+      {
+       "id": "j.2",
+       "es": "hijo",
+       "lv": "fiú (valaki gyermeke)",
+       "ipa": "Iho"
+      },
+      {
+       "id": "j.3",
+       "es": "gente",
+       "lv": "emberek",
+       "ipa": "HENte"
+      },
+      {
+       "id": "j.4",
+       "es": "girar",
+       "lv": "fordítani",
+       "ipa": "hiRÁR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "g",
+   "title": "ga, go, gu, gue, gui, güe",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "g.0",
+       "lv": "A, o, u és mássalhangzó előtt a g úgy hangzik, mint a magyar g. A gue és a gui kapcsolatban az u nem hangzik; ha ki kell ejteni az u-t, ü-t írunk."
+      },
+      {
+       "id": "g.1",
+       "es": "gato",
+       "lv": "macska",
+       "ipa": "GÁto"
+      },
+      {
+       "id": "g.2",
+       "es": "gusta",
+       "lv": "tetszik",
+       "ipa": "GUSZtá"
+      },
+      {
+       "id": "g.3",
+       "es": "seguir",
+       "lv": "követni",
+       "ipa": "szeGIR"
+      },
+      {
+       "id": "g.4",
+       "es": "guitarra",
+       "lv": "gitár",
+       "ipa": "giTÁrrá"
+      },
+      {
+       "id": "g.5",
+       "es": "pingüino",
+       "lv": "pingvin",
+       "ipa": "pinGUIno"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "c",
+   "title": "c és z",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "c.0",
+       "lv": "A ca, co, cu kapcsolatban a c k-nak hangzik. A ce, ci hangkapcsolatban és a z esetében Spanyolországban a nyelvhegy a fogak közé kerül, mint az angol „think” szó th hangjánál; zárójelben ezt th-val jelöljük."
+      },
+      {
+       "id": "c.1",
+       "es": "casa",
+       "lv": "a ház",
+       "ipa": "KÁszá"
+      },
+      {
+       "id": "c.2",
+       "es": "cuchillo",
+       "lv": "a kés",
+       "ipa": "kuCSIjo"
+      },
+      {
+       "id": "c.3",
+       "es": "cinco",
+       "lv": "öt",
+       "ipa": "THINko"
+      },
+      {
+       "id": "c.4",
+       "es": "cereza",
+       "lv": "a cseresznye",
+       "ipa": "theREthá"
+      },
+      {
+       "id": "c.5",
+       "es": "zapato",
+       "lv": "cipő",
+       "ipa": "tháPÁto"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "qu",
+   "title": "qu",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "q.0",
+       "lv": "A qu k-nak hangzik, az u-t nem ejtjük ki (a németben a qu kv-nek hangzik)."
+      },
+      {
+       "id": "q.1",
+       "es": "que",
+       "lv": "hogy",
+       "ipa": "ke"
+      },
+      {
+       "id": "q.2",
+       "es": "quién",
+       "lv": "ki?",
+       "ipa": "kjen"
+      },
+      {
+       "id": "q.3",
+       "es": "aquí",
+       "lv": "itt",
+       "ipa": "áKI"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ll",
+   "title": "ll és y",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "l.0",
+       "lv": "Az ll, valamint a magánhangzó előtti y úgy hangzik, mint a magyar j. Az *y* (és) szó i-nek hangzik."
+      },
+      {
+       "id": "l.1",
+       "es": "llamar",
+       "lv": "hívni",
+       "ipa": "jáMÁR"
+      },
+      {
+       "id": "l.2",
+       "es": "calle",
+       "lv": "utca",
+       "ipa": "KÁje"
+      },
+      {
+       "id": "l.3",
+       "es": "yo",
+       "lv": "esz",
+       "ipa": "mert"
+      },
+      {
+       "id": "l.4",
+       "es": "playa",
+       "lv": "strand",
+       "ipa": "PLÁjá"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "n",
+   "title": "ñ",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.0",
+       "lv": "Az ñ úgy hangzik, mint a magyar ny."
+      },
+      {
+       "id": "n.1",
+       "es": "niño",
+       "lv": "a gyermek",
+       "ipa": "NInyo"
+      },
+      {
+       "id": "n.2",
+       "es": "año",
+       "lv": "az év",
+       "ipa": "Ányo"
+      },
+      {
+       "id": "n.3",
+       "es": "España",
+       "lv": "Spanyolország",
+       "ipa": "eszPÁnyá"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "r",
+   "title": "r és rr",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "r.0",
+       "lv": "Egyetlen r a szó belsejében — a nyelvhegy egyet perdül. Az rr és a szó eleji r — többször perdül. Ez megváltoztatja a jelentést."
+      },
+      {
+       "id": "r.1",
+       "es": "pero",
+       "lv": "de",
+       "ipa": "PEro"
+      },
+      {
+       "id": "r.2",
+       "es": "perro",
+       "lv": "kutya",
+       "ipa": "PErro"
+      },
+      {
+       "id": "r.3",
+       "es": "caro",
+       "lv": "drága",
+       "ipa": "KÁro"
+      },
+      {
+       "id": "r.4",
+       "es": "carro",
+       "lv": "szekér",
+       "ipa": "KÁrro"
+      },
+      {
+       "id": "r.5",
+       "es": "rojo",
+       "lv": "piros",
+       "ipa": "RRoho"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "bv",
+   "title": "b és v",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "b.0",
+       "lv": "A b és a v egyformán hangzik — úgy, mint a magyar b. Magánhangzók között az ajkak nem záródnak teljesen, ezért a hang lágyabb."
+      },
+      {
+       "id": "b.1",
+       "es": "vaso",
+       "lv": "pohár",
+       "ipa": "BÁszo"
+      },
+      {
+       "id": "b.2",
+       "es": "bueno",
+       "lv": "jó",
+       "ipa": "BUEno"
+      },
+      {
+       "id": "b.3",
+       "es": "vivir",
+       "lv": "élni",
+       "ipa": "biBIR"
+      },
+      {
+       "id": "b.4",
+       "es": "lobo",
+       "lv": "farkas",
+       "ipa": "LObo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ch",
+   "title": "ch",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "ch.0",
+       "lv": "A ch úgy hangzik, mint a magyar cs."
+      },
+      {
+       "id": "ch.1",
+       "es": "chico",
+       "lv": "fiú, srác",
+       "ipa": "CSIko"
+      },
+      {
+       "id": "ch.2",
+       "es": "leche",
+       "lv": "a tej",
+       "ipa": "LEcse"
+      },
+      {
+       "id": "ch.3",
+       "es": "noche",
+       "lv": "az éjszaka",
+       "ipa": "NOcse"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "d",
+   "title": "d és s",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.0",
+       "lv": "A d a szó végén és magánhangzók között nagyon lágy. Az s mindig úgy hangzik, mint a magyar sz, sohasem úgy, mint a z (németül *Rose* — rózsa) vagy a magyar s."
+      },
+      {
+       "id": "d.1",
+       "es": "usted",
+       "lv": "Ön",
+       "ipa": "uszTED"
+      },
+      {
+       "id": "d.2",
+       "es": "nada",
+       "lv": "semmi",
+       "ipa": "NÁdá"
+      },
+      {
+       "id": "d.3",
+       "es": "rosa",
+       "lv": "rózsa",
+       "ipa": "RRoszá"
+      },
+      {
+       "id": "d.4",
+       "es": "mesa",
+       "lv": "az asztal",
+       "ipa": "MEszá"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "x",
+   "title": "x",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "x.0",
+       "lv": "Az x általában ksz-nek hangzik. A *México* szóban az x-et h-nak ejtjük."
+      },
+      {
+       "id": "x.1",
+       "es": "taxi",
+       "lv": "taxi",
+       "ipa": "TÁKszi"
+      },
+      {
+       "id": "x.2",
+       "es": "examen",
+       "lv": "vizsga",
+       "ipa": "ekSZÁmen"
+      },
+      {
+       "id": "x.3",
+       "es": "México",
+       "lv": "Mexikó",
+       "ipa": "MEhiko"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kopsavilkums",
+   "title": "Összefoglalás",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s.1",
+       "lv": "*h* → nem ejtjük ki"
+      },
+      {
+       "id": "s.2",
+       "lv": "*j*, *ge*, *gi* → h"
+      },
+      {
+       "id": "s.3",
+       "lv": "*ce*, *ci*, *z* → th"
+      },
+      {
+       "id": "s.4",
+       "lv": "*qu* → k"
+      },
+      {
+       "id": "s.5",
+       "lv": "*ll*, *y* → j"
+      },
+      {
+       "id": "s.6",
+       "lv": "*ñ* → ny"
+      },
+      {
+       "id": "s.7",
+       "lv": "*rr* → a nyelvhegy többször perdül"
+      },
+      {
+       "id": "s.8",
+       "lv": "*v* → b"
+      },
+      {
+       "id": "s.9",
+       "lv": "*ch* → cs"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

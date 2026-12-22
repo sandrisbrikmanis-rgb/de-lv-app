@@ -1,0 +1,827 @@
+{
+ "id": "lesson6",
+ "title": "6. lecke",
+ "subtitle": "Számok, többes szám és a főnevek többes számú alakjai",
+ "intro": "Hatodik lecke: számok, többes szám, kettőshangzók és a főnevek többes számú alakjai.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Párbeszédek / mondatok",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Aquí hay un lápiz.",
+       "lv": "Itt egy ceruza van."
+      },
+      {
+       "id": "d.2",
+       "es": "Allí hay algunos cuchillos.",
+       "lv": "Ott néhány kés van."
+      },
+      {
+       "id": "d.3",
+       "es": "Eduardo coge un cuchillo, dos cuchillos, tres cuchillos.",
+       "lv": "Eduardo elvesz egy kést, két kést, három kést."
+      },
+      {
+       "id": "d.4",
+       "es": "Deja otra vez los cuchillos.",
+       "lv": "Újra leteszi a késeket."
+      },
+      {
+       "id": "d.5",
+       "es": "Todos los cuchillos están afilados.",
+       "lv": "Minden kés éles."
+      },
+      {
+       "id": "d.6",
+       "es": "Después coge otra vez un cuchillo.",
+       "lv": "Aztán újra elvesz egy kést."
+      },
+      {
+       "id": "d.7",
+       "es": "Abre la navaja.",
+       "lv": "Kinyitja a zsebkést."
+      },
+      {
+       "id": "d.8",
+       "es": "Coge el lápiz.",
+       "lv": "Elveszi a ceruzát."
+      },
+      {
+       "id": "d.9",
+       "es": "Le saca punta al lápiz.",
+       "lv": "Kihegyezi a ceruzát."
+      },
+      {
+       "id": "d.10",
+       "es": "Deja la navaja.",
+       "lv": "Leteszi a zsebkést."
+      },
+      {
+       "id": "d.11",
+       "es": "Se sienta y dibuja.",
+       "lv": "Leül és rajzol."
+      },
+      {
+       "id": "d.12",
+       "es": "¿Qué dibuja? Dibuja una llave.",
+       "lv": "Mit rajzol? Egy kulcsot rajzol."
+      },
+      {
+       "id": "d.13",
+       "es": "Teresa dibuja una ventana y una pizarra.",
+       "lv": "Teresa egy ablakot és egy táblát rajzol."
+      },
+      {
+       "id": "d.14",
+       "es": "Ana dibuja un jardín.",
+       "lv": "Ana egy kertet rajzol."
+      },
+      {
+       "id": "d.15",
+       "es": "Aquí hay cuatro cucharas.",
+       "lv": "Itt négy kanál van."
+      },
+      {
+       "id": "d.16",
+       "es": "Allí hay cinco agujas.",
+       "lv": "Ott öt tű van."
+      },
+      {
+       "id": "d.17",
+       "es": "Teresa viene y cuenta las cucharas: es una cuchara; son dos, tres, cuatro cucharas.",
+       "lv": "Teresa jön, és megszámlálja a kanalakat: ez egy kanál; ez két, három, négy kanál."
+      },
+      {
+       "id": "d.18",
+       "es": "Ana cuenta las agujas: es una aguja; son dos, tres, cuatro, cinco agujas.",
+       "lv": "Ana megszámlálja a tűket: ez egy tű; ez két, három, négy, öt tű."
+      },
+      {
+       "id": "d.19",
+       "es": "¿Cuántas agujas hay aquí? Aquí hay una aguja. Allí hay dos, tres, cuatro agujas.",
+       "lv": "Hány tű van itt? Itt egy tű van. Ott két, három, négy tű van."
+      },
+      {
+       "id": "d.20",
+       "es": "Aquí hay cinco llaves. Allí hay seis cucharas.",
+       "lv": "Itt öt kulcs van. Ott hat kanál van."
+      },
+      {
+       "id": "d.21",
+       "es": "¿Qué es esto? Es un martillo. Son cinco martillos.",
+       "lv": "Mi ez? Ez egy kalapács. Ez öt kalapács."
+      },
+      {
+       "id": "d.22",
+       "es": "Es una tapa. Son seis tapas.",
+       "lv": "Ez egy fedő. Ez hat fedő."
+      },
+      {
+       "id": "d.23",
+       "es": "Es un cubo. Son siete cubos.",
+       "lv": "Ez egy vödör. Ez hét vödör."
+      },
+      {
+       "id": "d.24",
+       "es": "Es un plato. Son ocho platos.",
+       "lv": "Ez egy tányér. Ez nyolc tányér."
+      },
+      {
+       "id": "d.25",
+       "es": "Es un coche. Son nueve coches.",
+       "lv": "Ez egy autó. Ez kilenc autó."
+      },
+      {
+       "id": "d.26",
+       "es": "Es un trineo. Son diez trineos.",
+       "lv": "Ez egy szánkó. Ez tíz szánkó."
+      },
+      {
+       "id": "d.27",
+       "es": "¿Cómo son las cosas?",
+       "lv": "Milyenek a dolgok?"
+      },
+      {
+       "id": "d.28",
+       "es": "El martillo es pequeño. Los martillos son pequeños.",
+       "lv": "A kalapács kicsi. A kalapácsok kicsik."
+      },
+      {
+       "id": "d.29",
+       "es": "La tapa es grande. Las tapas son grandes.",
+       "lv": "A fedő nagy. A fedők nagyok."
+      },
+      {
+       "id": "d.30",
+       "es": "El cubo está lleno. Los cubos están llenos.",
+       "lv": "A vödör tele van. A vödrök tele vannak."
+      },
+      {
+       "id": "d.31",
+       "es": "El plato está vacío. Los platos están vacíos.",
+       "lv": "A tányér üres. A tányérok üresek."
+      },
+      {
+       "id": "d.32",
+       "es": "El coche es pesado. Los coches son pesados.",
+       "lv": "Az autó nehéz. Az autók nehezek."
+      },
+      {
+       "id": "d.33",
+       "es": "El trineo es ligero. Los trineos son ligeros.",
+       "lv": "A szánkó könnyű. A szánkók könnyűek."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Szavak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "hay",
+       "lv": "van, található",
+       "ipa": "áj"
+      },
+      {
+       "id": "v.3",
+       "es": "algunos, algunas",
+       "lv": "néhány",
+       "ipa": "álGUnosz, álGUnász"
+      },
+      {
+       "id": "v.4",
+       "es": "dejar",
+       "lv": "letenni",
+       "ipa": "deHÁR"
+      },
+      {
+       "id": "v.5",
+       "es": "otra vez",
+       "lv": "újra, ismét",
+       "ipa": "Otrá beth"
+      },
+      {
+       "id": "v.6",
+       "es": "abrir",
+       "lv": "kinyitni",
+       "ipa": "áBRIR"
+      },
+      {
+       "id": "v.7",
+       "es": "la navaja",
+       "lv": "a zsebkés",
+       "ipa": "lá náBÁhá"
+      },
+      {
+       "id": "v.8",
+       "es": "sacar punta",
+       "lv": "kihegyezni",
+       "ipa": "száKÁR PUNtá"
+      },
+      {
+       "id": "v.9",
+       "es": "le saca punta",
+       "lv": "kihegyezi",
+       "ipa": "le SZÁká PUNtá"
+      },
+      {
+       "id": "v.10",
+       "es": "sentarse",
+       "lv": "leülni",
+       "ipa": "szenTÁRsze"
+      },
+      {
+       "id": "v.11",
+       "es": "se sienta",
+       "lv": "leül",
+       "ipa": "sze SZJENtá"
+      },
+      {
+       "id": "v.12",
+       "es": "la llave",
+       "lv": "a kulcs",
+       "ipa": "lá JÁbe"
+      },
+      {
+       "id": "v.13",
+       "es": "la ventana",
+       "lv": "az ablak",
+       "ipa": "lá benTÁná"
+      },
+      {
+       "id": "v.14",
+       "es": "la pizarra",
+       "lv": "a tábla",
+       "ipa": "lá piTHÁrrá"
+      },
+      {
+       "id": "v.15",
+       "es": "el jardín",
+       "lv": "a kert",
+       "ipa": "el hárDIN"
+      },
+      {
+       "id": "v.16",
+       "es": "la cuchara",
+       "lv": "a kanál",
+       "ipa": "lá kuCSÁrá"
+      },
+      {
+       "id": "v.17",
+       "es": "contar",
+       "lv": "számlálni, megszámlálni",
+       "ipa": "konTÁR"
+      },
+      {
+       "id": "v.18",
+       "es": "la aguja",
+       "lv": "a tű",
+       "ipa": "lá áGUhá"
+      },
+      {
+       "id": "v.19",
+       "es": "¿qué es esto?",
+       "lv": "mi ez?",
+       "ipa": "ke esz ESZto"
+      },
+      {
+       "id": "v.20",
+       "es": "el martillo",
+       "lv": "a kalapács",
+       "ipa": "el márTIjo"
+      },
+      {
+       "id": "v.21",
+       "es": "los martillos",
+       "lv": "a kalapácsok",
+       "ipa": "losz márTIjosz"
+      },
+      {
+       "id": "v.22",
+       "es": "la tapa",
+       "lv": "a fedő",
+       "ipa": "lá TÁpá"
+      },
+      {
+       "id": "v.23",
+       "es": "el plato",
+       "lv": "a tányér",
+       "ipa": "el PLÁto"
+      },
+      {
+       "id": "v.24",
+       "es": "el coche",
+       "lv": "az autó",
+       "ipa": "el KOcse"
+      },
+      {
+       "id": "v.25",
+       "es": "el trineo",
+       "lv": "a szánkó",
+       "ipa": "el triNEo"
+      },
+      {
+       "id": "v.26",
+       "es": "la cosa",
+       "lv": "a dolog",
+       "ipa": "lá KOszá"
+      },
+      {
+       "id": "v.27",
+       "es": "las cosas",
+       "lv": "a dolgok",
+       "ipa": "lász KOszász"
+      },
+      {
+       "id": "v.28",
+       "es": "¿cómo son las cosas?",
+       "lv": "milyenek a dolgok?",
+       "ipa": "KOmo szon lász KOszász"
+      },
+      {
+       "id": "v.29",
+       "es": "lleno",
+       "lv": "tele, teli",
+       "ipa": "JEno"
+      },
+      {
+       "id": "v.30",
+       "es": "vacío",
+       "lv": "üres",
+       "ipa": "báTHIo"
+      },
+      {
+       "id": "v.31",
+       "es": "pesado",
+       "lv": "nehéz",
+       "ipa": "peSZÁdo"
+      },
+      {
+       "id": "v.32",
+       "es": "ligero",
+       "lv": "könnyű",
+       "ipa": "liHEro"
+      },
+      {
+       "id": "v.33",
+       "es": "el cubo",
+       "lv": "a vödör",
+       "ipa": "el KUbo"
+      },
+      {
+       "id": "v.34",
+       "es": "¿cuántos?, ¿cuántas?",
+       "lv": "hány?",
+       "ipa": "KUÁNtosz, KUÁNtász"
+      },
+      {
+       "id": "v.35",
+       "es": "¿cuántas agujas?",
+       "lv": "hány tű?",
+       "ipa": "KUÁNtász áGUhász"
+      },
+      {
+       "id": "v.36",
+       "es": "aquí, allí",
+       "lv": "itt, ott",
+       "ipa": "áKI, áJI"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Kiejtés",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Az ie, ue és ua kettőshangzót egy szótagban ejtjük: *siete* (SZJEte), *nueve* (NUEbe), *cuatro* (KUÁtro)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Az ei kettőshangzót úgy ejtjük, mint a magyar ej-t: *seis* (szejsz)."
+      },
+      {
+       "id": "i.3",
+       "lv": "A c betűt e és i előtt, valamint a z betűt Spanyolországban th-nak ejtik: *cinco* (THINko), *diez* (dieth), *lápiz* (LÁpith)."
+      },
+      {
+       "id": "i.4",
+       "lv": "A j betűt úgy ejtjük, mint a magyar h-t: *jardín* (hárDIN), *aguja* (áGUhá)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Nyelvtan",
+   "groups": [
+    {
+     "title": "Számok 1–10",
+     "items": [
+      {
+       "id": "g1.1",
+       "es": "uno",
+       "lv": "",
+       "ipa": "Uno"
+      },
+      {
+       "id": "g1.2",
+       "es": "dos",
+       "lv": "",
+       "ipa": "dosz"
+      },
+      {
+       "id": "g1.3",
+       "es": "tres",
+       "lv": "",
+       "ipa": "tresz"
+      },
+      {
+       "id": "g1.4",
+       "es": "cuatro",
+       "lv": "",
+       "ipa": "KUÁtro"
+      },
+      {
+       "id": "g1.5",
+       "es": "cinco",
+       "lv": "",
+       "ipa": "THINko"
+      },
+      {
+       "id": "g1.6",
+       "es": "seis",
+       "lv": "",
+       "ipa": "szejsz"
+      },
+      {
+       "id": "g1.7",
+       "es": "siete",
+       "lv": "",
+       "ipa": "SZJEte"
+      },
+      {
+       "id": "g1.8",
+       "es": "ocho",
+       "lv": "",
+       "ipa": "Ocso"
+      },
+      {
+       "id": "g1.9",
+       "es": "nueve",
+       "lv": "",
+       "ipa": "NUEbe"
+      },
+      {
+       "id": "g1.10",
+       "es": "diez",
+       "lv": "",
+       "ipa": "dieth"
+      }
+     ],
+     "id": "g-num"
+    },
+    {
+     "title": "Egy: *un*, *una*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Főnév előtt az „egy” hímnemben *un*, nőnemben *una*. Számoláskor *uno* a szám neve."
+      },
+      {
+       "id": "g2.2",
+       "es": "un alumno",
+       "lv": "egy tanuló"
+      },
+      {
+       "id": "g2.3",
+       "es": "una alumna",
+       "lv": "egy tanulólány"
+      },
+      {
+       "id": "g2.4",
+       "es": "un niño",
+       "lv": "egy gyermek"
+      }
+     ]
+    },
+    {
+     "title": "*es* és *son*",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Az igének egyes és többes számú alakja van: *es — son*, *está — están*."
+      },
+      {
+       "id": "g3.2",
+       "es": "El alumno es pequeño. Los alumnos son pequeños.",
+       "lv": "A tanuló kicsi. A tanulók kicsik."
+      }
+     ]
+    },
+    {
+     "title": "Mi ez?",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "A magyarban a létige itt elmarad: Ez kalapács. Ezek kalapácsok. A spanyol kérdés *¿Qué es esto?*, és a válaszban ott kell lennie az *es* vagy a *son* igének."
+      },
+      {
+       "id": "g4.2",
+       "es": "Es un martillo.",
+       "lv": "Ez egy kalapács."
+      },
+      {
+       "id": "g4.3",
+       "es": "Es una aguja.",
+       "lv": "Ez egy tű."
+      },
+      {
+       "id": "g4.4",
+       "es": "Son martillos.",
+       "lv": "Ezek kalapácsok."
+      },
+      {
+       "id": "g4.5",
+       "es": "Son agujas.",
+       "lv": "Ezek tűk."
+      }
+     ]
+    },
+    {
+     "title": "A szánkó",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "A magyarban szám után a főnév egyes számban marad: egy szánkó, tíz szánkó. A spanyolban az *el trineo* szó ilyenkor többes számba kerül: *un trineo, diez trineos*."
+      }
+     ]
+    },
+    {
+     "title": "Többes szám",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "A magánhangzóra végződő szavak -s, a mássalhangzóra végződők -es végződést kapnak. A z c-re változik, az ékezet pedig néha eltűnik."
+      },
+      {
+       "id": "g6.2",
+       "es": "el plato → los platos",
+       "lv": "a tányér → a tányérok"
+      },
+      {
+       "id": "g6.3",
+       "es": "la llave → las llaves",
+       "lv": "a kulcs → a kulcsok"
+      },
+      {
+       "id": "g6.4",
+       "es": "el lápiz → los lápices",
+       "lv": "a ceruza → a ceruzák"
+      },
+      {
+       "id": "g6.5",
+       "es": "el jardín → los jardines",
+       "lv": "a kert → a kertek"
+      },
+      {
+       "id": "g6.6",
+       "lv": "A határozatlan névelő többes számban gyakran elmarad: *Es un coche. — Son coches.*"
+      }
+     ]
+    },
+    {
+     "title": "Hány?",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "A *¿cuántos?* hímnemű, a *¿cuántas?* nőnemű szavak előtt áll."
+      },
+      {
+       "id": "g7.2",
+       "es": "¿Cuántos platos?",
+       "lv": "Hány tányér?"
+      },
+      {
+       "id": "g7.3",
+       "es": "¿Cuántas agujas?",
+       "lv": "Hány tű?"
+      }
+     ]
+    },
+    {
+     "title": "*sentarse* — leülni",
+     "items": [
+      {
+       "id": "g8.0",
+       "lv": "A *se* jelentése „magát”. A hangsúlyos szótagban e helyett ie áll."
+      },
+      {
+       "id": "g8.1",
+       "es": "yo me siento",
+       "lv": "én leülök"
+      },
+      {
+       "id": "g8.2",
+       "es": "tú te sientas",
+       "lv": "te leülsz"
+      },
+      {
+       "id": "g8.3",
+       "es": "él / ella se sienta",
+       "lv": "ő leül"
+      },
+      {
+       "id": "g8.4",
+       "es": "nosotros nos sentamos",
+       "lv": "mi leülünk"
+      },
+      {
+       "id": "g8.5",
+       "es": "vosotros os sentáis",
+       "lv": "ti leültök"
+      },
+      {
+       "id": "g8.6",
+       "es": "ellos / ellas se sientan",
+       "lv": "ők leülnek"
+      }
+     ],
+     "id": "g-sent"
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Fordítsd le",
+   "intro": "Mondd spanyolul! A kártyán utána látható a válasz.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Pablo elvesz egy ceruzát, és rajzol.",
+       "es": "Pablo coge un lápiz y dibuja."
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Mit rajzol?",
+       "es": "¿Qué dibuja?",
+       "also": [
+        "¿Qué dibuja él?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Egy vödröt rajzol.",
+       "es": "Dibuja un cubo.",
+       "also": [
+        "Él dibuja un cubo."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Ki rajzol autót?",
+       "es": "¿Quién dibuja un coche?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "A lány egy szánkót rajzol.",
+       "es": "La niña dibuja un trineo."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Hány tű van itt?",
+       "es": "¿Cuántas agujas hay aquí?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Itt hat tű van.",
+       "es": "Aquí hay seis agujas."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Hány tányér?",
+       "es": "¿Cuántos platos?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Elveszek három tűt.",
+       "es": "Cojo tres agujas."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Leteszek két tűt.",
+       "es": "Dejo dos agujas."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Ki számlálja meg a késeket és a tányérokat?",
+       "es": "¿Quién cuenta los cuchillos y los platos?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Ez egy fedő.",
+       "es": "Es una tapa.",
+       "also": [
+        "Esto es una tapa."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Ezek fedők.",
+       "es": "Son tapas.",
+       "also": [
+        "Estas son tapas."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Ez egy ceruza.",
+       "es": "Es un lápiz.",
+       "also": [
+        "Esto es un lápiz."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Ezek ceruzák.",
+       "es": "Son lápices.",
+       "also": [
+        "Estos son lápices."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Mit csinál a tanár?",
+       "es": "¿Qué hace el profesor?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "A tanár elvesz egy kést, és kihegyezi a ceruzát.",
+       "es": "El profesor coge un cuchillo y le saca punta al lápiz."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Mi ez?",
+       "es": "¿Qué es esto?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Ez egy toll.",
+       "es": "Es un bolígrafo.",
+       "also": [
+        "Esto es un bolígrafo."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Milyen a toll?",
+       "es": "¿Cómo es el bolígrafo?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "A toll fekete.",
+       "es": "El bolígrafo es negro."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,561 @@
+{
+ "id": "lesson1",
+ "title": "1. lecke",
+ "subtitle": "Igék jelen időben, szavak, nyelvtan és fordítás",
+ "intro": "Első lecke: igék jelen időben, szavak, kiejtés, nyelvtan és fordítás.",
+ "sections": [
+  {
+   "key": "verbi",
+   "title": "Igék jelen időben",
+   "intro": "Igék és ragozásuk jelen időben.",
+   "groups": [
+    {
+     "title": "*venir* — jönni",
+     "items": [
+      {
+       "id": "k1.1",
+       "es": "yo vengo",
+       "lv": "én jövök"
+      },
+      {
+       "id": "k1.2",
+       "es": "tú vienes",
+       "lv": "te jössz"
+      },
+      {
+       "id": "k1.3",
+       "es": "él / ella viene",
+       "lv": "ő jön"
+      },
+      {
+       "id": "k1.4",
+       "es": "nosotros venimos",
+       "lv": "mi jövünk"
+      },
+      {
+       "id": "k1.5",
+       "es": "vosotros venís",
+       "lv": "ti jöttök"
+      },
+      {
+       "id": "k1.6",
+       "es": "ellos / ellas vienen",
+       "lv": "ők jönnek"
+      }
+     ]
+    },
+    {
+     "title": "*ir* — menni",
+     "items": [
+      {
+       "id": "k2.1",
+       "es": "yo voy",
+       "lv": "én megyek"
+      },
+      {
+       "id": "k2.2",
+       "es": "tú vas",
+       "lv": "te mész"
+      },
+      {
+       "id": "k2.3",
+       "es": "él / ella va",
+       "lv": "ő megy"
+      },
+      {
+       "id": "k2.4",
+       "es": "nosotros vamos",
+       "lv": "mi megyünk"
+      },
+      {
+       "id": "k2.5",
+       "es": "vosotros vais",
+       "lv": "ti mentek"
+      },
+      {
+       "id": "k2.6",
+       "es": "ellos / ellas van",
+       "lv": "ők mennek"
+      }
+     ]
+    },
+    {
+     "id": "g-stav",
+     "title": "*estar de pie* — állni",
+     "items": [
+      {
+       "id": "k3.1",
+       "es": "yo estoy de pie",
+       "lv": "én állok"
+      },
+      {
+       "id": "k3.2",
+       "es": "tú estás de pie",
+       "lv": "te állsz"
+      },
+      {
+       "id": "k3.3",
+       "es": "él / ella está de pie",
+       "lv": "ő áll"
+      },
+      {
+       "id": "k3.4",
+       "es": "nosotros estamos de pie",
+       "lv": "mi állunk"
+      },
+      {
+       "id": "k3.5",
+       "es": "vosotros estáis de pie",
+       "lv": "ti álltok"
+      },
+      {
+       "id": "k3.6",
+       "es": "ellos / ellas están de pie",
+       "lv": "ők állnak"
+      }
+     ]
+    },
+    {
+     "title": "*cantar* — énekelni",
+     "items": [
+      {
+       "id": "k4.1",
+       "es": "yo canto",
+       "lv": "én énekelek"
+      },
+      {
+       "id": "k4.2",
+       "es": "tú cantas",
+       "lv": "te énekelsz"
+      },
+      {
+       "id": "k4.3",
+       "es": "él / ella canta",
+       "lv": "ő énekel"
+      },
+      {
+       "id": "k4.4",
+       "es": "nosotros cantamos",
+       "lv": "mi énekelünk"
+      },
+      {
+       "id": "k4.5",
+       "es": "vosotros cantáis",
+       "lv": "ti énekeltek"
+      },
+      {
+       "id": "k4.6",
+       "es": "ellos / ellas cantan",
+       "lv": "ők énekelnek"
+      }
+     ]
+    },
+    {
+     "title": "Példák",
+     "items": [
+      {
+       "id": "p.1",
+       "es": "¿Estás de pie? Sí, estoy de pie.",
+       "lv": "Állsz? Igen, állok."
+      },
+      {
+       "id": "p.2",
+       "es": "¿Está Alberto de pie? Sí, está de pie.",
+       "lv": "Alberto áll? Igen, áll."
+      },
+      {
+       "id": "p.3",
+       "es": "¿Está Marta de pie? Sí, está de pie.",
+       "lv": "Marta áll? Igen, áll."
+      },
+      {
+       "id": "p.4",
+       "es": "¿Quién viene y canta? Alberto y Marta vienen y cantan.",
+       "lv": "Ki jön és énekel? Alberto és Marta jön és énekel."
+      },
+      {
+       "id": "p.5",
+       "es": "¿Vais vosotros? Sí, vamos.",
+       "lv": "Mentek? Igen, megyünk."
+      },
+      {
+       "id": "p.6",
+       "es": "¿Quién está de pie y canta? Alberto y Marta están de pie y cantan.",
+       "lv": "Ki áll és énekel? Alberto és Marta áll és énekel."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Szavak",
+   "intro": "A szavak hozzávetőleges kiejtését zárójelben, magyar betűkkel adjuk meg. A hangsúlyos szótagot nagybetűkkel írjuk. Az á-t is röviden ejtsd. Erre a további leckékben is ügyelj.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "nosotros",
+       "ipa": "noSZOtrosz",
+       "lv": "mi"
+      },
+      {
+       "id": "v.2",
+       "lv": "A spanyol magánhangzók mindig rövidek és tiszták. Az o betű a *nosotros* szóban úgy hangzik, mint a „fotó” szó első szótagjában."
+      },
+      {
+       "id": "v.3",
+       "es": "venir",
+       "ipa": "beNIR",
+       "lv": "jönni"
+      },
+      {
+       "id": "v.4",
+       "es": "ir",
+       "ipa": "ir",
+       "lv": "menni"
+      },
+      {
+       "id": "v.5",
+       "es": "estar de pie",
+       "ipa": "eszTÁR de PJE",
+       "lv": "állni"
+      },
+      {
+       "id": "v.6",
+       "es": "cantar",
+       "ipa": "kánTÁR",
+       "lv": "énekelni"
+      },
+      {
+       "id": "v.7",
+       "es": "tú vienes",
+       "ipa": "tu BJEnesz",
+       "lv": "te jössz"
+      },
+      {
+       "id": "v.8",
+       "es": "él viene",
+       "ipa": "el BJEne",
+       "lv": "ő (férfi) jön"
+      },
+      {
+       "id": "v.9",
+       "es": "ella viene",
+       "ipa": "Ejá BJEne",
+       "lv": "ő (nő) jön"
+      },
+      {
+       "id": "v.10",
+       "es": "¿quién?",
+       "ipa": "kjen",
+       "lv": "ki?"
+      },
+      {
+       "id": "v.11",
+       "es": "sí",
+       "ipa": "szi",
+       "lv": "igen"
+      },
+      {
+       "id": "v.12",
+       "es": "y",
+       "ipa": "i",
+       "lv": "és"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Kiejtés",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "A szavak helyes kiejtését, magyar betűkkel leírva, a leckékben találod."
+      },
+      {
+       "id": "i.2",
+       "lv": "A v betűt ugyanúgy ejtjük, mint a b-t: *venir* (beNIR), *vienes* (BJEnesz)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Az ll betűkapcsolat majdnem úgy hangzik, mint a magyar j: *ella* (Ejá)."
+      },
+      {
+       "id": "i.4",
+       "lv": "A qu betűkapcsolatot k-nak ejtjük: *quién* (kjen)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Nyelvtan",
+   "groups": [
+    {
+     "title": "Főnévi igenév",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Az ige alapalakja. A spanyolban -ar, -er vagy -ir a végződése."
+      },
+      {
+       "id": "g1.2",
+       "es": "venir, ir, estar, cantar",
+       "lv": "jönni, menni, lenni, énekelni"
+      }
+     ]
+    },
+    {
+     "title": "A jelen idő végződései",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Vedd el az ige alapalakjából az -ar végződést, és tedd hozzá a személyragot. Példa: *cantar* → *cant* + végződés."
+      },
+      {
+       "id": "g2.2",
+       "es": "cant + o = canto",
+       "lv": "én énekelek"
+      },
+      {
+       "id": "g2.3",
+       "es": "cant + as = cantas",
+       "lv": "te énekelsz"
+      },
+      {
+       "id": "g2.4",
+       "es": "cant + a = canta",
+       "lv": "ő énekel"
+      },
+      {
+       "id": "g2.5",
+       "es": "yo → -o",
+       "lv": ""
+      },
+      {
+       "id": "g2.6",
+       "es": "tú → -as",
+       "lv": ""
+      },
+      {
+       "id": "g2.7",
+       "es": "él / ella → -a",
+       "lv": ""
+      },
+      {
+       "id": "g2.8",
+       "es": "nosotros → -amos",
+       "lv": ""
+      },
+      {
+       "id": "g2.9",
+       "es": "vosotros → -áis",
+       "lv": ""
+      },
+      {
+       "id": "g2.10",
+       "es": "ellos / ellas → -an",
+       "lv": ""
+      },
+      {
+       "id": "g2.11",
+       "lv": "A *venir*, az *ir* és az *estar* rendhagyó ige. Alakjaikat a lecke elején lévő táblázatokból tanuld meg."
+      }
+     ]
+    },
+    {
+     "title": "Példák",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "yo canto",
+       "lv": "én énekelek"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú cantas",
+       "lv": "te énekelsz"
+      },
+      {
+       "id": "g3.3",
+       "es": "él canta",
+       "lv": "ő énekel"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros cantamos",
+       "lv": "mi énekelünk"
+      }
+     ]
+    },
+    {
+     "title": "Kérdő mondatok",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "A spanyol kérdő mondatban az ige gyakran az első helyre kerül. A kérdést a hanglejtés és az írásjelek is mutatják: ¿ a kérdés elején és ? a végén."
+      },
+      {
+       "id": "g4.2",
+       "es": "Tú vienes. ¿Vienes tú?",
+       "lv": "Te jössz. Jössz?"
+      },
+      {
+       "id": "g4.3",
+       "es": "él canta — ¿canta él?",
+       "lv": "ő énekel — énekel ő?"
+      }
+     ]
+    },
+    {
+     "title": "A névmást gyakran nem mondjuk ki",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Az ige végződése már megmutatja, ki a cselekvő, ezért a *yo*, *tú*, *nosotros* stb. gyakran elmarad, akárcsak a magyarban."
+      },
+      {
+       "id": "g5.2",
+       "es": "¿Vienes? Sí, vengo.",
+       "lv": "Jössz? Igen, jövök."
+      }
+     ]
+    },
+    {
+     "title": "A személyek közti különbség",
+     "items": [
+      {
+       "id": "g6.1",
+       "es": "él viene",
+       "lv": "ő (férfi) jön"
+      },
+      {
+       "id": "g6.2",
+       "es": "ella viene",
+       "lv": "ő (nő) jön"
+      },
+      {
+       "id": "g6.3",
+       "es": "ellos vienen",
+       "lv": "ők jönnek (férfiak, vagy férfiak és nők együtt)"
+      },
+      {
+       "id": "g6.4",
+       "es": "ellas vienen",
+       "lv": "ők (csak nők) jönnek"
+      },
+      {
+       "id": "g6.5",
+       "lv": "A *vosotros* névmást több olyan embernek mondjuk, akikkel beszélünk és tegeződünk: *vosotros venís* — ti jöttök. Ha mindenki nő: *vosotras*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Fordítsd le",
+   "intro": "Mondd spanyolul! A kártyán utána látható a válasz.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Jössz?",
+       "es": "¿Vienes?",
+       "also": [
+        "¿Vienes tú?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Igen, jövök.",
+       "es": "Sí, vengo.",
+       "also": [
+        "Sí, yo vengo."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Ki énekel?",
+       "es": "¿Quién canta?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Marta énekel.",
+       "es": "Marta canta."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Ők mennek?",
+       "es": "¿Van ellos?",
+       "also": [
+        "¿Van?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Igen, ők mennek.",
+       "es": "Sí, ellos van.",
+       "also": [
+        "Sí, van."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Ő áll?",
+       "es": "¿Está él de pie?",
+       "also": [
+        "¿Está de pie?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Igen, ő áll.",
+       "es": "Sí, él está de pie.",
+       "also": [
+        "Sí, está de pie."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Mi megyünk.",
+       "es": "Nosotros vamos."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ti mentek?",
+       "es": "¿Vais vosotros?",
+       "also": [
+        "¿Vais?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Alberto és Marta jön és megy.",
+       "es": "Alberto y Marta vienen y van."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

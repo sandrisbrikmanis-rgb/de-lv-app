@@ -1,0 +1,715 @@
+{
+ "id": "lesson12",
+ "title": "12. lecke",
+ "subtitle": "Fokozás, que / como, életkor, melléknevek és színek",
+ "intro": "Tizenkettedik lecke: a melléknevek fokozása, que és como, életkor, melléknevek és színek.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Párbeszédek / mondatok",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Cómo te llamas? Me llamo Luis Hoyos.",
+       "lv": "Hogy hívnak? Luis Hoyosnak hívnak."
+      },
+      {
+       "id": "d.2",
+       "es": "¿Cuántos hermanos tienes, Luis? Tengo un hermano.",
+       "lv": "Hány fivéred van, Luis? Egy fivérem van."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Cómo se llama? Se llama Mario.",
+       "lv": "Őt hogy hívják? Mariónak hívják."
+      },
+      {
+       "id": "d.4",
+       "es": "¿Es alto Mario? No, es más bajo que yo.",
+       "lv": "Magas Mario? Nem, alacsonyabb nálam."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Cuántos años tienes? Tengo doce años.",
+       "lv": "Hány éves vagy? Tizenkét éves vagyok."
+      },
+      {
+       "id": "d.6",
+       "es": "¿Cuántos años tiene Mario? Mario tiene diez años.",
+       "lv": "Hány éves Mario? Mario tízéves."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Cuántas hermanas tienes? Tengo dos hermanas.",
+       "lv": "Hány lánytestvéred van? Két lánytestvérem van."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Cómo se llaman? Se llaman Isabel e Inés.",
+       "lv": "Hogy hívják őket? Isabelnek és Inésnek hívják őket."
+      },
+      {
+       "id": "d.9",
+       "es": "Inés es mayor que yo; tiene trece años.",
+       "lv": "Inés idősebb nálam; tizenhárom éves."
+      },
+      {
+       "id": "d.10",
+       "es": "Tiene la misma edad que mi primo.",
+       "lv": "Ugyanolyan idős, mint az unokatestvérem."
+      },
+      {
+       "id": "d.11",
+       "es": "¿Quién es el mayor? La abuela es la mayor.",
+       "lv": "Ki a legidősebb? A nagymama a legidősebb."
+      },
+      {
+       "id": "d.12",
+       "es": "¿Quién es mayor, la profesora o el profesor?",
+       "lv": "Ki az idősebb, a tanárnő vagy a tanár?"
+      },
+      {
+       "id": "d.13",
+       "es": "La profesora tiene la misma edad que el profesor.",
+       "lv": "A tanárnő ugyanolyan idős, mint a tanár."
+      },
+      {
+       "id": "d.14",
+       "es": "¿Quién es la menor? Isabel es la menor.",
+       "lv": "Ki a legfiatalabb? Isabel a legfiatalabb."
+      },
+      {
+       "id": "d.15",
+       "es": "El hermano es perezoso, pero la hermana es aplicada.",
+       "lv": "A fivér lusta, a lánytestvér viszont szorgalmas."
+      },
+      {
+       "id": "d.16",
+       "es": "El alumno es bajo, pero el profesor es alto.",
+       "lv": "A tanuló alacsony, a tanár viszont magas."
+      },
+      {
+       "id": "d.17",
+       "es": "La alumna es joven, pero la profesora es mayor.",
+       "lv": "A tanulólány fiatal, a tanárnő viszont idős."
+      },
+      {
+       "id": "d.18",
+       "es": "El hijo está sano, pero la hija está enferma.",
+       "lv": "A fiú egészséges, a lány viszont beteg."
+      },
+      {
+       "id": "d.19",
+       "es": "El bolígrafo es azul, el lápiz es marrón.",
+       "lv": "A toll kék, a ceruza barna."
+      },
+      {
+       "id": "d.20",
+       "es": "La regla es amarilla, la goma de borrar es gris.",
+       "lv": "A vonalzó sárga, a radír szürke."
+      },
+      {
+       "id": "d.21",
+       "es": "El árbol es verde, la flor es roja.",
+       "lv": "A fa zöld, a virág piros."
+      },
+      {
+       "id": "d.22",
+       "es": "La tinta es negra, la tiza es blanca.",
+       "lv": "A tinta fekete, a kréta fehér."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Szavak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "llamarse",
+       "lv": "hívni, nevezni (valahogy)",
+       "ipa": "jáMÁRsze"
+      },
+      {
+       "id": "v.2",
+       "es": "¿cómo te llamas?",
+       "lv": "hogy hívnak?",
+       "ipa": "KOmo te JÁmász"
+      },
+      {
+       "id": "v.3",
+       "es": "me llamo",
+       "lv": "engem ... hívnak, a nevem",
+       "ipa": "me JÁmo"
+      },
+      {
+       "id": "v.4",
+       "es": "el hoyo",
+       "lv": "a gödör",
+       "ipa": "el Ojo"
+      },
+      {
+       "id": "v.5",
+       "es": "¿cuántos?, ¿cuántas?",
+       "lv": "hány?",
+       "ipa": "KUÁNtosz, KUÁNtász"
+      },
+      {
+       "id": "v.6",
+       "es": "alto",
+       "lv": "magas (termetű)",
+       "ipa": "ÁLto"
+      },
+      {
+       "id": "v.7",
+       "es": "bajo",
+       "lv": "alacsony (termetű)",
+       "ipa": "BÁho"
+      },
+      {
+       "id": "v.8",
+       "es": "más bajo que yo",
+       "lv": "alacsonyabb nálam",
+       "ipa": "mász BÁho ke jo"
+      },
+      {
+       "id": "v.9",
+       "es": "mayor",
+       "lv": "idősebb",
+       "ipa": "máJOR"
+      },
+      {
+       "id": "v.10",
+       "es": "joven",
+       "lv": "fiatal",
+       "ipa": "HOben"
+      },
+      {
+       "id": "v.11",
+       "es": "menor",
+       "lv": "fiatalabb",
+       "ipa": "meNOR"
+      },
+      {
+       "id": "v.12",
+       "es": "la misma edad que",
+       "lv": "ugyanolyan idős, mint",
+       "ipa": "lá MISZmá eDÁD ke"
+      },
+      {
+       "id": "v.13",
+       "es": "mi",
+       "lv": "az én …-m",
+       "ipa": "mi"
+      },
+      {
+       "id": "v.14",
+       "es": "el primo",
+       "lv": "az unokatestvér (fiú)",
+       "ipa": "el PRImo"
+      },
+      {
+       "id": "v.15",
+       "es": "el mayor, la mayor",
+       "lv": "a legidősebb",
+       "ipa": "el máJOR, lá máJOR"
+      },
+      {
+       "id": "v.16",
+       "es": "el menor, la menor",
+       "lv": "a legfiatalabb",
+       "ipa": "el meNOR, lá meNOR"
+      },
+      {
+       "id": "v.17",
+       "es": "perezoso",
+       "lv": "lusta",
+       "ipa": "pereTHOszo"
+      },
+      {
+       "id": "v.18",
+       "es": "aplicado",
+       "lv": "szorgalmas",
+       "ipa": "ápliKÁdo"
+      },
+      {
+       "id": "v.19",
+       "es": "azul",
+       "lv": "kék",
+       "ipa": "áTHUL"
+      },
+      {
+       "id": "v.20",
+       "es": "marrón",
+       "lv": "barna",
+       "ipa": "máRRON"
+      },
+      {
+       "id": "v.21",
+       "es": "amarillo",
+       "lv": "sárga",
+       "ipa": "ámáRIjo"
+      },
+      {
+       "id": "v.22",
+       "es": "la regla",
+       "lv": "a vonalzó",
+       "ipa": "lá RREglá"
+      },
+      {
+       "id": "v.23",
+       "es": "gris",
+       "lv": "szürke",
+       "ipa": "grisz"
+      },
+      {
+       "id": "v.24",
+       "es": "el árbol",
+       "lv": "a fa",
+       "ipa": "el ÁRbol"
+      },
+      {
+       "id": "v.25",
+       "es": "verde",
+       "lv": "zöld",
+       "ipa": "BERde"
+      },
+      {
+       "id": "v.26",
+       "es": "la flor",
+       "lv": "a virág",
+       "ipa": "lá flor"
+      },
+      {
+       "id": "v.27",
+       "es": "rojo",
+       "lv": "piros",
+       "ipa": "RRoho"
+      },
+      {
+       "id": "v.28",
+       "es": "la tinta",
+       "lv": "a tinta",
+       "ipa": "lá TINtá"
+      },
+      {
+       "id": "v.29",
+       "es": "la tiza",
+       "lv": "a kréta",
+       "ipa": "lá TIthá"
+      },
+      {
+       "id": "v.30",
+       "es": "blanco",
+       "lv": "fehér",
+       "ipa": "BLÁNko"
+      },
+      {
+       "id": "v.31",
+       "es": "negro",
+       "lv": "fekete",
+       "ipa": "NEgro"
+      },
+      {
+       "id": "v.32",
+       "es": "el hijo, la hija",
+       "lv": "a fiú, a lány (valaki gyermeke)",
+       "ipa": "el Iho, lá Ihá"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Kiejtés",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Az ll-t majdnem úgy ejtjük, mint a magyar j-t: *llamarse* (jáMÁRsze), *amarillo* (ámáRIjo)."
+      },
+      {
+       "id": "i.2",
+       "lv": "A szó eleji r-t és az rr-t a nyelvhegy több pergetésével ejtjük: *rojo* (RRoho), *marrón* (máRRON)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Az y betű magánhangzó előtt j-nek hangzik: *mayor* (máJOR), *hoyo* (Ojo)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Nyelvtan",
+   "groups": [
+    {
+     "title": "Középfok",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "A középfokot a melléknév elé tett *más* (több, inkább) vagy *menos* (kevésbé) szóval képezzük. Az összehasonlítás szava a *que* (mint; -nál, -nél)."
+      },
+      {
+       "id": "g1.2",
+       "es": "alto — más alto",
+       "lv": "magas — magasabb"
+      },
+      {
+       "id": "g1.3",
+       "es": "bajo — más bajo",
+       "lv": "alacsony — alacsonyabb"
+      },
+      {
+       "id": "g1.4",
+       "es": "Mario es más bajo que yo.",
+       "lv": "Mario alacsonyabb nálam."
+      }
+     ]
+    },
+    {
+     "title": "Egyenlőség: *tan ... como*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Az egyenlőséget a *tan ... como* (olyan ... mint) fejezi ki. Életkornál *la misma edad que* vagy *tantos años como* a kifejezés."
+      },
+      {
+       "id": "g2.2",
+       "es": "Inés es tan alta como mi primo.",
+       "lv": "Inés olyan magas, mint az unokatestvérem."
+      },
+      {
+       "id": "g2.3",
+       "es": "Inés tiene la misma edad que mi primo.",
+       "lv": "Inés ugyanolyan idős, mint az unokatestvérem."
+      }
+     ]
+    },
+    {
+     "title": "Felsőfok",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "A felsőfokot a határozott névelővel és a *más* szóval képezzük: *el más alto, la más alta*."
+      },
+      {
+       "id": "g3.2",
+       "es": "Isabel es la más joven.",
+       "lv": "Isabel a legfiatalabb."
+      },
+      {
+       "id": "g3.3",
+       "es": "La abuela es la mayor.",
+       "lv": "A nagymama a legidősebb."
+      }
+     ]
+    },
+    {
+     "title": "Életkor: *mayor* és *menor*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Emberek életkoráról általában azt mondjuk: *mayor* (idősebb) és *menor* (fiatalabb), nem pedig *más viejo*."
+      },
+      {
+       "id": "g4.2",
+       "es": "Inés es mayor que yo.",
+       "lv": "Inés idősebb nálam."
+      }
+     ]
+    },
+    {
+     "title": "Rendhagyó fokozás",
+     "items": [
+      {
+       "id": "g5.1",
+       "es": "bueno — mejor — el mejor",
+       "lv": "jó — jobb — a legjobb"
+      },
+      {
+       "id": "g5.2",
+       "es": "malo — peor — el peor",
+       "lv": "rossz — rosszabb — a legrosszabb"
+      },
+      {
+       "id": "g5.3",
+       "es": "grande — mayor — el mayor",
+       "lv": "nagy (idős) — nagyobb (idősebb) — a legnagyobb (a legidősebb)"
+      },
+      {
+       "id": "g5.4",
+       "es": "pequeño — menor — el menor",
+       "lv": "kicsi (fiatal) — kisebb (fiatalabb) — a legkisebb (a legfiatalabb)"
+      },
+      {
+       "id": "g5.5",
+       "es": "mucho — más — el que más",
+       "lv": "sok — több — a legtöbb"
+      },
+      {
+       "id": "g5.6",
+       "es": "poco — menos — el que menos",
+       "lv": "kevés — kevesebb — a legkevesebb"
+      }
+     ],
+     "id": "g-irr"
+    },
+    {
+     "title": "Színek",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "A színnevek melléknevek, és egyeznek a főnévvel: *la flor es roja, el árbol es verde*. Az -e-re vagy mássalhangzóra végződő szavak (verde, azul, gris, marrón) nemben nem változnak."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Fordítsd le",
+   "intro": "Mondd spanyolul! A kártyán utána látható a válasz.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Ki az idősebb, te vagy én?",
+       "es": "¿Quién es mayor, tú o yo?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Te idősebb vagy nálam.",
+       "es": "Eres mayor que yo.",
+       "also": [
+        "Tú eres mayor que yo."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Ki a legidősebb?",
+       "es": "¿Quién es el mayor?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Pablo a legidősebb.",
+       "es": "Pablo es el mayor."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Hogy hívnak?",
+       "es": "¿Cómo te llamas?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Javiernek hívnak.",
+       "es": "Me llamo Javier."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Őt hogy hívják?",
+       "es": "¿Cómo se llama?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Juannak hívják.",
+       "es": "Se llama Juan."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Önt hogy hívják?",
+       "es": "¿Cómo se llama usted?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ön hány éves?",
+       "es": "¿Cuántos años tiene usted?",
+       "also": [
+        "¿Cuántos años tiene?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "20 éves vagyok.",
+       "es": "Tengo veinte años.",
+       "also": [
+        "Tengo 20 años."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Magas Mario?",
+       "es": "¿Es alto Mario?",
+       "also": [
+        "¿Mario es alto?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Nem, Mario nem magas, Rodolfo magasabb.",
+       "es": "No, Mario no es alto, Rodolfo es más alto."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Ki a legmagasabb?",
+       "es": "¿Quién es el más alto?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Pedro a legmagasabb.",
+       "es": "Pedro es el más alto."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Hány éves az anya?",
+       "es": "¿Cuántos años tiene la madre?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Az anya ugyanolyan idős, mint az apa.",
+       "es": "La madre tiene la misma edad que el padre."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Hány lánytestvéred van?",
+       "es": "¿Cuántas hermanas tienes?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Három lánytestvérem van.",
+       "es": "Tengo tres hermanas."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Őket hogy hívják?",
+       "es": "¿Cómo se llaman?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Isabelnek, Martának és Almának hívják őket.",
+       "es": "Se llaman Isabel, Marta y Alma."
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Hány fivére van Önnek?",
+       "es": "¿Cuántos hermanos tiene usted?"
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Egy fivérem van.",
+       "es": "Tengo un hermano."
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Milyen színű a tinta?",
+       "es": "¿De qué color es la tinta?",
+       "also": [
+        "¿Cómo es la tinta?"
+       ]
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "Fekete.",
+       "es": "Es negra."
+      },
+      {
+       "id": "t.26",
+       "type": "translate",
+       "lv": "Milyen színű a kréta?",
+       "es": "¿De qué color es la tiza?",
+       "also": [
+        "¿Cómo es la tiza?"
+       ]
+      },
+      {
+       "id": "t.27",
+       "type": "translate",
+       "lv": "Fehér.",
+       "es": "Es blanca."
+      },
+      {
+       "id": "t.28",
+       "type": "translate",
+       "lv": "Milyen színűek a virágok?",
+       "es": "¿De qué color son las flores?",
+       "also": [
+        "¿Cómo son las flores?"
+       ]
+      },
+      {
+       "id": "t.29",
+       "type": "translate",
+       "lv": "Kékek, pirosak, sárgák és fehérek.",
+       "es": "Son azules, rojas, amarillas y blancas."
+      },
+      {
+       "id": "t.30",
+       "type": "translate",
+       "lv": "Egészséges a fivér?",
+       "es": "¿Está sano el hermano?",
+       "also": [
+        "¿El hermano está sano?"
+       ]
+      },
+      {
+       "id": "t.31",
+       "type": "translate",
+       "lv": "Igen, a fivér egészséges, de a lánytestvér beteg.",
+       "es": "Sí, el hermano está sano, pero la hermana está enferma."
+      },
+      {
+       "id": "t.32",
+       "type": "translate",
+       "lv": "Boldogok vagytok?",
+       "es": "¿Sois felices?",
+       "also": [
+        "¿Son ustedes felices?"
+       ]
+      },
+      {
+       "id": "t.33",
+       "type": "translate",
+       "lv": "Igen, boldogok vagyunk, mert egészségesek vagyunk.",
+       "es": "Sí, somos felices porque estamos sanos."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

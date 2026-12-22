@@ -1,0 +1,118 @@
+{
+ "d.1": {
+  "es": "Pablo viene y toma una pluma."
+ },
+ "d.2": {
+  "es": "Muestra la pluma."
+ },
+ "d.3": {
+  "es": "Pregunta: «¿Cómo es la pluma?»"
+ },
+ "d.4": {
+  "es": "Elena responde: «La pluma es negra»."
+ },
+ "d.5": {
+  "es": "¿Es blanca la pluma? No, la pluma no es blanca, es negra."
+ },
+ "d.6": {
+  "es": "María viene y toma un lápiz."
+ },
+ "d.11": {
+  "es": "¿Qué tomas? Tomo un cuchillo."
+ },
+ "d.14": {
+  "es": "¿Qué dejas? Dejo el cuchillo, el lápiz y la pluma."
+ },
+ "v.1": {
+  "es": "tomar",
+  "ipa": "toMÁR"
+ },
+ "v.2": {
+  "es": "él toma",
+  "ipa": "el TOmá"
+ },
+ "v.3": {
+  "es": "la pluma",
+  "ipa": "lá PLUmá"
+ },
+ "v.4": {
+  "es": "una pluma",
+  "ipa": "Uná PLUmá"
+ },
+ "v.9": {
+  "ipa": "el LÁpisz"
+ },
+ "v.10": {
+  "ipa": "un LÁpisz"
+ },
+ "i.3": {
+  "lv": "A z betű Mexikóban sz-nek hangzik: *lápiz* (LÁpisz)."
+ },
+ "i.1": {
+  "lv": "A g betűt e és i előtt úgy ejtjük, mint a magyar h-t, a, o és u, valamint mássalhangzó előtt g-nek: *negro* (NEgro), *agarrar* (ágáRRÁR)."
+ },
+ "g1.2": {
+  "es": "La pluma es negra."
+ },
+ "g1.3": {
+  "es": "Pablo toma la pluma."
+ },
+ "g-coger": {
+  "title": "2. *tomar* — venni"
+ },
+ "g2.0": {
+  "lv": "Mexikóban a *coger* igét ebben a jelentésben nem használják, mert ott durva szó. Helyette *tomar* vagy *agarrar* használatos. A *tomar* szabályos ige, mint a *cantar*."
+ },
+ "g2.1": {
+  "es": "yo tomo"
+ },
+ "g2.2": {
+  "es": "tú tomas"
+ },
+ "g2.3": {
+  "es": "él / ella toma"
+ },
+ "g2.4": {
+  "es": "nosotros tomamos"
+ },
+ "g2.5": null,
+ "g2.6": {
+  "es": "ellos / ellas / ustedes toman",
+  "lv": "ők vesznek / ti vesztek"
+ },
+ "g4.5": null,
+ "g4.6": {
+  "es": "ellos / ellas / ustedes salen",
+  "lv": "ők kimennek / ti kimentek"
+ },
+ "g5.2": {
+  "es": "la pluma es pequeña"
+ },
+ "g6.2": {
+  "es": "La pluma no es blanca."
+ },
+ "g7.1": {
+  "lv": "Állandó tulajdonság esetén *es* áll: *La pluma es negra.* Változó állapot esetén *está*: *El cuchillo está afilado.* Erről többet a 10. leckében tanulsz."
+ },
+ "t.1": {
+  "es": "La niña toma una pluma."
+ },
+ "t.2": {
+  "es": "La pluma no es blanca, es negra."
+ },
+ "t.3": {
+  "es": "Pablo toma un lápiz."
+ },
+ "t.6": {
+  "es": "¿Toma un cuchillo?",
+  "also": [
+   "¿Toma él un cuchillo?"
+  ]
+ },
+ "t.7": {
+  "es": "No, toma un lápiz.",
+  "also": [
+   "No, él toma un lápiz."
+  ]
+ }
+}

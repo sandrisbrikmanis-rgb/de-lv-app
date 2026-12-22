@@ -1,0 +1,557 @@
+{
+ "id": "lesson9",
+ "title": "9. lecke",
+ "subtitle": "Több tárgy, este / aquel, egyes szám és többes szám",
+ "intro": "Kilencedik lecke: a főnevek többes száma, az este és az aquel mutató névmás, gyakorlatok és fordítás.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Párbeszédek / mondatok",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Aquí hay varios cuadernos.",
+       "lv": "Itt több füzet van."
+      },
+      {
+       "id": "d.2",
+       "es": "Allí hay varios lápices.",
+       "lv": "Ott több ceruza van."
+      },
+      {
+       "id": "d.3",
+       "es": "Cojo un cuaderno.",
+       "lv": "Elveszek egy füzetet."
+      },
+      {
+       "id": "d.4",
+       "es": "Abro el cuaderno.",
+       "lv": "Kinyitom a füzetet."
+      },
+      {
+       "id": "d.5",
+       "es": "Cojo también un lápiz.",
+       "lv": "Elveszek egy ceruzát is."
+      },
+      {
+       "id": "d.6",
+       "es": "Le saco punta al lápiz.",
+       "lv": "Kihegyezem a ceruzát."
+      },
+      {
+       "id": "d.7",
+       "es": "Me siento y escribo despacio.",
+       "lv": "Leülök, és lassan írok."
+      },
+      {
+       "id": "d.8",
+       "es": "Escribo rápido.",
+       "lv": "Gyorsan írok."
+      },
+      {
+       "id": "d.9",
+       "es": "Ya no escribo.",
+       "lv": "Már nem írok."
+      },
+      {
+       "id": "d.10",
+       "es": "Cierro el cuaderno.",
+       "lv": "Becsukom a füzetet."
+      },
+      {
+       "id": "d.11",
+       "es": "Dejo el lápiz.",
+       "lv": "Leteszem a ceruzát."
+      },
+      {
+       "id": "d.12",
+       "es": "Estoy sentado tranquilamente.",
+       "lv": "Nyugodtan ülök."
+      },
+      {
+       "id": "d.13",
+       "es": "Esta carta es larga.",
+       "lv": "Ez a levél hosszú."
+      },
+      {
+       "id": "d.14",
+       "es": "Este libro es grueso.",
+       "lv": "Ez a könyv vastag."
+      },
+      {
+       "id": "d.15",
+       "es": "Este cuenco está limpio.",
+       "lv": "Ez a tál tiszta."
+      },
+      {
+       "id": "d.16",
+       "es": "Estas cartas son largas.",
+       "lv": "Ezek a levelek hosszúak."
+      },
+      {
+       "id": "d.17",
+       "es": "Aquella carta es corta.",
+       "lv": "Az a levél rövid."
+      },
+      {
+       "id": "d.18",
+       "es": "Aquel libro es fino.",
+       "lv": "Az a könyv vékony."
+      },
+      {
+       "id": "d.19",
+       "es": "Aquel cuenco está sucio.",
+       "lv": "Az a tál piszkos."
+      },
+      {
+       "id": "d.20",
+       "es": "Aquellas cartas son cortas.",
+       "lv": "Azok a levelek rövidek."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Szavak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "varios, varias",
+       "lv": "több (néhány)",
+       "ipa": "BÁrjosz, BÁrjász"
+      },
+      {
+       "id": "v.2",
+       "es": "también",
+       "lv": "is",
+       "ipa": "támBJEN"
+      },
+      {
+       "id": "v.3",
+       "es": "despacio",
+       "lv": "lassan",
+       "ipa": "deszPÁthjo"
+      },
+      {
+       "id": "v.4",
+       "es": "rápido",
+       "lv": "gyorsan",
+       "ipa": "RRÁpido"
+      },
+      {
+       "id": "v.5",
+       "es": "más",
+       "lv": "több, jobban",
+       "ipa": "mász"
+      },
+      {
+       "id": "v.6",
+       "es": "ya no",
+       "lv": "már nem",
+       "ipa": "já no"
+      },
+      {
+       "id": "v.7",
+       "es": "cerrar",
+       "lv": "becsukni",
+       "ipa": "theRRÁR"
+      },
+      {
+       "id": "v.8",
+       "es": "cierro",
+       "lv": "becsukom",
+       "ipa": "THJErro"
+      },
+      {
+       "id": "v.9",
+       "es": "tranquilamente",
+       "lv": "nyugodtan",
+       "ipa": "tránkiláMENte"
+      },
+      {
+       "id": "v.10",
+       "es": "este, esta",
+       "lv": "ez, ez a",
+       "ipa": "ESZte, ESZtá"
+      },
+      {
+       "id": "v.11",
+       "es": "aquel, aquella",
+       "lv": "az, az a (távolabb)",
+       "ipa": "áKEL, áKEjá"
+      },
+      {
+       "id": "v.12",
+       "es": "la carta",
+       "lv": "a levél",
+       "ipa": "lá KÁRtá"
+      },
+      {
+       "id": "v.13",
+       "es": "las cartas",
+       "lv": "a levelek",
+       "ipa": "lász KÁRtász"
+      },
+      {
+       "id": "v.14",
+       "es": "largo",
+       "lv": "hosszú",
+       "ipa": "LÁRgo"
+      },
+      {
+       "id": "v.15",
+       "es": "corto",
+       "lv": "rövid",
+       "ipa": "KORto"
+      },
+      {
+       "id": "v.16",
+       "es": "limpio",
+       "lv": "tiszta",
+       "ipa": "LIMpjo"
+      },
+      {
+       "id": "v.17",
+       "es": "sucio",
+       "lv": "piszkos",
+       "ipa": "SZUthjo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Nyelvtan",
+   "groups": [
+    {
+     "title": "Mutató névmások",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Az *este* (ez) a közeli, az *aquel* (az) a távolabbi dologra mutat. Nemben és számban egyeznek a főnévvel. Van *ese* (az) is — arra, ami a hallgatóhoz van közel."
+      },
+      {
+       "id": "g1.2",
+       "es": "este, esta, estos, estas",
+       "lv": "ez, ezek (hímnem, nőnem)"
+      },
+      {
+       "id": "g1.3",
+       "es": "aquel, aquella, aquellos, aquellas",
+       "lv": "az, azok (hímnem, nőnem)"
+      }
+     ]
+    },
+    {
+     "title": "Egyes szám",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "este lápiz",
+       "lv": "ez a ceruza"
+      },
+      {
+       "id": "g2.2",
+       "es": "aquella goma de borrar",
+       "lv": "az a radír"
+      },
+      {
+       "id": "g2.3",
+       "es": "este cuaderno",
+       "lv": "ez a füzet"
+      },
+      {
+       "id": "g2.4",
+       "lv": "A spanyolban a tárgy alakja ugyanilyen, nincs külön ragja: *Cojo este lápiz.*"
+      }
+     ],
+     "id": "g-vsk"
+    },
+    {
+     "title": "Többes szám",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "estos lápices",
+       "lv": "ezek a ceruzák"
+      },
+      {
+       "id": "g3.2",
+       "es": "aquellas gomas de borrar",
+       "lv": "azok a radírok"
+      },
+      {
+       "id": "g3.3",
+       "es": "estos cuadernos",
+       "lv": "ezek a füzetek"
+      }
+     ]
+    },
+    {
+     "title": "Névelő nélkül",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Ha a főnév előtt mutató névmás vagy számnév áll, nem használunk névelőt (a magyarban igen: ez a ceruza). Kivétel: a *todos*, *todas* után kitesszük a névelőt."
+      },
+      {
+       "id": "g4.2",
+       "es": "muchos cuadernos, varios niños, algunos libros",
+       "lv": "sok füzet, több gyermek, néhány könyv"
+      },
+      {
+       "id": "g4.3",
+       "es": "este alumno, aquella alumna, esta ventana, aquellos cuchillos",
+       "lv": "ez a tanuló, az a tanulólány, ez az ablak, azok a kések"
+      },
+      {
+       "id": "g4.4",
+       "es": "todos los lápices",
+       "lv": "az összes ceruza"
+      }
+     ]
+    },
+    {
+     "title": "*cerrar* — becsukni",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "A hangsúlyos szótagban e helyett ie áll, ugyanúgy, mint a *sentarse* igénél."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo cierro",
+       "lv": "becsukom"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú cierras",
+       "lv": "te becsukod"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella cierra",
+       "lv": "ő becsukja"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros cerramos",
+       "lv": "mi becsukjuk"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros cerráis",
+       "lv": "ti becsukjátok"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas cierran",
+       "lv": "ők becsukják"
+      }
+     ],
+     "id": "g-cerrar"
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Gyakorlat",
+   "intro": "Alakítsd át a mondatot: 1) ő, 2) mi, 3) a főnév többes számban.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "Cojo un cuaderno. → Coge un cuaderno. → Cogemos un cuaderno. → Cojo cuadernos.",
+       "lv": "én → ő → mi → főnév többes számban"
+      },
+      {
+       "id": "u.2",
+       "es": "Abro el cuaderno. → Abre el cuaderno. → Abrimos el cuaderno. → Abro los cuadernos.",
+       "lv": "én → ő → mi → főnév többes számban"
+      },
+      {
+       "id": "u.3",
+       "es": "Cojo también un lápiz. → Coge también un lápiz. → Cogemos también un lápiz. → Cojo también lápices.",
+       "lv": "én → ő → mi → főnév többes számban"
+      },
+      {
+       "id": "u.4",
+       "es": "Le saco punta al lápiz. → Le saca punta al lápiz. → Le sacamos punta al lápiz. → Les saco punta a los lápices.",
+       "lv": "én → ő → mi → főnév többes számban"
+      },
+      {
+       "id": "u.5",
+       "es": "Me siento y escribo despacio. → Se sienta y escribe despacio. → Nos sentamos y escribimos despacio. → Me siento y escribo despacio.",
+       "lv": "én → ő → mi → főnév többes számban"
+      },
+      {
+       "id": "u.6",
+       "es": "Escribo rápido. → Escribe rápido. → Escribimos rápido. → Escribo rápido.",
+       "lv": "én → ő → mi → főnév többes számban"
+      },
+      {
+       "id": "u.7",
+       "es": "Cierro el cuaderno. → Cierra el cuaderno. → Cerramos el cuaderno. → Cierro los cuadernos.",
+       "lv": "én → ő → mi → főnév többes számban"
+      },
+      {
+       "id": "u.8",
+       "es": "Dejo el lápiz. → Deja el lápiz. → Dejamos el lápiz. → Dejo los lápices.",
+       "lv": "én → ő → mi → főnév többes számban"
+      },
+      {
+       "id": "u.9",
+       "es": "Estoy sentado tranquilamente. → Está sentado tranquilamente. → Estamos sentados tranquilamente. → Estoy sentado tranquilamente.",
+       "lv": "én → ő → mi → főnév többes számban"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Fordítsd le",
+   "intro": "Mondd spanyolul! A kártyán utána látható a válasz.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "A lány leül, és levelet ír.",
+       "es": "La niña se sienta y escribe una carta."
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Rövid a levél?",
+       "es": "¿Es corta la carta?",
+       "also": [
+        "¿La carta es corta?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Nem, a levél nem rövid, hanem hosszú.",
+       "es": "No, la carta no es corta, es larga."
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Mit csináltok?",
+       "es": "¿Qué hacéis?",
+       "also": [
+        "¿Qué hacen ustedes?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Ülünk és olvasunk.",
+       "es": "Estamos sentados y leemos."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Pablo, ülj le, és olvass!",
+       "es": "Pablo, ¡siéntate y lee!"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Tanár úr, üljön le, és olvasson!",
+       "es": "Señor profesor, ¡siéntese y lea!"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Hogyan írnak a gyermekek?",
+       "es": "¿Cómo escriben los niños?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Gyorsan vagy lassan írnak?",
+       "es": "¿Escriben rápido o despacio?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Nagyon lassan írnak.",
+       "es": "Escriben muy despacio."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Milyen ez a tányér?",
+       "es": "¿Cómo está este plato?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Ez a tányér nem tiszta, hanem piszkos.",
+       "es": "Este plato no está limpio, está sucio."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Hosszúak vagy rövidek a levelek?",
+       "es": "¿Las cartas son largas o cortas?",
+       "also": [
+        "¿Son largas o cortas las cartas?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Ana, hegyezd ki ezt a ceruzát!",
+       "es": "Ana, ¡sácale punta a este lápiz!"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Tanár úr, kérem, hegyezze ki ezt a ceruzát!",
+       "es": "Señor profesor, ¡sáquele punta a este lápiz, por favor!"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Tedd le azt a ceruzát!",
+       "es": "¡Deja aquel lápiz!"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Csukd be az ablakot!",
+       "es": "¡Cierra la ventana!"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Mit csinál végül a lány?",
+       "es": "¿Qué hace la niña por fin?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Becsukja az ablakot, és kimegy.",
+       "es": "Cierra la ventana y sale.",
+       "also": [
+        "Ella cierra la ventana y sale."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

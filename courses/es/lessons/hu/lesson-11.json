@@ -1,0 +1,726 @@
+{
+ "id": "lesson11",
+ "title": "11. lecke",
+ "subtitle": "tener, ningún / ninguna, birtoklás és összetett főnevek",
+ "intro": "Tizenegyedik lecke: tener, tagadás a ningún szóval, a birtoklás kifejezése, főnév + de + főnév, valamint a szórend a porque után.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Párbeszédek / mondatok",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo tengo un hermano.",
+       "lv": "Nekem van egy fivérem."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú tienes un hermano.",
+       "lv": "Neked van egy fivéred."
+      },
+      {
+       "id": "d.3",
+       "es": "Él tiene un hermano.",
+       "lv": "Neki (férfi) van egy fivére."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella tiene un hermano.",
+       "lv": "Neki (nő) van egy fivére."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño tiene un hermano.",
+       "lv": "A gyermeknek van egy fivére."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros tenemos un hermano.",
+       "lv": "Nekünk van egy fivérünk."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros tenéis un hermano.",
+       "lv": "Nektek van egy fivéretek."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos tienen un hermano.",
+       "lv": "Nekik van egy fivérük."
+      },
+      {
+       "id": "d.9",
+       "es": "Yo no tengo ningún hermano.",
+       "lv": "Nekem egyetlen fivérem sincs."
+      },
+      {
+       "id": "d.10",
+       "es": "Tú no tienes ningún hermano.",
+       "lv": "Neked egyetlen fivéred sincs."
+      },
+      {
+       "id": "d.11",
+       "es": "Él no tiene ningún hermano.",
+       "lv": "Neki (férfi) egyetlen fivére sincs."
+      },
+      {
+       "id": "d.12",
+       "es": "Ella no tiene ningún hermano.",
+       "lv": "Neki (nő) egyetlen fivére sincs."
+      },
+      {
+       "id": "d.13",
+       "es": "El niño no tiene ningún hermano.",
+       "lv": "A gyermeknek egyetlen fivére sincs."
+      },
+      {
+       "id": "d.14",
+       "es": "Nosotros no tenemos ningún hermano.",
+       "lv": "Nekünk egyetlen fivérünk sincs."
+      },
+      {
+       "id": "d.15",
+       "es": "Vosotros no tenéis ningún hermano.",
+       "lv": "Nektek egyetlen fivéretek sincs."
+      },
+      {
+       "id": "d.16",
+       "es": "Ellos no tienen ningún hermano.",
+       "lv": "Nekik egyetlen fivérük sincs."
+      },
+      {
+       "id": "d.17",
+       "es": "Tengo una habitación.",
+       "lv": "Van egy szobám."
+      },
+      {
+       "id": "d.18",
+       "es": "La habitación no es grande, pero es luminosa y cálida.",
+       "lv": "A szoba nem nagy, de világos és meleg."
+      },
+      {
+       "id": "d.19",
+       "es": "La habitación tiene una ventana.",
+       "lv": "A szobának van egy ablaka."
+      },
+      {
+       "id": "d.20",
+       "es": "La ventana es ancha.",
+       "lv": "Az ablak széles."
+      },
+      {
+       "id": "d.21",
+       "es": "Tienes un escritorio.",
+       "lv": "Van egy íróasztalod."
+      },
+      {
+       "id": "d.22",
+       "es": "Allí hay tres libros.",
+       "lv": "Ott három könyv van."
+      },
+      {
+       "id": "d.23",
+       "es": "Ana tiene un bolígrafo, un lápiz y una goma de borrar.",
+       "lv": "Anának van egy tolla, egy ceruzája és egy radírja."
+      },
+      {
+       "id": "d.24",
+       "es": "Ana escribe y pregunta: «Pedro, ¿tú también escribes?».",
+       "lv": "Ana ír, és azt kérdezi: „Pedro, te is írsz?”"
+      },
+      {
+       "id": "d.25",
+       "es": "Pedro responde: «No puedo escribir. No tengo cuaderno, ni lápiz, ni goma de borrar».",
+       "lv": "Pedro azt válaszolja: „Nem tudok írni. Nincs se füzetem, se ceruzám, se radírom.”"
+      },
+      {
+       "id": "d.26",
+       "es": "Ana dice: «Toma este cuaderno y este lápiz. Trabajamos juntos».",
+       "lv": "Ana azt mondja: „Vedd ezt a füzetet és ezt a ceruzát. Együtt dolgozunk.”"
+      },
+      {
+       "id": "d.27",
+       "es": "Ana y Pedro trabajan juntos a menudo.",
+       "lv": "Ana és Pedro gyakran dolgozik együtt."
+      },
+      {
+       "id": "d.28",
+       "es": "Son amigos.",
+       "lv": "Ők barátok."
+      },
+      {
+       "id": "d.29",
+       "es": "¿Qué tienes? Tengo un armario, una mesa y dos sillas.",
+       "lv": "Mid van? Van egy szekrényem, egy asztalom és két székem."
+      },
+      {
+       "id": "d.30",
+       "es": "¿Qué tenéis? Tenemos una lámpara de mesa, un estante para libros y un mapa.",
+       "lv": "Mitek van? Van egy asztali lámpánk, egy könyvespolcunk és egy térképünk."
+      },
+      {
+       "id": "d.31",
+       "es": "¿Quién es feliz?",
+       "lv": "Ki boldog?"
+      },
+      {
+       "id": "d.32",
+       "es": "Soy feliz porque tengo un padre y una madre.",
+       "lv": "Boldog vagyok, mert van apám és anyám."
+      },
+      {
+       "id": "d.33",
+       "es": "Somos felices porque tenemos hermanos y hermanas.",
+       "lv": "Boldogok vagyunk, mert vannak fivéreink és lánytestvéreink."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Szavak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "yo tengo",
+       "lv": "nekem van",
+       "ipa": "jo TENgo"
+      },
+      {
+       "id": "v.2",
+       "es": "tú tienes",
+       "lv": "neked van",
+       "ipa": "tu TIEnesz"
+      },
+      {
+       "id": "v.3",
+       "es": "él tiene",
+       "lv": "neki van",
+       "ipa": "el TIEne"
+      },
+      {
+       "id": "v.4",
+       "es": "nosotros tenemos",
+       "lv": "nekünk van",
+       "ipa": "noSZOtrosz teNEmosz"
+      },
+      {
+       "id": "v.5",
+       "es": "vosotros tenéis",
+       "lv": "nektek van",
+       "ipa": "boSZOtrosz teNEJSZ"
+      },
+      {
+       "id": "v.6",
+       "es": "ellos tienen",
+       "lv": "nekik van",
+       "ipa": "Ejosz TIEnen"
+      },
+      {
+       "id": "v.7",
+       "es": "el hermano",
+       "lv": "a fivér",
+       "ipa": "el erMÁno"
+      },
+      {
+       "id": "v.8",
+       "es": "los hermanos",
+       "lv": "a fivérek",
+       "ipa": "losz erMÁnosz"
+      },
+      {
+       "id": "v.9",
+       "es": "la habitación",
+       "lv": "a szoba",
+       "ipa": "lá ábitáTHJON"
+      },
+      {
+       "id": "v.10",
+       "es": "no es",
+       "lv": "nem, nincs",
+       "ipa": "no esz"
+      },
+      {
+       "id": "v.11",
+       "es": "grande",
+       "lv": "nagy",
+       "ipa": "GRÁNde"
+      },
+      {
+       "id": "v.12",
+       "es": "luminoso",
+       "lv": "világos",
+       "ipa": "lumiNOszo"
+      },
+      {
+       "id": "v.13",
+       "es": "cálido",
+       "lv": "meleg",
+       "ipa": "KÁlido"
+      },
+      {
+       "id": "v.14",
+       "es": "ancho",
+       "lv": "széles",
+       "ipa": "ÁNcso"
+      },
+      {
+       "id": "v.15",
+       "es": "el escritorio",
+       "lv": "az íróasztal",
+       "ipa": "el eszkriTORjo"
+      },
+      {
+       "id": "v.16",
+       "es": "allí",
+       "lv": "ott",
+       "ipa": "áJI"
+      },
+      {
+       "id": "v.17",
+       "es": "ningún, ninguna",
+       "lv": "egyetlen … sem, semmilyen",
+       "ipa": "ninGUN, ninGUná"
+      },
+      {
+       "id": "v.18",
+       "es": "juntos",
+       "lv": "együtt",
+       "ipa": "HUNtosz"
+      },
+      {
+       "id": "v.19",
+       "es": "a menudo",
+       "lv": "gyakran",
+       "ipa": "á meNUdo"
+      },
+      {
+       "id": "v.20",
+       "es": "el amigo",
+       "lv": "a barát",
+       "ipa": "el áMIgo"
+      },
+      {
+       "id": "v.21",
+       "es": "los amigos",
+       "lv": "a barátok",
+       "ipa": "losz áMIgosz"
+      },
+      {
+       "id": "v.22",
+       "es": "el armario",
+       "lv": "a szekrény",
+       "ipa": "el árMÁrjo"
+      },
+      {
+       "id": "v.23",
+       "es": "la silla",
+       "lv": "a szék",
+       "ipa": "lá SZIjá"
+      },
+      {
+       "id": "v.24",
+       "es": "las sillas",
+       "lv": "a székek",
+       "ipa": "lász SZIjász"
+      },
+      {
+       "id": "v.25",
+       "es": "la lámpara de mesa",
+       "lv": "az asztali lámpa",
+       "ipa": "lá LÁMpárá de MEszá"
+      },
+      {
+       "id": "v.26",
+       "es": "el estante para libros",
+       "lv": "a könyvespolc",
+       "ipa": "el eszTÁNte PÁrá LIbrosz"
+      },
+      {
+       "id": "v.27",
+       "es": "el mapa",
+       "lv": "a térkép",
+       "ipa": "el MÁpá"
+      },
+      {
+       "id": "v.28",
+       "es": "la goma de borrar",
+       "lv": "a radír",
+       "ipa": "lá GOmá de boRRÁR"
+      },
+      {
+       "id": "v.29",
+       "es": "feliz",
+       "lv": "boldog",
+       "ipa": "feLITH"
+      },
+      {
+       "id": "v.30",
+       "es": "porque",
+       "lv": "mert",
+       "ipa": "PORke"
+      },
+      {
+       "id": "v.31",
+       "es": "la hermana",
+       "lv": "a lánytestvér",
+       "ipa": "lá erMÁná"
+      },
+      {
+       "id": "v.32",
+       "es": "las hermanas",
+       "lv": "a lánytestvérek",
+       "ipa": "lász erMÁnász"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Kiejtés",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "A h betűt a szó elején sem ejtjük ki: *hermano* (erMÁno), *habitación* (ábitáTHJON)."
+      },
+      {
+       "id": "i.2",
+       "lv": "A szó végi z-t Spanyolországban th-nak ejtik: *feliz* (feLITH)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Az ue és ie kettőshangzót egy szótagban ejtjük: *tienes* (TIEnesz); a *juntos* (HUNtosz) szóban a j h-nak hangzik."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Nyelvtan",
+   "groups": [
+    {
+     "title": "*tener* — birtoklás",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "A *tener* ige birtoklást fejez ki. A magyarban erre ezt mondjuk: nekem van, neked van, neki van stb."
+      },
+      {
+       "id": "g1.1",
+       "es": "yo tengo",
+       "lv": "nekem van"
+      },
+      {
+       "id": "g1.2",
+       "es": "tú tienes",
+       "lv": "neked van"
+      },
+      {
+       "id": "g1.3",
+       "es": "él / ella tiene",
+       "lv": "neki van"
+      },
+      {
+       "id": "g1.4",
+       "es": "nosotros tenemos",
+       "lv": "nekünk van"
+      },
+      {
+       "id": "g1.5",
+       "es": "vosotros tenéis",
+       "lv": "nektek van"
+      },
+      {
+       "id": "g1.6",
+       "es": "ellos / ellas tienen",
+       "lv": "nekik van"
+      }
+     ],
+     "id": "g-tener"
+    },
+    {
+     "title": "A magyar „nekem van” és a spanyol alany",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "A magyarban a birtokos -nak, -nek ragot kap (nekem, az apának), a birtokolt dolog pedig az alany, birtokos személyjellel: könyvem van. A spanyolban a birtokos az alany, a birtokolt dolog pedig a tárgy."
+      },
+      {
+       "id": "g2.2",
+       "es": "Tengo una mesa.",
+       "lv": "Van egy asztalom."
+      },
+      {
+       "id": "g2.3",
+       "es": "El padre tiene un libro.",
+       "lv": "Az apának van egy könyve."
+      },
+      {
+       "id": "g2.4",
+       "es": "Tienen un lápiz.",
+       "lv": "Nekik van egy ceruzájuk."
+      },
+      {
+       "id": "g2.5",
+       "lv": "Ugyanígy van az angolban is: *I have a book*."
+      }
+     ]
+    },
+    {
+     "title": "*tener* — felszólítás",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "¡ten paciencia!",
+       "lv": "légy türelemmel! (te)"
+      },
+      {
+       "id": "g3.2",
+       "es": "¡tened paciencia!",
+       "lv": "legyetek türelemmel! (ti)"
+      },
+      {
+       "id": "g3.3",
+       "es": "Señora García, ¡tenga paciencia!",
+       "lv": "García asszony, legyen türelemmel!"
+      }
+     ],
+     "id": "g-ten"
+    },
+    {
+     "title": "Tagadás a *ningún* szóval",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "A spanyolban, akárcsak a magyarban, lehet kettős tagadás: *no* az ige előtt és *ningún* vagy *ninguna* a főnév előtt."
+      },
+      {
+       "id": "g4.2",
+       "es": "No tengo ningún hermano.",
+       "lv": "Nekem egyetlen fivérem sincs."
+      },
+      {
+       "id": "g4.3",
+       "es": "No tengo ninguna hermana.",
+       "lv": "Egyetlen lánytestvérem sincs."
+      },
+      {
+       "id": "g4.4",
+       "lv": "Gyakran elhagyjuk a *ningún* szót: *No tengo hermanos.* — Nincsenek fivéreim. Több tagadott szót a *ni* (se, sem) köt össze: *No tengo cuaderno, ni lápiz.*"
+      }
+     ]
+    },
+    {
+     "title": "Szórend a *porque* után",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "A *porque* jelentése „mert”. Utána a szórend nem változik."
+      },
+      {
+       "id": "g5.2",
+       "es": "Soy feliz porque tengo hermanos.",
+       "lv": "Boldog vagyok, mert vannak fivéreim."
+      },
+      {
+       "id": "g5.3",
+       "es": "Somos felices porque tenemos hermanas.",
+       "lv": "Boldogok vagyunk, mert vannak lánytestvéreink."
+      }
+     ]
+    },
+    {
+     "title": "Összetett főnevek",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "A magyar és a német összetett főnevek helyett a spanyolban általában főnév + *de* (vagy *para*) + főnév áll. A nemet az első főnév határozza meg."
+      },
+      {
+       "id": "g6.2",
+       "es": "la lámpara + la mesa = la lámpara de mesa",
+       "lv": "az asztali lámpa"
+      },
+      {
+       "id": "g6.3",
+       "es": "la goma + borrar = la goma de borrar",
+       "lv": "a radír"
+      },
+      {
+       "id": "g6.4",
+       "es": "el estante + los libros = el estante para libros",
+       "lv": "a könyvespolc"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Fordítsd le",
+   "intro": "Mondd spanyolul! A kártyán utána látható a válasz.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Mid van?",
+       "es": "¿Qué tienes?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Vannak könyveim.",
+       "es": "Tengo libros."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Milyenek a könyvek?",
+       "es": "¿Cómo son los libros?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "A könyvek vastagok.",
+       "es": "Los libros son gruesos."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "García asszony, vannak füzetei?",
+       "es": "Señora García, ¿tiene usted cuadernos?",
+       "also": [
+        "Señora García, ¿tiene cuadernos?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Egyetlen füzetem sincs.",
+       "es": "No tengo ningún cuaderno.",
+       "also": [
+        "No tengo cuadernos."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Pedrónak se ceruzája, se radírja nincs.",
+       "es": "Pedro no tiene ningún lápiz ni ninguna goma de borrar.",
+       "also": [
+        "Pedro no tiene lápiz ni goma de borrar."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Milyen a szoba?",
+       "es": "¿Cómo es la habitación?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "A szoba nagy, világos és meleg.",
+       "es": "La habitación es grande, luminosa y cálida."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Van íróasztalod?",
+       "es": "¿Tienes un escritorio?",
+       "also": [
+        "¿Tienes escritorio?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Igen, van egy íróasztalom és egy asztali lámpám.",
+       "es": "Sí, tengo un escritorio y una lámpara de mesa."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Mije van a tanárnak?",
+       "es": "¿Qué tiene el profesor?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "A tanárnak sok könyve és egy könyvespolca van.",
+       "es": "El profesor tiene muchos libros y un estante para libros."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Ki boldog?",
+       "es": "¿Quién es feliz?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "A gyermek boldog, mert van apja és anyja.",
+       "es": "El niño es feliz porque tiene un padre y una madre."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Mit csinál Ana?",
+       "es": "¿Qué hace Ana?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Ő ír.",
+       "es": "Escribe.",
+       "also": [
+        "Ella escribe."
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Pedro is ír?",
+       "es": "¿Pedro también escribe?",
+       "also": [
+        "¿Escribe también Pedro?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Nem, Pedro nem ír, hanem rajzol.",
+       "es": "No, Pedro no escribe, dibuja."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Állnak?",
+       "es": "¿Están de pie?",
+       "also": [
+        "¿Ellos están de pie?"
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Nem, leülnek és tanulnak.",
+       "es": "No, se sientan y estudian."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

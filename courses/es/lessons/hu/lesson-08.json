@@ -1,0 +1,793 @@
+{
+ "id": "lesson8",
+ "title": "8. lecke",
+ "subtitle": "Visszaható igék, e → i / ie és a személyek előtti a",
+ "intro": "Nyolcadik lecke: visszaható igék, e → i és e → ie, a személyek előtti a, valamint foglalkozások.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Párbeszédek / mondatok",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "El profesor viene. Todos los alumnos se levantan y saludan al profesor. Dicen: «¡Buenos días, señor profesor!».",
+       "lv": "A tanár jön. Minden tanuló feláll, és köszönti a tanárt. Azt mondják: „Jó reggelt, tanár úr!”"
+      },
+      {
+       "id": "d.2",
+       "es": "El profesor saluda a los alumnos y dice: «Niños, ¡sentaos!».",
+       "lv": "A tanár köszönti a tanulókat, és azt mondja: „Gyerekek, üljetek le!”"
+      },
+      {
+       "id": "d.3",
+       "es": "Los alumnos se sientan y cogen los libros y los cuadernos.",
+       "lv": "A tanulók leülnek, és előveszik a könyveket és a füzeteket."
+      },
+      {
+       "id": "d.4",
+       "es": "El profesor pregunta a los alumnos, pero Pablo habla muy bajo.",
+       "lv": "A tanár a tanulókat kérdezi, de Pablo nagyon halkan beszél."
+      },
+      {
+       "id": "d.5",
+       "es": "El profesor dice: «Pablo, ¡no hables bajo, habla alto!».",
+       "lv": "A tanár azt mondja: „Pablo, ne beszélj halkan, beszélj hangosan!”"
+      },
+      {
+       "id": "d.6",
+       "es": "Ahora Pablo habla alto, todos los alumnos hablan alto.",
+       "lv": "Most Pablo hangosan beszél, minden tanuló hangosan beszél."
+      },
+      {
+       "id": "d.7",
+       "es": "El profesor dice: «Luis, ¡coge el libro y lee!».",
+       "lv": "A tanár azt mondja: „Luis, vedd elő a könyvet, és olvass!”"
+      },
+      {
+       "id": "d.8",
+       "es": "Luis no lee bien, lee mal.",
+       "lv": "Luis nem olvas jól, rosszul olvas."
+      },
+      {
+       "id": "d.9",
+       "es": "Dos alumnos no leen en voz alta. Leen en voz baja.",
+       "lv": "Két tanuló nem olvas hangosan. Halkan olvasnak."
+      },
+      {
+       "id": "d.10",
+       "es": "El profesor dice: «¡Leed en voz alta y claro!».",
+       "lv": "A tanár azt mondja: „Olvassatok hangosan és érthetően!”"
+      },
+      {
+       "id": "d.11",
+       "es": "Ahora todos los alumnos leen en voz alta y claro.",
+       "lv": "Most minden tanuló hangosan és érthetően olvas."
+      },
+      {
+       "id": "d.12",
+       "es": "Después los alumnos escriben.",
+       "lv": "Azután a tanulók írnak."
+      },
+      {
+       "id": "d.13",
+       "es": "Por fin el profesor cuenta una historia y los alumnos escuchan.",
+       "lv": "Végül a tanár mesél egy történetet, a tanulók pedig hallgatják."
+      },
+      {
+       "id": "d.14",
+       "es": "Es el obrero. Son dos obreros.",
+       "lv": "Ez a munkás. Ez két munkás."
+      },
+      {
+       "id": "d.15",
+       "es": "Es el molinero. Son tres molineros.",
+       "lv": "Ez a molnár. Ez három molnár."
+      },
+      {
+       "id": "d.16",
+       "es": "Es el carpintero. Son algunos carpinteros.",
+       "lv": "Ez az asztalos. Ez néhány asztalos."
+      },
+      {
+       "id": "d.17",
+       "es": "Es el panadero. Son muchos panaderos.",
+       "lv": "Ez a pék. Ez sok pék."
+      },
+      {
+       "id": "d.18",
+       "es": "Es el sastre. Son los sastres.",
+       "lv": "Ez a szabó. Ezek a szabók."
+      },
+      {
+       "id": "d.19",
+       "es": "Es el jardinero. Son los jardineros.",
+       "lv": "Ez a kertész. Ezek a kertészek."
+      },
+      {
+       "id": "d.20",
+       "es": "Es un zapatero. Son zapateros.",
+       "lv": "Ez egy cipész. Ezek cipészek."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Szavak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "todos",
+       "lv": "mindenki, mind",
+       "ipa": "TOdosz"
+      },
+      {
+       "id": "v.2",
+       "es": "levantarse",
+       "lv": "felállni",
+       "ipa": "lebánTÁRsze"
+      },
+      {
+       "id": "v.3",
+       "es": "se levantan",
+       "lv": "ők felállnak",
+       "ipa": "sze leBÁNtán"
+      },
+      {
+       "id": "v.4",
+       "es": "saludar",
+       "lv": "köszönteni",
+       "ipa": "száluDÁR"
+      },
+      {
+       "id": "v.5",
+       "es": "buenos días",
+       "lv": "jó reggelt",
+       "ipa": "BUEnosz DIász"
+      },
+      {
+       "id": "v.6",
+       "es": "bueno",
+       "lv": "jó",
+       "ipa": "BUEno"
+      },
+      {
+       "id": "v.7",
+       "es": "la mañana",
+       "lv": "a reggel",
+       "ipa": "lá máNYÁná"
+      },
+      {
+       "id": "v.8",
+       "es": "el señor",
+       "lv": "az úr",
+       "ipa": "el szeNYOR"
+      },
+      {
+       "id": "v.9",
+       "es": "los niños",
+       "lv": "a gyermekek",
+       "ipa": "losz NInyosz"
+      },
+      {
+       "id": "v.10",
+       "es": "¡sentaos!",
+       "lv": "üljetek le!",
+       "ipa": "szenTÁosz"
+      },
+      {
+       "id": "v.11",
+       "es": "se sientan",
+       "lv": "ők leülnek",
+       "ipa": "sze SZJENtán"
+      },
+      {
+       "id": "v.12",
+       "es": "decir",
+       "lv": "mondani",
+       "ipa": "deTHIR"
+      },
+      {
+       "id": "v.13",
+       "es": "dice",
+       "lv": "mond",
+       "ipa": "DIthe"
+      },
+      {
+       "id": "v.14",
+       "es": "hablar",
+       "lv": "beszélni",
+       "ipa": "áBLÁR"
+      },
+      {
+       "id": "v.15",
+       "es": "habla",
+       "lv": "ő beszél",
+       "ipa": "Áblá"
+      },
+      {
+       "id": "v.16",
+       "es": "muy",
+       "lv": "nagyon",
+       "ipa": "muj"
+      },
+      {
+       "id": "v.17",
+       "es": "en voz baja",
+       "lv": "halkan",
+       "ipa": "en both BÁhá"
+      },
+      {
+       "id": "v.18",
+       "es": "en voz alta",
+       "lv": "hangosan",
+       "ipa": "en both ÁLtá"
+      },
+      {
+       "id": "v.19",
+       "es": "ahora",
+       "lv": "most",
+       "ipa": "áOrá"
+      },
+      {
+       "id": "v.20",
+       "es": "leer",
+       "lv": "olvasni",
+       "ipa": "leER"
+      },
+      {
+       "id": "v.21",
+       "es": "¡lee!",
+       "lv": "olvass!",
+       "ipa": "LEe"
+      },
+      {
+       "id": "v.22",
+       "es": "claro",
+       "lv": "világosan, érthetően",
+       "ipa": "KLÁro"
+      },
+      {
+       "id": "v.23",
+       "es": "escribir",
+       "lv": "írni",
+       "ipa": "eszkriBIR"
+      },
+      {
+       "id": "v.24",
+       "es": "por fin",
+       "lv": "végül, végre",
+       "ipa": "por fin"
+      },
+      {
+       "id": "v.25",
+       "es": "contar",
+       "lv": "mesélni; számlálni is",
+       "ipa": "konTÁR"
+      },
+      {
+       "id": "v.26",
+       "es": "la historia",
+       "lv": "a történet",
+       "ipa": "lá iszTORjá"
+      },
+      {
+       "id": "v.27",
+       "es": "escuchar",
+       "lv": "hallgatni, odafigyelni",
+       "ipa": "eszkuCSÁR"
+      },
+      {
+       "id": "v.28",
+       "es": "escuchan",
+       "lv": "ők odafigyelnek",
+       "ipa": "eszKUcsán"
+      },
+      {
+       "id": "v.29",
+       "es": "muchos",
+       "lv": "sok",
+       "ipa": "MUcsosz"
+      },
+      {
+       "id": "v.30",
+       "es": "el obrero",
+       "lv": "a munkás",
+       "ipa": "el oBREro"
+      },
+      {
+       "id": "v.31",
+       "es": "el molinero",
+       "lv": "a molnár",
+       "ipa": "el moliNEro"
+      },
+      {
+       "id": "v.32",
+       "es": "el carpintero",
+       "lv": "az asztalos",
+       "ipa": "el kárpinTEro"
+      },
+      {
+       "id": "v.33",
+       "es": "el panadero",
+       "lv": "a pék",
+       "ipa": "el pánáDEro"
+      },
+      {
+       "id": "v.34",
+       "es": "el sastre",
+       "lv": "a szabó",
+       "ipa": "el SZÁSZtre"
+      },
+      {
+       "id": "v.35",
+       "es": "el jardinero",
+       "lv": "a kertész",
+       "ipa": "el hárdiNEro"
+      },
+      {
+       "id": "v.36",
+       "es": "el zapatero",
+       "lv": "a cipész",
+       "ipa": "el thápáTEro"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Kiejtés",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Az ll és a magánhangzó előtti y majdnem úgy hangzik, mint a magyar j; a *muy* (muj) szó végén is j-t ejtünk."
+      },
+      {
+       "id": "i.2",
+       "lv": "A h betű a szó belsejében sem hangzik: *ahora* (áOrá)."
+      },
+      {
+       "id": "i.3",
+       "lv": "A c betűt e és i előtt, valamint a z betűt Spanyolországban th-nak ejtik: *decir* (deTHIR), *voz* (both), *zapatero* (thápáTEro)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Két egymás melletti magánhangzó (a, e, o) általában két szótagot alkot: *leer* (le-ER), *lee* (LE-e)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Nyelvtan",
+   "groups": [
+    {
+     "title": "1. e → i és e → ie",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "Néhány igénél a hangsúlyos szótagban e helyett i vagy ie áll. A *nosotros* és a *vosotros* alakban a végződés hangsúlyos, ezért az e megmarad."
+      },
+      {
+       "id": "g1.1",
+       "es": "yo digo",
+       "lv": "én mondok"
+      },
+      {
+       "id": "g1.2",
+       "es": "tú dices",
+       "lv": "te mondasz"
+      },
+      {
+       "id": "g1.3",
+       "es": "él / ella dice",
+       "lv": "ő mond"
+      },
+      {
+       "id": "g1.4",
+       "es": "nosotros decimos",
+       "lv": "mi mondunk"
+      },
+      {
+       "id": "g1.5",
+       "es": "vosotros decís",
+       "lv": "ti mondtok"
+      },
+      {
+       "id": "g1.6",
+       "es": "ellos / ellas dicen",
+       "lv": "ők mondanak"
+      },
+      {
+       "id": "g1.7",
+       "lv": "A *decir* rendhagyó: *yo digo*. Hasonló az e → ie váltás: *sentarse* — *me siento*, *te sientas* (6. lecke)."
+      }
+     ],
+     "id": "g-decir"
+    },
+    {
+     "title": "2. Az -ir végű igék",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Az -ir végű igék végződései: -o, -es, -e, -imos, -ís, -en."
+      },
+      {
+       "id": "g2.1",
+       "es": "yo escribo",
+       "lv": "én írok"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú escribes",
+       "lv": "te írsz"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella escribe",
+       "lv": "ő ír"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros escribimos",
+       "lv": "mi írunk"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros escribís",
+       "lv": "ti írtok"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas escriben",
+       "lv": "ők írnak"
+      }
+     ],
+     "id": "g-ir"
+    },
+    {
+     "title": "3. Visszaható igék",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "A magyarban a visszaható igéknek gyakran saját képzőjük van: mosakodik, fésülködik. A spanyolban az igéhez a *me, te, se, nos, os, se* névmás járul — ugyanúgy, mint a *sentarse* igénél a 6. leckében. Sok ilyen spanyol igének a magyarban egyszerű ige felel meg: feláll, leül."
+      },
+      {
+       "id": "g3.1",
+       "es": "yo me levanto",
+       "lv": "én felállok"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú te levantas",
+       "lv": "te felállsz"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella se levanta",
+       "lv": "ő feláll"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros nos levantamos",
+       "lv": "mi felállunk"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros os levantáis",
+       "lv": "ti felálltok"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas se levantan",
+       "lv": "ők felállnak"
+      },
+      {
+       "id": "g3.7",
+       "lv": "Felszólításkor a *te, os, se* névmást egybeírjuk az igével: *¡siéntate!* (te), *¡sentaos!* (ti), *¡siéntese!* (Ön, udvariasan)."
+      }
+     ],
+     "id": "g-refl"
+    },
+    {
+     "title": "4. Felszólítás",
+     "items": [
+      {
+       "id": "g4.1",
+       "es": "¡habla!, ¡lee!, ¡escribe!, ¡di!",
+       "lv": "beszélj!, olvass!, írj!, mondd!"
+      },
+      {
+       "id": "g4.2",
+       "es": "¡hablad!, ¡leed!, ¡escribid!, ¡decid!",
+       "lv": "beszéljetek!, olvassatok!, írjatok!, mondjátok!"
+      },
+      {
+       "id": "g4.3",
+       "lv": "A tagadó felszólításnak más az alakja: *¡No hables bajo!* — Ne beszélj halkan! Ezt az alakot egyelőre kifejezésként tanuld meg."
+      }
+     ],
+     "id": "g-pav"
+    },
+    {
+     "title": "5. *contar* — számlálni és mesélni",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "A *contar* számlálást és mesélést is jelent: *cuenta los platos* — megszámlálja a tányérokat; *cuenta una historia* — mesél egy történetet."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Gyakorlat",
+   "intro": "Személy elé *a* (*al*, *a la*) kerül, dolog elé csak névelő.",
+   "groups": [
+    {
+     "title": "Írd be: *al*, *a la*, *el* vagy *la*",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "es": "El niño saluda ... profesor.",
+       "answer": "El niño saluda al profesor."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "es": "El niño saluda ... profesora.",
+       "answer": "El niño saluda a la profesora."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "es": "El niño saluda ... joven.",
+       "answer": "El niño saluda a la joven."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "es": "El niño saluda ... alumno.",
+       "answer": "El niño saluda al alumno."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "es": "El niño saluda ... alumna.",
+       "answer": "El niño saluda a la alumna."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "es": "El alumno coge ... cubo.",
+       "answer": "El alumno coge el cubo."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "es": "El alumno coge ... plato.",
+       "answer": "El alumno coge el plato."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "es": "El alumno coge ... martillo.",
+       "answer": "El alumno coge el martillo."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "es": "El alumno coge ... llave.",
+       "answer": "El alumno coge la llave."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "es": "El alumno coge ... cuenco.",
+       "answer": "El alumno coge el cuenco."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "es": "El alumno coge ... aguja.",
+       "answer": "El alumno coge la aguja."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "es": "El alumno coge ... cuchillo.",
+       "answer": "El alumno coge el cuchillo."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "es": "El alumno coge ... espejo.",
+       "answer": "El alumno coge el espejo."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "es": "El alumno coge ... libro.",
+       "answer": "El alumno coge el libro."
+      },
+      {
+       "id": "f.15",
+       "type": "fill",
+       "es": "El alumno coge ... cuaderno.",
+       "answer": "El alumno coge el cuaderno."
+      },
+      {
+       "id": "f.16",
+       "type": "fill",
+       "es": "El alumno coge ... lápiz.",
+       "answer": "El alumno coge el lápiz."
+      },
+      {
+       "id": "f.17",
+       "type": "fill",
+       "es": "El alumno coge ... bolígrafo.",
+       "answer": "El alumno coge el bolígrafo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Fordítsd le",
+   "intro": "Mondd spanyolul! A kártyán utána látható a válasz.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Köszöntsd a tanárt és a tanárnőt!",
+       "es": "¡Saluda al profesor y a la profesora!"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Kit köszöntesz?",
+       "es": "¿A quién saludas?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Köszöntöm a fiatal nőt.",
+       "es": "Saludo a la joven.",
+       "also": [
+        "Yo saludo a la joven."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Nyissátok ki az összes ablakot!",
+       "es": "¡Abrid todas las ventanas!"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Kinyitjuk az összes ablakot.",
+       "es": "Abrimos todas las ventanas.",
+       "also": [
+        "Nosotros abrimos todas las ventanas."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Kinyitottad az ablakot?",
+       "es": "¿Has abierto la ventana?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Nem, nem nyitottam ki az ablakot.",
+       "es": "No, no he abierto la ventana."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Az összes tanuló leül.",
+       "es": "Todos los alumnos se sientan."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Pablo, ülj le!",
+       "es": "Pablo, ¡siéntate!"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Gyerekek, üljetek le!",
+       "es": "Niños, ¡sentaos!"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Ne beszélj halkan!",
+       "es": "¡No hables bajo!",
+       "also": [
+        "¡No hables en voz baja!"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Hogyan beszél?",
+       "es": "¿Cómo habla?",
+       "also": [
+        "¿Cómo habla él?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Az összes tanuló hangosan beszél.",
+       "es": "Todos los alumnos hablan alto.",
+       "also": [
+        "Todos los alumnos hablan en voz alta."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Ki olvas hangosan?",
+       "es": "¿Quién lee en voz alta?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "A tanulólány hangosan és érthetően olvas.",
+       "es": "La alumna lee en voz alta y claro."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Olvass jól!",
+       "es": "¡Lee bien!"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Olvassatok jól!",
+       "es": "¡Leed bien!"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Luis jól ír, Ana viszont rosszul ír.",
+       "es": "Luis escribe bien, pero Ana escribe mal."
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "García asszony, kérem, énekeljen egy dalt!",
+       "es": "Señora García, ¡cante una canción, por favor!"
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Tanár úr, kérem, üljön le!",
+       "es": "Señor profesor, ¡siéntese, por favor!"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

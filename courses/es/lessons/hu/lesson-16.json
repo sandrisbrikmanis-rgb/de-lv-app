@@ -1,0 +1,788 @@
+{
+ "id": "lesson16",
+ "title": "16. lecke",
+ "subtitle": "kinek? — a, le / les, dar, acercarse",
+ "intro": "Tizenhatodik lecke: kinek? (a, al, le, les), dar, acercarse és gyakorlatok.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Szöveg / Olvasás",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿A quién le regala el padre un libro?",
+       "lv": "Kinek ajándékoz az apa egy könyvet?"
+      },
+      {
+       "id": "d.2",
+       "es": "El padre le regala un libro al hijo.",
+       "lv": "Az apa egy könyvet ajándékoz a fiúnak."
+      },
+      {
+       "id": "d.3",
+       "es": "El padre les regala libros a los hijos.",
+       "lv": "Az apa könyveket ajándékoz a fiúknak."
+      },
+      {
+       "id": "d.4",
+       "es": "¿A quién se acerca la madre?",
+       "lv": "Kihez közeledik az anya?"
+      },
+      {
+       "id": "d.5",
+       "es": "La madre se acerca a la hija.",
+       "lv": "Az anya a lányhoz közeledik."
+      },
+      {
+       "id": "d.6",
+       "es": "La madre se acerca a las hijas.",
+       "lv": "Az anya a lányokhoz közeledik."
+      },
+      {
+       "id": "d.7",
+       "es": "¿A quién le da la granjera pan y leche?",
+       "lv": "Kinek ad a gazdasszony kenyeret és tejet?"
+      },
+      {
+       "id": "d.8",
+       "es": "La granjera le da pan y leche al niño.",
+       "lv": "A gazdasszony kenyeret és tejet ad a gyermeknek."
+      },
+      {
+       "id": "d.9",
+       "es": "La granjera les da pan y leche a los niños.",
+       "lv": "A gazdasszony kenyeret és tejet ad a gyermekeknek."
+      },
+      {
+       "id": "d.10",
+       "es": "¿A quién obedecen los niños?",
+       "lv": "Kinek engedelmeskednek a gyermekek?"
+      },
+      {
+       "id": "d.11",
+       "es": "Obedecen a los padres.",
+       "lv": "A szülőknek engedelmeskednek."
+      },
+      {
+       "id": "d.12",
+       "es": "¿A quién obedece el perro?",
+       "lv": "Kinek engedelmeskedik a kutya?"
+      },
+      {
+       "id": "d.13",
+       "es": "El perro obedece al granjero.",
+       "lv": "A kutya a gazdának engedelmeskedik."
+      },
+      {
+       "id": "d.14",
+       "es": "¿A quién pertenecen los campos, los prados y los bosques?",
+       "lv": "Kiéi a mezők, a rétek és az erdők?"
+      },
+      {
+       "id": "d.15",
+       "es": "Los campos, los prados y los bosques pertenecen a los campesinos y a las campesinas.",
+       "lv": "A mezők, a rétek és az erdők a parasztokéi és a parasztasszonyokéi."
+      },
+      {
+       "id": "d.16",
+       "es": "¿A quién sigue el perro?",
+       "lv": "Kit követ a kutya?"
+      },
+      {
+       "id": "d.17",
+       "es": "El perro sigue al cazador.",
+       "lv": "A kutya a vadászt követi."
+      },
+      {
+       "id": "d.18",
+       "es": "El perro es fiel al cazador.",
+       "lv": "A kutya hűséges a vadászhoz."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Szavak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "¿a quién?",
+       "lv": "kinek?",
+       "ipa": "á KJEN"
+      },
+      {
+       "id": "v.2",
+       "es": "regalar",
+       "lv": "ajándékozni",
+       "ipa": "regáLÁR"
+      },
+      {
+       "id": "v.3",
+       "es": "al hijo",
+       "lv": "a fiúnak",
+       "ipa": "ál Iho"
+      },
+      {
+       "id": "v.4",
+       "es": "a los hijos",
+       "lv": "a fiúknak",
+       "ipa": "á losz Ihosz"
+      },
+      {
+       "id": "v.5",
+       "es": "acercarse",
+       "lv": "közeledni",
+       "ipa": "átherKÁRsze"
+      },
+      {
+       "id": "v.6",
+       "es": "yo me acerco",
+       "lv": "én közeledem",
+       "ipa": "jo me áTHERko"
+      },
+      {
+       "id": "v.7",
+       "es": "tú te acercas",
+       "lv": "te közeledsz",
+       "ipa": "tu te áTHERkász"
+      },
+      {
+       "id": "v.8",
+       "es": "dar",
+       "lv": "adni",
+       "ipa": "dár"
+      },
+      {
+       "id": "v.9",
+       "es": "yo doy",
+       "lv": "én adok",
+       "ipa": "jo doj"
+      },
+      {
+       "id": "v.10",
+       "es": "tú das",
+       "lv": "te adsz",
+       "ipa": "tu dász"
+      },
+      {
+       "id": "v.11",
+       "es": "él da",
+       "lv": "ő ad",
+       "ipa": "el dá"
+      },
+      {
+       "id": "v.12",
+       "es": "la granjera",
+       "lv": "a gazdasszony",
+       "ipa": "lá gránHErá"
+      },
+      {
+       "id": "v.13",
+       "es": "el pan",
+       "lv": "a kenyér",
+       "ipa": "el pán"
+      },
+      {
+       "id": "v.14",
+       "es": "la leche",
+       "lv": "a tej",
+       "ipa": "lá LEcse"
+      },
+      {
+       "id": "v.15",
+       "es": "obedecer",
+       "lv": "engedelmeskedni",
+       "ipa": "obedeTHER"
+      },
+      {
+       "id": "v.16",
+       "es": "el granjero",
+       "lv": "a gazda",
+       "ipa": "el gránHEro"
+      },
+      {
+       "id": "v.17",
+       "es": "pertenecer",
+       "lv": "valakié lenni, valakihez tartozni",
+       "ipa": "perteneTHER"
+      },
+      {
+       "id": "v.18",
+       "es": "el campo",
+       "lv": "a mező, a szántóföld",
+       "ipa": "el KÁMpo"
+      },
+      {
+       "id": "v.19",
+       "es": "los campos",
+       "lv": "a mezők, a szántóföldek",
+       "ipa": "losz KÁMposz"
+      },
+      {
+       "id": "v.20",
+       "es": "el prado",
+       "lv": "a rét",
+       "ipa": "el PRÁdo"
+      },
+      {
+       "id": "v.21",
+       "es": "los prados",
+       "lv": "a rétek",
+       "ipa": "losz PRÁdosz"
+      },
+      {
+       "id": "v.22",
+       "es": "el bosque",
+       "lv": "az erdő",
+       "ipa": "el BOSZke"
+      },
+      {
+       "id": "v.23",
+       "es": "los bosques",
+       "lv": "az erdők",
+       "ipa": "losz BOSZkesz"
+      },
+      {
+       "id": "v.24",
+       "es": "el campesino",
+       "lv": "a paraszt",
+       "ipa": "el kámpeSZIno"
+      },
+      {
+       "id": "v.25",
+       "es": "la campesina",
+       "lv": "a parasztasszony",
+       "ipa": "lá kámpeSZIná"
+      },
+      {
+       "id": "v.26",
+       "es": "seguir",
+       "lv": "követni",
+       "ipa": "szeGIR"
+      },
+      {
+       "id": "v.27",
+       "es": "el cazador",
+       "lv": "a vadász",
+       "ipa": "el kátháDOR"
+      },
+      {
+       "id": "v.28",
+       "es": "fiel",
+       "lv": "hűséges",
+       "ipa": "fjel"
+      },
+      {
+       "id": "v.29",
+       "es": "le",
+       "lv": "neki",
+       "ipa": "le"
+      },
+      {
+       "id": "v.30",
+       "es": "les",
+       "lv": "nekik",
+       "ipa": "lesz"
+      },
+      {
+       "id": "v.31",
+       "es": "los padres",
+       "lv": "a szülők (apák is)",
+       "ipa": "losz PÁdresz"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Nyelvtan",
+   "groups": [
+    {
+     "title": "Kinek? — *¿a quién?*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "A spanyolban a főnév nem változik. A magyarban a kinek? kérdésre -nak, -nek ragos szó felel, a spanyolban az *a* elöljárószó áll a főnév előtt: *¿a quién?* — kinek?"
+      },
+      {
+       "id": "g1.2",
+       "es": "¿A quién le da pan la granjera?",
+       "lv": "Kinek ad kenyeret a gazdasszony?"
+      },
+      {
+       "id": "g1.3",
+       "es": "La granjera le da pan al niño.",
+       "lv": "A gazdasszony kenyeret ad a gyermeknek."
+      }
+     ],
+     "id": "g-aquien"
+    },
+    {
+     "title": "Egyes szám",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Az *a* + *el* egy szóvá olvad össze: *al*. Az *a la* két szó marad."
+      },
+      {
+       "id": "g2.1",
+       "es": "el hijo → al hijo",
+       "lv": "a fiú → a fiúnak"
+      },
+      {
+       "id": "g2.2",
+       "es": "la hija → a la hija",
+       "lv": "a lány → a lánynak"
+      },
+      {
+       "id": "g2.3",
+       "es": "el niño → al niño",
+       "lv": "a gyermek → a gyermeknek"
+      },
+      {
+       "id": "g2.4",
+       "es": "un hijo → a un hijo",
+       "lv": "egy fiú → egy fiúnak"
+      },
+      {
+       "id": "g2.5",
+       "es": "una madre → a una madre",
+       "lv": "egy anya → egy anyának"
+      }
+     ],
+     "id": "g-vsk"
+    },
+    {
+     "title": "Többes szám",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Többes számban az *a* nem olvad össze a névelővel."
+      },
+      {
+       "id": "g3.1",
+       "es": "los hijos → a los hijos",
+       "lv": "a fiúk → a fiúknak"
+      },
+      {
+       "id": "g3.2",
+       "es": "las hijas → a las hijas",
+       "lv": "a lányok → a lányoknak"
+      },
+      {
+       "id": "g3.3",
+       "es": "los niños → a los niños",
+       "lv": "a gyermekek → a gyermekeknek"
+      }
+     ],
+     "id": "g-dsk"
+    },
+    {
+     "title": "*le* és *les*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Ha valakinek adunk, ajándékozunk vagy mondunk valamit, a spanyolban az ige elé általában még odatesszük a *le* (neki) vagy a *les* (nekik) névmást — akkor is, ha ugyanezt a személyt a mondat végén megnevezzük."
+      },
+      {
+       "id": "g4.2",
+       "es": "El padre le regala un libro al hijo.",
+       "lv": "Az apa egy könyvet ajándékoz a fiúnak."
+      },
+      {
+       "id": "g4.3",
+       "es": "El padre les regala libros a los hijos.",
+       "lv": "Az apa könyveket ajándékoz a fiúknak."
+      }
+     ],
+     "id": "g-le"
+    },
+    {
+     "title": "Kit? és kinek? személyeknél",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Személyeknél a spanyol a kit? és a kinek? kérdésre is az *a* elöljárószóval felel (5. és 8. lecke). Ezért *llamar al hijo* — hívni a fiút, és *acercarse al hijo* — közeledni a fiúhoz."
+      },
+      {
+       "id": "g5.2",
+       "es": "El padre llama al hijo.",
+       "lv": "Az apa hívja a fiút."
+      },
+      {
+       "id": "g5.3",
+       "es": "El padre se acerca al hijo.",
+       "lv": "Az apa közeledik a fiúhoz."
+      }
+     ],
+     "id": "g-kokam"
+    },
+    {
+     "title": "*dar* — adni",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "A *dar* ige „én” alakja *doy*, a többi alak szabályos."
+      },
+      {
+       "id": "g6.1",
+       "es": "yo doy",
+       "lv": "én adok"
+      },
+      {
+       "id": "g6.2",
+       "es": "tú das",
+       "lv": "te adsz"
+      },
+      {
+       "id": "g6.3",
+       "es": "él / ella da",
+       "lv": "ő ad"
+      },
+      {
+       "id": "g6.4",
+       "es": "nosotros damos",
+       "lv": "mi adunk"
+      },
+      {
+       "id": "g6.5",
+       "es": "vosotros dais",
+       "lv": "ti adtok"
+      },
+      {
+       "id": "g6.6",
+       "es": "ellos / ellas dan",
+       "lv": "ők adnak"
+      }
+     ],
+     "id": "g-dar"
+    },
+    {
+     "title": "*acercarse* — közeledni",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Visszaható ige (mint a *sentarse*, 5. lecke); utána *a* áll: *acercarse a* — közeledni valakihez."
+      },
+      {
+       "id": "g7.1",
+       "es": "yo me acerco",
+       "lv": "én közeledem"
+      },
+      {
+       "id": "g7.2",
+       "es": "tú te acercas",
+       "lv": "te közeledsz"
+      },
+      {
+       "id": "g7.3",
+       "es": "él / ella se acerca",
+       "lv": "ő közeledik"
+      },
+      {
+       "id": "g7.4",
+       "es": "nosotros nos acercamos",
+       "lv": "mi közeledünk"
+      },
+      {
+       "id": "g7.5",
+       "es": "vosotros os acercáis",
+       "lv": "ti közeledtek"
+      },
+      {
+       "id": "g7.6",
+       "es": "ellos / ellas se acercan",
+       "lv": "ők közelednek"
+      }
+     ],
+     "id": "g-acercarse"
+    },
+    {
+     "title": "Megjegyzendő alakok",
+     "items": [
+      {
+       "id": "g8.1",
+       "es": "seguir → yo sigo, tú sigues, él sigue",
+       "lv": "követni (e → i, mint a *decir* igénél)"
+      },
+      {
+       "id": "g8.2",
+       "es": "obedecer → yo obedezco, tú obedeces",
+       "lv": "engedelmeskedni"
+      },
+      {
+       "id": "g8.3",
+       "es": "pertenecer → pertenece, pertenecen",
+       "lv": "valakié lenni, valakihez tartozni"
+      }
+     ],
+     "id": "g-formas"
+    },
+    {
+     "title": "Névelő nélkül",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Gyakran névelő nélkül használt szavak: *pan* (kenyér), *leche* (tej)."
+      },
+      {
+       "id": "g9.2",
+       "es": "La granjera da pan y leche.",
+       "lv": "A gazdasszony kenyeret és tejet ad."
+      }
+     ],
+     "id": "g-bez"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Kiejtés",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "A gu betűkapcsolatot e és i előtt g-nek ejtjük, az u nem hangzik: *seguir* (szeGIR), *sigue* (SZIge)."
+      },
+      {
+       "id": "i.2",
+       "lv": "A c betűt e és i előtt, valamint a z betűt Spanyolországban th-nak ejtik: *obedecer* (obedeTHER), *cazador* (kátháDOR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "A j betűt h-nak ejtjük: *granjero* (gránHEro), *hijo* (Iho)."
+      },
+      {
+       "id": "i.4",
+       "lv": "A h betűt nem ejtjük ki: *hijo* (Iho)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Az ie úgy hangzik, mint a je: *fiel* (fjel)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Gyakorlat",
+   "intro": "Személyeknél a spanyol a kit? és a kinek? kérdésre is az *a* szóval felel: *al* (a + el) vagy *a la*.",
+   "groups": [
+    {
+     "title": "Írd be: *al* vagy *a la*",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "es": "El padre llama ... hombre.",
+       "answer": "El padre llama al hombre."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "es": "El padre llama ... mujer.",
+       "answer": "El padre llama a la mujer."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "es": "El padre llama ... niño.",
+       "answer": "El padre llama al niño."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "es": "El padre llama ... hijo.",
+       "answer": "El padre llama al hijo."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "es": "El padre llama ... joven.",
+       "answer": "El padre llama a la joven."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "es": "El padre llama ... tía.",
+       "answer": "El padre llama a la tía."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "es": "El padre se acerca ... granjero.",
+       "answer": "El padre se acerca al granjero."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "es": "El padre se acerca ... hija.",
+       "answer": "El padre se acerca a la hija."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "es": "El padre se acerca ... granjera.",
+       "answer": "El padre se acerca a la granjera."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "es": "El padre se acerca ... profesor.",
+       "answer": "El padre se acerca al profesor."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "es": "El padre se acerca ... carpintero.",
+       "answer": "El padre se acerca al carpintero."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "es": "El padre se acerca ... profesora.",
+       "answer": "El padre se acerca a la profesora."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "es": "El padre se acerca ... niña.",
+       "answer": "El padre se acerca a la niña."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "es": "El padre se acerca ... cazador.",
+       "answer": "El padre se acerca al cazador."
+      }
+     ]
+    },
+    {
+     "title": "Tedd többes számba",
+     "items": [
+      {
+       "id": "u.1",
+       "es": "El padre llama al hombre, a la mujer, al niño, al hijo, a la joven, a la tía. → El padre llama a los hombres, a las mujeres, a los niños, a los hijos, a las jóvenes, a las tías.",
+       "lv": "egyes szám → többes szám"
+      },
+      {
+       "id": "u.2",
+       "es": "El padre se acerca al granjero, a la hija, a la granjera, al profesor, al carpintero, a la profesora, a la niña, al cazador. → El padre se acerca a los granjeros, a las hijas, a las granjeras, a los profesores, a los carpinteros, a las profesoras, a las niñas, a los cazadores.",
+       "lv": "egyes szám → többes szám"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Fordítsd le",
+   "intro": "Mondd spanyolul! A kártyán utána látható a válasz.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kit hív az apa?",
+       "es": "¿A quién llama el padre?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Hívja a fiút és a lányt.",
+       "es": "Llama al hijo y a la hija."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kié ez az erdő?",
+       "es": "¿A quién pertenece este bosque?",
+       "also": [
+        "¿De quién es este bosque?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Ez az erdő a paraszté.",
+       "es": "Este bosque pertenece al campesino.",
+       "also": [
+        "Este bosque es del campesino."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Kinek engedelmeskedik a kutya?",
+       "es": "¿A quién obedece el perro?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "A kutya a gazdáknak és a gazdasszonyoknak engedelmeskedik.",
+       "es": "El perro obedece a los granjeros y a las granjeras."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Hány kutyája van a vadásznak?",
+       "es": "¿Cuántos perros tiene el cazador?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "A vadásznak öt kutyája van.",
+       "es": "El cazador tiene cinco perros."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Milyen a kutya?",
+       "es": "¿Cómo es el perro?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "A kutya hűséges.",
+       "es": "El perro es fiel."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Milyenek a kutyák?",
+       "es": "¿Cómo son los perros?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "A kutyák hűségesek.",
+       "es": "Los perros son fieles."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Ki közeledik a tanulókhoz és a tanulólányokhoz?",
+       "es": "¿Quién se acerca a los alumnos y a las alumnas?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "A tanár közeledik a tanulókhoz és a tanulólányokhoz.",
+       "es": "El profesor se acerca a los alumnos y a las alumnas."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

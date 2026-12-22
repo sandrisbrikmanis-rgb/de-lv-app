@@ -1,0 +1,909 @@
+{
+ "id": "lesson13",
+ "title": "13. lecke",
+ "subtitle": "El cuerpo — testrészek, torna, cada és többes szám",
+ "intro": "Tizenharmadik lecke: a test, testrészek, torna, visszaható igék és többes szám.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Szöveg / Olvasás",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "La persona tiene una cabeza, un cuello, un torso, dos brazos, dos manos, dos piernas y dos pies.",
+       "lv": "Az embernek van feje, nyaka, törzse, két karja, két keze, két lába és két lábfeje."
+      },
+      {
+       "id": "d.2",
+       "es": "¿Cómo es la cabeza? La cabeza es redonda.",
+       "lv": "Milyen a fej? A fej kerek."
+      },
+      {
+       "id": "d.3",
+       "es": "El cuello es corto.",
+       "lv": "A nyak rövid."
+      },
+      {
+       "id": "d.4",
+       "es": "El torso es largo.",
+       "lv": "A törzs hosszú."
+      },
+      {
+       "id": "d.5",
+       "es": "El brazo también es largo.",
+       "lv": "A kar is hosszú."
+      },
+      {
+       "id": "d.6",
+       "es": "La mano es pequeña.",
+       "lv": "A kéz kicsi."
+      },
+      {
+       "id": "d.7",
+       "es": "La pierna es gruesa.",
+       "lv": "A láb vastag."
+      },
+      {
+       "id": "d.8",
+       "es": "El pie es fino.",
+       "lv": "A lábfej vékony."
+      },
+      {
+       "id": "d.9",
+       "es": "El pecho está delante, pero la espalda está detrás.",
+       "lv": "A mellkas elöl van, a hát viszont hátul."
+      },
+      {
+       "id": "d.10",
+       "es": "Cada mano tiene cinco dedos.",
+       "lv": "Minden kéznek öt ujja van."
+      },
+      {
+       "id": "d.11",
+       "es": "Las dos manos tienen diez dedos.",
+       "lv": "A két kéznek tíz ujja van."
+      },
+      {
+       "id": "d.12",
+       "es": "Cada pie tiene cinco dedos.",
+       "lv": "Minden lábfejnek öt ujja van."
+      },
+      {
+       "id": "d.13",
+       "es": "Los dos pies tienen diez dedos.",
+       "lv": "A két lábfejnek tíz ujja van."
+      },
+      {
+       "id": "d.14",
+       "es": "Cada dedo tiene una uña.",
+       "lv": "Minden ujjnak van egy körme."
+      },
+      {
+       "id": "d.15",
+       "es": "Me corto y me limpio las uñas a menudo.",
+       "lv": "Gyakran levágom és megtisztítom a körmömet."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Szavak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "el cuerpo",
+       "lv": "a test",
+       "ipa": "el KUERpo"
+      },
+      {
+       "id": "v.2",
+       "es": "la persona",
+       "lv": "az ember",
+       "ipa": "lá perSZOná"
+      },
+      {
+       "id": "v.3",
+       "es": "la cabeza",
+       "lv": "a fej",
+       "ipa": "lá káBEthá"
+      },
+      {
+       "id": "v.4",
+       "es": "el cuello",
+       "lv": "a nyak",
+       "ipa": "el KUEjo"
+      },
+      {
+       "id": "v.5",
+       "es": "el torso",
+       "lv": "a törzs",
+       "ipa": "el TORszo"
+      },
+      {
+       "id": "v.6",
+       "es": "el brazo",
+       "lv": "a kar",
+       "ipa": "el BRÁtho"
+      },
+      {
+       "id": "v.7",
+       "es": "la mano, las manos",
+       "lv": "a kéz, a kezek",
+       "ipa": "lá MÁno, lász MÁnosz"
+      },
+      {
+       "id": "v.8",
+       "es": "la pierna, las piernas",
+       "lv": "a láb, a lábak",
+       "ipa": "lá PJERná, lász PJERnász"
+      },
+      {
+       "id": "v.9",
+       "es": "el pie, los pies",
+       "lv": "a lábfej, a lábfejek",
+       "ipa": "el pje, losz pjesz"
+      },
+      {
+       "id": "v.10",
+       "es": "redondo",
+       "lv": "kerek",
+       "ipa": "rreDONdo"
+      },
+      {
+       "id": "v.11",
+       "es": "largo",
+       "lv": "hosszú",
+       "ipa": "LÁRgo"
+      },
+      {
+       "id": "v.12",
+       "es": "corto",
+       "lv": "rövid",
+       "ipa": "KORto"
+      },
+      {
+       "id": "v.13",
+       "es": "grueso",
+       "lv": "vastag",
+       "ipa": "GRUEszo"
+      },
+      {
+       "id": "v.14",
+       "es": "fino",
+       "lv": "vékony",
+       "ipa": "FIno"
+      },
+      {
+       "id": "v.15",
+       "es": "el pecho",
+       "lv": "a mellkas",
+       "ipa": "el PEcso"
+      },
+      {
+       "id": "v.16",
+       "es": "delante",
+       "lv": "elöl",
+       "ipa": "deLÁNte"
+      },
+      {
+       "id": "v.17",
+       "es": "la espalda",
+       "lv": "a hát",
+       "ipa": "lá eszPÁLdá"
+      },
+      {
+       "id": "v.18",
+       "es": "detrás",
+       "lv": "hátul",
+       "ipa": "deTRÁSZ"
+      },
+      {
+       "id": "v.19",
+       "es": "¿dónde?",
+       "lv": "hol?",
+       "ipa": "DONde"
+      },
+      {
+       "id": "v.20",
+       "es": "cada",
+       "lv": "minden, minden egyes",
+       "ipa": "KÁdá"
+      },
+      {
+       "id": "v.21",
+       "es": "el dedo",
+       "lv": "az ujj",
+       "ipa": "el DEdo"
+      },
+      {
+       "id": "v.22",
+       "es": "el dedo del pie",
+       "lv": "a lábujj",
+       "ipa": "el DEdo del pje"
+      },
+      {
+       "id": "v.23",
+       "es": "los dos, ambos",
+       "lv": "mindkét, mindkettő",
+       "ipa": "losz dosz, ÁMbosz"
+      },
+      {
+       "id": "v.24",
+       "es": "la uña, las uñas",
+       "lv": "a köröm, a körmök",
+       "ipa": "lá Unyá, lász Unyász"
+      },
+      {
+       "id": "v.25",
+       "es": "cortar",
+       "lv": "vágni, levágni",
+       "ipa": "korTÁR"
+      },
+      {
+       "id": "v.26",
+       "es": "limpiar",
+       "lv": "tisztítani",
+       "ipa": "limPJÁR"
+      },
+      {
+       "id": "v.27",
+       "es": "hacer gimnasia",
+       "lv": "tornázni",
+       "ipa": "áTHER himNÁszjá"
+      },
+      {
+       "id": "v.28",
+       "es": "levantar",
+       "lv": "emelni",
+       "ipa": "lebánTÁR"
+      },
+      {
+       "id": "v.29",
+       "es": "dar",
+       "lv": "adni",
+       "ipa": "dár"
+      },
+      {
+       "id": "v.30",
+       "es": "el paso",
+       "lv": "a lépés",
+       "ipa": "el PÁszo"
+      },
+      {
+       "id": "v.31",
+       "es": "quedarse",
+       "lv": "maradni",
+       "ipa": "keDÁRsze"
+      },
+      {
+       "id": "v.32",
+       "es": "darse la vuelta",
+       "lv": "megfordulni",
+       "ipa": "DÁRsze lá BUELtá"
+      },
+      {
+       "id": "v.33",
+       "es": "estirar",
+       "lv": "kinyújtani",
+       "ipa": "esztiRÁR"
+      },
+      {
+       "id": "v.34",
+       "es": "bajar",
+       "lv": "leengedni",
+       "ipa": "báHÁR"
+      },
+      {
+       "id": "v.35",
+       "es": "girar",
+       "lv": "fordítani, elfordítani",
+       "ipa": "hiRÁR"
+      },
+      {
+       "id": "v.36",
+       "es": "a la izquierda",
+       "lv": "balra",
+       "ipa": "á lá ithKJERdá"
+      },
+      {
+       "id": "v.37",
+       "es": "a la derecha",
+       "lv": "jobbra",
+       "ipa": "á lá deREcsá"
+      },
+      {
+       "id": "v.38",
+       "es": "mantener",
+       "lv": "tartani",
+       "ipa": "mánteNER"
+      },
+      {
+       "id": "v.39",
+       "es": "recto",
+       "lv": "egyenes",
+       "ipa": "RREKto"
+      },
+      {
+       "id": "v.40",
+       "es": "respirar",
+       "lv": "lélegezni",
+       "ipa": "rreszpiRÁR"
+      },
+      {
+       "id": "v.41",
+       "es": "hondo",
+       "lv": "mélyen",
+       "ipa": "ONdo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Kiejtés",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "A z betűt Spanyolországban th-nak ejtik: *cabeza* (káBEthá), *brazo* (BRÁtho), *izquierda* (ithKJERdá)."
+      },
+      {
+       "id": "i.2",
+       "lv": "A g betűt e és i előtt h-nak ejtjük: *gimnasia* (himNÁszjá), *girar* (hiRÁR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Az ue és ie kettőshangzót egy szótagban ejtjük: *cuello* (KUEjo), *pierna* (PJERná), *vuelta* (BUELtá)."
+      },
+      {
+       "id": "i.4",
+       "lv": "A h betűt nem ejtjük ki: *hondo* (ONdo), *hacer* (áTHER)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Nyelvtan",
+   "groups": [
+    {
+     "title": "e → ie és o → ue jelen időben",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Néhány igénél a hangsúlyos szótagban megváltozik a tő magánhangzója, ugyanúgy, mint a *tener*, a *poder* és a *contar* igénél."
+      },
+      {
+       "id": "g1.2",
+       "es": "mantener — mantengo, mantienes, mantiene",
+       "lv": "tartani — én tartok, te tartasz, ő tart"
+      },
+      {
+       "id": "g1.3",
+       "es": "cerrar — cierro, cierras, cierra",
+       "lv": "becsukni — én becsukok, te becsuksz, ő becsuk"
+      },
+      {
+       "id": "g1.4",
+       "es": "contar — cuento, cuentas, cuenta",
+       "lv": "számlálni — én számlálok, te számlálsz, ő számlál"
+      }
+     ]
+    },
+    {
+     "title": "Visszaható ige: *darse la vuelta* — megfordulni",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "yo me doy la vuelta",
+       "lv": "én megfordulok"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú te das la vuelta",
+       "lv": "te megfordulsz"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella se da la vuelta",
+       "lv": "ő megfordul"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros nos damos la vuelta",
+       "lv": "mi megfordulunk"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros os dais la vuelta",
+       "lv": "ti megfordultok"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas se dan la vuelta",
+       "lv": "ők megfordulnak"
+      }
+     ],
+     "id": "g-vuelta"
+    },
+    {
+     "title": "Felszólítás a *darse la vuelta* igével",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "¡date la vuelta!",
+       "lv": "fordulj meg!"
+      },
+      {
+       "id": "g3.2",
+       "es": "¡daos la vuelta!",
+       "lv": "forduljatok meg! (barátoknak)"
+      },
+      {
+       "id": "g3.3",
+       "es": "Señora García, ¡dese la vuelta!",
+       "lv": "García asszony, forduljon meg!"
+      }
+     ],
+     "id": "g-pav1"
+    },
+    {
+     "title": "*respirar* — lélegezni",
+     "items": [
+      {
+       "id": "g4.1",
+       "es": "yo respiro",
+       "lv": "én lélegzem"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú respiras",
+       "lv": "te lélegzel"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella respira",
+       "lv": "ő lélegzik"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros respiramos",
+       "lv": "mi lélegzünk"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros respiráis",
+       "lv": "ti lélegeztek"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas respiran",
+       "lv": "ők lélegeznek"
+      }
+     ],
+     "id": "g-resp"
+    },
+    {
+     "title": "Felszólítás a *respirar* igével",
+     "items": [
+      {
+       "id": "g5.1",
+       "es": "Pablo, ¡respira hondo!",
+       "lv": "Pablo, lélegezz mélyen!"
+      },
+      {
+       "id": "g5.2",
+       "es": "Pablo y Pedro, ¡respirad hondo!",
+       "lv": "Pablo és Pedro, lélegezzetek mélyen!"
+      },
+      {
+       "id": "g5.3",
+       "es": "Señora García, ¡respire hondo!",
+       "lv": "García asszony, lélegezzen mélyen!"
+      }
+     ],
+     "id": "g-pav2"
+    },
+    {
+     "title": "Testrészek",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "A testrészek előtt a spanyolban általában névelő áll, nem *mi*, *tu*: *Me corto las uñas.* — Levágom a körmömet. *Levanto la mano.* — Felemelem a kezemet. A magyarban ilyenkor birtokos személyjelet használunk."
+      }
+     ]
+    },
+    {
+     "title": "*cada* — minden",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "A *cada* alakja sem nemben, sem számban nem változik."
+      },
+      {
+       "id": "g7.2",
+       "es": "cada dedo, cada mano, cada pie",
+       "lv": "minden ujj, minden kéz, minden lábfej"
+      },
+      {
+       "id": "g7.3",
+       "lv": "Az „összes” a spanyolban *todos los*, *todas las*: *todos los dedos* — az összes ujj."
+      }
+     ]
+    },
+    {
+     "title": "Többes szám -s végződéssel",
+     "items": [
+      {
+       "id": "g8.1",
+       "es": "el brazo — los brazos",
+       "lv": "a kar — a karok"
+      },
+      {
+       "id": "g8.2",
+       "es": "la mano — las manos",
+       "lv": "a kéz — a kezek"
+      },
+      {
+       "id": "g8.3",
+       "es": "el pie — los pies",
+       "lv": "a lábfej — a lábfejek"
+      },
+      {
+       "id": "g8.4",
+       "es": "la pierna — las piernas",
+       "lv": "a láb — a lábak"
+      }
+     ]
+    },
+    {
+     "title": "Többes szám -es végződéssel",
+     "items": [
+      {
+       "id": "g9.1",
+       "es": "el árbol — los árboles",
+       "lv": "a fa — a fák"
+      },
+      {
+       "id": "g9.2",
+       "es": "la mujer — las mujeres",
+       "lv": "a nő — a nők"
+      },
+      {
+       "id": "g9.3",
+       "es": "la flor — las flores",
+       "lv": "a virág — a virágok"
+      },
+      {
+       "id": "g9.4",
+       "es": "la pared — las paredes",
+       "lv": "a fal — a falak"
+      }
+     ]
+    },
+    {
+     "title": "Az -a végű nőnem",
+     "items": [
+      {
+       "id": "g10.1",
+       "lv": "Az -a végű nőnemű szavak többes számban -s végződést kapnak."
+      },
+      {
+       "id": "g10.2",
+       "es": "el profesor — la profesora — las profesoras",
+       "lv": "a tanár — a tanárnő — a tanárnők"
+      },
+      {
+       "id": "g10.3",
+       "es": "el alumno — la alumna — las alumnas",
+       "lv": "a tanuló — a tanulólány — a tanulólányok"
+      },
+      {
+       "id": "g10.4",
+       "es": "el obrero — la obrera — las obreras",
+       "lv": "a munkás — a munkásnő — a munkásnők"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Gyakorlat",
+   "intro": "Alakítsd át a mondatot: én → ő → mi.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "Levanto las piernas. → Levanta las piernas. → Levantamos las piernas.",
+       "lv": "én → ő → mi"
+      },
+      {
+       "id": "u.2",
+       "es": "Levanto los brazos. → Levanta los brazos. → Levantamos los brazos.",
+       "lv": "én → ő → mi"
+      },
+      {
+       "id": "u.3",
+       "es": "Doy dos pasos. → Da dos pasos. → Damos dos pasos.",
+       "lv": "én → ő → mi"
+      },
+      {
+       "id": "u.4",
+       "es": "Me quedo de pie. → Se queda de pie. → Nos quedamos de pie.",
+       "lv": "én → ő → mi"
+      },
+      {
+       "id": "u.5",
+       "es": "Me doy la vuelta. → Se da la vuelta. → Nos damos la vuelta.",
+       "lv": "én → ő → mi"
+      },
+      {
+       "id": "u.6",
+       "es": "Estiro un brazo. → Estira un brazo. → Estiramos un brazo.",
+       "lv": "én → ő → mi"
+      },
+      {
+       "id": "u.7",
+       "es": "Estiro los dos brazos. → Estira los dos brazos. → Estiramos los dos brazos.",
+       "lv": "én → ő → mi"
+      },
+      {
+       "id": "u.8",
+       "es": "Bajo los dos brazos. → Baja los dos brazos. → Bajamos los dos brazos.",
+       "lv": "én → ő → mi"
+      },
+      {
+       "id": "u.9",
+       "es": "Giro la cabeza a la izquierda. → Gira la cabeza a la izquierda. → Giramos la cabeza a la izquierda.",
+       "lv": "én → ő → mi"
+      },
+      {
+       "id": "u.10",
+       "es": "Giro la cabeza a la derecha. → Gira la cabeza a la derecha. → Giramos la cabeza a la derecha.",
+       "lv": "én → ő → mi"
+      },
+      {
+       "id": "u.11",
+       "es": "Mantengo la cabeza recta. → Mantiene la cabeza recta. → Mantenemos la cabeza recta.",
+       "lv": "én → ő → mi"
+      },
+      {
+       "id": "u.12",
+       "es": "Respiro hondo. → Respira hondo. → Respiramos hondo.",
+       "lv": "én → ő → mi"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Fordítsd le",
+   "intro": "Mondd spanyolul! A kártyán utána látható a válasz.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Hány karja van az embernek?",
+       "es": "¿Cuántos brazos tiene una persona?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Hány lábad van?",
+       "es": "¿Cuántas piernas tienes?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Milyen a fej?",
+       "es": "¿Cómo es la cabeza?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Milyen a törzs?",
+       "es": "¿Cómo es el torso?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Milyen a kar?",
+       "es": "¿Cómo es el brazo?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Milyen a láb?",
+       "es": "¿Cómo es la pierna?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "A kar kicsi, de a láb nagy.",
+       "es": "El brazo es pequeño, pero la pierna es grande."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Hol van a mellkas?",
+       "es": "¿Dónde está el pecho?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Hol van a hát?",
+       "es": "¿Dónde está la espalda?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "A mellkas elöl van, a hát hátul van.",
+       "es": "El pecho está delante, la espalda está detrás."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Hány ujja van a kéznek?",
+       "es": "¿Cuántos dedos tiene la mano?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "A kéznek öt ujja van.",
+       "es": "La mano tiene cinco dedos."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Hány ujja van két kéznek?",
+       "es": "¿Cuántos dedos tienen las dos manos?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Két kéznek tíz ujja van.",
+       "es": "Las dos manos tienen diez dedos."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Mije van az ujjnak?",
+       "es": "¿Qué tiene el dedo?"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Az ujjnak körme van.",
+       "es": "El dedo tiene una uña."
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Mit csinálsz?",
+       "es": "¿Qué haces?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Levágom és megtisztítom a körmömet.",
+       "es": "Me corto y me limpio las uñas."
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Mit csinál Pablo?",
+       "es": "¿Qué hace Pablo?"
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Tornázik.",
+       "es": "Hace gimnasia."
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Hogyan tornáznak?",
+       "es": "¿Cómo hacen gimnasia?"
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Emelik a lábukat és a karjukat.",
+       "es": "Levantan las piernas y los brazos."
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Kinyújtják mindkét karjukat.",
+       "es": "Estiran los dos brazos.",
+       "also": [
+        "Estiran ambos brazos."
+       ]
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Leengedik mindkét karjukat.",
+       "es": "Bajan los dos brazos.",
+       "also": [
+        "Bajan ambos brazos."
+       ]
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "Jobbra fordítják a fejüket.",
+       "es": "Giran la cabeza a la derecha."
+      },
+      {
+       "id": "t.26",
+       "type": "translate",
+       "lv": "Ki lélegzik mélyen?",
+       "es": "¿Quién respira hondo?"
+      },
+      {
+       "id": "t.27",
+       "type": "translate",
+       "lv": "Javier és Ana mélyen lélegzik.",
+       "es": "Javier y Ana respiran hondo."
+      },
+      {
+       "id": "t.28",
+       "type": "translate",
+       "lv": "Roberto is tornázik?",
+       "es": "¿Roberto también hace gimnasia?",
+       "also": [
+        "¿Hace gimnasia también Roberto?"
+       ]
+      },
+      {
+       "id": "t.29",
+       "type": "translate",
+       "lv": "Nem, Roberto és Juan nem tornázik.",
+       "es": "No, Roberto y Juan no hacen gimnasia."
+      },
+      {
+       "id": "t.30",
+       "type": "translate",
+       "lv": "Roberto, tornázz!",
+       "es": "Roberto, ¡haz gimnasia!"
+      },
+      {
+       "id": "t.31",
+       "type": "translate",
+       "lv": "Roberto és Juan, tornázzatok!",
+       "es": "Roberto y Juan, ¡haced gimnasia!"
+      },
+      {
+       "id": "t.32",
+       "type": "translate",
+       "lv": "García asszony, tornázzon!",
+       "es": "Señora García, ¡haga gimnasia!"
+      },
+      {
+       "id": "t.33",
+       "type": "translate",
+       "lv": "Tegyen két lépést, aztán maradjon állva!",
+       "es": "¡Dé dos pasos y después quédese de pie!"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

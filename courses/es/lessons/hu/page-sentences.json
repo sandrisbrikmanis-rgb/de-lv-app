@@ -1,0 +1,247 @@
+{
+ "id": "pageSentences",
+ "title": "Mondatszerkezet",
+ "subtitle": "¿ ? ¡ !, kérdés, no",
+ "intro": "A spanyol kérdést a kérdőjelek és a hanglejtés mutatja. Az ige gyakran elöl áll, de a szórend ugyanolyan is maradhat, mint a kijelentő mondatban.",
+ "sections": [
+  {
+   "key": "zimes",
+   "title": "A ¿ ? és ¡ ! írásjelek",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "z.1",
+       "lv": "A spanyolban a kérdőjelet és a felkiáltójelet a mondat elejére is kitesszük — fordítva: *¿Vienes?* *¡Ven!*"
+      },
+      {
+       "id": "z.2",
+       "es": "¿Vienes?",
+       "lv": "Jössz?"
+      },
+      {
+       "id": "z.3",
+       "es": "¡Canta!",
+       "lv": "Énekelj!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautajums",
+   "title": "A kérdés",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "j.0",
+       "lv": "Kérdésben a szórend változatlan maradhat, vagy az ige előre kerül. A spanyolban nincs szükség olyan szóra, mint a magyar „vajon” vagy az „-e”."
+      },
+      {
+       "id": "j.1",
+       "es": "Tú vienes.",
+       "lv": "Te jössz."
+      },
+      {
+       "id": "j.2",
+       "es": "¿Vienes tú?",
+       "lv": "Jössz?"
+      },
+      {
+       "id": "j.3",
+       "es": "¿Tú vienes?",
+       "lv": "Jössz?"
+      },
+      {
+       "id": "j.4",
+       "es": "Él canta.",
+       "lv": "Ő énekel."
+      },
+      {
+       "id": "j.5",
+       "es": "¿Canta él?",
+       "lv": "Énekel ő?"
+      },
+      {
+       "id": "j.6",
+       "es": "¿Estás de pie? Sí, estoy de pie.",
+       "lv": "Állsz? Igen, állok."
+      },
+      {
+       "id": "j.7",
+       "es": "¿Vais vosotros? Sí, vamos.",
+       "lv": "Mentek? Igen, megyünk."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izlaiz",
+   "title": "A névmást gyakran elhagyjuk",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.0",
+       "lv": "Az ige végződése már megmutatja, ki a cselekvő, ezért a *yo*, *tú*, *él* … gyakran elmarad. Akkor használjuk, ha ki akarjuk emelni vagy pontosabban meg akarjuk mondani az alanyt."
+      },
+      {
+       "id": "i.1",
+       "es": "Canto.",
+       "lv": "Énekelek."
+      },
+      {
+       "id": "i.2",
+       "es": "¿Vienes?",
+       "lv": "Jössz?"
+      },
+      {
+       "id": "i.3",
+       "es": "Él canta, pero ella trabaja.",
+       "lv": "Ő (férfi) énekel, ő (nő) viszont dolgozik."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautvardi",
+   "title": "Kérdések kérdőszóval",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "q.0",
+       "lv": "Ha a kérdés kérdőszóval kezdődik (*¿qué?*, *¿quién?* …), az ige közvetlenül utána áll. A kérdőszón mindig van ékezet."
+      },
+      {
+       "id": "q.1",
+       "es": "¿Qué haces?",
+       "lv": "Mit csinálsz?"
+      },
+      {
+       "id": "q.2",
+       "es": "¿Qué hace él?",
+       "lv": "Mit csinál?"
+      },
+      {
+       "id": "q.3",
+       "es": "¿Qué hace ella?",
+       "lv": "Mit csinál ő (nő)?"
+      },
+      {
+       "id": "q.4",
+       "es": "¿Qué hacen ellos?",
+       "lv": "Mit csinálnak ők?"
+      },
+      {
+       "id": "q.5",
+       "es": "¿Quién canta?",
+       "lv": "Ki énekel?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "noliegums",
+   "title": "Tagadás a *no* szóval",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.0",
+       "lv": "A *no* az ige előtt áll, mint a magyar „nem” (a németben a *nicht* az ige után áll)."
+      },
+      {
+       "id": "n.1",
+       "es": "No juego.",
+       "lv": "Nem játszom."
+      },
+      {
+       "id": "n.2",
+       "es": "Pablo no pregunta.",
+       "lv": "Pablo nem kérdez."
+      },
+      {
+       "id": "n.3",
+       "es": "No viene.",
+       "lv": "Ő nem jön."
+      },
+      {
+       "id": "n.4",
+       "es": "No cantan.",
+       "lv": "Nem énekelnek."
+      },
+      {
+       "id": "n.5",
+       "lv": "A válaszban a *no* az egész kérdésre is felel, és az igét is tagadja, ezért gyakran kétszer áll *no*: *¿Juegas? No, no juego.* — Játszol? Nem, nem játszom."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Mondatok a 2. leckéből",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "es": "¿Juegas? No, no juego, trabajo.",
+       "lv": "Játszol? Nem, nem játszom, dolgozom."
+      },
+      {
+       "id": "t.2",
+       "es": "Pablo no pregunta, trabaja.",
+       "lv": "Pablo nem kérdez, hanem dolgozik."
+      },
+      {
+       "id": "t.3",
+       "es": "¿Trabajas? No, no trabajo, canto.",
+       "lv": "Dolgozol? Nem, nem dolgozom, énekelek."
+      },
+      {
+       "id": "t.4",
+       "es": "¿Qué hace Pablo? Juega.",
+       "lv": "Mit csinál Pablo? Játszik."
+      },
+      {
+       "id": "t.5",
+       "es": "¿Qué hace María? Canta.",
+       "lv": "Mit csinál María? Énekel."
+      },
+      {
+       "id": "t.6",
+       "es": "Pablo juega, pero María canta.",
+       "lv": "Pablo játszik, María viszont énekel."
+      },
+      {
+       "id": "t.7",
+       "es": "¿Cantáis? No, no cantamos, trabajamos.",
+       "lv": "Énekeltek? Nem, nem énekelünk, dolgozunk."
+      },
+      {
+       "id": "t.8",
+       "es": "¿Qué hacen Pablo y María? Preguntan. No responden.",
+       "lv": "Mit csinál Pablo és María? Kérdeznek. Nem válaszolnak."
+      },
+      {
+       "id": "t.9",
+       "es": "¿Quién trabaja? Nosotros trabajamos. Hacemos cuentas y dibujamos.",
+       "lv": "Ki dolgozik? Mi dolgozunk. Számolunk és rajzolunk."
+      },
+      {
+       "id": "t.10",
+       "es": "Vienen, preguntan, responden, trabajan, juegan, cantan, van.",
+       "lv": "Jönnek, kérdeznek, válaszolnak, dolgoznak, játszanak, énekelnek és mennek."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

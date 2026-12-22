@@ -1,0 +1,549 @@
+{
+ "id": "lesson14",
+ "title": "14. lecke",
+ "subtitle": "tener que, querer, gustar",
+ "intro": "Tizennegyedik lecke: tener que (kell, muszáj), querer (akarni) és gustar (tetszeni, ízleni).",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Szöveg / Olvasás",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo tengo que estudiar porque quiero avanzar.",
+       "lv": "Nekem tanulnom kell, mert előre akarok jutni."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú tienes que estudiar porque quieres avanzar.",
+       "lv": "Neked tanulnod kell, mert előre akarsz jutni."
+      },
+      {
+       "id": "d.3",
+       "es": "Él tiene que estudiar porque quiere avanzar.",
+       "lv": "Neki (férfi) tanulnia kell, mert előre akar jutni."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella tiene que estudiar porque quiere avanzar.",
+       "lv": "Neki (nő) tanulnia kell, mert előre akar jutni."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño tiene que estudiar porque quiere avanzar.",
+       "lv": "A gyermeknek tanulnia kell, mert előre akar jutni."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros tenemos que estudiar porque queremos avanzar.",
+       "lv": "Nekünk tanulnunk kell, mert előre akarunk jutni."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros tenéis que estudiar porque queréis avanzar.",
+       "lv": "Nektek tanulnotok kell, mert előre akartok jutni."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos tienen que estudiar porque quieren avanzar.",
+       "lv": "Nekik tanulniuk kell, mert előre akarnak jutni."
+      },
+      {
+       "id": "d.9",
+       "es": "Yo no quiero comer la sopa porque no me gusta.",
+       "lv": "Nem akarom megenni a levest, mert nem ízlik nekem."
+      },
+      {
+       "id": "d.10",
+       "es": "Tú no quieres comer la sopa porque no te gusta.",
+       "lv": "Nem akarod megenni a levest, mert nem ízlik neked."
+      },
+      {
+       "id": "d.11",
+       "es": "Él no quiere comer la sopa porque no le gusta.",
+       "lv": "Ő (férfi) nem akarja megenni a levest, mert nem ízlik neki."
+      },
+      {
+       "id": "d.12",
+       "es": "Ella no quiere comer la sopa porque no le gusta.",
+       "lv": "Ő (nő) nem akarja megenni a levest, mert nem ízlik neki."
+      },
+      {
+       "id": "d.13",
+       "es": "El niño no quiere comer la sopa porque no le gusta.",
+       "lv": "A gyermek nem akarja megenni a levest, mert nem ízlik neki."
+      },
+      {
+       "id": "d.14",
+       "es": "Nosotros no queremos comer la sopa porque no nos gusta.",
+       "lv": "Nem akarjuk megenni a levest, mert nem ízlik nekünk."
+      },
+      {
+       "id": "d.15",
+       "es": "Vosotros no queréis comer la sopa porque no os gusta.",
+       "lv": "Nem akarjátok megenni a levest, mert nem ízlik nektek."
+      },
+      {
+       "id": "d.16",
+       "es": "Ellos no quieren comer la sopa porque no les gusta.",
+       "lv": "Nem akarják megenni a levest, mert nem ízlik nekik."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Szavak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "tener que",
+       "lv": "kell, muszáj",
+       "ipa": "teNER ke"
+      },
+      {
+       "id": "v.2",
+       "es": "yo tengo que",
+       "lv": "nekem kell, meg kell tennem"
+      },
+      {
+       "id": "v.3",
+       "es": "tú tienes que",
+       "lv": "neked kell, meg kell tenned"
+      },
+      {
+       "id": "v.4",
+       "es": "él tiene que",
+       "lv": "neki (férfi) kell, meg kell tennie"
+      },
+      {
+       "id": "v.5",
+       "es": "ella tiene que",
+       "lv": "neki (nő) kell, meg kell tennie"
+      },
+      {
+       "id": "v.6",
+       "es": "nosotros tenemos que",
+       "lv": "nekünk kell, meg kell tennünk"
+      },
+      {
+       "id": "v.7",
+       "es": "vosotros tenéis que",
+       "lv": "nektek kell, meg kell tennetek"
+      },
+      {
+       "id": "v.8",
+       "es": "ellos tienen que",
+       "lv": "nekik kell, meg kell tenniük"
+      },
+      {
+       "id": "v.9",
+       "es": "estudiar",
+       "lv": "tanulni",
+       "ipa": "esztuDIÁR"
+      },
+      {
+       "id": "v.10",
+       "es": "avanzar",
+       "lv": "előre jutni, haladni",
+       "ipa": "ábánTHÁR"
+      },
+      {
+       "id": "v.11",
+       "es": "querer",
+       "lv": "akarni",
+       "ipa": "keRER"
+      },
+      {
+       "id": "v.12",
+       "es": "yo quiero",
+       "lv": "én akarok"
+      },
+      {
+       "id": "v.13",
+       "es": "tú quieres",
+       "lv": "te akarsz"
+      },
+      {
+       "id": "v.14",
+       "es": "él quiere",
+       "lv": "ő (férfi) akar"
+      },
+      {
+       "id": "v.15",
+       "es": "ella quiere",
+       "lv": "ő (nő) akar"
+      },
+      {
+       "id": "v.16",
+       "es": "nosotros queremos",
+       "lv": "mi akarunk"
+      },
+      {
+       "id": "v.17",
+       "es": "vosotros queréis",
+       "lv": "ti akartok"
+      },
+      {
+       "id": "v.18",
+       "es": "ellos quieren",
+       "lv": "ők akarnak"
+      },
+      {
+       "id": "v.19",
+       "es": "gustar",
+       "lv": "tetszeni, ízleni",
+       "ipa": "guszTÁR"
+      },
+      {
+       "id": "v.20",
+       "es": "me gusta",
+       "lv": "tetszik nekem, ízlik nekem",
+       "ipa": "me GUSZtá"
+      },
+      {
+       "id": "v.21",
+       "es": "no me gusta",
+       "lv": "nem tetszik nekem, nem ízlik nekem",
+       "ipa": "no me GUSZtá"
+      },
+      {
+       "id": "v.22",
+       "es": "la sopa",
+       "lv": "a leves",
+       "ipa": "lá SZOpá"
+      },
+      {
+       "id": "v.23",
+       "es": "comer",
+       "lv": "enni",
+       "ipa": "koMER"
+      },
+      {
+       "id": "v.24",
+       "es": "me",
+       "lv": "nekem",
+       "ipa": "me"
+      },
+      {
+       "id": "v.25",
+       "es": "te",
+       "lv": "neked",
+       "ipa": "te"
+      },
+      {
+       "id": "v.26",
+       "es": "le",
+       "lv": "neki",
+       "ipa": "le"
+      },
+      {
+       "id": "v.27",
+       "es": "nos",
+       "lv": "nekünk",
+       "ipa": "nosz"
+      },
+      {
+       "id": "v.28",
+       "es": "os",
+       "lv": "nektek",
+       "ipa": "osz"
+      },
+      {
+       "id": "v.29",
+       "es": "les",
+       "lv": "nekik",
+       "ipa": "lesz"
+      },
+      {
+       "id": "v.30",
+       "es": "porque",
+       "lv": "mert",
+       "ipa": "PORke"
+      },
+      {
+       "id": "v.31",
+       "es": "hoy",
+       "lv": "ma",
+       "ipa": "oj"
+      },
+      {
+       "id": "v.32",
+       "es": "comprar",
+       "lv": "venni, vásárolni",
+       "ipa": "komPRÁR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Nyelvtan",
+   "groups": [
+    {
+     "title": "*tener que* — kell, muszáj",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "A *tener que* + az ige alapalakja azt jelenti: „kell”, „muszáj”. A magyar „tanulnom kell”, „írnod kell” a spanyolban: *tengo que estudiar*, *tienes que escribir*."
+      },
+      {
+       "id": "g1.1",
+       "es": "yo tengo que estudiar",
+       "lv": "tanulnom kell"
+      },
+      {
+       "id": "g1.2",
+       "es": "tú tienes que estudiar",
+       "lv": "tanulnod kell"
+      },
+      {
+       "id": "g1.3",
+       "es": "él / ella tiene que estudiar",
+       "lv": "tanulnia kell"
+      },
+      {
+       "id": "g1.4",
+       "es": "nosotros tenemos que estudiar",
+       "lv": "tanulnunk kell"
+      },
+      {
+       "id": "g1.5",
+       "es": "vosotros tenéis que estudiar",
+       "lv": "tanulnotok kell"
+      },
+      {
+       "id": "g1.6",
+       "es": "ellos / ellas tienen que estudiar",
+       "lv": "tanulniuk kell"
+      }
+     ],
+     "id": "g-tq"
+    },
+    {
+     "title": "*querer* — akarni",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "A hangsúlyos szótagban e helyett ie áll, ugyanúgy, mint a *cerrar* igénél."
+      },
+      {
+       "id": "g2.1",
+       "es": "yo quiero",
+       "lv": "én akarok"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú quieres",
+       "lv": "te akarsz"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella quiere",
+       "lv": "ő akar"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros queremos",
+       "lv": "mi akarunk"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros queréis",
+       "lv": "ti akartok"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas quieren",
+       "lv": "ők akarnak"
+      }
+     ],
+     "id": "g-querer"
+    },
+    {
+     "title": "*gustar* — tetszeni, ízleni",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "A *gustar* igét ugyanúgy használjuk, mint a magyar „tetszik”, „ízlik” igét: akinek tetszik valami, az *me, te, le, nos, os, les* (nekem, neked, neki ...), ami pedig tetszik, az a mondat alanya."
+      },
+      {
+       "id": "g3.2",
+       "es": "Me gusta la sopa.",
+       "lv": "Ízlik nekem a leves."
+      },
+      {
+       "id": "g3.3",
+       "es": "No le gusta la sopa.",
+       "lv": "Nem ízlik neki a leves."
+      },
+      {
+       "id": "g3.4",
+       "es": "Nos gustan las flores.",
+       "lv": "Tetszenek nekünk a virágok."
+      },
+      {
+       "id": "g3.5",
+       "lv": "Ha az, ami tetszik, többes számban áll, akkor *gustan* a helyes alak."
+      }
+     ],
+     "id": "g-gustar"
+    },
+    {
+     "title": "Fontos",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "A magyarban a főnévi igenév személyragot kap: „tanulnom kell”, „írnod kell”, „jönnie kell”. A spanyolban az ilyen mondatokban a *tener que* szerkezetet ragozzuk."
+      },
+      {
+       "id": "g4.2",
+       "es": "Tengo que estudiar.",
+       "lv": "Tanulnom kell."
+      },
+      {
+       "id": "g4.3",
+       "es": "Tienes que escribir la carta.",
+       "lv": "Meg kell írnod a levelet."
+      },
+      {
+       "id": "g4.4",
+       "es": "Tiene que venir hoy.",
+       "lv": "Ma jönnie kell."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Kiejtés",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "A qu betűkapcsolatot k-nak ejtjük: *querer* (keRER), *quiero* (KJEro)."
+      },
+      {
+       "id": "i.2",
+       "lv": "A g betű a, o és u előtt úgy hangzik, mint a magyar g: *gusta* (GUSZtá)."
+      },
+      {
+       "id": "i.3",
+       "lv": "A z betűt Spanyolországban th-nak ejtik: *avanzar* (ábánTHÁR)."
+      },
+      {
+       "id": "i.4",
+       "lv": "A h betűt nem ejtjük ki, az oy pedig úgy hangzik, mint a magyar oj: *hoy* (oj)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Fordítsd le",
+   "intro": "Mondd spanyolul! A kártyán utána látható a válasz.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Ki akar szorgalmasan tanulni?",
+       "es": "¿Quién quiere estudiar con aplicación?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Az összes tanuló szorgalmasan akar tanulni.",
+       "es": "Todos los alumnos quieren estudiar con aplicación."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kinek kell ma jönnie?",
+       "es": "¿Quién tiene que venir hoy?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Nekem kell ma jönnöm.",
+       "es": "Tengo que venir hoy.",
+       "also": [
+        "Hoy tengo que venir."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Meg kell írnod a levelet.",
+       "es": "Tienes que escribir la carta."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Kinek kell szorgalmasan tanulnia?",
+       "es": "¿Quién tiene que estudiar con aplicación?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "A tanulóknak szorgalmasan kell tanulniuk.",
+       "es": "Los alumnos tienen que estudiar con aplicación."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Nem akarom megenni a levest, mert nem ízlik nekem.",
+       "es": "No quiero comer la sopa porque no me gusta."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Ki akarja megenni a levest?",
+       "es": "¿Quién quiere comer la sopa?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Isabel meg akarja enni a levest.",
+       "es": "Isabel quiere comer la sopa."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kinek kell elolvasnia a könyvet?",
+       "es": "¿Quién tiene que leer el libro?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "A fivérnek el kell olvasnia a könyvet.",
+       "es": "El hermano tiene que leer el libro."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Nem akarok énekelni.",
+       "es": "No quiero cantar."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Az apának asztalt kell vennie.",
+       "es": "El padre tiene que comprar una mesa."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

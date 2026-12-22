@@ -1,0 +1,470 @@
+{
+ "id": "pageArticles",
+ "title": "Névelők",
+ "subtitle": "el, la, los, las, un, una",
+ "intro": "A spanyolban külön hímnemű és nőnemű névelő van, a magyarban nincs ilyen különbség. Ezért a főneveket a legjobb a névelőjükkel együtt megtanulni.",
+ "sections": [
+  {
+   "key": "piemeri",
+   "title": "Példák a névelőkre",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a1.1",
+       "es": "la mesa",
+       "lv": "az asztal"
+      },
+      {
+       "id": "a1.2",
+       "es": "la puerta",
+       "lv": "az ajtó"
+      },
+      {
+       "id": "a1.3",
+       "es": "el cuchillo",
+       "lv": "a kés"
+      },
+      {
+       "id": "a1.4",
+       "es": "la niña",
+       "lv": "a lány"
+      }
+     ]
+    },
+    {
+     "title": "A névelők alakjai",
+     "items": [
+      {
+       "id": "a2.0",
+       "lv": "A spanyolban csak két nem van: hímnem és nőnem."
+      },
+      {
+       "id": "a2.1",
+       "es": "el libro — los libros",
+       "lv": "hímnem: könyv — könyvek"
+      },
+      {
+       "id": "a2.2",
+       "es": "la casa — las casas",
+       "lv": "nőnem: ház — házak"
+      },
+      {
+       "id": "a2.3",
+       "es": "un libro — unos libros",
+       "lv": "egy könyv — néhány könyv"
+      },
+      {
+       "id": "a2.4",
+       "es": "una casa — unas casas",
+       "lv": "egy ház — néhány ház"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "el",
+   "title": "Gyakran EL",
+   "intro": "EL áll gyakran a férfiakat jelölő szavak, a napok, a hónapok, a legtöbb évszak és bizonyos végződésű szavak előtt.",
+   "groups": [
+    {
+     "title": "Szabályok",
+     "items": [
+      {
+       "id": "b1.1",
+       "rule": "-o",
+       "es": "el libro, el perro",
+       "lv": "gyakran EL, de nem mindig"
+      },
+      {
+       "id": "b1.2",
+       "rule": "-or",
+       "es": "el color, el amor",
+       "lv": ""
+      },
+      {
+       "id": "b1.3",
+       "rule": "-aje",
+       "es": "el viaje, el mensaje",
+       "lv": ""
+      },
+      {
+       "id": "b1.4",
+       "rule": "férfiakat jelölő szavak",
+       "es": "el hombre, el padre",
+       "lv": ""
+      },
+      {
+       "id": "b1.5",
+       "rule": "férfiak foglalkozása",
+       "es": "el profesor, el médico",
+       "lv": ""
+      },
+      {
+       "id": "b1.6",
+       "rule": "autómárkák",
+       "es": "el BMW, el Mercedes",
+       "lv": "mert *el coche* — autó"
+      },
+      {
+       "id": "b1.7",
+       "rule": "napok",
+       "es": "el lunes, el martes",
+       "lv": ""
+      },
+      {
+       "id": "b1.8",
+       "rule": "hónapok",
+       "es": "(el) agosto, (el) diciembre",
+       "lv": "mondatban általában névelő nélkül: *en agosto* — augusztusban"
+      },
+      {
+       "id": "b1.9",
+       "rule": "évszakok",
+       "es": "el verano, el invierno",
+       "lv": "de *la primavera* — tavasz"
+      },
+      {
+       "id": "b1.10",
+       "rule": "színek főnévként",
+       "es": "el rojo, el azul",
+       "lv": "a piros szín, a kék szín"
+      }
+     ]
+    },
+    {
+     "title": "Példák",
+     "items": [
+      {
+       "id": "b2.1",
+       "es": "el hombre",
+       "lv": "a férfi"
+      },
+      {
+       "id": "b2.2",
+       "es": "el padre",
+       "lv": "az apa"
+      },
+      {
+       "id": "b2.3",
+       "es": "el lunes",
+       "lv": "a hétfő"
+      },
+      {
+       "id": "b2.4",
+       "es": "el verano",
+       "lv": "a nyár"
+      },
+      {
+       "id": "b2.5",
+       "es": "el profesor",
+       "lv": "a tanár"
+      },
+      {
+       "id": "b2.6",
+       "es": "el ordenador",
+       "lv": "a számítógép"
+      },
+      {
+       "id": "b2.7",
+       "es": "el libro",
+       "lv": "a könyv"
+      },
+      {
+       "id": "b2.8",
+       "es": "el viaje",
+       "lv": "az utazás"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "la",
+   "title": "Gyakran LA",
+   "intro": "LA áll gyakran a nőket jelölő szavak és az -a, -ción, -sión, -dad, -tad, -tud, -umbre végű szavak előtt.",
+   "groups": [
+    {
+     "title": "Szabályok",
+     "items": [
+      {
+       "id": "c1.1",
+       "rule": "-a",
+       "es": "la casa, la mesa",
+       "lv": "gyakran LA, de nem mindig"
+      },
+      {
+       "id": "c1.2",
+       "rule": "-ción",
+       "es": "la canción, la estación",
+       "lv": ""
+      },
+      {
+       "id": "c1.3",
+       "rule": "-sión",
+       "es": "la televisión",
+       "lv": ""
+      },
+      {
+       "id": "c1.4",
+       "rule": "-dad",
+       "es": "la ciudad, la universidad",
+       "lv": ""
+      },
+      {
+       "id": "c1.5",
+       "rule": "-tad",
+       "es": "la libertad",
+       "lv": ""
+      },
+      {
+       "id": "c1.6",
+       "rule": "-tud",
+       "es": "la juventud",
+       "lv": ""
+      },
+      {
+       "id": "c1.7",
+       "rule": "-umbre",
+       "es": "la costumbre",
+       "lv": ""
+      },
+      {
+       "id": "c1.8",
+       "rule": "nőket jelölő szavak",
+       "es": "la mujer, la madre",
+       "lv": ""
+      },
+      {
+       "id": "c1.9",
+       "rule": "nők foglalkozása",
+       "es": "la profesora, la médica",
+       "lv": ""
+      },
+      {
+       "id": "c1.10",
+       "rule": "motorkerékpár-márkák",
+       "es": "la Harley-Davidson, la Yamaha",
+       "lv": "mert *la moto* — motorkerékpár"
+      },
+      {
+       "id": "c1.11",
+       "rule": "betűk",
+       "es": "la a, la be",
+       "lv": "az a betű, a b betű"
+      }
+     ]
+    },
+    {
+     "title": "Példák",
+     "items": [
+      {
+       "id": "c2.1",
+       "es": "la mujer",
+       "lv": "a nő"
+      },
+      {
+       "id": "c2.2",
+       "es": "la madre",
+       "lv": "az anya"
+      },
+      {
+       "id": "c2.3",
+       "es": "la casa",
+       "lv": "a ház"
+      },
+      {
+       "id": "c2.4",
+       "es": "la canción",
+       "lv": "a dal"
+      },
+      {
+       "id": "c2.5",
+       "es": "la ciudad",
+       "lv": "a város"
+      },
+      {
+       "id": "c2.6",
+       "es": "la universidad",
+       "lv": "az egyetem"
+      },
+      {
+       "id": "c2.7",
+       "es": "la libertad",
+       "lv": "a szabadság"
+      },
+      {
+       "id": "c2.8",
+       "es": "la televisión",
+       "lv": "a televízió"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "dsk",
+   "title": "Többes számban LOS és LAS",
+   "intro": "Többes számban az *el* alakja *los*, a *la* alakja *las*. Ha egy csoportban férfiak és nők is vannak, *los* a névelő.",
+   "groups": [
+    {
+     "title": "Szabályok",
+     "items": [
+      {
+       "id": "d1.1",
+       "rule": "magánhangzó + s",
+       "es": "la mesa → las mesas",
+       "lv": "asztal → asztalok"
+      },
+      {
+       "id": "d1.2",
+       "rule": "mássalhangzó + es",
+       "es": "el color → los colores",
+       "lv": "szín → színek"
+      },
+      {
+       "id": "d1.3",
+       "rule": "a z c-re változik",
+       "es": "el lápiz → los lápices",
+       "lv": "a ceruza → a ceruzák"
+      },
+      {
+       "id": "d1.4",
+       "rule": "-ción: az ékezet eltűnik",
+       "es": "la canción → las canciones",
+       "lv": "dal → dalok"
+      },
+      {
+       "id": "d1.5",
+       "rule": "nem változik",
+       "es": "el lunes → los lunes",
+       "lv": "hétfő → hétfők"
+      }
+     ]
+    },
+    {
+     "title": "Példák",
+     "items": [
+      {
+       "id": "d2.1",
+       "es": "los padres",
+       "lv": "a szülők (apa és anya)"
+      },
+      {
+       "id": "d2.2",
+       "es": "los niños",
+       "lv": "a gyermekek (fiúk és lányok együtt is)"
+      },
+      {
+       "id": "d2.3",
+       "es": "las niñas",
+       "lv": "a lányok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "agua",
+   "title": "Miért *el agua*?",
+   "intro": "Az *agua* (víz) szó nőnemű. Ha egy ilyen szó hangsúlyos a vagy ha szótaggal kezdődik, egyes számban közvetlenül előtte *la* helyett *el*, *una* helyett pedig általában *un* áll. A melléknév nőnemben marad.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e1.1",
+       "es": "el agua fría — las aguas",
+       "lv": "a hideg víz — a vizek"
+      },
+      {
+       "id": "e1.2",
+       "es": "el águila — un águila — las águilas",
+       "lv": "a sas — egy sas — a sasok"
+      },
+      {
+       "id": "e1.3",
+       "es": "el hambre",
+       "lv": "az éhség"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "iznemumi",
+   "title": "Fontos kivételek / névelővel együtt tanulandók",
+   "intro": "Néhány szónál a névelőt nem lehet biztosan megállapítani a végződésből. Ezeket a legjobb a névelőjükkel együtt megtanulni.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "f1.1",
+       "es": "el día",
+       "lv": "a nap"
+      },
+      {
+       "id": "f1.2",
+       "es": "el problema",
+       "lv": "a probléma"
+      },
+      {
+       "id": "f1.3",
+       "es": "el mapa",
+       "lv": "a térkép"
+      },
+      {
+       "id": "f1.4",
+       "es": "el idioma",
+       "lv": "a nyelv"
+      },
+      {
+       "id": "f1.5",
+       "es": "el sofá",
+       "lv": "a kanapé"
+      },
+      {
+       "id": "f1.6",
+       "es": "la mano",
+       "lv": "a kéz"
+      },
+      {
+       "id": "f1.7",
+       "es": "la foto",
+       "lv": "a fénykép"
+      },
+      {
+       "id": "f1.8",
+       "es": "la flor",
+       "lv": "a virág"
+      },
+      {
+       "id": "f1.9",
+       "es": "la noche",
+       "lv": "az éjszaka"
+      },
+      {
+       "id": "f1.10",
+       "es": "la leche",
+       "lv": "a tej"
+      },
+      {
+       "id": "f1.11",
+       "es": "el coche",
+       "lv": "az autó"
+      },
+      {
+       "id": "f1.12",
+       "es": "la sartén",
+       "lv": "a serpenyő"
+      },
+      {
+       "id": "f1.13",
+       "lv": "A végződések és a szócsoportok segítenek kitalálni a névelőt, de nem adnak 100 %-ig biztos szabályt. Ha nem vagy biztos benne, tanuld meg a szót a névelőjével együtt."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

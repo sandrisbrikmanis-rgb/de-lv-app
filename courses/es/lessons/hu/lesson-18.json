@@ -1,0 +1,796 @@
+{
+ "id": "lesson18",
+ "title": "18. lecke",
+ "subtitle": "¿adónde? / ¿dónde?, a / en / sobre",
+ "intro": "Tizennyolcadik lecke: ¿adónde? (hová?) és ¿dónde? (hol?), az a, en, sobre és junto a elöljárószó.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Szöveg / Olvasás",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Adónde vas?",
+       "lv": "Hová mész?"
+      },
+      {
+       "id": "d.2",
+       "es": "Voy a la mesa.",
+       "lv": "Az asztalhoz megyek."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Dónde estás?",
+       "lv": "Hol állsz?"
+      },
+      {
+       "id": "d.4",
+       "es": "Estoy de pie junto a la mesa.",
+       "lv": "Az asztalnál állok."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Qué llevas?",
+       "lv": "Mit viszel?"
+      },
+      {
+       "id": "d.6",
+       "es": "Llevo una cesta con manzanas.",
+       "lv": "Egy kosár almát viszek."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Dónde pones la cesta?",
+       "lv": "Hová teszed a kosarat?"
+      },
+      {
+       "id": "d.8",
+       "es": "Pongo la cesta en el banco.",
+       "lv": "A kosarat a padra állítom."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Dónde está la cesta?",
+       "lv": "Hol áll a kosár?"
+      },
+      {
+       "id": "d.10",
+       "es": "La cesta está en el banco.",
+       "lv": "A kosár a padon áll."
+      },
+      {
+       "id": "d.11",
+       "es": "En el suelo hay una cesta pequeña.",
+       "lv": "A padlón egy kosárka áll."
+      },
+      {
+       "id": "d.12",
+       "es": "¿Dónde pones diez manzanas?",
+       "lv": "Hová teszel tíz almát?"
+      },
+      {
+       "id": "d.13",
+       "es": "Pongo diez manzanas en la cesta pequeña.",
+       "lv": "Tíz almát teszek a kosárkába."
+      },
+      {
+       "id": "d.14",
+       "es": "¿Dónde están las manzanas?",
+       "lv": "Hol vannak az almák?"
+      },
+      {
+       "id": "d.15",
+       "es": "Las manzanas están en la cesta pequeña.",
+       "lv": "Az almák a kosárkában vannak."
+      },
+      {
+       "id": "d.16",
+       "es": "En el suelo hay un cubo con agua.",
+       "lv": "A padlón egy vödör víz áll."
+      },
+      {
+       "id": "d.17",
+       "es": "¡Echa el agua en la jarra!",
+       "lv": "Öntsd a vizet a korsóba!"
+      },
+      {
+       "id": "d.18",
+       "es": "¿Dónde echas el agua?",
+       "lv": "Hová öntöd a vizet?"
+      },
+      {
+       "id": "d.19",
+       "es": "Echo el agua en la jarra.",
+       "lv": "A vizet a korsóba öntöm."
+      },
+      {
+       "id": "d.20",
+       "es": "¿Dónde está el agua ahora?",
+       "lv": "Hol van most a víz?"
+      },
+      {
+       "id": "d.21",
+       "es": "El agua está ahora en la jarra.",
+       "lv": "A víz most a korsóban van."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Szavak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "¿adónde?",
+       "lv": "hová?",
+       "ipa": "áDONde"
+      },
+      {
+       "id": "v.2",
+       "es": "¿dónde?",
+       "lv": "hol?",
+       "ipa": "DONde"
+      },
+      {
+       "id": "v.3",
+       "es": "llevar",
+       "lv": "vinni",
+       "ipa": "jeBÁR"
+      },
+      {
+       "id": "v.4",
+       "es": "yo llevo",
+       "lv": "én viszek",
+       "ipa": "jo JEbo"
+      },
+      {
+       "id": "v.5",
+       "es": "tú llevas",
+       "lv": "te viszel",
+       "ipa": "tu JEbász"
+      },
+      {
+       "id": "v.6",
+       "es": "él / ella lleva",
+       "lv": "ő visz",
+       "ipa": "el / Ejá JEbá"
+      },
+      {
+       "id": "v.7",
+       "es": "la cesta",
+       "lv": "a kosár",
+       "ipa": "lá THESZtá"
+      },
+      {
+       "id": "v.8",
+       "es": "las cestas",
+       "lv": "a kosarak",
+       "ipa": "lász THESZtász"
+      },
+      {
+       "id": "v.9",
+       "es": "la cesta pequeña",
+       "lv": "a kosárka",
+       "ipa": "lá THESZtá peKEnyá"
+      },
+      {
+       "id": "v.10",
+       "es": "poner",
+       "lv": "letenni, betenni",
+       "ipa": "poNER"
+      },
+      {
+       "id": "v.11",
+       "es": "yo pongo",
+       "lv": "én leteszek",
+       "ipa": "jo PONgo"
+      },
+      {
+       "id": "v.12",
+       "es": "meter",
+       "lv": "betenni, bedugni",
+       "ipa": "meTER"
+      },
+      {
+       "id": "v.13",
+       "es": "el agua",
+       "lv": "a víz",
+       "ipa": "el Águá"
+      },
+      {
+       "id": "v.14",
+       "es": "echar",
+       "lv": "önteni",
+       "ipa": "eCSÁR"
+      },
+      {
+       "id": "v.15",
+       "es": "la jarra",
+       "lv": "a korsó",
+       "ipa": "lá HÁrrá"
+      },
+      {
+       "id": "v.16",
+       "es": "las jarras",
+       "lv": "a korsók",
+       "ipa": "lász HÁrrász"
+      },
+      {
+       "id": "v.17",
+       "es": "ahora",
+       "lv": "most",
+       "ipa": "áOrá"
+      },
+      {
+       "id": "v.18",
+       "es": "junto a",
+       "lv": "mellett, -nál, -nél",
+       "ipa": "HUNto á"
+      },
+      {
+       "id": "v.19",
+       "es": "en",
+       "lv": "-ban, -ben; -on, -en, -ön",
+       "ipa": "en"
+      },
+      {
+       "id": "v.20",
+       "es": "sobre",
+       "lv": "-on, -en, -ön (valaminek a tetején)",
+       "ipa": "SZObre"
+      },
+      {
+       "id": "v.21",
+       "es": "a",
+       "lv": "-ba, -be; -ra, -re; -hoz, -hez, -höz (irány)",
+       "ipa": "á"
+      },
+      {
+       "id": "v.22",
+       "es": "la mesa",
+       "lv": "az asztal",
+       "ipa": "lá MEszá"
+      },
+      {
+       "id": "v.23",
+       "es": "el banco",
+       "lv": "a pad",
+       "ipa": "el BÁNko"
+      },
+      {
+       "id": "v.24",
+       "es": "el suelo",
+       "lv": "a padló",
+       "ipa": "el SZUElo"
+      },
+      {
+       "id": "v.25",
+       "es": "el cubo",
+       "lv": "a vödör",
+       "ipa": "el KUbo"
+      },
+      {
+       "id": "v.26",
+       "es": "la mochila",
+       "lv": "az iskolatáska",
+       "ipa": "lá moCSIlá"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Nyelvtan",
+   "groups": [
+    {
+     "title": "*¿adónde?* és *¿dónde?*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "A spanyolban a főnév nem kap ragot. Azt, hogy hová megyünk és hol vagyunk, az elöljárószó mutatja: irány esetén *a*, hely esetén *en*."
+      }
+     ],
+     "id": "g-ad"
+    },
+    {
+     "title": "Hová? — *¿adónde?* → *a*",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Ha a cselekvés irányt jelöl (menni, jönni, futni valahová), a kérdés *¿adónde?*, és *a* áll a főnév előtt (*a* + *el* = *al*)."
+      },
+      {
+       "id": "g2.1",
+       "es": "Voy a la mesa.",
+       "lv": "Az asztalhoz megyek."
+      },
+      {
+       "id": "g2.2",
+       "es": "Los niños van al bosque.",
+       "lv": "A gyermekek az erdőbe mennek."
+      },
+      {
+       "id": "g2.3",
+       "es": "La granjera va a la cocina.",
+       "lv": "A gazdasszony a konyhába megy."
+      }
+     ],
+     "id": "g-a"
+    },
+    {
+     "title": "Hol? — *¿dónde?* → *en*",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Ha a cselekvés helyet jelöl, a kérdés *¿dónde?*, és *en* áll a főnév előtt. Az *en* a magyar „-ban, -ben” és „-on, -en, -ön” ragnak is megfelel."
+      },
+      {
+       "id": "g3.1",
+       "es": "La cesta está en el banco.",
+       "lv": "A kosár a padon áll."
+      },
+      {
+       "id": "g3.2",
+       "es": "Las manzanas están en la cesta pequeña.",
+       "lv": "Az almák a kosárkában vannak."
+      },
+      {
+       "id": "g3.3",
+       "es": "El agua está en la jarra.",
+       "lv": "A víz a korsóban van."
+      }
+     ],
+     "id": "g-en"
+    },
+    {
+     "title": "Letenni, betenni, beleönteni — szintén *en*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "A *poner* (letenni), a *meter* (betenni) és az *echar* (beleönteni) után a spanyolban *en* áll, és a kérdés *¿dónde?*, bár a magyarban azt kérdezzük: „hová?”."
+      },
+      {
+       "id": "g4.2",
+       "es": "Pongo la cesta en el banco.",
+       "lv": "A kosarat a padra állítom."
+      },
+      {
+       "id": "g4.3",
+       "es": "Echo el agua en la jarra.",
+       "lv": "A vizet a korsóba öntöm."
+      },
+      {
+       "id": "g4.4",
+       "es": "Meto los cuadernos en la mochila.",
+       "lv": "A füzeteket a táskába teszem."
+      }
+     ],
+     "id": "g-poner"
+    },
+    {
+     "title": "*junto a* és *sobre*",
+     "items": [
+      {
+       "id": "g5.1",
+       "es": "junto a la mesa",
+       "lv": "az asztal mellett, az asztalnál"
+      },
+      {
+       "id": "g5.2",
+       "es": "junto al árbol",
+       "lv": "a fa mellett, a fánál"
+      },
+      {
+       "id": "g5.3",
+       "es": "sobre el armario",
+       "lv": "a szekrényen, a szekrény tetején"
+      },
+      {
+       "id": "g5.4",
+       "lv": "A *sobre* akkor használatos, ha világosan meg kell mondani, hogy valami a tárgy tetején van: az *en el armario* azt is jelentheti: „a szekrényben”."
+      }
+     ],
+     "id": "g-junto"
+    },
+    {
+     "title": "Igék az *¿adónde?* kérdéssel",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "Ezek az igék gyakran irányt jelölnek: utánuk *a* áll."
+      },
+      {
+       "id": "g6.1",
+       "es": "ir",
+       "lv": "menni"
+      },
+      {
+       "id": "g6.2",
+       "es": "venir",
+       "lv": "jönni"
+      },
+      {
+       "id": "g6.3",
+       "es": "correr",
+       "lv": "futni"
+      },
+      {
+       "id": "g6.4",
+       "es": "volar",
+       "lv": "repülni"
+      },
+      {
+       "id": "g6.5",
+       "es": "saltar",
+       "lv": "ugrani"
+      },
+      {
+       "id": "g6.6",
+       "es": "subir",
+       "lv": "felmenni, felmászni"
+      }
+     ],
+     "id": "g-virz"
+    },
+    {
+     "title": "Igék a *¿dónde?* kérdéssel",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Ezek az igék gyakran helyet jelölnek: utánuk *en* áll."
+      },
+      {
+       "id": "g7.1",
+       "es": "estar",
+       "lv": "lenni, valahol lenni"
+      },
+      {
+       "id": "g7.2",
+       "es": "trabajar",
+       "lv": "dolgozni"
+      },
+      {
+       "id": "g7.3",
+       "es": "vivir",
+       "lv": "élni"
+      },
+      {
+       "id": "g7.4",
+       "es": "estar sentado",
+       "lv": "ülni"
+      },
+      {
+       "id": "g7.5",
+       "es": "jugar",
+       "lv": "játszani"
+      },
+      {
+       "id": "g7.6",
+       "es": "buscar",
+       "lv": "keresni"
+      }
+     ],
+     "id": "g-vieta"
+    },
+    {
+     "title": "*el agua*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Az *agua* nőnemű szó, de egyes számban *el* áll előtte, mert hangsúlyos a-val kezdődik (lásd a „Névelők” oldalt). Többes számban: *las aguas*."
+      }
+     ],
+     "id": "g-agua"
+    },
+    {
+     "title": "Anyagnevek",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Az anyagnevek általában névelő nélkül állnak."
+      },
+      {
+       "id": "g9.2",
+       "es": "Bebo leche.",
+       "lv": "Tejet iszom."
+      },
+      {
+       "id": "g9.3",
+       "es": "En el cubo hay agua.",
+       "lv": "A vödörben víz van."
+      },
+      {
+       "id": "g9.4",
+       "lv": "Ha egy meghatározott mennyiségről beszélünk, kitesszük a névelőt."
+      },
+      {
+       "id": "g9.5",
+       "es": "Echo el agua en la jarra.",
+       "lv": "A vizet a korsóba öntöm."
+      }
+     ],
+     "id": "g-viela"
+    },
+    {
+     "title": "*en* + hely magyarul",
+     "items": [
+      {
+       "id": "g10.1",
+       "lv": "Az *en* + hely szerkezetnek a magyarban többnyire a -ban, -ben vagy az -on, -en, -ön rag felel meg."
+      },
+      {
+       "id": "g10.2",
+       "es": "en el cubo",
+       "lv": "a vödörben"
+      },
+      {
+       "id": "g10.3",
+       "es": "en la habitación",
+       "lv": "a szobában"
+      }
+     ],
+     "id": "g-lok"
+    },
+    {
+     "title": "*poner* és *llevar*",
+     "items": [
+      {
+       "id": "g11.0",
+       "lv": "A *poner* ige „én” alakja *pongo*, a többi alak szabályos. A *llevar* ragozása olyan, mint a *cantar* igéé."
+      },
+      {
+       "id": "g11.1",
+       "es": "yo pongo",
+       "lv": "én leteszek"
+      },
+      {
+       "id": "g11.2",
+       "es": "tú pones",
+       "lv": "te leteszel"
+      },
+      {
+       "id": "g11.3",
+       "es": "él / ella pone",
+       "lv": "ő letesz"
+      },
+      {
+       "id": "g11.4",
+       "es": "nosotros ponemos",
+       "lv": "mi leteszünk"
+      },
+      {
+       "id": "g11.5",
+       "es": "vosotros ponéis",
+       "lv": "ti letesztek"
+      },
+      {
+       "id": "g11.6",
+       "es": "ellos / ellas ponen",
+       "lv": "ők letesznek"
+      }
+     ],
+     "id": "g-pongo"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Kiejtés",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Az *¿adónde?* szóban a DON szótag hangsúlyos: áDONde."
+      },
+      {
+       "id": "i.2",
+       "lv": "Az ll betűkapcsolatot j-nek ejtjük: *llevar* (jeBÁR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "A ch betűkapcsolat úgy hangzik, mint a magyar cs: *echar* (eCSÁR), *mochila* (moCSIlá)."
+      },
+      {
+       "id": "i.4",
+       "lv": "A j betűt h-nak ejtjük: *jarra* (HÁrrá), *junto* (HUNto)."
+      },
+      {
+       "id": "i.5",
+       "lv": "A h betűt nem ejtjük ki: *ahora* (áOrá)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Gyakorlat",
+   "intro": "Hová? — *a* (*al*), hol? — *en*. Válaszolj a kérdésre.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "¿Adónde va la niña? (el bosque, el jardín, el prado, el patio) → La niña va al bosque, al jardín, al prado, al patio.",
+       "lv": "kérdés → válasz"
+      },
+      {
+       "id": "u.2",
+       "es": "¿Dónde juega? (el bosque, el jardín, el prado, el patio) → Juega en el bosque, en el jardín, en el prado, en el patio.",
+       "lv": "kérdés → válasz"
+      },
+      {
+       "id": "u.3",
+       "es": "¿Adónde va la granjera? (la cocina, la habitación, la sala, el sótano) → La granjera va a la cocina, a la habitación, a la sala, al sótano.",
+       "lv": "kérdés → válasz"
+      },
+      {
+       "id": "u.4",
+       "es": "¿Dónde trabaja? (la cocina, la habitación, la sala, el sótano) → Trabaja en la cocina, en la habitación, en la sala, en el sótano.",
+       "lv": "kérdés → válasz"
+      },
+      {
+       "id": "u.5",
+       "es": "¿Dónde pones el plato? (el banco, la silla, la mesa, el alféizar) → Pongo el plato en el banco, en la silla, en la mesa, en el alféizar.",
+       "lv": "kérdés → válasz"
+      },
+      {
+       "id": "u.6",
+       "es": "¿Dónde está el plato? (el banco, la silla, la mesa, el alféizar) → El plato está en el banco, en la silla, en la mesa, en el alféizar.",
+       "lv": "kérdés → válasz"
+      },
+      {
+       "id": "u.7",
+       "es": "¿Adónde va el hombre? (esta ventana, aquella mesa, la pared, el árbol) → El hombre va a esta ventana, a aquella mesa, a la pared, al árbol.",
+       "lv": "kérdés → válasz"
+      },
+      {
+       "id": "u.8",
+       "es": "¿Dónde está el hombre? (esta ventana, aquella mesa, la pared, el árbol) → El hombre está junto a esta ventana, junto a aquella mesa, junto a la pared, junto al árbol.",
+       "lv": "kérdés → válasz"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Fordítsd le",
+   "intro": "Mondd spanyolul! A kártyán utána látható a válasz.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Hová jön a takarító?",
+       "es": "¿Adónde viene el conserje?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "A szobába jön.",
+       "es": "Viene a la habitación."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Hol dolgozik?",
+       "es": "¿Dónde trabaja?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "A szobában dolgozik.",
+       "es": "Trabaja en la habitación."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "A férfi az ablakhoz állítja a padot.",
+       "es": "El hombre pone el banco junto a la ventana."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "A pad az ablaknál áll.",
+       "es": "El banco está junto a la ventana."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "A gyermekek az erdőbe mennek.",
+       "es": "Los niños van al bosque."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Bogyót szednek az erdőben.",
+       "es": "Recogen bayas en el bosque.",
+       "also": [
+        "En el bosque recogen bayas."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Az erdőben sok bogyót találnak.",
+       "es": "Encuentran muchas bayas en el bosque.",
+       "also": [
+        "En el bosque encuentran muchas bayas."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Az anya a szekrényre állítja a kosarat.",
+       "es": "La madre pone la cesta sobre el armario."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "A kosár a szekrényen áll.",
+       "es": "La cesta está sobre el armario."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "A tanuló a táskába teszi a füzeteket.",
+       "es": "El alumno mete los cuadernos en la mochila."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Hol vannak a füzetek?",
+       "es": "¿Dónde están los cuadernos?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "A füzetek most a táskában vannak.",
+       "es": "Los cuadernos están ahora en la mochila.",
+       "also": [
+        "Ahora los cuadernos están en la mochila."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Hová megy a tanár?",
+       "es": "¿Adónde va el profesor?"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Az osztályba megy.",
+       "es": "Va al aula.",
+       "also": [
+        "Va a clase."
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Hol ül a tanár?",
+       "es": "¿Dónde está sentado el profesor?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "A tanár az osztályban ül.",
+       "es": "El profesor está sentado en el aula."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

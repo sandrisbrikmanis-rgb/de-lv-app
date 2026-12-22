@@ -1,0 +1,695 @@
+{
+ "id": "lesson10",
+ "title": "10. lecke",
+ "subtitle": "ser és estar, poder, egészség, életkor és foglalkozások",
+ "intro": "Tizedik lecke: ser és estar, poder, felszólító alakok, egészség, életkor és foglalkozások.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Párbeszédek / mondatok",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo estoy sano.",
+       "lv": "Én egészséges vagyok."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú estás sano.",
+       "lv": "Te egészséges vagy."
+      },
+      {
+       "id": "d.3",
+       "es": "Él está sano.",
+       "lv": "Ő (férfi) egészséges."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella está sana.",
+       "lv": "Ő (nő) egészséges."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño está sano.",
+       "lv": "A gyermek egészséges."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros estamos sanos.",
+       "lv": "Mi egészségesek vagyunk."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros estáis sanos.",
+       "lv": "Ti egészségesek vagytok."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos están sanos.",
+       "lv": "Ők egészségesek."
+      },
+      {
+       "id": "d.9",
+       "es": "Yo puedo trabajar.",
+       "lv": "Én tudok dolgozni."
+      },
+      {
+       "id": "d.10",
+       "es": "Tú puedes trabajar.",
+       "lv": "Te tudsz dolgozni."
+      },
+      {
+       "id": "d.11",
+       "es": "Él puede trabajar.",
+       "lv": "Ő (férfi) tud dolgozni."
+      },
+      {
+       "id": "d.12",
+       "es": "Ella puede trabajar.",
+       "lv": "Ő (nő) tud dolgozni."
+      },
+      {
+       "id": "d.13",
+       "es": "El niño puede trabajar.",
+       "lv": "A gyermek tud dolgozni."
+      },
+      {
+       "id": "d.14",
+       "es": "Nosotros podemos trabajar.",
+       "lv": "Mi tudunk dolgozni."
+      },
+      {
+       "id": "d.15",
+       "es": "Vosotros podéis trabajar.",
+       "lv": "Ti tudtok dolgozni."
+      },
+      {
+       "id": "d.16",
+       "es": "Ellos pueden trabajar.",
+       "lv": "Ők tudnak dolgozni."
+      },
+      {
+       "id": "d.17",
+       "es": "Óscar, ¡que estés sano!",
+       "lv": "Óscar, légy egészséges!"
+      },
+      {
+       "id": "d.18",
+       "es": "Óscar y Pedro, ¡que estéis sanos!",
+       "lv": "Óscar és Pedro, legyetek egészségesek!"
+      },
+      {
+       "id": "d.19",
+       "es": "Señora García, ¡que esté sana!",
+       "lv": "García asszony, legyen egészséges!"
+      },
+      {
+       "id": "d.20",
+       "es": "Soy un niño.",
+       "lv": "Fiú vagyok."
+      },
+      {
+       "id": "d.21",
+       "es": "Eres una niña.",
+       "lv": "Lány vagy."
+      },
+      {
+       "id": "d.22",
+       "es": "Él es alumno.",
+       "lv": "Ő tanuló."
+      },
+      {
+       "id": "d.23",
+       "es": "Ella es alumna.",
+       "lv": "Ő tanulólány."
+      },
+      {
+       "id": "d.24",
+       "es": "¿Qué es el profesor? El profesor es un hombre.",
+       "lv": "Mi a tanár? A tanár férfi."
+      },
+      {
+       "id": "d.25",
+       "es": "¿Quién es un hombre? El profesor es un hombre.",
+       "lv": "Ki férfi? A tanár férfi."
+      },
+      {
+       "id": "d.26",
+       "es": "¿Qué es la profesora? La profesora es una mujer.",
+       "lv": "Mi a tanárnő? A tanárnő nő."
+      },
+      {
+       "id": "d.27",
+       "es": "¿Quién es una mujer? La profesora es una mujer.",
+       "lv": "Ki nő? A tanárnő nő."
+      },
+      {
+       "id": "d.28",
+       "es": "¿Quién está sano? Yo estoy sano. Nosotros estamos sanos.",
+       "lv": "Ki egészséges? Én egészséges vagyok. Mi egészségesek vagyunk."
+      },
+      {
+       "id": "d.29",
+       "es": "¿Está sano el abuelo? No, el abuelo está enfermo. No puede trabajar.",
+       "lv": "Egészséges a nagyapa? Nem, a nagyapa beteg. Nem tud dolgozni."
+      },
+      {
+       "id": "d.30",
+       "es": "La abuela está sana. Puede trabajar.",
+       "lv": "A nagymama egészséges. Tud dolgozni."
+      },
+      {
+       "id": "d.31",
+       "es": "Luis y Pedro, ¿estáis sanos? Sí, estamos sanos. Podemos estudiar con aplicación.",
+       "lv": "Luis és Pedro, egészségesek vagytok? Igen, egészségesek vagyunk. Szorgalmasan tudunk tanulni."
+      },
+      {
+       "id": "d.32",
+       "es": "Todos los niños están sanos. Pueden estudiar con aplicación.",
+       "lv": "Minden gyermek egészséges. Szorgalmasan tudnak tanulni."
+      },
+      {
+       "id": "d.33",
+       "es": "Adrián, ¿cuántos años tienes? Tengo diez años.",
+       "lv": "Adrián, hány éves vagy? Tízéves vagyok."
+      },
+      {
+       "id": "d.34",
+       "es": "¿Cuántos años tiene Ana? Ana tiene ocho años.",
+       "lv": "Hány éves Ana? Ana nyolcéves."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Szavak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "sano",
+       "lv": "egészséges",
+       "ipa": "SZÁno"
+      },
+      {
+       "id": "v.2",
+       "es": "estoy sano",
+       "lv": "egészséges vagyok",
+       "ipa": "eszTOJ SZÁno"
+      },
+      {
+       "id": "v.3",
+       "es": "estás",
+       "lv": "te vagy",
+       "ipa": "eszTÁSZ"
+      },
+      {
+       "id": "v.4",
+       "es": "estamos",
+       "lv": "mi vagyunk",
+       "ipa": "eszTÁmosz"
+      },
+      {
+       "id": "v.5",
+       "es": "estáis",
+       "lv": "ti vagytok",
+       "ipa": "eszTÁJSZ"
+      },
+      {
+       "id": "v.6",
+       "es": "poder",
+       "lv": "tudni, képesnek lenni",
+       "ipa": "poDER"
+      },
+      {
+       "id": "v.7",
+       "es": "puedo",
+       "lv": "én tudok",
+       "ipa": "PUEdo"
+      },
+      {
+       "id": "v.8",
+       "es": "puedes",
+       "lv": "te tudsz",
+       "ipa": "PUEdesz"
+      },
+      {
+       "id": "v.9",
+       "es": "puede",
+       "lv": "ő tud",
+       "ipa": "PUEde"
+      },
+      {
+       "id": "v.10",
+       "es": "podemos",
+       "lv": "mi tudunk",
+       "ipa": "poDEmosz"
+      },
+      {
+       "id": "v.11",
+       "es": "podéis",
+       "lv": "ti tudtok",
+       "ipa": "poDEJSZ"
+      },
+      {
+       "id": "v.12",
+       "es": "pueden",
+       "lv": "ők tudnak",
+       "ipa": "PUEden"
+      },
+      {
+       "id": "v.13",
+       "es": "¡que estés sano!",
+       "lv": "légy egészséges!",
+       "ipa": "ke eszTESZ SZÁno"
+      },
+      {
+       "id": "v.14",
+       "es": "¡que estéis sanos!",
+       "lv": "legyetek egészségesek!",
+       "ipa": "ke eszTEJSZ SZÁnosz"
+      },
+      {
+       "id": "v.15",
+       "es": "¡que esté sano!",
+       "lv": "legyen egészséges! (udvariasan)",
+       "ipa": "ke eszTE SZÁno"
+      },
+      {
+       "id": "v.16",
+       "es": "el niño",
+       "lv": "a fiú; a gyermek",
+       "ipa": "el NInyo"
+      },
+      {
+       "id": "v.17",
+       "es": "el hombre",
+       "lv": "a férj, a férfi",
+       "ipa": "el OMbre"
+      },
+      {
+       "id": "v.18",
+       "es": "la mujer",
+       "lv": "a feleség, a nő",
+       "ipa": "lá muHER"
+      },
+      {
+       "id": "v.19",
+       "es": "el abuelo",
+       "lv": "a nagyapa",
+       "ipa": "el áBUElo"
+      },
+      {
+       "id": "v.20",
+       "es": "la abuela",
+       "lv": "a nagymama",
+       "ipa": "lá áBUElá"
+      },
+      {
+       "id": "v.21",
+       "es": "enfermo",
+       "lv": "beteg",
+       "ipa": "enFERmo"
+      },
+      {
+       "id": "v.22",
+       "es": "aplicado",
+       "lv": "szorgalmas",
+       "ipa": "ápliKÁdo"
+      },
+      {
+       "id": "v.23",
+       "es": "con aplicación",
+       "lv": "szorgalmasan",
+       "ipa": "kon áplikáTHJON"
+      },
+      {
+       "id": "v.24",
+       "es": "estudiar",
+       "lv": "tanulni",
+       "ipa": "esztuDIÁR"
+      },
+      {
+       "id": "v.25",
+       "es": "viejo",
+       "lv": "öreg, idős",
+       "ipa": "BJEho"
+      },
+      {
+       "id": "v.26",
+       "es": "el año",
+       "lv": "az év",
+       "ipa": "el Ányo"
+      },
+      {
+       "id": "v.27",
+       "es": "los años",
+       "lv": "az évek",
+       "ipa": "losz Ányosz"
+      },
+      {
+       "id": "v.28",
+       "es": "¿cuántos años tienes?",
+       "lv": "hány éves vagy?",
+       "ipa": "KUÁNtosz Ányosz TIEnesz"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Kiejtés",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "A spanyol o mindig rövid és tiszta, mint a magyar „bolt” vagy „toll” szóban, hangsúlytalanul is: *poder* (poDER), *todo* (TOdo)."
+      },
+      {
+       "id": "i.2",
+       "lv": "A spanyolban nincsenek hosszú magánhangzók: minden magánhangzó rövid, a hangsúlyos szótagban is. Az á-t tehát ne nyújtsd: *sano* (SZÁno), *año* (Ányo)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Az e mindig közepes hang, a magyar e és é között van, és rövid: *enfermo* (enFERmo), *mujer* (muHER)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Az ue kettőshangzót egy szótagban ejtjük: *puedo* (PUEdo), *abuelo* (áBUElo)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Nyelvtan",
+   "groups": [
+    {
+     "title": "*ser* és *estar*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "A magyar „lenni” igének a spanyolban két ige felel meg. *ser* — ki vagy mi valaki (ember, foglalkozás, állandó tulajdonság): *Soy un niño. Es alumno.* *estar* — hogyan érzi magát, vagy hol van valaki: *Estoy sano. El abuelo está enfermo.*"
+      }
+     ]
+    },
+    {
+     "title": "*ser* — jelen idő",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "yo soy",
+       "lv": "én vagyok"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú eres",
+       "lv": "te vagy"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella es",
+       "lv": "ő (van)"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros somos",
+       "lv": "mi vagyunk"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros sois",
+       "lv": "ti vagytok"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas son",
+       "lv": "ők (vannak)"
+      }
+     ],
+     "id": "g-ser"
+    },
+    {
+     "title": "*estar* — jelen idő",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "yo estoy",
+       "lv": "én vagyok"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú estás",
+       "lv": "te vagy"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella está",
+       "lv": "ő (van)"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros estamos",
+       "lv": "mi vagyunk"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros estáis",
+       "lv": "ti vagytok"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas están",
+       "lv": "ők (vannak)"
+      }
+     ],
+     "id": "g-estar"
+    },
+    {
+     "title": "*ser* — felszólítás",
+     "items": [
+      {
+       "id": "g4.1",
+       "es": "¡sé!, ¡sed!, ¡sea!",
+       "lv": "légy!, legyetek! (barátoknak), legyen! (udvariasan)"
+      },
+      {
+       "id": "g4.2",
+       "lv": "A „légy egészséges!” jókívánságot a spanyolban a *que* szóval mondjuk: *¡Que estés sano!* Ezt az alakot egyelőre kifejezésként tanuld meg."
+      }
+     ],
+     "id": "g-imp"
+    },
+    {
+     "title": "*poder* — tudni, képesnek lenni",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "A *poder* ragozása rendhagyó: a hangsúlyos szótagban o helyett ue áll."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo puedo",
+       "lv": "én tudok"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú puedes",
+       "lv": "te tudsz"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella puede",
+       "lv": "ő tud"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros podemos",
+       "lv": "mi tudunk"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros podéis",
+       "lv": "ti tudtok"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas pueden",
+       "lv": "ők tudnak"
+      }
+     ],
+     "id": "g-poder"
+    },
+    {
+     "title": "Életkor",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Az életkort a spanyol a *tener* igével fejezi ki, amelynek jelentése „van valamije”: *Tengo diez años.* — Tízéves vagyok (szó szerint: tíz évem van). A *tener* igét részletesen a 11. leckében tanulod."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Fordítsd le",
+   "intro": "Mondd spanyolul! A kártyán utána látható a válasz.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Egészséges vagy?",
+       "es": "¿Estás sano?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Igen, egészséges vagyok.",
+       "es": "Sí, estoy sano.",
+       "also": [
+        "Sí, yo estoy sano."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Egészséges Pablo?",
+       "es": "¿Está sano Pablo?",
+       "also": [
+        "¿Pablo está sano?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Nem, Pablo nem egészséges, hanem beteg.",
+       "es": "No, Pablo no está sano, está enfermo."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Tud ő dolgozni?",
+       "es": "¿Puede trabajar?",
+       "also": [
+        "¿Puede él trabajar?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Nem, nem tud dolgozni.",
+       "es": "No, no puede trabajar."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Öreg a nagyapa?",
+       "es": "¿Es viejo el abuelo?",
+       "also": [
+        "¿El abuelo es viejo?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Igen, nagyon öreg.",
+       "es": "Sí, es muy viejo."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "A nagyapa és a nagymama nagyon öregek.",
+       "es": "El abuelo y la abuela son muy viejos."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Hány éves Adrián?",
+       "es": "¿Cuántos años tiene Adrián?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Adrián kilencéves.",
+       "es": "Adrián tiene nueve años."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Ki vagy te?",
+       "es": "¿Quién eres?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Férfi vagyok.",
+       "es": "Soy un hombre."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Ő tanár?",
+       "es": "¿Es profesor?",
+       "also": [
+        "¿Él es profesor?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Nem, ő munkás.",
+       "es": "No, es obrero."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Mi a tanár?",
+       "es": "¿Qué es el profesor?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "A tanár férfi.",
+       "es": "El profesor es un hombre."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Mi a tanárnő?",
+       "es": "¿Qué es la profesora?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "A tanárnő nő.",
+       "es": "La profesora es una mujer."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Ki tud dolgozni?",
+       "es": "¿Quién puede trabajar?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Mindannyian tudunk dolgozni.",
+       "es": "Todos podemos trabajar."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

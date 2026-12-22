@@ -1,0 +1,509 @@
+{
+ "id": "lesson5",
+ "title": "5. lecke",
+ "subtitle": "¿A quién?, a személyek előtti a, estar sentado és a nőnem",
+ "intro": "Ötödik lecke: az ¿a quién? kérdés, a személyek előtti a, estar sentado (ülni) és az -a végű nőnem.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Párbeszédek / mondatok",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Quién está sentado y pregunta? El profesor está sentado y pregunta.",
+       "lv": "Ki ül és kérdez? A tanár ül és kérdez."
+      },
+      {
+       "id": "d.2",
+       "es": "¿Quién está de pie y responde? El alumno está de pie y responde.",
+       "lv": "Ki áll és válaszol? A tanuló áll és válaszol."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Cómo responde el alumno? El alumno responde bien.",
+       "lv": "Hogyan válaszol a tanuló? A tanuló jól válaszol."
+      },
+      {
+       "id": "d.4",
+       "es": "¿A quién elogia el profesor? El profesor elogia al alumno.",
+       "lv": "Kit dicsér a tanár? A tanár a tanulót dicséri."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Cómo es el alumno? El alumno es pequeño.",
+       "lv": "Milyen a tanuló? A tanuló kicsi."
+      },
+      {
+       "id": "d.6",
+       "es": "¿El alumno es pequeño o grande? Es pequeño.",
+       "lv": "A tanuló kicsi vagy nagy? Kicsi."
+      },
+      {
+       "id": "d.7",
+       "es": "¿A quién pregunta la profesora? La profesora pregunta a la alumna.",
+       "lv": "Kit kérdez a tanárnő? A tanárnő a tanulólányt kérdezi."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Cómo responde la alumna? La alumna responde mal.",
+       "lv": "Hogyan válaszol a tanulólány? A tanulólány rosszul válaszol."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Qué hace la profesora? Reprende a la alumna.",
+       "lv": "Mit csinál a tanárnő? Megszidja a tanulólányt."
+      },
+      {
+       "id": "d.10",
+       "es": "La alumna no es pequeña, es grande.",
+       "lv": "A tanulólány nem kicsi, hanem nagy."
+      },
+      {
+       "id": "d.11",
+       "es": "Un niño juega. El niño es obediente.",
+       "lv": "Egy gyermek játszik. A gyermek szófogadó."
+      },
+      {
+       "id": "d.12",
+       "es": "La madre ama al niño. El padre elogia al niño.",
+       "lv": "Az anya szereti a gyermeket. Az apa dicséri a gyermeket."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Szavak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "estar sentado",
+       "lv": "ülni",
+       "ipa": "eszTÁR szenTÁdo"
+      },
+      {
+       "id": "v.2",
+       "es": "preguntar",
+       "lv": "kérdezni",
+       "ipa": "pregunTÁR"
+      },
+      {
+       "id": "v.3",
+       "es": "el profesor",
+       "lv": "a tanár",
+       "ipa": "el profeSZOR"
+      },
+      {
+       "id": "v.4",
+       "es": "bien",
+       "lv": "jól",
+       "ipa": "bjen"
+      },
+      {
+       "id": "v.5",
+       "es": "¿a quién?",
+       "lv": "kit? kinek? (emberről)",
+       "ipa": "á kjen"
+      },
+      {
+       "id": "v.6",
+       "es": "elogiar",
+       "lv": "dicsérni",
+       "ipa": "eloHJÁR"
+      },
+      {
+       "id": "v.7",
+       "es": "el alumno",
+       "lv": "a tanuló",
+       "ipa": "el áLUMno"
+      },
+      {
+       "id": "v.8",
+       "es": "pequeño",
+       "lv": "kicsi",
+       "ipa": "peKEnyo"
+      },
+      {
+       "id": "v.9",
+       "es": "grande",
+       "lv": "nagy",
+       "ipa": "GRÁNde"
+      },
+      {
+       "id": "v.10",
+       "es": "la profesora",
+       "lv": "a tanárnő",
+       "ipa": "lá profeSZOrá"
+      },
+      {
+       "id": "v.11",
+       "es": "la alumna",
+       "lv": "a tanulólány",
+       "ipa": "lá áLUMná"
+      },
+      {
+       "id": "v.12",
+       "es": "mal",
+       "lv": "rosszul",
+       "ipa": "mál"
+      },
+      {
+       "id": "v.13",
+       "es": "reprender",
+       "lv": "szidni",
+       "ipa": "rreprenDER"
+      },
+      {
+       "id": "v.14",
+       "es": "o",
+       "lv": "vagy",
+       "ipa": "o"
+      },
+      {
+       "id": "v.15",
+       "es": "el niño",
+       "lv": "a gyermek",
+       "ipa": "el NInyo"
+      },
+      {
+       "id": "v.16",
+       "es": "obediente",
+       "lv": "szófogadó",
+       "ipa": "obeDIENte"
+      },
+      {
+       "id": "v.17",
+       "es": "la madre",
+       "lv": "az anya",
+       "ipa": "lá MÁdre"
+      },
+      {
+       "id": "v.18",
+       "es": "amar",
+       "lv": "szeretni",
+       "ipa": "áMÁR"
+      },
+      {
+       "id": "v.19",
+       "es": "el padre",
+       "lv": "az apa",
+       "ipa": "el PÁdre"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Kiejtés",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Ha a szó magánhangzóra, n-re vagy s-re végződik, az utolsó előtti szótag hangsúlyos: *alumno* (áLUMno), *pequeño* (peKEnyo). Ha más mássalhangzóra végződik, az utolsó szótag hangsúlyos: *profesor* (profeSZOR), *amar* (áMÁR)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Ha a hangsúly máshol van, ékezettel jelöljük: *quién*, *también*."
+      },
+      {
+       "id": "i.3",
+       "lv": "A d betű magánhangzók között lágyan hangzik, majdnem úgy, mint a th az angol „this” szóban: *sentado* (szenTÁdo)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Nyelvtan",
+   "groups": [
+    {
+     "title": "1. Ki? Kit? Kinek?",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "A magyarban az alany a ki? mi? kérdésre felel, a tárgy a kit? mit?, a részeshatározó pedig a kinek? kérdésre."
+      },
+      {
+       "id": "g1.2",
+       "lv": "A spanyolban személyeknél az alanyra a *¿quién?*, a tárgyra és a részeshatározóra az *¿a quién?* kérdez. Dolgoknál a *¿qué?* kérdőszót használjuk."
+      },
+      {
+       "id": "g1.3",
+       "es": "¿Quién pregunta? — El profesor.",
+       "lv": "Ki kérdez? — A tanár."
+      },
+      {
+       "id": "g1.4",
+       "es": "¿A quién elogia el profesor? — Al alumno.",
+       "lv": "Kit dicsér a tanár? — A tanulót."
+      },
+      {
+       "id": "g1.5",
+       "es": "¿Qué coge el profesor? — Un libro.",
+       "lv": "Mit vesz el a tanár? — Egy könyvet."
+      }
+     ]
+    },
+    {
+     "title": "2. Az *a* a személyek előtt",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Ha a cselekvés egy meghatározott személyre irányul, eléje *a* kerül. Dolgok előtt nincs *a*. Az *a* + *el* összeolvad: *al*."
+      },
+      {
+       "id": "g2.2",
+       "es": "El padre elogia al niño.",
+       "lv": "Az apa dicséri a gyermeket."
+      },
+      {
+       "id": "g2.3",
+       "es": "La madre ama a la niña.",
+       "lv": "Az anya szereti a lányt."
+      },
+      {
+       "id": "g2.4",
+       "es": "El padre coge el libro.",
+       "lv": "Az apa elveszi a könyvet."
+      }
+     ]
+    },
+    {
+     "title": "3. *estar sentado* — ülni",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "yo estoy sentado",
+       "lv": "én ülök"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú estás sentado",
+       "lv": "te ülsz"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella está sentado / sentada",
+       "lv": "ő ül"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros estamos sentados",
+       "lv": "mi ülünk"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros estáis sentados",
+       "lv": "ti ültök"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas están sentados / sentadas",
+       "lv": "ők ülnek"
+      },
+      {
+       "id": "g3.7",
+       "lv": "Egy nő így mondja: *estoy sentada*."
+      }
+     ],
+     "id": "g-sent"
+    },
+    {
+     "title": "4. *preguntar a*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Kérdezni valakit: *preguntar a*. Itt is *a* áll a személy előtt."
+      },
+      {
+       "id": "g4.2",
+       "es": "¿A quién pregunta el profesor?",
+       "lv": "Kit kérdez a tanár?"
+      },
+      {
+       "id": "g4.3",
+       "es": "El profesor pregunta al alumno.",
+       "lv": "A tanár a tanulót kérdezi."
+      }
+     ]
+    },
+    {
+     "title": "5. Az -a végű nőnem",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Sok szó nőnemű alakját -a végződéssel képezzük."
+      },
+      {
+       "id": "g5.2",
+       "es": "el profesor → la profesora",
+       "lv": "tanár → tanárnő"
+      },
+      {
+       "id": "g5.3",
+       "es": "el alumno → la alumna",
+       "lv": "tanuló → tanulólány"
+      },
+      {
+       "id": "g5.4",
+       "es": "el niño → la niña",
+       "lv": "fiú → lány"
+      }
+     ]
+    },
+    {
+     "title": "6. *bien* és *bueno*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "A *bien* és a *mal* a hogyan? kérdésre felel: *responde bien*. A *bueno* és a *malo* a milyen? kérdésre: *un alumno bueno*."
+      }
+     ]
+    },
+    {
+     "title": "7. Szórend",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "A kijelentő mondat szokásos szórendje: alany — ige — a többi mondatrész. A *después* szó állhat a mondat elején vagy az ige után."
+      },
+      {
+       "id": "g7.2",
+       "es": "Después la niña sale y trabaja.",
+       "lv": "Azután a lány kimegy és dolgozik."
+      },
+      {
+       "id": "g7.3",
+       "es": "La niña sale después y trabaja.",
+       "lv": "A lány azután kimegy és dolgozik."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Fordítsd le",
+   "intro": "Mondd spanyolul! A kártyán utána látható a válasz.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kit szeret az apa?",
+       "es": "¿A quién ama el padre?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Kit dicsér a tanárnő?",
+       "es": "¿A quién elogia la profesora?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Mit veszel el?",
+       "es": "¿Qué coges?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Kit kérdezel?",
+       "es": "¿A quién preguntas?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Kit szid a tanár?",
+       "es": "¿A quién reprende el profesor?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "A tanár a tanulót kérdezi.",
+       "es": "El profesor pregunta al alumno."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Hogyan válaszol a tanuló?",
+       "es": "¿Cómo responde el alumno?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "A tanuló rosszul válaszol.",
+       "es": "El alumno responde mal."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Rosszul válaszol a tanulólány?",
+       "es": "¿Responde mal la alumna?",
+       "also": [
+        "¿La alumna responde mal?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Nem, a tanulólány nem rosszul válaszol, hanem jól.",
+       "es": "No, la alumna no responde mal, responde bien."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "A lány elveszi a tollat, a ceruzát és a kést.",
+       "es": "La niña coge el bolígrafo, el lápiz y el cuchillo.",
+       "also": [
+        "La niña coge un bolígrafo, un lápiz y un cuchillo."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Leteszi a kést és a tollat.",
+       "es": "Deja el cuchillo y el bolígrafo.",
+       "also": [
+        "Ella deja el cuchillo y el bolígrafo."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "A lány kimegy és dolgozik.",
+       "es": "La niña sale y trabaja."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Milyen a gyermek?",
+       "es": "¿Cómo es el niño?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "A gyermek szófogadó.",
+       "es": "El niño es obediente."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Az apa és az anya szereti a gyermeket.",
+       "es": "El padre y la madre aman al niño."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,454 @@
+{
+ "id": "lesson7",
+ "title": "7. lecke",
+ "subtitle": "Felszólító mód, megszólítás és többes szám",
+ "intro": "Hetedik lecke: felszólító mód, megszólítás és többes szám.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Párbeszédek / mondatok",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Luis, ¡canta una canción! ¿Qué haces? Canto una canción.",
+       "lv": "Luis, énekelj egy dalt! Mit csinálsz? Egy dalt énekelek."
+      },
+      {
+       "id": "d.2",
+       "es": "Luis y Elena, ¡cantad una canción! ¿Qué hacéis? Cantamos una canción.",
+       "lv": "Luis és Elena, énekeljetek egy dalt! Mit csináltok? Egy dalt énekelünk."
+      },
+      {
+       "id": "d.3",
+       "es": "Señora García, ¡cante una canción, por favor! ¿Qué hace usted? Canto una canción.",
+       "lv": "García asszony, kérem, énekeljen egy dalt! Mit csinál Ön? Egy dalt énekelek."
+      },
+      {
+       "id": "d.4",
+       "es": "Luis, ¡cuenta los platos! ¿Qué hace Luis? Cuenta los platos.",
+       "lv": "Luis, számláld meg a tányérokat! Mit csinál Luis? Megszámlálja a tányérokat."
+      },
+      {
+       "id": "d.5",
+       "es": "Luis y Elena, ¡contad los platos! ¿Qué hacen Luis y Elena? Cuentan los platos.",
+       "lv": "Luis és Elena, számláljátok meg a tányérokat! Mit csinál Luis és Elena? Megszámlálják a tányérokat."
+      },
+      {
+       "id": "d.6",
+       "es": "Señora García, ¡cuente los platos, por favor!",
+       "lv": "García asszony, kérem, számlálja meg a tányérokat!"
+      },
+      {
+       "id": "d.7",
+       "es": "Luis, ¡abre la ventana! ¿Qué hace Luis? Abre la ventana.",
+       "lv": "Luis, nyisd ki az ablakot! Mit csinál Luis? Kinyitja az ablakot."
+      },
+      {
+       "id": "d.8",
+       "es": "Luis y Elena, ¡abrid las ventanas! ¿Qué hacen Luis y Elena? Abren las ventanas.",
+       "lv": "Luis és Elena, nyissátok ki az ablakokat! Mit csinál Luis és Elena? Kinyitják az ablakokat."
+      },
+      {
+       "id": "d.9",
+       "es": "Señora García, ¡abra todas las ventanas, por favor!",
+       "lv": "García asszony, kérem, nyissa ki az összes ablakot!"
+      },
+      {
+       "id": "d.10",
+       "es": "La señora García abre todas las ventanas.",
+       "lv": "García asszony kinyitja az összes ablakot."
+      },
+      {
+       "id": "d.11",
+       "es": "Es el espejo. Son los espejos.",
+       "lv": "Ez a tükör. Ezek a tükrök."
+      },
+      {
+       "id": "d.12",
+       "es": "Es el trapo. Son los trapos.",
+       "lv": "Ez a törlőrongy. Ezek a törlőrongyok."
+      },
+      {
+       "id": "d.13",
+       "es": "Es la pala de cavar. Son las palas de cavar.",
+       "lv": "Ez az ásó. Ezek az ásók."
+      },
+      {
+       "id": "d.14",
+       "es": "Es la escoba. Son las escobas.",
+       "lv": "Ez a seprű. Ezek a seprűk."
+      },
+      {
+       "id": "d.15",
+       "es": "Es la pala. Son las palas.",
+       "lv": "Ez a lapát. Ezek a lapátok."
+      },
+      {
+       "id": "d.16",
+       "es": "Es el cuenco. Son los cuencos.",
+       "lv": "Ez a tál. Ezek a tálak."
+      },
+      {
+       "id": "d.17",
+       "es": "Es la habitación. Son las habitaciones.",
+       "lv": "Ez a szoba. Ezek a szobák."
+      },
+      {
+       "id": "d.18",
+       "es": "Es la orilla. Son las orillas.",
+       "lv": "Ez a part. Ezek a partok."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Szavak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "cantar",
+       "lv": "énekelni",
+       "ipa": "kánTÁR"
+      },
+      {
+       "id": "v.2",
+       "es": "¡canta!",
+       "lv": "énekelj!",
+       "ipa": "KÁNtá"
+      },
+      {
+       "id": "v.3",
+       "es": "¡cantad!",
+       "lv": "énekeljetek! (barátoknak)",
+       "ipa": "kánTÁD"
+      },
+      {
+       "id": "v.4",
+       "es": "¡cante usted!",
+       "lv": "énekeljen! (udvariasan)",
+       "ipa": "KÁNte uszTED"
+      },
+      {
+       "id": "v.5",
+       "es": "la canción",
+       "lv": "a dal",
+       "ipa": "lá kánTHJON"
+      },
+      {
+       "id": "v.6",
+       "es": "usted",
+       "lv": "Ön",
+       "ipa": "uszTED"
+      },
+      {
+       "id": "v.7",
+       "es": "contar",
+       "lv": "számlálni, megszámlálni",
+       "ipa": "konTÁR"
+      },
+      {
+       "id": "v.8",
+       "es": "la señora",
+       "lv": "az asszony, a hölgy",
+       "ipa": "lá szeNYOrá"
+      },
+      {
+       "id": "v.9",
+       "es": "abrir",
+       "lv": "kinyitni",
+       "ipa": "áBRIR"
+      },
+      {
+       "id": "v.10",
+       "es": "la ventana",
+       "lv": "az ablak",
+       "ipa": "lá benTÁná"
+      },
+      {
+       "id": "v.11",
+       "es": "todos, todas",
+       "lv": "mindenki, mind, az összes",
+       "ipa": "TOdosz, TOdász"
+      },
+      {
+       "id": "v.12",
+       "es": "el espejo",
+       "lv": "a tükör",
+       "ipa": "el eszPEho"
+      },
+      {
+       "id": "v.13",
+       "es": "el trapo",
+       "lv": "a törlőrongy",
+       "ipa": "el TRÁpo"
+      },
+      {
+       "id": "v.14",
+       "es": "la pala de cavar",
+       "lv": "az ásó",
+       "ipa": "lá PÁlá de káBÁR"
+      },
+      {
+       "id": "v.15",
+       "es": "la escoba",
+       "lv": "a seprű",
+       "ipa": "lá eszKObá"
+      },
+      {
+       "id": "v.16",
+       "es": "la pala",
+       "lv": "a lapát",
+       "ipa": "lá PÁlá"
+      },
+      {
+       "id": "v.17",
+       "es": "el cuenco",
+       "lv": "a tál",
+       "ipa": "el KUENko"
+      },
+      {
+       "id": "v.18",
+       "es": "la habitación",
+       "lv": "a szoba",
+       "ipa": "lá ábitáTHJON"
+      },
+      {
+       "id": "v.19",
+       "es": "la orilla",
+       "lv": "a part",
+       "ipa": "lá oRIjá"
+      },
+      {
+       "id": "v.20",
+       "es": "por favor",
+       "lv": "kérem, légy szíves",
+       "ipa": "por fáBOR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Kiejtés",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "A c betűt a, o és u előtt, valamint mássalhangzó előtt k-nak ejtjük: *canta* (KÁNtá), *escoba* (eszKObá), *cuenco* (KUENko)."
+      },
+      {
+       "id": "i.2",
+       "lv": "A c betűt e és i előtt Spanyolországban th-nak ejtik: *canción* (kánTHJON), *habitación* (ábitáTHJON)."
+      },
+      {
+       "id": "i.3",
+       "lv": "A szó végi d-t nagyon gyengén ejtjük: *usted* (uszTED), *cantad* (kánTÁD)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Nyelvtan",
+   "groups": [
+    {
+     "title": "1. Felszólítás: *tú*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Az egy személyhez (*tú*) szóló felszólító alak általában megegyezik az ige jelen idejű *él* alakjával."
+      },
+      {
+       "id": "g1.2",
+       "es": "¡canta!, ¡cuenta!, ¡abre!, ¡responde!",
+       "lv": "énekelj!, számlálj!, nyisd ki!, válaszolj!"
+      },
+      {
+       "id": "g1.3",
+       "lv": "Néhány ige felszólító alakja rövid, ezeket meg kell tanulni."
+      },
+      {
+       "id": "g1.4",
+       "es": "¡ven!, ¡ve!, ¡haz!, ¡sal!",
+       "lv": "gyere! (venir), menj! (ir), csináld! (hacer), menj ki! (salir)"
+      }
+     ]
+    },
+    {
+     "title": "2. Felszólítás: *vosotros*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Felszólítás több baráthoz: az alapalak -r végződése helyett -d áll. A névmást nem mondjuk ki."
+      },
+      {
+       "id": "g2.2",
+       "es": "¡cantad!, ¡contad!, ¡abrid!, ¡responded!, ¡venid!, ¡id!",
+       "lv": "énekeljetek!, számláljatok!, nyissátok ki!, válaszoljatok!, gyertek!, menjetek!"
+      }
+     ],
+     "id": "g-vos"
+    },
+    {
+     "title": "3. Az udvarias megszólítás: *usted*",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Udvarias megszólításkor az -ar végű igék -e, az -er és az -ir végű igék -a végződést kapnak. Az *usted* az ige után állhat."
+      },
+      {
+       "id": "g3.2",
+       "es": "¡cante usted!, ¡cuente!, ¡abra!, ¡responda!, ¡venga!, ¡vaya!",
+       "lv": "énekeljen!, számláljon!, nyissa ki!, válaszoljon!, jöjjön!, menjen! (udvariasan)"
+      },
+      {
+       "id": "g3.3",
+       "lv": "Ha udvariasan több emberhez szólunk, -n járul az alakhoz: *¡canten!, ¡abran!*. Az *usted* és az *ustedes* mellett az ige ugyanolyan alakú, mint az *él* és az *ellos* mellett, akárcsak a magyarban az Ön és az Önök mellett: *¿Qué hace usted?*"
+      }
+     ],
+     "id": "g-usted"
+    },
+    {
+     "title": "4. o → ue: *contar*",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "A hangsúlyos szótagban o helyett ue áll, ugyanúgy, mint a *jugar* igénél (u → ue)."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo cuento",
+       "lv": "én számlálok"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú cuentas",
+       "lv": "te számlálsz"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella cuenta",
+       "lv": "ő számlál"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros contamos",
+       "lv": "mi számlálunk"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros contáis",
+       "lv": "ti számláltok"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas cuentan",
+       "lv": "ők számlálnak"
+      }
+     ],
+     "id": "g-contar"
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Gyakorlat",
+   "intro": "Mondd meg a felszólító alakokat: te, ti (barátoknak), Ön (udvariasan).",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "preguntar: ¡pregunta! / ¡preguntad! / ¡pregunte!",
+       "lv": "kérdezni — te / ti (barátoknak) / Ön (udvariasan)"
+      },
+      {
+       "id": "u.2",
+       "es": "responder: ¡responde! / ¡responded! / ¡responda!",
+       "lv": "válaszolni — te / ti (barátoknak) / Ön (udvariasan)"
+      },
+      {
+       "id": "u.3",
+       "es": "elogiar: ¡elogia! / ¡elogiad! / ¡elogie!",
+       "lv": "dicsérni — te / ti (barátoknak) / Ön (udvariasan)"
+      },
+      {
+       "id": "u.4",
+       "es": "amar: ¡ama! / ¡amad! / ¡ame!",
+       "lv": "szeretni — te / ti (barátoknak) / Ön (udvariasan)"
+      },
+      {
+       "id": "u.5",
+       "es": "contar: ¡cuenta! / ¡contad! / ¡cuente!",
+       "lv": "számlálni — te / ti (barátoknak) / Ön (udvariasan)"
+      },
+      {
+       "id": "u.6",
+       "es": "mostrar: ¡muestra! / ¡mostrad! / ¡muestre!",
+       "lv": "mutatni — te / ti (barátoknak) / Ön (udvariasan)"
+      },
+      {
+       "id": "u.7",
+       "es": "dibujar: ¡dibuja! / ¡dibujad! / ¡dibuje!",
+       "lv": "rajzolni — te / ti (barátoknak) / Ön (udvariasan)"
+      },
+      {
+       "id": "u.8",
+       "es": "hacer cuentas: ¡haz cuentas! / ¡haced cuentas! / ¡haga cuentas!",
+       "lv": "számolni — te / ti (barátoknak) / Ön (udvariasan)"
+      },
+      {
+       "id": "u.9",
+       "es": "trabajar: ¡trabaja! / ¡trabajad! / ¡trabaje!",
+       "lv": "dolgozni — te / ti (barátoknak) / Ön (udvariasan)"
+      },
+      {
+       "id": "u.10",
+       "es": "venir: ¡ven! / ¡venid! / ¡venga!",
+       "lv": "jönni — te / ti (barátoknak) / Ön (udvariasan)"
+      },
+      {
+       "id": "u.11",
+       "es": "ir: ¡ve! / ¡id! / ¡vaya!",
+       "lv": "menni — te / ti (barátoknak) / Ön (udvariasan)"
+      },
+      {
+       "id": "u.12",
+       "es": "estar de pie: ¡estate de pie! / ¡estad de pie! / ¡esté de pie!",
+       "lv": "állni — te / ti (barátoknak) / Ön (udvariasan)"
+      },
+      {
+       "id": "u.13",
+       "es": "abrir: ¡abre! / ¡abrid! / ¡abra!",
+       "lv": "kinyitni — te / ti (barátoknak) / Ön (udvariasan)"
+      },
+      {
+       "id": "u.14",
+       "es": "cantar: ¡canta! / ¡cantad! / ¡cante!",
+       "lv": "énekelni — te / ti (barátoknak) / Ön (udvariasan)"
+      },
+      {
+       "id": "u.15",
+       "es": "hacer: ¡haz! / ¡haced! / ¡haga!",
+       "lv": "csinálni — te / ti (barátoknak) / Ön (udvariasan)"
+      },
+      {
+       "id": "u.16",
+       "es": "coger: ¡coge! / ¡coged! / ¡coja!",
+       "lv": "venni — te / ti (barátoknak) / Ön (udvariasan)"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

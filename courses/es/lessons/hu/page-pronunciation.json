@@ -1,0 +1,344 @@
+{
+ "id": "pagePronunciation",
+ "title": "Kiejtés: magánhangzók és hangsúly",
+ "subtitle": "a, e, i, o, u; hangsúly; kettőshangzók",
+ "intro": "A spanyolban csak öt magánhangzó van, és ezek mindig röviden és tisztán hangzanak. A legfontosabb tudni, melyik szótag hangsúlyos: a magyarral ellentétben nem mindig az első.",
+ "sections": [
+  {
+   "key": "patskani",
+   "title": "Magánhangzók",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.0",
+       "lv": "A spanyol magánhangzók sohasem hosszúak, mint a magyar á, é, í. A magánhangzó hossza nem változtatja meg a jelentést. A hangsúlyos szótagot zárójelben nagybetűkkel írjuk."
+      },
+      {
+       "id": "v.1",
+       "es": "casa",
+       "lv": "a ház",
+       "ipa": "KÁszá"
+      },
+      {
+       "id": "v.2",
+       "es": "mesa",
+       "lv": "az asztal",
+       "ipa": "MEszá"
+      },
+      {
+       "id": "v.3",
+       "es": "libro",
+       "lv": "a könyv",
+       "ipa": "LIbro"
+      },
+      {
+       "id": "v.4",
+       "es": "ojo",
+       "lv": "szem",
+       "ipa": "Oho"
+      },
+      {
+       "id": "v.5",
+       "es": "uno",
+       "lv": "egy",
+       "ipa": "Uno"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "uzsvars",
+   "title": "Hol van a hangsúly?",
+   "groups": [
+    {
+     "title": "1. A szó magánhangzóra, n-re vagy s-re végződik",
+     "items": [
+      {
+       "id": "u1.0",
+       "lv": "Az utolsó előtti szótag hangsúlyos."
+      },
+      {
+       "id": "u1.1",
+       "es": "casa",
+       "lv": "a ház",
+       "ipa": "KÁszá"
+      },
+      {
+       "id": "u1.2",
+       "es": "hablan",
+       "lv": "beszélnek",
+       "ipa": "Áblán"
+      },
+      {
+       "id": "u1.3",
+       "es": "libros",
+       "lv": "könyvek",
+       "ipa": "LIbrosz"
+      }
+     ]
+    },
+    {
+     "title": "2. A szó más mássalhangzóra végződik",
+     "items": [
+      {
+       "id": "u2.0",
+       "lv": "Az utolsó szótag hangsúlyos."
+      },
+      {
+       "id": "u2.1",
+       "es": "hablar",
+       "lv": "beszélni",
+       "ipa": "áBLÁR"
+      },
+      {
+       "id": "u2.2",
+       "es": "ciudad",
+       "lv": "a város",
+       "ipa": "thjuDÁD"
+      },
+      {
+       "id": "u2.3",
+       "es": "papel",
+       "lv": "papír",
+       "ipa": "páPEL"
+      }
+     ]
+    },
+    {
+     "title": "3. Az ékezet",
+     "items": [
+      {
+       "id": "u3.0",
+       "lv": "Ha a szó nem követi az 1. és a 2. szabályt, a hangsúlyos magánhangzóra ékezetet teszünk (´)."
+      },
+      {
+       "id": "u3.1",
+       "es": "café",
+       "lv": "kávé",
+       "ipa": "káFE"
+      },
+      {
+       "id": "u3.2",
+       "es": "lápiz",
+       "lv": "a ceruza",
+       "ipa": "LÁpith"
+      },
+      {
+       "id": "u3.3",
+       "es": "árbol",
+       "lv": "a fa",
+       "ipa": "ÁRbol"
+      },
+      {
+       "id": "u3.4",
+       "es": "canción",
+       "lv": "a dal",
+       "ipa": "kánTHJON"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "zime",
+   "title": "Az ékezet megváltoztatja a jelentést",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "z.1",
+       "es": "tú — tu",
+       "lv": "te — a te …-d"
+      },
+      {
+       "id": "z.2",
+       "es": "él — el",
+       "lv": "ő — névelő"
+      },
+      {
+       "id": "z.3",
+       "es": "sí — si",
+       "lv": "igen — ha"
+      },
+      {
+       "id": "z.4",
+       "es": "sé — se",
+       "lv": "én tudom — magát, magának"
+      },
+      {
+       "id": "z.5",
+       "es": "qué — que",
+       "lv": "mi?, mit? — hogy"
+      },
+      {
+       "id": "z.6",
+       "lv": "A kérdőszavakon a kérdésben mindig van ékezet: *¿qué?*, *¿quién?*, *¿dónde?*, *¿cuándo?*, *¿cómo?*, *¿cuánto?*"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "divskani",
+   "title": "Kettőshangzók",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "w.0",
+       "lv": "Ha az i vagy az u az a, e vagy o mellett áll, a két magánhangzó egy szótagban hangzik."
+      },
+      {
+       "id": "w.1",
+       "es": "hay",
+       "lv": "van, található",
+       "ipa": "áj"
+      },
+      {
+       "id": "w.2",
+       "es": "seis",
+       "lv": "hat",
+       "ipa": "szejsz"
+      },
+      {
+       "id": "w.3",
+       "es": "hoy",
+       "lv": "ma",
+       "ipa": "oj"
+      },
+      {
+       "id": "w.4",
+       "es": "auto",
+       "lv": "autó",
+       "ipa": "Áuto"
+      },
+      {
+       "id": "w.5",
+       "es": "Europa",
+       "lv": "Európa",
+       "ipa": "euROpá"
+      },
+      {
+       "id": "w.6",
+       "es": "viene",
+       "lv": "ő (férfi) jön",
+       "ipa": "BJEne"
+      },
+      {
+       "id": "w.7",
+       "es": "puerta",
+       "lv": "az ajtó",
+       "ipa": "PUERtá"
+      },
+      {
+       "id": "w.8",
+       "es": "gracias",
+       "lv": "köszönöm",
+       "ipa": "GRÁthjász"
+      },
+      {
+       "id": "w.9",
+       "es": "radio",
+       "lv": "rádió",
+       "ipa": "RRÁdio"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "atsevisk",
+   "title": "Két magánhangzó külön",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "x.0",
+       "lv": "Ha az i vagy az u betűn ékezet van, a két magánhangzó külön szótagban hangzik."
+      },
+      {
+       "id": "x.1",
+       "es": "día",
+       "lv": "a nap",
+       "ipa": "DIá"
+      },
+      {
+       "id": "x.2",
+       "es": "río",
+       "lv": "a folyó",
+       "ipa": "RRIo"
+      },
+      {
+       "id": "x.3",
+       "es": "país",
+       "lv": "az ország",
+       "ipa": "páISZ"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "lekcijas",
+   "title": "Kiejtési megjegyzések az 1. és a 2. leckéhez",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "l.1",
+       "lv": "A v betűt ugyanúgy ejtjük, mint a b-t: *venir* (beNIR)."
+      },
+      {
+       "id": "l.2",
+       "lv": "Az ll betűkapcsolatot j-nek ejtjük: *ella* (Ejá)."
+      },
+      {
+       "id": "l.3",
+       "lv": "A qu betűkapcsolatot k-nak ejtjük: *quién* (kjen)."
+      },
+      {
+       "id": "l.4",
+       "lv": "A j betűt h-nak ejtjük: *jugar* (huGÁR), *trabajar* (trábáHÁR)."
+      },
+      {
+       "id": "l.5",
+       "lv": "A h betűt nem ejtjük ki: *hacer* (áTHER)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kopsavilkums",
+   "title": "Összefoglalás",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s.1",
+       "lv": "5 magánhangzó — a, e, i, o, u — mindig röviden és tisztán."
+      },
+      {
+       "id": "s.2",
+       "lv": "A szó végén magánhangzó, n vagy s → az utolsó előtti szótag hangsúlyos."
+      },
+      {
+       "id": "s.3",
+       "lv": "A szó végén más mássalhangzó → az utolsó szótag hangsúlyos."
+      },
+      {
+       "id": "s.4",
+       "lv": "Egyébként ékezet mutatja a hangsúlyt: *café*, *lápiz*."
+      },
+      {
+       "id": "s.5",
+       "lv": "i és u az a, e, o mellett → egy szótag; *día*, *río* → két szótag."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

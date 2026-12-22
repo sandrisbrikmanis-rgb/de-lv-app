@@ -1,0 +1,516 @@
+{
+ "id": "pageVerbs",
+ "title": "Az igék alapjai",
+ "subtitle": "-ar, -er, -ir; az 1. és a 2. lecke igéi",
+ "intro": "Az 1. és a 2. lecke igéi és jelen idejű alakjaik.",
+ "sections": [
+  {
+   "key": "grupas",
+   "title": "Három csoport",
+   "groups": [
+    {
+     "title": "Végződések",
+     "items": [
+      {
+       "id": "r.0",
+       "lv": "A spanyol ige alapalakja -ar, -er vagy -ir végű. Jelen időben a végződés aszerint változik, hogy ki a cselekvő."
+      },
+      {
+       "id": "r.1",
+       "es": "cant- + -o, -as, -a, -amos, -áis, -an",
+       "lv": "cantar — énekelni",
+       "rule": "-ar"
+      },
+      {
+       "id": "r.2",
+       "es": "respond- + -o, -es, -e, -emos, -éis, -en",
+       "lv": "responder — válaszolni",
+       "rule": "-er"
+      },
+      {
+       "id": "r.3",
+       "es": "viv- + -o, -es, -e, -imos, -ís, -en",
+       "lv": "vivir — élni",
+       "rule": "-ir"
+      },
+      {
+       "id": "r.4",
+       "lv": "Néhány gyakori ige alakjai rendhagyók: *venir*, *ir*, *estar*, *hacer*, *jugar*. Ezeket meg kell tanulni."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l1",
+   "title": "Az 1. lecke igéi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v1.1",
+       "es": "venir",
+       "lv": "jönni"
+      },
+      {
+       "id": "v1.2",
+       "es": "ir",
+       "lv": "menni"
+      },
+      {
+       "id": "v1.3",
+       "es": "estar de pie",
+       "lv": "állni"
+      },
+      {
+       "id": "v1.4",
+       "es": "cantar",
+       "lv": "énekelni"
+      }
+     ]
+    },
+    {
+     "title": "*venir*",
+     "items": [
+      {
+       "id": "venir.1",
+       "es": "yo vengo",
+       "lv": "én jövök"
+      },
+      {
+       "id": "venir.2",
+       "es": "tú vienes",
+       "lv": "te jössz"
+      },
+      {
+       "id": "venir.3",
+       "es": "él / ella viene",
+       "lv": "ő jön"
+      },
+      {
+       "id": "venir.4",
+       "es": "nosotros venimos",
+       "lv": "mi jövünk"
+      },
+      {
+       "id": "venir.5",
+       "es": "vosotros venís",
+       "lv": "ti jöttök"
+      },
+      {
+       "id": "venir.6",
+       "es": "ellos / ellas vienen",
+       "lv": "ők jönnek"
+      }
+     ],
+     "id": "g-venir"
+    },
+    {
+     "title": "*ir*",
+     "items": [
+      {
+       "id": "ir.1",
+       "es": "yo voy",
+       "lv": "én megyek"
+      },
+      {
+       "id": "ir.2",
+       "es": "tú vas",
+       "lv": "te mész"
+      },
+      {
+       "id": "ir.3",
+       "es": "él / ella va",
+       "lv": "ő megy"
+      },
+      {
+       "id": "ir.4",
+       "es": "nosotros vamos",
+       "lv": "mi megyünk"
+      },
+      {
+       "id": "ir.5",
+       "es": "vosotros vais",
+       "lv": "ti mentek"
+      },
+      {
+       "id": "ir.6",
+       "es": "ellos / ellas van",
+       "lv": "ők mennek"
+      }
+     ],
+     "id": "g-ir"
+    },
+    {
+     "title": "*estar de pie*",
+     "items": [
+      {
+       "id": "estar.1",
+       "es": "yo estoy de pie",
+       "lv": "én állok"
+      },
+      {
+       "id": "estar.2",
+       "es": "tú estás de pie",
+       "lv": "te állsz"
+      },
+      {
+       "id": "estar.3",
+       "es": "él / ella está de pie",
+       "lv": "ő áll"
+      },
+      {
+       "id": "estar.4",
+       "es": "nosotros estamos de pie",
+       "lv": "mi állunk"
+      },
+      {
+       "id": "estar.5",
+       "es": "vosotros estáis de pie",
+       "lv": "ti álltok"
+      },
+      {
+       "id": "estar.6",
+       "es": "ellos / ellas están de pie",
+       "lv": "ők állnak"
+      }
+     ],
+     "id": "g-estar"
+    },
+    {
+     "title": "*cantar*",
+     "items": [
+      {
+       "id": "cantar.1",
+       "es": "yo canto",
+       "lv": "én énekelek"
+      },
+      {
+       "id": "cantar.2",
+       "es": "tú cantas",
+       "lv": "te énekelsz"
+      },
+      {
+       "id": "cantar.3",
+       "es": "él / ella canta",
+       "lv": "ő énekel"
+      },
+      {
+       "id": "cantar.4",
+       "es": "nosotros cantamos",
+       "lv": "mi énekelünk"
+      },
+      {
+       "id": "cantar.5",
+       "es": "vosotros cantáis",
+       "lv": "ti énekeltek"
+      },
+      {
+       "id": "cantar.6",
+       "es": "ellos / ellas cantan",
+       "lv": "ők énekelnek"
+      }
+     ],
+     "id": "g-cantar"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "A 2. lecke igéi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v2.1",
+       "es": "jugar",
+       "lv": "játszani"
+      },
+      {
+       "id": "v2.2",
+       "es": "trabajar",
+       "lv": "dolgozni"
+      },
+      {
+       "id": "v2.3",
+       "es": "preguntar",
+       "lv": "kérdezni"
+      },
+      {
+       "id": "v2.4",
+       "es": "responder",
+       "lv": "válaszolni"
+      },
+      {
+       "id": "v2.5",
+       "es": "hacer cuentas",
+       "lv": "számolni (műveleteket végezni)"
+      },
+      {
+       "id": "v2.6",
+       "es": "dibujar",
+       "lv": "rajzolni"
+      },
+      {
+       "id": "v2.7",
+       "es": "hacer",
+       "lv": "csinálni"
+      }
+     ]
+    },
+    {
+     "title": "*jugar*",
+     "items": [
+      {
+       "id": "jugar.1",
+       "es": "yo juego",
+       "lv": "én játszom"
+      },
+      {
+       "id": "jugar.2",
+       "es": "tú juegas",
+       "lv": "te játszol"
+      },
+      {
+       "id": "jugar.3",
+       "es": "él / ella juega",
+       "lv": "ő játszik"
+      },
+      {
+       "id": "jugar.4",
+       "es": "nosotros jugamos",
+       "lv": "mi játszunk"
+      },
+      {
+       "id": "jugar.5",
+       "es": "vosotros jugáis",
+       "lv": "ti játszotok"
+      },
+      {
+       "id": "jugar.6",
+       "es": "ellos / ellas juegan",
+       "lv": "ők játszanak"
+      }
+     ],
+     "id": "g-jugar"
+    },
+    {
+     "title": "*trabajar*",
+     "items": [
+      {
+       "id": "trabajar.1",
+       "es": "yo trabajo",
+       "lv": "én dolgozom"
+      },
+      {
+       "id": "trabajar.2",
+       "es": "tú trabajas",
+       "lv": "te dolgozol"
+      },
+      {
+       "id": "trabajar.3",
+       "es": "él / ella trabaja",
+       "lv": "ő dolgozik"
+      },
+      {
+       "id": "trabajar.4",
+       "es": "nosotros trabajamos",
+       "lv": "mi dolgozunk"
+      },
+      {
+       "id": "trabajar.5",
+       "es": "vosotros trabajáis",
+       "lv": "ti dolgoztok"
+      },
+      {
+       "id": "trabajar.6",
+       "es": "ellos / ellas trabajan",
+       "lv": "ők dolgoznak"
+      }
+     ],
+     "id": "g-trabajar"
+    },
+    {
+     "title": "*preguntar*",
+     "items": [
+      {
+       "id": "preguntar.1",
+       "es": "yo pregunto",
+       "lv": "én kérdezek"
+      },
+      {
+       "id": "preguntar.2",
+       "es": "tú preguntas",
+       "lv": "te kérdezel"
+      },
+      {
+       "id": "preguntar.3",
+       "es": "él / ella pregunta",
+       "lv": "ő kérdez"
+      },
+      {
+       "id": "preguntar.4",
+       "es": "nosotros preguntamos",
+       "lv": "mi kérdezünk"
+      },
+      {
+       "id": "preguntar.5",
+       "es": "vosotros preguntáis",
+       "lv": "ti kérdeztek"
+      },
+      {
+       "id": "preguntar.6",
+       "es": "ellos / ellas preguntan",
+       "lv": "ők kérdeznek"
+      }
+     ],
+     "id": "g-preguntar"
+    },
+    {
+     "title": "*responder*",
+     "items": [
+      {
+       "id": "responder.1",
+       "es": "yo respondo",
+       "lv": "én válaszolok"
+      },
+      {
+       "id": "responder.2",
+       "es": "tú respondes",
+       "lv": "te válaszolsz"
+      },
+      {
+       "id": "responder.3",
+       "es": "él / ella responde",
+       "lv": "ő válaszol"
+      },
+      {
+       "id": "responder.4",
+       "es": "nosotros respondemos",
+       "lv": "mi válaszolunk"
+      },
+      {
+       "id": "responder.5",
+       "es": "vosotros respondéis",
+       "lv": "ti válaszoltok"
+      },
+      {
+       "id": "responder.6",
+       "es": "ellos / ellas responden",
+       "lv": "ők válaszolnak"
+      }
+     ],
+     "id": "g-responder"
+    },
+    {
+     "title": "*hacer cuentas*",
+     "items": [
+      {
+       "id": "cuentas.1",
+       "es": "yo hago cuentas",
+       "lv": "én számolok"
+      },
+      {
+       "id": "cuentas.2",
+       "es": "tú haces cuentas",
+       "lv": "te számolsz"
+      },
+      {
+       "id": "cuentas.3",
+       "es": "él / ella hace cuentas",
+       "lv": "ő számol"
+      },
+      {
+       "id": "cuentas.4",
+       "es": "nosotros hacemos cuentas",
+       "lv": "mi számolunk"
+      },
+      {
+       "id": "cuentas.5",
+       "es": "vosotros hacéis cuentas",
+       "lv": "ti számoltok"
+      },
+      {
+       "id": "cuentas.6",
+       "es": "ellos / ellas hacen cuentas",
+       "lv": "ők számolnak"
+      }
+     ],
+     "id": "g-cuentas"
+    },
+    {
+     "title": "*dibujar*",
+     "items": [
+      {
+       "id": "dibujar.1",
+       "es": "yo dibujo",
+       "lv": "én rajzolok"
+      },
+      {
+       "id": "dibujar.2",
+       "es": "tú dibujas",
+       "lv": "te rajzolsz"
+      },
+      {
+       "id": "dibujar.3",
+       "es": "él / ella dibuja",
+       "lv": "ő rajzol"
+      },
+      {
+       "id": "dibujar.4",
+       "es": "nosotros dibujamos",
+       "lv": "mi rajzolunk"
+      },
+      {
+       "id": "dibujar.5",
+       "es": "vosotros dibujáis",
+       "lv": "ti rajzoltok"
+      },
+      {
+       "id": "dibujar.6",
+       "es": "ellos / ellas dibujan",
+       "lv": "ők rajzolnak"
+      }
+     ],
+     "id": "g-dibujar"
+    },
+    {
+     "title": "*hacer*",
+     "items": [
+      {
+       "id": "hacer.1",
+       "es": "yo hago",
+       "lv": "én csinálok"
+      },
+      {
+       "id": "hacer.2",
+       "es": "tú haces",
+       "lv": "te csinálsz"
+      },
+      {
+       "id": "hacer.3",
+       "es": "él / ella hace",
+       "lv": "ő csinál"
+      },
+      {
+       "id": "hacer.4",
+       "es": "nosotros hacemos",
+       "lv": "mi csinálunk"
+      },
+      {
+       "id": "hacer.5",
+       "es": "vosotros hacéis",
+       "lv": "ti csináltok"
+      },
+      {
+       "id": "hacer.6",
+       "es": "ellos / ellas hacen",
+       "lv": "ők csinálnak"
+      }
+     ],
+     "id": "g-hacer"
+    }
+   ]
+  }
+ ]
+}

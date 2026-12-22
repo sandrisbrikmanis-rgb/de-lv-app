@@ -1,0 +1,510 @@
+{
+ "id": "lesson2",
+ "title": "2. lecke",
+ "subtitle": "Párbeszédek, szavak, kiejtés, nyelvtan és fordítás",
+ "intro": "Második lecke: párbeszédek, szavak, kiejtés, nyelvtan és fordítás. Itt az 1. lecke szavai is ismétlődnek.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Párbeszédek / mondatok",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Juegas? No, no juego, trabajo.",
+       "lv": "Játszol? Nem, nem játszom, dolgozom."
+      },
+      {
+       "id": "d.2",
+       "es": "Pablo no pregunta, trabaja.",
+       "lv": "Pablo nem kérdez, hanem dolgozik."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Trabajas? No, no trabajo, canto.",
+       "lv": "Dolgozol? Nem, nem dolgozom, énekelek."
+      },
+      {
+       "id": "d.4",
+       "es": "¿Qué hace Pablo? Juega.",
+       "lv": "Mit csinál Pablo? Játszik."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Qué hace María? Canta.",
+       "lv": "Mit csinál María? Énekel."
+      },
+      {
+       "id": "d.6",
+       "es": "Pablo juega, pero María canta.",
+       "lv": "Pablo játszik, María viszont énekel."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Cantáis? No, no cantamos, trabajamos.",
+       "lv": "Énekeltek? Nem, nem énekelünk, dolgozunk."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Qué hacen Pablo y María? Preguntan. No responden.",
+       "lv": "Mit csinál Pablo és María? Kérdeznek. Nem válaszolnak."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Quién trabaja? Nosotros trabajamos. Hacemos cuentas y dibujamos.",
+       "lv": "Ki dolgozik? Mi dolgozunk. Számolunk és rajzolunk."
+      },
+      {
+       "id": "d.10",
+       "es": "Vienen, preguntan, responden, trabajan, juegan, cantan, van.",
+       "lv": "Jönnek, kérdeznek, válaszolnak, dolgoznak, játszanak, énekelnek, mennek."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Szavak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "jugar",
+       "ipa": "huGÁR",
+       "lv": "játszani"
+      },
+      {
+       "id": "v.2",
+       "es": "no",
+       "ipa": "no",
+       "lv": "nem"
+      },
+      {
+       "id": "v.3",
+       "es": "no",
+       "ipa": "no",
+       "lv": "nem"
+      },
+      {
+       "id": "v.4",
+       "es": "trabajar",
+       "ipa": "trábáHÁR",
+       "lv": "dolgozni"
+      },
+      {
+       "id": "v.5",
+       "es": "preguntar",
+       "ipa": "pregunTÁR",
+       "lv": "kérdezni"
+      },
+      {
+       "id": "v.6",
+       "es": "¿qué hace?",
+       "ipa": "ke Áthe",
+       "lv": "mit csinál?"
+      },
+      {
+       "id": "v.7",
+       "es": "¿qué hacen?",
+       "ipa": "ke Áthen",
+       "lv": "mit csinálnak?"
+      },
+      {
+       "id": "v.8",
+       "es": "pero",
+       "ipa": "PEro",
+       "lv": "de"
+      },
+      {
+       "id": "v.9",
+       "es": "responder",
+       "ipa": "reszponDER",
+       "lv": "válaszolni"
+      },
+      {
+       "id": "v.10",
+       "es": "hacer cuentas",
+       "ipa": "áTHER KUENtász",
+       "lv": "számolni (műveleteket végezni)"
+      },
+      {
+       "id": "v.11",
+       "es": "dibujar",
+       "ipa": "dibuHÁR",
+       "lv": "rajzolni"
+      },
+      {
+       "id": "v.12",
+       "es": "María",
+       "ipa": "máRIá",
+       "lv": "María"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Kiejtés",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "A j betű úgy hangzik, mint a magyar h, csak erősebben: *jugar* (huGÁR), *trabajar* (trábáHÁR), *dibujar* (dibuHÁR)."
+      },
+      {
+       "id": "i.2",
+       "lv": "A h betűt nem ejtjük ki: *hacer* (áTHER)."
+      },
+      {
+       "id": "i.3",
+       "lv": "A c betűt e és i előtt Spanyolországban a fogak közé tett nyelvheggyel ejtik, mint a th-t az angol „think” szóban. Zárójelben ezt th-val jelöljük: *hace* (Áthe)."
+      },
+      {
+       "id": "i.4",
+       "lv": "A g betű a, o és u előtt úgy hangzik, mint a magyar g: *jugar*, *pregunta*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Nyelvtan",
+   "groups": [
+    {
+     "title": "1. Az -er végű igék",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Az -er végű igék végződései: -o, -es, -e, -emos, -éis, -en. Az -ar végű igék (például *trabajar*) ugyanazokat a végződéseket kapják, mint a *cantar*."
+      }
+     ]
+    },
+    {
+     "id": "g-resp",
+     "title": "*responder*",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "yo respondo",
+       "lv": "én válaszolok"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú respondes",
+       "lv": "te válaszolsz"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella responde",
+       "lv": "ő válaszol"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros respondemos",
+       "lv": "mi válaszolunk"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros respondéis",
+       "lv": "ti válaszoltok"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas responden",
+       "lv": "ők válaszolnak"
+      }
+     ]
+    },
+    {
+     "title": "*trabajar*",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "yo trabajo",
+       "lv": "én dolgozom"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú trabajas",
+       "lv": "te dolgozol"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella trabaja",
+       "lv": "ő dolgozik"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros trabajamos",
+       "lv": "mi dolgozunk"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros trabajáis",
+       "lv": "ti dolgoztok"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas trabajan",
+       "lv": "ők dolgoznak"
+      }
+     ]
+    },
+    {
+     "title": "*hacer* — csinálni",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Csak a *yo hago* alak rendhagyó."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo hago",
+       "lv": "én csinálok"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú haces",
+       "lv": "te csinálsz"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella hace",
+       "lv": "ő csinál"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros hacemos",
+       "lv": "mi csinálunk"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros hacéis",
+       "lv": "ti csináltok"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas hacen",
+       "lv": "ők csinálnak"
+      }
+     ]
+    },
+    {
+     "title": "*jugar* — játszani",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "A hangsúlyos szótagban u helyett ue áll. A *nosotros* és a *vosotros* alakban a végződés hangsúlyos, ezért ott megmarad az u."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo juego",
+       "lv": "én játszom"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú juegas",
+       "lv": "te játszol"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella juega",
+       "lv": "ő játszik"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros jugamos",
+       "lv": "mi játszunk"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros jugáis",
+       "lv": "ti játszotok"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas juegan",
+       "lv": "ők játszanak"
+      }
+     ]
+    },
+    {
+     "title": "2. A kérdőszó",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Az olyan kérdő mondatokban, amelyek kérdőszóval kezdődnek (például mit? ki? melyik? miért?), az ige közvetlenül a kérdőszó után áll. A kérdőszavakon ékezet van: *qué*, *quién*."
+      },
+      {
+       "id": "g6.2",
+       "es": "¿Qué haces?",
+       "lv": "Mit csinálsz?"
+      },
+      {
+       "id": "g6.3",
+       "es": "¿Qué hace él?",
+       "lv": "Mit csinál?"
+      },
+      {
+       "id": "g6.4",
+       "es": "¿Qué hace ella?",
+       "lv": "Mit csinál ő (nő)?"
+      },
+      {
+       "id": "g6.5",
+       "es": "¿Qué hacen ellos?",
+       "lv": "Mit csinálnak ők?"
+      }
+     ]
+    },
+    {
+     "title": "3. Tagadás a no szóval",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "A *no* tagadószó közvetlenül az ige elé kerül."
+      },
+      {
+       "id": "g7.2",
+       "es": "Él no viene.",
+       "lv": "Ő nem jön."
+      },
+      {
+       "id": "g7.3",
+       "es": "No cantan.",
+       "lv": "Nem énekelnek."
+      },
+      {
+       "id": "g7.4",
+       "lv": "A válaszban a *no* kétszer is szerepelhet, akárcsak a magyar „nem”: az első az egész kérdésre felel, a második az igét tagadja."
+      },
+      {
+       "id": "g7.5",
+       "es": "No, no juego.",
+       "lv": "Nem, nem játszom."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Fordítsd le",
+   "intro": "Mondd spanyolul! A kártyán utána látható a válasz.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Ki kérdez?",
+       "es": "¿Quién pregunta?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Pablo kérdez.",
+       "es": "Pablo pregunta."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Ők kérdeznek.",
+       "es": "Ellos preguntan.",
+       "also": [
+        "Preguntan."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Válaszol Pablo?",
+       "es": "¿Responde Pablo?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Nem, ő nem válaszol, hanem kérdez.",
+       "es": "No, él no responde, pregunta.",
+       "also": [
+        "No, no responde, pregunta."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Énekel Pablo és María?",
+       "es": "¿Cantan Pablo y María?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Nem, nem énekelnek, hanem számolnak.",
+       "es": "No, no cantan, hacen cuentas.",
+       "also": [
+        "No, ellos no cantan, hacen cuentas."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Mit csinálsz?",
+       "es": "¿Qué haces?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Állok és énekelek.",
+       "es": "Estoy de pie y canto."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Rajzoltok?",
+       "es": "¿Dibujáis?",
+       "also": [
+        "¿Dibujáis vosotros?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Igen, rajzolunk, de María játszik.",
+       "es": "Sí, dibujamos, pero María juega."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Mit csináltok?",
+       "es": "¿Qué hacéis?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Jövünk és válaszolunk.",
+       "es": "Venimos y respondemos."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Ki megy?",
+       "es": "¿Quién va?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Mi megyünk.",
+       "es": "Nosotros vamos."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

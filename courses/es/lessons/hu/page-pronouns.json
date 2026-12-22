@@ -1,0 +1,310 @@
+{
+ "id": "pagePronouns",
+ "title": "Névmások",
+ "subtitle": "yo, tú, él …; me, te, lo, la …; me, te, le …",
+ "intro": "A névmások alakjai: ki? (alany), kit? és kinek? (tárgy és részeshatározó), valamint az elöljárószó utáni alak.",
+ "sections": [
+  {
+   "key": "kas",
+   "title": "Ki? — alany",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.1",
+       "es": "yo",
+       "lv": "esz"
+      },
+      {
+       "id": "n.2",
+       "es": "tú",
+       "lv": "te"
+      },
+      {
+       "id": "n.3",
+       "es": "él",
+       "lv": "ő (férfi)"
+      },
+      {
+       "id": "n.4",
+       "es": "ella",
+       "lv": "ő (nő)"
+      },
+      {
+       "id": "n.5",
+       "es": "usted",
+       "lv": "Ön (udvarias, egy személynek)"
+      },
+      {
+       "id": "n.6",
+       "es": "nosotros, nosotras",
+       "lv": "mi"
+      },
+      {
+       "id": "n.7",
+       "es": "vosotros, vosotras",
+       "lv": "ti; titeket"
+      },
+      {
+       "id": "n.8",
+       "es": "ellos",
+       "lv": "ők"
+      },
+      {
+       "id": "n.9",
+       "es": "ellas",
+       "lv": "ők (csak nők)"
+      },
+      {
+       "id": "n.10",
+       "es": "ustedes",
+       "lv": "Önök (udvarias, több személynek)"
+      },
+      {
+       "id": "n.11",
+       "lv": "Az „az” szónak, ha dolgot jelöl, a spanyolban alanyként nincs külön névmása — elhagyjuk: *Está aquí.* — Itt van."
+      },
+      {
+       "id": "n.12",
+       "lv": "A *nosotras*, *vosotras* akkor használatos, ha mindenki nő."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ko",
+   "title": "Kit? Mit? — tárgy",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.1",
+       "es": "me",
+       "lv": "engem"
+      },
+      {
+       "id": "a.2",
+       "es": "te",
+       "lv": "téged"
+      },
+      {
+       "id": "a.3",
+       "es": "lo",
+       "lv": "őt (férfit), azt (hímnem)"
+      },
+      {
+       "id": "a.4",
+       "es": "la",
+       "lv": "őt (nőt), azt (nőnem)"
+      },
+      {
+       "id": "a.5",
+       "es": "nos",
+       "lv": "minket"
+      },
+      {
+       "id": "a.6",
+       "es": "os",
+       "lv": "ti; titeket"
+      },
+      {
+       "id": "a.7",
+       "es": "los",
+       "lv": "őket, azokat"
+      },
+      {
+       "id": "a.8",
+       "es": "las",
+       "lv": "őket, azokat (nőnem)"
+      },
+      {
+       "id": "a.9",
+       "es": "lo, la",
+       "lv": "Önt (udvarias: *usted*)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kam",
+   "title": "Kinek? — részeshatározó",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "me",
+       "lv": "nekem"
+      },
+      {
+       "id": "d.2",
+       "es": "te",
+       "lv": "neked"
+      },
+      {
+       "id": "d.3",
+       "es": "le",
+       "lv": "neki, Önnek (udvarias)"
+      },
+      {
+       "id": "d.4",
+       "es": "nos",
+       "lv": "nekünk"
+      },
+      {
+       "id": "d.5",
+       "es": "os",
+       "lv": "nektek"
+      },
+      {
+       "id": "d.6",
+       "es": "les",
+       "lv": "nekik, Önöknek (udvarias)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "priev",
+   "title": "Elöljárószó után",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Elöljárószó (*para*, *con*, *de*, *a* …) után ezeket az alakokat használjuk."
+      },
+      {
+       "id": "p.1",
+       "es": "para mí",
+       "lv": "nekem, számomra"
+      },
+      {
+       "id": "p.2",
+       "es": "para ti",
+       "lv": "neked, számodra"
+      },
+      {
+       "id": "p.3",
+       "es": "para él, para ella",
+       "lv": "neki"
+      },
+      {
+       "id": "p.4",
+       "es": "para usted",
+       "lv": "Önnek"
+      },
+      {
+       "id": "p.5",
+       "es": "para nosotros",
+       "lv": "nekünk"
+      },
+      {
+       "id": "p.6",
+       "es": "para vosotros",
+       "lv": "nektek"
+      },
+      {
+       "id": "p.7",
+       "es": "para ellos, para ellas",
+       "lv": "nekik"
+      },
+      {
+       "id": "p.8",
+       "es": "conmigo, contigo",
+       "lv": "velem, veled (17. lecke)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izvele",
+   "title": "Hogyan válasszuk ki az alakot?",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.1",
+       "es": "yo, tú, él …",
+       "lv": "ki a cselekvő? — alany",
+       "rule": "ki?"
+      },
+      {
+       "id": "k.2",
+       "es": "me, te, lo, la …",
+       "lv": "kit? mit? — tárgy",
+       "rule": "kit? mit?"
+      },
+      {
+       "id": "k.3",
+       "es": "me, te, le, les …",
+       "lv": "kinek? — részeshatározó",
+       "rule": "kinek?"
+      },
+      {
+       "id": "k.4",
+       "lv": "Az alanyt a spanyolban gyakran elhagyjuk, mert az ige végződése már megmutatja, ki a cselekvő: *Canto.* — Énekelek."
+      },
+      {
+       "id": "k.5",
+       "lv": "A *me*, *te*, *lo*, *le* … az ige előtt áll: *Te veo.* Az alapalakhoz és a felszólító alakhoz viszont a szó végén kapcsolódik: *Quiero verte.* — Látni akarlak."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "piemeri",
+   "title": "Példák",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e.1",
+       "es": "Te veo.",
+       "lv": "Látlak téged."
+      },
+      {
+       "id": "e.2",
+       "es": "Lo veo.",
+       "lv": "Látom őt (a férfit)."
+      },
+      {
+       "id": "e.3",
+       "es": "La veo.",
+       "lv": "Látom őt (a nőt)."
+      },
+      {
+       "id": "e.4",
+       "es": "Te ayudo.",
+       "lv": "Segítek neked."
+      },
+      {
+       "id": "e.5",
+       "es": "Le doy un libro.",
+       "lv": "Adok neki egy könyvet."
+      },
+      {
+       "id": "e.6",
+       "es": "Os damos las gracias.",
+       "lv": "Köszönetet mondunk nektek."
+      },
+      {
+       "id": "e.7",
+       "es": "Me gusta la sopa.",
+       "lv": "Ízlik nekem a leves."
+      },
+      {
+       "id": "e.8",
+       "lv": "Nézd meg az igét, és kérdezd meg: kit? mit? vagy kinek? *ver* (látni) — kit? mit?, *dar* (adni) — kinek?"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

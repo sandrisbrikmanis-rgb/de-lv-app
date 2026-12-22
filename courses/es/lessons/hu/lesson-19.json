@@ -1,0 +1,875 @@
+{
+ "id": "lesson19",
+ "title": "19. lecke",
+ "subtitle": "delante de, detrás de, debajo de, encima de, al lado de, entre",
+ "intro": "Tizenkilencedik lecke: delante de, detrás de, debajo de, encima de, al lado de és entre — hová? és hol?",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Szöveg / Olvasás",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Adónde va la mujer?",
+       "lv": "Hová megy a nő?"
+      },
+      {
+       "id": "d.2",
+       "es": "Se pone delante del espejo.",
+       "lv": "A tükör elé áll."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Dónde está?",
+       "lv": "Hol áll?"
+      },
+      {
+       "id": "d.4",
+       "es": "Está delante del espejo.",
+       "lv": "A tükör előtt áll."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Adónde lanza el niño la pelota?",
+       "lv": "Hová dobja a gyermek a labdát?"
+      },
+      {
+       "id": "d.6",
+       "es": "Lanza la pelota detrás del armario.",
+       "lv": "A szekrény mögé dobja a labdát."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Dónde está la pelota?",
+       "lv": "Hol van a labda?"
+      },
+      {
+       "id": "d.8",
+       "es": "La pelota está detrás del armario.",
+       "lv": "A labda a szekrény mögött van."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Dónde pone el niño el cubo?",
+       "lv": "Hová teszi a fiú a vödröt?"
+      },
+      {
+       "id": "d.10",
+       "es": "Pone el cubo debajo del banco.",
+       "lv": "A pad alá teszi a vödröt."
+      },
+      {
+       "id": "d.11",
+       "es": "¿Dónde está el cubo?",
+       "lv": "Hol áll a vödör?"
+      },
+      {
+       "id": "d.12",
+       "es": "El cubo está debajo del banco.",
+       "lv": "A vödör a pad alatt áll."
+      },
+      {
+       "id": "d.13",
+       "es": "¿Dónde cuelga el padre el cuadro?",
+       "lv": "Hová akasztja az apa a képet?"
+      },
+      {
+       "id": "d.14",
+       "es": "Cuelga el cuadro encima del piano.",
+       "lv": "A zongora fölé akasztja a képet."
+      },
+      {
+       "id": "d.15",
+       "es": "¿Dónde está el cuadro?",
+       "lv": "Hol lóg a kép?"
+      },
+      {
+       "id": "d.16",
+       "es": "El cuadro está encima del piano.",
+       "lv": "A kép a zongora fölött lóg."
+      },
+      {
+       "id": "d.17",
+       "es": "¿Dónde se sienta el niño?",
+       "lv": "Hová ül a fiú?"
+      },
+      {
+       "id": "d.18",
+       "es": "Se sienta al lado del abuelo y de la abuela.",
+       "lv": "A nagyapa és a nagymama mellé ül."
+      },
+      {
+       "id": "d.19",
+       "es": "¿Dónde está sentado?",
+       "lv": "Hol ül?"
+      },
+      {
+       "id": "d.20",
+       "es": "Está sentado al lado del abuelo y de la abuela.",
+       "lv": "A nagyapa és a nagymama mellett ül."
+      },
+      {
+       "id": "d.21",
+       "es": "¿Dónde pone la granjera la silla?",
+       "lv": "Hová teszi a gazdasszony a széket?"
+      },
+      {
+       "id": "d.22",
+       "es": "Pone la silla entre el piano y el espejo.",
+       "lv": "A zongora és a tükör közé teszi a széket."
+      },
+      {
+       "id": "d.23",
+       "es": "¿Dónde está la silla?",
+       "lv": "Hol áll a szék?"
+      },
+      {
+       "id": "d.24",
+       "es": "La silla está entre el piano y el espejo.",
+       "lv": "A szék a zongora és a tükör között áll."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Szavak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "delante de",
+       "lv": "elöl",
+       "ipa": "deLÁNte de"
+      },
+      {
+       "id": "v.2",
+       "es": "detrás de",
+       "lv": "mögött, mögé",
+       "ipa": "deTRÁSZ de"
+      },
+      {
+       "id": "v.3",
+       "es": "debajo de",
+       "lv": "alatt, alá",
+       "ipa": "deBÁho de"
+      },
+      {
+       "id": "v.4",
+       "es": "encima de",
+       "lv": "fölött, fölé; -on, -en, -ön",
+       "ipa": "enTHImá de"
+      },
+      {
+       "id": "v.5",
+       "es": "al lado de",
+       "lv": "mellett, mellé",
+       "ipa": "ál LÁdo de"
+      },
+      {
+       "id": "v.6",
+       "es": "entre",
+       "lv": "között, közé",
+       "ipa": "ENtre"
+      },
+      {
+       "id": "v.7",
+       "es": "lanzar",
+       "lv": "dobni",
+       "ipa": "lánTHÁR"
+      },
+      {
+       "id": "v.8",
+       "es": "poner",
+       "lv": "letenni, elhelyezni",
+       "ipa": "poNER"
+      },
+      {
+       "id": "v.9",
+       "es": "el espejo",
+       "lv": "a tükör",
+       "ipa": "el eszPEho"
+      },
+      {
+       "id": "v.10",
+       "es": "el armario",
+       "lv": "a szekrény",
+       "ipa": "el árMÁrjo"
+      },
+      {
+       "id": "v.11",
+       "es": "el cubo",
+       "lv": "a vödör",
+       "ipa": "el KUbo"
+      },
+      {
+       "id": "v.12",
+       "es": "el banco",
+       "lv": "a pad",
+       "ipa": "el BÁNko"
+      },
+      {
+       "id": "v.13",
+       "es": "el cuadro",
+       "lv": "a kép, a festmény",
+       "ipa": "el KUÁdro"
+      },
+      {
+       "id": "v.14",
+       "es": "el piano",
+       "lv": "a zongora",
+       "ipa": "el PJÁno"
+      },
+      {
+       "id": "v.15",
+       "es": "el abuelo",
+       "lv": "a nagyapa",
+       "ipa": "el áBUElo"
+      },
+      {
+       "id": "v.16",
+       "es": "la abuela",
+       "lv": "a nagymama",
+       "ipa": "lá áBUElá"
+      },
+      {
+       "id": "v.17",
+       "es": "la silla",
+       "lv": "a szék",
+       "ipa": "lá SZIjá"
+      },
+      {
+       "id": "v.18",
+       "es": "colgar",
+       "lv": "felakasztani; lógni",
+       "ipa": "kolGÁR"
+      },
+      {
+       "id": "v.19",
+       "es": "la valla",
+       "lv": "a kerítés",
+       "ipa": "lá BÁjá"
+      },
+      {
+       "id": "v.20",
+       "es": "el puente",
+       "lv": "a híd",
+       "ipa": "el PUENte"
+      },
+      {
+       "id": "v.21",
+       "es": "cruzar",
+       "lv": "átmenni, átkelni valamin",
+       "ipa": "kruTHÁR"
+      },
+      {
+       "id": "v.22",
+       "es": "plantar",
+       "lv": "ültetni",
+       "ipa": "plánTÁR"
+      },
+      {
+       "id": "v.23",
+       "es": "el arbusto",
+       "lv": "a bokor",
+       "ipa": "el árBUSZto"
+      },
+      {
+       "id": "v.24",
+       "es": "crecer",
+       "lv": "nőni",
+       "ipa": "kreTHER"
+      },
+      {
+       "id": "v.25",
+       "es": "el molino",
+       "lv": "a malom",
+       "ipa": "el moLIno"
+      },
+      {
+       "id": "v.26",
+       "es": "el granero",
+       "lv": "a csűr",
+       "ipa": "el gráNEro"
+      },
+      {
+       "id": "v.27",
+       "es": "el estanque",
+       "lv": "a halastó",
+       "ipa": "el eszTÁNke"
+      },
+      {
+       "id": "v.28",
+       "es": "el jardín",
+       "lv": "a kert",
+       "ipa": "el hárDIN"
+      },
+      {
+       "id": "v.29",
+       "es": "el campo",
+       "lv": "a mező",
+       "ipa": "el KÁMpo"
+      },
+      {
+       "id": "v.30",
+       "es": "el cenador",
+       "lv": "a lugas",
+       "ipa": "el theNÁdor"
+      },
+      {
+       "id": "v.31",
+       "es": "la pared",
+       "lv": "a fal",
+       "ipa": "lá páRED"
+      },
+      {
+       "id": "v.32",
+       "es": "el mapa",
+       "lv": "a térkép",
+       "ipa": "el MÁpá"
+      },
+      {
+       "id": "v.33",
+       "es": "el país",
+       "lv": "az ország",
+       "ipa": "el páISZ"
+      },
+      {
+       "id": "v.34",
+       "es": "la ciudad",
+       "lv": "a város",
+       "ipa": "lá thjuDÁD"
+      },
+      {
+       "id": "v.35",
+       "es": "la montaña",
+       "lv": "a hegy",
+       "ipa": "lá monTÁnyá"
+      },
+      {
+       "id": "v.36",
+       "es": "el lago",
+       "lv": "a tó",
+       "ipa": "el LÁgo"
+      },
+      {
+       "id": "v.37",
+       "es": "el río",
+       "lv": "a folyó",
+       "ipa": "el RRIo"
+      },
+      {
+       "id": "v.38",
+       "es": "mostrar",
+       "lv": "mutatni",
+       "ipa": "moszTRÁR"
+      },
+      {
+       "id": "v.39",
+       "es": "nombrar",
+       "lv": "megnevezni",
+       "ipa": "nomBRÁR"
+      },
+      {
+       "id": "v.40",
+       "es": "así",
+       "lv": "így",
+       "ipa": "áSZI"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Nyelvtan",
+   "groups": [
+    {
+     "title": "Elöljárószók",
+     "items": [
+      {
+       "id": "g1.1",
+       "es": "delante de",
+       "lv": "elöl"
+      },
+      {
+       "id": "g1.2",
+       "es": "detrás de",
+       "lv": "mögött, mögé"
+      },
+      {
+       "id": "g1.3",
+       "es": "debajo de",
+       "lv": "alatt, alá"
+      },
+      {
+       "id": "g1.4",
+       "es": "encima de",
+       "lv": "fölött, fölé; -on, -en, -ön"
+      },
+      {
+       "id": "g1.5",
+       "es": "al lado de",
+       "lv": "mellett, mellé"
+      },
+      {
+       "id": "g1.6",
+       "es": "entre",
+       "lv": "között, közé"
+      },
+      {
+       "id": "g1.7",
+       "lv": "Az *entre* kivételével mindegyik végén *de* áll. A *de* + *el* egy szóvá olvad össze, ez a *del*: *delante del espejo*, de *delante de la mesa*."
+      }
+     ],
+     "id": "g-priev"
+    },
+    {
+     "title": "Hová? és hol? — ugyanaz az elöljárószó",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "A magyarban más a „mellé” és a „mellett”. A spanyolban a főnév nem változik, és az elöljárószó a hová? és a hol? kérdésnél ugyanaz. Hogy van-e mozgás, azt az ige mutatja: *pone* (letesz), *se sienta* (leül) — hová?; *está* (van), *está sentado* (ül) — hol?"
+      },
+      {
+       "id": "g2.2",
+       "es": "Pone el cubo debajo del banco.",
+       "lv": "A pad alá teszi a vödröt."
+      },
+      {
+       "id": "g2.3",
+       "es": "El cubo está debajo del banco.",
+       "lv": "A vödör a pad alatt áll."
+      },
+      {
+       "id": "g2.4",
+       "es": "Se sienta al lado del abuelo.",
+       "lv": "A nagyapa mellé ül."
+      },
+      {
+       "id": "g2.5",
+       "es": "Está sentado al lado del abuelo.",
+       "lv": "A nagyapa mellett ül."
+      }
+     ],
+     "id": "g-kurp"
+    },
+    {
+     "title": "Összefoglalás: hová?",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "Va a la habitación.",
+       "lv": "A szobába megy."
+      },
+      {
+       "id": "g3.2",
+       "es": "Va al piano.",
+       "lv": "A zongorához megy."
+      },
+      {
+       "id": "g3.3",
+       "es": "Va al patio.",
+       "lv": "Az udvarra megy."
+      },
+      {
+       "id": "g3.4",
+       "es": "Se pone delante de la pizarra.",
+       "lv": "A tábla elé áll."
+      },
+      {
+       "id": "g3.5",
+       "es": "Va detrás de la valla.",
+       "lv": "A kerítés mögé megy."
+      },
+      {
+       "id": "g3.6",
+       "es": "Se pone debajo del árbol.",
+       "lv": "A fa alá áll."
+      },
+      {
+       "id": "g3.7",
+       "es": "Cruza el puente.",
+       "lv": "Átmegy a hídon."
+      },
+      {
+       "id": "g3.8",
+       "es": "Se sienta al lado del cenador.",
+       "lv": "A lugas mellé ül."
+      },
+      {
+       "id": "g3.9",
+       "es": "Se sienta entre el hermano y la hermana.",
+       "lv": "A fivér és a lánytestvér közé ül."
+      }
+     ],
+     "id": "g-kopkurp"
+    },
+    {
+     "title": "Összefoglalás: hol?",
+     "items": [
+      {
+       "id": "g4.1",
+       "es": "Está en la habitación.",
+       "lv": "A szobában van."
+      },
+      {
+       "id": "g4.2",
+       "es": "Está junto al piano.",
+       "lv": "A zongoránál van."
+      },
+      {
+       "id": "g4.3",
+       "es": "Está en el patio.",
+       "lv": "Az udvaron van."
+      },
+      {
+       "id": "g4.4",
+       "es": "Está delante de la pizarra.",
+       "lv": "A tábla előtt áll."
+      },
+      {
+       "id": "g4.5",
+       "es": "Está detrás de la valla.",
+       "lv": "A kerítés mögött van."
+      },
+      {
+       "id": "g4.6",
+       "es": "Está debajo del árbol.",
+       "lv": "A fa alatt van."
+      },
+      {
+       "id": "g4.7",
+       "es": "Está sobre el puente.",
+       "lv": "A hídon van."
+      },
+      {
+       "id": "g4.8",
+       "es": "Está sentado al lado del cenador.",
+       "lv": "A lugas mellett ül."
+      },
+      {
+       "id": "g4.9",
+       "es": "Está sentado entre el hermano y la hermana.",
+       "lv": "A fivér és a lánytestvér között ül."
+      }
+     ],
+     "id": "g-kopkur"
+    },
+    {
+     "title": "*ir* / *entrar* / *acercarse*",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "*ir* — menni (valahová tartani); *entrar en* — bemenni; *acercarse a* — odamenni; *salir de* — kimenni."
+      },
+      {
+       "id": "g5.2",
+       "es": "El alumno va a la escuela.",
+       "lv": "A tanuló iskolába megy."
+      },
+      {
+       "id": "g5.3",
+       "es": "El profesor entra en el aula.",
+       "lv": "A tanár bemegy az osztályba."
+      },
+      {
+       "id": "g5.4",
+       "es": "Salimos de casa.",
+       "lv": "Kimegyünk a házból."
+      },
+      {
+       "id": "g5.5",
+       "es": "El alumno se acerca a la pizarra.",
+       "lv": "A tanuló odamegy a táblához."
+      }
+     ],
+     "id": "g-entrar"
+    },
+    {
+     "title": "*el mapa*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "A *mapa* -a végű, mégis hímnemű: *el mapa*, *los mapas*."
+      }
+     ],
+     "id": "g-mapa"
+    },
+    {
+     "title": "*mostrar*, *colgar* — o → ue",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "A hangsúlyos szótagban o helyett ue áll (mint a *poder*, *volver* igénél)."
+      },
+      {
+       "id": "g7.1",
+       "es": "yo muestro",
+       "lv": "én mutatok"
+      },
+      {
+       "id": "g7.2",
+       "es": "tú muestras",
+       "lv": "te mutatsz"
+      },
+      {
+       "id": "g7.3",
+       "es": "él / ella muestra",
+       "lv": "ő mutat"
+      },
+      {
+       "id": "g7.4",
+       "es": "nosotros mostramos",
+       "lv": "mi mutatunk"
+      },
+      {
+       "id": "g7.5",
+       "es": "vosotros mostráis",
+       "lv": "ti mutattok"
+      },
+      {
+       "id": "g7.6",
+       "es": "ellos / ellas muestran",
+       "lv": "ők mutatnak"
+      },
+      {
+       "id": "g7.7",
+       "es": "yo cuelgo, tú cuelgas, él cuelga",
+       "lv": "én felakasztok, te felakasztasz, ő felakaszt"
+      }
+     ],
+     "id": "g-mostrar"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Kiejtés",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "A *detrás* szóban az utolsó szótag hangsúlyos: deTRÁSZ."
+      },
+      {
+       "id": "i.2",
+       "lv": "A j betűt h-nak ejtjük: *debajo* (deBÁho), *espejo* (eszPEho)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Az ll betűkapcsolatot j-nek ejtjük: *silla* (SZIjá), *valla* (BÁjá)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Az ñ úgy hangzik, mint a magyar ny: *montaña* (monTÁnyá)."
+      },
+      {
+       "id": "i.5",
+       "lv": "A szó eleji r-t a nyelvhegy több pergetésével ejtjük: *río* (RRIo)."
+      },
+      {
+       "id": "i.6",
+       "lv": "A c betűt e és i előtt Spanyolországban th-nak ejtik: *encima* (enTHImá), *crecer* (kreTHER)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Gyakorlat",
+   "intro": "Az elöljárószó a hová? és a hol? kérdésnél ugyanaz. Ne feledd: *a* + *el* = *al*, *de* + *el* = *del*.",
+   "groups": [
+    {
+     "title": "Hová? — írd be: *al*, *del* vagy *el*",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "es": "Ana va ... jardín.",
+       "answer": "Ana va al jardín."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "es": "Ana va ... estanque.",
+       "answer": "Ana va al estanque."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "es": "Ana se pone delante ... molino.",
+       "answer": "Ana se pone delante del molino."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "es": "Ana va detrás ... granero.",
+       "answer": "Ana va detrás del granero."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "es": "Ana va ... campo.",
+       "answer": "Ana va al campo."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "es": "Ana cruza ... puente.",
+       "answer": "Ana cruza el puente."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "es": "Ana se sienta debajo ... árbol.",
+       "answer": "Ana se sienta debajo del árbol."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "es": "Ana se sienta entre el arbusto y ... cenador.",
+       "answer": "Ana se sienta entre el arbusto y el cenador."
+      }
+     ]
+    },
+    {
+     "title": "Hol? — írd be: *el*, *al* vagy *del*",
+     "items": [
+      {
+       "id": "f.9",
+       "type": "fill",
+       "es": "Ana está a menudo en ... jardín.",
+       "answer": "Ana está a menudo en el jardín."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "es": "Ana está a menudo junto ... estanque.",
+       "answer": "Ana está a menudo junto al estanque."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "es": "Ana está a menudo delante ... molino.",
+       "answer": "Ana está a menudo delante del molino."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "es": "Ana está a menudo detrás ... granero.",
+       "answer": "Ana está a menudo detrás del granero."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "es": "Ana está a menudo en ... campo.",
+       "answer": "Ana está a menudo en el campo."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "es": "Ana está a menudo sobre ... puente.",
+       "answer": "Ana está a menudo sobre el puente."
+      },
+      {
+       "id": "f.15",
+       "type": "fill",
+       "es": "Ana está a menudo debajo ... árbol.",
+       "answer": "Ana está a menudo debajo del árbol."
+      },
+      {
+       "id": "f.16",
+       "type": "fill",
+       "es": "Ana está a menudo entre el arbusto y ... cenador.",
+       "answer": "Ana está a menudo entre el arbusto y el cenador."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Fordítsd le",
+   "intro": "Mondd spanyolul! A kártyán utána látható a válasz.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "A tanár bejön az osztályba.",
+       "es": "El profesor entra en el aula.",
+       "also": [
+        "El profesor viene al aula."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Egy térkép van a kezében.",
+       "es": "Tiene un mapa en la mano."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Felakasztja a térképet a falra.",
+       "es": "Cuelga el mapa en la pared."
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Sok országot, várost, hegyet, tavat és folyót mutat a tanulóknak és a tanulólányoknak.",
+       "es": "Les muestra a los alumnos y a las alumnas muchos países, ciudades, montañas, lagos y ríos.",
+       "also": [
+        "Muestra a los alumnos y a las alumnas muchos países, ciudades, montañas, lagos y ríos."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Aztán a tanár felszólít egy tanulót.",
+       "es": "Luego el profesor llama a un alumno.",
+       "also": [
+        "Después el profesor llama a un alumno."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "A tanuló a térképhez lép.",
+       "es": "El alumno se acerca al mapa."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Megáll a térkép előtt.",
+       "es": "Se queda de pie delante del mapa."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Megnevezi és megmutatja a tanárnak a városokat, a hegyeket és a folyókat.",
+       "es": "Nombra y le muestra al profesor las ciudades, las montañas y los ríos.",
+       "also": [
+        "Nombra y muestra al profesor las ciudades, las montañas y los ríos."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Így dolgozik a tanár az osztályban.",
+       "es": "Así trabaja el profesor en el aula."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,545 @@
+{
+ "id": "lesson3",
+ "title": "3. lecke",
+ "subtitle": "Párbeszédek, szavak, kiejtés, nyelvtan és fordítás",
+ "intro": "Harmadik lecke: párbeszédek, szavak, kiejtés, nyelvtan és fordítás.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Párbeszédek / mondatok",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Quién hace cuentas y dibuja? Nosotros hacemos cuentas y dibujamos.",
+       "lv": "Ki számol és rajzol? Mi számolunk és rajzolunk."
+      },
+      {
+       "id": "d.2",
+       "es": "¿Quién viene? Pablo y Ana vienen.",
+       "lv": "Ki jön? Pablo és Ana jön."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Qué hay aquí? Aquí hay una mesa.",
+       "lv": "Mi áll itt? Itt egy asztal áll."
+      },
+      {
+       "id": "d.4",
+       "es": "¿Qué hay allí? Allí hay un banco.",
+       "lv": "Mi áll ott? Ott egy pad áll."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Qué hay aquí? Aquí hay un libro.",
+       "lv": "Mi van itt? Itt egy könyv van."
+      },
+      {
+       "id": "d.6",
+       "es": "¿Qué hay allí? Allí hay un cuaderno.",
+       "lv": "Mi van ott? Ott egy füzet van."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Qué cuelga aquí? Aquí cuelga un cuadro.",
+       "lv": "Mi lóg itt? Itt egy kép lóg."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Qué cuelga allí? Allí cuelga una pizarra.",
+       "lv": "Mi lóg ott? Ott egy tábla lóg."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Cómo es el libro? El libro es grueso.",
+       "lv": "Milyen a könyv? A könyv vastag."
+      },
+      {
+       "id": "d.10",
+       "es": "¿Cómo es el cuaderno? El cuaderno es fino.",
+       "lv": "Milyen a füzet? A füzet vékony."
+      },
+      {
+       "id": "d.11",
+       "es": "¿Cómo es el banco? El banco es bajo.",
+       "lv": "Milyen a pad? A pad alacsony."
+      },
+      {
+       "id": "d.12",
+       "es": "¿Cómo es la mesa? La mesa es alta.",
+       "lv": "Milyen az asztal? Az asztal magas."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Szavak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "quién",
+       "lv": "ki (emberről)",
+       "ipa": "kjen"
+      },
+      {
+       "id": "v.2",
+       "es": "qué",
+       "lv": "mi, mit (dologról)",
+       "ipa": "ke"
+      },
+      {
+       "id": "v.3",
+       "es": "aquí",
+       "lv": "itt",
+       "ipa": "áKI"
+      },
+      {
+       "id": "v.4",
+       "es": "allí",
+       "lv": "ott",
+       "ipa": "áJI"
+      },
+      {
+       "id": "v.5",
+       "es": "la mesa",
+       "lv": "az asztal",
+       "ipa": "lá MEszá"
+      },
+      {
+       "id": "v.6",
+       "es": "una mesa",
+       "lv": "az asztal",
+       "ipa": "Uná MEszá"
+      },
+      {
+       "id": "v.7",
+       "es": "el banco",
+       "lv": "a pad",
+       "ipa": "el BÁNko"
+      },
+      {
+       "id": "v.8",
+       "es": "un banco",
+       "lv": "a pad",
+       "ipa": "un BÁNko"
+      },
+      {
+       "id": "v.9",
+       "es": "hay",
+       "lv": "van, található",
+       "ipa": "áj"
+      },
+      {
+       "id": "v.10",
+       "es": "¿hay un libro aquí?",
+       "lv": "van itt egy könyv?",
+       "ipa": "áj un LIbro áKI"
+      },
+      {
+       "id": "v.11",
+       "es": "el libro",
+       "lv": "a könyv",
+       "ipa": "el LIbro"
+      },
+      {
+       "id": "v.12",
+       "es": "un libro",
+       "lv": "a könyv",
+       "ipa": "un LIbro"
+      },
+      {
+       "id": "v.13",
+       "es": "colgar",
+       "lv": "lógni",
+       "ipa": "kolGÁR"
+      },
+      {
+       "id": "v.14",
+       "es": "cuelga",
+       "lv": "lóg",
+       "ipa": "KUELgá"
+      },
+      {
+       "id": "v.15",
+       "es": "el cuadro",
+       "lv": "a kép",
+       "ipa": "el KUÁdro"
+      },
+      {
+       "id": "v.16",
+       "es": "un cuadro",
+       "lv": "a kép",
+       "ipa": "un KUÁdro"
+      },
+      {
+       "id": "v.17",
+       "es": "la pizarra",
+       "lv": "a tábla",
+       "ipa": "lá piTHÁrrá"
+      },
+      {
+       "id": "v.18",
+       "es": "una pizarra",
+       "lv": "a tábla",
+       "ipa": "Uná piTHÁrrá"
+      },
+      {
+       "id": "v.19",
+       "es": "¿cómo es?",
+       "lv": "milyen?",
+       "ipa": "KOmo esz"
+      },
+      {
+       "id": "v.20",
+       "es": "es",
+       "lv": "ir",
+       "ipa": "esz"
+      },
+      {
+       "id": "v.21",
+       "es": "grueso",
+       "lv": "vastag",
+       "ipa": "GRUEszo"
+      },
+      {
+       "id": "v.22",
+       "es": "el cuaderno",
+       "lv": "a füzet",
+       "ipa": "el kuáDERno"
+      },
+      {
+       "id": "v.23",
+       "es": "un cuaderno",
+       "lv": "a füzet",
+       "ipa": "un kuáDERno"
+      },
+      {
+       "id": "v.24",
+       "es": "fino",
+       "lv": "vékony",
+       "ipa": "FIno"
+      },
+      {
+       "id": "v.25",
+       "es": "bajo",
+       "lv": "alacsony",
+       "ipa": "BÁho"
+      },
+      {
+       "id": "v.26",
+       "es": "alto",
+       "lv": "magas",
+       "ipa": "ÁLto"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Kiejtés",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "A h betűt nem ejtjük ki, az ay pedig úgy hangzik, mint a magyar áj, csak röviden: *hay* (áj)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Az ue és az ua kapcsolatot gyorsan, egy szótagban ejtjük: *grueso* (GRUEszo), *cuelga* (KUELgá), *cuadro* (KUÁdro)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Az rr-t a nyelvhegy több pergetésével ejtjük. A z betűt Spanyolországban úgy ejtik, mint a th-t az angol „think” szóban: *pizarra* (piTHÁrrá)."
+      },
+      {
+       "id": "i.4",
+       "lv": "A j betűt úgy ejtjük, mint a magyar h-t: *bajo* (BÁho)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Nyelvtan",
+   "groups": [
+    {
+     "title": "1. Az alany",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Az alany a *¿quién?* vagy a *¿qué?* kérdésre felel. A *quién* emberekre, a *qué* tárgyakra kérdez."
+      },
+      {
+       "id": "g1.2",
+       "es": "¿Quién canta? — Ella canta.",
+       "lv": "Ki énekel? — Ő (nő) énekel."
+      },
+      {
+       "id": "g1.3",
+       "es": "¿Qué hay aquí? — Aquí hay un libro.",
+       "lv": "Mi van itt? — Itt egy könyv van."
+      }
+     ]
+    },
+    {
+     "title": "2. A névelők",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "A spanyol főnévnek két neme lehet: hímnem és nőnem. A főnév előtt általában névelő áll. A magyarban nincs nyelvtani nem, ezért a főnevet mindig a névelőjével együtt tanuld meg: *la mesa* — az asztal, *el banco* — a pad."
+      },
+      {
+       "id": "g2.2",
+       "es": "el libro — los libros",
+       "lv": "határozott névelő, hímnem"
+      },
+      {
+       "id": "g2.3",
+       "es": "la mesa — las mesas",
+       "lv": "határozott névelő, nőnem"
+      },
+      {
+       "id": "g2.4",
+       "es": "un libro — unos libros",
+       "lv": "határozatlan névelő, hímnem: egy könyv — néhány könyv"
+      },
+      {
+       "id": "g2.5",
+       "es": "una mesa — unas mesas",
+       "lv": "határozatlan névelő, nőnem: egy asztal — néhány asztal"
+      },
+      {
+       "id": "g2.6",
+       "lv": "A névelőkről többet a „Névelők” nyelvtani oldalon találsz."
+      }
+     ]
+    },
+    {
+     "title": "3. Tulajdonnevek",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "A személynevek előtt nem használunk névelőt."
+      },
+      {
+       "id": "g3.2",
+       "es": "Luis juega, pero María canta.",
+       "lv": "Luis játszik, María viszont énekel."
+      }
+     ]
+    },
+    {
+     "title": "4. Az ige helye",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "A kijelentő mondatban általában először az alany áll, utána az ige. Ha a mondat az *aquí* vagy az *allí* szóval kezdődik, az ige gyakran közvetlenül utána következik."
+      },
+      {
+       "id": "g4.2",
+       "es": "Aquí cuelga un cuadro.",
+       "lv": "Itt egy kép lóg."
+      },
+      {
+       "id": "g4.3",
+       "es": "El cuadro cuelga aquí.",
+       "lv": "A kép itt lóg."
+      }
+     ]
+    },
+    {
+     "title": "5. állni / lenni / lógni",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "A német megmondja, hogy a tárgy áll, fekszik vagy lóg. A spanyol általában egyszerűen azt mondja: *hay* — van, található."
+      },
+      {
+       "id": "g5.2",
+       "es": "Aquí hay una mesa.",
+       "lv": "Itt egy asztal áll."
+      },
+      {
+       "id": "g5.3",
+       "es": "Aquí hay un libro.",
+       "lv": "Itt egy könyv van."
+      },
+      {
+       "id": "g5.4",
+       "lv": "Ha a tárgy lóg, azt is mondhatjuk: *cuelga*."
+      },
+      {
+       "id": "g5.5",
+       "es": "Allí cuelga una pizarra.",
+       "lv": "Ott egy tábla lóg."
+      },
+      {
+       "id": "g5.6",
+       "lv": "A *hay* alak után általában *un* vagy *una* áll, nem *el* vagy *la*. A *hay* többes számban sem változik: *hay dos libros*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Fordítsd le",
+   "intro": "Mondd spanyolul! A kártyán utána látható a válasz.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Számolsz?",
+       "es": "¿Haces cuentas?",
+       "also": [
+        "¿Tú haces cuentas?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Nem, nem számolok, rajzolok.",
+       "es": "No, no hago cuentas, dibujo."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Mi áll ott?",
+       "es": "¿Qué hay allí?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Ott egy asztal áll.",
+       "es": "Allí hay una mesa."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Mi van itt?",
+       "es": "¿Qué hay aquí?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Itt egy könyv van.",
+       "es": "Aquí hay un libro."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Vékony a könyv?",
+       "es": "¿Es fino el libro?",
+       "also": [
+        "¿El libro es fino?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Nem, a könyv vastag.",
+       "es": "No, el libro es grueso."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Mi vékony?",
+       "es": "¿Qué es fino?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "A füzet vékony.",
+       "es": "El cuaderno es fino."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Milyen a pad?",
+       "es": "¿Cómo es el banco?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "A pad alacsony.",
+       "es": "El banco es bajo."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Milyen az asztal?",
+       "es": "¿Cómo es la mesa?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Az asztal magas.",
+       "es": "La mesa es alta."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Van ott egy füzet?",
+       "es": "¿Hay un cuaderno allí?",
+       "also": [
+        "¿Allí hay un cuaderno?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Igen, ott van egy füzet.",
+       "es": "Sí, allí hay un cuaderno."
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Jön Pablo?",
+       "es": "¿Viene Pablo?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Nem, Pablo nem jön, hanem áll.",
+       "es": "No, Pablo no viene, está de pie."
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Mi lóg itt?",
+       "es": "¿Qué cuelga aquí?"
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Itt egy kép lóg.",
+       "es": "Aquí cuelga un cuadro."
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Mi lóg ott?",
+       "es": "¿Qué cuelga allí?"
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Ott egy tábla lóg.",
+       "es": "Allí cuelga una pizarra."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
