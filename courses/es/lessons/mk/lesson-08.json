@@ -1,0 +1,793 @@
+{
+ "id": "lesson8",
+ "title": "Лекција 8",
+ "subtitle": "Повратни глаголи, e → i / ie и a пред луѓе",
+ "intro": "Осма лекција: повратни глаголи, e → i и e → ie, a пред луѓе и занимања.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Дијалози / реченици",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "El profesor viene. Todos los alumnos se levantan y saludan al profesor. Dicen: «¡Buenos días, señor profesor!».",
+       "lv": "Учителот доаѓа. Сите ученици стануваат и го поздравуваат учителот. Тие велат: „Добро утро, господине учителу!“"
+      },
+      {
+       "id": "d.2",
+       "es": "El profesor saluda a los alumnos y dice: «Niños, ¡sentaos!».",
+       "lv": "Учителот ги поздравува учениците и вели: „Деца, седнете!“"
+      },
+      {
+       "id": "d.3",
+       "es": "Los alumnos se sientan y cogen los libros y los cuadernos.",
+       "lv": "Учениците седнуваат и ги земаат книгите и тетратките."
+      },
+      {
+       "id": "d.4",
+       "es": "El profesor pregunta a los alumnos, pero Pablo habla muy bajo.",
+       "lv": "Учителот ги прашува учениците, но Пабло зборува многу тивко."
+      },
+      {
+       "id": "d.5",
+       "es": "El profesor dice: «Pablo, ¡no hables bajo, habla alto!».",
+       "lv": "Учителот вели: „Пабло, не зборувај тивко, зборувај гласно!“"
+      },
+      {
+       "id": "d.6",
+       "es": "Ahora Pablo habla alto, todos los alumnos hablan alto.",
+       "lv": "Сега Пабло зборува гласно, сите ученици зборуваат гласно."
+      },
+      {
+       "id": "d.7",
+       "es": "El profesor dice: «Luis, ¡coge el libro y lee!».",
+       "lv": "Учителот вели: „Луис, земи ја книгата и читај!“"
+      },
+      {
+       "id": "d.8",
+       "es": "Luis no lee bien, lee mal.",
+       "lv": "Луис не чита добро, тој чита лошо."
+      },
+      {
+       "id": "d.9",
+       "es": "Dos alumnos no leen en voz alta. Leen en voz baja.",
+       "lv": "Двајца ученици не читаат гласно. Тие читаат тивко."
+      },
+      {
+       "id": "d.10",
+       "es": "El profesor dice: «¡Leed en voz alta y claro!».",
+       "lv": "Учителот вели: „Читајте гласно и јасно!“"
+      },
+      {
+       "id": "d.11",
+       "es": "Ahora todos los alumnos leen en voz alta y claro.",
+       "lv": "Сега сите ученици читаат гласно и јасно."
+      },
+      {
+       "id": "d.12",
+       "es": "Después los alumnos escriben.",
+       "lv": "Потоа учениците пишуваат."
+      },
+      {
+       "id": "d.13",
+       "es": "Por fin el profesor cuenta una historia y los alumnos escuchan.",
+       "lv": "Најпосле учителот раскажува приказна, а учениците слушаат."
+      },
+      {
+       "id": "d.14",
+       "es": "Es el obrero. Son dos obreros.",
+       "lv": "Тоа е работникот. Тоа се двајца работници."
+      },
+      {
+       "id": "d.15",
+       "es": "Es el molinero. Son tres molineros.",
+       "lv": "Тоа е мелничарот. Тоа се тројца мелничари."
+      },
+      {
+       "id": "d.16",
+       "es": "Es el carpintero. Son algunos carpinteros.",
+       "lv": "Тоа е столарот. Тоа се неколку столари."
+      },
+      {
+       "id": "d.17",
+       "es": "Es el panadero. Son muchos panaderos.",
+       "lv": "Тоа е пекарот. Тоа се многу пекари."
+      },
+      {
+       "id": "d.18",
+       "es": "Es el sastre. Son los sastres.",
+       "lv": "Тоа е кројачот. Тоа се кројачите."
+      },
+      {
+       "id": "d.19",
+       "es": "Es el jardinero. Son los jardineros.",
+       "lv": "Тоа е градинарот. Тоа се градинарите."
+      },
+      {
+       "id": "d.20",
+       "es": "Es un zapatero. Son zapateros.",
+       "lv": "Тоа е чевлар. Тоа се чевлари."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Зборови",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "todos",
+       "lv": "сите",
+       "ipa": "ТОдос"
+      },
+      {
+       "id": "v.2",
+       "es": "levantarse",
+       "lv": "станува",
+       "ipa": "лебанТАРсе"
+      },
+      {
+       "id": "v.3",
+       "es": "se levantan",
+       "lv": "стануваат",
+       "ipa": "се леБАНтан"
+      },
+      {
+       "id": "v.4",
+       "es": "saludar",
+       "lv": "поздравува",
+       "ipa": "салуДАР"
+      },
+      {
+       "id": "v.5",
+       "es": "buenos días",
+       "lv": "добро утро",
+       "ipa": "БУЕнос ДИас"
+      },
+      {
+       "id": "v.6",
+       "es": "bueno",
+       "lv": "добар",
+       "ipa": "БУЕно"
+      },
+      {
+       "id": "v.7",
+       "es": "la mañana",
+       "lv": "утро",
+       "ipa": "ла маЊАна"
+      },
+      {
+       "id": "v.8",
+       "es": "el señor",
+       "lv": "господин",
+       "ipa": "ел сеЊОР"
+      },
+      {
+       "id": "v.9",
+       "es": "los niños",
+       "lv": "деца",
+       "ipa": "лос НИњос"
+      },
+      {
+       "id": "v.10",
+       "es": "¡sentaos!",
+       "lv": "седнете!",
+       "ipa": "сенТАос"
+      },
+      {
+       "id": "v.11",
+       "es": "se sientan",
+       "lv": "тие седнуваат",
+       "ipa": "се СЈЕНтан"
+      },
+      {
+       "id": "v.12",
+       "es": "decir",
+       "lv": "вели, кажува",
+       "ipa": "деΘИР"
+      },
+      {
+       "id": "v.13",
+       "es": "dice",
+       "lv": "тој / таа вели",
+       "ipa": "ДИθе"
+      },
+      {
+       "id": "v.14",
+       "es": "hablar",
+       "lv": "зборува",
+       "ipa": "аБЛАР"
+      },
+      {
+       "id": "v.15",
+       "es": "habla",
+       "lv": "тој зборува",
+       "ipa": "Абла"
+      },
+      {
+       "id": "v.16",
+       "es": "muy",
+       "lv": "многу",
+       "ipa": "муј"
+      },
+      {
+       "id": "v.17",
+       "es": "en voz baja",
+       "lv": "тивко",
+       "ipa": "ен боθ БАха"
+      },
+      {
+       "id": "v.18",
+       "es": "en voz alta",
+       "lv": "гласно",
+       "ipa": "ен боθ АЛта"
+      },
+      {
+       "id": "v.19",
+       "es": "ahora",
+       "lv": "сега",
+       "ipa": "аОра"
+      },
+      {
+       "id": "v.20",
+       "es": "leer",
+       "lv": "чита",
+       "ipa": "леЕР"
+      },
+      {
+       "id": "v.21",
+       "es": "¡lee!",
+       "lv": "читај!",
+       "ipa": "ЛЕе"
+      },
+      {
+       "id": "v.22",
+       "es": "claro",
+       "lv": "јасно, разбирливо",
+       "ipa": "КЛАро"
+      },
+      {
+       "id": "v.23",
+       "es": "escribir",
+       "lv": "пишува",
+       "ipa": "ескриБИР"
+      },
+      {
+       "id": "v.24",
+       "es": "por fin",
+       "lv": "најпосле",
+       "ipa": "пор фин"
+      },
+      {
+       "id": "v.25",
+       "es": "contar",
+       "lv": "раскажува; исто така: брои",
+       "ipa": "конТАР"
+      },
+      {
+       "id": "v.26",
+       "es": "la historia",
+       "lv": "приказна",
+       "ipa": "ла исТОРја"
+      },
+      {
+       "id": "v.27",
+       "es": "escuchar",
+       "lv": "слуша",
+       "ipa": "ескуЧАР"
+      },
+      {
+       "id": "v.28",
+       "es": "escuchan",
+       "lv": "тие слушаат",
+       "ipa": "есКУчан"
+      },
+      {
+       "id": "v.29",
+       "es": "muchos",
+       "lv": "многу",
+       "ipa": "МУчос"
+      },
+      {
+       "id": "v.30",
+       "es": "el obrero",
+       "lv": "работник",
+       "ipa": "ел оБРЕро"
+      },
+      {
+       "id": "v.31",
+       "es": "el molinero",
+       "lv": "мелничар",
+       "ipa": "ел молиНЕро"
+      },
+      {
+       "id": "v.32",
+       "es": "el carpintero",
+       "lv": "столар",
+       "ipa": "ел карпинТЕро"
+      },
+      {
+       "id": "v.33",
+       "es": "el panadero",
+       "lv": "пекар",
+       "ipa": "ел панаДЕро"
+      },
+      {
+       "id": "v.34",
+       "es": "el sastre",
+       "lv": "кројач",
+       "ipa": "ел САСтре"
+      },
+      {
+       "id": "v.35",
+       "es": "el jardinero",
+       "lv": "градинар",
+       "ipa": "ел хардиНЕро"
+      },
+      {
+       "id": "v.36",
+       "es": "el zapatero",
+       "lv": "чевлар",
+       "ipa": "ел θапаТЕро"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Изговор",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Буквите ll и y пред самогласка звучат речиси како македонското ј. И на крајот од *muy* (муј) y звучи како кратко ј."
+      },
+      {
+       "id": "i.2",
+       "lv": "Буквата h не се изговара ни во средината на зборот: *ahora* (аОра)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Буквата c пред e и i и буквата z во Шпанија се изговараат како θ: *decir* (деΘИР), *voz* (боθ), *zapatero* (θапаТЕро)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Две соседни самогласки обично припаѓаат на два слога: *leer* (ле-ЕР), *lee* (ЛЕ-е)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Граматика",
+   "groups": [
+    {
+     "title": "1. e → i и e → ie",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "Кај некои глаголи во акцентираниот слог наместо e стои i или ie. Во формите за *nosotros* и *vosotros* акцентот е на наставката и e останува."
+      },
+      {
+       "id": "g1.1",
+       "es": "yo digo",
+       "lv": "јас велам"
+      },
+      {
+       "id": "g1.2",
+       "es": "tú dices",
+       "lv": "ти велиш"
+      },
+      {
+       "id": "g1.3",
+       "es": "él / ella dice",
+       "lv": "тој / таа вели"
+      },
+      {
+       "id": "g1.4",
+       "es": "nosotros decimos",
+       "lv": "ние велиме"
+      },
+      {
+       "id": "g1.5",
+       "es": "vosotros decís",
+       "lv": "вие велите"
+      },
+      {
+       "id": "g1.6",
+       "es": "ellos / ellas dicen",
+       "lv": "тие велат"
+      },
+      {
+       "id": "g1.7",
+       "lv": "*decir* е неправилен: *yo digo*. Слично е и e → ie: *sentarse* — *me siento*, *te sientas* (лекција 6)."
+      }
+     ],
+     "id": "g-decir"
+    },
+    {
+     "title": "2. Глаголи на -ir",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Глаголите на -ir ги имаат наставките -o, -es, -e, -imos, -ís, -en."
+      },
+      {
+       "id": "g2.1",
+       "es": "yo escribo",
+       "lv": "јас пишувам"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú escribes",
+       "lv": "ти пишуваш"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella escribe",
+       "lv": "тој / таа пишува"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros escribimos",
+       "lv": "ние пишуваме"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros escribís",
+       "lv": "вие пишувате"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas escriben",
+       "lv": "тие пишуваат"
+      }
+     ],
+     "id": "g-ir"
+    },
+    {
+     "title": "3. Повратни глаголи",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "На македонски повратните глаголи го имаат истото „се“ за сите лица: се мијам, се миеш, се мие. На шпански ова зборче се менува според лицето: *me, te, se, nos, os, se* — како кај *sentarse* во лекција 6."
+      },
+      {
+       "id": "g3.1",
+       "es": "yo me levanto",
+       "lv": "јас станувам"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú te levantas",
+       "lv": "ти стануваш"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella se levanta",
+       "lv": "тој / таа станува"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros nos levantamos",
+       "lv": "ние стануваме"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros os levantáis",
+       "lv": "вие станувате"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas se levantan",
+       "lv": "тие стануваат"
+      },
+      {
+       "id": "g3.7",
+       "lv": "Во заповедта *te, os, se* се пишуваат споено со глаголот: *¡siéntate!* (ти), *¡sentaos!* (вие), *¡siéntese!* (Вие, учтиво)."
+      }
+     ],
+     "id": "g-refl"
+    },
+    {
+     "title": "4. Заповед",
+     "items": [
+      {
+       "id": "g4.1",
+       "es": "¡habla!, ¡lee!, ¡escribe!, ¡di!",
+       "lv": "зборувај!, читај!, пишувај!, кажи!"
+      },
+      {
+       "id": "g4.2",
+       "es": "¡hablad!, ¡leed!, ¡escribid!, ¡decid!",
+       "lv": "зборувајте!, читајте!, пишувајте!, кажете!"
+      },
+      {
+       "id": "g4.3",
+       "lv": "Одречната заповед има друга форма: *¡No hables bajo!* — Не зборувај тивко! Засега научи ја оваа форма како готов израз."
+      }
+     ],
+     "id": "g-pav"
+    },
+    {
+     "title": "5. *contar* — брои и раскажува",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "*contar* значи и брои и раскажува: *cuenta los platos* — ги брои чиниите; *cuenta una historia* — раскажува приказна."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Вежба",
+   "intro": "Пред човек се става *a* (*al*, *a la*), а пред предмет — само член.",
+   "groups": [
+    {
+     "title": "Стави *al*, *a la*, *el* или *la*",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "es": "El niño saluda ... profesor.",
+       "answer": "El niño saluda al profesor."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "es": "El niño saluda ... profesora.",
+       "answer": "El niño saluda a la profesora."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "es": "El niño saluda ... joven.",
+       "answer": "El niño saluda a la joven."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "es": "El niño saluda ... alumno.",
+       "answer": "El niño saluda al alumno."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "es": "El niño saluda ... alumna.",
+       "answer": "El niño saluda a la alumna."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "es": "El alumno coge ... cubo.",
+       "answer": "El alumno coge el cubo."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "es": "El alumno coge ... plato.",
+       "answer": "El alumno coge el plato."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "es": "El alumno coge ... martillo.",
+       "answer": "El alumno coge el martillo."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "es": "El alumno coge ... llave.",
+       "answer": "El alumno coge la llave."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "es": "El alumno coge ... cuenco.",
+       "answer": "El alumno coge el cuenco."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "es": "El alumno coge ... aguja.",
+       "answer": "El alumno coge la aguja."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "es": "El alumno coge ... cuchillo.",
+       "answer": "El alumno coge el cuchillo."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "es": "El alumno coge ... espejo.",
+       "answer": "El alumno coge el espejo."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "es": "El alumno coge ... libro.",
+       "answer": "El alumno coge el libro."
+      },
+      {
+       "id": "f.15",
+       "type": "fill",
+       "es": "El alumno coge ... cuaderno.",
+       "answer": "El alumno coge el cuaderno."
+      },
+      {
+       "id": "f.16",
+       "type": "fill",
+       "es": "El alumno coge ... lápiz.",
+       "answer": "El alumno coge el lápiz."
+      },
+      {
+       "id": "f.17",
+       "type": "fill",
+       "es": "El alumno coge ... bolígrafo.",
+       "answer": "El alumno coge el bolígrafo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Преведи",
+   "intro": "Кажи на шпански. Одговорот потоа се гледа на картичката.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Поздрави ги учителот и учителката!",
+       "es": "¡Saluda al profesor y a la profesora!"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Кого поздравуваш?",
+       "es": "¿A quién saludas?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Ја поздравувам девојката.",
+       "es": "Saludo a la joven.",
+       "also": [
+        "Yo saludo a la joven."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Отворете ги сите прозорци!",
+       "es": "¡Abrid todas las ventanas!"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Ние ги отвораме сите прозорци.",
+       "es": "Abrimos todas las ventanas.",
+       "also": [
+        "Nosotros abrimos todas las ventanas."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Дали го отвори прозорецот?",
+       "es": "¿Has abierto la ventana?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Не, не го отворив прозорецот.",
+       "es": "No, no he abierto la ventana."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Сите ученици седнуваат.",
+       "es": "Todos los alumnos se sientan."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Пабло, седни!",
+       "es": "Pablo, ¡siéntate!"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Деца, седнете!",
+       "es": "Niños, ¡sentaos!"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Не зборувај тивко!",
+       "es": "¡No hables bajo!",
+       "also": [
+        "¡No hables en voz baja!"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Како зборува тој?",
+       "es": "¿Cómo habla?",
+       "also": [
+        "¿Cómo habla él?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Сите ученици зборуваат гласно.",
+       "es": "Todos los alumnos hablan alto.",
+       "also": [
+        "Todos los alumnos hablan en voz alta."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Кој чита гласно?",
+       "es": "¿Quién lee en voz alta?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Ученичката чита гласно и јасно.",
+       "es": "La alumna lee en voz alta y claro."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Читај добро!",
+       "es": "¡Lee bien!"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Читајте добро!",
+       "es": "¡Leed bien!"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Луис пишува добро, но Ана пишува лошо.",
+       "es": "Luis escribe bien, pero Ana escribe mal."
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Госпоѓо Гарсија, Ве молам, испејте песна!",
+       "es": "Señora García, ¡cante una canción, por favor!"
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Господине учителу, Ве молам, седнете!",
+       "es": "Señor profesor, ¡siéntese, por favor!"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

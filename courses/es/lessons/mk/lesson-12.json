@@ -1,0 +1,715 @@
+{
+ "id": "lesson12",
+ "title": "Лекција 12",
+ "subtitle": "Степени на споредба, que / como, возраст, придавки и бои",
+ "intro": "Дванаесетта лекција: степени на споредба, que и como, возраст, придавки и бои.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Дијалози / реченици",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Cómo te llamas? Me llamo Luis Hoyos.",
+       "lv": "Како се викаш? Се викам Луис Ојос."
+      },
+      {
+       "id": "d.2",
+       "es": "¿Cuántos hermanos tienes, Luis? Tengo un hermano.",
+       "lv": "Колку браќа имаш, Луис? Имам еден брат."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Cómo se llama? Se llama Mario.",
+       "lv": "Како се вика тој? Тој се вика Марио."
+      },
+      {
+       "id": "d.4",
+       "es": "¿Es alto Mario? No, es más bajo que yo.",
+       "lv": "Дали Марио е висок? Не, тој е понизок од мене."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Cuántos años tienes? Tengo doce años.",
+       "lv": "Колку години имаш? Имам дванаесет години."
+      },
+      {
+       "id": "d.6",
+       "es": "¿Cuántos años tiene Mario? Mario tiene diez años.",
+       "lv": "Колку години има Марио? Марио има десет години."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Cuántas hermanas tienes? Tengo dos hermanas.",
+       "lv": "Колку сестри имаш? Имам две сестри."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Cómo se llaman? Se llaman Isabel e Inés.",
+       "lv": "Како се викаат тие? Тие се викаат Исабел и Инес."
+      },
+      {
+       "id": "d.9",
+       "es": "Inés es mayor que yo; tiene trece años.",
+       "lv": "Инес е постара од мене; таа има тринаесет години."
+      },
+      {
+       "id": "d.10",
+       "es": "Tiene la misma edad que mi primo.",
+       "lv": "Таа е исто толку стара колку мојот братучед."
+      },
+      {
+       "id": "d.11",
+       "es": "¿Quién es el mayor? La abuela es la mayor.",
+       "lv": "Кој е најстар? Бабата е најстара."
+      },
+      {
+       "id": "d.12",
+       "es": "¿Quién es mayor, la profesora o el profesor?",
+       "lv": "Кој е постар, учителката или учителот?"
+      },
+      {
+       "id": "d.13",
+       "es": "La profesora tiene la misma edad que el profesor.",
+       "lv": "Учителката е исто толку стара колку учителот."
+      },
+      {
+       "id": "d.14",
+       "es": "¿Quién es la menor? Isabel es la menor.",
+       "lv": "Која е најмлада? Исабел е најмлада."
+      },
+      {
+       "id": "d.15",
+       "es": "El hermano es perezoso, pero la hermana es aplicada.",
+       "lv": "Братот е мрзлив, а сестрата е вредна."
+      },
+      {
+       "id": "d.16",
+       "es": "El alumno es bajo, pero el profesor es alto.",
+       "lv": "Ученикот е низок, а учителот е висок."
+      },
+      {
+       "id": "d.17",
+       "es": "La alumna es joven, pero la profesora es mayor.",
+       "lv": "Ученичката е млада, а учителката е постара."
+      },
+      {
+       "id": "d.18",
+       "es": "El hijo está sano, pero la hija está enferma.",
+       "lv": "Синот е здрав, а ќерката е болна."
+      },
+      {
+       "id": "d.19",
+       "es": "El bolígrafo es azul, el lápiz es marrón.",
+       "lv": "Пенкалото е сино, моливот е кафеав."
+      },
+      {
+       "id": "d.20",
+       "es": "La regla es amarilla, la goma de borrar es gris.",
+       "lv": "Линијарот е жолт, гумата за бришење е сива."
+      },
+      {
+       "id": "d.21",
+       "es": "El árbol es verde, la flor es roja.",
+       "lv": "Дрвото е зелено, цветот е црвен."
+      },
+      {
+       "id": "d.22",
+       "es": "La tinta es negra, la tiza es blanca.",
+       "lv": "Мастилото е црно, кредата е бела."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Зборови",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "llamarse",
+       "lv": "се вика",
+       "ipa": "јаМАРсе"
+      },
+      {
+       "id": "v.2",
+       "es": "¿cómo te llamas?",
+       "lv": "како се викаш?",
+       "ipa": "КОмо те ЈАмас"
+      },
+      {
+       "id": "v.3",
+       "es": "me llamo",
+       "lv": "се викам",
+       "ipa": "ме ЈАмо"
+      },
+      {
+       "id": "v.4",
+       "es": "el hoyo",
+       "lv": "јама",
+       "ipa": "ел Ојо"
+      },
+      {
+       "id": "v.5",
+       "es": "¿cuántos?, ¿cuántas?",
+       "lv": "колку?",
+       "ipa": "КУАНтос, КУАНтас"
+      },
+      {
+       "id": "v.6",
+       "es": "alto",
+       "lv": "висок",
+       "ipa": "АЛто"
+      },
+      {
+       "id": "v.7",
+       "es": "bajo",
+       "lv": "низок",
+       "ipa": "БАхо"
+      },
+      {
+       "id": "v.8",
+       "es": "más bajo que yo",
+       "lv": "понизок од мене",
+       "ipa": "мас БАхо ке јо"
+      },
+      {
+       "id": "v.9",
+       "es": "mayor",
+       "lv": "постар",
+       "ipa": "маЈОР"
+      },
+      {
+       "id": "v.10",
+       "es": "joven",
+       "lv": "млад",
+       "ipa": "ХОбен"
+      },
+      {
+       "id": "v.11",
+       "es": "menor",
+       "lv": "помлад",
+       "ipa": "меНОР"
+      },
+      {
+       "id": "v.12",
+       "es": "la misma edad que",
+       "lv": "исто толку стар колку",
+       "ipa": "ла МИСма еДАД ке"
+      },
+      {
+       "id": "v.13",
+       "es": "mi",
+       "lv": "мој, моја, мое",
+       "ipa": "ми"
+      },
+      {
+       "id": "v.14",
+       "es": "el primo",
+       "lv": "братучед",
+       "ipa": "ел ПРИмо"
+      },
+      {
+       "id": "v.15",
+       "es": "el mayor, la mayor",
+       "lv": "најстариот, најстарата",
+       "ipa": "ел маЈОР, ла маЈОР"
+      },
+      {
+       "id": "v.16",
+       "es": "el menor, la menor",
+       "lv": "најмладиот, најмладата",
+       "ipa": "ел меНОР, ла меНОР"
+      },
+      {
+       "id": "v.17",
+       "es": "perezoso",
+       "lv": "мрзлив",
+       "ipa": "переΘОсо"
+      },
+      {
+       "id": "v.18",
+       "es": "aplicado",
+       "lv": "вреден",
+       "ipa": "аплиКАдо"
+      },
+      {
+       "id": "v.19",
+       "es": "azul",
+       "lv": "син",
+       "ipa": "аΘУЛ"
+      },
+      {
+       "id": "v.20",
+       "es": "marrón",
+       "lv": "кафеав",
+       "ipa": "маРРОН"
+      },
+      {
+       "id": "v.21",
+       "es": "amarillo",
+       "lv": "жолт",
+       "ipa": "амаРИјо"
+      },
+      {
+       "id": "v.22",
+       "es": "la regla",
+       "lv": "линијар",
+       "ipa": "ла РРЕгла"
+      },
+      {
+       "id": "v.23",
+       "es": "gris",
+       "lv": "сив",
+       "ipa": "грис"
+      },
+      {
+       "id": "v.24",
+       "es": "el árbol",
+       "lv": "дрво",
+       "ipa": "ел АРбол"
+      },
+      {
+       "id": "v.25",
+       "es": "verde",
+       "lv": "зелен",
+       "ipa": "БЕРде"
+      },
+      {
+       "id": "v.26",
+       "es": "la flor",
+       "lv": "цвет",
+       "ipa": "ла флор"
+      },
+      {
+       "id": "v.27",
+       "es": "rojo",
+       "lv": "црвен",
+       "ipa": "РРохо"
+      },
+      {
+       "id": "v.28",
+       "es": "la tinta",
+       "lv": "мастило",
+       "ipa": "ла ТИНта"
+      },
+      {
+       "id": "v.29",
+       "es": "la tiza",
+       "lv": "креда",
+       "ipa": "ла ТИθа"
+      },
+      {
+       "id": "v.30",
+       "es": "blanco",
+       "lv": "бел",
+       "ipa": "БЛАНко"
+      },
+      {
+       "id": "v.31",
+       "es": "negro",
+       "lv": "црн",
+       "ipa": "НЕгро"
+      },
+      {
+       "id": "v.32",
+       "es": "el hijo, la hija",
+       "lv": "син, ќерка",
+       "ipa": "ел Ихо, ла Иха"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Изговор",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Буквите ll се изговараат речиси како македонското ј: *llamarse* (јаМАРсе), *amarillo* (амаРИјо)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Буквата r на почетокот на зборот и rr се изговараат со повеќе удари на јазикот: *rojo* (РРохо), *marrón* (маРРОН)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Буквата y пред самогласка звучи како ј: *mayor* (маЈОР), *hoyo* (Ојо)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Граматика",
+   "groups": [
+    {
+     "title": "Компаратив",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Компаративот се образува со *más* (повеќе) или *menos* (помалку) пред придавката. Се споредува со *que* (од, отколку)."
+      },
+      {
+       "id": "g1.2",
+       "es": "alto — más alto",
+       "lv": "висок — повисок"
+      },
+      {
+       "id": "g1.3",
+       "es": "bajo — más bajo",
+       "lv": "низок — понизок"
+      },
+      {
+       "id": "g1.4",
+       "es": "Mario es más bajo que yo.",
+       "lv": "Марио е понизок од мене."
+      }
+     ]
+    },
+    {
+     "title": "Еднаквост: *tan ... como*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Еднаквоста се изразува со *tan ... como* (исто толку ... колку). За возраст се вели *la misma edad que* или *tantos años como*."
+      },
+      {
+       "id": "g2.2",
+       "es": "Inés es tan alta como mi primo.",
+       "lv": "Инес е исто толку висока колку мојот братучед."
+      },
+      {
+       "id": "g2.3",
+       "es": "Inés tiene la misma edad que mi primo.",
+       "lv": "Инес е исто толку стара колку мојот братучед."
+      }
+     ]
+    },
+    {
+     "title": "Суперлатив",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Суперлативот се образува со определениот член и *más*: *el más alto, la más alta*."
+      },
+      {
+       "id": "g3.2",
+       "es": "Isabel es la más joven.",
+       "lv": "Исабел е најмлада."
+      },
+      {
+       "id": "g3.3",
+       "es": "La abuela es la mayor.",
+       "lv": "Бабата е најстара."
+      }
+     ]
+    },
+    {
+     "title": "Возраст: *mayor* и *menor*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "За возраст на луѓе обично се вели *mayor* (постар) и *menor* (помлад), а не *más viejo*."
+      },
+      {
+       "id": "g4.2",
+       "es": "Inés es mayor que yo.",
+       "lv": "Инес е постара од мене."
+      }
+     ]
+    },
+    {
+     "title": "Неправилни степени на споредба",
+     "items": [
+      {
+       "id": "g5.1",
+       "es": "bueno — mejor — el mejor",
+       "lv": "добар — подобар — најдобар"
+      },
+      {
+       "id": "g5.2",
+       "es": "malo — peor — el peor",
+       "lv": "лош — полош — најлош"
+      },
+      {
+       "id": "g5.3",
+       "es": "grande — mayor — el mayor",
+       "lv": "голем (стар) — поголем (постар) — најголем (најстар)"
+      },
+      {
+       "id": "g5.4",
+       "es": "pequeño — menor — el menor",
+       "lv": "мал (млад) — помал (помлад) — најмал (најмлад)"
+      },
+      {
+       "id": "g5.5",
+       "es": "mucho — más — el que más",
+       "lv": "многу — повеќе — најмногу"
+      },
+      {
+       "id": "g5.6",
+       "es": "poco — menos — el que menos",
+       "lv": "малку — помалку — најмалку"
+      }
+     ],
+     "id": "g-irr"
+    },
+    {
+     "title": "Бои",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Боите се придавки и се согласуваат со именката: *la flor es roja, el árbol es verde*. Зборовите на -e или на согласка (verde, azul, gris, marrón) не се менуваат по род."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Преведи",
+   "intro": "Кажи на шпански. Одговорот потоа се гледа на картичката.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Кој е постар, ти или јас?",
+       "es": "¿Quién es mayor, tú o yo?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ти си постар од мене.",
+       "es": "Eres mayor que yo.",
+       "also": [
+        "Tú eres mayor que yo."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Кој е најстар?",
+       "es": "¿Quién es el mayor?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Пабло е најстар.",
+       "es": "Pablo es el mayor."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Како се викаш?",
+       "es": "¿Cómo te llamas?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Се викам Хавиер.",
+       "es": "Me llamo Javier."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Како се вика тој?",
+       "es": "¿Cómo se llama?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Тој се вика Хуан.",
+       "es": "Se llama Juan."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Како се викате Вие?",
+       "es": "¿Cómo se llama usted?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Колку години имате Вие?",
+       "es": "¿Cuántos años tiene usted?",
+       "also": [
+        "¿Cuántos años tiene?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Имам 20 години.",
+       "es": "Tengo veinte años.",
+       "also": [
+        "Tengo 20 años."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Дали Марио е висок?",
+       "es": "¿Es alto Mario?",
+       "also": [
+        "¿Mario es alto?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Не, Марио не е висок, Родолфо е повисок.",
+       "es": "No, Mario no es alto, Rodolfo es más alto."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Кој е највисок?",
+       "es": "¿Quién es el más alto?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Педро е највисок.",
+       "es": "Pedro es el más alto."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Колку години има мајката?",
+       "es": "¿Cuántos años tiene la madre?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Мајката е исто толку стара колку таткото.",
+       "es": "La madre tiene la misma edad que el padre."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Колку сестри имаш?",
+       "es": "¿Cuántas hermanas tienes?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Имам три сестри.",
+       "es": "Tengo tres hermanas."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Како се викаат тие?",
+       "es": "¿Cómo se llaman?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Тие се викаат Исабел, Марта и Алма.",
+       "es": "Se llaman Isabel, Marta y Alma."
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Колку браќа имате Вие?",
+       "es": "¿Cuántos hermanos tiene usted?"
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Имам еден брат.",
+       "es": "Tengo un hermano."
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Какво е мастилото?",
+       "es": "¿De qué color es la tinta?",
+       "also": [
+        "¿Cómo es la tinta?"
+       ]
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "Тоа е црно.",
+       "es": "Es negra."
+      },
+      {
+       "id": "t.26",
+       "type": "translate",
+       "lv": "Каква е кредата?",
+       "es": "¿De qué color es la tiza?",
+       "also": [
+        "¿Cómo es la tiza?"
+       ]
+      },
+      {
+       "id": "t.27",
+       "type": "translate",
+       "lv": "Таа е бела.",
+       "es": "Es blanca."
+      },
+      {
+       "id": "t.28",
+       "type": "translate",
+       "lv": "Какви се цвеќињата?",
+       "es": "¿De qué color son las flores?",
+       "also": [
+        "¿Cómo son las flores?"
+       ]
+      },
+      {
+       "id": "t.29",
+       "type": "translate",
+       "lv": "Тие се сини, црвени, жолти и бели.",
+       "es": "Son azules, rojas, amarillas y blancas."
+      },
+      {
+       "id": "t.30",
+       "type": "translate",
+       "lv": "Дали братот е здрав?",
+       "es": "¿Está sano el hermano?",
+       "also": [
+        "¿El hermano está sano?"
+       ]
+      },
+      {
+       "id": "t.31",
+       "type": "translate",
+       "lv": "Да, братот е здрав, но сестрата е болна.",
+       "es": "Sí, el hermano está sano, pero la hermana está enferma."
+      },
+      {
+       "id": "t.32",
+       "type": "translate",
+       "lv": "Дали сте среќни?",
+       "es": "¿Sois felices?",
+       "also": [
+        "¿Son ustedes felices?"
+       ]
+      },
+      {
+       "id": "t.33",
+       "type": "translate",
+       "lv": "Да, ние сме среќни, бидејќи сме здрави.",
+       "es": "Sí, somos felices porque estamos sanos."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

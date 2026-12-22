@@ -1,0 +1,549 @@
+{
+ "id": "lesson14",
+ "title": "Лекција 14",
+ "subtitle": "tener que, querer, gustar",
+ "intro": "Четиринаесетта лекција: tener que (мора), querer (сака) и gustar (се допаѓа, вкусно е).",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Текст / Читање",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo tengo que estudiar porque quiero avanzar.",
+       "lv": "Јас морам да учам, бидејќи сакам да напредувам."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú tienes que estudiar porque quieres avanzar.",
+       "lv": "Ти мораш да учиш, бидејќи сакаш да напредуваш."
+      },
+      {
+       "id": "d.3",
+       "es": "Él tiene que estudiar porque quiere avanzar.",
+       "lv": "Тој мора да учи, бидејќи сака да напредува."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella tiene que estudiar porque quiere avanzar.",
+       "lv": "Таа мора да учи, бидејќи сака да напредува."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño tiene que estudiar porque quiere avanzar.",
+       "lv": "Детето мора да учи, бидејќи сака да напредува."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros tenemos que estudiar porque queremos avanzar.",
+       "lv": "Ние мораме да учиме, бидејќи сакаме да напредуваме."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros tenéis que estudiar porque queréis avanzar.",
+       "lv": "Вие морате да учите, бидејќи сакате да напредувате."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos tienen que estudiar porque quieren avanzar.",
+       "lv": "Тие мораат да учат, бидејќи сакаат да напредуваат."
+      },
+      {
+       "id": "d.9",
+       "es": "Yo no quiero comer la sopa porque no me gusta.",
+       "lv": "Јас не сакам да ја јадам супата, бидејќи не ми е вкусна."
+      },
+      {
+       "id": "d.10",
+       "es": "Tú no quieres comer la sopa porque no te gusta.",
+       "lv": "Ти не сакаш да ја јадеш супата, бидејќи не ти е вкусна."
+      },
+      {
+       "id": "d.11",
+       "es": "Él no quiere comer la sopa porque no le gusta.",
+       "lv": "Тој не сака да ја јаде супата, бидејќи не му е вкусна."
+      },
+      {
+       "id": "d.12",
+       "es": "Ella no quiere comer la sopa porque no le gusta.",
+       "lv": "Таа не сака да ја јаде супата, бидејќи не ѝ е вкусна."
+      },
+      {
+       "id": "d.13",
+       "es": "El niño no quiere comer la sopa porque no le gusta.",
+       "lv": "Детето не сака да ја јаде супата, бидејќи не му е вкусна."
+      },
+      {
+       "id": "d.14",
+       "es": "Nosotros no queremos comer la sopa porque no nos gusta.",
+       "lv": "Ние не сакаме да ја јадеме супата, бидејќи не ни е вкусна."
+      },
+      {
+       "id": "d.15",
+       "es": "Vosotros no queréis comer la sopa porque no os gusta.",
+       "lv": "Вие не сакате да ја јадете супата, бидејќи не ви е вкусна."
+      },
+      {
+       "id": "d.16",
+       "es": "Ellos no quieren comer la sopa porque no les gusta.",
+       "lv": "Тие не сакаат да ја јадат супата, бидејќи не им е вкусна."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Зборови",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "tener que",
+       "lv": "мора (да)",
+       "ipa": "теНЕР ке"
+      },
+      {
+       "id": "v.2",
+       "es": "yo tengo que",
+       "lv": "јас морам (да)"
+      },
+      {
+       "id": "v.3",
+       "es": "tú tienes que",
+       "lv": "ти мораш (да)"
+      },
+      {
+       "id": "v.4",
+       "es": "él tiene que",
+       "lv": "тој мора (да)"
+      },
+      {
+       "id": "v.5",
+       "es": "ella tiene que",
+       "lv": "таа мора (да)"
+      },
+      {
+       "id": "v.6",
+       "es": "nosotros tenemos que",
+       "lv": "ние мораме (да)"
+      },
+      {
+       "id": "v.7",
+       "es": "vosotros tenéis que",
+       "lv": "вие морате (да)"
+      },
+      {
+       "id": "v.8",
+       "es": "ellos tienen que",
+       "lv": "тие мораат (да)"
+      },
+      {
+       "id": "v.9",
+       "es": "estudiar",
+       "lv": "учи",
+       "ipa": "естуДЈАР"
+      },
+      {
+       "id": "v.10",
+       "es": "avanzar",
+       "lv": "напредува",
+       "ipa": "абанΘАР"
+      },
+      {
+       "id": "v.11",
+       "es": "querer",
+       "lv": "сака",
+       "ipa": "кеРЕР"
+      },
+      {
+       "id": "v.12",
+       "es": "yo quiero",
+       "lv": "јас сакам"
+      },
+      {
+       "id": "v.13",
+       "es": "tú quieres",
+       "lv": "ти сакаш"
+      },
+      {
+       "id": "v.14",
+       "es": "él quiere",
+       "lv": "тој сака"
+      },
+      {
+       "id": "v.15",
+       "es": "ella quiere",
+       "lv": "таа сака"
+      },
+      {
+       "id": "v.16",
+       "es": "nosotros queremos",
+       "lv": "ние сакаме"
+      },
+      {
+       "id": "v.17",
+       "es": "vosotros queréis",
+       "lv": "вие сакате"
+      },
+      {
+       "id": "v.18",
+       "es": "ellos quieren",
+       "lv": "тие сакаат"
+      },
+      {
+       "id": "v.19",
+       "es": "gustar",
+       "lv": "се допаѓа, вкусно е",
+       "ipa": "гусТАР"
+      },
+      {
+       "id": "v.20",
+       "es": "me gusta",
+       "lv": "ми се допаѓа, ми е вкусно",
+       "ipa": "ме ГУСта"
+      },
+      {
+       "id": "v.21",
+       "es": "no me gusta",
+       "lv": "не ми се допаѓа, не ми е вкусно",
+       "ipa": "но ме ГУСта"
+      },
+      {
+       "id": "v.22",
+       "es": "la sopa",
+       "lv": "супа",
+       "ipa": "ла СОпа"
+      },
+      {
+       "id": "v.23",
+       "es": "comer",
+       "lv": "јаде",
+       "ipa": "коМЕР"
+      },
+      {
+       "id": "v.24",
+       "es": "me",
+       "lv": "ми, мене",
+       "ipa": "ме"
+      },
+      {
+       "id": "v.25",
+       "es": "te",
+       "lv": "ти, тебе",
+       "ipa": "те"
+      },
+      {
+       "id": "v.26",
+       "es": "le",
+       "lv": "му, ѝ",
+       "ipa": "ле"
+      },
+      {
+       "id": "v.27",
+       "es": "nos",
+       "lv": "ни, нам",
+       "ipa": "нос"
+      },
+      {
+       "id": "v.28",
+       "es": "os",
+       "lv": "ви, вам",
+       "ipa": "ос"
+      },
+      {
+       "id": "v.29",
+       "es": "les",
+       "lv": "им",
+       "ipa": "лес"
+      },
+      {
+       "id": "v.30",
+       "es": "porque",
+       "lv": "бидејќи, зашто",
+       "ipa": "ПОРке"
+      },
+      {
+       "id": "v.31",
+       "es": "hoy",
+       "lv": "денес",
+       "ipa": "ој"
+      },
+      {
+       "id": "v.32",
+       "es": "comprar",
+       "lv": "купува",
+       "ipa": "комПРАР"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Граматика",
+   "groups": [
+    {
+     "title": "*tener que* — мора",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "*tener que* + основната форма на глаголот значи „мора да“. На македонски велиме „морам да учам“, „мораш да пишуваш“ — на шпански: *tengo que estudiar*, *tienes que escribir*."
+      },
+      {
+       "id": "g1.1",
+       "es": "yo tengo que estudiar",
+       "lv": "јас морам да учам"
+      },
+      {
+       "id": "g1.2",
+       "es": "tú tienes que estudiar",
+       "lv": "ти мораш да учиш"
+      },
+      {
+       "id": "g1.3",
+       "es": "él / ella tiene que estudiar",
+       "lv": "тој / таа мора да учи"
+      },
+      {
+       "id": "g1.4",
+       "es": "nosotros tenemos que estudiar",
+       "lv": "ние мораме да учиме"
+      },
+      {
+       "id": "g1.5",
+       "es": "vosotros tenéis que estudiar",
+       "lv": "вие морате да учите"
+      },
+      {
+       "id": "g1.6",
+       "es": "ellos / ellas tienen que estudiar",
+       "lv": "тие мораат да учат"
+      }
+     ],
+     "id": "g-tq"
+    },
+    {
+     "title": "*querer* — сака",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Во акцентираниот слог наместо e стои ie, како кај *cerrar*."
+      },
+      {
+       "id": "g2.1",
+       "es": "yo quiero",
+       "lv": "јас сакам"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú quieres",
+       "lv": "ти сакаш"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella quiere",
+       "lv": "тој / таа сака"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros queremos",
+       "lv": "ние сакаме"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros queréis",
+       "lv": "вие сакате"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas quieren",
+       "lv": "тие сакаат"
+      }
+     ],
+     "id": "g-querer"
+    },
+    {
+     "title": "*gustar* — се допаѓа, вкусно е",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "*gustar* се употребува како македонското „ми се допаѓа“: оној кому нешто му се допаѓа е *me, te, le, nos, os, les* (ми, ти, му ...), а она што се допаѓа е подмет."
+      },
+      {
+       "id": "g3.2",
+       "es": "Me gusta la sopa.",
+       "lv": "Супата ми е вкусна."
+      },
+      {
+       "id": "g3.3",
+       "es": "No le gusta la sopa.",
+       "lv": "Супата не му е вкусна."
+      },
+      {
+       "id": "g3.4",
+       "es": "Nos gustan las flores.",
+       "lv": "Цвеќињата ни се допаѓаат."
+      },
+      {
+       "id": "g3.5",
+       "lv": "Ако она што се допаѓа е во множина, се вели *gustan*."
+      }
+     ],
+     "id": "g-gustar"
+    },
+    {
+     "title": "Важно",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "На македонски по „мора“ стои „да“ и глаголот се менува според лицето: „морам да учам“, „мораш да пишуваш“, „мора да дојде“. На шпански се менува само *tener que*, а вториот глагол останува во основната форма."
+      },
+      {
+       "id": "g4.2",
+       "es": "Tengo que estudiar.",
+       "lv": "Морам да учам."
+      },
+      {
+       "id": "g4.3",
+       "es": "Tienes que escribir la carta.",
+       "lv": "Ти мораш да го напишеш писмото."
+      },
+      {
+       "id": "g4.4",
+       "es": "Tiene que venir hoy.",
+       "lv": "Тој мора да дојде денес."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Изговор",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Буквите qu се изговараат како к: *querer* (кеРЕР), *quiero* (КЈЕро)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Буквата g пред a, o и u звучи како македонското г: *gusta* (ГУСта)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Буквата z во Шпанија се изговара како θ: *avanzar* (абанΘАР)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Буквата h не се изговара, а oy звучи како ој: *hoy* (ој)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Преведи",
+   "intro": "Кажи на шпански. Одговорот потоа се гледа на картичката.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Кој сака вредно да учи?",
+       "es": "¿Quién quiere estudiar con aplicación?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Сите ученици сакаат вредно да учат.",
+       "es": "Todos los alumnos quieren estudiar con aplicación."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Кој мора да дојде денес?",
+       "es": "¿Quién tiene que venir hoy?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Јас морам да дојдам денес.",
+       "es": "Tengo que venir hoy.",
+       "also": [
+        "Hoy tengo que venir."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Ти мораш да го напишеш писмото.",
+       "es": "Tienes que escribir la carta."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Кој мора вредно да учи?",
+       "es": "¿Quién tiene que estudiar con aplicación?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Учениците мораат вредно да учат.",
+       "es": "Los alumnos tienen que estudiar con aplicación."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Не сакам да ја јадам супата, бидејќи не ми е вкусна.",
+       "es": "No quiero comer la sopa porque no me gusta."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Кој сака да ја јаде супата?",
+       "es": "¿Quién quiere comer la sopa?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Исабел сака да ја јаде супата.",
+       "es": "Isabel quiere comer la sopa."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Кој мора да ја прочита книгата?",
+       "es": "¿Quién tiene que leer el libro?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Братот мора да ја прочита книгата.",
+       "es": "El hermano tiene que leer el libro."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Не сакам да пеам.",
+       "es": "No quiero cantar."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Таткото мора да купи маса.",
+       "es": "El padre tiene que comprar una mesa."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

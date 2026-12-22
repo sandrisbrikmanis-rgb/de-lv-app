@@ -1,0 +1,875 @@
+{
+ "id": "lesson20",
+ "title": "Лекција 20",
+ "subtitle": "la casa, катови, de (од што), al / del",
+ "intro": "Дваесетта лекција: куќа, катови, редни броеви, материјал со de и зборови за време.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Текст / Читање",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Esta casa es alta.",
+       "lv": "Оваа куќа е висока."
+      },
+      {
+       "id": "d.2",
+       "es": "Tiene tres plantas.",
+       "lv": "Таа има три ката."
+      },
+      {
+       "id": "d.3",
+       "es": "En los muros hay ventanas y puertas.",
+       "lv": "Во надворешните ѕидови има прозорци и врати."
+      },
+      {
+       "id": "d.4",
+       "es": "Los muros son de piedra.",
+       "lv": "Надворешните ѕидови се од камен."
+      },
+      {
+       "id": "d.5",
+       "es": "Las paredes y las puertas son de madera.",
+       "lv": "Внатрешните ѕидови и вратите се од дрво."
+      },
+      {
+       "id": "d.6",
+       "es": "Las ventanas son de vidrio.",
+       "lv": "Прозорците се од стакло."
+      },
+      {
+       "id": "d.7",
+       "es": "En la casa hay diez pisos.",
+       "lv": "Во куќата има десет станови."
+      },
+      {
+       "id": "d.8",
+       "es": "Cada piso tiene tres habitaciones, un recibidor y una cocina.",
+       "lv": "Секој стан има три соби, претсобје и кујна."
+      },
+      {
+       "id": "d.9",
+       "es": "Debajo del tejado está el desván.",
+       "lv": "Под покривот е таванот."
+      },
+      {
+       "id": "d.10",
+       "es": "Debajo de la casa está el sótano.",
+       "lv": "Под куќата е подрумот."
+      },
+      {
+       "id": "d.11",
+       "es": "Sobre el tejado hay tres chimeneas.",
+       "lv": "На покривот има три оџаци."
+      },
+      {
+       "id": "d.12",
+       "es": "El deshollinador sube al tejado y limpia las chimeneas.",
+       "lv": "Оџачарот се качува на покривот и ги чисти оџаците."
+      },
+      {
+       "id": "d.13",
+       "es": "La ciudad tiene muchas casas.",
+       "lv": "Градот има многу куќи."
+      },
+      {
+       "id": "d.14",
+       "es": "En las casas hay muchos pisos.",
+       "lv": "Во куќите има многу станови."
+      },
+      {
+       "id": "d.15",
+       "es": "En los pisos viven muchas personas.",
+       "lv": "Во становите живеат многу луѓе."
+      },
+      {
+       "id": "d.16",
+       "es": "Todas las personas trabajan.",
+       "lv": "Сите луѓе работат."
+      },
+      {
+       "id": "d.17",
+       "es": "Todas las personas tienen que trabajar.",
+       "lv": "Сите луѓе мораат да работат."
+      },
+      {
+       "id": "d.18",
+       "es": "Vivimos en la cuarta planta.",
+       "lv": "Живееме на четвртиот кат."
+      },
+      {
+       "id": "d.19",
+       "es": "Tengo que subir la leña a la cuarta planta.",
+       "lv": "Морам да ги качам дрвата на четвртиот кат."
+      },
+      {
+       "id": "d.20",
+       "es": "Llevo la leña a la cocina.",
+       "lv": "Ги носам дрвата во кујната."
+      },
+      {
+       "id": "d.21",
+       "es": "Meto la leña en la estufa.",
+       "lv": "Ги ставам дрвата во печката."
+      },
+      {
+       "id": "d.22",
+       "es": "Enciendo la leña.",
+       "lv": "Ги запалувам дрвата."
+      },
+      {
+       "id": "d.23",
+       "es": "Pronto la leña arde con una llama clara y brillante.",
+       "lv": "Наскоро дрвата горат со светол, сјаен пламен."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Зборови",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "la casa",
+       "lv": "куќа",
+       "ipa": "ла КАса"
+      },
+      {
+       "id": "v.2",
+       "es": "la planta",
+       "lv": "кат",
+       "ipa": "ла ПЛАНта"
+      },
+      {
+       "id": "v.3",
+       "es": "el muro",
+       "lv": "ѕид (надворешен)",
+       "ipa": "ел МУро"
+      },
+      {
+       "id": "v.4",
+       "es": "la piedra",
+       "lv": "камен",
+       "ipa": "ла ПЈЕдра"
+      },
+      {
+       "id": "v.5",
+       "es": "la madera",
+       "lv": "дрво (материјал)",
+       "ipa": "ла маДЕра"
+      },
+      {
+       "id": "v.6",
+       "es": "la leña",
+       "lv": "дрва (за огрев)",
+       "ipa": "ла ЛЕња"
+      },
+      {
+       "id": "v.7",
+       "es": "el vidrio",
+       "lv": "стакло",
+       "ipa": "ел БИдрјо"
+      },
+      {
+       "id": "v.8",
+       "es": "de vidrio",
+       "lv": "од стакло",
+       "ipa": "де БИдрјо"
+      },
+      {
+       "id": "v.9",
+       "es": "el piso",
+       "lv": "стан",
+       "ipa": "ел ПИсо"
+      },
+      {
+       "id": "v.10",
+       "es": "el recibidor",
+       "lv": "претсобје",
+       "ipa": "ел рреθибиДОР"
+      },
+      {
+       "id": "v.11",
+       "es": "la cocina",
+       "lv": "кујна",
+       "ipa": "ла коΘИна"
+      },
+      {
+       "id": "v.12",
+       "es": "el tejado",
+       "lv": "покрив",
+       "ipa": "ел теХАдо"
+      },
+      {
+       "id": "v.13",
+       "es": "el desván",
+       "lv": "таван",
+       "ipa": "ел десБАН"
+      },
+      {
+       "id": "v.14",
+       "es": "el sótano",
+       "lv": "подрум",
+       "ipa": "ел СОтано"
+      },
+      {
+       "id": "v.15",
+       "es": "la chimenea",
+       "lv": "оџак",
+       "ipa": "ла чимеНЕа"
+      },
+      {
+       "id": "v.16",
+       "es": "el deshollinador",
+       "lv": "оџачар",
+       "ipa": "ел десојинаДОР"
+      },
+      {
+       "id": "v.17",
+       "es": "la ciudad",
+       "lv": "град",
+       "ipa": "ла θјуДАД"
+      },
+      {
+       "id": "v.18",
+       "es": "vivir",
+       "lv": "живее",
+       "ipa": "биБИР"
+      },
+      {
+       "id": "v.19",
+       "es": "llevar",
+       "lv": "носи",
+       "ipa": "јеБАР"
+      },
+      {
+       "id": "v.20",
+       "es": "subir",
+       "lv": "качува (нешто); се качува",
+       "ipa": "суБИР"
+      },
+      {
+       "id": "v.21",
+       "es": "meter",
+       "lv": "става внатре, пика",
+       "ipa": "меТЕР"
+      },
+      {
+       "id": "v.22",
+       "es": "la estufa",
+       "lv": "печка",
+       "ipa": "ла есТУфа"
+      },
+      {
+       "id": "v.23",
+       "es": "encender",
+       "lv": "запалува",
+       "ipa": "енθенДЕР"
+      },
+      {
+       "id": "v.24",
+       "es": "pronto",
+       "lv": "наскоро",
+       "ipa": "ПРОНто"
+      },
+      {
+       "id": "v.25",
+       "es": "arder",
+       "lv": "гори",
+       "ipa": "арДЕР"
+      },
+      {
+       "id": "v.26",
+       "es": "la llama",
+       "lv": "пламен",
+       "ipa": "ла ЈАма"
+      },
+      {
+       "id": "v.27",
+       "es": "claro",
+       "lv": "светол",
+       "ipa": "КЛАро"
+      },
+      {
+       "id": "v.28",
+       "es": "brillante",
+       "lv": "сјаен",
+       "ipa": "бриЈАНте"
+      },
+      {
+       "id": "v.29",
+       "es": "la puerta",
+       "lv": "врата",
+       "ipa": "ла ПУЕРта"
+      },
+      {
+       "id": "v.30",
+       "es": "la ventana",
+       "lv": "прозорец",
+       "ipa": "ла бенТАна"
+      },
+      {
+       "id": "v.31",
+       "es": "la persona",
+       "lv": "човек",
+       "ipa": "ла перСОна"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Граматика",
+   "groups": [
+    {
+     "title": "Кат и стан",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Во Шпанија кат е *la planta*, а стан — *el piso*. Во Мексико кат е *el piso*, а стан — *el departamento*."
+      },
+      {
+       "id": "g1.2",
+       "es": "Vivimos en la cuarta planta.",
+       "lv": "Живееме на четвртиот кат."
+      },
+      {
+       "id": "g1.3",
+       "es": "El piso tiene tres habitaciones.",
+       "lv": "Станот има три соби."
+      }
+     ],
+     "id": "g-stavs"
+    },
+    {
+     "title": "Редни броеви",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Редниот број се согласува со именката по род: *el cuarto piso*, *la cuarta planta*. *primero* и *tercero* пред именка од машки род го губат -o: *el primer piso*, *el tercer piso*."
+      },
+      {
+       "id": "g2.2",
+       "es": "primero, primera",
+       "lv": "прв, прва"
+      },
+      {
+       "id": "g2.3",
+       "es": "segundo, segunda",
+       "lv": "втор, втора"
+      },
+      {
+       "id": "g2.4",
+       "es": "tercero, tercera",
+       "lv": "трет, трета"
+      },
+      {
+       "id": "g2.5",
+       "es": "cuarto, cuarta",
+       "lv": "четврт, четврта"
+      },
+      {
+       "id": "g2.6",
+       "es": "quinto, quinta",
+       "lv": "петти, петта"
+      }
+     ],
+     "id": "g-karta"
+    },
+    {
+     "title": "Од што? — *de* + материјал",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Материјалот од кој е направено нешто се кажува со *de*, без член: *¿De qué son los muros?* — Од што се ѕидовите?"
+      },
+      {
+       "id": "g3.2",
+       "es": "Los muros son de piedra.",
+       "lv": "Надворешните ѕидови се од камен."
+      },
+      {
+       "id": "g3.3",
+       "es": "Las puertas son de madera.",
+       "lv": "Вратите се од дрво."
+      },
+      {
+       "id": "g3.4",
+       "es": "Las ventanas son de vidrio.",
+       "lv": "Прозорците се од стакло."
+      }
+     ],
+     "id": "g-de"
+    },
+    {
+     "title": "Кога? — зборови за време",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "На шпански „кога?“ е *¿cuándo?*. Чести зборови за време:"
+      },
+      {
+       "id": "g4.2",
+       "es": "de día",
+       "lv": "дење"
+      },
+      {
+       "id": "g4.3",
+       "es": "de noche",
+       "lv": "ноќе"
+      },
+      {
+       "id": "g4.4",
+       "es": "en verano",
+       "lv": "во лето"
+      },
+      {
+       "id": "g4.5",
+       "es": "en enero",
+       "lv": "во јануари"
+      },
+      {
+       "id": "g4.6",
+       "es": "hace tres días",
+       "lv": "пред три дена"
+      }
+     ],
+     "id": "g-kad"
+    },
+    {
+     "title": "Предлог + член",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "На шпански само два предлога се слеваат со членот: *a* + *el* = *al*, *de* + *el* = *del*. Другите остануваат одвоени."
+      },
+      {
+       "id": "g5.2",
+       "es": "a el tejado → al tejado",
+       "lv": "на покривот (накаде?)"
+      },
+      {
+       "id": "g5.3",
+       "es": "debajo de el tejado → debajo del tejado",
+       "lv": "под покривот"
+      },
+      {
+       "id": "g5.4",
+       "es": "a la cocina, de la casa",
+       "lv": "во кујната, од куќата"
+      },
+      {
+       "id": "g5.5",
+       "es": "en el piso",
+       "lv": "во станот (en не се слева)"
+      }
+     ],
+     "id": "g-al"
+    },
+    {
+     "title": "Именка + *de* + именка",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Она што на германски често е сложенка, на шпански, како и на македонски, често се кажува со предлог: *de*. Родот го одредува првиот збор (лекција 11). Некои се еден збор."
+      },
+      {
+       "id": "g6.2",
+       "es": "la puerta de la casa",
+       "lv": "вратата на куќата"
+      },
+      {
+       "id": "g6.3",
+       "es": "la casa de piedra",
+       "lv": "куќа од камен"
+      },
+      {
+       "id": "g6.4",
+       "es": "el deshollinador",
+       "lv": "оџачар"
+      },
+      {
+       "id": "g6.5",
+       "es": "la abuela",
+       "lv": "баба"
+      }
+     ],
+     "id": "g-salikt"
+    },
+    {
+     "title": "*encender* — запалува",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Во акцентираниот слог наместо e стои ie (како кај *querer*, *cerrar*)."
+      },
+      {
+       "id": "g7.1",
+       "es": "yo enciendo",
+       "lv": "јас запалувам"
+      },
+      {
+       "id": "g7.2",
+       "es": "tú enciendes",
+       "lv": "ти запалуваш"
+      },
+      {
+       "id": "g7.3",
+       "es": "él / ella enciende",
+       "lv": "тој / таа запалува"
+      },
+      {
+       "id": "g7.4",
+       "es": "nosotros encendemos",
+       "lv": "ние запалуваме"
+      },
+      {
+       "id": "g7.5",
+       "es": "vosotros encendéis",
+       "lv": "вие запалувате"
+      },
+      {
+       "id": "g7.6",
+       "es": "ellos / ellas encienden",
+       "lv": "тие запалуваат"
+      }
+     ],
+     "id": "g-encender"
+    },
+    {
+     "title": "*llevar* и *subir*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "*llevar* — носи (некаде), *subir* — качува нешто горе или се качува. Се менуваат како *cantar* и *vivir*."
+      },
+      {
+       "id": "g8.2",
+       "es": "Subo la leña a la cuarta planta.",
+       "lv": "Ги качувам дрвата на четвртиот кат."
+      },
+      {
+       "id": "g8.3",
+       "es": "El deshollinador sube al tejado.",
+       "lv": "Оџачарот се качува на покривот."
+      }
+     ],
+     "id": "g-subir"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Изговор",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Буквата h не се изговара: *deshollinador* (десојинаДОР)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Буквите ll се изговараат како ј: *llama* (ЈАма), *brillante* (бриЈАНте)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Буквата v се изговара како б: *vidrio* (БИдрјо), *vivir* (биБИР)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Буквите ch звучат како ч: *chimenea* (чимеНЕа)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Буквата c пред e и i во Шпанија се изговара како θ: *cocina* (коΘИна), *encender* (енθенДЕР)."
+      },
+      {
+       "id": "i.6",
+       "lv": "Буквата j се изговара како х: *tejado* (теХАдо)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Вежба",
+   "intro": "Каде? — *en*, накаде? — *a* (*al*). Запомни: *de* + *el* = *del*.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "es": "El lobo vive ... el bosque.",
+       "answer": "El lobo vive en el bosque."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "es": "Este hombre vive ... la casa.",
+       "answer": "Este hombre vive en la casa."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "es": "El deshollinador está ... el tejado.",
+       "answer": "El deshollinador está en el tejado."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "es": "El granjero trabaja ... el campo.",
+       "answer": "El granjero trabaja en el campo."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "es": "La granjera trabaja ... el prado.",
+       "answer": "La granjera trabaja en el prado."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "es": "El leñador sierra la madera ... el granero.",
+       "answer": "El leñador sierra la madera en el granero."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "es": "El alumno pone el vaso ... la cómoda.",
+       "answer": "El alumno pone el vaso en la cómoda."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "es": "El cazador va ... bosque.",
+       "answer": "El cazador va al bosque."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "es": "El gato se mete debajo ... banco.",
+       "answer": "El gato se mete debajo del banco."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "es": "La pelota rueda debajo ... armario.",
+       "answer": "La pelota rueda debajo del armario."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "es": "Este hombre cruza ... puente.",
+       "answer": "Este hombre cruza el puente."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "es": "Aquel hombre está debajo ... puente.",
+       "answer": "Aquel hombre está debajo del puente."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "es": "Hay un espejo ... la pared.",
+       "answer": "Hay un espejo en la pared."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "es": "El hermano pone el jarrón delante ... espejo.",
+       "answer": "El hermano pone el jarrón delante del espejo."
+      },
+      {
+       "id": "f.15",
+       "type": "fill",
+       "es": "Al niño le gusta ir ... la calle.",
+       "answer": "Al niño le gusta ir a la calle."
+      },
+      {
+       "id": "f.16",
+       "type": "fill",
+       "es": "Al niño le gusta jugar ... la calle.",
+       "answer": "Al niño le gusta jugar en la calle."
+      },
+      {
+       "id": "f.17",
+       "type": "fill",
+       "es": "Al niño le gusta jugar ... el jardín.",
+       "answer": "Al niño le gusta jugar en el jardín."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Преведи",
+   "intro": "Кажи на шпански. Одговорот потоа се гледа на картичката.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Што е високо?",
+       "es": "¿Qué es alto?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Колку катови има куќата?",
+       "es": "¿Cuántas plantas tiene la casa?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Каде се прозорците и вратите?",
+       "es": "¿Dónde hay ventanas y puertas?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Од што се ѕидовите?",
+       "es": "¿De qué son los muros?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Од што се вратите?",
+       "es": "¿De qué son las puertas?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Од што се прозорците?",
+       "es": "¿De qué son las ventanas?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Каде има десет станови?",
+       "es": "¿Dónde hay diez pisos?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Што има секој стан?",
+       "es": "¿Qué tiene cada piso?",
+       "also": [
+        "¿Qué hay en cada piso?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Каде е подрумот?",
+       "es": "¿Dónde está el sótano?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Каде е таванот?",
+       "es": "¿Dónde está el desván?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Каде има три оџаци?",
+       "es": "¿Dónde hay tres chimeneas?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Накаде се качува оџачарот?",
+       "es": "¿Adónde sube el deshollinador?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Каде стои тој?",
+       "es": "¿Dónde está?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Што прави тој?",
+       "es": "¿Qué hace?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Што има градот?",
+       "es": "¿Qué tiene la ciudad?"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Каде има многу станови?",
+       "es": "¿Dónde hay muchos pisos?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Каде живеат многу луѓе?",
+       "es": "¿Dónde viven muchas personas?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Кој работи?",
+       "es": "¿Quién trabaja?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Кој мора да работи?",
+       "es": "¿Quién tiene que trabajar?"
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "На кој кат живееш?",
+       "es": "¿En qué planta vives?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Каде мораш да ги однесеш дрвата?",
+       "es": "¿Adónde tienes que llevar la leña?"
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Каде ги ставаш дрвата?",
+       "es": "¿Dónde metes la leña?"
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Што запалуваш?",
+       "es": "¿Qué enciendes?"
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Што гори светло?",
+       "es": "¿Qué arde con una llama clara?"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

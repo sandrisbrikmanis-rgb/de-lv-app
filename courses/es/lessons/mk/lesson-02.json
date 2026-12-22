@@ -1,0 +1,510 @@
+{
+ "id": "lesson2",
+ "title": "Лекција 2",
+ "subtitle": "Дијалози, зборови, изговор, граматика и преведување",
+ "intro": "Втора лекција: дијалози, зборови, изговор, граматика и преведување. Тука се повторуваат и зборовите од лекција 1.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Дијалози / реченици",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Juegas? No, no juego, trabajo.",
+       "lv": "Дали играш? Не, не играм, работам."
+      },
+      {
+       "id": "d.2",
+       "es": "Pablo no pregunta, trabaja.",
+       "lv": "Пабло не прашува, тој работи."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Trabajas? No, no trabajo, canto.",
+       "lv": "Дали работиш? Не, не работам, пеам."
+      },
+      {
+       "id": "d.4",
+       "es": "¿Qué hace Pablo? Juega.",
+       "lv": "Што прави Пабло? Тој игра."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Qué hace María? Canta.",
+       "lv": "Што прави Марија? Таа пее."
+      },
+      {
+       "id": "d.6",
+       "es": "Pablo juega, pero María canta.",
+       "lv": "Пабло игра, но Марија пее."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Cantáis? No, no cantamos, trabajamos.",
+       "lv": "Дали пеете? Не, не пееме, работиме."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Qué hacen Pablo y María? Preguntan. No responden.",
+       "lv": "Што прават Пабло и Марија? Тие прашуваат. Не одговараат."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Quién trabaja? Nosotros trabajamos. Hacemos cuentas y dibujamos.",
+       "lv": "Кој работи? Ние работиме. Сметаме и цртаме."
+      },
+      {
+       "id": "d.10",
+       "es": "Vienen, preguntan, responden, trabajan, juegan, cantan, van.",
+       "lv": "Тие доаѓаат, прашуваат, одговараат, работат, играат, пеат, одат."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Зборови",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "jugar",
+       "ipa": "хуГАР",
+       "lv": "игра, си игра"
+      },
+      {
+       "id": "v.2",
+       "es": "no",
+       "ipa": "но",
+       "lv": "не"
+      },
+      {
+       "id": "v.3",
+       "es": "no",
+       "ipa": "но",
+       "lv": "не"
+      },
+      {
+       "id": "v.4",
+       "es": "trabajar",
+       "ipa": "трабаХАР",
+       "lv": "работи"
+      },
+      {
+       "id": "v.5",
+       "es": "preguntar",
+       "ipa": "прегунТАР",
+       "lv": "прашува"
+      },
+      {
+       "id": "v.6",
+       "es": "¿qué hace?",
+       "ipa": "ке Аθе",
+       "lv": "што прави тој / таа?"
+      },
+      {
+       "id": "v.7",
+       "es": "¿qué hacen?",
+       "ipa": "ке Аθен",
+       "lv": "што прават тие?"
+      },
+      {
+       "id": "v.8",
+       "es": "pero",
+       "ipa": "ПЕро",
+       "lv": "но"
+      },
+      {
+       "id": "v.9",
+       "es": "responder",
+       "ipa": "респонДЕР",
+       "lv": "одговара"
+      },
+      {
+       "id": "v.10",
+       "es": "hacer cuentas",
+       "ipa": "аΘЕР КУЕНтас",
+       "lv": "смета"
+      },
+      {
+       "id": "v.11",
+       "es": "dibujar",
+       "ipa": "дибуХАР",
+       "lv": "црта"
+      },
+      {
+       "id": "v.12",
+       "es": "María",
+       "ipa": "маРИа",
+       "lv": "Марија"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Изговор",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Буквата j звучи како македонското х, само посилно: *jugar* (хуГАР), *trabajar* (трабаХАР), *dibujar* (дибуХАР)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Буквата h не се изговара: *hacer* (аΘЕР)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Буквата c пред e и i во Шпанија се изговара со врвот на јазикот меѓу забите, како th во англискиот збор „think“. Во заградите тој глас го пишуваме θ: *hace* (Аθе)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Буквата g пред a, o и u звучи како македонското г: *jugar*, *pregunta*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Граматика",
+   "groups": [
+    {
+     "title": "1. Глаголи на -er",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Глаголите на -er ги имаат наставките -o, -es, -e, -emos, -éis, -en. Глаголите на -ar (како *trabajar*) ги имаат истите наставки како *cantar*."
+      }
+     ]
+    },
+    {
+     "id": "g-resp",
+     "title": "*responder*",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "yo respondo",
+       "lv": "јас одговарам"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú respondes",
+       "lv": "ти одговараш"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella responde",
+       "lv": "тој / таа одговара"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros respondemos",
+       "lv": "ние одговараме"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros respondéis",
+       "lv": "вие одговарате"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas responden",
+       "lv": "тие одговараат"
+      }
+     ]
+    },
+    {
+     "title": "*trabajar*",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "yo trabajo",
+       "lv": "јас работам"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú trabajas",
+       "lv": "ти работиш"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella trabaja",
+       "lv": "тој / таа работи"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros trabajamos",
+       "lv": "ние работиме"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros trabajáis",
+       "lv": "вие работите"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas trabajan",
+       "lv": "тие работат"
+      }
+     ]
+    },
+    {
+     "title": "*hacer* — прави",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Неправилна е само формата *yo hago*."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo hago",
+       "lv": "јас правам"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú haces",
+       "lv": "ти правиш"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella hace",
+       "lv": "тој / таа прави"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros hacemos",
+       "lv": "ние правиме"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros hacéis",
+       "lv": "вие правите"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas hacen",
+       "lv": "тие прават"
+      }
+     ]
+    },
+    {
+     "title": "*jugar* — игра",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "Во акцентираниот слог наместо u стои ue. Во формите за *nosotros* и *vosotros* акцентот е на наставката, затоа таму останува u."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo juego",
+       "lv": "јас играм"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú juegas",
+       "lv": "ти играш"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella juega",
+       "lv": "тој / таа игра"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros jugamos",
+       "lv": "ние играме"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros jugáis",
+       "lv": "вие играте"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas juegan",
+       "lv": "тие играат"
+      }
+     ]
+    },
+    {
+     "title": "2. Прашален збор",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Во прашалните реченици што почнуваат со прашален збор, на пример што? кој? зошто?, глаголот стои веднаш по прашалниот збор. Прашалните зборови имаат знак за акцент: *qué*, *quién*."
+      },
+      {
+       "id": "g6.2",
+       "es": "¿Qué haces?",
+       "lv": "Што правиш?"
+      },
+      {
+       "id": "g6.3",
+       "es": "¿Qué hace él?",
+       "lv": "Што прави тој?"
+      },
+      {
+       "id": "g6.4",
+       "es": "¿Qué hace ella?",
+       "lv": "Што прави таа?"
+      },
+      {
+       "id": "g6.5",
+       "es": "¿Qué hacen ellos?",
+       "lv": "Што прават тие?"
+      }
+     ]
+    },
+    {
+     "title": "3. Негација со no",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Негацијата *no* стои непосредно пред глаголот, исто како „не“ на македонски."
+      },
+      {
+       "id": "g7.2",
+       "es": "Él no viene.",
+       "lv": "Тој не доаѓа."
+      },
+      {
+       "id": "g7.3",
+       "es": "No cantan.",
+       "lv": "Тие не пеат."
+      },
+      {
+       "id": "g7.4",
+       "lv": "Во одговорот *no* може да стои двапати, исто како на македонски: „Не, не играм“."
+      },
+      {
+       "id": "g7.5",
+       "es": "No, no juego.",
+       "lv": "Не, не играм."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Преведи",
+   "intro": "Кажи на шпански. Одговорот потоа се гледа на картичката.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Кој прашува?",
+       "es": "¿Quién pregunta?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Пабло прашува.",
+       "es": "Pablo pregunta."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Тие прашуваат.",
+       "es": "Ellos preguntan.",
+       "also": [
+        "Preguntan."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Дали Пабло одговара?",
+       "es": "¿Responde Pablo?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Не, тој не одговара, тој прашува.",
+       "es": "No, él no responde, pregunta.",
+       "also": [
+        "No, no responde, pregunta."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Дали Пабло и Марија пеат?",
+       "es": "¿Cantan Pablo y María?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Не, тие не пеат, тие сметаат.",
+       "es": "No, no cantan, hacen cuentas.",
+       "also": [
+        "No, ellos no cantan, hacen cuentas."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Што правиш?",
+       "es": "¿Qué haces?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Стојам и пеам.",
+       "es": "Estoy de pie y canto."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Дали цртате?",
+       "es": "¿Dibujáis?",
+       "also": [
+        "¿Dibujáis vosotros?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Да, цртаме, но Марија игра.",
+       "es": "Sí, dibujamos, pero María juega."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Што правите?",
+       "es": "¿Qué hacéis?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Доаѓаме и одговараме.",
+       "es": "Venimos y respondemos."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Кој оди?",
+       "es": "¿Quién va?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Ние одиме.",
+       "es": "Nosotros vamos."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

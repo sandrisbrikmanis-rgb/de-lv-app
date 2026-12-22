@@ -1,0 +1,827 @@
+{
+ "id": "lesson6",
+ "title": "Лекција 6",
+ "subtitle": "Броеви, множина и форми на именките во множина",
+ "intro": "Шеста лекција: броеви, множина, дифтонзи и форми на именките во множина.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Дијалози / реченици",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Aquí hay un lápiz.",
+       "lv": "Тука има молив."
+      },
+      {
+       "id": "d.2",
+       "es": "Allí hay algunos cuchillos.",
+       "lv": "Таму има неколку ножеви."
+      },
+      {
+       "id": "d.3",
+       "es": "Eduardo coge un cuchillo, dos cuchillos, tres cuchillos.",
+       "lv": "Едуардо зема еден нож, два ножа, три ножа."
+      },
+      {
+       "id": "d.4",
+       "es": "Deja otra vez los cuchillos.",
+       "lv": "Тој повторно ги остава ножевите."
+      },
+      {
+       "id": "d.5",
+       "es": "Todos los cuchillos están afilados.",
+       "lv": "Сите ножеви се остри."
+      },
+      {
+       "id": "d.6",
+       "es": "Después coge otra vez un cuchillo.",
+       "lv": "Потоа тој повторно зема нож."
+      },
+      {
+       "id": "d.7",
+       "es": "Abre la navaja.",
+       "lv": "Тој го отвора џебното ноже."
+      },
+      {
+       "id": "d.8",
+       "es": "Coge el lápiz.",
+       "lv": "Тој го зема моливот."
+      },
+      {
+       "id": "d.9",
+       "es": "Le saca punta al lápiz.",
+       "lv": "Тој го шили моливот."
+      },
+      {
+       "id": "d.10",
+       "es": "Deja la navaja.",
+       "lv": "Тој го остава џебното ноже."
+      },
+      {
+       "id": "d.11",
+       "es": "Se sienta y dibuja.",
+       "lv": "Тој седнува и црта."
+      },
+      {
+       "id": "d.12",
+       "es": "¿Qué dibuja? Dibuja una llave.",
+       "lv": "Што црта тој? Тој црта клуч."
+      },
+      {
+       "id": "d.13",
+       "es": "Teresa dibuja una ventana y una pizarra.",
+       "lv": "Тереса црта прозорец и табла."
+      },
+      {
+       "id": "d.14",
+       "es": "Ana dibuja un jardín.",
+       "lv": "Ана црта градина."
+      },
+      {
+       "id": "d.15",
+       "es": "Aquí hay cuatro cucharas.",
+       "lv": "Тука има четири лажици."
+      },
+      {
+       "id": "d.16",
+       "es": "Allí hay cinco agujas.",
+       "lv": "Таму има пет игли."
+      },
+      {
+       "id": "d.17",
+       "es": "Teresa viene y cuenta las cucharas: es una cuchara; son dos, tres, cuatro cucharas.",
+       "lv": "Тереса доаѓа и ги брои лажиците: тоа е една лажица; тоа се две, три, четири лажици."
+      },
+      {
+       "id": "d.18",
+       "es": "Ana cuenta las agujas: es una aguja; son dos, tres, cuatro, cinco agujas.",
+       "lv": "Ана ги брои иглите: тоа е една игла; тоа се две, три, четири, пет игли."
+      },
+      {
+       "id": "d.19",
+       "es": "¿Cuántas agujas hay aquí? Aquí hay una aguja. Allí hay dos, tres, cuatro agujas.",
+       "lv": "Колку игли има тука? Тука има една игла. Таму има две, три, четири игли."
+      },
+      {
+       "id": "d.20",
+       "es": "Aquí hay cinco llaves. Allí hay seis cucharas.",
+       "lv": "Тука има пет клучеви. Таму има шест лажици."
+      },
+      {
+       "id": "d.21",
+       "es": "¿Qué es esto? Es un martillo. Son cinco martillos.",
+       "lv": "Што е тоа? Тоа е чекан. Тоа се пет чекани."
+      },
+      {
+       "id": "d.22",
+       "es": "Es una tapa. Son seis tapas.",
+       "lv": "Тоа е капак. Тоа се шест капаци."
+      },
+      {
+       "id": "d.23",
+       "es": "Es un cubo. Son siete cubos.",
+       "lv": "Тоа е кофа. Тоа се седум кофи."
+      },
+      {
+       "id": "d.24",
+       "es": "Es un plato. Son ocho platos.",
+       "lv": "Тоа е чинија. Тоа се осум чинии."
+      },
+      {
+       "id": "d.25",
+       "es": "Es un coche. Son nueve coches.",
+       "lv": "Тоа е автомобил. Тоа се девет автомобили."
+      },
+      {
+       "id": "d.26",
+       "es": "Es un trineo. Son diez trineos.",
+       "lv": "Тоа е санка. Тоа се десет санки."
+      },
+      {
+       "id": "d.27",
+       "es": "¿Cómo son las cosas?",
+       "lv": "Какви се предметите?"
+      },
+      {
+       "id": "d.28",
+       "es": "El martillo es pequeño. Los martillos son pequeños.",
+       "lv": "Чеканот е мал. Чеканите се мали."
+      },
+      {
+       "id": "d.29",
+       "es": "La tapa es grande. Las tapas son grandes.",
+       "lv": "Капакот е голем. Капаците се големи."
+      },
+      {
+       "id": "d.30",
+       "es": "El cubo está lleno. Los cubos están llenos.",
+       "lv": "Кофата е полна. Кофите се полни."
+      },
+      {
+       "id": "d.31",
+       "es": "El plato está vacío. Los platos están vacíos.",
+       "lv": "Чинијата е празна. Чиниите се празни."
+      },
+      {
+       "id": "d.32",
+       "es": "El coche es pesado. Los coches son pesados.",
+       "lv": "Автомобилот е тежок. Автомобилите се тешки."
+      },
+      {
+       "id": "d.33",
+       "es": "El trineo es ligero. Los trineos son ligeros.",
+       "lv": "Санката е лесна. Санките се лесни."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Зборови",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "hay",
+       "lv": "има, се наоѓа",
+       "ipa": "ај"
+      },
+      {
+       "id": "v.3",
+       "es": "algunos, algunas",
+       "lv": "неколку, некои",
+       "ipa": "алГУнос, алГУнас"
+      },
+      {
+       "id": "v.4",
+       "es": "dejar",
+       "lv": "остава",
+       "ipa": "деХАР"
+      },
+      {
+       "id": "v.5",
+       "es": "otra vez",
+       "lv": "повторно",
+       "ipa": "Отра беθ"
+      },
+      {
+       "id": "v.6",
+       "es": "abrir",
+       "lv": "отвора",
+       "ipa": "аБРИР"
+      },
+      {
+       "id": "v.7",
+       "es": "la navaja",
+       "lv": "џебно ноже",
+       "ipa": "ла наБАха"
+      },
+      {
+       "id": "v.8",
+       "es": "sacar punta",
+       "lv": "шили, зашилува",
+       "ipa": "саКАР ПУНта"
+      },
+      {
+       "id": "v.9",
+       "es": "le saca punta",
+       "lv": "тој го шили",
+       "ipa": "ле САка ПУНта"
+      },
+      {
+       "id": "v.10",
+       "es": "sentarse",
+       "lv": "седнува",
+       "ipa": "сенТАРсе"
+      },
+      {
+       "id": "v.11",
+       "es": "se sienta",
+       "lv": "тој / таа седнува",
+       "ipa": "се СЈЕНта"
+      },
+      {
+       "id": "v.12",
+       "es": "la llave",
+       "lv": "клуч",
+       "ipa": "ла ЈАбе"
+      },
+      {
+       "id": "v.13",
+       "es": "la ventana",
+       "lv": "прозорец",
+       "ipa": "ла бенТАна"
+      },
+      {
+       "id": "v.14",
+       "es": "la pizarra",
+       "lv": "табла",
+       "ipa": "ла пиΘАрра"
+      },
+      {
+       "id": "v.15",
+       "es": "el jardín",
+       "lv": "градина",
+       "ipa": "ел харДИН"
+      },
+      {
+       "id": "v.16",
+       "es": "la cuchara",
+       "lv": "лажица",
+       "ipa": "ла куЧАра"
+      },
+      {
+       "id": "v.17",
+       "es": "contar",
+       "lv": "брои",
+       "ipa": "конТАР"
+      },
+      {
+       "id": "v.18",
+       "es": "la aguja",
+       "lv": "игла",
+       "ipa": "ла аГУха"
+      },
+      {
+       "id": "v.19",
+       "es": "¿qué es esto?",
+       "lv": "што е тоа?",
+       "ipa": "ке ес ЕСто"
+      },
+      {
+       "id": "v.20",
+       "es": "el martillo",
+       "lv": "чекан",
+       "ipa": "ел марТИјо"
+      },
+      {
+       "id": "v.21",
+       "es": "los martillos",
+       "lv": "чекани",
+       "ipa": "лос марТИјос"
+      },
+      {
+       "id": "v.22",
+       "es": "la tapa",
+       "lv": "капак",
+       "ipa": "ла ТАпа"
+      },
+      {
+       "id": "v.23",
+       "es": "el plato",
+       "lv": "чинија",
+       "ipa": "ел ПЛАто"
+      },
+      {
+       "id": "v.24",
+       "es": "el coche",
+       "lv": "автомобил",
+       "ipa": "ел КОче"
+      },
+      {
+       "id": "v.25",
+       "es": "el trineo",
+       "lv": "санка",
+       "ipa": "ел триНЕо"
+      },
+      {
+       "id": "v.26",
+       "es": "la cosa",
+       "lv": "предмет, нешто",
+       "ipa": "ла КОса"
+      },
+      {
+       "id": "v.27",
+       "es": "las cosas",
+       "lv": "предмети, нешта",
+       "ipa": "лас КОсас"
+      },
+      {
+       "id": "v.28",
+       "es": "¿cómo son las cosas?",
+       "lv": "какви се предметите?",
+       "ipa": "КОмо сон лас КОсас"
+      },
+      {
+       "id": "v.29",
+       "es": "lleno",
+       "lv": "полн",
+       "ipa": "ЈЕно"
+      },
+      {
+       "id": "v.30",
+       "es": "vacío",
+       "lv": "празен",
+       "ipa": "баΘИо"
+      },
+      {
+       "id": "v.31",
+       "es": "pesado",
+       "lv": "тежок",
+       "ipa": "пеСАдо"
+      },
+      {
+       "id": "v.32",
+       "es": "ligero",
+       "lv": "лесен",
+       "ipa": "лиХЕро"
+      },
+      {
+       "id": "v.33",
+       "es": "el cubo",
+       "lv": "кофа",
+       "ipa": "ел КУбо"
+      },
+      {
+       "id": "v.34",
+       "es": "¿cuántos?, ¿cuántas?",
+       "lv": "колку?",
+       "ipa": "КУАНтос, КУАНтас"
+      },
+      {
+       "id": "v.35",
+       "es": "¿cuántas agujas?",
+       "lv": "колку игли?",
+       "ipa": "КУАНтас аГУхас"
+      },
+      {
+       "id": "v.36",
+       "es": "aquí, allí",
+       "lv": "тука, таму",
+       "ipa": "аКИ, аЈИ"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Изговор",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Дифтонзите ie, ue и ua се изговараат во еден слог: *siete* (СЈЕте), *nueve* (НУЕбе), *cuatro* (КУАтро)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Дифтонгот ei се изговара како македонското еј: *seis* (сејс)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Буквата c пред e и i и буквата z во Шпанија се изговараат како θ: *cinco* (ΘИНко), *diez* (дјеθ), *lápiz* (ЛАпиθ)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Буквата j се изговара како македонското х: *jardín* (харДИН), *aguja* (аГУха)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Граматика",
+   "groups": [
+    {
+     "title": "Броеви 1–10",
+     "items": [
+      {
+       "id": "g1.1",
+       "es": "uno",
+       "lv": "",
+       "ipa": "Уно"
+      },
+      {
+       "id": "g1.2",
+       "es": "dos",
+       "lv": "",
+       "ipa": "дос"
+      },
+      {
+       "id": "g1.3",
+       "es": "tres",
+       "lv": "",
+       "ipa": "трес"
+      },
+      {
+       "id": "g1.4",
+       "es": "cuatro",
+       "lv": "",
+       "ipa": "КУАтро"
+      },
+      {
+       "id": "g1.5",
+       "es": "cinco",
+       "lv": "",
+       "ipa": "ΘИНко"
+      },
+      {
+       "id": "g1.6",
+       "es": "seis",
+       "lv": "",
+       "ipa": "сејс"
+      },
+      {
+       "id": "g1.7",
+       "es": "siete",
+       "lv": "",
+       "ipa": "СЈЕте"
+      },
+      {
+       "id": "g1.8",
+       "es": "ocho",
+       "lv": "",
+       "ipa": "Очо"
+      },
+      {
+       "id": "g1.9",
+       "es": "nueve",
+       "lv": "",
+       "ipa": "НУЕбе"
+      },
+      {
+       "id": "g1.10",
+       "es": "diez",
+       "lv": "",
+       "ipa": "дјеθ"
+      }
+     ],
+     "id": "g-num"
+    },
+    {
+     "title": "Еден: *un*, *una*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Со именка бројот еден е *un* за машки род и *una* за женски род. При броење се вели *uno*."
+      },
+      {
+       "id": "g2.2",
+       "es": "un alumno",
+       "lv": "еден ученик"
+      },
+      {
+       "id": "g2.3",
+       "es": "una alumna",
+       "lv": "една ученичка"
+      },
+      {
+       "id": "g2.4",
+       "es": "un niño",
+       "lv": "едно дете"
+      }
+     ]
+    },
+    {
+     "title": "*es* и *son*",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Глаголот има форма за еднина и за множина: *es — son*, *está — están*."
+      },
+      {
+       "id": "g3.2",
+       "es": "El alumno es pequeño. Los alumnos son pequeños.",
+       "lv": "Ученикот е мал. Учениците се мали."
+      }
+     ]
+    },
+    {
+     "title": "Што е тоа?",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "На македонски велиме „тоа е“ и „тоа се“. На шпански се прашува *¿Qué es esto?* и се одговара само со *es* или *son*, без заменка."
+      },
+      {
+       "id": "g4.2",
+       "es": "Es un martillo.",
+       "lv": "Тоа е чекан."
+      },
+      {
+       "id": "g4.3",
+       "es": "Es una aguja.",
+       "lv": "Тоа е игла."
+      },
+      {
+       "id": "g4.4",
+       "es": "Son martillos.",
+       "lv": "Тоа се чекани."
+      },
+      {
+       "id": "g4.5",
+       "es": "Son agujas.",
+       "lv": "Тоа се игли."
+      }
+     ]
+    },
+    {
+     "title": "Санка",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Како и македонскиот збор „санка“, *el trineo* се употребува и во еднина и во множина: *un trineo, diez trineos*."
+      }
+     ]
+    },
+    {
+     "title": "Множина",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "На зборовите што завршуваат на самогласка им се додава -s. На зборовите што завршуваат на согласка им се додава -es. z преминува во c, а знакот за акцент понекогаш се губи."
+      },
+      {
+       "id": "g6.2",
+       "es": "el plato → los platos",
+       "lv": "чинија → чинии"
+      },
+      {
+       "id": "g6.3",
+       "es": "la llave → las llaves",
+       "lv": "клуч → клучеви"
+      },
+      {
+       "id": "g6.4",
+       "es": "el lápiz → los lápices",
+       "lv": "молив → моливи"
+      },
+      {
+       "id": "g6.5",
+       "es": "el jardín → los jardines",
+       "lv": "градина → градини"
+      },
+      {
+       "id": "g6.6",
+       "lv": "Наместо неопределен член, во множина често не стои никаков член: *Es un coche. — Son coches.*"
+      }
+     ]
+    },
+    {
+     "title": "Колку?",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*¿cuántos?* се вели пред зборови од машки род, *¿cuántas?* — пред зборови од женски род."
+      },
+      {
+       "id": "g7.2",
+       "es": "¿Cuántos platos?",
+       "lv": "Колку чинии?"
+      },
+      {
+       "id": "g7.3",
+       "es": "¿Cuántas agujas?",
+       "lv": "Колку игли?"
+      }
+     ]
+    },
+    {
+     "title": "*sentarse* — седнува",
+     "items": [
+      {
+       "id": "g8.0",
+       "lv": "*se* значи „се, себеси“. Во акцентираниот слог наместо e стои ie."
+      },
+      {
+       "id": "g8.1",
+       "es": "yo me siento",
+       "lv": "јас седнувам"
+      },
+      {
+       "id": "g8.2",
+       "es": "tú te sientas",
+       "lv": "ти седнуваш"
+      },
+      {
+       "id": "g8.3",
+       "es": "él / ella se sienta",
+       "lv": "тој / таа седнува"
+      },
+      {
+       "id": "g8.4",
+       "es": "nosotros nos sentamos",
+       "lv": "ние седнуваме"
+      },
+      {
+       "id": "g8.5",
+       "es": "vosotros os sentáis",
+       "lv": "вие седнувате"
+      },
+      {
+       "id": "g8.6",
+       "es": "ellos / ellas se sientan",
+       "lv": "тие седнуваат"
+      }
+     ],
+     "id": "g-sent"
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Преведи",
+   "intro": "Кажи на шпански. Одговорот потоа се гледа на картичката.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Пабло зема молив и црта.",
+       "es": "Pablo coge un lápiz y dibuja."
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Што црта тој?",
+       "es": "¿Qué dibuja?",
+       "also": [
+        "¿Qué dibuja él?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Тој црта кофа.",
+       "es": "Dibuja un cubo.",
+       "also": [
+        "Él dibuja un cubo."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Кој црта автомобил?",
+       "es": "¿Quién dibuja un coche?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Девојчето црта санка.",
+       "es": "La niña dibuja un trineo."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Колку игли има тука?",
+       "es": "¿Cuántas agujas hay aquí?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Тука има шест игли.",
+       "es": "Aquí hay seis agujas."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Колку чинии?",
+       "es": "¿Cuántos platos?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Земам три игли.",
+       "es": "Cojo tres agujas."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Оставам две игли.",
+       "es": "Dejo dos agujas."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Кој ги брои ножевите и чиниите?",
+       "es": "¿Quién cuenta los cuchillos y los platos?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Тоа е капак.",
+       "es": "Es una tapa.",
+       "also": [
+        "Esto es una tapa."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Тоа се капаци.",
+       "es": "Son tapas.",
+       "also": [
+        "Estas son tapas."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Тоа е молив.",
+       "es": "Es un lápiz.",
+       "also": [
+        "Esto es un lápiz."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Тоа се моливи.",
+       "es": "Son lápices.",
+       "also": [
+        "Estos son lápices."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Што прави учителот?",
+       "es": "¿Qué hace el profesor?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Учителот зема нож и го шили моливот.",
+       "es": "El profesor coge un cuchillo y le saca punta al lápiz."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Што е тоа?",
+       "es": "¿Qué es esto?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Тоа е пенкало.",
+       "es": "Es un bolígrafo.",
+       "also": [
+        "Esto es un bolígrafo."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Какво е пенкалото?",
+       "es": "¿Cómo es el bolígrafo?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Пенкалото е црно.",
+       "es": "El bolígrafo es negro."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

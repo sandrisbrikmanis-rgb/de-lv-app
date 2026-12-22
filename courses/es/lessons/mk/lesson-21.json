@@ -1,0 +1,794 @@
+{
+ "id": "lesson21",
+ "title": "Лекција 21",
+ "subtitle": "¿de dónde? / ¿adónde? / ¿dónde?, de / desde / con",
+ "intro": "Дваесет и прва лекција: ¿de dónde? (од каде?), ¿adónde? и ¿dónde?, предлозите de, desde и con.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Текст / Читање",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Los leñadores trabajan en el granero.",
+       "lv": "Дрвосекачите работат во плевната."
+      },
+      {
+       "id": "d.2",
+       "es": "Sierran y parten leña.",
+       "lv": "Тие пилат и цепат дрва."
+      },
+      {
+       "id": "d.3",
+       "es": "Tienen sierras y hachas.",
+       "lv": "Тие имаат пили и секири."
+      },
+      {
+       "id": "d.4",
+       "es": "Dos hombres sierran con una sierra; un hombre parte la leña con un hacha.",
+       "lv": "Двајца мажи пилат со една пила; еден маж ги цепи дрвата со секира."
+      },
+      {
+       "id": "d.5",
+       "es": "El padre está en el campo.",
+       "lv": "Таткото е на полето."
+      },
+      {
+       "id": "d.6",
+       "es": "Viene del campo.",
+       "lv": "Тој доаѓа од полето."
+      },
+      {
+       "id": "d.7",
+       "es": "Tiene un hacha en la mano.",
+       "lv": "Тој има секира во раката."
+      },
+      {
+       "id": "d.8",
+       "es": "Quiere ir al granero.",
+       "lv": "Тој сака да оди во плевната."
+      },
+      {
+       "id": "d.9",
+       "es": "Quiere ayudar a los leñadores.",
+       "lv": "Тој сака да им помогне на дрвосекачите."
+      },
+      {
+       "id": "d.10",
+       "es": "Un hombre baja de la montaña.",
+       "lv": "Еден маж слегува од планината."
+      },
+      {
+       "id": "d.11",
+       "es": "Cruza el puente y llega al patio.",
+       "lv": "Тој го преминува мостот и стигнува во дворот."
+      },
+      {
+       "id": "d.12",
+       "es": "Quiere hablar con el padre.",
+       "lv": "Тој сака да зборува со таткото."
+      },
+      {
+       "id": "d.13",
+       "es": "La madre sale de casa.",
+       "lv": "Мајката излегува од куќата."
+      },
+      {
+       "id": "d.14",
+       "es": "Va al patio y llama al padre.",
+       "lv": "Таа оди во дворот и го вика таткото."
+      },
+      {
+       "id": "d.15",
+       "es": "El padre sale del granero.",
+       "lv": "Таткото излегува од плевната."
+      },
+      {
+       "id": "d.16",
+       "es": "Saluda al hombre y entra con él en la habitación.",
+       "lv": "Тој го поздравува мажот и влегува со него во собата."
+      },
+      {
+       "id": "d.17",
+       "es": "La granjera sale de la cocina.",
+       "lv": "Фармерката излегува од кујната."
+      },
+      {
+       "id": "d.18",
+       "es": "Tiene que ir a buscar leche.",
+       "lv": "Таа мора да донесе млеко."
+      },
+      {
+       "id": "d.19",
+       "es": "Corre al sótano.",
+       "lv": "Таа брза во подрумот."
+      },
+      {
+       "id": "d.20",
+       "es": "Coge la leche.",
+       "lv": "Таа го зема млекото."
+      },
+      {
+       "id": "d.21",
+       "es": "Sube del sótano con un cubo.",
+       "lv": "Таа се качува од подрумот со кофа."
+      },
+      {
+       "id": "d.22",
+       "es": "Vuelve a la cocina.",
+       "lv": "Таа се враќа во кујната."
+      },
+      {
+       "id": "d.23",
+       "es": "Trabaja con aplicación en la cocina.",
+       "lv": "Таа вредно работи во кујната."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Зборови",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "el leñador",
+       "lv": "дрвосекач",
+       "ipa": "ел лењаДОР"
+      },
+      {
+       "id": "v.2",
+       "es": "serrar",
+       "lv": "пили",
+       "ipa": "сеРРАР"
+      },
+      {
+       "id": "v.3",
+       "es": "partir leña",
+       "lv": "цепи дрва",
+       "ipa": "парТИР ЛЕња"
+      },
+      {
+       "id": "v.4",
+       "es": "el hacha",
+       "lv": "секира",
+       "ipa": "ел Ача"
+      },
+      {
+       "id": "v.5",
+       "es": "de",
+       "lv": "но",
+       "ipa": "де"
+      },
+      {
+       "id": "v.6",
+       "es": "desde",
+       "lv": "од (од некое место)",
+       "ipa": "ДЕСде"
+      },
+      {
+       "id": "v.7",
+       "es": "con",
+       "lv": "со",
+       "ipa": "кон"
+      },
+      {
+       "id": "v.8",
+       "es": "ayudar",
+       "lv": "помага",
+       "ipa": "ајуДАР"
+      },
+      {
+       "id": "v.9",
+       "es": "salir de",
+       "lv": "излегува од",
+       "ipa": "саЛИР де"
+      },
+      {
+       "id": "v.10",
+       "es": "yo salgo",
+       "lv": "јас излегувам",
+       "ipa": "јо САЛго"
+      },
+      {
+       "id": "v.11",
+       "es": "tú sales",
+       "lv": "ти излегуваш",
+       "ipa": "ту САлес"
+      },
+      {
+       "id": "v.12",
+       "es": "él sale",
+       "lv": "тој излегува",
+       "ipa": "ел САле"
+      },
+      {
+       "id": "v.13",
+       "es": "bajar de",
+       "lv": "слегува од",
+       "ipa": "баХАР де"
+      },
+      {
+       "id": "v.14",
+       "es": "llamar",
+       "lv": "вика",
+       "ipa": "јаМАР"
+      },
+      {
+       "id": "v.15",
+       "es": "ir a buscar",
+       "lv": "оди да земе, донесува",
+       "ipa": "ир а бусКАР"
+      },
+      {
+       "id": "v.16",
+       "es": "correr",
+       "lv": "трча, брза",
+       "ipa": "коРРЕР"
+      },
+      {
+       "id": "v.17",
+       "es": "volver",
+       "lv": "се враќа",
+       "ipa": "болБЕР"
+      },
+      {
+       "id": "v.18",
+       "es": "encontrar",
+       "lv": "наоѓа",
+       "ipa": "енконТРАР"
+      },
+      {
+       "id": "v.19",
+       "es": "ver",
+       "lv": "гледа",
+       "ipa": "бер"
+      },
+      {
+       "id": "v.20",
+       "es": "tú ves",
+       "lv": "ти гледаш",
+       "ipa": "ту бес"
+      },
+      {
+       "id": "v.21",
+       "es": "él ve",
+       "lv": "тој гледа",
+       "ipa": "ел бе"
+      },
+      {
+       "id": "v.22",
+       "es": "con aplicación",
+       "lv": "вредно",
+       "ipa": "кон апликаΘЈОН"
+      },
+      {
+       "id": "v.23",
+       "es": "el granero",
+       "lv": "плевна",
+       "ipa": "ел граНЕро"
+      },
+      {
+       "id": "v.24",
+       "es": "el campo",
+       "lv": "поле",
+       "ipa": "ел КАМпо"
+      },
+      {
+       "id": "v.25",
+       "es": "la montaña",
+       "lv": "планина",
+       "ipa": "ла монТАња"
+      },
+      {
+       "id": "v.26",
+       "es": "el puente",
+       "lv": "мост",
+       "ipa": "ел ПУЕНте"
+      },
+      {
+       "id": "v.27",
+       "es": "el patio",
+       "lv": "двор",
+       "ipa": "ел ПАтјо"
+      },
+      {
+       "id": "v.28",
+       "es": "el sótano",
+       "lv": "подрум",
+       "ipa": "ел СОтано"
+      },
+      {
+       "id": "v.29",
+       "es": "la cocina",
+       "lv": "кујна",
+       "ipa": "ла коΘИна"
+      },
+      {
+       "id": "v.30",
+       "es": "la leche",
+       "lv": "млеко",
+       "ipa": "ла ЛЕче"
+      },
+      {
+       "id": "v.31",
+       "es": "el cubo",
+       "lv": "кофа",
+       "ipa": "ел КУбо"
+      },
+      {
+       "id": "v.32",
+       "es": "la sierra",
+       "lv": "пила",
+       "ipa": "ла СЈЕрра"
+      },
+      {
+       "id": "v.33",
+       "es": "llegar",
+       "lv": "стигнува, пристигнува",
+       "ipa": "јеГАР"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Граматика",
+   "groups": [
+    {
+     "title": "*de*, *desde*, *con*",
+     "items": [
+      {
+       "id": "g1.1",
+       "es": "de",
+       "lv": "од"
+      },
+      {
+       "id": "g1.2",
+       "es": "desde",
+       "lv": "од (од некое место; од некое време)"
+      },
+      {
+       "id": "g1.3",
+       "es": "con",
+       "lv": "со"
+      },
+      {
+       "id": "g1.4",
+       "es": "con el hombre",
+       "lv": "со мажот"
+      },
+      {
+       "id": "g1.5",
+       "es": "del campo",
+       "lv": "од полето"
+      },
+      {
+       "id": "g1.6",
+       "es": "de la cocina",
+       "lv": "од кујната"
+      },
+      {
+       "id": "g1.7",
+       "lv": "Именката по предлогот не се менува. *de* + *el* = *del* (лекција 19 и лекција 20)."
+      }
+     ],
+     "id": "g-de"
+    },
+    {
+     "title": "Од каде? — *¿de dónde?*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Германскиот има два збора за „од“ (aus и von), а на шпански, како и на македонски, доволен е еден — *de*. Како се врши движењето, покажува глаголот: *salir de* — излегува од, *sacar de* — вади од, *bajar de* — слегува од, *quitar de* — симнува од."
+      },
+      {
+       "id": "g2.2",
+       "es": "La granjera está en la cocina.",
+       "lv": "Фармерката е во кујната."
+      },
+      {
+       "id": "g2.3",
+       "es": "¿De dónde sale?",
+       "lv": "Од каде излегува таа?"
+      },
+      {
+       "id": "g2.4",
+       "es": "Sale de la cocina.",
+       "lv": "Таа излегува од кујната."
+      },
+      {
+       "id": "g2.5",
+       "es": "El libro está en el armario.",
+       "lv": "Книгата е во орманот."
+      },
+      {
+       "id": "g2.6",
+       "es": "Saco el libro del armario.",
+       "lv": "Ја вадам книгата од орманот."
+      },
+      {
+       "id": "g2.7",
+       "es": "El niño está en el tejado.",
+       "lv": "Момчето е на покривот."
+      },
+      {
+       "id": "g2.8",
+       "es": "Baja del tejado.",
+       "lv": "Тој слегува од покривот."
+      },
+      {
+       "id": "g2.9",
+       "es": "Quito el libro del armario.",
+       "lv": "Ја симнувам книгата од орманот."
+      }
+     ],
+     "id": "g-dedonde"
+    },
+    {
+     "title": "*¿de dónde?* / *¿adónde?* / *¿dónde?*",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "¿De dónde viene? — Viene del campo.",
+       "lv": "Од каде доаѓа тој? — Од полето."
+      },
+      {
+       "id": "g3.2",
+       "es": "¿Adónde va? — Va al granero.",
+       "lv": "Накаде оди тој? — Во плевната."
+      },
+      {
+       "id": "g3.3",
+       "es": "¿Dónde trabaja? — Trabaja en el granero.",
+       "lv": "Каде работи тој? — Во плевната."
+      }
+     ],
+     "id": "g-trisj"
+    },
+    {
+     "title": "Од некој човек — *de casa de*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Ако се доаѓа од некој човек (од неговиот дом), на шпански се вели *de casa de*: *Venimos de casa del amigo.* — Доаѓаме од пријателот."
+      }
+     ],
+     "id": "g-casade"
+    },
+    {
+     "title": "Материјал",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Материјалот од кој е направено нешто се кажува со *de* (лекција 20)."
+      },
+      {
+       "id": "g5.2",
+       "es": "Las puertas son de madera.",
+       "lv": "Вратите се од дрво."
+      },
+      {
+       "id": "g5.3",
+       "es": "Las ventanas son de vidrio.",
+       "lv": "Прозорците се од стакло."
+      },
+      {
+       "id": "g5.4",
+       "es": "Las almohadas son de plumas.",
+       "lv": "Перниците се од пердуви."
+      },
+      {
+       "id": "g5.5",
+       "es": "Con la lana se hace ropa.",
+       "lv": "Од волна се прави облека."
+      }
+     ],
+     "id": "g-mat"
+    },
+    {
+     "title": "*volver* и *volver a*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*volver* значи „се враќа“. *volver a* + основната форма на глаголот значи „повторно прави нешто“ (лекција 17)."
+      },
+      {
+       "id": "g6.2",
+       "es": "Vuelve a la cocina.",
+       "lv": "Таа се враќа во кујната."
+      },
+      {
+       "id": "g6.3",
+       "es": "Vuelve a trabajar.",
+       "lv": "Таа повторно работи."
+      }
+     ],
+     "id": "g-volver"
+    },
+    {
+     "title": "*salir* — излегува",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Формата на *salir* за „јас“ е *salgo*, а другите форми се правилни (како кај *vivir*)."
+      },
+      {
+       "id": "g7.1",
+       "es": "yo salgo",
+       "lv": "јас излегувам"
+      },
+      {
+       "id": "g7.2",
+       "es": "tú sales",
+       "lv": "ти излегуваш"
+      },
+      {
+       "id": "g7.3",
+       "es": "él / ella sale",
+       "lv": "тој / таа излегува"
+      },
+      {
+       "id": "g7.4",
+       "es": "nosotros salimos",
+       "lv": "ние излегуваме"
+      },
+      {
+       "id": "g7.5",
+       "es": "vosotros salís",
+       "lv": "вие излегувате"
+      },
+      {
+       "id": "g7.6",
+       "es": "ellos / ellas salen",
+       "lv": "тие излегуваат"
+      }
+     ],
+     "id": "g-salir"
+    },
+    {
+     "title": "*el hacha*, *un hacha*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "*hacha* е збор од женски род, но како и кај *el agua*, во еднина се вели *el hacha*, *un hacha*. Во множина — *las hachas*."
+      }
+     ],
+     "id": "g-hacha"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Изговор",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Буквата h не се изговара, но ch звучи како ч: *hacha* (Ача)."
+      },
+      {
+       "id": "i.2",
+       "lv": "ñ звучи како њ: *leñador* (лењаДОР)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Буквите ll се изговараат како ј: *llegar* (јеГАР), *llamar* (јаМАР)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Буквите rr се изговараат со повеќе удари на јазикот: *serrar* (сеРРАР), *correr* (коРРЕР)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Буквата j се изговара како х: *bajar* (баХАР)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Вежба",
+   "intro": "Одговори според текстот за читање.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "¿De dónde viene el padre? → El padre viene del campo.",
+       "lv": "прашање → одговор"
+      },
+      {
+       "id": "u.2",
+       "es": "¿Adónde quiere ir? → Quiere ir al granero.",
+       "lv": "прашање → одговор"
+      },
+      {
+       "id": "u.3",
+       "es": "¿Dónde habla con los leñadores? → Habla con los leñadores en el granero.",
+       "lv": "прашање → одговор"
+      },
+      {
+       "id": "u.4",
+       "es": "¿De dónde baja el hombre? → El hombre baja de la montaña.",
+       "lv": "прашање → одговор"
+      },
+      {
+       "id": "u.5",
+       "es": "¿Adónde llega? → Llega al patio.",
+       "lv": "прашање → одговор"
+      },
+      {
+       "id": "u.6",
+       "es": "¿Dónde encuentra al padre? → Encuentra al padre en el patio.",
+       "lv": "прашање → одговор"
+      },
+      {
+       "id": "u.7",
+       "es": "¿De dónde sale la madre? → La madre sale de casa.",
+       "lv": "прашање → одговор"
+      },
+      {
+       "id": "u.8",
+       "es": "¿Adónde va? → Va al patio.",
+       "lv": "прашање → одговор"
+      },
+      {
+       "id": "u.9",
+       "es": "¿Dónde ve al hombre? → Ve al hombre en el patio.",
+       "lv": "прашање → одговор"
+      },
+      {
+       "id": "u.10",
+       "es": "¿De dónde sale la granjera? → La granjera sale de la cocina.",
+       "lv": "прашање → одговор"
+      },
+      {
+       "id": "u.11",
+       "es": "¿Adónde corre? → Corre al sótano.",
+       "lv": "прашање → одговор"
+      },
+      {
+       "id": "u.12",
+       "es": "¿Dónde hay un cubo con leche? → Hay un cubo con leche en el sótano.",
+       "lv": "прашање → одговор"
+      },
+      {
+       "id": "u.13",
+       "es": "¿De dónde sube? → Sube del sótano.",
+       "lv": "прашање → одговор"
+      },
+      {
+       "id": "u.14",
+       "es": "¿Adónde vuelve? → Vuelve a la cocina.",
+       "lv": "прашање → одговор"
+      },
+      {
+       "id": "u.15",
+       "es": "¿Dónde trabaja con aplicación? → Trabaja con aplicación en la cocina.",
+       "lv": "прашање → одговор"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Преведи",
+   "intro": "Кажи на шпански. Одговорот потоа се гледа на картичката.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Сите тетратки се во чантата.",
+       "es": "Todos los cuadernos están en la mochila."
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ги вадам тетратките од чантата.",
+       "es": "Saco los cuadernos de la mochila."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Го вадам часовникот од џебот.",
+       "es": "Saco el reloj del bolsillo."
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Кофа со млеко стои во подрумот.",
+       "es": "Hay un cubo con leche en el sótano.",
+       "also": [
+        "El cubo con leche está en el sótano."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Ја изнесувам кофата од подрумот.",
+       "es": "Saco el cubo del sótano.",
+       "also": [
+        "Subo el cubo del sótano."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Ја симнувам капата од главата.",
+       "es": "Me quito el gorro de la cabeza.",
+       "also": [
+        "Me quito el gorro."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Сликата виси на ѕидот.",
+       "es": "El cuadro está en la pared.",
+       "also": [
+        "El cuadro cuelga de la pared."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Таткото ја симнува сликата од ѕидот.",
+       "es": "El padre quita el cuadro de la pared."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Нотите лежат на пијаното.",
+       "es": "Las partituras están sobre el piano.",
+       "also": [
+        "Las partituras están en el piano."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ги симнувам нотите од пијаното.",
+       "es": "Quito las partituras del piano."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Доаѓаме од пријателот.",
+       "es": "Venimos de casa del amigo."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Доаѓаме од пријателката.",
+       "es": "Venimos de casa de la amiga."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Доаѓаме од учителот.",
+       "es": "Venimos de casa del profesor."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Сите доаѓаат од пријателот, од пријателката, од учителот.",
+       "es": "Todos vienen de casa del amigo, de la amiga y del profesor."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

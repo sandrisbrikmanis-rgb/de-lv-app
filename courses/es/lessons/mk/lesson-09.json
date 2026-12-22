@@ -1,0 +1,557 @@
+{
+ "id": "lesson9",
+ "title": "Лекција 9",
+ "subtitle": "Повеќе предмети, este / aquel, еднина и множина",
+ "intro": "Деветта лекција: множина на именките, показните заменки este и aquel, вежби и преведување.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Дијалози / реченици",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Aquí hay varios cuadernos.",
+       "lv": "Тука има повеќе тетратки."
+      },
+      {
+       "id": "d.2",
+       "es": "Allí hay varios lápices.",
+       "lv": "Таму има повеќе моливи."
+      },
+      {
+       "id": "d.3",
+       "es": "Cojo un cuaderno.",
+       "lv": "Земам тетратка."
+      },
+      {
+       "id": "d.4",
+       "es": "Abro el cuaderno.",
+       "lv": "Ја отворам тетратката."
+      },
+      {
+       "id": "d.5",
+       "es": "Cojo también un lápiz.",
+       "lv": "Земам и молив."
+      },
+      {
+       "id": "d.6",
+       "es": "Le saco punta al lápiz.",
+       "lv": "Го шилам моливот."
+      },
+      {
+       "id": "d.7",
+       "es": "Me siento y escribo despacio.",
+       "lv": "Седнувам и пишувам бавно."
+      },
+      {
+       "id": "d.8",
+       "es": "Escribo rápido.",
+       "lv": "Пишувам брзо."
+      },
+      {
+       "id": "d.9",
+       "es": "Ya no escribo.",
+       "lv": "Веќе не пишувам."
+      },
+      {
+       "id": "d.10",
+       "es": "Cierro el cuaderno.",
+       "lv": "Ја затворам тетратката."
+      },
+      {
+       "id": "d.11",
+       "es": "Dejo el lápiz.",
+       "lv": "Го оставам моливот."
+      },
+      {
+       "id": "d.12",
+       "es": "Estoy sentado tranquilamente.",
+       "lv": "Седам мирно."
+      },
+      {
+       "id": "d.13",
+       "es": "Esta carta es larga.",
+       "lv": "Ова писмо е долго."
+      },
+      {
+       "id": "d.14",
+       "es": "Este libro es grueso.",
+       "lv": "Оваа книга е дебела."
+      },
+      {
+       "id": "d.15",
+       "es": "Este cuenco está limpio.",
+       "lv": "Овој сад е чист."
+      },
+      {
+       "id": "d.16",
+       "es": "Estas cartas son largas.",
+       "lv": "Овие писма се долги."
+      },
+      {
+       "id": "d.17",
+       "es": "Aquella carta es corta.",
+       "lv": "Она писмо е кратко."
+      },
+      {
+       "id": "d.18",
+       "es": "Aquel libro es fino.",
+       "lv": "Онаа книга е тенка."
+      },
+      {
+       "id": "d.19",
+       "es": "Aquel cuenco está sucio.",
+       "lv": "Оној сад е валкан."
+      },
+      {
+       "id": "d.20",
+       "es": "Aquellas cartas son cortas.",
+       "lv": "Оние писма се кратки."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Зборови",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "varios, varias",
+       "lv": "повеќе, неколку",
+       "ipa": "БАрјос, БАрјас"
+      },
+      {
+       "id": "v.2",
+       "es": "también",
+       "lv": "исто така, и",
+       "ipa": "тамБЈЕН"
+      },
+      {
+       "id": "v.3",
+       "es": "despacio",
+       "lv": "бавно",
+       "ipa": "десПАθјо"
+      },
+      {
+       "id": "v.4",
+       "es": "rápido",
+       "lv": "брзо",
+       "ipa": "РРАпидо"
+      },
+      {
+       "id": "v.5",
+       "es": "más",
+       "lv": "повеќе",
+       "ipa": "мас"
+      },
+      {
+       "id": "v.6",
+       "es": "ya no",
+       "lv": "веќе не",
+       "ipa": "ја но"
+      },
+      {
+       "id": "v.7",
+       "es": "cerrar",
+       "lv": "затвора",
+       "ipa": "θеРРАР"
+      },
+      {
+       "id": "v.8",
+       "es": "cierro",
+       "lv": "јас затворам",
+       "ipa": "ΘЈЕрро"
+      },
+      {
+       "id": "v.9",
+       "es": "tranquilamente",
+       "lv": "мирно",
+       "ipa": "транкилаМЕНте"
+      },
+      {
+       "id": "v.10",
+       "es": "este, esta",
+       "lv": "овој, оваа, ова",
+       "ipa": "ЕСте, ЕСта"
+      },
+      {
+       "id": "v.11",
+       "es": "aquel, aquella",
+       "lv": "оној, онаа, она (подалеку)",
+       "ipa": "аКЕЛ, аКЕја"
+      },
+      {
+       "id": "v.12",
+       "es": "la carta",
+       "lv": "писмо",
+       "ipa": "ла КАРта"
+      },
+      {
+       "id": "v.13",
+       "es": "las cartas",
+       "lv": "писма",
+       "ipa": "лас КАРтас"
+      },
+      {
+       "id": "v.14",
+       "es": "largo",
+       "lv": "долг",
+       "ipa": "ЛАРго"
+      },
+      {
+       "id": "v.15",
+       "es": "corto",
+       "lv": "краток",
+       "ipa": "КОРто"
+      },
+      {
+       "id": "v.16",
+       "es": "limpio",
+       "lv": "чист",
+       "ipa": "ЛИМпјо"
+      },
+      {
+       "id": "v.17",
+       "es": "sucio",
+       "lv": "валкан",
+       "ipa": "СУθјо"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Граматика",
+   "groups": [
+    {
+     "title": "Показни заменки",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "*este* (овој) покажува нешто што е блиску, *aquel* (оној) — нешто што е подалеку. Тие се согласуваат со именката по род и број. Постои и *ese* (тој) — за нешто што е блиску до слушателот."
+      },
+      {
+       "id": "g1.2",
+       "es": "este, esta, estos, estas",
+       "lv": "овој, оваа, овие (множина за двата рода)"
+      },
+      {
+       "id": "g1.3",
+       "es": "aquel, aquella, aquellos, aquellas",
+       "lv": "оној, онаа, оние (множина за двата рода)"
+      }
+     ]
+    },
+    {
+     "title": "Еднина",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "este lápiz",
+       "lv": "овој молив"
+      },
+      {
+       "id": "g2.2",
+       "es": "aquella goma de borrar",
+       "lv": "онаа гума за бришење"
+      },
+      {
+       "id": "g2.3",
+       "es": "este cuaderno",
+       "lv": "оваа тетратка"
+      },
+      {
+       "id": "g2.4",
+       "lv": "Во шпанскиот формите за предметот се исти: *Cojo este lápiz.*"
+      }
+     ],
+     "id": "g-vsk"
+    },
+    {
+     "title": "Множина",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "estos lápices",
+       "lv": "овие моливи"
+      },
+      {
+       "id": "g3.2",
+       "es": "aquellas gomas de borrar",
+       "lv": "оние гуми за бришење"
+      },
+      {
+       "id": "g3.3",
+       "es": "estos cuadernos",
+       "lv": "овие тетратки"
+      }
+     ]
+    },
+    {
+     "title": "Не се употребува член",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Ако пред именката стои показна заменка или број, не се употребува член. Исклучок: по *todos*, *todas* се употребува член."
+      },
+      {
+       "id": "g4.2",
+       "es": "muchos cuadernos, varios niños, algunos libros",
+       "lv": "многу тетратки, повеќе деца, неколку книги"
+      },
+      {
+       "id": "g4.3",
+       "es": "este alumno, aquella alumna, esta ventana, aquellos cuchillos",
+       "lv": "овој ученик, онаа ученичка, овој прозорец, оние ножеви"
+      },
+      {
+       "id": "g4.4",
+       "es": "todos los lápices",
+       "lv": "сите моливи"
+      }
+     ]
+    },
+    {
+     "title": "*cerrar* — затвора",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "Во акцентираниот слог наместо e стои ie, како кај *sentarse*."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo cierro",
+       "lv": "јас затворам"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú cierras",
+       "lv": "ти затвораш"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella cierra",
+       "lv": "тој / таа затвора"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros cerramos",
+       "lv": "ние затвораме"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros cerráis",
+       "lv": "вие затворате"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas cierran",
+       "lv": "тие затвораат"
+      }
+     ],
+     "id": "g-cerrar"
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Вежба",
+   "intro": "Преправи ја реченицата: 1) тој, 2) ние, 3) именката во множина.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "Cojo un cuaderno. → Coge un cuaderno. → Cogemos un cuaderno. → Cojo cuadernos.",
+       "lv": "јас → тој → ние → именка во множина"
+      },
+      {
+       "id": "u.2",
+       "es": "Abro el cuaderno. → Abre el cuaderno. → Abrimos el cuaderno. → Abro los cuadernos.",
+       "lv": "јас → тој → ние → именка во множина"
+      },
+      {
+       "id": "u.3",
+       "es": "Cojo también un lápiz. → Coge también un lápiz. → Cogemos también un lápiz. → Cojo también lápices.",
+       "lv": "јас → тој → ние → именка во множина"
+      },
+      {
+       "id": "u.4",
+       "es": "Le saco punta al lápiz. → Le saca punta al lápiz. → Le sacamos punta al lápiz. → Les saco punta a los lápices.",
+       "lv": "јас → тој → ние → именка во множина"
+      },
+      {
+       "id": "u.5",
+       "es": "Me siento y escribo despacio. → Se sienta y escribe despacio. → Nos sentamos y escribimos despacio. → Me siento y escribo despacio.",
+       "lv": "јас → тој → ние → именка во множина"
+      },
+      {
+       "id": "u.6",
+       "es": "Escribo rápido. → Escribe rápido. → Escribimos rápido. → Escribo rápido.",
+       "lv": "јас → тој → ние → именка во множина"
+      },
+      {
+       "id": "u.7",
+       "es": "Cierro el cuaderno. → Cierra el cuaderno. → Cerramos el cuaderno. → Cierro los cuadernos.",
+       "lv": "јас → тој → ние → именка во множина"
+      },
+      {
+       "id": "u.8",
+       "es": "Dejo el lápiz. → Deja el lápiz. → Dejamos el lápiz. → Dejo los lápices.",
+       "lv": "јас → тој → ние → именка во множина"
+      },
+      {
+       "id": "u.9",
+       "es": "Estoy sentado tranquilamente. → Está sentado tranquilamente. → Estamos sentados tranquilamente. → Estoy sentado tranquilamente.",
+       "lv": "јас → тој → ние → именка во множина"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Преведи",
+   "intro": "Кажи на шпански. Одговорот потоа се гледа на картичката.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Девојчето седнува и пишува писмо.",
+       "es": "La niña se sienta y escribe una carta."
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Дали писмото е кратко?",
+       "es": "¿Es corta la carta?",
+       "also": [
+        "¿La carta es corta?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Не, писмото не е кратко, тоа е долго.",
+       "es": "No, la carta no es corta, es larga."
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Што правите?",
+       "es": "¿Qué hacéis?",
+       "also": [
+        "¿Qué hacen ustedes?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Ние седиме и читаме.",
+       "es": "Estamos sentados y leemos."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Пабло, седни и читај!",
+       "es": "Pablo, ¡siéntate y lee!"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Господине учителу, седнете и читајте!",
+       "es": "Señor profesor, ¡siéntese y lea!"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Како пишуваат децата?",
+       "es": "¿Cómo escriben los niños?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Дали пишуваат брзо или бавно?",
+       "es": "¿Escriben rápido o despacio?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Тие пишуваат многу бавно.",
+       "es": "Escriben muy despacio."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Каква е оваа чинија?",
+       "es": "¿Cómo está este plato?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Оваа чинија не е чиста, таа е валкана.",
+       "es": "Este plato no está limpio, está sucio."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Дали писмата се долги или кратки?",
+       "es": "¿Las cartas son largas o cortas?",
+       "also": [
+        "¿Son largas o cortas las cartas?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Ана, зашили го овој молив!",
+       "es": "Ana, ¡sácale punta a este lápiz!"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Господине учителу, Ве молам, зашилете го овој молив!",
+       "es": "Señor profesor, ¡sáquele punta a este lápiz, por favor!"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Остави го оној молив!",
+       "es": "¡Deja aquel lápiz!"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Затвори го прозорецот!",
+       "es": "¡Cierra la ventana!"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Што прави девојчето најпосле?",
+       "es": "¿Qué hace la niña por fin?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Таа го затвора прозорецот и излегува надвор.",
+       "es": "Cierra la ventana y sale.",
+       "also": [
+        "Ella cierra la ventana y sale."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
