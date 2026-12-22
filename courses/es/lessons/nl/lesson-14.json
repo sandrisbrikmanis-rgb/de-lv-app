@@ -1,0 +1,549 @@
+{
+ "id": "lesson14",
+ "title": "Les 14",
+ "subtitle": "tener que, querer, gustar",
+ "intro": "Veertiende les: tener que (moeten), querer (willen) en gustar (bevallen, smaken).",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekst / Lezen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo tengo que estudiar porque quiero avanzar.",
+       "lv": "Ik moet leren, want ik wil vooruitkomen."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú tienes que estudiar porque quieres avanzar.",
+       "lv": "Jij moet leren, want jij wilt vooruitkomen."
+      },
+      {
+       "id": "d.3",
+       "es": "Él tiene que estudiar porque quiere avanzar.",
+       "lv": "Hij moet leren, want hij wil vooruitkomen."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella tiene que estudiar porque quiere avanzar.",
+       "lv": "Zij moet leren, want zij wil vooruitkomen."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño tiene que estudiar porque quiere avanzar.",
+       "lv": "Het kind moet leren, want het wil vooruitkomen."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros tenemos que estudiar porque queremos avanzar.",
+       "lv": "Wij moeten leren, want wij willen vooruitkomen."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros tenéis que estudiar porque queréis avanzar.",
+       "lv": "Jullie moeten leren, want jullie willen vooruitkomen."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos tienen que estudiar porque quieren avanzar.",
+       "lv": "Zij moeten leren, want zij willen vooruitkomen."
+      },
+      {
+       "id": "d.9",
+       "es": "Yo no quiero comer la sopa porque no me gusta.",
+       "lv": "Ik wil de soep niet eten, want hij smaakt mij niet."
+      },
+      {
+       "id": "d.10",
+       "es": "Tú no quieres comer la sopa porque no te gusta.",
+       "lv": "Jij wilt de soep niet eten, want hij smaakt jou niet."
+      },
+      {
+       "id": "d.11",
+       "es": "Él no quiere comer la sopa porque no le gusta.",
+       "lv": "Hij wil de soep niet eten, want hij smaakt hem niet."
+      },
+      {
+       "id": "d.12",
+       "es": "Ella no quiere comer la sopa porque no le gusta.",
+       "lv": "Zij wil de soep niet eten, want hij smaakt haar niet."
+      },
+      {
+       "id": "d.13",
+       "es": "El niño no quiere comer la sopa porque no le gusta.",
+       "lv": "Het kind wil de soep niet eten, want hij smaakt het niet."
+      },
+      {
+       "id": "d.14",
+       "es": "Nosotros no queremos comer la sopa porque no nos gusta.",
+       "lv": "Wij willen de soep niet eten, want hij smaakt ons niet."
+      },
+      {
+       "id": "d.15",
+       "es": "Vosotros no queréis comer la sopa porque no os gusta.",
+       "lv": "Jullie willen de soep niet eten, want hij smaakt jullie niet."
+      },
+      {
+       "id": "d.16",
+       "es": "Ellos no quieren comer la sopa porque no les gusta.",
+       "lv": "Zij willen de soep niet eten, want hij smaakt hun niet."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Woordjes",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "tener que",
+       "lv": "moeten",
+       "ipa": "téNER ké"
+      },
+      {
+       "id": "v.2",
+       "es": "yo tengo que",
+       "lv": "ik moet"
+      },
+      {
+       "id": "v.3",
+       "es": "tú tienes que",
+       "lv": "jij moet"
+      },
+      {
+       "id": "v.4",
+       "es": "él tiene que",
+       "lv": "hij moet"
+      },
+      {
+       "id": "v.5",
+       "es": "ella tiene que",
+       "lv": "zij moet"
+      },
+      {
+       "id": "v.6",
+       "es": "nosotros tenemos que",
+       "lv": "wij moeten"
+      },
+      {
+       "id": "v.7",
+       "es": "vosotros tenéis que",
+       "lv": "jullie moeten"
+      },
+      {
+       "id": "v.8",
+       "es": "ellos tienen que",
+       "lv": "zij moeten"
+      },
+      {
+       "id": "v.9",
+       "es": "estudiar",
+       "lv": "leren",
+       "ipa": "éstoeDJAR"
+      },
+      {
+       "id": "v.10",
+       "es": "avanzar",
+       "lv": "vooruitkomen",
+       "ipa": "abanTHAR"
+      },
+      {
+       "id": "v.11",
+       "es": "querer",
+       "lv": "willen",
+       "ipa": "kéRER"
+      },
+      {
+       "id": "v.12",
+       "es": "yo quiero",
+       "lv": "ik wil"
+      },
+      {
+       "id": "v.13",
+       "es": "tú quieres",
+       "lv": "jij wilt"
+      },
+      {
+       "id": "v.14",
+       "es": "él quiere",
+       "lv": "hij wil"
+      },
+      {
+       "id": "v.15",
+       "es": "ella quiere",
+       "lv": "zij wil"
+      },
+      {
+       "id": "v.16",
+       "es": "nosotros queremos",
+       "lv": "wij willen"
+      },
+      {
+       "id": "v.17",
+       "es": "vosotros queréis",
+       "lv": "jullie willen"
+      },
+      {
+       "id": "v.18",
+       "es": "ellos quieren",
+       "lv": "zij willen"
+      },
+      {
+       "id": "v.19",
+       "es": "gustar",
+       "lv": "bevallen, smaken",
+       "ipa": "ghoesTAR"
+      },
+      {
+       "id": "v.20",
+       "es": "me gusta",
+       "lv": "het bevalt mij, het smaakt mij",
+       "ipa": "mé GHOESta"
+      },
+      {
+       "id": "v.21",
+       "es": "no me gusta",
+       "lv": "het bevalt mij niet, het smaakt mij niet",
+       "ipa": "no mé GHOESta"
+      },
+      {
+       "id": "v.22",
+       "es": "la sopa",
+       "lv": "de soep",
+       "ipa": "la SOpa"
+      },
+      {
+       "id": "v.23",
+       "es": "comer",
+       "lv": "eten",
+       "ipa": "koMER"
+      },
+      {
+       "id": "v.24",
+       "es": "me",
+       "lv": "mij",
+       "ipa": "mé"
+      },
+      {
+       "id": "v.25",
+       "es": "te",
+       "lv": "jou",
+       "ipa": "té"
+      },
+      {
+       "id": "v.26",
+       "es": "le",
+       "lv": "hem, haar",
+       "ipa": "lé"
+      },
+      {
+       "id": "v.27",
+       "es": "nos",
+       "lv": "ons",
+       "ipa": "nos"
+      },
+      {
+       "id": "v.28",
+       "es": "os",
+       "lv": "jullie",
+       "ipa": "os"
+      },
+      {
+       "id": "v.29",
+       "es": "les",
+       "lv": "hun",
+       "ipa": "lés"
+      },
+      {
+       "id": "v.30",
+       "es": "porque",
+       "lv": "want, omdat",
+       "ipa": "PORké"
+      },
+      {
+       "id": "v.31",
+       "es": "hoy",
+       "lv": "vandaag",
+       "ipa": "oj"
+      },
+      {
+       "id": "v.32",
+       "es": "comprar",
+       "lv": "kopen",
+       "ipa": "komPRAR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatica",
+   "groups": [
+    {
+     "title": "*tener que* — moeten",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "*tener que* + het hele werkwoord betekent ‘moeten’. ‘Ik moet leren’ en ‘jij moet schrijven’ zijn in het Spaans: *tengo que estudiar*, *tienes que escribir*."
+      },
+      {
+       "id": "g1.1",
+       "es": "yo tengo que estudiar",
+       "lv": "ik moet leren"
+      },
+      {
+       "id": "g1.2",
+       "es": "tú tienes que estudiar",
+       "lv": "jij moet leren"
+      },
+      {
+       "id": "g1.3",
+       "es": "él / ella tiene que estudiar",
+       "lv": "hij / zij moet leren"
+      },
+      {
+       "id": "g1.4",
+       "es": "nosotros tenemos que estudiar",
+       "lv": "wij moeten leren"
+      },
+      {
+       "id": "g1.5",
+       "es": "vosotros tenéis que estudiar",
+       "lv": "jullie moeten leren"
+      },
+      {
+       "id": "g1.6",
+       "es": "ellos / ellas tienen que estudiar",
+       "lv": "zij moeten leren"
+      }
+     ],
+     "id": "g-tq"
+    },
+    {
+     "title": "*querer* — willen",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "In de beklemtoonde lettergreep staat ie in plaats van e, net als bij *cerrar*."
+      },
+      {
+       "id": "g2.1",
+       "es": "yo quiero",
+       "lv": "ik wil"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú quieres",
+       "lv": "jij wilt"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella quiere",
+       "lv": "hij / zij wil"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros queremos",
+       "lv": "wij willen"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros queréis",
+       "lv": "jullie willen"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas quieren",
+       "lv": "zij willen"
+      }
+     ],
+     "id": "g-querer"
+    },
+    {
+     "title": "*gustar* — bevallen, smaken",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "*gustar* werkt net als het Nederlandse ‘bevallen’ en ‘smaken’: degene die iets leuk of lekker vindt, is *me, te, le, nos, os, les* (mij, jou, hem ...), en datgene wat bevalt of smaakt, is het onderwerp."
+      },
+      {
+       "id": "g3.2",
+       "es": "Me gusta la sopa.",
+       "lv": "De soep smaakt mij."
+      },
+      {
+       "id": "g3.3",
+       "es": "No le gusta la sopa.",
+       "lv": "De soep smaakt hem niet."
+      },
+      {
+       "id": "g3.4",
+       "es": "Nos gustan las flores.",
+       "lv": "De bloemen bevallen ons."
+      },
+      {
+       "id": "g3.5",
+       "lv": "Staat datgene wat bevalt in het meervoud, dan zeg je *gustan*."
+      }
+     ],
+     "id": "g-gustar"
+    },
+    {
+     "title": "Belangrijk",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "In het Nederlands zeg je ‘ik moet leren’, ‘jij moet schrijven’, ‘hij moet komen’. In zulke zinnen gebruikt het Spaans *tener que*."
+      },
+      {
+       "id": "g4.2",
+       "es": "Tengo que estudiar.",
+       "lv": "Ik moet leren."
+      },
+      {
+       "id": "g4.3",
+       "es": "Tienes que escribir la carta.",
+       "lv": "Jij moet de brief schrijven."
+      },
+      {
+       "id": "g4.4",
+       "es": "Tiene que venir hoy.",
+       "lv": "Hij moet vandaag komen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uitspraak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "De letters qu spreek je uit als k: *querer* (kéRER), *quiero* (KJEro)."
+      },
+      {
+       "id": "i.2",
+       "lv": "De letter g vóór a, o en u klinkt als de g in ‘goal’: *gusta* (GHOESta)."
+      },
+      {
+       "id": "i.3",
+       "lv": "De letter z spreek je in Spanje uit als th: *avanzar* (abanTHAR)."
+      },
+      {
+       "id": "i.4",
+       "lv": "De letter h spreek je niet uit, en oy klinkt als oi in ‘hoi’: *hoy* (oj)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Vertaal",
+   "intro": "Zeg het in het Spaans. Op de kaart zie je daarna het antwoord.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Wie wil ijverig leren?",
+       "es": "¿Quién quiere estudiar con aplicación?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Alle leerlingen willen ijverig leren.",
+       "es": "Todos los alumnos quieren estudiar con aplicación."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Wie moet vandaag komen?",
+       "es": "¿Quién tiene que venir hoy?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Ik moet vandaag komen.",
+       "es": "Tengo que venir hoy.",
+       "also": [
+        "Hoy tengo que venir."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Jij moet de brief schrijven.",
+       "es": "Tienes que escribir la carta."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Wie moet ijverig leren?",
+       "es": "¿Quién tiene que estudiar con aplicación?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "De leerlingen moeten ijverig leren.",
+       "es": "Los alumnos tienen que estudiar con aplicación."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Ik wil de soep niet eten, want hij smaakt mij niet.",
+       "es": "No quiero comer la sopa porque no me gusta."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Wie wil de soep eten?",
+       "es": "¿Quién quiere comer la sopa?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Isabel wil de soep eten.",
+       "es": "Isabel quiere comer la sopa."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Wie moet het boek lezen?",
+       "es": "¿Quién tiene que leer el libro?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "De broer moet het boek lezen.",
+       "es": "El hermano tiene que leer el libro."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Ik wil niet zingen.",
+       "es": "No quiero cantar."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "De vader moet een tafel kopen.",
+       "es": "El padre tiene que comprar una mesa."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

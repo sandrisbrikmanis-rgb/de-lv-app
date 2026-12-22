@@ -1,0 +1,510 @@
+{
+ "id": "lesson2",
+ "title": "Les 2",
+ "subtitle": "Dialogen, woorden, uitspraak, grammatica en vertalen",
+ "intro": "Tweede les: dialogen, woorden, uitspraak, grammatica en vertalen. Hier komen ook de woorden uit les 1 terug.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogen / zinnen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Juegas? No, no juego, trabajo.",
+       "lv": "Speel jij? Nee, ik speel niet, ik werk."
+      },
+      {
+       "id": "d.2",
+       "es": "Pablo no pregunta, trabaja.",
+       "lv": "Pablo vraagt niet, hij werkt."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Trabajas? No, no trabajo, canto.",
+       "lv": "Werk jij? Nee, ik werk niet, ik zing."
+      },
+      {
+       "id": "d.4",
+       "es": "¿Qué hace Pablo? Juega.",
+       "lv": "Wat doet Pablo? Hij speelt."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Qué hace María? Canta.",
+       "lv": "Wat doet María? Zij zingt."
+      },
+      {
+       "id": "d.6",
+       "es": "Pablo juega, pero María canta.",
+       "lv": "Pablo speelt, maar María zingt."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Cantáis? No, no cantamos, trabajamos.",
+       "lv": "Zingen jullie? Nee, wij zingen niet, wij werken."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Qué hacen Pablo y María? Preguntan. No responden.",
+       "lv": "Wat doen Pablo en María? Zij vragen. Zij antwoorden niet."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Quién trabaja? Nosotros trabajamos. Hacemos cuentas y dibujamos.",
+       "lv": "Wie werkt? Wij werken. Wij rekenen en tekenen."
+      },
+      {
+       "id": "d.10",
+       "es": "Vienen, preguntan, responden, trabajan, juegan, cantan, van.",
+       "lv": "Zij komen, vragen, antwoorden, werken, spelen, zingen, gaan."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Woorden",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "jugar",
+       "ipa": "choeGHAR",
+       "lv": "spelen"
+      },
+      {
+       "id": "v.2",
+       "es": "no",
+       "ipa": "no",
+       "lv": "nee"
+      },
+      {
+       "id": "v.3",
+       "es": "no",
+       "ipa": "no",
+       "lv": "niet"
+      },
+      {
+       "id": "v.4",
+       "es": "trabajar",
+       "ipa": "trabaCHAR",
+       "lv": "werken"
+      },
+      {
+       "id": "v.5",
+       "es": "preguntar",
+       "ipa": "préghoenTAR",
+       "lv": "vragen"
+      },
+      {
+       "id": "v.6",
+       "es": "¿qué hace?",
+       "ipa": "ké Athé",
+       "lv": "wat doet hij / zij?"
+      },
+      {
+       "id": "v.7",
+       "es": "¿qué hacen?",
+       "ipa": "ké Athén",
+       "lv": "wat doen zij?"
+      },
+      {
+       "id": "v.8",
+       "es": "pero",
+       "ipa": "PEro",
+       "lv": "maar"
+      },
+      {
+       "id": "v.9",
+       "es": "responder",
+       "ipa": "résponDER",
+       "lv": "antwoorden"
+      },
+      {
+       "id": "v.10",
+       "es": "hacer cuentas",
+       "ipa": "aTHER KWENtas",
+       "lv": "rekenen"
+      },
+      {
+       "id": "v.11",
+       "es": "dibujar",
+       "ipa": "dieboeCHAR",
+       "lv": "tekenen"
+      },
+      {
+       "id": "v.12",
+       "es": "María",
+       "ipa": "maRIE-a",
+       "lv": "María"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uitspraak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "De letter j klinkt als de Nederlandse ch in ‘lachen’. Tussen haakjes schrijven we daarom ch: *jugar* (choeGHAR), *trabajar* (trabaCHAR), *dibujar* (dieboeCHAR)."
+      },
+      {
+       "id": "i.2",
+       "lv": "De letter h spreek je niet uit: *hacer* (aTHER)."
+      },
+      {
+       "id": "i.3",
+       "lv": "De letter c vóór e en i spreek je in Spanje uit met de punt van je tong tussen je tanden, zoals th in het Engelse woord ‘think’. Tussen haakjes schrijven we th: *hace* (Athé)."
+      },
+      {
+       "id": "i.4",
+       "lv": "De letter g vóór a, o en u klinkt als de g in ‘goal’: *jugar*, *pregunta*. Tussen haakjes schrijven we gh."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatica",
+   "groups": [
+    {
+     "title": "1. Werkwoorden op -er",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Werkwoorden op -er krijgen de uitgangen -o, -es, -e, -emos, -éis, -en. Werkwoorden op -ar (zoals *trabajar*) krijgen dezelfde uitgangen als *cantar*."
+      }
+     ]
+    },
+    {
+     "id": "g-resp",
+     "title": "*responder*",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "yo respondo",
+       "lv": "ik antwoord"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú respondes",
+       "lv": "jij antwoordt"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella responde",
+       "lv": "hij / zij antwoordt"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros respondemos",
+       "lv": "wij antwoorden"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros respondéis",
+       "lv": "jullie antwoorden"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas responden",
+       "lv": "zij antwoorden"
+      }
+     ]
+    },
+    {
+     "title": "*trabajar*",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "yo trabajo",
+       "lv": "ik werk"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú trabajas",
+       "lv": "jij werkt"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella trabaja",
+       "lv": "hij / zij werkt"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros trabajamos",
+       "lv": "wij werken"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros trabajáis",
+       "lv": "jullie werken"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas trabajan",
+       "lv": "zij werken"
+      }
+     ]
+    },
+    {
+     "title": "*hacer* — doen",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Alleen de vorm *yo hago* is onregelmatig."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo hago",
+       "lv": "ik doe"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú haces",
+       "lv": "jij doet"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella hace",
+       "lv": "hij / zij doet"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros hacemos",
+       "lv": "wij doen"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros hacéis",
+       "lv": "jullie doen"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas hacen",
+       "lv": "zij doen"
+      }
+     ]
+    },
+    {
+     "title": "*jugar* — spelen",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "In de beklemtoonde lettergreep staat ue in plaats van u. Bij *nosotros* en *vosotros* ligt de klemtoon op de uitgang; daarom blijft de u daar staan."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo juego",
+       "lv": "ik speel"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú juegas",
+       "lv": "jij speelt"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella juega",
+       "lv": "hij / zij speelt"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros jugamos",
+       "lv": "wij spelen"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros jugáis",
+       "lv": "jullie spelen"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas juegan",
+       "lv": "zij spelen"
+      }
+     ]
+    },
+    {
+     "title": "2. Het vraagwoord",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "In vragen die met een vraagwoord beginnen, bijvoorbeeld wat? wie? welke? waarom?, staat het werkwoord direct achter het vraagwoord. Vraagwoorden hebben een accentteken: *qué*, *quién*."
+      },
+      {
+       "id": "g6.2",
+       "es": "¿Qué haces?",
+       "lv": "Wat doe jij?"
+      },
+      {
+       "id": "g6.3",
+       "es": "¿Qué hace él?",
+       "lv": "Wat doet hij?"
+      },
+      {
+       "id": "g6.4",
+       "es": "¿Qué hace ella?",
+       "lv": "Wat doet zij?"
+      },
+      {
+       "id": "g6.5",
+       "es": "¿Qué hacen ellos?",
+       "lv": "Wat doen zij?"
+      }
+     ]
+    },
+    {
+     "title": "3. Ontkenning met no",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Het ontkennende woord *no* staat direct vóór het werkwoord."
+      },
+      {
+       "id": "g7.2",
+       "es": "Él no viene.",
+       "lv": "Hij komt niet."
+      },
+      {
+       "id": "g7.3",
+       "es": "No cantan.",
+       "lv": "Zij zingen niet."
+      },
+      {
+       "id": "g7.4",
+       "lv": "In een antwoord kan *no* twee keer voorkomen: het eerste betekent ‘nee’, het tweede ‘niet’."
+      },
+      {
+       "id": "g7.5",
+       "es": "No, no juego.",
+       "lv": "Nee, ik speel niet."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Vertaal",
+   "intro": "Zeg het in het Spaans. Op de kaart zie je daarna het antwoord.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Wie vraagt?",
+       "es": "¿Quién pregunta?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Pablo vraagt.",
+       "es": "Pablo pregunta."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Zij vragen.",
+       "es": "Ellos preguntan.",
+       "also": [
+        "Preguntan."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Antwoordt Pablo?",
+       "es": "¿Responde Pablo?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Nee, hij antwoordt niet, hij vraagt.",
+       "es": "No, él no responde, pregunta.",
+       "also": [
+        "No, no responde, pregunta."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Zingen Pablo en María?",
+       "es": "¿Cantan Pablo y María?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Nee, zij zingen niet, zij rekenen.",
+       "es": "No, no cantan, hacen cuentas.",
+       "also": [
+        "No, ellos no cantan, hacen cuentas."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Wat doe jij?",
+       "es": "¿Qué haces?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Ik sta en zing.",
+       "es": "Estoy de pie y canto."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Tekenen jullie?",
+       "es": "¿Dibujáis?",
+       "also": [
+        "¿Dibujáis vosotros?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Ja, wij tekenen, maar María speelt.",
+       "es": "Sí, dibujamos, pero María juega."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Wat doen jullie?",
+       "es": "¿Qué hacéis?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Wij komen en antwoorden.",
+       "es": "Venimos y respondemos."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Wie gaat?",
+       "es": "¿Quién va?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Wij gaan.",
+       "es": "Nosotros vamos."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

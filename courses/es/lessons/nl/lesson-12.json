@@ -1,0 +1,715 @@
+{
+ "id": "lesson12",
+ "title": "Les 12",
+ "subtitle": "Trappen van vergelijking, que / como, leeftijd, bijvoeglijke naamwoorden en kleuren",
+ "intro": "Twaalfde les: de trappen van vergelijking, que en como, leeftijd, bijvoeglijke naamwoorden en kleuren.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogen / zinnen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Cómo te llamas? Me llamo Luis Hoyos.",
+       "lv": "Hoe heet jij? Ik heet Luis Hoyos."
+      },
+      {
+       "id": "d.2",
+       "es": "¿Cuántos hermanos tienes, Luis? Tengo un hermano.",
+       "lv": "Hoeveel broers heb jij, Luis? Ik heb één broer."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Cómo se llama? Se llama Mario.",
+       "lv": "Hoe heet hij? Hij heet Mario."
+      },
+      {
+       "id": "d.4",
+       "es": "¿Es alto Mario? No, es más bajo que yo.",
+       "lv": "Is Mario groot? Nee, hij is kleiner dan ik."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Cuántos años tienes? Tengo doce años.",
+       "lv": "Hoe oud ben jij? Ik ben twaalf jaar."
+      },
+      {
+       "id": "d.6",
+       "es": "¿Cuántos años tiene Mario? Mario tiene diez años.",
+       "lv": "Hoe oud is Mario? Mario is tien jaar."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Cuántas hermanas tienes? Tengo dos hermanas.",
+       "lv": "Hoeveel zussen heb jij? Ik heb twee zussen."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Cómo se llaman? Se llaman Isabel e Inés.",
+       "lv": "Hoe heten zij? Zij heten Isabel en Inés."
+      },
+      {
+       "id": "d.9",
+       "es": "Inés es mayor que yo; tiene trece años.",
+       "lv": "Inés is ouder dan ik; zij is dertien jaar."
+      },
+      {
+       "id": "d.10",
+       "es": "Tiene la misma edad que mi primo.",
+       "lv": "Zij is even oud als mijn neef."
+      },
+      {
+       "id": "d.11",
+       "es": "¿Quién es el mayor? La abuela es la mayor.",
+       "lv": "Wie is het oudst? De grootmoeder is het oudst."
+      },
+      {
+       "id": "d.12",
+       "es": "¿Quién es mayor, la profesora o el profesor?",
+       "lv": "Wie is ouder, de lerares of de leraar?"
+      },
+      {
+       "id": "d.13",
+       "es": "La profesora tiene la misma edad que el profesor.",
+       "lv": "De lerares is even oud als de leraar."
+      },
+      {
+       "id": "d.14",
+       "es": "¿Quién es la menor? Isabel es la menor.",
+       "lv": "Wie is het jongst? Isabel is het jongst."
+      },
+      {
+       "id": "d.15",
+       "es": "El hermano es perezoso, pero la hermana es aplicada.",
+       "lv": "De broer is lui, maar de zus is ijverig."
+      },
+      {
+       "id": "d.16",
+       "es": "El alumno es bajo, pero el profesor es alto.",
+       "lv": "De leerling is klein, maar de leraar is groot."
+      },
+      {
+       "id": "d.17",
+       "es": "La alumna es joven, pero la profesora es mayor.",
+       "lv": "De leerlinge is jong, maar de lerares is oud."
+      },
+      {
+       "id": "d.18",
+       "es": "El hijo está sano, pero la hija está enferma.",
+       "lv": "De zoon is gezond, maar de dochter is ziek."
+      },
+      {
+       "id": "d.19",
+       "es": "El bolígrafo es azul, el lápiz es marrón.",
+       "lv": "De pen is blauw, het potlood is bruin."
+      },
+      {
+       "id": "d.20",
+       "es": "La regla es amarilla, la goma de borrar es gris.",
+       "lv": "De liniaal is geel, de gum is grijs."
+      },
+      {
+       "id": "d.21",
+       "es": "El árbol es verde, la flor es roja.",
+       "lv": "De boom is groen, de bloem is rood."
+      },
+      {
+       "id": "d.22",
+       "es": "La tinta es negra, la tiza es blanca.",
+       "lv": "De inkt is zwart, het krijt is wit."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Woorden",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "llamarse",
+       "lv": "heten",
+       "ipa": "jaMARsé"
+      },
+      {
+       "id": "v.2",
+       "es": "¿cómo te llamas?",
+       "lv": "hoe heet jij?",
+       "ipa": "KOmo té JAmas"
+      },
+      {
+       "id": "v.3",
+       "es": "me llamo",
+       "lv": "ik heet",
+       "ipa": "mé JAmo"
+      },
+      {
+       "id": "v.4",
+       "es": "el hoyo",
+       "lv": "de kuil",
+       "ipa": "él Ojo"
+      },
+      {
+       "id": "v.5",
+       "es": "¿cuántos?, ¿cuántas?",
+       "lv": "hoeveel?",
+       "ipa": "KWANtos, KWANtas"
+      },
+      {
+       "id": "v.6",
+       "es": "alto",
+       "lv": "groot, lang (van gestalte)",
+       "ipa": "ALto"
+      },
+      {
+       "id": "v.7",
+       "es": "bajo",
+       "lv": "klein (van gestalte)",
+       "ipa": "BAcho"
+      },
+      {
+       "id": "v.8",
+       "es": "más bajo que yo",
+       "lv": "kleiner dan ik",
+       "ipa": "mas BAcho ké jo"
+      },
+      {
+       "id": "v.9",
+       "es": "mayor",
+       "lv": "ouder",
+       "ipa": "maJOR"
+      },
+      {
+       "id": "v.10",
+       "es": "joven",
+       "lv": "jong",
+       "ipa": "CHObén"
+      },
+      {
+       "id": "v.11",
+       "es": "menor",
+       "lv": "jonger",
+       "ipa": "méNOR"
+      },
+      {
+       "id": "v.12",
+       "es": "la misma edad que",
+       "lv": "even oud als",
+       "ipa": "la MIESma éDAD ké"
+      },
+      {
+       "id": "v.13",
+       "es": "mi",
+       "lv": "mijn",
+       "ipa": "mie"
+      },
+      {
+       "id": "v.14",
+       "es": "el primo",
+       "lv": "de neef",
+       "ipa": "él PRIEmo"
+      },
+      {
+       "id": "v.15",
+       "es": "el mayor, la mayor",
+       "lv": "de oudste",
+       "ipa": "él maJOR, la maJOR"
+      },
+      {
+       "id": "v.16",
+       "es": "el menor, la menor",
+       "lv": "de jongste",
+       "ipa": "él méNOR, la méNOR"
+      },
+      {
+       "id": "v.17",
+       "es": "perezoso",
+       "lv": "lui",
+       "ipa": "péréTHOso"
+      },
+      {
+       "id": "v.18",
+       "es": "aplicado",
+       "lv": "ijverig",
+       "ipa": "aplieKAdo"
+      },
+      {
+       "id": "v.19",
+       "es": "azul",
+       "lv": "blauw",
+       "ipa": "aTHOEL"
+      },
+      {
+       "id": "v.20",
+       "es": "marrón",
+       "lv": "bruin",
+       "ipa": "maRRON"
+      },
+      {
+       "id": "v.21",
+       "es": "amarillo",
+       "lv": "geel",
+       "ipa": "amaRIEjo"
+      },
+      {
+       "id": "v.22",
+       "es": "la regla",
+       "lv": "de liniaal",
+       "ipa": "la RREghla"
+      },
+      {
+       "id": "v.23",
+       "es": "gris",
+       "lv": "grijs",
+       "ipa": "ghries"
+      },
+      {
+       "id": "v.24",
+       "es": "el árbol",
+       "lv": "de boom",
+       "ipa": "él ARbol"
+      },
+      {
+       "id": "v.25",
+       "es": "verde",
+       "lv": "groen",
+       "ipa": "BERdé"
+      },
+      {
+       "id": "v.26",
+       "es": "la flor",
+       "lv": "de bloem",
+       "ipa": "la flor"
+      },
+      {
+       "id": "v.27",
+       "es": "rojo",
+       "lv": "rood",
+       "ipa": "RRocho"
+      },
+      {
+       "id": "v.28",
+       "es": "la tinta",
+       "lv": "de inkt",
+       "ipa": "la TIENta"
+      },
+      {
+       "id": "v.29",
+       "es": "la tiza",
+       "lv": "het krijt",
+       "ipa": "la TIEtha"
+      },
+      {
+       "id": "v.30",
+       "es": "blanco",
+       "lv": "wit",
+       "ipa": "BLANko"
+      },
+      {
+       "id": "v.31",
+       "es": "negro",
+       "lv": "zwart",
+       "ipa": "NEghro"
+      },
+      {
+       "id": "v.32",
+       "es": "el hijo, la hija",
+       "lv": "de zoon, de dochter",
+       "ipa": "él IEcho, la IEcha"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uitspraak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "De letters ll spreek je bijna uit als de Nederlandse j: *llamarse* (jaMARsé), *amarillo* (amaRIEjo)."
+      },
+      {
+       "id": "i.2",
+       "lv": "De letter r aan het begin van een woord en rr spreek je uit als een lange rollende r: *rojo* (RRocho), *marrón* (maRRON)."
+      },
+      {
+       "id": "i.3",
+       "lv": "De letter y vóór een klinker klinkt als de Nederlandse j: *mayor* (maJOR), *hoyo* (Ojo)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatica",
+   "groups": [
+    {
+     "title": "De vergrotende trap",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "De vergrotende trap maak je met *más* (meer) of *menos* (minder) vóór het bijvoeglijk naamwoord. Vergelijken doe je met *que* (dan)."
+      },
+      {
+       "id": "g1.2",
+       "es": "alto — más alto",
+       "lv": "groot — groter"
+      },
+      {
+       "id": "g1.3",
+       "es": "bajo — más bajo",
+       "lv": "klein — kleiner"
+      },
+      {
+       "id": "g1.4",
+       "es": "Mario es más bajo que yo.",
+       "lv": "Mario is kleiner dan ik."
+      }
+     ]
+    },
+    {
+     "title": "Gelijkheid: *tan ... como*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Gelijkheid druk je uit met *tan ... como* (even ... als). Bij leeftijd zeg je *la misma edad que* of *tantos años como*."
+      },
+      {
+       "id": "g2.2",
+       "es": "Inés es tan alta como mi primo.",
+       "lv": "Inés is even groot als mijn neef."
+      },
+      {
+       "id": "g2.3",
+       "es": "Inés tiene la misma edad que mi primo.",
+       "lv": "Inés is even oud als mijn neef."
+      }
+     ]
+    },
+    {
+     "title": "De overtreffende trap",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "De overtreffende trap maak je met het bepaald lidwoord en *más*: *el más alto, la más alta*."
+      },
+      {
+       "id": "g3.2",
+       "es": "Isabel es la más joven.",
+       "lv": "Isabel is het jongst."
+      },
+      {
+       "id": "g3.3",
+       "es": "La abuela es la mayor.",
+       "lv": "De grootmoeder is het oudst."
+      }
+     ]
+    },
+    {
+     "title": "Leeftijd: *mayor* en *menor*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Over de leeftijd van mensen zeg je meestal *mayor* (ouder) en *menor* (jonger), niet *más viejo*."
+      },
+      {
+       "id": "g4.2",
+       "es": "Inés es mayor que yo.",
+       "lv": "Inés is ouder dan ik."
+      }
+     ]
+    },
+    {
+     "title": "Onregelmatige trappen van vergelijking",
+     "items": [
+      {
+       "id": "g5.1",
+       "es": "bueno — mejor — el mejor",
+       "lv": "goed — beter — het best"
+      },
+      {
+       "id": "g5.2",
+       "es": "malo — peor — el peor",
+       "lv": "slecht — slechter — het slechtst"
+      },
+      {
+       "id": "g5.3",
+       "es": "grande — mayor — el mayor",
+       "lv": "groot (oud) — groter (ouder) — het grootst (het oudst)"
+      },
+      {
+       "id": "g5.4",
+       "es": "pequeño — menor — el menor",
+       "lv": "klein (jong) — kleiner (jonger) — het kleinst (het jongst)"
+      },
+      {
+       "id": "g5.5",
+       "es": "mucho — más — el que más",
+       "lv": "veel — meer — het meest"
+      },
+      {
+       "id": "g5.6",
+       "es": "poco — menos — el que menos",
+       "lv": "weinig — minder — het minst"
+      }
+     ],
+     "id": "g-irr"
+    },
+    {
+     "title": "Kleuren",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Kleuren zijn bijvoeglijke naamwoorden en passen zich aan het zelfstandig naamwoord aan: *la flor es roja, el árbol es verde*. Woorden op -e of op een medeklinker (verde, azul, gris, marrón) hebben voor mannelijk en vrouwelijk dezelfde vorm."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Vertaal",
+   "intro": "Zeg het in het Spaans. Op de kaart zie je daarna het antwoord.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Wie is ouder, jij of ik?",
+       "es": "¿Quién es mayor, tú o yo?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Jij bent ouder dan ik.",
+       "es": "Eres mayor que yo.",
+       "also": [
+        "Tú eres mayor que yo."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Wie is het oudst?",
+       "es": "¿Quién es el mayor?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Pablo is het oudst.",
+       "es": "Pablo es el mayor."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Hoe heet jij?",
+       "es": "¿Cómo te llamas?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Ik heet Javier.",
+       "es": "Me llamo Javier."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Hoe heet hij?",
+       "es": "¿Cómo se llama?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Hij heet Juan.",
+       "es": "Se llama Juan."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Hoe heet u?",
+       "es": "¿Cómo se llama usted?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Hoe oud bent u?",
+       "es": "¿Cuántos años tiene usted?",
+       "also": [
+        "¿Cuántos años tiene?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Ik ben 20 jaar oud.",
+       "es": "Tengo veinte años.",
+       "also": [
+        "Tengo 20 años."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Is Mario groot?",
+       "es": "¿Es alto Mario?",
+       "also": [
+        "¿Mario es alto?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Nee, Mario is niet groot, Rodolfo is groter.",
+       "es": "No, Mario no es alto, Rodolfo es más alto."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Wie is het grootst?",
+       "es": "¿Quién es el más alto?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Pedro is het grootst.",
+       "es": "Pedro es el más alto."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Hoe oud is de moeder?",
+       "es": "¿Cuántos años tiene la madre?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "De moeder is even oud als de vader.",
+       "es": "La madre tiene la misma edad que el padre."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Hoeveel zussen heb jij?",
+       "es": "¿Cuántas hermanas tienes?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Ik heb drie zussen.",
+       "es": "Tengo tres hermanas."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Hoe heten zij?",
+       "es": "¿Cómo se llaman?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Zij heten Isabel, Marta en Alma.",
+       "es": "Se llaman Isabel, Marta y Alma."
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Hoeveel broers hebt u?",
+       "es": "¿Cuántos hermanos tiene usted?"
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Ik heb één broer.",
+       "es": "Tengo un hermano."
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Welke kleur heeft de inkt?",
+       "es": "¿De qué color es la tinta?",
+       "also": [
+        "¿Cómo es la tinta?"
+       ]
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "Hij is zwart.",
+       "es": "Es negra."
+      },
+      {
+       "id": "t.26",
+       "type": "translate",
+       "lv": "Welke kleur heeft het krijt?",
+       "es": "¿De qué color es la tiza?",
+       "also": [
+        "¿Cómo es la tiza?"
+       ]
+      },
+      {
+       "id": "t.27",
+       "type": "translate",
+       "lv": "Het is wit.",
+       "es": "Es blanca."
+      },
+      {
+       "id": "t.28",
+       "type": "translate",
+       "lv": "Welke kleur hebben de bloemen?",
+       "es": "¿De qué color son las flores?",
+       "also": [
+        "¿Cómo son las flores?"
+       ]
+      },
+      {
+       "id": "t.29",
+       "type": "translate",
+       "lv": "Ze zijn blauw, rood, geel en wit.",
+       "es": "Son azules, rojas, amarillas y blancas."
+      },
+      {
+       "id": "t.30",
+       "type": "translate",
+       "lv": "Is de broer gezond?",
+       "es": "¿Está sano el hermano?",
+       "also": [
+        "¿El hermano está sano?"
+       ]
+      },
+      {
+       "id": "t.31",
+       "type": "translate",
+       "lv": "Ja, de broer is gezond, maar de zus is ziek.",
+       "es": "Sí, el hermano está sano, pero la hermana está enferma."
+      },
+      {
+       "id": "t.32",
+       "type": "translate",
+       "lv": "Zijn jullie gelukkig?",
+       "es": "¿Sois felices?",
+       "also": [
+        "¿Son ustedes felices?"
+       ]
+      },
+      {
+       "id": "t.33",
+       "type": "translate",
+       "lv": "Ja, wij zijn gelukkig, want wij zijn gezond.",
+       "es": "Sí, somos felices porque estamos sanos."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

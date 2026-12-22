@@ -1,0 +1,310 @@
+{
+ "id": "pagePronouns",
+ "title": "Voornaamwoorden",
+ "subtitle": "yo, tú, él …; me, te, lo, la …; me, te, le …",
+ "intro": "De vormen van de voornaamwoorden: wie? (onderwerp), wie of wat? en aan wie? (voorwerp) en de vorm na een voorzetsel.",
+ "sections": [
+  {
+   "key": "kas",
+   "title": "Wie? — het onderwerp",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.1",
+       "es": "yo",
+       "lv": "és"
+      },
+      {
+       "id": "n.2",
+       "es": "tú",
+       "lv": "jij"
+      },
+      {
+       "id": "n.3",
+       "es": "él",
+       "lv": "hij"
+      },
+      {
+       "id": "n.4",
+       "es": "ella",
+       "lv": "zij (één vrouw)"
+      },
+      {
+       "id": "n.5",
+       "es": "usted",
+       "lv": "u (beleefd, tegen één persoon)"
+      },
+      {
+       "id": "n.6",
+       "es": "nosotros, nosotras",
+       "lv": "wij"
+      },
+      {
+       "id": "n.7",
+       "es": "vosotros, vosotras",
+       "lv": "jullie"
+      },
+      {
+       "id": "n.8",
+       "es": "ellos",
+       "lv": "zij (mannen of een gemengde groep)"
+      },
+      {
+       "id": "n.9",
+       "es": "ellas",
+       "lv": "zij (alleen vrouwen)"
+      },
+      {
+       "id": "n.10",
+       "es": "ustedes",
+       "lv": "u (beleefd, tegen meerdere personen)"
+      },
+      {
+       "id": "n.11",
+       "lv": "Voor ‘het’ is er in het Spaans geen apart voornaamwoord als onderwerp — je laat het weg: *Está aquí.* — Het is hier."
+      },
+      {
+       "id": "n.12",
+       "lv": "*nosotras*, *vosotras* zeg je als het allemaal vrouwen zijn."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ko",
+   "title": "Wie of wat? — het lijdend voorwerp",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.1",
+       "es": "me",
+       "lv": "mij"
+      },
+      {
+       "id": "a.2",
+       "es": "te",
+       "lv": "jou"
+      },
+      {
+       "id": "a.3",
+       "es": "lo",
+       "lv": "hem (een man), hem of het (een mannelijk woord)"
+      },
+      {
+       "id": "a.4",
+       "es": "la",
+       "lv": "haar (een vrouw), hem of het (een vrouwelijk woord)"
+      },
+      {
+       "id": "a.5",
+       "es": "nos",
+       "lv": "ons"
+      },
+      {
+       "id": "a.6",
+       "es": "os",
+       "lv": "jullie"
+      },
+      {
+       "id": "a.7",
+       "es": "los",
+       "lv": "hen, ze"
+      },
+      {
+       "id": "a.8",
+       "es": "las",
+       "lv": "hen, ze (alleen vrouwelijk)"
+      },
+      {
+       "id": "a.9",
+       "es": "lo, la",
+       "lv": "u (beleefd: *usted*)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kam",
+   "title": "Aan wie? — het meewerkend voorwerp",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "me",
+       "lv": "mij"
+      },
+      {
+       "id": "d.2",
+       "es": "te",
+       "lv": "jou"
+      },
+      {
+       "id": "d.3",
+       "es": "le",
+       "lv": "aan hem, aan haar, aan u (beleefd)"
+      },
+      {
+       "id": "d.4",
+       "es": "nos",
+       "lv": "ons"
+      },
+      {
+       "id": "d.5",
+       "es": "os",
+       "lv": "jullie"
+      },
+      {
+       "id": "d.6",
+       "es": "les",
+       "lv": "aan hen, aan u (beleefd)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "priev",
+   "title": "Na een voorzetsel",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Na een voorzetsel (*para*, *con*, *de*, *a* …) gebruik je deze vormen."
+      },
+      {
+       "id": "p.1",
+       "es": "para mí",
+       "lv": "voor mij"
+      },
+      {
+       "id": "p.2",
+       "es": "para ti",
+       "lv": "voor jou"
+      },
+      {
+       "id": "p.3",
+       "es": "para él, para ella",
+       "lv": "hem, haar"
+      },
+      {
+       "id": "p.4",
+       "es": "para usted",
+       "lv": "voor u"
+      },
+      {
+       "id": "p.5",
+       "es": "para nosotros",
+       "lv": "ons"
+      },
+      {
+       "id": "p.6",
+       "es": "para vosotros",
+       "lv": "jullie"
+      },
+      {
+       "id": "p.7",
+       "es": "para ellos, para ellas",
+       "lv": "hun"
+      },
+      {
+       "id": "p.8",
+       "es": "conmigo, contigo",
+       "lv": "met mij, met jou (les 17)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izvele",
+   "title": "Hoe kies je de juiste vorm?",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.1",
+       "es": "yo, tú, él …",
+       "lv": "wie doet iets? — onderwerp",
+       "rule": "wie?"
+      },
+      {
+       "id": "k.2",
+       "es": "me, te, lo, la …",
+       "lv": "wie of wat? — lijdend voorwerp",
+       "rule": "wie of wat?"
+      },
+      {
+       "id": "k.3",
+       "es": "me, te, le, les …",
+       "lv": "aan wie? — meewerkend voorwerp",
+       "rule": "aan wie?"
+      },
+      {
+       "id": "k.4",
+       "lv": "Het onderwerp laat je in het Spaans vaak weg, want de uitgang van het werkwoord laat al zien wie iets doet: *Canto.* — Ik zing."
+      },
+      {
+       "id": "k.5",
+       "lv": "*me*, *te*, *lo*, *le* … staan vóór het werkwoord: *Te veo.* Bij het hele werkwoord en de gebiedende wijs plak je ze aan het einde vast: *Quiero verte.* — Ik wil jou zien."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "piemeri",
+   "title": "Voorbeelden",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e.1",
+       "es": "Te veo.",
+       "lv": "Ik zie jou."
+      },
+      {
+       "id": "e.2",
+       "es": "Lo veo.",
+       "lv": "Ik zie hem."
+      },
+      {
+       "id": "e.3",
+       "es": "La veo.",
+       "lv": "Ik zie haar."
+      },
+      {
+       "id": "e.4",
+       "es": "Te ayudo.",
+       "lv": "Ik help jou."
+      },
+      {
+       "id": "e.5",
+       "es": "Le doy un libro.",
+       "lv": "Ik geef hem een boek."
+      },
+      {
+       "id": "e.6",
+       "es": "Os damos las gracias.",
+       "lv": "Wij bedanken jullie."
+      },
+      {
+       "id": "e.7",
+       "es": "Me gusta la sopa.",
+       "lv": "De soep smaakt mij."
+      },
+      {
+       "id": "e.8",
+       "lv": "Kijk naar het werkwoord en vraag: wie of wat?, of: aan wie? *ver* (zien) — wie of wat?, *dar* (geven) — aan wie?"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,454 @@
+{
+ "id": "lesson7",
+ "title": "Les 7",
+ "subtitle": "Gebiedende wijs, aanspreekvorm en meervoud",
+ "intro": "Zevende les: de gebiedende wijs, de aanspreekvorm en het meervoud.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogen / zinnen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Luis, ¡canta una canción! ¿Qué haces? Canto una canción.",
+       "lv": "Luis, zing een lied! Wat doe jij? Ik zing een lied."
+      },
+      {
+       "id": "d.2",
+       "es": "Luis y Elena, ¡cantad una canción! ¿Qué hacéis? Cantamos una canción.",
+       "lv": "Luis en Elena, zing een lied! Wat doen jullie? Wij zingen een lied."
+      },
+      {
+       "id": "d.3",
+       "es": "Señora García, ¡cante una canción, por favor! ¿Qué hace usted? Canto una canción.",
+       "lv": "Mevrouw García, zingt u alstublieft een lied! Wat doet u? Ik zing een lied."
+      },
+      {
+       "id": "d.4",
+       "es": "Luis, ¡cuenta los platos! ¿Qué hace Luis? Cuenta los platos.",
+       "lv": "Luis, tel de borden! Wat doet Luis? Hij telt de borden."
+      },
+      {
+       "id": "d.5",
+       "es": "Luis y Elena, ¡contad los platos! ¿Qué hacen Luis y Elena? Cuentan los platos.",
+       "lv": "Luis en Elena, tel de borden! Wat doen Luis en Elena? Zij tellen de borden."
+      },
+      {
+       "id": "d.6",
+       "es": "Señora García, ¡cuente los platos, por favor!",
+       "lv": "Mevrouw García, telt u alstublieft de borden!"
+      },
+      {
+       "id": "d.7",
+       "es": "Luis, ¡abre la ventana! ¿Qué hace Luis? Abre la ventana.",
+       "lv": "Luis, open het raam! Wat doet Luis? Hij opent het raam."
+      },
+      {
+       "id": "d.8",
+       "es": "Luis y Elena, ¡abrid las ventanas! ¿Qué hacen Luis y Elena? Abren las ventanas.",
+       "lv": "Luis en Elena, open de ramen! Wat doen Luis en Elena? Zij openen de ramen."
+      },
+      {
+       "id": "d.9",
+       "es": "Señora García, ¡abra todas las ventanas, por favor!",
+       "lv": "Mevrouw García, opent u alstublieft alle ramen!"
+      },
+      {
+       "id": "d.10",
+       "es": "La señora García abre todas las ventanas.",
+       "lv": "Mevrouw García opent alle ramen."
+      },
+      {
+       "id": "d.11",
+       "es": "Es el espejo. Son los espejos.",
+       "lv": "Dit is de spiegel. Dit zijn de spiegels."
+      },
+      {
+       "id": "d.12",
+       "es": "Es el trapo. Son los trapos.",
+       "lv": "Dit is de doek. Dit zijn de doeken."
+      },
+      {
+       "id": "d.13",
+       "es": "Es la pala de cavar. Son las palas de cavar.",
+       "lv": "Dit is de spade. Dit zijn de spaden."
+      },
+      {
+       "id": "d.14",
+       "es": "Es la escoba. Son las escobas.",
+       "lv": "Dit is de bezem. Dit zijn de bezems."
+      },
+      {
+       "id": "d.15",
+       "es": "Es la pala. Son las palas.",
+       "lv": "Dit is het schepje. Dit zijn de schepjes."
+      },
+      {
+       "id": "d.16",
+       "es": "Es el cuenco. Son los cuencos.",
+       "lv": "Dit is de kom. Dit zijn de kommen."
+      },
+      {
+       "id": "d.17",
+       "es": "Es la habitación. Son las habitaciones.",
+       "lv": "Dit is de kamer. Dit zijn de kamers."
+      },
+      {
+       "id": "d.18",
+       "es": "Es la orilla. Son las orillas.",
+       "lv": "Dit is de oever. Dit zijn de oevers."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Woorden",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "cantar",
+       "lv": "zingen",
+       "ipa": "kanTAR"
+      },
+      {
+       "id": "v.2",
+       "es": "¡canta!",
+       "lv": "zing!",
+       "ipa": "KANta"
+      },
+      {
+       "id": "v.3",
+       "es": "¡cantad!",
+       "lv": "zing! (jullie)",
+       "ipa": "kanTAD"
+      },
+      {
+       "id": "v.4",
+       "es": "¡cante usted!",
+       "lv": "zingt u! (beleefd)",
+       "ipa": "KANté oesTED"
+      },
+      {
+       "id": "v.5",
+       "es": "la canción",
+       "lv": "het lied",
+       "ipa": "la kanTHJON"
+      },
+      {
+       "id": "v.6",
+       "es": "usted",
+       "lv": "u",
+       "ipa": "oesTED"
+      },
+      {
+       "id": "v.7",
+       "es": "contar",
+       "lv": "tellen",
+       "ipa": "konTAR"
+      },
+      {
+       "id": "v.8",
+       "es": "la señora",
+       "lv": "mevrouw",
+       "ipa": "la séNJOra"
+      },
+      {
+       "id": "v.9",
+       "es": "abrir",
+       "lv": "openen",
+       "ipa": "aBRIER"
+      },
+      {
+       "id": "v.10",
+       "es": "la ventana",
+       "lv": "het raam",
+       "ipa": "la bénTAna"
+      },
+      {
+       "id": "v.11",
+       "es": "todos, todas",
+       "lv": "alle",
+       "ipa": "TOdos, TOdas"
+      },
+      {
+       "id": "v.12",
+       "es": "el espejo",
+       "lv": "de spiegel",
+       "ipa": "él ésPEcho"
+      },
+      {
+       "id": "v.13",
+       "es": "el trapo",
+       "lv": "de doek",
+       "ipa": "él TRApo"
+      },
+      {
+       "id": "v.14",
+       "es": "la pala de cavar",
+       "lv": "de spade",
+       "ipa": "la PAla dé kaBAR"
+      },
+      {
+       "id": "v.15",
+       "es": "la escoba",
+       "lv": "de bezem",
+       "ipa": "la ésKOba"
+      },
+      {
+       "id": "v.16",
+       "es": "la pala",
+       "lv": "het schepje",
+       "ipa": "la PAla"
+      },
+      {
+       "id": "v.17",
+       "es": "el cuenco",
+       "lv": "de kom",
+       "ipa": "él KWENko"
+      },
+      {
+       "id": "v.18",
+       "es": "la habitación",
+       "lv": "de kamer",
+       "ipa": "la abietaTHJON"
+      },
+      {
+       "id": "v.19",
+       "es": "la orilla",
+       "lv": "de oever",
+       "ipa": "la oRIEja"
+      },
+      {
+       "id": "v.20",
+       "es": "por favor",
+       "lv": "alsjeblieft, alstublieft",
+       "ipa": "por faBOR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uitspraak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "De letter c vóór a, o en u en vóór een medeklinker spreek je uit als k: *canta* (KANta), *escoba* (ésKOba), *cuenco* (KWENko)."
+      },
+      {
+       "id": "i.2",
+       "lv": "De letter c vóór e en i spreek je in Spanje uit als th: *canción* (kanTHJON), *habitación* (abietaTHJON)."
+      },
+      {
+       "id": "i.3",
+       "lv": "De letter d aan het einde van een woord hoor je bijna niet: *usted* (oesTED), *cantad* (kanTAD)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatica",
+   "groups": [
+    {
+     "title": "1. Gebiedende wijs: *tú*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "De gebiedende wijs voor één persoon (*tú*) is meestal gelijk aan de vorm van *él* in de tegenwoordige tijd."
+      },
+      {
+       "id": "g1.2",
+       "es": "¡canta!, ¡cuenta!, ¡abre!, ¡responde!",
+       "lv": "zing!, tel!, open!, antwoord!"
+      },
+      {
+       "id": "g1.3",
+       "lv": "Bij sommige werkwoorden is de gebiedende wijs kort. Die vormen moet je leren."
+      },
+      {
+       "id": "g1.4",
+       "es": "¡ven!, ¡ve!, ¡haz!, ¡sal!",
+       "lv": "kom! (venir), ga! (ir), doe! (hacer), ga naar buiten! (salir)"
+      }
+     ]
+    },
+    {
+     "title": "2. Gebiedende wijs: *vosotros*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "De gebiedende wijs voor meerdere vrienden: in plaats van de -r van het hele werkwoord schrijf je -d. Het voornaamwoord laat je weg."
+      },
+      {
+       "id": "g2.2",
+       "es": "¡cantad!, ¡contad!, ¡abrid!, ¡responded!, ¡venid!, ¡id!",
+       "lv": "zing!, tel!, open!, antwoord!, kom!, ga! (jullie)"
+      }
+     ],
+     "id": "g-vos"
+    },
+    {
+     "title": "3. De aanspreekvorm *usted*",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Als je iemand beleefd aanspreekt, krijgen werkwoorden op -ar de uitgang -e en werkwoorden op -er en -ir de uitgang -a. *usted* kun je achter het werkwoord zetten."
+      },
+      {
+       "id": "g3.2",
+       "es": "¡cante usted!, ¡cuente!, ¡abra!, ¡responda!, ¡venga!, ¡vaya!",
+       "lv": "zingt u!, telt u!, opent u!, antwoordt u!, komt u!, gaat u! (beleefd)"
+      },
+      {
+       "id": "g3.3",
+       "lv": "Spreek je meerdere mensen beleefd aan, dan komt er -n bij: *¡canten!, ¡abran!*. Bij *usted* en *ustedes* heeft het werkwoord dezelfde vorm als bij *él* en *ellos*: *¿Qué hace usted?*"
+      }
+     ],
+     "id": "g-usted"
+    },
+    {
+     "title": "4. o → ue: *contar*",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "In de beklemtoonde lettergreep staat ue in plaats van o, net als bij *jugar* (u → ue)."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo cuento",
+       "lv": "ik tel"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú cuentas",
+       "lv": "jij telt"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella cuenta",
+       "lv": "hij / zij telt"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros contamos",
+       "lv": "wij tellen"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros contáis",
+       "lv": "jullie tellen"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas cuentan",
+       "lv": "zij tellen"
+      }
+     ],
+     "id": "g-contar"
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Oefening",
+   "intro": "Noem de vormen van de gebiedende wijs: jij, jullie (vrienden), u (beleefd).",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "preguntar: ¡pregunta! / ¡preguntad! / ¡pregunte!",
+       "lv": "vragen — jij / jullie (vrienden) / u (beleefd)"
+      },
+      {
+       "id": "u.2",
+       "es": "responder: ¡responde! / ¡responded! / ¡responda!",
+       "lv": "antwoorden — jij / jullie (vrienden) / u (beleefd)"
+      },
+      {
+       "id": "u.3",
+       "es": "elogiar: ¡elogia! / ¡elogiad! / ¡elogie!",
+       "lv": "prijzen — jij / jullie (vrienden) / u (beleefd)"
+      },
+      {
+       "id": "u.4",
+       "es": "amar: ¡ama! / ¡amad! / ¡ame!",
+       "lv": "houden van — jij / jullie (vrienden) / u (beleefd)"
+      },
+      {
+       "id": "u.5",
+       "es": "contar: ¡cuenta! / ¡contad! / ¡cuente!",
+       "lv": "tellen — jij / jullie (vrienden) / u (beleefd)"
+      },
+      {
+       "id": "u.6",
+       "es": "mostrar: ¡muestra! / ¡mostrad! / ¡muestre!",
+       "lv": "tonen — jij / jullie (vrienden) / u (beleefd)"
+      },
+      {
+       "id": "u.7",
+       "es": "dibujar: ¡dibuja! / ¡dibujad! / ¡dibuje!",
+       "lv": "tekenen — jij / jullie (vrienden) / u (beleefd)"
+      },
+      {
+       "id": "u.8",
+       "es": "hacer cuentas: ¡haz cuentas! / ¡haced cuentas! / ¡haga cuentas!",
+       "lv": "rekenen — jij / jullie (vrienden) / u (beleefd)"
+      },
+      {
+       "id": "u.9",
+       "es": "trabajar: ¡trabaja! / ¡trabajad! / ¡trabaje!",
+       "lv": "werken — jij / jullie (vrienden) / u (beleefd)"
+      },
+      {
+       "id": "u.10",
+       "es": "venir: ¡ven! / ¡venid! / ¡venga!",
+       "lv": "komen — jij / jullie (vrienden) / u (beleefd)"
+      },
+      {
+       "id": "u.11",
+       "es": "ir: ¡ve! / ¡id! / ¡vaya!",
+       "lv": "gaan — jij / jullie (vrienden) / u (beleefd)"
+      },
+      {
+       "id": "u.12",
+       "es": "estar de pie: ¡estate de pie! / ¡estad de pie! / ¡esté de pie!",
+       "lv": "staan — jij / jullie (vrienden) / u (beleefd)"
+      },
+      {
+       "id": "u.13",
+       "es": "abrir: ¡abre! / ¡abrid! / ¡abra!",
+       "lv": "openen — jij / jullie (vrienden) / u (beleefd)"
+      },
+      {
+       "id": "u.14",
+       "es": "cantar: ¡canta! / ¡cantad! / ¡cante!",
+       "lv": "zingen — jij / jullie (vrienden) / u (beleefd)"
+      },
+      {
+       "id": "u.15",
+       "es": "hacer: ¡haz! / ¡haced! / ¡haga!",
+       "lv": "doen — jij / jullie (vrienden) / u (beleefd)"
+      },
+      {
+       "id": "u.16",
+       "es": "coger: ¡coge! / ¡coged! / ¡coja!",
+       "lv": "nemen — jij / jullie (vrienden) / u (beleefd)"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

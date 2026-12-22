@@ -1,0 +1,788 @@
+{
+ "id": "lesson16",
+ "title": "Les 16",
+ "subtitle": "aan wie? — a, le / les, dar, acercarse",
+ "intro": "Zestiende les: aan wie? (a, al, le, les), dar, acercarse en oefeningen.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekst / Lezen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿A quién le regala el padre un libro?",
+       "lv": "Aan wie schenkt de vader een boek?"
+      },
+      {
+       "id": "d.2",
+       "es": "El padre le regala un libro al hijo.",
+       "lv": "De vader schenkt de zoon een boek."
+      },
+      {
+       "id": "d.3",
+       "es": "El padre les regala libros a los hijos.",
+       "lv": "De vader schenkt de zonen boeken."
+      },
+      {
+       "id": "d.4",
+       "es": "¿A quién se acerca la madre?",
+       "lv": "Wie nadert de moeder?"
+      },
+      {
+       "id": "d.5",
+       "es": "La madre se acerca a la hija.",
+       "lv": "De moeder nadert de dochter."
+      },
+      {
+       "id": "d.6",
+       "es": "La madre se acerca a las hijas.",
+       "lv": "De moeder nadert de dochters."
+      },
+      {
+       "id": "d.7",
+       "es": "¿A quién le da la granjera pan y leche?",
+       "lv": "Aan wie geeft de boerin brood en melk?"
+      },
+      {
+       "id": "d.8",
+       "es": "La granjera le da pan y leche al niño.",
+       "lv": "De boerin geeft het kind brood en melk."
+      },
+      {
+       "id": "d.9",
+       "es": "La granjera les da pan y leche a los niños.",
+       "lv": "De boerin geeft de kinderen brood en melk."
+      },
+      {
+       "id": "d.10",
+       "es": "¿A quién obedecen los niños?",
+       "lv": "Wie gehoorzamen de kinderen?"
+      },
+      {
+       "id": "d.11",
+       "es": "Obedecen a los padres.",
+       "lv": "Zij gehoorzamen de ouders."
+      },
+      {
+       "id": "d.12",
+       "es": "¿A quién obedece el perro?",
+       "lv": "Wie gehoorzaamt de hond?"
+      },
+      {
+       "id": "d.13",
+       "es": "El perro obedece al granjero.",
+       "lv": "De hond gehoorzaamt de boer."
+      },
+      {
+       "id": "d.14",
+       "es": "¿A quién pertenecen los campos, los prados y los bosques?",
+       "lv": "Aan wie behoren de velden, de weiden en de bossen toe?"
+      },
+      {
+       "id": "d.15",
+       "es": "Los campos, los prados y los bosques pertenecen a los campesinos y a las campesinas.",
+       "lv": "De velden, de weiden en de bossen behoren toe aan de landbouwers en de landbouwsters."
+      },
+      {
+       "id": "d.16",
+       "es": "¿A quién sigue el perro?",
+       "lv": "Wie volgt de hond?"
+      },
+      {
+       "id": "d.17",
+       "es": "El perro sigue al cazador.",
+       "lv": "De hond volgt de jager."
+      },
+      {
+       "id": "d.18",
+       "es": "El perro es fiel al cazador.",
+       "lv": "De hond is trouw aan de jager."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Woordjes",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "¿a quién?",
+       "lv": "aan wie?",
+       "ipa": "a KJEN"
+      },
+      {
+       "id": "v.2",
+       "es": "regalar",
+       "lv": "schenken",
+       "ipa": "réghaLAR"
+      },
+      {
+       "id": "v.3",
+       "es": "al hijo",
+       "lv": "aan de zoon",
+       "ipa": "al IEcho"
+      },
+      {
+       "id": "v.4",
+       "es": "a los hijos",
+       "lv": "aan de zonen",
+       "ipa": "a los IEchos"
+      },
+      {
+       "id": "v.5",
+       "es": "acercarse",
+       "lv": "naderen",
+       "ipa": "athérKARsé"
+      },
+      {
+       "id": "v.6",
+       "es": "yo me acerco",
+       "lv": "ik nader",
+       "ipa": "jo mé aTHERko"
+      },
+      {
+       "id": "v.7",
+       "es": "tú te acercas",
+       "lv": "jij nadert",
+       "ipa": "toe té aTHERkas"
+      },
+      {
+       "id": "v.8",
+       "es": "dar",
+       "lv": "geven",
+       "ipa": "dar"
+      },
+      {
+       "id": "v.9",
+       "es": "yo doy",
+       "lv": "ik geef",
+       "ipa": "jo doj"
+      },
+      {
+       "id": "v.10",
+       "es": "tú das",
+       "lv": "jij geeft",
+       "ipa": "toe das"
+      },
+      {
+       "id": "v.11",
+       "es": "él da",
+       "lv": "hij geeft",
+       "ipa": "él da"
+      },
+      {
+       "id": "v.12",
+       "es": "la granjera",
+       "lv": "de boerin",
+       "ipa": "la ghranCHEra"
+      },
+      {
+       "id": "v.13",
+       "es": "el pan",
+       "lv": "het brood",
+       "ipa": "él pan"
+      },
+      {
+       "id": "v.14",
+       "es": "la leche",
+       "lv": "de melk",
+       "ipa": "la LEtsjé"
+      },
+      {
+       "id": "v.15",
+       "es": "obedecer",
+       "lv": "gehoorzamen",
+       "ipa": "obédéTHER"
+      },
+      {
+       "id": "v.16",
+       "es": "el granjero",
+       "lv": "de boer",
+       "ipa": "él ghranCHEro"
+      },
+      {
+       "id": "v.17",
+       "es": "pertenecer",
+       "lv": "toebehoren",
+       "ipa": "pérténéTHER"
+      },
+      {
+       "id": "v.18",
+       "es": "el campo",
+       "lv": "het veld, de akker",
+       "ipa": "él KAMpo"
+      },
+      {
+       "id": "v.19",
+       "es": "los campos",
+       "lv": "de velden, de akkers",
+       "ipa": "los KAMpos"
+      },
+      {
+       "id": "v.20",
+       "es": "el prado",
+       "lv": "de weide",
+       "ipa": "él PRAdo"
+      },
+      {
+       "id": "v.21",
+       "es": "los prados",
+       "lv": "de weiden",
+       "ipa": "los PRAdos"
+      },
+      {
+       "id": "v.22",
+       "es": "el bosque",
+       "lv": "het bos",
+       "ipa": "él BOSké"
+      },
+      {
+       "id": "v.23",
+       "es": "los bosques",
+       "lv": "de bossen",
+       "ipa": "los BOSkés"
+      },
+      {
+       "id": "v.24",
+       "es": "el campesino",
+       "lv": "de landbouwer",
+       "ipa": "él kampéSIEno"
+      },
+      {
+       "id": "v.25",
+       "es": "la campesina",
+       "lv": "de landbouwster",
+       "ipa": "la kampéSIEna"
+      },
+      {
+       "id": "v.26",
+       "es": "seguir",
+       "lv": "volgen",
+       "ipa": "séGHIER"
+      },
+      {
+       "id": "v.27",
+       "es": "el cazador",
+       "lv": "de jager",
+       "ipa": "él kathaDOR"
+      },
+      {
+       "id": "v.28",
+       "es": "fiel",
+       "lv": "trouw",
+       "ipa": "fjél"
+      },
+      {
+       "id": "v.29",
+       "es": "le",
+       "lv": "hem, haar",
+       "ipa": "lé"
+      },
+      {
+       "id": "v.30",
+       "es": "les",
+       "lv": "hun",
+       "ipa": "lés"
+      },
+      {
+       "id": "v.31",
+       "es": "los padres",
+       "lv": "de ouders (ook: de vaders)",
+       "ipa": "los PAdrés"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatica",
+   "groups": [
+    {
+     "title": "Aan wie? — *¿a quién?*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Het Spaanse zelfstandig naamwoord verandert niet. ‘Aan wie?’ druk je uit met het voorzetsel *a*: *¿a quién?* — aan wie?"
+      },
+      {
+       "id": "g1.2",
+       "es": "¿A quién le da pan la granjera?",
+       "lv": "Aan wie geeft de boerin brood?"
+      },
+      {
+       "id": "g1.3",
+       "es": "La granjera le da pan al niño.",
+       "lv": "De boerin geeft het kind brood."
+      }
+     ],
+     "id": "g-aquien"
+    },
+    {
+     "title": "Enkelvoud",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "*a* + *el* smelten samen tot één woord: *al*. *a la* blijven twee woorden."
+      },
+      {
+       "id": "g2.1",
+       "es": "el hijo → al hijo",
+       "lv": "de zoon → aan de zoon"
+      },
+      {
+       "id": "g2.2",
+       "es": "la hija → a la hija",
+       "lv": "de dochter → aan de dochter"
+      },
+      {
+       "id": "g2.3",
+       "es": "el niño → al niño",
+       "lv": "het kind → aan het kind"
+      },
+      {
+       "id": "g2.4",
+       "es": "un hijo → a un hijo",
+       "lv": "een zoon → aan een zoon"
+      },
+      {
+       "id": "g2.5",
+       "es": "una madre → a una madre",
+       "lv": "een moeder → aan een moeder"
+      }
+     ],
+     "id": "g-vsk"
+    },
+    {
+     "title": "Meervoud",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "In het meervoud smelt *a* niet samen met het lidwoord."
+      },
+      {
+       "id": "g3.1",
+       "es": "los hijos → a los hijos",
+       "lv": "de zonen → aan de zonen"
+      },
+      {
+       "id": "g3.2",
+       "es": "las hijas → a las hijas",
+       "lv": "de dochters → aan de dochters"
+      },
+      {
+       "id": "g3.3",
+       "es": "los niños → a los niños",
+       "lv": "de kinderen → aan de kinderen"
+      }
+     ],
+     "id": "g-dsk"
+    },
+    {
+     "title": "*le* en *les*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Als je iemand iets geeft, schenkt of zegt, zet je in het Spaans meestal ook nog *le* (hem, haar) of *les* (hun) vóór het werkwoord — zelfs als die persoon aan het einde van de zin genoemd wordt."
+      },
+      {
+       "id": "g4.2",
+       "es": "El padre le regala un libro al hijo.",
+       "lv": "De vader schenkt de zoon een boek."
+      },
+      {
+       "id": "g4.3",
+       "es": "El padre les regala libros a los hijos.",
+       "lv": "De vader schenkt de zonen boeken."
+      }
+     ],
+     "id": "g-le"
+    },
+    {
+     "title": "Wie? en aan wie? bij personen",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Bij personen gebruikt het Spaans *a* voor zowel ‘wie?’ als ‘aan wie?’ (les 5 en 8). Daarom zeg je *llamar al hijo* — de zoon roepen, en ook *acercarse al hijo* — de zoon naderen."
+      },
+      {
+       "id": "g5.2",
+       "es": "El padre llama al hijo.",
+       "lv": "De vader roept de zoon."
+      },
+      {
+       "id": "g5.3",
+       "es": "El padre se acerca al hijo.",
+       "lv": "De vader nadert de zoon."
+      }
+     ],
+     "id": "g-kokam"
+    },
+    {
+     "title": "*dar* — geven",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "De ik-vorm van *dar* is *doy*, de andere vormen zijn regelmatig."
+      },
+      {
+       "id": "g6.1",
+       "es": "yo doy",
+       "lv": "ik geef"
+      },
+      {
+       "id": "g6.2",
+       "es": "tú das",
+       "lv": "jij geeft"
+      },
+      {
+       "id": "g6.3",
+       "es": "él / ella da",
+       "lv": "hij / zij geeft"
+      },
+      {
+       "id": "g6.4",
+       "es": "nosotros damos",
+       "lv": "wij geven"
+      },
+      {
+       "id": "g6.5",
+       "es": "vosotros dais",
+       "lv": "jullie geven"
+      },
+      {
+       "id": "g6.6",
+       "es": "ellos / ellas dan",
+       "lv": "zij geven"
+      }
+     ],
+     "id": "g-dar"
+    },
+    {
+     "title": "*acercarse* — naderen",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Een wederkerend werkwoord (zoals *sentarse*, les 5); erna komt *a*: *acercarse a* — iemand naderen."
+      },
+      {
+       "id": "g7.1",
+       "es": "yo me acerco",
+       "lv": "ik nader"
+      },
+      {
+       "id": "g7.2",
+       "es": "tú te acercas",
+       "lv": "jij nadert"
+      },
+      {
+       "id": "g7.3",
+       "es": "él / ella se acerca",
+       "lv": "hij / zij nadert"
+      },
+      {
+       "id": "g7.4",
+       "es": "nosotros nos acercamos",
+       "lv": "wij naderen"
+      },
+      {
+       "id": "g7.5",
+       "es": "vosotros os acercáis",
+       "lv": "jullie naderen"
+      },
+      {
+       "id": "g7.6",
+       "es": "ellos / ellas se acercan",
+       "lv": "zij naderen"
+      }
+     ],
+     "id": "g-acercarse"
+    },
+    {
+     "title": "Vormen om te onthouden",
+     "items": [
+      {
+       "id": "g8.1",
+       "es": "seguir → yo sigo, tú sigues, él sigue",
+       "lv": "volgen (e → i, zoals *decir*)"
+      },
+      {
+       "id": "g8.2",
+       "es": "obedecer → yo obedezco, tú obedeces",
+       "lv": "gehoorzamen"
+      },
+      {
+       "id": "g8.3",
+       "es": "pertenecer → pertenece, pertenecen",
+       "lv": "toebehoren"
+      }
+     ],
+     "id": "g-formas"
+    },
+    {
+     "title": "Zonder lidwoord",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Woorden die vaak zonder lidwoord staan: *pan* (brood), *leche* (melk)."
+      },
+      {
+       "id": "g9.2",
+       "es": "La granjera da pan y leche.",
+       "lv": "De boerin geeft brood en melk."
+      }
+     ],
+     "id": "g-bez"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uitspraak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "De letters gu vóór e en i klinken als de g in ‘goal’; de u spreek je niet uit: *seguir* (séGHIER), *sigue* (SIEghé)."
+      },
+      {
+       "id": "i.2",
+       "lv": "De letter c vóór e en i en de letter z spreek je in Spanje uit als th: *obedecer* (obédéTHER), *cazador* (kathaDOR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "De letter j spreek je uit als ch: *granjero* (ghranCHEro), *hijo* (IEcho)."
+      },
+      {
+       "id": "i.4",
+       "lv": "De letter h spreek je niet uit: *hijo* (IEcho)."
+      },
+      {
+       "id": "i.5",
+       "lv": "ie klinkt als je: *fiel* (fjél)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Oefening",
+   "intro": "Bij personen gebruikt het Spaans voor zowel ‘wie?’ als ‘aan wie?’ *a*: *al* (a + el) of *a la*.",
+   "groups": [
+    {
+     "title": "Vul *al* of *a la* in",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "es": "El padre llama ... hombre.",
+       "answer": "El padre llama al hombre."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "es": "El padre llama ... mujer.",
+       "answer": "El padre llama a la mujer."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "es": "El padre llama ... niño.",
+       "answer": "El padre llama al niño."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "es": "El padre llama ... hijo.",
+       "answer": "El padre llama al hijo."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "es": "El padre llama ... joven.",
+       "answer": "El padre llama a la joven."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "es": "El padre llama ... tía.",
+       "answer": "El padre llama a la tía."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "es": "El padre se acerca ... granjero.",
+       "answer": "El padre se acerca al granjero."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "es": "El padre se acerca ... hija.",
+       "answer": "El padre se acerca a la hija."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "es": "El padre se acerca ... granjera.",
+       "answer": "El padre se acerca a la granjera."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "es": "El padre se acerca ... profesor.",
+       "answer": "El padre se acerca al profesor."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "es": "El padre se acerca ... carpintero.",
+       "answer": "El padre se acerca al carpintero."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "es": "El padre se acerca ... profesora.",
+       "answer": "El padre se acerca a la profesora."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "es": "El padre se acerca ... niña.",
+       "answer": "El padre se acerca a la niña."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "es": "El padre se acerca ... cazador.",
+       "answer": "El padre se acerca al cazador."
+      }
+     ]
+    },
+    {
+     "title": "Zet in het meervoud",
+     "items": [
+      {
+       "id": "u.1",
+       "es": "El padre llama al hombre, a la mujer, al niño, al hijo, a la joven, a la tía. → El padre llama a los hombres, a las mujeres, a los niños, a los hijos, a las jóvenes, a las tías.",
+       "lv": "enkelvoud → meervoud"
+      },
+      {
+       "id": "u.2",
+       "es": "El padre se acerca al granjero, a la hija, a la granjera, al profesor, al carpintero, a la profesora, a la niña, al cazador. → El padre se acerca a los granjeros, a las hijas, a las granjeras, a los profesores, a los carpinteros, a las profesoras, a las niñas, a los cazadores.",
+       "lv": "enkelvoud → meervoud"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Vertaal",
+   "intro": "Zeg het in het Spaans. Op de kaart zie je daarna het antwoord.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Wie roept de vader?",
+       "es": "¿A quién llama el padre?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Hij roept de zoon en de dochter.",
+       "es": "Llama al hijo y a la hija."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Aan wie behoort dit bos toe?",
+       "es": "¿A quién pertenece este bosque?",
+       "also": [
+        "¿De quién es este bosque?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Dit bos behoort toe aan de landbouwer.",
+       "es": "Este bosque pertenece al campesino.",
+       "also": [
+        "Este bosque es del campesino."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Wie gehoorzaamt de hond?",
+       "es": "¿A quién obedece el perro?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "De hond gehoorzaamt de boeren en de boerinnen.",
+       "es": "El perro obedece a los granjeros y a las granjeras."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Hoeveel honden heeft de jager?",
+       "es": "¿Cuántos perros tiene el cazador?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "De jager heeft vijf honden.",
+       "es": "El cazador tiene cinco perros."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Hoe is de hond?",
+       "es": "¿Cómo es el perro?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "De hond is trouw.",
+       "es": "El perro es fiel."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Hoe zijn de honden?",
+       "es": "¿Cómo son los perros?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "De honden zijn trouw.",
+       "es": "Los perros son fieles."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Wie nadert de leerlingen en leerlinges?",
+       "es": "¿Quién se acerca a los alumnos y a las alumnas?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "De leraar nadert de leerlingen en leerlinges.",
+       "es": "El profesor se acerca a los alumnos y a las alumnas."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

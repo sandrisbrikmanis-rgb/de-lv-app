@@ -1,0 +1,794 @@
+{
+ "id": "lesson21",
+ "title": "Les 21",
+ "subtitle": "¿de dónde? / ¿adónde? / ¿dónde?, de / desde / con",
+ "intro": "Eenentwintigste les: ¿de dónde? (waarvandaan?), ¿adónde? en ¿dónde?, de voorzetsels de, desde en con.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekst / Lezen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Los leñadores trabajan en el granero.",
+       "lv": "De houthakkers werken in de schuur."
+      },
+      {
+       "id": "d.2",
+       "es": "Sierran y parten leña.",
+       "lv": "Zij zagen en hakken brandhout."
+      },
+      {
+       "id": "d.3",
+       "es": "Tienen sierras y hachas.",
+       "lv": "Zij hebben zagen en bijlen."
+      },
+      {
+       "id": "d.4",
+       "es": "Dos hombres sierran con una sierra; un hombre parte la leña con un hacha.",
+       "lv": "Twee mannen zagen met één zaag; één man hakt het brandhout met een bijl."
+      },
+      {
+       "id": "d.5",
+       "es": "El padre está en el campo.",
+       "lv": "De vader is op het veld."
+      },
+      {
+       "id": "d.6",
+       "es": "Viene del campo.",
+       "lv": "Hij komt van het veld."
+      },
+      {
+       "id": "d.7",
+       "es": "Tiene un hacha en la mano.",
+       "lv": "Hij heeft een bijl in zijn hand."
+      },
+      {
+       "id": "d.8",
+       "es": "Quiere ir al granero.",
+       "lv": "Hij wil naar de schuur gaan."
+      },
+      {
+       "id": "d.9",
+       "es": "Quiere ayudar a los leñadores.",
+       "lv": "Hij wil de houthakkers helpen."
+      },
+      {
+       "id": "d.10",
+       "es": "Un hombre baja de la montaña.",
+       "lv": "Een man komt de berg af."
+      },
+      {
+       "id": "d.11",
+       "es": "Cruza el puente y llega al patio.",
+       "lv": "Hij gaat over de brug en komt op het erf aan."
+      },
+      {
+       "id": "d.12",
+       "es": "Quiere hablar con el padre.",
+       "lv": "Hij wil met de vader spreken."
+      },
+      {
+       "id": "d.13",
+       "es": "La madre sale de casa.",
+       "lv": "De moeder komt uit het huis."
+      },
+      {
+       "id": "d.14",
+       "es": "Va al patio y llama al padre.",
+       "lv": "Zij gaat naar het erf en roept de vader."
+      },
+      {
+       "id": "d.15",
+       "es": "El padre sale del granero.",
+       "lv": "De vader komt uit de schuur."
+      },
+      {
+       "id": "d.16",
+       "es": "Saluda al hombre y entra con él en la habitación.",
+       "lv": "Hij groet de man en gaat samen met hem de kamer in."
+      },
+      {
+       "id": "d.17",
+       "es": "La granjera sale de la cocina.",
+       "lv": "De boerin komt uit de keuken."
+      },
+      {
+       "id": "d.18",
+       "es": "Tiene que ir a buscar leche.",
+       "lv": "Zij moet melk halen."
+      },
+      {
+       "id": "d.19",
+       "es": "Corre al sótano.",
+       "lv": "Zij rent naar de kelder."
+      },
+      {
+       "id": "d.20",
+       "es": "Coge la leche.",
+       "lv": "Zij neemt de melk."
+      },
+      {
+       "id": "d.21",
+       "es": "Sube del sótano con un cubo.",
+       "lv": "Zij komt met een emmer uit de kelder naar boven."
+      },
+      {
+       "id": "d.22",
+       "es": "Vuelve a la cocina.",
+       "lv": "Zij gaat terug naar de keuken."
+      },
+      {
+       "id": "d.23",
+       "es": "Trabaja con aplicación en la cocina.",
+       "lv": "Zij werkt ijverig in de keuken."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Woordjes",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "el leñador",
+       "lv": "de houthakker",
+       "ipa": "él lénjaDOR"
+      },
+      {
+       "id": "v.2",
+       "es": "serrar",
+       "lv": "zagen",
+       "ipa": "séRRAR"
+      },
+      {
+       "id": "v.3",
+       "es": "partir leña",
+       "lv": "brandhout hakken",
+       "ipa": "parTIER LEnja"
+      },
+      {
+       "id": "v.4",
+       "es": "el hacha",
+       "lv": "de bijl",
+       "ipa": "él Atsja"
+      },
+      {
+       "id": "v.5",
+       "es": "de",
+       "lv": "no",
+       "ipa": "dé"
+      },
+      {
+       "id": "v.6",
+       "es": "desde",
+       "lv": "vanaf (een plaats)",
+       "ipa": "DESdé"
+      },
+      {
+       "id": "v.7",
+       "es": "con",
+       "lv": "met",
+       "ipa": "kon"
+      },
+      {
+       "id": "v.8",
+       "es": "ayudar",
+       "lv": "helpen",
+       "ipa": "ajoeDAR"
+      },
+      {
+       "id": "v.9",
+       "es": "salir de",
+       "lv": "uit … gaan, uit … komen",
+       "ipa": "saLIER dé"
+      },
+      {
+       "id": "v.10",
+       "es": "yo salgo",
+       "lv": "ik ga naar buiten",
+       "ipa": "jo SALgho"
+      },
+      {
+       "id": "v.11",
+       "es": "tú sales",
+       "lv": "jij gaat naar buiten",
+       "ipa": "toe SAlés"
+      },
+      {
+       "id": "v.12",
+       "es": "él sale",
+       "lv": "hij gaat naar buiten",
+       "ipa": "él SAlé"
+      },
+      {
+       "id": "v.13",
+       "es": "bajar de",
+       "lv": "van … af komen, naar beneden komen",
+       "ipa": "baCHAR dé"
+      },
+      {
+       "id": "v.14",
+       "es": "llamar",
+       "lv": "roepen",
+       "ipa": "jaMAR"
+      },
+      {
+       "id": "v.15",
+       "es": "ir a buscar",
+       "lv": "gaan halen",
+       "ipa": "ier a boesKAR"
+      },
+      {
+       "id": "v.16",
+       "es": "correr",
+       "lv": "rennen",
+       "ipa": "koRRER"
+      },
+      {
+       "id": "v.17",
+       "es": "volver",
+       "lv": "terugkeren, teruggaan",
+       "ipa": "bolBER"
+      },
+      {
+       "id": "v.18",
+       "es": "encontrar",
+       "lv": "vinden",
+       "ipa": "énkonTRAR"
+      },
+      {
+       "id": "v.19",
+       "es": "ver",
+       "lv": "zien",
+       "ipa": "bér"
+      },
+      {
+       "id": "v.20",
+       "es": "tú ves",
+       "lv": "jij ziet",
+       "ipa": "toe bés"
+      },
+      {
+       "id": "v.21",
+       "es": "él ve",
+       "lv": "hij ziet",
+       "ipa": "él bé"
+      },
+      {
+       "id": "v.22",
+       "es": "con aplicación",
+       "lv": "ijverig",
+       "ipa": "kon apliekaTHJON"
+      },
+      {
+       "id": "v.23",
+       "es": "el granero",
+       "lv": "de schuur",
+       "ipa": "él ghraNEro"
+      },
+      {
+       "id": "v.24",
+       "es": "el campo",
+       "lv": "het veld",
+       "ipa": "él KAMpo"
+      },
+      {
+       "id": "v.25",
+       "es": "la montaña",
+       "lv": "de berg",
+       "ipa": "la monTAnja"
+      },
+      {
+       "id": "v.26",
+       "es": "el puente",
+       "lv": "de brug",
+       "ipa": "él PWENté"
+      },
+      {
+       "id": "v.27",
+       "es": "el patio",
+       "lv": "het erf",
+       "ipa": "él PAtjo"
+      },
+      {
+       "id": "v.28",
+       "es": "el sótano",
+       "lv": "de kelder",
+       "ipa": "él SOtano"
+      },
+      {
+       "id": "v.29",
+       "es": "la cocina",
+       "lv": "de keuken",
+       "ipa": "la koTHIEna"
+      },
+      {
+       "id": "v.30",
+       "es": "la leche",
+       "lv": "de melk",
+       "ipa": "la LEtsjé"
+      },
+      {
+       "id": "v.31",
+       "es": "el cubo",
+       "lv": "de emmer",
+       "ipa": "él KOEbo"
+      },
+      {
+       "id": "v.32",
+       "es": "la sierra",
+       "lv": "de zaag",
+       "ipa": "la S’JErra"
+      },
+      {
+       "id": "v.33",
+       "es": "llegar",
+       "lv": "aankomen",
+       "ipa": "jéGHAR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatica",
+   "groups": [
+    {
+     "title": "*de*, *desde*, *con*",
+     "items": [
+      {
+       "id": "g1.1",
+       "es": "de",
+       "lv": "van, uit"
+      },
+      {
+       "id": "g1.2",
+       "es": "desde",
+       "lv": "vanaf, sinds"
+      },
+      {
+       "id": "g1.3",
+       "es": "con",
+       "lv": "met"
+      },
+      {
+       "id": "g1.4",
+       "es": "con el hombre",
+       "lv": "met de man"
+      },
+      {
+       "id": "g1.5",
+       "es": "del campo",
+       "lv": "van het veld"
+      },
+      {
+       "id": "g1.6",
+       "es": "de la cocina",
+       "lv": "uit de keuken"
+      },
+      {
+       "id": "g1.7",
+       "lv": "Het zelfstandig naamwoord na het voorzetsel verandert niet. *de* + *el* = *del* (les 19 en 20)."
+      }
+     ],
+     "id": "g-de"
+    },
+    {
+     "title": "Waarvandaan? — *¿de dónde?*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Het Nederlands heeft twee woorden, uit en van, net als het Duits (aus en von). In het Spaans is één woord genoeg — *de*. Het werkwoord laat zien hoe de beweging gaat: *salir de* — uit … gaan, *sacar de* — uit … halen, *bajar de* — van … af komen, *quitar de* — van … af halen."
+      },
+      {
+       "id": "g2.2",
+       "es": "La granjera está en la cocina.",
+       "lv": "De boerin is in de keuken."
+      },
+      {
+       "id": "g2.3",
+       "es": "¿De dónde sale?",
+       "lv": "Waar komt zij vandaan?"
+      },
+      {
+       "id": "g2.4",
+       "es": "Sale de la cocina.",
+       "lv": "Zij komt uit de keuken."
+      },
+      {
+       "id": "g2.5",
+       "es": "El libro está en el armario.",
+       "lv": "Het boek ligt in de kast."
+      },
+      {
+       "id": "g2.6",
+       "es": "Saco el libro del armario.",
+       "lv": "Ik haal het boek uit de kast."
+      },
+      {
+       "id": "g2.7",
+       "es": "El niño está en el tejado.",
+       "lv": "De jongen is op het dak."
+      },
+      {
+       "id": "g2.8",
+       "es": "Baja del tejado.",
+       "lv": "Hij komt van het dak af."
+      },
+      {
+       "id": "g2.9",
+       "es": "Quito el libro del armario.",
+       "lv": "Ik haal het boek van de kast af."
+      }
+     ],
+     "id": "g-dedonde"
+    },
+    {
+     "title": "*¿de dónde?* / *¿adónde?* / *¿dónde?*",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "¿De dónde viene? — Viene del campo.",
+       "lv": "Waar komt hij vandaan? — Van het veld."
+      },
+      {
+       "id": "g3.2",
+       "es": "¿Adónde va? — Va al granero.",
+       "lv": "Waar gaat hij heen? — Naar de schuur."
+      },
+      {
+       "id": "g3.3",
+       "es": "¿Dónde trabaja? — Trabaja en el granero.",
+       "lv": "Waar werkt hij? — In de schuur."
+      }
+     ],
+     "id": "g-trisj"
+    },
+    {
+     "title": "Bij iemand vandaan — *de casa de*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Kom je bij iemand vandaan (uit zijn of haar huis), dan zeg je in het Spaans *de casa de*: *Venimos de casa del amigo.* — Wij komen van de vriend."
+      }
+     ],
+     "id": "g-casade"
+    },
+    {
+     "title": "Materiaal",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Het materiaal waarvan iets gemaakt is, noem je met *de* (les 20)."
+      },
+      {
+       "id": "g5.2",
+       "es": "Las puertas son de madera.",
+       "lv": "De deuren zijn van hout."
+      },
+      {
+       "id": "g5.3",
+       "es": "Las ventanas son de vidrio.",
+       "lv": "De ramen zijn van glas."
+      },
+      {
+       "id": "g5.4",
+       "es": "Las almohadas son de plumas.",
+       "lv": "De kussens zijn van veren."
+      },
+      {
+       "id": "g5.5",
+       "es": "Con la lana se hace ropa.",
+       "lv": "Van wol maakt men kleren."
+      }
+     ],
+     "id": "g-mat"
+    },
+    {
+     "title": "*volver* en *volver a*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*volver* betekent ‘terugkeren, teruggaan’. *volver a* + het hele werkwoord betekent ‘iets weer doen’ (les 17)."
+      },
+      {
+       "id": "g6.2",
+       "es": "Vuelve a la cocina.",
+       "lv": "Zij gaat terug naar de keuken."
+      },
+      {
+       "id": "g6.3",
+       "es": "Vuelve a trabajar.",
+       "lv": "Zij werkt weer."
+      }
+     ],
+     "id": "g-volver"
+    },
+    {
+     "title": "*salir* — naar buiten gaan",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "De ik-vorm van *salir* is *salgo*, de andere vormen zijn regelmatig (zoals bij *vivir*)."
+      },
+      {
+       "id": "g7.1",
+       "es": "yo salgo",
+       "lv": "ik ga naar buiten"
+      },
+      {
+       "id": "g7.2",
+       "es": "tú sales",
+       "lv": "jij gaat naar buiten"
+      },
+      {
+       "id": "g7.3",
+       "es": "él / ella sale",
+       "lv": "hij / zij gaat naar buiten"
+      },
+      {
+       "id": "g7.4",
+       "es": "nosotros salimos",
+       "lv": "wij gaan naar buiten"
+      },
+      {
+       "id": "g7.5",
+       "es": "vosotros salís",
+       "lv": "jullie gaan naar buiten"
+      },
+      {
+       "id": "g7.6",
+       "es": "ellos / ellas salen",
+       "lv": "zij gaan naar buiten"
+      }
+     ],
+     "id": "g-salir"
+    },
+    {
+     "title": "*el hacha*, *un hacha*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "*hacha* is een vrouwelijk woord, maar net als bij *el agua* zeg je in het enkelvoud *el hacha*, *un hacha*. In het meervoud is het *las hachas*."
+      }
+     ],
+     "id": "g-hacha"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uitspraak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "De letter h spreek je niet uit, maar ch klinkt als tsj: *hacha* (Atsja)."
+      },
+      {
+       "id": "i.2",
+       "lv": "ñ klinkt als nj: *leñador* (lénjaDOR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "De letters ll spreek je uit als j: *llegar* (jéGHAR), *llamar* (jaMAR)."
+      },
+      {
+       "id": "i.4",
+       "lv": "De letters rr spreek je uit als een lange rollende r: *serrar* (séRRAR), *correr* (koRRER)."
+      },
+      {
+       "id": "i.5",
+       "lv": "De letter j spreek je uit als ch: *bajar* (baCHAR)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Oefening",
+   "intro": "Antwoord aan de hand van de leestekst.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "¿De dónde viene el padre? → El padre viene del campo.",
+       "lv": "vraag → antwoord"
+      },
+      {
+       "id": "u.2",
+       "es": "¿Adónde quiere ir? → Quiere ir al granero.",
+       "lv": "vraag → antwoord"
+      },
+      {
+       "id": "u.3",
+       "es": "¿Dónde habla con los leñadores? → Habla con los leñadores en el granero.",
+       "lv": "vraag → antwoord"
+      },
+      {
+       "id": "u.4",
+       "es": "¿De dónde baja el hombre? → El hombre baja de la montaña.",
+       "lv": "vraag → antwoord"
+      },
+      {
+       "id": "u.5",
+       "es": "¿Adónde llega? → Llega al patio.",
+       "lv": "vraag → antwoord"
+      },
+      {
+       "id": "u.6",
+       "es": "¿Dónde encuentra al padre? → Encuentra al padre en el patio.",
+       "lv": "vraag → antwoord"
+      },
+      {
+       "id": "u.7",
+       "es": "¿De dónde sale la madre? → La madre sale de casa.",
+       "lv": "vraag → antwoord"
+      },
+      {
+       "id": "u.8",
+       "es": "¿Adónde va? → Va al patio.",
+       "lv": "vraag → antwoord"
+      },
+      {
+       "id": "u.9",
+       "es": "¿Dónde ve al hombre? → Ve al hombre en el patio.",
+       "lv": "vraag → antwoord"
+      },
+      {
+       "id": "u.10",
+       "es": "¿De dónde sale la granjera? → La granjera sale de la cocina.",
+       "lv": "vraag → antwoord"
+      },
+      {
+       "id": "u.11",
+       "es": "¿Adónde corre? → Corre al sótano.",
+       "lv": "vraag → antwoord"
+      },
+      {
+       "id": "u.12",
+       "es": "¿Dónde hay un cubo con leche? → Hay un cubo con leche en el sótano.",
+       "lv": "vraag → antwoord"
+      },
+      {
+       "id": "u.13",
+       "es": "¿De dónde sube? → Sube del sótano.",
+       "lv": "vraag → antwoord"
+      },
+      {
+       "id": "u.14",
+       "es": "¿Adónde vuelve? → Vuelve a la cocina.",
+       "lv": "vraag → antwoord"
+      },
+      {
+       "id": "u.15",
+       "es": "¿Dónde trabaja con aplicación? → Trabaja con aplicación en la cocina.",
+       "lv": "vraag → antwoord"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Vertaal",
+   "intro": "Zeg het in het Spaans. Op de kaart zie je daarna het antwoord.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Alle schriften zitten in de schooltas.",
+       "es": "Todos los cuadernos están en la mochila."
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ik haal de schriften uit de schooltas.",
+       "es": "Saco los cuadernos de la mochila."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Ik haal het horloge uit mijn zak.",
+       "es": "Saco el reloj del bolsillo."
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Een emmer met melk staat in de kelder.",
+       "es": "Hay un cubo con leche en el sótano.",
+       "also": [
+        "El cubo con leche está en el sótano."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Ik haal de emmer uit de kelder.",
+       "es": "Saco el cubo del sótano.",
+       "also": [
+        "Subo el cubo del sótano."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Ik neem de muts van mijn hoofd.",
+       "es": "Me quito el gorro de la cabeza.",
+       "also": [
+        "Me quito el gorro."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Het schilderij hangt aan de wand.",
+       "es": "El cuadro está en la pared.",
+       "also": [
+        "El cuadro cuelga de la pared."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "De vader haalt het schilderij van de wand.",
+       "es": "El padre quita el cuadro de la pared."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "De muziekbladen liggen op de piano.",
+       "es": "Las partituras están sobre el piano.",
+       "also": [
+        "Las partituras están en el piano."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ik haal de muziekbladen van de piano.",
+       "es": "Quito las partituras del piano."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Wij komen van de vriend.",
+       "es": "Venimos de casa del amigo."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Wij komen van de vriendin.",
+       "es": "Venimos de casa de la amiga."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Wij komen van de leraar.",
+       "es": "Venimos de casa del profesor."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Allen komen van de vriend, van de vriendin, van de leraar.",
+       "es": "Todos vienen de casa del amigo, de la amiga y del profesor."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

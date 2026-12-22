@@ -1,0 +1,827 @@
+{
+ "id": "lesson6",
+ "title": "Les 6",
+ "subtitle": "Getallen, meervoud en de meervoudsvormen van zelfstandige naamwoorden",
+ "intro": "Zesde les: getallen, meervoud, tweeklanken en de meervoudsvormen van zelfstandige naamwoorden.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogen / zinnen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Aquí hay un lápiz.",
+       "lv": "Hier ligt een potlood."
+      },
+      {
+       "id": "d.2",
+       "es": "Allí hay algunos cuchillos.",
+       "lv": "Daar liggen enkele messen."
+      },
+      {
+       "id": "d.3",
+       "es": "Eduardo coge un cuchillo, dos cuchillos, tres cuchillos.",
+       "lv": "Eduardo neemt één mes, twee messen, drie messen."
+      },
+      {
+       "id": "d.4",
+       "es": "Deja otra vez los cuchillos.",
+       "lv": "Hij legt de messen weer neer."
+      },
+      {
+       "id": "d.5",
+       "es": "Todos los cuchillos están afilados.",
+       "lv": "Alle messen zijn scherp."
+      },
+      {
+       "id": "d.6",
+       "es": "Después coge otra vez un cuchillo.",
+       "lv": "Dan neemt hij weer een mes."
+      },
+      {
+       "id": "d.7",
+       "es": "Abre la navaja.",
+       "lv": "Hij klapt het zakmes open."
+      },
+      {
+       "id": "d.8",
+       "es": "Coge el lápiz.",
+       "lv": "Hij neemt het potlood."
+      },
+      {
+       "id": "d.9",
+       "es": "Le saca punta al lápiz.",
+       "lv": "Hij slijpt het potlood."
+      },
+      {
+       "id": "d.10",
+       "es": "Deja la navaja.",
+       "lv": "Hij legt het zakmes neer."
+      },
+      {
+       "id": "d.11",
+       "es": "Se sienta y dibuja.",
+       "lv": "Hij gaat zitten en tekent."
+      },
+      {
+       "id": "d.12",
+       "es": "¿Qué dibuja? Dibuja una llave.",
+       "lv": "Wat tekent hij? Hij tekent een sleutel."
+      },
+      {
+       "id": "d.13",
+       "es": "Teresa dibuja una ventana y una pizarra.",
+       "lv": "Teresa tekent een raam en een schoolbord."
+      },
+      {
+       "id": "d.14",
+       "es": "Ana dibuja un jardín.",
+       "lv": "Ana tekent een tuin."
+      },
+      {
+       "id": "d.15",
+       "es": "Aquí hay cuatro cucharas.",
+       "lv": "Hier liggen vier lepels."
+      },
+      {
+       "id": "d.16",
+       "es": "Allí hay cinco agujas.",
+       "lv": "Daar liggen vijf naalden."
+      },
+      {
+       "id": "d.17",
+       "es": "Teresa viene y cuenta las cucharas: es una cuchara; son dos, tres, cuatro cucharas.",
+       "lv": "Teresa komt en telt de lepels: dit is één lepel; dit zijn twee, drie, vier lepels."
+      },
+      {
+       "id": "d.18",
+       "es": "Ana cuenta las agujas: es una aguja; son dos, tres, cuatro, cinco agujas.",
+       "lv": "Ana telt de naalden: dit is één naald; dit zijn twee, drie, vier, vijf naalden."
+      },
+      {
+       "id": "d.19",
+       "es": "¿Cuántas agujas hay aquí? Aquí hay una aguja. Allí hay dos, tres, cuatro agujas.",
+       "lv": "Hoeveel naalden liggen hier? Hier ligt één naald. Daar liggen twee, drie, vier naalden."
+      },
+      {
+       "id": "d.20",
+       "es": "Aquí hay cinco llaves. Allí hay seis cucharas.",
+       "lv": "Hier liggen vijf sleutels. Daar liggen zes lepels."
+      },
+      {
+       "id": "d.21",
+       "es": "¿Qué es esto? Es un martillo. Son cinco martillos.",
+       "lv": "Wat is dit? Dit is een hamer. Dit zijn vijf hamers."
+      },
+      {
+       "id": "d.22",
+       "es": "Es una tapa. Son seis tapas.",
+       "lv": "Dit is een deksel. Dit zijn zes deksels."
+      },
+      {
+       "id": "d.23",
+       "es": "Es un cubo. Son siete cubos.",
+       "lv": "Dit is een emmer. Dit zijn zeven emmers."
+      },
+      {
+       "id": "d.24",
+       "es": "Es un plato. Son ocho platos.",
+       "lv": "Dit is een bord. Dit zijn acht borden."
+      },
+      {
+       "id": "d.25",
+       "es": "Es un coche. Son nueve coches.",
+       "lv": "Dit is een auto. Dit zijn negen auto’s."
+      },
+      {
+       "id": "d.26",
+       "es": "Es un trineo. Son diez trineos.",
+       "lv": "Dit is een slee. Dit zijn tien sleeën."
+      },
+      {
+       "id": "d.27",
+       "es": "¿Cómo son las cosas?",
+       "lv": "Hoe zijn de dingen?"
+      },
+      {
+       "id": "d.28",
+       "es": "El martillo es pequeño. Los martillos son pequeños.",
+       "lv": "De hamer is klein. De hamers zijn klein."
+      },
+      {
+       "id": "d.29",
+       "es": "La tapa es grande. Las tapas son grandes.",
+       "lv": "Het deksel is groot. De deksels zijn groot."
+      },
+      {
+       "id": "d.30",
+       "es": "El cubo está lleno. Los cubos están llenos.",
+       "lv": "De emmer is vol. De emmers zijn vol."
+      },
+      {
+       "id": "d.31",
+       "es": "El plato está vacío. Los platos están vacíos.",
+       "lv": "Het bord is leeg. De borden zijn leeg."
+      },
+      {
+       "id": "d.32",
+       "es": "El coche es pesado. Los coches son pesados.",
+       "lv": "De auto is zwaar. De auto’s zijn zwaar."
+      },
+      {
+       "id": "d.33",
+       "es": "El trineo es ligero. Los trineos son ligeros.",
+       "lv": "De slee is licht. De sleeën zijn licht."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Woorden",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "hay",
+       "lv": "er is, er zijn",
+       "ipa": "aj"
+      },
+      {
+       "id": "v.3",
+       "es": "algunos, algunas",
+       "lv": "enkele",
+       "ipa": "alGHOEnos, alGHOEnas"
+      },
+      {
+       "id": "v.4",
+       "es": "dejar",
+       "lv": "neerleggen",
+       "ipa": "déCHAR"
+      },
+      {
+       "id": "v.5",
+       "es": "otra vez",
+       "lv": "weer",
+       "ipa": "Otra béth"
+      },
+      {
+       "id": "v.6",
+       "es": "abrir",
+       "lv": "openen, opendoen",
+       "ipa": "aBRIER"
+      },
+      {
+       "id": "v.7",
+       "es": "la navaja",
+       "lv": "het zakmes",
+       "ipa": "la naBAcha"
+      },
+      {
+       "id": "v.8",
+       "es": "sacar punta",
+       "lv": "slijpen",
+       "ipa": "saKAR POENta"
+      },
+      {
+       "id": "v.9",
+       "es": "le saca punta",
+       "lv": "hij slijpt",
+       "ipa": "lé SAka POENta"
+      },
+      {
+       "id": "v.10",
+       "es": "sentarse",
+       "lv": "gaan zitten",
+       "ipa": "sénTARsé"
+      },
+      {
+       "id": "v.11",
+       "es": "se sienta",
+       "lv": "gaat zitten",
+       "ipa": "sé S’JENta"
+      },
+      {
+       "id": "v.12",
+       "es": "la llave",
+       "lv": "de sleutel",
+       "ipa": "la JAbé"
+      },
+      {
+       "id": "v.13",
+       "es": "la ventana",
+       "lv": "het raam",
+       "ipa": "la bénTAna"
+      },
+      {
+       "id": "v.14",
+       "es": "la pizarra",
+       "lv": "het schoolbord",
+       "ipa": "la pieTHArra"
+      },
+      {
+       "id": "v.15",
+       "es": "el jardín",
+       "lv": "de tuin",
+       "ipa": "él charDIEN"
+      },
+      {
+       "id": "v.16",
+       "es": "la cuchara",
+       "lv": "de lepel",
+       "ipa": "la koeTSJAra"
+      },
+      {
+       "id": "v.17",
+       "es": "contar",
+       "lv": "tellen",
+       "ipa": "konTAR"
+      },
+      {
+       "id": "v.18",
+       "es": "la aguja",
+       "lv": "de naald",
+       "ipa": "la aGHOEcha"
+      },
+      {
+       "id": "v.19",
+       "es": "¿qué es esto?",
+       "lv": "wat is dit?",
+       "ipa": "ké és ESto"
+      },
+      {
+       "id": "v.20",
+       "es": "el martillo",
+       "lv": "de hamer",
+       "ipa": "él marTIEjo"
+      },
+      {
+       "id": "v.21",
+       "es": "los martillos",
+       "lv": "de hamers",
+       "ipa": "los marTIEjos"
+      },
+      {
+       "id": "v.22",
+       "es": "la tapa",
+       "lv": "het deksel",
+       "ipa": "la TApa"
+      },
+      {
+       "id": "v.23",
+       "es": "el plato",
+       "lv": "het bord",
+       "ipa": "él PLAto"
+      },
+      {
+       "id": "v.24",
+       "es": "el coche",
+       "lv": "de auto",
+       "ipa": "él KOtsjé"
+      },
+      {
+       "id": "v.25",
+       "es": "el trineo",
+       "lv": "de slee",
+       "ipa": "él trieNEo"
+      },
+      {
+       "id": "v.26",
+       "es": "la cosa",
+       "lv": "het ding",
+       "ipa": "la KOsa"
+      },
+      {
+       "id": "v.27",
+       "es": "las cosas",
+       "lv": "de dingen",
+       "ipa": "las KOsas"
+      },
+      {
+       "id": "v.28",
+       "es": "¿cómo son las cosas?",
+       "lv": "hoe zijn de dingen?",
+       "ipa": "KOmo son las KOsas"
+      },
+      {
+       "id": "v.29",
+       "es": "lleno",
+       "lv": "vol",
+       "ipa": "JEno"
+      },
+      {
+       "id": "v.30",
+       "es": "vacío",
+       "lv": "leeg",
+       "ipa": "baTHIE-o"
+      },
+      {
+       "id": "v.31",
+       "es": "pesado",
+       "lv": "zwaar",
+       "ipa": "péSAdo"
+      },
+      {
+       "id": "v.32",
+       "es": "ligero",
+       "lv": "licht (van gewicht)",
+       "ipa": "lieCHEro"
+      },
+      {
+       "id": "v.33",
+       "es": "el cubo",
+       "lv": "de emmer",
+       "ipa": "él KOEbo"
+      },
+      {
+       "id": "v.34",
+       "es": "¿cuántos?, ¿cuántas?",
+       "lv": "hoeveel?",
+       "ipa": "KWANtos, KWANtas"
+      },
+      {
+       "id": "v.35",
+       "es": "¿cuántas agujas?",
+       "lv": "hoeveel naalden?",
+       "ipa": "KWANtas aGHOEchas"
+      },
+      {
+       "id": "v.36",
+       "es": "aquí, allí",
+       "lv": "hier, daar",
+       "ipa": "aKIE, aJIE"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uitspraak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "De tweeklanken ie, ue en ua spreek je in één lettergreep uit. De Spaanse ie klinkt als je, niet als de Nederlandse ie. Bij s’j hoor je de s en de j apart, niet de sj van ‘sjaal’: *siete* (S’JEté), *nueve* (NWEbé), *cuatro* (KWAtro)."
+      },
+      {
+       "id": "i.2",
+       "lv": "De tweeklank ei klinkt niet als de Nederlandse ei, maar als é met een j erachter: *seis* (séjs)."
+      },
+      {
+       "id": "i.3",
+       "lv": "De letter c vóór e en i en de letter z klinken in Spanje als th: *cinco* (THIENko), *diez* (djéth), *lápiz* (LApieth)."
+      },
+      {
+       "id": "i.4",
+       "lv": "De letter j spreek je uit als de Nederlandse ch: *jardín* (charDIEN), *aguja* (aGHOEcha)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatica",
+   "groups": [
+    {
+     "title": "De getallen 1–10",
+     "items": [
+      {
+       "id": "g1.1",
+       "es": "uno",
+       "lv": "",
+       "ipa": "OEno"
+      },
+      {
+       "id": "g1.2",
+       "es": "dos",
+       "lv": "",
+       "ipa": "dos"
+      },
+      {
+       "id": "g1.3",
+       "es": "tres",
+       "lv": "",
+       "ipa": "trés"
+      },
+      {
+       "id": "g1.4",
+       "es": "cuatro",
+       "lv": "",
+       "ipa": "KWAtro"
+      },
+      {
+       "id": "g1.5",
+       "es": "cinco",
+       "lv": "",
+       "ipa": "THIENko"
+      },
+      {
+       "id": "g1.6",
+       "es": "seis",
+       "lv": "",
+       "ipa": "séjs"
+      },
+      {
+       "id": "g1.7",
+       "es": "siete",
+       "lv": "",
+       "ipa": "S’JEté"
+      },
+      {
+       "id": "g1.8",
+       "es": "ocho",
+       "lv": "",
+       "ipa": "Otsjo"
+      },
+      {
+       "id": "g1.9",
+       "es": "nueve",
+       "lv": "",
+       "ipa": "NWEbé"
+      },
+      {
+       "id": "g1.10",
+       "es": "diez",
+       "lv": "",
+       "ipa": "djéth"
+      }
+     ],
+     "id": "g-num"
+    },
+    {
+     "title": "Eén: *un*, *una*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Bij een zelfstandig naamwoord zeg je voor het getal één *un* (mannelijk) of *una* (vrouwelijk). Bij het tellen zeg je *uno*."
+      },
+      {
+       "id": "g2.2",
+       "es": "un alumno",
+       "lv": "één leerling"
+      },
+      {
+       "id": "g2.3",
+       "es": "una alumna",
+       "lv": "één leerlinge"
+      },
+      {
+       "id": "g2.4",
+       "es": "un niño",
+       "lv": "één kind"
+      }
+     ]
+    },
+    {
+     "title": "*es* en *son*",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Het werkwoord heeft een vorm voor het enkelvoud en een vorm voor het meervoud: *es — son*, *está — están*."
+      },
+      {
+       "id": "g3.2",
+       "es": "El alumno es pequeño. Los alumnos son pequeños.",
+       "lv": "De leerling is klein. De leerlingen zijn klein."
+      }
+     ]
+    },
+    {
+     "title": "Wat is dit?",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "In het Nederlands zeg je dit is en dit zijn. In het Spaans vraag je *¿Qué es esto?* en antwoord je met *es* of *son*."
+      },
+      {
+       "id": "g4.2",
+       "es": "Es un martillo.",
+       "lv": "Dit is een hamer."
+      },
+      {
+       "id": "g4.3",
+       "es": "Es una aguja.",
+       "lv": "Dit is een naald."
+      },
+      {
+       "id": "g4.4",
+       "es": "Son martillos.",
+       "lv": "Dit zijn hamers."
+      },
+      {
+       "id": "g4.5",
+       "es": "Son agujas.",
+       "lv": "Dit zijn naalden."
+      }
+     ]
+    },
+    {
+     "title": "De slee",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Net als het Nederlandse woord slee gebruik je *el trineo* in het enkelvoud en in het meervoud: *un trineo, diez trineos*."
+      }
+     ]
+    },
+    {
+     "title": "Meervoud",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Woorden die op een klinker eindigen, krijgen -s. Woorden die op een medeklinker eindigen, krijgen -es. De z verandert in c en het accentteken verdwijnt soms."
+      },
+      {
+       "id": "g6.2",
+       "es": "el plato → los platos",
+       "lv": "bord → borden"
+      },
+      {
+       "id": "g6.3",
+       "es": "la llave → las llaves",
+       "lv": "sleutel → sleutels"
+      },
+      {
+       "id": "g6.4",
+       "es": "el lápiz → los lápices",
+       "lv": "potlood → potloden"
+      },
+      {
+       "id": "g6.5",
+       "es": "el jardín → los jardines",
+       "lv": "tuin → tuinen"
+      },
+      {
+       "id": "g6.6",
+       "lv": "Het onbepaald lidwoord laat je in het meervoud vaak weg: *Es un coche. — Son coches.*"
+      }
+     ]
+    },
+    {
+     "title": "Hoeveel?",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*¿cuántos?* gebruik je voor mannelijke woorden, *¿cuántas?* voor vrouwelijke woorden."
+      },
+      {
+       "id": "g7.2",
+       "es": "¿Cuántos platos?",
+       "lv": "Hoeveel borden?"
+      },
+      {
+       "id": "g7.3",
+       "es": "¿Cuántas agujas?",
+       "lv": "Hoeveel naalden?"
+      }
+     ]
+    },
+    {
+     "title": "*sentarse* — gaan zitten",
+     "items": [
+      {
+       "id": "g8.0",
+       "lv": "*se* betekent ‘zich’. In de beklemtoonde lettergreep staat ie in plaats van e."
+      },
+      {
+       "id": "g8.1",
+       "es": "yo me siento",
+       "lv": "ik ga zitten"
+      },
+      {
+       "id": "g8.2",
+       "es": "tú te sientas",
+       "lv": "jij gaat zitten"
+      },
+      {
+       "id": "g8.3",
+       "es": "él / ella se sienta",
+       "lv": "hij / zij gaat zitten"
+      },
+      {
+       "id": "g8.4",
+       "es": "nosotros nos sentamos",
+       "lv": "wij gaan zitten"
+      },
+      {
+       "id": "g8.5",
+       "es": "vosotros os sentáis",
+       "lv": "jullie gaan zitten"
+      },
+      {
+       "id": "g8.6",
+       "es": "ellos / ellas se sientan",
+       "lv": "zij gaan zitten"
+      }
+     ],
+     "id": "g-sent"
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Vertaal",
+   "intro": "Zeg het in het Spaans. Op de kaart zie je daarna het antwoord.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Pablo neemt een potlood en tekent.",
+       "es": "Pablo coge un lápiz y dibuja."
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Wat tekent hij?",
+       "es": "¿Qué dibuja?",
+       "also": [
+        "¿Qué dibuja él?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Hij tekent een emmer.",
+       "es": "Dibuja un cubo.",
+       "also": [
+        "Él dibuja un cubo."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Wie tekent een auto?",
+       "es": "¿Quién dibuja un coche?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Het meisje tekent een slee.",
+       "es": "La niña dibuja un trineo."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Hoeveel naalden liggen hier?",
+       "es": "¿Cuántas agujas hay aquí?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Hier liggen zes naalden.",
+       "es": "Aquí hay seis agujas."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Hoeveel borden?",
+       "es": "¿Cuántos platos?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Ik neem drie naalden.",
+       "es": "Cojo tres agujas."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ik leg twee naalden neer.",
+       "es": "Dejo dos agujas."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Wie telt de messen en de borden?",
+       "es": "¿Quién cuenta los cuchillos y los platos?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Dit is een deksel.",
+       "es": "Es una tapa.",
+       "also": [
+        "Esto es una tapa."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Dit zijn deksels.",
+       "es": "Son tapas.",
+       "also": [
+        "Estas son tapas."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Dit is een potlood.",
+       "es": "Es un lápiz.",
+       "also": [
+        "Esto es un lápiz."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Dit zijn potloden.",
+       "es": "Son lápices.",
+       "also": [
+        "Estos son lápices."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Wat doet de leraar?",
+       "es": "¿Qué hace el profesor?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "De leraar neemt een mes en slijpt het potlood.",
+       "es": "El profesor coge un cuchillo y le saca punta al lápiz."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Wat is dit?",
+       "es": "¿Qué es esto?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Dit is een pen.",
+       "es": "Es un bolígrafo.",
+       "also": [
+        "Esto es un bolígrafo."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Hoe is de pen?",
+       "es": "¿Cómo es el bolígrafo?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "De pen is zwart.",
+       "es": "El bolígrafo es negro."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,726 @@
+{
+ "id": "lesson11",
+ "title": "Les 11",
+ "subtitle": "tener, ningún / ninguna, bezit en samengestelde zelfstandige naamwoorden",
+ "intro": "Elfde les: tener, ontkenning met ningún, bezit uitdrukken, naamwoord + de + naamwoord en de woordvolgorde bij porque.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogen / zinnen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo tengo un hermano.",
+       "lv": "Ik heb een broer."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú tienes un hermano.",
+       "lv": "Jij hebt een broer."
+      },
+      {
+       "id": "d.3",
+       "es": "Él tiene un hermano.",
+       "lv": "Hij heeft een broer."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella tiene un hermano.",
+       "lv": "Zij heeft een broer."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño tiene un hermano.",
+       "lv": "Het kind heeft een broer."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros tenemos un hermano.",
+       "lv": "Wij hebben een broer."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros tenéis un hermano.",
+       "lv": "Jullie hebben een broer."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos tienen un hermano.",
+       "lv": "Zij hebben een broer."
+      },
+      {
+       "id": "d.9",
+       "es": "Yo no tengo ningún hermano.",
+       "lv": "Ik heb geen broer."
+      },
+      {
+       "id": "d.10",
+       "es": "Tú no tienes ningún hermano.",
+       "lv": "Jij hebt geen broer."
+      },
+      {
+       "id": "d.11",
+       "es": "Él no tiene ningún hermano.",
+       "lv": "Hij heeft geen broer."
+      },
+      {
+       "id": "d.12",
+       "es": "Ella no tiene ningún hermano.",
+       "lv": "Zij heeft geen broer."
+      },
+      {
+       "id": "d.13",
+       "es": "El niño no tiene ningún hermano.",
+       "lv": "Het kind heeft geen broer."
+      },
+      {
+       "id": "d.14",
+       "es": "Nosotros no tenemos ningún hermano.",
+       "lv": "Wij hebben geen broer."
+      },
+      {
+       "id": "d.15",
+       "es": "Vosotros no tenéis ningún hermano.",
+       "lv": "Jullie hebben geen broer."
+      },
+      {
+       "id": "d.16",
+       "es": "Ellos no tienen ningún hermano.",
+       "lv": "Zij hebben geen broer."
+      },
+      {
+       "id": "d.17",
+       "es": "Tengo una habitación.",
+       "lv": "Ik heb een kamer."
+      },
+      {
+       "id": "d.18",
+       "es": "La habitación no es grande, pero es luminosa y cálida.",
+       "lv": "De kamer is niet groot, maar hij is licht en warm."
+      },
+      {
+       "id": "d.19",
+       "es": "La habitación tiene una ventana.",
+       "lv": "De kamer heeft een raam."
+      },
+      {
+       "id": "d.20",
+       "es": "La ventana es ancha.",
+       "lv": "Het raam is breed."
+      },
+      {
+       "id": "d.21",
+       "es": "Tienes un escritorio.",
+       "lv": "Jij hebt een bureau."
+      },
+      {
+       "id": "d.22",
+       "es": "Allí hay tres libros.",
+       "lv": "Daar liggen drie boeken."
+      },
+      {
+       "id": "d.23",
+       "es": "Ana tiene un bolígrafo, un lápiz y una goma de borrar.",
+       "lv": "Ana heeft een pen, een potlood en een gum."
+      },
+      {
+       "id": "d.24",
+       "es": "Ana escribe y pregunta: «Pedro, ¿tú también escribes?».",
+       "lv": "Ana schrijft en vraagt: ‘Pedro, schrijf jij ook?’"
+      },
+      {
+       "id": "d.25",
+       "es": "Pedro responde: «No puedo escribir. No tengo cuaderno, ni lápiz, ni goma de borrar».",
+       "lv": "Pedro antwoordt: ‘Ik kan niet schrijven. Ik heb geen schrift, geen potlood en geen gum.’"
+      },
+      {
+       "id": "d.26",
+       "es": "Ana dice: «Toma este cuaderno y este lápiz. Trabajamos juntos».",
+       "lv": "Ana zegt: ‘Neem dit schrift en dit potlood. Wij werken samen.’"
+      },
+      {
+       "id": "d.27",
+       "es": "Ana y Pedro trabajan juntos a menudo.",
+       "lv": "Ana en Pedro werken vaak samen."
+      },
+      {
+       "id": "d.28",
+       "es": "Son amigos.",
+       "lv": "Zij zijn vrienden."
+      },
+      {
+       "id": "d.29",
+       "es": "¿Qué tienes? Tengo un armario, una mesa y dos sillas.",
+       "lv": "Wat heb jij? Ik heb een kast, een tafel en twee stoelen."
+      },
+      {
+       "id": "d.30",
+       "es": "¿Qué tenéis? Tenemos una lámpara de mesa, un estante para libros y un mapa.",
+       "lv": "Wat hebben jullie? Wij hebben een bureaulamp, een boekenplank en een landkaart."
+      },
+      {
+       "id": "d.31",
+       "es": "¿Quién es feliz?",
+       "lv": "Wie is gelukkig?"
+      },
+      {
+       "id": "d.32",
+       "es": "Soy feliz porque tengo un padre y una madre.",
+       "lv": "Ik ben gelukkig, want ik heb een vader en een moeder."
+      },
+      {
+       "id": "d.33",
+       "es": "Somos felices porque tenemos hermanos y hermanas.",
+       "lv": "Wij zijn gelukkig, want wij hebben broers en zussen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Woorden",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "yo tengo",
+       "lv": "ik heb",
+       "ipa": "jo TENgho"
+      },
+      {
+       "id": "v.2",
+       "es": "tú tienes",
+       "lv": "jij hebt",
+       "ipa": "toe TJEnés"
+      },
+      {
+       "id": "v.3",
+       "es": "él tiene",
+       "lv": "hij heeft",
+       "ipa": "él TJEné"
+      },
+      {
+       "id": "v.4",
+       "es": "nosotros tenemos",
+       "lv": "wij hebben",
+       "ipa": "noSOtros téNEmos"
+      },
+      {
+       "id": "v.5",
+       "es": "vosotros tenéis",
+       "lv": "jullie hebben",
+       "ipa": "boSOtros téNEJS"
+      },
+      {
+       "id": "v.6",
+       "es": "ellos tienen",
+       "lv": "zij hebben",
+       "ipa": "Ejos TJEnén"
+      },
+      {
+       "id": "v.7",
+       "es": "el hermano",
+       "lv": "de broer",
+       "ipa": "él érMAno"
+      },
+      {
+       "id": "v.8",
+       "es": "los hermanos",
+       "lv": "de broers",
+       "ipa": "los érMAnos"
+      },
+      {
+       "id": "v.9",
+       "es": "la habitación",
+       "lv": "de kamer",
+       "ipa": "la abietaTHJON"
+      },
+      {
+       "id": "v.10",
+       "es": "no es",
+       "lv": "is niet",
+       "ipa": "no és"
+      },
+      {
+       "id": "v.11",
+       "es": "grande",
+       "lv": "groot",
+       "ipa": "GHRANdé"
+      },
+      {
+       "id": "v.12",
+       "es": "luminoso",
+       "lv": "licht",
+       "ipa": "loemieNOso"
+      },
+      {
+       "id": "v.13",
+       "es": "cálido",
+       "lv": "warm",
+       "ipa": "KAliedo"
+      },
+      {
+       "id": "v.14",
+       "es": "ancho",
+       "lv": "breed",
+       "ipa": "ANtsjo"
+      },
+      {
+       "id": "v.15",
+       "es": "el escritorio",
+       "lv": "het bureau",
+       "ipa": "él éskrieTORjo"
+      },
+      {
+       "id": "v.16",
+       "es": "allí",
+       "lv": "daar",
+       "ipa": "aJIE"
+      },
+      {
+       "id": "v.17",
+       "es": "ningún, ninguna",
+       "lv": "geen, geen enkel(e)",
+       "ipa": "nienGHOEN, nienGHOEna"
+      },
+      {
+       "id": "v.18",
+       "es": "juntos",
+       "lv": "samen",
+       "ipa": "CHOENtos"
+      },
+      {
+       "id": "v.19",
+       "es": "a menudo",
+       "lv": "vaak",
+       "ipa": "a méNOEdo"
+      },
+      {
+       "id": "v.20",
+       "es": "el amigo",
+       "lv": "de vriend",
+       "ipa": "él aMIEgho"
+      },
+      {
+       "id": "v.21",
+       "es": "los amigos",
+       "lv": "de vrienden",
+       "ipa": "los aMIEghos"
+      },
+      {
+       "id": "v.22",
+       "es": "el armario",
+       "lv": "de kast",
+       "ipa": "él arMArjo"
+      },
+      {
+       "id": "v.23",
+       "es": "la silla",
+       "lv": "de stoel",
+       "ipa": "la SIEja"
+      },
+      {
+       "id": "v.24",
+       "es": "las sillas",
+       "lv": "de stoelen",
+       "ipa": "las SIEjas"
+      },
+      {
+       "id": "v.25",
+       "es": "la lámpara de mesa",
+       "lv": "de bureaulamp",
+       "ipa": "la LAMpara dé MEsa"
+      },
+      {
+       "id": "v.26",
+       "es": "el estante para libros",
+       "lv": "de boekenplank",
+       "ipa": "él ésTANté PAra LIEbros"
+      },
+      {
+       "id": "v.27",
+       "es": "el mapa",
+       "lv": "de landkaart",
+       "ipa": "él MApa"
+      },
+      {
+       "id": "v.28",
+       "es": "la goma de borrar",
+       "lv": "de gum",
+       "ipa": "la GHOma dé boRRAR"
+      },
+      {
+       "id": "v.29",
+       "es": "feliz",
+       "lv": "gelukkig",
+       "ipa": "féLIETH"
+      },
+      {
+       "id": "v.30",
+       "es": "porque",
+       "lv": "want, omdat",
+       "ipa": "PORké"
+      },
+      {
+       "id": "v.31",
+       "es": "la hermana",
+       "lv": "de zus",
+       "ipa": "la érMAna"
+      },
+      {
+       "id": "v.32",
+       "es": "las hermanas",
+       "lv": "de zussen",
+       "ipa": "las érMAnas"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uitspraak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Ook aan het begin van een woord spreek je de letter h niet uit: *hermano* (érMAno), *habitación* (abietaTHJON)."
+      },
+      {
+       "id": "i.2",
+       "lv": "De letter z aan het einde van een woord spreek je in Spanje uit als th: *feliz* (féLIETH)."
+      },
+      {
+       "id": "i.3",
+       "lv": "De tweeklanken ue en ie spreek je in één lettergreep uit: *tienes* (TJEnés). Let ook op *juntos* (CHOENtos) — de j klinkt als ch."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatica",
+   "groups": [
+    {
+     "title": "*tener* — bezit",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "Met *tener* zeg je in het Spaans dat iemand iets heeft. Je gebruikt het net als ‘hebben’: ik heb, jij hebt, hij heeft enz."
+      },
+      {
+       "id": "g1.1",
+       "es": "yo tengo",
+       "lv": "ik heb"
+      },
+      {
+       "id": "g1.2",
+       "es": "tú tienes",
+       "lv": "jij hebt"
+      },
+      {
+       "id": "g1.3",
+       "es": "él / ella tiene",
+       "lv": "hij / zij heeft"
+      },
+      {
+       "id": "g1.4",
+       "es": "nosotros tenemos",
+       "lv": "wij hebben"
+      },
+      {
+       "id": "g1.5",
+       "es": "vosotros tenéis",
+       "lv": "jullie hebben"
+      },
+      {
+       "id": "g1.6",
+       "es": "ellos / ellas tienen",
+       "lv": "zij hebben"
+      }
+     ],
+     "id": "g-tener"
+    },
+    {
+     "title": "De eigenaar is het onderwerp",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Net als in het Nederlands is degene die iets heeft het onderwerp van de zin (ik, de vader) en is het ding het lijdend voorwerp."
+      },
+      {
+       "id": "g2.2",
+       "es": "Tengo una mesa.",
+       "lv": "Ik heb een tafel."
+      },
+      {
+       "id": "g2.3",
+       "es": "El padre tiene un libro.",
+       "lv": "De vader heeft een boek."
+      },
+      {
+       "id": "g2.4",
+       "es": "Tienen un lápiz.",
+       "lv": "Zij hebben een potlood."
+      },
+      {
+       "id": "g2.5",
+       "lv": "In het Engels is het ook zo: *I have a book*."
+      }
+     ]
+    },
+    {
+     "title": "*tener* — gebiedende wijs",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "¡ten paciencia!",
+       "lv": "heb geduld! (jij)"
+      },
+      {
+       "id": "g3.2",
+       "es": "¡tened paciencia!",
+       "lv": "heb geduld! (jullie)"
+      },
+      {
+       "id": "g3.3",
+       "es": "Señora García, ¡tenga paciencia!",
+       "lv": "Mevrouw García, hebt u geduld!"
+      }
+     ],
+     "id": "g-ten"
+    },
+    {
+     "title": "Ontkenning met *ningún*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Anders dan het Nederlands kan het Spaans een dubbele ontkenning hebben: *no* vóór het werkwoord en *ningún* of *ninguna* vóór het zelfstandig naamwoord."
+      },
+      {
+       "id": "g4.2",
+       "es": "No tengo ningún hermano.",
+       "lv": "Ik heb geen broer."
+      },
+      {
+       "id": "g4.3",
+       "es": "No tengo ninguna hermana.",
+       "lv": "Ik heb geen zus."
+      },
+      {
+       "id": "g4.4",
+       "lv": "Vaak laat je *ningún* weg: *No tengo hermanos.* — Ik heb geen broers. Meerdere ontkende woorden verbind je met *ni*: *No tengo cuaderno, ni lápiz.*"
+      }
+     ]
+    },
+    {
+     "title": "De woordvolgorde bij *porque*",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "*porque* betekent ‘want’ of ‘omdat’. De woordvolgorde verandert erna niet, dus net als bij ‘want’ en anders dan bij ‘omdat’."
+      },
+      {
+       "id": "g5.2",
+       "es": "Soy feliz porque tengo hermanos.",
+       "lv": "Ik ben gelukkig, want ik heb broers."
+      },
+      {
+       "id": "g5.3",
+       "es": "Somos felices porque tenemos hermanas.",
+       "lv": "Wij zijn gelukkig, want wij hebben zussen."
+      }
+     ]
+    },
+    {
+     "title": "Samengestelde zelfstandige naamwoorden",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Waar het Nederlands en het Duits een samengesteld woord hebben, heeft het Spaans meestal zelfstandig naamwoord + *de* (of *para*) + zelfstandig naamwoord. Het eerste naamwoord bepaalt het geslacht."
+      },
+      {
+       "id": "g6.2",
+       "es": "la lámpara + la mesa = la lámpara de mesa",
+       "lv": "de bureaulamp"
+      },
+      {
+       "id": "g6.3",
+       "es": "la goma + borrar = la goma de borrar",
+       "lv": "de gum"
+      },
+      {
+       "id": "g6.4",
+       "es": "el estante + los libros = el estante para libros",
+       "lv": "de boekenplank"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Vertaal",
+   "intro": "Zeg het in het Spaans. Op de kaart zie je daarna het antwoord.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Wat heb jij?",
+       "es": "¿Qué tienes?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ik heb boeken.",
+       "es": "Tengo libros."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Hoe zijn de boeken?",
+       "es": "¿Cómo son los libros?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "De boeken zijn dik.",
+       "es": "Los libros son gruesos."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Mevrouw García, hebt u schriften?",
+       "es": "Señora García, ¿tiene usted cuadernos?",
+       "also": [
+        "Señora García, ¿tiene cuadernos?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Ik heb geen schrift.",
+       "es": "No tengo ningún cuaderno.",
+       "also": [
+        "No tengo cuadernos."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Pedro heeft geen potlood en geen gum.",
+       "es": "Pedro no tiene ningún lápiz ni ninguna goma de borrar.",
+       "also": [
+        "Pedro no tiene lápiz ni goma de borrar."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Hoe is de kamer?",
+       "es": "¿Cómo es la habitación?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "De kamer is groot, licht en warm.",
+       "es": "La habitación es grande, luminosa y cálida."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Heb jij een bureau?",
+       "es": "¿Tienes un escritorio?",
+       "also": [
+        "¿Tienes escritorio?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Ja, ik heb een bureau en een bureaulamp.",
+       "es": "Sí, tengo un escritorio y una lámpara de mesa."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Wat heeft de leraar?",
+       "es": "¿Qué tiene el profesor?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "De leraar heeft veel boeken en een boekenplank.",
+       "es": "El profesor tiene muchos libros y un estante para libros."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Wie is gelukkig?",
+       "es": "¿Quién es feliz?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Het kind is gelukkig, want het heeft een vader en een moeder.",
+       "es": "El niño es feliz porque tiene un padre y una madre."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Wat doet Ana?",
+       "es": "¿Qué hace Ana?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Zij schrijft.",
+       "es": "Escribe.",
+       "also": [
+        "Ella escribe."
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Schrijft Pedro ook?",
+       "es": "¿Pedro también escribe?",
+       "also": [
+        "¿Escribe también Pedro?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Nee, Pedro schrijft niet, hij tekent.",
+       "es": "No, Pedro no escribe, dibuja."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Staan zij?",
+       "es": "¿Están de pie?",
+       "also": [
+        "¿Ellos están de pie?"
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Nee, zij gaan zitten en leren.",
+       "es": "No, se sientan y estudian."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

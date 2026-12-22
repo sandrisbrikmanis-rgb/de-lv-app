@@ -1,0 +1,752 @@
+{
+ "id": "lesson17",
+ "title": "Les 17",
+ "subtitle": "con, ¿con qué? / ¿con quién?, volver a",
+ "intro": "Zeventiende les: con (met), ¿con qué? / ¿con quién?, conmigo / contigo en volver a (weer).",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekst / Lezen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "El niño tiene una pala.",
+       "lv": "De jongen heeft een spade."
+      },
+      {
+       "id": "d.2",
+       "es": "Quiere cavar un hoyo.",
+       "lv": "Hij wil een kuil graven."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Con qué cava el hoyo?",
+       "lv": "Waarmee graaft hij de kuil?"
+      },
+      {
+       "id": "d.4",
+       "es": "Cava el hoyo con la pala.",
+       "lv": "Hij graaft de kuil met de spade."
+      },
+      {
+       "id": "d.5",
+       "es": "La niña tiene una pelota.",
+       "lv": "Het meisje heeft een bal."
+      },
+      {
+       "id": "d.6",
+       "es": "La niña juega con la pelota.",
+       "lv": "Het meisje speelt met de bal."
+      },
+      {
+       "id": "d.7",
+       "es": "Lanza la pelota.",
+       "lv": "Zij gooit de bal."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Con qué vuelve a atrapar la pelota la niña?",
+       "lv": "Waarmee vangt het meisje de bal weer?"
+      },
+      {
+       "id": "d.9",
+       "es": "La niña vuelve a atrapar la pelota con las manos.",
+       "lv": "Het meisje vangt de bal weer met haar handen."
+      },
+      {
+       "id": "d.10",
+       "es": "El conserje tiene una escoba.",
+       "lv": "De conciërge heeft een bezem."
+      },
+      {
+       "id": "d.11",
+       "es": "¿Con qué barre el suelo?",
+       "lv": "Waarmee veegt hij de vloer?"
+      },
+      {
+       "id": "d.12",
+       "es": "Barre el suelo con la escoba.",
+       "lv": "Hij veegt de vloer met de bezem."
+      },
+      {
+       "id": "d.13",
+       "es": "La conserje tiene un trapo.",
+       "lv": "De conciërge heeft een doek."
+      },
+      {
+       "id": "d.14",
+       "es": "Quita el polvo con el trapo.",
+       "lv": "Zij veegt het stof af met de doek."
+      },
+      {
+       "id": "d.15",
+       "es": "¿Quién ayuda a la conserje?",
+       "lv": "Wie helpt de conciërge?"
+      },
+      {
+       "id": "d.16",
+       "es": "La hermana ayuda a la conserje.",
+       "lv": "De zus helpt de conciërge."
+      },
+      {
+       "id": "d.17",
+       "es": "La conserje le da las gracias a la hermana.",
+       "lv": "De conciërge bedankt de zus."
+      },
+      {
+       "id": "d.18",
+       "es": "¿Con quién habla el hermano?",
+       "lv": "Met wie spreekt de broer?"
+      },
+      {
+       "id": "d.19",
+       "es": "Habla con el amigo, con la amiga, con la niña.",
+       "lv": "Hij spreekt met de vriend, met de vriendin, met het meisje."
+      },
+      {
+       "id": "d.20",
+       "es": "Habla con los amigos, con las amigas, con las niñas.",
+       "lv": "Hij spreekt met de vrienden, met de vriendinnen, met de meisjes."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Woordjes",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "la pala",
+       "lv": "de spade",
+       "ipa": "la PAla"
+      },
+      {
+       "id": "v.2",
+       "es": "el hoyo",
+       "lv": "de kuil",
+       "ipa": "él Ojo"
+      },
+      {
+       "id": "v.3",
+       "es": "cavar",
+       "lv": "graven",
+       "ipa": "kaBAR"
+      },
+      {
+       "id": "v.4",
+       "es": "¿con qué?",
+       "lv": "waarmee? (bij dingen)",
+       "ipa": "kon KE"
+      },
+      {
+       "id": "v.5",
+       "es": "la pelota",
+       "lv": "de bal",
+       "ipa": "la péLOta"
+      },
+      {
+       "id": "v.6",
+       "es": "lanzar",
+       "lv": "gooien",
+       "ipa": "lanTHAR"
+      },
+      {
+       "id": "v.7",
+       "es": "atrapar",
+       "lv": "vangen",
+       "ipa": "atraPAR"
+      },
+      {
+       "id": "v.8",
+       "es": "volver a atrapar",
+       "lv": "weer vangen",
+       "ipa": "bolBER a atraPAR"
+      },
+      {
+       "id": "v.9",
+       "es": "otra vez",
+       "lv": "weer",
+       "ipa": "Otra béth"
+      },
+      {
+       "id": "v.10",
+       "es": "el conserje",
+       "lv": "de conciërge (man)",
+       "ipa": "él konSERché"
+      },
+      {
+       "id": "v.11",
+       "es": "la conserje",
+       "lv": "de conciërge (vrouw)",
+       "ipa": "la konSERché"
+      },
+      {
+       "id": "v.12",
+       "es": "la escoba",
+       "lv": "de bezem",
+       "ipa": "la ésKOba"
+      },
+      {
+       "id": "v.13",
+       "es": "barrer",
+       "lv": "vegen (met de bezem)",
+       "ipa": "baRRER"
+      },
+      {
+       "id": "v.14",
+       "es": "el suelo",
+       "lv": "de vloer",
+       "ipa": "él SWElo"
+      },
+      {
+       "id": "v.15",
+       "es": "el trapo",
+       "lv": "de doek",
+       "ipa": "él TRApo"
+      },
+      {
+       "id": "v.16",
+       "es": "limpiar",
+       "lv": "schoonmaken, afvegen",
+       "ipa": "liemPJAR"
+      },
+      {
+       "id": "v.17",
+       "es": "quitar el polvo",
+       "lv": "het stof afvegen",
+       "ipa": "kieTAR él POLbo"
+      },
+      {
+       "id": "v.18",
+       "es": "ayudar",
+       "lv": "helpen",
+       "ipa": "ajoeDAR"
+      },
+      {
+       "id": "v.19",
+       "es": "dar las gracias",
+       "lv": "bedanken",
+       "ipa": "dar las GHRAthjas"
+      },
+      {
+       "id": "v.20",
+       "es": "el amigo",
+       "lv": "de vriend",
+       "ipa": "él aMIEgho"
+      },
+      {
+       "id": "v.21",
+       "es": "la amiga",
+       "lv": "de vriendin",
+       "ipa": "la aMIEgha"
+      },
+      {
+       "id": "v.22",
+       "es": "las amigas",
+       "lv": "de vriendinnen",
+       "ipa": "las aMIEghas"
+      },
+      {
+       "id": "v.23",
+       "es": "con",
+       "lv": "met",
+       "ipa": "kon"
+      },
+      {
+       "id": "v.24",
+       "es": "¿con quién?",
+       "lv": "met wie? (bij personen)",
+       "ipa": "kon KJEN"
+      },
+      {
+       "id": "v.25",
+       "es": "el polvo",
+       "lv": "het stof",
+       "ipa": "él POLbo"
+      },
+      {
+       "id": "v.26",
+       "es": "el hermano",
+       "lv": "de broer",
+       "ipa": "él érMAno"
+      },
+      {
+       "id": "v.27",
+       "es": "la hermana",
+       "lv": "de zus",
+       "ipa": "la érMAna"
+      },
+      {
+       "id": "v.28",
+       "es": "conmigo, contigo",
+       "lv": "met mij, met jou",
+       "ipa": "konMIEgho, konTIEgho"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatica",
+   "groups": [
+    {
+     "title": "*con* — met",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Het voorzetsel *con* betekent ‘met’. Het zelfstandig naamwoord erachter verandert niet: *con el amigo* — met de vriend, *con los amigos* — met de vrienden."
+      }
+     ],
+     "id": "g-con"
+    },
+    {
+     "title": "*¿con quién?* / *¿con qué?*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Net als het Nederlands maakt het Spaans verschil tussen personen en dingen: *¿con quién?* — met wie?, *¿con qué?* — waarmee?"
+      },
+      {
+       "id": "g2.2",
+       "es": "¿Con quién habla el hermano?",
+       "lv": "Met wie spreekt de broer?"
+      },
+      {
+       "id": "g2.3",
+       "es": "¿Con qué cava el niño el hoyo?",
+       "lv": "Waarmee graaft de jongen de kuil?"
+      }
+     ],
+     "id": "g-conq"
+    },
+    {
+     "title": "*con* + zelfstandig naamwoord",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "con la pala",
+       "lv": "met de spade"
+      },
+      {
+       "id": "g3.2",
+       "es": "con la pelota",
+       "lv": "met de bal"
+      },
+      {
+       "id": "g3.3",
+       "es": "con la escoba",
+       "lv": "met de bezem"
+      },
+      {
+       "id": "g3.4",
+       "es": "con el trapo",
+       "lv": "met de doek"
+      },
+      {
+       "id": "g3.5",
+       "es": "con la amiga",
+       "lv": "met de vriendin"
+      },
+      {
+       "id": "g3.6",
+       "es": "con la hermana",
+       "lv": "met de zus"
+      },
+      {
+       "id": "g3.7",
+       "es": "con las manos",
+       "lv": "met de handen"
+      },
+      {
+       "id": "g3.8",
+       "es": "con los amigos",
+       "lv": "met de vrienden"
+      },
+      {
+       "id": "g3.9",
+       "es": "con las amigas",
+       "lv": "met de vriendinnen"
+      },
+      {
+       "id": "g3.10",
+       "es": "con las niñas",
+       "lv": "met de meisjes"
+      }
+     ],
+     "id": "g-conl"
+    },
+    {
+     "title": "*conmigo*, *contigo*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "*con* + *yo* is *conmigo* (met mij), *con* + *tú* is *contigo* (met jou). De andere vormen zijn regelmatig: *con él*, *con ella*, *con nosotros*, *con ellos*."
+      },
+      {
+       "id": "g4.2",
+       "es": "¿Juegas conmigo?",
+       "lv": "Speel jij met mij?"
+      },
+      {
+       "id": "g4.3",
+       "es": "Sí, juego contigo.",
+       "lv": "Ja, ik speel met jou."
+      }
+     ],
+     "id": "g-conmigo"
+    },
+    {
+     "title": "*volver a* — weer",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "*volver a* + het hele werkwoord betekent ‘iets weer doen’. In de beklemtoonde lettergreep staat ue in plaats van o (zoals bij *poder*)."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo vuelvo a atrapar",
+       "lv": "ik vang weer"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú vuelves a atrapar",
+       "lv": "jij vangt weer"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella vuelve a atrapar",
+       "lv": "hij / zij vangt weer"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros volvemos a atrapar",
+       "lv": "wij vangen weer"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros volvéis a atrapar",
+       "lv": "jullie vangen weer"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas vuelven a atrapar",
+       "lv": "zij vangen weer"
+      }
+     ],
+     "id": "g-volver"
+    },
+    {
+     "title": "Regelmatige werkwoorden",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*cavar*, *lanzar*, *atrapar*, *ayudar*, *limpiar* en *quitar* vervoeg je net als *cantar* (les 1); *barrer* net als *comer*."
+      },
+      {
+       "id": "g6.2",
+       "es": "yo lanzo, tú lanzas, él lanza",
+       "lv": "ik gooi, jij gooit, hij gooit"
+      },
+      {
+       "id": "g6.3",
+       "es": "yo barro, tú barres, él barre",
+       "lv": "ik veeg, jij veegt, hij veegt"
+      }
+     ],
+     "id": "g-parastie"
+    },
+    {
+     "title": "*barrer* / *limpiar*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*barrer* en *limpiar* kunnen allebei vegen betekenen, maar je gebruikt ze verschillend."
+      },
+      {
+       "id": "g7.2",
+       "es": "barrer",
+       "lv": "vegen (met de bezem)"
+      },
+      {
+       "id": "g7.3",
+       "es": "Barremos con la escoba.",
+       "lv": "Wij vegen met de bezem."
+      },
+      {
+       "id": "g7.4",
+       "es": "limpiar, quitar el polvo",
+       "lv": "met een doek afvegen, het stof afvegen"
+      },
+      {
+       "id": "g7.5",
+       "es": "Quitamos el polvo.",
+       "lv": "Wij vegen het stof af."
+      },
+      {
+       "id": "g7.6",
+       "es": "Limpiamos la pizarra.",
+       "lv": "Wij vegen het schoolbord af."
+      }
+     ],
+     "id": "g-barrer"
+    },
+    {
+     "title": "Bedanken en helpen",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Na *ayudar* en *dar las gracias* noem je de persoon met *a*: *ayudar a la conserje* — de conciërge helpen, *dar las gracias a la hermana* — de zus bedanken."
+      }
+     ],
+     "id": "g-ayudar"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uitspraak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "De letter v spreek je uit als b: *cavar* (kaBAR), *volver* (bolBER)."
+      },
+      {
+       "id": "i.2",
+       "lv": "De letters rr spreek je uit als een lange rollende r: *barrer* (baRRER)."
+      },
+      {
+       "id": "i.3",
+       "lv": "De letter j spreek je uit als ch: *conserje* (konSERché)."
+      },
+      {
+       "id": "i.4",
+       "lv": "De letter z spreek je in Spanje uit als th: *lanzar* (lanTHAR), *vez* (béth)."
+      },
+      {
+       "id": "i.5",
+       "lv": "De letters qu spreek je uit als k: *quitar* (kieTAR), *¿con qué?* (kon KE)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Oefening",
+   "intro": "Antwoord in het enkelvoud en daarna in het meervoud.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "¿A quién ve el granjero? (el cazador, el molinero, el carpintero) → El granjero ve al cazador, al molinero, al carpintero. → El granjero ve a los cazadores, a los molineros, a los carpinteros.",
+       "lv": "vraag → enkelvoud → meervoud"
+      },
+      {
+       "id": "u.2",
+       "es": "¿Qué ve el granjero? (la escoba, la pala, el jardín) → El granjero ve la escoba, la pala, el jardín. → El granjero ve las escobas, las palas, los jardines.",
+       "lv": "vraag → enkelvoud → meervoud"
+      },
+      {
+       "id": "u.3",
+       "es": "¿Con quién habla el granjero? (el primo, la prima, la niña) → El granjero habla con el primo, con la prima, con la niña. → El granjero habla con los primos, con las primas, con las niñas.",
+       "lv": "vraag → enkelvoud → meervoud"
+      },
+      {
+       "id": "u.4",
+       "es": "¿Con qué trabaja el granjero? (la pala, esta hacha, aquella sierra) → El granjero trabaja con la pala, con esta hacha, con aquella sierra. → El granjero trabaja con las palas, con estas hachas, con aquellas sierras.",
+       "lv": "vraag → enkelvoud → meervoud"
+      },
+      {
+       "id": "u.5",
+       "es": "¿A quién ayuda el granjero? (este carpintero, aquella mujer, la joven) → El granjero ayuda a este carpintero, a aquella mujer, a la joven. → El granjero ayuda a estos carpinteros, a aquellas mujeres, a las jóvenes.",
+       "lv": "vraag → enkelvoud → meervoud"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Vertaal",
+   "intro": "Zeg het in het Spaans. Op de kaart zie je daarna het antwoord.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Wat is breder, de deur of het raam?",
+       "es": "¿Qué es más ancho, la puerta o la ventana?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "De deur is breder dan het raam.",
+       "es": "La puerta es más ancha que la ventana."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Wat veegt het meisje af?",
+       "es": "¿Qué limpia la niña?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Het meisje veegt het schoolbord af.",
+       "es": "La niña limpia la pizarra."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Waarmee veegt het meisje het stof af?",
+       "es": "¿Con qué quita la niña el polvo?",
+       "also": [
+        "¿Con qué quita el polvo la niña?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Met wie spreekt het meisje?",
+       "es": "¿Con quién habla la niña?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Zij spreekt met de tuinman.",
+       "es": "Habla con el jardinero."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Spreekt zij met de vriend?",
+       "es": "¿Habla con el amigo?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Nee, zij spreekt met de vrienden.",
+       "es": "No, habla con los amigos."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Wie helpt de jongen?",
+       "es": "¿A quién ayuda el niño?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Hij helpt de tuinman.",
+       "es": "Ayuda al jardinero."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Waarmee knipt hij het papier doormidden?",
+       "es": "¿Con qué corta el papel por la mitad?",
+       "also": [
+        "¿Con qué corta el papel?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Hij knipt het papier met de schaar doormidden.",
+       "es": "Corta el papel por la mitad con las tijeras.",
+       "also": [
+        "Corta el papel con las tijeras."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Waarmee tekent de broer?",
+       "es": "¿Con qué dibuja el hermano?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Hij tekent met het potlood en met het krijt.",
+       "es": "Dibuja con el lápiz y con la tiza."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Waarmee houd jij de spade vast?",
+       "es": "¿Con qué sostienes la pala?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Ik houd de spade met de hand vast.",
+       "es": "Sostengo la pala con la mano."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Waarmee werken wij?",
+       "es": "¿Con qué trabajamos?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Wij werken met de handen.",
+       "es": "Trabajamos con las manos."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Waarmee zien wij?",
+       "es": "¿Con qué vemos?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Wij zien met de ogen.",
+       "es": "Vemos con los ojos."
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Waarmee horen wij?",
+       "es": "¿Con qué oímos?"
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Wij horen met de oren.",
+       "es": "Oímos con los oídos.",
+       "also": [
+        "Oímos con las orejas."
+       ]
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Met wie gaat de broer?",
+       "es": "¿Con quién va el hermano?"
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "De broer gaat met de vader, met de moeder, met de leraar, met de oom, met de tante, met de neef, met de nicht.",
+       "es": "El hermano va con el padre, con la madre, con el profesor, con el tío, con la tía, con el primo, con la prima."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,470 @@
+{
+ "id": "pageArticles",
+ "title": "Lidwoorden",
+ "subtitle": "el, la, los, las, un, una",
+ "intro": "Het Nederlandse de of het zegt je niet welk Spaans lidwoord je nodig hebt. Daarom kun je zelfstandige naamwoorden het best samen met het lidwoord leren.",
+ "sections": [
+  {
+   "key": "piemeri",
+   "title": "Voorbeelden van lidwoorden",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a1.1",
+       "es": "la mesa",
+       "lv": "de tafel"
+      },
+      {
+       "id": "a1.2",
+       "es": "la puerta",
+       "lv": "de deur"
+      },
+      {
+       "id": "a1.3",
+       "es": "el cuchillo",
+       "lv": "het mes"
+      },
+      {
+       "id": "a1.4",
+       "es": "la niña",
+       "lv": "het meisje"
+      }
+     ]
+    },
+    {
+     "title": "De vormen van het lidwoord",
+     "items": [
+      {
+       "id": "a2.0",
+       "lv": "Het Spaans heeft maar twee geslachten: mannelijk en vrouwelijk."
+      },
+      {
+       "id": "a2.1",
+       "es": "el libro — los libros",
+       "lv": "mannelijk: het boek — de boeken"
+      },
+      {
+       "id": "a2.2",
+       "es": "la casa — las casas",
+       "lv": "vrouwelijk: het huis — de huizen"
+      },
+      {
+       "id": "a2.3",
+       "es": "un libro — unos libros",
+       "lv": "een boek — enkele boeken"
+      },
+      {
+       "id": "a2.4",
+       "es": "una casa — unas casas",
+       "lv": "een huis — enkele huizen"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "el",
+   "title": "Vaak EL",
+   "intro": "EL staat vaak bij mannelijke personen, dagen, maanden, de meeste jaargetijden en woorden met bepaalde uitgangen.",
+   "groups": [
+    {
+     "title": "Regels",
+     "items": [
+      {
+       "id": "b1.1",
+       "rule": "-o",
+       "es": "el libro, el perro",
+       "lv": "vaak EL, maar niet altijd"
+      },
+      {
+       "id": "b1.2",
+       "rule": "-or",
+       "es": "el color, el amor",
+       "lv": ""
+      },
+      {
+       "id": "b1.3",
+       "rule": "-aje",
+       "es": "el viaje, el mensaje",
+       "lv": ""
+      },
+      {
+       "id": "b1.4",
+       "rule": "mannelijke personen",
+       "es": "el hombre, el padre",
+       "lv": ""
+      },
+      {
+       "id": "b1.5",
+       "rule": "beroepen van mannen",
+       "es": "el profesor, el médico",
+       "lv": ""
+      },
+      {
+       "id": "b1.6",
+       "rule": "automerken",
+       "es": "el BMW, el Mercedes",
+       "lv": "want *el coche* — de auto"
+      },
+      {
+       "id": "b1.7",
+       "rule": "dagen",
+       "es": "el lunes, el martes",
+       "lv": ""
+      },
+      {
+       "id": "b1.8",
+       "rule": "maanden",
+       "es": "(el) agosto, (el) diciembre",
+       "lv": "in een zin meestal zonder lidwoord: *en agosto* — in augustus"
+      },
+      {
+       "id": "b1.9",
+       "rule": "jaargetijden",
+       "es": "el verano, el invierno",
+       "lv": "maar *la primavera* — de lente"
+      },
+      {
+       "id": "b1.10",
+       "rule": "kleuren als zelfstandig naamwoord",
+       "es": "el rojo, el azul",
+       "lv": "het rood, het blauw"
+      }
+     ]
+    },
+    {
+     "title": "Voorbeelden",
+     "items": [
+      {
+       "id": "b2.1",
+       "es": "el hombre",
+       "lv": "de man"
+      },
+      {
+       "id": "b2.2",
+       "es": "el padre",
+       "lv": "de vader"
+      },
+      {
+       "id": "b2.3",
+       "es": "el lunes",
+       "lv": "de maandag"
+      },
+      {
+       "id": "b2.4",
+       "es": "el verano",
+       "lv": "de zomer"
+      },
+      {
+       "id": "b2.5",
+       "es": "el profesor",
+       "lv": "de leraar"
+      },
+      {
+       "id": "b2.6",
+       "es": "el ordenador",
+       "lv": "de computer"
+      },
+      {
+       "id": "b2.7",
+       "es": "el libro",
+       "lv": "het boek"
+      },
+      {
+       "id": "b2.8",
+       "es": "el viaje",
+       "lv": "de reis"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "la",
+   "title": "Vaak LA",
+   "intro": "LA staat vaak bij vrouwelijke personen en bij woorden op -a, -ción, -sión, -dad, -tad, -tud, -umbre.",
+   "groups": [
+    {
+     "title": "Regels",
+     "items": [
+      {
+       "id": "c1.1",
+       "rule": "-a",
+       "es": "la casa, la mesa",
+       "lv": "vaak LA, maar niet altijd"
+      },
+      {
+       "id": "c1.2",
+       "rule": "-ción",
+       "es": "la canción, la estación",
+       "lv": ""
+      },
+      {
+       "id": "c1.3",
+       "rule": "-sión",
+       "es": "la televisión",
+       "lv": ""
+      },
+      {
+       "id": "c1.4",
+       "rule": "-dad",
+       "es": "la ciudad, la universidad",
+       "lv": ""
+      },
+      {
+       "id": "c1.5",
+       "rule": "-tad",
+       "es": "la libertad",
+       "lv": ""
+      },
+      {
+       "id": "c1.6",
+       "rule": "-tud",
+       "es": "la juventud",
+       "lv": ""
+      },
+      {
+       "id": "c1.7",
+       "rule": "-umbre",
+       "es": "la costumbre",
+       "lv": ""
+      },
+      {
+       "id": "c1.8",
+       "rule": "vrouwelijke personen",
+       "es": "la mujer, la madre",
+       "lv": ""
+      },
+      {
+       "id": "c1.9",
+       "rule": "beroepen van vrouwen",
+       "es": "la profesora, la médica",
+       "lv": ""
+      },
+      {
+       "id": "c1.10",
+       "rule": "motormerken",
+       "es": "la Harley-Davidson, la Yamaha",
+       "lv": "want *la moto* — de motor(fiets)"
+      },
+      {
+       "id": "c1.11",
+       "rule": "letters",
+       "es": "la a, la be",
+       "lv": "de letter a, de letter b"
+      }
+     ]
+    },
+    {
+     "title": "Voorbeelden",
+     "items": [
+      {
+       "id": "c2.1",
+       "es": "la mujer",
+       "lv": "de vrouw"
+      },
+      {
+       "id": "c2.2",
+       "es": "la madre",
+       "lv": "de moeder"
+      },
+      {
+       "id": "c2.3",
+       "es": "la casa",
+       "lv": "het huis"
+      },
+      {
+       "id": "c2.4",
+       "es": "la canción",
+       "lv": "het lied"
+      },
+      {
+       "id": "c2.5",
+       "es": "la ciudad",
+       "lv": "de stad"
+      },
+      {
+       "id": "c2.6",
+       "es": "la universidad",
+       "lv": "de universiteit"
+      },
+      {
+       "id": "c2.7",
+       "es": "la libertad",
+       "lv": "de vrijheid"
+      },
+      {
+       "id": "c2.8",
+       "es": "la televisión",
+       "lv": "de televisie"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "dsk",
+   "title": "LOS en LAS in het meervoud",
+   "intro": "In het meervoud verandert *el* in *los* en *la* in *las*. Bestaat een groep uit mannen en vrouwen, dan zeg je *los*.",
+   "groups": [
+    {
+     "title": "Regels",
+     "items": [
+      {
+       "id": "d1.1",
+       "rule": "klinker + s",
+       "es": "la mesa → las mesas",
+       "lv": "tafel → tafels"
+      },
+      {
+       "id": "d1.2",
+       "rule": "medeklinker + es",
+       "es": "el color → los colores",
+       "lv": "kleur → kleuren"
+      },
+      {
+       "id": "d1.3",
+       "rule": "z wordt c",
+       "es": "el lápiz → los lápices",
+       "lv": "potlood → potloden"
+      },
+      {
+       "id": "d1.4",
+       "rule": "-ción: het accent verdwijnt",
+       "es": "la canción → las canciones",
+       "lv": "lied → liederen"
+      },
+      {
+       "id": "d1.5",
+       "rule": "verandert niet",
+       "es": "el lunes → los lunes",
+       "lv": "maandag → maandagen"
+      }
+     ]
+    },
+    {
+     "title": "Voorbeelden",
+     "items": [
+      {
+       "id": "d2.1",
+       "es": "los padres",
+       "lv": "de ouders (vader en moeder)"
+      },
+      {
+       "id": "d2.2",
+       "es": "los niños",
+       "lv": "de kinderen (ook: jongens en meisjes samen)"
+      },
+      {
+       "id": "d2.3",
+       "es": "las niñas",
+       "lv": "de meisjes"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "agua",
+   "title": "Waarom *el agua*?",
+   "intro": "Het woord *agua* (water) is vrouwelijk. Begint zo’n woord met een beklemtoonde a of ha, dan zeg je in het enkelvoud direct ervoor *el* in plaats van *la* en meestal *un* in plaats van *una*. Het bijvoeglijk naamwoord blijft vrouwelijk.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e1.1",
+       "es": "el agua fría — las aguas",
+       "lv": "het koude water — de wateren"
+      },
+      {
+       "id": "e1.2",
+       "es": "el águila — un águila — las águilas",
+       "lv": "de arend — een arend — de arenden"
+      },
+      {
+       "id": "e1.3",
+       "es": "el hambre",
+       "lv": "de honger"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "iznemumi",
+   "title": "Belangrijke uitzonderingen / leer ze met het lidwoord",
+   "intro": "Bij sommige woorden kun je het lidwoord niet met zekerheid uit de uitgang afleiden, en ook het Nederlandse de of het helpt niet. Leer ze het best samen met het lidwoord.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "f1.1",
+       "es": "el día",
+       "lv": "de dag"
+      },
+      {
+       "id": "f1.2",
+       "es": "el problema",
+       "lv": "het probleem"
+      },
+      {
+       "id": "f1.3",
+       "es": "el mapa",
+       "lv": "de landkaart"
+      },
+      {
+       "id": "f1.4",
+       "es": "el idioma",
+       "lv": "de taal"
+      },
+      {
+       "id": "f1.5",
+       "es": "el sofá",
+       "lv": "de bank, de sofa"
+      },
+      {
+       "id": "f1.6",
+       "es": "la mano",
+       "lv": "de hand"
+      },
+      {
+       "id": "f1.7",
+       "es": "la foto",
+       "lv": "de foto"
+      },
+      {
+       "id": "f1.8",
+       "es": "la flor",
+       "lv": "de bloem"
+      },
+      {
+       "id": "f1.9",
+       "es": "la noche",
+       "lv": "de nacht"
+      },
+      {
+       "id": "f1.10",
+       "es": "la leche",
+       "lv": "de melk"
+      },
+      {
+       "id": "f1.11",
+       "es": "el coche",
+       "lv": "de auto"
+      },
+      {
+       "id": "f1.12",
+       "es": "la sartén",
+       "lv": "de koekenpan"
+      },
+      {
+       "id": "f1.13",
+       "lv": "Uitgangen en woordgroepen helpen je het lidwoord te raden, maar ze zijn geen 100 % zekere regel. Twijfel je, leer het woord dan samen met het lidwoord."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

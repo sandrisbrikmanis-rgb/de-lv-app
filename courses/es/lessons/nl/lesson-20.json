@@ -1,0 +1,875 @@
+{
+ "id": "lesson20",
+ "title": "Les 20",
+ "subtitle": "la casa, verdiepingen, de (waarvan?), al / del",
+ "intro": "Twintigste les: het huis, verdiepingen, rangtelwoorden, materiaal met de en tijdsbepalingen.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekst / Lezen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Esta casa es alta.",
+       "lv": "Dit huis is hoog."
+      },
+      {
+       "id": "d.2",
+       "es": "Tiene tres plantas.",
+       "lv": "Het heeft drie verdiepingen."
+      },
+      {
+       "id": "d.3",
+       "es": "En los muros hay ventanas y puertas.",
+       "lv": "In de muren zitten ramen en deuren."
+      },
+      {
+       "id": "d.4",
+       "es": "Los muros son de piedra.",
+       "lv": "De muren zijn van steen."
+      },
+      {
+       "id": "d.5",
+       "es": "Las paredes y las puertas son de madera.",
+       "lv": "De wanden en de deuren zijn van hout."
+      },
+      {
+       "id": "d.6",
+       "es": "Las ventanas son de vidrio.",
+       "lv": "De ramen zijn van glas."
+      },
+      {
+       "id": "d.7",
+       "es": "En la casa hay diez pisos.",
+       "lv": "In het huis zijn tien woningen."
+      },
+      {
+       "id": "d.8",
+       "es": "Cada piso tiene tres habitaciones, un recibidor y una cocina.",
+       "lv": "Elke woning heeft drie kamers, een hal en een keuken."
+      },
+      {
+       "id": "d.9",
+       "es": "Debajo del tejado está el desván.",
+       "lv": "Onder het dak is de zolder."
+      },
+      {
+       "id": "d.10",
+       "es": "Debajo de la casa está el sótano.",
+       "lv": "Onder het huis is de kelder."
+      },
+      {
+       "id": "d.11",
+       "es": "Sobre el tejado hay tres chimeneas.",
+       "lv": "Op het dak staan drie schoorstenen."
+      },
+      {
+       "id": "d.12",
+       "es": "El deshollinador sube al tejado y limpia las chimeneas.",
+       "lv": "De schoorsteenveger klimt op het dak en veegt de schoorstenen."
+      },
+      {
+       "id": "d.13",
+       "es": "La ciudad tiene muchas casas.",
+       "lv": "De stad heeft veel huizen."
+      },
+      {
+       "id": "d.14",
+       "es": "En las casas hay muchos pisos.",
+       "lv": "In de huizen zijn veel woningen."
+      },
+      {
+       "id": "d.15",
+       "es": "En los pisos viven muchas personas.",
+       "lv": "In de woningen wonen veel mensen."
+      },
+      {
+       "id": "d.16",
+       "es": "Todas las personas trabajan.",
+       "lv": "Alle mensen werken."
+      },
+      {
+       "id": "d.17",
+       "es": "Todas las personas tienen que trabajar.",
+       "lv": "Alle mensen moeten werken."
+      },
+      {
+       "id": "d.18",
+       "es": "Vivimos en la cuarta planta.",
+       "lv": "Wij wonen op de vierde verdieping."
+      },
+      {
+       "id": "d.19",
+       "es": "Tengo que subir la leña a la cuarta planta.",
+       "lv": "Ik moet het brandhout naar de vierde verdieping dragen."
+      },
+      {
+       "id": "d.20",
+       "es": "Llevo la leña a la cocina.",
+       "lv": "Ik draag het brandhout naar de keuken."
+      },
+      {
+       "id": "d.21",
+       "es": "Meto la leña en la estufa.",
+       "lv": "Ik doe het brandhout in de kachel."
+      },
+      {
+       "id": "d.22",
+       "es": "Enciendo la leña.",
+       "lv": "Ik steek het brandhout aan."
+      },
+      {
+       "id": "d.23",
+       "es": "Pronto la leña arde con una llama clara y brillante.",
+       "lv": "Al gauw brandt het hout met een lichte, heldere vlam."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Woordjes",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "la casa",
+       "lv": "het huis",
+       "ipa": "la KAsa"
+      },
+      {
+       "id": "v.2",
+       "es": "la planta",
+       "lv": "de verdieping",
+       "ipa": "la PLANta"
+      },
+      {
+       "id": "v.3",
+       "es": "el muro",
+       "lv": "de muur",
+       "ipa": "él MOEro"
+      },
+      {
+       "id": "v.4",
+       "es": "la piedra",
+       "lv": "de steen",
+       "ipa": "la PJEdra"
+      },
+      {
+       "id": "v.5",
+       "es": "la madera",
+       "lv": "het hout (materiaal)",
+       "ipa": "la maDEra"
+      },
+      {
+       "id": "v.6",
+       "es": "la leña",
+       "lv": "het brandhout",
+       "ipa": "la LEnja"
+      },
+      {
+       "id": "v.7",
+       "es": "el vidrio",
+       "lv": "het glas",
+       "ipa": "él BIEdrjo"
+      },
+      {
+       "id": "v.8",
+       "es": "de vidrio",
+       "lv": "van glas",
+       "ipa": "dé BIEdrjo"
+      },
+      {
+       "id": "v.9",
+       "es": "el piso",
+       "lv": "de woning",
+       "ipa": "él PIEso"
+      },
+      {
+       "id": "v.10",
+       "es": "el recibidor",
+       "lv": "de hal",
+       "ipa": "él rréthiebieDOR"
+      },
+      {
+       "id": "v.11",
+       "es": "la cocina",
+       "lv": "de keuken",
+       "ipa": "la koTHIEna"
+      },
+      {
+       "id": "v.12",
+       "es": "el tejado",
+       "lv": "het dak",
+       "ipa": "él téCHAdo"
+      },
+      {
+       "id": "v.13",
+       "es": "el desván",
+       "lv": "de zolder",
+       "ipa": "él désBAN"
+      },
+      {
+       "id": "v.14",
+       "es": "el sótano",
+       "lv": "de kelder",
+       "ipa": "él SOtano"
+      },
+      {
+       "id": "v.15",
+       "es": "la chimenea",
+       "lv": "de schoorsteen",
+       "ipa": "la tsjieméNEa"
+      },
+      {
+       "id": "v.16",
+       "es": "el deshollinador",
+       "lv": "de schoorsteenveger",
+       "ipa": "él désojienaDOR"
+      },
+      {
+       "id": "v.17",
+       "es": "la ciudad",
+       "lv": "de stad",
+       "ipa": "la thjoeDAD"
+      },
+      {
+       "id": "v.18",
+       "es": "vivir",
+       "lv": "wonen, leven",
+       "ipa": "bieBIER"
+      },
+      {
+       "id": "v.19",
+       "es": "llevar",
+       "lv": "dragen",
+       "ipa": "jéBAR"
+      },
+      {
+       "id": "v.20",
+       "es": "subir",
+       "lv": "naar boven dragen; naar boven gaan, klimmen",
+       "ipa": "soeBIER"
+      },
+      {
+       "id": "v.21",
+       "es": "meter",
+       "lv": "erin doen, erin steken",
+       "ipa": "méTER"
+      },
+      {
+       "id": "v.22",
+       "es": "la estufa",
+       "lv": "de kachel",
+       "ipa": "la ésTOEfa"
+      },
+      {
+       "id": "v.23",
+       "es": "encender",
+       "lv": "aansteken",
+       "ipa": "énthénDER"
+      },
+      {
+       "id": "v.24",
+       "es": "pronto",
+       "lv": "gauw",
+       "ipa": "PRONto"
+      },
+      {
+       "id": "v.25",
+       "es": "arder",
+       "lv": "branden",
+       "ipa": "arDER"
+      },
+      {
+       "id": "v.26",
+       "es": "la llama",
+       "lv": "de vlam",
+       "ipa": "la JAma"
+      },
+      {
+       "id": "v.27",
+       "es": "claro",
+       "lv": "licht",
+       "ipa": "KLAro"
+      },
+      {
+       "id": "v.28",
+       "es": "brillante",
+       "lv": "helder, stralend",
+       "ipa": "brieJANté"
+      },
+      {
+       "id": "v.29",
+       "es": "la puerta",
+       "lv": "de deur",
+       "ipa": "la PWERta"
+      },
+      {
+       "id": "v.30",
+       "es": "la ventana",
+       "lv": "het raam",
+       "ipa": "la bénTAna"
+      },
+      {
+       "id": "v.31",
+       "es": "la persona",
+       "lv": "de mens",
+       "ipa": "la pérSOna"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatica",
+   "groups": [
+    {
+     "title": "Verdieping en woning",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "In Spanje is een verdieping *la planta* en een woning *el piso*. In Mexico is een verdieping *el piso* en een woning *el departamento*."
+      },
+      {
+       "id": "g1.2",
+       "es": "Vivimos en la cuarta planta.",
+       "lv": "Wij wonen op de vierde verdieping."
+      },
+      {
+       "id": "g1.3",
+       "es": "El piso tiene tres habitaciones.",
+       "lv": "De woning heeft drie kamers."
+      }
+     ],
+     "id": "g-stavs"
+    },
+    {
+     "title": "Rangtelwoorden",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Een rangtelwoord past zich in geslacht aan het zelfstandig naamwoord aan: *el cuarto piso*, *la cuarta planta*. *primero* en *tercero* verliezen de -o voor een mannelijk zelfstandig naamwoord: *el primer piso*, *el tercer piso*."
+      },
+      {
+       "id": "g2.2",
+       "es": "primero, primera",
+       "lv": "eerste"
+      },
+      {
+       "id": "g2.3",
+       "es": "segundo, segunda",
+       "lv": "tweede"
+      },
+      {
+       "id": "g2.4",
+       "es": "tercero, tercera",
+       "lv": "derde"
+      },
+      {
+       "id": "g2.5",
+       "es": "cuarto, cuarta",
+       "lv": "vierde"
+      },
+      {
+       "id": "g2.6",
+       "es": "quinto, quinta",
+       "lv": "vijfde"
+      }
+     ],
+     "id": "g-karta"
+    },
+    {
+     "title": "Waarvan? — *de* + materiaal",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Het materiaal waarvan iets gemaakt is, noem je met *de*, zonder lidwoord: *¿De qué son los muros?* — Waarvan zijn de muren gemaakt?"
+      },
+      {
+       "id": "g3.2",
+       "es": "Los muros son de piedra.",
+       "lv": "De muren zijn van steen."
+      },
+      {
+       "id": "g3.3",
+       "es": "Las puertas son de madera.",
+       "lv": "De deuren zijn van hout."
+      },
+      {
+       "id": "g3.4",
+       "es": "Las ventanas son de vidrio.",
+       "lv": "De ramen zijn van glas."
+      }
+     ],
+     "id": "g-de"
+    },
+    {
+     "title": "Wanneer? — tijdsbepalingen",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "‘Wanneer?’ is in het Spaans *¿cuándo?*. Veelgebruikte tijdsbepalingen:"
+      },
+      {
+       "id": "g4.2",
+       "es": "de día",
+       "lv": "overdag"
+      },
+      {
+       "id": "g4.3",
+       "es": "de noche",
+       "lv": "’s nachts"
+      },
+      {
+       "id": "g4.4",
+       "es": "en verano",
+       "lv": "in de zomer"
+      },
+      {
+       "id": "g4.5",
+       "es": "en enero",
+       "lv": "in januari"
+      },
+      {
+       "id": "g4.6",
+       "es": "hace tres días",
+       "lv": "drie dagen geleden"
+      }
+     ],
+     "id": "g-kad"
+    },
+    {
+     "title": "Voorzetsel + lidwoord",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "In het Spaans smelten maar twee voorzetsels samen met het lidwoord: *a* + *el* = *al*, *de* + *el* = *del*. De andere blijven los staan."
+      },
+      {
+       "id": "g5.2",
+       "es": "a el tejado → al tejado",
+       "lv": "naar het dak (waarheen?)"
+      },
+      {
+       "id": "g5.3",
+       "es": "debajo de el tejado → debajo del tejado",
+       "lv": "onder het dak"
+      },
+      {
+       "id": "g5.4",
+       "es": "a la cocina, de la casa",
+       "lv": "naar de keuken, van het huis"
+      },
+      {
+       "id": "g5.5",
+       "es": "en el piso",
+       "lv": "in de woning (en smelt niet samen)"
+      }
+     ],
+     "id": "g-al"
+    },
+    {
+     "title": "Zelfstandig naamwoord + *de* + zelfstandig naamwoord",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Nederlandse en Duitse samenstellingen druk je in het Spaans vaak uit met *de*. Het eerste woord bepaalt het geslacht (les 11). Soms is het gewoon één woord."
+      },
+      {
+       "id": "g6.2",
+       "es": "la puerta de la casa",
+       "lv": "de huisdeur"
+      },
+      {
+       "id": "g6.3",
+       "es": "la casa de piedra",
+       "lv": "het stenen huis"
+      },
+      {
+       "id": "g6.4",
+       "es": "el deshollinador",
+       "lv": "de schoorsteenveger"
+      },
+      {
+       "id": "g6.5",
+       "es": "la abuela",
+       "lv": "de grootmoeder"
+      }
+     ],
+     "id": "g-salikt"
+    },
+    {
+     "title": "*encender* — aansteken",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "In de beklemtoonde lettergreep staat ie in plaats van e (zoals bij *querer*, *cerrar*)."
+      },
+      {
+       "id": "g7.1",
+       "es": "yo enciendo",
+       "lv": "ik steek aan"
+      },
+      {
+       "id": "g7.2",
+       "es": "tú enciendes",
+       "lv": "jij steekt aan"
+      },
+      {
+       "id": "g7.3",
+       "es": "él / ella enciende",
+       "lv": "hij / zij steekt aan"
+      },
+      {
+       "id": "g7.4",
+       "es": "nosotros encendemos",
+       "lv": "wij steken aan"
+      },
+      {
+       "id": "g7.5",
+       "es": "vosotros encendéis",
+       "lv": "jullie steken aan"
+      },
+      {
+       "id": "g7.6",
+       "es": "ellos / ellas encienden",
+       "lv": "zij steken aan"
+      }
+     ],
+     "id": "g-encender"
+    },
+    {
+     "title": "*llevar* en *subir*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "*llevar* — dragen (ergens heen), *subir* — naar boven dragen of naar boven gaan. Je vervoegt ze als *cantar* en *vivir*."
+      },
+      {
+       "id": "g8.2",
+       "es": "Subo la leña a la cuarta planta.",
+       "lv": "Ik draag het brandhout naar de vierde verdieping."
+      },
+      {
+       "id": "g8.3",
+       "es": "El deshollinador sube al tejado.",
+       "lv": "De schoorsteenveger klimt op het dak."
+      }
+     ],
+     "id": "g-subir"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uitspraak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "De letter h spreek je niet uit: *deshollinador* (désojienaDOR)."
+      },
+      {
+       "id": "i.2",
+       "lv": "De letters ll spreek je uit als j: *llama* (JAma), *brillante* (brieJANté)."
+      },
+      {
+       "id": "i.3",
+       "lv": "De letter v spreek je uit als b: *vidrio* (BIEdrjo), *vivir* (bieBIER)."
+      },
+      {
+       "id": "i.4",
+       "lv": "De letters ch klinken als tsj: *chimenea* (tsjieméNEa)."
+      },
+      {
+       "id": "i.5",
+       "lv": "De letter c vóór e en i spreek je in Spanje uit als th: *cocina* (koTHIEna), *encender* (énthénDER)."
+      },
+      {
+       "id": "i.6",
+       "lv": "De letter j spreek je uit als ch: *tejado* (téCHAdo)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Oefening",
+   "intro": "Waar? — *en*, waarheen? — *a* (*al*). Onthoud: *de* + *el* = *del*.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "es": "El lobo vive ... el bosque.",
+       "answer": "El lobo vive en el bosque."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "es": "Este hombre vive ... la casa.",
+       "answer": "Este hombre vive en la casa."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "es": "El deshollinador está ... el tejado.",
+       "answer": "El deshollinador está en el tejado."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "es": "El granjero trabaja ... el campo.",
+       "answer": "El granjero trabaja en el campo."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "es": "La granjera trabaja ... el prado.",
+       "answer": "La granjera trabaja en el prado."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "es": "El leñador sierra la madera ... el granero.",
+       "answer": "El leñador sierra la madera en el granero."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "es": "El alumno pone el vaso ... la cómoda.",
+       "answer": "El alumno pone el vaso en la cómoda."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "es": "El cazador va ... bosque.",
+       "answer": "El cazador va al bosque."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "es": "El gato se mete debajo ... banco.",
+       "answer": "El gato se mete debajo del banco."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "es": "La pelota rueda debajo ... armario.",
+       "answer": "La pelota rueda debajo del armario."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "es": "Este hombre cruza ... puente.",
+       "answer": "Este hombre cruza el puente."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "es": "Aquel hombre está debajo ... puente.",
+       "answer": "Aquel hombre está debajo del puente."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "es": "Hay un espejo ... la pared.",
+       "answer": "Hay un espejo en la pared."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "es": "El hermano pone el jarrón delante ... espejo.",
+       "answer": "El hermano pone el jarrón delante del espejo."
+      },
+      {
+       "id": "f.15",
+       "type": "fill",
+       "es": "Al niño le gusta ir ... la calle.",
+       "answer": "Al niño le gusta ir a la calle."
+      },
+      {
+       "id": "f.16",
+       "type": "fill",
+       "es": "Al niño le gusta jugar ... la calle.",
+       "answer": "Al niño le gusta jugar en la calle."
+      },
+      {
+       "id": "f.17",
+       "type": "fill",
+       "es": "Al niño le gusta jugar ... el jardín.",
+       "answer": "Al niño le gusta jugar en el jardín."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Vertaal",
+   "intro": "Zeg het in het Spaans. Op de kaart zie je daarna het antwoord.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Wat is hoog?",
+       "es": "¿Qué es alto?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Hoeveel verdiepingen heeft het huis?",
+       "es": "¿Cuántas plantas tiene la casa?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Waar zijn ramen en deuren?",
+       "es": "¿Dónde hay ventanas y puertas?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Waarvan zijn de muren gemaakt?",
+       "es": "¿De qué son los muros?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Waarvan zijn de deuren gemaakt?",
+       "es": "¿De qué son las puertas?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Waarvan zijn de ramen gemaakt?",
+       "es": "¿De qué son las ventanas?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Waar zijn tien woningen?",
+       "es": "¿Dónde hay diez pisos?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Wat heeft elke woning?",
+       "es": "¿Qué tiene cada piso?",
+       "also": [
+        "¿Qué hay en cada piso?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Waar is de kelder?",
+       "es": "¿Dónde está el sótano?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Waar is de zolder?",
+       "es": "¿Dónde está el desván?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Waar zijn drie schoorstenen?",
+       "es": "¿Dónde hay tres chimeneas?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Waar klimt de schoorsteenveger heen?",
+       "es": "¿Adónde sube el deshollinador?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Waar staat hij?",
+       "es": "¿Dónde está?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Wat doet hij?",
+       "es": "¿Qué hace?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Wat heeft de stad?",
+       "es": "¿Qué tiene la ciudad?"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Waar zijn veel woningen?",
+       "es": "¿Dónde hay muchos pisos?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Waar wonen veel mensen?",
+       "es": "¿Dónde viven muchas personas?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Wie werkt?",
+       "es": "¿Quién trabaja?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Wie moet werken?",
+       "es": "¿Quién tiene que trabajar?"
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Op welke verdieping woon jij?",
+       "es": "¿En qué planta vives?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Waar moet jij het brandhout heen dragen?",
+       "es": "¿Adónde tienes que llevar la leña?"
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Waar doe jij het brandhout in?",
+       "es": "¿Dónde metes la leña?"
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Wat steek jij aan?",
+       "es": "¿Qué enciendes?"
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Wat brandt helder?",
+       "es": "¿Qué arde con una llama clara?"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

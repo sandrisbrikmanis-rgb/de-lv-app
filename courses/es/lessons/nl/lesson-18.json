@@ -1,0 +1,796 @@
+{
+ "id": "lesson18",
+ "title": "Les 18",
+ "subtitle": "¿adónde? / ¿dónde?, a / en / sobre",
+ "intro": "Achttiende les: ¿adónde? (waarheen?) en ¿dónde? (waar?), de voorzetsels a, en, sobre en junto a.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekst / Lezen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Adónde vas?",
+       "lv": "Waar ga jij heen?"
+      },
+      {
+       "id": "d.2",
+       "es": "Voy a la mesa.",
+       "lv": "Ik ga naar de tafel."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Dónde estás?",
+       "lv": "Waar sta jij?"
+      },
+      {
+       "id": "d.4",
+       "es": "Estoy de pie junto a la mesa.",
+       "lv": "Ik sta bij de tafel."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Qué llevas?",
+       "lv": "Wat draag jij?"
+      },
+      {
+       "id": "d.6",
+       "es": "Llevo una cesta con manzanas.",
+       "lv": "Ik draag een mand met appels."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Dónde pones la cesta?",
+       "lv": "Waar zet jij de mand neer?"
+      },
+      {
+       "id": "d.8",
+       "es": "Pongo la cesta en el banco.",
+       "lv": "Ik zet de mand op de bank."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Dónde está la cesta?",
+       "lv": "Waar staat de mand?"
+      },
+      {
+       "id": "d.10",
+       "es": "La cesta está en el banco.",
+       "lv": "De mand staat op de bank."
+      },
+      {
+       "id": "d.11",
+       "es": "En el suelo hay una cesta pequeña.",
+       "lv": "Op de vloer staat een mandje."
+      },
+      {
+       "id": "d.12",
+       "es": "¿Dónde pones diez manzanas?",
+       "lv": "Waar leg jij tien appels neer?"
+      },
+      {
+       "id": "d.13",
+       "es": "Pongo diez manzanas en la cesta pequeña.",
+       "lv": "Ik leg tien appels in het mandje."
+      },
+      {
+       "id": "d.14",
+       "es": "¿Dónde están las manzanas?",
+       "lv": "Waar liggen de appels?"
+      },
+      {
+       "id": "d.15",
+       "es": "Las manzanas están en la cesta pequeña.",
+       "lv": "De appels liggen in het mandje."
+      },
+      {
+       "id": "d.16",
+       "es": "En el suelo hay un cubo con agua.",
+       "lv": "Op de vloer staat een emmer met water."
+      },
+      {
+       "id": "d.17",
+       "es": "¡Echa el agua en la jarra!",
+       "lv": "Giet het water in de kruik!"
+      },
+      {
+       "id": "d.18",
+       "es": "¿Dónde echas el agua?",
+       "lv": "Waar giet jij het water in?"
+      },
+      {
+       "id": "d.19",
+       "es": "Echo el agua en la jarra.",
+       "lv": "Ik giet het water in de kruik."
+      },
+      {
+       "id": "d.20",
+       "es": "¿Dónde está el agua ahora?",
+       "lv": "Waar is het water nu?"
+      },
+      {
+       "id": "d.21",
+       "es": "El agua está ahora en la jarra.",
+       "lv": "Het water zit nu in de kruik."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Woordjes",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "¿adónde?",
+       "lv": "waarheen?",
+       "ipa": "aDONdé"
+      },
+      {
+       "id": "v.2",
+       "es": "¿dónde?",
+       "lv": "waar?",
+       "ipa": "DONdé"
+      },
+      {
+       "id": "v.3",
+       "es": "llevar",
+       "lv": "dragen",
+       "ipa": "jéBAR"
+      },
+      {
+       "id": "v.4",
+       "es": "yo llevo",
+       "lv": "ik draag",
+       "ipa": "jo JEbo"
+      },
+      {
+       "id": "v.5",
+       "es": "tú llevas",
+       "lv": "jij draagt",
+       "ipa": "toe JEbas"
+      },
+      {
+       "id": "v.6",
+       "es": "él / ella lleva",
+       "lv": "hij / zij draagt",
+       "ipa": "él / Eja JEba"
+      },
+      {
+       "id": "v.7",
+       "es": "la cesta",
+       "lv": "de mand",
+       "ipa": "la THESta"
+      },
+      {
+       "id": "v.8",
+       "es": "las cestas",
+       "lv": "de manden",
+       "ipa": "las THEStas"
+      },
+      {
+       "id": "v.9",
+       "es": "la cesta pequeña",
+       "lv": "het mandje",
+       "ipa": "la THESta péKEnja"
+      },
+      {
+       "id": "v.10",
+       "es": "poner",
+       "lv": "neerzetten, neerleggen",
+       "ipa": "poNER"
+      },
+      {
+       "id": "v.11",
+       "es": "yo pongo",
+       "lv": "ik zet neer",
+       "ipa": "jo PONgho"
+      },
+      {
+       "id": "v.12",
+       "es": "meter",
+       "lv": "erin doen, erin steken",
+       "ipa": "méTER"
+      },
+      {
+       "id": "v.13",
+       "es": "el agua",
+       "lv": "het water",
+       "ipa": "él Aghwa"
+      },
+      {
+       "id": "v.14",
+       "es": "echar",
+       "lv": "gieten",
+       "ipa": "éTSJAR"
+      },
+      {
+       "id": "v.15",
+       "es": "la jarra",
+       "lv": "de kruik",
+       "ipa": "la CHArra"
+      },
+      {
+       "id": "v.16",
+       "es": "las jarras",
+       "lv": "de kruiken",
+       "ipa": "las CHArras"
+      },
+      {
+       "id": "v.17",
+       "es": "ahora",
+       "lv": "nu",
+       "ipa": "aOra"
+      },
+      {
+       "id": "v.18",
+       "es": "junto a",
+       "lv": "bij, naast",
+       "ipa": "CHOENto a"
+      },
+      {
+       "id": "v.19",
+       "es": "en",
+       "lv": "op, in",
+       "ipa": "én"
+      },
+      {
+       "id": "v.20",
+       "es": "sobre",
+       "lv": "op (bovenop)",
+       "ipa": "SObré"
+      },
+      {
+       "id": "v.21",
+       "es": "a",
+       "lv": "naar (richting)",
+       "ipa": "a"
+      },
+      {
+       "id": "v.22",
+       "es": "la mesa",
+       "lv": "de tafel",
+       "ipa": "la MEsa"
+      },
+      {
+       "id": "v.23",
+       "es": "el banco",
+       "lv": "de bank",
+       "ipa": "él BANko"
+      },
+      {
+       "id": "v.24",
+       "es": "el suelo",
+       "lv": "de vloer",
+       "ipa": "él SWElo"
+      },
+      {
+       "id": "v.25",
+       "es": "el cubo",
+       "lv": "de emmer",
+       "ipa": "él KOEbo"
+      },
+      {
+       "id": "v.26",
+       "es": "la mochila",
+       "lv": "de schooltas",
+       "ipa": "la moTSJIEla"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatica",
+   "groups": [
+    {
+     "title": "*¿adónde?* en *¿dónde?*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Het Spaanse zelfstandig naamwoord verandert niet. Waar iemand heen gaat en waar iets is, zie je aan het voorzetsel: *a* voor de richting, *en* voor de plaats."
+      }
+     ],
+     "id": "g-ad"
+    },
+    {
+     "title": "Waarheen? — *¿adónde?* → *a*",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Geeft het werkwoord een richting aan (ergens heen gaan, komen, rennen), dan vraag je *¿adónde?* en gebruik je *a* (*a* + *el* = *al*)."
+      },
+      {
+       "id": "g2.1",
+       "es": "Voy a la mesa.",
+       "lv": "Ik ga naar de tafel."
+      },
+      {
+       "id": "g2.2",
+       "es": "Los niños van al bosque.",
+       "lv": "De kinderen gaan het bos in."
+      },
+      {
+       "id": "g2.3",
+       "es": "La granjera va a la cocina.",
+       "lv": "De boerin gaat naar de keuken."
+      }
+     ],
+     "id": "g-a"
+    },
+    {
+     "title": "Waar? — *¿dónde?* → *en*",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Geeft het werkwoord een plaats aan, dan vraag je *¿dónde?* en gebruik je *en*. *en* betekent zowel ‘op’ als ‘in’."
+      },
+      {
+       "id": "g3.1",
+       "es": "La cesta está en el banco.",
+       "lv": "De mand staat op de bank."
+      },
+      {
+       "id": "g3.2",
+       "es": "Las manzanas están en la cesta pequeña.",
+       "lv": "De appels liggen in het mandje."
+      },
+      {
+       "id": "g3.3",
+       "es": "El agua está en la jarra.",
+       "lv": "Het water zit in de kruik."
+      }
+     ],
+     "id": "g-en"
+    },
+    {
+     "title": "Neerzetten, erin doen, erin gieten — ook *en*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Na *poner* (neerzetten), *meter* (erin doen) en *echar* (erin gieten) zeg je in het Spaans *en* en vraag je *¿dónde?*, hoewel er een beweging naar een plaats is."
+      },
+      {
+       "id": "g4.2",
+       "es": "Pongo la cesta en el banco.",
+       "lv": "Ik zet de mand op de bank."
+      },
+      {
+       "id": "g4.3",
+       "es": "Echo el agua en la jarra.",
+       "lv": "Ik giet het water in de kruik."
+      },
+      {
+       "id": "g4.4",
+       "es": "Meto los cuadernos en la mochila.",
+       "lv": "Ik doe de schriften in de schooltas."
+      }
+     ],
+     "id": "g-poner"
+    },
+    {
+     "title": "*junto a* en *sobre*",
+     "items": [
+      {
+       "id": "g5.1",
+       "es": "junto a la mesa",
+       "lv": "bij de tafel"
+      },
+      {
+       "id": "g5.2",
+       "es": "junto al árbol",
+       "lv": "bij de boom"
+      },
+      {
+       "id": "g5.3",
+       "es": "sobre el armario",
+       "lv": "op de kast"
+      },
+      {
+       "id": "g5.4",
+       "lv": "*sobre* gebruik je als je duidelijk wilt zeggen dat iets bovenop iets ligt of staat: *en el armario* kan ook ‘in de kast’ betekenen."
+      }
+     ],
+     "id": "g-junto"
+    },
+    {
+     "title": "Werkwoorden met *¿adónde?*",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "Deze werkwoorden geven vaak een richting aan: erna komt *a*."
+      },
+      {
+       "id": "g6.1",
+       "es": "ir",
+       "lv": "gaan"
+      },
+      {
+       "id": "g6.2",
+       "es": "venir",
+       "lv": "komen"
+      },
+      {
+       "id": "g6.3",
+       "es": "correr",
+       "lv": "rennen"
+      },
+      {
+       "id": "g6.4",
+       "es": "volar",
+       "lv": "vliegen"
+      },
+      {
+       "id": "g6.5",
+       "es": "saltar",
+       "lv": "springen"
+      },
+      {
+       "id": "g6.6",
+       "es": "subir",
+       "lv": "naar boven gaan, klimmen"
+      }
+     ],
+     "id": "g-virz"
+    },
+    {
+     "title": "Werkwoorden met *¿dónde?*",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Deze werkwoorden geven vaak een plaats aan: erna komt *en*."
+      },
+      {
+       "id": "g7.1",
+       "es": "estar",
+       "lv": "zijn, zich bevinden"
+      },
+      {
+       "id": "g7.2",
+       "es": "trabajar",
+       "lv": "werken"
+      },
+      {
+       "id": "g7.3",
+       "es": "vivir",
+       "lv": "wonen, leven"
+      },
+      {
+       "id": "g7.4",
+       "es": "estar sentado",
+       "lv": "zitten"
+      },
+      {
+       "id": "g7.5",
+       "es": "jugar",
+       "lv": "spelen"
+      },
+      {
+       "id": "g7.6",
+       "es": "buscar",
+       "lv": "zoeken"
+      }
+     ],
+     "id": "g-vieta"
+    },
+    {
+     "title": "*el agua*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "*agua* is een vrouwelijk woord, maar in het enkelvoud staat er *el* voor, omdat het woord met een beklemtoonde a begint (zie de pagina ‘Lidwoorden’). In het meervoud is het *las aguas*."
+      }
+     ],
+     "id": "g-agua"
+    },
+    {
+     "title": "Stofnamen",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Stofnamen staan meestal zonder lidwoord."
+      },
+      {
+       "id": "g9.2",
+       "es": "Bebo leche.",
+       "lv": "Ik drink melk."
+      },
+      {
+       "id": "g9.3",
+       "es": "En el cubo hay agua.",
+       "lv": "In de emmer zit water."
+      },
+      {
+       "id": "g9.4",
+       "lv": "Gaat het om een bepaalde hoeveelheid van een stof, dan gebruik je het lidwoord."
+      },
+      {
+       "id": "g9.5",
+       "es": "Echo el agua en la jarra.",
+       "lv": "Ik giet het water in de kruik."
+      }
+     ],
+     "id": "g-viela"
+    },
+    {
+     "title": "*en* + plaats in het Nederlands",
+     "items": [
+      {
+       "id": "g10.1",
+       "lv": "*en* + plaats is in het Nederlands meestal ‘in’ of ‘op’."
+      },
+      {
+       "id": "g10.2",
+       "es": "en el cubo",
+       "lv": "in de emmer"
+      },
+      {
+       "id": "g10.3",
+       "es": "en la habitación",
+       "lv": "in de kamer"
+      }
+     ],
+     "id": "g-lok"
+    },
+    {
+     "title": "*poner* en *llevar*",
+     "items": [
+      {
+       "id": "g11.0",
+       "lv": "De ik-vorm van *poner* is *pongo*, de andere vormen zijn regelmatig. *llevar* vervoeg je als *cantar*."
+      },
+      {
+       "id": "g11.1",
+       "es": "yo pongo",
+       "lv": "ik zet neer"
+      },
+      {
+       "id": "g11.2",
+       "es": "tú pones",
+       "lv": "jij zet neer"
+      },
+      {
+       "id": "g11.3",
+       "es": "él / ella pone",
+       "lv": "hij / zij zet neer"
+      },
+      {
+       "id": "g11.4",
+       "es": "nosotros ponemos",
+       "lv": "wij zetten neer"
+      },
+      {
+       "id": "g11.5",
+       "es": "vosotros ponéis",
+       "lv": "jullie zetten neer"
+      },
+      {
+       "id": "g11.6",
+       "es": "ellos / ellas ponen",
+       "lv": "zij zetten neer"
+      }
+     ],
+     "id": "g-pongo"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uitspraak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "In het woord *¿adónde?* ligt de klemtoon op DON: aDONdé."
+      },
+      {
+       "id": "i.2",
+       "lv": "De letters ll spreek je uit als j: *llevar* (jéBAR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "De letters ch klinken als tsj: *echar* (éTSJAR), *mochila* (moTSJIEla)."
+      },
+      {
+       "id": "i.4",
+       "lv": "De letter j spreek je uit als ch: *jarra* (CHArra), *junto* (CHOENto)."
+      },
+      {
+       "id": "i.5",
+       "lv": "De letter h spreek je niet uit: *ahora* (aOra)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Oefening",
+   "intro": "Waarheen? — *a* (*al*), waar? — *en*. Beantwoord de vraag.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "¿Adónde va la niña? (el bosque, el jardín, el prado, el patio) → La niña va al bosque, al jardín, al prado, al patio.",
+       "lv": "vraag → antwoord"
+      },
+      {
+       "id": "u.2",
+       "es": "¿Dónde juega? (el bosque, el jardín, el prado, el patio) → Juega en el bosque, en el jardín, en el prado, en el patio.",
+       "lv": "vraag → antwoord"
+      },
+      {
+       "id": "u.3",
+       "es": "¿Adónde va la granjera? (la cocina, la habitación, la sala, el sótano) → La granjera va a la cocina, a la habitación, a la sala, al sótano.",
+       "lv": "vraag → antwoord"
+      },
+      {
+       "id": "u.4",
+       "es": "¿Dónde trabaja? (la cocina, la habitación, la sala, el sótano) → Trabaja en la cocina, en la habitación, en la sala, en el sótano.",
+       "lv": "vraag → antwoord"
+      },
+      {
+       "id": "u.5",
+       "es": "¿Dónde pones el plato? (el banco, la silla, la mesa, el alféizar) → Pongo el plato en el banco, en la silla, en la mesa, en el alféizar.",
+       "lv": "vraag → antwoord"
+      },
+      {
+       "id": "u.6",
+       "es": "¿Dónde está el plato? (el banco, la silla, la mesa, el alféizar) → El plato está en el banco, en la silla, en la mesa, en el alféizar.",
+       "lv": "vraag → antwoord"
+      },
+      {
+       "id": "u.7",
+       "es": "¿Adónde va el hombre? (esta ventana, aquella mesa, la pared, el árbol) → El hombre va a esta ventana, a aquella mesa, a la pared, al árbol.",
+       "lv": "vraag → antwoord"
+      },
+      {
+       "id": "u.8",
+       "es": "¿Dónde está el hombre? (esta ventana, aquella mesa, la pared, el árbol) → El hombre está junto a esta ventana, junto a aquella mesa, junto a la pared, junto al árbol.",
+       "lv": "vraag → antwoord"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Vertaal",
+   "intro": "Zeg het in het Spaans. Op de kaart zie je daarna het antwoord.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Waar komt de conciërge heen?",
+       "es": "¿Adónde viene el conserje?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Hij komt de kamer in.",
+       "es": "Viene a la habitación."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Waar werkt hij?",
+       "es": "¿Dónde trabaja?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Hij werkt in de kamer.",
+       "es": "Trabaja en la habitación."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "De man zet de bank bij het raam.",
+       "es": "El hombre pone el banco junto a la ventana."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "De bank staat bij het raam.",
+       "es": "El banco está junto a la ventana."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "De kinderen gaan het bos in.",
+       "es": "Los niños van al bosque."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Zij plukken bessen in het bos.",
+       "es": "Recogen bayas en el bosque.",
+       "also": [
+        "En el bosque recogen bayas."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Zij vinden in het bos veel bessen.",
+       "es": "Encuentran muchas bayas en el bosque.",
+       "also": [
+        "En el bosque encuentran muchas bayas."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "De moeder zet de mand op de kast.",
+       "es": "La madre pone la cesta sobre el armario."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "De mand staat op de kast.",
+       "es": "La cesta está sobre el armario."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "De leerling doet de schriften in de schooltas.",
+       "es": "El alumno mete los cuadernos en la mochila."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Waar zijn de schriften?",
+       "es": "¿Dónde están los cuadernos?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "De schriften zitten nu in de schooltas.",
+       "es": "Los cuadernos están ahora en la mochila.",
+       "also": [
+        "Ahora los cuadernos están en la mochila."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Waar gaat de leraar heen?",
+       "es": "¿Adónde va el profesor?"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Hij gaat de klas in.",
+       "es": "Va al aula.",
+       "also": [
+        "Va a clase."
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Waar zit de leraar?",
+       "es": "¿Dónde está sentado el profesor?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "De leraar zit in de klas.",
+       "es": "El profesor está sentado en el aula."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

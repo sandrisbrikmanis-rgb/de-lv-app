@@ -1,0 +1,545 @@
+{
+ "id": "lesson3",
+ "title": "Les 3",
+ "subtitle": "Dialogen, woorden, uitspraak, grammatica en vertalen",
+ "intro": "Derde les: dialogen, woorden, uitspraak, grammatica en vertalen.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogen / zinnen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Quién hace cuentas y dibuja? Nosotros hacemos cuentas y dibujamos.",
+       "lv": "Wie rekent en tekent? Wij rekenen en tekenen."
+      },
+      {
+       "id": "d.2",
+       "es": "¿Quién viene? Pablo y Ana vienen.",
+       "lv": "Wie komt? Pablo en Ana komen."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Qué hay aquí? Aquí hay una mesa.",
+       "lv": "Wat staat hier? Hier staat een tafel."
+      },
+      {
+       "id": "d.4",
+       "es": "¿Qué hay allí? Allí hay un banco.",
+       "lv": "Wat staat daar? Daar staat een bank."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Qué hay aquí? Aquí hay un libro.",
+       "lv": "Wat ligt hier? Hier ligt een boek."
+      },
+      {
+       "id": "d.6",
+       "es": "¿Qué hay allí? Allí hay un cuaderno.",
+       "lv": "Wat ligt daar? Daar ligt een schrift."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Qué cuelga aquí? Aquí cuelga un cuadro.",
+       "lv": "Wat hangt hier? Hier hangt een schilderij."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Qué cuelga allí? Allí cuelga una pizarra.",
+       "lv": "Wat hangt daar? Daar hangt een schoolbord."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Cómo es el libro? El libro es grueso.",
+       "lv": "Hoe is het boek? Het boek is dik."
+      },
+      {
+       "id": "d.10",
+       "es": "¿Cómo es el cuaderno? El cuaderno es fino.",
+       "lv": "Hoe is het schrift? Het schrift is dun."
+      },
+      {
+       "id": "d.11",
+       "es": "¿Cómo es el banco? El banco es bajo.",
+       "lv": "Hoe is de bank? De bank is laag."
+      },
+      {
+       "id": "d.12",
+       "es": "¿Cómo es la mesa? La mesa es alta.",
+       "lv": "Hoe is de tafel? De tafel is hoog."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Woorden",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "quién",
+       "lv": "wie (voor personen)",
+       "ipa": "kjén"
+      },
+      {
+       "id": "v.2",
+       "es": "qué",
+       "lv": "wat (voor dingen)",
+       "ipa": "ké"
+      },
+      {
+       "id": "v.3",
+       "es": "aquí",
+       "lv": "hier",
+       "ipa": "aKIE"
+      },
+      {
+       "id": "v.4",
+       "es": "allí",
+       "lv": "daar",
+       "ipa": "aJIE"
+      },
+      {
+       "id": "v.5",
+       "es": "la mesa",
+       "lv": "de tafel",
+       "ipa": "la MEsa"
+      },
+      {
+       "id": "v.6",
+       "es": "una mesa",
+       "lv": "de tafel",
+       "ipa": "OEna MEsa"
+      },
+      {
+       "id": "v.7",
+       "es": "el banco",
+       "lv": "de bank",
+       "ipa": "él BANko"
+      },
+      {
+       "id": "v.8",
+       "es": "un banco",
+       "lv": "de bank",
+       "ipa": "oen BANko"
+      },
+      {
+       "id": "v.9",
+       "es": "hay",
+       "lv": "er is, er zijn",
+       "ipa": "aj"
+      },
+      {
+       "id": "v.10",
+       "es": "¿hay un libro aquí?",
+       "lv": "is er hier een boek?",
+       "ipa": "aj oen LIEbro aKIE"
+      },
+      {
+       "id": "v.11",
+       "es": "el libro",
+       "lv": "het boek",
+       "ipa": "él LIEbro"
+      },
+      {
+       "id": "v.12",
+       "es": "un libro",
+       "lv": "het boek",
+       "ipa": "oen LIEbro"
+      },
+      {
+       "id": "v.13",
+       "es": "colgar",
+       "lv": "hangen",
+       "ipa": "kolGHAR"
+      },
+      {
+       "id": "v.14",
+       "es": "cuelga",
+       "lv": "hangt",
+       "ipa": "KWELgha"
+      },
+      {
+       "id": "v.15",
+       "es": "el cuadro",
+       "lv": "het schilderij",
+       "ipa": "él KWAdro"
+      },
+      {
+       "id": "v.16",
+       "es": "un cuadro",
+       "lv": "het schilderij",
+       "ipa": "oen KWAdro"
+      },
+      {
+       "id": "v.17",
+       "es": "la pizarra",
+       "lv": "het schoolbord",
+       "ipa": "la pieTHArra"
+      },
+      {
+       "id": "v.18",
+       "es": "una pizarra",
+       "lv": "het schoolbord",
+       "ipa": "OEna pieTHArra"
+      },
+      {
+       "id": "v.19",
+       "es": "¿cómo es?",
+       "lv": "hoe is hij? hoe is het?",
+       "ipa": "KOmo és"
+      },
+      {
+       "id": "v.20",
+       "es": "es",
+       "lv": "ier",
+       "ipa": "és"
+      },
+      {
+       "id": "v.21",
+       "es": "grueso",
+       "lv": "dik",
+       "ipa": "GHRWEso"
+      },
+      {
+       "id": "v.22",
+       "es": "el cuaderno",
+       "lv": "het schrift",
+       "ipa": "él kwaDERno"
+      },
+      {
+       "id": "v.23",
+       "es": "un cuaderno",
+       "lv": "het schrift",
+       "ipa": "oen kwaDERno"
+      },
+      {
+       "id": "v.24",
+       "es": "fino",
+       "lv": "dun",
+       "ipa": "FIEno"
+      },
+      {
+       "id": "v.25",
+       "es": "bajo",
+       "lv": "laag",
+       "ipa": "BAcho"
+      },
+      {
+       "id": "v.26",
+       "es": "alto",
+       "lv": "hoog",
+       "ipa": "ALto"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uitspraak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "De letter h spreek je niet uit, en ay klinkt als ai in de uitroep ‘ai!’: *hay* (aj)."
+      },
+      {
+       "id": "i.2",
+       "lv": "ue en ua spreek je snel uit, in één lettergreep. Tussen haakjes staat daar een w met ronde lippen, zoals in het Engelse woord ‘well’: *grueso* (GHRWEso), *cuelga* (KWELgha), *cuadro* (KWAdro)."
+      },
+      {
+       "id": "i.3",
+       "lv": "De letters rr spreek je uit als een lange rollende r. De letter z klinkt in Spanje als th in het Engelse woord ‘think’: *pizarra* (pieTHArra)."
+      },
+      {
+       "id": "i.4",
+       "lv": "De letter j spreek je uit als de Nederlandse ch: *bajo* (BAcho)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatica",
+   "groups": [
+    {
+     "title": "1. Het onderwerp",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Het onderwerp geeft antwoord op de vraag *¿quién?* of *¿qué?*. Met *quién* vraag je naar personen, met *qué* naar dingen."
+      },
+      {
+       "id": "g1.2",
+       "es": "¿Quién canta? — Ella canta.",
+       "lv": "Wie zingt? — Zij zingt."
+      },
+      {
+       "id": "g1.3",
+       "es": "¿Qué hay aquí? — Aquí hay un libro.",
+       "lv": "Wat ligt hier? — Hier ligt een boek."
+      }
+     ]
+    },
+    {
+     "title": "2. De lidwoorden",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "In het Spaans is een zelfstandig naamwoord mannelijk of vrouwelijk. Voor het naamwoord staat meestal een lidwoord. Aan het Nederlandse de kun je het geslacht niet zien, aan het Spaanse lidwoord wel: *la mesa* — de tafel, *el banco* — de bank."
+      },
+      {
+       "id": "g2.2",
+       "es": "el libro — los libros",
+       "lv": "bepaald lidwoord, mannelijk"
+      },
+      {
+       "id": "g2.3",
+       "es": "la mesa — las mesas",
+       "lv": "bepaald lidwoord, vrouwelijk"
+      },
+      {
+       "id": "g2.4",
+       "es": "un libro — unos libros",
+       "lv": "onbepaald lidwoord, mannelijk: een boek — enkele boeken"
+      },
+      {
+       "id": "g2.5",
+       "es": "una mesa — unas mesas",
+       "lv": "onbepaald lidwoord, vrouwelijk: een tafel — enkele tafels"
+      },
+      {
+       "id": "g2.6",
+       "lv": "Meer over de lidwoorden vind je op de grammaticapagina ‘Lidwoorden’."
+      }
+     ]
+    },
+    {
+     "title": "3. Eigennamen",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Voor eigennamen staat geen lidwoord."
+      },
+      {
+       "id": "g3.2",
+       "es": "Luis juega, pero María canta.",
+       "lv": "Luis speelt, maar María zingt."
+      }
+     ]
+    },
+    {
+     "title": "4. De plaats van het werkwoord",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "In een mededelende zin staat meestal eerst het onderwerp en dan het werkwoord. Begint de zin met *aquí* of *allí*, dan volgt het werkwoord vaak direct daarachter."
+      },
+      {
+       "id": "g4.2",
+       "es": "Aquí cuelga un cuadro.",
+       "lv": "Hier hangt een schilderij."
+      },
+      {
+       "id": "g4.3",
+       "es": "El cuadro cuelga aquí.",
+       "lv": "Het schilderij hangt hier."
+      }
+     ]
+    },
+    {
+     "title": "5. staan / liggen / hangen",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "In het Nederlands zeg je, net als in het Duits, of een voorwerp staat, ligt of hangt. In het Spaans zeg je meestal gewoon *hay* — er is, er zijn."
+      },
+      {
+       "id": "g5.2",
+       "es": "Aquí hay una mesa.",
+       "lv": "Hier staat een tafel."
+      },
+      {
+       "id": "g5.3",
+       "es": "Aquí hay un libro.",
+       "lv": "Hier ligt een boek."
+      },
+      {
+       "id": "g5.4",
+       "lv": "Als een voorwerp hangt, kun je *cuelga* zeggen."
+      },
+      {
+       "id": "g5.5",
+       "es": "Allí cuelga una pizarra.",
+       "lv": "Daar hangt een schoolbord."
+      },
+      {
+       "id": "g5.6",
+       "lv": "Na *hay* gebruik je meestal *un* of *una*, niet *el* of *la*. De vorm *hay* verandert ook in het meervoud niet: *hay dos libros*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Vertaal",
+   "intro": "Zeg het in het Spaans. Op de kaart zie je daarna het antwoord.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Reken jij?",
+       "es": "¿Haces cuentas?",
+       "also": [
+        "¿Tú haces cuentas?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Nee, ik reken niet, ik teken.",
+       "es": "No, no hago cuentas, dibujo."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Wat staat daar?",
+       "es": "¿Qué hay allí?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Daar staat een tafel.",
+       "es": "Allí hay una mesa."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Wat ligt hier?",
+       "es": "¿Qué hay aquí?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Hier ligt een boek.",
+       "es": "Aquí hay un libro."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Is het boek dun?",
+       "es": "¿Es fino el libro?",
+       "also": [
+        "¿El libro es fino?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Nee, het boek is dik.",
+       "es": "No, el libro es grueso."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Wat is dun?",
+       "es": "¿Qué es fino?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Het schrift is dun.",
+       "es": "El cuaderno es fino."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Hoe is de bank?",
+       "es": "¿Cómo es el banco?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "De bank is laag.",
+       "es": "El banco es bajo."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Hoe is de tafel?",
+       "es": "¿Cómo es la mesa?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "De tafel is hoog.",
+       "es": "La mesa es alta."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Ligt daar een schrift?",
+       "es": "¿Hay un cuaderno allí?",
+       "also": [
+        "¿Allí hay un cuaderno?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Ja, daar ligt een schrift.",
+       "es": "Sí, allí hay un cuaderno."
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Komt Pablo?",
+       "es": "¿Viene Pablo?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Nee, Pablo komt niet, hij staat.",
+       "es": "No, Pablo no viene, está de pie."
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Wat hangt hier?",
+       "es": "¿Qué cuelga aquí?"
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Hier hangt een schilderij.",
+       "es": "Aquí cuelga un cuadro."
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Wat hangt daar?",
+       "es": "¿Qué cuelga allí?"
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Daar hangt een schoolbord.",
+       "es": "Allí cuelga una pizarra."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

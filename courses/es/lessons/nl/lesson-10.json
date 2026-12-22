@@ -1,0 +1,695 @@
+{
+ "id": "lesson10",
+ "title": "Les 10",
+ "subtitle": "ser en estar, poder, gezondheid, leeftijd en beroepen",
+ "intro": "Tiende les: ser en estar, poder, vormen van de gebiedende wijs, gezondheid, leeftijd en beroepen.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogen / zinnen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo estoy sano.",
+       "lv": "Ik ben gezond."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú estás sano.",
+       "lv": "Jij bent gezond."
+      },
+      {
+       "id": "d.3",
+       "es": "Él está sano.",
+       "lv": "Hij is gezond."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella está sana.",
+       "lv": "Zij is gezond."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño está sano.",
+       "lv": "Het kind is gezond."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros estamos sanos.",
+       "lv": "Wij zijn gezond."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros estáis sanos.",
+       "lv": "Jullie zijn gezond."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos están sanos.",
+       "lv": "Zij zijn gezond."
+      },
+      {
+       "id": "d.9",
+       "es": "Yo puedo trabajar.",
+       "lv": "Ik kan werken."
+      },
+      {
+       "id": "d.10",
+       "es": "Tú puedes trabajar.",
+       "lv": "Jij kunt werken."
+      },
+      {
+       "id": "d.11",
+       "es": "Él puede trabajar.",
+       "lv": "Hij kan werken."
+      },
+      {
+       "id": "d.12",
+       "es": "Ella puede trabajar.",
+       "lv": "Zij kan werken."
+      },
+      {
+       "id": "d.13",
+       "es": "El niño puede trabajar.",
+       "lv": "Het kind kan werken."
+      },
+      {
+       "id": "d.14",
+       "es": "Nosotros podemos trabajar.",
+       "lv": "Wij kunnen werken."
+      },
+      {
+       "id": "d.15",
+       "es": "Vosotros podéis trabajar.",
+       "lv": "Jullie kunnen werken."
+      },
+      {
+       "id": "d.16",
+       "es": "Ellos pueden trabajar.",
+       "lv": "Zij kunnen werken."
+      },
+      {
+       "id": "d.17",
+       "es": "Óscar, ¡que estés sano!",
+       "lv": "Óscar, wees gezond!"
+      },
+      {
+       "id": "d.18",
+       "es": "Óscar y Pedro, ¡que estéis sanos!",
+       "lv": "Óscar en Pedro, wees gezond!"
+      },
+      {
+       "id": "d.19",
+       "es": "Señora García, ¡que esté sana!",
+       "lv": "Mevrouw García, weest u gezond!"
+      },
+      {
+       "id": "d.20",
+       "es": "Soy un niño.",
+       "lv": "Ik ben een jongen."
+      },
+      {
+       "id": "d.21",
+       "es": "Eres una niña.",
+       "lv": "Jij bent een meisje."
+      },
+      {
+       "id": "d.22",
+       "es": "Él es alumno.",
+       "lv": "Hij is leerling."
+      },
+      {
+       "id": "d.23",
+       "es": "Ella es alumna.",
+       "lv": "Zij is leerlinge."
+      },
+      {
+       "id": "d.24",
+       "es": "¿Qué es el profesor? El profesor es un hombre.",
+       "lv": "Wat is de leraar? De leraar is een man."
+      },
+      {
+       "id": "d.25",
+       "es": "¿Quién es un hombre? El profesor es un hombre.",
+       "lv": "Wie is een man? De leraar is een man."
+      },
+      {
+       "id": "d.26",
+       "es": "¿Qué es la profesora? La profesora es una mujer.",
+       "lv": "Wat is de lerares? De lerares is een vrouw."
+      },
+      {
+       "id": "d.27",
+       "es": "¿Quién es una mujer? La profesora es una mujer.",
+       "lv": "Wie is een vrouw? De lerares is een vrouw."
+      },
+      {
+       "id": "d.28",
+       "es": "¿Quién está sano? Yo estoy sano. Nosotros estamos sanos.",
+       "lv": "Wie is gezond? Ik ben gezond. Wij zijn gezond."
+      },
+      {
+       "id": "d.29",
+       "es": "¿Está sano el abuelo? No, el abuelo está enfermo. No puede trabajar.",
+       "lv": "Is de grootvader gezond? Nee, de grootvader is ziek. Hij kan niet werken."
+      },
+      {
+       "id": "d.30",
+       "es": "La abuela está sana. Puede trabajar.",
+       "lv": "De grootmoeder is gezond. Zij kan werken."
+      },
+      {
+       "id": "d.31",
+       "es": "Luis y Pedro, ¿estáis sanos? Sí, estamos sanos. Podemos estudiar con aplicación.",
+       "lv": "Luis en Pedro, zijn jullie gezond? Ja, wij zijn gezond. Wij kunnen ijverig leren."
+      },
+      {
+       "id": "d.32",
+       "es": "Todos los niños están sanos. Pueden estudiar con aplicación.",
+       "lv": "Alle kinderen zijn gezond. Zij kunnen ijverig leren."
+      },
+      {
+       "id": "d.33",
+       "es": "Adrián, ¿cuántos años tienes? Tengo diez años.",
+       "lv": "Adrián, hoe oud ben jij? Ik ben tien jaar."
+      },
+      {
+       "id": "d.34",
+       "es": "¿Cuántos años tiene Ana? Ana tiene ocho años.",
+       "lv": "Hoe oud is Ana? Ana is acht jaar."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Woorden",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "sano",
+       "lv": "gezond",
+       "ipa": "SAno"
+      },
+      {
+       "id": "v.2",
+       "es": "estoy sano",
+       "lv": "ik ben gezond",
+       "ipa": "ésTOJ SAno"
+      },
+      {
+       "id": "v.3",
+       "es": "estás",
+       "lv": "jij bent",
+       "ipa": "ésTAS"
+      },
+      {
+       "id": "v.4",
+       "es": "estamos",
+       "lv": "wij zijn",
+       "ipa": "ésTAmos"
+      },
+      {
+       "id": "v.5",
+       "es": "estáis",
+       "lv": "jullie zijn",
+       "ipa": "ésTAJS"
+      },
+      {
+       "id": "v.6",
+       "es": "poder",
+       "lv": "kunnen",
+       "ipa": "poDER"
+      },
+      {
+       "id": "v.7",
+       "es": "puedo",
+       "lv": "ik kan",
+       "ipa": "PWEdo"
+      },
+      {
+       "id": "v.8",
+       "es": "puedes",
+       "lv": "jij kunt",
+       "ipa": "PWEdés"
+      },
+      {
+       "id": "v.9",
+       "es": "puede",
+       "lv": "hij kan",
+       "ipa": "PWEdé"
+      },
+      {
+       "id": "v.10",
+       "es": "podemos",
+       "lv": "wij kunnen",
+       "ipa": "poDEmos"
+      },
+      {
+       "id": "v.11",
+       "es": "podéis",
+       "lv": "jullie kunnen",
+       "ipa": "poDEJS"
+      },
+      {
+       "id": "v.12",
+       "es": "pueden",
+       "lv": "zij kunnen",
+       "ipa": "PWEdén"
+      },
+      {
+       "id": "v.13",
+       "es": "¡que estés sano!",
+       "lv": "wees gezond!",
+       "ipa": "ké ésTES SAno"
+      },
+      {
+       "id": "v.14",
+       "es": "¡que estéis sanos!",
+       "lv": "wees gezond! (jullie)",
+       "ipa": "ké ésTEJS SAnos"
+      },
+      {
+       "id": "v.15",
+       "es": "¡que esté sano!",
+       "lv": "weest u gezond! (beleefd)",
+       "ipa": "ké ésTE SAno"
+      },
+      {
+       "id": "v.16",
+       "es": "el niño",
+       "lv": "de jongen; het kind",
+       "ipa": "él NIEnjo"
+      },
+      {
+       "id": "v.17",
+       "es": "el hombre",
+       "lv": "de man",
+       "ipa": "él OMbré"
+      },
+      {
+       "id": "v.18",
+       "es": "la mujer",
+       "lv": "de vrouw",
+       "ipa": "la moeCHER"
+      },
+      {
+       "id": "v.19",
+       "es": "el abuelo",
+       "lv": "de grootvader",
+       "ipa": "él aBWElo"
+      },
+      {
+       "id": "v.20",
+       "es": "la abuela",
+       "lv": "de grootmoeder",
+       "ipa": "la aBWEla"
+      },
+      {
+       "id": "v.21",
+       "es": "enfermo",
+       "lv": "ziek",
+       "ipa": "énFERmo"
+      },
+      {
+       "id": "v.22",
+       "es": "aplicado",
+       "lv": "ijverig",
+       "ipa": "aplieKAdo"
+      },
+      {
+       "id": "v.23",
+       "es": "con aplicación",
+       "lv": "ijverig",
+       "ipa": "kon apliekaTHJON"
+      },
+      {
+       "id": "v.24",
+       "es": "estudiar",
+       "lv": "leren",
+       "ipa": "éstoeDJAR"
+      },
+      {
+       "id": "v.25",
+       "es": "viejo",
+       "lv": "oud",
+       "ipa": "BJEcho"
+      },
+      {
+       "id": "v.26",
+       "es": "el año",
+       "lv": "het jaar",
+       "ipa": "él Anjo"
+      },
+      {
+       "id": "v.27",
+       "es": "los años",
+       "lv": "de jaren",
+       "ipa": "los Anjos"
+      },
+      {
+       "id": "v.28",
+       "es": "¿cuántos años tienes?",
+       "lv": "hoe oud ben jij?",
+       "ipa": "KWANtos Anjos TJEnés"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uitspraak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "De Nederlandse oo in ‘boot’ glijdt vaak een beetje naar oe. De Spaanse o is altijd zuiver, zoals in ‘fonds’ en ‘foto’: *poder* (poDER), *todo* (TOdo)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Spaanse klinkers worden niet lang aangehouden: alle klinkers zijn kort, ook in de beklemtoonde lettergreep: *sano* (SAno), *año* (Anjo)."
+      },
+      {
+       "id": "i.3",
+       "lv": "De e is altijd een duidelijke, middelhoge e, nooit een stomme e zoals in ‘de’: *enfermo* (énFERmo), *mujer* (moeCHER)."
+      },
+      {
+       "id": "i.4",
+       "lv": "De tweeklank ue spreek je in één lettergreep uit: *puedo* (PWEdo), *abuelo* (aBWElo)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatica",
+   "groups": [
+    {
+     "title": "*ser* en *estar*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Voor het Nederlandse ‘zijn’ heeft het Spaans twee werkwoorden. *ser* — wat iemand of iets is (persoon, beroep, blijvende eigenschap): *Soy un niño. Es alumno.* *estar* — hoe iemand zich voelt of waar iets is: *Estoy sano. El abuelo está enfermo.*"
+      }
+     ]
+    },
+    {
+     "title": "*ser* — tegenwoordige tijd",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "yo soy",
+       "lv": "ik ben"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú eres",
+       "lv": "jij bent"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella es",
+       "lv": "hij / zij is"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros somos",
+       "lv": "wij zijn"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros sois",
+       "lv": "jullie zijn"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas son",
+       "lv": "zij zijn"
+      }
+     ],
+     "id": "g-ser"
+    },
+    {
+     "title": "*estar* — tegenwoordige tijd",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "yo estoy",
+       "lv": "ik ben"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú estás",
+       "lv": "jij bent"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella está",
+       "lv": "hij / zij is"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros estamos",
+       "lv": "wij zijn"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros estáis",
+       "lv": "jullie zijn"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas están",
+       "lv": "zij zijn"
+      }
+     ],
+     "id": "g-estar"
+    },
+    {
+     "title": "*ser* — gebiedende wijs",
+     "items": [
+      {
+       "id": "g4.1",
+       "es": "¡sé!, ¡sed!, ¡sea!",
+       "lv": "wees! (jij), wees! (jullie), weest u! (beleefd)"
+      },
+      {
+       "id": "g4.2",
+       "lv": "De wens ‘wees gezond!’ zeg je in het Spaans met *que*: *¡Que estés sano!* Leer deze vorm voorlopig als vaste uitdrukking."
+      }
+     ],
+     "id": "g-imp"
+    },
+    {
+     "title": "*poder* — kunnen",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "*poder* is onregelmatig: in de beklemtoonde lettergreep staat ue in plaats van o."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo puedo",
+       "lv": "ik kan"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú puedes",
+       "lv": "jij kunt"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella puede",
+       "lv": "hij / zij kan"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros podemos",
+       "lv": "wij kunnen"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros podéis",
+       "lv": "jullie kunnen"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas pueden",
+       "lv": "zij kunnen"
+      }
+     ],
+     "id": "g-poder"
+    },
+    {
+     "title": "Leeftijd",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Je leeftijd zeg je in het Spaans met *tener* — ‘hebben’, niet met ‘zijn’: *Tengo diez años.* — Ik ben tien jaar. Alle vormen van *tener* leer je in les 11."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Vertaal",
+   "intro": "Zeg het in het Spaans. Op de kaart zie je daarna het antwoord.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Ben jij gezond?",
+       "es": "¿Estás sano?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ja, ik ben gezond.",
+       "es": "Sí, estoy sano.",
+       "also": [
+        "Sí, yo estoy sano."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Is Pablo gezond?",
+       "es": "¿Está sano Pablo?",
+       "also": [
+        "¿Pablo está sano?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Nee, Pablo is niet gezond, hij is ziek.",
+       "es": "No, Pablo no está sano, está enfermo."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Kan hij werken?",
+       "es": "¿Puede trabajar?",
+       "also": [
+        "¿Puede él trabajar?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Nee, hij kan niet werken.",
+       "es": "No, no puede trabajar."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Is de grootvader oud?",
+       "es": "¿Es viejo el abuelo?",
+       "also": [
+        "¿El abuelo es viejo?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Ja, hij is heel oud.",
+       "es": "Sí, es muy viejo."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "De grootvader en de grootmoeder zijn heel oud.",
+       "es": "El abuelo y la abuela son muy viejos."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Hoe oud is Adrián?",
+       "es": "¿Cuántos años tiene Adrián?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Adrián is negen jaar oud.",
+       "es": "Adrián tiene nueve años."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Wie ben jij?",
+       "es": "¿Quién eres?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Ik ben een man.",
+       "es": "Soy un hombre."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Is hij leraar?",
+       "es": "¿Es profesor?",
+       "also": [
+        "¿Él es profesor?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Nee, hij is arbeider.",
+       "es": "No, es obrero."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Wat is de leraar?",
+       "es": "¿Qué es el profesor?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "De leraar is een man.",
+       "es": "El profesor es un hombre."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Wat is de lerares?",
+       "es": "¿Qué es la profesora?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "De lerares is een vrouw.",
+       "es": "La profesora es una mujer."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Wie kan werken?",
+       "es": "¿Quién puede trabajar?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Wij kunnen allemaal werken.",
+       "es": "Todos podemos trabajar."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,557 @@
+{
+ "id": "lesson9",
+ "title": "Les 9",
+ "subtitle": "Meerdere voorwerpen, este / aquel, enkelvoud en meervoud",
+ "intro": "Negende les: het meervoud van zelfstandige naamwoorden, de aanwijzende voornaamwoorden este en aquel, oefeningen en vertalen.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogen / zinnen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Aquí hay varios cuadernos.",
+       "lv": "Hier liggen verscheidene schriften."
+      },
+      {
+       "id": "d.2",
+       "es": "Allí hay varios lápices.",
+       "lv": "Daar liggen verscheidene potloden."
+      },
+      {
+       "id": "d.3",
+       "es": "Cojo un cuaderno.",
+       "lv": "Ik neem een schrift."
+      },
+      {
+       "id": "d.4",
+       "es": "Abro el cuaderno.",
+       "lv": "Ik open het schrift."
+      },
+      {
+       "id": "d.5",
+       "es": "Cojo también un lápiz.",
+       "lv": "Ik neem ook een potlood."
+      },
+      {
+       "id": "d.6",
+       "es": "Le saco punta al lápiz.",
+       "lv": "Ik slijp het potlood."
+      },
+      {
+       "id": "d.7",
+       "es": "Me siento y escribo despacio.",
+       "lv": "Ik ga zitten en schrijf langzaam."
+      },
+      {
+       "id": "d.8",
+       "es": "Escribo rápido.",
+       "lv": "Ik schrijf snel."
+      },
+      {
+       "id": "d.9",
+       "es": "Ya no escribo.",
+       "lv": "Ik schrijf niet meer."
+      },
+      {
+       "id": "d.10",
+       "es": "Cierro el cuaderno.",
+       "lv": "Ik doe het schrift dicht."
+      },
+      {
+       "id": "d.11",
+       "es": "Dejo el lápiz.",
+       "lv": "Ik leg het potlood neer."
+      },
+      {
+       "id": "d.12",
+       "es": "Estoy sentado tranquilamente.",
+       "lv": "Ik zit rustig."
+      },
+      {
+       "id": "d.13",
+       "es": "Esta carta es larga.",
+       "lv": "Deze brief is lang."
+      },
+      {
+       "id": "d.14",
+       "es": "Este libro es grueso.",
+       "lv": "Dit boek is dik."
+      },
+      {
+       "id": "d.15",
+       "es": "Este cuenco está limpio.",
+       "lv": "Deze kom is schoon."
+      },
+      {
+       "id": "d.16",
+       "es": "Estas cartas son largas.",
+       "lv": "Deze brieven zijn lang."
+      },
+      {
+       "id": "d.17",
+       "es": "Aquella carta es corta.",
+       "lv": "Die brief is kort."
+      },
+      {
+       "id": "d.18",
+       "es": "Aquel libro es fino.",
+       "lv": "Dat boek is dun."
+      },
+      {
+       "id": "d.19",
+       "es": "Aquel cuenco está sucio.",
+       "lv": "Die kom is vuil."
+      },
+      {
+       "id": "d.20",
+       "es": "Aquellas cartas son cortas.",
+       "lv": "Die brieven zijn kort."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Woorden",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "varios, varias",
+       "lv": "verscheidene",
+       "ipa": "BArjos, BArjas"
+      },
+      {
+       "id": "v.2",
+       "es": "también",
+       "lv": "ook",
+       "ipa": "tamBJEN"
+      },
+      {
+       "id": "v.3",
+       "es": "despacio",
+       "lv": "langzaam",
+       "ipa": "désPAthjo"
+      },
+      {
+       "id": "v.4",
+       "es": "rápido",
+       "lv": "snel",
+       "ipa": "RRApiedo"
+      },
+      {
+       "id": "v.5",
+       "es": "más",
+       "lv": "meer",
+       "ipa": "mas"
+      },
+      {
+       "id": "v.6",
+       "es": "ya no",
+       "lv": "niet meer",
+       "ipa": "ja no"
+      },
+      {
+       "id": "v.7",
+       "es": "cerrar",
+       "lv": "dichtdoen, sluiten",
+       "ipa": "théRRAR"
+      },
+      {
+       "id": "v.8",
+       "es": "cierro",
+       "lv": "ik doe dicht",
+       "ipa": "THJErro"
+      },
+      {
+       "id": "v.9",
+       "es": "tranquilamente",
+       "lv": "rustig",
+       "ipa": "trankielaMENté"
+      },
+      {
+       "id": "v.10",
+       "es": "este, esta",
+       "lv": "deze, dit",
+       "ipa": "ESté, ESta"
+      },
+      {
+       "id": "v.11",
+       "es": "aquel, aquella",
+       "lv": "die, dat (verder weg)",
+       "ipa": "aKEL, aKEja"
+      },
+      {
+       "id": "v.12",
+       "es": "la carta",
+       "lv": "de brief",
+       "ipa": "la KARta"
+      },
+      {
+       "id": "v.13",
+       "es": "las cartas",
+       "lv": "de brieven",
+       "ipa": "las KARtas"
+      },
+      {
+       "id": "v.14",
+       "es": "largo",
+       "lv": "lang",
+       "ipa": "LARgho"
+      },
+      {
+       "id": "v.15",
+       "es": "corto",
+       "lv": "kort",
+       "ipa": "KORto"
+      },
+      {
+       "id": "v.16",
+       "es": "limpio",
+       "lv": "schoon",
+       "ipa": "LIEMpjo"
+      },
+      {
+       "id": "v.17",
+       "es": "sucio",
+       "lv": "vuil",
+       "ipa": "SOEthjo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatica",
+   "groups": [
+    {
+     "title": "Aanwijzende voornaamwoorden",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "*este* (deze, dit) wijst op iets wat dichtbij is, *aquel* (die, dat) op iets wat verder weg is. Ze passen zich in geslacht en getal aan het zelfstandig naamwoord aan. Er is ook *ese* (die, dat) voor iets wat dicht bij de luisteraar is."
+      },
+      {
+       "id": "g1.2",
+       "es": "este, esta, estos, estas",
+       "lv": "deze, dit"
+      },
+      {
+       "id": "g1.3",
+       "es": "aquel, aquella, aquellos, aquellas",
+       "lv": "die, dat"
+      }
+     ]
+    },
+    {
+     "title": "Enkelvoud",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "este lápiz",
+       "lv": "dit potlood"
+      },
+      {
+       "id": "g2.2",
+       "es": "aquella goma de borrar",
+       "lv": "die gum"
+      },
+      {
+       "id": "g2.3",
+       "es": "este cuaderno",
+       "lv": "dit schrift"
+      },
+      {
+       "id": "g2.4",
+       "lv": "In het Spaans zijn de vormen van het lijdend voorwerp hetzelfde: *Cojo este lápiz.*"
+      }
+     ],
+     "id": "g-vsk"
+    },
+    {
+     "title": "Meervoud",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "estos lápices",
+       "lv": "deze potloden"
+      },
+      {
+       "id": "g3.2",
+       "es": "aquellas gomas de borrar",
+       "lv": "die gummen"
+      },
+      {
+       "id": "g3.3",
+       "es": "estos cuadernos",
+       "lv": "deze schriften"
+      }
+     ]
+    },
+    {
+     "title": "Geen lidwoord",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Staat er een aanwijzend voornaamwoord of een telwoord voor het zelfstandig naamwoord, dan gebruik je geen lidwoord. Uitzondering: na *todos*, *todas* staat wel een lidwoord."
+      },
+      {
+       "id": "g4.2",
+       "es": "muchos cuadernos, varios niños, algunos libros",
+       "lv": "veel schriften, verscheidene kinderen, enkele boeken"
+      },
+      {
+       "id": "g4.3",
+       "es": "este alumno, aquella alumna, esta ventana, aquellos cuchillos",
+       "lv": "deze leerling, die leerlinge, dit raam, die messen"
+      },
+      {
+       "id": "g4.4",
+       "es": "todos los lápices",
+       "lv": "alle potloden"
+      }
+     ]
+    },
+    {
+     "title": "*cerrar* — dichtdoen",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "In de beklemtoonde lettergreep staat ie in plaats van e, net als bij *sentarse*."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo cierro",
+       "lv": "ik doe dicht"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú cierras",
+       "lv": "jij doet dicht"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella cierra",
+       "lv": "hij / zij doet dicht"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros cerramos",
+       "lv": "wij doen dicht"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros cerráis",
+       "lv": "jullie doen dicht"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas cierran",
+       "lv": "zij doen dicht"
+      }
+     ],
+     "id": "g-cerrar"
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Oefening",
+   "intro": "Verander de zin: 1) hij, 2) wij, 3) het zelfstandig naamwoord in het meervoud.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "Cojo un cuaderno. → Coge un cuaderno. → Cogemos un cuaderno. → Cojo cuadernos.",
+       "lv": "ik → hij → wij → zelfstandig naamwoord in het meervoud"
+      },
+      {
+       "id": "u.2",
+       "es": "Abro el cuaderno. → Abre el cuaderno. → Abrimos el cuaderno. → Abro los cuadernos.",
+       "lv": "ik → hij → wij → zelfstandig naamwoord in het meervoud"
+      },
+      {
+       "id": "u.3",
+       "es": "Cojo también un lápiz. → Coge también un lápiz. → Cogemos también un lápiz. → Cojo también lápices.",
+       "lv": "ik → hij → wij → zelfstandig naamwoord in het meervoud"
+      },
+      {
+       "id": "u.4",
+       "es": "Le saco punta al lápiz. → Le saca punta al lápiz. → Le sacamos punta al lápiz. → Les saco punta a los lápices.",
+       "lv": "ik → hij → wij → zelfstandig naamwoord in het meervoud"
+      },
+      {
+       "id": "u.5",
+       "es": "Me siento y escribo despacio. → Se sienta y escribe despacio. → Nos sentamos y escribimos despacio. → Me siento y escribo despacio.",
+       "lv": "ik → hij → wij → zelfstandig naamwoord in het meervoud"
+      },
+      {
+       "id": "u.6",
+       "es": "Escribo rápido. → Escribe rápido. → Escribimos rápido. → Escribo rápido.",
+       "lv": "ik → hij → wij → zelfstandig naamwoord in het meervoud"
+      },
+      {
+       "id": "u.7",
+       "es": "Cierro el cuaderno. → Cierra el cuaderno. → Cerramos el cuaderno. → Cierro los cuadernos.",
+       "lv": "ik → hij → wij → zelfstandig naamwoord in het meervoud"
+      },
+      {
+       "id": "u.8",
+       "es": "Dejo el lápiz. → Deja el lápiz. → Dejamos el lápiz. → Dejo los lápices.",
+       "lv": "ik → hij → wij → zelfstandig naamwoord in het meervoud"
+      },
+      {
+       "id": "u.9",
+       "es": "Estoy sentado tranquilamente. → Está sentado tranquilamente. → Estamos sentados tranquilamente. → Estoy sentado tranquilamente.",
+       "lv": "ik → hij → wij → zelfstandig naamwoord in het meervoud"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Vertaal",
+   "intro": "Zeg het in het Spaans. Op de kaart zie je daarna het antwoord.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Het meisje gaat zitten en schrijft een brief.",
+       "es": "La niña se sienta y escribe una carta."
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Is de brief kort?",
+       "es": "¿Es corta la carta?",
+       "also": [
+        "¿La carta es corta?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Nee, de brief is niet kort, hij is lang.",
+       "es": "No, la carta no es corta, es larga."
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Wat doen jullie?",
+       "es": "¿Qué hacéis?",
+       "also": [
+        "¿Qué hacen ustedes?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Wij zitten en lezen.",
+       "es": "Estamos sentados y leemos."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Pablo, ga zitten en lees!",
+       "es": "Pablo, ¡siéntate y lee!"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Meneer de leraar, gaat u zitten en leest u!",
+       "es": "Señor profesor, ¡siéntese y lea!"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Hoe schrijven de kinderen?",
+       "es": "¿Cómo escriben los niños?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Schrijven zij snel of langzaam?",
+       "es": "¿Escriben rápido o despacio?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Zij schrijven heel langzaam.",
+       "es": "Escriben muy despacio."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Hoe is dit bord?",
+       "es": "¿Cómo está este plato?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Dit bord is niet schoon, het is vuil.",
+       "es": "Este plato no está limpio, está sucio."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Zijn de brieven lang of kort?",
+       "es": "¿Las cartas son largas o cortas?",
+       "also": [
+        "¿Son largas o cortas las cartas?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Ana, slijp dit potlood!",
+       "es": "Ana, ¡sácale punta a este lápiz!"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Meneer de leraar, slijpt u alstublieft dit potlood!",
+       "es": "Señor profesor, ¡sáquele punta a este lápiz, por favor!"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Leg dat potlood neer!",
+       "es": "¡Deja aquel lápiz!"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Doe het raam dicht!",
+       "es": "¡Cierra la ventana!"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Wat doet het meisje eindelijk?",
+       "es": "¿Qué hace la niña por fin?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Zij doet het raam dicht en gaat naar buiten.",
+       "es": "Cierra la ventana y sale.",
+       "also": [
+        "Ella cierra la ventana y sale."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

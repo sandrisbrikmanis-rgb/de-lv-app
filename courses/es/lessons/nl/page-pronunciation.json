@@ -1,0 +1,344 @@
+{
+ "id": "pagePronunciation",
+ "title": "Uitspraak: klinkers en klemtoon",
+ "subtitle": "a, e, i, o, u; klemtoon; tweeklanken",
+ "intro": "Het Spaans heeft maar vijf klinkers, en die klinken altijd kort en duidelijk. Het belangrijkste is dat je weet welke lettergreep de klemtoon krijgt.",
+ "sections": [
+  {
+   "key": "patskani",
+   "title": "De klinkers",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.0",
+       "lv": "Spaanse klinkers zijn nooit lang zoals de Nederlandse aa, ee en oo. Bij ons verandert de lengte de betekenis (man — maan), in het Spaans niet. De lettergreep met de klemtoon staat tussen haakjes in hoofdletters."
+      },
+      {
+       "id": "v.1",
+       "es": "casa",
+       "lv": "het huis",
+       "ipa": "KAsa"
+      },
+      {
+       "id": "v.2",
+       "es": "mesa",
+       "lv": "de tafel",
+       "ipa": "MEsa"
+      },
+      {
+       "id": "v.3",
+       "es": "libro",
+       "lv": "het boek",
+       "ipa": "LIEbro"
+      },
+      {
+       "id": "v.4",
+       "es": "ojo",
+       "lv": "oog",
+       "ipa": "Ocho"
+      },
+      {
+       "id": "v.5",
+       "es": "uno",
+       "lv": "één",
+       "ipa": "OEno"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "uzsvars",
+   "title": "Waar ligt de klemtoon?",
+   "groups": [
+    {
+     "title": "1. Het woord eindigt op een klinker, n of s",
+     "items": [
+      {
+       "id": "u1.0",
+       "lv": "De klemtoon ligt op de voorlaatste lettergreep."
+      },
+      {
+       "id": "u1.1",
+       "es": "casa",
+       "lv": "het huis",
+       "ipa": "KAsa"
+      },
+      {
+       "id": "u1.2",
+       "es": "hablan",
+       "lv": "zij spreken",
+       "ipa": "Ablan"
+      },
+      {
+       "id": "u1.3",
+       "es": "libros",
+       "lv": "boeken",
+       "ipa": "LIEbros"
+      }
+     ]
+    },
+    {
+     "title": "2. Het woord eindigt op een andere medeklinker",
+     "items": [
+      {
+       "id": "u2.0",
+       "lv": "De klemtoon ligt op de laatste lettergreep."
+      },
+      {
+       "id": "u2.1",
+       "es": "hablar",
+       "lv": "spreken",
+       "ipa": "aBLAR"
+      },
+      {
+       "id": "u2.2",
+       "es": "ciudad",
+       "lv": "de stad",
+       "ipa": "thjoeDAD"
+      },
+      {
+       "id": "u2.3",
+       "es": "papel",
+       "lv": "papier",
+       "ipa": "paPEL"
+      }
+     ]
+    },
+    {
+     "title": "3. Het accentteken",
+     "items": [
+      {
+       "id": "u3.0",
+       "lv": "Volgt een woord regel 1 en 2 niet, dan schrijf je een teken (´) op de beklemtoonde klinker."
+      },
+      {
+       "id": "u3.1",
+       "es": "café",
+       "lv": "koffie",
+       "ipa": "kaFE"
+      },
+      {
+       "id": "u3.2",
+       "es": "lápiz",
+       "lv": "het potlood",
+       "ipa": "LApieth"
+      },
+      {
+       "id": "u3.3",
+       "es": "árbol",
+       "lv": "de boom",
+       "ipa": "ARbol"
+      },
+      {
+       "id": "u3.4",
+       "es": "canción",
+       "lv": "het lied",
+       "ipa": "kanTHJON"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "zime",
+   "title": "Het accentteken verandert de betekenis",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "z.1",
+       "es": "tú — tu",
+       "lv": "jij — jouw"
+      },
+      {
+       "id": "z.2",
+       "es": "él — el",
+       "lv": "hij — de, het (lidwoord)"
+      },
+      {
+       "id": "z.3",
+       "es": "sí — si",
+       "lv": "ja — als"
+      },
+      {
+       "id": "z.4",
+       "es": "sé — se",
+       "lv": "ik weet — zich"
+      },
+      {
+       "id": "z.5",
+       "es": "qué — que",
+       "lv": "wat? — dat"
+      },
+      {
+       "id": "z.6",
+       "lv": "Vraagwoorden hebben in een vraag altijd een accentteken: *¿qué?*, *¿quién?*, *¿dónde?*, *¿cuándo?*, *¿cómo?*, *¿cuánto?*"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "divskani",
+   "title": "Tweeklanken",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "w.0",
+       "lv": "Staat i of u naast a, e of o, dan klinken beide klinkers in één lettergreep."
+      },
+      {
+       "id": "w.1",
+       "es": "hay",
+       "lv": "er is, er zijn",
+       "ipa": "aj"
+      },
+      {
+       "id": "w.2",
+       "es": "seis",
+       "lv": "zes",
+       "ipa": "séjs"
+      },
+      {
+       "id": "w.3",
+       "es": "hoy",
+       "lv": "vandaag",
+       "ipa": "oj"
+      },
+      {
+       "id": "w.4",
+       "es": "auto",
+       "lv": "auto",
+       "ipa": "AUWto"
+      },
+      {
+       "id": "w.5",
+       "es": "Europa",
+       "lv": "Europa",
+       "ipa": "éwROpa"
+      },
+      {
+       "id": "w.6",
+       "es": "viene",
+       "lv": "hij komt",
+       "ipa": "BJEné"
+      },
+      {
+       "id": "w.7",
+       "es": "puerta",
+       "lv": "de deur",
+       "ipa": "PWERta"
+      },
+      {
+       "id": "w.8",
+       "es": "gracias",
+       "lv": "bedankt",
+       "ipa": "GHRAthjas"
+      },
+      {
+       "id": "w.9",
+       "es": "radio",
+       "lv": "radio",
+       "ipa": "RRAdjo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "atsevisk",
+   "title": "Twee losse klinkers",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "x.0",
+       "lv": "Staat er een accentteken op de i of de u, dan klinken de twee klinkers in aparte lettergrepen."
+      },
+      {
+       "id": "x.1",
+       "es": "día",
+       "lv": "de dag",
+       "ipa": "DIE-a"
+      },
+      {
+       "id": "x.2",
+       "es": "río",
+       "lv": "de rivier",
+       "ipa": "RRIE-o"
+      },
+      {
+       "id": "x.3",
+       "es": "país",
+       "lv": "het land",
+       "ipa": "paIES"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "lekcijas",
+   "title": "Uitspraaktips bij les 1 en 2",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "l.1",
+       "lv": "De letter v spreek je net zo uit als de b: *venir* (béNIER)."
+      },
+      {
+       "id": "l.2",
+       "lv": "De letters ll spreek je uit als j: *ella* (Eja)."
+      },
+      {
+       "id": "l.3",
+       "lv": "De letters qu spreek je uit als k: *quién* (kjén)."
+      },
+      {
+       "id": "l.4",
+       "lv": "De letter j spreek je uit als ch: *jugar* (choeGHAR), *trabajar* (trabaCHAR)."
+      },
+      {
+       "id": "l.5",
+       "lv": "De letter h spreek je niet uit: *hacer* (aTHER)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kopsavilkums",
+   "title": "Samenvatting",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s.1",
+       "lv": "5 klinkers — a, e, i, o, u — altijd kort en duidelijk."
+      },
+      {
+       "id": "s.2",
+       "lv": "Klinker, n of s aan het einde → klemtoon op de voorlaatste lettergreep."
+      },
+      {
+       "id": "s.3",
+       "lv": "Een andere medeklinker aan het einde → klemtoon op de laatste lettergreep."
+      },
+      {
+       "id": "s.4",
+       "lv": "Anders laat het accentteken de klemtoon zien: *café*, *lápiz*."
+      },
+      {
+       "id": "s.5",
+       "lv": "i en u naast a, e, o → één lettergreep; *día*, *río* → twee lettergrepen."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

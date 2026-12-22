@@ -1,0 +1,590 @@
+{
+ "id": "lesson4",
+ "title": "Les 4",
+ "subtitle": "Lijdend voorwerp, coger, salir en bijvoeglijke naamwoorden",
+ "intro": "Vierde les: het lijdend voorwerp, de werkwoorden coger en salir en bijvoeglijke naamwoorden.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogen / zinnen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Pablo viene y coge un bolígrafo.",
+       "lv": "Pablo komt en neemt een pen."
+      },
+      {
+       "id": "d.2",
+       "es": "Muestra el bolígrafo.",
+       "lv": "Hij toont de pen."
+      },
+      {
+       "id": "d.3",
+       "es": "Pregunta: «¿Cómo es el bolígrafo?»",
+       "lv": "Hij vraagt: ‘Hoe is de pen?’"
+      },
+      {
+       "id": "d.4",
+       "es": "Elena responde: «El bolígrafo es negro».",
+       "lv": "Elena antwoordt: ‘De pen is zwart.’"
+      },
+      {
+       "id": "d.5",
+       "es": "¿Es blanco el bolígrafo? No, el bolígrafo no es blanco, es negro.",
+       "lv": "Is de pen wit? Nee, de pen is niet wit, hij is zwart."
+      },
+      {
+       "id": "d.6",
+       "es": "María viene y coge un lápiz.",
+       "lv": "María komt en neemt een potlood."
+      },
+      {
+       "id": "d.7",
+       "es": "Pregunta: «¿Cómo está el lápiz?»",
+       "lv": "Zij vraagt: ‘Hoe is het potlood?’"
+      },
+      {
+       "id": "d.8",
+       "es": "Elena responde: «El lápiz está afilado».",
+       "lv": "Elena antwoordt: ‘Het potlood is scherp.’"
+      },
+      {
+       "id": "d.9",
+       "es": "¿Está despuntado el lápiz? No, el lápiz no está despuntado, está afilado.",
+       "lv": "Is het potlood bot? Nee, het potlood is niet bot, het is scherp."
+      },
+      {
+       "id": "d.10",
+       "es": "¿Qué deja la niña? Deja el lápiz.",
+       "lv": "Wat legt het meisje neer? Zij legt het potlood neer."
+      },
+      {
+       "id": "d.11",
+       "es": "¿Qué coges? Cojo un cuchillo.",
+       "lv": "Wat neem jij? Ik neem een mes."
+      },
+      {
+       "id": "d.12",
+       "es": "¿Cómo está el cuchillo? El cuchillo está afilado.",
+       "lv": "Hoe is het mes? Het mes is scherp."
+      },
+      {
+       "id": "d.13",
+       "es": "¿Está desafilado el cuchillo? No, no está desafilado, está afilado.",
+       "lv": "Is het mes bot? Nee, het is niet bot, het is scherp."
+      },
+      {
+       "id": "d.14",
+       "es": "¿Qué dejas? Dejo el cuchillo, el lápiz y el bolígrafo.",
+       "lv": "Wat leg jij neer? Ik leg het mes, het potlood en de pen neer."
+      },
+      {
+       "id": "d.15",
+       "es": "Después salgo y trabajo.",
+       "lv": "Dan ga ik naar buiten en werk ik."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Woorden",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "coger",
+       "lv": "nemen",
+       "ipa": "koCHER"
+      },
+      {
+       "id": "v.2",
+       "es": "él coge",
+       "lv": "hij neemt",
+       "ipa": "él KOché"
+      },
+      {
+       "id": "v.3",
+       "es": "el bolígrafo",
+       "lv": "de pen",
+       "ipa": "él boLIEghrafo"
+      },
+      {
+       "id": "v.4",
+       "es": "un bolígrafo",
+       "lv": "een pen",
+       "ipa": "oen boLIEghrafo"
+      },
+      {
+       "id": "v.5",
+       "es": "mostrar",
+       "lv": "tonen",
+       "ipa": "mosTRAR"
+      },
+      {
+       "id": "v.6",
+       "es": "muestra",
+       "lv": "toont",
+       "ipa": "MWEStra"
+      },
+      {
+       "id": "v.7",
+       "es": "negro",
+       "lv": "zwart",
+       "ipa": "NEghro"
+      },
+      {
+       "id": "v.8",
+       "es": "blanco",
+       "lv": "wit",
+       "ipa": "BLANko"
+      },
+      {
+       "id": "v.9",
+       "es": "el lápiz",
+       "lv": "het potlood",
+       "ipa": "él LApieth"
+      },
+      {
+       "id": "v.10",
+       "es": "un lápiz",
+       "lv": "een potlood",
+       "ipa": "oen LApieth"
+      },
+      {
+       "id": "v.11",
+       "es": "despuntado",
+       "lv": "bot (van een potlood)",
+       "ipa": "déspoenTAdo"
+      },
+      {
+       "id": "v.13",
+       "es": "dejar",
+       "lv": "neerleggen",
+       "ipa": "déCHAR"
+      },
+      {
+       "id": "v.14",
+       "es": "deja",
+       "lv": "legt neer",
+       "ipa": "DEcha"
+      },
+      {
+       "id": "v.15",
+       "es": "la niña",
+       "lv": "het meisje",
+       "ipa": "la NIEnja"
+      },
+      {
+       "id": "v.16",
+       "es": "el cuchillo",
+       "lv": "het mes",
+       "ipa": "él koeTSJIEjo"
+      },
+      {
+       "id": "v.17",
+       "es": "un cuchillo",
+       "lv": "een mes",
+       "ipa": "oen koeTSJIEjo"
+      },
+      {
+       "id": "v.18",
+       "es": "afilado",
+       "lv": "scherp",
+       "ipa": "afieLAdo"
+      },
+      {
+       "id": "v.19",
+       "es": "desafilado",
+       "lv": "bot",
+       "ipa": "désafieLAdo"
+      },
+      {
+       "id": "v.20",
+       "es": "después",
+       "lv": "dan, daarna",
+       "ipa": "désPWES"
+      },
+      {
+       "id": "v.21",
+       "es": "fuera",
+       "lv": "buiten",
+       "ipa": "FWEra"
+      },
+      {
+       "id": "v.22",
+       "es": "salir",
+       "lv": "naar buiten gaan, weggaan",
+       "ipa": "saLIER"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uitspraak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "De letter g vóór e en i spreek je uit als ch in ‘lachen’: *coger* (koCHER), *coge* (KOché). Vóór a, o en u klinkt hij als de g in ‘goal’, tussen haakjes gh: *negro* (NEghro)."
+      },
+      {
+       "id": "i.2",
+       "lv": "ch klinkt als tsj in ‘Tsjechië’: *cuchillo* (koeTSJIEjo)."
+      },
+      {
+       "id": "i.3",
+       "lv": "De letter z klinkt in Spanje als th in het Engelse woord ‘think’: *lápiz* (LApieth)."
+      },
+      {
+       "id": "i.4",
+       "lv": "De letter ñ klinkt als nj in ‘oranje’: *niña* (NIEnja)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatica",
+   "groups": [
+    {
+     "title": "1. Het lijdend voorwerp",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Net als in het Nederlands veranderen het naamwoord en het lidwoord niet als ze lijdend voorwerp zijn: de pen → ik neem de pen."
+      },
+      {
+       "id": "g1.2",
+       "es": "El bolígrafo es negro.",
+       "lv": "De pen is zwart."
+      },
+      {
+       "id": "g1.3",
+       "es": "Pablo coge el bolígrafo.",
+       "lv": "Pablo neemt de pen."
+      },
+      {
+       "id": "g1.4",
+       "es": "La niña deja el cuchillo.",
+       "lv": "Het meisje legt het mes neer."
+      }
+     ],
+     "id": "g-tp"
+    },
+    {
+     "title": "2. *coger* — nemen",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "In de vorm *yo* schrijf je j in plaats van g, zodat de klank hetzelfde blijft: *cojo*."
+      },
+      {
+       "id": "g2.1",
+       "es": "yo cojo",
+       "lv": "ik neem"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú coges",
+       "lv": "jij neemt"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella coge",
+       "lv": "hij / zij neemt"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros cogemos",
+       "lv": "wij nemen"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros cogéis",
+       "lv": "jullie nemen"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas cogen",
+       "lv": "zij nemen"
+      }
+     ],
+     "id": "g-coger"
+    },
+    {
+     "title": "3. Voornaamwoorden",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "él",
+       "lv": "hij (mannelijk)"
+      },
+      {
+       "id": "g3.2",
+       "es": "ella",
+       "lv": "zij (vrouwelijk)"
+      },
+      {
+       "id": "g3.3",
+       "es": "ellos / ellas",
+       "lv": "zij (meervoud)"
+      },
+      {
+       "id": "g3.4",
+       "lv": "Het Spaans kent geen onzijdige zelfstandige naamwoorden. Bij een ding laat je het voornaamwoord meestal weg: *¿Cómo es el libro? Es pequeño.*"
+      }
+     ]
+    },
+    {
+     "title": "4. *salir* — naar buiten gaan",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "In de vorm *yo* komt er een g bij: *salgo*."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo salgo",
+       "lv": "ik ga naar buiten"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú sales",
+       "lv": "jij gaat naar buiten"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella sale",
+       "lv": "hij / zij gaat naar buiten"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros salimos",
+       "lv": "wij gaan naar buiten"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros salís",
+       "lv": "jullie gaan naar buiten"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas salen",
+       "lv": "zij gaan naar buiten"
+      }
+     ]
+    },
+    {
+     "title": "5. Bijvoeglijke naamwoorden",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "In het Spaans past het bijvoeglijk naamwoord zich in geslacht en getal aan het zelfstandig naamwoord aan: -o mannelijk, -a vrouwelijk, in het meervoud komt er -s bij."
+      },
+      {
+       "id": "g5.2",
+       "es": "el bolígrafo es pequeño",
+       "lv": "de pen is klein"
+      },
+      {
+       "id": "g5.3",
+       "es": "la niña es pequeña",
+       "lv": "het meisje is klein"
+      },
+      {
+       "id": "g5.4",
+       "es": "el cuchillo es pequeño",
+       "lv": "het mes is klein"
+      },
+      {
+       "id": "g5.5",
+       "es": "los cuchillos son pequeños",
+       "lv": "de messen zijn klein"
+      },
+      {
+       "id": "g5.6",
+       "lv": "Bijvoeglijke naamwoorden op -e hebben voor mannelijk en vrouwelijk dezelfde vorm: *el lápiz es grande, la mesa es grande*."
+      }
+     ],
+     "id": "g-ipv"
+    },
+    {
+     "title": "6. Ontkenning met *no*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Ook bij een bijvoeglijk naamwoord staat *no* vóór het werkwoord."
+      },
+      {
+       "id": "g6.2",
+       "es": "El bolígrafo no es blanco.",
+       "lv": "De pen is niet wit."
+      },
+      {
+       "id": "g6.3",
+       "es": "El cuchillo no está afilado.",
+       "lv": "Het mes is niet scherp."
+      }
+     ],
+     "id": "g-no"
+    },
+    {
+     "title": "7. *es* en *está*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Bij een blijvende eigenschap zeg je *es*: *El bolígrafo es negro.* Bij een toestand die kan veranderen, zeg je *está*: *El cuchillo está afilado.* Meer hierover in les 10."
+      }
+     ],
+     "id": "g-ser"
+    },
+    {
+     "title": "8. Het meisje — *la niña*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "In het Nederlands is meisje onzijdig, net als in het Duits (*das Mädchen*). In het Spaans is het vrouwelijk: *la niña*. Verkleinwoorden maak je in het Spaans met -ito, -ita. Ze worden niet onzijdig zoals bij ons, maar houden hun geslacht: *la mesa* → *la mesita* (het tafeltje)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Vertaal",
+   "intro": "Zeg het in het Spaans. Op de kaart zie je daarna het antwoord.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Het meisje neemt een pen.",
+       "es": "La niña coge un bolígrafo."
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "De pen is niet wit, hij is zwart.",
+       "es": "El bolígrafo no es blanco, es negro."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Pablo neemt een potlood.",
+       "es": "Pablo coge un lápiz."
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Hoe is het potlood?",
+       "es": "¿Cómo está el lápiz?",
+       "also": [
+        "¿Cómo es el lápiz?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Is het potlood scherp?",
+       "es": "¿Está afilado el lápiz?",
+       "also": [
+        "¿El lápiz está afilado?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Neemt hij een mes?",
+       "es": "¿Coge un cuchillo?",
+       "also": [
+        "¿Coge él un cuchillo?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Nee, hij neemt een potlood.",
+       "es": "No, coge un lápiz.",
+       "also": [
+        "No, él coge un lápiz."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Hij legt het potlood neer.",
+       "es": "Deja el lápiz.",
+       "also": [
+        "Él deja el lápiz."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Is het mes bot?",
+       "es": "¿Está desafilado el cuchillo?",
+       "also": [
+        "¿El cuchillo está desafilado?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Nee, het is scherp.",
+       "es": "No, está afilado."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Wat doet het meisje?",
+       "es": "¿Qué hace la niña?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Zij gaat naar buiten en werkt.",
+       "es": "Sale y trabaja.",
+       "also": [
+        "Ella sale y trabaja."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Wat toont Elena?",
+       "es": "¿Qué muestra Elena?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Elena toont een boek.",
+       "es": "Elena muestra un libro."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Hoe is het boek?",
+       "es": "¿Cómo es el libro?"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Het boek is klein.",
+       "es": "El libro es pequeño."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

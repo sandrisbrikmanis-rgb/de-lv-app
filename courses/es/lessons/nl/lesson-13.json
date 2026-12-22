@@ -1,0 +1,909 @@
+{
+ "id": "lesson13",
+ "title": "Les 13",
+ "subtitle": "El cuerpo — lichaamsdelen, gymnastiek, cada en meervoud",
+ "intro": "Dertiende les: het lichaam, lichaamsdelen, gymnastiek, wederkerende werkwoorden en meervoud.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekst / Lezen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "La persona tiene una cabeza, un cuello, un torso, dos brazos, dos manos, dos piernas y dos pies.",
+       "lv": "De mens heeft een hoofd, een hals, een romp, twee armen, twee handen, twee benen en twee voeten."
+      },
+      {
+       "id": "d.2",
+       "es": "¿Cómo es la cabeza? La cabeza es redonda.",
+       "lv": "Hoe is het hoofd? Het hoofd is rond."
+      },
+      {
+       "id": "d.3",
+       "es": "El cuello es corto.",
+       "lv": "De hals is kort."
+      },
+      {
+       "id": "d.4",
+       "es": "El torso es largo.",
+       "lv": "De romp is lang."
+      },
+      {
+       "id": "d.5",
+       "es": "El brazo también es largo.",
+       "lv": "De arm is ook lang."
+      },
+      {
+       "id": "d.6",
+       "es": "La mano es pequeña.",
+       "lv": "De hand is klein."
+      },
+      {
+       "id": "d.7",
+       "es": "La pierna es gruesa.",
+       "lv": "Het been is dik."
+      },
+      {
+       "id": "d.8",
+       "es": "El pie es fino.",
+       "lv": "De voet is dun."
+      },
+      {
+       "id": "d.9",
+       "es": "El pecho está delante, pero la espalda está detrás.",
+       "lv": "De borst zit aan de voorkant, maar de rug zit aan de achterkant."
+      },
+      {
+       "id": "d.10",
+       "es": "Cada mano tiene cinco dedos.",
+       "lv": "Elke hand heeft vijf vingers."
+      },
+      {
+       "id": "d.11",
+       "es": "Las dos manos tienen diez dedos.",
+       "lv": "Beide handen samen hebben tien vingers."
+      },
+      {
+       "id": "d.12",
+       "es": "Cada pie tiene cinco dedos.",
+       "lv": "Elke voet heeft vijf tenen."
+      },
+      {
+       "id": "d.13",
+       "es": "Los dos pies tienen diez dedos.",
+       "lv": "Beide voeten samen hebben tien tenen."
+      },
+      {
+       "id": "d.14",
+       "es": "Cada dedo tiene una uña.",
+       "lv": "Elke vinger heeft een nagel."
+      },
+      {
+       "id": "d.15",
+       "es": "Me corto y me limpio las uñas a menudo.",
+       "lv": "Ik knip mijn nagels vaak en maak ze vaak schoon."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Woordjes",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "el cuerpo",
+       "lv": "het lichaam",
+       "ipa": "él KWERpo"
+      },
+      {
+       "id": "v.2",
+       "es": "la persona",
+       "lv": "de mens",
+       "ipa": "la pérSOna"
+      },
+      {
+       "id": "v.3",
+       "es": "la cabeza",
+       "lv": "het hoofd",
+       "ipa": "la kaBEtha"
+      },
+      {
+       "id": "v.4",
+       "es": "el cuello",
+       "lv": "de hals",
+       "ipa": "él KWEjo"
+      },
+      {
+       "id": "v.5",
+       "es": "el torso",
+       "lv": "de romp",
+       "ipa": "él TORso"
+      },
+      {
+       "id": "v.6",
+       "es": "el brazo",
+       "lv": "de arm",
+       "ipa": "él BRAtho"
+      },
+      {
+       "id": "v.7",
+       "es": "la mano, las manos",
+       "lv": "de hand, de handen",
+       "ipa": "la MAno, las MAnos"
+      },
+      {
+       "id": "v.8",
+       "es": "la pierna, las piernas",
+       "lv": "het been, de benen",
+       "ipa": "la PJERna, las PJERnas"
+      },
+      {
+       "id": "v.9",
+       "es": "el pie, los pies",
+       "lv": "de voet, de voeten",
+       "ipa": "él pjé, los pjés"
+      },
+      {
+       "id": "v.10",
+       "es": "redondo",
+       "lv": "rond",
+       "ipa": "rréDONdo"
+      },
+      {
+       "id": "v.11",
+       "es": "largo",
+       "lv": "lang",
+       "ipa": "LARgho"
+      },
+      {
+       "id": "v.12",
+       "es": "corto",
+       "lv": "kort",
+       "ipa": "KORto"
+      },
+      {
+       "id": "v.13",
+       "es": "grueso",
+       "lv": "dik",
+       "ipa": "GHRWEso"
+      },
+      {
+       "id": "v.14",
+       "es": "fino",
+       "lv": "dun",
+       "ipa": "FIEno"
+      },
+      {
+       "id": "v.15",
+       "es": "el pecho",
+       "lv": "de borst",
+       "ipa": "él PEtsjo"
+      },
+      {
+       "id": "v.16",
+       "es": "delante",
+       "lv": "vooraan, aan de voorkant",
+       "ipa": "déLANté"
+      },
+      {
+       "id": "v.17",
+       "es": "la espalda",
+       "lv": "de rug",
+       "ipa": "la ésPALda"
+      },
+      {
+       "id": "v.18",
+       "es": "detrás",
+       "lv": "achteraan, aan de achterkant",
+       "ipa": "déTRAS"
+      },
+      {
+       "id": "v.19",
+       "es": "¿dónde?",
+       "lv": "waar?",
+       "ipa": "DONdé"
+      },
+      {
+       "id": "v.20",
+       "es": "cada",
+       "lv": "elk, elke",
+       "ipa": "KAda"
+      },
+      {
+       "id": "v.21",
+       "es": "el dedo",
+       "lv": "de vinger",
+       "ipa": "él DEdo"
+      },
+      {
+       "id": "v.22",
+       "es": "el dedo del pie",
+       "lv": "de teen",
+       "ipa": "él DEdo dél pjé"
+      },
+      {
+       "id": "v.23",
+       "es": "los dos, ambos",
+       "lv": "beide",
+       "ipa": "los dos, AMbos"
+      },
+      {
+       "id": "v.24",
+       "es": "la uña, las uñas",
+       "lv": "de nagel, de nagels",
+       "ipa": "la OEnja, las OEnjas"
+      },
+      {
+       "id": "v.25",
+       "es": "cortar",
+       "lv": "snijden, knippen",
+       "ipa": "korTAR"
+      },
+      {
+       "id": "v.26",
+       "es": "limpiar",
+       "lv": "schoonmaken, reinigen",
+       "ipa": "liemPJAR"
+      },
+      {
+       "id": "v.27",
+       "es": "hacer gimnasia",
+       "lv": "turnen",
+       "ipa": "aTHER chiemNAs’ja"
+      },
+      {
+       "id": "v.28",
+       "es": "levantar",
+       "lv": "heffen, optillen",
+       "ipa": "lébanTAR"
+      },
+      {
+       "id": "v.29",
+       "es": "dar",
+       "lv": "geven",
+       "ipa": "dar"
+      },
+      {
+       "id": "v.30",
+       "es": "el paso",
+       "lv": "de stap",
+       "ipa": "él PAso"
+      },
+      {
+       "id": "v.31",
+       "es": "quedarse",
+       "lv": "blijven",
+       "ipa": "kéDARsé"
+      },
+      {
+       "id": "v.32",
+       "es": "darse la vuelta",
+       "lv": "zich omdraaien",
+       "ipa": "DARsé la BWELta"
+      },
+      {
+       "id": "v.33",
+       "es": "estirar",
+       "lv": "uitstrekken",
+       "ipa": "éstieRAR"
+      },
+      {
+       "id": "v.34",
+       "es": "bajar",
+       "lv": "laten zakken",
+       "ipa": "baCHAR"
+      },
+      {
+       "id": "v.35",
+       "es": "girar",
+       "lv": "draaien",
+       "ipa": "chieRAR"
+      },
+      {
+       "id": "v.36",
+       "es": "a la izquierda",
+       "lv": "naar links",
+       "ipa": "a la iethKJERda"
+      },
+      {
+       "id": "v.37",
+       "es": "a la derecha",
+       "lv": "naar rechts",
+       "ipa": "a la déREtsja"
+      },
+      {
+       "id": "v.38",
+       "es": "mantener",
+       "lv": "houden",
+       "ipa": "mantéNER"
+      },
+      {
+       "id": "v.39",
+       "es": "recto",
+       "lv": "recht",
+       "ipa": "RREKto"
+      },
+      {
+       "id": "v.40",
+       "es": "respirar",
+       "lv": "ademen",
+       "ipa": "rréspieRAR"
+      },
+      {
+       "id": "v.41",
+       "es": "hondo",
+       "lv": "diep",
+       "ipa": "ONdo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uitspraak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "De letter z spreek je in Spanje uit als th: *cabeza* (kaBEtha), *brazo* (BRAtho), *izquierda* (iethKJERda)."
+      },
+      {
+       "id": "i.2",
+       "lv": "De letter g vóór e en i spreek je uit als ch: *gimnasia* (chiemNAs’ja), *girar* (chieRAR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "De tweeklanken ue en ie spreek je in één lettergreep uit: *cuello* (KWEjo), *pierna* (PJERna), *vuelta* (BWELta)."
+      },
+      {
+       "id": "i.4",
+       "lv": "De letter h spreek je niet uit: *hondo* (ONdo), *hacer* (aTHER)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatica",
+   "groups": [
+    {
+     "title": "e → ie en o → ue in de tegenwoordige tijd",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Net als bij *tener*, *poder* en *contar* verandert bij sommige werkwoorden de klinker van de stam in de beklemtoonde lettergreep."
+      },
+      {
+       "id": "g1.2",
+       "es": "mantener — mantengo, mantienes, mantiene",
+       "lv": "houden — ik houd, jij houdt, hij houdt"
+      },
+      {
+       "id": "g1.3",
+       "es": "cerrar — cierro, cierras, cierra",
+       "lv": "dichtdoen — ik doe dicht, jij doet dicht, hij doet dicht"
+      },
+      {
+       "id": "g1.4",
+       "es": "contar — cuento, cuentas, cuenta",
+       "lv": "tellen — ik tel, jij telt, hij telt"
+      }
+     ]
+    },
+    {
+     "title": "Een wederkerend werkwoord: *darse la vuelta* — zich omdraaien",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "yo me doy la vuelta",
+       "lv": "ik draai me om"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú te das la vuelta",
+       "lv": "jij draait je om"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella se da la vuelta",
+       "lv": "hij / zij draait zich om"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros nos damos la vuelta",
+       "lv": "wij draaien ons om"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros os dais la vuelta",
+       "lv": "jullie draaien je om"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas se dan la vuelta",
+       "lv": "zij draaien zich om"
+      }
+     ],
+     "id": "g-vuelta"
+    },
+    {
+     "title": "De gebiedende wijs van *darse la vuelta*",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "¡date la vuelta!",
+       "lv": "draai je om!"
+      },
+      {
+       "id": "g3.2",
+       "es": "¡daos la vuelta!",
+       "lv": "draai je om! (jullie)"
+      },
+      {
+       "id": "g3.3",
+       "es": "Señora García, ¡dese la vuelta!",
+       "lv": "Mevrouw García, draait u zich om!"
+      }
+     ],
+     "id": "g-pav1"
+    },
+    {
+     "title": "*respirar* — ademen",
+     "items": [
+      {
+       "id": "g4.1",
+       "es": "yo respiro",
+       "lv": "ik adem"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú respiras",
+       "lv": "jij ademt"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella respira",
+       "lv": "hij / zij ademt"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros respiramos",
+       "lv": "wij ademen"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros respiráis",
+       "lv": "jullie ademen"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas respiran",
+       "lv": "zij ademen"
+      }
+     ],
+     "id": "g-resp"
+    },
+    {
+     "title": "De gebiedende wijs van *respirar*",
+     "items": [
+      {
+       "id": "g5.1",
+       "es": "Pablo, ¡respira hondo!",
+       "lv": "Pablo, adem diep!"
+      },
+      {
+       "id": "g5.2",
+       "es": "Pablo y Pedro, ¡respirad hondo!",
+       "lv": "Pablo en Pedro, adem diep!"
+      },
+      {
+       "id": "g5.3",
+       "es": "Señora García, ¡respire hondo!",
+       "lv": "Mevrouw García, ademt u diep!"
+      }
+     ],
+     "id": "g-pav2"
+    },
+    {
+     "title": "Lichaamsdelen",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Bij lichaamsdelen gebruikt het Spaans meestal het lidwoord en niet *mi*, *tu*: *Me corto las uñas.* — Ik knip mijn nagels. *Levanto la mano.* — Ik steek mijn hand op."
+      }
+     ]
+    },
+    {
+     "title": "*cada* — elk",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*cada* verandert niet, niet in geslacht en niet in getal."
+      },
+      {
+       "id": "g7.2",
+       "es": "cada dedo, cada mano, cada pie",
+       "lv": "elke vinger, elke hand, elke voet"
+      },
+      {
+       "id": "g7.3",
+       "lv": "‘Alle’ is *todos los*, *todas las*: *todos los dedos* — alle vingers."
+      }
+     ]
+    },
+    {
+     "title": "Meervoud op -s",
+     "items": [
+      {
+       "id": "g8.1",
+       "es": "el brazo — los brazos",
+       "lv": "arm — armen"
+      },
+      {
+       "id": "g8.2",
+       "es": "la mano — las manos",
+       "lv": "hand — handen"
+      },
+      {
+       "id": "g8.3",
+       "es": "el pie — los pies",
+       "lv": "voet — voeten"
+      },
+      {
+       "id": "g8.4",
+       "es": "la pierna — las piernas",
+       "lv": "been — benen"
+      }
+     ]
+    },
+    {
+     "title": "Meervoud op -es",
+     "items": [
+      {
+       "id": "g9.1",
+       "es": "el árbol — los árboles",
+       "lv": "boom — bomen"
+      },
+      {
+       "id": "g9.2",
+       "es": "la mujer — las mujeres",
+       "lv": "vrouw — vrouwen"
+      },
+      {
+       "id": "g9.3",
+       "es": "la flor — las flores",
+       "lv": "bloem — bloemen"
+      },
+      {
+       "id": "g9.4",
+       "es": "la pared — las paredes",
+       "lv": "wand — wanden"
+      }
+     ]
+    },
+    {
+     "title": "Vrouwelijke woorden op -a",
+     "items": [
+      {
+       "id": "g10.1",
+       "lv": "Vrouwelijke woorden op -a krijgen in het meervoud -s."
+      },
+      {
+       "id": "g10.2",
+       "es": "el profesor — la profesora — las profesoras",
+       "lv": "leraar — lerares — leraressen"
+      },
+      {
+       "id": "g10.3",
+       "es": "el alumno — la alumna — las alumnas",
+       "lv": "leerling — leerlinge — leerlinges"
+      },
+      {
+       "id": "g10.4",
+       "es": "el obrero — la obrera — las obreras",
+       "lv": "arbeider — arbeidster — arbeidsters"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Oefening",
+   "intro": "Verander de zin: ik → hij → wij.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "Levanto las piernas. → Levanta las piernas. → Levantamos las piernas.",
+       "lv": "ik → hij → wij"
+      },
+      {
+       "id": "u.2",
+       "es": "Levanto los brazos. → Levanta los brazos. → Levantamos los brazos.",
+       "lv": "ik → hij → wij"
+      },
+      {
+       "id": "u.3",
+       "es": "Doy dos pasos. → Da dos pasos. → Damos dos pasos.",
+       "lv": "ik → hij → wij"
+      },
+      {
+       "id": "u.4",
+       "es": "Me quedo de pie. → Se queda de pie. → Nos quedamos de pie.",
+       "lv": "ik → hij → wij"
+      },
+      {
+       "id": "u.5",
+       "es": "Me doy la vuelta. → Se da la vuelta. → Nos damos la vuelta.",
+       "lv": "ik → hij → wij"
+      },
+      {
+       "id": "u.6",
+       "es": "Estiro un brazo. → Estira un brazo. → Estiramos un brazo.",
+       "lv": "ik → hij → wij"
+      },
+      {
+       "id": "u.7",
+       "es": "Estiro los dos brazos. → Estira los dos brazos. → Estiramos los dos brazos.",
+       "lv": "ik → hij → wij"
+      },
+      {
+       "id": "u.8",
+       "es": "Bajo los dos brazos. → Baja los dos brazos. → Bajamos los dos brazos.",
+       "lv": "ik → hij → wij"
+      },
+      {
+       "id": "u.9",
+       "es": "Giro la cabeza a la izquierda. → Gira la cabeza a la izquierda. → Giramos la cabeza a la izquierda.",
+       "lv": "ik → hij → wij"
+      },
+      {
+       "id": "u.10",
+       "es": "Giro la cabeza a la derecha. → Gira la cabeza a la derecha. → Giramos la cabeza a la derecha.",
+       "lv": "ik → hij → wij"
+      },
+      {
+       "id": "u.11",
+       "es": "Mantengo la cabeza recta. → Mantiene la cabeza recta. → Mantenemos la cabeza recta.",
+       "lv": "ik → hij → wij"
+      },
+      {
+       "id": "u.12",
+       "es": "Respiro hondo. → Respira hondo. → Respiramos hondo.",
+       "lv": "ik → hij → wij"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Vertaal",
+   "intro": "Zeg het in het Spaans. Op de kaart zie je daarna het antwoord.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Hoeveel armen heeft de mens?",
+       "es": "¿Cuántos brazos tiene una persona?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Hoeveel benen heb jij?",
+       "es": "¿Cuántas piernas tienes?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Hoe is het hoofd?",
+       "es": "¿Cómo es la cabeza?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Hoe is de romp?",
+       "es": "¿Cómo es el torso?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Hoe is de arm?",
+       "es": "¿Cómo es el brazo?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Hoe is het been?",
+       "es": "¿Cómo es la pierna?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "De arm is klein, maar het been is groot.",
+       "es": "El brazo es pequeño, pero la pierna es grande."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Waar is de borst?",
+       "es": "¿Dónde está el pecho?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Waar is de rug?",
+       "es": "¿Dónde está la espalda?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "De borst zit aan de voorkant, de rug zit aan de achterkant.",
+       "es": "El pecho está delante, la espalda está detrás."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Hoeveel vingers heeft de hand?",
+       "es": "¿Cuántos dedos tiene la mano?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "De hand heeft vijf vingers.",
+       "es": "La mano tiene cinco dedos."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Hoeveel vingers hebben twee handen?",
+       "es": "¿Cuántos dedos tienen las dos manos?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Twee handen hebben tien vingers.",
+       "es": "Las dos manos tienen diez dedos."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Wat heeft de vinger?",
+       "es": "¿Qué tiene el dedo?"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "De vinger heeft een nagel.",
+       "es": "El dedo tiene una uña."
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Wat doe jij?",
+       "es": "¿Qué haces?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Ik knip mijn nagels en maak ze schoon.",
+       "es": "Me corto y me limpio las uñas."
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Wat doet Pablo?",
+       "es": "¿Qué hace Pablo?"
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Hij turnt.",
+       "es": "Hace gimnasia."
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Hoe turnen zij?",
+       "es": "¿Cómo hacen gimnasia?"
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Zij heffen de benen en de armen.",
+       "es": "Levantan las piernas y los brazos."
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Zij strekken beide armen uit.",
+       "es": "Estiran los dos brazos.",
+       "also": [
+        "Estiran ambos brazos."
+       ]
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Zij laten beide armen zakken.",
+       "es": "Bajan los dos brazos.",
+       "also": [
+        "Bajan ambos brazos."
+       ]
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "Zij draaien het hoofd naar rechts.",
+       "es": "Giran la cabeza a la derecha."
+      },
+      {
+       "id": "t.26",
+       "type": "translate",
+       "lv": "Wie ademt diep?",
+       "es": "¿Quién respira hondo?"
+      },
+      {
+       "id": "t.27",
+       "type": "translate",
+       "lv": "Javier en Ana ademen diep.",
+       "es": "Javier y Ana respiran hondo."
+      },
+      {
+       "id": "t.28",
+       "type": "translate",
+       "lv": "Turnt Roberto ook?",
+       "es": "¿Roberto también hace gimnasia?",
+       "also": [
+        "¿Hace gimnasia también Roberto?"
+       ]
+      },
+      {
+       "id": "t.29",
+       "type": "translate",
+       "lv": "Nee, Roberto en Juan turnen niet.",
+       "es": "No, Roberto y Juan no hacen gimnasia."
+      },
+      {
+       "id": "t.30",
+       "type": "translate",
+       "lv": "Roberto, turn!",
+       "es": "Roberto, ¡haz gimnasia!"
+      },
+      {
+       "id": "t.31",
+       "type": "translate",
+       "lv": "Roberto en Juan, turn!",
+       "es": "Roberto y Juan, ¡haced gimnasia!"
+      },
+      {
+       "id": "t.32",
+       "type": "translate",
+       "lv": "Mevrouw García, turnt u!",
+       "es": "Señora García, ¡haga gimnasia!"
+      },
+      {
+       "id": "t.33",
+       "type": "translate",
+       "lv": "Zet u twee stappen en blijft u dan staan!",
+       "es": "¡Dé dos pasos y después quédese de pie!"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

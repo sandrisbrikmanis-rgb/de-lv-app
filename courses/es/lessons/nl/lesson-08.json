@@ -1,0 +1,793 @@
+{
+ "id": "lesson8",
+ "title": "Les 8",
+ "subtitle": "Wederkerende werkwoorden, e → i / ie en a voor personen",
+ "intro": "Achtste les: wederkerende werkwoorden, e → i en e → ie, a voor personen en beroepen.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogen / zinnen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "El profesor viene. Todos los alumnos se levantan y saludan al profesor. Dicen: «¡Buenos días, señor profesor!».",
+       "lv": "De leraar komt. Alle leerlingen staan op en groeten de leraar. Zij zeggen: ‘Goedemorgen, meneer de leraar!’"
+      },
+      {
+       "id": "d.2",
+       "es": "El profesor saluda a los alumnos y dice: «Niños, ¡sentaos!».",
+       "lv": "De leraar groet de leerlingen en zegt: ‘Kinderen, ga zitten!’"
+      },
+      {
+       "id": "d.3",
+       "es": "Los alumnos se sientan y cogen los libros y los cuadernos.",
+       "lv": "De leerlingen gaan zitten en nemen de boeken en de schriften."
+      },
+      {
+       "id": "d.4",
+       "es": "El profesor pregunta a los alumnos, pero Pablo habla muy bajo.",
+       "lv": "De leraar stelt de leerlingen vragen, maar Pablo spreekt heel zacht."
+      },
+      {
+       "id": "d.5",
+       "es": "El profesor dice: «Pablo, ¡no hables bajo, habla alto!».",
+       "lv": "De leraar zegt: ‘Pablo, spreek niet zacht, spreek luid!’"
+      },
+      {
+       "id": "d.6",
+       "es": "Ahora Pablo habla alto, todos los alumnos hablan alto.",
+       "lv": "Nu spreekt Pablo luid, alle leerlingen spreken luid."
+      },
+      {
+       "id": "d.7",
+       "es": "El profesor dice: «Luis, ¡coge el libro y lee!».",
+       "lv": "De leraar zegt: ‘Luis, neem het boek en lees!’"
+      },
+      {
+       "id": "d.8",
+       "es": "Luis no lee bien, lee mal.",
+       "lv": "Luis leest niet goed, hij leest slecht."
+      },
+      {
+       "id": "d.9",
+       "es": "Dos alumnos no leen en voz alta. Leen en voz baja.",
+       "lv": "Twee leerlingen lezen niet luid. Zij lezen zacht."
+      },
+      {
+       "id": "d.10",
+       "es": "El profesor dice: «¡Leed en voz alta y claro!».",
+       "lv": "De leraar zegt: ‘Lees luid en duidelijk!’"
+      },
+      {
+       "id": "d.11",
+       "es": "Ahora todos los alumnos leen en voz alta y claro.",
+       "lv": "Nu lezen alle leerlingen luid en duidelijk."
+      },
+      {
+       "id": "d.12",
+       "es": "Después los alumnos escriben.",
+       "lv": "Dan schrijven de leerlingen."
+      },
+      {
+       "id": "d.13",
+       "es": "Por fin el profesor cuenta una historia y los alumnos escuchan.",
+       "lv": "Eindelijk vertelt de leraar een verhaal en de leerlingen luisteren."
+      },
+      {
+       "id": "d.14",
+       "es": "Es el obrero. Son dos obreros.",
+       "lv": "Dit is de arbeider. Dit zijn twee arbeiders."
+      },
+      {
+       "id": "d.15",
+       "es": "Es el molinero. Son tres molineros.",
+       "lv": "Dit is de molenaar. Dit zijn drie molenaars."
+      },
+      {
+       "id": "d.16",
+       "es": "Es el carpintero. Son algunos carpinteros.",
+       "lv": "Dit is de schrijnwerker. Dit zijn enkele schrijnwerkers."
+      },
+      {
+       "id": "d.17",
+       "es": "Es el panadero. Son muchos panaderos.",
+       "lv": "Dit is de bakker. Dit zijn veel bakkers."
+      },
+      {
+       "id": "d.18",
+       "es": "Es el sastre. Son los sastres.",
+       "lv": "Dit is de kleermaker. Dit zijn de kleermakers."
+      },
+      {
+       "id": "d.19",
+       "es": "Es el jardinero. Son los jardineros.",
+       "lv": "Dit is de tuinman. Dit zijn de tuinmannen."
+      },
+      {
+       "id": "d.20",
+       "es": "Es un zapatero. Son zapateros.",
+       "lv": "Dit is een schoenmaker. Dit zijn schoenmakers."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Woorden",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "todos",
+       "lv": "allen, iedereen",
+       "ipa": "TOdos"
+      },
+      {
+       "id": "v.2",
+       "es": "levantarse",
+       "lv": "opstaan",
+       "ipa": "lébanTARsé"
+      },
+      {
+       "id": "v.3",
+       "es": "se levantan",
+       "lv": "zij staan op",
+       "ipa": "sé léBANtan"
+      },
+      {
+       "id": "v.4",
+       "es": "saludar",
+       "lv": "groeten",
+       "ipa": "saloeDAR"
+      },
+      {
+       "id": "v.5",
+       "es": "buenos días",
+       "lv": "goedemorgen",
+       "ipa": "BWEnos DIE-as"
+      },
+      {
+       "id": "v.6",
+       "es": "bueno",
+       "lv": "goed",
+       "ipa": "BWEno"
+      },
+      {
+       "id": "v.7",
+       "es": "la mañana",
+       "lv": "de ochtend",
+       "ipa": "la maNJAna"
+      },
+      {
+       "id": "v.8",
+       "es": "el señor",
+       "lv": "de heer, meneer",
+       "ipa": "él séNJOR"
+      },
+      {
+       "id": "v.9",
+       "es": "los niños",
+       "lv": "de kinderen",
+       "ipa": "los NIEnjos"
+      },
+      {
+       "id": "v.10",
+       "es": "¡sentaos!",
+       "lv": "ga zitten! (jullie)",
+       "ipa": "sénTAos"
+      },
+      {
+       "id": "v.11",
+       "es": "se sientan",
+       "lv": "zij gaan zitten",
+       "ipa": "sé S’JENtan"
+      },
+      {
+       "id": "v.12",
+       "es": "decir",
+       "lv": "zeggen",
+       "ipa": "déTHIER"
+      },
+      {
+       "id": "v.13",
+       "es": "dice",
+       "lv": "zegt",
+       "ipa": "DIEthé"
+      },
+      {
+       "id": "v.14",
+       "es": "hablar",
+       "lv": "spreken",
+       "ipa": "aBLAR"
+      },
+      {
+       "id": "v.15",
+       "es": "habla",
+       "lv": "hij spreekt",
+       "ipa": "Abla"
+      },
+      {
+       "id": "v.16",
+       "es": "muy",
+       "lv": "heel",
+       "ipa": "moej"
+      },
+      {
+       "id": "v.17",
+       "es": "en voz baja",
+       "lv": "zacht",
+       "ipa": "én both BAcha"
+      },
+      {
+       "id": "v.18",
+       "es": "en voz alta",
+       "lv": "luid, hard",
+       "ipa": "én both ALta"
+      },
+      {
+       "id": "v.19",
+       "es": "ahora",
+       "lv": "nu",
+       "ipa": "aOra"
+      },
+      {
+       "id": "v.20",
+       "es": "leer",
+       "lv": "lezen",
+       "ipa": "léER"
+      },
+      {
+       "id": "v.21",
+       "es": "¡lee!",
+       "lv": "lees!",
+       "ipa": "LEé"
+      },
+      {
+       "id": "v.22",
+       "es": "claro",
+       "lv": "duidelijk, begrijpelijk",
+       "ipa": "KLAro"
+      },
+      {
+       "id": "v.23",
+       "es": "escribir",
+       "lv": "schrijven",
+       "ipa": "éskrieBIER"
+      },
+      {
+       "id": "v.24",
+       "es": "por fin",
+       "lv": "eindelijk",
+       "ipa": "por fien"
+      },
+      {
+       "id": "v.25",
+       "es": "contar",
+       "lv": "vertellen; ook: tellen",
+       "ipa": "konTAR"
+      },
+      {
+       "id": "v.26",
+       "es": "la historia",
+       "lv": "het verhaal",
+       "ipa": "la iesTORja"
+      },
+      {
+       "id": "v.27",
+       "es": "escuchar",
+       "lv": "luisteren",
+       "ipa": "éskoeTSJAR"
+      },
+      {
+       "id": "v.28",
+       "es": "escuchan",
+       "lv": "zij luisteren",
+       "ipa": "ésKOEtsjan"
+      },
+      {
+       "id": "v.29",
+       "es": "muchos",
+       "lv": "veel",
+       "ipa": "MOEtsjos"
+      },
+      {
+       "id": "v.30",
+       "es": "el obrero",
+       "lv": "de arbeider",
+       "ipa": "él oBREro"
+      },
+      {
+       "id": "v.31",
+       "es": "el molinero",
+       "lv": "de molenaar",
+       "ipa": "él molieNEro"
+      },
+      {
+       "id": "v.32",
+       "es": "el carpintero",
+       "lv": "de schrijnwerker",
+       "ipa": "él karpienTEro"
+      },
+      {
+       "id": "v.33",
+       "es": "el panadero",
+       "lv": "de bakker",
+       "ipa": "él panaDEro"
+      },
+      {
+       "id": "v.34",
+       "es": "el sastre",
+       "lv": "de kleermaker",
+       "ipa": "él SAStré"
+      },
+      {
+       "id": "v.35",
+       "es": "el jardinero",
+       "lv": "de tuinman",
+       "ipa": "él chardieNEro"
+      },
+      {
+       "id": "v.36",
+       "es": "el zapatero",
+       "lv": "de schoenmaker",
+       "ipa": "él thapaTEro"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uitspraak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "De letters ll, en y vóór een klinker, klinken bijna als de Nederlandse j. Aan het einde van een woord klinkt de y als een i: *muy* (moej) rijmt op ‘boei’."
+      },
+      {
+       "id": "i.2",
+       "lv": "Ook midden in een woord hoor je de letter h niet: *ahora* (aOra)."
+      },
+      {
+       "id": "i.3",
+       "lv": "De letter c vóór e en i en de letter z spreek je in Spanje uit als th: *decir* (déTHIER), *voz* (both), *zapatero* (thapaTEro)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Twee klinkers naast elkaar vormen meestal twee lettergrepen: *leer* (lé-ER), *lee* (LE-é)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatica",
+   "groups": [
+    {
+     "title": "1. e → i en e → ie",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "Bij sommige werkwoorden staat in de beklemtoonde lettergreep i of ie in plaats van e. Bij *nosotros* en *vosotros* ligt de klemtoon op de uitgang en blijft de e staan."
+      },
+      {
+       "id": "g1.1",
+       "es": "yo digo",
+       "lv": "ik zeg"
+      },
+      {
+       "id": "g1.2",
+       "es": "tú dices",
+       "lv": "jij zegt"
+      },
+      {
+       "id": "g1.3",
+       "es": "él / ella dice",
+       "lv": "hij / zij zegt"
+      },
+      {
+       "id": "g1.4",
+       "es": "nosotros decimos",
+       "lv": "wij zeggen"
+      },
+      {
+       "id": "g1.5",
+       "es": "vosotros decís",
+       "lv": "jullie zeggen"
+      },
+      {
+       "id": "g1.6",
+       "es": "ellos / ellas dicen",
+       "lv": "zij zeggen"
+      },
+      {
+       "id": "g1.7",
+       "lv": "*decir* is onregelmatig: *yo digo*. Zo ook e → ie: *sentarse* — *me siento*, *te sientas* (les 6)."
+      }
+     ],
+     "id": "g-decir"
+    },
+    {
+     "title": "2. Werkwoorden op -ir",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Werkwoorden op -ir krijgen de uitgangen -o, -es, -e, -imos, -ís, -en."
+      },
+      {
+       "id": "g2.1",
+       "es": "yo escribo",
+       "lv": "ik schrijf"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú escribes",
+       "lv": "jij schrijft"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella escribe",
+       "lv": "hij / zij schrijft"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros escribimos",
+       "lv": "wij schrijven"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros escribís",
+       "lv": "jullie schrijven"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas escriben",
+       "lv": "zij schrijven"
+      }
+     ],
+     "id": "g-ir"
+    },
+    {
+     "title": "3. Wederkerende werkwoorden",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Ook het Nederlands heeft wederkerende werkwoorden, bijvoorbeeld zich wassen: ik was me, jij wast je. In het Spaans komen ze vaker voor. Je zet *me, te, se, nos, os, se* bij het werkwoord — net als bij *sentarse* in les 6."
+      },
+      {
+       "id": "g3.1",
+       "es": "yo me levanto",
+       "lv": "ik sta op"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú te levantas",
+       "lv": "jij staat op"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella se levanta",
+       "lv": "hij / zij staat op"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros nos levantamos",
+       "lv": "wij staan op"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros os levantáis",
+       "lv": "jullie staan op"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas se levantan",
+       "lv": "zij staan op"
+      },
+      {
+       "id": "g3.7",
+       "lv": "In de gebiedende wijs schrijf je *te, os, se* aan het werkwoord vast: *¡siéntate!* (jij), *¡sentaos!* (jullie), *¡siéntese!* (u, beleefd)."
+      }
+     ],
+     "id": "g-refl"
+    },
+    {
+     "title": "4. De gebiedende wijs",
+     "items": [
+      {
+       "id": "g4.1",
+       "es": "¡habla!, ¡lee!, ¡escribe!, ¡di!",
+       "lv": "spreek!, lees!, schrijf!, zeg! (jij)"
+      },
+      {
+       "id": "g4.2",
+       "es": "¡hablad!, ¡leed!, ¡escribid!, ¡decid!",
+       "lv": "spreek!, lees!, schrijf!, zeg! (jullie)"
+      },
+      {
+       "id": "g4.3",
+       "lv": "Een ontkennend bevel heeft een andere vorm: *¡No hables bajo!* — Spreek niet zacht! Leer deze vorm voorlopig als vaste uitdrukking."
+      }
+     ],
+     "id": "g-pav"
+    },
+    {
+     "title": "5. *contar* — tellen en vertellen",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "*contar* betekent zowel tellen als vertellen: *cuenta los platos* — hij telt de borden; *cuenta una historia* — hij vertelt een verhaal."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Oefening",
+   "intro": "Voor een persoon zet je *a* (*al*, *a la*), voor een ding alleen het lidwoord.",
+   "groups": [
+    {
+     "title": "Vul *al*, *a la*, *el* of *la* in",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "es": "El niño saluda ... profesor.",
+       "answer": "El niño saluda al profesor."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "es": "El niño saluda ... profesora.",
+       "answer": "El niño saluda a la profesora."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "es": "El niño saluda ... joven.",
+       "answer": "El niño saluda a la joven."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "es": "El niño saluda ... alumno.",
+       "answer": "El niño saluda al alumno."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "es": "El niño saluda ... alumna.",
+       "answer": "El niño saluda a la alumna."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "es": "El alumno coge ... cubo.",
+       "answer": "El alumno coge el cubo."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "es": "El alumno coge ... plato.",
+       "answer": "El alumno coge el plato."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "es": "El alumno coge ... martillo.",
+       "answer": "El alumno coge el martillo."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "es": "El alumno coge ... llave.",
+       "answer": "El alumno coge la llave."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "es": "El alumno coge ... cuenco.",
+       "answer": "El alumno coge el cuenco."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "es": "El alumno coge ... aguja.",
+       "answer": "El alumno coge la aguja."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "es": "El alumno coge ... cuchillo.",
+       "answer": "El alumno coge el cuchillo."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "es": "El alumno coge ... espejo.",
+       "answer": "El alumno coge el espejo."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "es": "El alumno coge ... libro.",
+       "answer": "El alumno coge el libro."
+      },
+      {
+       "id": "f.15",
+       "type": "fill",
+       "es": "El alumno coge ... cuaderno.",
+       "answer": "El alumno coge el cuaderno."
+      },
+      {
+       "id": "f.16",
+       "type": "fill",
+       "es": "El alumno coge ... lápiz.",
+       "answer": "El alumno coge el lápiz."
+      },
+      {
+       "id": "f.17",
+       "type": "fill",
+       "es": "El alumno coge ... bolígrafo.",
+       "answer": "El alumno coge el bolígrafo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Vertaal",
+   "intro": "Zeg het in het Spaans. Op de kaart zie je daarna het antwoord.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Groet de leraar en de lerares!",
+       "es": "¡Saluda al profesor y a la profesora!"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Wie groet jij?",
+       "es": "¿A quién saludas?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Ik groet de jonge vrouw.",
+       "es": "Saludo a la joven.",
+       "also": [
+        "Yo saludo a la joven."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Open alle ramen! (jullie)",
+       "es": "¡Abrid todas las ventanas!"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Wij openen alle ramen.",
+       "es": "Abrimos todas las ventanas.",
+       "also": [
+        "Nosotros abrimos todas las ventanas."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Heb jij het raam geopend?",
+       "es": "¿Has abierto la ventana?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Nee, ik heb het raam niet geopend.",
+       "es": "No, no he abierto la ventana."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Alle leerlingen gaan zitten.",
+       "es": "Todos los alumnos se sientan."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Pablo, ga zitten!",
+       "es": "Pablo, ¡siéntate!"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Kinderen, ga zitten!",
+       "es": "Niños, ¡sentaos!"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Spreek niet zacht!",
+       "es": "¡No hables bajo!",
+       "also": [
+        "¡No hables en voz baja!"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Hoe spreekt hij?",
+       "es": "¿Cómo habla?",
+       "also": [
+        "¿Cómo habla él?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Alle leerlingen spreken luid.",
+       "es": "Todos los alumnos hablan alto.",
+       "also": [
+        "Todos los alumnos hablan en voz alta."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Wie leest luid?",
+       "es": "¿Quién lee en voz alta?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "De leerlinge leest luid en duidelijk.",
+       "es": "La alumna lee en voz alta y claro."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Lees goed!",
+       "es": "¡Lee bien!"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Lees goed! (jullie)",
+       "es": "¡Leed bien!"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Luis schrijft goed, maar Ana schrijft slecht.",
+       "es": "Luis escribe bien, pero Ana escribe mal."
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Mevrouw García, zingt u alstublieft een lied!",
+       "es": "Señora García, ¡cante una canción, por favor!"
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Meneer de leraar, gaat u alstublieft zitten!",
+       "es": "Señor profesor, ¡siéntese, por favor!"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

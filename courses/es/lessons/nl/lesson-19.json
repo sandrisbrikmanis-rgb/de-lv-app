@@ -1,0 +1,875 @@
+{
+ "id": "lesson19",
+ "title": "Les 19",
+ "subtitle": "delante de, detrás de, debajo de, encima de, al lado de, entre",
+ "intro": "Negentiende les: delante de, detrás de, debajo de, encima de, al lado de en entre — waarheen? en waar?",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekst / Lezen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Adónde va la mujer?",
+       "lv": "Waar gaat de vrouw heen?"
+      },
+      {
+       "id": "d.2",
+       "es": "Se pone delante del espejo.",
+       "lv": "Zij gaat voor de spiegel staan."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Dónde está?",
+       "lv": "Waar staat zij?"
+      },
+      {
+       "id": "d.4",
+       "es": "Está delante del espejo.",
+       "lv": "Zij staat voor de spiegel."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Adónde lanza el niño la pelota?",
+       "lv": "Waar gooit het kind de bal heen?"
+      },
+      {
+       "id": "d.6",
+       "es": "Lanza la pelota detrás del armario.",
+       "lv": "Het gooit de bal achter de kast."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Dónde está la pelota?",
+       "lv": "Waar is de bal?"
+      },
+      {
+       "id": "d.8",
+       "es": "La pelota está detrás del armario.",
+       "lv": "De bal ligt achter de kast."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Dónde pone el niño el cubo?",
+       "lv": "Waar zet de jongen de emmer neer?"
+      },
+      {
+       "id": "d.10",
+       "es": "Pone el cubo debajo del banco.",
+       "lv": "Hij zet de emmer onder de bank."
+      },
+      {
+       "id": "d.11",
+       "es": "¿Dónde está el cubo?",
+       "lv": "Waar staat de emmer?"
+      },
+      {
+       "id": "d.12",
+       "es": "El cubo está debajo del banco.",
+       "lv": "De emmer staat onder de bank."
+      },
+      {
+       "id": "d.13",
+       "es": "¿Dónde cuelga el padre el cuadro?",
+       "lv": "Waar hangt de vader het schilderij op?"
+      },
+      {
+       "id": "d.14",
+       "es": "Cuelga el cuadro encima del piano.",
+       "lv": "Hij hangt het schilderij boven de piano."
+      },
+      {
+       "id": "d.15",
+       "es": "¿Dónde está el cuadro?",
+       "lv": "Waar hangt het schilderij?"
+      },
+      {
+       "id": "d.16",
+       "es": "El cuadro está encima del piano.",
+       "lv": "Het schilderij hangt boven de piano."
+      },
+      {
+       "id": "d.17",
+       "es": "¿Dónde se sienta el niño?",
+       "lv": "Waar gaat de jongen zitten?"
+      },
+      {
+       "id": "d.18",
+       "es": "Se sienta al lado del abuelo y de la abuela.",
+       "lv": "Hij gaat naast de grootvader en de grootmoeder zitten."
+      },
+      {
+       "id": "d.19",
+       "es": "¿Dónde está sentado?",
+       "lv": "Waar zit hij?"
+      },
+      {
+       "id": "d.20",
+       "es": "Está sentado al lado del abuelo y de la abuela.",
+       "lv": "Hij zit naast de grootvader en de grootmoeder."
+      },
+      {
+       "id": "d.21",
+       "es": "¿Dónde pone la granjera la silla?",
+       "lv": "Waar zet de boerin de stoel neer?"
+      },
+      {
+       "id": "d.22",
+       "es": "Pone la silla entre el piano y el espejo.",
+       "lv": "Zij zet de stoel tussen de piano en de spiegel."
+      },
+      {
+       "id": "d.23",
+       "es": "¿Dónde está la silla?",
+       "lv": "Waar staat de stoel?"
+      },
+      {
+       "id": "d.24",
+       "es": "La silla está entre el piano y el espejo.",
+       "lv": "De stoel staat tussen de piano en de spiegel."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Woordjes",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "delante de",
+       "lv": "vooraan, aan de voorkant",
+       "ipa": "déLANté dé"
+      },
+      {
+       "id": "v.2",
+       "es": "detrás de",
+       "lv": "achter",
+       "ipa": "déTRAS dé"
+      },
+      {
+       "id": "v.3",
+       "es": "debajo de",
+       "lv": "onder",
+       "ipa": "déBAcho dé"
+      },
+      {
+       "id": "v.4",
+       "es": "encima de",
+       "lv": "boven, op",
+       "ipa": "énTHIEma dé"
+      },
+      {
+       "id": "v.5",
+       "es": "al lado de",
+       "lv": "naast",
+       "ipa": "al LAdo dé"
+      },
+      {
+       "id": "v.6",
+       "es": "entre",
+       "lv": "tussen",
+       "ipa": "ENtré"
+      },
+      {
+       "id": "v.7",
+       "es": "lanzar",
+       "lv": "gooien",
+       "ipa": "lanTHAR"
+      },
+      {
+       "id": "v.8",
+       "es": "poner",
+       "lv": "neerzetten, plaatsen",
+       "ipa": "poNER"
+      },
+      {
+       "id": "v.9",
+       "es": "el espejo",
+       "lv": "de spiegel",
+       "ipa": "él ésPEcho"
+      },
+      {
+       "id": "v.10",
+       "es": "el armario",
+       "lv": "de kast",
+       "ipa": "él arMArjo"
+      },
+      {
+       "id": "v.11",
+       "es": "el cubo",
+       "lv": "de emmer",
+       "ipa": "él KOEbo"
+      },
+      {
+       "id": "v.12",
+       "es": "el banco",
+       "lv": "de bank",
+       "ipa": "él BANko"
+      },
+      {
+       "id": "v.13",
+       "es": "el cuadro",
+       "lv": "het schilderij",
+       "ipa": "él KWAdro"
+      },
+      {
+       "id": "v.14",
+       "es": "el piano",
+       "lv": "de piano",
+       "ipa": "él PJAno"
+      },
+      {
+       "id": "v.15",
+       "es": "el abuelo",
+       "lv": "de grootvader",
+       "ipa": "él aBWElo"
+      },
+      {
+       "id": "v.16",
+       "es": "la abuela",
+       "lv": "de grootmoeder",
+       "ipa": "la aBWEla"
+      },
+      {
+       "id": "v.17",
+       "es": "la silla",
+       "lv": "de stoel",
+       "ipa": "la SIEja"
+      },
+      {
+       "id": "v.18",
+       "es": "colgar",
+       "lv": "ophangen; hangen",
+       "ipa": "kolGHAR"
+      },
+      {
+       "id": "v.19",
+       "es": "la valla",
+       "lv": "het hek",
+       "ipa": "la BAja"
+      },
+      {
+       "id": "v.20",
+       "es": "el puente",
+       "lv": "de brug",
+       "ipa": "él PWENté"
+      },
+      {
+       "id": "v.21",
+       "es": "cruzar",
+       "lv": "oversteken, over … gaan",
+       "ipa": "kroeTHAR"
+      },
+      {
+       "id": "v.22",
+       "es": "plantar",
+       "lv": "planten",
+       "ipa": "planTAR"
+      },
+      {
+       "id": "v.23",
+       "es": "el arbusto",
+       "lv": "de struik",
+       "ipa": "él arBOESto"
+      },
+      {
+       "id": "v.24",
+       "es": "crecer",
+       "lv": "groeien",
+       "ipa": "kréTHER"
+      },
+      {
+       "id": "v.25",
+       "es": "el molino",
+       "lv": "de molen",
+       "ipa": "él moLIEno"
+      },
+      {
+       "id": "v.26",
+       "es": "el granero",
+       "lv": "de schuur",
+       "ipa": "él ghraNEro"
+      },
+      {
+       "id": "v.27",
+       "es": "el estanque",
+       "lv": "de vijver",
+       "ipa": "él ésTANké"
+      },
+      {
+       "id": "v.28",
+       "es": "el jardín",
+       "lv": "de tuin",
+       "ipa": "él charDIEN"
+      },
+      {
+       "id": "v.29",
+       "es": "el campo",
+       "lv": "het veld",
+       "ipa": "él KAMpo"
+      },
+      {
+       "id": "v.30",
+       "es": "el cenador",
+       "lv": "het prieel",
+       "ipa": "él théNAdor"
+      },
+      {
+       "id": "v.31",
+       "es": "la pared",
+       "lv": "de wand",
+       "ipa": "la paRED"
+      },
+      {
+       "id": "v.32",
+       "es": "el mapa",
+       "lv": "de kaart",
+       "ipa": "él MApa"
+      },
+      {
+       "id": "v.33",
+       "es": "el país",
+       "lv": "het land",
+       "ipa": "él paIES"
+      },
+      {
+       "id": "v.34",
+       "es": "la ciudad",
+       "lv": "de stad",
+       "ipa": "la thjoeDAD"
+      },
+      {
+       "id": "v.35",
+       "es": "la montaña",
+       "lv": "de berg",
+       "ipa": "la monTAnja"
+      },
+      {
+       "id": "v.36",
+       "es": "el lago",
+       "lv": "het meer",
+       "ipa": "él LAgho"
+      },
+      {
+       "id": "v.37",
+       "es": "el río",
+       "lv": "de rivier",
+       "ipa": "él RRIE-o"
+      },
+      {
+       "id": "v.38",
+       "es": "mostrar",
+       "lv": "tonen",
+       "ipa": "mosTRAR"
+      },
+      {
+       "id": "v.39",
+       "es": "nombrar",
+       "lv": "noemen",
+       "ipa": "nomBRAR"
+      },
+      {
+       "id": "v.40",
+       "es": "así",
+       "lv": "zo",
+       "ipa": "aSIE"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatica",
+   "groups": [
+    {
+     "title": "Voorzetsels",
+     "items": [
+      {
+       "id": "g1.1",
+       "es": "delante de",
+       "lv": "vooraan, aan de voorkant"
+      },
+      {
+       "id": "g1.2",
+       "es": "detrás de",
+       "lv": "achter"
+      },
+      {
+       "id": "g1.3",
+       "es": "debajo de",
+       "lv": "onder"
+      },
+      {
+       "id": "g1.4",
+       "es": "encima de",
+       "lv": "boven, op"
+      },
+      {
+       "id": "g1.5",
+       "es": "al lado de",
+       "lv": "naast"
+      },
+      {
+       "id": "g1.6",
+       "es": "entre",
+       "lv": "tussen"
+      },
+      {
+       "id": "g1.7",
+       "lv": "Alle voorzetsels behalve *entre* eindigen op *de*. *de* + *el* smelten samen tot één woord, *del*: *delante del espejo*, maar *delante de la mesa*."
+      }
+     ],
+     "id": "g-priev"
+    },
+    {
+     "title": "Waarheen? en waar? — hetzelfde voorzetsel",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Het Spaanse zelfstandig naamwoord verandert niet, en het voorzetsel is bij waarheen? en waar? hetzelfde. Of er beweging is, zie je aan het werkwoord: *pone* (zet neer), *se sienta* (gaat zitten) — waarheen?; *está* (is, staat, ligt), *está sentado* (zit) — waar?"
+      },
+      {
+       "id": "g2.2",
+       "es": "Pone el cubo debajo del banco.",
+       "lv": "Hij zet de emmer onder de bank."
+      },
+      {
+       "id": "g2.3",
+       "es": "El cubo está debajo del banco.",
+       "lv": "De emmer staat onder de bank."
+      },
+      {
+       "id": "g2.4",
+       "es": "Se sienta al lado del abuelo.",
+       "lv": "Hij gaat naast de grootvader zitten."
+      },
+      {
+       "id": "g2.5",
+       "es": "Está sentado al lado del abuelo.",
+       "lv": "Hij zit naast de grootvader."
+      }
+     ],
+     "id": "g-kurp"
+    },
+    {
+     "title": "Samenvatting: waarheen?",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "Va a la habitación.",
+       "lv": "Gaat naar de kamer."
+      },
+      {
+       "id": "g3.2",
+       "es": "Va al piano.",
+       "lv": "Gaat naar de piano."
+      },
+      {
+       "id": "g3.3",
+       "es": "Va al patio.",
+       "lv": "Gaat naar het erf."
+      },
+      {
+       "id": "g3.4",
+       "es": "Se pone delante de la pizarra.",
+       "lv": "Gaat voor het schoolbord staan."
+      },
+      {
+       "id": "g3.5",
+       "es": "Va detrás de la valla.",
+       "lv": "Gaat achter het hek."
+      },
+      {
+       "id": "g3.6",
+       "es": "Se pone debajo del árbol.",
+       "lv": "Gaat onder de boom staan."
+      },
+      {
+       "id": "g3.7",
+       "es": "Cruza el puente.",
+       "lv": "Gaat over de brug."
+      },
+      {
+       "id": "g3.8",
+       "es": "Se sienta al lado del cenador.",
+       "lv": "Gaat naast het prieel zitten."
+      },
+      {
+       "id": "g3.9",
+       "es": "Se sienta entre el hermano y la hermana.",
+       "lv": "Gaat tussen de broer en de zus zitten."
+      }
+     ],
+     "id": "g-kopkurp"
+    },
+    {
+     "title": "Samenvatting: waar?",
+     "items": [
+      {
+       "id": "g4.1",
+       "es": "Está en la habitación.",
+       "lv": "Is in de kamer."
+      },
+      {
+       "id": "g4.2",
+       "es": "Está junto al piano.",
+       "lv": "Is bij de piano."
+      },
+      {
+       "id": "g4.3",
+       "es": "Está en el patio.",
+       "lv": "Is op het erf."
+      },
+      {
+       "id": "g4.4",
+       "es": "Está delante de la pizarra.",
+       "lv": "Staat voor het schoolbord."
+      },
+      {
+       "id": "g4.5",
+       "es": "Está detrás de la valla.",
+       "lv": "Is achter het hek."
+      },
+      {
+       "id": "g4.6",
+       "es": "Está debajo del árbol.",
+       "lv": "Is onder de boom."
+      },
+      {
+       "id": "g4.7",
+       "es": "Está sobre el puente.",
+       "lv": "Is op de brug."
+      },
+      {
+       "id": "g4.8",
+       "es": "Está sentado al lado del cenador.",
+       "lv": "Zit naast het prieel."
+      },
+      {
+       "id": "g4.9",
+       "es": "Está sentado entre el hermano y la hermana.",
+       "lv": "Zit tussen de broer en de zus."
+      }
+     ],
+     "id": "g-kopkur"
+    },
+    {
+     "title": "*ir* / *entrar* / *acercarse*",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "*ir* — gaan (ergens heen); *entrar en* — binnengaan; *acercarse a* — naderen, naar … toe gaan; *salir de* — uit … gaan."
+      },
+      {
+       "id": "g5.2",
+       "es": "El alumno va a la escuela.",
+       "lv": "De leerling gaat naar school."
+      },
+      {
+       "id": "g5.3",
+       "es": "El profesor entra en el aula.",
+       "lv": "De leraar gaat de klas binnen."
+      },
+      {
+       "id": "g5.4",
+       "es": "Salimos de casa.",
+       "lv": "Wij gaan het huis uit."
+      },
+      {
+       "id": "g5.5",
+       "es": "El alumno se acerca a la pizarra.",
+       "lv": "De leerling gaat naar het schoolbord toe."
+      }
+     ],
+     "id": "g-entrar"
+    },
+    {
+     "title": "*el mapa*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*mapa* eindigt op -a, maar is mannelijk: *el mapa*, *los mapas*."
+      }
+     ],
+     "id": "g-mapa"
+    },
+    {
+     "title": "*mostrar*, *colgar* — o → ue",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "In de beklemtoonde lettergreep staat ue in plaats van o (zoals bij *poder*, *volver*)."
+      },
+      {
+       "id": "g7.1",
+       "es": "yo muestro",
+       "lv": "ik toon"
+      },
+      {
+       "id": "g7.2",
+       "es": "tú muestras",
+       "lv": "jij toont"
+      },
+      {
+       "id": "g7.3",
+       "es": "él / ella muestra",
+       "lv": "hij / zij toont"
+      },
+      {
+       "id": "g7.4",
+       "es": "nosotros mostramos",
+       "lv": "wij tonen"
+      },
+      {
+       "id": "g7.5",
+       "es": "vosotros mostráis",
+       "lv": "jullie tonen"
+      },
+      {
+       "id": "g7.6",
+       "es": "ellos / ellas muestran",
+       "lv": "zij tonen"
+      },
+      {
+       "id": "g7.7",
+       "es": "yo cuelgo, tú cuelgas, él cuelga",
+       "lv": "ik hang op, jij hangt op, hij hangt op"
+      }
+     ],
+     "id": "g-mostrar"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uitspraak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "In het woord *detrás* ligt de klemtoon op de laatste lettergreep: déTRAS."
+      },
+      {
+       "id": "i.2",
+       "lv": "De letter j spreek je uit als ch: *debajo* (déBAcho), *espejo* (ésPEcho)."
+      },
+      {
+       "id": "i.3",
+       "lv": "De letters ll spreek je uit als j: *silla* (SIEja), *valla* (BAja)."
+      },
+      {
+       "id": "i.4",
+       "lv": "ñ klinkt als nj: *montaña* (monTAnja)."
+      },
+      {
+       "id": "i.5",
+       "lv": "De letter r aan het begin van een woord spreek je uit als een lange rollende r: *río* (RRIE-o)."
+      },
+      {
+       "id": "i.6",
+       "lv": "De letter c vóór e en i spreek je in Spanje uit als th: *encima* (énTHIEma), *crecer* (kréTHER)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Oefening",
+   "intro": "Het voorzetsel is bij waarheen? en waar? hetzelfde. Onthoud: *a* + *el* = *al*, *de* + *el* = *del*.",
+   "groups": [
+    {
+     "title": "Waarheen? — vul *al*, *del* of *el* in",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "es": "Ana va ... jardín.",
+       "answer": "Ana va al jardín."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "es": "Ana va ... estanque.",
+       "answer": "Ana va al estanque."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "es": "Ana se pone delante ... molino.",
+       "answer": "Ana se pone delante del molino."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "es": "Ana va detrás ... granero.",
+       "answer": "Ana va detrás del granero."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "es": "Ana va ... campo.",
+       "answer": "Ana va al campo."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "es": "Ana cruza ... puente.",
+       "answer": "Ana cruza el puente."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "es": "Ana se sienta debajo ... árbol.",
+       "answer": "Ana se sienta debajo del árbol."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "es": "Ana se sienta entre el arbusto y ... cenador.",
+       "answer": "Ana se sienta entre el arbusto y el cenador."
+      }
+     ]
+    },
+    {
+     "title": "Waar? — vul *el*, *al* of *del* in",
+     "items": [
+      {
+       "id": "f.9",
+       "type": "fill",
+       "es": "Ana está a menudo en ... jardín.",
+       "answer": "Ana está a menudo en el jardín."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "es": "Ana está a menudo junto ... estanque.",
+       "answer": "Ana está a menudo junto al estanque."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "es": "Ana está a menudo delante ... molino.",
+       "answer": "Ana está a menudo delante del molino."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "es": "Ana está a menudo detrás ... granero.",
+       "answer": "Ana está a menudo detrás del granero."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "es": "Ana está a menudo en ... campo.",
+       "answer": "Ana está a menudo en el campo."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "es": "Ana está a menudo sobre ... puente.",
+       "answer": "Ana está a menudo sobre el puente."
+      },
+      {
+       "id": "f.15",
+       "type": "fill",
+       "es": "Ana está a menudo debajo ... árbol.",
+       "answer": "Ana está a menudo debajo del árbol."
+      },
+      {
+       "id": "f.16",
+       "type": "fill",
+       "es": "Ana está a menudo entre el arbusto y ... cenador.",
+       "answer": "Ana está a menudo entre el arbusto y el cenador."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Vertaal",
+   "intro": "Zeg het in het Spaans. Op de kaart zie je daarna het antwoord.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "De leraar komt de klas in.",
+       "es": "El profesor entra en el aula.",
+       "also": [
+        "El profesor viene al aula."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Hij heeft een kaart in de hand.",
+       "es": "Tiene un mapa en la mano."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Hij hangt de kaart aan de wand.",
+       "es": "Cuelga el mapa en la pared."
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Hij toont de leerlingen en de leerlinges veel landen, steden, bergen, meren en rivieren.",
+       "es": "Les muestra a los alumnos y a las alumnas muchos países, ciudades, montañas, lagos y ríos.",
+       "also": [
+        "Muestra a los alumnos y a las alumnas muchos países, ciudades, montañas, lagos y ríos."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Dan roept de leraar een leerling op.",
+       "es": "Luego el profesor llama a un alumno.",
+       "also": [
+        "Después el profesor llama a un alumno."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "De leerling stapt naar de kaart.",
+       "es": "El alumno se acerca al mapa."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Hij blijft voor de kaart staan.",
+       "es": "Se queda de pie delante del mapa."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Hij noemt en toont de leraar de steden, de bergen en de rivieren.",
+       "es": "Nombra y le muestra al profesor las ciudades, las montañas y los ríos.",
+       "also": [
+        "Nombra y muestra al profesor las ciudades, las montañas y los ríos."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Zo werkt de leraar in de klas.",
+       "es": "Así trabaja el profesor en el aula."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

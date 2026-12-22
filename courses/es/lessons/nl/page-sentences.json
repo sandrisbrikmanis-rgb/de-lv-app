@@ -1,0 +1,247 @@
+{
+ "id": "pageSentences",
+ "title": "De zinsbouw",
+ "subtitle": "¿ ? ¡ !, de vraag, no",
+ "intro": "Een Spaanse vraag herken je aan de vraagtekens en de intonatie. Het werkwoord staat vaak vooraan, maar de woordvolgorde kan ook hetzelfde blijven als in een mededeling.",
+ "sections": [
+  {
+   "key": "zimes",
+   "title": "De tekens ¿ ? en ¡ !",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "z.1",
+       "lv": "In het Spaans schrijf je het vraagteken en het uitroepteken ook aan het begin van de zin — ondersteboven: *¿Vienes?* *¡Ven!*"
+      },
+      {
+       "id": "z.2",
+       "es": "¿Vienes?",
+       "lv": "Kom jij?"
+      },
+      {
+       "id": "z.3",
+       "es": "¡Canta!",
+       "lv": "Zing!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautajums",
+   "title": "De vraag",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "j.0",
+       "lv": "In een vraag kan de woordvolgorde hetzelfde blijven of komt het werkwoord vooraan. Een extra vraagwoordje is in het Spaans niet nodig."
+      },
+      {
+       "id": "j.1",
+       "es": "Tú vienes.",
+       "lv": "Jij komt."
+      },
+      {
+       "id": "j.2",
+       "es": "¿Vienes tú?",
+       "lv": "Kom jij?"
+      },
+      {
+       "id": "j.3",
+       "es": "¿Tú vienes?",
+       "lv": "Kom jij?"
+      },
+      {
+       "id": "j.4",
+       "es": "Él canta.",
+       "lv": "Hij zingt."
+      },
+      {
+       "id": "j.5",
+       "es": "¿Canta él?",
+       "lv": "Zingt hij?"
+      },
+      {
+       "id": "j.6",
+       "es": "¿Estás de pie? Sí, estoy de pie.",
+       "lv": "Sta jij? Ja, ik sta."
+      },
+      {
+       "id": "j.7",
+       "es": "¿Vais vosotros? Sí, vamos.",
+       "lv": "Gaan jullie? Ja, wij gaan."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izlaiz",
+   "title": "Het voornaamwoord laat je vaak weg",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.0",
+       "lv": "De uitgang van het werkwoord laat al zien wie iets doet. Daarom laat je *yo*, *tú*, *él* … vaak weg. Je gebruikt ze als je iets wilt benadrukken of duidelijker wilt zeggen."
+      },
+      {
+       "id": "i.1",
+       "es": "Canto.",
+       "lv": "Ik zing."
+      },
+      {
+       "id": "i.2",
+       "es": "¿Vienes?",
+       "lv": "Kom jij?"
+      },
+      {
+       "id": "i.3",
+       "es": "Él canta, pero ella trabaja.",
+       "lv": "Hij zingt, maar zij werkt."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautvardi",
+   "title": "Vragen met een vraagwoord",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "q.0",
+       "lv": "Begint een vraag met een vraagwoord (*¿qué?*, *¿quién?* …), dan staat het werkwoord direct daarachter. Het vraagwoord heeft altijd een accentteken."
+      },
+      {
+       "id": "q.1",
+       "es": "¿Qué haces?",
+       "lv": "Wat doe jij?"
+      },
+      {
+       "id": "q.2",
+       "es": "¿Qué hace él?",
+       "lv": "Wat doet hij?"
+      },
+      {
+       "id": "q.3",
+       "es": "¿Qué hace ella?",
+       "lv": "Wat doet zij?"
+      },
+      {
+       "id": "q.4",
+       "es": "¿Qué hacen ellos?",
+       "lv": "Wat doen zij?"
+      },
+      {
+       "id": "q.5",
+       "es": "¿Quién canta?",
+       "lv": "Wie zingt?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "noliegums",
+   "title": "Ontkenning met *no*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.0",
+       "lv": "*no* staat vóór het werkwoord (Duits *nicht* en Nederlands niet staan erachter)."
+      },
+      {
+       "id": "n.1",
+       "es": "No juego.",
+       "lv": "Ik speel niet."
+      },
+      {
+       "id": "n.2",
+       "es": "Pablo no pregunta.",
+       "lv": "Pablo vraagt niet."
+      },
+      {
+       "id": "n.3",
+       "es": "No viene.",
+       "lv": "Hij komt niet."
+      },
+      {
+       "id": "n.4",
+       "es": "No cantan.",
+       "lv": "Zij zingen niet."
+      },
+      {
+       "id": "n.5",
+       "lv": "In een antwoord zijn ‘nee’ en ‘niet’ allebei *no*. Daarom staat er vaak twee keer *no*: *¿Juegas? No, no juego.* — Speel jij? Nee, ik speel niet."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Zinnen uit les 2",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "es": "¿Juegas? No, no juego, trabajo.",
+       "lv": "Speel jij? Nee, ik speel niet, ik werk."
+      },
+      {
+       "id": "t.2",
+       "es": "Pablo no pregunta, trabaja.",
+       "lv": "Pablo vraagt niet, hij werkt."
+      },
+      {
+       "id": "t.3",
+       "es": "¿Trabajas? No, no trabajo, canto.",
+       "lv": "Werk jij? Nee, ik werk niet, ik zing."
+      },
+      {
+       "id": "t.4",
+       "es": "¿Qué hace Pablo? Juega.",
+       "lv": "Wat doet Pablo? Hij speelt."
+      },
+      {
+       "id": "t.5",
+       "es": "¿Qué hace María? Canta.",
+       "lv": "Wat doet María? Zij zingt."
+      },
+      {
+       "id": "t.6",
+       "es": "Pablo juega, pero María canta.",
+       "lv": "Pablo speelt, maar María zingt."
+      },
+      {
+       "id": "t.7",
+       "es": "¿Cantáis? No, no cantamos, trabajamos.",
+       "lv": "Zingen jullie? Nee, wij zingen niet, wij werken."
+      },
+      {
+       "id": "t.8",
+       "es": "¿Qué hacen Pablo y María? Preguntan. No responden.",
+       "lv": "Wat doen Pablo en María? Zij vragen. Zij antwoorden niet."
+      },
+      {
+       "id": "t.9",
+       "es": "¿Quién trabaja? Nosotros trabajamos. Hacemos cuentas y dibujamos.",
+       "lv": "Wie werkt? Wij werken. Wij rekenen en tekenen."
+      },
+      {
+       "id": "t.10",
+       "es": "Vienen, preguntan, responden, trabajan, juegan, cantan, van.",
+       "lv": "Zij komen, vragen, antwoorden, werken, spelen, zingen en gaan."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
