@@ -1,0 +1,794 @@
+{
+ "id": "lesson21",
+ "title": "Lektioun 21",
+ "subtitle": "¿de dónde? / ¿adónde? / ¿dónde?, de / desde / con",
+ "intro": "Eenanzwanzegst Lektioun: ¿de dónde? (vu wou?), ¿adónde? an ¿dónde?, d’Präpositiounen de, desde a con.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Text / Liesen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Los leñadores trabajan en el granero.",
+       "lv": "D’Holzfäller schaffen an der Schäier."
+      },
+      {
+       "id": "d.2",
+       "es": "Sierran y parten leña.",
+       "lv": "Si seeën a spalen Holz."
+      },
+      {
+       "id": "d.3",
+       "es": "Tienen sierras y hachas.",
+       "lv": "Si hu Seeën an Aaxten."
+      },
+      {
+       "id": "d.4",
+       "es": "Dos hombres sierran con una sierra; un hombre parte la leña con un hacha.",
+       "lv": "Zwee Männer seeë mat enger Seeg; ee Mann hackt d’Brennholz mat enger Aaxt."
+      },
+      {
+       "id": "d.5",
+       "es": "El padre está en el campo.",
+       "lv": "De Papp ass um Feld."
+      },
+      {
+       "id": "d.6",
+       "es": "Viene del campo.",
+       "lv": "Hie kënnt vum Feld."
+      },
+      {
+       "id": "d.7",
+       "es": "Tiene un hacha en la mano.",
+       "lv": "Hien huet eng Aaxt an der Hand."
+      },
+      {
+       "id": "d.8",
+       "es": "Quiere ir al granero.",
+       "lv": "Hie wëll an d’Schäier goen."
+      },
+      {
+       "id": "d.9",
+       "es": "Quiere ayudar a los leñadores.",
+       "lv": "Hie wëll den Holzfäller hëllefen."
+      },
+      {
+       "id": "d.10",
+       "es": "Un hombre baja de la montaña.",
+       "lv": "E Mann klëmmt vum Bierg erof."
+      },
+      {
+       "id": "d.11",
+       "es": "Cruza el puente y llega al patio.",
+       "lv": "Hie geet iwwer d’Bréck a kënnt an den Haff."
+      },
+      {
+       "id": "d.12",
+       "es": "Quiere hablar con el padre.",
+       "lv": "Hie wëll mam Papp schwätzen."
+      },
+      {
+       "id": "d.13",
+       "es": "La madre sale de casa.",
+       "lv": "D’Mamm kënnt aus dem Haus."
+      },
+      {
+       "id": "d.14",
+       "es": "Va al patio y llama al padre.",
+       "lv": "Si geet an den Haff a rifft de Papp."
+      },
+      {
+       "id": "d.15",
+       "es": "El padre sale del granero.",
+       "lv": "De Papp kënnt aus der Schäier."
+      },
+      {
+       "id": "d.16",
+       "es": "Saluda al hombre y entra con él en la habitación.",
+       "lv": "Hie gréisst de Mann a geet mat him an d’Zëmmer."
+      },
+      {
+       "id": "d.17",
+       "es": "La granjera sale de la cocina.",
+       "lv": "D’Bäierin kënnt aus der Kichen."
+      },
+      {
+       "id": "d.18",
+       "es": "Tiene que ir a buscar leche.",
+       "lv": "Si muss Mëllech siche goen."
+      },
+      {
+       "id": "d.19",
+       "es": "Corre al sótano.",
+       "lv": "Si leeft an de Keller."
+      },
+      {
+       "id": "d.20",
+       "es": "Coge la leche.",
+       "lv": "Si hëlt d’Mëllech."
+      },
+      {
+       "id": "d.21",
+       "es": "Sube del sótano con un cubo.",
+       "lv": "Si klëmmt mat engem Eemer aus dem Keller erop."
+      },
+      {
+       "id": "d.22",
+       "es": "Vuelve a la cocina.",
+       "lv": "Si geet zeréck an d’Kichen."
+      },
+      {
+       "id": "d.23",
+       "es": "Trabaja con aplicación en la cocina.",
+       "lv": "Si schafft fläisseg an der Kichen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Wierder",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "el leñador",
+       "lv": "den Holzfäller",
+       "ipa": "él lénjaDOR"
+      },
+      {
+       "id": "v.2",
+       "es": "serrar",
+       "lv": "seeën",
+       "ipa": "sséRRAR"
+      },
+      {
+       "id": "v.3",
+       "es": "partir leña",
+       "lv": "Holz spalen",
+       "ipa": "parTIR LÉnja"
+      },
+      {
+       "id": "v.4",
+       "es": "el hacha",
+       "lv": "d’Aaxt",
+       "ipa": "él Atscha"
+      },
+      {
+       "id": "v.5",
+       "es": "de",
+       "lv": "no",
+       "ipa": "dé"
+      },
+      {
+       "id": "v.6",
+       "es": "desde",
+       "lv": "vun (vun enger Plaz aus)",
+       "ipa": "DÉSdé"
+      },
+      {
+       "id": "v.7",
+       "es": "con",
+       "lv": "mat",
+       "ipa": "kon"
+      },
+      {
+       "id": "v.8",
+       "es": "ayudar",
+       "lv": "hëllefen",
+       "ipa": "ajuDAR"
+      },
+      {
+       "id": "v.9",
+       "es": "salir de",
+       "lv": "erausgoen, erauskommen",
+       "ipa": "ssaLIR dé"
+      },
+      {
+       "id": "v.10",
+       "es": "yo salgo",
+       "lv": "ech ginn eraus",
+       "ipa": "jo SSALgo"
+      },
+      {
+       "id": "v.11",
+       "es": "tú sales",
+       "lv": "du gees eraus",
+       "ipa": "tu SSAlés"
+      },
+      {
+       "id": "v.12",
+       "es": "él sale",
+       "lv": "hie geet eraus",
+       "ipa": "él SSAlé"
+      },
+      {
+       "id": "v.13",
+       "es": "bajar de",
+       "lv": "erofklamme vun",
+       "ipa": "baCHAR dé"
+      },
+      {
+       "id": "v.14",
+       "es": "llamar",
+       "lv": "ruffen",
+       "ipa": "jaMAR"
+      },
+      {
+       "id": "v.15",
+       "es": "ir a buscar",
+       "lv": "siche goen, bréngen",
+       "ipa": "ir a busKAR"
+      },
+      {
+       "id": "v.16",
+       "es": "correr",
+       "lv": "lafen, sech presséieren",
+       "ipa": "koRRÉR"
+      },
+      {
+       "id": "v.17",
+       "es": "volver",
+       "lv": "zeréckkommen, zeréckgoen",
+       "ipa": "bolBÉR"
+      },
+      {
+       "id": "v.18",
+       "es": "encontrar",
+       "lv": "fannen",
+       "ipa": "énkonTRAR"
+      },
+      {
+       "id": "v.19",
+       "es": "ver",
+       "lv": "gesinn",
+       "ipa": "bér"
+      },
+      {
+       "id": "v.20",
+       "es": "tú ves",
+       "lv": "du gesäis",
+       "ipa": "tu bés"
+      },
+      {
+       "id": "v.21",
+       "es": "él ve",
+       "lv": "hie gesäit",
+       "ipa": "él bé"
+      },
+      {
+       "id": "v.22",
+       "es": "con aplicación",
+       "lv": "fläisseg",
+       "ipa": "kon aplikaTHJON"
+      },
+      {
+       "id": "v.23",
+       "es": "el granero",
+       "lv": "d’Schäier",
+       "ipa": "él graNÉro"
+      },
+      {
+       "id": "v.24",
+       "es": "el campo",
+       "lv": "d’Feld",
+       "ipa": "él KAMpo"
+      },
+      {
+       "id": "v.25",
+       "es": "la montaña",
+       "lv": "de Bierg",
+       "ipa": "la monTAnja"
+      },
+      {
+       "id": "v.26",
+       "es": "el puente",
+       "lv": "d’Bréck",
+       "ipa": "él PUÉNté"
+      },
+      {
+       "id": "v.27",
+       "es": "el patio",
+       "lv": "den Haff",
+       "ipa": "él PAtjo"
+      },
+      {
+       "id": "v.28",
+       "es": "el sótano",
+       "lv": "de Keller",
+       "ipa": "él SSOtano"
+      },
+      {
+       "id": "v.29",
+       "es": "la cocina",
+       "lv": "d’Kichen",
+       "ipa": "la koTHIna"
+      },
+      {
+       "id": "v.30",
+       "es": "la leche",
+       "lv": "d’Mëllech",
+       "ipa": "la LÉtsché"
+      },
+      {
+       "id": "v.31",
+       "es": "el cubo",
+       "lv": "den Eemer",
+       "ipa": "él KUbo"
+      },
+      {
+       "id": "v.32",
+       "es": "la sierra",
+       "lv": "d’Seeg",
+       "ipa": "la SSJÉrra"
+      },
+      {
+       "id": "v.33",
+       "es": "llegar",
+       "lv": "ukommen",
+       "ipa": "jéGAR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammaire",
+   "groups": [
+    {
+     "title": "*de*, *desde*, *con*",
+     "items": [
+      {
+       "id": "g1.1",
+       "es": "de",
+       "lv": "vun, aus"
+      },
+      {
+       "id": "g1.2",
+       "es": "desde",
+       "lv": "vun (vun enger Plaz aus), zënter"
+      },
+      {
+       "id": "g1.3",
+       "es": "con",
+       "lv": "mat"
+      },
+      {
+       "id": "g1.4",
+       "es": "con el hombre",
+       "lv": "mam Mann"
+      },
+      {
+       "id": "g1.5",
+       "es": "del campo",
+       "lv": "vum Feld"
+      },
+      {
+       "id": "g1.6",
+       "es": "de la cocina",
+       "lv": "aus der Kichen"
+      },
+      {
+       "id": "g1.7",
+       "lv": "D’Substantiv ännert sech no der Präpositioun net. *de* + *el* = *del* (Lektioun 19 an 20)."
+      }
+     ],
+     "id": "g-de"
+    },
+    {
+     "title": "Vu wou? — *¿de dónde?*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Am Däitschen (aus a von) an am Lëtzebuergeschen (aus a vun) ginn et zwee Wierder, am Spuenesche geet eent duer — *de*. Wéi d’Beweegung geschitt, weist d’Verb: *salir de* — erausgoen aus, *sacar de* — eraushuelen aus, *bajar de* — erofklamme vun, *quitar de* — erofhuele vun."
+      },
+      {
+       "id": "g2.2",
+       "es": "La granjera está en la cocina.",
+       "lv": "D’Bäierin ass an der Kichen."
+      },
+      {
+       "id": "g2.3",
+       "es": "¿De dónde sale?",
+       "lv": "Vu wou kënnt si?"
+      },
+      {
+       "id": "g2.4",
+       "es": "Sale de la cocina.",
+       "lv": "Si kënnt aus der Kichen."
+      },
+      {
+       "id": "g2.5",
+       "es": "El libro está en el armario.",
+       "lv": "D’Buch ass am Schaf."
+      },
+      {
+       "id": "g2.6",
+       "es": "Saco el libro del armario.",
+       "lv": "Ech huelen d’Buch aus dem Schaf."
+      },
+      {
+       "id": "g2.7",
+       "es": "El niño está en el tejado.",
+       "lv": "De Jong ass um Daach."
+      },
+      {
+       "id": "g2.8",
+       "es": "Baja del tejado.",
+       "lv": "Hie klëmmt vum Daach erof."
+      },
+      {
+       "id": "g2.9",
+       "es": "Quito el libro del armario.",
+       "lv": "Ech huelen d’Buch vum Schaf."
+      }
+     ],
+     "id": "g-dedonde"
+    },
+    {
+     "title": "*¿de dónde?* / *¿adónde?* / *¿dónde?*",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "¿De dónde viene? — Viene del campo.",
+       "lv": "Vu wou kënnt hien? — Vum Feld."
+      },
+      {
+       "id": "g3.2",
+       "es": "¿Adónde va? — Va al granero.",
+       "lv": "Wouhi geet hien? — An d’Schäier."
+      },
+      {
+       "id": "g3.3",
+       "es": "¿Dónde trabaja? — Trabaja en el granero.",
+       "lv": "Wou schafft hien? — An der Schäier."
+      }
+     ],
+     "id": "g-trisj"
+    },
+    {
+     "title": "Vun enger Persoun — *de casa de*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Wann ee vun enger Persoun kënnt (vu bei hir doheem), seet een am Spueneschen *de casa de*: *Venimos de casa del amigo.* — Mir komme vum Frënd."
+      }
+     ],
+     "id": "g-casade"
+    },
+    {
+     "title": "Material",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "D’Material, aus deem eppes ass, nennt ee mat *de* (Lektioun 20)."
+      },
+      {
+       "id": "g5.2",
+       "es": "Las puertas son de madera.",
+       "lv": "D’Diere sinn aus Holz."
+      },
+      {
+       "id": "g5.3",
+       "es": "Las ventanas son de vidrio.",
+       "lv": "D’Fënstere sinn aus Glas."
+      },
+      {
+       "id": "g5.4",
+       "es": "Las almohadas son de plumas.",
+       "lv": "D’Kësse sinn aus Fiederen."
+      },
+      {
+       "id": "g5.5",
+       "es": "Con la lana se hace ropa.",
+       "lv": "Aus Woll mécht ee Kleeder."
+      }
+     ],
+     "id": "g-mat"
+    },
+    {
+     "title": "*volver* a *volver a*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*volver* heescht „zeréckkommen, zeréckgoen“. *volver a* + Grondform vum Verb heescht „eppes erëm maachen“ (Lektioun 17)."
+      },
+      {
+       "id": "g6.2",
+       "es": "Vuelve a la cocina.",
+       "lv": "Si geet zeréck an d’Kichen."
+      },
+      {
+       "id": "g6.3",
+       "es": "Vuelve a trabajar.",
+       "lv": "Si schafft erëm."
+      }
+     ],
+     "id": "g-volver"
+    },
+    {
+     "title": "*salir* — erausgoen",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Bei *salir* heescht d’Form fir „ech“ *salgo*, déi aner Forme si normal (wéi bei *vivir*)."
+      },
+      {
+       "id": "g7.1",
+       "es": "yo salgo",
+       "lv": "ech ginn eraus"
+      },
+      {
+       "id": "g7.2",
+       "es": "tú sales",
+       "lv": "du gees eraus"
+      },
+      {
+       "id": "g7.3",
+       "es": "él / ella sale",
+       "lv": "hien / si geet eraus"
+      },
+      {
+       "id": "g7.4",
+       "es": "nosotros salimos",
+       "lv": "mir ginn eraus"
+      },
+      {
+       "id": "g7.5",
+       "es": "vosotros salís",
+       "lv": "dir gitt eraus"
+      },
+      {
+       "id": "g7.6",
+       "es": "ellos / ellas salen",
+       "lv": "si ginn eraus"
+      }
+     ],
+     "id": "g-salir"
+    },
+    {
+     "title": "*el hacha*, *un hacha*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "*hacha* ass e weiblecht Wuert, awer wéi bei *el agua* seet een am Singular *el hacha*, *un hacha*. Am Plural heescht et *las hachas*."
+      }
+     ],
+     "id": "g-hacha"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Aussprooch",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "De Buschtaf h gëtt net ausgeschwat, awer ch kléngt wéi tsch: *hacha* (Atscha)."
+      },
+      {
+       "id": "i.2",
+       "lv": "ñ kléngt wéi nj: *leñador* (lénjaDOR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "D’Buschtawen ll ginn ausgeschwat wéi j: *llegar* (jéGAR), *llamar* (jaMAR)."
+      },
+      {
+       "id": "i.4",
+       "lv": "D’Buschtawen rr gi mat e puer Zongeschléi gerullt: *serrar* (sséRRAR), *correr* (koRRÉR)."
+      },
+      {
+       "id": "i.5",
+       "lv": "De Buschtaf j gëtt ausgeschwat wéi ch a „Buch“: *bajar* (baCHAR)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Exercice",
+   "intro": "Äntwer no dem Liestext.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "¿De dónde viene el padre? → El padre viene del campo.",
+       "lv": "Fro → Äntwert"
+      },
+      {
+       "id": "u.2",
+       "es": "¿Adónde quiere ir? → Quiere ir al granero.",
+       "lv": "Fro → Äntwert"
+      },
+      {
+       "id": "u.3",
+       "es": "¿Dónde habla con los leñadores? → Habla con los leñadores en el granero.",
+       "lv": "Fro → Äntwert"
+      },
+      {
+       "id": "u.4",
+       "es": "¿De dónde baja el hombre? → El hombre baja de la montaña.",
+       "lv": "Fro → Äntwert"
+      },
+      {
+       "id": "u.5",
+       "es": "¿Adónde llega? → Llega al patio.",
+       "lv": "Fro → Äntwert"
+      },
+      {
+       "id": "u.6",
+       "es": "¿Dónde encuentra al padre? → Encuentra al padre en el patio.",
+       "lv": "Fro → Äntwert"
+      },
+      {
+       "id": "u.7",
+       "es": "¿De dónde sale la madre? → La madre sale de casa.",
+       "lv": "Fro → Äntwert"
+      },
+      {
+       "id": "u.8",
+       "es": "¿Adónde va? → Va al patio.",
+       "lv": "Fro → Äntwert"
+      },
+      {
+       "id": "u.9",
+       "es": "¿Dónde ve al hombre? → Ve al hombre en el patio.",
+       "lv": "Fro → Äntwert"
+      },
+      {
+       "id": "u.10",
+       "es": "¿De dónde sale la granjera? → La granjera sale de la cocina.",
+       "lv": "Fro → Äntwert"
+      },
+      {
+       "id": "u.11",
+       "es": "¿Adónde corre? → Corre al sótano.",
+       "lv": "Fro → Äntwert"
+      },
+      {
+       "id": "u.12",
+       "es": "¿Dónde hay un cubo con leche? → Hay un cubo con leche en el sótano.",
+       "lv": "Fro → Äntwert"
+      },
+      {
+       "id": "u.13",
+       "es": "¿De dónde sube? → Sube del sótano.",
+       "lv": "Fro → Äntwert"
+      },
+      {
+       "id": "u.14",
+       "es": "¿Adónde vuelve? → Vuelve a la cocina.",
+       "lv": "Fro → Äntwert"
+      },
+      {
+       "id": "u.15",
+       "es": "¿Dónde trabaja con aplicación? → Trabaja con aplicación en la cocina.",
+       "lv": "Fro → Äntwert"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Iwwersetz",
+   "intro": "So et op Spuenesch. Duerno gesäis du d’Äntwert op der Kaart.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "All d’Hefter sinn an der Mapp.",
+       "es": "Todos los cuadernos están en la mochila."
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ech huelen d’Hefter aus der Mapp.",
+       "es": "Saco los cuadernos de la mochila."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Ech huelen d’Auer aus der Posch.",
+       "es": "Saco el reloj del bolsillo."
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "En Eemer mat Mëllech steet am Keller.",
+       "es": "Hay un cubo con leche en el sótano.",
+       "also": [
+        "El cubo con leche está en el sótano."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Ech droen den Eemer aus dem Keller.",
+       "es": "Saco el cubo del sótano.",
+       "also": [
+        "Subo el cubo del sótano."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Ech huelen d’Mutz vum Kapp.",
+       "es": "Me quito el gorro de la cabeza.",
+       "also": [
+        "Me quito el gorro."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "D’Bild hänkt un der Mauer.",
+       "es": "El cuadro está en la pared.",
+       "also": [
+        "El cuadro cuelga de la pared."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "De Papp hëlt d’Bild vun der Mauer.",
+       "es": "El padre quita el cuadro de la pared."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "D’Noute leien um Piano.",
+       "es": "Las partituras están sobre el piano.",
+       "also": [
+        "Las partituras están en el piano."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ech huelen d’Noute vum Piano.",
+       "es": "Quito las partituras del piano."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Mir komme vum Frënd.",
+       "es": "Venimos de casa del amigo."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Mir komme vun der Frëndin.",
+       "es": "Venimos de casa de la amiga."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Mir komme vum Léierer.",
+       "es": "Venimos de casa del profesor."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "All komme vum Frënd, vun der Frëndin a vum Léierer.",
+       "es": "Todos vienen de casa del amigo, de la amiga y del profesor."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,247 @@
+{
+ "id": "pageSentences",
+ "title": "De Sazbau",
+ "subtitle": "¿ ? ¡ !, Fro, no",
+ "intro": "Eng spuenesch Fro erkennt een un de Froezeechen an un der Sazmelodie. D’Verb steet dacks vir, awer d’Wuertstellung kann och déi selwecht si wéi am Aussoesaz.",
+ "sections": [
+  {
+   "key": "zimes",
+   "title": "D’Zeechen ¿ ? an ¡ !",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "z.1",
+       "lv": "Am Spuenesche schreift een d’Froezeechen an den Ausruffzeechen och um Ufank vum Saz — ëmgedréint: *¿Vienes?* *¡Ven!*"
+      },
+      {
+       "id": "z.2",
+       "es": "¿Vienes?",
+       "lv": "Kënns du?"
+      },
+      {
+       "id": "z.3",
+       "es": "¡Canta!",
+       "lv": "Sang!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautajums",
+   "title": "D’Fro",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "j.0",
+       "lv": "An der Fro kann d’Wuertstellung gläich bleiwen, oder d’Verb geet no vir. En zousätzlecht Froewuert brauch een net."
+      },
+      {
+       "id": "j.1",
+       "es": "Tú vienes.",
+       "lv": "Du kënns."
+      },
+      {
+       "id": "j.2",
+       "es": "¿Vienes tú?",
+       "lv": "Kënns du?"
+      },
+      {
+       "id": "j.3",
+       "es": "¿Tú vienes?",
+       "lv": "Kënns du?"
+      },
+      {
+       "id": "j.4",
+       "es": "Él canta.",
+       "lv": "Hie séngt."
+      },
+      {
+       "id": "j.5",
+       "es": "¿Canta él?",
+       "lv": "Séngt hien?"
+      },
+      {
+       "id": "j.6",
+       "es": "¿Estás de pie? Sí, estoy de pie.",
+       "lv": "Stees du? Jo, ech stinn."
+      },
+      {
+       "id": "j.7",
+       "es": "¿Vais vosotros? Sí, vamos.",
+       "lv": "Gitt dir? Jo, mir ginn."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izlaiz",
+   "title": "De Pronome léisst een dacks ewech",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.0",
+       "lv": "D’Endung vum Verb weist schonn, wien eppes mécht, dofir léisst een *yo*, *tú*, *él* … dacks ewech. Et benotzt ee se, wann een eppes betounen oder méi däitlech soe wëll."
+      },
+      {
+       "id": "i.1",
+       "es": "Canto.",
+       "lv": "Ech sangen."
+      },
+      {
+       "id": "i.2",
+       "es": "¿Vienes?",
+       "lv": "Kënns du?"
+      },
+      {
+       "id": "i.3",
+       "es": "Él canta, pero ella trabaja.",
+       "lv": "Hie séngt, awer si schafft."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautvardi",
+   "title": "Froe mat engem Froewuert",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "q.0",
+       "lv": "Wann eng Fro mat engem Froewuert ufänkt (*¿qué?*, *¿quién?* …), steet d’Verb direkt duerno. D’Froewuert huet ëmmer en Accent."
+      },
+      {
+       "id": "q.1",
+       "es": "¿Qué haces?",
+       "lv": "Wat méchs du?"
+      },
+      {
+       "id": "q.2",
+       "es": "¿Qué hace él?",
+       "lv": "Wat mécht hien?"
+      },
+      {
+       "id": "q.3",
+       "es": "¿Qué hace ella?",
+       "lv": "Wat mécht si?"
+      },
+      {
+       "id": "q.4",
+       "es": "¿Qué hacen ellos?",
+       "lv": "Wat maache si?"
+      },
+      {
+       "id": "q.5",
+       "es": "¿Quién canta?",
+       "lv": "Wie séngt?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "noliegums",
+   "title": "Negatioun mat *no*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.0",
+       "lv": "*no* steet virum Verb (am Däitsche steet *nicht* hannert dem konjugéierte Verb)."
+      },
+      {
+       "id": "n.1",
+       "es": "No juego.",
+       "lv": "Ech spillen net."
+      },
+      {
+       "id": "n.2",
+       "es": "Pablo no pregunta.",
+       "lv": "De Pablo freet net."
+      },
+      {
+       "id": "n.3",
+       "es": "No viene.",
+       "lv": "Hie kënnt net."
+      },
+      {
+       "id": "n.4",
+       "es": "No cantan.",
+       "lv": "Si sangen net."
+      },
+      {
+       "id": "n.5",
+       "lv": "An enger Äntwert heeschen „nee“ an „net“ allebéid *no*, dofir steet dacks zweemol *no*: *¿Juegas? No, no juego.* — Spills du? Nee, ech spillen net."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Sätz aus der 2. Lektioun",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "es": "¿Juegas? No, no juego, trabajo.",
+       "lv": "Spills du? Nee, ech spillen net, ech schaffen."
+      },
+      {
+       "id": "t.2",
+       "es": "Pablo no pregunta, trabaja.",
+       "lv": "De Pablo freet net, hie schafft."
+      },
+      {
+       "id": "t.3",
+       "es": "¿Trabajas? No, no trabajo, canto.",
+       "lv": "Schaffs du? Nee, ech schaffen net, ech sangen."
+      },
+      {
+       "id": "t.4",
+       "es": "¿Qué hace Pablo? Juega.",
+       "lv": "Wat mécht de Pablo? Hie spillt."
+      },
+      {
+       "id": "t.5",
+       "es": "¿Qué hace María? Canta.",
+       "lv": "Wat mécht d’María? Hatt séngt."
+      },
+      {
+       "id": "t.6",
+       "es": "Pablo juega, pero María canta.",
+       "lv": "De Pablo spillt, awer d’María séngt."
+      },
+      {
+       "id": "t.7",
+       "es": "¿Cantáis? No, no cantamos, trabajamos.",
+       "lv": "Sangt dir? Nee, mir sangen net, mir schaffen."
+      },
+      {
+       "id": "t.8",
+       "es": "¿Qué hacen Pablo y María? Preguntan. No responden.",
+       "lv": "Wat maachen de Pablo an d’María? Si froen. Si äntweren net."
+      },
+      {
+       "id": "t.9",
+       "es": "¿Quién trabaja? Nosotros trabajamos. Hacemos cuentas y dibujamos.",
+       "lv": "Wie schafft? Mir schaffen. Mir rechnen an zeechnen."
+      },
+      {
+       "id": "t.10",
+       "es": "Vienen, preguntan, responden, trabajan, juegan, cantan, van.",
+       "lv": "Si kommen, froen, äntweren, schaffen, spillen, sangen a ginn."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

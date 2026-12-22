@@ -1,0 +1,875 @@
+{
+ "id": "lesson20",
+ "title": "Lektioun 20",
+ "subtitle": "la casa, d’Stäck, de (aus wat?), al / del",
+ "intro": "Zwanzegst Lektioun: d’Haus, d’Stäck, Uerdnungszuelen, Material mat de an Zäitausdréck.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Text / Liesen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Esta casa es alta.",
+       "lv": "Dëst Haus ass héich."
+      },
+      {
+       "id": "d.2",
+       "es": "Tiene tres plantas.",
+       "lv": "Et huet dräi Stäck."
+      },
+      {
+       "id": "d.3",
+       "es": "En los muros hay ventanas y puertas.",
+       "lv": "An de Mauere si Fënsteren an Dieren."
+      },
+      {
+       "id": "d.4",
+       "es": "Los muros son de piedra.",
+       "lv": "D’Mauere sinn aus Steen."
+      },
+      {
+       "id": "d.5",
+       "es": "Las paredes y las puertas son de madera.",
+       "lv": "D’Wänn an d’Diere sinn aus Holz."
+      },
+      {
+       "id": "d.6",
+       "es": "Las ventanas son de vidrio.",
+       "lv": "D’Fënstere sinn aus Glas."
+      },
+      {
+       "id": "d.7",
+       "es": "En la casa hay diez pisos.",
+       "lv": "Am Haus sinn zéng Wunnengen."
+      },
+      {
+       "id": "d.8",
+       "es": "Cada piso tiene tres habitaciones, un recibidor y una cocina.",
+       "lv": "All Wunneng huet dräi Zëmmeren, eng Entrée an eng Kichen."
+      },
+      {
+       "id": "d.9",
+       "es": "Debajo del tejado está el desván.",
+       "lv": "Ënnert dem Daach ass de Späicher."
+      },
+      {
+       "id": "d.10",
+       "es": "Debajo de la casa está el sótano.",
+       "lv": "Ënnert dem Haus ass de Keller."
+      },
+      {
+       "id": "d.11",
+       "es": "Sobre el tejado hay tres chimeneas.",
+       "lv": "Um Daach sinn dräi Kamäiner."
+      },
+      {
+       "id": "d.12",
+       "es": "El deshollinador sube al tejado y limpia las chimeneas.",
+       "lv": "De Kamäinsfeeër klëmmt op den Daach a botzt d’Kamäiner."
+      },
+      {
+       "id": "d.13",
+       "es": "La ciudad tiene muchas casas.",
+       "lv": "D’Stad huet vill Haiser."
+      },
+      {
+       "id": "d.14",
+       "es": "En las casas hay muchos pisos.",
+       "lv": "An den Haiser si vill Wunnengen."
+      },
+      {
+       "id": "d.15",
+       "es": "En los pisos viven muchas personas.",
+       "lv": "An de Wunnenge liewe vill Mënschen."
+      },
+      {
+       "id": "d.16",
+       "es": "Todas las personas trabajan.",
+       "lv": "All d’Mënsche schaffen."
+      },
+      {
+       "id": "d.17",
+       "es": "Todas las personas tienen que trabajar.",
+       "lv": "All d’Mënsche musse schaffen."
+      },
+      {
+       "id": "d.18",
+       "es": "Vivimos en la cuarta planta.",
+       "lv": "Mir wunnen um véierte Stack."
+      },
+      {
+       "id": "d.19",
+       "es": "Tengo que subir la leña a la cuarta planta.",
+       "lv": "Ech muss d’Brennholz op de véierte Stack droen."
+      },
+      {
+       "id": "d.20",
+       "es": "Llevo la leña a la cocina.",
+       "lv": "Ech droen d’Brennholz an d’Kichen."
+      },
+      {
+       "id": "d.21",
+       "es": "Meto la leña en la estufa.",
+       "lv": "Ech leeën d’Brennholz an den Uewen."
+      },
+      {
+       "id": "d.22",
+       "es": "Enciendo la leña.",
+       "lv": "Ech stiechen d’Brennholz un."
+      },
+      {
+       "id": "d.23",
+       "es": "Pronto la leña arde con una llama clara y brillante.",
+       "lv": "D’Brennholz brennt geschwënn mat enger heller, blénkeger Flam."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Wierder",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "la casa",
+       "lv": "d’Haus",
+       "ipa": "la KAssa"
+      },
+      {
+       "id": "v.2",
+       "es": "la planta",
+       "lv": "de Stack",
+       "ipa": "la PLANta"
+      },
+      {
+       "id": "v.3",
+       "es": "el muro",
+       "lv": "d’Mauer",
+       "ipa": "él MUro"
+      },
+      {
+       "id": "v.4",
+       "es": "la piedra",
+       "lv": "de Steen",
+       "ipa": "la PJÉdra"
+      },
+      {
+       "id": "v.5",
+       "es": "la madera",
+       "lv": "d’Holz (als Material)",
+       "ipa": "la maDÉra"
+      },
+      {
+       "id": "v.6",
+       "es": "la leña",
+       "lv": "d’Brennholz",
+       "ipa": "la LÉnja"
+      },
+      {
+       "id": "v.7",
+       "es": "el vidrio",
+       "lv": "d’Glas",
+       "ipa": "él BIdrjo"
+      },
+      {
+       "id": "v.8",
+       "es": "de vidrio",
+       "lv": "aus Glas",
+       "ipa": "dé BIdrjo"
+      },
+      {
+       "id": "v.9",
+       "es": "el piso",
+       "lv": "d’Wunneng",
+       "ipa": "él PIsso"
+      },
+      {
+       "id": "v.10",
+       "es": "el recibidor",
+       "lv": "d’Entrée",
+       "ipa": "él rréthibiDOR"
+      },
+      {
+       "id": "v.11",
+       "es": "la cocina",
+       "lv": "d’Kichen",
+       "ipa": "la koTHIna"
+      },
+      {
+       "id": "v.12",
+       "es": "el tejado",
+       "lv": "den Daach",
+       "ipa": "él téCHAdo"
+      },
+      {
+       "id": "v.13",
+       "es": "el desván",
+       "lv": "de Späicher",
+       "ipa": "él désBAN"
+      },
+      {
+       "id": "v.14",
+       "es": "el sótano",
+       "lv": "de Keller",
+       "ipa": "él SSOtano"
+      },
+      {
+       "id": "v.15",
+       "es": "la chimenea",
+       "lv": "de Kamäin",
+       "ipa": "la tschiméNÉa"
+      },
+      {
+       "id": "v.16",
+       "es": "el deshollinador",
+       "lv": "de Kamäinsfeeër",
+       "ipa": "él déssojinaDOR"
+      },
+      {
+       "id": "v.17",
+       "es": "la ciudad",
+       "lv": "d’Stad",
+       "ipa": "la thjuDAD"
+      },
+      {
+       "id": "v.18",
+       "es": "vivir",
+       "lv": "liewen",
+       "ipa": "biBIR"
+      },
+      {
+       "id": "v.19",
+       "es": "llevar",
+       "lv": "droen",
+       "ipa": "jéBAR"
+      },
+      {
+       "id": "v.20",
+       "es": "subir",
+       "lv": "eropdroen, eropklammen",
+       "ipa": "ssuBIR"
+      },
+      {
+       "id": "v.21",
+       "es": "meter",
+       "lv": "dra leeën, dra stiechen",
+       "ipa": "méTÉR"
+      },
+      {
+       "id": "v.22",
+       "es": "la estufa",
+       "lv": "den Uewen",
+       "ipa": "la ésTUfa"
+      },
+      {
+       "id": "v.23",
+       "es": "encender",
+       "lv": "ustiechen",
+       "ipa": "énthénDÉR"
+      },
+      {
+       "id": "v.24",
+       "es": "pronto",
+       "lv": "geschwënn",
+       "ipa": "PRONto"
+      },
+      {
+       "id": "v.25",
+       "es": "arder",
+       "lv": "brennen",
+       "ipa": "arDÉR"
+      },
+      {
+       "id": "v.26",
+       "es": "la llama",
+       "lv": "d’Flam",
+       "ipa": "la JAma"
+      },
+      {
+       "id": "v.27",
+       "es": "claro",
+       "lv": "hell",
+       "ipa": "KLAro"
+      },
+      {
+       "id": "v.28",
+       "es": "brillante",
+       "lv": "blénkeg, glänzend",
+       "ipa": "briJANté"
+      },
+      {
+       "id": "v.29",
+       "es": "la puerta",
+       "lv": "d’Dier",
+       "ipa": "la PUÉRta"
+      },
+      {
+       "id": "v.30",
+       "es": "la ventana",
+       "lv": "d’Fënster",
+       "ipa": "la bénTAna"
+      },
+      {
+       "id": "v.31",
+       "es": "la persona",
+       "lv": "de Mënsch",
+       "ipa": "la pérSSOna"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammaire",
+   "groups": [
+    {
+     "title": "Stack a Wunneng",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "A Spuenien heescht de Stack *la planta* an d’Wunneng *el piso*. A Mexiko heescht de Stack *el piso* an d’Wunneng *el departamento*."
+      },
+      {
+       "id": "g1.2",
+       "es": "Vivimos en la cuarta planta.",
+       "lv": "Mir wunnen um véierte Stack."
+      },
+      {
+       "id": "g1.3",
+       "es": "El piso tiene tres habitaciones.",
+       "lv": "D’Wunneng huet dräi Zëmmeren."
+      }
+     ],
+     "id": "g-stavs"
+    },
+    {
+     "title": "Uerdnungszuelen",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "D’Uerdnungszuel riicht sech am Geschlecht nom Substantiv: *el cuarto piso*, *la cuarta planta*. *primero* an *tercero* verléiere virun engem männleche Substantiv den -o: *el primer piso*, *el tercer piso*."
+      },
+      {
+       "id": "g2.2",
+       "es": "primero, primera",
+       "lv": "den éischten, déi éischt"
+      },
+      {
+       "id": "g2.3",
+       "es": "segundo, segunda",
+       "lv": "den zweeten, déi zweet"
+      },
+      {
+       "id": "g2.4",
+       "es": "tercero, tercera",
+       "lv": "den drëtten, déi drëtt"
+      },
+      {
+       "id": "g2.5",
+       "es": "cuarto, cuarta",
+       "lv": "de véierten, déi véiert"
+      },
+      {
+       "id": "g2.6",
+       "es": "quinto, quinta",
+       "lv": "de fënneften, déi fënneft"
+      }
+     ],
+     "id": "g-karta"
+    },
+    {
+     "title": "Aus wat? — *de* + Material",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "D’Material, aus deem eppes ass, nennt ee mat *de*, ouni Artikel: *¿De qué son los muros?* — Aus wat sinn d’Maueren?"
+      },
+      {
+       "id": "g3.2",
+       "es": "Los muros son de piedra.",
+       "lv": "D’Mauere sinn aus Steen."
+      },
+      {
+       "id": "g3.3",
+       "es": "Las puertas son de madera.",
+       "lv": "D’Diere sinn aus Holz."
+      },
+      {
+       "id": "g3.4",
+       "es": "Las ventanas son de vidrio.",
+       "lv": "D’Fënstere sinn aus Glas."
+      }
+     ],
+     "id": "g-de"
+    },
+    {
+     "title": "Wéini? — Zäitausdréck",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "„Wéini?“ heescht op Spuenesch *¿cuándo?*. Zäitausdréck, déi een dacks benotzt:"
+      },
+      {
+       "id": "g4.2",
+       "es": "de día",
+       "lv": "am Dag"
+      },
+      {
+       "id": "g4.3",
+       "es": "de noche",
+       "lv": "an der Nuecht"
+      },
+      {
+       "id": "g4.4",
+       "es": "en verano",
+       "lv": "am Summer"
+      },
+      {
+       "id": "g4.5",
+       "es": "en enero",
+       "lv": "am Januar"
+      },
+      {
+       "id": "g4.6",
+       "es": "hace tres días",
+       "lv": "virun dräi Deeg"
+      }
+     ],
+     "id": "g-kad"
+    },
+    {
+     "title": "Präpositioun + Artikel",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Am Spuenesche verschmëlzen nëmmen zwou Präpositioune mam Artikel: *a* + *el* = *al*, *de* + *el* = *del*. Déi aner bleiwe getrennt."
+      },
+      {
+       "id": "g5.2",
+       "es": "a el tejado → al tejado",
+       "lv": "op den Daach (wouhin?)"
+      },
+      {
+       "id": "g5.3",
+       "es": "debajo de el tejado → debajo del tejado",
+       "lv": "ënnert dem Daach"
+      },
+      {
+       "id": "g5.4",
+       "es": "a la cocina, de la casa",
+       "lv": "an d’Kichen, vum Haus"
+      },
+      {
+       "id": "g5.5",
+       "es": "en el piso",
+       "lv": "an der Wunneng (en verschmëlzt net)"
+      }
+     ],
+     "id": "g-al"
+    },
+    {
+     "title": "Substantiv + *de* + Substantiv",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Zesummegesate Wierder aus dem Lëtzebuergeschen an dem Däitschen dréckt een am Spueneschen dacks mat *de* aus. D’Geschlecht riicht sech nom éischte Wuert (Lektioun 11). Heiansdo ass et awer nëmmen ee Wuert."
+      },
+      {
+       "id": "g6.2",
+       "es": "la puerta de la casa",
+       "lv": "d’Hausdier"
+      },
+      {
+       "id": "g6.3",
+       "es": "la casa de piedra",
+       "lv": "d’Steenhaus"
+      },
+      {
+       "id": "g6.4",
+       "es": "el deshollinador",
+       "lv": "de Kamäinsfeeër"
+      },
+      {
+       "id": "g6.5",
+       "es": "la abuela",
+       "lv": "d’Bomi"
+      }
+     ],
+     "id": "g-salikt"
+    },
+    {
+     "title": "*encender* — ustiechen",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "An der betounter Silb steet ie amplaz e (wéi bei *querer*, *cerrar*)."
+      },
+      {
+       "id": "g7.1",
+       "es": "yo enciendo",
+       "lv": "ech stiechen un"
+      },
+      {
+       "id": "g7.2",
+       "es": "tú enciendes",
+       "lv": "du stéchs un"
+      },
+      {
+       "id": "g7.3",
+       "es": "él / ella enciende",
+       "lv": "hien / si stécht un"
+      },
+      {
+       "id": "g7.4",
+       "es": "nosotros encendemos",
+       "lv": "mir stiechen un"
+      },
+      {
+       "id": "g7.5",
+       "es": "vosotros encendéis",
+       "lv": "dir stiecht un"
+      },
+      {
+       "id": "g7.6",
+       "es": "ellos / ellas encienden",
+       "lv": "si stiechen un"
+      }
+     ],
+     "id": "g-encender"
+    },
+    {
+     "title": "*llevar* a *subir*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "*llevar* — (iergendwouhin) droen, *subir* — eropdroen oder eropklammen. Dat éischt huet déi selwecht Endunge wéi *cantar*, dat zweet wéi *vivir*."
+      },
+      {
+       "id": "g8.2",
+       "es": "Subo la leña a la cuarta planta.",
+       "lv": "Ech droen d’Brennholz op de véierte Stack."
+      },
+      {
+       "id": "g8.3",
+       "es": "El deshollinador sube al tejado.",
+       "lv": "De Kamäinsfeeër klëmmt op den Daach."
+      }
+     ],
+     "id": "g-subir"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Aussprooch",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "De Buschtaf h gëtt net ausgeschwat: *deshollinador* (déssojinaDOR)."
+      },
+      {
+       "id": "i.2",
+       "lv": "D’Buschtawen ll ginn ausgeschwat wéi j: *llama* (JAma), *brillante* (briJANté)."
+      },
+      {
+       "id": "i.3",
+       "lv": "De Buschtaf v gëtt ausgeschwat wéi b: *vidrio* (BIdrjo), *vivir* (biBIR)."
+      },
+      {
+       "id": "i.4",
+       "lv": "D’Buschtawen ch klénge wéi tsch: *chimenea* (tschiméNÉa)."
+      },
+      {
+       "id": "i.5",
+       "lv": "De Buschtaf c gëtt a Spuenie virun e an i ausgeschwat wéi th: *cocina* (koTHIna), *encender* (énthénDÉR)."
+      },
+      {
+       "id": "i.6",
+       "lv": "De Buschtaf j gëtt ausgeschwat wéi ch a „Buch“: *tejado* (téCHAdo)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Exercice",
+   "intro": "Wou? — *en*, wouhin? — *a* (*al*). Denk drun: *de* + *el* = *del*.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "es": "El lobo vive ... el bosque.",
+       "answer": "El lobo vive en el bosque."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "es": "Este hombre vive ... la casa.",
+       "answer": "Este hombre vive en la casa."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "es": "El deshollinador está ... el tejado.",
+       "answer": "El deshollinador está en el tejado."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "es": "El granjero trabaja ... el campo.",
+       "answer": "El granjero trabaja en el campo."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "es": "La granjera trabaja ... el prado.",
+       "answer": "La granjera trabaja en el prado."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "es": "El leñador sierra la madera ... el granero.",
+       "answer": "El leñador sierra la madera en el granero."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "es": "El alumno pone el vaso ... la cómoda.",
+       "answer": "El alumno pone el vaso en la cómoda."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "es": "El cazador va ... bosque.",
+       "answer": "El cazador va al bosque."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "es": "El gato se mete debajo ... banco.",
+       "answer": "El gato se mete debajo del banco."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "es": "La pelota rueda debajo ... armario.",
+       "answer": "La pelota rueda debajo del armario."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "es": "Este hombre cruza ... puente.",
+       "answer": "Este hombre cruza el puente."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "es": "Aquel hombre está debajo ... puente.",
+       "answer": "Aquel hombre está debajo del puente."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "es": "Hay un espejo ... la pared.",
+       "answer": "Hay un espejo en la pared."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "es": "El hermano pone el jarrón delante ... espejo.",
+       "answer": "El hermano pone el jarrón delante del espejo."
+      },
+      {
+       "id": "f.15",
+       "type": "fill",
+       "es": "Al niño le gusta ir ... la calle.",
+       "answer": "Al niño le gusta ir a la calle."
+      },
+      {
+       "id": "f.16",
+       "type": "fill",
+       "es": "Al niño le gusta jugar ... la calle.",
+       "answer": "Al niño le gusta jugar en la calle."
+      },
+      {
+       "id": "f.17",
+       "type": "fill",
+       "es": "Al niño le gusta jugar ... el jardín.",
+       "answer": "Al niño le gusta jugar en el jardín."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Iwwersetz",
+   "intro": "So et op Spuenesch. Duerno gesäis du d’Äntwert op der Kaart.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Wat ass héich?",
+       "es": "¿Qué es alto?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Wéi vill Stäck huet d’Haus?",
+       "es": "¿Cuántas plantas tiene la casa?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Wou si Fënsteren an Dieren?",
+       "es": "¿Dónde hay ventanas y puertas?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Aus wat sinn d’Maueren?",
+       "es": "¿De qué son los muros?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Aus wat sinn d’Dieren?",
+       "es": "¿De qué son las puertas?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Aus wat sinn d’Fënsteren?",
+       "es": "¿De qué son las ventanas?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Wou sinn zéng Wunnengen?",
+       "es": "¿Dónde hay diez pisos?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Wat huet all Wunneng?",
+       "es": "¿Qué tiene cada piso?",
+       "also": [
+        "¿Qué hay en cada piso?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Wou ass de Keller?",
+       "es": "¿Dónde está el sótano?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Wou ass de Späicher?",
+       "es": "¿Dónde está el desván?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Wou sinn dräi Kamäiner?",
+       "es": "¿Dónde hay tres chimeneas?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Wouhi klëmmt de Kamäinsfeeër?",
+       "es": "¿Adónde sube el deshollinador?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Wou steet hien?",
+       "es": "¿Dónde está?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Wat mécht hien?",
+       "es": "¿Qué hace?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Wat huet d’Stad?",
+       "es": "¿Qué tiene la ciudad?"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Wou si vill Wunnengen?",
+       "es": "¿Dónde hay muchos pisos?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Wou liewe vill Mënschen?",
+       "es": "¿Dónde viven muchas personas?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Wie schafft?",
+       "es": "¿Quién trabaja?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Wie muss schaffen?",
+       "es": "¿Quién tiene que trabajar?"
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Op wéi engem Stack wunns du?",
+       "es": "¿En qué planta vives?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Wouhi muss du d’Holz droen?",
+       "es": "¿Adónde tienes que llevar la leña?"
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Wouhi stéchs du d’Holz?",
+       "es": "¿Dónde metes la leña?"
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Wat stéchs du un?",
+       "es": "¿Qué enciendes?"
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Wat brennt hell?",
+       "es": "¿Qué arde con una llama clara?"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

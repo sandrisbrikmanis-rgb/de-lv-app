@@ -1,0 +1,793 @@
+{
+ "id": "lesson8",
+ "title": "Lektioun 8",
+ "subtitle": "Reflexiv Verben, e → i / ie an a viru Persounen",
+ "intro": "Aacht Lektioun: reflexiv Verben, e → i an e → ie, a viru Persounen a Beruffer.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogen / Sätz",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "El profesor viene. Todos los alumnos se levantan y saludan al profesor. Dicen: «¡Buenos días, señor profesor!».",
+       "lv": "De Léierer kënnt. All d’Schüler stinn op a gréissen de Léierer. Si soen: „Gudde Moien, Här Léierer!“"
+      },
+      {
+       "id": "d.2",
+       "es": "El profesor saluda a los alumnos y dice: «Niños, ¡sentaos!».",
+       "lv": "De Léierer gréisst d’Schüler a seet: „Kanner, sëtzt iech!“"
+      },
+      {
+       "id": "d.3",
+       "es": "Los alumnos se sientan y cogen los libros y los cuadernos.",
+       "lv": "D’Schüler sëtze sech an huelen d’Bicher an d’Hefter."
+      },
+      {
+       "id": "d.4",
+       "es": "El profesor pregunta a los alumnos, pero Pablo habla muy bajo.",
+       "lv": "De Léierer freet d’Schüler, awer de Pablo schwätzt ganz lues."
+      },
+      {
+       "id": "d.5",
+       "es": "El profesor dice: «Pablo, ¡no hables bajo, habla alto!».",
+       "lv": "De Léierer seet: „Pablo, schwätz net lues, schwätz haart!“"
+      },
+      {
+       "id": "d.6",
+       "es": "Ahora Pablo habla alto, todos los alumnos hablan alto.",
+       "lv": "Elo schwätzt de Pablo haart, all d’Schüler schwätzen haart."
+      },
+      {
+       "id": "d.7",
+       "es": "El profesor dice: «Luis, ¡coge el libro y lee!».",
+       "lv": "De Léierer seet: „Luis, huel d’Buch a lies!“"
+      },
+      {
+       "id": "d.8",
+       "es": "Luis no lee bien, lee mal.",
+       "lv": "De Luis liest net gutt, hie liest schlecht."
+      },
+      {
+       "id": "d.9",
+       "es": "Dos alumnos no leen en voz alta. Leen en voz baja.",
+       "lv": "Zwee Schüler liesen net haart. Si liese lues."
+      },
+      {
+       "id": "d.10",
+       "es": "El profesor dice: «¡Leed en voz alta y claro!».",
+       "lv": "De Léierer seet: „Liest haart an däitlech!“"
+      },
+      {
+       "id": "d.11",
+       "es": "Ahora todos los alumnos leen en voz alta y claro.",
+       "lv": "Elo liesen all d’Schüler haart an däitlech."
+      },
+      {
+       "id": "d.12",
+       "es": "Después los alumnos escriben.",
+       "lv": "Da schreiwen d’Schüler."
+      },
+      {
+       "id": "d.13",
+       "es": "Por fin el profesor cuenta una historia y los alumnos escuchan.",
+       "lv": "Endlech erzielt de Léierer eng Geschicht, an d’Schüler lauschteren no."
+      },
+      {
+       "id": "d.14",
+       "es": "Es el obrero. Son dos obreros.",
+       "lv": "Dat ass den Aarbechter. Dat sinn zwee Aarbechter."
+      },
+      {
+       "id": "d.15",
+       "es": "Es el molinero. Son tres molineros.",
+       "lv": "Dat ass de Mëller. Dat sinn dräi Mëller."
+      },
+      {
+       "id": "d.16",
+       "es": "Es el carpintero. Son algunos carpinteros.",
+       "lv": "Dat ass de Schräiner. Dat sinn e puer Schräiner."
+      },
+      {
+       "id": "d.17",
+       "es": "Es el panadero. Son muchos panaderos.",
+       "lv": "Dat ass de Bäcker. Dat si vill Bäcker."
+      },
+      {
+       "id": "d.18",
+       "es": "Es el sastre. Son los sastres.",
+       "lv": "Dat ass de Schneider. Dat sinn d’Schneider."
+      },
+      {
+       "id": "d.19",
+       "es": "Es el jardinero. Son los jardineros.",
+       "lv": "Dat ass de Gäertner. Dat sinn d’Gäertner."
+      },
+      {
+       "id": "d.20",
+       "es": "Es un zapatero. Son zapateros.",
+       "lv": "Dat ass e Schouster. Dat si Schousteren."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Wierder",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "todos",
+       "lv": "all",
+       "ipa": "TOdos"
+      },
+      {
+       "id": "v.2",
+       "es": "levantarse",
+       "lv": "opstoen",
+       "ipa": "lébanTARssé"
+      },
+      {
+       "id": "v.3",
+       "es": "se levantan",
+       "lv": "si stinn op",
+       "ipa": "ssé léBANtan"
+      },
+      {
+       "id": "v.4",
+       "es": "saludar",
+       "lv": "gréissen",
+       "ipa": "ssaluDAR"
+      },
+      {
+       "id": "v.5",
+       "es": "buenos días",
+       "lv": "gudde Moien",
+       "ipa": "BUÉnos DIas"
+      },
+      {
+       "id": "v.6",
+       "es": "bueno",
+       "lv": "gutt",
+       "ipa": "BUÉno"
+      },
+      {
+       "id": "v.7",
+       "es": "la mañana",
+       "lv": "de Moien",
+       "ipa": "la maNJAna"
+      },
+      {
+       "id": "v.8",
+       "es": "el señor",
+       "lv": "den Här",
+       "ipa": "él sséNJOR"
+      },
+      {
+       "id": "v.9",
+       "es": "los niños",
+       "lv": "d’Kanner",
+       "ipa": "los NInjos"
+      },
+      {
+       "id": "v.10",
+       "es": "¡sentaos!",
+       "lv": "sëtzt iech!",
+       "ipa": "ssénTAos"
+      },
+      {
+       "id": "v.11",
+       "es": "se sientan",
+       "lv": "si sëtze sech",
+       "ipa": "ssé SSJÉNtan"
+      },
+      {
+       "id": "v.12",
+       "es": "decir",
+       "lv": "soen",
+       "ipa": "déTHIR"
+      },
+      {
+       "id": "v.13",
+       "es": "dice",
+       "lv": "seet",
+       "ipa": "DIthé"
+      },
+      {
+       "id": "v.14",
+       "es": "hablar",
+       "lv": "schwätzen",
+       "ipa": "aBLAR"
+      },
+      {
+       "id": "v.15",
+       "es": "habla",
+       "lv": "hie schwätzt",
+       "ipa": "Abla"
+      },
+      {
+       "id": "v.16",
+       "es": "muy",
+       "lv": "ganz",
+       "ipa": "mui"
+      },
+      {
+       "id": "v.17",
+       "es": "en voz baja",
+       "lv": "lues",
+       "ipa": "én both BAcha"
+      },
+      {
+       "id": "v.18",
+       "es": "en voz alta",
+       "lv": "haart",
+       "ipa": "én both ALta"
+      },
+      {
+       "id": "v.19",
+       "es": "ahora",
+       "lv": "elo",
+       "ipa": "aOra"
+      },
+      {
+       "id": "v.20",
+       "es": "leer",
+       "lv": "liesen",
+       "ipa": "lé-ÉR"
+      },
+      {
+       "id": "v.21",
+       "es": "¡lee!",
+       "lv": "lies!",
+       "ipa": "LÉ-é"
+      },
+      {
+       "id": "v.22",
+       "es": "claro",
+       "lv": "däitlech, verständlech",
+       "ipa": "KLAro"
+      },
+      {
+       "id": "v.23",
+       "es": "escribir",
+       "lv": "schreiwen",
+       "ipa": "éskriBIR"
+      },
+      {
+       "id": "v.24",
+       "es": "por fin",
+       "lv": "endlech",
+       "ipa": "por fin"
+      },
+      {
+       "id": "v.25",
+       "es": "contar",
+       "lv": "erzielen; och: zielen",
+       "ipa": "konTAR"
+      },
+      {
+       "id": "v.26",
+       "es": "la historia",
+       "lv": "d’Geschicht",
+       "ipa": "la isTORja"
+      },
+      {
+       "id": "v.27",
+       "es": "escuchar",
+       "lv": "nolauschteren",
+       "ipa": "éskuTSCHAR"
+      },
+      {
+       "id": "v.28",
+       "es": "escuchan",
+       "lv": "si lauschteren no",
+       "ipa": "ésKUtschan"
+      },
+      {
+       "id": "v.29",
+       "es": "muchos",
+       "lv": "vill",
+       "ipa": "MUtschos"
+      },
+      {
+       "id": "v.30",
+       "es": "el obrero",
+       "lv": "den Aarbechter",
+       "ipa": "él oBRÉro"
+      },
+      {
+       "id": "v.31",
+       "es": "el molinero",
+       "lv": "de Mëller",
+       "ipa": "él moliNÉro"
+      },
+      {
+       "id": "v.32",
+       "es": "el carpintero",
+       "lv": "de Schräiner",
+       "ipa": "él karpinTÉro"
+      },
+      {
+       "id": "v.33",
+       "es": "el panadero",
+       "lv": "de Bäcker",
+       "ipa": "él panaDÉro"
+      },
+      {
+       "id": "v.34",
+       "es": "el sastre",
+       "lv": "de Schneider",
+       "ipa": "él SSAStré"
+      },
+      {
+       "id": "v.35",
+       "es": "el jardinero",
+       "lv": "de Gäertner",
+       "ipa": "él chardiNÉro"
+      },
+      {
+       "id": "v.36",
+       "es": "el zapatero",
+       "lv": "de Schouster",
+       "ipa": "él thapaTÉro"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Aussprooch",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "D’Buschtawen ll an y klénge virun engem Vokal bal wéi de j a „jo“. Um Enn vun *muy* (mui) kléngt den y wéi i."
+      },
+      {
+       "id": "i.2",
+       "lv": "De Buschtaf h ass och an der Mëtt vum Wuert stomm: *ahora* (aOra)."
+      },
+      {
+       "id": "i.3",
+       "lv": "A Spuenie gi c virun e an i an och z ausgeschwat wéi th: *decir* (déTHIR), *voz* (both), *zapatero* (thapaTÉro)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Zwee Vokaler, déi nieftenee stinn, si meeschtens zwou Silben: *leer* (lé-ÉR), *lee* (LÉ-é)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammaire",
+   "groups": [
+    {
+     "title": "1. e → i an e → ie",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "Bei e puer Verbe steet an der betounter Silb i oder ie amplaz e. Bei *nosotros* a *vosotros* ass d’Endung betount, an den e bleift."
+      },
+      {
+       "id": "g1.1",
+       "es": "yo digo",
+       "lv": "ech soen"
+      },
+      {
+       "id": "g1.2",
+       "es": "tú dices",
+       "lv": "du sees"
+      },
+      {
+       "id": "g1.3",
+       "es": "él / ella dice",
+       "lv": "hien / si seet"
+      },
+      {
+       "id": "g1.4",
+       "es": "nosotros decimos",
+       "lv": "mir soen"
+      },
+      {
+       "id": "g1.5",
+       "es": "vosotros decís",
+       "lv": "dir sot"
+      },
+      {
+       "id": "g1.6",
+       "es": "ellos / ellas dicen",
+       "lv": "si soen"
+      },
+      {
+       "id": "g1.7",
+       "lv": "*decir* ass onreegelméisseg: *yo digo*. Änlech ass e → ie: *sentarse* — *me siento*, *te sientas* (Lektioun 6)."
+      }
+     ],
+     "id": "g-decir"
+    },
+    {
+     "title": "2. Verben op -ir",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Verben op -ir hunn d’Endungen -o, -es, -e, -imos, -ís, -en."
+      },
+      {
+       "id": "g2.1",
+       "es": "yo escribo",
+       "lv": "ech schreiwen"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú escribes",
+       "lv": "du schreifs"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella escribe",
+       "lv": "hien / si schreift"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros escribimos",
+       "lv": "mir schreiwen"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros escribís",
+       "lv": "dir schreift"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas escriben",
+       "lv": "si schreiwen"
+      }
+     ],
+     "id": "g-ir"
+    },
+    {
+     "title": "3. Reflexiv Verben",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Am Lëtzebuergesche steet bei reflexive Verbe mech, dech, sech …: ech sëtze mech. Am Spuenesche gehéieren *me, te, se, nos, os, se* bei d’Verb — wéi bei *sentarse* an der Lektioun 6. D’Verbe sinn net ëmmer an deenen zwou Sprooche reflexiv: D’Verb fir „opstoen“ ass et nëmmen am Spueneschen."
+      },
+      {
+       "id": "g3.1",
+       "es": "yo me levanto",
+       "lv": "ech stinn op"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú te levantas",
+       "lv": "du stees op"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella se levanta",
+       "lv": "hien / si steet op"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros nos levantamos",
+       "lv": "mir stinn op"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros os levantáis",
+       "lv": "dir stitt op"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas se levantan",
+       "lv": "si stinn op"
+      },
+      {
+       "id": "g3.7",
+       "lv": "Am Imperativ schreift een *te, os, se* mam Verb zesummen: *¡siéntate!* (du), *¡sentaos!* (dir), *¡siéntese!* (Dir, héiflech)."
+      }
+     ],
+     "id": "g-refl"
+    },
+    {
+     "title": "4. Imperativ",
+     "items": [
+      {
+       "id": "g4.1",
+       "es": "¡habla!, ¡lee!, ¡escribe!, ¡di!",
+       "lv": "schwätz!, lies!, schreif!, so!"
+      },
+      {
+       "id": "g4.2",
+       "es": "¡hablad!, ¡leed!, ¡escribid!, ¡decid!",
+       "lv": "schwätzt!, liest!, schreift!, sot!"
+      },
+      {
+       "id": "g4.3",
+       "lv": "De verneinten Imperativ huet eng aner Form: *¡No hables bajo!* — Schwätz net lues! Léier dës Form fir den Ufank als fäerdege Saz."
+      }
+     ],
+     "id": "g-pav"
+    },
+    {
+     "title": "5. *contar* — zielen an erzielen",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "*contar* heescht souwuel ziele wéi och erzielen: *cuenta los platos* — hien zielt d’Telleren; *cuenta una historia* — hien erzielt eng Geschicht."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Exercice",
+   "intro": "Virun enger Persoun steet *a* (*al*, *a la*), virun enger Saach nëmmen den Artikel.",
+   "groups": [
+    {
+     "title": "Setz *al*, *a la*, *el* oder *la* an",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "es": "El niño saluda ... profesor.",
+       "answer": "El niño saluda al profesor."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "es": "El niño saluda ... profesora.",
+       "answer": "El niño saluda a la profesora."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "es": "El niño saluda ... joven.",
+       "answer": "El niño saluda a la joven."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "es": "El niño saluda ... alumno.",
+       "answer": "El niño saluda al alumno."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "es": "El niño saluda ... alumna.",
+       "answer": "El niño saluda a la alumna."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "es": "El alumno coge ... cubo.",
+       "answer": "El alumno coge el cubo."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "es": "El alumno coge ... plato.",
+       "answer": "El alumno coge el plato."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "es": "El alumno coge ... martillo.",
+       "answer": "El alumno coge el martillo."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "es": "El alumno coge ... llave.",
+       "answer": "El alumno coge la llave."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "es": "El alumno coge ... cuenco.",
+       "answer": "El alumno coge el cuenco."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "es": "El alumno coge ... aguja.",
+       "answer": "El alumno coge la aguja."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "es": "El alumno coge ... cuchillo.",
+       "answer": "El alumno coge el cuchillo."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "es": "El alumno coge ... espejo.",
+       "answer": "El alumno coge el espejo."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "es": "El alumno coge ... libro.",
+       "answer": "El alumno coge el libro."
+      },
+      {
+       "id": "f.15",
+       "type": "fill",
+       "es": "El alumno coge ... cuaderno.",
+       "answer": "El alumno coge el cuaderno."
+      },
+      {
+       "id": "f.16",
+       "type": "fill",
+       "es": "El alumno coge ... lápiz.",
+       "answer": "El alumno coge el lápiz."
+      },
+      {
+       "id": "f.17",
+       "type": "fill",
+       "es": "El alumno coge ... bolígrafo.",
+       "answer": "El alumno coge el bolígrafo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Iwwersetz",
+   "intro": "So et op Spuenesch. Duerno gesäis du d’Äntwert op der Kaart.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Gréiss de Léierer an d’Léierin!",
+       "es": "¡Saluda al profesor y a la profesora!"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Wie gréiss du?",
+       "es": "¿A quién saludas?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Ech gréissen déi jonk Fra.",
+       "es": "Saludo a la joven.",
+       "also": [
+        "Yo saludo a la joven."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Maacht all d’Fënsteren op!",
+       "es": "¡Abrid todas las ventanas!"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Mir maachen all d’Fënsteren op.",
+       "es": "Abrimos todas las ventanas.",
+       "also": [
+        "Nosotros abrimos todas las ventanas."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Hues du d’Fënster opgemaach?",
+       "es": "¿Has abierto la ventana?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Nee, ech hunn d’Fënster net opgemaach.",
+       "es": "No, no he abierto la ventana."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "All d’Schüler sëtze sech.",
+       "es": "Todos los alumnos se sientan."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Pablo, sëtz dech!",
+       "es": "Pablo, ¡siéntate!"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Kanner, sëtzt iech!",
+       "es": "Niños, ¡sentaos!"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Schwätz net lues!",
+       "es": "¡No hables bajo!",
+       "also": [
+        "¡No hables en voz baja!"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Wéi schwätzt hien?",
+       "es": "¿Cómo habla?",
+       "also": [
+        "¿Cómo habla él?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "All d’Schüler schwätzen haart.",
+       "es": "Todos los alumnos hablan alto.",
+       "also": [
+        "Todos los alumnos hablan en voz alta."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Wie liest haart?",
+       "es": "¿Quién lee en voz alta?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "D’Schülerin liest haart an däitlech.",
+       "es": "La alumna lee en voz alta y claro."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Lies gutt!",
+       "es": "¡Lee bien!"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Liest gutt!",
+       "es": "¡Leed bien!"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "De Luis schreift gutt, awer d’Ana schreift schlecht.",
+       "es": "Luis escribe bien, pero Ana escribe mal."
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Madame García, sangt w.e.g. e Lidd!",
+       "es": "Señora García, ¡cante una canción, por favor!"
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Här Léierer, sëtzt Iech w.e.g.!",
+       "es": "Señor profesor, ¡siéntese, por favor!"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

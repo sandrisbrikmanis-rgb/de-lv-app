@@ -1,0 +1,827 @@
+{
+ "id": "lesson6",
+ "title": "Lektioun 6",
+ "subtitle": "Zuelen, Plural an d’Pluralforme vun de Substantiver",
+ "intro": "Sechst Lektioun: Zuelen, Plural, Diphthongen an d’Pluralforme vun de Substantiver.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogen / Sätz",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Aquí hay un lápiz.",
+       "lv": "Hei läit e Bläistëft."
+      },
+      {
+       "id": "d.2",
+       "es": "Allí hay algunos cuchillos.",
+       "lv": "Do leien e puer Messeren."
+      },
+      {
+       "id": "d.3",
+       "es": "Eduardo coge un cuchillo, dos cuchillos, tres cuchillos.",
+       "lv": "Den Eduardo hëlt ee Messer, zwee Messeren, dräi Messeren."
+      },
+      {
+       "id": "d.4",
+       "es": "Deja otra vez los cuchillos.",
+       "lv": "Hie leet d’Messeren erëm of."
+      },
+      {
+       "id": "d.5",
+       "es": "Todos los cuchillos están afilados.",
+       "lv": "All d’Messere si schaarf."
+      },
+      {
+       "id": "d.6",
+       "es": "Después coge otra vez un cuchillo.",
+       "lv": "Dann hëlt hien erëm e Messer."
+      },
+      {
+       "id": "d.7",
+       "es": "Abre la navaja.",
+       "lv": "Hie klappt d’Poschemesser op."
+      },
+      {
+       "id": "d.8",
+       "es": "Coge el lápiz.",
+       "lv": "Hien hëlt de Bläistëft."
+      },
+      {
+       "id": "d.9",
+       "es": "Le saca punta al lápiz.",
+       "lv": "Hie mécht de Bläistëft spatz."
+      },
+      {
+       "id": "d.10",
+       "es": "Deja la navaja.",
+       "lv": "Hie leet d’Poschemesser of."
+      },
+      {
+       "id": "d.11",
+       "es": "Se sienta y dibuja.",
+       "lv": "Hie sëtzt sech an zeechent."
+      },
+      {
+       "id": "d.12",
+       "es": "¿Qué dibuja? Dibuja una llave.",
+       "lv": "Wat zeechent hien? Hien zeechent e Schlëssel."
+      },
+      {
+       "id": "d.13",
+       "es": "Teresa dibuja una ventana y una pizarra.",
+       "lv": "D’Teresa zeechent eng Fënster an eng Tafel."
+      },
+      {
+       "id": "d.14",
+       "es": "Ana dibuja un jardín.",
+       "lv": "D’Ana zeechent e Gaart."
+      },
+      {
+       "id": "d.15",
+       "es": "Aquí hay cuatro cucharas.",
+       "lv": "Hei si véier Läffelen."
+      },
+      {
+       "id": "d.16",
+       "es": "Allí hay cinco agujas.",
+       "lv": "Do si fënnef Nolen."
+      },
+      {
+       "id": "d.17",
+       "es": "Teresa viene y cuenta las cucharas: es una cuchara; son dos, tres, cuatro cucharas.",
+       "lv": "D’Teresa kënnt an zielt d’Läffelen: Dat ass ee Läffel; dat sinn zwee, dräi, véier Läffelen."
+      },
+      {
+       "id": "d.18",
+       "es": "Ana cuenta las agujas: es una aguja; son dos, tres, cuatro, cinco agujas.",
+       "lv": "D’Ana zielt d’Nolen: Dat ass eng Nol; dat sinn zwou, dräi, véier, fënnef Nolen."
+      },
+      {
+       "id": "d.19",
+       "es": "¿Cuántas agujas hay aquí? Aquí hay una aguja. Allí hay dos, tres, cuatro agujas.",
+       "lv": "Wéi vill Nole sinn hei? Hei ass eng Nol. Do sinn zwou, dräi, véier Nolen."
+      },
+      {
+       "id": "d.20",
+       "es": "Aquí hay cinco llaves. Allí hay seis cucharas.",
+       "lv": "Hei si fënnef Schlësselen. Do si sechs Läffelen."
+      },
+      {
+       "id": "d.21",
+       "es": "¿Qué es esto? Es un martillo. Son cinco martillos.",
+       "lv": "Wat ass dat? Dat ass en Hummer. Dat si fënnef Hummeren."
+      },
+      {
+       "id": "d.22",
+       "es": "Es una tapa. Son seis tapas.",
+       "lv": "Dat ass en Deckel. Dat si sechs Deckelen."
+      },
+      {
+       "id": "d.23",
+       "es": "Es un cubo. Son siete cubos.",
+       "lv": "Dat ass en Eemer. Dat si siwen Eemeren."
+      },
+      {
+       "id": "d.24",
+       "es": "Es un plato. Son ocho platos.",
+       "lv": "Dat ass en Teller. Dat sinn aacht Telleren."
+      },
+      {
+       "id": "d.25",
+       "es": "Es un coche. Son nueve coches.",
+       "lv": "Dat ass en Auto. Dat sinn néng Autoen."
+      },
+      {
+       "id": "d.26",
+       "es": "Es un trineo. Son diez trineos.",
+       "lv": "Dat ass e Schlitt. Dat sinn zéng Schlitten."
+      },
+      {
+       "id": "d.27",
+       "es": "¿Cómo son las cosas?",
+       "lv": "Wéi sinn d’Saachen?"
+      },
+      {
+       "id": "d.28",
+       "es": "El martillo es pequeño. Los martillos son pequeños.",
+       "lv": "Den Hummer ass kleng. D’Hummere si kleng."
+      },
+      {
+       "id": "d.29",
+       "es": "La tapa es grande. Las tapas son grandes.",
+       "lv": "Den Deckel ass grouss. D’Deckele si grouss."
+      },
+      {
+       "id": "d.30",
+       "es": "El cubo está lleno. Los cubos están llenos.",
+       "lv": "Den Eemer ass voll. D’Eemere si voll."
+      },
+      {
+       "id": "d.31",
+       "es": "El plato está vacío. Los platos están vacíos.",
+       "lv": "Den Teller ass eidel. D’Tellere sinn eidel."
+      },
+      {
+       "id": "d.32",
+       "es": "El coche es pesado. Los coches son pesados.",
+       "lv": "Den Auto ass schwéier. D’Autoe si schwéier."
+      },
+      {
+       "id": "d.33",
+       "es": "El trineo es ligero. Los trineos son ligeros.",
+       "lv": "De Schlitt ass liicht. D’Schlitte si liicht."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Wierder",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "hay",
+       "lv": "et gëtt, do ass, do sinn",
+       "ipa": "ai"
+      },
+      {
+       "id": "v.3",
+       "es": "algunos, algunas",
+       "lv": "e puer",
+       "ipa": "alGUnos, alGUnas"
+      },
+      {
+       "id": "v.4",
+       "es": "dejar",
+       "lv": "ofleeën",
+       "ipa": "déCHAR"
+      },
+      {
+       "id": "v.5",
+       "es": "otra vez",
+       "lv": "erëm",
+       "ipa": "Otra béth"
+      },
+      {
+       "id": "v.6",
+       "es": "abrir",
+       "lv": "opmaachen",
+       "ipa": "aBRIR"
+      },
+      {
+       "id": "v.7",
+       "es": "la navaja",
+       "lv": "d’Poschemesser",
+       "ipa": "la naBAcha"
+      },
+      {
+       "id": "v.8",
+       "es": "sacar punta",
+       "lv": "spatz maachen",
+       "ipa": "ssaKAR PUNta"
+      },
+      {
+       "id": "v.9",
+       "es": "le saca punta",
+       "lv": "hie mécht e spatz",
+       "ipa": "lé SSAka PUNta"
+      },
+      {
+       "id": "v.10",
+       "es": "sentarse",
+       "lv": "sech sëtzen",
+       "ipa": "ssénTARssé"
+      },
+      {
+       "id": "v.11",
+       "es": "se sienta",
+       "lv": "sëtzt sech",
+       "ipa": "ssé SSJÉNta"
+      },
+      {
+       "id": "v.12",
+       "es": "la llave",
+       "lv": "de Schlëssel",
+       "ipa": "la JAbé"
+      },
+      {
+       "id": "v.13",
+       "es": "la ventana",
+       "lv": "d’Fënster",
+       "ipa": "la bénTAna"
+      },
+      {
+       "id": "v.14",
+       "es": "la pizarra",
+       "lv": "d’Tafel",
+       "ipa": "la piTHArra"
+      },
+      {
+       "id": "v.15",
+       "es": "el jardín",
+       "lv": "de Gaart",
+       "ipa": "él charDIN"
+      },
+      {
+       "id": "v.16",
+       "es": "la cuchara",
+       "lv": "de Läffel",
+       "ipa": "la kuTSCHAra"
+      },
+      {
+       "id": "v.17",
+       "es": "contar",
+       "lv": "zielen",
+       "ipa": "konTAR"
+      },
+      {
+       "id": "v.18",
+       "es": "la aguja",
+       "lv": "d’Nol",
+       "ipa": "la aGUcha"
+      },
+      {
+       "id": "v.19",
+       "es": "¿qué es esto?",
+       "lv": "wat ass dat?",
+       "ipa": "ké és ÉSto"
+      },
+      {
+       "id": "v.20",
+       "es": "el martillo",
+       "lv": "den Hummer",
+       "ipa": "él marTIjo"
+      },
+      {
+       "id": "v.21",
+       "es": "los martillos",
+       "lv": "d’Hummeren",
+       "ipa": "los marTIjos"
+      },
+      {
+       "id": "v.22",
+       "es": "la tapa",
+       "lv": "den Deckel",
+       "ipa": "la TApa"
+      },
+      {
+       "id": "v.23",
+       "es": "el plato",
+       "lv": "den Teller",
+       "ipa": "él PLAto"
+      },
+      {
+       "id": "v.24",
+       "es": "el coche",
+       "lv": "den Auto",
+       "ipa": "él KOtsché"
+      },
+      {
+       "id": "v.25",
+       "es": "el trineo",
+       "lv": "de Schlitt",
+       "ipa": "él triNÉo"
+      },
+      {
+       "id": "v.26",
+       "es": "la cosa",
+       "lv": "d’Saach",
+       "ipa": "la KOssa"
+      },
+      {
+       "id": "v.27",
+       "es": "las cosas",
+       "lv": "d’Saachen",
+       "ipa": "las KOssas"
+      },
+      {
+       "id": "v.28",
+       "es": "¿cómo son las cosas?",
+       "lv": "wéi sinn d’Saachen?",
+       "ipa": "KOmo sson las KOssas"
+      },
+      {
+       "id": "v.29",
+       "es": "lleno",
+       "lv": "voll",
+       "ipa": "JÉno"
+      },
+      {
+       "id": "v.30",
+       "es": "vacío",
+       "lv": "eidel",
+       "ipa": "baTHIo"
+      },
+      {
+       "id": "v.31",
+       "es": "pesado",
+       "lv": "schwéier",
+       "ipa": "péSSAdo"
+      },
+      {
+       "id": "v.32",
+       "es": "ligero",
+       "lv": "liicht",
+       "ipa": "liCHÉro"
+      },
+      {
+       "id": "v.33",
+       "es": "el cubo",
+       "lv": "den Eemer",
+       "ipa": "él KUbo"
+      },
+      {
+       "id": "v.34",
+       "es": "¿cuántos?, ¿cuántas?",
+       "lv": "wéi vill?",
+       "ipa": "KUANtos, KUANtas"
+      },
+      {
+       "id": "v.35",
+       "es": "¿cuántas agujas?",
+       "lv": "wéi vill Nolen?",
+       "ipa": "KUANtas aGUchas"
+      },
+      {
+       "id": "v.36",
+       "es": "aquí, allí",
+       "lv": "hei, do",
+       "ipa": "aKI, aJI"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Aussprooch",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "D’Diphthongen ie, ue an ua ginn an enger Silb ausgeschwat: *siete* (SSJÉté), *nueve* (NUÉbé), *cuatro* (KUAtro). Den ie kléngt also net wéi a „Bierg“ an den ue net wéi a „Kuerf“."
+      },
+      {
+       "id": "i.2",
+       "lv": "Den Diphthong ei kléngt wéi éi a „schéin“, net wéi ei an „Zeitung“: *seis* (sséis)."
+      },
+      {
+       "id": "i.3",
+       "lv": "A Spuenie gi c virun e an i an och z ausgeschwat wéi th: *cinco* (THINko), *diez* (djéth), *lápiz* (LApith)."
+      },
+      {
+       "id": "i.4",
+       "lv": "De Buschtaf j gëtt ausgeschwat wéi ch a „Buch“: *jardín* (charDIN), *aguja* (aGUcha)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammaire",
+   "groups": [
+    {
+     "title": "Zuelen 1–10",
+     "items": [
+      {
+       "id": "g1.1",
+       "es": "uno",
+       "lv": "",
+       "ipa": "Uno"
+      },
+      {
+       "id": "g1.2",
+       "es": "dos",
+       "lv": "",
+       "ipa": "dos"
+      },
+      {
+       "id": "g1.3",
+       "es": "tres",
+       "lv": "",
+       "ipa": "trés"
+      },
+      {
+       "id": "g1.4",
+       "es": "cuatro",
+       "lv": "",
+       "ipa": "KUAtro"
+      },
+      {
+       "id": "g1.5",
+       "es": "cinco",
+       "lv": "",
+       "ipa": "THINko"
+      },
+      {
+       "id": "g1.6",
+       "es": "seis",
+       "lv": "",
+       "ipa": "sséis"
+      },
+      {
+       "id": "g1.7",
+       "es": "siete",
+       "lv": "",
+       "ipa": "SSJÉté"
+      },
+      {
+       "id": "g1.8",
+       "es": "ocho",
+       "lv": "",
+       "ipa": "Otscho"
+      },
+      {
+       "id": "g1.9",
+       "es": "nueve",
+       "lv": "",
+       "ipa": "NUÉbé"
+      },
+      {
+       "id": "g1.10",
+       "es": "diez",
+       "lv": "",
+       "ipa": "djéth"
+      }
+     ],
+     "id": "g-num"
+    },
+    {
+     "title": "Eent: *un*, *una*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Virun engem Substantiv heescht d’Zuel eent *un* (männlech) oder *una* (weiblech). Beim Ziele seet een *uno*."
+      },
+      {
+       "id": "g2.2",
+       "es": "un alumno",
+       "lv": "ee Schüler"
+      },
+      {
+       "id": "g2.3",
+       "es": "una alumna",
+       "lv": "eng Schülerin"
+      },
+      {
+       "id": "g2.4",
+       "es": "un niño",
+       "lv": "ee Kand"
+      }
+     ]
+    },
+    {
+     "title": "*es* a *son*",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "D’Verb huet eng Form fir de Singular an eng fir de Plural: *es — son*, *está — están*."
+      },
+      {
+       "id": "g3.2",
+       "es": "El alumno es pequeño. Los alumnos son pequeños.",
+       "lv": "De Schüler ass kleng. D’Schüler si kleng."
+      }
+     ]
+    },
+    {
+     "title": "Wat ass dat?",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Am Lëtzebuergeschen äntwert ee mat „dat ass“ oder „dat sinn“. Am Spuenesche freet een *¿Qué es esto?* an äntwert mat *es* oder *son*."
+      },
+      {
+       "id": "g4.2",
+       "es": "Es un martillo.",
+       "lv": "Dat ass en Hummer."
+      },
+      {
+       "id": "g4.3",
+       "es": "Es una aguja.",
+       "lv": "Dat ass eng Nol."
+      },
+      {
+       "id": "g4.4",
+       "es": "Son martillos.",
+       "lv": "Dat sinn Hummeren."
+      },
+      {
+       "id": "g4.5",
+       "es": "Son agujas.",
+       "lv": "Dat sinn Nolen."
+      }
+     ]
+    },
+    {
+     "title": "De Schlitt",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "D’Wuert *el trineo* gëtt am Singular an am Plural benotzt, wéi am Lëtzebuergeschen de Schlitt — d’Schlitten: *un trineo, diez trineos*."
+      }
+     ]
+    },
+    {
+     "title": "Plural",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Wierder, déi op e Vokal ophalen, kréien -s. Wierder, déi op e Konsonant ophalen, kréien -es. Aus z gëtt c, an den Accent fält heiansdo ewech."
+      },
+      {
+       "id": "g6.2",
+       "es": "el plato → los platos",
+       "lv": "den Teller → d’Telleren"
+      },
+      {
+       "id": "g6.3",
+       "es": "la llave → las llaves",
+       "lv": "de Schlëssel → d’Schlësselen"
+      },
+      {
+       "id": "g6.4",
+       "es": "el lápiz → los lápices",
+       "lv": "de Bläistëft → d’Bläistëfter"
+      },
+      {
+       "id": "g6.5",
+       "es": "el jardín → los jardines",
+       "lv": "de Gaart → d’Gäert"
+      },
+      {
+       "id": "g6.6",
+       "lv": "Den onbestëmmten Artikel léisst een am Plural dacks ewech: *Es un coche. — Son coches.*"
+      }
+     ]
+    },
+    {
+     "title": "Wéi vill?",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*¿cuántos?* steet viru männlechen, *¿cuántas?* viru weibleche Wierder."
+      },
+      {
+       "id": "g7.2",
+       "es": "¿Cuántos platos?",
+       "lv": "Wéi vill Telleren?"
+      },
+      {
+       "id": "g7.3",
+       "es": "¿Cuántas agujas?",
+       "lv": "Wéi vill Nolen?"
+      }
+     ]
+    },
+    {
+     "title": "*sentarse* — sech sëtzen",
+     "items": [
+      {
+       "id": "g8.0",
+       "lv": "*se* heescht „sech“. An der betounter Silb steet ie amplaz e."
+      },
+      {
+       "id": "g8.1",
+       "es": "yo me siento",
+       "lv": "ech sëtze mech"
+      },
+      {
+       "id": "g8.2",
+       "es": "tú te sientas",
+       "lv": "du sëtz dech"
+      },
+      {
+       "id": "g8.3",
+       "es": "él / ella se sienta",
+       "lv": "hien / si sëtzt sech"
+      },
+      {
+       "id": "g8.4",
+       "es": "nosotros nos sentamos",
+       "lv": "mir sëtzen eis"
+      },
+      {
+       "id": "g8.5",
+       "es": "vosotros os sentáis",
+       "lv": "dir sëtzt iech"
+      },
+      {
+       "id": "g8.6",
+       "es": "ellos / ellas se sientan",
+       "lv": "si sëtze sech"
+      }
+     ],
+     "id": "g-sent"
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Iwwersetz",
+   "intro": "So et op Spuenesch. Duerno gesäis du d’Äntwert op der Kaart.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "De Pablo hëlt e Bläistëft an zeechent.",
+       "es": "Pablo coge un lápiz y dibuja."
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Wat zeechent hien?",
+       "es": "¿Qué dibuja?",
+       "also": [
+        "¿Qué dibuja él?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Hien zeechent en Eemer.",
+       "es": "Dibuja un cubo.",
+       "also": [
+        "Él dibuja un cubo."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Wien zeechent en Auto?",
+       "es": "¿Quién dibuja un coche?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "D’Meedchen zeechent e Schlitt.",
+       "es": "La niña dibuja un trineo."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Wéi vill Nole sinn hei?",
+       "es": "¿Cuántas agujas hay aquí?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Hei si sechs Nolen.",
+       "es": "Aquí hay seis agujas."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Wéi vill Telleren?",
+       "es": "¿Cuántos platos?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Ech huelen dräi Nolen.",
+       "es": "Cojo tres agujas."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ech leeën zwou Nolen of.",
+       "es": "Dejo dos agujas."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Wien zielt d’Messeren an d’Telleren?",
+       "es": "¿Quién cuenta los cuchillos y los platos?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Dat ass en Deckel.",
+       "es": "Es una tapa.",
+       "also": [
+        "Esto es una tapa."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Dat sinn Deckelen.",
+       "es": "Son tapas.",
+       "also": [
+        "Estas son tapas."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Dat ass e Bläistëft.",
+       "es": "Es un lápiz.",
+       "also": [
+        "Esto es un lápiz."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Dat si Bläistëfter.",
+       "es": "Son lápices.",
+       "also": [
+        "Estos son lápices."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Wat mécht de Léierer?",
+       "es": "¿Qué hace el profesor?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "De Léierer hëlt e Messer a mécht de Bläistëft spatz.",
+       "es": "El profesor coge un cuchillo y le saca punta al lápiz."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Wat ass dat?",
+       "es": "¿Qué es esto?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Dat ass e Bic.",
+       "es": "Es un bolígrafo.",
+       "also": [
+        "Esto es un bolígrafo."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Wéi ass de Bic?",
+       "es": "¿Cómo es el bolígrafo?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "De Bic ass schwaarz.",
+       "es": "El bolígrafo es negro."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

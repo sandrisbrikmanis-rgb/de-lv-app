@@ -1,0 +1,695 @@
+{
+ "id": "lesson10",
+ "title": "Lektioun 10",
+ "subtitle": "ser an estar, poder, Gesondheet, Alter a Beruffer",
+ "intro": "Zéngt Lektioun: ser an estar, poder, Imperativformen, Gesondheet, Alter a Beruffer.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogen / Sätz",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo estoy sano.",
+       "lv": "Ech si gesond."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú estás sano.",
+       "lv": "Du bass gesond."
+      },
+      {
+       "id": "d.3",
+       "es": "Él está sano.",
+       "lv": "Hien ass gesond."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella está sana.",
+       "lv": "Si ass gesond."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño está sano.",
+       "lv": "D’Kand ass gesond."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros estamos sanos.",
+       "lv": "Mir si gesond."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros estáis sanos.",
+       "lv": "Dir sidd gesond."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos están sanos.",
+       "lv": "Si si gesond."
+      },
+      {
+       "id": "d.9",
+       "es": "Yo puedo trabajar.",
+       "lv": "Ech ka schaffen."
+      },
+      {
+       "id": "d.10",
+       "es": "Tú puedes trabajar.",
+       "lv": "Du kanns schaffen."
+      },
+      {
+       "id": "d.11",
+       "es": "Él puede trabajar.",
+       "lv": "Hie ka schaffen."
+      },
+      {
+       "id": "d.12",
+       "es": "Ella puede trabajar.",
+       "lv": "Si ka schaffen."
+      },
+      {
+       "id": "d.13",
+       "es": "El niño puede trabajar.",
+       "lv": "D’Kand ka schaffen."
+      },
+      {
+       "id": "d.14",
+       "es": "Nosotros podemos trabajar.",
+       "lv": "Mir kënne schaffen."
+      },
+      {
+       "id": "d.15",
+       "es": "Vosotros podéis trabajar.",
+       "lv": "Dir kënnt schaffen."
+      },
+      {
+       "id": "d.16",
+       "es": "Ellos pueden trabajar.",
+       "lv": "Si kënne schaffen."
+      },
+      {
+       "id": "d.17",
+       "es": "Óscar, ¡que estés sano!",
+       "lv": "Óscar, sief gesond!"
+      },
+      {
+       "id": "d.18",
+       "es": "Óscar y Pedro, ¡que estéis sanos!",
+       "lv": "Óscar a Pedro, sidd gesond!"
+      },
+      {
+       "id": "d.19",
+       "es": "Señora García, ¡que esté sana!",
+       "lv": "Madame García, sidd gesond!"
+      },
+      {
+       "id": "d.20",
+       "es": "Soy un niño.",
+       "lv": "Ech sinn e Jong."
+      },
+      {
+       "id": "d.21",
+       "es": "Eres una niña.",
+       "lv": "Du bass e Meedchen."
+      },
+      {
+       "id": "d.22",
+       "es": "Él es alumno.",
+       "lv": "Hien ass Schüler."
+      },
+      {
+       "id": "d.23",
+       "es": "Ella es alumna.",
+       "lv": "Si ass Schülerin."
+      },
+      {
+       "id": "d.24",
+       "es": "¿Qué es el profesor? El profesor es un hombre.",
+       "lv": "Wat ass de Léierer? De Léierer ass e Mann."
+      },
+      {
+       "id": "d.25",
+       "es": "¿Quién es un hombre? El profesor es un hombre.",
+       "lv": "Wien ass e Mann? De Léierer ass e Mann."
+      },
+      {
+       "id": "d.26",
+       "es": "¿Qué es la profesora? La profesora es una mujer.",
+       "lv": "Wat ass d’Léierin? D’Léierin ass eng Fra."
+      },
+      {
+       "id": "d.27",
+       "es": "¿Quién es una mujer? La profesora es una mujer.",
+       "lv": "Wien ass eng Fra? D’Léierin ass eng Fra."
+      },
+      {
+       "id": "d.28",
+       "es": "¿Quién está sano? Yo estoy sano. Nosotros estamos sanos.",
+       "lv": "Wien ass gesond? Ech si gesond. Mir si gesond."
+      },
+      {
+       "id": "d.29",
+       "es": "¿Está sano el abuelo? No, el abuelo está enfermo. No puede trabajar.",
+       "lv": "Ass de Bopa gesond? Nee, de Bopa ass krank. Hie kann net schaffen."
+      },
+      {
+       "id": "d.30",
+       "es": "La abuela está sana. Puede trabajar.",
+       "lv": "D’Bomi ass gesond. Si ka schaffen."
+      },
+      {
+       "id": "d.31",
+       "es": "Luis y Pedro, ¿estáis sanos? Sí, estamos sanos. Podemos estudiar con aplicación.",
+       "lv": "Luis a Pedro, sidd dir gesond? Jo, mir si gesond. Mir kënne fläisseg léieren."
+      },
+      {
+       "id": "d.32",
+       "es": "Todos los niños están sanos. Pueden estudiar con aplicación.",
+       "lv": "All d’Kanner si gesond. Si kënne fläisseg léieren."
+      },
+      {
+       "id": "d.33",
+       "es": "Adrián, ¿cuántos años tienes? Tengo diez años.",
+       "lv": "Adrián, wéi al bass du? Ech sinn zéng Joer al."
+      },
+      {
+       "id": "d.34",
+       "es": "¿Cuántos años tiene Ana? Ana tiene ocho años.",
+       "lv": "Wéi al ass d’Ana? D’Ana ass aacht Joer al."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Wierder",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "sano",
+       "lv": "gesond",
+       "ipa": "SSAno"
+      },
+      {
+       "id": "v.2",
+       "es": "estoy sano",
+       "lv": "ech si gesond",
+       "ipa": "ésTOI SSAno"
+      },
+      {
+       "id": "v.3",
+       "es": "estás",
+       "lv": "du bass",
+       "ipa": "ésTAS"
+      },
+      {
+       "id": "v.4",
+       "es": "estamos",
+       "lv": "mir sinn",
+       "ipa": "ésTAmos"
+      },
+      {
+       "id": "v.5",
+       "es": "estáis",
+       "lv": "dir sidd",
+       "ipa": "ésTAIS"
+      },
+      {
+       "id": "v.6",
+       "es": "poder",
+       "lv": "kënnen",
+       "ipa": "poDÉR"
+      },
+      {
+       "id": "v.7",
+       "es": "puedo",
+       "lv": "ech kann",
+       "ipa": "PUÉdo"
+      },
+      {
+       "id": "v.8",
+       "es": "puedes",
+       "lv": "du kanns",
+       "ipa": "PUÉdés"
+      },
+      {
+       "id": "v.9",
+       "es": "puede",
+       "lv": "hie kann",
+       "ipa": "PUÉdé"
+      },
+      {
+       "id": "v.10",
+       "es": "podemos",
+       "lv": "mir kënnen",
+       "ipa": "poDÉmos"
+      },
+      {
+       "id": "v.11",
+       "es": "podéis",
+       "lv": "dir kënnt",
+       "ipa": "poDÉIS"
+      },
+      {
+       "id": "v.12",
+       "es": "pueden",
+       "lv": "si kënnen",
+       "ipa": "PUÉdén"
+      },
+      {
+       "id": "v.13",
+       "es": "¡que estés sano!",
+       "lv": "sief gesond!",
+       "ipa": "ké ésTÉS SSAno"
+      },
+      {
+       "id": "v.14",
+       "es": "¡que estéis sanos!",
+       "lv": "sidd gesond!",
+       "ipa": "ké ésTÉIS SSAnos"
+      },
+      {
+       "id": "v.15",
+       "es": "¡que esté sano!",
+       "lv": "sidd gesond! (héiflech)",
+       "ipa": "ké ésTÉ SSAno"
+      },
+      {
+       "id": "v.16",
+       "es": "el niño",
+       "lv": "de Jong; d’Kand",
+       "ipa": "él NInjo"
+      },
+      {
+       "id": "v.17",
+       "es": "el hombre",
+       "lv": "de Mann",
+       "ipa": "él OMbré"
+      },
+      {
+       "id": "v.18",
+       "es": "la mujer",
+       "lv": "d’Fra",
+       "ipa": "la muCHÉR"
+      },
+      {
+       "id": "v.19",
+       "es": "el abuelo",
+       "lv": "de Bopa",
+       "ipa": "él aBUÉlo"
+      },
+      {
+       "id": "v.20",
+       "es": "la abuela",
+       "lv": "d’Bomi",
+       "ipa": "la aBUÉla"
+      },
+      {
+       "id": "v.21",
+       "es": "enfermo",
+       "lv": "krank",
+       "ipa": "énFÉRmo"
+      },
+      {
+       "id": "v.22",
+       "es": "aplicado",
+       "lv": "fläisseg",
+       "ipa": "apliKAdo"
+      },
+      {
+       "id": "v.23",
+       "es": "con aplicación",
+       "lv": "fläisseg",
+       "ipa": "kon aplikaTHJON"
+      },
+      {
+       "id": "v.24",
+       "es": "estudiar",
+       "lv": "léieren",
+       "ipa": "éstuDJAR"
+      },
+      {
+       "id": "v.25",
+       "es": "viejo",
+       "lv": "al",
+       "ipa": "BJÉcho"
+      },
+      {
+       "id": "v.26",
+       "es": "el año",
+       "lv": "d’Joer",
+       "ipa": "él Anjo"
+      },
+      {
+       "id": "v.27",
+       "es": "los años",
+       "lv": "d’Joren",
+       "ipa": "los Anjos"
+      },
+      {
+       "id": "v.28",
+       "es": "¿cuántos años tienes?",
+       "lv": "wéi al bass du?",
+       "ipa": "KUANtos Anjos TJÉnés"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Aussprooch",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Am Lëtzebuergesche kléngt den o mol laang wéi a „soen“, mol kuerz wéi a „Post“. De spueneschen o kléngt ëmmer gläich, kuerz a kloer: *poder* (poDÉR), *todo* (TOdo)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Spuenesch Vokaler hu keng Längt: All d’Vokaler si kuerz, och an der betounter Silb: *sano* (SSAno), *año* (Anjo)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Den e gëtt ëmmer mëttel ausgeschwat — net ganz zou an net ganz op, an ni schwaach wéi en ë: *enfermo* (énFÉRmo), *mujer* (muCHÉR)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Den Diphthong ue gëtt an enger Silb ausgeschwat: *puedo* (PUÉdo), *abuelo* (aBUÉlo)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammaire",
+   "groups": [
+    {
+     "title": "*ser* an *estar*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Fir dat lëtzebuergescht „sinn“ gëtt et am Spueneschen zwee Verben. *ser* — wien oder wat een ass (Persoun, Beruff, Eegenschaft, déi bleift): *Soy un niño. Es alumno.* *estar* — wéi ee sech fillt oder wou eppes ass: *Estoy sano. El abuelo está enfermo.*"
+      }
+     ]
+    },
+    {
+     "title": "*ser* — Present",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "yo soy",
+       "lv": "ech sinn"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú eres",
+       "lv": "du bass"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella es",
+       "lv": "hien / si ass"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros somos",
+       "lv": "mir sinn"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros sois",
+       "lv": "dir sidd"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas son",
+       "lv": "si sinn"
+      }
+     ],
+     "id": "g-ser"
+    },
+    {
+     "title": "*estar* — Present",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "yo estoy",
+       "lv": "ech sinn"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú estás",
+       "lv": "du bass"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella está",
+       "lv": "hien / si ass"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros estamos",
+       "lv": "mir sinn"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros estáis",
+       "lv": "dir sidd"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas están",
+       "lv": "si sinn"
+      }
+     ],
+     "id": "g-estar"
+    },
+    {
+     "title": "*ser* — Imperativ",
+     "items": [
+      {
+       "id": "g4.1",
+       "es": "¡sé!, ¡sed!, ¡sea!",
+       "lv": "sief!, sidd! (zu Frënn), sidd! (héiflech)"
+      },
+      {
+       "id": "g4.2",
+       "lv": "De Wonsch „sief gesond!“ seet een am Spuenesche mat *que*: *¡Que estés sano!* Léier dës Form fir den Ufank als fäerdege Saz."
+      }
+     ],
+     "id": "g-imp"
+    },
+    {
+     "title": "*poder* — kënnen",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "*poder* gëtt onreegelméisseg konjugéiert: An der betounter Silb steet ue amplaz o."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo puedo",
+       "lv": "ech kann"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú puedes",
+       "lv": "du kanns"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella puede",
+       "lv": "hien / si kann"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros podemos",
+       "lv": "mir kënnen"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros podéis",
+       "lv": "dir kënnt"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas pueden",
+       "lv": "si kënnen"
+      }
+     ],
+     "id": "g-poder"
+    },
+    {
+     "title": "Alter",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Wéi al een ass, dréckt een am Spuenesche mat *tener* (hunn) aus: *Tengo diez años.* — Ech sinn zéng Joer al. *tener* léiers du richteg an der Lektioun 11."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Iwwersetz",
+   "intro": "So et op Spuenesch. Duerno gesäis du d’Äntwert op der Kaart.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Bass du gesond?",
+       "es": "¿Estás sano?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Jo, ech si gesond.",
+       "es": "Sí, estoy sano.",
+       "also": [
+        "Sí, yo estoy sano."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Ass de Pablo gesond?",
+       "es": "¿Está sano Pablo?",
+       "also": [
+        "¿Pablo está sano?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Nee, de Pablo ass net gesond, hien ass krank.",
+       "es": "No, Pablo no está sano, está enfermo."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Kann hie schaffen?",
+       "es": "¿Puede trabajar?",
+       "also": [
+        "¿Puede él trabajar?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Nee, hie kann net schaffen.",
+       "es": "No, no puede trabajar."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Ass de Bopa al?",
+       "es": "¿Es viejo el abuelo?",
+       "also": [
+        "¿El abuelo es viejo?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Jo, hien ass ganz al.",
+       "es": "Sí, es muy viejo."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "De Bopa an d’Bomi si ganz al.",
+       "es": "El abuelo y la abuela son muy viejos."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Wéi al ass den Adrián?",
+       "es": "¿Cuántos años tiene Adrián?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Den Adrián ass néng Joer al.",
+       "es": "Adrián tiene nueve años."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Wie bass du?",
+       "es": "¿Quién eres?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Ech sinn e Mann.",
+       "es": "Soy un hombre."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Ass hien e Léierer?",
+       "es": "¿Es profesor?",
+       "also": [
+        "¿Él es profesor?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Nee, hien ass en Aarbechter.",
+       "es": "No, es obrero."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Wat ass de Léierer?",
+       "es": "¿Qué es el profesor?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "De Léierer ass e Mann.",
+       "es": "El profesor es un hombre."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Wat ass d’Léierin?",
+       "es": "¿Qué es la profesora?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "D’Léierin ass eng Fra.",
+       "es": "La profesora es una mujer."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Wie ka schaffen?",
+       "es": "¿Quién puede trabajar?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Mir kënnen all schaffen.",
+       "es": "Todos podemos trabajar."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

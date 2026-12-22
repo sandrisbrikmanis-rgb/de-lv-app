@@ -1,0 +1,545 @@
+{
+ "id": "lesson3",
+ "title": "Lektioun 3",
+ "subtitle": "Dialogen, Wierder, Aussprooch, Grammaire an Iwwersetzen",
+ "intro": "Drëtt Lektioun: Dialogen, Wierder, Aussprooch, Grammaire an Iwwersetzen.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogen / Sätz",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Quién hace cuentas y dibuja? Nosotros hacemos cuentas y dibujamos.",
+       "lv": "Wie rechent an zeechent? Mir rechnen an zeechnen."
+      },
+      {
+       "id": "d.2",
+       "es": "¿Quién viene? Pablo y Ana vienen.",
+       "lv": "Wie kënnt? De Pablo an d’Ana kommen."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Qué hay aquí? Aquí hay una mesa.",
+       "lv": "Wat steet hei? Hei steet en Dësch."
+      },
+      {
+       "id": "d.4",
+       "es": "¿Qué hay allí? Allí hay un banco.",
+       "lv": "Wat steet do? Do steet eng Bänk."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Qué hay aquí? Aquí hay un libro.",
+       "lv": "Wat läit hei? Hei läit e Buch."
+      },
+      {
+       "id": "d.6",
+       "es": "¿Qué hay allí? Allí hay un cuaderno.",
+       "lv": "Wat läit do? Do läit en Heft."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Qué cuelga aquí? Aquí cuelga un cuadro.",
+       "lv": "Wat hänkt hei? Hei hänkt e Bild."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Qué cuelga allí? Allí cuelga una pizarra.",
+       "lv": "Wat hänkt do? Do hänkt eng Tafel."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Cómo es el libro? El libro es grueso.",
+       "lv": "Wéi ass d’Buch? D’Buch ass déck."
+      },
+      {
+       "id": "d.10",
+       "es": "¿Cómo es el cuaderno? El cuaderno es fino.",
+       "lv": "Wéi ass d’Heft? D’Heft ass dënn."
+      },
+      {
+       "id": "d.11",
+       "es": "¿Cómo es el banco? El banco es bajo.",
+       "lv": "Wéi ass d’Bänk? D’Bänk ass niddereg."
+      },
+      {
+       "id": "d.12",
+       "es": "¿Cómo es la mesa? La mesa es alta.",
+       "lv": "Wéi ass den Dësch? Den Dësch ass héich."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Wierder",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "quién",
+       "lv": "wien (bei Persounen)",
+       "ipa": "kjén"
+      },
+      {
+       "id": "v.2",
+       "es": "qué",
+       "lv": "wat (bei Saachen)",
+       "ipa": "ké"
+      },
+      {
+       "id": "v.3",
+       "es": "aquí",
+       "lv": "hei",
+       "ipa": "aKI"
+      },
+      {
+       "id": "v.4",
+       "es": "allí",
+       "lv": "do",
+       "ipa": "aJI"
+      },
+      {
+       "id": "v.5",
+       "es": "la mesa",
+       "lv": "den Dësch",
+       "ipa": "la MÉssa"
+      },
+      {
+       "id": "v.6",
+       "es": "una mesa",
+       "lv": "den Dësch",
+       "ipa": "Una MÉssa"
+      },
+      {
+       "id": "v.7",
+       "es": "el banco",
+       "lv": "d’Bänk",
+       "ipa": "él BANko"
+      },
+      {
+       "id": "v.8",
+       "es": "un banco",
+       "lv": "d’Bänk",
+       "ipa": "un BANko"
+      },
+      {
+       "id": "v.9",
+       "es": "hay",
+       "lv": "et gëtt, do ass, do sinn",
+       "ipa": "ai"
+      },
+      {
+       "id": "v.10",
+       "es": "¿hay un libro aquí?",
+       "lv": "ass hei e Buch?",
+       "ipa": "ai un LIbro aKI"
+      },
+      {
+       "id": "v.11",
+       "es": "el libro",
+       "lv": "d’Buch",
+       "ipa": "él LIbro"
+      },
+      {
+       "id": "v.12",
+       "es": "un libro",
+       "lv": "d’Buch",
+       "ipa": "un LIbro"
+      },
+      {
+       "id": "v.13",
+       "es": "colgar",
+       "lv": "hänken",
+       "ipa": "kolGAR"
+      },
+      {
+       "id": "v.14",
+       "es": "cuelga",
+       "lv": "hänkt",
+       "ipa": "KUÉLga"
+      },
+      {
+       "id": "v.15",
+       "es": "el cuadro",
+       "lv": "d’Bild",
+       "ipa": "él KUAdro"
+      },
+      {
+       "id": "v.16",
+       "es": "un cuadro",
+       "lv": "d’Bild",
+       "ipa": "un KUAdro"
+      },
+      {
+       "id": "v.17",
+       "es": "la pizarra",
+       "lv": "d’Tafel",
+       "ipa": "la piTHArra"
+      },
+      {
+       "id": "v.18",
+       "es": "una pizarra",
+       "lv": "d’Tafel",
+       "ipa": "Una piTHArra"
+      },
+      {
+       "id": "v.19",
+       "es": "¿cómo es?",
+       "lv": "wéi ass hien? wéi ass si?",
+       "ipa": "KOmo és"
+      },
+      {
+       "id": "v.20",
+       "es": "es",
+       "lv": "ir",
+       "ipa": "és"
+      },
+      {
+       "id": "v.21",
+       "es": "grueso",
+       "lv": "déck",
+       "ipa": "GRUÉsso"
+      },
+      {
+       "id": "v.22",
+       "es": "el cuaderno",
+       "lv": "d’Heft",
+       "ipa": "él kuaDÉRno"
+      },
+      {
+       "id": "v.23",
+       "es": "un cuaderno",
+       "lv": "d’Heft",
+       "ipa": "un kuaDÉRno"
+      },
+      {
+       "id": "v.24",
+       "es": "fino",
+       "lv": "dënn",
+       "ipa": "FIno"
+      },
+      {
+       "id": "v.25",
+       "es": "bajo",
+       "lv": "niddereg",
+       "ipa": "BAcho"
+      },
+      {
+       "id": "v.26",
+       "es": "alto",
+       "lv": "héich",
+       "ipa": "ALto"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Aussprooch",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "De Buschtaf h gëtt net ausgeschwat, an ay kléngt wéi ei an „Zeitung“; a Klamere schreiwe mir ai: *hay* (ai)."
+      },
+      {
+       "id": "i.2",
+       "lv": "ue an ua gi séier ausgeschwat, an enger Silb. Den ue kléngt net wéi a „Kuerf“, dofir schreiwe mir a Klameren ué: *grueso* (GRUÉsso), *cuelga* (KUÉLga), *cuadro* (KUAdro)."
+      },
+      {
+       "id": "i.3",
+       "lv": "D’Buschtawen rr gi mat e puer Zongeschléi gerullt. De Buschtaf z gëtt a Spuenien ausgeschwat wéi th am englesche Wuert „think“: *pizarra* (piTHArra)."
+      },
+      {
+       "id": "i.4",
+       "lv": "De Buschtaf j gëtt ausgeschwat wéi ch a „Buch“: *bajo* (BAcho)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammaire",
+   "groups": [
+    {
+     "title": "1. De Sujet",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "De Sujet äntwert op d’Fro *¿quién?* oder *¿qué?*. Mat *quién* freet een no Persounen, mat *qué* no Saachen."
+      },
+      {
+       "id": "g1.2",
+       "es": "¿Quién canta? — Ella canta.",
+       "lv": "Wie séngt? — Si séngt."
+      },
+      {
+       "id": "g1.3",
+       "es": "¿Qué hay aquí? — Aquí hay un libro.",
+       "lv": "Wat läit hei? — Hei läit e Buch."
+      }
+     ]
+    },
+    {
+     "title": "2. Artikelen",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Am Spueneschen hunn d’Substantiver zwee Geschlechter: männlech a weiblech. Virum Substantiv steet meeschtens en Artikel. D’Geschlecht ass dacks anescht wéi am Lëtzebuergeschen: *la mesa* — den Dësch, *el banco* — d’Bänk."
+      },
+      {
+       "id": "g2.2",
+       "es": "el libro — los libros",
+       "lv": "bestëmmten Artikel, männlech"
+      },
+      {
+       "id": "g2.3",
+       "es": "la mesa — las mesas",
+       "lv": "bestëmmten Artikel, weiblech"
+      },
+      {
+       "id": "g2.4",
+       "es": "un libro — unos libros",
+       "lv": "onbestëmmten Artikel, männlech: e Buch — e puer Bicher"
+      },
+      {
+       "id": "g2.5",
+       "es": "una mesa — unas mesas",
+       "lv": "onbestëmmten Artikel, weiblech: en Dësch — e puer Dëscher"
+      },
+      {
+       "id": "g2.6",
+       "lv": "Méi iwwer d’Artikele fënns du op der Grammairessäit „Artikelen“."
+      }
+     ]
+    },
+    {
+     "title": "3. Eegennimm",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Virun Eegennimm steet am Spuenesche keen Artikel, anescht wéi am Lëtzebuergeschen (de Luis, d’María)."
+      },
+      {
+       "id": "g3.2",
+       "es": "Luis juega, pero María canta.",
+       "lv": "De Luis spillt, awer d’María séngt."
+      }
+     ]
+    },
+    {
+     "title": "4. D’Plaz vum Verb",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Am Aussoesaz steet meeschtens fir d’éischt de Sujet an dann d’Verb. Wann de Saz mat *aquí* oder *allí* ufänkt, kënnt d’Verb dacks direkt duerno."
+      },
+      {
+       "id": "g4.2",
+       "es": "Aquí cuelga un cuadro.",
+       "lv": "Hei hänkt e Bild."
+      },
+      {
+       "id": "g4.3",
+       "es": "El cuadro cuelga aquí.",
+       "lv": "D’Bild hänkt hei."
+      }
+     ]
+    },
+    {
+     "title": "5. stoen / leien / hänken",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Am Däitschen an och am Lëtzebuergesche seet een, ob eppes steet, läit oder hänkt. Am Spuenesche seet ee meeschtens einfach *hay* — et gëtt, do ass."
+      },
+      {
+       "id": "g5.2",
+       "es": "Aquí hay una mesa.",
+       "lv": "Hei steet en Dësch."
+      },
+      {
+       "id": "g5.3",
+       "es": "Aquí hay un libro.",
+       "lv": "Hei läit e Buch."
+      },
+      {
+       "id": "g5.4",
+       "lv": "Wann eppes hänkt, kann een *cuelga* soen."
+      },
+      {
+       "id": "g5.5",
+       "es": "Allí cuelga una pizarra.",
+       "lv": "Do hänkt eng Tafel."
+      },
+      {
+       "id": "g5.6",
+       "lv": "No *hay* steet meeschtens *un* oder *una*, net *el* oder *la*. D’Form *hay* bleift och am Plural gläich: *hay dos libros*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Iwwersetz",
+   "intro": "So et op Spuenesch. Duerno gesäis du d’Äntwert op der Kaart.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Rechens du?",
+       "es": "¿Haces cuentas?",
+       "also": [
+        "¿Tú haces cuentas?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Nee, ech rechnen net, ech zeechnen.",
+       "es": "No, no hago cuentas, dibujo."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Wat steet do?",
+       "es": "¿Qué hay allí?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Do steet en Dësch.",
+       "es": "Allí hay una mesa."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Wat läit hei?",
+       "es": "¿Qué hay aquí?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Hei läit e Buch.",
+       "es": "Aquí hay un libro."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Ass d’Buch dënn?",
+       "es": "¿Es fino el libro?",
+       "also": [
+        "¿El libro es fino?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Nee, d’Buch ass déck.",
+       "es": "No, el libro es grueso."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Wat ass dënn?",
+       "es": "¿Qué es fino?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "D’Heft ass dënn.",
+       "es": "El cuaderno es fino."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Wéi ass d’Bänk?",
+       "es": "¿Cómo es el banco?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "D’Bänk ass niddereg.",
+       "es": "El banco es bajo."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Wéi ass den Dësch?",
+       "es": "¿Cómo es la mesa?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Den Dësch ass héich.",
+       "es": "La mesa es alta."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Läit do en Heft?",
+       "es": "¿Hay un cuaderno allí?",
+       "also": [
+        "¿Allí hay un cuaderno?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Jo, do läit en Heft.",
+       "es": "Sí, allí hay un cuaderno."
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Kënnt de Pablo?",
+       "es": "¿Viene Pablo?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Nee, de Pablo kënnt net, hie steet.",
+       "es": "No, Pablo no viene, está de pie."
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Wat hänkt hei?",
+       "es": "¿Qué cuelga aquí?"
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Hei hänkt e Bild.",
+       "es": "Aquí cuelga un cuadro."
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Wat hänkt do?",
+       "es": "¿Qué cuelga allí?"
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Do hänkt eng Tafel.",
+       "es": "Allí cuelga una pizarra."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

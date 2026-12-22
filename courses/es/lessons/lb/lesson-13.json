@@ -1,0 +1,909 @@
+{
+ "id": "lesson13",
+ "title": "Lektioun 13",
+ "subtitle": "El cuerpo — Kierperdeeler, Turnen, cada a Plural",
+ "intro": "Dräizéngt Lektioun: de Kierper, Kierperdeeler, Turnen, reflexiv Verben a Plural.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Text / Liesen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "La persona tiene una cabeza, un cuello, un torso, dos brazos, dos manos, dos piernas y dos pies.",
+       "lv": "De Mënsch huet e Kapp, en Hals, e Rumpf, zwee Äerm, zwou Hänn, zwee Been an zwee Féiss."
+      },
+      {
+       "id": "d.2",
+       "es": "¿Cómo es la cabeza? La cabeza es redonda.",
+       "lv": "Wéi ass de Kapp? De Kapp ass ronn."
+      },
+      {
+       "id": "d.3",
+       "es": "El cuello es corto.",
+       "lv": "Den Hals ass kuerz."
+      },
+      {
+       "id": "d.4",
+       "es": "El torso es largo.",
+       "lv": "De Rumpf ass laang."
+      },
+      {
+       "id": "d.5",
+       "es": "El brazo también es largo.",
+       "lv": "Den Aarm ass och laang."
+      },
+      {
+       "id": "d.6",
+       "es": "La mano es pequeña.",
+       "lv": "D’Hand ass kleng."
+      },
+      {
+       "id": "d.7",
+       "es": "La pierna es gruesa.",
+       "lv": "D’Been ass déck."
+      },
+      {
+       "id": "d.8",
+       "es": "El pie es fino.",
+       "lv": "De Fouss ass dënn."
+      },
+      {
+       "id": "d.9",
+       "es": "El pecho está delante, pero la espalda está detrás.",
+       "lv": "D’Broscht ass vir, awer de Réck ass hannen."
+      },
+      {
+       "id": "d.10",
+       "es": "Cada mano tiene cinco dedos.",
+       "lv": "All Hand huet fënnef Fanger."
+      },
+      {
+       "id": "d.11",
+       "es": "Las dos manos tienen diez dedos.",
+       "lv": "Déi zwou Hänn hunn zéng Fanger."
+      },
+      {
+       "id": "d.12",
+       "es": "Cada pie tiene cinco dedos.",
+       "lv": "All Fouss huet fënnef Zéiwen."
+      },
+      {
+       "id": "d.13",
+       "es": "Los dos pies tienen diez dedos.",
+       "lv": "Déi zwee Féiss hunn zéng Zéiwen."
+      },
+      {
+       "id": "d.14",
+       "es": "Cada dedo tiene una uña.",
+       "lv": "All Fanger huet en Neel."
+      },
+      {
+       "id": "d.15",
+       "es": "Me corto y me limpio las uñas a menudo.",
+       "lv": "Ech schneiden a botze mir dacks d’Neel."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Wierder",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "el cuerpo",
+       "lv": "de Kierper",
+       "ipa": "él KUÉRpo"
+      },
+      {
+       "id": "v.2",
+       "es": "la persona",
+       "lv": "de Mënsch",
+       "ipa": "la pérSSOna"
+      },
+      {
+       "id": "v.3",
+       "es": "la cabeza",
+       "lv": "de Kapp",
+       "ipa": "la kaBÉtha"
+      },
+      {
+       "id": "v.4",
+       "es": "el cuello",
+       "lv": "den Hals",
+       "ipa": "él KUÉjo"
+      },
+      {
+       "id": "v.5",
+       "es": "el torso",
+       "lv": "de Rumpf",
+       "ipa": "él TORsso"
+      },
+      {
+       "id": "v.6",
+       "es": "el brazo",
+       "lv": "den Aarm",
+       "ipa": "él BRAtho"
+      },
+      {
+       "id": "v.7",
+       "es": "la mano, las manos",
+       "lv": "d’Hand, d’Hänn",
+       "ipa": "la MAno, las MAnos"
+      },
+      {
+       "id": "v.8",
+       "es": "la pierna, las piernas",
+       "lv": "d’Been, d’Been (Plural)",
+       "ipa": "la PJÉRna, las PJÉRnas"
+      },
+      {
+       "id": "v.9",
+       "es": "el pie, los pies",
+       "lv": "de Fouss, d’Féiss",
+       "ipa": "él pjé, los pjés"
+      },
+      {
+       "id": "v.10",
+       "es": "redondo",
+       "lv": "ronn",
+       "ipa": "rréDONdo"
+      },
+      {
+       "id": "v.11",
+       "es": "largo",
+       "lv": "laang",
+       "ipa": "LARgo"
+      },
+      {
+       "id": "v.12",
+       "es": "corto",
+       "lv": "kuerz",
+       "ipa": "KORto"
+      },
+      {
+       "id": "v.13",
+       "es": "grueso",
+       "lv": "déck",
+       "ipa": "GRUÉsso"
+      },
+      {
+       "id": "v.14",
+       "es": "fino",
+       "lv": "dënn",
+       "ipa": "FIno"
+      },
+      {
+       "id": "v.15",
+       "es": "el pecho",
+       "lv": "d’Broscht",
+       "ipa": "él PÉtscho"
+      },
+      {
+       "id": "v.16",
+       "es": "delante",
+       "lv": "vir",
+       "ipa": "déLANté"
+      },
+      {
+       "id": "v.17",
+       "es": "la espalda",
+       "lv": "de Réck",
+       "ipa": "la ésPALda"
+      },
+      {
+       "id": "v.18",
+       "es": "detrás",
+       "lv": "hannen",
+       "ipa": "déTRAS"
+      },
+      {
+       "id": "v.19",
+       "es": "¿dónde?",
+       "lv": "wou?",
+       "ipa": "DONdé"
+      },
+      {
+       "id": "v.20",
+       "es": "cada",
+       "lv": "all, jiddwer",
+       "ipa": "KAda"
+      },
+      {
+       "id": "v.21",
+       "es": "el dedo",
+       "lv": "de Fanger",
+       "ipa": "él DÉdo"
+      },
+      {
+       "id": "v.22",
+       "es": "el dedo del pie",
+       "lv": "den Zéif",
+       "ipa": "él DÉdo dél pjé"
+      },
+      {
+       "id": "v.23",
+       "es": "los dos, ambos",
+       "lv": "béid",
+       "ipa": "los dos, AMbos"
+      },
+      {
+       "id": "v.24",
+       "es": "la uña, las uñas",
+       "lv": "den Neel, d’Neel",
+       "ipa": "la Unja, las Unjas"
+      },
+      {
+       "id": "v.25",
+       "es": "cortar",
+       "lv": "schneiden, ofschneiden",
+       "ipa": "korTAR"
+      },
+      {
+       "id": "v.26",
+       "es": "limpiar",
+       "lv": "botzen",
+       "ipa": "limPJAR"
+      },
+      {
+       "id": "v.27",
+       "es": "hacer gimnasia",
+       "lv": "turnen",
+       "ipa": "aTHÉR chimNAssja"
+      },
+      {
+       "id": "v.28",
+       "es": "levantar",
+       "lv": "hiewen",
+       "ipa": "lébanTAR"
+      },
+      {
+       "id": "v.29",
+       "es": "dar",
+       "lv": "ginn",
+       "ipa": "dar"
+      },
+      {
+       "id": "v.30",
+       "es": "el paso",
+       "lv": "de Schratt",
+       "ipa": "él PAsso"
+      },
+      {
+       "id": "v.31",
+       "es": "quedarse",
+       "lv": "bleiwen",
+       "ipa": "kéDARssé"
+      },
+      {
+       "id": "v.32",
+       "es": "darse la vuelta",
+       "lv": "sech ëmdréinen",
+       "ipa": "DARssé la BUÉLta"
+      },
+      {
+       "id": "v.33",
+       "es": "estirar",
+       "lv": "ausstrecken",
+       "ipa": "éstiRAR"
+      },
+      {
+       "id": "v.34",
+       "es": "bajar",
+       "lv": "erofloossen",
+       "ipa": "baCHAR"
+      },
+      {
+       "id": "v.35",
+       "es": "girar",
+       "lv": "dréinen",
+       "ipa": "chiRAR"
+      },
+      {
+       "id": "v.36",
+       "es": "a la izquierda",
+       "lv": "no lénks",
+       "ipa": "a la ithKJÉRda"
+      },
+      {
+       "id": "v.37",
+       "es": "a la derecha",
+       "lv": "no riets",
+       "ipa": "a la déRÉtscha"
+      },
+      {
+       "id": "v.38",
+       "es": "mantener",
+       "lv": "halen",
+       "ipa": "mantéNÉR"
+      },
+      {
+       "id": "v.39",
+       "es": "recto",
+       "lv": "riicht",
+       "ipa": "RRÉKto"
+      },
+      {
+       "id": "v.40",
+       "es": "respirar",
+       "lv": "otmen",
+       "ipa": "rréspiRAR"
+      },
+      {
+       "id": "v.41",
+       "es": "hondo",
+       "lv": "déif",
+       "ipa": "ONdo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Aussprooch",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "De Buschtaf z gëtt a Spuenien ausgeschwat wéi th: *cabeza* (kaBÉtha), *brazo* (BRAtho), *izquierda* (ithKJÉRda)."
+      },
+      {
+       "id": "i.2",
+       "lv": "De Buschtaf g gëtt virun e an i ausgeschwat wéi ch a „Buch“: *gimnasia* (chimNAssja), *girar* (chiRAR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "D’Diphthongen ue an ie ginn an enger Silb ausgeschwat: *cuello* (KUÉjo), *pierna* (PJÉRna), *vuelta* (BUÉLta)."
+      },
+      {
+       "id": "i.4",
+       "lv": "De Buschtaf h gëtt net ausgeschwat: *hondo* (ONdo), *hacer* (aTHÉR)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammaire",
+   "groups": [
+    {
+     "title": "e → ie an o → ue am Present",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Wéi bei *tener*, *poder* a *contar* ännert sech bei e puer Verben de Stammvokal an der betounter Silb."
+      },
+      {
+       "id": "g1.2",
+       "es": "mantener — mantengo, mantienes, mantiene",
+       "lv": "halen — ech halen, du häls, hien hält"
+      },
+      {
+       "id": "g1.3",
+       "es": "cerrar — cierro, cierras, cierra",
+       "lv": "zoumaachen — ech maachen zou, du méchs zou, hie mécht zou"
+      },
+      {
+       "id": "g1.4",
+       "es": "contar — cuento, cuentas, cuenta",
+       "lv": "zielen — ech zielen, du ziels, hien zielt"
+      }
+     ]
+    },
+    {
+     "title": "D’reflexiv Verb: *darse la vuelta* — sech ëmdréinen",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "yo me doy la vuelta",
+       "lv": "ech dréine mech ëm"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú te das la vuelta",
+       "lv": "du dréins dech ëm"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella se da la vuelta",
+       "lv": "hien / si dréint sech ëm"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros nos damos la vuelta",
+       "lv": "mir dréinen eis ëm"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros os dais la vuelta",
+       "lv": "dir dréint iech ëm"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas se dan la vuelta",
+       "lv": "si dréine sech ëm"
+      }
+     ],
+     "id": "g-vuelta"
+    },
+    {
+     "title": "Den Imperativ vun *darse la vuelta*",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "¡date la vuelta!",
+       "lv": "dréin dech ëm!"
+      },
+      {
+       "id": "g3.2",
+       "es": "¡daos la vuelta!",
+       "lv": "dréint iech ëm! (zu Frënn)"
+      },
+      {
+       "id": "g3.3",
+       "es": "Señora García, ¡dese la vuelta!",
+       "lv": "Madame García, dréint Iech ëm!"
+      }
+     ],
+     "id": "g-pav1"
+    },
+    {
+     "title": "*respirar* — otmen",
+     "items": [
+      {
+       "id": "g4.1",
+       "es": "yo respiro",
+       "lv": "ech otmen"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú respiras",
+       "lv": "du otems"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella respira",
+       "lv": "hien / si otemt"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros respiramos",
+       "lv": "mir otmen"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros respiráis",
+       "lv": "dir otemt"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas respiran",
+       "lv": "si otmen"
+      }
+     ],
+     "id": "g-resp"
+    },
+    {
+     "title": "Den Imperativ vu *respirar*",
+     "items": [
+      {
+       "id": "g5.1",
+       "es": "Pablo, ¡respira hondo!",
+       "lv": "Pablo, otem déif!"
+      },
+      {
+       "id": "g5.2",
+       "es": "Pablo y Pedro, ¡respirad hondo!",
+       "lv": "Pablo a Pedro, otemt déif!"
+      },
+      {
+       "id": "g5.3",
+       "es": "Señora García, ¡respire hondo!",
+       "lv": "Madame García, otemt déif!"
+      }
+     ],
+     "id": "g-pav2"
+    },
+    {
+     "title": "Kierperdeeler",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Bei Kierperdeeler steet am Spuenesche meeschtens den Artikel, net *mi*, *tu*: *Me corto las uñas.* — Ech schneide mir d’Neel. *Levanto la mano.* — Ech hiewen d’Hand."
+      }
+     ]
+    },
+    {
+     "title": "*cada* — all, jiddwer",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*cada* bleift am Geschlecht an an der Zuel ëmmer gläich."
+      },
+      {
+       "id": "g7.2",
+       "es": "cada dedo, cada mano, cada pie",
+       "lv": "all Fanger, all Hand, all Fouss"
+      },
+      {
+       "id": "g7.3",
+       "lv": "„All“ mam Plural heescht *todos los*, *todas las*: *todos los dedos* — all d’Fanger."
+      }
+     ]
+    },
+    {
+     "title": "Plural mat -s",
+     "items": [
+      {
+       "id": "g8.1",
+       "es": "el brazo — los brazos",
+       "lv": "den Aarm — d’Äerm"
+      },
+      {
+       "id": "g8.2",
+       "es": "la mano — las manos",
+       "lv": "d’Hand — d’Hänn"
+      },
+      {
+       "id": "g8.3",
+       "es": "el pie — los pies",
+       "lv": "de Fouss — d’Féiss"
+      },
+      {
+       "id": "g8.4",
+       "es": "la pierna — las piernas",
+       "lv": "d’Been — d’Been"
+      }
+     ]
+    },
+    {
+     "title": "Plural mat -es",
+     "items": [
+      {
+       "id": "g9.1",
+       "es": "el árbol — los árboles",
+       "lv": "de Bam — d’Beem"
+      },
+      {
+       "id": "g9.2",
+       "es": "la mujer — las mujeres",
+       "lv": "d’Fra — d’Fraen"
+      },
+      {
+       "id": "g9.3",
+       "es": "la flor — las flores",
+       "lv": "d’Blumm — d’Blummen"
+      },
+      {
+       "id": "g9.4",
+       "es": "la pared — las paredes",
+       "lv": "d’Wand — d’Wänn"
+      }
+     ]
+    },
+    {
+     "title": "Déi weiblech Form op -a",
+     "items": [
+      {
+       "id": "g10.1",
+       "lv": "Weiblech Wierder op -a kréien am Plural -s."
+      },
+      {
+       "id": "g10.2",
+       "es": "el profesor — la profesora — las profesoras",
+       "lv": "de Léierer — d’Léierin — d’Léierinnen"
+      },
+      {
+       "id": "g10.3",
+       "es": "el alumno — la alumna — las alumnas",
+       "lv": "de Schüler — d’Schülerin — d’Schülerinnen"
+      },
+      {
+       "id": "g10.4",
+       "es": "el obrero — la obrera — las obreras",
+       "lv": "den Aarbechter — d’Aarbechterin — d’Aarbechterinnen"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Exercice",
+   "intro": "Änner de Saz: ech → hien → mir.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "Levanto las piernas. → Levanta las piernas. → Levantamos las piernas.",
+       "lv": "ech → hien → mir"
+      },
+      {
+       "id": "u.2",
+       "es": "Levanto los brazos. → Levanta los brazos. → Levantamos los brazos.",
+       "lv": "ech → hien → mir"
+      },
+      {
+       "id": "u.3",
+       "es": "Doy dos pasos. → Da dos pasos. → Damos dos pasos.",
+       "lv": "ech → hien → mir"
+      },
+      {
+       "id": "u.4",
+       "es": "Me quedo de pie. → Se queda de pie. → Nos quedamos de pie.",
+       "lv": "ech → hien → mir"
+      },
+      {
+       "id": "u.5",
+       "es": "Me doy la vuelta. → Se da la vuelta. → Nos damos la vuelta.",
+       "lv": "ech → hien → mir"
+      },
+      {
+       "id": "u.6",
+       "es": "Estiro un brazo. → Estira un brazo. → Estiramos un brazo.",
+       "lv": "ech → hien → mir"
+      },
+      {
+       "id": "u.7",
+       "es": "Estiro los dos brazos. → Estira los dos brazos. → Estiramos los dos brazos.",
+       "lv": "ech → hien → mir"
+      },
+      {
+       "id": "u.8",
+       "es": "Bajo los dos brazos. → Baja los dos brazos. → Bajamos los dos brazos.",
+       "lv": "ech → hien → mir"
+      },
+      {
+       "id": "u.9",
+       "es": "Giro la cabeza a la izquierda. → Gira la cabeza a la izquierda. → Giramos la cabeza a la izquierda.",
+       "lv": "ech → hien → mir"
+      },
+      {
+       "id": "u.10",
+       "es": "Giro la cabeza a la derecha. → Gira la cabeza a la derecha. → Giramos la cabeza a la derecha.",
+       "lv": "ech → hien → mir"
+      },
+      {
+       "id": "u.11",
+       "es": "Mantengo la cabeza recta. → Mantiene la cabeza recta. → Mantenemos la cabeza recta.",
+       "lv": "ech → hien → mir"
+      },
+      {
+       "id": "u.12",
+       "es": "Respiro hondo. → Respira hondo. → Respiramos hondo.",
+       "lv": "ech → hien → mir"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Iwwersetz",
+   "intro": "So et op Spuenesch. Duerno gesäis du d’Äntwert op der Kaart.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Wéi vill Äerm huet de Mënsch?",
+       "es": "¿Cuántos brazos tiene una persona?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Wéi vill Been hues du?",
+       "es": "¿Cuántas piernas tienes?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Wéi ass de Kapp?",
+       "es": "¿Cómo es la cabeza?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Wéi ass de Rumpf?",
+       "es": "¿Cómo es el torso?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Wéi ass den Aarm?",
+       "es": "¿Cómo es el brazo?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Wéi ass d’Been?",
+       "es": "¿Cómo es la pierna?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Den Aarm ass kleng, awer d’Been ass grouss.",
+       "es": "El brazo es pequeño, pero la pierna es grande."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Wou ass d’Broscht?",
+       "es": "¿Dónde está el pecho?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Wou ass de Réck?",
+       "es": "¿Dónde está la espalda?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "D’Broscht ass vir, de Réck ass hannen.",
+       "es": "El pecho está delante, la espalda está detrás."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Wéi vill Fanger huet d’Hand?",
+       "es": "¿Cuántos dedos tiene la mano?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "D’Hand huet fënnef Fanger.",
+       "es": "La mano tiene cinco dedos."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Wéi vill Fanger hunn zwou Hänn?",
+       "es": "¿Cuántos dedos tienen las dos manos?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Zwou Hänn hunn zéng Fanger.",
+       "es": "Las dos manos tienen diez dedos."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Wat huet de Fanger?",
+       "es": "¿Qué tiene el dedo?"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "De Fanger huet en Neel.",
+       "es": "El dedo tiene una uña."
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Wat méchs du?",
+       "es": "¿Qué haces?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Ech schneiden a botzen d’Neel.",
+       "es": "Me corto y me limpio las uñas."
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Wat mécht de Pablo?",
+       "es": "¿Qué hace Pablo?"
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Hien turnt.",
+       "es": "Hace gimnasia."
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Wéi turne si?",
+       "es": "¿Cómo hacen gimnasia?"
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Si hiewen d’Been an d’Äerm.",
+       "es": "Levantan las piernas y los brazos."
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Si strecken déi zwee Äerm aus.",
+       "es": "Estiran los dos brazos.",
+       "also": [
+        "Estiran ambos brazos."
+       ]
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Si loossen déi zwee Äerm erof.",
+       "es": "Bajan los dos brazos.",
+       "also": [
+        "Bajan ambos brazos."
+       ]
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "Si dréinen de Kapp no riets.",
+       "es": "Giran la cabeza a la derecha."
+      },
+      {
+       "id": "t.26",
+       "type": "translate",
+       "lv": "Wien otemt déif?",
+       "es": "¿Quién respira hondo?"
+      },
+      {
+       "id": "t.27",
+       "type": "translate",
+       "lv": "De Javier an d’Ana otmen déif.",
+       "es": "Javier y Ana respiran hondo."
+      },
+      {
+       "id": "t.28",
+       "type": "translate",
+       "lv": "Turnt de Roberto och?",
+       "es": "¿Roberto también hace gimnasia?",
+       "also": [
+        "¿Hace gimnasia también Roberto?"
+       ]
+      },
+      {
+       "id": "t.29",
+       "type": "translate",
+       "lv": "Nee, de Roberto an de Juan turnen net.",
+       "es": "No, Roberto y Juan no hacen gimnasia."
+      },
+      {
+       "id": "t.30",
+       "type": "translate",
+       "lv": "Roberto, turn!",
+       "es": "Roberto, ¡haz gimnasia!"
+      },
+      {
+       "id": "t.31",
+       "type": "translate",
+       "lv": "Roberto a Juan, turnt!",
+       "es": "Roberto y Juan, ¡haced gimnasia!"
+      },
+      {
+       "id": "t.32",
+       "type": "translate",
+       "lv": "Madame García, turnt!",
+       "es": "Señora García, ¡haga gimnasia!"
+      },
+      {
+       "id": "t.33",
+       "type": "translate",
+       "lv": "Maacht zwee Schrëtt an da bleift stoen!",
+       "es": "¡Dé dos pasos y después quédese de pie!"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

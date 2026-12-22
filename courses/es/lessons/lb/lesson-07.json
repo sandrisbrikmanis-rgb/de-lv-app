@@ -1,0 +1,454 @@
+{
+ "id": "lesson7",
+ "title": "Lektioun 7",
+ "subtitle": "Imperativ, Héiflechkeetsform a Plural",
+ "intro": "Siwent Lektioun: Imperativ, Héiflechkeetsform a Plural.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogen / Sätz",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Luis, ¡canta una canción! ¿Qué haces? Canto una canción.",
+       "lv": "Luis, sang e Lidd! Wat méchs du? Ech sangen e Lidd."
+      },
+      {
+       "id": "d.2",
+       "es": "Luis y Elena, ¡cantad una canción! ¿Qué hacéis? Cantamos una canción.",
+       "lv": "Luis an Elena, sangt e Lidd! Wat maacht dir? Mir sangen e Lidd."
+      },
+      {
+       "id": "d.3",
+       "es": "Señora García, ¡cante una canción, por favor! ¿Qué hace usted? Canto una canción.",
+       "lv": "Madame García, sangt w.e.g. e Lidd! Wat maacht Dir? Ech sangen e Lidd."
+      },
+      {
+       "id": "d.4",
+       "es": "Luis, ¡cuenta los platos! ¿Qué hace Luis? Cuenta los platos.",
+       "lv": "Luis, ziel d’Telleren! Wat mécht de Luis? Hien zielt d’Telleren."
+      },
+      {
+       "id": "d.5",
+       "es": "Luis y Elena, ¡contad los platos! ¿Qué hacen Luis y Elena? Cuentan los platos.",
+       "lv": "Luis an Elena, zielt d’Telleren! Wat maachen de Luis an d’Elena? Si zielen d’Telleren."
+      },
+      {
+       "id": "d.6",
+       "es": "Señora García, ¡cuente los platos, por favor!",
+       "lv": "Madame García, zielt w.e.g. d’Telleren!"
+      },
+      {
+       "id": "d.7",
+       "es": "Luis, ¡abre la ventana! ¿Qué hace Luis? Abre la ventana.",
+       "lv": "Luis, maach d’Fënster op! Wat mécht de Luis? Hie mécht d’Fënster op."
+      },
+      {
+       "id": "d.8",
+       "es": "Luis y Elena, ¡abrid las ventanas! ¿Qué hacen Luis y Elena? Abren las ventanas.",
+       "lv": "Luis an Elena, maacht d’Fënsteren op! Wat maachen de Luis an d’Elena? Si maachen d’Fënsteren op."
+      },
+      {
+       "id": "d.9",
+       "es": "Señora García, ¡abra todas las ventanas, por favor!",
+       "lv": "Madame García, maacht w.e.g. all d’Fënsteren op!"
+      },
+      {
+       "id": "d.10",
+       "es": "La señora García abre todas las ventanas.",
+       "lv": "D’Madame García mécht all d’Fënsteren op."
+      },
+      {
+       "id": "d.11",
+       "es": "Es el espejo. Son los espejos.",
+       "lv": "Dat ass de Spigel. Dat sinn d’Spigelen."
+      },
+      {
+       "id": "d.12",
+       "es": "Es el trapo. Son los trapos.",
+       "lv": "Dat ass de Lomp. Dat sinn d’Lompen."
+      },
+      {
+       "id": "d.13",
+       "es": "Es la pala de cavar. Son las palas de cavar.",
+       "lv": "Dat ass de Spuet. Dat sinn d’Spueten."
+      },
+      {
+       "id": "d.14",
+       "es": "Es la escoba. Son las escobas.",
+       "lv": "Dat ass de Biesem. Dat sinn d’Biesemen."
+      },
+      {
+       "id": "d.15",
+       "es": "Es la pala. Son las palas.",
+       "lv": "Dat ass d’Schëpp. Dat sinn d’Schëppen."
+      },
+      {
+       "id": "d.16",
+       "es": "Es el cuenco. Son los cuencos.",
+       "lv": "Dat ass d’Schossel. Dat sinn d’Schosselen."
+      },
+      {
+       "id": "d.17",
+       "es": "Es la habitación. Son las habitaciones.",
+       "lv": "Dat ass d’Zëmmer. Dat sinn d’Zëmmeren."
+      },
+      {
+       "id": "d.18",
+       "es": "Es la orilla. Son las orillas.",
+       "lv": "Dat ass d’Ufer. Dat sinn d’Uferen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Wierder",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "cantar",
+       "lv": "sangen",
+       "ipa": "kanTAR"
+      },
+      {
+       "id": "v.2",
+       "es": "¡canta!",
+       "lv": "sang!",
+       "ipa": "KANta"
+      },
+      {
+       "id": "v.3",
+       "es": "¡cantad!",
+       "lv": "sangt! (zu Frënn)",
+       "ipa": "kanTAD"
+      },
+      {
+       "id": "v.4",
+       "es": "¡cante usted!",
+       "lv": "sangt! (héiflech)",
+       "ipa": "KANté usTÉD"
+      },
+      {
+       "id": "v.5",
+       "es": "la canción",
+       "lv": "d’Lidd",
+       "ipa": "la kanTHJON"
+      },
+      {
+       "id": "v.6",
+       "es": "usted",
+       "lv": "Dir",
+       "ipa": "usTÉD"
+      },
+      {
+       "id": "v.7",
+       "es": "contar",
+       "lv": "zielen",
+       "ipa": "konTAR"
+      },
+      {
+       "id": "v.8",
+       "es": "la señora",
+       "lv": "d’Madamm; Madame (virum Numm)",
+       "ipa": "la sséNJOra"
+      },
+      {
+       "id": "v.9",
+       "es": "abrir",
+       "lv": "opmaachen",
+       "ipa": "aBRIR"
+      },
+      {
+       "id": "v.10",
+       "es": "la ventana",
+       "lv": "d’Fënster",
+       "ipa": "la bénTAna"
+      },
+      {
+       "id": "v.11",
+       "es": "todos, todas",
+       "lv": "all",
+       "ipa": "TOdos, TOdas"
+      },
+      {
+       "id": "v.12",
+       "es": "el espejo",
+       "lv": "de Spigel",
+       "ipa": "él ésPÉcho"
+      },
+      {
+       "id": "v.13",
+       "es": "el trapo",
+       "lv": "de Lomp",
+       "ipa": "él TRApo"
+      },
+      {
+       "id": "v.14",
+       "es": "la pala de cavar",
+       "lv": "de Spuet",
+       "ipa": "la PAla dé kaBAR"
+      },
+      {
+       "id": "v.15",
+       "es": "la escoba",
+       "lv": "de Biesem",
+       "ipa": "la ésKOba"
+      },
+      {
+       "id": "v.16",
+       "es": "la pala",
+       "lv": "d’Schëpp",
+       "ipa": "la PAla"
+      },
+      {
+       "id": "v.17",
+       "es": "el cuenco",
+       "lv": "d’Schossel",
+       "ipa": "él KUÉNko"
+      },
+      {
+       "id": "v.18",
+       "es": "la habitación",
+       "lv": "d’Zëmmer",
+       "ipa": "la abitaTHJON"
+      },
+      {
+       "id": "v.19",
+       "es": "la orilla",
+       "lv": "d’Ufer",
+       "ipa": "la oRIja"
+      },
+      {
+       "id": "v.20",
+       "es": "por favor",
+       "lv": "wann ech gelift",
+       "ipa": "por faBOR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Aussprooch",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "De Buschtaf c gëtt virun a, o, u a viru Konsonanten ausgeschwat wéi k: *canta* (KANta), *escoba* (ésKOba), *cuenco* (KUÉNko)."
+      },
+      {
+       "id": "i.2",
+       "lv": "De Buschtaf c gëtt a Spuenie virun e an i ausgeschwat wéi th: *canción* (kanTHJON), *habitación* (abitaTHJON)."
+      },
+      {
+       "id": "i.3",
+       "lv": "De Buschtaf d gëtt um Enn vum Wuert ganz schwaach ausgeschwat: *usted* (usTÉD), *cantad* (kanTAD)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammaire",
+   "groups": [
+    {
+     "title": "1. Imperativ: *tú*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Den Imperativ fir eng Persoun (*tú*) ass meeschtens déi selwecht Form wéi déi fir *él* am Present."
+      },
+      {
+       "id": "g1.2",
+       "es": "¡canta!, ¡cuenta!, ¡abre!, ¡responde!",
+       "lv": "sang!, ziel!, maach op!, äntwer!"
+      },
+      {
+       "id": "g1.3",
+       "lv": "Bei e puer Verben ass den Imperativ kuerz, an et muss een en auswenneg léieren."
+      },
+      {
+       "id": "g1.4",
+       "es": "¡ven!, ¡ve!, ¡haz!, ¡sal!",
+       "lv": "komm! (venir), géi! (ir), maach! (hacer), géi eraus! (salir)"
+      }
+     ]
+    },
+    {
+     "title": "2. Imperativ: *vosotros*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Den Imperativ fir méi Frënn: Amplaz vum -r vun der Grondform schreift een -d. De Pronome seet een net."
+      },
+      {
+       "id": "g2.2",
+       "es": "¡cantad!, ¡contad!, ¡abrid!, ¡responded!, ¡venid!, ¡id!",
+       "lv": "sangt!, zielt!, maacht op!, äntwert!, kommt!, gitt!"
+      }
+     ],
+     "id": "g-vos"
+    },
+    {
+     "title": "3. D’Héiflechkeetsform *usted*",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Bei der héiflecher Uried hu Verben op -ar d’Endung -e a Verben op -er an -ir d’Endung -a. *usted* kann nom Verb stoen."
+      },
+      {
+       "id": "g3.2",
+       "es": "¡cante usted!, ¡cuente!, ¡abra!, ¡responda!, ¡venga!, ¡vaya!",
+       "lv": "sangt!, zielt!, maacht op!, äntwert!, kommt!, gitt! (héiflech)"
+      },
+      {
+       "id": "g3.3",
+       "lv": "Wann ee méi Persounen héiflech uschwätzt, kënnt -n dobäi: *¡canten!, ¡abran!*. Bei *usted* an *ustedes* huet d’Verb déi selwecht Form wéi bei *él* an *ellos*: *¿Qué hace usted?*"
+      }
+     ],
+     "id": "g-usted"
+    },
+    {
+     "title": "4. o → ue: *contar*",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "An der betounter Silb steet ue amplaz o, änlech wéi bei *jugar* (u → ue)."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo cuento",
+       "lv": "ech zielen"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú cuentas",
+       "lv": "du ziels"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella cuenta",
+       "lv": "hien / si zielt"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros contamos",
+       "lv": "mir zielen"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros contáis",
+       "lv": "dir zielt"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas cuentan",
+       "lv": "si zielen"
+      }
+     ],
+     "id": "g-contar"
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Exercice",
+   "intro": "Nenn d’Forme vum Imperativ: du, dir (zu Frënn), Dir (héiflech).",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "preguntar: ¡pregunta! / ¡preguntad! / ¡pregunte!",
+       "lv": "froen — du / dir (zu Frënn) / Dir (héiflech)"
+      },
+      {
+       "id": "u.2",
+       "es": "responder: ¡responde! / ¡responded! / ¡responda!",
+       "lv": "äntweren — du / dir (zu Frënn) / Dir (héiflech)"
+      },
+      {
+       "id": "u.3",
+       "es": "elogiar: ¡elogia! / ¡elogiad! / ¡elogie!",
+       "lv": "luewen — du / dir (zu Frënn) / Dir (héiflech)"
+      },
+      {
+       "id": "u.4",
+       "es": "amar: ¡ama! / ¡amad! / ¡ame!",
+       "lv": "gär hunn — du / dir (zu Frënn) / Dir (héiflech)"
+      },
+      {
+       "id": "u.5",
+       "es": "contar: ¡cuenta! / ¡contad! / ¡cuente!",
+       "lv": "zielen — du / dir (zu Frënn) / Dir (héiflech)"
+      },
+      {
+       "id": "u.6",
+       "es": "mostrar: ¡muestra! / ¡mostrad! / ¡muestre!",
+       "lv": "weisen — du / dir (zu Frënn) / Dir (héiflech)"
+      },
+      {
+       "id": "u.7",
+       "es": "dibujar: ¡dibuja! / ¡dibujad! / ¡dibuje!",
+       "lv": "zeechnen — du / dir (zu Frënn) / Dir (héiflech)"
+      },
+      {
+       "id": "u.8",
+       "es": "hacer cuentas: ¡haz cuentas! / ¡haced cuentas! / ¡haga cuentas!",
+       "lv": "rechnen — du / dir (zu Frënn) / Dir (héiflech)"
+      },
+      {
+       "id": "u.9",
+       "es": "trabajar: ¡trabaja! / ¡trabajad! / ¡trabaje!",
+       "lv": "schaffen — du / dir (zu Frënn) / Dir (héiflech)"
+      },
+      {
+       "id": "u.10",
+       "es": "venir: ¡ven! / ¡venid! / ¡venga!",
+       "lv": "kommen — du / dir (zu Frënn) / Dir (héiflech)"
+      },
+      {
+       "id": "u.11",
+       "es": "ir: ¡ve! / ¡id! / ¡vaya!",
+       "lv": "goen — du / dir (zu Frënn) / Dir (héiflech)"
+      },
+      {
+       "id": "u.12",
+       "es": "estar de pie: ¡estate de pie! / ¡estad de pie! / ¡esté de pie!",
+       "lv": "stoen — du / dir (zu Frënn) / Dir (héiflech)"
+      },
+      {
+       "id": "u.13",
+       "es": "abrir: ¡abre! / ¡abrid! / ¡abra!",
+       "lv": "opmaachen — du / dir (zu Frënn) / Dir (héiflech)"
+      },
+      {
+       "id": "u.14",
+       "es": "cantar: ¡canta! / ¡cantad! / ¡cante!",
+       "lv": "sangen — du / dir (zu Frënn) / Dir (héiflech)"
+      },
+      {
+       "id": "u.15",
+       "es": "hacer: ¡haz! / ¡haced! / ¡haga!",
+       "lv": "maachen — du / dir (zu Frënn) / Dir (héiflech)"
+      },
+      {
+       "id": "u.16",
+       "es": "coger: ¡coge! / ¡coged! / ¡coja!",
+       "lv": "huelen — du / dir (zu Frënn) / Dir (héiflech)"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

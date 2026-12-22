@@ -1,0 +1,557 @@
+{
+ "id": "lesson9",
+ "title": "Lektioun 9",
+ "subtitle": "Méi Saachen, este / aquel, Singular a Plural",
+ "intro": "Néngt Lektioun: Plural vun de Substantiver, d’Demonstrativpronomen este an aquel, Exercicen an Iwwersetzen.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogen / Sätz",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Aquí hay varios cuadernos.",
+       "lv": "Hei leien e puer Hefter."
+      },
+      {
+       "id": "d.2",
+       "es": "Allí hay varios lápices.",
+       "lv": "Do leien e puer Bläistëfter."
+      },
+      {
+       "id": "d.3",
+       "es": "Cojo un cuaderno.",
+       "lv": "Ech huelen en Heft."
+      },
+      {
+       "id": "d.4",
+       "es": "Abro el cuaderno.",
+       "lv": "Ech maachen d’Heft op."
+      },
+      {
+       "id": "d.5",
+       "es": "Cojo también un lápiz.",
+       "lv": "Ech huelen och e Bläistëft."
+      },
+      {
+       "id": "d.6",
+       "es": "Le saco punta al lápiz.",
+       "lv": "Ech maachen de Bläistëft spatz."
+      },
+      {
+       "id": "d.7",
+       "es": "Me siento y escribo despacio.",
+       "lv": "Ech sëtze mech a schreiwe lues."
+      },
+      {
+       "id": "d.8",
+       "es": "Escribo rápido.",
+       "lv": "Ech schreiwe séier."
+      },
+      {
+       "id": "d.9",
+       "es": "Ya no escribo.",
+       "lv": "Ech schreiwen net méi."
+      },
+      {
+       "id": "d.10",
+       "es": "Cierro el cuaderno.",
+       "lv": "Ech maachen d’Heft zou."
+      },
+      {
+       "id": "d.11",
+       "es": "Dejo el lápiz.",
+       "lv": "Ech leeën de Bläistëft of."
+      },
+      {
+       "id": "d.12",
+       "es": "Estoy sentado tranquilamente.",
+       "lv": "Ech sëtze roueg."
+      },
+      {
+       "id": "d.13",
+       "es": "Esta carta es larga.",
+       "lv": "Dëse Bréif ass laang."
+      },
+      {
+       "id": "d.14",
+       "es": "Este libro es grueso.",
+       "lv": "Dëst Buch ass déck."
+      },
+      {
+       "id": "d.15",
+       "es": "Este cuenco está limpio.",
+       "lv": "Dës Schossel ass propper."
+      },
+      {
+       "id": "d.16",
+       "es": "Estas cartas son largas.",
+       "lv": "Dës Bréiwer si laang."
+      },
+      {
+       "id": "d.17",
+       "es": "Aquella carta es corta.",
+       "lv": "Dee Bréif do ass kuerz."
+      },
+      {
+       "id": "d.18",
+       "es": "Aquel libro es fino.",
+       "lv": "Dat Buch do ass dënn."
+      },
+      {
+       "id": "d.19",
+       "es": "Aquel cuenco está sucio.",
+       "lv": "Déi Schossel do ass dreckeg."
+      },
+      {
+       "id": "d.20",
+       "es": "Aquellas cartas son cortas.",
+       "lv": "Déi Bréiwer do si kuerz."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Wierder",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "varios, varias",
+       "lv": "e puer, verschidden",
+       "ipa": "BArjos, BArjas"
+      },
+      {
+       "id": "v.2",
+       "es": "también",
+       "lv": "och",
+       "ipa": "tamBJÉN"
+      },
+      {
+       "id": "v.3",
+       "es": "despacio",
+       "lv": "lues",
+       "ipa": "désPAthjo"
+      },
+      {
+       "id": "v.4",
+       "es": "rápido",
+       "lv": "séier",
+       "ipa": "RRApido"
+      },
+      {
+       "id": "v.5",
+       "es": "más",
+       "lv": "méi",
+       "ipa": "mas"
+      },
+      {
+       "id": "v.6",
+       "es": "ya no",
+       "lv": "net méi",
+       "ipa": "ja no"
+      },
+      {
+       "id": "v.7",
+       "es": "cerrar",
+       "lv": "zoumaachen",
+       "ipa": "théRRAR"
+      },
+      {
+       "id": "v.8",
+       "es": "cierro",
+       "lv": "ech maachen zou",
+       "ipa": "THJÉrro"
+      },
+      {
+       "id": "v.9",
+       "es": "tranquilamente",
+       "lv": "roueg",
+       "ipa": "trankilaMÉNté"
+      },
+      {
+       "id": "v.10",
+       "es": "este, esta",
+       "lv": "dësen, dës, dëst",
+       "ipa": "ÉSté, ÉSta"
+      },
+      {
+       "id": "v.11",
+       "es": "aquel, aquella",
+       "lv": "deen, déi, dat (méi wäit ewech)",
+       "ipa": "aKÉL, aKÉja"
+      },
+      {
+       "id": "v.12",
+       "es": "la carta",
+       "lv": "de Bréif",
+       "ipa": "la KARta"
+      },
+      {
+       "id": "v.13",
+       "es": "las cartas",
+       "lv": "d’Bréiwer",
+       "ipa": "las KARtas"
+      },
+      {
+       "id": "v.14",
+       "es": "largo",
+       "lv": "laang",
+       "ipa": "LARgo"
+      },
+      {
+       "id": "v.15",
+       "es": "corto",
+       "lv": "kuerz",
+       "ipa": "KORto"
+      },
+      {
+       "id": "v.16",
+       "es": "limpio",
+       "lv": "propper",
+       "ipa": "LIMpjo"
+      },
+      {
+       "id": "v.17",
+       "es": "sucio",
+       "lv": "dreckeg",
+       "ipa": "SSUthjo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammaire",
+   "groups": [
+    {
+     "title": "Demonstrativpronomen",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "*este* (dësen) weist op eppes, wat no ass, *aquel* (deen do) op eppes, wat méi wäit ewech ass. Si riichte sech am Geschlecht an an der Zuel nom Substantiv. Et gëtt och *ese* (deen) — fir eppes, wat no beim Nolauschterer ass."
+      },
+      {
+       "id": "g1.2",
+       "es": "este, esta, estos, estas",
+       "lv": "dësen, dës, dëst (Plural: dës)"
+      },
+      {
+       "id": "g1.3",
+       "es": "aquel, aquella, aquellos, aquellas",
+       "lv": "deen, déi, dat (Plural: déi)"
+      }
+     ]
+    },
+    {
+     "title": "Singular",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "este lápiz",
+       "lv": "dëse Bläistëft"
+      },
+      {
+       "id": "g2.2",
+       "es": "aquella goma de borrar",
+       "lv": "dee Gummi do"
+      },
+      {
+       "id": "g2.3",
+       "es": "este cuaderno",
+       "lv": "dëst Heft"
+      },
+      {
+       "id": "g2.4",
+       "lv": "Am Spuenesche sinn d’Formen als direkten Objet déi selwecht: *Cojo este lápiz.*"
+      }
+     ],
+     "id": "g-vsk"
+    },
+    {
+     "title": "Plural",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "estos lápices",
+       "lv": "dës Bläistëfter"
+      },
+      {
+       "id": "g3.2",
+       "es": "aquellas gomas de borrar",
+       "lv": "déi Gummien do"
+      },
+      {
+       "id": "g3.3",
+       "es": "estos cuadernos",
+       "lv": "dës Hefter"
+      }
+     ]
+    },
+    {
+     "title": "Keen Artikel",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Wa virum Substantiv en Demonstrativpronomen oder en Zuelwuert steet, benotzt ee keen Artikel. Ausnam: No *todos*, *todas* steet den Artikel."
+      },
+      {
+       "id": "g4.2",
+       "es": "muchos cuadernos, varios niños, algunos libros",
+       "lv": "vill Hefter, e puer Kanner, e puer Bicher"
+      },
+      {
+       "id": "g4.3",
+       "es": "este alumno, aquella alumna, esta ventana, aquellos cuchillos",
+       "lv": "dëse Schüler, déi Schülerin do, dës Fënster, déi Messeren do"
+      },
+      {
+       "id": "g4.4",
+       "es": "todos los lápices",
+       "lv": "all d’Bläistëfter"
+      }
+     ]
+    },
+    {
+     "title": "*cerrar* — zoumaachen",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "An der betounter Silb steet ie amplaz e, wéi bei *sentarse*."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo cierro",
+       "lv": "ech maachen zou"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú cierras",
+       "lv": "du méchs zou"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella cierra",
+       "lv": "hien / si mécht zou"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros cerramos",
+       "lv": "mir maachen zou"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros cerráis",
+       "lv": "dir maacht zou"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas cierran",
+       "lv": "si maachen zou"
+      }
+     ],
+     "id": "g-cerrar"
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Exercice",
+   "intro": "Änner de Saz: 1) hien, 2) mir, 3) Substantiv am Plural.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "Cojo un cuaderno. → Coge un cuaderno. → Cogemos un cuaderno. → Cojo cuadernos.",
+       "lv": "ech → hien → mir → Substantiv am Plural"
+      },
+      {
+       "id": "u.2",
+       "es": "Abro el cuaderno. → Abre el cuaderno. → Abrimos el cuaderno. → Abro los cuadernos.",
+       "lv": "ech → hien → mir → Substantiv am Plural"
+      },
+      {
+       "id": "u.3",
+       "es": "Cojo también un lápiz. → Coge también un lápiz. → Cogemos también un lápiz. → Cojo también lápices.",
+       "lv": "ech → hien → mir → Substantiv am Plural"
+      },
+      {
+       "id": "u.4",
+       "es": "Le saco punta al lápiz. → Le saca punta al lápiz. → Le sacamos punta al lápiz. → Les saco punta a los lápices.",
+       "lv": "ech → hien → mir → Substantiv am Plural"
+      },
+      {
+       "id": "u.5",
+       "es": "Me siento y escribo despacio. → Se sienta y escribe despacio. → Nos sentamos y escribimos despacio. → Me siento y escribo despacio.",
+       "lv": "ech → hien → mir → Substantiv am Plural"
+      },
+      {
+       "id": "u.6",
+       "es": "Escribo rápido. → Escribe rápido. → Escribimos rápido. → Escribo rápido.",
+       "lv": "ech → hien → mir → Substantiv am Plural"
+      },
+      {
+       "id": "u.7",
+       "es": "Cierro el cuaderno. → Cierra el cuaderno. → Cerramos el cuaderno. → Cierro los cuadernos.",
+       "lv": "ech → hien → mir → Substantiv am Plural"
+      },
+      {
+       "id": "u.8",
+       "es": "Dejo el lápiz. → Deja el lápiz. → Dejamos el lápiz. → Dejo los lápices.",
+       "lv": "ech → hien → mir → Substantiv am Plural"
+      },
+      {
+       "id": "u.9",
+       "es": "Estoy sentado tranquilamente. → Está sentado tranquilamente. → Estamos sentados tranquilamente. → Estoy sentado tranquilamente.",
+       "lv": "ech → hien → mir → Substantiv am Plural"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Iwwersetz",
+   "intro": "So et op Spuenesch. Duerno gesäis du d’Äntwert op der Kaart.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "D’Meedche sëtzt sech a schreift e Bréif.",
+       "es": "La niña se sienta y escribe una carta."
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ass de Bréif kuerz?",
+       "es": "¿Es corta la carta?",
+       "also": [
+        "¿La carta es corta?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Nee, de Bréif ass net kuerz, hien ass laang.",
+       "es": "No, la carta no es corta, es larga."
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Wat maacht dir?",
+       "es": "¿Qué hacéis?",
+       "also": [
+        "¿Qué hacen ustedes?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Mir sëtzen a liesen.",
+       "es": "Estamos sentados y leemos."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Pablo, sëtz dech a lies!",
+       "es": "Pablo, ¡siéntate y lee!"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Här Léierer, sëtzt Iech a liest!",
+       "es": "Señor profesor, ¡siéntese y lea!"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Wéi schreiwen d’Kanner?",
+       "es": "¿Cómo escriben los niños?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Schreiwe si séier oder lues?",
+       "es": "¿Escriben rápido o despacio?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Si schreiwe ganz lues.",
+       "es": "Escriben muy despacio."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Wéi ass dësen Teller?",
+       "es": "¿Cómo está este plato?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Dësen Teller ass net propper, hien ass dreckeg.",
+       "es": "Este plato no está limpio, está sucio."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Sinn d’Bréiwer laang oder kuerz?",
+       "es": "¿Las cartas son largas o cortas?",
+       "also": [
+        "¿Son largas o cortas las cartas?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Ana, maach dëse Bläistëft spatz!",
+       "es": "Ana, ¡sácale punta a este lápiz!"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Här Léierer, maacht w.e.g. dëse Bläistëft spatz!",
+       "es": "Señor profesor, ¡sáquele punta a este lápiz, por favor!"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Lee dee Bläistëft do of!",
+       "es": "¡Deja aquel lápiz!"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Maach d’Fënster zou!",
+       "es": "¡Cierra la ventana!"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Wat mécht d’Meedchen endlech?",
+       "es": "¿Qué hace la niña por fin?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Hatt mécht d’Fënster zou a geet eraus.",
+       "es": "Cierra la ventana y sale.",
+       "also": [
+        "Ella cierra la ventana y sale."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,470 @@
+{
+ "id": "pageArticles",
+ "title": "Artikelen",
+ "subtitle": "el, la, los, las, un, una",
+ "intro": "De spueneschen Artikel stëmmt net ëmmer mam Geschlecht vum Wuert op Lëtzebuergesch iwwereneen. Dofir léiert een d’Substantiver am beschten zesumme mam Artikel.",
+ "sections": [
+  {
+   "key": "piemeri",
+   "title": "Beispiller fir Artikelen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a1.1",
+       "es": "la mesa",
+       "lv": "den Dësch"
+      },
+      {
+       "id": "a1.2",
+       "es": "la puerta",
+       "lv": "d’Dier"
+      },
+      {
+       "id": "a1.3",
+       "es": "el cuchillo",
+       "lv": "d’Messer"
+      },
+      {
+       "id": "a1.4",
+       "es": "la niña",
+       "lv": "d’Meedchen"
+      }
+     ]
+    },
+    {
+     "title": "Forme vum Artikel",
+     "items": [
+      {
+       "id": "a2.0",
+       "lv": "Am Spuenesche ginn et nëmmen zwee Geschlechter: männlech a weiblech."
+      },
+      {
+       "id": "a2.1",
+       "es": "el libro — los libros",
+       "lv": "männlech: d’Buch — d’Bicher"
+      },
+      {
+       "id": "a2.2",
+       "es": "la casa — las casas",
+       "lv": "weiblech: d’Haus — d’Haiser"
+      },
+      {
+       "id": "a2.3",
+       "es": "un libro — unos libros",
+       "lv": "e Buch — e puer Bicher"
+      },
+      {
+       "id": "a2.4",
+       "es": "una casa — unas casas",
+       "lv": "en Haus — e puer Haiser"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "el",
+   "title": "Dacks EL",
+   "intro": "EL hunn dacks männlech Persounen, Deeg, Méint, déi meescht Joreszäiten a Wierder mat bestëmmten Endungen.",
+   "groups": [
+    {
+     "title": "Reegelen",
+     "items": [
+      {
+       "id": "b1.1",
+       "rule": "-o",
+       "es": "el libro, el perro",
+       "lv": "dacks EL, awer net ëmmer"
+      },
+      {
+       "id": "b1.2",
+       "rule": "-or",
+       "es": "el color, el amor",
+       "lv": ""
+      },
+      {
+       "id": "b1.3",
+       "rule": "-aje",
+       "es": "el viaje, el mensaje",
+       "lv": ""
+      },
+      {
+       "id": "b1.4",
+       "rule": "männlech Persounen",
+       "es": "el hombre, el padre",
+       "lv": ""
+      },
+      {
+       "id": "b1.5",
+       "rule": "Beruffer fir Männer",
+       "es": "el profesor, el médico",
+       "lv": ""
+      },
+      {
+       "id": "b1.6",
+       "rule": "Automarken",
+       "es": "el BMW, el Mercedes",
+       "lv": "well *el coche* — den Auto"
+      },
+      {
+       "id": "b1.7",
+       "rule": "Deeg",
+       "es": "el lunes, el martes",
+       "lv": ""
+      },
+      {
+       "id": "b1.8",
+       "rule": "Méint",
+       "es": "(el) agosto, (el) diciembre",
+       "lv": "am Saz meeschtens ouni Artikel: *en agosto* — am August"
+      },
+      {
+       "id": "b1.9",
+       "rule": "Joreszäiten",
+       "es": "el verano, el invierno",
+       "lv": "awer *la primavera* — d’Fréijoer"
+      },
+      {
+       "id": "b1.10",
+       "rule": "Faarwen als Substantiver",
+       "es": "el rojo, el azul",
+       "lv": "d’Faarf Rout, d’Faarf Blo"
+      }
+     ]
+    },
+    {
+     "title": "Beispiller",
+     "items": [
+      {
+       "id": "b2.1",
+       "es": "el hombre",
+       "lv": "de Mann"
+      },
+      {
+       "id": "b2.2",
+       "es": "el padre",
+       "lv": "de Papp"
+      },
+      {
+       "id": "b2.3",
+       "es": "el lunes",
+       "lv": "de Méindeg"
+      },
+      {
+       "id": "b2.4",
+       "es": "el verano",
+       "lv": "de Summer"
+      },
+      {
+       "id": "b2.5",
+       "es": "el profesor",
+       "lv": "de Léierer"
+      },
+      {
+       "id": "b2.6",
+       "es": "el ordenador",
+       "lv": "de Computer"
+      },
+      {
+       "id": "b2.7",
+       "es": "el libro",
+       "lv": "d’Buch"
+      },
+      {
+       "id": "b2.8",
+       "es": "el viaje",
+       "lv": "d’Rees"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "la",
+   "title": "Dacks LA",
+   "intro": "LA hunn dacks weiblech Persounen a Wierder mat den Endungen -a, -ción, -sión, -dad, -tad, -tud, -umbre.",
+   "groups": [
+    {
+     "title": "Reegelen",
+     "items": [
+      {
+       "id": "c1.1",
+       "rule": "-a",
+       "es": "la casa, la mesa",
+       "lv": "dacks LA, awer net ëmmer"
+      },
+      {
+       "id": "c1.2",
+       "rule": "-ción",
+       "es": "la canción, la estación",
+       "lv": ""
+      },
+      {
+       "id": "c1.3",
+       "rule": "-sión",
+       "es": "la televisión",
+       "lv": ""
+      },
+      {
+       "id": "c1.4",
+       "rule": "-dad",
+       "es": "la ciudad, la universidad",
+       "lv": ""
+      },
+      {
+       "id": "c1.5",
+       "rule": "-tad",
+       "es": "la libertad",
+       "lv": ""
+      },
+      {
+       "id": "c1.6",
+       "rule": "-tud",
+       "es": "la juventud",
+       "lv": ""
+      },
+      {
+       "id": "c1.7",
+       "rule": "-umbre",
+       "es": "la costumbre",
+       "lv": ""
+      },
+      {
+       "id": "c1.8",
+       "rule": "weiblech Persounen",
+       "es": "la mujer, la madre",
+       "lv": ""
+      },
+      {
+       "id": "c1.9",
+       "rule": "Beruffer fir Fraen",
+       "es": "la profesora, la médica",
+       "lv": ""
+      },
+      {
+       "id": "c1.10",
+       "rule": "Motorradsmarken",
+       "es": "la Harley-Davidson, la Yamaha",
+       "lv": "well *la moto* — de Moto"
+      },
+      {
+       "id": "c1.11",
+       "rule": "Buschtawen",
+       "es": "la a, la be",
+       "lv": "de Buschtaf a, de Buschtaf b"
+      }
+     ]
+    },
+    {
+     "title": "Beispiller",
+     "items": [
+      {
+       "id": "c2.1",
+       "es": "la mujer",
+       "lv": "d’Fra"
+      },
+      {
+       "id": "c2.2",
+       "es": "la madre",
+       "lv": "d’Mamm"
+      },
+      {
+       "id": "c2.3",
+       "es": "la casa",
+       "lv": "d’Haus"
+      },
+      {
+       "id": "c2.4",
+       "es": "la canción",
+       "lv": "d’Lidd"
+      },
+      {
+       "id": "c2.5",
+       "es": "la ciudad",
+       "lv": "d’Stad"
+      },
+      {
+       "id": "c2.6",
+       "es": "la universidad",
+       "lv": "d’Universitéit"
+      },
+      {
+       "id": "c2.7",
+       "es": "la libertad",
+       "lv": "d’Fräiheet"
+      },
+      {
+       "id": "c2.8",
+       "es": "la televisión",
+       "lv": "d’Televisioun"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "dsk",
+   "title": "Am Plural LOS a LAS",
+   "intro": "Am Plural gëtt *el* zu *los* an *la* zu *las*. Wann an enger Grupp Männer a Frae sinn, seet een *los*.",
+   "groups": [
+    {
+     "title": "Reegelen",
+     "items": [
+      {
+       "id": "d1.1",
+       "rule": "Vokal + s",
+       "es": "la mesa → las mesas",
+       "lv": "den Dësch → d’Dëscher"
+      },
+      {
+       "id": "d1.2",
+       "rule": "Konsonant + es",
+       "es": "el color → los colores",
+       "lv": "d’Faarf → d’Faarwen"
+      },
+      {
+       "id": "d1.3",
+       "rule": "z gëtt zu c",
+       "es": "el lápiz → los lápices",
+       "lv": "de Bläistëft → d’Bläistëfter"
+      },
+      {
+       "id": "d1.4",
+       "rule": "-ción: den Accent fält ewech",
+       "es": "la canción → las canciones",
+       "lv": "d’Lidd → d’Lidder"
+      },
+      {
+       "id": "d1.5",
+       "rule": "bleift gläich",
+       "es": "el lunes → los lunes",
+       "lv": "de Méindeg → d’Méindeger"
+      }
+     ]
+    },
+    {
+     "title": "Beispiller",
+     "items": [
+      {
+       "id": "d2.1",
+       "es": "los padres",
+       "lv": "d’Elteren (Papp a Mamm)"
+      },
+      {
+       "id": "d2.2",
+       "es": "los niños",
+       "lv": "d’Kanner (och Jongen a Meedercher zesummen)"
+      },
+      {
+       "id": "d2.3",
+       "es": "las niñas",
+       "lv": "d’Meedercher"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "agua",
+   "title": "Firwat *el agua*?",
+   "intro": "D’Wuert *agua* („Waasser“) ass weiblech. Wann esou e Wuert mat engem betounten a oder ha ufänkt, steet am Singular direkt virdrun *el* amplaz *la* a meeschtens *un* amplaz *una*. D’Adjektiv bleift weiblech.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e1.1",
+       "es": "el agua fría — las aguas",
+       "lv": "dat kaalt Waasser — d’Waasseren"
+      },
+      {
+       "id": "e1.2",
+       "es": "el águila — un águila — las águilas",
+       "lv": "den Adler — en Adler — d’Adleren"
+      },
+      {
+       "id": "e1.3",
+       "es": "el hambre",
+       "lv": "den Hunger"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "iznemumi",
+   "title": "Wichteg Ausnamen / mam Artikel léieren",
+   "intro": "Bei e puer Wierder kann een den Artikel weder un der Endung nach um Geschlecht op Lëtzebuergesch sécher erkennen. Et léiert ee se am beschten zesumme mam Artikel.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "f1.1",
+       "es": "el día",
+       "lv": "den Dag"
+      },
+      {
+       "id": "f1.2",
+       "es": "el problema",
+       "lv": "de Problem"
+      },
+      {
+       "id": "f1.3",
+       "es": "el mapa",
+       "lv": "d’Landkaart"
+      },
+      {
+       "id": "f1.4",
+       "es": "el idioma",
+       "lv": "d’Sprooch"
+      },
+      {
+       "id": "f1.5",
+       "es": "el sofá",
+       "lv": "de Canapé"
+      },
+      {
+       "id": "f1.6",
+       "es": "la mano",
+       "lv": "d’Hand"
+      },
+      {
+       "id": "f1.7",
+       "es": "la foto",
+       "lv": "d’Foto"
+      },
+      {
+       "id": "f1.8",
+       "es": "la flor",
+       "lv": "d’Blumm"
+      },
+      {
+       "id": "f1.9",
+       "es": "la noche",
+       "lv": "d’Nuecht"
+      },
+      {
+       "id": "f1.10",
+       "es": "la leche",
+       "lv": "d’Mëllech"
+      },
+      {
+       "id": "f1.11",
+       "es": "el coche",
+       "lv": "den Auto"
+      },
+      {
+       "id": "f1.12",
+       "es": "la sartén",
+       "lv": "d’Pann"
+      },
+      {
+       "id": "f1.13",
+       "lv": "Endungen a Wiertergruppen hëllefen, den Artikel ze roden, awer si si keng 100 % sécher Reegel. Wann s du net sécher bass, léier d’Wuert zesumme mam Artikel."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

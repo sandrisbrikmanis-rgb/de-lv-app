@@ -1,0 +1,726 @@
+{
+ "id": "lesson11",
+ "title": "Lektioun 11",
+ "subtitle": "tener, ningún / ninguna, Besëtz an zesummegesate Substantiver",
+ "intro": "Eeleft Lektioun: tener, d’Negatioun mat ningún, wéi een e Besëtz ausdréckt, Substantiv + de + Substantiv an d’Wuertstellung mat porque.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogen / Sätz",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo tengo un hermano.",
+       "lv": "Ech hunn e Brudder."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú tienes un hermano.",
+       "lv": "Du hues e Brudder."
+      },
+      {
+       "id": "d.3",
+       "es": "Él tiene un hermano.",
+       "lv": "Hien huet e Brudder."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella tiene un hermano.",
+       "lv": "Si huet e Brudder."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño tiene un hermano.",
+       "lv": "D’Kand huet e Brudder."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros tenemos un hermano.",
+       "lv": "Mir hunn e Brudder."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros tenéis un hermano.",
+       "lv": "Dir hutt e Brudder."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos tienen un hermano.",
+       "lv": "Si hunn e Brudder."
+      },
+      {
+       "id": "d.9",
+       "es": "Yo no tengo ningún hermano.",
+       "lv": "Ech hu kee Brudder."
+      },
+      {
+       "id": "d.10",
+       "es": "Tú no tienes ningún hermano.",
+       "lv": "Du hues kee Brudder."
+      },
+      {
+       "id": "d.11",
+       "es": "Él no tiene ningún hermano.",
+       "lv": "Hien huet kee Brudder."
+      },
+      {
+       "id": "d.12",
+       "es": "Ella no tiene ningún hermano.",
+       "lv": "Si huet kee Brudder."
+      },
+      {
+       "id": "d.13",
+       "es": "El niño no tiene ningún hermano.",
+       "lv": "D’Kand huet kee Brudder."
+      },
+      {
+       "id": "d.14",
+       "es": "Nosotros no tenemos ningún hermano.",
+       "lv": "Mir hu kee Brudder."
+      },
+      {
+       "id": "d.15",
+       "es": "Vosotros no tenéis ningún hermano.",
+       "lv": "Dir hutt kee Brudder."
+      },
+      {
+       "id": "d.16",
+       "es": "Ellos no tienen ningún hermano.",
+       "lv": "Si hu kee Brudder."
+      },
+      {
+       "id": "d.17",
+       "es": "Tengo una habitación.",
+       "lv": "Ech hunn en Zëmmer."
+      },
+      {
+       "id": "d.18",
+       "es": "La habitación no es grande, pero es luminosa y cálida.",
+       "lv": "D’Zëmmer ass net grouss, awer et ass hell a waarm."
+      },
+      {
+       "id": "d.19",
+       "es": "La habitación tiene una ventana.",
+       "lv": "D’Zëmmer huet eng Fënster."
+      },
+      {
+       "id": "d.20",
+       "es": "La ventana es ancha.",
+       "lv": "D’Fënster ass breet."
+      },
+      {
+       "id": "d.21",
+       "es": "Tienes un escritorio.",
+       "lv": "Du hues e Schreifdësch."
+      },
+      {
+       "id": "d.22",
+       "es": "Allí hay tres libros.",
+       "lv": "Do leien dräi Bicher."
+      },
+      {
+       "id": "d.23",
+       "es": "Ana tiene un bolígrafo, un lápiz y una goma de borrar.",
+       "lv": "D’Ana huet e Bic, e Bläistëft an e Gummi."
+      },
+      {
+       "id": "d.24",
+       "es": "Ana escribe y pregunta: «Pedro, ¿tú también escribes?».",
+       "lv": "D’Ana schreift a freet: „Pedro, schreifs du och?“"
+      },
+      {
+       "id": "d.25",
+       "es": "Pedro responde: «No puedo escribir. No tengo cuaderno, ni lápiz, ni goma de borrar».",
+       "lv": "De Pedro äntwert: „Ech kann net schreiwen. Ech hu keen Heft, kee Bläistëft a kee Gummi.“"
+      },
+      {
+       "id": "d.26",
+       "es": "Ana dice: «Toma este cuaderno y este lápiz. Trabajamos juntos».",
+       "lv": "D’Ana seet: „Huel dëst Heft an dëse Bläistëft. Mir schaffen zesummen.“"
+      },
+      {
+       "id": "d.27",
+       "es": "Ana y Pedro trabajan juntos a menudo.",
+       "lv": "D’Ana an de Pedro schaffen dacks zesummen."
+      },
+      {
+       "id": "d.28",
+       "es": "Son amigos.",
+       "lv": "Si si Frënn."
+      },
+      {
+       "id": "d.29",
+       "es": "¿Qué tienes? Tengo un armario, una mesa y dos sillas.",
+       "lv": "Wat hues du? Ech hunn e Schaf, en Dësch an zwee Still."
+      },
+      {
+       "id": "d.30",
+       "es": "¿Qué tenéis? Tenemos una lámpara de mesa, un estante para libros y un mapa.",
+       "lv": "Wat hutt dir? Mir hunn eng Dëschluucht, e Bicherregal an eng Landkaart."
+      },
+      {
+       "id": "d.31",
+       "es": "¿Quién es feliz?",
+       "lv": "Wien ass glécklech?"
+      },
+      {
+       "id": "d.32",
+       "es": "Soy feliz porque tengo un padre y una madre.",
+       "lv": "Ech si glécklech, well ech e Papp an eng Mamm hunn."
+      },
+      {
+       "id": "d.33",
+       "es": "Somos felices porque tenemos hermanos y hermanas.",
+       "lv": "Mir si glécklech, well mir Bridder a Schwësteren hunn."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Wierder",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "yo tengo",
+       "lv": "ech hunn",
+       "ipa": "jo TÉNgo"
+      },
+      {
+       "id": "v.2",
+       "es": "tú tienes",
+       "lv": "du hues",
+       "ipa": "tu TJÉnés"
+      },
+      {
+       "id": "v.3",
+       "es": "él tiene",
+       "lv": "hien huet",
+       "ipa": "él TJÉné"
+      },
+      {
+       "id": "v.4",
+       "es": "nosotros tenemos",
+       "lv": "mir hunn",
+       "ipa": "noSSOtros téNÉmos"
+      },
+      {
+       "id": "v.5",
+       "es": "vosotros tenéis",
+       "lv": "dir hutt",
+       "ipa": "boSSOtros téNÉIS"
+      },
+      {
+       "id": "v.6",
+       "es": "ellos tienen",
+       "lv": "si hunn",
+       "ipa": "Éjos TJÉnén"
+      },
+      {
+       "id": "v.7",
+       "es": "el hermano",
+       "lv": "de Brudder",
+       "ipa": "él érMAno"
+      },
+      {
+       "id": "v.8",
+       "es": "los hermanos",
+       "lv": "d’Bridder",
+       "ipa": "los érMAnos"
+      },
+      {
+       "id": "v.9",
+       "es": "la habitación",
+       "lv": "d’Zëmmer",
+       "ipa": "la abitaTHJON"
+      },
+      {
+       "id": "v.10",
+       "es": "no es",
+       "lv": "ass net",
+       "ipa": "no és"
+      },
+      {
+       "id": "v.11",
+       "es": "grande",
+       "lv": "grouss",
+       "ipa": "GRANdé"
+      },
+      {
+       "id": "v.12",
+       "es": "luminoso",
+       "lv": "hell",
+       "ipa": "lumiNOsso"
+      },
+      {
+       "id": "v.13",
+       "es": "cálido",
+       "lv": "waarm",
+       "ipa": "KAlido"
+      },
+      {
+       "id": "v.14",
+       "es": "ancho",
+       "lv": "breet",
+       "ipa": "ANtscho"
+      },
+      {
+       "id": "v.15",
+       "es": "el escritorio",
+       "lv": "de Schreifdësch",
+       "ipa": "él éskriTORjo"
+      },
+      {
+       "id": "v.16",
+       "es": "allí",
+       "lv": "do",
+       "ipa": "aJI"
+      },
+      {
+       "id": "v.17",
+       "es": "ningún, ninguna",
+       "lv": "keen, keng",
+       "ipa": "ninGUN, ninGUna"
+      },
+      {
+       "id": "v.18",
+       "es": "juntos",
+       "lv": "zesummen",
+       "ipa": "CHUNtos"
+      },
+      {
+       "id": "v.19",
+       "es": "a menudo",
+       "lv": "dacks",
+       "ipa": "a méNUdo"
+      },
+      {
+       "id": "v.20",
+       "es": "el amigo",
+       "lv": "de Frënd",
+       "ipa": "él aMIgo"
+      },
+      {
+       "id": "v.21",
+       "es": "los amigos",
+       "lv": "d’Frënn",
+       "ipa": "los aMIgos"
+      },
+      {
+       "id": "v.22",
+       "es": "el armario",
+       "lv": "de Schaf",
+       "ipa": "él arMArjo"
+      },
+      {
+       "id": "v.23",
+       "es": "la silla",
+       "lv": "de Stull",
+       "ipa": "la SSIja"
+      },
+      {
+       "id": "v.24",
+       "es": "las sillas",
+       "lv": "d’Still",
+       "ipa": "las SSIjas"
+      },
+      {
+       "id": "v.25",
+       "es": "la lámpara de mesa",
+       "lv": "d’Dëschluucht",
+       "ipa": "la LAMpara dé MÉssa"
+      },
+      {
+       "id": "v.26",
+       "es": "el estante para libros",
+       "lv": "d’Bicherregal",
+       "ipa": "él ésTANté PAra LIbros"
+      },
+      {
+       "id": "v.27",
+       "es": "el mapa",
+       "lv": "d’Landkaart",
+       "ipa": "él MApa"
+      },
+      {
+       "id": "v.28",
+       "es": "la goma de borrar",
+       "lv": "de Gummi",
+       "ipa": "la GOma dé boRRAR"
+      },
+      {
+       "id": "v.29",
+       "es": "feliz",
+       "lv": "glécklech",
+       "ipa": "féLITH"
+      },
+      {
+       "id": "v.30",
+       "es": "porque",
+       "lv": "well",
+       "ipa": "PORké"
+      },
+      {
+       "id": "v.31",
+       "es": "la hermana",
+       "lv": "d’Schwëster",
+       "ipa": "la érMAna"
+      },
+      {
+       "id": "v.32",
+       "es": "las hermanas",
+       "lv": "d’Schwësteren",
+       "ipa": "las érMAnas"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Aussprooch",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "De Buschtaf h gëtt och um Ufank vum Wuert net ausgeschwat: *hermano* (érMAno), *habitación* (abitaTHJON)."
+      },
+      {
+       "id": "i.2",
+       "lv": "De Buschtaf z um Enn vum Wuert gëtt a Spuenien ausgeschwat wéi th: *feliz* (féLITH)."
+      },
+      {
+       "id": "i.3",
+       "lv": "D’Diphthongen ue an ie ginn an enger Silb ausgeschwat: *tienes* (TJÉnés), *juntos* (CHUNtos) — j wéi ch a „Buch“."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammaire",
+   "groups": [
+    {
+     "title": "*tener* — Besëtz",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "Mat *tener* dréckt een am Spuenesche Besëtz aus, genee wéi am Lëtzebuergesche mat „hunn“: ech hunn, du hues, hien huet asw."
+      },
+      {
+       "id": "g1.1",
+       "es": "yo tengo",
+       "lv": "ech hunn"
+      },
+      {
+       "id": "g1.2",
+       "es": "tú tienes",
+       "lv": "du hues"
+      },
+      {
+       "id": "g1.3",
+       "es": "él / ella tiene",
+       "lv": "hien / si huet"
+      },
+      {
+       "id": "g1.4",
+       "es": "nosotros tenemos",
+       "lv": "mir hunn"
+      },
+      {
+       "id": "g1.5",
+       "es": "vosotros tenéis",
+       "lv": "dir hutt"
+      },
+      {
+       "id": "g1.6",
+       "es": "ellos / ellas tienen",
+       "lv": "si hunn"
+      }
+     ],
+     "id": "g-tener"
+    },
+    {
+     "title": "Wien eppes huet, ass de Sujet",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Wéi am Lëtzebuergeschen ass déi Persoun, déi eppes huet, de Sujet vum Saz (ech, de Papp). D’Saach, déi si huet, ass den Objet."
+      },
+      {
+       "id": "g2.2",
+       "es": "Tengo una mesa.",
+       "lv": "Ech hunn en Dësch."
+      },
+      {
+       "id": "g2.3",
+       "es": "El padre tiene un libro.",
+       "lv": "De Papp huet e Buch."
+      },
+      {
+       "id": "g2.4",
+       "es": "Tienen un lápiz.",
+       "lv": "Si hunn e Bläistëft."
+      },
+      {
+       "id": "g2.5",
+       "lv": "Genee esou ass et am Engleschen: *I have a book*."
+      }
+     ]
+    },
+    {
+     "title": "*tener* — Imperativ",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "¡ten paciencia!",
+       "lv": "hief Gedold! (zu enger Persoun)"
+      },
+      {
+       "id": "g3.2",
+       "es": "¡tened paciencia!",
+       "lv": "hutt Gedold! (zu méi Persounen)"
+      },
+      {
+       "id": "g3.3",
+       "es": "Señora García, ¡tenga paciencia!",
+       "lv": "Madame García, hutt Gedold!"
+      }
+     ],
+     "id": "g-ten"
+    },
+    {
+     "title": "D’Negatioun mat *ningún*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Am Spuenesche kann d’Negatioun duebel sinn: *no* virum Verb an *ningún* oder *ninguna* virum Substantiv. Am Lëtzebuergesche geet „keen“ oder „keng“ duer."
+      },
+      {
+       "id": "g4.2",
+       "es": "No tengo ningún hermano.",
+       "lv": "Ech hu kee Brudder."
+      },
+      {
+       "id": "g4.3",
+       "es": "No tengo ninguna hermana.",
+       "lv": "Ech hu keng Schwëster."
+      },
+      {
+       "id": "g4.4",
+       "lv": "Dacks léisst een *ningún* ewech: *No tengo hermanos.* — Ech hu keng Bridder. E puer negativ Wierder verbënnt ee mat *ni*: *No tengo cuaderno, ni lápiz.*"
+      }
+     ]
+    },
+    {
+     "title": "D’Wuertstellung mat *porque*",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "*porque* heescht „well“. Anescht wéi am Lëtzebuergesche geet d’Verb duerno net un d’Enn vum Saz: D’Wuertstellung bleift gläich."
+      },
+      {
+       "id": "g5.2",
+       "es": "Soy feliz porque tengo hermanos.",
+       "lv": "Ech si glécklech, well ech Bridder hunn."
+      },
+      {
+       "id": "g5.3",
+       "es": "Somos felices porque tenemos hermanas.",
+       "lv": "Mir si glécklech, well mir Schwësteren hunn."
+      }
+     ]
+    },
+    {
+     "title": "Zesummegesate Substantiver",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Wou am Däitschen an am Lëtzebuergeschen en zesummegesat Substantiv steet, benotzt een am Spuenesche meeschtens Substantiv + *de* (oder *para*) + Substantiv. D’Geschlecht riicht sech nom éischte Substantiv."
+      },
+      {
+       "id": "g6.2",
+       "es": "la lámpara + la mesa = la lámpara de mesa",
+       "lv": "d’Dëschluucht"
+      },
+      {
+       "id": "g6.3",
+       "es": "la goma + borrar = la goma de borrar",
+       "lv": "de Gummi"
+      },
+      {
+       "id": "g6.4",
+       "es": "el estante + los libros = el estante para libros",
+       "lv": "d’Bicherregal"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Iwwersetz",
+   "intro": "So et op Spuenesch. Duerno gesäis du d’Äntwert op der Kaart.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Wat hues du?",
+       "es": "¿Qué tienes?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ech hu Bicher.",
+       "es": "Tengo libros."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Wéi sinn d’Bicher?",
+       "es": "¿Cómo son los libros?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "D’Bicher si déck.",
+       "es": "Los libros son gruesos."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Madame García, hutt Dir Hefter?",
+       "es": "Señora García, ¿tiene usted cuadernos?",
+       "also": [
+        "Señora García, ¿tiene cuadernos?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Ech hu keen Heft.",
+       "es": "No tengo ningún cuaderno.",
+       "also": [
+        "No tengo cuadernos."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "De Pedro huet kee Bläistëft a kee Gummi.",
+       "es": "Pedro no tiene ningún lápiz ni ninguna goma de borrar.",
+       "also": [
+        "Pedro no tiene lápiz ni goma de borrar."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Wéi ass d’Zëmmer?",
+       "es": "¿Cómo es la habitación?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "D’Zëmmer ass grouss, hell a waarm.",
+       "es": "La habitación es grande, luminosa y cálida."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Hues du e Schreifdësch?",
+       "es": "¿Tienes un escritorio?",
+       "also": [
+        "¿Tienes escritorio?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Jo, ech hunn e Schreifdësch an eng Dëschluucht.",
+       "es": "Sí, tengo un escritorio y una lámpara de mesa."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Wat huet de Léierer?",
+       "es": "¿Qué tiene el profesor?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "De Léierer huet vill Bicher an e Bicherregal.",
+       "es": "El profesor tiene muchos libros y un estante para libros."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Wien ass glécklech?",
+       "es": "¿Quién es feliz?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "D’Kand ass glécklech, well et e Papp an eng Mamm huet.",
+       "es": "El niño es feliz porque tiene un padre y una madre."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Wat mécht d’Ana?",
+       "es": "¿Qué hace Ana?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Hatt schreift.",
+       "es": "Escribe.",
+       "also": [
+        "Ella escribe."
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Schreift de Pedro och?",
+       "es": "¿Pedro también escribe?",
+       "also": [
+        "¿Escribe también Pedro?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Nee, de Pedro schreift net, hien zeechent.",
+       "es": "No, Pedro no escribe, dibuja."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Sti si?",
+       "es": "¿Están de pie?",
+       "also": [
+        "¿Ellos están de pie?"
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Nee, si sëtze sech a léieren.",
+       "es": "No, se sientan y estudian."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

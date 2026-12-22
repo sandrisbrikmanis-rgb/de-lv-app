@@ -1,0 +1,510 @@
+{
+ "id": "lesson2",
+ "title": "Lektioun 2",
+ "subtitle": "Dialogen, Wierder, Aussprooch, Grammaire an Iwwersetzen",
+ "intro": "Zweet Lektioun: Dialogen, Wierder, Aussprooch, Grammaire an Iwwersetzen. Hei ginn och d’Wierder aus der 1. Lektioun widderholl.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogen / Sätz",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Juegas? No, no juego, trabajo.",
+       "lv": "Spills du? Nee, ech spillen net, ech schaffen."
+      },
+      {
+       "id": "d.2",
+       "es": "Pablo no pregunta, trabaja.",
+       "lv": "De Pablo freet net, hie schafft."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Trabajas? No, no trabajo, canto.",
+       "lv": "Schaffs du? Nee, ech schaffen net, ech sangen."
+      },
+      {
+       "id": "d.4",
+       "es": "¿Qué hace Pablo? Juega.",
+       "lv": "Wat mécht de Pablo? Hie spillt."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Qué hace María? Canta.",
+       "lv": "Wat mécht d’María? Hatt séngt."
+      },
+      {
+       "id": "d.6",
+       "es": "Pablo juega, pero María canta.",
+       "lv": "De Pablo spillt, awer d’María séngt."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Cantáis? No, no cantamos, trabajamos.",
+       "lv": "Sangt dir? Nee, mir sangen net, mir schaffen."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Qué hacen Pablo y María? Preguntan. No responden.",
+       "lv": "Wat maachen de Pablo an d’María? Si froen. Si äntweren net."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Quién trabaja? Nosotros trabajamos. Hacemos cuentas y dibujamos.",
+       "lv": "Wie schafft? Mir schaffen. Mir rechnen an zeechnen."
+      },
+      {
+       "id": "d.10",
+       "es": "Vienen, preguntan, responden, trabajan, juegan, cantan, van.",
+       "lv": "Si kommen, froen, äntweren, schaffen, spillen, sangen, ginn."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Wierder",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "jugar",
+       "ipa": "chuGAR",
+       "lv": "spillen"
+      },
+      {
+       "id": "v.2",
+       "es": "no",
+       "ipa": "no",
+       "lv": "nee"
+      },
+      {
+       "id": "v.3",
+       "es": "no",
+       "ipa": "no",
+       "lv": "net"
+      },
+      {
+       "id": "v.4",
+       "es": "trabajar",
+       "ipa": "trabaCHAR",
+       "lv": "schaffen"
+      },
+      {
+       "id": "v.5",
+       "es": "preguntar",
+       "ipa": "prégunTAR",
+       "lv": "froen"
+      },
+      {
+       "id": "v.6",
+       "es": "¿qué hace?",
+       "ipa": "ké Athé",
+       "lv": "wat mécht hien / si?"
+      },
+      {
+       "id": "v.7",
+       "es": "¿qué hacen?",
+       "ipa": "ké Athén",
+       "lv": "wat maache si?"
+      },
+      {
+       "id": "v.8",
+       "es": "pero",
+       "ipa": "PÉro",
+       "lv": "awer"
+      },
+      {
+       "id": "v.9",
+       "es": "responder",
+       "ipa": "résponDÉR",
+       "lv": "äntweren"
+      },
+      {
+       "id": "v.10",
+       "es": "hacer cuentas",
+       "ipa": "aTHÉR KUÉNtas",
+       "lv": "rechnen"
+      },
+      {
+       "id": "v.11",
+       "es": "dibujar",
+       "ipa": "dibuCHAR",
+       "lv": "zeechnen"
+      },
+      {
+       "id": "v.12",
+       "es": "María",
+       "ipa": "maRIa",
+       "lv": "d’María"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Aussprooch",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "De Buschtaf j kléngt wéi ch a „Buch“. A Klamere schreiwe mir en als ch: *jugar* (chuGAR), *trabajar* (trabaCHAR), *dibujar* (dibuCHAR)."
+      },
+      {
+       "id": "i.2",
+       "lv": "De Buschtaf h gëtt net ausgeschwat: *hacer* (aTHÉR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "A Spuenie gëtt de Buschtaf c virun e an i mat der Zongespëtzt tëscht den Zänn ausgeschwat, wéi th am englesche Wuert „think“. A Klamere schreiwe mir dofir th: *hace* (Athé)."
+      },
+      {
+       "id": "i.4",
+       "lv": "De Buschtaf g kléngt virun a, o an u wéi de g a „gutt“: *jugar*, *pregunta*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammaire",
+   "groups": [
+    {
+     "title": "1. Verben op -er",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Verben op -er hunn d’Endungen -o, -es, -e, -emos, -éis, -en. Verben op -ar (wéi *trabajar*) hunn déi selwecht Endunge wéi *cantar*."
+      }
+     ]
+    },
+    {
+     "id": "g-resp",
+     "title": "*responder*",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "yo respondo",
+       "lv": "ech äntweren"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú respondes",
+       "lv": "du äntwers"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella responde",
+       "lv": "hien / si äntwert"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros respondemos",
+       "lv": "mir äntweren"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros respondéis",
+       "lv": "dir äntwert"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas responden",
+       "lv": "si äntweren"
+      }
+     ]
+    },
+    {
+     "title": "*trabajar*",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "yo trabajo",
+       "lv": "ech schaffen"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú trabajas",
+       "lv": "du schaffs"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella trabaja",
+       "lv": "hien / si schafft"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros trabajamos",
+       "lv": "mir schaffen"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros trabajáis",
+       "lv": "dir schafft"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas trabajan",
+       "lv": "si schaffen"
+      }
+     ]
+    },
+    {
+     "title": "*hacer* — maachen",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Onreegelméisseg ass nëmmen d’Form *yo hago*."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo hago",
+       "lv": "ech maachen"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú haces",
+       "lv": "du méchs"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella hace",
+       "lv": "hien / si mécht"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros hacemos",
+       "lv": "mir maachen"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros hacéis",
+       "lv": "dir maacht"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas hacen",
+       "lv": "si maachen"
+      }
+     ]
+    },
+    {
+     "title": "*jugar* — spillen",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "An der betounter Silb steet ue amplaz u. Bei *nosotros* a *vosotros* ass d’Endung betount, dofir bleift do den u."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo juego",
+       "lv": "ech spillen"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú juegas",
+       "lv": "du spills"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella juega",
+       "lv": "hien / si spillt"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros jugamos",
+       "lv": "mir spillen"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros jugáis",
+       "lv": "dir spillt"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas juegan",
+       "lv": "si spillen"
+      }
+     ]
+    },
+    {
+     "title": "2. D’Froewuert",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "A Froen, déi mat engem Froewuert ufänken, zum Beispill wat? wien? firwat?, steet d’Verb direkt nom Froewuert. Froewierder hunn en Accent: *qué*, *quién*."
+      },
+      {
+       "id": "g6.2",
+       "es": "¿Qué haces?",
+       "lv": "Wat méchs du?"
+      },
+      {
+       "id": "g6.3",
+       "es": "¿Qué hace él?",
+       "lv": "Wat mécht hien?"
+      },
+      {
+       "id": "g6.4",
+       "es": "¿Qué hace ella?",
+       "lv": "Wat mécht si?"
+      },
+      {
+       "id": "g6.5",
+       "es": "¿Qué hacen ellos?",
+       "lv": "Wat maache si?"
+      }
+     ]
+    },
+    {
+     "title": "3. D’Negatioun mat no",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "D’Negatioun *no* steet direkt virum Verb."
+      },
+      {
+       "id": "g7.2",
+       "es": "Él no viene.",
+       "lv": "Hie kënnt net."
+      },
+      {
+       "id": "g7.3",
+       "es": "No cantan.",
+       "lv": "Si sangen net."
+      },
+      {
+       "id": "g7.4",
+       "lv": "An enger Äntwert kann *no* zweemol stoen: Dat éischt heescht „nee“, dat zweet „net“."
+      },
+      {
+       "id": "g7.5",
+       "es": "No, no juego.",
+       "lv": "Nee, ech spillen net."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Iwwersetz",
+   "intro": "So et op Spuenesch. Duerno gesäis du d’Äntwert op der Kaart.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Wie freet?",
+       "es": "¿Quién pregunta?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "De Pablo freet.",
+       "es": "Pablo pregunta."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Si froen.",
+       "es": "Ellos preguntan.",
+       "also": [
+        "Preguntan."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Äntwert de Pablo?",
+       "es": "¿Responde Pablo?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Nee, hien äntwert net, hie freet.",
+       "es": "No, él no responde, pregunta.",
+       "also": [
+        "No, no responde, pregunta."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Sangen de Pablo an d’María?",
+       "es": "¿Cantan Pablo y María?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Nee, si sangen net, si rechnen.",
+       "es": "No, no cantan, hacen cuentas.",
+       "also": [
+        "No, ellos no cantan, hacen cuentas."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Wat méchs du?",
+       "es": "¿Qué haces?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Ech stinn a sangen.",
+       "es": "Estoy de pie y canto."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Zeechent dir?",
+       "es": "¿Dibujáis?",
+       "also": [
+        "¿Dibujáis vosotros?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Jo, mir zeechnen, awer d’María spillt.",
+       "es": "Sí, dibujamos, pero María juega."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Wat maacht dir?",
+       "es": "¿Qué hacéis?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Mir kommen an äntweren.",
+       "es": "Venimos y respondemos."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Wie geet?",
+       "es": "¿Quién va?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Mir ginn.",
+       "es": "Nosotros vamos."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

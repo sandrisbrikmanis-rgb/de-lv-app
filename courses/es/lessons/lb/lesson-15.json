@@ -1,0 +1,750 @@
+{
+ "id": "lesson15",
+ "title": "Lektioun 15",
+ "subtitle": "deber, poder, comer, Uebst",
+ "intro": "Fofzéngt Lektioun: deber (sollen, Flicht), poder (däerfen), comer (iessen) a Wierder fir Uebst.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Text / Liesen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo no debo coger el cuchillo porque no puedo pelar la manzana.",
+       "lv": "Ech soll d’Messer net huelen, well ech den Apel net schielen däerf."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú no debes coger el cuchillo porque no puedes pelar la manzana.",
+       "lv": "Du solls d’Messer net huelen, well s du den Apel net schielen däerfs."
+      },
+      {
+       "id": "d.3",
+       "es": "Él no debe coger el cuchillo porque no puede pelar la manzana.",
+       "lv": "Hie soll d’Messer net huelen, well hien den Apel net schielen däerf."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella no debe coger el cuchillo porque no puede pelar la manzana.",
+       "lv": "Si soll d’Messer net huelen, well si den Apel net schielen däerf."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño no debe coger el cuchillo porque no puede pelar la manzana.",
+       "lv": "D’Kand soll d’Messer net huelen, well et den Apel net schielen däerf."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros no debemos coger el cuchillo porque no podemos pelar la manzana.",
+       "lv": "Mir sollen d’Messer net huelen, well mir den Apel net schielen dierfen."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros no debéis coger el cuchillo porque no podéis pelar la manzana.",
+       "lv": "Dir sollt d’Messer net huelen, well dir den Apel net schielen dierft."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos no deben coger el cuchillo porque no pueden pelar la manzana.",
+       "lv": "Si sollen d’Messer net huelen, well si den Apel net schielen dierfen."
+      },
+      {
+       "id": "d.9",
+       "es": "Federico, ¿ves las manzanas allí?",
+       "lv": "Federico, gesäis du d’Äppel do?"
+      },
+      {
+       "id": "d.10",
+       "es": "¿Puedo coger un cuchillo?",
+       "lv": "Däerf ech e Messer huelen?"
+      },
+      {
+       "id": "d.11",
+       "es": "Sí, ¡coge un cuchillo!",
+       "lv": "Jo, huel e Messer!"
+      },
+      {
+       "id": "d.12",
+       "es": "¿Qué hace el niño?",
+       "lv": "Wat mécht de Jong?"
+      },
+      {
+       "id": "d.13",
+       "es": "Coge un cuchillo.",
+       "lv": "Hien hëlt e Messer."
+      },
+      {
+       "id": "d.14",
+       "es": "¿Puede Luis pelar una manzana?",
+       "lv": "Däerf de Luis en Apel schielen?"
+      },
+      {
+       "id": "d.15",
+       "es": "Sí, puede pelar una manzana.",
+       "lv": "Jo, hien däerf en Apel schielen."
+      },
+      {
+       "id": "d.16",
+       "es": "¿Pueden Carmen y Roberto también pelar una manzana y partirla por la mitad?",
+       "lv": "Dierfen d’Carmen an de Roberto och en Apel schielen an en an zwee schneiden?"
+      },
+      {
+       "id": "d.17",
+       "es": "Sí, pueden pelar la manzana y partirla por la mitad.",
+       "lv": "Jo, si dierfen den Apel schielen an en an zwee schneiden."
+      },
+      {
+       "id": "d.18",
+       "es": "¿Qué les gusta comer a los niños?",
+       "lv": "Wat iessen d’Kanner gär?"
+      },
+      {
+       "id": "d.19",
+       "es": "A los niños les gusta comer manzanas, peras, ciruelas y cerezas.",
+       "lv": "D’Kanner iesse gär Äppel, Biren, Prommen a Kiischten."
+      },
+      {
+       "id": "d.20",
+       "es": "¡Come la manzana!",
+       "lv": "Iess den Apel!"
+      },
+      {
+       "id": "d.21",
+       "es": "¿Qué hace Lucía?",
+       "lv": "Wat mécht d’Lucía?"
+      },
+      {
+       "id": "d.22",
+       "es": "Come la manzana.",
+       "lv": "Hatt ësst den Apel."
+      },
+      {
+       "id": "d.23",
+       "es": "Señora García, ¡coma usted también una manzana!",
+       "lv": "Madame García, iesst Dir och en Apel!"
+      },
+      {
+       "id": "d.24",
+       "es": "Mamá, ¿podemos comer estas peras?",
+       "lv": "Mamm, dierfe mir dës Biren iessen?"
+      },
+      {
+       "id": "d.25",
+       "es": "No, niños, no debéis comer estas peras; no están maduras, están verdes.",
+       "lv": "Nee, Kanner, dës Bire sollt dir net iessen; si sinn net zeideg, si sinn onzeideg."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Wierder",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "deber",
+       "lv": "sollen, eng Flicht hunn",
+       "ipa": "déBÉR"
+      },
+      {
+       "id": "v.2",
+       "es": "yo debo",
+       "lv": "ech muss"
+      },
+      {
+       "id": "v.3",
+       "es": "tú debes",
+       "lv": "du muss"
+      },
+      {
+       "id": "v.4",
+       "es": "él debe",
+       "lv": "hie muss"
+      },
+      {
+       "id": "v.5",
+       "es": "ella debe",
+       "lv": "si muss"
+      },
+      {
+       "id": "v.6",
+       "es": "nosotros debemos",
+       "lv": "mir mussen"
+      },
+      {
+       "id": "v.7",
+       "es": "vosotros debéis",
+       "lv": "dir musst"
+      },
+      {
+       "id": "v.8",
+       "es": "ellos deben",
+       "lv": "si sollen"
+      },
+      {
+       "id": "v.9",
+       "es": "poder",
+       "lv": "däerfen (och: kënnen)",
+       "ipa": "poDÉR"
+      },
+      {
+       "id": "v.10",
+       "es": "yo puedo",
+       "lv": "ech däerf"
+      },
+      {
+       "id": "v.11",
+       "es": "tú puedes",
+       "lv": "du däerfs"
+      },
+      {
+       "id": "v.12",
+       "es": "él puede",
+       "lv": "hien däerf"
+      },
+      {
+       "id": "v.13",
+       "es": "ella puede",
+       "lv": "si däerf"
+      },
+      {
+       "id": "v.14",
+       "es": "nosotros podemos",
+       "lv": "mir dierfen"
+      },
+      {
+       "id": "v.15",
+       "es": "vosotros podéis",
+       "lv": "dir dierft"
+      },
+      {
+       "id": "v.16",
+       "es": "ellos pueden",
+       "lv": "si dierfen"
+      },
+      {
+       "id": "v.17",
+       "es": "no",
+       "lv": "net",
+       "ipa": "no"
+      },
+      {
+       "id": "v.18",
+       "es": "el cuchillo",
+       "lv": "d’Messer",
+       "ipa": "él kuTSCHIjo"
+      },
+      {
+       "id": "v.19",
+       "es": "la manzana",
+       "lv": "den Apel",
+       "ipa": "la manTHAna"
+      },
+      {
+       "id": "v.20",
+       "es": "las manzanas",
+       "lv": "d’Äppel",
+       "ipa": "las manTHAnas"
+      },
+      {
+       "id": "v.21",
+       "es": "pelar",
+       "lv": "schielen",
+       "ipa": "péLAR"
+      },
+      {
+       "id": "v.22",
+       "es": "partir por la mitad",
+       "lv": "an zwee schneiden",
+       "ipa": "parTIR por la miTAD"
+      },
+      {
+       "id": "v.23",
+       "es": "la pera",
+       "lv": "d’Bir",
+       "ipa": "la PÉra"
+      },
+      {
+       "id": "v.24",
+       "es": "las peras",
+       "lv": "d’Biren",
+       "ipa": "las PÉras"
+      },
+      {
+       "id": "v.25",
+       "es": "la ciruela",
+       "lv": "d’Promm",
+       "ipa": "la thiRUÉla"
+      },
+      {
+       "id": "v.26",
+       "es": "las ciruelas",
+       "lv": "d’Prommen",
+       "ipa": "las thiRUÉlas"
+      },
+      {
+       "id": "v.27",
+       "es": "la cereza",
+       "lv": "d’Kiischt",
+       "ipa": "la théRÉtha"
+      },
+      {
+       "id": "v.28",
+       "es": "las cerezas",
+       "lv": "d’Kiischten",
+       "ipa": "las théRÉthas"
+      },
+      {
+       "id": "v.29",
+       "es": "me gusta comer",
+       "lv": "ech iesse gär",
+       "ipa": "mé GUSta koMÉR"
+      },
+      {
+       "id": "v.30",
+       "es": "maduro, madura",
+       "lv": "zeideg",
+       "ipa": "maDUro, maDUra"
+      },
+      {
+       "id": "v.31",
+       "es": "verde",
+       "lv": "onzeideg (och: gréng)",
+       "ipa": "BÉRdé"
+      },
+      {
+       "id": "v.32",
+       "es": "coger",
+       "lv": "huelen",
+       "ipa": "koCHÉR"
+      },
+      {
+       "id": "v.33",
+       "es": "yo cojo",
+       "lv": "ech huelen",
+       "ipa": "jo KOcho"
+      },
+      {
+       "id": "v.34",
+       "es": "tú coges",
+       "lv": "du hëls",
+       "ipa": "tu KOchés"
+      },
+      {
+       "id": "v.35",
+       "es": "él coge",
+       "lv": "hien hëlt",
+       "ipa": "él KOché"
+      },
+      {
+       "id": "v.36",
+       "es": "comer",
+       "lv": "iessen",
+       "ipa": "koMÉR"
+      },
+      {
+       "id": "v.37",
+       "es": "yo como",
+       "lv": "ech iessen"
+      },
+      {
+       "id": "v.38",
+       "es": "tú comes",
+       "lv": "du ëss"
+      },
+      {
+       "id": "v.39",
+       "es": "él come",
+       "lv": "hien ësst"
+      },
+      {
+       "id": "v.40",
+       "es": "nosotros comemos",
+       "lv": "mir iessen"
+      },
+      {
+       "id": "v.41",
+       "es": "vosotros coméis",
+       "lv": "dir iesst"
+      },
+      {
+       "id": "v.42",
+       "es": "ellos comen",
+       "lv": "si iessen"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammaire",
+   "groups": [
+    {
+     "title": "*deber* — sollen (Flicht)",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "*deber* + Grondform vum Verb heescht „sollen“ am Sënn vun enger Flicht: Et soll een eppes maachen, well et sech gehéiert oder well een aneren et verlaangt."
+      }
+     ],
+     "id": "g-deber"
+    },
+    {
+     "title": "Vergläich",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "tener que",
+       "lv": "mussen, well et néideg ass"
+      },
+      {
+       "id": "g2.2",
+       "es": "deber",
+       "lv": "sollen, am Sënn vun enger Flicht"
+      },
+      {
+       "id": "g2.3",
+       "es": "Tengo que estudiar.",
+       "lv": "Ech muss léieren, well et néideg ass."
+      },
+      {
+       "id": "g2.4",
+       "es": "Debo estudiar.",
+       "lv": "Ech soll léieren, well et meng Flicht ass."
+      }
+     ],
+     "id": "g-salid"
+    },
+    {
+     "title": "D’Forme vun *deber*",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "*deber* ass en normaalt Verb mat der Endung -er, wéi *comer*."
+      },
+      {
+       "id": "g3.1",
+       "es": "yo debo",
+       "lv": "ech soll"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú debes",
+       "lv": "du solls"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella debe",
+       "lv": "hien / si soll"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros debemos",
+       "lv": "mir sollen"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros debéis",
+       "lv": "dir sollt"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas deben",
+       "lv": "si sollen"
+      }
+     ],
+     "id": "g-deberf"
+    },
+    {
+     "title": "*poder* — däerfen",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "*poder* kenns du schonn aus der Lektioun 10 als „kënnen“. Am Spueneschen heescht dat selwecht Wuert och „däerfen“: *¿Puedo comer?* — Däerf ech iessen? An der betounter Silb steet ue amplaz o, awer bei *nosotros* a *vosotros* bleift den o."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo puedo",
+       "lv": "ech däerf"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú puedes",
+       "lv": "du däerfs"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella puede",
+       "lv": "hien / si däerf"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros podemos",
+       "lv": "mir dierfen"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros podéis",
+       "lv": "dir dierft"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas pueden",
+       "lv": "si dierfen"
+      }
+     ],
+     "id": "g-poder"
+    },
+    {
+     "title": "*comer* — iessen",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "*comer* gëtt esou konjugéiert."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo como",
+       "lv": "ech iessen"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú comes",
+       "lv": "du ëss"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella come",
+       "lv": "hien / si ësst"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros comemos",
+       "lv": "mir iessen"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros coméis",
+       "lv": "dir iesst"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas comen",
+       "lv": "si iessen"
+      }
+     ],
+     "id": "g-comer"
+    },
+    {
+     "title": "Gär",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Amplaz „gär“ seet een am Spueneschen *me gusta* + Grondform vum Verb (wéi an der Lektioun 14)."
+      },
+      {
+       "id": "g6.2",
+       "es": "Me gusta comer cerezas.",
+       "lv": "Ech iesse gär Kiischten."
+      },
+      {
+       "id": "g6.3",
+       "es": "A los niños les gusta comer peras.",
+       "lv": "D’Kanner iesse gär Biren."
+      }
+     ],
+     "id": "g-gusta"
+    },
+    {
+     "title": "*partir por la mitad*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "„An zwee schneiden“ heescht op Spuenesch *partir por la mitad*. Wann een den Apel net nach eng Kéier nennt, hänkt een *la* (am Spueneschen ass den Apel weiblech) un d’Grondform: *partirla* — en an zwee schneiden."
+      },
+      {
+       "id": "g7.2",
+       "es": "Parto la manzana por la mitad.",
+       "lv": "Ech schneiden den Apel an zwee."
+      },
+      {
+       "id": "g7.3",
+       "es": "Puedo partirla por la mitad.",
+       "lv": "Ech däerf en an zwee schneiden."
+      }
+     ],
+     "id": "g-partir"
+    },
+    {
+     "title": "Zeideg — *estar maduro*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Zeideg oder onzeideg ass en Zoustand, dee sech ännert, dofir steet *estar* (wéi an der Lektioun 10)."
+      },
+      {
+       "id": "g8.2",
+       "es": "La pera está madura.",
+       "lv": "D’Bir ass zeideg."
+      },
+      {
+       "id": "g8.3",
+       "es": "Las peras están verdes.",
+       "lv": "D’Bire sinn onzeideg."
+      }
+     ],
+     "id": "g-maduro"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Aussprooch",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "D’Buschtawen ch klénge wéi tsch a „Kutsch“: *cuchillo* (kuTSCHIjo)."
+      },
+      {
+       "id": "i.2",
+       "lv": "D’Buschtawen ll ginn ausgeschwat wéi j: *cuchillo* (kuTSCHIjo)."
+      },
+      {
+       "id": "i.3",
+       "lv": "A Spuenie gi c virun e an i an och z ausgeschwat wéi th: *cereza* (théRÉtha), *ciruela* (thiRUÉla), *manzana* (manTHAna)."
+      },
+      {
+       "id": "i.4",
+       "lv": "De Buschtaf v gëtt ausgeschwat wéi b: *verde* (BÉRdé)."
+      },
+      {
+       "id": "i.5",
+       "lv": "De Buschtaf g kléngt virun e an i wéi ch a „Buch“: *coges* (KOchés)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Iwwersetz",
+   "intro": "So et op Spuenesch. Duerno gesäis du d’Äntwert op der Kaart.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Wien ass gesond, wien däerf schaffen?",
+       "es": "¿Quién está sano, quién puede trabajar?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "De Pedro ass gesond, hien däerf schaffen.",
+       "es": "Pedro está sano, puede trabajar."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Däerf de Bopa schaffen?",
+       "es": "¿Puede trabajar el abuelo?",
+       "also": [
+        "¿El abuelo puede trabajar?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Nee, de Bopa däerf net schaffen, well hie krank ass.",
+       "es": "No, el abuelo no puede trabajar porque está enfermo."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Mamm, däerf ech d’Prommen iessen?",
+       "es": "Mamá, ¿puedo comer las ciruelas?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Nee, d’Promme solls du net iessen, si sinn onzeideg.",
+       "es": "No, no debes comer las ciruelas, están verdes."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Ëss du en Apel oder eng Bir?",
+       "es": "¿Comes una manzana o una pera?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Ech iessen eng Bir.",
+       "es": "Como una pera."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Wéi schmaacht d’Bir?",
+       "es": "¿Qué tal está la pera?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "D’Bir schmaacht ganz gutt.",
+       "es": "La pera está muy buena."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Wie muss léieren?",
+       "es": "¿Quién tiene que estudiar?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "De Schüler muss léieren.",
+       "es": "El alumno tiene que estudiar."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Wëll hie virukommen?",
+       "es": "¿Quiere avanzar?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Jo, hie wëll virukommen.",
+       "es": "Sí, quiere avanzar."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Däerf d’Kand d’Messer huelen?",
+       "es": "¿Puede coger el cuchillo el niño?",
+       "also": [
+        "¿El niño puede coger el cuchillo?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "D’Kand soll d’Messer net huelen, well d’Messer schaarf ass.",
+       "es": "El niño no debe coger el cuchillo porque el cuchillo está afilado."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

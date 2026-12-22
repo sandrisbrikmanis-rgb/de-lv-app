@@ -1,0 +1,310 @@
+{
+ "id": "pagePronouns",
+ "title": "Pronomen",
+ "subtitle": "yo, tú, él …; me, te, lo, la …; me, te, le …",
+ "intro": "Forme vun de Pronomen: wien? (Sujet), wien? a wiem? (Objet) an d’Form no enger Präpositioun.",
+ "sections": [
+  {
+   "key": "kas",
+   "title": "Wien? — Sujet",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.1",
+       "es": "yo",
+       "lv": "és"
+      },
+      {
+       "id": "n.2",
+       "es": "tú",
+       "lv": "du"
+      },
+      {
+       "id": "n.3",
+       "es": "él",
+       "lv": "hien"
+      },
+      {
+       "id": "n.4",
+       "es": "ella",
+       "lv": "si, hatt"
+      },
+      {
+       "id": "n.5",
+       "es": "usted",
+       "lv": "Dir (héiflech, zu enger Persoun)"
+      },
+      {
+       "id": "n.6",
+       "es": "nosotros, nosotras",
+       "lv": "mir"
+      },
+      {
+       "id": "n.7",
+       "es": "vosotros, vosotras",
+       "lv": "dir"
+      },
+      {
+       "id": "n.8",
+       "es": "ellos",
+       "lv": "si (Männer oder eng gemëschte Grupp)"
+      },
+      {
+       "id": "n.9",
+       "es": "ellas",
+       "lv": "si (nëmme Fraen)"
+      },
+      {
+       "id": "n.10",
+       "es": "ustedes",
+       "lv": "Dir (héiflech, zu méi Persounen)"
+      },
+      {
+       "id": "n.11",
+       "lv": "Fir „et“ gëtt et am Spuenesche keen eegene Pronomen — et léisst een en ewech: *Está aquí.* — Et ass hei."
+      },
+      {
+       "id": "n.12",
+       "lv": "*nosotras*, *vosotras* seet een, wann et nëmme Frae sinn."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ko",
+   "title": "Wien? — direkten Objet",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.1",
+       "es": "me",
+       "lv": "mech"
+      },
+      {
+       "id": "a.2",
+       "es": "te",
+       "lv": "dech"
+      },
+      {
+       "id": "a.3",
+       "es": "lo",
+       "lv": "hien (e Mann oder eng männlech Saach)"
+      },
+      {
+       "id": "a.4",
+       "es": "la",
+       "lv": "si, hatt (eng Fra oder eng weiblech Saach)"
+      },
+      {
+       "id": "a.5",
+       "es": "nos",
+       "lv": "eis"
+      },
+      {
+       "id": "a.6",
+       "es": "os",
+       "lv": "dir"
+      },
+      {
+       "id": "a.7",
+       "es": "los",
+       "lv": "si (Plural, männlech oder gemëscht)"
+      },
+      {
+       "id": "a.8",
+       "es": "las",
+       "lv": "si (Plural, weiblech)"
+      },
+      {
+       "id": "a.9",
+       "es": "lo, la",
+       "lv": "Iech (héiflech: *usted*)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kam",
+   "title": "Wiem? — indirekten Objet",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "me",
+       "lv": "mir"
+      },
+      {
+       "id": "d.2",
+       "es": "te",
+       "lv": "dir"
+      },
+      {
+       "id": "d.3",
+       "es": "le",
+       "lv": "him, hir, Iech (héiflech)"
+      },
+      {
+       "id": "d.4",
+       "es": "nos",
+       "lv": "eis"
+      },
+      {
+       "id": "d.5",
+       "es": "os",
+       "lv": "iech"
+      },
+      {
+       "id": "d.6",
+       "es": "les",
+       "lv": "hinnen, Iech (héiflech)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "priev",
+   "title": "No enger Präpositioun",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "No enger Präpositioun (*para*, *con*, *de*, *a* …) benotzt een dës Formen."
+      },
+      {
+       "id": "p.1",
+       "es": "para mí",
+       "lv": "fir mech"
+      },
+      {
+       "id": "p.2",
+       "es": "para ti",
+       "lv": "fir dech"
+      },
+      {
+       "id": "p.3",
+       "es": "para él, para ella",
+       "lv": "him, hir"
+      },
+      {
+       "id": "p.4",
+       "es": "para usted",
+       "lv": "fir Iech"
+      },
+      {
+       "id": "p.5",
+       "es": "para nosotros",
+       "lv": "eis"
+      },
+      {
+       "id": "p.6",
+       "es": "para vosotros",
+       "lv": "iech"
+      },
+      {
+       "id": "p.7",
+       "es": "para ellos, para ellas",
+       "lv": "hinnen"
+      },
+      {
+       "id": "p.8",
+       "es": "conmigo, contigo",
+       "lv": "mat mir, mat dir (Lektioun 17)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izvele",
+   "title": "Wéi wielt een déi richteg Form?",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.1",
+       "es": "yo, tú, él …",
+       "lv": "wie mécht eppes? — Sujet",
+       "rule": "wien?"
+      },
+      {
+       "id": "k.2",
+       "es": "me, te, lo, la …",
+       "lv": "wien? wat? — direkten Objet",
+       "rule": "wien? wat?"
+      },
+      {
+       "id": "k.3",
+       "es": "me, te, le, les …",
+       "lv": "wiem? — indirekten Objet",
+       "rule": "wiem?"
+      },
+      {
+       "id": "k.4",
+       "lv": "De Sujet léisst een am Spueneschen dacks ewech, well d’Endung vum Verb scho weist, wien eppes mécht: *Canto.* — Ech sangen."
+      },
+      {
+       "id": "k.5",
+       "lv": "*me*, *te*, *lo*, *le* … sti virum Verb: *Te veo.* Bei der Grondform a beim Imperativ hänkt ee se hannendrun: *Quiero verte.* — Ech wëll dech gesinn."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "piemeri",
+   "title": "Beispiller",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e.1",
+       "es": "Te veo.",
+       "lv": "Ech gesinn dech."
+      },
+      {
+       "id": "e.2",
+       "es": "Lo veo.",
+       "lv": "Ech gesinn hien."
+      },
+      {
+       "id": "e.3",
+       "es": "La veo.",
+       "lv": "Ech gesi si."
+      },
+      {
+       "id": "e.4",
+       "es": "Te ayudo.",
+       "lv": "Ech hëllefen dir."
+      },
+      {
+       "id": "e.5",
+       "es": "Le doy un libro.",
+       "lv": "Ech ginn him e Buch."
+      },
+      {
+       "id": "e.6",
+       "es": "Os damos las gracias.",
+       "lv": "Mir soen iech merci."
+      },
+      {
+       "id": "e.7",
+       "es": "Me gusta la sopa.",
+       "lv": "D’Zopp schmaacht mir."
+      },
+      {
+       "id": "e.8",
+       "lv": "Kuck op d’Verb a fro: wien? oder wiem? *ver* (gesinn) — wien?, *dar* (ginn) — wiem?"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

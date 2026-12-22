@@ -1,0 +1,796 @@
+{
+ "id": "lesson18",
+ "title": "Lektioun 18",
+ "subtitle": "¿adónde? / ¿dónde?, a / en / sobre",
+ "intro": "Uechtzéngt Lektioun: ¿adónde? (wouhin?) an ¿dónde? (wou?), d’Präpositiounen a, en, sobre a junto a.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Text / Liesen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Adónde vas?",
+       "lv": "Wouhi gees du?"
+      },
+      {
+       "id": "d.2",
+       "es": "Voy a la mesa.",
+       "lv": "Ech ginn un den Dësch."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Dónde estás?",
+       "lv": "Wou stees du?"
+      },
+      {
+       "id": "d.4",
+       "es": "Estoy de pie junto a la mesa.",
+       "lv": "Ech stinn um Dësch."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Qué llevas?",
+       "lv": "Wat dréis du?"
+      },
+      {
+       "id": "d.6",
+       "es": "Llevo una cesta con manzanas.",
+       "lv": "Ech droen e Kuerf mat Äppel."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Dónde pones la cesta?",
+       "lv": "Wouhi stells du de Kuerf?"
+      },
+      {
+       "id": "d.8",
+       "es": "Pongo la cesta en el banco.",
+       "lv": "Ech stellen de Kuerf op d’Bänk."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Dónde está la cesta?",
+       "lv": "Wou steet de Kuerf?"
+      },
+      {
+       "id": "d.10",
+       "es": "La cesta está en el banco.",
+       "lv": "De Kuerf steet op der Bänk."
+      },
+      {
+       "id": "d.11",
+       "es": "En el suelo hay una cesta pequeña.",
+       "lv": "Um Buedem steet e klenge Kuerf."
+      },
+      {
+       "id": "d.12",
+       "es": "¿Dónde pones diez manzanas?",
+       "lv": "Wouhi lees du zéng Äppel?"
+      },
+      {
+       "id": "d.13",
+       "es": "Pongo diez manzanas en la cesta pequeña.",
+       "lv": "Ech leeën zéng Äppel an de klenge Kuerf."
+      },
+      {
+       "id": "d.14",
+       "es": "¿Dónde están las manzanas?",
+       "lv": "Wou sinn d’Äppel?"
+      },
+      {
+       "id": "d.15",
+       "es": "Las manzanas están en la cesta pequeña.",
+       "lv": "D’Äppel sinn am klenge Kuerf."
+      },
+      {
+       "id": "d.16",
+       "es": "En el suelo hay un cubo con agua.",
+       "lv": "Um Buedem steet en Eemer mat Waasser."
+      },
+      {
+       "id": "d.17",
+       "es": "¡Echa el agua en la jarra!",
+       "lv": "Schëdd d’Waasser an d’Kan!"
+      },
+      {
+       "id": "d.18",
+       "es": "¿Dónde echas el agua?",
+       "lv": "Wouhi schëtts du d’Waasser?"
+      },
+      {
+       "id": "d.19",
+       "es": "Echo el agua en la jarra.",
+       "lv": "Ech schëdden d’Waasser an d’Kan."
+      },
+      {
+       "id": "d.20",
+       "es": "¿Dónde está el agua ahora?",
+       "lv": "Wou ass d’Waasser elo?"
+      },
+      {
+       "id": "d.21",
+       "es": "El agua está ahora en la jarra.",
+       "lv": "D’Waasser ass elo an der Kan."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Wierder",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "¿adónde?",
+       "lv": "wouhin?",
+       "ipa": "aDONdé"
+      },
+      {
+       "id": "v.2",
+       "es": "¿dónde?",
+       "lv": "wou?",
+       "ipa": "DONdé"
+      },
+      {
+       "id": "v.3",
+       "es": "llevar",
+       "lv": "droen",
+       "ipa": "jéBAR"
+      },
+      {
+       "id": "v.4",
+       "es": "yo llevo",
+       "lv": "ech droen",
+       "ipa": "jo JÉbo"
+      },
+      {
+       "id": "v.5",
+       "es": "tú llevas",
+       "lv": "du dréis",
+       "ipa": "tu JÉbas"
+      },
+      {
+       "id": "v.6",
+       "es": "él / ella lleva",
+       "lv": "hien / si dréit",
+       "ipa": "él / Éja JÉba"
+      },
+      {
+       "id": "v.7",
+       "es": "la cesta",
+       "lv": "de Kuerf",
+       "ipa": "la THÉSta"
+      },
+      {
+       "id": "v.8",
+       "es": "las cestas",
+       "lv": "d’Kierf",
+       "ipa": "las THÉStas"
+      },
+      {
+       "id": "v.9",
+       "es": "la cesta pequeña",
+       "lv": "de klenge Kuerf",
+       "ipa": "la THÉSta péKÉnja"
+      },
+      {
+       "id": "v.10",
+       "es": "poner",
+       "lv": "stellen, leeën",
+       "ipa": "poNÉR"
+      },
+      {
+       "id": "v.11",
+       "es": "yo pongo",
+       "lv": "ech stellen",
+       "ipa": "jo PONgo"
+      },
+      {
+       "id": "v.12",
+       "es": "meter",
+       "lv": "dra leeën, dra stiechen",
+       "ipa": "méTÉR"
+      },
+      {
+       "id": "v.13",
+       "es": "el agua",
+       "lv": "d’Waasser",
+       "ipa": "él Agua"
+      },
+      {
+       "id": "v.14",
+       "es": "echar",
+       "lv": "schëdden",
+       "ipa": "éTSCHAR"
+      },
+      {
+       "id": "v.15",
+       "es": "la jarra",
+       "lv": "d’Kan",
+       "ipa": "la CHArra"
+      },
+      {
+       "id": "v.16",
+       "es": "las jarras",
+       "lv": "d’Kanen",
+       "ipa": "las CHArras"
+      },
+      {
+       "id": "v.17",
+       "es": "ahora",
+       "lv": "elo",
+       "ipa": "aOra"
+      },
+      {
+       "id": "v.18",
+       "es": "junto a",
+       "lv": "bei, nieft",
+       "ipa": "CHUNto a"
+      },
+      {
+       "id": "v.19",
+       "es": "en",
+       "lv": "op, an",
+       "ipa": "én"
+      },
+      {
+       "id": "v.20",
+       "es": "sobre",
+       "lv": "op (uewen op eppes)",
+       "ipa": "SSObré"
+      },
+      {
+       "id": "v.21",
+       "es": "a",
+       "lv": "op, an, bei (als Richtung)",
+       "ipa": "a"
+      },
+      {
+       "id": "v.22",
+       "es": "la mesa",
+       "lv": "den Dësch",
+       "ipa": "la MÉssa"
+      },
+      {
+       "id": "v.23",
+       "es": "el banco",
+       "lv": "d’Bänk",
+       "ipa": "él BANko"
+      },
+      {
+       "id": "v.24",
+       "es": "el suelo",
+       "lv": "de Buedem",
+       "ipa": "él SSUÉlo"
+      },
+      {
+       "id": "v.25",
+       "es": "el cubo",
+       "lv": "den Eemer",
+       "ipa": "él KUbo"
+      },
+      {
+       "id": "v.26",
+       "es": "la mochila",
+       "lv": "d’Mapp (fir an d’Schoul)",
+       "ipa": "la moTSCHIla"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammaire",
+   "groups": [
+    {
+     "title": "*¿adónde?* an *¿dónde?*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Am Spueneschen ännert sech d’Substantiv net. Wouhin ee geet a wou eppes ass, weist d’Präpositioun: *a* fir d’Richtung, *en* fir d’Plaz."
+      }
+     ],
+     "id": "g-ad"
+    },
+    {
+     "title": "Wouhin? — *¿adónde?* → *a*",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Wann d’Verb eng Richtung ausdréckt (iergendwouhi goen, kommen, lafen), freet een *¿adónde?* a benotzt *a* (*a* + *el* = *al*)."
+      },
+      {
+       "id": "g2.1",
+       "es": "Voy a la mesa.",
+       "lv": "Ech ginn un den Dësch."
+      },
+      {
+       "id": "g2.2",
+       "es": "Los niños van al bosque.",
+       "lv": "D’Kanner ginn an de Bësch."
+      },
+      {
+       "id": "g2.3",
+       "es": "La granjera va a la cocina.",
+       "lv": "D’Bäierin geet an d’Kichen."
+      }
+     ],
+     "id": "g-a"
+    },
+    {
+     "title": "Wou? — *¿dónde?* → *en*",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Wann d’Verb eng Plaz ausdréckt, freet een *¿dónde?* a benotzt *en*. *en* heescht souwuel „op“ wéi och „an“."
+      },
+      {
+       "id": "g3.1",
+       "es": "La cesta está en el banco.",
+       "lv": "De Kuerf steet op der Bänk."
+      },
+      {
+       "id": "g3.2",
+       "es": "Las manzanas están en la cesta pequeña.",
+       "lv": "D’Äppel sinn am klenge Kuerf."
+      },
+      {
+       "id": "g3.3",
+       "es": "El agua está en la jarra.",
+       "lv": "D’Waasser ass an der Kan."
+      }
+     ],
+     "id": "g-en"
+    },
+    {
+     "title": "Stellen, dra leeën, schëdden — och *en*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "No *poner* (stellen), *meter* (dra leeën) an *echar* (schëdden) steet am Spueneschen *en*, an et freet een *¿dónde?*, obwuel een op Lëtzebuergesch „wouhin?“ freet."
+      },
+      {
+       "id": "g4.2",
+       "es": "Pongo la cesta en el banco.",
+       "lv": "Ech stellen de Kuerf op d’Bänk."
+      },
+      {
+       "id": "g4.3",
+       "es": "Echo el agua en la jarra.",
+       "lv": "Ech schëdden d’Waasser an d’Kan."
+      },
+      {
+       "id": "g4.4",
+       "es": "Meto los cuadernos en la mochila.",
+       "lv": "Ech leeën d’Hefter an d’Mapp."
+      }
+     ],
+     "id": "g-poner"
+    },
+    {
+     "title": "*junto a* a *sobre*",
+     "items": [
+      {
+       "id": "g5.1",
+       "es": "junto a la mesa",
+       "lv": "beim Dësch"
+      },
+      {
+       "id": "g5.2",
+       "es": "junto al árbol",
+       "lv": "beim Bam"
+      },
+      {
+       "id": "g5.3",
+       "es": "sobre el armario",
+       "lv": "um Schaf"
+      },
+      {
+       "id": "g5.4",
+       "lv": "*sobre* benotzt een, wann et kloer soll sinn, datt eppes uewen op enger Saach ass: *en el armario* kann nämlech och „am Schaf“ heeschen."
+      }
+     ],
+     "id": "g-junto"
+    },
+    {
+     "title": "Verbe mat *¿adónde?*",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "Dës Verbe weisen dacks eng Richtung: Duerno steet *a*."
+      },
+      {
+       "id": "g6.1",
+       "es": "ir",
+       "lv": "goen"
+      },
+      {
+       "id": "g6.2",
+       "es": "venir",
+       "lv": "kommen"
+      },
+      {
+       "id": "g6.3",
+       "es": "correr",
+       "lv": "lafen"
+      },
+      {
+       "id": "g6.4",
+       "es": "volar",
+       "lv": "fléien"
+      },
+      {
+       "id": "g6.5",
+       "es": "saltar",
+       "lv": "sprangen"
+      },
+      {
+       "id": "g6.6",
+       "es": "subir",
+       "lv": "eropklammen, eropgoen"
+      }
+     ],
+     "id": "g-virz"
+    },
+    {
+     "title": "Verbe mat *¿dónde?*",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Dës Verbe weisen dacks eng Plaz: Duerno steet *en*."
+      },
+      {
+       "id": "g7.1",
+       "es": "estar",
+       "lv": "sinn, sech befannen"
+      },
+      {
+       "id": "g7.2",
+       "es": "trabajar",
+       "lv": "schaffen"
+      },
+      {
+       "id": "g7.3",
+       "es": "vivir",
+       "lv": "liewen"
+      },
+      {
+       "id": "g7.4",
+       "es": "estar sentado",
+       "lv": "sëtzen"
+      },
+      {
+       "id": "g7.5",
+       "es": "jugar",
+       "lv": "spillen"
+      },
+      {
+       "id": "g7.6",
+       "es": "buscar",
+       "lv": "sichen"
+      }
+     ],
+     "id": "g-vieta"
+    },
+    {
+     "title": "*el agua*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "*agua* ass e weiblecht Wuert, awer am Singular steet *el* virdrun, well d’Wuert mat engem betounten a ufänkt (kuck d’Säit „Artikelen“). Am Plural heescht et *las aguas*."
+      }
+     ],
+     "id": "g-agua"
+    },
+    {
+     "title": "Stoffnimm",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Stoffnimm stinn normalerweis ouni Artikel."
+      },
+      {
+       "id": "g9.2",
+       "es": "Bebo leche.",
+       "lv": "Ech drénke Mëllech."
+      },
+      {
+       "id": "g9.3",
+       "es": "En el cubo hay agua.",
+       "lv": "Am Eemer ass Waasser."
+      },
+      {
+       "id": "g9.4",
+       "lv": "Wann ee vun enger bestëmmter Quantitéit vun engem Stoff schwätzt, benotzt een den Artikel."
+      },
+      {
+       "id": "g9.5",
+       "es": "Echo el agua en la jarra.",
+       "lv": "Ech schëdden d’Waasser an d’Kan."
+      }
+     ],
+     "id": "g-viela"
+    },
+    {
+     "title": "*en* + Plaz am Lëtzebuergeschen",
+     "items": [
+      {
+       "id": "g10.1",
+       "lv": "Fir *en* + Plaz steet am Lëtzebuergesche meeschtens „an“ oder „op“ mam Dativ."
+      },
+      {
+       "id": "g10.2",
+       "es": "en el cubo",
+       "lv": "am Eemer"
+      },
+      {
+       "id": "g10.3",
+       "es": "en la habitación",
+       "lv": "am Zëmmer"
+      }
+     ],
+     "id": "g-lok"
+    },
+    {
+     "title": "*poner* a *llevar*",
+     "items": [
+      {
+       "id": "g11.0",
+       "lv": "Bei *poner* heescht d’Form fir „ech“ *pongo*, déi aner Forme si normal. *llevar* huet déi selwecht Endunge wéi *cantar*."
+      },
+      {
+       "id": "g11.1",
+       "es": "yo pongo",
+       "lv": "ech stellen"
+      },
+      {
+       "id": "g11.2",
+       "es": "tú pones",
+       "lv": "du stells"
+      },
+      {
+       "id": "g11.3",
+       "es": "él / ella pone",
+       "lv": "hien / si stellt"
+      },
+      {
+       "id": "g11.4",
+       "es": "nosotros ponemos",
+       "lv": "mir stellen"
+      },
+      {
+       "id": "g11.5",
+       "es": "vosotros ponéis",
+       "lv": "dir stellt"
+      },
+      {
+       "id": "g11.6",
+       "es": "ellos / ellas ponen",
+       "lv": "si stellen"
+      }
+     ],
+     "id": "g-pongo"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Aussprooch",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Am Wuert *¿adónde?* ass d’Silb DON betount: aDONdé."
+      },
+      {
+       "id": "i.2",
+       "lv": "D’Buschtawen ll ginn ausgeschwat wéi j: *llevar* (jéBAR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "D’Buschtawen ch klénge wéi tsch: *echar* (éTSCHAR), *mochila* (moTSCHIla)."
+      },
+      {
+       "id": "i.4",
+       "lv": "De Buschtaf j gëtt ausgeschwat wéi ch a „Buch“: *jarra* (CHArra), *junto* (CHUNto)."
+      },
+      {
+       "id": "i.5",
+       "lv": "De Buschtaf h gëtt net ausgeschwat: *ahora* (aOra)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Exercice",
+   "intro": "Wouhin? — *a* (*al*), wou? — *en*. Äntwer op d’Fro.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "¿Adónde va la niña? (el bosque, el jardín, el prado, el patio) → La niña va al bosque, al jardín, al prado, al patio.",
+       "lv": "Fro → Äntwert"
+      },
+      {
+       "id": "u.2",
+       "es": "¿Dónde juega? (el bosque, el jardín, el prado, el patio) → Juega en el bosque, en el jardín, en el prado, en el patio.",
+       "lv": "Fro → Äntwert"
+      },
+      {
+       "id": "u.3",
+       "es": "¿Adónde va la granjera? (la cocina, la habitación, la sala, el sótano) → La granjera va a la cocina, a la habitación, a la sala, al sótano.",
+       "lv": "Fro → Äntwert"
+      },
+      {
+       "id": "u.4",
+       "es": "¿Dónde trabaja? (la cocina, la habitación, la sala, el sótano) → Trabaja en la cocina, en la habitación, en la sala, en el sótano.",
+       "lv": "Fro → Äntwert"
+      },
+      {
+       "id": "u.5",
+       "es": "¿Dónde pones el plato? (el banco, la silla, la mesa, el alféizar) → Pongo el plato en el banco, en la silla, en la mesa, en el alféizar.",
+       "lv": "Fro → Äntwert"
+      },
+      {
+       "id": "u.6",
+       "es": "¿Dónde está el plato? (el banco, la silla, la mesa, el alféizar) → El plato está en el banco, en la silla, en la mesa, en el alféizar.",
+       "lv": "Fro → Äntwert"
+      },
+      {
+       "id": "u.7",
+       "es": "¿Adónde va el hombre? (esta ventana, aquella mesa, la pared, el árbol) → El hombre va a esta ventana, a aquella mesa, a la pared, al árbol.",
+       "lv": "Fro → Äntwert"
+      },
+      {
+       "id": "u.8",
+       "es": "¿Dónde está el hombre? (esta ventana, aquella mesa, la pared, el árbol) → El hombre está junto a esta ventana, junto a aquella mesa, junto a la pared, junto al árbol.",
+       "lv": "Fro → Äntwert"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Iwwersetz",
+   "intro": "So et op Spuenesch. Duerno gesäis du d’Äntwert op der Kaart.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Wouhi kënnt de Concierge?",
+       "es": "¿Adónde viene el conserje?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Hie kënnt an d’Zëmmer.",
+       "es": "Viene a la habitación."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Wou schafft hien?",
+       "es": "¿Dónde trabaja?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Hie schafft am Zëmmer.",
+       "es": "Trabaja en la habitación."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "De Mann stellt d’Bänk un d’Fënster.",
+       "es": "El hombre pone el banco junto a la ventana."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "D’Bänk steet un der Fënster.",
+       "es": "El banco está junto a la ventana."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "D’Kanner ginn an de Bësch.",
+       "es": "Los niños van al bosque."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Si siche Beeren am Bësch.",
+       "es": "Recogen bayas en el bosque.",
+       "also": [
+        "En el bosque recogen bayas."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Si fannen am Bësch vill Beeren.",
+       "es": "Encuentran muchas bayas en el bosque.",
+       "also": [
+        "En el bosque encuentran muchas bayas."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "D’Mamm stellt de Kuerf op de Schaf.",
+       "es": "La madre pone la cesta sobre el armario."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "De Kuerf steet um Schaf.",
+       "es": "La cesta está sobre el armario."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "De Schüler leet d’Hefter an d’Mapp.",
+       "es": "El alumno mete los cuadernos en la mochila."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Wou sinn d’Hefter?",
+       "es": "¿Dónde están los cuadernos?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "D’Hefter sinn elo an der Mapp.",
+       "es": "Los cuadernos están ahora en la mochila.",
+       "also": [
+        "Ahora los cuadernos están en la mochila."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Wouhi geet de Léierer?",
+       "es": "¿Adónde va el profesor?"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Hie geet an d’Klass.",
+       "es": "Va al aula.",
+       "also": [
+        "Va a clase."
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Wou sëtzt de Léierer?",
+       "es": "¿Dónde está sentado el profesor?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "De Léierer sëtzt an der Klass.",
+       "es": "El profesor está sentado en el aula."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

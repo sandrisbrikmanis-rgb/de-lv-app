@@ -1,0 +1,549 @@
+{
+ "id": "lesson14",
+ "title": "Lektioun 14",
+ "subtitle": "tener que, querer, gustar",
+ "intro": "Véierzéngt Lektioun: tener que (mussen), querer (wëllen) a gustar (gefalen, schmaachen).",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Text / Liesen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo tengo que estudiar porque quiero avanzar.",
+       "lv": "Ech muss léieren, well ech virukomme wëll."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú tienes que estudiar porque quieres avanzar.",
+       "lv": "Du muss léieren, well s du virukomme wëlls."
+      },
+      {
+       "id": "d.3",
+       "es": "Él tiene que estudiar porque quiere avanzar.",
+       "lv": "Hie muss léieren, well hie virukomme wëll."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella tiene que estudiar porque quiere avanzar.",
+       "lv": "Si muss léieren, well si virukomme wëll."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño tiene que estudiar porque quiere avanzar.",
+       "lv": "D’Kand muss léieren, well et virukomme wëll."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros tenemos que estudiar porque queremos avanzar.",
+       "lv": "Mir musse léieren, well mir virukomme wëllen."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros tenéis que estudiar porque queréis avanzar.",
+       "lv": "Dir musst léieren, well dir virukomme wëllt."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos tienen que estudiar porque quieren avanzar.",
+       "lv": "Si musse léieren, well si virukomme wëllen."
+      },
+      {
+       "id": "d.9",
+       "es": "Yo no quiero comer la sopa porque no me gusta.",
+       "lv": "Ech wëll d’Zopp net iessen, well se mir net schmaacht."
+      },
+      {
+       "id": "d.10",
+       "es": "Tú no quieres comer la sopa porque no te gusta.",
+       "lv": "Du wëlls d’Zopp net iessen, well se dir net schmaacht."
+      },
+      {
+       "id": "d.11",
+       "es": "Él no quiere comer la sopa porque no le gusta.",
+       "lv": "Hie wëll d’Zopp net iessen, well se him net schmaacht."
+      },
+      {
+       "id": "d.12",
+       "es": "Ella no quiere comer la sopa porque no le gusta.",
+       "lv": "Si wëll d’Zopp net iessen, well se hir net schmaacht."
+      },
+      {
+       "id": "d.13",
+       "es": "El niño no quiere comer la sopa porque no le gusta.",
+       "lv": "D’Kand wëll d’Zopp net iessen, well se him net schmaacht."
+      },
+      {
+       "id": "d.14",
+       "es": "Nosotros no queremos comer la sopa porque no nos gusta.",
+       "lv": "Mir wëllen d’Zopp net iessen, well se eis net schmaacht."
+      },
+      {
+       "id": "d.15",
+       "es": "Vosotros no queréis comer la sopa porque no os gusta.",
+       "lv": "Dir wëllt d’Zopp net iessen, well se iech net schmaacht."
+      },
+      {
+       "id": "d.16",
+       "es": "Ellos no quieren comer la sopa porque no les gusta.",
+       "lv": "Si wëllen d’Zopp net iessen, well se hinnen net schmaacht."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Wierder",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "tener que",
+       "lv": "mussen",
+       "ipa": "téNÉR ké"
+      },
+      {
+       "id": "v.2",
+       "es": "yo tengo que",
+       "lv": "ech muss"
+      },
+      {
+       "id": "v.3",
+       "es": "tú tienes que",
+       "lv": "du muss"
+      },
+      {
+       "id": "v.4",
+       "es": "él tiene que",
+       "lv": "hie muss"
+      },
+      {
+       "id": "v.5",
+       "es": "ella tiene que",
+       "lv": "si muss"
+      },
+      {
+       "id": "v.6",
+       "es": "nosotros tenemos que",
+       "lv": "mir mussen"
+      },
+      {
+       "id": "v.7",
+       "es": "vosotros tenéis que",
+       "lv": "dir musst"
+      },
+      {
+       "id": "v.8",
+       "es": "ellos tienen que",
+       "lv": "si mussen"
+      },
+      {
+       "id": "v.9",
+       "es": "estudiar",
+       "lv": "léieren",
+       "ipa": "éstuDJAR"
+      },
+      {
+       "id": "v.10",
+       "es": "avanzar",
+       "lv": "virukommen",
+       "ipa": "abanTHAR"
+      },
+      {
+       "id": "v.11",
+       "es": "querer",
+       "lv": "wëllen",
+       "ipa": "kéRÉR"
+      },
+      {
+       "id": "v.12",
+       "es": "yo quiero",
+       "lv": "ech wëll"
+      },
+      {
+       "id": "v.13",
+       "es": "tú quieres",
+       "lv": "du wëlls"
+      },
+      {
+       "id": "v.14",
+       "es": "él quiere",
+       "lv": "hie wëll"
+      },
+      {
+       "id": "v.15",
+       "es": "ella quiere",
+       "lv": "si wëll"
+      },
+      {
+       "id": "v.16",
+       "es": "nosotros queremos",
+       "lv": "mir wëllen"
+      },
+      {
+       "id": "v.17",
+       "es": "vosotros queréis",
+       "lv": "dir wëllt"
+      },
+      {
+       "id": "v.18",
+       "es": "ellos quieren",
+       "lv": "si wëllen"
+      },
+      {
+       "id": "v.19",
+       "es": "gustar",
+       "lv": "gefalen, schmaachen",
+       "ipa": "gusTAR"
+      },
+      {
+       "id": "v.20",
+       "es": "me gusta",
+       "lv": "et gefält mir, et schmaacht mir",
+       "ipa": "mé GUSta"
+      },
+      {
+       "id": "v.21",
+       "es": "no me gusta",
+       "lv": "et gefält mir net, et schmaacht mir net",
+       "ipa": "no mé GUSta"
+      },
+      {
+       "id": "v.22",
+       "es": "la sopa",
+       "lv": "d’Zopp",
+       "ipa": "la SSOpa"
+      },
+      {
+       "id": "v.23",
+       "es": "comer",
+       "lv": "iessen",
+       "ipa": "koMÉR"
+      },
+      {
+       "id": "v.24",
+       "es": "me",
+       "lv": "mir",
+       "ipa": "mé"
+      },
+      {
+       "id": "v.25",
+       "es": "te",
+       "lv": "dir",
+       "ipa": "té"
+      },
+      {
+       "id": "v.26",
+       "es": "le",
+       "lv": "him, hir",
+       "ipa": "lé"
+      },
+      {
+       "id": "v.27",
+       "es": "nos",
+       "lv": "eis",
+       "ipa": "nos"
+      },
+      {
+       "id": "v.28",
+       "es": "os",
+       "lv": "iech",
+       "ipa": "os"
+      },
+      {
+       "id": "v.29",
+       "es": "les",
+       "lv": "hinnen",
+       "ipa": "lés"
+      },
+      {
+       "id": "v.30",
+       "es": "porque",
+       "lv": "well",
+       "ipa": "PORké"
+      },
+      {
+       "id": "v.31",
+       "es": "hoy",
+       "lv": "haut",
+       "ipa": "oi"
+      },
+      {
+       "id": "v.32",
+       "es": "comprar",
+       "lv": "kafen",
+       "ipa": "komPRAR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammaire",
+   "groups": [
+    {
+     "title": "*tener que* — mussen",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "*tener que* + Grondform vum Verb heescht „mussen“. „Ech muss léieren“, „du muss schreiwen“ heescht op Spuenesch: *tengo que estudiar*, *tienes que escribir*."
+      },
+      {
+       "id": "g1.1",
+       "es": "yo tengo que estudiar",
+       "lv": "ech muss léieren"
+      },
+      {
+       "id": "g1.2",
+       "es": "tú tienes que estudiar",
+       "lv": "du muss léieren"
+      },
+      {
+       "id": "g1.3",
+       "es": "él / ella tiene que estudiar",
+       "lv": "hien / si muss léieren"
+      },
+      {
+       "id": "g1.4",
+       "es": "nosotros tenemos que estudiar",
+       "lv": "mir musse léieren"
+      },
+      {
+       "id": "g1.5",
+       "es": "vosotros tenéis que estudiar",
+       "lv": "dir musst léieren"
+      },
+      {
+       "id": "g1.6",
+       "es": "ellos / ellas tienen que estudiar",
+       "lv": "si musse léieren"
+      }
+     ],
+     "id": "g-tq"
+    },
+    {
+     "title": "*querer* — wëllen",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "An der betounter Silb steet ie amplaz e, wéi bei *cerrar*."
+      },
+      {
+       "id": "g2.1",
+       "es": "yo quiero",
+       "lv": "ech wëll"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú quieres",
+       "lv": "du wëlls"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella quiere",
+       "lv": "hien / si wëll"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros queremos",
+       "lv": "mir wëllen"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros queréis",
+       "lv": "dir wëllt"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas quieren",
+       "lv": "si wëllen"
+      }
+     ],
+     "id": "g-querer"
+    },
+    {
+     "title": "*gustar* — gefalen, schmaachen",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "*gustar* benotzt ee wéi „gefalen“ a „schmaachen“: D’Persoun steet mat *me, te, le, nos, os, les* (mir, dir, him ...), an dat, wat gefält, ass de Sujet."
+      },
+      {
+       "id": "g3.2",
+       "es": "Me gusta la sopa.",
+       "lv": "D’Zopp schmaacht mir."
+      },
+      {
+       "id": "g3.3",
+       "es": "No le gusta la sopa.",
+       "lv": "D’Zopp schmaacht him net."
+      },
+      {
+       "id": "g3.4",
+       "es": "Nos gustan las flores.",
+       "lv": "D’Blumme gefalen eis."
+      },
+      {
+       "id": "g3.5",
+       "lv": "Wann dat, wat gefält, am Plural steet, seet een *gustan*."
+      }
+     ],
+     "id": "g-gustar"
+    },
+    {
+     "title": "Wichteg",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Op Lëtzebuergesch soe mir „ech muss léieren“, „du muss schreiwen“, „hie muss kommen“. Am Spuenesche seet een an esou Sätz *tener que*."
+      },
+      {
+       "id": "g4.2",
+       "es": "Tengo que estudiar.",
+       "lv": "Ech muss léieren."
+      },
+      {
+       "id": "g4.3",
+       "es": "Tienes que escribir la carta.",
+       "lv": "Du muss de Bréif schreiwen."
+      },
+      {
+       "id": "g4.4",
+       "es": "Tiene que venir hoy.",
+       "lv": "Hie muss haut kommen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Aussprooch",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "D’Buschtawe qu ginn ausgeschwat wéi k: *querer* (kéRÉR), *quiero* (KJÉro)."
+      },
+      {
+       "id": "i.2",
+       "lv": "De Buschtaf g kléngt virun a, o an u wéi de g a „gutt“: *gusta* (GUSta)."
+      },
+      {
+       "id": "i.3",
+       "lv": "De Buschtaf z gëtt a Spuenien ausgeschwat wéi th: *avanzar* (abanTHAR)."
+      },
+      {
+       "id": "i.4",
+       "lv": "De Buschtaf h gëtt net ausgeschwat, an oy kléngt wéi oi: *hoy* (oi)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Iwwersetz",
+   "intro": "So et op Spuenesch. Duerno gesäis du d’Äntwert op der Kaart.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Wie wëll fläisseg léieren?",
+       "es": "¿Quién quiere estudiar con aplicación?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "All d’Schüler wëlle fläisseg léieren.",
+       "es": "Todos los alumnos quieren estudiar con aplicación."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Wie muss haut kommen?",
+       "es": "¿Quién tiene que venir hoy?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Ech muss haut kommen.",
+       "es": "Tengo que venir hoy.",
+       "also": [
+        "Hoy tengo que venir."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Du muss de Bréif schreiwen.",
+       "es": "Tienes que escribir la carta."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Wie muss fläisseg léieren?",
+       "es": "¿Quién tiene que estudiar con aplicación?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "D’Schüler musse fläisseg léieren.",
+       "es": "Los alumnos tienen que estudiar con aplicación."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Ech wëll d’Zopp net iessen, well se mir net schmaacht.",
+       "es": "No quiero comer la sopa porque no me gusta."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Wie wëll d’Zopp iessen?",
+       "es": "¿Quién quiere comer la sopa?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "D’Isabel wëll d’Zopp iessen.",
+       "es": "Isabel quiere comer la sopa."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Wie muss d’Buch liesen?",
+       "es": "¿Quién tiene que leer el libro?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "De Brudder muss d’Buch liesen.",
+       "es": "El hermano tiene que leer el libro."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Ech wëll net sangen.",
+       "es": "No quiero cantar."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "De Papp muss en Dësch kafen.",
+       "es": "El padre tiene que comprar una mesa."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

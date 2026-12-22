@@ -1,0 +1,561 @@
+{
+ "id": "lesson1",
+ "title": "Lektioun 1",
+ "subtitle": "Verben am Present, Wierder, Grammaire an Iwwersetzen",
+ "intro": "Éischt Lektioun: Verben am Present, Wierder, Aussprooch, Grammaire an Iwwersetzen.",
+ "sections": [
+  {
+   "key": "verbi",
+   "title": "Verben am Present",
+   "intro": "Verben an hir Formen am Present.",
+   "groups": [
+    {
+     "title": "*venir* — kommen",
+     "items": [
+      {
+       "id": "k1.1",
+       "es": "yo vengo",
+       "lv": "ech kommen"
+      },
+      {
+       "id": "k1.2",
+       "es": "tú vienes",
+       "lv": "du kënns"
+      },
+      {
+       "id": "k1.3",
+       "es": "él / ella viene",
+       "lv": "hien / si kënnt"
+      },
+      {
+       "id": "k1.4",
+       "es": "nosotros venimos",
+       "lv": "mir kommen"
+      },
+      {
+       "id": "k1.5",
+       "es": "vosotros venís",
+       "lv": "dir kommt"
+      },
+      {
+       "id": "k1.6",
+       "es": "ellos / ellas vienen",
+       "lv": "si kommen"
+      }
+     ]
+    },
+    {
+     "title": "*ir* — goen",
+     "items": [
+      {
+       "id": "k2.1",
+       "es": "yo voy",
+       "lv": "ech ginn"
+      },
+      {
+       "id": "k2.2",
+       "es": "tú vas",
+       "lv": "du gees"
+      },
+      {
+       "id": "k2.3",
+       "es": "él / ella va",
+       "lv": "hien / si geet"
+      },
+      {
+       "id": "k2.4",
+       "es": "nosotros vamos",
+       "lv": "mir ginn"
+      },
+      {
+       "id": "k2.5",
+       "es": "vosotros vais",
+       "lv": "dir gitt"
+      },
+      {
+       "id": "k2.6",
+       "es": "ellos / ellas van",
+       "lv": "si ginn"
+      }
+     ]
+    },
+    {
+     "id": "g-stav",
+     "title": "*estar de pie* — stoen",
+     "items": [
+      {
+       "id": "k3.1",
+       "es": "yo estoy de pie",
+       "lv": "ech stinn"
+      },
+      {
+       "id": "k3.2",
+       "es": "tú estás de pie",
+       "lv": "du stees"
+      },
+      {
+       "id": "k3.3",
+       "es": "él / ella está de pie",
+       "lv": "hien / si steet"
+      },
+      {
+       "id": "k3.4",
+       "es": "nosotros estamos de pie",
+       "lv": "mir stinn"
+      },
+      {
+       "id": "k3.5",
+       "es": "vosotros estáis de pie",
+       "lv": "dir stitt"
+      },
+      {
+       "id": "k3.6",
+       "es": "ellos / ellas están de pie",
+       "lv": "si stinn"
+      }
+     ]
+    },
+    {
+     "title": "*cantar* — sangen",
+     "items": [
+      {
+       "id": "k4.1",
+       "es": "yo canto",
+       "lv": "ech sangen"
+      },
+      {
+       "id": "k4.2",
+       "es": "tú cantas",
+       "lv": "du séngs"
+      },
+      {
+       "id": "k4.3",
+       "es": "él / ella canta",
+       "lv": "hien / si séngt"
+      },
+      {
+       "id": "k4.4",
+       "es": "nosotros cantamos",
+       "lv": "mir sangen"
+      },
+      {
+       "id": "k4.5",
+       "es": "vosotros cantáis",
+       "lv": "dir sangt"
+      },
+      {
+       "id": "k4.6",
+       "es": "ellos / ellas cantan",
+       "lv": "si sangen"
+      }
+     ]
+    },
+    {
+     "title": "Beispiller",
+     "items": [
+      {
+       "id": "p.1",
+       "es": "¿Estás de pie? Sí, estoy de pie.",
+       "lv": "Stees du? Jo, ech stinn."
+      },
+      {
+       "id": "p.2",
+       "es": "¿Está Alberto de pie? Sí, está de pie.",
+       "lv": "Steet den Alberto? Jo, hie steet."
+      },
+      {
+       "id": "p.3",
+       "es": "¿Está Marta de pie? Sí, está de pie.",
+       "lv": "Steet d’Marta? Jo, hatt steet."
+      },
+      {
+       "id": "p.4",
+       "es": "¿Quién viene y canta? Alberto y Marta vienen y cantan.",
+       "lv": "Wie kënnt a séngt? Den Alberto an d’Marta kommen a sangen."
+      },
+      {
+       "id": "p.5",
+       "es": "¿Vais vosotros? Sí, vamos.",
+       "lv": "Gitt dir? Jo, mir ginn."
+      },
+      {
+       "id": "p.6",
+       "es": "¿Quién está de pie y canta? Alberto y Marta están de pie y cantan.",
+       "lv": "Wie steet a séngt? Den Alberto an d’Marta stinn a sangen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Wierder",
+   "intro": "Déi ongeféier Aussprooch vun de Wierder steet a Klameren, mat lëtzebuergesche Buschtawe geschriwwen. Déi betount Silb steet a grousse Buschtawen. Mat ss ass ëmmer e stëmmlosen s gemengt, wéi a „Waasser“, a mat é e kuerzen, kloeren e. Dat gëllt och fir all déi nächst Lektiounen.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "nosotros",
+       "ipa": "noSSOtros",
+       "lv": "mir"
+      },
+      {
+       "id": "v.2",
+       "lv": "Spuenesch Vokaler sinn ëmmer kuerz a kloer. Den o an *nosotros* kléngt wéi de leschten o a „Foto“."
+      },
+      {
+       "id": "v.3",
+       "es": "venir",
+       "ipa": "béNIR",
+       "lv": "kommen"
+      },
+      {
+       "id": "v.4",
+       "es": "ir",
+       "ipa": "ir",
+       "lv": "goen"
+      },
+      {
+       "id": "v.5",
+       "es": "estar de pie",
+       "ipa": "ésTAR dé PJÉ",
+       "lv": "stoen"
+      },
+      {
+       "id": "v.6",
+       "es": "cantar",
+       "ipa": "kanTAR",
+       "lv": "sangen"
+      },
+      {
+       "id": "v.7",
+       "es": "tú vienes",
+       "ipa": "tu BJÉnés",
+       "lv": "du kënns"
+      },
+      {
+       "id": "v.8",
+       "es": "él viene",
+       "ipa": "él BJÉné",
+       "lv": "hie kënnt"
+      },
+      {
+       "id": "v.9",
+       "es": "ella viene",
+       "ipa": "Éja BJÉné",
+       "lv": "si kënnt"
+      },
+      {
+       "id": "v.10",
+       "es": "¿quién?",
+       "ipa": "kjén",
+       "lv": "wien?"
+      },
+      {
+       "id": "v.11",
+       "es": "sí",
+       "ipa": "ssi",
+       "lv": "jo"
+      },
+      {
+       "id": "v.12",
+       "es": "y",
+       "ipa": "i",
+       "lv": "an"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Aussprooch",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Déi richteg Aussprooch vun de Wierder, mat lëtzebuergesche Buschtawe geschriwwen, steet an de Lektiounen."
+      },
+      {
+       "id": "i.2",
+       "lv": "De Buschtaf v gëtt genee esou ausgeschwat wéi b: *venir* (béNIR), *vienes* (BJÉnés)."
+      },
+      {
+       "id": "i.3",
+       "lv": "D’Buschtawen ll klénge bal wéi de j a „jo“: *ella* (Éja)."
+      },
+      {
+       "id": "i.4",
+       "lv": "D’Buschtawe qu ginn ausgeschwat wéi k: *quién* (kjén)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammaire",
+   "groups": [
+    {
+     "title": "Infinitiv",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "D’Grondform vum Verb. Am Spueneschen hält se op -ar, -er oder -ir op."
+      },
+      {
+       "id": "g1.2",
+       "es": "venir, ir, estar, cantar",
+       "lv": "kommen, goen, sinn, sangen"
+      }
+     ]
+    },
+    {
+     "title": "Endungen am Present",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Huel -ar vun der Grondform vum Verb ewech an hänk d’Endung drun. Beispill: *cantar* → *cant* + Endung."
+      },
+      {
+       "id": "g2.2",
+       "es": "cant + o = canto",
+       "lv": "ech sangen"
+      },
+      {
+       "id": "g2.3",
+       "es": "cant + as = cantas",
+       "lv": "du séngs"
+      },
+      {
+       "id": "g2.4",
+       "es": "cant + a = canta",
+       "lv": "hien / si séngt"
+      },
+      {
+       "id": "g2.5",
+       "es": "yo → -o",
+       "lv": ""
+      },
+      {
+       "id": "g2.6",
+       "es": "tú → -as",
+       "lv": ""
+      },
+      {
+       "id": "g2.7",
+       "es": "él / ella → -a",
+       "lv": ""
+      },
+      {
+       "id": "g2.8",
+       "es": "nosotros → -amos",
+       "lv": ""
+      },
+      {
+       "id": "g2.9",
+       "es": "vosotros → -áis",
+       "lv": ""
+      },
+      {
+       "id": "g2.10",
+       "es": "ellos / ellas → -an",
+       "lv": ""
+      },
+      {
+       "id": "g2.11",
+       "lv": "*venir*, *ir* an *estar* sinn onreegelméisseg Verben. Léier hir Formen aus den Tabellen um Ufank vun der Lektioun."
+      }
+     ]
+    },
+    {
+     "title": "Beispiller",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "yo canto",
+       "lv": "ech sangen"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú cantas",
+       "lv": "du séngs"
+      },
+      {
+       "id": "g3.3",
+       "es": "él canta",
+       "lv": "hie séngt"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros cantamos",
+       "lv": "mir sangen"
+      }
+     ]
+    },
+    {
+     "title": "Froesätz",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Am spuenesche Froesaz steet d’Verb dacks op der éischter Plaz, wéi am Lëtzebuergeschen. D’Fro erkennt een och un der Sazmelodie an un den Zeechen: ¿ um Ufank an ? um Enn vun der Fro."
+      },
+      {
+       "id": "g4.2",
+       "es": "Tú vienes. ¿Vienes tú?",
+       "lv": "Du kënns. Kënns du?"
+      },
+      {
+       "id": "g4.3",
+       "es": "él canta — ¿canta él?",
+       "lv": "hie séngt — séngt hien?"
+      }
+     ]
+    },
+    {
+     "title": "De Pronome léisst een dacks ewech",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "D’Endung vum Verb weist schonn, wien eppes mécht. Dofir léisst een *yo*, *tú*, *nosotros* asw. dacks ewech."
+      },
+      {
+       "id": "g5.2",
+       "es": "¿Vienes? Sí, vengo.",
+       "lv": "Kënns du? Jo, ech kommen."
+      }
+     ]
+    },
+    {
+     "title": "Den Ënnerscheed tëscht de Persounen",
+     "items": [
+      {
+       "id": "g6.1",
+       "es": "él viene",
+       "lv": "hie kënnt"
+      },
+      {
+       "id": "g6.2",
+       "es": "ella viene",
+       "lv": "si kënnt"
+      },
+      {
+       "id": "g6.3",
+       "es": "ellos vienen",
+       "lv": "si kommen (och Männer a Fraen zesummen)"
+      },
+      {
+       "id": "g6.4",
+       "es": "ellas vienen",
+       "lv": "si kommen (nëmme Fraen)"
+      },
+      {
+       "id": "g6.5",
+       "lv": "*vosotros* seet ee fir méi Persounen, déi een duzt: *vosotros venís* — dir kommt. Wann et nëmme Frae sinn: *vosotras*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Iwwersetz",
+   "intro": "So et op Spuenesch. Duerno gesäis du d’Äntwert op der Kaart.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kënns du?",
+       "es": "¿Vienes?",
+       "also": [
+        "¿Vienes tú?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Jo, ech kommen.",
+       "es": "Sí, vengo.",
+       "also": [
+        "Sí, yo vengo."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Wie séngt?",
+       "es": "¿Quién canta?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "D’Marta séngt.",
+       "es": "Marta canta."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Gi si?",
+       "es": "¿Van ellos?",
+       "also": [
+        "¿Van?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Jo, si ginn.",
+       "es": "Sí, ellos van.",
+       "also": [
+        "Sí, van."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Steet hien?",
+       "es": "¿Está él de pie?",
+       "also": [
+        "¿Está de pie?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Jo, hie steet.",
+       "es": "Sí, él está de pie.",
+       "also": [
+        "Sí, está de pie."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Mir ginn.",
+       "es": "Nosotros vamos."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Gitt dir?",
+       "es": "¿Vais vosotros?",
+       "also": [
+        "¿Vais?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Den Alberto an d’Marta kommen a ginn.",
+       "es": "Alberto y Marta vienen y van."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,875 @@
+{
+ "id": "lesson19",
+ "title": "Lektioun 19",
+ "subtitle": "delante de, detrás de, debajo de, encima de, al lado de, entre",
+ "intro": "Nonzéngt Lektioun: delante de, detrás de, debajo de, encima de, al lado de an entre — wouhin? a wou?",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Text / Liesen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Adónde va la mujer?",
+       "lv": "Wouhi geet d’Fra?"
+      },
+      {
+       "id": "d.2",
+       "es": "Se pone delante del espejo.",
+       "lv": "Si stellt sech virun de Spigel."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Dónde está?",
+       "lv": "Wou steet si?"
+      },
+      {
+       "id": "d.4",
+       "es": "Está delante del espejo.",
+       "lv": "Si steet virum Spigel."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Adónde lanza el niño la pelota?",
+       "lv": "Wouhi gehäit de Jong de Ball?"
+      },
+      {
+       "id": "d.6",
+       "es": "Lanza la pelota detrás del armario.",
+       "lv": "Hie gehäit de Ball hannert de Schaf."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Dónde está la pelota?",
+       "lv": "Wou läit de Ball?"
+      },
+      {
+       "id": "d.8",
+       "es": "La pelota está detrás del armario.",
+       "lv": "De Ball läit hannert dem Schaf."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Dónde pone el niño el cubo?",
+       "lv": "Wouhi stellt de Jong den Eemer?"
+      },
+      {
+       "id": "d.10",
+       "es": "Pone el cubo debajo del banco.",
+       "lv": "Hie stellt den Eemer ënnert d’Bänk."
+      },
+      {
+       "id": "d.11",
+       "es": "¿Dónde está el cubo?",
+       "lv": "Wou steet den Eemer?"
+      },
+      {
+       "id": "d.12",
+       "es": "El cubo está debajo del banco.",
+       "lv": "Den Eemer steet ënnert der Bänk."
+      },
+      {
+       "id": "d.13",
+       "es": "¿Dónde cuelga el padre el cuadro?",
+       "lv": "Wouhin hänkt de Papp d’Bild?"
+      },
+      {
+       "id": "d.14",
+       "es": "Cuelga el cuadro encima del piano.",
+       "lv": "Hien hänkt d’Bild iwwer de Piano."
+      },
+      {
+       "id": "d.15",
+       "es": "¿Dónde está el cuadro?",
+       "lv": "Wou hänkt d’Bild?"
+      },
+      {
+       "id": "d.16",
+       "es": "El cuadro está encima del piano.",
+       "lv": "D’Bild hänkt iwwer dem Piano."
+      },
+      {
+       "id": "d.17",
+       "es": "¿Dónde se sienta el niño?",
+       "lv": "Wouhi sëtzt de Jong sech?"
+      },
+      {
+       "id": "d.18",
+       "es": "Se sienta al lado del abuelo y de la abuela.",
+       "lv": "Hie sëtzt sech nieft de Bopa an d’Bomi."
+      },
+      {
+       "id": "d.19",
+       "es": "¿Dónde está sentado?",
+       "lv": "Wou sëtzt hien?"
+      },
+      {
+       "id": "d.20",
+       "es": "Está sentado al lado del abuelo y de la abuela.",
+       "lv": "Hie sëtzt nieft dem Bopa an der Bomi."
+      },
+      {
+       "id": "d.21",
+       "es": "¿Dónde pone la granjera la silla?",
+       "lv": "Wouhi stellt d’Bäierin de Stull?"
+      },
+      {
+       "id": "d.22",
+       "es": "Pone la silla entre el piano y el espejo.",
+       "lv": "Si stellt de Stull tëscht de Piano an de Spigel."
+      },
+      {
+       "id": "d.23",
+       "es": "¿Dónde está la silla?",
+       "lv": "Wou steet de Stull?"
+      },
+      {
+       "id": "d.24",
+       "es": "La silla está entre el piano y el espejo.",
+       "lv": "De Stull steet tëscht dem Piano an dem Spigel."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Wierder",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "delante de",
+       "lv": "vir",
+       "ipa": "déLANté dé"
+      },
+      {
+       "id": "v.2",
+       "es": "detrás de",
+       "lv": "hannert",
+       "ipa": "déTRAS dé"
+      },
+      {
+       "id": "v.3",
+       "es": "debajo de",
+       "lv": "ënnert",
+       "ipa": "déBAcho dé"
+      },
+      {
+       "id": "v.4",
+       "es": "encima de",
+       "lv": "iwwer, uewen op",
+       "ipa": "énTHIma dé"
+      },
+      {
+       "id": "v.5",
+       "es": "al lado de",
+       "lv": "nieft",
+       "ipa": "al LAdo dé"
+      },
+      {
+       "id": "v.6",
+       "es": "entre",
+       "lv": "tëscht",
+       "ipa": "ÉNtré"
+      },
+      {
+       "id": "v.7",
+       "es": "lanzar",
+       "lv": "geheien",
+       "ipa": "lanTHAR"
+      },
+      {
+       "id": "v.8",
+       "es": "poner",
+       "lv": "stellen, hisetzen",
+       "ipa": "poNÉR"
+      },
+      {
+       "id": "v.9",
+       "es": "el espejo",
+       "lv": "de Spigel",
+       "ipa": "él ésPÉcho"
+      },
+      {
+       "id": "v.10",
+       "es": "el armario",
+       "lv": "de Schaf",
+       "ipa": "él arMArjo"
+      },
+      {
+       "id": "v.11",
+       "es": "el cubo",
+       "lv": "den Eemer",
+       "ipa": "él KUbo"
+      },
+      {
+       "id": "v.12",
+       "es": "el banco",
+       "lv": "d’Bänk",
+       "ipa": "él BANko"
+      },
+      {
+       "id": "v.13",
+       "es": "el cuadro",
+       "lv": "d’Bild",
+       "ipa": "él KUAdro"
+      },
+      {
+       "id": "v.14",
+       "es": "el piano",
+       "lv": "de Piano",
+       "ipa": "él PJAno"
+      },
+      {
+       "id": "v.15",
+       "es": "el abuelo",
+       "lv": "de Bopa",
+       "ipa": "él aBUÉlo"
+      },
+      {
+       "id": "v.16",
+       "es": "la abuela",
+       "lv": "d’Bomi",
+       "ipa": "la aBUÉla"
+      },
+      {
+       "id": "v.17",
+       "es": "la silla",
+       "lv": "de Stull",
+       "ipa": "la SSIja"
+      },
+      {
+       "id": "v.18",
+       "es": "colgar",
+       "lv": "ophänken; hänken",
+       "ipa": "kolGAR"
+      },
+      {
+       "id": "v.19",
+       "es": "la valla",
+       "lv": "den Zonk",
+       "ipa": "la BAja"
+      },
+      {
+       "id": "v.20",
+       "es": "el puente",
+       "lv": "d’Bréck",
+       "ipa": "él PUÉNté"
+      },
+      {
+       "id": "v.21",
+       "es": "cruzar",
+       "lv": "iwwer eppes goen",
+       "ipa": "kruTHAR"
+      },
+      {
+       "id": "v.22",
+       "es": "plantar",
+       "lv": "planzen",
+       "ipa": "planTAR"
+      },
+      {
+       "id": "v.23",
+       "es": "el arbusto",
+       "lv": "de Strauch",
+       "ipa": "él arBUSto"
+      },
+      {
+       "id": "v.24",
+       "es": "crecer",
+       "lv": "wuessen",
+       "ipa": "kréTHÉR"
+      },
+      {
+       "id": "v.25",
+       "es": "el molino",
+       "lv": "d’Millen",
+       "ipa": "él moLIno"
+      },
+      {
+       "id": "v.26",
+       "es": "el granero",
+       "lv": "d’Schäier",
+       "ipa": "él graNÉro"
+      },
+      {
+       "id": "v.27",
+       "es": "el estanque",
+       "lv": "de Weier",
+       "ipa": "él ésTANké"
+      },
+      {
+       "id": "v.28",
+       "es": "el jardín",
+       "lv": "de Gaart",
+       "ipa": "él charDIN"
+      },
+      {
+       "id": "v.29",
+       "es": "el campo",
+       "lv": "d’Feld",
+       "ipa": "él KAMpo"
+      },
+      {
+       "id": "v.30",
+       "es": "el cenador",
+       "lv": "d’Gaardenhaischen",
+       "ipa": "él thénaDOR"
+      },
+      {
+       "id": "v.31",
+       "es": "la pared",
+       "lv": "d’Mauer",
+       "ipa": "la paRÉD"
+      },
+      {
+       "id": "v.32",
+       "es": "el mapa",
+       "lv": "d’Kaart",
+       "ipa": "él MApa"
+      },
+      {
+       "id": "v.33",
+       "es": "el país",
+       "lv": "d’Land",
+       "ipa": "él paIS"
+      },
+      {
+       "id": "v.34",
+       "es": "la ciudad",
+       "lv": "d’Stad",
+       "ipa": "la thjuDAD"
+      },
+      {
+       "id": "v.35",
+       "es": "la montaña",
+       "lv": "de Bierg",
+       "ipa": "la monTAnja"
+      },
+      {
+       "id": "v.36",
+       "es": "el lago",
+       "lv": "de Séi",
+       "ipa": "él LAgo"
+      },
+      {
+       "id": "v.37",
+       "es": "el río",
+       "lv": "de Floss",
+       "ipa": "él RRIo"
+      },
+      {
+       "id": "v.38",
+       "es": "mostrar",
+       "lv": "weisen",
+       "ipa": "mosTRAR"
+      },
+      {
+       "id": "v.39",
+       "es": "nombrar",
+       "lv": "nennen",
+       "ipa": "nomBRAR"
+      },
+      {
+       "id": "v.40",
+       "es": "así",
+       "lv": "esou",
+       "ipa": "aSSI"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammaire",
+   "groups": [
+    {
+     "title": "Präpositiounen",
+     "items": [
+      {
+       "id": "g1.1",
+       "es": "delante de",
+       "lv": "vir"
+      },
+      {
+       "id": "g1.2",
+       "es": "detrás de",
+       "lv": "hannert"
+      },
+      {
+       "id": "g1.3",
+       "es": "debajo de",
+       "lv": "ënnert"
+      },
+      {
+       "id": "g1.4",
+       "es": "encima de",
+       "lv": "iwwer, uewen op"
+      },
+      {
+       "id": "g1.5",
+       "es": "al lado de",
+       "lv": "nieft"
+      },
+      {
+       "id": "g1.6",
+       "es": "entre",
+       "lv": "tëscht"
+      },
+      {
+       "id": "g1.7",
+       "lv": "All ausser *entre* hunn um Enn *de*. *de* + *el* verschmëlzt zu engem Wuert, *del*: *delante del espejo*, awer *delante de la mesa*."
+      }
+     ],
+     "id": "g-priev"
+    },
+    {
+     "title": "Wouhin? a wou? — déi selwecht Präpositioun",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Am Lëtzebuergesche weist den Artikel den Ënnerscheed: virun de Spigel (wouhin?), virum Spigel (wou?). Am Spueneschen ännert sech näischt, an d’Präpositioun ass déi selwecht. Ob et eng Beweegung gëtt, weist d’Verb: *pone* (stellt), *se sienta* (sëtzt sech) — wouhin?; *está* (ass, steet), *está sentado* (sëtzt) — wou?"
+      },
+      {
+       "id": "g2.2",
+       "es": "Pone el cubo debajo del banco.",
+       "lv": "Hie stellt den Eemer ënnert d’Bänk."
+      },
+      {
+       "id": "g2.3",
+       "es": "El cubo está debajo del banco.",
+       "lv": "Den Eemer steet ënnert der Bänk."
+      },
+      {
+       "id": "g2.4",
+       "es": "Se sienta al lado del abuelo.",
+       "lv": "Hie sëtzt sech nieft de Bopa."
+      },
+      {
+       "id": "g2.5",
+       "es": "Está sentado al lado del abuelo.",
+       "lv": "Hie sëtzt nieft dem Bopa."
+      }
+     ],
+     "id": "g-kurp"
+    },
+    {
+     "title": "Resumé: wouhin?",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "Va a la habitación.",
+       "lv": "Hie geet an d’Zëmmer."
+      },
+      {
+       "id": "g3.2",
+       "es": "Va al piano.",
+       "lv": "Hie geet bei de Piano."
+      },
+      {
+       "id": "g3.3",
+       "es": "Va al patio.",
+       "lv": "Hie geet an den Haff."
+      },
+      {
+       "id": "g3.4",
+       "es": "Se pone delante de la pizarra.",
+       "lv": "Hie stellt sech virun d’Tafel."
+      },
+      {
+       "id": "g3.5",
+       "es": "Va detrás de la valla.",
+       "lv": "Hie geet hannert den Zonk."
+      },
+      {
+       "id": "g3.6",
+       "es": "Se pone debajo del árbol.",
+       "lv": "Hie stellt sech ënnert de Bam."
+      },
+      {
+       "id": "g3.7",
+       "es": "Cruza el puente.",
+       "lv": "Hie geet iwwer d’Bréck."
+      },
+      {
+       "id": "g3.8",
+       "es": "Se sienta al lado del cenador.",
+       "lv": "Hie sëtzt sech nieft d’Gaardenhaischen."
+      },
+      {
+       "id": "g3.9",
+       "es": "Se sienta entre el hermano y la hermana.",
+       "lv": "Hie sëtzt sech tëscht de Brudder an d’Schwëster."
+      }
+     ],
+     "id": "g-kopkurp"
+    },
+    {
+     "title": "Resumé: wou?",
+     "items": [
+      {
+       "id": "g4.1",
+       "es": "Está en la habitación.",
+       "lv": "Hien ass am Zëmmer."
+      },
+      {
+       "id": "g4.2",
+       "es": "Está junto al piano.",
+       "lv": "Hien ass beim Piano."
+      },
+      {
+       "id": "g4.3",
+       "es": "Está en el patio.",
+       "lv": "Hien ass am Haff."
+      },
+      {
+       "id": "g4.4",
+       "es": "Está delante de la pizarra.",
+       "lv": "Hie steet virun der Tafel."
+      },
+      {
+       "id": "g4.5",
+       "es": "Está detrás de la valla.",
+       "lv": "Hien ass hannert dem Zonk."
+      },
+      {
+       "id": "g4.6",
+       "es": "Está debajo del árbol.",
+       "lv": "Hien ass ënnert dem Bam."
+      },
+      {
+       "id": "g4.7",
+       "es": "Está sobre el puente.",
+       "lv": "Hien ass op der Bréck."
+      },
+      {
+       "id": "g4.8",
+       "es": "Está sentado al lado del cenador.",
+       "lv": "Hie sëtzt nieft dem Gaardenhaischen."
+      },
+      {
+       "id": "g4.9",
+       "es": "Está sentado entre el hermano y la hermana.",
+       "lv": "Hie sëtzt tëscht dem Brudder an der Schwëster."
+      }
+     ],
+     "id": "g-kopkur"
+    },
+    {
+     "title": "*ir* / *entrar* / *acercarse*",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "*ir* — goen (ënnerwee sinn); *entrar en* — eragoen; *acercarse a* — méi no bei eppes goen; *salir de* — erausgoen."
+      },
+      {
+       "id": "g5.2",
+       "es": "El alumno va a la escuela.",
+       "lv": "De Schüler geet an d’Schoul."
+      },
+      {
+       "id": "g5.3",
+       "es": "El profesor entra en el aula.",
+       "lv": "De Léierer geet an d’Klass eran."
+      },
+      {
+       "id": "g5.4",
+       "es": "Salimos de casa.",
+       "lv": "Mir ginn aus dem Haus eraus."
+      },
+      {
+       "id": "g5.5",
+       "es": "El alumno se acerca a la pizarra.",
+       "lv": "De Schüler geet bei d’Tafel."
+      }
+     ],
+     "id": "g-entrar"
+    },
+    {
+     "title": "*el mapa*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*mapa* hält op -a op, ass awer männlech: *el mapa*, *los mapas*."
+      }
+     ],
+     "id": "g-mapa"
+    },
+    {
+     "title": "*mostrar*, *colgar* — o → ue",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "An der betounter Silb steet ue amplaz o (wéi bei *poder*, *volver*)."
+      },
+      {
+       "id": "g7.1",
+       "es": "yo muestro",
+       "lv": "ech weisen"
+      },
+      {
+       "id": "g7.2",
+       "es": "tú muestras",
+       "lv": "du weis"
+      },
+      {
+       "id": "g7.3",
+       "es": "él / ella muestra",
+       "lv": "hien / si weist"
+      },
+      {
+       "id": "g7.4",
+       "es": "nosotros mostramos",
+       "lv": "mir weisen"
+      },
+      {
+       "id": "g7.5",
+       "es": "vosotros mostráis",
+       "lv": "dir weist"
+      },
+      {
+       "id": "g7.6",
+       "es": "ellos / ellas muestran",
+       "lv": "si weisen"
+      },
+      {
+       "id": "g7.7",
+       "es": "yo cuelgo, tú cuelgas, él cuelga",
+       "lv": "ech hänken op, du hänks op, hien hänkt op"
+      }
+     ],
+     "id": "g-mostrar"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Aussprooch",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Am Wuert *detrás* ass déi lescht Silb betount: déTRAS."
+      },
+      {
+       "id": "i.2",
+       "lv": "De Buschtaf j gëtt ausgeschwat wéi ch a „Buch“: *debajo* (déBAcho), *espejo* (ésPÉcho)."
+      },
+      {
+       "id": "i.3",
+       "lv": "D’Buschtawen ll ginn ausgeschwat wéi j: *silla* (SSIja), *valla* (BAja)."
+      },
+      {
+       "id": "i.4",
+       "lv": "ñ kléngt wéi nj: *montaña* (monTAnja)."
+      },
+      {
+       "id": "i.5",
+       "lv": "De Buschtaf r um Ufank vum Wuert gëtt mat e puer Zongeschléi gerullt: *río* (RRIo)."
+      },
+      {
+       "id": "i.6",
+       "lv": "De Buschtaf c gëtt a Spuenie virun e an i ausgeschwat wéi th: *encima* (énTHIma), *crecer* (kréTHÉR)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Exercice",
+   "intro": "Bei wouhin? a wou? steet déi selwecht Präpositioun. Denk drun: *a* + *el* = *al*, *de* + *el* = *del*.",
+   "groups": [
+    {
+     "title": "Wouhin? — setz *al*, *del* oder *el* an",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "es": "Ana va ... jardín.",
+       "answer": "Ana va al jardín."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "es": "Ana va ... estanque.",
+       "answer": "Ana va al estanque."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "es": "Ana se pone delante ... molino.",
+       "answer": "Ana se pone delante del molino."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "es": "Ana va detrás ... granero.",
+       "answer": "Ana va detrás del granero."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "es": "Ana va ... campo.",
+       "answer": "Ana va al campo."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "es": "Ana cruza ... puente.",
+       "answer": "Ana cruza el puente."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "es": "Ana se sienta debajo ... árbol.",
+       "answer": "Ana se sienta debajo del árbol."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "es": "Ana se sienta entre el arbusto y ... cenador.",
+       "answer": "Ana se sienta entre el arbusto y el cenador."
+      }
+     ]
+    },
+    {
+     "title": "Wou? — setz *el*, *al* oder *del* an",
+     "items": [
+      {
+       "id": "f.9",
+       "type": "fill",
+       "es": "Ana está a menudo en ... jardín.",
+       "answer": "Ana está a menudo en el jardín."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "es": "Ana está a menudo junto ... estanque.",
+       "answer": "Ana está a menudo junto al estanque."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "es": "Ana está a menudo delante ... molino.",
+       "answer": "Ana está a menudo delante del molino."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "es": "Ana está a menudo detrás ... granero.",
+       "answer": "Ana está a menudo detrás del granero."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "es": "Ana está a menudo en ... campo.",
+       "answer": "Ana está a menudo en el campo."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "es": "Ana está a menudo sobre ... puente.",
+       "answer": "Ana está a menudo sobre el puente."
+      },
+      {
+       "id": "f.15",
+       "type": "fill",
+       "es": "Ana está a menudo debajo ... árbol.",
+       "answer": "Ana está a menudo debajo del árbol."
+      },
+      {
+       "id": "f.16",
+       "type": "fill",
+       "es": "Ana está a menudo entre el arbusto y ... cenador.",
+       "answer": "Ana está a menudo entre el arbusto y el cenador."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Iwwersetz",
+   "intro": "So et op Spuenesch. Duerno gesäis du d’Äntwert op der Kaart.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "De Léierer kënnt an d’Klass.",
+       "es": "El profesor entra en el aula.",
+       "also": [
+        "El profesor viene al aula."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Hien huet eng Kaart an der Hand.",
+       "es": "Tiene un mapa en la mano."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Hien hänkt d’Kaart un d’Mauer.",
+       "es": "Cuelga el mapa en la pared."
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Hie weist de Schüler an de Schülerinne vill Länner, Stied, Bierger, Séien a Flëss.",
+       "es": "Les muestra a los alumnos y a las alumnas muchos países, ciudades, montañas, lagos y ríos.",
+       "also": [
+        "Muestra a los alumnos y a las alumnas muchos países, ciudades, montañas, lagos y ríos."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Da rifft de Léierer e Schüler op.",
+       "es": "Luego el profesor llama a un alumno.",
+       "also": [
+        "Después el profesor llama a un alumno."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "De Schüler geet bei d’Kaart.",
+       "es": "El alumno se acerca al mapa."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Hie bleift virun der Kaart stoen.",
+       "es": "Se queda de pie delante del mapa."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Hien nennt a weist dem Léierer d’Stied, d’Bierger an d’Flëss.",
+       "es": "Nombra y le muestra al profesor las ciudades, las montañas y los ríos.",
+       "also": [
+        "Nombra y muestra al profesor las ciudades, las montañas y los ríos."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Esou schafft de Léierer an der Klass.",
+       "es": "Así trabaja el profesor en el aula."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

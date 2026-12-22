@@ -1,0 +1,516 @@
+{
+ "id": "pageVerbs",
+ "title": "D’Grondlage vun de Verben",
+ "subtitle": "-ar, -er, -ir; Verben aus der 1. an der 2. Lektioun",
+ "intro": "Verben aus der 1. an der 2. Lektioun an hir Formen am Present.",
+ "sections": [
+  {
+   "key": "grupas",
+   "title": "Dräi Gruppen",
+   "groups": [
+    {
+     "title": "Endungen",
+     "items": [
+      {
+       "id": "r.0",
+       "lv": "D’Grondform vum spuenesche Verb hält op -ar, -er oder -ir op. Am Present ännert sech d’Endung, jee nodeem, wien eppes mécht."
+      },
+      {
+       "id": "r.1",
+       "es": "cant- + -o, -as, -a, -amos, -áis, -an",
+       "lv": "cantar — sangen",
+       "rule": "-ar"
+      },
+      {
+       "id": "r.2",
+       "es": "respond- + -o, -es, -e, -emos, -éis, -en",
+       "lv": "responder — äntweren",
+       "rule": "-er"
+      },
+      {
+       "id": "r.3",
+       "es": "viv- + -o, -es, -e, -imos, -ís, -en",
+       "lv": "vivir — liewen, wunnen",
+       "rule": "-ir"
+      },
+      {
+       "id": "r.4",
+       "lv": "E puer Verben, déi een dacks benotzt, hunn onreegelméisseg Formen: *venir*, *ir*, *estar*, *hacer*, *jugar*. Déi muss een auswenneg léieren."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l1",
+   "title": "Verben aus der 1. Lektioun",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v1.1",
+       "es": "venir",
+       "lv": "kommen"
+      },
+      {
+       "id": "v1.2",
+       "es": "ir",
+       "lv": "goen"
+      },
+      {
+       "id": "v1.3",
+       "es": "estar de pie",
+       "lv": "stoen"
+      },
+      {
+       "id": "v1.4",
+       "es": "cantar",
+       "lv": "sangen"
+      }
+     ]
+    },
+    {
+     "title": "*venir*",
+     "items": [
+      {
+       "id": "venir.1",
+       "es": "yo vengo",
+       "lv": "ech kommen"
+      },
+      {
+       "id": "venir.2",
+       "es": "tú vienes",
+       "lv": "du kënns"
+      },
+      {
+       "id": "venir.3",
+       "es": "él / ella viene",
+       "lv": "hien / si kënnt"
+      },
+      {
+       "id": "venir.4",
+       "es": "nosotros venimos",
+       "lv": "mir kommen"
+      },
+      {
+       "id": "venir.5",
+       "es": "vosotros venís",
+       "lv": "dir kommt"
+      },
+      {
+       "id": "venir.6",
+       "es": "ellos / ellas vienen",
+       "lv": "si kommen"
+      }
+     ],
+     "id": "g-venir"
+    },
+    {
+     "title": "*ir*",
+     "items": [
+      {
+       "id": "ir.1",
+       "es": "yo voy",
+       "lv": "ech ginn"
+      },
+      {
+       "id": "ir.2",
+       "es": "tú vas",
+       "lv": "du gees"
+      },
+      {
+       "id": "ir.3",
+       "es": "él / ella va",
+       "lv": "hien / si geet"
+      },
+      {
+       "id": "ir.4",
+       "es": "nosotros vamos",
+       "lv": "mir ginn"
+      },
+      {
+       "id": "ir.5",
+       "es": "vosotros vais",
+       "lv": "dir gitt"
+      },
+      {
+       "id": "ir.6",
+       "es": "ellos / ellas van",
+       "lv": "si ginn"
+      }
+     ],
+     "id": "g-ir"
+    },
+    {
+     "title": "*estar de pie*",
+     "items": [
+      {
+       "id": "estar.1",
+       "es": "yo estoy de pie",
+       "lv": "ech stinn"
+      },
+      {
+       "id": "estar.2",
+       "es": "tú estás de pie",
+       "lv": "du stees"
+      },
+      {
+       "id": "estar.3",
+       "es": "él / ella está de pie",
+       "lv": "hien / si steet"
+      },
+      {
+       "id": "estar.4",
+       "es": "nosotros estamos de pie",
+       "lv": "mir stinn"
+      },
+      {
+       "id": "estar.5",
+       "es": "vosotros estáis de pie",
+       "lv": "dir stitt"
+      },
+      {
+       "id": "estar.6",
+       "es": "ellos / ellas están de pie",
+       "lv": "si stinn"
+      }
+     ],
+     "id": "g-estar"
+    },
+    {
+     "title": "*cantar*",
+     "items": [
+      {
+       "id": "cantar.1",
+       "es": "yo canto",
+       "lv": "ech sangen"
+      },
+      {
+       "id": "cantar.2",
+       "es": "tú cantas",
+       "lv": "du séngs"
+      },
+      {
+       "id": "cantar.3",
+       "es": "él / ella canta",
+       "lv": "hien / si séngt"
+      },
+      {
+       "id": "cantar.4",
+       "es": "nosotros cantamos",
+       "lv": "mir sangen"
+      },
+      {
+       "id": "cantar.5",
+       "es": "vosotros cantáis",
+       "lv": "dir sangt"
+      },
+      {
+       "id": "cantar.6",
+       "es": "ellos / ellas cantan",
+       "lv": "si sangen"
+      }
+     ],
+     "id": "g-cantar"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Verben aus der 2. Lektioun",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v2.1",
+       "es": "jugar",
+       "lv": "spillen"
+      },
+      {
+       "id": "v2.2",
+       "es": "trabajar",
+       "lv": "schaffen"
+      },
+      {
+       "id": "v2.3",
+       "es": "preguntar",
+       "lv": "froen"
+      },
+      {
+       "id": "v2.4",
+       "es": "responder",
+       "lv": "äntweren"
+      },
+      {
+       "id": "v2.5",
+       "es": "hacer cuentas",
+       "lv": "rechnen"
+      },
+      {
+       "id": "v2.6",
+       "es": "dibujar",
+       "lv": "zeechnen"
+      },
+      {
+       "id": "v2.7",
+       "es": "hacer",
+       "lv": "maachen"
+      }
+     ]
+    },
+    {
+     "title": "*jugar*",
+     "items": [
+      {
+       "id": "jugar.1",
+       "es": "yo juego",
+       "lv": "ech spillen"
+      },
+      {
+       "id": "jugar.2",
+       "es": "tú juegas",
+       "lv": "du spills"
+      },
+      {
+       "id": "jugar.3",
+       "es": "él / ella juega",
+       "lv": "hien / si spillt"
+      },
+      {
+       "id": "jugar.4",
+       "es": "nosotros jugamos",
+       "lv": "mir spillen"
+      },
+      {
+       "id": "jugar.5",
+       "es": "vosotros jugáis",
+       "lv": "dir spillt"
+      },
+      {
+       "id": "jugar.6",
+       "es": "ellos / ellas juegan",
+       "lv": "si spillen"
+      }
+     ],
+     "id": "g-jugar"
+    },
+    {
+     "title": "*trabajar*",
+     "items": [
+      {
+       "id": "trabajar.1",
+       "es": "yo trabajo",
+       "lv": "ech schaffen"
+      },
+      {
+       "id": "trabajar.2",
+       "es": "tú trabajas",
+       "lv": "du schaffs"
+      },
+      {
+       "id": "trabajar.3",
+       "es": "él / ella trabaja",
+       "lv": "hien / si schafft"
+      },
+      {
+       "id": "trabajar.4",
+       "es": "nosotros trabajamos",
+       "lv": "mir schaffen"
+      },
+      {
+       "id": "trabajar.5",
+       "es": "vosotros trabajáis",
+       "lv": "dir schafft"
+      },
+      {
+       "id": "trabajar.6",
+       "es": "ellos / ellas trabajan",
+       "lv": "si schaffen"
+      }
+     ],
+     "id": "g-trabajar"
+    },
+    {
+     "title": "*preguntar*",
+     "items": [
+      {
+       "id": "preguntar.1",
+       "es": "yo pregunto",
+       "lv": "ech froen"
+      },
+      {
+       "id": "preguntar.2",
+       "es": "tú preguntas",
+       "lv": "du frees"
+      },
+      {
+       "id": "preguntar.3",
+       "es": "él / ella pregunta",
+       "lv": "hien / si freet"
+      },
+      {
+       "id": "preguntar.4",
+       "es": "nosotros preguntamos",
+       "lv": "mir froen"
+      },
+      {
+       "id": "preguntar.5",
+       "es": "vosotros preguntáis",
+       "lv": "dir frot"
+      },
+      {
+       "id": "preguntar.6",
+       "es": "ellos / ellas preguntan",
+       "lv": "si froen"
+      }
+     ],
+     "id": "g-preguntar"
+    },
+    {
+     "title": "*responder*",
+     "items": [
+      {
+       "id": "responder.1",
+       "es": "yo respondo",
+       "lv": "ech äntweren"
+      },
+      {
+       "id": "responder.2",
+       "es": "tú respondes",
+       "lv": "du äntwers"
+      },
+      {
+       "id": "responder.3",
+       "es": "él / ella responde",
+       "lv": "hien / si äntwert"
+      },
+      {
+       "id": "responder.4",
+       "es": "nosotros respondemos",
+       "lv": "mir äntweren"
+      },
+      {
+       "id": "responder.5",
+       "es": "vosotros respondéis",
+       "lv": "dir äntwert"
+      },
+      {
+       "id": "responder.6",
+       "es": "ellos / ellas responden",
+       "lv": "si äntweren"
+      }
+     ],
+     "id": "g-responder"
+    },
+    {
+     "title": "*hacer cuentas*",
+     "items": [
+      {
+       "id": "cuentas.1",
+       "es": "yo hago cuentas",
+       "lv": "ech rechnen"
+      },
+      {
+       "id": "cuentas.2",
+       "es": "tú haces cuentas",
+       "lv": "du rechens"
+      },
+      {
+       "id": "cuentas.3",
+       "es": "él / ella hace cuentas",
+       "lv": "hien / si rechent"
+      },
+      {
+       "id": "cuentas.4",
+       "es": "nosotros hacemos cuentas",
+       "lv": "mir rechnen"
+      },
+      {
+       "id": "cuentas.5",
+       "es": "vosotros hacéis cuentas",
+       "lv": "dir rechent"
+      },
+      {
+       "id": "cuentas.6",
+       "es": "ellos / ellas hacen cuentas",
+       "lv": "si rechnen"
+      }
+     ],
+     "id": "g-cuentas"
+    },
+    {
+     "title": "*dibujar*",
+     "items": [
+      {
+       "id": "dibujar.1",
+       "es": "yo dibujo",
+       "lv": "ech zeechnen"
+      },
+      {
+       "id": "dibujar.2",
+       "es": "tú dibujas",
+       "lv": "du zeechens"
+      },
+      {
+       "id": "dibujar.3",
+       "es": "él / ella dibuja",
+       "lv": "hien / si zeechent"
+      },
+      {
+       "id": "dibujar.4",
+       "es": "nosotros dibujamos",
+       "lv": "mir zeechnen"
+      },
+      {
+       "id": "dibujar.5",
+       "es": "vosotros dibujáis",
+       "lv": "dir zeechent"
+      },
+      {
+       "id": "dibujar.6",
+       "es": "ellos / ellas dibujan",
+       "lv": "si zeechnen"
+      }
+     ],
+     "id": "g-dibujar"
+    },
+    {
+     "title": "*hacer*",
+     "items": [
+      {
+       "id": "hacer.1",
+       "es": "yo hago",
+       "lv": "ech maachen"
+      },
+      {
+       "id": "hacer.2",
+       "es": "tú haces",
+       "lv": "du méchs"
+      },
+      {
+       "id": "hacer.3",
+       "es": "él / ella hace",
+       "lv": "hien / si mécht"
+      },
+      {
+       "id": "hacer.4",
+       "es": "nosotros hacemos",
+       "lv": "mir maachen"
+      },
+      {
+       "id": "hacer.5",
+       "es": "vosotros hacéis",
+       "lv": "dir maacht"
+      },
+      {
+       "id": "hacer.6",
+       "es": "ellos / ellas hacen",
+       "lv": "si maachen"
+      }
+     ],
+     "id": "g-hacer"
+    }
+   ]
+  }
+ ]
+}

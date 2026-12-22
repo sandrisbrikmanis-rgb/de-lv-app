@@ -1,0 +1,509 @@
+{
+ "id": "lesson5",
+ "title": "Lektioun 5",
+ "subtitle": "¿A quién?, a viru Persounen, estar sentado an déi weiblech Form",
+ "intro": "Fënneft Lektioun: d’Fro ¿a quién?, a viru Persounen, sëtzen an déi weiblech Form op -a.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogen / Sätz",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Quién está sentado y pregunta? El profesor está sentado y pregunta.",
+       "lv": "Wie sëtzt a freet? De Léierer sëtzt a freet."
+      },
+      {
+       "id": "d.2",
+       "es": "¿Quién está de pie y responde? El alumno está de pie y responde.",
+       "lv": "Wie steet an äntwert? De Schüler steet an äntwert."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Cómo responde el alumno? El alumno responde bien.",
+       "lv": "Wéi äntwert de Schüler? De Schüler äntwert gutt."
+      },
+      {
+       "id": "d.4",
+       "es": "¿A quién elogia el profesor? El profesor elogia al alumno.",
+       "lv": "Wie lueft de Léierer? De Léierer lueft de Schüler."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Cómo es el alumno? El alumno es pequeño.",
+       "lv": "Wéi ass de Schüler? De Schüler ass kleng."
+      },
+      {
+       "id": "d.6",
+       "es": "¿El alumno es pequeño o grande? Es pequeño.",
+       "lv": "Ass de Schüler kleng oder grouss? Hien ass kleng."
+      },
+      {
+       "id": "d.7",
+       "es": "¿A quién pregunta la profesora? La profesora pregunta a la alumna.",
+       "lv": "Wie freet d’Léierin? D’Léierin freet d’Schülerin."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Cómo responde la alumna? La alumna responde mal.",
+       "lv": "Wéi äntwert d’Schülerin? D’Schülerin äntwert schlecht."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Qué hace la profesora? Reprende a la alumna.",
+       "lv": "Wat mécht d’Léierin? Si vernennt d’Schülerin."
+      },
+      {
+       "id": "d.10",
+       "es": "La alumna no es pequeña, es grande.",
+       "lv": "D’Schülerin ass net kleng, si ass grouss."
+      },
+      {
+       "id": "d.11",
+       "es": "Un niño juega. El niño es obediente.",
+       "lv": "E Kand spillt. D’Kand ass brav."
+      },
+      {
+       "id": "d.12",
+       "es": "La madre ama al niño. El padre elogia al niño.",
+       "lv": "D’Mamm huet d’Kand gär. De Papp lueft d’Kand."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Wierder",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "estar sentado",
+       "lv": "sëtzen",
+       "ipa": "ésTAR ssénTAdo"
+      },
+      {
+       "id": "v.2",
+       "es": "preguntar",
+       "lv": "froen",
+       "ipa": "prégunTAR"
+      },
+      {
+       "id": "v.3",
+       "es": "el profesor",
+       "lv": "de Léierer",
+       "ipa": "él proféSSOR"
+      },
+      {
+       "id": "v.4",
+       "es": "bien",
+       "lv": "gutt",
+       "ipa": "bjén"
+      },
+      {
+       "id": "v.5",
+       "es": "¿a quién?",
+       "lv": "wien? wiem? (bei Persounen)",
+       "ipa": "a kjén"
+      },
+      {
+       "id": "v.6",
+       "es": "elogiar",
+       "lv": "luewen",
+       "ipa": "éloCHJAR"
+      },
+      {
+       "id": "v.7",
+       "es": "el alumno",
+       "lv": "de Schüler",
+       "ipa": "él aLUMno"
+      },
+      {
+       "id": "v.8",
+       "es": "pequeño",
+       "lv": "kleng",
+       "ipa": "péKÉnjo"
+      },
+      {
+       "id": "v.9",
+       "es": "grande",
+       "lv": "grouss",
+       "ipa": "GRANdé"
+      },
+      {
+       "id": "v.10",
+       "es": "la profesora",
+       "lv": "d’Léierin",
+       "ipa": "la proféSSOra"
+      },
+      {
+       "id": "v.11",
+       "es": "la alumna",
+       "lv": "d’Schülerin",
+       "ipa": "la aLUMna"
+      },
+      {
+       "id": "v.12",
+       "es": "mal",
+       "lv": "schlecht",
+       "ipa": "mal"
+      },
+      {
+       "id": "v.13",
+       "es": "reprender",
+       "lv": "vernennen",
+       "ipa": "rréprénDÉR"
+      },
+      {
+       "id": "v.14",
+       "es": "o",
+       "lv": "oder",
+       "ipa": "o"
+      },
+      {
+       "id": "v.15",
+       "es": "el niño",
+       "lv": "d’Kand",
+       "ipa": "él NInjo"
+      },
+      {
+       "id": "v.16",
+       "es": "obediente",
+       "lv": "brav",
+       "ipa": "obéDJÉNté"
+      },
+      {
+       "id": "v.17",
+       "es": "la madre",
+       "lv": "d’Mamm",
+       "ipa": "la MAdré"
+      },
+      {
+       "id": "v.18",
+       "es": "amar",
+       "lv": "gär hunn",
+       "ipa": "aMAR"
+      },
+      {
+       "id": "v.19",
+       "es": "el padre",
+       "lv": "de Papp",
+       "ipa": "él PAdré"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Aussprooch",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Wann e Wuert op e Vokal, op n oder op s ophält, gëtt déi virlescht Silb betount: *alumno* (aLUMno), *pequeño* (péKÉnjo). Wann et op en anere Konsonant ophält, gëtt déi lescht Silb betount: *profesor* (proféSSOR), *amar* (aMAR)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Wann eng aner Silb betount ass, schreift een en Accent: *quién*, *también*."
+      },
+      {
+       "id": "i.3",
+       "lv": "De Buschtaf d kléngt tëscht Vokaler mëll, bal wéi th am englesche Wuert „this“: *sentado* (ssénTAdo)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammaire",
+   "groups": [
+    {
+     "title": "1. Wien? Wat? Wiem?",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "De Sujet äntwert op d’Fro wien? oder wat?, den Objet op d’Fro wien?, wat? oder wiem?. Am Lëtzebuergesche gesäit een dem Wuert „wien“ net un, ob et Sujet oder Objet ass."
+      },
+      {
+       "id": "g1.2",
+       "lv": "Am Spuenesche freet een no Persounen anescht: beim Sujet *¿quién?*, beim Objet *¿a quién?*. No Saache freet ee mat *¿qué?*."
+      },
+      {
+       "id": "g1.3",
+       "es": "¿Quién pregunta? — El profesor.",
+       "lv": "Wie freet? — De Léierer."
+      },
+      {
+       "id": "g1.4",
+       "es": "¿A quién elogia el profesor? — Al alumno.",
+       "lv": "Wie lueft de Léierer? — De Schüler."
+      },
+      {
+       "id": "g1.5",
+       "es": "¿Qué coge el profesor? — Un libro.",
+       "lv": "Wat hëlt de Léierer? — E Buch."
+      }
+     ]
+    },
+    {
+     "title": "2. *a* viru Persounen",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Wann eng Handlung sech op eng bestëmmt Persoun bezitt, steet *a* virdrun. Viru Saache steet keen *a*. *a* + *el* verschmëlzt zu *al*."
+      },
+      {
+       "id": "g2.2",
+       "es": "El padre elogia al niño.",
+       "lv": "De Papp lueft d’Kand."
+      },
+      {
+       "id": "g2.3",
+       "es": "La madre ama a la niña.",
+       "lv": "D’Mamm huet d’Meedche gär."
+      },
+      {
+       "id": "g2.4",
+       "es": "El padre coge el libro.",
+       "lv": "De Papp hëlt d’Buch."
+      }
+     ]
+    },
+    {
+     "title": "3. *estar sentado* — sëtzen",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "yo estoy sentado",
+       "lv": "ech sëtzen"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú estás sentado",
+       "lv": "du sëtz"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella está sentado / sentada",
+       "lv": "hien / si sëtzt"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros estamos sentados",
+       "lv": "mir sëtzen"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros estáis sentados",
+       "lv": "dir sëtzt"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas están sentados / sentadas",
+       "lv": "si sëtzen"
+      },
+      {
+       "id": "g3.7",
+       "lv": "Eng Fra seet: *estoy sentada*."
+      }
+     ],
+     "id": "g-sent"
+    },
+    {
+     "title": "4. *preguntar a*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Ee froen heescht *preguntar a*. Och hei steet *a* virun der Persoun."
+      },
+      {
+       "id": "g4.2",
+       "es": "¿A quién pregunta el profesor?",
+       "lv": "Wie freet de Léierer (Objet)?"
+      },
+      {
+       "id": "g4.3",
+       "es": "El profesor pregunta al alumno.",
+       "lv": "De Léierer freet de Schüler."
+      }
+     ]
+    },
+    {
+     "title": "5. Déi weiblech Form op -a",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Bei ville Wierder gëtt déi weiblech Form mat -a gebilt."
+      },
+      {
+       "id": "g5.2",
+       "es": "el profesor → la profesora",
+       "lv": "de Léierer → d’Léierin"
+      },
+      {
+       "id": "g5.3",
+       "es": "el alumno → la alumna",
+       "lv": "de Schüler → d’Schülerin"
+      },
+      {
+       "id": "g5.4",
+       "es": "el niño → la niña",
+       "lv": "de Jong → d’Meedchen"
+      }
+     ]
+    },
+    {
+     "title": "6. *bien* a *bueno*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*bien* a *mal* äntweren op d’Fro, wéi een eppes mécht: *responde bien*. *bueno* a *malo* äntweren op d’Fro, wéi een oder eppes ass: *un alumno bueno*."
+      }
+     ]
+    },
+    {
+     "title": "7. D’Wuertstellung",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Am Aussoesaz gëllt meeschtens: Sujet — Verb — Rescht. D’Wuert *después* kann um Ufank vum Saz oder nom Verb stoen."
+      },
+      {
+       "id": "g7.2",
+       "es": "Después la niña sale y trabaja.",
+       "lv": "Da geet d’Meedchen eraus a schafft."
+      },
+      {
+       "id": "g7.3",
+       "es": "La niña sale después y trabaja.",
+       "lv": "D’Meedche geet dann eraus a schafft."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Iwwersetz",
+   "intro": "So et op Spuenesch. Duerno gesäis du d’Äntwert op der Kaart.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Wien huet de Papp gär (Objet)?",
+       "es": "¿A quién ama el padre?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Wie lueft d’Léierin (Objet)?",
+       "es": "¿A quién elogia la profesora?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Wat hëls du?",
+       "es": "¿Qué coges?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Wie frees du?",
+       "es": "¿A quién preguntas?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Wie vernennt de Léierer (Objet)?",
+       "es": "¿A quién reprende el profesor?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "De Léierer freet de Schüler.",
+       "es": "El profesor pregunta al alumno."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Wéi äntwert de Schüler?",
+       "es": "¿Cómo responde el alumno?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "De Schüler äntwert schlecht.",
+       "es": "El alumno responde mal."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Äntwert d’Schülerin schlecht?",
+       "es": "¿Responde mal la alumna?",
+       "also": [
+        "¿La alumna responde mal?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Nee, d’Schülerin äntwert net schlecht, si äntwert gutt.",
+       "es": "No, la alumna no responde mal, responde bien."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "D’Meedchen hëlt de Bic, de Bläistëft an d’Messer.",
+       "es": "La niña coge el bolígrafo, el lápiz y el cuchillo.",
+       "also": [
+        "La niña coge un bolígrafo, un lápiz y un cuchillo."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Hatt leet d’Messer an de Bic of.",
+       "es": "Deja el cuchillo y el bolígrafo.",
+       "also": [
+        "Ella deja el cuchillo y el bolígrafo."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "D’Meedche geet eraus a schafft.",
+       "es": "La niña sale y trabaja."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Wéi ass d’Kand?",
+       "es": "¿Cómo es el niño?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "D’Kand ass brav.",
+       "es": "El niño es obediente."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "De Papp an d’Mamm hunn d’Kand gär.",
+       "es": "El padre y la madre aman al niño."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

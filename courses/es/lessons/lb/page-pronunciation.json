@@ -1,0 +1,344 @@
+{
+ "id": "pagePronunciation",
+ "title": "Aussprooch: Vokaler a Betounung",
+ "subtitle": "a, e, i, o, u; Betounung; Diphthongen",
+ "intro": "Am Spuenesche ginn et nëmme fënnef Vokaler, a si kléngen ëmmer kuerz a kloer. Dat Wichtegst ass, ze wëssen, wéi eng Silb betount ass.",
+ "sections": [
+  {
+   "key": "patskani",
+   "title": "Vokaler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.0",
+       "lv": "Spuenesch Vokaler sinn ni esou laang wéi am Lëtzebuergeschen a „Saach“, „Been“ oder „Kiischt“. D’Längt vum Vokal ännert d’Bedeitung net. Déi betount Silb steet a Klameren a grousse Buschtawen."
+      },
+      {
+       "id": "v.1",
+       "es": "casa",
+       "lv": "d’Haus",
+       "ipa": "KAssa"
+      },
+      {
+       "id": "v.2",
+       "es": "mesa",
+       "lv": "den Dësch",
+       "ipa": "MÉssa"
+      },
+      {
+       "id": "v.3",
+       "es": "libro",
+       "lv": "d’Buch",
+       "ipa": "LIbro"
+      },
+      {
+       "id": "v.4",
+       "es": "ojo",
+       "lv": "d’A",
+       "ipa": "Ocho"
+      },
+      {
+       "id": "v.5",
+       "es": "uno",
+       "lv": "eent",
+       "ipa": "Uno"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "uzsvars",
+   "title": "Wou ass d’Betounung?",
+   "groups": [
+    {
+     "title": "1. D’Wuert hält op e Vokal, op n oder op s op",
+     "items": [
+      {
+       "id": "u1.0",
+       "lv": "D’Betounung ass op der virleschter Silb."
+      },
+      {
+       "id": "u1.1",
+       "es": "casa",
+       "lv": "d’Haus",
+       "ipa": "KAssa"
+      },
+      {
+       "id": "u1.2",
+       "es": "hablan",
+       "lv": "si schwätzen",
+       "ipa": "Ablan"
+      },
+      {
+       "id": "u1.3",
+       "es": "libros",
+       "lv": "d’Bicher",
+       "ipa": "LIbros"
+      }
+     ]
+    },
+    {
+     "title": "2. D’Wuert hält op en anere Konsonant op",
+     "items": [
+      {
+       "id": "u2.0",
+       "lv": "D’Betounung ass op der leschter Silb."
+      },
+      {
+       "id": "u2.1",
+       "es": "hablar",
+       "lv": "schwätzen",
+       "ipa": "aBLAR"
+      },
+      {
+       "id": "u2.2",
+       "es": "ciudad",
+       "lv": "d’Stad",
+       "ipa": "thjuDAD"
+      },
+      {
+       "id": "u2.3",
+       "es": "papel",
+       "lv": "de Pabeier",
+       "ipa": "paPÉL"
+      }
+     ]
+    },
+    {
+     "title": "3. Den Accent",
+     "items": [
+      {
+       "id": "u3.0",
+       "lv": "Wann e Wuert net no der 1. an der 2. Reegel geet, schreift een op de betounte Vokal en Accent (´)."
+      },
+      {
+       "id": "u3.1",
+       "es": "café",
+       "lv": "de Kaffi",
+       "ipa": "kaFÉ"
+      },
+      {
+       "id": "u3.2",
+       "es": "lápiz",
+       "lv": "de Bläistëft",
+       "ipa": "LApith"
+      },
+      {
+       "id": "u3.3",
+       "es": "árbol",
+       "lv": "de Bam",
+       "ipa": "ARbol"
+      },
+      {
+       "id": "u3.4",
+       "es": "canción",
+       "lv": "d’Lidd",
+       "ipa": "kanTHJON"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "zime",
+   "title": "Den Accent ännert d’Bedeitung",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "z.1",
+       "es": "tú — tu",
+       "lv": "du — däin"
+      },
+      {
+       "id": "z.2",
+       "es": "él — el",
+       "lv": "hien — Artikel"
+      },
+      {
+       "id": "z.3",
+       "es": "sí — si",
+       "lv": "jo — wann"
+      },
+      {
+       "id": "z.4",
+       "es": "sé — se",
+       "lv": "ech weess — sech"
+      },
+      {
+       "id": "z.5",
+       "es": "qué — que",
+       "lv": "wat? — datt"
+      },
+      {
+       "id": "z.6",
+       "lv": "Froewierder hunn an der Fro ëmmer en Accent: *¿qué?*, *¿quién?*, *¿dónde?*, *¿cuándo?*, *¿cómo?*, *¿cuánto?*"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "divskani",
+   "title": "Diphthongen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "w.0",
+       "lv": "Wann i oder u nieft a, e oder o steet, klénge béid Vokaler an enger Silb."
+      },
+      {
+       "id": "w.1",
+       "es": "hay",
+       "lv": "et gëtt, do ass, do sinn",
+       "ipa": "ai"
+      },
+      {
+       "id": "w.2",
+       "es": "seis",
+       "lv": "sechs",
+       "ipa": "sséis"
+      },
+      {
+       "id": "w.3",
+       "es": "hoy",
+       "lv": "haut",
+       "ipa": "oi"
+      },
+      {
+       "id": "w.4",
+       "es": "auto",
+       "lv": "den Auto",
+       "ipa": "Auto"
+      },
+      {
+       "id": "w.5",
+       "es": "Europa",
+       "lv": "Europa",
+       "ipa": "éuROpa"
+      },
+      {
+       "id": "w.6",
+       "es": "viene",
+       "lv": "hie kënnt",
+       "ipa": "BJÉné"
+      },
+      {
+       "id": "w.7",
+       "es": "puerta",
+       "lv": "d’Dier",
+       "ipa": "PUÉRta"
+      },
+      {
+       "id": "w.8",
+       "es": "gracias",
+       "lv": "merci",
+       "ipa": "GRAthjas"
+      },
+      {
+       "id": "w.9",
+       "es": "radio",
+       "lv": "de Radio",
+       "ipa": "RRAdjo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "atsevisk",
+   "title": "Zwee Vokaler getrennt",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "x.0",
+       "lv": "Wann op i oder u en Accent steet, klénge béid Vokaler a getrennte Silben."
+      },
+      {
+       "id": "x.1",
+       "es": "día",
+       "lv": "den Dag",
+       "ipa": "DIa"
+      },
+      {
+       "id": "x.2",
+       "es": "río",
+       "lv": "de Floss",
+       "ipa": "RRIo"
+      },
+      {
+       "id": "x.3",
+       "es": "país",
+       "lv": "d’Land",
+       "ipa": "paIS"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "lekcijas",
+   "title": "Notize fir d’Aussprooch aus der 1. an der 2. Lektioun",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "l.1",
+       "lv": "De Buschtaf v gëtt genee esou ausgeschwat wéi b: *venir* (béNIR)."
+      },
+      {
+       "id": "l.2",
+       "lv": "D’Buschtawen ll ginn ausgeschwat wéi j: *ella* (Éja)."
+      },
+      {
+       "id": "l.3",
+       "lv": "D’Buschtawe qu ginn ausgeschwat wéi k: *quién* (kjén)."
+      },
+      {
+       "id": "l.4",
+       "lv": "De Buschtaf j gëtt ausgeschwat wéi ch a „Buch“: *jugar* (chuGAR), *trabajar* (trabaCHAR)."
+      },
+      {
+       "id": "l.5",
+       "lv": "De Buschtaf h gëtt net ausgeschwat: *hacer* (aTHÉR)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kopsavilkums",
+   "title": "Resumé",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s.1",
+       "lv": "5 Vokaler — a, e, i, o, u — ëmmer kuerz a kloer."
+      },
+      {
+       "id": "s.2",
+       "lv": "Um Enn e Vokal, n oder s → Betounung op der virleschter Silb."
+      },
+      {
+       "id": "s.3",
+       "lv": "Um Enn en anere Konsonant → Betounung op der leschter Silb."
+      },
+      {
+       "id": "s.4",
+       "lv": "Soss weist den Accent d’Betounung: *café*, *lápiz*."
+      },
+      {
+       "id": "s.5",
+       "lv": "i an u nieft a, e, o → eng Silb; *día*, *río* → zwou Silben."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

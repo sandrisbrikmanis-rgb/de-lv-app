@@ -1,0 +1,788 @@
+{
+ "id": "lesson16",
+ "title": "Lektioun 16",
+ "subtitle": "wiem? — a, le / les, dar, acercarse",
+ "intro": "Siechzéngt Lektioun: wiem? (a, al, le, les), dar, acercarse an Exercicen.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Text / Liesen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿A quién le regala el padre un libro?",
+       "lv": "Wiem schenkt de Papp e Buch?"
+      },
+      {
+       "id": "d.2",
+       "es": "El padre le regala un libro al hijo.",
+       "lv": "De Papp schenkt dem Jong e Buch."
+      },
+      {
+       "id": "d.3",
+       "es": "El padre les regala libros a los hijos.",
+       "lv": "De Papp schenkt de Jonge Bicher."
+      },
+      {
+       "id": "d.4",
+       "es": "¿A quién se acerca la madre?",
+       "lv": "Bei wie kënnt d’Mamm méi no?"
+      },
+      {
+       "id": "d.5",
+       "es": "La madre se acerca a la hija.",
+       "lv": "D’Mamm kënnt méi no bei d’Duechter."
+      },
+      {
+       "id": "d.6",
+       "es": "La madre se acerca a las hijas.",
+       "lv": "D’Mamm kënnt méi no bei d’Duechteren."
+      },
+      {
+       "id": "d.7",
+       "es": "¿A quién le da la granjera pan y leche?",
+       "lv": "Wiem gëtt d’Bäierin Brout a Mëllech?"
+      },
+      {
+       "id": "d.8",
+       "es": "La granjera le da pan y leche al niño.",
+       "lv": "D’Bäierin gëtt dem Kand Brout a Mëllech."
+      },
+      {
+       "id": "d.9",
+       "es": "La granjera les da pan y leche a los niños.",
+       "lv": "D’Bäierin gëtt de Kanner Brout a Mëllech."
+      },
+      {
+       "id": "d.10",
+       "es": "¿A quién obedecen los niños?",
+       "lv": "Wiem follegen d’Kanner?"
+      },
+      {
+       "id": "d.11",
+       "es": "Obedecen a los padres.",
+       "lv": "Si follegen den Elteren."
+      },
+      {
+       "id": "d.12",
+       "es": "¿A quién obedece el perro?",
+       "lv": "Wiem follegt den Hond?"
+      },
+      {
+       "id": "d.13",
+       "es": "El perro obedece al granjero.",
+       "lv": "Den Hond follegt dem Bauer."
+      },
+      {
+       "id": "d.14",
+       "es": "¿A quién pertenecen los campos, los prados y los bosques?",
+       "lv": "Wiem gehéieren d’Felder, d’Wisen an d’Bëscher?"
+      },
+      {
+       "id": "d.15",
+       "es": "Los campos, los prados y los bosques pertenecen a los campesinos y a las campesinas.",
+       "lv": "D’Felder, d’Wisen an d’Bëscher gehéieren de Baueren an de Bäierinnen."
+      },
+      {
+       "id": "d.16",
+       "es": "¿A quién sigue el perro?",
+       "lv": "Wiem geet den Hond no?"
+      },
+      {
+       "id": "d.17",
+       "es": "El perro sigue al cazador.",
+       "lv": "Den Hond geet dem Jeeër no."
+      },
+      {
+       "id": "d.18",
+       "es": "El perro es fiel al cazador.",
+       "lv": "Den Hond ass dem Jeeër trei."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Wierder",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "¿a quién?",
+       "lv": "wiem?",
+       "ipa": "a KJÉN"
+      },
+      {
+       "id": "v.2",
+       "es": "regalar",
+       "lv": "schenken",
+       "ipa": "régaLAR"
+      },
+      {
+       "id": "v.3",
+       "es": "al hijo",
+       "lv": "dem Jong",
+       "ipa": "al Icho"
+      },
+      {
+       "id": "v.4",
+       "es": "a los hijos",
+       "lv": "de Jongen",
+       "ipa": "a los Ichos"
+      },
+      {
+       "id": "v.5",
+       "es": "acercarse",
+       "lv": "méi no kommen",
+       "ipa": "athérKARssé"
+      },
+      {
+       "id": "v.6",
+       "es": "yo me acerco",
+       "lv": "ech komme méi no",
+       "ipa": "jo mé aTHÉRko"
+      },
+      {
+       "id": "v.7",
+       "es": "tú te acercas",
+       "lv": "du kënns méi no",
+       "ipa": "tu té aTHÉRkas"
+      },
+      {
+       "id": "v.8",
+       "es": "dar",
+       "lv": "ginn",
+       "ipa": "dar"
+      },
+      {
+       "id": "v.9",
+       "es": "yo doy",
+       "lv": "ech ginn",
+       "ipa": "jo doi"
+      },
+      {
+       "id": "v.10",
+       "es": "tú das",
+       "lv": "du gëss",
+       "ipa": "tu das"
+      },
+      {
+       "id": "v.11",
+       "es": "él da",
+       "lv": "hie gëtt",
+       "ipa": "él da"
+      },
+      {
+       "id": "v.12",
+       "es": "la granjera",
+       "lv": "d’Bäierin",
+       "ipa": "la granCHÉra"
+      },
+      {
+       "id": "v.13",
+       "es": "el pan",
+       "lv": "d’Brout",
+       "ipa": "él pan"
+      },
+      {
+       "id": "v.14",
+       "es": "la leche",
+       "lv": "d’Mëllech",
+       "ipa": "la LÉtsché"
+      },
+      {
+       "id": "v.15",
+       "es": "obedecer",
+       "lv": "follegen",
+       "ipa": "obédéTHÉR"
+      },
+      {
+       "id": "v.16",
+       "es": "el granjero",
+       "lv": "de Bauer",
+       "ipa": "él granCHÉro"
+      },
+      {
+       "id": "v.17",
+       "es": "pertenecer",
+       "lv": "gehéieren",
+       "ipa": "pérténéTHÉR"
+      },
+      {
+       "id": "v.18",
+       "es": "el campo",
+       "lv": "d’Feld",
+       "ipa": "él KAMpo"
+      },
+      {
+       "id": "v.19",
+       "es": "los campos",
+       "lv": "d’Felder",
+       "ipa": "los KAMpos"
+      },
+      {
+       "id": "v.20",
+       "es": "el prado",
+       "lv": "d’Wiss",
+       "ipa": "él PRAdo"
+      },
+      {
+       "id": "v.21",
+       "es": "los prados",
+       "lv": "d’Wisen",
+       "ipa": "los PRAdos"
+      },
+      {
+       "id": "v.22",
+       "es": "el bosque",
+       "lv": "de Bësch",
+       "ipa": "él BOSké"
+      },
+      {
+       "id": "v.23",
+       "es": "los bosques",
+       "lv": "d’Bëscher",
+       "ipa": "los BOSkés"
+      },
+      {
+       "id": "v.24",
+       "es": "el campesino",
+       "lv": "de Bauer",
+       "ipa": "él kampéSSIno"
+      },
+      {
+       "id": "v.25",
+       "es": "la campesina",
+       "lv": "d’Bäierin",
+       "ipa": "la kampéSSIna"
+      },
+      {
+       "id": "v.26",
+       "es": "seguir",
+       "lv": "nogoen",
+       "ipa": "sséGIR"
+      },
+      {
+       "id": "v.27",
+       "es": "el cazador",
+       "lv": "de Jeeër",
+       "ipa": "él kathaDOR"
+      },
+      {
+       "id": "v.28",
+       "es": "fiel",
+       "lv": "trei",
+       "ipa": "fjél"
+      },
+      {
+       "id": "v.29",
+       "es": "le",
+       "lv": "him, hir",
+       "ipa": "lé"
+      },
+      {
+       "id": "v.30",
+       "es": "les",
+       "lv": "hinnen",
+       "ipa": "lés"
+      },
+      {
+       "id": "v.31",
+       "es": "los padres",
+       "lv": "d’Elteren (och: d’Pappen)",
+       "ipa": "los PAdrés"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammaire",
+   "groups": [
+    {
+     "title": "Wiem? — *¿a quién?*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Am Lëtzebuergeschen erkennt een den Dativ um Artikel: de Jong → dem Jong. Am Spuenesche bleift d’Substantiv gläich, a „wiem?“ dréckt ee mat der Präpositioun *a* aus: *¿a quién?* — wiem?"
+      },
+      {
+       "id": "g1.2",
+       "es": "¿A quién le da pan la granjera?",
+       "lv": "Wiem gëtt d’Bäierin Brout?"
+      },
+      {
+       "id": "g1.3",
+       "es": "La granjera le da pan al niño.",
+       "lv": "D’Bäierin gëtt dem Kand Brout."
+      }
+     ],
+     "id": "g-aquien"
+    },
+    {
+     "title": "Singular",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "*a* + *el* verschmëlzt zu engem Wuert, *al*. *a la* bleift zwee Wierder."
+      },
+      {
+       "id": "g2.1",
+       "es": "el hijo → al hijo",
+       "lv": "de Jong → dem Jong"
+      },
+      {
+       "id": "g2.2",
+       "es": "la hija → a la hija",
+       "lv": "d’Duechter → der Duechter"
+      },
+      {
+       "id": "g2.3",
+       "es": "el niño → al niño",
+       "lv": "d’Kand → dem Kand"
+      },
+      {
+       "id": "g2.4",
+       "es": "un hijo → a un hijo",
+       "lv": "e Jong → engem Jong"
+      },
+      {
+       "id": "g2.5",
+       "es": "una madre → a una madre",
+       "lv": "eng Mamm → enger Mamm"
+      }
+     ],
+     "id": "g-vsk"
+    },
+    {
+     "title": "Plural",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Am Plural verschmëlzt *a* net mam Artikel."
+      },
+      {
+       "id": "g3.1",
+       "es": "los hijos → a los hijos",
+       "lv": "d’Jongen → de Jongen"
+      },
+      {
+       "id": "g3.2",
+       "es": "las hijas → a las hijas",
+       "lv": "d’Duechteren → den Duechteren"
+      },
+      {
+       "id": "g3.3",
+       "es": "los niños → a los niños",
+       "lv": "d’Kanner → de Kanner"
+      }
+     ],
+     "id": "g-dsk"
+    },
+    {
+     "title": "*le* a *les*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Wann een engem eppes gëtt, schenkt oder seet, steet am Spuenesche virum Verb meeschtens nach *le* (him, hir) oder *les* (hinnen) — och wann déi selwecht Persoun um Enn vum Saz genannt gëtt."
+      },
+      {
+       "id": "g4.2",
+       "es": "El padre le regala un libro al hijo.",
+       "lv": "De Papp schenkt dem Jong e Buch."
+      },
+      {
+       "id": "g4.3",
+       "es": "El padre les regala libros a los hijos.",
+       "lv": "De Papp schenkt de Jonge Bicher."
+      }
+     ],
+     "id": "g-le"
+    },
+    {
+     "title": "Wien? a wiem? bei Persounen",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Bei Persoune steet am Spuenesche souwuel fir „wien?“ (Objet) wéi och fir „wiem?“ en *a* (Lektioun 5 an 8). Dofir: *llamar al hijo* — de Jong ruffen, awer och *acercarse al hijo* — méi no bei de Jong kommen."
+      },
+      {
+       "id": "g5.2",
+       "es": "El padre llama al hijo.",
+       "lv": "De Papp rifft de Jong."
+      },
+      {
+       "id": "g5.3",
+       "es": "El padre se acerca al hijo.",
+       "lv": "De Papp kënnt méi no bei de Jong."
+      }
+     ],
+     "id": "g-kokam"
+    },
+    {
+     "title": "*dar* — ginn",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "Bei *dar* heescht d’Form fir „ech“ *doy*, déi aner Forme si normal."
+      },
+      {
+       "id": "g6.1",
+       "es": "yo doy",
+       "lv": "ech ginn"
+      },
+      {
+       "id": "g6.2",
+       "es": "tú das",
+       "lv": "du gëss"
+      },
+      {
+       "id": "g6.3",
+       "es": "él / ella da",
+       "lv": "hien / si gëtt"
+      },
+      {
+       "id": "g6.4",
+       "es": "nosotros damos",
+       "lv": "mir ginn"
+      },
+      {
+       "id": "g6.5",
+       "es": "vosotros dais",
+       "lv": "dir gitt"
+      },
+      {
+       "id": "g6.6",
+       "es": "ellos / ellas dan",
+       "lv": "si ginn"
+      }
+     ],
+     "id": "g-dar"
+    },
+    {
+     "title": "*acercarse* — méi no kommen",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "D’Verb ass reflexiv (wéi *sentarse*, Lektioun 5); duerno steet *a*: *acercarse a* — méi no bei ee kommen."
+      },
+      {
+       "id": "g7.1",
+       "es": "yo me acerco",
+       "lv": "ech komme méi no"
+      },
+      {
+       "id": "g7.2",
+       "es": "tú te acercas",
+       "lv": "du kënns méi no"
+      },
+      {
+       "id": "g7.3",
+       "es": "él / ella se acerca",
+       "lv": "hien / si kënnt méi no"
+      },
+      {
+       "id": "g7.4",
+       "es": "nosotros nos acercamos",
+       "lv": "mir komme méi no"
+      },
+      {
+       "id": "g7.5",
+       "es": "vosotros os acercáis",
+       "lv": "dir kommt méi no"
+      },
+      {
+       "id": "g7.6",
+       "es": "ellos / ellas se acercan",
+       "lv": "si komme méi no"
+      }
+     ],
+     "id": "g-acercarse"
+    },
+    {
+     "title": "Formen, déi een auswenneg léiere muss",
+     "items": [
+      {
+       "id": "g8.1",
+       "es": "seguir → yo sigo, tú sigues, él sigue",
+       "lv": "nogoen (e → i, wéi *decir*)"
+      },
+      {
+       "id": "g8.2",
+       "es": "obedecer → yo obedezco, tú obedeces",
+       "lv": "follegen"
+      },
+      {
+       "id": "g8.3",
+       "es": "pertenecer → pertenece, pertenecen",
+       "lv": "gehéieren"
+      }
+     ],
+     "id": "g-formas"
+    },
+    {
+     "title": "Ouni Artikel",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Wierder, déi dacks ouni Artikel stinn: *pan* (d’Brout), *leche* (d’Mëllech)."
+      },
+      {
+       "id": "g9.2",
+       "es": "La granjera da pan y leche.",
+       "lv": "D’Bäierin gëtt Brout a Mëllech."
+      }
+     ],
+     "id": "g-bez"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Aussprooch",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "D’Buschtawe gu gi virun e an i ausgeschwat wéi g, den u ass stomm: *seguir* (sséGIR), *sigue* (SSIgé)."
+      },
+      {
+       "id": "i.2",
+       "lv": "A Spuenie gi c virun e an i an och z ausgeschwat wéi th: *obedecer* (obédéTHÉR), *cazador* (kathaDOR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "De Buschtaf j gëtt ausgeschwat wéi ch a „Buch“: *granjero* (granCHÉro), *hijo* (Icho)."
+      },
+      {
+       "id": "i.4",
+       "lv": "De Buschtaf h gëtt net ausgeschwat: *hijo* (Icho)."
+      },
+      {
+       "id": "i.5",
+       "lv": "ie kléngt wéi jé, net wéi ie a „Bierg“: *fiel* (fjél)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Exercice",
+   "intro": "Bei Persoune steet am Spuenesche souwuel fir „wien?“ (Objet) wéi och fir „wiem?“ en *a*: *al* (a + el) oder *a la*.",
+   "groups": [
+    {
+     "title": "Setz *al* oder *a la* an",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "es": "El padre llama ... hombre.",
+       "answer": "El padre llama al hombre."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "es": "El padre llama ... mujer.",
+       "answer": "El padre llama a la mujer."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "es": "El padre llama ... niño.",
+       "answer": "El padre llama al niño."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "es": "El padre llama ... hijo.",
+       "answer": "El padre llama al hijo."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "es": "El padre llama ... joven.",
+       "answer": "El padre llama a la joven."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "es": "El padre llama ... tía.",
+       "answer": "El padre llama a la tía."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "es": "El padre se acerca ... granjero.",
+       "answer": "El padre se acerca al granjero."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "es": "El padre se acerca ... hija.",
+       "answer": "El padre se acerca a la hija."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "es": "El padre se acerca ... granjera.",
+       "answer": "El padre se acerca a la granjera."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "es": "El padre se acerca ... profesor.",
+       "answer": "El padre se acerca al profesor."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "es": "El padre se acerca ... carpintero.",
+       "answer": "El padre se acerca al carpintero."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "es": "El padre se acerca ... profesora.",
+       "answer": "El padre se acerca a la profesora."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "es": "El padre se acerca ... niña.",
+       "answer": "El padre se acerca a la niña."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "es": "El padre se acerca ... cazador.",
+       "answer": "El padre se acerca al cazador."
+      }
+     ]
+    },
+    {
+     "title": "Setz d’Wierder an de Plural",
+     "items": [
+      {
+       "id": "u.1",
+       "es": "El padre llama al hombre, a la mujer, al niño, al hijo, a la joven, a la tía. → El padre llama a los hombres, a las mujeres, a los niños, a los hijos, a las jóvenes, a las tías.",
+       "lv": "Singular → Plural"
+      },
+      {
+       "id": "u.2",
+       "es": "El padre se acerca al granjero, a la hija, a la granjera, al profesor, al carpintero, a la profesora, a la niña, al cazador. → El padre se acerca a los granjeros, a las hijas, a las granjeras, a los profesores, a los carpinteros, a las profesoras, a las niñas, a los cazadores.",
+       "lv": "Singular → Plural"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Iwwersetz",
+   "intro": "So et op Spuenesch. Duerno gesäis du d’Äntwert op der Kaart.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Wie rifft de Papp (Objet)?",
+       "es": "¿A quién llama el padre?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Hie rifft de Jong an d’Duechter.",
+       "es": "Llama al hijo y a la hija."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Wiem gehéiert dëse Bësch?",
+       "es": "¿A quién pertenece este bosque?",
+       "also": [
+        "¿De quién es este bosque?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Dëse Bësch gehéiert dem Bauer.",
+       "es": "Este bosque pertenece al campesino.",
+       "also": [
+        "Este bosque es del campesino."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Wiem follegt den Hond?",
+       "es": "¿A quién obedece el perro?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Den Hond follegt de Baueren an de Bäierinnen.",
+       "es": "El perro obedece a los granjeros y a las granjeras."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Wéi vill Hënn huet de Jeeër?",
+       "es": "¿Cuántos perros tiene el cazador?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "De Jeeër huet fënnef Hënn.",
+       "es": "El cazador tiene cinco perros."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Wéi ass den Hond?",
+       "es": "¿Cómo es el perro?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Den Hond ass trei.",
+       "es": "El perro es fiel."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Wéi sinn d’Hënn?",
+       "es": "¿Cómo son los perros?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "D’Hënn si trei.",
+       "es": "Los perros son fieles."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Wie kënnt méi no bei d’Schüler an d’Schülerinnen?",
+       "es": "¿Quién se acerca a los alumnos y a las alumnas?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "De Léierer kënnt méi no bei d’Schüler an d’Schülerinnen.",
+       "es": "El profesor se acerca a los alumnos y a las alumnas."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
