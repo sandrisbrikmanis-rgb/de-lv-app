@@ -1,0 +1,715 @@
+{
+ "id": "lesson12",
+ "title": "Mësimi 12",
+ "subtitle": "Shkallët e krahasimit, que / como, mosha, mbiemrat dhe ngjyrat",
+ "intro": "Mësimi i dymbëdhjetë: shkallët e krahasimit, que dhe como, mosha, mbiemrat dhe ngjyrat.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogë / fjali",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Cómo te llamas? Me llamo Luis Hoyos.",
+       "lv": "Si quhesh? Unë quhem Luis Hojos."
+      },
+      {
+       "id": "d.2",
+       "es": "¿Cuántos hermanos tienes, Luis? Tengo un hermano.",
+       "lv": "Sa vëllezër ke, Luis? Unë kam një vëlla."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Cómo se llama? Se llama Mario.",
+       "lv": "Si quhet ai? Ai quhet Mario."
+      },
+      {
+       "id": "d.4",
+       "es": "¿Es alto Mario? No, es más bajo que yo.",
+       "lv": "A është Mario i gjatë? Jo, ai është më i shkurtër se unë."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Cuántos años tienes? Tengo doce años.",
+       "lv": "Sa vjeç je? Unë jam dymbëdhjetë vjeç."
+      },
+      {
+       "id": "d.6",
+       "es": "¿Cuántos años tiene Mario? Mario tiene diez años.",
+       "lv": "Sa vjeç është Mario? Mario është dhjetë vjeç."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Cuántas hermanas tienes? Tengo dos hermanas.",
+       "lv": "Sa motra ke? Unë kam dy motra."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Cómo se llaman? Se llaman Isabel e Inés.",
+       "lv": "Si quhen ato? Ato quhen Isabela dhe Inesa."
+      },
+      {
+       "id": "d.9",
+       "es": "Inés es mayor que yo; tiene trece años.",
+       "lv": "Inesa është më e vjetër se unë; ajo është trembëdhjetë vjeç."
+      },
+      {
+       "id": "d.10",
+       "es": "Tiene la misma edad que mi primo.",
+       "lv": "Ajo është po aq e vjetër sa kushëriri im."
+      },
+      {
+       "id": "d.11",
+       "es": "¿Quién es el mayor? La abuela es la mayor.",
+       "lv": "Kush është më i vjetri? Gjyshja është më e vjetra."
+      },
+      {
+       "id": "d.12",
+       "es": "¿Quién es mayor, la profesora o el profesor?",
+       "lv": "Kush është më i vjetër, mësuesja apo mësuesi?"
+      },
+      {
+       "id": "d.13",
+       "es": "La profesora tiene la misma edad que el profesor.",
+       "lv": "Mësuesja është po aq e vjetër sa mësuesi."
+      },
+      {
+       "id": "d.14",
+       "es": "¿Quién es la menor? Isabel es la menor.",
+       "lv": "Kush është më e reja? Isabela është më e reja."
+      },
+      {
+       "id": "d.15",
+       "es": "El hermano es perezoso, pero la hermana es aplicada.",
+       "lv": "Vëllai është dembel, por motra është e zellshme."
+      },
+      {
+       "id": "d.16",
+       "es": "El alumno es bajo, pero el profesor es alto.",
+       "lv": "Nxënësi është i shkurtër, por mësuesi është i gjatë."
+      },
+      {
+       "id": "d.17",
+       "es": "La alumna es joven, pero la profesora es mayor.",
+       "lv": "Nxënësja është e re, por mësuesja është e vjetër."
+      },
+      {
+       "id": "d.18",
+       "es": "El hijo está sano, pero la hija está enferma.",
+       "lv": "Djali është i shëndoshë, por vajza është e sëmurë."
+      },
+      {
+       "id": "d.19",
+       "es": "El bolígrafo es azul, el lápiz es marrón.",
+       "lv": "Stilolapsi është blu, lapsi është kafe."
+      },
+      {
+       "id": "d.20",
+       "es": "La regla es amarilla, la goma de borrar es gris.",
+       "lv": "Vizorja është e verdhë, goma është gri."
+      },
+      {
+       "id": "d.21",
+       "es": "El árbol es verde, la flor es roja.",
+       "lv": "Pema është e gjelbër, lulja është e kuqe."
+      },
+      {
+       "id": "d.22",
+       "es": "La tinta es negra, la tiza es blanca.",
+       "lv": "Boja e shkrimit është e zezë, shkumësi është i bardhë."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Fjalët",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "llamarse",
+       "lv": "quhem",
+       "ipa": "jaMARse"
+      },
+      {
+       "id": "v.2",
+       "es": "¿cómo te llamas?",
+       "lv": "si quhesh?",
+       "ipa": "KOmo te JAmas"
+      },
+      {
+       "id": "v.3",
+       "es": "me llamo",
+       "lv": "unë quhem",
+       "ipa": "me JAmo"
+      },
+      {
+       "id": "v.4",
+       "es": "el hoyo",
+       "lv": "gropë",
+       "ipa": "el Ojo"
+      },
+      {
+       "id": "v.5",
+       "es": "¿cuántos?, ¿cuántas?",
+       "lv": "sa?",
+       "ipa": "KUANtos, KUANtas"
+      },
+      {
+       "id": "v.6",
+       "es": "alto",
+       "lv": "i gjatë (nga shtati)",
+       "ipa": "ALto"
+      },
+      {
+       "id": "v.7",
+       "es": "bajo",
+       "lv": "i shkurtër (nga shtati)",
+       "ipa": "BAho"
+      },
+      {
+       "id": "v.8",
+       "es": "más bajo que yo",
+       "lv": "më i shkurtër se unë",
+       "ipa": "mas BAho ke jo"
+      },
+      {
+       "id": "v.9",
+       "es": "mayor",
+       "lv": "më i vjetër",
+       "ipa": "maJOR"
+      },
+      {
+       "id": "v.10",
+       "es": "joven",
+       "lv": "i ri",
+       "ipa": "HOben"
+      },
+      {
+       "id": "v.11",
+       "es": "menor",
+       "lv": "më i ri",
+       "ipa": "meNOR"
+      },
+      {
+       "id": "v.12",
+       "es": "la misma edad que",
+       "lv": "po aq i vjetër sa",
+       "ipa": "la MISma eDAD ke"
+      },
+      {
+       "id": "v.13",
+       "es": "mi",
+       "lv": "im, ime",
+       "ipa": "mi"
+      },
+      {
+       "id": "v.14",
+       "es": "el primo",
+       "lv": "kushëri",
+       "ipa": "el PRImo"
+      },
+      {
+       "id": "v.15",
+       "es": "el mayor, la mayor",
+       "lv": "më i vjetri, më e vjetra",
+       "ipa": "el maJOR, la maJOR"
+      },
+      {
+       "id": "v.16",
+       "es": "el menor, la menor",
+       "lv": "më i riu, më e reja",
+       "ipa": "el meNOR, la meNOR"
+      },
+      {
+       "id": "v.17",
+       "es": "perezoso",
+       "lv": "dembel",
+       "ipa": "pereTHOso"
+      },
+      {
+       "id": "v.18",
+       "es": "aplicado",
+       "lv": "i zellshëm",
+       "ipa": "apliKAdo"
+      },
+      {
+       "id": "v.19",
+       "es": "azul",
+       "lv": "blu",
+       "ipa": "aTHUL"
+      },
+      {
+       "id": "v.20",
+       "es": "marrón",
+       "lv": "kafe",
+       "ipa": "maRRON"
+      },
+      {
+       "id": "v.21",
+       "es": "amarillo",
+       "lv": "i verdhë",
+       "ipa": "amaRIjo"
+      },
+      {
+       "id": "v.22",
+       "es": "la regla",
+       "lv": "vizore",
+       "ipa": "la RREgla"
+      },
+      {
+       "id": "v.23",
+       "es": "gris",
+       "lv": "gri",
+       "ipa": "gris"
+      },
+      {
+       "id": "v.24",
+       "es": "el árbol",
+       "lv": "pemë",
+       "ipa": "el ARbol"
+      },
+      {
+       "id": "v.25",
+       "es": "verde",
+       "lv": "i gjelbër",
+       "ipa": "BERde"
+      },
+      {
+       "id": "v.26",
+       "es": "la flor",
+       "lv": "lule",
+       "ipa": "la flor"
+      },
+      {
+       "id": "v.27",
+       "es": "rojo",
+       "lv": "i kuq",
+       "ipa": "RROho"
+      },
+      {
+       "id": "v.28",
+       "es": "la tinta",
+       "lv": "bojë shkrimi",
+       "ipa": "la TINta"
+      },
+      {
+       "id": "v.29",
+       "es": "la tiza",
+       "lv": "shkumës",
+       "ipa": "la TItha"
+      },
+      {
+       "id": "v.30",
+       "es": "blanco",
+       "lv": "i bardhë",
+       "ipa": "BLANko"
+      },
+      {
+       "id": "v.31",
+       "es": "negro",
+       "lv": "i zi",
+       "ipa": "NEgro"
+      },
+      {
+       "id": "v.32",
+       "es": "el hijo, la hija",
+       "lv": "djalë, vajzë (bir, bijë)",
+       "ipa": "el Iho, la Iha"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Shqiptimi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Shkronjat ll shqiptohen pothuajse si j e shqipes: *llamarse* (jaMARse), *amarillo* (amaRIjo)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Shkronja r në fillim të fjalës dhe rr shqiptohen me disa dridhje të gjuhës, si rr e shqipes: *rojo* (RROho), *marrón* (maRRON)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Shkronja y para zanores tingëllon si j: *mayor* (maJOR), *hoyo* (Ojo)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "Shkalla krahasore",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Shkalla krahasore formohet me *más* (më) ose *menos* (më pak) para mbiemrit. Krahasimi bëhet me *que* (se)."
+      },
+      {
+       "id": "g1.2",
+       "es": "alto — más alto",
+       "lv": "i gjatë — më i gjatë"
+      },
+      {
+       "id": "g1.3",
+       "es": "bajo — más bajo",
+       "lv": "i shkurtër — më i shkurtër"
+      },
+      {
+       "id": "g1.4",
+       "es": "Mario es más bajo que yo.",
+       "lv": "Mario është më i shkurtër se unë."
+      }
+     ]
+    },
+    {
+     "title": "Barazia: *tan ... como*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Barazia shprehet me *tan ... como* (po aq ... sa). Për moshën thuhet *la misma edad que* ose *tantos años como*."
+      },
+      {
+       "id": "g2.2",
+       "es": "Inés es tan alta como mi primo.",
+       "lv": "Inesa është po aq e gjatë sa kushëriri im."
+      },
+      {
+       "id": "g2.3",
+       "es": "Inés tiene la misma edad que mi primo.",
+       "lv": "Inesa është po aq e vjetër sa kushëriri im."
+      }
+     ]
+    },
+    {
+     "title": "Shkalla sipërore",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Shkalla sipërore formohet me nyjën e shquar dhe *más*: *el más alto, la más alta*."
+      },
+      {
+       "id": "g3.2",
+       "es": "Isabel es la más joven.",
+       "lv": "Isabela është më e reja."
+      },
+      {
+       "id": "g3.3",
+       "es": "La abuela es la mayor.",
+       "lv": "Gjyshja është më e vjetra."
+      }
+     ]
+    },
+    {
+     "title": "Mosha: *mayor* dhe *menor*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Për moshën e njerëzve zakonisht thuhet *mayor* (më i vjetër) dhe *menor* (më i ri), jo *más viejo*."
+      },
+      {
+       "id": "g4.2",
+       "es": "Inés es mayor que yo.",
+       "lv": "Inesa është më e vjetër se unë."
+      }
+     ]
+    },
+    {
+     "title": "Shkallët e parregullta të krahasimit",
+     "items": [
+      {
+       "id": "g5.1",
+       "es": "bueno — mejor — el mejor",
+       "lv": "i mirë — më i mirë — më i miri"
+      },
+      {
+       "id": "g5.2",
+       "es": "malo — peor — el peor",
+       "lv": "i keq — më i keq — më i keqi"
+      },
+      {
+       "id": "g5.3",
+       "es": "grande — mayor — el mayor",
+       "lv": "i madh (i vjetër) — më i madh (më i vjetër) — më i madhi (më i vjetri)"
+      },
+      {
+       "id": "g5.4",
+       "es": "pequeño — menor — el menor",
+       "lv": "i vogël (i ri) — më i vogël (më i ri) — më i vogli (më i riu)"
+      },
+      {
+       "id": "g5.5",
+       "es": "mucho — más — el que más",
+       "lv": "shumë — më shumë — më së shumti"
+      },
+      {
+       "id": "g5.6",
+       "es": "poco — menos — el que menos",
+       "lv": "pak — më pak — më së paku"
+      }
+     ],
+     "id": "g-irr"
+    },
+    {
+     "title": "Ngjyrat",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Ngjyrat janë mbiemra dhe përshtaten me emrin: *la flor es roja, el árbol es verde*. Fjalët me -e ose me bashkëtingëllore në fund (verde, azul, gris, marrón) nuk ndryshojnë sipas gjinisë."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Përkthe",
+   "intro": "Thuaje spanjisht. Përgjigjja shihet pastaj në kartelë.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kush është më i vjetër, ti apo unë?",
+       "es": "¿Quién es mayor, tú o yo?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ti je më i vjetër se unë.",
+       "es": "Eres mayor que yo.",
+       "also": [
+        "Tú eres mayor que yo."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kush është më i vjetri?",
+       "es": "¿Quién es el mayor?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Pablo është më i vjetri.",
+       "es": "Pablo es el mayor."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Si quhesh ti?",
+       "es": "¿Cómo te llamas?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Unë quhem Havier.",
+       "es": "Me llamo Javier."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Si quhet ai?",
+       "es": "¿Cómo se llama?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Ai quhet Huan.",
+       "es": "Se llama Juan."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Si quheni Ju?",
+       "es": "¿Cómo se llama usted?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Sa vjeç jeni Ju?",
+       "es": "¿Cuántos años tiene usted?",
+       "also": [
+        "¿Cuántos años tiene?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Unë jam 20 vjeç.",
+       "es": "Tengo veinte años.",
+       "also": [
+        "Tengo 20 años."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "A është Mario i gjatë?",
+       "es": "¿Es alto Mario?",
+       "also": [
+        "¿Mario es alto?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Jo, Mario nuk është i gjatë, Rodolfo është më i gjatë.",
+       "es": "No, Mario no es alto, Rodolfo es más alto."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Kush është më i gjati?",
+       "es": "¿Quién es el más alto?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Pedro është më i gjati.",
+       "es": "Pedro es el más alto."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Sa vjeç është nëna?",
+       "es": "¿Cuántos años tiene la madre?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Nëna është po aq e vjetër sa babai.",
+       "es": "La madre tiene la misma edad que el padre."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Sa motra ke?",
+       "es": "¿Cuántas hermanas tienes?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Unë kam tri motra.",
+       "es": "Tengo tres hermanas."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Si quhen ato?",
+       "es": "¿Cómo se llaman?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Ato quhen Isabela, Marta dhe Alma.",
+       "es": "Se llaman Isabel, Marta y Alma."
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Sa vëllezër keni Ju?",
+       "es": "¿Cuántos hermanos tiene usted?"
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Unë kam një vëlla.",
+       "es": "Tengo un hermano."
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Çfarë ngjyre ka boja e shkrimit?",
+       "es": "¿De qué color es la tinta?",
+       "also": [
+        "¿Cómo es la tinta?"
+       ]
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "Ajo është e zezë.",
+       "es": "Es negra."
+      },
+      {
+       "id": "t.26",
+       "type": "translate",
+       "lv": "Çfarë ngjyre ka shkumësi?",
+       "es": "¿De qué color es la tiza?",
+       "also": [
+        "¿Cómo es la tiza?"
+       ]
+      },
+      {
+       "id": "t.27",
+       "type": "translate",
+       "lv": "Ai është i bardhë.",
+       "es": "Es blanca."
+      },
+      {
+       "id": "t.28",
+       "type": "translate",
+       "lv": "Çfarë ngjyre kanë lulet?",
+       "es": "¿De qué color son las flores?",
+       "also": [
+        "¿Cómo son las flores?"
+       ]
+      },
+      {
+       "id": "t.29",
+       "type": "translate",
+       "lv": "Ato janë blu, të kuqe, të verdha dhe të bardha.",
+       "es": "Son azules, rojas, amarillas y blancas."
+      },
+      {
+       "id": "t.30",
+       "type": "translate",
+       "lv": "A është vëllai i shëndoshë?",
+       "es": "¿Está sano el hermano?",
+       "also": [
+        "¿El hermano está sano?"
+       ]
+      },
+      {
+       "id": "t.31",
+       "type": "translate",
+       "lv": "Po, vëllai është i shëndoshë, por motra është e sëmurë.",
+       "es": "Sí, el hermano está sano, pero la hermana está enferma."
+      },
+      {
+       "id": "t.32",
+       "type": "translate",
+       "lv": "A jeni ju të lumtur?",
+       "es": "¿Sois felices?",
+       "also": [
+        "¿Son ustedes felices?"
+       ]
+      },
+      {
+       "id": "t.33",
+       "type": "translate",
+       "lv": "Po, ne jemi të lumtur, sepse jemi të shëndoshë.",
+       "es": "Sí, somos felices porque estamos sanos."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

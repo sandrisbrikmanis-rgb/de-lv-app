@@ -5,6 +5,9 @@ import importlib,i18n_prep as prep
 W=prep.W
 l=sys.argv[1];files=sys.argv[2:]
 P=importlib.import_module('pron_'+l)
+# LV izrunā nepareizi atzīmēts uzsvars -> tulkojumos pareizi (pero, rojo, rosa, cenador)
+STRESS={'Pero':'PEro','RRoho':'RROho','RRosa':'RROsa','theNAdor':'thenaDOR','seNAdor':'senaDOR'}
+_p=P.pron;P.pron=lambda t:_p(re.sub(r'[A-Za-zČčŅņ]+',lambda x:STRESS.get(x[0],x[0]),t))
 prep_main=[prep.w(json.load(open(f)),f) for f,_ in prep.T.files()]
 prep.words.update({a for i in prep.ipa for a in re.split(r'[ ,/]+',i)})
 isp={prep.T.key(i) for i in prep.ipa}

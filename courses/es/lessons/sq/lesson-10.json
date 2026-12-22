@@ -1,0 +1,695 @@
+{
+ "id": "lesson10",
+ "title": "Mësimi 10",
+ "subtitle": "ser dhe estar, poder, shëndeti, mosha dhe profesionet",
+ "intro": "Mësimi i dhjetë: ser dhe estar, poder, trajtat e urdhërores, shëndeti, mosha dhe profesionet.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogë / fjali",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo estoy sano.",
+       "lv": "Unë jam i shëndoshë."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú estás sano.",
+       "lv": "Ti je i shëndoshë."
+      },
+      {
+       "id": "d.3",
+       "es": "Él está sano.",
+       "lv": "Ai është i shëndoshë."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella está sana.",
+       "lv": "Ajo është e shëndoshë."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño está sano.",
+       "lv": "Fëmija është i shëndoshë."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros estamos sanos.",
+       "lv": "Ne jemi të shëndoshë."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros estáis sanos.",
+       "lv": "Ju jeni të shëndoshë."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos están sanos.",
+       "lv": "Ata janë të shëndoshë."
+      },
+      {
+       "id": "d.9",
+       "es": "Yo puedo trabajar.",
+       "lv": "Unë mund të punoj."
+      },
+      {
+       "id": "d.10",
+       "es": "Tú puedes trabajar.",
+       "lv": "Ti mund të punosh."
+      },
+      {
+       "id": "d.11",
+       "es": "Él puede trabajar.",
+       "lv": "Ai mund të punojë."
+      },
+      {
+       "id": "d.12",
+       "es": "Ella puede trabajar.",
+       "lv": "Ajo mund të punojë."
+      },
+      {
+       "id": "d.13",
+       "es": "El niño puede trabajar.",
+       "lv": "Fëmija mund të punojë."
+      },
+      {
+       "id": "d.14",
+       "es": "Nosotros podemos trabajar.",
+       "lv": "Ne mund të punojmë."
+      },
+      {
+       "id": "d.15",
+       "es": "Vosotros podéis trabajar.",
+       "lv": "Ju mund të punoni."
+      },
+      {
+       "id": "d.16",
+       "es": "Ellos pueden trabajar.",
+       "lv": "Ata mund të punojnë."
+      },
+      {
+       "id": "d.17",
+       "es": "Óscar, ¡que estés sano!",
+       "lv": "Oskar, të jesh i shëndoshë!"
+      },
+      {
+       "id": "d.18",
+       "es": "Óscar y Pedro, ¡que estéis sanos!",
+       "lv": "Oskar dhe Pedro, të jeni të shëndoshë!"
+      },
+      {
+       "id": "d.19",
+       "es": "Señora García, ¡que esté sana!",
+       "lv": "Zonja Garsia, të jeni e shëndoshë!"
+      },
+      {
+       "id": "d.20",
+       "es": "Soy un niño.",
+       "lv": "Unë jam djalë."
+      },
+      {
+       "id": "d.21",
+       "es": "Eres una niña.",
+       "lv": "Ti je vajzë."
+      },
+      {
+       "id": "d.22",
+       "es": "Él es alumno.",
+       "lv": "Ai është nxënës."
+      },
+      {
+       "id": "d.23",
+       "es": "Ella es alumna.",
+       "lv": "Ajo është nxënëse."
+      },
+      {
+       "id": "d.24",
+       "es": "¿Qué es el profesor? El profesor es un hombre.",
+       "lv": "Çfarë është mësuesi? Mësuesi është burrë."
+      },
+      {
+       "id": "d.25",
+       "es": "¿Quién es un hombre? El profesor es un hombre.",
+       "lv": "Kush është burrë? Mësuesi është burrë."
+      },
+      {
+       "id": "d.26",
+       "es": "¿Qué es la profesora? La profesora es una mujer.",
+       "lv": "Çfarë është mësuesja? Mësuesja është grua."
+      },
+      {
+       "id": "d.27",
+       "es": "¿Quién es una mujer? La profesora es una mujer.",
+       "lv": "Kush është grua? Mësuesja është grua."
+      },
+      {
+       "id": "d.28",
+       "es": "¿Quién está sano? Yo estoy sano. Nosotros estamos sanos.",
+       "lv": "Kush është i shëndoshë? Unë jam i shëndoshë. Ne jemi të shëndoshë."
+      },
+      {
+       "id": "d.29",
+       "es": "¿Está sano el abuelo? No, el abuelo está enfermo. No puede trabajar.",
+       "lv": "A është gjyshi i shëndoshë? Jo, gjyshi është i sëmurë. Ai nuk mund të punojë."
+      },
+      {
+       "id": "d.30",
+       "es": "La abuela está sana. Puede trabajar.",
+       "lv": "Gjyshja është e shëndoshë. Ajo mund të punojë."
+      },
+      {
+       "id": "d.31",
+       "es": "Luis y Pedro, ¿estáis sanos? Sí, estamos sanos. Podemos estudiar con aplicación.",
+       "lv": "Luis dhe Pedro, a jeni ju të shëndoshë? Po, ne jemi të shëndoshë. Ne mund të mësojmë me zell."
+      },
+      {
+       "id": "d.32",
+       "es": "Todos los niños están sanos. Pueden estudiar con aplicación.",
+       "lv": "Të gjithë fëmijët janë të shëndoshë. Ata mund të mësojnë me zell."
+      },
+      {
+       "id": "d.33",
+       "es": "Adrián, ¿cuántos años tienes? Tengo diez años.",
+       "lv": "Adrian, sa vjeç je ti? Unë jam dhjetë vjeç."
+      },
+      {
+       "id": "d.34",
+       "es": "¿Cuántos años tiene Ana? Ana tiene ocho años.",
+       "lv": "Sa vjeç është Ana? Ana është tetë vjeç."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Fjalët",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "sano",
+       "lv": "i shëndoshë",
+       "ipa": "SAno"
+      },
+      {
+       "id": "v.2",
+       "es": "estoy sano",
+       "lv": "unë jam i shëndoshë",
+       "ipa": "esTOI SAno"
+      },
+      {
+       "id": "v.3",
+       "es": "estás",
+       "lv": "ti je",
+       "ipa": "esTAS"
+      },
+      {
+       "id": "v.4",
+       "es": "estamos",
+       "lv": "ne jemi",
+       "ipa": "esTAmos"
+      },
+      {
+       "id": "v.5",
+       "es": "estáis",
+       "lv": "ju jeni",
+       "ipa": "esTAIS"
+      },
+      {
+       "id": "v.6",
+       "es": "poder",
+       "lv": "mund, mundem",
+       "ipa": "poDER"
+      },
+      {
+       "id": "v.7",
+       "es": "puedo",
+       "lv": "unë mundem",
+       "ipa": "PUEdo"
+      },
+      {
+       "id": "v.8",
+       "es": "puedes",
+       "lv": "ti mundesh",
+       "ipa": "PUEdes"
+      },
+      {
+       "id": "v.9",
+       "es": "puede",
+       "lv": "ai mundet",
+       "ipa": "PUEde"
+      },
+      {
+       "id": "v.10",
+       "es": "podemos",
+       "lv": "ne mundemi",
+       "ipa": "poDEmos"
+      },
+      {
+       "id": "v.11",
+       "es": "podéis",
+       "lv": "ju mundeni",
+       "ipa": "poDEIS"
+      },
+      {
+       "id": "v.12",
+       "es": "pueden",
+       "lv": "ata munden",
+       "ipa": "PUEden"
+      },
+      {
+       "id": "v.13",
+       "es": "¡que estés sano!",
+       "lv": "të jesh i shëndoshë!",
+       "ipa": "ke esTES SAno"
+      },
+      {
+       "id": "v.14",
+       "es": "¡que estéis sanos!",
+       "lv": "të jeni të shëndoshë!",
+       "ipa": "ke esTEIS SAnos"
+      },
+      {
+       "id": "v.15",
+       "es": "¡que esté sano!",
+       "lv": "të jeni i shëndoshë! (me mirësjellje)",
+       "ipa": "ke esTE SAno"
+      },
+      {
+       "id": "v.16",
+       "es": "el niño",
+       "lv": "djalë; fëmijë",
+       "ipa": "el NInjo"
+      },
+      {
+       "id": "v.17",
+       "es": "el hombre",
+       "lv": "burrë",
+       "ipa": "el OMbre"
+      },
+      {
+       "id": "v.18",
+       "es": "la mujer",
+       "lv": "grua",
+       "ipa": "la muHER"
+      },
+      {
+       "id": "v.19",
+       "es": "el abuelo",
+       "lv": "gjysh",
+       "ipa": "el aBUElo"
+      },
+      {
+       "id": "v.20",
+       "es": "la abuela",
+       "lv": "gjyshe",
+       "ipa": "la aBUEla"
+      },
+      {
+       "id": "v.21",
+       "es": "enfermo",
+       "lv": "i sëmurë",
+       "ipa": "enFERmo"
+      },
+      {
+       "id": "v.22",
+       "es": "aplicado",
+       "lv": "i zellshëm",
+       "ipa": "apliKAdo"
+      },
+      {
+       "id": "v.23",
+       "es": "con aplicación",
+       "lv": "me zell",
+       "ipa": "kon aplikaTHJON"
+      },
+      {
+       "id": "v.24",
+       "es": "estudiar",
+       "lv": "mësoj",
+       "ipa": "estuDJAR"
+      },
+      {
+       "id": "v.25",
+       "es": "viejo",
+       "lv": "i vjetër",
+       "ipa": "BJEho"
+      },
+      {
+       "id": "v.26",
+       "es": "el año",
+       "lv": "vit",
+       "ipa": "el Anjo"
+      },
+      {
+       "id": "v.27",
+       "es": "los años",
+       "lv": "vitet",
+       "ipa": "los Anjos"
+      },
+      {
+       "id": "v.28",
+       "es": "¿cuántos años tienes?",
+       "lv": "sa vjeç je?",
+       "ipa": "KUANtos Anjos TJEnes"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Shqiptimi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Shkronja o në spanjisht tingëllon gjithmonë e pastër, si te fjalët “fond” dhe “foto”: *poder* (poDER), *todo* (TOdo)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Zanoret spanjolle nuk zgjaten: të gjitha janë të shkurtra, edhe në rrokjen e theksuar: *sano* (SAno), *año* (Anjo)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Shkronja e shqiptohet gjithmonë mesatarisht — as shumë e mbyllur, as shumë e hapur: *enfermo* (enFERmo), *mujer* (muHER)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Diftongu ue shqiptohet në një rrokje: *puedo* (PUEdo), *abuelo* (aBUElo)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "*ser* dhe *estar*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Foljes shqipe “jam” i përgjigjen në spanjisht dy folje. *ser* — kush ose çfarë është dikush (njeriu, profesioni, një cilësi e përhershme): *Soy un niño. Es alumno.* *estar* — si ndihet dikush ose ku ndodhet: *Estoy sano. El abuelo está enfermo.*"
+      }
+     ]
+    },
+    {
+     "title": "*ser* — koha e tashme",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "yo soy",
+       "lv": "unë jam"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú eres",
+       "lv": "ti je"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella es",
+       "lv": "ai / ajo është"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros somos",
+       "lv": "ne jemi"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros sois",
+       "lv": "ju jeni"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas son",
+       "lv": "ata / ato janë"
+      }
+     ],
+     "id": "g-ser"
+    },
+    {
+     "title": "*estar* — koha e tashme",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "yo estoy",
+       "lv": "unë jam"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú estás",
+       "lv": "ti je"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella está",
+       "lv": "ai / ajo është"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros estamos",
+       "lv": "ne jemi"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros estáis",
+       "lv": "ju jeni"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas están",
+       "lv": "ata / ato janë"
+      }
+     ],
+     "id": "g-estar"
+    },
+    {
+     "title": "*ser* — urdhërorja",
+     "items": [
+      {
+       "id": "g4.1",
+       "es": "¡sé!, ¡sed!, ¡sea!",
+       "lv": "ji!, jini! (për miqtë), jini! (me mirësjellje)"
+      },
+      {
+       "id": "g4.2",
+       "lv": "Urimi “të jesh i shëndoshë!” në spanjisht thuhet me *que*: *¡Que estés sano!* Tani për tani mësoje këtë trajtë si shprehje të gatshme."
+      }
+     ],
+     "id": "g-imp"
+    },
+    {
+     "title": "*poder* — mund",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "*poder* zgjedhohet në mënyrë të parregullt: në rrokjen e theksuar në vend të o vjen ue."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo puedo",
+       "lv": "unë mundem"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú puedes",
+       "lv": "ti mundesh"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella puede",
+       "lv": "ai / ajo mundet"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros podemos",
+       "lv": "ne mundemi"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros podéis",
+       "lv": "ju mundeni"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas pueden",
+       "lv": "ata / ato munden"
+      }
+     ],
+     "id": "g-poder"
+    },
+    {
+     "title": "Mosha",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Mosha në spanjisht shprehet me *tener* — “kam”: *Tengo diez años.* — Unë jam dhjetë vjeç. Në shqip këtu përdoret folja “jam”. Të gjitha trajtat e *tener* do t’i mësosh në mësimin 11."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Përkthe",
+   "intro": "Thuaje spanjisht. Përgjigjja shihet pastaj në kartelë.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "A je ti i shëndoshë?",
+       "es": "¿Estás sano?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Po, unë jam i shëndoshë.",
+       "es": "Sí, estoy sano.",
+       "also": [
+        "Sí, yo estoy sano."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "A është Pablo i shëndoshë?",
+       "es": "¿Está sano Pablo?",
+       "also": [
+        "¿Pablo está sano?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Jo, Pablo nuk është i shëndoshë, ai është i sëmurë.",
+       "es": "No, Pablo no está sano, está enfermo."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "A mund të punojë ai?",
+       "es": "¿Puede trabajar?",
+       "also": [
+        "¿Puede él trabajar?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Jo, ai nuk mund të punojë.",
+       "es": "No, no puede trabajar."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "A është gjyshi i vjetër?",
+       "es": "¿Es viejo el abuelo?",
+       "also": [
+        "¿El abuelo es viejo?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Po, ai është shumë i vjetër.",
+       "es": "Sí, es muy viejo."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Gjyshi dhe gjyshja janë shumë të vjetër.",
+       "es": "El abuelo y la abuela son muy viejos."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Sa vjeç është Adriani?",
+       "es": "¿Cuántos años tiene Adrián?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Adriani është nëntë vjeç.",
+       "es": "Adrián tiene nueve años."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Kush je ti?",
+       "es": "¿Quién eres?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Unë jam burrë.",
+       "es": "Soy un hombre."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "A është ai mësues?",
+       "es": "¿Es profesor?",
+       "also": [
+        "¿Él es profesor?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Jo, ai është punëtor.",
+       "es": "No, es obrero."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Çfarë është mësuesi?",
+       "es": "¿Qué es el profesor?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Mësuesi është burrë.",
+       "es": "El profesor es un hombre."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Çfarë është mësuesja?",
+       "es": "¿Qué es la profesora?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Mësuesja është grua.",
+       "es": "La profesora es una mujer."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Kush mund të punojë?",
+       "es": "¿Quién puede trabajar?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Ne të gjithë mund të punojmë.",
+       "es": "Todos podemos trabajar."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

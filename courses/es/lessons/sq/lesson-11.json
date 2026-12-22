@@ -1,0 +1,726 @@
+{
+ "id": "lesson11",
+ "title": "Mësimi 11",
+ "subtitle": "tener, ningún / ninguna, zotërimi dhe emrat e përbërë",
+ "intro": "Mësimi i njëmbëdhjetë: tener, mohimi me ningún, shprehja e zotërimit, emër + de + emër dhe rendi i fjalëve me porque.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogë / fjali",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo tengo un hermano.",
+       "lv": "Unë kam një vëlla."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú tienes un hermano.",
+       "lv": "Ti ke një vëlla."
+      },
+      {
+       "id": "d.3",
+       "es": "Él tiene un hermano.",
+       "lv": "Ai ka një vëlla."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella tiene un hermano.",
+       "lv": "Ajo ka një vëlla."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño tiene un hermano.",
+       "lv": "Fëmija ka një vëlla."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros tenemos un hermano.",
+       "lv": "Ne kemi një vëlla."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros tenéis un hermano.",
+       "lv": "Ju keni një vëlla."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos tienen un hermano.",
+       "lv": "Ata kanë një vëlla."
+      },
+      {
+       "id": "d.9",
+       "es": "Yo no tengo ningún hermano.",
+       "lv": "Unë nuk kam asnjë vëlla."
+      },
+      {
+       "id": "d.10",
+       "es": "Tú no tienes ningún hermano.",
+       "lv": "Ti nuk ke asnjë vëlla."
+      },
+      {
+       "id": "d.11",
+       "es": "Él no tiene ningún hermano.",
+       "lv": "Ai nuk ka asnjë vëlla."
+      },
+      {
+       "id": "d.12",
+       "es": "Ella no tiene ningún hermano.",
+       "lv": "Ajo nuk ka asnjë vëlla."
+      },
+      {
+       "id": "d.13",
+       "es": "El niño no tiene ningún hermano.",
+       "lv": "Fëmija nuk ka asnjë vëlla."
+      },
+      {
+       "id": "d.14",
+       "es": "Nosotros no tenemos ningún hermano.",
+       "lv": "Ne nuk kemi asnjë vëlla."
+      },
+      {
+       "id": "d.15",
+       "es": "Vosotros no tenéis ningún hermano.",
+       "lv": "Ju nuk keni asnjë vëlla."
+      },
+      {
+       "id": "d.16",
+       "es": "Ellos no tienen ningún hermano.",
+       "lv": "Ata nuk kanë asnjë vëlla."
+      },
+      {
+       "id": "d.17",
+       "es": "Tengo una habitación.",
+       "lv": "Unë kam një dhomë."
+      },
+      {
+       "id": "d.18",
+       "es": "La habitación no es grande, pero es luminosa y cálida.",
+       "lv": "Dhoma nuk është e madhe, por ajo është e ndritshme dhe e ngrohtë."
+      },
+      {
+       "id": "d.19",
+       "es": "La habitación tiene una ventana.",
+       "lv": "Dhoma ka një dritare."
+      },
+      {
+       "id": "d.20",
+       "es": "La ventana es ancha.",
+       "lv": "Dritarja është e gjerë."
+      },
+      {
+       "id": "d.21",
+       "es": "Tienes un escritorio.",
+       "lv": "Ti ke një tavolinë shkrimi."
+      },
+      {
+       "id": "d.22",
+       "es": "Allí hay tres libros.",
+       "lv": "Atje ka tre libra."
+      },
+      {
+       "id": "d.23",
+       "es": "Ana tiene un bolígrafo, un lápiz y una goma de borrar.",
+       "lv": "Ana ka një stilolaps, një laps dhe një gomë."
+      },
+      {
+       "id": "d.24",
+       "es": "Ana escribe y pregunta: «Pedro, ¿tú también escribes?».",
+       "lv": "Ana shkruan dhe pyet: “Pedro, a shkruan edhe ti?”"
+      },
+      {
+       "id": "d.25",
+       "es": "Pedro responde: «No puedo escribir. No tengo cuaderno, ni lápiz, ni goma de borrar».",
+       "lv": "Pedro përgjigjet: “Unë nuk mund të shkruaj. Unë nuk kam as fletore, as laps, as gomë.”"
+      },
+      {
+       "id": "d.26",
+       "es": "Ana dice: «Toma este cuaderno y este lápiz. Trabajamos juntos».",
+       "lv": "Ana thotë: “Merre këtë fletore dhe këtë laps. Ne do të punojmë bashkë.”"
+      },
+      {
+       "id": "d.27",
+       "es": "Ana y Pedro trabajan juntos a menudo.",
+       "lv": "Ana dhe Pedro punojnë shpesh bashkë."
+      },
+      {
+       "id": "d.28",
+       "es": "Son amigos.",
+       "lv": "Ata janë miq."
+      },
+      {
+       "id": "d.29",
+       "es": "¿Qué tienes? Tengo un armario, una mesa y dos sillas.",
+       "lv": "Çfarë ke ti? Unë kam një dollap, një tryezë dhe dy karrige."
+      },
+      {
+       "id": "d.30",
+       "es": "¿Qué tenéis? Tenemos una lámpara de mesa, un estante para libros y un mapa.",
+       "lv": "Çfarë keni ju? Ne kemi një llambë tavoline, një raft librash dhe një hartë."
+      },
+      {
+       "id": "d.31",
+       "es": "¿Quién es feliz?",
+       "lv": "Kush është i lumtur?"
+      },
+      {
+       "id": "d.32",
+       "es": "Soy feliz porque tengo un padre y una madre.",
+       "lv": "Unë jam i lumtur, sepse kam një baba dhe një nënë."
+      },
+      {
+       "id": "d.33",
+       "es": "Somos felices porque tenemos hermanos y hermanas.",
+       "lv": "Ne jemi të lumtur, sepse kemi vëllezër dhe motra."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Fjalët",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "yo tengo",
+       "lv": "unë kam",
+       "ipa": "jo TENgo"
+      },
+      {
+       "id": "v.2",
+       "es": "tú tienes",
+       "lv": "ti ke",
+       "ipa": "tu TJEnes"
+      },
+      {
+       "id": "v.3",
+       "es": "él tiene",
+       "lv": "ai ka",
+       "ipa": "el TJEne"
+      },
+      {
+       "id": "v.4",
+       "es": "nosotros tenemos",
+       "lv": "ne kemi",
+       "ipa": "noSOtros teNEmos"
+      },
+      {
+       "id": "v.5",
+       "es": "vosotros tenéis",
+       "lv": "ju keni",
+       "ipa": "boSOtros teNEIS"
+      },
+      {
+       "id": "v.6",
+       "es": "ellos tienen",
+       "lv": "ata kanë",
+       "ipa": "Ejos TJEnen"
+      },
+      {
+       "id": "v.7",
+       "es": "el hermano",
+       "lv": "vëlla",
+       "ipa": "el erMAno"
+      },
+      {
+       "id": "v.8",
+       "es": "los hermanos",
+       "lv": "vëllezërit",
+       "ipa": "los erMAnos"
+      },
+      {
+       "id": "v.9",
+       "es": "la habitación",
+       "lv": "dhomë",
+       "ipa": "la abitaTHJON"
+      },
+      {
+       "id": "v.10",
+       "es": "no es",
+       "lv": "nuk është",
+       "ipa": "no es"
+      },
+      {
+       "id": "v.11",
+       "es": "grande",
+       "lv": "i madh",
+       "ipa": "GRANde"
+      },
+      {
+       "id": "v.12",
+       "es": "luminoso",
+       "lv": "i ndritshëm",
+       "ipa": "lumiNOso"
+      },
+      {
+       "id": "v.13",
+       "es": "cálido",
+       "lv": "i ngrohtë",
+       "ipa": "KAlido"
+      },
+      {
+       "id": "v.14",
+       "es": "ancho",
+       "lv": "i gjerë",
+       "ipa": "ANço"
+      },
+      {
+       "id": "v.15",
+       "es": "el escritorio",
+       "lv": "tavolinë shkrimi",
+       "ipa": "el eskriTORjo"
+      },
+      {
+       "id": "v.16",
+       "es": "allí",
+       "lv": "atje",
+       "ipa": "aJI"
+      },
+      {
+       "id": "v.17",
+       "es": "ningún, ninguna",
+       "lv": "asnjë",
+       "ipa": "ninGUN, ninGUna"
+      },
+      {
+       "id": "v.18",
+       "es": "juntos",
+       "lv": "bashkë",
+       "ipa": "HUNtos"
+      },
+      {
+       "id": "v.19",
+       "es": "a menudo",
+       "lv": "shpesh",
+       "ipa": "a meNUdo"
+      },
+      {
+       "id": "v.20",
+       "es": "el amigo",
+       "lv": "mik",
+       "ipa": "el aMIgo"
+      },
+      {
+       "id": "v.21",
+       "es": "los amigos",
+       "lv": "miqtë",
+       "ipa": "los aMIgos"
+      },
+      {
+       "id": "v.22",
+       "es": "el armario",
+       "lv": "dollap",
+       "ipa": "el arMArjo"
+      },
+      {
+       "id": "v.23",
+       "es": "la silla",
+       "lv": "karrige",
+       "ipa": "la SIja"
+      },
+      {
+       "id": "v.24",
+       "es": "las sillas",
+       "lv": "karriget",
+       "ipa": "las SIjas"
+      },
+      {
+       "id": "v.25",
+       "es": "la lámpara de mesa",
+       "lv": "llambë tavoline",
+       "ipa": "la LAMpara de MEsa"
+      },
+      {
+       "id": "v.26",
+       "es": "el estante para libros",
+       "lv": "raft librash",
+       "ipa": "el esTANte PAra LIbros"
+      },
+      {
+       "id": "v.27",
+       "es": "el mapa",
+       "lv": "hartë",
+       "ipa": "el MApa"
+      },
+      {
+       "id": "v.28",
+       "es": "la goma de borrar",
+       "lv": "gomë",
+       "ipa": "la GOma de boRRAR"
+      },
+      {
+       "id": "v.29",
+       "es": "feliz",
+       "lv": "i lumtur",
+       "ipa": "feLITH"
+      },
+      {
+       "id": "v.30",
+       "es": "porque",
+       "lv": "sepse",
+       "ipa": "PORke"
+      },
+      {
+       "id": "v.31",
+       "es": "la hermana",
+       "lv": "motër",
+       "ipa": "la erMAna"
+      },
+      {
+       "id": "v.32",
+       "es": "las hermanas",
+       "lv": "motrat",
+       "ipa": "las erMAnas"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Shqiptimi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Shkronja h nuk shqiptohet as në fillim të fjalës: *hermano* (erMAno), *habitación* (abitaTHJON)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Shkronja z në fund të fjalës në Spanjë shqiptohet si th: *feliz* (feLITH)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Diftongjet ue dhe ie shqiptohen në një rrokje: *tienes* (TJEnes), *juntos* (HUNtos) — j si h."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "*tener* — zotërimi",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "Me *tener* në spanjisht shprehet zotërimi, njësoj si me foljen “kam” në shqip: unë kam, ti ke, ai ka etj."
+      },
+      {
+       "id": "g1.1",
+       "es": "yo tengo",
+       "lv": "unë kam"
+      },
+      {
+       "id": "g1.2",
+       "es": "tú tienes",
+       "lv": "ti ke"
+      },
+      {
+       "id": "g1.3",
+       "es": "él / ella tiene",
+       "lv": "ai / ajo ka"
+      },
+      {
+       "id": "g1.4",
+       "es": "nosotros tenemos",
+       "lv": "ne kemi"
+      },
+      {
+       "id": "g1.5",
+       "es": "vosotros tenéis",
+       "lv": "ju keni"
+      },
+      {
+       "id": "g1.6",
+       "es": "ellos / ellas tienen",
+       "lv": "ata / ato kanë"
+      }
+     ],
+     "id": "g-tener"
+    },
+    {
+     "title": "Zotëruesi është kryefjala",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Ashtu si në shqip, ai që ka diçka është kryefjala e fjalisë (unë, babai), kurse sendi është kundrinori."
+      },
+      {
+       "id": "g2.2",
+       "es": "Tengo una mesa.",
+       "lv": "Unë kam një tryezë."
+      },
+      {
+       "id": "g2.3",
+       "es": "El padre tiene un libro.",
+       "lv": "Babai ka një libër."
+      },
+      {
+       "id": "g2.4",
+       "es": "Tienen un lápiz.",
+       "lv": "Ata kanë një laps."
+      },
+      {
+       "id": "g2.5",
+       "lv": "Kështu është edhe në anglisht: *I have a book*."
+      }
+     ]
+    },
+    {
+     "title": "*tener* — urdhërorja",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "¡ten paciencia!",
+       "lv": "ki durim! (ti)"
+      },
+      {
+       "id": "g3.2",
+       "es": "¡tened paciencia!",
+       "lv": "kini durim! (ju)"
+      },
+      {
+       "id": "g3.3",
+       "es": "Señora García, ¡tenga paciencia!",
+       "lv": "Zonja Garsia, kini durim!"
+      }
+     ],
+     "id": "g-ten"
+    },
+    {
+     "title": "Mohimi me *ningún*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Në spanjisht, ashtu si në shqip (“nuk kam asnjë…”), mohimi mund të jetë i dyfishtë: *no* para foljes dhe *ningún* ose *ninguna* para emrit."
+      },
+      {
+       "id": "g4.2",
+       "es": "No tengo ningún hermano.",
+       "lv": "Unë nuk kam asnjë vëlla."
+      },
+      {
+       "id": "g4.3",
+       "es": "No tengo ninguna hermana.",
+       "lv": "Unë nuk kam asnjë motër."
+      },
+      {
+       "id": "g4.4",
+       "lv": "Shpesh *ningún* nuk thuhet: *No tengo hermanos.* — Unë nuk kam vëllezër. Disa fjalë të mohuara lidhen me *ni*: *No tengo cuaderno, ni lápiz.*"
+      }
+     ]
+    },
+    {
+     "title": "Rendi i fjalëve me *porque*",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "*porque* do të thotë “sepse”. Pas saj rendi i fjalëve nuk ndryshon."
+      },
+      {
+       "id": "g5.2",
+       "es": "Soy feliz porque tengo hermanos.",
+       "lv": "Unë jam i lumtur, sepse kam vëllezër."
+      },
+      {
+       "id": "g5.3",
+       "es": "Somos felices porque tenemos hermanas.",
+       "lv": "Ne jemi të lumtur, sepse kemi motra."
+      }
+     ]
+    },
+    {
+     "title": "Emrat e përbërë",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Në vend të emrave të përbërë të gjermanishtes, në spanjisht zakonisht kemi emër + *de* (ose *para*) + emër. Gjininë e përcakton emri i parë."
+      },
+      {
+       "id": "g6.2",
+       "es": "la lámpara + la mesa = la lámpara de mesa",
+       "lv": "llambë tavoline"
+      },
+      {
+       "id": "g6.3",
+       "es": "la goma + borrar = la goma de borrar",
+       "lv": "gomë"
+      },
+      {
+       "id": "g6.4",
+       "es": "el estante + los libros = el estante para libros",
+       "lv": "raft librash"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Përkthe",
+   "intro": "Thuaje spanjisht. Përgjigjja shihet pastaj në kartelë.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Çfarë ke ti?",
+       "es": "¿Qué tienes?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Unë kam libra.",
+       "es": "Tengo libros."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Si janë librat?",
+       "es": "¿Cómo son los libros?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Librat janë të trashë.",
+       "es": "Los libros son gruesos."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Zonja Garsia, a keni Ju fletore?",
+       "es": "Señora García, ¿tiene usted cuadernos?",
+       "also": [
+        "Señora García, ¿tiene cuadernos?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Unë nuk kam asnjë fletore.",
+       "es": "No tengo ningún cuaderno.",
+       "also": [
+        "No tengo cuadernos."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Pedro nuk ka asnjë laps dhe asnjë gomë.",
+       "es": "Pedro no tiene ningún lápiz ni ninguna goma de borrar.",
+       "also": [
+        "Pedro no tiene lápiz ni goma de borrar."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Si është dhoma?",
+       "es": "¿Cómo es la habitación?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Dhoma është e madhe, e ndritshme dhe e ngrohtë.",
+       "es": "La habitación es grande, luminosa y cálida."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "A ke ti një tavolinë shkrimi?",
+       "es": "¿Tienes un escritorio?",
+       "also": [
+        "¿Tienes escritorio?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Po, unë kam një tavolinë shkrimi dhe një llambë tavoline.",
+       "es": "Sí, tengo un escritorio y una lámpara de mesa."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Çfarë ka mësuesi?",
+       "es": "¿Qué tiene el profesor?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Mësuesi ka shumë libra dhe një raft librash.",
+       "es": "El profesor tiene muchos libros y un estante para libros."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Kush është i lumtur?",
+       "es": "¿Quién es feliz?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Fëmija është i lumtur, sepse ka një baba dhe një nënë.",
+       "es": "El niño es feliz porque tiene un padre y una madre."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Çfarë bën Ana?",
+       "es": "¿Qué hace Ana?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Ajo shkruan.",
+       "es": "Escribe.",
+       "also": [
+        "Ella escribe."
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "A shkruan edhe Pedro?",
+       "es": "¿Pedro también escribe?",
+       "also": [
+        "¿Escribe también Pedro?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Jo, Pedro nuk shkruan, ai vizaton.",
+       "es": "No, Pedro no escribe, dibuja."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "A qëndrojnë ata në këmbë?",
+       "es": "¿Están de pie?",
+       "also": [
+        "¿Ellos están de pie?"
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Jo, ata ulen dhe mësojnë.",
+       "es": "No, se sientan y estudian."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

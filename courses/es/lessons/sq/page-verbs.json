@@ -1,0 +1,516 @@
+{
+ "id": "pageVerbs",
+ "title": "Bazat e foljeve",
+ "subtitle": "-ar, -er, -ir; foljet e mësimeve 1 dhe 2",
+ "intro": "Foljet e mësimeve 1 dhe 2 dhe trajtat e tyre në kohën e tashme.",
+ "sections": [
+  {
+   "key": "grupas",
+   "title": "Tri grupe",
+   "groups": [
+    {
+     "title": "Mbaresat",
+     "items": [
+      {
+       "id": "r.0",
+       "lv": "Trajta bazë e foljes spanjolle mbaron me -ar, -er ose -ir. Në kohën e tashme mbaresa ndryshon sipas asaj se kush e bën veprimin."
+      },
+      {
+       "id": "r.1",
+       "es": "cant- + -o, -as, -a, -amos, -áis, -an",
+       "lv": "cantar — këndoj",
+       "rule": "-ar"
+      },
+      {
+       "id": "r.2",
+       "es": "respond- + -o, -es, -e, -emos, -éis, -en",
+       "lv": "responder — përgjigjem",
+       "rule": "-er"
+      },
+      {
+       "id": "r.3",
+       "es": "viv- + -o, -es, -e, -imos, -ís, -en",
+       "lv": "vivir — jetoj",
+       "rule": "-ir"
+      },
+      {
+       "id": "r.4",
+       "lv": "Disa folje që përdoren shpesh kanë trajta të parregullta: *venir*, *ir*, *estar*, *hacer*, *jugar*. Ato duhen mësuar përmendsh."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l1",
+   "title": "Foljet e mësimit 1",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v1.1",
+       "es": "venir",
+       "lv": "vij"
+      },
+      {
+       "id": "v1.2",
+       "es": "ir",
+       "lv": "shkoj"
+      },
+      {
+       "id": "v1.3",
+       "es": "estar de pie",
+       "lv": "qëndroj në këmbë"
+      },
+      {
+       "id": "v1.4",
+       "es": "cantar",
+       "lv": "këndoj"
+      }
+     ]
+    },
+    {
+     "title": "*venir*",
+     "items": [
+      {
+       "id": "venir.1",
+       "es": "yo vengo",
+       "lv": "unë vij"
+      },
+      {
+       "id": "venir.2",
+       "es": "tú vienes",
+       "lv": "ti vjen"
+      },
+      {
+       "id": "venir.3",
+       "es": "él / ella viene",
+       "lv": "ai / ajo vjen"
+      },
+      {
+       "id": "venir.4",
+       "es": "nosotros venimos",
+       "lv": "ne vijmë"
+      },
+      {
+       "id": "venir.5",
+       "es": "vosotros venís",
+       "lv": "ju vini"
+      },
+      {
+       "id": "venir.6",
+       "es": "ellos / ellas vienen",
+       "lv": "ata / ato vijnë"
+      }
+     ],
+     "id": "g-venir"
+    },
+    {
+     "title": "*ir*",
+     "items": [
+      {
+       "id": "ir.1",
+       "es": "yo voy",
+       "lv": "unë shkoj"
+      },
+      {
+       "id": "ir.2",
+       "es": "tú vas",
+       "lv": "ti shkon"
+      },
+      {
+       "id": "ir.3",
+       "es": "él / ella va",
+       "lv": "ai / ajo shkon"
+      },
+      {
+       "id": "ir.4",
+       "es": "nosotros vamos",
+       "lv": "ne shkojmë"
+      },
+      {
+       "id": "ir.5",
+       "es": "vosotros vais",
+       "lv": "ju shkoni"
+      },
+      {
+       "id": "ir.6",
+       "es": "ellos / ellas van",
+       "lv": "ata / ato shkojnë"
+      }
+     ],
+     "id": "g-ir"
+    },
+    {
+     "title": "*estar de pie*",
+     "items": [
+      {
+       "id": "estar.1",
+       "es": "yo estoy de pie",
+       "lv": "unë qëndroj në këmbë"
+      },
+      {
+       "id": "estar.2",
+       "es": "tú estás de pie",
+       "lv": "ti qëndron në këmbë"
+      },
+      {
+       "id": "estar.3",
+       "es": "él / ella está de pie",
+       "lv": "ai / ajo qëndron në këmbë"
+      },
+      {
+       "id": "estar.4",
+       "es": "nosotros estamos de pie",
+       "lv": "ne qëndrojmë në këmbë"
+      },
+      {
+       "id": "estar.5",
+       "es": "vosotros estáis de pie",
+       "lv": "ju qëndroni në këmbë"
+      },
+      {
+       "id": "estar.6",
+       "es": "ellos / ellas están de pie",
+       "lv": "ata / ato qëndrojnë në këmbë"
+      }
+     ],
+     "id": "g-estar"
+    },
+    {
+     "title": "*cantar*",
+     "items": [
+      {
+       "id": "cantar.1",
+       "es": "yo canto",
+       "lv": "unë këndoj"
+      },
+      {
+       "id": "cantar.2",
+       "es": "tú cantas",
+       "lv": "ti këndon"
+      },
+      {
+       "id": "cantar.3",
+       "es": "él / ella canta",
+       "lv": "ai / ajo këndon"
+      },
+      {
+       "id": "cantar.4",
+       "es": "nosotros cantamos",
+       "lv": "ne këndojmë"
+      },
+      {
+       "id": "cantar.5",
+       "es": "vosotros cantáis",
+       "lv": "ju këndoni"
+      },
+      {
+       "id": "cantar.6",
+       "es": "ellos / ellas cantan",
+       "lv": "ata / ato këndojnë"
+      }
+     ],
+     "id": "g-cantar"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Foljet e mësimit 2",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v2.1",
+       "es": "jugar",
+       "lv": "luaj"
+      },
+      {
+       "id": "v2.2",
+       "es": "trabajar",
+       "lv": "punoj"
+      },
+      {
+       "id": "v2.3",
+       "es": "preguntar",
+       "lv": "pyes"
+      },
+      {
+       "id": "v2.4",
+       "es": "responder",
+       "lv": "përgjigjem"
+      },
+      {
+       "id": "v2.5",
+       "es": "hacer cuentas",
+       "lv": "llogaris"
+      },
+      {
+       "id": "v2.6",
+       "es": "dibujar",
+       "lv": "vizatoj"
+      },
+      {
+       "id": "v2.7",
+       "es": "hacer",
+       "lv": "bëj"
+      }
+     ]
+    },
+    {
+     "title": "*jugar*",
+     "items": [
+      {
+       "id": "jugar.1",
+       "es": "yo juego",
+       "lv": "unë luaj"
+      },
+      {
+       "id": "jugar.2",
+       "es": "tú juegas",
+       "lv": "ti luan"
+      },
+      {
+       "id": "jugar.3",
+       "es": "él / ella juega",
+       "lv": "ai / ajo luan"
+      },
+      {
+       "id": "jugar.4",
+       "es": "nosotros jugamos",
+       "lv": "ne luajmë"
+      },
+      {
+       "id": "jugar.5",
+       "es": "vosotros jugáis",
+       "lv": "ju luani"
+      },
+      {
+       "id": "jugar.6",
+       "es": "ellos / ellas juegan",
+       "lv": "ata / ato luajnë"
+      }
+     ],
+     "id": "g-jugar"
+    },
+    {
+     "title": "*trabajar*",
+     "items": [
+      {
+       "id": "trabajar.1",
+       "es": "yo trabajo",
+       "lv": "unë punoj"
+      },
+      {
+       "id": "trabajar.2",
+       "es": "tú trabajas",
+       "lv": "ti punon"
+      },
+      {
+       "id": "trabajar.3",
+       "es": "él / ella trabaja",
+       "lv": "ai / ajo punon"
+      },
+      {
+       "id": "trabajar.4",
+       "es": "nosotros trabajamos",
+       "lv": "ne punojmë"
+      },
+      {
+       "id": "trabajar.5",
+       "es": "vosotros trabajáis",
+       "lv": "ju punoni"
+      },
+      {
+       "id": "trabajar.6",
+       "es": "ellos / ellas trabajan",
+       "lv": "ata / ato punojnë"
+      }
+     ],
+     "id": "g-trabajar"
+    },
+    {
+     "title": "*preguntar*",
+     "items": [
+      {
+       "id": "preguntar.1",
+       "es": "yo pregunto",
+       "lv": "unë pyes"
+      },
+      {
+       "id": "preguntar.2",
+       "es": "tú preguntas",
+       "lv": "ti pyet"
+      },
+      {
+       "id": "preguntar.3",
+       "es": "él / ella pregunta",
+       "lv": "ai / ajo pyet"
+      },
+      {
+       "id": "preguntar.4",
+       "es": "nosotros preguntamos",
+       "lv": "ne pyesim"
+      },
+      {
+       "id": "preguntar.5",
+       "es": "vosotros preguntáis",
+       "lv": "ju pyetni"
+      },
+      {
+       "id": "preguntar.6",
+       "es": "ellos / ellas preguntan",
+       "lv": "ata / ato pyesin"
+      }
+     ],
+     "id": "g-preguntar"
+    },
+    {
+     "title": "*responder*",
+     "items": [
+      {
+       "id": "responder.1",
+       "es": "yo respondo",
+       "lv": "unë përgjigjem"
+      },
+      {
+       "id": "responder.2",
+       "es": "tú respondes",
+       "lv": "ti përgjigjesh"
+      },
+      {
+       "id": "responder.3",
+       "es": "él / ella responde",
+       "lv": "ai / ajo përgjigjet"
+      },
+      {
+       "id": "responder.4",
+       "es": "nosotros respondemos",
+       "lv": "ne përgjigjemi"
+      },
+      {
+       "id": "responder.5",
+       "es": "vosotros respondéis",
+       "lv": "ju përgjigjeni"
+      },
+      {
+       "id": "responder.6",
+       "es": "ellos / ellas responden",
+       "lv": "ata / ato përgjigjen"
+      }
+     ],
+     "id": "g-responder"
+    },
+    {
+     "title": "*hacer cuentas*",
+     "items": [
+      {
+       "id": "cuentas.1",
+       "es": "yo hago cuentas",
+       "lv": "unë llogaris"
+      },
+      {
+       "id": "cuentas.2",
+       "es": "tú haces cuentas",
+       "lv": "ti llogarit"
+      },
+      {
+       "id": "cuentas.3",
+       "es": "él / ella hace cuentas",
+       "lv": "ai / ajo llogarit"
+      },
+      {
+       "id": "cuentas.4",
+       "es": "nosotros hacemos cuentas",
+       "lv": "ne llogaritim"
+      },
+      {
+       "id": "cuentas.5",
+       "es": "vosotros hacéis cuentas",
+       "lv": "ju llogaritni"
+      },
+      {
+       "id": "cuentas.6",
+       "es": "ellos / ellas hacen cuentas",
+       "lv": "ata / ato llogaritin"
+      }
+     ],
+     "id": "g-cuentas"
+    },
+    {
+     "title": "*dibujar*",
+     "items": [
+      {
+       "id": "dibujar.1",
+       "es": "yo dibujo",
+       "lv": "unë vizatoj"
+      },
+      {
+       "id": "dibujar.2",
+       "es": "tú dibujas",
+       "lv": "ti vizaton"
+      },
+      {
+       "id": "dibujar.3",
+       "es": "él / ella dibuja",
+       "lv": "ai / ajo vizaton"
+      },
+      {
+       "id": "dibujar.4",
+       "es": "nosotros dibujamos",
+       "lv": "ne vizatojmë"
+      },
+      {
+       "id": "dibujar.5",
+       "es": "vosotros dibujáis",
+       "lv": "ju vizatoni"
+      },
+      {
+       "id": "dibujar.6",
+       "es": "ellos / ellas dibujan",
+       "lv": "ata / ato vizatojnë"
+      }
+     ],
+     "id": "g-dibujar"
+    },
+    {
+     "title": "*hacer*",
+     "items": [
+      {
+       "id": "hacer.1",
+       "es": "yo hago",
+       "lv": "unë bëj"
+      },
+      {
+       "id": "hacer.2",
+       "es": "tú haces",
+       "lv": "ti bën"
+      },
+      {
+       "id": "hacer.3",
+       "es": "él / ella hace",
+       "lv": "ai / ajo bën"
+      },
+      {
+       "id": "hacer.4",
+       "es": "nosotros hacemos",
+       "lv": "ne bëjmë"
+      },
+      {
+       "id": "hacer.5",
+       "es": "vosotros hacéis",
+       "lv": "ju bëni"
+      },
+      {
+       "id": "hacer.6",
+       "es": "ellos / ellas hacen",
+       "lv": "ata / ato bëjnë"
+      }
+     ],
+     "id": "g-hacer"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,561 @@
+{
+ "id": "lesson1",
+ "title": "Mësimi 1",
+ "subtitle": "Foljet në kohën e tashme, fjalët, gramatika dhe përkthimi",
+ "intro": "Mësimi i parë: foljet në kohën e tashme, fjalët, shqiptimi, gramatika dhe përkthimi.",
+ "sections": [
+  {
+   "key": "verbi",
+   "title": "Foljet në kohën e tashme",
+   "intro": "Foljet dhe zgjedhimi i tyre në kohën e tashme.",
+   "groups": [
+    {
+     "title": "*venir* — vij",
+     "items": [
+      {
+       "id": "k1.1",
+       "es": "yo vengo",
+       "lv": "unë vij"
+      },
+      {
+       "id": "k1.2",
+       "es": "tú vienes",
+       "lv": "ti vjen"
+      },
+      {
+       "id": "k1.3",
+       "es": "él / ella viene",
+       "lv": "ai / ajo vjen"
+      },
+      {
+       "id": "k1.4",
+       "es": "nosotros venimos",
+       "lv": "ne vijmë"
+      },
+      {
+       "id": "k1.5",
+       "es": "vosotros venís",
+       "lv": "ju vini"
+      },
+      {
+       "id": "k1.6",
+       "es": "ellos / ellas vienen",
+       "lv": "ata / ato vijnë"
+      }
+     ]
+    },
+    {
+     "title": "*ir* — shkoj",
+     "items": [
+      {
+       "id": "k2.1",
+       "es": "yo voy",
+       "lv": "unë shkoj"
+      },
+      {
+       "id": "k2.2",
+       "es": "tú vas",
+       "lv": "ti shkon"
+      },
+      {
+       "id": "k2.3",
+       "es": "él / ella va",
+       "lv": "ai / ajo shkon"
+      },
+      {
+       "id": "k2.4",
+       "es": "nosotros vamos",
+       "lv": "ne shkojmë"
+      },
+      {
+       "id": "k2.5",
+       "es": "vosotros vais",
+       "lv": "ju shkoni"
+      },
+      {
+       "id": "k2.6",
+       "es": "ellos / ellas van",
+       "lv": "ata / ato shkojnë"
+      }
+     ]
+    },
+    {
+     "id": "g-stav",
+     "title": "*estar de pie* — qëndroj në këmbë",
+     "items": [
+      {
+       "id": "k3.1",
+       "es": "yo estoy de pie",
+       "lv": "unë qëndroj në këmbë"
+      },
+      {
+       "id": "k3.2",
+       "es": "tú estás de pie",
+       "lv": "ti qëndron në këmbë"
+      },
+      {
+       "id": "k3.3",
+       "es": "él / ella está de pie",
+       "lv": "ai / ajo qëndron në këmbë"
+      },
+      {
+       "id": "k3.4",
+       "es": "nosotros estamos de pie",
+       "lv": "ne qëndrojmë në këmbë"
+      },
+      {
+       "id": "k3.5",
+       "es": "vosotros estáis de pie",
+       "lv": "ju qëndroni në këmbë"
+      },
+      {
+       "id": "k3.6",
+       "es": "ellos / ellas están de pie",
+       "lv": "ata / ato qëndrojnë në këmbë"
+      }
+     ]
+    },
+    {
+     "title": "*cantar* — këndoj",
+     "items": [
+      {
+       "id": "k4.1",
+       "es": "yo canto",
+       "lv": "unë këndoj"
+      },
+      {
+       "id": "k4.2",
+       "es": "tú cantas",
+       "lv": "ti këndon"
+      },
+      {
+       "id": "k4.3",
+       "es": "él / ella canta",
+       "lv": "ai / ajo këndon"
+      },
+      {
+       "id": "k4.4",
+       "es": "nosotros cantamos",
+       "lv": "ne këndojmë"
+      },
+      {
+       "id": "k4.5",
+       "es": "vosotros cantáis",
+       "lv": "ju këndoni"
+      },
+      {
+       "id": "k4.6",
+       "es": "ellos / ellas cantan",
+       "lv": "ata / ato këndojnë"
+      }
+     ]
+    },
+    {
+     "title": "Shembuj",
+     "items": [
+      {
+       "id": "p.1",
+       "es": "¿Estás de pie? Sí, estoy de pie.",
+       "lv": "A qëndron ti në këmbë? Po, unë qëndroj në këmbë."
+      },
+      {
+       "id": "p.2",
+       "es": "¿Está Alberto de pie? Sí, está de pie.",
+       "lv": "A qëndron Alberto në këmbë? Po, ai qëndron në këmbë."
+      },
+      {
+       "id": "p.3",
+       "es": "¿Está Marta de pie? Sí, está de pie.",
+       "lv": "A qëndron Marta në këmbë? Po, ajo qëndron në këmbë."
+      },
+      {
+       "id": "p.4",
+       "es": "¿Quién viene y canta? Alberto y Marta vienen y cantan.",
+       "lv": "Kush vjen dhe këndon? Alberto dhe Marta vijnë dhe këndojnë."
+      },
+      {
+       "id": "p.5",
+       "es": "¿Vais vosotros? Sí, vamos.",
+       "lv": "A shkoni ju? Po, ne shkojmë."
+      },
+      {
+       "id": "p.6",
+       "es": "¿Quién está de pie y canta? Alberto y Marta están de pie y cantan.",
+       "lv": "Kush qëndron në këmbë dhe këndon? Alberto dhe Marta qëndrojnë në këmbë dhe këndojnë."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Fjalët",
+   "intro": "Shqiptimi i përafërt i fjalëve jepet në kllapa me shkronjat e shqipes. Me shkronja të mëdha shkruhet rrokja e theksuar. Kjo vlen edhe për mësimet e tjera.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "nosotros",
+       "ipa": "noSOtros",
+       "lv": "ne"
+      },
+      {
+       "id": "v.2",
+       "lv": "Zanoret spanjolle janë gjithmonë të shkurtra dhe të qarta. Shkronja o te *nosotros* tingëllon si te fjala “foto”."
+      },
+      {
+       "id": "v.3",
+       "es": "venir",
+       "ipa": "beNIR",
+       "lv": "vij"
+      },
+      {
+       "id": "v.4",
+       "es": "ir",
+       "ipa": "ir",
+       "lv": "shkoj"
+      },
+      {
+       "id": "v.5",
+       "es": "estar de pie",
+       "ipa": "esTAR de PJE",
+       "lv": "qëndroj në këmbë"
+      },
+      {
+       "id": "v.6",
+       "es": "cantar",
+       "ipa": "kanTAR",
+       "lv": "këndoj"
+      },
+      {
+       "id": "v.7",
+       "es": "tú vienes",
+       "ipa": "tu BJEnes",
+       "lv": "ti vjen"
+      },
+      {
+       "id": "v.8",
+       "es": "él viene",
+       "ipa": "el BJEne",
+       "lv": "ai vjen"
+      },
+      {
+       "id": "v.9",
+       "es": "ella viene",
+       "ipa": "Eja BJEne",
+       "lv": "ajo vjen"
+      },
+      {
+       "id": "v.10",
+       "es": "¿quién?",
+       "ipa": "kjen",
+       "lv": "kush?"
+      },
+      {
+       "id": "v.11",
+       "es": "sí",
+       "ipa": "si",
+       "lv": "po"
+      },
+      {
+       "id": "v.12",
+       "es": "y",
+       "ipa": "i",
+       "lv": "dhe"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Shqiptimi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Shqiptimi i saktë i fjalëve, i shënuar me shkronjat e shqipes, jepet në mësime."
+      },
+      {
+       "id": "i.2",
+       "lv": "Shkronja v shqiptohet njësoj si b: *venir* (beNIR), *vienes* (BJEnes)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Shkronjat ll tingëllojnë pothuajse si j e shqipes: *ella* (Eja)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Shkronjat qu shqiptohen si k: *quién* (kjen)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "Paskajorja",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Trajta bazë e foljes. Në spanjisht ajo mbaron me -ar, -er ose -ir. Në shqip si trajtë bazë e fjalorit përdoret veta e parë njëjës: vij, këndoj."
+      },
+      {
+       "id": "g1.2",
+       "es": "venir, ir, estar, cantar",
+       "lv": "vij, shkoj, jam, këndoj"
+      }
+     ]
+    },
+    {
+     "title": "Mbaresat e kohës së tashme",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Hiqe -ar nga trajta bazë e foljes dhe shto mbaresën. Shembull: *cantar* → *cant* + mbaresa."
+      },
+      {
+       "id": "g2.2",
+       "es": "cant + o = canto",
+       "lv": "unë këndoj"
+      },
+      {
+       "id": "g2.3",
+       "es": "cant + as = cantas",
+       "lv": "ti këndon"
+      },
+      {
+       "id": "g2.4",
+       "es": "cant + a = canta",
+       "lv": "ai / ajo këndon"
+      },
+      {
+       "id": "g2.5",
+       "es": "yo → -o",
+       "lv": ""
+      },
+      {
+       "id": "g2.6",
+       "es": "tú → -as",
+       "lv": ""
+      },
+      {
+       "id": "g2.7",
+       "es": "él / ella → -a",
+       "lv": ""
+      },
+      {
+       "id": "g2.8",
+       "es": "nosotros → -amos",
+       "lv": ""
+      },
+      {
+       "id": "g2.9",
+       "es": "vosotros → -áis",
+       "lv": ""
+      },
+      {
+       "id": "g2.10",
+       "es": "ellos / ellas → -an",
+       "lv": ""
+      },
+      {
+       "id": "g2.11",
+       "lv": "*venir*, *ir* dhe *estar* janë folje të parregullta. Mësoji trajtat e tyre nga tabelat në fillim të mësimit."
+      }
+     ]
+    },
+    {
+     "title": "Shembuj",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "yo canto",
+       "lv": "unë këndoj"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú cantas",
+       "lv": "ti këndon"
+      },
+      {
+       "id": "g3.3",
+       "es": "él canta",
+       "lv": "ai këndon"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros cantamos",
+       "lv": "ne këndojmë"
+      }
+     ]
+    },
+    {
+     "title": "Fjalitë pyetëse",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Në fjalinë pyetëse spanjolle folja shpesh vihet në vend të parë. Pyetjen e tregojnë edhe intonacioni dhe shenjat: ¿ në fillim të pyetjes dhe ? në fund."
+      },
+      {
+       "id": "g4.2",
+       "es": "Tú vienes. ¿Vienes tú?",
+       "lv": "Ti vjen. A vjen ti?"
+      },
+      {
+       "id": "g4.3",
+       "es": "él canta — ¿canta él?",
+       "lv": "ai këndon — a këndon ai?"
+      }
+     ]
+    },
+    {
+     "title": "Përemrat shpesh nuk thuhen",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Mbaresa e foljes e tregon vetë kush e bën veprimin, prandaj *yo*, *tú*, *nosotros* etj. shpesh lihen jashtë."
+      },
+      {
+       "id": "g5.2",
+       "es": "¿Vienes? Sí, vengo.",
+       "lv": "A vjen ti? Po, unë vij."
+      }
+     ]
+    },
+    {
+     "title": "Dallimi i vetave",
+     "items": [
+      {
+       "id": "g6.1",
+       "es": "él viene",
+       "lv": "ai vjen"
+      },
+      {
+       "id": "g6.2",
+       "es": "ella viene",
+       "lv": "ajo vjen"
+      },
+      {
+       "id": "g6.3",
+       "es": "ellos vienen",
+       "lv": "ata vijnë (edhe burra e gra bashkë)"
+      },
+      {
+       "id": "g6.4",
+       "es": "ellas vienen",
+       "lv": "ato vijnë"
+      },
+      {
+       "id": "g6.5",
+       "lv": "*vosotros* u thuhet disa njerëzve me të cilët flasim: *vosotros venís* — ju vini. Nëse të gjitha janë gra: *vosotras*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Përkthe",
+   "intro": "Thuaje spanjisht. Përgjigjja shihet pastaj në kartelë.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "A vjen ti?",
+       "es": "¿Vienes?",
+       "also": [
+        "¿Vienes tú?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Po, unë vij.",
+       "es": "Sí, vengo.",
+       "also": [
+        "Sí, yo vengo."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kush këndon?",
+       "es": "¿Quién canta?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Marta këndon.",
+       "es": "Marta canta."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "A shkojnë ata?",
+       "es": "¿Van ellos?",
+       "also": [
+        "¿Van?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Po, ata shkojnë.",
+       "es": "Sí, ellos van.",
+       "also": [
+        "Sí, van."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "A qëndron ai në këmbë?",
+       "es": "¿Está él de pie?",
+       "also": [
+        "¿Está de pie?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Po, ai qëndron në këmbë.",
+       "es": "Sí, él está de pie.",
+       "also": [
+        "Sí, está de pie."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Ne shkojmë.",
+       "es": "Nosotros vamos."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "A shkoni ju?",
+       "es": "¿Vais vosotros?",
+       "also": [
+        "¿Vais?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Alberto dhe Marta vijnë dhe shkojnë.",
+       "es": "Alberto y Marta vienen y van."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

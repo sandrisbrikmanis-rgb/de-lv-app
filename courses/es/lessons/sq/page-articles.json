@@ -1,0 +1,470 @@
+{
+ "id": "pageArticles",
+ "title": "Nyjat",
+ "subtitle": "el, la, los, las, un, una",
+ "intro": "Nyja spanjolle nuk përputhet gjithmonë me gjininë e fjalës në shqip. Prandaj emrat mësohen më mirë bashkë me nyjën.",
+ "sections": [
+  {
+   "key": "piemeri",
+   "title": "Shembuj të nyjave",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a1.1",
+       "es": "la mesa",
+       "lv": "tryezë"
+      },
+      {
+       "id": "a1.2",
+       "es": "la puerta",
+       "lv": "derë"
+      },
+      {
+       "id": "a1.3",
+       "es": "el cuchillo",
+       "lv": "thikë"
+      },
+      {
+       "id": "a1.4",
+       "es": "la niña",
+       "lv": "vajzë"
+      }
+     ]
+    },
+    {
+     "title": "Trajtat e nyjave",
+     "items": [
+      {
+       "id": "a2.0",
+       "lv": "Në spanjisht ka vetëm dy gjini: mashkullore dhe femërore."
+      },
+      {
+       "id": "a2.1",
+       "es": "el libro — los libros",
+       "lv": "gjinia mashkullore: libri — librat"
+      },
+      {
+       "id": "a2.2",
+       "es": "la casa — las casas",
+       "lv": "gjinia femërore: shtëpia — shtëpitë"
+      },
+      {
+       "id": "a2.3",
+       "es": "un libro — unos libros",
+       "lv": "(një) libër — disa libra"
+      },
+      {
+       "id": "a2.4",
+       "es": "una casa — unas casas",
+       "lv": "(një) shtëpi — disa shtëpi"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "el",
+   "title": "Shpesh EL",
+   "intro": "EL kanë shpesh personat meshkuj, ditët, muajt, shumica e stinëve dhe fjalët me mbaresa të caktuara.",
+   "groups": [
+    {
+     "title": "Rregullat",
+     "items": [
+      {
+       "id": "b1.1",
+       "rule": "-o",
+       "es": "el libro, el perro",
+       "lv": "shpesh EL, por jo gjithmonë"
+      },
+      {
+       "id": "b1.2",
+       "rule": "-or",
+       "es": "el color, el amor",
+       "lv": ""
+      },
+      {
+       "id": "b1.3",
+       "rule": "-aje",
+       "es": "el viaje, el mensaje",
+       "lv": ""
+      },
+      {
+       "id": "b1.4",
+       "rule": "personat meshkuj",
+       "es": "el hombre, el padre",
+       "lv": ""
+      },
+      {
+       "id": "b1.5",
+       "rule": "profesionet e burrave",
+       "es": "el profesor, el médico",
+       "lv": ""
+      },
+      {
+       "id": "b1.6",
+       "rule": "markat e makinave",
+       "es": "el BMW, el Mercedes",
+       "lv": "sepse *el coche* — makina"
+      },
+      {
+       "id": "b1.7",
+       "rule": "ditët",
+       "es": "el lunes, el martes",
+       "lv": ""
+      },
+      {
+       "id": "b1.8",
+       "rule": "muajt",
+       "es": "(el) agosto, (el) diciembre",
+       "lv": "në fjali zakonisht pa nyjë: *en agosto* — në gusht"
+      },
+      {
+       "id": "b1.9",
+       "rule": "stinët",
+       "es": "el verano, el invierno",
+       "lv": "por *la primavera* — pranvera"
+      },
+      {
+       "id": "b1.10",
+       "rule": "ngjyrat si emra",
+       "es": "el rojo, el azul",
+       "lv": "ngjyra e kuqe, ngjyra blu"
+      }
+     ]
+    },
+    {
+     "title": "Shembuj",
+     "items": [
+      {
+       "id": "b2.1",
+       "es": "el hombre",
+       "lv": "burrë"
+      },
+      {
+       "id": "b2.2",
+       "es": "el padre",
+       "lv": "baba"
+      },
+      {
+       "id": "b2.3",
+       "es": "el lunes",
+       "lv": "e hënë"
+      },
+      {
+       "id": "b2.4",
+       "es": "el verano",
+       "lv": "verë"
+      },
+      {
+       "id": "b2.5",
+       "es": "el profesor",
+       "lv": "mësues"
+      },
+      {
+       "id": "b2.6",
+       "es": "el ordenador",
+       "lv": "kompjuter"
+      },
+      {
+       "id": "b2.7",
+       "es": "el libro",
+       "lv": "libër"
+      },
+      {
+       "id": "b2.8",
+       "es": "el viaje",
+       "lv": "udhëtim"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "la",
+   "title": "Shpesh LA",
+   "intro": "LA kanë shpesh personat femra dhe fjalët me mbaresat -a, -ción, -sión, -dad, -tad, -tud, -umbre.",
+   "groups": [
+    {
+     "title": "Rregullat",
+     "items": [
+      {
+       "id": "c1.1",
+       "rule": "-a",
+       "es": "la casa, la mesa",
+       "lv": "shpesh LA, por jo gjithmonë"
+      },
+      {
+       "id": "c1.2",
+       "rule": "-ción",
+       "es": "la canción, la estación",
+       "lv": ""
+      },
+      {
+       "id": "c1.3",
+       "rule": "-sión",
+       "es": "la televisión",
+       "lv": ""
+      },
+      {
+       "id": "c1.4",
+       "rule": "-dad",
+       "es": "la ciudad, la universidad",
+       "lv": ""
+      },
+      {
+       "id": "c1.5",
+       "rule": "-tad",
+       "es": "la libertad",
+       "lv": ""
+      },
+      {
+       "id": "c1.6",
+       "rule": "-tud",
+       "es": "la juventud",
+       "lv": ""
+      },
+      {
+       "id": "c1.7",
+       "rule": "-umbre",
+       "es": "la costumbre",
+       "lv": ""
+      },
+      {
+       "id": "c1.8",
+       "rule": "personat femra",
+       "es": "la mujer, la madre",
+       "lv": ""
+      },
+      {
+       "id": "c1.9",
+       "rule": "profesionet e grave",
+       "es": "la profesora, la médica",
+       "lv": ""
+      },
+      {
+       "id": "c1.10",
+       "rule": "markat e motoçikletave",
+       "es": "la Harley-Davidson, la Yamaha",
+       "lv": "sepse *la moto* — motoçikleta"
+      },
+      {
+       "id": "c1.11",
+       "rule": "shkronjat",
+       "es": "la a, la be",
+       "lv": "shkronja a, shkronja b"
+      }
+     ]
+    },
+    {
+     "title": "Shembuj",
+     "items": [
+      {
+       "id": "c2.1",
+       "es": "la mujer",
+       "lv": "grua"
+      },
+      {
+       "id": "c2.2",
+       "es": "la madre",
+       "lv": "nënë"
+      },
+      {
+       "id": "c2.3",
+       "es": "la casa",
+       "lv": "shtëpi"
+      },
+      {
+       "id": "c2.4",
+       "es": "la canción",
+       "lv": "këngë"
+      },
+      {
+       "id": "c2.5",
+       "es": "la ciudad",
+       "lv": "qytet"
+      },
+      {
+       "id": "c2.6",
+       "es": "la universidad",
+       "lv": "universitet"
+      },
+      {
+       "id": "c2.7",
+       "es": "la libertad",
+       "lv": "liri"
+      },
+      {
+       "id": "c2.8",
+       "es": "la televisión",
+       "lv": "televizion"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "dsk",
+   "title": "Në shumës LOS dhe LAS",
+   "intro": "Në shumës *el* bëhet *los*, *la* — *las*. Nëse në një grup ka edhe burra, edhe gra, thuhet *los*.",
+   "groups": [
+    {
+     "title": "Rregullat",
+     "items": [
+      {
+       "id": "d1.1",
+       "rule": "zanore + s",
+       "es": "la mesa → las mesas",
+       "lv": "tryeza → tryezat"
+      },
+      {
+       "id": "d1.2",
+       "rule": "bashkëtingëllore + es",
+       "es": "el color → los colores",
+       "lv": "ngjyra → ngjyrat"
+      },
+      {
+       "id": "d1.3",
+       "rule": "z bëhet c",
+       "es": "el lápiz → los lápices",
+       "lv": "lapsi → lapsat"
+      },
+      {
+       "id": "d1.4",
+       "rule": "-ción: shenja e theksit bie",
+       "es": "la canción → las canciones",
+       "lv": "kënga → këngët"
+      },
+      {
+       "id": "d1.5",
+       "rule": "nuk ndryshon",
+       "es": "el lunes → los lunes",
+       "lv": "e hëna → të hënat"
+      }
+     ]
+    },
+    {
+     "title": "Shembuj",
+     "items": [
+      {
+       "id": "d2.1",
+       "es": "los padres",
+       "lv": "prindërit (babai dhe nëna)"
+      },
+      {
+       "id": "d2.2",
+       "es": "los niños",
+       "lv": "fëmijët (edhe djem e vajza bashkë)"
+      },
+      {
+       "id": "d2.3",
+       "es": "las niñas",
+       "lv": "vajzat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "agua",
+   "title": "Pse *el agua*?",
+   "intro": "Fjala *agua* (ujë) është e gjinisë femërore. Nëse një fjalë e tillë fillon me a ose ha të theksuar, në njëjës menjëherë para saj në vend të *la* thuhet *el*, dhe në vend të *una* zakonisht thuhet *un*. Mbiemri mbetet në gjininë femërore.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e1.1",
+       "es": "el agua fría — las aguas",
+       "lv": "uji i ftohtë — ujërat"
+      },
+      {
+       "id": "e1.2",
+       "es": "el águila — un águila — las águilas",
+       "lv": "shqiponja — një shqiponjë — shqiponjat"
+      },
+      {
+       "id": "e1.3",
+       "es": "el hambre",
+       "lv": "uri"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "iznemumi",
+   "title": "Përjashtime të rëndësishme / mësoji bashkë me nyjën",
+   "intro": "Te disa fjalë nyja nuk mund të përcaktohet me siguri nga mbaresa ose nga gjinia në shqip. Ato mësohen më mirë bashkë me nyjën.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "f1.1",
+       "es": "el día",
+       "lv": "ditë"
+      },
+      {
+       "id": "f1.2",
+       "es": "el problema",
+       "lv": "problem"
+      },
+      {
+       "id": "f1.3",
+       "es": "el mapa",
+       "lv": "hartë"
+      },
+      {
+       "id": "f1.4",
+       "es": "el idioma",
+       "lv": "gjuhë"
+      },
+      {
+       "id": "f1.5",
+       "es": "el sofá",
+       "lv": "divan"
+      },
+      {
+       "id": "f1.6",
+       "es": "la mano",
+       "lv": "dorë"
+      },
+      {
+       "id": "f1.7",
+       "es": "la foto",
+       "lv": "fotografi"
+      },
+      {
+       "id": "f1.8",
+       "es": "la flor",
+       "lv": "lule"
+      },
+      {
+       "id": "f1.9",
+       "es": "la noche",
+       "lv": "natë"
+      },
+      {
+       "id": "f1.10",
+       "es": "la leche",
+       "lv": "qumësht"
+      },
+      {
+       "id": "f1.11",
+       "es": "el coche",
+       "lv": "makinë"
+      },
+      {
+       "id": "f1.12",
+       "es": "la sartén",
+       "lv": "tigan"
+      },
+      {
+       "id": "f1.13",
+       "lv": "Mbaresat dhe grupet e fjalëve ndihmojnë për ta gjetur nyjën, por ato nuk janë rregull 100 % i sigurt. Nëse nuk je i sigurt, mësoje fjalën bashkë me nyjën."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

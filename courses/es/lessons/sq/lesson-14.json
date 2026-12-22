@@ -1,0 +1,549 @@
+{
+ "id": "lesson14",
+ "title": "Mësimi 14",
+ "subtitle": "tener que, querer, gustar",
+ "intro": "Mësimi i katërmbëdhjetë: tener que (duhet të), querer (dua) dhe gustar (më pëlqen, më shijon).",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekst / Lexim",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo tengo que estudiar porque quiero avanzar.",
+       "lv": "Unë duhet të mësoj, sepse dua të përparoj."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú tienes que estudiar porque quieres avanzar.",
+       "lv": "Ti duhet të mësosh, sepse do të përparosh."
+      },
+      {
+       "id": "d.3",
+       "es": "Él tiene que estudiar porque quiere avanzar.",
+       "lv": "Ai duhet të mësojë, sepse do të përparojë."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella tiene que estudiar porque quiere avanzar.",
+       "lv": "Ajo duhet të mësojë, sepse do të përparojë."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño tiene que estudiar porque quiere avanzar.",
+       "lv": "Fëmija duhet të mësojë, sepse do të përparojë."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros tenemos que estudiar porque queremos avanzar.",
+       "lv": "Ne duhet të mësojmë, sepse duam të përparojmë."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros tenéis que estudiar porque queréis avanzar.",
+       "lv": "Ju duhet të mësoni, sepse doni të përparoni."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos tienen que estudiar porque quieren avanzar.",
+       "lv": "Ata duhet të mësojnë, sepse duan të përparojnë."
+      },
+      {
+       "id": "d.9",
+       "es": "Yo no quiero comer la sopa porque no me gusta.",
+       "lv": "Unë nuk dua ta ha supën, sepse nuk më pëlqen."
+      },
+      {
+       "id": "d.10",
+       "es": "Tú no quieres comer la sopa porque no te gusta.",
+       "lv": "Ti nuk do ta hash supën, sepse nuk të pëlqen."
+      },
+      {
+       "id": "d.11",
+       "es": "Él no quiere comer la sopa porque no le gusta.",
+       "lv": "Ai nuk do ta hajë supën, sepse nuk i pëlqen."
+      },
+      {
+       "id": "d.12",
+       "es": "Ella no quiere comer la sopa porque no le gusta.",
+       "lv": "Ajo nuk do ta hajë supën, sepse nuk i pëlqen."
+      },
+      {
+       "id": "d.13",
+       "es": "El niño no quiere comer la sopa porque no le gusta.",
+       "lv": "Fëmija nuk do ta hajë supën, sepse nuk i pëlqen."
+      },
+      {
+       "id": "d.14",
+       "es": "Nosotros no queremos comer la sopa porque no nos gusta.",
+       "lv": "Ne nuk duam ta hamë supën, sepse nuk na pëlqen."
+      },
+      {
+       "id": "d.15",
+       "es": "Vosotros no queréis comer la sopa porque no os gusta.",
+       "lv": "Ju nuk doni ta hani supën, sepse nuk ju pëlqen."
+      },
+      {
+       "id": "d.16",
+       "es": "Ellos no quieren comer la sopa porque no les gusta.",
+       "lv": "Ata nuk duan ta hanë supën, sepse nuk u pëlqen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Fjalët",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "tener que",
+       "lv": "duhet të, më duhet të",
+       "ipa": "teNER ke"
+      },
+      {
+       "id": "v.2",
+       "es": "yo tengo que",
+       "lv": "unë duhet të"
+      },
+      {
+       "id": "v.3",
+       "es": "tú tienes que",
+       "lv": "ti duhet të"
+      },
+      {
+       "id": "v.4",
+       "es": "él tiene que",
+       "lv": "ai duhet të"
+      },
+      {
+       "id": "v.5",
+       "es": "ella tiene que",
+       "lv": "ajo duhet të"
+      },
+      {
+       "id": "v.6",
+       "es": "nosotros tenemos que",
+       "lv": "ne duhet të"
+      },
+      {
+       "id": "v.7",
+       "es": "vosotros tenéis que",
+       "lv": "ju duhet të"
+      },
+      {
+       "id": "v.8",
+       "es": "ellos tienen que",
+       "lv": "ata duhet të"
+      },
+      {
+       "id": "v.9",
+       "es": "estudiar",
+       "lv": "mësoj",
+       "ipa": "estuDJAR"
+      },
+      {
+       "id": "v.10",
+       "es": "avanzar",
+       "lv": "përparoj",
+       "ipa": "abanTHAR"
+      },
+      {
+       "id": "v.11",
+       "es": "querer",
+       "lv": "dua",
+       "ipa": "keRER"
+      },
+      {
+       "id": "v.12",
+       "es": "yo quiero",
+       "lv": "unë dua"
+      },
+      {
+       "id": "v.13",
+       "es": "tú quieres",
+       "lv": "ti do"
+      },
+      {
+       "id": "v.14",
+       "es": "él quiere",
+       "lv": "ai do"
+      },
+      {
+       "id": "v.15",
+       "es": "ella quiere",
+       "lv": "ajo do"
+      },
+      {
+       "id": "v.16",
+       "es": "nosotros queremos",
+       "lv": "ne duam"
+      },
+      {
+       "id": "v.17",
+       "es": "vosotros queréis",
+       "lv": "ju doni"
+      },
+      {
+       "id": "v.18",
+       "es": "ellos quieren",
+       "lv": "ata / ato duan"
+      },
+      {
+       "id": "v.19",
+       "es": "gustar",
+       "lv": "pëlqej (më pëlqen, më shijon)",
+       "ipa": "gusTAR"
+      },
+      {
+       "id": "v.20",
+       "es": "me gusta",
+       "lv": "më pëlqen, më shijon",
+       "ipa": "me GUSta"
+      },
+      {
+       "id": "v.21",
+       "es": "no me gusta",
+       "lv": "nuk më pëlqen, nuk më shijon",
+       "ipa": "no me GUSta"
+      },
+      {
+       "id": "v.22",
+       "es": "la sopa",
+       "lv": "supë",
+       "ipa": "la SOpa"
+      },
+      {
+       "id": "v.23",
+       "es": "comer",
+       "lv": "ha",
+       "ipa": "koMER"
+      },
+      {
+       "id": "v.24",
+       "es": "me",
+       "lv": "mua (më)",
+       "ipa": "me"
+      },
+      {
+       "id": "v.25",
+       "es": "te",
+       "lv": "ty (të)",
+       "ipa": "te"
+      },
+      {
+       "id": "v.26",
+       "es": "le",
+       "lv": "atij, asaj (i)",
+       "ipa": "le"
+      },
+      {
+       "id": "v.27",
+       "es": "nos",
+       "lv": "neve (na)",
+       "ipa": "nos"
+      },
+      {
+       "id": "v.28",
+       "es": "os",
+       "lv": "juve (ju)",
+       "ipa": "os"
+      },
+      {
+       "id": "v.29",
+       "es": "les",
+       "lv": "atyre (u)",
+       "ipa": "les"
+      },
+      {
+       "id": "v.30",
+       "es": "porque",
+       "lv": "sepse",
+       "ipa": "PORke"
+      },
+      {
+       "id": "v.31",
+       "es": "hoy",
+       "lv": "sot",
+       "ipa": "oi"
+      },
+      {
+       "id": "v.32",
+       "es": "comprar",
+       "lv": "blej",
+       "ipa": "komPRAR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "*tener que* — duhet të",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "*tener que* + trajta bazë e foljes do të thotë “duhet të”. Fjalitë shqipe “duhet të mësoj”, “duhet të shkruash” në spanjisht janë: *tengo que estudiar*, *tienes que escribir*."
+      },
+      {
+       "id": "g1.1",
+       "es": "yo tengo que estudiar",
+       "lv": "unë duhet të mësoj"
+      },
+      {
+       "id": "g1.2",
+       "es": "tú tienes que estudiar",
+       "lv": "ti duhet të mësosh"
+      },
+      {
+       "id": "g1.3",
+       "es": "él / ella tiene que estudiar",
+       "lv": "ai / ajo duhet të mësojë"
+      },
+      {
+       "id": "g1.4",
+       "es": "nosotros tenemos que estudiar",
+       "lv": "ne duhet të mësojmë"
+      },
+      {
+       "id": "g1.5",
+       "es": "vosotros tenéis que estudiar",
+       "lv": "ju duhet të mësoni"
+      },
+      {
+       "id": "g1.6",
+       "es": "ellos / ellas tienen que estudiar",
+       "lv": "ata / ato duhet të mësojnë"
+      }
+     ],
+     "id": "g-tq"
+    },
+    {
+     "title": "*querer* — dua",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Në rrokjen e theksuar në vend të e vjen ie, ashtu si te *cerrar*."
+      },
+      {
+       "id": "g2.1",
+       "es": "yo quiero",
+       "lv": "unë dua"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú quieres",
+       "lv": "ti do"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella quiere",
+       "lv": "ai / ajo do"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros queremos",
+       "lv": "ne duam"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros queréis",
+       "lv": "ju doni"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas quieren",
+       "lv": "ata / ato duan"
+      }
+     ],
+     "id": "g-querer"
+    },
+    {
+     "title": "*gustar* — më pëlqen, më shijon",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "*gustar* përdoret njësoj si “më pëlqen” në shqip: njeriu të cilit i pëlqen diçka shprehet me *me, te, le, nos, os, les* (më, të, i, na, ju, u), kurse ajo që i pëlqen është kryefjala."
+      },
+      {
+       "id": "g3.2",
+       "es": "Me gusta la sopa.",
+       "lv": "Mua më pëlqen supa."
+      },
+      {
+       "id": "g3.3",
+       "es": "No le gusta la sopa.",
+       "lv": "Atij nuk i pëlqen supa."
+      },
+      {
+       "id": "g3.4",
+       "es": "Nos gustan las flores.",
+       "lv": "Neve na pëlqejnë lulet."
+      },
+      {
+       "id": "g3.5",
+       "lv": "Nëse ajo që pëlqen është në shumës, thuhet *gustan*."
+      }
+     ],
+     "id": "g-gustar"
+    },
+    {
+     "title": "E rëndësishme",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Në shqip themi “duhet të mësoj”, “duhet të shkruash”, “duhet të vijë”, dhe fjala “duhet” nuk ndryshon. Në spanjisht në fjali të tilla përdoret *tener que*, dhe folja zgjedhohet: unë, ti, ai — çdo vetë me trajtën e vet."
+      },
+      {
+       "id": "g4.2",
+       "es": "Tengo que estudiar.",
+       "lv": "Unë duhet të mësoj."
+      },
+      {
+       "id": "g4.3",
+       "es": "Tienes que escribir la carta.",
+       "lv": "Ti duhet ta shkruash letrën."
+      },
+      {
+       "id": "g4.4",
+       "es": "Tiene que venir hoy.",
+       "lv": "Ai duhet të vijë sot."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Shqiptimi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Shkronjat qu shqiptohen si k: *querer* (keRER), *quiero* (KJEro)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Shkronja g para a, o dhe u tingëllon si g e shqipes: *gusta* (GUSta)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Shkronja z në Spanjë shqiptohet si th: *avanzar* (abanTHAR)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Shkronja h nuk shqiptohet, ndërsa oy tingëllon si oi: *hoy* (oi)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Përkthe",
+   "intro": "Thuaje spanjisht. Përgjigjja shihet pastaj në kartelë.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kush do të mësojë me zell?",
+       "es": "¿Quién quiere estudiar con aplicación?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Të gjithë nxënësit duan të mësojnë me zell.",
+       "es": "Todos los alumnos quieren estudiar con aplicación."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kush duhet të vijë sot?",
+       "es": "¿Quién tiene que venir hoy?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Unë duhet të vij sot.",
+       "es": "Tengo que venir hoy.",
+       "also": [
+        "Hoy tengo que venir."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Ti duhet ta shkruash letrën.",
+       "es": "Tienes que escribir la carta."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Kush duhet të mësojë me zell?",
+       "es": "¿Quién tiene que estudiar con aplicación?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Nxënësit duhet të mësojnë me zell.",
+       "es": "Los alumnos tienen que estudiar con aplicación."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Unë nuk dua ta ha supën, sepse nuk më pëlqen.",
+       "es": "No quiero comer la sopa porque no me gusta."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Kush do ta hajë supën?",
+       "es": "¿Quién quiere comer la sopa?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Isabela do ta hajë supën.",
+       "es": "Isabel quiere comer la sopa."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kush duhet ta lexojë librin?",
+       "es": "¿Quién tiene que leer el libro?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Vëllai duhet ta lexojë librin.",
+       "es": "El hermano tiene que leer el libro."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Unë nuk dua të këndoj.",
+       "es": "No quiero cantar."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Babai duhet të blejë një tryezë.",
+       "es": "El padre tiene que comprar una mesa."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

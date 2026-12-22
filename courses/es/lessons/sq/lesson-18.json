@@ -1,0 +1,796 @@
+{
+ "id": "lesson18",
+ "title": "Mësimi 18",
+ "subtitle": "¿adónde? / ¿dónde?, a / en / sobre",
+ "intro": "Mësimi i tetëmbëdhjetë: ¿adónde? (për ku?) dhe ¿dónde? (ku?), parafjalët a, en, sobre dhe junto a.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekst / Lexim",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Adónde vas?",
+       "lv": "Për ku shkon ti?"
+      },
+      {
+       "id": "d.2",
+       "es": "Voy a la mesa.",
+       "lv": "Shkoj te tryeza."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Dónde estás?",
+       "lv": "Ku qëndron ti?"
+      },
+      {
+       "id": "d.4",
+       "es": "Estoy de pie junto a la mesa.",
+       "lv": "Qëndroj pranë tryezës."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Qué llevas?",
+       "lv": "Çfarë mbart ti?"
+      },
+      {
+       "id": "d.6",
+       "es": "Llevo una cesta con manzanas.",
+       "lv": "Unë mbart një shportë me mollë."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Dónde pones la cesta?",
+       "lv": "Ku e vendos ti shportën?"
+      },
+      {
+       "id": "d.8",
+       "es": "Pongo la cesta en el banco.",
+       "lv": "E vendos shportën mbi bankë."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Dónde está la cesta?",
+       "lv": "Ku qëndron shporta?"
+      },
+      {
+       "id": "d.10",
+       "es": "La cesta está en el banco.",
+       "lv": "Shporta qëndron mbi bankë."
+      },
+      {
+       "id": "d.11",
+       "es": "En el suelo hay una cesta pequeña.",
+       "lv": "Mbi dysheme ka një shportëz."
+      },
+      {
+       "id": "d.12",
+       "es": "¿Dónde pones diez manzanas?",
+       "lv": "Ku vendos ti dhjetë mollë?"
+      },
+      {
+       "id": "d.13",
+       "es": "Pongo diez manzanas en la cesta pequeña.",
+       "lv": "Unë vendos dhjetë mollë në shportëz."
+      },
+      {
+       "id": "d.14",
+       "es": "¿Dónde están las manzanas?",
+       "lv": "Ku janë mollët?"
+      },
+      {
+       "id": "d.15",
+       "es": "Las manzanas están en la cesta pequeña.",
+       "lv": "Mollët janë në shportëz."
+      },
+      {
+       "id": "d.16",
+       "es": "En el suelo hay un cubo con agua.",
+       "lv": "Mbi dysheme ka një kovë me ujë."
+      },
+      {
+       "id": "d.17",
+       "es": "¡Echa el agua en la jarra!",
+       "lv": "Derdhe ujin në kanë!"
+      },
+      {
+       "id": "d.18",
+       "es": "¿Dónde echas el agua?",
+       "lv": "Ku e derdh ti ujin?"
+      },
+      {
+       "id": "d.19",
+       "es": "Echo el agua en la jarra.",
+       "lv": "E derdh ujin në kanë."
+      },
+      {
+       "id": "d.20",
+       "es": "¿Dónde está el agua ahora?",
+       "lv": "Ku është tani uji?"
+      },
+      {
+       "id": "d.21",
+       "es": "El agua está ahora en la jarra.",
+       "lv": "Uji tani është në kanë."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Fjalët",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "¿adónde?",
+       "lv": "për ku?",
+       "ipa": "aDONde"
+      },
+      {
+       "id": "v.2",
+       "es": "¿dónde?",
+       "lv": "ku?",
+       "ipa": "DONde"
+      },
+      {
+       "id": "v.3",
+       "es": "llevar",
+       "lv": "mbart",
+       "ipa": "jeBAR"
+      },
+      {
+       "id": "v.4",
+       "es": "yo llevo",
+       "lv": "unë mbart",
+       "ipa": "jo JEbo"
+      },
+      {
+       "id": "v.5",
+       "es": "tú llevas",
+       "lv": "ti mbart",
+       "ipa": "tu JEbas"
+      },
+      {
+       "id": "v.6",
+       "es": "él / ella lleva",
+       "lv": "ai / ajo mbart",
+       "ipa": "el / Eja JEba"
+      },
+      {
+       "id": "v.7",
+       "es": "la cesta",
+       "lv": "shportë",
+       "ipa": "la THESta"
+      },
+      {
+       "id": "v.8",
+       "es": "las cestas",
+       "lv": "shportat",
+       "ipa": "las THEStas"
+      },
+      {
+       "id": "v.9",
+       "es": "la cesta pequeña",
+       "lv": "shportëz",
+       "ipa": "la THESta peKEnja"
+      },
+      {
+       "id": "v.10",
+       "es": "poner",
+       "lv": "vendos, vë",
+       "ipa": "poNER"
+      },
+      {
+       "id": "v.11",
+       "es": "yo pongo",
+       "lv": "unë vendos",
+       "ipa": "jo PONgo"
+      },
+      {
+       "id": "v.12",
+       "es": "meter",
+       "lv": "fus, vë brenda",
+       "ipa": "meTER"
+      },
+      {
+       "id": "v.13",
+       "es": "el agua",
+       "lv": "ujë",
+       "ipa": "el Agua"
+      },
+      {
+       "id": "v.14",
+       "es": "echar",
+       "lv": "derdh",
+       "ipa": "eÇAR"
+      },
+      {
+       "id": "v.15",
+       "es": "la jarra",
+       "lv": "kanë",
+       "ipa": "la HArra"
+      },
+      {
+       "id": "v.16",
+       "es": "las jarras",
+       "lv": "kanat",
+       "ipa": "las HArras"
+      },
+      {
+       "id": "v.17",
+       "es": "ahora",
+       "lv": "tani",
+       "ipa": "aOra"
+      },
+      {
+       "id": "v.18",
+       "es": "junto a",
+       "lv": "pranë",
+       "ipa": "HUNto a"
+      },
+      {
+       "id": "v.19",
+       "es": "en",
+       "lv": "në, mbi",
+       "ipa": "en"
+      },
+      {
+       "id": "v.20",
+       "es": "sobre",
+       "lv": "mbi (sipër)",
+       "ipa": "SObre"
+      },
+      {
+       "id": "v.21",
+       "es": "a",
+       "lv": "te, në (drejtim)",
+       "ipa": "a"
+      },
+      {
+       "id": "v.22",
+       "es": "la mesa",
+       "lv": "tryezë",
+       "ipa": "la MEsa"
+      },
+      {
+       "id": "v.23",
+       "es": "el banco",
+       "lv": "bankë",
+       "ipa": "el BANko"
+      },
+      {
+       "id": "v.24",
+       "es": "el suelo",
+       "lv": "dysheme",
+       "ipa": "el SUElo"
+      },
+      {
+       "id": "v.25",
+       "es": "el cubo",
+       "lv": "kovë",
+       "ipa": "el KUbo"
+      },
+      {
+       "id": "v.26",
+       "es": "la mochila",
+       "lv": "çantë shkolle",
+       "ipa": "la moÇIla"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "*¿adónde?* dhe *¿dónde?*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Në shqip mund të pyesim me “ku?” edhe për drejtimin, edhe për vendin. Në spanjisht ka dy fjalë, dhe dallimin e tregon edhe parafjala: për drejtimin *a*, për vendin *en*. Emri nuk ndryshon."
+      }
+     ],
+     "id": "g-ad"
+    },
+    {
+     "title": "Për ku? — *¿adónde?* → *a*",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Nëse veprimi tregon drejtim (shkoj, vij, vrapoj diku), pyesim *¿adónde?* dhe përdorim *a* (*a* + *el* = *al*)."
+      },
+      {
+       "id": "g2.1",
+       "es": "Voy a la mesa.",
+       "lv": "Shkoj te tryeza."
+      },
+      {
+       "id": "g2.2",
+       "es": "Los niños van al bosque.",
+       "lv": "Fëmijët shkojnë në pyll."
+      },
+      {
+       "id": "g2.3",
+       "es": "La granjera va a la cocina.",
+       "lv": "Fermerja shkon në kuzhinë."
+      }
+     ],
+     "id": "g-a"
+    },
+    {
+     "title": "Ku? — *¿dónde?* → *en*",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Nëse veprimi tregon vendin ku ndodhet diçka, pyesim *¿dónde?* dhe përdorim *en*. *en* do të thotë edhe “në”, edhe “mbi”."
+      },
+      {
+       "id": "g3.1",
+       "es": "La cesta está en el banco.",
+       "lv": "Shporta qëndron mbi bankë."
+      },
+      {
+       "id": "g3.2",
+       "es": "Las manzanas están en la cesta pequeña.",
+       "lv": "Mollët janë në shportëz."
+      },
+      {
+       "id": "g3.3",
+       "es": "El agua está en la jarra.",
+       "lv": "Uji është në kanë."
+      }
+     ],
+     "id": "g-en"
+    },
+    {
+     "title": "Vendos, fus, derdh — gjithashtu *en*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Pas *poner* (vendos), *meter* (fus) dhe *echar* (derdh) në spanjisht thuhet *en* dhe pyetet *¿dónde?*, megjithëse ka lëvizje drejt një vendi."
+      },
+      {
+       "id": "g4.2",
+       "es": "Pongo la cesta en el banco.",
+       "lv": "E vendos shportën mbi bankë."
+      },
+      {
+       "id": "g4.3",
+       "es": "Echo el agua en la jarra.",
+       "lv": "Unë e derdh ujin në kanë."
+      },
+      {
+       "id": "g4.4",
+       "es": "Meto los cuadernos en la mochila.",
+       "lv": "Unë i fus fletoret në çantë."
+      }
+     ],
+     "id": "g-poner"
+    },
+    {
+     "title": "*junto a* dhe *sobre*",
+     "items": [
+      {
+       "id": "g5.1",
+       "es": "junto a la mesa",
+       "lv": "pranë tryezës"
+      },
+      {
+       "id": "g5.2",
+       "es": "junto al árbol",
+       "lv": "pranë pemës"
+      },
+      {
+       "id": "g5.3",
+       "es": "sobre el armario",
+       "lv": "mbi dollap"
+      },
+      {
+       "id": "g5.4",
+       "lv": "*sobre* përdoret kur duhet thënë qartë se diçka është sipër: *en el armario* mund të thotë edhe “brenda në dollap”."
+      }
+     ],
+     "id": "g-junto"
+    },
+    {
+     "title": "Foljet me *¿adónde?*",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "Këto folje shpesh tregojnë drejtim: pas tyre vjen *a*."
+      },
+      {
+       "id": "g6.1",
+       "es": "ir",
+       "lv": "shkoj"
+      },
+      {
+       "id": "g6.2",
+       "es": "venir",
+       "lv": "vij"
+      },
+      {
+       "id": "g6.3",
+       "es": "correr",
+       "lv": "vrapoj"
+      },
+      {
+       "id": "g6.4",
+       "es": "volar",
+       "lv": "fluturoj"
+      },
+      {
+       "id": "g6.5",
+       "es": "saltar",
+       "lv": "kërcej"
+      },
+      {
+       "id": "g6.6",
+       "es": "subir",
+       "lv": "ngjitem lart"
+      }
+     ],
+     "id": "g-virz"
+    },
+    {
+     "title": "Foljet me *¿dónde?*",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Këto folje shpesh tregojnë vend: pas tyre vjen *en*."
+      },
+      {
+       "id": "g7.1",
+       "es": "estar",
+       "lv": "jam, ndodhem"
+      },
+      {
+       "id": "g7.2",
+       "es": "trabajar",
+       "lv": "punoj"
+      },
+      {
+       "id": "g7.3",
+       "es": "vivir",
+       "lv": "jetoj"
+      },
+      {
+       "id": "g7.4",
+       "es": "estar sentado",
+       "lv": "rri ulur"
+      },
+      {
+       "id": "g7.5",
+       "es": "jugar",
+       "lv": "luaj"
+      },
+      {
+       "id": "g7.6",
+       "es": "buscar",
+       "lv": "kërkoj"
+      }
+     ],
+     "id": "g-vieta"
+    },
+    {
+     "title": "*el agua*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "*agua* është fjalë e gjinisë femërore, por në njëjës para saj vihet *el*, sepse fjala fillon me një a të theksuar (shih faqen “Nyjat”). Në shumës — *las aguas*."
+      }
+     ],
+     "id": "g-agua"
+    },
+    {
+     "title": "Emrat e lëndëve",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Emrat e lëndëve zakonisht përdoren pa nyjë."
+      },
+      {
+       "id": "g9.2",
+       "es": "Bebo leche.",
+       "lv": "Pi qumësht."
+      },
+      {
+       "id": "g9.3",
+       "es": "En el cubo hay agua.",
+       "lv": "Në kovë ka ujë."
+      },
+      {
+       "id": "g9.4",
+       "lv": "Nëse flitet për një sasi të caktuar të lëndës, përdoret nyja."
+      },
+      {
+       "id": "g9.5",
+       "es": "Echo el agua en la jarra.",
+       "lv": "E derdh ujin në kanë."
+      }
+     ],
+     "id": "g-viela"
+    },
+    {
+     "title": "*en* + vendi në shqip",
+     "items": [
+      {
+       "id": "g10.1",
+       "lv": "*en* + vendi në shqip zakonisht përkthehet me “në”, ndonjëherë me “mbi”."
+      },
+      {
+       "id": "g10.2",
+       "es": "en el cubo",
+       "lv": "në kovë"
+      },
+      {
+       "id": "g10.3",
+       "es": "en la habitación",
+       "lv": "në dhomë"
+      }
+     ],
+     "id": "g-lok"
+    },
+    {
+     "title": "*poner* dhe *llevar*",
+     "items": [
+      {
+       "id": "g11.0",
+       "lv": "Në vetën “unë” *poner* ka trajtën *pongo*, trajtat e tjera janë të rregullta. *llevar* zgjedhohet si *cantar*."
+      },
+      {
+       "id": "g11.1",
+       "es": "yo pongo",
+       "lv": "unë vendos"
+      },
+      {
+       "id": "g11.2",
+       "es": "tú pones",
+       "lv": "ti vendos"
+      },
+      {
+       "id": "g11.3",
+       "es": "él / ella pone",
+       "lv": "ai / ajo vendos"
+      },
+      {
+       "id": "g11.4",
+       "es": "nosotros ponemos",
+       "lv": "ne vendosim"
+      },
+      {
+       "id": "g11.5",
+       "es": "vosotros ponéis",
+       "lv": "ju vendosni"
+      },
+      {
+       "id": "g11.6",
+       "es": "ellos / ellas ponen",
+       "lv": "ata / ato vendosin"
+      }
+     ],
+     "id": "g-pongo"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Shqiptimi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Te fjala *¿adónde?* theksohet rrokja DON: aDONde."
+      },
+      {
+       "id": "i.2",
+       "lv": "Shkronjat ll shqiptohen si j: *llevar* (jeBAR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Shkronjat ch tingëllojnë si ç: *echar* (eÇAR), *mochila* (moÇIla)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Shkronja j shqiptohet si h: *jarra* (HArra), *junto* (HUNto)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Shkronja h nuk shqiptohet: *ahora* (aOra)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Ushtrim",
+   "intro": "Për ku? — *a* (*al*), ku? — *en*. Përgjigju pyetjes.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "¿Adónde va la niña? (el bosque, el jardín, el prado, el patio) → La niña va al bosque, al jardín, al prado, al patio.",
+       "lv": "pyetja → përgjigjja"
+      },
+      {
+       "id": "u.2",
+       "es": "¿Dónde juega? (el bosque, el jardín, el prado, el patio) → Juega en el bosque, en el jardín, en el prado, en el patio.",
+       "lv": "pyetja → përgjigjja"
+      },
+      {
+       "id": "u.3",
+       "es": "¿Adónde va la granjera? (la cocina, la habitación, la sala, el sótano) → La granjera va a la cocina, a la habitación, a la sala, al sótano.",
+       "lv": "pyetja → përgjigjja"
+      },
+      {
+       "id": "u.4",
+       "es": "¿Dónde trabaja? (la cocina, la habitación, la sala, el sótano) → Trabaja en la cocina, en la habitación, en la sala, en el sótano.",
+       "lv": "pyetja → përgjigjja"
+      },
+      {
+       "id": "u.5",
+       "es": "¿Dónde pones el plato? (el banco, la silla, la mesa, el alféizar) → Pongo el plato en el banco, en la silla, en la mesa, en el alféizar.",
+       "lv": "pyetja → përgjigjja"
+      },
+      {
+       "id": "u.6",
+       "es": "¿Dónde está el plato? (el banco, la silla, la mesa, el alféizar) → El plato está en el banco, en la silla, en la mesa, en el alféizar.",
+       "lv": "pyetja → përgjigjja"
+      },
+      {
+       "id": "u.7",
+       "es": "¿Adónde va el hombre? (esta ventana, aquella mesa, la pared, el árbol) → El hombre va a esta ventana, a aquella mesa, a la pared, al árbol.",
+       "lv": "pyetja → përgjigjja"
+      },
+      {
+       "id": "u.8",
+       "es": "¿Dónde está el hombre? (esta ventana, aquella mesa, la pared, el árbol) → El hombre está junto a esta ventana, junto a aquella mesa, junto a la pared, junto al árbol.",
+       "lv": "pyetja → përgjigjja"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Përkthe",
+   "intro": "Thuaje spanjisht. Përgjigjja shihet pastaj në kartelë.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Për ku vjen pastruesi?",
+       "es": "¿Adónde viene el conserje?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ai vjen në dhomë.",
+       "es": "Viene a la habitación."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Ku punon ai?",
+       "es": "¿Dónde trabaja?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Ai punon në dhomë.",
+       "es": "Trabaja en la habitación."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Burri e vendos bankën pranë dritares.",
+       "es": "El hombre pone el banco junto a la ventana."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Banka qëndron pranë dritares.",
+       "es": "El banco está junto a la ventana."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Fëmijët shkojnë në pyll.",
+       "es": "Los niños van al bosque."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Ata mbledhin manaferra në pyll.",
+       "es": "Recogen bayas en el bosque.",
+       "also": [
+        "En el bosque recogen bayas."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Ata gjejnë në pyll shumë manaferra.",
+       "es": "Encuentran muchas bayas en el bosque.",
+       "also": [
+        "En el bosque encuentran muchas bayas."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Nëna e vendos shportën mbi dollap.",
+       "es": "La madre pone la cesta sobre el armario."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Shporta qëndron mbi dollap.",
+       "es": "La cesta está sobre el armario."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Nxënësi i vë fletoret në çantë.",
+       "es": "El alumno mete los cuadernos en la mochila."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Ku janë fletoret?",
+       "es": "¿Dónde están los cuadernos?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Fletoret tani janë në çantë.",
+       "es": "Los cuadernos están ahora en la mochila.",
+       "also": [
+        "Ahora los cuadernos están en la mochila."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Për ku shkon mësuesi?",
+       "es": "¿Adónde va el profesor?"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Ai shkon në klasë.",
+       "es": "Va al aula.",
+       "also": [
+        "Va a clase."
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Ku rri ulur mësuesi?",
+       "es": "¿Dónde está sentado el profesor?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Mësuesi rri ulur në klasë.",
+       "es": "El profesor está sentado en el aula."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

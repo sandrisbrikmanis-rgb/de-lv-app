@@ -1,0 +1,875 @@
+{
+ "id": "lesson20",
+ "title": "Mësimi 20",
+ "subtitle": "la casa, katet, de (prej çfarë), al / del",
+ "intro": "Mësimi i njëzetë: shtëpia, katet, numrat rreshtorë, lënda me de dhe fjalët e kohës.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekst / Lexim",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Esta casa es alta.",
+       "lv": "Kjo shtëpi është e lartë."
+      },
+      {
+       "id": "d.2",
+       "es": "Tiene tres plantas.",
+       "lv": "Ajo ka tre kate."
+      },
+      {
+       "id": "d.3",
+       "es": "En los muros hay ventanas y puertas.",
+       "lv": "Në mure ka dritare dhe dyer."
+      },
+      {
+       "id": "d.4",
+       "es": "Los muros son de piedra.",
+       "lv": "Muret janë prej guri."
+      },
+      {
+       "id": "d.5",
+       "es": "Las paredes y las puertas son de madera.",
+       "lv": "Muret e brendshme dhe dyert janë prej druri."
+      },
+      {
+       "id": "d.6",
+       "es": "Las ventanas son de vidrio.",
+       "lv": "Dritaret janë prej xhami."
+      },
+      {
+       "id": "d.7",
+       "es": "En la casa hay diez pisos.",
+       "lv": "Në shtëpi ka dhjetë banesa."
+      },
+      {
+       "id": "d.8",
+       "es": "Cada piso tiene tres habitaciones, un recibidor y una cocina.",
+       "lv": "Çdo banesë ka tri dhoma, një paradhomë dhe një kuzhinë."
+      },
+      {
+       "id": "d.9",
+       "es": "Debajo del tejado está el desván.",
+       "lv": "Nën çati është papafingoja."
+      },
+      {
+       "id": "d.10",
+       "es": "Debajo de la casa está el sótano.",
+       "lv": "Nën shtëpi është bodrumi."
+      },
+      {
+       "id": "d.11",
+       "es": "Sobre el tejado hay tres chimeneas.",
+       "lv": "Mbi çati ka tre oxhaqe."
+      },
+      {
+       "id": "d.12",
+       "es": "El deshollinador sube al tejado y limpia las chimeneas.",
+       "lv": "Oxhakpastruesi ngjitet në çati dhe pastron oxhaqet."
+      },
+      {
+       "id": "d.13",
+       "es": "La ciudad tiene muchas casas.",
+       "lv": "Qyteti ka shumë shtëpi."
+      },
+      {
+       "id": "d.14",
+       "es": "En las casas hay muchos pisos.",
+       "lv": "Në shtëpi ka shumë banesa."
+      },
+      {
+       "id": "d.15",
+       "es": "En los pisos viven muchas personas.",
+       "lv": "Në banesa jetojnë shumë njerëz."
+      },
+      {
+       "id": "d.16",
+       "es": "Todas las personas trabajan.",
+       "lv": "Të gjithë njerëzit punojnë."
+      },
+      {
+       "id": "d.17",
+       "es": "Todas las personas tienen que trabajar.",
+       "lv": "Të gjithë njerëzit duhet të punojnë."
+      },
+      {
+       "id": "d.18",
+       "es": "Vivimos en la cuarta planta.",
+       "lv": "Ne banojmë në katin e katërt."
+      },
+      {
+       "id": "d.19",
+       "es": "Tengo que subir la leña a la cuarta planta.",
+       "lv": "Unë duhet t’i ngjis drutë në katin e katërt."
+      },
+      {
+       "id": "d.20",
+       "es": "Llevo la leña a la cocina.",
+       "lv": "Unë i mbart drutë në kuzhinë."
+      },
+      {
+       "id": "d.21",
+       "es": "Meto la leña en la estufa.",
+       "lv": "Unë i fus drutë në sobë."
+      },
+      {
+       "id": "d.22",
+       "es": "Enciendo la leña.",
+       "lv": "Unë i ndez drutë."
+      },
+      {
+       "id": "d.23",
+       "es": "Pronto la leña arde con una llama clara y brillante.",
+       "lv": "Së shpejti drutë digjen me një flakë të çelët e të shndritshme."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Fjalët",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "la casa",
+       "lv": "shtëpi",
+       "ipa": "la KAsa"
+      },
+      {
+       "id": "v.2",
+       "es": "la planta",
+       "lv": "kat",
+       "ipa": "la PLANta"
+      },
+      {
+       "id": "v.3",
+       "es": "el muro",
+       "lv": "mur",
+       "ipa": "el MUro"
+      },
+      {
+       "id": "v.4",
+       "es": "la piedra",
+       "lv": "gur",
+       "ipa": "la PJEdra"
+      },
+      {
+       "id": "v.5",
+       "es": "la madera",
+       "lv": "dru (lënda)",
+       "ipa": "la maDEra"
+      },
+      {
+       "id": "v.6",
+       "es": "la leña",
+       "lv": "dru zjarri",
+       "ipa": "la LEnja"
+      },
+      {
+       "id": "v.7",
+       "es": "el vidrio",
+       "lv": "xham",
+       "ipa": "el BIdrjo"
+      },
+      {
+       "id": "v.8",
+       "es": "de vidrio",
+       "lv": "prej xhami",
+       "ipa": "de BIdrjo"
+      },
+      {
+       "id": "v.9",
+       "es": "el piso",
+       "lv": "banesë",
+       "ipa": "el PIso"
+      },
+      {
+       "id": "v.10",
+       "es": "el recibidor",
+       "lv": "paradhomë",
+       "ipa": "el rrethibiDOR"
+      },
+      {
+       "id": "v.11",
+       "es": "la cocina",
+       "lv": "kuzhinë",
+       "ipa": "la koTHIna"
+      },
+      {
+       "id": "v.12",
+       "es": "el tejado",
+       "lv": "çati",
+       "ipa": "el teHAdo"
+      },
+      {
+       "id": "v.13",
+       "es": "el desván",
+       "lv": "papafingo",
+       "ipa": "el desBAN"
+      },
+      {
+       "id": "v.14",
+       "es": "el sótano",
+       "lv": "bodrum",
+       "ipa": "el SOtano"
+      },
+      {
+       "id": "v.15",
+       "es": "la chimenea",
+       "lv": "oxhak",
+       "ipa": "la çimeNEa"
+      },
+      {
+       "id": "v.16",
+       "es": "el deshollinador",
+       "lv": "oxhakpastrues",
+       "ipa": "el desojinaDOR"
+      },
+      {
+       "id": "v.17",
+       "es": "la ciudad",
+       "lv": "qytet",
+       "ipa": "la thjuDAD"
+      },
+      {
+       "id": "v.18",
+       "es": "vivir",
+       "lv": "jetoj",
+       "ipa": "biBIR"
+      },
+      {
+       "id": "v.19",
+       "es": "llevar",
+       "lv": "mbart",
+       "ipa": "jeBAR"
+      },
+      {
+       "id": "v.20",
+       "es": "subir",
+       "lv": "ngjis lart; ngjitem",
+       "ipa": "suBIR"
+      },
+      {
+       "id": "v.21",
+       "es": "meter",
+       "lv": "fus, vë brenda",
+       "ipa": "meTER"
+      },
+      {
+       "id": "v.22",
+       "es": "la estufa",
+       "lv": "sobë / furrë",
+       "ipa": "la esTUfa"
+      },
+      {
+       "id": "v.23",
+       "es": "encender",
+       "lv": "ndez",
+       "ipa": "enthenDER"
+      },
+      {
+       "id": "v.24",
+       "es": "pronto",
+       "lv": "së shpejti",
+       "ipa": "PRONto"
+      },
+      {
+       "id": "v.25",
+       "es": "arder",
+       "lv": "digjem",
+       "ipa": "arDER"
+      },
+      {
+       "id": "v.26",
+       "es": "la llama",
+       "lv": "flakë",
+       "ipa": "la JAma"
+      },
+      {
+       "id": "v.27",
+       "es": "claro",
+       "lv": "i ndritshëm",
+       "ipa": "KLAro"
+      },
+      {
+       "id": "v.28",
+       "es": "brillante",
+       "lv": "i shndritshëm",
+       "ipa": "briJANte"
+      },
+      {
+       "id": "v.29",
+       "es": "la puerta",
+       "lv": "derë",
+       "ipa": "la PUERta"
+      },
+      {
+       "id": "v.30",
+       "es": "la ventana",
+       "lv": "dritare",
+       "ipa": "la benTAna"
+      },
+      {
+       "id": "v.31",
+       "es": "la persona",
+       "lv": "njeri",
+       "ipa": "la perSOna"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "Kati dhe banesa",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Në Spanjë kati është *la planta*, kurse banesa — *el piso*. Në Meksikë kati është *el piso*, kurse banesa — *el departamento*."
+      },
+      {
+       "id": "g1.2",
+       "es": "Vivimos en la cuarta planta.",
+       "lv": "Ne banojmë në katin e katërt."
+      },
+      {
+       "id": "g1.3",
+       "es": "El piso tiene tres habitaciones.",
+       "lv": "Banesa ka tri dhoma."
+      }
+     ],
+     "id": "g-stavs"
+    },
+    {
+     "title": "Numrat rreshtorë",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Numri rreshtor përshtatet me emrin në gjini: *el cuarto piso*, *la cuarta planta*. *primero* dhe *tercero* para një emri të gjinisë mashkullore e humbin -o: *el primer piso*, *el tercer piso*."
+      },
+      {
+       "id": "g2.2",
+       "es": "primero, primera",
+       "lv": "i pari, e para"
+      },
+      {
+       "id": "g2.3",
+       "es": "segundo, segunda",
+       "lv": "i dyti, e dyta"
+      },
+      {
+       "id": "g2.4",
+       "es": "tercero, tercera",
+       "lv": "i treti, e treta"
+      },
+      {
+       "id": "g2.5",
+       "es": "cuarto, cuarta",
+       "lv": "i katërti, e katërta"
+      },
+      {
+       "id": "g2.6",
+       "es": "quinto, quinta",
+       "lv": "i pesti, e pesta"
+      }
+     ],
+     "id": "g-karta"
+    },
+    {
+     "title": "Prej çfarë? — *de* + lënda",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Lënda prej së cilës është bërë diçka tregohet me *de*, pa nyjë: *¿De qué son los muros?* — Prej çfarë janë muret?"
+      },
+      {
+       "id": "g3.2",
+       "es": "Los muros son de piedra.",
+       "lv": "Muret janë prej guri."
+      },
+      {
+       "id": "g3.3",
+       "es": "Las puertas son de madera.",
+       "lv": "Dyert janë prej druri."
+      },
+      {
+       "id": "g3.4",
+       "es": "Las ventanas son de vidrio.",
+       "lv": "Dritaret janë prej xhami."
+      }
+     ],
+     "id": "g-de"
+    },
+    {
+     "title": "Kur? — fjalët e kohës",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Në spanjisht “kur?” është *¿cuándo?*. Fjalë kohe që përdoren shpesh:"
+      },
+      {
+       "id": "g4.2",
+       "es": "de día",
+       "lv": "ditën"
+      },
+      {
+       "id": "g4.3",
+       "es": "de noche",
+       "lv": "natën"
+      },
+      {
+       "id": "g4.4",
+       "es": "en verano",
+       "lv": "verës"
+      },
+      {
+       "id": "g4.5",
+       "es": "en enero",
+       "lv": "në janar"
+      },
+      {
+       "id": "g4.6",
+       "es": "hace tres días",
+       "lv": "tri ditë më parë"
+      }
+     ],
+     "id": "g-kad"
+    },
+    {
+     "title": "Parafjalë + nyje",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Në spanjisht vetëm dy parafjalë bashkohen me nyjën: *a* + *el* = *al*, *de* + *el* = *del*. Të tjerat mbeten të ndara."
+      },
+      {
+       "id": "g5.2",
+       "es": "a el tejado → al tejado",
+       "lv": "në çati (për ku?)"
+      },
+      {
+       "id": "g5.3",
+       "es": "debajo de el tejado → debajo del tejado",
+       "lv": "nën çati"
+      },
+      {
+       "id": "g5.4",
+       "es": "a la cocina, de la casa",
+       "lv": "në kuzhinë, nga shtëpia"
+      },
+      {
+       "id": "g5.5",
+       "es": "en el piso",
+       "lv": "në banesë (en nuk bashkohet)"
+      }
+     ],
+     "id": "g-al"
+    },
+    {
+     "title": "Emër + *de* + emër",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Fjalët e përbëra të gjermanishtes, si edhe lidhjet shqipe si “dera e shtëpisë”, në spanjisht shpesh shprehen me *de*. Gjininë e përcakton fjala e parë (mësimi 11). Disa janë një fjalë e vetme."
+      },
+      {
+       "id": "g6.2",
+       "es": "la puerta de la casa",
+       "lv": "dera e shtëpisë"
+      },
+      {
+       "id": "g6.3",
+       "es": "la casa de piedra",
+       "lv": "shtëpi prej guri"
+      },
+      {
+       "id": "g6.4",
+       "es": "el deshollinador",
+       "lv": "oxhakpastrues"
+      },
+      {
+       "id": "g6.5",
+       "es": "la abuela",
+       "lv": "gjyshe"
+      }
+     ],
+     "id": "g-salikt"
+    },
+    {
+     "title": "*encender* — ndez",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Në rrokjen e theksuar në vend të e vjen ie (si te *querer*, *cerrar*)."
+      },
+      {
+       "id": "g7.1",
+       "es": "yo enciendo",
+       "lv": "unë ndez"
+      },
+      {
+       "id": "g7.2",
+       "es": "tú enciendes",
+       "lv": "ti ndez"
+      },
+      {
+       "id": "g7.3",
+       "es": "él / ella enciende",
+       "lv": "ai / ajo ndez"
+      },
+      {
+       "id": "g7.4",
+       "es": "nosotros encendemos",
+       "lv": "ne ndezim"
+      },
+      {
+       "id": "g7.5",
+       "es": "vosotros encendéis",
+       "lv": "ju ndizni"
+      },
+      {
+       "id": "g7.6",
+       "es": "ellos / ellas encienden",
+       "lv": "ata / ato ndezin"
+      }
+     ],
+     "id": "g-encender"
+    },
+    {
+     "title": "*llevar* dhe *subir*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "*llevar* — mbart (diku), *subir* — ngjis diçka lart ose ngjitem lart. Të dyja zgjedhohen si *cantar* dhe *vivir*."
+      },
+      {
+       "id": "g8.2",
+       "es": "Subo la leña a la cuarta planta.",
+       "lv": "Unë i ngjis drutë në katin e katërt."
+      },
+      {
+       "id": "g8.3",
+       "es": "El deshollinador sube al tejado.",
+       "lv": "Oxhakpastruesi ngjitet në çati."
+      }
+     ],
+     "id": "g-subir"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Shqiptimi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Shkronja h nuk shqiptohet: *deshollinador* (desojinaDOR)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Shkronjat ll shqiptohen si j: *llama* (JAma), *brillante* (briJANte)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Shkronja v shqiptohet si b: *vidrio* (BIdrjo), *vivir* (biBIR)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Shkronjat ch tingëllojnë si ç: *chimenea* (çimeNEa)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Shkronja c para e dhe i në Spanjë shqiptohet si th: *cocina* (koTHIna), *encender* (enthenDER)."
+      },
+      {
+       "id": "i.6",
+       "lv": "Shkronja j shqiptohet si h: *tejado* (teHAdo)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Ushtrim",
+   "intro": "Ku? — *en*, për ku? — *a* (*al*). Mbaj mend: *de* + *el* = *del*.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "es": "El lobo vive ... el bosque.",
+       "answer": "El lobo vive en el bosque."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "es": "Este hombre vive ... la casa.",
+       "answer": "Este hombre vive en la casa."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "es": "El deshollinador está ... el tejado.",
+       "answer": "El deshollinador está en el tejado."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "es": "El granjero trabaja ... el campo.",
+       "answer": "El granjero trabaja en el campo."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "es": "La granjera trabaja ... el prado.",
+       "answer": "La granjera trabaja en el prado."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "es": "El leñador sierra la madera ... el granero.",
+       "answer": "El leñador sierra la madera en el granero."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "es": "El alumno pone el vaso ... la cómoda.",
+       "answer": "El alumno pone el vaso en la cómoda."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "es": "El cazador va ... bosque.",
+       "answer": "El cazador va al bosque."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "es": "El gato se mete debajo ... banco.",
+       "answer": "El gato se mete debajo del banco."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "es": "La pelota rueda debajo ... armario.",
+       "answer": "La pelota rueda debajo del armario."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "es": "Este hombre cruza ... puente.",
+       "answer": "Este hombre cruza el puente."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "es": "Aquel hombre está debajo ... puente.",
+       "answer": "Aquel hombre está debajo del puente."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "es": "Hay un espejo ... la pared.",
+       "answer": "Hay un espejo en la pared."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "es": "El hermano pone el jarrón delante ... espejo.",
+       "answer": "El hermano pone el jarrón delante del espejo."
+      },
+      {
+       "id": "f.15",
+       "type": "fill",
+       "es": "Al niño le gusta ir ... la calle.",
+       "answer": "Al niño le gusta ir a la calle."
+      },
+      {
+       "id": "f.16",
+       "type": "fill",
+       "es": "Al niño le gusta jugar ... la calle.",
+       "answer": "Al niño le gusta jugar en la calle."
+      },
+      {
+       "id": "f.17",
+       "type": "fill",
+       "es": "Al niño le gusta jugar ... el jardín.",
+       "answer": "Al niño le gusta jugar en el jardín."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Përkthe",
+   "intro": "Thuaje spanjisht. Përgjigjja shihet pastaj në kartelë.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Çfarë është e lartë?",
+       "es": "¿Qué es alto?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Sa kate ka shtëpia?",
+       "es": "¿Cuántas plantas tiene la casa?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Ku ka dritare dhe dyer?",
+       "es": "¿Dónde hay ventanas y puertas?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Prej çfarë janë muret?",
+       "es": "¿De qué son los muros?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Prej çfarë janë dyert?",
+       "es": "¿De qué son las puertas?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Prej çfarë janë dritaret?",
+       "es": "¿De qué son las ventanas?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Ku ka dhjetë banesa?",
+       "es": "¿Dónde hay diez pisos?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Çfarë ka çdo banesë?",
+       "es": "¿Qué tiene cada piso?",
+       "also": [
+        "¿Qué hay en cada piso?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Ku është bodrumi?",
+       "es": "¿Dónde está el sótano?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ku është papafingoja?",
+       "es": "¿Dónde está el desván?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Ku ka tre oxhaqe?",
+       "es": "¿Dónde hay tres chimeneas?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Për ku ngjitet oxhakpastruesi?",
+       "es": "¿Adónde sube el deshollinador?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Ku qëndron ai?",
+       "es": "¿Dónde está?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Çfarë bën ai?",
+       "es": "¿Qué hace?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Çfarë ka qyteti?",
+       "es": "¿Qué tiene la ciudad?"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Ku ka shumë banesa?",
+       "es": "¿Dónde hay muchos pisos?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Ku jetojnë shumë njerëz?",
+       "es": "¿Dónde viven muchas personas?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Kush punon?",
+       "es": "¿Quién trabaja?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Kush duhet të punojë?",
+       "es": "¿Quién tiene que trabajar?"
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Në cilin kat banon ti?",
+       "es": "¿En qué planta vives?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Ku duhet t’i mbartësh drutë?",
+       "es": "¿Adónde tienes que llevar la leña?"
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Ku i fut drutë?",
+       "es": "¿Dónde metes la leña?"
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Çfarë ndez ti?",
+       "es": "¿Qué enciendes?"
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Çfarë digjet me flakë të çelët?",
+       "es": "¿Qué arde con una llama clara?"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

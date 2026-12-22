@@ -1,0 +1,310 @@
+{
+ "id": "pagePronouns",
+ "title": "Përemrat",
+ "subtitle": "yo, tú, él …; me, te, lo, la …; me, te, le …",
+ "intro": "Trajtat e përemrave: kush? (kryefjala), kë? dhe kujt? (kundrinori) dhe trajta pas parafjalës.",
+ "sections": [
+  {
+   "key": "kas",
+   "title": "Kush? — kryefjala",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.1",
+       "es": "yo",
+       "lv": "es"
+      },
+      {
+       "id": "n.2",
+       "es": "tú",
+       "lv": "ti"
+      },
+      {
+       "id": "n.3",
+       "es": "él",
+       "lv": "ai"
+      },
+      {
+       "id": "n.4",
+       "es": "ella",
+       "lv": "ajo"
+      },
+      {
+       "id": "n.5",
+       "es": "usted",
+       "lv": "Ju (me mirësjellje, për një njeri)"
+      },
+      {
+       "id": "n.6",
+       "es": "nosotros, nosotras",
+       "lv": "ne"
+      },
+      {
+       "id": "n.7",
+       "es": "vosotros, vosotras",
+       "lv": "ju"
+      },
+      {
+       "id": "n.8",
+       "es": "ellos",
+       "lv": "ata"
+      },
+      {
+       "id": "n.9",
+       "es": "ellas",
+       "lv": "ato"
+      },
+      {
+       "id": "n.10",
+       "es": "ustedes",
+       "lv": "Ju (me mirësjellje, për disa njerëz)"
+      },
+      {
+       "id": "n.11",
+       "lv": "Kur kryefjala është një send, në spanjisht përemri zakonisht lihet jashtë: *Está aquí.* — Është këtu."
+      },
+      {
+       "id": "n.12",
+       "lv": "*nosotras*, *vosotras* thuhet kur të gjitha janë gra."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ko",
+   "title": "Kë? Çfarë? — kundrinori i drejtë",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.1",
+       "es": "me",
+       "lv": "mua (më)"
+      },
+      {
+       "id": "a.2",
+       "es": "te",
+       "lv": "ty (të)"
+      },
+      {
+       "id": "a.3",
+       "es": "lo",
+       "lv": "atë (e) — një burrë ose një send i gjinisë mashkullore"
+      },
+      {
+       "id": "a.4",
+       "es": "la",
+       "lv": "atë (e) — një grua ose një send i gjinisë femërore"
+      },
+      {
+       "id": "a.5",
+       "es": "nos",
+       "lv": "ne (na)"
+      },
+      {
+       "id": "a.6",
+       "es": "os",
+       "lv": "ju"
+      },
+      {
+       "id": "a.7",
+       "es": "los",
+       "lv": "ata (i)"
+      },
+      {
+       "id": "a.8",
+       "es": "las",
+       "lv": "ato (i)"
+      },
+      {
+       "id": "a.9",
+       "es": "lo, la",
+       "lv": "Ju (me mirësjellje: *usted*)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kam",
+   "title": "Kujt? — kundrinori i zhdrejtë",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "me",
+       "lv": "mua (më)"
+      },
+      {
+       "id": "d.2",
+       "es": "te",
+       "lv": "ty (të)"
+      },
+      {
+       "id": "d.3",
+       "es": "le",
+       "lv": "atij, asaj (i); Juve (me mirësjellje)"
+      },
+      {
+       "id": "d.4",
+       "es": "nos",
+       "lv": "neve (na)"
+      },
+      {
+       "id": "d.5",
+       "es": "os",
+       "lv": "juve (ju)"
+      },
+      {
+       "id": "d.6",
+       "es": "les",
+       "lv": "atyre (u); Juve (me mirësjellje)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "priev",
+   "title": "Pas parafjalës",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Pas parafjalës (*para*, *con*, *de*, *a* …) përdoren këto trajta."
+      },
+      {
+       "id": "p.1",
+       "es": "para mí",
+       "lv": "për mua"
+      },
+      {
+       "id": "p.2",
+       "es": "para ti",
+       "lv": "për ty"
+      },
+      {
+       "id": "p.3",
+       "es": "para él, para ella",
+       "lv": "atij, asaj (i)"
+      },
+      {
+       "id": "p.4",
+       "es": "para usted",
+       "lv": "për Ju"
+      },
+      {
+       "id": "p.5",
+       "es": "para nosotros",
+       "lv": "neve (na)"
+      },
+      {
+       "id": "p.6",
+       "es": "para vosotros",
+       "lv": "juve (ju)"
+      },
+      {
+       "id": "p.7",
+       "es": "para ellos, para ellas",
+       "lv": "atyre (u)"
+      },
+      {
+       "id": "p.8",
+       "es": "conmigo, contigo",
+       "lv": "me mua, me ty (mësimi 17)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izvele",
+   "title": "Si ta zgjedhësh trajtën?",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.1",
+       "es": "yo, tú, él …",
+       "lv": "kush e bën? — kryefjala",
+       "rule": "kush?"
+      },
+      {
+       "id": "k.2",
+       "es": "me, te, lo, la …",
+       "lv": "kë? çfarë? — kundrinori i drejtë",
+       "rule": "kë? çfarë?"
+      },
+      {
+       "id": "k.3",
+       "es": "me, te, le, les …",
+       "lv": "kujt? — kundrinori i zhdrejtë",
+       "rule": "kujt?"
+      },
+      {
+       "id": "k.4",
+       "lv": "Në spanjisht kryefjala shpesh lihet jashtë, sepse mbaresa e foljes e tregon vetë kush e bën veprimin: *Canto.* — Unë këndoj."
+      },
+      {
+       "id": "k.5",
+       "lv": "*me*, *te*, *lo*, *le* … qëndrojnë para foljes: *Te veo.* Pas trajtës bazë dhe pas urdhërores ato ngjiten në fund të fjalës: *Quiero verte.* — Unë dua të të shoh."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "piemeri",
+   "title": "Shembuj",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e.1",
+       "es": "Te veo.",
+       "lv": "Unë të shoh."
+      },
+      {
+       "id": "e.2",
+       "es": "Lo veo.",
+       "lv": "Unë e shoh atë (një burrë)."
+      },
+      {
+       "id": "e.3",
+       "es": "La veo.",
+       "lv": "Unë e shoh atë (një grua)."
+      },
+      {
+       "id": "e.4",
+       "es": "Te ayudo.",
+       "lv": "Unë të ndihmoj."
+      },
+      {
+       "id": "e.5",
+       "es": "Le doy un libro.",
+       "lv": "Unë i jap atij një libër."
+      },
+      {
+       "id": "e.6",
+       "es": "Os damos las gracias.",
+       "lv": "Ne ju falënderojmë."
+      },
+      {
+       "id": "e.7",
+       "es": "Me gusta la sopa.",
+       "lv": "Mua më pëlqen supa."
+      },
+      {
+       "id": "e.8",
+       "lv": "Shiko foljen dhe pyet: kë? apo kujt? *ver* (shoh) — kë?, *dar* (jap) — kujt?"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

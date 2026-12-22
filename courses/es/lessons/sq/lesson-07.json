@@ -1,0 +1,454 @@
+{
+ "id": "lesson7",
+ "title": "Mësimi 7",
+ "subtitle": "Mënyra urdhërore, forma e mirësjelljes dhe shumësi",
+ "intro": "Mësimi i shtatë: mënyra urdhërore, forma e mirësjelljes dhe shumësi.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogë / fjali",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Luis, ¡canta una canción! ¿Qué haces? Canto una canción.",
+       "lv": "Luis, këndo një këngë! Çfarë bën ti? Unë këndoj një këngë."
+      },
+      {
+       "id": "d.2",
+       "es": "Luis y Elena, ¡cantad una canción! ¿Qué hacéis? Cantamos una canción.",
+       "lv": "Luis dhe Elena, këndoni një këngë! Çfarë bëni ju? Ne këndojmë një këngë."
+      },
+      {
+       "id": "d.3",
+       "es": "Señora García, ¡cante una canción, por favor! ¿Qué hace usted? Canto una canción.",
+       "lv": "Zonja Garsia, këndoni një këngë, ju lutem! Çfarë bëni Ju? Unë këndoj një këngë."
+      },
+      {
+       "id": "d.4",
+       "es": "Luis, ¡cuenta los platos! ¿Qué hace Luis? Cuenta los platos.",
+       "lv": "Luis, numëro pjatat! Çfarë bën Luisi? Ai numëron pjatat."
+      },
+      {
+       "id": "d.5",
+       "es": "Luis y Elena, ¡contad los platos! ¿Qué hacen Luis y Elena? Cuentan los platos.",
+       "lv": "Luis dhe Elena, numëroni pjatat! Çfarë bëjnë Luisi dhe Elena? Ata numërojnë pjatat."
+      },
+      {
+       "id": "d.6",
+       "es": "Señora García, ¡cuente los platos, por favor!",
+       "lv": "Zonja Garsia, numëroni pjatat, ju lutem!"
+      },
+      {
+       "id": "d.7",
+       "es": "Luis, ¡abre la ventana! ¿Qué hace Luis? Abre la ventana.",
+       "lv": "Luis, hap dritaren! Çfarë bën Luisi? Ai hap dritaren."
+      },
+      {
+       "id": "d.8",
+       "es": "Luis y Elena, ¡abrid las ventanas! ¿Qué hacen Luis y Elena? Abren las ventanas.",
+       "lv": "Luis dhe Elena, hapni dritaret! Çfarë bëjnë Luisi dhe Elena? Ata hapin dritaret."
+      },
+      {
+       "id": "d.9",
+       "es": "Señora García, ¡abra todas las ventanas, por favor!",
+       "lv": "Zonja Garsia, hapni të gjitha dritaret, ju lutem!"
+      },
+      {
+       "id": "d.10",
+       "es": "La señora García abre todas las ventanas.",
+       "lv": "Zonja Garsia hap të gjitha dritaret."
+      },
+      {
+       "id": "d.11",
+       "es": "Es el espejo. Son los espejos.",
+       "lv": "Kjo është pasqyra. Këto janë pasqyrat."
+      },
+      {
+       "id": "d.12",
+       "es": "Es el trapo. Son los trapos.",
+       "lv": "Kjo është lecka. Këto janë leckat."
+      },
+      {
+       "id": "d.13",
+       "es": "Es la pala de cavar. Son las palas de cavar.",
+       "lv": "Kjo është lopata. Këto janë lopatat."
+      },
+      {
+       "id": "d.14",
+       "es": "Es la escoba. Son las escobas.",
+       "lv": "Kjo është fshesa. Këto janë fshesat."
+      },
+      {
+       "id": "d.15",
+       "es": "Es la pala. Son las palas.",
+       "lv": "Kjo është lopatëza. Këto janë lopatëzat."
+      },
+      {
+       "id": "d.16",
+       "es": "Es el cuenco. Son los cuencos.",
+       "lv": "Ky është tasi. Këta janë tasat."
+      },
+      {
+       "id": "d.17",
+       "es": "Es la habitación. Son las habitaciones.",
+       "lv": "Kjo është dhoma. Këto janë dhomat."
+      },
+      {
+       "id": "d.18",
+       "es": "Es la orilla. Son las orillas.",
+       "lv": "Ky është bregu. Këto janë brigjet."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Fjalët",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "cantar",
+       "lv": "këndoj",
+       "ipa": "kanTAR"
+      },
+      {
+       "id": "v.2",
+       "es": "¡canta!",
+       "lv": "këndo!",
+       "ipa": "KANta"
+      },
+      {
+       "id": "v.3",
+       "es": "¡cantad!",
+       "lv": "këndoni! (për miqtë)",
+       "ipa": "kanTAD"
+      },
+      {
+       "id": "v.4",
+       "es": "¡cante usted!",
+       "lv": "këndoni! (me mirësjellje)",
+       "ipa": "KANte usTED"
+      },
+      {
+       "id": "v.5",
+       "es": "la canción",
+       "lv": "këngë",
+       "ipa": "la kanTHJON"
+      },
+      {
+       "id": "v.6",
+       "es": "usted",
+       "lv": "Ju",
+       "ipa": "usTED"
+      },
+      {
+       "id": "v.7",
+       "es": "contar",
+       "lv": "numëroj",
+       "ipa": "konTAR"
+      },
+      {
+       "id": "v.8",
+       "es": "la señora",
+       "lv": "zonjë",
+       "ipa": "la seNJOra"
+      },
+      {
+       "id": "v.9",
+       "es": "abrir",
+       "lv": "hap",
+       "ipa": "aBRIR"
+      },
+      {
+       "id": "v.10",
+       "es": "la ventana",
+       "lv": "dritare",
+       "ipa": "la benTAna"
+      },
+      {
+       "id": "v.11",
+       "es": "todos, todas",
+       "lv": "të gjithë, të gjitha",
+       "ipa": "TOdos, TOdas"
+      },
+      {
+       "id": "v.12",
+       "es": "el espejo",
+       "lv": "pasqyrë",
+       "ipa": "el esPEho"
+      },
+      {
+       "id": "v.13",
+       "es": "el trapo",
+       "lv": "leckë",
+       "ipa": "el TRApo"
+      },
+      {
+       "id": "v.14",
+       "es": "la pala de cavar",
+       "lv": "lopatë",
+       "ipa": "la PAla de kaBAR"
+      },
+      {
+       "id": "v.15",
+       "es": "la escoba",
+       "lv": "fshesë",
+       "ipa": "la esKOba"
+      },
+      {
+       "id": "v.16",
+       "es": "la pala",
+       "lv": "lopatëz",
+       "ipa": "la PAla"
+      },
+      {
+       "id": "v.17",
+       "es": "el cuenco",
+       "lv": "tas",
+       "ipa": "el KUENko"
+      },
+      {
+       "id": "v.18",
+       "es": "la habitación",
+       "lv": "dhomë",
+       "ipa": "la abitaTHJON"
+      },
+      {
+       "id": "v.19",
+       "es": "la orilla",
+       "lv": "breg",
+       "ipa": "la oRIja"
+      },
+      {
+       "id": "v.20",
+       "es": "por favor",
+       "lv": "ju lutem, të lutem",
+       "ipa": "por faBOR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Shqiptimi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Shkronja c para a, o dhe u, si edhe para bashkëtingëlloreve, shqiptohet si k: *canta* (KANta), *escoba* (esKOba), *cuenco* (KUENko)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Shkronja c para e dhe i në Spanjë shqiptohet si th: *canción* (kanTHJON), *habitación* (abitaTHJON)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Shkronja d në fund të fjalës shqiptohet shumë dobët: *usted* (usTED), *cantad* (kanTAD)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "1. Urdhërorja: *tú*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Urdhërorja për një njeri (*tú*) zakonisht është e njëjtë me trajtën *él* të foljes në kohën e tashme."
+      },
+      {
+       "id": "g1.2",
+       "es": "¡canta!, ¡cuenta!, ¡abre!, ¡responde!",
+       "lv": "këndo!, numëro!, hap!, përgjigju!"
+      },
+      {
+       "id": "g1.3",
+       "lv": "Disa folje kanë një urdhërore të shkurtër, dhe ajo duhet mësuar përmendsh."
+      },
+      {
+       "id": "g1.4",
+       "es": "¡ven!, ¡ve!, ¡haz!, ¡sal!",
+       "lv": "eja! (venir), shko! (ir), bëj! (hacer), dil jashtë! (salir)"
+      }
+     ]
+    },
+    {
+     "title": "2. Urdhërorja: *vosotros*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Urdhërorja për disa miq: në vend të -r të trajtës bazë shkruhet -d. Përemri nuk thuhet."
+      },
+      {
+       "id": "g2.2",
+       "es": "¡cantad!, ¡contad!, ¡abrid!, ¡responded!, ¡venid!, ¡id!",
+       "lv": "këndoni!, numëroni!, hapni!, përgjigjuni!, ejani!, shkoni!"
+      }
+     ],
+     "id": "g-vos"
+    },
+    {
+     "title": "3. Forma e mirësjelljes *usted*",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Kur i drejtohemi dikujt me mirësjellje, foljet me -ar marrin mbaresën -e, foljet me -er dhe -ir — mbaresën -a. *usted* mund të vihet pas foljes."
+      },
+      {
+       "id": "g3.2",
+       "es": "¡cante usted!, ¡cuente!, ¡abra!, ¡responda!, ¡venga!, ¡vaya!",
+       "lv": "këndoni!, numëroni!, hapni!, përgjigjuni!, ejani!, shkoni! (me mirësjellje)"
+      },
+      {
+       "id": "g3.3",
+       "lv": "Kur u drejtohemi me mirësjellje disa njerëzve, shtohet -n: *¡canten!, ¡abran!*. Me *usted* dhe *ustedes* folja ka të njëjtën trajtë si me *él* dhe *ellos*: *¿Qué hace usted?*"
+      }
+     ],
+     "id": "g-usted"
+    },
+    {
+     "title": "4. o → ue: *contar*",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Në rrokjen e theksuar në vend të o vjen ue, ashtu si te *jugar* (u → ue)."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo cuento",
+       "lv": "unë numëroj"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú cuentas",
+       "lv": "ti numëron"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella cuenta",
+       "lv": "ai / ajo numëron"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros contamos",
+       "lv": "ne numërojmë"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros contáis",
+       "lv": "ju numëroni"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas cuentan",
+       "lv": "ata / ato numërojnë"
+      }
+     ],
+     "id": "g-contar"
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Ushtrim",
+   "intro": "Thuaj trajtat e urdhërores: ti, ju (për miqtë), Ju (me mirësjellje).",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "preguntar: ¡pregunta! / ¡preguntad! / ¡pregunte!",
+       "lv": "pyes — ti / ju (për miqtë) / Ju (me mirësjellje)"
+      },
+      {
+       "id": "u.2",
+       "es": "responder: ¡responde! / ¡responded! / ¡responda!",
+       "lv": "përgjigjem — ti / ju (për miqtë) / Ju (me mirësjellje)"
+      },
+      {
+       "id": "u.3",
+       "es": "elogiar: ¡elogia! / ¡elogiad! / ¡elogie!",
+       "lv": "lavdëroj — ti / ju (për miqtë) / Ju (me mirësjellje)"
+      },
+      {
+       "id": "u.4",
+       "es": "amar: ¡ama! / ¡amad! / ¡ame!",
+       "lv": "dua — ti / ju (për miqtë) / Ju (me mirësjellje)"
+      },
+      {
+       "id": "u.5",
+       "es": "contar: ¡cuenta! / ¡contad! / ¡cuente!",
+       "lv": "numëroj — ti / ju (për miqtë) / Ju (me mirësjellje)"
+      },
+      {
+       "id": "u.6",
+       "es": "mostrar: ¡muestra! / ¡mostrad! / ¡muestre!",
+       "lv": "tregoj — ti / ju (për miqtë) / Ju (me mirësjellje)"
+      },
+      {
+       "id": "u.7",
+       "es": "dibujar: ¡dibuja! / ¡dibujad! / ¡dibuje!",
+       "lv": "vizatoj — ti / ju (për miqtë) / Ju (me mirësjellje)"
+      },
+      {
+       "id": "u.8",
+       "es": "hacer cuentas: ¡haz cuentas! / ¡haced cuentas! / ¡haga cuentas!",
+       "lv": "llogaris — ti / ju (për miqtë) / Ju (me mirësjellje)"
+      },
+      {
+       "id": "u.9",
+       "es": "trabajar: ¡trabaja! / ¡trabajad! / ¡trabaje!",
+       "lv": "punoj — ti / ju (për miqtë) / Ju (me mirësjellje)"
+      },
+      {
+       "id": "u.10",
+       "es": "venir: ¡ven! / ¡venid! / ¡venga!",
+       "lv": "vij — ti / ju (për miqtë) / Ju (me mirësjellje)"
+      },
+      {
+       "id": "u.11",
+       "es": "ir: ¡ve! / ¡id! / ¡vaya!",
+       "lv": "shkoj — ti / ju (për miqtë) / Ju (me mirësjellje)"
+      },
+      {
+       "id": "u.12",
+       "es": "estar de pie: ¡estate de pie! / ¡estad de pie! / ¡esté de pie!",
+       "lv": "qëndroj në këmbë — ti / ju (për miqtë) / Ju (me mirësjellje)"
+      },
+      {
+       "id": "u.13",
+       "es": "abrir: ¡abre! / ¡abrid! / ¡abra!",
+       "lv": "hap — ti / ju (për miqtë) / Ju (me mirësjellje)"
+      },
+      {
+       "id": "u.14",
+       "es": "cantar: ¡canta! / ¡cantad! / ¡cante!",
+       "lv": "këndoj — ti / ju (për miqtë) / Ju (me mirësjellje)"
+      },
+      {
+       "id": "u.15",
+       "es": "hacer: ¡haz! / ¡haced! / ¡haga!",
+       "lv": "bëj — ti / ju (për miqtë) / Ju (me mirësjellje)"
+      },
+      {
+       "id": "u.16",
+       "es": "coger: ¡coge! / ¡coged! / ¡coja!",
+       "lv": "marr — ti / ju (për miqtë) / Ju (me mirësjellje)"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

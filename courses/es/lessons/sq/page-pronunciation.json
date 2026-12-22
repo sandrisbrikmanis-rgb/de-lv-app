@@ -1,0 +1,344 @@
+{
+ "id": "pagePronunciation",
+ "title": "Shqiptimi: zanoret dhe theksi",
+ "subtitle": "a, e, i, o, u; theksi; diftongjet",
+ "intro": "Në spanjisht ka vetëm pesë zanore, dhe ato tingëllojnë gjithmonë shkurt dhe qartë. Më e rëndësishmja është të dihet cila rrokje theksohet.",
+ "sections": [
+  {
+   "key": "patskani",
+   "title": "Zanoret",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.0",
+       "lv": "Zanoret spanjolle nuk zgjaten kurrë, as në rrokjen e theksuar. Gjatësia e zanores nuk e ndryshon kuptimin. Rrokja e theksuar në kllapa shkruhet me shkronja të mëdha."
+      },
+      {
+       "id": "v.1",
+       "es": "casa",
+       "lv": "shtëpi",
+       "ipa": "KAsa"
+      },
+      {
+       "id": "v.2",
+       "es": "mesa",
+       "lv": "tryezë",
+       "ipa": "MEsa"
+      },
+      {
+       "id": "v.3",
+       "es": "libro",
+       "lv": "libër",
+       "ipa": "LIbro"
+      },
+      {
+       "id": "v.4",
+       "es": "ojo",
+       "lv": "sy",
+       "ipa": "Oho"
+      },
+      {
+       "id": "v.5",
+       "es": "uno",
+       "lv": "një",
+       "ipa": "Uno"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "uzsvars",
+   "title": "Ku bie theksi?",
+   "groups": [
+    {
+     "title": "1. Fjala mbaron me zanore, n ose s",
+     "items": [
+      {
+       "id": "u1.0",
+       "lv": "Theksi bie në rrokjen e parafundit."
+      },
+      {
+       "id": "u1.1",
+       "es": "casa",
+       "lv": "shtëpi",
+       "ipa": "KAsa"
+      },
+      {
+       "id": "u1.2",
+       "es": "hablan",
+       "lv": "ata flasin",
+       "ipa": "Ablan"
+      },
+      {
+       "id": "u1.3",
+       "es": "libros",
+       "lv": "librat",
+       "ipa": "LIbros"
+      }
+     ]
+    },
+    {
+     "title": "2. Fjala mbaron me një bashkëtingëllore tjetër",
+     "items": [
+      {
+       "id": "u2.0",
+       "lv": "Theksi bie në rrokjen e fundit."
+      },
+      {
+       "id": "u2.1",
+       "es": "hablar",
+       "lv": "flas",
+       "ipa": "aBLAR"
+      },
+      {
+       "id": "u2.2",
+       "es": "ciudad",
+       "lv": "qytet",
+       "ipa": "thjuDAD"
+      },
+      {
+       "id": "u2.3",
+       "es": "papel",
+       "lv": "letër (për të shkruar)",
+       "ipa": "paPEL"
+      }
+     ]
+    },
+    {
+     "title": "3. Shenja e theksit",
+     "items": [
+      {
+       "id": "u3.0",
+       "lv": "Nëse fjala nuk i ndjek rregullat 1 dhe 2, mbi zanoren e theksuar vihet shenja (´)."
+      },
+      {
+       "id": "u3.1",
+       "es": "café",
+       "lv": "kafe",
+       "ipa": "kaFE"
+      },
+      {
+       "id": "u3.2",
+       "es": "lápiz",
+       "lv": "laps",
+       "ipa": "LApith"
+      },
+      {
+       "id": "u3.3",
+       "es": "árbol",
+       "lv": "pemë",
+       "ipa": "ARbol"
+      },
+      {
+       "id": "u3.4",
+       "es": "canción",
+       "lv": "këngë",
+       "ipa": "kanTHJON"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "zime",
+   "title": "Shenja e theksit e ndryshon kuptimin",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "z.1",
+       "es": "tú — tu",
+       "lv": "ti — yt"
+      },
+      {
+       "id": "z.2",
+       "es": "él — el",
+       "lv": "ai — nyja"
+      },
+      {
+       "id": "z.3",
+       "es": "sí — si",
+       "lv": "po — nëse"
+      },
+      {
+       "id": "z.4",
+       "es": "sé — se",
+       "lv": "unë di — veten, vetes"
+      },
+      {
+       "id": "z.5",
+       "es": "qué — que",
+       "lv": "çfarë? — që, se"
+      },
+      {
+       "id": "z.6",
+       "lv": "Fjalët pyetëse në pyetje e kanë gjithmonë shenjën e theksit: *¿qué?*, *¿quién?*, *¿dónde?*, *¿cuándo?*, *¿cómo?*, *¿cuánto?*"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "divskani",
+   "title": "Diftongjet",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "w.0",
+       "lv": "Nëse i ose u qëndron pranë a, e ose o, të dyja zanoret shqiptohen në një rrokje."
+      },
+      {
+       "id": "w.1",
+       "es": "hay",
+       "lv": "ka, ndodhet",
+       "ipa": "ai"
+      },
+      {
+       "id": "w.2",
+       "es": "seis",
+       "lv": "gjashtë",
+       "ipa": "seis"
+      },
+      {
+       "id": "w.3",
+       "es": "hoy",
+       "lv": "sot",
+       "ipa": "oi"
+      },
+      {
+       "id": "w.4",
+       "es": "auto",
+       "lv": "makinë",
+       "ipa": "Auto"
+      },
+      {
+       "id": "w.5",
+       "es": "Europa",
+       "lv": "Evropa",
+       "ipa": "euROpa"
+      },
+      {
+       "id": "w.6",
+       "es": "viene",
+       "lv": "ai vjen",
+       "ipa": "BJEne"
+      },
+      {
+       "id": "w.7",
+       "es": "puerta",
+       "lv": "derë",
+       "ipa": "PUERta"
+      },
+      {
+       "id": "w.8",
+       "es": "gracias",
+       "lv": "faleminderit",
+       "ipa": "GRAthjas"
+      },
+      {
+       "id": "w.9",
+       "es": "radio",
+       "lv": "radio",
+       "ipa": "RRAdjo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "atsevisk",
+   "title": "Dy zanore veç e veç",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "x.0",
+       "lv": "Nëse mbi i ose u është shenja e theksit, të dyja zanoret shqiptohen në rrokje të veçanta."
+      },
+      {
+       "id": "x.1",
+       "es": "día",
+       "lv": "ditë",
+       "ipa": "DIa"
+      },
+      {
+       "id": "x.2",
+       "es": "río",
+       "lv": "lumë",
+       "ipa": "RRIo"
+      },
+      {
+       "id": "x.3",
+       "es": "país",
+       "lv": "vend, shtet",
+       "ipa": "paIS"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "lekcijas",
+   "title": "Shënime për shqiptimin në mësimet 1 dhe 2",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "l.1",
+       "lv": "Shkronja v shqiptohet njësoj si b: *venir* (beNIR)."
+      },
+      {
+       "id": "l.2",
+       "lv": "Shkronjat ll shqiptohen si j: *ella* (Eja)."
+      },
+      {
+       "id": "l.3",
+       "lv": "Shkronjat qu shqiptohen si k: *quién* (kjen)."
+      },
+      {
+       "id": "l.4",
+       "lv": "Shkronja j shqiptohet si h: *jugar* (huGAR), *trabajar* (trabaHAR)."
+      },
+      {
+       "id": "l.5",
+       "lv": "Shkronja h nuk shqiptohet: *hacer* (aTHER)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kopsavilkums",
+   "title": "Përmbledhje",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s.1",
+       "lv": "5 zanoret — a, e, i, o, u — gjithmonë të shkurtra dhe të qarta."
+      },
+      {
+       "id": "s.2",
+       "lv": "Në fund zanore, n ose s → theksi në rrokjen e parafundit."
+      },
+      {
+       "id": "s.3",
+       "lv": "Në fund një bashkëtingëllore tjetër → theksi në rrokjen e fundit."
+      },
+      {
+       "id": "s.4",
+       "lv": "Përndryshe theksin e tregon shenja: *café*, *lápiz*."
+      },
+      {
+       "id": "s.5",
+       "lv": "i dhe u pranë a, e, o → një rrokje; *día*, *río* → dy rrokje."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

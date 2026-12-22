@@ -1,0 +1,788 @@
+{
+ "id": "lesson16",
+ "title": "Mësimi 16",
+ "subtitle": "kujt? — a, le / les, dar, acercarse",
+ "intro": "Mësimi i gjashtëmbëdhjetë: kujt? (a, al, le, les), dar, acercarse dhe ushtrime.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekst / Lexim",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿A quién le regala el padre un libro?",
+       "lv": "Kujt i dhuron babai një libër?"
+      },
+      {
+       "id": "d.2",
+       "es": "El padre le regala un libro al hijo.",
+       "lv": "Babai i dhuron djalit një libër."
+      },
+      {
+       "id": "d.3",
+       "es": "El padre les regala libros a los hijos.",
+       "lv": "Babai u dhuron djemve libra."
+      },
+      {
+       "id": "d.4",
+       "es": "¿A quién se acerca la madre?",
+       "lv": "Kujt i afrohet nëna?"
+      },
+      {
+       "id": "d.5",
+       "es": "La madre se acerca a la hija.",
+       "lv": "Nëna i afrohet vajzës."
+      },
+      {
+       "id": "d.6",
+       "es": "La madre se acerca a las hijas.",
+       "lv": "Nëna u afrohet vajzave."
+      },
+      {
+       "id": "d.7",
+       "es": "¿A quién le da la granjera pan y leche?",
+       "lv": "Kujt i jep fermerja bukë dhe qumësht?"
+      },
+      {
+       "id": "d.8",
+       "es": "La granjera le da pan y leche al niño.",
+       "lv": "Fermerja i jep fëmijës bukë dhe qumësht."
+      },
+      {
+       "id": "d.9",
+       "es": "La granjera les da pan y leche a los niños.",
+       "lv": "Fermerja u jep fëmijëve bukë dhe qumësht."
+      },
+      {
+       "id": "d.10",
+       "es": "¿A quién obedecen los niños?",
+       "lv": "Kujt i binden fëmijët?"
+      },
+      {
+       "id": "d.11",
+       "es": "Obedecen a los padres.",
+       "lv": "Ata u binden prindërve."
+      },
+      {
+       "id": "d.12",
+       "es": "¿A quién obedece el perro?",
+       "lv": "Kujt i bindet qeni?"
+      },
+      {
+       "id": "d.13",
+       "es": "El perro obedece al granjero.",
+       "lv": "Qeni i bindet fermerit."
+      },
+      {
+       "id": "d.14",
+       "es": "¿A quién pertenecen los campos, los prados y los bosques?",
+       "lv": "Kujt i përkasin fushat, livadhet dhe pyjet?"
+      },
+      {
+       "id": "d.15",
+       "es": "Los campos, los prados y los bosques pertenecen a los campesinos y a las campesinas.",
+       "lv": "Fushat, livadhet dhe pyjet u përkasin fshatarëve dhe fshatareve."
+      },
+      {
+       "id": "d.16",
+       "es": "¿A quién sigue el perro?",
+       "lv": "Kë ndjek qeni?"
+      },
+      {
+       "id": "d.17",
+       "es": "El perro sigue al cazador.",
+       "lv": "Qeni ndjek gjahtarin."
+      },
+      {
+       "id": "d.18",
+       "es": "El perro es fiel al cazador.",
+       "lv": "Qeni i është besnik gjahtarit."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Fjalët",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "¿a quién?",
+       "lv": "kujt?",
+       "ipa": "a KJEN"
+      },
+      {
+       "id": "v.2",
+       "es": "regalar",
+       "lv": "dhuroj",
+       "ipa": "regaLAR"
+      },
+      {
+       "id": "v.3",
+       "es": "al hijo",
+       "lv": "djalit",
+       "ipa": "al Iho"
+      },
+      {
+       "id": "v.4",
+       "es": "a los hijos",
+       "lv": "djemve",
+       "ipa": "a los Ihos"
+      },
+      {
+       "id": "v.5",
+       "es": "acercarse",
+       "lv": "afrohem",
+       "ipa": "atherKARse"
+      },
+      {
+       "id": "v.6",
+       "es": "yo me acerco",
+       "lv": "unë afrohem",
+       "ipa": "jo me aTHERko"
+      },
+      {
+       "id": "v.7",
+       "es": "tú te acercas",
+       "lv": "ti afrohesh",
+       "ipa": "tu te aTHERkas"
+      },
+      {
+       "id": "v.8",
+       "es": "dar",
+       "lv": "jap",
+       "ipa": "dar"
+      },
+      {
+       "id": "v.9",
+       "es": "yo doy",
+       "lv": "unë jap",
+       "ipa": "jo doi"
+      },
+      {
+       "id": "v.10",
+       "es": "tú das",
+       "lv": "ti jep",
+       "ipa": "tu das"
+      },
+      {
+       "id": "v.11",
+       "es": "él da",
+       "lv": "ai jep",
+       "ipa": "el da"
+      },
+      {
+       "id": "v.12",
+       "es": "la granjera",
+       "lv": "fermere",
+       "ipa": "la granHEra"
+      },
+      {
+       "id": "v.13",
+       "es": "el pan",
+       "lv": "bukë",
+       "ipa": "el pan"
+      },
+      {
+       "id": "v.14",
+       "es": "la leche",
+       "lv": "qumësht",
+       "ipa": "la LEçe"
+      },
+      {
+       "id": "v.15",
+       "es": "obedecer",
+       "lv": "bindem",
+       "ipa": "obedeTHER"
+      },
+      {
+       "id": "v.16",
+       "es": "el granjero",
+       "lv": "fermer",
+       "ipa": "el granHEro"
+      },
+      {
+       "id": "v.17",
+       "es": "pertenecer",
+       "lv": "i përkas",
+       "ipa": "perteneTHER"
+      },
+      {
+       "id": "v.18",
+       "es": "el campo",
+       "lv": "fushë, arë",
+       "ipa": "el KAMpo"
+      },
+      {
+       "id": "v.19",
+       "es": "los campos",
+       "lv": "fushat, arat",
+       "ipa": "los KAMpos"
+      },
+      {
+       "id": "v.20",
+       "es": "el prado",
+       "lv": "livadh",
+       "ipa": "el PRAdo"
+      },
+      {
+       "id": "v.21",
+       "es": "los prados",
+       "lv": "livadhet",
+       "ipa": "los PRAdos"
+      },
+      {
+       "id": "v.22",
+       "es": "el bosque",
+       "lv": "pyll",
+       "ipa": "el BOSke"
+      },
+      {
+       "id": "v.23",
+       "es": "los bosques",
+       "lv": "pyjet",
+       "ipa": "los BOSkes"
+      },
+      {
+       "id": "v.24",
+       "es": "el campesino",
+       "lv": "fshatar",
+       "ipa": "el kampeSIno"
+      },
+      {
+       "id": "v.25",
+       "es": "la campesina",
+       "lv": "fshatare",
+       "ipa": "la kampeSIna"
+      },
+      {
+       "id": "v.26",
+       "es": "seguir",
+       "lv": "ndjek",
+       "ipa": "seGIR"
+      },
+      {
+       "id": "v.27",
+       "es": "el cazador",
+       "lv": "gjahtar",
+       "ipa": "el kathaDOR"
+      },
+      {
+       "id": "v.28",
+       "es": "fiel",
+       "lv": "besnik",
+       "ipa": "fjel"
+      },
+      {
+       "id": "v.29",
+       "es": "le",
+       "lv": "atij, asaj (i)",
+       "ipa": "le"
+      },
+      {
+       "id": "v.30",
+       "es": "les",
+       "lv": "atyre (u)",
+       "ipa": "les"
+      },
+      {
+       "id": "v.31",
+       "es": "los padres",
+       "lv": "prindërit (edhe: baballarët)",
+       "ipa": "los PAdres"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "Kujt? — *¿a quién?*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Në spanjisht emri nuk ndryshon. Ajo që në shqip shprehet me rasën dhanore (kujt?), në spanjisht shprehet me parafjalën *a*: *¿a quién?* — kujt?"
+      },
+      {
+       "id": "g1.2",
+       "es": "¿A quién le da pan la granjera?",
+       "lv": "Kujt i jep bukë fermerja?"
+      },
+      {
+       "id": "g1.3",
+       "es": "La granjera le da pan al niño.",
+       "lv": "Fermerja i jep bukë fëmijës."
+      }
+     ],
+     "id": "g-aquien"
+    },
+    {
+     "title": "Njëjësi",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "*a* + *el* bashkohen në një fjalë: *al*. *a la* mbeten dy fjalë."
+      },
+      {
+       "id": "g2.1",
+       "es": "el hijo → al hijo",
+       "lv": "djali → djalit"
+      },
+      {
+       "id": "g2.2",
+       "es": "la hija → a la hija",
+       "lv": "vajza → vajzës"
+      },
+      {
+       "id": "g2.3",
+       "es": "el niño → al niño",
+       "lv": "fëmija → fëmijës"
+      },
+      {
+       "id": "g2.4",
+       "es": "un hijo → a un hijo",
+       "lv": "një djalë → një djali"
+      },
+      {
+       "id": "g2.5",
+       "es": "una madre → a una madre",
+       "lv": "një nënë → një nëne"
+      }
+     ],
+     "id": "g-vsk"
+    },
+    {
+     "title": "Shumësi",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Në shumës *a* nuk bashkohet me nyjën."
+      },
+      {
+       "id": "g3.1",
+       "es": "los hijos → a los hijos",
+       "lv": "djemtë → djemve"
+      },
+      {
+       "id": "g3.2",
+       "es": "las hijas → a las hijas",
+       "lv": "vajzat → vajzave"
+      },
+      {
+       "id": "g3.3",
+       "es": "los niños → a los niños",
+       "lv": "fëmijët → fëmijëve"
+      }
+     ],
+     "id": "g-dsk"
+    },
+    {
+     "title": "*le* dhe *les*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Kur i japim, i dhurojmë ose i themi dikujt diçka, në spanjisht para foljes zakonisht vihet edhe *le* (atij, asaj) ose *les* (atyre) — edhe nëse njeriu përmendet në fund të fjalisë. Kështu bën edhe shqipja: “i jap djalit”, “u jap djemve”."
+      },
+      {
+       "id": "g4.2",
+       "es": "El padre le regala un libro al hijo.",
+       "lv": "Babai i dhuron djalit një libër."
+      },
+      {
+       "id": "g4.3",
+       "es": "El padre les regala libros a los hijos.",
+       "lv": "Babai u dhuron djemve libra."
+      }
+     ],
+     "id": "g-le"
+    },
+    {
+     "title": "Kë? dhe kujt? për njerëzit",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Kur flasim për njerëz, në spanjisht edhe “kë?”, edhe “kujt?” shprehen me *a* (mësimet 5 dhe 8). Prandaj *llamar al hijo* — thërras djalin, por *acercarse al hijo* — i afrohem djalit."
+      },
+      {
+       "id": "g5.2",
+       "es": "El padre llama al hijo.",
+       "lv": "Babai thërret djalin."
+      },
+      {
+       "id": "g5.3",
+       "es": "El padre se acerca al hijo.",
+       "lv": "Babai i afrohet djalit."
+      }
+     ],
+     "id": "g-kokam"
+    },
+    {
+     "title": "*dar* — jap",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "Në vetën “unë” *dar* ka trajtën *doy*, trajtat e tjera janë të rregullta."
+      },
+      {
+       "id": "g6.1",
+       "es": "yo doy",
+       "lv": "unë jap"
+      },
+      {
+       "id": "g6.2",
+       "es": "tú das",
+       "lv": "ti jep"
+      },
+      {
+       "id": "g6.3",
+       "es": "él / ella da",
+       "lv": "ai / ajo jep"
+      },
+      {
+       "id": "g6.4",
+       "es": "nosotros damos",
+       "lv": "ne japim"
+      },
+      {
+       "id": "g6.5",
+       "es": "vosotros dais",
+       "lv": "ju jepni"
+      },
+      {
+       "id": "g6.6",
+       "es": "ellos / ellas dan",
+       "lv": "ata / ato japin"
+      }
+     ],
+     "id": "g-dar"
+    },
+    {
+     "title": "*acercarse* — afrohem",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Folje vetvetore (si *sentarse*, mësimi 5); pas saj vjen *a*: *acercarse a* — i afrohem dikujt."
+      },
+      {
+       "id": "g7.1",
+       "es": "yo me acerco",
+       "lv": "unë afrohem"
+      },
+      {
+       "id": "g7.2",
+       "es": "tú te acercas",
+       "lv": "ti afrohesh"
+      },
+      {
+       "id": "g7.3",
+       "es": "él / ella se acerca",
+       "lv": "ai / ajo afrohet"
+      },
+      {
+       "id": "g7.4",
+       "es": "nosotros nos acercamos",
+       "lv": "ne afrohemi"
+      },
+      {
+       "id": "g7.5",
+       "es": "vosotros os acercáis",
+       "lv": "ju afroheni"
+      },
+      {
+       "id": "g7.6",
+       "es": "ellos / ellas se acercan",
+       "lv": "ata / ato afrohen"
+      }
+     ],
+     "id": "g-acercarse"
+    },
+    {
+     "title": "Trajta që duhen mbajtur mend",
+     "items": [
+      {
+       "id": "g8.1",
+       "es": "seguir → yo sigo, tú sigues, él sigue",
+       "lv": "ndjek (e → i, si te *decir*)"
+      },
+      {
+       "id": "g8.2",
+       "es": "obedecer → yo obedezco, tú obedeces",
+       "lv": "bindem"
+      },
+      {
+       "id": "g8.3",
+       "es": "pertenecer → pertenece, pertenecen",
+       "lv": "i përkas"
+      }
+     ],
+     "id": "g-formas"
+    },
+    {
+     "title": "Pa nyje",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Fjalë që shpesh përdoren pa nyjë: *pan* (bukë), *leche* (qumësht)."
+      },
+      {
+       "id": "g9.2",
+       "es": "La granjera da pan y leche.",
+       "lv": "Fermerja jep bukë dhe qumësht."
+      }
+     ],
+     "id": "g-bez"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Shqiptimi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Shkronjat gu para e dhe i shqiptohen si g, u nuk shqiptohet: *seguir* (seGIR), *sigue* (SIge)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Shkronja c para e dhe i, si edhe shkronja z, në Spanjë shqiptohen si th: *obedecer* (obedeTHER), *cazador* (kathaDOR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Shkronja j shqiptohet si h: *granjero* (granHEro), *hijo* (Iho)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Shkronja h nuk shqiptohet: *hijo* (Iho)."
+      },
+      {
+       "id": "i.5",
+       "lv": "ie tingëllon si je: *fiel* (fjel)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Ushtrim",
+   "intro": "Për njerëzit në spanjisht edhe “kë?”, edhe “kujt?” thuhen me *a*: *al* (a + el) ose *a la*.",
+   "groups": [
+    {
+     "title": "Vendos *al* ose *a la*",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "es": "El padre llama ... hombre.",
+       "answer": "El padre llama al hombre."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "es": "El padre llama ... mujer.",
+       "answer": "El padre llama a la mujer."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "es": "El padre llama ... niño.",
+       "answer": "El padre llama al niño."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "es": "El padre llama ... hijo.",
+       "answer": "El padre llama al hijo."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "es": "El padre llama ... joven.",
+       "answer": "El padre llama a la joven."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "es": "El padre llama ... tía.",
+       "answer": "El padre llama a la tía."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "es": "El padre se acerca ... granjero.",
+       "answer": "El padre se acerca al granjero."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "es": "El padre se acerca ... hija.",
+       "answer": "El padre se acerca a la hija."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "es": "El padre se acerca ... granjera.",
+       "answer": "El padre se acerca a la granjera."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "es": "El padre se acerca ... profesor.",
+       "answer": "El padre se acerca al profesor."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "es": "El padre se acerca ... carpintero.",
+       "answer": "El padre se acerca al carpintero."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "es": "El padre se acerca ... profesora.",
+       "answer": "El padre se acerca a la profesora."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "es": "El padre se acerca ... niña.",
+       "answer": "El padre se acerca a la niña."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "es": "El padre se acerca ... cazador.",
+       "answer": "El padre se acerca al cazador."
+      }
+     ]
+    },
+    {
+     "title": "Ktheje në shumës",
+     "items": [
+      {
+       "id": "u.1",
+       "es": "El padre llama al hombre, a la mujer, al niño, al hijo, a la joven, a la tía. → El padre llama a los hombres, a las mujeres, a los niños, a los hijos, a las jóvenes, a las tías.",
+       "lv": "njëjësi → shumësi"
+      },
+      {
+       "id": "u.2",
+       "es": "El padre se acerca al granjero, a la hija, a la granjera, al profesor, al carpintero, a la profesora, a la niña, al cazador. → El padre se acerca a los granjeros, a las hijas, a las granjeras, a los profesores, a los carpinteros, a las profesoras, a las niñas, a los cazadores.",
+       "lv": "njëjësi → shumësi"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Përkthe",
+   "intro": "Thuaje spanjisht. Përgjigjja shihet pastaj në kartelë.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kë thërret babai?",
+       "es": "¿A quién llama el padre?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ai thërret djalin dhe vajzën.",
+       "es": "Llama al hijo y a la hija."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kujt i përket ky pyll?",
+       "es": "¿A quién pertenece este bosque?",
+       "also": [
+        "¿De quién es este bosque?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Ky pyll i përket fshatarit.",
+       "es": "Este bosque pertenece al campesino.",
+       "also": [
+        "Este bosque es del campesino."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Kujt i bindet qeni?",
+       "es": "¿A quién obedece el perro?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Qeni u bindet fermerëve dhe fermereve.",
+       "es": "El perro obedece a los granjeros y a las granjeras."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Sa qen ka gjahtari?",
+       "es": "¿Cuántos perros tiene el cazador?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Gjahtari ka pesë qen.",
+       "es": "El cazador tiene cinco perros."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Si është qeni?",
+       "es": "¿Cómo es el perro?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Qeni është besnik.",
+       "es": "El perro es fiel."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Si janë qentë?",
+       "es": "¿Cómo son los perros?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Qentë janë besnikë.",
+       "es": "Los perros son fieles."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Kush u afrohet nxënësve dhe nxënëseve?",
+       "es": "¿Quién se acerca a los alumnos y a las alumnas?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Mësuesi u afrohet nxënësve dhe nxënëseve.",
+       "es": "El profesor se acerca a los alumnos y a las alumnas."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

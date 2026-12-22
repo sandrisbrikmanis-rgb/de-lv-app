@@ -1,0 +1,752 @@
+{
+ "id": "lesson17",
+ "title": "Mësimi 17",
+ "subtitle": "con, ¿con qué? / ¿con quién?, volver a",
+ "intro": "Mësimi i shtatëmbëdhjetë: con (me), ¿con qué? / ¿con quién?, conmigo / contigo dhe volver a (përsëri).",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekst / Lexim",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "El niño tiene una pala.",
+       "lv": "Djali ka një lopatë."
+      },
+      {
+       "id": "d.2",
+       "es": "Quiere cavar un hoyo.",
+       "lv": "Ai do të gërmojë një gropë."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Con qué cava el hoyo?",
+       "lv": "Me çfarë e gërmon ai gropën?"
+      },
+      {
+       "id": "d.4",
+       "es": "Cava el hoyo con la pala.",
+       "lv": "Ai e gërmon gropën me lopatë."
+      },
+      {
+       "id": "d.5",
+       "es": "La niña tiene una pelota.",
+       "lv": "Vajza ka një top."
+      },
+      {
+       "id": "d.6",
+       "es": "La niña juega con la pelota.",
+       "lv": "Vajza luan me topin."
+      },
+      {
+       "id": "d.7",
+       "es": "Lanza la pelota.",
+       "lv": "Ajo hedh topin."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Con qué vuelve a atrapar la pelota la niña?",
+       "lv": "Me çfarë e kap përsëri vajza topin?"
+      },
+      {
+       "id": "d.9",
+       "es": "La niña vuelve a atrapar la pelota con las manos.",
+       "lv": "Vajza e kap përsëri topin me duar."
+      },
+      {
+       "id": "d.10",
+       "es": "El conserje tiene una escoba.",
+       "lv": "Pastruesi i shkollës ka një fshesë."
+      },
+      {
+       "id": "d.11",
+       "es": "¿Con qué barre el suelo?",
+       "lv": "Me çfarë e fshin ai dyshemenë?"
+      },
+      {
+       "id": "d.12",
+       "es": "Barre el suelo con la escoba.",
+       "lv": "Ai e fshin dyshemenë me fshesë."
+      },
+      {
+       "id": "d.13",
+       "es": "La conserje tiene un trapo.",
+       "lv": "Pastruesja e shkollës ka një leckë."
+      },
+      {
+       "id": "d.14",
+       "es": "Quita el polvo con el trapo.",
+       "lv": "Ajo e fshin pluhurin me leckë."
+      },
+      {
+       "id": "d.15",
+       "es": "¿Quién ayuda a la conserje?",
+       "lv": "Kush e ndihmon pastruesen?"
+      },
+      {
+       "id": "d.16",
+       "es": "La hermana ayuda a la conserje.",
+       "lv": "Motra e ndihmon pastruesen."
+      },
+      {
+       "id": "d.17",
+       "es": "La conserje le da las gracias a la hermana.",
+       "lv": "Pastruesja e falënderon motrën."
+      },
+      {
+       "id": "d.18",
+       "es": "¿Con quién habla el hermano?",
+       "lv": "Me kë flet vëllai?"
+      },
+      {
+       "id": "d.19",
+       "es": "Habla con el amigo, con la amiga, con la niña.",
+       "lv": "Ai flet me mikun, me miken, me vajzën."
+      },
+      {
+       "id": "d.20",
+       "es": "Habla con los amigos, con las amigas, con las niñas.",
+       "lv": "Ai flet me miqtë, me miket, me vajzat."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Fjalët",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "la pala",
+       "lv": "lopatë",
+       "ipa": "la PAla"
+      },
+      {
+       "id": "v.2",
+       "es": "el hoyo",
+       "lv": "gropë",
+       "ipa": "el Ojo"
+      },
+      {
+       "id": "v.3",
+       "es": "cavar",
+       "lv": "gërmoj",
+       "ipa": "kaBAR"
+      },
+      {
+       "id": "v.4",
+       "es": "¿con qué?",
+       "lv": "me çfarë? (për sende)",
+       "ipa": "kon KE"
+      },
+      {
+       "id": "v.5",
+       "es": "la pelota",
+       "lv": "top",
+       "ipa": "la peLOta"
+      },
+      {
+       "id": "v.6",
+       "es": "lanzar",
+       "lv": "hedh",
+       "ipa": "lanTHAR"
+      },
+      {
+       "id": "v.7",
+       "es": "atrapar",
+       "lv": "kap",
+       "ipa": "atraPAR"
+      },
+      {
+       "id": "v.8",
+       "es": "volver a atrapar",
+       "lv": "kap përsëri",
+       "ipa": "bolBER a atraPAR"
+      },
+      {
+       "id": "v.9",
+       "es": "otra vez",
+       "lv": "përsëri",
+       "ipa": "Otra beth"
+      },
+      {
+       "id": "v.10",
+       "es": "el conserje",
+       "lv": "pastrues (i shkollës)",
+       "ipa": "el konSERhe"
+      },
+      {
+       "id": "v.11",
+       "es": "la conserje",
+       "lv": "pastruese (e shkollës)",
+       "ipa": "la konSERhe"
+      },
+      {
+       "id": "v.12",
+       "es": "la escoba",
+       "lv": "fshesë",
+       "ipa": "la esKOba"
+      },
+      {
+       "id": "v.13",
+       "es": "barrer",
+       "lv": "fshij me fshesë",
+       "ipa": "baRRER"
+      },
+      {
+       "id": "v.14",
+       "es": "el suelo",
+       "lv": "dysheme",
+       "ipa": "el SUElo"
+      },
+      {
+       "id": "v.15",
+       "es": "el trapo",
+       "lv": "leckë",
+       "ipa": "el TRApo"
+      },
+      {
+       "id": "v.16",
+       "es": "limpiar",
+       "lv": "pastroj, fshij",
+       "ipa": "limPJAR"
+      },
+      {
+       "id": "v.17",
+       "es": "quitar el polvo",
+       "lv": "fshij pluhurin",
+       "ipa": "kiTAR el POLbo"
+      },
+      {
+       "id": "v.18",
+       "es": "ayudar",
+       "lv": "ndihmoj",
+       "ipa": "ajuDAR"
+      },
+      {
+       "id": "v.19",
+       "es": "dar las gracias",
+       "lv": "falënderoj",
+       "ipa": "dar las GRAthjas"
+      },
+      {
+       "id": "v.20",
+       "es": "el amigo",
+       "lv": "mik",
+       "ipa": "el aMIgo"
+      },
+      {
+       "id": "v.21",
+       "es": "la amiga",
+       "lv": "mike",
+       "ipa": "la aMIga"
+      },
+      {
+       "id": "v.22",
+       "es": "las amigas",
+       "lv": "miket",
+       "ipa": "las aMIgas"
+      },
+      {
+       "id": "v.23",
+       "es": "con",
+       "lv": "me",
+       "ipa": "kon"
+      },
+      {
+       "id": "v.24",
+       "es": "¿con quién?",
+       "lv": "me kë? (për njerëz)",
+       "ipa": "kon KJEN"
+      },
+      {
+       "id": "v.25",
+       "es": "el polvo",
+       "lv": "pluhur",
+       "ipa": "el POLbo"
+      },
+      {
+       "id": "v.26",
+       "es": "el hermano",
+       "lv": "vëlla",
+       "ipa": "el erMAno"
+      },
+      {
+       "id": "v.27",
+       "es": "la hermana",
+       "lv": "motër",
+       "ipa": "la erMAna"
+      },
+      {
+       "id": "v.28",
+       "es": "conmigo, contigo",
+       "lv": "me mua, me ty",
+       "ipa": "konMIgo, konTIgo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "*con* — me",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Parafjala *con* do të thotë “me”. Në spanjisht emri pas saj nuk ndryshon: *con el amigo* — me mikun, *con los amigos* — me miqtë."
+      }
+     ],
+     "id": "g-con"
+    },
+    {
+     "title": "*¿con quién?* / *¿con qué?*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Ashtu si në shqip (me kë? me çfarë?), edhe në spanjisht ka dy pyetje: *¿con quién?* — për njerëz, *¿con qué?* — për sende."
+      },
+      {
+       "id": "g2.2",
+       "es": "¿Con quién habla el hermano?",
+       "lv": "Me kë flet vëllai?"
+      },
+      {
+       "id": "g2.3",
+       "es": "¿Con qué cava el niño el hoyo?",
+       "lv": "Me çfarë e gërmon djali gropën?"
+      }
+     ],
+     "id": "g-conq"
+    },
+    {
+     "title": "*con* + emër",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "con la pala",
+       "lv": "me lopatën"
+      },
+      {
+       "id": "g3.2",
+       "es": "con la pelota",
+       "lv": "me topin"
+      },
+      {
+       "id": "g3.3",
+       "es": "con la escoba",
+       "lv": "me fshesën"
+      },
+      {
+       "id": "g3.4",
+       "es": "con el trapo",
+       "lv": "me leckën"
+      },
+      {
+       "id": "g3.5",
+       "es": "con la amiga",
+       "lv": "me miken"
+      },
+      {
+       "id": "g3.6",
+       "es": "con la hermana",
+       "lv": "me motrën"
+      },
+      {
+       "id": "g3.7",
+       "es": "con las manos",
+       "lv": "me duart"
+      },
+      {
+       "id": "g3.8",
+       "es": "con los amigos",
+       "lv": "me miqtë"
+      },
+      {
+       "id": "g3.9",
+       "es": "con las amigas",
+       "lv": "me miket"
+      },
+      {
+       "id": "g3.10",
+       "es": "con las niñas",
+       "lv": "me vajzat"
+      }
+     ],
+     "id": "g-conl"
+    },
+    {
+     "title": "*conmigo*, *contigo*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "*con* + *yo* bëhet *conmigo* (me mua), *con* + *tú* bëhet *contigo* (me ty). Trajtat e tjera janë të rregullta: *con él*, *con ella*, *con nosotros*, *con ellos*."
+      },
+      {
+       "id": "g4.2",
+       "es": "¿Juegas conmigo?",
+       "lv": "A luan ti me mua?"
+      },
+      {
+       "id": "g4.3",
+       "es": "Sí, juego contigo.",
+       "lv": "Po, unë luaj me ty."
+      }
+     ],
+     "id": "g-conmigo"
+    },
+    {
+     "title": "*volver a* — përsëri",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "*volver a* + trajta bazë e foljes do të thotë “bëj diçka përsëri”. Në rrokjen e theksuar në vend të o vjen ue (si te *poder*)."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo vuelvo a atrapar",
+       "lv": "unë kap përsëri"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú vuelves a atrapar",
+       "lv": "ti kap përsëri"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella vuelve a atrapar",
+       "lv": "ai / ajo kap përsëri"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros volvemos a atrapar",
+       "lv": "ne kapim përsëri"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros volvéis a atrapar",
+       "lv": "ju kapni përsëri"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas vuelven a atrapar",
+       "lv": "ata / ato kapin përsëri"
+      }
+     ],
+     "id": "g-volver"
+    },
+    {
+     "title": "Foljet e rregullta",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*cavar*, *lanzar*, *atrapar*, *ayudar*, *limpiar* dhe *quitar* zgjedhohen si *cantar* (mësimi 1); *barrer* — si *comer*."
+      },
+      {
+       "id": "g6.2",
+       "es": "yo lanzo, tú lanzas, él lanza",
+       "lv": "unë hedh, ti hedh, ai hedh"
+      },
+      {
+       "id": "g6.3",
+       "es": "yo barro, tú barres, él barre",
+       "lv": "unë fshij, ti fshin, ai fshin"
+      }
+     ],
+     "id": "g-parastie"
+    },
+    {
+     "title": "*barrer* / *limpiar*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*barrer* dhe *limpiar* mund të përkthehen të dyja me “fshij”, por përdorimi i tyre ndryshon."
+      },
+      {
+       "id": "g7.2",
+       "es": "barrer",
+       "lv": "fshij me fshesë"
+      },
+      {
+       "id": "g7.3",
+       "es": "Barremos con la escoba.",
+       "lv": "Ne fshijmë me fshesë."
+      },
+      {
+       "id": "g7.4",
+       "es": "limpiar, quitar el polvo",
+       "lv": "fshij me leckë, fshij pluhurin"
+      },
+      {
+       "id": "g7.5",
+       "es": "Quitamos el polvo.",
+       "lv": "Ne fshijmë pluhurin."
+      },
+      {
+       "id": "g7.6",
+       "es": "Limpiamos la pizarra.",
+       "lv": "Ne fshijmë dërrasën e zezë."
+      }
+     ],
+     "id": "g-barrer"
+    },
+    {
+     "title": "Falënderoj dhe ndihmoj",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Pas *ayudar* dhe *dar las gracias* njeriu përmendet me *a*: *ayudar a la conserje* — ndihmoj pastruesen, *dar las gracias a la hermana* — falënderoj motrën."
+      }
+     ],
+     "id": "g-ayudar"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Shqiptimi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Shkronja v shqiptohet si b: *cavar* (kaBAR), *volver* (bolBER)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Shkronjat rr shqiptohen me disa dridhje të gjuhës, si rr e shqipes: *barrer* (baRRER)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Shkronja j shqiptohet si h: *conserje* (konSERhe)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Shkronja z në Spanjë shqiptohet si th: *lanzar* (lanTHAR), *vez* (beth)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Shkronjat qu shqiptohen si k: *quitar* (kiTAR), *¿con qué?* (kon KE)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Ushtrim",
+   "intro": "Përgjigju në njëjës, pastaj në shumës.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "¿A quién ve el granjero? (el cazador, el molinero, el carpintero) → El granjero ve al cazador, al molinero, al carpintero. → El granjero ve a los cazadores, a los molineros, a los carpinteros.",
+       "lv": "pyetja → njëjësi → shumësi"
+      },
+      {
+       "id": "u.2",
+       "es": "¿Qué ve el granjero? (la escoba, la pala, el jardín) → El granjero ve la escoba, la pala, el jardín. → El granjero ve las escobas, las palas, los jardines.",
+       "lv": "pyetja → njëjësi → shumësi"
+      },
+      {
+       "id": "u.3",
+       "es": "¿Con quién habla el granjero? (el primo, la prima, la niña) → El granjero habla con el primo, con la prima, con la niña. → El granjero habla con los primos, con las primas, con las niñas.",
+       "lv": "pyetja → njëjësi → shumësi"
+      },
+      {
+       "id": "u.4",
+       "es": "¿Con qué trabaja el granjero? (la pala, esta hacha, aquella sierra) → El granjero trabaja con la pala, con esta hacha, con aquella sierra. → El granjero trabaja con las palas, con estas hachas, con aquellas sierras.",
+       "lv": "pyetja → njëjësi → shumësi"
+      },
+      {
+       "id": "u.5",
+       "es": "¿A quién ayuda el granjero? (este carpintero, aquella mujer, la joven) → El granjero ayuda a este carpintero, a aquella mujer, a la joven. → El granjero ayuda a estos carpinteros, a aquellas mujeres, a las jóvenes.",
+       "lv": "pyetja → njëjësi → shumësi"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Përkthe",
+   "intro": "Thuaje spanjisht. Përgjigjja shihet pastaj në kartelë.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Çfarë është më e gjerë, dera apo dritarja?",
+       "es": "¿Qué es más ancho, la puerta o la ventana?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Dera është më e gjerë se dritarja.",
+       "es": "La puerta es más ancha que la ventana."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Çfarë fshin vajza?",
+       "es": "¿Qué limpia la niña?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Vajza fshin dërrasën e zezë.",
+       "es": "La niña limpia la pizarra."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Me çfarë e fshin vajza pluhurin?",
+       "es": "¿Con qué quita la niña el polvo?",
+       "also": [
+        "¿Con qué quita el polvo la niña?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Me kë flet vajza?",
+       "es": "¿Con quién habla la niña?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Ajo flet me kopshtarin.",
+       "es": "Habla con el jardinero."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "A flet ajo me mikun?",
+       "es": "¿Habla con el amigo?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Jo, ajo flet me miqtë.",
+       "es": "No, habla con los amigos."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Kë ndihmon djali?",
+       "es": "¿A quién ayuda el niño?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Ai ndihmon kopshtarin.",
+       "es": "Ayuda al jardinero."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Me çfarë e pret ai letrën përgjysmë?",
+       "es": "¿Con qué corta el papel por la mitad?",
+       "also": [
+        "¿Con qué corta el papel?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Ai e pret letrën përgjysmë me gërshërë.",
+       "es": "Corta el papel por la mitad con las tijeras.",
+       "also": [
+        "Corta el papel con las tijeras."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Me çfarë vizaton vëllai?",
+       "es": "¿Con qué dibuja el hermano?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Ai vizaton me laps dhe me shkumës.",
+       "es": "Dibuja con el lápiz y con la tiza."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Me çfarë e mban ti lopatën?",
+       "es": "¿Con qué sostienes la pala?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Unë e mbaj lopatën me dorë.",
+       "es": "Sostengo la pala con la mano."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Me çfarë punojmë ne?",
+       "es": "¿Con qué trabajamos?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Ne punojmë me duar.",
+       "es": "Trabajamos con las manos."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Me çfarë shohim ne?",
+       "es": "¿Con qué vemos?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Ne shohim me sy.",
+       "es": "Vemos con los ojos."
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Me çfarë dëgjojmë ne?",
+       "es": "¿Con qué oímos?"
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Ne dëgjojmë me veshë.",
+       "es": "Oímos con los oídos.",
+       "also": [
+        "Oímos con las orejas."
+       ]
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Me kë shkon vëllai?",
+       "es": "¿Con quién va el hermano?"
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "Vëllai shkon me babain, me nënën, me mësuesin, me xhaxhain, me tezen, me kushëririn, me kushërirën.",
+       "es": "El hermano va con el padre, con la madre, con el profesor, con el tío, con la tía, con el primo, con la prima."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

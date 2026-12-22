@@ -1,0 +1,247 @@
+{
+ "id": "pageSentences",
+ "title": "Ndërtimi i fjalisë",
+ "subtitle": "¿ ? ¡ !, pyetja, no",
+ "intro": "Pyetjen në spanjisht e tregojnë shenjat e pyetjes dhe intonacioni. Folja shpesh qëndron përpara, por rendi i fjalëve mund të mbetet edhe si në fjalinë dëftore.",
+ "sections": [
+  {
+   "key": "zimes",
+   "title": "Shenjat ¿ ? dhe ¡ !",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "z.1",
+       "lv": "Në spanjisht shenja e pyetjes dhe shenja e çuditjes shkruhen edhe në fillim të fjalisë — të përmbysura: *¿Vienes?* *¡Ven!*"
+      },
+      {
+       "id": "z.2",
+       "es": "¿Vienes?",
+       "lv": "A vjen ti?"
+      },
+      {
+       "id": "z.3",
+       "es": "¡Canta!",
+       "lv": "Këndo!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautajums",
+   "title": "Pyetja",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "j.0",
+       "lv": "Në pyetje rendi i fjalëve mund të mbetet i njëjtë ose folja vihet përpara. Një fjalë si “a” e shqipes në spanjisht nuk nevojitet."
+      },
+      {
+       "id": "j.1",
+       "es": "Tú vienes.",
+       "lv": "Ti vjen."
+      },
+      {
+       "id": "j.2",
+       "es": "¿Vienes tú?",
+       "lv": "A vjen ti?"
+      },
+      {
+       "id": "j.3",
+       "es": "¿Tú vienes?",
+       "lv": "A vjen ti?"
+      },
+      {
+       "id": "j.4",
+       "es": "Él canta.",
+       "lv": "Ai këndon."
+      },
+      {
+       "id": "j.5",
+       "es": "¿Canta él?",
+       "lv": "A këndon ai?"
+      },
+      {
+       "id": "j.6",
+       "es": "¿Estás de pie? Sí, estoy de pie.",
+       "lv": "A qëndron ti në këmbë? Po, unë qëndroj në këmbë."
+      },
+      {
+       "id": "j.7",
+       "es": "¿Vais vosotros? Sí, vamos.",
+       "lv": "A shkoni ju? Po, ne shkojmë."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izlaiz",
+   "title": "Përemrat shpesh lihen jashtë",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.0",
+       "lv": "Mbaresa e foljes e tregon vetë kush e bën veprimin, prandaj *yo*, *tú*, *él* … shpesh lihen jashtë. Ato përdoren kur duhet theksuar ose sqaruar diçka."
+      },
+      {
+       "id": "i.1",
+       "es": "Canto.",
+       "lv": "Unë këndoj."
+      },
+      {
+       "id": "i.2",
+       "es": "¿Vienes?",
+       "lv": "A vjen ti?"
+      },
+      {
+       "id": "i.3",
+       "es": "Él canta, pero ella trabaja.",
+       "lv": "Ai këndon, por ajo punon."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautvardi",
+   "title": "Pyetjet me fjalë pyetëse",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "q.0",
+       "lv": "Nëse pyetja fillon me një fjalë pyetëse (*¿qué?*, *¿quién?* …), folja vjen menjëherë pas saj. Fjala pyetëse ka gjithmonë shenjën e theksit."
+      },
+      {
+       "id": "q.1",
+       "es": "¿Qué haces?",
+       "lv": "Çfarë bën ti?"
+      },
+      {
+       "id": "q.2",
+       "es": "¿Qué hace él?",
+       "lv": "Çfarë bën ai?"
+      },
+      {
+       "id": "q.3",
+       "es": "¿Qué hace ella?",
+       "lv": "Çfarë bën ajo?"
+      },
+      {
+       "id": "q.4",
+       "es": "¿Qué hacen ellos?",
+       "lv": "Çfarë bëjnë ata?"
+      },
+      {
+       "id": "q.5",
+       "es": "¿Quién canta?",
+       "lv": "Kush këndon?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "noliegums",
+   "title": "Mohimi me *no*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.0",
+       "lv": "*no* qëndron para foljes, ashtu si “nuk” në shqip (në gjermanisht *nicht* qëndron pas saj)."
+      },
+      {
+       "id": "n.1",
+       "es": "No juego.",
+       "lv": "Unë nuk luaj."
+      },
+      {
+       "id": "n.2",
+       "es": "Pablo no pregunta.",
+       "lv": "Pablo nuk pyet."
+      },
+      {
+       "id": "n.3",
+       "es": "No viene.",
+       "lv": "Ai nuk vjen."
+      },
+      {
+       "id": "n.4",
+       "es": "No cantan.",
+       "lv": "Ata / ato nuk këndojnë."
+      },
+      {
+       "id": "n.5",
+       "lv": "Në përgjigje “jo” dhe “nuk” janë që të dyja *no*, prandaj shpesh ka dy *no*: *¿Juegas? No, no juego.* — A luan ti? Jo, unë nuk luaj."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Fjali nga mësimi 2",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "es": "¿Juegas? No, no juego, trabajo.",
+       "lv": "A luan ti? Jo, unë nuk luaj, unë punoj."
+      },
+      {
+       "id": "t.2",
+       "es": "Pablo no pregunta, trabaja.",
+       "lv": "Pablo nuk pyet, ai punon."
+      },
+      {
+       "id": "t.3",
+       "es": "¿Trabajas? No, no trabajo, canto.",
+       "lv": "A punon ti? Jo, unë nuk punoj, unë këndoj."
+      },
+      {
+       "id": "t.4",
+       "es": "¿Qué hace Pablo? Juega.",
+       "lv": "Çfarë bën Pablo? Ai luan."
+      },
+      {
+       "id": "t.5",
+       "es": "¿Qué hace María? Canta.",
+       "lv": "Çfarë bën Maria? Ajo këndon."
+      },
+      {
+       "id": "t.6",
+       "es": "Pablo juega, pero María canta.",
+       "lv": "Pablo luan, por Maria këndon."
+      },
+      {
+       "id": "t.7",
+       "es": "¿Cantáis? No, no cantamos, trabajamos.",
+       "lv": "A këndoni ju? Jo, ne nuk këndojmë, ne punojmë."
+      },
+      {
+       "id": "t.8",
+       "es": "¿Qué hacen Pablo y María? Preguntan. No responden.",
+       "lv": "Çfarë bëjnë Pablo dhe Maria? Ata pyesin. Ata nuk përgjigjen."
+      },
+      {
+       "id": "t.9",
+       "es": "¿Quién trabaja? Nosotros trabajamos. Hacemos cuentas y dibujamos.",
+       "lv": "Kush punon? Ne punojmë. Ne llogaritim dhe vizatojmë."
+      },
+      {
+       "id": "t.10",
+       "es": "Vienen, preguntan, responden, trabajan, juegan, cantan, van.",
+       "lv": "Ata vijnë, pyesin, përgjigjen, punojnë, luajnë, këndojnë dhe shkojnë."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

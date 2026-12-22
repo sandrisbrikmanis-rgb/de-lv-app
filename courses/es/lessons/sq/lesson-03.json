@@ -1,0 +1,545 @@
+{
+ "id": "lesson3",
+ "title": "Mësimi 3",
+ "subtitle": "Dialogë, fjalë, shqiptim, gramatikë dhe përkthim",
+ "intro": "Mësimi i tretë: dialogë, fjalë, shqiptim, gramatikë dhe përkthim.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogë / fjali",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Quién hace cuentas y dibuja? Nosotros hacemos cuentas y dibujamos.",
+       "lv": "Kush llogarit dhe vizaton? Ne llogaritim dhe vizatojmë."
+      },
+      {
+       "id": "d.2",
+       "es": "¿Quién viene? Pablo y Ana vienen.",
+       "lv": "Kush vjen? Pablo dhe Ana vijnë."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Qué hay aquí? Aquí hay una mesa.",
+       "lv": "Çfarë ka këtu? Këtu ka një tryezë."
+      },
+      {
+       "id": "d.4",
+       "es": "¿Qué hay allí? Allí hay un banco.",
+       "lv": "Çfarë ka atje? Atje ka një bankë."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Qué hay aquí? Aquí hay un libro.",
+       "lv": "Çfarë ka këtu? Këtu ka një libër."
+      },
+      {
+       "id": "d.6",
+       "es": "¿Qué hay allí? Allí hay un cuaderno.",
+       "lv": "Çfarë ka atje? Atje ka një fletore."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Qué cuelga aquí? Aquí cuelga un cuadro.",
+       "lv": "Çfarë varet këtu? Këtu varet një pikturë."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Qué cuelga allí? Allí cuelga una pizarra.",
+       "lv": "Çfarë varet atje? Atje varet një dërrasë e zezë."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Cómo es el libro? El libro es grueso.",
+       "lv": "Si është libri? Libri është i trashë."
+      },
+      {
+       "id": "d.10",
+       "es": "¿Cómo es el cuaderno? El cuaderno es fino.",
+       "lv": "Si është fletorja? Fletorja është e hollë."
+      },
+      {
+       "id": "d.11",
+       "es": "¿Cómo es el banco? El banco es bajo.",
+       "lv": "Si është banka? Banka është e ulët."
+      },
+      {
+       "id": "d.12",
+       "es": "¿Cómo es la mesa? La mesa es alta.",
+       "lv": "Si është tryeza? Tryeza është e lartë."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Fjalët",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "quién",
+       "lv": "kush (për njerëz)",
+       "ipa": "kjen"
+      },
+      {
+       "id": "v.2",
+       "es": "qué",
+       "lv": "çfarë (për sende)",
+       "ipa": "ke"
+      },
+      {
+       "id": "v.3",
+       "es": "aquí",
+       "lv": "këtu",
+       "ipa": "aKI"
+      },
+      {
+       "id": "v.4",
+       "es": "allí",
+       "lv": "atje",
+       "ipa": "aJI"
+      },
+      {
+       "id": "v.5",
+       "es": "la mesa",
+       "lv": "tryezë",
+       "ipa": "la MEsa"
+      },
+      {
+       "id": "v.6",
+       "es": "una mesa",
+       "lv": "tryezë",
+       "ipa": "Una MEsa"
+      },
+      {
+       "id": "v.7",
+       "es": "el banco",
+       "lv": "bankë",
+       "ipa": "el BANko"
+      },
+      {
+       "id": "v.8",
+       "es": "un banco",
+       "lv": "bankë",
+       "ipa": "un BANko"
+      },
+      {
+       "id": "v.9",
+       "es": "hay",
+       "lv": "ka, ndodhet",
+       "ipa": "ai"
+      },
+      {
+       "id": "v.10",
+       "es": "¿hay un libro aquí?",
+       "lv": "a ka një libër këtu?",
+       "ipa": "ai un LIbro aKI"
+      },
+      {
+       "id": "v.11",
+       "es": "el libro",
+       "lv": "libër",
+       "ipa": "el LIbro"
+      },
+      {
+       "id": "v.12",
+       "es": "un libro",
+       "lv": "libër",
+       "ipa": "un LIbro"
+      },
+      {
+       "id": "v.13",
+       "es": "colgar",
+       "lv": "varem",
+       "ipa": "kolGAR"
+      },
+      {
+       "id": "v.14",
+       "es": "cuelga",
+       "lv": "varet",
+       "ipa": "KUELga"
+      },
+      {
+       "id": "v.15",
+       "es": "el cuadro",
+       "lv": "pikturë",
+       "ipa": "el KUAdro"
+      },
+      {
+       "id": "v.16",
+       "es": "un cuadro",
+       "lv": "pikturë",
+       "ipa": "un KUAdro"
+      },
+      {
+       "id": "v.17",
+       "es": "la pizarra",
+       "lv": "dërrasë e zezë",
+       "ipa": "la piTHArra"
+      },
+      {
+       "id": "v.18",
+       "es": "una pizarra",
+       "lv": "dërrasë e zezë",
+       "ipa": "Una piTHArra"
+      },
+      {
+       "id": "v.19",
+       "es": "¿cómo es?",
+       "lv": "si është?",
+       "ipa": "KOmo es"
+      },
+      {
+       "id": "v.20",
+       "es": "es",
+       "lv": "ir",
+       "ipa": "es"
+      },
+      {
+       "id": "v.21",
+       "es": "grueso",
+       "lv": "i trashë",
+       "ipa": "GRUEso"
+      },
+      {
+       "id": "v.22",
+       "es": "el cuaderno",
+       "lv": "fletore",
+       "ipa": "el kuaDERno"
+      },
+      {
+       "id": "v.23",
+       "es": "un cuaderno",
+       "lv": "fletore",
+       "ipa": "un kuaDERno"
+      },
+      {
+       "id": "v.24",
+       "es": "fino",
+       "lv": "i hollë",
+       "ipa": "FIno"
+      },
+      {
+       "id": "v.25",
+       "es": "bajo",
+       "lv": "i ulët",
+       "ipa": "BAho"
+      },
+      {
+       "id": "v.26",
+       "es": "alto",
+       "lv": "i lartë",
+       "ipa": "ALto"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Shqiptimi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Shkronja h nuk shqiptohet, ndërsa ay tingëllon si ai: *hay* (ai)."
+      },
+      {
+       "id": "i.2",
+       "lv": "ue dhe ua shqiptohen shpejt, në një rrokje: *grueso* (GRUEso), *cuelga* (KUELga), *cuadro* (KUAdro)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Shkronjat rr shqiptohen me disa dridhje të gjuhës, si rr e shqipes. Shkronja z në Spanjë shqiptohet si th në fjalën shqipe “thikë”: *pizarra* (piTHArra)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Shkronja j shqiptohet si h e shqipes: *bajo* (BAho)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "1. Kryefjala",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Kryefjala u përgjigjet pyetjeve *¿quién?* ose *¿qué?*. Me *quién* pyesim për njerëzit, me *qué* — për sendet."
+      },
+      {
+       "id": "g1.2",
+       "es": "¿Quién canta? — Ella canta.",
+       "lv": "Kush këndon? — Ajo këndon."
+      },
+      {
+       "id": "g1.3",
+       "es": "¿Qué hay aquí? — Aquí hay un libro.",
+       "lv": "Çfarë ka këtu? — Këtu ka një libër."
+      }
+     ]
+    },
+    {
+     "title": "2. Nyjat",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Në spanjisht emri ka dy gjini: mashkullore dhe femërore. Para emrit zakonisht qëndron nyja; në shqip asaj shpesh i përgjigjet mbaresa e trajtës së shquar (tryezë → tryeza). Gjinia nuk përputhet gjithmonë me shqipen: *la mesa* — tryeza (femërore në të dyja gjuhët), *el banco* — banka (në spanjisht mashkullore, në shqip femërore)."
+      },
+      {
+       "id": "g2.2",
+       "es": "el libro — los libros",
+       "lv": "nyja e shquar, gjinia mashkullore"
+      },
+      {
+       "id": "g2.3",
+       "es": "la mesa — las mesas",
+       "lv": "nyja e shquar, gjinia femërore"
+      },
+      {
+       "id": "g2.4",
+       "es": "un libro — unos libros",
+       "lv": "nyja e pashquar, gjinia mashkullore: një libër — disa libra"
+      },
+      {
+       "id": "g2.5",
+       "es": "una mesa — unas mesas",
+       "lv": "nyja e pashquar, gjinia femërore: një tryezë — disa tryeza"
+      },
+      {
+       "id": "g2.6",
+       "lv": "Më shumë për nyjat gjen te faqja e gramatikës “Nyjat”."
+      }
+     ]
+    },
+    {
+     "title": "3. Emrat e përveçëm",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Para emrave të përveçëm nuk përdoret nyja."
+      },
+      {
+       "id": "g3.2",
+       "es": "Luis juega, pero María canta.",
+       "lv": "Luisi luan, por Maria këndon."
+      }
+     ]
+    },
+    {
+     "title": "4. Vendi i foljes",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Në fjalinë dëftore zakonisht vjen së pari kryefjala, pastaj folja. Nëse fjalia fillon me *aquí* ose *allí*, folja shpesh vjen menjëherë pas saj."
+      },
+      {
+       "id": "g4.2",
+       "es": "Aquí cuelga un cuadro.",
+       "lv": "Këtu varet një pikturë."
+      },
+      {
+       "id": "g4.3",
+       "es": "El cuadro cuelga aquí.",
+       "lv": "Piktura varet këtu."
+      }
+     ]
+    },
+    {
+     "title": "5. qëndroj / ndodhem / varem",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Gjermanishtja tregon nëse një send qëndron, shtrihet apo varet. Në spanjisht zakonisht thuhet thjesht *hay* — ka, ashtu si në shqip."
+      },
+      {
+       "id": "g5.2",
+       "es": "Aquí hay una mesa.",
+       "lv": "Këtu ka një tryezë."
+      },
+      {
+       "id": "g5.3",
+       "es": "Aquí hay un libro.",
+       "lv": "Këtu ka një libër."
+      },
+      {
+       "id": "g5.4",
+       "lv": "Nëse sendi varet, mund të thuhet *cuelga*."
+      },
+      {
+       "id": "g5.5",
+       "es": "Allí cuelga una pizarra.",
+       "lv": "Atje varet një dërrasë e zezë."
+      },
+      {
+       "id": "g5.6",
+       "lv": "Pas *hay* zakonisht përdoret *un* ose *una*, jo *el* ose *la*. Trajta *hay* nuk ndryshon as në shumës: *hay dos libros*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Përkthe",
+   "intro": "Thuaje spanjisht. Përgjigjja shihet pastaj në kartelë.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "A llogarit ti?",
+       "es": "¿Haces cuentas?",
+       "also": [
+        "¿Tú haces cuentas?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Jo, unë nuk llogaris, unë vizatoj.",
+       "es": "No, no hago cuentas, dibujo."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Çfarë ka atje?",
+       "es": "¿Qué hay allí?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Atje ka një tryezë.",
+       "es": "Allí hay una mesa."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Çfarë ka këtu?",
+       "es": "¿Qué hay aquí?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Këtu ka një libër.",
+       "es": "Aquí hay un libro."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "A është libri i hollë?",
+       "es": "¿Es fino el libro?",
+       "also": [
+        "¿El libro es fino?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Jo, libri është i trashë.",
+       "es": "No, el libro es grueso."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Çfarë është e hollë?",
+       "es": "¿Qué es fino?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Fletorja është e hollë.",
+       "es": "El cuaderno es fino."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Si është banka?",
+       "es": "¿Cómo es el banco?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Banka është e ulët.",
+       "es": "El banco es bajo."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Si është tryeza?",
+       "es": "¿Cómo es la mesa?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Tryeza është e lartë.",
+       "es": "La mesa es alta."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "A ka atje një fletore?",
+       "es": "¿Hay un cuaderno allí?",
+       "also": [
+        "¿Allí hay un cuaderno?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Po, atje ka një fletore.",
+       "es": "Sí, allí hay un cuaderno."
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "A vjen Pablo?",
+       "es": "¿Viene Pablo?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Jo, Pablo nuk vjen, ai qëndron në këmbë.",
+       "es": "No, Pablo no viene, está de pie."
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Çfarë varet këtu?",
+       "es": "¿Qué cuelga aquí?"
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Këtu varet një pikturë.",
+       "es": "Aquí cuelga un cuadro."
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Çfarë varet atje?",
+       "es": "¿Qué cuelga allí?"
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Atje varet një dërrasë e zezë.",
+       "es": "Allí cuelga una pizarra."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,510 @@
+{
+ "id": "lesson2",
+ "title": "Mësimi 2",
+ "subtitle": "Dialogë, fjalë, shqiptim, gramatikë dhe përkthim",
+ "intro": "Mësimi i dytë: dialogë, fjalë, shqiptim, gramatikë dhe përkthim. Këtu përsëriten edhe fjalët e mësimit 1.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogë / fjali",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Juegas? No, no juego, trabajo.",
+       "lv": "A luan ti? Jo, unë nuk luaj, unë punoj."
+      },
+      {
+       "id": "d.2",
+       "es": "Pablo no pregunta, trabaja.",
+       "lv": "Pablo nuk pyet, ai punon."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Trabajas? No, no trabajo, canto.",
+       "lv": "A punon ti? Jo, unë nuk punoj, unë këndoj."
+      },
+      {
+       "id": "d.4",
+       "es": "¿Qué hace Pablo? Juega.",
+       "lv": "Çfarë bën Pablo? Ai luan."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Qué hace María? Canta.",
+       "lv": "Çfarë bën Maria? Ajo këndon."
+      },
+      {
+       "id": "d.6",
+       "es": "Pablo juega, pero María canta.",
+       "lv": "Pablo luan, por Maria këndon."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Cantáis? No, no cantamos, trabajamos.",
+       "lv": "A këndoni ju? Jo, ne nuk këndojmë, ne punojmë."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Qué hacen Pablo y María? Preguntan. No responden.",
+       "lv": "Çfarë bëjnë Pablo dhe Maria? Ata pyesin. Ata nuk përgjigjen."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Quién trabaja? Nosotros trabajamos. Hacemos cuentas y dibujamos.",
+       "lv": "Kush punon? Ne punojmë. Ne llogaritim dhe vizatojmë."
+      },
+      {
+       "id": "d.10",
+       "es": "Vienen, preguntan, responden, trabajan, juegan, cantan, van.",
+       "lv": "Ata vijnë, pyesin, përgjigjen, punojnë, luajnë, këndojnë, shkojnë."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Fjalët",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "jugar",
+       "ipa": "huGAR",
+       "lv": "luaj"
+      },
+      {
+       "id": "v.2",
+       "es": "no",
+       "ipa": "no",
+       "lv": "jo"
+      },
+      {
+       "id": "v.3",
+       "es": "no",
+       "ipa": "no",
+       "lv": "nuk, jo"
+      },
+      {
+       "id": "v.4",
+       "es": "trabajar",
+       "ipa": "trabaHAR",
+       "lv": "punoj"
+      },
+      {
+       "id": "v.5",
+       "es": "preguntar",
+       "ipa": "pregunTAR",
+       "lv": "pyes"
+      },
+      {
+       "id": "v.6",
+       "es": "¿qué hace?",
+       "ipa": "ke Athe",
+       "lv": "çfarë bën ai / ajo?"
+      },
+      {
+       "id": "v.7",
+       "es": "¿qué hacen?",
+       "ipa": "ke Athen",
+       "lv": "çfarë bëjnë ata / ato?"
+      },
+      {
+       "id": "v.8",
+       "es": "pero",
+       "ipa": "PEro",
+       "lv": "por"
+      },
+      {
+       "id": "v.9",
+       "es": "responder",
+       "ipa": "responDER",
+       "lv": "përgjigjem"
+      },
+      {
+       "id": "v.10",
+       "es": "hacer cuentas",
+       "ipa": "aTHER KUENtas",
+       "lv": "llogaris"
+      },
+      {
+       "id": "v.11",
+       "es": "dibujar",
+       "ipa": "dibuHAR",
+       "lv": "vizatoj"
+      },
+      {
+       "id": "v.12",
+       "es": "María",
+       "ipa": "maRIa",
+       "lv": "Maria"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Shqiptimi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Shkronja j tingëllon si h e shqipes, vetëm më fort: *jugar* (huGAR), *trabajar* (trabaHAR), *dibujar* (dibuHAR)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Shkronja h nuk shqiptohet: *hacer* (aTHER)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Shkronja c para e dhe i në Spanjë shqiptohet me majën e gjuhës midis dhëmbëve, si th në fjalën shqipe “thikë”. Në kllapa e shkruajmë th: *hace* (Athe)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Shkronja g para a, o dhe u tingëllon si g e shqipes: *jugar*, *pregunta*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "1. Foljet me -er",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Foljet me -er kanë mbaresat -o, -es, -e, -emos, -éis, -en. Foljet me -ar (si *trabajar*) kanë të njëjtat mbaresa si *cantar*."
+      }
+     ]
+    },
+    {
+     "id": "g-resp",
+     "title": "*responder*",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "yo respondo",
+       "lv": "unë përgjigjem"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú respondes",
+       "lv": "ti përgjigjesh"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella responde",
+       "lv": "ai / ajo përgjigjet"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros respondemos",
+       "lv": "ne përgjigjemi"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros respondéis",
+       "lv": "ju përgjigjeni"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas responden",
+       "lv": "ata / ato përgjigjen"
+      }
+     ]
+    },
+    {
+     "title": "*trabajar*",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "yo trabajo",
+       "lv": "unë punoj"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú trabajas",
+       "lv": "ti punon"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella trabaja",
+       "lv": "ai / ajo punon"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros trabajamos",
+       "lv": "ne punojmë"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros trabajáis",
+       "lv": "ju punoni"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas trabajan",
+       "lv": "ata / ato punojnë"
+      }
+     ]
+    },
+    {
+     "title": "*hacer* — bëj",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "E parregullt është vetëm trajta *yo hago*."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo hago",
+       "lv": "unë bëj"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú haces",
+       "lv": "ti bën"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella hace",
+       "lv": "ai / ajo bën"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros hacemos",
+       "lv": "ne bëjmë"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros hacéis",
+       "lv": "ju bëni"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas hacen",
+       "lv": "ata / ato bëjnë"
+      }
+     ]
+    },
+    {
+     "title": "*jugar* — luaj",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "Në rrokjen e theksuar në vend të u vjen ue. Te trajtat *nosotros* dhe *vosotros* theksi bie mbi mbaresën, prandaj aty mbetet u."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo juego",
+       "lv": "unë luaj"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú juegas",
+       "lv": "ti luan"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella juega",
+       "lv": "ai / ajo luan"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros jugamos",
+       "lv": "ne luajmë"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros jugáis",
+       "lv": "ju luani"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas juegan",
+       "lv": "ata / ato luajnë"
+      }
+     ]
+    },
+    {
+     "title": "2. Fjala pyetëse",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Në fjalitë që fillojnë me një fjalë pyetëse, p.sh. çfarë? kush? cili? pse?, folja vjen menjëherë pas fjalës pyetëse. Fjalët pyetëse kanë shenjën e theksit: *qué*, *quién*."
+      },
+      {
+       "id": "g6.2",
+       "es": "¿Qué haces?",
+       "lv": "Çfarë bën ti?"
+      },
+      {
+       "id": "g6.3",
+       "es": "¿Qué hace él?",
+       "lv": "Çfarë bën ai?"
+      },
+      {
+       "id": "g6.4",
+       "es": "¿Qué hace ella?",
+       "lv": "Çfarë bën ajo?"
+      },
+      {
+       "id": "g6.5",
+       "es": "¿Qué hacen ellos?",
+       "lv": "Çfarë bëjnë ata?"
+      }
+     ]
+    },
+    {
+     "title": "3. Mohimi me no",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Mohimi *no* vihet menjëherë para foljes."
+      },
+      {
+       "id": "g7.2",
+       "es": "Él no viene.",
+       "lv": "Ai nuk vjen."
+      },
+      {
+       "id": "g7.3",
+       "es": "No cantan.",
+       "lv": "Ata nuk këndojnë."
+      },
+      {
+       "id": "g7.4",
+       "lv": "Në përgjigje *no* mund të dalë dy herë: i pari do të thotë “jo”, i dyti “nuk”."
+      },
+      {
+       "id": "g7.5",
+       "es": "No, no juego.",
+       "lv": "Jo, unë nuk luaj."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Përkthe",
+   "intro": "Thuaje spanjisht. Përgjigjja shihet pastaj në kartelë.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kush pyet?",
+       "es": "¿Quién pregunta?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Pablo pyet.",
+       "es": "Pablo pregunta."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Ata pyesin.",
+       "es": "Ellos preguntan.",
+       "also": [
+        "Preguntan."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "A përgjigjet Pablo?",
+       "es": "¿Responde Pablo?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Jo, ai nuk përgjigjet, ai pyet.",
+       "es": "No, él no responde, pregunta.",
+       "also": [
+        "No, no responde, pregunta."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "A këndojnë Pablo dhe Maria?",
+       "es": "¿Cantan Pablo y María?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Jo, ata nuk këndojnë, ata llogaritin.",
+       "es": "No, no cantan, hacen cuentas.",
+       "also": [
+        "No, ellos no cantan, hacen cuentas."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Çfarë bën ti?",
+       "es": "¿Qué haces?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Unë qëndroj në këmbë dhe këndoj.",
+       "es": "Estoy de pie y canto."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "A vizatoni ju?",
+       "es": "¿Dibujáis?",
+       "also": [
+        "¿Dibujáis vosotros?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Po, ne vizatojmë, por Maria luan.",
+       "es": "Sí, dibujamos, pero María juega."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Çfarë bëni ju?",
+       "es": "¿Qué hacéis?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Ne vijmë dhe përgjigjemi.",
+       "es": "Venimos y respondemos."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Kush shkon?",
+       "es": "¿Quién va?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Ne shkojmë.",
+       "es": "Nosotros vamos."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,750 @@
+{
+ "id": "lesson15",
+ "title": "Mësimi 15",
+ "subtitle": "deber, poder, comer, frutat",
+ "intro": "Mësimi i pesëmbëdhjetë: deber (duhet, detyrim), poder (më lejohet), comer (ha) dhe emrat e frutave.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekst / Lexim",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo no debo coger el cuchillo porque no puedo pelar la manzana.",
+       "lv": "Unë nuk duhet ta marr thikën, sepse nuk më lejohet ta qëroj mollën."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú no debes coger el cuchillo porque no puedes pelar la manzana.",
+       "lv": "Ti nuk duhet ta marrësh thikën, sepse nuk të lejohet ta qërosh mollën."
+      },
+      {
+       "id": "d.3",
+       "es": "Él no debe coger el cuchillo porque no puede pelar la manzana.",
+       "lv": "Ai nuk duhet ta marrë thikën, sepse nuk i lejohet ta qërojë mollën."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella no debe coger el cuchillo porque no puede pelar la manzana.",
+       "lv": "Ajo nuk duhet ta marrë thikën, sepse nuk i lejohet ta qërojë mollën."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño no debe coger el cuchillo porque no puede pelar la manzana.",
+       "lv": "Fëmija nuk duhet ta marrë thikën, sepse nuk i lejohet ta qërojë mollën."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros no debemos coger el cuchillo porque no podemos pelar la manzana.",
+       "lv": "Ne nuk duhet ta marrim thikën, sepse nuk na lejohet ta qërojmë mollën."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros no debéis coger el cuchillo porque no podéis pelar la manzana.",
+       "lv": "Ju nuk duhet ta merrni thikën, sepse nuk ju lejohet ta qëroni mollën."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos no deben coger el cuchillo porque no pueden pelar la manzana.",
+       "lv": "Ata nuk duhet ta marrin thikën, sepse nuk u lejohet ta qërojnë mollën."
+      },
+      {
+       "id": "d.9",
+       "es": "Federico, ¿ves las manzanas allí?",
+       "lv": "Federiko, a i sheh mollët atje?"
+      },
+      {
+       "id": "d.10",
+       "es": "¿Puedo coger un cuchillo?",
+       "lv": "A mund të marr një thikë?"
+      },
+      {
+       "id": "d.11",
+       "es": "Sí, ¡coge un cuchillo!",
+       "lv": "Po, merr një thikë!"
+      },
+      {
+       "id": "d.12",
+       "es": "¿Qué hace el niño?",
+       "lv": "Çfarë bën djali?"
+      },
+      {
+       "id": "d.13",
+       "es": "Coge un cuchillo.",
+       "lv": "Ai merr një thikë."
+      },
+      {
+       "id": "d.14",
+       "es": "¿Puede Luis pelar una manzana?",
+       "lv": "A i lejohet Luisit të qërojë një mollë?"
+      },
+      {
+       "id": "d.15",
+       "es": "Sí, puede pelar una manzana.",
+       "lv": "Po, atij i lejohet të qërojë një mollë."
+      },
+      {
+       "id": "d.16",
+       "es": "¿Pueden Carmen y Roberto también pelar una manzana y partirla por la mitad?",
+       "lv": "A u lejohet edhe Karmenës dhe Robertos të qërojnë një mollë dhe ta presin përgjysmë?"
+      },
+      {
+       "id": "d.17",
+       "es": "Sí, pueden pelar la manzana y partirla por la mitad.",
+       "lv": "Po, atyre u lejohet ta qërojnë mollën dhe ta presin përgjysmë."
+      },
+      {
+       "id": "d.18",
+       "es": "¿Qué les gusta comer a los niños?",
+       "lv": "Çfarë u pëlqen fëmijëve të hanë?"
+      },
+      {
+       "id": "d.19",
+       "es": "A los niños les gusta comer manzanas, peras, ciruelas y cerezas.",
+       "lv": "Fëmijëve u pëlqen të hanë mollë, dardha, kumbulla dhe qershi."
+      },
+      {
+       "id": "d.20",
+       "es": "¡Come la manzana!",
+       "lv": "Haje mollën!"
+      },
+      {
+       "id": "d.21",
+       "es": "¿Qué hace Lucía?",
+       "lv": "Çfarë bën Lusia?"
+      },
+      {
+       "id": "d.22",
+       "es": "Come la manzana.",
+       "lv": "Ajo ha mollën."
+      },
+      {
+       "id": "d.23",
+       "es": "Señora García, ¡coma usted también una manzana!",
+       "lv": "Zonja Garsia, hani edhe Ju një mollë!"
+      },
+      {
+       "id": "d.24",
+       "es": "Mamá, ¿podemos comer estas peras?",
+       "lv": "Mami, a mund t’i hamë këto dardha?"
+      },
+      {
+       "id": "d.25",
+       "es": "No, niños, no debéis comer estas peras; no están maduras, están verdes.",
+       "lv": "Jo, fëmijë, këto dardha nuk duhet t’i hani; ato nuk janë të pjekura, ato janë të papjekura."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Fjalët",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "deber",
+       "lv": "duhet, kam detyrim",
+       "ipa": "deBER"
+      },
+      {
+       "id": "v.2",
+       "es": "yo debo",
+       "lv": "unë duhet të"
+      },
+      {
+       "id": "v.3",
+       "es": "tú debes",
+       "lv": "ti duhet të"
+      },
+      {
+       "id": "v.4",
+       "es": "él debe",
+       "lv": "ai duhet të"
+      },
+      {
+       "id": "v.5",
+       "es": "ella debe",
+       "lv": "ajo duhet të"
+      },
+      {
+       "id": "v.6",
+       "es": "nosotros debemos",
+       "lv": "ne duhet të"
+      },
+      {
+       "id": "v.7",
+       "es": "vosotros debéis",
+       "lv": "ju duhet të"
+      },
+      {
+       "id": "v.8",
+       "es": "ellos deben",
+       "lv": "ata / ato duhet"
+      },
+      {
+       "id": "v.9",
+       "es": "poder",
+       "lv": "më lejohet (edhe: mund)",
+       "ipa": "poDER"
+      },
+      {
+       "id": "v.10",
+       "es": "yo puedo",
+       "lv": "mua më lejohet"
+      },
+      {
+       "id": "v.11",
+       "es": "tú puedes",
+       "lv": "ty të lejohet"
+      },
+      {
+       "id": "v.12",
+       "es": "él puede",
+       "lv": "atij i lejohet"
+      },
+      {
+       "id": "v.13",
+       "es": "ella puede",
+       "lv": "asaj i lejohet"
+      },
+      {
+       "id": "v.14",
+       "es": "nosotros podemos",
+       "lv": "neve na lejohet"
+      },
+      {
+       "id": "v.15",
+       "es": "vosotros podéis",
+       "lv": "juve ju lejohet"
+      },
+      {
+       "id": "v.16",
+       "es": "ellos pueden",
+       "lv": "atyre u lejohet"
+      },
+      {
+       "id": "v.17",
+       "es": "no",
+       "lv": "nuk, jo",
+       "ipa": "no"
+      },
+      {
+       "id": "v.18",
+       "es": "el cuchillo",
+       "lv": "thikë",
+       "ipa": "el kuÇIjo"
+      },
+      {
+       "id": "v.19",
+       "es": "la manzana",
+       "lv": "mollë",
+       "ipa": "la manTHAna"
+      },
+      {
+       "id": "v.20",
+       "es": "las manzanas",
+       "lv": "mollët",
+       "ipa": "las manTHAnas"
+      },
+      {
+       "id": "v.21",
+       "es": "pelar",
+       "lv": "qëroj",
+       "ipa": "peLAR"
+      },
+      {
+       "id": "v.22",
+       "es": "partir por la mitad",
+       "lv": "pres përgjysmë",
+       "ipa": "parTIR por la miTAD"
+      },
+      {
+       "id": "v.23",
+       "es": "la pera",
+       "lv": "dardhë",
+       "ipa": "la PEra"
+      },
+      {
+       "id": "v.24",
+       "es": "las peras",
+       "lv": "dardhat",
+       "ipa": "las PEras"
+      },
+      {
+       "id": "v.25",
+       "es": "la ciruela",
+       "lv": "kumbull",
+       "ipa": "la thiRUEla"
+      },
+      {
+       "id": "v.26",
+       "es": "las ciruelas",
+       "lv": "kumbullat",
+       "ipa": "las thiRUElas"
+      },
+      {
+       "id": "v.27",
+       "es": "la cereza",
+       "lv": "qershi",
+       "ipa": "la theREtha"
+      },
+      {
+       "id": "v.28",
+       "es": "las cerezas",
+       "lv": "qershitë",
+       "ipa": "las theREthas"
+      },
+      {
+       "id": "v.29",
+       "es": "me gusta comer",
+       "lv": "më pëlqen të ha",
+       "ipa": "me GUSta koMER"
+      },
+      {
+       "id": "v.30",
+       "es": "maduro, madura",
+       "lv": "i pjekur, e pjekur",
+       "ipa": "maDUro, maDUra"
+      },
+      {
+       "id": "v.31",
+       "es": "verde",
+       "lv": "i papjekur (edhe: i gjelbër)",
+       "ipa": "BERde"
+      },
+      {
+       "id": "v.32",
+       "es": "coger",
+       "lv": "marr",
+       "ipa": "koHER"
+      },
+      {
+       "id": "v.33",
+       "es": "yo cojo",
+       "lv": "unë marr",
+       "ipa": "jo KOho"
+      },
+      {
+       "id": "v.34",
+       "es": "tú coges",
+       "lv": "ti merr",
+       "ipa": "tu KOhes"
+      },
+      {
+       "id": "v.35",
+       "es": "él coge",
+       "lv": "ai merr",
+       "ipa": "el KOhe"
+      },
+      {
+       "id": "v.36",
+       "es": "comer",
+       "lv": "ha",
+       "ipa": "koMER"
+      },
+      {
+       "id": "v.37",
+       "es": "yo como",
+       "lv": "unë ha"
+      },
+      {
+       "id": "v.38",
+       "es": "tú comes",
+       "lv": "ti ha"
+      },
+      {
+       "id": "v.39",
+       "es": "él come",
+       "lv": "ai ha"
+      },
+      {
+       "id": "v.40",
+       "es": "nosotros comemos",
+       "lv": "ne hamë"
+      },
+      {
+       "id": "v.41",
+       "es": "vosotros coméis",
+       "lv": "ju hani"
+      },
+      {
+       "id": "v.42",
+       "es": "ellos comen",
+       "lv": "ata / ato hanë"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "*deber* — duhet (detyrim)",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "*deber* + trajta bazë e foljes do të thotë “duhet” në kuptimin e detyrimit: duhet bërë kështu, sepse kështu është e drejtë ose sepse e kërkon dikush tjetër."
+      }
+     ],
+     "id": "g-deber"
+    },
+    {
+     "title": "Krahasim",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "tener que",
+       "lv": "duhet nga nevoja"
+      },
+      {
+       "id": "g2.2",
+       "es": "deber",
+       "lv": "duhet në kuptimin e detyrimit"
+      },
+      {
+       "id": "g2.3",
+       "es": "Tengo que estudiar.",
+       "lv": "Duhet të mësoj, sepse është e nevojshme."
+      },
+      {
+       "id": "g2.4",
+       "es": "Debo estudiar.",
+       "lv": "Duhet të mësoj, sepse është detyra ime."
+      }
+     ],
+     "id": "g-salid"
+    },
+    {
+     "title": "Trajtat e *deber*",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "*deber* është folje e rregullt me mbaresën -er, ashtu si *comer*."
+      },
+      {
+       "id": "g3.1",
+       "es": "yo debo",
+       "lv": "unë duhet"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú debes",
+       "lv": "ti duhet"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella debe",
+       "lv": "ai / ajo duhet"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros debemos",
+       "lv": "ne duhet"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros debéis",
+       "lv": "ju duhet"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas deben",
+       "lv": "ata / ato duhet"
+      }
+     ],
+     "id": "g-deberf"
+    },
+    {
+     "title": "*poder* — më lejohet",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Foljen *poder* e njohim tashmë nga mësimi 10 me kuptimin “mund”. Në spanjisht e njëjta fjalë do të thotë edhe “më lejohet”: *¿Puedo comer?* — A mund të ha? Në rrokjen e theksuar në vend të o vjen ue, por te trajtat *nosotros* dhe *vosotros* mbetet o."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo puedo",
+       "lv": "mua më lejohet"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú puedes",
+       "lv": "ty të lejohet"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella puede",
+       "lv": "atij / asaj i lejohet"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros podemos",
+       "lv": "neve na lejohet"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros podéis",
+       "lv": "juve ju lejohet"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas pueden",
+       "lv": "atyre u lejohet"
+      }
+     ],
+     "id": "g-poder"
+    },
+    {
+     "title": "*comer* — ha",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "*comer* zgjedhohet kështu."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo como",
+       "lv": "unë ha"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú comes",
+       "lv": "ti ha"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella come",
+       "lv": "ai / ajo ha"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros comemos",
+       "lv": "ne hamë"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros coméis",
+       "lv": "ju hani"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas comen",
+       "lv": "ata / ato hanë"
+      }
+     ],
+     "id": "g-comer"
+    },
+    {
+     "title": "Me qejf",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Për të thënë se dikush e bën diçka me qejf, në spanjisht përdoret *me gusta* + trajta bazë e foljes (si në mësimin 14)."
+      },
+      {
+       "id": "g6.2",
+       "es": "Me gusta comer cerezas.",
+       "lv": "Mua më pëlqen të ha qershi."
+      },
+      {
+       "id": "g6.3",
+       "es": "A los niños les gusta comer peras.",
+       "lv": "Fëmijëve u pëlqen të hanë dardha."
+      }
+     ],
+     "id": "g-gusta"
+    },
+    {
+     "title": "*partir por la mitad*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "“Pres përgjysmë” në spanjisht është *partir por la mitad*. Nëse molla nuk përmendet edhe një herë, trajtës bazë i shtohet *la* (atë): *partirla* — ta pres atë."
+      },
+      {
+       "id": "g7.2",
+       "es": "Parto la manzana por la mitad.",
+       "lv": "E pres mollën përgjysmë."
+      },
+      {
+       "id": "g7.3",
+       "es": "Puedo partirla por la mitad.",
+       "lv": "Mua më lejohet ta pres përgjysmë."
+      }
+     ],
+     "id": "g-partir"
+    },
+    {
+     "title": "I pjekur — *estar maduro*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "I pjekur ose i papjekur është një gjendje që ndryshon, prandaj përdoret *estar* (si në mësimin 10)."
+      },
+      {
+       "id": "g8.2",
+       "es": "La pera está madura.",
+       "lv": "Dardha është e pjekur."
+      },
+      {
+       "id": "g8.3",
+       "es": "Las peras están verdes.",
+       "lv": "Dardhat janë të papjekura."
+      }
+     ],
+     "id": "g-maduro"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Shqiptimi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Shkronjat ch tingëllojnë si ç e shqipes: *cuchillo* (kuÇIjo)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Shkronjat ll shqiptohen si j: *cuchillo* (kuÇIjo)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Shkronja c para e dhe i, si edhe shkronja z, në Spanjë shqiptohen si th: *cereza* (theREtha), *ciruela* (thiRUEla), *manzana* (manTHAna)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Shkronja v shqiptohet si b: *verde* (BERde)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Shkronja g para e dhe i tingëllon si h: *coges* (KOhes)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Përkthe",
+   "intro": "Thuaje spanjisht. Përgjigjja shihet pastaj në kartelë.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kush është i shëndoshë, kujt i lejohet të punojë?",
+       "es": "¿Quién está sano, quién puede trabajar?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Pedro është i shëndoshë, atij i lejohet të punojë.",
+       "es": "Pedro está sano, puede trabajar."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "A i lejohet gjyshit të punojë?",
+       "es": "¿Puede trabajar el abuelo?",
+       "also": [
+        "¿El abuelo puede trabajar?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Jo, gjyshit nuk i lejohet të punojë, sepse ai është i sëmurë.",
+       "es": "No, el abuelo no puede trabajar porque está enfermo."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Mami, a mund t’i ha kumbullat?",
+       "es": "Mamá, ¿puedo comer las ciruelas?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Jo, kumbullat nuk duhet t’i hash, ato janë të papjekura.",
+       "es": "No, no debes comer las ciruelas, están verdes."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "A ha ti një mollë apo një dardhë?",
+       "es": "¿Comes una manzana o una pera?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Unë ha një dardhë.",
+       "es": "Como una pera."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Çfarë shije ka dardha?",
+       "es": "¿Qué tal está la pera?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Dardha ka shije shumë të mirë.",
+       "es": "La pera está muy buena."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kush duhet të mësojë?",
+       "es": "¿Quién tiene que estudiar?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Nxënësi duhet të mësojë.",
+       "es": "El alumno tiene que estudiar."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "A do ai të përparojë?",
+       "es": "¿Quiere avanzar?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Po, ai do të përparojë.",
+       "es": "Sí, quiere avanzar."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "A i lejohet fëmijës ta marrë thikën?",
+       "es": "¿Puede coger el cuchillo el niño?",
+       "also": [
+        "¿El niño puede coger el cuchillo?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Fëmija nuk duhet ta marrë thikën, sepse thika është e mprehtë.",
+       "es": "El niño no debe coger el cuchillo porque el cuchillo está afilado."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

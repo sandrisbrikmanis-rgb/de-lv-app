@@ -1,0 +1,509 @@
+{
+ "id": "lesson5",
+ "title": "Mësimi 5",
+ "subtitle": "¿A quién?, a para njerëzve, estar sentado dhe gjinia femërore",
+ "intro": "Mësimi i pestë: pyetja ¿a quién?, a para njerëzve, folja rri ulur dhe gjinia femërore me -a.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogë / fjali",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Quién está sentado y pregunta? El profesor está sentado y pregunta.",
+       "lv": "Kush rri ulur dhe pyet? Mësuesi rri ulur dhe pyet."
+      },
+      {
+       "id": "d.2",
+       "es": "¿Quién está de pie y responde? El alumno está de pie y responde.",
+       "lv": "Kush qëndron në këmbë dhe përgjigjet? Nxënësi qëndron në këmbë dhe përgjigjet."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Cómo responde el alumno? El alumno responde bien.",
+       "lv": "Si përgjigjet nxënësi? Nxënësi përgjigjet mirë."
+      },
+      {
+       "id": "d.4",
+       "es": "¿A quién elogia el profesor? El profesor elogia al alumno.",
+       "lv": "Kë lavdëron mësuesi? Mësuesi lavdëron nxënësin."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Cómo es el alumno? El alumno es pequeño.",
+       "lv": "Si është nxënësi? Nxënësi është i vogël."
+      },
+      {
+       "id": "d.6",
+       "es": "¿El alumno es pequeño o grande? Es pequeño.",
+       "lv": "A është nxënësi i vogël apo i madh? Ai është i vogël."
+      },
+      {
+       "id": "d.7",
+       "es": "¿A quién pregunta la profesora? La profesora pregunta a la alumna.",
+       "lv": "Kë pyet mësuesja? Mësuesja pyet nxënësen."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Cómo responde la alumna? La alumna responde mal.",
+       "lv": "Si përgjigjet nxënësja? Nxënësja përgjigjet keq."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Qué hace la profesora? Reprende a la alumna.",
+       "lv": "Çfarë bën mësuesja? Ajo qorton nxënësen."
+      },
+      {
+       "id": "d.10",
+       "es": "La alumna no es pequeña, es grande.",
+       "lv": "Nxënësja nuk është e vogël, ajo është e madhe."
+      },
+      {
+       "id": "d.11",
+       "es": "Un niño juega. El niño es obediente.",
+       "lv": "Një fëmijë luan. Fëmija është i bindur."
+      },
+      {
+       "id": "d.12",
+       "es": "La madre ama al niño. El padre elogia al niño.",
+       "lv": "Nëna e do fëmijën. Babai e lavdëron fëmijën."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Fjalët",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "estar sentado",
+       "lv": "rri ulur",
+       "ipa": "esTAR senTAdo"
+      },
+      {
+       "id": "v.2",
+       "es": "preguntar",
+       "lv": "pyes",
+       "ipa": "pregunTAR"
+      },
+      {
+       "id": "v.3",
+       "es": "el profesor",
+       "lv": "mësues",
+       "ipa": "el profeSOR"
+      },
+      {
+       "id": "v.4",
+       "es": "bien",
+       "lv": "mirë",
+       "ipa": "bjen"
+      },
+      {
+       "id": "v.5",
+       "es": "¿a quién?",
+       "lv": "kë? (për njerëz)",
+       "ipa": "a kjen"
+      },
+      {
+       "id": "v.6",
+       "es": "elogiar",
+       "lv": "lavdëroj",
+       "ipa": "eloHJAR"
+      },
+      {
+       "id": "v.7",
+       "es": "el alumno",
+       "lv": "nxënës",
+       "ipa": "el aLUMno"
+      },
+      {
+       "id": "v.8",
+       "es": "pequeño",
+       "lv": "i vogël",
+       "ipa": "peKEnjo"
+      },
+      {
+       "id": "v.9",
+       "es": "grande",
+       "lv": "i madh",
+       "ipa": "GRANde"
+      },
+      {
+       "id": "v.10",
+       "es": "la profesora",
+       "lv": "mësuese",
+       "ipa": "la profeSOra"
+      },
+      {
+       "id": "v.11",
+       "es": "la alumna",
+       "lv": "nxënëse",
+       "ipa": "la aLUMna"
+      },
+      {
+       "id": "v.12",
+       "es": "mal",
+       "lv": "keq",
+       "ipa": "mal"
+      },
+      {
+       "id": "v.13",
+       "es": "reprender",
+       "lv": "qortoj",
+       "ipa": "rreprenDER"
+      },
+      {
+       "id": "v.14",
+       "es": "o",
+       "lv": "ose, apo",
+       "ipa": "o"
+      },
+      {
+       "id": "v.15",
+       "es": "el niño",
+       "lv": "fëmijë",
+       "ipa": "el NInjo"
+      },
+      {
+       "id": "v.16",
+       "es": "obediente",
+       "lv": "i bindur",
+       "ipa": "obeDJENte"
+      },
+      {
+       "id": "v.17",
+       "es": "la madre",
+       "lv": "nënë",
+       "ipa": "la MAdre"
+      },
+      {
+       "id": "v.18",
+       "es": "amar",
+       "lv": "dua",
+       "ipa": "aMAR"
+      },
+      {
+       "id": "v.19",
+       "es": "el padre",
+       "lv": "baba",
+       "ipa": "el PAdre"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Shqiptimi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Nëse fjala mbaron me zanore, n ose s, theksohet rrokja e parafundit: *alumno* (aLUMno), *pequeño* (peKEnjo). Nëse fjala mbaron me një bashkëtingëllore tjetër, theksohet rrokja e fundit: *profesor* (profeSOR), *amar* (aMAR)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Nëse theksi është diku tjetër, shkruhet shenja e theksit: *quién*, *también*."
+      },
+      {
+       "id": "i.3",
+       "lv": "Shkronja d midis zanoreve tingëllon butë, pothuajse si dh në fjalën shqipe “udhë”: *sentado* (senTAdo)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "1. Kush? Kë? Kujt?",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Në shqip kryefjala u përgjigjet pyetjeve kush? ose çfarë?, kurse kundrinori pyetjeve kë?, çfarë? ose kujt?."
+      },
+      {
+       "id": "g1.2",
+       "lv": "Kur flasim për njerëz, në spanjisht për kryefjalën pyetet *¿quién?*, për kundrinorin — *¿a quién?*. Për sendet pyetet *¿qué?*."
+      },
+      {
+       "id": "g1.3",
+       "es": "¿Quién pregunta? — El profesor.",
+       "lv": "Kush pyet? — Mësuesi."
+      },
+      {
+       "id": "g1.4",
+       "es": "¿A quién elogia el profesor? — Al alumno.",
+       "lv": "Kë lavdëron mësuesi? — Nxënësin."
+      },
+      {
+       "id": "g1.5",
+       "es": "¿Qué coge el profesor? — Un libro.",
+       "lv": "Çfarë merr mësuesi? — Një libër."
+      }
+     ]
+    },
+    {
+     "title": "2. *a* para njerëzve",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Nëse veprimi i drejtohet një njeriu të caktuar, para tij vihet *a*. Para sendeve *a* nuk vihet. *a* + *el* bashkohen: *al*."
+      },
+      {
+       "id": "g2.2",
+       "es": "El padre elogia al niño.",
+       "lv": "Babai e lavdëron fëmijën."
+      },
+      {
+       "id": "g2.3",
+       "es": "La madre ama a la niña.",
+       "lv": "Nëna e do vajzën."
+      },
+      {
+       "id": "g2.4",
+       "es": "El padre coge el libro.",
+       "lv": "Babai merr librin."
+      }
+     ]
+    },
+    {
+     "title": "3. *estar sentado* — rri ulur",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "yo estoy sentado",
+       "lv": "unë rri ulur"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú estás sentado",
+       "lv": "ti rri ulur"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella está sentado / sentada",
+       "lv": "ai / ajo rri ulur"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros estamos sentados",
+       "lv": "ne rrimë ulur"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros estáis sentados",
+       "lv": "ju rrini ulur"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas están sentados / sentadas",
+       "lv": "ata / ato rrinë ulur"
+      },
+      {
+       "id": "g3.7",
+       "lv": "Gruaja thotë: *estoy sentada*."
+      }
+     ],
+     "id": "g-sent"
+    },
+    {
+     "title": "4. *preguntar a*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Në shqip pyes dikë, në spanjisht: *preguntar a*. Edhe këtu para njeriut vihet *a*."
+      },
+      {
+       "id": "g4.2",
+       "es": "¿A quién pregunta el profesor?",
+       "lv": "Kë pyet mësuesi?"
+      },
+      {
+       "id": "g4.3",
+       "es": "El profesor pregunta al alumno.",
+       "lv": "Mësuesi pyet nxënësin."
+      }
+     ]
+    },
+    {
+     "title": "5. Gjinia femërore me -a",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Shumë fjalë e formojnë gjininë femërore me -a."
+      },
+      {
+       "id": "g5.2",
+       "es": "el profesor → la profesora",
+       "lv": "mësuesi → mësuesja"
+      },
+      {
+       "id": "g5.3",
+       "es": "el alumno → la alumna",
+       "lv": "nxënësi → nxënësja"
+      },
+      {
+       "id": "g5.4",
+       "es": "el niño → la niña",
+       "lv": "djali → vajza"
+      }
+     ]
+    },
+    {
+     "title": "6. *bien* dhe *bueno*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*bien* dhe *mal* (mirë, keq) tregojnë si bëhet diçka: *responde bien*. *bueno* dhe *malo* (i mirë, i keq) tregojnë si është dikush ose diçka: *un alumno bueno*."
+      }
+     ]
+    },
+    {
+     "title": "7. Rendi i fjalëve",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Në fjalinë dëftore zakonisht: kryefjala — folja — pjesa tjetër. Fjala *después* mund të vihet në fillim të fjalisë ose pas foljes."
+      },
+      {
+       "id": "g7.2",
+       "es": "Después la niña sale y trabaja.",
+       "lv": "Pastaj vajza del jashtë dhe punon."
+      },
+      {
+       "id": "g7.3",
+       "es": "La niña sale después y trabaja.",
+       "lv": "Vajza pastaj del jashtë dhe punon."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Përkthe",
+   "intro": "Thuaje spanjisht. Përgjigjja shihet pastaj në kartelë.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kë do babai?",
+       "es": "¿A quién ama el padre?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Kë lavdëron mësuesja?",
+       "es": "¿A quién elogia la profesora?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Çfarë merr ti?",
+       "es": "¿Qué coges?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Kë pyet ti?",
+       "es": "¿A quién preguntas?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Kë qorton mësuesi?",
+       "es": "¿A quién reprende el profesor?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Mësuesi pyet nxënësin.",
+       "es": "El profesor pregunta al alumno."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Si përgjigjet nxënësi?",
+       "es": "¿Cómo responde el alumno?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Nxënësi përgjigjet keq.",
+       "es": "El alumno responde mal."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "A përgjigjet keq nxënësja?",
+       "es": "¿Responde mal la alumna?",
+       "also": [
+        "¿La alumna responde mal?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Jo, nxënësja nuk përgjigjet keq, ajo përgjigjet mirë.",
+       "es": "No, la alumna no responde mal, responde bien."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Vajza merr stilolapsin, lapsin dhe thikën.",
+       "es": "La niña coge el bolígrafo, el lápiz y el cuchillo.",
+       "also": [
+        "La niña coge un bolígrafo, un lápiz y un cuchillo."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Ajo lë thikën dhe stilolapsin.",
+       "es": "Deja el cuchillo y el bolígrafo.",
+       "also": [
+        "Ella deja el cuchillo y el bolígrafo."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Vajza del jashtë dhe punon.",
+       "es": "La niña sale y trabaja."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Si është fëmija?",
+       "es": "¿Cómo es el niño?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Fëmija është i bindur.",
+       "es": "El niño es obediente."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Babai dhe nëna e duan fëmijën.",
+       "es": "El padre y la madre aman al niño."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
