@@ -1,0 +1,344 @@
+{
+ "id": "pagePronunciation",
+ "title": "Izgovor: samoglasnici i naglasak",
+ "subtitle": "a, e, i, o, u; naglasak; diftonzi",
+ "intro": "U španskom ima samo pet samoglasnika i oni uvijek zvuče kratko i jasno. Najvažnije je znati koji je slog naglašen.",
+ "sections": [
+  {
+   "key": "patskani",
+   "title": "Samoglasnici",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.0",
+       "lv": "Španski samoglasnici nikada nisu dugi. U bosanskom dužina može promijeniti značenje: riječ grad ima dugo a kad znači naselje, a kratko a kad znači padavinu. U španskom toga nema. Naglašeni slog u zagradama je napisan velikim slovima."
+      },
+      {
+       "id": "v.1",
+       "es": "casa",
+       "lv": "kuća",
+       "ipa": "KAsa"
+      },
+      {
+       "id": "v.2",
+       "es": "mesa",
+       "lv": "sto",
+       "ipa": "MEsa"
+      },
+      {
+       "id": "v.3",
+       "es": "libro",
+       "lv": "knjiga",
+       "ipa": "LIbro"
+      },
+      {
+       "id": "v.4",
+       "es": "ojo",
+       "lv": "oko",
+       "ipa": "Oho"
+      },
+      {
+       "id": "v.5",
+       "es": "uno",
+       "lv": "jedan",
+       "ipa": "Uno"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "uzsvars",
+   "title": "Gdje je naglasak?",
+   "groups": [
+    {
+     "title": "1. Riječ se završava na samoglasnik, n ili s",
+     "items": [
+      {
+       "id": "u1.0",
+       "lv": "Naglasak je na pretposljednjem slogu."
+      },
+      {
+       "id": "u1.1",
+       "es": "casa",
+       "lv": "kuća",
+       "ipa": "KAsa"
+      },
+      {
+       "id": "u1.2",
+       "es": "hablan",
+       "lv": "oni govore",
+       "ipa": "Ablan"
+      },
+      {
+       "id": "u1.3",
+       "es": "libros",
+       "lv": "knjige",
+       "ipa": "LIbros"
+      }
+     ]
+    },
+    {
+     "title": "2. Riječ se završava na neki drugi suglasnik",
+     "items": [
+      {
+       "id": "u2.0",
+       "lv": "Naglasak je na posljednjem slogu."
+      },
+      {
+       "id": "u2.1",
+       "es": "hablar",
+       "lv": "govoriti",
+       "ipa": "aBLAR"
+      },
+      {
+       "id": "u2.2",
+       "es": "ciudad",
+       "lv": "grad",
+       "ipa": "thjuDAD"
+      },
+      {
+       "id": "u2.3",
+       "es": "papel",
+       "lv": "papir",
+       "ipa": "paPEL"
+      }
+     ]
+    },
+    {
+     "title": "3. Znak naglaska",
+     "items": [
+      {
+       "id": "u3.0",
+       "lv": "Ako riječ ne slijedi 1. i 2. pravilo, na naglašenom samoglasniku piše se znak (´)."
+      },
+      {
+       "id": "u3.1",
+       "es": "café",
+       "lv": "kafa",
+       "ipa": "kaFE"
+      },
+      {
+       "id": "u3.2",
+       "es": "lápiz",
+       "lv": "olovka",
+       "ipa": "LApith"
+      },
+      {
+       "id": "u3.3",
+       "es": "árbol",
+       "lv": "drvo",
+       "ipa": "ARbol"
+      },
+      {
+       "id": "u3.4",
+       "es": "canción",
+       "lv": "pjesma",
+       "ipa": "kanTHJON"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "zime",
+   "title": "Znak naglaska mijenja značenje",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "z.1",
+       "es": "tú — tu",
+       "lv": "ti — tvoj"
+      },
+      {
+       "id": "z.2",
+       "es": "él — el",
+       "lv": "on — član"
+      },
+      {
+       "id": "z.3",
+       "es": "sí — si",
+       "lv": "da — ako"
+      },
+      {
+       "id": "z.4",
+       "es": "sé — se",
+       "lv": "ja znam — se, sebe"
+      },
+      {
+       "id": "z.5",
+       "es": "qué — que",
+       "lv": "šta? — da, koji"
+      },
+      {
+       "id": "z.6",
+       "lv": "Upitne riječi u pitanju uvijek imaju znak naglaska: *¿qué?*, *¿quién?*, *¿dónde?*, *¿cuándo?*, *¿cómo?*, *¿cuánto?*"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "divskani",
+   "title": "Diftonzi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "w.0",
+       "lv": "Ako i ili u stoji uz a, e ili o, oba samoglasnika zvuče u jednom slogu."
+      },
+      {
+       "id": "w.1",
+       "es": "hay",
+       "lv": "ima, nalazi se",
+       "ipa": "ai"
+      },
+      {
+       "id": "w.2",
+       "es": "seis",
+       "lv": "šest",
+       "ipa": "seis"
+      },
+      {
+       "id": "w.3",
+       "es": "hoy",
+       "lv": "danas",
+       "ipa": "oi"
+      },
+      {
+       "id": "w.4",
+       "es": "auto",
+       "lv": "auto",
+       "ipa": "Auto"
+      },
+      {
+       "id": "w.5",
+       "es": "Europa",
+       "lv": "Evropa",
+       "ipa": "euROpa"
+      },
+      {
+       "id": "w.6",
+       "es": "viene",
+       "lv": "on dolazi",
+       "ipa": "BJEne"
+      },
+      {
+       "id": "w.7",
+       "es": "puerta",
+       "lv": "vrata",
+       "ipa": "PUERta"
+      },
+      {
+       "id": "w.8",
+       "es": "gracias",
+       "lv": "hvala",
+       "ipa": "GRAthjas"
+      },
+      {
+       "id": "w.9",
+       "es": "radio",
+       "lv": "radio",
+       "ipa": "RRAdjo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "atsevisk",
+   "title": "Dva odvojena samoglasnika",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "x.0",
+       "lv": "Ako na i ili u stoji znak naglaska, oba samoglasnika zvuče u odvojenim slogovima."
+      },
+      {
+       "id": "x.1",
+       "es": "día",
+       "lv": "dan",
+       "ipa": "DIa"
+      },
+      {
+       "id": "x.2",
+       "es": "río",
+       "lv": "rijeka",
+       "ipa": "RRIo"
+      },
+      {
+       "id": "x.3",
+       "es": "país",
+       "lv": "zemlja, država",
+       "ipa": "paIS"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "lekcijas",
+   "title": "Napomene o izgovoru iz 1. i 2. lekcije",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "l.1",
+       "lv": "Slovo v izgovara se isto kao b: *venir* (beNIR)."
+      },
+      {
+       "id": "l.2",
+       "lv": "Slova ll izgovaraju se kao j: *ella* (Eja)."
+      },
+      {
+       "id": "l.3",
+       "lv": "Slova qu izgovaraju se kao k: *quién* (kjen)."
+      },
+      {
+       "id": "l.4",
+       "lv": "Slovo j izgovara se kao h: *jugar* (huGAR), *trabajar* (trabaHAR)."
+      },
+      {
+       "id": "l.5",
+       "lv": "Slovo h se ne izgovara: *hacer* (aTHER)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kopsavilkums",
+   "title": "Pregled",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s.1",
+       "lv": "5 samoglasnika — a, e, i, o, u — uvijek kratko i jasno."
+      },
+      {
+       "id": "s.2",
+       "lv": "Na kraju samoglasnik, n ili s → naglasak na pretposljednjem slogu."
+      },
+      {
+       "id": "s.3",
+       "lv": "Na kraju neki drugi suglasnik → naglasak na posljednjem slogu."
+      },
+      {
+       "id": "s.4",
+       "lv": "Inače naglasak pokazuje znak: *café*, *lápiz*."
+      },
+      {
+       "id": "s.5",
+       "lv": "i ili u uz a, e, o → jedan slog; *día*, *río* → dva sloga."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,557 @@
+{
+ "id": "lesson9",
+ "title": "Lekcija 9",
+ "subtitle": "Više predmeta, este / aquel, jednina i množina",
+ "intro": "Deveta lekcija: množina imenica, pokazne zamjenice este i aquel, vježbe i prevođenje.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dijalozi / rečenice",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Aquí hay varios cuadernos.",
+       "lv": "Ovdje se nalazi više svezaka."
+      },
+      {
+       "id": "d.2",
+       "es": "Allí hay varios lápices.",
+       "lv": "Tamo se nalazi više olovaka."
+      },
+      {
+       "id": "d.3",
+       "es": "Cojo un cuaderno.",
+       "lv": "Uzimam svesku."
+      },
+      {
+       "id": "d.4",
+       "es": "Abro el cuaderno.",
+       "lv": "Otvaram svesku."
+      },
+      {
+       "id": "d.5",
+       "es": "Cojo también un lápiz.",
+       "lv": "Uzimam i olovku."
+      },
+      {
+       "id": "d.6",
+       "es": "Le saco punta al lápiz.",
+       "lv": "Šiljim olovku."
+      },
+      {
+       "id": "d.7",
+       "es": "Me siento y escribo despacio.",
+       "lv": "Sjedam i pišem polako."
+      },
+      {
+       "id": "d.8",
+       "es": "Escribo rápido.",
+       "lv": "Pišem brzo."
+      },
+      {
+       "id": "d.9",
+       "es": "Ya no escribo.",
+       "lv": "Više ne pišem."
+      },
+      {
+       "id": "d.10",
+       "es": "Cierro el cuaderno.",
+       "lv": "Zatvaram svesku."
+      },
+      {
+       "id": "d.11",
+       "es": "Dejo el lápiz.",
+       "lv": "Odlažem olovku."
+      },
+      {
+       "id": "d.12",
+       "es": "Estoy sentado tranquilamente.",
+       "lv": "Sjedim mirno."
+      },
+      {
+       "id": "d.13",
+       "es": "Esta carta es larga.",
+       "lv": "Ovo pismo je dugo."
+      },
+      {
+       "id": "d.14",
+       "es": "Este libro es grueso.",
+       "lv": "Ova knjiga je debela."
+      },
+      {
+       "id": "d.15",
+       "es": "Este cuenco está limpio.",
+       "lv": "Ova zdjela je čista."
+      },
+      {
+       "id": "d.16",
+       "es": "Estas cartas son largas.",
+       "lv": "Ova pisma su duga."
+      },
+      {
+       "id": "d.17",
+       "es": "Aquella carta es corta.",
+       "lv": "Ono pismo je kratko."
+      },
+      {
+       "id": "d.18",
+       "es": "Aquel libro es fino.",
+       "lv": "Ona knjiga je tanka."
+      },
+      {
+       "id": "d.19",
+       "es": "Aquel cuenco está sucio.",
+       "lv": "Ona zdjela je prljava."
+      },
+      {
+       "id": "d.20",
+       "es": "Aquellas cartas son cortas.",
+       "lv": "Ona pisma su kratka."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Riječi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "varios, varias",
+       "lv": "više, nekoliko",
+       "ipa": "BArjos, BArjas"
+      },
+      {
+       "id": "v.2",
+       "es": "también",
+       "lv": "također",
+       "ipa": "tamBJEN"
+      },
+      {
+       "id": "v.3",
+       "es": "despacio",
+       "lv": "polako",
+       "ipa": "desPAthjo"
+      },
+      {
+       "id": "v.4",
+       "es": "rápido",
+       "lv": "brzo",
+       "ipa": "RRApido"
+      },
+      {
+       "id": "v.5",
+       "es": "más",
+       "lv": "više",
+       "ipa": "mas"
+      },
+      {
+       "id": "v.6",
+       "es": "ya no",
+       "lv": "više ne",
+       "ipa": "ja no"
+      },
+      {
+       "id": "v.7",
+       "es": "cerrar",
+       "lv": "zatvoriti, zatvarati",
+       "ipa": "theRRAR"
+      },
+      {
+       "id": "v.8",
+       "es": "cierro",
+       "lv": "ja zatvaram",
+       "ipa": "THJErro"
+      },
+      {
+       "id": "v.9",
+       "es": "tranquilamente",
+       "lv": "mirno",
+       "ipa": "trankilaMENte"
+      },
+      {
+       "id": "v.10",
+       "es": "este, esta",
+       "lv": "ovaj, ova",
+       "ipa": "ESte, ESta"
+      },
+      {
+       "id": "v.11",
+       "es": "aquel, aquella",
+       "lv": "onaj, ona (dalje)",
+       "ipa": "aKEL, aKEja"
+      },
+      {
+       "id": "v.12",
+       "es": "la carta",
+       "lv": "pismo",
+       "ipa": "la KARta"
+      },
+      {
+       "id": "v.13",
+       "es": "las cartas",
+       "lv": "pisma",
+       "ipa": "las KARtas"
+      },
+      {
+       "id": "v.14",
+       "es": "largo",
+       "lv": "dug",
+       "ipa": "LARgo"
+      },
+      {
+       "id": "v.15",
+       "es": "corto",
+       "lv": "kratak",
+       "ipa": "KORto"
+      },
+      {
+       "id": "v.16",
+       "es": "limpio",
+       "lv": "čist",
+       "ipa": "LIMpjo"
+      },
+      {
+       "id": "v.17",
+       "es": "sucio",
+       "lv": "prljav",
+       "ipa": "SUthjo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "Pokazne zamjenice",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "*este* (ovaj) pokazuje na ono što je blizu, a *aquel* (onaj) na ono što je dalje. Slažu se s imenicom u rodu i broju. Postoji i *ese* (taj) — za ono što je blizu sagovornika."
+      },
+      {
+       "id": "g1.2",
+       "es": "este, esta, estos, estas",
+       "lv": "ovaj, ova, ovi, ove"
+      },
+      {
+       "id": "g1.3",
+       "es": "aquel, aquella, aquellos, aquellas",
+       "lv": "onaj, ona, oni, one"
+      }
+     ]
+    },
+    {
+     "title": "Jednina",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "este lápiz",
+       "lv": "ova olovka"
+      },
+      {
+       "id": "g2.2",
+       "es": "aquella goma de borrar",
+       "lv": "ona gumica za brisanje"
+      },
+      {
+       "id": "g2.3",
+       "es": "este cuaderno",
+       "lv": "ova sveska"
+      },
+      {
+       "id": "g2.4",
+       "lv": "U španskom su oblici za objekat isti: *Cojo este lápiz.*"
+      }
+     ],
+     "id": "g-vsk"
+    },
+    {
+     "title": "Množina",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "estos lápices",
+       "lv": "ove olovke"
+      },
+      {
+       "id": "g3.2",
+       "es": "aquellas gomas de borrar",
+       "lv": "one gumice za brisanje"
+      },
+      {
+       "id": "g3.3",
+       "es": "estos cuadernos",
+       "lv": "ove sveske"
+      }
+     ]
+    },
+    {
+     "title": "Bez člana",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Ako ispred imenice stoji pokazna zamjenica ili broj, član se ne koristi. Izuzetak: iza *todos*, *todas* član se koristi."
+      },
+      {
+       "id": "g4.2",
+       "es": "muchos cuadernos, varios niños, algunos libros",
+       "lv": "mnogo svezaka, više djece, nekoliko knjiga"
+      },
+      {
+       "id": "g4.3",
+       "es": "este alumno, aquella alumna, esta ventana, aquellos cuchillos",
+       "lv": "ovaj učenik, ona učenica, ovaj prozor, oni noževi"
+      },
+      {
+       "id": "g4.4",
+       "es": "todos los lápices",
+       "lv": "sve olovke"
+      }
+     ]
+    },
+    {
+     "title": "*cerrar* — zatvoriti",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "U naglašenom slogu umjesto e stoji ie, isto kao kod *sentarse*."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo cierro",
+       "lv": "ja zatvaram"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú cierras",
+       "lv": "ti zatvaraš"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella cierra",
+       "lv": "on / ona zatvara"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros cerramos",
+       "lv": "mi zatvaramo"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros cerráis",
+       "lv": "vi zatvarate"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas cierran",
+       "lv": "oni / one zatvaraju"
+      }
+     ],
+     "id": "g-cerrar"
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Vježba",
+   "intro": "Preoblikuj rečenicu: 1) on, 2) mi, 3) imenica u množini.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "Cojo un cuaderno. → Coge un cuaderno. → Cogemos un cuaderno. → Cojo cuadernos.",
+       "lv": "ja → on → mi → imenica u množini"
+      },
+      {
+       "id": "u.2",
+       "es": "Abro el cuaderno. → Abre el cuaderno. → Abrimos el cuaderno. → Abro los cuadernos.",
+       "lv": "ja → on → mi → imenica u množini"
+      },
+      {
+       "id": "u.3",
+       "es": "Cojo también un lápiz. → Coge también un lápiz. → Cogemos también un lápiz. → Cojo también lápices.",
+       "lv": "ja → on → mi → imenica u množini"
+      },
+      {
+       "id": "u.4",
+       "es": "Le saco punta al lápiz. → Le saca punta al lápiz. → Le sacamos punta al lápiz. → Les saco punta a los lápices.",
+       "lv": "ja → on → mi → imenica u množini"
+      },
+      {
+       "id": "u.5",
+       "es": "Me siento y escribo despacio. → Se sienta y escribe despacio. → Nos sentamos y escribimos despacio. → Me siento y escribo despacio.",
+       "lv": "ja → on → mi → imenica u množini"
+      },
+      {
+       "id": "u.6",
+       "es": "Escribo rápido. → Escribe rápido. → Escribimos rápido. → Escribo rápido.",
+       "lv": "ja → on → mi → imenica u množini"
+      },
+      {
+       "id": "u.7",
+       "es": "Cierro el cuaderno. → Cierra el cuaderno. → Cerramos el cuaderno. → Cierro los cuadernos.",
+       "lv": "ja → on → mi → imenica u množini"
+      },
+      {
+       "id": "u.8",
+       "es": "Dejo el lápiz. → Deja el lápiz. → Dejamos el lápiz. → Dejo los lápices.",
+       "lv": "ja → on → mi → imenica u množini"
+      },
+      {
+       "id": "u.9",
+       "es": "Estoy sentado tranquilamente. → Está sentado tranquilamente. → Estamos sentados tranquilamente. → Estoy sentado tranquilamente.",
+       "lv": "ja → on → mi → imenica u množini"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Prevedi",
+   "intro": "Reci na španskom. Na kartici se zatim vidi odgovor.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Djevojčica sjeda i piše pismo.",
+       "es": "La niña se sienta y escribe una carta."
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Je li pismo kratko?",
+       "es": "¿Es corta la carta?",
+       "also": [
+        "¿La carta es corta?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Ne, pismo nije kratko, ono je dugo.",
+       "es": "No, la carta no es corta, es larga."
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Šta radite?",
+       "es": "¿Qué hacéis?",
+       "also": [
+        "¿Qué hacen ustedes?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Mi sjedimo i čitamo.",
+       "es": "Estamos sentados y leemos."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Pablo, sjedni i čitaj!",
+       "es": "Pablo, ¡siéntate y lee!"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Gospodine učitelju, sjednite i čitajte!",
+       "es": "Señor profesor, ¡siéntese y lea!"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Kako pišu djeca?",
+       "es": "¿Cómo escriben los niños?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Pišu li oni brzo ili polako?",
+       "es": "¿Escriben rápido o despacio?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Oni pišu vrlo polako.",
+       "es": "Escriben muy despacio."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kakav je ovaj tanjir?",
+       "es": "¿Cómo está este plato?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Ovaj tanjir nije čist, on je prljav.",
+       "es": "Este plato no está limpio, está sucio."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Jesu li pisma duga ili kratka?",
+       "es": "¿Las cartas son largas o cortas?",
+       "also": [
+        "¿Son largas o cortas las cartas?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Ana, zašilji ovu olovku!",
+       "es": "Ana, ¡sácale punta a este lápiz!"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Gospodine učitelju, molim Vas, zašiljite ovu olovku!",
+       "es": "Señor profesor, ¡sáquele punta a este lápiz, por favor!"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Odloži onu olovku!",
+       "es": "¡Deja aquel lápiz!"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Zatvori prozor!",
+       "es": "¡Cierra la ventana!"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Šta djevojčica konačno radi?",
+       "es": "¿Qué hace la niña por fin?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Ona zatvara prozor i izlazi van.",
+       "es": "Cierra la ventana y sale.",
+       "also": [
+        "Ella cierra la ventana y sale."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

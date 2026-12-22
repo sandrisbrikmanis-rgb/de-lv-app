@@ -1,0 +1,510 @@
+{
+ "id": "lesson2",
+ "title": "Lekcija 2",
+ "subtitle": "Dijalozi, riječi, izgovor, gramatika i prevođenje",
+ "intro": "Druga lekcija: dijalozi, riječi, izgovor, gramatika i prevođenje. Ovdje se ponavljaju i riječi iz 1. lekcije.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dijalozi / rečenice",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Juegas? No, no juego, trabajo.",
+       "lv": "Igraš li se? Ne, ne igram se, radim."
+      },
+      {
+       "id": "d.2",
+       "es": "Pablo no pregunta, trabaja.",
+       "lv": "Pablo ne pita, on radi."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Trabajas? No, no trabajo, canto.",
+       "lv": "Radiš li? Ne, ne radim, pjevam."
+      },
+      {
+       "id": "d.4",
+       "es": "¿Qué hace Pablo? Juega.",
+       "lv": "Šta radi Pablo? On se igra."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Qué hace María? Canta.",
+       "lv": "Šta radi María? Ona pjeva."
+      },
+      {
+       "id": "d.6",
+       "es": "Pablo juega, pero María canta.",
+       "lv": "Pablo se igra, ali María pjeva."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Cantáis? No, no cantamos, trabajamos.",
+       "lv": "Pjevate li? Ne, ne pjevamo, radimo."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Qué hacen Pablo y María? Preguntan. No responden.",
+       "lv": "Šta rade Pablo i María? Oni pitaju. Ne odgovaraju."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Quién trabaja? Nosotros trabajamos. Hacemos cuentas y dibujamos.",
+       "lv": "Ko radi? Mi radimo. Računamo i crtamo."
+      },
+      {
+       "id": "d.10",
+       "es": "Vienen, preguntan, responden, trabajan, juegan, cantan, van.",
+       "lv": "Oni dolaze, pitaju, odgovaraju, rade, igraju se, pjevaju, idu."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Riječi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "jugar",
+       "ipa": "huGAR",
+       "lv": "igrati se; igrati"
+      },
+      {
+       "id": "v.2",
+       "es": "no",
+       "ipa": "no",
+       "lv": "ne (kao odgovor)"
+      },
+      {
+       "id": "v.3",
+       "es": "no",
+       "ipa": "no",
+       "lv": "ne (uz glagol)"
+      },
+      {
+       "id": "v.4",
+       "es": "trabajar",
+       "ipa": "trabaHAR",
+       "lv": "raditi"
+      },
+      {
+       "id": "v.5",
+       "es": "preguntar",
+       "ipa": "pregunTAR",
+       "lv": "pitati"
+      },
+      {
+       "id": "v.6",
+       "es": "¿qué hace?",
+       "ipa": "ke Athe",
+       "lv": "šta on / ona radi?"
+      },
+      {
+       "id": "v.7",
+       "es": "¿qué hacen?",
+       "ipa": "ke Athen",
+       "lv": "šta oni / one rade?"
+      },
+      {
+       "id": "v.8",
+       "es": "pero",
+       "ipa": "PEro",
+       "lv": "ali"
+      },
+      {
+       "id": "v.9",
+       "es": "responder",
+       "ipa": "responDER",
+       "lv": "odgovarati"
+      },
+      {
+       "id": "v.10",
+       "es": "hacer cuentas",
+       "ipa": "aTHER KUENtas",
+       "lv": "računati"
+      },
+      {
+       "id": "v.11",
+       "es": "dibujar",
+       "ipa": "dibuHAR",
+       "lv": "crtati"
+      },
+      {
+       "id": "v.12",
+       "es": "María",
+       "ipa": "maRIa",
+       "lv": "María"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izgovor",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Slovo j zvuči kao bosansko h, samo jače: *jugar* (huGAR), *trabajar* (trabaHAR), *dibujar* (dibuHAR)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Slovo h se ne izgovara: *hacer* (aTHER)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Slovo c ispred e i i u Španiji se izgovara s vrhom jezika između zuba, kao th u engleskoj riječi „think“. U zagradama to pišemo kao th: *hace* (Athe)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Slovo g ispred a, o i u zvuči kao bosansko g: *jugar*, *pregunta*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "1. Glagoli na -er",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Glagoli na -er imaju nastavke -o, -es, -e, -emos, -éis, -en. Glagoli na -ar (kao *trabajar*) imaju iste nastavke kao *cantar*."
+      }
+     ]
+    },
+    {
+     "id": "g-resp",
+     "title": "*responder*",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "yo respondo",
+       "lv": "ja odgovaram"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú respondes",
+       "lv": "ti odgovaraš"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella responde",
+       "lv": "on / ona odgovara"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros respondemos",
+       "lv": "mi odgovaramo"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros respondéis",
+       "lv": "vi odgovarate"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas responden",
+       "lv": "oni / one odgovaraju"
+      }
+     ]
+    },
+    {
+     "title": "*trabajar*",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "yo trabajo",
+       "lv": "ja radim"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú trabajas",
+       "lv": "ti radiš"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella trabaja",
+       "lv": "on / ona radi"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros trabajamos",
+       "lv": "mi radimo"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros trabajáis",
+       "lv": "vi radite"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas trabajan",
+       "lv": "oni / one rade"
+      }
+     ]
+    },
+    {
+     "title": "*hacer* — raditi, činiti",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Nepravilan je samo oblik *yo hago*."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo hago",
+       "lv": "ja radim"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú haces",
+       "lv": "ti radiš"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella hace",
+       "lv": "on / ona radi"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros hacemos",
+       "lv": "mi radimo"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros hacéis",
+       "lv": "vi radite"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas hacen",
+       "lv": "oni / one rade"
+      }
+     ]
+    },
+    {
+     "title": "*jugar* — igrati se",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "U naglašenom slogu umjesto u stoji ue. U oblicima *nosotros* i *vosotros* naglasak je na nastavku, pa tu ostaje u."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo juego",
+       "lv": "ja se igram"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú juegas",
+       "lv": "ti se igraš"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella juega",
+       "lv": "on / ona se igra"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros jugamos",
+       "lv": "mi se igramo"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros jugáis",
+       "lv": "vi se igrate"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas juegan",
+       "lv": "oni / one se igraju"
+      }
+     ]
+    },
+    {
+     "title": "2. Upitna riječ",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "U pitanjima koja počinju upitnom riječju, npr. šta? ko? koji? zašto?, glagol stoji odmah iza upitne riječi. Upitne riječi imaju znak naglaska: *qué*, *quién*."
+      },
+      {
+       "id": "g6.2",
+       "es": "¿Qué haces?",
+       "lv": "Šta radiš?"
+      },
+      {
+       "id": "g6.3",
+       "es": "¿Qué hace él?",
+       "lv": "Šta on radi?"
+      },
+      {
+       "id": "g6.4",
+       "es": "¿Qué hace ella?",
+       "lv": "Šta ona radi?"
+      },
+      {
+       "id": "g6.5",
+       "es": "¿Qué hacen ellos?",
+       "lv": "Šta oni / one rade?"
+      }
+     ]
+    },
+    {
+     "title": "3. Negacija sa no",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Negacija *no* stoji neposredno ispred glagola."
+      },
+      {
+       "id": "g7.2",
+       "es": "Él no viene.",
+       "lv": "On ne dolazi."
+      },
+      {
+       "id": "g7.3",
+       "es": "No cantan.",
+       "lv": "Oni ne pjevaju."
+      },
+      {
+       "id": "g7.4",
+       "lv": "U odgovoru *no* može stajati dva puta, kao i bosansko ne: prvo je odgovor na pitanje, a drugo negira glagol."
+      },
+      {
+       "id": "g7.5",
+       "es": "No, no juego.",
+       "lv": "Ne, ne igram se."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Prevedi",
+   "intro": "Reci na španskom. Na kartici se zatim vidi odgovor.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Ko pita?",
+       "es": "¿Quién pregunta?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Pablo pita.",
+       "es": "Pablo pregunta."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Oni pitaju.",
+       "es": "Ellos preguntan.",
+       "also": [
+        "Preguntan."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Odgovara li Pablo?",
+       "es": "¿Responde Pablo?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Ne, on ne odgovara, on pita.",
+       "es": "No, él no responde, pregunta.",
+       "also": [
+        "No, no responde, pregunta."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Pjevaju li Pablo i María?",
+       "es": "¿Cantan Pablo y María?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Ne, oni ne pjevaju, oni računaju.",
+       "es": "No, no cantan, hacen cuentas.",
+       "also": [
+        "No, ellos no cantan, hacen cuentas."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Šta radiš?",
+       "es": "¿Qué haces?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Stojim i pjevam.",
+       "es": "Estoy de pie y canto."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Crtate li?",
+       "es": "¿Dibujáis?",
+       "also": [
+        "¿Dibujáis vosotros?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Da, crtamo, ali María se igra.",
+       "es": "Sí, dibujamos, pero María juega."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Šta radite?",
+       "es": "¿Qué hacéis?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Dolazimo i odgovaramo.",
+       "es": "Venimos y respondemos."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Ko ide?",
+       "es": "¿Quién va?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Mi idemo.",
+       "es": "Nosotros vamos."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

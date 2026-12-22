@@ -1,0 +1,796 @@
+{
+ "id": "lesson18",
+ "title": "Lekcija 18",
+ "subtitle": "¿adónde? / ¿dónde?, a / en / sobre",
+ "intro": "Osamnaesta lekcija: ¿adónde? (kuda?) i ¿dónde? (gdje?), prijedlozi a, en, sobre i junto a.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekst / Čitanje",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Adónde vas?",
+       "lv": "Kuda ideš?"
+      },
+      {
+       "id": "d.2",
+       "es": "Voy a la mesa.",
+       "lv": "Idem do stola."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Dónde estás?",
+       "lv": "Gdje stojiš?"
+      },
+      {
+       "id": "d.4",
+       "es": "Estoy de pie junto a la mesa.",
+       "lv": "Stojim kod stola."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Qué llevas?",
+       "lv": "Šta nosiš?"
+      },
+      {
+       "id": "d.6",
+       "es": "Llevo una cesta con manzanas.",
+       "lv": "Nosim korpu s jabukama."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Dónde pones la cesta?",
+       "lv": "Gdje stavljaš korpu?"
+      },
+      {
+       "id": "d.8",
+       "es": "Pongo la cesta en el banco.",
+       "lv": "Stavljam korpu na klupu."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Dónde está la cesta?",
+       "lv": "Gdje stoji korpa?"
+      },
+      {
+       "id": "d.10",
+       "es": "La cesta está en el banco.",
+       "lv": "Korpa stoji na klupi."
+      },
+      {
+       "id": "d.11",
+       "es": "En el suelo hay una cesta pequeña.",
+       "lv": "Na podu stoji korpica."
+      },
+      {
+       "id": "d.12",
+       "es": "¿Dónde pones diez manzanas?",
+       "lv": "Gdje stavljaš deset jabuka?"
+      },
+      {
+       "id": "d.13",
+       "es": "Pongo diez manzanas en la cesta pequeña.",
+       "lv": "Stavljam deset jabuka u korpicu."
+      },
+      {
+       "id": "d.14",
+       "es": "¿Dónde están las manzanas?",
+       "lv": "Gdje su jabuke?"
+      },
+      {
+       "id": "d.15",
+       "es": "Las manzanas están en la cesta pequeña.",
+       "lv": "Jabuke su u korpici."
+      },
+      {
+       "id": "d.16",
+       "es": "En el suelo hay un cubo con agua.",
+       "lv": "Na podu stoji kanta s vodom."
+      },
+      {
+       "id": "d.17",
+       "es": "¡Echa el agua en la jarra!",
+       "lv": "Sipaj vodu u vrč!"
+      },
+      {
+       "id": "d.18",
+       "es": "¿Dónde echas el agua?",
+       "lv": "Gdje sipaš vodu?"
+      },
+      {
+       "id": "d.19",
+       "es": "Echo el agua en la jarra.",
+       "lv": "Sipam vodu u vrč."
+      },
+      {
+       "id": "d.20",
+       "es": "¿Dónde está el agua ahora?",
+       "lv": "Gdje je sada voda?"
+      },
+      {
+       "id": "d.21",
+       "es": "El agua está ahora en la jarra.",
+       "lv": "Voda je sada u vrču."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Riječi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "¿adónde?",
+       "lv": "kuda?",
+       "ipa": "aDONde"
+      },
+      {
+       "id": "v.2",
+       "es": "¿dónde?",
+       "lv": "gdje?",
+       "ipa": "DONde"
+      },
+      {
+       "id": "v.3",
+       "es": "llevar",
+       "lv": "nositi",
+       "ipa": "jeBAR"
+      },
+      {
+       "id": "v.4",
+       "es": "yo llevo",
+       "lv": "ja nosim",
+       "ipa": "jo JEbo"
+      },
+      {
+       "id": "v.5",
+       "es": "tú llevas",
+       "lv": "ti nosiš",
+       "ipa": "tu JEbas"
+      },
+      {
+       "id": "v.6",
+       "es": "él / ella lleva",
+       "lv": "on / ona nosi",
+       "ipa": "el / Eja JEba"
+      },
+      {
+       "id": "v.7",
+       "es": "la cesta",
+       "lv": "korpa",
+       "ipa": "la THESta"
+      },
+      {
+       "id": "v.8",
+       "es": "las cestas",
+       "lv": "korpe",
+       "ipa": "las THEStas"
+      },
+      {
+       "id": "v.9",
+       "es": "la cesta pequeña",
+       "lv": "korpica",
+       "ipa": "la THESta peKEnja"
+      },
+      {
+       "id": "v.10",
+       "es": "poner",
+       "lv": "staviti, stavljati",
+       "ipa": "poNER"
+      },
+      {
+       "id": "v.11",
+       "es": "yo pongo",
+       "lv": "ja stavljam",
+       "ipa": "jo PONgo"
+      },
+      {
+       "id": "v.12",
+       "es": "meter",
+       "lv": "staviti u nešto, ubaciti",
+       "ipa": "meTER"
+      },
+      {
+       "id": "v.13",
+       "es": "el agua",
+       "lv": "voda",
+       "ipa": "el Agua"
+      },
+      {
+       "id": "v.14",
+       "es": "echar",
+       "lv": "sipati",
+       "ipa": "eČAR"
+      },
+      {
+       "id": "v.15",
+       "es": "la jarra",
+       "lv": "vrč",
+       "ipa": "la HArra"
+      },
+      {
+       "id": "v.16",
+       "es": "las jarras",
+       "lv": "vrčevi",
+       "ipa": "las HArras"
+      },
+      {
+       "id": "v.17",
+       "es": "ahora",
+       "lv": "sada",
+       "ipa": "aOra"
+      },
+      {
+       "id": "v.18",
+       "es": "junto a",
+       "lv": "kod, pored",
+       "ipa": "HUNto a"
+      },
+      {
+       "id": "v.19",
+       "es": "en",
+       "lv": "na, u",
+       "ipa": "en"
+      },
+      {
+       "id": "v.20",
+       "es": "sobre",
+       "lv": "na (na površini)",
+       "ipa": "SObre"
+      },
+      {
+       "id": "v.21",
+       "es": "a",
+       "lv": "u, na, do (smjer)",
+       "ipa": "a"
+      },
+      {
+       "id": "v.22",
+       "es": "la mesa",
+       "lv": "sto",
+       "ipa": "la MEsa"
+      },
+      {
+       "id": "v.23",
+       "es": "el banco",
+       "lv": "klupa",
+       "ipa": "el BANko"
+      },
+      {
+       "id": "v.24",
+       "es": "el suelo",
+       "lv": "pod",
+       "ipa": "el SUElo"
+      },
+      {
+       "id": "v.25",
+       "es": "el cubo",
+       "lv": "kanta",
+       "ipa": "el KUbo"
+      },
+      {
+       "id": "v.26",
+       "es": "la mochila",
+       "lv": "školska torba",
+       "ipa": "la moČIla"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "*¿adónde?* i *¿dónde?*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "U španskom se imenica ne mijenja. Kuda neko ide i gdje se nalazi pokazuje prijedlog: za smjer *a*, za mjesto *en*."
+      }
+     ],
+     "id": "g-ad"
+    },
+    {
+     "title": "Kuda? — *¿adónde?* → *a*",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Ako radnja pokazuje smjer (ići, dolaziti, trčati nekuda), pita se *¿adónde?* i koristi se *a* (*a* + *el* = *al*)."
+      },
+      {
+       "id": "g2.1",
+       "es": "Voy a la mesa.",
+       "lv": "Idem do stola."
+      },
+      {
+       "id": "g2.2",
+       "es": "Los niños van al bosque.",
+       "lv": "Djeca idu u šumu."
+      },
+      {
+       "id": "g2.3",
+       "es": "La granjera va a la cocina.",
+       "lv": "Farmerka ide u kuhinju."
+      }
+     ],
+     "id": "g-a"
+    },
+    {
+     "title": "Gdje? — *¿dónde?* → *en*",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Ako radnja pokazuje mjesto, pita se *¿dónde?* i koristi se *en*. *en* znači i „na“ i „u“."
+      },
+      {
+       "id": "g3.1",
+       "es": "La cesta está en el banco.",
+       "lv": "Korpa stoji na klupi."
+      },
+      {
+       "id": "g3.2",
+       "es": "Las manzanas están en la cesta pequeña.",
+       "lv": "Jabuke su u korpici."
+      },
+      {
+       "id": "g3.3",
+       "es": "El agua está en la jarra.",
+       "lv": "Voda je u vrču."
+      }
+     ],
+     "id": "g-en"
+    },
+    {
+     "title": "Staviti, ubaciti, sipati — također *en*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Uz *poner* (staviti), *meter* (staviti u nešto) i *echar* (sipati) na španskom se kaže *en* i pita *¿dónde?*, iako u bosanskom tada stoji akuzativ kao za smjer: na klupu, u vrč."
+      },
+      {
+       "id": "g4.2",
+       "es": "Pongo la cesta en el banco.",
+       "lv": "Stavljam korpu na klupu."
+      },
+      {
+       "id": "g4.3",
+       "es": "Echo el agua en la jarra.",
+       "lv": "Sipam vodu u vrč."
+      },
+      {
+       "id": "g4.4",
+       "es": "Meto los cuadernos en la mochila.",
+       "lv": "Stavljam sveske u torbu."
+      }
+     ],
+     "id": "g-poner"
+    },
+    {
+     "title": "*junto a* i *sobre*",
+     "items": [
+      {
+       "id": "g5.1",
+       "es": "junto a la mesa",
+       "lv": "kod stola"
+      },
+      {
+       "id": "g5.2",
+       "es": "junto al árbol",
+       "lv": "kod drveta"
+      },
+      {
+       "id": "g5.3",
+       "es": "sobre el armario",
+       "lv": "na ormaru"
+      },
+      {
+       "id": "g5.4",
+       "lv": "*sobre* se koristi kad treba jasno reći da je nešto na površini: *en el armario* može značiti i „u ormaru“."
+      }
+     ],
+     "id": "g-junto"
+    },
+    {
+     "title": "Glagoli uz *¿adónde?*",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "Ovi glagoli često pokazuju smjer: iza njih dolazi *a*."
+      },
+      {
+       "id": "g6.1",
+       "es": "ir",
+       "lv": "ići"
+      },
+      {
+       "id": "g6.2",
+       "es": "venir",
+       "lv": "dolaziti"
+      },
+      {
+       "id": "g6.3",
+       "es": "correr",
+       "lv": "trčati"
+      },
+      {
+       "id": "g6.4",
+       "es": "volar",
+       "lv": "letjeti"
+      },
+      {
+       "id": "g6.5",
+       "es": "saltar",
+       "lv": "skakati"
+      },
+      {
+       "id": "g6.6",
+       "es": "subir",
+       "lv": "penjati se"
+      }
+     ],
+     "id": "g-virz"
+    },
+    {
+     "title": "Glagoli uz *¿dónde?*",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Ovi glagoli često pokazuju mjesto: iza njih dolazi *en*."
+      },
+      {
+       "id": "g7.1",
+       "es": "estar",
+       "lv": "biti, nalaziti se"
+      },
+      {
+       "id": "g7.2",
+       "es": "trabajar",
+       "lv": "raditi"
+      },
+      {
+       "id": "g7.3",
+       "es": "vivir",
+       "lv": "živjeti"
+      },
+      {
+       "id": "g7.4",
+       "es": "estar sentado",
+       "lv": "sjediti"
+      },
+      {
+       "id": "g7.5",
+       "es": "jugar",
+       "lv": "igrati, igrati se"
+      },
+      {
+       "id": "g7.6",
+       "es": "buscar",
+       "lv": "tražiti"
+      }
+     ],
+     "id": "g-vieta"
+    },
+    {
+     "title": "*el agua*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "*agua* je riječ ženskog roda, ali u jednini ispred nje stoji *el*, jer riječ počinje naglašenim a (vidi stranicu „Članovi“). U množini — *las aguas*."
+      }
+     ],
+     "id": "g-agua"
+    },
+    {
+     "title": "Gradivne imenice",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Gradivne imenice obično stoje bez člana."
+      },
+      {
+       "id": "g9.2",
+       "es": "Bebo leche.",
+       "lv": "Pijem mlijeko."
+      },
+      {
+       "id": "g9.3",
+       "es": "En el cubo hay agua.",
+       "lv": "U kanti je voda."
+      },
+      {
+       "id": "g9.4",
+       "lv": "Ako je riječ o određenoj količini, koristi se član."
+      },
+      {
+       "id": "g9.5",
+       "es": "Echo el agua en la jarra.",
+       "lv": "Sipam vodu u vrč."
+      }
+     ],
+     "id": "g-viela"
+    },
+    {
+     "title": "*en* + mjesto na bosanskom",
+     "items": [
+      {
+       "id": "g10.1",
+       "lv": "*en* + mjesto na bosanskom je obično lokativ s prijedlogom u ili na."
+      },
+      {
+       "id": "g10.2",
+       "es": "en el cubo",
+       "lv": "u kanti"
+      },
+      {
+       "id": "g10.3",
+       "es": "en la habitación",
+       "lv": "u sobi"
+      }
+     ],
+     "id": "g-lok"
+    },
+    {
+     "title": "*poner* i *llevar*",
+     "items": [
+      {
+       "id": "g11.0",
+       "lv": "*poner* u obliku „ja“ glasi *pongo*, a ostali oblici su pravilni. *llevar* se mijenja kao *cantar*."
+      },
+      {
+       "id": "g11.1",
+       "es": "yo pongo",
+       "lv": "ja stavljam"
+      },
+      {
+       "id": "g11.2",
+       "es": "tú pones",
+       "lv": "ti stavljaš"
+      },
+      {
+       "id": "g11.3",
+       "es": "él / ella pone",
+       "lv": "on / ona stavlja"
+      },
+      {
+       "id": "g11.4",
+       "es": "nosotros ponemos",
+       "lv": "mi stavljamo"
+      },
+      {
+       "id": "g11.5",
+       "es": "vosotros ponéis",
+       "lv": "vi stavljate"
+      },
+      {
+       "id": "g11.6",
+       "es": "ellos / ellas ponen",
+       "lv": "oni / one stavljaju"
+      }
+     ],
+     "id": "g-pongo"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izgovor",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "U riječi *¿adónde?* naglašen je slog DON: aDONde."
+      },
+      {
+       "id": "i.2",
+       "lv": "Slova ll izgovaraju se kao j: *llevar* (jeBAR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Slova ch zvuče kao č: *echar* (eČAR), *mochila* (moČIla)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Slovo j izgovara se kao h: *jarra* (HArra), *junto* (HUNto)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Slovo h se ne izgovara: *ahora* (aOra)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Vježba",
+   "intro": "Kuda? — *a* (*al*), gdje? — *en*. Odgovori na pitanje.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "¿Adónde va la niña? (el bosque, el jardín, el prado, el patio) → La niña va al bosque, al jardín, al prado, al patio.",
+       "lv": "pitanje → odgovor"
+      },
+      {
+       "id": "u.2",
+       "es": "¿Dónde juega? (el bosque, el jardín, el prado, el patio) → Juega en el bosque, en el jardín, en el prado, en el patio.",
+       "lv": "pitanje → odgovor"
+      },
+      {
+       "id": "u.3",
+       "es": "¿Adónde va la granjera? (la cocina, la habitación, la sala, el sótano) → La granjera va a la cocina, a la habitación, a la sala, al sótano.",
+       "lv": "pitanje → odgovor"
+      },
+      {
+       "id": "u.4",
+       "es": "¿Dónde trabaja? (la cocina, la habitación, la sala, el sótano) → Trabaja en la cocina, en la habitación, en la sala, en el sótano.",
+       "lv": "pitanje → odgovor"
+      },
+      {
+       "id": "u.5",
+       "es": "¿Dónde pones el plato? (el banco, la silla, la mesa, el alféizar) → Pongo el plato en el banco, en la silla, en la mesa, en el alféizar.",
+       "lv": "pitanje → odgovor"
+      },
+      {
+       "id": "u.6",
+       "es": "¿Dónde está el plato? (el banco, la silla, la mesa, el alféizar) → El plato está en el banco, en la silla, en la mesa, en el alféizar.",
+       "lv": "pitanje → odgovor"
+      },
+      {
+       "id": "u.7",
+       "es": "¿Adónde va el hombre? (esta ventana, aquella mesa, la pared, el árbol) → El hombre va a esta ventana, a aquella mesa, a la pared, al árbol.",
+       "lv": "pitanje → odgovor"
+      },
+      {
+       "id": "u.8",
+       "es": "¿Dónde está el hombre? (esta ventana, aquella mesa, la pared, el árbol) → El hombre está junto a esta ventana, junto a aquella mesa, junto a la pared, junto al árbol.",
+       "lv": "pitanje → odgovor"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Prevedi",
+   "intro": "Reci na španskom. Na kartici se zatim vidi odgovor.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kuda dolazi domar?",
+       "es": "¿Adónde viene el conserje?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "On dolazi u sobu.",
+       "es": "Viene a la habitación."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Gdje on radi?",
+       "es": "¿Dónde trabaja?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "On radi u sobi.",
+       "es": "Trabaja en la habitación."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Čovjek stavlja klupu do prozora.",
+       "es": "El hombre pone el banco junto a la ventana."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Klupa stoji kod prozora.",
+       "es": "El banco está junto a la ventana."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Djeca idu u šumu.",
+       "es": "Los niños van al bosque."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Oni beru bobice u šumi.",
+       "es": "Recogen bayas en el bosque.",
+       "also": [
+        "En el bosque recogen bayas."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Oni u šumi nalaze mnogo bobica.",
+       "es": "Encuentran muchas bayas en el bosque.",
+       "also": [
+        "En el bosque encuentran muchas bayas."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Majka stavlja korpu na ormar.",
+       "es": "La madre pone la cesta sobre el armario."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Korpa stoji na ormaru.",
+       "es": "La cesta está sobre el armario."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Učenik stavlja sveske u torbu.",
+       "es": "El alumno mete los cuadernos en la mochila."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Gdje su sveske?",
+       "es": "¿Dónde están los cuadernos?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Sveske su sada u torbi.",
+       "es": "Los cuadernos están ahora en la mochila.",
+       "also": [
+        "Ahora los cuadernos están en la mochila."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Kuda ide učitelj?",
+       "es": "¿Adónde va el profesor?"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "On ide u razred.",
+       "es": "Va al aula.",
+       "also": [
+        "Va a clase."
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Gdje sjedi učitelj?",
+       "es": "¿Dónde está sentado el profesor?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Učitelj sjedi u razredu.",
+       "es": "El profesor está sentado en el aula."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
