@@ -1,0 +1,726 @@
+{
+ "id": "lesson11",
+ "title": "Урок 11",
+ "subtitle": "tener, ningún / ninguna, належність і складні іменники",
+ "intro": "Одинадцятий урок: tener, заперечення з ningún, вираження належності, іменник + de + іменник і порядок слів із porque.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Діалоги / речення",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo tengo un hermano.",
+       "lv": "У мене є брат."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú tienes un hermano.",
+       "lv": "У тебе є брат."
+      },
+      {
+       "id": "d.3",
+       "es": "Él tiene un hermano.",
+       "lv": "У нього є брат."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella tiene un hermano.",
+       "lv": "У неї є брат."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño tiene un hermano.",
+       "lv": "У дитини є брат."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros tenemos un hermano.",
+       "lv": "У нас є брат."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros tenéis un hermano.",
+       "lv": "У вас є брат."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos tienen un hermano.",
+       "lv": "У них є брат."
+      },
+      {
+       "id": "d.9",
+       "es": "Yo no tengo ningún hermano.",
+       "lv": "У мене немає жодного брата."
+      },
+      {
+       "id": "d.10",
+       "es": "Tú no tienes ningún hermano.",
+       "lv": "У тебе немає жодного брата."
+      },
+      {
+       "id": "d.11",
+       "es": "Él no tiene ningún hermano.",
+       "lv": "У нього немає жодного брата."
+      },
+      {
+       "id": "d.12",
+       "es": "Ella no tiene ningún hermano.",
+       "lv": "У неї немає жодного брата."
+      },
+      {
+       "id": "d.13",
+       "es": "El niño no tiene ningún hermano.",
+       "lv": "У дитини немає жодного брата."
+      },
+      {
+       "id": "d.14",
+       "es": "Nosotros no tenemos ningún hermano.",
+       "lv": "У нас немає жодного брата."
+      },
+      {
+       "id": "d.15",
+       "es": "Vosotros no tenéis ningún hermano.",
+       "lv": "У вас немає жодного брата."
+      },
+      {
+       "id": "d.16",
+       "es": "Ellos no tienen ningún hermano.",
+       "lv": "У них немає жодного брата."
+      },
+      {
+       "id": "d.17",
+       "es": "Tengo una habitación.",
+       "lv": "У мене є кімната."
+      },
+      {
+       "id": "d.18",
+       "es": "La habitación no es grande, pero es luminosa y cálida.",
+       "lv": "Кімната не велика, але вона світла й тепла."
+      },
+      {
+       "id": "d.19",
+       "es": "La habitación tiene una ventana.",
+       "lv": "У кімнаті є вікно."
+      },
+      {
+       "id": "d.20",
+       "es": "La ventana es ancha.",
+       "lv": "Вікно широке."
+      },
+      {
+       "id": "d.21",
+       "es": "Tienes un escritorio.",
+       "lv": "У тебе є письмовий стіл."
+      },
+      {
+       "id": "d.22",
+       "es": "Allí hay tres libros.",
+       "lv": "Там лежать три книжки."
+      },
+      {
+       "id": "d.23",
+       "es": "Ana tiene un bolígrafo, un lápiz y una goma de borrar.",
+       "lv": "В Ани є ручка, олівець і гумка."
+      },
+      {
+       "id": "d.24",
+       "es": "Ana escribe y pregunta: «Pedro, ¿tú también escribes?».",
+       "lv": "Ана пише й питає: «Педро, ти теж пишеш?»"
+      },
+      {
+       "id": "d.25",
+       "es": "Pedro responde: «No puedo escribir. No tengo cuaderno, ni lápiz, ni goma de borrar».",
+       "lv": "Педро відповідає: «Я не можу писати. У мене немає ні зошита, ні олівця, ні гумки»."
+      },
+      {
+       "id": "d.26",
+       "es": "Ana dice: «Toma este cuaderno y este lápiz. Trabajamos juntos».",
+       "lv": "Ана каже: «Візьми цей зошит і цей олівець. Ми працюватимемо разом»."
+      },
+      {
+       "id": "d.27",
+       "es": "Ana y Pedro trabajan juntos a menudo.",
+       "lv": "Ана й Педро часто працюють разом."
+      },
+      {
+       "id": "d.28",
+       "es": "Son amigos.",
+       "lv": "Вони друзі."
+      },
+      {
+       "id": "d.29",
+       "es": "¿Qué tienes? Tengo un armario, una mesa y dos sillas.",
+       "lv": "Що в тебе є? У мене є шафа, стіл і два стільці."
+      },
+      {
+       "id": "d.30",
+       "es": "¿Qué tenéis? Tenemos una lámpara de mesa, un estante para libros y un mapa.",
+       "lv": "Що у вас є? У нас є настільна лампа, книжкова полиця й географічна карта."
+      },
+      {
+       "id": "d.31",
+       "es": "¿Quién es feliz?",
+       "lv": "Хто щасливий?"
+      },
+      {
+       "id": "d.32",
+       "es": "Soy feliz porque tengo un padre y una madre.",
+       "lv": "Я щасливий, бо в мене є батько й мати."
+      },
+      {
+       "id": "d.33",
+       "es": "Somos felices porque tenemos hermanos y hermanas.",
+       "lv": "Ми щасливі, бо в нас є брати й сестри."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Слова",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "yo tengo",
+       "lv": "у мене є",
+       "ipa": "йо ТЕНґо"
+      },
+      {
+       "id": "v.2",
+       "es": "tú tienes",
+       "lv": "у тебе є",
+       "ipa": "ту ТЬЄнес"
+      },
+      {
+       "id": "v.3",
+       "es": "él tiene",
+       "lv": "у нього є",
+       "ipa": "ел ТЬЄне"
+      },
+      {
+       "id": "v.4",
+       "es": "nosotros tenemos",
+       "lv": "у нас є",
+       "ipa": "ноСОтрос теНЕмос"
+      },
+      {
+       "id": "v.5",
+       "es": "vosotros tenéis",
+       "lv": "у вас є",
+       "ipa": "боСОтрос теНЕЙС"
+      },
+      {
+       "id": "v.6",
+       "es": "ellos tienen",
+       "lv": "у них є",
+       "ipa": "Ейос ТЬЄнен"
+      },
+      {
+       "id": "v.7",
+       "es": "el hermano",
+       "lv": "брат",
+       "ipa": "ел ерМАно"
+      },
+      {
+       "id": "v.8",
+       "es": "los hermanos",
+       "lv": "брати",
+       "ipa": "лос ерМАнос"
+      },
+      {
+       "id": "v.9",
+       "es": "la habitación",
+       "lv": "кімната",
+       "ipa": "ла абітаΘЙОН"
+      },
+      {
+       "id": "v.10",
+       "es": "no es",
+       "lv": "не є",
+       "ipa": "но ес"
+      },
+      {
+       "id": "v.11",
+       "es": "grande",
+       "lv": "великий",
+       "ipa": "ҐРАНде"
+      },
+      {
+       "id": "v.12",
+       "es": "luminoso",
+       "lv": "світлий",
+       "ipa": "луміНОсо"
+      },
+      {
+       "id": "v.13",
+       "es": "cálido",
+       "lv": "теплий",
+       "ipa": "КАлідо"
+      },
+      {
+       "id": "v.14",
+       "es": "ancho",
+       "lv": "широкий",
+       "ipa": "АНчо"
+      },
+      {
+       "id": "v.15",
+       "es": "el escritorio",
+       "lv": "письмовий стіл",
+       "ipa": "ел ескріТОРйо"
+      },
+      {
+       "id": "v.16",
+       "es": "allí",
+       "lv": "там",
+       "ipa": "аЇ"
+      },
+      {
+       "id": "v.17",
+       "es": "ningún, ninguna",
+       "lv": "жоден, жодна",
+       "ipa": "нінҐУН, нінҐУна"
+      },
+      {
+       "id": "v.18",
+       "es": "juntos",
+       "lv": "разом",
+       "ipa": "ХУНтос"
+      },
+      {
+       "id": "v.19",
+       "es": "a menudo",
+       "lv": "часто",
+       "ipa": "а меНУдо"
+      },
+      {
+       "id": "v.20",
+       "es": "el amigo",
+       "lv": "друг",
+       "ipa": "ел аМІґо"
+      },
+      {
+       "id": "v.21",
+       "es": "los amigos",
+       "lv": "друзі",
+       "ipa": "лос аМІґос"
+      },
+      {
+       "id": "v.22",
+       "es": "el armario",
+       "lv": "шафа",
+       "ipa": "ел арМАрйо"
+      },
+      {
+       "id": "v.23",
+       "es": "la silla",
+       "lv": "стілець",
+       "ipa": "ла СІя"
+      },
+      {
+       "id": "v.24",
+       "es": "las sillas",
+       "lv": "стільці",
+       "ipa": "лас СІяс"
+      },
+      {
+       "id": "v.25",
+       "es": "la lámpara de mesa",
+       "lv": "настільна лампа",
+       "ipa": "ла ЛАМпара де МЕса"
+      },
+      {
+       "id": "v.26",
+       "es": "el estante para libros",
+       "lv": "книжкова полиця",
+       "ipa": "ел есТАНте ПАра ЛІброс"
+      },
+      {
+       "id": "v.27",
+       "es": "el mapa",
+       "lv": "географічна карта",
+       "ipa": "ел МАпа"
+      },
+      {
+       "id": "v.28",
+       "es": "la goma de borrar",
+       "lv": "гумка",
+       "ipa": "ла ҐОма де боРРАР"
+      },
+      {
+       "id": "v.29",
+       "es": "feliz",
+       "lv": "щасливий",
+       "ipa": "феЛІΘ"
+      },
+      {
+       "id": "v.30",
+       "es": "porque",
+       "lv": "бо",
+       "ipa": "ПОРке"
+      },
+      {
+       "id": "v.31",
+       "es": "la hermana",
+       "lv": "сестра",
+       "ipa": "ла ерМАна"
+      },
+      {
+       "id": "v.32",
+       "es": "las hermanas",
+       "lv": "сестри",
+       "ipa": "лас ерМАнас"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Вимова",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Літеру h не вимовляють і на початку слова: *hermano* (ерМАно), *habitación* (абітаΘЙОН)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Літеру z у кінці слова в Іспанії вимовляють як θ: *feliz* (феЛІΘ)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Дифтонги ue та ie вимовляють в один склад: *tienes* (ТЬЄнес), *juntos* (ХУНтос) — j як х."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Граматика",
+   "groups": [
+    {
+     "title": "*tener* — належність",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "Дієсловом *tener* в іспанській мові виражають належність. Воно відповідає українському «мати»: я маю, ти маєш. Українською ми часто кажемо також: у мене є, у тебе є, у нього є і т. д."
+      },
+      {
+       "id": "g1.1",
+       "es": "yo tengo",
+       "lv": "у мене є"
+      },
+      {
+       "id": "g1.2",
+       "es": "tú tienes",
+       "lv": "у тебе є"
+      },
+      {
+       "id": "g1.3",
+       "es": "él / ella tiene",
+       "lv": "у нього / у неї є"
+      },
+      {
+       "id": "g1.4",
+       "es": "nosotros tenemos",
+       "lv": "у нас є"
+      },
+      {
+       "id": "g1.5",
+       "es": "vosotros tenéis",
+       "lv": "у вас є"
+      },
+      {
+       "id": "g1.6",
+       "es": "ellos / ellas tienen",
+       "lv": "у них є"
+      }
+     ],
+     "id": "g-tener"
+    },
+    {
+     "title": "Українське «у мене є» та іспанський підмет",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "У реченні «У батька є книжка» підметом є предмет, а власник стоїть у родовому відмінку з прийменником «у». Іспанською власник є підметом, а предмет — додатком, як в українському реченні «Батько має книжку»."
+      },
+      {
+       "id": "g2.2",
+       "es": "Tengo una mesa.",
+       "lv": "У мене є стіл."
+      },
+      {
+       "id": "g2.3",
+       "es": "El padre tiene un libro.",
+       "lv": "У батька є книжка."
+      },
+      {
+       "id": "g2.4",
+       "es": "Tienen un lápiz.",
+       "lv": "У них є олівець."
+      },
+      {
+       "id": "g2.5",
+       "lv": "Так само в англійській мові: *I have a book*."
+      }
+     ]
+    },
+    {
+     "title": "*tener* — наказовий спосіб",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "¡ten paciencia!",
+       "lv": "май терпіння! (одній людині)"
+      },
+      {
+       "id": "g3.2",
+       "es": "¡tened paciencia!",
+       "lv": "майте терпіння! (друзям)"
+      },
+      {
+       "id": "g3.3",
+       "es": "Señora García, ¡tenga paciencia!",
+       "lv": "Сеньйоро Гарсія, майте терпіння!"
+      }
+     ],
+     "id": "g-ten"
+    },
+    {
+     "title": "Заперечення з *ningún*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "В іспанській мові, як і в українській, може бути подвійне заперечення: *no* перед дієсловом і *ningún* або *ninguna* перед іменником."
+      },
+      {
+       "id": "g4.2",
+       "es": "No tengo ningún hermano.",
+       "lv": "У мене немає жодного брата."
+      },
+      {
+       "id": "g4.3",
+       "es": "No tengo ninguna hermana.",
+       "lv": "У мене немає жодної сестри."
+      },
+      {
+       "id": "g4.4",
+       "lv": "Часто *ningún* пропускають: *No tengo hermanos.* — У мене немає братів. Кілька заперечених слів сполучають за допомогою *ni*: *No tengo cuaderno, ni lápiz.*"
+      }
+     ]
+    },
+    {
+     "title": "Порядок слів із *porque*",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "*porque* означає «бо», «тому що». Після нього порядок слів не змінюється."
+      },
+      {
+       "id": "g5.2",
+       "es": "Soy feliz porque tengo hermanos.",
+       "lv": "Я щасливий, бо в мене є брати."
+      },
+      {
+       "id": "g5.3",
+       "es": "Somos felices porque tenemos hermanas.",
+       "lv": "Ми щасливі, бо в нас є сестри."
+      }
+     ]
+    },
+    {
+     "title": "Складні іменники",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Там, де в німецькій мові складний іменник, іспанською зазвичай кажуть: іменник + *de* (або *para*) + іменник. Рід визначає перший іменник."
+      },
+      {
+       "id": "g6.2",
+       "es": "la lámpara + la mesa = la lámpara de mesa",
+       "lv": "настільна лампа"
+      },
+      {
+       "id": "g6.3",
+       "es": "la goma + borrar = la goma de borrar",
+       "lv": "гумка"
+      },
+      {
+       "id": "g6.4",
+       "es": "el estante + los libros = el estante para libros",
+       "lv": "книжкова полиця"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Переклади",
+   "intro": "Скажи іспанською. Відповідь видно потім на картці.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Що в тебе є?",
+       "es": "¿Qué tienes?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "У мене є книжки.",
+       "es": "Tengo libros."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Які книжки?",
+       "es": "¿Cómo son los libros?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Книжки товсті.",
+       "es": "Los libros son gruesos."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Сеньйоро Гарсія, у Вас є зошити?",
+       "es": "Señora García, ¿tiene usted cuadernos?",
+       "also": [
+        "Señora García, ¿tiene cuadernos?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "У мене немає жодного зошита.",
+       "es": "No tengo ningún cuaderno.",
+       "also": [
+        "No tengo cuadernos."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "У Педро немає жодного олівця й жодної гумки.",
+       "es": "Pedro no tiene ningún lápiz ni ninguna goma de borrar.",
+       "also": [
+        "Pedro no tiene lápiz ni goma de borrar."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Яка кімната?",
+       "es": "¿Cómo es la habitación?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Кімната велика, світла й тепла.",
+       "es": "La habitación es grande, luminosa y cálida."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "У тебе є письмовий стіл?",
+       "es": "¿Tienes un escritorio?",
+       "also": [
+        "¿Tienes escritorio?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Так, у мене є письмовий стіл і настільна лампа.",
+       "es": "Sí, tengo un escritorio y una lámpara de mesa."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Що є в учителя?",
+       "es": "¿Qué tiene el profesor?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "У вчителя багато книжок і книжкова полиця.",
+       "es": "El profesor tiene muchos libros y un estante para libros."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Хто щасливий?",
+       "es": "¿Quién es feliz?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Дитина щаслива, бо в неї є батько й мати.",
+       "es": "El niño es feliz porque tiene un padre y una madre."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Що робить Ана?",
+       "es": "¿Qué hace Ana?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Вона пише.",
+       "es": "Escribe.",
+       "also": [
+        "Ella escribe."
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Педро теж пише?",
+       "es": "¿Pedro también escribe?",
+       "also": [
+        "¿Escribe también Pedro?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Ні, Педро не пише, він малює.",
+       "es": "No, Pedro no escribe, dibuja."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Вони стоять?",
+       "es": "¿Están de pie?",
+       "also": [
+        "¿Ellos están de pie?"
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Ні, вони сідають і вчаться.",
+       "es": "No, se sientan y estudian."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

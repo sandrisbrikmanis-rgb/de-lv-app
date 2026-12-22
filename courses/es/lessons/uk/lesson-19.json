@@ -1,0 +1,875 @@
+{
+ "id": "lesson19",
+ "title": "Урок 19",
+ "subtitle": "delante de, detrás de, debajo de, encima de, al lado de, entre",
+ "intro": "Дев’ятнадцятий урок: delante de, detrás de, debajo de, encima de, al lado de та entre — куди? і де?",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Текст / Читання",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Adónde va la mujer?",
+       "lv": "Куди йде жінка?"
+      },
+      {
+       "id": "d.2",
+       "es": "Se pone delante del espejo.",
+       "lv": "Вона стає перед дзеркалом."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Dónde está?",
+       "lv": "Де вона стоїть?"
+      },
+      {
+       "id": "d.4",
+       "es": "Está delante del espejo.",
+       "lv": "Вона стоїть перед дзеркалом."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Adónde lanza el niño la pelota?",
+       "lv": "Куди дитина кидає м’яч?"
+      },
+      {
+       "id": "d.6",
+       "es": "Lanza la pelota detrás del armario.",
+       "lv": "Вона кидає м’яч за шафу."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Dónde está la pelota?",
+       "lv": "Де м’яч?"
+      },
+      {
+       "id": "d.8",
+       "es": "La pelota está detrás del armario.",
+       "lv": "М’яч за шафою."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Dónde pone el niño el cubo?",
+       "lv": "Куди хлопчик ставить відро?"
+      },
+      {
+       "id": "d.10",
+       "es": "Pone el cubo debajo del banco.",
+       "lv": "Він ставить відро під лаву."
+      },
+      {
+       "id": "d.11",
+       "es": "¿Dónde está el cubo?",
+       "lv": "Де стоїть відро?"
+      },
+      {
+       "id": "d.12",
+       "es": "El cubo está debajo del banco.",
+       "lv": "Відро стоїть під лавою."
+      },
+      {
+       "id": "d.13",
+       "es": "¿Dónde cuelga el padre el cuadro?",
+       "lv": "Куди батько вішає картину?"
+      },
+      {
+       "id": "d.14",
+       "es": "Cuelga el cuadro encima del piano.",
+       "lv": "Він вішає картину над піаніно."
+      },
+      {
+       "id": "d.15",
+       "es": "¿Dónde está el cuadro?",
+       "lv": "Де висить картина?"
+      },
+      {
+       "id": "d.16",
+       "es": "El cuadro está encima del piano.",
+       "lv": "Картина висить над піаніно."
+      },
+      {
+       "id": "d.17",
+       "es": "¿Dónde se sienta el niño?",
+       "lv": "Куди сідає хлопчик?"
+      },
+      {
+       "id": "d.18",
+       "es": "Se sienta al lado del abuelo y de la abuela.",
+       "lv": "Він сідає поруч із дідусем і бабусею."
+      },
+      {
+       "id": "d.19",
+       "es": "¿Dónde está sentado?",
+       "lv": "Де він сидить?"
+      },
+      {
+       "id": "d.20",
+       "es": "Está sentado al lado del abuelo y de la abuela.",
+       "lv": "Він сидить поруч із дідусем і бабусею."
+      },
+      {
+       "id": "d.21",
+       "es": "¿Dónde pone la granjera la silla?",
+       "lv": "Куди фермерка ставить стілець?"
+      },
+      {
+       "id": "d.22",
+       "es": "Pone la silla entre el piano y el espejo.",
+       "lv": "Вона ставить стілець між піаніно й дзеркалом."
+      },
+      {
+       "id": "d.23",
+       "es": "¿Dónde está la silla?",
+       "lv": "Де стоїть стілець?"
+      },
+      {
+       "id": "d.24",
+       "es": "La silla está entre el piano y el espejo.",
+       "lv": "Стілець стоїть між піаніно й дзеркалом."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Слова",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "delante de",
+       "lv": "спереду",
+       "ipa": "деЛАНте де"
+      },
+      {
+       "id": "v.2",
+       "es": "detrás de",
+       "lv": "за",
+       "ipa": "деТРАС де"
+      },
+      {
+       "id": "v.3",
+       "es": "debajo de",
+       "lv": "під",
+       "ipa": "деБАхо де"
+      },
+      {
+       "id": "v.4",
+       "es": "encima de",
+       "lv": "над, на",
+       "ipa": "енΘІма де"
+      },
+      {
+       "id": "v.5",
+       "es": "al lado de",
+       "lv": "поруч із",
+       "ipa": "ал ЛАдо де"
+      },
+      {
+       "id": "v.6",
+       "es": "entre",
+       "lv": "між",
+       "ipa": "ЕНтре"
+      },
+      {
+       "id": "v.7",
+       "es": "lanzar",
+       "lv": "кидати",
+       "ipa": "ланΘАР"
+      },
+      {
+       "id": "v.8",
+       "es": "poner",
+       "lv": "ставити, розміщувати",
+       "ipa": "поНЕР"
+      },
+      {
+       "id": "v.9",
+       "es": "el espejo",
+       "lv": "дзеркало",
+       "ipa": "ел есПЕхо"
+      },
+      {
+       "id": "v.10",
+       "es": "el armario",
+       "lv": "шафа",
+       "ipa": "ел арМАрйо"
+      },
+      {
+       "id": "v.11",
+       "es": "el cubo",
+       "lv": "відро",
+       "ipa": "ел КУбо"
+      },
+      {
+       "id": "v.12",
+       "es": "el banco",
+       "lv": "лава",
+       "ipa": "ел БАНко"
+      },
+      {
+       "id": "v.13",
+       "es": "el cuadro",
+       "lv": "картина",
+       "ipa": "ел КУАдро"
+      },
+      {
+       "id": "v.14",
+       "es": "el piano",
+       "lv": "піаніно",
+       "ipa": "ел П’Яно"
+      },
+      {
+       "id": "v.15",
+       "es": "el abuelo",
+       "lv": "дідусь",
+       "ipa": "ел аБУЕло"
+      },
+      {
+       "id": "v.16",
+       "es": "la abuela",
+       "lv": "бабуся",
+       "ipa": "ла аБУЕла"
+      },
+      {
+       "id": "v.17",
+       "es": "la silla",
+       "lv": "стілець",
+       "ipa": "ла СІя"
+      },
+      {
+       "id": "v.18",
+       "es": "colgar",
+       "lv": "вішати; висіти",
+       "ipa": "колҐАР"
+      },
+      {
+       "id": "v.19",
+       "es": "la valla",
+       "lv": "паркан",
+       "ipa": "ла БАя"
+      },
+      {
+       "id": "v.20",
+       "es": "el puente",
+       "lv": "міст",
+       "ipa": "ел ПУЕНте"
+      },
+      {
+       "id": "v.21",
+       "es": "cruzar",
+       "lv": "переходити, перетинати",
+       "ipa": "круΘАР"
+      },
+      {
+       "id": "v.22",
+       "es": "plantar",
+       "lv": "садити",
+       "ipa": "планТАР"
+      },
+      {
+       "id": "v.23",
+       "es": "el arbusto",
+       "lv": "кущ",
+       "ipa": "ел арБУСто"
+      },
+      {
+       "id": "v.24",
+       "es": "crecer",
+       "lv": "рости",
+       "ipa": "креΘЕР"
+      },
+      {
+       "id": "v.25",
+       "es": "el molino",
+       "lv": "млин",
+       "ipa": "ел моЛІно"
+      },
+      {
+       "id": "v.26",
+       "es": "el granero",
+       "lv": "клуня",
+       "ipa": "ел ґраНЕро"
+      },
+      {
+       "id": "v.27",
+       "es": "el estanque",
+       "lv": "ставок",
+       "ipa": "ел есТАНке"
+      },
+      {
+       "id": "v.28",
+       "es": "el jardín",
+       "lv": "сад",
+       "ipa": "ел харДІН"
+      },
+      {
+       "id": "v.29",
+       "es": "el campo",
+       "lv": "поле",
+       "ipa": "ел КАМпо"
+      },
+      {
+       "id": "v.30",
+       "es": "el cenador",
+       "lv": "альтанка",
+       "ipa": "ел θеНАдор"
+      },
+      {
+       "id": "v.31",
+       "es": "la pared",
+       "lv": "стіна",
+       "ipa": "ла паРЕД"
+      },
+      {
+       "id": "v.32",
+       "es": "el mapa",
+       "lv": "карта",
+       "ipa": "ел МАпа"
+      },
+      {
+       "id": "v.33",
+       "es": "el país",
+       "lv": "країна",
+       "ipa": "ел паІС"
+      },
+      {
+       "id": "v.34",
+       "es": "la ciudad",
+       "lv": "місто",
+       "ipa": "ла θ’юДАД"
+      },
+      {
+       "id": "v.35",
+       "es": "la montaña",
+       "lv": "гора",
+       "ipa": "ла монТАня"
+      },
+      {
+       "id": "v.36",
+       "es": "el lago",
+       "lv": "озеро",
+       "ipa": "ел ЛАґо"
+      },
+      {
+       "id": "v.37",
+       "es": "el río",
+       "lv": "річка",
+       "ipa": "ел РРІо"
+      },
+      {
+       "id": "v.38",
+       "es": "mostrar",
+       "lv": "показувати",
+       "ipa": "мосТРАР"
+      },
+      {
+       "id": "v.39",
+       "es": "nombrar",
+       "lv": "називати",
+       "ipa": "номБРАР"
+      },
+      {
+       "id": "v.40",
+       "es": "así",
+       "lv": "так",
+       "ipa": "аСІ"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Граматика",
+   "groups": [
+    {
+     "title": "Прийменники",
+     "items": [
+      {
+       "id": "g1.1",
+       "es": "delante de",
+       "lv": "спереду"
+      },
+      {
+       "id": "g1.2",
+       "es": "detrás de",
+       "lv": "за"
+      },
+      {
+       "id": "g1.3",
+       "es": "debajo de",
+       "lv": "під"
+      },
+      {
+       "id": "g1.4",
+       "es": "encima de",
+       "lv": "над, на"
+      },
+      {
+       "id": "g1.5",
+       "es": "al lado de",
+       "lv": "поруч із"
+      },
+      {
+       "id": "g1.6",
+       "es": "entre",
+       "lv": "між"
+      },
+      {
+       "id": "g1.7",
+       "lv": "Усі, крім *entre*, мають у кінці *de*. *de* + *el* зливаються в одне слово *del*: *delante del espejo*, але *delante de la mesa*."
+      }
+     ],
+     "id": "g-priev"
+    },
+    {
+     "title": "Куди? і де? — той самий прийменник",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "В іспанській мові іменник не змінюється, а прийменник для питань куди? і де? той самий. Чи є рух, показує дієслово: *pone* (ставить), *se sienta* (сідає) — куди?; *está* (є, перебуває), *está sentado* (сидить) — де?"
+      },
+      {
+       "id": "g2.2",
+       "es": "Pone el cubo debajo del banco.",
+       "lv": "Він ставить відро під лаву."
+      },
+      {
+       "id": "g2.3",
+       "es": "El cubo está debajo del banco.",
+       "lv": "Відро стоїть під лавою."
+      },
+      {
+       "id": "g2.4",
+       "es": "Se sienta al lado del abuelo.",
+       "lv": "Він сідає поруч із дідусем."
+      },
+      {
+       "id": "g2.5",
+       "es": "Está sentado al lado del abuelo.",
+       "lv": "Він сидить поруч із дідусем."
+      }
+     ],
+     "id": "g-kurp"
+    },
+    {
+     "title": "Підсумок: куди?",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "Va a la habitación.",
+       "lv": "Іде до кімнати."
+      },
+      {
+       "id": "g3.2",
+       "es": "Va al piano.",
+       "lv": "Іде до піаніно."
+      },
+      {
+       "id": "g3.3",
+       "es": "Va al patio.",
+       "lv": "Іде на подвір’я."
+      },
+      {
+       "id": "g3.4",
+       "es": "Se pone delante de la pizarra.",
+       "lv": "Стає перед дошкою."
+      },
+      {
+       "id": "g3.5",
+       "es": "Va detrás de la valla.",
+       "lv": "Іде за паркан."
+      },
+      {
+       "id": "g3.6",
+       "es": "Se pone debajo del árbol.",
+       "lv": "Стає під дерево."
+      },
+      {
+       "id": "g3.7",
+       "es": "Cruza el puente.",
+       "lv": "Переходить міст."
+      },
+      {
+       "id": "g3.8",
+       "es": "Se sienta al lado del cenador.",
+       "lv": "Сідає поруч з альтанкою."
+      },
+      {
+       "id": "g3.9",
+       "es": "Se sienta entre el hermano y la hermana.",
+       "lv": "Сідає між братом і сестрою."
+      }
+     ],
+     "id": "g-kopkurp"
+    },
+    {
+     "title": "Підсумок: де?",
+     "items": [
+      {
+       "id": "g4.1",
+       "es": "Está en la habitación.",
+       "lv": "Він у кімнаті."
+      },
+      {
+       "id": "g4.2",
+       "es": "Está junto al piano.",
+       "lv": "Він біля піаніно."
+      },
+      {
+       "id": "g4.3",
+       "es": "Está en el patio.",
+       "lv": "Він на подвір’ї."
+      },
+      {
+       "id": "g4.4",
+       "es": "Está delante de la pizarra.",
+       "lv": "Стоїть перед дошкою."
+      },
+      {
+       "id": "g4.5",
+       "es": "Está detrás de la valla.",
+       "lv": "Він за парканом."
+      },
+      {
+       "id": "g4.6",
+       "es": "Está debajo del árbol.",
+       "lv": "Він під деревом."
+      },
+      {
+       "id": "g4.7",
+       "es": "Está sobre el puente.",
+       "lv": "Він на мосту."
+      },
+      {
+       "id": "g4.8",
+       "es": "Está sentado al lado del cenador.",
+       "lv": "Сидить поруч з альтанкою."
+      },
+      {
+       "id": "g4.9",
+       "es": "Está sentado entre el hermano y la hermana.",
+       "lv": "Сидить між братом і сестрою."
+      }
+     ],
+     "id": "g-kopkur"
+    },
+    {
+     "title": "*ir* / *entrar* / *acercarse*",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "*ir* — іти (рухатися кудись); *entrar en* — заходити; *acercarse a* — підходити; *salir de* — виходити."
+      },
+      {
+       "id": "g5.2",
+       "es": "El alumno va a la escuela.",
+       "lv": "Учень іде до школи."
+      },
+      {
+       "id": "g5.3",
+       "es": "El profesor entra en el aula.",
+       "lv": "Учитель заходить до класу."
+      },
+      {
+       "id": "g5.4",
+       "es": "Salimos de casa.",
+       "lv": "Ми виходимо з дому."
+      },
+      {
+       "id": "g5.5",
+       "es": "El alumno se acerca a la pizarra.",
+       "lv": "Учень підходить до дошки."
+      }
+     ],
+     "id": "g-entrar"
+    },
+    {
+     "title": "*el mapa*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*mapa* закінчується на -a, але це слово чоловічого роду: *el mapa*, *los mapas*."
+      }
+     ],
+     "id": "g-mapa"
+    },
+    {
+     "title": "*mostrar*, *colgar* — o → ue",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "У наголошеному складі замість o стоїть ue (як у *poder*, *volver*)."
+      },
+      {
+       "id": "g7.1",
+       "es": "yo muestro",
+       "lv": "я показую"
+      },
+      {
+       "id": "g7.2",
+       "es": "tú muestras",
+       "lv": "ти показуєш"
+      },
+      {
+       "id": "g7.3",
+       "es": "él / ella muestra",
+       "lv": "він / вона показує"
+      },
+      {
+       "id": "g7.4",
+       "es": "nosotros mostramos",
+       "lv": "ми показуємо"
+      },
+      {
+       "id": "g7.5",
+       "es": "vosotros mostráis",
+       "lv": "ви показуєте"
+      },
+      {
+       "id": "g7.6",
+       "es": "ellos / ellas muestran",
+       "lv": "вони показують"
+      },
+      {
+       "id": "g7.7",
+       "es": "yo cuelgo, tú cuelgas, él cuelga",
+       "lv": "я вішаю, ти вішаєш, він вішає"
+      }
+     ],
+     "id": "g-mostrar"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Вимова",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "У слові *detrás* наголошений останній склад: деТРАС."
+      },
+      {
+       "id": "i.2",
+       "lv": "Літеру j вимовляють як х: *debajo* (деБАхо), *espejo* (есПЕхо)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Літери ll вимовляють як й, а разом із a записуємо їх як «я»: *silla* (СІя), *valla* (БАя)."
+      },
+      {
+       "id": "i.4",
+       "lv": "ñ звучить як м’яке н: *montaña* (монТАня)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Літеру r на початку слова вимовляють розкотисто, з кількома ударами язика: *río* (РРІо)."
+      },
+      {
+       "id": "i.6",
+       "lv": "Літеру c перед e та i в Іспанії вимовляють як θ: *encima* (енΘІма), *crecer* (креΘЕР)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Вправа",
+   "intro": "Прийменник для питань куди? і де? той самий. Пам’ятай: *a* + *el* = *al*, *de* + *el* = *del*.",
+   "groups": [
+    {
+     "title": "Куди? — встав *al*, *del* або *el*",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "es": "Ana va ... jardín.",
+       "answer": "Ana va al jardín."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "es": "Ana va ... estanque.",
+       "answer": "Ana va al estanque."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "es": "Ana se pone delante ... molino.",
+       "answer": "Ana se pone delante del molino."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "es": "Ana va detrás ... granero.",
+       "answer": "Ana va detrás del granero."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "es": "Ana va ... campo.",
+       "answer": "Ana va al campo."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "es": "Ana cruza ... puente.",
+       "answer": "Ana cruza el puente."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "es": "Ana se sienta debajo ... árbol.",
+       "answer": "Ana se sienta debajo del árbol."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "es": "Ana se sienta entre el arbusto y ... cenador.",
+       "answer": "Ana se sienta entre el arbusto y el cenador."
+      }
+     ]
+    },
+    {
+     "title": "Де? — встав *el*, *al* або *del*",
+     "items": [
+      {
+       "id": "f.9",
+       "type": "fill",
+       "es": "Ana está a menudo en ... jardín.",
+       "answer": "Ana está a menudo en el jardín."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "es": "Ana está a menudo junto ... estanque.",
+       "answer": "Ana está a menudo junto al estanque."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "es": "Ana está a menudo delante ... molino.",
+       "answer": "Ana está a menudo delante del molino."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "es": "Ana está a menudo detrás ... granero.",
+       "answer": "Ana está a menudo detrás del granero."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "es": "Ana está a menudo en ... campo.",
+       "answer": "Ana está a menudo en el campo."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "es": "Ana está a menudo sobre ... puente.",
+       "answer": "Ana está a menudo sobre el puente."
+      },
+      {
+       "id": "f.15",
+       "type": "fill",
+       "es": "Ana está a menudo debajo ... árbol.",
+       "answer": "Ana está a menudo debajo del árbol."
+      },
+      {
+       "id": "f.16",
+       "type": "fill",
+       "es": "Ana está a menudo entre el arbusto y ... cenador.",
+       "answer": "Ana está a menudo entre el arbusto y el cenador."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Переклади",
+   "intro": "Скажи іспанською. Відповідь видно потім на картці.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Учитель заходить до класу.",
+       "es": "El profesor entra en el aula.",
+       "also": [
+        "El profesor viene al aula."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "У нього в руці карта.",
+       "es": "Tiene un mapa en la mano."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Він вішає карту на стіну.",
+       "es": "Cuelga el mapa en la pared."
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Він показує учням і ученицям багато країн, міст, гір, озер і річок.",
+       "es": "Les muestra a los alumnos y a las alumnas muchos países, ciudades, montañas, lagos y ríos.",
+       "also": [
+        "Muestra a los alumnos y a las alumnas muchos países, ciudades, montañas, lagos y ríos."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Тоді вчитель викликає учня.",
+       "es": "Luego el profesor llama a un alumno.",
+       "also": [
+        "Después el profesor llama a un alumno."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Учень підходить до карти.",
+       "es": "El alumno se acerca al mapa."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Він зупиняється перед картою.",
+       "es": "Se queda de pie delante del mapa."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Він називає й показує вчителеві міста, гори й річки.",
+       "es": "Nombra y le muestra al profesor las ciudades, las montañas y los ríos.",
+       "also": [
+        "Nombra y muestra al profesor las ciudades, las montañas y los ríos."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Так працює вчитель у класі.",
+       "es": "Así trabaja el profesor en el aula."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

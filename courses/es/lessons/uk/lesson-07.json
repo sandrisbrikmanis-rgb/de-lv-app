@@ -1,0 +1,454 @@
+{
+ "id": "lesson7",
+ "title": "Урок 7",
+ "subtitle": "Наказовий спосіб, форма звертання та множина",
+ "intro": "Сьомий урок: наказовий спосіб, форма звертання та множина.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Діалоги / речення",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Luis, ¡canta una canción! ¿Qué haces? Canto una canción.",
+       "lv": "Луїсе, заспівай пісню! Що ти робиш? Я співаю пісню."
+      },
+      {
+       "id": "d.2",
+       "es": "Luis y Elena, ¡cantad una canción! ¿Qué hacéis? Cantamos una canción.",
+       "lv": "Луїсе й Елено, заспівайте пісню! Що ви робите? Ми співаємо пісню."
+      },
+      {
+       "id": "d.3",
+       "es": "Señora García, ¡cante una canción, por favor! ¿Qué hace usted? Canto una canción.",
+       "lv": "Сеньйоро Гарсія, заспівайте, будь ласка, пісню! Що Ви робите? Я співаю пісню."
+      },
+      {
+       "id": "d.4",
+       "es": "Luis, ¡cuenta los platos! ¿Qué hace Luis? Cuenta los platos.",
+       "lv": "Луїсе, полічи тарілки! Що робить Луїс? Він лічить тарілки."
+      },
+      {
+       "id": "d.5",
+       "es": "Luis y Elena, ¡contad los platos! ¿Qué hacen Luis y Elena? Cuentan los platos.",
+       "lv": "Луїсе й Елено, полічіть тарілки! Що роблять Луїс і Елена? Вони лічать тарілки."
+      },
+      {
+       "id": "d.6",
+       "es": "Señora García, ¡cuente los platos, por favor!",
+       "lv": "Сеньйоро Гарсія, полічіть, будь ласка, тарілки!"
+      },
+      {
+       "id": "d.7",
+       "es": "Luis, ¡abre la ventana! ¿Qué hace Luis? Abre la ventana.",
+       "lv": "Луїсе, відчини вікно! Що робить Луїс? Він відчиняє вікно."
+      },
+      {
+       "id": "d.8",
+       "es": "Luis y Elena, ¡abrid las ventanas! ¿Qué hacen Luis y Elena? Abren las ventanas.",
+       "lv": "Луїсе й Елено, відчиніть вікна! Що роблять Луїс і Елена? Вони відчиняють вікна."
+      },
+      {
+       "id": "d.9",
+       "es": "Señora García, ¡abra todas las ventanas, por favor!",
+       "lv": "Сеньйоро Гарсія, відчиніть, будь ласка, усі вікна!"
+      },
+      {
+       "id": "d.10",
+       "es": "La señora García abre todas las ventanas.",
+       "lv": "Сеньйора Гарсія відчиняє всі вікна."
+      },
+      {
+       "id": "d.11",
+       "es": "Es el espejo. Son los espejos.",
+       "lv": "Це дзеркало. Це дзеркала."
+      },
+      {
+       "id": "d.12",
+       "es": "Es el trapo. Son los trapos.",
+       "lv": "Це ганчірка. Це ганчірки."
+      },
+      {
+       "id": "d.13",
+       "es": "Es la pala de cavar. Son las palas de cavar.",
+       "lv": "Це лопата. Це лопати."
+      },
+      {
+       "id": "d.14",
+       "es": "Es la escoba. Son las escobas.",
+       "lv": "Це мітла. Це мітли."
+      },
+      {
+       "id": "d.15",
+       "es": "Es la pala. Son las palas.",
+       "lv": "Це лопатка. Це лопатки."
+      },
+      {
+       "id": "d.16",
+       "es": "Es el cuenco. Son los cuencos.",
+       "lv": "Це миска. Це миски."
+      },
+      {
+       "id": "d.17",
+       "es": "Es la habitación. Son las habitaciones.",
+       "lv": "Це кімната. Це кімнати."
+      },
+      {
+       "id": "d.18",
+       "es": "Es la orilla. Son las orillas.",
+       "lv": "Це берег. Це береги."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Слова",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "cantar",
+       "lv": "співати",
+       "ipa": "канТАР"
+      },
+      {
+       "id": "v.2",
+       "es": "¡canta!",
+       "lv": "співай!",
+       "ipa": "КАНта"
+      },
+      {
+       "id": "v.3",
+       "es": "¡cantad!",
+       "lv": "співайте! (друзям)",
+       "ipa": "канТАД"
+      },
+      {
+       "id": "v.4",
+       "es": "¡cante usted!",
+       "lv": "співайте! (ввічливо)",
+       "ipa": "КАНте усТЕД"
+      },
+      {
+       "id": "v.5",
+       "es": "la canción",
+       "lv": "пісня",
+       "ipa": "ла канΘЙОН"
+      },
+      {
+       "id": "v.6",
+       "es": "usted",
+       "lv": "Ви",
+       "ipa": "усТЕД"
+      },
+      {
+       "id": "v.7",
+       "es": "contar",
+       "lv": "лічити",
+       "ipa": "конТАР"
+      },
+      {
+       "id": "v.8",
+       "es": "la señora",
+       "lv": "пані",
+       "ipa": "ла сеНЬОра"
+      },
+      {
+       "id": "v.9",
+       "es": "abrir",
+       "lv": "відчиняти",
+       "ipa": "аБРІР"
+      },
+      {
+       "id": "v.10",
+       "es": "la ventana",
+       "lv": "вікно",
+       "ipa": "ла бенТАна"
+      },
+      {
+       "id": "v.11",
+       "es": "todos, todas",
+       "lv": "усі",
+       "ipa": "ТОдос, ТОдас"
+      },
+      {
+       "id": "v.12",
+       "es": "el espejo",
+       "lv": "дзеркало",
+       "ipa": "ел есПЕхо"
+      },
+      {
+       "id": "v.13",
+       "es": "el trapo",
+       "lv": "ганчірка",
+       "ipa": "ел ТРАпо"
+      },
+      {
+       "id": "v.14",
+       "es": "la pala de cavar",
+       "lv": "лопата",
+       "ipa": "ла ПАла де каБАР"
+      },
+      {
+       "id": "v.15",
+       "es": "la escoba",
+       "lv": "мітла",
+       "ipa": "ла есКОба"
+      },
+      {
+       "id": "v.16",
+       "es": "la pala",
+       "lv": "лопатка",
+       "ipa": "ла ПАла"
+      },
+      {
+       "id": "v.17",
+       "es": "el cuenco",
+       "lv": "миска",
+       "ipa": "ел КУЕНко"
+      },
+      {
+       "id": "v.18",
+       "es": "la habitación",
+       "lv": "кімната",
+       "ipa": "ла абітаΘЙОН"
+      },
+      {
+       "id": "v.19",
+       "es": "la orilla",
+       "lv": "берег",
+       "ipa": "ла оРІя"
+      },
+      {
+       "id": "v.20",
+       "es": "por favor",
+       "lv": "будь ласка",
+       "ipa": "пор фаБОР"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Вимова",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Літеру c перед a, o та u і перед приголосним вимовляють як к: *canta* (КАНта), *escoba* (есКОба), *cuenco* (КУЕНко)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Літеру c перед e та i в Іспанії вимовляють як θ: *canción* (канΘЙОН), *habitación* (абітаΘЙОН)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Літеру d у кінці слова вимовляють дуже слабко: *usted* (усТЕД), *cantad* (канТАД)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Граматика",
+   "groups": [
+    {
+     "title": "1. Наказ: *tú*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Наказ одній людині (*tú*) зазвичай збігається з формою *él* теперішнього часу."
+      },
+      {
+       "id": "g1.2",
+       "es": "¡canta!, ¡cuenta!, ¡abre!, ¡responde!",
+       "lv": "співай!, лічи!, відчини!, відповідай!"
+      },
+      {
+       "id": "g1.3",
+       "lv": "Деякі дієслова мають коротку форму наказу, і її треба вивчити."
+      },
+      {
+       "id": "g1.4",
+       "es": "¡ven!, ¡ve!, ¡haz!, ¡sal!",
+       "lv": "приходь! (venir), іди! (ir), роби! (hacer), вийди! (salir)"
+      }
+     ]
+    },
+    {
+     "title": "2. Наказ: *vosotros*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Наказ кільком друзям: замість -r неозначеної форми пишуть -d. Займенник не вживають."
+      },
+      {
+       "id": "g2.2",
+       "es": "¡cantad!, ¡contad!, ¡abrid!, ¡responded!, ¡venid!, ¡id!",
+       "lv": "співайте!, лічіть!, відчиніть!, відповідайте!, приходьте!, ідіть!"
+      }
+     ],
+     "id": "g-vos"
+    },
+    {
+     "title": "3. Форма звертання *usted*",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "У ввічливому звертанні дієслова на -ar мають закінчення -e, а дієслова на -er та -ir — закінчення -a. *usted* можна поставити після дієслова."
+      },
+      {
+       "id": "g3.2",
+       "es": "¡cante usted!, ¡cuente!, ¡abra!, ¡responda!, ¡venga!, ¡vaya!",
+       "lv": "співайте!, лічіть!, відчиніть!, відповідайте!, приходьте!, ідіть! (ввічливо)"
+      },
+      {
+       "id": "g3.3",
+       "lv": "Коли ввічливо звертаються до кількох людей, додають -n: *¡canten!, ¡abran!*. З *usted* та *ustedes* дієслово має ту саму форму, що й з *él* та *ellos*: *¿Qué hace usted?*"
+      }
+     ],
+     "id": "g-usted"
+    },
+    {
+     "title": "4. o → ue: *contar*",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "У наголошеному складі замість o стоїть ue, подібно до *jugar* (u → ue)."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo cuento",
+       "lv": "я лічу"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú cuentas",
+       "lv": "ти лічиш"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella cuenta",
+       "lv": "він / вона лічить"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros contamos",
+       "lv": "ми лічимо"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros contáis",
+       "lv": "ви лічите"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas cuentan",
+       "lv": "вони лічать"
+      }
+     ],
+     "id": "g-contar"
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Вправа",
+   "intro": "Назви форми наказового способу: ти, ви (друзям), Ви (ввічливо).",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "preguntar: ¡pregunta! / ¡preguntad! / ¡pregunte!",
+       "lv": "питати — ти / ви (друзям) / Ви (ввічливо)"
+      },
+      {
+       "id": "u.2",
+       "es": "responder: ¡responde! / ¡responded! / ¡responda!",
+       "lv": "відповідати — ти / ви (друзям) / Ви (ввічливо)"
+      },
+      {
+       "id": "u.3",
+       "es": "elogiar: ¡elogia! / ¡elogiad! / ¡elogie!",
+       "lv": "хвалити — ти / ви (друзям) / Ви (ввічливо)"
+      },
+      {
+       "id": "u.4",
+       "es": "amar: ¡ama! / ¡amad! / ¡ame!",
+       "lv": "любити — ти / ви (друзям) / Ви (ввічливо)"
+      },
+      {
+       "id": "u.5",
+       "es": "contar: ¡cuenta! / ¡contad! / ¡cuente!",
+       "lv": "лічити — ти / ви (друзям) / Ви (ввічливо)"
+      },
+      {
+       "id": "u.6",
+       "es": "mostrar: ¡muestra! / ¡mostrad! / ¡muestre!",
+       "lv": "показувати — ти / ви (друзям) / Ви (ввічливо)"
+      },
+      {
+       "id": "u.7",
+       "es": "dibujar: ¡dibuja! / ¡dibujad! / ¡dibuje!",
+       "lv": "малювати — ти / ви (друзям) / Ви (ввічливо)"
+      },
+      {
+       "id": "u.8",
+       "es": "hacer cuentas: ¡haz cuentas! / ¡haced cuentas! / ¡haga cuentas!",
+       "lv": "рахувати — ти / ви (друзям) / Ви (ввічливо)"
+      },
+      {
+       "id": "u.9",
+       "es": "trabajar: ¡trabaja! / ¡trabajad! / ¡trabaje!",
+       "lv": "працювати — ти / ви (друзям) / Ви (ввічливо)"
+      },
+      {
+       "id": "u.10",
+       "es": "venir: ¡ven! / ¡venid! / ¡venga!",
+       "lv": "приходити — ти / ви (друзям) / Ви (ввічливо)"
+      },
+      {
+       "id": "u.11",
+       "es": "ir: ¡ve! / ¡id! / ¡vaya!",
+       "lv": "іти — ти / ви (друзям) / Ви (ввічливо)"
+      },
+      {
+       "id": "u.12",
+       "es": "estar de pie: ¡estate de pie! / ¡estad de pie! / ¡esté de pie!",
+       "lv": "стояти — ти / ви (друзям) / Ви (ввічливо)"
+      },
+      {
+       "id": "u.13",
+       "es": "abrir: ¡abre! / ¡abrid! / ¡abra!",
+       "lv": "відчиняти — ти / ви (друзям) / Ви (ввічливо)"
+      },
+      {
+       "id": "u.14",
+       "es": "cantar: ¡canta! / ¡cantad! / ¡cante!",
+       "lv": "співати — ти / ви (друзям) / Ви (ввічливо)"
+      },
+      {
+       "id": "u.15",
+       "es": "hacer: ¡haz! / ¡haced! / ¡haga!",
+       "lv": "робити — ти / ви (друзям) / Ви (ввічливо)"
+      },
+      {
+       "id": "u.16",
+       "es": "coger: ¡coge! / ¡coged! / ¡coja!",
+       "lv": "брати — ти / ви (друзям) / Ви (ввічливо)"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

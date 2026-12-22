@@ -1,0 +1,510 @@
+{
+ "id": "lesson2",
+ "title": "Урок 2",
+ "subtitle": "Діалоги, слова, вимова, граматика й переклад",
+ "intro": "Другий урок: діалоги, слова, вимова, граматика й переклад. Тут повторюються також слова з уроку 1.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Діалоги / речення",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Juegas? No, no juego, trabajo.",
+       "lv": "Ти граєш? Ні, я не граю, я працюю."
+      },
+      {
+       "id": "d.2",
+       "es": "Pablo no pregunta, trabaja.",
+       "lv": "Пабло не питає, він працює."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Trabajas? No, no trabajo, canto.",
+       "lv": "Ти працюєш? Ні, я не працюю, я співаю."
+      },
+      {
+       "id": "d.4",
+       "es": "¿Qué hace Pablo? Juega.",
+       "lv": "Що робить Пабло? Він грає."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Qué hace María? Canta.",
+       "lv": "Що робить Марія? Вона співає."
+      },
+      {
+       "id": "d.6",
+       "es": "Pablo juega, pero María canta.",
+       "lv": "Пабло грає, а Марія співає."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Cantáis? No, no cantamos, trabajamos.",
+       "lv": "Ви співаєте? Ні, ми не співаємо, ми працюємо."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Qué hacen Pablo y María? Preguntan. No responden.",
+       "lv": "Що роблять Пабло й Марія? Вони питають. Вони не відповідають."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Quién trabaja? Nosotros trabajamos. Hacemos cuentas y dibujamos.",
+       "lv": "Хто працює? Ми працюємо. Ми рахуємо й малюємо."
+      },
+      {
+       "id": "d.10",
+       "es": "Vienen, preguntan, responden, trabajan, juegan, cantan, van.",
+       "lv": "Вони приходять, питають, відповідають, працюють, грають, співають, ідуть."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Слова",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "jugar",
+       "ipa": "хуҐАР",
+       "lv": "гратися; грати"
+      },
+      {
+       "id": "v.2",
+       "es": "no",
+       "ipa": "но",
+       "lv": "ні"
+      },
+      {
+       "id": "v.3",
+       "es": "no",
+       "ipa": "но",
+       "lv": "не"
+      },
+      {
+       "id": "v.4",
+       "es": "trabajar",
+       "ipa": "трабаХАР",
+       "lv": "працювати"
+      },
+      {
+       "id": "v.5",
+       "es": "preguntar",
+       "ipa": "преґунТАР",
+       "lv": "питати"
+      },
+      {
+       "id": "v.6",
+       "es": "¿qué hace?",
+       "ipa": "ке Аθе",
+       "lv": "що він / вона робить?"
+      },
+      {
+       "id": "v.7",
+       "es": "¿qué hacen?",
+       "ipa": "ке Аθен",
+       "lv": "що вони роблять?"
+      },
+      {
+       "id": "v.8",
+       "es": "pero",
+       "ipa": "ПЕро",
+       "lv": "але"
+      },
+      {
+       "id": "v.9",
+       "es": "responder",
+       "ipa": "респонДЕР",
+       "lv": "відповідати"
+      },
+      {
+       "id": "v.10",
+       "es": "hacer cuentas",
+       "ipa": "аΘЕР КУЕНтас",
+       "lv": "рахувати"
+      },
+      {
+       "id": "v.11",
+       "es": "dibujar",
+       "ipa": "дібуХАР",
+       "lv": "малювати"
+      },
+      {
+       "id": "v.12",
+       "es": "María",
+       "ipa": "маРІа",
+       "lv": "Марія"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Вимова",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Літера j звучить як українське х, тільки сильніше: *jugar* (хуҐАР), *trabajar* (трабаХАР), *dibujar* (дібуХАР)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Літеру h не вимовляють: *hacer* (аΘЕР)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Літеру c перед e та i в Іспанії вимовляють, поставивши кінчик язика між зубами, як th в англійському слові «think». У дужках ми записуємо цей звук як θ: *hace* (Аθе)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Літера g перед a, o та u звучить як українське ґ: *jugar*, *pregunta*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Граматика",
+   "groups": [
+    {
+     "title": "1. Дієслова на -er",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Дієслова на -er мають закінчення -o, -es, -e, -emos, -éis, -en. Дієслова на -ar (як *trabajar*) мають такі самі закінчення, як *cantar*."
+      }
+     ]
+    },
+    {
+     "id": "g-resp",
+     "title": "*responder*",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "yo respondo",
+       "lv": "я відповідаю"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú respondes",
+       "lv": "ти відповідаєш"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella responde",
+       "lv": "він / вона відповідає"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros respondemos",
+       "lv": "ми відповідаємо"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros respondéis",
+       "lv": "ви відповідаєте"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas responden",
+       "lv": "вони відповідають"
+      }
+     ]
+    },
+    {
+     "title": "*trabajar*",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "yo trabajo",
+       "lv": "я працюю"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú trabajas",
+       "lv": "ти працюєш"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella trabaja",
+       "lv": "він / вона працює"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros trabajamos",
+       "lv": "ми працюємо"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros trabajáis",
+       "lv": "ви працюєте"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas trabajan",
+       "lv": "вони працюють"
+      }
+     ]
+    },
+    {
+     "title": "*hacer* — робити",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Неправильна лише форма *yo hago*."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo hago",
+       "lv": "я роблю"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú haces",
+       "lv": "ти робиш"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella hace",
+       "lv": "він / вона робить"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros hacemos",
+       "lv": "ми робимо"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros hacéis",
+       "lv": "ви робите"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas hacen",
+       "lv": "вони роблять"
+      }
+     ]
+    },
+    {
+     "title": "*jugar* — грати",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "У наголошеному складі замість u стоїть ue. У формах *nosotros* і *vosotros* наголос падає на закінчення, тому там залишається u."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo juego",
+       "lv": "я граю"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú juegas",
+       "lv": "ти граєш"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella juega",
+       "lv": "він / вона грає"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros jugamos",
+       "lv": "ми граємо"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros jugáis",
+       "lv": "ви граєте"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas juegan",
+       "lv": "вони грають"
+      }
+     ]
+    },
+    {
+     "title": "2. Питальне слово",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "У питальних реченнях, що починаються питальним словом, наприклад що? хто? який? чому?, дієслово стоїть одразу після питального слова. Питальні слова мають знак наголосу: *qué*, *quién*."
+      },
+      {
+       "id": "g6.2",
+       "es": "¿Qué haces?",
+       "lv": "Що ти робиш?"
+      },
+      {
+       "id": "g6.3",
+       "es": "¿Qué hace él?",
+       "lv": "Що він робить?"
+      },
+      {
+       "id": "g6.4",
+       "es": "¿Qué hace ella?",
+       "lv": "Що вона робить?"
+      },
+      {
+       "id": "g6.5",
+       "es": "¿Qué hacen ellos?",
+       "lv": "Що вони роблять?"
+      }
+     ]
+    },
+    {
+     "title": "3. Заперечення з no",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Заперечення *no* ставлять безпосередньо перед дієсловом."
+      },
+      {
+       "id": "g7.2",
+       "es": "Él no viene.",
+       "lv": "Він не приходить."
+      },
+      {
+       "id": "g7.3",
+       "es": "No cantan.",
+       "lv": "Вони не співають."
+      },
+      {
+       "id": "g7.4",
+       "lv": "У відповіді *no* може стояти двічі: перше означає «ні», друге — «не»."
+      },
+      {
+       "id": "g7.5",
+       "es": "No, no juego.",
+       "lv": "Ні, я не граю."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Переклади",
+   "intro": "Скажи іспанською. Відповідь видно потім на картці.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Хто питає?",
+       "es": "¿Quién pregunta?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Пабло питає.",
+       "es": "Pablo pregunta."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Вони питають.",
+       "es": "Ellos preguntan.",
+       "also": [
+        "Preguntan."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Пабло відповідає?",
+       "es": "¿Responde Pablo?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Ні, він не відповідає, він питає.",
+       "es": "No, él no responde, pregunta.",
+       "also": [
+        "No, no responde, pregunta."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Пабло й Марія співають?",
+       "es": "¿Cantan Pablo y María?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Ні, вони не співають, вони рахують.",
+       "es": "No, no cantan, hacen cuentas.",
+       "also": [
+        "No, ellos no cantan, hacen cuentas."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Що ти робиш?",
+       "es": "¿Qué haces?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Я стою і співаю.",
+       "es": "Estoy de pie y canto."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ви малюєте?",
+       "es": "¿Dibujáis?",
+       "also": [
+        "¿Dibujáis vosotros?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Так, ми малюємо, а Марія грає.",
+       "es": "Sí, dibujamos, pero María juega."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Що ви робите?",
+       "es": "¿Qué hacéis?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Ми приходимо й відповідаємо.",
+       "es": "Venimos y respondemos."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Хто йде?",
+       "es": "¿Quién va?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Ми йдемо.",
+       "es": "Nosotros vamos."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

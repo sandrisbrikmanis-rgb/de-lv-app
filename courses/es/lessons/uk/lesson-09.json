@@ -1,0 +1,557 @@
+{
+ "id": "lesson9",
+ "title": "Урок 9",
+ "subtitle": "Кілька предметів, este / aquel, однина й множина",
+ "intro": "Дев’ятий урок: множина іменників, вказівні займенники este та aquel, вправи й переклад.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Діалоги / речення",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Aquí hay varios cuadernos.",
+       "lv": "Тут лежить кілька зошитів."
+      },
+      {
+       "id": "d.2",
+       "es": "Allí hay varios lápices.",
+       "lv": "Там лежить кілька олівців."
+      },
+      {
+       "id": "d.3",
+       "es": "Cojo un cuaderno.",
+       "lv": "Я беру зошит."
+      },
+      {
+       "id": "d.4",
+       "es": "Abro el cuaderno.",
+       "lv": "Я розгортаю зошит."
+      },
+      {
+       "id": "d.5",
+       "es": "Cojo también un lápiz.",
+       "lv": "Я беру також олівець."
+      },
+      {
+       "id": "d.6",
+       "es": "Le saco punta al lápiz.",
+       "lv": "Я загострюю олівець."
+      },
+      {
+       "id": "d.7",
+       "es": "Me siento y escribo despacio.",
+       "lv": "Я сідаю й пишу повільно."
+      },
+      {
+       "id": "d.8",
+       "es": "Escribo rápido.",
+       "lv": "Я пишу швидко."
+      },
+      {
+       "id": "d.9",
+       "es": "Ya no escribo.",
+       "lv": "Я більше не пишу."
+      },
+      {
+       "id": "d.10",
+       "es": "Cierro el cuaderno.",
+       "lv": "Я згортаю зошит."
+      },
+      {
+       "id": "d.11",
+       "es": "Dejo el lápiz.",
+       "lv": "Я кладу олівець."
+      },
+      {
+       "id": "d.12",
+       "es": "Estoy sentado tranquilamente.",
+       "lv": "Я спокійно сиджу."
+      },
+      {
+       "id": "d.13",
+       "es": "Esta carta es larga.",
+       "lv": "Цей лист довгий."
+      },
+      {
+       "id": "d.14",
+       "es": "Este libro es grueso.",
+       "lv": "Ця книжка товста."
+      },
+      {
+       "id": "d.15",
+       "es": "Este cuenco está limpio.",
+       "lv": "Ця миска чиста."
+      },
+      {
+       "id": "d.16",
+       "es": "Estas cartas son largas.",
+       "lv": "Ці листи довгі."
+      },
+      {
+       "id": "d.17",
+       "es": "Aquella carta es corta.",
+       "lv": "Той лист короткий."
+      },
+      {
+       "id": "d.18",
+       "es": "Aquel libro es fino.",
+       "lv": "Та книжка тонка."
+      },
+      {
+       "id": "d.19",
+       "es": "Aquel cuenco está sucio.",
+       "lv": "Та миска брудна."
+      },
+      {
+       "id": "d.20",
+       "es": "Aquellas cartas son cortas.",
+       "lv": "Ті листи короткі."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Слова",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "varios, varias",
+       "lv": "кілька, декілька",
+       "ipa": "БАрйос, БАр’яс"
+      },
+      {
+       "id": "v.2",
+       "es": "también",
+       "lv": "також",
+       "ipa": "тамБ’ЄН"
+      },
+      {
+       "id": "v.3",
+       "es": "despacio",
+       "lv": "повільно",
+       "ipa": "десПАθйо"
+      },
+      {
+       "id": "v.4",
+       "es": "rápido",
+       "lv": "швидко",
+       "ipa": "РРАпідо"
+      },
+      {
+       "id": "v.5",
+       "es": "más",
+       "lv": "більше",
+       "ipa": "мас"
+      },
+      {
+       "id": "v.6",
+       "es": "ya no",
+       "lv": "більше не",
+       "ipa": "я но"
+      },
+      {
+       "id": "v.7",
+       "es": "cerrar",
+       "lv": "зачиняти, закривати",
+       "ipa": "θеРРАР"
+      },
+      {
+       "id": "v.8",
+       "es": "cierro",
+       "lv": "я зачиняю",
+       "ipa": "Θ’Єрро"
+      },
+      {
+       "id": "v.9",
+       "es": "tranquilamente",
+       "lv": "спокійно",
+       "ipa": "транкілаМЕНте"
+      },
+      {
+       "id": "v.10",
+       "es": "este, esta",
+       "lv": "цей, ця",
+       "ipa": "ЕСте, ЕСта"
+      },
+      {
+       "id": "v.11",
+       "es": "aquel, aquella",
+       "lv": "той, та (далі)",
+       "ipa": "аКЕЛ, аКЕя"
+      },
+      {
+       "id": "v.12",
+       "es": "la carta",
+       "lv": "лист",
+       "ipa": "ла КАРта"
+      },
+      {
+       "id": "v.13",
+       "es": "las cartas",
+       "lv": "листи",
+       "ipa": "лас КАРтас"
+      },
+      {
+       "id": "v.14",
+       "es": "largo",
+       "lv": "довгий",
+       "ipa": "ЛАРґо"
+      },
+      {
+       "id": "v.15",
+       "es": "corto",
+       "lv": "короткий",
+       "ipa": "КОРто"
+      },
+      {
+       "id": "v.16",
+       "es": "limpio",
+       "lv": "чистий",
+       "ipa": "ЛІМпйо"
+      },
+      {
+       "id": "v.17",
+       "es": "sucio",
+       "lv": "брудний",
+       "ipa": "СУθйо"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Граматика",
+   "groups": [
+    {
+     "title": "Вказівні займенники",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "*este* (цей) вказує на те, що близько, *aquel* (той) — на те, що далі. Вони узгоджуються з іменником у роді та числі. Є також *ese* (той) — про те, що близько до слухача."
+      },
+      {
+       "id": "g1.2",
+       "es": "este, esta, estos, estas",
+       "lv": "цей, ця, ці"
+      },
+      {
+       "id": "g1.3",
+       "es": "aquel, aquella, aquellos, aquellas",
+       "lv": "той, та, ті"
+      }
+     ]
+    },
+    {
+     "title": "Однина",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "este lápiz",
+       "lv": "цей олівець"
+      },
+      {
+       "id": "g2.2",
+       "es": "aquella goma de borrar",
+       "lv": "та гумка"
+      },
+      {
+       "id": "g2.3",
+       "es": "este cuaderno",
+       "lv": "цей зошит"
+      },
+      {
+       "id": "g2.4",
+       "lv": "В іспанській мові додаток має ті самі форми: *Cojo este lápiz.*"
+      }
+     ],
+     "id": "g-vsk"
+    },
+    {
+     "title": "Множина",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "estos lápices",
+       "lv": "ці олівці"
+      },
+      {
+       "id": "g3.2",
+       "es": "aquellas gomas de borrar",
+       "lv": "ті гумки"
+      },
+      {
+       "id": "g3.3",
+       "es": "estos cuadernos",
+       "lv": "ці зошити"
+      }
+     ]
+    },
+    {
+     "title": "Артикль не вживають",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Якщо перед іменником стоїть вказівний займенник або числівник, артикль не вживають. Виняток: після *todos*, *todas* артикль потрібен."
+      },
+      {
+       "id": "g4.2",
+       "es": "muchos cuadernos, varios niños, algunos libros",
+       "lv": "багато зошитів, кілька дітей, деякі книжки"
+      },
+      {
+       "id": "g4.3",
+       "es": "este alumno, aquella alumna, esta ventana, aquellos cuchillos",
+       "lv": "цей учень, та учениця, це вікно, ті ножі"
+      },
+      {
+       "id": "g4.4",
+       "es": "todos los lápices",
+       "lv": "усі олівці"
+      }
+     ]
+    },
+    {
+     "title": "*cerrar* — зачиняти",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "У наголошеному складі замість e стоїть ie, так само як у *sentarse*."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo cierro",
+       "lv": "я зачиняю"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú cierras",
+       "lv": "ти зачиняєш"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella cierra",
+       "lv": "він / вона зачиняє"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros cerramos",
+       "lv": "ми зачиняємо"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros cerráis",
+       "lv": "ви зачиняєте"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas cierran",
+       "lv": "вони зачиняють"
+      }
+     ],
+     "id": "g-cerrar"
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Вправа",
+   "intro": "Перетвори речення: 1) він, 2) ми, 3) іменник у множині.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "Cojo un cuaderno. → Coge un cuaderno. → Cogemos un cuaderno. → Cojo cuadernos.",
+       "lv": "я → він → ми → іменник у множині"
+      },
+      {
+       "id": "u.2",
+       "es": "Abro el cuaderno. → Abre el cuaderno. → Abrimos el cuaderno. → Abro los cuadernos.",
+       "lv": "я → він → ми → іменник у множині"
+      },
+      {
+       "id": "u.3",
+       "es": "Cojo también un lápiz. → Coge también un lápiz. → Cogemos también un lápiz. → Cojo también lápices.",
+       "lv": "я → він → ми → іменник у множині"
+      },
+      {
+       "id": "u.4",
+       "es": "Le saco punta al lápiz. → Le saca punta al lápiz. → Le sacamos punta al lápiz. → Les saco punta a los lápices.",
+       "lv": "я → він → ми → іменник у множині"
+      },
+      {
+       "id": "u.5",
+       "es": "Me siento y escribo despacio. → Se sienta y escribe despacio. → Nos sentamos y escribimos despacio. → Me siento y escribo despacio.",
+       "lv": "я → він → ми → іменник у множині"
+      },
+      {
+       "id": "u.6",
+       "es": "Escribo rápido. → Escribe rápido. → Escribimos rápido. → Escribo rápido.",
+       "lv": "я → він → ми → іменник у множині"
+      },
+      {
+       "id": "u.7",
+       "es": "Cierro el cuaderno. → Cierra el cuaderno. → Cerramos el cuaderno. → Cierro los cuadernos.",
+       "lv": "я → він → ми → іменник у множині"
+      },
+      {
+       "id": "u.8",
+       "es": "Dejo el lápiz. → Deja el lápiz. → Dejamos el lápiz. → Dejo los lápices.",
+       "lv": "я → він → ми → іменник у множині"
+      },
+      {
+       "id": "u.9",
+       "es": "Estoy sentado tranquilamente. → Está sentado tranquilamente. → Estamos sentados tranquilamente. → Estoy sentado tranquilamente.",
+       "lv": "я → він → ми → іменник у множині"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Переклади",
+   "intro": "Скажи іспанською. Відповідь видно потім на картці.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Дівчинка сідає й пише листа.",
+       "es": "La niña se sienta y escribe una carta."
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Лист короткий?",
+       "es": "¿Es corta la carta?",
+       "also": [
+        "¿La carta es corta?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Ні, лист не короткий, він довгий.",
+       "es": "No, la carta no es corta, es larga."
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Що ви робите?",
+       "es": "¿Qué hacéis?",
+       "also": [
+        "¿Qué hacen ustedes?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Ми сидимо й читаємо.",
+       "es": "Estamos sentados y leemos."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Пабло, сідай і читай!",
+       "es": "Pablo, ¡siéntate y lee!"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Пане вчителю, сідайте й читайте!",
+       "es": "Señor profesor, ¡siéntese y lea!"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Як пишуть діти?",
+       "es": "¿Cómo escriben los niños?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Вони пишуть швидко чи повільно?",
+       "es": "¿Escriben rápido o despacio?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Вони пишуть дуже повільно.",
+       "es": "Escriben muy despacio."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Яка ця тарілка?",
+       "es": "¿Cómo está este plato?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Ця тарілка не чиста, вона брудна.",
+       "es": "Este plato no está limpio, está sucio."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Листи довгі чи короткі?",
+       "es": "¿Las cartas son largas o cortas?",
+       "also": [
+        "¿Son largas o cortas las cartas?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Ано, загостри цей олівець!",
+       "es": "Ana, ¡sácale punta a este lápiz!"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Пане вчителю, загостріть, будь ласка, цей олівець!",
+       "es": "Señor profesor, ¡sáquele punta a este lápiz, por favor!"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Поклади той олівець!",
+       "es": "¡Deja aquel lápiz!"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Зачини вікно!",
+       "es": "¡Cierra la ventana!"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Що нарешті робить дівчинка?",
+       "es": "¿Qué hace la niña por fin?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Вона зачиняє вікно й виходить надвір.",
+       "es": "Cierra la ventana y sale.",
+       "also": [
+        "Ella cierra la ventana y sale."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

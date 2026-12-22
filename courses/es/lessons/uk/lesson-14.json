@@ -1,0 +1,549 @@
+{
+ "id": "lesson14",
+ "title": "Урок 14",
+ "subtitle": "tener que, querer, gustar",
+ "intro": "Чотирнадцятий урок: tener que (треба, мусити), querer (хотіти) та gustar (подобатися, смакувати).",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Текст / Читання",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo tengo que estudiar porque quiero avanzar.",
+       "lv": "Мені треба вчитися, бо я хочу просуватися вперед."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú tienes que estudiar porque quieres avanzar.",
+       "lv": "Тобі треба вчитися, бо ти хочеш просуватися вперед."
+      },
+      {
+       "id": "d.3",
+       "es": "Él tiene que estudiar porque quiere avanzar.",
+       "lv": "Йому треба вчитися, бо він хоче просуватися вперед."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella tiene que estudiar porque quiere avanzar.",
+       "lv": "Їй треба вчитися, бо вона хоче просуватися вперед."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño tiene que estudiar porque quiere avanzar.",
+       "lv": "Дитині треба вчитися, бо вона хоче просуватися вперед."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros tenemos que estudiar porque queremos avanzar.",
+       "lv": "Нам треба вчитися, бо ми хочемо просуватися вперед."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros tenéis que estudiar porque queréis avanzar.",
+       "lv": "Вам треба вчитися, бо ви хочете просуватися вперед."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos tienen que estudiar porque quieren avanzar.",
+       "lv": "Їм треба вчитися, бо вони хочуть просуватися вперед."
+      },
+      {
+       "id": "d.9",
+       "es": "Yo no quiero comer la sopa porque no me gusta.",
+       "lv": "Я не хочу їсти суп, бо він мені не смакує."
+      },
+      {
+       "id": "d.10",
+       "es": "Tú no quieres comer la sopa porque no te gusta.",
+       "lv": "Ти не хочеш їсти суп, бо він тобі не смакує."
+      },
+      {
+       "id": "d.11",
+       "es": "Él no quiere comer la sopa porque no le gusta.",
+       "lv": "Він не хоче їсти суп, бо він йому не смакує."
+      },
+      {
+       "id": "d.12",
+       "es": "Ella no quiere comer la sopa porque no le gusta.",
+       "lv": "Вона не хоче їсти суп, бо він їй не смакує."
+      },
+      {
+       "id": "d.13",
+       "es": "El niño no quiere comer la sopa porque no le gusta.",
+       "lv": "Дитина не хоче їсти суп, бо він їй не смакує."
+      },
+      {
+       "id": "d.14",
+       "es": "Nosotros no queremos comer la sopa porque no nos gusta.",
+       "lv": "Ми не хочемо їсти суп, бо він нам не смакує."
+      },
+      {
+       "id": "d.15",
+       "es": "Vosotros no queréis comer la sopa porque no os gusta.",
+       "lv": "Ви не хочете їсти суп, бо він вам не смакує."
+      },
+      {
+       "id": "d.16",
+       "es": "Ellos no quieren comer la sopa porque no les gusta.",
+       "lv": "Вони не хочуть їсти суп, бо він їм не смакує."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Слова",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "tener que",
+       "lv": "мусити, мати потребу",
+       "ipa": "теНЕР ке"
+      },
+      {
+       "id": "v.2",
+       "es": "yo tengo que",
+       "lv": "мені треба, я мушу"
+      },
+      {
+       "id": "v.3",
+       "es": "tú tienes que",
+       "lv": "тобі треба, ти мусиш"
+      },
+      {
+       "id": "v.4",
+       "es": "él tiene que",
+       "lv": "йому треба, він мусить"
+      },
+      {
+       "id": "v.5",
+       "es": "ella tiene que",
+       "lv": "їй треба, вона мусить"
+      },
+      {
+       "id": "v.6",
+       "es": "nosotros tenemos que",
+       "lv": "нам треба, ми мусимо"
+      },
+      {
+       "id": "v.7",
+       "es": "vosotros tenéis que",
+       "lv": "вам треба, ви мусите"
+      },
+      {
+       "id": "v.8",
+       "es": "ellos tienen que",
+       "lv": "їм треба, вони мусять"
+      },
+      {
+       "id": "v.9",
+       "es": "estudiar",
+       "lv": "учитися",
+       "ipa": "естуДЬЯР"
+      },
+      {
+       "id": "v.10",
+       "es": "avanzar",
+       "lv": "просуватися вперед",
+       "ipa": "абанΘАР"
+      },
+      {
+       "id": "v.11",
+       "es": "querer",
+       "lv": "хотіти",
+       "ipa": "кеРЕР"
+      },
+      {
+       "id": "v.12",
+       "es": "yo quiero",
+       "lv": "я хочу"
+      },
+      {
+       "id": "v.13",
+       "es": "tú quieres",
+       "lv": "ти хочеш"
+      },
+      {
+       "id": "v.14",
+       "es": "él quiere",
+       "lv": "він хоче"
+      },
+      {
+       "id": "v.15",
+       "es": "ella quiere",
+       "lv": "вона хоче"
+      },
+      {
+       "id": "v.16",
+       "es": "nosotros queremos",
+       "lv": "ми хочемо"
+      },
+      {
+       "id": "v.17",
+       "es": "vosotros queréis",
+       "lv": "ви хочете"
+      },
+      {
+       "id": "v.18",
+       "es": "ellos quieren",
+       "lv": "вони хочуть"
+      },
+      {
+       "id": "v.19",
+       "es": "gustar",
+       "lv": "подобатися, смакувати",
+       "ipa": "ґусТАР"
+      },
+      {
+       "id": "v.20",
+       "es": "me gusta",
+       "lv": "мені подобається, мені смакує",
+       "ipa": "ме ҐУСта"
+      },
+      {
+       "id": "v.21",
+       "es": "no me gusta",
+       "lv": "мені не подобається, мені не смакує",
+       "ipa": "но ме ҐУСта"
+      },
+      {
+       "id": "v.22",
+       "es": "la sopa",
+       "lv": "суп",
+       "ipa": "ла СОпа"
+      },
+      {
+       "id": "v.23",
+       "es": "comer",
+       "lv": "їсти",
+       "ipa": "коМЕР"
+      },
+      {
+       "id": "v.24",
+       "es": "me",
+       "lv": "мені",
+       "ipa": "ме"
+      },
+      {
+       "id": "v.25",
+       "es": "te",
+       "lv": "тобі",
+       "ipa": "те"
+      },
+      {
+       "id": "v.26",
+       "es": "le",
+       "lv": "йому, їй",
+       "ipa": "ле"
+      },
+      {
+       "id": "v.27",
+       "es": "nos",
+       "lv": "нам",
+       "ipa": "нос"
+      },
+      {
+       "id": "v.28",
+       "es": "os",
+       "lv": "вам",
+       "ipa": "ос"
+      },
+      {
+       "id": "v.29",
+       "es": "les",
+       "lv": "їм",
+       "ipa": "лес"
+      },
+      {
+       "id": "v.30",
+       "es": "porque",
+       "lv": "бо",
+       "ipa": "ПОРке"
+      },
+      {
+       "id": "v.31",
+       "es": "hoy",
+       "lv": "сьогодні",
+       "ipa": "ой"
+      },
+      {
+       "id": "v.32",
+       "es": "comprar",
+       "lv": "купувати",
+       "ipa": "комПРАР"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Граматика",
+   "groups": [
+    {
+     "title": "*tener que* — мусити",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "*tener que* + неозначена форма дієслова означає «треба», «мусити». Українською кажемо «мені треба вчитися», «тобі треба писати» — іспанською: *tengo que estudiar*, *tienes que escribir*."
+      },
+      {
+       "id": "g1.1",
+       "es": "yo tengo que estudiar",
+       "lv": "мені треба вчитися"
+      },
+      {
+       "id": "g1.2",
+       "es": "tú tienes que estudiar",
+       "lv": "тобі треба вчитися"
+      },
+      {
+       "id": "g1.3",
+       "es": "él / ella tiene que estudiar",
+       "lv": "йому / їй треба вчитися"
+      },
+      {
+       "id": "g1.4",
+       "es": "nosotros tenemos que estudiar",
+       "lv": "нам треба вчитися"
+      },
+      {
+       "id": "g1.5",
+       "es": "vosotros tenéis que estudiar",
+       "lv": "вам треба вчитися"
+      },
+      {
+       "id": "g1.6",
+       "es": "ellos / ellas tienen que estudiar",
+       "lv": "їм треба вчитися"
+      }
+     ],
+     "id": "g-tq"
+    },
+    {
+     "title": "*querer* — хотіти",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "У наголошеному складі замість e стоїть ie, так само як у *cerrar*."
+      },
+      {
+       "id": "g2.1",
+       "es": "yo quiero",
+       "lv": "я хочу"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú quieres",
+       "lv": "ти хочеш"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella quiere",
+       "lv": "він / вона хоче"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros queremos",
+       "lv": "ми хочемо"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros queréis",
+       "lv": "ви хочете"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas quieren",
+       "lv": "вони хочуть"
+      }
+     ],
+     "id": "g-querer"
+    },
+    {
+     "title": "*gustar* — подобатися, смакувати",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "*gustar* вживають так само, як українські «подобатися», «смакувати»: того, кому подобається, позначають *me, te, le, nos, os, les* (мені, тобі, йому ...), а те, що подобається, є підметом."
+      },
+      {
+       "id": "g3.2",
+       "es": "Me gusta la sopa.",
+       "lv": "Мені смакує суп."
+      },
+      {
+       "id": "g3.3",
+       "es": "No le gusta la sopa.",
+       "lv": "Йому не смакує суп."
+      },
+      {
+       "id": "g3.4",
+       "es": "Nos gustan las flores.",
+       "lv": "Нам подобаються квіти."
+      },
+      {
+       "id": "g3.5",
+       "lv": "Якщо те, що подобається, стоїть у множині, кажуть *gustan*."
+      }
+     ],
+     "id": "g-gustar"
+    },
+    {
+     "title": "Важливо",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Українською часто кажемо «мені треба вчитися», «тобі треба писати», «йому треба прийти». Іспанською в таких реченнях уживають *tener que*, а людина є підметом."
+      },
+      {
+       "id": "g4.2",
+       "es": "Tengo que estudiar.",
+       "lv": "Мені треба вчитися."
+      },
+      {
+       "id": "g4.3",
+       "es": "Tienes que escribir la carta.",
+       "lv": "Тобі треба написати листа."
+      },
+      {
+       "id": "g4.4",
+       "es": "Tiene que venir hoy.",
+       "lv": "Йому сьогодні треба прийти."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Вимова",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Літери qu вимовляють як к: *querer* (кеРЕР), *quiero* (К’Єро)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Літера g перед a, o та u звучить як українське ґ: *gusta* (ҐУСта)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Літеру z в Іспанії вимовляють як θ: *avanzar* (абанΘАР)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Літеру h не вимовляють, а oy звучить як ой: *hoy* (ой)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Переклади",
+   "intro": "Скажи іспанською. Відповідь видно потім на картці.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Хто хоче старанно вчитися?",
+       "es": "¿Quién quiere estudiar con aplicación?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Усі учні хочуть старанно вчитися.",
+       "es": "Todos los alumnos quieren estudiar con aplicación."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Кому сьогодні треба прийти?",
+       "es": "¿Quién tiene que venir hoy?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Мені сьогодні треба прийти.",
+       "es": "Tengo que venir hoy.",
+       "also": [
+        "Hoy tengo que venir."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Тобі треба написати листа.",
+       "es": "Tienes que escribir la carta."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Кому треба старанно вчитися?",
+       "es": "¿Quién tiene que estudiar con aplicación?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Учням треба старанно вчитися.",
+       "es": "Los alumnos tienen que estudiar con aplicación."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Я не хочу їсти суп, бо він мені не смакує.",
+       "es": "No quiero comer la sopa porque no me gusta."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Хто хоче їсти суп?",
+       "es": "¿Quién quiere comer la sopa?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ісабель хоче їсти суп.",
+       "es": "Isabel quiere comer la sopa."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Кому треба прочитати книжку?",
+       "es": "¿Quién tiene que leer el libro?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Братові треба прочитати книжку.",
+       "es": "El hermano tiene que leer el libro."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Я не хочу співати.",
+       "es": "No quiero cantar."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Батькові треба купити стіл.",
+       "es": "El padre tiene que comprar una mesa."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

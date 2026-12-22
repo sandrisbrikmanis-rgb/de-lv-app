@@ -1,0 +1,794 @@
+{
+ "id": "lesson21",
+ "title": "Урок 21",
+ "subtitle": "¿de dónde? / ¿adónde? / ¿dónde?, de / desde / con",
+ "intro": "Двадцять перший урок: ¿de dónde? (звідки?), ¿adónde? і ¿dónde?, прийменники de, desde та con.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Текст / Читання",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Los leñadores trabajan en el granero.",
+       "lv": "Дроворуби працюють у клуні."
+      },
+      {
+       "id": "d.2",
+       "es": "Sierran y parten leña.",
+       "lv": "Вони пиляють і рубають дрова."
+      },
+      {
+       "id": "d.3",
+       "es": "Tienen sierras y hachas.",
+       "lv": "У них є пилки й сокири."
+      },
+      {
+       "id": "d.4",
+       "es": "Dos hombres sierran con una sierra; un hombre parte la leña con un hacha.",
+       "lv": "Двоє чоловіків пиляють однією пилкою; один чоловік рубає дрова сокирою."
+      },
+      {
+       "id": "d.5",
+       "es": "El padre está en el campo.",
+       "lv": "Батько в полі."
+      },
+      {
+       "id": "d.6",
+       "es": "Viene del campo.",
+       "lv": "Він іде з поля."
+      },
+      {
+       "id": "d.7",
+       "es": "Tiene un hacha en la mano.",
+       "lv": "У нього в руці сокира."
+      },
+      {
+       "id": "d.8",
+       "es": "Quiere ir al granero.",
+       "lv": "Він хоче йти до клуні."
+      },
+      {
+       "id": "d.9",
+       "es": "Quiere ayudar a los leñadores.",
+       "lv": "Він хоче допомогти дроворубам."
+      },
+      {
+       "id": "d.10",
+       "es": "Un hombre baja de la montaña.",
+       "lv": "Якийсь чоловік спускається з гори."
+      },
+      {
+       "id": "d.11",
+       "es": "Cruza el puente y llega al patio.",
+       "lv": "Він переходить міст і приходить на подвір’я."
+      },
+      {
+       "id": "d.12",
+       "es": "Quiere hablar con el padre.",
+       "lv": "Він хоче поговорити з батьком."
+      },
+      {
+       "id": "d.13",
+       "es": "La madre sale de casa.",
+       "lv": "Мати виходить з дому."
+      },
+      {
+       "id": "d.14",
+       "es": "Va al patio y llama al padre.",
+       "lv": "Вона йде на подвір’я і кличе батька."
+      },
+      {
+       "id": "d.15",
+       "es": "El padre sale del granero.",
+       "lv": "Батько виходить із клуні."
+      },
+      {
+       "id": "d.16",
+       "es": "Saluda al hombre y entra con él en la habitación.",
+       "lv": "Він вітає чоловіка й заходить разом із ним до кімнати."
+      },
+      {
+       "id": "d.17",
+       "es": "La granjera sale de la cocina.",
+       "lv": "Фермерка виходить із кухні."
+      },
+      {
+       "id": "d.18",
+       "es": "Tiene que ir a buscar leche.",
+       "lv": "Їй треба принести молоко."
+      },
+      {
+       "id": "d.19",
+       "es": "Corre al sótano.",
+       "lv": "Вона поспішає до підвалу."
+      },
+      {
+       "id": "d.20",
+       "es": "Coge la leche.",
+       "lv": "Вона бере молоко."
+      },
+      {
+       "id": "d.21",
+       "es": "Sube del sótano con un cubo.",
+       "lv": "Вона піднімається з підвалу з відром."
+      },
+      {
+       "id": "d.22",
+       "es": "Vuelve a la cocina.",
+       "lv": "Вона повертається на кухню."
+      },
+      {
+       "id": "d.23",
+       "es": "Trabaja con aplicación en la cocina.",
+       "lv": "Вона старанно працює на кухні."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Слова",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "el leñador",
+       "lv": "дроворуб",
+       "ipa": "ел леняДОР"
+      },
+      {
+       "id": "v.2",
+       "es": "serrar",
+       "lv": "пиляти",
+       "ipa": "сеРРАР"
+      },
+      {
+       "id": "v.3",
+       "es": "partir leña",
+       "lv": "рубати дрова",
+       "ipa": "парТІР ЛЕня"
+      },
+      {
+       "id": "v.4",
+       "es": "el hacha",
+       "lv": "сокира",
+       "ipa": "ел Ача"
+      },
+      {
+       "id": "v.5",
+       "es": "de",
+       "lv": "но",
+       "ipa": "де"
+      },
+      {
+       "id": "v.6",
+       "es": "desde",
+       "lv": "від, з (з якогось місця)",
+       "ipa": "ДЕСде"
+      },
+      {
+       "id": "v.7",
+       "es": "con",
+       "lv": "з",
+       "ipa": "кон"
+      },
+      {
+       "id": "v.8",
+       "es": "ayudar",
+       "lv": "допомагати",
+       "ipa": "аюДАР"
+      },
+      {
+       "id": "v.9",
+       "es": "salir de",
+       "lv": "виходити з",
+       "ipa": "саЛІР де"
+      },
+      {
+       "id": "v.10",
+       "es": "yo salgo",
+       "lv": "я виходжу",
+       "ipa": "йо САЛґо"
+      },
+      {
+       "id": "v.11",
+       "es": "tú sales",
+       "lv": "ти виходиш",
+       "ipa": "ту САлес"
+      },
+      {
+       "id": "v.12",
+       "es": "él sale",
+       "lv": "він виходить",
+       "ipa": "ел САле"
+      },
+      {
+       "id": "v.13",
+       "es": "bajar de",
+       "lv": "спускатися з",
+       "ipa": "баХАР де"
+      },
+      {
+       "id": "v.14",
+       "es": "llamar",
+       "lv": "кликати",
+       "ipa": "яМАР"
+      },
+      {
+       "id": "v.15",
+       "es": "ir a buscar",
+       "lv": "піти по щось, принести",
+       "ipa": "ір а бусКАР"
+      },
+      {
+       "id": "v.16",
+       "es": "correr",
+       "lv": "бігти, поспішати",
+       "ipa": "коРРЕР"
+      },
+      {
+       "id": "v.17",
+       "es": "volver",
+       "lv": "повертатися, іти назад",
+       "ipa": "болБЕР"
+      },
+      {
+       "id": "v.18",
+       "es": "encontrar",
+       "lv": "знаходити",
+       "ipa": "енконТРАР"
+      },
+      {
+       "id": "v.19",
+       "es": "ver",
+       "lv": "бачити",
+       "ipa": "бер"
+      },
+      {
+       "id": "v.20",
+       "es": "tú ves",
+       "lv": "ти бачиш",
+       "ipa": "ту бес"
+      },
+      {
+       "id": "v.21",
+       "es": "él ve",
+       "lv": "він бачить",
+       "ipa": "ел бе"
+      },
+      {
+       "id": "v.22",
+       "es": "con aplicación",
+       "lv": "старанно",
+       "ipa": "кон аплікаΘЙОН"
+      },
+      {
+       "id": "v.23",
+       "es": "el granero",
+       "lv": "клуня",
+       "ipa": "ел ґраНЕро"
+      },
+      {
+       "id": "v.24",
+       "es": "el campo",
+       "lv": "поле",
+       "ipa": "ел КАМпо"
+      },
+      {
+       "id": "v.25",
+       "es": "la montaña",
+       "lv": "гора",
+       "ipa": "ла монТАня"
+      },
+      {
+       "id": "v.26",
+       "es": "el puente",
+       "lv": "міст",
+       "ipa": "ел ПУЕНте"
+      },
+      {
+       "id": "v.27",
+       "es": "el patio",
+       "lv": "двір, подвір’я",
+       "ipa": "ел ПАтьо"
+      },
+      {
+       "id": "v.28",
+       "es": "el sótano",
+       "lv": "підвал",
+       "ipa": "ел СОтано"
+      },
+      {
+       "id": "v.29",
+       "es": "la cocina",
+       "lv": "кухня",
+       "ipa": "ла коΘІна"
+      },
+      {
+       "id": "v.30",
+       "es": "la leche",
+       "lv": "молоко",
+       "ipa": "ла ЛЕче"
+      },
+      {
+       "id": "v.31",
+       "es": "el cubo",
+       "lv": "відро",
+       "ipa": "ел КУбо"
+      },
+      {
+       "id": "v.32",
+       "es": "la sierra",
+       "lv": "пилка",
+       "ipa": "ла СЬЄрра"
+      },
+      {
+       "id": "v.33",
+       "es": "llegar",
+       "lv": "прибувати, приходити",
+       "ipa": "єҐАР"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Граматика",
+   "groups": [
+    {
+     "title": "*de*, *desde*, *con*",
+     "items": [
+      {
+       "id": "g1.1",
+       "es": "de",
+       "lv": "з, від"
+      },
+      {
+       "id": "g1.2",
+       "es": "desde",
+       "lv": "від, з (з якогось місця, від якогось часу)"
+      },
+      {
+       "id": "g1.3",
+       "es": "con",
+       "lv": "з"
+      },
+      {
+       "id": "g1.4",
+       "es": "con el hombre",
+       "lv": "з чоловіком"
+      },
+      {
+       "id": "g1.5",
+       "es": "del campo",
+       "lv": "з поля"
+      },
+      {
+       "id": "g1.6",
+       "es": "de la cocina",
+       "lv": "з кухні"
+      },
+      {
+       "id": "g1.7",
+       "lv": "Іменник після прийменника не змінюється. *de* + *el* = *del* (уроки 19 та 20)."
+      }
+     ],
+     "id": "g-de"
+    },
+    {
+     "title": "Звідки? — *¿de dónde?*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "У німецькій мові є два слова зі значенням «з, від» (aus та von), а в іспанській досить одного — *de*. Як саме відбувається рух, показує дієслово: *salir de* — виходити з, *sacar de* — виймати з, *bajar de* — спускатися з, *quitar de* — знімати з."
+      },
+      {
+       "id": "g2.2",
+       "es": "La granjera está en la cocina.",
+       "lv": "Фермерка на кухні."
+      },
+      {
+       "id": "g2.3",
+       "es": "¿De dónde sale?",
+       "lv": "Звідки вона виходить?"
+      },
+      {
+       "id": "g2.4",
+       "es": "Sale de la cocina.",
+       "lv": "Вона виходить із кухні."
+      },
+      {
+       "id": "g2.5",
+       "es": "El libro está en el armario.",
+       "lv": "Книжка в шафі."
+      },
+      {
+       "id": "g2.6",
+       "es": "Saco el libro del armario.",
+       "lv": "Я виймаю книжку з шафи."
+      },
+      {
+       "id": "g2.7",
+       "es": "El niño está en el tejado.",
+       "lv": "Хлопчик на даху."
+      },
+      {
+       "id": "g2.8",
+       "es": "Baja del tejado.",
+       "lv": "Він злазить із даху."
+      },
+      {
+       "id": "g2.9",
+       "es": "Quito el libro del armario.",
+       "lv": "Я знімаю книжку з шафи."
+      }
+     ],
+     "id": "g-dedonde"
+    },
+    {
+     "title": "*¿de dónde?* / *¿adónde?* / *¿dónde?*",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "¿De dónde viene? — Viene del campo.",
+       "lv": "Звідки він іде? — З поля."
+      },
+      {
+       "id": "g3.2",
+       "es": "¿Adónde va? — Va al granero.",
+       "lv": "Куди він іде? — До клуні."
+      },
+      {
+       "id": "g3.3",
+       "es": "¿Dónde trabaja? — Trabaja en el granero.",
+       "lv": "Де він працює? — У клуні."
+      }
+     ],
+     "id": "g-trisj"
+    },
+    {
+     "title": "Від якоїсь людини — *de casa de*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Якщо хтось іде від якоїсь людини (з її дому), іспанською кажуть *de casa de*: *Venimos de casa del amigo.* — Ми йдемо від друга."
+      }
+     ],
+     "id": "g-casade"
+    },
+    {
+     "title": "Матеріал",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Матеріал, з якого щось зроблено, називають із *de* (урок 20)."
+      },
+      {
+       "id": "g5.2",
+       "es": "Las puertas son de madera.",
+       "lv": "Двері з дерева."
+      },
+      {
+       "id": "g5.3",
+       "es": "Las ventanas son de vidrio.",
+       "lv": "Вікна зі скла."
+      },
+      {
+       "id": "g5.4",
+       "es": "Las almohadas son de plumas.",
+       "lv": "Подушки з пір’я."
+      },
+      {
+       "id": "g5.5",
+       "es": "Con la lana se hace ropa.",
+       "lv": "З вовни роблять одяг."
+      }
+     ],
+     "id": "g-mat"
+    },
+    {
+     "title": "*volver* і *volver a*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*volver* означає «повертатися, іти назад». *volver a* + неозначена форма дієслова означає «знову робити» (урок 17)."
+      },
+      {
+       "id": "g6.2",
+       "es": "Vuelve a la cocina.",
+       "lv": "Вона повертається на кухню."
+      },
+      {
+       "id": "g6.3",
+       "es": "Vuelve a trabajar.",
+       "lv": "Вона знову працює."
+      }
+     ],
+     "id": "g-volver"
+    },
+    {
+     "title": "*salir* — виходити",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "*salir* у формі «я» — *salgo*, решта форм правильні (як у *vivir*)."
+      },
+      {
+       "id": "g7.1",
+       "es": "yo salgo",
+       "lv": "я виходжу"
+      },
+      {
+       "id": "g7.2",
+       "es": "tú sales",
+       "lv": "ти виходиш"
+      },
+      {
+       "id": "g7.3",
+       "es": "él / ella sale",
+       "lv": "він / вона виходить"
+      },
+      {
+       "id": "g7.4",
+       "es": "nosotros salimos",
+       "lv": "ми виходимо"
+      },
+      {
+       "id": "g7.5",
+       "es": "vosotros salís",
+       "lv": "ви виходите"
+      },
+      {
+       "id": "g7.6",
+       "es": "ellos / ellas salen",
+       "lv": "вони виходять"
+      }
+     ],
+     "id": "g-salir"
+    },
+    {
+     "title": "*el hacha*, *un hacha*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "*hacha* — слово жіночого роду, але, як і *el agua*, в однині кажуть *el hacha*, *un hacha*. У множині — *las hachas*."
+      }
+     ],
+     "id": "g-hacha"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Вимова",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Літеру h не вимовляють, але ch звучить як ч: *hacha* (Ача)."
+      },
+      {
+       "id": "i.2",
+       "lv": "ñ звучить як м’яке н: *leñador* (леняДОР)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Літери ll вимовляють як й: *llegar* (єҐАР), *llamar* (яМАР)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Літери rr вимовляють розкотисто, з кількома ударами язика: *serrar* (сеРРАР), *correr* (коРРЕР)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Літеру j вимовляють як х: *bajar* (баХАР)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Вправа",
+   "intro": "Відповідай за текстом для читання.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "¿De dónde viene el padre? → El padre viene del campo.",
+       "lv": "запитання → відповідь"
+      },
+      {
+       "id": "u.2",
+       "es": "¿Adónde quiere ir? → Quiere ir al granero.",
+       "lv": "запитання → відповідь"
+      },
+      {
+       "id": "u.3",
+       "es": "¿Dónde habla con los leñadores? → Habla con los leñadores en el granero.",
+       "lv": "запитання → відповідь"
+      },
+      {
+       "id": "u.4",
+       "es": "¿De dónde baja el hombre? → El hombre baja de la montaña.",
+       "lv": "запитання → відповідь"
+      },
+      {
+       "id": "u.5",
+       "es": "¿Adónde llega? → Llega al patio.",
+       "lv": "запитання → відповідь"
+      },
+      {
+       "id": "u.6",
+       "es": "¿Dónde encuentra al padre? → Encuentra al padre en el patio.",
+       "lv": "запитання → відповідь"
+      },
+      {
+       "id": "u.7",
+       "es": "¿De dónde sale la madre? → La madre sale de casa.",
+       "lv": "запитання → відповідь"
+      },
+      {
+       "id": "u.8",
+       "es": "¿Adónde va? → Va al patio.",
+       "lv": "запитання → відповідь"
+      },
+      {
+       "id": "u.9",
+       "es": "¿Dónde ve al hombre? → Ve al hombre en el patio.",
+       "lv": "запитання → відповідь"
+      },
+      {
+       "id": "u.10",
+       "es": "¿De dónde sale la granjera? → La granjera sale de la cocina.",
+       "lv": "запитання → відповідь"
+      },
+      {
+       "id": "u.11",
+       "es": "¿Adónde corre? → Corre al sótano.",
+       "lv": "запитання → відповідь"
+      },
+      {
+       "id": "u.12",
+       "es": "¿Dónde hay un cubo con leche? → Hay un cubo con leche en el sótano.",
+       "lv": "запитання → відповідь"
+      },
+      {
+       "id": "u.13",
+       "es": "¿De dónde sube? → Sube del sótano.",
+       "lv": "запитання → відповідь"
+      },
+      {
+       "id": "u.14",
+       "es": "¿Adónde vuelve? → Vuelve a la cocina.",
+       "lv": "запитання → відповідь"
+      },
+      {
+       "id": "u.15",
+       "es": "¿Dónde trabaja con aplicación? → Trabaja con aplicación en la cocina.",
+       "lv": "запитання → відповідь"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Переклади",
+   "intro": "Скажи іспанською. Відповідь видно потім на картці.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Усі зошити в рюкзаку.",
+       "es": "Todos los cuadernos están en la mochila."
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Я виймаю зошити з рюкзака.",
+       "es": "Saco los cuadernos de la mochila."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Я виймаю годинник із кишені.",
+       "es": "Saco el reloj del bolsillo."
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Відро з молоком стоїть у підвалі.",
+       "es": "Hay un cubo con leche en el sótano.",
+       "also": [
+        "El cubo con leche está en el sótano."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Я виношу відро з підвалу.",
+       "es": "Saco el cubo del sótano.",
+       "also": [
+        "Subo el cubo del sótano."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Я знімаю шапку з голови.",
+       "es": "Me quito el gorro de la cabeza.",
+       "also": [
+        "Me quito el gorro."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Картина висить на стіні.",
+       "es": "El cuadro está en la pared.",
+       "also": [
+        "El cuadro cuelga de la pared."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Батько знімає картину зі стіни.",
+       "es": "El padre quita el cuadro de la pared."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Ноти лежать на піаніно.",
+       "es": "Las partituras están sobre el piano.",
+       "also": [
+        "Las partituras están en el piano."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Я знімаю ноти з піаніно.",
+       "es": "Quito las partituras del piano."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Ми йдемо від друга.",
+       "es": "Venimos de casa del amigo."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Ми йдемо від подруги.",
+       "es": "Venimos de casa de la amiga."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Ми йдемо від учителя.",
+       "es": "Venimos de casa del profesor."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Усі йдуть від друга, від подруги, від учителя.",
+       "es": "Todos vienen de casa del amigo, de la amiga y del profesor."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

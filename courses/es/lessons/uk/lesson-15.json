@@ -1,0 +1,750 @@
+{
+ "id": "lesson15",
+ "title": "Урок 15",
+ "subtitle": "deber, poder, comer, фрукти",
+ "intro": "П’ятнадцятий урок: deber (слід, обов’язок), poder (мати дозвіл), comer (їсти) та назви фруктів.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Текст / Читання",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo no debo coger el cuchillo porque no puedo pelar la manzana.",
+       "lv": "Мені не слід брати ніж, бо мені не можна чистити яблуко."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú no debes coger el cuchillo porque no puedes pelar la manzana.",
+       "lv": "Тобі не слід брати ніж, бо тобі не можна чистити яблуко."
+      },
+      {
+       "id": "d.3",
+       "es": "Él no debe coger el cuchillo porque no puede pelar la manzana.",
+       "lv": "Йому не слід брати ніж, бо йому не можна чистити яблуко."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella no debe coger el cuchillo porque no puede pelar la manzana.",
+       "lv": "Їй не слід брати ніж, бо їй не можна чистити яблуко."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño no debe coger el cuchillo porque no puede pelar la manzana.",
+       "lv": "Дитині не слід брати ніж, бо їй не можна чистити яблуко."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros no debemos coger el cuchillo porque no podemos pelar la manzana.",
+       "lv": "Нам не слід брати ніж, бо нам не можна чистити яблуко."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros no debéis coger el cuchillo porque no podéis pelar la manzana.",
+       "lv": "Вам не слід брати ніж, бо вам не можна чистити яблуко."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos no deben coger el cuchillo porque no pueden pelar la manzana.",
+       "lv": "Їм не слід брати ніж, бо їм не можна чистити яблуко."
+      },
+      {
+       "id": "d.9",
+       "es": "Federico, ¿ves las manzanas allí?",
+       "lv": "Федеріко, ти бачиш там яблука?"
+      },
+      {
+       "id": "d.10",
+       "es": "¿Puedo coger un cuchillo?",
+       "lv": "Можна мені взяти ніж?"
+      },
+      {
+       "id": "d.11",
+       "es": "Sí, ¡coge un cuchillo!",
+       "lv": "Так, візьми ніж!"
+      },
+      {
+       "id": "d.12",
+       "es": "¿Qué hace el niño?",
+       "lv": "Що робить хлопчик?"
+      },
+      {
+       "id": "d.13",
+       "es": "Coge un cuchillo.",
+       "lv": "Він бере ніж."
+      },
+      {
+       "id": "d.14",
+       "es": "¿Puede Luis pelar una manzana?",
+       "lv": "Луїсові можна почистити яблуко?"
+      },
+      {
+       "id": "d.15",
+       "es": "Sí, puede pelar una manzana.",
+       "lv": "Так, йому можна почистити яблуко."
+      },
+      {
+       "id": "d.16",
+       "es": "¿Pueden Carmen y Roberto también pelar una manzana y partirla por la mitad?",
+       "lv": "Кармен і Роберто теж можна почистити яблуко й розрізати його навпіл?"
+      },
+      {
+       "id": "d.17",
+       "es": "Sí, pueden pelar la manzana y partirla por la mitad.",
+       "lv": "Так, їм можна почистити яблуко й розрізати його навпіл."
+      },
+      {
+       "id": "d.18",
+       "es": "¿Qué les gusta comer a los niños?",
+       "lv": "Що діти люблять їсти?"
+      },
+      {
+       "id": "d.19",
+       "es": "A los niños les gusta comer manzanas, peras, ciruelas y cerezas.",
+       "lv": "Діти люблять їсти яблука, груші, сливи та вишні."
+      },
+      {
+       "id": "d.20",
+       "es": "¡Come la manzana!",
+       "lv": "Їж яблуко!"
+      },
+      {
+       "id": "d.21",
+       "es": "¿Qué hace Lucía?",
+       "lv": "Що робить Лусія?"
+      },
+      {
+       "id": "d.22",
+       "es": "Come la manzana.",
+       "lv": "Вона їсть яблуко."
+      },
+      {
+       "id": "d.23",
+       "es": "Señora García, ¡coma usted también una manzana!",
+       "lv": "Сеньйоро Гарсія, з’їжте й Ви яблуко!"
+      },
+      {
+       "id": "d.24",
+       "es": "Mamá, ¿podemos comer estas peras?",
+       "lv": "Мамо, нам можна їсти ці груші?"
+      },
+      {
+       "id": "d.25",
+       "es": "No, niños, no debéis comer estas peras; no están maduras, están verdes.",
+       "lv": "Ні, діти, ці груші вам не слід їсти; вони не стиглі, вони зелені."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Слова",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "deber",
+       "lv": "бути повинним, мати обов’язок",
+       "ipa": "деБЕР"
+      },
+      {
+       "id": "v.2",
+       "es": "yo debo",
+       "lv": "мені треба, я мушу"
+      },
+      {
+       "id": "v.3",
+       "es": "tú debes",
+       "lv": "тобі треба, ти мусиш"
+      },
+      {
+       "id": "v.4",
+       "es": "él debe",
+       "lv": "йому треба, він мусить"
+      },
+      {
+       "id": "v.5",
+       "es": "ella debe",
+       "lv": "їй треба, вона мусить"
+      },
+      {
+       "id": "v.6",
+       "es": "nosotros debemos",
+       "lv": "нам треба, ми мусимо"
+      },
+      {
+       "id": "v.7",
+       "es": "vosotros debéis",
+       "lv": "вам треба, ви мусите"
+      },
+      {
+       "id": "v.8",
+       "es": "ellos deben",
+       "lv": "вони повинні / їм слід"
+      },
+      {
+       "id": "v.9",
+       "es": "poder",
+       "lv": "мати дозвіл (також: могти)",
+       "ipa": "поДЕР"
+      },
+      {
+       "id": "v.10",
+       "es": "yo puedo",
+       "lv": "мені можна"
+      },
+      {
+       "id": "v.11",
+       "es": "tú puedes",
+       "lv": "тобі можна"
+      },
+      {
+       "id": "v.12",
+       "es": "él puede",
+       "lv": "йому можна"
+      },
+      {
+       "id": "v.13",
+       "es": "ella puede",
+       "lv": "їй можна"
+      },
+      {
+       "id": "v.14",
+       "es": "nosotros podemos",
+       "lv": "нам можна"
+      },
+      {
+       "id": "v.15",
+       "es": "vosotros podéis",
+       "lv": "вам можна"
+      },
+      {
+       "id": "v.16",
+       "es": "ellos pueden",
+       "lv": "їм можна"
+      },
+      {
+       "id": "v.17",
+       "es": "no",
+       "lv": "не",
+       "ipa": "но"
+      },
+      {
+       "id": "v.18",
+       "es": "el cuchillo",
+       "lv": "ніж",
+       "ipa": "ел куЧІйо"
+      },
+      {
+       "id": "v.19",
+       "es": "la manzana",
+       "lv": "яблуко",
+       "ipa": "ла манΘАна"
+      },
+      {
+       "id": "v.20",
+       "es": "las manzanas",
+       "lv": "яблука",
+       "ipa": "лас манΘАнас"
+      },
+      {
+       "id": "v.21",
+       "es": "pelar",
+       "lv": "чистити (від шкірки)",
+       "ipa": "пеЛАР"
+      },
+      {
+       "id": "v.22",
+       "es": "partir por la mitad",
+       "lv": "розрізати навпіл",
+       "ipa": "парТІР пор ла міТАД"
+      },
+      {
+       "id": "v.23",
+       "es": "la pera",
+       "lv": "груша",
+       "ipa": "ла ПЕра"
+      },
+      {
+       "id": "v.24",
+       "es": "las peras",
+       "lv": "груші",
+       "ipa": "лас ПЕрас"
+      },
+      {
+       "id": "v.25",
+       "es": "la ciruela",
+       "lv": "слива",
+       "ipa": "ла θіРУЕла"
+      },
+      {
+       "id": "v.26",
+       "es": "las ciruelas",
+       "lv": "сливи",
+       "ipa": "лас θіРУЕлас"
+      },
+      {
+       "id": "v.27",
+       "es": "la cereza",
+       "lv": "вишня",
+       "ipa": "ла θеРЕθа"
+      },
+      {
+       "id": "v.28",
+       "es": "las cerezas",
+       "lv": "вишні",
+       "ipa": "лас θеРЕθас"
+      },
+      {
+       "id": "v.29",
+       "es": "me gusta comer",
+       "lv": "я люблю їсти",
+       "ipa": "ме ҐУСта коМЕР"
+      },
+      {
+       "id": "v.30",
+       "es": "maduro, madura",
+       "lv": "стиглий, стигла",
+       "ipa": "маДУро, маДУра"
+      },
+      {
+       "id": "v.31",
+       "es": "verde",
+       "lv": "нестиглий (також: зелений)",
+       "ipa": "БЕРде"
+      },
+      {
+       "id": "v.32",
+       "es": "coger",
+       "lv": "брати",
+       "ipa": "коХЕР"
+      },
+      {
+       "id": "v.33",
+       "es": "yo cojo",
+       "lv": "я беру",
+       "ipa": "йо КОхо"
+      },
+      {
+       "id": "v.34",
+       "es": "tú coges",
+       "lv": "ти береш",
+       "ipa": "ту КОхес"
+      },
+      {
+       "id": "v.35",
+       "es": "él coge",
+       "lv": "він бере",
+       "ipa": "ел КОхе"
+      },
+      {
+       "id": "v.36",
+       "es": "comer",
+       "lv": "їсти",
+       "ipa": "коМЕР"
+      },
+      {
+       "id": "v.37",
+       "es": "yo como",
+       "lv": "я їм"
+      },
+      {
+       "id": "v.38",
+       "es": "tú comes",
+       "lv": "ти їси"
+      },
+      {
+       "id": "v.39",
+       "es": "él come",
+       "lv": "він їсть"
+      },
+      {
+       "id": "v.40",
+       "es": "nosotros comemos",
+       "lv": "ми їмо"
+      },
+      {
+       "id": "v.41",
+       "es": "vosotros coméis",
+       "lv": "ви їсте"
+      },
+      {
+       "id": "v.42",
+       "es": "ellos comen",
+       "lv": "вони їдять"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Граматика",
+   "groups": [
+    {
+     "title": "*deber* — бути повинним (обов’язок)",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "*deber* + неозначена форма дієслова означає «слід», «повинен» у значенні обов’язку: це треба зробити, бо так годиться або бо так велить хтось інший."
+      }
+     ],
+     "id": "g-deber"
+    },
+    {
+     "title": "Порівняння",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "tener que",
+       "lv": "мусити через необхідність"
+      },
+      {
+       "id": "g2.2",
+       "es": "deber",
+       "lv": "бути повинним через обов’язок"
+      },
+      {
+       "id": "g2.3",
+       "es": "Tengo que estudiar.",
+       "lv": "Мені треба вчитися, бо це необхідно."
+      },
+      {
+       "id": "g2.4",
+       "es": "Debo estudiar.",
+       "lv": "Я повинен учитися, бо це мій обов’язок."
+      }
+     ],
+     "id": "g-salid"
+    },
+    {
+     "title": "Форми дієслова *deber*",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "*deber* — правильне дієслово із закінченням -er, як і *comer*."
+      },
+      {
+       "id": "g3.1",
+       "es": "yo debo",
+       "lv": "я повинен / мені слід"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú debes",
+       "lv": "ти повинен / тобі слід"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella debe",
+       "lv": "він повинен, вона повинна / йому, їй слід"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros debemos",
+       "lv": "ми повинні / нам слід"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros debéis",
+       "lv": "ви повинні / вам слід"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas deben",
+       "lv": "вони повинні / їм слід"
+      }
+     ],
+     "id": "g-deberf"
+    },
+    {
+     "title": "*poder* — мати дозвіл",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "*poder* ти вже знаєш з уроку 10 у значенні «могти». Те саме іспанське слово означає також «мати дозвіл»: *¿Puedo comer?* — Мені можна їсти? У наголошеному складі замість o стоїть ue, але у формах *nosotros* і *vosotros* залишається o."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo puedo",
+       "lv": "мені можна"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú puedes",
+       "lv": "тобі можна"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella puede",
+       "lv": "йому / їй можна"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros podemos",
+       "lv": "нам можна"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros podéis",
+       "lv": "вам можна"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas pueden",
+       "lv": "їм можна"
+      }
+     ],
+     "id": "g-poder"
+    },
+    {
+     "title": "*comer* — їсти",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "*comer* відмінюють так."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo como",
+       "lv": "я їм"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú comes",
+       "lv": "ти їси"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella come",
+       "lv": "він / вона їсть"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros comemos",
+       "lv": "ми їмо"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros coméis",
+       "lv": "ви їсте"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas comen",
+       "lv": "вони їдять"
+      }
+     ],
+     "id": "g-comer"
+    },
+    {
+     "title": "Любити щось робити",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Коли хтось любить щось робити, іспанською кажуть *me gusta* + неозначена форма дієслова (як в уроці 14)."
+      },
+      {
+       "id": "g6.2",
+       "es": "Me gusta comer cerezas.",
+       "lv": "Я люблю їсти вишні."
+      },
+      {
+       "id": "g6.3",
+       "es": "A los niños les gusta comer peras.",
+       "lv": "Діти люблять їсти груші."
+      }
+     ],
+     "id": "g-gusta"
+    },
+    {
+     "title": "*partir por la mitad*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "«Розрізати навпіл» іспанською — *partir por la mitad*. Якщо яблуко не називають ще раз, до неозначеної форми додають *la* (його): *partirla* — розрізати його."
+      },
+      {
+       "id": "g7.2",
+       "es": "Parto la manzana por la mitad.",
+       "lv": "Я розрізаю яблуко навпіл."
+      },
+      {
+       "id": "g7.3",
+       "es": "Puedo partirla por la mitad.",
+       "lv": "Мені можна розрізати його навпіл."
+      }
+     ],
+     "id": "g-partir"
+    },
+    {
+     "title": "Стиглий — *estar maduro*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Стиглий чи нестиглий — це стан, який змінюється, тому вживають *estar* (як в уроці 10)."
+      },
+      {
+       "id": "g8.2",
+       "es": "La pera está madura.",
+       "lv": "Груша стигла."
+      },
+      {
+       "id": "g8.3",
+       "es": "Las peras están verdes.",
+       "lv": "Груші нестиглі."
+      }
+     ],
+     "id": "g-maduro"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Вимова",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Літери ch звучать як українське ч: *cuchillo* (куЧІйо)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Літери ll вимовляють як й: *cuchillo* (куЧІйо)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Літеру c перед e та i, а також літеру z в Іспанії вимовляють як θ: *cereza* (θеРЕθа), *ciruela* (θіРУЕла), *manzana* (манΘАна)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Літеру v вимовляють як б: *verde* (БЕРде)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Літера g перед e та i звучить як х: *coges* (КОхес)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Переклади",
+   "intro": "Скажи іспанською. Відповідь видно потім на картці.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Хто здоровий, кому можна працювати?",
+       "es": "¿Quién está sano, quién puede trabajar?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Педро здоровий, йому можна працювати.",
+       "es": "Pedro está sano, puede trabajar."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Дідусеві можна працювати?",
+       "es": "¿Puede trabajar el abuelo?",
+       "also": [
+        "¿El abuelo puede trabajar?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Ні, дідусеві не можна працювати, бо він хворий.",
+       "es": "No, el abuelo no puede trabajar porque está enfermo."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Мамо, мені можна їсти сливи?",
+       "es": "Mamá, ¿puedo comer las ciruelas?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Ні, сливи тобі не слід їсти, вони нестиглі.",
+       "es": "No, no debes comer las ciruelas, están verdes."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Ти їси яблуко чи грушу?",
+       "es": "¿Comes una manzana o una pera?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Я їм грушу.",
+       "es": "Como una pera."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Як смакує груша?",
+       "es": "¿Qué tal está la pera?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Груша смакує дуже добре.",
+       "es": "La pera está muy buena."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Кому треба вчитися?",
+       "es": "¿Quién tiene que estudiar?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Учневі треба вчитися.",
+       "es": "El alumno tiene que estudiar."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Він хоче просуватися вперед?",
+       "es": "¿Quiere avanzar?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Так, він хоче просуватися вперед.",
+       "es": "Sí, quiere avanzar."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Дитині можна брати ніж?",
+       "es": "¿Puede coger el cuchillo el niño?",
+       "also": [
+        "¿El niño puede coger el cuchillo?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Дитині не слід брати ніж, бо ніж гострий.",
+       "es": "El niño no debe coger el cuchillo porque el cuchillo está afilado."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
