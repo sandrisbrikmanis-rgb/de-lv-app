@@ -1,0 +1,545 @@
+{
+ "id": "lesson3",
+ "title": "Lektion 3",
+ "subtitle": "Dialoger, ord, udtale, grammatik og oversættelse",
+ "intro": "Tredje lektion: dialoger, ord, udtale, grammatik og oversættelse.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialoger / sætninger",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Quién hace cuentas y dibuja? Nosotros hacemos cuentas y dibujamos.",
+       "lv": "Hvem regner og tegner? Vi regner og tegner."
+      },
+      {
+       "id": "d.2",
+       "es": "¿Quién viene? Pablo y Ana vienen.",
+       "lv": "Hvem kommer? Pablo og Ana kommer."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Qué hay aquí? Aquí hay una mesa.",
+       "lv": "Hvad står der her? Her står et bord."
+      },
+      {
+       "id": "d.4",
+       "es": "¿Qué hay allí? Allí hay un banco.",
+       "lv": "Hvad står der dér? Dér står en bænk."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Qué hay aquí? Aquí hay un libro.",
+       "lv": "Hvad ligger der her? Her ligger en bog."
+      },
+      {
+       "id": "d.6",
+       "es": "¿Qué hay allí? Allí hay un cuaderno.",
+       "lv": "Hvad ligger der dér? Dér ligger et hæfte."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Qué cuelga aquí? Aquí cuelga un cuadro.",
+       "lv": "Hvad hænger der her? Her hænger et billede."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Qué cuelga allí? Allí cuelga una pizarra.",
+       "lv": "Hvad hænger der dér? Dér hænger en tavle."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Cómo es el libro? El libro es grueso.",
+       "lv": "Hvordan er bogen? Bogen er tyk."
+      },
+      {
+       "id": "d.10",
+       "es": "¿Cómo es el cuaderno? El cuaderno es fino.",
+       "lv": "Hvordan er hæftet? Hæftet er tyndt."
+      },
+      {
+       "id": "d.11",
+       "es": "¿Cómo es el banco? El banco es bajo.",
+       "lv": "Hvordan er bænken? Bænken er lav."
+      },
+      {
+       "id": "d.12",
+       "es": "¿Cómo es la mesa? La mesa es alta.",
+       "lv": "Hvordan er bordet? Bordet er højt."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Ord",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "quién",
+       "lv": "hvem (om personer)",
+       "ipa": "kien"
+      },
+      {
+       "id": "v.2",
+       "es": "qué",
+       "lv": "hvad (om ting)",
+       "ipa": "ke"
+      },
+      {
+       "id": "v.3",
+       "es": "aquí",
+       "lv": "her",
+       "ipa": "aKI"
+      },
+      {
+       "id": "v.4",
+       "es": "allí",
+       "lv": "der",
+       "ipa": "aJI"
+      },
+      {
+       "id": "v.5",
+       "es": "la mesa",
+       "lv": "bord",
+       "ipa": "la MEsa"
+      },
+      {
+       "id": "v.6",
+       "es": "una mesa",
+       "lv": "bord",
+       "ipa": "Una MEsa"
+      },
+      {
+       "id": "v.7",
+       "es": "el banco",
+       "lv": "bænk",
+       "ipa": "el BANko"
+      },
+      {
+       "id": "v.8",
+       "es": "un banco",
+       "lv": "bænk",
+       "ipa": "un BANko"
+      },
+      {
+       "id": "v.9",
+       "es": "hay",
+       "lv": "der er",
+       "ipa": "ai"
+      },
+      {
+       "id": "v.10",
+       "es": "¿hay un libro aquí?",
+       "lv": "er der en bog her?",
+       "ipa": "ai un LIbro aKI"
+      },
+      {
+       "id": "v.11",
+       "es": "el libro",
+       "lv": "bog",
+       "ipa": "el LIbro"
+      },
+      {
+       "id": "v.12",
+       "es": "un libro",
+       "lv": "bog",
+       "ipa": "un LIbro"
+      },
+      {
+       "id": "v.13",
+       "es": "colgar",
+       "lv": "hænge",
+       "ipa": "kolGAR"
+      },
+      {
+       "id": "v.14",
+       "es": "cuelga",
+       "lv": "hænger",
+       "ipa": "KUELga"
+      },
+      {
+       "id": "v.15",
+       "es": "el cuadro",
+       "lv": "billede",
+       "ipa": "el KUAdro"
+      },
+      {
+       "id": "v.16",
+       "es": "un cuadro",
+       "lv": "billede",
+       "ipa": "un KUAdro"
+      },
+      {
+       "id": "v.17",
+       "es": "la pizarra",
+       "lv": "tavle",
+       "ipa": "la piTHArra"
+      },
+      {
+       "id": "v.18",
+       "es": "una pizarra",
+       "lv": "tavle",
+       "ipa": "Una piTHArra"
+      },
+      {
+       "id": "v.19",
+       "es": "¿cómo es?",
+       "lv": "hvordan er den / det?",
+       "ipa": "KOmo es"
+      },
+      {
+       "id": "v.20",
+       "es": "es",
+       "lv": "ir",
+       "ipa": "es"
+      },
+      {
+       "id": "v.21",
+       "es": "grueso",
+       "lv": "tyk",
+       "ipa": "GRUEso"
+      },
+      {
+       "id": "v.22",
+       "es": "el cuaderno",
+       "lv": "hæfte",
+       "ipa": "el kuaDERno"
+      },
+      {
+       "id": "v.23",
+       "es": "un cuaderno",
+       "lv": "hæfte",
+       "ipa": "un kuaDERno"
+      },
+      {
+       "id": "v.24",
+       "es": "fino",
+       "lv": "tynd",
+       "ipa": "FIno"
+      },
+      {
+       "id": "v.25",
+       "es": "bajo",
+       "lv": "lav",
+       "ipa": "BAho"
+      },
+      {
+       "id": "v.26",
+       "es": "alto",
+       "lv": "høj",
+       "ipa": "ALto"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Udtale",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Bogstavet h er stumt, og ay lyder som ai, omtrent som i »haj«: *hay* (ai)."
+      },
+      {
+       "id": "i.2",
+       "lv": "ue og ua udtales hurtigt, i én stavelse: *grueso* (GRUEso), *cuelga* (KUELga), *cuadro* (KUAdro)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Bogstaverne rr udtales med flere slag af tungespidsen. I Spanien udtales z som th i det engelske ord »think«: *pizarra* (piTHArra)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Bogstavet j udtales som et kraftigt dansk h: *bajo* (BAho)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatik",
+   "groups": [
+    {
+     "title": "1. Grundled",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Grundleddet svarer på spørgsmålet *¿quién?* eller *¿qué?*. Med *quién* spørger man om personer, med *qué* om ting."
+      },
+      {
+       "id": "g1.2",
+       "es": "¿Quién canta? — Ella canta.",
+       "lv": "Hvem synger? — Hun synger."
+      },
+      {
+       "id": "g1.3",
+       "es": "¿Qué hay aquí? — Aquí hay un libro.",
+       "lv": "Hvad ligger der her? — Her ligger en bog."
+      }
+     ]
+    },
+    {
+     "title": "2. Kendeord",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "På spansk har navneord to køn: hankøn og hunkøn. Foran navneordet står der som regel et kendeord. På dansk sætter man det bestemte kendeord bag på ordet, og kønnene er nogle andre, nemlig fælleskøn og intetkøn: *la mesa* — bordet, *el banco* — bænken."
+      },
+      {
+       "id": "g2.2",
+       "es": "el libro — los libros",
+       "lv": "bestemt kendeord, hankøn"
+      },
+      {
+       "id": "g2.3",
+       "es": "la mesa — las mesas",
+       "lv": "bestemt kendeord, hunkøn"
+      },
+      {
+       "id": "g2.4",
+       "es": "un libro — unos libros",
+       "lv": "ubestemt kendeord, hankøn: en bog — nogle bøger"
+      },
+      {
+       "id": "g2.5",
+       "es": "una mesa — unas mesas",
+       "lv": "ubestemt kendeord, hunkøn: et bord — nogle borde"
+      },
+      {
+       "id": "g2.6",
+       "lv": "Mere om kendeord finder du på grammatiksiden »Kendeord«."
+      }
+     ]
+    },
+    {
+     "title": "3. Egennavne",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Foran egennavne bruger man ikke kendeord."
+      },
+      {
+       "id": "g3.2",
+       "es": "Luis juega, pero María canta.",
+       "lv": "Luis leger, men María synger."
+      }
+     ]
+    },
+    {
+     "title": "4. Verbets plads",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "I en fortællende sætning kommer grundleddet som regel først og derefter verbet. Hvis sætningen begynder med *aquí* eller *allí*, følger verbet ofte lige efter."
+      },
+      {
+       "id": "g4.2",
+       "es": "Aquí cuelga un cuadro.",
+       "lv": "Her hænger et billede."
+      },
+      {
+       "id": "g4.3",
+       "es": "El cuadro cuelga aquí.",
+       "lv": "Billedet hænger her."
+      }
+     ]
+    },
+    {
+     "title": "5. stå / ligge / hænge",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "På dansk siger man, ligesom på tysk, om en ting står, ligger eller hænger. På spansk siger man som regel bare *hay* — der er."
+      },
+      {
+       "id": "g5.2",
+       "es": "Aquí hay una mesa.",
+       "lv": "Her står et bord."
+      },
+      {
+       "id": "g5.3",
+       "es": "Aquí hay un libro.",
+       "lv": "Her ligger en bog."
+      },
+      {
+       "id": "g5.4",
+       "lv": "Hvis en ting hænger, kan man sige *cuelga*."
+      },
+      {
+       "id": "g5.5",
+       "es": "Allí cuelga una pizarra.",
+       "lv": "Dér hænger en tavle."
+      },
+      {
+       "id": "g5.6",
+       "lv": "Efter *hay* bruger man som regel *un* eller *una*, ikke *el* eller *la*. Formen *hay* er den samme i flertal: *hay dos libros*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Oversæt",
+   "intro": "Sig det på spansk. Bagefter kan du se svaret på kortet.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Regner du?",
+       "es": "¿Haces cuentas?",
+       "also": [
+        "¿Tú haces cuentas?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Nej, jeg regner ikke, jeg tegner.",
+       "es": "No, no hago cuentas, dibujo."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Hvad står der dér?",
+       "es": "¿Qué hay allí?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Dér står et bord.",
+       "es": "Allí hay una mesa."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Hvad ligger der her?",
+       "es": "¿Qué hay aquí?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Her ligger en bog.",
+       "es": "Aquí hay un libro."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Er bogen tynd?",
+       "es": "¿Es fino el libro?",
+       "also": [
+        "¿El libro es fino?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Nej, bogen er tyk.",
+       "es": "No, el libro es grueso."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Hvad er tyndt?",
+       "es": "¿Qué es fino?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Hæftet er tyndt.",
+       "es": "El cuaderno es fino."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Hvordan er bænken?",
+       "es": "¿Cómo es el banco?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Bænken er lav.",
+       "es": "El banco es bajo."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Hvordan er bordet?",
+       "es": "¿Cómo es la mesa?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Bordet er højt.",
+       "es": "La mesa es alta."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Ligger der et hæfte dér?",
+       "es": "¿Hay un cuaderno allí?",
+       "also": [
+        "¿Allí hay un cuaderno?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Ja, dér ligger et hæfte.",
+       "es": "Sí, allí hay un cuaderno."
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Kommer Pablo?",
+       "es": "¿Viene Pablo?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Nej, Pablo kommer ikke, han står.",
+       "es": "No, Pablo no viene, está de pie."
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Hvad hænger der her?",
+       "es": "¿Qué cuelga aquí?"
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Her hænger et billede.",
+       "es": "Aquí cuelga un cuadro."
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Hvad hænger der dér?",
+       "es": "¿Qué cuelga allí?"
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Dér hænger en tavle.",
+       "es": "Allí cuelga una pizarra."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

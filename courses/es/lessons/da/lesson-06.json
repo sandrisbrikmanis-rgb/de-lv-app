@@ -1,0 +1,827 @@
+{
+ "id": "lesson6",
+ "title": "Lektion 6",
+ "subtitle": "Tal, flertal og navneordenes flertalsformer",
+ "intro": "Sjette lektion: tal, flertal, diftonger og navneordenes flertalsformer.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialoger / sætninger",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Aquí hay un lápiz.",
+       "lv": "Her ligger en blyant."
+      },
+      {
+       "id": "d.2",
+       "es": "Allí hay algunos cuchillos.",
+       "lv": "Dér ligger nogle knive."
+      },
+      {
+       "id": "d.3",
+       "es": "Eduardo coge un cuchillo, dos cuchillos, tres cuchillos.",
+       "lv": "Eduardo tager én kniv, to knive, tre knive."
+      },
+      {
+       "id": "d.4",
+       "es": "Deja otra vez los cuchillos.",
+       "lv": "Han lægger knivene fra sig igen."
+      },
+      {
+       "id": "d.5",
+       "es": "Todos los cuchillos están afilados.",
+       "lv": "Alle knivene er skarpe."
+      },
+      {
+       "id": "d.6",
+       "es": "Después coge otra vez un cuchillo.",
+       "lv": "Så tager han en kniv igen."
+      },
+      {
+       "id": "d.7",
+       "es": "Abre la navaja.",
+       "lv": "Han åbner lommekniven."
+      },
+      {
+       "id": "d.8",
+       "es": "Coge el lápiz.",
+       "lv": "Han tager blyanten."
+      },
+      {
+       "id": "d.9",
+       "es": "Le saca punta al lápiz.",
+       "lv": "Han spidser blyanten."
+      },
+      {
+       "id": "d.10",
+       "es": "Deja la navaja.",
+       "lv": "Han lægger lommekniven fra sig."
+      },
+      {
+       "id": "d.11",
+       "es": "Se sienta y dibuja.",
+       "lv": "Han sætter sig og tegner."
+      },
+      {
+       "id": "d.12",
+       "es": "¿Qué dibuja? Dibuja una llave.",
+       "lv": "Hvad tegner han? Han tegner en nøgle."
+      },
+      {
+       "id": "d.13",
+       "es": "Teresa dibuja una ventana y una pizarra.",
+       "lv": "Teresa tegner et vindue og en tavle."
+      },
+      {
+       "id": "d.14",
+       "es": "Ana dibuja un jardín.",
+       "lv": "Ana tegner en have."
+      },
+      {
+       "id": "d.15",
+       "es": "Aquí hay cuatro cucharas.",
+       "lv": "Her er der fire skeer."
+      },
+      {
+       "id": "d.16",
+       "es": "Allí hay cinco agujas.",
+       "lv": "Dér er der fem nåle."
+      },
+      {
+       "id": "d.17",
+       "es": "Teresa viene y cuenta las cucharas: es una cuchara; son dos, tres, cuatro cucharas.",
+       "lv": "Teresa kommer og tæller skeerne: Det er én ske; det er to, tre, fire skeer."
+      },
+      {
+       "id": "d.18",
+       "es": "Ana cuenta las agujas: es una aguja; son dos, tres, cuatro, cinco agujas.",
+       "lv": "Ana tæller nålene: Det er én nål; det er to, tre, fire, fem nåle."
+      },
+      {
+       "id": "d.19",
+       "es": "¿Cuántas agujas hay aquí? Aquí hay una aguja. Allí hay dos, tres, cuatro agujas.",
+       "lv": "Hvor mange nåle er der her? Her er der én nål. Dér er der to, tre, fire nåle."
+      },
+      {
+       "id": "d.20",
+       "es": "Aquí hay cinco llaves. Allí hay seis cucharas.",
+       "lv": "Her er der fem nøgler. Dér er der seks skeer."
+      },
+      {
+       "id": "d.21",
+       "es": "¿Qué es esto? Es un martillo. Son cinco martillos.",
+       "lv": "Hvad er det? Det er en hammer. Det er fem hamre."
+      },
+      {
+       "id": "d.22",
+       "es": "Es una tapa. Son seis tapas.",
+       "lv": "Det er et låg. Det er seks låg."
+      },
+      {
+       "id": "d.23",
+       "es": "Es un cubo. Son siete cubos.",
+       "lv": "Det er en spand. Det er syv spande."
+      },
+      {
+       "id": "d.24",
+       "es": "Es un plato. Son ocho platos.",
+       "lv": "Det er en tallerken. Det er otte tallerkener."
+      },
+      {
+       "id": "d.25",
+       "es": "Es un coche. Son nueve coches.",
+       "lv": "Det er en bil. Det er ni biler."
+      },
+      {
+       "id": "d.26",
+       "es": "Es un trineo. Son diez trineos.",
+       "lv": "Det er en slæde. Det er ti slæder."
+      },
+      {
+       "id": "d.27",
+       "es": "¿Cómo son las cosas?",
+       "lv": "Hvordan er tingene?"
+      },
+      {
+       "id": "d.28",
+       "es": "El martillo es pequeño. Los martillos son pequeños.",
+       "lv": "Hammeren er lille. Hamrene er små."
+      },
+      {
+       "id": "d.29",
+       "es": "La tapa es grande. Las tapas son grandes.",
+       "lv": "Låget er stort. Lågene er store."
+      },
+      {
+       "id": "d.30",
+       "es": "El cubo está lleno. Los cubos están llenos.",
+       "lv": "Spanden er fuld. Spandene er fulde."
+      },
+      {
+       "id": "d.31",
+       "es": "El plato está vacío. Los platos están vacíos.",
+       "lv": "Tallerkenen er tom. Tallerkenerne er tomme."
+      },
+      {
+       "id": "d.32",
+       "es": "El coche es pesado. Los coches son pesados.",
+       "lv": "Bilen er tung. Bilerne er tunge."
+      },
+      {
+       "id": "d.33",
+       "es": "El trineo es ligero. Los trineos son ligeros.",
+       "lv": "Slæden er let. Slæderne er lette."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Ord",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "hay",
+       "lv": "der er",
+       "ipa": "ai"
+      },
+      {
+       "id": "v.3",
+       "es": "algunos, algunas",
+       "lv": "nogle",
+       "ipa": "alGUnos, alGUnas"
+      },
+      {
+       "id": "v.4",
+       "es": "dejar",
+       "lv": "lægge fra sig",
+       "ipa": "deHAR"
+      },
+      {
+       "id": "v.5",
+       "es": "otra vez",
+       "lv": "igen",
+       "ipa": "Otra beth"
+      },
+      {
+       "id": "v.6",
+       "es": "abrir",
+       "lv": "åbne",
+       "ipa": "aBRIR"
+      },
+      {
+       "id": "v.7",
+       "es": "la navaja",
+       "lv": "lommekniv",
+       "ipa": "la naBAha"
+      },
+      {
+       "id": "v.8",
+       "es": "sacar punta",
+       "lv": "spidse",
+       "ipa": "saKAR PUNta"
+      },
+      {
+       "id": "v.9",
+       "es": "le saca punta",
+       "lv": "han spidser",
+       "ipa": "le SAka PUNta"
+      },
+      {
+       "id": "v.10",
+       "es": "sentarse",
+       "lv": "sætte sig",
+       "ipa": "senTARse"
+      },
+      {
+       "id": "v.11",
+       "es": "se sienta",
+       "lv": "sætter sig",
+       "ipa": "se SIENta"
+      },
+      {
+       "id": "v.12",
+       "es": "la llave",
+       "lv": "nøgle",
+       "ipa": "la JAbe"
+      },
+      {
+       "id": "v.13",
+       "es": "la ventana",
+       "lv": "vindue",
+       "ipa": "la benTAna"
+      },
+      {
+       "id": "v.14",
+       "es": "la pizarra",
+       "lv": "tavle",
+       "ipa": "la piTHArra"
+      },
+      {
+       "id": "v.15",
+       "es": "el jardín",
+       "lv": "have",
+       "ipa": "el harDIN"
+      },
+      {
+       "id": "v.16",
+       "es": "la cuchara",
+       "lv": "ske",
+       "ipa": "la kuTJAra"
+      },
+      {
+       "id": "v.17",
+       "es": "contar",
+       "lv": "tælle",
+       "ipa": "konTAR"
+      },
+      {
+       "id": "v.18",
+       "es": "la aguja",
+       "lv": "nål",
+       "ipa": "la aGUha"
+      },
+      {
+       "id": "v.19",
+       "es": "¿qué es esto?",
+       "lv": "hvad er det?",
+       "ipa": "ke es ESto"
+      },
+      {
+       "id": "v.20",
+       "es": "el martillo",
+       "lv": "hammer",
+       "ipa": "el marTIjo"
+      },
+      {
+       "id": "v.21",
+       "es": "los martillos",
+       "lv": "hamre",
+       "ipa": "los marTIjos"
+      },
+      {
+       "id": "v.22",
+       "es": "la tapa",
+       "lv": "låg",
+       "ipa": "la TApa"
+      },
+      {
+       "id": "v.23",
+       "es": "el plato",
+       "lv": "tallerken",
+       "ipa": "el PLAto"
+      },
+      {
+       "id": "v.24",
+       "es": "el coche",
+       "lv": "bil",
+       "ipa": "el KOtje"
+      },
+      {
+       "id": "v.25",
+       "es": "el trineo",
+       "lv": "slæde",
+       "ipa": "el triNEo"
+      },
+      {
+       "id": "v.26",
+       "es": "la cosa",
+       "lv": "ting",
+       "ipa": "la KOsa"
+      },
+      {
+       "id": "v.27",
+       "es": "las cosas",
+       "lv": "ting (flertal)",
+       "ipa": "las KOsas"
+      },
+      {
+       "id": "v.28",
+       "es": "¿cómo son las cosas?",
+       "lv": "hvordan er tingene?",
+       "ipa": "KOmo son las KOsas"
+      },
+      {
+       "id": "v.29",
+       "es": "lleno",
+       "lv": "fuld",
+       "ipa": "JEno"
+      },
+      {
+       "id": "v.30",
+       "es": "vacío",
+       "lv": "tom",
+       "ipa": "baTHIo"
+      },
+      {
+       "id": "v.31",
+       "es": "pesado",
+       "lv": "tung",
+       "ipa": "peSAdo"
+      },
+      {
+       "id": "v.32",
+       "es": "ligero",
+       "lv": "let",
+       "ipa": "liHEro"
+      },
+      {
+       "id": "v.33",
+       "es": "el cubo",
+       "lv": "spand",
+       "ipa": "el KUbo"
+      },
+      {
+       "id": "v.34",
+       "es": "¿cuántos?, ¿cuántas?",
+       "lv": "hvor mange?",
+       "ipa": "KUANtos, KUANtas"
+      },
+      {
+       "id": "v.35",
+       "es": "¿cuántas agujas?",
+       "lv": "hvor mange nåle?",
+       "ipa": "KUANtas aGUhas"
+      },
+      {
+       "id": "v.36",
+       "es": "aquí, allí",
+       "lv": "her, der",
+       "ipa": "aKI, aJI"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Udtale",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Diftongerne ie, ue og ua udtales i én stavelse: *siete* (SIEte), *nueve* (NUEbe), *cuatro* (KUAtro)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Diftongen ei udtales som et klart e + i i én stavelse, ikke som i det danske »nej«. I parentes skriver vi den æi: *seis* (sæis)."
+      },
+      {
+       "id": "i.3",
+       "lv": "I Spanien udtales c foran e og i samt z som th: *cinco* (THINko), *diez* (djeth), *lápiz* (LApith)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Bogstavet j udtales som et kraftigt dansk h: *jardín* (harDIN), *aguja* (aGUha)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatik",
+   "groups": [
+    {
+     "title": "Tallene 1–10",
+     "items": [
+      {
+       "id": "g1.1",
+       "es": "uno",
+       "lv": "",
+       "ipa": "Uno"
+      },
+      {
+       "id": "g1.2",
+       "es": "dos",
+       "lv": "",
+       "ipa": "dos"
+      },
+      {
+       "id": "g1.3",
+       "es": "tres",
+       "lv": "",
+       "ipa": "tres"
+      },
+      {
+       "id": "g1.4",
+       "es": "cuatro",
+       "lv": "",
+       "ipa": "KUAtro"
+      },
+      {
+       "id": "g1.5",
+       "es": "cinco",
+       "lv": "",
+       "ipa": "THINko"
+      },
+      {
+       "id": "g1.6",
+       "es": "seis",
+       "lv": "",
+       "ipa": "sæis"
+      },
+      {
+       "id": "g1.7",
+       "es": "siete",
+       "lv": "",
+       "ipa": "SIEte"
+      },
+      {
+       "id": "g1.8",
+       "es": "ocho",
+       "lv": "",
+       "ipa": "Otjo"
+      },
+      {
+       "id": "g1.9",
+       "es": "nueve",
+       "lv": "",
+       "ipa": "NUEbe"
+      },
+      {
+       "id": "g1.10",
+       "es": "diez",
+       "lv": "",
+       "ipa": "djeth"
+      }
+     ],
+     "id": "g-num"
+    },
+    {
+     "title": "En: *un*, *una*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Foran et navneord siger man *un* ved hankøn og *una* ved hunkøn, ligesom man på dansk vælger mellem »en« og »et«. Når man tæller, siger man *uno*."
+      },
+      {
+       "id": "g2.2",
+       "es": "un alumno",
+       "lv": "én elev"
+      },
+      {
+       "id": "g2.3",
+       "es": "una alumna",
+       "lv": "én skolepige"
+      },
+      {
+       "id": "g2.4",
+       "es": "un niño",
+       "lv": "ét barn"
+      }
+     ]
+    },
+    {
+     "title": "*es* og *son*",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Verbet har en form i ental og en i flertal: *es — son*, *está — están*."
+      },
+      {
+       "id": "g3.2",
+       "es": "El alumno es pequeño. Los alumnos son pequeños.",
+       "lv": "Eleven er lille. Eleverne er små."
+      }
+     ]
+    },
+    {
+     "title": "Hvad er det?",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "På dansk siger man »det er« både i ental og i flertal. På spansk spørger man *¿Qué es esto?* og svarer med *es* (ental) eller *son* (flertal)."
+      },
+      {
+       "id": "g4.2",
+       "es": "Es un martillo.",
+       "lv": "Det er en hammer."
+      },
+      {
+       "id": "g4.3",
+       "es": "Es una aguja.",
+       "lv": "Det er en nål."
+      },
+      {
+       "id": "g4.4",
+       "es": "Son martillos.",
+       "lv": "Det er hamre."
+      },
+      {
+       "id": "g4.5",
+       "es": "Son agujas.",
+       "lv": "Det er nåle."
+      }
+     ]
+    },
+    {
+     "title": "Slæde",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Ligesom det danske ord slæde bruges *el trineo* både i ental og i flertal: *un trineo, diez trineos*."
+      }
+     ]
+    },
+    {
+     "title": "Flertal",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Ord, der ender på en vokal, får -s. Ord, der ender på en konsonant, får -es. z bliver til c, og accenttegnet forsvinder nogle gange."
+      },
+      {
+       "id": "g6.2",
+       "es": "el plato → los platos",
+       "lv": "tallerken → tallerkener"
+      },
+      {
+       "id": "g6.3",
+       "es": "la llave → las llaves",
+       "lv": "nøgle → nøgler"
+      },
+      {
+       "id": "g6.4",
+       "es": "el lápiz → los lápices",
+       "lv": "blyant → blyanter"
+      },
+      {
+       "id": "g6.5",
+       "es": "el jardín → los jardines",
+       "lv": "have → haver"
+      },
+      {
+       "id": "g6.6",
+       "lv": "I ubestemt flertal bruger man ofte ikke noget kendeord, ligesom på dansk: *Es un coche. — Son coches.*"
+      }
+     ]
+    },
+    {
+     "title": "Hvor mange?",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*¿cuántos?* siger man foran hankønsord, *¿cuántas?* foran hunkønsord."
+      },
+      {
+       "id": "g7.2",
+       "es": "¿Cuántos platos?",
+       "lv": "Hvor mange tallerkener?"
+      },
+      {
+       "id": "g7.3",
+       "es": "¿Cuántas agujas?",
+       "lv": "Hvor mange nåle?"
+      }
+     ]
+    },
+    {
+     "title": "*sentarse* — sætte sig",
+     "items": [
+      {
+       "id": "g8.0",
+       "lv": "*se* betyder »sig«. I den trykstærke stavelse bliver e til ie."
+      },
+      {
+       "id": "g8.1",
+       "es": "yo me siento",
+       "lv": "jeg sætter mig"
+      },
+      {
+       "id": "g8.2",
+       "es": "tú te sientas",
+       "lv": "du sætter dig"
+      },
+      {
+       "id": "g8.3",
+       "es": "él / ella se sienta",
+       "lv": "han / hun sætter sig"
+      },
+      {
+       "id": "g8.4",
+       "es": "nosotros nos sentamos",
+       "lv": "vi sætter os"
+      },
+      {
+       "id": "g8.5",
+       "es": "vosotros os sentáis",
+       "lv": "I sætter jer"
+      },
+      {
+       "id": "g8.6",
+       "es": "ellos / ellas se sientan",
+       "lv": "de sætter sig"
+      }
+     ],
+     "id": "g-sent"
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Oversæt",
+   "intro": "Sig det på spansk. Bagefter kan du se svaret på kortet.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Pablo tager en blyant og tegner.",
+       "es": "Pablo coge un lápiz y dibuja."
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Hvad tegner han?",
+       "es": "¿Qué dibuja?",
+       "also": [
+        "¿Qué dibuja él?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Han tegner en spand.",
+       "es": "Dibuja un cubo.",
+       "also": [
+        "Él dibuja un cubo."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Hvem tegner en bil?",
+       "es": "¿Quién dibuja un coche?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Pigen tegner en slæde.",
+       "es": "La niña dibuja un trineo."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Hvor mange nåle er der her?",
+       "es": "¿Cuántas agujas hay aquí?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Her er der seks nåle.",
+       "es": "Aquí hay seis agujas."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Hvor mange tallerkener?",
+       "es": "¿Cuántos platos?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Jeg tager tre nåle.",
+       "es": "Cojo tres agujas."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Jeg lægger to nåle fra mig.",
+       "es": "Dejo dos agujas."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Hvem tæller knivene og tallerkenerne?",
+       "es": "¿Quién cuenta los cuchillos y los platos?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Det er et låg.",
+       "es": "Es una tapa.",
+       "also": [
+        "Esto es una tapa."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Det er låg.",
+       "es": "Son tapas.",
+       "also": [
+        "Estas son tapas."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Det er en blyant.",
+       "es": "Es un lápiz.",
+       "also": [
+        "Esto es un lápiz."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Det er blyanter.",
+       "es": "Son lápices.",
+       "also": [
+        "Estos son lápices."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Hvad gør læreren?",
+       "es": "¿Qué hace el profesor?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Læreren tager en kniv og spidser blyanten.",
+       "es": "El profesor coge un cuchillo y le saca punta al lápiz."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Hvad er det?",
+       "es": "¿Qué es esto?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Det er en kuglepen.",
+       "es": "Es un bolígrafo.",
+       "also": [
+        "Esto es un bolígrafo."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Hvordan er kuglepennen?",
+       "es": "¿Cómo es el bolígrafo?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Kuglepennen er sort.",
+       "es": "El bolígrafo es negro."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

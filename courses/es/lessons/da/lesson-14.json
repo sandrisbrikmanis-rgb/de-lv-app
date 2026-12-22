@@ -1,0 +1,549 @@
+{
+ "id": "lesson14",
+ "title": "Lektion 14",
+ "subtitle": "tener que, querer, gustar",
+ "intro": "Fjortende lektion: tener que (skulle, være nødt til), querer (ville) og gustar (kunne lide).",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekst / Læsning",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo tengo que estudiar porque quiero avanzar.",
+       "lv": "Jeg er nødt til at studere, fordi jeg vil videre."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú tienes que estudiar porque quieres avanzar.",
+       "lv": "Du er nødt til at studere, fordi du vil videre."
+      },
+      {
+       "id": "d.3",
+       "es": "Él tiene que estudiar porque quiere avanzar.",
+       "lv": "Han er nødt til at studere, fordi han vil videre."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella tiene que estudiar porque quiere avanzar.",
+       "lv": "Hun er nødt til at studere, fordi hun vil videre."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño tiene que estudiar porque quiere avanzar.",
+       "lv": "Barnet er nødt til at studere, fordi det vil videre."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros tenemos que estudiar porque queremos avanzar.",
+       "lv": "Vi er nødt til at studere, fordi vi vil videre."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros tenéis que estudiar porque queréis avanzar.",
+       "lv": "I er nødt til at studere, fordi I vil videre."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos tienen que estudiar porque quieren avanzar.",
+       "lv": "De er nødt til at studere, fordi de vil videre."
+      },
+      {
+       "id": "d.9",
+       "es": "Yo no quiero comer la sopa porque no me gusta.",
+       "lv": "Jeg vil ikke spise suppen, fordi jeg ikke kan lide den."
+      },
+      {
+       "id": "d.10",
+       "es": "Tú no quieres comer la sopa porque no te gusta.",
+       "lv": "Du vil ikke spise suppen, fordi du ikke kan lide den."
+      },
+      {
+       "id": "d.11",
+       "es": "Él no quiere comer la sopa porque no le gusta.",
+       "lv": "Han vil ikke spise suppen, fordi han ikke kan lide den."
+      },
+      {
+       "id": "d.12",
+       "es": "Ella no quiere comer la sopa porque no le gusta.",
+       "lv": "Hun vil ikke spise suppen, fordi hun ikke kan lide den."
+      },
+      {
+       "id": "d.13",
+       "es": "El niño no quiere comer la sopa porque no le gusta.",
+       "lv": "Barnet vil ikke spise suppen, fordi det ikke kan lide den."
+      },
+      {
+       "id": "d.14",
+       "es": "Nosotros no queremos comer la sopa porque no nos gusta.",
+       "lv": "Vi vil ikke spise suppen, fordi vi ikke kan lide den."
+      },
+      {
+       "id": "d.15",
+       "es": "Vosotros no queréis comer la sopa porque no os gusta.",
+       "lv": "I vil ikke spise suppen, fordi I ikke kan lide den."
+      },
+      {
+       "id": "d.16",
+       "es": "Ellos no quieren comer la sopa porque no les gusta.",
+       "lv": "De vil ikke spise suppen, fordi de ikke kan lide den."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Gloser",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "tener que",
+       "lv": "skulle, være nødt til at",
+       "ipa": "teNER ke"
+      },
+      {
+       "id": "v.2",
+       "es": "yo tengo que",
+       "lv": "jeg skal, jeg er nødt til at"
+      },
+      {
+       "id": "v.3",
+       "es": "tú tienes que",
+       "lv": "du skal, du er nødt til at"
+      },
+      {
+       "id": "v.4",
+       "es": "él tiene que",
+       "lv": "han skal, han er nødt til at"
+      },
+      {
+       "id": "v.5",
+       "es": "ella tiene que",
+       "lv": "hun skal, hun er nødt til at"
+      },
+      {
+       "id": "v.6",
+       "es": "nosotros tenemos que",
+       "lv": "vi skal, vi er nødt til at"
+      },
+      {
+       "id": "v.7",
+       "es": "vosotros tenéis que",
+       "lv": "I skal, I er nødt til at"
+      },
+      {
+       "id": "v.8",
+       "es": "ellos tienen que",
+       "lv": "de skal, de er nødt til at"
+      },
+      {
+       "id": "v.9",
+       "es": "estudiar",
+       "lv": "studere, læse lektier",
+       "ipa": "estuDJAR"
+      },
+      {
+       "id": "v.10",
+       "es": "avanzar",
+       "lv": "komme videre, gøre fremskridt",
+       "ipa": "abanTHAR"
+      },
+      {
+       "id": "v.11",
+       "es": "querer",
+       "lv": "ville",
+       "ipa": "keRER"
+      },
+      {
+       "id": "v.12",
+       "es": "yo quiero",
+       "lv": "jeg vil"
+      },
+      {
+       "id": "v.13",
+       "es": "tú quieres",
+       "lv": "du vil"
+      },
+      {
+       "id": "v.14",
+       "es": "él quiere",
+       "lv": "han vil"
+      },
+      {
+       "id": "v.15",
+       "es": "ella quiere",
+       "lv": "hun vil"
+      },
+      {
+       "id": "v.16",
+       "es": "nosotros queremos",
+       "lv": "vi vil"
+      },
+      {
+       "id": "v.17",
+       "es": "vosotros queréis",
+       "lv": "I vil"
+      },
+      {
+       "id": "v.18",
+       "es": "ellos quieren",
+       "lv": "de vil"
+      },
+      {
+       "id": "v.19",
+       "es": "gustar",
+       "lv": "kunne lide, synes om",
+       "ipa": "gusTAR"
+      },
+      {
+       "id": "v.20",
+       "es": "me gusta",
+       "lv": "jeg kan lide",
+       "ipa": "me GUSta"
+      },
+      {
+       "id": "v.21",
+       "es": "no me gusta",
+       "lv": "jeg kan ikke lide",
+       "ipa": "no me GUSta"
+      },
+      {
+       "id": "v.22",
+       "es": "la sopa",
+       "lv": "suppe",
+       "ipa": "la SOpa"
+      },
+      {
+       "id": "v.23",
+       "es": "comer",
+       "lv": "spise",
+       "ipa": "koMER"
+      },
+      {
+       "id": "v.24",
+       "es": "me",
+       "lv": "mig",
+       "ipa": "me"
+      },
+      {
+       "id": "v.25",
+       "es": "te",
+       "lv": "dig",
+       "ipa": "te"
+      },
+      {
+       "id": "v.26",
+       "es": "le",
+       "lv": "ham, hende",
+       "ipa": "le"
+      },
+      {
+       "id": "v.27",
+       "es": "nos",
+       "lv": "os",
+       "ipa": "nos"
+      },
+      {
+       "id": "v.28",
+       "es": "os",
+       "lv": "jer",
+       "ipa": "os"
+      },
+      {
+       "id": "v.29",
+       "es": "les",
+       "lv": "dem",
+       "ipa": "les"
+      },
+      {
+       "id": "v.30",
+       "es": "porque",
+       "lv": "fordi",
+       "ipa": "PORke"
+      },
+      {
+       "id": "v.31",
+       "es": "hoy",
+       "lv": "i dag",
+       "ipa": "oi"
+      },
+      {
+       "id": "v.32",
+       "es": "comprar",
+       "lv": "købe",
+       "ipa": "komPRAR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatik",
+   "groups": [
+    {
+     "title": "*tener que* — skulle, være nødt til at",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "*tener que* + infinitiv betyder »skulle«, »være nødt til at«. »Jeg skal studere« og »du skal skrive« hedder på spansk: *tengo que estudiar*, *tienes que escribir*."
+      },
+      {
+       "id": "g1.1",
+       "es": "yo tengo que estudiar",
+       "lv": "jeg skal studere"
+      },
+      {
+       "id": "g1.2",
+       "es": "tú tienes que estudiar",
+       "lv": "du skal studere"
+      },
+      {
+       "id": "g1.3",
+       "es": "él / ella tiene que estudiar",
+       "lv": "han / hun skal studere"
+      },
+      {
+       "id": "g1.4",
+       "es": "nosotros tenemos que estudiar",
+       "lv": "vi skal studere"
+      },
+      {
+       "id": "g1.5",
+       "es": "vosotros tenéis que estudiar",
+       "lv": "I skal studere"
+      },
+      {
+       "id": "g1.6",
+       "es": "ellos / ellas tienen que estudiar",
+       "lv": "de skal studere"
+      }
+     ],
+     "id": "g-tq"
+    },
+    {
+     "title": "*querer* — ville",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "I den trykstærke stavelse bliver e til ie, ligesom ved *cerrar*."
+      },
+      {
+       "id": "g2.1",
+       "es": "yo quiero",
+       "lv": "jeg vil"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú quieres",
+       "lv": "du vil"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella quiere",
+       "lv": "han / hun vil"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros queremos",
+       "lv": "vi vil"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros queréis",
+       "lv": "I vil"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas quieren",
+       "lv": "de vil"
+      }
+     ],
+     "id": "g-querer"
+    },
+    {
+     "title": "*gustar* — kunne lide",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "*gustar* bruges omvendt af det danske »kunne lide« og minder mere om »behage«: Den, der kan lide noget, er *me, te, le, nos, os, les* (mig, dig, ham …), og det, man kan lide, er sætningens grundled."
+      },
+      {
+       "id": "g3.2",
+       "es": "Me gusta la sopa.",
+       "lv": "Jeg kan lide suppen."
+      },
+      {
+       "id": "g3.3",
+       "es": "No le gusta la sopa.",
+       "lv": "Han kan ikke lide suppen."
+      },
+      {
+       "id": "g3.4",
+       "es": "Nos gustan las flores.",
+       "lv": "Vi kan lide blomsterne."
+      },
+      {
+       "id": "g3.5",
+       "lv": "Hvis det, man kan lide, står i flertal, siger man *gustan*."
+      }
+     ],
+     "id": "g-gustar"
+    },
+    {
+     "title": "Vigtigt",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "På dansk siger vi ofte »jeg skal studere«, »du er nødt til at skrive«, »han skal komme«. I sådanne sætninger bruger man på spansk *tener que*."
+      },
+      {
+       "id": "g4.2",
+       "es": "Tengo que estudiar.",
+       "lv": "Jeg skal studere."
+      },
+      {
+       "id": "g4.3",
+       "es": "Tienes que escribir la carta.",
+       "lv": "Du skal skrive brevet."
+      },
+      {
+       "id": "g4.4",
+       "es": "Tiene que venir hoy.",
+       "lv": "Han skal komme i dag."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Udtale",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Bogstaverne qu udtales som k: *querer* (keRER), *quiero* (KIEro)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Bogstavet g foran a, o og u lyder som g i »god«: *gusta* (GUSta)."
+      },
+      {
+       "id": "i.3",
+       "lv": "I Spanien udtales z som th: *avanzar* (abanTHAR)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Bogstavet h er stumt, og oy lyder som oi, altså o + i i én stavelse: *hoy* (oi)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Oversæt",
+   "intro": "Sig det på spansk. Bagefter kan du se svaret på kortet.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Hvem vil studere flittigt?",
+       "es": "¿Quién quiere estudiar con aplicación?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Alle eleverne vil studere flittigt.",
+       "es": "Todos los alumnos quieren estudiar con aplicación."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Hvem skal komme i dag?",
+       "es": "¿Quién tiene que venir hoy?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Jeg skal komme i dag.",
+       "es": "Tengo que venir hoy.",
+       "also": [
+        "Hoy tengo que venir."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Du skal skrive brevet.",
+       "es": "Tienes que escribir la carta."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Hvem skal studere flittigt?",
+       "es": "¿Quién tiene que estudiar con aplicación?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Eleverne skal studere flittigt.",
+       "es": "Los alumnos tienen que estudiar con aplicación."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Jeg vil ikke spise suppen, fordi jeg ikke kan lide den.",
+       "es": "No quiero comer la sopa porque no me gusta."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Hvem vil spise suppen?",
+       "es": "¿Quién quiere comer la sopa?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Isabel vil spise suppen.",
+       "es": "Isabel quiere comer la sopa."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Hvem skal læse bogen?",
+       "es": "¿Quién tiene que leer el libro?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Broren skal læse bogen.",
+       "es": "El hermano tiene que leer el libro."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Jeg vil ikke synge.",
+       "es": "No quiero cantar."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Far skal købe et bord.",
+       "es": "El padre tiene que comprar una mesa."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

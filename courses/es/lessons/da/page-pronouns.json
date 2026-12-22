@@ -1,0 +1,310 @@
+{
+ "id": "pagePronouns",
+ "title": "Stedord",
+ "subtitle": "yo, tú, él …; me, te, lo, la …; me, te, le …",
+ "intro": "Stedordenes former: hvem? (grundled), hvem? eller hvad? (genstandsled), til hvem? (hensynsled) og formen efter et forholdsord.",
+ "sections": [
+  {
+   "key": "kas",
+   "title": "Hvem? — grundled",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.1",
+       "es": "yo",
+       "lv": "es"
+      },
+      {
+       "id": "n.2",
+       "es": "tú",
+       "lv": "du"
+      },
+      {
+       "id": "n.3",
+       "es": "él",
+       "lv": "han"
+      },
+      {
+       "id": "n.4",
+       "es": "ella",
+       "lv": "hun"
+      },
+      {
+       "id": "n.5",
+       "es": "usted",
+       "lv": "De (høfligt, til én person)"
+      },
+      {
+       "id": "n.6",
+       "es": "nosotros, nosotras",
+       "lv": "vi"
+      },
+      {
+       "id": "n.7",
+       "es": "vosotros, vosotras",
+       "lv": "I"
+      },
+      {
+       "id": "n.8",
+       "es": "ellos",
+       "lv": "de"
+      },
+      {
+       "id": "n.9",
+       "es": "ellas",
+       "lv": "de (kun kvinder)"
+      },
+      {
+       "id": "n.10",
+       "es": "ustedes",
+       "lv": "De (høfligt, til flere personer)"
+      },
+      {
+       "id": "n.11",
+       "lv": "Der findes ikke et særligt stedord for »den« og »det« på spansk — man udelader det: *Está aquí.* — Den er her."
+      },
+      {
+       "id": "n.12",
+       "lv": "*nosotras* og *vosotras* siger man, når alle er kvinder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ko",
+   "title": "Hvem? Hvad? — genstandsled",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.1",
+       "es": "me",
+       "lv": "mig"
+      },
+      {
+       "id": "a.2",
+       "es": "te",
+       "lv": "dig"
+      },
+      {
+       "id": "a.3",
+       "es": "lo",
+       "lv": "ham, den, det (hankøn)"
+      },
+      {
+       "id": "a.4",
+       "es": "la",
+       "lv": "hende, den, det (hunkøn)"
+      },
+      {
+       "id": "a.5",
+       "es": "nos",
+       "lv": "os"
+      },
+      {
+       "id": "a.6",
+       "es": "os",
+       "lv": "I"
+      },
+      {
+       "id": "a.7",
+       "es": "los",
+       "lv": "dem (hankøn)"
+      },
+      {
+       "id": "a.8",
+       "es": "las",
+       "lv": "dem (hunkøn)"
+      },
+      {
+       "id": "a.9",
+       "es": "lo, la",
+       "lv": "Dem (høfligt: *usted*)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kam",
+   "title": "Til hvem? — hensynsled",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "me",
+       "lv": "mig"
+      },
+      {
+       "id": "d.2",
+       "es": "te",
+       "lv": "dig"
+      },
+      {
+       "id": "d.3",
+       "es": "le",
+       "lv": "(til) ham, hende, Dem (høfligt)"
+      },
+      {
+       "id": "d.4",
+       "es": "nos",
+       "lv": "os"
+      },
+      {
+       "id": "d.5",
+       "es": "os",
+       "lv": "jer"
+      },
+      {
+       "id": "d.6",
+       "es": "les",
+       "lv": "(til) dem, Dem (høfligt)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "priev",
+   "title": "Efter et forholdsord",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Efter et forholdsord (*para*, *con*, *de*, *a* …) bruger man disse former."
+      },
+      {
+       "id": "p.1",
+       "es": "para mí",
+       "lv": "til mig, for mig"
+      },
+      {
+       "id": "p.2",
+       "es": "para ti",
+       "lv": "til dig, for dig"
+      },
+      {
+       "id": "p.3",
+       "es": "para él, para ella",
+       "lv": "ham, hende"
+      },
+      {
+       "id": "p.4",
+       "es": "para usted",
+       "lv": "til Dem"
+      },
+      {
+       "id": "p.5",
+       "es": "para nosotros",
+       "lv": "os"
+      },
+      {
+       "id": "p.6",
+       "es": "para vosotros",
+       "lv": "jer"
+      },
+      {
+       "id": "p.7",
+       "es": "para ellos, para ellas",
+       "lv": "dem"
+      },
+      {
+       "id": "p.8",
+       "es": "conmigo, contigo",
+       "lv": "med mig, med dig (lektion 17)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izvele",
+   "title": "Hvordan vælger man den rigtige form?",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.1",
+       "es": "yo, tú, él …",
+       "lv": "hvem gør noget? — grundled",
+       "rule": "hvem?"
+      },
+      {
+       "id": "k.2",
+       "es": "me, te, lo, la …",
+       "lv": "hvem? hvad? — genstandsled",
+       "rule": "hvem? hvad?"
+      },
+      {
+       "id": "k.3",
+       "es": "me, te, le, les …",
+       "lv": "til hvem? — hensynsled",
+       "rule": "til hvem?"
+      },
+      {
+       "id": "k.4",
+       "lv": "Grundleddet udelader man ofte på spansk, fordi verbets endelse allerede viser, hvem der gør noget: *Canto.* — Jeg synger."
+      },
+      {
+       "id": "k.5",
+       "lv": "*me*, *te*, *lo*, *le* … står foran verbet: *Te veo.* Ved infinitiv og bydemåde sættes de sammen med slutningen af verbet: *Quiero verte.* — Jeg vil se dig."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "piemeri",
+   "title": "Eksempler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e.1",
+       "es": "Te veo.",
+       "lv": "Jeg ser dig."
+      },
+      {
+       "id": "e.2",
+       "es": "Lo veo.",
+       "lv": "Jeg ser ham."
+      },
+      {
+       "id": "e.3",
+       "es": "La veo.",
+       "lv": "Jeg ser hende."
+      },
+      {
+       "id": "e.4",
+       "es": "Te ayudo.",
+       "lv": "Jeg hjælper dig."
+      },
+      {
+       "id": "e.5",
+       "es": "Le doy un libro.",
+       "lv": "Jeg giver ham en bog."
+      },
+      {
+       "id": "e.6",
+       "es": "Os damos las gracias.",
+       "lv": "Vi takker jer."
+      },
+      {
+       "id": "e.7",
+       "es": "Me gusta la sopa.",
+       "lv": "Jeg kan lide suppen."
+      },
+      {
+       "id": "e.8",
+       "lv": "Se på verbet, og spørg: hvem/hvad? eller til hvem? *ver* (se) — hvem? hvad?, *dar* (give) — til hvem?"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

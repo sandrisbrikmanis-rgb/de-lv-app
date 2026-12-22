@@ -1,0 +1,344 @@
+{
+ "id": "pagePronunciation",
+ "title": "Udtale: vokaler og tryk",
+ "subtitle": "a, e, i, o, u; tryk; diftonger",
+ "intro": "På spansk er der kun fem vokaler, og de lyder altid korte og klare. Det vigtigste er at vide, hvilken stavelse der har tryk.",
+ "sections": [
+  {
+   "key": "patskani",
+   "title": "Vokaler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.0",
+       "lv": "Spanske vokaler er aldrig lange som de danske i »se«, »sol« og »bil«. Vokalens længde ændrer ikke betydningen. Den trykstærke stavelse er skrevet med store bogstaver i parentes."
+      },
+      {
+       "id": "v.1",
+       "es": "casa",
+       "lv": "hus",
+       "ipa": "KAsa"
+      },
+      {
+       "id": "v.2",
+       "es": "mesa",
+       "lv": "bord",
+       "ipa": "MEsa"
+      },
+      {
+       "id": "v.3",
+       "es": "libro",
+       "lv": "bog",
+       "ipa": "LIbro"
+      },
+      {
+       "id": "v.4",
+       "es": "ojo",
+       "lv": "øje",
+       "ipa": "Oho"
+      },
+      {
+       "id": "v.5",
+       "es": "uno",
+       "lv": "en",
+       "ipa": "Uno"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "uzsvars",
+   "title": "Hvor ligger trykket?",
+   "groups": [
+    {
+     "title": "1. Ordet ender på en vokal, n eller s",
+     "items": [
+      {
+       "id": "u1.0",
+       "lv": "Trykket ligger på næstsidste stavelse."
+      },
+      {
+       "id": "u1.1",
+       "es": "casa",
+       "lv": "hus",
+       "ipa": "KAsa"
+      },
+      {
+       "id": "u1.2",
+       "es": "hablan",
+       "lv": "de taler",
+       "ipa": "Ablan"
+      },
+      {
+       "id": "u1.3",
+       "es": "libros",
+       "lv": "bøger",
+       "ipa": "LIbros"
+      }
+     ]
+    },
+    {
+     "title": "2. Ordet ender på en anden konsonant",
+     "items": [
+      {
+       "id": "u2.0",
+       "lv": "Trykket ligger på sidste stavelse."
+      },
+      {
+       "id": "u2.1",
+       "es": "hablar",
+       "lv": "tale",
+       "ipa": "aBLAR"
+      },
+      {
+       "id": "u2.2",
+       "es": "ciudad",
+       "lv": "by",
+       "ipa": "thiuDAD"
+      },
+      {
+       "id": "u2.3",
+       "es": "papel",
+       "lv": "papir",
+       "ipa": "paPEL"
+      }
+     ]
+    },
+    {
+     "title": "3. Accenttegn",
+     "items": [
+      {
+       "id": "u3.0",
+       "lv": "Hvis ordet ikke følger regel 1 og 2, skriver man et tegn (´) over den trykstærke vokal."
+      },
+      {
+       "id": "u3.1",
+       "es": "café",
+       "lv": "kaffe",
+       "ipa": "kaFE"
+      },
+      {
+       "id": "u3.2",
+       "es": "lápiz",
+       "lv": "blyant",
+       "ipa": "LApith"
+      },
+      {
+       "id": "u3.3",
+       "es": "árbol",
+       "lv": "træ",
+       "ipa": "ARbol"
+      },
+      {
+       "id": "u3.4",
+       "es": "canción",
+       "lv": "sang",
+       "ipa": "kanTHION"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "zime",
+   "title": "Accenttegnet ændrer betydningen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "z.1",
+       "es": "tú — tu",
+       "lv": "du — din"
+      },
+      {
+       "id": "z.2",
+       "es": "él — el",
+       "lv": "han — kendeord"
+      },
+      {
+       "id": "z.3",
+       "es": "sí — si",
+       "lv": "ja — hvis"
+      },
+      {
+       "id": "z.4",
+       "es": "sé — se",
+       "lv": "jeg ved — sig"
+      },
+      {
+       "id": "z.5",
+       "es": "qué — que",
+       "lv": "hvad? — at"
+      },
+      {
+       "id": "z.6",
+       "lv": "Spørgeord har altid accenttegn i spørgsmål: *¿qué?*, *¿quién?*, *¿dónde?*, *¿cuándo?*, *¿cómo?*, *¿cuánto?*"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "divskani",
+   "title": "Diftonger",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "w.0",
+       "lv": "Hvis i eller u står ved siden af a, e eller o, udtales begge vokaler i én stavelse."
+      },
+      {
+       "id": "w.1",
+       "es": "hay",
+       "lv": "der er",
+       "ipa": "ai"
+      },
+      {
+       "id": "w.2",
+       "es": "seis",
+       "lv": "seks",
+       "ipa": "sæis"
+      },
+      {
+       "id": "w.3",
+       "es": "hoy",
+       "lv": "i dag",
+       "ipa": "oi"
+      },
+      {
+       "id": "w.4",
+       "es": "auto",
+       "lv": "bil",
+       "ipa": "Auto"
+      },
+      {
+       "id": "w.5",
+       "es": "Europa",
+       "lv": "Europa",
+       "ipa": "æuROpa"
+      },
+      {
+       "id": "w.6",
+       "es": "viene",
+       "lv": "han kommer",
+       "ipa": "BJEne"
+      },
+      {
+       "id": "w.7",
+       "es": "puerta",
+       "lv": "dør",
+       "ipa": "PUERta"
+      },
+      {
+       "id": "w.8",
+       "es": "gracias",
+       "lv": "tak",
+       "ipa": "GRAthias"
+      },
+      {
+       "id": "w.9",
+       "es": "radio",
+       "lv": "radio",
+       "ipa": "RRAdjo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "atsevisk",
+   "title": "To adskilte vokaler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "x.0",
+       "lv": "Hvis i eller u har accenttegn, udtales de to vokaler i hver sin stavelse."
+      },
+      {
+       "id": "x.1",
+       "es": "día",
+       "lv": "dag",
+       "ipa": "DIa"
+      },
+      {
+       "id": "x.2",
+       "es": "río",
+       "lv": "flod",
+       "ipa": "RRIo"
+      },
+      {
+       "id": "x.3",
+       "es": "país",
+       "lv": "land",
+       "ipa": "paIS"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "lekcijas",
+   "title": "Bemærkninger om udtalen i lektion 1 og 2",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "l.1",
+       "lv": "Bogstavet v udtales ligesom b: *venir* (beNIR)."
+      },
+      {
+       "id": "l.2",
+       "lv": "Bogstaverne ll udtales som j: *ella* (Æja)."
+      },
+      {
+       "id": "l.3",
+       "lv": "Bogstaverne qu udtales som k: *quién* (kien)."
+      },
+      {
+       "id": "l.4",
+       "lv": "Bogstavet j udtales som h: *jugar* (huGAR), *trabajar* (trabaHAR)."
+      },
+      {
+       "id": "l.5",
+       "lv": "Bogstavet h er stumt: *hacer* (aTHER)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kopsavilkums",
+   "title": "Oversigt",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s.1",
+       "lv": "5 vokaler — a, e, i, o, u — altid korte og klare."
+      },
+      {
+       "id": "s.2",
+       "lv": "Vokal, n eller s til sidst → tryk på næstsidste stavelse."
+      },
+      {
+       "id": "s.3",
+       "lv": "En anden konsonant til sidst → tryk på sidste stavelse."
+      },
+      {
+       "id": "s.4",
+       "lv": "Ellers viser tegnet trykket: *café*, *lápiz*."
+      },
+      {
+       "id": "s.5",
+       "lv": "i og u ved siden af a, e, o → én stavelse; *día*, *río* → to stavelser."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

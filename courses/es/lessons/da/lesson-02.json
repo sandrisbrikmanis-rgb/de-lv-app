@@ -1,0 +1,510 @@
+{
+ "id": "lesson2",
+ "title": "Lektion 2",
+ "subtitle": "Dialoger, ord, udtale, grammatik og oversættelse",
+ "intro": "Anden lektion: dialoger, ord, udtale, grammatik og oversættelse. Her gentages også ordene fra lektion 1.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialoger / sætninger",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Juegas? No, no juego, trabajo.",
+       "lv": "Leger du? Nej, jeg leger ikke, jeg arbejder."
+      },
+      {
+       "id": "d.2",
+       "es": "Pablo no pregunta, trabaja.",
+       "lv": "Pablo spørger ikke, han arbejder."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Trabajas? No, no trabajo, canto.",
+       "lv": "Arbejder du? Nej, jeg arbejder ikke, jeg synger."
+      },
+      {
+       "id": "d.4",
+       "es": "¿Qué hace Pablo? Juega.",
+       "lv": "Hvad laver Pablo? Han leger."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Qué hace María? Canta.",
+       "lv": "Hvad laver María? Hun synger."
+      },
+      {
+       "id": "d.6",
+       "es": "Pablo juega, pero María canta.",
+       "lv": "Pablo leger, men María synger."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Cantáis? No, no cantamos, trabajamos.",
+       "lv": "Synger I? Nej, vi synger ikke, vi arbejder."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Qué hacen Pablo y María? Preguntan. No responden.",
+       "lv": "Hvad laver Pablo og María? De spørger. De svarer ikke."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Quién trabaja? Nosotros trabajamos. Hacemos cuentas y dibujamos.",
+       "lv": "Hvem arbejder? Vi arbejder. Vi regner og tegner."
+      },
+      {
+       "id": "d.10",
+       "es": "Vienen, preguntan, responden, trabajan, juegan, cantan, van.",
+       "lv": "De kommer, spørger, svarer, arbejder, leger, synger, går."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Ord",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "jugar",
+       "ipa": "huGAR",
+       "lv": "lege; spille"
+      },
+      {
+       "id": "v.2",
+       "es": "no",
+       "ipa": "no",
+       "lv": "nej"
+      },
+      {
+       "id": "v.3",
+       "es": "no",
+       "ipa": "no",
+       "lv": "ikke"
+      },
+      {
+       "id": "v.4",
+       "es": "trabajar",
+       "ipa": "trabaHAR",
+       "lv": "arbejde"
+      },
+      {
+       "id": "v.5",
+       "es": "preguntar",
+       "ipa": "pregunTAR",
+       "lv": "spørge"
+      },
+      {
+       "id": "v.6",
+       "es": "¿qué hace?",
+       "ipa": "ke Athe",
+       "lv": "hvad laver han / hun?"
+      },
+      {
+       "id": "v.7",
+       "es": "¿qué hacen?",
+       "ipa": "ke Athen",
+       "lv": "hvad laver de?"
+      },
+      {
+       "id": "v.8",
+       "es": "pero",
+       "ipa": "PEro",
+       "lv": "men"
+      },
+      {
+       "id": "v.9",
+       "es": "responder",
+       "ipa": "responDER",
+       "lv": "svare"
+      },
+      {
+       "id": "v.10",
+       "es": "hacer cuentas",
+       "ipa": "aTHER KUENtas",
+       "lv": "regne"
+      },
+      {
+       "id": "v.11",
+       "es": "dibujar",
+       "ipa": "dibuHAR",
+       "lv": "tegne"
+      },
+      {
+       "id": "v.12",
+       "es": "María",
+       "ipa": "maRIa",
+       "lv": "María"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Udtale",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Bogstavet j lyder som dansk h, bare kraftigere: *jugar* (huGAR), *trabajar* (trabaHAR), *dibujar* (dibuHAR)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Bogstavet h er stumt: *hacer* (aTHER)."
+      },
+      {
+       "id": "i.3",
+       "lv": "I Spanien udtales c foran e og i med tungespidsen mellem tænderne, som th i det engelske ord »think«. I parentes skriver vi det th: *hace* (Athe)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Bogstavet g foran a, o og u lyder som g i »god«: *jugar*, *pregunta*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatik",
+   "groups": [
+    {
+     "title": "1. Verber på -er",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Verber på -er har endelserne -o, -es, -e, -emos, -éis, -en. Verber på -ar (som *trabajar*) har de samme endelser som *cantar*."
+      }
+     ]
+    },
+    {
+     "id": "g-resp",
+     "title": "*responder*",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "yo respondo",
+       "lv": "jeg svarer"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú respondes",
+       "lv": "du svarer"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella responde",
+       "lv": "han / hun svarer"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros respondemos",
+       "lv": "vi svarer"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros respondéis",
+       "lv": "I svarer"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas responden",
+       "lv": "de svarer"
+      }
+     ]
+    },
+    {
+     "title": "*trabajar*",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "yo trabajo",
+       "lv": "jeg arbejder"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú trabajas",
+       "lv": "du arbejder"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella trabaja",
+       "lv": "han / hun arbejder"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros trabajamos",
+       "lv": "vi arbejder"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros trabajáis",
+       "lv": "I arbejder"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas trabajan",
+       "lv": "de arbejder"
+      }
+     ]
+    },
+    {
+     "title": "*hacer* — gøre, lave",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Kun formen *yo hago* er uregelmæssig."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo hago",
+       "lv": "jeg gør"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú haces",
+       "lv": "du gør"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella hace",
+       "lv": "han / hun gør"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros hacemos",
+       "lv": "vi gør"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros hacéis",
+       "lv": "I gør"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas hacen",
+       "lv": "de gør"
+      }
+     ]
+    },
+    {
+     "title": "*jugar* — lege, spille",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "I den trykstærke stavelse bliver u til ue. I formerne *nosotros* og *vosotros* ligger trykket på endelsen, og derfor forbliver u uændret."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo juego",
+       "lv": "jeg leger"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú juegas",
+       "lv": "du leger"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella juega",
+       "lv": "han / hun leger"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros jugamos",
+       "lv": "vi leger"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros jugáis",
+       "lv": "I leger"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas juegan",
+       "lv": "de leger"
+      }
+     ]
+    },
+    {
+     "title": "2. Spørgeord",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "I spørgsmål, der begynder med et spørgeord, for eksempel hvad? hvem? hvilken? hvorfor?, står verbet lige efter spørgeordet. Spørgeord har accenttegn: *qué*, *quién*."
+      },
+      {
+       "id": "g6.2",
+       "es": "¿Qué haces?",
+       "lv": "Hvad laver du?"
+      },
+      {
+       "id": "g6.3",
+       "es": "¿Qué hace él?",
+       "lv": "Hvad laver han?"
+      },
+      {
+       "id": "g6.4",
+       "es": "¿Qué hace ella?",
+       "lv": "Hvad laver hun?"
+      },
+      {
+       "id": "g6.5",
+       "es": "¿Qué hacen ellos?",
+       "lv": "Hvad laver de?"
+      }
+     ]
+    },
+    {
+     "title": "3. Nægtelse med no",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Nægtelsen *no* sættes lige foran verbet."
+      },
+      {
+       "id": "g7.2",
+       "es": "Él no viene.",
+       "lv": "Han kommer ikke."
+      },
+      {
+       "id": "g7.3",
+       "es": "No cantan.",
+       "lv": "De synger ikke."
+      },
+      {
+       "id": "g7.4",
+       "lv": "I et svar kan *no* stå to gange: det første betyder »nej«, det andet »ikke«."
+      },
+      {
+       "id": "g7.5",
+       "es": "No, no juego.",
+       "lv": "Nej, jeg leger ikke."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Oversæt",
+   "intro": "Sig det på spansk. Bagefter kan du se svaret på kortet.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Hvem spørger?",
+       "es": "¿Quién pregunta?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Pablo spørger.",
+       "es": "Pablo pregunta."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "De spørger.",
+       "es": "Ellos preguntan.",
+       "also": [
+        "Preguntan."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Svarer Pablo?",
+       "es": "¿Responde Pablo?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Nej, han svarer ikke, han spørger.",
+       "es": "No, él no responde, pregunta.",
+       "also": [
+        "No, no responde, pregunta."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Synger Pablo og María?",
+       "es": "¿Cantan Pablo y María?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Nej, de synger ikke, de regner.",
+       "es": "No, no cantan, hacen cuentas.",
+       "also": [
+        "No, ellos no cantan, hacen cuentas."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Hvad laver du?",
+       "es": "¿Qué haces?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Jeg står og synger.",
+       "es": "Estoy de pie y canto."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Tegner I?",
+       "es": "¿Dibujáis?",
+       "also": [
+        "¿Dibujáis vosotros?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Ja, vi tegner, men María leger.",
+       "es": "Sí, dibujamos, pero María juega."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Hvad laver I?",
+       "es": "¿Qué hacéis?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Vi kommer og svarer.",
+       "es": "Venimos y respondemos."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Hvem går?",
+       "es": "¿Quién va?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Vi går.",
+       "es": "Nosotros vamos."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

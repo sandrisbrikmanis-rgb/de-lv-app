@@ -1,0 +1,470 @@
+{
+ "id": "pageArticles",
+ "title": "Kendeord",
+ "subtitle": "el, la, los, las, un, una",
+ "intro": "Spanske kendeord viser hankøn og hunkøn, mens dansk har fælleskøn og intetkøn. Derfor er det bedst at lære navneordene sammen med kendeordet.",
+ "sections": [
+  {
+   "key": "piemeri",
+   "title": "Eksempler på kendeord",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a1.1",
+       "es": "la mesa",
+       "lv": "bord"
+      },
+      {
+       "id": "a1.2",
+       "es": "la puerta",
+       "lv": "dør"
+      },
+      {
+       "id": "a1.3",
+       "es": "el cuchillo",
+       "lv": "kniv"
+      },
+      {
+       "id": "a1.4",
+       "es": "la niña",
+       "lv": "pige"
+      }
+     ]
+    },
+    {
+     "title": "Kendeordenes former",
+     "items": [
+      {
+       "id": "a2.0",
+       "lv": "På spansk er der kun to køn: hankøn og hunkøn."
+      },
+      {
+       "id": "a2.1",
+       "es": "el libro — los libros",
+       "lv": "hankøn: bogen — bøgerne"
+      },
+      {
+       "id": "a2.2",
+       "es": "la casa — las casas",
+       "lv": "hunkøn: huset — husene"
+      },
+      {
+       "id": "a2.3",
+       "es": "un libro — unos libros",
+       "lv": "en bog — nogle bøger"
+      },
+      {
+       "id": "a2.4",
+       "es": "una casa — unas casas",
+       "lv": "et hus — nogle huse"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "el",
+   "title": "Ofte EL",
+   "intro": "EL bruges ofte ved mandlige personer, dage, måneder, de fleste årstider og ord med bestemte endelser.",
+   "groups": [
+    {
+     "title": "Regler",
+     "items": [
+      {
+       "id": "b1.1",
+       "rule": "-o",
+       "es": "el libro, el perro",
+       "lv": "ofte EL, men ikke altid"
+      },
+      {
+       "id": "b1.2",
+       "rule": "-or",
+       "es": "el color, el amor",
+       "lv": ""
+      },
+      {
+       "id": "b1.3",
+       "rule": "-aje",
+       "es": "el viaje, el mensaje",
+       "lv": ""
+      },
+      {
+       "id": "b1.4",
+       "rule": "mandlige personer",
+       "es": "el hombre, el padre",
+       "lv": ""
+      },
+      {
+       "id": "b1.5",
+       "rule": "erhverv for mænd",
+       "es": "el profesor, el médico",
+       "lv": ""
+      },
+      {
+       "id": "b1.6",
+       "rule": "bilmærker",
+       "es": "el BMW, el Mercedes",
+       "lv": "fordi det hedder *el coche* — bilen"
+      },
+      {
+       "id": "b1.7",
+       "rule": "dage",
+       "es": "el lunes, el martes",
+       "lv": ""
+      },
+      {
+       "id": "b1.8",
+       "rule": "måneder",
+       "es": "(el) agosto, (el) diciembre",
+       "lv": "i sætninger som regel uden kendeord: *en agosto* — i august"
+      },
+      {
+       "id": "b1.9",
+       "rule": "årstider",
+       "es": "el verano, el invierno",
+       "lv": "men *la primavera* — foråret"
+      },
+      {
+       "id": "b1.10",
+       "rule": "farver som navneord",
+       "es": "el rojo, el azul",
+       "lv": "den røde farve, den blå farve"
+      }
+     ]
+    },
+    {
+     "title": "Eksempler",
+     "items": [
+      {
+       "id": "b2.1",
+       "es": "el hombre",
+       "lv": "mand"
+      },
+      {
+       "id": "b2.2",
+       "es": "el padre",
+       "lv": "far"
+      },
+      {
+       "id": "b2.3",
+       "es": "el lunes",
+       "lv": "mandag"
+      },
+      {
+       "id": "b2.4",
+       "es": "el verano",
+       "lv": "sommer"
+      },
+      {
+       "id": "b2.5",
+       "es": "el profesor",
+       "lv": "lærer"
+      },
+      {
+       "id": "b2.6",
+       "es": "el ordenador",
+       "lv": "computer"
+      },
+      {
+       "id": "b2.7",
+       "es": "el libro",
+       "lv": "bog"
+      },
+      {
+       "id": "b2.8",
+       "es": "el viaje",
+       "lv": "rejse"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "la",
+   "title": "Ofte LA",
+   "intro": "LA bruges ofte ved kvindelige personer og ord med endelserne -a, -ción, -sión, -dad, -tad, -tud, -umbre.",
+   "groups": [
+    {
+     "title": "Regler",
+     "items": [
+      {
+       "id": "c1.1",
+       "rule": "-a",
+       "es": "la casa, la mesa",
+       "lv": "ofte LA, men ikke altid"
+      },
+      {
+       "id": "c1.2",
+       "rule": "-ción",
+       "es": "la canción, la estación",
+       "lv": ""
+      },
+      {
+       "id": "c1.3",
+       "rule": "-sión",
+       "es": "la televisión",
+       "lv": ""
+      },
+      {
+       "id": "c1.4",
+       "rule": "-dad",
+       "es": "la ciudad, la universidad",
+       "lv": ""
+      },
+      {
+       "id": "c1.5",
+       "rule": "-tad",
+       "es": "la libertad",
+       "lv": ""
+      },
+      {
+       "id": "c1.6",
+       "rule": "-tud",
+       "es": "la juventud",
+       "lv": ""
+      },
+      {
+       "id": "c1.7",
+       "rule": "-umbre",
+       "es": "la costumbre",
+       "lv": ""
+      },
+      {
+       "id": "c1.8",
+       "rule": "kvindelige personer",
+       "es": "la mujer, la madre",
+       "lv": ""
+      },
+      {
+       "id": "c1.9",
+       "rule": "erhverv for kvinder",
+       "es": "la profesora, la médica",
+       "lv": ""
+      },
+      {
+       "id": "c1.10",
+       "rule": "motorcykelmærker",
+       "es": "la Harley-Davidson, la Yamaha",
+       "lv": "fordi det hedder *la moto* — motorcyklen"
+      },
+      {
+       "id": "c1.11",
+       "rule": "bogstaver",
+       "es": "la a, la be",
+       "lv": "bogstavet a, bogstavet b"
+      }
+     ]
+    },
+    {
+     "title": "Eksempler",
+     "items": [
+      {
+       "id": "c2.1",
+       "es": "la mujer",
+       "lv": "kvinde"
+      },
+      {
+       "id": "c2.2",
+       "es": "la madre",
+       "lv": "mor"
+      },
+      {
+       "id": "c2.3",
+       "es": "la casa",
+       "lv": "hus"
+      },
+      {
+       "id": "c2.4",
+       "es": "la canción",
+       "lv": "sang"
+      },
+      {
+       "id": "c2.5",
+       "es": "la ciudad",
+       "lv": "by"
+      },
+      {
+       "id": "c2.6",
+       "es": "la universidad",
+       "lv": "universitet"
+      },
+      {
+       "id": "c2.7",
+       "es": "la libertad",
+       "lv": "frihed"
+      },
+      {
+       "id": "c2.8",
+       "es": "la televisión",
+       "lv": "fjernsyn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "dsk",
+   "title": "I flertal LOS og LAS",
+   "intro": "I flertal bliver *el* til *los* og *la* til *las*. Hvis der er både mænd og kvinder i en gruppe, siger man *los*.",
+   "groups": [
+    {
+     "title": "Regler",
+     "items": [
+      {
+       "id": "d1.1",
+       "rule": "vokal + s",
+       "es": "la mesa → las mesas",
+       "lv": "bord → borde"
+      },
+      {
+       "id": "d1.2",
+       "rule": "konsonant + es",
+       "es": "el color → los colores",
+       "lv": "farve → farver"
+      },
+      {
+       "id": "d1.3",
+       "rule": "z bliver til c",
+       "es": "el lápiz → los lápices",
+       "lv": "blyant → blyanter"
+      },
+      {
+       "id": "d1.4",
+       "rule": "-ción: accenttegnet forsvinder",
+       "es": "la canción → las canciones",
+       "lv": "sang → sange"
+      },
+      {
+       "id": "d1.5",
+       "rule": "ændrer sig ikke",
+       "es": "el lunes → los lunes",
+       "lv": "mandag → mandage"
+      }
+     ]
+    },
+    {
+     "title": "Eksempler",
+     "items": [
+      {
+       "id": "d2.1",
+       "es": "los padres",
+       "lv": "forældre (far og mor)"
+      },
+      {
+       "id": "d2.2",
+       "es": "los niños",
+       "lv": "børn (også drenge og piger sammen)"
+      },
+      {
+       "id": "d2.3",
+       "es": "las niñas",
+       "lv": "piger"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "agua",
+   "title": "Hvorfor *el agua*?",
+   "intro": "Ordet *agua* (vand) er hunkøn. Hvis et sådant ord begynder med et trykstærkt a eller ha, siger man i ental lige foran det *el* i stedet for *la* og som regel *un* i stedet for *una*. Tillægsordet bliver i hunkøn.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e1.1",
+       "es": "el agua fría — las aguas",
+       "lv": "det kolde vand — vandene"
+      },
+      {
+       "id": "e1.2",
+       "es": "el águila — un águila — las águilas",
+       "lv": "ørnen — en ørn — ørnene"
+      },
+      {
+       "id": "e1.3",
+       "es": "el hambre",
+       "lv": "sult"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "iznemumi",
+   "title": "Vigtige undtagelser / lær dem med kendeord",
+   "intro": "Ved nogle ord kan man ikke med sikkerhed se kendeordet på endelsen. Dem er det bedst at lære sammen med kendeordet.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "f1.1",
+       "es": "el día",
+       "lv": "dag"
+      },
+      {
+       "id": "f1.2",
+       "es": "el problema",
+       "lv": "problem"
+      },
+      {
+       "id": "f1.3",
+       "es": "el mapa",
+       "lv": "landkort"
+      },
+      {
+       "id": "f1.4",
+       "es": "el idioma",
+       "lv": "sprog"
+      },
+      {
+       "id": "f1.5",
+       "es": "el sofá",
+       "lv": "sofa"
+      },
+      {
+       "id": "f1.6",
+       "es": "la mano",
+       "lv": "hånd"
+      },
+      {
+       "id": "f1.7",
+       "es": "la foto",
+       "lv": "foto, fotografi"
+      },
+      {
+       "id": "f1.8",
+       "es": "la flor",
+       "lv": "blomst"
+      },
+      {
+       "id": "f1.9",
+       "es": "la noche",
+       "lv": "nat"
+      },
+      {
+       "id": "f1.10",
+       "es": "la leche",
+       "lv": "mælk"
+      },
+      {
+       "id": "f1.11",
+       "es": "el coche",
+       "lv": "bil"
+      },
+      {
+       "id": "f1.12",
+       "es": "la sartén",
+       "lv": "stegepande"
+      },
+      {
+       "id": "f1.13",
+       "lv": "Endelser og ordgrupper hjælper med at gætte kendeordet, men de er ikke en 100 % sikker regel. Hvis du er i tvivl, så lær ordet sammen med kendeordet."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

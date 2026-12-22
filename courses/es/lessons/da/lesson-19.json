@@ -1,0 +1,875 @@
+{
+ "id": "lesson19",
+ "title": "Lektion 19",
+ "subtitle": "delante de, detrás de, debajo de, encima de, al lado de, entre",
+ "intro": "Nittende lektion: delante de, detrás de, debajo de, encima de, al lado de og entre — hvorhen? og hvor?",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekst / Læsning",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Adónde va la mujer?",
+       "lv": "Hvor går kvinden hen?"
+      },
+      {
+       "id": "d.2",
+       "es": "Se pone delante del espejo.",
+       "lv": "Hun stiller sig foran spejlet."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Dónde está?",
+       "lv": "Hvor står hun?"
+      },
+      {
+       "id": "d.4",
+       "es": "Está delante del espejo.",
+       "lv": "Hun står foran spejlet."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Adónde lanza el niño la pelota?",
+       "lv": "Hvor kaster barnet bolden hen?"
+      },
+      {
+       "id": "d.6",
+       "es": "Lanza la pelota detrás del armario.",
+       "lv": "Det kaster bolden om bag skabet."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Dónde está la pelota?",
+       "lv": "Hvor er bolden?"
+      },
+      {
+       "id": "d.8",
+       "es": "La pelota está detrás del armario.",
+       "lv": "Bolden er bag skabet."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Dónde pone el niño el cubo?",
+       "lv": "Hvor stiller drengen spanden?"
+      },
+      {
+       "id": "d.10",
+       "es": "Pone el cubo debajo del banco.",
+       "lv": "Han stiller spanden under bænken."
+      },
+      {
+       "id": "d.11",
+       "es": "¿Dónde está el cubo?",
+       "lv": "Hvor står spanden?"
+      },
+      {
+       "id": "d.12",
+       "es": "El cubo está debajo del banco.",
+       "lv": "Spanden står under bænken."
+      },
+      {
+       "id": "d.13",
+       "es": "¿Dónde cuelga el padre el cuadro?",
+       "lv": "Hvor hænger far billedet?"
+      },
+      {
+       "id": "d.14",
+       "es": "Cuelga el cuadro encima del piano.",
+       "lv": "Han hænger billedet over klaveret."
+      },
+      {
+       "id": "d.15",
+       "es": "¿Dónde está el cuadro?",
+       "lv": "Hvor hænger billedet?"
+      },
+      {
+       "id": "d.16",
+       "es": "El cuadro está encima del piano.",
+       "lv": "Billedet hænger over klaveret."
+      },
+      {
+       "id": "d.17",
+       "es": "¿Dónde se sienta el niño?",
+       "lv": "Hvor sætter drengen sig?"
+      },
+      {
+       "id": "d.18",
+       "es": "Se sienta al lado del abuelo y de la abuela.",
+       "lv": "Han sætter sig ved siden af bedstefar og bedstemor."
+      },
+      {
+       "id": "d.19",
+       "es": "¿Dónde está sentado?",
+       "lv": "Hvor sidder han?"
+      },
+      {
+       "id": "d.20",
+       "es": "Está sentado al lado del abuelo y de la abuela.",
+       "lv": "Han sidder ved siden af bedstefar og bedstemor."
+      },
+      {
+       "id": "d.21",
+       "es": "¿Dónde pone la granjera la silla?",
+       "lv": "Hvor stiller landkvinden stolen?"
+      },
+      {
+       "id": "d.22",
+       "es": "Pone la silla entre el piano y el espejo.",
+       "lv": "Hun stiller stolen mellem klaveret og spejlet."
+      },
+      {
+       "id": "d.23",
+       "es": "¿Dónde está la silla?",
+       "lv": "Hvor står stolen?"
+      },
+      {
+       "id": "d.24",
+       "es": "La silla está entre el piano y el espejo.",
+       "lv": "Stolen står mellem klaveret og spejlet."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Gloser",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "delante de",
+       "lv": "foran",
+       "ipa": "deLANte de"
+      },
+      {
+       "id": "v.2",
+       "es": "detrás de",
+       "lv": "bag",
+       "ipa": "deTRAS de"
+      },
+      {
+       "id": "v.3",
+       "es": "debajo de",
+       "lv": "under",
+       "ipa": "deBAho de"
+      },
+      {
+       "id": "v.4",
+       "es": "encima de",
+       "lv": "over, oven på",
+       "ipa": "enTHIma de"
+      },
+      {
+       "id": "v.5",
+       "es": "al lado de",
+       "lv": "ved siden af",
+       "ipa": "al LAdo de"
+      },
+      {
+       "id": "v.6",
+       "es": "entre",
+       "lv": "mellem",
+       "ipa": "ENtre"
+      },
+      {
+       "id": "v.7",
+       "es": "lanzar",
+       "lv": "kaste",
+       "ipa": "lanTHAR"
+      },
+      {
+       "id": "v.8",
+       "es": "poner",
+       "lv": "stille, lægge, sætte",
+       "ipa": "poNER"
+      },
+      {
+       "id": "v.9",
+       "es": "el espejo",
+       "lv": "spejl",
+       "ipa": "el esPEho"
+      },
+      {
+       "id": "v.10",
+       "es": "el armario",
+       "lv": "skab",
+       "ipa": "el arMArio"
+      },
+      {
+       "id": "v.11",
+       "es": "el cubo",
+       "lv": "spand",
+       "ipa": "el KUbo"
+      },
+      {
+       "id": "v.12",
+       "es": "el banco",
+       "lv": "bænk",
+       "ipa": "el BANko"
+      },
+      {
+       "id": "v.13",
+       "es": "el cuadro",
+       "lv": "billede, maleri",
+       "ipa": "el KUAdro"
+      },
+      {
+       "id": "v.14",
+       "es": "el piano",
+       "lv": "klaver",
+       "ipa": "el PJAno"
+      },
+      {
+       "id": "v.15",
+       "es": "el abuelo",
+       "lv": "bedstefar",
+       "ipa": "el aBUElo"
+      },
+      {
+       "id": "v.16",
+       "es": "la abuela",
+       "lv": "bedstemor",
+       "ipa": "la aBUEla"
+      },
+      {
+       "id": "v.17",
+       "es": "la silla",
+       "lv": "stol",
+       "ipa": "la SIja"
+      },
+      {
+       "id": "v.18",
+       "es": "colgar",
+       "lv": "hænge (op); hænge",
+       "ipa": "kolGAR"
+      },
+      {
+       "id": "v.19",
+       "es": "la valla",
+       "lv": "hegn",
+       "ipa": "la BAja"
+      },
+      {
+       "id": "v.20",
+       "es": "el puente",
+       "lv": "bro",
+       "ipa": "el PUENte"
+      },
+      {
+       "id": "v.21",
+       "es": "cruzar",
+       "lv": "gå over, krydse",
+       "ipa": "kruTHAR"
+      },
+      {
+       "id": "v.22",
+       "es": "plantar",
+       "lv": "plante",
+       "ipa": "planTAR"
+      },
+      {
+       "id": "v.23",
+       "es": "el arbusto",
+       "lv": "busk",
+       "ipa": "el arBUSto"
+      },
+      {
+       "id": "v.24",
+       "es": "crecer",
+       "lv": "vokse",
+       "ipa": "kreTHER"
+      },
+      {
+       "id": "v.25",
+       "es": "el molino",
+       "lv": "mølle",
+       "ipa": "el moLIno"
+      },
+      {
+       "id": "v.26",
+       "es": "el granero",
+       "lv": "lade",
+       "ipa": "el graNEro"
+      },
+      {
+       "id": "v.27",
+       "es": "el estanque",
+       "lv": "dam",
+       "ipa": "el esTANke"
+      },
+      {
+       "id": "v.28",
+       "es": "el jardín",
+       "lv": "have",
+       "ipa": "el harDIN"
+      },
+      {
+       "id": "v.29",
+       "es": "el campo",
+       "lv": "mark",
+       "ipa": "el KAMpo"
+      },
+      {
+       "id": "v.30",
+       "es": "el cenador",
+       "lv": "lysthus",
+       "ipa": "el theNAdor"
+      },
+      {
+       "id": "v.31",
+       "es": "la pared",
+       "lv": "væg",
+       "ipa": "la paRED"
+      },
+      {
+       "id": "v.32",
+       "es": "el mapa",
+       "lv": "kort",
+       "ipa": "el MApa"
+      },
+      {
+       "id": "v.33",
+       "es": "el país",
+       "lv": "land",
+       "ipa": "el paIS"
+      },
+      {
+       "id": "v.34",
+       "es": "la ciudad",
+       "lv": "by",
+       "ipa": "la thiuDAD"
+      },
+      {
+       "id": "v.35",
+       "es": "la montaña",
+       "lv": "bjerg",
+       "ipa": "la monTAnja"
+      },
+      {
+       "id": "v.36",
+       "es": "el lago",
+       "lv": "sø",
+       "ipa": "el LAggo"
+      },
+      {
+       "id": "v.37",
+       "es": "el río",
+       "lv": "flod",
+       "ipa": "el RRIo"
+      },
+      {
+       "id": "v.38",
+       "es": "mostrar",
+       "lv": "vise",
+       "ipa": "mosTRAR"
+      },
+      {
+       "id": "v.39",
+       "es": "nombrar",
+       "lv": "nævne",
+       "ipa": "nomBRAR"
+      },
+      {
+       "id": "v.40",
+       "es": "así",
+       "lv": "så, sådan",
+       "ipa": "aSI"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatik",
+   "groups": [
+    {
+     "title": "Forholdsord",
+     "items": [
+      {
+       "id": "g1.1",
+       "es": "delante de",
+       "lv": "foran"
+      },
+      {
+       "id": "g1.2",
+       "es": "detrás de",
+       "lv": "bag"
+      },
+      {
+       "id": "g1.3",
+       "es": "debajo de",
+       "lv": "under"
+      },
+      {
+       "id": "g1.4",
+       "es": "encima de",
+       "lv": "over, oven på"
+      },
+      {
+       "id": "g1.5",
+       "es": "al lado de",
+       "lv": "ved siden af"
+      },
+      {
+       "id": "g1.6",
+       "es": "entre",
+       "lv": "mellem"
+      },
+      {
+       "id": "g1.7",
+       "lv": "Alle undtagen *entre* har *de* til sidst. *de* + *el* smelter sammen til ét ord: *del*: *delante del espejo*, men *delante de la mesa*."
+      }
+     ],
+     "id": "g-priev"
+    },
+    {
+     "title": "Hvorhen? og hvor? — samme forholdsord",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "På spansk ændrer navneordet sig ikke, og forholdsordet er det samme ved hvorhen? og hvor?. Verbet viser, om der er bevægelse: *pone* (stiller), *se sienta* (sætter sig) — hvorhen?; *está* (er, befinder sig), *está sentado* (sidder) — hvor?"
+      },
+      {
+       "id": "g2.2",
+       "es": "Pone el cubo debajo del banco.",
+       "lv": "Han stiller spanden under bænken."
+      },
+      {
+       "id": "g2.3",
+       "es": "El cubo está debajo del banco.",
+       "lv": "Spanden står under bænken."
+      },
+      {
+       "id": "g2.4",
+       "es": "Se sienta al lado del abuelo.",
+       "lv": "Han sætter sig ved siden af bedstefar."
+      },
+      {
+       "id": "g2.5",
+       "es": "Está sentado al lado del abuelo.",
+       "lv": "Han sidder ved siden af bedstefar."
+      }
+     ],
+     "id": "g-kurp"
+    },
+    {
+     "title": "Oversigt: hvorhen?",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "Va a la habitación.",
+       "lv": "Han går ind i værelset."
+      },
+      {
+       "id": "g3.2",
+       "es": "Va al piano.",
+       "lv": "Han går hen til klaveret."
+      },
+      {
+       "id": "g3.3",
+       "es": "Va al patio.",
+       "lv": "Han går ud i gården."
+      },
+      {
+       "id": "g3.4",
+       "es": "Se pone delante de la pizarra.",
+       "lv": "Han stiller sig foran tavlen."
+      },
+      {
+       "id": "g3.5",
+       "es": "Va detrás de la valla.",
+       "lv": "Han går om bag hegnet."
+      },
+      {
+       "id": "g3.6",
+       "es": "Se pone debajo del árbol.",
+       "lv": "Han stiller sig under træet."
+      },
+      {
+       "id": "g3.7",
+       "es": "Cruza el puente.",
+       "lv": "Han går over broen."
+      },
+      {
+       "id": "g3.8",
+       "es": "Se sienta al lado del cenador.",
+       "lv": "Han sætter sig ved siden af lysthuset."
+      },
+      {
+       "id": "g3.9",
+       "es": "Se sienta entre el hermano y la hermana.",
+       "lv": "Han sætter sig mellem broren og søsteren."
+      }
+     ],
+     "id": "g-kopkurp"
+    },
+    {
+     "title": "Oversigt: hvor?",
+     "items": [
+      {
+       "id": "g4.1",
+       "es": "Está en la habitación.",
+       "lv": "Han er i værelset."
+      },
+      {
+       "id": "g4.2",
+       "es": "Está junto al piano.",
+       "lv": "Han er ved klaveret."
+      },
+      {
+       "id": "g4.3",
+       "es": "Está en el patio.",
+       "lv": "Han er i gården."
+      },
+      {
+       "id": "g4.4",
+       "es": "Está delante de la pizarra.",
+       "lv": "Han står foran tavlen."
+      },
+      {
+       "id": "g4.5",
+       "es": "Está detrás de la valla.",
+       "lv": "Han er bag hegnet."
+      },
+      {
+       "id": "g4.6",
+       "es": "Está debajo del árbol.",
+       "lv": "Han er under træet."
+      },
+      {
+       "id": "g4.7",
+       "es": "Está sobre el puente.",
+       "lv": "Han er på broen."
+      },
+      {
+       "id": "g4.8",
+       "es": "Está sentado al lado del cenador.",
+       "lv": "Han sidder ved siden af lysthuset."
+      },
+      {
+       "id": "g4.9",
+       "es": "Está sentado entre el hermano y la hermana.",
+       "lv": "Han sidder mellem broren og søsteren."
+      }
+     ],
+     "id": "g-kopkur"
+    },
+    {
+     "title": "*ir* / *entrar* / *acercarse*",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "*ir* — gå (være på vej); *entrar en* — gå ind i; *acercarse a* — gå hen til; *salir de* — gå ud af."
+      },
+      {
+       "id": "g5.2",
+       "es": "El alumno va a la escuela.",
+       "lv": "Eleven går hen til skolen."
+      },
+      {
+       "id": "g5.3",
+       "es": "El profesor entra en el aula.",
+       "lv": "Læreren går ind i klassen."
+      },
+      {
+       "id": "g5.4",
+       "es": "Salimos de casa.",
+       "lv": "Vi går ud af huset."
+      },
+      {
+       "id": "g5.5",
+       "es": "El alumno se acerca a la pizarra.",
+       "lv": "Eleven går hen til tavlen."
+      }
+     ],
+     "id": "g-entrar"
+    },
+    {
+     "title": "*el mapa*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*mapa* ender på -a, men er hankøn: *el mapa*, *los mapas*."
+      }
+     ],
+     "id": "g-mapa"
+    },
+    {
+     "title": "*mostrar*, *colgar* — o → ue",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "I den trykstærke stavelse bliver o til ue (som ved *poder*, *volver*)."
+      },
+      {
+       "id": "g7.1",
+       "es": "yo muestro",
+       "lv": "jeg viser"
+      },
+      {
+       "id": "g7.2",
+       "es": "tú muestras",
+       "lv": "du viser"
+      },
+      {
+       "id": "g7.3",
+       "es": "él / ella muestra",
+       "lv": "han / hun viser"
+      },
+      {
+       "id": "g7.4",
+       "es": "nosotros mostramos",
+       "lv": "vi viser"
+      },
+      {
+       "id": "g7.5",
+       "es": "vosotros mostráis",
+       "lv": "I viser"
+      },
+      {
+       "id": "g7.6",
+       "es": "ellos / ellas muestran",
+       "lv": "de viser"
+      },
+      {
+       "id": "g7.7",
+       "es": "yo cuelgo, tú cuelgas, él cuelga",
+       "lv": "jeg hænger op, du hænger op, han hænger op"
+      }
+     ],
+     "id": "g-mostrar"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Udtale",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "I ordet *detrás* ligger trykket på sidste stavelse: deTRAS."
+      },
+      {
+       "id": "i.2",
+       "lv": "Bogstavet j udtales som h: *debajo* (deBAho), *espejo* (esPEho)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Bogstaverne ll udtales som j: *silla* (SIja), *valla* (BAja)."
+      },
+      {
+       "id": "i.4",
+       "lv": "ñ lyder som nj: *montaña* (monTAnja)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Bogstavet r i begyndelsen af et ord udtales med flere slag af tungespidsen: *río* (RRIo)."
+      },
+      {
+       "id": "i.6",
+       "lv": "I Spanien udtales c foran e og i som th: *encima* (enTHIma), *crecer* (kreTHER)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Øvelse",
+   "intro": "Forholdsordet er det samme ved hvorhen? og hvor?. Husk: *a* + *el* = *al*, *de* + *el* = *del*.",
+   "groups": [
+    {
+     "title": "Hvorhen? — indsæt *al*, *del* eller *el*",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "es": "Ana va ... jardín.",
+       "answer": "Ana va al jardín."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "es": "Ana va ... estanque.",
+       "answer": "Ana va al estanque."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "es": "Ana se pone delante ... molino.",
+       "answer": "Ana se pone delante del molino."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "es": "Ana va detrás ... granero.",
+       "answer": "Ana va detrás del granero."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "es": "Ana va ... campo.",
+       "answer": "Ana va al campo."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "es": "Ana cruza ... puente.",
+       "answer": "Ana cruza el puente."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "es": "Ana se sienta debajo ... árbol.",
+       "answer": "Ana se sienta debajo del árbol."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "es": "Ana se sienta entre el arbusto y ... cenador.",
+       "answer": "Ana se sienta entre el arbusto y el cenador."
+      }
+     ]
+    },
+    {
+     "title": "Hvor? — indsæt *el*, *al* eller *del*",
+     "items": [
+      {
+       "id": "f.9",
+       "type": "fill",
+       "es": "Ana está a menudo en ... jardín.",
+       "answer": "Ana está a menudo en el jardín."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "es": "Ana está a menudo junto ... estanque.",
+       "answer": "Ana está a menudo junto al estanque."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "es": "Ana está a menudo delante ... molino.",
+       "answer": "Ana está a menudo delante del molino."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "es": "Ana está a menudo detrás ... granero.",
+       "answer": "Ana está a menudo detrás del granero."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "es": "Ana está a menudo en ... campo.",
+       "answer": "Ana está a menudo en el campo."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "es": "Ana está a menudo sobre ... puente.",
+       "answer": "Ana está a menudo sobre el puente."
+      },
+      {
+       "id": "f.15",
+       "type": "fill",
+       "es": "Ana está a menudo debajo ... árbol.",
+       "answer": "Ana está a menudo debajo del árbol."
+      },
+      {
+       "id": "f.16",
+       "type": "fill",
+       "es": "Ana está a menudo entre el arbusto y ... cenador.",
+       "answer": "Ana está a menudo entre el arbusto y el cenador."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Oversæt",
+   "intro": "Sig det på spansk. Bagefter kan du se svaret på kortet.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Læreren kommer ind i klassen.",
+       "es": "El profesor entra en el aula.",
+       "also": [
+        "El profesor viene al aula."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Han har et kort i hånden.",
+       "es": "Tiene un mapa en la mano."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Han hænger kortet op på væggen.",
+       "es": "Cuelga el mapa en la pared."
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Han viser skoledrengene og skolepigerne mange lande, byer, bjerge, søer og floder.",
+       "es": "Les muestra a los alumnos y a las alumnas muchos países, ciudades, montañas, lagos y ríos.",
+       "also": [
+        "Muestra a los alumnos y a las alumnas muchos países, ciudades, montañas, lagos y ríos."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Så kalder læreren på en elev.",
+       "es": "Luego el profesor llama a un alumno.",
+       "also": [
+        "Después el profesor llama a un alumno."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Eleven går hen til kortet.",
+       "es": "El alumno se acerca al mapa."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Han bliver stående foran kortet.",
+       "es": "Se queda de pie delante del mapa."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Han nævner og viser læreren byerne, bjergene og floderne.",
+       "es": "Nombra y le muestra al profesor las ciudades, las montañas y los ríos.",
+       "also": [
+        "Nombra y muestra al profesor las ciudades, las montañas y los ríos."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Sådan arbejder læreren i klassen.",
+       "es": "Así trabaja el profesor en el aula."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

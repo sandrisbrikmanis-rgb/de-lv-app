@@ -1,0 +1,561 @@
+{
+ "id": "lesson1",
+ "title": "Lektion 1",
+ "subtitle": "Verber i nutid, gloser, grammatik og oversættelse",
+ "intro": "Første lektion: verber i nutid, gloser, udtale, grammatik og oversættelse.",
+ "sections": [
+  {
+   "key": "verbi",
+   "title": "Verber i nutid",
+   "intro": "Verberne og deres bøjning i nutid.",
+   "groups": [
+    {
+     "title": "*venir* — komme",
+     "items": [
+      {
+       "id": "k1.1",
+       "es": "yo vengo",
+       "lv": "jeg kommer"
+      },
+      {
+       "id": "k1.2",
+       "es": "tú vienes",
+       "lv": "du kommer"
+      },
+      {
+       "id": "k1.3",
+       "es": "él / ella viene",
+       "lv": "han / hun kommer"
+      },
+      {
+       "id": "k1.4",
+       "es": "nosotros venimos",
+       "lv": "vi kommer"
+      },
+      {
+       "id": "k1.5",
+       "es": "vosotros venís",
+       "lv": "I kommer"
+      },
+      {
+       "id": "k1.6",
+       "es": "ellos / ellas vienen",
+       "lv": "de kommer"
+      }
+     ]
+    },
+    {
+     "title": "*ir* — gå",
+     "items": [
+      {
+       "id": "k2.1",
+       "es": "yo voy",
+       "lv": "jeg går"
+      },
+      {
+       "id": "k2.2",
+       "es": "tú vas",
+       "lv": "du går"
+      },
+      {
+       "id": "k2.3",
+       "es": "él / ella va",
+       "lv": "han / hun går"
+      },
+      {
+       "id": "k2.4",
+       "es": "nosotros vamos",
+       "lv": "vi går"
+      },
+      {
+       "id": "k2.5",
+       "es": "vosotros vais",
+       "lv": "I går"
+      },
+      {
+       "id": "k2.6",
+       "es": "ellos / ellas van",
+       "lv": "de går"
+      }
+     ]
+    },
+    {
+     "id": "g-stav",
+     "title": "*estar de pie* — stå",
+     "items": [
+      {
+       "id": "k3.1",
+       "es": "yo estoy de pie",
+       "lv": "jeg står"
+      },
+      {
+       "id": "k3.2",
+       "es": "tú estás de pie",
+       "lv": "du står"
+      },
+      {
+       "id": "k3.3",
+       "es": "él / ella está de pie",
+       "lv": "han / hun står"
+      },
+      {
+       "id": "k3.4",
+       "es": "nosotros estamos de pie",
+       "lv": "vi står"
+      },
+      {
+       "id": "k3.5",
+       "es": "vosotros estáis de pie",
+       "lv": "I står"
+      },
+      {
+       "id": "k3.6",
+       "es": "ellos / ellas están de pie",
+       "lv": "de står"
+      }
+     ]
+    },
+    {
+     "title": "*cantar* — synge",
+     "items": [
+      {
+       "id": "k4.1",
+       "es": "yo canto",
+       "lv": "jeg synger"
+      },
+      {
+       "id": "k4.2",
+       "es": "tú cantas",
+       "lv": "du synger"
+      },
+      {
+       "id": "k4.3",
+       "es": "él / ella canta",
+       "lv": "han / hun synger"
+      },
+      {
+       "id": "k4.4",
+       "es": "nosotros cantamos",
+       "lv": "vi synger"
+      },
+      {
+       "id": "k4.5",
+       "es": "vosotros cantáis",
+       "lv": "I synger"
+      },
+      {
+       "id": "k4.6",
+       "es": "ellos / ellas cantan",
+       "lv": "de synger"
+      }
+     ]
+    },
+    {
+     "title": "Eksempler",
+     "items": [
+      {
+       "id": "p.1",
+       "es": "¿Estás de pie? Sí, estoy de pie.",
+       "lv": "Står du? Ja, jeg står."
+      },
+      {
+       "id": "p.2",
+       "es": "¿Está Alberto de pie? Sí, está de pie.",
+       "lv": "Står Alberto? Ja, han står."
+      },
+      {
+       "id": "p.3",
+       "es": "¿Está Marta de pie? Sí, está de pie.",
+       "lv": "Står Marta? Ja, hun står."
+      },
+      {
+       "id": "p.4",
+       "es": "¿Quién viene y canta? Alberto y Marta vienen y cantan.",
+       "lv": "Hvem kommer og synger? Alberto og Marta kommer og synger."
+      },
+      {
+       "id": "p.5",
+       "es": "¿Vais vosotros? Sí, vamos.",
+       "lv": "Går I? Ja, vi går."
+      },
+      {
+       "id": "p.6",
+       "es": "¿Quién está de pie y canta? Alberto y Marta están de pie y cantan.",
+       "lv": "Hvem står og synger? Alberto og Marta står og synger."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Gloser",
+   "intro": "Ordenes omtrentlige udtale er angivet i parentes med danske bogstaver. Den trykstærke stavelse er skrevet med store bogstaver. Det gælder også i de følgende lektioner.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "nosotros",
+       "ipa": "noSOtros",
+       "lv": "vi"
+      },
+      {
+       "id": "v.2",
+       "lv": "Spanske vokaler er altid korte og klare, også e og a i slutningen af et ord. Bogstavet o i *nosotros* lyder som o i ordet »foto«."
+      },
+      {
+       "id": "v.3",
+       "es": "venir",
+       "ipa": "beNIR",
+       "lv": "komme"
+      },
+      {
+       "id": "v.4",
+       "es": "ir",
+       "ipa": "ir",
+       "lv": "gå"
+      },
+      {
+       "id": "v.5",
+       "es": "estar de pie",
+       "ipa": "esTAR de PJE",
+       "lv": "stå"
+      },
+      {
+       "id": "v.6",
+       "es": "cantar",
+       "ipa": "kanTAR",
+       "lv": "synge"
+      },
+      {
+       "id": "v.7",
+       "es": "tú vienes",
+       "ipa": "tu BJEnes",
+       "lv": "du kommer"
+      },
+      {
+       "id": "v.8",
+       "es": "él viene",
+       "ipa": "el BJEne",
+       "lv": "han kommer"
+      },
+      {
+       "id": "v.9",
+       "es": "ella viene",
+       "ipa": "Æja BJEne",
+       "lv": "hun kommer"
+      },
+      {
+       "id": "v.10",
+       "es": "¿quién?",
+       "ipa": "kien",
+       "lv": "hvem?"
+      },
+      {
+       "id": "v.11",
+       "es": "sí",
+       "ipa": "si",
+       "lv": "ja"
+      },
+      {
+       "id": "v.12",
+       "es": "y",
+       "ipa": "i",
+       "lv": "og"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Udtale",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Ordenes rigtige udtale, skrevet med danske bogstaver, står i lektionerne."
+      },
+      {
+       "id": "i.2",
+       "lv": "Bogstavet v udtales ligesom b: *venir* (beNIR), *vienes* (BJEnes)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Bogstaverne ll lyder næsten som dansk j: *ella* (Æja)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Bogstaverne qu udtales som k: *quién* (kien)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatik",
+   "groups": [
+    {
+     "title": "Infinitiv",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Verbets grundform. På spansk ender den på -ar, -er eller -ir."
+      },
+      {
+       "id": "g1.2",
+       "es": "venir, ir, estar, cantar",
+       "lv": "komme, gå, være, synge"
+      }
+     ]
+    },
+    {
+     "title": "Endelser i nutid",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Fjern -ar fra verbets infinitiv, og sæt en endelse på. Eksempel: *cantar* → *cant* + endelse."
+      },
+      {
+       "id": "g2.2",
+       "es": "cant + o = canto",
+       "lv": "jeg synger"
+      },
+      {
+       "id": "g2.3",
+       "es": "cant + as = cantas",
+       "lv": "du synger"
+      },
+      {
+       "id": "g2.4",
+       "es": "cant + a = canta",
+       "lv": "han / hun synger"
+      },
+      {
+       "id": "g2.5",
+       "es": "yo → -o",
+       "lv": ""
+      },
+      {
+       "id": "g2.6",
+       "es": "tú → -as",
+       "lv": ""
+      },
+      {
+       "id": "g2.7",
+       "es": "él / ella → -a",
+       "lv": ""
+      },
+      {
+       "id": "g2.8",
+       "es": "nosotros → -amos",
+       "lv": ""
+      },
+      {
+       "id": "g2.9",
+       "es": "vosotros → -áis",
+       "lv": ""
+      },
+      {
+       "id": "g2.10",
+       "es": "ellos / ellas → -an",
+       "lv": ""
+      },
+      {
+       "id": "g2.11",
+       "lv": "*venir*, *ir* og *estar* er uregelmæssige verber. Lær deres former fra tabellerne i begyndelsen af lektionen."
+      }
+     ]
+    },
+    {
+     "title": "Eksempler",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "yo canto",
+       "lv": "jeg synger"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú cantas",
+       "lv": "du synger"
+      },
+      {
+       "id": "g3.3",
+       "es": "él canta",
+       "lv": "han synger"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros cantamos",
+       "lv": "vi synger"
+      }
+     ]
+    },
+    {
+     "title": "Spørgende sætninger",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "I spanske spørgsmål sætter man ofte verbet først. Tonefaldet og tegnene viser også, at det er et spørgsmål: ¿ i begyndelsen og ? i slutningen."
+      },
+      {
+       "id": "g4.2",
+       "es": "Tú vienes. ¿Vienes tú?",
+       "lv": "Du kommer. Kommer du?"
+      },
+      {
+       "id": "g4.3",
+       "es": "él canta — ¿canta él?",
+       "lv": "han synger — synger han?"
+      }
+     ]
+    },
+    {
+     "title": "Stedordet udelades ofte",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Verbets endelse viser allerede, hvem der gør noget, og derfor udelader man ofte *yo*, *tú*, *nosotros* osv."
+      },
+      {
+       "id": "g5.2",
+       "es": "¿Vienes? Sí, vengo.",
+       "lv": "Kommer du? Ja, jeg kommer."
+      }
+     ]
+    },
+    {
+     "title": "Forskel på personerne",
+     "items": [
+      {
+       "id": "g6.1",
+       "es": "él viene",
+       "lv": "han kommer"
+      },
+      {
+       "id": "g6.2",
+       "es": "ella viene",
+       "lv": "hun kommer"
+      },
+      {
+       "id": "g6.3",
+       "es": "ellos vienen",
+       "lv": "de kommer (også mænd og kvinder sammen)"
+      },
+      {
+       "id": "g6.4",
+       "es": "ellas vienen",
+       "lv": "de kommer (kun kvinder)"
+      },
+      {
+       "id": "g6.5",
+       "lv": "*vosotros* siger man til flere personer, som man taler med: *vosotros venís* — I kommer. Hvis alle er kvinder: *vosotras*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Oversæt",
+   "intro": "Sig det på spansk. Bagefter kan du se svaret på kortet.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kommer du?",
+       "es": "¿Vienes?",
+       "also": [
+        "¿Vienes tú?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ja, jeg kommer.",
+       "es": "Sí, vengo.",
+       "also": [
+        "Sí, yo vengo."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Hvem synger?",
+       "es": "¿Quién canta?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Marta synger.",
+       "es": "Marta canta."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Går de?",
+       "es": "¿Van ellos?",
+       "also": [
+        "¿Van?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Ja, de går.",
+       "es": "Sí, ellos van.",
+       "also": [
+        "Sí, van."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Står han?",
+       "es": "¿Está él de pie?",
+       "also": [
+        "¿Está de pie?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Ja, han står.",
+       "es": "Sí, él está de pie.",
+       "also": [
+        "Sí, está de pie."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Vi går.",
+       "es": "Nosotros vamos."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Går I?",
+       "es": "¿Vais vosotros?",
+       "also": [
+        "¿Vais?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Alberto og Marta kommer og går.",
+       "es": "Alberto y Marta vienen y van."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

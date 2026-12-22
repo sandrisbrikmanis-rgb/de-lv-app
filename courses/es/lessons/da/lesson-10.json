@@ -1,0 +1,695 @@
+{
+ "id": "lesson10",
+ "title": "Lektion 10",
+ "subtitle": "ser og estar, poder, helbred, alder og erhverv",
+ "intro": "Tiende lektion: ser og estar, poder, former i bydemåde, helbred, alder og erhverv.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialoger / sætninger",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo estoy sano.",
+       "lv": "Jeg er rask."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú estás sano.",
+       "lv": "Du er rask."
+      },
+      {
+       "id": "d.3",
+       "es": "Él está sano.",
+       "lv": "Han er rask."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella está sana.",
+       "lv": "Hun er rask."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño está sano.",
+       "lv": "Barnet er raskt."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros estamos sanos.",
+       "lv": "Vi er raske."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros estáis sanos.",
+       "lv": "I er raske."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos están sanos.",
+       "lv": "De er raske."
+      },
+      {
+       "id": "d.9",
+       "es": "Yo puedo trabajar.",
+       "lv": "Jeg kan arbejde."
+      },
+      {
+       "id": "d.10",
+       "es": "Tú puedes trabajar.",
+       "lv": "Du kan arbejde."
+      },
+      {
+       "id": "d.11",
+       "es": "Él puede trabajar.",
+       "lv": "Han kan arbejde."
+      },
+      {
+       "id": "d.12",
+       "es": "Ella puede trabajar.",
+       "lv": "Hun kan arbejde."
+      },
+      {
+       "id": "d.13",
+       "es": "El niño puede trabajar.",
+       "lv": "Barnet kan arbejde."
+      },
+      {
+       "id": "d.14",
+       "es": "Nosotros podemos trabajar.",
+       "lv": "Vi kan arbejde."
+      },
+      {
+       "id": "d.15",
+       "es": "Vosotros podéis trabajar.",
+       "lv": "I kan arbejde."
+      },
+      {
+       "id": "d.16",
+       "es": "Ellos pueden trabajar.",
+       "lv": "De kan arbejde."
+      },
+      {
+       "id": "d.17",
+       "es": "Óscar, ¡que estés sano!",
+       "lv": "Óscar, vær rask!"
+      },
+      {
+       "id": "d.18",
+       "es": "Óscar y Pedro, ¡que estéis sanos!",
+       "lv": "Óscar og Pedro, vær raske!"
+      },
+      {
+       "id": "d.19",
+       "es": "Señora García, ¡que esté sana!",
+       "lv": "Fru García, vær rask!"
+      },
+      {
+       "id": "d.20",
+       "es": "Soy un niño.",
+       "lv": "Jeg er en dreng."
+      },
+      {
+       "id": "d.21",
+       "es": "Eres una niña.",
+       "lv": "Du er en pige."
+      },
+      {
+       "id": "d.22",
+       "es": "Él es alumno.",
+       "lv": "Han er elev."
+      },
+      {
+       "id": "d.23",
+       "es": "Ella es alumna.",
+       "lv": "Hun er elev."
+      },
+      {
+       "id": "d.24",
+       "es": "¿Qué es el profesor? El profesor es un hombre.",
+       "lv": "Hvad er læreren? Læreren er en mand."
+      },
+      {
+       "id": "d.25",
+       "es": "¿Quién es un hombre? El profesor es un hombre.",
+       "lv": "Hvem er en mand? Læreren er en mand."
+      },
+      {
+       "id": "d.26",
+       "es": "¿Qué es la profesora? La profesora es una mujer.",
+       "lv": "Hvad er lærerinden? Lærerinden er en kvinde."
+      },
+      {
+       "id": "d.27",
+       "es": "¿Quién es una mujer? La profesora es una mujer.",
+       "lv": "Hvem er en kvinde? Lærerinden er en kvinde."
+      },
+      {
+       "id": "d.28",
+       "es": "¿Quién está sano? Yo estoy sano. Nosotros estamos sanos.",
+       "lv": "Hvem er rask? Jeg er rask. Vi er raske."
+      },
+      {
+       "id": "d.29",
+       "es": "¿Está sano el abuelo? No, el abuelo está enfermo. No puede trabajar.",
+       "lv": "Er bedstefar rask? Nej, bedstefar er syg. Han kan ikke arbejde."
+      },
+      {
+       "id": "d.30",
+       "es": "La abuela está sana. Puede trabajar.",
+       "lv": "Bedstemor er rask. Hun kan arbejde."
+      },
+      {
+       "id": "d.31",
+       "es": "Luis y Pedro, ¿estáis sanos? Sí, estamos sanos. Podemos estudiar con aplicación.",
+       "lv": "Luis og Pedro, er I raske? Ja, vi er raske. Vi kan studere flittigt."
+      },
+      {
+       "id": "d.32",
+       "es": "Todos los niños están sanos. Pueden estudiar con aplicación.",
+       "lv": "Alle børnene er raske. De kan studere flittigt."
+      },
+      {
+       "id": "d.33",
+       "es": "Adrián, ¿cuántos años tienes? Tengo diez años.",
+       "lv": "Adrián, hvor gammel er du? Jeg er ti år."
+      },
+      {
+       "id": "d.34",
+       "es": "¿Cuántos años tiene Ana? Ana tiene ocho años.",
+       "lv": "Hvor gammel er Ana? Ana er otte år."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Ord",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "sano",
+       "lv": "rask",
+       "ipa": "SAno"
+      },
+      {
+       "id": "v.2",
+       "es": "estoy sano",
+       "lv": "jeg er rask",
+       "ipa": "esTOI SAno"
+      },
+      {
+       "id": "v.3",
+       "es": "estás",
+       "lv": "du er",
+       "ipa": "esTAS"
+      },
+      {
+       "id": "v.4",
+       "es": "estamos",
+       "lv": "vi er",
+       "ipa": "esTAmos"
+      },
+      {
+       "id": "v.5",
+       "es": "estáis",
+       "lv": "I er",
+       "ipa": "esTAIS"
+      },
+      {
+       "id": "v.6",
+       "es": "poder",
+       "lv": "kunne",
+       "ipa": "poDER"
+      },
+      {
+       "id": "v.7",
+       "es": "puedo",
+       "lv": "jeg kan",
+       "ipa": "PUEdo"
+      },
+      {
+       "id": "v.8",
+       "es": "puedes",
+       "lv": "du kan",
+       "ipa": "PUEdes"
+      },
+      {
+       "id": "v.9",
+       "es": "puede",
+       "lv": "han kan",
+       "ipa": "PUEde"
+      },
+      {
+       "id": "v.10",
+       "es": "podemos",
+       "lv": "vi kan",
+       "ipa": "poDEmos"
+      },
+      {
+       "id": "v.11",
+       "es": "podéis",
+       "lv": "I kan",
+       "ipa": "poDÆIS"
+      },
+      {
+       "id": "v.12",
+       "es": "pueden",
+       "lv": "de kan",
+       "ipa": "PUEden"
+      },
+      {
+       "id": "v.13",
+       "es": "¡que estés sano!",
+       "lv": "vær rask!",
+       "ipa": "ke esTES SAno"
+      },
+      {
+       "id": "v.14",
+       "es": "¡que estéis sanos!",
+       "lv": "vær raske!",
+       "ipa": "ke esTÆIS SAnos"
+      },
+      {
+       "id": "v.15",
+       "es": "¡que esté sano!",
+       "lv": "vær rask! (høfligt)",
+       "ipa": "ke esTE SAno"
+      },
+      {
+       "id": "v.16",
+       "es": "el niño",
+       "lv": "dreng; barn",
+       "ipa": "el NInjo"
+      },
+      {
+       "id": "v.17",
+       "es": "el hombre",
+       "lv": "mand",
+       "ipa": "el OMbre"
+      },
+      {
+       "id": "v.18",
+       "es": "la mujer",
+       "lv": "kone, kvinde",
+       "ipa": "la muHER"
+      },
+      {
+       "id": "v.19",
+       "es": "el abuelo",
+       "lv": "bedstefar",
+       "ipa": "el aBUElo"
+      },
+      {
+       "id": "v.20",
+       "es": "la abuela",
+       "lv": "bedstemor",
+       "ipa": "la aBUEla"
+      },
+      {
+       "id": "v.21",
+       "es": "enfermo",
+       "lv": "syg",
+       "ipa": "enFERmo"
+      },
+      {
+       "id": "v.22",
+       "es": "aplicado",
+       "lv": "flittig",
+       "ipa": "apliKAdo"
+      },
+      {
+       "id": "v.23",
+       "es": "con aplicación",
+       "lv": "flittigt",
+       "ipa": "kon aplikaTHION"
+      },
+      {
+       "id": "v.24",
+       "es": "estudiar",
+       "lv": "studere, læse lektier",
+       "ipa": "estuDJAR"
+      },
+      {
+       "id": "v.25",
+       "es": "viejo",
+       "lv": "gammel",
+       "ipa": "BJEho"
+      },
+      {
+       "id": "v.26",
+       "es": "el año",
+       "lv": "år",
+       "ipa": "el Anjo"
+      },
+      {
+       "id": "v.27",
+       "es": "los años",
+       "lv": "år",
+       "ipa": "los Anjos"
+      },
+      {
+       "id": "v.28",
+       "es": "¿cuántos años tienes?",
+       "lv": "hvor gammel er du?",
+       "ipa": "KUANtos Anjos TIEnes"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Udtale",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Dansk o kan lyde forskelligt, for eksempel i »sol« og »kop«. Spansk o er altid rent, som i ordet »foto«: *poder* (poDER), *todo* (TOdo)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Spanske vokaler bliver aldrig trukket ud: Alle vokaler er korte, også i den trykstærke stavelse: *sano* (SAno), *año* (Anjo)."
+      },
+      {
+       "id": "i.3",
+       "lv": "e udtales altid midt imellem — hverken helt lukket eller helt åbent: *enfermo* (enFERmo), *mujer* (muHER)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Diftongen ue udtales i én stavelse: *puedo* (PUEdo), *abuelo* (aBUElo)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatik",
+   "groups": [
+    {
+     "title": "*ser* og *estar*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Det danske »være« svarer til to verber på spansk. *ser* — hvem eller hvad nogen er (person, erhverv, varig egenskab): *Soy un niño. Es alumno.* *estar* — hvordan nogen har det, eller hvor noget er: *Estoy sano. El abuelo está enfermo.*"
+      }
+     ]
+    },
+    {
+     "title": "*ser* — nutid",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "yo soy",
+       "lv": "jeg er"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú eres",
+       "lv": "du er"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella es",
+       "lv": "han / hun er"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros somos",
+       "lv": "vi er"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros sois",
+       "lv": "I er"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas son",
+       "lv": "de er"
+      }
+     ],
+     "id": "g-ser"
+    },
+    {
+     "title": "*estar* — nutid",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "yo estoy",
+       "lv": "jeg er"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú estás",
+       "lv": "du er"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella está",
+       "lv": "han / hun er"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros estamos",
+       "lv": "vi er"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros estáis",
+       "lv": "I er"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas están",
+       "lv": "de er"
+      }
+     ],
+     "id": "g-estar"
+    },
+    {
+     "title": "*ser* — bydemåde",
+     "items": [
+      {
+       "id": "g4.1",
+       "es": "¡sé!, ¡sed!, ¡sea!",
+       "lv": "vær!, vær! (til venner), vær! (høfligt)"
+      },
+      {
+       "id": "g4.2",
+       "lv": "Ønsket »vær rask!« udtrykker man på spansk med *que*: *¡Que estés sano!* Lær foreløbig denne form som en fast vending."
+      }
+     ],
+     "id": "g-imp"
+    },
+    {
+     "title": "*poder* — kunne",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "*poder* bøjes uregelmæssigt: I den trykstærke stavelse bliver o til ue."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo puedo",
+       "lv": "jeg kan"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú puedes",
+       "lv": "du kan"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella puede",
+       "lv": "han / hun kan"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros podemos",
+       "lv": "vi kan"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros podéis",
+       "lv": "I kan"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas pueden",
+       "lv": "de kan"
+      }
+     ],
+     "id": "g-poder"
+    },
+    {
+     "title": "Alder",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "På spansk udtrykker man alder med *tener* — »have«: *Tengo diez años.* — Jeg er ti år (ordret: jeg har ti år). Du lærer alle formerne af *tener* i lektion 11."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Oversæt",
+   "intro": "Sig det på spansk. Bagefter kan du se svaret på kortet.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Er du rask?",
+       "es": "¿Estás sano?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ja, jeg er rask.",
+       "es": "Sí, estoy sano.",
+       "also": [
+        "Sí, yo estoy sano."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Er Pablo rask?",
+       "es": "¿Está sano Pablo?",
+       "also": [
+        "¿Pablo está sano?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Nej, Pablo er ikke rask, han er syg.",
+       "es": "No, Pablo no está sano, está enfermo."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Kan han arbejde?",
+       "es": "¿Puede trabajar?",
+       "also": [
+        "¿Puede él trabajar?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Nej, han kan ikke arbejde.",
+       "es": "No, no puede trabajar."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Er bedstefar gammel?",
+       "es": "¿Es viejo el abuelo?",
+       "also": [
+        "¿El abuelo es viejo?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Ja, han er meget gammel.",
+       "es": "Sí, es muy viejo."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Bedstefar og bedstemor er meget gamle.",
+       "es": "El abuelo y la abuela son muy viejos."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Hvor gammel er Adrián?",
+       "es": "¿Cuántos años tiene Adrián?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Adrián er ni år gammel.",
+       "es": "Adrián tiene nueve años."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Hvem er du?",
+       "es": "¿Quién eres?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Jeg er en mand.",
+       "es": "Soy un hombre."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Er han lærer?",
+       "es": "¿Es profesor?",
+       "also": [
+        "¿Él es profesor?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Nej, han er arbejder.",
+       "es": "No, es obrero."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Hvad er læreren?",
+       "es": "¿Qué es el profesor?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Læreren er en mand.",
+       "es": "El profesor es un hombre."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Hvad er lærerinden?",
+       "es": "¿Qué es la profesora?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Lærerinden er en kvinde.",
+       "es": "La profesora es una mujer."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Hvem kan arbejde?",
+       "es": "¿Quién puede trabajar?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Vi kan alle arbejde.",
+       "es": "Todos podemos trabajar."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
