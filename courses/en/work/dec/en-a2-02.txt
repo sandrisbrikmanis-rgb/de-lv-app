@@ -1,0 +1,450 @@
+a2:450|passenger|c
+a2:451|ticket machine|c
+a2:452|journey|c||PAIR|journey = brauciens; trip = izbraukums (a1:707); travel – neskaitāms
+a2:453|escalator|c
+a2:454|vehicle|c
+a2:455|case|c
+a2:456|fall|v||FORM|fall – fell – fallen
+a2:457|fold|v
+a2:458|marital status|u
+a2:459|fan|c
+a2:460|catch|v||FORM|catch – caught – caught
+a2:461|dye|v|R2-SYN|PAIR|dye = krāsot matus, audumu; paint = krāsot ar krāsu (a1:391)
+a2:462|coloured pencil|c
+a2:463|farm|c
+a2:464|fist|c
+a2:465|badminton|u
+a2:466|sweep|v||FORM|sweep – swept – swept
+a2:467|be missing • lack|v|R1||something is missing; he lacks time
+a2:468|celebration|c
+a2:469|end of work|u|||darba dienas beigas; after work = pēc darba; finish work = beigt darbu
+a2:470|celebrate|v
+a2:471|public holiday|c|R2-SYN||holiday viens pats biežāk = brīvdienas, atvaļinājums (a1:695)
+a2:472|fine • exquisite|adj|R1||fine = smalks; exquisite = izsmalcināts
+a2:473|enemy|c
+a2:474|field|c
+a2:475|fur|u|||dzīvnieka spalva, kažokāda; kažoks (apģērbs) = fur coat
+a2:476|windowsill|c
+a2:477|holiday home|c
+a2:478|distant|adj
+a2:479|prepared • willing|adj|R1||prepared to do something; gatavs (pabeigts) = ready (a1:183)
+a2:480|ready meal|c
+a2:481|solid • firm|adj|R1||solid = ne šķidrs; firm = stingrs
+a2:482|hard disk|c
+a2:483|fat|u
+a2:484|fire|c
+a2:485|fire extinguisher|c
+a2:486|lighter|c
+a2:487|spruce|c||PAIR|spruce = egle; fir = baltegle
+a2:488|fever|c
+a2:489|figure|c|||figure ir arī skaitlis
+a2:490|fillet|c
+a2:491|film|v
+a2:492|fish|v
+a2:493|fisherman|c||FORM|fisherman – fishermen
+a2:494|fish soup|u
+a2:495|flat • shallow|adj|R1||flat = plakans; shallow = sekls
+a2:496|bottle opener|c
+a2:497|stain • spot|c|R1||stain = netīrs traips; spot = plankums
+a2:498|hard-working • diligent|adj|R1
+a2:499|fly • bow tie|c|R1||fly = muša; bow tie = tauriņš (kaklasaite)
+a2:500|tile|c
+a2:501|flea market|c
+a2:502|flight|c
+a2:503|airport|c
+a2:504|airfield|c
+a2:505|hallway|c|R2-SYN
+a2:506|whisper|v
+a2:507|blow-dry|v
+a2:508|follow|v
+a2:509|following|adj
+a2:510|shape • form|c|R1|PAIR|shape = ārējā forma; form = veids; veidlapa → a2:512
+a2:511|shape|v|HOM||veidot, piešķirt formu; lietvārds shape → a2:510
+a2:512|form|c|HOM||veidlapa; veids → a2:510
+a2:513|away|adv
+a2:514|go away|v||FORM|go away – went away – gone away
+a2:515|photographer|c||PAIR|photographer = fotogrāfs; photograph = fotogrāfija (attēls)
+a2:516|photograph|c|R2-SYN|PAIR|attēls; photography = fotografēšana; photo → a1:195
+a2:517|questionnaire|c
+a2:518|outdoor swimming pool|c
+a2:519|freedom|u
+a2:520|foreign • unfamiliar|adj|R1||foreign = svešzemju; unfamiliar = nepazīstams; strange = dīvains
+a2:521|foreign language|c
+a2:522|joy|u
+a2:523|please|v|HOM||iepriecināt; „lūdzu” → a1:93; be pleased = priecāties
+a2:524|friendship|c
+a2:525|peace|u
+a2:526|cemetery|c
+a2:527|be cold • freeze|v|R1|FORM|man salst = I'm cold; freeze – froze – frozen
+a2:528|hairdresser|c
+a2:529|do somebody's hair|v|R3-EXPR|FORM|? vārdnīcā nav apstiprināts; do – did – done; arī style
+a2:530|hairstyle|c
+a2:531|glad|adj|R2-SYN
+a2:532|joyful|adj|R2-SYN||arī cheerful (a1:385)
+a2:533|frog|c
+a2:534|fruit|u|DUP||a1:693; viens auglis = a piece of fruit
+a2:535|fruit juice|u
+a2:536|earlier • former|adv|R1|USAGE|earlier = agrāk; former = bijušais; „agrāk mēdza” = used to
+a2:537|fox|c
+a2:538|feel|v||FORM|feel – felt – felt
+a2:539|lead|v||FORM|lead – led – led
+a2:540|fill|v
+a2:541|fountain pen|c|||tintes pildspalva; lodīšu → a2:849
+a2:542|function|v|R2-SYN||sarunā biežāk work: it doesn't work
+a2:543|terrible|adj
+a2:544|football pitch|c
+a2:545|footballer|c
+a2:546|floor|c
+a2:547|pedestrian|c
+a2:548|pavement • footpath|c|R1||pavement = ietve; footpath = gājēju ceļš
+a2:549|feed|v||FORM|feed – fed – fed
+a2:550|gallery|c
+a2:551|passage • course|c|R1||passage = gaitenis; course = ēdiena kārta; gaita = walk
+a2:552|goose|c||FORM|goose – geese
+a2:553|at all • cooked|adv|R1||not at all = pavisam ne; cooked = gatavs (ēdiens), arī done
+a2:554|cloakroom • dressing room|c|R1|FALSE|cloakroom = garderobe; dressing room = ģērbtuve; wardrobe = skapis
+a2:555|curtain|c
+a2:556|gardener|c
+a2:557|gas|u
+a2:558|alley|c
+a2:559|biscuits • pastries|pl|R1||cepumi (a1:309) un konditorejas izstrādājumi
+a2:560|building|c
+a2:561|birthday|c
+a2:562|thought|c|||doma; ideja → a2:698
+a2:563|poem|c
+a2:564|danger|c
+a2:565|dangerous|adj|||riskants = risky
+a2:566|prison|c
+a2:567|feeling|c|||jūtas = feelings
+a2:568|area • neighbourhood|c|R1||area = apvidus; neighbourhood = apkaime
+a2:569|object • subject|c|R1|PAIR|object = priekšmets; subject = temats
+a2:570|opposite • towards|prep|R1||opposite = pretī; towards = pret (kādu)
+a2:571|secret|c
+a2:572|belong|v||USAGE|belong to: it belongs to me
+a2:573|violin|c
+a2:574|common • joint|adj|R1
+a2:575|cosy|adj
+a2:576|exact • exactly|adj|R1||exact = precīzs; exactly = tieši, precīzi
+a2:577|geography|u
+a2:578|luggage|u||USAGE|nav daudzskaitļa: a piece of luggage
+a2:579|straight|adj
+a2:580|dish • court|c|R1||dish = ēdiens; court = tiesa
+a2:581|shop|c|DUP||a1:349
+a2:582|present • gift|c|R1|FALSE|gift = dāvana; vācu Gift = inde (poison)
+a2:583|dishes|pl|||trauki; viens dish arī ēdiens (a2:580)
+a2:584|taste|c
+a2:585|brothers and sisters • siblings|pl|DUP||a1:234
+a2:586|law|c
+a2:587|conversation|c
+a2:588|striped|adj
+a2:589|separate • separately|adj|R1||separate = atsevišķs, šķirts; separately = atsevišķi
+a2:590|weight|u
+a2:591|win|v||FORM|win – won – won
+a2:592|ordinary|adj
+a2:593|spice|c
+a2:594|water • pour|v|R1||water = laistīt (augus); pour = liet
+a2:595|smooth • slippery|adj|R1||smooth = gluds; slippery = slidens
+a2:596|congratulations|pl||USAGE|parasti daudzskaitlī: congratulations on …
+a2:597|mulled wine|u
+a2:598|gold|u
+a2:599|god|c|||kristietības Dievs = God (lielais burts)
+a2:600|dig|v||FORM|dig – dug – dug
+a2:601|free of charge|adv|R3-EXPR
+a2:602|congratulate|v||USAGE|congratulate somebody on something
+a2:603|border|c
+a2:604|semolina|u
+a2:605|barbecue • grill|c|R1
+a2:606|reason|c
+a2:607|primary school|c
+a2:608|goulash|u
+a2:609|rubber|u|HOM||materiāls; dzēšgumija → a1:489
+a2:610|belt|c
+a2:611|voucher • coupon|c|R1
+a2:612|physical exercise|u||FALSE|gymnastics = vingrošana kā sporta veids
+a2:613|hairbrush|c
+a2:614|haircut|c
+a2:615|hair clip|c
+a2:616|mince|u
+a2:617|port • harbour|c|R1
+a2:618|porridge oats|pl
+a2:619|cockerel|c
+a2:620|chicken|u|HOM||vistas gaļa; vista → a1:326; dzīvs cālis = chick
+a2:621|semi-final|c
+a2:622|half-time|u
+a2:623|hall|c
+a2:624|indoor swimming pool|c
+a2:625|stop|int|HOM
+a2:626|hammer|c
+a2:627|hamster|c
+a2:628|handball|u
+a2:629|hand luggage|u
+a2:630|trader • dealer|c|R1
+a2:631|hang|v||FORM|hang – hung – hung
+a2:632|dumbbell|c
+a2:633|hard|adj|||ciets un grūts
+a2:634|hare|c||PAIR|hare = zaķis; rabbit = trusis
+a2:635|ugly|adj
+a2:636|frequently|adv|R2-SYN||biežāk often (a1:461)
+a2:637|central station|c|||arī main station
+a2:638|main thing|c
+a2:639|mainly|adv
+a2:640|family doctor|c|||Lielbritānijā parasti GP
+a2:641|housewife|c||FORM|housewife – housewives
+a2:642|skin|u
+a2:643|lift|v
+a2:644|yeast|u
+a2:645|bilberry|c||PAIR|bilberry = meža mellene; blueberry = krūmmellene
+a2:646|cure • heal|v|R1|PAIR|cure = izārstēt; heal = dziedēt; treat = ārstēt
+a2:647|home • shelter|c|R1||home = mājoklis; shelter = patversme
+a2:648|heat|v
+a2:649|heating|u
+a2:650|bright • light|adj|R1
+a2:651|over here|adv|DUP||a2:663 hierher
+a2:652|out|adv
+a2:653|cooker|c||FALSE|cooker = plīts; pavārs = cook (a1:340)
+a2:654|in|adv|HOM||iekšā (virziens): come in!
+a2:655|herring|c
+a2:656|marvellous|adj|R2-SYN
+a2:657|around|adv|HOM||apkārt; prievārds → a1:611
+a2:658|down|adv
+a2:659|download|v
+a2:660|heart|c
+a2:661|warm • cordial|adj|R1||warm welcome = sirsnīga uzņemšana
+a2:662|witch|c
+a2:663|over here|adv|R3-EXPR||šurp: come over here; here → a1:282
+a2:664|raspberry|c
+a2:665|sky|c||PAIR|sky = debess; heaven = debesis (reliģijā)
+a2:666|there|adv|DUP||a1:126
+a2:667|out|adv|DUP||a2:652
+a2:668|in|adv|DUP||a2:654
+a2:669|go in|v||FORM|go in – went in – gone in; arī enter
+a2:670|fall over|v|R2-SYN|FORM|fall over – fell over – fallen over
+a2:671|at the back|adv|R3-EXPR
+a2:672|down|adv|DUP||a2:658
+a2:673|go down|v||FORM|go down – went down – gone down
+a2:674|wedding|c
+a2:675|hockey|u||FALSE|Lielbritānijā lauka hokejs; ledus hokejs = ice hockey
+a2:676|hope|v
+a2:677|hope|c
+a2:678|polite|adj|DUP||a1:286
+a2:679|height|c
+a2:680|higher|adj
+a2:681|wood|u
+a2:682|home page|c
+a2:683|trouser leg|c
+a2:684|braces|pl||FORM|a pair of braces; braces ir arī zobu breketes
+a2:685|hotel|c
+a2:686|hill|c
+a2:687|humour|u||USAGE|humora izjūta = a sense of humour
+a2:688|dog food|u
+a2:689|barking|u
+a2:690|dog hair|u|||? vārdnīcā nav apstiprināts (caurskatāms salikums)
+a2:691|kennel|c
+a2:692|dog breed|c|||arī breed of dog
+a2:693|hunger|u||USAGE|man gribas ēst = I'm hungry
+a2:694|starve • go hungry|v|R1|FORM|go – went – gone
+a2:695|hop|v
+a2:696|cough|c
+a2:697|hut|c|||suņu būda = kennel (a2:691)
+a2:698|idea|c
+a2:699|hedgehog|c
+a2:700|snack|c
+a2:701|immense|adj
+a2:702|by • while|conj|R1|USAGE|by + -ing: by doing; while = kamēr
+a2:703|information|u|DUP||a1:710
+a2:704|inform|v
+a2:705|inside|adv
+a2:706|especially|adv
+a2:707|insect|c
+a2:708|island|c
+a2:709|in total • altogether|adv|R1|PAIR|altogether = pavisam; all together = visi kopā
+a2:710|instrument|c
+a2:711|intelligent|adj
+a2:712|interesting|adj||PAIR|interesting = interesants; interested = ieinteresēts
+a2:713|interest|c
+a2:714|internet|u||USAGE|the internet; on the internet
+a2:715|meanwhile|adv
+a2:716|some • any|det|R1|PAIR|any – jautājumos un noliegumos
+a2:717|something|pron|DUP||a1:169
+a2:718|somehow|adv
+a2:719|somewhere|adv
+a2:720|somewhere|adv|DUP||a2:719
+a2:721|jacket|c
+a2:722|suit jacket|c|R2-SYN
+a2:723|annually|adv|||arī every year
+a2:724|jazz|u
+a2:725|per|prep|||pa, uz (katru); jebkad → a2:728 ever
+a2:726|every time|adv|R3-EXPR
+a2:727|however|adv
+a2:728|ever|adv
+a2:729|bath|v|HOM|PAIR|bath the baby = vannot; lietvārds bath → a1:64
+a2:730|that|det|HOM||tas, tā; saiklis „ka” → a1:130
+a2:731|current|adj||FALSE|current = pašreizējais; actual = faktiskais
+a2:732|temporary job|c
+a2:733|do casual work|v|R3-EXPR|FORM|do – did – done
+a2:734|jog|v
+a2:735|jogging|u
+a2:736|yogurt|u
+a2:737|redcurrant|c|||upene = blackcurrant; currant arī maza rozīne
+a2:738|youth|u
+a2:739|boy|c
+a2:740|cable|c
+a2:741|beetle|c
+a2:742|coffee vending machine|c|R2-SYN||? salikums nav apstiprināts; PONS: coffee machine, vending machine
+a2:743|coffee bean|c
+a2:744|coffee house|c|R2-SYN||biežāk café (a1:121)
+a2:745|coffee pot|c
+a2:746|coffee machine|c
+a2:747|ground coffee|u
+a2:748|coffee grounds|pl
+a2:749|cocoa|u
+a2:750|calf|c||FORM|calf – calves
+a2:751|cold|adj|HOM||auksts
+a2:752|cold|u|HOM|USAGE|the cold = aukstums; a cold = iesnas
+a2:753|camel|c
+a2:754|comb|c
+a2:755|comb|v
+a2:756|channel • canal|c|R1|PAIR|channel = TV kanāls; canal = ūdens kanāls
+a2:757|rabbit|c
+a2:758|jug|c
+a2:759|grasp|v|R2-SYN||saprast; parasti understand (a1:621)
+a2:760|chapter|c
+a2:761|baseball cap|c|R2-SYN||cepure ar nagu; cepure → a1:425 cap
+a2:762|broken|adj
+a2:763|break|v|HOM|FORM|break – broke – broken
+a2:764|toffee • caramel|c|R1
+a2:765|karate|u
+a2:766|card|c||PAIR|card = karte, kartīte; ģeogrāfiskā karte = map (a2:859)
+a2:767|mashed potatoes|pl
+a2:768|crisps|pl||FALSE|Lielbritānijā chips = frī kartupeļi
+a2:769|potato dumpling|c|||? salikums vārdnīcās nav apstiprināts
+a2:770|cheesecake|c
+a2:771|casino|c
+a2:772|till • checkout|c|R1||till = kases aparāts; checkout = kase lielveikalā
+a2:773|cassette|c
+a2:774|cashier|c
+a2:775|box|c
+a2:776|catalogue|c
+a2:777|chew|v
+a2:778|purchase|c
+a2:779|buyer|c
+a2:780|department store|c
+a2:781|chewing gum|u
+a2:782|hardly • barely|adv|R1|PAIR|hard = smagi; hardly = gandrīz nemaz
+a2:783|kefir|u
+a2:784|under no circumstances|adv|R3-EXPR
+a2:785|cellar|c||PAIR|cellar = pagrabs; basement = pagrabstāvs
+a2:786|waiter|c
+a2:787|know|v|DUP||a1:311
+a2:788|know|v|DUP||a1:311
+a2:789|get to know|v|R3-EXPR|FORM|get – got – got
+a2:790|guy|c|||sarunvaloda
+a2:791|candle|c
+a2:792|ketchup|u
+a2:793|keyboard|c
+a2:794|paediatrician|c
+a2:795|children's programme|c|||? salikums vārdnīcās nav apstiprināts
+a2:796|children's home|c
+a2:797|pram|c|||pram – guļamie; pushchair – sēžamie ratiņi
+a2:798|childhood|u
+a2:799|cinema|c
+a2:800|kiosk|c
+a2:801|cherry|c
+a2:802|pillow • cushion|c|R1|PAIR|pillow = gultas spilvens; cushion = dīvānspilvens
+a2:803|pillowcase|c
+a2:804|crate|c|R2-SYN
+a2:805|clear|adj
+a2:806|piano|c||FORM|vienskaitlis: a piano; daudzskaitlis pianos
+a2:807|glue|v
+a2:808|glue stick|c
+a2:809|dress|v|HOM||ģērbt; kleita → a1:337
+a2:810|clothing|u|R2-SYN||a piece of clothing = apģērba gabals
+a2:811|minibus|c
+a2:812|allotment|c
+a2:813|small change|u
+a2:814|climb|v||USAGE|b neizrunā
+a2:815|click|v
+a2:816|bell • doorbell|c|R1
+a2:817|ring|v||FORM|ring – rang – rung
+a2:818|knock|v||USAGE|k neizrunā; knock on the door
+a2:819|club|c
+a2:820|nibble • gnaw|v|R1||nibble = našķēties; gnaw = grauzt (kaulu)
+a2:821|knee|c
+a2:822|kneel|v||FORM|kneel – knelt – knelt
+a2:823|bone|c
+a2:824|button|c
+a2:825|suitcase|c
+a2:826|sweet • chocolate|c|R1||sweet = konfekte; chocolate = šokolādes konfekte
+a2:827|king|c
+a2:828|queen|c
+a2:829|contact|c
+a2:830|account|c
+a2:831|headache|c||USAGE|vienskaitlis: I have a headache
+a2:832|copy|c
+a2:833|basket|c
+a2:834|grain|c
+a2:835|body|c
+a2:836|corridor|c
+a2:837|for free|adv|R3-EXPR
+a2:838|skirt suit|c|R2-SYN|FALSE|costume = tērps (teātrī, karnevālā)
+a2:839|strength|u||PAIR|strength = fizisks spēks; power = vara, jauda
+a2:840|motorcycle|c
+a2:841|ill|adj
+a2:842|hospital|c
+a2:843|illness • disease|c|R1
+a2:844|credit card|c
+a2:845|circle|c
+a2:846|cross|c
+a2:847|war|c
+a2:848|bullet • sphere|c|R1||bullet = lode; sphere = sfēra; bumba = ball (a1:71)
+a2:849|ballpoint pen|c|||Lielbritānijā arī biro
+a2:850|cool|adj
+a2:851|chill|v
+a2:852|art|u
+a2:853|artist|c
+a2:854|short|adj
+a2:855|soft toy|c
+a2:856|situation|c
+a2:857|bed sheet|c|R2-SYN||bieži vienkārši sheet
+a2:858|lamb|c
+a2:859|map|c||FALSE|map = karte; mape = folder
+a2:860|length|c
+a2:861|boredom|u
+a2:862|bore|v
+a2:863|noise|u
+a2:864|mood|c
+a2:865|ring|v|DUP||a2:817
+a2:866|alive • living|adj|R1|USAGE|alive ne lietvārda priekšā: he is alive; a living thing
+a2:867|groceries|pl|R2-SYN||pārtikas preces; ēdiens, pārtika = food (a1:691)
+a2:868|grocery shop|c
+a2:869|lick|v
+a2:870|leather|u||PAIR|leather = izstrādāta āda; skin = āda (a2:642)
+a2:871|single|adj
+a2:872|empty|v|HOM||iztukšot; tukšs → a1:362
+a2:873|textbook|c
+a2:874|teach|v||FORM|teach – taught – taught
+a2:875|suffering • grief|u|R1||suffering = ciešanas; grief = bēdas
+a2:876|suffer|v||USAGE|suffer from something
+a2:877|lend • borrow|v|R1|PAIR|lend = aizdot; borrow = aizņemties; lend – lent
+a2:878|manage|v|R2-SYN||vadīt uzņēmumu, nodaļu; lead → a2:539
+a2:879|manager|c
+a2:880|management|u
+a2:881|steering wheel|c
+a2:882|reader|c
+a2:883|shine|v||FORM|shine – shone – shone
+a2:884|rather|adv||USAGE|I'd rather go = es labāk ietu
+a2:885|darling • favourite|c|R1
+a2:886|deliver|v
+a2:887|delivery|c
+a2:888|be located|v|R3-EXPR||atrasties; gulēt (horizontāli) = lie (a1:377)
+a2:889|lay|v||FORM|lay – laid – laid; nejaukt ar lie – lay – lain
+a2:890|line|c
+a2:891|lip|c
+a2:892|lipstick|c
+a2:893|literature|u
+a2:894|praise|v
+a2:895|hole|c
+a2:896|logo|c
+a2:897|restaurant • pub|c|R1|FALSE|local = vietējais
+a2:898|loose|adj||PAIR|loose = vaļīgs; lose = zaudēt; „kas notiek?” = what's going on?
+a2:899|set off|v||FORM|set off – set off – set off

@@ -1,0 +1,413 @@
+a2:1350|player|c
+a2:1351|playground|c
+a2:1352|spider|c
+a2:1353|pencil sharpener|c
+a2:1354|sport|u
+a2:1355|type of sport|c|R3-EXPR
+a2:1356|athlete|c||USAGE|GB athlete bieži = vieglatlēts
+a2:1357|jump|v
+a2:1358|rinse|v
+a2:1359|state|c|DUP||tas pats, kas a1:697 Staat
+a2:1360|stadium|c
+a2:1361|start|c
+a2:1362|take off|v|R2-SYN|FORM|take – took – taken; par lidmašīnu; sacensībās: start
+a2:1363|station|c
+a2:1364|take place|v|R3-EXPR|FORM|take – took – taken
+a2:1365|traffic jam|c
+a2:1366|dust|u||FORM|nav daudzskaitļa
+a2:1367|dusty|adj
+a2:1368|vacuum cleaner|c
+a2:1369|be amazed|v|R3-EXPR|USAGE|be amazed at / by
+a2:1370|plug|c
+a2:1371|stand|v|DUP||tas pats, kas a1:576 stehen
+a2:1372|put upright|v|R3-EXPR|FORM|put – put – put
+a2:1373|come to a stop|v|R3-EXPR|FORM|come – came – come; īsāk: stop
+a2:1374|standard lamp|c
+a2:1375|steal|v||FORM|steal – stole – stolen
+a2:1376|climb • rise|v|R1|FORM|rise – rose – risen
+a2:1377|stone|c
+a2:1378|spot|c|R2-SYN|PAIR|place / spot: spot = konkrēta vieta
+a2:1379|stamp|c
+a2:1380|die|v||FORM|die – died – died; dying (ar y)
+a2:1381|steer|v||PAIR|steer = stūrēt; vadīt auto = drive
+a2:1382|boot|c
+a2:1383|style|c
+a2:1384|silent • calm|adj|R1
+a2:1385|voice|c
+a2:1386|be right • match|v|R1|USAGE|Stimmt! = That's right!
+a2:1387|stink|v||FORM|stink – stank – stunk
+a2:1388|forehead|c
+a2:1389|walking stick|c
+a2:1390|fabric • substance|c|R1|FALSE|fabric = audums, nevis fabrika
+a2:1391|proud|adj||USAGE|proud of
+a2:1392|stop|v|DUP||tas pats, kas a1:31 anhalten
+a2:1393|stork|c
+a2:1394|disturb|v
+a2:1395|punishment|c
+a2:1396|beach|c
+a2:1397|road traffic|u
+a2:1398|bunch of flowers|c|R3-EXPR
+a2:1399|stroke|v
+a2:1400|match|c|HOM||sērkociņš; saskanēt → a2:1386
+a2:1401|argument|c||FALSE|argument = strīds; arī arguments
+a2:1402|stress|u
+a2:1403|knit|v
+a2:1404|stocking|c
+a2:1405|study|v||USAGE|study = studēt un mācīties
+a2:1406|south|u||USAGE|in the south
+a2:1407|sum|c
+a2:1408|sweater|c|R2-SYN||džemperis: jumper → a1:485
+a2:1409|system|c
+a2:1410|tobacco|u
+a2:1411|table|c|HOM||tabula; galds → a1:599
+a2:1412|tray|c||FALSE|Tablett = tray; tablet = tablete
+a2:1413|tablet|c|HOM||tablete; planšetdators → a2:1731
+a2:1414|blackboard • plaque|c|R1
+a2:1415|daily|adv
+a2:1416|valley|c
+a2:1417|petrol station|c
+a2:1418|fir tree|c
+a2:1419|Christmas tree|c
+a2:1420|dance|c
+a2:1421|wallpaper|u
+a2:1422|paperback|c
+a2:1423|pigeon|c
+a2:1424|swap|v||PAIR|swap / exchange
+a2:1425|taxi rank|c
+a2:1426|technology|u
+a2:1427|tea bag|c
+a2:1428|teapot|c
+a2:1429|part • component|c|R1
+a2:1430|share • divide|v|R1|PAIR|share = dalīties; divide = sadalīt
+a2:1431|phone call|c
+a2:1432|temperature|c
+a2:1433|tennis court|c
+a2:1434|tennis racket|c
+a2:1435|carpet|c
+a2:1436|appointment • deadline|c|R1|PAIR|tikšanās: appointment; termiņš: deadline
+a2:1437|theatre|c
+a2:1438|topic|c
+a2:1439|thermometer|c
+a2:1440|ticket|c|DUP||tas pats, kas a1:733 Fahrkarte
+a2:1441|deep • low|adj|R1
+a2:1442|ink|u
+a2:1443|carpenter|c
+a2:1444|table tennis|u
+a2:1445|toast|u||USAGE|a slice of toast
+a2:1446|death|u
+a2:1447|great|adj
+a2:1448|top|c
+a2:1449|pot|c
+a2:1450|gate • goal|c|R1||sētā: gate; futbolā: goal
+a2:1451|gateau|c||FORM|daudzskaitlis: gateaux; Kuchen → cake
+a2:1452|goalkeeper|c
+a2:1453|dead|adj||PAIR|dead (miris) / died (nomira)
+a2:1454|total • totally|adj|R1
+a2:1455|tourist|c
+a2:1456|carry|v||PAIR|carry = nest; wear = valkāt
+a2:1457|coach|c||FALSE|GB trainers = sporta apavi
+a2:1458|train|v|HOM||trenēties; vilciens → a1:671
+a2:1459|training|u
+a2:1460|tractor|c
+a2:1461|tear|c
+a2:1462|bunch of grapes|c|R3-EXPR
+a2:1463|grape juice|u
+a2:1464|dream|c
+a2:1465|dream|v||FORM|dreamed vai dreamt
+a2:1466|sad|adj
+a2:1467|meet|v||FORM|meet – met – met
+a2:1468|meeting point|c
+a2:1469|trick|c
+a2:1470|dry|adj|HOM
+a2:1471|dry|v|HOM
+a2:1472|drum|c
+a2:1473|drop|c
+a2:1474|headscarf|c||FORM|daudzskaitlis: headscarves
+a2:1475|tulip|c
+a2:1476|tunnel|c
+a2:1477|tower|c
+a2:1478|do gymnastics|v|R3-EXPR|FORM|do – did – done
+a2:1479|paper bag|c|R2-SYN||bag → a1:589
+a2:1480|type|c
+a2:1481|practise|v||PAIR|practise (darb. v.) / practice (lietv.)
+a2:1482|stay overnight|v|R3-EXPR
+a2:1483|surprise|v
+a2:1484|heading|c||PAIR|heading (nodaļai) / title (grāmatai) / headline (avīzē)
+a2:1485|translate|v
+a2:1486|left • remaining|adj|R1
+a2:1487|exercise • practice|c|R1
+a2:1488|shore • bank|c|R1|PAIR|jūras, ezera: shore; upes: bank
+a2:1489|hug|v
+a2:1490|for free • in vain|adv|R1
+a2:1491|change trains|v|R3-EXPR||arī change buses; īsāk: change
+a2:1492|exchange|v
+a2:1493|move house|v|R3-EXPR
+a2:1494|unpleasant|adj
+a2:1495|unknown|adj
+a2:1496|accident|c
+a2:1497|roughly|adv|R2-SYN
+a2:1498|university|c||USAGE|a university (ne an)
+a2:1499|impossible|adj
+a2:1500|lesson|c
+a2:1501|teach|v||FORM|teach – taught – taught
+a2:1502|difference|c
+a2:1503|sign|v
+a2:1504|signature|c
+a2:1505|saucer|c
+a2:1506|on the way|adv|R3-EXPR
+a2:1507|holiday|c|DUP||tas pats, kas a1:695 Urlaub
+a2:1508|forbid|v||FORM|forbid – forbade – forbidden
+a2:1509|connect • bandage|v|R1
+a2:1510|forbidden|adj
+a2:1511|spend|v|HOM|FORM|spend – spent – spent; laiku; naudu → a2:1644
+a2:1512|earn|v
+a2:1513|forget|v||FORM|forget – forgot – forgotten
+a2:1514|sale|c
+a2:1515|traffic|u||FORM|nav daudzskaitļa
+a2:1516|traffic lights|pl||FORM|parasti daudzskaitlī
+a2:1517|means of transport|c|R3-EXPR|FORM|daudzskaitlis tāds pats
+a2:1518|demand|v
+a2:1519|leave|v|HOM|FORM|leave – left – left; atstāt, ļaut → a1:356
+a2:1520|miss|v||USAGE|miss the bus = nokavēt autobusu
+a2:1521|crazy|adj
+a2:1522|various|adj
+a2:1523|disappear|v
+a2:1524|promise|c
+a2:1525|hide|v||FORM|hide – hid – hidden
+a2:1526|video|c
+a2:1527|quarter|c
+a2:1528|business card|c
+a2:1529|visa|c
+a2:1530|vitamin|c
+a2:1531|volleyball|u
+a2:1532|wholemeal bread|u
+a2:1533|past|adv
+a2:1534|prepare|v
+a2:1535|the day before yesterday|adv|R3-EXPR
+a2:1536|curtain|c
+a2:1537|read aloud|v|R3-EXPR|FORM|read – read – read
+a2:1538|late morning|c|R2-SYN||? PONS: morning; precizēts, jo morning = Morgen (a1:418)
+a2:1539|at the front|adv|R3-EXPR
+a2:1540|suggestion|c
+a2:1541|careful|adj
+a2:1542|introduce|v||USAGE|introduce sb to sb
+a2:1543|advantage|c
+a2:1544|forward|adv
+a2:1545|scales|pl||FORM|svari – daudzskaitlī
+a2:1546|awake|adj
+a2:1547|grow|v||FORM|grow – grew – grown
+a2:1548|carriage|c|R2-SYN||vagons; automašīna: car → a1:63
+a2:1549|choose|v||FORM|choose – chose – chosen
+a2:1550|true|adj
+a2:1551|while|conj||PAIR|while + teikums; during + lietvārds
+a2:1552|truth|u
+a2:1553|probably|adv
+a2:1554|hike|v
+a2:1555|goods|pl||FORM|tikai daudzskaitlī
+a2:1556|warmth|u
+a2:1557|warn|v
+a2:1558|washbasin|c
+a2:1559|laundry|u
+a2:1560|washing machine|c
+a2:1561|watermelon|c
+a2:1562|change|v
+a2:1563|wake|v||FORM|wake – woke – woken; arī wake up
+a2:1564|alarm clock|c
+a2:1565|way • path|c|DUP||tas pats, kas a1:647 Weg
+a2:1566|because of|prep|R3-EXPR|PAIR|because of + lietvārds; because + teikums
+a2:1567|drive away|v||FORM|drive – drove – driven
+a2:1568|sore|adj
+a2:1569|hurt|v||FORM|hurt – hurt – hurt
+a2:1570|soft|adj
+a2:1571|soft-boiled|adj
+a2:1572|grape|c
+a2:1573|manner|c|R2-SYN||auf diese Weise = in this way
+a2:1574|white bread|u
+a2:1575|far • wide|adj|R1|FORM|far – further – furthest
+a2:1576|further|adv
+a2:1577|advertising|u||PAIR|advertising (vispār) / advertisement (viena reklāma)
+a2:1578|throw|v||FORM|throw – threw – thrown
+a2:1579|workshop|c||USAGE|darbnīca; auto remontam: garage
+a2:1580|tool|c
+a2:1581|value|c
+a2:1582|waistcoat|c||FALSE|GB vest = apakškrekls
+a2:1583|west|u||USAGE|in the west
+a2:1584|weather report|c
+a2:1585|repeat|v
+a2:1586|reunion|c
+a2:1587|weigh|v
+a2:1588|meadow|c
+a2:1589|why|adv|DUP||tas pats, kas a1:643 warum
+a2:1590|game|u|HOM||medījums; spēle → a1:571
+a2:1591|will|c|HOM|FALSE|will = griba; ich will = I want
+a2:1592|welcome|adj
+a2:1593|windy|adj
+a2:1594|wave|v
+a2:1595|draw|v||FORM|draw – drew – drawn
+a2:1596|goat|c
+a2:1597|pull|v
+a2:1598|aim|c|R2-SYN||arī goal; goal = vārti → a2:1450
+a2:1599|fairly|adv||PAIR|fairly / quite / rather
+a2:1600|digit|c
+a2:1601|circus|c
+a2:1602|plait|c
+a2:1603|be closed|v|R3-EXPR
+a2:1604|prepare food|v|R3-EXPR
+a2:1605|cover|v
+a2:1606|satisfied|adj||USAGE|satisfied with
+a2:1607|home|u
+a2:1608|listen to|v|R2-SYN|PAIR|hear = dzirdēt; listen to = klausīties
+a2:1609|future|c||USAGE|in the future
+a2:1610|finally • last|adv|R1
+a2:1611|to begin with|adv|R3-EXPR
+a2:1612|put on weight|v|R3-EXPR|FORM|put – put – put
+a2:1613|tongue|c
+a2:1614|give back|v||FORM|give – gave – given
+a2:1615|come back|v||FORM|come – came – come
+a2:1616|currently|adv
+a2:1617|spectator|c||PAIR|sportā: spectator; TV: viewer
+a2:1618|secondly|adv
+a2:1619|twin|c
+a2:1620|see|v|DUP||tas pats, kas a1:539 sehen
+a2:1621|look|v|DUP||tas pats, kas a1:510 schauen
+a2:1622|watch|v|R2-SYN|PAIR|watch (filmu) / look at (attēlu) → a1:29
+a2:1623|hear • listen|v|DUP||tas pats, kas a1:287 hören
+a2:1624|say|v|DUP||tas pats, kas a1:505 sagen
+a2:1625|speak|v|DUP||tas pats, kas a1:5 sprechen
+a2:1626|big|adj|DUP||tas pats, kas a1:250 groß
+a2:1627|high|adj|DUP||tas pats, kas a1:285 hoch
+a2:1628|small|adj|DUP||tas pats, kas a1:6 klein
+a2:1629|quiet|adj|DUP||tas pats, kas a1:368 leise
+a2:1630|already|adv|DUP||tas pats, kas a1:521 schon
+a2:1631|still • yet|adv|DUP||tas pats, kas a1:451 noch
+a2:1632|not until|adv|R3-EXPR
+a2:1633|only|adv|DUP||tas pats, kas a1:456 nur
+a2:1634|above • across|prep|R1||over → a1:608
+a2:1635|inside|adv
+a2:1636|straight away • the same|adv|DUP||tas pats, kas a1:243 gleich
+a2:1637|also|adv|DUP||tas pats, kas a1:48 auch
+a2:1638|hunch|c
+a2:1639|as • than|conj|R1|PAIR|kā (lomā): as; pēc pārākās pakāpes: than
+a2:1640|traffic lights|pl|DUP||tas pats, kas a2:1516 Verkehrsampel
+a2:1641|working day|c
+a2:1642|exciting|adj
+a2:1643|education|u|||arodam: training → a2:1459
+a2:1644|spend|v|HOM|FORM|spend – spent – spent; naudu; laiku → a2:1511
+a2:1645|go out|v||FORM|go – went – gone
+a2:1646|unpack|v
+a2:1647|rest|v
+a2:1648|apprentice|c
+a2:1649|except|prep
+a2:1650|babysitter|c
+a2:1651|do crafts|v|R3-EXPR|FORM|? do – did – done; PONS: do handicrafts
+a2:1652|building site|c
+a2:1653|answer|v|DUP||tas pats, kas a1:36 antworten
+a2:1654|finish|v
+a2:1655|blog|c
+a2:1656|stupid|adj
+a2:1657|book|v|HOM||rezervēt; grāmata → a1:116
+a2:1658|chat|v
+a2:1659|club|c
+a2:1660|on Tuesdays|adv|R3-EXPR
+a2:1661|discuss|v||USAGE|discuss sth, bez „about”
+a2:1662|on Thursdays|adv|R3-EXPR
+a2:1663|spouse|c||USAGE|oficiāls vārds; sarunā husband / wife
+a2:1664|discount|c
+a2:1665|Europe|np
+a2:1666|timetable|c
+a2:1667|fantastic|adj
+a2:1668|festival|c
+a2:1669|camera|c|DUP||tas pats, kas a1:332 Kamera
+a2:1670|take photos|v|R3-EXPR|FORM|take – took – taken
+a2:1671|on Fridays|adv|R3-EXPR
+a2:1672|lost property|u
+a2:1673|fork|c
+a2:1674|wallet • purse|c|R1|PAIR|GB purse = sieviešu maks; US purse = rokassoma
+a2:1675|flu|u
+a2:1676|hamburger|c
+a2:1677|craftsman|c||FORM|daudzskaitlis: craftsmen
+a2:1678|hopefully|adv
+a2:1679|knowledge|u||FORM|nav daudzskaitļa
+a2:1680|strange|adj
+a2:1681|check|v||FALSE|control = vadīt, ne pārbaudīt
+a2:1682|concert|c
+a2:1683|nurse|c
+a2:1684|detective film|c|||? PONS: detective novel, thriller
+a2:1685|laptop|c
+a2:1686|be sorry|v|R3-EXPR
+a2:1687|link|c
+a2:1688|Luxembourg|np
+a2:1689|Luxembourger|c
+a2:1690|Luxembourgish|adj|||? PONS: Luxembourgian; Luxembourgish rakstība pārbaudīta
+a2:1691|mechanic|c
+a2:1692|on Wednesdays|adv|R3-EXPR
+a2:1693|on Mondays|adv|R3-EXPR
+a2:1694|scooter|c
+a2:1695|name|c
+a2:1696|next door|adv|R3-EXPR
+a2:1697|noodle|c||USAGE|parasti daudzskaitlī; itāļu: pasta
+a2:1698|next|adj
+a2:1699|online|adv
+a2:1700|plan|v
+a2:1701|police officer|c
+a2:1702|poster|c
+a2:1703|inexpensive|adj
+a2:1704|product|c
+a2:1705|project|c
+a2:1706|quiz|c||FORM|daudzskaitlis: quizzes
+a2:1707|radio|c
+a2:1708|out|adv
+a2:1709|dry cleaner's|c
+a2:1710|renovate|v
+a2:1711|recipe • prescription|c|R1|FALSE|ēdiena: recipe; ārsta: prescription; receipt = čeks
+a2:1712|romantic|adj
+a2:1713|tour|c
+a2:1714|on Saturdays|adv|R3-EXPR
+a2:1715|bedroom|c
+a2:1716|Swiss|c|HOM|FORM|daudzskaitlis arī Swiss
+a2:1717|Swiss|adj|HOM
+a2:1718|on Sundays|adv|R3-EXPR
+a2:1719|sporty|adj
+a2:1720|sports ground|c
+a2:1721|street map|c
+a2:1722|star|c|HOM||slavenība; debess zvaigzne → a1:577
+a2:1723|floor|c||USAGE|GB first floor = 2. stāvs
+a2:1724|stressful|adj
+a2:1725|super|adj
+a2:1726|supermarket|c
+a2:1727|soup|u
+a2:1728|surf|v
+a2:1729|likeable|adj||FALSE|sympathetic = līdzjūtīgs
+a2:1730|sweets|pl
+a2:1731|tablet|c|HOM||planšetdators; tablete → a2:1413
+a2:1732|pocket money|u
+a2:1733|team|c
+a2:1734|technician|c
+a2:1735|tip|c
+a2:1736|typical|adj||USAGE|typical of
+a2:1737|move|c
+a2:1738|delay|c
+a2:1739|four times|adv|R3-EXPR
+a2:1740|beforehand|adv
+a2:1741|at the front|adv|DUP||tas pats, kas a2:1539 vorn[e]
+a2:1742|at least|adv|R3-EXPR
+a2:1743|winter|c
+a2:1744|really|adv
+a2:1745|joke|c
+a2:1746|witty|adj
+a2:1747|living room|c
+a2:1748|cloud|c
+a2:1749|workshop|c|DUP||tas pats vārds, kas a2:1579 Werkstatt; seminārs
+a2:1750|wish|c
+a2:1751|sausage|c
+a2:1752|wish|v
+a2:1753|number|c|HOM||skaitlis; numurs → a1:455
+a2:1754|tooth|c||FORM|daudzskaitlis: teeth
+a2:1755|show|v||FORM|show – showed – shown
+a2:1756|magazine|c||FALSE|magazine = žurnāls, ne veikals
+a2:1757|tent|c
+a2:1758|centre|c
+a2:1759|note|c
+a2:1760|Austria|np
+a2:1761|Austrian|c|HOM
+a2:1762|Austrian|adj|HOM

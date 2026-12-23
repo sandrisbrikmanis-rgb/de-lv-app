@@ -27,15 +27,21 @@ for l in open(os.environ.get('EN_VARCON','/home/claude/w/varcon.txt'),encoding='
 rows={}
 def rd(f): 
     L=[l.rstrip('\n').split('\t') for l in open(f,encoding='utf-8')]; return L[0],L[1:]
-for f in sorted(glob.glob(R+'/work/out/en-*.tsv')):
+PART=os.environ.get('EN_PART')
+for f in sorted(glob.glob(R+f'/work/out/en-{PART or "*"}.tsv')):
     h,rs=rd(f); _,ins=rd(f.replace('/out/','/in/'))
     if [r[0] for r in rs]!=[r[0] for r in ins]: E.append(f+': id secība')
     for r in rs:
         if len(r)!=len(h): E.append(f'{r[0]} kolonnas');continue
         rows[r[0]]=dict(zip(h,r))
 U={}
-if os.path.exists(R+'/variants/us/vardi.tsv'):
-    h,rs=rd(R+'/variants/us/vardi.tsv')
+if PART or os.path.exists(R+'/variants/us/vardi.tsv'):
+    if PART:
+        h=['id','us','veids','avots','en'];p=f'{R}/work/dec/us-{PART}.txt';rs=[]
+        for l in (open(p,encoding='utf-8') if os.path.exists(p) else []):
+            x=l.rstrip('\n').split('|',3)
+            if l.strip(): rs.append(x+['']*(4-len(x))+[rows.get(x[0],{}).get('en','')])
+    else: h,rs=rd(R+'/variants/us/vardi.tsv')
     for r in rs:
         d=dict(zip(h,r)); U[d['id']]=d
         if d['id'] not in rows: E.append('US bez pamata '+d['id']);continue

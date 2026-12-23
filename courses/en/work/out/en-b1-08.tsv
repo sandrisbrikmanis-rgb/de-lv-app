@@ -1,0 +1,451 @@
+id	de	en	en_article	en_plural	en_count	pos	rule	card	note
+b1:3150	vorhanden	available • existing				adj	R1		
+b1:3151	vorig	previous				adj			
+b1:3152	vorkommen	occur				v	R2-SYN		occurred, occurring; oficiālāk nekā happen
+b1:3153	vorläufig	provisional				adj	R2-SYN		arī temporary; provisional = pagaidu, vēl ne galīgs
+b1:3154	Vorlesung	lecture	a	lectures	c	n		FALSE	augstskolas lekcija; Lektüre = reading
+b1:3155	vorletzt	last but one				adj	R3-EXPR		arī penultimate (oficiāli)
+b1:3156	Vorort	suburb	a	suburbs	c	n			
+b1:3157	Vorrat	stock • supply	a • a	stocks • supplies	c	n	R1		
+b1:3158	vorsagen	prompt				v			piem., teātrī; klasē arī whisper the answer
+b1:3159	Vorschrift	regulation	a	regulations	c	n	R2-SYN		oficiāls noteikums; rule = vispārīgi
+b1:3160	vorsehen	intend				v			be intended for = būt paredzētam
+b1:3161	Vorsicht	caution			u	n			
+b1:3162	Vorsitzende	chairperson	a	chairpeople	c	n			neitrāls; arī chairman, chairwoman
+b1:3163	Vorspeise	starter	a	starters	c	n			
+b1:3164	Vorstadt	suburb	a	suburbs	c	n	DUP		tas pats, kas b1:3156 Vorort
+b1:3165	Vorstellung	performance • idea	a • an	performances • ideas	c	n	R1		iepazīstināšana = introduction
+b1:3166	Vortrag	talk	a	talks	c	n	R2-SYN		priekšlasījums: give a talk on sth
+b1:3167	vorüber	past				adv			walk past = paiet garām
+b1:3168	vorübergehen	pass by				v			
+b1:3169	vorweisen	show • produce				v	R1	USAGE	produce your passport = uzrādīt pasi
+b1:3170	vorziehen	prefer				v			preferred; prefer tea to coffee
+b1:3171	Vulkan	volcano	a	volcanoes	c	n			
+b1:3172	Wache	guard duty			u	n	R2-SYN		be on guard duty = stāvēt sardzē
+b1:3173	wachen	be awake				v	R3-EXPR	FORM	be – was/were – been
+b1:3174	Wachs	wax			u	n			
+b1:3175	Wachstum	growth			u	n			
+b1:3176	Wächter	guard	a	guards	c	n			
+b1:3177	wackeln	wobble				v			
+b1:3178	Waffe	weapon	a	weapons	c	n			
+b1:3179	Wagen	car • carriage	a • a	cars • carriages	c	n	R1		carriage = pasažieru vagons
+b1:3180	Waggon	wagon	a	wagons	c	n			preču vagons; pasažieru = carriage
+b1:3181	Wähler	voter	a	voters	c	n			
+b1:3182	Währung	currency	a	currencies	c	n			
+b1:3183	Waise	orphan	an	orphans	c	n			
+b1:3184	Walzer	waltz	a	waltzes	c	n			
+b1:3185	Wange	cheek	a	cheeks	c	n			
+b1:3186	Wappen	coat of arms	a	coats of arms	c	n			daudzskaitlis: coats of arms
+b1:3187	Warenhaus	department store	a	department stores	c	n			
+b1:3188	wärmen	warm				v			
+b1:3189	sich wärmen	warm up				v	R2-SYN		
+b1:3190	Wärmflasche	hot-water bottle	a	hot-water bottles	c	n			
+b1:3191	Warnung	warning	a	warnings	c	n			
+b1:3192	Wärter	keeper	a	keepers	c	n	R2-SYN		zvērudārzā, parkā; cietumā = prison officer
+b1:3193	Warteraum	waiting room	a	waiting rooms	c	n			
+b1:3194	Wartesaal	waiting room	a	waiting rooms	c	n	DUP		tas pats, kas b1:3193 Warteraum
+b1:3195	Waschanlage	car wash	a	car washes	c	n			
+b1:3196	Wäscherei	laundry	a	laundries	c	n			pašapkalpošanās = launderette
+b1:3197	wasserdicht	waterproof				adj			
+b1:3198	Wasserfall	waterfall	a	waterfalls	c	n			
+b1:3199	Wasserleitung	water pipe	a	water pipes	c	n			
+b1:3200	Wassersport	water sports			pl	n			
+b1:3201	Wasserski	water ski	a	water skis	c	n			sporta veids: waterskiing
+b1:3202	Watte	cotton wool			u	n			
+b1:3203	Web	web			np	n	R2-SYN	USAGE	ar artikulu: the web
+b1:3204	Webadresse	web address	a	web addresses	c	n			
+b1:3205	Webseite	web page	a	web pages	c	n			
+b1:3206	Wechsel	change	a	changes	c	n			
+b1:3207	Wechselkurs	exchange rate	an	exchange rates	c	n			
+b1:3208	weder	neither				conj		PAIR	neither … nor / either … or
+b1:3209	weglegen	put aside				v		FORM	put – put – put
+b1:3210	wegschaffen	remove				v			
+b1:3211	Wegweiser	signpost	a	signposts	c	n			
+b1:3212	wehen	blow				v		FORM	blow – blew – blown
+b1:3213	weiblich	female				adj		PAIR	female (dzimums) / feminine (sievišķīgs; gramatikā)
+b1:3214	weichen	retreat				v			
+b1:3215	Weide	pasture	a	pastures	c	n			
+b1:3216	weiden	graze				v			
+b1:3217	sich weigern	refuse				v			refuse to do sth
+b1:3218	Weile	while	a	whiles	c	n	HOM	FORM	tikai vsk.: a while; saiklis while = kamēr
+b1:3219	Weinbrand	brandy			u	n			cognac = tikai no Konjakas Francijā
+b1:3220	weise	wise				adj			
+b1:3221	weisen	point				v			point at / to sth
+b1:3222	Weisheit	wisdom			u	n			
+b1:3223	Weite	expanse	an	expanses	c	n			
+b1:3224	Weitsprung	long jump			u	n			ar artikulu: the long jump
+b1:3225	Weizen	wheat			u	n			
+b1:3226	welken	wilt				v			
+b1:3227	Welle	wave	a	waves	c	n			
+b1:3228	Weltall	universe	a	universes	c	n			
+b1:3229	Weltkrieg	world war	a	world wars	c	n			
+b1:3230	Weltmeister	world champion	a	world champions	c	n			
+b1:3231	Weltraum	space			u	n		USAGE	bez artikula: in space
+b1:3232	Weltteil	part of the world	a	parts of the world	c	n			
+b1:3233	wenden	turn				v			
+b1:3234	sich wenden	turn round • turn to				v	R1		turn to sb = vērsties pie kāda
+b1:3235	Wendung	turn	a	turns	c	n			
+b1:3236	werben	advertise				v			
+b1:3237	Werk	work	a	works	c	n	HOM		mākslas vai literatūras darbs; darbs = a1:42 (u)
+b1:3238	Werktag	working day	a	working days	c	n			
+b1:3239	werten	rate				v			
+b1:3240	wertlos	worthless				adj			
+b1:3241	wertvoll	valuable				adj			
+b1:3242	wesentlich	essential				adj			
+b1:3243	weshalb	why				adv	DUP		tas pats, kas a1:643 warum
+b1:3244	westlich	western • west of				adj	R1		
+b1:3245	Wette	bet	a	bets	c	n			
+b1:3246	wetten	bet				v		FORM	bet – bet – bet
+b1:3247	Wettkampf	competition	a	competitions	c	n	HOM		sacensības (c); konkurence = b1:3534 (u)
+b1:3248	wickeln	wrap				v			wrapped, wrapping
+b1:3249	Widerspruch	contradiction	a	contradictions	c	n			
+b1:3250	Widerstand	resistance			u	n			
+b1:3251	widmen	dedicate				v			
+b1:3252	Wiederhören	goodbye				ex			beidzot telefona sarunu
+b1:3253	Wiege	cradle	a	cradles	c	n			
+b1:3254	wieweit	how far				adv	R3-EXPR		
+b1:3255	wild	wild				adj			
+b1:3256	Wimper	eyelash	an	eyelashes	c	n			
+b1:3257	Wimperntusche	mascara			u	n			
+b1:3258	Windmühle	windmill	a	windmills	c	n			
+b1:3259	Windel	nappy	a	nappies	c	n			
+b1:3260	Wink	hint	a	hints	c	n			
+b1:3261	Winkel	angle	an	angles	c	n		PAIR	angle (leņķis) / angel (eņģelis)
+b1:3262	Zeugnis	school report	a	school reports	c	n			
+b1:3263	Ziegel	brick	a	bricks	c	n			
+b1:3264	zielen	aim				v			aim at sth
+b1:3265	Zipfel	corner	a	corners	c	n	DUP		a1:152 Ecke; Zipfel = auduma stūris
+b1:3266	zirka	roughly				adv	R2-SYN		
+b1:3267	Zirkel	compasses			pl	n		PAIR	a pair of compasses; compass = kompass
+b1:3268	zischen	hiss				v			
+b1:3269	Zitat	quotation	a	quotations	c	n			sarunvalodā quote
+b1:3270	zitieren	quote				v			
+b1:3271	zittern	tremble				v			
+b1:3272	zivil	civilian				adj			
+b1:3273	zögern	hesitate				v			
+b1:3274	Zoll	customs			pl	n		PAIR	customs = muita; custom = paraža
+b1:3275	Zollamt	customs office	a	customs offices	c	n			
+b1:3276	Zone	zone	a	zones	c	n			
+b1:3277	Zorn	anger			u	n			
+b1:3278	zornig	angry				adj			angry with sb, about sth
+b1:3279	Zubehör	accessories			pl	n			
+b1:3280	zucken	twitch				v			
+b1:3281	Zufall	coincidence	a	coincidences	c	n			
+b1:3282	zufällig	accidental				adj			
+b1:3283	Zugang	access			u	n		USAGE	access to sth, bez an
+b1:3284	zugeben	admit				v			admitted, admitting
+b1:3285	zugleich	at the same time				adv	R3-EXPR		
+b1:3286	Zuhörer	listener	a	listeners	c	n			
+b1:3287	zulassen	allow				v			
+b1:3288	zünden	ignite				v	R2-SYN		tehnisks; ikdienā light
+b1:3289	zurückbleiben	fall behind				v		FORM	fall – fell – fallen
+b1:3290	zurückkehren	return				v			
+b1:3291	Zusammenhang	connection	a	connections	c	n			
+b1:3292	Zuschauerraum	auditorium	an	auditoriums	c	n			dsk. auditoriums vai auditoria
+b1:3293	zusehen	watch				v			
+b1:3294	Zustand	condition	a	conditions	c	n			
+b1:3295	Zutat	ingredient	an	ingredients	c	n			
+b1:3296	Zutritt	admission			u	n			No admittance = Ieeja aizliegta
+b1:3297	zuverlässig	reliable				adj			
+b1:3298	zuvor	previously				adv			
+b1:3299	zuweilen	occasionally				adv	R2-SYN		
+b1:3300	zwar	admittedly				adv		USAGE	zwar …, aber = admittedly …, but
+b1:3301	Zweck	purpose	a	purposes	c	n			
+b1:3302	zwecklos	futile				adj			
+b1:3303	zweifach	double				adj			
+b1:3304	Zweifel	doubt	a	doubts	c	n			b neizrunā
+b1:3305	zweifeln	doubt				v			
+b1:3306	Zweig	branch	a	branches	c	n			
+b1:3307	zwingen	force				v			
+b1:3308	Abteilung	department	a	departments	c	n			
+b1:3309	Aufführung	performance	a	performances	c	n			teātrī, koncertā
+b1:3310	Aufklärung	clarification			u	n			
+b1:3311	Ausstellung	exhibition	an	exhibitions	c	n			
+b1:3312	Beruf	profession	a	professions	c	n			
+b1:3313	Chef	boss • manager	a • a	bosses • managers	c	n	R1	FALSE	chef = šefpavārs
+b1:3314	Energie	energy			u	n			
+b1:3315	Fahrprüfung	driving test	a	driving tests	c	n			
+b1:3316	Fernbedienung	remote control	a	remote controls	c	n			
+b1:3317	Firma	company	a	companies	c	n			
+b1:3318	Fluggesellschaft	airline	an	airlines	c	n			
+b1:3319	Kollege	colleague	a	colleagues	c	n			
+b1:3320	Lohn	wage	a	wages	c	n		PAIR	wage (stundas, nedēļas) / salary (mēneša, gada)
+b1:3321	Mannschaft	team	a	teams	c	n			
+b1:3322	Möglichkeit	possibility • opportunity	a • an	possibilities • opportunities	c	n	R1	PAIR	opportunity = izdevība; possibility = iespējamība
+b1:3323	organisieren	organise				v			
+b1:3324	Steuer	tax	a	taxes	c	n			
+b1:3325	Steuer	steering wheel	a	steering wheels	c	n			
+b1:3326	verbessern	improve • correct				v	R1		
+b1:3327	vorschlagen	suggest				v		USAGE	suggest doing sth, ne suggest to do
+b1:3328	weil	because				conj			
+b1:3329	da	as • since				conj	R1		teikuma sākumā: As it was late, …
+b1:3330	obwohl	although				conj			
+b1:3331	trotzdem	nevertheless • anyway				adv	R1		
+b1:3332	anstatt ... zu	instead of				prep	R3-EXPR	USAGE	instead of + -ing
+b1:3333	ohne ... zu	without				prep	DUP	USAGE	tas pats, kas a1:462 ohne; without + -ing
+b1:3334	sich bedanken	say thank you				v	R3-EXPR	FORM	say – said – said
+b1:3335	sich beeilen	hurry				v			Hurry up! = Pasteidzies!
+b1:3336	sich befinden	be located				v	R3-EXPR		
+b1:3337	sich bewerben	apply				v			apply for a job
+b1:3338	sich entschließen	make up your mind				v	R3-EXPR	FORM	make – made – made
+b1:3339	sich entschuldigen	apologise				v			apologise to sb for sth
+b1:3340	sich ereignen	happen				v			
+b1:3341	sich erholen	rest				v			
+b1:3342	sich erkälten	catch a cold				v	R3-EXPR	FORM	catch – caught – caught
+b1:3343	sich freuen	be pleased				v	R3-EXPR		look forward to = priecāties uz ko gaidāmu
+b1:3344	sich konzentrieren	concentrate				v			concentrate on sth
+b1:3345	sich langweilen	be bored				v	R3-EXPR	PAIR	bored = garlaikots / boring = garlaicīgs
+b1:3346	sich scheiden	get divorced				v	R3-EXPR	FORM	get – got – got
+b1:3347	sich umziehen	get changed				v	R3-EXPR	FORM	get – got – got
+b1:3348	sich vergnügen	have fun				v	R3-EXPR	FORM	have – had – had
+b1:3349	sich verlieben	fall in love				v	R3-EXPR	FORM	fall – fell – fallen; in love with sb
+b1:3350	sich wundern	be surprised				v	R3-EXPR	FALSE	wonder = prātot, gribēt zināt
+b1:3351	Erbe	heir	an	heirs	c	n			h neizrunā: an heir
+b1:3352	Erbe	inheritance	an	inheritances	c	n			
+b1:3353	Schaden	damage			u	n		FORM	bez daudzskaitļa; damages = zaudējumu atlīdzība
+b1:3354	schaden	harm				v			
+b1:3355	Vertrauen	trust			u	n			
+b1:3356	vertrauen	trust				v			
+b1:3357	Trotz	defiance			u	n			
+b1:3358	trotz	despite • in spite of				prep	R1	USAGE	despite bez of
+b1:3359	abbiegen	turn off				v	HOM		nogriezties no ceļa; izslēgt = a1:713
+b1:3360	Abfalleimer	rubbish bin	a	rubbish bins	c	n			
+b1:3361	abheben	withdraw				v		FORM	withdraw – withdrew – withdrawn
+b1:3362	abmachen	agree				v			
+b1:3363	Abo	subscription	a	subscriptions	c	n	DUP		tas pats, kas b1:3364 Abonnement
+b1:3364	Abonnement	subscription	a	subscriptions	c	n			
+b1:3365	abonnieren	subscribe				v			subscribe to sth
+b1:3366	absolut	absolutely				adv			
+b1:3367	abwaschen	wash up				v		PAIR	wash up (traukus) / have a wash (mazgāties)
+b1:3368	abwärts	downwards				adv			
+b1:3369	Akademie	academy	an	academies	c	n			
+b1:3370	Akku	rechargeable battery	a	rechargeable batteries	c	n			
+b1:3371	Alltag	everyday life			u	n			everyday (īp. v.) / every day (katru dienu)
+b1:3372	Alphabet	alphabet	an	alphabets	c	n			
+b1:3373	alternativ	alternative				adj			
+b1:3374	Amt	government agency	a	government agencies	c	n			PONS: Behörde; arī office
+b1:3375	Anbieter	provider	a	providers	c	n			
+b1:3376	anerkennen	acknowledge				v	R2-SYN		arī recognise
+b1:3377	anhaben	have on				v	R2-SYN	FORM	have – had – had; nelieto -ing formā
+b1:3378	ankündigen	announce				v			
+b1:3379	Annonce	advertisement	an	advertisements	c	n			īsāk: ad, advert
+b1:3380	Anrufbeantworter	answering machine	an	answering machines	c	n			
+b1:3381	anschaffen	acquire				v			
+b1:3382	anschließen	connect				v			
+b1:3383	anschnallen	fasten your seat belt				v	R3-EXPR		
+b1:3384	ansprechen	address				v			
+b1:3385	Anspruch	claim	a	claims	c	n			
+b1:3386	Antwortbogen	answer sheet	an	answer sheets	c	n			
+b1:3387	Anwältin	lawyer	a	lawyers	c	n			
+b1:3388	anzeigen	report				v			report sth to the police
+b1:3389	Arbeitsstelle	job	a	jobs	c	n			
+b1:3390	Architekt	architect	an	architects	c	n			
+b1:3391	aufschreiben	write down				v		FORM	write – wrote – written
+b1:3392	aufwachen	wake up				v		FORM	wake – woke – woken
+b1:3393	Ausdruck	expression	an	expressions	c	n			
+b1:3394	ausdrucken	print out				v			
+b1:3395	auseinander	apart				adv			
+b1:3396	Ausfahrt	exit	an	exits	c	n	DUP		a1:709 Ausgang; exit = izeja un izbrauktuve
+b1:3397	ausfallen	be cancelled				v	R3-EXPR		
+b1:3398	Ausgabe	edition	an	editions	c	n			
+b1:3399	Aushilfe	temporary worker	a	temporary workers	c	n			
+b1:3400	ausländisch	foreign				adj			
+b1:3401	Ausnahme	exception	an	exceptions	c	n			
+b1:3402	ausreichen	be enough				v	R3-EXPR	FORM	be – was/were – been
+b1:3403	ausreichend	sufficient				adj			
+b1:3404	ausrichten	pass on				v			pass on a message
+b1:3405	ausschließen	exclude				v			
+b1:3406	ausschließlich	exclusively				adv	R2-SYN		
+b1:3407	außen	on the outside				adv	R3-EXPR		
+b1:3408	Azubi	trainee	a	trainees	c	n			
+b1:3409	Badewanne	bath	a	baths	c	n	DUP		tas pats, kas a1:64 Bad (vanna)
+b1:3410	Bauernhof	farm	a	farms	c	n			
+b1:3411	beantragen	apply for				v			apply for a visa
+b1:3412	Bedienungsanleitung	operating instructions			pl	n			
+b1:3413	befriedigend	satisfactory				adj			
+b1:3414	begeistert	enthusiastic				adj			enthusiastic about sth
+b1:3415	begrenzt	limited				adj			
+b1:3416	Begründung	justification	a	justifications	c	n			
+b1:3417	Beleg	receipt	a	receipts	c	n		FALSE	p neizrunā; recepte = prescription / recipe
+b1:3418	beruflich	professional				adj			
+b1:3419	Berufsschule	vocational school	a	vocational schools	c	n			
+b1:3420	Besprechung	meeting	a	meetings	c	n			
+b1:3421	Bestätigung	confirmation			u	n			
+b1:3422	betreuen	look after				v			
+b1:3423	Betreuer	carer	a	carers	c	n			
+b1:3424	Betreuung	care			u	n			
+b1:3425	Betriebsrätin	works council member	a	works council members	c	n			PONS: member of a works council
+b1:3426	betrunken	drunk				adj			
+b1:3427	Bikini	bikini	a	bikinis	c	n			
+b1:3428	Biologie	biology			u	n			
+b1:3429	bloggen	blog				v			blogged, blogging
+b1:3430	Broschüre	brochure	a	brochures	c	n			
+b1:3431	Buffet	buffet	a	buffets	c	n			
+b1:3432	Bundeskanzler	Federal Chancellor	a	Federal Chancellors	c	n			
+b1:3433	Bundespräsident	Federal President	a	Federal Presidents	c	n			
+b1:3434	Bundesrat	Bundesrat			np	n			
+b1:3435	Bundestag	Bundestag			np	n			
+b1:3436	Bürgermeister	mayor	a	mayors	c	n			
+b1:3437	chic	chic				adj			izrunā „šīk”
+b1:3438	City	city centre	a	city centres	c	n			
+b1:3439	Cola	cola			u	n			
+b1:3440	cool	cool				adj			
+b1:3441	Couch	couch	a	couches	c	n	R2-SYN		
+b1:3442	Daten	data			u	n		USAGE	the data is / are; vienskaitli datum lieto reti
+b1:3443	dauernd	constantly				adv			
+b1:3444	dekorieren	decorate				v			
+b1:3445	Dessert	dessert	a	desserts	c	n		PAIR	dessert (deserts) / desert (tuksnesis)
+b1:3446	digital	digital				adj			
+b1:3447	Diskothek	disco	a	discos	c	n	DUP		tas pats, kas a1:723 Disco
+b1:3448	Distanz	distance	a	distances	c	n			
+b1:3449	DVD	DVD	a	DVDs	c	n			
+b1:3450	Einbrecher	burglar	a	burglars	c	n			
+b1:3451	Einbruch	burglary	a	burglaries	c	n			
+b1:3452	Einfall	idea	an	ideas	c	n			
+b1:3453	einschließlich	including				prep			
+b1:3454	einzahlen	pay in				v		FORM	pay – paid – paid
+b1:3455	Einzahlung	deposit	a	deposits	c	n			
+b1:3456	Elefant	elephant	an	elephants	c	n			
+b1:3457	Entlassung	dismissal	a	dismissals	c	n			
+b1:3458	Entscheidung	decision	a	decisions	c	n			make a decision
+b1:3459	entsorgen	dispose of				v			
+b1:3460	Enttäuschung	disappointment	a	disappointments	c	n			
+b1:3461	Erholung	relaxation			u	n			
+b1:3462	Erhöhung	increase	an	increases	c	n			
+b1:3463	erkältet	have a cold				v	R3-EXPR	FORM	have – had – had; Ich bin erkältet = I have a cold
+b1:3464	Erlebnis	experience	an	experiences	c	n		USAGE	piedzīvojums (c); pieredze (u)
+b1:3465	ernsthaft	serious				adj			
+b1:3466	Fachfrau	specialist	a	specialists	c	n	DUP		tas pats, kas b1:3467 Fachmann
+b1:3467	Fachmann	specialist	a	specialists	c	n			
+b1:3468	fair	fair				adj			
+b1:3469	Faktor	factor	a	factors	c	n			
+b1:3470	Fantasie	imagination			u	n		FALSE	fantasy = sapņu tēls, fantāzijas žanrs
+b1:3471	farbig	coloured				adj	R2-SYN	USAGE	tikai par lietām; par cilvēkiem aizskaroši
+b1:3472	feststehen	be fixed				v	R3-EXPR		The date is fixed.
+b1:3473	feucht	damp				adj			
+b1:3474	Feuerwehr	fire brigade	a	fire brigades	c	n			call the fire brigade
+b1:3475	finanziell	financial				adj			
+b1:3476	Fitness	fitness			u	n			
+b1:3477	flexibel	flexible				adj			
+b1:3478	Forderung	demand	a	demands	c	n			
+b1:3479	Forschung	research			u	n		FORM	bez daudzskaitļa un bez a
+b1:3480	Fortbildung	further training			u	n			
+b1:3481	Fortsetzung	continuation	a	continuations	c	n			
+b1:3482	Forum	forum	a	forums	c	n			
+b1:3483	Friede	peace			u	n		PAIR	peace (miers) / piece (gabals)
+b1:3484	Fußgängerzone	pedestrian precinct	a	pedestrian precincts	c	n			arī pedestrian zone
+b1:3485	fällig	due				adj			
+b1:3486	Förderung	support			u	n	DUP		tas pats, kas b1:3709 Unterstützung
+b1:3487	garantieren	guarantee				v			
+b1:3488	Gehsteig	pavement	a	pavements	c	n			
+b1:3489	Geldautomat	cashpoint	a	cashpoints	c	n	R2-SYN		arī cash machine, ATM
+b1:3490	genauso	just the same				adv	R3-EXPR		
+b1:3491	genehmigen	authorise				v	R2-SYN		
+b1:3492	geschieden	divorced				adj			
+b1:3493	gewöhnt	used to				adj	R3-EXPR	USAGE	be used to doing sth; used to do = mēdza darīt
+b1:3494	Girokonto	current account	a	current accounts	c	n			
+b1:3495	Gitarre	guitar	a	guitars	c	n			
+b1:3496	gleichfalls	the same to you				ex	R3-EXPR		
+b1:3497	Golf	golf			u	n		PAIR	golf (spēle) / gulf (jūras līcis)
+b1:3498	Golfspiel	game of golf	a	games of golf	c	n			
+b1:3499	googeln	google				v			
+b1:3500	Grafik	graphics			pl	n			
+b1:3501	gucken	look				v	DUP		a1:510 schauen; gucken = sarunvaloda
+b1:3502	Halbpension	half board			u	n			
+b1:3503	Hausmeister	caretaker	a	caretakers	c	n			
+b1:3504	Haustier	pet	a	pets	c	n			
+b1:3505	Hersteller	manufacturer	a	manufacturers	c	n			
+b1:3506	Hilfsmittel	aid	an	aids	c	n			
+b1:3507	hinterher	afterwards				adv			
+b1:3508	hinweisen	point out				v			
+b1:3509	hochladen	upload				v			
+b1:3510	hupen	honk				v			arī beep the horn
+b1:3511	Hühnchen	chicken			u	n	HOM		ēdiens (bez a); putns = a1:326
+b1:3512	Infektion	infection	an	infections	c	n			
+b1:3513	Ingenieur	engineer	an	engineers	c	n			
+b1:3514	inklusive	inclusive of				prep	R2-SYN		
+b1:3515	installieren	install				v			
+b1:3516	Integration	integration			u	n			
+b1:3517	Intensivkurs	intensive course	an	intensive courses	c	n			
+b1:3518	interkulturell	intercultural				adj			
+b1:3519	irgendwann	sometime				adv		PAIR	sometime (kādreiz) / sometimes (dažreiz)
+b1:3520	Jahrtausend	millennium	a	millenniums	c	n			dsk. arī millennia; divi l un divi n
+b1:3521	jederzeit	at any time				adv	R3-EXPR		
+b1:3522	jeweils	each time				adv	R3-EXPR		
+b1:3523	Jugendherberge	youth hostel	a	youth hostels	c	n			
+b1:3524	kaputtmachen	break				v		FORM	break – broke – broken
+b1:3525	Kennzeichen	number plate	a	number plates	c	n			
+b1:3526	Killer	killer	a	killers	c	n			
+b1:3527	Kindertagesstätte	day nursery	a	day nurseries	c	n			
+b1:3528	Klassenarbeit	class test	a	class tests	c	n			
+b1:3529	Klick	click	a	clicks	c	n			
+b1:3530	Kloß	dumpling	a	dumplings	c	n			
+b1:3531	Kneipe	pub	a	pubs	c	n			
+b1:3532	Knödel	dumpling	a	dumplings	c	n	DUP		tas pats, kas b1:3530 Kloß
+b1:3533	Kommunikation	communication			u	n			
+b1:3534	Konkurrenz	competition			u	n	HOM		konkurence (u); sacensības = b1:3247 (c)
+b1:3535	konservativ	conservative				adj			
+b1:3536	konsumieren	consume				v			
+b1:3537	Kontinent	continent	a	continents	c	n			
+b1:3538	kopieren	copy				v			copied, copying
+b1:3539	Kopierer	photocopier	a	photocopiers	c	n			
+b1:3540	korrigieren	correct				v			
+b1:3541	Kraftfahrzeug	motor vehicle	a	motor vehicles	c	n			
+b1:3542	Kranke	sick person	a	sick people	c	n			daudzskaitlis: sick people
+b1:3543	Krankenwagen	ambulance	an	ambulances	c	n			
+b1:3544	kritisch	critical				adj			
+b1:3545	Kunststoff	plastic			u	n	DUP		tas pats, kas b1:3598 Plastik
+b1:3546	Kursleiter	course leader	a	course leaders	c	n			? vārdkopa vārdnīcās nav atrasta
+b1:3547	Laster	lorry	a	lorries	c	n			
+b1:3548	Lehrstelle	apprenticeship	an	apprenticeships	c	n			
+b1:3549	Lerner	learner	a	learners	c	n			
+b1:3550	Lexikon	encyclopedia	an	encyclopedias	c	n			britu arī encyclopaedia
+b1:3551	Lift	lift	a	lifts	c	n			
+b1:3552	lila	purple				adj			
+b1:3553	live	live				adv	HOM	USAGE	izrunā [laiv]; dzīvot [liv] = a1:360
+b1:3554	Mahnung	reminder	a	reminders	c	n			
+b1:3555	mailen	email				v			
+b1:3556	Manager	manager	a	managers	c	n			
+b1:3557	Mathe	maths			u	n			maths is …
+b1:3558	maximal	at most				adv	R3-EXPR		
+b1:3559	Medien	media			pl	n			ar artikulu: the media
+b1:3560	Methode	method	a	methods	c	n			
+b1:3561	Metropole	metropolis	a	metropolises	c	n			
+b1:3562	Metzger	butcher	a	butchers	c	n			
+b1:3563	Mieter	tenant	a	tenants	c	n			
+b1:3564	Migrant	migrant	a	migrants	c	n			
+b1:3565	Migration	migration			u	n			
+b1:3566	Milliarde	billion				num		FALSE	billion = miljards; biljons = trillion
+b1:3567	Mineralwasser	mineral water			u	n			
+b1:3568	minimal	minimal				adj			
+b1:3569	Minister	minister	a	ministers	c	n			
+b1:3570	mittags	at midday				adv	R3-EXPR		
+b1:3571	Mittelschule	secondary school	a	secondary schools	c	n			
+b1:3572	Mobilität	mobility			u	n			
+b1:3573	Mobiltelefon	mobile phone	a	mobile phones	c	n	DUP		tas pats, kas a1:271 Handy
+b1:3574	Moderator	presenter	a	presenters	c	n		FALSE	moderator = foruma vai diskusijas vadītājs
+b1:3575	Modul	module	a	modules	c	n			
+b1:3576	Mountainbike	mountain bike	a	mountain bikes	c	n			
+b1:3577	Müllabfuhr	refuse collection			u	n			arī rubbish collection
+b1:3578	Mülltonne	dustbin	a	dustbins	c	n			
+b1:3579	Müsli	muesli			u	n			
+b1:3580	Nachhilfe	private tuition			u	n			
+b1:3581	national	national				adj			
+b1:3582	Nationalfeiertag	national holiday	a	national holidays	c	n			
+b1:3583	Netzwerk	network	a	networks	c	n			
+b1:3584	neulich	the other day				adv	R3-EXPR		pirms dažām dienām; recently = nesen vispār
+b1:3585	nirgendwo	nowhere				adv			
+b1:3586	normalerweise	normally				adv			
+b1:3587	Notruf	emergency call	an	emergency calls	c	n			
+b1:3588	nützen	be of use				v	R3-EXPR	FORM	be – was/were – been
+b1:3589	okay	okay				ex			
+b1:3590	operieren	operate				v		USAGE	operate on sb
+b1:3591	Ostsee	Baltic Sea			np	n			ar artikulu: the Baltic Sea
+b1:3592	passiv	passive				adj			
+b1:3593	pauschal	overall				adv			
+b1:3594	Personalien	personal details			pl	n			
+b1:3595	Pfleger	nurse	a	nurses	c	n			slimnieku kopējs, arī vīrietis
+b1:3596	Pinguin	penguin	a	penguins	c	n			
+b1:3597	Planung	planning			u	n			
+b1:3598	Plastik	plastic			u	n			
+b1:3599	Plattform	platform	a	platforms	c	n			

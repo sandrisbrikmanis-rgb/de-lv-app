@@ -1,0 +1,414 @@
+id	de	en	en_article	en_plural	en_count	pos	rule	card	note
+a2:1350	Spieler	player	a	players	c	n			
+a2:1351	Spielplatz	playground	a	playgrounds	c	n			
+a2:1352	Spinne	spider	a	spiders	c	n			
+a2:1353	Spitzer	pencil sharpener	a	pencil sharpeners	c	n			
+a2:1354	Sport	sport			u	n			
+a2:1355	Sportart	type of sport	a	types of sport	c	n	R3-EXPR		
+a2:1356	Sportler	athlete	an	athletes	c	n		USAGE	GB athlete bieži = vieglatlēts
+a2:1357	springen	jump				v			
+a2:1358	spülen	rinse				v			
+a2:1359	Staat	state	a	states	c	n	DUP		tas pats, kas a1:697 Staat
+a2:1360	Stadion	stadium	a	stadiums	c	n			
+a2:1361	Start	start	a	starts	c	n			
+a2:1362	starten	take off				v	R2-SYN	FORM	take – took – taken; par lidmašīnu; sacensībās: start
+a2:1363	Station	station	a	stations	c	n			
+a2:1364	stattfinden	take place				v	R3-EXPR	FORM	take – took – taken
+a2:1365	Stau	traffic jam	a	traffic jams	c	n			
+a2:1366	Staub	dust			u	n		FORM	nav daudzskaitļa
+a2:1367	staubig	dusty				adj			
+a2:1368	Staubsauger	vacuum cleaner	a	vacuum cleaners	c	n			
+a2:1369	staunen	be amazed				v	R3-EXPR	USAGE	be amazed at / by
+a2:1370	Stecker	plug	a	plugs	c	n			
+a2:1371	stehen	stand				v	DUP		tas pats, kas a1:576 stehen
+a2:1372	stellen	put upright				v	R3-EXPR	FORM	put – put – put
+a2:1373	stehen bleiben	come to a stop				v	R3-EXPR	FORM	come – came – come; īsāk: stop
+a2:1374	Stehlampe	standard lamp	a	standard lamps	c	n			
+a2:1375	stehlen	steal				v		FORM	steal – stole – stolen
+a2:1376	steigen	climb • rise				v	R1	FORM	rise – rose – risen
+a2:1377	Stein	stone	a	stones	c	n			
+a2:1378	Stelle	spot	a	spots	c	n	R2-SYN	PAIR	place / spot: spot = konkrēta vieta
+a2:1379	Stempel	stamp	a	stamps	c	n			
+a2:1380	sterben	die				v		FORM	die – died – died; dying (ar y)
+a2:1381	steuern	steer				v		PAIR	steer = stūrēt; vadīt auto = drive
+a2:1382	Stiefel	boot	a	boots	c	n			
+a2:1383	Stil	style	a	styles	c	n			
+a2:1384	still	silent • calm				adj	R1		
+a2:1385	Stimme	voice	a	voices	c	n			
+a2:1386	stimmen	be right • match				v	R1	USAGE	Stimmt! = That's right!
+a2:1387	stinken	stink				v		FORM	stink – stank – stunk
+a2:1388	Stirn	forehead	a	foreheads	c	n			
+a2:1389	Stock	walking stick	a	walking sticks	c	n			
+a2:1390	Stoff	fabric • substance	a • a	fabrics • substances	c	n	R1	FALSE	fabric = audums, nevis fabrika
+a2:1391	stolz	proud				adj		USAGE	proud of
+a2:1392	stoppen	stop				v	DUP		tas pats, kas a1:31 anhalten
+a2:1393	Storch	stork	a	storks	c	n			
+a2:1394	stören	disturb				v			
+a2:1395	Strafe	punishment	a	punishments	c	n			
+a2:1396	Strand	beach	a	beaches	c	n			
+a2:1397	Straßenverkehr	road traffic			u	n			
+a2:1398	Strauß	bunch of flowers	a	bunches of flowers	c	n	R3-EXPR		
+a2:1399	streicheln	stroke				v			
+a2:1400	Streichholz	match	a	matches	c	n	HOM		sērkociņš; saskanēt → a2:1386
+a2:1401	Streit	argument	an	arguments	c	n		FALSE	argument = strīds; arī arguments
+a2:1402	Stress	stress			u	n			
+a2:1403	stricken	knit				v			
+a2:1404	Strumpf	stocking	a	stockings	c	n			
+a2:1405	studieren	study				v		USAGE	study = studēt un mācīties
+a2:1406	Süden	south			u	n		USAGE	in the south
+a2:1407	Summe	sum	a	sums	c	n			
+a2:1408	Sweater	sweater	a	sweaters	c	n	R2-SYN		džemperis: jumper → a1:485
+a2:1409	System	system	a	systems	c	n			
+a2:1410	Tabak	tobacco			u	n			
+a2:1411	Tabelle	table	a	tables	c	n	HOM		tabula; galds → a1:599
+a2:1412	Tablett	tray	a	trays	c	n		FALSE	Tablett = tray; tablet = tablete
+a2:1413	Tablette	tablet	a	tablets	c	n	HOM		tablete; planšetdators → a2:1731
+a2:1414	Tafel	blackboard • plaque	a • a	blackboards • plaques	c	n	R1		
+a2:1415	täglich	daily				adv			
+a2:1416	Tal	valley	a	valleys	c	n			
+a2:1417	Tankstelle	petrol station	a	petrol stations	c	n			
+a2:1418	Tanne	fir tree	a	fir trees	c	n			
+a2:1419	Tannenbaum	Christmas tree	a	Christmas trees	c	n			
+a2:1420	Tanz	dance	a	dances	c	n			
+a2:1421	Tapete	wallpaper			u	n			
+a2:1422	Taschenbuch	paperback	a	paperbacks	c	n			
+a2:1423	Taube	pigeon	a	pigeons	c	n			
+a2:1424	tauschen	swap				v		PAIR	swap / exchange
+a2:1425	Taxistand	taxi rank	a	taxi ranks	c	n			
+a2:1426	Technik	technology			u	n			
+a2:1427	Teebeutel	tea bag	a	tea bags	c	n			
+a2:1428	Teekanne	teapot	a	teapots	c	n			
+a2:1429	Teil	part • component	a • a	parts • components	c	n	R1		
+a2:1430	teilen	share • divide				v	R1	PAIR	share = dalīties; divide = sadalīt
+a2:1431	Telefonat	phone call	a	phone calls	c	n			
+a2:1432	Temperatur	temperature	a	temperatures	c	n			
+a2:1433	Tennisplatz	tennis court	a	tennis courts	c	n			
+a2:1434	Tennisschläger	tennis racket	a	tennis rackets	c	n			
+a2:1435	Teppich	carpet	a	carpets	c	n			
+a2:1436	Termin	appointment • deadline	an • a	appointments • deadlines	c	n	R1	PAIR	tikšanās: appointment; termiņš: deadline
+a2:1437	Theater	theatre	a	theatres	c	n			
+a2:1438	Thema	topic	a	topics	c	n			
+a2:1439	Thermometer	thermometer	a	thermometers	c	n			
+a2:1440	Ticket	ticket	a	tickets	c	n	DUP		tas pats, kas a1:733 Fahrkarte
+a2:1441	tief	deep • low				adj	R1		
+a2:1442	Tinte	ink			u	n			
+a2:1443	Tischler	carpenter	a	carpenters	c	n			
+a2:1444	Tischtennis	table tennis			u	n			
+a2:1445	Toast	toast			u	n		USAGE	a slice of toast
+a2:1446	Tod	death			u	n			
+a2:1447	toll	great				adj			
+a2:1448	Top	top	a	tops	c	n			
+a2:1449	Topf	pot	a	pots	c	n			
+a2:1450	Tor	gate • goal	a • a	gates • goals	c	n	R1		sētā: gate; futbolā: goal
+a2:1451	Torte	gateau	a	gateaux	c	n		FORM	daudzskaitlis: gateaux; Kuchen → cake
+a2:1452	Torwart	goalkeeper	a	goalkeepers	c	n			
+a2:1453	tot	dead				adj		PAIR	dead (miris) / died (nomira)
+a2:1454	total	total • totally				adj	R1		
+a2:1455	Tourist	tourist	a	tourists	c	n			
+a2:1456	tragen	carry				v		PAIR	carry = nest; wear = valkāt
+a2:1457	Trainer	coach	a	coaches	c	n		FALSE	GB trainers = sporta apavi
+a2:1458	trainieren	train				v	HOM		trenēties; vilciens → a1:671
+a2:1459	Training	training			u	n			
+a2:1460	Traktor	tractor	a	tractors	c	n			
+a2:1461	Träne	tear	a	tears	c	n			
+a2:1462	Traube	bunch of grapes	a	bunches of grapes	c	n	R3-EXPR		
+a2:1463	Traubensaft	grape juice			u	n			
+a2:1464	Traum	dream	a	dreams	c	n			
+a2:1465	träumen	dream				v		FORM	dreamed vai dreamt
+a2:1466	traurig	sad				adj			
+a2:1467	treffen	meet				v		FORM	meet – met – met
+a2:1468	Treffpunkt	meeting point	a	meeting points	c	n			
+a2:1469	Trick	trick	a	tricks	c	n			
+a2:1470	trocken	dry				adj	HOM		
+a2:1471	trocknen	dry				v	HOM		
+a2:1472	Trommel	drum	a	drums	c	n			
+a2:1473	Tropfen	drop	a	drops	c	n			
+a2:1474	Tuch	headscarf	a	headscarves	c	n		FORM	daudzskaitlis: headscarves
+a2:1475	Tulpe	tulip	a	tulips	c	n			
+a2:1476	Tunnel	tunnel	a	tunnels	c	n			
+a2:1477	Turm	tower	a	towers	c	n			
+a2:1478	turnen	do gymnastics				v	R3-EXPR	FORM	do – did – done
+a2:1479	Tüte	paper bag	a	paper bags	c	n	R2-SYN		bag → a1:589
+a2:1480	Typ	type	a	types	c	n			
+a2:1481	üben	practise				v		PAIR	practise (darb. v.) / practice (lietv.)
+a2:1482	übernachten	stay overnight				v	R3-EXPR		
+a2:1483	überraschen	surprise				v			
+a2:1484	Überschrift	heading	a	headings	c	n		PAIR	heading (nodaļai) / title (grāmatai) / headline (avīzē)
+a2:1485	übersetzen	translate				v			
+a2:1486	übrig	left • remaining				adj	R1		
+a2:1487	Übung	exercise • practice	an • a	exercises • practices	c	n	R1		
+a2:1488	Ufer	shore • bank	a • a	shores • banks	c	n	R1	PAIR	jūras, ezera: shore; upes: bank
+a2:1489	umarmen	hug				v			
+a2:1490	umsonst	for free • in vain				adv	R1		
+a2:1491	umsteigen	change trains				v	R3-EXPR		arī change buses; īsāk: change
+a2:1492	umtauschen	exchange				v			
+a2:1493	umziehen	move house				v	R3-EXPR		
+a2:1494	unangenehm	unpleasant				adj			
+a2:1495	unbekannt	unknown				adj			
+a2:1496	Unfall	accident	an	accidents	c	n			
+a2:1497	ungefähr	roughly				adv	R2-SYN		
+a2:1498	Universität	university	a	universities	c	n		USAGE	a university (ne an)
+a2:1499	unmöglich	impossible				adj			
+a2:1500	Unterricht	lesson	a	lessons	c	n			
+a2:1501	unterrichten	teach				v		FORM	teach – taught – taught
+a2:1502	Unterschied	difference	a	differences	c	n			
+a2:1503	unterschreiben	sign				v			
+a2:1504	Unterschrift	signature	a	signatures	c	n			
+a2:1505	Untertasse	saucer	a	saucers	c	n			
+a2:1506	unterwegs	on the way				adv	R3-EXPR		
+a2:1507	Urlaub	holiday	a	holidays	c	n	DUP		tas pats, kas a1:695 Urlaub
+a2:1508	verbieten	forbid				v		FORM	forbid – forbade – forbidden
+a2:1509	verbinden	connect • bandage				v	R1		
+a2:1510	verboten	forbidden				adj			
+a2:1511	verbringen	spend				v	HOM	FORM	spend – spent – spent; laiku; naudu → a2:1644
+a2:1512	verdienen	earn				v			
+a2:1513	vergessen	forget				v		FORM	forget – forgot – forgotten
+a2:1514	Verkauf	sale	a	sales	c	n			
+a2:1515	Verkehr	traffic			u	n		FORM	nav daudzskaitļa
+a2:1516	Verkehrsampel	traffic lights			pl	n		FORM	parasti daudzskaitlī
+a2:1517	Verkehrsmittel	means of transport	a	means of transport	c	n	R3-EXPR	FORM	daudzskaitlis tāds pats
+a2:1518	verlangen	demand				v			
+a2:1519	verlassen	leave				v	HOM	FORM	leave – left – left; atstāt, ļaut → a1:356
+a2:1520	verpassen	miss				v		USAGE	miss the bus = nokavēt autobusu
+a2:1521	verrückt	crazy				adj			
+a2:1522	verschieden	various				adj			
+a2:1523	verschwinden	disappear				v			
+a2:1524	Versprechen	promise	a	promises	c	n			
+a2:1525	verstecken	hide				v		FORM	hide – hid – hidden
+a2:1526	Video	video	a	videos	c	n			
+a2:1527	Viertel	quarter	a	quarters	c	n			
+a2:1528	Visitenkarte	business card	a	business cards	c	n			
+a2:1529	Visum	visa	a	visas	c	n			
+a2:1530	Vitamin	vitamin	a	vitamins	c	n			
+a2:1531	Volleyball	volleyball			u	n			
+a2:1532	Vollkornbrot	wholemeal bread			u	n			
+a2:1533	vorbei	past				adv			
+a2:1534	vorbereiten	prepare				v			
+a2:1535	vorgestern	the day before yesterday				adv	R3-EXPR		
+a2:1536	Vorhang	curtain	a	curtains	c	n			
+a2:1537	vorlesen	read aloud				v	R3-EXPR	FORM	read – read – read
+a2:1538	Vormittag	late morning	a	late mornings	c	n	R2-SYN		? PONS: morning; precizēts, jo morning = Morgen (a1:418)
+a2:1539	vorn[e]	at the front				adv	R3-EXPR		
+a2:1540	Vorschlag	suggestion	a	suggestions	c	n			
+a2:1541	vorsichtig	careful				adj			
+a2:1542	vorstellen	introduce				v		USAGE	introduce sb to sb
+a2:1543	Vorteil	advantage	an	advantages	c	n			
+a2:1544	vorwärts	forward				adv			
+a2:1545	Waage	scales			pl	n		FORM	svari – daudzskaitlī
+a2:1546	wach	awake				adj			
+a2:1547	wachsen	grow				v		FORM	grow – grew – grown
+a2:1548	Wagen	carriage	a	carriages	c	n	R2-SYN		vagons; automašīna: car → a1:63
+a2:1549	wählen	choose				v		FORM	choose – chose – chosen
+a2:1550	wahr	true				adj			
+a2:1551	während	while				conj		PAIR	while + teikums; during + lietvārds
+a2:1552	Wahrheit	truth			u	n			
+a2:1553	wahrscheinlich	probably				adv			
+a2:1554	wandern	hike				v			
+a2:1555	Ware	goods			pl	n		FORM	tikai daudzskaitlī
+a2:1556	Wärme	warmth			u	n			
+a2:1557	warnen	warn				v			
+a2:1558	Waschbecken	washbasin	a	washbasins	c	n			
+a2:1559	Wäsche	laundry			u	n			
+a2:1560	Waschmaschine	washing machine	a	washing machines	c	n			
+a2:1561	Wassermelone	watermelon	a	watermelons	c	n			
+a2:1562	wechseln	change				v			
+a2:1563	wecken	wake				v		FORM	wake – woke – woken; arī wake up
+a2:1564	Wecker	alarm clock	an	alarm clocks	c	n			
+a2:1565	Weg	way • path	a • a	ways • paths	c	n	DUP		tas pats, kas a1:647 Weg
+a2:1566	wegen	because of				prep	R3-EXPR	PAIR	because of + lietvārds; because + teikums
+a2:1567	wegfahren	drive away				v		FORM	drive – drove – driven
+a2:1568	weh	sore				adj			
+a2:1569	wehtun	hurt				v		FORM	hurt – hurt – hurt
+a2:1570	weich	soft				adj			
+a2:1571	weich gekocht	soft-boiled				adj			
+a2:1572	Weintraube	grape	a	grapes	c	n			
+a2:1573	Weise	manner	a	manners	c	n	R2-SYN		auf diese Weise = in this way
+a2:1574	Weißbrot	white bread			u	n			
+a2:1575	weit	far • wide				adj	R1	FORM	far – further – furthest
+a2:1576	weiter	further				adv			
+a2:1577	Werbung	advertising			u	n		PAIR	advertising (vispār) / advertisement (viena reklāma)
+a2:1578	werfen	throw				v		FORM	throw – threw – thrown
+a2:1579	Werkstatt	workshop	a	workshops	c	n		USAGE	darbnīca; auto remontam: garage
+a2:1580	Werkzeug	tool	a	tools	c	n			
+a2:1581	Wert	value	a	values	c	n			
+a2:1582	Weste	waistcoat	a	waistcoats	c	n		FALSE	GB vest = apakškrekls
+a2:1583	Westen	west			u	n		USAGE	in the west
+a2:1584	Wetterbericht	weather report	a	weather reports	c	n			
+a2:1585	wiederholen	repeat				v			
+a2:1586	Wiedersehen	reunion	a	reunions	c	n			
+a2:1587	wiegen	weigh				v			
+a2:1588	Wiese	meadow	a	meadows	c	n			
+a2:1589	wieso	why				adv	DUP		tas pats, kas a1:643 warum
+a2:1590	Wild	game			u	n	HOM		medījums; spēle → a1:571
+a2:1591	Wille	will	a	wills	c	n	HOM	FALSE	will = griba; ich will = I want
+a2:1592	willkommen	welcome				adj			
+a2:1593	windig	windy				adj			
+a2:1594	winken	wave				v			
+a2:1595	zeichnen	draw				v		FORM	draw – drew – drawn
+a2:1596	Ziege	goat	a	goats	c	n			
+a2:1597	ziehen	pull				v			
+a2:1598	Ziel	aim	an	aims	c	n	R2-SYN		arī goal; goal = vārti → a2:1450
+a2:1599	ziemlich	fairly				adv		PAIR	fairly / quite / rather
+a2:1600	Ziffer	digit	a	digits	c	n			
+a2:1601	Zirkus	circus	a	circuses	c	n			
+a2:1602	Zopf	plait	a	plaits	c	n			
+a2:1603	zu sein	be closed				v	R3-EXPR		
+a2:1604	zubereiten	prepare food				v	R3-EXPR		
+a2:1605	zudecken	cover				v			
+a2:1606	zufrieden	satisfied				adj		USAGE	satisfied with
+a2:1607	Zuhause	home			u	n			
+a2:1608	zuhören	listen to				v	R2-SYN	PAIR	hear = dzirdēt; listen to = klausīties
+a2:1609	Zukunft	future	a	futures	c	n		USAGE	in the future
+a2:1610	zuletzt	finally • last				adv	R1		
+a2:1611	zunächst	to begin with				adv	R3-EXPR		
+a2:1612	zunehmen	put on weight				v	R3-EXPR	FORM	put – put – put
+a2:1613	Zunge	tongue	a	tongues	c	n			
+a2:1614	zurückgeben	give back				v		FORM	give – gave – given
+a2:1615	zurückkommen	come back				v		FORM	come – came – come
+a2:1616	zurzeit	currently				adv			
+a2:1617	Zuschauer	spectator	a	spectators	c	n		PAIR	sportā: spectator; TV: viewer
+a2:1618	zweitens	secondly				adv			
+a2:1619	Zwilling	twin	a	twins	c	n			
+a2:1620	sehen	see				v	DUP		tas pats, kas a1:539 sehen
+a2:1621	schauen	look				v	DUP		tas pats, kas a1:510 schauen
+a2:1622	ansehen	watch				v	R2-SYN	PAIR	watch (filmu) / look at (attēlu) → a1:29
+a2:1623	hören	hear • listen				v	DUP		tas pats, kas a1:287 hören
+a2:1624	sagen	say				v	DUP		tas pats, kas a1:505 sagen
+a2:1625	sprechen	speak				v	DUP		tas pats, kas a1:5 sprechen
+a2:1626	groß	big				adj	DUP		tas pats, kas a1:250 groß
+a2:1627	hoch	high				adj	DUP		tas pats, kas a1:285 hoch
+a2:1628	klein	small				adj	DUP		tas pats, kas a1:6 klein
+a2:1629	leise	quiet				adj	DUP		tas pats, kas a1:368 leise
+a2:1630	schon	already				adv	DUP		tas pats, kas a1:521 schon
+a2:1631	noch	still • yet				adv	DUP		tas pats, kas a1:451 noch
+a2:1632	erst	not until				adv	R3-EXPR		
+a2:1633	nur	only				adv	DUP		tas pats, kas a1:456 nur
+a2:1634	über	above • across				prep	R1		over → a1:608
+a2:1635	drin / drinnen	inside				adv			
+a2:1636	gleich	straight away • the same				adv	DUP		tas pats, kas a1:243 gleich
+a2:1637	auch	also				adv	DUP		tas pats, kas a1:48 auch
+a2:1638	Ahnung	hunch	a	hunches	c	n			
+a2:1639	als	as • than				conj	R1	PAIR	kā (lomā): as; pēc pārākās pakāpes: than
+a2:1640	Ampel	traffic lights			pl	n	DUP		tas pats, kas a2:1516 Verkehrsampel
+a2:1641	Arbeitstag	working day	a	working days	c	n			
+a2:1642	aufregend	exciting				adj			
+a2:1643	Ausbildung	education			u	n			arodam: training → a2:1459
+a2:1644	ausgeben	spend				v	HOM	FORM	spend – spent – spent; naudu; laiku → a2:1511
+a2:1645	ausgehen	go out				v		FORM	go – went – gone
+a2:1646	auspacken	unpack				v			
+a2:1647	ausruhen	rest				v			
+a2:1648	Auszubildende	apprentice	an	apprentices	c	n			
+a2:1649	außer	except				prep			
+a2:1650	Babysitter	babysitter	a	babysitters	c	n			
+a2:1651	basteln	do crafts				v	R3-EXPR	FORM	? do – did – done; PONS: do handicrafts
+a2:1652	Baustelle	building site	a	building sites	c	n			
+a2:1653	beantworten	answer				v	DUP		tas pats, kas a1:36 antworten
+a2:1654	beenden	finish				v			
+a2:1655	Blog	blog	a	blogs	c	n			
+a2:1656	blöd	stupid				adj			
+a2:1657	buchen	book				v	HOM		rezervēt; grāmata → a1:116
+a2:1658	chatten	chat				v			
+a2:1659	Club	club	a	clubs	c	n			
+a2:1660	dienstags	on Tuesdays				adv	R3-EXPR		
+a2:1661	diskutieren	discuss				v		USAGE	discuss sth, bez „about”
+a2:1662	donnerstags	on Thursdays				adv	R3-EXPR		
+a2:1663	Ehepartner	spouse	a	spouses	c	n		USAGE	oficiāls vārds; sarunā husband / wife
+a2:1664	Ermäßigung	discount	a	discounts	c	n			
+a2:1665	Europa	Europe			np	n			
+a2:1666	Fahrplan	timetable	a	timetables	c	n			
+a2:1667	fantastisch	fantastic				adj			
+a2:1668	Festival	festival	a	festivals	c	n			
+a2:1669	Fotoapparat	camera	a	cameras	c	n	DUP		tas pats, kas a1:332 Kamera
+a2:1670	fotografieren	take photos				v	R3-EXPR	FORM	take – took – taken
+a2:1671	freitags	on Fridays				adv	R3-EXPR		
+a2:1672	Fundsachen	lost property			u	n			
+a2:1673	Gabel	fork	a	forks	c	n			
+a2:1674	Geldbörse	wallet • purse	a • a	wallets • purses	c	n	R1	PAIR	GB purse = sieviešu maks; US purse = rokassoma
+a2:1675	Grippe	flu			u	n			
+a2:1676	Hamburger	hamburger	a	hamburgers	c	n			
+a2:1677	Handwerker	craftsman	a	craftsmen	c	n		FORM	daudzskaitlis: craftsmen
+a2:1678	hoffentlich	hopefully				adv			
+a2:1679	Kenntnisse	knowledge			u	n		FORM	nav daudzskaitļa
+a2:1680	komisch	strange				adj			
+a2:1681	kontrollieren	check				v		FALSE	control = vadīt, ne pārbaudīt
+a2:1682	Konzert	concert	a	concerts	c	n			
+a2:1683	Krankenpfleger	nurse	a	nurses	c	n			
+a2:1684	Krimi	detective film	a	detective films	c	n			? PONS: detective novel, thriller
+a2:1685	Laptop	laptop	a	laptops	c	n			
+a2:1686	leidtun	be sorry				v	R3-EXPR		
+a2:1687	Link	link	a	links	c	n			
+a2:1688	Luxemburg	Luxembourg			np	n			
+a2:1689	Luxemburger	Luxembourger	a	Luxembourgers	c	n			
+a2:1690	luxemburgisch	Luxembourgish				adj			? PONS: Luxembourgian; Luxembourgish rakstība pārbaudīta
+a2:1691	Mechaniker	mechanic	a	mechanics	c	n			
+a2:1692	mittwochs	on Wednesdays				adv	R3-EXPR		
+a2:1693	montags	on Mondays				adv	R3-EXPR		
+a2:1694	Motorroller	scooter	a	scooters	c	n			
+a2:1695	Name	name	a	names	c	n			
+a2:1696	nebenan	next door				adv	R3-EXPR		
+a2:1697	Nudel	noodle	a	noodles	c	n		USAGE	parasti daudzskaitlī; itāļu: pasta
+a2:1698	nächste	next				adj			
+a2:1699	online	online				adv			
+a2:1700	planen	plan				v			
+a2:1701	Polizist	police officer	a	police officers	c	n			
+a2:1702	Poster	poster	a	posters	c	n			
+a2:1703	preiswert	inexpensive				adj			
+a2:1704	Produkt	product	a	products	c	n			
+a2:1705	Projekt	project	a	projects	c	n			
+a2:1706	Quiz	quiz	a	quizzes	c	n		FORM	daudzskaitlis: quizzes
+a2:1707	Radio	radio	a	radios	c	n			
+a2:1708	raus	out				adv			
+a2:1709	Reinigung	dry cleaner's	a	dry cleaner's	c	n			
+a2:1710	renovieren	renovate				v			
+a2:1711	Rezept	recipe • prescription	a • a	recipes • prescriptions	c	n	R1	FALSE	ēdiena: recipe; ārsta: prescription; receipt = čeks
+a2:1712	romantisch	romantic				adj			
+a2:1713	Rundgang	tour	a	tours	c	n			
+a2:1714	samstags	on Saturdays				adv	R3-EXPR		
+a2:1715	Schlafzimmer	bedroom	a	bedrooms	c	n			
+a2:1716	Schweizer	Swiss	a	Swiss	c	n	HOM	FORM	daudzskaitlis arī Swiss
+a2:1717	schweizerisch	Swiss				adj	HOM		
+a2:1718	sonntags	on Sundays				adv	R3-EXPR		
+a2:1719	sportlich	sporty				adj			
+a2:1720	Sportplatz	sports ground	a	sports grounds	c	n			
+a2:1721	Stadtplan	street map	a	street maps	c	n			
+a2:1722	Star	star	a	stars	c	n	HOM		slavenība; debess zvaigzne → a1:577
+a2:1723	Stockwerk	floor	a	floors	c	n		USAGE	GB first floor = 2. stāvs
+a2:1724	stressig	stressful				adj			
+a2:1725	super	super				adj			
+a2:1726	Supermarkt	supermarket	a	supermarkets	c	n			
+a2:1727	Suppe	soup			u	n			
+a2:1728	surfen	surf				v			
+a2:1729	sympathisch	likeable				adj		FALSE	sympathetic = līdzjūtīgs
+a2:1730	Süßigkeiten	sweets			pl	n			
+a2:1731	Tablet	tablet	a	tablets	c	n	HOM		planšetdators; tablete → a2:1413
+a2:1732	Taschengeld	pocket money			u	n			
+a2:1733	Team	team	a	teams	c	n			
+a2:1734	Techniker	technician	a	technicians	c	n			
+a2:1735	Tipp	tip	a	tips	c	n			
+a2:1736	typisch	typical				adj		USAGE	typical of
+a2:1737	Umzug	move	a	moves	c	n			
+a2:1738	Verspätung	delay	a	delays	c	n			
+a2:1739	viermal	four times				adv	R3-EXPR		
+a2:1740	vorher	beforehand				adv			
+a2:1741	vorn	at the front				adv	DUP		tas pats, kas a2:1539 vorn[e]
+a2:1742	wenigstens	at least				adv	R3-EXPR		
+a2:1743	Winter	winter	a	winters	c	n			
+a2:1744	wirklich	really				adv			
+a2:1745	Witz	joke	a	jokes	c	n			
+a2:1746	witzig	witty				adj			
+a2:1747	Wohnzimmer	living room	a	living rooms	c	n			
+a2:1748	Wolke	cloud	a	clouds	c	n			
+a2:1749	Workshop	workshop	a	workshops	c	n	DUP		tas pats vārds, kas a2:1579 Werkstatt; seminārs
+a2:1750	Wunsch	wish	a	wishes	c	n			
+a2:1751	Wurst	sausage	a	sausages	c	n			
+a2:1752	wünschen	wish				v			
+a2:1753	Zahl	number	a	numbers	c	n	HOM		skaitlis; numurs → a1:455
+a2:1754	Zahn	tooth	a	teeth	c	n		FORM	daudzskaitlis: teeth
+a2:1755	zeigen	show				v		FORM	show – showed – shown
+a2:1756	Zeitschrift	magazine	a	magazines	c	n		FALSE	magazine = žurnāls, ne veikals
+a2:1757	Zelt	tent	a	tents	c	n			
+a2:1758	Zentrum	centre	a	centres	c	n			
+a2:1759	Zettel	note	a	notes	c	n			
+a2:1760	Österreich	Austria			np	n			
+a2:1761	Österreicher	Austrian	an	Austrians	c	n	HOM		
+a2:1762	österreichisch	Austrian				adj	HOM		

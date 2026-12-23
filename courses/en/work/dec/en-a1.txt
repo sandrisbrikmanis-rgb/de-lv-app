@@ -1,0 +1,781 @@
+a1:0|apple|c
+a1:1|bread|u
+a1:2|water|u
+a1:3|house|c
+a1:4|learn|v
+a1:5|speak|v||PAIR|speak / talk: reden → talk
+a1:6|small|adj
+a1:7|all • everyone|pron|R1|PAIR|all / everyone / everybody
+a1:8|alone|adv
+a1:9|everything|pron
+a1:10|old|adj
+a1:11|age|c
+a1:12|at|prep||PAIR|at / by / on
+a1:13|beginning|c
+a1:14|start|v||PAIR|start / begin: beginnen → begin
+a1:15|differently|adv
+a1:16|call|v|HOM|PAIR|zvanīt; saukt → rufen
+a1:17|starting from|prep|R3-EXPR
+a1:18|evening|c
+a1:19|dinner|c||USAGE|dinner / lunch / supper
+a1:20|in the evening|adv|R3-EXPR
+a1:21|but|conj
+a1:22|respect • pay attention to|v|R1||PONS: achten
+a1:23|address|c
+a1:24|monkey|c
+a1:25|album|c
+a1:26|so|conj
+a1:27|ant|c
+a1:28|arrive|v||USAGE|arrive at / arrive in
+a1:29|look at|v||PAIR|look at / see / watch
+a1:30|put on|v
+a1:31|stop|v|HOM
+a1:32|fear|c
+a1:33|pleasant|adj
+a1:34|aerial|c
+a1:35|answer|c
+a1:36|answer|v|||answer a question, bez „to”
+a1:37|suit|c
+a1:38|apple tree|c
+a1:39|orange|c|DUP||tas pats, kas a1:466 Orange
+a1:40|apricot|c
+a1:41|April|np
+a1:42|work|u||PAIR|work (u) / job (c)
+a1:43|work|v
+a1:44|arm|c||USAGE|roka: arm / hand
+a1:45|wristwatch|c
+a1:46|doctor|c||FALSE|doctor = ārsts, ne tikai zinātņu doktors
+a1:47|breathe|v
+a1:48|also|adv
+a1:49|on|prep
+a1:50|open|v|DUP||tas pats, kas a1:460 öffnen
+a1:51|be careful|v|R3-EXPR
+a1:52|get up|v|||piecelties no gultas; stand up = piecelties kājās
+a1:53|upwards|adv
+a1:54|eye|c
+a1:55|moment|c
+a1:56|August|np
+a1:57|out of|prep
+a1:58|on the floor|adv|R3-EXPR
+a1:59|at the station|adv|R3-EXPR
+a1:60||prep|R3-SKIP||auf + das; angliski on (a1:49)
+a1:61|eyebrow|c
+a1:62|eye colour|c
+a1:63|car|c
+a1:64|bath|c|||vanna; vannas istaba → a1:65
+a1:65|bathroom|c
+a1:66|swimming pool|c
+a1:67|sauna|c
+a1:68|have a bath|v|R3-EXPR||mazgāties vannā; peldēties → schwimmen
+a1:69|soon|adv
+a1:70|balcony|c
+a1:71|ball|c
+a1:72|banana|c
+a1:73|belly|c||PAIR|belly / stomach: Magen → stomach
+a1:74|tree|c
+a1:75|mean|v||FORM|mean – meant
+a1:76|strawberry|c
+a1:77|begin|v|R2-SYN|FORM|begin – began – begun
+a1:78|by|prep|R2-SYN||pie, blakus; pie cilvēka: at somebody's
+a1:79|both|det
+a1:80|leg|c||USAGE|kāja: leg / foot
+a1:81|example|c
+a1:82|get|v||FORM|get – got; US divdabis gotten
+a1:83|use|v
+a1:84|mountain|c
+a1:85|better|adj||FORM|good – better – best
+a1:86|best|adj||FORM|the best
+a1:87|visit|c
+a1:88|visitor|c
+a1:89|visit|v
+a1:90|bed|c
+a1:91|until|prep||PAIR|until / by
+a1:92|a bit|adv|R3-EXPR
+a1:93|please|int
+a1:94|request|c
+a1:95|cheap|adj
+a1:96|beer|c
+a1:97|picture|c
+a1:98|ask for|v|R2-SYN|PAIR|ask / ask for
+a1:99|leaf • sheet|c|R1|FORM|leaf – leaves; koka lapa / papīra lapa
+a1:100|blue|adj
+a1:101|stay|v
+a1:102|pencil|c
+a1:103|blond|adj|||sievietei bieži blonde; PONS: blond[e]
+a1:104|flower|c
+a1:105|boat|c
+a1:106|need|v
+a1:107|brown|adj
+a1:108|wide|adj
+a1:109|letter|c|HOM||vēstule
+a1:110|glasses|pl||FORM|a pair of glasses
+a1:111|bring|v||PAIR|bring / take
+a1:112|sandwich|c|||PONS: slice of buttered bread; LV sviestmaize = sandwich
+a1:113|bread roll|c
+a1:114|bridge|c
+a1:115|brother|c
+a1:116|book|c
+a1:117|letter|c|HOM||burts
+a1:118|office|c
+a1:119|bus|c
+a1:120|butter|u
+a1:121|café|c
+a1:122|CD|c
+a1:123|computer|c
+a1:124|cousin|c
+a1:125|cousin|c|DUP||angļu cousin abām dzimtēm
+a1:126|there|adv
+a1:127|thank|v
+a1:128|then|adv||PAIR|then / than
+a1:129|the|art|DUP||the visām dzimtēm (a1:134)
+a1:130|that|conj
+a1:131|date|c
+a1:132|your|det||PAIR|your / yours
+a1:133|think|v||FORM|think – thought
+a1:134|the|art||USAGE|the / a / bez artikula
+a1:135|German|adj|HOM||ar lielo burtu
+a1:136|December|np
+a1:137|the|art|DUP||the visām dzimtēm (a1:134)
+a1:138|Tuesday|c||USAGE|dienas ar lielo burtu, on Tuesday
+a1:139|this|det||PAIR|this / that / these
+a1:140|thing|c
+a1:141|Thursday|c
+a1:142|there|adv|DUP||tas pats, kas a1:126 da
+a1:143|three|num
+a1:144|three hundred|num
+a1:145|three times|adv|R3-EXPR
+a1:146|thirty|num
+a1:147|thirteen|num
+a1:148|third|num
+a1:149|you|pron||USAGE|you = tu, jūs, Jūs
+a1:150|be allowed to • may|v|R1|PAIR|be allowed to / may / can
+a1:151|shower|c
+a1:152|corner|c
+a1:153|egg|c
+a1:154|a • an|art|R1|PAIR|a / an; skaitlis one → a1:156
+a1:155|simple|adj
+a1:156|one|num|HOM
+a1:157|ice • ice cream|u|R1|PAIR|ledus / saldējums
+a1:158|eleven|num
+a1:159|email|c
+a1:160|parents|pl||FALSE|parents = vecāki; relatives = radinieki
+a1:161|end|c
+a1:162|he|pron
+a1:163|pea|c
+a1:164|earth|u
+a1:165|only • first|adv|DUP||tikai → a1:456 nur; vispirms → a1:670 zuerst
+a1:166|first|num
+a1:167|it|pron||USAGE|it bezpersonas teikumos (it is raining)
+a1:168|tablespoon|c
+a1:169|something|pron||PAIR|something / anything; mazliet → a1:92
+a1:170|you|pron|DUP||a1:149
+a1:171|your|det|DUP||a1:132
+a1:172|go • drive|v|R1|PAIR|go by bus / drive a car
+a1:173|wrong|adj
+a1:174|family|c
+a1:175|surname|c|||arī last name, family name
+a1:176|colour|c
+a1:177|almost|adv
+a1:178|February|np
+a1:179|mistake|c
+a1:180|window|c
+a1:181|weekend|c
+a1:182|TV|c|R2-SYN||televizors; televīzija → a1:688
+a1:183|ready|adj
+a1:184|fatty|adj|||par ēdienu; par cilvēku fat = resns
+a1:185|film|c
+a1:186|felt-tip pen|c
+a1:187|find|v||FORM|find – found; arī uzskatīt: I find it good
+a1:188|finger|c
+a1:189|fish|c||FORM|daudzskaitlis fish
+a1:190|bottle|c
+a1:191|meat|u
+a1:192|fly|v||FORM|fly – flew – flown
+a1:193|plane|c|||der GB un US; pilnā forma GB aeroplane, US airplane
+a1:194|river|c
+a1:195|photo|c
+a1:196|question|c
+a1:197|ask|v||PAIR|ask / ask for
+a1:198|woman|c||FORM|woman – women; sieva → a1:727 wife
+a1:199|free|adj
+a1:200|Friday|c
+a1:201|friend|c
+a1:202|friend • girlfriend|c|R1|USAGE|girlfriend parasti = mīļotā meitene
+a1:203|friendly • kind|adj|R1
+a1:204|fresh|adj
+a1:205|early|adj
+a1:206|spring|c
+a1:207|breakfast|c
+a1:208|have breakfast|v|R3-EXPR
+a1:209|five|num
+a1:210|five hundred|num
+a1:211|fifth|num
+a1:212|fifteen|num
+a1:213|fifteenth|num
+a1:214|fifty|num
+a1:215|fiftieth|num
+a1:216|for|prep
+a1:217|foot|c||FORM|foot – feet
+a1:218|football|u
+a1:219|whole • quite|adj|R1
+a1:220|garage|c
+a1:221|garden|c
+a1:222|guest|c
+a1:223|give|v||FORM|give – gave – given
+a1:224|born|adj||USAGE|I was born
+a1:225|like|v||USAGE|man patīk = I like (teikuma priekšmets ir cilvēks)
+a1:226|against|prep
+a1:227|go|v||FORM|go – went – gone
+a1:228|yellow|adj
+a1:229|money|u||USAGE|nav daudzskaitļa: money is
+a1:230|enough|adv
+a1:231|straight ahead|adv|R3-EXPR||der GB un US; GB arī straight on
+a1:232|gladly|adv||USAGE|labprāt daru: I like doing
+a1:233|story|c
+a1:234|brothers and sisters • siblings|pl|R1||siblings – oficiālāk
+a1:235|face|c
+a1:236|yesterday|adv
+a1:237|healthy|adj
+a1:238|health|u
+a1:239|drink|c|HOM
+a1:240|giraffe|c
+a1:241|glass|c
+a1:242|believe|v
+a1:243|straight away • the same|adv|R1
+a1:244|happiness • luck|u|R1|PAIR|laime (sajūta) / veiksme
+a1:245|happy|adj
+a1:246|gram|c
+a1:247|grammar|u
+a1:248|grass|u
+a1:249|grey|adj
+a1:250|big|adj||PAIR|big / large / great
+a1:251|grandparents|pl
+a1:252|grandmother|c
+a1:253|grandfather|c
+a1:254|green|adj
+a1:255|group|c
+a1:256|greeting|c
+a1:257|greet|v
+a1:258|cucumber|c
+a1:259|good|adj||PAIR|good / well
+a1:260|hair|u||USAGE|hair is, nevis hairs are
+a1:261|have|v||PAIR|have / have got
+a1:262|half|adj|HOM
+a1:263|half|c|HOM|FORM|half – halves
+a1:264|neck|c
+a1:265|hold|v||FORM|hold – held
+a1:266|stop|c|HOM
+a1:267|hand|c||USAGE|roka: hand / arm
+a1:268|glove|c
+a1:269|handbag|c
+a1:270|towel|c
+a1:271|mobile phone|c||FALSE|handy = ērts, nevis tālrunis
+a1:272|capital|c||FALSE|capital = galvaspilsēta, arī kapitāls
+a1:273|exercise book|c
+a1:274|get married|v|R3-EXPR|PAIR|get married / marry
+a1:275|hot|adj
+a1:276|be called • mean|v|R1
+a1:277|help|v
+a1:278|shirt|c
+a1:279|autumn|c
+a1:280|gentleman • Mr|c|R1|FORM|gentleman – gentlemen; Mr pirms uzvārda
+a1:281|today|adv
+a1:282|here|adv
+a1:283|help|u
+a1:284|behind|prep
+a1:285|high|adj||PAIR|high / tall
+a1:286|polite|adj
+a1:287|hear • listen|v|R1|PAIR|hear / listen (to)
+a1:288|pretty|adj
+a1:289|hundred|num
+a1:290|hungry|adj
+a1:291|I|pron||USAGE|vienmēr ar lielo burtu
+a1:292|you|pron|DUP||a1:149
+a1:293||prep|R3-SKIP||in + dem; angliski in (a1:295)
+a1:294|always|adv
+a1:295|in • into|prep|R1|PAIR|kur / uz kurieni
+a1:296||prep|R3-SKIP||in + das; angliski into (a1:295)
+a1:297|yes|int
+a1:298|January|np
+a1:299|yes, indeed|int|R3-EXPR
+a1:300|every • each|det|R1|PAIR|every / each
+a1:301|someone|pron||PAIR|someone / anyone
+a1:302|now|adv
+a1:303|July|np
+a1:304|young|adj
+a1:305|June|np
+a1:306|jeans|pl
+a1:307|buy|v||FORM|buy – bought
+a1:308|no • not any|det|R1|PAIR|no / not any / none
+a1:309|biscuit|c
+a1:310|know|v|DUP||pazīt un zināt = know (a1:311)
+a1:311|know|v||FORM|know – knew – known
+a1:312|kilogram|c
+a1:313|kilometre|c
+a1:314|child|c||FORM|child – children
+a1:315|nursery school|c||FALSE|kindergarten GB reti; US = 5–6 gadu klase
+a1:316|church|c
+a1:317|cook|v|HOM
+a1:318|come|v||FORM|come – came – come
+a1:319|can • be able to|v|R1|PAIR|can / be able to / know how to
+a1:320|cost|v||FORM|cost – cost
+a1:321|kiss|v
+a1:322|smile|v
+a1:323|laugh|v
+a1:324|honey|u
+a1:325|trousers|pl
+a1:326|chicken|c
+a1:327|dog|c
+a1:328|hat|c||PAIR|hat / cap
+a1:329|year|c
+a1:330|coffee|u
+a1:331|calendar|c
+a1:332|camera|c||FALSE|camera = fotoaparāts, kamera
+a1:333|carrot|c
+a1:334|potato|c||FORM|potato – potatoes
+a1:335|cheese|u
+a1:336|cat|c
+a1:337|dress|c
+a1:338|clothes|pl||FORM|tikai daudzskaitlī
+a1:339|garlic|u
+a1:340|cook|c|HOM|FALSE|cook = pavārs, cooker = plīts
+a1:341|cook|c|DUP||a1:340
+a1:342|head|c
+a1:343|car|c|DUP||a1:63; oficiāli motor vehicle (PONS)
+a1:344|kitchen|c
+a1:345|cake|c
+a1:346|cow|c
+a1:347|fridge|c
+a1:348|kiss|c
+a1:349|shop|c
+a1:350|lamp|c
+a1:351|country • land|c|R1|PAIR|valsts / zeme
+a1:352|long|adj
+a1:353|for a long time|adv|R3-EXPR
+a1:354|slow|adj
+a1:355|boring|adj||PAIR|boring / bored
+a1:356|leave • let|v|R1|PAIR|atstāt / ļaut
+a1:357|run|v||FORM|run – ran – run
+a1:358|loud|adj
+a1:359|sound|c
+a1:360|live|v
+a1:361|delicious|adj
+a1:362|empty|adj
+a1:363|put|v||PAIR|put / lay / lie
+a1:364|teacher|c
+a1:365|teacher|c|DUP||a1:364
+a1:366|light • easy|adj|R1|PAIR|viegls (svars) / viegls (vienkāršs)
+a1:367|unfortunately|adv
+a1:368|quiet|adj||PAIR|quiet / quite
+a1:369|read|v||FORM|read – read (izruna red)
+a1:370|last|adj
+a1:371|people|pl||FORM|people are
+a1:372|light|c
+a1:373|dear|adj
+a1:374|love|u
+a1:375|love|v
+a1:376|song|c
+a1:377|lie|v||FORM|lie – lay – lain
+a1:378|lemonade|u
+a1:379|ruler|c
+a1:380|left|adv
+a1:381|list|c||FALSE|list = saraksts
+a1:382|litre|c
+a1:383|spoon|c
+a1:384|air|u
+a1:385|cheerful • fun|adj|R1|PAIR|cheerful / fun / funny
+a1:386|do • make|v|R1|PAIR|do / make
+a1:387|girl|c
+a1:388|meal|c
+a1:389|May|np
+a1:390|time|c|HOM||reize: three times
+a1:391|paint|v
+a1:392|sometimes|adv
+a1:393|mandarin|c
+a1:394|man|c||FORM|man – men; vīrs → a1:728 husband
+a1:395|jam|u||FALSE|marmalade = tikai citrusaugļu ievārījums
+a1:396|March|np
+a1:397|mouse|c||FORM|mouse – mice
+a1:398|sea|c
+a1:399|flour|u
+a1:400|more|adv
+a1:401|my|det||PAIR|my / mine
+a1:402|person|c||FORM|person – people
+a1:403|knife|c||FORM|knife – knives
+a1:404|metre|c
+a1:405|milk|u
+a1:406|million|num
+a1:407|minute|c
+a1:408|with|prep
+a1:409|take with you|v|R3-EXPR|PAIR|take / bring
+a1:410|midday|u
+a1:411|lunch|c
+a1:412|Wednesday|c
+a1:413|want|v||FALSE|want = gribēt; I will = es darīšu
+a1:414|carrot|c|DUP||a1:333
+a1:415|month|c
+a1:416|Monday|c
+a1:417|tomorrow|adv
+a1:418|morning|c
+a1:419|in the morning|adv|R3-EXPR
+a1:420|tired|adj
+a1:421|mouth|c
+a1:422|music|u
+a1:423|must • have to|v|R1|PAIR|must / have to; mustn't = nedrīkst
+a1:424|mother|c
+a1:425|cap|c
+a1:426|after|prep|||pēc; uz → a1:668 zu
+a1:427|afternoon|c
+a1:428|in the afternoon|adv|R3-EXPR
+a1:429|night|c
+a1:430|nose|c
+a1:431|wet|adj
+a1:432|nature|u
+a1:433|of course • natural|adv|R1
+a1:434|next to|prep
+a1:435|take|v||FORM|take – took – taken
+a1:436|no|int|HOM
+a1:437|name|v
+a1:438|nice|adj
+a1:439|new|adj
+a1:440|nine|num
+a1:441|nine hundred|num
+a1:442|ninth|num
+a1:443|nineteen|num
+a1:444|nineteenth|num
+a1:445|ninety|num
+a1:446|ninetieth|num
+a1:447|not|adv||USAGE|don't / doesn't / isn't
+a1:448|nothing|pron||USAGE|tikai viens noliegums teikumā
+a1:449|never|adv||USAGE|tikai viens noliegums teikumā
+a1:450|nobody|pron
+a1:451|still • yet|adv|R1|PAIR|still / yet
+a1:452|normal|adj
+a1:453|November|np
+a1:454|zero|num
+a1:455|number|c
+a1:456|only|adv
+a1:457|whether • if|conj|R1
+a1:458|at the top|adv|R3-EXPR
+a1:459|or|conj
+a1:460|open|v|HOM
+a1:461|often|adv
+a1:462|without|prep
+a1:463|ear|c
+a1:464|October|np
+a1:465|uncle|c
+a1:466|orange|c
+a1:467|Easter|np
+a1:468|pair • couple|c|R1|PAIR|pair of shoes / divi cilvēki: couple
+a1:469|paper|u
+a1:470|park|c
+a1:471|fit • suit|v|R1|PAIR|izmērs / izskats
+a1:472|break|c
+a1:473|person|c|DUP||a1:402
+a1:474|horse|c
+a1:475|plant|c
+a1:476|pizza|c
+a1:477|plan|c
+a1:478|place|c
+a1:479|police|pl||FORM|the police are
+a1:480|post|u
+a1:481|price|c||PAIR|price / prize
+a1:482|try out • taste|v|R1
+a1:483|problem|c
+a1:484|programme|c
+a1:485|jumper|c
+a1:486|point|c
+a1:487|clean|v|HOM
+a1:488|ride a bike|v|R3-EXPR
+a1:489|rubber|c
+a1:490|smoke|v
+a1:491|right|adv
+a1:492|talk|v|R2-SYN
+a1:493|rain|u
+a1:494|umbrella|c
+a1:495|rain|v||USAGE|it is raining
+a1:496|rice|u
+a1:497|correct|adj
+a1:498|pink|adj
+a1:499|red|adj
+a1:500|call|v|HOM||saukt
+a1:501|round|adj
+a1:502|rose|c
+a1:503|thing|c|DUP||a1:140
+a1:504|juice|u
+a1:505|say|v||PAIR|say / tell
+a1:506|salad|c
+a1:507|salt|u
+a1:508|clean|adj|HOM
+a1:509|sheep|c||FORM|daudzskaitlis sheep
+a1:510|look|v|HOM|PAIR|look / see / watch
+a1:511|send|v||FORM|send – sent
+a1:512|sleep|v||FORM|sleep – slept
+a1:513|bad|adj||FORM|bad – worse – worst
+a1:514|key|c
+a1:515|taste|v
+a1:516|dirty|adj
+a1:517|snow|u
+a1:518|snow|v||USAGE|it is snowing
+a1:519|fast|adj||FALSE|fast = ātrs (vācu fast = gandrīz)
+a1:520|chocolate|u
+a1:521|already|adv
+a1:522|beautiful|adj
+a1:523|wardrobe • cupboard|c|R1|PAIR|drēbēm / traukiem
+a1:524|write|v||FORM|write – wrote – written
+a1:525|shoe|c
+a1:526|school|c
+a1:527|pupil|c
+a1:528|black|adj
+a1:529|pig|c
+a1:530|sister|c
+a1:531|swim|v||FORM|swim – swam – swum
+a1:532|six|num
+a1:533|six hundred|num
+a1:534|sixth|num
+a1:535|sixteen|num
+a1:536|sixteenth|num
+a1:537|sixty|num
+a1:538|sixtieth|num
+a1:539|see|v||FORM|see – saw – seen
+a1:540|very|adv||PAIR|very / much
+a1:541|soap|u
+a1:542|be|v||FORM|am, is, are – was, were – been
+a1:543|since|prep||PAIR|since / for
+a1:544|page • side|c|R1
+a1:545|second|c|HOM||sekunde
+a1:546|September|np
+a1:547|oneself|pron||FORM|myself, yourself, himself …
+a1:548|safe • certainly|adj|R1
+a1:549|she • they|pron|R1
+a1:550|you|pron|DUP||a1:149
+a1:551|seven hundred|num
+a1:552|seventh|num
+a1:553|seventeen|num
+a1:554|seventeenth|num
+a1:555|seventy|num
+a1:556|seventieth|num
+a1:557|sing|v||FORM|sing – sang – sung
+a1:558|sit|v||FORM|sit – sat
+a1:559|like this|adv|R3-EXPR
+a1:560|sock|c
+a1:561|sofa|c
+a1:562|immediately|adv
+a1:563|son|c
+a1:564|should|v||USAGE|should + darbības vārds bez to
+a1:565|summer|c
+a1:566|Saturday|c
+a1:567|sun|c
+a1:568|Sunday|c
+a1:569|late|adj
+a1:570|go for a walk|v|R3-EXPR
+a1:571|game|c
+a1:572|play|v
+a1:573|toy|c
+a1:574|language|c
+a1:575|strong|adj
+a1:576|stand|v||FORM|stand – stood
+a1:577|star|c
+a1:578|street|c||PAIR|street / road
+a1:579|tram|c
+a1:580|piece|c
+a1:581|student|c
+a1:582|chair|c
+a1:583|hour|c
+a1:584|look for|v|||GB un US; search = pārmeklēt
+a1:585|sweet|adj
+a1:586|day|c
+a1:587|aunt|c
+a1:588|dance|v
+a1:589|bag|c
+a1:590|cup|c
+a1:591|taxi|c
+a1:592|tea|u
+a1:593|phone|c
+a1:594|make a phone call|v|R3-EXPR
+a1:595|plate|c
+a1:596|expensive|adj
+a1:597|text|c
+a1:598|animal|c
+a1:599|table|c
+a1:600|daughter|c
+a1:601|toilet|c
+a1:602|tomato|c||FORM|tomato – tomatoes
+a1:603|stairs|pl
+a1:604|drink|v|HOM|FORM|drink – drank – drunk
+a1:605|do|v|DUP||a1:386 do • make
+a1:606|door|c
+a1:607|underground|u
+a1:608|over • about|prep|R1
+a1:609|everywhere|adv
+a1:610|the day after tomorrow|adv|R3-EXPR
+a1:611|around • at|prep|R1|USAGE|ap astoņiem / astoņos: at eight
+a1:612|and|conj
+a1:613|our|det||PAIR|our / ours
+a1:614|at the bottom|adv|R3-EXPR
+a1:615|under|prep
+a1:616|vase|c
+a1:617|father|c
+a1:618|married|adj
+a1:619|sell|v||FORM|sell – sold
+a1:620|lose|v||PAIR|lose / loose; lose – lost
+a1:621|understand|v||FORM|understand – understood
+a1:622|try|v
+a1:623|much • many|det|R1|PAIR|much / many / a lot of
+a1:624|maybe|adv
+a1:625|four|num
+a1:626|four hundred|num
+a1:627|fourth|num
+a1:628|fourteen|num
+a1:629|fourteenth|num
+a1:630|forty|num||FORM|four, bet forty
+a1:631|fortieth|num
+a1:632|bird|c
+a1:633|full|adj
+a1:634||prep|R3-SKIP||von + dem; angliski from (a1:635)
+a1:635|from|prep
+a1:636|before • in front of|prep|R1|PAIR|laiks / vieta
+a1:637|first name|c
+a1:638|forest|c
+a1:639|wall|c
+a1:640|when|adv|HOM
+a1:641|warm|adj
+a1:642|wait|v||USAGE|wait for
+a1:643|why|adv
+a1:644|what|pron
+a1:645|wash|v
+a1:646|have a wash|v|R3-EXPR
+a1:647|way • path|c|R1
+a1:648|Christmas|np
+a1:649|wine|u
+a1:650|cry|v
+a1:651|white|adj
+a1:652|which|det
+a1:653|world|c
+a1:654|little • few|det|R1|PAIR|little / few / a little / a few
+a1:655|if • when|conj|R1|PAIR|if / when
+a1:656|who|pron
+a1:657|become|v||FALSE|become = kļūt (vācu bekommen = get)
+a1:658|weather|u
+a1:659|important|adj
+a1:660|how|adv
+a1:661|again|adv
+a1:662|how much • how many|adv|R1|PAIR|how much / how many
+a1:663|wind|c
+a1:664|cigarette|c
+a1:665|room|c
+a1:666|lemon|c
+a1:667|zoo|c
+a1:668|to|prep|||uz; pie cilvēka: at
+a1:669|sugar|u
+a1:670|first of all|adv|R3-EXPR
+a1:671|train|c
+a1:672||prep|R3-SKIP||zu + dem; angliski to (a1:668)
+a1:673|shut|v|R2-SYN||schließen (a2:1228) → close
+a1:674|back|adv
+a1:675|together|adv
+a1:676|too much • too many|adv|R1|PAIR|too much / too many
+a1:677|twenty|num
+a1:678|twentieth|num
+a1:679|two|num
+a1:680|two hundred|num
+a1:681|twice|adv
+a1:682|second|num|HOM||otrais
+a1:683|onion|c
+a1:684|between|prep
+a1:685|twelve|num
+a1:686|twelfth|num
+a1:687|watch TV|v|R3-EXPR
+a1:688|television|u
+a1:689|appetite|c
+a1:690|eat|v||FORM|eat – ate – eaten
+a1:691|food|u|||maltīte → a1:388 meal
+a1:692|vegetables|pl
+a1:693|fruit|u||USAGE|parasti fruit is; fruits = augļu veidi
+a1:694|school holidays|pl|R3-EXPR
+a1:695|holiday|c
+a1:696|city • town|c|R1|PAIR|liela / mazāka pilsēta
+a1:697|state|c
+a1:698|clock • watch|c|R1|PAIR|sienas / rokas pulkstenis
+a1:699|time|u|HOM
+a1:700|once|adv
+a1:701|once more|adv|R2-SYN
+a1:702|depart|v|||par lidmašīnu; pacelties = take off
+a1:703|mark with a cross|v|R3-EXPR
+a1:704|announcement|c
+a1:705|apartment|c
+a1:706|workplace|c
+a1:707|trip|c
+a1:708|fill in|v
+a1:709|exit|c
+a1:710|information|u||FORM|nav daudzskaitļa: a piece of information
+a1:711|abroad|adv|||ārzemēs, uz ārzemēm
+a1:712|foreigner|c
+a1:713|turn off|v
+a1:714|statement|c
+a1:715|look|v|HOM|USAGE|you look good (īpašības vārds)
+a1:716|baby|c||FORM|baby – babies
+a1:717|spell|v
+a1:718|about • approximately|adv|R1
+a1:719|next to it|adv|R3-EXPR
+a1:720|thank you|int
+a1:721|German|c|HOM||cilvēks; daudzskaitlis Germans
+a1:722|Germany|np
+a1:723|disco|c
+a1:724|double room|c
+a1:725|announcement|c|DUP||a1:704
+a1:726|have a shower|v|R3-EXPR
+a1:727|wife|c||FORM|wife – wives
+a1:728|husband|c
+a1:729|go shopping|v|R3-EXPR
+a1:730|single room|c
+a1:731|apology|c|||atvainojiet = excuse me / sorry
+a1:732|adult|c
+a1:733|ticket|c
+a1:734|bicycle|c
+a1:735|surname|c|DUP||a1:175
+a1:736|Finn|c
+a1:737|Finn|c|DUP||a1:736; angļu Finn abām dzimtēm
+a1:738|Finland|np
+a1:739|free time|u
+a1:740|spring|c|DUP||a1:206
+a1:741|year of birth|c
+a1:742|place of birth|c
+a1:743|closed|adj
+a1:744|open|adj|HOM
+a1:745|hello|int
+a1:746|homework|u||FORM|nav daudzskaitļa
+a1:747|house husband|c
+a1:748|hobby|c
+a1:749|get|v|DUP||a1:82
+a1:750|one|pron|HOM||vispārīgs; ikdienā you
+a1:751|Mexican|c
+a1:752|Mexico|np
+a1:753|minus|prep
+a1:754|bring along|v
+a1:755|come along|v
+a1:756|would like|v|R3-EXPR|USAGE|I'd like + to
+a1:757|grandma|c
+a1:758|grandpa|c
+a1:759|papers|pl|R2-SYN||Dokument (a2:348) → document
+a1:760|plus|prep
+a1:761|work placement|c
+a1:762|doctor's surgery|c|||daudzskaitlis doctors' surgeries
+a1:763|later|adv
+a1:764|studies|pl
+a1:765|test|c
+a1:766|bye|int
+a1:767|Turk|c||FALSE|īpašības vārds Turkish
+a1:768|shop assistant|c
+a1:769|landlord|c
+a1:770|we|pron
+a1:771|week|c
+a1:772|where from|adv|R3-EXPR|USAGE|Where are you from?
+a1:773|where to|adv|R3-EXPR|USAGE|Where are you going?
+a1:774|live|v|DUP||a1:360
+a1:775|flat|c
+a1:776|word|c
+a1:777|wonderful|adj
+a1:778|pay|v||FORM|pay – paid; pay for
+a1:779|newspaper|c
+a1:780|transfer|v

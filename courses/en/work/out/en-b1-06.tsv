@@ -1,0 +1,451 @@
+id	de	en	en_article	en_plural	en_count	pos	rule	card	note
+b1:2250	Referat	paper • presentation	a • a	papers • presentations	c	n	R1	USAGE	paper = rakstīts, presentation = mutisks; paper (papīrs) ir neskaitāms
+b1:2251	regeln	sort out • regulate				v	R1		
+b1:2252	Regenpfütze	puddle	a	puddles	c	n			
+b1:2253	Regenschauer	downpour	a	downpours	c	n		PAIR	downpour = lietusgāze; shower = īss lietus
+b1:2254	Regie	direction			u	n			režija; arī virziens
+b1:2255	regieren	govern				v		PAIR	govern (valdība) / rule (karalis)
+b1:2256	Regierung	government	a	governments	c	n			
+b1:2257	Region	region	a	regions	c	n			
+b1:2258	Regisseur	director	a	directors	c	n		FALSE	režisors, arī uzņēmuma direktors
+b1:2259	Reh	roe deer	a	roe deer	c	n		FORM	dsk. roe deer
+b1:2260	Reibeisen	grater	a	graters	c	n			
+b1:2261	reiben	rub				v			
+b1:2262	reichhaltig	abundant				adj			
+b1:2263	Reichtum	wealth			u	n			
+b1:2264	reif	ripe • mature				adj	R1	PAIR	ripe = auglis, mature = cilvēks
+b1:2265	reifen	ripen				v			
+b1:2266	Reihenfolge	order • sequence	an • a	orders • sequences	c	n	R1		
+b1:2267	Reim	rhyme	a	rhymes	c	n			
+b1:2268	Reinemachen	cleaning			u	n			
+b1:2269	reinigen	clean				v	DUP		tas pats, kas a1:508
+b1:2270	Reisegefährte	travelling companion	a	travelling companions	c	n			
+b1:2271	Reiseroute	itinerary	an	itineraries	c	n			
+b1:2272	Reisescheck	traveller's cheque	a	traveller's cheques	c	n			
+b1:2273	Reisespesen	travel expenses			pl	n			
+b1:2274	Reisende	traveller	a	travellers	c	n			
+b1:2275	reißen	tear • rip				v	R1	FORM	tear – tore – torn; pārplīst (balons) = burst
+b1:2276	Reiter	rider	a	riders	c	n			
+b1:2277	Reitsport	horse riding			u	n			
+b1:2278	reizen	irritate				v			
+b1:2279	reizend	lovely				adj	R2-SYN		nice → a1:438
+b1:2280	reizvoll	attractive				adj			
+b1:2281	reklamieren	make a complaint				v	R3-EXPR	FORM	make – made – made; reclaim = atgūt
+b1:2282	Rekord	record	a	records	c	n			
+b1:2283	Rekorder	recorder • tape recorder	a • a	recorders • tape recorders	c	n	R1		recorder ir arī blokflauta
+b1:2284	Rektor	rector	a	rectors	c	n		USAGE	GB augstskolās parasti vice-chancellor, ASV president
+b1:2285	relativ	relative				adj		FALSE	relative (n) = radinieks
+b1:2286	Remis	draw	a	draws	c	n		USAGE	neizšķirts; draw (v) = zīmēt
+b1:2287	Rennauto	racing car	a	racing cars	c	n			
+b1:2288	Rennbahn	racetrack	a	racetracks	c	n			
+b1:2289	Rennboot	speedboat	a	speedboats	c	n			PONS: speedboat – Rennboot
+b1:2290	Rennen	race	a	races	c	n			
+b1:2291	Rennfahrer	racing driver	a	racing drivers	c	n			
+b1:2292	Reporter	reporter	a	reporters	c	n			
+b1:2293	Republik	republic	a	republics	c	n			
+b1:2294	Reserve	reserve	a	reserves	c	n			
+b1:2295	respektieren	respect				v	DUP		tas pats, kas a1:22
+b1:2296	restlos	completely				adv			
+b1:2297	Resultat	result	a	results	c	n			
+b1:2298	Rettung	rescue	a	rescues	c	n			
+b1:2299	Rettungsboot	lifeboat	a	lifeboats	c	n			
+b1:2300	Rettungswagen	ambulance	an	ambulances	c	n			
+b1:2301	Reue	remorse • regret			u	n	R1		
+b1:2302	Revier	police station	a	police stations	c	n			policijas iecirknis
+b1:2303	Revolution	revolution	a	revolutions	c	n			
+b1:2304	rezeptfrei	over-the-counter				adj			over-the-counter medicines; pretstats: prescription
+b1:2305	Rhythmus	rhythm	a	rhythms	c	n			
+b1:2306	richten	direct • aim				v	R1		
+b1:2307	Richter	judge	a	judges	c	n			
+b1:2308	Riegel	bolt	a	bolts	c	n			
+b1:2309	Riemen	strap	a	straps	c	n		PAIR	strap = siksna; belt = josta
+b1:2310	Riesenrad	big wheel	a	big wheels	c	n			
+b1:2311	riesig	huge				adj			
+b1:2312	Rind	cattle			pl	n		FORM	tikai daudzskaitlī; viens dzīvnieks = cow, bull
+b1:2313	Rinde	bark			u	n		PAIR	koka miza = bark; augļa miza = peel
+b1:2314	ringen	struggle • wrestle				v	R1		wrestle = lauzties (sportā)
+b1:2315	Ringen	struggle	a	struggles	c	n			
+b1:2316	Ringkampf	wrestling match	a	wrestling matches	c	n			
+b1:2317	ringsum	all around				adv	R3-EXPR		
+b1:2318	Rinne	gutter • channel	a • a	gutters • channels	c	n	R1		
+b1:2319	rinnen	trickle				v	R2-SYN		flow = plūst
+b1:2320	Rippe	rib	a	ribs	c	n			
+b1:2321	Risiko	risk	a	risks	c	n			
+b1:2322	riskieren	risk				v		USAGE	risk doing, nevis risk to do
+b1:2323	Riss	crack	a	cracks	c	n			
+b1:2324	Ritual	ritual	a	rituals	c	n			
+b1:2325	Ritze	gap	a	gaps	c	n			
+b1:2326	Roggen	rye			u	n			
+b1:2327	Rohr	pipe	a	pipes	c	n		PAIR	pipe = cieta caurule; tube = tievāka, lokana
+b1:2328	Röhre	tube • oven	a • an	tubes • ovens	c	n	R1		
+b1:2329	Rohstoff	raw material	a	raw materials	c	n			
+b1:2330	rollen	roll				v			
+b1:2331	Rollschuh	roller skate	a	roller skates	c	n			
+b1:2332	Rollstuhl	wheelchair	a	wheelchairs	c	n			
+b1:2333	Rost	rust			u	n			
+b1:2334	rosten	rust				v			
+b1:2335	rösten	toast • roast				v	R1	PAIR	toast = maizi; roast = kafiju, riekstus
+b1:2336	rostig	rusty				adj			
+b1:2337	Route	route	a	routes	c	n			
+b1:2338	Routine	routine	a	routines	c	n			
+b1:2339	Rübe	turnip	a	turnips	c	n			
+b1:2340	Ruck	jerk • jolt	a • a	jerks • jolts	c	n	R1		
+b1:2341	Rückfahrkarte	return ticket	a	return tickets	c	n			
+b1:2342	Rückkehr	return			u	n			
+b1:2343	Rücksicht	consideration			u	n			
+b1:2344	Rückstrahler	reflector	a	reflectors	c	n			
+b1:2345	rückwärts	backwards				adv			
+b1:2346	Rückwärtsgang	reverse gear			u	n			
+b1:2347	Ruder	oar	an	oars	c	n			
+b1:2348	Ruderboot	rowing boat	a	rowing boats	c	n			
+b1:2349	rudern	row				v			
+b1:2350	Rudern	rowing			u	n			
+b1:2351	Rudersport	rowing			u	n	DUP		b1:2350
+b1:2352	Ruf	shout • call	a • a	shouts • calls	c	n	R1		
+b1:2353	ruhen	rest				v			
+b1:2354	Ruhetag	rest day	a	rest days	c	n			
+b1:2355	Ruhm	fame			u	n			
+b1:2356	Rührei	scrambled eggs			pl	n			
+b1:2357	Ruine	ruins			pl	n			
+b1:2358	Rumpf	torso	a	torsos	c	n			ķermenis; kuģa korpuss = hull, lidmašīnas = fuselage
+b1:2359	Runde	round • lap	a • a	rounds • laps	c	n	R1	USAGE	lap = aplis sacīkstēs
+b1:2360	Rundfahrt	sightseeing tour	a	sightseeing tours	c	n			
+b1:2361	Rundreise	tour	a	tours	c	n			
+b1:2362	rupfen	pluck				v			spalvas; puķes, ogas = pick
+b1:2363	Ruß	soot			u	n			
+b1:2364	Rüssel	snout • trunk	a • a	snouts • trunks	c	n	R1	USAGE	snout = cūkai; trunk = zilonim
+b1:2365	rüsten	prepare • arm				v	R1		arm = apbruņot(ies)
+b1:2366	Rute	rod	a	rods	c	n			
+b1:2367	Rutschbahn	slide	a	slides	c	n			
+b1:2368	rütteln	shake				v	DUP		b1:2530
+b1:2369	Saat	sowing			u	n	R2-SYN		sēkla = seed (b1:2378)
+b1:2370	sachlich	objective • matter-of-fact				adj	R1		
+b1:2371	Sackgasse	dead end	a	dead ends	c	n			
+b1:2372	säen	sow				v		FORM	sow – sowed – sown
+b1:2373	Sage	legend	a	legends	c	n			
+b1:2374	Sägemehl	sawdust			u	n			
+b1:2375	Saite	string	a	strings	c	n			mūzikas instrumenta stīga; arī aukla
+b1:2376	Salbe	ointment	an	ointments	c	n			
+b1:2377	Salon	salon	a	salons	c	n			
+b1:2378	Samen	seed	a	seeds	c	n			
+b1:2379	Sammlung	collection	a	collections	c	n			
+b1:2380	Samt	velvet			u	n			
+b1:2381	Sanatorium	sanatorium	a	sanatoriums	c	n			
+b1:2382	Sandkorn	grain of sand	a	grains of sand	c	n			
+b1:2383	sanft	gentle				adj			
+b1:2384	Sanitäter	paramedic	a	paramedics	c	n			
+b1:2385	Sarg	coffin	a	coffins	c	n			
+b1:2386	Sattel	saddle	a	saddles	c	n			
+b1:2387	satteln	saddle				v			
+b1:2388	Sauerampfer	sorrel			u	n			
+b1:2389	Sauerstoff	oxygen			u	n			
+b1:2390	saufen	drink heavily				v	R3-EXPR	FORM	drink – drank – drunk
+b1:2391	saugen	suck				v			
+b1:2392	Sauger	teat	a	teats	c	n			
+b1:2393	Säugling	infant	an	infants	c	n	R2-SYN		ikdienā baby (a1:716)
+b1:2394	Säule	column	a	columns	c	n	HOM		celtnes kolonna; sleja → b1:2661
+b1:2395	Saum	hem	a	hems	c	n			
+b1:2396	säumen	hem				v			
+b1:2397	Säure	acid	an	acids	c	n			
+b1:2398	Schachbrett	chessboard	a	chessboards	c	n			
+b1:2399	Schachspieler	chess player	a	chess players	c	n			
+b1:2400	Schacht	shaft	a	shafts	c	n			
+b1:2401	schädlich	harmful				adj			
+b1:2402	Schädling	pest	a	pests	c	n		FALSE	pest = kaitēklis; mēris = plague
+b1:2403	Schaffner	conductor	a	conductors	c	n		USAGE	vilcienā GB arī guard; conductor = arī diriģents
+b1:2404	Schale	peel			u	n		PAIR	peel = nomizota miza; skin = plāna; shell = čaumala
+b1:2405	Schall	sound	a	sounds	c	n	DUP		tas pats, kas a1:359
+b1:2406	schallen	resound				v			
+b1:2407	Scham	shame			u	n			
+b1:2408	Schande	disgrace			u	n			
+b1:2409	Schar	flock • crowd	a • a	flocks • crowds	c	n	R1	USAGE	flock = putni, aitas; crowd = cilvēki
+b1:2410	schärfen	sharpen				v			
+b1:2411	schattig	shady				adj			
+b1:2412	Schau	show	a	shows	c	n	R2-SYN		izstāde, piem., flower show; muzejā exhibition
+b1:2413	schaufeln	shovel				v			
+b1:2414	Schaum	foam			u	n			
+b1:2415	schäumen	foam				v			
+b1:2416	Schauspiel	play	a	plays	c	n			luga; spēle = game
+b1:2417	Scheck	cheque	a	cheques	c	n			
+b1:2418	Scheidung	divorce	a	divorces	c	n			
+b1:2419	Schein	shine			u	n			
+b1:2420	scheinbar	apparent				adj			
+b1:2421	Scheinwerfer	spotlight • headlight	a • a	spotlights • headlights	c	n	R1		headlight = auto lukturis
+b1:2422	Schenkel	thigh	a	thighs	c	n			
+b1:2423	scheren	shear				v		FORM	shear – sheared – shorn / sheared
+b1:2424	scheu	shy				adj			
+b1:2425	Scheune	barn	a	barns	c	n		PAIR	barn = liels lauku šķūnis; shed = neliels
+b1:2426	Schicht	layer	a	layers	c	n			
+b1:2427	schief	crooked				adj			
+b1:2428	schielen	squint				v			šķielēt; arī samiegt acis
+b1:2429	Schiene	rail	a	rails	c	n			
+b1:2430	Schifffahrt	shipping			u	n			
+b1:2431	Schild	shield	a	shields	c	n		FALSE	vairogs; das Schild (izkārtne) = sign
+b1:2432	schildern	describe				v			
+b1:2433	Schildkröte	tortoise • turtle	a • a	tortoises • turtles	c	n	R1	PAIR	tortoise = sauszemes; turtle = jūras
+b1:2434	Schilf	reeds			pl	n			
+b1:2435	Schimmel	mould			u	n			
+b1:2436	schimmern	shimmer				v			
+b1:2437	schimpfen	tell off • scold				v	R1	FORM	tell – told – told; lamāties = swear
+b1:2438	Schimpfwort	swear word	a	swear words	c	n			
+b1:2439	Schlacht	battle	a	battles	c	n			
+b1:2440	schlachten	slaughter				v			
+b1:2441	Schläfe	temple	a	temples	c	n		USAGE	deniņi; temple ir arī templis
+b1:2442	Schlaflosigkeit	insomnia			u	n			
+b1:2443	Schlafmittel	sleeping pill	a	sleeping pills	c	n			
+b1:2444	schläfrig	sleepy				adj			
+b1:2445	Schlafwagen	sleeping car	a	sleeping cars	c	n			
+b1:2446	Schlag	blow	a	blows	c	n			
+b1:2447	Schlager	hit	a	hits	c	n			
+b1:2448	Schläger	bat	a	bats	c	n		PAIR	bat (galda tenisam) / racket (tenisam) / stick (hokejam) / club (golfam)
+b1:2449	Schlamm	mud			u	n			
+b1:2450	schlank	slim				adj			
+b1:2451	schlau	cunning				adj			
+b1:2452	Schlauch	hose	a	hoses	c	n		FALSE	die Hose = trousers
+b1:2453	Schlauchboot	rubber dinghy	a	rubber dinghies	c	n			
+b1:2454	schleichen	sneak				v			
+b1:2455	Schleier	veil	a	veils	c	n			
+b1:2456	Schleife	loop	a	loops	c	n			
+b1:2457	schleifen	grind				v		FORM	grind – ground – ground
+b1:2458	Schleim	mucus			u	n			
+b1:2459	schlendern	stroll				v			
+b1:2460	schleppen	drag				v			
+b1:2461	schleudern	hurl				v	R2-SYN		mest ar spēku
+b1:2462	Schleuse	lock	a	locks	c	n		USAGE	slūžas; lock ir arī slēdzene
+b1:2463	schlicht	plain				adj	R2-SYN		simple → a1:155
+b1:2464	Schließfach	locker	a	lockers	c	n			
+b1:2465	Schlinge	noose	a	nooses	c	n			
+b1:2466	schlingen	wind				v	HOM	FORM	wind – wound – wound, izrunā [waɪnd]
+b1:2467	Schlitz	slot • slit	a • a	slots • slits	c	n	R1	PAIR	slot = kur ko iemest; slit = šaurs griezums
+b1:2468	Schlosser	locksmith	a	locksmiths	c	n			
+b1:2469	Schlucht	gorge	a	gorges	c	n			
+b1:2470	schluchzen	sob				v			
+b1:2471	Schluck	sip	a	sips	c	n			
+b1:2472	Schluckauf	hiccups			pl	n			
+b1:2473	schlummern	doze				v			
+b1:2474	schlüpfen	slip out				v			
+b1:2475	Schmalz	lard			u	n			cūkas tauki
+b1:2476	schmeißen	throw				v		FORM	throw – threw – thrown
+b1:2477	schmelzen	melt				v			
+b1:2478	Schmerzmittel	painkiller	a	painkillers	c	n			
+b1:2479	schmerzen	hurt				v		FORM	hurt – hurt – hurt; smeldzoši = ache
+b1:2480	schmerzlos	painless				adj			
+b1:2481	Schmied	blacksmith	a	blacksmiths	c	n			
+b1:2482	schmieden	forge				v			arī viltot
+b1:2483	schmieren	smear • spread				v	R1	FORM	spread – spread – spread; spread = ziest uz maizes
+b1:2484	Schminke	make-up			u	n			
+b1:2485	schmoren	braise • stew				v	R1		
+b1:2486	Schmuck	jewellery			u	n		FORM	neskaitāms; a piece of jewellery
+b1:2487	schmücken	decorate				v			
+b1:2488	Schnabel	beak	a	beaks	c	n			
+b1:2489	Schnalle	buckle	a	buckles	c	n			
+b1:2490	Schnaps	schnapps			u	n			vācu dzēriens; degvīns = vodka
+b1:2491	schnarchen	snore				v			
+b1:2492	Schnauze	muzzle	a	muzzles	c	n			suņa, zirga purns; cūkas = snout
+b1:2493	Schnecke	snail	a	snails	c	n			
+b1:2494	Schneetreiben	blizzard	a	blizzards	c	n			
+b1:2495	Schneide	blade	a	blades	c	n			
+b1:2496	Schneider	tailor	a	tailors	c	n			
+b1:2497	Schneiderin	dressmaker	a	dressmakers	c	n			arī seamstress
+b1:2498	Schnellzug	express train	an	express trains	c	n			
+b1:2499	Schnitt	cut	a	cuts	c	n			
+b1:2500	Schnittlauch	chives			pl	n			
+b1:2501	Schnittmuster	sewing pattern	a	sewing patterns	c	n			? PONS: [paper] pattern; Oxford: dress pattern
+b1:2502	Schnur	cord	a	cords	c	n	R2-SYN		tievāka aukla sainīšiem = string
+b1:2503	schnüren	tie up				v			
+b1:2504	schnurren	purr				v			
+b1:2505	Schock	shock	a	shocks	c	n			
+b1:2506	schonen	spare • go easy on				v	R1	FORM	go – went – gone
+b1:2507	schöpfen	scoop				v			
+b1:2508	Schornstein	chimney	a	chimneys	c	n			
+b1:2509	Schoß	lap	a	laps	c	n	HOM	USAGE	klēpis; lap ir arī aplis sacīkstēs
+b1:2510	schräg	slanting				adj			
+b1:2511	Schramme	graze	a	grazes	c	n			
+b1:2512	Schranke	barrier	a	barriers	c	n			
+b1:2513	Schrankwand	wall unit	a	wall units	c	n			
+b1:2514	Schraube	screw	a	screws	c	n			
+b1:2515	schrauben	screw				v			
+b1:2516	Schrecken	fright	a	frights	c	n			
+b1:2517	schrecklich	terrible				adj		FALSE	terrific = lielisks
+b1:2518	Schrei	scream	a	screams	c	n			
+b1:2519	Schrift	writing			u	n			
+b1:2520	Schrott	scrap			u	n			
+b1:2521	Schubfach	drawer	a	drawers	c	n			
+b1:2522	Schubkarren	wheelbarrow	a	wheelbarrows	c	n			
+b1:2523	Schuhmacher	shoemaker	a	shoemakers	c	n			
+b1:2524	Schuhwerk	footwear			u	n			
+b1:2525	Schuld	be to blame				v	R3-EXPR	USAGE	be to blame for; lietvārds: guilt, blame
+b1:2526	schuldig	guilty				adj			
+b1:2527	Schuppen	shed	a	sheds	c	n			
+b1:2528	Schuss	shot	a	shots	c	n			
+b1:2529	Schüttelfrost	shivers • chills			pl	n	R1		
+b1:2530	schütteln	shake				v		FORM	shake – shook – shaken
+b1:2531	schütten	pour				v			
+b1:2532	Schutz	protection			u	n			
+b1:2533	Schutzbrille	protective goggles			pl	n			
+b1:2534	Schutzhelm	protective helmet • hard hat	a • a	protective helmets • hard hats	c	n	R1		hard hat = būvnieku ķivere
+b1:2535	Schutzhülle	protective cover	a	protective covers	c	n			
+b1:2536	Schütze	marksman	a	marksmen	c	n		FORM	dsk. marksmen
+b1:2537	schützen	protect				v			
+b1:2538	Schwäche	weakness	a	weaknesses	c	n			
+b1:2539	Schwager	brother-in-law	a	brothers-in-law	c	n		FORM	dsk. brothers-in-law
+b1:2540	Schwägerin	sister-in-law	a	sisters-in-law	c	n		FORM	dsk. sisters-in-law
+b1:2541	Schwalbe	swallow	a	swallows	c	n			bezdelīga; swallow (v) = norīt
+b1:2542	Schwan	swan	a	swans	c	n			
+b1:2543	Schwangerschaft	pregnancy	a	pregnancies	c	n			
+b1:2544	Schwangerschaftstest	pregnancy test	a	pregnancy tests	c	n			
+b1:2545	schwanken	fluctuate				v			cenas, temperatūra; šaubīties = waver
+b1:2546	Schwanz	tail	a	tails	c	n			
+b1:2547	schwarzfahren	travel without a ticket				v	R3-EXPR		arī dodge the fare
+b1:2548	schwatzen	chatter				v			
+b1:2549	schweben	hover • float				v	R1		
+b1:2550	Schwefel	sulphur			u	n			
+b1:2551	schweigsam	taciturn				adj			
+b1:2552	Schwelle	threshold	a	thresholds	c	n			
+b1:2553	schwellen	swell				v		FORM	swell – swelled – swollen
+b1:2554	Schwellung	swelling	a	swellings	c	n			
+b1:2555	schwerfallen	be difficult for				v	R3-EXPR		it is difficult for me = man grūti
+b1:2556	schwerhörig	hard of hearing				adj	R3-EXPR		
+b1:2557	Schwiegersohn	son-in-law	a	sons-in-law	c	n		FORM	dsk. sons-in-law
+b1:2558	Schwiele	callus	a	calluses	c	n		PAIR	callus = sacietējusi āda; blister = ūdens tulzna
+b1:2559	Schwierigkeit	difficulty	a	difficulties	c	n		USAGE	have difficulty doing
+b1:2560	Schwimmsport	swimming			u	n			
+b1:2561	Schwindel	dizziness			u	n			
+b1:2562	schwindeln	cheat • feel dizzy				v	R1	FORM	feel – felt – felt
+b1:2563	schwingen	swing				v		FORM	swing – swung – swung
+b1:2564	schwören	swear				v		FORM	swear – swore – sworn; swear = arī lamāties
+b1:2565	schwul	gay				adj			
+b1:2566	Schwule	gay man	a	gay men	c	n		FORM	dsk. gay men
+b1:2567	schwül	muggy • sultry				adj	R1		
+b1:2568	Schwung	verve • vigour			u	n	R1		
+b1:2569	Schwur	oath	an	oaths	c	n			
+b1:2570	See	sea	a	seas	c	n	DUP		tas pats, kas a1:398
+b1:2571	Seegang	swell			u	n			jūras viļņošanās; stipra = heavy seas
+b1:2572	Seefahrt	seafaring			u	n			
+b1:2573	seekrank	seasick				adj			
+b1:2574	Seele	soul	a	souls	c	n			
+b1:2575	Seemann	sailor	a	sailors	c	n			
+b1:2576	Segelboot	sailing boat	a	sailing boats	c	n			
+b1:2577	Segelsport	sailing			u	n			
+b1:2578	segeln	sail				v			
+b1:2579	Sehne	tendon	a	tendons	c	n			
+b1:2580	Sehnsucht	longing	a	longings	c	n			
+b1:2581	Seide	silk			u	n			
+b1:2582	seiden	silk				adj			silk dress; silky = zīdains
+b1:2583	Seifenblase	soap bubble	a	soap bubbles	c	n			
+b1:2584	Seifenoper	soap opera	a	soap operas	c	n			
+b1:2585	Seifenschale	soap dish	a	soap dishes	c	n			
+b1:2586	Seilbahn	cable car • cable railway	a • a	cable cars • cable railways	c	n	R1	PAIR	cable car = pa gaisu; cable railway = pa sliedēm
+b1:2587	seinetwegen	because of him				adv	R3-EXPR		
+b1:2588	seitwärts	sideways				adv			
+b1:2589	Sekt	sparkling wine	a	sparkling wines	c	n			
+b1:2590	Sektion	section	a	sections	c	n			
+b1:2591	selbstständig	independent				adj			
+b1:2592	selbstbewusst	self-confident				adj			
+b1:2593	Selbstbinder	tie	a	ties	c	n			
+b1:2594	seltsam	strange				adj			
+b1:2595	Semester	semester	a	semesters	c	n			
+b1:2596	senden	send				v	DUP		tas pats, kas a1:511
+b1:2597	Sender	transmitter	a	transmitters	c	n			
+b1:2598	Sendung	consignment • broadcast	a • a	consignments • broadcasts	c	n	R1		
+b1:2599	Senior	senior citizen	a	senior citizens	c	n			
+b1:2600	senken	lower				v		PAIR	lower = pazemināt; fall, drop = kristies
+b1:2601	sich senken	drop				v	R2-SYN		
+b1:2602	senkrecht	vertical				adj			
+b1:2603	Sensation	sensation	a	sensations	c	n			
+b1:2604	Sense	scythe	a	scythes	c	n			
+b1:2605	Server	server	a	servers	c	n			
+b1:2606	Setzei	fried egg	a	fried eggs	c	n			
+b1:2607	seufzen	sigh				v			
+b1:2608	Sex	sex			u	n			
+b1:2609	sexy	sexy				adj			
+b1:2610	Sichel	sickle	a	sickles	c	n			
+b1:2611	sichern	secure				v			
+b1:2612	sichtbar	visible				adj			
+b1:2613	Sieb	sieve	a	sieves	c	n			
+b1:2614	sieben	sift				v			
+b1:2615	sieden	boil				v			
+b1:2616	Siedlung	settlement	a	settlements	c	n			
+b1:2617	Siegel	seal	a	seals	c	n		USAGE	zīmogs; seal ir arī ronis
+b1:2618	siegen	win				v		FORM	win – won – won
+b1:2619	Alarmsignal	alarm signal	an	alarm signals	c	n			
+b1:2620	Warnsignal	warning signal	a	warning signals	c	n			
+b1:2621	Blinksignal	light signal	a	light signals	c	n			? vārdnīcās nav; PONS: Blinklicht – flashing light
+b1:2622	Rauchsignal	smoke signal	a	smoke signals	c	n			
+b1:2623	Silbe	syllable	a	syllables	c	n			
+b1:2624	silbern	silver				adj			
+b1:2625	Sinfonie	symphony	a	symphonies	c	n			
+b1:2626	sinken	sink • fall				v	R1	FORM	sink – sank – sunk; fall – fell – fallen
+b1:2627	Sinn	sense • meaning			u	n	R1	USAGE	make sense; nav jēgas = there's no point in doing
+b1:2628	sinnlos	pointless				adj			
+b1:2629	Sitte	custom	a	customs	c	n			
+b1:2630	Sitten	customs			pl	n	DUP	FALSE	b1:2629 daudzskaitlis; customs = arī muita
+b1:2631	Sitz	seat	a	seats	c	n			
+b1:2632	Sitzung	meeting • session	a • a	meetings • sessions	c	n	R1		session = parlamenta, tiesas sēde
+b1:2633	Skandal	scandal	a	scandals	c	n			
+b1:2634	Skispringen	ski jumping			u	n			
+b1:2635	Sklave	slave	a	slaves	c	n			
+b1:2636	Slalom	slalom	a	slaloms	c	n			
+b1:2637	Slalomlauf	slalom	a	slaloms	c	n	DUP		b1:2636
+b1:2638	Slipper	slip-on shoe	a	slip-on shoes	c	n		FALSE	slippers = čības
+b1:2639	Smog	smog			u	n			
+b1:2640	soeben	just now				adv	R3-EXPR		
+b1:2641	sogenannt	so-called				adj			
+b1:2642	Solarium	solarium	a	solariums	c	n			
+b1:2643	solide	solid				adj			
+b1:2644	somit	thus				adv			
+b1:2645	Sommerhitze	summer heat			u	n			
+b1:2646	Sommersprosse	freckle	a	freckles	c	n			
+b1:2647	sonderbar	odd				adj	R2-SYN		strange → b1:2594
+b1:2648	Sonnenbrand	sunburn			u	n			
+b1:2649	Sonnenschirm	parasol • sunshade	a • a	parasols • sunshades	c	n	R1		
+b1:2650	Sonnenstich	sunstroke			u	n			
+b1:2651	Sorge	concern • worry	a • a	concerns • worries	c	n	R1		
+b1:2652	sich sorgen	worry				v		USAGE	worry about
+b1:2653	sorgfältig	careful				adj			
+b1:2654	sorglos	carefree				adj		PAIR	carefree = bezrūpīgs; careless = nevīžīgs
+b1:2655	Sorte	variety	a	varieties	c	n			
+b1:2656	so weit	so far				adv	R3-EXPR		
+b1:2657	sowie	as well as				conj	R3-EXPR		
+b1:2658	sowieso	anyway				adv			
+b1:2659	sowohl	both ... and				conj	R3-EXPR		
+b1:2660	sozusagen	so to speak				adv	R3-EXPR		
+b1:2661	Spalte	column	a	columns	c	n	HOM		avīzes sleja; kolonna → b1:2394
+b1:2662	spalten	split				v		FORM	split – split – split
+b1:2663	Spange	clasp • hairslide	a • a	clasps • hairslides	c	n	R1		hairslide = matu sprādze
+b1:2664	spannen	stretch				v			
+b1:2665	Spannung	tension			u	n			
+b1:2666	sparsam	thrifty • economical				adj	R1	PAIR	economical = taupīgs; economic = ekonomisks
+b1:2667	spaßen	joke				v			
+b1:2668	spaßig	funny				adj			
+b1:2669	Spaten	spade	a	spades	c	n		PAIR	spade = rakšanai; shovel = bēršanai
+b1:2670	Speer	spear	a	spears	c	n			sportā javelin
+b1:2671	Speerwerfen	javelin throwing			u	n			disciplīna: the javelin
+b1:2672	Speichel	saliva			u	n			
+b1:2673	speichern	save				v			datora failu; arī glābt, krāt
+b1:2674	speien	spit				v		FORM	spit – spat – spat
+b1:2675	Speise	dish	a	dishes	c	n	R2-SYN		food → a1:691
+b1:2676	speisen	dine				v	R2-SYN		formāls; ikdienā eat (a1:690)
+b1:2677	Speisesaal	dining hall	a	dining halls	c	n	R2-SYN		liela ēdamzāle; viesnīcā arī dining room
+b1:2678	Speisewagen	restaurant car	a	restaurant cars	c	n			
+b1:2679	Speisezimmer	dining room	a	dining rooms	c	n			
+b1:2680	Spende	donation	a	donations	c	n			
+b1:2681	sperren	block				v			
+b1:2682	Spezialist	specialist	a	specialists	c	n			
+b1:2683	Spielplan	repertoire	a	repertoires	c	n			
+b1:2684	spinnen	spin				v		FORM	spin – spun – spun
+b1:2685	spitz	pointed				adj			
+b1:2686	Spitze	tip	a	tips	c	n			zīmuļa, pirksta gals; kalna smaile = peak
+b1:2687	spitzen	sharpen				v	DUP		b1:2410
+b1:2688	Splitter	splinter	a	splinters	c	n			
+b1:2689	sponsern	sponsor				v			
+b1:2690	spontan	spontaneous				adj			
+b1:2691	Sportfunk	sports broadcasts			pl	n			
+b1:2692	Sprachführer	phrase book	a	phrase books	c	n			
+b1:2693	Sprecher	speaker	a	speakers	c	n			
+b1:2694	Sprechstunde	surgery hours			pl	n			ārsta pieņemšanas laiks
+b1:2695	Sprechzimmer	consulting room	a	consulting rooms	c	n			
+b1:2696	Sprichwort	proverb	a	proverbs	c	n			
+b1:2697	sprießen	sprout				v			
+b1:2698	Springbrunnen	fountain	a	fountains	c	n			
+b1:2699	Springer	knight	a	knights	c	n			šaha zirdziņš; arī bruņinieks

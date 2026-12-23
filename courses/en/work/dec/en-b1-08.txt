@@ -1,0 +1,450 @@
+b1:3150|available • existing|adj|R1
+b1:3151|previous|adj
+b1:3152|occur|v|R2-SYN||occurred, occurring; oficiālāk nekā happen
+b1:3153|provisional|adj|R2-SYN||arī temporary; provisional = pagaidu, vēl ne galīgs
+b1:3154|lecture|c||FALSE|augstskolas lekcija; Lektüre = reading
+b1:3155|last but one|adj|R3-EXPR||arī penultimate (oficiāli)
+b1:3156|suburb|c
+b1:3157|stock • supply|c|R1
+b1:3158|prompt|v|||piem., teātrī; klasē arī whisper the answer
+b1:3159|regulation|c|R2-SYN||oficiāls noteikums; rule = vispārīgi
+b1:3160|intend|v|||be intended for = būt paredzētam
+b1:3161|caution|u
+b1:3162|chairperson|c|||neitrāls; arī chairman, chairwoman
+b1:3163|starter|c
+b1:3164|suburb|c|DUP||tas pats, kas b1:3156 Vorort
+b1:3165|performance • idea|c|R1||iepazīstināšana = introduction
+b1:3166|talk|c|R2-SYN||priekšlasījums: give a talk on sth
+b1:3167|past|adv|||walk past = paiet garām
+b1:3168|pass by|v
+b1:3169|show • produce|v|R1|USAGE|produce your passport = uzrādīt pasi
+b1:3170|prefer|v|||preferred; prefer tea to coffee
+b1:3171|volcano|c
+b1:3172|guard duty|u|R2-SYN||be on guard duty = stāvēt sardzē
+b1:3173|be awake|v|R3-EXPR|FORM|be – was/were – been
+b1:3174|wax|u
+b1:3175|growth|u
+b1:3176|guard|c
+b1:3177|wobble|v
+b1:3178|weapon|c
+b1:3179|car • carriage|c|R1||carriage = pasažieru vagons
+b1:3180|wagon|c|||preču vagons; pasažieru = carriage
+b1:3181|voter|c
+b1:3182|currency|c
+b1:3183|orphan|c
+b1:3184|waltz|c
+b1:3185|cheek|c
+b1:3186|coat of arms|c|||daudzskaitlis: coats of arms
+b1:3187|department store|c
+b1:3188|warm|v
+b1:3189|warm up|v|R2-SYN
+b1:3190|hot-water bottle|c
+b1:3191|warning|c
+b1:3192|keeper|c|R2-SYN||zvērudārzā, parkā; cietumā = prison officer
+b1:3193|waiting room|c
+b1:3194|waiting room|c|DUP||tas pats, kas b1:3193 Warteraum
+b1:3195|car wash|c
+b1:3196|laundry|c|||pašapkalpošanās = launderette
+b1:3197|waterproof|adj
+b1:3198|waterfall|c
+b1:3199|water pipe|c
+b1:3200|water sports|pl
+b1:3201|water ski|c|||sporta veids: waterskiing
+b1:3202|cotton wool|u
+b1:3203|web|np|R2-SYN|USAGE|ar artikulu: the web
+b1:3204|web address|c
+b1:3205|web page|c
+b1:3206|change|c
+b1:3207|exchange rate|c
+b1:3208|neither|conj||PAIR|neither … nor / either … or
+b1:3209|put aside|v||FORM|put – put – put
+b1:3210|remove|v
+b1:3211|signpost|c
+b1:3212|blow|v||FORM|blow – blew – blown
+b1:3213|female|adj||PAIR|female (dzimums) / feminine (sievišķīgs; gramatikā)
+b1:3214|retreat|v
+b1:3215|pasture|c
+b1:3216|graze|v
+b1:3217|refuse|v|||refuse to do sth
+b1:3218|while|c|HOM|FORM|tikai vsk.: a while; saiklis while = kamēr
+b1:3219|brandy|u|||cognac = tikai no Konjakas Francijā
+b1:3220|wise|adj
+b1:3221|point|v|||point at / to sth
+b1:3222|wisdom|u
+b1:3223|expanse|c
+b1:3224|long jump|u|||ar artikulu: the long jump
+b1:3225|wheat|u
+b1:3226|wilt|v
+b1:3227|wave|c
+b1:3228|universe|c
+b1:3229|world war|c
+b1:3230|world champion|c
+b1:3231|space|u||USAGE|bez artikula: in space
+b1:3232|part of the world|c
+b1:3233|turn|v
+b1:3234|turn round • turn to|v|R1||turn to sb = vērsties pie kāda
+b1:3235|turn|c
+b1:3236|advertise|v
+b1:3237|work|c|HOM||mākslas vai literatūras darbs; darbs = a1:42 (u)
+b1:3238|working day|c
+b1:3239|rate|v
+b1:3240|worthless|adj
+b1:3241|valuable|adj
+b1:3242|essential|adj
+b1:3243|why|adv|DUP||tas pats, kas a1:643 warum
+b1:3244|western • west of|adj|R1
+b1:3245|bet|c
+b1:3246|bet|v||FORM|bet – bet – bet
+b1:3247|competition|c|HOM||sacensības (c); konkurence = b1:3534 (u)
+b1:3248|wrap|v|||wrapped, wrapping
+b1:3249|contradiction|c
+b1:3250|resistance|u
+b1:3251|dedicate|v
+b1:3252|goodbye|ex|||beidzot telefona sarunu
+b1:3253|cradle|c
+b1:3254|how far|adv|R3-EXPR
+b1:3255|wild|adj
+b1:3256|eyelash|c
+b1:3257|mascara|u
+b1:3258|windmill|c
+b1:3259|nappy|c
+b1:3260|hint|c
+b1:3261|angle|c||PAIR|angle (leņķis) / angel (eņģelis)
+b1:3262|school report|c
+b1:3263|brick|c
+b1:3264|aim|v|||aim at sth
+b1:3265|corner|c|DUP||a1:152 Ecke; Zipfel = auduma stūris
+b1:3266|roughly|adv|R2-SYN
+b1:3267|compasses|pl||PAIR|a pair of compasses; compass = kompass
+b1:3268|hiss|v
+b1:3269|quotation|c|||sarunvalodā quote
+b1:3270|quote|v
+b1:3271|tremble|v
+b1:3272|civilian|adj
+b1:3273|hesitate|v
+b1:3274|customs|pl||PAIR|customs = muita; custom = paraža
+b1:3275|customs office|c
+b1:3276|zone|c
+b1:3277|anger|u
+b1:3278|angry|adj|||angry with sb, about sth
+b1:3279|accessories|pl
+b1:3280|twitch|v
+b1:3281|coincidence|c
+b1:3282|accidental|adj
+b1:3283|access|u||USAGE|access to sth, bez an
+b1:3284|admit|v|||admitted, admitting
+b1:3285|at the same time|adv|R3-EXPR
+b1:3286|listener|c
+b1:3287|allow|v
+b1:3288|ignite|v|R2-SYN||tehnisks; ikdienā light
+b1:3289|fall behind|v||FORM|fall – fell – fallen
+b1:3290|return|v
+b1:3291|connection|c
+b1:3292|auditorium|c|||dsk. auditoriums vai auditoria
+b1:3293|watch|v
+b1:3294|condition|c
+b1:3295|ingredient|c
+b1:3296|admission|u|||No admittance = Ieeja aizliegta
+b1:3297|reliable|adj
+b1:3298|previously|adv
+b1:3299|occasionally|adv|R2-SYN
+b1:3300|admittedly|adv||USAGE|zwar …, aber = admittedly …, but
+b1:3301|purpose|c
+b1:3302|futile|adj
+b1:3303|double|adj
+b1:3304|doubt|c|||b neizrunā
+b1:3305|doubt|v
+b1:3306|branch|c
+b1:3307|force|v
+b1:3308|department|c
+b1:3309|performance|c|||teātrī, koncertā
+b1:3310|clarification|u
+b1:3311|exhibition|c
+b1:3312|profession|c
+b1:3313|boss • manager|c|R1|FALSE|chef = šefpavārs
+b1:3314|energy|u
+b1:3315|driving test|c
+b1:3316|remote control|c
+b1:3317|company|c
+b1:3318|airline|c
+b1:3319|colleague|c
+b1:3320|wage|c||PAIR|wage (stundas, nedēļas) / salary (mēneša, gada)
+b1:3321|team|c
+b1:3322|possibility • opportunity|c|R1|PAIR|opportunity = izdevība; possibility = iespējamība
+b1:3323|organise|v
+b1:3324|tax|c
+b1:3325|steering wheel|c
+b1:3326|improve • correct|v|R1
+b1:3327|suggest|v||USAGE|suggest doing sth, ne suggest to do
+b1:3328|because|conj
+b1:3329|as • since|conj|R1||teikuma sākumā: As it was late, …
+b1:3330|although|conj
+b1:3331|nevertheless • anyway|adv|R1
+b1:3332|instead of|prep|R3-EXPR|USAGE|instead of + -ing
+b1:3333|without|prep|DUP|USAGE|tas pats, kas a1:462 ohne; without + -ing
+b1:3334|say thank you|v|R3-EXPR|FORM|say – said – said
+b1:3335|hurry|v|||Hurry up! = Pasteidzies!
+b1:3336|be located|v|R3-EXPR
+b1:3337|apply|v|||apply for a job
+b1:3338|make up your mind|v|R3-EXPR|FORM|make – made – made
+b1:3339|apologise|v|||apologise to sb for sth
+b1:3340|happen|v
+b1:3341|rest|v
+b1:3342|catch a cold|v|R3-EXPR|FORM|catch – caught – caught
+b1:3343|be pleased|v|R3-EXPR||look forward to = priecāties uz ko gaidāmu
+b1:3344|concentrate|v|||concentrate on sth
+b1:3345|be bored|v|R3-EXPR|PAIR|bored = garlaikots / boring = garlaicīgs
+b1:3346|get divorced|v|R3-EXPR|FORM|get – got – got
+b1:3347|get changed|v|R3-EXPR|FORM|get – got – got
+b1:3348|have fun|v|R3-EXPR|FORM|have – had – had
+b1:3349|fall in love|v|R3-EXPR|FORM|fall – fell – fallen; in love with sb
+b1:3350|be surprised|v|R3-EXPR|FALSE|wonder = prātot, gribēt zināt
+b1:3351|heir|c|||h neizrunā: an heir
+b1:3352|inheritance|c
+b1:3353|damage|u||FORM|bez daudzskaitļa; damages = zaudējumu atlīdzība
+b1:3354|harm|v
+b1:3355|trust|u
+b1:3356|trust|v
+b1:3357|defiance|u
+b1:3358|despite • in spite of|prep|R1|USAGE|despite bez of
+b1:3359|turn off|v|HOM||nogriezties no ceļa; izslēgt = a1:713
+b1:3360|rubbish bin|c
+b1:3361|withdraw|v||FORM|withdraw – withdrew – withdrawn
+b1:3362|agree|v
+b1:3363|subscription|c|DUP||tas pats, kas b1:3364 Abonnement
+b1:3364|subscription|c
+b1:3365|subscribe|v|||subscribe to sth
+b1:3366|absolutely|adv
+b1:3367|wash up|v||PAIR|wash up (traukus) / have a wash (mazgāties)
+b1:3368|downwards|adv
+b1:3369|academy|c
+b1:3370|rechargeable battery|c
+b1:3371|everyday life|u|||everyday (īp. v.) / every day (katru dienu)
+b1:3372|alphabet|c
+b1:3373|alternative|adj
+b1:3374|government agency|c|||PONS: Behörde; arī office
+b1:3375|provider|c
+b1:3376|acknowledge|v|R2-SYN||arī recognise
+b1:3377|have on|v|R2-SYN|FORM|have – had – had; nelieto -ing formā
+b1:3378|announce|v
+b1:3379|advertisement|c|||īsāk: ad, advert
+b1:3380|answering machine|c
+b1:3381|acquire|v
+b1:3382|connect|v
+b1:3383|fasten your seat belt|v|R3-EXPR
+b1:3384|address|v
+b1:3385|claim|c
+b1:3386|answer sheet|c
+b1:3387|lawyer|c
+b1:3388|report|v|||report sth to the police
+b1:3389|job|c
+b1:3390|architect|c
+b1:3391|write down|v||FORM|write – wrote – written
+b1:3392|wake up|v||FORM|wake – woke – woken
+b1:3393|expression|c
+b1:3394|print out|v
+b1:3395|apart|adv
+b1:3396|exit|c|DUP||a1:709 Ausgang; exit = izeja un izbrauktuve
+b1:3397|be cancelled|v|R3-EXPR
+b1:3398|edition|c
+b1:3399|temporary worker|c
+b1:3400|foreign|adj
+b1:3401|exception|c
+b1:3402|be enough|v|R3-EXPR|FORM|be – was/were – been
+b1:3403|sufficient|adj
+b1:3404|pass on|v|||pass on a message
+b1:3405|exclude|v
+b1:3406|exclusively|adv|R2-SYN
+b1:3407|on the outside|adv|R3-EXPR
+b1:3408|trainee|c
+b1:3409|bath|c|DUP||tas pats, kas a1:64 Bad (vanna)
+b1:3410|farm|c
+b1:3411|apply for|v|||apply for a visa
+b1:3412|operating instructions|pl
+b1:3413|satisfactory|adj
+b1:3414|enthusiastic|adj|||enthusiastic about sth
+b1:3415|limited|adj
+b1:3416|justification|c
+b1:3417|receipt|c||FALSE|p neizrunā; recepte = prescription / recipe
+b1:3418|professional|adj
+b1:3419|vocational school|c
+b1:3420|meeting|c
+b1:3421|confirmation|u
+b1:3422|look after|v
+b1:3423|carer|c
+b1:3424|care|u
+b1:3425|works council member|c|||PONS: member of a works council
+b1:3426|drunk|adj
+b1:3427|bikini|c
+b1:3428|biology|u
+b1:3429|blog|v|||blogged, blogging
+b1:3430|brochure|c
+b1:3431|buffet|c
+b1:3432|Federal Chancellor|c
+b1:3433|Federal President|c
+b1:3434|Bundesrat|np
+b1:3435|Bundestag|np
+b1:3436|mayor|c
+b1:3437|chic|adj|||izrunā „šīk”
+b1:3438|city centre|c
+b1:3439|cola|u
+b1:3440|cool|adj
+b1:3441|couch|c|R2-SYN
+b1:3442|data|u||USAGE|the data is / are; vienskaitli datum lieto reti
+b1:3443|constantly|adv
+b1:3444|decorate|v
+b1:3445|dessert|c||PAIR|dessert (deserts) / desert (tuksnesis)
+b1:3446|digital|adj
+b1:3447|disco|c|DUP||tas pats, kas a1:723 Disco
+b1:3448|distance|c
+b1:3449|DVD|c
+b1:3450|burglar|c
+b1:3451|burglary|c
+b1:3452|idea|c
+b1:3453|including|prep
+b1:3454|pay in|v||FORM|pay – paid – paid
+b1:3455|deposit|c
+b1:3456|elephant|c
+b1:3457|dismissal|c
+b1:3458|decision|c|||make a decision
+b1:3459|dispose of|v
+b1:3460|disappointment|c
+b1:3461|relaxation|u
+b1:3462|increase|c
+b1:3463|have a cold|v|R3-EXPR|FORM|have – had – had; Ich bin erkältet = I have a cold
+b1:3464|experience|c||USAGE|piedzīvojums (c); pieredze (u)
+b1:3465|serious|adj
+b1:3466|specialist|c|DUP||tas pats, kas b1:3467 Fachmann
+b1:3467|specialist|c
+b1:3468|fair|adj
+b1:3469|factor|c
+b1:3470|imagination|u||FALSE|fantasy = sapņu tēls, fantāzijas žanrs
+b1:3471|coloured|adj|R2-SYN|USAGE|tikai par lietām; par cilvēkiem aizskaroši
+b1:3472|be fixed|v|R3-EXPR||The date is fixed.
+b1:3473|damp|adj
+b1:3474|fire brigade|c|||call the fire brigade
+b1:3475|financial|adj
+b1:3476|fitness|u
+b1:3477|flexible|adj
+b1:3478|demand|c
+b1:3479|research|u||FORM|bez daudzskaitļa un bez a
+b1:3480|further training|u
+b1:3481|continuation|c
+b1:3482|forum|c
+b1:3483|peace|u||PAIR|peace (miers) / piece (gabals)
+b1:3484|pedestrian precinct|c|||arī pedestrian zone
+b1:3485|due|adj
+b1:3486|support|u|DUP||tas pats, kas b1:3709 Unterstützung
+b1:3487|guarantee|v
+b1:3488|pavement|c
+b1:3489|cashpoint|c|R2-SYN||arī cash machine, ATM
+b1:3490|just the same|adv|R3-EXPR
+b1:3491|authorise|v|R2-SYN
+b1:3492|divorced|adj
+b1:3493|used to|adj|R3-EXPR|USAGE|be used to doing sth; used to do = mēdza darīt
+b1:3494|current account|c
+b1:3495|guitar|c
+b1:3496|the same to you|ex|R3-EXPR
+b1:3497|golf|u||PAIR|golf (spēle) / gulf (jūras līcis)
+b1:3498|game of golf|c
+b1:3499|google|v
+b1:3500|graphics|pl
+b1:3501|look|v|DUP||a1:510 schauen; gucken = sarunvaloda
+b1:3502|half board|u
+b1:3503|caretaker|c
+b1:3504|pet|c
+b1:3505|manufacturer|c
+b1:3506|aid|c
+b1:3507|afterwards|adv
+b1:3508|point out|v
+b1:3509|upload|v
+b1:3510|honk|v|||arī beep the horn
+b1:3511|chicken|u|HOM||ēdiens (bez a); putns = a1:326
+b1:3512|infection|c
+b1:3513|engineer|c
+b1:3514|inclusive of|prep|R2-SYN
+b1:3515|install|v
+b1:3516|integration|u
+b1:3517|intensive course|c
+b1:3518|intercultural|adj
+b1:3519|sometime|adv||PAIR|sometime (kādreiz) / sometimes (dažreiz)
+b1:3520|millennium|c|||dsk. arī millennia; divi l un divi n
+b1:3521|at any time|adv|R3-EXPR
+b1:3522|each time|adv|R3-EXPR
+b1:3523|youth hostel|c
+b1:3524|break|v||FORM|break – broke – broken
+b1:3525|number plate|c
+b1:3526|killer|c
+b1:3527|day nursery|c
+b1:3528|class test|c
+b1:3529|click|c
+b1:3530|dumpling|c
+b1:3531|pub|c
+b1:3532|dumpling|c|DUP||tas pats, kas b1:3530 Kloß
+b1:3533|communication|u
+b1:3534|competition|u|HOM||konkurence (u); sacensības = b1:3247 (c)
+b1:3535|conservative|adj
+b1:3536|consume|v
+b1:3537|continent|c
+b1:3538|copy|v|||copied, copying
+b1:3539|photocopier|c
+b1:3540|correct|v
+b1:3541|motor vehicle|c
+b1:3542|sick person|c|||daudzskaitlis: sick people
+b1:3543|ambulance|c
+b1:3544|critical|adj
+b1:3545|plastic|u|DUP||tas pats, kas b1:3598 Plastik
+b1:3546|course leader|c|||? vārdkopa vārdnīcās nav atrasta
+b1:3547|lorry|c
+b1:3548|apprenticeship|c
+b1:3549|learner|c
+b1:3550|encyclopedia|c|||britu arī encyclopaedia
+b1:3551|lift|c
+b1:3552|purple|adj
+b1:3553|live|adv|HOM|USAGE|izrunā [laiv]; dzīvot [liv] = a1:360
+b1:3554|reminder|c
+b1:3555|email|v
+b1:3556|manager|c
+b1:3557|maths|u|||maths is …
+b1:3558|at most|adv|R3-EXPR
+b1:3559|media|pl|||ar artikulu: the media
+b1:3560|method|c
+b1:3561|metropolis|c
+b1:3562|butcher|c
+b1:3563|tenant|c
+b1:3564|migrant|c
+b1:3565|migration|u
+b1:3566|billion|num||FALSE|billion = miljards; biljons = trillion
+b1:3567|mineral water|u
+b1:3568|minimal|adj
+b1:3569|minister|c
+b1:3570|at midday|adv|R3-EXPR
+b1:3571|secondary school|c
+b1:3572|mobility|u
+b1:3573|mobile phone|c|DUP||tas pats, kas a1:271 Handy
+b1:3574|presenter|c||FALSE|moderator = foruma vai diskusijas vadītājs
+b1:3575|module|c
+b1:3576|mountain bike|c
+b1:3577|refuse collection|u|||arī rubbish collection
+b1:3578|dustbin|c
+b1:3579|muesli|u
+b1:3580|private tuition|u
+b1:3581|national|adj
+b1:3582|national holiday|c
+b1:3583|network|c
+b1:3584|the other day|adv|R3-EXPR||pirms dažām dienām; recently = nesen vispār
+b1:3585|nowhere|adv
+b1:3586|normally|adv
+b1:3587|emergency call|c
+b1:3588|be of use|v|R3-EXPR|FORM|be – was/were – been
+b1:3589|okay|ex
+b1:3590|operate|v||USAGE|operate on sb
+b1:3591|Baltic Sea|np|||ar artikulu: the Baltic Sea
+b1:3592|passive|adj
+b1:3593|overall|adv
+b1:3594|personal details|pl
+b1:3595|nurse|c|||slimnieku kopējs, arī vīrietis
+b1:3596|penguin|c
+b1:3597|planning|u
+b1:3598|plastic|u
+b1:3599|platform|c
