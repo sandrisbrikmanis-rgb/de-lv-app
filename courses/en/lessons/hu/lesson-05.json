@@ -1,0 +1,573 @@
+{
+ "id": "lesson5",
+ "title": "5. lecke",
+ "subtitle": "Who?, him és her, sit, és egy szó mindkét nemre",
+ "intro": "Ötödik lecke: a who? kérdés, a him és a her, az ülni ige, és egyetlen szó a tanárra és a tanárnőre.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Párbeszédek / mondatok",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Who is sitting and asking? The teacher is sitting and asking.",
+       "lv": "Ki ül és kérdez? A tanár ül és kérdez."
+      },
+      {
+       "id": "d.2",
+       "en": "Who is standing and answering? The pupil is standing and answering.",
+       "lv": "Ki áll és válaszol? A tanuló áll és válaszol."
+      },
+      {
+       "id": "d.3",
+       "en": "How is the pupil answering? The pupil is answering well.",
+       "lv": "Hogyan válaszol a tanuló? A tanuló jól válaszol."
+      },
+      {
+       "id": "d.4",
+       "en": "Who is the teacher praising? The teacher is praising the pupil.",
+       "lv": "Kit dicsér a tanár? A tanár a tanulót dicséri."
+      },
+      {
+       "id": "d.5",
+       "en": "What is the pupil like? The pupil is small.",
+       "lv": "Milyen a tanuló? A tanuló kicsi."
+      },
+      {
+       "id": "d.6",
+       "en": "Is the pupil small or big? He is small.",
+       "lv": "A tanuló kicsi vagy nagy? Kicsi."
+      },
+      {
+       "id": "d.7",
+       "en": "Who is the teacher asking? She is asking the pupil.",
+       "lv": "Kit kérdez a tanárnő? A tanulólányt kérdezi."
+      },
+      {
+       "id": "d.8",
+       "en": "How is the pupil answering? She is answering badly.",
+       "lv": "Hogyan válaszol a tanulólány? Rosszul válaszol."
+      },
+      {
+       "id": "d.9",
+       "en": "What is the teacher doing? She is scolding the pupil.",
+       "lv": "Mit csinál a tanárnő? A tanulólányt szidja."
+      },
+      {
+       "id": "d.10",
+       "en": "The pupil is not small; she is big.",
+       "lv": "A tanulólány nem kicsi, hanem nagy."
+      },
+      {
+       "id": "d.11",
+       "en": "A child is playing. The child is good.",
+       "lv": "Egy gyermek játszik. A gyermek szófogadó."
+      },
+      {
+       "id": "d.12",
+       "en": "The mother loves the child. The father praises the child.",
+       "lv": "Az anya szereti a gyermeket. Az apa dicséri a gyermeket."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Szavak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "sit",
+       "lv": "ülni",
+       "ipa": "szit"
+      },
+      {
+       "id": "v.2",
+       "en": "ask",
+       "lv": "kérdezni",
+       "ipa": "á:szk"
+      },
+      {
+       "id": "v.3",
+       "en": "the teacher",
+       "lv": "a tanár, a tanárnő",
+       "ipa": "dhe TÍcsá"
+      },
+      {
+       "id": "v.4",
+       "en": "well",
+       "lv": "jól",
+       "ipa": "wel"
+      },
+      {
+       "id": "v.5",
+       "en": "who?",
+       "lv": "ki? kit? kinek? (emberről)",
+       "ipa": "hú"
+      },
+      {
+       "id": "v.6",
+       "en": "praise",
+       "lv": "dicsérni",
+       "ipa": "prejz"
+      },
+      {
+       "id": "v.7",
+       "en": "the pupil",
+       "lv": "a tanuló, a tanulólány",
+       "ipa": "dhe PJÚpl"
+      },
+      {
+       "id": "v.8",
+       "en": "small",
+       "lv": "kicsi",
+       "ipa": "szmól"
+      },
+      {
+       "id": "v.9",
+       "en": "big",
+       "lv": "nagy",
+       "ipa": "big"
+      },
+      {
+       "id": "v.10",
+       "en": "him",
+       "lv": "őt, neki (férfi vagy fiú)",
+       "ipa": "him"
+      },
+      {
+       "id": "v.11",
+       "en": "her",
+       "lv": "őt, neki (nő vagy lány)",
+       "ipa": "hő"
+      },
+      {
+       "id": "v.12",
+       "en": "badly",
+       "lv": "rosszul",
+       "ipa": "BÄDli"
+      },
+      {
+       "id": "v.13",
+       "en": "scold",
+       "lv": "szidni",
+       "ipa": "szkould"
+      },
+      {
+       "id": "v.14",
+       "en": "or",
+       "lv": "vagy",
+       "ipa": "ó"
+      },
+      {
+       "id": "v.15",
+       "en": "the child",
+       "lv": "a gyermek",
+       "ipa": "dhe csájld"
+      },
+      {
+       "id": "v.16",
+       "en": "good",
+       "lv": "jó; szófogadó",
+       "ipa": "gud"
+      },
+      {
+       "id": "v.17",
+       "en": "the mother",
+       "lv": "az anya",
+       "ipa": "dhe MÁdhá"
+      },
+      {
+       "id": "v.18",
+       "en": "love",
+       "lv": "szeretni",
+       "ipa": "láv"
+      },
+      {
+       "id": "v.19",
+       "en": "the father",
+       "lv": "az apa",
+       "ipa": "dhe FÁ:dhá"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Kiejtés",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "A két szótagú főnevekben általában az első szótag hangsúlyos: *teacher* (TÍcsá), *pupil* (PJÚpl), *mother* (MÁdhá)."
+      },
+      {
+       "id": "i.2",
+       "lv": "A ch betűket általában úgy ejtjük, mint a magyar cs-t: *teacher* (TÍcsá), *child* (csájld)."
+      },
+      {
+       "id": "i.3",
+       "lv": "A *mother* és a *father* szóban a th zöngés: (MÁdhá), (FÁ:dhá). A szó végi -er a brit kiejtésben rövid, hangsúlytalan magánhangzó, r nélkül."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Nyelvtan",
+   "groups": [
+    {
+     "title": "1. Ki? Kit? Kinek?",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "A magyarban az alany a ki? mi? kérdésre felel, a tárgy a kit? mit?, a részeshatározó pedig a kinek? kérdésre."
+      },
+      {
+       "id": "g1.2",
+       "lv": "Angolul emberekre mindegyik esetben *who?* a kérdés, dolgokra pedig *what?*. A hivatalos írott nyelvben a „kit?” és a „kinek?” megfelelője *whom?* is lehet."
+      },
+      {
+       "id": "g1.3",
+       "en": "Who is asking? — The teacher.",
+       "lv": "Ki kérdez? — A tanár."
+      },
+      {
+       "id": "g1.4",
+       "en": "Who is the teacher praising? — The pupil.",
+       "lv": "Kit dicsér a tanár? — A tanulót."
+      },
+      {
+       "id": "g1.5",
+       "en": "What is the teacher taking? — A book.",
+       "lv": "Mit vesz el a tanár? — Egy könyvet."
+      },
+      {
+       "id": "g1.6",
+       "lv": "A különbséget a szórend mutatja. Ha a *who* jelentése „ki?”, rögtön utána az ige következik. Ha a *who* jelentése „kit?” vagy „kinek?”, akkor *is*, *are*, *do* vagy *does* kell, és utána a személy."
+      },
+      {
+       "id": "g1.7",
+       "en": "Who loves the child? — The mother.",
+       "lv": "Ki szereti a gyermeket? — Az anya."
+      },
+      {
+       "id": "g1.8",
+       "en": "Who does the mother love? — The child.",
+       "lv": "Kit szeret az anya? — A gyermeket."
+      }
+     ]
+    },
+    {
+     "title": "2. *him*, *her*, *it*",
+     "id": "g-him",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Az ige után a főnév nem változik, a *he* és a *she* viszont igen: *he* → *him*, *she* → *her*. Dologra itt is azt mondjuk: *it*."
+      },
+      {
+       "id": "g2.2",
+       "en": "The father praises him.",
+       "lv": "Az apa dicséri őt. (a fiút)"
+      },
+      {
+       "id": "g2.3",
+       "en": "The mother loves her.",
+       "lv": "Az anya szereti őt. (a lányt)"
+      },
+      {
+       "id": "g2.4",
+       "en": "The father takes it.",
+       "lv": "Az apa elveszi azt. (a könyvet)"
+      }
+     ]
+    },
+    {
+     "title": "3. *sit* — ülni",
+     "id": "g-sent",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "I sit",
+       "lv": "én ülök"
+      },
+      {
+       "id": "g3.2",
+       "en": "you sit",
+       "lv": "te ülsz"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she sits",
+       "lv": "ő ül"
+      },
+      {
+       "id": "g3.4",
+       "en": "we sit",
+       "lv": "mi ülünk"
+      },
+      {
+       "id": "g3.5",
+       "en": "you sit",
+       "lv": "ti ültök"
+      },
+      {
+       "id": "g3.6",
+       "en": "they sit",
+       "lv": "ők ülnek"
+      },
+      {
+       "id": "g3.7",
+       "lv": "Ha valaki éppen most ül, azt mondjuk: *I am sitting*, *she is sitting*. Az -ing előtt két t-t írunk."
+      }
+     ]
+    },
+    {
+     "title": "4. *ask* — kérdezni",
+     "id": "g-ask",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Magyarul is, angolul is valakit kérdezünk. Az angolban a személy közvetlenül az *ask* után áll, *to* nélkül."
+      },
+      {
+       "id": "g4.2",
+       "en": "Who is the teacher asking?",
+       "lv": "Kit kérdez a tanár?"
+      },
+      {
+       "id": "g4.3",
+       "en": "The teacher is asking the pupil.",
+       "lv": "A tanár a tanulót kérdezi."
+      }
+     ]
+    },
+    {
+     "title": "5. Egy szó mindkét nemre",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Sok embert jelentő szónak ugyanaz az alakja férfiakra és nőkre. Hogy kiről van szó, az a *he* vagy a *she* szóból derül ki."
+      },
+      {
+       "id": "g5.2",
+       "en": "the teacher",
+       "lv": "a tanár, a tanárnő"
+      },
+      {
+       "id": "g5.3",
+       "en": "the pupil",
+       "lv": "a tanuló, a tanulólány"
+      },
+      {
+       "id": "g5.4",
+       "en": "the boy, the girl",
+       "lv": "a fiú, a lány — itt a szavak különböznek"
+      }
+     ]
+    },
+    {
+     "title": "6. *well* és *good*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "A *well* és a *badly* a hogyan? kérdésre felel: *She answers well.* — Jól válaszol. A *good* és a *bad* a milyen? kérdésre felel: *a good pupil* — egy jó tanuló."
+      },
+      {
+       "id": "g6.2",
+       "lv": "Gyermekről szólva a *good* azt is jelenti, hogy „szófogadó”. Mondhatjuk azt is: *well-behaved* — jó magaviseletű, jól nevelt."
+      }
+     ]
+    },
+    {
+     "title": "7. Szórend",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "A kijelentő mondat szokásos sorrendje: alany — ige — a többi. A *then* szó a mondat elején vagy az ige előtt állhat."
+      },
+      {
+       "id": "g7.2",
+       "en": "Then the girl goes out and works.",
+       "lv": "Azután a lány kimegy és dolgozik."
+      },
+      {
+       "id": "g7.3",
+       "en": "The girl then goes out and works.",
+       "lv": "A lány azután kimegy és dolgozik."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Fordítsd le",
+   "intro": "Mondd angolul. A kártyán utána megjelenik a válasz.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kit szeret az apa? (embert)",
+       "en": "Who does the father love?",
+       "also": [
+        "Whom does the father love?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Kit dicsér a tanárnő? (embert)",
+       "en": "Who is the teacher praising?",
+       "also": [
+        "Whom is the teacher praising?",
+        "Who's the teacher praising?",
+        "Who does the teacher praise?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Mit veszel el?",
+       "en": "What are you taking?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Kit kérdezel?",
+       "en": "Who are you asking?",
+       "also": [
+        "Whom are you asking?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Kit szid a tanár? (embert)",
+       "en": "Who is the teacher scolding?",
+       "also": [
+        "Whom is the teacher scolding?",
+        "Who's the teacher scolding?",
+        "Who does the teacher scold?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "A tanár a tanulót kérdezi.",
+       "en": "The teacher is asking the pupil.",
+       "also": [
+        "The teacher asks the pupil."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Hogyan válaszol a tanuló?",
+       "en": "How is the pupil answering?",
+       "also": [
+        "How does the pupil answer?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "A tanuló rosszul válaszol.",
+       "en": "The pupil is answering badly.",
+       "also": [
+        "The pupil answers badly."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Rosszul válaszol a tanulólány?",
+       "en": "Is the pupil answering badly?",
+       "also": [
+        "Does the pupil answer badly?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Nem, a tanulólány nem rosszul válaszol, hanem jól.",
+       "en": "No, the pupil is not answering badly; she is answering well.",
+       "also": [
+        "No, the pupil isn't answering badly; she's answering well."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "A lány elveszi a tollat, a ceruzát és a kést.",
+       "en": "The girl is taking the pen, the pencil and the knife.",
+       "also": [
+        "The girl is taking a pen, a pencil and a knife.",
+        "The girl takes the pen, the pencil and the knife."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Leteszi a kést és a tollat.",
+       "en": "She is putting down the knife and the pen.",
+       "also": [
+        "She's putting down the knife and the pen.",
+        "She is putting the knife and the pen down.",
+        "She puts down the knife and the pen."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "A lány kimegy és dolgozik.",
+       "en": "The girl goes out and works.",
+       "also": [
+        "The girl is going out and working.",
+        "The girl goes outside and works."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Milyen a gyermek?",
+       "en": "What is the child like?",
+       "also": [
+        "What's the child like?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "A gyermek szófogadó.",
+       "en": "The child is good.",
+       "also": [
+        "The child is well-behaved."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Az apa és az anya szereti a gyermeket.",
+       "en": "The father and the mother love the child.",
+       "also": [
+        "The father and mother love the child."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

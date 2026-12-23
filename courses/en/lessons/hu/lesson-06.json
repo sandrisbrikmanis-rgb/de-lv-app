@@ -1,0 +1,925 @@
+{
+ "id": "lesson6",
+ "title": "6. lecke",
+ "subtitle": "Számok, többes szám és a főnevek többes számú alakjai",
+ "intro": "Hatodik lecke: számok, többes szám, kettőshangzók és a főnevek többes számú alakjai.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Párbeszédek / mondatok",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "There is a pencil here.",
+       "lv": "Itt egy ceruza van."
+      },
+      {
+       "id": "d.2",
+       "en": "There are some knives there.",
+       "lv": "Ott néhány kés van."
+      },
+      {
+       "id": "d.3",
+       "en": "Edward takes one knife, two knives, three knives.",
+       "lv": "Edward elvesz egy kést, két kést, három kést."
+      },
+      {
+       "id": "d.4",
+       "en": "He puts the knives down again.",
+       "lv": "Újra leteszi a késeket."
+      },
+      {
+       "id": "d.5",
+       "en": "All the knives are sharp.",
+       "lv": "Minden kés éles."
+      },
+      {
+       "id": "d.6",
+       "en": "Then he takes a knife again.",
+       "lv": "Aztán újra elvesz egy kést."
+      },
+      {
+       "id": "d.7",
+       "en": "He opens the penknife.",
+       "lv": "Kinyitja a zsebkést."
+      },
+      {
+       "id": "d.8",
+       "en": "He takes the pencil.",
+       "lv": "Elveszi a ceruzát."
+      },
+      {
+       "id": "d.9",
+       "en": "He sharpens the pencil.",
+       "lv": "Kihegyezi a ceruzát."
+      },
+      {
+       "id": "d.10",
+       "en": "He puts down the penknife.",
+       "lv": "Leteszi a zsebkést."
+      },
+      {
+       "id": "d.11",
+       "en": "He sits down and draws.",
+       "lv": "Leül és rajzol."
+      },
+      {
+       "id": "d.12",
+       "en": "What is he drawing? He is drawing a key.",
+       "lv": "Mit rajzol? Egy kulcsot rajzol."
+      },
+      {
+       "id": "d.13",
+       "en": "Grace is drawing a window and a board.",
+       "lv": "Grace egy ablakot és egy táblát rajzol."
+      },
+      {
+       "id": "d.14",
+       "en": "Anna is drawing a garden.",
+       "lv": "Anna egy kertet rajzol."
+      },
+      {
+       "id": "d.15",
+       "en": "There are four spoons here.",
+       "lv": "Itt négy kanál van."
+      },
+      {
+       "id": "d.16",
+       "en": "There are five needles there.",
+       "lv": "Ott öt tű van."
+      },
+      {
+       "id": "d.17",
+       "en": "Grace comes and counts the spoons: there is one spoon; there are two, three, four spoons.",
+       "lv": "Grace jön, és megszámlálja a kanalakat: egy kanál van; két, három, négy kanál van."
+      },
+      {
+       "id": "d.18",
+       "en": "Anna counts the needles: there is one needle; there are two, three, four, five needles.",
+       "lv": "Anna megszámlálja a tűket: egy tű van; két, három, négy, öt tű van."
+      },
+      {
+       "id": "d.19",
+       "en": "How many needles are there here? There is one needle here. There are two, three, four needles there.",
+       "lv": "Hány tű van itt? Itt egy tű van. Ott két, három, négy tű van."
+      },
+      {
+       "id": "d.20",
+       "en": "There are five keys here. There are six spoons there.",
+       "lv": "Itt öt kulcs van. Ott hat kanál van."
+      },
+      {
+       "id": "d.21",
+       "en": "What is this? This is a hammer. These are five hammers.",
+       "lv": "Mi ez? Ez egy kalapács. Ez öt kalapács."
+      },
+      {
+       "id": "d.22",
+       "en": "This is a lid. These are six lids.",
+       "lv": "Ez egy fedő. Ez hat fedő."
+      },
+      {
+       "id": "d.23",
+       "en": "This is a bucket. These are seven buckets.",
+       "lv": "Ez egy vödör. Ez hét vödör."
+      },
+      {
+       "id": "d.24",
+       "en": "This is a plate. These are eight plates.",
+       "lv": "Ez egy tányér. Ez nyolc tányér."
+      },
+      {
+       "id": "d.25",
+       "en": "This is a car. These are nine cars.",
+       "lv": "Ez egy autó. Ez kilenc autó."
+      },
+      {
+       "id": "d.26",
+       "en": "This is a sledge. These are ten sledges.",
+       "lv": "Ez egy szánkó. Ez tíz szánkó."
+      },
+      {
+       "id": "d.27",
+       "en": "What are the things like?",
+       "lv": "Milyenek a dolgok?"
+      },
+      {
+       "id": "d.28",
+       "en": "The hammer is small. The hammers are small.",
+       "lv": "A kalapács kicsi. A kalapácsok kicsik."
+      },
+      {
+       "id": "d.29",
+       "en": "The lid is big. The lids are big.",
+       "lv": "A fedő nagy. A fedők nagyok."
+      },
+      {
+       "id": "d.30",
+       "en": "The bucket is full. The buckets are full.",
+       "lv": "A vödör tele van. A vödrök tele vannak."
+      },
+      {
+       "id": "d.31",
+       "en": "The plate is empty. The plates are empty.",
+       "lv": "A tányér üres. A tányérok üresek."
+      },
+      {
+       "id": "d.32",
+       "en": "The car is heavy. The cars are heavy.",
+       "lv": "Az autó nehéz. Az autók nehezek."
+      },
+      {
+       "id": "d.33",
+       "en": "The sledge is light. The sledges are light.",
+       "lv": "A szánkó könnyű. A szánkók könnyűek."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Szavak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "there is, there are",
+       "lv": "van, található",
+       "ipa": "dheár iz, dheár á:"
+      },
+      {
+       "id": "v.3",
+       "en": "some",
+       "lv": "néhány",
+       "ipa": "szám"
+      },
+      {
+       "id": "v.4",
+       "en": "put down",
+       "lv": "letenni",
+       "ipa": "put dáun"
+      },
+      {
+       "id": "v.5",
+       "en": "again",
+       "lv": "újra, ismét",
+       "ipa": "eGEN"
+      },
+      {
+       "id": "v.6",
+       "en": "open",
+       "lv": "kinyitni",
+       "ipa": "OUpen"
+      },
+      {
+       "id": "v.7",
+       "en": "the penknife",
+       "lv": "a zsebkés",
+       "ipa": "dhe PENnájf"
+      },
+      {
+       "id": "v.8",
+       "en": "sharpen",
+       "lv": "kihegyezni",
+       "ipa": "SÁ:pen"
+      },
+      {
+       "id": "v.9",
+       "en": "he sharpens",
+       "lv": "kihegyezi",
+       "ipa": "hí SÁ:penz"
+      },
+      {
+       "id": "v.10",
+       "en": "sit down",
+       "lv": "leülni",
+       "ipa": "szit dáun"
+      },
+      {
+       "id": "v.11",
+       "en": "sits down",
+       "lv": "leül",
+       "ipa": "szitsz dáun"
+      },
+      {
+       "id": "v.12",
+       "en": "the key",
+       "lv": "a kulcs",
+       "ipa": "dhe kí"
+      },
+      {
+       "id": "v.13",
+       "en": "the window",
+       "lv": "az ablak",
+       "ipa": "dhe WINdou"
+      },
+      {
+       "id": "v.14",
+       "en": "the board",
+       "lv": "a tábla",
+       "ipa": "dhe bód"
+      },
+      {
+       "id": "v.15",
+       "en": "the garden",
+       "lv": "a kert",
+       "ipa": "dhe GÁ:den"
+      },
+      {
+       "id": "v.16",
+       "en": "the spoon",
+       "lv": "a kanál",
+       "ipa": "dhe szpún"
+      },
+      {
+       "id": "v.17",
+       "en": "count",
+       "lv": "számlálni, megszámlálni",
+       "ipa": "káunt"
+      },
+      {
+       "id": "v.18",
+       "en": "the needle",
+       "lv": "a tű",
+       "ipa": "dhe NÍdl"
+      },
+      {
+       "id": "v.19",
+       "en": "what is this?",
+       "lv": "mi ez?",
+       "ipa": "wot iz dhisz"
+      },
+      {
+       "id": "v.20",
+       "en": "the hammer",
+       "lv": "a kalapács",
+       "ipa": "dhe HÄmá"
+      },
+      {
+       "id": "v.21",
+       "en": "the hammers",
+       "lv": "a kalapácsok",
+       "ipa": "dhe HÄmáz"
+      },
+      {
+       "id": "v.22",
+       "en": "the lid",
+       "lv": "a fedő",
+       "ipa": "dhe lid"
+      },
+      {
+       "id": "v.23",
+       "en": "the plate",
+       "lv": "a tányér",
+       "ipa": "dhe plejt"
+      },
+      {
+       "id": "v.24",
+       "en": "the car",
+       "lv": "az autó",
+       "ipa": "dhe ká:"
+      },
+      {
+       "id": "v.25",
+       "en": "the sledge",
+       "lv": "a szánkó",
+       "ipa": "dhe szledzs"
+      },
+      {
+       "id": "v.26",
+       "en": "the thing",
+       "lv": "a dolog",
+       "ipa": "dhe thing"
+      },
+      {
+       "id": "v.27",
+       "en": "the things",
+       "lv": "a dolgok",
+       "ipa": "dhe thingz"
+      },
+      {
+       "id": "v.28",
+       "en": "what are the things like?",
+       "lv": "milyenek a dolgok?",
+       "ipa": "wot á: dhe thingz lájk"
+      },
+      {
+       "id": "v.29",
+       "en": "full",
+       "lv": "tele, teli",
+       "ipa": "ful"
+      },
+      {
+       "id": "v.30",
+       "en": "empty",
+       "lv": "üres",
+       "ipa": "EMPti"
+      },
+      {
+       "id": "v.31",
+       "en": "heavy",
+       "lv": "nehéz",
+       "ipa": "HEvi"
+      },
+      {
+       "id": "v.32",
+       "en": "light",
+       "lv": "könnyű",
+       "ipa": "lájt"
+      },
+      {
+       "id": "v.33",
+       "en": "the bucket",
+       "lv": "a vödör",
+       "ipa": "dhe BÁkit"
+      },
+      {
+       "id": "v.34",
+       "en": "how many?",
+       "lv": "hány?",
+       "ipa": "háu MEni"
+      },
+      {
+       "id": "v.35",
+       "en": "how many needles?",
+       "lv": "hány tű?",
+       "ipa": "háu MEni NÍdlz"
+      },
+      {
+       "id": "v.36",
+       "en": "here, there",
+       "lv": "itt, ott",
+       "ipa": "hiá, dheá"
+      },
+      {
+       "id": "v.37",
+       "en": "all",
+       "lv": "minden, mind, az összes",
+       "ipa": "ól"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Kiejtés",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "A kettőshangzókat egy szótagban ejtjük: *five* (fájv), *plate* (plejt), *count* (káunt), *open* (OUpen)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Az *eight* (ejt) és a *light* (lájt) szóban a gh betűket nem ejtjük."
+      },
+      {
+       "id": "i.3",
+       "lv": "A magánhangzó hosszúsága megváltoztatja a szót, ezért a rövid és a hosszú magánhangzókat világosan különböztesd meg: *lid* (lid), *needle* (NÍdl); *full* (ful), *spoon* (szpún)."
+      },
+      {
+       "id": "i.4",
+       "lv": "A többes szám -s végződését p, t, k, f után sz-nek ejtjük: *plates* (plejtsz). Magánhangzók és zöngés mássalhangzók után z-nek hangzik: *keys* (kíz), *spoons* (szpúnz). Az -es végződést az sz, z, s, cs, dzs hang után így ejtjük: (iz): *benches* (BENcsiz)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Nyelvtan",
+   "groups": [
+    {
+     "title": "Számok 1–10",
+     "id": "g-num",
+     "items": [
+      {
+       "id": "g1.1",
+       "en": "one",
+       "lv": "egy",
+       "ipa": "wán"
+      },
+      {
+       "id": "g1.2",
+       "en": "two",
+       "lv": "kettő",
+       "ipa": "tú"
+      },
+      {
+       "id": "g1.3",
+       "en": "three",
+       "lv": "három",
+       "ipa": "thrí"
+      },
+      {
+       "id": "g1.4",
+       "en": "four",
+       "lv": "négy",
+       "ipa": "fó"
+      },
+      {
+       "id": "g1.5",
+       "en": "five",
+       "lv": "öt",
+       "ipa": "fájv"
+      },
+      {
+       "id": "g1.6",
+       "en": "six",
+       "lv": "hat",
+       "ipa": "sziksz"
+      },
+      {
+       "id": "g1.7",
+       "en": "seven",
+       "lv": "hét",
+       "ipa": "SZEvn"
+      },
+      {
+       "id": "g1.8",
+       "en": "eight",
+       "lv": "nyolc",
+       "ipa": "ejt"
+      },
+      {
+       "id": "g1.9",
+       "en": "nine",
+       "lv": "kilenc",
+       "ipa": "nájn"
+      },
+      {
+       "id": "g1.10",
+       "en": "ten",
+       "lv": "tíz",
+       "ipa": "ten"
+      }
+     ]
+    },
+    {
+     "title": "Egy: *one* és *a*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Az egy számnév angolul *one*, és minden főnév előtt ugyanaz. Ha a szám nem fontos, azt mondjuk: *a* vagy *an*: *a knife* — egy (valamilyen) kés, *one knife* — egyetlen kés."
+      },
+      {
+       "id": "g2.2",
+       "en": "one pupil",
+       "lv": "egy tanuló"
+      },
+      {
+       "id": "g2.3",
+       "en": "one child",
+       "lv": "egy gyermek"
+      },
+      {
+       "id": "g2.4",
+       "en": "one needle",
+       "lv": "egy tű"
+      }
+     ]
+    },
+    {
+     "title": "*is* és *are*",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Egyes számban *is*, többes számban *are* áll. Ugyanígy van ez a *there is* és a *there are* esetében is."
+      },
+      {
+       "id": "g3.2",
+       "en": "The pupil is small. The pupils are small.",
+       "lv": "A tanuló kicsi. A tanulók kicsik."
+      },
+      {
+       "id": "g3.3",
+       "en": "There is a key here. There are two keys here.",
+       "lv": "Itt egy kulcs van. Itt két kulcs van."
+      }
+     ]
+    },
+    {
+     "title": "Mi ez?",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "A magyar „ez” és „ezek” szónak itt a *What is this?* kérdés és a következő válaszok felelnek meg: egyes számban *This is*, többes számban *These are*. Számnév után a magyarban „ez” áll (Ez öt kalapács), az angolban viszont a többes számú alak."
+      },
+      {
+       "id": "g4.2",
+       "en": "This is a hammer.",
+       "lv": "Ez egy kalapács."
+      },
+      {
+       "id": "g4.3",
+       "en": "This is a needle.",
+       "lv": "Ez egy tű."
+      },
+      {
+       "id": "g4.4",
+       "en": "These are hammers.",
+       "lv": "Ezek kalapácsok."
+      },
+      {
+       "id": "g4.5",
+       "en": "These are needles.",
+       "lv": "Ezek tűk."
+      },
+      {
+       "id": "g4.6",
+       "lv": "Válaszolni az *It is* és a *They are* kifejezéssel is lehet: *It is a hammer.* A *this* és a *these* szóról többet a 9. leckében olvashatsz."
+      }
+     ]
+    },
+    {
+     "title": "A szánkó",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Magyarul számnév után egyes számot mondunk (tíz szánkó), az angolban viszont a *sledge* egy után egyes, több után többes számban áll: *one sledge, ten sledges*."
+      }
+     ]
+    },
+    {
+     "title": "Többes szám",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "A legtöbb szó többes számban -s végződést kap."
+      },
+      {
+       "id": "g6.2",
+       "en": "the plate → the plates",
+       "lv": "a tányér → a tányérok"
+      },
+      {
+       "id": "g6.3",
+       "en": "the key → the keys",
+       "lv": "a kulcs → a kulcsok"
+      },
+      {
+       "id": "g6.4",
+       "lv": "Az s, x, sh és ch után -es végződést írunk. Ha a szó mássalhangzóra és y-ra végződik, -ies lesz belőle. Néhány szóban az f vagy fe helyére -ves kerül."
+      },
+      {
+       "id": "g6.5",
+       "en": "the bench → the benches",
+       "lv": "a pad → a padok"
+      },
+      {
+       "id": "g6.6",
+       "en": "the city → the cities",
+       "lv": "a város → a városok"
+      },
+      {
+       "id": "g6.7",
+       "en": "the knife → the knives",
+       "lv": "a kés → a kések"
+      },
+      {
+       "id": "g6.8",
+       "lv": "Néhány szó többes számát külön kell megtanulni."
+      },
+      {
+       "id": "g6.9",
+       "en": "the child → the children",
+       "lv": "a gyermek → a gyermekek"
+      },
+      {
+       "id": "g6.10",
+       "en": "the man → the men",
+       "lv": "a férfi → a férfiak"
+      },
+      {
+       "id": "g6.11",
+       "en": "the woman → the women",
+       "lv": "a nő → a nők"
+      },
+      {
+       "id": "g6.12",
+       "lv": "Az *a* és az *an* többes számban nem használható: *This is a car. — These are cars.*"
+      }
+     ]
+    },
+    {
+     "title": "Hány?",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "A *how many?* minden megszámlálható főnévvel használható. Utána többes szám áll, nem egyes, mint a magyarban."
+      },
+      {
+       "id": "g7.2",
+       "en": "How many plates?",
+       "lv": "Hány tányér?"
+      },
+      {
+       "id": "g7.3",
+       "en": "How many needles?",
+       "lv": "Hány tű?"
+      }
+     ]
+    },
+    {
+     "title": "*sit down* — leülni",
+     "id": "g-sent",
+     "items": [
+      {
+       "id": "g8.0",
+       "lv": "A *sit* azt jelenti, hogy ülni, a *sit down* pedig azt, hogy leülni. Az angol „le” szava, a down, az ige mögött áll."
+      },
+      {
+       "id": "g8.1",
+       "en": "I sit down",
+       "lv": "én leülök"
+      },
+      {
+       "id": "g8.2",
+       "en": "you sit down",
+       "lv": "te leülsz"
+      },
+      {
+       "id": "g8.3",
+       "en": "he / she sits down",
+       "lv": "ő leül"
+      },
+      {
+       "id": "g8.4",
+       "en": "we sit down",
+       "lv": "mi leülünk"
+      },
+      {
+       "id": "g8.5",
+       "en": "you sit down",
+       "lv": "ti leültök"
+      },
+      {
+       "id": "g8.6",
+       "en": "they sit down",
+       "lv": "ők leülnek"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Fordítsd le",
+   "intro": "Mondd angolul. A kártyán utána megjelenik a válasz.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Paul elvesz egy ceruzát, és rajzol.",
+       "en": "Paul takes a pencil and draws.",
+       "also": [
+        "Paul is taking a pencil and drawing.",
+        "Paul takes the pencil and draws."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Mit rajzol?",
+       "en": "What is he drawing?",
+       "also": [
+        "What's he drawing?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Egy vödröt rajzol.",
+       "en": "He is drawing a bucket.",
+       "also": [
+        "He's drawing a bucket."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Ki rajzol autót?",
+       "en": "Who is drawing a car?",
+       "also": [
+        "Who's drawing a car?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "A lány egy szánkót rajzol.",
+       "en": "The girl is drawing a sledge.",
+       "also": [
+        "The girl is drawing the sledge."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Hány tű van itt?",
+       "en": "How many needles are there here?",
+       "also": [
+        "How many needles are here?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Itt hat tű van.",
+       "en": "There are six needles here."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Hány tányér?",
+       "en": "How many plates?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Elveszek három tűt.",
+       "en": "I am taking three needles.",
+       "also": [
+        "I'm taking three needles.",
+        "I take three needles."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Leteszek két tűt.",
+       "en": "I am putting down two needles.",
+       "also": [
+        "I'm putting down two needles.",
+        "I am putting two needles down.",
+        "I put down two needles."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Ki számlálja meg a késeket és a tányérokat?",
+       "en": "Who is counting the knives and the plates?",
+       "also": [
+        "Who's counting the knives and the plates?",
+        "Who is counting the knives and plates?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Ez egy fedő.",
+       "en": "This is a lid.",
+       "also": [
+        "It is a lid.",
+        "It's a lid.",
+        "That is a lid.",
+        "That's a lid."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Ezek fedők.",
+       "en": "These are lids.",
+       "also": [
+        "They are lids.",
+        "They're lids.",
+        "Those are lids."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Ez egy ceruza.",
+       "en": "This is a pencil.",
+       "also": [
+        "It is a pencil.",
+        "It's a pencil.",
+        "That is a pencil.",
+        "That's a pencil."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Ezek ceruzák.",
+       "en": "These are pencils.",
+       "also": [
+        "They are pencils.",
+        "They're pencils.",
+        "Those are pencils."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Mit csinál a tanár?",
+       "en": "What is the teacher doing?",
+       "also": [
+        "What's the teacher doing?"
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "A tanár elvesz egy kést, és kihegyezi a ceruzát.",
+       "en": "The teacher is taking a knife and sharpening the pencil.",
+       "also": [
+        "The teacher takes a knife and sharpens the pencil.",
+        "The teacher is taking a knife and sharpening a pencil."
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Mi ez?",
+       "en": "What is this?",
+       "also": [
+        "What's this?",
+        "What is that?",
+        "What's that?",
+        "What is it?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Ez egy toll.",
+       "en": "This is a pen.",
+       "also": [
+        "It is a pen.",
+        "It's a pen.",
+        "That is a pen.",
+        "That's a pen."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Milyen a toll?",
+       "en": "What is the pen like?",
+       "also": [
+        "What's the pen like?"
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "A toll fekete.",
+       "en": "The pen is black."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,829 @@
+{
+ "id": "lesson16",
+ "title": "16. lecke",
+ "subtitle": "kinek? — who … to?, give, come closer",
+ "intro": "Tizenhatodik lecke: kinek? (who … to?), give (adni, ajándékozni), belong to, come closer to és gyakorlatok.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Szöveg / Olvasás",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Who is the father giving a book to?",
+       "lv": "Kinek ajándékoz az apa egy könyvet?"
+      },
+      {
+       "id": "d.2",
+       "en": "The father is giving his son a book.",
+       "lv": "Az apa egy könyvet ajándékoz a fiának."
+      },
+      {
+       "id": "d.3",
+       "en": "The father is giving his sons books.",
+       "lv": "Az apa könyveket ajándékoz a fiainak."
+      },
+      {
+       "id": "d.4",
+       "en": "Who is the mother coming closer to?",
+       "lv": "Kihez közeledik az anya?"
+      },
+      {
+       "id": "d.5",
+       "en": "The mother is coming closer to her daughter.",
+       "lv": "Az anya a lányához közeledik."
+      },
+      {
+       "id": "d.6",
+       "en": "The mother is coming closer to her daughters.",
+       "lv": "Az anya a lányaihoz közeledik."
+      },
+      {
+       "id": "d.7",
+       "en": "Who is the farmer giving bread and milk to?",
+       "lv": "Kinek ad a gazdasszony kenyeret és tejet?"
+      },
+      {
+       "id": "d.8",
+       "en": "The farmer is giving the child bread and milk.",
+       "lv": "A gazdasszony kenyeret és tejet ad a gyermeknek."
+      },
+      {
+       "id": "d.9",
+       "en": "The farmer is giving the children bread and milk.",
+       "lv": "A gazdasszony kenyeret és tejet ad a gyermekeknek."
+      },
+      {
+       "id": "d.10",
+       "en": "Who do the children obey?",
+       "lv": "Kinek engedelmeskednek a gyermekek?"
+      },
+      {
+       "id": "d.11",
+       "en": "They obey their parents.",
+       "lv": "A szüleiknek engedelmeskednek."
+      },
+      {
+       "id": "d.12",
+       "en": "Who does the dog obey?",
+       "lv": "Kinek engedelmeskedik a kutya?"
+      },
+      {
+       "id": "d.13",
+       "en": "The dog obeys the farmer.",
+       "lv": "A kutya a gazdának engedelmeskedik."
+      },
+      {
+       "id": "d.14",
+       "en": "Who do the fields, the meadows and the forests belong to?",
+       "lv": "Kiéi a mezők, a rétek és az erdők?"
+      },
+      {
+       "id": "d.15",
+       "en": "The fields, the meadows and the forests belong to the farmers.",
+       "lv": "A mezők, a rétek és az erdők a parasztokéi és a parasztasszonyokéi."
+      },
+      {
+       "id": "d.16",
+       "en": "Who is the dog following?",
+       "lv": "Kit követ a kutya?"
+      },
+      {
+       "id": "d.17",
+       "en": "The dog is following the hunter.",
+       "lv": "A kutya a vadászt követi."
+      },
+      {
+       "id": "d.18",
+       "en": "The dog is loyal to the hunter.",
+       "lv": "A kutya hűséges a vadászhoz."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Szavak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "who … to?",
+       "lv": "kinek?",
+       "ipa": "hú … tu"
+      },
+      {
+       "id": "v.2",
+       "en": "give (as a present)",
+       "lv": "ajándékozni",
+       "ipa": "giv (äz e PREznt)"
+      },
+      {
+       "id": "v.3",
+       "en": "to the son",
+       "lv": "a fiúnak",
+       "ipa": "tu dhe szán"
+      },
+      {
+       "id": "v.4",
+       "en": "to the sons",
+       "lv": "a fiúknak",
+       "ipa": "tu dhe szánz"
+      },
+      {
+       "id": "v.5",
+       "en": "come closer (to)",
+       "lv": "közeledni",
+       "ipa": "kám KLOUszá (tu)"
+      },
+      {
+       "id": "v.6",
+       "en": "I come closer",
+       "lv": "én közeledem",
+       "ipa": "áj kám KLOUszá"
+      },
+      {
+       "id": "v.7",
+       "en": "you come closer",
+       "lv": "te közeledsz",
+       "ipa": "jú kám KLOUszá"
+      },
+      {
+       "id": "v.8",
+       "en": "give",
+       "lv": "adni",
+       "ipa": "giv"
+      },
+      {
+       "id": "v.9",
+       "en": "I give",
+       "lv": "én adok",
+       "ipa": "áj giv"
+      },
+      {
+       "id": "v.10",
+       "en": "you give",
+       "lv": "te adsz",
+       "ipa": "jú giv"
+      },
+      {
+       "id": "v.11",
+       "en": "he gives",
+       "lv": "ő ad",
+       "ipa": "hí givz"
+      },
+      {
+       "id": "v.12",
+       "en": "the farmer",
+       "lv": "a gazdasszony",
+       "ipa": "dhe FÁ:má"
+      },
+      {
+       "id": "v.13",
+       "en": "the bread",
+       "lv": "a kenyér",
+       "ipa": "dhe bred"
+      },
+      {
+       "id": "v.14",
+       "en": "the milk",
+       "lv": "a tej",
+       "ipa": "dhe milk"
+      },
+      {
+       "id": "v.15",
+       "en": "obey",
+       "lv": "engedelmeskedni",
+       "ipa": "eBEJ"
+      },
+      {
+       "id": "v.16",
+       "en": "the farmer",
+       "lv": "a gazda",
+       "ipa": "dhe FÁ:má"
+      },
+      {
+       "id": "v.17",
+       "en": "belong to",
+       "lv": "valakié lenni, valakihez tartozni",
+       "ipa": "biLONG tu"
+      },
+      {
+       "id": "v.18",
+       "en": "the field",
+       "lv": "a mező, a szántóföld",
+       "ipa": "dhe fíld"
+      },
+      {
+       "id": "v.19",
+       "en": "the fields",
+       "lv": "a mezők, a szántóföldek",
+       "ipa": "dhe fíldz"
+      },
+      {
+       "id": "v.20",
+       "en": "the meadow",
+       "lv": "a rét",
+       "ipa": "dhe MEdou"
+      },
+      {
+       "id": "v.21",
+       "en": "the meadows",
+       "lv": "a rétek",
+       "ipa": "dhe MEdouz"
+      },
+      {
+       "id": "v.22",
+       "en": "the forest",
+       "lv": "az erdő",
+       "ipa": "dhe FOriszt"
+      },
+      {
+       "id": "v.23",
+       "en": "the forests",
+       "lv": "az erdők",
+       "ipa": "dhe FOrisztsz"
+      },
+      {
+       "id": "v.24",
+       "en": "the farmer",
+       "lv": "a paraszt",
+       "ipa": "dhe FÁ:má"
+      },
+      {
+       "id": "v.25",
+       "en": "the farmer",
+       "lv": "a parasztasszony",
+       "ipa": "dhe FÁ:má"
+      },
+      {
+       "id": "v.32",
+       "lv": "A gazda, a gazdasszony, a paraszt és a parasztasszony az angolban egy és ugyanaz a szó: *farmer*."
+      },
+      {
+       "id": "v.26",
+       "en": "follow",
+       "lv": "követni",
+       "ipa": "FOlou"
+      },
+      {
+       "id": "v.27",
+       "en": "the hunter",
+       "lv": "a vadász",
+       "ipa": "dhe HÁNtá"
+      },
+      {
+       "id": "v.28",
+       "en": "loyal",
+       "lv": "hűséges",
+       "ipa": "LOJel"
+      },
+      {
+       "id": "v.29",
+       "en": "him, her",
+       "lv": "neki",
+       "ipa": "him, hő"
+      },
+      {
+       "id": "v.30",
+       "en": "them",
+       "lv": "nekik",
+       "ipa": "dhem"
+      },
+      {
+       "id": "v.31",
+       "en": "the parents",
+       "lv": "a szülők",
+       "ipa": "dhe PEÁrentsz"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Nyelvtan",
+   "groups": [
+    {
+     "title": "Kinek? — *who … to?*",
+     "id": "g-kam",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Az angolban a főnév nem kap ragot, csak a birtoklást (kié?) jelöli az *'s*. A magyar -nak, -nek ragot a szórend vagy a *to* elöljárószó fejezi ki. Kérdésben a *to* általában a mondat végén áll."
+      },
+      {
+       "id": "g1.2",
+       "en": "Who is the farmer giving bread to?",
+       "lv": "Kinek ad kenyeret a gazdasszony?"
+      },
+      {
+       "id": "g1.3",
+       "en": "The farmer is giving the child bread.",
+       "lv": "A gazdasszony kenyeret ad a gyermeknek."
+      }
+     ]
+    },
+    {
+     "title": "Egyes szám",
+     "id": "g-vsk",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "A *to* használatakor csak az változik, ami a főnév előtt áll. Maga a szó ugyanaz marad."
+      },
+      {
+       "id": "g2.1",
+       "en": "the son → to the son",
+       "lv": "a fiú → a fiúnak"
+      },
+      {
+       "id": "g2.2",
+       "en": "the daughter → to the daughter",
+       "lv": "a lány → a lánynak"
+      },
+      {
+       "id": "g2.3",
+       "en": "the child → to the child",
+       "lv": "a gyermek → a gyermeknek"
+      },
+      {
+       "id": "g2.4",
+       "en": "a son → to a son",
+       "lv": "egy fiú → egy fiúnak"
+      },
+      {
+       "id": "g2.5",
+       "en": "a mother → to a mother",
+       "lv": "egy anya → egy anyának"
+      }
+     ]
+    },
+    {
+     "title": "Többes szám",
+     "id": "g-dsk",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Többes számban ugyanígy van."
+      },
+      {
+       "id": "g3.1",
+       "en": "the sons → to the sons",
+       "lv": "a fiúk → a fiúknak"
+      },
+      {
+       "id": "g3.2",
+       "en": "the daughters → to the daughters",
+       "lv": "a lányok → a lányoknak"
+      },
+      {
+       "id": "g3.3",
+       "en": "the children → to the children",
+       "lv": "a gyermekek → a gyermekeknek"
+      }
+     ]
+    },
+    {
+     "title": "Kétféle szórend",
+     "id": "g-kartiba",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "A *give* után kétféleképpen fogalmazhatunk. Ha először azt mondjuk meg, kinek adunk, nincs *to*. Ha először azt mondjuk meg, mit adunk, a személy elé *to* kell."
+      },
+      {
+       "id": "g4.2",
+       "en": "The father is giving his son a book.",
+       "lv": "Az apa a fiának egy könyvet ajándékoz. (kinek + mit)"
+      },
+      {
+       "id": "g4.3",
+       "en": "The father is giving a book to his son.",
+       "lv": "Az apa egy könyvet ajándékoz a fiának. (mit + *to* + kinek)"
+      },
+      {
+       "id": "g4.4",
+       "en": "The father is giving him a book.",
+       "lv": "Az apa egy könyvet ajándékoz neki."
+      },
+      {
+       "id": "g4.5",
+       "lv": "Magyarul a birtokos személyjel mutatja, kinek a fiáról van szó („a fiának”), az angolban erre általában külön szó szolgál: *his son*, *her daughter*, *their parents*."
+      }
+     ]
+    },
+    {
+     "title": "*to* szóval vagy *to* nélkül?",
+     "id": "g-to",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "A magyar -nak, -nek vagy -hoz, -hez, -höz ragnak az angolban nem mindig *to* felel meg. Ezeket az igéket a *to* szóval együtt vagy nélküle kell megtanulni."
+      },
+      {
+       "id": "g5.2",
+       "en": "belong to, come closer to, be loyal to",
+       "lv": "valakié lenni, közeledni, hűségesnek lenni — *to* szóval"
+      },
+      {
+       "id": "g5.3",
+       "en": "obey, follow",
+       "lv": "engedelmeskedni, követni — *to* nélkül"
+      },
+      {
+       "id": "g5.4",
+       "en": "The father is calling his son.",
+       "lv": "Az apa hívja a fiát."
+      },
+      {
+       "id": "g5.5",
+       "en": "The father is coming closer to his son.",
+       "lv": "Az apa közeledik a fiához."
+      }
+     ]
+    },
+    {
+     "title": "*give* — adni",
+     "id": "g-give",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "A *give* azt is jelenti, hogy „adni”, és azt is, hogy „ajándékozni”. Ha világosan meg kell mondani, hogy ajándékról van szó, hozzátesszük: *as a present*."
+      },
+      {
+       "id": "g6.1",
+       "en": "I give",
+       "lv": "én adok"
+      },
+      {
+       "id": "g6.2",
+       "en": "you give",
+       "lv": "te adsz"
+      },
+      {
+       "id": "g6.3",
+       "en": "he / she gives",
+       "lv": "ő ad"
+      },
+      {
+       "id": "g6.4",
+       "en": "we give",
+       "lv": "mi adunk"
+      },
+      {
+       "id": "g6.5",
+       "en": "you give",
+       "lv": "ti adtok"
+      },
+      {
+       "id": "g6.6",
+       "en": "they give",
+       "lv": "ők adnak"
+      }
+     ]
+    },
+    {
+     "title": "*come closer* — közeledni",
+     "id": "g-closer",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Szó szerint: „közelebb jönni”. Csak a *come* változik; a személy vagy dolog elé *to* kerül."
+      },
+      {
+       "id": "g7.1",
+       "en": "I come closer",
+       "lv": "én közeledem"
+      },
+      {
+       "id": "g7.2",
+       "en": "you come closer",
+       "lv": "te közeledsz"
+      },
+      {
+       "id": "g7.3",
+       "en": "he / she comes closer",
+       "lv": "ő közeledik"
+      },
+      {
+       "id": "g7.4",
+       "en": "we come closer",
+       "lv": "mi közeledünk"
+      },
+      {
+       "id": "g7.5",
+       "en": "you come closer",
+       "lv": "ti közeledtek"
+      },
+      {
+       "id": "g7.6",
+       "en": "they come closer",
+       "lv": "ők közelednek"
+      }
+     ]
+    },
+    {
+     "title": "Hová kerül az -s végződés?",
+     "id": "g-s",
+     "items": [
+      {
+       "id": "g8.1",
+       "en": "I follow, you follow, he follows",
+       "lv": "követni"
+      },
+      {
+       "id": "g8.2",
+       "en": "I obey, you obey, he obeys",
+       "lv": "engedelmeskedni (az y előtt magánhangzó áll, ezért az y megmarad)"
+      },
+      {
+       "id": "g8.3",
+       "en": "it belongs, they belong",
+       "lv": "valakié lenni, valakihez tartozni"
+      },
+      {
+       "id": "g8.4",
+       "lv": "A *belong* igét nem használjuk -ing végződéssel: *The forest belongs to the farmer.* — Az erdő a paraszté."
+      }
+     ]
+    },
+    {
+     "title": "Névelő nélkül",
+     "id": "g-bez",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Az anyagokat és sok ételt, például a kenyeret és a tejet nem lehet megszámlálni, ezért nincs előttük *a* (de: *an apple*). Ha általában beszélünk a kenyérről vagy a tejről, *the* sincs."
+      },
+      {
+       "id": "g9.2",
+       "en": "The farmer is giving the child bread and milk.",
+       "lv": "A gazdasszony kenyeret és tejet ad a gyermeknek."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Kiejtés",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "A szó végi ow betűket gyakran ou-nak ejtjük: *meadow* (MEdou), *follow* (FOlou)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Az ea betűk rövid e-nek is hangozhatnak: *bread* (bred), *meadow* (MEdou)."
+      },
+      {
+       "id": "i.3",
+       "lv": "A *closer* szóban az s betűt sz-nek ejtjük, nem z-nek: *closer* (KLOUszá)."
+      },
+      {
+       "id": "i.4",
+       "lv": "A szó belsejében az ie betűk gyakran hosszú í-nek hangzanak: *field* (fíld)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Az *obey* szóban az ey betűk ej-nek hangzanak: *obey* (eBEJ)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Gyakorlat",
+   "intro": "A *call* (hívni) után rögtön a személy következik. A *come closer* (közeledni) után *to* kell.",
+   "groups": [
+    {
+     "title": "Írd be: *the* vagy *to the*",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "en": "The father is calling ... man.",
+       "answer": "The father is calling the man."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "en": "The father is coming closer ... farmer.",
+       "answer": "The father is coming closer to the farmer."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "en": "The father is calling ... woman.",
+       "answer": "The father is calling the woman."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "en": "The father is calling ... child.",
+       "answer": "The father is calling the child."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "en": "The father is coming closer ... daughter.",
+       "answer": "The father is coming closer to the daughter."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "en": "The father is coming closer ... teacher.",
+       "answer": "The father is coming closer to the teacher."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "en": "The father is calling ... son.",
+       "answer": "The father is calling the son."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "en": "The father is coming closer ... carpenter.",
+       "answer": "The father is coming closer to the carpenter."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "en": "The father is calling ... young woman.",
+       "answer": "The father is calling the young woman."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "en": "The father is calling ... teacher.",
+       "answer": "The father is calling the teacher."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "en": "The father is coming closer ... girl.",
+       "answer": "The father is coming closer to the girl."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "en": "The father is calling ... aunt.",
+       "answer": "The father is calling the aunt."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "en": "The father is coming closer ... hunter.",
+       "answer": "The father is coming closer to the hunter."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "en": "The father is calling ... farmer.",
+       "answer": "The father is calling the farmer."
+      }
+     ]
+    },
+    {
+     "title": "Tedd többes számba",
+     "items": [
+      {
+       "id": "u.1",
+       "en": "The father is calling the man, the woman, the child, the son, the young woman, the aunt. → The father is calling the men, the women, the children, the sons, the young women, the aunts.",
+       "lv": "egyes szám → többes szám"
+      },
+      {
+       "id": "u.2",
+       "en": "The father is coming closer to the farmer, the daughter, the teacher, the carpenter, the girl, the hunter. → The father is coming closer to the farmers, the daughters, the teachers, the carpenters, the girls, the hunters.",
+       "lv": "egyes szám → többes szám"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Fordítsd le",
+   "intro": "Mondd angolul. A kártyán utána megjelenik a válasz. Férfira és nőre az angolban egy szó van: gazdák és gazdasszonyok — *the farmers*.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kit hív az apa?",
+       "en": "Who is the father calling?",
+       "also": [
+        "Who's the father calling?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Hívja a fiát és a lányát.",
+       "en": "He is calling his son and his daughter.",
+       "also": [
+        "He's calling his son and his daughter.",
+        "He is calling his son and daughter.",
+        "He is calling the son and the daughter."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kié ez az erdő?",
+       "en": "Who does this forest belong to?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Ez az erdő a paraszté.",
+       "en": "This forest belongs to the farmer."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Kinek engedelmeskedik a kutya?",
+       "en": "Who does the dog obey?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "A kutya a gazdáknak és a gazdasszonyoknak engedelmeskedik.",
+       "en": "The dog obeys the farmers."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Hány kutyája van a vadásznak?",
+       "en": "How many dogs does the hunter have?",
+       "also": [
+        "How many dogs has the hunter got?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "A vadásznak öt kutyája van.",
+       "en": "The hunter has five dogs.",
+       "also": [
+        "The hunter has got five dogs."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Milyen a kutya?",
+       "en": "What is the dog like?",
+       "also": [
+        "What's the dog like?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "A kutya hűséges.",
+       "en": "The dog is loyal."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Milyenek a kutyák?",
+       "en": "What are the dogs like?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "A kutyák hűségesek.",
+       "en": "The dogs are loyal."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Ki közeledik a tanulókhoz és a tanulólányokhoz?",
+       "en": "Who is coming closer to the pupils?",
+       "also": [
+        "Who's coming closer to the pupils?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "A tanár közeledik a tanulókhoz és a tanulólányokhoz.",
+       "en": "The teacher is coming closer to the pupils."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

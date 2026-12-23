@@ -1,0 +1,352 @@
+{
+ "id": "pageSentences",
+ "title": "Mondatszerkezet",
+ "subtitle": "Szórend, kérdés, not",
+ "intro": "Az angol mondatban a szórend kötött: először az áll, aki cselekszik, azután az ige, majd a többi. A kérdéshez és a tagadáshoz segédige kell: *am*, *is*, *are* vagy *do*, *does*.",
+ "sections": [
+  {
+   "key": "kartiba",
+   "title": "Szórend",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.0",
+       "lv": "Ki csinálja? + ige + mit? + hol? vagy mikor? Az angol főneveken nincs -t tárgyrag, amely megmutatná, ki mit csinál, ezért a szavakat nem szabad szabadon felcserélni."
+      },
+      {
+       "id": "k.1",
+       "en": "Mary is singing.",
+       "lv": "Mary énekel."
+      },
+      {
+       "id": "k.2",
+       "en": "Paul is drawing a house.",
+       "lv": "Paul egy házat rajzol."
+      },
+      {
+       "id": "k.3",
+       "en": "Paul sees Mary.",
+       "lv": "Paul látja Maryt."
+      },
+      {
+       "id": "k.4",
+       "en": "Mary sees Paul.",
+       "lv": "Mary látja Pault."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautajums",
+   "title": "Kérdés az *am*, *is*, *are* alakkal",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "j.0",
+       "lv": "Az *am*, *is* vagy *are* a cselekvő elé kerül. Külön kérdőszócska, mint a magyar „vajon” vagy „-e”, az angolban nincs."
+      },
+      {
+       "id": "j.1",
+       "en": "You are coming.",
+       "lv": "Te jössz."
+      },
+      {
+       "id": "j.2",
+       "en": "Are you coming?",
+       "lv": "Jössz?"
+      },
+      {
+       "id": "j.3",
+       "en": "He is singing.",
+       "lv": "Ő énekel."
+      },
+      {
+       "id": "j.4",
+       "en": "Is he singing?",
+       "lv": "Énekel ő?"
+      },
+      {
+       "id": "j.5",
+       "en": "Are you standing? Yes, I am standing.",
+       "lv": "Állsz? Igen, állok."
+      },
+      {
+       "id": "j.6",
+       "en": "Are you going? Yes, we are going.",
+       "lv": "Mentek? Igen, megyünk."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "do",
+   "title": "Kérdés a *do*, *does* alakkal",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.0",
+       "lv": "Az egyszerű jelen időben (gyakran, mindig, általában) a kérdés a *do* szóval kezdődik, *he*, *she* vagy *it* esetén pedig a *does* szóval. Az ige ilyenkor -s nélkül áll."
+      },
+      {
+       "id": "d.1",
+       "en": "You sing.",
+       "lv": "Te énekelsz."
+      },
+      {
+       "id": "d.2",
+       "en": "Do you sing?",
+       "lv": "Szoktál énekelni?"
+      },
+      {
+       "id": "d.3",
+       "en": "He works.",
+       "lv": "Ő dolgozik."
+      },
+      {
+       "id": "d.4",
+       "en": "Does he work?",
+       "lv": "Szokott dolgozni?"
+      },
+      {
+       "id": "d.5",
+       "lv": "Az *am*, *is*, *are* és a *do*, *does* egy kérdésben nem szerepel együtt: *Are you singing?* vagy *Do you sing?*"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "persona",
+   "title": "A személyt nem szabad elhagyni",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.0",
+       "lv": "Magyarul mondhatjuk azt, hogy „Énekelek”. Az angolban az *I*, *you*, *he* … szót ki kell mondani (a felszólítás kivételével), mert az igealak nem mutatja a személyt."
+      },
+      {
+       "id": "i.1",
+       "en": "I am singing.",
+       "lv": "Énekelek."
+      },
+      {
+       "id": "i.2",
+       "en": "Are you coming?",
+       "lv": "Jössz?"
+      },
+      {
+       "id": "i.3",
+       "en": "He is singing, but she is working.",
+       "lv": "Ő (férfi) énekel, ő (nő) viszont dolgozik."
+      },
+      {
+       "id": "i.4",
+       "en": "It is raining.",
+       "lv": "Esik az eső. Itt is kell az *it*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautvardi",
+   "title": "Kérdések kérdőszóval",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "q.0",
+       "lv": "A kérdőszó (*what*, *who*, *where* …) a mondat legelején áll. Utána ugyanaz a sorrend, mint a többi kérdésben."
+      },
+      {
+       "id": "q.1",
+       "en": "What are you doing?",
+       "lv": "Mit csinálsz?"
+      },
+      {
+       "id": "q.2",
+       "en": "What is he doing?",
+       "lv": "Mit csinál?"
+      },
+      {
+       "id": "q.3",
+       "en": "What is she doing?",
+       "lv": "Mit csinál ő (nő)?"
+      },
+      {
+       "id": "q.4",
+       "en": "What are they doing?",
+       "lv": "Mit csinálnak ők?"
+      },
+      {
+       "id": "q.5",
+       "en": "Where do you work?",
+       "lv": "Hol dolgozol?"
+      },
+      {
+       "id": "q.6",
+       "en": "Who is singing?",
+       "lv": "Ki énekel?"
+      },
+      {
+       "id": "q.7",
+       "lv": "Ha a *who* jelentése „ki?”, nem kell *do* vagy *does*: *Who works here?* — Ki dolgozik itt?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "noliegums",
+   "title": "Tagadás a *not* szóval",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.0",
+       "lv": "A *not* az *am*, *is*, *are* után áll. Az egyszerű jelen időben az ige elé *do not* vagy *does not* kerül."
+      },
+      {
+       "id": "n.1",
+       "en": "I am not playing.",
+       "lv": "(Most) nem játszom."
+      },
+      {
+       "id": "n.2",
+       "en": "Paul is not asking.",
+       "lv": "Paul nem kérdez."
+      },
+      {
+       "id": "n.3",
+       "en": "He is not coming.",
+       "lv": "Ő nem jön."
+      },
+      {
+       "id": "n.4",
+       "en": "They are not singing.",
+       "lv": "Nem énekelnek."
+      },
+      {
+       "id": "n.5",
+       "en": "I do not play.",
+       "lv": "(Általában) nem játszom."
+      },
+      {
+       "id": "n.6",
+       "en": "He does not work here.",
+       "lv": "Ő nem dolgozik itt."
+      },
+      {
+       "id": "n.7",
+       "lv": "Beszélgetésben rövidítünk: *isn't*, *aren't*, *don't*, *doesn't*. Az *I am not* rövid alakja más: *I'm not*."
+      },
+      {
+       "id": "n.8",
+       "lv": "A felelet elején álló „nem” angolul *no*, a mondaton belüli „nem” viszont *not*: *Are you playing? No, I am not playing.* — Játszol? Nem, nem játszom."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "isi",
+   "title": "Rövid válaszok",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.0",
+       "lv": "Az angolban gyakran röviden válaszolunk, de nem csupán azzal, hogy *yes* vagy *no*. Megismételjük a személyt és a segédigét."
+      },
+      {
+       "id": "a.1",
+       "en": "Are you coming? Yes, I am.",
+       "lv": "Jössz? Igen."
+      },
+      {
+       "id": "a.2",
+       "en": "Is he working? No, he is not.",
+       "lv": "Dolgozik? Nem."
+      },
+      {
+       "id": "a.3",
+       "en": "Do you sing? Yes, I do.",
+       "lv": "Szoktál énekelni? Igen."
+      },
+      {
+       "id": "a.4",
+       "en": "Does she draw? No, she does not.",
+       "lv": "Szokott rajzolni? Nem."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Mondatok a 2. leckéből",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "en": "Are you playing? No, I am not playing; I am working.",
+       "lv": "Játszol? Nem, nem játszom, dolgozom."
+      },
+      {
+       "id": "t.2",
+       "en": "Paul is not asking; he is working.",
+       "lv": "Paul nem kérdez, hanem dolgozik."
+      },
+      {
+       "id": "t.3",
+       "en": "Are you working? No, I am not working; I am singing.",
+       "lv": "Dolgozol? Nem, nem dolgozom, énekelek."
+      },
+      {
+       "id": "t.4",
+       "en": "What is Paul doing? He is playing.",
+       "lv": "Mit csinál Paul? Játszik."
+      },
+      {
+       "id": "t.5",
+       "en": "What is Mary doing? She is singing.",
+       "lv": "Mit csinál Mary? Énekel."
+      },
+      {
+       "id": "t.6",
+       "en": "Paul is playing, but Mary is singing.",
+       "lv": "Paul játszik, de Mary énekel."
+      },
+      {
+       "id": "t.7",
+       "en": "Are you singing? No, we are not singing; we are working.",
+       "lv": "Énekeltek? Nem, nem énekelünk, dolgozunk."
+      },
+      {
+       "id": "t.8",
+       "en": "What are Paul and Mary doing? They are asking. They are not answering.",
+       "lv": "Mit csinál Paul és Mary? Kérdeznek. Nem válaszolnak."
+      },
+      {
+       "id": "t.9",
+       "en": "Who is working? We are working. We are doing sums and drawing.",
+       "lv": "Ki dolgozik? Mi dolgozunk. Számolunk és rajzolunk."
+      },
+      {
+       "id": "t.10",
+       "en": "They are coming, asking, answering, working, playing, singing and going.",
+       "lv": "Jönnek, kérdeznek, válaszolnak, dolgoznak, játszanak, énekelnek és mennek."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

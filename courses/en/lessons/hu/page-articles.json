@@ -1,0 +1,416 @@
+{
+ "id": "pageArticles",
+ "title": "Névelők",
+ "subtitle": "the, a, an és a névelő nélküli alak",
+ "intro": "Az angolban a főneveknek nincs nyelvtani nemük, ezért csak egyetlen határozott névelő van: *the*. Azt kell megtanulni, mikor használjuk a *the* névelőt, mikor az *a* vagy *an* névelőt, és mikor nincs névelő.",
+ "sections": [
+  {
+   "key": "piemeri",
+   "title": "Példák a névelőkre",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a1.1",
+       "en": "the table",
+       "lv": "az asztal"
+      },
+      {
+       "id": "a1.2",
+       "en": "the door",
+       "lv": "az ajtó"
+      },
+      {
+       "id": "a1.3",
+       "en": "the knife",
+       "lv": "a kés"
+      },
+      {
+       "id": "a1.4",
+       "en": "the girl",
+       "lv": "a lány"
+      }
+     ]
+    },
+    {
+     "title": "A névelők alakjai",
+     "items": [
+      {
+       "id": "a2.0",
+       "lv": "A *the* minden főnév előtt ugyanaz, egyes és többes számban is. Az *a* és az *an* csak egyes számban használható."
+      },
+      {
+       "id": "a2.1",
+       "en": "the book — the books",
+       "lv": "a könyv — a könyvek"
+      },
+      {
+       "id": "a2.2",
+       "en": "the house — the houses",
+       "lv": "a ház — a házak"
+      },
+      {
+       "id": "a2.3",
+       "en": "a book — books",
+       "lv": "egy könyv — könyvek"
+      },
+      {
+       "id": "a2.4",
+       "en": "a house — some houses",
+       "lv": "egy ház — néhány ház"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "a",
+   "title": "Gyakran A vagy AN",
+   "intro": "Az *a* és az *an* jelentése „egy, valamilyen”. Akkor használjuk őket, ha egy dolgot vagy embert először említünk, vagy ha nem fontos, pontosan melyikről van szó.",
+   "groups": [
+    {
+     "title": "Szabályok",
+     "items": [
+      {
+       "id": "b1.1",
+       "en": "a book, a dog",
+       "lv": "mássalhangzó előtt: *a*"
+      },
+      {
+       "id": "b1.2",
+       "en": "an apple, an egg",
+       "lv": "magánhangzó előtt: *an*"
+      },
+      {
+       "id": "b1.3",
+       "en": "an hour",
+       "lv": "*an*, mert a h betűt itt nem ejtjük"
+      },
+      {
+       "id": "b1.4",
+       "en": "a university",
+       "lv": "*a*, mert a szó j hanggal kezdődik"
+      },
+      {
+       "id": "b1.5",
+       "en": "She is a teacher.",
+       "lv": "Ő tanárnő. Foglalkozás előtt *a* vagy *an* kell."
+      },
+      {
+       "id": "b1.6",
+       "en": "twice a week",
+       "lv": "hetente kétszer"
+      }
+     ]
+    },
+    {
+     "title": "Példák",
+     "items": [
+      {
+       "id": "b2.1",
+       "en": "a man",
+       "lv": "a férfi"
+      },
+      {
+       "id": "b2.2",
+       "en": "a woman",
+       "lv": "a nő"
+      },
+      {
+       "id": "b2.3",
+       "en": "a child",
+       "lv": "a gyermek"
+      },
+      {
+       "id": "b2.4",
+       "en": "an animal",
+       "lv": "állat"
+      },
+      {
+       "id": "b2.5",
+       "en": "an old house",
+       "lv": "egy régi ház"
+      },
+      {
+       "id": "b2.6",
+       "en": "a computer",
+       "lv": "számítógép"
+      },
+      {
+       "id": "b2.7",
+       "en": "an answer",
+       "lv": "válasz"
+      },
+      {
+       "id": "b2.8",
+       "en": "a journey",
+       "lv": "utazás"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "the",
+   "title": "Gyakran THE",
+   "intro": "A *the* névelőt akkor használjuk, ha mindkét beszélő tudja, miről van szó.",
+   "groups": [
+    {
+     "title": "Szabályok",
+     "items": [
+      {
+       "id": "c1.1",
+       "en": "There is a book here. The book is thick.",
+       "lv": "Itt egy könyv van. A könyv vastag. Először *a*, azután *the*."
+      },
+      {
+       "id": "c1.2",
+       "en": "Close the door!",
+       "lv": "Csukd be az ajtót! Világos, melyik ajtóról van szó."
+      },
+      {
+       "id": "c1.3",
+       "en": "the sun, the moon",
+       "lv": "a nap, a hold — csak egy van belőle"
+      },
+      {
+       "id": "c1.4",
+       "en": "the first day",
+       "lv": "az első nap — sorszámnév előtt"
+      },
+      {
+       "id": "c1.5",
+       "en": "the oldest house",
+       "lv": "a legrégebbi ház — felsőfok előtt"
+      },
+      {
+       "id": "c1.6",
+       "en": "the Thames, the Alps",
+       "lv": "a Temze, az Alpok — folyók és hegységek"
+      },
+      {
+       "id": "c1.7",
+       "en": "the piano",
+       "lv": "a zongora: *She plays the piano.* — Zongorázik."
+      },
+      {
+       "id": "c1.8",
+       "en": "the United Kingdom, the USA",
+       "lv": "az Egyesült Királyság, az USA"
+      }
+     ]
+    },
+    {
+     "title": "Példák",
+     "items": [
+      {
+       "id": "c2.1",
+       "en": "the father",
+       "lv": "az apa"
+      },
+      {
+       "id": "c2.2",
+       "en": "the mother",
+       "lv": "az anya"
+      },
+      {
+       "id": "c2.3",
+       "en": "the city",
+       "lv": "a város"
+      },
+      {
+       "id": "c2.4",
+       "en": "the song",
+       "lv": "a dal"
+      },
+      {
+       "id": "c2.5",
+       "en": "the weather",
+       "lv": "az időjárás"
+      },
+      {
+       "id": "c2.6",
+       "en": "the window",
+       "lv": "az ablak"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "bez",
+   "title": "Névelő nélkül",
+   "intro": "Néha a főnév előtt egyáltalán nincs névelő.",
+   "groups": [
+    {
+     "title": "Szabályok",
+     "items": [
+      {
+       "id": "d1.1",
+       "en": "I like books.",
+       "lv": "Szeretem a könyveket. Többes szám, általában a könyvekről van szó."
+      },
+      {
+       "id": "d1.2",
+       "en": "I like milk.",
+       "lv": "Szeretem a tejet. Az anyagokat nem lehet megszámlálni, ezért nincs *a*."
+      },
+      {
+       "id": "d1.3",
+       "en": "Anna, London, Latvia",
+       "lv": "személyek, városok és a legtöbb ország neve"
+      },
+      {
+       "id": "d1.4",
+       "en": "on Monday, in August",
+       "lv": "hétfőn, augusztusban"
+      },
+      {
+       "id": "d1.5",
+       "en": "at home, by bus",
+       "lv": "otthon, busszal"
+      },
+      {
+       "id": "d1.6",
+       "en": "go to school, go to bed",
+       "lv": "iskolába menni, lefeküdni aludni"
+      },
+      {
+       "id": "d1.7",
+       "en": "my book, Anna's book",
+       "lv": "a könyvem, Anna könyve. A *my*, a *your* és az *'s* végű szó után nincs névelő."
+      }
+     ]
+    },
+    {
+     "title": "Példák",
+     "items": [
+      {
+       "id": "d2.1",
+       "en": "parents",
+       "lv": "szülők (apa és anya)"
+      },
+      {
+       "id": "d2.2",
+       "en": "children",
+       "lv": "a gyermekek"
+      },
+      {
+       "id": "d2.3",
+       "en": "water",
+       "lv": "a víz"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Hogyan ejtjük a névelőket?",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e1.1",
+       "en": "the book",
+       "lv": "a könyv",
+       "ipa": "dhe buk"
+      },
+      {
+       "id": "e1.2",
+       "en": "the apple",
+       "lv": "az alma",
+       "ipa": "dhí äpl"
+      },
+      {
+       "id": "e1.3",
+       "lv": "Magánhangzó előtt a *the* kiejtése (dhí), mássalhangzó előtt (dhe). A dh hangnál a nyelvhegyet a felső fogakhoz érintjük."
+      },
+      {
+       "id": "e1.4",
+       "en": "a book",
+       "lv": "a könyv",
+       "ipa": "e buk"
+      },
+      {
+       "id": "e1.5",
+       "en": "an apple",
+       "lv": "az alma",
+       "ipa": "en äpl"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "iznemumi",
+   "title": "Fontos kivételek / együtt kell megtanulni",
+   "intro": "Ezeket a kifejezéseket a legjobb a névelővel együtt vagy névelő nélkül megtanulni.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "f1.1",
+       "en": "in the morning",
+       "lv": "reggel"
+      },
+      {
+       "id": "f1.2",
+       "en": "in the evening",
+       "lv": "este"
+      },
+      {
+       "id": "f1.3",
+       "en": "at night",
+       "lv": "éjjel"
+      },
+      {
+       "id": "f1.4",
+       "en": "have breakfast",
+       "lv": "reggelizni"
+      },
+      {
+       "id": "f1.5",
+       "en": "have a cold",
+       "lv": "megfázva lenni, náthásnak lenni"
+      },
+      {
+       "id": "f1.6",
+       "en": "go to the cinema",
+       "lv": "moziba menni"
+      },
+      {
+       "id": "f1.7",
+       "en": "go to work",
+       "lv": "munkába menni"
+      },
+      {
+       "id": "f1.8",
+       "en": "listen to the radio",
+       "lv": "rádiót hallgatni"
+      },
+      {
+       "id": "f1.9",
+       "en": "watch television",
+       "lv": "tévét nézni"
+      },
+      {
+       "id": "f1.10",
+       "en": "in hospital",
+       "lv": "kórházban (betegként)"
+      },
+      {
+       "id": "f1.11",
+       "en": "What a day!",
+       "lv": "Micsoda nap!"
+      },
+      {
+       "id": "f1.12",
+       "lv": "A főnevek nemét nem kell megtanulni. Emberekre azt mondjuk: *he* vagy *she*, dolgokra: *it*."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

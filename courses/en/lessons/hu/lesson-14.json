@@ -1,0 +1,651 @@
+{
+ "id": "lesson14",
+ "title": "14. lecke",
+ "subtitle": "have to / must, want to, like",
+ "intro": "Tizennegyedik lecke: have to és must (kell), want to (akarni) és like (tetszeni, ízleni).",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Szöveg / Olvasás",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I have to study because I want to make progress.",
+       "lv": "Nekem tanulnom kell, mert előre akarok jutni."
+      },
+      {
+       "id": "d.2",
+       "en": "You have to study because you want to make progress.",
+       "lv": "Neked tanulnod kell, mert előre akarsz jutni."
+      },
+      {
+       "id": "d.3",
+       "en": "He has to study because he wants to make progress.",
+       "lv": "Neki (férfi) tanulnia kell, mert előre akar jutni."
+      },
+      {
+       "id": "d.4",
+       "en": "She has to study because she wants to make progress.",
+       "lv": "Neki (nő) tanulnia kell, mert előre akar jutni."
+      },
+      {
+       "id": "d.5",
+       "en": "The child has to study because he wants to make progress.",
+       "lv": "A gyermeknek tanulnia kell, mert előre akar jutni."
+      },
+      {
+       "id": "d.6",
+       "en": "We have to study because we want to make progress.",
+       "lv": "Nekünk tanulnunk kell, mert előre akarunk jutni."
+      },
+      {
+       "id": "d.7",
+       "en": "You have to study because you want to make progress.",
+       "lv": "Nektek tanulnotok kell, mert előre akartok jutni."
+      },
+      {
+       "id": "d.8",
+       "en": "They have to study because they want to make progress.",
+       "lv": "Nekik tanulniuk kell, mert előre akarnak jutni."
+      },
+      {
+       "id": "d.9",
+       "en": "I do not want to eat the soup because I do not like it.",
+       "lv": "Nem akarom megenni a levest, mert nem ízlik nekem."
+      },
+      {
+       "id": "d.10",
+       "en": "You do not want to eat the soup because you do not like it.",
+       "lv": "Nem akarod megenni a levest, mert nem ízlik neked."
+      },
+      {
+       "id": "d.11",
+       "en": "He does not want to eat the soup because he does not like it.",
+       "lv": "Ő (férfi) nem akarja megenni a levest, mert nem ízlik neki."
+      },
+      {
+       "id": "d.12",
+       "en": "She does not want to eat the soup because she does not like it.",
+       "lv": "Ő (nő) nem akarja megenni a levest, mert nem ízlik neki."
+      },
+      {
+       "id": "d.13",
+       "en": "The child does not want to eat the soup because he does not like it.",
+       "lv": "A gyermek nem akarja megenni a levest, mert nem ízlik neki."
+      },
+      {
+       "id": "d.14",
+       "en": "We do not want to eat the soup because we do not like it.",
+       "lv": "Nem akarjuk megenni a levest, mert nem ízlik nekünk."
+      },
+      {
+       "id": "d.15",
+       "en": "You do not want to eat the soup because you do not like it.",
+       "lv": "Nem akarjátok megenni a levest, mert nem ízlik nektek."
+      },
+      {
+       "id": "d.16",
+       "en": "They do not want to eat the soup because they do not like it.",
+       "lv": "Nem akarják megenni a levest, mert nem ízlik nekik."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Szavak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "have to",
+       "lv": "kell, muszáj",
+       "ipa": "häf tu"
+      },
+      {
+       "id": "v.2",
+       "en": "I have to",
+       "lv": "nekem kell, meg kell tennem",
+       "ipa": "áj häf tu"
+      },
+      {
+       "id": "v.3",
+       "en": "you have to",
+       "lv": "neked kell, meg kell tenned",
+       "ipa": "jú häf tu"
+      },
+      {
+       "id": "v.4",
+       "en": "he has to",
+       "lv": "neki (férfi) kell, meg kell tennie",
+       "ipa": "hí häsz tu"
+      },
+      {
+       "id": "v.5",
+       "en": "she has to",
+       "lv": "neki (nő) kell, meg kell tennie",
+       "ipa": "sí häsz tu"
+      },
+      {
+       "id": "v.6",
+       "en": "we have to",
+       "lv": "nekünk kell, meg kell tennünk",
+       "ipa": "wí häf tu"
+      },
+      {
+       "id": "v.7",
+       "en": "you have to",
+       "lv": "nektek kell, meg kell tennetek",
+       "ipa": "jú häf tu"
+      },
+      {
+       "id": "v.8",
+       "en": "they have to",
+       "lv": "nekik kell, meg kell tenniük",
+       "ipa": "dhej häf tu"
+      },
+      {
+       "id": "v.9",
+       "en": "study",
+       "lv": "tanulni",
+       "ipa": "SZTÁdi"
+      },
+      {
+       "id": "v.10",
+       "en": "make progress",
+       "lv": "előrejutni, haladni",
+       "ipa": "mejk PROUgresz"
+      },
+      {
+       "id": "v.11",
+       "en": "want to",
+       "lv": "akarni (valamit tenni)",
+       "ipa": "wont tu"
+      },
+      {
+       "id": "v.12",
+       "en": "I want to",
+       "lv": "én akarok",
+       "ipa": "áj wont tu"
+      },
+      {
+       "id": "v.13",
+       "en": "you want to",
+       "lv": "te akarsz",
+       "ipa": "jú wont tu"
+      },
+      {
+       "id": "v.14",
+       "en": "he wants to",
+       "lv": "ő (férfi) akar",
+       "ipa": "hí wontsz tu"
+      },
+      {
+       "id": "v.15",
+       "en": "she wants to",
+       "lv": "ő (nő) akar",
+       "ipa": "sí wontsz tu"
+      },
+      {
+       "id": "v.16",
+       "en": "we want to",
+       "lv": "mi akarunk",
+       "ipa": "wí wont tu"
+      },
+      {
+       "id": "v.17",
+       "en": "you want to",
+       "lv": "ti akartok",
+       "ipa": "jú wont tu"
+      },
+      {
+       "id": "v.18",
+       "en": "they want to",
+       "lv": "ők akarnak",
+       "ipa": "dhej wont tu"
+      },
+      {
+       "id": "v.19",
+       "en": "like",
+       "lv": "tetszeni, ízleni",
+       "ipa": "lájk"
+      },
+      {
+       "id": "v.20",
+       "en": "I like it",
+       "lv": "tetszik nekem, ízlik nekem",
+       "ipa": "áj lájk it"
+      },
+      {
+       "id": "v.21",
+       "en": "I do not like it",
+       "lv": "nem tetszik nekem, nem ízlik nekem",
+       "ipa": "áj dú not lájk it"
+      },
+      {
+       "id": "v.22",
+       "en": "the soup",
+       "lv": "a leves",
+       "ipa": "dhe szúp"
+      },
+      {
+       "id": "v.23",
+       "en": "eat",
+       "lv": "enni",
+       "ipa": "ít"
+      },
+      {
+       "id": "v.24",
+       "en": "me",
+       "lv": "nekem, engem",
+       "ipa": "mí"
+      },
+      {
+       "id": "v.25",
+       "en": "you",
+       "lv": "neked, téged",
+       "ipa": "jú"
+      },
+      {
+       "id": "v.26",
+       "en": "him, her",
+       "lv": "neki, őt (férfi); neki, őt (nő)",
+       "ipa": "him, hő"
+      },
+      {
+       "id": "v.27",
+       "en": "us",
+       "lv": "nekünk, minket",
+       "ipa": "ász"
+      },
+      {
+       "id": "v.28",
+       "en": "you",
+       "lv": "nektek, titeket",
+       "ipa": "jú"
+      },
+      {
+       "id": "v.29",
+       "en": "them",
+       "lv": "nekik, őket",
+       "ipa": "dhem"
+      },
+      {
+       "id": "v.30",
+       "en": "because",
+       "lv": "mert",
+       "ipa": "biKOZ"
+      },
+      {
+       "id": "v.31",
+       "en": "today",
+       "lv": "ma",
+       "ipa": "teDEJ"
+      },
+      {
+       "id": "v.32",
+       "en": "buy",
+       "lv": "venni, vásárolni",
+       "ipa": "báj"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Nyelvtan",
+   "groups": [
+    {
+     "title": "*have to* — kell",
+     "id": "g-haveto",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "A *have to* + az ige alapalakja azt jelenti, hogy „kell”. Magyarul azt mondjuk: „tanulnom kell”, az angolban viszont a személlyel kezdünk: *I have to study*. A *he* és *she* után azt mondjuk: *has to*."
+      },
+      {
+       "id": "g1.1",
+       "en": "I have to study",
+       "lv": "tanulnom kell"
+      },
+      {
+       "id": "g1.2",
+       "en": "you have to study",
+       "lv": "tanulnod kell"
+      },
+      {
+       "id": "g1.3",
+       "en": "he / she has to study",
+       "lv": "tanulnia kell"
+      },
+      {
+       "id": "g1.4",
+       "en": "we have to study",
+       "lv": "tanulnunk kell"
+      },
+      {
+       "id": "g1.5",
+       "en": "you have to study",
+       "lv": "tanulnotok kell"
+      },
+      {
+       "id": "g1.6",
+       "en": "they have to study",
+       "lv": "tanulniuk kell"
+      },
+      {
+       "id": "g1.7",
+       "en": "Do you have to study?",
+       "lv": "Tanulnod kell?"
+      }
+     ]
+    },
+    {
+     "title": "*must* — szintén „kell”",
+     "id": "g-must",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "A *must* (mászt) majdnem ugyanazt jelenti, mint a *have to*, csak szigorúbban hangzik. Minden személyben ugyanaz, és nincs utána *to*."
+      },
+      {
+       "id": "g2.2",
+       "en": "I must study.",
+       "lv": "Tanulnom kell."
+      },
+      {
+       "id": "g2.3",
+       "en": "He must study.",
+       "lv": "Tanulnia kell."
+      },
+      {
+       "id": "g2.4",
+       "lv": "Vigyázz a tagadással: *You do not have to come.* — Nem kell jönnöd. De: *You must not come.* — Nem szabad jönnöd."
+      }
+     ]
+    },
+    {
+     "title": "*want to* — akarni",
+     "id": "g-want",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Ha tenni akarunk valamit, azt mondjuk: *want to* + alapalak. Ha egy dolgot akarunk, nincs *to*: *I want the soup.* — Akarom a levest."
+      },
+      {
+       "id": "g3.1",
+       "en": "I want to eat",
+       "lv": "én enni akarok"
+      },
+      {
+       "id": "g3.2",
+       "en": "you want to eat",
+       "lv": "te enni akarsz"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she wants to eat",
+       "lv": "ő enni akar"
+      },
+      {
+       "id": "g3.4",
+       "en": "we want to eat",
+       "lv": "mi enni akarunk"
+      },
+      {
+       "id": "g3.5",
+       "en": "you want to eat",
+       "lv": "ti enni akartok"
+      },
+      {
+       "id": "g3.6",
+       "en": "they want to eat",
+       "lv": "ők enni akarnak"
+      }
+     ]
+    },
+    {
+     "title": "*like* — tetszeni, ízleni",
+     "id": "g-like",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Magyarul azt mondjuk: „ízlik nekem a leves”. Az angolban az az alany, akinek valami tetszik vagy ízlik (mint a magyar „szeretem a levest” mondatban): *I like the soup*, nem pedig *me*. Ami tetszik, az a *like* után áll."
+      },
+      {
+       "id": "g4.2",
+       "en": "I like the soup.",
+       "lv": "Ízlik nekem a leves."
+      },
+      {
+       "id": "g4.3",
+       "en": "He does not like the soup.",
+       "lv": "Nem ízlik neki a leves."
+      },
+      {
+       "id": "g4.4",
+       "en": "We like the flowers.",
+       "lv": "Tetszenek nekünk a virágok."
+      }
+     ]
+    },
+    {
+     "title": "*me*, *you*, *him* ... az ige után",
+     "id": "g-me",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Az ige előtt ezek állnak: *I, you, he, she, it, we, they*. Az ige után ezek állnak: *me, you, him, her, it, us, them*."
+      },
+      {
+       "id": "g5.2",
+       "en": "I like him. He likes me.",
+       "lv": "Kedvelem őt. Ő kedvel engem."
+      },
+      {
+       "id": "g5.3",
+       "en": "We like her. She likes us.",
+       "lv": "Kedveljük őt. Ő kedvel minket."
+      },
+      {
+       "id": "g5.4",
+       "en": "You like them. They like you.",
+       "lv": "Kedveled őket. Ők kedvelnek téged."
+      }
+     ]
+    },
+    {
+     "title": "Fontos",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "A magyar „tanulnom kell”, „írnod kell”, „jönnie kell” típusú mondatokban az angol a *have to* vagy a *must* kifejezést használja."
+      },
+      {
+       "id": "g6.2",
+       "en": "I have to study.",
+       "lv": "Tanulnom kell."
+      },
+      {
+       "id": "g6.3",
+       "en": "You have to write the letter.",
+       "lv": "Meg kell írnod a levelet."
+      },
+      {
+       "id": "g6.4",
+       "en": "He has to come today.",
+       "lv": "Ma jönnie kell."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Kiejtés",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "A *have to* kifejezésben a t előtti v általában f-nek hangzik: (häf tu). A *has to* kifejezésben az s általában sz-nek hangzik, nem z-nek: (häsz tu)."
+      },
+      {
+       "id": "i.2",
+       "lv": "A *study* (SZTÁdi), az *us* (ász) és a *must* (mászt) szóban az u betűt rövid á-nak ejtjük."
+      },
+      {
+       "id": "i.3",
+       "lv": "A *want* szóban az a betűt rövid o-nak ejtjük: (wont)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Az *eat* szóban az ea betűket hosszú í-nek ejtjük: (ít). A *soup* szóban az ou betűket hosszú ú-nak ejtjük: (szúp)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Fordítsd le",
+   "intro": "Mondd angolul. A kártyán utána megjelenik a válasz.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Ki akar szorgalmasan tanulni?",
+       "en": "Who wants to study hard?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Az összes tanuló szorgalmasan akar tanulni.",
+       "en": "All the pupils want to study hard.",
+       "also": [
+        "All pupils want to study hard."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kinek kell ma jönnie?",
+       "en": "Who has to come today?",
+       "also": [
+        "Who must come today?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Nekem kell ma jönnöm.",
+       "en": "I have to come today.",
+       "also": [
+        "I must come today."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Meg kell írnod a levelet.",
+       "en": "You have to write the letter.",
+       "also": [
+        "You have to write a letter.",
+        "You must write the letter.",
+        "You must write a letter."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Kinek kell szorgalmasan tanulnia?",
+       "en": "Who has to study hard?",
+       "also": [
+        "Who must study hard?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "A tanulóknak szorgalmasan kell tanulniuk.",
+       "en": "The pupils have to study hard.",
+       "also": [
+        "The pupils must study hard."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Nem akarom megenni a levest, mert nem ízlik nekem.",
+       "en": "I do not want to eat the soup because I do not like it.",
+       "also": [
+        "I don't want to eat the soup because I don't like it."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Ki akarja megenni a levest?",
+       "en": "Who wants to eat the soup?",
+       "also": [
+        "Who wants to eat soup?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ella meg akarja enni a levest.",
+       "en": "Ella wants to eat the soup.",
+       "also": [
+        "Ella wants to eat soup."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kinek kell elolvasnia a könyvet?",
+       "en": "Who has to read the book?",
+       "also": [
+        "Who must read the book?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "A fivérnek el kell olvasnia a könyvet.",
+       "en": "The brother has to read the book.",
+       "also": [
+        "The brother must read the book."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Nem akarok énekelni.",
+       "en": "I do not want to sing.",
+       "also": [
+        "I don't want to sing."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Az apának asztalt kell vennie.",
+       "en": "The father has to buy a table.",
+       "also": [
+        "The father must buy a table."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

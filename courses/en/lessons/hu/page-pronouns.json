@@ -1,0 +1,393 @@
+{
+ "id": "pagePronouns",
+ "title": "Névmások",
+ "subtitle": "I, you, he …; me, you, him …; my, your, his …",
+ "intro": "A névmások alakjai: ki? (alany), kit? és kinek? (tárgy és részeshatározó), az elöljárószó utáni alak és a birtoklás.",
+ "sections": [
+  {
+   "key": "kas",
+   "title": "Ki? — alany",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.1",
+       "en": "I",
+       "lv": "én",
+       "ipa": "áj"
+      },
+      {
+       "id": "n.2",
+       "en": "you",
+       "lv": "te",
+       "ipa": "jú"
+      },
+      {
+       "id": "n.3",
+       "en": "he",
+       "lv": "ő (férfi)",
+       "ipa": "hí"
+      },
+      {
+       "id": "n.4",
+       "en": "she",
+       "lv": "ő (nő)",
+       "ipa": "sí"
+      },
+      {
+       "id": "n.5",
+       "en": "it",
+       "lv": "az, ez (dolog, állat)",
+       "ipa": "it"
+      },
+      {
+       "id": "n.6",
+       "en": "we",
+       "lv": "mi",
+       "ipa": "wí"
+      },
+      {
+       "id": "n.7",
+       "en": "you",
+       "lv": "ti; Ön, Önök (udvarias)",
+       "ipa": "jú"
+      },
+      {
+       "id": "n.8",
+       "en": "they",
+       "lv": "ők; azok, ezek",
+       "ipa": "dhej"
+      },
+      {
+       "id": "n.9",
+       "lv": "A *you* jelentése lehet „te”, „ti”, valamint az udvarias „Ön” és „Önök” is. A jelentés a helyzetből derül ki."
+      },
+      {
+       "id": "n.10",
+       "lv": "A *they* szót férfiakra, nőkre és dolgokra is használjuk. Nemek szerinti különbség nincs, mint ahogy a magyar „ők” szónál sincs."
+      },
+      {
+       "id": "n.11",
+       "lv": "Dolgokra azt mondjuk: *it*, nem pedig *he* vagy *she*: *The table is low. It is brown.* — Az asztal alacsony. Barna."
+      },
+      {
+       "id": "n.12",
+       "lv": "Az *I* szót mindig nagybetűvel írjuk, a *you* szót viszont a mondat közepén kisbetűvel, udvarias megszólításban is."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ko",
+   "title": "Kit? Mit? — tárgy",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.1",
+       "en": "me",
+       "lv": "engem",
+       "ipa": "mí"
+      },
+      {
+       "id": "a.2",
+       "en": "you",
+       "lv": "téged",
+       "ipa": "jú"
+      },
+      {
+       "id": "a.3",
+       "en": "him",
+       "lv": "őt (férfit)",
+       "ipa": "him"
+      },
+      {
+       "id": "a.4",
+       "en": "her",
+       "lv": "őt (nőt)",
+       "ipa": "hő"
+      },
+      {
+       "id": "a.5",
+       "en": "it",
+       "lv": "azt, ezt (dolgot, állatot)",
+       "ipa": "it"
+      },
+      {
+       "id": "a.6",
+       "en": "us",
+       "lv": "minket",
+       "ipa": "ász"
+      },
+      {
+       "id": "a.7",
+       "en": "you",
+       "lv": "ti; Ön, Önök (udvarias)",
+       "ipa": "jú"
+      },
+      {
+       "id": "a.8",
+       "en": "them",
+       "lv": "őket; azokat, ezeket",
+       "ipa": "dhem"
+      },
+      {
+       "id": "a.9",
+       "lv": "A *you* és az *it* nem változik: ugyanaz az alak felel a „ki? mi?” és a „kit? mit?” kérdésre."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kam",
+   "title": "Kinek? — részeshatározó",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.0",
+       "lv": "Az angolban a „kit?” és a „kinek?” kérdésre ugyanaz az alak felel. A *me* azt is jelenti, hogy „engem”, és azt is, hogy „nekem”."
+      },
+      {
+       "id": "d.1",
+       "en": "me",
+       "lv": "nekem"
+      },
+      {
+       "id": "d.2",
+       "en": "you",
+       "lv": "neked"
+      },
+      {
+       "id": "d.3",
+       "en": "him",
+       "lv": "neki (férfinak)"
+      },
+      {
+       "id": "d.4",
+       "en": "her",
+       "lv": "neki (nőnek)"
+      },
+      {
+       "id": "d.5",
+       "en": "it",
+       "lv": "annak, neki (dolognak, állatnak)"
+      },
+      {
+       "id": "d.6",
+       "en": "us",
+       "lv": "nekünk"
+      },
+      {
+       "id": "d.7",
+       "en": "you",
+       "lv": "nektek; Önnek, Önöknek (udvarias)"
+      },
+      {
+       "id": "d.8",
+       "en": "them",
+       "lv": "nekik; azoknak"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "priev",
+   "title": "Elöljárószó után",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Elöljárószó (*for*, *with*, *to*, *from* …) után ugyanezeket az alakokat használjuk: *me*, *him*, *her*, *us*, *them*."
+      },
+      {
+       "id": "p.1",
+       "en": "for me",
+       "lv": "nekem"
+      },
+      {
+       "id": "p.2",
+       "en": "for you",
+       "lv": "neked, nektek, Önnek, Önöknek"
+      },
+      {
+       "id": "p.3",
+       "en": "for him, for her",
+       "lv": "neki"
+      },
+      {
+       "id": "p.4",
+       "en": "for us",
+       "lv": "nekünk"
+      },
+      {
+       "id": "p.5",
+       "en": "for them",
+       "lv": "nekik"
+      },
+      {
+       "id": "p.6",
+       "en": "with me, with you",
+       "lv": "velem, veled (17. lecke)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "mans",
+   "title": "Kié? — birtoklás",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "m.0",
+       "lv": "Ezek a szavak a főnév előtt állnak, és nem változnak: *my book* — a könyvem, *my books* — a könyveim. Névelőt ilyenkor nem használunk."
+      },
+      {
+       "id": "m.1",
+       "en": "my",
+       "lv": "az én …-m",
+       "ipa": "máj"
+      },
+      {
+       "id": "m.2",
+       "en": "your",
+       "lv": "a te …; a ti …; az Ön …, az Önök …",
+       "ipa": "jó"
+      },
+      {
+       "id": "m.3",
+       "en": "his",
+       "lv": "az ő … (férfié)",
+       "ipa": "hiz"
+      },
+      {
+       "id": "m.4",
+       "en": "her",
+       "lv": "az ő … (nőé)",
+       "ipa": "hő"
+      },
+      {
+       "id": "m.5",
+       "en": "its",
+       "lv": "annak a … (dologé, állaté)",
+       "ipa": "itsz"
+      },
+      {
+       "id": "m.6",
+       "en": "our",
+       "lv": "a mi …",
+       "ipa": "áuá"
+      },
+      {
+       "id": "m.7",
+       "en": "their",
+       "lv": "az ő … (többeké)",
+       "ipa": "dheá"
+      },
+      {
+       "id": "m.8",
+       "lv": "A *her* szónak három jelentése van: őt, neki és az ő … (nőé). *I see her.* — Látom őt. *I am helping her.* — Segítek neki. *her book* — az ő könyve"
+      },
+      {
+       "id": "m.9",
+       "lv": "Ne keverd össze: *its* — annak a …; *it's* = *it is* — az …."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izvele",
+   "title": "Hogyan válasszuk ki az alakot?",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.1",
+       "en": "I, he, she, we, they",
+       "lv": "ki csinálja? — alany, az ige előtt"
+      },
+      {
+       "id": "k.2",
+       "en": "me, him, her, us, them",
+       "lv": "kit? kinek? — tárgy vagy részeshatározó, az ige vagy az elöljárószó után"
+      },
+      {
+       "id": "k.3",
+       "en": "my, his, her, our, their",
+       "lv": "kié? — birtoklás, a főnév előtt"
+      },
+      {
+       "id": "k.4",
+       "lv": "Az alanyt az angolban nem szabad elhagyni (a felszólítás kivételével: *Come!*): *I am singing.* — Énekelek."
+      },
+      {
+       "id": "k.5",
+       "lv": "A tárgy az ige után áll, nem pedig előtte: *I see you.* — Látlak téged."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "piemeri",
+   "title": "Példák",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e.1",
+       "en": "I see you.",
+       "lv": "Látlak téged."
+      },
+      {
+       "id": "e.2",
+       "en": "I see him.",
+       "lv": "Látom őt (a férfit)."
+      },
+      {
+       "id": "e.3",
+       "en": "I see her.",
+       "lv": "Látom őt (a nőt)."
+      },
+      {
+       "id": "e.4",
+       "en": "I am helping you.",
+       "lv": "Segítek neked."
+      },
+      {
+       "id": "e.5",
+       "en": "I am giving him a book.",
+       "lv": "Adok neki egy könyvet."
+      },
+      {
+       "id": "e.6",
+       "en": "We thank you.",
+       "lv": "Köszönetet mondunk nektek."
+      },
+      {
+       "id": "e.7",
+       "en": "I like soup.",
+       "lv": "Ízlik nekem a leves."
+      },
+      {
+       "id": "e.9",
+       "en": "We like you.",
+       "lv": "Kedvelünk benneteket."
+      },
+      {
+       "id": "e.8",
+       "lv": "Vigyázz a *like* igével: magyarul azt mondjuk: „ízlik nekem”, az angolban viszont az alany *I*, nem pedig *me*."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

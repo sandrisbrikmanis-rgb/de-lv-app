@@ -1,0 +1,620 @@
+{
+ "id": "lesson9",
+ "title": "9. lecke",
+ "subtitle": "Több tárgy, this / that, egyes szám és többes szám",
+ "intro": "Kilencedik lecke: a főnevek többes száma, a this, that, these és those mutató névmás, gyakorlatok és fordítás.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Párbeszédek / mondatok",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "There are several exercise books here.",
+       "lv": "Itt több füzet van."
+      },
+      {
+       "id": "d.2",
+       "en": "There are several pencils over there.",
+       "lv": "Ott több ceruza van."
+      },
+      {
+       "id": "d.3",
+       "en": "I take an exercise book.",
+       "lv": "Elveszek egy füzetet."
+      },
+      {
+       "id": "d.4",
+       "en": "I open the exercise book.",
+       "lv": "Kinyitom a füzetet."
+      },
+      {
+       "id": "d.5",
+       "en": "I also take a pencil.",
+       "lv": "Elveszek egy ceruzát is."
+      },
+      {
+       "id": "d.6",
+       "en": "I sharpen the pencil.",
+       "lv": "Kihegyezem a ceruzát."
+      },
+      {
+       "id": "d.7",
+       "en": "I sit down and write slowly.",
+       "lv": "Leülök, és lassan írok."
+      },
+      {
+       "id": "d.8",
+       "en": "I write fast.",
+       "lv": "Gyorsan írok."
+      },
+      {
+       "id": "d.9",
+       "en": "I am no longer writing.",
+       "lv": "Már nem írok."
+      },
+      {
+       "id": "d.10",
+       "en": "I close the exercise book.",
+       "lv": "Becsukom a füzetet."
+      },
+      {
+       "id": "d.11",
+       "en": "I put down the pencil.",
+       "lv": "Leteszem a ceruzát."
+      },
+      {
+       "id": "d.12",
+       "en": "I am sitting calmly.",
+       "lv": "Nyugodtan ülök."
+      },
+      {
+       "id": "d.13",
+       "en": "This letter is long.",
+       "lv": "Ez a levél hosszú."
+      },
+      {
+       "id": "d.14",
+       "en": "This book is thick.",
+       "lv": "Ez a könyv vastag."
+      },
+      {
+       "id": "d.15",
+       "en": "This bowl is clean.",
+       "lv": "Ez a tál tiszta."
+      },
+      {
+       "id": "d.16",
+       "en": "These letters are long.",
+       "lv": "Ezek a levelek hosszúak."
+      },
+      {
+       "id": "d.17",
+       "en": "That letter is short.",
+       "lv": "Az a levél rövid."
+      },
+      {
+       "id": "d.18",
+       "en": "That book is thin.",
+       "lv": "Az a könyv vékony."
+      },
+      {
+       "id": "d.19",
+       "en": "That bowl is dirty.",
+       "lv": "Az a tál piszkos."
+      },
+      {
+       "id": "d.20",
+       "en": "Those letters are short.",
+       "lv": "Azok a levelek rövidek."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Szavak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "several",
+       "lv": "több (néhány)",
+       "ipa": "SZEVrel"
+      },
+      {
+       "id": "v.2",
+       "en": "also",
+       "lv": "is",
+       "ipa": "ÓLszou"
+      },
+      {
+       "id": "v.3",
+       "en": "slowly",
+       "lv": "lassan",
+       "ipa": "SZLOUli"
+      },
+      {
+       "id": "v.4",
+       "en": "fast",
+       "lv": "gyorsan",
+       "ipa": "fá:szt"
+      },
+      {
+       "id": "v.5",
+       "en": "more",
+       "lv": "több, többet",
+       "ipa": "mó"
+      },
+      {
+       "id": "v.6",
+       "en": "no longer",
+       "lv": "már nem",
+       "ipa": "nou LONGgá"
+      },
+      {
+       "id": "v.7",
+       "en": "close",
+       "lv": "becsukni",
+       "ipa": "klouz"
+      },
+      {
+       "id": "v.8",
+       "en": "I close",
+       "lv": "becsukom",
+       "ipa": "áj klouz"
+      },
+      {
+       "id": "v.9",
+       "en": "calmly",
+       "lv": "nyugodtan",
+       "ipa": "KÁ:Mli"
+      },
+      {
+       "id": "v.10",
+       "en": "this",
+       "lv": "ez, ez a",
+       "ipa": "dhisz"
+      },
+      {
+       "id": "v.11",
+       "en": "that",
+       "lv": "az, az a (távolabb)",
+       "ipa": "dhät"
+      },
+      {
+       "id": "v.11a",
+       "en": "these",
+       "lv": "ezek, ezek a",
+       "ipa": "dhíz"
+      },
+      {
+       "id": "v.11b",
+       "en": "those",
+       "lv": "azok, azok a (távolabb)",
+       "ipa": "dhouz"
+      },
+      {
+       "id": "v.12",
+       "en": "the letter",
+       "lv": "a levél",
+       "ipa": "dhe LEtá"
+      },
+      {
+       "id": "v.13",
+       "en": "the letters",
+       "lv": "a levelek",
+       "ipa": "dhe LEtáz"
+      },
+      {
+       "id": "v.14",
+       "en": "long",
+       "lv": "hosszú",
+       "ipa": "long"
+      },
+      {
+       "id": "v.15",
+       "en": "short",
+       "lv": "rövid",
+       "ipa": "sót"
+      },
+      {
+       "id": "v.16",
+       "en": "clean",
+       "lv": "tiszta",
+       "ipa": "klín"
+      },
+      {
+       "id": "v.17",
+       "en": "dirty",
+       "lv": "piszkos",
+       "ipa": "DŐti"
+      },
+      {
+       "id": "v.18",
+       "lv": "A *calmly* (KÁ:Mli) szóban az l betűt nem ejtjük."
+      },
+      {
+       "id": "v.19",
+       "lv": "A *letter* (LEtá) és a *dirty* (DŐti) szóban a t betűt tisztán ejtjük, az r viszont nem hallható."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Nyelvtan",
+   "groups": [
+    {
+     "title": "Mutató névmások",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "A *this* (ez) közeli dologra mutat, a *that* (az) távolabbira. Nyelvtani nem nincs: a *this* minden főnévhez illik. Többes számban a *this* helyett *these* áll, a *that* helyett pedig *those*."
+      },
+      {
+       "id": "g1.2",
+       "en": "this — these",
+       "lv": "ez, ez a — ezek, ezek a"
+      },
+      {
+       "id": "g1.3",
+       "en": "that — those",
+       "lv": "az, az a — azok, azok a"
+      },
+      {
+       "id": "g1.4",
+       "lv": "Figyelj a magánhangzó hosszúságára: a *this* (dhisz) szóban rövid i van, a *these* (dhíz) szóban hosszú í."
+      }
+     ]
+    },
+    {
+     "title": "Egyes szám",
+     "id": "g-vsk",
+     "items": [
+      {
+       "id": "g2.1",
+       "en": "this pencil",
+       "lv": "ez a ceruza"
+      },
+      {
+       "id": "g2.2",
+       "en": "that rubber",
+       "lv": "az a radír"
+      },
+      {
+       "id": "g2.3",
+       "en": "this exercise book",
+       "lv": "ez a füzet"
+      },
+      {
+       "id": "g2.4",
+       "lv": "Az ige után az alak nem változik: *I take this pencil.* — Elveszem ezt a ceruzát."
+      }
+     ]
+    },
+    {
+     "title": "Többes szám",
+     "id": "g-dsk",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "these pencils",
+       "lv": "ezek a ceruzák"
+      },
+      {
+       "id": "g3.2",
+       "en": "those rubbers",
+       "lv": "azok a radírok"
+      },
+      {
+       "id": "g3.3",
+       "en": "these exercise books",
+       "lv": "ezek a füzetek"
+      },
+      {
+       "id": "g3.4",
+       "lv": "Többes számban mindkét szó változik, és az ige is: *This letter is long.* — *These letters are long.*"
+      }
+     ]
+    },
+    {
+     "title": "Névelő nélkül",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Ha a főnév előtt *this*, *that*, *these*, *those*, *many*, *several*, *some* vagy számnév áll, általában nem használunk névelőt. Az *all* után gyakran *the* következik, ha meghatározott dolgokról van szó."
+      },
+      {
+       "id": "g4.2",
+       "en": "many exercise books, several children, some books",
+       "lv": "sok füzet, több gyermek, néhány könyv"
+      },
+      {
+       "id": "g4.3",
+       "en": "this pupil, that girl, this window, those knives",
+       "lv": "ez a tanuló, az a lány, ez az ablak, azok a kések"
+      },
+      {
+       "id": "g4.4",
+       "en": "all the pencils",
+       "lv": "az összes ceruza"
+      }
+     ]
+    },
+    {
+     "title": "*close* — becsukni",
+     "id": "g-cerrar",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "I close",
+       "lv": "becsukom"
+      },
+      {
+       "id": "g5.2",
+       "en": "you close",
+       "lv": "te becsukod"
+      },
+      {
+       "id": "g5.3",
+       "en": "he / she closes",
+       "lv": "ő becsukja"
+      },
+      {
+       "id": "g5.4",
+       "en": "we close",
+       "lv": "mi becsukjuk"
+      },
+      {
+       "id": "g5.5",
+       "en": "you close",
+       "lv": "ti becsukjátok"
+      },
+      {
+       "id": "g5.6",
+       "en": "they close",
+       "lv": "ők becsukják"
+      },
+      {
+       "id": "g5.7",
+       "lv": "A *closes* alakot két szótagban ejtjük: (KLOUziz)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Gyakorlat",
+   "intro": "Alakítsd át a mondatot: 1) ő, 2) mi, 3) a főnév többes számban.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "I take an exercise book. → He takes an exercise book. → We take an exercise book. → I take some exercise books.",
+       "lv": "én → ő → mi → főnév többes számban"
+      },
+      {
+       "id": "u.2",
+       "en": "I open the exercise book. → He opens the exercise book. → We open the exercise book. → I open the exercise books.",
+       "lv": "én → ő → mi → főnév többes számban"
+      },
+      {
+       "id": "u.3",
+       "en": "I also take a pencil. → He also takes a pencil. → We also take a pencil. → I also take some pencils.",
+       "lv": "én → ő → mi → főnév többes számban"
+      },
+      {
+       "id": "u.4",
+       "en": "I sharpen the pencil. → He sharpens the pencil. → We sharpen the pencil. → I sharpen the pencils.",
+       "lv": "én → ő → mi → főnév többes számban"
+      },
+      {
+       "id": "u.5",
+       "en": "I sit down and write slowly. → He sits down and writes slowly. → We sit down and write slowly.",
+       "lv": "én → ő → mi (ebben a mondatban nincs főnév)"
+      },
+      {
+       "id": "u.6",
+       "en": "I write fast. → He writes fast. → We write fast.",
+       "lv": "én → ő → mi (ebben a mondatban nincs főnév)"
+      },
+      {
+       "id": "u.7",
+       "en": "I close the exercise book. → He closes the exercise book. → We close the exercise book. → I close the exercise books.",
+       "lv": "én → ő → mi → főnév többes számban"
+      },
+      {
+       "id": "u.8",
+       "en": "I put down the pencil. → He puts down the pencil. → We put down the pencil. → I put down the pencils.",
+       "lv": "én → ő → mi → főnév többes számban"
+      },
+      {
+       "id": "u.9",
+       "en": "I am sitting calmly. → He is sitting calmly. → We are sitting calmly.",
+       "lv": "én → ő → mi (ebben a mondatban nincs főnév)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Fordítsd le",
+   "intro": "Mondd angolul. A kártyán utána megjelenik a válasz.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "A lány leül, és levelet ír.",
+       "en": "The girl sits down and writes a letter.",
+       "also": [
+        "The girl is sitting down and writing a letter."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Rövid a levél?",
+       "en": "Is the letter short?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Nem, a levél nem rövid, hanem hosszú.",
+       "en": "No, the letter is not short; it is long.",
+       "also": [
+        "No, the letter isn't short; it's long."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Mit csináltok?",
+       "en": "What are you doing?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Ülünk és olvasunk.",
+       "en": "We are sitting and reading.",
+       "also": [
+        "We're sitting and reading."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Paul, ülj le, és olvass!",
+       "en": "Paul, sit down and read!"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Tanár úr, üljön le, és olvasson!",
+       "en": "Sir, sit down and read!"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Hogyan írnak a gyermekek?",
+       "en": "How do the children write?",
+       "also": [
+        "How are the children writing?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Gyorsan vagy lassan írnak?",
+       "en": "Do they write fast or slowly?",
+       "also": [
+        "Do they write quickly or slowly?",
+        "Are they writing fast or slowly?",
+        "Are they writing quickly or slowly?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Nagyon lassan írnak.",
+       "en": "They write very slowly.",
+       "also": [
+        "They are writing very slowly.",
+        "They're writing very slowly."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Milyen ez a tányér?",
+       "en": "What is this plate like?",
+       "also": [
+        "What's this plate like?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Ez a tányér nem tiszta, hanem piszkos.",
+       "en": "This plate is not clean; it is dirty.",
+       "also": [
+        "This plate isn't clean; it's dirty."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Hosszúak vagy rövidek a levelek?",
+       "en": "Are the letters long or short?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Anna, hegyezd ki ezt a ceruzát!",
+       "en": "Anna, sharpen this pencil!"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Tanár úr, kérem, hegyezze ki ezt a ceruzát!",
+       "en": "Sir, please sharpen this pencil!",
+       "also": [
+        "Sir, sharpen this pencil, please!"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Tedd le azt a ceruzát!",
+       "en": "Put down that pencil!",
+       "also": [
+        "Put that pencil down!"
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Csukd be az ablakot!",
+       "en": "Close the window!",
+       "also": [
+        "Shut the window!"
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Mit csinál végül a lány?",
+       "en": "What does the girl finally do?",
+       "also": [
+        "What is the girl finally doing?",
+        "What's the girl finally doing?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Becsukja az ablakot, és kimegy.",
+       "en": "She closes the window and goes out.",
+       "also": [
+        "She closes the window and goes outside.",
+        "She shuts the window and goes out.",
+        "She is closing the window and going out.",
+        "She's closing the window and going out."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

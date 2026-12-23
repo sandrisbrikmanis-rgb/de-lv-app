@@ -1,0 +1,824 @@
+{
+ "id": "pageConsonants",
+ "title": "Mássalhangzók és betűkapcsolatok",
+ "subtitle": "th, w, r, h, c, g, j, ch, sh, ph, gh, ng, s, t, x, qu",
+ "intro": "Néhány angol mássalhangzó és betűkapcsolat másképp hangzik, mint ahogy magyarul olvasnánk, néhány betűt pedig egyáltalán nem ejtünk. Itt vannak a kezdőknek legfontosabb példák.",
+ "sections": [
+  {
+   "key": "th",
+   "title": "th",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "th.0",
+       "lv": "A nyelvhegyet a felső fogakhoz érintjük, és kifújjuk a levegőt. A zöngétlen hangot így írjuk: th, a zöngéset így: dh. Ne ejts sz-t, z-t, t-t vagy d-t!"
+      },
+      {
+       "id": "th.1",
+       "en": "thin",
+       "lv": "vékony",
+       "ipa": "thin"
+      },
+      {
+       "id": "th.2",
+       "en": "three",
+       "lv": "három",
+       "ipa": "thrí"
+      },
+      {
+       "id": "th.3",
+       "en": "mouth",
+       "lv": "száj",
+       "ipa": "máuth"
+      },
+      {
+       "id": "th.4",
+       "en": "this",
+       "lv": "ez, ez a",
+       "ipa": "dhisz"
+      },
+      {
+       "id": "th.5",
+       "en": "they",
+       "lv": "ők",
+       "ipa": "dhej"
+      },
+      {
+       "id": "th.6",
+       "en": "mother",
+       "lv": "az anya",
+       "ipa": "MÁdhá"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "w",
+   "title": "w és v",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "w.0",
+       "lv": "A w nagyon rövid u, kerekített ajkakkal. A v úgy hangzik, mint a magyar v. Ez megváltoztatja a jelentést."
+      },
+      {
+       "id": "w.1",
+       "en": "we",
+       "lv": "mi",
+       "ipa": "wí"
+      },
+      {
+       "id": "w.2",
+       "en": "window",
+       "lv": "az ablak",
+       "ipa": "WINdou"
+      },
+      {
+       "id": "w.3",
+       "en": "what?",
+       "lv": "mi? mit?",
+       "ipa": "wot"
+      },
+      {
+       "id": "w.4",
+       "en": "very",
+       "lv": "nagyon",
+       "ipa": "VEri"
+      },
+      {
+       "id": "w.5",
+       "en": "wine — vine",
+       "lv": "bor — szőlőtő",
+       "ipa": "wájn — vájn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "r",
+   "title": "r",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "r.0",
+       "lv": "A nyelvhegy közelít a fogínyhez, de nem ér hozzá, és nem pereg, mint a magyar r-nél. Nagy-Britanniában az r betűt csak magánhangzó előtt ejtik."
+      },
+      {
+       "id": "r.1",
+       "en": "red",
+       "lv": "piros",
+       "ipa": "red"
+      },
+      {
+       "id": "r.2",
+       "en": "room",
+       "lv": "a szoba",
+       "ipa": "rúm"
+      },
+      {
+       "id": "r.3",
+       "en": "car",
+       "lv": "az autó",
+       "ipa": "ká:"
+      },
+      {
+       "id": "r.4",
+       "en": "door",
+       "lv": "az ajtó",
+       "ipa": "dó"
+      },
+      {
+       "id": "r.5",
+       "en": "work",
+       "lv": "dolgozni",
+       "ipa": "wők"
+      },
+      {
+       "id": "r.6",
+       "en": "sister",
+       "lv": "a lánytestvér",
+       "ipa": "SZISZtá"
+      },
+      {
+       "id": "r.7",
+       "en": "far — far away",
+       "lv": "messze — messze el",
+       "ipa": "fá: — fá:r eWEJ"
+      },
+      {
+       "id": "r.8",
+       "lv": "Ha a következő szó magánhangzóval kezdődik, az r újra hallható: *far away*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "h",
+   "title": "h",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "h.0",
+       "lv": "A h könnyű kilégzés, mint a magyar „ház” szóban. Néhány szóban nem ejtjük."
+      },
+      {
+       "id": "h.1",
+       "en": "house",
+       "lv": "a ház",
+       "ipa": "háusz"
+      },
+      {
+       "id": "h.2",
+       "en": "help",
+       "lv": "segíteni",
+       "ipa": "help"
+      },
+      {
+       "id": "h.3",
+       "en": "herb",
+       "lv": "fűszernövény",
+       "ipa": "hőb"
+      },
+      {
+       "id": "h.4",
+       "en": "hour",
+       "lv": "óra (időtartam)",
+       "ipa": "áuá"
+      },
+      {
+       "id": "h.5",
+       "en": "honest",
+       "lv": "becsületes",
+       "ipa": "Oniszt"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "c",
+   "title": "c",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "c.0",
+       "lv": "Az e, i és y előtt a c betű általában sz-nek hangzik, máshol általában k-nak (a ch-ról külön olvashatsz). Úgy, mint a magyar c, soha nem hangzik."
+      },
+      {
+       "id": "c.1",
+       "en": "city",
+       "lv": "a város",
+       "ipa": "SZIti"
+      },
+      {
+       "id": "c.2",
+       "en": "pencil",
+       "lv": "a ceruza",
+       "ipa": "PENszl"
+      },
+      {
+       "id": "c.3",
+       "en": "cat",
+       "lv": "macska",
+       "ipa": "kät"
+      },
+      {
+       "id": "c.4",
+       "en": "cup",
+       "lv": "csésze",
+       "ipa": "káp"
+      },
+      {
+       "id": "c.5",
+       "en": "clean",
+       "lv": "tiszta",
+       "ipa": "klín"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "g",
+   "title": "g, j, dge és y",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "g.0",
+       "lv": "A g általában úgy hangzik, mint a magyar g. Az e, i és y előtt gyakran dzs-nek hangzik. A j és a dge mindig dzs-nek hangzik, a szó eleji y pedig úgy, mint a magyar j."
+      },
+      {
+       "id": "g.1",
+       "en": "garden",
+       "lv": "a kert",
+       "ipa": "GÁ:den"
+      },
+      {
+       "id": "g.2",
+       "en": "page",
+       "lv": "oldal",
+       "ipa": "pejdzs"
+      },
+      {
+       "id": "g.3",
+       "en": "orange",
+       "lv": "narancs",
+       "ipa": "Orindzs"
+      },
+      {
+       "id": "g.4",
+       "en": "job",
+       "lv": "munka, állás",
+       "ipa": "dzsob"
+      },
+      {
+       "id": "g.5",
+       "en": "bridge",
+       "lv": "a híd",
+       "ipa": "bridzs"
+      },
+      {
+       "id": "g.6",
+       "en": "yes",
+       "lv": "igen",
+       "ipa": "jesz"
+      },
+      {
+       "id": "g.7",
+       "en": "young",
+       "lv": "fiatal",
+       "ipa": "jáng"
+      },
+      {
+       "id": "g.8",
+       "lv": "Kivételek, amelyekben az e és i előtti g g-nek hangzik: *get* (get), *give* (giv), *girl* (gől)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ch",
+   "title": "ch, tch és sh",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "ch.0",
+       "lv": "A ch és a tch általában cs-nek hangzik, az sh pedig úgy, mint a magyar s. Néhány szóban a ch k-nak vagy s-nek hangzik."
+      },
+      {
+       "id": "ch.1",
+       "en": "child",
+       "lv": "a gyermek",
+       "ipa": "csájld"
+      },
+      {
+       "id": "ch.2",
+       "en": "lunch",
+       "lv": "ebéd",
+       "ipa": "láncs"
+      },
+      {
+       "id": "ch.3",
+       "en": "watch",
+       "lv": "nézni; karóra",
+       "ipa": "wocs"
+      },
+      {
+       "id": "ch.4",
+       "en": "shoe",
+       "lv": "cipő",
+       "ipa": "sú"
+      },
+      {
+       "id": "ch.5",
+       "en": "fish",
+       "lv": "hal",
+       "ipa": "fis"
+      },
+      {
+       "id": "ch.6",
+       "en": "school",
+       "lv": "iskola",
+       "ipa": "szkúl"
+      },
+      {
+       "id": "ch.7",
+       "en": "machine",
+       "lv": "gép, készülék",
+       "ipa": "meSÍN"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ph",
+   "title": "ph és gh",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "ph.0",
+       "lv": "A ph f-nek hangzik. A gh betűket általában nem ejtjük, néhány szó végén viszont f-nek hangzanak."
+      },
+      {
+       "id": "ph.1",
+       "en": "phone",
+       "lv": "telefon",
+       "ipa": "foun"
+      },
+      {
+       "id": "ph.2",
+       "en": "photo",
+       "lv": "fénykép",
+       "ipa": "FOUtou"
+      },
+      {
+       "id": "ph.3",
+       "en": "night",
+       "lv": "éjszaka",
+       "ipa": "nájt"
+      },
+      {
+       "id": "ph.4",
+       "en": "daughter",
+       "lv": "lánya valakinek",
+       "ipa": "DÓtá"
+      },
+      {
+       "id": "ph.5",
+       "en": "enough",
+       "lv": "elég",
+       "ipa": "iNÁF"
+      },
+      {
+       "id": "ph.6",
+       "en": "laugh",
+       "lv": "nevetni",
+       "ipa": "lá:f"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "klusie",
+   "title": "Betűk, amelyeket nem ejtünk",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.1",
+       "en": "knife",
+       "lv": "kés — a k az n előtt",
+       "ipa": "nájf"
+      },
+      {
+       "id": "k.2",
+       "en": "know",
+       "lv": "tudni — a k az n előtt",
+       "ipa": "nou"
+      },
+      {
+       "id": "k.3",
+       "en": "write",
+       "lv": "írni — a w az r előtt",
+       "ipa": "rájt"
+      },
+      {
+       "id": "k.4",
+       "en": "who?",
+       "lv": "ki? — a w",
+       "ipa": "hú"
+      },
+      {
+       "id": "k.5",
+       "en": "climb",
+       "lv": "mászni — a b az m után",
+       "ipa": "klájm"
+      },
+      {
+       "id": "k.6",
+       "en": "listen",
+       "lv": "hallgatni — a t",
+       "ipa": "LIszen"
+      },
+      {
+       "id": "k.7",
+       "en": "talk",
+       "lv": "beszélni, beszélgetni — az l",
+       "ipa": "tók"
+      },
+      {
+       "id": "k.8",
+       "en": "answer",
+       "lv": "válaszolni; válasz — a w",
+       "ipa": "Á:Nszá"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ng",
+   "title": "ng",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "ng.0",
+       "lv": "A szó végi ng egyetlen orrhang, a g nem hallható külön. Néhány szó belsejében a g-t mégis ejtjük."
+      },
+      {
+       "id": "ng.1",
+       "en": "sing",
+       "lv": "énekelni",
+       "ipa": "szing"
+      },
+      {
+       "id": "ng.2",
+       "en": "long",
+       "lv": "hosszú",
+       "ipa": "long"
+      },
+      {
+       "id": "ng.3",
+       "en": "singing",
+       "lv": "énekelve; éneklés",
+       "ipa": "SZINGing"
+      },
+      {
+       "id": "ng.4",
+       "en": "finger",
+       "lv": "az ujj",
+       "ipa": "FINGgá"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "s",
+   "title": "az s és az -s végződés",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s1.0",
+       "lv": "A szó elején az s általában úgy hangzik, mint a magyar sz. Magánhangzók között és a szó végén gyakran z-nek hangzik, néhány szóban pedig úgy, mint a magyar s vagy zs."
+      },
+      {
+       "id": "s1.1",
+       "en": "sister",
+       "lv": "a lánytestvér",
+       "ipa": "SZISZtá"
+      },
+      {
+       "id": "s1.2",
+       "en": "rose",
+       "lv": "rózsa",
+       "ipa": "rouz"
+      },
+      {
+       "id": "s1.3",
+       "en": "sugar",
+       "lv": "cukor",
+       "ipa": "SUgá"
+      },
+      {
+       "id": "s1.4",
+       "en": "television",
+       "lv": "televízió",
+       "ipa": "TElivizsn"
+      }
+     ]
+    },
+    {
+     "title": "Az -s végződés",
+     "items": [
+      {
+       "id": "s2.0",
+       "lv": "Az -s végződés p, t, k, f és th után sz-nek hangzik, máshol z-nek. Az sz, z, s, cs, zs, dzs hang után külön szótagként ejtjük: (iz)."
+      },
+      {
+       "id": "s2.1",
+       "en": "books",
+       "lv": "könyvek",
+       "ipa": "buksz"
+      },
+      {
+       "id": "s2.2",
+       "en": "she works",
+       "lv": "ő (nő) dolgozik",
+       "ipa": "sí wőksz"
+      },
+      {
+       "id": "s2.3",
+       "en": "beds",
+       "lv": "ágyak",
+       "ipa": "bedz"
+      },
+      {
+       "id": "s2.4",
+       "en": "he plays",
+       "lv": "ő (férfi) játszik",
+       "ipa": "hí plejz"
+      },
+      {
+       "id": "s2.5",
+       "en": "houses",
+       "lv": "házak",
+       "ipa": "HÁUziz"
+      },
+      {
+       "id": "s2.6",
+       "en": "she watches",
+       "lv": "ő (nő) néz",
+       "ipa": "sí WOcsiz"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "t",
+   "title": "p, t, k",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.0",
+       "lv": "A hangsúlyos szótag elején a p, t és k hangot enyhe kilégzéssel ejtjük. Az s után nincs kilégzés: *speak*."
+      },
+      {
+       "id": "t.1",
+       "en": "pen",
+       "lv": "a toll",
+       "ipa": "pen"
+      },
+      {
+       "id": "t.2",
+       "en": "tea",
+       "lv": "tea",
+       "ipa": "tí"
+      },
+      {
+       "id": "t.3",
+       "en": "key",
+       "lv": "a kulcs",
+       "ipa": "kí"
+      },
+      {
+       "id": "t.4",
+       "en": "speak",
+       "lv": "beszélni",
+       "ipa": "szpík"
+      }
+     ]
+    },
+    {
+     "title": "a t a szó belsejében",
+     "items": [
+      {
+       "id": "t2.0",
+       "lv": "Nagy-Britanniában a magánhangzók közötti t betűt általában tisztán ejtik. Az USA-ban hangsúlytalan szótag előtt gyorsan és lágyan hangzik, majdnem úgy, mint a d."
+      },
+      {
+       "id": "t2.1",
+       "en": "water",
+       "lv": "a víz",
+       "ipa": "WÓtá"
+      },
+      {
+       "id": "t2.2",
+       "en": "letter",
+       "lv": "a levél",
+       "ipa": "LEtá"
+      },
+      {
+       "id": "t2.3",
+       "en": "better",
+       "lv": "jobb; jobban",
+       "ipa": "BEtá"
+      },
+      {
+       "id": "t2.4",
+       "en": "little",
+       "lv": "kicsi",
+       "ipa": "LItl"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ju",
+   "title": "new, student, Tuesday",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "j.0",
+       "lv": "Ha a hosszú ú hangot u, ue vagy ew jelöli, Nagy-Britanniában n, t és d után általában j is hallható. Az USA-ban ezt a j hangot nem ejtik. A *do*, *two* és *too* szóban sehol sincs j."
+      },
+      {
+       "id": "j.1",
+       "en": "new",
+       "lv": "fiatal",
+       "ipa": "njú"
+      },
+      {
+       "id": "j.2",
+       "en": "student",
+       "lv": "egyetemista, diák",
+       "ipa": "SZTJÚdnt"
+      },
+      {
+       "id": "j.3",
+       "en": "Tuesday",
+       "lv": "kedd",
+       "ipa": "TJÚZdej"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "beigas",
+   "title": "Mássalhangzók a szó végén",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "b.0",
+       "lv": "A szó végén a b, d, g és v nem válik p, t, k és f hanggá, mert ez megváltoztatja a jelentést. A magánhangzót b, d, g és v előtt hosszabban ejtjük."
+      },
+      {
+       "id": "b.1",
+       "en": "bed — bet",
+       "lv": "ágy — fogadni (fogadást kötni)",
+       "ipa": "bed — bet"
+      },
+      {
+       "id": "b.2",
+       "en": "bag — back",
+       "lv": "táska — hát",
+       "ipa": "bäg — bäk"
+      },
+      {
+       "id": "b.3",
+       "en": "leave — leaf",
+       "lv": "elmenni, elutazni — falevél",
+       "ipa": "lív — líf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "x",
+   "title": "x és qu",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "x.0",
+       "lv": "Az x általában ksz-nek hangzik, de hangsúlyos magánhangzó előtt gyakran gz-nek. A qu kw-nek hangzik."
+      },
+      {
+       "id": "x.1",
+       "en": "taxi",
+       "lv": "taxi",
+       "ipa": "TÄKszi"
+      },
+      {
+       "id": "x.2",
+       "en": "box",
+       "lv": "doboz",
+       "ipa": "boksz"
+      },
+      {
+       "id": "x.3",
+       "en": "exam",
+       "lv": "vizsga",
+       "ipa": "igZÄM"
+      },
+      {
+       "id": "x.4",
+       "en": "quick",
+       "lv": "gyors",
+       "ipa": "kwik"
+      },
+      {
+       "id": "x.5",
+       "en": "question",
+       "lv": "kérdés",
+       "ipa": "KWESZcsn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kopsavilkums",
+   "title": "Összefoglalás",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s.1",
+       "lv": "*th* → th vagy dh, a nyelvhegy a felső fogaknál"
+      },
+      {
+       "id": "s.2",
+       "lv": "*w* → rövid u kerekített ajkakkal"
+      },
+      {
+       "id": "s.3",
+       "lv": "*r* → Nagy-Britanniában csak magánhangzó előtt, az USA-ban mindig"
+      },
+      {
+       "id": "s.4",
+       "lv": "*ce*, *ci*, *cy* → sz"
+      },
+      {
+       "id": "s.5",
+       "lv": "*j*, *dge* → dzs"
+      },
+      {
+       "id": "s.6",
+       "lv": "*ch*, *tch* → cs; *sh* → s"
+      },
+      {
+       "id": "s.7",
+       "lv": "*ph* → f; a *gh* általában néma"
+      },
+      {
+       "id": "s.8",
+       "lv": "*kn* → n; *wr* → r"
+      },
+      {
+       "id": "s.9",
+       "lv": "*qu* → kw; *x* → ksz vagy gz"
+      },
+      {
+       "id": "s.10",
+       "lv": "az *-s* végződés → sz, z vagy iz"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

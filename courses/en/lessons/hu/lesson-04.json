@@ -1,0 +1,633 @@
+{
+ "id": "lesson4",
+ "title": "4. lecke",
+ "subtitle": "A tárgy, a take, a go out és a melléknevek",
+ "intro": "Negyedik lecke: a tárgy, a take és a go out ige, valamint a melléknevek.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Párbeszédek / mondatok",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Paul comes and takes a pen.",
+       "lv": "Paul jön, és elvesz egy tollat."
+      },
+      {
+       "id": "d.2",
+       "en": "He shows the pen.",
+       "lv": "Megmutatja a tollat."
+      },
+      {
+       "id": "d.3",
+       "en": "He asks: “What is the pen like?”",
+       "lv": "Azt kérdezi: „Milyen a toll?”"
+      },
+      {
+       "id": "d.4",
+       "en": "Helen answers: “The pen is black.”",
+       "lv": "Helen azt válaszolja: „A toll fekete.”"
+      },
+      {
+       "id": "d.5",
+       "en": "Is the pen white? No, the pen is not white; it is black.",
+       "lv": "Fehér a toll? Nem, a toll nem fehér, hanem fekete."
+      },
+      {
+       "id": "d.6",
+       "en": "Mary comes and takes a pencil.",
+       "lv": "Mary jön, és elvesz egy ceruzát."
+      },
+      {
+       "id": "d.7",
+       "en": "She asks: “What is the pencil like?”",
+       "lv": "Azt kérdezi: „Milyen a ceruza?”"
+      },
+      {
+       "id": "d.8",
+       "en": "Helen answers: “The pencil is sharp.”",
+       "lv": "Helen azt válaszolja: „A ceruza hegyes.”"
+      },
+      {
+       "id": "d.9",
+       "en": "Is the pencil blunt? No, the pencil is not blunt; it is sharp.",
+       "lv": "Tompa a ceruza? Nem, a ceruza nem tompa, hanem hegyes."
+      },
+      {
+       "id": "d.10",
+       "en": "What is the girl putting down? She is putting down the pencil.",
+       "lv": "Mit tesz le a lány? A ceruzát teszi le."
+      },
+      {
+       "id": "d.11",
+       "en": "What are you taking? I am taking a knife.",
+       "lv": "Mit veszel el? Egy kést veszek el."
+      },
+      {
+       "id": "d.12",
+       "en": "What is the knife like? The knife is sharp.",
+       "lv": "Milyen a kés? A kés éles."
+      },
+      {
+       "id": "d.13",
+       "en": "Is the knife blunt? No, it is not blunt; it is sharp.",
+       "lv": "Életlen a kés? Nem, nem életlen, hanem éles."
+      },
+      {
+       "id": "d.14",
+       "en": "What are you putting down? I am putting down the knife, the pencil and the pen.",
+       "lv": "Mit teszel le? Leteszem a kést, a ceruzát és a tollat."
+      },
+      {
+       "id": "d.15",
+       "en": "Then I go out and work.",
+       "lv": "Azután kimegyek és dolgozom."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Szavak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "take",
+       "lv": "venni",
+       "ipa": "tejk"
+      },
+      {
+       "id": "v.2",
+       "en": "he takes",
+       "lv": "ő vesz",
+       "ipa": "hí tejksz"
+      },
+      {
+       "id": "v.3",
+       "en": "the pen",
+       "lv": "a toll",
+       "ipa": "dhe pen"
+      },
+      {
+       "id": "v.4",
+       "en": "a pen",
+       "lv": "egy toll, egy tollat",
+       "ipa": "e pen"
+      },
+      {
+       "id": "v.5",
+       "en": "show",
+       "lv": "mutatni",
+       "ipa": "sou"
+      },
+      {
+       "id": "v.6",
+       "en": "shows",
+       "lv": "mutat, megmutat",
+       "ipa": "souz"
+      },
+      {
+       "id": "v.7",
+       "en": "black",
+       "lv": "fekete",
+       "ipa": "bläk"
+      },
+      {
+       "id": "v.8",
+       "en": "white",
+       "lv": "fehér",
+       "ipa": "wájt"
+      },
+      {
+       "id": "v.9",
+       "en": "the pencil",
+       "lv": "a ceruza",
+       "ipa": "dhe PENszl"
+      },
+      {
+       "id": "v.10",
+       "en": "a pencil",
+       "lv": "egy ceruza, egy ceruzát",
+       "ipa": "e PENszl"
+      },
+      {
+       "id": "v.11",
+       "en": "blunt",
+       "lv": "tompa, életlen (ceruzáról és késről)",
+       "ipa": "blánt"
+      },
+      {
+       "id": "v.13",
+       "en": "put down",
+       "lv": "letenni",
+       "ipa": "put dáun"
+      },
+      {
+       "id": "v.14",
+       "en": "puts down",
+       "lv": "letesz",
+       "ipa": "putsz dáun"
+      },
+      {
+       "id": "v.15",
+       "en": "the girl",
+       "lv": "a lány",
+       "ipa": "dhe gől"
+      },
+      {
+       "id": "v.16",
+       "en": "the knife",
+       "lv": "a kés",
+       "ipa": "dhe nájf"
+      },
+      {
+       "id": "v.17",
+       "en": "a knife",
+       "lv": "egy kés, egy kést",
+       "ipa": "e nájf"
+      },
+      {
+       "id": "v.18",
+       "en": "sharp",
+       "lv": "éles, hegyes",
+       "ipa": "sá:p"
+      },
+      {
+       "id": "v.20",
+       "en": "then",
+       "lv": "azután, aztán",
+       "ipa": "dhen"
+      },
+      {
+       "id": "v.21",
+       "en": "outside",
+       "lv": "kint, ki",
+       "ipa": "áutSZÁJD"
+      },
+      {
+       "id": "v.22",
+       "en": "go out",
+       "lv": "kimenni",
+       "ipa": "gou áut"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Kiejtés",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "A k betűt a szó elején n előtt nem ejtjük: *knife* (nájf)."
+      },
+      {
+       "id": "i.2",
+       "lv": "A szó végi e betűt általában nem ejtjük, de az előtte álló magánhangzó gyakran úgy hangzik, mint az angol ábécében: *take* (tejk), *white* (wájt), *knife* (nájf)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Az sh betűket úgy ejtjük, mint a magyar s-et: *show* (sou), *sharp* (sá:p)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Az ow betűk kétféleképpen hangozhatnak: *show* (sou), de *down* (dáun)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Nyelvtan",
+   "groups": [
+    {
+     "title": "1. A tárgy",
+     "id": "g-tp",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "A magyarban a tárgy -t ragot kap: toll → tollat. Az angolban sem a főnév, sem a névelő nem változik. A tárgyat a helyéről ismerjük fel: az ige után áll."
+      },
+      {
+       "id": "g1.2",
+       "en": "The pen is black.",
+       "lv": "A toll fekete."
+      },
+      {
+       "id": "g1.3",
+       "en": "Paul takes the pen.",
+       "lv": "Paul elveszi a tollat."
+      },
+      {
+       "id": "g1.4",
+       "en": "The girl puts down the knife.",
+       "lv": "A lány leteszi a kést."
+      }
+     ]
+    },
+    {
+     "title": "2. *take* — venni",
+     "id": "g-take",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "A *he* és *she* után -s végződést teszünk hozzá. Az -ing előtt a szó végi e kiesik: *take* → *taking*."
+      },
+      {
+       "id": "g2.1",
+       "en": "I take",
+       "lv": "én veszek"
+      },
+      {
+       "id": "g2.2",
+       "en": "you take",
+       "lv": "te veszel"
+      },
+      {
+       "id": "g2.3",
+       "en": "he / she takes",
+       "lv": "ő vesz"
+      },
+      {
+       "id": "g2.4",
+       "en": "we take",
+       "lv": "mi veszünk"
+      },
+      {
+       "id": "g2.5",
+       "en": "you take",
+       "lv": "ti vesztek"
+      },
+      {
+       "id": "g2.6",
+       "en": "they take",
+       "lv": "ők vesznek"
+      },
+      {
+       "id": "g2.7",
+       "lv": "Ha egymás után következő cselekvéseket mesélünk el, ezeket az alakokat használjuk: *Paul comes and takes a pen.* Ha azt kérdezzük, mi történik éppen most, az -ing végű alakot: *What are you taking?*"
+      }
+     ]
+    },
+    {
+     "title": "3. Névmások",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "he",
+       "lv": "ő (férfi vagy fiú)"
+      },
+      {
+       "id": "g3.2",
+       "en": "she",
+       "lv": "ő (nő vagy lány)"
+      },
+      {
+       "id": "g3.3",
+       "en": "it",
+       "lv": "az, ez (dolog)"
+      },
+      {
+       "id": "g3.4",
+       "en": "they",
+       "lv": "ők; azok, ezek (emberek és dolgok)"
+      },
+      {
+       "id": "g3.5",
+       "lv": "Egy dologra azt mondjuk: *it*, többre: *they*, és ezt a szót nem szabad elhagyni: *What is the book like? It is small.* — Milyen a könyv? Kicsi."
+      }
+     ]
+    },
+    {
+     "title": "4. *go out* — kimenni",
+     "id": "g-goout",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Ez az ige két szóból áll. Csak az első változik: *goes out*."
+      },
+      {
+       "id": "g4.1",
+       "en": "I go out",
+       "lv": "én kimegyek"
+      },
+      {
+       "id": "g4.2",
+       "en": "you go out",
+       "lv": "te kimész"
+      },
+      {
+       "id": "g4.3",
+       "en": "he / she goes out",
+       "lv": "ő kimegy"
+      },
+      {
+       "id": "g4.4",
+       "en": "we go out",
+       "lv": "mi kimegyünk"
+      },
+      {
+       "id": "g4.5",
+       "en": "you go out",
+       "lv": "ti kimentek"
+      },
+      {
+       "id": "g4.6",
+       "en": "they go out",
+       "lv": "ők kimennek"
+      },
+      {
+       "id": "g4.7",
+       "lv": "Ugyanígy működik a *put down* — letenni. Mondhatjuk azt, hogy *put down the pencil*, és azt is, hogy *put the pencil down*. Az -ing előtt két t-t írunk: *putting*."
+      }
+     ]
+    },
+    {
+     "title": "5. Melléknevek",
+     "id": "g-ipv",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Az angolban a melléknév nem változik: többes számban sem kap végződést (magyarul: a kések kicsik)."
+      },
+      {
+       "id": "g5.2",
+       "en": "the pen is small",
+       "lv": "a toll kicsi"
+      },
+      {
+       "id": "g5.3",
+       "en": "the girl is small",
+       "lv": "a lány kicsi"
+      },
+      {
+       "id": "g5.4",
+       "en": "the knife is small",
+       "lv": "a kés kicsi"
+      },
+      {
+       "id": "g5.5",
+       "en": "the knives are small",
+       "lv": "a kések kicsik"
+      },
+      {
+       "id": "g5.6",
+       "lv": "A melléknév a főnév előtt sem változik: *a small book, small books* — egy kis könyv, kis könyvek."
+      }
+     ]
+    },
+    {
+     "title": "6. Tagadás a *not* szóval",
+     "id": "g-no",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Melléknév esetén is közvetlenül az *is* vagy *are* után áll a *not*."
+      },
+      {
+       "id": "g6.2",
+       "en": "The pen is not white.",
+       "lv": "A toll nem fehér."
+      },
+      {
+       "id": "g6.3",
+       "en": "The knife is not sharp.",
+       "lv": "A kés nem éles."
+      }
+     ]
+    },
+    {
+     "title": "7. *What is … like?*",
+     "id": "g-like",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "A „milyen?” kérdés angolul: *What is … like?* A *like* szó a végén áll: *What is the knife like?* — Milyen a kés? A válaszban nincs *like*: *The knife is sharp.*"
+      }
+     ]
+    },
+    {
+     "title": "8. Kicsi — *small* és *little*",
+     "id": "g-little",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Kicsinyítő képzőt, mint a magyar „asztalka” szóban, az angol ritkán használ. Általában a *little* — kicsi — szót tesszük a főnév elé: *a little table* — asztalka, *a little girl* — kislány."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Fordítsd le",
+   "intro": "Mondd angolul. A kártyán utána megjelenik a válasz.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "A lány elvesz egy tollat.",
+       "en": "The girl is taking a pen.",
+       "also": [
+        "The girl takes a pen.",
+        "The girl is taking the pen.",
+        "The girl takes the pen."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "A toll nem fehér, hanem fekete.",
+       "en": "The pen is not white; it is black.",
+       "also": [
+        "The pen isn't white; it's black."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Paul elvesz egy ceruzát.",
+       "en": "Paul is taking a pencil.",
+       "also": [
+        "Paul takes a pencil.",
+        "Paul is taking the pencil.",
+        "Paul takes the pencil."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Milyen a ceruza?",
+       "en": "What is the pencil like?",
+       "also": [
+        "What's the pencil like?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Hegyes a ceruza?",
+       "en": "Is the pencil sharp?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Egy kést vesz el?",
+       "en": "Is he taking a knife?",
+       "also": [
+        "Is he taking the knife?",
+        "Does he take a knife?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Nem, egy ceruzát vesz el.",
+       "en": "No, he is taking a pencil.",
+       "also": [
+        "No, he's taking a pencil.",
+        "No, he is taking the pencil.",
+        "No, he's taking the pencil."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Leteszi a ceruzát.",
+       "en": "He is putting down the pencil.",
+       "also": [
+        "He is putting the pencil down.",
+        "He's putting down the pencil.",
+        "He puts down the pencil.",
+        "He's putting the pencil down.",
+        "He puts the pencil down."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Életlen a kés?",
+       "en": "Is the knife blunt?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Nem, éles.",
+       "en": "No, it is sharp.",
+       "also": [
+        "No, it's sharp."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Mit csinál a lány?",
+       "en": "What is the girl doing?",
+       "also": [
+        "What's the girl doing?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Kimegy és dolgozik.",
+       "en": "She is going out and working.",
+       "also": [
+        "She's going out and working.",
+        "She goes out and works.",
+        "She goes outside and works."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Mit mutat Helen?",
+       "en": "What is Helen showing?",
+       "also": [
+        "What's Helen showing?",
+        "What does Helen show?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Helen egy könyvet mutat.",
+       "en": "Helen is showing a book.",
+       "also": [
+        "Helen shows a book.",
+        "Helen is showing the book.",
+        "Helen shows the book."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Milyen a könyv?",
+       "en": "What is the book like?",
+       "also": [
+        "What's the book like?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "A könyv kicsi.",
+       "en": "The book is small."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

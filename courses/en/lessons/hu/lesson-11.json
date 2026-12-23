@@ -1,0 +1,837 @@
+{
+ "id": "lesson11",
+ "title": "11. lecke",
+ "subtitle": "have, not any / no, birtoklás és összetett főnevek",
+ "intro": "Tizenegyedik lecke: have, tagadás a not any és a no szóval, a birtoklás kifejezése, összetett főnevek és szórend a because után.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Párbeszédek / mondatok",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I have a brother.",
+       "lv": "Nekem van egy fivérem."
+      },
+      {
+       "id": "d.2",
+       "en": "You have a brother.",
+       "lv": "Neked van egy fivéred."
+      },
+      {
+       "id": "d.3",
+       "en": "He has a brother.",
+       "lv": "Neki (férfi) van egy fivére."
+      },
+      {
+       "id": "d.4",
+       "en": "She has a brother.",
+       "lv": "Neki (nő) van egy fivére."
+      },
+      {
+       "id": "d.5",
+       "en": "The child has a brother.",
+       "lv": "A gyermeknek van egy fivére."
+      },
+      {
+       "id": "d.6",
+       "en": "We have a brother.",
+       "lv": "Nekünk van egy fivérünk."
+      },
+      {
+       "id": "d.7",
+       "en": "You have a brother.",
+       "lv": "Nektek van egy fivéretek."
+      },
+      {
+       "id": "d.8",
+       "en": "They have a brother.",
+       "lv": "Nekik van egy fivérük."
+      },
+      {
+       "id": "d.9",
+       "en": "I do not have any brothers.",
+       "lv": "Nekem egyetlen fivérem sincs."
+      },
+      {
+       "id": "d.10",
+       "en": "You do not have any brothers.",
+       "lv": "Neked egyetlen fivéred sincs."
+      },
+      {
+       "id": "d.11",
+       "en": "He does not have any brothers.",
+       "lv": "Neki (férfi) egyetlen fivére sincs."
+      },
+      {
+       "id": "d.12",
+       "en": "She does not have any brothers.",
+       "lv": "Neki (nő) egyetlen fivére sincs."
+      },
+      {
+       "id": "d.13",
+       "en": "The child does not have any brothers.",
+       "lv": "A gyermeknek egyetlen fivére sincs."
+      },
+      {
+       "id": "d.14",
+       "en": "We do not have any brothers.",
+       "lv": "Nekünk egyetlen fivérünk sincs."
+      },
+      {
+       "id": "d.15",
+       "en": "You do not have any brothers.",
+       "lv": "Nektek egyetlen fivéretek sincs."
+      },
+      {
+       "id": "d.16",
+       "en": "They do not have any brothers.",
+       "lv": "Nekik egyetlen fivérük sincs."
+      },
+      {
+       "id": "d.17",
+       "en": "I have a room.",
+       "lv": "Van egy szobám."
+      },
+      {
+       "id": "d.18",
+       "en": "The room is not big, but it is bright and warm.",
+       "lv": "A szoba nem nagy, de világos és meleg."
+      },
+      {
+       "id": "d.19",
+       "en": "The room has a window.",
+       "lv": "A szobának van egy ablaka."
+      },
+      {
+       "id": "d.20",
+       "en": "The window is wide.",
+       "lv": "Az ablak széles."
+      },
+      {
+       "id": "d.21",
+       "en": "You have a desk.",
+       "lv": "Van egy íróasztalod."
+      },
+      {
+       "id": "d.22",
+       "en": "There are three books there.",
+       "lv": "Ott három könyv van."
+      },
+      {
+       "id": "d.23",
+       "en": "Anna has a pen, a pencil and a rubber.",
+       "lv": "Annának van egy tolla, egy ceruzája és egy radírja."
+      },
+      {
+       "id": "d.24",
+       "en": "Anna is writing and asks, “Frank, are you writing too?”",
+       "lv": "Anna ír, és azt kérdezi: „Frank, te is írsz?”"
+      },
+      {
+       "id": "d.25",
+       "en": "Frank answers, “I cannot write. I do not have an exercise book, a pencil or a rubber.”",
+       "lv": "Frank azt válaszolja: „Nem tudok írni. Nincs se füzetem, se ceruzám, se radírom.”"
+      },
+      {
+       "id": "d.26",
+       "en": "Anna says, “Take this exercise book and this pencil. We will work together.”",
+       "lv": "Anna azt mondja: „Vedd el ezt a füzetet és ezt a ceruzát. Együtt fogunk dolgozni.”"
+      },
+      {
+       "id": "d.27",
+       "en": "Anna and Frank often work together.",
+       "lv": "Anna és Frank gyakran dolgozik együtt."
+      },
+      {
+       "id": "d.28",
+       "en": "They are friends.",
+       "lv": "Ők barátok."
+      },
+      {
+       "id": "d.29",
+       "en": "What do you have? I have a wardrobe, a table and two chairs.",
+       "lv": "Mid van? Van egy szekrényem, egy asztalom és két székem."
+      },
+      {
+       "id": "d.30",
+       "en": "What do you have? We have a table lamp, a bookshelf and a map.",
+       "lv": "Mitek van? Van egy asztali lámpánk, egy könyvespolcunk és egy térképünk."
+      },
+      {
+       "id": "d.31",
+       "en": "Who is happy?",
+       "lv": "Ki boldog?"
+      },
+      {
+       "id": "d.32",
+       "en": "I am happy because I have a father and a mother.",
+       "lv": "Boldog vagyok, mert van apám és anyám."
+      },
+      {
+       "id": "d.33",
+       "en": "We are happy because we have brothers and sisters.",
+       "lv": "Boldogok vagyunk, mert vannak fivéreink és lánytestvéreink."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Szavak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "I have",
+       "lv": "nekem van",
+       "ipa": "áj häv"
+      },
+      {
+       "id": "v.2",
+       "en": "you have",
+       "lv": "neked van",
+       "ipa": "jú häv"
+      },
+      {
+       "id": "v.3",
+       "en": "he has",
+       "lv": "neki van",
+       "ipa": "hí häz"
+      },
+      {
+       "id": "v.4",
+       "en": "we have",
+       "lv": "nekünk van",
+       "ipa": "wí häv"
+      },
+      {
+       "id": "v.5",
+       "en": "you have",
+       "lv": "nektek van",
+       "ipa": "jú häv"
+      },
+      {
+       "id": "v.6",
+       "en": "they have",
+       "lv": "nekik van",
+       "ipa": "dhej häv"
+      },
+      {
+       "id": "v.7",
+       "en": "the brother",
+       "lv": "a fivér",
+       "ipa": "dhe BRÁdhá"
+      },
+      {
+       "id": "v.8",
+       "en": "the brothers",
+       "lv": "a fivérek",
+       "ipa": "dhe BRÁdház"
+      },
+      {
+       "id": "v.9",
+       "en": "the room",
+       "lv": "a szoba",
+       "ipa": "dhe rúm"
+      },
+      {
+       "id": "v.10",
+       "en": "is not",
+       "lv": "nem, nincs",
+       "ipa": "iz not"
+      },
+      {
+       "id": "v.11",
+       "en": "big",
+       "lv": "nagy",
+       "ipa": "big"
+      },
+      {
+       "id": "v.12",
+       "en": "bright",
+       "lv": "világos",
+       "ipa": "brájt"
+      },
+      {
+       "id": "v.13",
+       "en": "warm",
+       "lv": "meleg",
+       "ipa": "wóm"
+      },
+      {
+       "id": "v.14",
+       "en": "wide",
+       "lv": "széles",
+       "ipa": "wájd"
+      },
+      {
+       "id": "v.15",
+       "en": "the desk",
+       "lv": "az íróasztal",
+       "ipa": "dhe deszk"
+      },
+      {
+       "id": "v.16",
+       "en": "there",
+       "lv": "ott",
+       "ipa": "dheá"
+      },
+      {
+       "id": "v.17",
+       "en": "not any",
+       "lv": "egyetlen … sem, semmilyen",
+       "ipa": "not ENi"
+      },
+      {
+       "id": "v.18",
+       "en": "together",
+       "lv": "együtt",
+       "ipa": "teGEdhá"
+      },
+      {
+       "id": "v.19",
+       "en": "often",
+       "lv": "gyakran",
+       "ipa": "OFen"
+      },
+      {
+       "id": "v.20",
+       "en": "the friend",
+       "lv": "a barát",
+       "ipa": "dhe frend"
+      },
+      {
+       "id": "v.21",
+       "en": "the friends",
+       "lv": "a barátok",
+       "ipa": "dhe frendz"
+      },
+      {
+       "id": "v.22",
+       "en": "the wardrobe",
+       "lv": "a szekrény",
+       "ipa": "dhe WÓdroub"
+      },
+      {
+       "id": "v.23",
+       "en": "the chair",
+       "lv": "a szék",
+       "ipa": "dhe cseá"
+      },
+      {
+       "id": "v.24",
+       "en": "the chairs",
+       "lv": "a székek",
+       "ipa": "dhe cseáz"
+      },
+      {
+       "id": "v.25",
+       "en": "the table lamp",
+       "lv": "az asztali lámpa",
+       "ipa": "dhe TEJBl lämp"
+      },
+      {
+       "id": "v.26",
+       "en": "the bookshelf",
+       "lv": "a könyvespolc",
+       "ipa": "dhe BUKself"
+      },
+      {
+       "id": "v.27",
+       "en": "the map",
+       "lv": "a térkép",
+       "ipa": "dhe mäp"
+      },
+      {
+       "id": "v.28",
+       "en": "the rubber",
+       "lv": "a radír",
+       "ipa": "dhe RÁBá"
+      },
+      {
+       "id": "v.29",
+       "en": "happy",
+       "lv": "boldog",
+       "ipa": "HÄpi"
+      },
+      {
+       "id": "v.30",
+       "en": "because",
+       "lv": "mert",
+       "ipa": "biKOZ"
+      },
+      {
+       "id": "v.31",
+       "en": "the sister",
+       "lv": "a lánytestvér",
+       "ipa": "dhe SZISZtá"
+      },
+      {
+       "id": "v.32",
+       "en": "the sisters",
+       "lv": "a lánytestvérek",
+       "ipa": "dhe SZISZtáz"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Kiejtés",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "A szó eleji h betűt könnyű kilégzéssel ejtjük, mint a magyar „ház” szóban: *have* (häv), *happy* (HÄpi)."
+      },
+      {
+       "id": "i.2",
+       "lv": "A szó belsejében, magánhangzók között a th gyakran zöngés, dh-nak hangzik: *brother* (BRÁdhá), *together* (teGEdhá)."
+      },
+      {
+       "id": "i.3",
+       "lv": "A *friend* szóban az ie betűket rövid e-nek ejtjük: (frend). Az *often* szóban sokan nem ejtik a t betűt: (OFen). A t-vel ejtett alak is helyes."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Nyelvtan",
+   "groups": [
+    {
+     "title": "*have* — birtoklás",
+     "id": "g-have",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "A birtoklást az angolban a *have* igével fejezzük ki. Magyarul ezt így mondjuk: nekem van, neked van, neki van stb. A *he*, *she* és *it* után az alak *has*."
+      },
+      {
+       "id": "g1.1",
+       "en": "I have",
+       "lv": "nekem van"
+      },
+      {
+       "id": "g1.2",
+       "en": "you have",
+       "lv": "neked van"
+      },
+      {
+       "id": "g1.3",
+       "en": "he / she has",
+       "lv": "neki van"
+      },
+      {
+       "id": "g1.4",
+       "en": "we have",
+       "lv": "nekünk van"
+      },
+      {
+       "id": "g1.5",
+       "en": "you have",
+       "lv": "nektek van"
+      },
+      {
+       "id": "g1.6",
+       "en": "they have",
+       "lv": "nekik van"
+      }
+     ]
+    },
+    {
+     "title": "A magyar -nak, -nek rag és az angol alany",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "A magyarban az, akinek van valamije, -nak, -nek ragot kap (nekem, az apának). Az angolban ez az alany, és az első helyen áll: *I*, *the father*."
+      },
+      {
+       "id": "g2.2",
+       "en": "I have a table.",
+       "lv": "Van egy asztalom."
+      },
+      {
+       "id": "g2.3",
+       "en": "The father has a book.",
+       "lv": "Az apának van egy könyve."
+      },
+      {
+       "id": "g2.4",
+       "en": "They have a pencil.",
+       "lv": "Nekik van egy ceruzájuk."
+      }
+     ]
+    },
+    {
+     "title": "Kérdés és tagadás",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Más igékhez hasonlóan itt is a *do* vagy a *does* segít. A *does* után *have* áll, nem pedig *has*."
+      },
+      {
+       "id": "g3.2",
+       "en": "Do you have a desk?",
+       "lv": "Van íróasztalod?"
+      },
+      {
+       "id": "g3.3",
+       "en": "Does he have a desk?",
+       "lv": "Van neki íróasztala?"
+      },
+      {
+       "id": "g3.4",
+       "en": "He does not have a desk.",
+       "lv": "Nincs íróasztala."
+      }
+     ]
+    },
+    {
+     "title": "*have got* — a beszélt nyelvben",
+     "id": "g-got",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Nagy-Britanniában beszélgetésben nagyon gyakran azt mondják: *have got*. A jelentése ugyanaz: *I have got* = *I have*. Röviden: *I've got*, *he's got*."
+      },
+      {
+       "id": "g4.2",
+       "en": "I have got a brother.",
+       "lv": "Nekem van egy fivérem."
+      },
+      {
+       "id": "g4.3",
+       "en": "Have you got a brother?",
+       "lv": "Van fivéred?"
+      },
+      {
+       "id": "g4.4",
+       "en": "He has not got a brother.",
+       "lv": "Nincs fivére."
+      }
+     ]
+    },
+    {
+     "title": "*have* — felszólítás",
+     "id": "g-pav",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "Have patience!",
+       "lv": "Légy türelemmel! Legyetek türelemmel!"
+      },
+      {
+       "id": "g5.2",
+       "en": "Mrs Miller, please have patience!",
+       "lv": "Miller asszony, kérem, legyen türelemmel!"
+      },
+      {
+       "id": "g5.3",
+       "en": "Have a nice day!",
+       "lv": "Szép napot!"
+      }
+     ]
+    },
+    {
+     "title": "Tagadás a *not any* és a *no* szóval",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "A magyarban kettős tagadás van: „semmim sincs”. Az angolban csak egyszer tagadunk: vagy *not ... any*, vagy *no* áll a mondatban."
+      },
+      {
+       "id": "g6.2",
+       "en": "I do not have any brothers.",
+       "lv": "Nekem egyetlen fivérem sincs."
+      },
+      {
+       "id": "g6.3",
+       "en": "I have no brothers.",
+       "lv": "Nekem egyetlen fivérem sincs."
+      },
+      {
+       "id": "g6.4",
+       "lv": "Az *any* és a *no* után a megszámlálható főnevek általában többes számban állnak. Ha több dolgot tagadunk, *or* köti össze őket: *I do not have a pen or a pencil.* — Nincs se tollam, se ceruzám."
+      }
+     ]
+    },
+    {
+     "title": "Szórend a *because* után",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "A *because* jelentése „mert”. Utána a szórend nem változik. A *because* elé általában nem teszünk vesszőt, a magyar „mert” elé viszont igen."
+      },
+      {
+       "id": "g7.2",
+       "en": "I am happy because I have brothers.",
+       "lv": "Boldog vagyok, mert vannak fivéreim."
+      },
+      {
+       "id": "g7.3",
+       "en": "We are happy because we have sisters.",
+       "lv": "Boldogok vagyunk, mert vannak lánytestvéreink."
+      }
+     ]
+    },
+    {
+     "title": "Kié? Az *'s* végződés",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "A birtokost mondjuk először, mint a magyarban, és hozzátesszük: *'s*. Ha a szó többes számban van, és -s a vége, csak aposztrófot kap."
+      },
+      {
+       "id": "g8.2",
+       "en": "Anna's book",
+       "lv": "Anna könyve"
+      },
+      {
+       "id": "g8.3",
+       "en": "the teacher's desk",
+       "lv": "a tanár íróasztala"
+      },
+      {
+       "id": "g8.4",
+       "en": "the pupils' books",
+       "lv": "a tanulók könyvei"
+      }
+     ]
+    },
+    {
+     "title": "Összetett főnevek",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Két főnevet egymás mellé teszünk. Az utolsó szó a fő szó, az első megmondja, milyen. Az összetett szavak egy részét egybeírjuk, más részét külön. A hangsúly általában az első szón van."
+      },
+      {
+       "id": "g9.2",
+       "en": "the table + the lamp = the table lamp",
+       "lv": "az asztali lámpa"
+      },
+      {
+       "id": "g9.3",
+       "en": "the book + the shelf = the bookshelf",
+       "lv": "a könyvespolc"
+      },
+      {
+       "id": "g9.4",
+       "en": "the exercise + the book = the exercise book",
+       "lv": "a füzet"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Fordítsd le",
+   "intro": "Mondd angolul. A kártyán utána megjelenik a válasz.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Mid van?",
+       "en": "What do you have?",
+       "also": [
+        "What have you got?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Vannak könyveim.",
+       "en": "I have books.",
+       "also": [
+        "I have some books.",
+        "I've got books."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Milyenek a könyvek?",
+       "en": "What are the books like?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "A könyvek vastagok.",
+       "en": "The books are thick."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Miller asszony, vannak füzetei?",
+       "en": "Mrs Miller, do you have any exercise books?",
+       "also": [
+        "Mrs Miller, do you have exercise books?",
+        "Mrs Miller, have you got any exercise books?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Egyetlen füzetem sincs.",
+       "en": "I do not have any exercise books.",
+       "also": [
+        "I don't have any exercise books.",
+        "I have no exercise books.",
+        "I haven't got any exercise books."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Franknek nincs se ceruzája, se radírja.",
+       "en": "Frank does not have a pencil or a rubber.",
+       "also": [
+        "Frank doesn't have a pencil or a rubber.",
+        "Frank does not have any pencils or rubbers.",
+        "Frank has no pencil and no rubber.",
+        "Frank hasn't got a pencil or a rubber."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Milyen a szoba?",
+       "en": "What is the room like?",
+       "also": [
+        "What's the room like?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "A szoba nagy, világos és meleg.",
+       "en": "The room is big, bright and warm.",
+       "also": [
+        "The room is large, bright and warm."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Van íróasztalod?",
+       "en": "Do you have a desk?",
+       "also": [
+        "Have you got a desk?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Igen, van egy íróasztalom és egy asztali lámpám.",
+       "en": "Yes, I have a desk and a table lamp.",
+       "also": [
+        "Yes, I've got a desk and a table lamp."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Mije van a tanárnak?",
+       "en": "What does the teacher have?",
+       "also": [
+        "What has the teacher got?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "A tanárnak sok könyve és egy könyvespolca van.",
+       "en": "The teacher has many books and a bookshelf.",
+       "also": [
+        "The teacher has a lot of books and a bookshelf."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Ki boldog?",
+       "en": "Who is happy?",
+       "also": [
+        "Who's happy?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "A gyermek boldog, mert van apja és anyja.",
+       "en": "The child is happy because he has a father and a mother.",
+       "also": [
+        "The child is happy because she has a father and a mother.",
+        "The child is happy because the child has a father and a mother."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Mit csinál Anna?",
+       "en": "What is Anna doing?",
+       "also": [
+        "What's Anna doing?"
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Ő ír.",
+       "en": "She is writing.",
+       "also": [
+        "She's writing."
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Frank is ír?",
+       "en": "Is Frank writing too?",
+       "also": [
+        "Is Frank also writing?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Nem, Frank nem ír, hanem rajzol.",
+       "en": "No, Frank is not writing; he is drawing.",
+       "also": [
+        "No, Frank isn't writing; he's drawing."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Állnak?",
+       "en": "Are they standing?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Nem, leülnek és tanulnak.",
+       "en": "No, they are sitting down and studying.",
+       "also": [
+        "No, they're sitting down and studying.",
+        "No, they sit down and study."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

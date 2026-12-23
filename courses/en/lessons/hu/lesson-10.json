@@ -1,0 +1,780 @@
+{
+ "id": "lesson10",
+ "title": "10. lecke",
+ "subtitle": "be, can, egészség, életkor és foglalkozások",
+ "intro": "Tizedik lecke: be, can, felszólító alakok, egészség, életkor és foglalkozások.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Párbeszédek / mondatok",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I am healthy.",
+       "lv": "Én egészséges vagyok."
+      },
+      {
+       "id": "d.2",
+       "en": "You are healthy.",
+       "lv": "Te egészséges vagy."
+      },
+      {
+       "id": "d.3",
+       "en": "He is healthy.",
+       "lv": "Ő (férfi) egészséges."
+      },
+      {
+       "id": "d.4",
+       "en": "She is healthy.",
+       "lv": "Ő (nő) egészséges."
+      },
+      {
+       "id": "d.5",
+       "en": "The child is healthy.",
+       "lv": "A gyermek egészséges."
+      },
+      {
+       "id": "d.6",
+       "en": "We are healthy.",
+       "lv": "Mi egészségesek vagyunk."
+      },
+      {
+       "id": "d.7",
+       "en": "You are healthy.",
+       "lv": "Ti egészségesek vagytok."
+      },
+      {
+       "id": "d.8",
+       "en": "They are healthy.",
+       "lv": "Ők egészségesek."
+      },
+      {
+       "id": "d.9",
+       "en": "I can work.",
+       "lv": "Én tudok dolgozni."
+      },
+      {
+       "id": "d.10",
+       "en": "You can work.",
+       "lv": "Te tudsz dolgozni."
+      },
+      {
+       "id": "d.11",
+       "en": "He can work.",
+       "lv": "Ő (férfi) tud dolgozni."
+      },
+      {
+       "id": "d.12",
+       "en": "She can work.",
+       "lv": "Ő (nő) tud dolgozni."
+      },
+      {
+       "id": "d.13",
+       "en": "The child can work.",
+       "lv": "A gyermek tud dolgozni."
+      },
+      {
+       "id": "d.14",
+       "en": "We can work.",
+       "lv": "Mi tudunk dolgozni."
+      },
+      {
+       "id": "d.15",
+       "en": "You can work.",
+       "lv": "Ti tudtok dolgozni."
+      },
+      {
+       "id": "d.16",
+       "en": "They can work.",
+       "lv": "Ők tudnak dolgozni."
+      },
+      {
+       "id": "d.17",
+       "en": "Oscar, stay healthy!",
+       "lv": "Oscar, légy egészséges!"
+      },
+      {
+       "id": "d.18",
+       "en": "Oscar and Frank, stay healthy!",
+       "lv": "Oscar és Frank, legyetek egészségesek!"
+      },
+      {
+       "id": "d.19",
+       "en": "Mrs Miller, stay healthy!",
+       "lv": "Miller asszony, legyen egészséges!"
+      },
+      {
+       "id": "d.20",
+       "en": "I am a boy.",
+       "lv": "Fiú vagyok."
+      },
+      {
+       "id": "d.21",
+       "en": "You are a girl.",
+       "lv": "Lány vagy."
+      },
+      {
+       "id": "d.22",
+       "en": "He is a pupil.",
+       "lv": "Ő tanuló."
+      },
+      {
+       "id": "d.23",
+       "en": "She is a pupil.",
+       "lv": "Ő tanulólány."
+      },
+      {
+       "id": "d.24",
+       "en": "What is the teacher? The teacher is a man.",
+       "lv": "Mi a tanár? A tanár férfi."
+      },
+      {
+       "id": "d.25",
+       "en": "Who is a man? The teacher is a man.",
+       "lv": "Ki férfi? A tanár férfi."
+      },
+      {
+       "id": "d.26",
+       "en": "What is the teacher? The teacher is a woman.",
+       "lv": "Mi a tanárnő? A tanárnő nő."
+      },
+      {
+       "id": "d.27",
+       "en": "Who is a woman? The teacher is a woman.",
+       "lv": "Ki nő? A tanárnő nő."
+      },
+      {
+       "id": "d.28",
+       "en": "Who is healthy? I am healthy. We are healthy.",
+       "lv": "Ki egészséges? Én egészséges vagyok. Mi egészségesek vagyunk."
+      },
+      {
+       "id": "d.29",
+       "en": "Is Grandfather healthy? No, Grandfather is ill. He cannot work.",
+       "lv": "Egészséges a nagyapa? Nem, a nagyapa beteg. Nem tud dolgozni."
+      },
+      {
+       "id": "d.30",
+       "en": "Grandmother is healthy. She can work.",
+       "lv": "A nagymama egészséges. Tud dolgozni."
+      },
+      {
+       "id": "d.31",
+       "en": "Jack and Frank, are you healthy? Yes, we are healthy. We can study hard.",
+       "lv": "Jack és Frank, egészségesek vagytok? Igen, egészségesek vagyunk. Szorgalmasan tudunk tanulni."
+      },
+      {
+       "id": "d.32",
+       "en": "All the children are healthy. They can study hard.",
+       "lv": "Minden gyermek egészséges. Szorgalmasan tudnak tanulni."
+      },
+      {
+       "id": "d.33",
+       "en": "Adam, how old are you? I am ten years old.",
+       "lv": "Adam, hány éves vagy? Tízéves vagyok."
+      },
+      {
+       "id": "d.34",
+       "en": "How old is Anna? Anna is eight years old.",
+       "lv": "Hány éves Anna? Anna nyolcéves."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Szavak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "healthy",
+       "lv": "egészséges",
+       "ipa": "HELthi"
+      },
+      {
+       "id": "v.2",
+       "en": "I am healthy",
+       "lv": "egészséges vagyok",
+       "ipa": "áj äm HELthi"
+      },
+      {
+       "id": "v.3",
+       "en": "you are",
+       "lv": "te vagy",
+       "ipa": "jú á:"
+      },
+      {
+       "id": "v.4",
+       "en": "we are",
+       "lv": "mi vagyunk",
+       "ipa": "wí á:"
+      },
+      {
+       "id": "v.5",
+       "en": "you are",
+       "lv": "ti vagytok",
+       "ipa": "jú á:"
+      },
+      {
+       "id": "v.6",
+       "en": "can",
+       "lv": "tudni, képesnek lenni",
+       "ipa": "kän"
+      },
+      {
+       "id": "v.7",
+       "en": "I can",
+       "lv": "én tudok",
+       "ipa": "áj kän"
+      },
+      {
+       "id": "v.8",
+       "en": "you can",
+       "lv": "te tudsz",
+       "ipa": "jú kän"
+      },
+      {
+       "id": "v.9",
+       "en": "he can",
+       "lv": "ő tud",
+       "ipa": "hí kän"
+      },
+      {
+       "id": "v.10",
+       "en": "we can",
+       "lv": "mi tudunk",
+       "ipa": "wí kän"
+      },
+      {
+       "id": "v.11",
+       "en": "you can",
+       "lv": "ti tudtok",
+       "ipa": "jú kän"
+      },
+      {
+       "id": "v.12",
+       "en": "they can",
+       "lv": "ők tudnak",
+       "ipa": "dhej kän"
+      },
+      {
+       "id": "v.12a",
+       "en": "he cannot",
+       "lv": "ő nem tud",
+       "ipa": "hí KÄnot"
+      },
+      {
+       "id": "v.13",
+       "en": "stay healthy!",
+       "lv": "légy egészséges!",
+       "ipa": "sztej HELthi"
+      },
+      {
+       "id": "v.14",
+       "en": "stay healthy!",
+       "lv": "legyetek egészségesek!",
+       "ipa": "sztej HELthi"
+      },
+      {
+       "id": "v.15",
+       "en": "stay healthy!",
+       "lv": "legyen egészséges! (udvariasan)",
+       "ipa": "sztej HELthi"
+      },
+      {
+       "id": "v.16",
+       "en": "the boy",
+       "lv": "a fiú",
+       "ipa": "dhe boj"
+      },
+      {
+       "id": "v.17",
+       "en": "the man",
+       "lv": "a férfi",
+       "ipa": "dhe män"
+      },
+      {
+       "id": "v.18",
+       "en": "the woman",
+       "lv": "a nő",
+       "ipa": "dhe WUmen"
+      },
+      {
+       "id": "v.19",
+       "en": "the grandfather",
+       "lv": "a nagyapa",
+       "ipa": "dhe GRÄNfá:dhá"
+      },
+      {
+       "id": "v.20",
+       "en": "the grandmother",
+       "lv": "a nagymama",
+       "ipa": "dhe GRÄNmádhá"
+      },
+      {
+       "id": "v.20a",
+       "lv": "Ha a *Grandfather* vagy a *Grandmother* szót a saját családtagunk neveként használjuk, nincs előtte névelő, és nagybetűvel írjuk: *Grandfather is old.* — Nagyapa öreg."
+      },
+      {
+       "id": "v.21",
+       "en": "ill",
+       "lv": "beteg",
+       "ipa": "il"
+      },
+      {
+       "id": "v.22",
+       "en": "hard-working",
+       "lv": "szorgalmas",
+       "ipa": "há:d WŐking"
+      },
+      {
+       "id": "v.23",
+       "en": "hard",
+       "lv": "szorgalmasan",
+       "ipa": "há:d"
+      },
+      {
+       "id": "v.24",
+       "en": "study",
+       "lv": "tanulni",
+       "ipa": "SZTÁdi"
+      },
+      {
+       "id": "v.25",
+       "en": "old",
+       "lv": "öreg, idős",
+       "ipa": "ould"
+      },
+      {
+       "id": "v.26",
+       "en": "the year",
+       "lv": "az év",
+       "ipa": "dhe jiá"
+      },
+      {
+       "id": "v.27",
+       "en": "the years",
+       "lv": "az évek",
+       "ipa": "dhe jiáz"
+      },
+      {
+       "id": "v.28",
+       "en": "how old are you?",
+       "lv": "hány éves vagy?",
+       "ipa": "háu ould á: jú"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Kiejtés",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "A mondat közepén a *can* gyenge, szinte (ken) hangzású: *I can work.* A *can't* tagadó alakot tisztán és hosszan ejtjük: (ká:nt)."
+      },
+      {
+       "id": "i.2",
+       "lv": "A th betűknek két hangja van: zöngétlen a *healthy* (HELthi) és zöngés a *grandfather* (GRÄNfá:dhá) szóban. A nyelvhegy mindkét esetben a felső fogaknál van."
+      },
+      {
+       "id": "i.3",
+       "lv": "A *woman* szóban az o betűt rövid u-nak ejtjük: (WUmen). A többes szám *women* (WImin) — nők."
+      },
+      {
+       "id": "i.4",
+       "lv": "A hosszabb szavak végén az y betűt általában i-nek ejtjük: *healthy* (HELthi), *study* (SZTÁdi), *very* (VEri)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Nyelvtan",
+   "groups": [
+    {
+     "title": "*be* — lenni",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "A „lenni” igének az angolban egyetlen ige felel meg: *be*. Mindenütt ezt használjuk: ki vagy mi valaki, milyen, és hol van. A *be* ragozása rendhagyó, ezért az alakokat jól meg kell tanulni. Magyarul harmadik személyben a „van” gyakran elmarad, az angolban viszont az igét nem szabad elhagyni: *He is ill.* — Ő beteg."
+      }
+     ]
+    },
+    {
+     "title": "*be* — jelen idő",
+     "id": "g-ser",
+     "items": [
+      {
+       "id": "g2.1",
+       "en": "I am",
+       "lv": "én vagyok"
+      },
+      {
+       "id": "g2.2",
+       "en": "you are",
+       "lv": "te vagy"
+      },
+      {
+       "id": "g2.3",
+       "en": "he / she is",
+       "lv": "ő (van)"
+      },
+      {
+       "id": "g2.4",
+       "en": "we are",
+       "lv": "mi vagyunk"
+      },
+      {
+       "id": "g2.5",
+       "en": "you are",
+       "lv": "ti vagytok"
+      },
+      {
+       "id": "g2.6",
+       "en": "they are",
+       "lv": "ők (vannak)"
+      }
+     ]
+    },
+    {
+     "title": "*be* — tagadás",
+     "id": "g-estar",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Az *am*, *is* vagy *are* után *not* áll. Zárójelben a rövid alak van, amelyet beszélgetésben használunk."
+      },
+      {
+       "id": "g3.2",
+       "en": "I am not (I'm not)",
+       "lv": "én nem vagyok"
+      },
+      {
+       "id": "g3.3",
+       "en": "you are not (you aren't)",
+       "lv": "te nem vagy"
+      },
+      {
+       "id": "g3.4",
+       "en": "he / she is not (he / she isn't)",
+       "lv": "ő nem (nincs)"
+      },
+      {
+       "id": "g3.5",
+       "en": "we are not (we aren't)",
+       "lv": "mi nem vagyunk"
+      },
+      {
+       "id": "g3.6",
+       "en": "you are not (you aren't)",
+       "lv": "ti nem vagytok"
+      },
+      {
+       "id": "g3.7",
+       "en": "they are not (they aren't)",
+       "lv": "ők nem (nincsenek)"
+      }
+     ]
+    },
+    {
+     "title": "*be* — felszólítás",
+     "id": "g-imp",
+     "items": [
+      {
+       "id": "g4.1",
+       "en": "Be good!",
+       "lv": "Légy szófogadó! Legyetek szófogadók!"
+      },
+      {
+       "id": "g4.2",
+       "lv": "A „légy egészséges!” jókívánsághoz angolul jól illik a *stay* (maradni) ige: *Stay healthy!*"
+      }
+     ]
+    },
+    {
+     "title": "*can* — tudni, képesnek lenni",
+     "id": "g-poder",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "A *can* minden személyben ugyanaz: a *he* és *she* után sincs -s végződés. A *can* után az ige alapalakja áll, *to* nélkül."
+      },
+      {
+       "id": "g5.2",
+       "en": "I can",
+       "lv": "én tudok"
+      },
+      {
+       "id": "g5.3",
+       "en": "you can",
+       "lv": "te tudsz"
+      },
+      {
+       "id": "g5.4",
+       "en": "he / she can",
+       "lv": "ő tud"
+      },
+      {
+       "id": "g5.5",
+       "en": "we can",
+       "lv": "mi tudunk"
+      },
+      {
+       "id": "g5.6",
+       "en": "you can",
+       "lv": "ti tudtok"
+      },
+      {
+       "id": "g5.7",
+       "en": "they can",
+       "lv": "ők tudnak"
+      },
+      {
+       "id": "g5.8",
+       "lv": "A tagadó alak *cannot* (egybeírjuk), beszélgetésben *can't*. Kérdésben a *can* a személy elé kerül, *do* nem kell."
+      },
+      {
+       "id": "g5.9",
+       "en": "He cannot work. Can he work?",
+       "lv": "Nem tud dolgozni. Tud dolgozni?"
+      }
+     ]
+    },
+    {
+     "title": "Életkor",
+     "id": "g-age",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Magyarul azt mondjuk: „tízéves vagyok”, és az életkorhoz az angol is a *be* igét használja, nem pedig a *have* igét: *I am ten years old.* Röviden azt is mondhatjuk: *I am ten.*"
+      },
+      {
+       "id": "g6.2",
+       "en": "How old are you?",
+       "lv": "Hány éves vagy?"
+      },
+      {
+       "id": "g6.3",
+       "en": "He is one year old.",
+       "lv": "Ő egyéves."
+      }
+     ]
+    },
+    {
+     "title": "Foglalkozások *a* vagy *an* névelővel",
+     "id": "g-jobs",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Ha megmondjuk, mi valakinek a foglalkozása, a magyartól eltérően egyes számban *a* vagy *an* kell a szó elé. Többes számban nincs névelő."
+      },
+      {
+       "id": "g7.2",
+       "en": "He is a worker. She is a teacher.",
+       "lv": "Ő munkás. Ő tanárnő."
+      },
+      {
+       "id": "g7.3",
+       "en": "She is an engineer.",
+       "lv": "Ő mérnöknő."
+      },
+      {
+       "id": "g7.4",
+       "en": "They are bakers.",
+       "lv": "Ők pékek."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Fordítsd le",
+   "intro": "Mondd angolul. A kártyán utána megjelenik a válasz.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Egészséges vagy?",
+       "en": "Are you healthy?",
+       "also": [
+        "Are you well?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Igen, egészséges vagyok.",
+       "en": "Yes, I am healthy.",
+       "also": [
+        "Yes, I'm healthy.",
+        "Yes, I am well.",
+        "Yes, I'm well."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Paul egészséges?",
+       "en": "Is Paul healthy?",
+       "also": [
+        "Is Paul well?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Nem, Paul nem egészséges, hanem beteg.",
+       "en": "No, Paul is not healthy; he is ill.",
+       "also": [
+        "No, Paul isn't healthy; he's ill.",
+        "No, Paul is not well; he is ill.",
+        "No, Paul isn't well; he's ill."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Tud ő dolgozni?",
+       "en": "Can he work?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Nem, nem tud dolgozni.",
+       "en": "No, he cannot work.",
+       "also": [
+        "No, he can't work."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Öreg a nagyapa?",
+       "en": "Is Grandfather old?",
+       "also": [
+        "Is the grandfather old?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Igen, nagyon öreg.",
+       "en": "Yes, he is very old.",
+       "also": [
+        "Yes, he's very old."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "A nagyapa és a nagymama nagyon öreg.",
+       "en": "Grandfather and Grandmother are very old.",
+       "also": [
+        "The grandfather and the grandmother are very old."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Hány éves Adam?",
+       "en": "How old is Adam?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Adam kilencéves.",
+       "en": "Adam is nine years old.",
+       "also": [
+        "Adam is nine."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Ki vagy te?",
+       "en": "Who are you?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Férfi vagyok.",
+       "en": "I am a man.",
+       "also": [
+        "I'm a man."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Ő tanár?",
+       "en": "Is he a teacher?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Nem, ő munkás.",
+       "en": "No, he is a worker.",
+       "also": [
+        "No, he's a worker."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Mi a tanár?",
+       "en": "What is the teacher?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "A tanár férfi.",
+       "en": "The teacher is a man."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Mi a tanárnő?",
+       "en": "What is the teacher?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "A tanárnő nő.",
+       "en": "The teacher is a woman."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Ki tud dolgozni?",
+       "en": "Who can work?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Mindannyian tudunk dolgozni.",
+       "en": "We can all work.",
+       "also": [
+        "We all can work.",
+        "All of us can work."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

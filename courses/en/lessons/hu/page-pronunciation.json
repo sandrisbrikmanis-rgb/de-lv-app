@@ -1,0 +1,663 @@
+{
+ "id": "pagePronunciation",
+ "title": "Kiejtés: magánhangzók és hangsúly",
+ "subtitle": "Rövid és hosszú magánhangzók; kettőshangzók; a hangsúlytalan magánhangzó; hangsúly",
+ "intro": "Az angolban ugyanazt a betűt különbözőképpen ejthetjük. Ezért minden szót a kiejtésével és a hangsúlyos szótaggal együtt tanulj meg.",
+ "sections": [
+  {
+   "key": "isie",
+   "title": "A rövid magánhangzók",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.0",
+       "lv": "A zárójelben lévő kiejtés hozzávetőleges, magyar betűkkel írva. A hangsúlyos szótagot nagybetűkkel írjuk. Az ä nagyon nyílt e, nyíltabb, mint a magyar „ember” szó e hangja. Az á itt rövid hang. A w rövid u kerekített ajkakkal, a th zöngétlen, a dh zöngés hang a felső fogakhoz érintett nyelvheggyel."
+      },
+      {
+       "id": "v.1",
+       "en": "man",
+       "lv": "a férfi",
+       "ipa": "män"
+      },
+      {
+       "id": "v.2",
+       "en": "bed",
+       "lv": "ágy",
+       "ipa": "bed"
+      },
+      {
+       "id": "v.3",
+       "en": "sit",
+       "lv": "ülni",
+       "ipa": "szit"
+      },
+      {
+       "id": "v.4",
+       "en": "not",
+       "lv": "nem",
+       "ipa": "not"
+      },
+      {
+       "id": "v.5",
+       "en": "clock",
+       "lv": "óra (falon vagy asztalon)",
+       "ipa": "klok"
+      },
+      {
+       "id": "v.6",
+       "en": "but",
+       "lv": "de",
+       "ipa": "bát"
+      },
+      {
+       "id": "v.7",
+       "en": "book",
+       "lv": "a könyv",
+       "ipa": "buk"
+      },
+      {
+       "id": "v.8",
+       "lv": "Nagy-Britanniában a *not* és a *clock* szóban rövid, nyílt o van."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "garie",
+   "title": "A hosszú magánhangzók",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "g.0",
+       "lv": "A hosszú magánhangzókat így írjuk: á:, ő, í, ó, ú. A kettőspont azt mutatja, hogy az á hosszú; kettőspont nélkül az á rövid."
+      },
+      {
+       "id": "g.1",
+       "en": "see",
+       "lv": "látni",
+       "ipa": "szí"
+      },
+      {
+       "id": "g.2",
+       "en": "blue",
+       "lv": "kék",
+       "ipa": "blú"
+      },
+      {
+       "id": "g.3",
+       "en": "car",
+       "lv": "az autó",
+       "ipa": "ká:"
+      },
+      {
+       "id": "g.4",
+       "en": "door",
+       "lv": "az ajtó",
+       "ipa": "dó"
+      },
+      {
+       "id": "g.5",
+       "en": "girl",
+       "lv": "a lány",
+       "ipa": "gől"
+      },
+      {
+       "id": "g.6",
+       "en": "word",
+       "lv": "szó",
+       "ipa": "wőd"
+      },
+      {
+       "id": "g.7",
+       "lv": "Nagy-Britanniában ezekben a szavakban az r betűt nem ejtik, csak a magánhangzót nyújtja meg. Az ő hang a *girl* és a *word* szóban nem egészen a magyar ő: a nyelv a száj közepén van, az ajkak nincsenek kerekítve."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pari",
+   "title": "A hang megváltoztatja a jelentést",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Ezek a szavak csak a magánhangzóban különböznek, ezért gondosan ejtsd őket."
+      },
+      {
+       "id": "p.1",
+       "en": "ship — sheep",
+       "lv": "hajó — birka",
+       "ipa": "sip — síp"
+      },
+      {
+       "id": "p.2",
+       "en": "live — leave",
+       "lv": "élni, lakni — elmenni, elutazni",
+       "ipa": "liv — lív"
+      },
+      {
+       "id": "p.3",
+       "en": "full — fool",
+       "lv": "tele — bolond",
+       "ipa": "ful — fúl"
+      },
+      {
+       "id": "p.4",
+       "en": "man — men",
+       "lv": "a férfi — a férfiak",
+       "ipa": "män — men"
+      },
+      {
+       "id": "p.5",
+       "en": "cat — cut",
+       "lv": "macska — vágni",
+       "ipa": "kät — kát"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "divskani",
+   "title": "Kettőshangzók",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "w.1",
+       "en": "say",
+       "lv": "mondani",
+       "ipa": "szej"
+      },
+      {
+       "id": "w.2",
+       "en": "name",
+       "lv": "szó",
+       "ipa": "nejm"
+      },
+      {
+       "id": "w.3",
+       "en": "my",
+       "lv": "az én …",
+       "ipa": "máj"
+      },
+      {
+       "id": "w.4",
+       "en": "go",
+       "lv": "menni",
+       "ipa": "gou"
+      },
+      {
+       "id": "w.5",
+       "en": "now",
+       "lv": "most",
+       "ipa": "náu"
+      },
+      {
+       "id": "w.6",
+       "en": "boy",
+       "lv": "a fiú",
+       "ipa": "boj"
+      },
+      {
+       "id": "w.7",
+       "en": "here",
+       "lv": "itt",
+       "ipa": "hiá"
+      },
+      {
+       "id": "w.8",
+       "en": "chair",
+       "lv": "a szék",
+       "ipa": "cseá"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "neuzsverts",
+   "title": "A hangsúlytalan magánhangzó",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "x.0",
+       "lv": "Hangsúlytalan szótagban a magánhangzó gyakran nagyon rövid és elmosódott, bármilyen betű jelöli is. A zárójelben e vagy á betűvel írjuk."
+      },
+      {
+       "id": "x.1",
+       "en": "about",
+       "lv": "valamiről; körülbelül",
+       "ipa": "eBÁUT"
+      },
+      {
+       "id": "x.2",
+       "en": "teacher",
+       "lv": "a tanár, a tanárnő",
+       "ipa": "TÍcsá"
+      },
+      {
+       "id": "x.3",
+       "en": "banana",
+       "lv": "banán",
+       "ipa": "beNÁ:ná"
+      },
+      {
+       "id": "x.4",
+       "en": "lemon",
+       "lv": "citrom",
+       "ipa": "LEmen"
+      },
+      {
+       "id": "x.5",
+       "en": "a cup of tea",
+       "lv": "egy csésze tea",
+       "ipa": "e káp ev tí"
+      },
+      {
+       "id": "x.6",
+       "lv": "Az *a*, *the*, *of*, *to*, *and* kis szavakat a mondatban szintén általában röviden és gyengén ejtjük."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "e",
+   "title": "A néma e a szó végén",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e.0",
+       "lv": "A szó végi e betűt általában nem ejtjük. Az előtte álló magánhangzó gyakran úgy hangzik, mint a betű neve az angol ábécében."
+      },
+      {
+       "id": "e.1",
+       "en": "hat — hate",
+       "lv": "kalap — gyűlölni",
+       "ipa": "hät — hejt"
+      },
+      {
+       "id": "e.2",
+       "en": "win — wine",
+       "lv": "nyerni — bor",
+       "ipa": "win — wájn"
+      },
+      {
+       "id": "e.3",
+       "en": "not — note",
+       "lv": "nem — jegyzet",
+       "ipa": "not — nout"
+      },
+      {
+       "id": "e.4",
+       "en": "cut — cute",
+       "lv": "vágni — aranyos",
+       "ipa": "kát — kjút"
+      },
+      {
+       "id": "e.5",
+       "lv": "Vannak kivételek: *come* (kám), *have* (häv), *give* (giv), *love* (láv)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "burti",
+   "title": "A leggyakoribb betűkapcsolatok",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "b.1",
+       "en": "tree, read",
+       "lv": "fa, olvasni — ee, ea",
+       "ipa": "trí, ríd"
+      },
+      {
+       "id": "b.2",
+       "en": "school, book",
+       "lv": "iskola, könyv — az oo hosszú vagy rövid",
+       "ipa": "szkúl, buk"
+      },
+      {
+       "id": "b.3",
+       "en": "rain, day",
+       "lv": "eső, nap (a hét napja) — ai, ay",
+       "ipa": "rejn, dej"
+      },
+      {
+       "id": "b.4",
+       "en": "night, light",
+       "lv": "éjszaka, fény — igh",
+       "ipa": "nájt, lájt"
+      },
+      {
+       "id": "b.5",
+       "en": "house, brown",
+       "lv": "ház, barna — ou, ow",
+       "ipa": "háusz, bráun"
+      },
+      {
+       "id": "b.6",
+       "en": "snow, boat",
+       "lv": "hó, csónak — ow, oa",
+       "ipa": "sznou, bout"
+      },
+      {
+       "id": "b.7",
+       "en": "draw, autumn",
+       "lv": "rajzolni, ősz (évszak) — aw, au",
+       "ipa": "dró, Ótem"
+      },
+      {
+       "id": "b.8",
+       "en": "bird, nurse",
+       "lv": "madár, ápolónő — ir, ur",
+       "ipa": "bőd, nősz"
+      },
+      {
+       "id": "b.9",
+       "lv": "Itt is vannak kivételek: *bread* (bred) — kenyér, *friend* (frend) — barát."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "a",
+   "title": "Az a betű az *ask*, *bath* szóban",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.0",
+       "lv": "Több gyakori szóban Nagy-Britanniában hosszú á hangot (á:) ejtenek, az USA-ban viszont nagyon nyílt e hangot (ä)."
+      },
+      {
+       "id": "a.1",
+       "en": "ask",
+       "lv": "kérdezni",
+       "ipa": "á:szk"
+      },
+      {
+       "id": "a.2",
+       "en": "bath",
+       "lv": "fürdőkád, fürdés",
+       "ipa": "bá:th"
+      },
+      {
+       "id": "a.3",
+       "en": "class",
+       "lv": "osztály",
+       "ipa": "klá:sz"
+      },
+      {
+       "id": "a.4",
+       "en": "dance",
+       "lv": "táncolni",
+       "ipa": "dá:nsz"
+      },
+      {
+       "id": "a.5",
+       "en": "half",
+       "lv": "fél, valaminek a fele",
+       "ipa": "há:f"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "uzsvars",
+   "title": "Hol van a hangsúly?",
+   "groups": [
+    {
+     "title": "1. Két szótagú főnevek és melléknevek",
+     "items": [
+      {
+       "id": "u1.0",
+       "lv": "A hangsúly általában az első szótagon van, mint a magyarban."
+      },
+      {
+       "id": "u1.1",
+       "en": "table",
+       "lv": "az asztal",
+       "ipa": "TEJbl"
+      },
+      {
+       "id": "u1.2",
+       "en": "garden",
+       "lv": "a kert",
+       "ipa": "GÁ:den"
+      },
+      {
+       "id": "u1.3",
+       "en": "happy",
+       "lv": "boldog",
+       "ipa": "HÄpi"
+      }
+     ]
+    },
+    {
+     "title": "2. Két szótagú igék",
+     "items": [
+      {
+       "id": "u2.0",
+       "lv": "A hangsúly gyakran a második szótagon van, de nem mindig: az *answer* és a *listen* szóban az elsőn."
+      },
+      {
+       "id": "u2.1",
+       "en": "begin",
+       "lv": "elkezdeni",
+       "ipa": "biGIN"
+      },
+      {
+       "id": "u2.2",
+       "en": "forget",
+       "lv": "elfelejteni",
+       "ipa": "feGET"
+      },
+      {
+       "id": "u2.3",
+       "en": "repeat",
+       "lv": "megismételni",
+       "ipa": "riPÍT"
+      }
+     ]
+    },
+    {
+     "title": "3. A -tion és -ic végű szavak",
+     "items": [
+      {
+       "id": "u3.0",
+       "lv": "A hangsúly szinte mindig közvetlenül e végződés előtt van."
+      },
+      {
+       "id": "u3.1",
+       "en": "station",
+       "lv": "állomás",
+       "ipa": "SZTEJsn"
+      },
+      {
+       "id": "u3.2",
+       "en": "information",
+       "lv": "információ",
+       "ipa": "infeMEJsn"
+      },
+      {
+       "id": "u3.3",
+       "en": "music",
+       "lv": "zene",
+       "ipa": "MJÚzik"
+      }
+     ]
+    },
+    {
+     "title": "4. Összetett szavak",
+     "items": [
+      {
+       "id": "u4.0",
+       "lv": "A két szóból álló összetett főnevekben a hangsúly általában az első részen van."
+      },
+      {
+       "id": "u4.1",
+       "en": "bedroom",
+       "lv": "hálószoba",
+       "ipa": "BEDrúm"
+      },
+      {
+       "id": "u4.2",
+       "en": "homework",
+       "lv": "házi feladat",
+       "ipa": "HOUMwők"
+      }
+     ]
+    },
+    {
+     "title": "5. A hangsúly megváltoztatja a jelentést",
+     "items": [
+      {
+       "id": "u5.1",
+       "en": "a present — to present",
+       "lv": "ajándék — bemutatni, átadni",
+       "ipa": "e PREznt — tu priZENT"
+      },
+      {
+       "id": "u5.2",
+       "en": "a record — to record",
+       "lv": "rekord; felvétel — felvenni, rögzíteni",
+       "ipa": "e REkód — tu riKÓD"
+      },
+      {
+       "id": "u5.3",
+       "en": "thirteen — thirty",
+       "lv": "tizenhárom — harminc",
+       "ipa": "thőTÍN — THŐti"
+      },
+      {
+       "id": "u5.4",
+       "lv": "Az angolban a hangsúlyt nem jelölik, és a szabályok alól vannak kivételek. A hangsúlyt a szóval együtt tanuld meg."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gbusa",
+   "title": "Nagy-Britannia és az USA",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "z.0",
+       "lv": "A brit és az amerikai kiejtés legfontosabb különbségei. Mindkettő helyes, de válaszd az egyiket."
+      },
+      {
+       "id": "z.1",
+       "en": "door",
+       "lv": "ajtó: Nagy-Britanniában (dó), az USA-ban (dór)"
+      },
+      {
+       "id": "z.2",
+       "en": "not",
+       "lv": "nem: Nagy-Britanniában (not), az USA-ban (ná:t)"
+      },
+      {
+       "id": "z.3",
+       "en": "ask",
+       "lv": "kérdezni: Nagy-Britanniában (á:szk), az USA-ban (äszk)"
+      },
+      {
+       "id": "z.4",
+       "en": "new",
+       "lv": "új: Nagy-Britanniában (njú), az USA-ban (nú)"
+      },
+      {
+       "id": "z.5",
+       "en": "water",
+       "lv": "víz: Nagy-Britanniában (WÓtá), az USA-ban (WÓder)"
+      },
+      {
+       "id": "z.6",
+       "en": "tomato",
+       "lv": "paradicsom: Nagy-Britanniában (teMÁ:tou), az USA-ban (teMEJdou)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "lekcijas",
+   "title": "Kiejtési megjegyzések az 1. és a 2. leckéhez",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "l.1",
+       "lv": "*come* (kám): az o betű itt rövid á-nak hangzik, a szó végi e betűt nem ejtjük."
+      },
+      {
+       "id": "l.2",
+       "lv": "*go* (gou), de *do* (dú): egy betű, két hang."
+      },
+      {
+       "id": "l.3",
+       "lv": "*goes* (gouz), de *does* (dáz)."
+      },
+      {
+       "id": "l.4",
+       "lv": "*work* (wők): a w utáni or gyakran hosszú ő-nek hangzik."
+      },
+      {
+       "id": "l.5",
+       "lv": "*ask* (á:szk) és *answer* (Á:Nszá): hosszú á. Az *answer* szóban a w betűt nem ejtjük."
+      },
+      {
+       "id": "l.6",
+       "lv": "*draw* (dró): az aw hosszú ó-nak hangzik."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kopsavilkums",
+   "title": "Összefoglalás",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s.1",
+       "lv": "A magánhangzó hossza és hangzása megváltoztatja a jelentést: *ship* — *sheep*, *man* — *men*."
+      },
+      {
+       "id": "s.2",
+       "lv": "A hangsúlytalan magánhangzót röviden és elmosódottan ejtjük: *about*, *teacher*."
+      },
+      {
+       "id": "s.3",
+       "lv": "A szó végi néma e megváltoztatja az előző magánhangzót: *hat* — *hate*."
+      },
+      {
+       "id": "s.4",
+       "lv": "A főnevekben a hangsúly többnyire a szó elején van, az igékben gyakran a második szótagon."
+      },
+      {
+       "id": "s.5",
+       "lv": "Nagy-Britanniában a magánhangzó utáni r betűt nem ejtik, ha nem másik magánhangzó követi: *car* (ká:), *door* (dó)."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

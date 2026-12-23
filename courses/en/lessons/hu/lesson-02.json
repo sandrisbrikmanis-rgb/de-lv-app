@@ -1,0 +1,545 @@
+{
+ "id": "lesson2",
+ "title": "2. lecke",
+ "subtitle": "Párbeszédek, szavak, kiejtés, nyelvtan és fordítás",
+ "intro": "Második lecke: párbeszédek, szavak, kiejtés, nyelvtan és fordítás. Itt az 1. lecke szavai is ismétlődnek.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Párbeszédek / mondatok",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Are you playing? No, I am not playing; I am working.",
+       "lv": "Játszol? Nem, nem játszom, dolgozom."
+      },
+      {
+       "id": "d.2",
+       "en": "Paul is not asking; he is working.",
+       "lv": "Paul nem kérdez, hanem dolgozik."
+      },
+      {
+       "id": "d.3",
+       "en": "Are you working? No, I am not working; I am singing.",
+       "lv": "Dolgozol? Nem, nem dolgozom, énekelek."
+      },
+      {
+       "id": "d.4",
+       "en": "What is Paul doing? He is playing.",
+       "lv": "Mit csinál Paul? Játszik."
+      },
+      {
+       "id": "d.5",
+       "en": "What is Mary doing? She is singing.",
+       "lv": "Mit csinál Mary? Énekel."
+      },
+      {
+       "id": "d.6",
+       "en": "Paul is playing, but Mary is singing.",
+       "lv": "Paul játszik, de Mary énekel."
+      },
+      {
+       "id": "d.7",
+       "en": "Are you singing? No, we are not singing; we are working.",
+       "lv": "Énekeltek? Nem, nem énekelünk, dolgozunk."
+      },
+      {
+       "id": "d.8",
+       "en": "What are Paul and Mary doing? They are asking. They are not answering.",
+       "lv": "Mit csinál Paul és Mary? Kérdeznek. Nem válaszolnak."
+      },
+      {
+       "id": "d.9",
+       "en": "Who is working? We are working. We are doing sums and drawing.",
+       "lv": "Ki dolgozik? Mi dolgozunk. Számolunk és rajzolunk."
+      },
+      {
+       "id": "d.10",
+       "en": "They are coming, asking, answering, working, playing, singing and going.",
+       "lv": "Jönnek, kérdeznek, válaszolnak, dolgoznak, játszanak, énekelnek és mennek."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Szavak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "play",
+       "lv": "játszani",
+       "ipa": "plej"
+      },
+      {
+       "id": "v.2",
+       "en": "no",
+       "lv": "nem",
+       "ipa": "nou"
+      },
+      {
+       "id": "v.3",
+       "en": "not",
+       "lv": "nem",
+       "ipa": "not"
+      },
+      {
+       "id": "v.4",
+       "en": "work",
+       "lv": "dolgozni",
+       "ipa": "wők"
+      },
+      {
+       "id": "v.5",
+       "en": "ask",
+       "lv": "kérdezni",
+       "ipa": "á:szk"
+      },
+      {
+       "id": "v.6",
+       "en": "what is he / she doing?",
+       "lv": "mit csinál?",
+       "ipa": "wot iz hí / sí DÚing"
+      },
+      {
+       "id": "v.7",
+       "en": "what are they doing?",
+       "lv": "mit csinálnak?",
+       "ipa": "wot á: dhej DÚing"
+      },
+      {
+       "id": "v.8",
+       "en": "but",
+       "lv": "de",
+       "ipa": "bát"
+      },
+      {
+       "id": "v.9",
+       "en": "answer",
+       "lv": "válaszolni",
+       "ipa": "Á:Nszá"
+      },
+      {
+       "id": "v.10",
+       "en": "do sums",
+       "lv": "számolni (műveleteket végezni)",
+       "ipa": "dú számz"
+      },
+      {
+       "id": "v.11",
+       "en": "draw",
+       "lv": "rajzolni",
+       "ipa": "dró"
+      },
+      {
+       "id": "v.12",
+       "en": "Mary",
+       "lv": "Mary",
+       "ipa": "MEÁri"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Kiejtés",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "A szó végén és mássalhangzó előtt a brit kiejtésben az r nem hallható: *work* (wők), *answer* (Á:Nszá)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Az *answer* szóban a w betűt sem ejtjük. A *what* szó wh betűit w-nek ejtjük: (wot)."
+      },
+      {
+       "id": "i.3",
+       "lv": "A *no* szóban az o betű ou-nak hangzik: (nou). A *not* szóban rövid o: (not)."
+      },
+      {
+       "id": "i.4",
+       "lv": "A zárójelben a dh zöngés hang, amelyet a felső fogakhoz érintett nyelvheggyel ejtünk; nem d és h egymás után: *they* (dhej)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Nyelvtan",
+   "groups": [
+    {
+     "title": "1. Az -s és az -ing végződés",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "A *he* és *she* után az egyszerű jelen időben -s a végződés: *plays*, *works*, *asks*, *answers*, *draws*. Arról, ami most történik, így beszélünk: *am*, *is* vagy *are* + -ing: *playing*, *working*, *asking*, *answering*, *drawing*, *doing*."
+      }
+     ]
+    },
+    {
+     "title": "*answer* — válaszolni",
+     "id": "g-resp",
+     "items": [
+      {
+       "id": "g2.1",
+       "en": "I answer",
+       "lv": "én válaszolok"
+      },
+      {
+       "id": "g2.2",
+       "en": "you answer",
+       "lv": "te válaszolsz"
+      },
+      {
+       "id": "g2.3",
+       "en": "he / she answers",
+       "lv": "ő válaszol"
+      },
+      {
+       "id": "g2.4",
+       "en": "we answer",
+       "lv": "mi válaszolunk"
+      },
+      {
+       "id": "g2.5",
+       "en": "you answer",
+       "lv": "ti válaszoltok"
+      },
+      {
+       "id": "g2.6",
+       "en": "they answer",
+       "lv": "ők válaszolnak"
+      }
+     ]
+    },
+    {
+     "title": "*work* — dolgozni",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "I work",
+       "lv": "én dolgozom"
+      },
+      {
+       "id": "g3.2",
+       "en": "you work",
+       "lv": "te dolgozol"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she works",
+       "lv": "ő dolgozik"
+      },
+      {
+       "id": "g3.4",
+       "en": "we work",
+       "lv": "mi dolgozunk"
+      },
+      {
+       "id": "g3.5",
+       "en": "you work",
+       "lv": "ti dolgoztok"
+      },
+      {
+       "id": "g3.6",
+       "en": "they work",
+       "lv": "ők dolgoznak"
+      }
+     ]
+    },
+    {
+     "title": "*do* — csinálni",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "A *he* és *she* után -es végződést írunk: *does*. A kiejtés is megváltozik: *do* (dú), de *does* (dáz)."
+      },
+      {
+       "id": "g4.1",
+       "en": "I do",
+       "lv": "én csinálok"
+      },
+      {
+       "id": "g4.2",
+       "en": "you do",
+       "lv": "te csinálsz"
+      },
+      {
+       "id": "g4.3",
+       "en": "he / she does",
+       "lv": "ő csinál"
+      },
+      {
+       "id": "g4.4",
+       "en": "we do",
+       "lv": "mi csinálunk"
+      },
+      {
+       "id": "g4.5",
+       "en": "you do",
+       "lv": "ti csináltok"
+      },
+      {
+       "id": "g4.6",
+       "en": "they do",
+       "lv": "ők csinálnak"
+      }
+     ]
+    },
+    {
+     "title": "*play* — játszani",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "Ami most történik, azt -ing végződéssel fejezzük ki: *I am playing.* Ami gyakran vagy általában történik, azt e táblázat alakjaival: *I play.*"
+      },
+      {
+       "id": "g5.1",
+       "en": "I play",
+       "lv": "én játszom"
+      },
+      {
+       "id": "g5.2",
+       "en": "you play",
+       "lv": "te játszol"
+      },
+      {
+       "id": "g5.3",
+       "en": "he / she plays",
+       "lv": "ő játszik"
+      },
+      {
+       "id": "g5.4",
+       "en": "we play",
+       "lv": "mi játszunk"
+      },
+      {
+       "id": "g5.5",
+       "en": "you play",
+       "lv": "ti játszotok"
+      },
+      {
+       "id": "g5.6",
+       "en": "they play",
+       "lv": "ők játszanak"
+      }
+     ]
+    },
+    {
+     "title": "2. A kérdőszó",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "A kérdőszó, például a *what* — mit? vagy a *who* — ki?, a mondat elején áll. A *what* után *am*, *is* vagy *are* következik, majd a személy, a végén pedig az -ing végű szó."
+      },
+      {
+       "id": "g6.2",
+       "en": "What are you doing?",
+       "lv": "Mit csinálsz?"
+      },
+      {
+       "id": "g6.3",
+       "en": "What is he doing?",
+       "lv": "Mit csinál?"
+      },
+      {
+       "id": "g6.4",
+       "en": "What is she doing?",
+       "lv": "Mit csinál ő (nő)?"
+      },
+      {
+       "id": "g6.5",
+       "en": "What are they doing?",
+       "lv": "Mit csinálnak ők?"
+      }
+     ]
+    },
+    {
+     "title": "3. Tagadás a *not* szóval",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Ha a mondatban *am*, *is* vagy *are* van, a *not* közvetlenül utána áll."
+      },
+      {
+       "id": "g7.2",
+       "en": "He is not coming.",
+       "lv": "Ő nem jön."
+      },
+      {
+       "id": "g7.3",
+       "en": "They are not singing.",
+       "lv": "Nem énekelnek."
+      },
+      {
+       "id": "g7.4",
+       "lv": "Beszélgetésben rövidítünk: *I'm not*, *he isn't*, *they aren't*."
+      },
+      {
+       "id": "g7.5",
+       "lv": "Az egyszerű jelen időben azt mondjuk: *do not* (röviden *don't*), a *he* és *she* után pedig: *does not* (röviden *doesn't*). Az ige ilyenkor -s nélkül áll."
+      },
+      {
+       "id": "g7.6",
+       "en": "I do not play.",
+       "lv": "Nem játszom (nem szoktam játszani)."
+      },
+      {
+       "id": "g7.7",
+       "en": "He does not play.",
+       "lv": "Nem játszik (nem szokott játszani)."
+      },
+      {
+       "id": "g7.8",
+       "lv": "A *no* a felelet elején álló „nem”, a *not* pedig a mondaton belüli „nem”. A válaszban gyakran mindkettő szerepel."
+      },
+      {
+       "id": "g7.9",
+       "en": "No, I am not playing.",
+       "lv": "Nem, nem játszom."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Fordítsd le",
+   "intro": "Mondd el angolul, mi történik éppen most. A kártyán utána megjelenik a válasz.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Ki kérdez?",
+       "en": "Who is asking?",
+       "also": [
+        "Who's asking?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Paul kérdez.",
+       "en": "Paul is asking."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Ők kérdeznek.",
+       "en": "They are asking.",
+       "also": [
+        "They're asking."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Paul válaszol?",
+       "en": "Is Paul answering?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Nem, ő nem válaszol, hanem kérdez.",
+       "en": "No, he is not answering; he is asking.",
+       "also": [
+        "No, he isn't answering; he's asking.",
+        "No, he's not answering; he's asking."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Paul és Mary énekel?",
+       "en": "Are Paul and Mary singing?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Nem, nem énekelnek, hanem számolnak.",
+       "en": "No, they are not singing; they are doing sums.",
+       "also": [
+        "No, they aren't singing; they're doing sums.",
+        "No, they're not singing; they're doing sums."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Mit csinálsz?",
+       "en": "What are you doing?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Állok és énekelek.",
+       "en": "I am standing and singing.",
+       "also": [
+        "I'm standing and singing."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Rajzoltok?",
+       "en": "Are you drawing?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Igen, rajzolunk, Mary viszont játszik.",
+       "en": "Yes, we are drawing, but Mary is playing.",
+       "also": [
+        "Yes, we're drawing, but Mary is playing."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Mit csináltok?",
+       "en": "What are you doing?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Jövünk és válaszolunk.",
+       "en": "We are coming and answering.",
+       "also": [
+        "We're coming and answering."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Ki megy?",
+       "en": "Who is going?",
+       "also": [
+        "Who's going?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Mi megyünk.",
+       "en": "We are going.",
+       "also": [
+        "We're going."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

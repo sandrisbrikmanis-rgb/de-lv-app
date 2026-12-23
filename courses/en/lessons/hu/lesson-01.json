@@ -1,0 +1,567 @@
+{
+ "id": "lesson1",
+ "title": "1. lecke",
+ "subtitle": "Igék jelen időben, szavak, nyelvtan és fordítás",
+ "intro": "Első lecke: igék jelen időben, szavak, kiejtés, nyelvtan és fordítás.",
+ "sections": [
+  {
+   "key": "verbi",
+   "title": "Igék jelen időben",
+   "intro": "Az igék és jelen idejű alakjaik.",
+   "groups": [
+    {
+     "title": "*come* — jönni",
+     "items": [
+      {
+       "id": "k1.1",
+       "en": "I come",
+       "lv": "én jövök"
+      },
+      {
+       "id": "k1.2",
+       "en": "you come",
+       "lv": "te jössz"
+      },
+      {
+       "id": "k1.3",
+       "en": "he / she comes",
+       "lv": "ő jön"
+      },
+      {
+       "id": "k1.4",
+       "en": "we come",
+       "lv": "mi jövünk"
+      },
+      {
+       "id": "k1.5",
+       "en": "you come",
+       "lv": "ti jöttök"
+      },
+      {
+       "id": "k1.6",
+       "en": "they come",
+       "lv": "ők jönnek"
+      }
+     ]
+    },
+    {
+     "title": "*go* — menni",
+     "items": [
+      {
+       "id": "k2.1",
+       "en": "I go",
+       "lv": "én megyek"
+      },
+      {
+       "id": "k2.2",
+       "en": "you go",
+       "lv": "te mész"
+      },
+      {
+       "id": "k2.3",
+       "en": "he / she goes",
+       "lv": "ő megy"
+      },
+      {
+       "id": "k2.4",
+       "en": "we go",
+       "lv": "mi megyünk"
+      },
+      {
+       "id": "k2.5",
+       "en": "you go",
+       "lv": "ti mentek"
+      },
+      {
+       "id": "k2.6",
+       "en": "they go",
+       "lv": "ők mennek"
+      }
+     ]
+    },
+    {
+     "title": "*stand* — állni",
+     "items": [
+      {
+       "id": "k3.1",
+       "en": "I stand",
+       "lv": "én állok"
+      },
+      {
+       "id": "k3.2",
+       "en": "you stand",
+       "lv": "te állsz"
+      },
+      {
+       "id": "k3.3",
+       "en": "he / she stands",
+       "lv": "ő áll"
+      },
+      {
+       "id": "k3.4",
+       "en": "we stand",
+       "lv": "mi állunk"
+      },
+      {
+       "id": "k3.5",
+       "en": "you stand",
+       "lv": "ti álltok"
+      },
+      {
+       "id": "k3.6",
+       "en": "they stand",
+       "lv": "ők állnak"
+      }
+     ]
+    },
+    {
+     "title": "*sing* — énekelni",
+     "items": [
+      {
+       "id": "k4.1",
+       "en": "I sing",
+       "lv": "én énekelek"
+      },
+      {
+       "id": "k4.2",
+       "en": "you sing",
+       "lv": "te énekelsz"
+      },
+      {
+       "id": "k4.3",
+       "en": "he / she sings",
+       "lv": "ő énekel"
+      },
+      {
+       "id": "k4.4",
+       "en": "we sing",
+       "lv": "mi énekelünk"
+      },
+      {
+       "id": "k4.5",
+       "en": "you sing",
+       "lv": "ti énekeltek"
+      },
+      {
+       "id": "k4.6",
+       "en": "they sing",
+       "lv": "ők énekelnek"
+      }
+     ]
+    },
+    {
+     "title": "Példák",
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Arról, ami éppen most történik, angolul az *am*, *is* vagy *are* szóval és az ige -ing végű alakjával beszélünk. A magyarázatot a „Nyelvtan” részben találod."
+      },
+      {
+       "id": "p.1",
+       "en": "Are you standing? Yes, I am standing.",
+       "lv": "Állsz? Igen, állok."
+      },
+      {
+       "id": "p.2",
+       "en": "Is Albert standing? Yes, he is standing.",
+       "lv": "Albert áll? Igen, áll."
+      },
+      {
+       "id": "p.3",
+       "en": "Is Martha standing? Yes, she is standing.",
+       "lv": "Martha áll? Igen, áll."
+      },
+      {
+       "id": "p.4",
+       "en": "Who is coming and singing? Albert and Martha are coming and singing.",
+       "lv": "Ki jön és énekel? Albert és Martha jön és énekel."
+      },
+      {
+       "id": "p.5",
+       "en": "Are you going? Yes, we are going.",
+       "lv": "Mentek? Igen, megyünk."
+      },
+      {
+       "id": "p.6",
+       "en": "Who is standing and singing? Albert and Martha are standing and singing.",
+       "lv": "Ki áll és énekel? Albert és Martha áll és énekel."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Szavak",
+   "intro": "A szavak hozzávetőleges kiejtése zárójelben, magyar betűkkel szerepel. Ha a szó több szótagból áll, a hangsúlyos szótagot nagybetűkkel írjuk, mert az angolban a hangsúly nem mindig az első szótagon van. Az á itt rövid hang; ha kettőspont áll utána (á:), hosszan ejtsd. A w, az ä, az ng, a th és a dh különleges angol hangokat jelöl; ezeket az első leckékben magyarázzuk el. Ez a következő leckékre is érvényes.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "we",
+       "lv": "mi",
+       "ipa": "wí"
+      },
+      {
+       "id": "v.2",
+       "lv": "A w betűt nagyon rövid u-nak ejtjük, kerekített ajkakkal, nem úgy, mint a magyar v-t. A zárójelben w-vel jelöljük."
+      },
+      {
+       "id": "v.3",
+       "en": "come",
+       "lv": "jönni",
+       "ipa": "kám"
+      },
+      {
+       "id": "v.4",
+       "en": "go",
+       "lv": "menni",
+       "ipa": "gou"
+      },
+      {
+       "id": "v.5",
+       "en": "stand",
+       "lv": "állni",
+       "ipa": "sztänd"
+      },
+      {
+       "id": "v.6",
+       "en": "sing",
+       "lv": "énekelni",
+       "ipa": "szing"
+      },
+      {
+       "id": "v.7",
+       "en": "you come",
+       "lv": "te jössz",
+       "ipa": "jú kám"
+      },
+      {
+       "id": "v.8",
+       "en": "he comes",
+       "lv": "ő (férfi) jön",
+       "ipa": "hí kámz"
+      },
+      {
+       "id": "v.9",
+       "en": "she comes",
+       "lv": "ő (nő) jön",
+       "ipa": "sí kámz"
+      },
+      {
+       "id": "v.10",
+       "en": "who?",
+       "lv": "ki?",
+       "ipa": "hú"
+      },
+      {
+       "id": "v.11",
+       "en": "yes",
+       "lv": "igen",
+       "ipa": "jesz"
+      },
+      {
+       "id": "v.12",
+       "en": "and",
+       "lv": "és",
+       "ipa": "änd"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Kiejtés",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "A szavak helyes kiejtését, magyar betűkkel leírva, a leckékben találod."
+      },
+      {
+       "id": "i.2",
+       "lv": "Az angolban a szavakat gyakran másképp írják, mint ahogy ejtik, ezért a kiejtést a szóval együtt tanuld meg: *come* (kám), *who* (hú)."
+      },
+      {
+       "id": "i.3",
+       "lv": "A zárójelben az ä nagyon nyílt e, nyíltabb, mint a magyar „ember” szó e hangja: *stand* (sztänd), *and* (änd)."
+      },
+      {
+       "id": "i.4",
+       "lv": "A szó végi ng betűket egyetlen orrhangnak ejtjük, mint a magyar „hang” szó végén, de a g-t külön nem halljuk: *sing* (szing), *singing* (SZINGing)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Nyelvtan",
+   "groups": [
+    {
+     "title": "Főnévi igenév",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Az ige alapalakja. Az angolban nincs külön végződése, mint a magyar -ni. Más igék után és a szójegyzékekben gyakran *to* áll előtte."
+      },
+      {
+       "id": "g1.2",
+       "en": "to come, to go, to stand, to sing",
+       "lv": "jönni, menni, állni, énekelni"
+      }
+     ]
+    },
+    {
+     "title": "A jelen idő végződései",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Az egyszerű jelen időben szinte minden személyben az alapalak áll. Az -s végződést csak akkor tesszük hozzá, ha a cselekvő *he*, *she*, *it* vagy egyetlen ember vagy dolog: *he sings*, *Martha sings*."
+      },
+      {
+       "id": "g2.2",
+       "en": "sing",
+       "lv": "én énekelek, te énekelsz, mi énekelünk, ti énekeltek, ők énekelnek"
+      },
+      {
+       "id": "g2.3",
+       "en": "sing + s = sings",
+       "lv": "ő énekel"
+      },
+      {
+       "id": "g2.4",
+       "en": "go + es = goes",
+       "lv": "ő megy"
+      },
+      {
+       "id": "g2.5",
+       "lv": "Ezt a jelen időt (*I sing*) arra használjuk, ami gyakran, általában vagy mindig történik: *Martha sings.* — Martha énekel (szokott énekelni)."
+      }
+     ]
+    },
+    {
+     "title": "Mi történik éppen most?",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Arról, ami ebben a pillanatban történik, így beszélünk: *am*, *is* vagy *are* + az ige -ing végű alakja. A magyarban mindkét esetben ugyanazt a jelen időt használjuk."
+      },
+      {
+       "id": "g3.2",
+       "en": "I am singing",
+       "lv": "én (most) énekelek"
+      },
+      {
+       "id": "g3.3",
+       "en": "you are singing",
+       "lv": "te (most) énekelsz"
+      },
+      {
+       "id": "g3.4",
+       "en": "he / she is singing",
+       "lv": "ő (most) énekel"
+      },
+      {
+       "id": "g3.5",
+       "en": "we are singing",
+       "lv": "mi (most) énekelünk"
+      },
+      {
+       "id": "g3.6",
+       "en": "you are singing",
+       "lv": "ti (most) énekeltek"
+      },
+      {
+       "id": "g3.7",
+       "en": "they are singing",
+       "lv": "ők (most) énekelnek"
+      },
+      {
+       "id": "g3.8",
+       "lv": "A *come* szó végi e betűje az -ing előtt kiesik: *come* → *coming*."
+      },
+      {
+       "id": "g3.9",
+       "lv": "Beszélgetésben rövidítünk: *I'm*, *you're*, *he's*, *she's*, *we're*, *they're*."
+      }
+     ]
+    },
+    {
+     "title": "Kérdő mondatok",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Ha a mondatban *am*, *is* vagy *are* van, kérdésben ez a szó a személy elé kerül."
+      },
+      {
+       "id": "g4.2",
+       "en": "You are coming. Are you coming?",
+       "lv": "Te jössz. Jössz?"
+      },
+      {
+       "id": "g4.3",
+       "en": "He is singing. Is he singing?",
+       "lv": "Ő énekel. Ő énekel?"
+      },
+      {
+       "id": "g4.4",
+       "lv": "Az egyszerű jelen időben a kérdés a *do* szóval kezdődik, *he* vagy *she* esetén pedig a *does* szóval. Az ige ilyenkor -s nélkül áll."
+      },
+      {
+       "id": "g4.5",
+       "en": "You sing. Do you sing?",
+       "lv": "Te énekelsz. Szoktál énekelni?"
+      },
+      {
+       "id": "g4.6",
+       "en": "He sings. Does he sing?",
+       "lv": "Ő énekel. Ő énekel?"
+      },
+      {
+       "id": "g4.7",
+       "lv": "Ha a *who* — ki? szóval kérdezünk, a szórend nem változik: *Who is singing?* — Ki énekel?"
+      }
+     ]
+    },
+    {
+     "title": "A személyes névmást nem szabad elhagyni",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Magyarul mondhatjuk azt, hogy „Jövök”. Angolul a személyt is mindig ki kell mondani, mert a végződés nem mutatja: *I am coming.*"
+      },
+      {
+       "id": "g5.2",
+       "en": "Are you coming? Yes, I am coming.",
+       "lv": "Jössz? Igen, jövök."
+      }
+     ]
+    },
+    {
+     "title": "A személyek közti különbség",
+     "items": [
+      {
+       "id": "g6.1",
+       "en": "he comes",
+       "lv": "ő (férfi) jön"
+      },
+      {
+       "id": "g6.2",
+       "en": "she comes",
+       "lv": "ő (nő) jön"
+      },
+      {
+       "id": "g6.3",
+       "en": "they come",
+       "lv": "ők jönnek (férfiak vagy nők)"
+      },
+      {
+       "id": "g6.4",
+       "lv": "A *you* jelentése lehet „te”, „ti”, valamint az udvarias „Ön” és „Önök” is. A jelentés a helyzetből derül ki."
+      },
+      {
+       "id": "g6.5",
+       "lv": "Az *I* — én — szót mindig nagybetűvel írjuk, a mondat közepén is."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Fordítsd le",
+   "intro": "Mondd el angolul, mi történik éppen most. A kártyán utána megjelenik a válasz.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Jössz?",
+       "en": "Are you coming?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Igen, jövök.",
+       "en": "Yes, I am coming.",
+       "also": [
+        "Yes, I'm coming."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Ki énekel?",
+       "en": "Who is singing?",
+       "also": [
+        "Who's singing?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Martha énekel.",
+       "en": "Martha is singing."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Ők mennek?",
+       "en": "Are they going?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Igen, ők mennek.",
+       "en": "Yes, they are going.",
+       "also": [
+        "Yes, they're going."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Ő áll?",
+       "en": "Is he standing?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Igen, ő áll.",
+       "en": "Yes, he is standing.",
+       "also": [
+        "Yes, he's standing."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Mi megyünk.",
+       "en": "We are going.",
+       "also": [
+        "We're going."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ti mentek?",
+       "en": "Are you going?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Albert és Martha jön-megy.",
+       "en": "Albert and Martha are coming and going."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

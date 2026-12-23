@@ -1,0 +1,950 @@
+{
+ "id": "lesson20",
+ "title": "20. lecke",
+ "subtitle": "the house, emeletek, made of (miből), into / out of",
+ "intro": "Huszadik lecke: a ház, az emeletek, a sorszámnevek, az anyag kifejezése a made of szerkezettel és az időhatározók.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Szöveg / Olvasás",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "This house is tall.",
+       "lv": "Ez a ház magas."
+      },
+      {
+       "id": "d.2",
+       "en": "It has four floors.",
+       "lv": "Négy szintje van."
+      },
+      {
+       "id": "d.3",
+       "en": "There are windows and doors in the outside walls.",
+       "lv": "A külső falakon ablakok és ajtók vannak."
+      },
+      {
+       "id": "d.4",
+       "en": "The outside walls are made of stone.",
+       "lv": "A külső falak kőből vannak."
+      },
+      {
+       "id": "d.5",
+       "en": "The inside walls and the doors are made of wood.",
+       "lv": "A belső falak és az ajtók fából vannak."
+      },
+      {
+       "id": "d.6",
+       "en": "The windows are made of glass.",
+       "lv": "Az ablakok üvegből vannak."
+      },
+      {
+       "id": "d.7",
+       "en": "There are ten flats in the house.",
+       "lv": "A házban tíz lakás van."
+      },
+      {
+       "id": "d.8",
+       "en": "Each flat has three rooms, a hall and a kitchen.",
+       "lv": "Minden lakásban három szoba, egy előszoba és egy konyha van."
+      },
+      {
+       "id": "d.9",
+       "en": "Under the roof there is an attic.",
+       "lv": "A tető alatt padlás van."
+      },
+      {
+       "id": "d.10",
+       "en": "Under the house there is a cellar.",
+       "lv": "A ház alatt pince van."
+      },
+      {
+       "id": "d.11",
+       "en": "There are three chimneys on the roof.",
+       "lv": "A tetőn három kémény van."
+      },
+      {
+       "id": "d.12",
+       "en": "The chimney sweep is climbing onto the roof. He is cleaning the chimneys.",
+       "lv": "A kéményseprő felmászik a tetőre. A kéményeket tisztítja."
+      },
+      {
+       "id": "d.13",
+       "en": "The city has many houses.",
+       "lv": "A városban sok ház van."
+      },
+      {
+       "id": "d.14",
+       "en": "There are many flats in the houses.",
+       "lv": "A házakban sok lakás van."
+      },
+      {
+       "id": "d.15",
+       "en": "Many people live in the flats.",
+       "lv": "A lakásokban sok ember él."
+      },
+      {
+       "id": "d.16",
+       "en": "All the people work.",
+       "lv": "Minden ember dolgozik."
+      },
+      {
+       "id": "d.17",
+       "en": "All the people have to work.",
+       "lv": "Minden embernek dolgoznia kell."
+      },
+      {
+       "id": "d.18",
+       "en": "We live on the third floor.",
+       "lv": "A harmadik emeleten lakunk."
+      },
+      {
+       "id": "d.19",
+       "en": "I have to carry the firewood up to the third floor.",
+       "lv": "Fel kell vinnem a tűzifát a harmadik emeletre."
+      },
+      {
+       "id": "d.20",
+       "en": "I am carrying the firewood to the kitchen.",
+       "lv": "A fát a konyhába viszem."
+      },
+      {
+       "id": "d.21",
+       "en": "I am putting the firewood into the stove.",
+       "lv": "A fát a kályhába teszem."
+      },
+      {
+       "id": "d.22",
+       "en": "I am lighting the firewood.",
+       "lv": "Meggyújtom a fát."
+      },
+      {
+       "id": "d.23",
+       "en": "Soon the firewood is burning with a clear, bright flame.",
+       "lv": "A fa hamarosan világos, fényes lánggal ég."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Szavak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "the house",
+       "lv": "a ház",
+       "ipa": "dhe háusz"
+      },
+      {
+       "id": "v.2",
+       "en": "the floor",
+       "lv": "az emelet, a szint; a padló",
+       "ipa": "dhe fló"
+      },
+      {
+       "id": "v.3",
+       "en": "the stone wall",
+       "lv": "a kőfal",
+       "ipa": "dhe sztoun wól"
+      },
+      {
+       "id": "v.4",
+       "en": "the stone",
+       "lv": "a kő",
+       "ipa": "dhe sztoun"
+      },
+      {
+       "id": "v.5",
+       "en": "the wood",
+       "lv": "a fa (anyag)",
+       "ipa": "dhe wud"
+      },
+      {
+       "id": "v.6",
+       "en": "the firewood",
+       "lv": "a tűzifa",
+       "ipa": "dhe FÁJewud"
+      },
+      {
+       "id": "v.7",
+       "en": "the glass",
+       "lv": "az üveg",
+       "ipa": "dhe glá:sz"
+      },
+      {
+       "id": "v.8",
+       "en": "made of glass",
+       "lv": "üvegből",
+       "ipa": "mejd ov glá:sz"
+      },
+      {
+       "id": "v.9",
+       "en": "the flat",
+       "lv": "a lakás",
+       "ipa": "dhe flät"
+      },
+      {
+       "id": "v.10",
+       "en": "the hall",
+       "lv": "az előszoba",
+       "ipa": "dhe hól"
+      },
+      {
+       "id": "v.11",
+       "en": "the kitchen",
+       "lv": "a konyha",
+       "ipa": "dhe KIcsin"
+      },
+      {
+       "id": "v.12",
+       "en": "the roof",
+       "lv": "a tető",
+       "ipa": "dhe rúf"
+      },
+      {
+       "id": "v.13",
+       "en": "the attic",
+       "lv": "a padlás",
+       "ipa": "dhí ÄTik"
+      },
+      {
+       "id": "v.14",
+       "en": "the cellar",
+       "lv": "a pince",
+       "ipa": "dhe SZElá"
+      },
+      {
+       "id": "v.15",
+       "en": "the chimney",
+       "lv": "a kémény",
+       "ipa": "dhe CSIMni"
+      },
+      {
+       "id": "v.16",
+       "en": "the chimney sweep",
+       "lv": "a kéményseprő",
+       "ipa": "dhe CSIMni szwíp"
+      },
+      {
+       "id": "v.17",
+       "en": "the city",
+       "lv": "a város",
+       "ipa": "dhe SZIti"
+      },
+      {
+       "id": "v.18",
+       "en": "live",
+       "lv": "élni",
+       "ipa": "liv"
+      },
+      {
+       "id": "v.19",
+       "en": "carry",
+       "lv": "vinni",
+       "ipa": "KÄri"
+      },
+      {
+       "id": "v.20",
+       "en": "climb",
+       "lv": "felmászni, felmenni",
+       "ipa": "klájm"
+      },
+      {
+       "id": "v.21",
+       "en": "put into",
+       "lv": "betenni, bedugni",
+       "ipa": "put INtu"
+      },
+      {
+       "id": "v.22",
+       "en": "the stove",
+       "lv": "a kályha",
+       "ipa": "dhe sztouv"
+      },
+      {
+       "id": "v.23",
+       "en": "light",
+       "lv": "meggyújtani",
+       "ipa": "lájt"
+      },
+      {
+       "id": "v.24",
+       "en": "soon",
+       "lv": "hamarosan",
+       "ipa": "szún"
+      },
+      {
+       "id": "v.25",
+       "en": "burn",
+       "lv": "égni",
+       "ipa": "bőn"
+      },
+      {
+       "id": "v.26",
+       "en": "the flame",
+       "lv": "a láng",
+       "ipa": "dhe flejm"
+      },
+      {
+       "id": "v.27",
+       "en": "clear",
+       "lv": "tiszta, világos",
+       "ipa": "kliá"
+      },
+      {
+       "id": "v.28",
+       "en": "bright",
+       "lv": "fényes, világos",
+       "ipa": "brájt"
+      },
+      {
+       "id": "v.29",
+       "en": "the door",
+       "lv": "az ajtó",
+       "ipa": "dhe dó"
+      },
+      {
+       "id": "v.30",
+       "en": "the window",
+       "lv": "az ablak",
+       "ipa": "dhe WINdou"
+      },
+      {
+       "id": "v.31",
+       "en": "the person, the people",
+       "lv": "az ember, az emberek",
+       "ipa": "dhe PŐszen, dhe PÍpl"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Nyelvtan",
+   "groups": [
+    {
+     "title": "Emelet és lakás",
+     "id": "g-stavs",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Nagy-Britanniában a földszint *the ground floor*, az első emelet pedig *the first floor*, vagyis ugyanúgy számolnak, mint a magyarban. Ezért a „harmadik emelet” angolul *the third floor*. Az USA-ban viszont már a földszint az első szint, ezért ott minden szám eggyel nagyobb."
+      },
+      {
+       "id": "g1.2",
+       "en": "We live on the third floor.",
+       "lv": "A harmadik emeleten lakunk."
+      },
+      {
+       "id": "g1.3",
+       "en": "The flat has three rooms.",
+       "lv": "A lakásban három szoba van."
+      },
+      {
+       "id": "g1.4",
+       "lv": "Emeleten — *on*: *on the third floor*. Lakásban — *in*: *in the flat*. A *floor* azt is jelenti, hogy „padló”."
+      }
+     ]
+    },
+    {
+     "title": "Sorszámnevek",
+     "id": "g-karta",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "A sorszámnevet általában -th végződéssel képezzük: *four* → *fourth*. Az első hármat meg kell tanulni. Előttük általában *the* áll: *the second house* — a második ház. Az alakjuk nem változik."
+      },
+      {
+       "id": "g2.2",
+       "en": "first",
+       "lv": "első"
+      },
+      {
+       "id": "g2.3",
+       "en": "second",
+       "lv": "második"
+      },
+      {
+       "id": "g2.4",
+       "en": "third",
+       "lv": "harmadik"
+      },
+      {
+       "id": "g2.5",
+       "en": "fourth",
+       "lv": "negyedik"
+      },
+      {
+       "id": "g2.6",
+       "en": "fifth",
+       "lv": "ötödik"
+      }
+     ]
+    },
+    {
+     "title": "Miből? — *made of* + anyag",
+     "id": "g-de",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Azt, hogy miből van valami, a *made of* kifejezéssel mondjuk meg, névelő nélkül. Kérdésben az *of* a végén marad: *What are the doors made of?* — Miből vannak az ajtók?"
+      },
+      {
+       "id": "g3.2",
+       "en": "The outside walls are made of stone.",
+       "lv": "A külső falak kőből vannak."
+      },
+      {
+       "id": "g3.3",
+       "en": "The doors are made of wood.",
+       "lv": "Az ajtók fából vannak."
+      },
+      {
+       "id": "g3.4",
+       "en": "The windows are made of glass.",
+       "lv": "Az ablakok üvegből vannak."
+      },
+      {
+       "id": "g3.5",
+       "lv": "A *wall* mindenféle falat jelent. A ház külső falai: *the outside walls*, egy különálló kőfal pedig: *a stone wall*."
+      }
+     ]
+    },
+    {
+     "title": "Mikor? — időhatározók",
+     "id": "g-kad",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "A „mikor?” angolul *when?*. Az *ago* (ezelőtt) szó az időtartam után áll, mint a magyarban. Gyakran használt időhatározók:"
+      },
+      {
+       "id": "g4.2",
+       "en": "during the day",
+       "lv": "nappal"
+      },
+      {
+       "id": "g4.3",
+       "en": "at night",
+       "lv": "éjjel"
+      },
+      {
+       "id": "g4.4",
+       "en": "in summer",
+       "lv": "nyáron"
+      },
+      {
+       "id": "g4.5",
+       "en": "in January",
+       "lv": "januárban"
+      },
+      {
+       "id": "g4.6",
+       "en": "three days ago",
+       "lv": "három nappal ezelőtt"
+      }
+     ]
+    },
+    {
+     "title": "*into*, *onto*, *out of*",
+     "id": "g-al",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Hol? — *in* (benne) és *on* (rajta). Hová? — *into* és *onto*. A „ki valahonnan” kifejezése *out of*."
+      },
+      {
+       "id": "g5.2",
+       "en": "He is climbing onto the roof.",
+       "lv": "Felmászik a tetőre. (hová?)"
+      },
+      {
+       "id": "g5.3",
+       "en": "He is standing on the roof.",
+       "lv": "A tetőn áll. (hol?)"
+      },
+      {
+       "id": "g5.4",
+       "en": "into the kitchen, out of the house",
+       "lv": "a konyhába (hová?), ki a házból"
+      },
+      {
+       "id": "g5.5",
+       "en": "in the flat",
+       "lv": "a lakásban (hol?)"
+      }
+     ]
+    },
+    {
+     "title": "Főnév + főnév",
+     "id": "g-salikt",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Az angolban gyakran két főnév áll egymás mellett. Az utolsó szó a fő szó, az első megmondja, milyen. Egy részüket külön írjuk, más részüket egybe."
+      },
+      {
+       "id": "g6.2",
+       "en": "the kitchen door",
+       "lv": "a konyhaajtó"
+      },
+      {
+       "id": "g6.3",
+       "en": "the stone house",
+       "lv": "a kőház"
+      },
+      {
+       "id": "g6.4",
+       "en": "the chimney sweep",
+       "lv": "a kéményseprő"
+      },
+      {
+       "id": "g6.5",
+       "en": "the fire + the wood = the firewood",
+       "lv": "a tűzifa"
+      }
+     ]
+    },
+    {
+     "title": "*light* — meggyújtani",
+     "id": "g-encender",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "A *light* szónak több jelentése van: „meggyújtani”, „fény”, valamint „könnyű” vagy „világos”. A jelentés a mondatból derül ki."
+      },
+      {
+       "id": "g7.1",
+       "en": "I light",
+       "lv": "én meggyújtok"
+      },
+      {
+       "id": "g7.2",
+       "en": "you light",
+       "lv": "te meggyújtasz"
+      },
+      {
+       "id": "g7.3",
+       "en": "he / she lights",
+       "lv": "ő meggyújt"
+      },
+      {
+       "id": "g7.4",
+       "en": "we light",
+       "lv": "mi meggyújtunk"
+      },
+      {
+       "id": "g7.5",
+       "en": "you light",
+       "lv": "ti meggyújtotok"
+      },
+      {
+       "id": "g7.6",
+       "en": "they light",
+       "lv": "ők meggyújtanak"
+      }
+     ]
+    },
+    {
+     "title": "*carry* és *climb*",
+     "id": "g-subir",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "*carry* — vinni, *climb* — mászni, felmenni. Ha felfelé viszünk valamit, hozzátesszük: *up*. A *he* és *she* után: *he carries* (y → ies), *he climbs*."
+      },
+      {
+       "id": "g8.2",
+       "en": "I am carrying the firewood up to the third floor.",
+       "lv": "Felviszem a tűzifát a harmadik emeletre."
+      },
+      {
+       "id": "g8.3",
+       "en": "The chimney sweep is climbing onto the roof.",
+       "lv": "A kéményseprő felmászik a tetőre."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Kiejtés",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "A *climb* szó végén a b betűt nem ejtjük: (klájm)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Az oo betűket hol hosszan, hol röviden ejtjük: *roof* (rúf), *soon* (szún), de *wood* (wud)."
+      },
+      {
+       "id": "i.3",
+       "lv": "A tch betűk cs-nek hangzanak, és általában a ch is cs-nek hangzik: *chimney* (CSIMni), *kitchen* (KIcsin)."
+      },
+      {
+       "id": "i.4",
+       "lv": "A *light* (lájt) és a *bright* (brájt) szóban a gh betűket nem ejtjük."
+      },
+      {
+       "id": "i.5",
+       "lv": "A *door* (dó) és a *floor* (fló) szóban az oo betűket hosszú ó-nak ejtjük, az r betűt viszont Nagy-Britanniában nem ejtik."
+      },
+      {
+       "id": "i.6",
+       "lv": "A *live* szóban az i rövid, a szó végi e betűt pedig nem ejtjük: (liv)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Gyakorlat",
+   "intro": "Hol? — *in* vagy *on*, hová? — *into*. Ne feledd: *in front of*, de az *under* és a *cross* után nincs *of*.",
+   "groups": [
+    {
+     "title": "Írd be: *in*, *on*, *into*, *of* vagy *the*",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "en": "The wolf lives ... the forest.",
+       "answer": "The wolf lives in the forest."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "en": "This man lives ... the house.",
+       "answer": "This man lives in the house."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "en": "The chimney sweep is standing ... the roof.",
+       "answer": "The chimney sweep is standing on the roof."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "en": "The farmer works ... the field.",
+       "answer": "The farmer works in the field."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "en": "The farmer is working ... the meadow.",
+       "answer": "The farmer is working in the meadow."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "en": "The woodcutter is sawing the wood ... the barn.",
+       "answer": "The woodcutter is sawing the wood in the barn."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "en": "The pupil is putting the glass ... the table.",
+       "answer": "The pupil is putting the glass on the table."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "en": "The hunter is going ... the forest.",
+       "answer": "The hunter is going into the forest."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "en": "The cat is crawling under ... bench.",
+       "answer": "The cat is crawling under the bench."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "en": "The ball is rolling under ... wardrobe.",
+       "answer": "The ball is rolling under the wardrobe."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "en": "This man is crossing ... bridge.",
+       "answer": "This man is crossing the bridge."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "en": "That man is standing under ... bridge.",
+       "answer": "That man is standing under the bridge."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "en": "There is a mirror ... the wall.",
+       "answer": "There is a mirror on the wall."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "en": "The brother is putting the vase in front ... the mirror.",
+       "answer": "The brother is putting the vase in front of the mirror."
+      },
+      {
+       "id": "f.15",
+       "type": "fill",
+       "en": "The child likes running ... the street.",
+       "answer": "The child likes running into the street."
+      },
+      {
+       "id": "f.16",
+       "type": "fill",
+       "en": "The child likes playing ... the street.",
+       "answer": "The child likes playing in the street."
+      },
+      {
+       "id": "f.17",
+       "type": "fill",
+       "en": "The child likes playing ... the garden.",
+       "answer": "The child likes playing in the garden."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Fordítsd le",
+   "intro": "Mondd angolul. A kártyán utána megjelenik a válasz.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Mi magas?",
+       "en": "What is tall?",
+       "also": [
+        "What's tall?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Hány szintje van a háznak?",
+       "en": "How many floors does the house have?",
+       "also": [
+        "How many floors has the house got?",
+        "How many floors are there in the house?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Hol vannak az ablakok és az ajtók?",
+       "en": "Where are the windows and doors?",
+       "also": [
+        "Where are the windows and the doors?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Miből vannak a külső falak?",
+       "en": "What are the outside walls made of?",
+       "also": [
+        "What are the walls made of?",
+        "What are the stone walls made of?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Miből vannak az ajtók?",
+       "en": "What are the doors made of?",
+       "also": [
+        "What is the door made of?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Miből vannak az ablakok?",
+       "en": "What are the windows made of?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Hol van tíz lakás?",
+       "en": "Where are there ten flats?",
+       "also": [
+        "Where are the ten flats?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Mi van minden lakásban?",
+       "en": "What is there in each flat?",
+       "also": [
+        "What is in each flat?",
+        "What does each flat have?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Hol van a pince?",
+       "en": "Where is the cellar?",
+       "also": [
+        "Where's the cellar?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Hol van a padlás?",
+       "en": "Where is the attic?",
+       "also": [
+        "Where's the attic?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Hol van három kémény?",
+       "en": "Where are there three chimneys?",
+       "also": [
+        "Where are the three chimneys?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Hová mászik fel a kéményseprő?",
+       "en": "Where is the chimney sweep climbing?",
+       "also": [
+        "Where is the chimney sweep climbing to?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Hol áll?",
+       "en": "Where is he standing?",
+       "also": [
+        "Where's he standing?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Mit csinál?",
+       "en": "What is he doing?",
+       "also": [
+        "What's he doing?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Mi van a városban?",
+       "en": "What does the city have?",
+       "also": [
+        "What is there in the city?",
+        "What has the city got?",
+        "What is in the city?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Hol van sok lakás?",
+       "en": "Where are there many flats?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Hol él sok ember?",
+       "en": "Where do many people live?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Ki dolgozik?",
+       "en": "Who works?",
+       "also": [
+        "Who is working?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Kinek kell dolgoznia?",
+       "en": "Who has to work?",
+       "also": [
+        "Who must work?"
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Melyik emeleten laksz?",
+       "en": "Which floor do you live on?",
+       "also": [
+        "What floor do you live on?"
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Hová kell vinned a tűzifát?",
+       "en": "Where do you have to carry the firewood?",
+       "also": [
+        "Where do you have to carry the firewood to?",
+        "Where must you carry the firewood?"
+       ]
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Hová teszed a fát?",
+       "en": "Where are you putting the firewood?",
+       "also": [
+        "Where do you put the firewood?"
+       ]
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Mit gyújtasz meg?",
+       "en": "What are you lighting?",
+       "also": [
+        "What do you light?"
+       ]
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Mi ég fényesen?",
+       "en": "What is burning brightly?",
+       "also": [
+        "What burns brightly?"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

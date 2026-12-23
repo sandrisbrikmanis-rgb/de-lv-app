@@ -1,0 +1,717 @@
+{
+ "id": "pageVerbs",
+ "title": "Az igék alapjai",
+ "subtitle": "come, comes, coming; az 1. és a 2. lecke igéi",
+ "intro": "Az 1. és a 2. lecke igéi és jelen idejű alakjaik.",
+ "sections": [
+  {
+   "key": "formas",
+   "title": "A három legfontosabb alak",
+   "groups": [
+    {
+     "title": "Alapalak, -s és -ing",
+     "items": [
+      {
+       "id": "r.0",
+       "lv": "Az angol igének jelen időben kevés alakja van: az alapalak, az -s végű alak és az -ing végű alak."
+      },
+      {
+       "id": "r.1",
+       "en": "I sing, you sing, we sing, they sing",
+       "lv": "alapalak — szinte minden személyben"
+      },
+      {
+       "id": "r.2",
+       "en": "he sings, she sings, it sings",
+       "lv": "-s végű alak — csak *he*, *she* és *it* után"
+      },
+      {
+       "id": "r.3",
+       "en": "I am singing",
+       "lv": "-ing végű alak — az *am*, *is* vagy *are* szóval együtt arról, ami éppen most történik"
+      },
+      {
+       "id": "r.4",
+       "lv": "Néhány ige -es végződést kap: *go* → *goes*, *do* → *does*. A *goes* kiejtése (gouz), a *does* kiejtése viszont (dáz)."
+      },
+      {
+       "id": "r.5",
+       "lv": "Más igék után és a szójegyzékekben az alapalak előtt gyakran *to* áll: *to sing* — énekelni. A szótárban a *to* nélkül keresd."
+      }
+     ]
+    },
+    {
+     "title": "*be* — lenni",
+     "id": "g-be",
+     "items": [
+      {
+       "id": "be.0",
+       "lv": "Csak a *be* igének van jelen időben három különböző alakja: *am*, *is*, *are*. Ezeket meg kell tanulni."
+      },
+      {
+       "id": "be.1",
+       "en": "I am",
+       "lv": "én vagyok"
+      },
+      {
+       "id": "be.2",
+       "en": "you are",
+       "lv": "te vagy"
+      },
+      {
+       "id": "be.3",
+       "en": "he / she / it is",
+       "lv": "ő / az (van)"
+      },
+      {
+       "id": "be.4",
+       "en": "we are",
+       "lv": "mi vagyunk"
+      },
+      {
+       "id": "be.5",
+       "en": "you are",
+       "lv": "ti vagytok"
+      },
+      {
+       "id": "be.6",
+       "en": "they are",
+       "lv": "ők (vannak)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l1",
+   "title": "Az 1. lecke igéi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v1.1",
+       "en": "come",
+       "lv": "jönni",
+       "ipa": "kám"
+      },
+      {
+       "id": "v1.2",
+       "en": "go",
+       "lv": "menni",
+       "ipa": "gou"
+      },
+      {
+       "id": "v1.3",
+       "en": "stand",
+       "lv": "állni",
+       "ipa": "sztänd"
+      },
+      {
+       "id": "v1.4",
+       "en": "sing",
+       "lv": "énekelni",
+       "ipa": "szing"
+      }
+     ]
+    },
+    {
+     "title": "*come*",
+     "id": "g-come",
+     "items": [
+      {
+       "id": "come.1",
+       "en": "I come",
+       "lv": "én jövök"
+      },
+      {
+       "id": "come.2",
+       "en": "you come",
+       "lv": "te jössz"
+      },
+      {
+       "id": "come.3",
+       "en": "he / she comes",
+       "lv": "ő jön"
+      },
+      {
+       "id": "come.4",
+       "en": "we come",
+       "lv": "mi jövünk"
+      },
+      {
+       "id": "come.5",
+       "en": "you come",
+       "lv": "ti jöttök"
+      },
+      {
+       "id": "come.6",
+       "en": "they come",
+       "lv": "ők jönnek"
+      }
+     ]
+    },
+    {
+     "title": "*go*",
+     "id": "g-go",
+     "items": [
+      {
+       "id": "go.1",
+       "en": "I go",
+       "lv": "én megyek"
+      },
+      {
+       "id": "go.2",
+       "en": "you go",
+       "lv": "te mész"
+      },
+      {
+       "id": "go.3",
+       "en": "he / she goes",
+       "lv": "ő megy"
+      },
+      {
+       "id": "go.4",
+       "en": "we go",
+       "lv": "mi megyünk"
+      },
+      {
+       "id": "go.5",
+       "en": "you go",
+       "lv": "ti mentek"
+      },
+      {
+       "id": "go.6",
+       "en": "they go",
+       "lv": "ők mennek"
+      }
+     ]
+    },
+    {
+     "title": "*stand*",
+     "id": "g-stand",
+     "items": [
+      {
+       "id": "stand.1",
+       "en": "I stand",
+       "lv": "én állok"
+      },
+      {
+       "id": "stand.2",
+       "en": "you stand",
+       "lv": "te állsz"
+      },
+      {
+       "id": "stand.3",
+       "en": "he / she stands",
+       "lv": "ő áll"
+      },
+      {
+       "id": "stand.4",
+       "en": "we stand",
+       "lv": "mi állunk"
+      },
+      {
+       "id": "stand.5",
+       "en": "you stand",
+       "lv": "ti álltok"
+      },
+      {
+       "id": "stand.6",
+       "en": "they stand",
+       "lv": "ők állnak"
+      }
+     ]
+    },
+    {
+     "title": "*sing*",
+     "id": "g-sing",
+     "items": [
+      {
+       "id": "sing.1",
+       "en": "I sing",
+       "lv": "én énekelek"
+      },
+      {
+       "id": "sing.2",
+       "en": "you sing",
+       "lv": "te énekelsz"
+      },
+      {
+       "id": "sing.3",
+       "en": "he / she sings",
+       "lv": "ő énekel"
+      },
+      {
+       "id": "sing.4",
+       "en": "we sing",
+       "lv": "mi énekelünk"
+      },
+      {
+       "id": "sing.5",
+       "en": "you sing",
+       "lv": "ti énekeltek"
+      },
+      {
+       "id": "sing.6",
+       "en": "they sing",
+       "lv": "ők énekelnek"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "A 2. lecke igéi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v2.1",
+       "en": "play",
+       "lv": "játszani",
+       "ipa": "plej"
+      },
+      {
+       "id": "v2.2",
+       "en": "work",
+       "lv": "dolgozni",
+       "ipa": "wők"
+      },
+      {
+       "id": "v2.3",
+       "en": "ask",
+       "lv": "kérdezni",
+       "ipa": "á:szk"
+      },
+      {
+       "id": "v2.4",
+       "en": "answer",
+       "lv": "válaszolni",
+       "ipa": "Á:Nszá"
+      },
+      {
+       "id": "v2.5",
+       "en": "do sums",
+       "lv": "számolni (műveleteket végezni)",
+       "ipa": "dú számz"
+      },
+      {
+       "id": "v2.6",
+       "en": "draw",
+       "lv": "rajzolni",
+       "ipa": "dró"
+      },
+      {
+       "id": "v2.7",
+       "en": "do",
+       "lv": "csinálni",
+       "ipa": "dú"
+      }
+     ]
+    },
+    {
+     "title": "*play*",
+     "id": "g-play",
+     "items": [
+      {
+       "id": "play.1",
+       "en": "I play",
+       "lv": "én játszom"
+      },
+      {
+       "id": "play.2",
+       "en": "you play",
+       "lv": "te játszol"
+      },
+      {
+       "id": "play.3",
+       "en": "he / she plays",
+       "lv": "ő játszik"
+      },
+      {
+       "id": "play.4",
+       "en": "we play",
+       "lv": "mi játszunk"
+      },
+      {
+       "id": "play.5",
+       "en": "you play",
+       "lv": "ti játszotok"
+      },
+      {
+       "id": "play.6",
+       "en": "they play",
+       "lv": "ők játszanak"
+      }
+     ]
+    },
+    {
+     "title": "*work*",
+     "id": "g-work",
+     "items": [
+      {
+       "id": "work.1",
+       "en": "I work",
+       "lv": "én dolgozom"
+      },
+      {
+       "id": "work.2",
+       "en": "you work",
+       "lv": "te dolgozol"
+      },
+      {
+       "id": "work.3",
+       "en": "he / she works",
+       "lv": "ő dolgozik"
+      },
+      {
+       "id": "work.4",
+       "en": "we work",
+       "lv": "mi dolgozunk"
+      },
+      {
+       "id": "work.5",
+       "en": "you work",
+       "lv": "ti dolgoztok"
+      },
+      {
+       "id": "work.6",
+       "en": "they work",
+       "lv": "ők dolgoznak"
+      }
+     ]
+    },
+    {
+     "title": "*ask*",
+     "id": "g-ask",
+     "items": [
+      {
+       "id": "ask.1",
+       "en": "I ask",
+       "lv": "én kérdezek"
+      },
+      {
+       "id": "ask.2",
+       "en": "you ask",
+       "lv": "te kérdezel"
+      },
+      {
+       "id": "ask.3",
+       "en": "he / she asks",
+       "lv": "ő kérdez"
+      },
+      {
+       "id": "ask.4",
+       "en": "we ask",
+       "lv": "mi kérdezünk"
+      },
+      {
+       "id": "ask.5",
+       "en": "you ask",
+       "lv": "ti kérdeztek"
+      },
+      {
+       "id": "ask.6",
+       "en": "they ask",
+       "lv": "ők kérdeznek"
+      }
+     ]
+    },
+    {
+     "title": "*answer*",
+     "id": "g-answer",
+     "items": [
+      {
+       "id": "answer.1",
+       "en": "I answer",
+       "lv": "én válaszolok"
+      },
+      {
+       "id": "answer.2",
+       "en": "you answer",
+       "lv": "te válaszolsz"
+      },
+      {
+       "id": "answer.3",
+       "en": "he / she answers",
+       "lv": "ő válaszol"
+      },
+      {
+       "id": "answer.4",
+       "en": "we answer",
+       "lv": "mi válaszolunk"
+      },
+      {
+       "id": "answer.5",
+       "en": "you answer",
+       "lv": "ti válaszoltok"
+      },
+      {
+       "id": "answer.6",
+       "en": "they answer",
+       "lv": "ők válaszolnak"
+      }
+     ]
+    },
+    {
+     "title": "*do sums*",
+     "id": "g-sums",
+     "items": [
+      {
+       "id": "sums.1",
+       "en": "I do sums",
+       "lv": "én számolok"
+      },
+      {
+       "id": "sums.2",
+       "en": "you do sums",
+       "lv": "te számolsz"
+      },
+      {
+       "id": "sums.3",
+       "en": "he / she does sums",
+       "lv": "ő számol"
+      },
+      {
+       "id": "sums.4",
+       "en": "we do sums",
+       "lv": "mi számolunk"
+      },
+      {
+       "id": "sums.5",
+       "en": "you do sums",
+       "lv": "ti számoltok"
+      },
+      {
+       "id": "sums.6",
+       "en": "they do sums",
+       "lv": "ők számolnak"
+      }
+     ]
+    },
+    {
+     "title": "*draw*",
+     "id": "g-draw",
+     "items": [
+      {
+       "id": "draw.1",
+       "en": "I draw",
+       "lv": "én rajzolok"
+      },
+      {
+       "id": "draw.2",
+       "en": "you draw",
+       "lv": "te rajzolsz"
+      },
+      {
+       "id": "draw.3",
+       "en": "he / she draws",
+       "lv": "ő rajzol"
+      },
+      {
+       "id": "draw.4",
+       "en": "we draw",
+       "lv": "mi rajzolunk"
+      },
+      {
+       "id": "draw.5",
+       "en": "you draw",
+       "lv": "ti rajzoltok"
+      },
+      {
+       "id": "draw.6",
+       "en": "they draw",
+       "lv": "ők rajzolnak"
+      }
+     ]
+    },
+    {
+     "title": "*do*",
+     "id": "g-do",
+     "items": [
+      {
+       "id": "do.1",
+       "en": "I do",
+       "lv": "én csinálok"
+      },
+      {
+       "id": "do.2",
+       "en": "you do",
+       "lv": "te csinálsz"
+      },
+      {
+       "id": "do.3",
+       "en": "he / she does",
+       "lv": "ő csinál"
+      },
+      {
+       "id": "do.4",
+       "en": "we do",
+       "lv": "mi csinálunk"
+      },
+      {
+       "id": "do.5",
+       "en": "you do",
+       "lv": "ti csináltok"
+      },
+      {
+       "id": "do.6",
+       "en": "they do",
+       "lv": "ők csinálnak"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ing",
+   "title": "Mi történik éppen most?",
+   "groups": [
+    {
+     "title": "A *play* -ing végződéssel",
+     "id": "g-ing",
+     "items": [
+      {
+       "id": "i.0",
+       "lv": "Arról, ami ebben a pillanatban történik, így beszélünk: *am*, *is* vagy *are* + az ige -ing végű alakja. Magyarul ez ugyanaz a jelen idő."
+      },
+      {
+       "id": "i.1",
+       "en": "I am playing",
+       "lv": "én (most) játszom"
+      },
+      {
+       "id": "i.2",
+       "en": "you are playing",
+       "lv": "te (most) játszol"
+      },
+      {
+       "id": "i.3",
+       "en": "he / she is playing",
+       "lv": "ő (most) játszik"
+      },
+      {
+       "id": "i.4",
+       "en": "we are playing",
+       "lv": "mi (most) játszunk"
+      },
+      {
+       "id": "i.5",
+       "en": "you are playing",
+       "lv": "ti (most) játszotok"
+      },
+      {
+       "id": "i.6",
+       "en": "they are playing",
+       "lv": "ők (most) játszanak"
+      }
+     ]
+    },
+    {
+     "title": "Az 1. és a 2. lecke összes igéje -ing végződéssel",
+     "items": [
+      {
+       "id": "i2.1",
+       "en": "coming, going, standing, singing",
+       "lv": "jönni, menni, állni, énekelni"
+      },
+      {
+       "id": "i2.2",
+       "en": "playing, working, asking, answering",
+       "lv": "játszani, dolgozni, kérdezni, válaszolni"
+      },
+      {
+       "id": "i2.3",
+       "en": "doing sums, drawing, doing",
+       "lv": "számolni, rajzolni, csinálni"
+      },
+      {
+       "id": "i2.4",
+       "lv": "A szó végi néma e az -ing előtt kiesik: *come* → *coming*. De: *be* → *being*, *see* → *seeing*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pagatne",
+   "title": "Múlt idejű alakok",
+   "groups": [
+    {
+     "title": "Rendhagyó igék",
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "A szótár a rendhagyó igéknek három alakját adja meg: az alapalakot, a múlt időt és a múlt idejű melléknévi igenevet. Ezeket együtt kell megtanulni, de az első leckékben még nincs rájuk szükség."
+      },
+      {
+       "id": "p.1",
+       "en": "come — came — come",
+       "lv": "jönni"
+      },
+      {
+       "id": "p.2",
+       "en": "go — went — gone",
+       "lv": "menni"
+      },
+      {
+       "id": "p.3",
+       "en": "stand — stood — stood",
+       "lv": "állni"
+      },
+      {
+       "id": "p.4",
+       "en": "sing — sang — sung",
+       "lv": "énekelni"
+      },
+      {
+       "id": "p.5",
+       "en": "draw — drew — drawn",
+       "lv": "rajzolni"
+      },
+      {
+       "id": "p.6",
+       "en": "do — did — done",
+       "lv": "csinálni"
+      },
+      {
+       "id": "p.7",
+       "en": "be — was / were — been",
+       "lv": "lenni"
+      }
+     ]
+    },
+    {
+     "title": "Szabályos igék",
+     "items": [
+      {
+       "id": "p2.0",
+       "lv": "A szabályos ige múlt időben -ed végződést kap, és mindkét múlt idejű alakja egyforma."
+      },
+      {
+       "id": "p2.1",
+       "en": "play — played — played",
+       "lv": "játszani"
+      },
+      {
+       "id": "p2.2",
+       "en": "work — worked — worked",
+       "lv": "dolgozni"
+      },
+      {
+       "id": "p2.3",
+       "en": "ask — asked — asked",
+       "lv": "kérdezni"
+      },
+      {
+       "id": "p2.4",
+       "en": "answer — answered — answered",
+       "lv": "válaszolni"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

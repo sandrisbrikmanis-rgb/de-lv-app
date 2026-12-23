@@ -1,0 +1,864 @@
+{
+ "id": "lesson15",
+ "title": "15. lecke",
+ "subtitle": "should, may, eat, gyümölcsök",
+ "intro": "Tizenötödik lecke: should (kellene, kötelesség), may (szabad), eat (enni) és a gyümölcsök nevei.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Szöveg / Olvasás",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I should not take the knife because I must not peel the apple.",
+       "lv": "Nem kellene elvennem a kést, mert nem szabad meghámoznom az almát."
+      },
+      {
+       "id": "d.2",
+       "en": "You should not take the knife because you must not peel the apple.",
+       "lv": "Nem kellene elvenned a kést, mert nem szabad meghámoznod az almát."
+      },
+      {
+       "id": "d.3",
+       "en": "He should not take the knife because he must not peel the apple.",
+       "lv": "Neki (férfi) nem kellene elvennie a kést, mert nem szabad meghámoznia az almát."
+      },
+      {
+       "id": "d.4",
+       "en": "She should not take the knife because she must not peel the apple.",
+       "lv": "Neki (nő) nem kellene elvennie a kést, mert nem szabad meghámoznia az almát."
+      },
+      {
+       "id": "d.5",
+       "en": "The child should not take the knife because the child must not peel the apple.",
+       "lv": "A gyermeknek nem kellene elvennie a kést, mert a gyermeknek nem szabad meghámoznia az almát."
+      },
+      {
+       "id": "d.6",
+       "en": "We should not take the knife because we must not peel the apple.",
+       "lv": "Nem kellene elvennünk a kést, mert nem szabad meghámoznunk az almát."
+      },
+      {
+       "id": "d.7",
+       "en": "You should not take the knife because you must not peel the apple.",
+       "lv": "Nem kellene elvennetek a kést, mert nem szabad meghámoznotok az almát."
+      },
+      {
+       "id": "d.8",
+       "en": "They should not take the knife because they must not peel the apple.",
+       "lv": "Nem kellene elvenniük a kést, mert nem szabad meghámozniuk az almát."
+      },
+      {
+       "id": "d.9",
+       "en": "Fred, do you see the apples over there?",
+       "lv": "Fred, látod ott az almákat?"
+      },
+      {
+       "id": "d.10",
+       "en": "May I take a knife?",
+       "lv": "Elvehetek egy kést?"
+      },
+      {
+       "id": "d.11",
+       "en": "Yes, take a knife!",
+       "lv": "Igen, vegyél el egy kést!"
+      },
+      {
+       "id": "d.12",
+       "en": "What is the boy doing?",
+       "lv": "Mit csinál a fiú?"
+      },
+      {
+       "id": "d.13",
+       "en": "He is taking a knife.",
+       "lv": "Elvesz egy kést."
+      },
+      {
+       "id": "d.14",
+       "en": "May Jack peel an apple?",
+       "lv": "Meghámozhat Jack egy almát?"
+      },
+      {
+       "id": "d.15",
+       "en": "Yes, he may peel an apple.",
+       "lv": "Igen, meghámozhat egy almát."
+      },
+      {
+       "id": "d.16",
+       "en": "May Carol and Robert also peel an apple and cut it in half?",
+       "lv": "Carol és Robert is meghámozhat egy almát, és kettévághatja?"
+      },
+      {
+       "id": "d.17",
+       "en": "Yes, they may peel the apple and cut it in half.",
+       "lv": "Igen, meghámozhatják és kettévághatják az almát."
+      },
+      {
+       "id": "d.18",
+       "en": "What do the children like eating?",
+       "lv": "Mit esznek szívesen a gyermekek?"
+      },
+      {
+       "id": "d.19",
+       "en": "The children like eating apples, pears, plums and cherries.",
+       "lv": "A gyermekek szívesen esznek almát, körtét, szilvát és cseresznyét."
+      },
+      {
+       "id": "d.20",
+       "en": "Eat the apple!",
+       "lv": "Edd meg az almát!"
+      },
+      {
+       "id": "d.21",
+       "en": "What is Lucy doing?",
+       "lv": "Mit csinál Lucy?"
+      },
+      {
+       "id": "d.22",
+       "en": "She is eating the apple.",
+       "lv": "Eszi az almát."
+      },
+      {
+       "id": "d.23",
+       "en": "Mrs Miller, please eat an apple too!",
+       "lv": "Miller asszony, kérem, egyen Ön is egy almát!"
+      },
+      {
+       "id": "d.24",
+       "en": "Mum, may we eat these pears?",
+       "lv": "Anya, megehetjük ezeket a körtéket?"
+      },
+      {
+       "id": "d.25",
+       "en": "No, children, you should not eat these pears; they are not ripe, they are unripe.",
+       "lv": "Nem, gyerekek, ezeket a körtéket nem kellene megennetek; nem érettek, még éretlenek."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Szavak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "should",
+       "lv": "kellene, illene (tanács, kötelesség)",
+       "ipa": "sud"
+      },
+      {
+       "id": "v.2",
+       "en": "I should",
+       "lv": "nekem kell, meg kell tennem",
+       "ipa": "áj sud"
+      },
+      {
+       "id": "v.3",
+       "en": "you should",
+       "lv": "neked kell, meg kell tenned",
+       "ipa": "jú sud"
+      },
+      {
+       "id": "v.4",
+       "en": "he should",
+       "lv": "neki (férfi) kell, meg kell tennie",
+       "ipa": "hí sud"
+      },
+      {
+       "id": "v.5",
+       "en": "she should",
+       "lv": "neki (nő) kell, meg kell tennie",
+       "ipa": "sí sud"
+      },
+      {
+       "id": "v.6",
+       "en": "we should",
+       "lv": "nekünk kell, meg kell tennünk",
+       "ipa": "wí sud"
+      },
+      {
+       "id": "v.7",
+       "en": "you should",
+       "lv": "nektek kell, meg kell tennetek",
+       "ipa": "jú sud"
+      },
+      {
+       "id": "v.8",
+       "en": "they should",
+       "lv": "nekik kellene",
+       "ipa": "dhej sud"
+      },
+      {
+       "id": "v.9",
+       "en": "may",
+       "lv": "szabad, -hat, -het",
+       "ipa": "mej"
+      },
+      {
+       "id": "v.10",
+       "en": "I may",
+       "lv": "nekem szabad",
+       "ipa": "áj mej"
+      },
+      {
+       "id": "v.11",
+       "en": "you may",
+       "lv": "neked szabad",
+       "ipa": "jú mej"
+      },
+      {
+       "id": "v.12",
+       "en": "he may",
+       "lv": "neki szabad",
+       "ipa": "hí mej"
+      },
+      {
+       "id": "v.13",
+       "en": "she may",
+       "lv": "neki (nő) szabad",
+       "ipa": "sí mej"
+      },
+      {
+       "id": "v.14",
+       "en": "we may",
+       "lv": "nekünk szabad",
+       "ipa": "wí mej"
+      },
+      {
+       "id": "v.15",
+       "en": "you may",
+       "lv": "nektek szabad",
+       "ipa": "jú mej"
+      },
+      {
+       "id": "v.16",
+       "en": "they may",
+       "lv": "nekik szabad",
+       "ipa": "dhej mej"
+      },
+      {
+       "id": "v.43",
+       "en": "must not",
+       "lv": "nem szabad, tilos",
+       "ipa": "mászt not"
+      },
+      {
+       "id": "v.17",
+       "en": "not",
+       "lv": "nem",
+       "ipa": "not"
+      },
+      {
+       "id": "v.18",
+       "en": "the knife",
+       "lv": "a kés",
+       "ipa": "dhe nájf"
+      },
+      {
+       "id": "v.19",
+       "en": "the apple",
+       "lv": "az alma",
+       "ipa": "dhí äpl"
+      },
+      {
+       "id": "v.20",
+       "en": "the apples",
+       "lv": "az almák",
+       "ipa": "dhí äplz"
+      },
+      {
+       "id": "v.21",
+       "en": "peel",
+       "lv": "hámozni",
+       "ipa": "píl"
+      },
+      {
+       "id": "v.22",
+       "en": "cut in half",
+       "lv": "kettévágni",
+       "ipa": "kát in há:f"
+      },
+      {
+       "id": "v.23",
+       "en": "the pear",
+       "lv": "a körte",
+       "ipa": "dhe peá"
+      },
+      {
+       "id": "v.24",
+       "en": "the pears",
+       "lv": "a körték",
+       "ipa": "dhe peáz"
+      },
+      {
+       "id": "v.25",
+       "en": "the plum",
+       "lv": "a szilva",
+       "ipa": "dhe plám"
+      },
+      {
+       "id": "v.26",
+       "en": "the plums",
+       "lv": "a szilvák",
+       "ipa": "dhe plámz"
+      },
+      {
+       "id": "v.27",
+       "en": "the cherry",
+       "lv": "a cseresznye",
+       "ipa": "dhe CSEri"
+      },
+      {
+       "id": "v.28",
+       "en": "the cherries",
+       "lv": "a cseresznyék",
+       "ipa": "dhe CSEriz"
+      },
+      {
+       "id": "v.29",
+       "en": "I like eating",
+       "lv": "szívesen eszem",
+       "ipa": "áj lájk ÍTing"
+      },
+      {
+       "id": "v.30",
+       "en": "ripe",
+       "lv": "érett",
+       "ipa": "rájp"
+      },
+      {
+       "id": "v.31",
+       "en": "unripe, not ripe",
+       "lv": "éretlen, nem érett",
+       "ipa": "ánRÁJP, not rájp"
+      },
+      {
+       "id": "v.32",
+       "en": "take",
+       "lv": "venni",
+       "ipa": "tejk"
+      },
+      {
+       "id": "v.33",
+       "en": "I take",
+       "lv": "én veszek",
+       "ipa": "áj tejk"
+      },
+      {
+       "id": "v.34",
+       "en": "you take",
+       "lv": "te veszel",
+       "ipa": "jú tejk"
+      },
+      {
+       "id": "v.35",
+       "en": "he takes",
+       "lv": "ő vesz",
+       "ipa": "hí tejksz"
+      },
+      {
+       "id": "v.36",
+       "en": "eat",
+       "lv": "enni",
+       "ipa": "ít"
+      },
+      {
+       "id": "v.37",
+       "en": "I eat",
+       "lv": "én eszem",
+       "ipa": "áj ít"
+      },
+      {
+       "id": "v.38",
+       "en": "you eat",
+       "lv": "te eszel",
+       "ipa": "jú ít"
+      },
+      {
+       "id": "v.39",
+       "en": "he eats",
+       "lv": "ő eszik",
+       "ipa": "hí ítsz"
+      },
+      {
+       "id": "v.40",
+       "en": "we eat",
+       "lv": "mi eszünk",
+       "ipa": "wí ít"
+      },
+      {
+       "id": "v.41",
+       "en": "you eat",
+       "lv": "ti esztek",
+       "ipa": "jú ít"
+      },
+      {
+       "id": "v.42",
+       "en": "they eat",
+       "lv": "ők esznek",
+       "ipa": "dhej ít"
+      },
+      {
+       "id": "v.44",
+       "en": "taste",
+       "lv": "ízleni (az étel ízéről)",
+       "ipa": "tejszt"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Nyelvtan",
+   "groups": [
+    {
+     "title": "*should* — kellene (kötelesség)",
+     "id": "g-should",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "A *should* + az ige alapalakja azt jelenti, hogy „kellene”: tanácsot vagy kötelességet fejez ki. Így illik, vagy így helyes."
+      },
+      {
+       "id": "g1.2",
+       "lv": "A *should* után nincs *to*: *You should eat.* — Enned kellene."
+      }
+     ]
+    },
+    {
+     "title": "Összehasonlítás",
+     "id": "g-salid",
+     "items": [
+      {
+       "id": "g2.1",
+       "en": "have to",
+       "lv": "kell (szükségből)"
+      },
+      {
+       "id": "g2.2",
+       "en": "should",
+       "lv": "kellene (kötelességből)"
+      },
+      {
+       "id": "g2.3",
+       "en": "I have to study.",
+       "lv": "Tanulnom kell, mert szükséges."
+      },
+      {
+       "id": "g2.4",
+       "en": "I should study.",
+       "lv": "Tanulnom kellene, mert ez a kötelességem."
+      }
+     ]
+    },
+    {
+     "title": "A *should* alakjai",
+     "id": "g-shouldf",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "A *should* minden személyben ugyanaz. A *he* és *she* után sincs -s végződés."
+      },
+      {
+       "id": "g3.1",
+       "en": "I should",
+       "lv": "nekem kellene"
+      },
+      {
+       "id": "g3.2",
+       "en": "you should",
+       "lv": "neked kellene"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she should",
+       "lv": "neki kellene"
+      },
+      {
+       "id": "g3.4",
+       "en": "we should",
+       "lv": "nekünk kellene"
+      },
+      {
+       "id": "g3.5",
+       "en": "you should",
+       "lv": "nektek kellene"
+      },
+      {
+       "id": "g3.6",
+       "en": "they should",
+       "lv": "nekik kellene"
+      },
+      {
+       "id": "g3.7",
+       "lv": "Tagadásban hozzátesszük: *not*, kérdésben a *should* előre kerül. A *do* nem kell: *You should not eat.* — Nem kellene enned. *Should I eat?* — Ennem kellene?"
+      }
+     ]
+    },
+    {
+     "title": "*may* — szabad",
+     "id": "g-may",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "A *may* is minden személyben ugyanaz, és nincs utána *to*. Beszélgetésben gyakran ezt is mondjuk: *can*: *Can I eat?* — Ehetek? A *may* udvariasabban hangzik."
+      },
+      {
+       "id": "g4.1",
+       "en": "I may",
+       "lv": "nekem szabad"
+      },
+      {
+       "id": "g4.2",
+       "en": "you may",
+       "lv": "neked szabad"
+      },
+      {
+       "id": "g4.3",
+       "en": "he / she may",
+       "lv": "neki szabad"
+      },
+      {
+       "id": "g4.4",
+       "en": "we may",
+       "lv": "nekünk szabad"
+      },
+      {
+       "id": "g4.5",
+       "en": "you may",
+       "lv": "nektek szabad"
+      },
+      {
+       "id": "g4.6",
+       "en": "they may",
+       "lv": "nekik szabad"
+      }
+     ]
+    },
+    {
+     "title": "Nem szabad — *must not*",
+     "id": "g-mustnot",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "A „nem szabad” angolul *must not*. Beszélgetésben gyakran azt is mondjuk: *can't*. A *may not* is helyes, de úgy is érthető: „lehet, hogy nem”."
+      },
+      {
+       "id": "g5.2",
+       "en": "You must not eat the cherries.",
+       "lv": "Nem szabad megenned a cseresznyéket."
+      },
+      {
+       "id": "g5.3",
+       "en": "You should not eat the cherries.",
+       "lv": "Nem kellene megenned a cseresznyéket."
+      },
+      {
+       "id": "g5.4",
+       "en": "You do not have to eat the cherries.",
+       "lv": "Nem kell megenned a cseresznyéket (nem muszáj)."
+      }
+     ]
+    },
+    {
+     "title": "*eat* — enni",
+     "id": "g-eat",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "Az *eat* szabályos jelen idejű ige: a *he* és *she* után -s végződést kap."
+      },
+      {
+       "id": "g6.1",
+       "en": "I eat",
+       "lv": "én eszem"
+      },
+      {
+       "id": "g6.2",
+       "en": "you eat",
+       "lv": "te eszel"
+      },
+      {
+       "id": "g6.3",
+       "en": "he / she eats",
+       "lv": "ő eszik"
+      },
+      {
+       "id": "g6.4",
+       "en": "we eat",
+       "lv": "mi eszünk"
+      },
+      {
+       "id": "g6.5",
+       "en": "you eat",
+       "lv": "ti esztek"
+      },
+      {
+       "id": "g6.6",
+       "en": "they eat",
+       "lv": "ők esznek"
+      }
+     ]
+    },
+    {
+     "title": "Szívesen",
+     "id": "g-like",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "A „szívesen” szó helyett az angolban a *like* + -ing végű ige áll. Azt is mondhatjuk: *like to eat*."
+      },
+      {
+       "id": "g7.2",
+       "en": "I like eating cherries.",
+       "lv": "Szívesen eszem cseresznyét."
+      },
+      {
+       "id": "g7.3",
+       "en": "The children like eating pears.",
+       "lv": "A gyermekek szívesen esznek körtét."
+      }
+     ]
+    },
+    {
+     "title": "*cut in half*",
+     "id": "g-half",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "A „kettévágni” angolul *cut in half*. Amit elvágunk, az közvetlenül a *cut* után áll. Ha az almát nem nevezzük meg újra, azt mondjuk: *it*: *cut it in half*."
+      },
+      {
+       "id": "g8.2",
+       "en": "I cut the apple in half.",
+       "lv": "Kettévágom az almát."
+      },
+      {
+       "id": "g8.3",
+       "en": "I may cut it in half.",
+       "lv": "Kettévághatom."
+      }
+     ]
+    },
+    {
+     "title": "*some* és *any*",
+     "id": "g-some",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Néhány, egy kevés — állításban *some*, kérdésben és tagadásban általában *any*."
+      },
+      {
+       "id": "g9.2",
+       "en": "There are some pears here.",
+       "lv": "Itt néhány körte van."
+      },
+      {
+       "id": "g9.3",
+       "en": "Are there any plums here?",
+       "lv": "Van itt szilva?"
+      },
+      {
+       "id": "g9.4",
+       "en": "There are not any cherries here.",
+       "lv": "Itt nincs cseresznye."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Kiejtés",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "A *should* szóban az l betűt nem ejtjük: *should* (sud)."
+      },
+      {
+       "id": "i.2",
+       "lv": "A szó eleji kn betűket n-nek ejtjük: *knife* (nájf)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Az ea betűk különbözőképpen hangozhatnak: *eat* (ít), de *pear* (peá)."
+      },
+      {
+       "id": "i.4",
+       "lv": "A ch betűk általában úgy hangzanak, mint a magyar cs: *cherry* (CSEri)."
+      },
+      {
+       "id": "i.5",
+       "lv": "A *half* szóban az l betűt nem ejtjük: *half* (há:f)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Fordítsd le",
+   "intro": "Mondd angolul. A kártyán utána megjelenik a válasz.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Ki egészséges, ki dolgozhat?",
+       "en": "Who is healthy and who may work?",
+       "also": [
+        "Who is healthy and who can work?",
+        "Who is healthy, who may work?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Frank egészséges, ő dolgozhat.",
+       "en": "Frank is healthy; he may work.",
+       "also": [
+        "Frank is healthy; he can work.",
+        "Frank is healthy, he may work."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Dolgozhat a nagyapa?",
+       "en": "May Grandfather work?",
+       "also": [
+        "Can Grandfather work?",
+        "May the grandfather work?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Nem, a nagyapa nem dolgozhat, mert beteg.",
+       "en": "No, Grandfather must not work because he is ill.",
+       "also": [
+        "No, Grandfather mustn't work because he's ill.",
+        "No, Grandfather may not work because he is ill.",
+        "No, the grandfather must not work because he is ill.",
+        "No, Grandfather can't work because he's ill.",
+        "No, Grandfather cannot work because he is ill."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Anya, megehetem a szilvákat?",
+       "en": "Mum, may I eat the plums?",
+       "also": [
+        "Mum, can I eat the plums?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Nem, a szilvákat nem kellene megenned, éretlenek.",
+       "en": "No, you should not eat the plums; they are unripe.",
+       "also": [
+        "No, you shouldn't eat the plums; they're unripe.",
+        "No, you should not eat the plums; they are not ripe."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Almát vagy körtét eszel?",
+       "en": "Are you eating an apple or a pear?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Egy körtét eszem.",
+       "en": "I am eating a pear.",
+       "also": [
+        "I'm eating a pear."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Hogy ízlik a körte?",
+       "en": "How does the pear taste?",
+       "also": [
+        "What does the pear taste like?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "A körte nagyon jól ízlik.",
+       "en": "The pear tastes very good."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kinek kell tanulnia?",
+       "en": "Who has to study?",
+       "also": [
+        "Who must study?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "A tanulónak tanulnia kell.",
+       "en": "The pupil has to study.",
+       "also": [
+        "The pupil must study."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Előre akar jutni?",
+       "en": "Does he want to make progress?",
+       "also": [
+        "Does he want to get ahead?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Igen, előre akar jutni.",
+       "en": "Yes, he wants to make progress.",
+       "also": [
+        "Yes, he wants to get ahead."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Elveheti a gyermek a kést?",
+       "en": "May the child take the knife?",
+       "also": [
+        "Can the child take the knife?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "A gyermeknek nem kellene elvennie a kést, mert a kés éles.",
+       "en": "The child should not take the knife because the knife is sharp.",
+       "also": [
+        "The child shouldn't take the knife because the knife is sharp."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,837 @@
+{
+ "id": "lesson21",
+ "title": "21. lecke",
+ "subtitle": "where … from? / where … to? / where?, from / out of / with",
+ "intro": "Huszonegyedik lecke: where … from? (honnan?), where … to? (hová?) és where? (hol?), a from, az out of és a with elöljárószó.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Szöveg / Olvasás",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "The woodcutters are working in the barn.",
+       "lv": "A favágók a csűrben dolgoznak."
+      },
+      {
+       "id": "d.2",
+       "en": "They are sawing and chopping wood.",
+       "lv": "Fát fűrészelnek és hasogatnak."
+      },
+      {
+       "id": "d.3",
+       "en": "They have saws and axes.",
+       "lv": "Fűrészeik és baltáik vannak."
+      },
+      {
+       "id": "d.4",
+       "en": "Two men are sawing with one saw; one man is chopping wood with an axe.",
+       "lv": "Két férfi egy fűrésszel fűrészel; egy férfi baltával fát hasogat."
+      },
+      {
+       "id": "d.5",
+       "en": "The father is in the field.",
+       "lv": "Az apa a mezőn van."
+      },
+      {
+       "id": "d.6",
+       "en": "He is coming from the field.",
+       "lv": "A mezőről jön."
+      },
+      {
+       "id": "d.7",
+       "en": "He has an axe in his hand.",
+       "lv": "Egy balta van a kezében."
+      },
+      {
+       "id": "d.8",
+       "en": "He wants to go to the barn.",
+       "lv": "A csűrbe akar menni."
+      },
+      {
+       "id": "d.9",
+       "en": "He wants to help the woodcutters.",
+       "lv": "Segíteni akar a favágóknak."
+      },
+      {
+       "id": "d.10",
+       "en": "A man is climbing down from the mountain.",
+       "lv": "Egy férfi lejön a hegyről."
+      },
+      {
+       "id": "d.11",
+       "en": "He is crossing the bridge and coming into the yard.",
+       "lv": "Átmegy a hídon, és az udvarra ér."
+      },
+      {
+       "id": "d.12",
+       "en": "He wants to speak to the father.",
+       "lv": "Az apával akar beszélni."
+      },
+      {
+       "id": "d.13",
+       "en": "The mother is coming out of the house.",
+       "lv": "Az anya kijön a házból."
+      },
+      {
+       "id": "d.14",
+       "en": "She is going into the yard and calling the father.",
+       "lv": "Az udvarra megy, és hívja az apát."
+      },
+      {
+       "id": "d.15",
+       "en": "The father is coming out of the barn.",
+       "lv": "Az apa kijön a csűrből."
+      },
+      {
+       "id": "d.16",
+       "en": "He is greeting the man and going into the room with him.",
+       "lv": "Köszönti a férfit, és bemegy vele a szobába."
+      },
+      {
+       "id": "d.17",
+       "en": "The farmer is coming out of the kitchen.",
+       "lv": "A gazdasszony kijön a konyhából."
+      },
+      {
+       "id": "d.18",
+       "en": "She has to fetch milk.",
+       "lv": "Tejet kell hoznia."
+      },
+      {
+       "id": "d.19",
+       "en": "She is hurrying to the cellar.",
+       "lv": "A pincébe siet."
+      },
+      {
+       "id": "d.20",
+       "en": "She is taking the milk.",
+       "lv": "Elveszi a tejet."
+      },
+      {
+       "id": "d.21",
+       "en": "She is climbing out of the cellar with a bucket.",
+       "lv": "Egy vödörrel jön fel a pincéből."
+      },
+      {
+       "id": "d.22",
+       "en": "She is going back to the kitchen.",
+       "lv": "Visszamegy a konyhába."
+      },
+      {
+       "id": "d.23",
+       "en": "She is working hard in the kitchen.",
+       "lv": "Szorgalmasan dolgozik a konyhában."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Szavak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "the woodcutter",
+       "lv": "a favágó",
+       "ipa": "dhe WUDkátá"
+      },
+      {
+       "id": "v.2",
+       "en": "saw",
+       "lv": "fűrészelni",
+       "ipa": "szó"
+      },
+      {
+       "id": "v.3",
+       "en": "chop wood",
+       "lv": "fát hasogatni",
+       "ipa": "csop wud"
+      },
+      {
+       "id": "v.4",
+       "en": "the axe",
+       "lv": "a balta",
+       "ipa": "dhí äksz"
+      },
+      {
+       "id": "v.5",
+       "en": "from",
+       "lv": "-tól, -től; -ról, -ről (valahonnan)",
+       "ipa": "from"
+      },
+      {
+       "id": "v.6",
+       "en": "out of",
+       "lv": "-ból, -ből; ki valahonnan",
+       "ipa": "áut ov"
+      },
+      {
+       "id": "v.7",
+       "en": "with",
+       "lv": "-val, -vel",
+       "ipa": "widh"
+      },
+      {
+       "id": "v.8",
+       "en": "help",
+       "lv": "segíteni",
+       "ipa": "help"
+      },
+      {
+       "id": "v.9",
+       "en": "come out of",
+       "lv": "kijönni valahonnan",
+       "ipa": "kám áut ov"
+      },
+      {
+       "id": "v.10",
+       "en": "I come out",
+       "lv": "én kijövök",
+       "ipa": "áj kám áut"
+      },
+      {
+       "id": "v.11",
+       "en": "you come out",
+       "lv": "te kijössz",
+       "ipa": "jú kám áut"
+      },
+      {
+       "id": "v.12",
+       "en": "he comes out",
+       "lv": "ő kijön",
+       "ipa": "hí kámz áut"
+      },
+      {
+       "id": "v.13",
+       "en": "climb down from",
+       "lv": "lemenni, lejönni valahonnan",
+       "ipa": "klájm dáun from"
+      },
+      {
+       "id": "v.14",
+       "en": "call",
+       "lv": "hívni",
+       "ipa": "kól"
+      },
+      {
+       "id": "v.15",
+       "en": "fetch",
+       "lv": "elmenni valamiért, elhozni",
+       "ipa": "fecs"
+      },
+      {
+       "id": "v.16",
+       "en": "run, hurry",
+       "lv": "futni, sietni",
+       "ipa": "rán, HÁri"
+      },
+      {
+       "id": "v.17",
+       "en": "come back, go back",
+       "lv": "visszatérni, visszamenni",
+       "ipa": "kám bäk, gou bäk"
+      },
+      {
+       "id": "v.18",
+       "en": "find",
+       "lv": "találni",
+       "ipa": "fájnd"
+      },
+      {
+       "id": "v.19",
+       "en": "see",
+       "lv": "látni",
+       "ipa": "szí"
+      },
+      {
+       "id": "v.20",
+       "en": "you see",
+       "lv": "te látsz",
+       "ipa": "jú szí"
+      },
+      {
+       "id": "v.21",
+       "en": "he sees",
+       "lv": "ő lát",
+       "ipa": "hí szíz"
+      },
+      {
+       "id": "v.22",
+       "en": "work hard",
+       "lv": "szorgalmasan dolgozni",
+       "ipa": "wők há:d"
+      },
+      {
+       "id": "v.23",
+       "en": "the barn",
+       "lv": "a csűr",
+       "ipa": "dhe bá:n"
+      },
+      {
+       "id": "v.24",
+       "en": "the field",
+       "lv": "a mező",
+       "ipa": "dhe fíld"
+      },
+      {
+       "id": "v.25",
+       "en": "the mountain",
+       "lv": "a hegy",
+       "ipa": "dhe MÁUNtin"
+      },
+      {
+       "id": "v.26",
+       "en": "the bridge",
+       "lv": "a híd",
+       "ipa": "dhe bridzs"
+      },
+      {
+       "id": "v.27",
+       "en": "the yard",
+       "lv": "az udvar",
+       "ipa": "dhe já:d"
+      },
+      {
+       "id": "v.28",
+       "en": "the cellar",
+       "lv": "a pince",
+       "ipa": "dhe SZElá"
+      },
+      {
+       "id": "v.29",
+       "en": "the kitchen",
+       "lv": "a konyha",
+       "ipa": "dhe KIcsin"
+      },
+      {
+       "id": "v.30",
+       "en": "the milk",
+       "lv": "a tej",
+       "ipa": "dhe milk"
+      },
+      {
+       "id": "v.31",
+       "en": "the bucket",
+       "lv": "a vödör",
+       "ipa": "dhe BÁkit"
+      },
+      {
+       "id": "v.32",
+       "en": "the saw",
+       "lv": "a fűrész",
+       "ipa": "dhe szó"
+      },
+      {
+       "id": "v.33",
+       "en": "arrive",
+       "lv": "megérkezni, odaérni",
+       "ipa": "eRÁJV"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Nyelvtan",
+   "groups": [
+    {
+     "title": "*from*, *out of*, *with*",
+     "id": "g-de",
+     "items": [
+      {
+       "id": "g1.1",
+       "en": "from",
+       "lv": "-tól, -től; -ról, -ről (valahonnan)"
+      },
+      {
+       "id": "g1.2",
+       "en": "out of",
+       "lv": "-ból, -ből, ki valahonnan (belülről)"
+      },
+      {
+       "id": "g1.3",
+       "en": "with",
+       "lv": "-val, -vel"
+      },
+      {
+       "id": "g1.4",
+       "en": "with the man",
+       "lv": "a férfival"
+      },
+      {
+       "id": "g1.5",
+       "en": "from the field",
+       "lv": "a mezőről"
+      },
+      {
+       "id": "g1.6",
+       "en": "out of the kitchen",
+       "lv": "a konyhából"
+      },
+      {
+       "id": "g1.7",
+       "lv": "Az elöljárószó után a főnév nem változik. A személyes névmásoknak külön alakjuk van: *with him* — vele, *from her* — tőle."
+      },
+      {
+       "id": "g1.8",
+       "lv": "A magyar -val, -vel ragnak nem mindig *with* felel meg: *speak to the father* — beszélni az apával. Az edény tartalmánál sem ezt a szót használjuk: *a bucket of milk* — egy vödör tej."
+      }
+     ]
+    },
+    {
+     "title": "Honnan? — *where … from?*",
+     "id": "g-dedonde",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "A „honnan?” kérdésre az angol többféle elöljárószóval felel: *from* — valamilyen helyről (-tól, -től, -ról, -ről); *out of* — ki valaminek a belsejéből (-ból, -ből); *off* — le valaminek a felületéről (-ról, -ről). A kérdésben a *from* a végén marad."
+      },
+      {
+       "id": "g2.2",
+       "en": "The farmer is in the kitchen.",
+       "lv": "A gazdasszony a konyhában van."
+      },
+      {
+       "id": "g2.3",
+       "en": "Where is she coming from?",
+       "lv": "Honnan jön?"
+      },
+      {
+       "id": "g2.4",
+       "en": "She is coming out of the kitchen.",
+       "lv": "A konyhából jön ki."
+      },
+      {
+       "id": "g2.5",
+       "en": "The book is in the wardrobe.",
+       "lv": "A könyv a szekrényben van."
+      },
+      {
+       "id": "g2.6",
+       "en": "I am taking the book out of the wardrobe.",
+       "lv": "Kiveszem a könyvet a szekrényből."
+      },
+      {
+       "id": "g2.7",
+       "en": "The boy is on the roof.",
+       "lv": "A fiú a tetőn van."
+      },
+      {
+       "id": "g2.8",
+       "en": "He is climbing down from the roof.",
+       "lv": "Lejön a tetőről."
+      },
+      {
+       "id": "g2.9",
+       "en": "I am taking the book off the wardrobe.",
+       "lv": "Leveszem a könyvet a szekrényről."
+      }
+     ]
+    },
+    {
+     "title": "*where … from?* / *where … to?* / *where?*",
+     "id": "g-trisj",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "Where is he coming from? — From the field.",
+       "lv": "Honnan jön? — A mezőről."
+      },
+      {
+       "id": "g3.2",
+       "en": "Where is he going? — To the barn.",
+       "lv": "Hová megy? — A csűrbe."
+      },
+      {
+       "id": "g3.3",
+       "en": "Where is he working? — In the barn.",
+       "lv": "Hol dolgozik? — A csűrben."
+      },
+      {
+       "id": "g3.4",
+       "lv": "A „hová?” kérdésben a *to* szót általában nem mondjuk ki: *Where is he going?* A „honnan?” kérdésben a *from* szót nem szabad elhagyni."
+      }
+     ]
+    },
+    {
+     "title": "Valakitől — *'s house*",
+     "id": "g-casade",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Ha valakinek az otthonából jövünk, az angolban a név vagy főnév után *'s* áll, és gyakran még a *house* szó is: *We are coming from a friend's house.* — Egy baráttól jövünk. A *friend* barátot és barátnőt is jelent."
+      }
+     ]
+    },
+    {
+     "title": "Anyag",
+     "id": "g-mat",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Azt, hogy miből van valami, a *made of* kifejezéssel mondjuk meg (20. lecke). Ha az anyag a munka során nagyon átalakul, gyakran azt mondjuk: *made from*."
+      },
+      {
+       "id": "g5.2",
+       "en": "The doors are made of wood.",
+       "lv": "Az ajtók fából vannak."
+      },
+      {
+       "id": "g5.3",
+       "en": "The windows are made of glass.",
+       "lv": "Az ablakok üvegből vannak."
+      },
+      {
+       "id": "g5.4",
+       "en": "The pillows are made of feathers.",
+       "lv": "A párnák tollból vannak."
+      },
+      {
+       "id": "g5.5",
+       "en": "Clothes are made from wool.",
+       "lv": "A gyapjúból ruhát készítenek."
+      }
+     ]
+    },
+    {
+     "title": "*back* és *again*",
+     "id": "g-volver",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "A *back* jelentése „vissza”: *go back* — visszamenni, *come back* — visszajönni. Az *again* jelentése „újra”, és általában a mondat végén áll (17. lecke)."
+      },
+      {
+       "id": "g6.2",
+       "en": "She is going back to the kitchen.",
+       "lv": "Visszamegy a konyhába."
+      },
+      {
+       "id": "g6.3",
+       "en": "She is working again.",
+       "lv": "Újra dolgozik."
+      }
+     ]
+    },
+    {
+     "title": "*come out* — kijönni",
+     "id": "g-salir",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "*come out* — kijönni (a beszélő felé), *go out* — kimenni (a beszélőtől el). Ha megmondjuk, honnan, hozzátesszük: *of*: *come out of the house*."
+      },
+      {
+       "id": "g7.1",
+       "en": "I come out",
+       "lv": "én kijövök"
+      },
+      {
+       "id": "g7.2",
+       "en": "you come out",
+       "lv": "te kijössz"
+      },
+      {
+       "id": "g7.3",
+       "en": "he / she comes out",
+       "lv": "ő kijön"
+      },
+      {
+       "id": "g7.4",
+       "en": "we come out",
+       "lv": "mi kijövünk"
+      },
+      {
+       "id": "g7.5",
+       "en": "you come out",
+       "lv": "ti kijöttök"
+      },
+      {
+       "id": "g7.6",
+       "en": "they come out",
+       "lv": "ők kijönnek"
+      }
+     ]
+    },
+    {
+     "title": "*the axe*, *an axe*",
+     "id": "g-hacha",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Az *axe* magánhangzóval kezdődik, ezért azt mondjuk: *an axe*, nem pedig *a*. Többes számban: *axes*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Kiejtés",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Az *axe* szóban az x betű ksz-nek hangzik, a szó végi e betűt pedig nem ejtjük: (äksz)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Az aw betűk és az ll előtti a általában hosszú ó-nak hangzanak: *saw* (szó), *call* (kól)."
+      },
+      {
+       "id": "i.3",
+       "lv": "A tch betűk cs-nek hangzanak, és általában a ch is cs-nek hangzik: *chop* (csop), *fetch* (fecs)."
+      },
+      {
+       "id": "i.4",
+       "lv": "A *climb* (klájm), *find* (fájnd) és *arrive* (eRÁJV) szóban az i betű áj-nak hangzik."
+      },
+      {
+       "id": "i.5",
+       "lv": "Mássalhangzó előtt az r betűt Nagy-Britanniában nem ejtik: *yard* (já:d), *hard* (há:d), *work* (wők)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Gyakorlat",
+   "intro": "Válaszolj az olvasmány alapján.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "Where is the father coming from? → He is coming from the field.",
+       "lv": "kérdés → válasz"
+      },
+      {
+       "id": "u.2",
+       "en": "Where does he want to go? → He wants to go to the barn.",
+       "lv": "kérdés → válasz"
+      },
+      {
+       "id": "u.3",
+       "en": "Where is he speaking to the woodcutters? → He is speaking to the woodcutters in the barn.",
+       "lv": "kérdés → válasz"
+      },
+      {
+       "id": "u.4",
+       "en": "Where is the man climbing down from? → He is climbing down from the mountain.",
+       "lv": "kérdés → válasz"
+      },
+      {
+       "id": "u.5",
+       "en": "Where is he going? → He is going into the yard.",
+       "lv": "kérdés → válasz"
+      },
+      {
+       "id": "u.6",
+       "en": "Where does he find the father? → He finds the father in the yard.",
+       "lv": "kérdés → válasz"
+      },
+      {
+       "id": "u.7",
+       "en": "Where is the mother coming from? → She is coming out of the house.",
+       "lv": "kérdés → válasz"
+      },
+      {
+       "id": "u.8",
+       "en": "Where is she going? → She is going into the yard.",
+       "lv": "kérdés → válasz"
+      },
+      {
+       "id": "u.9",
+       "en": "Where does she see the man? → She sees the man in the yard.",
+       "lv": "kérdés → válasz"
+      },
+      {
+       "id": "u.10",
+       "en": "Where is the farmer coming from? → She is coming out of the kitchen.",
+       "lv": "kérdés → válasz"
+      },
+      {
+       "id": "u.11",
+       "en": "Where is she hurrying to? → She is hurrying to the cellar.",
+       "lv": "kérdés → válasz"
+      },
+      {
+       "id": "u.12",
+       "en": "Where is there a bucket of milk? → There is a bucket of milk in the cellar.",
+       "lv": "kérdés → válasz"
+      },
+      {
+       "id": "u.13",
+       "en": "Where is she climbing out of? → She is climbing out of the cellar.",
+       "lv": "kérdés → válasz"
+      },
+      {
+       "id": "u.14",
+       "en": "Where is she going back to? → She is going back to the kitchen.",
+       "lv": "kérdés → válasz"
+      },
+      {
+       "id": "u.15",
+       "en": "Where is she working hard? → She is working hard in the kitchen.",
+       "lv": "kérdés → válasz"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Fordítsd le",
+   "intro": "Mondd angolul. A kártyán utána megjelenik a válasz.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Minden füzet a táskában van.",
+       "en": "All the exercise books are in the school bag.",
+       "also": [
+        "All the exercise books are in the bag."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Kiveszem a füzeteket a táskából.",
+       "en": "I am taking the exercise books out of the school bag.",
+       "also": [
+        "I'm taking the exercise books out of the school bag.",
+        "I am taking the exercise books out of the bag.",
+        "I'm taking the exercise books out of the bag."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kihúzom az órát a zsebemből.",
+       "en": "I am taking the watch out of my pocket.",
+       "also": [
+        "I'm taking the watch out of my pocket.",
+        "I am pulling the watch out of my pocket.",
+        "I'm pulling the watch out of my pocket."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Egy vödör tej áll a pincében.",
+       "en": "There is a bucket of milk in the cellar.",
+       "also": [
+        "There's a bucket of milk in the cellar.",
+        "The bucket of milk is in the cellar."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Kiviszem a vödröt a pincéből.",
+       "en": "I am carrying the bucket out of the cellar.",
+       "also": [
+        "I'm carrying the bucket out of the cellar.",
+        "I am carrying the bucket from the cellar."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Leveszem a kalapot a fejemről.",
+       "en": "I am taking the hat off my head.",
+       "also": [
+        "I'm taking the hat off my head.",
+        "I am taking off my hat.",
+        "I'm taking off my hat."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "A kép a falon lóg.",
+       "en": "The picture is hanging on the wall.",
+       "also": [
+        "The picture is on the wall."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Az apa leveszi a képet a falról.",
+       "en": "The father is taking the picture off the wall.",
+       "also": [
+        "The father is taking the picture down from the wall."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "A kotta a zongorán van.",
+       "en": "The sheet music is on the piano."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Leveszem a kottát a zongoráról.",
+       "en": "I am taking the sheet music off the piano.",
+       "also": [
+        "I'm taking the sheet music off the piano."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Egy baráttól jövünk.",
+       "en": "We are coming from a friend's house.",
+       "also": [
+        "We're coming from a friend's house.",
+        "We are coming from a friend's."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "A barátnőnktől jövünk.",
+       "en": "We are coming from our friend's house.",
+       "also": [
+        "We're coming from our friend's house.",
+        "We are coming from our friend's."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "A tanártól jövünk.",
+       "en": "We are coming from the teacher's house.",
+       "also": [
+        "We're coming from the teacher's house.",
+        "We are coming from the teacher's."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Mindenki egy baráttól vagy a tanártól jön.",
+       "en": "Everyone is coming from a friend's house or from the teacher's house.",
+       "also": [
+        "Everyone is coming from a friend's or the teacher's house."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

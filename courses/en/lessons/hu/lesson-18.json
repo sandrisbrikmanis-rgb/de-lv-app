@@ -1,0 +1,861 @@
+{
+ "id": "lesson18",
+ "title": "18. lecke",
+ "subtitle": "hová? / hol?, to / into / onto, in / on / at",
+ "intro": "Tizennyolcadik lecke: where? (hová? és hol?), a to, into, onto, valamint az in, on, at elöljárószó.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Szöveg / Olvasás",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Where are you going?",
+       "lv": "Hová mész?"
+      },
+      {
+       "id": "d.2",
+       "en": "I am going to the table.",
+       "lv": "Az asztalhoz megyek."
+      },
+      {
+       "id": "d.3",
+       "en": "Where are you standing?",
+       "lv": "Hol állsz?"
+      },
+      {
+       "id": "d.4",
+       "en": "I am standing at the table.",
+       "lv": "Az asztalnál állok."
+      },
+      {
+       "id": "d.5",
+       "en": "What are you carrying?",
+       "lv": "Mit viszel?"
+      },
+      {
+       "id": "d.6",
+       "en": "I am carrying a basket of apples.",
+       "lv": "Egy kosár almát viszek."
+      },
+      {
+       "id": "d.7",
+       "en": "Where are you putting the basket?",
+       "lv": "Hová teszed a kosarat?"
+      },
+      {
+       "id": "d.8",
+       "en": "I am putting the basket on the bench.",
+       "lv": "A kosarat a padra állítom."
+      },
+      {
+       "id": "d.9",
+       "en": "Where is the basket?",
+       "lv": "Hol áll a kosár?"
+      },
+      {
+       "id": "d.10",
+       "en": "The basket is on the bench.",
+       "lv": "A kosár a padon áll."
+      },
+      {
+       "id": "d.11",
+       "en": "There is a small basket on the floor.",
+       "lv": "A padlón egy kosárka áll."
+      },
+      {
+       "id": "d.12",
+       "en": "Where are you putting the ten apples?",
+       "lv": "Hová teszed a tíz almát?"
+      },
+      {
+       "id": "d.13",
+       "en": "I am putting the ten apples into the small basket.",
+       "lv": "A tíz almát a kosárkába teszem."
+      },
+      {
+       "id": "d.14",
+       "en": "Where are the apples?",
+       "lv": "Hol vannak az almák?"
+      },
+      {
+       "id": "d.15",
+       "en": "The apples are in the small basket.",
+       "lv": "Az almák a kosárkában vannak."
+      },
+      {
+       "id": "d.16",
+       "en": "There is a bucket of water on the floor.",
+       "lv": "A padlón egy vödör víz áll."
+      },
+      {
+       "id": "d.17",
+       "en": "Pour the water into the jug!",
+       "lv": "Öntsd a vizet a korsóba!"
+      },
+      {
+       "id": "d.18",
+       "en": "Where are you pouring the water?",
+       "lv": "Hová öntöd a vizet?"
+      },
+      {
+       "id": "d.19",
+       "en": "I am pouring the water into the jug.",
+       "lv": "A vizet a korsóba öntöm."
+      },
+      {
+       "id": "d.20",
+       "en": "Where is the water now?",
+       "lv": "Hol van most a víz?"
+      },
+      {
+       "id": "d.21",
+       "en": "The water is in the jug now.",
+       "lv": "A víz most a korsóban van."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Szavak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "where … (to)?",
+       "lv": "hová?",
+       "ipa": "weá … (tu)"
+      },
+      {
+       "id": "v.2",
+       "en": "where?",
+       "lv": "hol?",
+       "ipa": "weá"
+      },
+      {
+       "id": "v.3",
+       "en": "carry",
+       "lv": "vinni",
+       "ipa": "KÄri"
+      },
+      {
+       "id": "v.4",
+       "en": "I carry",
+       "lv": "én viszek",
+       "ipa": "áj KÄri"
+      },
+      {
+       "id": "v.5",
+       "en": "you carry",
+       "lv": "te viszel",
+       "ipa": "jú KÄri"
+      },
+      {
+       "id": "v.6",
+       "en": "he / she carries",
+       "lv": "ő visz",
+       "ipa": "hí / sí KÄriz"
+      },
+      {
+       "id": "v.7",
+       "en": "the basket",
+       "lv": "a kosár",
+       "ipa": "dhe BÁ:szkit"
+      },
+      {
+       "id": "v.8",
+       "en": "the baskets",
+       "lv": "a kosarak",
+       "ipa": "dhe BÁ:szkitsz"
+      },
+      {
+       "id": "v.9",
+       "en": "the small basket",
+       "lv": "a kosárka",
+       "ipa": "dhe szmól BÁ:szkit"
+      },
+      {
+       "id": "v.10",
+       "en": "put",
+       "lv": "letenni, betenni",
+       "ipa": "put"
+      },
+      {
+       "id": "v.11",
+       "en": "I put",
+       "lv": "én leteszek",
+       "ipa": "áj put"
+      },
+      {
+       "id": "v.12",
+       "en": "put in, put into",
+       "lv": "betenni, bedugni",
+       "ipa": "put in, put INtu"
+      },
+      {
+       "id": "v.13",
+       "en": "the water",
+       "lv": "a víz",
+       "ipa": "dhe WÓtá"
+      },
+      {
+       "id": "v.14",
+       "en": "pour",
+       "lv": "önteni",
+       "ipa": "pó"
+      },
+      {
+       "id": "v.15",
+       "en": "the jug",
+       "lv": "a korsó (a kancsó)",
+       "ipa": "dhe dzság"
+      },
+      {
+       "id": "v.16",
+       "en": "the jugs",
+       "lv": "a korsók (a kancsók)",
+       "ipa": "dhe dzságz"
+      },
+      {
+       "id": "v.17",
+       "en": "now",
+       "lv": "most",
+       "ipa": "náu"
+      },
+      {
+       "id": "v.18",
+       "en": "at, by",
+       "lv": "mellett, -nál, -nél",
+       "ipa": "ät, báj"
+      },
+      {
+       "id": "v.19",
+       "en": "in",
+       "lv": "benne, -ban, -ben (hol?)",
+       "ipa": "in"
+      },
+      {
+       "id": "v.27",
+       "en": "into",
+       "lv": "bele, -ba, -be (hová?)",
+       "ipa": "INtu"
+      },
+      {
+       "id": "v.20",
+       "en": "on, onto",
+       "lv": "rajta, -on, -en, -ön; rá, -ra, -re (felületen)",
+       "ipa": "on, ONtu"
+      },
+      {
+       "id": "v.21",
+       "en": "to",
+       "lv": "-hoz, -hez, -höz; -ra, -re; -ba, -be (irány)",
+       "ipa": "tu"
+      },
+      {
+       "id": "v.22",
+       "en": "the table",
+       "lv": "az asztal",
+       "ipa": "dhe TEJbl"
+      },
+      {
+       "id": "v.23",
+       "en": "the bench",
+       "lv": "a pad",
+       "ipa": "dhe bencs"
+      },
+      {
+       "id": "v.24",
+       "en": "the floor",
+       "lv": "a padló",
+       "ipa": "dhe fló"
+      },
+      {
+       "id": "v.25",
+       "en": "the bucket",
+       "lv": "a vödör",
+       "ipa": "dhe BÁkit"
+      },
+      {
+       "id": "v.26",
+       "en": "the school bag",
+       "lv": "az iskolatáska",
+       "ipa": "dhe szkúl bäg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Nyelvtan",
+   "groups": [
+    {
+     "title": "Hová? és hol? — *where?*",
+     "id": "g-where",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "A *where?* az angolban azt is jelenti, hogy „hová?”, és azt is, hogy „hol?”. A különbséget az ige és az elöljárószó mutatja: irányra *to*, *into*, *onto*, helyre *in*, *on*, *at*."
+      },
+      {
+       "id": "g1.2",
+       "lv": "A „hová?” kérdés angolul ugyanaz, mint a „hol?”: *Where are you going?* — Hová mész? Beszélgetésben néha *to* hallható a végén, de ezt jobb kerülni."
+      }
+     ]
+    },
+    {
+     "title": "Hová? — *to*",
+     "id": "g-to",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Ha a cselekvés irányt jelöl (menni, jönni, futni valahová), a *to* szót használjuk."
+      },
+      {
+       "id": "g2.1",
+       "en": "I am going to the table.",
+       "lv": "Az asztalhoz megyek."
+      },
+      {
+       "id": "g2.2",
+       "en": "The children are going to the forest.",
+       "lv": "A gyermekek az erdőbe mennek."
+      },
+      {
+       "id": "g2.3",
+       "en": "The farmer is going to the kitchen.",
+       "lv": "A gazdasszony a konyhába megy."
+      }
+     ]
+    },
+    {
+     "title": "Hol? — *in*, *on*, *at*",
+     "id": "g-in",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Ha a cselekvés helyet jelöl, ezeket használjuk: *in* (benne), *on* (rajta, felületen) vagy *at* (-nál, -nél)."
+      },
+      {
+       "id": "g3.1",
+       "en": "The basket is on the bench.",
+       "lv": "A kosár a padon áll."
+      },
+      {
+       "id": "g3.2",
+       "en": "The apples are in the small basket.",
+       "lv": "Az almák a kosárkában vannak."
+      },
+      {
+       "id": "g3.3",
+       "en": "I am standing at the table.",
+       "lv": "Az asztalnál állok."
+      }
+     ]
+    },
+    {
+     "title": "Letenni, betenni, beleönteni",
+     "id": "g-put",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Ha valami belülre kerül, azt mondjuk: *into*; ha valaminek a felületére: *onto*. A *put* után gyakran elég az *in* és az *on*."
+      },
+      {
+       "id": "g4.2",
+       "en": "I am putting the basket on the bench.",
+       "lv": "A kosarat a padra állítom."
+      },
+      {
+       "id": "g4.3",
+       "en": "I am pouring the water into the jug.",
+       "lv": "A vizet a korsóba öntöm."
+      },
+      {
+       "id": "g4.4",
+       "en": "I am putting the exercise books into the school bag.",
+       "lv": "A füzeteket a táskába teszem."
+      },
+      {
+       "id": "g4.5",
+       "en": "The dog is jumping onto the bench.",
+       "lv": "A kutya felugrik a padra."
+      }
+     ]
+    },
+    {
+     "title": "*at*, *by* és *on top of*",
+     "id": "g-by",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "at the table",
+       "lv": "az asztal mellett, az asztalnál"
+      },
+      {
+       "id": "g5.2",
+       "en": "by the tree",
+       "lv": "a fa mellett, a fánál"
+      },
+      {
+       "id": "g5.3",
+       "en": "on top of the wardrobe",
+       "lv": "a szekrényen, a szekrény tetején"
+      },
+      {
+       "id": "g5.4",
+       "lv": "A *by* jelentése „mellett, -nál, -nél”. Az *on top of* kifejezést akkor használjuk, ha világosan meg kell mondani, hogy valami egészen fent van."
+      }
+     ]
+    },
+    {
+     "title": "Igék a hová? kérdéshez",
+     "id": "g-virz",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "Ezek az igék gyakran irányt jelölnek: utánuk *to*, *into* vagy *onto* következik."
+      },
+      {
+       "id": "g6.1",
+       "en": "go",
+       "lv": "menni"
+      },
+      {
+       "id": "g6.2",
+       "en": "come",
+       "lv": "jönni"
+      },
+      {
+       "id": "g6.3",
+       "en": "run",
+       "lv": "futni"
+      },
+      {
+       "id": "g6.4",
+       "en": "fly",
+       "lv": "repülni"
+      },
+      {
+       "id": "g6.5",
+       "en": "jump",
+       "lv": "ugrani"
+      },
+      {
+       "id": "g6.6",
+       "en": "climb",
+       "lv": "felmenni, felmászni"
+      }
+     ]
+    },
+    {
+     "title": "Igék a hol? kérdéshez",
+     "id": "g-vieta",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Ezek az igék gyakran helyet jelölnek: utánuk *in*, *on* vagy *at* következik."
+      },
+      {
+       "id": "g7.1",
+       "en": "be",
+       "lv": "lenni, valahol lenni"
+      },
+      {
+       "id": "g7.2",
+       "en": "work",
+       "lv": "dolgozni"
+      },
+      {
+       "id": "g7.3",
+       "en": "live",
+       "lv": "élni"
+      },
+      {
+       "id": "g7.4",
+       "en": "sit",
+       "lv": "ülni"
+      },
+      {
+       "id": "g7.5",
+       "en": "play",
+       "lv": "játszani"
+      },
+      {
+       "id": "g7.6",
+       "en": "stand",
+       "lv": "állni"
+      }
+     ]
+    },
+    {
+     "title": "*to* nélkül",
+     "id": "g-home",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "A *home* (haza), a *here* (ide) és a *there* (oda) szó előtt irány kifejezésére nem használunk *to* szót: *I am going home.* — Hazamegyek. *Come here!* — Gyere ide!"
+      }
+     ]
+    },
+    {
+     "title": "Anyagnevek",
+     "id": "g-viela",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Az anyagnevek általában névelő nélkül állnak."
+      },
+      {
+       "id": "g9.2",
+       "en": "I drink milk.",
+       "lv": "Tejet iszom."
+      },
+      {
+       "id": "g9.3",
+       "en": "There is water in the bucket.",
+       "lv": "A vödörben víz van."
+      },
+      {
+       "id": "g9.4",
+       "lv": "Ha egy anyag meghatározott mennyiségéről beszélünk, a *the* névelőt használjuk."
+      },
+      {
+       "id": "g9.5",
+       "en": "I am pouring the water into the jug.",
+       "lv": "A vizet a korsóba öntöm."
+      },
+      {
+       "id": "g9.6",
+       "lv": "Az edényt és a tartalmát az *of* szóval kapcsoljuk össze: *a basket of apples* — egy kosár alma, *a bucket of water* — egy vödör víz."
+      }
+     ]
+    },
+    {
+     "title": "*in* + hely magyarul",
+     "id": "g-lok",
+     "items": [
+      {
+       "id": "g10.1",
+       "lv": "Az *in* + hely magyarul gyakran -ban, -ben ragos szó."
+      },
+      {
+       "id": "g10.2",
+       "en": "in the bucket",
+       "lv": "a vödörben"
+      },
+      {
+       "id": "g10.3",
+       "en": "in the room",
+       "lv": "a szobában"
+      }
+     ]
+    },
+    {
+     "title": "*put* és *carry*",
+     "id": "g-putf",
+     "items": [
+      {
+       "id": "g11.0",
+       "lv": "A *put* az -ing előtt megkettőzi a t betűt: *putting*. A *carry* szóban a *he* és *she* után az y helyére ie kerül: *he carries*."
+      },
+      {
+       "id": "g11.1",
+       "en": "I put",
+       "lv": "én leteszek"
+      },
+      {
+       "id": "g11.2",
+       "en": "you put",
+       "lv": "te leteszel"
+      },
+      {
+       "id": "g11.3",
+       "en": "he / she puts",
+       "lv": "ő letesz"
+      },
+      {
+       "id": "g11.4",
+       "en": "we put",
+       "lv": "mi leteszünk"
+      },
+      {
+       "id": "g11.5",
+       "en": "you put",
+       "lv": "ti letesztek"
+      },
+      {
+       "id": "g11.6",
+       "en": "they put",
+       "lv": "ők letesznek"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Kiejtés",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "A *where* szóban a h betűt nem ejtjük: *where* (weá)."
+      },
+      {
+       "id": "i.2",
+       "lv": "A *put* szóban az u betű u-nak hangzik, a *jug* és a *bucket* szóban viszont rövid á-nak: *put* (put), *jug* (dzság), *bucket* (BÁkit)."
+      },
+      {
+       "id": "i.3",
+       "lv": "A j betű dzs-nek hangzik: *jug* (dzság), *jump* (dzsámp)."
+      },
+      {
+       "id": "i.4",
+       "lv": "A *pour* szóban az our betűk hosszú ó-nak hangzanak: *pour* (pó)."
+      },
+      {
+       "id": "i.5",
+       "lv": "A *climb* szó végén a b betűt nem ejtjük: *climb* (klájm)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Gyakorlat",
+   "intro": "Hová megy? — *to*. Hová teszi? — *on*. Hol van? — *in*, *on*, *at* vagy *by*. Válaszolj a kérdésre.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "Where is the girl going? (the forest, the garden, the meadow, the yard) → The girl is going to the forest, to the garden, to the meadow, to the yard.",
+       "lv": "kérdés → válasz"
+      },
+      {
+       "id": "u.2",
+       "en": "Where is she playing? (the forest, the garden, the meadow, the yard) → She is playing in the forest, in the garden, in the meadow, in the yard.",
+       "lv": "kérdés → válasz"
+      },
+      {
+       "id": "u.3",
+       "en": "Where is the farmer going? (the kitchen, the room, the hall, the cellar) → The farmer is going to the kitchen, to the room, to the hall, to the cellar.",
+       "lv": "kérdés → válasz"
+      },
+      {
+       "id": "u.4",
+       "en": "Where is she working? (the kitchen, the room, the hall, the cellar) → She is working in the kitchen, in the room, in the hall, in the cellar.",
+       "lv": "kérdés → válasz"
+      },
+      {
+       "id": "u.5",
+       "en": "Where are you putting the plate? (the bench, the chair, the table, the windowsill) → I am putting the plate on the bench, on the chair, on the table, on the windowsill.",
+       "lv": "kérdés → válasz"
+      },
+      {
+       "id": "u.6",
+       "en": "Where is the plate? (the bench, the chair, the table, the windowsill) → The plate is on the bench, on the chair, on the table, on the windowsill.",
+       "lv": "kérdés → válasz"
+      },
+      {
+       "id": "u.7",
+       "en": "Where is the man going? (this window, that table, the wall, the tree) → The man is going to this window, to that table, to the wall, to the tree.",
+       "lv": "kérdés → válasz"
+      },
+      {
+       "id": "u.8",
+       "en": "Where is the man standing? (this window, that table, the wall, the tree) → The man is standing at this window, at that table, by the wall, by the tree.",
+       "lv": "kérdés → válasz"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Fordítsd le",
+   "intro": "Mondd angolul. A kártyán utána megjelenik a válasz.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Hová megy a takarító?",
+       "en": "Where is the caretaker going?",
+       "also": [
+        "Where's the caretaker going?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Bemegy a szobába.",
+       "en": "He is going into the room.",
+       "also": [
+        "He's going into the room.",
+        "He is going to the room."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Hol dolgozik?",
+       "en": "Where is he working?",
+       "also": [
+        "Where's he working?",
+        "Where does he work?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "A szobában dolgozik.",
+       "en": "He is working in the room.",
+       "also": [
+        "He's working in the room.",
+        "He works in the room."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "A férfi az ablakhoz teszi a padot.",
+       "en": "The man is putting the bench by the window.",
+       "also": [
+        "The man is putting the bench at the window.",
+        "The man is putting the bench next to the window."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "A pad az ablaknál áll.",
+       "en": "The bench is by the window.",
+       "also": [
+        "The bench is at the window.",
+        "The bench is next to the window."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "A gyermekek az erdőbe mennek.",
+       "en": "The children are going to the forest.",
+       "also": [
+        "The children are going into the forest."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Bogyót szednek az erdőben.",
+       "en": "They are picking berries in the forest.",
+       "also": [
+        "They're picking berries in the forest."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Az erdőben sok bogyót találnak.",
+       "en": "They are finding a lot of berries in the forest.",
+       "also": [
+        "They're finding a lot of berries in the forest.",
+        "They find a lot of berries in the forest.",
+        "They find many berries in the forest."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Az anya a szekrényre állítja a kosarat.",
+       "en": "The mother is putting the basket on top of the wardrobe.",
+       "also": [
+        "The mother is putting the basket on the wardrobe."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "A kosár a szekrényen áll.",
+       "en": "The basket is on top of the wardrobe.",
+       "also": [
+        "The basket is on the wardrobe."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "A tanuló a táskába teszi a füzeteket.",
+       "en": "The pupil is putting the exercise books into the school bag.",
+       "also": [
+        "The pupil is putting the exercise books in the school bag.",
+        "The pupil is putting his exercise books into his school bag."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Hol vannak a füzetek?",
+       "en": "Where are the exercise books?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "A füzetek most a táskában vannak.",
+       "en": "The exercise books are in the school bag now.",
+       "also": [
+        "The exercise books are now in the school bag.",
+        "Now the exercise books are in the school bag."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Hová megy a tanár?",
+       "en": "Where is the teacher going?",
+       "also": [
+        "Where's the teacher going?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Az osztályba megy.",
+       "en": "He is going into the classroom.",
+       "also": [
+        "He's going into the classroom.",
+        "He is going to the classroom."
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Hol ül a tanár?",
+       "en": "Where is the teacher sitting?",
+       "also": [
+        "Where's the teacher sitting?"
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "A tanár az osztályban ül.",
+       "en": "The teacher is sitting in the classroom."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,801 @@
+{
+ "id": "lesson12",
+ "title": "12. lecke",
+ "subtitle": "Fokozás, than / as ... as, életkor, melléknevek és színek",
+ "intro": "Tizenkettedik lecke: fokozás, than és as ... as, életkor, melléknevek és színek.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Párbeszédek / mondatok",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "What is your name? My name is Jack Pitt.",
+       "lv": "Hogy hívnak? Jack Pittnek hívnak."
+      },
+      {
+       "id": "d.2",
+       "en": "How many brothers do you have, Jack? I have one brother.",
+       "lv": "Hány fivéred van, Jack? Egy fivérem van."
+      },
+      {
+       "id": "d.3",
+       "en": "What is his name? His name is Max.",
+       "lv": "Őt hogy hívják? Maxnak hívják."
+      },
+      {
+       "id": "d.4",
+       "en": "Is Max tall? No, he is shorter than me.",
+       "lv": "Max magas? Nem, ő alacsonyabb nálam."
+      },
+      {
+       "id": "d.5",
+       "en": "How old are you? I am twelve years old.",
+       "lv": "Hány éves vagy? Tizenkét éves vagyok."
+      },
+      {
+       "id": "d.6",
+       "en": "How old is Max? Max is ten years old.",
+       "lv": "Hány éves Max? Max tízéves."
+      },
+      {
+       "id": "d.7",
+       "en": "How many sisters do you have? I have two sisters.",
+       "lv": "Hány lánytestvéred van? Két lánytestvérem van."
+      },
+      {
+       "id": "d.8",
+       "en": "What are their names? Their names are Ella and Ivy.",
+       "lv": "Őket hogy hívják? A nevük Ella és Ivy."
+      },
+      {
+       "id": "d.9",
+       "en": "Ivy is older than me; she is thirteen years old.",
+       "lv": "Ivy idősebb nálam, ő tizenhárom éves."
+      },
+      {
+       "id": "d.10",
+       "en": "She is as old as my cousin.",
+       "lv": "Ugyanolyan idős, mint az unokatestvérem."
+      },
+      {
+       "id": "d.11",
+       "en": "Who is the oldest? The grandmother is the oldest.",
+       "lv": "Ki a legidősebb? A nagymama a legidősebb."
+      },
+      {
+       "id": "d.12",
+       "en": "Who is older, Mrs Miller or the teacher?",
+       "lv": "Ki az idősebb, Miller asszony vagy a tanár?"
+      },
+      {
+       "id": "d.13",
+       "en": "Mrs Miller is as old as the teacher.",
+       "lv": "Miller asszony ugyanolyan idős, mint a tanár."
+      },
+      {
+       "id": "d.14",
+       "en": "Who is the youngest? Ella is the youngest.",
+       "lv": "Ki a legfiatalabb? Ella a legfiatalabb."
+      },
+      {
+       "id": "d.15",
+       "en": "The brother is lazy, but the sister is hard-working.",
+       "lv": "A fivér lusta, a lánytestvér viszont szorgalmas."
+      },
+      {
+       "id": "d.16",
+       "en": "The pupil is short, but the teacher is tall.",
+       "lv": "A tanuló alacsony, a tanár viszont magas."
+      },
+      {
+       "id": "d.17",
+       "en": "The pupil is young, but the teacher is old.",
+       "lv": "A tanulólány fiatal, a tanárnő viszont idős."
+      },
+      {
+       "id": "d.18",
+       "en": "The son is healthy, but the daughter is ill.",
+       "lv": "A fiú egészséges, a lány viszont beteg."
+      },
+      {
+       "id": "d.19",
+       "en": "The pen is blue; the pencil is brown.",
+       "lv": "A toll kék, a ceruza barna."
+      },
+      {
+       "id": "d.20",
+       "en": "The ruler is yellow; the rubber is grey.",
+       "lv": "A vonalzó sárga, a radír szürke."
+      },
+      {
+       "id": "d.21",
+       "en": "The tree is green; the flower is red.",
+       "lv": "A fa zöld, a virág piros."
+      },
+      {
+       "id": "d.22",
+       "en": "The ink is black; the chalk is white.",
+       "lv": "A tinta fekete, a kréta fehér."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Szavak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "be called",
+       "lv": "hívni, nevezni (valahogy)",
+       "ipa": "bí kóld"
+      },
+      {
+       "id": "v.2",
+       "en": "what is your name?",
+       "lv": "hogy hívnak?",
+       "ipa": "wot iz jó nejm"
+      },
+      {
+       "id": "v.3",
+       "en": "my name is",
+       "lv": "engem ... hívnak, a nevem",
+       "ipa": "máj nejm iz"
+      },
+      {
+       "id": "v.4",
+       "en": "the pit",
+       "lv": "a gödör",
+       "ipa": "dhe pit"
+      },
+      {
+       "id": "v.5",
+       "en": "how many?",
+       "lv": "hány?",
+       "ipa": "háu MEni"
+      },
+      {
+       "id": "v.6",
+       "en": "tall",
+       "lv": "magas (termetű)",
+       "ipa": "tól"
+      },
+      {
+       "id": "v.7",
+       "en": "short",
+       "lv": "alacsony (termetű)",
+       "ipa": "sót"
+      },
+      {
+       "id": "v.8",
+       "en": "shorter than me",
+       "lv": "alacsonyabb nálam",
+       "ipa": "SÓtá dhän mí"
+      },
+      {
+       "id": "v.9",
+       "en": "older",
+       "lv": "idősebb",
+       "ipa": "OULdá"
+      },
+      {
+       "id": "v.10",
+       "en": "young",
+       "lv": "fiatal",
+       "ipa": "jáng"
+      },
+      {
+       "id": "v.11",
+       "en": "younger",
+       "lv": "fiatalabb",
+       "ipa": "JÁNGgá"
+      },
+      {
+       "id": "v.12",
+       "en": "as old as",
+       "lv": "ugyanolyan idős, mint",
+       "ipa": "äz ould äz"
+      },
+      {
+       "id": "v.13",
+       "en": "my",
+       "lv": "az én …-m",
+       "ipa": "máj"
+      },
+      {
+       "id": "v.14",
+       "en": "the cousin",
+       "lv": "az unokatestvér (fiú vagy lány)",
+       "ipa": "dhe KÁZen"
+      },
+      {
+       "id": "v.15",
+       "en": "the oldest",
+       "lv": "a legidősebb",
+       "ipa": "dhí OULdiszt"
+      },
+      {
+       "id": "v.16",
+       "en": "the youngest",
+       "lv": "a legfiatalabb",
+       "ipa": "dhe JÁNGgiszt"
+      },
+      {
+       "id": "v.17",
+       "en": "lazy",
+       "lv": "lusta",
+       "ipa": "LEJzi"
+      },
+      {
+       "id": "v.18",
+       "en": "hard-working",
+       "lv": "szorgalmas",
+       "ipa": "há:d WŐking"
+      },
+      {
+       "id": "v.19",
+       "en": "blue",
+       "lv": "kék",
+       "ipa": "blú"
+      },
+      {
+       "id": "v.20",
+       "en": "brown",
+       "lv": "barna",
+       "ipa": "bráun"
+      },
+      {
+       "id": "v.21",
+       "en": "yellow",
+       "lv": "sárga",
+       "ipa": "JELou"
+      },
+      {
+       "id": "v.22",
+       "en": "the ruler",
+       "lv": "a vonalzó",
+       "ipa": "dhe RÚlá"
+      },
+      {
+       "id": "v.23",
+       "en": "grey",
+       "lv": "szürke",
+       "ipa": "grej"
+      },
+      {
+       "id": "v.24",
+       "en": "the tree",
+       "lv": "a fa",
+       "ipa": "dhe trí"
+      },
+      {
+       "id": "v.25",
+       "en": "green",
+       "lv": "zöld",
+       "ipa": "grín"
+      },
+      {
+       "id": "v.26",
+       "en": "the flower",
+       "lv": "a virág",
+       "ipa": "dhe FLÁUá"
+      },
+      {
+       "id": "v.27",
+       "en": "red",
+       "lv": "piros",
+       "ipa": "red"
+      },
+      {
+       "id": "v.28",
+       "en": "the ink",
+       "lv": "a tinta",
+       "ipa": "dhí ink"
+      },
+      {
+       "id": "v.29",
+       "en": "the chalk",
+       "lv": "a kréta",
+       "ipa": "dhe csók"
+      },
+      {
+       "id": "v.30",
+       "en": "white",
+       "lv": "fehér",
+       "ipa": "wájt"
+      },
+      {
+       "id": "v.31",
+       "en": "black",
+       "lv": "fekete",
+       "ipa": "bläk"
+      },
+      {
+       "id": "v.32",
+       "en": "the son, the daughter",
+       "lv": "a fiú, a lány (valaki gyermeke)",
+       "ipa": "dhe szán, dhe DÓtá"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Kiejtés",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Az *old* szóban az o betűt ou-nak ejtjük: (ould). Ugyanígy hangzik az ow a *yellow* szó végén: (JELou)."
+      },
+      {
+       "id": "i.2",
+       "lv": "A *chalk* szóban az l betűt nem ejtjük: (csók). A *white* szóban a h betűt nem ejtjük: (wájt), a *daughter* szóban pedig a gh betűket nem ejtjük: (DÓtá)."
+      },
+      {
+       "id": "i.3",
+       "lv": "A *young* szó végén csak egyetlen ng hang van (jáng), a *younger* és a *youngest* szóban viszont utána a g is hallható: (JÁNGgá), (JÁNGgiszt)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Nyelvtan",
+   "groups": [
+    {
+     "title": "Középfok",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "A rövid melléknevek -er végződést kapnak, ez felel meg a magyar -bb jelnek. A hosszabb szavak elé *more* (több) kerül. Az összehasonlításhoz a *than* (mint) szót használjuk."
+      },
+      {
+       "id": "g1.2",
+       "en": "tall — taller",
+       "lv": "magas — magasabb"
+      },
+      {
+       "id": "g1.3",
+       "en": "short — shorter",
+       "lv": "alacsony, rövid — alacsonyabb, rövidebb"
+      },
+      {
+       "id": "g1.4",
+       "en": "big — bigger",
+       "lv": "nagy — nagyobb (a g megkettőződik)"
+      },
+      {
+       "id": "g1.5",
+       "en": "lazy — lazier",
+       "lv": "lusta — lustább (az y-ból i lesz)"
+      },
+      {
+       "id": "g1.6",
+       "en": "hard-working — more hard-working",
+       "lv": "szorgalmas — szorgalmasabb"
+      },
+      {
+       "id": "g1.7",
+       "en": "Max is shorter than me.",
+       "lv": "Max alacsonyabb nálam."
+      },
+      {
+       "id": "g1.8",
+       "lv": "Beszélgetésben azt mondjuk: *than me*. Azt is mondhatjuk: *than I am* — mint én."
+      }
+     ]
+    },
+    {
+     "title": "Egyenlőség: *as ... as*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Az egyenlőséget az *as ... as* (ugyanolyan ... mint) fejezi ki. A melléknév alapfokban marad."
+      },
+      {
+       "id": "g2.2",
+       "en": "Ivy is as tall as my cousin.",
+       "lv": "Ivy ugyanolyan magas, mint az unokatestvérem."
+      },
+      {
+       "id": "g2.3",
+       "en": "Ivy is as old as my cousin.",
+       "lv": "Ivy ugyanolyan idős, mint az unokatestvérem."
+      },
+      {
+       "id": "g2.4",
+       "en": "Max is not as tall as Ralph.",
+       "lv": "Max nem olyan magas, mint Ralph."
+      }
+     ]
+    },
+    {
+     "title": "Felsőfok",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "A felsőfokot a *the* szóval és az -est végződéssel képezzük: *the tallest*. A hosszabb szavak elé *the most* kerül: *the most hard-working*."
+      },
+      {
+       "id": "g3.2",
+       "en": "Ella is the youngest.",
+       "lv": "Ella a legfiatalabb."
+      },
+      {
+       "id": "g3.3",
+       "en": "The grandmother is the oldest.",
+       "lv": "A nagymama a legidősebb."
+      }
+     ]
+    },
+    {
+     "title": "Életkor",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Az életkorhoz az angolban nem a *have* igét használjuk, hanem az *am*, *is* vagy *are* alakot, ahogy a magyar is a létigét használja: „tízéves vagyok”."
+      },
+      {
+       "id": "g4.2",
+       "en": "I am ten years old.",
+       "lv": "Tízéves vagyok."
+      },
+      {
+       "id": "g4.3",
+       "en": "Ivy is older than me.",
+       "lv": "Ivy idősebb nálam."
+      }
+     ]
+    },
+    {
+     "title": "Rendhagyó fokozás",
+     "id": "g-irr",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "good — better — the best",
+       "lv": "jó — jobb — a legjobb"
+      },
+      {
+       "id": "g5.2",
+       "en": "bad — worse — the worst",
+       "lv": "rossz — rosszabb — a legrosszabb"
+      },
+      {
+       "id": "g5.3",
+       "en": "much / many — more — the most",
+       "lv": "sok — több — a legtöbb"
+      },
+      {
+       "id": "g5.4",
+       "en": "little — less — the least",
+       "lv": "kevés — kevesebb — a legkevesebb"
+      },
+      {
+       "id": "g5.5",
+       "en": "far — further — the furthest",
+       "lv": "messze — messzebb — a legmesszebb"
+      }
+     ]
+    },
+    {
+     "title": "Színek",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "A színek melléknevek, és az angolban nem változnak: *the red flower* — a piros virág, *the red flowers* — a piros virágok."
+      },
+      {
+       "id": "g6.2",
+       "en": "What colour is the flower? It is red.",
+       "lv": "Milyen színű a virág? Piros."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Fordítsd le",
+   "intro": "Mondd angolul. A kártyán utána megjelenik a válasz.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Ki az idősebb, te vagy én?",
+       "en": "Who is older, you or me?",
+       "also": [
+        "Who is older, you or I?",
+        "Who's older, you or me?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Te idősebb vagy nálam.",
+       "en": "You are older than me.",
+       "also": [
+        "You're older than me.",
+        "You are older than I am."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Ki a legidősebb?",
+       "en": "Who is the oldest?",
+       "also": [
+        "Who's the oldest?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Paul a legidősebb.",
+       "en": "Paul is the oldest."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Hogy hívnak?",
+       "en": "What is your name?",
+       "also": [
+        "What's your name?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Peternek hívnak.",
+       "en": "My name is Peter.",
+       "also": [
+        "My name's Peter.",
+        "I am called Peter."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Őt hogy hívják?",
+       "en": "What is his name?",
+       "also": [
+        "What's his name?",
+        "What is he called?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Őt Johnnak hívják.",
+       "en": "His name is John.",
+       "also": [
+        "His name's John.",
+        "He is called John."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Önt hogy hívják?",
+       "en": "What is your name?",
+       "also": [
+        "What's your name?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ön hány éves?",
+       "en": "How old are you?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "20 éves vagyok.",
+       "en": "I am twenty years old.",
+       "also": [
+        "I'm twenty years old.",
+        "I am twenty."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Max magas?",
+       "en": "Is Max tall?",
+       "also": [
+        "Is Max big?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Nem, Max nem magas, Ralph magasabb.",
+       "en": "No, Max is not tall; Ralph is taller.",
+       "also": [
+        "No, Max isn't tall; Ralph is taller.",
+        "No, Max is not big; Ralph is bigger."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Ki a legmagasabb?",
+       "en": "Who is the tallest?",
+       "also": [
+        "Who's the tallest?",
+        "Who is the biggest?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Frank a legmagasabb.",
+       "en": "Frank is the tallest.",
+       "also": [
+        "Frank is the biggest."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Hány éves az anya?",
+       "en": "How old is the mother?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Az anya ugyanolyan idős, mint az apa.",
+       "en": "The mother is as old as the father."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Hány lánytestvéred van?",
+       "en": "How many sisters do you have?",
+       "also": [
+        "How many sisters have you got?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Három lánytestvérem van.",
+       "en": "I have three sisters.",
+       "also": [
+        "I've got three sisters."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Őket hogy hívják?",
+       "en": "What are their names?",
+       "also": [
+        "What are they called?"
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Ellának, Marthának és Alice-nek hívják őket.",
+       "en": "Their names are Ella, Martha and Alice.",
+       "also": [
+        "They are called Ella, Martha and Alice."
+       ]
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Hány fivére van Önnek?",
+       "en": "How many brothers do you have?",
+       "also": [
+        "How many brothers have you got?"
+       ]
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Egy fivérem van.",
+       "en": "I have one brother.",
+       "also": [
+        "I have a brother.",
+        "I've got one brother."
+       ]
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Milyen színű a tinta?",
+       "en": "What colour is the ink?"
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "Fekete.",
+       "en": "It is black.",
+       "also": [
+        "It's black."
+       ]
+      },
+      {
+       "id": "t.26",
+       "type": "translate",
+       "lv": "Milyen színű a kréta?",
+       "en": "What colour is the chalk?"
+      },
+      {
+       "id": "t.27",
+       "type": "translate",
+       "lv": "Fehér.",
+       "en": "It is white.",
+       "also": [
+        "It's white."
+       ]
+      },
+      {
+       "id": "t.28",
+       "type": "translate",
+       "lv": "Milyen színűek a virágok?",
+       "en": "What colour are the flowers?"
+      },
+      {
+       "id": "t.29",
+       "type": "translate",
+       "lv": "Kékek, pirosak, sárgák és fehérek.",
+       "en": "They are blue, red, yellow and white.",
+       "also": [
+        "They're blue, red, yellow and white."
+       ]
+      },
+      {
+       "id": "t.30",
+       "type": "translate",
+       "lv": "Egészséges a fivér?",
+       "en": "Is the brother healthy?",
+       "also": [
+        "Is the brother well?"
+       ]
+      },
+      {
+       "id": "t.31",
+       "type": "translate",
+       "lv": "Igen, a fivér egészséges, de a lánytestvér beteg.",
+       "en": "Yes, the brother is healthy, but the sister is ill.",
+       "also": [
+        "Yes, the brother is well, but the sister is ill."
+       ]
+      },
+      {
+       "id": "t.32",
+       "type": "translate",
+       "lv": "Boldogok vagytok?",
+       "en": "Are you happy?"
+      },
+      {
+       "id": "t.33",
+       "type": "translate",
+       "lv": "Igen, boldogok vagyunk, mert egészségesek vagyunk.",
+       "en": "Yes, we are happy because we are healthy.",
+       "also": [
+        "Yes, we're happy because we're healthy."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
