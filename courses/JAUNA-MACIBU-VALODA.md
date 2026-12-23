@@ -29,7 +29,12 @@ Turpmāk `<L>` = jaunās mācību valodas kods (piem. `fr`), `courses/<L>/` = t�
 3. Izpilde: spāņu valodai — Codex (ChatGPT Work) uzdevumi `UZDEVUMS3NN.md` pa 1–6 partijām, PR uz zaru; Claude pārbauda (nekad neuzticas atskaitei: `gh api`, `git fetch origin pull/N/head`, skripti, izlase), apvieno. Var darīt arī Claude pats (kā 2.–4. posmā) — izlemt ar lietotāju.
 4. Pārbaude katrai partijai: `tools/check_<L>.py` (formāts, artikuls/dzimte/daudzskaitlis, dzimte pret galotni, Hunspell, dublikāti) + salīdzinājums ar divvalodu vārdnīcu (dzimte, tulkojums; claude/compare_pons.py paraugs) → labojumi + `LEMUMI.md`.
 5. Dublikāti starp partijām (UZDEVUMS357 paraugs): R2 grupas → precīzāki sinonīmi vai R2-DUP; `tools/apply_dup.py`; garās vārdkopas saīsināt.
-6. **Skaidrojošo kartīšu atlase** `work/kartites-atlase.tsv`: (a) visi vārdi, kam vācu kursā ir kartīte (`source`=DE), (b) <L> slazdi no `card` koda, (c) kategorijas pēc lietotāja lēmuma: neregulārie darb. v. A1–B1 (IRREG, verbecc), darb. v. ar prievārdu, atgriezeniskie, valodai specifiskās (ES: SERESTAR, SUBJ, PORPARA; FR piem.: être/avoir palīgverbs, subjonctif, partitīvs, y/en). Spāņu valodai kopā 1 300.
+6. **Skaidrojošo kartīšu atlase — LIETOTĀJA NOTEIKUMS VISĀM VALODĀM (2026-12-23): skaidrojošo kartīti taisa vārdam, kuram ir VAIRĀKAS NOZĪMES** (vācu das Eis = ledus, saldējums; angļu light = gaisma, viegls, gaišs, aizdedzināt).
+   - Skatās mācāmās valodas <L> vārda nozīmes, NEVIS to, vai vācu vārdam ir kartīte (Eis → ice, ice cream ir divi vārdi).
+   - Kartīti NETAISA tikai tāpēc, ka vārds ir neregulārs, ar prievārdu, atgriezenisks, ar īpašu dzimti vai līdzīgs citam vārdam. To visu raksta kartītes tekstā, darbības vārdu tabulās vai lekcijās; līdzīgos vārdus — sadaļā „Salīdzinājums”.
+   - Ja otrā nozīme ir ļoti reta vai abas latviski ir gandrīz sinonīmi — kartīti netaisa.
+   - Gaita: visi kursa vārdi → vārdnīcas nozīmes (PONS u. c.) → izskata katru kandidātu → saraksts `work/daudznozimju-vardi.tsv` (vārds, LV nozīmes, svarīgums 1/2) → lapa lietotājam → 10 paraugi → visas. Paraugs un rīki: `courses/en/` (cards/RULES-kartites.md, tools/make_card_batches.py, build_cards.py, check_cards.py). Angļu valodai 1 229 kartītes.
+   - Virsrakstā visas galvenās nozīmes: „Nozīme • Nozīme”; katrai vismaz viens piemērs. (Spāņu kursa pirmā atlase 2026-12-08 bija pēc gramatikas kategorijām — tā vairs nav paraugs.)
    Rezultāts ES: 8 891 vārds (9 995 − R3-SKIP − R2-DUP).
 
 ## 2. posms — darbības vārdu tabulas un teikumi
@@ -38,7 +43,7 @@ Turpmāk `<L>` = jaunās mācību valodas kods (piem. `fr`), `courses/<L>/` = t�
 
 ## 3. posms — skaidrojošās kartītes, gramatikas kartītes, nodarbības (LV teksts)
 - Noteikumi `cards/RULES-kartites.md` (spāņu paraugs): formāts kā vācu standardStudy — 3 skaidrojuma punkti (1. „Galvenā doma: …”), 5 piemēri <L>–LV, 3 salīdzinājumi, 2 padomi, 2 „Svarīgi”, `forms`, `check`.
-- **Kartītes raksta Claude pats**, partijās pa 50 (`cards/darbs/k-NN.json` → `cards/lv/k-NN.json`, daļās pa ~10, apvieno); `tools/check_cards.py` (struktūra, Hunspell <L> piemēriem, forms tekstā, nav vācu/angļu vārdu LV tekstā) → 0 piezīmju; commit; pārbaudes lapa `tools/review_page.py` (5 nejaušas + visas ar `check`) → lietotājs pārbauda LV tekstu (~10 %); neveiklu LV Claude labo pats.
+- Kartītes tikai vārdiem ar vairākām nozīmēm (1. posma 6. punkts). **Kartītes raksta Claude pats (drīkst palīgus)**, partijās pa 50 (`cards/darbs/k-NN.json` → `cards/lv/k-NN.json`, daļās pa ~10, apvieno); `tools/check_cards.py` (struktūra, Hunspell <L> piemēriem, forms tekstā, nav vācu/angļu vārdu LV tekstā) → 0 piezīmju; commit; pārbaudes lapa `tools/review_page.py` (5 nejaušas + visas ar `check`) → lietotājs pārbauda LV tekstu (~10 %); neveiklu LV Claude labo pats.
 - Vārdi vairākās kartītēs — sadalīt saturu un piemērus, lai neatkārtojas (pirms rakstīšanas grep jau gatavās kartītes).
 - `sectionAccents` (zils = <L> vārds/formas, violets = LV atbilsme) — ģenerē skripts pirms ievietošanas lietotnē; paraugu parādīt lietotājam.
 - Gramatikas lapas un 21 nodarbība — sk. **3.b** zemāk (spāņu valodai izdarīts 2026-12-17…22).
