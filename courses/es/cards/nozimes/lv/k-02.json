@@ -3037,7 +3037,7 @@
    }
   ],
   "tip": [
-   "Ja latviski der „daudz”, tas vienmēr ir mucho. Ja der „ļoti”, skaties uz nākamo vārdu.",
+   "Ja latviski der „daudz”, tas parasti ir mucho. Ja der „ļoti”, skaties uz nākamo vārdu.",
    "Ar hambre, frío, calor, sueño lieto mucho, jo spāniski tie ir lietvārdi: Tengo mucha hambre."
   ],
   "important": [
@@ -6510,7 +6510,7 @@
   ],
   "tip": [
    "Ar el vai un un bez cita lietvārda tas ir ģenerālis, aiz lietvārda — vispārējs.",
-   "Ģimenes ārstu Spānijā mēdz saukt el médico general — vispārējās prakses ārsts."
+   "La medicina general ir vispārējā medicīna, bet ģimenes ārstu Spānijā parasti sauc el médico de cabecera vai el médico de familia."
   ],
   "important": [
    "Sieviešu dzimtē neliec a: una idea general, nevis „una idea generala”.",
@@ -6655,10 +6655,12 @@
     },
     {
      "blue": [
-      "el médico general"
+      "La medicina general",
+      "el médico de cabecera",
+      "el médico de familia"
      ],
      "purple": [
-      "vispārējās"
+      "vispārējā"
      ]
     }
    ],
@@ -7149,13 +7151,13 @@
   "level": "A2",
   "es": "la aplicación",
   "type": "POLY",
-  "translation": "Lietotne • Pielietojums • Uzklāšana",
+  "translation": "Lietotne • Lietojums • Uzklāšana",
   "forms": [
    "aplicación",
    "aplicaciones"
   ],
   "explanation": [
-   "Galvenā doma: aplicación telefonā ir lietotne, bet metodei vai materiālam tas ir pielietojums.",
+   "Galvenā doma: aplicación telefonā ir lietotne, bet metodei vai materiālam tas ir lietojums.",
    "Par krēmu, krāsu vai zālēm la aplicación ir uzklāšana: la aplicación de la crema — krēma uzklāšana.",
    "Daudzskaitlī uzsvara zīme pazūd: la aplicación, las aplicaciones."
   ],
@@ -7166,7 +7168,7 @@
    },
    {
     "es": "Este material tiene muchas aplicaciones.",
-    "lv": "Šim materiālam ir daudz pielietojumu."
+    "lv": "Šim materiālam ir daudz lietojumu."
    },
    {
     "es": "Lávese las manos después de la aplicación de la crema.",
@@ -7178,7 +7180,7 @@
    },
    {
     "es": "El invento tiene una aplicación práctica.",
-    "lv": "Izgudrojumam ir praktisks pielietojums."
+    "lv": "Izgudrojumam ir praktisks lietojums."
    }
   ],
   "comparison": [
@@ -7199,7 +7201,7 @@
    }
   ],
   "tip": [
-   "Ar descargar, móvil vai abrir tā ir lietotne, ar práctica — pielietojums, ar crema vai pintura — uzklāšana.",
+   "Ar descargar, móvil vai abrir tā ir lietotne, ar práctica — lietojums, ar crema vai pintura — uzklāšana.",
    "Sarunvalodā lietotni bieži sauc īsi: la app."
   ],
   "important": [
@@ -7215,7 +7217,7 @@
      ],
      "purple": [
       "lietotne",
-      "pielietojums"
+      "lietojums"
      ]
     },
     {
@@ -7255,7 +7257,7 @@
      },
      "lv": {
       "purple": [
-       "pielietojumu"
+       "lietojumu"
       ]
      }
     },
@@ -7291,7 +7293,7 @@
      },
      "lv": {
       "purple": [
-       "pielietojums"
+       "lietojums"
       ]
      }
     }
@@ -7347,7 +7349,7 @@
      ],
      "purple": [
       "lietotne",
-      "pielietojums",
+      "lietojums",
       "uzklāšana"
      ]
     },

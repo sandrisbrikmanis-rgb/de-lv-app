@@ -3934,7 +3934,7 @@
   ],
   "tip": [
    "Vārdā ir sombra (ēna): vieta ar ēnu ir ēnaina, un seja, pār kuru it kā krīt ēna, ir drūma.",
-   "Ja var uzaudzēt puķi, tā ir ēnaina vieta, ja runā par nākotni vai seju — drūma."
+   "Ja runa ir par vietu, kur maz saules, tas ir ēnains, ja par nākotni vai seju — drūms."
   ],
   "important": [
    "Patīkama ēna vasarā ir la sombra; sombrío bieži skan negatīvi.",
@@ -4084,8 +4084,8 @@
     },
     {
      "purple": [
-      "ēnaina",
-      "drūma"
+      "ēnains",
+      "drūms"
      ]
     }
    ],
@@ -4155,8 +4155,8 @@
    },
    {
     "word": "real",
-    "meaning": "īsts; karalisks",
-    "example": "Es una historia real. – Tas ir īsts stāsts."
+    "meaning": "īsts; patiess; karalisks",
+    "example": "Es una historia real. – Tas ir patiess stāsts."
    }
   ],
   "tip": [
@@ -4292,6 +4292,7 @@
      "meaning": {
       "purple": [
        "īsts",
+       "patiess",
        "karalisks"
       ]
      }
@@ -5947,7 +5948,7 @@
    },
    {
     "es": "En clase practicamos la lectura y la escritura.",
-    "lv": "Stundā mēs trenējam lasīšanu un rakstību."
+    "lv": "Stundā mēs trenējam lasīšanu un rakstīšanu."
    },
    {
     "es": "Guarda la escritura del piso en un lugar seguro.",
@@ -6053,7 +6054,7 @@
      },
      "lv": {
       "purple": [
-       "rakstību"
+       "rakstīšanu"
       ]
      }
     },
@@ -6873,11 +6874,11 @@
    },
    {
     "es": "En esta sección del tronco se ven los anillos.",
-    "lv": "Šajā stumbra griezumā ir redzami gadskārtu gredzeni."
+    "lv": "Šajā stumbra griezumā ir redzamas gadskārtas."
    },
    {
     "es": "La sección de señoras está en la segunda planta.",
-    "lv": "Sieviešu apģērbu nodaļa ir otrajā stāvā."
+    "lv": "Sieviešu apģērbu nodaļa ir trešajā stāvā."
    }
   ],
   "comparison": [
@@ -7351,7 +7352,7 @@
    "Visās nozīmēs paslēpts vārds seguro, kas nozīmē gan „drošs”, gan „apdrošināšana”."
   ],
   "important": [
-   "„Pārliecinies, ka durvis ir ciet” ir Asegúrate de que la puerta está cerrada: vajag gan te, gan de.",
+   "„Pārliecinies, ka durvis ir ciet” ir Asegúrate de que la puerta esté cerrada: vajag gan te, gan de.",
    "Asegurar ar que ir apgalvot, nevis pierādīt: cilvēks var arī kļūdīties."
   ],
   "check": "",
@@ -7505,7 +7506,7 @@
    "important": [
     {
      "blue": [
-      "Asegúrate de que la puerta está cerrada",
+      "Asegúrate de que la puerta esté cerrada",
       "te",
       "de"
      ]
@@ -7584,7 +7585,7 @@
   ],
   "important": [
    "Uzvarēt spēlē vai loterijā ir ganar: ganar el partido, nevis „vencer el partido”.",
-   "Pārtikai termiņš beidzas ar vārdu caducar; vencer parasti ir par maksājumiem un līgumiem."
+   "Par pārtikas derīguma termiņu saka caducar; vencer parasti ir par maksājumiem un līgumiem."
   ],
   "check": "„Beigties (termiņš)” virsrakstā saīsināju uz „Beigties”; kartītē paskaidrots, ka tas ir par termiņu un līgumu.",
   "sectionAccents": {
@@ -7742,9 +7743,6 @@
      "blue": [
       "caducar",
       "vencer"
-     ],
-     "purple": [
-      "beidzas"
      ]
     }
    ]
@@ -7806,7 +7804,7 @@
   ],
   "tip": [
    "Parlaments vai tiesa — sēde, kino, masāža vai psihologs — seanss.",
-   "Datorā iniciar sesión nozīmē pieteikties, cerrar sesión — atteikties no konta."
+   "Datorā iniciar sesión nozīmē pieteikties, cerrar sesión — izrakstīties no konta."
   ],
   "important": [
    "Nejauc la sesión ar la sección: la sección ir nodaļa.",
@@ -8447,7 +8445,7 @@
    },
    {
     "es": "La consulta está en el primer piso.",
-    "lv": "Ārsta prakse ir pirmajā stāvā."
+    "lv": "Ārsta prakse ir otrajā stāvā."
    },
    {
     "es": "La primera consulta es gratis.",
@@ -8924,7 +8922,7 @@
   ],
   "tip": [
    "Koks un mežs — stumbrs, sports un anatomija — rumpis.",
-   "Izteiciens dormir como un tronco nozīmē gulēt ļoti cieši, burtiski — „kā stumbram”."
+   "Izteiciens dormir como un tronco nozīmē gulēt ļoti cieši, burtiski — „kā stumbrs”."
   ],
   "important": [
    "Ikdienā par ķermeni saka el cuerpo; el tronco lieto sportā un medicīnā.",
@@ -9067,9 +9065,6 @@
     {
      "blue": [
       "dormir como un tronco"
-     ],
-     "purple": [
-      "stumbram"
      ]
     }
    ],
@@ -9817,7 +9812,7 @@
    "Izteiciens ni pincha ni corta ir par cilvēku, kuram nav nekādas teikšanas."
   ],
   "important": [
-   "Ods vai bite kož ar vārdu picar, nevis pinchar.",
+   "Par oda kodumu vai bites dzēlienu saka picar, nevis pinchar.",
    "Sarunā pinchar var nozīmēt arī uzklikšķināt ar peli: Pincha en el enlace."
   ],
   "check": "",
@@ -10484,7 +10479,7 @@
   ],
   "tip": [
    "Mašīna vai velosipēds — pārdurta riepa, adata vai sāpes — dūriens.",
-   "Galotne -azo bieži nozīmē sitienu vai triecienu: un portazo ir durvju aizciršana."
+   "Izskaņa -azo bieži nozīmē sitienu vai triecienu: un portazo ir durvju aizciršana."
   ],
   "important": [
    "Oda kodums ir la picadura, nevis el pinchazo.",

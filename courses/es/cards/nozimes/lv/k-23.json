@@ -1665,7 +1665,7 @@
    }
   ],
   "tip": [
-   "Ja pēc montaña ir de un lietas daudzskaitlī, tā parasti ir kaudze.",
+   "Ja pēc montaña ir de un lietas nosaukums, tā parasti ir kaudze.",
    "La montaña rusa nav kalns: tie ir amerikāņu kalniņi atrakciju parkā."
   ],
   "important": [
@@ -2087,8 +2087,8 @@
   ],
   "examples": [
    {
-    "es": "Vivimos en el quinto piso.",
-    "lv": "Mēs dzīvojam piektajā stāvā."
+    "es": "Hoy es el quinto día del viaje.",
+    "lv": "Šodien ir piektā ceļojuma diena."
    },
    {
     "es": "Es la quinta vez que te llamo.",
@@ -2104,7 +2104,7 @@
    },
    {
     "es": "He leído la quinta parte del libro.",
-    "lv": "Esmu izlasījis piektdaļu grāmatas."
+    "lv": "Esmu izlasījis grāmatas piektdaļu."
    }
   ],
   "comparison": [
@@ -2130,7 +2130,7 @@
   ],
   "important": [
    "Primero un tercero vīriešu dzimtes lietvārda priekšā zaudē o, bet quinto ne: el primer piso, el quinto piso.",
-   "Datumā kārtas skaitli nelieto: piektais maijs ir el cinco de mayo, nevis „el quinto de mayo”."
+   "Datumā kārtas skaitli parasti nelieto (izņēmums var būt pirmais datums, el primero de mayo): piektais maijs ir el cinco de mayo, nevis „el quinto de mayo”."
   ],
   "check": "„iesaucamais” izņemts: obligātā dienesta Spānijā vairs nav, vārds šajā nozīmē ir vēsturisks.",
   "sectionAccents": {
@@ -2172,7 +2172,7 @@
      },
      "lv": {
       "purple": [
-       "piektajā"
+       "piektā"
       ]
      }
     },
@@ -2296,6 +2296,7 @@
     },
     {
      "blue": [
+      "el primero de mayo",
       "el cinco de mayo"
      ]
     }
@@ -3715,7 +3716,7 @@
    {
     "word": "la ternera",
     "meaning": "teļš; teļa gaļa",
-    "example": "Quiero un filete de ternera. – Es gribu teļa gaļas fileju."
+    "example": "Quiero un filete de ternera. – Es gribu teļa gaļas šķēli."
    },
    {
     "word": "el cerdo",
@@ -5094,7 +5095,7 @@
    },
    {
     "es": "Mis tíos de Bilbao no tienen hijos.",
-    "lv": "Maniem tēvočiem Bilbao nav bērnu."
+    "lv": "Manam tēvocim un tantei no Bilbao nav bērnu."
    }
   ],
   "comparison": [
@@ -5209,7 +5210,7 @@
      },
      "lv": {
       "purple": [
-       "tēvočiem"
+       "tēvocim"
       ]
      }
     }
@@ -6259,7 +6260,7 @@
    {
     "word": "el piso",
     "meaning": "stāvs; dzīvoklis",
-    "example": "Vivo en el tercer piso. – Es dzīvoju trešajā stāvā."
+    "example": "Vivo en el tercer piso. – Es dzīvoju ceturtajā stāvā."
    }
   ],
   "tip": [
@@ -7388,7 +7389,7 @@
    },
    {
     "word": "la distribución",
-    "meaning": "sadalījums",
+    "meaning": "sadalījums; plānojums",
     "example": "La distribución del piso es buena. – Dzīvokļa plānojums ir labs."
    },
    {
@@ -7522,7 +7523,8 @@
      },
      "meaning": {
       "purple": [
-       "sadalījums"
+       "sadalījums",
+       "plānojums"
       ]
      }
     },
@@ -9241,7 +9243,7 @@
     "lv": "Jums jāpievieno pases kopija."
    },
    {
-    "es": "A la carta le acompañan dos fotos.",
+    "es": "A la carta la acompañan dos fotos.",
     "lv": "Vēstulei ir pievienotas divas fotogrāfijas."
    }
   ],

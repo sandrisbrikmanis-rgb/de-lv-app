@@ -291,7 +291,7 @@
    "Aprovechar la oportunidad ir izmantot iespēju, perder la oportunidad — palaist iespēju garām."
   ],
   "important": [
-   "Aiz oportunidad pirms darbības vārda lieto de: la oportunidad de hablar.",
+   "Frāzē tener la oportunidad pirms darbības vārda lieto de: tengo la oportunidad de hablar. Ar una buena oportunidad der arī para.",
    "La posibilidad saka, ka kaut kas var notikt, bet la oportunidad — ka ir īstais brīdis to darīt."
   ],
   "check": "",
@@ -442,9 +442,11 @@
    "important": [
     {
      "blue": [
-      "oportunidad",
+      "tener la oportunidad",
       "de",
-      "la oportunidad de hablar"
+      "tengo la oportunidad de hablar",
+      "una buena oportunidad",
+      "para"
      ]
     },
     {
@@ -1357,13 +1359,13 @@
   "level": "A2",
   "es": "la mosca",
   "type": "POLY",
-  "translation": "Muša • Aizdomīgs",
+  "translation": "Muša • Tāds, kam ir aizdomas",
   "forms": [
    "mosca",
    "moscas"
   ],
   "explanation": [
-   "Galvenā doma: mosca ir muša, bet sarunvalodas frāzē estar mosca tas ir aizdomīgs — kaut kas šķiet nepareizi.",
+   "Galvenā doma: mosca ir muša, bet sarunvalodas frāzē estar mosca tas nozīmē, ka cilvēkam ir aizdomas — kaut kas viņam šķiet nepareizi.",
    "Muša ir ar artikulu: la mosca, una mosca. Frāzē estar mosca artikula nav.",
    "Estar mosca var nozīmēt arī, ka cilvēks ir mazliet apvainojies."
   ],
@@ -1382,11 +1384,11 @@
    },
    {
     "es": "Estoy mosca: Juan no contesta.",
-    "lv": "Esmu aizdomīgs: Huans neatbild."
+    "lv": "Man ir aizdomas: Huans neatbild."
    },
    {
     "es": "Mi madre está mosca porque llego tarde cada día.",
-    "lv": "Mana māte ir aizdomīga, jo es katru dienu pārnāku vēlu."
+    "lv": "Mana māte tur mani aizdomās, jo es katru dienu pārnāku vēlu."
    }
   ],
   "comparison": [
@@ -1407,7 +1409,7 @@
    }
   ],
   "tip": [
-   "Ja priekšā ir estar un nav artikula, tas ir aizdomīgs, citādi — muša.",
+   "Ja priekšā ir estar un nav artikula, runa ir par aizdomām, citādi — muša.",
    "¿Qué mosca te ha picado? nozīmē „Kas tev lēcies?”, burtiski „Kāda muša tev iekodusi?”."
   ],
   "important": [
@@ -1424,7 +1426,7 @@
      ],
      "purple": [
       "muša",
-      "aizdomīgs"
+      "aizdomas"
      ]
     },
     {
@@ -1488,7 +1490,7 @@
      },
      "lv": {
       "purple": [
-       "aizdomīgs"
+       "aizdomas"
       ]
      }
     },
@@ -1500,7 +1502,7 @@
      },
      "lv": {
       "purple": [
-       "aizdomīga"
+       "aizdomās"
       ]
      }
     }
@@ -1549,7 +1551,7 @@
       "estar"
      ],
      "purple": [
-      "aizdomīgs",
+      "aizdomām",
       "muša"
      ]
     },
@@ -2330,7 +2332,7 @@
    "Estoy lleno pēc ēšanas nozīmē „esmu paēdis, vairāk nevaru”."
   ],
   "important": [
-   "„Piepildīt ar ūdeni” ir llenar de agua, nevis burtiski ar con kā latviski.",
+   "„Piepildīt ar ūdeni” parasti ir llenar de agua; llenar con agua arī ir pareizi, bet retāk.",
    "Veidlapu Spānijā biežāk aizpilda ar rellenar: rellenar un formulario."
   ],
   "check": "",
@@ -2483,7 +2485,7 @@
     {
      "blue": [
       "llenar de agua",
-      "con"
+      "llenar con agua"
      ],
      "purple": [
       "Piepildīt"
@@ -4609,7 +4611,7 @@
    "La bola del mundo ir globuss."
   ],
   "important": [
-   "Futbola bumba ir el balón, tenisa bumbiņa — la pelota. Bola parasti ir cieta vai saveltā bumba.",
+   "Futbola bumba ir el balón, tenisa bumbiņa — la pelota. Bola parasti ir cieta vai savelta bumba.",
    "Melu nozīme ir sarunvaloda; neitrāls vārds ir la mentira."
   ],
   "check": "",
@@ -9229,7 +9231,7 @@
    {
     "word": "el demandado",
     "meaning": "atbildētājs (tiesā)",
-    "example": "El demandado no vino al juicio. – Atbildētājs neieradās uz tiesu."
+    "example": "El demandado no vino al juicio. – Atbildētājs neieradās tiesā."
    },
    {
     "word": "el papel",
@@ -9681,7 +9683,7 @@
     "lv": "Man sāp kakls, kad es noriju."
    },
    {
-    "es": "El perro tragó la carne sin masticar.",
+    "es": "El perro se tragó la carne sin masticar.",
     "lv": "Suns norija gaļu nesakošļātu."
    },
    {

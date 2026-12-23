@@ -1663,8 +1663,8 @@
   "comparison": [
    {
     "word": "la acción",
-    "meaning": "darbība",
-    "example": "Es una película de acción. – Tā ir asa sižeta filma."
+    "meaning": "darbība; rīcība",
+    "example": "Necesitamos acción, no palabras. – Mums vajag darbību, nevis vārdus."
    },
    {
     "word": "la escena",
@@ -1786,7 +1786,8 @@
      },
      "meaning": {
       "purple": [
-       "darbība"
+       "darbība",
+       "rīcība"
       ]
      }
     },
@@ -2356,7 +2357,7 @@
    {
     "word": "marino",
     "meaning": "jūras",
-    "example": "Las aves marinas comen pescado. – Jūras putni ēd zivis."
+    "example": "Las aves marinas comen peces. – Jūras putni ēd zivis."
    }
   ],
   "tip": [
@@ -4583,19 +4584,19 @@
   "level": "B1",
   "es": "la causa",
   "type": "POLY",
-  "translation": "Iemesls • Mērķis • Tiesas lieta",
+  "translation": "Cēlonis, iemesls • Mērķis • Tiesas lieta",
   "forms": [
    "causa"
   ],
   "explanation": [
-   "Galvenā doma: causa ir iemesls, kāpēc kaut kas notiek. Tā ir arī ideja vai mērķis, par ko cilvēki cīnās, un tiesas lieta.",
+   "Galvenā doma: causa ir cēlonis vai iemesls, kāpēc kaut kas notiek. Tā ir arī ideja vai mērķis, par ko cilvēki cīnās, un tiesas lieta.",
    "A causa de nozīmē „kaut kā dēļ”: a causa de la lluvia — lietus dēļ.",
    "Mērķi bieži raksturo buena vai justa: una buena causa — labs mērķis."
   ],
   "examples": [
    {
     "es": "Nadie sabe la causa del incendio.",
-    "lv": "Neviens nezina ugunsgrēka iemeslu."
+    "lv": "Neviens nezina ugunsgrēka cēloni."
    },
    {
     "es": "Recogen dinero para una buena causa.",
@@ -4607,7 +4608,7 @@
    },
    {
     "es": "El tabaco es la causa de muchas enfermedades.",
-    "lv": "Smēķēšana ir daudzu slimību iemesls."
+    "lv": "Smēķēšana ir daudzu slimību cēlonis."
    },
    {
     "es": "Lucharon toda la vida por una causa justa.",
@@ -4632,7 +4633,7 @@
    }
   ],
   "tip": [
-   "Ja aiz causa de ir nelaime vai slimība, tas ir iemesls, ja blakus ir luchar por — mērķis, ja juez vai tribunal — tiesas lieta.",
+   "Ja aiz causa de ir nelaime vai slimība, tas ir cēlonis, ja blakus ir luchar por — mērķis, ja juez vai tribunal — tiesas lieta.",
    "Causa ir arī darbības vārda causar forma: El frío causa problemas. — Aukstums rada problēmas."
   ],
   "important": [
@@ -4647,6 +4648,7 @@
       "causa"
      ],
      "purple": [
+      "cēlonis",
       "iemesls",
       "mērķis",
       "tiesas lieta"
@@ -4679,7 +4681,7 @@
      },
      "lv": {
       "purple": [
-       "iemeslu"
+       "cēloni"
       ]
      }
     },
@@ -4715,7 +4717,7 @@
      },
      "lv": {
       "purple": [
-       "iemesls"
+       "cēlonis"
       ]
      }
     },
@@ -4782,7 +4784,7 @@
       "tribunal"
      ],
      "purple": [
-      "iemesls",
+      "cēlonis",
       "mērķis",
       "tiesas lieta"
      ]
@@ -5301,7 +5303,7 @@
    },
    {
     "es": "Necesito tiempo para procesar la noticia.",
-    "lv": "Man vajag laiku, lai apstrādātu un saprastu šo ziņu."
+    "lv": "Man vajag laiku, lai apstrādātu šo ziņu."
    }
   ],
   "comparison": [
@@ -6696,7 +6698,7 @@
    {
     "word": "la dirección",
     "meaning": "vadība; adrese",
-    "example": "La dirección está en la segunda planta. – Vadība ir otrajā stāvā."
+    "example": "La dirección está en la segunda planta. – Vadība ir trešajā stāvā."
    },
    {
     "word": "el ayuntamiento",
@@ -7603,7 +7605,7 @@
    "Pieraksti ir los apuntes: ¿Me dejas tus apuntes? — Vai aizdosi man savus pierakstus?"
   ],
   "important": [
-   "Apuntar ir tikai mērķēt; izšaut ir disparar.",
+   "Ar ieroci apuntar ir tikai mērķēt; izšaut ir disparar.",
    "Nejauc apuntar algo (pierakstīt) un apuntarse a algo (pieteikties)."
   ],
   "check": "",
@@ -7757,7 +7759,7 @@
    "important": [
     {
      "blue": [
-      "Apuntar",
+      "apuntar",
       "disparar"
      ]
     },
@@ -7830,7 +7832,7 @@
   ],
   "tip": [
    "Ar artikulu, bet bez cita lietvārda tas ir tabakas veikals, bet aiz caja, bolsa vai bote — „necaurlaidīgs”.",
-   "Agrāk tabaku drīkstēja pārdot tikai ar valsts atļauju, un estanco nozīmēja arī monopolu."
+   "Tabaku Spānijā drīkst pārdot tikai ar valsts atļauju, un estanco agrāk nozīmēja arī monopolu."
   ],
   "important": [
    "Lietusmētelis un apavi ir impermeables, nevis estancos. Estanco saka par kastēm, somām un kuģu telpām.",
@@ -8488,8 +8490,8 @@
     "lv": "Viņš ēd kā mežonis."
    },
    {
-    "es": "Las flores salvajes crecen junto al camino.",
-    "lv": "Savvaļas ziedi aug ceļa malā."
+    "es": "Las plantas salvajes crecen junto al camino.",
+    "lv": "Savvaļas augi aug ceļa malā."
    },
    {
     "es": "La fiesta de anoche fue salvaje.",
@@ -9147,7 +9149,7 @@
   ],
   "explanation": [
    "Galvenā doma: acceso ir pieeja vai piekļuve vietai, internetam vai informācijai. Medicīnā un par jūtām tā ir lēkme.",
-   "Kam ir pieeja, pasaka a: acceso a internet — piekļuve internetam, acceso al edificio — ieeja ēkā.",
+   "To, kam var piekļūt, pasaka ar a: acceso a internet — piekļuve internetam, acceso al edificio — ieeja ēkā.",
    "Lēkmi precizē de: un acceso de tos — klepus lēkme, un acceso de ira — dusmu lēkme."
   ],
   "examples": [
@@ -9214,9 +9216,6 @@
       "a",
       "acceso a internet",
       "acceso al edificio"
-     ],
-     "purple": [
-      "pieeja"
      ]
     },
     {
@@ -9397,7 +9396,7 @@
    },
    {
     "es": "El departamento de historia está en la tercera planta.",
-    "lv": "Vēstures nodaļa ir trešajā stāvā."
+    "lv": "Vēstures nodaļa ir ceturtajā stāvā."
    },
    {
     "es": "Guarda las monedas en el departamento pequeño.",

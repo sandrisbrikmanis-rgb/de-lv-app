@@ -230,22 +230,22 @@
  {
   "id": "b1:1675",
   "level": "B1",
-  "es": "la cura",
+  "es": "el/la cura",
   "type": "POLY",
-  "translation": "Ārstēšana • Priesteris",
+  "translation": "Izārstēšana • Priesteris",
   "forms": [
    "cura",
    "curas"
   ],
   "explanation": [
-   "Galvenā doma: la cura ir ārstēšana vai līdzeklis pret slimību, bet el cura ir priesteris.",
-   "Nozīmi maina artikuls: sieviešu dzimtē la cura — ārstēšana, vīriešu dzimtē el cura — priesteris.",
-   "Daudzskaitlī arī skaties uz artikulu: las curas ir ārstēšana vai brūces kopšana, los curas — priesteri."
+   "Galvenā doma: la cura ir izārstēšana vai līdzeklis pret slimību, bet el cura ir priesteris.",
+   "Nozīmi maina artikuls: sieviešu dzimtē la cura — izārstēšana, vīriešu dzimtē el cura — priesteris.",
+   "Daudzskaitlī arī skaties uz artikulu: las curas parasti ir brūces kopšana, los curas — priesteri."
   ],
   "examples": [
    {
     "es": "Esta enfermedad ya tiene cura.",
-    "lv": "Šai slimībai jau ir ārstēšana."
+    "lv": "Šī slimība jau ir izārstējama."
    },
    {
     "es": "El cura del pueblo es muy joven.",
@@ -253,15 +253,15 @@
    },
    {
     "es": "Buscan una cura contra el cáncer.",
-    "lv": "Tiek meklēta vēža ārstēšana."
+    "lv": "Tiek meklēts veids, kā izārstēt vēzi."
    },
    {
     "es": "Nos casó un cura amigo de la familia.",
     "lv": "Mūs salaulāja priesteris, kas ir ģimenes draugs."
    },
    {
-    "es": "La cura fue larga, pero ya estoy bien.",
-    "lv": "Ārstēšana bija ilga, bet man jau ir labi."
+    "es": "Todavía no hay cura para esta alergia.",
+    "lv": "Šo alerģiju vēl nevar izārstēt."
    }
   ],
   "comparison": [
@@ -282,8 +282,8 @@
    }
   ],
   "tip": [
-   "Ja blakus ir iglesia (baznīca) vai misa (dievkalpojums), tas ir priesteris. Ja blakus ir enfermedad (slimība), tā ir ārstēšana.",
-   "Teikums No tiene cura nozīmē, ka slimībai nav ārstēšanas — tā ir neārstējama."
+   "Ja blakus ir iglesia (baznīca) vai misa (dievkalpojums), tas ir priesteris. Ja blakus ir enfermedad (slimība), tā ir izārstēšana.",
+   "Teikums No tiene cura nozīmē, ka slimību nevar izārstēt."
   ],
   "important": [
    "Vārds beidzas ar burtu a, tomēr par priesteri saka el cura, nevis „la cura”.",
@@ -298,7 +298,7 @@
       "el cura"
      ],
      "purple": [
-      "ārstēšana",
+      "izārstēšana",
       "priesteris"
      ]
     },
@@ -308,7 +308,7 @@
       "el cura"
      ],
      "purple": [
-      "ārstēšana",
+      "izārstēšana",
       "priesteris"
      ]
     },
@@ -318,7 +318,6 @@
       "los curas"
      ],
      "purple": [
-      "ārstēšana",
       "priesteri"
      ]
     }
@@ -332,7 +331,7 @@
      },
      "lv": {
       "purple": [
-       "ārstēšana"
+       "izārstējama"
       ]
      }
     },
@@ -356,7 +355,7 @@
      },
      "lv": {
       "purple": [
-       "ārstēšana"
+       "izārstēt"
       ]
      }
     },
@@ -380,7 +379,7 @@
      },
      "lv": {
       "purple": [
-       "Ārstēšana"
+       "izārstēt"
       ]
      }
     }
@@ -432,7 +431,7 @@
      ],
      "purple": [
       "priesteris",
-      "ārstēšana"
+      "izārstēšana"
      ]
     },
     {
@@ -440,7 +439,7 @@
       "No tiene cura"
      ],
      "purple": [
-      "ārstēšanas"
+      "izārstēt"
      ]
     }
    ],
@@ -951,7 +950,7 @@
     "lv": "Šajā piekrastē ir daudz viesnīcu."
    },
    {
-    "es": "Perdió el juicio y pagó las costas.",
+    "es": "Perdió el pleito y pagó las costas.",
     "lv": "Viņš zaudēja prāvu un samaksāja tiesas izdevumus."
    },
    {
@@ -5112,7 +5111,7 @@
   ],
   "important": [
    "Ikdienā strādīgu cilvēku biežāk sauc trabajador; laborioso skan literāri.",
-   "Laborioso nav tas pats, kas difícil: darbs var būt viegls, bet ļoti ilgs."
+   "Laborioso nav tas pats, kas difícil: darbs var būt vienkāršs, bet prasīt daudz laika un pūļu."
   ],
   "check": "",
   "sectionAccents": {
@@ -5777,7 +5776,7 @@
    },
    {
     "word": "el punto",
-    "meaning": "dūriens; diegs (brūcei)",
+    "meaning": "dūriens; šuve (brūcei)",
     "example": "Le dieron cinco puntos en la frente. – Viņam pierē uzlika piecas šuves."
    },
    {
@@ -5902,7 +5901,7 @@
      "meaning": {
       "purple": [
        "dūriens",
-       "diegs (brūcei)"
+       "šuve (brūcei)"
       ]
      }
     },
@@ -5969,7 +5968,7 @@
   ],
   "explanation": [
    "Galvenā doma: nivel ir līmenis: ūdens, zināšanu vai dzīves.",
-   "Celtniecībā el nivel ir arī līmeņrādis — darbarīks, ar ko pārbauda, vai virsma ir taisna.",
+   "Celtniecībā el nivel ir arī līmeņrādis — darbarīks, ar ko pārbauda, vai virsma ir horizontāla vai vertikāla.",
    "Bieži sastopami savienojumi: el nivel del mar — jūras līmenis, el nivel de vida — dzīves līmenis."
   ],
   "examples": [
@@ -6003,7 +6002,7 @@
    {
     "word": "el piso",
     "meaning": "stāvs; dzīvoklis",
-    "example": "Vivo en el tercer piso. – Es dzīvoju trešajā stāvā."
+    "example": "Vivo en el tercer piso. – Es dzīvoju ceturtajā stāvā."
    },
    {
     "word": "la altura",
@@ -9447,7 +9446,7 @@
    {
     "word": "el peligro",
     "meaning": "briesmas",
-    "example": "El fuego es un peligro. – Uguns ir briesmas."
+    "example": "El fuego es un peligro. – Uguns ir bīstama."
    }
   ],
   "tip": [

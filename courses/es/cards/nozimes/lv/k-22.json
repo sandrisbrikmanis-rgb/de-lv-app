@@ -228,7 +228,7 @@
  {
   "id": "b1:2499",
   "level": "B1",
-  "es": "el corte",
+  "es": "el/la corte",
   "type": "POLY",
   "translation": "Griezums • Pārtraukums • Galms",
   "forms": [
@@ -925,7 +925,7 @@
   "level": "B1",
   "es": "proceder",
   "type": "POLY",
-  "translation": "Nākt no • Rīkoties • Rīcība",
+  "translation": "Nākt no • Rīkoties",
   "forms": [
    "proceder",
    "proceden",
@@ -1871,8 +1871,8 @@
     "lv": "Kaprālis runāja ar kareivjiem."
    },
    {
-    "es": "El marinero tiró el cabo al puerto.",
-    "lv": "Jūrnieks iemeta tauvu ostā."
+    "es": "El marinero lanzó el cabo al muelle.",
+    "lv": "Jūrnieks uzmeta tauvu piestātnē."
    },
    {
     "es": "El perro tiene un cabo de la cuerda en la boca.",
@@ -3485,7 +3485,7 @@
  {
   "id": "b1:3074",
   "level": "B1",
-  "es": "la editorial",
+  "es": "el/la editorial",
   "type": "POLY",
   "translation": "Izdevniecība • Ievadraksts",
   "forms": [
@@ -3974,8 +3974,8 @@
     "lv": "Viņa pārstāvēs Spāniju festivālā."
    },
    {
-    "es": "Las estrellas de la bandera representan a los países.",
-    "lv": "Zvaigznes karogā attēlo valstis."
+    "es": "Las estrellas de la bandera representan los estados del país.",
+    "lv": "Zvaigznes karogā simbolizē valsts štatus."
    }
   ],
   "comparison": [
@@ -4088,7 +4088,7 @@
      },
      "lv": {
       "purple": [
-       "attēlo"
+       "simbolizē"
       ]
      }
     }
@@ -5402,7 +5402,7 @@
   ],
   "important": [
    "Lietu kādam iedod vai pasniedz ar dar vai pasar: Pásame la sal. — Padod man sāli!",
-   "„Nodod viņam sveicienu” ir Dale recuerdos, nevis ar transmitir."
+   "„Nodod viņam sveicienu” ikdienā ir Dale recuerdos; transmitir šeit skan oficiāli."
   ],
   "check": "",
   "sectionAccents": {
@@ -6251,7 +6251,7 @@
  {
   "id": "b2:329",
   "level": "B2",
-  "es": "el cólera",
+  "es": "el/la cólera",
   "type": "POLY",
   "translation": "Holera • Dusmas",
   "forms": [
@@ -8101,7 +8101,7 @@
   "level": "B2",
   "es": "brindar",
   "type": "POLY",
-  "translation": "Pacelt tostu • Sniegt",
+  "translation": "Uzsaukt tostu • Sniegt",
   "forms": [
    "brindar",
    "brindamos",
@@ -8109,14 +8109,14 @@
    "brindaron"
   ],
   "explanation": [
-   "Galvenā doma: brindar por nozīmē pacelt tostu, saskandināt glāzes, bet brindar algo — sniegt vai dāvāt kaut ko.",
-   "Pacelt tostu ir ar por: brindar por los novios — uzsaukt tostu jaunajam pārim.",
+   "Galvenā doma: brindar por nozīmē uzsaukt tostu, saskandināt glāzes, bet brindar algo — sniegt vai dāvāt kaut ko.",
+   "Uzsaukt tostu ir ar por: brindar por los novios — uzsaukt tostu jaunajam pārim.",
    "Sniegt ir svinīgāks nekā dar: brindar ayuda, brindar apoyo, brindar una oportunidad."
   ],
   "examples": [
    {
     "es": "Brindamos por los abuelos.",
-    "lv": "Mēs pacēlām tostu par vecvecākiem."
+    "lv": "Mēs uzsaucām tostu par vecvecākiem."
    },
    {
     "es": "Mis amigos me brindaron su apoyo.",
@@ -8153,8 +8153,8 @@
    }
   ],
   "tip": [
-   "Ja ir glāzes un por, tas ir pacelt tostu, ja ayuda, apoyo vai oportunidad — sniegt.",
-   "Saskandinot spāņi saka ¡Salud! vai ¡Chin chin!, un pats tosts ir el brindis."
+   "Ja ir glāzes un por, tas ir uzsaukt tostu, ja ayuda, apoyo vai oportunidad — sniegt.",
+   "Saskandinot spāņi saka ¡Salud! vai ¡Chinchín!, un pats tosts ir el brindis."
   ],
   "important": [
    "„Tosts par tevi” ir brindo por ti, nevis „brindo para ti”.",
@@ -8169,7 +8169,7 @@
       "brindar algo"
      ],
      "purple": [
-      "pacelt tostu",
+      "uzsaukt tostu",
       "sniegt"
      ]
     },
@@ -8179,7 +8179,7 @@
       "brindar por los novios"
      ],
      "purple": [
-      "Pacelt tostu",
+      "Uzsaukt tostu",
       "uzsaukt tostu"
      ]
     },
@@ -8204,7 +8204,7 @@
      },
      "lv": {
       "purple": [
-       "pacēlām tostu"
+       "uzsaucām tostu"
       ]
      }
     },
@@ -8304,14 +8304,14 @@
       "oportunidad"
      ],
      "purple": [
-      "pacelt tostu",
+      "uzsaukt tostu",
       "sniegt"
      ]
     },
     {
      "blue": [
       "¡Salud!",
-      "¡Chin chin!",
+      "¡Chinchín!",
       "el brindis"
      ]
     }

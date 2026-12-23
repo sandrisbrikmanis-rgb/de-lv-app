@@ -2376,7 +2376,7 @@
    "Ar hablar tas nozīmē runāt skaidri: Habla claro. — Runā skaidri."
   ],
   "important": [
-   "„Ir skaidrs, ka…” ir está claro que… — ar estar, nevis „es claro que”.",
+   "„Ir skaidrs, ka…” ir está claro que… — parasti ar estar.",
    "„Protams, ka nē” ir claro que no; neaizmirsti que."
   ],
   "check": "",
@@ -2810,7 +2810,7 @@
    },
    {
     "es": "En el segundo piso vive un matrimonio mayor.",
-    "lv": "Otrajā stāvā dzīvo vecāka gadagājuma precēts pāris."
+    "lv": "Trešajā stāvā dzīvo vecāka gadagājuma precēts pāris."
    },
    {
     "es": "Es su segundo matrimonio.",
@@ -4171,7 +4171,7 @@
   "level": "A2",
   "es": "la etiqueta",
   "type": "POLY",
-  "translation": "Etiķete (uz preces) • Etiķete (uzvedības normas)",
+  "translation": "Etiķete, birka • Etiķete (uzvedības normas)",
   "forms": [
    "etiqueta"
   ],
@@ -4632,7 +4632,7 @@
    "aficionada"
   ],
   "explanation": [
-   "Galvenā doma: aficionado ir līdzjutējs, kam patīk sports vai cita nodarbe, un arī amatieris, kas kaut ko dara prieka pēc, nevis kā profesionālis.",
+   "Galvenā doma: aficionado ir sporta līdzjutējs vai citas nodarbes cienītājs un arī amatieris, kas kaut ko dara prieka pēc, nevis kā profesionālis.",
    "To, kas cilvēkam patīk, pievieno ar a: aficionado al fútbol — futbola līdzjutējs.",
    "Aiz lietvārda aficionado parasti nozīmē „amatieru”: un equipo aficionado — amatieru komanda."
   ],
@@ -8595,8 +8595,8 @@
     "lv": "Šī soma ir no ādas."
    },
    {
-    "es": "El oso tiene una piel gruesa y caliente.",
-    "lv": "Lācim ir bieza un silta kažokāda."
+    "es": "Lleva un gorro de piel de zorro.",
+    "lv": "Viņai galvā ir lapsas kažokādas cepure."
    }
   ],
   "comparison": [
@@ -8713,7 +8713,7 @@
      },
      "lv": {
       "purple": [
-       "kažokāda"
+       "kažokādas"
       ]
      }
     }
@@ -8803,7 +8803,7 @@
   "level": "A2",
   "es": "curar",
   "type": "POLY",
-  "translation": "Ārstēt • Izveseļoties • Žāvēt",
+  "translation": "Ārstēt • Izveseļoties • Vītināt",
   "forms": [
    "curar",
    "cura",
@@ -8814,7 +8814,7 @@
   "explanation": [
    "Galvenā doma: curar ir ārstēt slimnieku vai brūci, un arī pilnīgi izārstēt.",
    "Ar se tas nozīmē izveseļoties: curarse de una enfermedad — izveseļoties no slimības.",
-   "Virtuvē curar ir sālīt un žāvēt gaļu, lai tā ilgi glabājas: jamón curado — žāvēts šķiņķis."
+   "Virtuvē curar ir sālīt un vītināt gaļu, lai tā ilgi glabājas: jamón curado — vītināts šķiņķis."
   ],
   "examples": [
    {
@@ -8827,7 +8827,7 @@
    },
    {
     "es": "En este pueblo curan el jamón durante un año.",
-    "lv": "Šajā ciematā šķiņķi žāvē veselu gadu."
+    "lv": "Šajā ciematā šķiņķi vītina veselu gadu."
    },
    {
     "es": "La enfermera me curó la herida.",
@@ -8856,7 +8856,7 @@
    }
   ],
   "tip": [
-   "Ja teikumā ir ārsts vai zāles, tas ir ārstēt, ja se — izveseļoties, ja jamón vai queso — žāvēt vai nogatavināt.",
+   "Ja teikumā ir ārsts vai zāles, tas ir ārstēt, ja se — izveseļoties, ja jamón vai queso — vītināt vai nogatavināt.",
    "La cura ir ārstēšanas līdzeklis vai brūces apkope, bet el cura ir katoļu priesteris."
   ],
   "important": [
@@ -8890,8 +8890,8 @@
       "jamón curado"
      ],
      "purple": [
-      "žāvēt",
-      "žāvēts"
+      "vītināt",
+      "vītināts"
      ]
     }
    ],
@@ -8928,7 +8928,7 @@
      },
      "lv": {
       "purple": [
-       "žāvē"
+       "vītina"
       ]
      }
     },
@@ -9008,7 +9008,7 @@
      "purple": [
       "ārstēt",
       "izveseļoties",
-      "žāvēt"
+      "vītināt"
      ]
     },
     {
@@ -9029,9 +9029,6 @@
      "blue": [
       "secar",
       "curar"
-     ],
-     "purple": [
-      "žāvē"
      ]
     }
    ]
@@ -10213,7 +10210,7 @@
    },
    {
     "es": "Hoy me he levantado de buen humor.",
-    "lv": "Šodien es pamodos labā garastāvoklī."
+    "lv": "Šodien es piecēlos labā garastāvoklī."
    },
    {
     "es": "No entiendo su humor.",

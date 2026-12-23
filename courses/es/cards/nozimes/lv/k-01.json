@@ -987,7 +987,7 @@
   ],
   "important": [
    "Vārds ir sieviešu dzimtē: la dirección, nevis „el dirección”.",
-   "Vienvirziena ielu var saukt arī calle de dirección única: tur adresei nav nekāda sakara."
+   "Vienvirziena ielu var saukt arī calle de dirección única: ar adresi tam nav nekāda sakara."
   ],
   "check": "",
   "sectionAccents": {
@@ -1154,7 +1154,7 @@
       "calle de dirección única"
      ],
      "purple": [
-      "adresei"
+      "adresi"
      ]
     }
    ]
@@ -3942,7 +3942,7 @@
    },
    {
     "es": "Escribe solo en una cara de la hoja.",
-    "lv": "Raksti tikai uz vienas lapas puses."
+    "lv": "Raksti tikai vienā lapas pusē."
    },
    {
     "es": "¡Qué cara tienes!",
@@ -4031,7 +4031,7 @@
      },
      "lv": {
       "purple": [
-       "puses"
+       "pusē"
       ]
      }
     },
@@ -4656,7 +4656,7 @@
    "Pulkstenī y media ir pusstunda pēc pilnas stundas: las cuatro y media — puspieci."
   ],
   "important": [
-   "Pirms medio neliek un: medio litro, nevis „un medio litro”.",
+   "Ja medio nozīmē puse, pirms tā neliek un: medio litro, nevis „un medio litro”.",
    "Ar de saki la mitad: la mitad de los alumnos, nevis „medio de los alumnos”."
   ],
   "check": "",
@@ -4817,6 +4817,9 @@
       "medio",
       "un",
       "medio litro"
+     ],
+     "purple": [
+      "puse"
      ]
     },
     {
@@ -6459,8 +6462,8 @@
     "lv": "Mana mamma ir virtuvē."
    },
    {
-    "es": "Limpia la cocina después de freír el pescado.",
-    "lv": "Pēc zivs cepšanas notīri plīti."
+    "es": "La cocina eléctrica no funciona.",
+    "lv": "Elektriskā plīts nedarbojas."
    },
    {
     "es": "Me he apuntado a un curso de cocina.",
@@ -6553,7 +6556,7 @@
      },
      "lv": {
       "purple": [
-       "plīti"
+       "plīts"
       ]
      }
     },
@@ -7146,7 +7149,7 @@
   ],
   "explanation": [
    "Galvenā doma: aire ir gaiss, ko elpojam, un sarunvalodā arī vējš: Hace aire. — Pūš vējš.",
-   "Par cilvēku aire ir izskats, kādu iespaidu viņš rada: un aire triste — skumjš izskats.",
+   "Par cilvēku aire ir izskats, iespaids, kādu viņš rada: un aire triste — skumjš izskats.",
    "Al aire libre nozīmē „brīvā dabā, svaigā gaisā”."
   ],
   "examples": [
@@ -9454,7 +9457,7 @@
  {
   "id": "a1:479",
   "level": "A1",
-  "es": "la policía",
+  "es": "el/la policía",
   "type": "POLY",
   "translation": "Policija • Policists",
   "forms": [
@@ -10409,7 +10412,7 @@
    },
    {
     "es": "En esta oficina manda la directora.",
-    "lv": "Šajā birojā pavēl direktore."
+    "lv": "Šajā birojā noteicēja ir direktore."
    },
    {
     "es": "Mis tíos me han mandado un regalo.",
@@ -10500,7 +10503,7 @@
      },
      "lv": {
       "purple": [
-       "pavēl"
+       "noteicēja"
       ]
      }
     },

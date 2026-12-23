@@ -2784,7 +2784,7 @@
   ],
   "examples": [
    {
-    "es": "La empresa comunicó la noticia por correo.",
+    "es": "La empresa comunicó la noticia por correo electrónico.",
     "lv": "Uzņēmums ziņu paziņoja pa e-pastu."
    },
    {
@@ -3281,11 +3281,11 @@
    {
     "word": "el inquilino",
     "meaning": "īrnieks",
-    "example": "El inquilino vive en el tercer piso. – Īrnieks dzīvo trešajā stāvā."
+    "example": "El inquilino vive en el tercer piso. – Īrnieks dzīvo ceturtajā stāvā."
    }
   ],
   "tip": [
-   "Ar pagar, caro vai subir tā ir īres maksa, ar de vai en — īre kā darbība.",
+   "Ar pagar, caro vai subir tā ir īres maksa, frāzēs de alquiler un en alquiler — īre kā darbība.",
    "Uz mašīnas vai dzīvokļa sludinājumā en alquiler nozīmē „izīrē”, en venta — „pārdod”."
   ],
   "important": [
@@ -3426,8 +3426,8 @@
       "pagar",
       "caro",
       "subir",
-      "de",
-      "en"
+      "de alquiler",
+      "en alquiler"
      ],
      "purple": [
       "īres maksa",
@@ -3727,7 +3727,7 @@
    {
     "word": "el compañero",
     "meaning": "biedrs (skolas, darba); kolēģis",
-    "example": "Ana es mi compañera de clase. – Anna ir mana klasesbiedrene."
+    "example": "Ana es mi compañera de clase. – Ana ir mana klasesbiedrene."
    },
    {
     "word": "el brazo",
@@ -3913,7 +3913,7 @@
  {
   "id": "a2:955",
   "level": "A2",
-  "es": "el modelo",
+  "es": "el/la modelo",
   "type": "POLY",
   "translation": "Modelis • Paraugs • Modele",
   "forms": [
@@ -5780,7 +5780,7 @@
    },
    {
     "es": "Me duele un diente de la parte superior.",
-    "lv": "Man sāp zobs augšējā daļā."
+    "lv": "Man sāp viens augšējais zobs."
    },
    {
     "es": "El soldado obedece a sus superiores.",
@@ -5890,7 +5890,7 @@
      },
      "lv": {
       "purple": [
-       "augšējā"
+       "augšējais"
       ]
      }
     },
@@ -6262,7 +6262,7 @@
    {
     "word": "el viajero",
     "meaning": "ceļotājs",
-    "example": "El viajero duerme en un hostal. – Ceļotājs nakšņo hostelī."
+    "example": "El viajero duerme en un hostal. – Ceļotājs nakšņo nelielā viesnīcā."
    },
    {
     "word": "el conductor",
@@ -9959,7 +9959,7 @@
  {
   "id": "a2:1180",
   "level": "A2",
-  "es": "la radio",
+  "es": "el/la radio",
   "type": "POLY",
   "translation": "Radio • Rādiuss • Spieķis (riteņa)",
   "forms": [
@@ -10421,7 +10421,7 @@
   ],
   "explanation": [
    "Galvenā doma: arena ir smiltis pludmalē vai tuksnesī.",
-   "Cirkā, vēršu cīņās un romiešu amfiteātrī la arena ir arēna — vieta, kur uzstājas vai cīnās.",
+   "Vēršu cīņās un romiešu amfiteātrī la arena ir arēna — vieta, kur uzstājas vai cīnās.",
    "Latviski „smiltis” ir daudzskaitlis, bet spāniski parasti ir vienskaitlis: la arena está caliente."
   ],
   "examples": [
@@ -10438,8 +10438,8 @@
     "lv": "Man kurpēs ir smiltis."
    },
    {
-    "es": "Los payasos salen a la arena.",
-    "lv": "Klauni iznāk arēnā."
+    "es": "El torero sale a la arena.",
+    "lv": "Vēršu cīnītājs iznāk arēnā."
    },
    {
     "es": "Los niños hacen un castillo de arena.",
@@ -10464,7 +10464,7 @@
    }
   ],
   "tip": [
-   "Pludmalē arena ir smiltis, cirkā un amfiteātrī — arēna.",
+   "Pludmalē arena ir smiltis, vēršu cīņās un amfiteātrī — arēna.",
    "Abas nozīmes ir saistītas: seno romiešu arēnu kaisīja ar smiltīm."
   ],
   "important": [

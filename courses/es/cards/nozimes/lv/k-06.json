@@ -704,7 +704,7 @@
   "explanation": [
    "Galvenā doma: concierto parasti ir koncerts, bet oficiālā valodā tā var būt arī vienošanās starp iestādēm vai uzņēmumiem.",
    "Concierto ir arī skaņdarbs: un concierto para violín — vijoļkoncerts.",
-   "Otro nozīmi sastop ziņās un līgumos: un concierto económico — ekonomiska vienošanās."
+   "Otro nozīmi sastop ziņās un līgumos: firmar un concierto — parakstīt vienošanos."
   ],
   "examples": [
    {
@@ -776,10 +776,10 @@
     },
     {
      "blue": [
-      "un concierto económico"
+      "firmar un concierto"
      ],
      "purple": [
-      "vienošanās"
+      "vienošanos"
      ]
     }
    ],
@@ -2111,8 +2111,8 @@
     "lv": "Mēs esam izremontējuši visu dzīvokli."
    },
    {
-    "es": "Hay que reformar las escuelas y los exámenes.",
-    "lv": "Ir jāreformē skolas un eksāmeni."
+    "es": "Hay que reformar el sistema de exámenes.",
+    "lv": "Ir jāreformē eksāmenu sistēma."
    },
    {
     "es": "Reforman el hotel en invierno.",
@@ -3975,7 +3975,7 @@
    }
   ],
   "tip": [
-   "Ar dar un falsa tā ir trauksme, ar coche, casa un poner — parasti signalizācija.",
+   "Ar dar un falsa tā ir trauksme, ar coche un casa — parasti signalizācija.",
    "Uzraksts Edificio con alarma brīdina, ka ēkai ir signalizācija."
   ],
   "important": [
@@ -4118,8 +4118,7 @@
       "dar",
       "falsa",
       "coche",
-      "casa",
-      "poner"
+      "casa"
      ],
      "purple": [
       "trauksme",
@@ -4392,7 +4391,7 @@
  {
   "id": "b1:52",
   "level": "B1",
-  "es": "la pendiente",
+  "es": "el/la pendiente",
   "type": "POLY",
   "translation": "Nogāze • Auskars • Neizdarīts",
   "forms": [
@@ -5550,14 +5549,14 @@
   "level": "B1",
   "es": "la llamada",
   "type": "POLY",
-  "translation": "Zvans • Aicinājums • Norāde tekstā",
+  "translation": "Zvans • Aicinājums",
   "forms": [
    "llamada",
    "llamadas"
   ],
   "explanation": [
    "Galvenā doma: llamada parasti ir telefona zvans, bet tā var būt arī aicinājums kaut ko darīt.",
-   "Grāmatā una llamada ir norāde — zīme vai cipars, kas aizved pie piezīmes.",
+   "Zvanu var veikt vai saņemt: hacer una llamada, recibir una llamada.",
    "Vārds nāk no llamar — zvanīt, saukt."
   ],
   "examples": [
@@ -5570,8 +5569,8 @@
     "lv": "Mērs izteica aicinājumu saglabāt mieru."
    },
    {
-    "es": "El número pequeño es una llamada a la nota final.",
-    "lv": "Mazais cipars ir norāde uz beigu piezīmi."
+    "es": "Ayer recibí cinco llamadas de trabajo.",
+    "lv": "Vakar es saņēmu piecus darba zvanus."
    },
    {
     "es": "Espero una llamada importante.",
@@ -5600,7 +5599,7 @@
    }
   ],
   "tip": [
-   "Ar teléfono vai perdida tas ir zvans, ar a la calma vai a la paz — aicinājums, ar nota grāmatā — norāde.",
+   "Ar teléfono vai perdida tas ir zvans, ar a la calma vai a la paz — aicinājums.",
    "Piezvanīt ir hacer una llamada vai vienkārši llamar."
   ],
   "important": [
@@ -5621,10 +5620,11 @@
     },
     {
      "blue": [
-      "una llamada"
+      "hacer una llamada",
+      "recibir una llamada"
      ],
      "purple": [
-      "norāde"
+      "Zvanu"
      ]
     },
     {
@@ -5661,12 +5661,12 @@
     {
      "es": {
       "blue": [
-       "llamada"
+       "llamadas"
       ]
      },
      "lv": {
       "purple": [
-       "norāde"
+       "zvanus"
       ]
      }
     },
@@ -5740,13 +5740,11 @@
       "teléfono",
       "perdida",
       "a la calma",
-      "a la paz",
-      "nota"
+      "a la paz"
      ],
      "purple": [
       "zvans",
-      "aicinājums",
-      "norāde"
+      "aicinājums"
      ]
     },
     {

@@ -2563,7 +2563,7 @@
    },
    {
     "es": "¡Qué niña más salada!",
-    "lv": "Cik asprātīga meitene!"
+    "lv": "Cik jauka un asprātīga meitene!"
    },
    {
     "es": "Prefiero un desayuno salado.",
@@ -2665,6 +2665,7 @@
      },
      "lv": {
       "purple": [
+       "jauka",
        "asprātīga"
       ]
      }
@@ -5952,8 +5953,8 @@
     "lv": "Dejotāja kustas ar grāciju."
    },
    {
-    "es": "Tus chistes no tienen gracia.",
-    "lv": "Taviem jokiem nav asprātības."
+    "es": "Cuenta los chistes con mucha gracia.",
+    "lv": "Viņš stāsta jokus ar lielu asprātību."
    },
    {
     "es": "El rey le concedió la gracia.",
@@ -6043,7 +6044,7 @@
      },
      "lv": {
       "purple": [
-       "asprātības"
+       "asprātību"
       ]
      }
     },
@@ -7149,7 +7150,7 @@
    }
   ],
   "tip": [
-   "Ja blakus ir puerta, pared vai aspecto, tas ir ārējs, ja política, comercio vai asuntos — runa ir par ārzemēm, ja priekšā ir el — āriene.",
+   "Ja blakus ir puerta, pared vai aspecto, tas ir ārējs, ja política, comercio vai asuntos — runa ir par ārzemēm. Ar el priekšā tā ir āriene (el exterior de la casa) vai ārzemes (noticias del exterior).",
    "Sludinājumā piso exterior ir dzīvoklis ar logiem uz ielu."
   ],
   "important": [
@@ -7294,12 +7295,15 @@
       "política",
       "comercio",
       "asuntos",
-      "el"
+      "el",
+      "el exterior de la casa",
+      "noticias del exterior"
      ],
      "purple": [
       "ārējs",
       "ārzemēm",
-      "āriene"
+      "āriene",
+      "ārzemes"
      ]
     },
     {
@@ -9845,7 +9849,8 @@
    "amanecer",
    "amanece",
    "amanecí",
-   "amaneciendo"
+   "amaneciendo",
+   "amanecido"
   ],
   "explanation": [
    "Galvenā doma: amanecer nozīmē aust — kļūst gaišs. Ar artikulu el amanecer ir rītausma.",
@@ -9862,7 +9867,7 @@
     "lv": "Mēs vērojām rītausmu no kalna."
    },
    {
-    "es": "Hoy amanecí con dolor de cabeza.",
+    "es": "Hoy he amanecido con dolor de cabeza.",
     "lv": "Šodien es pamodos ar galvassāpēm."
    },
    {
@@ -9956,7 +9961,7 @@
     {
      "es": {
       "blue": [
-       "amanecí"
+       "amanecido"
       ]
      },
      "lv": {
@@ -10312,7 +10317,7 @@
   "examples": [
    {
     "es": "Pedimos un préstamo para comprar el coche.",
-    "lv": "Mēs paņēmām aizdevumu, lai nopirktu mašīnu."
+    "lv": "Mēs lūdzām aizdevumu, lai nopirktu mašīnu."
    },
    {
     "es": "La palabra fútbol es un préstamo del inglés.",
@@ -10354,7 +10359,7 @@
   ],
   "important": [
    "Aizdot ir prestar, aizņemties — pedir prestado: ¿Me prestas un boli? — Vai aizdosi man pildspalvu?",
-   "Bez uzsvara zīmes presto nozīmē „es aizdodu”, bet lietvārds ir el préstamo."
+   "Uzsvara zīme maina nozīmi: préstamos ir aizdevumi, bet prestamos nozīmē „mēs aizdodam”."
   ],
   "check": "",
   "sectionAccents": {
@@ -10515,8 +10520,11 @@
     },
     {
      "blue": [
-      "presto",
-      "el préstamo"
+      "préstamos",
+      "prestamos"
+     ],
+     "purple": [
+      "aizdevumi"
      ]
     }
    ]

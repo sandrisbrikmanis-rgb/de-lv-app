@@ -236,7 +236,7 @@
   "level": "B1",
   "es": "el escenario",
   "type": "POLY",
-  "translation": "Skatuve • Notikuma vieta",
+  "translation": "Skatuve • Notikuma vieta • Iespējamā situācija",
   "forms": [
    "escenario",
    "escenarios"
@@ -244,7 +244,7 @@
   "explanation": [
    "Galvenā doma: escenario ir skatuve teātrī vai koncertā un arī notikuma vieta dzīvē, filmā vai grāmatā.",
    "Uz skatuves ir en el escenario, bet uzkāpt uz skatuves — subir al escenario.",
-   "Aiz notikuma vietas bieži seko de: el escenario del crimen — nozieguma vieta."
+   "Runājot par nākotni, escenario ir iespējamā situācija: en el peor de los escenarios — sliktākajā gadījumā."
   ],
   "examples": [
    {
@@ -264,8 +264,8 @@
     "lv": "Šī pils bija lielas kaujas vieta."
    },
    {
-    "es": "El actor lleva treinta años en los escenarios.",
-    "lv": "Aktieris ir uz skatuves jau trīsdesmit gadus."
+    "es": "El gobierno estudia varios escenarios.",
+    "lv": "Valdība izvērtē vairākas iespējamās situācijas."
    }
   ],
   "comparison": [
@@ -287,7 +287,7 @@
   ],
   "tip": [
    "Ja blakus ir aktieris, dziedātājs vai koncerts, tā ir skatuve.",
-   "Ja runa ir par noziegumu, kauju vai filmas stāstu, tā ir notikuma vieta."
+   "Ja runa ir par noziegumu, kauju vai filmas stāstu, tā ir notikuma vieta, ja par nākotnes plāniem — iespējamā situācija."
   ],
   "important": [
    "Nejauc ar vārdu la escena: tā ir viena aina filmā vai lugā.",
@@ -316,12 +316,11 @@
     },
     {
      "blue": [
-      "de",
-      "el escenario del crimen"
+      "escenario",
+      "en el peor de los escenarios"
      ],
      "purple": [
-      "notikuma vietas",
-      "vieta"
+      "iespējamā situācija"
      ]
     }
    ],
@@ -382,7 +381,7 @@
      },
      "lv": {
       "purple": [
-       "skatuves"
+       "iespējamās situācijas"
       ]
      }
     }
@@ -433,7 +432,8 @@
     },
     {
      "purple": [
-      "notikuma vieta"
+      "notikuma vieta",
+      "iespējamā situācija"
      ]
     }
    ],
@@ -3676,7 +3676,7 @@
    "Matemātikā conjunto ir kopa: arī tur ir vairākas lietas kopā."
   ],
   "important": [
-   "Bez artikula conjunto var būt īpašības vārds „kopīgs”: un trabajo conjunto — kopīgs darbs.",
+   "Aiz lietvārda conjunto var būt īpašības vārds „kopīgs”: un trabajo conjunto — kopīgs darbs.",
    "Rokgrupu mūsdienās biežāk sauc el grupo, nevis el conjunto."
   ],
   "check": "„kopīgs” izņemts no virsraksta: tas ir īpašības vārds bez artikula; pieminēts sadaļā „Svarīgi”.",
@@ -5714,7 +5714,7 @@
    },
    {
     "es": "Ponte crema en los talones.",
-    "lv": "Ieziež papēžus ar krēmu."
+    "lv": "Iezied papēžus ar krēmu."
    }
   ],
   "comparison": [
@@ -6193,7 +6193,7 @@
    "Tāpat ir ar vārdu rosa: la rosa ir roze, el rosa ir rozā krāsa."
   ],
   "important": [
-   "Nesaki „un bolso lilo”: krāsai ir viena forma — lila.",
+   "Nesaki „un bolso lilo”: vīriešu dzimtē forma ir tā pati — lila.",
    "Tumši violetu krāsu sauc morado. Lila ir gaišāks tonis."
   ],
   "check": "",
@@ -7290,7 +7290,7 @@
    },
    {
     "es": "Don Luis vive en el segundo piso.",
-    "lv": "Luisa kungs dzīvo otrajā stāvā."
+    "lv": "Luisa kungs dzīvo trešajā stāvā."
    },
    {
     "es": "Cada persona tiene sus dones.",
@@ -10727,7 +10727,7 @@
   "comparison": [
    {
     "word": "consciente",
-    "meaning": "pie samaņas; apzinīgs",
+    "meaning": "pie samaņas; tāds, kas apzinās",
     "example": "El herido está consciente. – Ievainotais ir pie samaņas."
    },
    {
@@ -10852,7 +10852,7 @@
      "meaning": {
       "purple": [
        "pie samaņas",
-       "apzinīgs"
+       "tāds, kas apzinās"
       ]
      }
     },

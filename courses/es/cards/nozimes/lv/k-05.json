@@ -1638,7 +1638,7 @@
   "examples": [
    {
     "es": "Este hotel ofrece un buen servicio.",
-    "lv": "Šī viesnīca piedāvā labus pakalpojumus."
+    "lv": "Šajā viesnīcā ir laba apkalpošana."
    },
    {
     "es": "Mi abuelo hizo el servicio militar en Cádiz.",
@@ -1721,7 +1721,7 @@
      },
      "lv": {
       "purple": [
-       "pakalpojumus"
+       "apkalpošana"
       ]
      }
     },
@@ -2786,7 +2786,7 @@
    },
    {
     "es": "En el paseo marítimo hay muchas palmeras.",
-    "lv": "Jūrmalas promenādē ir daudz palmu."
+    "lv": "Promenādē gar jūru ir daudz palmu."
    },
    {
     "es": "El paseo por el bosque fue muy bonito.",
@@ -2877,7 +2877,7 @@
      },
      "lv": {
       "purple": [
-       "promenādē"
+       "Promenādē"
       ]
      }
     },
@@ -5541,7 +5541,7 @@
    },
    {
     "es": "Hay dos porterías en el campo.",
-    "lv": "Laukumā ir divi vārti."
+    "lv": "Laukumā ir divēji vārti."
    },
    {
     "es": "La portería del edificio cierra a las diez.",
@@ -9994,8 +9994,8 @@
     "lv": "Apsedzies, ir auksti!"
    },
    {
-    "es": "Los pelos han tapado la ducha.",
-    "lv": "Mati ir aizsprostojuši dušu."
+    "es": "Los pelos han tapado el desagüe.",
+    "lv": "Mati ir aizsprostojuši noteku."
    }
   ],
   "comparison": [

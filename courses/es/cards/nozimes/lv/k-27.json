@@ -2776,7 +2776,7 @@
    },
    {
     "es": "Unos falsos agentes desplumaron a los turistas.",
-    "lv": "Viltus aģenti atstāja tūristus bez naudas."
+    "lv": "Viltus policisti atstāja tūristus bez naudas."
    },
    {
     "es": "El ganso ya está desplumado.",
@@ -3882,7 +3882,7 @@
   "explanation": [
    "Galvenā doma: tirador ir atvilktnes vai skapja rokturis, aiz kura velk, un arī cilvēks, kas šauj, — šāvējs.",
    "Abas nozīmes nāk no tirar, kas var būt gan vilkt, gan šaut.",
-   "Šāvēja sieviete ir la tiradora, bet rokturis vienmēr ir el tirador."
+   "Sieviete šāvēja ir la tiradora, bet rokturis vienmēr ir el tirador."
   ],
   "examples": [
    {
@@ -3954,7 +3954,7 @@
       "el tirador"
      ],
      "purple": [
-      "Šāvēja",
+      "šāvēja",
       "rokturis"
      ]
     }
@@ -4102,8 +4102,7 @@
   "type": "POLY",
   "translation": "Grūtniecība • Mulsums",
   "forms": [
-   "embarazo",
-   "embarazos"
+   "embarazo"
   ],
   "explanation": [
    "Galvenā doma: embarazo gandrīz vienmēr ir grūtniecība. Grāmatās tas var būt arī mulsums, neveikla sajūta.",
@@ -5255,7 +5254,7 @@
    },
    {
     "es": "En ese restaurante te clavan.",
-    "lv": "Tajā restorānā tev noplēš trīs ādas."
+    "lv": "Tajā restorānā tev noplēš deviņas ādas."
    }
   ],
   "comparison": [
@@ -5683,8 +5682,7 @@
   "type": "POLY",
   "translation": "Klusums • Klusēšana • Pauze mūzikā",
   "forms": [
-   "silencio",
-   "silencios"
+   "silencio"
   ],
   "explanation": [
    "Galvenā doma: silencio ir klusums, kad nav trokšņa, un arī klusēšana, kad cilvēks nerunā.",
@@ -7069,8 +7067,8 @@
     "lv": "Šajā istabā ir nepietiekams apgaismojums."
    },
    {
-    "es": "Con dos insuficientes no puedes pasar de curso.",
-    "lv": "Ar divām nesekmīgām atzīmēm tu nevari tikt nākamajā klasē."
+    "es": "Con cinco insuficientes no puedes pasar de curso.",
+    "lv": "Ar piecām nesekmīgām atzīmēm tu nevari tikt nākamajā klasē."
    },
    {
     "es": "Las camas del hospital son insuficientes.",
@@ -7281,7 +7279,7 @@
    "desgracias"
   ],
   "explanation": [
-   "Galvenā doma: desgracia ir nelaime vai slikta veiksme, bet frāzē caer en desgracia — nežēlastība.",
+   "Galvenā doma: desgracia ir nelaime vai neveiksme, bet frāzē caer en desgracia — nežēlastība.",
    "Por desgracia nozīmē „diemžēl” un bieži stāv teikuma sākumā.",
    "Caer en desgracia nozīmē krist nežēlastībā, tas ir, zaudēt kāda varena cilvēka labvēlību."
   ],
@@ -8668,8 +8666,8 @@
     "lv": "Rajonam ir labi satiksmes savienojumi ar centru."
    },
    {
-    "es": "Se cortó la comunicación y no oí nada más.",
-    "lv": "Savienojums pārtrūka, un es vairs neko nedzirdēju."
+    "es": "Hemos perdido la comunicación con el barco.",
+    "lv": "Mums ir pārtrūkusi saziņa ar kuģi."
    },
    {
     "es": "El correo electrónico es nuestro medio de comunicación.",
@@ -8774,7 +8772,7 @@
      },
      "lv": {
       "purple": [
-       "Savienojums"
+       "saziņa"
       ]
      }
     },

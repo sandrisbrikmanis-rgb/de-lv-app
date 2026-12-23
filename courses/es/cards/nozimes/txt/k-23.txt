@@ -129,7 +129,7 @@ E Desde aquí se ven las *montañas*. = No šejienes var redzēt _kalnus_.
 C el monte = kalns = Subimos al monte por la mañana. – No rīta mēs uzkāpām kalnā.
 C la colina = pakalns = La casa está en una colina. – Māja atrodas pakalnā.
 C el montón = kaudze = Hay un montón de libros en el suelo. – Uz grīdas ir grāmatu kaudze.
-T Ja pēc *montaña* ir *de* un lietas daudzskaitlī, tā parasti ir _kaudze_.
+T Ja pēc *montaña* ir *de* un lietas nosaukums, tā parasti ir _kaudze_.
 T *La montaña rusa* nav kalns: tie ir amerikāņu kalniņi atrakciju parkā.
 I „Braukt uz _kalniem_” parasti ir vienskaitlī: *ir a la montaña*.
 I Vārds beidzas ar *ña*, ko izrunā līdzīgi kā „ņa”: *montaña*, nevis „montana”.
@@ -157,18 +157,18 @@ K pievienota nozīme „vientiesis” (PONS 2: hacer el primo); „pirmskaitlis�
 X Galvenā doma: *quinto* rāda vietu pēc kārtas — _piektais_ — vai arī vienu no piecām daļām — _piektdaļu_.
 X _Piektais_ saskaņojas ar lietvārdu: *el quinto piso*, *la quinta calle*.
 X _Piektdaļa_ ir *un quinto* vai *la quinta parte*.
-E Vivimos en el *quinto* piso. = Mēs dzīvojam _piektajā_ stāvā.
+E Hoy es el *quinto* día del viaje. = Šodien ir _piektā_ ceļojuma diena.
 E Es la *quinta* vez que te llamo. = Es tev zvanu jau _piekto_ reizi.
 E Un *quinto* de los alumnos está enfermo. = _Piektdaļa_ skolēnu ir slima.
 E Mi hijo está en *quinto* curso. = Mans dēls mācās _piektajā_ klasē.
-E He leído la *quinta* parte del libro. = Esmu izlasījis _piektdaļu_ grāmatas.
+E He leído la *quinta* parte del libro. = Esmu izlasījis grāmatas _piektdaļu_.
 C cinco = pieci = Tengo cinco gatos. – Man ir pieci kaķi.
 C cuarto = ceturtais; ceturtdaļa = Son las dos y cuarto. – Ir ceturksnis pāri diviem.
 C quince = piecpadsmit = El tren sale en quince minutos. – Vilciens atiet pēc piecpadsmit minūtēm.
 T Ja aiz *quinto* ir lietvārds, tas ir _piektais_, ja priekšā ir *un* un aiz tā *de* — _piektdaļa_.
 T Karaļu vārdos raksta romiešu ciparu, bet lasa kārtas skaitli: *Carlos V* lasa *Carlos Quinto*.
 I *Primero* un *tercero* vīriešu dzimtes lietvārda priekšā zaudē *o*, bet *quinto* ne: *el primer piso*, *el quinto piso*.
-I Datumā kārtas skaitli nelieto: piektais maijs ir *el cinco de mayo*, nevis „el quinto de mayo”.
+I Datumā kārtas skaitli parasti nelieto (izņēmums var būt pirmais datums, *el primero de mayo*): piektais maijs ir *el cinco de mayo*, nevis „el quinto de mayo”.
 K „iesaucamais” izņemts: obligātā dienesta Spānijā vairs nav, vārds šajā nozīmē ir vēsturisks.
 
 @ el pie | a1:217 | A1 | Pēda • Kāja | pie, pies
@@ -283,7 +283,7 @@ E En el campo hay muchas *vacas*. = Laukos ir daudz _govju_.
 E No como carne de *vaca*. = Es neēdu _liellopu gaļu_.
 E La hamburguesa es de *vaca*. = Hamburgers ir no _liellopu gaļas_.
 E Esta leche es de *vaca*. = Šis ir _govs_ piens.
-C la ternera = teļš; teļa gaļa = Quiero un filete de ternera. – Es gribu teļa gaļas fileju.
+C la ternera = teļš; teļa gaļa = Quiero un filete de ternera. – Es gribu teļa gaļas šķēli.
 C el cerdo = cūka; cūkgaļa = El cerdo está en el horno. – Cūkgaļa ir cepeškrāsnī.
 C el toro = bullis = El toro es muy grande. – Bullis ir ļoti liels.
 T Ja aiz *de* ir *vaca* un runa ir par ēdienu, tā ir _liellopu gaļa_, bet *leche de vaca* ir _govs_ piens.
@@ -386,7 +386,7 @@ E Mi *tío* es el hermano de mi madre. = Mans _tēvocis_ ir manas mātes brālis
 E El domingo comemos con el *tío* Luis. = Svētdien mēs ēdam pusdienas ar _tēvoci_ Luisu.
 E Ese *tío* está loco. = Tas _vecis_ ir traks.
 E ¿Qué pasa, *tío*? = Kas notiek, _vecīt_?
-E Mis *tíos* de Bilbao no tienen hijos. = Maniem _tēvočiem_ Bilbao nav bērnu.
+E Mis *tíos* de Bilbao no tienen hijos. = Manam _tēvocim_ un tantei no Bilbao nav bērnu.
 C la tía = tante; meitene, sieva (sarunvalodā) = Mi tía canta muy bien. – Mana tante ļoti labi dzied.
 C el primo = brālēns = Juego con mi primo. – Es spēlējos ar brālēnu.
 C el abuelo = vectēvs = El abuelo duerme la siesta. – Vectēvs guļ diendusu.
@@ -412,6 +412,7 @@ T Latviski tēls ir tas pats, tāpēc abas nozīmes ir viegli atcerēties.
 I „Jāt ar _zirgu_” ir *montar a caballo*, bez artikula.
 I Nejauc *el caballo* ar *el cabello*: *el cabello* ir mati.
 K IZMEST: abas nozīmes latviski ir gandrīz viens vārds (zirgs, zirdziņš), pārpratuma nav.
+
 @ limpiar | a1:487 | A1 | Tīrīt • Nozagt | limpiar, limpio, limpia, limpiamos, limpiado
 X Galvenā doma: *limpiar* ir _tīrīt_, bet sarunvalodā tas var nozīmēt arī _nozagt_ — iztīrīt kādam kabatas.
 X _Tīrīt_ var māju, kurpes, logus un zivis: *limpiar la casa*, *limpiar el pescado*.
@@ -475,7 +476,7 @@ E Hay una *escalera* detrás del garaje. = Aiz garāžas ir _trepes_.
 E La *escalera* del edificio está limpia. = Ēkas _kāpnes_ ir tīras.
 C el escalón = pakāpiens = Cuidado con el escalón. – Uzmanies, pakāpiens!
 C el ascensor = lifts = El ascensor está ocupado. – Lifts ir aizņemts.
-C el piso = stāvs; dzīvoklis = Vivo en el tercer piso. – Es dzīvoju trešajā stāvā.
+C el piso = stāvs; dzīvoklis = Vivo en el tercer piso. – Es dzīvoju ceturtajā stāvā.
 T Ja *escalera* nes, pieslien vai atnes no garāžas, tās ir _trepes_, ja pa to iet uz stāvu — _kāpnes_.
 T *La escalera mecánica* ir eskalators.
 I Latviski _kāpnes_ ir tikai daudzskaitlī, bet spāniski vienas _kāpnes_ ir *una escalera*.
@@ -561,7 +562,7 @@ E Tiene buena *disposición* para aprender. = Viņam ir liela _gatavība_ mācī
 E Estoy a tu *disposición* toda la tarde. = Esmu tavā _rīcībā_ visu pēcpusdienu.
 E El hotel pone bicicletas a *disposición* de los clientes. = Viesnīca nodod klientu _rīcībā_ velosipēdus.
 C el orden = kārtība; secība = Los libros están en orden alfabético. – Grāmatas ir alfabēta secībā.
-C la distribución = sadalījums = La distribución del piso es buena. – Dzīvokļa plānojums ir labs.
+C la distribución = sadalījums; plānojums = La distribución del piso es buena. – Dzīvokļa plānojums ir labs.
 C dispuesto = gatavs = Estoy dispuesto a ayudarte. – Esmu gatavs tev palīdzēt.
 T Ja ir mēbeles vai telpas, tas ir _izkārtojums_, ja ir cilvēks un darbs — _gatavība_, ja priekšā ir *a* — _rīcība_.
 T Darbības vārds *disponer de* nozīmē, ka kaut kas ir tavā _rīcībā_: *Disponemos de poco tiempo.*
@@ -620,6 +621,7 @@ T *Sacarse algo de la manga* nozīmē kaut ko izdomāt uz vietas, burtiski — i
 I Latviski krekls ir „ar īsām _piedurknēm_”, bet spāniski lieto vienskaitli: *una camisa de manga corta*.
 I Dārza šļūtene parasti ir *la manguera*, nevis *la manga*.
 K „šļūtene” nomainīta uz „konditorejas maisiņš” (PONS 5, ikdienā dzīvāka); šļūtene parasti ir la manguera.
+
 @ el aliento | a2:96 | A2 | Elpa • Uzmundrinājums | aliento
 X Galvenā doma: *aliento* ir _elpa_, bet pārnestā nozīmē tas ir _uzmundrinājums_, kas dod spēku.
 X Par _elpu_: *mal aliento* — slikta _elpa_, *sin aliento* — aizelsies, bez _elpas_.
@@ -696,7 +698,7 @@ E Te *acompaño* a la parada. = Es tevi _pavadīšu_ līdz pieturai.
 E ¿Me *acompañas* al médico? = Vai tu mani _pavadīsi_ pie ārsta?
 E Mi perro me *acompaña* a todas partes. = Mans suns mani _pavada_ visur.
 E Tiene que *acompañar* una copia del pasaporte. = Jums _jāpievieno_ pases kopija.
-E A la carta le *acompañan* dos fotos. = Vēstulei ir _pievienotas_ divas fotogrāfijas.
+E A la carta la *acompañan* dos fotos. = Vēstulei ir _pievienotas_ divas fotogrāfijas.
 C seguir = sekot; turpināt = El gato me sigue. – Kaķis man seko.
 C adjuntar = pievienot (failu, dokumentu) = Adjunto el archivo. – Pievienoju failu.
 C recoger = savākt; aizbraukt pakaļ = Recojo a los niños a las cinco. – Es aizbraucu pakaļ bērniem piecos.

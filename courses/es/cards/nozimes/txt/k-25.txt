@@ -161,7 +161,7 @@ E Yo lavo los platos y tú los *secas*. = Es mazgāju šķīvjus, un tu tos _sla
 E El sol me *seca* el pelo. = Saule man _žāvē_ matus.
 E En invierno *seco* la ropa en el baño. = Ziemā es _žāvēju_ veļu vannasistabā.
 E El niño se *seca* las lágrimas. = Bērns _slauka_ asaras.
-E Ayer *sequé* flores para hacer un cuadro. = Vakar es _žāvēju_ ziedus, lai izveidotu gleznu.
+E Ayer *sequé* flores para hacer un cuadro. = Vakar es _izžāvēju_ ziedus, lai izveidotu bildi.
 C limpiar = tīrīt = Limpio la cocina los viernes. – Piektdienās es tīru virtuvi.
 C mojar = samitrināt; saslapināt = No mojes el libro. – Nesaslapini grāmatu.
 C fregar = mazgāt (traukus vai grīdu) = Hoy te toca fregar. – Šodien tava kārta mazgāt traukus.
@@ -212,7 +212,7 @@ E Me falta un *tenedor*. = Man trūkst _dakšas_.
 E El *tenedor* va a la izquierda del plato. = _Dakšu_ liek pa kreisi no šķīvja.
 E Los *tenedores* de acciones votan hoy. = Akciju _turētāji_ šodien balso.
 E Come la tarta con *tenedor*. = Viņa ēd torti ar _dakšiņu_.
-E El *tenedor* de este documento puede entrar gratis. = Šī dokumenta _turētājs_ var ieiet bez maksas.
+E El *tenedor* de los bonos cobra intereses. = Obligāciju _turētājs_ saņem procentus.
 C el cuchillo = nazis = El cuchillo no corta bien. – Nazis labi negriež.
 C la cuchara = karote = La sopa se come con cuchara. – Zupu ēd ar karoti.
 C el dueño = īpašnieks = El dueño del bar es muy simpático. – Bāra īpašnieks ir ļoti jauks.
@@ -264,7 +264,7 @@ X _Atsauksmes_, ko dod iepriekšējais darba devējs, parasti ir daudzskaitlī: 
 E El texto hace *referencia* a la guerra. = Tekstā ir _norāde_ uz karu.
 E Tiene muy buenas *referencias* de su último trabajo. = Viņai ir ļoti labas _atsauksmes_ no iepriekšējās darbavietas.
 E En el libro hay muchas *referencias* a la Biblia. = Grāmatā ir daudz _norāžu_ uz Bībeli.
-E Piden dos *referencias* para alquilar el piso. = Lai izīrētu dzīvokli, prasa divas _atsauksmes_.
+E Piden dos *referencias* para alquilar el piso. = Lai noīrētu dzīvokli, prasa divas _atsauksmes_.
 E Escriba el número de *referencia* en el correo. = Ierakstiet e-pastā _atsauces_ numuru.
 C la recomendación = ieteikums = Gracias por tu recomendación. – Paldies par tavu ieteikumu.
 C la opinión = viedoklis; atsauksme = He leído las opiniones del hotel. – Esmu izlasījis atsauksmes par viesnīcu.
@@ -360,10 +360,10 @@ T _Policistu_ pieklājīgi uzrunā tieši tā: *Perdone, agente.*
 I Sieviešu dzimtē galotne nemainās: *la agente*, nevis „la agenta”.
 I Nekustamo īpašumu _aģents_ ir *el agente inmobiliario*.
 
-@ restar | b1:95 | B1 | Atņemt • Atlikt | restar, resta, restan, restó
-X Galvenā doma: *restar* matemātikā ir _atņemt_, bet par laiku vai naudu — _atlikt_, palikt pāri.
-X _Atņemt_ prasa papildinātāju: *restar dos de diez* — _atņemt_ divi no desmit.
-X Nozīmē „_atlikt_” priekšmets pats ir teikuma priekšmets: *Restan dos días.* — _Atlikušas_ divas dienas.
+@ restar | b1:95 | B1 | Atņemt • Palikt pāri | restar, resta, restan, restó
+X Galvenā doma: *restar* matemātikā ir _atņemt_, bet par laiku vai naudu — _palikt pāri_.
+X _Atņemt_ prasa papildinātāju: *restar dos de diez* — _atņemt_ divus no desmit.
+X Nozīmē „_palikt pāri_” teikuma priekšmets ir tas, kas palicis: *Restan dos días.* — _Atlikušas_ divas dienas.
 E Si a diez le *restas* tres, quedan siete. = Ja no desmit _atņem_ trīs, paliek septiņi.
 E Solo *restan* cinco minutos de partido. = Līdz spēles beigām _atlikušas_ tikai piecas minūtes.
 E Los niños aprenden a sumar y a *restar*. = Bērni mācās saskaitīt un _atņemt_.
@@ -372,7 +372,7 @@ E Es lo único que *resta* por hacer. = Tas ir vienīgais, kas vēl _atlicis_ iz
 C sumar = saskaitīt = Suma todos los precios. – Saskaiti visas cenas.
 C quedar = palikt pāri; atlikt = Quedan dos manzanas. – Ir palikuši divi āboli.
 C quitar = noņemt; atņemt = Quita los libros de la mesa. – Noņem grāmatas no galda.
-T Ar skaitļiem un punktiem tas ir _atņemt_, ar dienām un minūtēm — _atlikt_.
+T Ar skaitļiem un punktiem tas ir _atņemt_, ar dienām un minūtēm — _palikt pāri_.
 T Vārdi *el resto* (atlikums) un *la resta* (_atņemšana_) palīdz atcerēties abas nozīmes.
 I Ikdienā par to, kas palicis pāri, biežāk saka *quedar*: *Quedan dos días.*
 I Atņemt kādam mantu ir *quitar*, nevis *restar*: *Me ha quitado el móvil.*
@@ -540,7 +540,7 @@ X *Con resolución* nozīmē „ar _apņēmību_”; *de alta resolución* — �
 E La *resolución* del juez llega mañana. = Tiesneša _lēmums_ pienāks rīt.
 E Habló con *resolución* y sin miedo. = Viņa runāja ar _apņēmību_ un bez bailēm.
 E Esta foto tiene poca *resolución*. = Šai fotogrāfijai ir zema _izšķirtspēja_.
-E La ONU aprobó dos *resoluciones*. = ANO pieņēma divus _lēmumus_.
+E El consejo aprobó dos *resoluciones*. = Padome pieņēma divus _lēmumus_.
 E Quiero una pantalla de alta *resolución*. = Es gribu ekrānu ar augstu _izšķirtspēju_.
 C la decisión = lēmums = Es una decisión difícil. – Tas ir grūts lēmums.
 C la solución = risinājums = No hay solución fácil. – Viegla risinājuma nav.
@@ -676,7 +676,7 @@ I Ar _lēmumu_ lieto *tomar*, nevis *hacer*: *tomar una determinación*.
 @ refrescar | b1:782 | B1 | Atsvaidzināt • Kļūt vēsākam | refrescar, refresca, refrescarme, refrescó
 X Galvenā doma: *refrescar* nozīmē _atsvaidzināt_ kādu vai zināšanas, bet par laikapstākļiem — _kļūt vēsākam_.
 X _Atsvaidzināt_ var arī atmiņu: *refrescar la memoria*. Par sevi saka *refrescarse*.
-X Par laikapstākļiem lieto tikai trešās personas formu bez teikuma priekšmeta: *Por la noche refresca.*
+X Par laikapstākļiem lieto trešās personas formu, parasti bez teikuma priekšmeta: *Por la noche refresca.*
 E Una limonada fría *refresca* mucho. = Auksta limonāde ļoti _atsvaidzina_.
 E Coge una chaqueta, que por la noche *refresca*. = Paņem jaku, jo naktī _kļūst vēsāks_.
 E Quiero *refrescar* mi francés antes del viaje. = Pirms ceļojuma es gribu _atsvaidzināt_ savas franču valodas zināšanas.

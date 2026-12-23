@@ -480,7 +480,7 @@
   ],
   "explanation": [
    "Galvenā doma: comida ir ēdiens vispār, viena maltīte un Spānijā arī pusdienas.",
-   "Ar vārdiem rica, mexicana, comprar tas ir ēdiens. Ar skaitli (tres comidas al día) tā ir maltīte. Ar pulksteņa laiku vai después de — bieži pusdienas.",
+   "Ar vārdiem rica, mexicana, comprar tas ir ēdiens. Ar skaitli vai cada (tres comidas al día, cada comida) tā ir maltīte. Ar pulksteņa laiku vai después de la comida — bieži pusdienas.",
    "Spānijā pusdienas ēd vēlu, parasti ap diviem vai trijiem."
   ],
   "examples": [
@@ -548,8 +548,10 @@
       "rica",
       "mexicana",
       "comprar",
+      "cada",
       "tres comidas al día",
-      "después de"
+      "cada comida",
+      "después de la comida"
      ],
      "purple": [
       "ēdiens",
@@ -2809,7 +2811,7 @@
   "explanation": [
    "Galvenā doma: si bez akcenta zīmes ir ja (nosacījums), bet pēc no sé un preguntar — vai.",
    "Ja rāda, ar kādu nosacījumu kaut kas notiks: Si llueve, no salgo. Vai ievada netiešu jautājumu: No sé si viene.",
-   "Vārds nekad nemainās, un aiz tā seko darbības vārds."
+   "Vārds nekad nemainās, un tas ievada teikuma daļu ar savu darbības vārdu."
   ],
   "examples": [
    {
@@ -5138,7 +5140,7 @@
   ],
   "explanation": [
    "Galvenā doma: se rāda, ka darbība vērsta uz sevi: se lava — viņš mazgājas. Latviski tā bieži ir galotne „-ties”.",
-   "Pirms lo, la, los, las tas aizstāj le un nozīmē viņam vai viņai: Se lo doy. — Es to dodu viņam.",
+   "Pirms lo, la, los, las tas aizstāj le un les un nozīmē viņam, viņai vai viņiem: Se lo doy. — Es to dodu viņam.",
    "Ja nav svarīgi, kurš dara, se izsaka vispārīgu darbību: Se habla español. — Šeit runā spāniski."
   ],
   "examples": [
@@ -5207,6 +5209,7 @@
       "los",
       "las",
       "le",
+      "les",
       "Se lo doy."
      ],
      "purple": [
@@ -6557,7 +6560,7 @@
    },
    {
     "es": "Nuestro equipo perdió dos a cero.",
-    "lv": "Mūsu komanda zaudēja ar divi pret nulli."
+    "lv": "Mūsu komanda zaudēja ar rezultātu divi pret nulli."
    },
    {
     "es": "Date prisa o pierdes el autobús.",
@@ -9871,7 +9874,7 @@
   ],
   "important": [
    "„Kāpēc?” ikdienā ir ¿por qué?; ¿por qué motivo? skan oficiālāk.",
-   "Motīvs uz auduma nav la razón: šim vārdam ir tikai iemesla un taisnības nozīme."
+   "Motīvs uz auduma nav la razón: šis vārds nozīmē iemesls, taisnība vai saprāts."
   ],
   "check": "",
   "sectionAccents": {
@@ -10039,7 +10042,7 @@
      ],
      "purple": [
       "Motīvs",
-      "iemesla"
+      "iemesls"
      ]
     }
    ]
@@ -10763,7 +10766,7 @@
  {
   "id": "a2:61",
   "level": "A2",
-  "es": "la orden",
+  "es": "el/la orden",
   "type": "POLY",
   "translation": "Pavēle • Kārtība • Ordenis",
   "forms": [

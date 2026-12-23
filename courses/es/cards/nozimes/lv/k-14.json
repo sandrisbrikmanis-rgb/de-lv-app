@@ -703,7 +703,7 @@
   "examples": [
    {
     "es": "Las modelos caminan por la pasarela.",
-    "lv": "Modeles iet pa mēli."
+    "lv": "Modeles iet pa modes skates mēli."
    },
    {
     "es": "Subimos al barco por la pasarela.",
@@ -3239,7 +3239,7 @@
   ],
   "explanation": [
    "Galvenā doma: arrendar var nozīmēt gan iznomāt (dot citam par maksu), gan nomāt (ņemt no cita par maksu).",
-   "Virzienu rāda prievārds: arrendar a — iznomāt kādam, arrendar de — nomāt no kāda. Bieži to saka par zemi, telpām un uzņēmumiem.",
+   "Virzienu parasti rāda situācija; arrendar a un vecino visbiežāk ir iznomāt kaimiņam. Bieži to saka par zemi, telpām un uzņēmumiem.",
    "Tagadnē e mainās uz ie: arriendo, arriendas, arrienda, bet arrendamos."
   ],
   "examples": [
@@ -3303,12 +3303,10 @@
     },
     {
      "blue": [
-      "arrendar a",
-      "arrendar de"
+      "arrendar a un vecino"
      ],
      "purple": [
-      "iznomāt",
-      "nomāt"
+      "iznomāt"
      ]
     },
     {
@@ -7289,7 +7287,7 @@
   ],
   "important": [
    "„Man ir dusmas” nav „soy rabia”: saki me da rabia vai estoy enfadado.",
-   "Trakumsērgas slims suns ir un perro rabioso."
+   "Ar trakumsērgu slims suns ir un perro rabioso."
   ],
   "check": "",
   "sectionAccents": {
@@ -9274,12 +9272,12 @@
   "level": "B2",
   "es": "el procedimiento",
   "type": "POLY",
-  "translation": "Metode • Tiesas process",
+  "translation": "Procedūra • Metode • Tiesas process",
   "forms": [
    "procedimiento"
   ],
   "explanation": [
-   "Galvenā doma: procedimiento ir metode vai kārtība, soļi, pa kuriem kaut ko dara.",
+   "Galvenā doma: procedimiento ir procedūra vai metode, soļi, pa kuriem kaut ko dara.",
    "Juristu valodā tas ir tiesas process: iniciar un procedimiento — sākt tiesas procesu.",
    "Vārds nāk no proceder (rīkoties)."
   ],
@@ -9298,7 +9296,7 @@
    },
    {
     "es": "¿Cuál es el procedimiento para pedir una beca?",
-    "lv": "Kāda ir kārtība, lai pieteiktos stipendijai?"
+    "lv": "Kāda ir procedūra, lai pieteiktos stipendijai?"
    },
    {
     "es": "El juez paró el procedimiento.",
@@ -9323,7 +9321,7 @@
    }
   ],
   "tip": [
-   "Ar juez, contra vai abogado tas ir tiesas process, citur — metode vai kārtība.",
+   "Ar juez, contra vai abogado tas ir tiesas process, citur — procedūra vai metode.",
    "Jautā „kādi ir soļi?”: gan metodei, gan tiesas procesam ir noteikta secība."
   ],
   "important": [
@@ -9338,6 +9336,7 @@
       "procedimiento"
      ],
      "purple": [
+      "procedūra",
       "metode"
      ]
     },
@@ -9401,7 +9400,7 @@
      },
      "lv": {
       "purple": [
-       "kārtība"
+       "procedūra"
       ]
      }
     },
@@ -9467,6 +9466,7 @@
      ],
      "purple": [
       "tiesas process",
+      "procedūra",
       "metode"
      ]
     },
@@ -9736,7 +9736,7 @@
   ],
   "explanation": [
    "Galvenā doma: multiplicar matemātikā ir reizināt, un vispār tas ir pavairot, padarīt daudz lielāku.",
-   "Reizinot liek por: multiplicar dos por tres — reizināt divi ar trīs.",
+   "Reizinot liek por: multiplicar dos por tres — reizināt divus ar trim.",
    "Forma multiplicarse nozīmē vairoties: los conejos se multiplican."
   ],
   "examples": [
@@ -9765,7 +9765,7 @@
    {
     "word": "dividir",
     "meaning": "dalīt",
-    "example": "Divide veinte entre cuatro. – Izdali divdesmit ar četri."
+    "example": "Divide veinte entre cuatro. – Izdali divdesmit ar četriem."
    },
    {
     "word": "sumar",

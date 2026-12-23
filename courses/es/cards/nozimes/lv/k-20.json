@@ -2354,7 +2354,7 @@
   ],
   "important": [
    "Regular sarunā nav uzslava: tas nozīmē, ka kaut kas nav īpaši labs.",
-   "„Regulāri” kā apstākļa vārds ir con regularidad: Hago deporte con regularidad."
+   "„Regulāri” kā apstākļa vārds ir regularmente vai con regularidad: Hago deporte con regularidad."
   ],
   "check": "",
   "sectionAccents": {
@@ -2515,6 +2515,7 @@
     },
     {
      "blue": [
+      "regularmente",
       "con regularidad",
       "Hago deporte con regularidad."
      ],
@@ -3942,7 +3943,7 @@
   "examples": [
    {
     "es": "Subimos al tercer piso a pie.",
-    "lv": "Mēs kāpjam uz trešo stāvu ar kājām."
+    "lv": "Mēs kāpjam uz ceturto stāvu ar kājām."
    },
    {
     "es": "Sube al coche, nos vamos.",
@@ -3983,7 +3984,7 @@
    "Pretstats visām nozīmēm ir bajar."
   ],
   "important": [
-   "Iekāpt vilcienā ir subir al tren, nevis „subir en tren”.",
+   "Iekāpt vilcienā parasti ir subir al tren; „subir en tren” bez artikula nozīmē braukt augšup ar vilcienu.",
    "Celties no gultas ir levantarse, nevis subir."
   ],
   "check": "",
@@ -4391,7 +4392,7 @@
  {
   "id": "a2:1388",
   "level": "A2",
-  "es": "la frente",
+  "es": "el/la frente",
   "type": "POLY",
   "translation": "Piere • Fronte • Priekšpuse",
   "forms": [
@@ -4855,7 +4856,7 @@
  {
   "id": "a2:1429",
   "level": "A2",
-  "es": "la parte",
+  "es": "el/la parte",
   "type": "POLY",
   "translation": "Daļa • Puse • Ziņojums",
   "forms": [
@@ -10231,8 +10232,8 @@
     "lv": "Pievieno mazliet vaniļas ekstrakta."
    },
    {
-    "es": "Solo he leído un extracto del informe.",
-    "lv": "Esmu lasījis tikai ziņojuma kopsavilkumu."
+    "es": "La alumna escribió un extracto de la novela en una página.",
+    "lv": "Skolniece uzrakstīja romāna kopsavilkumu vienā lappusē."
    },
    {
     "es": "El banco manda los extractos por correo.",

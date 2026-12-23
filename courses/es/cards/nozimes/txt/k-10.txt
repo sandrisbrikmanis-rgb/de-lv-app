@@ -304,7 +304,7 @@ C la sombra = ēna = Nos sentamos a la sombra. – Mēs apsēdāmies ēnā.
 C oscuro = tumšs = El pasillo está muy oscuro. – Gaitenis ir ļoti tumšs.
 C alegre = priecīgs; dzīvespriecīgs = Es una canción alegre. – Tā ir priecīga dziesma.
 T Vārdā ir *sombra* (ēna): vieta ar ēnu ir _ēnaina_, un seja, pār kuru it kā krīt ēna, ir _drūma_.
-T Ja var uzaudzēt puķi, tā ir _ēnaina_ vieta, ja runā par nākotni vai seju — _drūma_.
+T Ja runa ir par vietu, kur maz saules, tas ir _ēnains_, ja par nākotni vai seju — _drūms_.
 I Patīkama ēna vasarā ir *la sombra*; *sombrío* bieži skan negatīvi.
 I Nejauc *sombrío* ar *el sombrero*: *el sombrero* ir cepure ar malām.
 
@@ -319,7 +319,7 @@ E El coche no tiene daños *aparentes*. = Mašīnai nav _redzamu_ bojājumu.
 E Detrás de su *aparente* seguridad hay miedo. = Aiz viņa _šķietamās_ pārliecības slēpjas bailes.
 C evidente = acīmredzams = Es evidente que está cansada. – Ir acīmredzams, ka viņa ir nogurusi.
 C parecer = šķist; izskatīties = Parece un buen hotel. – Šķiet, ka tā ir laba viesnīca.
-C real = īsts; karalisks = Es una historia real. – Tas ir īsts stāsts.
+C real = īsts; patiess; karalisks = Es una historia real. – Tas ir patiess stāsts.
 T Ja var piebilst „bet patiesībā nē”, tas ir _šķietams_. Aiz *sin* tas parasti ir _redzams_.
 T Vārds ir radniecīgs *aparecer* (parādīties) un *parecer* (šķist): tas, kas parādās, un tas, kas tikai šķiet.
 I „Acīmredzams” parasti ir *evidente* vai *claro*, nevis *aparente*.
@@ -453,7 +453,7 @@ X Ar lielo burtu *las Sagradas Escrituras* ir _Svētie Raksti_, tas ir, Bībele.
 E La *escritura* china es muy difícil. = Ķīniešu _rakstība_ ir ļoti grūta.
 E Firmamos la *escritura* de la casa ante el notario. = Mēs pie notāra parakstījām mājas pirkuma _notariālo aktu_.
 E El sacerdote lee las Sagradas *Escrituras*. = Priesteris lasa _Svētos Rakstus_.
-E En clase practicamos la lectura y la *escritura*. = Stundā mēs trenējam lasīšanu un _rakstību_.
+E En clase practicamos la lectura y la *escritura*. = Stundā mēs trenējam lasīšanu un _rakstīšanu_.
 E Guarda la *escritura* del piso en un lugar seguro. = Glabā dzīvokļa _notariālo aktu_ drošā vietā!
 C la letra = burts; rokraksts = Tu letra es muy bonita. – Tev ir ļoti skaists rokraksts.
 C el contrato = līgums = Lee el contrato antes de firmar. – Izlasi līgumu, pirms paraksties!
@@ -523,8 +523,8 @@ X Zīmējumā *la sección* rāda priekšmetu it kā pārgrieztu pušu: *una sec
 E ¿Dónde está la *sección* de juguetes? = Kur ir rotaļlietu _nodaļa_?
 E El dibujo muestra una *sección* del barco. = Zīmējumā ir redzams kuģa _griezums_.
 E Primero leo la *sección* de deportes. = Vispirms es lasu sporta _nodaļu_.
-E En esta *sección* del tronco se ven los anillos. = Šajā stumbra _griezumā_ ir redzami gadskārtu gredzeni.
-E La *sección* de señoras está en la segunda planta. = Sieviešu apģērbu _nodaļa_ ir otrajā stāvā.
+E En esta *sección* del tronco se ven los anillos. = Šajā stumbra _griezumā_ ir redzamas gadskārtas.
+E La *sección* de señoras está en la segunda planta. = Sieviešu apģērbu _nodaļa_ ir trešajā stāvā.
 C el capítulo = nodaļa (grāmatā) = El primer capítulo es corto. – Pirmā nodaļa ir īsa.
 C el departamento = daļa; nodaļa (uzņēmumā) = Trabajo en el departamento de ventas. – Es strādāju pārdošanas daļā.
 C el corte = griezums; pārtraukums = El corte de la mano es profundo. – Griezums rokā ir dziļš.
@@ -564,7 +564,7 @@ C garantizar = garantēt = Garantizan la calidad del producto. – Viņi garant�
 C el seguro = apdrošināšana = ¿Tienes seguro de viaje? – Vai tev ir ceļojuma apdrošināšana?
 T Skaties, kas seko: *que* — _apgalvot_, manta — _apdrošināt_, mērķis vai rezultāts — _nodrošināt_.
 T Visās nozīmēs paslēpts vārds *seguro*, kas nozīmē gan „drošs”, gan „apdrošināšana”.
-I „Pārliecinies, ka durvis ir ciet” ir *Asegúrate de que la puerta está cerrada*: vajag gan *te*, gan *de*.
+I „Pārliecinies, ka durvis ir ciet” ir *Asegúrate de que la puerta esté cerrada*: vajag gan *te*, gan *de*.
 I *Asegurar* ar *que* ir _apgalvot_, nevis pierādīt: cilvēks var arī kļūdīties.
 
 @ vencer | b1:2618 | B1 | Uzvarēt • Beigties | vencer, venció, vence, vencido
@@ -582,7 +582,7 @@ C caducar = beigties (derīgumam) = El yogur caduca mañana. – Jogurtam rīt b
 T Ja teikuma priekšmets ir cilvēks vai komanda, tas ir _uzvarēt_, ja termiņš, rēķins vai līgums — _beigties_.
 T Teiciens *A la tercera va la vencida* nozīmē, ka trešajā reizē izdosies.
 I Uzvarēt spēlē vai loterijā ir *ganar*: *ganar el partido*, nevis „vencer el partido”.
-I Pārtikai termiņš _beidzas_ ar vārdu *caducar*; *vencer* parasti ir par maksājumiem un līgumiem.
+I Par pārtikas derīguma termiņu saka *caducar*; *vencer* parasti ir par maksājumiem un līgumiem.
 K „Beigties (termiņš)” virsrakstā saīsināju uz „Beigties”; kartītē paskaidrots, ka tas ir par termiņu un līgumu.
 
 @ la sesión | b1:2632 | B1 | Sēde • Seanss | sesión, sesiones
@@ -598,7 +598,7 @@ C la reunión = sapulce = La reunión fue muy larga. – Sapulce bija ļoti gara
 C la sección = nodaļa = La sección de libros está arriba. – Grāmatu nodaļa ir augšā.
 C la función = izrāde = La función de teatro dura dos horas. – Teātra izrāde ilgst divas stundas.
 T Parlaments vai tiesa — _sēde_, kino, masāža vai psihologs — _seanss_.
-T Datorā *iniciar sesión* nozīmē pieteikties, *cerrar sesión* — atteikties no konta.
+T Datorā *iniciar sesión* nozīmē pieteikties, *cerrar sesión* — izrakstīties no konta.
 I Nejauc *la sesión* ar *la sección*: *la sección* ir nodaļa.
 I Parasta darba sapulce ir *la reunión*, nevis *la sesión*.
 
@@ -641,7 +641,7 @@ X Galvenā doma: *consulta* ir _konsultācija_, kad kādam prasa padomu, un arī
 X Ja *la consulta* ir vieta, saka *ir a la consulta* vai *en la consulta*. Ja tā ir saruna, saka *hacer una consulta*.
 X Pieņemšanas laiks pie ārsta ir *el horario de consulta*.
 E Quiero hacer una *consulta* al abogado. = Es vēlos lūgt advokāta _konsultāciju_.
-E La *consulta* está en el primer piso. = _Ārsta prakse_ ir pirmajā stāvā.
+E La *consulta* está en el primer piso. = _Ārsta prakse_ ir otrajā stāvā.
 E La primera *consulta* es gratis. = Pirmā _konsultācija_ ir bez maksas.
 E Hay mucha gente en la *consulta* del dentista. = Zobārsta _praksē_ ir daudz cilvēku.
 E La doctora abrió su propia *consulta*. = Ārste atvēra pati savu _praksi_.
@@ -683,7 +683,7 @@ C la rama = zars = El pájaro está en la rama. – Putns ir uz zara.
 C la raíz = sakne = Las raíces son muy profundas. – Saknes ir ļoti dziļas.
 C el pecho = krūtis = Me duele el pecho. – Man sāp krūtis.
 T Koks un mežs — _stumbrs_, sports un anatomija — _rumpis_.
-T Izteiciens *dormir como un tronco* nozīmē gulēt ļoti cieši, burtiski — „kā _stumbram_”.
+T Izteiciens *dormir como un tronco* nozīmē gulēt ļoti cieši, burtiski — „kā stumbrs”.
 I Ikdienā par ķermeni saka *el cuerpo*; *el tronco* lieto sportā un medicīnā.
 I Zieda kāts parasti ir *el tallo*, nevis *el tronco*.
 
@@ -753,7 +753,7 @@ C picar = kost; durt (kukaiņiem); niezēt = Me ha picado un mosquito. – Man i
 C la inyección = injekcija; pote = No me gustan las inyecciones. – Man nepatīk injekcijas.
 T Adata vai ērkšķis — _durt_, mašīna vai velosipēds — _pārdurt riepu_, medmāsa — _injicēt_.
 T Izteiciens *ni pincha ni corta* ir par cilvēku, kuram nav nekādas teikšanas.
-I Ods vai bite kož ar vārdu *picar*, nevis *pinchar*.
+I Par oda kodumu vai bites dzēlienu saka *picar*, nevis *pinchar*.
 I Sarunā *pinchar* var nozīmēt arī uzklikšķināt ar peli: *Pincha en el enlace.*
 
 @ rígido | b1:2733 | B1 | Stīvs • Stingrs | rígido, rígida, rígidos, rígidas
@@ -803,7 +803,7 @@ C la picadura = kodums; dzēliens = La picadura de avispa duele mucho. – Lapse
 C la avería = bojājums = El coche tiene una avería. – Mašīnai ir bojājums.
 C la rueda = ritenis; riepa = Cambiamos la rueda en diez minutos. – Mēs nomainījām riteni desmit minūtēs.
 T Mašīna vai velosipēds — _pārdurta riepa_, adata vai sāpes — _dūriens_.
-T Galotne *-azo* bieži nozīmē sitienu vai triecienu: *un portazo* ir durvju aizciršana.
+T Izskaņa *-azo* bieži nozīmē sitienu vai triecienu: *un portazo* ir durvju aizciršana.
 I Oda kodums ir *la picadura*, nevis *el pinchazo*.
 I Cits motora vai mašīnas bojājums ir *la avería*; *el pinchazo* ir tikai par riepu.
 

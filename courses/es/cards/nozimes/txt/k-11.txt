@@ -126,7 +126,7 @@ E El *acto* empieza a las once en el ayuntamiento. = _Ceremonija_ sākas vienpad
 E La obra tiene tres *actos*. = Lugai ir trīs _cēlieni_.
 E Cada uno es responsable de sus *actos*. = Katrs ir atbildīgs par savu _rīcību_.
 E En el segundo *acto* aparece el rey. = Otrajā _cēlienā_ parādās karalis.
-C la acción = darbība = Es una película de acción. – Tā ir asa sižeta filma.
+C la acción = darbība; rīcība = Necesitamos acción, no palabras. – Mums vajag darbību, nevis vārdus.
 C la escena = aina; skatuve = La última escena es muy triste. – Pēdējā aina ir ļoti skumja.
 C la ceremonia = ceremonija = La ceremonia de la boda fue corta. – Kāzu ceremonija bija īsa.
 T Ja blakus ir skaitļa vārds un runa ir par teātri, tas ir _cēliens_, ja ir vieta un pulksteņa laiks — _ceremonija_.
@@ -180,7 +180,7 @@ E Hay una cueva *submarina* cerca de la isla. = Netālu no salas ir _zemūdens_ 
 E En este *submarino* trabajan cien personas. = Šajā _zemūdenē_ strādā simts cilvēku.
 C el buzo = nirējs = El buzo encontró una moneda. – Nirējs atrada monētu.
 C bucear = nirt = Me gusta bucear en verano. – Man patīk vasarā nirt.
-C marino = jūras = Las aves marinas comen pescado. – Jūras putni ēd zivis.
+C marino = jūras = Las aves marinas comen peces. – Jūras putni ēd zivis.
 T Ja priekšā ir artikuls, bet cita lietvārda nav, tā ir _zemūdene_. Ja *submarino* stāv aiz cita lietvārda, tas nozīmē „_zemūdens_”.
 T Atceries ķēdīti: *mar* (jūra), *marino* (jūras), *submarino* (_zemūdens_).
 I Spāniski _zemūdene_ ir vīriešu dzimtē: *el submarino*, nevis „la submarina”.
@@ -341,19 +341,19 @@ I Īsu negaisu ar pērkonu sauc *la tormenta*. *El temporal* parasti ilgst vair�
 I „Pagaidu darbs” ir *un trabajo temporal*, nevis „un trabajo de tiempo”.
 K izlaista reta nozīme „laicīgs” (baznīcas valoda); „īslaicīgs” ir temporal bez artikula
 
-@ la causa | b1:3033 | B1 | Iemesls • Mērķis • Tiesas lieta | causa
-X Galvenā doma: *causa* ir _iemesls_, kāpēc kaut kas notiek. Tā ir arī ideja vai _mērķis_, par ko cilvēki cīnās, un _tiesas lieta_.
+@ la causa | b1:3033 | B1 | Cēlonis, iemesls • Mērķis • Tiesas lieta | causa
+X Galvenā doma: *causa* ir _cēlonis_ vai _iemesls_, kāpēc kaut kas notiek. Tā ir arī ideja vai _mērķis_, par ko cilvēki cīnās, un _tiesas lieta_.
 X *A causa de* nozīmē „kaut kā dēļ”: *a causa de la lluvia* — lietus dēļ.
 X _Mērķi_ bieži raksturo *buena* vai *justa*: *una buena causa* — labs _mērķis_.
-E Nadie sabe la *causa* del incendio. = Neviens nezina ugunsgrēka _iemeslu_.
+E Nadie sabe la *causa* del incendio. = Neviens nezina ugunsgrēka _cēloni_.
 E Recogen dinero para una buena *causa*. = Viņi vāc naudu labam _mērķim_.
 E El juez cerró la *causa*. = Tiesnesis izbeidza _tiesas lietu_.
-E El tabaco es la *causa* de muchas enfermedades. = Smēķēšana ir daudzu slimību _iemesls_.
+E El tabaco es la *causa* de muchas enfermedades. = Smēķēšana ir daudzu slimību _cēlonis_.
 E Lucharon toda la vida por una *causa* justa. = Viņi visu mūžu cīnījās par taisnīgu _mērķi_.
 C el motivo = iemesls; motīvs = ¿Cuál es el motivo de tu visita? – Kāds ir tavas vizītes iemesls?
 C el efecto = sekas; iedarbība = La pastilla no hace efecto. – Tablete neiedarbojas.
 C la cosa = lieta; priekšmets = ¿Qué es esa cosa? – Kas tā par lietu?
-T Ja aiz *causa de* ir nelaime vai slimība, tas ir _iemesls_, ja blakus ir *luchar por* — _mērķis_, ja *juez* vai *tribunal* — _tiesas lieta_.
+T Ja aiz *causa de* ir nelaime vai slimība, tas ir _cēlonis_, ja blakus ir *luchar por* — _mērķis_, ja *juez* vai *tribunal* — _tiesas lieta_.
 T *Causa* ir arī darbības vārda *causar* forma: *El frío causa problemas.* — Aukstums rada problēmas.
 I Pēc *a causa* vienmēr ir *de*: *a causa del tráfico*.
 I Nejauc *causa* ar *cosa* (lieta) un *casa* (māja): atšķiras tikai daži burti.
@@ -401,7 +401,7 @@ E El ordenador *procesa* los datos. = Dators _apstrādā_ datus.
 E Van a *procesar* al director por fraude. = Direktoru _tiesās_ par krāpšanu.
 E Esta fábrica *procesa* pescado. = Šī rūpnīca _apstrādā_ zivis.
 E Lo *procesaron* por robar un coche. = Viņu _tiesāja_ par mašīnas zādzību.
-E Necesito tiempo para *procesar* la noticia. = Man vajag laiku, lai _apstrādātu_ un saprastu šo ziņu.
+E Necesito tiempo para *procesar* la noticia. = Man vajag laiku, lai _apstrādātu_ šo ziņu.
 C juzgar = tiesāt; spriest = No me juzgues tan rápido. – Nespried par mani tik ātri.
 C acusar = apsūdzēt = Lo acusan de mentir. – Viņu apsūdz melošanā.
 C el proceso = process; tiesas process = Aprender es un proceso largo. – Mācīšanās ir ilgs process.
@@ -505,7 +505,7 @@ E La *administración* pública cierra los festivos. = Valsts _pārvaldes_ iest�
 E Lea bien la dosis y la forma de *administración*. = Rūpīgi izlasiet devu un _ievadīšanas_ veidu.
 E Estudió *administración* de empresas. = Viņš studēja uzņēmumu _pārvaldību_.
 C el gobierno = valdība = El gobierno cambia cada cuatro años. – Valdība mainās ik pēc četriem gadiem.
-C la dirección = vadība; adrese = La dirección está en la segunda planta. – Vadība ir otrajā stāvā.
+C la dirección = vadība; adrese = La dirección está en la segunda planta. – Vadība ir trešajā stāvā.
 C el ayuntamiento = pašvaldība; rātsnams = Pide el papel en el ayuntamiento. – Palūdz šo dokumentu pašvaldībā.
 T Ja aiz *de* ir zāles, vakcīna vai deva, tā ir _ievadīšana_, ja uzņēmums, māja vai valsts — _pārvalde_.
 T Loterijas biļetes Spānijā pārdod *la administración de lotería*.
@@ -577,7 +577,7 @@ C disparar = šaut = El soldado no quiere disparar. – Karavīrs negrib šaut.
 C borrar = izdzēst = Borra esa palabra. – Izdzēs to vārdu!
 T Ja blakus ir numurs, adrese vai *en el cuaderno*, tas ir _pierakstīt_, ja *a* un mērķis — _tēmēt_, ja aktieris vai eksāmens — _teikt priekšā_.
 T Pieraksti ir *los apuntes*: *¿Me dejas tus apuntes?* — Vai aizdosi man savus pierakstus?
-I *Apuntar* ir tikai mērķēt; izšaut ir *disparar*.
+I Ar ieroci *apuntar* ir tikai mērķēt; izšaut ir *disparar*.
 I Nejauc *apuntar algo* (_pierakstīt_) un *apuntarse a algo* (pieteikties).
 
 @ estanco | b1:3197 | B1 | Tabakas veikals • Necaurlaidīgs | estanco, estanca, estancos
@@ -593,7 +593,7 @@ C el quiosco = kiosks = Compra el periódico en el quiosco. – Nopērc avīzi k
 C impermeable = ūdeni necaurlaidīgs = Estas botas son impermeables. – Šie zābaki nelaiž cauri ūdeni.
 C el estanque = dīķis = Hay peces en el estanque. – Dīķī ir zivis.
 T Ar artikulu, bet bez cita lietvārda tas ir _tabakas veikals_, bet aiz *caja*, *bolsa* vai *bote* — „_necaurlaidīgs_”.
-T Agrāk tabaku drīkstēja pārdot tikai ar valsts atļauju, un *estanco* nozīmēja arī monopolu.
+T Tabaku Spānijā drīkst pārdot tikai ar valsts atļauju, un *estanco* agrāk nozīmēja arī monopolu.
 I Lietusmētelis un apavi ir *impermeables*, nevis *estancos*. *Estanco* saka par kastēm, somām un kuģu telpām.
 I Nejauc *el estanco* ar *el estanque* (dīķis).
 K abām nozīmēm ir atšķirīga vārdšķira: el estanco ir veikals, estanco/estanca — īpašības vārds
@@ -639,7 +639,7 @@ X Daudzskaitlī pievieno *s*: *animales salvajes*.
 E En el parque viven caballos *salvajes*. = Dabas parkā dzīvo _savvaļas_ zirgi.
 E Fue un ataque *salvaje*. = Tas bija _mežonīgs_ uzbrukums.
 E Come como un *salvaje*. = Viņš ēd kā _mežonis_.
-E Las flores *salvajes* crecen junto al camino. = _Savvaļas_ ziedi aug ceļa malā.
+E Las plantas *salvajes* crecen junto al camino. = _Savvaļas_ augi aug ceļa malā.
 E La fiesta de anoche fue *salvaje*. = Vakar vakarā ballīte bija _mežonīga_.
 C silvestre = savvaļas, meža (par augiem) = Hacemos mermelada de fresas silvestres. – Mēs vārām meža zemeņu ievārījumu.
 C doméstico = mājas = El gato es un animal doméstico. – Kaķis ir mājdzīvnieks.
@@ -685,7 +685,7 @@ I Uz viesībām cilvēku aicina ar *invitar*, nevis *citar*.
 
 @ el acceso | b1:3283 | B1 | Pieeja • Lēkme | acceso
 X Galvenā doma: *acceso* ir _pieeja_ vai piekļuve vietai, internetam vai informācijai. Medicīnā un par jūtām tā ir _lēkme_.
-X Kam ir _pieeja_, pasaka *a*: *acceso a internet* — piekļuve internetam, *acceso al edificio* — ieeja ēkā.
+X To, kam var piekļūt, pasaka ar *a*: *acceso a internet* — piekļuve internetam, *acceso al edificio* — ieeja ēkā.
 X _Lēkmi_ precizē *de*: *un acceso de tos* — klepus _lēkme_, *un acceso de ira* — dusmu _lēkme_.
 E Todos tienen *acceso* a la biblioteca. = Visiem ir _pieeja_ bibliotēkai.
 E Le dio un *acceso* de tos en el teatro. = Teātrī viņam uznāca klepus _lēkme_.
@@ -707,7 +707,7 @@ X Daudzviet Latīņamerikā *departamento* ir arī _dzīvoklis_. Spānijā to sa
 E Trabajo en el *departamento* de ventas. = Es strādāju pārdošanas _nodaļā_.
 E La maleta tiene un *departamento* para los zapatos. = Koferī ir _nodalījums_ kurpēm.
 E En Lima alquilamos un *departamento*. = Limā mēs īrējām _dzīvokli_.
-E El *departamento* de historia está en la tercera planta. = Vēstures _nodaļa_ ir trešajā stāvā.
+E El *departamento* de historia está en la tercera planta. = Vēstures _nodaļa_ ir ceturtajā stāvā.
 E Guarda las monedas en el *departamento* pequeño. = Glabā monētas mazajā _nodalījumā_.
 C el piso = dzīvoklis; stāvs = Nuestro piso tiene dos baños. – Mūsu dzīvoklī ir divas vannasistabas.
 C el apartamento = neliels dzīvoklis = Tienen un apartamento en la playa. – Viņiem ir dzīvoklītis pie jūras.

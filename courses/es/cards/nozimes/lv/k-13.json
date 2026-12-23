@@ -1603,7 +1603,7 @@
   ],
   "explanation": [
    "Galvenā doma: reconocimiento ir atzīšana vai atzinība, bet, ja to izsaka cilvēkam par palīdzību, tā ir pateicība.",
-   "Un reconocimiento médico ir medicīniskā apskate pie ārsta.",
+   "Un reconocimiento médico ir medicīniskā apskate pie ārsta, bet el reconocimiento facial ir sejas atpazīšana.",
    "Armijā reconocimiento ir izlūkošana: un vuelo de reconocimiento — izlūkošanas lidojums."
   ],
   "examples": [
@@ -1667,7 +1667,8 @@
     },
     {
      "blue": [
-      "Un reconocimiento médico"
+      "Un reconocimiento médico",
+      "el reconocimiento facial"
      ],
      "purple": [
       "medicīniskā apskate"
@@ -2113,7 +2114,7 @@
    "Lietvārds el ensayo ir gan mēģinājums teātrī, gan eseja."
   ],
   "important": [
-   "Ja gribi teikt „es mēģināšu atnākt”, saki intentaré venir, nevis ensayaré.",
+   "Ja gribi teikt „es mēģināšu atnākt”, saki intentaré ir, nevis ensayaré.",
    "Nogaršot ēdienu vai uzlaikot drēbes ir probar un probarse, nevis ensayar."
   ],
   "check": "",
@@ -2261,7 +2262,7 @@
    "important": [
     {
      "blue": [
-      "intentaré venir",
+      "intentaré ir",
       "ensayaré"
      ]
     },
@@ -2786,7 +2787,7 @@
    }
   ],
   "tip": [
-   "Zobu, lodi vai asinis izvelk vai izņem, bet naftu, zeltu un eļļu iegūst.",
+   "Zobu vai lodi izvelk vai izņem, bet naftu, zeltu un eļļu iegūst.",
    "Skaties uz sākumu: ex- nozīmē „ārā”, tātad extraer ir vilkt ārā."
   ],
   "important": [
@@ -5678,7 +5679,7 @@
   "explanation": [
    "Galvenā doma: flete ir frakts, tas ir, maksa par kravas pārvadāšanu, un arī pati krava.",
    "Visbiežāk vārdu lieto par kuģiem, bet arī par lidmašīnām un kravas auto.",
-   "Darbības vārds ir fletar: iznomāt kuģi vai lidmašīnu."
+   "Darbības vārds ir fletar: nofraktēt jeb nomāt kuģi vai lidmašīnu."
   ],
   "examples": [
    {
@@ -5691,7 +5692,7 @@
    },
    {
     "es": "¿Quién paga el flete, usted o el cliente?",
-    "lv": "Kurš maksā par fraktu, jūs vai klients?"
+    "lv": "Kurš maksā par frakti, jūs vai klients?"
    },
    {
     "es": "Los fletes han subido por el precio del petróleo.",
@@ -5721,7 +5722,7 @@
   ],
   "tip": [
    "Ar pagar, costar un subir tā ir frakts maksa, ar llevar un descargar — krava.",
-   "Un vuelo chárter ir nomāts lidojums; arī par to saka fletar un avión."
+   "Un vuelo chárter ir nomāts lidojums. Nomāt visu lidmašīnu ir fletar un avión."
   ],
   "important": [
    "Parastu kravu ikdienā sauc la carga; el flete ir tirdzniecības un kuģniecības vārds.",
@@ -5780,7 +5781,7 @@
      },
      "lv": {
       "purple": [
-       "fraktu"
+       "frakti"
       ]
      }
     },
@@ -6803,7 +6804,7 @@
    },
    {
     "es": "El gazpacho es una especie de sopa fría.",
-    "lv": "Gaspačo ir aukstas zupas veids."
+    "lv": "Gaspačo ir tāda kā auksta zupa."
    },
    {
     "es": "Aquí viven muchas especies de pájaros.",
@@ -6888,7 +6889,7 @@
      },
      "lv": {
       "purple": [
-       "veids"
+       "tāda kā"
       ]
      }
     },
@@ -7738,7 +7739,7 @@
    "Vārds nāk no deber (vajadzēt): lo debido ir tas, kas pienākas."
   ],
   "important": [
-   "Aiz debido a liek lietvārdu: debido a la lluvia. Ar darbības vārdu saka porque llueve.",
+   "Aiz debido a liek lietvārdu: debido a la lluvia. Ar darbības vārdu saka porque llueve vai oficiālāk debido a que llueve.",
    "A un el saplūst: debido al frío, nevis „debido a el frío”."
   ],
   "check": "",
@@ -7897,7 +7898,8 @@
      "blue": [
       "debido a",
       "debido a la lluvia",
-      "porque llueve"
+      "porque llueve",
+      "debido a que llueve"
      ]
     },
     {
@@ -9963,13 +9965,13 @@
   ],
   "explanation": [
    "Galvenā doma: postura ir ķermeņa poza vai stāja un arī cilvēka nostāja kādā jautājumā.",
-   "Par ķermeni saka una mala postura — slikta poza, piemēram, sēžot pie datora.",
+   "Par ķermeni saka una mala postura — slikta stāja, piemēram, sēžot pie datora.",
    "Par uzskatiem saka la postura del gobierno — valdības nostāja."
   ],
   "examples": [
    {
     "es": "Me duele la espalda por la mala postura.",
-    "lv": "Man sāp mugura sliktas pozas dēļ."
+    "lv": "Man sāp mugura sliktas stājas dēļ."
    },
    {
     "es": "¿Cuál es tu postura sobre este tema?",
@@ -10030,7 +10032,7 @@
       "una mala postura"
      ],
      "purple": [
-      "poza"
+      "stāja"
      ]
     },
     {
@@ -10051,7 +10053,7 @@
      },
      "lv": {
       "purple": [
-       "pozas"
+       "stājas"
       ]
      }
     },
@@ -10661,7 +10663,7 @@
   ],
   "explanation": [
    "Galvenā doma: sacar nozīmē izņemt vai izvilkt ārā, piemēram, no somas vai kabatas.",
-   "Ar vārdu nota vai entradas tas ir dabūt: sacar buena nota — dabūt labu atzīmi. Par grāmatu vai disku tas ir izlaist tirgū.",
+   "Ar vārdu nota tas ir dabūt: sacar buena nota — dabūt labu atzīmi, bet sacar entradas ir nopirkt biļetes. Par grāmatu vai disku tas ir izlaist tirgū.",
    "Ar foto tas ir uzņemt: sacar una foto. Pagātnē „es” formā raksta qu: saqué."
   ],
   "examples": [
@@ -10725,8 +10727,8 @@
     {
      "blue": [
       "nota",
-      "entradas",
-      "sacar buena nota"
+      "sacar buena nota",
+      "sacar entradas"
      ],
      "purple": [
       "dabūt",

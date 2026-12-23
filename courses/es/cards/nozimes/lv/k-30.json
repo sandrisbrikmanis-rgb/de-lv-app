@@ -251,7 +251,7 @@
     "lv": "Es klausos mūziku, kamēr gatavoju ēst."
    },
    {
-    "es": "El tren sale en una hora. Mientras, tomamos un café.",
+    "es": "El tren sale dentro de una hora. Mientras, tomamos un café.",
     "lv": "Vilciens atiet pēc stundas. Tikmēr iedzersim kafiju."
    },
    {
@@ -1174,7 +1174,7 @@
     "lv": "Šajā apvidū audzē apelsīnus."
    },
    {
-    "es": "Esta familia cultivó el mismo campo cien años.",
+    "es": "Esta familia cultivó el mismo campo durante cien años.",
     "lv": "Šī ģimene simt gadu apstrādāja vienu un to pašu lauku."
    }
   ],
@@ -1637,7 +1637,7 @@
    },
    {
     "es": "No apoyes los codos en la mesa.",
-    "lv": "Neatspied elkoņus pret galdu!"
+    "lv": "Neatbalsti elkoņus uz galda!"
    }
   ],
   "comparison": [
@@ -1751,7 +1751,7 @@
      },
      "lv": {
       "purple": [
-       "Neatspied"
+       "Neatbalsti"
       ]
      }
     }
@@ -2341,7 +2341,7 @@
   ],
   "important": [
    "Skats pa logu ir la vista vai las vistas, nevis la perspectiva.",
-   "Raksta perspectiva ar e pirmajā zilbē, nevis „prespectiva”."
+   "Raksta un izrunā per-, nevis pre-: perspectiva, nevis „prespectiva”."
   ],
   "check": "Pievienota nozīme „skatījums” (desde mi perspectiva): kursā un PONS tā ir, un ikdienā tā ir biežākā.",
   "sectionAccents": {
@@ -2500,8 +2500,9 @@
     },
     {
      "blue": [
-      "perspectiva",
-      "e"
+      "per-",
+      "pre-",
+      "perspectiva"
      ]
     }
    ]
@@ -3457,8 +3458,8 @@
     "lv": "Vispirms izlasi ievadu."
    },
    {
-    "es": "La introducción del euro fue en 2002.",
-    "lv": "Eiro skaidrās naudas ieviešana notika 2002. gadā."
+    "es": "La introducción de los billetes de euro fue en 2002.",
+    "lv": "Eiro banknošu ieviešana notika 2002. gadā."
    },
    {
     "es": "Es un curso de introducción a la fotografía.",
@@ -4832,7 +4833,7 @@
    },
    {
     "es": "El gato pasa entre las rejas.",
-    "lv": "Kaķis izlien starp režģiem."
+    "lv": "Kaķis izlien cauri režģim."
    },
    {
     "es": "El campesino limpia la reja después de arar.",
@@ -4927,7 +4928,7 @@
      },
      "lv": {
       "purple": [
-       "režģiem"
+       "režģim"
       ]
      }
     },
@@ -5709,7 +5710,6 @@
   "translation": "Pampt • Pārēsties",
   "forms": [
    "hincharse",
-   "hincha",
    "hinchó",
    "hinchamos",
    "hinchado",
@@ -8009,8 +8009,7 @@
   "forms": [
    "vacilar",
    "vaciló",
-   "vacilando",
-   "vacila"
+   "vacilando"
   ],
   "explanation": [
    "Galvenā doma: vacilar nozīmē vilcināties, svārstīties pirms lēmuma.",
@@ -8935,7 +8934,6 @@
   "translation": "Paredzēt • Norīkot",
   "forms": [
    "destinar",
-   "destina",
    "destinaron",
    "destinado",
    "destinan"

@@ -740,7 +740,7 @@
   ],
   "important": [
    "Parastam „savs” propio nevajag: „viņš paņēma savu mēteli” ir cogió su abrigo. Propio pievieno tikai uzsvaram.",
-   "Ar šo nozīmi propio stāv pirms lietvārda: mi propio coche, nevis „mi coche propio”."
+   "Kopā ar mi, tu, su tas stāv pirms lietvārda: mi propio coche. Bez tiem bieži stāv aiz lietvārda: tener coche propio — būt savai mašīnai."
   ],
   "check": "Saraksta „piemērots” (PONS 4) aizstāts ar biežāko „pats” (PONS 2, el propio interesado); „piemērots” ir retāks un tuvs nozīmei „raksturīgs”.",
   "sectionAccents": {
@@ -910,8 +910,11 @@
     },
     {
      "blue": [
-      "propio",
-      "mi propio coche"
+      "mi",
+      "tu",
+      "su",
+      "mi propio coche",
+      "tener coche propio"
      ]
     }
    ]
@@ -5375,7 +5378,7 @@
    {
     "word": "la planta",
     "meaning": "augs; stāvs; pēda",
-    "example": "Vivo en la segunda planta. – Es dzīvoju otrajā stāvā."
+    "example": "Vivo en la segunda planta. – Es dzīvoju trešajā stāvā."
    },
    {
     "word": "el empleado",
@@ -5567,7 +5570,7 @@
  {
   "id": "b1:1567",
   "level": "B1",
-  "es": "el cometa",
+  "es": "el/la cometa",
   "type": "POLY",
   "translation": "Komēta • Pūķis",
   "forms": [
@@ -5806,7 +5809,7 @@
  {
   "id": "b1:1569",
   "level": "B1",
-  "es": "la coma",
+  "es": "el/la coma",
   "type": "POLY",
   "translation": "Komats • Koma",
   "forms": [
@@ -7467,7 +7470,7 @@
    "Darbības vārds demandar a alguien nozīmē iesūdzēt kādu tiesā."
   ],
   "important": [
-   "Aiz „pieprasījums pēc” spāniski ir de: la demanda de pisos.",
+   "Latviski „pieprasījums pēc”, bet spāniski la demanda de: la demanda de pisos.",
    "Vienkāršs lūgums nav la demanda, bet la petición; lūgt ir pedir."
   ],
   "check": "",
@@ -7623,7 +7626,7 @@
    "important": [
     {
      "blue": [
-      "de",
+      "la demanda de",
       "la demanda de pisos"
      ],
      "purple": [
@@ -8568,7 +8571,7 @@
  {
   "id": "b1:2058",
   "level": "B1",
-  "es": "el papa",
+  "es": "el/la papa",
   "type": "POLY",
   "translation": "Pāvests • Kartupelis",
   "forms": [
@@ -8827,7 +8830,7 @@
    },
    {
     "es": "El periodo de prueba dura tres meses.",
-    "lv": "Pārbaudes periods ilgst trīs mēnešus."
+    "lv": "Pārbaudes laiks ilgst trīs mēnešus."
    },
    {
     "es": "Este mes el periodo me ha venido antes.",
@@ -8921,7 +8924,7 @@
      },
      "lv": {
       "purple": [
-       "periods"
+       "laiks"
       ]
      }
     },
@@ -9739,7 +9742,7 @@
   ],
   "explanation": [
    "Galvenā doma: cuota ir regulāra iemaksa, piemēram, sporta klubā, bet ekonomikā — kvota vai daļa.",
-   "Par iemaksu saka pagar la cuota — samaksāt iemaksu; bieži norāda laiku: la cuota mensual — mēneša maksa.",
+   "Par iemaksu saka pagar la cuota — veikt iemaksu; bieži norāda laiku: la cuota mensual — mēneša maksa, la cuota del club — kluba biedru nauda.",
    "Ekonomikā la cuota de mercado ir tirgus daļa, un la cuota de pesca — zvejas kvota."
   ],
   "examples": [
@@ -9753,7 +9756,7 @@
    },
    {
     "es": "¿Has pagado la cuota del club?",
-    "lv": "Vai tu esi samaksājis kluba iemaksu?"
+    "lv": "Vai tu esi samaksājis kluba biedru naudu?"
    },
    {
     "es": "La empresa tiene una cuota de mercado del diez por ciento.",
@@ -9805,10 +9808,12 @@
     {
      "blue": [
       "pagar la cuota",
-      "la cuota mensual"
+      "la cuota mensual",
+      "la cuota del club"
      ],
      "purple": [
-      "iemaksu"
+      "iemaksu",
+      "biedru nauda"
      ]
     },
     {
@@ -9855,7 +9860,7 @@
      },
      "lv": {
       "purple": [
-       "iemaksu"
+       "biedru naudu"
       ]
      }
     },
@@ -10016,7 +10021,7 @@
    "Frāze despejar la cabeza nozīmē izvēdināt galvu, piemēram, pastaigā."
   ],
   "important": [
-   "Traukus pēc maltītes novāc ar recoger la mesa, nevis despejar la mesa.",
+   "Traukus pēc maltītes ikdienā novāc ar recoger la mesa; despejar la mesa ir atbrīvot galdu no visa, kas uz tā ir.",
    "Atbrīvot ieslodzīto ir liberar, nevis despejar."
   ],
   "check": "",
@@ -10173,6 +10178,9 @@
      "blue": [
       "recoger la mesa",
       "despejar la mesa"
+     ],
+     "purple": [
+      "atbrīvot"
      ]
     },
     {
@@ -10209,7 +10217,7 @@
    },
    {
     "es": "Su exposición del problema fue muy clara.",
-    "lv": "Viņas problēmas izklāsts bija ļoti skaidrs."
+    "lv": "Problēmas izklāsts, ko viņa sniedza, bija ļoti skaidrs."
    },
    {
     "es": "La exposición está abierta hasta mayo.",

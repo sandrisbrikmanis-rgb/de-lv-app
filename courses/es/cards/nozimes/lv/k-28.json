@@ -719,7 +719,7 @@
    },
    {
     "es": "Quieren rescatar una fiesta antigua del pueblo.",
-    "lv": "Viņi grib atgūt kādus senus ciemata svētkus."
+    "lv": "Viņi grib atdzīvināt kādus senus ciemata svētkus."
    },
    {
     "es": "El perro fue rescatado de la calle.",
@@ -734,7 +734,7 @@
    },
    {
     "word": "recuperar",
-    "meaning": "atgūt; atlabt",
+    "meaning": "atgūt",
     "example": "He recuperado mi maleta. – Esmu atguvis savu koferi."
    },
    {
@@ -826,7 +826,7 @@
      },
      "lv": {
       "purple": [
-       "atgūt"
+       "atdzīvināt"
       ]
      }
     },
@@ -864,8 +864,7 @@
      },
      "meaning": {
       "purple": [
-       "atgūt",
-       "atlabt"
+       "atgūt"
       ]
      }
     },
@@ -1404,8 +1403,8 @@
     "lv": "Vīruss attīstās piecās dienās."
    },
    {
-    "es": "Los pingüinos incuban un solo huevo.",
-    "lv": "Pingvīni perē tikai vienu olu."
+    "es": "Los pingüinos emperador incuban un solo huevo.",
+    "lv": "Imperatorpingvīni perē tikai vienu olu."
    },
    {
     "es": "Creo que estoy incubando una gripe.",
@@ -2517,8 +2516,7 @@
    "calar",
    "caló",
    "calado",
-   "calé",
-   "cala"
+   "calé"
   ],
   "explanation": [
    "Galvenā doma: calar nozīmē izkļūt cauri: lietus izmērcē drēbes, tu redzi cauri cilvēkam, ideja iesakņojas prātos.",
@@ -9051,19 +9049,19 @@
   "level": "B2",
   "es": "la lanzadera",
   "type": "POLY",
-  "translation": "Maršruta autobuss • Kosmoplāns • Atspole",
+  "translation": "Autobuss (starp divām vietām) • Kosmoplāns • Atspole",
   "forms": [
    "lanzadera"
   ],
   "explanation": [
-   "Galvenā doma: lanzadera ir kaut kas, kas visu laiku kursē šurpu turpu, visbiežāk maršruta autobuss starp divām vietām.",
+   "Galvenā doma: lanzadera ir kaut kas, kas visu laiku kursē šurpu turpu, visbiežāk autobuss starp divām vietām.",
    "Kosmosā la lanzadera espacial ir kosmoplāns, kas var lidot vairākkārt.",
    "Sākotnējā nozīme ir atspole: aušanas stellēs tā velk diegu no vienas malas uz otru."
   ],
   "examples": [
    {
     "es": "Una lanzadera une el aeropuerto con el hotel.",
-    "lv": "Starp lidostu un viesnīcu kursē maršruta autobuss."
+    "lv": "Starp lidostu un viesnīcu kursē autobuss."
    },
    {
     "es": "La lanzadera espacial aterrizó sin problemas.",
@@ -9075,7 +9073,7 @@
    },
    {
     "es": "La lanzadera sale cada diez minutos.",
-    "lv": "Maršruta autobuss atiet ik pēc desmit minūtēm."
+    "lv": "Autobuss atiet ik pēc desmit minūtēm."
    },
    {
     "es": "En el museo hay una lanzadera de madera.",
@@ -9100,7 +9098,7 @@
    }
   ],
   "tip": [
-   "Lidostā un pasākumos tas ir maršruta autobuss, ar espacial — kosmoplāns, pie audējas — atspole.",
+   "Lidostā un pasākumos tas ir autobuss, ar espacial — kosmoplāns, pie audējas — atspole.",
    "Iedomājies atspoli, kas skrien šurpu turpu: tāpat brauc arī šis autobuss."
   ],
   "important": [
@@ -9115,7 +9113,7 @@
       "lanzadera"
      ],
      "purple": [
-      "maršruta autobuss"
+      "autobuss"
      ]
     },
     {
@@ -9141,7 +9139,7 @@
      },
      "lv": {
       "purple": [
-       "maršruta autobuss"
+       "autobuss"
       ]
      }
     },
@@ -9177,7 +9175,7 @@
      },
      "lv": {
       "purple": [
-       "Maršruta autobuss"
+       "Autobuss"
       ]
      }
     },
@@ -9238,7 +9236,7 @@
       "espacial"
      ],
      "purple": [
-      "maršruta autobuss",
+      "autobuss",
       "kosmoplāns",
       "atspole"
      ]
@@ -9279,7 +9277,7 @@
   "explanation": [
    "Galvenā doma: combinación ir kombinācija: krāsu, ciparu vai garšu salikums, bet apģērbā — apakškleita.",
    "Seifam la combinación ir ciparu kods: la combinación de la caja fuerte.",
-   "Apakškleitu velk zem kleitas vai svārkiem, lai tie nebūtu caurspīdīgi."
+   "Apakškleitu velk zem kleitas vai svārkiem, lai tie nespīdētu cauri."
   ],
   "examples": [
    {

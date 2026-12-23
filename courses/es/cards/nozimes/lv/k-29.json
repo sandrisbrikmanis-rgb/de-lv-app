@@ -230,18 +230,17 @@
   "level": "B2",
   "es": "albergar",
   "type": "POLY",
-  "translation": "Izmitināt • Lolot",
+  "translation": "Izmitināt • Ietvert • Lolot",
   "forms": [
    "albergar",
    "alberga",
    "albergó",
-   "albergaron",
    "albergo",
    "albergue",
    "albergué"
   ],
   "explanation": [
-   "Galvenā doma: albergar nozīmē izmitināt, dot kādam pajumti, un pārnestā nozīmē lolot sevī kādas jūtas.",
+   "Galvenā doma: albergar nozīmē izmitināt, dot kādam pajumti. Par ēku tas ir ietvert: tajā kaut kas atrodas. Pārnestā nozīmē tas ir lolot sevī kādas jūtas.",
    "Lolot var cerības vai šaubas: albergar esperanzas — lolot cerības, albergar dudas — glabāt sevī šaubas.",
    "Pirms e raksta gu: albergo, bet albergué un que albergue."
   ],
@@ -259,8 +258,8 @@
     "lv": "Viņa joprojām lolo cerību atgriezties."
    },
    {
-    "es": "Los vecinos albergaron a los turistas durante la tormenta.",
-    "lv": "Vētras laikā kaimiņi izmitināja tūristus."
+    "es": "El palacio alberga un museo de arte.",
+    "lv": "Pilī atrodas mākslas muzejs."
    },
    {
     "es": "No quiero albergar falsas esperanzas.",
@@ -285,7 +284,7 @@
    }
   ],
   "tip": [
-   "Ja aiz darbības vārda ir cilvēki, tas ir izmitināt, ja esperanza — lolot.",
+   "Ja aiz darbības vārda ir cilvēki, tas ir izmitināt, ja museo vai biblioteca — ietvert, ja esperanza — lolot.",
    "Palīdz lietvārds el albergue — hostelis vai patversme."
   ],
   "important": [
@@ -301,6 +300,7 @@
      ],
      "purple": [
       "izmitināt",
+      "ietvert",
       "lolot"
      ]
     },
@@ -364,12 +364,12 @@
     {
      "es": {
       "blue": [
-       "albergaron"
+       "alberga"
       ]
      },
      "lv": {
       "purple": [
-       "izmitināja"
+       "atrodas"
       ]
      }
     },
@@ -428,10 +428,13 @@
    "tip": [
     {
      "blue": [
+      "museo",
+      "biblioteca",
       "esperanza"
      ],
      "purple": [
       "izmitināt",
+      "ietvert",
       "lolot"
      ]
     },
@@ -4909,7 +4912,7 @@
   ],
   "important": [
    "Saki impongo un impuso, nevis „impono” un „imponió”.",
-   "El impuesto ir gan lietvārds „nodoklis”, gan imponer divdabja forma: han impuesto."
+   "Impuesto ir gan lietvārds „nodoklis” (el impuesto), gan imponer divdabja forma: han impuesto."
   ],
   "check": "Pievienota nozīme „uzlikt” (sodu, nodokli): PONS to dod, un tā ir ļoti bieža.",
   "sectionAccents": {
@@ -5075,7 +5078,8 @@
     },
     {
      "blue": [
-      "El impuesto",
+      "Impuesto",
+      "el impuesto",
       "imponer",
       "han impuesto"
      ]
@@ -5100,7 +5104,7 @@
   "examples": [
    {
     "es": "Es el periódico de mayor tirada del país.",
-    "lv": "Tas ir valsts laikraksts ar vislielāko tirāžu."
+    "lv": "Tas ir laikraksts ar vislielāko tirāžu valstī."
    },
    {
     "es": "En la primera tirada saqué un seis.",
@@ -6033,7 +6037,7 @@
    "Lietvārds abām nozīmēm ir la irradiación; apstarošana ārstējot ir la radioterapia."
   ],
   "important": [
-   "Vārda sākumā raksta rr: irradiar, nevis „iradiar”.",
+   "Vārdā raksta divus r: irradiar, nevis „iradiar”.",
    "Saule vienkārši spīd ar brillar vai hace sol; irradiar prasa pateikt, ko tā izstaro."
   ],
   "check": "",
@@ -6182,7 +6186,7 @@
    "important": [
     {
      "blue": [
-      "rr",
+      "r",
       "irradiar"
      ]
     },
@@ -7875,7 +7879,7 @@
    },
    {
     "es": "Hace apenas una hora que ha salido.",
-    "lv": "Viņš ir izgājis tik tikko pirms stundas."
+    "lv": "Ir pagājusi tik tikko stunda, kopš viņš izgāja."
    }
   ],
   "comparison": [
@@ -9025,7 +9029,7 @@
    },
    {
     "es": "Todos los alumnos participan en clase.",
-    "lv": "Visi skolēni aktīvi piedalās stundā."
+    "lv": "Visi skolēni piedalās stundā."
    }
   ],
   "comparison": [

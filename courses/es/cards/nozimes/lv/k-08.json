@@ -286,7 +286,7 @@
    }
   ],
   "tip": [
-   "Ja blakus ir tren vai numurs, domā par sliedēm. Ja blakus ir pública vai aérea — par ceļu.",
+   "Ja blakus ir tren vai numurs, domā par sliedēm vai sliežu ceļu. Ja blakus ir pública vai aérea — par ceļu.",
    "Vía biļetē nozīmē „caur”: a Roma vía Milán — uz Romu caur Milānu."
   ],
   "important": [
@@ -2755,8 +2755,8 @@
   ],
   "examples": [
    {
-    "es": "En la iglesia hay agua santa.",
-    "lv": "Baznīcā ir svētais ūdens."
+    "es": "Jerusalén es una ciudad santa.",
+    "lv": "Jeruzaleme ir svēta pilsēta."
    },
    {
     "es": "En la pared hay una imagen de un santo.",
@@ -2843,7 +2843,7 @@
      },
      "lv": {
       "purple": [
-       "svētais"
+       "svēta"
       ]
      }
     },
@@ -5511,7 +5511,7 @@
  {
   "id": "b1:1402",
   "level": "B1",
-  "es": "la caza",
+  "es": "el/la caza",
   "type": "POLY",
   "translation": "Medības • Medījums • Iznīcinātājs (lidmašīna)",
   "forms": [
@@ -8259,7 +8259,7 @@
    {
     "word": "el collar",
     "meaning": "kaklarota",
-    "example": "Mi tía lleva un collar de perlas. – Tantei ir pērļu kaklarota."
+    "example": "Mi tía lleva un collar de perlas. – Manai tantei kaklā ir pērļu kaklarota."
    }
   ],
   "tip": [
@@ -8451,7 +8451,7 @@
   "examples": [
    {
     "es": "¿Me puedes aclarar esta duda?",
-    "lv": "Vai vari man paskaidrot šo neskaidrību?"
+    "lv": "Vai vari man paskaidrot šo neskaidro jautājumu?"
    },
    {
     "es": "Aclara el pelo con agua tibia.",
@@ -8680,7 +8680,7 @@
   "explanation": [
    "Galvenā doma: taco ir lamuvārds sarunvalodā un arī neliels koka klucis.",
    "Lamāties ir decir tacos vai soltar tacos.",
-   "Biljardā el taco ir kija, bet restorānā — meksikāņu ēdiens tako: pildīta kukurūzas plāksne."
+   "Biljardā el taco ir kija, bet restorānā — meksikāņu ēdiens tako: pildīta kukurūzas plācenis."
   ],
   "examples": [
    {
@@ -9585,7 +9585,7 @@
   "examples": [
    {
     "es": "El escritor da una conferencia esta tarde.",
-    "lv": "Rakstnieks šovakar lasa lekciju."
+    "lv": "Rakstnieks šopēcpusdien lasa lekciju."
    },
    {
     "es": "Cien países participan en la conferencia sobre el clima.",
@@ -10251,7 +10251,7 @@
    "coronas"
   ],
   "explanation": [
-   "Galvenā doma: corona ir karaļa kronis un arī ziedu vainags.",
+   "Galvenā doma: corona ir karaļa kronis un arī ziedu vainags. Zobārsts tā sauc zoba kronīti.",
    "Vainaga materiālu pasaka ar de: una corona de flores — ziedu vainags.",
    "Par naudu la corona ir krona, piemēram, Zviedrijā, Norvēģijā vai Dānijā."
   ],
@@ -10311,7 +10311,8 @@
      ],
      "purple": [
       "kronis",
-      "vainags"
+      "vainags",
+      "kronīti"
      ]
     },
     {
@@ -10478,7 +10479,7 @@
   ],
   "explanation": [
    "Galvenā doma: circulación ir kustība pa apli vai pa ceļu: satiksme ielās un asinsrite ķermenī.",
-   "Par naudu un avīzēm tā ir aprite: billetes en circulación.",
+   "Par naudu tā ir aprite jeb apgrozība: billetes en circulación — banknotes apgrozībā.",
    "Vārdu parasti lieto vienskaitlī: la circulación."
   ],
   "examples": [
@@ -10496,7 +10497,7 @@
    },
    {
     "es": "Han puesto en circulación un billete nuevo.",
-    "lv": "Apritē ir laista jauna banknote."
+    "lv": "Apgrozībā ir laista jauna banknote."
    },
    {
     "es": "Tiene mala circulación en las piernas.",
@@ -10545,7 +10546,9 @@
       "billetes en circulación"
      ],
      "purple": [
-      "aprite"
+      "aprite",
+      "apgrozība",
+      "apgrozībā"
      ]
     },
     {
@@ -10599,7 +10602,7 @@
      },
      "lv": {
       "purple": [
-       "Apritē"
+       "Apgrozībā"
       ]
      }
     },
