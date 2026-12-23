@@ -37,3 +37,13 @@ No `courses/es`: `python3 tools/check_nozimes_lang.py <l> k-NN …` → KĻŪDAS
 
 ## Kārtība
 Viens palīgs tulko, CITS izlasa visu un tikai ziņo (`/home/claude/w/tr/<l>/rev/k-NN.tsv`), Claude katru atradumu izvērtē un ievieš, tad programma, tad nākamā valoda. Žurnāli: `cards/nozimes/parbaude/<l>/`.
+
+## Biežākās kļūdas (no DE, EN, RU, UK pārbaudēm) — tulkotājs izvairās, pārbaudītājs meklē
+- „Par cilvēku tas ir…”, „Par naudu *x* nozīmē…” NAV burtiski („О человеке это…”, „About a person it means…”), bet „Ja runa ir par cilvēku, *x* nozīmē…”.
+- „dara ar *verbo*”, „saka ar *con*”, „iet ar prievārdu *a*” → „spāniski to izsaka ar darbības vārdu *verbo*” / „«žāvēt matus» spāniski ir *secar*”.
+- „Pirms cilvēka liek *a*” → „Pirms vārda, kas apzīmē cilvēku, …”.
+- „Muša ir ar artikulu” → „Nozīmē «muša» vārds stāv ar artikulu”: gramatikas piezīme ir par SPĀŅU vārdu, nevis par mērķvalodas vārdu.
+- „ar laiku”, „darbā”, „veselības tematā” → „kopā ar laika norādi”, „profesionālajā dzīvē”, „runājot par veselību”.
+- „en voz alta” = balsī (out loud), nevis „skaļā balsī”. „no hay luz” = nav elektrības. „me duele … mala postura” = slikta stāja.
+- „I” rindās violeto neliek vārdam, kam vajag CITU spāņu vārdu („Školas tāfele ir *la pizarra*”: „tāfele” bez krāsas).
+- Uzrunas forma: pon, haz, ven = tu; ponga, haga, venga = pieklājības forma.

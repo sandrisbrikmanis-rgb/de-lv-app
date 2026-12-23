@@ -473,7 +473,7 @@
   ],
   "explanation": [
    "Головна думка: asediar — це брати в облогу місто чи фортецю, а в переносному значенні — невпинно напосідати на людину.",
-   "На війні під час такої облоги ніхто не може ні ввійти, ні вийти: asediar un castillo.",
+   "На війні asediar означає, що ніхто не може ні ввійти, ні вийти: asediar un castillo.",
    "Те, чим людині докучають, вводять словом con: asediar con preguntas, asediar con llamadas."
   ],
   "examples": [
@@ -536,6 +536,7 @@
     },
     {
      "blue": [
+      "asediar",
       "asediar un castillo"
      ]
     },
@@ -5212,7 +5213,7 @@
   "comparison": [
    {
     "word": "comer",
-    "meaning": "їсти",
+    "meaning": "їсти; обідати",
     "example": "Comemos a las dos. – Ми обідаємо о другій."
    },
    {
@@ -5332,7 +5333,8 @@
      },
      "meaning": {
       "purple": [
-       "їсти"
+       "їсти",
+       "обідати"
       ]
      }
     },

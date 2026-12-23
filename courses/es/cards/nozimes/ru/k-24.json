@@ -273,7 +273,7 @@
    {
     "word": "grabado",
     "meaning": "записанный",
-    "example": "El concierto está grabado. – Концерт идет в записи."
+    "example": "El concierto está grabado. – Концерт записан."
    },
    {
     "word": "indirecto",
@@ -914,7 +914,7 @@
   ],
   "explanation": [
    "Главное: mosca — это муха, а разговорное выражение estar mosca значит, что человек подозревает неладное: что-то кажется ему странным.",
-   "Муха стоит с артиклем: la mosca, una mosca. В выражении estar mosca артикля нет.",
+   "В значении муха слово стоит с артиклем: la mosca, una mosca. В выражении estar mosca артикля нет.",
    "Estar mosca может значить и то, что человек слегка обижен."
   ],
   "examples": [
@@ -924,7 +924,7 @@
    },
    {
     "es": "Cierra la ventana, entran moscas.",
-    "lv": "Закрой окно, мухи летят."
+    "lv": "Закрой окно, мухи залетают."
    },
    {
     "es": "La mosca no me deja dormir.",
@@ -983,7 +983,7 @@
       "estar mosca"
      ],
      "purple": [
-      "Муха"
+      "муха"
      ]
     },
     {
@@ -1388,7 +1388,7 @@
    },
    {
     "es": "Tienes que llenar este papel con tus datos.",
-    "lv": "Тебе нужно заполнить эту бумагу своими данными."
+    "lv": "Тебе нужно заполнить этот бланк, указав свои данные."
    },
    {
     "es": "Las lentejas llenan mucho.",
@@ -2731,7 +2731,7 @@
   ],
   "explanation": [
    "Главное: copia — это копия, а когда речь о книгах и дисках — один экземпляр.",
-   "Копию делают с глаголом hacer: hacer una copia.",
+   "«Сделать копию» — это hacer una copia, с глаголом hacer.",
    "Экземпляры считают: mil copias, vender muchas copias."
   ],
   "examples": [
@@ -2794,11 +2794,11 @@
     },
     {
      "blue": [
-      "hacer",
-      "hacer una copia"
+      "hacer una copia",
+      "hacer"
      ],
      "purple": [
-      "Копию"
+      "копию"
      ]
     },
     {
@@ -4119,7 +4119,7 @@
   "explanation": [
    "Главное: motor — это двигатель машины, а в переносном смысле — движущая сила, благодаря которой что-то происходит.",
    "Двигатель заводят и глушат: arrancar el motor, apagar el motor.",
-   "Движущая сила стоит с de и абстрактным словом: el motor de la economía."
+   "В значении движущая сила после слова стоит de и абстрактное слово: el motor de la economía."
   ],
   "examples": [
    {
@@ -4194,7 +4194,7 @@
       "el motor de la economía"
      ],
      "purple": [
-      "Движущая сила"
+      "движущая сила"
      ]
     }
    ],
@@ -5499,7 +5499,7 @@
   ],
   "explanation": [
    "Главное: pastilla — это таблетка, лекарство, а о мыле или бульоне — небольшой твердый кусок или кубик.",
-   "Таблетку принимают с глаголом tomar: tomar una pastilla.",
+   "«Принять таблетку» — это tomar una pastilla, с глаголом tomar.",
    "Кусок или кубик уточняют с de: una pastilla de jabón — кусок мыла, una pastilla de caldo — бульонный кубик."
   ],
   "examples": [
@@ -5563,11 +5563,11 @@
     },
     {
      "blue": [
-      "tomar",
-      "tomar una pastilla"
+      "tomar una pastilla",
+      "tomar"
      ],
      "purple": [
-      "Таблетку"
+      "таблетку"
      ]
     },
     {
@@ -5976,7 +5976,7 @@
   ],
   "explanation": [
    "Главное: puntual — это пунктуальный, приходящий вовремя, а о случае или проблеме — единичный, не постоянный.",
-   "Пунктуальный говорят о человеке или поезде: ser puntual, llegar puntual.",
+   "В значении пунктуальный слово говорят о человеке или поезде: ser puntual, llegar puntual.",
    "В значении единичный слово стоит после существительного: un caso puntual, un problema puntual."
   ],
   "examples": [
@@ -6043,7 +6043,7 @@
       "llegar puntual"
      ],
      "purple": [
-      "Пунктуальный"
+      "пунктуальный"
      ]
     },
     {
@@ -6669,8 +6669,8 @@
   ],
   "explanation": [
    "Главное: el borde — это край стола, стакана или дороги, а в разговорной речи borde о человеке — грубый, неприветливый.",
-   "Край стоит с артиклем и de: el borde de la mesa, al borde del camino.",
-   "Грубый стоит после ser, estar или ponerse, без артикля: es muy borde. Форма одна для обоих родов."
+   "В значении край слово стоит с артиклем и de: el borde de la mesa, al borde del camino.",
+   "В значении грубый слово стоит после ser, estar или ponerse, без артикля: es muy borde. Форма одна для обоих родов."
   ],
   "examples": [
    {
@@ -6738,7 +6738,7 @@
       "al borde del camino"
      ],
      "purple": [
-      "Край"
+      "край"
      ]
     },
     {
@@ -6749,7 +6749,7 @@
       "es muy borde"
      ],
      "purple": [
-      "Грубый"
+      "грубый"
      ]
     }
    ],
@@ -7181,7 +7181,7 @@
    "Salvarse — это спастись: Se salvaron todos. — Все спаслись."
   ],
   "important": [
-   "Файл в компьютере в Испании сохраняют с глаголом guardar, а не salvar.",
+   "«Сохранить файл» на компьютере в Испании — это guardar, а не salvar.",
    "Преодолеть страх или болезнь — это superar, а не salvar."
   ],
   "sectionAccents": {
