@@ -20,3 +20,13 @@ Angļu jautājumus izlemj Claude pēc avotiem (secība RULES-en.md 2. punktā).
 - Kur LV glosa neatbilst vācu vārdam, angļu vārds parasti seko LV; izņēmumi un saraksts lietotājam: projektā claude/lv-glosas-saubigas.md.
 - Iespējamas ASV atšķirības bez avota (nav ieliktas): make-up → makeup, compasses → compass, registry office, walking stick → cane, pay in → deposit, graze → scrape.
 - PONS vārdi ar zvaigznīti (verstärken*) sākumā netika atrasti; rīki izlaboti 18:35.
+
+## 2026-12-23 — 2. posms: darbības vārdi un teikumi
+- **Darbības vārdi: 193** (`verbs/avots.txt` → `tools/gen_verbs.py`): visi biežākie neregulārie kursa vārdi, can/must/should un 45 regulārie A1–A2 paraugi. Sešas formas pēc lietotāja „Ja sac”: present, continuous, past, perfect, future, participle; pilna tabula ar 5 personām.
+- Stāvokļa vārdiem (know, want, like, believe, need, cost …) ilgstošās formas nav: `stative`. rain, snow tikai ar it.
+- GB: „learnt / learned”, burnt, dreamt, smelt, spelt, spoilt (abas formas, pirmā biežākā GB); ASV viena forma. ASV atšķiras 18: got → gotten, fitted → fit, dived → dove, travelled → traveled, practise → practice u. c.
+- Pārbaude `tools/check_verbs.py`: visas formas ir Vikivārdnīcā; Hunspell nepazīst tikai kneeled un snuck (Vikivārdnīcā ir); PONS neregulārās formas — pretrunu nav (83 šķirkļi ar formām).
+- anhaben (b1:3377) „have on” → **wear**: kursā nebija neviena cita wear.
+- **Teikumi: 796** (`sentences/sentences-en.tsv`), 28 laboti (`sentences/labojumi.tsv`). **ASV: 103** (`variants/us/teikumi.tsv`), drošība B 12 rindām (ASV izvēle pēc lietojuma, avots tikai daļējs).
+- ASV varianti bez avota NAV ielikti: What time is it? (336), No entry → Do not enter (364, 472), Right turn → Right face (355), Pardon? (214), filled rolls (183), sports hall → gym (488), to the doctor's → to the doctor (694, 699), ring/speak to → talk to (439), cheese roll (523), if worse comes to worst (134).
+- outdoor shoe (b1:1181): apstiprinājis lietotājs 2026-12-23.
