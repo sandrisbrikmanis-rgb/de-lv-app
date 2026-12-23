@@ -1,0 +1,925 @@
+{
+ "id": "lesson6",
+ "title": "Les 6",
+ "subtitle": "Getallen, meervoud en de meervoudsvormen van zelfstandige naamwoorden",
+ "intro": "Zesde les: getallen, meervoud, tweeklanken en de meervoudsvormen van zelfstandige naamwoorden.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogen / zinnen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "There is a pencil here.",
+       "lv": "Hier ligt een potlood."
+      },
+      {
+       "id": "d.2",
+       "en": "There are some knives there.",
+       "lv": "Daar liggen enkele messen."
+      },
+      {
+       "id": "d.3",
+       "en": "Edward takes one knife, two knives, three knives.",
+       "lv": "Edward neemt één mes, twee messen, drie messen."
+      },
+      {
+       "id": "d.4",
+       "en": "He puts the knives down again.",
+       "lv": "Hij legt de messen weer neer."
+      },
+      {
+       "id": "d.5",
+       "en": "All the knives are sharp.",
+       "lv": "Alle messen zijn scherp."
+      },
+      {
+       "id": "d.6",
+       "en": "Then he takes a knife again.",
+       "lv": "Dan neemt hij weer een mes."
+      },
+      {
+       "id": "d.7",
+       "en": "He opens the penknife.",
+       "lv": "Hij opent het zakmes."
+      },
+      {
+       "id": "d.8",
+       "en": "He takes the pencil.",
+       "lv": "Hij neemt het potlood."
+      },
+      {
+       "id": "d.9",
+       "en": "He sharpens the pencil.",
+       "lv": "Hij slijpt het potlood."
+      },
+      {
+       "id": "d.10",
+       "en": "He puts down the penknife.",
+       "lv": "Hij legt het zakmes neer."
+      },
+      {
+       "id": "d.11",
+       "en": "He sits down and draws.",
+       "lv": "Hij gaat zitten en tekent."
+      },
+      {
+       "id": "d.12",
+       "en": "What is he drawing? He is drawing a key.",
+       "lv": "Wat tekent hij? Hij tekent een sleutel."
+      },
+      {
+       "id": "d.13",
+       "en": "Grace is drawing a window and a board.",
+       "lv": "Grace tekent een raam en een schoolbord."
+      },
+      {
+       "id": "d.14",
+       "en": "Anna is drawing a garden.",
+       "lv": "Anna tekent een tuin."
+      },
+      {
+       "id": "d.15",
+       "en": "There are four spoons here.",
+       "lv": "Hier liggen vier lepels."
+      },
+      {
+       "id": "d.16",
+       "en": "There are five needles there.",
+       "lv": "Daar liggen vijf naalden."
+      },
+      {
+       "id": "d.17",
+       "en": "Grace comes and counts the spoons: there is one spoon; there are two, three, four spoons.",
+       "lv": "Grace komt en telt de lepels: er is één lepel; er zijn twee, drie, vier lepels."
+      },
+      {
+       "id": "d.18",
+       "en": "Anna counts the needles: there is one needle; there are two, three, four, five needles.",
+       "lv": "Anna telt de naalden: er is één naald; er zijn twee, drie, vier, vijf naalden."
+      },
+      {
+       "id": "d.19",
+       "en": "How many needles are there here? There is one needle here. There are two, three, four needles there.",
+       "lv": "Hoeveel naalden liggen hier? Hier ligt één naald. Daar liggen twee, drie, vier naalden."
+      },
+      {
+       "id": "d.20",
+       "en": "There are five keys here. There are six spoons there.",
+       "lv": "Hier liggen vijf sleutels. Daar liggen zes lepels."
+      },
+      {
+       "id": "d.21",
+       "en": "What is this? This is a hammer. These are five hammers.",
+       "lv": "Wat is dit? Dit is een hamer. Dit zijn vijf hamers."
+      },
+      {
+       "id": "d.22",
+       "en": "This is a lid. These are six lids.",
+       "lv": "Dit is een deksel. Dit zijn zes deksels."
+      },
+      {
+       "id": "d.23",
+       "en": "This is a bucket. These are seven buckets.",
+       "lv": "Dit is een emmer. Dit zijn zeven emmers."
+      },
+      {
+       "id": "d.24",
+       "en": "This is a plate. These are eight plates.",
+       "lv": "Dit is een bord. Dit zijn acht borden."
+      },
+      {
+       "id": "d.25",
+       "en": "This is a car. These are nine cars.",
+       "lv": "Dit is een auto. Dit zijn negen auto’s."
+      },
+      {
+       "id": "d.26",
+       "en": "This is a sledge. These are ten sledges.",
+       "lv": "Dit is een slee. Dit zijn tien sleeën."
+      },
+      {
+       "id": "d.27",
+       "en": "What are the things like?",
+       "lv": "Hoe zijn de dingen?"
+      },
+      {
+       "id": "d.28",
+       "en": "The hammer is small. The hammers are small.",
+       "lv": "De hamer is klein. De hamers zijn klein."
+      },
+      {
+       "id": "d.29",
+       "en": "The lid is big. The lids are big.",
+       "lv": "Het deksel is groot. De deksels zijn groot."
+      },
+      {
+       "id": "d.30",
+       "en": "The bucket is full. The buckets are full.",
+       "lv": "De emmer is vol. De emmers zijn vol."
+      },
+      {
+       "id": "d.31",
+       "en": "The plate is empty. The plates are empty.",
+       "lv": "Het bord is leeg. De borden zijn leeg."
+      },
+      {
+       "id": "d.32",
+       "en": "The car is heavy. The cars are heavy.",
+       "lv": "De auto is zwaar. De auto’s zijn zwaar."
+      },
+      {
+       "id": "d.33",
+       "en": "The sledge is light. The sledges are light.",
+       "lv": "De slee is licht. De sleeën zijn licht."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Woorden",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "there is, there are",
+       "lv": "er is, er zijn",
+       "ipa": "dhè:r iz, dhè:r aa"
+      },
+      {
+       "id": "v.3",
+       "en": "some",
+       "lv": "enkele",
+       "ipa": "sam"
+      },
+      {
+       "id": "v.4",
+       "en": "put down",
+       "lv": "neerleggen",
+       "ipa": "poet daun"
+      },
+      {
+       "id": "v.5",
+       "en": "again",
+       "lv": "weer",
+       "ipa": "eGHEN"
+      },
+      {
+       "id": "v.6",
+       "en": "open",
+       "lv": "openen, opendoen",
+       "ipa": "OOWpen"
+      },
+      {
+       "id": "v.7",
+       "en": "the penknife",
+       "lv": "het zakmes",
+       "ipa": "dhe PENnajf"
+      },
+      {
+       "id": "v.8",
+       "en": "sharpen",
+       "lv": "slijpen",
+       "ipa": "SJAApen"
+      },
+      {
+       "id": "v.9",
+       "en": "he sharpens",
+       "lv": "hij slijpt",
+       "ipa": "hie SJAApenz"
+      },
+      {
+       "id": "v.10",
+       "en": "sit down",
+       "lv": "gaan zitten",
+       "ipa": "sit daun"
+      },
+      {
+       "id": "v.11",
+       "en": "sits down",
+       "lv": "gaat zitten",
+       "ipa": "sits daun"
+      },
+      {
+       "id": "v.12",
+       "en": "the key",
+       "lv": "de sleutel",
+       "ipa": "dhe kie"
+      },
+      {
+       "id": "v.13",
+       "en": "the window",
+       "lv": "het raam",
+       "ipa": "dhe WINdoow"
+      },
+      {
+       "id": "v.14",
+       "en": "the board",
+       "lv": "het schoolbord",
+       "ipa": "dhe bood"
+      },
+      {
+       "id": "v.15",
+       "en": "the garden",
+       "lv": "de tuin",
+       "ipa": "dhe GHAAden"
+      },
+      {
+       "id": "v.16",
+       "en": "the spoon",
+       "lv": "de lepel",
+       "ipa": "dhe spoe:n"
+      },
+      {
+       "id": "v.17",
+       "en": "count",
+       "lv": "tellen",
+       "ipa": "kaunt"
+      },
+      {
+       "id": "v.18",
+       "en": "the needle",
+       "lv": "de naald",
+       "ipa": "dhe NIEdl"
+      },
+      {
+       "id": "v.19",
+       "en": "what is this?",
+       "lv": "wat is dit?",
+       "ipa": "wot iz dhis"
+      },
+      {
+       "id": "v.20",
+       "en": "the hammer",
+       "lv": "de hamer",
+       "ipa": "dhe HÈma"
+      },
+      {
+       "id": "v.21",
+       "en": "the hammers",
+       "lv": "de hamers",
+       "ipa": "dhe HÈmaz"
+      },
+      {
+       "id": "v.22",
+       "en": "the lid",
+       "lv": "het deksel",
+       "ipa": "dhe lid"
+      },
+      {
+       "id": "v.23",
+       "en": "the plate",
+       "lv": "het bord",
+       "ipa": "dhe pleejt"
+      },
+      {
+       "id": "v.24",
+       "en": "the car",
+       "lv": "de auto",
+       "ipa": "dhe kaa"
+      },
+      {
+       "id": "v.25",
+       "en": "the sledge",
+       "lv": "de slee",
+       "ipa": "dhe sledzj"
+      },
+      {
+       "id": "v.26",
+       "en": "the thing",
+       "lv": "het ding",
+       "ipa": "dhe thing"
+      },
+      {
+       "id": "v.27",
+       "en": "the things",
+       "lv": "de dingen",
+       "ipa": "dhe thingz"
+      },
+      {
+       "id": "v.28",
+       "en": "what are the things like?",
+       "lv": "hoe zijn de dingen?",
+       "ipa": "wot aa dhe thingz lajk"
+      },
+      {
+       "id": "v.29",
+       "en": "full",
+       "lv": "vol",
+       "ipa": "foel"
+      },
+      {
+       "id": "v.30",
+       "en": "empty",
+       "lv": "leeg",
+       "ipa": "EMPti"
+      },
+      {
+       "id": "v.31",
+       "en": "heavy",
+       "lv": "zwaar",
+       "ipa": "HEvi"
+      },
+      {
+       "id": "v.32",
+       "en": "light",
+       "lv": "licht (van gewicht)",
+       "ipa": "lajt"
+      },
+      {
+       "id": "v.33",
+       "en": "the bucket",
+       "lv": "de emmer",
+       "ipa": "dhe BAkit"
+      },
+      {
+       "id": "v.34",
+       "en": "how many?",
+       "lv": "hoeveel?",
+       "ipa": "hau MEni"
+      },
+      {
+       "id": "v.35",
+       "en": "how many needles?",
+       "lv": "hoeveel naalden?",
+       "ipa": "hau MEni NIEdlz"
+      },
+      {
+       "id": "v.36",
+       "en": "here, there",
+       "lv": "hier, daar",
+       "ipa": "hiea, dhè:"
+      },
+      {
+       "id": "v.37",
+       "en": "all",
+       "lv": "alle",
+       "ipa": "ool"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uitspraak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Een tweeklank spreek je uit in één lettergreep: *five* (fajv), *plate* (pleejt), *count* (kaunt), *open* (OOWpen)."
+      },
+      {
+       "id": "i.2",
+       "lv": "De letters gh in de woorden *eight* (eejt) en *light* (lajt) spreek je niet uit."
+      },
+      {
+       "id": "i.3",
+       "lv": "De lengte van een klinker maakt er een ander woord van. Maak daarom een duidelijk verschil tussen korte en lange klinkers: *lid* (lid), *needle* (NIEdl); *full* (foel), *spoon* (spoe:n)."
+      },
+      {
+       "id": "i.4",
+       "lv": "De -s van het meervoud spreek je na p, t, k en f uit als s: *plates* (pleejts). Na klinkers en medeklinkers met stem klinkt hij als z: *keys* (kiez), *spoons* (spoe:nz). De uitgang -es na s, z, sj, tsj en dzj spreek je uit als (iz): *benches* (BENtsjiz)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatica",
+   "groups": [
+    {
+     "title": "De getallen 1–10",
+     "id": "g-num",
+     "items": [
+      {
+       "id": "g1.1",
+       "en": "one",
+       "lv": "één",
+       "ipa": "wan"
+      },
+      {
+       "id": "g1.2",
+       "en": "two",
+       "lv": "twee",
+       "ipa": "toe:"
+      },
+      {
+       "id": "g1.3",
+       "en": "three",
+       "lv": "drie",
+       "ipa": "thrie"
+      },
+      {
+       "id": "g1.4",
+       "en": "four",
+       "lv": "vier",
+       "ipa": "foo"
+      },
+      {
+       "id": "g1.5",
+       "en": "five",
+       "lv": "vijf",
+       "ipa": "fajv"
+      },
+      {
+       "id": "g1.6",
+       "en": "six",
+       "lv": "zes",
+       "ipa": "siks"
+      },
+      {
+       "id": "g1.7",
+       "en": "seven",
+       "lv": "zeven",
+       "ipa": "SEvn"
+      },
+      {
+       "id": "g1.8",
+       "en": "eight",
+       "lv": "acht",
+       "ipa": "eejt"
+      },
+      {
+       "id": "g1.9",
+       "en": "nine",
+       "lv": "negen",
+       "ipa": "najn"
+      },
+      {
+       "id": "g1.10",
+       "en": "ten",
+       "lv": "tien",
+       "ipa": "ten"
+      }
+     ]
+    },
+    {
+     "title": "Eén: *one* en *a*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Voor het getal één zeg je *one*; het is bij alle zelfstandige naamwoorden gelijk. Is het aantal niet belangrijk, dan zeg je *a* of *an*: *a knife* — een mes, *one knife* — één mes."
+      },
+      {
+       "id": "g2.2",
+       "en": "one pupil",
+       "lv": "één leerling, één leerlinge"
+      },
+      {
+       "id": "g2.3",
+       "en": "one child",
+       "lv": "één kind"
+      },
+      {
+       "id": "g2.4",
+       "en": "one needle",
+       "lv": "één naald"
+      }
+     ]
+    },
+    {
+     "title": "*is* en *are*",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "In het enkelvoud zeg je *is*, in het meervoud *are*. Zo is het ook bij *there is* en *there are*."
+      },
+      {
+       "id": "g3.2",
+       "en": "The pupil is small. The pupils are small.",
+       "lv": "De leerling is klein. De leerlingen zijn klein."
+      },
+      {
+       "id": "g3.3",
+       "en": "There is a key here. There are two keys here.",
+       "lv": "Hier ligt een sleutel. Hier liggen twee sleutels."
+      }
+     ]
+    },
+    {
+     "title": "Wat is dit?",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "In het Nederlands zeg je ‘dit is’ en ‘dit zijn’. In het Engels vraag je *What is this?* en antwoord je in het enkelvoud met *This is* en in het meervoud met *These are*. Er is geen verschil tussen de-woorden en het-woorden."
+      },
+      {
+       "id": "g4.2",
+       "en": "This is a hammer.",
+       "lv": "Dit is een hamer."
+      },
+      {
+       "id": "g4.3",
+       "en": "This is a needle.",
+       "lv": "Dit is een naald."
+      },
+      {
+       "id": "g4.4",
+       "en": "These are hammers.",
+       "lv": "Dit zijn hamers."
+      },
+      {
+       "id": "g4.5",
+       "en": "These are needles.",
+       "lv": "Dit zijn naalden."
+      },
+      {
+       "id": "g4.6",
+       "lv": "Je kunt ook antwoorden met *It is* en *They are*: *It is a hammer.* Meer over *this* en *these* vind je in les 9."
+      }
+     ]
+    },
+    {
+     "title": "De slee",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Net als ‘slee’ in het Nederlands gebruik je *sledge* in het enkelvoud en in het meervoud: *one sledge, ten sledges*."
+      }
+     ]
+    },
+    {
+     "title": "Meervoud",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "De meeste woorden krijgen in het meervoud een -s."
+      },
+      {
+       "id": "g6.2",
+       "en": "the plate → the plates",
+       "lv": "bord → borden"
+      },
+      {
+       "id": "g6.3",
+       "en": "the key → the keys",
+       "lv": "sleutel → sleutels"
+      },
+      {
+       "id": "g6.4",
+       "lv": "Na s, x, sh en ch komt er -es bij. Eindigt een woord op een medeklinker en y, dan schrijf je -ies. Bij sommige woorden wordt f of fe vervangen door -ves."
+      },
+      {
+       "id": "g6.5",
+       "en": "the bench → the benches",
+       "lv": "bank → banken"
+      },
+      {
+       "id": "g6.6",
+       "en": "the city → the cities",
+       "lv": "stad → steden"
+      },
+      {
+       "id": "g6.7",
+       "en": "the knife → the knives",
+       "lv": "mes → messen"
+      },
+      {
+       "id": "g6.8",
+       "lv": "Van sommige woorden moet je het meervoud apart leren."
+      },
+      {
+       "id": "g6.9",
+       "en": "the child → the children",
+       "lv": "kind → kinderen"
+      },
+      {
+       "id": "g6.10",
+       "en": "the man → the men",
+       "lv": "man → mannen"
+      },
+      {
+       "id": "g6.11",
+       "en": "the woman → the women",
+       "lv": "vrouw → vrouwen"
+      },
+      {
+       "id": "g6.12",
+       "lv": "*a* en *an* gebruik je niet in het meervoud: *This is a car. — These are cars.*"
+      }
+     ]
+    },
+    {
+     "title": "Hoeveel?",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*how many?* gebruik je bij alle zelfstandige naamwoorden die je kunt tellen. Daarna volgt het meervoud."
+      },
+      {
+       "id": "g7.2",
+       "en": "How many plates?",
+       "lv": "Hoeveel borden?"
+      },
+      {
+       "id": "g7.3",
+       "en": "How many needles?",
+       "lv": "Hoeveel naalden?"
+      }
+     ]
+    },
+    {
+     "title": "*sit down* — gaan zitten",
+     "id": "g-sent",
+     "items": [
+      {
+       "id": "g8.0",
+       "lv": "*sit* is zitten, *sit down* is gaan zitten. Een woord als ‘zich’ gebruik je hier in het Engels niet."
+      },
+      {
+       "id": "g8.1",
+       "en": "I sit down",
+       "lv": "ik ga zitten"
+      },
+      {
+       "id": "g8.2",
+       "en": "you sit down",
+       "lv": "jij gaat zitten"
+      },
+      {
+       "id": "g8.3",
+       "en": "he / she sits down",
+       "lv": "hij / zij gaat zitten"
+      },
+      {
+       "id": "g8.4",
+       "en": "we sit down",
+       "lv": "wij gaan zitten"
+      },
+      {
+       "id": "g8.5",
+       "en": "you sit down",
+       "lv": "jullie gaan zitten"
+      },
+      {
+       "id": "g8.6",
+       "en": "they sit down",
+       "lv": "zij gaan zitten"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Vertaal",
+   "intro": "Zeg het in het Engels. Daarna zie je op het kaartje het antwoord.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Paul neemt een potlood en tekent.",
+       "en": "Paul takes a pencil and draws.",
+       "also": [
+        "Paul is taking a pencil and drawing.",
+        "Paul takes the pencil and draws."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Wat tekent hij?",
+       "en": "What is he drawing?",
+       "also": [
+        "What's he drawing?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Hij tekent een emmer.",
+       "en": "He is drawing a bucket.",
+       "also": [
+        "He's drawing a bucket."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Wie tekent een auto?",
+       "en": "Who is drawing a car?",
+       "also": [
+        "Who's drawing a car?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Het meisje tekent een slee.",
+       "en": "The girl is drawing a sledge.",
+       "also": [
+        "The girl is drawing the sledge."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Hoeveel naalden liggen hier?",
+       "en": "How many needles are there here?",
+       "also": [
+        "How many needles are here?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Hier liggen zes naalden.",
+       "en": "There are six needles here."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Hoeveel borden?",
+       "en": "How many plates?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Ik neem drie naalden.",
+       "en": "I am taking three needles.",
+       "also": [
+        "I'm taking three needles.",
+        "I take three needles."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ik leg twee naalden neer.",
+       "en": "I am putting down two needles.",
+       "also": [
+        "I'm putting down two needles.",
+        "I am putting two needles down.",
+        "I put down two needles."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Wie telt de messen en de borden?",
+       "en": "Who is counting the knives and the plates?",
+       "also": [
+        "Who's counting the knives and the plates?",
+        "Who is counting the knives and plates?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Dit is een deksel.",
+       "en": "This is a lid.",
+       "also": [
+        "It is a lid.",
+        "It's a lid.",
+        "That is a lid.",
+        "That's a lid."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Dit zijn deksels.",
+       "en": "These are lids.",
+       "also": [
+        "They are lids.",
+        "They're lids.",
+        "Those are lids."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Dit is een potlood.",
+       "en": "This is a pencil.",
+       "also": [
+        "It is a pencil.",
+        "It's a pencil.",
+        "That is a pencil.",
+        "That's a pencil."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Dit zijn potloden.",
+       "en": "These are pencils.",
+       "also": [
+        "They are pencils.",
+        "They're pencils.",
+        "Those are pencils."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Wat doet de leraar?",
+       "en": "What is the teacher doing?",
+       "also": [
+        "What's the teacher doing?"
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "De leraar neemt een mes en slijpt het potlood.",
+       "en": "The teacher is taking a knife and sharpening the pencil.",
+       "also": [
+        "The teacher takes a knife and sharpens the pencil.",
+        "The teacher is taking a knife and sharpening a pencil."
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Wat is dit?",
+       "en": "What is this?",
+       "also": [
+        "What's this?",
+        "What is that?",
+        "What's that?",
+        "What is it?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Dit is een pen.",
+       "en": "This is a pen.",
+       "also": [
+        "It is a pen.",
+        "It's a pen.",
+        "That is a pen.",
+        "That's a pen."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Hoe is de pen?",
+       "en": "What is the pen like?",
+       "also": [
+        "What's the pen like?"
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "De pen is zwart.",
+       "en": "The pen is black."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,573 @@
+{
+ "id": "lesson5",
+ "title": "Les 5",
+ "subtitle": "Who?, him en her, sit en één woord voor man en vrouw",
+ "intro": "Vijfde les: de vraag who?, de woorden him en her, zitten en één woord voor leraar en lerares.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogen / zinnen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Who is sitting and asking? The teacher is sitting and asking.",
+       "lv": "Wie zit en vraagt? De leraar zit en vraagt."
+      },
+      {
+       "id": "d.2",
+       "en": "Who is standing and answering? The pupil is standing and answering.",
+       "lv": "Wie staat en antwoordt? De leerling staat en antwoordt."
+      },
+      {
+       "id": "d.3",
+       "en": "How is the pupil answering? The pupil is answering well.",
+       "lv": "Hoe antwoordt de leerling? De leerling antwoordt goed."
+      },
+      {
+       "id": "d.4",
+       "en": "Who is the teacher praising? The teacher is praising the pupil.",
+       "lv": "Wie prijst de leraar? De leraar prijst de leerling."
+      },
+      {
+       "id": "d.5",
+       "en": "What is the pupil like? The pupil is small.",
+       "lv": "Hoe is de leerling? De leerling is klein."
+      },
+      {
+       "id": "d.6",
+       "en": "Is the pupil small or big? He is small.",
+       "lv": "Is de leerling klein of groot? Hij is klein."
+      },
+      {
+       "id": "d.7",
+       "en": "Who is the teacher asking? She is asking the pupil.",
+       "lv": "Aan wie vraagt de lerares iets? Zij vraagt iets aan de leerlinge."
+      },
+      {
+       "id": "d.8",
+       "en": "How is the pupil answering? She is answering badly.",
+       "lv": "Hoe antwoordt de leerlinge? Zij antwoordt slecht."
+      },
+      {
+       "id": "d.9",
+       "en": "What is the teacher doing? She is scolding the pupil.",
+       "lv": "Wat doet de lerares? Zij berispt de leerlinge."
+      },
+      {
+       "id": "d.10",
+       "en": "The pupil is not small; she is big.",
+       "lv": "De leerlinge is niet klein, zij is groot."
+      },
+      {
+       "id": "d.11",
+       "en": "A child is playing. The child is good.",
+       "lv": "Een kind speelt. Het kind is braaf."
+      },
+      {
+       "id": "d.12",
+       "en": "The mother loves the child. The father praises the child.",
+       "lv": "De moeder houdt van het kind. De vader prijst het kind."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Woorden",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "sit",
+       "lv": "zitten",
+       "ipa": "sit"
+      },
+      {
+       "id": "v.2",
+       "en": "ask",
+       "lv": "vragen",
+       "ipa": "aask"
+      },
+      {
+       "id": "v.3",
+       "en": "the teacher",
+       "lv": "de leraar, de lerares",
+       "ipa": "dhe TIEtsja"
+      },
+      {
+       "id": "v.4",
+       "en": "well",
+       "lv": "goed",
+       "ipa": "wel"
+      },
+      {
+       "id": "v.5",
+       "en": "who?",
+       "lv": "wie? aan wie? (over een persoon)",
+       "ipa": "hoe:"
+      },
+      {
+       "id": "v.6",
+       "en": "praise",
+       "lv": "prijzen",
+       "ipa": "preejz"
+      },
+      {
+       "id": "v.7",
+       "en": "the pupil",
+       "lv": "de leerling, de leerlinge",
+       "ipa": "dhe PJOE:pl"
+      },
+      {
+       "id": "v.8",
+       "en": "small",
+       "lv": "klein",
+       "ipa": "smool"
+      },
+      {
+       "id": "v.9",
+       "en": "big",
+       "lv": "groot",
+       "ipa": "bigh"
+      },
+      {
+       "id": "v.10",
+       "en": "him",
+       "lv": "hem (over een man of een jongen)",
+       "ipa": "him"
+      },
+      {
+       "id": "v.11",
+       "en": "her",
+       "lv": "haar (over een vrouw of een meisje)",
+       "ipa": "heu"
+      },
+      {
+       "id": "v.12",
+       "en": "badly",
+       "lv": "slecht",
+       "ipa": "BÈDli"
+      },
+      {
+       "id": "v.13",
+       "en": "scold",
+       "lv": "berispen",
+       "ipa": "skoowld"
+      },
+      {
+       "id": "v.14",
+       "en": "or",
+       "lv": "of",
+       "ipa": "oo"
+      },
+      {
+       "id": "v.15",
+       "en": "the child",
+       "lv": "het kind",
+       "ipa": "dhe tsjajld"
+      },
+      {
+       "id": "v.16",
+       "en": "good",
+       "lv": "goed; braaf",
+       "ipa": "ghoed"
+      },
+      {
+       "id": "v.17",
+       "en": "the mother",
+       "lv": "de moeder",
+       "ipa": "dhe MAdha"
+      },
+      {
+       "id": "v.18",
+       "en": "love",
+       "lv": "houden van",
+       "ipa": "lav"
+      },
+      {
+       "id": "v.19",
+       "en": "the father",
+       "lv": "de vader",
+       "ipa": "dhe FAAdha"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uitspraak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Bij zelfstandige naamwoorden met twee lettergrepen valt de klemtoon meestal op de eerste lettergreep: *teacher* (TIEtsja), *pupil* (PJOE:pl), *mother* (MAdha)."
+      },
+      {
+       "id": "i.2",
+       "lv": "De letters ch spreek je meestal uit als tsj: *teacher* (TIEtsja), *child* (tsjajld)."
+      },
+      {
+       "id": "i.3",
+       "lv": "In de woorden *mother* en *father* spreek je de letters th met stem uit: (MAdha), (FAAdha). De uitgang -er is in de Britse uitspraak een korte, onbeklemtoonde klinker zonder r."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatica",
+   "groups": [
+    {
+     "title": "1. Wie? Wat? Aan wie?",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Het onderwerp geeft antwoord op de vraag wie of wat iets doet. In het Nederlands vraag je ook naar het lijdend voorwerp met wie? of wat?. ‘Wie prijst de leraar?’ kan daarom twee dingen betekenen."
+      },
+      {
+       "id": "g1.2",
+       "lv": "In het Engels vraag je in al deze gevallen naar personen met *who?* en naar dingen met *what?*. In formele schrijftaal kan voor het lijdend voorwerp en voor ‘aan wie’ ook *whom?* staan."
+      },
+      {
+       "id": "g1.3",
+       "en": "Who is asking? — The teacher.",
+       "lv": "Wie vraagt? — De leraar."
+      },
+      {
+       "id": "g1.4",
+       "en": "Who is the teacher praising? — The pupil.",
+       "lv": "Wie prijst de leraar? — De leerling."
+      },
+      {
+       "id": "g1.5",
+       "en": "What is the teacher taking? — A book.",
+       "lv": "Wat neemt de leraar? — Een boek."
+      },
+      {
+       "id": "g1.6",
+       "lv": "Het verschil zie je aan de woordvolgorde. Vraagt *who* naar het onderwerp, dan volgt het werkwoord direct. Vraagt *who* naar het lijdend voorwerp of naar ‘aan wie’, dan heb je *is*, *are*, *do* of *does* nodig en daarna de persoon."
+      },
+      {
+       "id": "g1.7",
+       "en": "Who loves the child? — The mother.",
+       "lv": "Wie houdt van het kind? — De moeder."
+      },
+      {
+       "id": "g1.8",
+       "en": "Who does the mother love? — The child.",
+       "lv": "Van wie houdt de moeder? — Van het kind."
+      }
+     ]
+    },
+    {
+     "title": "2. *him*, *her*, *it*",
+     "id": "g-him",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Een zelfstandig naamwoord verandert niet achter het werkwoord, maar de woorden *he* en *she* wel: *he* → *him*, *she* → *her*. Over een ding zeg je ook hier *it*."
+      },
+      {
+       "id": "g2.2",
+       "en": "The father praises him.",
+       "lv": "De vader prijst hem. (de jongen)"
+      },
+      {
+       "id": "g2.3",
+       "en": "The mother loves her.",
+       "lv": "De moeder houdt van haar. (het meisje)"
+      },
+      {
+       "id": "g2.4",
+       "en": "The father takes it.",
+       "lv": "De vader neemt het. (het boek)"
+      }
+     ]
+    },
+    {
+     "title": "3. *sit* — zitten",
+     "id": "g-sent",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "I sit",
+       "lv": "ik zit"
+      },
+      {
+       "id": "g3.2",
+       "en": "you sit",
+       "lv": "jij zit"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she sits",
+       "lv": "hij / zij zit"
+      },
+      {
+       "id": "g3.4",
+       "en": "we sit",
+       "lv": "wij zitten"
+      },
+      {
+       "id": "g3.5",
+       "en": "you sit",
+       "lv": "jullie zitten"
+      },
+      {
+       "id": "g3.6",
+       "en": "they sit",
+       "lv": "zij zitten"
+      },
+      {
+       "id": "g3.7",
+       "lv": "Zit iemand nu, op dit moment, dan zeg je: *I am sitting*, *she is sitting*. Voor -ing schrijf je een dubbele t."
+      }
+     ]
+    },
+    {
+     "title": "4. *ask* — vragen",
+     "id": "g-ask",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "In het Nederlands vraag je iets aan iemand. In het Engels zet je de persoon direct achter *ask*, zonder *to*."
+      },
+      {
+       "id": "g4.2",
+       "en": "Who is the teacher asking?",
+       "lv": "Aan wie vraagt de leraar iets?"
+      },
+      {
+       "id": "g4.3",
+       "en": "The teacher is asking the pupil.",
+       "lv": "De leraar vraagt iets aan de leerling."
+      }
+     ]
+    },
+    {
+     "title": "5. Eén woord voor man en vrouw",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Veel woorden voor personen hebben één vorm voor mannen en vrouwen. Over wie het gaat, begrijp je uit *he* of *she*."
+      },
+      {
+       "id": "g5.2",
+       "en": "the teacher",
+       "lv": "de leraar, de lerares"
+      },
+      {
+       "id": "g5.3",
+       "en": "the pupil",
+       "lv": "de leerling, de leerlinge"
+      },
+      {
+       "id": "g5.4",
+       "en": "the boy, the girl",
+       "lv": "de jongen, het meisje — hier zijn de woorden verschillend"
+      }
+     ]
+    },
+    {
+     "title": "6. *well* en *good*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*well* en *badly* zeggen hoe iemand iets doet: *She answers well.* — Zij antwoordt goed. *good* en *bad* zeggen hoe iemand of iets is: *a good pupil* — een goede leerling. In het Nederlands gebruik je voor allebei ‘goed’ en ‘slecht’, in het Engels niet."
+      },
+      {
+       "id": "g6.2",
+       "lv": "Over een kind betekent *good* ook ‘braaf’. Je kunt ook *well-behaved* zeggen — braaf, goed opgevoed."
+      }
+     ]
+    },
+    {
+     "title": "7. Woordvolgorde",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "In een mededelende zin is de volgorde meestal: onderwerp — werkwoord — de rest. Het woord *then* kan aan het begin van de zin staan of voor het werkwoord. Ook als het vooraan staat, blijft in het Engels het onderwerp voor het werkwoord staan."
+      },
+      {
+       "id": "g7.2",
+       "en": "Then the girl goes out and works.",
+       "lv": "Dan gaat het meisje naar buiten en werkt."
+      },
+      {
+       "id": "g7.3",
+       "en": "The girl then goes out and works.",
+       "lv": "Het meisje gaat dan naar buiten en werkt."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Vertaal",
+   "intro": "Zeg het in het Engels. Daarna zie je op het kaartje het antwoord.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Van wie houdt de vader? (een persoon)",
+       "en": "Who does the father love?",
+       "also": [
+        "Whom does the father love?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Wie prijst de lerares? (een persoon)",
+       "en": "Who is the teacher praising?",
+       "also": [
+        "Whom is the teacher praising?",
+        "Who's the teacher praising?",
+        "Who does the teacher praise?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Wat neem jij?",
+       "en": "What are you taking?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Aan wie vraag jij iets?",
+       "en": "Who are you asking?",
+       "also": [
+        "Whom are you asking?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Wie berispt de leraar? (een persoon)",
+       "en": "Who is the teacher scolding?",
+       "also": [
+        "Whom is the teacher scolding?",
+        "Who's the teacher scolding?",
+        "Who does the teacher scold?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "De leraar vraagt iets aan de leerling.",
+       "en": "The teacher is asking the pupil.",
+       "also": [
+        "The teacher asks the pupil."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Hoe antwoordt de leerling?",
+       "en": "How is the pupil answering?",
+       "also": [
+        "How does the pupil answer?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "De leerling antwoordt slecht.",
+       "en": "The pupil is answering badly.",
+       "also": [
+        "The pupil answers badly."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Antwoordt de leerlinge slecht?",
+       "en": "Is the pupil answering badly?",
+       "also": [
+        "Does the pupil answer badly?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Nee, de leerlinge antwoordt niet slecht, zij antwoordt goed.",
+       "en": "No, the pupil is not answering badly; she is answering well.",
+       "also": [
+        "No, the pupil isn't answering badly; she's answering well."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Het meisje neemt de pen, het potlood en het mes.",
+       "en": "The girl is taking the pen, the pencil and the knife.",
+       "also": [
+        "The girl is taking a pen, a pencil and a knife.",
+        "The girl takes the pen, the pencil and the knife."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Zij legt het mes en de pen neer.",
+       "en": "She is putting down the knife and the pen.",
+       "also": [
+        "She's putting down the knife and the pen.",
+        "She is putting the knife and the pen down.",
+        "She puts down the knife and the pen."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Het meisje gaat naar buiten en werkt.",
+       "en": "The girl goes out and works.",
+       "also": [
+        "The girl is going out and working.",
+        "The girl goes outside and works."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Hoe is het kind?",
+       "en": "What is the child like?",
+       "also": [
+        "What's the child like?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Het kind is braaf.",
+       "en": "The child is good.",
+       "also": [
+        "The child is well-behaved."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "De vader en de moeder houden van het kind.",
+       "en": "The father and the mother love the child.",
+       "also": [
+        "The father and mother love the child."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

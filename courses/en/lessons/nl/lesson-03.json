@@ -1,0 +1,591 @@
+{
+ "id": "lesson3",
+ "title": "Les 3",
+ "subtitle": "Dialogen, woorden, uitspraak, grammatica en vertalen",
+ "intro": "Derde les: dialogen, woorden, uitspraak, grammatica en vertalen.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogen / zinnen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Who is doing sums and drawing? We are doing sums and drawing.",
+       "lv": "Wie rekent en tekent? Wij rekenen en tekenen."
+      },
+      {
+       "id": "d.2",
+       "en": "Who is coming? Paul and Anna are coming.",
+       "lv": "Wie komt er? Paul en Anna komen."
+      },
+      {
+       "id": "d.3",
+       "en": "What is here? There is a table here.",
+       "lv": "Wat staat hier? Hier staat een tafel."
+      },
+      {
+       "id": "d.4",
+       "en": "What is there? There is a bench there.",
+       "lv": "Wat staat daar? Daar staat een bank."
+      },
+      {
+       "id": "d.5",
+       "en": "What is here? There is a book here.",
+       "lv": "Wat ligt hier? Hier ligt een boek."
+      },
+      {
+       "id": "d.6",
+       "en": "What is there? There is an exercise book there.",
+       "lv": "Wat ligt daar? Daar ligt een schrift."
+      },
+      {
+       "id": "d.7",
+       "en": "What is hanging here? A picture is hanging here.",
+       "lv": "Wat hangt hier? Hier hangt een schilderij."
+      },
+      {
+       "id": "d.8",
+       "en": "What is hanging there? A board is hanging there.",
+       "lv": "Wat hangt daar? Daar hangt een schoolbord."
+      },
+      {
+       "id": "d.9",
+       "en": "What is the book like? The book is thick.",
+       "lv": "Hoe is het boek? Het boek is dik."
+      },
+      {
+       "id": "d.10",
+       "en": "What is the exercise book like? The exercise book is thin.",
+       "lv": "Hoe is het schrift? Het schrift is dun."
+      },
+      {
+       "id": "d.11",
+       "en": "What is the bench like? The bench is low.",
+       "lv": "Hoe is de bank? De bank is laag."
+      },
+      {
+       "id": "d.12",
+       "en": "What is the table like? The table is high.",
+       "lv": "Hoe is de tafel? De tafel is hoog."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Woorden",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "who",
+       "lv": "wie (over een persoon)",
+       "ipa": "hoe:"
+      },
+      {
+       "id": "v.2",
+       "en": "what",
+       "lv": "wat (over een ding)",
+       "ipa": "wot"
+      },
+      {
+       "id": "v.3",
+       "en": "here",
+       "lv": "hier",
+       "ipa": "hiea"
+      },
+      {
+       "id": "v.4",
+       "en": "there",
+       "lv": "daar",
+       "ipa": "dhè:"
+      },
+      {
+       "id": "v.5",
+       "en": "the table",
+       "lv": "de tafel",
+       "ipa": "dhe TEEJbl"
+      },
+      {
+       "id": "v.6",
+       "en": "a table",
+       "lv": "de tafel",
+       "ipa": "e TEEJbl"
+      },
+      {
+       "id": "v.7",
+       "en": "the bench",
+       "lv": "de bank",
+       "ipa": "dhe bentsj"
+      },
+      {
+       "id": "v.8",
+       "en": "a bench",
+       "lv": "de bank",
+       "ipa": "e bentsj"
+      },
+      {
+       "id": "v.9",
+       "en": "there is",
+       "lv": "er is, er zijn",
+       "ipa": "dhè:r iz"
+      },
+      {
+       "id": "v.10",
+       "en": "is there a book here?",
+       "lv": "is er hier een boek?",
+       "ipa": "iz dhè:r e boek hiea"
+      },
+      {
+       "id": "v.11",
+       "en": "the book",
+       "lv": "het boek",
+       "ipa": "dhe boek"
+      },
+      {
+       "id": "v.12",
+       "en": "a book",
+       "lv": "het boek",
+       "ipa": "e boek"
+      },
+      {
+       "id": "v.13",
+       "en": "hang",
+       "lv": "hangen",
+       "ipa": "hèng"
+      },
+      {
+       "id": "v.14",
+       "en": "hangs",
+       "lv": "hangt",
+       "ipa": "hèngz"
+      },
+      {
+       "id": "v.15",
+       "en": "the picture",
+       "lv": "het schilderij",
+       "ipa": "dhe PIKtsja"
+      },
+      {
+       "id": "v.16",
+       "en": "a picture",
+       "lv": "het schilderij",
+       "ipa": "e PIKtsja"
+      },
+      {
+       "id": "v.17",
+       "en": "the board",
+       "lv": "het schoolbord",
+       "ipa": "dhe bood"
+      },
+      {
+       "id": "v.18",
+       "en": "a board",
+       "lv": "het schoolbord",
+       "ipa": "e bood"
+      },
+      {
+       "id": "v.19",
+       "en": "what is it like?",
+       "lv": "hoe is het? hoe ziet het eruit?",
+       "ipa": "wot iz it lajk"
+      },
+      {
+       "id": "v.20",
+       "en": "is",
+       "lv": "is",
+       "ipa": "iz"
+      },
+      {
+       "id": "v.21",
+       "en": "thick",
+       "lv": "dik",
+       "ipa": "thik"
+      },
+      {
+       "id": "v.22",
+       "en": "the exercise book",
+       "lv": "het schrift",
+       "ipa": "dhie EKsesajz boek"
+      },
+      {
+       "id": "v.23",
+       "en": "an exercise book",
+       "lv": "het schrift",
+       "ipa": "en EKsesajz boek"
+      },
+      {
+       "id": "v.24",
+       "en": "thin",
+       "lv": "dun",
+       "ipa": "thin"
+      },
+      {
+       "id": "v.25",
+       "en": "low",
+       "lv": "laag",
+       "ipa": "loow"
+      },
+      {
+       "id": "v.26",
+       "en": "high",
+       "lv": "hoog",
+       "ipa": "haj"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uitspraak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "De letters th hebben twee klanken. Bij allebei zet je de punt van je tong tegen je boventanden en laat je de lucht stromen. Zonder stem (th tussen haakjes) lijkt de klank op een gelispelde s: *thick* (thik), *thin* (thin). Met stem (dh tussen haakjes): *the* (dhe), *there* (dhè:)."
+      },
+      {
+       "id": "i.2",
+       "lv": "De letter h aan het begin van een woord spreek je meestal uit, net als in het Nederlands: *here* (hiea), *hang* (hèng). In het woord *who* spreek je de letter w niet uit: (hoe:)."
+      },
+      {
+       "id": "i.3",
+       "lv": "De letters gh in het woord *high* spreek je niet uit: (haj)."
+      },
+      {
+       "id": "i.4",
+       "lv": "De letter r hoor je in de Britse uitspraak niet aan het eind van een woord en voor een medeklinker: *here* (hiea), *board* (bood). Begint het volgende woord met een klinker, dan hoor je de r wel: *there is* (dhè:r iz)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatica",
+   "groups": [
+    {
+     "title": "1. Het onderwerp",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Het onderwerp geeft antwoord op de vraag *who?* of *what?*. Met *who* vraag je naar personen, met *what* naar dingen."
+      },
+      {
+       "id": "g1.2",
+       "en": "Who is singing? — She is singing.",
+       "lv": "Wie zingt? — Zij zingt."
+      },
+      {
+       "id": "g1.3",
+       "en": "What is here? — There is a book here.",
+       "lv": "Wat ligt hier? — Hier ligt een boek."
+      }
+     ]
+    },
+    {
+     "title": "2. De lidwoorden",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "In het Engels hebben zelfstandige naamwoorden geen geslacht; er is geen verschil zoals tussen ‘de’ en ‘het’. Voor een zelfstandig naamwoord staat meestal een lidwoord. Het bepaald lidwoord is *the* (de, het), het onbepaald lidwoord is *a* of *an* (een)."
+      },
+      {
+       "id": "g2.2",
+       "en": "the book — the books",
+       "lv": "bepaald lidwoord: het boek — de boeken"
+      },
+      {
+       "id": "g2.3",
+       "en": "the table — the tables",
+       "lv": "bepaald lidwoord: de tafel — de tafels"
+      },
+      {
+       "id": "g2.4",
+       "en": "a book — some books",
+       "lv": "onbepaald lidwoord: een boek — enkele boeken"
+      },
+      {
+       "id": "g2.5",
+       "en": "an exercise book — some exercise books",
+       "lv": "*an* gebruik je voor een klinker: een schrift — enkele schriften"
+      },
+      {
+       "id": "g2.6",
+       "lv": "*a* en *an* gebruik je alleen in het enkelvoud. Meer over lidwoorden vind je op de grammaticapagina ‘Lidwoorden’."
+      }
+     ]
+    },
+    {
+     "title": "3. Eigennamen",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Voor namen van personen gebruik je geen lidwoord."
+      },
+      {
+       "id": "g3.2",
+       "en": "Jack is playing, but Mary is singing.",
+       "lv": "Jack speelt, maar Mary zingt."
+      }
+     ]
+    },
+    {
+     "title": "4. De plaats van het werkwoord",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "In een mededelende zin komt eerst het onderwerp en dan het werkwoord. De woorden *here* en *there* — hier en daar — staan meestal aan het eind van de zin."
+      },
+      {
+       "id": "g4.2",
+       "en": "A picture is hanging here.",
+       "lv": "Hier hangt een schilderij."
+      },
+      {
+       "id": "g4.3",
+       "en": "The picture is hanging here.",
+       "lv": "Het schilderij hangt hier."
+      }
+     ]
+    },
+    {
+     "title": "5. *there is* en *there are*",
+     "id": "g-there",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "In het Nederlands zeg je vaak dat een ding ergens staat, ligt of hangt. In het Engels zeg je meestal gewoon *there is* — er is, er staat, er ligt."
+      },
+      {
+       "id": "g5.2",
+       "en": "There is a table here.",
+       "lv": "Hier staat een tafel."
+      },
+      {
+       "id": "g5.3",
+       "en": "There is a book here.",
+       "lv": "Hier ligt een boek."
+      },
+      {
+       "id": "g5.4",
+       "lv": "Het woord *there* aan het begin van de zin betekent niet ‘daar’, maar ‘er’. Wil je ‘daar’ zeggen, dan zet je aan het eind van de zin nog een keer *there*: *There is a bench there.* — Daar staat een bank."
+      },
+      {
+       "id": "g5.5",
+       "lv": "Als een ding hangt, kun je *is hanging* zeggen."
+      },
+      {
+       "id": "g5.6",
+       "en": "A board is hanging there.",
+       "lv": "Daar hangt een schoolbord."
+      },
+      {
+       "id": "g5.7",
+       "lv": "Na *there is* gebruik je meestal *a* of *an*, niet *the*. In het meervoud zeg je *there are*: *There are two books here.* — Hier liggen twee boeken."
+      },
+      {
+       "id": "g5.8",
+       "lv": "In een vraag staan *is* en *are* op de eerste plaats: *Is there a book here?* — Ligt hier een boek?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Vertaal",
+   "intro": "Zeg in het Engels wat er nu, op dit moment, gebeurt. Daarna zie je op het kaartje het antwoord.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Reken jij?",
+       "en": "Are you doing sums?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Nee, ik reken niet, ik teken.",
+       "en": "No, I am not doing sums; I am drawing.",
+       "also": [
+        "No, I'm not doing sums; I'm drawing."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Wat staat daar? (een ding)",
+       "en": "What is there?",
+       "also": [
+        "What's there?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Daar staat een tafel.",
+       "en": "There is a table there.",
+       "also": [
+        "There's a table there."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Wat ligt hier? (een ding)",
+       "en": "What is here?",
+       "also": [
+        "What's here?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Hier ligt een boek.",
+       "en": "There is a book here.",
+       "also": [
+        "There's a book here.",
+        "Here is a book.",
+        "Here's a book."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Is het boek dun?",
+       "en": "Is the book thin?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Nee, het boek is dik.",
+       "en": "No, the book is thick."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Wat is dun?",
+       "en": "What is thin?",
+       "also": [
+        "What's thin?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Het schrift is dun.",
+       "en": "The exercise book is thin."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Hoe is de bank?",
+       "en": "What is the bench like?",
+       "also": [
+        "What's the bench like?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "De bank is laag.",
+       "en": "The bench is low."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Hoe is de tafel?",
+       "en": "What is the table like?",
+       "also": [
+        "What's the table like?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "De tafel is hoog.",
+       "en": "The table is high."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Ligt daar een schrift?",
+       "en": "Is there an exercise book there?"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Ja, daar ligt een schrift.",
+       "en": "Yes, there is an exercise book there.",
+       "also": [
+        "Yes, there's an exercise book there."
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Komt Paul?",
+       "en": "Is Paul coming?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Nee, Paul komt niet, hij staat.",
+       "en": "No, Paul is not coming; he is standing.",
+       "also": [
+        "No, Paul isn't coming; he's standing."
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Wat hangt hier?",
+       "en": "What is hanging here?",
+       "also": [
+        "What's hanging here?"
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Hier hangt een schilderij.",
+       "en": "A picture is hanging here.",
+       "also": [
+        "There is a picture hanging here.",
+        "There's a picture hanging here."
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Wat hangt daar?",
+       "en": "What is hanging there?",
+       "also": [
+        "What's hanging there?"
+       ]
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Daar hangt een schoolbord.",
+       "en": "A board is hanging there.",
+       "also": [
+        "There is a board hanging there.",
+        "There's a board hanging there."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

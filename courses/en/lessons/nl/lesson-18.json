@@ -1,0 +1,861 @@
+{
+ "id": "lesson18",
+ "title": "Les 18",
+ "subtitle": "waarheen? / waar?, to / into / onto, in / on / at",
+ "intro": "Achttiende les: where? (waarheen? en waar?), de voorzetsels to, into, onto en in, on, at.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekst / Lezen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Where are you going?",
+       "lv": "Waar ga jij heen?"
+      },
+      {
+       "id": "d.2",
+       "en": "I am going to the table.",
+       "lv": "Ik ga naar de tafel."
+      },
+      {
+       "id": "d.3",
+       "en": "Where are you standing?",
+       "lv": "Waar sta jij?"
+      },
+      {
+       "id": "d.4",
+       "en": "I am standing at the table.",
+       "lv": "Ik sta bij de tafel."
+      },
+      {
+       "id": "d.5",
+       "en": "What are you carrying?",
+       "lv": "Wat draag jij?"
+      },
+      {
+       "id": "d.6",
+       "en": "I am carrying a basket of apples.",
+       "lv": "Ik draag een mand met appels."
+      },
+      {
+       "id": "d.7",
+       "en": "Where are you putting the basket?",
+       "lv": "Waar zet jij de mand neer?"
+      },
+      {
+       "id": "d.8",
+       "en": "I am putting the basket on the bench.",
+       "lv": "Ik zet de mand op de bank."
+      },
+      {
+       "id": "d.9",
+       "en": "Where is the basket?",
+       "lv": "Waar staat de mand?"
+      },
+      {
+       "id": "d.10",
+       "en": "The basket is on the bench.",
+       "lv": "De mand staat op de bank."
+      },
+      {
+       "id": "d.11",
+       "en": "There is a small basket on the floor.",
+       "lv": "Op de vloer staat een mandje."
+      },
+      {
+       "id": "d.12",
+       "en": "Where are you putting the ten apples?",
+       "lv": "Waar leg jij de tien appels neer?"
+      },
+      {
+       "id": "d.13",
+       "en": "I am putting the ten apples into the small basket.",
+       "lv": "Ik leg de tien appels in het mandje."
+      },
+      {
+       "id": "d.14",
+       "en": "Where are the apples?",
+       "lv": "Waar liggen de appels?"
+      },
+      {
+       "id": "d.15",
+       "en": "The apples are in the small basket.",
+       "lv": "De appels liggen in het mandje."
+      },
+      {
+       "id": "d.16",
+       "en": "There is a bucket of water on the floor.",
+       "lv": "Op de vloer staat een emmer met water."
+      },
+      {
+       "id": "d.17",
+       "en": "Pour the water into the jug!",
+       "lv": "Giet het water in de kruik!"
+      },
+      {
+       "id": "d.18",
+       "en": "Where are you pouring the water?",
+       "lv": "Waar giet jij het water in?"
+      },
+      {
+       "id": "d.19",
+       "en": "I am pouring the water into the jug.",
+       "lv": "Ik giet het water in de kruik."
+      },
+      {
+       "id": "d.20",
+       "en": "Where is the water now?",
+       "lv": "Waar is het water nu?"
+      },
+      {
+       "id": "d.21",
+       "en": "The water is in the jug now.",
+       "lv": "Het water zit nu in de kruik."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Woordjes",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "where … (to)?",
+       "lv": "waarheen?",
+       "ipa": "wè: … (toe)"
+      },
+      {
+       "id": "v.2",
+       "en": "where?",
+       "lv": "waar?",
+       "ipa": "wè:"
+      },
+      {
+       "id": "v.3",
+       "en": "carry",
+       "lv": "dragen",
+       "ipa": "KÈri"
+      },
+      {
+       "id": "v.4",
+       "en": "I carry",
+       "lv": "ik draag",
+       "ipa": "aj KÈri"
+      },
+      {
+       "id": "v.5",
+       "en": "you carry",
+       "lv": "jij draagt",
+       "ipa": "joe: KÈri"
+      },
+      {
+       "id": "v.6",
+       "en": "he / she carries",
+       "lv": "hij / zij draagt",
+       "ipa": "hie / sjie KÈriz"
+      },
+      {
+       "id": "v.7",
+       "en": "the basket",
+       "lv": "de mand",
+       "ipa": "dhe BAAskit"
+      },
+      {
+       "id": "v.8",
+       "en": "the baskets",
+       "lv": "de manden",
+       "ipa": "dhe BAAskits"
+      },
+      {
+       "id": "v.9",
+       "en": "the small basket",
+       "lv": "het mandje",
+       "ipa": "dhe smool BAAskit"
+      },
+      {
+       "id": "v.10",
+       "en": "put",
+       "lv": "neerzetten, neerleggen",
+       "ipa": "poet"
+      },
+      {
+       "id": "v.11",
+       "en": "I put",
+       "lv": "ik zet neer",
+       "ipa": "aj poet"
+      },
+      {
+       "id": "v.12",
+       "en": "put in, put into",
+       "lv": "erin doen, erin steken",
+       "ipa": "poet in, poet INtoe"
+      },
+      {
+       "id": "v.13",
+       "en": "the water",
+       "lv": "het water",
+       "ipa": "dhe WOOta"
+      },
+      {
+       "id": "v.14",
+       "en": "pour",
+       "lv": "gieten",
+       "ipa": "poo"
+      },
+      {
+       "id": "v.15",
+       "en": "the jug",
+       "lv": "de kruik, de kan",
+       "ipa": "dhe dzjagh"
+      },
+      {
+       "id": "v.16",
+       "en": "the jugs",
+       "lv": "de kruiken, de kannen",
+       "ipa": "dhe dzjaghz"
+      },
+      {
+       "id": "v.17",
+       "en": "now",
+       "lv": "nu",
+       "ipa": "nau"
+      },
+      {
+       "id": "v.18",
+       "en": "at, by",
+       "lv": "bij, naast",
+       "ipa": "èt, baj"
+      },
+      {
+       "id": "v.19",
+       "en": "in",
+       "lv": "in (waar?)",
+       "ipa": "in"
+      },
+      {
+       "id": "v.27",
+       "en": "into",
+       "lv": "in (waarheen?)",
+       "ipa": "INtoe"
+      },
+      {
+       "id": "v.20",
+       "en": "on, onto",
+       "lv": "op",
+       "ipa": "on, ONtoe"
+      },
+      {
+       "id": "v.21",
+       "en": "to",
+       "lv": "naar (richting)",
+       "ipa": "toe"
+      },
+      {
+       "id": "v.22",
+       "en": "the table",
+       "lv": "de tafel",
+       "ipa": "dhe TEEJbl"
+      },
+      {
+       "id": "v.23",
+       "en": "the bench",
+       "lv": "de bank",
+       "ipa": "dhe bentsj"
+      },
+      {
+       "id": "v.24",
+       "en": "the floor",
+       "lv": "de vloer",
+       "ipa": "dhe floo"
+      },
+      {
+       "id": "v.25",
+       "en": "the bucket",
+       "lv": "de emmer",
+       "ipa": "dhe BAkit"
+      },
+      {
+       "id": "v.26",
+       "en": "the school bag",
+       "lv": "de schooltas",
+       "ipa": "dhe skoe:l bègh"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatica",
+   "groups": [
+    {
+     "title": "Waarheen? en waar? — *where?*",
+     "id": "g-where",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "*where?* betekent in het Engels zowel ‘waarheen?’ als ‘waar?’. Het verschil zie je aan het werkwoord en het voorzetsel: voor een richting *to*, *into*, *onto*, voor een plaats *in*, *on*, *at*."
+      },
+      {
+       "id": "g1.2",
+       "lv": "‘Waarheen?’ vraag je in het Engels net zo als ‘waar?’: *Where are you going?* — Waar ga je heen? In een gesprek hoor je soms *to* aan het eind, maar dat kun je beter niet zeggen."
+      }
+     ]
+    },
+    {
+     "title": "Waarheen? — *to*",
+     "id": "g-to",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Geeft het werkwoord een richting aan (ergens heen gaan, komen, rennen), dan gebruik je *to*."
+      },
+      {
+       "id": "g2.1",
+       "en": "I am going to the table.",
+       "lv": "Ik ga naar de tafel."
+      },
+      {
+       "id": "g2.2",
+       "en": "The children are going to the forest.",
+       "lv": "De kinderen gaan naar het bos."
+      },
+      {
+       "id": "g2.3",
+       "en": "The farmer is going to the kitchen.",
+       "lv": "De boerin gaat naar de keuken."
+      }
+     ]
+    },
+    {
+     "title": "Waar? — *in*, *on*, *at*",
+     "id": "g-in",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Geeft het werkwoord een plaats aan, dan gebruik je *in* (in, binnen), *on* (op) of *at* (bij, aan)."
+      },
+      {
+       "id": "g3.1",
+       "en": "The basket is on the bench.",
+       "lv": "De mand staat op de bank."
+      },
+      {
+       "id": "g3.2",
+       "en": "The apples are in the small basket.",
+       "lv": "De appels liggen in het mandje."
+      },
+      {
+       "id": "g3.3",
+       "en": "I am standing at the table.",
+       "lv": "Ik sta bij de tafel."
+      }
+     ]
+    },
+    {
+     "title": "Neerzetten, in iets doen, in iets gieten",
+     "id": "g-put",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Komt iets ergens in terecht, dan zeg je *into*; komt het ergens op terecht, dan zeg je *onto*. Na *put* is *in* of *on* vaak genoeg."
+      },
+      {
+       "id": "g4.2",
+       "en": "I am putting the basket on the bench.",
+       "lv": "Ik zet de mand op de bank."
+      },
+      {
+       "id": "g4.3",
+       "en": "I am pouring the water into the jug.",
+       "lv": "Ik giet het water in de kruik."
+      },
+      {
+       "id": "g4.4",
+       "en": "I am putting the exercise books into the school bag.",
+       "lv": "Ik doe de schriften in de schooltas."
+      },
+      {
+       "id": "g4.5",
+       "en": "The dog is jumping onto the bench.",
+       "lv": "De hond springt op de bank."
+      }
+     ]
+    },
+    {
+     "title": "*at*, *by* en *on top of*",
+     "id": "g-by",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "at the table",
+       "lv": "bij de tafel"
+      },
+      {
+       "id": "g5.2",
+       "en": "by the tree",
+       "lv": "bij de boom"
+      },
+      {
+       "id": "g5.3",
+       "en": "on top of the wardrobe",
+       "lv": "op de kast"
+      },
+      {
+       "id": "g5.4",
+       "lv": "*by* betekent ‘bij, naast’. *on top of* gebruik je als je duidelijk wilt zeggen dat iets helemaal bovenop ligt of staat."
+      }
+     ]
+    },
+    {
+     "title": "Werkwoorden bij waarheen?",
+     "id": "g-virz",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "Deze werkwoorden geven vaak een richting aan: erna komt *to*, *into* of *onto*."
+      },
+      {
+       "id": "g6.1",
+       "en": "go",
+       "lv": "gaan"
+      },
+      {
+       "id": "g6.2",
+       "en": "come",
+       "lv": "komen"
+      },
+      {
+       "id": "g6.3",
+       "en": "run",
+       "lv": "rennen"
+      },
+      {
+       "id": "g6.4",
+       "en": "fly",
+       "lv": "vliegen"
+      },
+      {
+       "id": "g6.5",
+       "en": "jump",
+       "lv": "springen"
+      },
+      {
+       "id": "g6.6",
+       "en": "climb",
+       "lv": "naar boven gaan, klimmen"
+      }
+     ]
+    },
+    {
+     "title": "Werkwoorden bij waar?",
+     "id": "g-vieta",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Deze werkwoorden geven vaak een plaats aan: erna komt *in*, *on* of *at*."
+      },
+      {
+       "id": "g7.1",
+       "en": "be",
+       "lv": "zijn, zich bevinden"
+      },
+      {
+       "id": "g7.2",
+       "en": "work",
+       "lv": "werken"
+      },
+      {
+       "id": "g7.3",
+       "en": "live",
+       "lv": "wonen, leven"
+      },
+      {
+       "id": "g7.4",
+       "en": "sit",
+       "lv": "zitten"
+      },
+      {
+       "id": "g7.5",
+       "en": "play",
+       "lv": "spelen"
+      },
+      {
+       "id": "g7.6",
+       "en": "stand",
+       "lv": "staan"
+      }
+     ]
+    },
+    {
+     "title": "Zonder *to*",
+     "id": "g-home",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Voor *home* (naar huis), *here* (hierheen) en *there* (daarheen) gebruik je geen *to* om een richting aan te geven: *I am going home.* — Ik ga naar huis. *Come here!* — Kom hier!"
+      }
+     ]
+    },
+    {
+     "title": "Stofnamen",
+     "id": "g-viela",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Stofnamen staan meestal zonder lidwoord."
+      },
+      {
+       "id": "g9.2",
+       "en": "I drink milk.",
+       "lv": "Ik drink melk."
+      },
+      {
+       "id": "g9.3",
+       "en": "There is water in the bucket.",
+       "lv": "In de emmer zit water."
+      },
+      {
+       "id": "g9.4",
+       "lv": "Gaat het over een bepaalde hoeveelheid van een stof, dan gebruik je *the*."
+      },
+      {
+       "id": "g9.5",
+       "en": "I am pouring the water into the jug.",
+       "lv": "Ik giet het water in de kruik."
+      },
+      {
+       "id": "g9.6",
+       "lv": "Een bak, mand of emmer met inhoud noem je met *of*: *a basket of apples* — een mand met appels, *a bucket of water* — een emmer met water."
+      }
+     ]
+    },
+    {
+     "title": "*in* + plaats in het Nederlands",
+     "id": "g-lok",
+     "items": [
+      {
+       "id": "g10.1",
+       "lv": "*in* + plaats is in het Nederlands meestal ook ‘in’."
+      },
+      {
+       "id": "g10.2",
+       "en": "in the bucket",
+       "lv": "in de emmer"
+      },
+      {
+       "id": "g10.3",
+       "en": "in the room",
+       "lv": "in de kamer"
+      }
+     ]
+    },
+    {
+     "title": "*put* en *carry*",
+     "id": "g-putf",
+     "items": [
+      {
+       "id": "g11.0",
+       "lv": "Bij *put* wordt de letter t voor -ing verdubbeld: *putting*. Bij *carry* verandert de y na *he* en *she* in ie: *he carries*."
+      },
+      {
+       "id": "g11.1",
+       "en": "I put",
+       "lv": "ik zet neer"
+      },
+      {
+       "id": "g11.2",
+       "en": "you put",
+       "lv": "jij zet neer"
+      },
+      {
+       "id": "g11.3",
+       "en": "he / she puts",
+       "lv": "hij / zij zet neer"
+      },
+      {
+       "id": "g11.4",
+       "en": "we put",
+       "lv": "wij zetten neer"
+      },
+      {
+       "id": "g11.5",
+       "en": "you put",
+       "lv": "jullie zetten neer"
+      },
+      {
+       "id": "g11.6",
+       "en": "they put",
+       "lv": "zij zetten neer"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uitspraak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "In het woord *where* spreek je de letter h niet uit: *where* (wè:)."
+      },
+      {
+       "id": "i.2",
+       "lv": "De letter u in het woord *put* klinkt als een korte oe, maar in de woorden *jug* en *bucket* als een korte a: *put* (poet), *jug* (dzjagh), *bucket* (BAkit)."
+      },
+      {
+       "id": "i.3",
+       "lv": "De letter j klinkt als dzj, niet als de Nederlandse j: *jug* (dzjagh), *jump* (dzjamp)."
+      },
+      {
+       "id": "i.4",
+       "lv": "De letters our in het woord *pour* klinken als een lange oo: *pour* (poo)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Aan het eind van het woord *climb* spreek je de b niet uit: *climb* (klajm)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Oefening",
+   "intro": "Waar gaat iemand heen? — *to*. Waar zet iemand iets neer? — *on*. Waar is het? — *in*, *on*, *at* of *by*. Beantwoord de vraag.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "Where is the girl going? (the forest, the garden, the meadow, the yard) → The girl is going to the forest, to the garden, to the meadow, to the yard.",
+       "lv": "vraag → antwoord"
+      },
+      {
+       "id": "u.2",
+       "en": "Where is she playing? (the forest, the garden, the meadow, the yard) → She is playing in the forest, in the garden, in the meadow, in the yard.",
+       "lv": "vraag → antwoord"
+      },
+      {
+       "id": "u.3",
+       "en": "Where is the farmer going? (the kitchen, the room, the hall, the cellar) → The farmer is going to the kitchen, to the room, to the hall, to the cellar.",
+       "lv": "vraag → antwoord"
+      },
+      {
+       "id": "u.4",
+       "en": "Where is she working? (the kitchen, the room, the hall, the cellar) → She is working in the kitchen, in the room, in the hall, in the cellar.",
+       "lv": "vraag → antwoord"
+      },
+      {
+       "id": "u.5",
+       "en": "Where are you putting the plate? (the bench, the chair, the table, the windowsill) → I am putting the plate on the bench, on the chair, on the table, on the windowsill.",
+       "lv": "vraag → antwoord"
+      },
+      {
+       "id": "u.6",
+       "en": "Where is the plate? (the bench, the chair, the table, the windowsill) → The plate is on the bench, on the chair, on the table, on the windowsill.",
+       "lv": "vraag → antwoord"
+      },
+      {
+       "id": "u.7",
+       "en": "Where is the man going? (this window, that table, the wall, the tree) → The man is going to this window, to that table, to the wall, to the tree.",
+       "lv": "vraag → antwoord"
+      },
+      {
+       "id": "u.8",
+       "en": "Where is the man standing? (this window, that table, the wall, the tree) → The man is standing at this window, at that table, by the wall, by the tree.",
+       "lv": "vraag → antwoord"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Vertaal",
+   "intro": "Zeg het in het Engels. Daarna zie je op het kaartje het antwoord.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Waar gaat de conciërge heen?",
+       "en": "Where is the caretaker going?",
+       "also": [
+        "Where's the caretaker going?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Hij gaat de kamer in.",
+       "en": "He is going into the room.",
+       "also": [
+        "He's going into the room.",
+        "He is going to the room."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Waar werkt hij?",
+       "en": "Where is he working?",
+       "also": [
+        "Where's he working?",
+        "Where does he work?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Hij werkt in de kamer.",
+       "en": "He is working in the room.",
+       "also": [
+        "He's working in the room.",
+        "He works in the room."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "De man zet de bank bij het raam.",
+       "en": "The man is putting the bench by the window.",
+       "also": [
+        "The man is putting the bench at the window.",
+        "The man is putting the bench next to the window."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "De bank staat bij het raam.",
+       "en": "The bench is by the window.",
+       "also": [
+        "The bench is at the window.",
+        "The bench is next to the window."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "De kinderen gaan naar het bos.",
+       "en": "The children are going to the forest.",
+       "also": [
+        "The children are going into the forest."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Zij plukken bessen in het bos.",
+       "en": "They are picking berries in the forest.",
+       "also": [
+        "They're picking berries in the forest."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Zij vinden in het bos veel bessen.",
+       "en": "They are finding a lot of berries in the forest.",
+       "also": [
+        "They're finding a lot of berries in the forest.",
+        "They find a lot of berries in the forest.",
+        "They find many berries in the forest."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "De moeder zet de mand op de kast.",
+       "en": "The mother is putting the basket on top of the wardrobe.",
+       "also": [
+        "The mother is putting the basket on the wardrobe."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "De mand staat op de kast.",
+       "en": "The basket is on top of the wardrobe.",
+       "also": [
+        "The basket is on the wardrobe."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "De leerling doet de schriften in de schooltas.",
+       "en": "The pupil is putting the exercise books into the school bag.",
+       "also": [
+        "The pupil is putting the exercise books in the school bag.",
+        "The pupil is putting his exercise books into his school bag."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Waar zijn de schriften?",
+       "en": "Where are the exercise books?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "De schriften zitten nu in de schooltas.",
+       "en": "The exercise books are in the school bag now.",
+       "also": [
+        "The exercise books are now in the school bag.",
+        "Now the exercise books are in the school bag."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Waar gaat de leraar heen?",
+       "en": "Where is the teacher going?",
+       "also": [
+        "Where's the teacher going?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Hij gaat de klas in.",
+       "en": "He is going into the classroom.",
+       "also": [
+        "He's going into the classroom.",
+        "He is going to the classroom."
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Waar zit de leraar?",
+       "en": "Where is the teacher sitting?",
+       "also": [
+        "Where's the teacher sitting?"
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "De leraar zit in de klas.",
+       "en": "The teacher is sitting in the classroom."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

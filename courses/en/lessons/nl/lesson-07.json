@@ -1,0 +1,479 @@
+{
+ "id": "lesson7",
+ "title": "Les 7",
+ "subtitle": "De gebiedende wijs, de beleefde aanspreekvorm en het meervoud",
+ "intro": "Zevende les: de gebiedende wijs, de beleefde aanspreekvorm en het meervoud.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogen / zinnen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Jack, sing a song! What are you doing? I am singing a song.",
+       "lv": "Jack, zing een lied! Wat doe jij? Ik zing een lied."
+      },
+      {
+       "id": "d.2",
+       "en": "Jack and Helen, sing a song! What are you doing? We are singing a song.",
+       "lv": "Jack en Helen, zing een lied! Wat doen jullie? Wij zingen een lied."
+      },
+      {
+       "id": "d.3",
+       "en": "Mrs Miller, please sing a song! What are you doing? I am singing a song.",
+       "lv": "Mevrouw Miller, zingt u alstublieft een lied! Wat doet u? Ik zing een lied."
+      },
+      {
+       "id": "d.4",
+       "en": "Jack, count the plates! What is Jack doing? He is counting the plates.",
+       "lv": "Jack, tel de borden! Wat doet Jack? Hij telt de borden."
+      },
+      {
+       "id": "d.5",
+       "en": "Jack and Helen, count the plates! What are Jack and Helen doing? They are counting the plates.",
+       "lv": "Jack en Helen, tel de borden! Wat doen Jack en Helen? Zij tellen de borden."
+      },
+      {
+       "id": "d.6",
+       "en": "Mrs Miller, please count the plates!",
+       "lv": "Mevrouw Miller, telt u alstublieft de borden!"
+      },
+      {
+       "id": "d.7",
+       "en": "Jack, open the window! What is Jack doing? He is opening the window.",
+       "lv": "Jack, open het raam! Wat doet Jack? Hij opent het raam."
+      },
+      {
+       "id": "d.8",
+       "en": "Jack and Helen, open the windows! What are Jack and Helen doing? They are opening the windows.",
+       "lv": "Jack en Helen, open de ramen! Wat doen Jack en Helen? Zij openen de ramen."
+      },
+      {
+       "id": "d.9",
+       "en": "Mrs Miller, please open all the windows!",
+       "lv": "Mevrouw Miller, opent u alstublieft alle ramen!"
+      },
+      {
+       "id": "d.10",
+       "en": "Mrs Miller is opening all the windows.",
+       "lv": "Mevrouw Miller opent alle ramen."
+      },
+      {
+       "id": "d.0",
+       "lv": "Als je iets laat zien of benoemt, zeg je in het Engels over één ding *This is …* en over meer dingen *These are …*. In het Nederlands zeg je ‘dit is’ en ‘dit zijn’."
+      },
+      {
+       "id": "d.11",
+       "en": "This is the mirror. These are the mirrors.",
+       "lv": "Dit is de spiegel. Dit zijn de spiegels."
+      },
+      {
+       "id": "d.12",
+       "en": "This is the cloth. These are the cloths.",
+       "lv": "Dit is de doek. Dit zijn de doeken."
+      },
+      {
+       "id": "d.13",
+       "en": "This is the spade. These are the spades.",
+       "lv": "Dit is de spade. Dit zijn de spaden."
+      },
+      {
+       "id": "d.14",
+       "en": "This is the broom. These are the brooms.",
+       "lv": "Dit is de bezem. Dit zijn de bezems."
+      },
+      {
+       "id": "d.15",
+       "en": "This is the dustpan. These are the dustpans.",
+       "lv": "Dit is het stofblik. Dit zijn de stofblikken."
+      },
+      {
+       "id": "d.16",
+       "en": "This is the bowl. These are the bowls.",
+       "lv": "Dit is de kom. Dit zijn de kommen."
+      },
+      {
+       "id": "d.17",
+       "en": "This is the room. These are the rooms.",
+       "lv": "Dit is de kamer. Dit zijn de kamers."
+      },
+      {
+       "id": "d.18",
+       "en": "This is the bank. These are the banks.",
+       "lv": "Dit is de oever. Dit zijn de oevers."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Woorden",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "sing",
+       "lv": "zingen",
+       "ipa": "sing"
+      },
+      {
+       "id": "v.2",
+       "en": "sing!",
+       "lv": "zing!",
+       "ipa": "sing"
+      },
+      {
+       "id": "v.3",
+       "en": "sing!",
+       "lv": "zing! (tegen meer personen)",
+       "ipa": "sing"
+      },
+      {
+       "id": "v.4",
+       "en": "please sing!",
+       "lv": "zingt u alstublieft! (beleefd)",
+       "ipa": "pliez sing"
+      },
+      {
+       "id": "v.5",
+       "en": "the song",
+       "lv": "het lied",
+       "ipa": "dhe song"
+      },
+      {
+       "id": "v.6",
+       "en": "you",
+       "lv": "u",
+       "ipa": "joe:"
+      },
+      {
+       "id": "v.7",
+       "en": "count",
+       "lv": "tellen",
+       "ipa": "kaunt"
+      },
+      {
+       "id": "v.8",
+       "en": "Mrs Miller",
+       "lv": "mevrouw Miller",
+       "ipa": "MIsiz MIla"
+      },
+      {
+       "id": "v.9",
+       "en": "open",
+       "lv": "openen",
+       "ipa": "OOWpen"
+      },
+      {
+       "id": "v.10",
+       "en": "the window",
+       "lv": "het raam",
+       "ipa": "dhe WINdoow"
+      },
+      {
+       "id": "v.11",
+       "en": "all",
+       "lv": "alle",
+       "ipa": "ool"
+      },
+      {
+       "id": "v.12",
+       "en": "the mirror",
+       "lv": "de spiegel",
+       "ipa": "dhe MIra"
+      },
+      {
+       "id": "v.13",
+       "en": "the cloth",
+       "lv": "de doek",
+       "ipa": "dhe kloth"
+      },
+      {
+       "id": "v.14",
+       "en": "the spade",
+       "lv": "de spade (om mee te graven)",
+       "ipa": "dhe speejd"
+      },
+      {
+       "id": "v.15",
+       "en": "the broom",
+       "lv": "de bezem",
+       "ipa": "dhe broe:m"
+      },
+      {
+       "id": "v.16",
+       "en": "the dustpan",
+       "lv": "het stofblik (voor stof en vuil)",
+       "ipa": "dhe DASTpèn"
+      },
+      {
+       "id": "v.17",
+       "en": "the bowl",
+       "lv": "de kom",
+       "ipa": "dhe boowl"
+      },
+      {
+       "id": "v.18",
+       "en": "the room",
+       "lv": "de kamer",
+       "ipa": "dhe roe:m"
+      },
+      {
+       "id": "v.19",
+       "en": "the bank",
+       "lv": "de oever (van een rivier); hetzelfde woord betekent ook ‘bank’ (voor geld)",
+       "ipa": "dhe bènk"
+      },
+      {
+       "id": "v.20",
+       "en": "please",
+       "lv": "alsjeblieft, alstublieft",
+       "ipa": "pliez"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uitspraak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "De twee letters oo in de woorden *broom* (broe:m) en *room* (roe:m) spreek je uit als een lange oe:, niet als de Nederlandse oo."
+      },
+      {
+       "id": "i.2",
+       "lv": "De letters ow in de woorden *window* (WINdoow) en *bowl* (boowl) spreek je uit als oow. In het woord *now* (nau) klinken ze als au."
+      },
+      {
+       "id": "i.3",
+       "lv": "Een onbeklemtoonde er en or aan het eind van een langer woord spreek je uit als een korte a, en de r hoor je niet: *Miller* (MIla), *mirror* (MIra)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatica",
+   "groups": [
+    {
+     "title": "1. De gebiedende wijs voor één persoon",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "De gebiedende wijs is in het Engels de basisvorm van het werkwoord. Er is geen uitgang en het woord *you* zeg je niet."
+      },
+      {
+       "id": "g1.2",
+       "en": "sing!, count!, open!, answer!",
+       "lv": "zing!, tel!, open!, antwoord!"
+      },
+      {
+       "id": "g1.3",
+       "lv": "Er zijn bijna geen uitzonderingen: ook werkwoorden die in de tegenwoordige tijd veranderen, hebben in de gebiedende wijs de basisvorm (*he goes*, maar *Go!*)."
+      },
+      {
+       "id": "g1.4",
+       "en": "come!, go!, do!, go out!",
+       "lv": "kom!, ga!, doe!, ga naar buiten!"
+      }
+     ]
+    },
+    {
+     "title": "2. De gebiedende wijs voor meer personen",
+     "id": "g-vos",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "De gebiedende wijs voor meer personen is precies hetzelfde. Tegen wie je het zegt, begrijp je uit de aanspreking: *Jack, sing!* — Jack, zing! *Jack and Helen, sing!* — Jack en Helen, zing!"
+      },
+      {
+       "id": "g2.2",
+       "en": "sing!, count!, open!, answer!, come!, go!",
+       "lv": "zing!, tel!, open!, antwoord!, kom!, ga! (jullie)"
+      }
+     ]
+    },
+    {
+     "title": "3. De beleefde gebiedende wijs",
+     "id": "g-usted",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Een speciale beleefdheidsvorm zoals ‘zingt u’ bestaat niet. Om iets beleefd te vragen, voeg je *please* toe — alsjeblieft, alstublieft. Aan het begin van de zin komt er geen komma achter, maar aan het eind staat er wel een komma voor *please*."
+      },
+      {
+       "id": "g3.2",
+       "en": "Please sing! Sing, please!",
+       "lv": "Zingt u alstublieft!"
+      },
+      {
+       "id": "g3.3",
+       "en": "Please open the window! Open the window, please!",
+       "lv": "Opent u alstublieft het raam!"
+      },
+      {
+       "id": "g3.4",
+       "lv": "In een aanspreking betekent *Mrs* met een achternaam ‘mevrouw’ en *Mr* met een achternaam ‘meneer’: *Mrs Miller* — mevrouw Miller, *Mr Miller* — meneer Miller. Er staat geen lidwoord voor."
+      }
+     ]
+    },
+    {
+     "title": "4. De ontkennende gebiedende wijs: *don't*",
+     "id": "g-dont",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Als iemand iets niet mag of niet hoeft te doen, zet je *don't* voor het werkwoord. De volledige vorm is *do not*."
+      },
+      {
+       "id": "g4.2",
+       "en": "Don't sing! Don't open the window!",
+       "lv": "Zing niet! Open het raam niet!"
+      },
+      {
+       "id": "g4.3",
+       "en": "Please don't go!",
+       "lv": "Ga alsjeblieft niet weg! Gaat u alstublieft niet weg!"
+      }
+     ]
+    },
+    {
+     "title": "5. *count* — tellen",
+     "id": "g-contar",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "I count",
+       "lv": "ik tel"
+      },
+      {
+       "id": "g5.2",
+       "en": "you count",
+       "lv": "jij telt"
+      },
+      {
+       "id": "g5.3",
+       "en": "he / she counts",
+       "lv": "hij / zij telt"
+      },
+      {
+       "id": "g5.4",
+       "en": "we count",
+       "lv": "wij tellen"
+      },
+      {
+       "id": "g5.5",
+       "en": "you count",
+       "lv": "jullie tellen"
+      },
+      {
+       "id": "g5.6",
+       "en": "they count",
+       "lv": "zij tellen"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Oefening",
+   "intro": "Noem drie vormen van de gebiedende wijs: de gewone, de ontkennende en de beleefde.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "ask: Ask! / Don't ask! / Please ask!",
+       "lv": "vragen — vraag! / vraag niet! / vraagt u alstublieft!"
+      },
+      {
+       "id": "u.2",
+       "en": "answer: Answer! / Don't answer! / Please answer!",
+       "lv": "antwoorden — antwoord! / antwoord niet! / antwoordt u alstublieft!"
+      },
+      {
+       "id": "u.3",
+       "en": "praise: Praise him! / Don't praise him! / Please praise him!",
+       "lv": "prijzen — prijs hem! / prijs hem niet! / prijst u hem alstublieft!"
+      },
+      {
+       "id": "u.4",
+       "en": "love: Love him! / Don't love him! / Please love him!",
+       "lv": "houden van — houd van hem! / houd niet van hem! / houdt u alstublieft van hem!"
+      },
+      {
+       "id": "u.5",
+       "en": "count: Count! / Don't count! / Please count!",
+       "lv": "tellen — tel! / tel niet! / telt u alstublieft!"
+      },
+      {
+       "id": "u.6",
+       "en": "show: Show it! / Don't show it! / Please show it!",
+       "lv": "tonen — toon het! / toon het niet! / toont u het alstublieft!"
+      },
+      {
+       "id": "u.7",
+       "en": "draw: Draw! / Don't draw! / Please draw!",
+       "lv": "tekenen — teken! / teken niet! / tekent u alstublieft!"
+      },
+      {
+       "id": "u.8",
+       "en": "do sums: Do sums! / Don't do sums! / Please do sums!",
+       "lv": "rekenen — reken! / reken niet! / rekent u alstublieft!"
+      },
+      {
+       "id": "u.9",
+       "en": "work: Work! / Don't work! / Please work!",
+       "lv": "werken — werk! / werk niet! / werkt u alstublieft!"
+      },
+      {
+       "id": "u.10",
+       "en": "come: Come! / Don't come! / Please come!",
+       "lv": "komen — kom! / kom niet! / komt u alstublieft!"
+      },
+      {
+       "id": "u.11",
+       "en": "go: Go! / Don't go! / Please go!",
+       "lv": "gaan — ga! / ga niet! / gaat u alstublieft!"
+      },
+      {
+       "id": "u.12",
+       "en": "stand: Stand! / Don't stand! / Please stand!",
+       "lv": "staan — sta! / sta niet! / staat u alstublieft!"
+      },
+      {
+       "id": "u.13",
+       "en": "open: Open it! / Don't open it! / Please open it!",
+       "lv": "openen — open het! / open het niet! / opent u het alstublieft!"
+      },
+      {
+       "id": "u.14",
+       "en": "sing: Sing! / Don't sing! / Please sing!",
+       "lv": "zingen — zing! / zing niet! / zingt u alstublieft!"
+      },
+      {
+       "id": "u.15",
+       "en": "do: Do it! / Don't do it! / Please do it!",
+       "lv": "doen — doe het! / doe het niet! / doet u het alstublieft!"
+      },
+      {
+       "id": "u.16",
+       "en": "take: Take it! / Don't take it! / Please take it!",
+       "lv": "nemen — neem het! / neem het niet! / neemt u het alstublieft!"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

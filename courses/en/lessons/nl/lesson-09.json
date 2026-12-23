@@ -1,0 +1,620 @@
+{
+ "id": "lesson9",
+ "title": "Les 9",
+ "subtitle": "Meer dingen, this / that, enkelvoud en meervoud",
+ "intro": "Negende les: het meervoud van zelfstandige naamwoorden, de aanwijzende voornaamwoorden this, that, these en those, oefeningen en vertalen.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogen / zinnen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "There are several exercise books here.",
+       "lv": "Hier liggen verscheidene schriften."
+      },
+      {
+       "id": "d.2",
+       "en": "There are several pencils over there.",
+       "lv": "Daar liggen verscheidene potloden."
+      },
+      {
+       "id": "d.3",
+       "en": "I take an exercise book.",
+       "lv": "Ik neem een schrift."
+      },
+      {
+       "id": "d.4",
+       "en": "I open the exercise book.",
+       "lv": "Ik open het schrift."
+      },
+      {
+       "id": "d.5",
+       "en": "I also take a pencil.",
+       "lv": "Ik neem ook een potlood."
+      },
+      {
+       "id": "d.6",
+       "en": "I sharpen the pencil.",
+       "lv": "Ik slijp het potlood."
+      },
+      {
+       "id": "d.7",
+       "en": "I sit down and write slowly.",
+       "lv": "Ik ga zitten en schrijf langzaam."
+      },
+      {
+       "id": "d.8",
+       "en": "I write fast.",
+       "lv": "Ik schrijf snel."
+      },
+      {
+       "id": "d.9",
+       "en": "I am no longer writing.",
+       "lv": "Ik schrijf niet meer."
+      },
+      {
+       "id": "d.10",
+       "en": "I close the exercise book.",
+       "lv": "Ik doe het schrift dicht."
+      },
+      {
+       "id": "d.11",
+       "en": "I put down the pencil.",
+       "lv": "Ik leg het potlood neer."
+      },
+      {
+       "id": "d.12",
+       "en": "I am sitting calmly.",
+       "lv": "Ik zit rustig."
+      },
+      {
+       "id": "d.13",
+       "en": "This letter is long.",
+       "lv": "Deze brief is lang."
+      },
+      {
+       "id": "d.14",
+       "en": "This book is thick.",
+       "lv": "Dit boek is dik."
+      },
+      {
+       "id": "d.15",
+       "en": "This bowl is clean.",
+       "lv": "Deze kom is schoon."
+      },
+      {
+       "id": "d.16",
+       "en": "These letters are long.",
+       "lv": "Deze brieven zijn lang."
+      },
+      {
+       "id": "d.17",
+       "en": "That letter is short.",
+       "lv": "Die brief is kort."
+      },
+      {
+       "id": "d.18",
+       "en": "That book is thin.",
+       "lv": "Dat boek is dun."
+      },
+      {
+       "id": "d.19",
+       "en": "That bowl is dirty.",
+       "lv": "Die kom is vuil."
+      },
+      {
+       "id": "d.20",
+       "en": "Those letters are short.",
+       "lv": "Die brieven zijn kort."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Woorden",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "several",
+       "lv": "verscheidene",
+       "ipa": "SEVrel"
+      },
+      {
+       "id": "v.2",
+       "en": "also",
+       "lv": "ook",
+       "ipa": "OOLsoow"
+      },
+      {
+       "id": "v.3",
+       "en": "slowly",
+       "lv": "langzaam",
+       "ipa": "SLOOWli"
+      },
+      {
+       "id": "v.4",
+       "en": "fast",
+       "lv": "snel",
+       "ipa": "faast"
+      },
+      {
+       "id": "v.5",
+       "en": "more",
+       "lv": "meer",
+       "ipa": "moo"
+      },
+      {
+       "id": "v.6",
+       "en": "no longer",
+       "lv": "niet meer",
+       "ipa": "noow LONGgha"
+      },
+      {
+       "id": "v.7",
+       "en": "close",
+       "lv": "dichtdoen, sluiten",
+       "ipa": "kloowz"
+      },
+      {
+       "id": "v.8",
+       "en": "I close",
+       "lv": "ik doe dicht",
+       "ipa": "aj kloowz"
+      },
+      {
+       "id": "v.9",
+       "en": "calmly",
+       "lv": "rustig",
+       "ipa": "KAAMli"
+      },
+      {
+       "id": "v.10",
+       "en": "this",
+       "lv": "deze, dit",
+       "ipa": "dhis"
+      },
+      {
+       "id": "v.11",
+       "en": "that",
+       "lv": "die, dat (verder weg)",
+       "ipa": "dhèt"
+      },
+      {
+       "id": "v.11a",
+       "en": "these",
+       "lv": "deze (meervoud)",
+       "ipa": "dhiez"
+      },
+      {
+       "id": "v.11b",
+       "en": "those",
+       "lv": "die (meervoud, verder weg)",
+       "ipa": "dhoowz"
+      },
+      {
+       "id": "v.12",
+       "en": "the letter",
+       "lv": "de brief",
+       "ipa": "dhe LEta"
+      },
+      {
+       "id": "v.13",
+       "en": "the letters",
+       "lv": "de brieven",
+       "ipa": "dhe LEtaz"
+      },
+      {
+       "id": "v.14",
+       "en": "long",
+       "lv": "lang",
+       "ipa": "long"
+      },
+      {
+       "id": "v.15",
+       "en": "short",
+       "lv": "kort",
+       "ipa": "sjoot"
+      },
+      {
+       "id": "v.16",
+       "en": "clean",
+       "lv": "schoon",
+       "ipa": "klien"
+      },
+      {
+       "id": "v.17",
+       "en": "dirty",
+       "lv": "vuil",
+       "ipa": "DEUti"
+      },
+      {
+       "id": "v.18",
+       "lv": "De letter l in het woord *calmly* (KAAMli) spreek je niet uit."
+      },
+      {
+       "id": "v.19",
+       "lv": "De letter t in de woorden *letter* (LEta) en *dirty* (DEUti) spreek je duidelijk uit, maar de r hoor je niet."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatica",
+   "groups": [
+    {
+     "title": "Aanwijzende voornaamwoorden",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "*this* (deze, dit) wijst naar iets wat dichtbij is, *that* (die, dat) naar iets wat verder weg is. Er is geen verschil tussen de-woorden en het-woorden: *this* is zowel ‘deze’ als ‘dit’. In het meervoud wordt *this* vervangen door *these* en *that* door *those*."
+      },
+      {
+       "id": "g1.2",
+       "en": "this — these",
+       "lv": "deze, dit — deze"
+      },
+      {
+       "id": "g1.3",
+       "en": "that — those",
+       "lv": "die, dat — die"
+      },
+      {
+       "id": "g1.4",
+       "lv": "Let op de lengte van de klinker: *this* (dhis) heeft een korte i, *these* (dhiez) een lange ie."
+      }
+     ]
+    },
+    {
+     "title": "Enkelvoud",
+     "id": "g-vsk",
+     "items": [
+      {
+       "id": "g2.1",
+       "en": "this pencil",
+       "lv": "dit potlood"
+      },
+      {
+       "id": "g2.2",
+       "en": "that rubber",
+       "lv": "die gum"
+      },
+      {
+       "id": "g2.3",
+       "en": "this exercise book",
+       "lv": "dit schrift"
+      },
+      {
+       "id": "g2.4",
+       "lv": "Achter het werkwoord verandert de vorm niet: *I take this pencil.* — Ik neem dit potlood."
+      }
+     ]
+    },
+    {
+     "title": "Meervoud",
+     "id": "g-dsk",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "these pencils",
+       "lv": "deze potloden"
+      },
+      {
+       "id": "g3.2",
+       "en": "those rubbers",
+       "lv": "die gummen"
+      },
+      {
+       "id": "g3.3",
+       "en": "these exercise books",
+       "lv": "deze schriften"
+      },
+      {
+       "id": "g3.4",
+       "lv": "In het meervoud veranderen beide woorden en ook het werkwoord: *This letter is long.* — *These letters are long.*"
+      }
+     ]
+    },
+    {
+     "title": "Geen lidwoord",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Staat er *this*, *that*, *these*, *those*, *many*, *several*, *some* of een getal voor het zelfstandig naamwoord, dan gebruik je meestal geen lidwoord. Na *all* staat vaak *the*, als het over bepaalde dingen gaat."
+      },
+      {
+       "id": "g4.2",
+       "en": "many exercise books, several children, some books",
+       "lv": "veel schriften, verscheidene kinderen, enkele boeken"
+      },
+      {
+       "id": "g4.3",
+       "en": "this pupil, that girl, this window, those knives",
+       "lv": "deze leerling, dat meisje, dit raam, die messen"
+      },
+      {
+       "id": "g4.4",
+       "en": "all the pencils",
+       "lv": "alle potloden"
+      }
+     ]
+    },
+    {
+     "title": "*close* — dichtdoen",
+     "id": "g-cerrar",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "I close",
+       "lv": "ik doe dicht"
+      },
+      {
+       "id": "g5.2",
+       "en": "you close",
+       "lv": "jij doet dicht"
+      },
+      {
+       "id": "g5.3",
+       "en": "he / she closes",
+       "lv": "hij / zij doet dicht"
+      },
+      {
+       "id": "g5.4",
+       "en": "we close",
+       "lv": "wij doen dicht"
+      },
+      {
+       "id": "g5.5",
+       "en": "you close",
+       "lv": "jullie doen dicht"
+      },
+      {
+       "id": "g5.6",
+       "en": "they close",
+       "lv": "zij doen dicht"
+      },
+      {
+       "id": "g5.7",
+       "lv": "De vorm *closes* spreek je uit met twee lettergrepen: (KLOOWziz)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Oefening",
+   "intro": "Verander de zin: 1) hij, 2) wij, 3) het zelfstandig naamwoord in het meervoud.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "I take an exercise book. → He takes an exercise book. → We take an exercise book. → I take some exercise books.",
+       "lv": "ik → hij → wij → zelfstandig naamwoord in het meervoud"
+      },
+      {
+       "id": "u.2",
+       "en": "I open the exercise book. → He opens the exercise book. → We open the exercise book. → I open the exercise books.",
+       "lv": "ik → hij → wij → zelfstandig naamwoord in het meervoud"
+      },
+      {
+       "id": "u.3",
+       "en": "I also take a pencil. → He also takes a pencil. → We also take a pencil. → I also take some pencils.",
+       "lv": "ik → hij → wij → zelfstandig naamwoord in het meervoud"
+      },
+      {
+       "id": "u.4",
+       "en": "I sharpen the pencil. → He sharpens the pencil. → We sharpen the pencil. → I sharpen the pencils.",
+       "lv": "ik → hij → wij → zelfstandig naamwoord in het meervoud"
+      },
+      {
+       "id": "u.5",
+       "en": "I sit down and write slowly. → He sits down and writes slowly. → We sit down and write slowly.",
+       "lv": "ik → hij → wij (in deze zin staat geen zelfstandig naamwoord dat je in het meervoud kunt zetten)"
+      },
+      {
+       "id": "u.6",
+       "en": "I write fast. → He writes fast. → We write fast.",
+       "lv": "ik → hij → wij (in deze zin staat geen zelfstandig naamwoord dat je in het meervoud kunt zetten)"
+      },
+      {
+       "id": "u.7",
+       "en": "I close the exercise book. → He closes the exercise book. → We close the exercise book. → I close the exercise books.",
+       "lv": "ik → hij → wij → zelfstandig naamwoord in het meervoud"
+      },
+      {
+       "id": "u.8",
+       "en": "I put down the pencil. → He puts down the pencil. → We put down the pencil. → I put down the pencils.",
+       "lv": "ik → hij → wij → zelfstandig naamwoord in het meervoud"
+      },
+      {
+       "id": "u.9",
+       "en": "I am sitting calmly. → He is sitting calmly. → We are sitting calmly.",
+       "lv": "ik → hij → wij (in deze zin staat geen zelfstandig naamwoord dat je in het meervoud kunt zetten)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Vertaal",
+   "intro": "Zeg het in het Engels. Daarna zie je op het kaartje het antwoord.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Het meisje gaat zitten en schrijft een brief.",
+       "en": "The girl sits down and writes a letter.",
+       "also": [
+        "The girl is sitting down and writing a letter."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Is de brief kort?",
+       "en": "Is the letter short?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Nee, de brief is niet kort, hij is lang.",
+       "en": "No, the letter is not short; it is long.",
+       "also": [
+        "No, the letter isn't short; it's long."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Wat doen jullie?",
+       "en": "What are you doing?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Wij zitten en lezen.",
+       "en": "We are sitting and reading.",
+       "also": [
+        "We're sitting and reading."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Paul, ga zitten en lees!",
+       "en": "Paul, sit down and read!"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Meneer, gaat u zitten en leest u!",
+       "en": "Sir, sit down and read!"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Hoe schrijven de kinderen?",
+       "en": "How do the children write?",
+       "also": [
+        "How are the children writing?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Schrijven zij snel of langzaam?",
+       "en": "Do they write fast or slowly?",
+       "also": [
+        "Do they write quickly or slowly?",
+        "Are they writing fast or slowly?",
+        "Are they writing quickly or slowly?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Zij schrijven heel langzaam.",
+       "en": "They write very slowly.",
+       "also": [
+        "They are writing very slowly.",
+        "They're writing very slowly."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Hoe is dit bord?",
+       "en": "What is this plate like?",
+       "also": [
+        "What's this plate like?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Dit bord is niet schoon, het is vuil.",
+       "en": "This plate is not clean; it is dirty.",
+       "also": [
+        "This plate isn't clean; it's dirty."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Zijn de brieven lang of kort?",
+       "en": "Are the letters long or short?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Anna, slijp dit potlood!",
+       "en": "Anna, sharpen this pencil!"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Meneer, slijpt u alstublieft dit potlood!",
+       "en": "Sir, please sharpen this pencil!",
+       "also": [
+        "Sir, sharpen this pencil, please!"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Leg dat potlood neer!",
+       "en": "Put down that pencil!",
+       "also": [
+        "Put that pencil down!"
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Doe het raam dicht!",
+       "en": "Close the window!",
+       "also": [
+        "Shut the window!"
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Wat doet het meisje ten slotte?",
+       "en": "What does the girl finally do?",
+       "also": [
+        "What is the girl finally doing?",
+        "What's the girl finally doing?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Zij doet het raam dicht en gaat naar buiten.",
+       "en": "She closes the window and goes out.",
+       "also": [
+        "She closes the window and goes outside.",
+        "She shuts the window and goes out.",
+        "She is closing the window and going out.",
+        "She's closing the window and going out."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

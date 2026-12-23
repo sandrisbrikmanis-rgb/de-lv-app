@@ -1,0 +1,801 @@
+{
+ "id": "lesson12",
+ "title": "Les 12",
+ "subtitle": "De trappen van vergelijking, than / as ... as, leeftijd, bijvoeglijke naamwoorden en kleuren",
+ "intro": "Twaalfde les: de trappen van vergelijking, than en as ... as, leeftijd, bijvoeglijke naamwoorden en kleuren.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogen / zinnen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "What is your name? My name is Jack Pitt.",
+       "lv": "Hoe heet jij? Ik heet Jack Pitt."
+      },
+      {
+       "id": "d.2",
+       "en": "How many brothers do you have, Jack? I have one brother.",
+       "lv": "Hoeveel broers heb jij, Jack? Ik heb één broer."
+      },
+      {
+       "id": "d.3",
+       "en": "What is his name? His name is Max.",
+       "lv": "Hoe heet hij? Hij heet Max."
+      },
+      {
+       "id": "d.4",
+       "en": "Is Max tall? No, he is shorter than me.",
+       "lv": "Is Max groot? Nee, hij is kleiner dan ik."
+      },
+      {
+       "id": "d.5",
+       "en": "How old are you? I am twelve years old.",
+       "lv": "Hoe oud ben jij? Ik ben twaalf jaar."
+      },
+      {
+       "id": "d.6",
+       "en": "How old is Max? Max is ten years old.",
+       "lv": "Hoe oud is Max? Max is tien jaar."
+      },
+      {
+       "id": "d.7",
+       "en": "How many sisters do you have? I have two sisters.",
+       "lv": "Hoeveel zussen heb jij? Ik heb twee zussen."
+      },
+      {
+       "id": "d.8",
+       "en": "What are their names? Their names are Ella and Ivy.",
+       "lv": "Hoe heten zij? Zij heten Ella en Ivy."
+      },
+      {
+       "id": "d.9",
+       "en": "Ivy is older than me; she is thirteen years old.",
+       "lv": "Ivy is ouder dan ik; zij is dertien jaar."
+      },
+      {
+       "id": "d.10",
+       "en": "She is as old as my cousin.",
+       "lv": "Zij is even oud als mijn neef."
+      },
+      {
+       "id": "d.11",
+       "en": "Who is the oldest? The grandmother is the oldest.",
+       "lv": "Wie is het oudst? De grootmoeder is het oudst."
+      },
+      {
+       "id": "d.12",
+       "en": "Who is older, Mrs Miller or the teacher?",
+       "lv": "Wie is ouder, mevrouw Miller of de leraar?"
+      },
+      {
+       "id": "d.13",
+       "en": "Mrs Miller is as old as the teacher.",
+       "lv": "Mevrouw Miller is even oud als de leraar."
+      },
+      {
+       "id": "d.14",
+       "en": "Who is the youngest? Ella is the youngest.",
+       "lv": "Wie is het jongst? Ella is het jongst."
+      },
+      {
+       "id": "d.15",
+       "en": "The brother is lazy, but the sister is hard-working.",
+       "lv": "De broer is lui, maar de zus is ijverig."
+      },
+      {
+       "id": "d.16",
+       "en": "The pupil is short, but the teacher is tall.",
+       "lv": "De leerling is klein, maar de leraar is groot."
+      },
+      {
+       "id": "d.17",
+       "en": "The pupil is young, but the teacher is old.",
+       "lv": "De leerlinge is jong, maar de lerares is oud."
+      },
+      {
+       "id": "d.18",
+       "en": "The son is healthy, but the daughter is ill.",
+       "lv": "De zoon is gezond, maar de dochter is ziek."
+      },
+      {
+       "id": "d.19",
+       "en": "The pen is blue; the pencil is brown.",
+       "lv": "De pen is blauw, het potlood is bruin."
+      },
+      {
+       "id": "d.20",
+       "en": "The ruler is yellow; the rubber is grey.",
+       "lv": "De liniaal is geel, de gum is grijs."
+      },
+      {
+       "id": "d.21",
+       "en": "The tree is green; the flower is red.",
+       "lv": "De boom is groen, de bloem is rood."
+      },
+      {
+       "id": "d.22",
+       "en": "The ink is black; the chalk is white.",
+       "lv": "De inkt is zwart, het krijt is wit."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Woorden",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "be called",
+       "lv": "heten",
+       "ipa": "bie koold"
+      },
+      {
+       "id": "v.2",
+       "en": "what is your name?",
+       "lv": "hoe heet jij?",
+       "ipa": "wot iz joo neejm"
+      },
+      {
+       "id": "v.3",
+       "en": "my name is",
+       "lv": "ik heet",
+       "ipa": "maj neejm iz"
+      },
+      {
+       "id": "v.4",
+       "en": "the pit",
+       "lv": "de kuil",
+       "ipa": "dhe pit"
+      },
+      {
+       "id": "v.5",
+       "en": "how many?",
+       "lv": "hoeveel?",
+       "ipa": "hau MEni"
+      },
+      {
+       "id": "v.6",
+       "en": "tall",
+       "lv": "groot, lang (van lichaamslengte)",
+       "ipa": "tool"
+      },
+      {
+       "id": "v.7",
+       "en": "short",
+       "lv": "klein (van lichaamslengte)",
+       "ipa": "sjoot"
+      },
+      {
+       "id": "v.8",
+       "en": "shorter than me",
+       "lv": "kleiner dan ik",
+       "ipa": "SJOOta dhèn mie"
+      },
+      {
+       "id": "v.9",
+       "en": "older",
+       "lv": "ouder",
+       "ipa": "OOWLda"
+      },
+      {
+       "id": "v.10",
+       "en": "young",
+       "lv": "jong",
+       "ipa": "jang"
+      },
+      {
+       "id": "v.11",
+       "en": "younger",
+       "lv": "jonger",
+       "ipa": "JANGgha"
+      },
+      {
+       "id": "v.12",
+       "en": "as old as",
+       "lv": "even oud als",
+       "ipa": "èz oowld èz"
+      },
+      {
+       "id": "v.13",
+       "en": "my",
+       "lv": "mijn",
+       "ipa": "maj"
+      },
+      {
+       "id": "v.14",
+       "en": "the cousin",
+       "lv": "de neef (ook: de nicht)",
+       "ipa": "dhe KAZen"
+      },
+      {
+       "id": "v.15",
+       "en": "the oldest",
+       "lv": "de oudste",
+       "ipa": "dhie OOWLdist"
+      },
+      {
+       "id": "v.16",
+       "en": "the youngest",
+       "lv": "de jongste",
+       "ipa": "dhe JANGghist"
+      },
+      {
+       "id": "v.17",
+       "en": "lazy",
+       "lv": "lui",
+       "ipa": "LEEJzi"
+      },
+      {
+       "id": "v.18",
+       "en": "hard-working",
+       "lv": "ijverig",
+       "ipa": "haad WEUking"
+      },
+      {
+       "id": "v.19",
+       "en": "blue",
+       "lv": "blauw",
+       "ipa": "bloe:"
+      },
+      {
+       "id": "v.20",
+       "en": "brown",
+       "lv": "bruin",
+       "ipa": "braun"
+      },
+      {
+       "id": "v.21",
+       "en": "yellow",
+       "lv": "geel",
+       "ipa": "JELoow"
+      },
+      {
+       "id": "v.22",
+       "en": "the ruler",
+       "lv": "de liniaal",
+       "ipa": "dhe ROE:la"
+      },
+      {
+       "id": "v.23",
+       "en": "grey",
+       "lv": "grijs",
+       "ipa": "ghreej"
+      },
+      {
+       "id": "v.24",
+       "en": "the tree",
+       "lv": "de boom",
+       "ipa": "dhe trie"
+      },
+      {
+       "id": "v.25",
+       "en": "green",
+       "lv": "groen",
+       "ipa": "ghrien"
+      },
+      {
+       "id": "v.26",
+       "en": "the flower",
+       "lv": "de bloem",
+       "ipa": "dhe FLAUa"
+      },
+      {
+       "id": "v.27",
+       "en": "red",
+       "lv": "rood",
+       "ipa": "red"
+      },
+      {
+       "id": "v.28",
+       "en": "the ink",
+       "lv": "de inkt",
+       "ipa": "dhie ink"
+      },
+      {
+       "id": "v.29",
+       "en": "the chalk",
+       "lv": "het krijt",
+       "ipa": "dhe tsjook"
+      },
+      {
+       "id": "v.30",
+       "en": "white",
+       "lv": "wit",
+       "ipa": "wajt"
+      },
+      {
+       "id": "v.31",
+       "en": "black",
+       "lv": "zwart",
+       "ipa": "blèk"
+      },
+      {
+       "id": "v.32",
+       "en": "the son, the daughter",
+       "lv": "de zoon, de dochter",
+       "ipa": "dhe san, dhe DOOta"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uitspraak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "De letter o in het woord *old* spreek je uit als oow: (oowld). Zo klinkt ook ow aan het eind van het woord *yellow*: (JELoow)."
+      },
+      {
+       "id": "i.2",
+       "lv": "In het woord *chalk* spreek je de letter l niet uit: (tsjook). In het woord *white* spreek je de h niet uit: (wajt), en in het woord *daughter* spreek je gh niet uit: (DOOta)."
+      },
+      {
+       "id": "i.3",
+       "lv": "In het woord *young* staat aan het eind alleen de klank ng (jang), maar in de woorden *younger* en *youngest* hoor je daarna ook nog een harde g, zoals in ‘goal’: (JANGgha), (JANGghist)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatica",
+   "groups": [
+    {
+     "title": "De vergrotende trap",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Korte bijvoeglijke naamwoorden krijgen -er. Voor langere woorden zet je *more* (meer). Je vergelijkt met *than* (dan)."
+      },
+      {
+       "id": "g1.2",
+       "en": "tall — taller",
+       "lv": "groot — groter"
+      },
+      {
+       "id": "g1.3",
+       "en": "short — shorter",
+       "lv": "kort, klein — korter, kleiner"
+      },
+      {
+       "id": "g1.4",
+       "en": "big — bigger",
+       "lv": "groot — groter (de g wordt verdubbeld)"
+      },
+      {
+       "id": "g1.5",
+       "en": "lazy — lazier",
+       "lv": "lui — luier (de y wordt een i)"
+      },
+      {
+       "id": "g1.6",
+       "en": "hard-working — more hard-working",
+       "lv": "ijverig — ijveriger"
+      },
+      {
+       "id": "g1.7",
+       "en": "Max is shorter than me.",
+       "lv": "Max is kleiner dan ik."
+      },
+      {
+       "id": "g1.8",
+       "lv": "In een gesprek zeg je *than me*. Je kunt ook *than I am* zeggen — dan ik ben."
+      }
+     ]
+    },
+    {
+     "title": "Gelijkheid: *as ... as*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Gelijkheid druk je uit met *as ... as* (even ... als). Het bijvoeglijk naamwoord blijft in de stellende trap, de gewone vorm."
+      },
+      {
+       "id": "g2.2",
+       "en": "Ivy is as tall as my cousin.",
+       "lv": "Ivy is even groot als mijn neef."
+      },
+      {
+       "id": "g2.3",
+       "en": "Ivy is as old as my cousin.",
+       "lv": "Ivy is even oud als mijn neef."
+      },
+      {
+       "id": "g2.4",
+       "en": "Max is not as tall as Ralph.",
+       "lv": "Max is niet zo groot als Ralph."
+      }
+     ]
+    },
+    {
+     "title": "De overtreffende trap",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "De overtreffende trap maak je met *the* en de uitgang -est: *the tallest*. Voor langere woorden zet je *the most*: *the most hard-working*."
+      },
+      {
+       "id": "g3.2",
+       "en": "Ella is the youngest.",
+       "lv": "Ella is het jongst."
+      },
+      {
+       "id": "g3.3",
+       "en": "The grandmother is the oldest.",
+       "lv": "De grootmoeder is het oudst."
+      }
+     ]
+    },
+    {
+     "title": "Leeftijd",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Bij leeftijd gebruik je in het Engels, net als in het Nederlands, geen *have*, maar *am*, *is* of *are*."
+      },
+      {
+       "id": "g4.2",
+       "en": "I am ten years old.",
+       "lv": "Ik ben tien jaar."
+      },
+      {
+       "id": "g4.3",
+       "en": "Ivy is older than me.",
+       "lv": "Ivy is ouder dan ik."
+      }
+     ]
+    },
+    {
+     "title": "Onregelmatige trappen van vergelijking",
+     "id": "g-irr",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "good — better — the best",
+       "lv": "goed — beter — het best"
+      },
+      {
+       "id": "g5.2",
+       "en": "bad — worse — the worst",
+       "lv": "slecht — slechter — het slechtst"
+      },
+      {
+       "id": "g5.3",
+       "en": "much / many — more — the most",
+       "lv": "veel — meer — het meest"
+      },
+      {
+       "id": "g5.4",
+       "en": "little — less — the least",
+       "lv": "weinig — minder — het minst"
+      },
+      {
+       "id": "g5.5",
+       "en": "far — further — the furthest",
+       "lv": "ver — verder — het verst"
+      }
+     ]
+    },
+    {
+     "title": "Kleuren",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Kleuren zijn bijvoeglijke naamwoorden en veranderen in het Engels niet: *the red flower* — de rode bloem, *the red flowers* — de rode bloemen."
+      },
+      {
+       "id": "g6.2",
+       "en": "What colour is the flower? It is red.",
+       "lv": "Welke kleur heeft de bloem? Hij is rood."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Vertaal",
+   "intro": "Zeg het in het Engels. Daarna zie je op het kaartje het antwoord.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Wie is ouder, jij of ik?",
+       "en": "Who is older, you or me?",
+       "also": [
+        "Who is older, you or I?",
+        "Who's older, you or me?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Jij bent ouder dan ik.",
+       "en": "You are older than me.",
+       "also": [
+        "You're older than me.",
+        "You are older than I am."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Wie is het oudst?",
+       "en": "Who is the oldest?",
+       "also": [
+        "Who's the oldest?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Paul is het oudst.",
+       "en": "Paul is the oldest."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Hoe heet jij?",
+       "en": "What is your name?",
+       "also": [
+        "What's your name?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Ik heet Peter.",
+       "en": "My name is Peter.",
+       "also": [
+        "My name's Peter.",
+        "I am called Peter."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Hoe heet hij?",
+       "en": "What is his name?",
+       "also": [
+        "What's his name?",
+        "What is he called?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Hij heet John.",
+       "en": "His name is John.",
+       "also": [
+        "His name's John.",
+        "He is called John."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Hoe heet u?",
+       "en": "What is your name?",
+       "also": [
+        "What's your name?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Hoe oud bent u?",
+       "en": "How old are you?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Ik ben 20 jaar oud.",
+       "en": "I am twenty years old.",
+       "also": [
+        "I'm twenty years old.",
+        "I am twenty."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Is Max groot?",
+       "en": "Is Max tall?",
+       "also": [
+        "Is Max big?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Nee, Max is niet groot, Ralph is groter.",
+       "en": "No, Max is not tall; Ralph is taller.",
+       "also": [
+        "No, Max isn't tall; Ralph is taller.",
+        "No, Max is not big; Ralph is bigger."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Wie is het grootst?",
+       "en": "Who is the tallest?",
+       "also": [
+        "Who's the tallest?",
+        "Who is the biggest?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Frank is het grootst.",
+       "en": "Frank is the tallest.",
+       "also": [
+        "Frank is the biggest."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Hoe oud is de moeder?",
+       "en": "How old is the mother?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "De moeder is even oud als de vader.",
+       "en": "The mother is as old as the father."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Hoeveel zussen heb jij?",
+       "en": "How many sisters do you have?",
+       "also": [
+        "How many sisters have you got?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Ik heb drie zussen.",
+       "en": "I have three sisters.",
+       "also": [
+        "I've got three sisters."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Hoe heten zij?",
+       "en": "What are their names?",
+       "also": [
+        "What are they called?"
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Zij heten Ella, Martha en Alice.",
+       "en": "Their names are Ella, Martha and Alice.",
+       "also": [
+        "They are called Ella, Martha and Alice."
+       ]
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Hoeveel broers hebt u?",
+       "en": "How many brothers do you have?",
+       "also": [
+        "How many brothers have you got?"
+       ]
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Ik heb één broer.",
+       "en": "I have one brother.",
+       "also": [
+        "I have a brother.",
+        "I've got one brother."
+       ]
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Welke kleur heeft de inkt?",
+       "en": "What colour is the ink?"
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "Hij is zwart.",
+       "en": "It is black.",
+       "also": [
+        "It's black."
+       ]
+      },
+      {
+       "id": "t.26",
+       "type": "translate",
+       "lv": "Welke kleur heeft het krijt?",
+       "en": "What colour is the chalk?"
+      },
+      {
+       "id": "t.27",
+       "type": "translate",
+       "lv": "Het is wit.",
+       "en": "It is white.",
+       "also": [
+        "It's white."
+       ]
+      },
+      {
+       "id": "t.28",
+       "type": "translate",
+       "lv": "Welke kleur hebben de bloemen?",
+       "en": "What colour are the flowers?"
+      },
+      {
+       "id": "t.29",
+       "type": "translate",
+       "lv": "Ze zijn blauw, rood, geel en wit.",
+       "en": "They are blue, red, yellow and white.",
+       "also": [
+        "They're blue, red, yellow and white."
+       ]
+      },
+      {
+       "id": "t.30",
+       "type": "translate",
+       "lv": "Is de broer gezond?",
+       "en": "Is the brother healthy?",
+       "also": [
+        "Is the brother well?"
+       ]
+      },
+      {
+       "id": "t.31",
+       "type": "translate",
+       "lv": "Ja, de broer is gezond, maar de zus is ziek.",
+       "en": "Yes, the brother is healthy, but the sister is ill.",
+       "also": [
+        "Yes, the brother is well, but the sister is ill."
+       ]
+      },
+      {
+       "id": "t.32",
+       "type": "translate",
+       "lv": "Zijn jullie gelukkig?",
+       "en": "Are you happy?"
+      },
+      {
+       "id": "t.33",
+       "type": "translate",
+       "lv": "Ja, wij zijn gelukkig, want wij zijn gezond.",
+       "en": "Yes, we are happy because we are healthy.",
+       "also": [
+        "Yes, we're happy because we're healthy."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

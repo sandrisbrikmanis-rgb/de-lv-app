@@ -1,0 +1,780 @@
+{
+ "id": "lesson10",
+ "title": "Les 10",
+ "subtitle": "be, can, gezondheid, leeftijd en beroepen",
+ "intro": "Tiende les: be, can, de vormen van de gebiedende wijs, gezondheid, leeftijd en beroepen.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogen / zinnen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I am healthy.",
+       "lv": "Ik ben gezond."
+      },
+      {
+       "id": "d.2",
+       "en": "You are healthy.",
+       "lv": "Jij bent gezond."
+      },
+      {
+       "id": "d.3",
+       "en": "He is healthy.",
+       "lv": "Hij is gezond."
+      },
+      {
+       "id": "d.4",
+       "en": "She is healthy.",
+       "lv": "Zij is gezond."
+      },
+      {
+       "id": "d.5",
+       "en": "The child is healthy.",
+       "lv": "Het kind is gezond."
+      },
+      {
+       "id": "d.6",
+       "en": "We are healthy.",
+       "lv": "Wij zijn gezond."
+      },
+      {
+       "id": "d.7",
+       "en": "You are healthy.",
+       "lv": "Jullie zijn gezond."
+      },
+      {
+       "id": "d.8",
+       "en": "They are healthy.",
+       "lv": "Zij zijn gezond."
+      },
+      {
+       "id": "d.9",
+       "en": "I can work.",
+       "lv": "Ik kan werken."
+      },
+      {
+       "id": "d.10",
+       "en": "You can work.",
+       "lv": "Jij kunt werken."
+      },
+      {
+       "id": "d.11",
+       "en": "He can work.",
+       "lv": "Hij kan werken."
+      },
+      {
+       "id": "d.12",
+       "en": "She can work.",
+       "lv": "Zij kan werken."
+      },
+      {
+       "id": "d.13",
+       "en": "The child can work.",
+       "lv": "Het kind kan werken."
+      },
+      {
+       "id": "d.14",
+       "en": "We can work.",
+       "lv": "Wij kunnen werken."
+      },
+      {
+       "id": "d.15",
+       "en": "You can work.",
+       "lv": "Jullie kunnen werken."
+      },
+      {
+       "id": "d.16",
+       "en": "They can work.",
+       "lv": "Zij kunnen werken."
+      },
+      {
+       "id": "d.17",
+       "en": "Oscar, stay healthy!",
+       "lv": "Oscar, blijf gezond!"
+      },
+      {
+       "id": "d.18",
+       "en": "Oscar and Frank, stay healthy!",
+       "lv": "Oscar en Frank, blijf gezond!"
+      },
+      {
+       "id": "d.19",
+       "en": "Mrs Miller, stay healthy!",
+       "lv": "Mevrouw Miller, blijft u gezond!"
+      },
+      {
+       "id": "d.20",
+       "en": "I am a boy.",
+       "lv": "Ik ben een jongen."
+      },
+      {
+       "id": "d.21",
+       "en": "You are a girl.",
+       "lv": "Jij bent een meisje."
+      },
+      {
+       "id": "d.22",
+       "en": "He is a pupil.",
+       "lv": "Hij is leerling."
+      },
+      {
+       "id": "d.23",
+       "en": "She is a pupil.",
+       "lv": "Zij is leerlinge."
+      },
+      {
+       "id": "d.24",
+       "en": "What is the teacher? The teacher is a man.",
+       "lv": "Wat is de leraar? De leraar is een man."
+      },
+      {
+       "id": "d.25",
+       "en": "Who is a man? The teacher is a man.",
+       "lv": "Wie is een man? De leraar is een man."
+      },
+      {
+       "id": "d.26",
+       "en": "What is the teacher? The teacher is a woman.",
+       "lv": "Wat is de lerares? De lerares is een vrouw."
+      },
+      {
+       "id": "d.27",
+       "en": "Who is a woman? The teacher is a woman.",
+       "lv": "Wie is een vrouw? De lerares is een vrouw."
+      },
+      {
+       "id": "d.28",
+       "en": "Who is healthy? I am healthy. We are healthy.",
+       "lv": "Wie is gezond? Ik ben gezond. Wij zijn gezond."
+      },
+      {
+       "id": "d.29",
+       "en": "Is Grandfather healthy? No, Grandfather is ill. He cannot work.",
+       "lv": "Is grootvader gezond? Nee, grootvader is ziek. Hij kan niet werken."
+      },
+      {
+       "id": "d.30",
+       "en": "Grandmother is healthy. She can work.",
+       "lv": "Grootmoeder is gezond. Zij kan werken."
+      },
+      {
+       "id": "d.31",
+       "en": "Jack and Frank, are you healthy? Yes, we are healthy. We can study hard.",
+       "lv": "Jack en Frank, zijn jullie gezond? Ja, wij zijn gezond. Wij kunnen ijverig leren."
+      },
+      {
+       "id": "d.32",
+       "en": "All the children are healthy. They can study hard.",
+       "lv": "Alle kinderen zijn gezond. Zij kunnen ijverig leren."
+      },
+      {
+       "id": "d.33",
+       "en": "Adam, how old are you? I am ten years old.",
+       "lv": "Adam, hoe oud ben jij? Ik ben tien jaar."
+      },
+      {
+       "id": "d.34",
+       "en": "How old is Anna? Anna is eight years old.",
+       "lv": "Hoe oud is Anna? Anna is acht jaar."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Woorden",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "healthy",
+       "lv": "gezond",
+       "ipa": "HELthi"
+      },
+      {
+       "id": "v.2",
+       "en": "I am healthy",
+       "lv": "ik ben gezond",
+       "ipa": "aj èm HELthi"
+      },
+      {
+       "id": "v.3",
+       "en": "you are",
+       "lv": "jij bent",
+       "ipa": "joe: aa"
+      },
+      {
+       "id": "v.4",
+       "en": "we are",
+       "lv": "wij zijn",
+       "ipa": "wie aa"
+      },
+      {
+       "id": "v.5",
+       "en": "you are",
+       "lv": "jullie zijn",
+       "ipa": "joe: aa"
+      },
+      {
+       "id": "v.6",
+       "en": "can",
+       "lv": "kunnen",
+       "ipa": "kèn"
+      },
+      {
+       "id": "v.7",
+       "en": "I can",
+       "lv": "ik kan",
+       "ipa": "aj kèn"
+      },
+      {
+       "id": "v.8",
+       "en": "you can",
+       "lv": "jij kunt",
+       "ipa": "joe: kèn"
+      },
+      {
+       "id": "v.9",
+       "en": "he can",
+       "lv": "hij kan",
+       "ipa": "hie kèn"
+      },
+      {
+       "id": "v.10",
+       "en": "we can",
+       "lv": "wij kunnen",
+       "ipa": "wie kèn"
+      },
+      {
+       "id": "v.11",
+       "en": "you can",
+       "lv": "jullie kunnen",
+       "ipa": "joe: kèn"
+      },
+      {
+       "id": "v.12",
+       "en": "they can",
+       "lv": "zij kunnen",
+       "ipa": "dheej kèn"
+      },
+      {
+       "id": "v.12a",
+       "en": "he cannot",
+       "lv": "hij kan niet",
+       "ipa": "hie KÈnot"
+      },
+      {
+       "id": "v.13",
+       "en": "stay healthy!",
+       "lv": "blijf gezond!",
+       "ipa": "steej HELthi"
+      },
+      {
+       "id": "v.14",
+       "en": "stay healthy!",
+       "lv": "blijf gezond! (jullie)",
+       "ipa": "steej HELthi"
+      },
+      {
+       "id": "v.15",
+       "en": "stay healthy!",
+       "lv": "blijft u gezond! (beleefd)",
+       "ipa": "steej HELthi"
+      },
+      {
+       "id": "v.16",
+       "en": "the boy",
+       "lv": "de jongen",
+       "ipa": "dhe boj"
+      },
+      {
+       "id": "v.17",
+       "en": "the man",
+       "lv": "de man",
+       "ipa": "dhe mèn"
+      },
+      {
+       "id": "v.18",
+       "en": "the woman",
+       "lv": "de vrouw",
+       "ipa": "dhe WOEmen"
+      },
+      {
+       "id": "v.19",
+       "en": "the grandfather",
+       "lv": "de grootvader",
+       "ipa": "dhe GHRÈNfaadha"
+      },
+      {
+       "id": "v.20",
+       "en": "the grandmother",
+       "lv": "de grootmoeder",
+       "ipa": "dhe GHRÈNmadha"
+      },
+      {
+       "id": "v.20a",
+       "lv": "Gebruik je *Grandfather* of *Grandmother* als naam voor iemand uit je eigen familie, dan staat er geen lidwoord en schrijf je een hoofdletter: *Grandfather is old.* — Grootvader is oud."
+      },
+      {
+       "id": "v.21",
+       "en": "ill",
+       "lv": "ziek",
+       "ipa": "il"
+      },
+      {
+       "id": "v.22",
+       "en": "hard-working",
+       "lv": "ijverig",
+       "ipa": "haad WEUking"
+      },
+      {
+       "id": "v.23",
+       "en": "hard",
+       "lv": "ijverig",
+       "ipa": "haad"
+      },
+      {
+       "id": "v.24",
+       "en": "study",
+       "lv": "leren",
+       "ipa": "STAdi"
+      },
+      {
+       "id": "v.25",
+       "en": "old",
+       "lv": "oud",
+       "ipa": "oowld"
+      },
+      {
+       "id": "v.26",
+       "en": "the year",
+       "lv": "het jaar",
+       "ipa": "dhe jiea"
+      },
+      {
+       "id": "v.27",
+       "en": "the years",
+       "lv": "de jaren",
+       "ipa": "dhe jieaz"
+      },
+      {
+       "id": "v.28",
+       "en": "how old are you?",
+       "lv": "hoe oud ben jij?",
+       "ipa": "hau oowld aa joe:"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uitspraak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Midden in een zin spreek je *can* zwak uit, bijna als (ken): *I can work.* De ontkenning *can't* spreek je duidelijk en lang uit: (kaant)."
+      },
+      {
+       "id": "i.2",
+       "lv": "De letters th hebben twee klanken: zonder stem in het woord *healthy* (HELthi) en met stem in het woord *grandfather* (GHRÈNfaadha). De punt van je tong ligt in beide gevallen tegen je boventanden."
+      },
+      {
+       "id": "i.3",
+       "lv": "In het woord *woman* spreek je de letter o uit als een korte oe: (WOEmen). Het meervoud is *women* (WImin) — vrouwen."
+      },
+      {
+       "id": "i.4",
+       "lv": "De letter y aan het eind van langere woorden spreek je meestal uit als i: *healthy* (HELthi), *study* (STAdi), *very* (VEri)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatica",
+   "groups": [
+    {
+     "title": "*be* — zijn",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Het werkwoord ‘zijn’ is in het Engels *be*. Je gebruikt het overal: om te zeggen wat iemand is, hoe iemand is en waar iemand is. *be* is onregelmatig, daarom moet je de vormen goed leren. Je mag het werkwoord niet weglaten: *He is ill.* — Hij is ziek."
+      }
+     ]
+    },
+    {
+     "title": "*be* — tegenwoordige tijd",
+     "id": "g-ser",
+     "items": [
+      {
+       "id": "g2.1",
+       "en": "I am",
+       "lv": "ik ben"
+      },
+      {
+       "id": "g2.2",
+       "en": "you are",
+       "lv": "jij bent"
+      },
+      {
+       "id": "g2.3",
+       "en": "he / she is",
+       "lv": "hij / zij is"
+      },
+      {
+       "id": "g2.4",
+       "en": "we are",
+       "lv": "wij zijn"
+      },
+      {
+       "id": "g2.5",
+       "en": "you are",
+       "lv": "jullie zijn"
+      },
+      {
+       "id": "g2.6",
+       "en": "they are",
+       "lv": "zij zijn"
+      }
+     ]
+    },
+    {
+     "title": "*be* — ontkenning",
+     "id": "g-estar",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Na *am*, *is* of *are* zet je *not*. Tussen haakjes staat de korte vorm, die je in een gesprek gebruikt."
+      },
+      {
+       "id": "g3.2",
+       "en": "I am not (I'm not)",
+       "lv": "ik ben niet"
+      },
+      {
+       "id": "g3.3",
+       "en": "you are not (you aren't)",
+       "lv": "jij bent niet"
+      },
+      {
+       "id": "g3.4",
+       "en": "he / she is not (he / she isn't)",
+       "lv": "hij / zij is niet"
+      },
+      {
+       "id": "g3.5",
+       "en": "we are not (we aren't)",
+       "lv": "wij zijn niet"
+      },
+      {
+       "id": "g3.6",
+       "en": "you are not (you aren't)",
+       "lv": "jullie zijn niet"
+      },
+      {
+       "id": "g3.7",
+       "en": "they are not (they aren't)",
+       "lv": "zij zijn niet"
+      }
+     ]
+    },
+    {
+     "title": "*be* — gebiedende wijs",
+     "id": "g-imp",
+     "items": [
+      {
+       "id": "g4.1",
+       "en": "Be good!",
+       "lv": "Wees braaf! (tegen één kind of tegen meer kinderen)"
+      },
+      {
+       "id": "g4.2",
+       "lv": "Voor de wens ‘blijf gezond!’ gebruik je in het Engels ook het werkwoord *stay* (blijven): *Stay healthy!*"
+      }
+     ]
+    },
+    {
+     "title": "*can* — kunnen",
+     "id": "g-poder",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "*can* is bij alle personen gelijk: na *he* en *she* komt er geen -s bij. Na *can* staat de basisvorm van het werkwoord zonder *to*."
+      },
+      {
+       "id": "g5.2",
+       "en": "I can",
+       "lv": "ik kan"
+      },
+      {
+       "id": "g5.3",
+       "en": "you can",
+       "lv": "jij kunt"
+      },
+      {
+       "id": "g5.4",
+       "en": "he / she can",
+       "lv": "hij / zij kan"
+      },
+      {
+       "id": "g5.5",
+       "en": "we can",
+       "lv": "wij kunnen"
+      },
+      {
+       "id": "g5.6",
+       "en": "you can",
+       "lv": "jullie kunnen"
+      },
+      {
+       "id": "g5.7",
+       "en": "they can",
+       "lv": "zij kunnen"
+      },
+      {
+       "id": "g5.8",
+       "lv": "De ontkenning is *cannot* (aan elkaar geschreven), in een gesprek *can't*. In een vraag zet je *can* voor de persoon; *do* heb je niet nodig."
+      },
+      {
+       "id": "g5.9",
+       "en": "He cannot work. Can he work?",
+       "lv": "Hij kan niet werken. Kan hij werken?"
+      }
+     ]
+    },
+    {
+     "title": "Leeftijd",
+     "id": "g-age",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Over je leeftijd praat je in het Engels, net als in het Nederlands, met *be* en niet met *have*: *I am ten years old.* — Ik ben tien jaar. Je kunt ook kort *I am ten.* zeggen."
+      },
+      {
+       "id": "g6.2",
+       "en": "How old are you?",
+       "lv": "Hoe oud ben jij?"
+      },
+      {
+       "id": "g6.3",
+       "en": "He is one year old.",
+       "lv": "Hij is één jaar."
+      }
+     ]
+    },
+    {
+     "title": "Beroepen met *a* of *an*",
+     "id": "g-jobs",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "In het Nederlands zeg je ‘hij is bakker’, zonder lidwoord. In het Engels moet er in het enkelvoud *a* of *an* voor het beroep staan. In het meervoud is er geen lidwoord."
+      },
+      {
+       "id": "g7.2",
+       "en": "He is a worker. She is a teacher.",
+       "lv": "Hij is arbeider. Zij is lerares."
+      },
+      {
+       "id": "g7.3",
+       "en": "She is an engineer.",
+       "lv": "Zij is ingenieur."
+      },
+      {
+       "id": "g7.4",
+       "en": "They are bakers.",
+       "lv": "Zij zijn bakkers."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Vertaal",
+   "intro": "Zeg het in het Engels. Daarna zie je op het kaartje het antwoord.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Ben jij gezond?",
+       "en": "Are you healthy?",
+       "also": [
+        "Are you well?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ja, ik ben gezond.",
+       "en": "Yes, I am healthy.",
+       "also": [
+        "Yes, I'm healthy.",
+        "Yes, I am well.",
+        "Yes, I'm well."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Is Paul gezond?",
+       "en": "Is Paul healthy?",
+       "also": [
+        "Is Paul well?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Nee, Paul is niet gezond, hij is ziek.",
+       "en": "No, Paul is not healthy; he is ill.",
+       "also": [
+        "No, Paul isn't healthy; he's ill.",
+        "No, Paul is not well; he is ill.",
+        "No, Paul isn't well; he's ill."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Kan hij werken?",
+       "en": "Can he work?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Nee, hij kan niet werken.",
+       "en": "No, he cannot work.",
+       "also": [
+        "No, he can't work."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Is grootvader oud?",
+       "en": "Is Grandfather old?",
+       "also": [
+        "Is the grandfather old?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Ja, hij is heel oud.",
+       "en": "Yes, he is very old.",
+       "also": [
+        "Yes, he's very old."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Grootvader en grootmoeder zijn heel oud.",
+       "en": "Grandfather and Grandmother are very old.",
+       "also": [
+        "The grandfather and the grandmother are very old."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Hoe oud is Adam?",
+       "en": "How old is Adam?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Adam is negen jaar oud.",
+       "en": "Adam is nine years old.",
+       "also": [
+        "Adam is nine."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Wie ben jij?",
+       "en": "Who are you?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Ik ben een man.",
+       "en": "I am a man.",
+       "also": [
+        "I'm a man."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Is hij leraar?",
+       "en": "Is he a teacher?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Nee, hij is arbeider.",
+       "en": "No, he is a worker.",
+       "also": [
+        "No, he's a worker."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Wat is de leraar?",
+       "en": "What is the teacher?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "De leraar is een man.",
+       "en": "The teacher is a man."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Wat is de lerares?",
+       "en": "What is the teacher?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "De lerares is een vrouw.",
+       "en": "The teacher is a woman."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Wie kan werken?",
+       "en": "Who can work?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Wij kunnen allemaal werken.",
+       "en": "We can all work.",
+       "also": [
+        "We all can work.",
+        "All of us can work."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

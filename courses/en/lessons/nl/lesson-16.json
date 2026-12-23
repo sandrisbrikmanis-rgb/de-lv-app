@@ -1,0 +1,829 @@
+{
+ "id": "lesson16",
+ "title": "Les 16",
+ "subtitle": "aan wie? — who … to?, give, come closer",
+ "intro": "Zestiende les: aan wie? (who … to?), give (geven, schenken), belong to, come closer to en oefeningen.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekst / Lezen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Who is the father giving a book to?",
+       "lv": "Aan wie schenkt de vader een boek?"
+      },
+      {
+       "id": "d.2",
+       "en": "The father is giving his son a book.",
+       "lv": "De vader schenkt zijn zoon een boek."
+      },
+      {
+       "id": "d.3",
+       "en": "The father is giving his sons books.",
+       "lv": "De vader schenkt zijn zonen boeken."
+      },
+      {
+       "id": "d.4",
+       "en": "Who is the mother coming closer to?",
+       "lv": "Wie nadert de moeder?"
+      },
+      {
+       "id": "d.5",
+       "en": "The mother is coming closer to her daughter.",
+       "lv": "De moeder nadert haar dochter."
+      },
+      {
+       "id": "d.6",
+       "en": "The mother is coming closer to her daughters.",
+       "lv": "De moeder nadert haar dochters."
+      },
+      {
+       "id": "d.7",
+       "en": "Who is the farmer giving bread and milk to?",
+       "lv": "Aan wie geeft de boerin brood en melk?"
+      },
+      {
+       "id": "d.8",
+       "en": "The farmer is giving the child bread and milk.",
+       "lv": "De boerin geeft het kind brood en melk."
+      },
+      {
+       "id": "d.9",
+       "en": "The farmer is giving the children bread and milk.",
+       "lv": "De boerin geeft de kinderen brood en melk."
+      },
+      {
+       "id": "d.10",
+       "en": "Who do the children obey?",
+       "lv": "Wie gehoorzamen de kinderen?"
+      },
+      {
+       "id": "d.11",
+       "en": "They obey their parents.",
+       "lv": "Zij gehoorzamen hun ouders."
+      },
+      {
+       "id": "d.12",
+       "en": "Who does the dog obey?",
+       "lv": "Wie gehoorzaamt de hond?"
+      },
+      {
+       "id": "d.13",
+       "en": "The dog obeys the farmer.",
+       "lv": "De hond gehoorzaamt de boer."
+      },
+      {
+       "id": "d.14",
+       "en": "Who do the fields, the meadows and the forests belong to?",
+       "lv": "Aan wie behoren de velden, de weiden en de bossen?"
+      },
+      {
+       "id": "d.15",
+       "en": "The fields, the meadows and the forests belong to the farmers.",
+       "lv": "De velden, de weiden en de bossen behoren aan de boeren en de boerinnen."
+      },
+      {
+       "id": "d.16",
+       "en": "Who is the dog following?",
+       "lv": "Wie volgt de hond?"
+      },
+      {
+       "id": "d.17",
+       "en": "The dog is following the hunter.",
+       "lv": "De hond volgt de jager."
+      },
+      {
+       "id": "d.18",
+       "en": "The dog is loyal to the hunter.",
+       "lv": "De hond is trouw aan de jager."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Woordjes",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "who … to?",
+       "lv": "aan wie?",
+       "ipa": "hoe: … toe"
+      },
+      {
+       "id": "v.2",
+       "en": "give (as a present)",
+       "lv": "schenken",
+       "ipa": "ghiv (èz e PREznt)"
+      },
+      {
+       "id": "v.3",
+       "en": "to the son",
+       "lv": "aan de zoon",
+       "ipa": "toe dhe san"
+      },
+      {
+       "id": "v.4",
+       "en": "to the sons",
+       "lv": "aan de zonen",
+       "ipa": "toe dhe sanz"
+      },
+      {
+       "id": "v.5",
+       "en": "come closer (to)",
+       "lv": "naderen",
+       "ipa": "kam KLOOWsa (toe)"
+      },
+      {
+       "id": "v.6",
+       "en": "I come closer",
+       "lv": "ik nader",
+       "ipa": "aj kam KLOOWsa"
+      },
+      {
+       "id": "v.7",
+       "en": "you come closer",
+       "lv": "jij nadert",
+       "ipa": "joe: kam KLOOWsa"
+      },
+      {
+       "id": "v.8",
+       "en": "give",
+       "lv": "geven",
+       "ipa": "ghiv"
+      },
+      {
+       "id": "v.9",
+       "en": "I give",
+       "lv": "ik geef",
+       "ipa": "aj ghiv"
+      },
+      {
+       "id": "v.10",
+       "en": "you give",
+       "lv": "jij geeft",
+       "ipa": "joe: ghiv"
+      },
+      {
+       "id": "v.11",
+       "en": "he gives",
+       "lv": "hij geeft",
+       "ipa": "hie ghivz"
+      },
+      {
+       "id": "v.12",
+       "en": "the farmer",
+       "lv": "de boerin",
+       "ipa": "dhe FAAma"
+      },
+      {
+       "id": "v.13",
+       "en": "the bread",
+       "lv": "het brood",
+       "ipa": "dhe bred"
+      },
+      {
+       "id": "v.14",
+       "en": "the milk",
+       "lv": "de melk",
+       "ipa": "dhe milk"
+      },
+      {
+       "id": "v.15",
+       "en": "obey",
+       "lv": "gehoorzamen",
+       "ipa": "eBEEJ"
+      },
+      {
+       "id": "v.16",
+       "en": "the farmer",
+       "lv": "de boer",
+       "ipa": "dhe FAAma"
+      },
+      {
+       "id": "v.17",
+       "en": "belong to",
+       "lv": "behoren aan, zijn van",
+       "ipa": "biLONG toe"
+      },
+      {
+       "id": "v.18",
+       "en": "the field",
+       "lv": "het veld, de akker",
+       "ipa": "dhe field"
+      },
+      {
+       "id": "v.19",
+       "en": "the fields",
+       "lv": "de velden, de akkers",
+       "ipa": "dhe fieldz"
+      },
+      {
+       "id": "v.20",
+       "en": "the meadow",
+       "lv": "de weide",
+       "ipa": "dhe MEdoow"
+      },
+      {
+       "id": "v.21",
+       "en": "the meadows",
+       "lv": "de weiden",
+       "ipa": "dhe MEdoowz"
+      },
+      {
+       "id": "v.22",
+       "en": "the forest",
+       "lv": "het bos",
+       "ipa": "dhe FOrist"
+      },
+      {
+       "id": "v.23",
+       "en": "the forests",
+       "lv": "de bossen",
+       "ipa": "dhe FOrists"
+      },
+      {
+       "id": "v.24",
+       "en": "the farmer",
+       "lv": "de landbouwer",
+       "ipa": "dhe FAAma"
+      },
+      {
+       "id": "v.25",
+       "en": "the farmer",
+       "lv": "de landbouwster",
+       "ipa": "dhe FAAma"
+      },
+      {
+       "id": "v.32",
+       "lv": "Boer, boerin, landbouwer en landbouwster zijn in het Engels allemaal hetzelfde woord: *farmer*."
+      },
+      {
+       "id": "v.26",
+       "en": "follow",
+       "lv": "volgen",
+       "ipa": "FOloow"
+      },
+      {
+       "id": "v.27",
+       "en": "the hunter",
+       "lv": "de jager",
+       "ipa": "dhe HANta"
+      },
+      {
+       "id": "v.28",
+       "en": "loyal",
+       "lv": "trouw",
+       "ipa": "LOJel"
+      },
+      {
+       "id": "v.29",
+       "en": "him, her",
+       "lv": "hem, haar",
+       "ipa": "him, heu"
+      },
+      {
+       "id": "v.30",
+       "en": "them",
+       "lv": "hun",
+       "ipa": "dhem"
+      },
+      {
+       "id": "v.31",
+       "en": "the parents",
+       "lv": "de ouders",
+       "ipa": "dhe PÈ:rents"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatica",
+   "groups": [
+    {
+     "title": "Aan wie? — *who … to?*",
+     "id": "g-kam",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Een zelfstandig naamwoord heeft in het Engels geen naamvallen; alleen bezit (van wie?) geef je aan met *'s*. Het Nederlandse ‘aan wie?’ druk je uit met de woordvolgorde of met het voorzetsel *to*. In een vraag staat *to* meestal aan het eind van de zin."
+      },
+      {
+       "id": "g1.2",
+       "en": "Who is the farmer giving bread to?",
+       "lv": "Aan wie geeft de boerin brood?"
+      },
+      {
+       "id": "g1.3",
+       "en": "The farmer is giving the child bread.",
+       "lv": "De boerin geeft het kind brood."
+      }
+     ]
+    },
+    {
+     "title": "Enkelvoud",
+     "id": "g-vsk",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Met *to* verandert alleen wat er voor het zelfstandig naamwoord staat. Het woord zelf blijft hetzelfde."
+      },
+      {
+       "id": "g2.1",
+       "en": "the son → to the son",
+       "lv": "de zoon → aan de zoon"
+      },
+      {
+       "id": "g2.2",
+       "en": "the daughter → to the daughter",
+       "lv": "de dochter → aan de dochter"
+      },
+      {
+       "id": "g2.3",
+       "en": "the child → to the child",
+       "lv": "het kind → aan het kind"
+      },
+      {
+       "id": "g2.4",
+       "en": "a son → to a son",
+       "lv": "een zoon → aan een zoon"
+      },
+      {
+       "id": "g2.5",
+       "en": "a mother → to a mother",
+       "lv": "een moeder → aan een moeder"
+      }
+     ]
+    },
+    {
+     "title": "Meervoud",
+     "id": "g-dsk",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "In het meervoud gaat het net zo."
+      },
+      {
+       "id": "g3.1",
+       "en": "the sons → to the sons",
+       "lv": "de zonen → aan de zonen"
+      },
+      {
+       "id": "g3.2",
+       "en": "the daughters → to the daughters",
+       "lv": "de dochters → aan de dochters"
+      },
+      {
+       "id": "g3.3",
+       "en": "the children → to the children",
+       "lv": "de kinderen → aan de kinderen"
+      }
+     ]
+    },
+    {
+     "title": "Twee woordvolgordes",
+     "id": "g-kartiba",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Na *give* zijn er twee mogelijkheden, net als in het Nederlands. Noem je eerst aan wie je iets geeft, dan staat er geen *to*. Noem je eerst wat je geeft, dan moet *to* voor de persoon staan."
+      },
+      {
+       "id": "g4.2",
+       "en": "The father is giving his son a book.",
+       "lv": "De vader schenkt zijn zoon een boek. (aan wie + wat)"
+      },
+      {
+       "id": "g4.3",
+       "en": "The father is giving a book to his son.",
+       "lv": "De vader schenkt een boek aan zijn zoon. (wat + *to* + aan wie)"
+      },
+      {
+       "id": "g4.4",
+       "en": "The father is giving him a book.",
+       "lv": "De vader schenkt hem een boek."
+      },
+      {
+       "id": "g4.5",
+       "lv": "Bij familieleden zeg je in het Engels meestal van wie ze zijn: *his son*, *her daughter*, *their parents*."
+      }
+     ]
+    },
+    {
+     "title": "Met *to* of zonder *to*?",
+     "id": "g-to",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Wanneer *to* nodig is, kun je niet altijd uit het Nederlands afleiden. Leer deze woorden meteen met of zonder *to*."
+      },
+      {
+       "id": "g5.2",
+       "en": "belong to, come closer to, be loyal to",
+       "lv": "behoren aan, naderen, trouw zijn aan — met *to*"
+      },
+      {
+       "id": "g5.3",
+       "en": "obey, follow",
+       "lv": "gehoorzamen, volgen — zonder *to*"
+      },
+      {
+       "id": "g5.4",
+       "en": "The father is calling his son.",
+       "lv": "De vader roept zijn zoon."
+      },
+      {
+       "id": "g5.5",
+       "en": "The father is coming closer to his son.",
+       "lv": "De vader nadert zijn zoon."
+      }
+     ]
+    },
+    {
+     "title": "*give* — geven",
+     "id": "g-give",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "*give* betekent zowel ‘geven’ als ‘schenken’. Wil je duidelijk zeggen dat het een cadeau is, dan voeg je *as a present* toe."
+      },
+      {
+       "id": "g6.1",
+       "en": "I give",
+       "lv": "ik geef"
+      },
+      {
+       "id": "g6.2",
+       "en": "you give",
+       "lv": "jij geeft"
+      },
+      {
+       "id": "g6.3",
+       "en": "he / she gives",
+       "lv": "hij / zij geeft"
+      },
+      {
+       "id": "g6.4",
+       "en": "we give",
+       "lv": "wij geven"
+      },
+      {
+       "id": "g6.5",
+       "en": "you give",
+       "lv": "jullie geven"
+      },
+      {
+       "id": "g6.6",
+       "en": "they give",
+       "lv": "zij geven"
+      }
+     ]
+    },
+    {
+     "title": "*come closer* — naderen",
+     "id": "g-closer",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Letterlijk is dat ‘dichterbij komen’. Alleen *come* verandert; voor de persoon of het ding zet je *to*."
+      },
+      {
+       "id": "g7.1",
+       "en": "I come closer",
+       "lv": "ik nader"
+      },
+      {
+       "id": "g7.2",
+       "en": "you come closer",
+       "lv": "jij nadert"
+      },
+      {
+       "id": "g7.3",
+       "en": "he / she comes closer",
+       "lv": "hij / zij nadert"
+      },
+      {
+       "id": "g7.4",
+       "en": "we come closer",
+       "lv": "wij naderen"
+      },
+      {
+       "id": "g7.5",
+       "en": "you come closer",
+       "lv": "jullie naderen"
+      },
+      {
+       "id": "g7.6",
+       "en": "they come closer",
+       "lv": "zij naderen"
+      }
+     ]
+    },
+    {
+     "title": "Waar je -s toevoegt",
+     "id": "g-s",
+     "items": [
+      {
+       "id": "g8.1",
+       "en": "I follow, you follow, he follows",
+       "lv": "volgen"
+      },
+      {
+       "id": "g8.2",
+       "en": "I obey, you obey, he obeys",
+       "lv": "gehoorzamen (voor de y staat een klinker, daarom blijft de y staan)"
+      },
+      {
+       "id": "g8.3",
+       "en": "it belongs, they belong",
+       "lv": "behoren aan, zijn van"
+      },
+      {
+       "id": "g8.4",
+       "lv": "*belong* gebruik je niet met -ing: *The forest belongs to the farmer.* — Het bos behoort aan de boer."
+      }
+     ]
+    },
+    {
+     "title": "Zonder lidwoord",
+     "id": "g-bez",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Stoffen en veel soorten eten, bijvoorbeeld brood en melk, kun je niet tellen. Daarom staat er geen *a* voor (maar wel: *an apple*). Gaat het over brood of melk in het algemeen, dan staat er ook geen *the*."
+      },
+      {
+       "id": "g9.2",
+       "en": "The farmer is giving the child bread and milk.",
+       "lv": "De boerin geeft het kind brood en melk."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uitspraak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "De letters ow aan het eind van een woord spreek je vaak uit als oow: *meadow* (MEdoow), *follow* (FOloow)."
+      },
+      {
+       "id": "i.2",
+       "lv": "De letters ea kunnen ook als een korte e klinken: *bread* (bred), *meadow* (MEdoow)."
+      },
+      {
+       "id": "i.3",
+       "lv": "In het woord *closer* spreek je de letter s uit als s, niet als z: *closer* (KLOOWsa)."
+      },
+      {
+       "id": "i.4",
+       "lv": "De letters ie midden in een woord klinken vaak als een lange ie, net als in het Nederlands: *field* (field)."
+      },
+      {
+       "id": "i.5",
+       "lv": "De letters ey in het woord *obey* klinken als eej: *obey* (eBEEJ)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Oefening",
+   "intro": "Na *call* (roepen) noem je de persoon direct. Na *come closer* (naderen) heb je *to* nodig.",
+   "groups": [
+    {
+     "title": "Vul in: *the* of *to the*",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "en": "The father is calling ... man.",
+       "answer": "The father is calling the man."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "en": "The father is coming closer ... farmer.",
+       "answer": "The father is coming closer to the farmer."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "en": "The father is calling ... woman.",
+       "answer": "The father is calling the woman."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "en": "The father is calling ... child.",
+       "answer": "The father is calling the child."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "en": "The father is coming closer ... daughter.",
+       "answer": "The father is coming closer to the daughter."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "en": "The father is coming closer ... teacher.",
+       "answer": "The father is coming closer to the teacher."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "en": "The father is calling ... son.",
+       "answer": "The father is calling the son."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "en": "The father is coming closer ... carpenter.",
+       "answer": "The father is coming closer to the carpenter."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "en": "The father is calling ... young woman.",
+       "answer": "The father is calling the young woman."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "en": "The father is calling ... teacher.",
+       "answer": "The father is calling the teacher."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "en": "The father is coming closer ... girl.",
+       "answer": "The father is coming closer to the girl."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "en": "The father is calling ... aunt.",
+       "answer": "The father is calling the aunt."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "en": "The father is coming closer ... hunter.",
+       "answer": "The father is coming closer to the hunter."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "en": "The father is calling ... farmer.",
+       "answer": "The father is calling the farmer."
+      }
+     ]
+    },
+    {
+     "title": "Zet in het meervoud",
+     "items": [
+      {
+       "id": "u.1",
+       "en": "The father is calling the man, the woman, the child, the son, the young woman, the aunt. → The father is calling the men, the women, the children, the sons, the young women, the aunts.",
+       "lv": "enkelvoud → meervoud"
+      },
+      {
+       "id": "u.2",
+       "en": "The father is coming closer to the farmer, the daughter, the teacher, the carpenter, the girl, the hunter. → The father is coming closer to the farmers, the daughters, the teachers, the carpenters, the girls, the hunters.",
+       "lv": "enkelvoud → meervoud"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Vertaal",
+   "intro": "Zeg het in het Engels. Daarna zie je op het kaartje het antwoord. Voor een man en een vrouw is er in het Engels één woord: boeren en boerinnen — *the farmers*.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Wie roept de vader?",
+       "en": "Who is the father calling?",
+       "also": [
+        "Who's the father calling?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Hij roept zijn zoon en zijn dochter.",
+       "en": "He is calling his son and his daughter.",
+       "also": [
+        "He's calling his son and his daughter.",
+        "He is calling his son and daughter.",
+        "He is calling the son and the daughter."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Aan wie behoort dit bos?",
+       "en": "Who does this forest belong to?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Dit bos behoort aan de landbouwer.",
+       "en": "This forest belongs to the farmer."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Wie gehoorzaamt de hond?",
+       "en": "Who does the dog obey?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "De hond gehoorzaamt de boeren en de boerinnen.",
+       "en": "The dog obeys the farmers."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Hoeveel honden heeft de jager?",
+       "en": "How many dogs does the hunter have?",
+       "also": [
+        "How many dogs has the hunter got?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "De jager heeft vijf honden.",
+       "en": "The hunter has five dogs.",
+       "also": [
+        "The hunter has got five dogs."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Hoe is de hond?",
+       "en": "What is the dog like?",
+       "also": [
+        "What's the dog like?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "De hond is trouw.",
+       "en": "The dog is loyal."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Hoe zijn de honden?",
+       "en": "What are the dogs like?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "De honden zijn trouw.",
+       "en": "The dogs are loyal."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Wie nadert de leerlingen en leerlinges?",
+       "en": "Who is coming closer to the pupils?",
+       "also": [
+        "Who's coming closer to the pupils?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "De leraar nadert de leerlingen en leerlinges.",
+       "en": "The teacher is coming closer to the pupils."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

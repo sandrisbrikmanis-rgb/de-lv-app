@@ -1,0 +1,633 @@
+{
+ "id": "lesson4",
+ "title": "Les 4",
+ "subtitle": "Het lijdend voorwerp, take, go out en bijvoeglijke naamwoorden",
+ "intro": "Vierde les: het lijdend voorwerp, de werkwoorden take en go out en bijvoeglijke naamwoorden.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogen / zinnen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Paul comes and takes a pen.",
+       "lv": "Paul komt en neemt een pen."
+      },
+      {
+       "id": "d.2",
+       "en": "He shows the pen.",
+       "lv": "Hij toont de pen."
+      },
+      {
+       "id": "d.3",
+       "en": "He asks: “What is the pen like?”",
+       "lv": "Hij vraagt: ‘Hoe is de pen?’"
+      },
+      {
+       "id": "d.4",
+       "en": "Helen answers: “The pen is black.”",
+       "lv": "Helen antwoordt: ‘De pen is zwart.’"
+      },
+      {
+       "id": "d.5",
+       "en": "Is the pen white? No, the pen is not white; it is black.",
+       "lv": "Is de pen wit? Nee, de pen is niet wit, hij is zwart."
+      },
+      {
+       "id": "d.6",
+       "en": "Mary comes and takes a pencil.",
+       "lv": "Mary komt en neemt een potlood."
+      },
+      {
+       "id": "d.7",
+       "en": "She asks: “What is the pencil like?”",
+       "lv": "Zij vraagt: ‘Hoe is het potlood?’"
+      },
+      {
+       "id": "d.8",
+       "en": "Helen answers: “The pencil is sharp.”",
+       "lv": "Helen antwoordt: ‘Het potlood is scherp.’"
+      },
+      {
+       "id": "d.9",
+       "en": "Is the pencil blunt? No, the pencil is not blunt; it is sharp.",
+       "lv": "Is het potlood bot? Nee, het potlood is niet bot, het is scherp."
+      },
+      {
+       "id": "d.10",
+       "en": "What is the girl putting down? She is putting down the pencil.",
+       "lv": "Wat legt het meisje neer? Zij legt het potlood neer."
+      },
+      {
+       "id": "d.11",
+       "en": "What are you taking? I am taking a knife.",
+       "lv": "Wat neem jij? Ik neem een mes."
+      },
+      {
+       "id": "d.12",
+       "en": "What is the knife like? The knife is sharp.",
+       "lv": "Hoe is het mes? Het mes is scherp."
+      },
+      {
+       "id": "d.13",
+       "en": "Is the knife blunt? No, it is not blunt; it is sharp.",
+       "lv": "Is het mes bot? Nee, het is niet bot, het is scherp."
+      },
+      {
+       "id": "d.14",
+       "en": "What are you putting down? I am putting down the knife, the pencil and the pen.",
+       "lv": "Wat leg jij neer? Ik leg het mes, het potlood en de pen neer."
+      },
+      {
+       "id": "d.15",
+       "en": "Then I go out and work.",
+       "lv": "Dan ga ik naar buiten en werk ik."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Woorden",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "take",
+       "lv": "nemen",
+       "ipa": "teejk"
+      },
+      {
+       "id": "v.2",
+       "en": "he takes",
+       "lv": "hij neemt",
+       "ipa": "hie teejks"
+      },
+      {
+       "id": "v.3",
+       "en": "the pen",
+       "lv": "de pen",
+       "ipa": "dhe pen"
+      },
+      {
+       "id": "v.4",
+       "en": "a pen",
+       "lv": "een pen",
+       "ipa": "e pen"
+      },
+      {
+       "id": "v.5",
+       "en": "show",
+       "lv": "tonen",
+       "ipa": "sjoow"
+      },
+      {
+       "id": "v.6",
+       "en": "shows",
+       "lv": "toont",
+       "ipa": "sjoowz"
+      },
+      {
+       "id": "v.7",
+       "en": "black",
+       "lv": "zwart",
+       "ipa": "blèk"
+      },
+      {
+       "id": "v.8",
+       "en": "white",
+       "lv": "wit",
+       "ipa": "wajt"
+      },
+      {
+       "id": "v.9",
+       "en": "the pencil",
+       "lv": "het potlood",
+       "ipa": "dhe PENsl"
+      },
+      {
+       "id": "v.10",
+       "en": "a pencil",
+       "lv": "een potlood",
+       "ipa": "e PENsl"
+      },
+      {
+       "id": "v.11",
+       "en": "blunt",
+       "lv": "bot, stomp (over een potlood of een mes)",
+       "ipa": "blant"
+      },
+      {
+       "id": "v.13",
+       "en": "put down",
+       "lv": "neerleggen",
+       "ipa": "poet daun"
+      },
+      {
+       "id": "v.14",
+       "en": "puts down",
+       "lv": "legt neer",
+       "ipa": "poets daun"
+      },
+      {
+       "id": "v.15",
+       "en": "the girl",
+       "lv": "het meisje",
+       "ipa": "dhe gheul"
+      },
+      {
+       "id": "v.16",
+       "en": "the knife",
+       "lv": "het mes",
+       "ipa": "dhe najf"
+      },
+      {
+       "id": "v.17",
+       "en": "a knife",
+       "lv": "een mes",
+       "ipa": "e najf"
+      },
+      {
+       "id": "v.18",
+       "en": "sharp",
+       "lv": "scherp",
+       "ipa": "sjaap"
+      },
+      {
+       "id": "v.20",
+       "en": "then",
+       "lv": "dan, daarna",
+       "ipa": "dhen"
+      },
+      {
+       "id": "v.21",
+       "en": "outside",
+       "lv": "buiten",
+       "ipa": "autSAJD"
+      },
+      {
+       "id": "v.22",
+       "en": "go out",
+       "lv": "naar buiten gaan, weggaan",
+       "ipa": "ghoow aut"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uitspraak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "De letter k voor een n aan het begin van een woord spreek je in het Engels niet uit: *knife* (najf)."
+      },
+      {
+       "id": "i.2",
+       "lv": "De letter e aan het eind van een woord spreek je meestal niet uit, maar de klinker ervoor klinkt dan vaak zoals in het Engelse alfabet: *take* (teejk), *white* (wajt), *knife* (najf)."
+      },
+      {
+       "id": "i.3",
+       "lv": "De letters sh spreek je uit als sj in ‘sjaal’: *show* (sjoow), *sharp* (sjaap)."
+      },
+      {
+       "id": "i.4",
+       "lv": "De letters ow kunnen op twee manieren klinken: *show* (sjoow), maar *down* (daun)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatica",
+   "groups": [
+    {
+     "title": "1. Het lijdend voorwerp",
+     "id": "g-tp",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Net als in het Nederlands veranderen het zelfstandig naamwoord en het lidwoord niet als ze lijdend voorwerp zijn. Je herkent het lijdend voorwerp aan zijn plaats: het staat achter het werkwoord."
+      },
+      {
+       "id": "g1.2",
+       "en": "The pen is black.",
+       "lv": "De pen is zwart."
+      },
+      {
+       "id": "g1.3",
+       "en": "Paul takes the pen.",
+       "lv": "Paul neemt de pen."
+      },
+      {
+       "id": "g1.4",
+       "en": "The girl puts down the knife.",
+       "lv": "Het meisje legt het mes neer."
+      }
+     ]
+    },
+    {
+     "title": "2. *take* — nemen",
+     "id": "g-take",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Na *he* en *she* komt er een -s bij. Voor -ing valt de e aan het eind weg: *take* → *taking*."
+      },
+      {
+       "id": "g2.1",
+       "en": "I take",
+       "lv": "ik neem"
+      },
+      {
+       "id": "g2.2",
+       "en": "you take",
+       "lv": "jij neemt"
+      },
+      {
+       "id": "g2.3",
+       "en": "he / she takes",
+       "lv": "hij / zij neemt"
+      },
+      {
+       "id": "g2.4",
+       "en": "we take",
+       "lv": "wij nemen"
+      },
+      {
+       "id": "g2.5",
+       "en": "you take",
+       "lv": "jullie nemen"
+      },
+      {
+       "id": "g2.6",
+       "en": "they take",
+       "lv": "zij nemen"
+      },
+      {
+       "id": "g2.7",
+       "lv": "Vertel je over handelingen die na elkaar gebeuren, dan gebruik je deze vormen: *Paul comes and takes a pen.* Vraag je wat er nu, op dit moment, gebeurt, dan gebruik je -ing: *What are you taking?*"
+      }
+     ]
+    },
+    {
+     "title": "3. Voornaamwoorden",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "he",
+       "lv": "hij (een man of een jongen)"
+      },
+      {
+       "id": "g3.2",
+       "en": "she",
+       "lv": "zij (een vrouw of een meisje)"
+      },
+      {
+       "id": "g3.3",
+       "en": "it",
+       "lv": "het, hij (een ding)"
+      },
+      {
+       "id": "g3.4",
+       "en": "they",
+       "lv": "zij, ze (personen en dingen)"
+      },
+      {
+       "id": "g3.5",
+       "lv": "Over één ding zeg je *it*, over meer dingen *they*. In het Nederlands zeg je ‘hij’ of ‘het’ over een ding, in het Engels blijft dat woord altijd hetzelfde. Je mag dit woord niet weglaten: *What is the book like? It is small.* — Hoe is het boek? Het is klein."
+      }
+     ]
+    },
+    {
+     "title": "4. *go out* — naar buiten gaan",
+     "id": "g-goout",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Dit werkwoord bestaat uit twee woorden. Alleen het eerste verandert: *goes out*."
+      },
+      {
+       "id": "g4.1",
+       "en": "I go out",
+       "lv": "ik ga naar buiten"
+      },
+      {
+       "id": "g4.2",
+       "en": "you go out",
+       "lv": "jij gaat naar buiten"
+      },
+      {
+       "id": "g4.3",
+       "en": "he / she goes out",
+       "lv": "hij / zij gaat naar buiten"
+      },
+      {
+       "id": "g4.4",
+       "en": "we go out",
+       "lv": "wij gaan naar buiten"
+      },
+      {
+       "id": "g4.5",
+       "en": "you go out",
+       "lv": "jullie gaan naar buiten"
+      },
+      {
+       "id": "g4.6",
+       "en": "they go out",
+       "lv": "zij gaan naar buiten"
+      },
+      {
+       "id": "g4.7",
+       "lv": "Zo gaat het ook met *put down* — neerleggen. Je kunt *put down the pencil* en ook *put the pencil down* zeggen. Voor -ing schrijf je een dubbele t: *putting*."
+      }
+     ]
+    },
+    {
+     "title": "5. Bijvoeglijke naamwoorden",
+     "id": "g-ipv",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "In het Engels verandert het bijvoeglijk naamwoord nooit: het krijgt geen uitgang zoals de -e in ‘kleine’."
+      },
+      {
+       "id": "g5.2",
+       "en": "the pen is small",
+       "lv": "de pen is klein"
+      },
+      {
+       "id": "g5.3",
+       "en": "the girl is small",
+       "lv": "het meisje is klein"
+      },
+      {
+       "id": "g5.4",
+       "en": "the knife is small",
+       "lv": "het mes is klein"
+      },
+      {
+       "id": "g5.5",
+       "en": "the knives are small",
+       "lv": "de messen zijn klein"
+      },
+      {
+       "id": "g5.6",
+       "lv": "Het bijvoeglijk naamwoord verandert ook voor een zelfstandig naamwoord niet: *a small book, small books* — een klein boek, kleine boeken."
+      }
+     ]
+    },
+    {
+     "title": "6. De ontkenning met *not*",
+     "id": "g-no",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Ook bij een bijvoeglijk naamwoord zet je *not* direct achter *is* of *are*."
+      },
+      {
+       "id": "g6.2",
+       "en": "The pen is not white.",
+       "lv": "De pen is niet wit."
+      },
+      {
+       "id": "g6.3",
+       "en": "The knife is not sharp.",
+       "lv": "Het mes is niet scherp."
+      }
+     ]
+    },
+    {
+     "title": "7. *What is … like?*",
+     "id": "g-like",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "De vraag ‘hoe is …?’ is in het Engels *What is … like?* Het woord *like* staat aan het eind: *What is the knife like?* — Hoe is het mes? In het antwoord staat geen *like*: *The knife is sharp.*"
+      }
+     ]
+    },
+    {
+     "title": "8. Klein — *small* en *little*",
+     "id": "g-little",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Verkleinwoorden met een uitgang, zoals ‘tafeltje’, zijn in het Engels zeldzaam. Meestal zet je *little* — klein — voor het zelfstandig naamwoord: *a little table* — een tafeltje, *a little girl* — een klein meisje."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Vertaal",
+   "intro": "Zeg het in het Engels. Daarna zie je op het kaartje het antwoord.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Het meisje neemt een pen.",
+       "en": "The girl is taking a pen.",
+       "also": [
+        "The girl takes a pen.",
+        "The girl is taking the pen.",
+        "The girl takes the pen."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "De pen is niet wit, hij is zwart.",
+       "en": "The pen is not white; it is black.",
+       "also": [
+        "The pen isn't white; it's black."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Paul neemt een potlood.",
+       "en": "Paul is taking a pencil.",
+       "also": [
+        "Paul takes a pencil.",
+        "Paul is taking the pencil.",
+        "Paul takes the pencil."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Hoe is het potlood?",
+       "en": "What is the pencil like?",
+       "also": [
+        "What's the pencil like?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Is het potlood scherp?",
+       "en": "Is the pencil sharp?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Neemt hij een mes?",
+       "en": "Is he taking a knife?",
+       "also": [
+        "Is he taking the knife?",
+        "Does he take a knife?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Nee, hij neemt een potlood.",
+       "en": "No, he is taking a pencil.",
+       "also": [
+        "No, he's taking a pencil.",
+        "No, he is taking the pencil.",
+        "No, he's taking the pencil."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Hij legt het potlood neer.",
+       "en": "He is putting down the pencil.",
+       "also": [
+        "He is putting the pencil down.",
+        "He's putting down the pencil.",
+        "He puts down the pencil.",
+        "He's putting the pencil down.",
+        "He puts the pencil down."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Is het mes bot?",
+       "en": "Is the knife blunt?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Nee, het is scherp.",
+       "en": "No, it is sharp.",
+       "also": [
+        "No, it's sharp."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Wat doet het meisje?",
+       "en": "What is the girl doing?",
+       "also": [
+        "What's the girl doing?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Zij gaat naar buiten en werkt.",
+       "en": "She is going out and working.",
+       "also": [
+        "She's going out and working.",
+        "She goes out and works.",
+        "She goes outside and works."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Wat toont Helen?",
+       "en": "What is Helen showing?",
+       "also": [
+        "What's Helen showing?",
+        "What does Helen show?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Helen toont een boek.",
+       "en": "Helen is showing a book.",
+       "also": [
+        "Helen shows a book.",
+        "Helen is showing the book.",
+        "Helen shows the book."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Hoe is het boek?",
+       "en": "What is the book like?",
+       "also": [
+        "What's the book like?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Het boek is klein.",
+       "en": "The book is small."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

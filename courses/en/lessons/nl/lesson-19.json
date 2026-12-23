@@ -1,0 +1,895 @@
+{
+ "id": "lesson19",
+ "title": "Les 19",
+ "subtitle": "in front of, behind, under, above, next to, between",
+ "intro": "Negentiende les: in front of, behind, under, above, next to en between — waarheen? en waar?",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekst / Lezen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Where is the woman going?",
+       "lv": "Waar gaat de vrouw heen?"
+      },
+      {
+       "id": "d.2",
+       "en": "She is stepping in front of the mirror.",
+       "lv": "Zij gaat voor de spiegel staan."
+      },
+      {
+       "id": "d.3",
+       "en": "Where is she standing?",
+       "lv": "Waar staat zij?"
+      },
+      {
+       "id": "d.4",
+       "en": "She is standing in front of the mirror.",
+       "lv": "Zij staat voor de spiegel."
+      },
+      {
+       "id": "d.5",
+       "en": "Where is the child throwing the ball?",
+       "lv": "Waar gooit het kind de bal heen?"
+      },
+      {
+       "id": "d.6",
+       "en": "He is throwing the ball behind the wardrobe.",
+       "lv": "Het gooit de bal achter de kast."
+      },
+      {
+       "id": "d.7",
+       "en": "Where is the ball?",
+       "lv": "Waar is de bal?"
+      },
+      {
+       "id": "d.8",
+       "en": "The ball is behind the wardrobe.",
+       "lv": "De bal ligt achter de kast."
+      },
+      {
+       "id": "d.9",
+       "en": "Where is the boy putting the bucket?",
+       "lv": "Waar zet de jongen de emmer neer?"
+      },
+      {
+       "id": "d.10",
+       "en": "He is putting the bucket under the bench.",
+       "lv": "Hij zet de emmer onder de bank."
+      },
+      {
+       "id": "d.11",
+       "en": "Where is the bucket?",
+       "lv": "Waar staat de emmer?"
+      },
+      {
+       "id": "d.12",
+       "en": "The bucket is under the bench.",
+       "lv": "De emmer staat onder de bank."
+      },
+      {
+       "id": "d.13",
+       "en": "Where is the father hanging the picture?",
+       "lv": "Waar hangt de vader het schilderij op?"
+      },
+      {
+       "id": "d.14",
+       "en": "He is hanging the picture above the piano.",
+       "lv": "Hij hangt het schilderij boven de piano."
+      },
+      {
+       "id": "d.15",
+       "en": "Where is the picture hanging?",
+       "lv": "Waar hangt het schilderij?"
+      },
+      {
+       "id": "d.16",
+       "en": "The picture is hanging above the piano.",
+       "lv": "Het schilderij hangt boven de piano."
+      },
+      {
+       "id": "d.17",
+       "en": "Where is the boy sitting down?",
+       "lv": "Waar gaat de jongen zitten?"
+      },
+      {
+       "id": "d.18",
+       "en": "He is sitting down next to his grandfather and grandmother.",
+       "lv": "Hij gaat naast zijn grootvader en grootmoeder zitten."
+      },
+      {
+       "id": "d.19",
+       "en": "Where is he sitting?",
+       "lv": "Waar zit hij?"
+      },
+      {
+       "id": "d.20",
+       "en": "He is sitting next to his grandfather and grandmother.",
+       "lv": "Hij zit naast zijn grootvader en grootmoeder."
+      },
+      {
+       "id": "d.21",
+       "en": "Where is the farmer putting the chair?",
+       "lv": "Waar zet de boerin de stoel neer?"
+      },
+      {
+       "id": "d.22",
+       "en": "She is putting the chair between the piano and the mirror.",
+       "lv": "Zij zet de stoel tussen de piano en de spiegel."
+      },
+      {
+       "id": "d.23",
+       "en": "Where is the chair?",
+       "lv": "Waar staat de stoel?"
+      },
+      {
+       "id": "d.24",
+       "en": "The chair is between the piano and the mirror.",
+       "lv": "De stoel staat tussen de piano en de spiegel."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Woordjes",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "in front of",
+       "lv": "vooraan, aan de voorkant",
+       "ipa": "in frant ov"
+      },
+      {
+       "id": "v.2",
+       "en": "behind",
+       "lv": "achter",
+       "ipa": "biHAJND"
+      },
+      {
+       "id": "v.3",
+       "en": "under",
+       "lv": "onder",
+       "ipa": "ANda"
+      },
+      {
+       "id": "v.4",
+       "en": "above, over",
+       "lv": "boven",
+       "ipa": "eBAV, OOWva"
+      },
+      {
+       "id": "v.5",
+       "en": "next to",
+       "lv": "naast",
+       "ipa": "nekst toe"
+      },
+      {
+       "id": "v.6",
+       "en": "between",
+       "lv": "tussen",
+       "ipa": "biTWIEN"
+      },
+      {
+       "id": "v.7",
+       "en": "throw",
+       "lv": "gooien",
+       "ipa": "throow"
+      },
+      {
+       "id": "v.8",
+       "en": "put",
+       "lv": "neerzetten, plaatsen",
+       "ipa": "poet"
+      },
+      {
+       "id": "v.9",
+       "en": "the mirror",
+       "lv": "de spiegel",
+       "ipa": "dhe MIra"
+      },
+      {
+       "id": "v.10",
+       "en": "the wardrobe",
+       "lv": "de kast",
+       "ipa": "dhe WOOdroowb"
+      },
+      {
+       "id": "v.11",
+       "en": "the bucket",
+       "lv": "de emmer",
+       "ipa": "dhe BAkit"
+      },
+      {
+       "id": "v.12",
+       "en": "the bench",
+       "lv": "de bank",
+       "ipa": "dhe bentsj"
+      },
+      {
+       "id": "v.13",
+       "en": "the picture",
+       "lv": "het schilderij",
+       "ipa": "dhe PIKtsja"
+      },
+      {
+       "id": "v.14",
+       "en": "the piano",
+       "lv": "de piano",
+       "ipa": "dhe piÈnoow"
+      },
+      {
+       "id": "v.15",
+       "en": "the grandfather",
+       "lv": "de grootvader",
+       "ipa": "dhe GHRÈNfaadha"
+      },
+      {
+       "id": "v.16",
+       "en": "the grandmother",
+       "lv": "de grootmoeder",
+       "ipa": "dhe GHRÈNmadha"
+      },
+      {
+       "id": "v.17",
+       "en": "the chair",
+       "lv": "de stoel",
+       "ipa": "dhe tsjè:"
+      },
+      {
+       "id": "v.18",
+       "en": "hang",
+       "lv": "ophangen; hangen",
+       "ipa": "hèng"
+      },
+      {
+       "id": "v.19",
+       "en": "the fence",
+       "lv": "het hek",
+       "ipa": "dhe fens"
+      },
+      {
+       "id": "v.20",
+       "en": "the bridge",
+       "lv": "de brug",
+       "ipa": "dhe bridzj"
+      },
+      {
+       "id": "v.21",
+       "en": "cross",
+       "lv": "oversteken, over … gaan",
+       "ipa": "kros"
+      },
+      {
+       "id": "v.22",
+       "en": "plant",
+       "lv": "planten",
+       "ipa": "plaant"
+      },
+      {
+       "id": "v.23",
+       "en": "the bush",
+       "lv": "de struik",
+       "ipa": "dhe boesj"
+      },
+      {
+       "id": "v.24",
+       "en": "grow",
+       "lv": "groeien",
+       "ipa": "ghroow"
+      },
+      {
+       "id": "v.25",
+       "en": "the mill",
+       "lv": "de molen",
+       "ipa": "dhe mil"
+      },
+      {
+       "id": "v.26",
+       "en": "the barn",
+       "lv": "de schuur",
+       "ipa": "dhe baan"
+      },
+      {
+       "id": "v.27",
+       "en": "the pond",
+       "lv": "de vijver",
+       "ipa": "dhe pond"
+      },
+      {
+       "id": "v.28",
+       "en": "the garden",
+       "lv": "de tuin",
+       "ipa": "dhe GHAAden"
+      },
+      {
+       "id": "v.29",
+       "en": "the field",
+       "lv": "het veld",
+       "ipa": "dhe field"
+      },
+      {
+       "id": "v.30",
+       "en": "the gazebo",
+       "lv": "het prieel",
+       "ipa": "dhe gheZIEboow"
+      },
+      {
+       "id": "v.31",
+       "en": "the wall",
+       "lv": "de muur, de wand",
+       "ipa": "dhe wool"
+      },
+      {
+       "id": "v.32",
+       "en": "the map",
+       "lv": "de kaart",
+       "ipa": "dhe mèp"
+      },
+      {
+       "id": "v.33",
+       "en": "the country",
+       "lv": "het land",
+       "ipa": "dhe KANtri"
+      },
+      {
+       "id": "v.34",
+       "en": "the city",
+       "lv": "de stad",
+       "ipa": "dhe SIti"
+      },
+      {
+       "id": "v.35",
+       "en": "the mountain",
+       "lv": "de berg",
+       "ipa": "dhe MAUNtin"
+      },
+      {
+       "id": "v.36",
+       "en": "the lake",
+       "lv": "het meer",
+       "ipa": "dhe leejk"
+      },
+      {
+       "id": "v.37",
+       "en": "the river",
+       "lv": "de rivier",
+       "ipa": "dhe RIva"
+      },
+      {
+       "id": "v.38",
+       "en": "show",
+       "lv": "tonen",
+       "ipa": "sjoow"
+      },
+      {
+       "id": "v.39",
+       "en": "name",
+       "lv": "noemen",
+       "ipa": "neejm"
+      },
+      {
+       "id": "v.40",
+       "en": "this is how",
+       "lv": "zo, op deze manier",
+       "ipa": "dhis iz hau"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatica",
+   "groups": [
+    {
+     "title": "Voorzetsels",
+     "id": "g-priev",
+     "items": [
+      {
+       "id": "g1.1",
+       "en": "in front of",
+       "lv": "vooraan, aan de voorkant"
+      },
+      {
+       "id": "g1.2",
+       "en": "behind",
+       "lv": "achter"
+      },
+      {
+       "id": "g1.3",
+       "en": "under",
+       "lv": "onder"
+      },
+      {
+       "id": "g1.4",
+       "en": "above, over",
+       "lv": "boven"
+      },
+      {
+       "id": "g1.5",
+       "en": "next to",
+       "lv": "naast"
+      },
+      {
+       "id": "g1.6",
+       "en": "between",
+       "lv": "tussen"
+      },
+      {
+       "id": "g1.7",
+       "lv": "Een voorzetsel staat voor het zelfstandig naamwoord: *in front of the mirror* — voor de spiegel. Bij *in front* hoort *of*, bij *next* hoort *to*, maar *behind*, *under*, *above* en *between* staan zonder *of*."
+      },
+      {
+       "id": "g1.8",
+       "lv": "*above* en *over* betekenen allebei ‘boven’. *over* betekent ook ‘over’: *go over the bridge* — over de brug gaan."
+      }
+     ]
+    },
+    {
+     "title": "Waarheen? en waar? — hetzelfde voorzetsel",
+     "id": "g-kurp",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "In het Engels betekent *where?* zowel ‘waar?’ als ‘waarheen?’. Het zelfstandig naamwoord verandert niet, en deze voorzetsels zijn in beide gevallen dezelfde. Of er beweging is, zie je aan het werkwoord: *is putting* (zet neer), *is sitting down* (gaat zitten) — waarheen?; *is* (is, bevindt zich), *is sitting* (zit) — waar?"
+      },
+      {
+       "id": "g2.2",
+       "en": "He is putting the bucket under the bench.",
+       "lv": "Hij zet de emmer onder de bank."
+      },
+      {
+       "id": "g2.3",
+       "en": "The bucket is under the bench.",
+       "lv": "De emmer staat onder de bank."
+      },
+      {
+       "id": "g2.4",
+       "en": "He is sitting down next to his grandfather.",
+       "lv": "Hij gaat naast zijn grootvader zitten."
+      },
+      {
+       "id": "g2.5",
+       "en": "He is sitting next to his grandfather.",
+       "lv": "Hij zit naast zijn grootvader."
+      }
+     ]
+    },
+    {
+     "title": "Samenvatting: waarheen?",
+     "id": "g-kopkurp",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "He is going into the room.",
+       "lv": "Hij gaat de kamer in."
+      },
+      {
+       "id": "g3.2",
+       "en": "He is going to the piano.",
+       "lv": "Hij gaat naar de piano."
+      },
+      {
+       "id": "g3.3",
+       "en": "He is going into the yard.",
+       "lv": "Hij gaat het erf op."
+      },
+      {
+       "id": "g3.4",
+       "en": "He is stepping in front of the board.",
+       "lv": "Hij gaat voor het schoolbord staan."
+      },
+      {
+       "id": "g3.5",
+       "en": "He is going behind the fence.",
+       "lv": "Hij gaat achter het hek staan."
+      },
+      {
+       "id": "g3.6",
+       "en": "He is going under the tree.",
+       "lv": "Hij gaat onder de boom staan."
+      },
+      {
+       "id": "g3.7",
+       "en": "He is crossing the bridge.",
+       "lv": "Hij gaat de brug over."
+      },
+      {
+       "id": "g3.8",
+       "en": "He is sitting down next to the gazebo.",
+       "lv": "Hij gaat naast het prieel zitten."
+      },
+      {
+       "id": "g3.9",
+       "en": "He is sitting down between his brother and his sister.",
+       "lv": "Hij gaat tussen zijn broer en zijn zus zitten."
+      }
+     ]
+    },
+    {
+     "title": "Samenvatting: waar?",
+     "id": "g-kopkur",
+     "items": [
+      {
+       "id": "g4.1",
+       "en": "He is in the room.",
+       "lv": "Hij is in de kamer."
+      },
+      {
+       "id": "g4.2",
+       "en": "He is at the piano.",
+       "lv": "Hij is bij de piano."
+      },
+      {
+       "id": "g4.3",
+       "en": "He is in the yard.",
+       "lv": "Hij is op het erf."
+      },
+      {
+       "id": "g4.4",
+       "en": "He is standing in front of the board.",
+       "lv": "Hij staat voor het schoolbord."
+      },
+      {
+       "id": "g4.5",
+       "en": "He is behind the fence.",
+       "lv": "Hij is achter het hek."
+      },
+      {
+       "id": "g4.6",
+       "en": "He is under the tree.",
+       "lv": "Hij is onder de boom."
+      },
+      {
+       "id": "g4.7",
+       "en": "He is on the bridge.",
+       "lv": "Hij is op de brug."
+      },
+      {
+       "id": "g4.8",
+       "en": "He is sitting next to the gazebo.",
+       "lv": "Hij zit naast het prieel."
+      },
+      {
+       "id": "g4.9",
+       "en": "He is sitting between his brother and his sister.",
+       "lv": "Hij zit tussen zijn broer en zijn zus."
+      }
+     ]
+    },
+    {
+     "title": "*go to* / *go into* / *go up to*",
+     "id": "g-entrar",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "*go to* — gaan naar; *go into* — naar binnen gaan; *come into* — binnenkomen; *go up to* — naar iets of iemand toe gaan; *go out of* — uit iets gaan."
+      },
+      {
+       "id": "g5.2",
+       "en": "The pupil is going to school.",
+       "lv": "De leerling gaat naar school."
+      },
+      {
+       "id": "g5.3",
+       "en": "The teacher is going into the classroom.",
+       "lv": "De leraar gaat de klas binnen."
+      },
+      {
+       "id": "g5.4",
+       "en": "We are going out of the house.",
+       "lv": "Wij gaan het huis uit."
+      },
+      {
+       "id": "g5.5",
+       "en": "The pupil is going up to the board.",
+       "lv": "De leerling gaat naar het schoolbord toe."
+      }
+     ]
+    },
+    {
+     "title": "*the map*",
+     "id": "g-mapa",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*map* is een kaart waarop je landen, steden en rivieren ziet. Een speelkaart en een wenskaart hebben in het Engels een ander woord — *card*."
+      }
+     ]
+    },
+    {
+     "title": "*show*, *hang*",
+     "id": "g-mostrar",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Na *he* en *she* komt er een -s bij. Na *show* noem je meestal eerst aan wie je iets toont en daarna wat je toont: *He shows the teacher a map.* — Hij toont de leraar een kaart."
+      },
+      {
+       "id": "g7.1",
+       "en": "I show",
+       "lv": "ik toon"
+      },
+      {
+       "id": "g7.2",
+       "en": "you show",
+       "lv": "jij toont"
+      },
+      {
+       "id": "g7.3",
+       "en": "he / she shows",
+       "lv": "hij / zij toont"
+      },
+      {
+       "id": "g7.4",
+       "en": "we show",
+       "lv": "wij tonen"
+      },
+      {
+       "id": "g7.5",
+       "en": "you show",
+       "lv": "jullie tonen"
+      },
+      {
+       "id": "g7.6",
+       "en": "they show",
+       "lv": "zij tonen"
+      },
+      {
+       "id": "g7.7",
+       "en": "I hang, you hang, he hangs",
+       "lv": "ik hang op, jij hangt op, hij hangt op"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uitspraak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "In de woorden *behind* en *between* ligt de klemtoon op de tweede lettergreep: biHAJND, biTWIEN."
+      },
+      {
+       "id": "i.2",
+       "lv": "De letters ow in de woorden *show*, *throw* en *grow* spreek je uit als oow: (sjoow), (throow), (ghroow)."
+      },
+      {
+       "id": "i.3",
+       "lv": "De letters ou spreek je in elk woord anders uit: *country* (KANtri), maar *mountain* (MAUNtin)."
+      },
+      {
+       "id": "i.4",
+       "lv": "De letters dge spreek je uit als dzj: *bridge* (bridzj)."
+      },
+      {
+       "id": "i.5",
+       "lv": "De letter r aan het eind van een woord spreek je in Groot-Brittannië meestal niet uit (je hoort hem alleen als het volgende woord met een klinker begint): *mirror* (MIra), *river* (RIva), *chair* (tsjè:)."
+      },
+      {
+       "id": "i.6",
+       "lv": "De letters th in het woord *throw* spreek je zonder stem uit (throow), maar in de woorden *the* en *grandfather* met stem: (dhe), (GHRÈNfaadha)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Oefening",
+   "intro": "Onthoud: *to* — naar, tot; *in* — in (ook *in the field* — op het veld); *at* — bij, aan; *on* — op een oppervlak. Je zegt *in front of*, maar *behind* en *under* staan zonder *of*.",
+   "groups": [
+    {
+     "title": "Waarheen? — vul in: *to*, *of*, *the* of *and*",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "en": "Anna is going ... the garden.",
+       "answer": "Anna is going to the garden."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "en": "Anna is going ... the pond.",
+       "answer": "Anna is going to the pond."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "en": "Anna is stepping in front ... the mill.",
+       "answer": "Anna is stepping in front of the mill."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "en": "Anna is going behind ... barn.",
+       "answer": "Anna is going behind the barn."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "en": "Anna is going ... the field.",
+       "answer": "Anna is going to the field."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "en": "Anna is crossing ... bridge.",
+       "answer": "Anna is crossing the bridge."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "en": "Anna is sitting down under ... tree.",
+       "answer": "Anna is sitting down under the tree."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "en": "Anna is sitting down between the bush ... the gazebo.",
+       "answer": "Anna is sitting down between the bush and the gazebo."
+      }
+     ]
+    },
+    {
+     "title": "Waar? — vul in: *in*, *at*, *on*, *of*, *the* of *and*",
+     "items": [
+      {
+       "id": "f.9",
+       "type": "fill",
+       "en": "Anna is often ... the garden.",
+       "answer": "Anna is often in the garden."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "en": "Anna is often ... the pond.",
+       "answer": "Anna is often at the pond."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "en": "Anna is often in front ... the mill.",
+       "answer": "Anna is often in front of the mill."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "en": "Anna is often behind ... barn.",
+       "answer": "Anna is often behind the barn."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "en": "Anna is often ... the field.",
+       "answer": "Anna is often in the field."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "en": "Anna is often ... the bridge.",
+       "answer": "Anna is often on the bridge."
+      },
+      {
+       "id": "f.15",
+       "type": "fill",
+       "en": "Anna is often under ... tree.",
+       "answer": "Anna is often under the tree."
+      },
+      {
+       "id": "f.16",
+       "type": "fill",
+       "en": "Anna is often between the bush ... the gazebo.",
+       "answer": "Anna is often between the bush and the gazebo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Vertaal",
+   "intro": "Zeg het in het Engels. Dit is een verhaal waarin de handelingen na elkaar gebeuren. Gebruik daarom de gewone tegenwoordige tijd: *he comes*, *he shows*. Daarna zie je op het kaartje het antwoord.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "De leraar komt de klas in.",
+       "en": "The teacher comes into the classroom.",
+       "also": [
+        "The teacher is coming into the classroom."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Hij heeft een kaart in de hand.",
+       "en": "He has a map in his hand.",
+       "also": [
+        "He has got a map in his hand.",
+        "He's got a map in his hand."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Hij hangt de kaart aan de muur.",
+       "en": "He hangs the map on the wall.",
+       "also": [
+        "He is hanging the map on the wall.",
+        "He's hanging the map on the wall."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Hij toont de leerlingen en de leerlinges veel landen, steden, bergen, meren en rivieren.",
+       "en": "He shows the pupils many countries, cities, mountains, lakes and rivers.",
+       "also": [
+        "He is showing the pupils many countries, cities, mountains, lakes and rivers.",
+        "He's showing the pupils many countries, cities, mountains, lakes and rivers.",
+        "He shows the pupils a lot of countries, cities, mountains, lakes and rivers."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Dan roept de leraar een leerling naar voren.",
+       "en": "Then the teacher calls a pupil."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "De leerling gaat naar de kaart toe.",
+       "en": "The pupil goes up to the map.",
+       "also": [
+        "The pupil is going up to the map."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Hij blijft voor de kaart staan.",
+       "en": "He stays standing in front of the map.",
+       "also": [
+        "He stops in front of the map."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Hij noemt de steden, de bergen en de rivieren en toont ze aan de leraar.",
+       "en": "He names the cities, mountains and rivers and shows them to the teacher.",
+       "also": [
+        "He names and shows the teacher the cities, mountains and rivers."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Zo werkt de leraar in de klas.",
+       "en": "This is how the teacher works in the classroom.",
+       "also": [
+        "That is how the teacher works in the classroom."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,837 @@
+{
+ "id": "lesson21",
+ "title": "Les 21",
+ "subtitle": "where … from? / where … to? / where?, from / out of / with",
+ "intro": "Eenentwintigste les: where … from? (waarvandaan?), where … to? (waarheen?) en where? (waar?), de voorzetsels from, out of en with.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekst / Lezen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "The woodcutters are working in the barn.",
+       "lv": "De houthakkers werken in de schuur."
+      },
+      {
+       "id": "d.2",
+       "en": "They are sawing and chopping wood.",
+       "lv": "Zij zagen en hakken brandhout."
+      },
+      {
+       "id": "d.3",
+       "en": "They have saws and axes.",
+       "lv": "Zij hebben zagen en bijlen."
+      },
+      {
+       "id": "d.4",
+       "en": "Two men are sawing with one saw; one man is chopping wood with an axe.",
+       "lv": "Twee mannen zagen met één zaag, één man hakt brandhout met een bijl."
+      },
+      {
+       "id": "d.5",
+       "en": "The father is in the field.",
+       "lv": "De vader is op het veld."
+      },
+      {
+       "id": "d.6",
+       "en": "He is coming from the field.",
+       "lv": "Hij komt van het veld."
+      },
+      {
+       "id": "d.7",
+       "en": "He has an axe in his hand.",
+       "lv": "Hij heeft een bijl in zijn hand."
+      },
+      {
+       "id": "d.8",
+       "en": "He wants to go to the barn.",
+       "lv": "Hij wil naar de schuur gaan."
+      },
+      {
+       "id": "d.9",
+       "en": "He wants to help the woodcutters.",
+       "lv": "Hij wil de houthakkers helpen."
+      },
+      {
+       "id": "d.10",
+       "en": "A man is climbing down from the mountain.",
+       "lv": "Een man klimt van de berg naar beneden."
+      },
+      {
+       "id": "d.11",
+       "en": "He is crossing the bridge and coming into the yard.",
+       "lv": "Hij gaat over de brug en komt op het erf aan."
+      },
+      {
+       "id": "d.12",
+       "en": "He wants to speak to the father.",
+       "lv": "Hij wil met de vader spreken."
+      },
+      {
+       "id": "d.13",
+       "en": "The mother is coming out of the house.",
+       "lv": "De moeder komt uit het huis."
+      },
+      {
+       "id": "d.14",
+       "en": "She is going into the yard and calling the father.",
+       "lv": "Zij gaat naar het erf en roept de vader."
+      },
+      {
+       "id": "d.15",
+       "en": "The father is coming out of the barn.",
+       "lv": "De vader komt uit de schuur."
+      },
+      {
+       "id": "d.16",
+       "en": "He is greeting the man and going into the room with him.",
+       "lv": "Hij groet de man en gaat samen met hem de kamer in."
+      },
+      {
+       "id": "d.17",
+       "en": "The farmer is coming out of the kitchen.",
+       "lv": "De boerin komt uit de keuken."
+      },
+      {
+       "id": "d.18",
+       "en": "She has to fetch milk.",
+       "lv": "Zij moet melk halen."
+      },
+      {
+       "id": "d.19",
+       "en": "She is hurrying to the cellar.",
+       "lv": "Zij haast zich naar de kelder."
+      },
+      {
+       "id": "d.20",
+       "en": "She is taking the milk.",
+       "lv": "Zij neemt de melk."
+      },
+      {
+       "id": "d.21",
+       "en": "She is climbing out of the cellar with a bucket.",
+       "lv": "Zij klimt met een emmer uit de kelder."
+      },
+      {
+       "id": "d.22",
+       "en": "She is going back to the kitchen.",
+       "lv": "Zij gaat terug naar de keuken."
+      },
+      {
+       "id": "d.23",
+       "en": "She is working hard in the kitchen.",
+       "lv": "Zij werkt ijverig in de keuken."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Woordjes",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "the woodcutter",
+       "lv": "de houthakker",
+       "ipa": "dhe WOEDkata"
+      },
+      {
+       "id": "v.2",
+       "en": "saw",
+       "lv": "zagen",
+       "ipa": "soo"
+      },
+      {
+       "id": "v.3",
+       "en": "chop wood",
+       "lv": "brandhout hakken",
+       "ipa": "tsjop woed"
+      },
+      {
+       "id": "v.4",
+       "en": "the axe",
+       "lv": "de bijl",
+       "ipa": "dhie èks"
+      },
+      {
+       "id": "v.5",
+       "en": "from",
+       "lv": "van, uit",
+       "ipa": "from"
+      },
+      {
+       "id": "v.6",
+       "en": "out of",
+       "lv": "uit",
+       "ipa": "aut ov"
+      },
+      {
+       "id": "v.7",
+       "en": "with",
+       "lv": "met",
+       "ipa": "widh"
+      },
+      {
+       "id": "v.8",
+       "en": "help",
+       "lv": "helpen",
+       "ipa": "help"
+      },
+      {
+       "id": "v.9",
+       "en": "come out of",
+       "lv": "komen uit",
+       "ipa": "kam aut ov"
+      },
+      {
+       "id": "v.10",
+       "en": "I come out",
+       "lv": "ik kom naar buiten",
+       "ipa": "aj kam aut"
+      },
+      {
+       "id": "v.11",
+       "en": "you come out",
+       "lv": "jij komt naar buiten",
+       "ipa": "joe: kam aut"
+      },
+      {
+       "id": "v.12",
+       "en": "he comes out",
+       "lv": "hij komt naar buiten",
+       "ipa": "hie kamz aut"
+      },
+      {
+       "id": "v.13",
+       "en": "climb down from",
+       "lv": "naar beneden klimmen vanaf, afdalen van",
+       "ipa": "klajm daun from"
+      },
+      {
+       "id": "v.14",
+       "en": "call",
+       "lv": "roepen",
+       "ipa": "kool"
+      },
+      {
+       "id": "v.15",
+       "en": "fetch",
+       "lv": "gaan halen",
+       "ipa": "fetsj"
+      },
+      {
+       "id": "v.16",
+       "en": "run, hurry",
+       "lv": "rennen, zich haasten",
+       "ipa": "ran, HAri"
+      },
+      {
+       "id": "v.17",
+       "en": "come back, go back",
+       "lv": "terugkeren, teruggaan",
+       "ipa": "kam bèk, ghoow bèk"
+      },
+      {
+       "id": "v.18",
+       "en": "find",
+       "lv": "vinden",
+       "ipa": "fajnd"
+      },
+      {
+       "id": "v.19",
+       "en": "see",
+       "lv": "zien",
+       "ipa": "sie"
+      },
+      {
+       "id": "v.20",
+       "en": "you see",
+       "lv": "jij ziet",
+       "ipa": "joe: sie"
+      },
+      {
+       "id": "v.21",
+       "en": "he sees",
+       "lv": "hij ziet",
+       "ipa": "hie siez"
+      },
+      {
+       "id": "v.22",
+       "en": "work hard",
+       "lv": "ijverig werken, hard werken",
+       "ipa": "weuk haad"
+      },
+      {
+       "id": "v.23",
+       "en": "the barn",
+       "lv": "de schuur",
+       "ipa": "dhe baan"
+      },
+      {
+       "id": "v.24",
+       "en": "the field",
+       "lv": "het veld",
+       "ipa": "dhe field"
+      },
+      {
+       "id": "v.25",
+       "en": "the mountain",
+       "lv": "de berg",
+       "ipa": "dhe MAUNtin"
+      },
+      {
+       "id": "v.26",
+       "en": "the bridge",
+       "lv": "de brug",
+       "ipa": "dhe bridzj"
+      },
+      {
+       "id": "v.27",
+       "en": "the yard",
+       "lv": "het erf",
+       "ipa": "dhe jaad"
+      },
+      {
+       "id": "v.28",
+       "en": "the cellar",
+       "lv": "de kelder",
+       "ipa": "dhe SEla"
+      },
+      {
+       "id": "v.29",
+       "en": "the kitchen",
+       "lv": "de keuken",
+       "ipa": "dhe KItsjin"
+      },
+      {
+       "id": "v.30",
+       "en": "the milk",
+       "lv": "de melk",
+       "ipa": "dhe milk"
+      },
+      {
+       "id": "v.31",
+       "en": "the bucket",
+       "lv": "de emmer",
+       "ipa": "dhe BAkit"
+      },
+      {
+       "id": "v.32",
+       "en": "the saw",
+       "lv": "de zaag",
+       "ipa": "dhe soo"
+      },
+      {
+       "id": "v.33",
+       "en": "arrive",
+       "lv": "aankomen",
+       "ipa": "eRAJV"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatica",
+   "groups": [
+    {
+     "title": "*from*, *out of*, *with*",
+     "id": "g-de",
+     "items": [
+      {
+       "id": "g1.1",
+       "en": "from",
+       "lv": "van, uit"
+      },
+      {
+       "id": "g1.2",
+       "en": "out of",
+       "lv": "uit (van binnen naar buiten)"
+      },
+      {
+       "id": "g1.3",
+       "en": "with",
+       "lv": "met"
+      },
+      {
+       "id": "g1.4",
+       "en": "with the man",
+       "lv": "met de man"
+      },
+      {
+       "id": "g1.5",
+       "en": "from the field",
+       "lv": "van het veld"
+      },
+      {
+       "id": "g1.6",
+       "en": "out of the kitchen",
+       "lv": "uit de keuken"
+      },
+      {
+       "id": "g1.7",
+       "lv": "Een zelfstandig naamwoord verandert niet na een voorzetsel. De persoonlijke voornaamwoorden hebben een speciale vorm: *with him* — met hem, *from her* — van haar."
+      },
+      {
+       "id": "g1.8",
+       "lv": "Niet elk Nederlands ‘met’ is *with*: *speak to the father* — met de vader spreken, *a bucket of milk* — een emmer met melk."
+      }
+     ]
+    },
+    {
+     "title": "Waarvandaan? — *where … from?*",
+     "id": "g-dedonde",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Voor ‘van’ en ‘uit’ heeft het Engels verschillende woorden: *from* — van een plaats; *out of* — uit iets, van binnen naar buiten; *off* — van een oppervlak af. In een vraag blijft *from* aan het eind staan."
+      },
+      {
+       "id": "g2.2",
+       "en": "The farmer is in the kitchen.",
+       "lv": "De boerin is in de keuken."
+      },
+      {
+       "id": "g2.3",
+       "en": "Where is she coming from?",
+       "lv": "Waar komt zij vandaan?"
+      },
+      {
+       "id": "g2.4",
+       "en": "She is coming out of the kitchen.",
+       "lv": "Zij komt uit de keuken."
+      },
+      {
+       "id": "g2.5",
+       "en": "The book is in the wardrobe.",
+       "lv": "Het boek ligt in de kast."
+      },
+      {
+       "id": "g2.6",
+       "en": "I am taking the book out of the wardrobe.",
+       "lv": "Ik haal het boek uit de kast."
+      },
+      {
+       "id": "g2.7",
+       "en": "The boy is on the roof.",
+       "lv": "De jongen is op het dak."
+      },
+      {
+       "id": "g2.8",
+       "en": "He is climbing down from the roof.",
+       "lv": "Hij klimt van het dak af."
+      },
+      {
+       "id": "g2.9",
+       "en": "I am taking the book off the wardrobe.",
+       "lv": "Ik haal het boek van de kast af."
+      }
+     ]
+    },
+    {
+     "title": "*where … from?* / *where … to?* / *where?*",
+     "id": "g-trisj",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "Where is he coming from? — From the field.",
+       "lv": "Waar komt hij vandaan? — Van het veld."
+      },
+      {
+       "id": "g3.2",
+       "en": "Where is he going? — To the barn.",
+       "lv": "Waar gaat hij heen? — Naar de schuur."
+      },
+      {
+       "id": "g3.3",
+       "en": "Where is he working? — In the barn.",
+       "lv": "Waar werkt hij? — In de schuur."
+      },
+      {
+       "id": "g3.4",
+       "lv": "In de vraag ‘waarheen?’ zeg je meestal geen *to*: *Where is he going?* In de vraag ‘waarvandaan?’ mag je *from* niet weglaten."
+      }
+     ]
+    },
+    {
+     "title": "Bij iemand vandaan — *'s house*",
+     "id": "g-casade",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Kom je bij iemand thuis vandaan, dan voeg je in het Engels *'s* toe en vaak ook *house*: *We are coming from a friend's house.* — Wij komen bij een vriend vandaan. *friend* is zowel ‘vriend’ als ‘vriendin’."
+      }
+     ]
+    },
+    {
+     "title": "Materiaal",
+     "id": "g-mat",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Het materiaal waarvan iets is, noem je met *made of* (les 20). Verandert het materiaal sterk als je er iets van maakt, dan zeg je vaak *made from*."
+      },
+      {
+       "id": "g5.2",
+       "en": "The doors are made of wood.",
+       "lv": "De deuren zijn van hout."
+      },
+      {
+       "id": "g5.3",
+       "en": "The windows are made of glass.",
+       "lv": "De ramen zijn van glas."
+      },
+      {
+       "id": "g5.4",
+       "en": "The pillows are made of feathers.",
+       "lv": "De kussens zijn van veren."
+      },
+      {
+       "id": "g5.5",
+       "en": "Clothes are made from wool.",
+       "lv": "Van wol maakt men kleren."
+      }
+     ]
+    },
+    {
+     "title": "*back* en *again*",
+     "id": "g-volver",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*back* betekent ‘terug’: *go back* — teruggaan, *come back* — terugkomen. *again* betekent ‘weer’ en staat meestal aan het eind van de zin (les 17)."
+      },
+      {
+       "id": "g6.2",
+       "en": "She is going back to the kitchen.",
+       "lv": "Zij gaat terug naar de keuken."
+      },
+      {
+       "id": "g6.3",
+       "en": "She is working again.",
+       "lv": "Zij werkt weer."
+      }
+     ]
+    },
+    {
+     "title": "*come out* — naar buiten komen",
+     "id": "g-salir",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "*come out* — naar buiten komen (naar de spreker toe), *go out* — naar buiten gaan (van de spreker weg). Zeg je waaruit, dan voeg je *of* toe: *come out of the house*."
+      },
+      {
+       "id": "g7.1",
+       "en": "I come out",
+       "lv": "ik kom naar buiten"
+      },
+      {
+       "id": "g7.2",
+       "en": "you come out",
+       "lv": "jij komt naar buiten"
+      },
+      {
+       "id": "g7.3",
+       "en": "he / she comes out",
+       "lv": "hij / zij komt naar buiten"
+      },
+      {
+       "id": "g7.4",
+       "en": "we come out",
+       "lv": "wij komen naar buiten"
+      },
+      {
+       "id": "g7.5",
+       "en": "you come out",
+       "lv": "jullie komen naar buiten"
+      },
+      {
+       "id": "g7.6",
+       "en": "they come out",
+       "lv": "zij komen naar buiten"
+      }
+     ]
+    },
+    {
+     "title": "*the axe*, *an axe*",
+     "id": "g-hacha",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "*axe* begint met een klinker. Daarom zeg je *an axe* en niet *a*. Meervoud — *axes*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uitspraak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "De letter x in het woord *axe* klinkt als ks, en de e aan het eind spreek je niet uit: (èks)."
+      },
+      {
+       "id": "i.2",
+       "lv": "De letters aw en de a voor ll klinken meestal als een lange oo: *saw* (soo), *call* (kool)."
+      },
+      {
+       "id": "i.3",
+       "lv": "De letters tch klinken als tsj, en ook ch klinkt meestal als tsj: *chop* (tsjop), *fetch* (fetsj)."
+      },
+      {
+       "id": "i.4",
+       "lv": "In de woorden *climb* (klajm), *find* (fajnd) en *arrive* (eRAJV) klinkt de letter i als aj."
+      },
+      {
+       "id": "i.5",
+       "lv": "De letter r voor een medeklinker spreek je in Groot-Brittannië niet uit: *yard* (jaad), *hard* (haad), *work* (weuk)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Oefening",
+   "intro": "Antwoord aan de hand van de leestekst.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "Where is the father coming from? → He is coming from the field.",
+       "lv": "vraag → antwoord"
+      },
+      {
+       "id": "u.2",
+       "en": "Where does he want to go? → He wants to go to the barn.",
+       "lv": "vraag → antwoord"
+      },
+      {
+       "id": "u.3",
+       "en": "Where is he speaking to the woodcutters? → He is speaking to the woodcutters in the barn.",
+       "lv": "vraag → antwoord"
+      },
+      {
+       "id": "u.4",
+       "en": "Where is the man climbing down from? → He is climbing down from the mountain.",
+       "lv": "vraag → antwoord"
+      },
+      {
+       "id": "u.5",
+       "en": "Where is he going? → He is going into the yard.",
+       "lv": "vraag → antwoord"
+      },
+      {
+       "id": "u.6",
+       "en": "Where does he find the father? → He finds the father in the yard.",
+       "lv": "vraag → antwoord"
+      },
+      {
+       "id": "u.7",
+       "en": "Where is the mother coming from? → She is coming out of the house.",
+       "lv": "vraag → antwoord"
+      },
+      {
+       "id": "u.8",
+       "en": "Where is she going? → She is going into the yard.",
+       "lv": "vraag → antwoord"
+      },
+      {
+       "id": "u.9",
+       "en": "Where does she see the man? → She sees the man in the yard.",
+       "lv": "vraag → antwoord"
+      },
+      {
+       "id": "u.10",
+       "en": "Where is the farmer coming from? → She is coming out of the kitchen.",
+       "lv": "vraag → antwoord"
+      },
+      {
+       "id": "u.11",
+       "en": "Where is she hurrying to? → She is hurrying to the cellar.",
+       "lv": "vraag → antwoord"
+      },
+      {
+       "id": "u.12",
+       "en": "Where is there a bucket of milk? → There is a bucket of milk in the cellar.",
+       "lv": "vraag → antwoord"
+      },
+      {
+       "id": "u.13",
+       "en": "Where is she climbing out of? → She is climbing out of the cellar.",
+       "lv": "vraag → antwoord"
+      },
+      {
+       "id": "u.14",
+       "en": "Where is she going back to? → She is going back to the kitchen.",
+       "lv": "vraag → antwoord"
+      },
+      {
+       "id": "u.15",
+       "en": "Where is she working hard? → She is working hard in the kitchen.",
+       "lv": "vraag → antwoord"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Vertaal",
+   "intro": "Zeg het in het Engels. Daarna zie je op het kaartje het antwoord.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Alle schriften zitten in de schooltas.",
+       "en": "All the exercise books are in the school bag.",
+       "also": [
+        "All the exercise books are in the bag."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ik haal de schriften uit de schooltas.",
+       "en": "I am taking the exercise books out of the school bag.",
+       "also": [
+        "I'm taking the exercise books out of the school bag.",
+        "I am taking the exercise books out of the bag.",
+        "I'm taking the exercise books out of the bag."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Ik haal het horloge uit mijn zak.",
+       "en": "I am taking the watch out of my pocket.",
+       "also": [
+        "I'm taking the watch out of my pocket.",
+        "I am pulling the watch out of my pocket.",
+        "I'm pulling the watch out of my pocket."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Een emmer met melk staat in de kelder.",
+       "en": "There is a bucket of milk in the cellar.",
+       "also": [
+        "There's a bucket of milk in the cellar.",
+        "The bucket of milk is in the cellar."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Ik draag de emmer uit de kelder.",
+       "en": "I am carrying the bucket out of the cellar.",
+       "also": [
+        "I'm carrying the bucket out of the cellar.",
+        "I am carrying the bucket from the cellar."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Ik neem de hoed van mijn hoofd.",
+       "en": "I am taking the hat off my head.",
+       "also": [
+        "I'm taking the hat off my head.",
+        "I am taking off my hat.",
+        "I'm taking off my hat."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Het schilderij hangt aan de muur.",
+       "en": "The picture is hanging on the wall.",
+       "also": [
+        "The picture is on the wall."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "De vader haalt het schilderij van de muur.",
+       "en": "The father is taking the picture off the wall.",
+       "also": [
+        "The father is taking the picture down from the wall."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "De bladmuziek ligt op de piano.",
+       "en": "The sheet music is on the piano."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ik haal de bladmuziek van de piano.",
+       "en": "I am taking the sheet music off the piano.",
+       "also": [
+        "I'm taking the sheet music off the piano."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Wij komen bij een vriend vandaan.",
+       "en": "We are coming from a friend's house.",
+       "also": [
+        "We're coming from a friend's house.",
+        "We are coming from a friend's."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Wij komen bij onze vriendin vandaan.",
+       "en": "We are coming from our friend's house.",
+       "also": [
+        "We're coming from our friend's house.",
+        "We are coming from our friend's."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Wij komen bij de leraar vandaan.",
+       "en": "We are coming from the teacher's house.",
+       "also": [
+        "We're coming from the teacher's house.",
+        "We are coming from the teacher's."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Iedereen komt bij een vriend of bij de leraar vandaan.",
+       "en": "Everyone is coming from a friend's house or from the teacher's house.",
+       "also": [
+        "Everyone is coming from a friend's or the teacher's house."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

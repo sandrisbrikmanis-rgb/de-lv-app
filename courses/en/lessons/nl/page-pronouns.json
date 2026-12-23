@@ -1,0 +1,393 @@
+{
+ "id": "pagePronouns",
+ "title": "Voornaamwoorden",
+ "subtitle": "I, you, he …; me, you, him …; my, your, his …",
+ "intro": "De vormen van de voornaamwoorden: het onderwerp (wie?), het lijdend en het meewerkend voorwerp (wie of wat? aan wie?), de vorm na een voorzetsel en het bezit.",
+ "sections": [
+  {
+   "key": "kas",
+   "title": "Wie? — het onderwerp",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.1",
+       "en": "I",
+       "lv": "ik",
+       "ipa": "aj"
+      },
+      {
+       "id": "n.2",
+       "en": "you",
+       "lv": "jij",
+       "ipa": "joe:"
+      },
+      {
+       "id": "n.3",
+       "en": "he",
+       "lv": "hij",
+       "ipa": "hie"
+      },
+      {
+       "id": "n.4",
+       "en": "she",
+       "lv": "zij (één vrouw)",
+       "ipa": "sjie"
+      },
+      {
+       "id": "n.5",
+       "en": "it",
+       "lv": "het, hij (een ding, een dier)",
+       "ipa": "it"
+      },
+      {
+       "id": "n.6",
+       "en": "we",
+       "lv": "wij",
+       "ipa": "wie"
+      },
+      {
+       "id": "n.7",
+       "en": "you",
+       "lv": "jullie; u (beleefd)",
+       "ipa": "joe:"
+      },
+      {
+       "id": "n.8",
+       "en": "they",
+       "lv": "zij, ze (meervoud)",
+       "ipa": "dheej"
+      },
+      {
+       "id": "n.9",
+       "lv": "*you* betekent ‘jij’, ‘jullie’ en ook het beleefde ‘u’. Wat er bedoeld wordt, begrijp je uit de situatie."
+      },
+      {
+       "id": "n.10",
+       "lv": "*they* zeg je over mannen, vrouwen en dingen, net als ‘zij’ in het Nederlands."
+      },
+      {
+       "id": "n.11",
+       "lv": "Over dingen zeg je *it*, niet *he* of *she*: *The table is low. It is brown.* — De tafel is laag. Hij is bruin."
+      },
+      {
+       "id": "n.12",
+       "lv": "*I* schrijf je altijd met een hoofdletter, maar *you* midden in een zin met een kleine letter, ook als je iemand beleefd aanspreekt."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ko",
+   "title": "Wie of wat? — het lijdend voorwerp",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.1",
+       "en": "me",
+       "lv": "mij",
+       "ipa": "mie"
+      },
+      {
+       "id": "a.2",
+       "en": "you",
+       "lv": "jou",
+       "ipa": "joe:"
+      },
+      {
+       "id": "a.3",
+       "en": "him",
+       "lv": "hem (een man)",
+       "ipa": "him"
+      },
+      {
+       "id": "a.4",
+       "en": "her",
+       "lv": "haar (een vrouw)",
+       "ipa": "heu"
+      },
+      {
+       "id": "a.5",
+       "en": "it",
+       "lv": "het, hem (een ding, een dier)",
+       "ipa": "it"
+      },
+      {
+       "id": "a.6",
+       "en": "us",
+       "lv": "ons",
+       "ipa": "as"
+      },
+      {
+       "id": "a.7",
+       "en": "you",
+       "lv": "jullie; u (beleefd)",
+       "ipa": "joe:"
+      },
+      {
+       "id": "a.8",
+       "en": "them",
+       "lv": "hen, ze (meervoud)",
+       "ipa": "dhem"
+      },
+      {
+       "id": "a.9",
+       "lv": "*you* en *it* veranderen niet: ze zijn als onderwerp en als lijdend voorwerp gelijk."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kam",
+   "title": "Aan wie? — het meewerkend voorwerp",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.0",
+       "lv": "In het Engels zijn de vormen voor het lijdend en het meewerkend voorwerp gelijk. *me* betekent zowel ‘mij’ als ‘aan mij’."
+      },
+      {
+       "id": "d.1",
+       "en": "me",
+       "lv": "mij"
+      },
+      {
+       "id": "d.2",
+       "en": "you",
+       "lv": "jou"
+      },
+      {
+       "id": "d.3",
+       "en": "him",
+       "lv": "hem, aan hem"
+      },
+      {
+       "id": "d.4",
+       "en": "her",
+       "lv": "haar, aan haar"
+      },
+      {
+       "id": "d.5",
+       "en": "it",
+       "lv": "het, eraan (een ding, een dier)"
+      },
+      {
+       "id": "d.6",
+       "en": "us",
+       "lv": "ons"
+      },
+      {
+       "id": "d.7",
+       "en": "you",
+       "lv": "jullie; u (beleefd)"
+      },
+      {
+       "id": "d.8",
+       "en": "them",
+       "lv": "hun, aan hen"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "priev",
+   "title": "Na een voorzetsel",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Na een voorzetsel (*for*, *with*, *to*, *from* …) gebruik je dezelfde vormen: *me*, *him*, *her*, *us*, *them*."
+      },
+      {
+       "id": "p.1",
+       "en": "for me",
+       "lv": "mij"
+      },
+      {
+       "id": "p.2",
+       "en": "for you",
+       "lv": "voor jou, voor jullie, voor u"
+      },
+      {
+       "id": "p.3",
+       "en": "for him, for her",
+       "lv": "hem, haar"
+      },
+      {
+       "id": "p.4",
+       "en": "for us",
+       "lv": "ons"
+      },
+      {
+       "id": "p.5",
+       "en": "for them",
+       "lv": "hun"
+      },
+      {
+       "id": "p.6",
+       "en": "with me, with you",
+       "lv": "met mij, met jou (les 17)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "mans",
+   "title": "Van wie? — bezit",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "m.0",
+       "lv": "Deze woorden staan voor het zelfstandig naamwoord en veranderen niet: *my book* — mijn boek, *my books* — mijn boeken. Een lidwoord gebruik je dan niet."
+      },
+      {
+       "id": "m.1",
+       "en": "my",
+       "lv": "mijn",
+       "ipa": "maj"
+      },
+      {
+       "id": "m.2",
+       "en": "your",
+       "lv": "jouw, je; jullie; uw",
+       "ipa": "joo"
+      },
+      {
+       "id": "m.3",
+       "en": "his",
+       "lv": "zijn (van een man)",
+       "ipa": "hiz"
+      },
+      {
+       "id": "m.4",
+       "en": "her",
+       "lv": "haar (van een vrouw)",
+       "ipa": "heu"
+      },
+      {
+       "id": "m.5",
+       "en": "its",
+       "lv": "zijn, haar (van een ding, een dier)",
+       "ipa": "its"
+      },
+      {
+       "id": "m.6",
+       "en": "our",
+       "lv": "ons, onze",
+       "ipa": "aua"
+      },
+      {
+       "id": "m.7",
+       "en": "their",
+       "lv": "hun",
+       "ipa": "dhè:"
+      },
+      {
+       "id": "m.8",
+       "lv": "*her* heeft drie functies, net als ‘haar’ in het Nederlands: lijdend voorwerp, meewerkend voorwerp en bezit. *I see her.* — Ik zie haar. *I am helping her.* — Ik help haar. *her book* — haar boek"
+      },
+      {
+       "id": "m.9",
+       "lv": "Let op het verschil: *its* — zijn, haar (van een ding); *it's* = *it is* — het is."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izvele",
+   "title": "Hoe kies je de juiste vorm?",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.1",
+       "en": "I, he, she, we, they",
+       "lv": "wie doet het? — het onderwerp, voor het werkwoord"
+      },
+      {
+       "id": "k.2",
+       "en": "me, him, her, us, them",
+       "lv": "wie of wat? aan wie? — het voorwerp, achter het werkwoord of een voorzetsel"
+      },
+      {
+       "id": "k.3",
+       "en": "my, his, her, our, their",
+       "lv": "van wie? — het bezit, voor het zelfstandig naamwoord"
+      },
+      {
+       "id": "k.4",
+       "lv": "Het onderwerp mag je in het Engels niet weglaten (behalve in de gebiedende wijs: *Come!*): *I am singing.* — Ik zing."
+      },
+      {
+       "id": "k.5",
+       "lv": "Het voorwerp staat direct achter het werkwoord, ook als er nog andere woorden volgen: *I see you.* — Ik zie jou."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "piemeri",
+   "title": "Voorbeelden",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e.1",
+       "en": "I see you.",
+       "lv": "Ik zie jou."
+      },
+      {
+       "id": "e.2",
+       "en": "I see him.",
+       "lv": "Ik zie hem."
+      },
+      {
+       "id": "e.3",
+       "en": "I see her.",
+       "lv": "Ik zie haar."
+      },
+      {
+       "id": "e.4",
+       "en": "I am helping you.",
+       "lv": "Ik help jou."
+      },
+      {
+       "id": "e.5",
+       "en": "I am giving him a book.",
+       "lv": "Ik geef hem een boek."
+      },
+      {
+       "id": "e.6",
+       "en": "We thank you.",
+       "lv": "Wij bedanken jullie."
+      },
+      {
+       "id": "e.7",
+       "en": "I like soup.",
+       "lv": "Ik vind de soep lekker."
+      },
+      {
+       "id": "e.9",
+       "en": "We like you.",
+       "lv": "Wij vinden jullie aardig."
+      },
+      {
+       "id": "e.8",
+       "lv": "Let op bij *like*: in het Nederlands kun je zeggen ‘het smaakt mij’, maar in het Engels is het onderwerp *I*, niet *me*."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

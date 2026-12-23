@@ -1,0 +1,837 @@
+{
+ "id": "lesson11",
+ "title": "Les 11",
+ "subtitle": "have, not any / no, bezit en samengestelde zelfstandige naamwoorden",
+ "intro": "Elfde les: have, de ontkenning met not any en no, bezit uitdrukken, samengestelde zelfstandige naamwoorden en de woordvolgorde bij because.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogen / zinnen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I have a brother.",
+       "lv": "Ik heb een broer."
+      },
+      {
+       "id": "d.2",
+       "en": "You have a brother.",
+       "lv": "Jij hebt een broer."
+      },
+      {
+       "id": "d.3",
+       "en": "He has a brother.",
+       "lv": "Hij heeft een broer."
+      },
+      {
+       "id": "d.4",
+       "en": "She has a brother.",
+       "lv": "Zij heeft een broer."
+      },
+      {
+       "id": "d.5",
+       "en": "The child has a brother.",
+       "lv": "Het kind heeft een broer."
+      },
+      {
+       "id": "d.6",
+       "en": "We have a brother.",
+       "lv": "Wij hebben een broer."
+      },
+      {
+       "id": "d.7",
+       "en": "You have a brother.",
+       "lv": "Jullie hebben een broer."
+      },
+      {
+       "id": "d.8",
+       "en": "They have a brother.",
+       "lv": "Zij hebben een broer."
+      },
+      {
+       "id": "d.9",
+       "en": "I do not have any brothers.",
+       "lv": "Ik heb geen broers."
+      },
+      {
+       "id": "d.10",
+       "en": "You do not have any brothers.",
+       "lv": "Jij hebt geen broers."
+      },
+      {
+       "id": "d.11",
+       "en": "He does not have any brothers.",
+       "lv": "Hij heeft geen broers."
+      },
+      {
+       "id": "d.12",
+       "en": "She does not have any brothers.",
+       "lv": "Zij heeft geen broers."
+      },
+      {
+       "id": "d.13",
+       "en": "The child does not have any brothers.",
+       "lv": "Het kind heeft geen broers."
+      },
+      {
+       "id": "d.14",
+       "en": "We do not have any brothers.",
+       "lv": "Wij hebben geen broers."
+      },
+      {
+       "id": "d.15",
+       "en": "You do not have any brothers.",
+       "lv": "Jullie hebben geen broers."
+      },
+      {
+       "id": "d.16",
+       "en": "They do not have any brothers.",
+       "lv": "Zij hebben geen broers."
+      },
+      {
+       "id": "d.17",
+       "en": "I have a room.",
+       "lv": "Ik heb een kamer."
+      },
+      {
+       "id": "d.18",
+       "en": "The room is not big, but it is bright and warm.",
+       "lv": "De kamer is niet groot, maar hij is licht en warm."
+      },
+      {
+       "id": "d.19",
+       "en": "The room has a window.",
+       "lv": "De kamer heeft een raam."
+      },
+      {
+       "id": "d.20",
+       "en": "The window is wide.",
+       "lv": "Het raam is breed."
+      },
+      {
+       "id": "d.21",
+       "en": "You have a desk.",
+       "lv": "Jij hebt een bureau."
+      },
+      {
+       "id": "d.22",
+       "en": "There are three books there.",
+       "lv": "Daar liggen drie boeken."
+      },
+      {
+       "id": "d.23",
+       "en": "Anna has a pen, a pencil and a rubber.",
+       "lv": "Anna heeft een pen, een potlood en een gum."
+      },
+      {
+       "id": "d.24",
+       "en": "Anna is writing and asks, “Frank, are you writing too?”",
+       "lv": "Anna schrijft en vraagt: ‘Frank, schrijf jij ook?’"
+      },
+      {
+       "id": "d.25",
+       "en": "Frank answers, “I cannot write. I do not have an exercise book, a pencil or a rubber.”",
+       "lv": "Frank antwoordt: ‘Ik kan niet schrijven. Ik heb geen schrift, geen potlood en geen gum.’"
+      },
+      {
+       "id": "d.26",
+       "en": "Anna says, “Take this exercise book and this pencil. We will work together.”",
+       "lv": "Anna zegt: ‘Neem dit schrift en dit potlood. Wij zullen samen werken.’"
+      },
+      {
+       "id": "d.27",
+       "en": "Anna and Frank often work together.",
+       "lv": "Anna en Frank werken vaak samen."
+      },
+      {
+       "id": "d.28",
+       "en": "They are friends.",
+       "lv": "Zij zijn vrienden."
+      },
+      {
+       "id": "d.29",
+       "en": "What do you have? I have a wardrobe, a table and two chairs.",
+       "lv": "Wat heb jij? Ik heb een kast, een tafel en twee stoelen."
+      },
+      {
+       "id": "d.30",
+       "en": "What do you have? We have a table lamp, a bookshelf and a map.",
+       "lv": "Wat hebben jullie? Wij hebben een bureaulamp, een boekenplank en een landkaart."
+      },
+      {
+       "id": "d.31",
+       "en": "Who is happy?",
+       "lv": "Wie is gelukkig?"
+      },
+      {
+       "id": "d.32",
+       "en": "I am happy because I have a father and a mother.",
+       "lv": "Ik ben gelukkig, want ik heb een vader en een moeder."
+      },
+      {
+       "id": "d.33",
+       "en": "We are happy because we have brothers and sisters.",
+       "lv": "Wij zijn gelukkig, want wij hebben broers en zussen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Woorden",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "I have",
+       "lv": "ik heb",
+       "ipa": "aj hèv"
+      },
+      {
+       "id": "v.2",
+       "en": "you have",
+       "lv": "jij hebt",
+       "ipa": "joe: hèv"
+      },
+      {
+       "id": "v.3",
+       "en": "he has",
+       "lv": "hij heeft",
+       "ipa": "hie hèz"
+      },
+      {
+       "id": "v.4",
+       "en": "we have",
+       "lv": "wij hebben",
+       "ipa": "wie hèv"
+      },
+      {
+       "id": "v.5",
+       "en": "you have",
+       "lv": "jullie hebben",
+       "ipa": "joe: hèv"
+      },
+      {
+       "id": "v.6",
+       "en": "they have",
+       "lv": "zij hebben",
+       "ipa": "dheej hèv"
+      },
+      {
+       "id": "v.7",
+       "en": "the brother",
+       "lv": "de broer",
+       "ipa": "dhe BRAdha"
+      },
+      {
+       "id": "v.8",
+       "en": "the brothers",
+       "lv": "de broers",
+       "ipa": "dhe BRAdhaz"
+      },
+      {
+       "id": "v.9",
+       "en": "the room",
+       "lv": "de kamer",
+       "ipa": "dhe roe:m"
+      },
+      {
+       "id": "v.10",
+       "en": "is not",
+       "lv": "is niet",
+       "ipa": "iz not"
+      },
+      {
+       "id": "v.11",
+       "en": "big",
+       "lv": "groot",
+       "ipa": "bigh"
+      },
+      {
+       "id": "v.12",
+       "en": "bright",
+       "lv": "licht",
+       "ipa": "brajt"
+      },
+      {
+       "id": "v.13",
+       "en": "warm",
+       "lv": "warm",
+       "ipa": "woom"
+      },
+      {
+       "id": "v.14",
+       "en": "wide",
+       "lv": "breed",
+       "ipa": "wajd"
+      },
+      {
+       "id": "v.15",
+       "en": "the desk",
+       "lv": "het bureau",
+       "ipa": "dhe desk"
+      },
+      {
+       "id": "v.16",
+       "en": "there",
+       "lv": "daar",
+       "ipa": "dhè:"
+      },
+      {
+       "id": "v.17",
+       "en": "not any",
+       "lv": "geen, geen enkel(e)",
+       "ipa": "not ENi"
+      },
+      {
+       "id": "v.18",
+       "en": "together",
+       "lv": "samen",
+       "ipa": "teGHEdha"
+      },
+      {
+       "id": "v.19",
+       "en": "often",
+       "lv": "vaak",
+       "ipa": "OFen"
+      },
+      {
+       "id": "v.20",
+       "en": "the friend",
+       "lv": "de vriend",
+       "ipa": "dhe frend"
+      },
+      {
+       "id": "v.21",
+       "en": "the friends",
+       "lv": "de vrienden",
+       "ipa": "dhe frendz"
+      },
+      {
+       "id": "v.22",
+       "en": "the wardrobe",
+       "lv": "de kast",
+       "ipa": "dhe WOOdroowb"
+      },
+      {
+       "id": "v.23",
+       "en": "the chair",
+       "lv": "de stoel",
+       "ipa": "dhe tsjè:"
+      },
+      {
+       "id": "v.24",
+       "en": "the chairs",
+       "lv": "de stoelen",
+       "ipa": "dhe tsjè:z"
+      },
+      {
+       "id": "v.25",
+       "en": "the table lamp",
+       "lv": "de bureaulamp",
+       "ipa": "dhe TEEJBl lèmp"
+      },
+      {
+       "id": "v.26",
+       "en": "the bookshelf",
+       "lv": "de boekenplank",
+       "ipa": "dhe BOEKsjelf"
+      },
+      {
+       "id": "v.27",
+       "en": "the map",
+       "lv": "de landkaart",
+       "ipa": "dhe mèp"
+      },
+      {
+       "id": "v.28",
+       "en": "the rubber",
+       "lv": "de gum",
+       "ipa": "dhe RABa"
+      },
+      {
+       "id": "v.29",
+       "en": "happy",
+       "lv": "gelukkig",
+       "ipa": "HÈpi"
+      },
+      {
+       "id": "v.30",
+       "en": "because",
+       "lv": "omdat, want",
+       "ipa": "biKOZ"
+      },
+      {
+       "id": "v.31",
+       "en": "the sister",
+       "lv": "de zus",
+       "ipa": "dhe SISta"
+      },
+      {
+       "id": "v.32",
+       "en": "the sisters",
+       "lv": "de zussen",
+       "ipa": "dhe SIStaz"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uitspraak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "De letter h aan het begin van een woord spreek je uit als een lichte ademstoot, net als in het Nederlands: *have* (hèv), *happy* (HÈpi)."
+      },
+      {
+       "id": "i.2",
+       "lv": "De letters th midden in een woord, tussen klinkers, spreek je vaak met stem uit, als dh: *brother* (BRAdha), *together* (teGHEdha)."
+      },
+      {
+       "id": "i.3",
+       "lv": "In het woord *friend* spreek je de letters ie uit als een korte e: (frend). In het woord *often* spreken veel mensen de letter t niet uit: (OFen). Met t is het ook goed."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatica",
+   "groups": [
+    {
+     "title": "*have* — bezit",
+     "id": "g-have",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "Met *have* zeg je in het Engels wat iemand heeft, net als met ‘hebben’ in het Nederlands: ik heb, jij hebt, hij heeft enzovoort. Na *he*, *she* en *it* is de vorm *has*."
+      },
+      {
+       "id": "g1.1",
+       "en": "I have",
+       "lv": "ik heb"
+      },
+      {
+       "id": "g1.2",
+       "en": "you have",
+       "lv": "jij hebt"
+      },
+      {
+       "id": "g1.3",
+       "en": "he / she has",
+       "lv": "hij / zij heeft"
+      },
+      {
+       "id": "g1.4",
+       "en": "we have",
+       "lv": "wij hebben"
+      },
+      {
+       "id": "g1.5",
+       "en": "you have",
+       "lv": "jullie hebben"
+      },
+      {
+       "id": "g1.6",
+       "en": "they have",
+       "lv": "zij hebben"
+      }
+     ]
+    },
+    {
+     "title": "De bezitter is het onderwerp",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Degene die iets heeft, is in het Engels het onderwerp en staat vooraan: *I*, *the father*. Dat is net als in het Nederlands: ik heb, de vader heeft."
+      },
+      {
+       "id": "g2.2",
+       "en": "I have a table.",
+       "lv": "Ik heb een tafel."
+      },
+      {
+       "id": "g2.3",
+       "en": "The father has a book.",
+       "lv": "De vader heeft een boek."
+      },
+      {
+       "id": "g2.4",
+       "en": "They have a pencil.",
+       "lv": "Zij hebben een potlood."
+      }
+     ]
+    },
+    {
+     "title": "Vraag en ontkenning",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Net als bij andere werkwoorden gebruik je hier *do* of *does* als hulpwerkwoord. Na *does* zeg je *have*, niet *has*."
+      },
+      {
+       "id": "g3.2",
+       "en": "Do you have a desk?",
+       "lv": "Heb jij een bureau?"
+      },
+      {
+       "id": "g3.3",
+       "en": "Does he have a desk?",
+       "lv": "Heeft hij een bureau?"
+      },
+      {
+       "id": "g3.4",
+       "en": "He does not have a desk.",
+       "lv": "Hij heeft geen bureau."
+      }
+     ]
+    },
+    {
+     "title": "*have got* — in de spreektaal",
+     "id": "g-got",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "In Groot-Brittannië zeg je in een gesprek heel vaak *have got*. De betekenis is dezelfde: *I have got* = *I have*. Kort: *I've got*, *he's got*."
+      },
+      {
+       "id": "g4.2",
+       "en": "I have got a brother.",
+       "lv": "Ik heb een broer."
+      },
+      {
+       "id": "g4.3",
+       "en": "Have you got a brother?",
+       "lv": "Heb jij een broer?"
+      },
+      {
+       "id": "g4.4",
+       "en": "He has not got a brother.",
+       "lv": "Hij heeft geen broer."
+      }
+     ]
+    },
+    {
+     "title": "*have* — gebiedende wijs",
+     "id": "g-pav",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "Have patience!",
+       "lv": "Heb geduld! (tegen één of meer personen)"
+      },
+      {
+       "id": "g5.2",
+       "en": "Mrs Miller, please have patience!",
+       "lv": "Mevrouw Miller, hebt u alstublieft geduld!"
+      },
+      {
+       "id": "g5.3",
+       "en": "Have a nice day!",
+       "lv": "Een prettige dag!"
+      }
+     ]
+    },
+    {
+     "title": "De ontkenning met *not any* en *no*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Voor ‘geen’ heeft het Engels twee mogelijkheden: *not ... any* of *no*. Je ontkent maar één keer, dus je gebruikt ze niet samen."
+      },
+      {
+       "id": "g6.2",
+       "en": "I do not have any brothers.",
+       "lv": "Ik heb geen broers."
+      },
+      {
+       "id": "g6.3",
+       "en": "I have no brothers.",
+       "lv": "Ik heb geen broers."
+      },
+      {
+       "id": "g6.4",
+       "lv": "Na *any* en *no* zet je telbare woorden meestal in het meervoud. Ontken je meer dingen, dan verbind je ze met *or*: *I do not have a pen or a pencil.* — Ik heb geen pen en geen potlood."
+      }
+     ]
+    },
+    {
+     "title": "De woordvolgorde bij *because*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*because* betekent ‘omdat’ of ‘want’. De woordvolgorde verandert er niet door: het werkwoord gaat niet naar het eind van de zin, zoals na ‘omdat’. Voor *because* zet je meestal geen komma."
+      },
+      {
+       "id": "g7.2",
+       "en": "I am happy because I have brothers.",
+       "lv": "Ik ben gelukkig, want ik heb broers."
+      },
+      {
+       "id": "g7.3",
+       "en": "We are happy because we have sisters.",
+       "lv": "Wij zijn gelukkig, want wij hebben zussen."
+      }
+     ]
+    },
+    {
+     "title": "Van wie is het? De uitgang *'s*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Je noemt eerst de bezitter en voegt *'s* toe. Staat het woord in het meervoud en eindigt het op -s, dan voeg je alleen een apostrof toe."
+      },
+      {
+       "id": "g8.2",
+       "en": "Anna's book",
+       "lv": "Anna’s boek"
+      },
+      {
+       "id": "g8.3",
+       "en": "the teacher's desk",
+       "lv": "het bureau van de leraar"
+      },
+      {
+       "id": "g8.4",
+       "en": "the pupils' books",
+       "lv": "de boeken van de leerlingen"
+      }
+     ]
+    },
+    {
+     "title": "Samengestelde zelfstandige naamwoorden",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Je zet twee zelfstandige naamwoorden naast elkaar. Het laatste woord is het belangrijkste, het eerste zegt wat voor ding het is. In het Nederlands schrijf je zulke woorden aan elkaar, in het Engels schrijf je sommige aan elkaar en andere los. De klemtoon ligt meestal op het eerste woord."
+      },
+      {
+       "id": "g9.2",
+       "en": "the table + the lamp = the table lamp",
+       "lv": "de bureaulamp"
+      },
+      {
+       "id": "g9.3",
+       "en": "the book + the shelf = the bookshelf",
+       "lv": "de boekenplank"
+      },
+      {
+       "id": "g9.4",
+       "en": "the exercise + the book = the exercise book",
+       "lv": "het schrift"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Vertaal",
+   "intro": "Zeg het in het Engels. Daarna zie je op het kaartje het antwoord.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Wat heb jij?",
+       "en": "What do you have?",
+       "also": [
+        "What have you got?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ik heb boeken.",
+       "en": "I have books.",
+       "also": [
+        "I have some books.",
+        "I've got books."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Hoe zijn de boeken?",
+       "en": "What are the books like?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "De boeken zijn dik.",
+       "en": "The books are thick."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Mevrouw Miller, hebt u schriften?",
+       "en": "Mrs Miller, do you have any exercise books?",
+       "also": [
+        "Mrs Miller, do you have exercise books?",
+        "Mrs Miller, have you got any exercise books?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Ik heb geen schriften.",
+       "en": "I do not have any exercise books.",
+       "also": [
+        "I don't have any exercise books.",
+        "I have no exercise books.",
+        "I haven't got any exercise books."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Frank heeft geen potlood en geen gum.",
+       "en": "Frank does not have a pencil or a rubber.",
+       "also": [
+        "Frank doesn't have a pencil or a rubber.",
+        "Frank does not have any pencils or rubbers.",
+        "Frank has no pencil and no rubber.",
+        "Frank hasn't got a pencil or a rubber."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Hoe is de kamer?",
+       "en": "What is the room like?",
+       "also": [
+        "What's the room like?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "De kamer is groot, licht en warm.",
+       "en": "The room is big, bright and warm.",
+       "also": [
+        "The room is large, bright and warm."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Heb jij een bureau?",
+       "en": "Do you have a desk?",
+       "also": [
+        "Have you got a desk?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Ja, ik heb een bureau en een bureaulamp.",
+       "en": "Yes, I have a desk and a table lamp.",
+       "also": [
+        "Yes, I've got a desk and a table lamp."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Wat heeft de leraar?",
+       "en": "What does the teacher have?",
+       "also": [
+        "What has the teacher got?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "De leraar heeft veel boeken en een boekenplank.",
+       "en": "The teacher has many books and a bookshelf.",
+       "also": [
+        "The teacher has a lot of books and a bookshelf."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Wie is gelukkig?",
+       "en": "Who is happy?",
+       "also": [
+        "Who's happy?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Het kind is gelukkig, want het heeft een vader en een moeder.",
+       "en": "The child is happy because he has a father and a mother.",
+       "also": [
+        "The child is happy because she has a father and a mother.",
+        "The child is happy because the child has a father and a mother."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Wat doet Anna?",
+       "en": "What is Anna doing?",
+       "also": [
+        "What's Anna doing?"
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Zij schrijft.",
+       "en": "She is writing.",
+       "also": [
+        "She's writing."
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Schrijft Frank ook?",
+       "en": "Is Frank writing too?",
+       "also": [
+        "Is Frank also writing?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Nee, Frank schrijft niet, hij tekent.",
+       "en": "No, Frank is not writing; he is drawing.",
+       "also": [
+        "No, Frank isn't writing; he's drawing."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Staan zij?",
+       "en": "Are they standing?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Nee, zij gaan zitten en leren.",
+       "en": "No, they are sitting down and studying.",
+       "also": [
+        "No, they're sitting down and studying.",
+        "No, they sit down and study."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

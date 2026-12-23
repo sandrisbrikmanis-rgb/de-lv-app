@@ -1,0 +1,545 @@
+{
+ "id": "lesson2",
+ "title": "Les 2",
+ "subtitle": "Dialogen, woorden, uitspraak, grammatica en vertalen",
+ "intro": "Tweede les: dialogen, woorden, uitspraak, grammatica en vertalen. Hier komen ook de woorden uit les 1 terug.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogen / zinnen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Are you playing? No, I am not playing; I am working.",
+       "lv": "Speel jij? Nee, ik speel niet, ik werk."
+      },
+      {
+       "id": "d.2",
+       "en": "Paul is not asking; he is working.",
+       "lv": "Paul vraagt niet, hij werkt."
+      },
+      {
+       "id": "d.3",
+       "en": "Are you working? No, I am not working; I am singing.",
+       "lv": "Werk jij? Nee, ik werk niet, ik zing."
+      },
+      {
+       "id": "d.4",
+       "en": "What is Paul doing? He is playing.",
+       "lv": "Wat doet Paul? Hij speelt."
+      },
+      {
+       "id": "d.5",
+       "en": "What is Mary doing? She is singing.",
+       "lv": "Wat doet Mary? Zij zingt."
+      },
+      {
+       "id": "d.6",
+       "en": "Paul is playing, but Mary is singing.",
+       "lv": "Paul speelt, maar Mary zingt."
+      },
+      {
+       "id": "d.7",
+       "en": "Are you singing? No, we are not singing; we are working.",
+       "lv": "Zingen jullie? Nee, wij zingen niet, wij werken."
+      },
+      {
+       "id": "d.8",
+       "en": "What are Paul and Mary doing? They are asking. They are not answering.",
+       "lv": "Wat doen Paul en Mary? Zij vragen. Zij antwoorden niet."
+      },
+      {
+       "id": "d.9",
+       "en": "Who is working? We are working. We are doing sums and drawing.",
+       "lv": "Wie werkt? Wij werken. Wij rekenen en tekenen."
+      },
+      {
+       "id": "d.10",
+       "en": "They are coming, asking, answering, working, playing, singing and going.",
+       "lv": "Zij komen, vragen, antwoorden, werken, spelen, zingen en gaan."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Woorden",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "play",
+       "lv": "spelen",
+       "ipa": "pleej"
+      },
+      {
+       "id": "v.2",
+       "en": "no",
+       "lv": "nee",
+       "ipa": "noow"
+      },
+      {
+       "id": "v.3",
+       "en": "not",
+       "lv": "niet",
+       "ipa": "not"
+      },
+      {
+       "id": "v.4",
+       "en": "work",
+       "lv": "werken",
+       "ipa": "weuk"
+      },
+      {
+       "id": "v.5",
+       "en": "ask",
+       "lv": "vragen",
+       "ipa": "aask"
+      },
+      {
+       "id": "v.6",
+       "en": "what is he / she doing?",
+       "lv": "wat doet hij / zij?",
+       "ipa": "wot iz hie / sjie DOE:ing"
+      },
+      {
+       "id": "v.7",
+       "en": "what are they doing?",
+       "lv": "wat doen zij?",
+       "ipa": "wot aa dheej DOE:ing"
+      },
+      {
+       "id": "v.8",
+       "en": "but",
+       "lv": "maar",
+       "ipa": "bat"
+      },
+      {
+       "id": "v.9",
+       "en": "answer",
+       "lv": "antwoorden",
+       "ipa": "AANsa"
+      },
+      {
+       "id": "v.10",
+       "en": "do sums",
+       "lv": "rekenen",
+       "ipa": "doe: samz"
+      },
+      {
+       "id": "v.11",
+       "en": "draw",
+       "lv": "tekenen",
+       "ipa": "droo"
+      },
+      {
+       "id": "v.12",
+       "en": "Mary",
+       "lv": "Mary",
+       "ipa": "MÈ:ri"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uitspraak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "De letter r hoor je in de Britse uitspraak niet aan het eind van een woord en voor een medeklinker: *work* (weuk), *answer* (AANsa)."
+      },
+      {
+       "id": "i.2",
+       "lv": "In het woord *answer* spreek je ook de letter w niet uit. De letters wh in het woord *what* spreek je uit als w: (wot)."
+      },
+      {
+       "id": "i.3",
+       "lv": "In het woord *no* klinkt de letter o als oow: (noow). In het woord *not* is het een korte o, zoals in ‘pot’: (not)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Het teken dh tussen haakjes is een klank met stem die je maakt met de punt van je tong tegen je boventanden. Het lijkt op een d, maar de lucht blijft stromen: *they* (dheej)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatica",
+   "groups": [
+    {
+     "title": "1. De uitgangen -s en -ing",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Na *he* en *she* krijgt het werkwoord in de gewone tegenwoordige tijd de uitgang -s: *plays*, *works*, *asks*, *answers*, *draws*. Over wat er nu gebeurt, zeg je *am*, *is* of *are* + -ing: *playing*, *working*, *asking*, *answering*, *drawing*, *doing*."
+      }
+     ]
+    },
+    {
+     "title": "*answer* — antwoorden",
+     "id": "g-resp",
+     "items": [
+      {
+       "id": "g2.1",
+       "en": "I answer",
+       "lv": "ik antwoord"
+      },
+      {
+       "id": "g2.2",
+       "en": "you answer",
+       "lv": "jij antwoordt"
+      },
+      {
+       "id": "g2.3",
+       "en": "he / she answers",
+       "lv": "hij / zij antwoordt"
+      },
+      {
+       "id": "g2.4",
+       "en": "we answer",
+       "lv": "wij antwoorden"
+      },
+      {
+       "id": "g2.5",
+       "en": "you answer",
+       "lv": "jullie antwoorden"
+      },
+      {
+       "id": "g2.6",
+       "en": "they answer",
+       "lv": "zij antwoorden"
+      }
+     ]
+    },
+    {
+     "title": "*work* — werken",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "I work",
+       "lv": "ik werk"
+      },
+      {
+       "id": "g3.2",
+       "en": "you work",
+       "lv": "jij werkt"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she works",
+       "lv": "hij / zij werkt"
+      },
+      {
+       "id": "g3.4",
+       "en": "we work",
+       "lv": "wij werken"
+      },
+      {
+       "id": "g3.5",
+       "en": "you work",
+       "lv": "jullie werken"
+      },
+      {
+       "id": "g3.6",
+       "en": "they work",
+       "lv": "zij werken"
+      }
+     ]
+    },
+    {
+     "title": "*do* — doen",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Na *he* en *she* schrijf je -es: *does*. Ook de uitspraak verandert: *do* (doe:), maar *does* (daz)."
+      },
+      {
+       "id": "g4.1",
+       "en": "I do",
+       "lv": "ik doe"
+      },
+      {
+       "id": "g4.2",
+       "en": "you do",
+       "lv": "jij doet"
+      },
+      {
+       "id": "g4.3",
+       "en": "he / she does",
+       "lv": "hij / zij doet"
+      },
+      {
+       "id": "g4.4",
+       "en": "we do",
+       "lv": "wij doen"
+      },
+      {
+       "id": "g4.5",
+       "en": "you do",
+       "lv": "jullie doen"
+      },
+      {
+       "id": "g4.6",
+       "en": "they do",
+       "lv": "zij doen"
+      }
+     ]
+    },
+    {
+     "title": "*play* — spelen",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "Wat er nu gebeurt, zeg je met -ing: *I am playing.* Wat vaak of meestal gebeurt, zeg je met de vormen uit deze tabel: *I play.*"
+      },
+      {
+       "id": "g5.1",
+       "en": "I play",
+       "lv": "ik speel"
+      },
+      {
+       "id": "g5.2",
+       "en": "you play",
+       "lv": "jij speelt"
+      },
+      {
+       "id": "g5.3",
+       "en": "he / she plays",
+       "lv": "hij / zij speelt"
+      },
+      {
+       "id": "g5.4",
+       "en": "we play",
+       "lv": "wij spelen"
+      },
+      {
+       "id": "g5.5",
+       "en": "you play",
+       "lv": "jullie spelen"
+      },
+      {
+       "id": "g5.6",
+       "en": "they play",
+       "lv": "zij spelen"
+      }
+     ]
+    },
+    {
+     "title": "2. Het vraagwoord",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Een vraagwoord, bijvoorbeeld *what* — wat? of *who* — wie?, staat aan het begin van de zin. Na *what* zet je *am*, *is* of *are*, dan de persoon en aan het eind het werkwoord met -ing."
+      },
+      {
+       "id": "g6.2",
+       "en": "What are you doing?",
+       "lv": "Wat doe jij?"
+      },
+      {
+       "id": "g6.3",
+       "en": "What is he doing?",
+       "lv": "Wat doet hij?"
+      },
+      {
+       "id": "g6.4",
+       "en": "What is she doing?",
+       "lv": "Wat doet zij?"
+      },
+      {
+       "id": "g6.5",
+       "en": "What are they doing?",
+       "lv": "Wat doen zij?"
+      }
+     ]
+    },
+    {
+     "title": "3. De ontkenning met *not*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Staat er *am*, *is* of *are* in de zin, dan zet je het woord *not* er direct achter."
+      },
+      {
+       "id": "g7.2",
+       "en": "He is not coming.",
+       "lv": "Hij komt niet."
+      },
+      {
+       "id": "g7.3",
+       "en": "They are not singing.",
+       "lv": "Zij zingen niet."
+      },
+      {
+       "id": "g7.4",
+       "lv": "In een gesprek gebruik je de korte vormen: *I'm not*, *he isn't*, *they aren't*."
+      },
+      {
+       "id": "g7.5",
+       "lv": "In de gewone tegenwoordige tijd zeg je *do not* (kort: *don't*), maar na *he* en *she* — *does not* (kort: *doesn't*). Het werkwoord heeft dan geen -s."
+      },
+      {
+       "id": "g7.6",
+       "en": "I do not play.",
+       "lv": "Ik speel niet (dat doe ik gewoonlijk niet)."
+      },
+      {
+       "id": "g7.7",
+       "en": "He does not play.",
+       "lv": "Hij speelt niet (dat doet hij gewoonlijk niet)."
+      },
+      {
+       "id": "g7.8",
+       "lv": "*no* betekent ‘nee’, *not* betekent ‘niet’. In een antwoord staan vaak allebei de woorden."
+      },
+      {
+       "id": "g7.9",
+       "en": "No, I am not playing.",
+       "lv": "Nee, ik speel niet."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Vertaal",
+   "intro": "Zeg in het Engels wat er nu, op dit moment, gebeurt. Daarna zie je op het kaartje het antwoord.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Wie vraagt?",
+       "en": "Who is asking?",
+       "also": [
+        "Who's asking?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Paul vraagt.",
+       "en": "Paul is asking."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Zij vragen.",
+       "en": "They are asking.",
+       "also": [
+        "They're asking."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Antwoordt Paul?",
+       "en": "Is Paul answering?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Nee, hij antwoordt niet, hij vraagt.",
+       "en": "No, he is not answering; he is asking.",
+       "also": [
+        "No, he isn't answering; he's asking.",
+        "No, he's not answering; he's asking."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Zingen Paul en Mary?",
+       "en": "Are Paul and Mary singing?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Nee, zij zingen niet, zij rekenen.",
+       "en": "No, they are not singing; they are doing sums.",
+       "also": [
+        "No, they aren't singing; they're doing sums.",
+        "No, they're not singing; they're doing sums."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Wat doe jij?",
+       "en": "What are you doing?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Ik sta en zing.",
+       "en": "I am standing and singing.",
+       "also": [
+        "I'm standing and singing."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Tekenen jullie?",
+       "en": "Are you drawing?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Ja, wij tekenen, maar Mary speelt.",
+       "en": "Yes, we are drawing, but Mary is playing.",
+       "also": [
+        "Yes, we're drawing, but Mary is playing."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Wat doen jullie?",
+       "en": "What are you doing?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Wij komen en antwoorden.",
+       "en": "We are coming and answering.",
+       "also": [
+        "We're coming and answering."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Wie gaat?",
+       "en": "Who is going?",
+       "also": [
+        "Who's going?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Wij gaan.",
+       "en": "We are going.",
+       "also": [
+        "We're going."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

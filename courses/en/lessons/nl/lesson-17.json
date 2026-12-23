@@ -1,0 +1,864 @@
+{
+ "id": "lesson17",
+ "title": "Les 17",
+ "subtitle": "with, what … with? / who … with?, again",
+ "intro": "Zeventiende les: with (met), what … with? / who … with? (waarmee? / met wie?), with me / with you en again (weer).",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekst / Lezen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "The boy has a spade.",
+       "lv": "De jongen heeft een spade."
+      },
+      {
+       "id": "d.2",
+       "en": "He wants to dig a hole.",
+       "lv": "Hij wil een kuil graven."
+      },
+      {
+       "id": "d.3",
+       "en": "What is he digging the hole with?",
+       "lv": "Waarmee graaft hij de kuil?"
+      },
+      {
+       "id": "d.4",
+       "en": "He is digging the hole with the spade.",
+       "lv": "Hij graaft de kuil met de spade."
+      },
+      {
+       "id": "d.5",
+       "en": "The girl has a ball.",
+       "lv": "Het meisje heeft een bal."
+      },
+      {
+       "id": "d.6",
+       "en": "The girl is playing with the ball.",
+       "lv": "Het meisje speelt met de bal."
+      },
+      {
+       "id": "d.7",
+       "en": "She is throwing the ball.",
+       "lv": "Zij gooit de bal."
+      },
+      {
+       "id": "d.8",
+       "en": "What is the girl catching the ball with?",
+       "lv": "Waarmee vangt het meisje de bal?"
+      },
+      {
+       "id": "d.9",
+       "en": "The girl is catching the ball with her hands again.",
+       "lv": "Het meisje vangt de bal weer met haar handen."
+      },
+      {
+       "id": "d.10",
+       "en": "The caretaker has a broom.",
+       "lv": "De conciërge heeft een bezem."
+      },
+      {
+       "id": "d.11",
+       "en": "What is he sweeping the floor with?",
+       "lv": "Waarmee veegt hij de vloer?"
+      },
+      {
+       "id": "d.12",
+       "en": "He is sweeping the floor with the broom.",
+       "lv": "Hij veegt de vloer met de bezem."
+      },
+      {
+       "id": "d.13",
+       "en": "The caretaker has a cloth.",
+       "lv": "De conciërge heeft een doek."
+      },
+      {
+       "id": "d.14",
+       "en": "She is dusting with the cloth.",
+       "lv": "Zij neemt stof af met de doek."
+      },
+      {
+       "id": "d.15",
+       "en": "Who is helping the caretaker?",
+       "lv": "Wie helpt de conciërge?"
+      },
+      {
+       "id": "d.16",
+       "en": "The sister is helping the caretaker.",
+       "lv": "De zus helpt de conciërge."
+      },
+      {
+       "id": "d.17",
+       "en": "The caretaker is thanking the sister.",
+       "lv": "De conciërge bedankt de zus."
+      },
+      {
+       "id": "d.18",
+       "en": "Who is the brother speaking to?",
+       "lv": "Met wie spreekt de broer?"
+      },
+      {
+       "id": "d.19",
+       "en": "He is speaking to his friend Paul, to his friend Mary, to the girl.",
+       "lv": "Hij spreekt met zijn vriend Paul, met zijn vriendin Mary, met het meisje."
+      },
+      {
+       "id": "d.20",
+       "en": "He is speaking to his friends and to the girls.",
+       "lv": "Hij spreekt met zijn vrienden en vriendinnen en met de meisjes."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Woordjes",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "the spade",
+       "lv": "de spade",
+       "ipa": "dhe speejd"
+      },
+      {
+       "id": "v.2",
+       "en": "the hole",
+       "lv": "de kuil",
+       "ipa": "dhe hoowl"
+      },
+      {
+       "id": "v.3",
+       "en": "dig",
+       "lv": "graven",
+       "ipa": "digh"
+      },
+      {
+       "id": "v.4",
+       "en": "what … with?",
+       "lv": "waarmee? (over dingen)",
+       "ipa": "wot … widh"
+      },
+      {
+       "id": "v.5",
+       "en": "the ball",
+       "lv": "de bal",
+       "ipa": "dhe bool"
+      },
+      {
+       "id": "v.6",
+       "en": "throw",
+       "lv": "gooien",
+       "ipa": "throow"
+      },
+      {
+       "id": "v.7",
+       "en": "catch",
+       "lv": "vangen",
+       "ipa": "kètsj"
+      },
+      {
+       "id": "v.8",
+       "en": "catch again",
+       "lv": "weer vangen",
+       "ipa": "kètsj eGHEN"
+      },
+      {
+       "id": "v.9",
+       "en": "again",
+       "lv": "weer",
+       "ipa": "eGHEN"
+      },
+      {
+       "id": "v.10",
+       "en": "the caretaker",
+       "lv": "de conciërge (man)",
+       "ipa": "dhe KÈ:teejka"
+      },
+      {
+       "id": "v.11",
+       "en": "the caretaker",
+       "lv": "de conciërge (vrouw)",
+       "ipa": "dhe KÈ:teejka"
+      },
+      {
+       "id": "v.12",
+       "en": "the broom",
+       "lv": "de bezem",
+       "ipa": "dhe broe:m"
+      },
+      {
+       "id": "v.13",
+       "en": "sweep",
+       "lv": "vegen (met de bezem)",
+       "ipa": "swiep"
+      },
+      {
+       "id": "v.14",
+       "en": "the floor",
+       "lv": "de vloer",
+       "ipa": "dhe floo"
+      },
+      {
+       "id": "v.15",
+       "en": "the cloth",
+       "lv": "de doek",
+       "ipa": "dhe kloth"
+      },
+      {
+       "id": "v.16",
+       "en": "clean, wipe",
+       "lv": "schoonmaken, afvegen",
+       "ipa": "klien, wajp"
+      },
+      {
+       "id": "v.17",
+       "en": "dust",
+       "lv": "stof afnemen",
+       "ipa": "dast"
+      },
+      {
+       "id": "v.18",
+       "en": "help",
+       "lv": "helpen",
+       "ipa": "help"
+      },
+      {
+       "id": "v.19",
+       "en": "thank",
+       "lv": "bedanken",
+       "ipa": "thènk"
+      },
+      {
+       "id": "v.20",
+       "en": "the friend",
+       "lv": "de vriend",
+       "ipa": "dhe frend"
+      },
+      {
+       "id": "v.21",
+       "en": "the friend",
+       "lv": "de vriendin",
+       "ipa": "dhe frend"
+      },
+      {
+       "id": "v.22",
+       "en": "the friends",
+       "lv": "de vrienden, de vriendinnen",
+       "ipa": "dhe frendz"
+      },
+      {
+       "id": "v.23",
+       "en": "with",
+       "lv": "met",
+       "ipa": "widh"
+      },
+      {
+       "id": "v.24",
+       "en": "who … with?",
+       "lv": "met wie? (over personen)",
+       "ipa": "hoe: … widh"
+      },
+      {
+       "id": "v.29",
+       "en": "speak to",
+       "lv": "spreken met",
+       "ipa": "spiek toe"
+      },
+      {
+       "id": "v.25",
+       "en": "the dust",
+       "lv": "het stof",
+       "ipa": "dhe dast"
+      },
+      {
+       "id": "v.26",
+       "en": "the brother",
+       "lv": "de broer",
+       "ipa": "dhe BRAdha"
+      },
+      {
+       "id": "v.27",
+       "en": "the sister",
+       "lv": "de zus",
+       "ipa": "dhe SISta"
+      },
+      {
+       "id": "v.28",
+       "en": "with me, with you",
+       "lv": "met mij, met jou",
+       "ipa": "widh mie, widh joe:"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatica",
+   "groups": [
+    {
+     "title": "*with* — met",
+     "id": "g-with",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Het voorzetsel *with* betekent ‘met’. Het zelfstandig naamwoord erachter verandert niet: *with the spade* — met de spade, *with the hands* — met de handen."
+      }
+     ]
+    },
+    {
+     "title": "*who … with?* / *what … with?*",
+     "id": "g-withq",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Net als het Nederlands maakt het Engels verschil tussen personen en dingen: *who … with?* — met wie?, *what … with?* — waarmee? In een vraag staat het woord *with* meestal aan het eind van de zin."
+      },
+      {
+       "id": "g2.2",
+       "en": "Who is the brother playing with?",
+       "lv": "Met wie speelt de broer?"
+      },
+      {
+       "id": "g2.3",
+       "en": "What is the boy digging the hole with?",
+       "lv": "Waarmee graaft de jongen de kuil?"
+      }
+     ]
+    },
+    {
+     "title": "Spreken met — *speak to*",
+     "id": "g-speak",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Na *speak* zeg je in plaats van ‘met’ meestal *to*. Je hoort ook wel *speak with*, vooral in de VS."
+      },
+      {
+       "id": "g3.2",
+       "en": "Who is the brother speaking to?",
+       "lv": "Met wie spreekt de broer?"
+      },
+      {
+       "id": "g3.3",
+       "en": "He is speaking to the girl.",
+       "lv": "Hij spreekt met het meisje."
+      }
+     ]
+    },
+    {
+     "title": "*with* + zelfstandig naamwoord",
+     "id": "g-withl",
+     "items": [
+      {
+       "id": "g4.1",
+       "en": "with the spade",
+       "lv": "met de spade"
+      },
+      {
+       "id": "g4.2",
+       "en": "with the ball",
+       "lv": "met de bal"
+      },
+      {
+       "id": "g4.3",
+       "en": "with the broom",
+       "lv": "met de bezem"
+      },
+      {
+       "id": "g4.4",
+       "en": "with the cloth",
+       "lv": "met de doek"
+      },
+      {
+       "id": "g4.5",
+       "en": "with my friend",
+       "lv": "met mijn vriend, met mijn vriendin"
+      },
+      {
+       "id": "g4.6",
+       "en": "with my sister",
+       "lv": "met mijn zus"
+      },
+      {
+       "id": "g4.7",
+       "en": "with my hands",
+       "lv": "met mijn handen"
+      },
+      {
+       "id": "g4.8",
+       "en": "with my friends",
+       "lv": "met mijn vrienden, met mijn vriendinnen"
+      },
+      {
+       "id": "g4.9",
+       "en": "with the girls",
+       "lv": "met de meisjes"
+      },
+      {
+       "id": "g4.10",
+       "lv": "Bij lichaamsdelen en familieleden zeg je in het Engels meestal van wie ze zijn: *my*, *his*, *her*, *our*. In het Nederlands kan ook ‘de’ of ‘het’, in het Engels klinkt het lidwoord hier vreemd: *She is catching the ball with her hands.* — Zij vangt de bal met haar handen."
+      }
+     ]
+    },
+    {
+     "title": "*with me*, *with you*",
+     "id": "g-withme",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Na *with* gebruik je dezelfde vormen als in les 14: *me, you, him, her, us, them*."
+      },
+      {
+       "id": "g5.2",
+       "en": "with me",
+       "lv": "met mij"
+      },
+      {
+       "id": "g5.3",
+       "en": "with you",
+       "lv": "met jou, met jullie"
+      },
+      {
+       "id": "g5.4",
+       "en": "with him, with her",
+       "lv": "met hem, met haar"
+      },
+      {
+       "id": "g5.5",
+       "en": "with us",
+       "lv": "met ons"
+      },
+      {
+       "id": "g5.6",
+       "en": "with them",
+       "lv": "met hen"
+      },
+      {
+       "id": "g5.7",
+       "en": "Are you playing with me?",
+       "lv": "Speel jij met mij?"
+      },
+      {
+       "id": "g5.8",
+       "en": "Yes, I am playing with you.",
+       "lv": "Ja, ik speel met jou."
+      }
+     ]
+    },
+    {
+     "title": "*again* — weer",
+     "id": "g-again",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "*again* staat meestal aan het eind van de zin. Het werkwoord *catch* krijgt na *he* en *she* -es: *catches* (KÈtsjiz)."
+      },
+      {
+       "id": "g6.1",
+       "en": "I catch the ball again",
+       "lv": "ik vang de bal weer"
+      },
+      {
+       "id": "g6.2",
+       "en": "you catch the ball again",
+       "lv": "jij vangt de bal weer"
+      },
+      {
+       "id": "g6.3",
+       "en": "he / she catches the ball again",
+       "lv": "hij / zij vangt de bal weer"
+      },
+      {
+       "id": "g6.4",
+       "en": "we catch the ball again",
+       "lv": "wij vangen de bal weer"
+      },
+      {
+       "id": "g6.5",
+       "en": "you catch the ball again",
+       "lv": "jullie vangen de bal weer"
+      },
+      {
+       "id": "g6.6",
+       "en": "they catch the ball again",
+       "lv": "zij vangen de bal weer"
+      }
+     ]
+    },
+    {
+     "title": "Werkwoorden met -s en -ing",
+     "id": "g-formas",
+     "items": [
+      {
+       "id": "g7.1",
+       "en": "I throw, you throw, he throws",
+       "lv": "ik gooi, jij gooit, hij gooit"
+      },
+      {
+       "id": "g7.2",
+       "en": "I sweep, you sweep, he sweeps",
+       "lv": "ik veeg, jij veegt, hij veegt"
+      },
+      {
+       "id": "g7.3",
+       "en": "dig → he is digging",
+       "lv": "graven → hij is (nu) aan het graven; de g schrijf je dubbel"
+      },
+      {
+       "id": "g7.4",
+       "en": "wipe → she is wiping",
+       "lv": "afvegen → zij is (nu) aan het afvegen; de e valt weg"
+      }
+     ]
+    },
+    {
+     "title": "*sweep* / *wipe* / *dust*",
+     "id": "g-sweep",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Alle drie hebben met schoonmaken te maken, maar je gebruikt ze verschillend: vegen met een bezem, afvegen met een doek en stof afnemen."
+      },
+      {
+       "id": "g8.2",
+       "en": "sweep",
+       "lv": "vegen (met de bezem)"
+      },
+      {
+       "id": "g8.3",
+       "en": "We are sweeping with the broom.",
+       "lv": "Wij vegen met de bezem."
+      },
+      {
+       "id": "g8.4",
+       "en": "wipe; dust",
+       "lv": "afvegen met een doek; stof afnemen"
+      },
+      {
+       "id": "g8.5",
+       "en": "We are dusting.",
+       "lv": "Wij nemen stof af."
+      },
+      {
+       "id": "g8.6",
+       "en": "We are wiping the board.",
+       "lv": "Wij vegen het schoolbord schoon."
+      }
+     ]
+    },
+    {
+     "title": "Bedanken en helpen",
+     "id": "g-help",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Na *help* en *thank* noem je de persoon direct, zonder *to*, net als in het Nederlands: *help the brother* — de broer helpen, *thank the sister* — de zus bedanken."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uitspraak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "De letters th kunnen op twee manieren klinken. Met stem: *with* (widh), *brother* (BRAdha). Zonder stem: *throw* (throow), *thank* (thènk)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Aan het begin van een woord spreek je wh meestal uit als w: *what* (wot), maar *who* spreek je uit als (hoe:)."
+      },
+      {
+       "id": "i.3",
+       "lv": "In het woord *catch* klinken de letters tch als tsj: *catch* (kètsj)."
+      },
+      {
+       "id": "i.4",
+       "lv": "De letters ee klinken meestal als een lange ie, niet als de Nederlandse ee: *sweep* (swiep)."
+      },
+      {
+       "id": "i.5",
+       "lv": "In het woord *friend* spreek je de letter i niet uit: *friend* (frend)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Oefening",
+   "intro": "Antwoord in het enkelvoud en daarna in het meervoud.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "Who does the farmer see? (the hunter, the miller, the carpenter) → The farmer sees the hunter, the miller, the carpenter. → The farmer sees the hunters, the millers, the carpenters.",
+       "lv": "vraag → enkelvoud → meervoud"
+      },
+      {
+       "id": "u.2",
+       "en": "What does the farmer see? (the broom, the spade, the garden) → The farmer sees the broom, the spade, the garden. → The farmer sees the brooms, the spades, the gardens.",
+       "lv": "vraag → enkelvoud → meervoud"
+      },
+      {
+       "id": "u.3",
+       "en": "Who is the farmer speaking to? (the cousin, the friend, the girl) → The farmer is speaking to the cousin, to the friend, to the girl. → The farmer is speaking to the cousins, to the friends, to the girls.",
+       "lv": "vraag → enkelvoud → meervoud"
+      },
+      {
+       "id": "u.4",
+       "en": "What is the farmer working with? (the spade, this axe, that saw) → The farmer is working with the spade, with this axe, with that saw. → The farmer is working with the spades, with these axes, with those saws.",
+       "lv": "vraag → enkelvoud → meervoud"
+      },
+      {
+       "id": "u.5",
+       "en": "Who is the farmer helping? (this carpenter, that woman, the young woman) → The farmer is helping this carpenter, that woman, the young woman. → The farmer is helping these carpenters, those women, the young women.",
+       "lv": "vraag → enkelvoud → meervoud"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Vertaal",
+   "intro": "Zeg het in het Engels. Daarna zie je op het kaartje het antwoord.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Wat is breder, de deur of het raam?",
+       "en": "Which is wider, the door or the window?",
+       "also": [
+        "What is wider, the door or the window?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "De deur is breder dan het raam.",
+       "en": "The door is wider than the window."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Wat veegt het meisje schoon?",
+       "en": "What is the girl wiping?",
+       "also": [
+        "What's the girl wiping?",
+        "What is the girl cleaning?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Het meisje veegt het schoolbord schoon.",
+       "en": "The girl is wiping the board.",
+       "also": [
+        "The girl is cleaning the board."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Waarmee neemt het meisje stof af?",
+       "en": "What is the girl dusting with?",
+       "also": [
+        "What's the girl dusting with?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Met wie spreekt het meisje?",
+       "en": "Who is the girl speaking to?",
+       "also": [
+        "Who's the girl speaking to?",
+        "Who is the girl talking to?",
+        "Who is the girl speaking with?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Zij spreekt met de tuinman.",
+       "en": "She is speaking to the gardener.",
+       "also": [
+        "She's speaking to the gardener.",
+        "She is talking to the gardener.",
+        "She is speaking with the gardener."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Spreekt zij met haar vriend?",
+       "en": "Is she speaking to her friend?",
+       "also": [
+        "Is she speaking to a friend?",
+        "Is she talking to her friend?",
+        "Is she speaking with her friend?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Nee, zij spreekt met haar vrienden.",
+       "en": "No, she is speaking to her friends.",
+       "also": [
+        "No, she's speaking to her friends.",
+        "No, she is talking to her friends.",
+        "No, she is speaking with her friends."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Wie helpt de jongen?",
+       "en": "Who is the boy helping?",
+       "also": [
+        "Who's the boy helping?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Hij helpt de tuinman.",
+       "en": "He is helping the gardener.",
+       "also": [
+        "He's helping the gardener."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Waarmee knipt hij het papier doormidden?",
+       "en": "What is he cutting the paper in half with?",
+       "also": [
+        "What's he cutting the paper in half with?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Hij knipt het papier doormidden met de schaar.",
+       "en": "He is cutting the paper in half with the scissors.",
+       "also": [
+        "He's cutting the paper in half with the scissors.",
+        "He is cutting the paper in half with scissors."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Waarmee tekent de broer?",
+       "en": "What is the brother drawing with?",
+       "also": [
+        "What's the brother drawing with?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Hij tekent met een potlood en met krijt.",
+       "en": "He is drawing with a pencil and chalk.",
+       "also": [
+        "He's drawing with a pencil and chalk.",
+        "He is drawing with the pencil and the chalk."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Waarmee houd jij de spade vast?",
+       "en": "What are you holding the spade with?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Ik houd de spade met mijn hand vast.",
+       "en": "I am holding the spade with my hand.",
+       "also": [
+        "I'm holding the spade with my hand."
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Waarmee werken wij?",
+       "en": "What do we work with?",
+       "also": [
+        "What are we working with?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Wij werken met onze handen.",
+       "en": "We work with our hands.",
+       "also": [
+        "We are working with our hands."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Waarmee zien wij?",
+       "en": "What do we see with?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Wij zien met onze ogen.",
+       "en": "We see with our eyes."
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Waarmee horen wij?",
+       "en": "What do we hear with?"
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Wij horen met onze oren.",
+       "en": "We hear with our ears."
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Met wie gaat de broer?",
+       "en": "Who is the brother going with?",
+       "also": [
+        "Who's the brother going with?"
+       ]
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "De broer gaat met zijn vader, zijn moeder, zijn leraar, zijn oom, zijn tante en zijn neef.",
+       "en": "The brother is going with his father, his mother, his teacher, his uncle, his aunt and his cousin.",
+       "also": [
+        "The brother is going with the father, the mother, the teacher, the uncle, the aunt and the cousin."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

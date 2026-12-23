@@ -1,0 +1,1029 @@
+{
+ "id": "lesson13",
+ "title": "Les 13",
+ "subtitle": "The body — lichaamsdelen, gymnastiek, every / each / both en het meervoud",
+ "intro": "Dertiende les: het lichaam, lichaamsdelen, gymnastiek, every, each en both, het meervoud.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekst / Lezen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "A person has a head, a neck, a torso, two arms, two hands, two legs and two feet.",
+       "lv": "De mens heeft een hoofd, een hals, een romp, twee armen, twee handen, twee benen en twee voeten."
+      },
+      {
+       "id": "d.2",
+       "en": "What is the head like? The head is round.",
+       "lv": "Hoe is het hoofd? Het hoofd is rond."
+      },
+      {
+       "id": "d.3",
+       "en": "The neck is short.",
+       "lv": "De hals is kort."
+      },
+      {
+       "id": "d.4",
+       "en": "The torso is long.",
+       "lv": "De romp is lang."
+      },
+      {
+       "id": "d.5",
+       "en": "The arm is long too.",
+       "lv": "De arm is ook lang."
+      },
+      {
+       "id": "d.6",
+       "en": "The hand is small.",
+       "lv": "De hand is klein."
+      },
+      {
+       "id": "d.7",
+       "en": "The leg is thick.",
+       "lv": "Het been is dik."
+      },
+      {
+       "id": "d.8",
+       "en": "The foot is thin.",
+       "lv": "De voet is dun."
+      },
+      {
+       "id": "d.9",
+       "en": "The chest is in front, but the back is behind.",
+       "lv": "De borst zit aan de voorkant, maar de rug zit aan de achterkant."
+      },
+      {
+       "id": "d.10",
+       "en": "Each hand has five fingers.",
+       "lv": "Elke hand heeft vijf vingers."
+      },
+      {
+       "id": "d.11",
+       "en": "Both hands together have ten fingers.",
+       "lv": "Beide handen samen hebben tien vingers."
+      },
+      {
+       "id": "d.12",
+       "en": "Each foot has five toes.",
+       "lv": "Elke voet heeft vijf tenen."
+      },
+      {
+       "id": "d.13",
+       "en": "Both feet together have ten toes.",
+       "lv": "Beide voeten samen hebben tien tenen."
+      },
+      {
+       "id": "d.14",
+       "en": "Every finger and every toe has a nail.",
+       "lv": "Elke vinger en elke teen heeft een nagel."
+      },
+      {
+       "id": "d.15",
+       "en": "I often cut and clean my nails.",
+       "lv": "Ik knip mijn nagels vaak en maak ze vaak schoon."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Woordjes",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "the body",
+       "lv": "het lichaam",
+       "ipa": "dhe BODi"
+      },
+      {
+       "id": "v.2",
+       "en": "the person",
+       "lv": "de mens",
+       "ipa": "dhe PEUsen"
+      },
+      {
+       "id": "v.3",
+       "en": "the head",
+       "lv": "het hoofd",
+       "ipa": "dhe hed"
+      },
+      {
+       "id": "v.4",
+       "en": "the neck",
+       "lv": "de hals",
+       "ipa": "dhe nek"
+      },
+      {
+       "id": "v.5",
+       "en": "the torso",
+       "lv": "de romp",
+       "ipa": "dhe TOOsoow"
+      },
+      {
+       "id": "v.6",
+       "en": "the arm",
+       "lv": "de arm",
+       "ipa": "dhie aam"
+      },
+      {
+       "id": "v.7",
+       "en": "the hand, the hands",
+       "lv": "de hand, de handen",
+       "ipa": "dhe hènd, dhe hèndz"
+      },
+      {
+       "id": "v.8",
+       "en": "the leg, the legs",
+       "lv": "het been, de benen",
+       "ipa": "dhe legh, dhe leghz"
+      },
+      {
+       "id": "v.9",
+       "en": "the foot, the feet",
+       "lv": "de voet, de voeten",
+       "ipa": "dhe foet, dhe fiet"
+      },
+      {
+       "id": "v.10",
+       "en": "round",
+       "lv": "rond",
+       "ipa": "raund"
+      },
+      {
+       "id": "v.11",
+       "en": "long",
+       "lv": "lang",
+       "ipa": "long"
+      },
+      {
+       "id": "v.12",
+       "en": "short",
+       "lv": "kort",
+       "ipa": "sjoot"
+      },
+      {
+       "id": "v.13",
+       "en": "thick",
+       "lv": "dik",
+       "ipa": "thik"
+      },
+      {
+       "id": "v.14",
+       "en": "thin",
+       "lv": "dun",
+       "ipa": "thin"
+      },
+      {
+       "id": "v.15",
+       "en": "the chest",
+       "lv": "de borst",
+       "ipa": "dhe tsjest"
+      },
+      {
+       "id": "v.16",
+       "en": "in front",
+       "lv": "vooraan, aan de voorkant",
+       "ipa": "in frant"
+      },
+      {
+       "id": "v.17",
+       "en": "the back",
+       "lv": "de rug",
+       "ipa": "dhe bèk"
+      },
+      {
+       "id": "v.18",
+       "en": "behind",
+       "lv": "achteraan, aan de achterkant",
+       "ipa": "biHAJND"
+      },
+      {
+       "id": "v.19",
+       "en": "where?",
+       "lv": "waar?",
+       "ipa": "wè:"
+      },
+      {
+       "id": "v.20",
+       "en": "every, each",
+       "lv": "elk, elke",
+       "ipa": "EVri, ietsj"
+      },
+      {
+       "id": "v.21",
+       "en": "the finger",
+       "lv": "de vinger",
+       "ipa": "dhe FINGgha"
+      },
+      {
+       "id": "v.22",
+       "en": "the toe",
+       "lv": "de teen",
+       "ipa": "dhe toow"
+      },
+      {
+       "id": "v.23",
+       "en": "both",
+       "lv": "beide",
+       "ipa": "boowth"
+      },
+      {
+       "id": "v.24",
+       "en": "the nail, the nails",
+       "lv": "de nagel, de nagels",
+       "ipa": "dhe neejl, dhe neejlz"
+      },
+      {
+       "id": "v.25",
+       "en": "cut",
+       "lv": "snijden, knippen",
+       "ipa": "kat"
+      },
+      {
+       "id": "v.26",
+       "en": "clean",
+       "lv": "schoonmaken, reinigen",
+       "ipa": "klien"
+      },
+      {
+       "id": "v.27",
+       "en": "do exercises",
+       "lv": "oefeningen doen, gymmen",
+       "ipa": "doe: EKsesajziz"
+      },
+      {
+       "id": "v.28",
+       "en": "raise",
+       "lv": "heffen, optillen",
+       "ipa": "reejz"
+      },
+      {
+       "id": "v.29",
+       "en": "take a step",
+       "lv": "een stap zetten",
+       "ipa": "teejk e step"
+      },
+      {
+       "id": "v.30",
+       "en": "the step",
+       "lv": "de stap",
+       "ipa": "dhe step"
+      },
+      {
+       "id": "v.31",
+       "en": "stay",
+       "lv": "blijven",
+       "ipa": "steej"
+      },
+      {
+       "id": "v.32",
+       "en": "turn round",
+       "lv": "zich omdraaien",
+       "ipa": "teun raund"
+      },
+      {
+       "id": "v.33",
+       "en": "stretch out",
+       "lv": "uitstrekken",
+       "ipa": "stretsj aut"
+      },
+      {
+       "id": "v.34",
+       "en": "lower",
+       "lv": "laten zakken",
+       "ipa": "LOOWa"
+      },
+      {
+       "id": "v.35",
+       "en": "turn",
+       "lv": "draaien",
+       "ipa": "teun"
+      },
+      {
+       "id": "v.36",
+       "en": "to the left",
+       "lv": "naar links",
+       "ipa": "toe dhe left"
+      },
+      {
+       "id": "v.37",
+       "en": "to the right",
+       "lv": "naar rechts",
+       "ipa": "toe dhe rajt"
+      },
+      {
+       "id": "v.38",
+       "en": "hold",
+       "lv": "houden",
+       "ipa": "hoowld"
+      },
+      {
+       "id": "v.39",
+       "en": "straight",
+       "lv": "recht; rechtop",
+       "ipa": "streejt"
+      },
+      {
+       "id": "v.40",
+       "en": "breathe",
+       "lv": "ademen",
+       "ipa": "briedh"
+      },
+      {
+       "id": "v.41",
+       "en": "deeply",
+       "lv": "diep",
+       "ipa": "DIEPli"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uitspraak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "De letters th spreek je op twee manieren uit. In de woorden *thick* (thik), *thin* (thin) en *both* (boowth) is de klank zonder stem, maar in het woord *breathe* (briedh) met stem."
+      },
+      {
+       "id": "i.2",
+       "lv": "De letters ea spreek je vaak uit als een lange ie: *clean* (klien), *each* (ietsj), *breathe* (briedh). Maar *head* klinkt met een korte e: (hed)."
+      },
+      {
+       "id": "i.3",
+       "lv": "De letters oo in het woord *foot* spreek je uit als een korte oe: (foet). In het meervoud is het een lange ie: *feet* (fiet)."
+      },
+      {
+       "id": "i.4",
+       "lv": "De letters gh spreek je niet uit: *right* (rajt), *straight* (streejt)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatica",
+   "groups": [
+    {
+     "title": "Werkwoorden uit twee delen",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Sommige werkwoorden hebben een tweede deel, bijvoorbeeld *out*, *up*, *down*. Dat mag je niet weglaten, want het verandert vaak de betekenis. De uitgang -s komt bij het eerste deel."
+      },
+      {
+       "id": "g1.2",
+       "en": "stretch out — I stretch out, he stretches out",
+       "lv": "uitstrekken — ik strek uit, hij strekt uit"
+      },
+      {
+       "id": "g1.3",
+       "en": "stand up — I stand up, he stands up",
+       "lv": "opstaan — ik sta op, hij staat op"
+      },
+      {
+       "id": "g1.4",
+       "en": "sit down — I sit down, he sits down",
+       "lv": "gaan zitten — ik ga zitten, hij gaat zitten"
+      },
+      {
+       "id": "g1.5",
+       "lv": "Na ch is de uitgang -es: *stretch* → *stretches*."
+      }
+     ]
+    },
+    {
+     "title": "*turn round* — zich omdraaien",
+     "id": "g-turn",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "In het Nederlands zeg je ‘ik draai me om’, ‘hij draait zich om’. In het Engels heb je geen woord zoals ‘me’ of ‘zich’ nodig."
+      },
+      {
+       "id": "g2.1",
+       "en": "I turn round",
+       "lv": "ik draai me om"
+      },
+      {
+       "id": "g2.2",
+       "en": "you turn round",
+       "lv": "jij draait je om"
+      },
+      {
+       "id": "g2.3",
+       "en": "he / she turns round",
+       "lv": "hij / zij draait zich om"
+      },
+      {
+       "id": "g2.4",
+       "en": "we turn round",
+       "lv": "wij draaien ons om"
+      },
+      {
+       "id": "g2.5",
+       "en": "you turn round",
+       "lv": "jullie draaien je om"
+      },
+      {
+       "id": "g2.6",
+       "en": "they turn round",
+       "lv": "zij draaien zich om"
+      }
+     ]
+    },
+    {
+     "title": "De gebiedende wijs van *turn round*",
+     "id": "g-pav1",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "Turn round!",
+       "lv": "Draai je om!"
+      },
+      {
+       "id": "g3.2",
+       "en": "Turn round!",
+       "lv": "Draai je om! (tegen vrienden)"
+      },
+      {
+       "id": "g3.3",
+       "en": "Mrs Miller, please turn round!",
+       "lv": "Mevrouw Miller, draait u zich alstublieft om!"
+      }
+     ]
+    },
+    {
+     "title": "*breathe* — ademen",
+     "id": "g-breathe",
+     "items": [
+      {
+       "id": "g4.1",
+       "en": "I breathe",
+       "lv": "ik adem"
+      },
+      {
+       "id": "g4.2",
+       "en": "you breathe",
+       "lv": "jij ademt"
+      },
+      {
+       "id": "g4.3",
+       "en": "he / she breathes",
+       "lv": "hij / zij ademt"
+      },
+      {
+       "id": "g4.4",
+       "en": "we breathe",
+       "lv": "wij ademen"
+      },
+      {
+       "id": "g4.5",
+       "en": "you breathe",
+       "lv": "jullie ademen"
+      },
+      {
+       "id": "g4.6",
+       "en": "they breathe",
+       "lv": "zij ademen"
+      }
+     ]
+    },
+    {
+     "title": "De gebiedende wijs van *breathe*",
+     "id": "g-pav2",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "Paul, breathe deeply!",
+       "lv": "Paul, adem diep!"
+      },
+      {
+       "id": "g5.2",
+       "en": "Paul and Frank, breathe deeply!",
+       "lv": "Paul en Frank, adem diep!"
+      },
+      {
+       "id": "g5.3",
+       "en": "Mrs Miller, please breathe deeply!",
+       "lv": "Mevrouw Miller, ademt u alstublieft diep!"
+      }
+     ]
+    },
+    {
+     "title": "Lichaamsdelen met *my*, *your*, *his*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "In het Engels zeg je bij lichaamsdelen meestal van wie ze zijn: *my* — mijn, *your* — jouw, jullie, uw, *his* — zijn, *her* — haar, *our* — ons, onze, *their* — hun. In het Nederlands kan ook ‘de’ of ‘het’: hij draait het hoofd."
+      },
+      {
+       "id": "g6.2",
+       "en": "I raise my hand.",
+       "lv": "Ik steek mijn hand op."
+      },
+      {
+       "id": "g6.3",
+       "en": "He raises his hand.",
+       "lv": "Hij steekt zijn hand op."
+      },
+      {
+       "id": "g6.4",
+       "en": "We cut our nails.",
+       "lv": "Wij knippen onze nagels."
+      }
+     ]
+    },
+    {
+     "title": "*every*, *each* en *both*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*every* en *each* betekenen ‘elk’ of ‘ieder’. Daarna staat het zelfstandig naamwoord in het enkelvoud. *each* zeg je als je aan elk ding apart denkt of als er maar twee zijn; *every* gaat over alle leden van een grotere groep."
+      },
+      {
+       "id": "g7.2",
+       "en": "every finger, each hand, each foot",
+       "lv": "elke vinger, elke hand, elke voet"
+      },
+      {
+       "id": "g7.3",
+       "lv": "*both* betekent ‘beide’. Daarna staat het zelfstandig naamwoord in het meervoud: *both hands* — beide handen."
+      },
+      {
+       "id": "g7.4",
+       "lv": "‘Alle’ is *all*: *all the fingers* — alle vingers."
+      }
+     ]
+    },
+    {
+     "title": "Meervoud op -s",
+     "items": [
+      {
+       "id": "g8.1",
+       "en": "the arm — the arms",
+       "lv": "arm — armen"
+      },
+      {
+       "id": "g8.2",
+       "en": "the hand — the hands",
+       "lv": "hand — handen"
+      },
+      {
+       "id": "g8.3",
+       "en": "the leg — the legs",
+       "lv": "been — benen"
+      },
+      {
+       "id": "g8.4",
+       "en": "the toe — the toes",
+       "lv": "teen — tenen"
+      }
+     ]
+    },
+    {
+     "title": "Onregelmatig meervoud",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Sommige woorden krijgen geen -s; het woord zelf verandert. Die woorden moet je leren."
+      },
+      {
+       "id": "g9.2",
+       "en": "the foot — the feet",
+       "lv": "voet — voeten"
+      },
+      {
+       "id": "g9.3",
+       "en": "the tooth — the teeth",
+       "lv": "tand — tanden"
+      },
+      {
+       "id": "g9.4",
+       "en": "the man — the men",
+       "lv": "man — mannen"
+      },
+      {
+       "id": "g9.5",
+       "en": "the woman — the women",
+       "lv": "vrouw — vrouwen"
+      },
+      {
+       "id": "g9.6",
+       "en": "the child — the children",
+       "lv": "kind — kinderen"
+      }
+     ]
+    },
+    {
+     "title": "Eén woord voor man en vrouw",
+     "items": [
+      {
+       "id": "g10.1",
+       "lv": "‘Leraar’ en ‘lerares’ zijn in het Engels hetzelfde woord. Ook het meervoud is gelijk."
+      },
+      {
+       "id": "g10.2",
+       "en": "the teacher — the teachers",
+       "lv": "leraar, lerares — leraren, leraressen"
+      },
+      {
+       "id": "g10.3",
+       "en": "the pupil — the pupils",
+       "lv": "leerling, leerlinge — leerlingen, leerlinges"
+      },
+      {
+       "id": "g10.4",
+       "en": "the worker — the workers",
+       "lv": "arbeider, arbeidster — arbeiders, arbeidsters"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Oefening",
+   "intro": "Verander de zin: ik → hij → wij. Ook *my* → *his* → *our* verandert.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "I raise my legs. → He raises his legs. → We raise our legs.",
+       "lv": "ik → hij → wij"
+      },
+      {
+       "id": "u.2",
+       "en": "I raise my arms. → He raises his arms. → We raise our arms.",
+       "lv": "ik → hij → wij"
+      },
+      {
+       "id": "u.3",
+       "en": "I take two steps. → He takes two steps. → We take two steps.",
+       "lv": "ik → hij → wij"
+      },
+      {
+       "id": "u.4",
+       "en": "I stay standing. → He stays standing. → We stay standing.",
+       "lv": "ik → hij → wij"
+      },
+      {
+       "id": "u.5",
+       "en": "I turn round. → He turns round. → We turn round.",
+       "lv": "ik → hij → wij"
+      },
+      {
+       "id": "u.6",
+       "en": "I stretch out one arm. → He stretches out one arm. → We stretch out one arm.",
+       "lv": "ik → hij → wij"
+      },
+      {
+       "id": "u.7",
+       "en": "I stretch out both arms. → He stretches out both arms. → We stretch out both arms.",
+       "lv": "ik → hij → wij"
+      },
+      {
+       "id": "u.8",
+       "en": "I lower both arms. → He lowers both arms. → We lower both arms.",
+       "lv": "ik → hij → wij"
+      },
+      {
+       "id": "u.9",
+       "en": "I turn my head to the left. → He turns his head to the left. → We turn our heads to the left.",
+       "lv": "ik → hij → wij"
+      },
+      {
+       "id": "u.10",
+       "en": "I turn my head to the right. → He turns his head to the right. → We turn our heads to the right.",
+       "lv": "ik → hij → wij"
+      },
+      {
+       "id": "u.11",
+       "en": "I hold my head straight. → He holds his head straight. → We hold our heads straight.",
+       "lv": "ik → hij → wij"
+      },
+      {
+       "id": "u.12",
+       "en": "I breathe deeply. → He breathes deeply. → We breathe deeply.",
+       "lv": "ik → hij → wij"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Vertaal",
+   "intro": "Zeg het in het Engels. Daarna zie je op het kaartje het antwoord.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Hoeveel armen heeft de mens?",
+       "en": "How many arms does a person have?",
+       "also": [
+        "How many arms has a person got?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Hoeveel benen heb jij?",
+       "en": "How many legs do you have?",
+       "also": [
+        "How many legs have you got?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Hoe is het hoofd?",
+       "en": "What is the head like?",
+       "also": [
+        "What's the head like?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Hoe is de romp?",
+       "en": "What is the torso like?",
+       "also": [
+        "What's the torso like?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Hoe is de arm?",
+       "en": "What is the arm like?",
+       "also": [
+        "What's the arm like?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Hoe is het been?",
+       "en": "What is the leg like?",
+       "also": [
+        "What's the leg like?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "De arm is klein, maar het been is groot.",
+       "en": "The arm is small, but the leg is big."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Waar is de borst?",
+       "en": "Where is the chest?",
+       "also": [
+        "Where's the chest?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Waar is de rug?",
+       "en": "Where is the back?",
+       "also": [
+        "Where's the back?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "De borst zit aan de voorkant, de rug zit aan de achterkant.",
+       "en": "The chest is in front; the back is behind."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Hoeveel vingers heeft de hand?",
+       "en": "How many fingers does the hand have?",
+       "also": [
+        "How many fingers does a hand have?",
+        "How many fingers has the hand got?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "De hand heeft vijf vingers.",
+       "en": "The hand has five fingers.",
+       "also": [
+        "A hand has five fingers."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Hoeveel vingers hebben twee handen?",
+       "en": "How many fingers do two hands have?",
+       "also": [
+        "How many fingers have two hands got?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Twee handen hebben tien vingers.",
+       "en": "Two hands have ten fingers."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Wat heeft de vinger?",
+       "en": "What does the finger have?",
+       "also": [
+        "What does a finger have?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "De vinger heeft een nagel.",
+       "en": "The finger has a nail.",
+       "also": [
+        "A finger has a nail."
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Wat doe jij?",
+       "en": "What are you doing?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Ik knip mijn nagels en maak ze schoon.",
+       "en": "I am cutting and cleaning my nails.",
+       "also": [
+        "I'm cutting and cleaning my nails."
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Wat doet Paul?",
+       "en": "What is Paul doing?",
+       "also": [
+        "What's Paul doing?"
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Hij doet oefeningen.",
+       "en": "He is doing exercises.",
+       "also": [
+        "He's doing exercises.",
+        "He is exercising."
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Hoe doen zij de oefeningen?",
+       "en": "How are they doing their exercises?",
+       "also": [
+        "How are they doing exercises?",
+        "How are they exercising?"
+       ]
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Zij heffen de benen en de armen.",
+       "en": "They are raising their legs and arms.",
+       "also": [
+        "They're raising their legs and arms.",
+        "They are raising their legs and their arms."
+       ]
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Zij strekken beide armen uit.",
+       "en": "They are stretching out both arms.",
+       "also": [
+        "They're stretching out both arms."
+       ]
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Zij laten beide armen zakken.",
+       "en": "They are lowering both arms.",
+       "also": [
+        "They're lowering both arms."
+       ]
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "Zij draaien het hoofd naar rechts.",
+       "en": "They are turning their heads to the right.",
+       "also": [
+        "They're turning their heads to the right."
+       ]
+      },
+      {
+       "id": "t.26",
+       "type": "translate",
+       "lv": "Wie ademt diep?",
+       "en": "Who is breathing deeply?",
+       "also": [
+        "Who's breathing deeply?"
+       ]
+      },
+      {
+       "id": "t.27",
+       "type": "translate",
+       "lv": "Peter en Anna ademen diep.",
+       "en": "Peter and Anna are breathing deeply."
+      },
+      {
+       "id": "t.28",
+       "type": "translate",
+       "lv": "Doet Robert ook oefeningen?",
+       "en": "Is Robert doing exercises too?",
+       "also": [
+        "Is Robert also doing exercises?",
+        "Is Robert exercising too?"
+       ]
+      },
+      {
+       "id": "t.29",
+       "type": "translate",
+       "lv": "Nee, Robert en John doen geen oefeningen.",
+       "en": "No, Robert and John are not doing exercises.",
+       "also": [
+        "No, Robert and John aren't doing exercises.",
+        "No, Robert and John are not exercising."
+       ]
+      },
+      {
+       "id": "t.30",
+       "type": "translate",
+       "lv": "Robert, doe je oefeningen!",
+       "en": "Robert, do your exercises!",
+       "also": [
+        "Robert, do exercises!",
+        "Robert, exercise!"
+       ]
+      },
+      {
+       "id": "t.31",
+       "type": "translate",
+       "lv": "Robert en John, doe jullie oefeningen!",
+       "en": "Robert and John, do your exercises!",
+       "also": [
+        "Robert and John, do exercises!",
+        "Robert and John, exercise!"
+       ]
+      },
+      {
+       "id": "t.32",
+       "type": "translate",
+       "lv": "Mevrouw Miller, doet u uw oefeningen!",
+       "en": "Mrs Miller, do your exercises!",
+       "also": [
+        "Mrs Miller, please do your exercises!",
+        "Mrs Miller, do exercises!"
+       ]
+      },
+      {
+       "id": "t.33",
+       "type": "translate",
+       "lv": "Zet twee stappen en blijf dan staan!",
+       "en": "Take two steps and then stay standing!",
+       "also": [
+        "Take two steps and then stand still!"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

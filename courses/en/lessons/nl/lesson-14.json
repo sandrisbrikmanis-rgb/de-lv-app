@@ -1,0 +1,651 @@
+{
+ "id": "lesson14",
+ "title": "Les 14",
+ "subtitle": "have to / must, want to, like",
+ "intro": "Veertiende les: have to en must (moeten), want to (willen) en like (leuk of lekker vinden).",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekst / Lezen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I have to study because I want to make progress.",
+       "lv": "Ik moet leren, want ik wil vooruitkomen."
+      },
+      {
+       "id": "d.2",
+       "en": "You have to study because you want to make progress.",
+       "lv": "Jij moet leren, want jij wilt vooruitkomen."
+      },
+      {
+       "id": "d.3",
+       "en": "He has to study because he wants to make progress.",
+       "lv": "Hij moet leren, want hij wil vooruitkomen."
+      },
+      {
+       "id": "d.4",
+       "en": "She has to study because she wants to make progress.",
+       "lv": "Zij moet leren, want zij wil vooruitkomen."
+      },
+      {
+       "id": "d.5",
+       "en": "The child has to study because he wants to make progress.",
+       "lv": "Het kind moet leren, want het wil vooruitkomen."
+      },
+      {
+       "id": "d.6",
+       "en": "We have to study because we want to make progress.",
+       "lv": "Wij moeten leren, want wij willen vooruitkomen."
+      },
+      {
+       "id": "d.7",
+       "en": "You have to study because you want to make progress.",
+       "lv": "Jullie moeten leren, want jullie willen vooruitkomen."
+      },
+      {
+       "id": "d.8",
+       "en": "They have to study because they want to make progress.",
+       "lv": "Zij moeten leren, want zij willen vooruitkomen."
+      },
+      {
+       "id": "d.9",
+       "en": "I do not want to eat the soup because I do not like it.",
+       "lv": "Ik wil de soep niet eten, want ik vind hem niet lekker."
+      },
+      {
+       "id": "d.10",
+       "en": "You do not want to eat the soup because you do not like it.",
+       "lv": "Jij wilt de soep niet eten, want jij vindt hem niet lekker."
+      },
+      {
+       "id": "d.11",
+       "en": "He does not want to eat the soup because he does not like it.",
+       "lv": "Hij wil de soep niet eten, want hij vindt hem niet lekker."
+      },
+      {
+       "id": "d.12",
+       "en": "She does not want to eat the soup because she does not like it.",
+       "lv": "Zij wil de soep niet eten, want zij vindt hem niet lekker."
+      },
+      {
+       "id": "d.13",
+       "en": "The child does not want to eat the soup because he does not like it.",
+       "lv": "Het kind wil de soep niet eten, want het vindt hem niet lekker."
+      },
+      {
+       "id": "d.14",
+       "en": "We do not want to eat the soup because we do not like it.",
+       "lv": "Wij willen de soep niet eten, want wij vinden hem niet lekker."
+      },
+      {
+       "id": "d.15",
+       "en": "You do not want to eat the soup because you do not like it.",
+       "lv": "Jullie willen de soep niet eten, want jullie vinden hem niet lekker."
+      },
+      {
+       "id": "d.16",
+       "en": "They do not want to eat the soup because they do not like it.",
+       "lv": "Zij willen de soep niet eten, want zij vinden hem niet lekker."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Woordjes",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "have to",
+       "lv": "moeten",
+       "ipa": "hèf toe"
+      },
+      {
+       "id": "v.2",
+       "en": "I have to",
+       "lv": "ik moet",
+       "ipa": "aj hèf toe"
+      },
+      {
+       "id": "v.3",
+       "en": "you have to",
+       "lv": "jij moet",
+       "ipa": "joe: hèf toe"
+      },
+      {
+       "id": "v.4",
+       "en": "he has to",
+       "lv": "hij moet",
+       "ipa": "hie hès toe"
+      },
+      {
+       "id": "v.5",
+       "en": "she has to",
+       "lv": "zij moet",
+       "ipa": "sjie hès toe"
+      },
+      {
+       "id": "v.6",
+       "en": "we have to",
+       "lv": "wij moeten",
+       "ipa": "wie hèf toe"
+      },
+      {
+       "id": "v.7",
+       "en": "you have to",
+       "lv": "jullie moeten",
+       "ipa": "joe: hèf toe"
+      },
+      {
+       "id": "v.8",
+       "en": "they have to",
+       "lv": "zij moeten",
+       "ipa": "dheej hèf toe"
+      },
+      {
+       "id": "v.9",
+       "en": "study",
+       "lv": "leren",
+       "ipa": "STAdi"
+      },
+      {
+       "id": "v.10",
+       "en": "make progress",
+       "lv": "vooruitkomen",
+       "ipa": "meejk PROOWghres"
+      },
+      {
+       "id": "v.11",
+       "en": "want to",
+       "lv": "willen (iets doen)",
+       "ipa": "wont toe"
+      },
+      {
+       "id": "v.12",
+       "en": "I want to",
+       "lv": "ik wil",
+       "ipa": "aj wont toe"
+      },
+      {
+       "id": "v.13",
+       "en": "you want to",
+       "lv": "jij wilt",
+       "ipa": "joe: wont toe"
+      },
+      {
+       "id": "v.14",
+       "en": "he wants to",
+       "lv": "hij wil",
+       "ipa": "hie wonts toe"
+      },
+      {
+       "id": "v.15",
+       "en": "she wants to",
+       "lv": "zij wil",
+       "ipa": "sjie wonts toe"
+      },
+      {
+       "id": "v.16",
+       "en": "we want to",
+       "lv": "wij willen",
+       "ipa": "wie wont toe"
+      },
+      {
+       "id": "v.17",
+       "en": "you want to",
+       "lv": "jullie willen",
+       "ipa": "joe: wont toe"
+      },
+      {
+       "id": "v.18",
+       "en": "they want to",
+       "lv": "zij willen",
+       "ipa": "dheej wont toe"
+      },
+      {
+       "id": "v.19",
+       "en": "like",
+       "lv": "leuk vinden, lekker vinden",
+       "ipa": "lajk"
+      },
+      {
+       "id": "v.20",
+       "en": "I like it",
+       "lv": "ik vind het leuk, ik vind het lekker",
+       "ipa": "aj lajk it"
+      },
+      {
+       "id": "v.21",
+       "en": "I do not like it",
+       "lv": "ik vind het niet leuk, ik vind het niet lekker",
+       "ipa": "aj doe: not lajk it"
+      },
+      {
+       "id": "v.22",
+       "en": "the soup",
+       "lv": "de soep",
+       "ipa": "dhe soe:p"
+      },
+      {
+       "id": "v.23",
+       "en": "eat",
+       "lv": "eten",
+       "ipa": "iet"
+      },
+      {
+       "id": "v.24",
+       "en": "me",
+       "lv": "mij, me",
+       "ipa": "mie"
+      },
+      {
+       "id": "v.25",
+       "en": "you",
+       "lv": "jou, je",
+       "ipa": "joe:"
+      },
+      {
+       "id": "v.26",
+       "en": "him, her",
+       "lv": "hem; haar",
+       "ipa": "him, heu"
+      },
+      {
+       "id": "v.27",
+       "en": "us",
+       "lv": "ons",
+       "ipa": "as"
+      },
+      {
+       "id": "v.28",
+       "en": "you",
+       "lv": "jullie (niet als onderwerp)",
+       "ipa": "joe:"
+      },
+      {
+       "id": "v.29",
+       "en": "them",
+       "lv": "hen, hun, ze",
+       "ipa": "dhem"
+      },
+      {
+       "id": "v.30",
+       "en": "because",
+       "lv": "omdat, want",
+       "ipa": "biKOZ"
+      },
+      {
+       "id": "v.31",
+       "en": "today",
+       "lv": "vandaag",
+       "ipa": "teDEEJ"
+      },
+      {
+       "id": "v.32",
+       "en": "buy",
+       "lv": "kopen",
+       "ipa": "baj"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatica",
+   "groups": [
+    {
+     "title": "*have to* — moeten",
+     "id": "g-haveto",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "*have to* + de basisvorm van het werkwoord betekent ‘moeten’. Net als in het Nederlands begin je met de persoon: *I have to study* — ik moet leren. Na *he* en *she* zeg je *has to*."
+      },
+      {
+       "id": "g1.1",
+       "en": "I have to study",
+       "lv": "ik moet leren"
+      },
+      {
+       "id": "g1.2",
+       "en": "you have to study",
+       "lv": "jij moet leren"
+      },
+      {
+       "id": "g1.3",
+       "en": "he / she has to study",
+       "lv": "hij / zij moet leren"
+      },
+      {
+       "id": "g1.4",
+       "en": "we have to study",
+       "lv": "wij moeten leren"
+      },
+      {
+       "id": "g1.5",
+       "en": "you have to study",
+       "lv": "jullie moeten leren"
+      },
+      {
+       "id": "g1.6",
+       "en": "they have to study",
+       "lv": "zij moeten leren"
+      },
+      {
+       "id": "g1.7",
+       "en": "Do you have to study?",
+       "lv": "Moet jij leren?"
+      }
+     ]
+    },
+    {
+     "title": "*must* — ook ‘moeten’",
+     "id": "g-must",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "*must* (mast) betekent bijna hetzelfde als *have to*, maar het klinkt strenger. Het is bij alle personen gelijk en er komt geen *to* achter."
+      },
+      {
+       "id": "g2.2",
+       "en": "I must study.",
+       "lv": "Ik moet leren."
+      },
+      {
+       "id": "g2.3",
+       "en": "He must study.",
+       "lv": "Hij moet leren."
+      },
+      {
+       "id": "g2.4",
+       "lv": "Let op bij de ontkenning: *You do not have to come.* — Je hoeft niet te komen. Maar *You must not come.* — Je mag niet komen."
+      }
+     ]
+    },
+    {
+     "title": "*want to* — willen",
+     "id": "g-want",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Als je iets wilt doen, zeg je *want to* + de basisvorm. Als je een ding wilt hebben, staat er geen *to*: *I want the soup.* — Ik wil de soep."
+      },
+      {
+       "id": "g3.1",
+       "en": "I want to eat",
+       "lv": "ik wil eten"
+      },
+      {
+       "id": "g3.2",
+       "en": "you want to eat",
+       "lv": "jij wilt eten"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she wants to eat",
+       "lv": "hij / zij wil eten"
+      },
+      {
+       "id": "g3.4",
+       "en": "we want to eat",
+       "lv": "wij willen eten"
+      },
+      {
+       "id": "g3.5",
+       "en": "you want to eat",
+       "lv": "jullie willen eten"
+      },
+      {
+       "id": "g3.6",
+       "en": "they want to eat",
+       "lv": "zij willen eten"
+      }
+     ]
+    },
+    {
+     "title": "*like* — leuk vinden, lekker vinden",
+     "id": "g-like",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "In het Nederlands kun je zeggen ‘de soep smaakt mij’. In het Engels is de persoon die iets leuk of lekker vindt het onderwerp: *I like the soup*, niet *me*. Wat je leuk of lekker vindt, staat achter *like*."
+      },
+      {
+       "id": "g4.2",
+       "en": "I like the soup.",
+       "lv": "Ik vind de soep lekker."
+      },
+      {
+       "id": "g4.3",
+       "en": "He does not like the soup.",
+       "lv": "Hij vindt de soep niet lekker."
+      },
+      {
+       "id": "g4.4",
+       "en": "We like the flowers.",
+       "lv": "Wij vinden de bloemen mooi."
+      }
+     ]
+    },
+    {
+     "title": "*me*, *you*, *him* ... achter het werkwoord",
+     "id": "g-me",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Voor het werkwoord staat *I, you, he, she, it, we, they*. Achter het werkwoord staat *me, you, him, her, it, us, them*."
+      },
+      {
+       "id": "g5.2",
+       "en": "I like him. He likes me.",
+       "lv": "Ik vind hem aardig. Hij vindt mij aardig."
+      },
+      {
+       "id": "g5.3",
+       "en": "We like her. She likes us.",
+       "lv": "Wij vinden haar aardig. Zij vindt ons aardig."
+      },
+      {
+       "id": "g5.4",
+       "en": "You like them. They like you.",
+       "lv": "Jij vindt hen aardig. Zij vinden jou aardig."
+      }
+     ]
+    },
+    {
+     "title": "Belangrijk",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Voor zinnen als ‘ik moet leren’, ‘jij moet schrijven’, ‘hij moet komen’ gebruik je in het Engels *have to* of *must*."
+      },
+      {
+       "id": "g6.2",
+       "en": "I have to study.",
+       "lv": "Ik moet leren."
+      },
+      {
+       "id": "g6.3",
+       "en": "You have to write the letter.",
+       "lv": "Jij moet de brief schrijven."
+      },
+      {
+       "id": "g6.4",
+       "en": "He has to come today.",
+       "lv": "Hij moet vandaag komen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uitspraak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "In de woorden *have to* klinkt de letter v voor een t meestal als f: (hèf toe). In de woorden *has to* klinkt de letter s meestal als s, niet als z: (hès toe)."
+      },
+      {
+       "id": "i.2",
+       "lv": "De letter u in de woorden *study* (STAdi), *us* (as) en *must* (mast) spreek je uit als een korte a."
+      },
+      {
+       "id": "i.3",
+       "lv": "De letter a in het woord *want* spreek je uit als een korte o: (wont)."
+      },
+      {
+       "id": "i.4",
+       "lv": "De letters ea in het woord *eat* spreek je uit als een lange ie: (iet). De letters ou in het woord *soup* spreek je uit als een lange oe: met dubbelepunt, (soe:p)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Vertaal",
+   "intro": "Zeg het in het Engels. Daarna zie je op het kaartje het antwoord.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Wie wil ijverig leren?",
+       "en": "Who wants to study hard?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Alle leerlingen willen ijverig leren.",
+       "en": "All the pupils want to study hard.",
+       "also": [
+        "All pupils want to study hard."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Wie moet vandaag komen?",
+       "en": "Who has to come today?",
+       "also": [
+        "Who must come today?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Ik moet vandaag komen.",
+       "en": "I have to come today.",
+       "also": [
+        "I must come today."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Jij moet de brief schrijven.",
+       "en": "You have to write the letter.",
+       "also": [
+        "You have to write a letter.",
+        "You must write the letter.",
+        "You must write a letter."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Wie moet ijverig leren?",
+       "en": "Who has to study hard?",
+       "also": [
+        "Who must study hard?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "De leerlingen moeten ijverig leren.",
+       "en": "The pupils have to study hard.",
+       "also": [
+        "The pupils must study hard."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Ik wil de soep niet eten, want ik vind hem niet lekker.",
+       "en": "I do not want to eat the soup because I do not like it.",
+       "also": [
+        "I don't want to eat the soup because I don't like it."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Wie wil de soep eten?",
+       "en": "Who wants to eat the soup?",
+       "also": [
+        "Who wants to eat soup?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ella wil de soep eten.",
+       "en": "Ella wants to eat the soup.",
+       "also": [
+        "Ella wants to eat soup."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Wie moet het boek lezen?",
+       "en": "Who has to read the book?",
+       "also": [
+        "Who must read the book?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "De broer moet het boek lezen.",
+       "en": "The brother has to read the book.",
+       "also": [
+        "The brother must read the book."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Ik wil niet zingen.",
+       "en": "I do not want to sing.",
+       "also": [
+        "I don't want to sing."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "De vader moet een tafel kopen.",
+       "en": "The father has to buy a table.",
+       "also": [
+        "The father must buy a table."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

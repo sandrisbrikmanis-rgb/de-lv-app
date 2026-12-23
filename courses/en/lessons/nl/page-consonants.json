@@ -1,0 +1,824 @@
+{
+ "id": "pageConsonants",
+ "title": "Medeklinkers en lettercombinaties",
+ "subtitle": "th, w, r, h, c, g, j, ch, sh, ph, gh, ng, s, t, x, qu",
+ "intro": "Sommige Engelse medeklinkers en lettercombinaties klinken anders dan je als Nederlandstalige verwacht, en sommige letters spreek je helemaal niet uit. Hier staan de belangrijkste voorbeelden voor beginners.",
+ "sections": [
+  {
+   "key": "th",
+   "title": "th",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "th.0",
+       "lv": "Zet de punt van je tong tegen je boventanden en blaas lucht naar buiten. De klank zonder stem schrijven we als th, de klank met stem als dh. Zeg geen s, z, t of d!"
+      },
+      {
+       "id": "th.1",
+       "en": "thin",
+       "lv": "dun",
+       "ipa": "thin"
+      },
+      {
+       "id": "th.2",
+       "en": "three",
+       "lv": "drie",
+       "ipa": "thrie"
+      },
+      {
+       "id": "th.3",
+       "en": "mouth",
+       "lv": "de mond",
+       "ipa": "mauth"
+      },
+      {
+       "id": "th.4",
+       "en": "this",
+       "lv": "deze, dit",
+       "ipa": "dhis"
+      },
+      {
+       "id": "th.5",
+       "en": "they",
+       "lv": "zij (meervoud)",
+       "ipa": "dheej"
+      },
+      {
+       "id": "th.6",
+       "en": "mother",
+       "lv": "de moeder",
+       "ipa": "MAdha"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "w",
+   "title": "w en v",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "w.0",
+       "lv": "w is een heel korte oe met ronde lippen; je tanden raken je lip niet, anders dan bij de Nederlandse w. v spreek je uit met je boventanden op je onderlip en duidelijk met stem, nooit als f. Het verschil verandert de betekenis."
+      },
+      {
+       "id": "w.1",
+       "en": "we",
+       "lv": "wij",
+       "ipa": "wie"
+      },
+      {
+       "id": "w.2",
+       "en": "window",
+       "lv": "het raam",
+       "ipa": "WINdoow"
+      },
+      {
+       "id": "w.3",
+       "en": "what?",
+       "lv": "wat?",
+       "ipa": "wot"
+      },
+      {
+       "id": "w.4",
+       "en": "very",
+       "lv": "heel",
+       "ipa": "VEri"
+      },
+      {
+       "id": "w.5",
+       "en": "wine — vine",
+       "lv": "wijn — wijnstok",
+       "ipa": "wajn — vajn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "r",
+   "title": "r",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "r.0",
+       "lv": "De punt van je tong komt dicht bij je tandvlees, maar raakt het niet en trilt niet. In Groot-Brittannië spreek je de r alleen voor een klinker uit."
+      },
+      {
+       "id": "r.1",
+       "en": "red",
+       "lv": "rood",
+       "ipa": "red"
+      },
+      {
+       "id": "r.2",
+       "en": "room",
+       "lv": "de kamer",
+       "ipa": "roe:m"
+      },
+      {
+       "id": "r.3",
+       "en": "car",
+       "lv": "de auto",
+       "ipa": "kaa"
+      },
+      {
+       "id": "r.4",
+       "en": "door",
+       "lv": "de deur",
+       "ipa": "doo"
+      },
+      {
+       "id": "r.5",
+       "en": "work",
+       "lv": "werken",
+       "ipa": "weuk"
+      },
+      {
+       "id": "r.6",
+       "en": "sister",
+       "lv": "de zus",
+       "ipa": "SISta"
+      },
+      {
+       "id": "r.7",
+       "en": "far — far away",
+       "lv": "ver — ver weg",
+       "ipa": "faa — faar eWEEJ"
+      },
+      {
+       "id": "r.8",
+       "lv": "Begint het volgende woord met een klinker, dan hoor je de r weer: *far away*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "h",
+   "title": "h",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "h.0",
+       "lv": "h is een lichte ademstoot, net als de h in ‘huis’. In sommige woorden spreek je hem niet uit."
+      },
+      {
+       "id": "h.1",
+       "en": "house",
+       "lv": "het huis",
+       "ipa": "haus"
+      },
+      {
+       "id": "h.2",
+       "en": "help",
+       "lv": "helpen",
+       "ipa": "help"
+      },
+      {
+       "id": "h.3",
+       "en": "herb",
+       "lv": "het kruid (in de keuken)",
+       "ipa": "heub"
+      },
+      {
+       "id": "h.4",
+       "en": "hour",
+       "lv": "het uur",
+       "ipa": "aua"
+      },
+      {
+       "id": "h.5",
+       "en": "honest",
+       "lv": "eerlijk",
+       "ipa": "Onist"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "c",
+   "title": "c",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "c.0",
+       "lv": "Voor e, i en y klinkt de letter c meestal als s, op andere plaatsen meestal als k, net als in het Nederlands (voor ch: zie het aparte onderdeel)."
+      },
+      {
+       "id": "c.1",
+       "en": "city",
+       "lv": "de stad",
+       "ipa": "SIti"
+      },
+      {
+       "id": "c.2",
+       "en": "pencil",
+       "lv": "het potlood",
+       "ipa": "PENsl"
+      },
+      {
+       "id": "c.3",
+       "en": "cat",
+       "lv": "de kat",
+       "ipa": "kèt"
+      },
+      {
+       "id": "c.4",
+       "en": "cup",
+       "lv": "het kopje",
+       "ipa": "kap"
+      },
+      {
+       "id": "c.5",
+       "en": "clean",
+       "lv": "schoon",
+       "ipa": "klien"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "g",
+   "title": "g, j, dge en y",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "g.0",
+       "lv": "g klinkt meestal als de g in ‘goal’ (tussen haakjes: gh), nooit als de Nederlandse g in ‘goed’. Voor e, i en y klinkt hij vaak als dzj. j en dge klinken altijd als dzj, maar y aan het begin van een woord klinkt als de Nederlandse j."
+      },
+      {
+       "id": "g.1",
+       "en": "garden",
+       "lv": "de tuin",
+       "ipa": "GHAAden"
+      },
+      {
+       "id": "g.2",
+       "en": "page",
+       "lv": "de bladzijde",
+       "ipa": "peejdzj"
+      },
+      {
+       "id": "g.3",
+       "en": "orange",
+       "lv": "de sinaasappel",
+       "ipa": "Orindzj"
+      },
+      {
+       "id": "g.4",
+       "en": "job",
+       "lv": "de baan, het werk",
+       "ipa": "dzjob"
+      },
+      {
+       "id": "g.5",
+       "en": "bridge",
+       "lv": "de brug",
+       "ipa": "bridzj"
+      },
+      {
+       "id": "g.6",
+       "en": "yes",
+       "lv": "ja",
+       "ipa": "jes"
+      },
+      {
+       "id": "g.7",
+       "en": "young",
+       "lv": "jong",
+       "ipa": "jang"
+      },
+      {
+       "id": "g.8",
+       "lv": "Uitzonderingen, waarbij g voor e en i klinkt als in ‘goal’: *get* (ghet), *give* (ghiv), *girl* (gheul)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ch",
+   "title": "ch, tch en sh",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "ch.0",
+       "lv": "ch en tch klinken meestal als tsj, sh klinkt als sj. In sommige woorden klinkt ch als k of sj."
+      },
+      {
+       "id": "ch.1",
+       "en": "child",
+       "lv": "het kind",
+       "ipa": "tsjajld"
+      },
+      {
+       "id": "ch.2",
+       "en": "lunch",
+       "lv": "de lunch",
+       "ipa": "lantsj"
+      },
+      {
+       "id": "ch.3",
+       "en": "watch",
+       "lv": "kijken; het horloge",
+       "ipa": "wotsj"
+      },
+      {
+       "id": "ch.4",
+       "en": "shoe",
+       "lv": "de schoen",
+       "ipa": "sjoe:"
+      },
+      {
+       "id": "ch.5",
+       "en": "fish",
+       "lv": "de vis",
+       "ipa": "fisj"
+      },
+      {
+       "id": "ch.6",
+       "en": "school",
+       "lv": "de school",
+       "ipa": "skoe:l"
+      },
+      {
+       "id": "ch.7",
+       "en": "machine",
+       "lv": "de machine, het apparaat",
+       "ipa": "meSJIEN"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ph",
+   "title": "ph en gh",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "ph.0",
+       "lv": "ph klinkt als f. gh spreek je meestal niet uit, maar aan het eind van sommige woorden klinkt het als f."
+      },
+      {
+       "id": "ph.1",
+       "en": "phone",
+       "lv": "de telefoon",
+       "ipa": "foown"
+      },
+      {
+       "id": "ph.2",
+       "en": "photo",
+       "lv": "de foto",
+       "ipa": "FOOWtoow"
+      },
+      {
+       "id": "ph.3",
+       "en": "night",
+       "lv": "de nacht",
+       "ipa": "najt"
+      },
+      {
+       "id": "ph.4",
+       "en": "daughter",
+       "lv": "de dochter",
+       "ipa": "DOOta"
+      },
+      {
+       "id": "ph.5",
+       "en": "enough",
+       "lv": "genoeg",
+       "ipa": "iNAF"
+      },
+      {
+       "id": "ph.6",
+       "en": "laugh",
+       "lv": "lachen",
+       "ipa": "laaf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "klusie",
+   "title": "Letters die je niet uitspreekt",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.1",
+       "en": "knife",
+       "lv": "het mes — k voor n",
+       "ipa": "najf"
+      },
+      {
+       "id": "k.2",
+       "en": "know",
+       "lv": "weten, kennen — k voor n",
+       "ipa": "noow"
+      },
+      {
+       "id": "k.3",
+       "en": "write",
+       "lv": "schrijven — w voor r",
+       "ipa": "rajt"
+      },
+      {
+       "id": "k.4",
+       "en": "who?",
+       "lv": "wie? — w",
+       "ipa": "hoe:"
+      },
+      {
+       "id": "k.5",
+       "en": "climb",
+       "lv": "klimmen — b na m",
+       "ipa": "klajm"
+      },
+      {
+       "id": "k.6",
+       "en": "listen",
+       "lv": "luisteren — t",
+       "ipa": "LIsen"
+      },
+      {
+       "id": "k.7",
+       "en": "talk",
+       "lv": "praten — l",
+       "ipa": "took"
+      },
+      {
+       "id": "k.8",
+       "en": "answer",
+       "lv": "antwoorden; het antwoord — w",
+       "ipa": "AANsa"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ng",
+   "title": "ng",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "ng.0",
+       "lv": "ng aan het eind van een woord is één klank door de neus, zoals in ‘zing’; een aparte g hoor je niet. Midden in sommige woorden spreek je de g wel uit."
+      },
+      {
+       "id": "ng.1",
+       "en": "sing",
+       "lv": "zingen",
+       "ipa": "sing"
+      },
+      {
+       "id": "ng.2",
+       "en": "long",
+       "lv": "lang",
+       "ipa": "long"
+      },
+      {
+       "id": "ng.3",
+       "en": "singing",
+       "lv": "zingend; het zingen",
+       "ipa": "SINGing"
+      },
+      {
+       "id": "ng.4",
+       "en": "finger",
+       "lv": "de vinger",
+       "ipa": "FINGgha"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "s",
+   "title": "s en de uitgang -s",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s1.0",
+       "lv": "Aan het begin van een woord klinkt s meestal als de Nederlandse s. Tussen klinkers en aan het eind van een woord klinkt hij vaak als z, in sommige woorden als sj of zj."
+      },
+      {
+       "id": "s1.1",
+       "en": "sister",
+       "lv": "de zus",
+       "ipa": "SISta"
+      },
+      {
+       "id": "s1.2",
+       "en": "rose",
+       "lv": "de roos",
+       "ipa": "roowz"
+      },
+      {
+       "id": "s1.3",
+       "en": "sugar",
+       "lv": "de suiker",
+       "ipa": "SJOEgha"
+      },
+      {
+       "id": "s1.4",
+       "en": "television",
+       "lv": "de televisie",
+       "ipa": "TElivizjn"
+      }
+     ]
+    },
+    {
+     "title": "De uitgang -s",
+     "items": [
+      {
+       "id": "s2.0",
+       "lv": "De uitgang -s klinkt als s na p, t, k, f en th, maar op andere plaatsen als z. Na s, z, sj, tsj, zj en dzj spreek je hem uit als een aparte lettergreep (iz)."
+      },
+      {
+       "id": "s2.1",
+       "en": "books",
+       "lv": "boeken",
+       "ipa": "boeks"
+      },
+      {
+       "id": "s2.2",
+       "en": "she works",
+       "lv": "zij werkt",
+       "ipa": "sjie weuks"
+      },
+      {
+       "id": "s2.3",
+       "en": "beds",
+       "lv": "bedden",
+       "ipa": "bedz"
+      },
+      {
+       "id": "s2.4",
+       "en": "he plays",
+       "lv": "hij speelt",
+       "ipa": "hie pleejz"
+      },
+      {
+       "id": "s2.5",
+       "en": "houses",
+       "lv": "huizen",
+       "ipa": "HAUziz"
+      },
+      {
+       "id": "s2.6",
+       "en": "she watches",
+       "lv": "zij kijkt",
+       "ipa": "sjie WOtsjiz"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "t",
+   "title": "p, t, k",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.0",
+       "lv": "Aan het begin van een beklemtoonde lettergreep spreek je p, t en k uit met een klein zuchtje lucht erachter, anders dan in het Nederlands. Na s is dat zuchtje er niet: *speak*."
+      },
+      {
+       "id": "t.1",
+       "en": "pen",
+       "lv": "de pen",
+       "ipa": "pen"
+      },
+      {
+       "id": "t.2",
+       "en": "tea",
+       "lv": "de thee",
+       "ipa": "tie"
+      },
+      {
+       "id": "t.3",
+       "en": "key",
+       "lv": "de sleutel",
+       "ipa": "kie"
+      },
+      {
+       "id": "t.4",
+       "en": "speak",
+       "lv": "spreken",
+       "ipa": "spiek"
+      }
+     ]
+    },
+    {
+     "title": "t midden in een woord",
+     "items": [
+      {
+       "id": "t2.0",
+       "lv": "In Groot-Brittannië spreek je de t tussen klinkers meestal duidelijk uit. In de VS klinkt hij voor een onbeklemtoonde lettergreep snel en zacht, bijna als d."
+      },
+      {
+       "id": "t2.1",
+       "en": "water",
+       "lv": "het water",
+       "ipa": "WOOta"
+      },
+      {
+       "id": "t2.2",
+       "en": "letter",
+       "lv": "de brief",
+       "ipa": "LEta"
+      },
+      {
+       "id": "t2.3",
+       "en": "better",
+       "lv": "beter",
+       "ipa": "BEta"
+      },
+      {
+       "id": "t2.4",
+       "en": "little",
+       "lv": "klein",
+       "ipa": "LItl"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ju",
+   "title": "new, student, Tuesday",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "j.0",
+       "lv": "Schrijf je de lange oe: met u, ue of ew, dan hoor je in Groot-Brittannië na n, t en d meestal een j. In de VS zeg je die j niet. In de woorden *do*, *two* en *too* staat nergens een j."
+      },
+      {
+       "id": "j.1",
+       "en": "new",
+       "lv": "jong",
+       "ipa": "njoe:"
+      },
+      {
+       "id": "j.2",
+       "en": "student",
+       "lv": "de student, de studente",
+       "ipa": "STJOE:dnt"
+      },
+      {
+       "id": "j.3",
+       "en": "Tuesday",
+       "lv": "dinsdag",
+       "ipa": "TJOE:Zdeej"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "beigas",
+   "title": "Medeklinkers aan het eind van een woord",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "b.0",
+       "lv": "In het Nederlands klinkt de d in ‘hond’ als t. In het Engels mag dat niet: maak aan het eind van een woord van b, d, g en v geen p, t, k en f, want dat verandert de betekenis. De klinker voor b, d, g en v spreek je langer uit."
+      },
+      {
+       "id": "b.1",
+       "en": "bed — bet",
+       "lv": "bed — wedden",
+       "ipa": "bed — bet"
+      },
+      {
+       "id": "b.2",
+       "en": "bag — back",
+       "lv": "tas — rug",
+       "ipa": "bègh — bèk"
+      },
+      {
+       "id": "b.3",
+       "en": "leave — leaf",
+       "lv": "vertrekken — blad (van een boom)",
+       "ipa": "liev — lief"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "x",
+   "title": "x en qu",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "x.0",
+       "lv": "x klinkt meestal als ks, maar voor een beklemtoonde klinker vaak als gz, met de g van ‘goal’. qu klinkt als kw."
+      },
+      {
+       "id": "x.1",
+       "en": "taxi",
+       "lv": "de taxi",
+       "ipa": "TÈKsi"
+      },
+      {
+       "id": "x.2",
+       "en": "box",
+       "lv": "de doos",
+       "ipa": "boks"
+      },
+      {
+       "id": "x.3",
+       "en": "exam",
+       "lv": "het examen",
+       "ipa": "ighZÈM"
+      },
+      {
+       "id": "x.4",
+       "en": "quick",
+       "lv": "snel",
+       "ipa": "kwik"
+      },
+      {
+       "id": "x.5",
+       "en": "question",
+       "lv": "de vraag",
+       "ipa": "KWEStsjn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kopsavilkums",
+   "title": "Samenvatting",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s.1",
+       "lv": "*th* → th of dh, de punt van de tong tegen de boventanden"
+      },
+      {
+       "id": "s.2",
+       "lv": "*w* → korte oe met ronde lippen"
+      },
+      {
+       "id": "s.3",
+       "lv": "*r* → in Groot-Brittannië alleen voor een klinker, in de VS altijd"
+      },
+      {
+       "id": "s.4",
+       "lv": "*ce*, *ci*, *cy* → s"
+      },
+      {
+       "id": "s.5",
+       "lv": "*j*, *dge* → dzj"
+      },
+      {
+       "id": "s.6",
+       "lv": "*ch*, *tch* → tsj; *sh* → sj"
+      },
+      {
+       "id": "s.7",
+       "lv": "*ph* → f; *gh* spreek je meestal niet uit"
+      },
+      {
+       "id": "s.8",
+       "lv": "*kn* → n; *wr* → r"
+      },
+      {
+       "id": "s.9",
+       "lv": "*qu* → kw; *x* → ks of gz"
+      },
+      {
+       "id": "s.10",
+       "lv": "de uitgang *-s* → s, z of iz"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

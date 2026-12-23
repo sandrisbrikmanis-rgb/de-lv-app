@@ -1,0 +1,717 @@
+{
+ "id": "pageVerbs",
+ "title": "De basis van het werkwoord",
+ "subtitle": "come, comes, coming; de werkwoorden uit les 1 en 2",
+ "intro": "De werkwoorden uit les 1 en 2 en hun vormen in de tegenwoordige tijd.",
+ "sections": [
+  {
+   "key": "formas",
+   "title": "De drie belangrijkste vormen",
+   "groups": [
+    {
+     "title": "Basisvorm, -s en -ing",
+     "items": [
+      {
+       "id": "r.0",
+       "lv": "Een Engels werkwoord heeft in de tegenwoordige tijd weinig vormen: de basisvorm, de vorm met -s en de vorm met -ing."
+      },
+      {
+       "id": "r.1",
+       "en": "I sing, you sing, we sing, they sing",
+       "lv": "basisvorm — voor bijna alle personen"
+      },
+      {
+       "id": "r.2",
+       "en": "he sings, she sings, it sings",
+       "lv": "vorm met -s — alleen na *he*, *she* en *it*"
+      },
+      {
+       "id": "r.3",
+       "en": "I am singing",
+       "lv": "vorm met -ing — samen met *am*, *is* of *are*, over wat er nu, op dit moment, gebeurt"
+      },
+      {
+       "id": "r.4",
+       "lv": "Sommige werkwoorden krijgen -es: *go* → *goes*, *do* → *does*. Je zegt *goes* (ghoowz), maar *does* (daz)."
+      },
+      {
+       "id": "r.5",
+       "lv": "Na andere werkwoorden en in woordenlijsten staat er vaak *to* voor de basisvorm: *to sing* — zingen. In het woordenboek zoek je zonder *to*."
+      }
+     ]
+    },
+    {
+     "title": "*be* — zijn",
+     "id": "g-be",
+     "items": [
+      {
+       "id": "be.0",
+       "lv": "Alleen het werkwoord *be* heeft in de tegenwoordige tijd drie verschillende vormen: *am*, *is*, *are*. Die moet je leren."
+      },
+      {
+       "id": "be.1",
+       "en": "I am",
+       "lv": "ik ben"
+      },
+      {
+       "id": "be.2",
+       "en": "you are",
+       "lv": "jij bent"
+      },
+      {
+       "id": "be.3",
+       "en": "he / she / it is",
+       "lv": "hij / zij / het is"
+      },
+      {
+       "id": "be.4",
+       "en": "we are",
+       "lv": "wij zijn"
+      },
+      {
+       "id": "be.5",
+       "en": "you are",
+       "lv": "jullie zijn"
+      },
+      {
+       "id": "be.6",
+       "en": "they are",
+       "lv": "zij zijn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l1",
+   "title": "Werkwoorden uit les 1",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v1.1",
+       "en": "come",
+       "lv": "komen",
+       "ipa": "kam"
+      },
+      {
+       "id": "v1.2",
+       "en": "go",
+       "lv": "gaan",
+       "ipa": "ghoow"
+      },
+      {
+       "id": "v1.3",
+       "en": "stand",
+       "lv": "staan",
+       "ipa": "stènd"
+      },
+      {
+       "id": "v1.4",
+       "en": "sing",
+       "lv": "zingen",
+       "ipa": "sing"
+      }
+     ]
+    },
+    {
+     "title": "*come*",
+     "id": "g-come",
+     "items": [
+      {
+       "id": "come.1",
+       "en": "I come",
+       "lv": "ik kom"
+      },
+      {
+       "id": "come.2",
+       "en": "you come",
+       "lv": "jij komt"
+      },
+      {
+       "id": "come.3",
+       "en": "he / she comes",
+       "lv": "hij / zij komt"
+      },
+      {
+       "id": "come.4",
+       "en": "we come",
+       "lv": "wij komen"
+      },
+      {
+       "id": "come.5",
+       "en": "you come",
+       "lv": "jullie komen"
+      },
+      {
+       "id": "come.6",
+       "en": "they come",
+       "lv": "zij komen"
+      }
+     ]
+    },
+    {
+     "title": "*go*",
+     "id": "g-go",
+     "items": [
+      {
+       "id": "go.1",
+       "en": "I go",
+       "lv": "ik ga"
+      },
+      {
+       "id": "go.2",
+       "en": "you go",
+       "lv": "jij gaat"
+      },
+      {
+       "id": "go.3",
+       "en": "he / she goes",
+       "lv": "hij / zij gaat"
+      },
+      {
+       "id": "go.4",
+       "en": "we go",
+       "lv": "wij gaan"
+      },
+      {
+       "id": "go.5",
+       "en": "you go",
+       "lv": "jullie gaan"
+      },
+      {
+       "id": "go.6",
+       "en": "they go",
+       "lv": "zij gaan"
+      }
+     ]
+    },
+    {
+     "title": "*stand*",
+     "id": "g-stand",
+     "items": [
+      {
+       "id": "stand.1",
+       "en": "I stand",
+       "lv": "ik sta"
+      },
+      {
+       "id": "stand.2",
+       "en": "you stand",
+       "lv": "jij staat"
+      },
+      {
+       "id": "stand.3",
+       "en": "he / she stands",
+       "lv": "hij / zij staat"
+      },
+      {
+       "id": "stand.4",
+       "en": "we stand",
+       "lv": "wij staan"
+      },
+      {
+       "id": "stand.5",
+       "en": "you stand",
+       "lv": "jullie staan"
+      },
+      {
+       "id": "stand.6",
+       "en": "they stand",
+       "lv": "zij staan"
+      }
+     ]
+    },
+    {
+     "title": "*sing*",
+     "id": "g-sing",
+     "items": [
+      {
+       "id": "sing.1",
+       "en": "I sing",
+       "lv": "ik zing"
+      },
+      {
+       "id": "sing.2",
+       "en": "you sing",
+       "lv": "jij zingt"
+      },
+      {
+       "id": "sing.3",
+       "en": "he / she sings",
+       "lv": "hij / zij zingt"
+      },
+      {
+       "id": "sing.4",
+       "en": "we sing",
+       "lv": "wij zingen"
+      },
+      {
+       "id": "sing.5",
+       "en": "you sing",
+       "lv": "jullie zingen"
+      },
+      {
+       "id": "sing.6",
+       "en": "they sing",
+       "lv": "zij zingen"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Werkwoorden uit les 2",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v2.1",
+       "en": "play",
+       "lv": "spelen",
+       "ipa": "pleej"
+      },
+      {
+       "id": "v2.2",
+       "en": "work",
+       "lv": "werken",
+       "ipa": "weuk"
+      },
+      {
+       "id": "v2.3",
+       "en": "ask",
+       "lv": "vragen",
+       "ipa": "aask"
+      },
+      {
+       "id": "v2.4",
+       "en": "answer",
+       "lv": "antwoorden",
+       "ipa": "AANsa"
+      },
+      {
+       "id": "v2.5",
+       "en": "do sums",
+       "lv": "rekenen",
+       "ipa": "doe: samz"
+      },
+      {
+       "id": "v2.6",
+       "en": "draw",
+       "lv": "tekenen",
+       "ipa": "droo"
+      },
+      {
+       "id": "v2.7",
+       "en": "do",
+       "lv": "doen",
+       "ipa": "doe:"
+      }
+     ]
+    },
+    {
+     "title": "*play*",
+     "id": "g-play",
+     "items": [
+      {
+       "id": "play.1",
+       "en": "I play",
+       "lv": "ik speel"
+      },
+      {
+       "id": "play.2",
+       "en": "you play",
+       "lv": "jij speelt"
+      },
+      {
+       "id": "play.3",
+       "en": "he / she plays",
+       "lv": "hij / zij speelt"
+      },
+      {
+       "id": "play.4",
+       "en": "we play",
+       "lv": "wij spelen"
+      },
+      {
+       "id": "play.5",
+       "en": "you play",
+       "lv": "jullie spelen"
+      },
+      {
+       "id": "play.6",
+       "en": "they play",
+       "lv": "zij spelen"
+      }
+     ]
+    },
+    {
+     "title": "*work*",
+     "id": "g-work",
+     "items": [
+      {
+       "id": "work.1",
+       "en": "I work",
+       "lv": "ik werk"
+      },
+      {
+       "id": "work.2",
+       "en": "you work",
+       "lv": "jij werkt"
+      },
+      {
+       "id": "work.3",
+       "en": "he / she works",
+       "lv": "hij / zij werkt"
+      },
+      {
+       "id": "work.4",
+       "en": "we work",
+       "lv": "wij werken"
+      },
+      {
+       "id": "work.5",
+       "en": "you work",
+       "lv": "jullie werken"
+      },
+      {
+       "id": "work.6",
+       "en": "they work",
+       "lv": "zij werken"
+      }
+     ]
+    },
+    {
+     "title": "*ask*",
+     "id": "g-ask",
+     "items": [
+      {
+       "id": "ask.1",
+       "en": "I ask",
+       "lv": "ik vraag"
+      },
+      {
+       "id": "ask.2",
+       "en": "you ask",
+       "lv": "jij vraagt"
+      },
+      {
+       "id": "ask.3",
+       "en": "he / she asks",
+       "lv": "hij / zij vraagt"
+      },
+      {
+       "id": "ask.4",
+       "en": "we ask",
+       "lv": "wij vragen"
+      },
+      {
+       "id": "ask.5",
+       "en": "you ask",
+       "lv": "jullie vragen"
+      },
+      {
+       "id": "ask.6",
+       "en": "they ask",
+       "lv": "zij vragen"
+      }
+     ]
+    },
+    {
+     "title": "*answer*",
+     "id": "g-answer",
+     "items": [
+      {
+       "id": "answer.1",
+       "en": "I answer",
+       "lv": "ik antwoord"
+      },
+      {
+       "id": "answer.2",
+       "en": "you answer",
+       "lv": "jij antwoordt"
+      },
+      {
+       "id": "answer.3",
+       "en": "he / she answers",
+       "lv": "hij / zij antwoordt"
+      },
+      {
+       "id": "answer.4",
+       "en": "we answer",
+       "lv": "wij antwoorden"
+      },
+      {
+       "id": "answer.5",
+       "en": "you answer",
+       "lv": "jullie antwoorden"
+      },
+      {
+       "id": "answer.6",
+       "en": "they answer",
+       "lv": "zij antwoorden"
+      }
+     ]
+    },
+    {
+     "title": "*do sums*",
+     "id": "g-sums",
+     "items": [
+      {
+       "id": "sums.1",
+       "en": "I do sums",
+       "lv": "ik reken"
+      },
+      {
+       "id": "sums.2",
+       "en": "you do sums",
+       "lv": "jij rekent"
+      },
+      {
+       "id": "sums.3",
+       "en": "he / she does sums",
+       "lv": "hij / zij rekent"
+      },
+      {
+       "id": "sums.4",
+       "en": "we do sums",
+       "lv": "wij rekenen"
+      },
+      {
+       "id": "sums.5",
+       "en": "you do sums",
+       "lv": "jullie rekenen"
+      },
+      {
+       "id": "sums.6",
+       "en": "they do sums",
+       "lv": "zij rekenen"
+      }
+     ]
+    },
+    {
+     "title": "*draw*",
+     "id": "g-draw",
+     "items": [
+      {
+       "id": "draw.1",
+       "en": "I draw",
+       "lv": "ik teken"
+      },
+      {
+       "id": "draw.2",
+       "en": "you draw",
+       "lv": "jij tekent"
+      },
+      {
+       "id": "draw.3",
+       "en": "he / she draws",
+       "lv": "hij / zij tekent"
+      },
+      {
+       "id": "draw.4",
+       "en": "we draw",
+       "lv": "wij tekenen"
+      },
+      {
+       "id": "draw.5",
+       "en": "you draw",
+       "lv": "jullie tekenen"
+      },
+      {
+       "id": "draw.6",
+       "en": "they draw",
+       "lv": "zij tekenen"
+      }
+     ]
+    },
+    {
+     "title": "*do*",
+     "id": "g-do",
+     "items": [
+      {
+       "id": "do.1",
+       "en": "I do",
+       "lv": "ik doe"
+      },
+      {
+       "id": "do.2",
+       "en": "you do",
+       "lv": "jij doet"
+      },
+      {
+       "id": "do.3",
+       "en": "he / she does",
+       "lv": "hij / zij doet"
+      },
+      {
+       "id": "do.4",
+       "en": "we do",
+       "lv": "wij doen"
+      },
+      {
+       "id": "do.5",
+       "en": "you do",
+       "lv": "jullie doen"
+      },
+      {
+       "id": "do.6",
+       "en": "they do",
+       "lv": "zij doen"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ing",
+   "title": "Wat gebeurt er nu, op dit moment?",
+   "groups": [
+    {
+     "title": "*play* met -ing",
+     "id": "g-ing",
+     "items": [
+      {
+       "id": "i.0",
+       "lv": "Over wat er op dit moment gebeurt, zeg je *am*, *is* of *are* + het werkwoord met -ing. In het Nederlands kun je dan ‘ik ben aan het spelen’ zeggen, maar vaak ook gewoon ‘ik speel’."
+      },
+      {
+       "id": "i.1",
+       "en": "I am playing",
+       "lv": "ik ben (nu) aan het spelen"
+      },
+      {
+       "id": "i.2",
+       "en": "you are playing",
+       "lv": "jij bent (nu) aan het spelen"
+      },
+      {
+       "id": "i.3",
+       "en": "he / she is playing",
+       "lv": "hij / zij is (nu) aan het spelen"
+      },
+      {
+       "id": "i.4",
+       "en": "we are playing",
+       "lv": "wij zijn (nu) aan het spelen"
+      },
+      {
+       "id": "i.5",
+       "en": "you are playing",
+       "lv": "jullie zijn (nu) aan het spelen"
+      },
+      {
+       "id": "i.6",
+       "en": "they are playing",
+       "lv": "zij zijn (nu) aan het spelen"
+      }
+     ]
+    },
+    {
+     "title": "Alle werkwoorden uit les 1 en 2 met -ing",
+     "items": [
+      {
+       "id": "i2.1",
+       "en": "coming, going, standing, singing",
+       "lv": "komen, gaan, staan, zingen"
+      },
+      {
+       "id": "i2.2",
+       "en": "playing, working, asking, answering",
+       "lv": "spelen, werken, vragen, antwoorden"
+      },
+      {
+       "id": "i2.3",
+       "en": "doing sums, drawing, doing",
+       "lv": "rekenen, tekenen, doen"
+      },
+      {
+       "id": "i2.4",
+       "lv": "De stomme e aan het eind van een woord valt weg voor -ing: *come* → *coming*. Maar: *be* → *being*, *see* → *seeing*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pagatne",
+   "title": "De vormen van de verleden tijd",
+   "groups": [
+    {
+     "title": "Onregelmatige werkwoorden",
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Bij een onregelmatig werkwoord staan in het woordenboek drie vormen: de basisvorm, de verleden tijd en het voltooid deelwoord. Die moet je samen leren, maar in de eerste lessen heb je ze nog niet nodig."
+      },
+      {
+       "id": "p.1",
+       "en": "come — came — come",
+       "lv": "komen"
+      },
+      {
+       "id": "p.2",
+       "en": "go — went — gone",
+       "lv": "gaan"
+      },
+      {
+       "id": "p.3",
+       "en": "stand — stood — stood",
+       "lv": "staan"
+      },
+      {
+       "id": "p.4",
+       "en": "sing — sang — sung",
+       "lv": "zingen"
+      },
+      {
+       "id": "p.5",
+       "en": "draw — drew — drawn",
+       "lv": "tekenen"
+      },
+      {
+       "id": "p.6",
+       "en": "do — did — done",
+       "lv": "doen"
+      },
+      {
+       "id": "p.7",
+       "en": "be — was / were — been",
+       "lv": "zijn"
+      }
+     ]
+    },
+    {
+     "title": "Regelmatige werkwoorden",
+     "items": [
+      {
+       "id": "p2.0",
+       "lv": "Een regelmatig werkwoord krijgt in de verleden tijd -ed, en de verleden tijd en het voltooid deelwoord zijn gelijk."
+      },
+      {
+       "id": "p2.1",
+       "en": "play — played — played",
+       "lv": "spelen"
+      },
+      {
+       "id": "p2.2",
+       "en": "work — worked — worked",
+       "lv": "werken"
+      },
+      {
+       "id": "p2.3",
+       "en": "ask — asked — asked",
+       "lv": "vragen"
+      },
+      {
+       "id": "p2.4",
+       "en": "answer — answered — answered",
+       "lv": "antwoorden"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

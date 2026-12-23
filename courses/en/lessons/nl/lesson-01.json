@@ -1,0 +1,567 @@
+{
+ "id": "lesson1",
+ "title": "Les 1",
+ "subtitle": "Werkwoorden in de tegenwoordige tijd, woordjes, grammatica en vertalen",
+ "intro": "Eerste les: werkwoorden in de tegenwoordige tijd, woordjes, uitspraak, grammatica en vertalen.",
+ "sections": [
+  {
+   "key": "verbi",
+   "title": "Werkwoorden in de tegenwoordige tijd",
+   "intro": "Werkwoorden en hun vormen in de tegenwoordige tijd.",
+   "groups": [
+    {
+     "title": "*come* — komen",
+     "items": [
+      {
+       "id": "k1.1",
+       "en": "I come",
+       "lv": "ik kom"
+      },
+      {
+       "id": "k1.2",
+       "en": "you come",
+       "lv": "jij komt"
+      },
+      {
+       "id": "k1.3",
+       "en": "he / she comes",
+       "lv": "hij / zij komt"
+      },
+      {
+       "id": "k1.4",
+       "en": "we come",
+       "lv": "wij komen"
+      },
+      {
+       "id": "k1.5",
+       "en": "you come",
+       "lv": "jullie komen"
+      },
+      {
+       "id": "k1.6",
+       "en": "they come",
+       "lv": "zij komen"
+      }
+     ]
+    },
+    {
+     "title": "*go* — gaan",
+     "items": [
+      {
+       "id": "k2.1",
+       "en": "I go",
+       "lv": "ik ga"
+      },
+      {
+       "id": "k2.2",
+       "en": "you go",
+       "lv": "jij gaat"
+      },
+      {
+       "id": "k2.3",
+       "en": "he / she goes",
+       "lv": "hij / zij gaat"
+      },
+      {
+       "id": "k2.4",
+       "en": "we go",
+       "lv": "wij gaan"
+      },
+      {
+       "id": "k2.5",
+       "en": "you go",
+       "lv": "jullie gaan"
+      },
+      {
+       "id": "k2.6",
+       "en": "they go",
+       "lv": "zij gaan"
+      }
+     ]
+    },
+    {
+     "title": "*stand* — staan",
+     "items": [
+      {
+       "id": "k3.1",
+       "en": "I stand",
+       "lv": "ik sta"
+      },
+      {
+       "id": "k3.2",
+       "en": "you stand",
+       "lv": "jij staat"
+      },
+      {
+       "id": "k3.3",
+       "en": "he / she stands",
+       "lv": "hij / zij staat"
+      },
+      {
+       "id": "k3.4",
+       "en": "we stand",
+       "lv": "wij staan"
+      },
+      {
+       "id": "k3.5",
+       "en": "you stand",
+       "lv": "jullie staan"
+      },
+      {
+       "id": "k3.6",
+       "en": "they stand",
+       "lv": "zij staan"
+      }
+     ]
+    },
+    {
+     "title": "*sing* — zingen",
+     "items": [
+      {
+       "id": "k4.1",
+       "en": "I sing",
+       "lv": "ik zing"
+      },
+      {
+       "id": "k4.2",
+       "en": "you sing",
+       "lv": "jij zingt"
+      },
+      {
+       "id": "k4.3",
+       "en": "he / she sings",
+       "lv": "hij / zij zingt"
+      },
+      {
+       "id": "k4.4",
+       "en": "we sing",
+       "lv": "wij zingen"
+      },
+      {
+       "id": "k4.5",
+       "en": "you sing",
+       "lv": "jullie zingen"
+      },
+      {
+       "id": "k4.6",
+       "en": "they sing",
+       "lv": "zij zingen"
+      }
+     ]
+    },
+    {
+     "title": "Voorbeelden",
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Over wat er nu, op dit moment, gebeurt, zeg je in het Engels *am*, *is* of *are* en het werkwoord met -ing. De uitleg staat in het onderdeel ‘Grammatica’."
+      },
+      {
+       "id": "p.1",
+       "en": "Are you standing? Yes, I am standing.",
+       "lv": "Sta jij? Ja, ik sta."
+      },
+      {
+       "id": "p.2",
+       "en": "Is Albert standing? Yes, he is standing.",
+       "lv": "Staat Albert? Ja, hij staat."
+      },
+      {
+       "id": "p.3",
+       "en": "Is Martha standing? Yes, she is standing.",
+       "lv": "Staat Martha? Ja, zij staat."
+      },
+      {
+       "id": "p.4",
+       "en": "Who is coming and singing? Albert and Martha are coming and singing.",
+       "lv": "Wie komt en zingt? Albert en Martha komen en zingen."
+      },
+      {
+       "id": "p.5",
+       "en": "Are you going? Yes, we are going.",
+       "lv": "Gaan jullie? Ja, wij gaan."
+      },
+      {
+       "id": "p.6",
+       "en": "Who is standing and singing? Albert and Martha are standing and singing.",
+       "lv": "Wie staat en zingt? Albert en Martha staan en zingen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Woordjes",
+   "intro": "De uitspraak van de woorden staat bij benadering tussen haakjes, met Nederlandse letters. Een dubbelepunt betekent dat de klank ervoor lang is: oe: is een lange oe, è: een lange è. Ook aa, ie, oo en eu zijn lang. De letters gh staan voor de zachte k-klank met stem, zoals de g in ‘goal’. De tekens th en dh zijn klanken die het Nederlands niet heeft; ze worden in de volgende lessen uitgelegd. Heeft een woord meer lettergrepen, dan staat de beklemtoonde lettergreep in hoofdletters. Dat geldt ook voor alle volgende lessen. Het teken oow is een oo die in een korte oe eindigt.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "we",
+       "lv": "wij",
+       "ipa": "wie"
+      },
+      {
+       "id": "v.2",
+       "lv": "De letter w spreek je uit als een heel korte oe met ronde lippen, niet als de Nederlandse w, waarbij je tanden je onderlip raken. Tussen haakjes schrijven we die klank als w."
+      },
+      {
+       "id": "v.3",
+       "en": "come",
+       "lv": "komen",
+       "ipa": "kam"
+      },
+      {
+       "id": "v.4",
+       "en": "go",
+       "lv": "gaan",
+       "ipa": "ghoow"
+      },
+      {
+       "id": "v.5",
+       "en": "stand",
+       "lv": "staan",
+       "ipa": "stènd"
+      },
+      {
+       "id": "v.6",
+       "en": "sing",
+       "lv": "zingen",
+       "ipa": "sing"
+      },
+      {
+       "id": "v.7",
+       "en": "you come",
+       "lv": "jij komt",
+       "ipa": "joe: kam"
+      },
+      {
+       "id": "v.8",
+       "en": "he comes",
+       "lv": "hij komt",
+       "ipa": "hie kamz"
+      },
+      {
+       "id": "v.9",
+       "en": "she comes",
+       "lv": "zij komt",
+       "ipa": "sjie kamz"
+      },
+      {
+       "id": "v.10",
+       "en": "who?",
+       "lv": "wie?",
+       "ipa": "hoe:"
+      },
+      {
+       "id": "v.11",
+       "en": "yes",
+       "lv": "ja",
+       "ipa": "jes"
+      },
+      {
+       "id": "v.12",
+       "en": "and",
+       "lv": "en",
+       "ipa": "ènd"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uitspraak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "De juiste uitspraak van de woorden, weergegeven met Nederlandse letters, staat in de lessen."
+      },
+      {
+       "id": "i.2",
+       "lv": "In het Engels schrijf je een woord vaak anders dan je het uitspreekt. Leer de uitspraak daarom samen met het woord: *come* (kam), *who* (hoe:)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Het teken è tussen haakjes is een open e, met de mond wijder open dan bij de e in ‘pet’: *stand* (stènd), *and* (ènd). Spreek de d aan het eind met stem uit, niet als t."
+      },
+      {
+       "id": "i.4",
+       "lv": "De letters ng aan het eind van een woord spreek je uit als één klank door de neus, zoals in ‘zing’; een aparte g hoor je niet: *sing* (sing), *singing* (SINGing)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatica",
+   "groups": [
+    {
+     "title": "De infinitief",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "De basisvorm van het werkwoord. In het Engels heeft die geen speciale uitgang. Na andere werkwoorden en in woordenlijsten staat er vaak *to* voor."
+      },
+      {
+       "id": "g1.2",
+       "en": "to come, to go, to stand, to sing",
+       "lv": "komen, gaan, staan, zingen"
+      }
+     ]
+    },
+    {
+     "title": "De uitgangen van de tegenwoordige tijd",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "In de gewone tegenwoordige tijd gebruik je bij bijna alle personen de basisvorm. De uitgang -s komt er alleen bij als het onderwerp *he*, *she*, *it* of één persoon of ding is: *he sings*, *Martha sings*."
+      },
+      {
+       "id": "g2.2",
+       "en": "sing",
+       "lv": "ik zing, jij zingt, wij zingen, jullie zingen, zij zingen"
+      },
+      {
+       "id": "g2.3",
+       "en": "sing + s = sings",
+       "lv": "hij / zij zingt"
+      },
+      {
+       "id": "g2.4",
+       "en": "go + es = goes",
+       "lv": "hij / zij gaat"
+      },
+      {
+       "id": "g2.5",
+       "lv": "Deze tegenwoordige tijd (*I sing*) gebruik je voor wat vaak, meestal of altijd gebeurt: *Martha sings.* — Martha zingt (dat doet zij regelmatig)."
+      }
+     ]
+    },
+    {
+     "title": "Wat gebeurt er nu, op dit moment?",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Over wat er op dit moment gebeurt, zeg je: *am*, *is* of *are* + het werkwoord met -ing. In het Nederlands kun je dan ‘ik ben aan het zingen’ zeggen, maar vaak zeg je gewoon ‘ik zing’. In het Engels moet je hier de vorm met -ing gebruiken."
+      },
+      {
+       "id": "g3.2",
+       "en": "I am singing",
+       "lv": "ik ben (nu) aan het zingen"
+      },
+      {
+       "id": "g3.3",
+       "en": "you are singing",
+       "lv": "jij bent (nu) aan het zingen"
+      },
+      {
+       "id": "g3.4",
+       "en": "he / she is singing",
+       "lv": "hij / zij is (nu) aan het zingen"
+      },
+      {
+       "id": "g3.5",
+       "en": "we are singing",
+       "lv": "wij zijn (nu) aan het zingen"
+      },
+      {
+       "id": "g3.6",
+       "en": "you are singing",
+       "lv": "jullie zijn (nu) aan het zingen"
+      },
+      {
+       "id": "g3.7",
+       "en": "they are singing",
+       "lv": "zij zijn (nu) aan het zingen"
+      },
+      {
+       "id": "g3.8",
+       "lv": "De e aan het eind van *come* valt weg voor -ing: *come* → *coming*."
+      },
+      {
+       "id": "g3.9",
+       "lv": "In een gesprek gebruik je de korte vormen: *I'm*, *you're*, *he's*, *she's*, *we're*, *they're*."
+      }
+     ]
+    },
+    {
+     "title": "Vraagzinnen",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Staat er *am*, *is* of *are* in de zin, dan zet je dat woord in een vraag voor de persoon."
+      },
+      {
+       "id": "g4.2",
+       "en": "You are coming. Are you coming?",
+       "lv": "Jij komt. Kom jij?"
+      },
+      {
+       "id": "g4.3",
+       "en": "He is singing. Is he singing?",
+       "lv": "Hij zingt. Zingt hij?"
+      },
+      {
+       "id": "g4.4",
+       "lv": "In de gewone tegenwoordige tijd begin je een vraag met *do*, maar bij *he* of *she* met *does*. Het werkwoord heeft dan geen -s."
+      },
+      {
+       "id": "g4.5",
+       "en": "You sing. Do you sing?",
+       "lv": "Jij zingt. Zing jij?"
+      },
+      {
+       "id": "g4.6",
+       "en": "He sings. Does he sing?",
+       "lv": "Hij zingt. Zingt hij?"
+      },
+      {
+       "id": "g4.7",
+       "lv": "Als je vraagt met *who* — wie?, verandert de woordvolgorde niet: *Who is singing?* — Wie zingt er?"
+      }
+     ]
+    },
+    {
+     "title": "De persoon mag je niet weglaten",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Net als in het Nederlands moet je in het Engels altijd zeggen wie iets doet: *I am coming.* — Ik kom."
+      },
+      {
+       "id": "g5.2",
+       "en": "Are you coming? Yes, I am coming.",
+       "lv": "Kom jij? Ja, ik kom."
+      }
+     ]
+    },
+    {
+     "title": "Het verschil tussen de personen",
+     "items": [
+      {
+       "id": "g6.1",
+       "en": "he comes",
+       "lv": "hij komt"
+      },
+      {
+       "id": "g6.2",
+       "en": "she comes",
+       "lv": "zij komt"
+      },
+      {
+       "id": "g6.3",
+       "en": "they come",
+       "lv": "zij komen"
+      },
+      {
+       "id": "g6.4",
+       "lv": "*you* betekent ‘jij’, ‘jullie’ en ook het beleefde ‘u’. Wat er bedoeld wordt, begrijp je uit de situatie."
+      },
+      {
+       "id": "g6.5",
+       "lv": "*I* — ik — schrijf je altijd met een hoofdletter, ook midden in een zin."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Vertaal",
+   "intro": "Zeg in het Engels wat er nu, op dit moment, gebeurt. Daarna zie je op het kaartje het antwoord.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kom jij?",
+       "en": "Are you coming?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ja, ik kom.",
+       "en": "Yes, I am coming.",
+       "also": [
+        "Yes, I'm coming."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Wie zingt?",
+       "en": "Who is singing?",
+       "also": [
+        "Who's singing?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Martha zingt.",
+       "en": "Martha is singing."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Gaan zij?",
+       "en": "Are they going?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Ja, zij gaan.",
+       "en": "Yes, they are going.",
+       "also": [
+        "Yes, they're going."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Staat hij?",
+       "en": "Is he standing?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Ja, hij staat.",
+       "en": "Yes, he is standing.",
+       "also": [
+        "Yes, he's standing."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Wij gaan.",
+       "en": "We are going.",
+       "also": [
+        "We're going."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Gaan jullie?",
+       "en": "Are you going?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Albert en Martha komen en gaan.",
+       "en": "Albert and Martha are coming and going."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

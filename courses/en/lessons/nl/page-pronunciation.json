@@ -1,0 +1,663 @@
+{
+ "id": "pagePronunciation",
+ "title": "Uitspraak: klinkers en klemtoon",
+ "subtitle": "Korte en lange klinkers; tweeklanken; de onbeklemtoonde klinker; de klemtoon",
+ "intro": "In het Engels kun je dezelfde letter op verschillende manieren uitspreken. Leer daarom elk woord samen met de uitspraak en de beklemtoonde lettergreep.",
+ "sections": [
+  {
+   "key": "isie",
+   "title": "De korte klinkers",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.0",
+       "lv": "De uitspraak tussen haakjes is een benadering met Nederlandse letters. De beklemtoonde lettergreep staat in hoofdletters. Het teken è is een open e, met de mond wijder open dan bij de e in ‘pet’. Verder staan gh voor de g in ‘goal’, th en dh voor de Engelse th zonder en met stem, en w voor een heel korte oe. Lees h, z en v zoals in het Nederlands, maar z en v altijd duidelijk met stem."
+      },
+      {
+       "id": "v.1",
+       "en": "man",
+       "lv": "de man",
+       "ipa": "mèn"
+      },
+      {
+       "id": "v.2",
+       "en": "bed",
+       "lv": "het bed",
+       "ipa": "bed"
+      },
+      {
+       "id": "v.3",
+       "en": "sit",
+       "lv": "zitten",
+       "ipa": "sit"
+      },
+      {
+       "id": "v.4",
+       "en": "not",
+       "lv": "niet",
+       "ipa": "not"
+      },
+      {
+       "id": "v.5",
+       "en": "clock",
+       "lv": "de klok",
+       "ipa": "klok"
+      },
+      {
+       "id": "v.6",
+       "en": "but",
+       "lv": "maar",
+       "ipa": "bat"
+      },
+      {
+       "id": "v.7",
+       "en": "book",
+       "lv": "het boek",
+       "ipa": "boek"
+      },
+      {
+       "id": "v.8",
+       "lv": "In Groot-Brittannië hebben de woorden *not* en *clock* een korte, open o."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "garie",
+   "title": "De lange klinkers",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "g.0",
+       "lv": "Lange klinkers schrijven we als aa, eu, ie, oo en oe:. De dubbelepunt betekent dat de klank ervoor lang is: oe: is een lange oe en è: een lange è."
+      },
+      {
+       "id": "g.1",
+       "en": "see",
+       "lv": "zien",
+       "ipa": "sie"
+      },
+      {
+       "id": "g.2",
+       "en": "blue",
+       "lv": "blauw",
+       "ipa": "bloe:"
+      },
+      {
+       "id": "g.3",
+       "en": "car",
+       "lv": "de auto",
+       "ipa": "kaa"
+      },
+      {
+       "id": "g.4",
+       "en": "door",
+       "lv": "de deur",
+       "ipa": "doo"
+      },
+      {
+       "id": "g.5",
+       "en": "girl",
+       "lv": "het meisje",
+       "ipa": "gheul"
+      },
+      {
+       "id": "g.6",
+       "en": "word",
+       "lv": "het woord",
+       "ipa": "weud"
+      },
+      {
+       "id": "g.7",
+       "lv": "In Groot-Brittannië spreek je de r in deze woorden niet uit; hij maakt alleen de klinker langer. De klank eu in de woorden *girl* en *word* is niet precies de Nederlandse eu: de tong ligt midden in de mond en de lippen zijn niet rond."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pari",
+   "title": "De klank verandert de betekenis",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Deze woorden verschillen alleen in de klinker. Spreek ze daarom zorgvuldig uit."
+      },
+      {
+       "id": "p.1",
+       "en": "ship — sheep",
+       "lv": "schip — schaap",
+       "ipa": "sjip — sjiep"
+      },
+      {
+       "id": "p.2",
+       "en": "live — leave",
+       "lv": "wonen, leven — vertrekken",
+       "ipa": "liv — liev"
+      },
+      {
+       "id": "p.3",
+       "en": "full — fool",
+       "lv": "vol — dwaas",
+       "ipa": "foel — foe:l"
+      },
+      {
+       "id": "p.4",
+       "en": "man — men",
+       "lv": "man — mannen",
+       "ipa": "mèn — men"
+      },
+      {
+       "id": "p.5",
+       "en": "cat — cut",
+       "lv": "kat — snijden",
+       "ipa": "kèt — kat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "divskani",
+   "title": "Tweeklanken",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "w.1",
+       "en": "say",
+       "lv": "zeggen",
+       "ipa": "seej"
+      },
+      {
+       "id": "w.2",
+       "en": "name",
+       "lv": "het woord",
+       "ipa": "neejm"
+      },
+      {
+       "id": "w.3",
+       "en": "my",
+       "lv": "mijn",
+       "ipa": "maj"
+      },
+      {
+       "id": "w.4",
+       "en": "go",
+       "lv": "gaan",
+       "ipa": "ghoow"
+      },
+      {
+       "id": "w.5",
+       "en": "now",
+       "lv": "nu",
+       "ipa": "nau"
+      },
+      {
+       "id": "w.6",
+       "en": "boy",
+       "lv": "de jongen",
+       "ipa": "boj"
+      },
+      {
+       "id": "w.7",
+       "en": "here",
+       "lv": "hier",
+       "ipa": "hiea"
+      },
+      {
+       "id": "w.8",
+       "en": "chair",
+       "lv": "de stoel",
+       "ipa": "tsjè:"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "neuzsverts",
+   "title": "De onbeklemtoonde klinker",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "x.0",
+       "lv": "In een onbeklemtoonde lettergreep is de klinker vaak heel kort en onduidelijk, welke letter er ook staat, zoals de e in ‘de’. Tussen haakjes schrijven we hem als e of a."
+      },
+      {
+       "id": "x.1",
+       "en": "about",
+       "lv": "over; ongeveer",
+       "ipa": "eBAUT"
+      },
+      {
+       "id": "x.2",
+       "en": "teacher",
+       "lv": "de leraar, de lerares",
+       "ipa": "TIEtsja"
+      },
+      {
+       "id": "x.3",
+       "en": "banana",
+       "lv": "de banaan",
+       "ipa": "beNAAna"
+      },
+      {
+       "id": "x.4",
+       "en": "lemon",
+       "lv": "de citroen",
+       "ipa": "LEmen"
+      },
+      {
+       "id": "x.5",
+       "en": "a cup of tea",
+       "lv": "een kop thee",
+       "ipa": "e kap ev tie"
+      },
+      {
+       "id": "x.6",
+       "lv": "Ook de kleine woorden *a*, *the*, *of*, *to*, *and* spreek je in een zin meestal kort en zwak uit."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "e",
+   "title": "De stomme e aan het eind van een woord",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e.0",
+       "lv": "De letter e aan het eind van een woord spreek je meestal niet uit. De klinker ervoor klinkt vaak als de naam van die letter in het Engelse alfabet."
+      },
+      {
+       "id": "e.1",
+       "en": "hat — hate",
+       "lv": "hoed, muts — haten",
+       "ipa": "hèt — heejt"
+      },
+      {
+       "id": "e.2",
+       "en": "win — wine",
+       "lv": "winnen — wijn",
+       "ipa": "win — wajn"
+      },
+      {
+       "id": "e.3",
+       "en": "not — note",
+       "lv": "niet — notitie",
+       "ipa": "not — noowt"
+      },
+      {
+       "id": "e.4",
+       "en": "cut — cute",
+       "lv": "snijden — schattig, lief",
+       "ipa": "kat — kjoe:t"
+      },
+      {
+       "id": "e.5",
+       "lv": "Er zijn uitzonderingen: *come* (kam), *have* (hèv), *give* (ghiv), *love* (lav)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "burti",
+   "title": "De meest voorkomende lettercombinaties",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "b.1",
+       "en": "tree, read",
+       "lv": "boom, lezen — ee, ea",
+       "ipa": "trie, ried"
+      },
+      {
+       "id": "b.2",
+       "en": "school, book",
+       "lv": "school, boek — oo is lang of kort",
+       "ipa": "skoe:l, boek"
+      },
+      {
+       "id": "b.3",
+       "en": "rain, day",
+       "lv": "regen, dag — ai, ay",
+       "ipa": "reejn, deej"
+      },
+      {
+       "id": "b.4",
+       "en": "night, light",
+       "lv": "nacht, licht — igh",
+       "ipa": "najt, lajt"
+      },
+      {
+       "id": "b.5",
+       "en": "house, brown",
+       "lv": "huis, bruin — ou, ow",
+       "ipa": "haus, braun"
+      },
+      {
+       "id": "b.6",
+       "en": "snow, boat",
+       "lv": "sneeuw, boot — ow, oa",
+       "ipa": "snoow, boowt"
+      },
+      {
+       "id": "b.7",
+       "en": "draw, autumn",
+       "lv": "tekenen, herfst — aw, au",
+       "ipa": "droo, OOtem"
+      },
+      {
+       "id": "b.8",
+       "en": "bird, nurse",
+       "lv": "vogel, verpleegster — ir, ur",
+       "ipa": "beud, neus"
+      },
+      {
+       "id": "b.9",
+       "lv": "Ook hier zijn er uitzonderingen: *bread* (bred) — brood, *friend* (frend) — vriend."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "a",
+   "title": "De letter a in de woorden *ask*, *bath*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.0",
+       "lv": "In een aantal veelgebruikte woorden zeg je in Groot-Brittannië een lange aa, maar in de VS een open e (è)."
+      },
+      {
+       "id": "a.1",
+       "en": "ask",
+       "lv": "vragen",
+       "ipa": "aask"
+      },
+      {
+       "id": "a.2",
+       "en": "bath",
+       "lv": "het bad",
+       "ipa": "baath"
+      },
+      {
+       "id": "a.3",
+       "en": "class",
+       "lv": "de klas",
+       "ipa": "klaas"
+      },
+      {
+       "id": "a.4",
+       "en": "dance",
+       "lv": "dansen",
+       "ipa": "daans"
+      },
+      {
+       "id": "a.5",
+       "en": "half",
+       "lv": "de helft, half",
+       "ipa": "haaf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "uzsvars",
+   "title": "Waar ligt de klemtoon?",
+   "groups": [
+    {
+     "title": "1. Zelfstandige en bijvoeglijke naamwoorden met twee lettergrepen",
+     "items": [
+      {
+       "id": "u1.0",
+       "lv": "De klemtoon ligt meestal op de eerste lettergreep, net als in veel Nederlandse woorden."
+      },
+      {
+       "id": "u1.1",
+       "en": "table",
+       "lv": "de tafel",
+       "ipa": "TEEJbl"
+      },
+      {
+       "id": "u1.2",
+       "en": "garden",
+       "lv": "de tuin",
+       "ipa": "GHAAden"
+      },
+      {
+       "id": "u1.3",
+       "en": "happy",
+       "lv": "gelukkig",
+       "ipa": "HÈpi"
+      }
+     ]
+    },
+    {
+     "title": "2. Werkwoorden met twee lettergrepen",
+     "items": [
+      {
+       "id": "u2.0",
+       "lv": "De klemtoon ligt vaak op de tweede lettergreep, maar niet altijd: bij *answer* en *listen* ligt hij op de eerste."
+      },
+      {
+       "id": "u2.1",
+       "en": "begin",
+       "lv": "beginnen",
+       "ipa": "biGHIN"
+      },
+      {
+       "id": "u2.2",
+       "en": "forget",
+       "lv": "vergeten",
+       "ipa": "feGHET"
+      },
+      {
+       "id": "u2.3",
+       "en": "repeat",
+       "lv": "herhalen",
+       "ipa": "riPIET"
+      }
+     ]
+    },
+    {
+     "title": "3. Woorden met -tion en -ic",
+     "items": [
+      {
+       "id": "u3.0",
+       "lv": "De klemtoon ligt bijna altijd direct voor deze uitgang."
+      },
+      {
+       "id": "u3.1",
+       "en": "station",
+       "lv": "het station",
+       "ipa": "STEEJsjn"
+      },
+      {
+       "id": "u3.2",
+       "en": "information",
+       "lv": "de informatie",
+       "ipa": "infeMEEJsjn"
+      },
+      {
+       "id": "u3.3",
+       "en": "music",
+       "lv": "de muziek",
+       "ipa": "MJOE:zik"
+      }
+     ]
+    },
+    {
+     "title": "4. Samenstellingen",
+     "items": [
+      {
+       "id": "u4.0",
+       "lv": "Bij zelfstandige naamwoorden die uit twee woorden bestaan, ligt de klemtoon meestal op het eerste deel."
+      },
+      {
+       "id": "u4.1",
+       "en": "bedroom",
+       "lv": "de slaapkamer",
+       "ipa": "BEDroe:m"
+      },
+      {
+       "id": "u4.2",
+       "en": "homework",
+       "lv": "het huiswerk",
+       "ipa": "HOOWMweuk"
+      }
+     ]
+    },
+    {
+     "title": "5. De klemtoon verandert de betekenis",
+     "items": [
+      {
+       "id": "u5.1",
+       "en": "a present — to present",
+       "lv": "cadeau — voorstellen, presenteren",
+       "ipa": "e PREznt — toe priZENT"
+      },
+      {
+       "id": "u5.2",
+       "en": "a record — to record",
+       "lv": "record; opname — opnemen",
+       "ipa": "e REkood — toe riKOOD"
+      },
+      {
+       "id": "u5.3",
+       "en": "thirteen — thirty",
+       "lv": "dertien — dertig",
+       "ipa": "theuTIEN — THEUti"
+      },
+      {
+       "id": "u5.4",
+       "lv": "In het Engels schrijf je geen klemtoontekens, en er zijn uitzonderingen op de regels. Leer de klemtoon samen met het woord."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gbusa",
+   "title": "In Groot-Brittannië en in de VS",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "z.0",
+       "lv": "De belangrijkste verschillen tussen de Britse en de Amerikaanse uitspraak. Allebei zijn ze goed, maar kies er één."
+      },
+      {
+       "id": "z.1",
+       "en": "door",
+       "lv": "de deur: in Groot-Brittannië (doo), in de VS (door)"
+      },
+      {
+       "id": "z.2",
+       "en": "not",
+       "lv": "niet: in Groot-Brittannië (not), in de VS (naat)"
+      },
+      {
+       "id": "z.3",
+       "en": "ask",
+       "lv": "vragen: in Groot-Brittannië (aask), in de VS (èsk)"
+      },
+      {
+       "id": "z.4",
+       "en": "new",
+       "lv": "nieuw: in Groot-Brittannië (njoe:), in de VS (noe:)"
+      },
+      {
+       "id": "z.5",
+       "en": "water",
+       "lv": "het water: in Groot-Brittannië (WOOta), in de VS (WOOder)"
+      },
+      {
+       "id": "z.6",
+       "en": "tomato",
+       "lv": "de tomaat: in Groot-Brittannië (teMAAtoow), in de VS (teMEEJdoow)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "lekcijas",
+   "title": "Uitspraaktips bij les 1 en 2",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "l.1",
+       "lv": "*come* (kam): de letter o klinkt hier als een korte a, de e aan het eind spreek je niet uit."
+      },
+      {
+       "id": "l.2",
+       "lv": "*go* (ghoow), maar *do* (doe:): één letter, twee klanken."
+      },
+      {
+       "id": "l.3",
+       "lv": "*goes* (ghoowz), maar *does* (daz)."
+      },
+      {
+       "id": "l.4",
+       "lv": "*work* (weuk): or na w klinkt vaak als een lange eu."
+      },
+      {
+       "id": "l.5",
+       "lv": "*ask* (aask) en *answer* (AANsa): een lange aa. De letter w in het woord *answer* spreek je niet uit."
+      },
+      {
+       "id": "l.6",
+       "lv": "*draw* (droo): aw klinkt als een lange oo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kopsavilkums",
+   "title": "Samenvatting",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s.1",
+       "lv": "De lengte en de klank van de klinker veranderen de betekenis: *ship* — *sheep*, *man* — *men*."
+      },
+      {
+       "id": "s.2",
+       "lv": "Een onbeklemtoonde klinker spreek je kort en onduidelijk uit: *about*, *teacher*."
+      },
+      {
+       "id": "s.3",
+       "lv": "De stomme e aan het eind verandert de klinker ervoor: *hat* — *hate*."
+      },
+      {
+       "id": "s.4",
+       "lv": "Bij zelfstandige naamwoorden ligt de klemtoon meestal vooraan, bij werkwoorden vaak op de tweede lettergreep."
+      },
+      {
+       "id": "s.5",
+       "lv": "In Groot-Brittannië spreek je de r na een klinker niet uit, als er geen andere klinker volgt: *car* (kaa), *door* (doo)."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

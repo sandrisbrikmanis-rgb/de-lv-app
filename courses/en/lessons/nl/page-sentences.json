@@ -1,0 +1,352 @@
+{
+ "id": "pageSentences",
+ "title": "De zinsbouw",
+ "subtitle": "Woordvolgorde, vraag, not",
+ "intro": "In een Engelse zin ligt de woordvolgorde vast: eerst degene die iets doet, dan het werkwoord, dan de rest. Voor een vraag en een ontkenning heb je een hulpwerkwoord nodig: *am*, *is*, *are* of *do*, *does*.",
+ "sections": [
+  {
+   "key": "kartiba",
+   "title": "Woordvolgorde",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.0",
+       "lv": "Wie doet het? + werkwoord + wie of wat? + waar of wanneer? Aan de vorm van een zelfstandig naamwoord zie je niet wie wat doet. Daarom mag je de woorden niet zomaar van plaats verwisselen. Ook als de zin met een ander woord begint, blijft het onderwerp in het Engels voor het werkwoord staan."
+      },
+      {
+       "id": "k.1",
+       "en": "Mary is singing.",
+       "lv": "Mary zingt."
+      },
+      {
+       "id": "k.2",
+       "en": "Paul is drawing a house.",
+       "lv": "Paul tekent een huis."
+      },
+      {
+       "id": "k.3",
+       "en": "Paul sees Mary.",
+       "lv": "Paul ziet Mary."
+      },
+      {
+       "id": "k.4",
+       "en": "Mary sees Paul.",
+       "lv": "Mary ziet Paul."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautajums",
+   "title": "Een vraag met *am*, *is*, *are*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "j.0",
+       "lv": "*am*, *is* of *are* komt voor degene die iets doet. Een apart woordje om de vraag te beginnen is er niet."
+      },
+      {
+       "id": "j.1",
+       "en": "You are coming.",
+       "lv": "Jij komt."
+      },
+      {
+       "id": "j.2",
+       "en": "Are you coming?",
+       "lv": "Kom jij?"
+      },
+      {
+       "id": "j.3",
+       "en": "He is singing.",
+       "lv": "Hij zingt."
+      },
+      {
+       "id": "j.4",
+       "en": "Is he singing?",
+       "lv": "Zingt hij?"
+      },
+      {
+       "id": "j.5",
+       "en": "Are you standing? Yes, I am standing.",
+       "lv": "Sta jij? Ja, ik sta."
+      },
+      {
+       "id": "j.6",
+       "en": "Are you going? Yes, we are going.",
+       "lv": "Gaan jullie? Ja, wij gaan."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "do",
+   "title": "Een vraag met *do*, *does*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.0",
+       "lv": "In de gewone tegenwoordige tijd (vaak, altijd, in het algemeen) begin je een vraag met *do*, maar bij *he*, *she* of *it* met *does*. Het werkwoord heeft dan geen -s."
+      },
+      {
+       "id": "d.1",
+       "en": "You sing.",
+       "lv": "Jij zingt."
+      },
+      {
+       "id": "d.2",
+       "en": "Do you sing?",
+       "lv": "Zing jij?"
+      },
+      {
+       "id": "d.3",
+       "en": "He works.",
+       "lv": "Hij werkt."
+      },
+      {
+       "id": "d.4",
+       "en": "Does he work?",
+       "lv": "Werkt hij?"
+      },
+      {
+       "id": "d.5",
+       "lv": "*am*, *is*, *are* en *do*, *does* gebruik je niet samen in één vraag: *Are you singing?* of *Do you sing?*"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "persona",
+   "title": "De persoon mag je niet weglaten",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.0",
+       "lv": "Net als in het Nederlands moet je *I*, *you*, *he* … altijd zeggen (behalve in de gebiedende wijs), want de vorm van het werkwoord laat de persoon meestal niet zien."
+      },
+      {
+       "id": "i.1",
+       "en": "I am singing.",
+       "lv": "Ik zing."
+      },
+      {
+       "id": "i.2",
+       "en": "Are you coming?",
+       "lv": "Kom jij?"
+      },
+      {
+       "id": "i.3",
+       "en": "He is singing, but she is working.",
+       "lv": "Hij zingt, maar zij werkt."
+      },
+      {
+       "id": "i.4",
+       "en": "It is raining.",
+       "lv": "Het regent. Ook hier heb je *it* nodig."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautvardi",
+   "title": "Vragen met een vraagwoord",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "q.0",
+       "lv": "Het vraagwoord (*what*, *who*, *where* …) staat helemaal vooraan. Daarna is de volgorde dezelfde als in andere vragen."
+      },
+      {
+       "id": "q.1",
+       "en": "What are you doing?",
+       "lv": "Wat doe jij?"
+      },
+      {
+       "id": "q.2",
+       "en": "What is he doing?",
+       "lv": "Wat doet hij?"
+      },
+      {
+       "id": "q.3",
+       "en": "What is she doing?",
+       "lv": "Wat doet zij?"
+      },
+      {
+       "id": "q.4",
+       "en": "What are they doing?",
+       "lv": "Wat doen zij?"
+      },
+      {
+       "id": "q.5",
+       "en": "Where do you work?",
+       "lv": "Waar werk jij?"
+      },
+      {
+       "id": "q.6",
+       "en": "Who is singing?",
+       "lv": "Wie zingt?"
+      },
+      {
+       "id": "q.7",
+       "lv": "Vraagt *who* naar het onderwerp, dan heb je *do* en *does* niet nodig: *Who works here?* — Wie werkt hier?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "noliegums",
+   "title": "De ontkenning met *not*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.0",
+       "lv": "*not* staat achter *am*, *is*, *are*. In de gewone tegenwoordige tijd zeg je *do not* of *does not* voor het werkwoord."
+      },
+      {
+       "id": "n.1",
+       "en": "I am not playing.",
+       "lv": "Ik speel (nu) niet."
+      },
+      {
+       "id": "n.2",
+       "en": "Paul is not asking.",
+       "lv": "Paul vraagt niet."
+      },
+      {
+       "id": "n.3",
+       "en": "He is not coming.",
+       "lv": "Hij komt niet."
+      },
+      {
+       "id": "n.4",
+       "en": "They are not singing.",
+       "lv": "Zij zingen niet."
+      },
+      {
+       "id": "n.5",
+       "en": "I do not play.",
+       "lv": "Ik speel (in het algemeen) niet."
+      },
+      {
+       "id": "n.6",
+       "en": "He does not work here.",
+       "lv": "Hij werkt hier niet."
+      },
+      {
+       "id": "n.7",
+       "lv": "In een gesprek gebruik je de korte vormen: *isn't*, *aren't*, *don't*, *doesn't*. *I am not* kort je anders af: *I'm not*."
+      },
+      {
+       "id": "n.8",
+       "lv": "‘Nee’ is *no*, maar ‘niet’ is *not*: *Are you playing? No, I am not playing.* — Speel jij? Nee, ik speel niet."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "isi",
+   "title": "Korte antwoorden",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.0",
+       "lv": "In het Engels antwoord je vaak kort, maar niet alleen met *yes* of *no*. Je herhaalt de persoon en het hulpwerkwoord."
+      },
+      {
+       "id": "a.1",
+       "en": "Are you coming? Yes, I am.",
+       "lv": "Kom jij? Ja."
+      },
+      {
+       "id": "a.2",
+       "en": "Is he working? No, he is not.",
+       "lv": "Werkt hij? Nee."
+      },
+      {
+       "id": "a.3",
+       "en": "Do you sing? Yes, I do.",
+       "lv": "Zing jij? Ja."
+      },
+      {
+       "id": "a.4",
+       "en": "Does she draw? No, she does not.",
+       "lv": "Tekent zij? Nee."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Zinnen uit les 2",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "en": "Are you playing? No, I am not playing; I am working.",
+       "lv": "Speel jij? Nee, ik speel niet, ik werk."
+      },
+      {
+       "id": "t.2",
+       "en": "Paul is not asking; he is working.",
+       "lv": "Paul vraagt niet, hij werkt."
+      },
+      {
+       "id": "t.3",
+       "en": "Are you working? No, I am not working; I am singing.",
+       "lv": "Werk jij? Nee, ik werk niet, ik zing."
+      },
+      {
+       "id": "t.4",
+       "en": "What is Paul doing? He is playing.",
+       "lv": "Wat doet Paul? Hij speelt."
+      },
+      {
+       "id": "t.5",
+       "en": "What is Mary doing? She is singing.",
+       "lv": "Wat doet Mary? Zij zingt."
+      },
+      {
+       "id": "t.6",
+       "en": "Paul is playing, but Mary is singing.",
+       "lv": "Paul speelt, maar Mary zingt."
+      },
+      {
+       "id": "t.7",
+       "en": "Are you singing? No, we are not singing; we are working.",
+       "lv": "Zingen jullie? Nee, wij zingen niet, wij werken."
+      },
+      {
+       "id": "t.8",
+       "en": "What are Paul and Mary doing? They are asking. They are not answering.",
+       "lv": "Wat doen Paul en Mary? Zij vragen. Zij antwoorden niet."
+      },
+      {
+       "id": "t.9",
+       "en": "Who is working? We are working. We are doing sums and drawing.",
+       "lv": "Wie werkt? Wij werken. Wij rekenen en tekenen."
+      },
+      {
+       "id": "t.10",
+       "en": "They are coming, asking, answering, working, playing, singing and going.",
+       "lv": "Zij komen, vragen, antwoorden, werken, spelen, zingen en gaan."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
