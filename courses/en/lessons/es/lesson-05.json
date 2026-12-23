@@ -1,0 +1,573 @@
+{
+ "id": "lesson5",
+ "title": "Lección 5",
+ "subtitle": "Who?, him y her, sit y una sola palabra para los dos géneros",
+ "intro": "Quinta lección: la pregunta who?, las palabras him y her, estar sentado y una sola palabra para «profesor» y «profesora».",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Diálogos / oraciones",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Who is sitting and asking? The teacher is sitting and asking.",
+       "lv": "¿Quién está sentado y preguntando? El profesor está sentado y preguntando."
+      },
+      {
+       "id": "d.2",
+       "en": "Who is standing and answering? The pupil is standing and answering.",
+       "lv": "¿Quién está de pie y contestando? El alumno está de pie y contestando."
+      },
+      {
+       "id": "d.3",
+       "en": "How is the pupil answering? The pupil is answering well.",
+       "lv": "¿Cómo contesta el alumno? El alumno contesta bien."
+      },
+      {
+       "id": "d.4",
+       "en": "Who is the teacher praising? The teacher is praising the pupil.",
+       "lv": "¿A quién está elogiando el profesor? El profesor está elogiando al alumno."
+      },
+      {
+       "id": "d.5",
+       "en": "What is the pupil like? The pupil is small.",
+       "lv": "¿Cómo es el alumno? El alumno es pequeño."
+      },
+      {
+       "id": "d.6",
+       "en": "Is the pupil small or big? He is small.",
+       "lv": "¿El alumno es pequeño o grande? Es pequeño."
+      },
+      {
+       "id": "d.7",
+       "en": "Who is the teacher asking? She is asking the pupil.",
+       "lv": "¿A quién está preguntando la profesora? Está preguntando a la alumna."
+      },
+      {
+       "id": "d.8",
+       "en": "How is the pupil answering? She is answering badly.",
+       "lv": "¿Cómo contesta la alumna? Contesta mal."
+      },
+      {
+       "id": "d.9",
+       "en": "What is the teacher doing? She is scolding the pupil.",
+       "lv": "¿Qué está haciendo la profesora? Está regañando a la alumna."
+      },
+      {
+       "id": "d.10",
+       "en": "The pupil is not small; she is big.",
+       "lv": "La alumna no es pequeña, es grande."
+      },
+      {
+       "id": "d.11",
+       "en": "A child is playing. The child is good.",
+       "lv": "Un niño está jugando. El niño es bueno."
+      },
+      {
+       "id": "d.12",
+       "en": "The mother loves the child. The father praises the child.",
+       "lv": "La madre quiere al niño. El padre elogia al niño."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Palabras",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "sit",
+       "lv": "estar sentado",
+       "ipa": "sit"
+      },
+      {
+       "id": "v.2",
+       "en": "ask",
+       "lv": "preguntar",
+       "ipa": "a:sk"
+      },
+      {
+       "id": "v.3",
+       "en": "the teacher",
+       "lv": "el profesor, la profesora",
+       "ipa": "dhe TI:cha"
+      },
+      {
+       "id": "v.4",
+       "en": "well",
+       "lv": "bien",
+       "ipa": "uel"
+      },
+      {
+       "id": "v.5",
+       "en": "who?",
+       "lv": "¿quién?, ¿a quién? (para personas)",
+       "ipa": "ju:"
+      },
+      {
+       "id": "v.6",
+       "en": "praise",
+       "lv": "elogiar, alabar",
+       "ipa": "preiz"
+      },
+      {
+       "id": "v.7",
+       "en": "the pupil",
+       "lv": "el alumno, la alumna",
+       "ipa": "dhe PYU:pl"
+      },
+      {
+       "id": "v.8",
+       "en": "small",
+       "lv": "pequeño",
+       "ipa": "smo:l"
+      },
+      {
+       "id": "v.9",
+       "en": "big",
+       "lv": "grande",
+       "ipa": "big"
+      },
+      {
+       "id": "v.10",
+       "en": "him",
+       "lv": "lo, le (a un hombre o a un niño)",
+       "ipa": "jim"
+      },
+      {
+       "id": "v.11",
+       "en": "her",
+       "lv": "la, le (a una mujer o a una niña)",
+       "ipa": "je:"
+      },
+      {
+       "id": "v.12",
+       "en": "badly",
+       "lv": "mal",
+       "ipa": "BÄDli"
+      },
+      {
+       "id": "v.13",
+       "en": "scold",
+       "lv": "regañar",
+       "ipa": "skould"
+      },
+      {
+       "id": "v.14",
+       "en": "or",
+       "lv": "o",
+       "ipa": "o:"
+      },
+      {
+       "id": "v.15",
+       "en": "the child",
+       "lv": "el niño, la niña",
+       "ipa": "dhe chaild"
+      },
+      {
+       "id": "v.16",
+       "en": "good",
+       "lv": "bueno; que se porta bien",
+       "ipa": "gud"
+      },
+      {
+       "id": "v.17",
+       "en": "the mother",
+       "lv": "la madre",
+       "ipa": "dhe MAdha"
+      },
+      {
+       "id": "v.18",
+       "en": "love",
+       "lv": "querer, amar",
+       "ipa": "lav"
+      },
+      {
+       "id": "v.19",
+       "en": "the father",
+       "lv": "el padre",
+       "ipa": "dhe FA:dha"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronunciación",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "En los sustantivos de dos sílabas suele acentuarse la primera: *teacher* (TI:cha), *pupil* (PYU:pl), *mother* (MAdha)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Las letras ch se pronuncian normalmente como la ch española: *teacher* (TI:cha), *child* (chaild)."
+      },
+      {
+       "id": "i.3",
+       "lv": "En *mother* y *father* las letras th se pronuncian con voz: (MAdha), (FA:dha). En la pronunciación británica, el final -er es una vocal breve y átona, sin r."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramática",
+   "groups": [
+    {
+     "title": "1. ¿Quién? ¿A quién?",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "En español el sujeto responde a la pregunta «¿quién?», y el complemento de persona, a la pregunta «¿a quién?»."
+      },
+      {
+       "id": "g1.2",
+       "lv": "En inglés, para las personas se pregunta en todos estos casos con *who?*, y para las cosas, con *what?* En la lengua escrita formal, en lugar de «¿a quién?» puede aparecer también *whom?*"
+      },
+      {
+       "id": "g1.3",
+       "en": "Who is asking? — The teacher.",
+       "lv": "¿Quién está preguntando? — El profesor."
+      },
+      {
+       "id": "g1.4",
+       "en": "Who is the teacher praising? — The pupil.",
+       "lv": "¿A quién está elogiando el profesor? — Al alumno."
+      },
+      {
+       "id": "g1.5",
+       "en": "What is the teacher taking? — A book.",
+       "lv": "¿Qué está cogiendo el profesor? — Un libro."
+      },
+      {
+       "id": "g1.6",
+       "lv": "La diferencia la marca el orden de las palabras. Si *who* significa «¿quién?», el verbo va justo detrás. Si *who* significa «¿a quién?», hace falta *is*, *are*, *do* o *does* y después la persona."
+      },
+      {
+       "id": "g1.7",
+       "en": "Who loves the child? — The mother.",
+       "lv": "¿Quién quiere al niño? — La madre."
+      },
+      {
+       "id": "g1.8",
+       "en": "Who does the mother love? — The child.",
+       "lv": "¿A quién quiere la madre? — Al niño."
+      }
+     ]
+    },
+    {
+     "title": "2. *him*, *her*, *it*",
+     "id": "g-him",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "El sustantivo no cambia detrás del verbo, pero las palabras *he* y *she* sí: *he* → *him*, *she* → *her*. Para una cosa, también aquí se dice *it*."
+      },
+      {
+       "id": "g2.2",
+       "en": "The father praises him.",
+       "lv": "El padre lo elogia. (al niño)"
+      },
+      {
+       "id": "g2.3",
+       "en": "The mother loves her.",
+       "lv": "La madre la quiere. (a la niña)"
+      },
+      {
+       "id": "g2.4",
+       "en": "The father takes it.",
+       "lv": "El padre lo coge. (el libro)"
+      }
+     ]
+    },
+    {
+     "title": "3. *sit* — estar sentado",
+     "id": "g-sent",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "I sit",
+       "lv": "yo estoy sentado"
+      },
+      {
+       "id": "g3.2",
+       "en": "you sit",
+       "lv": "tú estás sentado"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she sits",
+       "lv": "él está sentado / ella está sentada"
+      },
+      {
+       "id": "g3.4",
+       "en": "we sit",
+       "lv": "nosotros estamos sentados"
+      },
+      {
+       "id": "g3.5",
+       "en": "you sit",
+       "lv": "vosotros estáis sentados"
+      },
+      {
+       "id": "g3.6",
+       "en": "they sit",
+       "lv": "ellos están sentados / ellas están sentadas"
+      },
+      {
+       "id": "g3.7",
+       "lv": "Si alguien está sentado justo ahora, se dice: *I am sitting*, *she is sitting*. Delante de -ing se escriben dos t."
+      }
+     ]
+    },
+    {
+     "title": "4. *ask* — preguntar",
+     "id": "g-ask",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "En español se pregunta «a» alguien. En inglés la persona se pone justo detrás de *ask*, sin *to*."
+      },
+      {
+       "id": "g4.2",
+       "en": "Who is the teacher asking?",
+       "lv": "¿A quién está preguntando el profesor?"
+      },
+      {
+       "id": "g4.3",
+       "en": "The teacher is asking the pupil.",
+       "lv": "El profesor está preguntando al alumno."
+      }
+     ]
+    },
+    {
+     "title": "5. Una sola palabra para los dos géneros",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Muchas palabras que designan personas tienen una sola forma para hombres y mujeres. De quién se habla se entiende por *he* o *she*."
+      },
+      {
+       "id": "g5.2",
+       "en": "the teacher",
+       "lv": "el profesor, la profesora"
+      },
+      {
+       "id": "g5.3",
+       "en": "the pupil",
+       "lv": "el alumno, la alumna"
+      },
+      {
+       "id": "g5.4",
+       "en": "the boy, the girl",
+       "lv": "el niño, la niña — aquí las palabras son distintas"
+      }
+     ]
+    },
+    {
+     "title": "6. *well* y *good*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*well* y *badly* (bien y mal) indican cómo se hace algo: *She answers well.* — Ella contesta bien. *good* y *bad* (bueno y malo) indican cómo es alguien o algo: *a good pupil* — un buen alumno."
+      },
+      {
+       "id": "g6.2",
+       "lv": "Dicho de un niño, *good* significa también «que se porta bien». También se puede decir *well-behaved* — que se porta bien, bien educado."
+      }
+     ]
+    },
+    {
+     "title": "7. El orden de las palabras",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "En la oración enunciativa el orden suele ser: sujeto — verbo — lo demás. La palabra *then* se puede poner al principio de la oración o delante del verbo."
+      },
+      {
+       "id": "g7.2",
+       "en": "Then the girl goes out and works.",
+       "lv": "Luego la niña sale y trabaja."
+      },
+      {
+       "id": "g7.3",
+       "en": "The girl then goes out and works.",
+       "lv": "La niña luego sale y trabaja."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Traduce",
+   "intro": "Dilo en inglés. Después verás la respuesta en la tarjeta.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "¿A quién quiere el padre? (una persona)",
+       "en": "Who does the father love?",
+       "also": [
+        "Whom does the father love?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "¿A quién está elogiando la profesora? (una persona)",
+       "en": "Who is the teacher praising?",
+       "also": [
+        "Whom is the teacher praising?",
+        "Who's the teacher praising?",
+        "Who does the teacher praise?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "¿Qué estás cogiendo?",
+       "en": "What are you taking?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "¿A quién estás preguntando?",
+       "en": "Who are you asking?",
+       "also": [
+        "Whom are you asking?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "¿A quién está regañando el profesor? (una persona)",
+       "en": "Who is the teacher scolding?",
+       "also": [
+        "Whom is the teacher scolding?",
+        "Who's the teacher scolding?",
+        "Who does the teacher scold?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "El profesor está preguntando al alumno.",
+       "en": "The teacher is asking the pupil.",
+       "also": [
+        "The teacher asks the pupil."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "¿Cómo contesta el alumno?",
+       "en": "How is the pupil answering?",
+       "also": [
+        "How does the pupil answer?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "El alumno contesta mal.",
+       "en": "The pupil is answering badly.",
+       "also": [
+        "The pupil answers badly."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "¿Contesta mal la alumna?",
+       "en": "Is the pupil answering badly?",
+       "also": [
+        "Does the pupil answer badly?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "No, la alumna no contesta mal, contesta bien.",
+       "en": "No, the pupil is not answering badly; she is answering well.",
+       "also": [
+        "No, the pupil isn't answering badly; she's answering well."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "La niña está cogiendo el bolígrafo, el lápiz y el cuchillo.",
+       "en": "The girl is taking the pen, the pencil and the knife.",
+       "also": [
+        "The girl is taking a pen, a pencil and a knife.",
+        "The girl takes the pen, the pencil and the knife."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Ella está dejando el cuchillo y el bolígrafo.",
+       "en": "She is putting down the knife and the pen.",
+       "also": [
+        "She's putting down the knife and the pen.",
+        "She is putting the knife and the pen down.",
+        "She puts down the knife and the pen."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "La niña sale fuera y trabaja.",
+       "en": "The girl goes out and works.",
+       "also": [
+        "The girl is going out and working.",
+        "The girl goes outside and works."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "¿Cómo es el niño?",
+       "en": "What is the child like?",
+       "also": [
+        "What's the child like?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "El niño es bueno.",
+       "en": "The child is good.",
+       "also": [
+        "The child is well-behaved."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "El padre y la madre quieren al niño.",
+       "en": "The father and the mother love the child.",
+       "also": [
+        "The father and mother love the child."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

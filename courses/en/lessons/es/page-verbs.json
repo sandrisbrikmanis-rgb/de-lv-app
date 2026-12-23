@@ -1,0 +1,717 @@
+{
+ "id": "pageVerbs",
+ "title": "Nociones básicas de los verbos",
+ "subtitle": "come, comes, coming; los verbos de las lecciones 1 y 2",
+ "intro": "Los verbos de las lecciones 1 y 2 y sus formas en presente.",
+ "sections": [
+  {
+   "key": "formas",
+   "title": "Las tres formas más importantes",
+   "groups": [
+    {
+     "title": "La forma básica, -s e -ing",
+     "items": [
+      {
+       "id": "r.0",
+       "lv": "El verbo inglés tiene pocas formas en presente: la forma básica, la forma con -s y la forma con -ing."
+      },
+      {
+       "id": "r.1",
+       "en": "I sing, you sing, we sing, they sing",
+       "lv": "forma básica — para casi todas las personas"
+      },
+      {
+       "id": "r.2",
+       "en": "he sings, she sings, it sings",
+       "lv": "forma con -s — solo con *he*, *she* e *it*"
+      },
+      {
+       "id": "r.3",
+       "en": "I am singing",
+       "lv": "forma con -ing — junto con *am*, *is* o *are*, para lo que ocurre justo ahora"
+      },
+      {
+       "id": "r.4",
+       "lv": "A algunas palabras se les añade -es: *go* → *goes*, *do* → *does*. Se pronuncia *goes* (gouz), pero *does* (daz)."
+      },
+      {
+       "id": "r.5",
+       "lv": "Detrás de otros verbos y en las listas de palabras, la forma básica suele llevar delante *to*: *to sing* — cantar. En el diccionario, busca sin *to*."
+      }
+     ]
+    },
+    {
+     "title": "*be* — ser, estar",
+     "id": "g-be",
+     "items": [
+      {
+       "id": "be.0",
+       "lv": "Solo el verbo *be* tiene en presente tres formas distintas: *am*, *is*, *are*. Hay que aprenderlas."
+      },
+      {
+       "id": "be.1",
+       "en": "I am",
+       "lv": "yo soy, yo estoy"
+      },
+      {
+       "id": "be.2",
+       "en": "you are",
+       "lv": "tú eres, tú estás"
+      },
+      {
+       "id": "be.3",
+       "en": "he / she / it is",
+       "lv": "él / ella / ello es, está"
+      },
+      {
+       "id": "be.4",
+       "en": "we are",
+       "lv": "nosotros somos, nosotros estamos"
+      },
+      {
+       "id": "be.5",
+       "en": "you are",
+       "lv": "vosotros sois, vosotros estáis"
+      },
+      {
+       "id": "be.6",
+       "en": "they are",
+       "lv": "ellos / ellas son, están"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l1",
+   "title": "Los verbos de la lección 1",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v1.1",
+       "en": "come",
+       "lv": "venir",
+       "ipa": "kam"
+      },
+      {
+       "id": "v1.2",
+       "en": "go",
+       "lv": "ir, irse",
+       "ipa": "gou"
+      },
+      {
+       "id": "v1.3",
+       "en": "stand",
+       "lv": "estar de pie",
+       "ipa": "ständ"
+      },
+      {
+       "id": "v1.4",
+       "en": "sing",
+       "lv": "cantar",
+       "ipa": "sing"
+      }
+     ]
+    },
+    {
+     "title": "*come*",
+     "id": "g-come",
+     "items": [
+      {
+       "id": "come.1",
+       "en": "I come",
+       "lv": "yo vengo"
+      },
+      {
+       "id": "come.2",
+       "en": "you come",
+       "lv": "tú vienes"
+      },
+      {
+       "id": "come.3",
+       "en": "he / she comes",
+       "lv": "él / ella viene"
+      },
+      {
+       "id": "come.4",
+       "en": "we come",
+       "lv": "nosotros venimos"
+      },
+      {
+       "id": "come.5",
+       "en": "you come",
+       "lv": "vosotros venís"
+      },
+      {
+       "id": "come.6",
+       "en": "they come",
+       "lv": "ellos / ellas vienen"
+      }
+     ]
+    },
+    {
+     "title": "*go*",
+     "id": "g-go",
+     "items": [
+      {
+       "id": "go.1",
+       "en": "I go",
+       "lv": "yo voy"
+      },
+      {
+       "id": "go.2",
+       "en": "you go",
+       "lv": "tú vas"
+      },
+      {
+       "id": "go.3",
+       "en": "he / she goes",
+       "lv": "él / ella va"
+      },
+      {
+       "id": "go.4",
+       "en": "we go",
+       "lv": "nosotros vamos"
+      },
+      {
+       "id": "go.5",
+       "en": "you go",
+       "lv": "vosotros vais"
+      },
+      {
+       "id": "go.6",
+       "en": "they go",
+       "lv": "ellos / ellas van"
+      }
+     ]
+    },
+    {
+     "title": "*stand*",
+     "id": "g-stand",
+     "items": [
+      {
+       "id": "stand.1",
+       "en": "I stand",
+       "lv": "yo estoy de pie"
+      },
+      {
+       "id": "stand.2",
+       "en": "you stand",
+       "lv": "tú estás de pie"
+      },
+      {
+       "id": "stand.3",
+       "en": "he / she stands",
+       "lv": "él / ella está de pie"
+      },
+      {
+       "id": "stand.4",
+       "en": "we stand",
+       "lv": "nosotros estamos de pie"
+      },
+      {
+       "id": "stand.5",
+       "en": "you stand",
+       "lv": "vosotros estáis de pie"
+      },
+      {
+       "id": "stand.6",
+       "en": "they stand",
+       "lv": "ellos / ellas están de pie"
+      }
+     ]
+    },
+    {
+     "title": "*sing*",
+     "id": "g-sing",
+     "items": [
+      {
+       "id": "sing.1",
+       "en": "I sing",
+       "lv": "yo canto"
+      },
+      {
+       "id": "sing.2",
+       "en": "you sing",
+       "lv": "tú cantas"
+      },
+      {
+       "id": "sing.3",
+       "en": "he / she sings",
+       "lv": "él / ella canta"
+      },
+      {
+       "id": "sing.4",
+       "en": "we sing",
+       "lv": "nosotros cantamos"
+      },
+      {
+       "id": "sing.5",
+       "en": "you sing",
+       "lv": "vosotros cantáis"
+      },
+      {
+       "id": "sing.6",
+       "en": "they sing",
+       "lv": "ellos / ellas cantan"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Los verbos de la lección 2",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v2.1",
+       "en": "play",
+       "lv": "jugar; tocar (un instrumento)",
+       "ipa": "plei"
+      },
+      {
+       "id": "v2.2",
+       "en": "work",
+       "lv": "trabajar",
+       "ipa": "ue:k"
+      },
+      {
+       "id": "v2.3",
+       "en": "ask",
+       "lv": "preguntar",
+       "ipa": "a:sk"
+      },
+      {
+       "id": "v2.4",
+       "en": "answer",
+       "lv": "contestar, responder",
+       "ipa": "A:Nsa"
+      },
+      {
+       "id": "v2.5",
+       "en": "do sums",
+       "lv": "hacer cuentas",
+       "ipa": "du: samz"
+      },
+      {
+       "id": "v2.6",
+       "en": "draw",
+       "lv": "dibujar",
+       "ipa": "dro:"
+      },
+      {
+       "id": "v2.7",
+       "en": "do",
+       "lv": "hacer",
+       "ipa": "du:"
+      }
+     ]
+    },
+    {
+     "title": "*play*",
+     "id": "g-play",
+     "items": [
+      {
+       "id": "play.1",
+       "en": "I play",
+       "lv": "yo juego"
+      },
+      {
+       "id": "play.2",
+       "en": "you play",
+       "lv": "tú juegas"
+      },
+      {
+       "id": "play.3",
+       "en": "he / she plays",
+       "lv": "él / ella juega"
+      },
+      {
+       "id": "play.4",
+       "en": "we play",
+       "lv": "nosotros jugamos"
+      },
+      {
+       "id": "play.5",
+       "en": "you play",
+       "lv": "vosotros jugáis"
+      },
+      {
+       "id": "play.6",
+       "en": "they play",
+       "lv": "ellos / ellas juegan"
+      }
+     ]
+    },
+    {
+     "title": "*work*",
+     "id": "g-work",
+     "items": [
+      {
+       "id": "work.1",
+       "en": "I work",
+       "lv": "yo trabajo"
+      },
+      {
+       "id": "work.2",
+       "en": "you work",
+       "lv": "tú trabajas"
+      },
+      {
+       "id": "work.3",
+       "en": "he / she works",
+       "lv": "él / ella trabaja"
+      },
+      {
+       "id": "work.4",
+       "en": "we work",
+       "lv": "nosotros trabajamos"
+      },
+      {
+       "id": "work.5",
+       "en": "you work",
+       "lv": "vosotros trabajáis"
+      },
+      {
+       "id": "work.6",
+       "en": "they work",
+       "lv": "ellos / ellas trabajan"
+      }
+     ]
+    },
+    {
+     "title": "*ask*",
+     "id": "g-ask",
+     "items": [
+      {
+       "id": "ask.1",
+       "en": "I ask",
+       "lv": "yo pregunto"
+      },
+      {
+       "id": "ask.2",
+       "en": "you ask",
+       "lv": "tú preguntas"
+      },
+      {
+       "id": "ask.3",
+       "en": "he / she asks",
+       "lv": "él / ella pregunta"
+      },
+      {
+       "id": "ask.4",
+       "en": "we ask",
+       "lv": "nosotros preguntamos"
+      },
+      {
+       "id": "ask.5",
+       "en": "you ask",
+       "lv": "vosotros preguntáis"
+      },
+      {
+       "id": "ask.6",
+       "en": "they ask",
+       "lv": "ellos / ellas preguntan"
+      }
+     ]
+    },
+    {
+     "title": "*answer*",
+     "id": "g-answer",
+     "items": [
+      {
+       "id": "answer.1",
+       "en": "I answer",
+       "lv": "yo contesto"
+      },
+      {
+       "id": "answer.2",
+       "en": "you answer",
+       "lv": "tú contestas"
+      },
+      {
+       "id": "answer.3",
+       "en": "he / she answers",
+       "lv": "él / ella contesta"
+      },
+      {
+       "id": "answer.4",
+       "en": "we answer",
+       "lv": "nosotros contestamos"
+      },
+      {
+       "id": "answer.5",
+       "en": "you answer",
+       "lv": "vosotros contestáis"
+      },
+      {
+       "id": "answer.6",
+       "en": "they answer",
+       "lv": "ellos / ellas contestan"
+      }
+     ]
+    },
+    {
+     "title": "*do sums*",
+     "id": "g-sums",
+     "items": [
+      {
+       "id": "sums.1",
+       "en": "I do sums",
+       "lv": "yo hago cuentas"
+      },
+      {
+       "id": "sums.2",
+       "en": "you do sums",
+       "lv": "tú haces cuentas"
+      },
+      {
+       "id": "sums.3",
+       "en": "he / she does sums",
+       "lv": "él / ella hace cuentas"
+      },
+      {
+       "id": "sums.4",
+       "en": "we do sums",
+       "lv": "nosotros hacemos cuentas"
+      },
+      {
+       "id": "sums.5",
+       "en": "you do sums",
+       "lv": "vosotros hacéis cuentas"
+      },
+      {
+       "id": "sums.6",
+       "en": "they do sums",
+       "lv": "ellos / ellas hacen cuentas"
+      }
+     ]
+    },
+    {
+     "title": "*draw*",
+     "id": "g-draw",
+     "items": [
+      {
+       "id": "draw.1",
+       "en": "I draw",
+       "lv": "yo dibujo"
+      },
+      {
+       "id": "draw.2",
+       "en": "you draw",
+       "lv": "tú dibujas"
+      },
+      {
+       "id": "draw.3",
+       "en": "he / she draws",
+       "lv": "él / ella dibuja"
+      },
+      {
+       "id": "draw.4",
+       "en": "we draw",
+       "lv": "nosotros dibujamos"
+      },
+      {
+       "id": "draw.5",
+       "en": "you draw",
+       "lv": "vosotros dibujáis"
+      },
+      {
+       "id": "draw.6",
+       "en": "they draw",
+       "lv": "ellos / ellas dibujan"
+      }
+     ]
+    },
+    {
+     "title": "*do*",
+     "id": "g-do",
+     "items": [
+      {
+       "id": "do.1",
+       "en": "I do",
+       "lv": "yo hago"
+      },
+      {
+       "id": "do.2",
+       "en": "you do",
+       "lv": "tú haces"
+      },
+      {
+       "id": "do.3",
+       "en": "he / she does",
+       "lv": "él / ella hace"
+      },
+      {
+       "id": "do.4",
+       "en": "we do",
+       "lv": "nosotros hacemos"
+      },
+      {
+       "id": "do.5",
+       "en": "you do",
+       "lv": "vosotros hacéis"
+      },
+      {
+       "id": "do.6",
+       "en": "they do",
+       "lv": "ellos / ellas hacen"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ing",
+   "title": "¿Qué ocurre justo ahora?",
+   "groups": [
+    {
+     "title": "*play* con -ing",
+     "id": "g-ing",
+     "items": [
+      {
+       "id": "i.0",
+       "lv": "Para lo que ocurre en este momento se usa *am*, *is* o *are* + el verbo con -ing. Se parece a «estoy jugando» en español."
+      },
+      {
+       "id": "i.1",
+       "en": "I am playing",
+       "lv": "yo estoy jugando (ahora)"
+      },
+      {
+       "id": "i.2",
+       "en": "you are playing",
+       "lv": "tú estás jugando (ahora)"
+      },
+      {
+       "id": "i.3",
+       "en": "he / she is playing",
+       "lv": "él / ella está jugando (ahora)"
+      },
+      {
+       "id": "i.4",
+       "en": "we are playing",
+       "lv": "nosotros estamos jugando (ahora)"
+      },
+      {
+       "id": "i.5",
+       "en": "you are playing",
+       "lv": "vosotros estáis jugando (ahora)"
+      },
+      {
+       "id": "i.6",
+       "en": "they are playing",
+       "lv": "ellos / ellas están jugando (ahora)"
+      }
+     ]
+    },
+    {
+     "title": "Todas las palabras de las lecciones 1 y 2 con -ing",
+     "items": [
+      {
+       "id": "i2.1",
+       "en": "coming, going, standing, singing",
+       "lv": "venir, ir, estar de pie, cantar"
+      },
+      {
+       "id": "i2.2",
+       "en": "playing, working, asking, answering",
+       "lv": "jugar, trabajar, preguntar, contestar"
+      },
+      {
+       "id": "i2.3",
+       "en": "doing sums, drawing, doing",
+       "lv": "hacer cuentas, dibujar, hacer"
+      },
+      {
+       "id": "i2.4",
+       "lv": "La e muda al final de palabra desaparece delante de -ing: *come* → *coming*. Pero: *be* → *being*, *see* → *seeing*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pagatne",
+   "title": "Las formas del pasado",
+   "groups": [
+    {
+     "title": "Los irregulares",
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "De un verbo irregular, el diccionario da tres formas: la forma básica, el pasado y el participio. Hay que aprenderlas juntas, pero en las primeras lecciones aún no hacen falta."
+      },
+      {
+       "id": "p.1",
+       "en": "come — came — come",
+       "lv": "venir"
+      },
+      {
+       "id": "p.2",
+       "en": "go — went — gone",
+       "lv": "ir, irse"
+      },
+      {
+       "id": "p.3",
+       "en": "stand — stood — stood",
+       "lv": "estar de pie"
+      },
+      {
+       "id": "p.4",
+       "en": "sing — sang — sung",
+       "lv": "cantar"
+      },
+      {
+       "id": "p.5",
+       "en": "draw — drew — drawn",
+       "lv": "dibujar"
+      },
+      {
+       "id": "p.6",
+       "en": "do — did — done",
+       "lv": "hacer"
+      },
+      {
+       "id": "p.7",
+       "en": "be — was / were — been",
+       "lv": "ser, estar"
+      }
+     ]
+    },
+    {
+     "title": "Los regulares",
+     "items": [
+      {
+       "id": "p2.0",
+       "lv": "A un verbo regular se le añade -ed en pasado, y las dos formas del pasado son iguales."
+      },
+      {
+       "id": "p2.1",
+       "en": "play — played — played",
+       "lv": "jugar"
+      },
+      {
+       "id": "p2.2",
+       "en": "work — worked — worked",
+       "lv": "trabajar"
+      },
+      {
+       "id": "p2.3",
+       "en": "ask — asked — asked",
+       "lv": "preguntar"
+      },
+      {
+       "id": "p2.4",
+       "en": "answer — answered — answered",
+       "lv": "contestar, responder"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

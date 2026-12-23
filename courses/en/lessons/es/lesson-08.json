@@ -1,0 +1,860 @@
+{
+ "id": "lesson8",
+ "title": "Lección 8",
+ "subtitle": "stand up y sit down, las terminaciones -s, -es, -ies y say, tell, speak",
+ "intro": "Octava lección: verbos sin «me, te, se» (stand up, sit down), las terminaciones -s, -es e -ies, el imperativo y las profesiones.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Diálogos / oraciones",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "The teacher comes in. All the pupils stand up and greet the teacher. They say, “Good morning, sir!”",
+       "lv": "El profesor entra. Todos los alumnos se levantan y saludan al profesor. Dicen: «¡Buenos días, señor!»."
+      },
+      {
+       "id": "d.2",
+       "en": "The teacher greets the pupils and says, “Children, sit down!”",
+       "lv": "El profesor saluda a los alumnos y dice: «¡Niños, sentaos!»."
+      },
+      {
+       "id": "d.3",
+       "en": "The pupils sit down and take the books and the exercise books.",
+       "lv": "Los alumnos se sientan y cogen los libros y los cuadernos."
+      },
+      {
+       "id": "d.4",
+       "en": "The teacher asks the pupils questions, but Paul speaks very quietly.",
+       "lv": "El profesor hace preguntas a los alumnos, pero Paul habla muy bajo."
+      },
+      {
+       "id": "d.5",
+       "en": "The teacher says, “Paul, don't speak quietly, speak loudly!”",
+       "lv": "El profesor dice: «¡Paul, no hables bajo, habla alto!»."
+      },
+      {
+       "id": "d.6",
+       "en": "Now Paul is speaking loudly; all the pupils are speaking loudly.",
+       "lv": "Ahora Paul está hablando alto; todos los alumnos están hablando alto."
+      },
+      {
+       "id": "d.7",
+       "en": "The teacher says, “Jack, take the book and read!”",
+       "lv": "El profesor dice: «¡Jack, coge el libro y lee!»."
+      },
+      {
+       "id": "d.8",
+       "en": "Jack does not read well; he reads badly.",
+       "lv": "Jack no lee bien, lee mal."
+      },
+      {
+       "id": "d.9",
+       "en": "Two pupils do not read loudly. They read quietly.",
+       "lv": "Dos alumnos no leen alto. Leen bajo."
+      },
+      {
+       "id": "d.10",
+       "en": "The teacher says, “Read loudly and clearly!”",
+       "lv": "El profesor dice: «¡Leed alto y claro!»."
+      },
+      {
+       "id": "d.11",
+       "en": "Now all the pupils are reading loudly and clearly.",
+       "lv": "Ahora todos los alumnos están leyendo alto y claro."
+      },
+      {
+       "id": "d.12",
+       "en": "Then the pupils write.",
+       "lv": "Luego los alumnos escriben."
+      },
+      {
+       "id": "d.13",
+       "en": "Finally the teacher tells a story, and the pupils listen.",
+       "lv": "Por último, el profesor cuenta una historia y los alumnos escuchan."
+      },
+      {
+       "id": "d.14",
+       "en": "This is the worker. These are two workers.",
+       "lv": "Este es el obrero. Estos son dos obreros."
+      },
+      {
+       "id": "d.15",
+       "en": "This is the miller. These are three millers.",
+       "lv": "Este es el molinero. Estos son tres molineros."
+      },
+      {
+       "id": "d.16",
+       "en": "This is the carpenter. These are some carpenters.",
+       "lv": "Este es el carpintero. Estos son unos carpinteros."
+      },
+      {
+       "id": "d.17",
+       "en": "This is the baker. There are many bakers here.",
+       "lv": "Este es el panadero. Aquí hay muchos panaderos."
+      },
+      {
+       "id": "d.18",
+       "en": "This is the tailor. These are the tailors.",
+       "lv": "Este es el sastre. Estos son los sastres."
+      },
+      {
+       "id": "d.19",
+       "en": "This is the gardener. These are the gardeners.",
+       "lv": "Este es el jardinero. Estos son los jardineros."
+      },
+      {
+       "id": "d.20",
+       "en": "This is a shoemaker. These are shoemakers.",
+       "lv": "Este es un zapatero. Estos son zapateros."
+      },
+      {
+       "id": "d.21",
+       "lv": "Si se cuentan acciones que ocurren una tras otra, se usa el presente simple: *The teacher comes in. The pupils stand up.* Con *now* (ahora) se usa la forma con -ing: *Now Paul is speaking loudly.*"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Palabras",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "all",
+       "lv": "todos",
+       "ipa": "o:l"
+      },
+      {
+       "id": "v.2",
+       "en": "stand up",
+       "lv": "levantarse, ponerse de pie",
+       "ipa": "ständ ap"
+      },
+      {
+       "id": "v.3",
+       "en": "they stand up",
+       "lv": "ellos se levantan",
+       "ipa": "dhei ständ ap"
+      },
+      {
+       "id": "v.4",
+       "en": "greet",
+       "lv": "saludar",
+       "ipa": "gri:t"
+      },
+      {
+       "id": "v.5",
+       "en": "good morning",
+       "lv": "buenos días",
+       "ipa": "gud MO:ning"
+      },
+      {
+       "id": "v.6",
+       "en": "good",
+       "lv": "bueno",
+       "ipa": "gud"
+      },
+      {
+       "id": "v.7",
+       "en": "the morning",
+       "lv": "la mañana",
+       "ipa": "dhe MO:ning"
+      },
+      {
+       "id": "v.8",
+       "en": "sir",
+       "lv": "señor (sin apellido)",
+       "ipa": "se:"
+      },
+      {
+       "id": "v.8a",
+       "lv": "En la escuela, al profesor se le suele llamar *sir*, y a la profesora, *Miss*: *Good morning, Miss!*"
+      },
+      {
+       "id": "v.9",
+       "en": "the children",
+       "lv": "los niños",
+       "ipa": "dhe CHILdren"
+      },
+      {
+       "id": "v.10",
+       "en": "sit down!",
+       "lv": "¡sentaos!",
+       "ipa": "sit daun"
+      },
+      {
+       "id": "v.11",
+       "en": "they sit down",
+       "lv": "ellos se sientan",
+       "ipa": "dhei sit daun"
+      },
+      {
+       "id": "v.12",
+       "en": "say",
+       "lv": "decir",
+       "ipa": "sei"
+      },
+      {
+       "id": "v.13",
+       "en": "he says",
+       "lv": "él dice",
+       "ipa": "ji: sez"
+      },
+      {
+       "id": "v.14",
+       "en": "speak",
+       "lv": "hablar",
+       "ipa": "spi:k"
+      },
+      {
+       "id": "v.15",
+       "en": "he speaks",
+       "lv": "él habla",
+       "ipa": "ji: spi:ks"
+      },
+      {
+       "id": "v.16",
+       "en": "very",
+       "lv": "muy",
+       "ipa": "VEri"
+      },
+      {
+       "id": "v.17",
+       "en": "quietly",
+       "lv": "bajo, en voz baja",
+       "ipa": "KUAIetli"
+      },
+      {
+       "id": "v.18",
+       "en": "loudly",
+       "lv": "alto, en voz alta",
+       "ipa": "LAUDli"
+      },
+      {
+       "id": "v.19",
+       "en": "now",
+       "lv": "ahora",
+       "ipa": "nau"
+      },
+      {
+       "id": "v.20",
+       "en": "read",
+       "lv": "leer",
+       "ipa": "ri:d"
+      },
+      {
+       "id": "v.21",
+       "en": "read!",
+       "lv": "¡lee!",
+       "ipa": "ri:d"
+      },
+      {
+       "id": "v.22",
+       "en": "clearly",
+       "lv": "claramente, con claridad",
+       "ipa": "KLIAli"
+      },
+      {
+       "id": "v.23",
+       "en": "write",
+       "lv": "escribir",
+       "ipa": "rait"
+      },
+      {
+       "id": "v.24",
+       "en": "finally",
+       "lv": "por último, por fin",
+       "ipa": "FAINeli"
+      },
+      {
+       "id": "v.25",
+       "en": "tell",
+       "lv": "contar; también decir (a alguien)",
+       "ipa": "tel"
+      },
+      {
+       "id": "v.26",
+       "en": "the story",
+       "lv": "la historia, el cuento",
+       "ipa": "dhe STO:ri"
+      },
+      {
+       "id": "v.27",
+       "en": "listen",
+       "lv": "escuchar",
+       "ipa": "LIsen"
+      },
+      {
+       "id": "v.28",
+       "en": "they listen",
+       "lv": "ellos escuchan",
+       "ipa": "dhei LIsen"
+      },
+      {
+       "id": "v.29",
+       "en": "many",
+       "lv": "muchos",
+       "ipa": "MEni"
+      },
+      {
+       "id": "v.30",
+       "en": "the worker",
+       "lv": "el obrero, el trabajador",
+       "ipa": "dhe UE:ka"
+      },
+      {
+       "id": "v.31",
+       "en": "the miller",
+       "lv": "el molinero",
+       "ipa": "dhe MIla"
+      },
+      {
+       "id": "v.32",
+       "en": "the carpenter",
+       "lv": "el carpintero",
+       "ipa": "dhe KA:penta"
+      },
+      {
+       "id": "v.33",
+       "en": "the baker",
+       "lv": "el panadero",
+       "ipa": "dhe BEIka"
+      },
+      {
+       "id": "v.34",
+       "en": "the tailor",
+       "lv": "el sastre",
+       "ipa": "dhe TEIla"
+      },
+      {
+       "id": "v.35",
+       "en": "the gardener",
+       "lv": "el jardinero",
+       "ipa": "dhe GA:Dna"
+      },
+      {
+       "id": "v.36",
+       "en": "the shoemaker",
+       "lv": "el zapatero",
+       "ipa": "dhe SHU:meika"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronunciación",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Algunas letras se escriben, pero no se pronuncian: la w en *write* (rait), la t en *listen* (LIsen)."
+      },
+      {
+       "id": "i.2",
+       "lv": "La palabra *says* se pronuncia breve: (sez), y no (seiz). *say* es (sei)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Las letras ea de *read* (ri:d), *speak* (spi:k) y *please* (pli:z) se pronuncian como una i larga."
+      },
+      {
+       "id": "i.4",
+       "lv": "Los nombres de muchas profesiones terminan en -er. Esta terminación se pronuncia como una a breve y átona, y la r no se oye: *worker* (UE:ka), *baker* (BEIka)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramática",
+   "groups": [
+    {
+     "title": "1. Las terminaciones -s, -es, -ies",
+     "id": "g-decir",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Con *he*, *she* e *it* se añade normalmente -s al verbo. Modelo: *say* (decir):"
+      },
+      {
+       "id": "g1.2",
+       "en": "I say",
+       "lv": "yo digo"
+      },
+      {
+       "id": "g1.3",
+       "en": "you say",
+       "lv": "tú dices"
+      },
+      {
+       "id": "g1.4",
+       "en": "he / she says",
+       "lv": "él / ella dice"
+      },
+      {
+       "id": "g1.5",
+       "en": "we say",
+       "lv": "nosotros decimos"
+      },
+      {
+       "id": "g1.6",
+       "en": "you say",
+       "lv": "vosotros decís"
+      },
+      {
+       "id": "g1.7",
+       "en": "they say",
+       "lv": "ellos / ellas dicen"
+      },
+      {
+       "id": "g1.8",
+       "lv": "Si la palabra termina en -o, -s, -x, -sh o -ch, se añade -es. Si termina en consonante e y, en lugar de la y se escribe -ies."
+      },
+      {
+       "id": "g1.9",
+       "en": "go — he goes, do — he does, catch — he catches",
+       "lv": "ir — él va, hacer — él hace, atrapar — él atrapa"
+      },
+      {
+       "id": "g1.10",
+       "en": "study — he studies, carry — he carries",
+       "lv": "estudiar — él estudia, llevar — él lleva"
+      }
+     ]
+    },
+    {
+     "title": "2. *write* — escribir",
+     "id": "g-ir",
+     "items": [
+      {
+       "id": "g2.1",
+       "en": "I write",
+       "lv": "yo escribo"
+      },
+      {
+       "id": "g2.2",
+       "en": "you write",
+       "lv": "tú escribes"
+      },
+      {
+       "id": "g2.3",
+       "en": "he / she writes",
+       "lv": "él / ella escribe"
+      },
+      {
+       "id": "g2.4",
+       "en": "we write",
+       "lv": "nosotros escribimos"
+      },
+      {
+       "id": "g2.5",
+       "en": "you write",
+       "lv": "vosotros escribís"
+      },
+      {
+       "id": "g2.6",
+       "en": "they write",
+       "lv": "ellos / ellas escriben"
+      }
+     ]
+    },
+    {
+     "title": "3. Levantarse y sentarse, sin «me, te, se»",
+     "id": "g-refl",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "En español estos verbos llevan un pronombre: levantarse, me levanto. En inglés no lo llevan. Muchas veces basta con el verbo y una palabrita: *stand up* — levantarse (ponerse de pie), *get up* — levantarse (por la mañana), *sit down* — sentarse."
+      },
+      {
+       "id": "g3.2",
+       "en": "I stand up",
+       "lv": "yo me levanto"
+      },
+      {
+       "id": "g3.3",
+       "en": "you stand up",
+       "lv": "tú te levantas"
+      },
+      {
+       "id": "g3.4",
+       "en": "he / she stands up",
+       "lv": "él / ella se levanta"
+      },
+      {
+       "id": "g3.5",
+       "en": "we stand up",
+       "lv": "nosotros nos levantamos"
+      },
+      {
+       "id": "g3.6",
+       "en": "you stand up",
+       "lv": "vosotros os levantáis"
+      },
+      {
+       "id": "g3.7",
+       "en": "they stand up",
+       "lv": "ellos / ellas se levantan"
+      },
+      {
+       "id": "g3.8",
+       "lv": "La palabra *myself* (me, a mí mismo) se usa cuando la acción recae en uno mismo: *I see myself in the mirror.* — Me veo en el espejo. También puede significar «yo mismo»: *I do it myself.* — Lo hago yo mismo."
+      }
+     ]
+    },
+    {
+     "title": "4. El imperativo",
+     "id": "g-pav",
+     "items": [
+      {
+       "id": "g4.1",
+       "en": "speak!, read!, write!, say!",
+       "lv": "¡habla!, ¡lee!, ¡escribe!, ¡di!"
+      },
+      {
+       "id": "g4.2",
+       "en": "speak!, read!, write!, say!",
+       "lv": "¡hablad!, ¡leed!, ¡escribid!, ¡decid!"
+      },
+      {
+       "id": "g4.3",
+       "en": "Sit down! Please sit down!",
+       "lv": "¡Siéntate! ¡Siéntese, por favor!"
+      },
+      {
+       "id": "g4.4",
+       "lv": "En el imperativo negativo se pone delante *don't*: *Don't speak quietly!* — ¡No hables bajo!"
+      }
+     ]
+    },
+    {
+     "title": "5. *say*, *tell* y *speak*",
+     "id": "g-say",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "*say* — decir: *He says, “Sit down!”* — Él dice: «¡Sentaos!»."
+      },
+      {
+       "id": "g5.2",
+       "lv": "*tell* — contar o decir a alguien: *She tells a story.* — Ella cuenta una historia."
+      },
+      {
+       "id": "g5.3",
+       "lv": "*speak* — hablar: *He speaks loudly.* — Él habla alto."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Ejercicio",
+   "intro": "Con *he*, *she* y un sustantivo en singular, el verbo lleva la terminación -s. Con *I*, *you*, *we*, *they* y un sustantivo en plural no la lleva.",
+   "groups": [
+    {
+     "title": "Completa con *greet* o *greets*",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "en": "The child ... the teacher.",
+       "answer": "The child greets the teacher."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "en": "The children ... the teacher.",
+       "answer": "The children greet the teacher."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "en": "The boy ... the girl.",
+       "answer": "The boy greets the girl."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "en": "We ... the pupil.",
+       "answer": "We greet the pupil."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "en": "She ... the pupils.",
+       "answer": "She greets the pupils."
+      }
+     ]
+    },
+    {
+     "title": "Completa con *take* o *takes*",
+     "items": [
+      {
+       "id": "f.6",
+       "type": "fill",
+       "en": "The pupil ... the bucket.",
+       "answer": "The pupil takes the bucket."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "en": "The pupils ... the plates.",
+       "answer": "The pupils take the plates."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "en": "Jack ... the hammer.",
+       "answer": "Jack takes the hammer."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "en": "I ... the key.",
+       "answer": "I take the key."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "en": "Helen ... the bowl.",
+       "answer": "Helen takes the bowl."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "en": "You ... the needle.",
+       "answer": "You take the needle."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "en": "They ... the knife.",
+       "answer": "They take the knife."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "en": "She ... the mirror.",
+       "answer": "She takes the mirror."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "en": "We ... the book.",
+       "answer": "We take the book."
+      },
+      {
+       "id": "f.15",
+       "type": "fill",
+       "en": "The pupil ... the exercise book.",
+       "answer": "The pupil takes the exercise book."
+      },
+      {
+       "id": "f.16",
+       "type": "fill",
+       "en": "The children ... the pencils.",
+       "answer": "The children take the pencils."
+      },
+      {
+       "id": "f.17",
+       "type": "fill",
+       "en": "The teacher ... the pen.",
+       "answer": "The teacher takes the pen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Traduce",
+   "intro": "Dilo en inglés. Después verás la respuesta en la tarjeta.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "¡Saluda al profesor!",
+       "en": "Greet the teacher!"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "¿A quién estás saludando?",
+       "en": "Who are you greeting?",
+       "also": [
+        "Whom are you greeting?",
+        "Who do you greet?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Estoy saludando a la mujer joven.",
+       "en": "I am greeting the young woman.",
+       "also": [
+        "I'm greeting the young woman.",
+        "I greet the young woman."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "¡Abrid todas las ventanas!",
+       "en": "Open all the windows!"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Estamos abriendo todas las ventanas.",
+       "en": "We are opening all the windows.",
+       "also": [
+        "We're opening all the windows.",
+        "We open all the windows."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "¿Has abierto la ventana?",
+       "en": "Did you open the window?",
+       "also": [
+        "Have you opened the window?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "No, no he abierto la ventana.",
+       "en": "No, I did not open the window.",
+       "also": [
+        "No, I didn't open the window.",
+        "No, I have not opened the window.",
+        "No, I haven't opened the window."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Todos los alumnos se sientan.",
+       "en": "All the pupils sit down.",
+       "also": [
+        "All the pupils are sitting down."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "¡Paul, siéntate!",
+       "en": "Paul, sit down!"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "¡Niños, sentaos!",
+       "en": "Children, sit down!"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "¡No hables bajo!",
+       "en": "Don't speak quietly!",
+       "also": [
+        "Do not speak quietly!"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "¿Cómo habla él?",
+       "en": "How does he speak?",
+       "also": [
+        "How is he speaking?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Todos los alumnos están hablando alto.",
+       "en": "All the pupils are speaking loudly.",
+       "also": [
+        "All the pupils speak loudly."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "¿Quién está leyendo alto?",
+       "en": "Who is reading loudly?",
+       "also": [
+        "Who's reading loudly?",
+        "Who reads loudly?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "La alumna está leyendo alto y claro.",
+       "en": "The pupil is reading loudly and clearly.",
+       "also": [
+        "The pupil reads loudly and clearly."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "¡Lee bien!",
+       "en": "Read well!"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "¡Leed bien!",
+       "en": "Read well!"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Jack escribe bien, pero Anna escribe mal.",
+       "en": "Jack writes well, but Anna writes badly.",
+       "also": [
+        "Jack is writing well, but Anna is writing badly."
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "¡Señora Miller, por favor, cante una canción!",
+       "en": "Mrs Miller, please sing a song!",
+       "also": [
+        "Mrs Miller, sing a song, please!"
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "¡Señor, siéntese, por favor!",
+       "en": "Sir, please sit down!",
+       "also": [
+        "Please sit down, sir!",
+        "Sir, sit down, please!"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

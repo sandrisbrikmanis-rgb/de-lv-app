@@ -1,0 +1,1029 @@
+{
+ "id": "lesson13",
+ "title": "Lección 13",
+ "subtitle": "The body — las partes del cuerpo, la gimnasia, every / each / both y el plural",
+ "intro": "Decimotercera lección: el cuerpo, las partes del cuerpo, la gimnasia, every, each y both, el plural.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Texto / Lectura",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "A person has a head, a neck, a torso, two arms, two hands, two legs and two feet.",
+       "lv": "Una persona tiene cabeza, cuello, tronco, dos brazos, dos manos, dos piernas y dos pies."
+      },
+      {
+       "id": "d.2",
+       "en": "What is the head like? The head is round.",
+       "lv": "¿Cómo es la cabeza? La cabeza es redonda."
+      },
+      {
+       "id": "d.3",
+       "en": "The neck is short.",
+       "lv": "El cuello es corto."
+      },
+      {
+       "id": "d.4",
+       "en": "The torso is long.",
+       "lv": "El tronco es largo."
+      },
+      {
+       "id": "d.5",
+       "en": "The arm is long too.",
+       "lv": "El brazo también es largo."
+      },
+      {
+       "id": "d.6",
+       "en": "The hand is small.",
+       "lv": "La mano es pequeña."
+      },
+      {
+       "id": "d.7",
+       "en": "The leg is thick.",
+       "lv": "La pierna es gruesa."
+      },
+      {
+       "id": "d.8",
+       "en": "The foot is thin.",
+       "lv": "El pie es delgado."
+      },
+      {
+       "id": "d.9",
+       "en": "The chest is in front, but the back is behind.",
+       "lv": "El pecho está delante, pero la espalda está detrás."
+      },
+      {
+       "id": "d.10",
+       "en": "Each hand has five fingers.",
+       "lv": "Cada mano tiene cinco dedos."
+      },
+      {
+       "id": "d.11",
+       "en": "Both hands together have ten fingers.",
+       "lv": "Las dos manos juntas tienen diez dedos."
+      },
+      {
+       "id": "d.12",
+       "en": "Each foot has five toes.",
+       "lv": "Cada pie tiene cinco dedos."
+      },
+      {
+       "id": "d.13",
+       "en": "Both feet together have ten toes.",
+       "lv": "Los dos pies juntos tienen diez dedos."
+      },
+      {
+       "id": "d.14",
+       "en": "Every finger and every toe has a nail.",
+       "lv": "Cada dedo de la mano y cada dedo del pie tiene una uña."
+      },
+      {
+       "id": "d.15",
+       "en": "I often cut and clean my nails.",
+       "lv": "Me corto y me limpio las uñas a menudo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Palabras",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "the body",
+       "lv": "el cuerpo",
+       "ipa": "dhe BODi"
+      },
+      {
+       "id": "v.2",
+       "en": "the person",
+       "lv": "la persona",
+       "ipa": "dhe PE:sen"
+      },
+      {
+       "id": "v.3",
+       "en": "the head",
+       "lv": "la cabeza",
+       "ipa": "dhe jed"
+      },
+      {
+       "id": "v.4",
+       "en": "the neck",
+       "lv": "el cuello",
+       "ipa": "dhe nek"
+      },
+      {
+       "id": "v.5",
+       "en": "the torso",
+       "lv": "el tronco, el torso",
+       "ipa": "dhe TO:sou"
+      },
+      {
+       "id": "v.6",
+       "en": "the arm",
+       "lv": "el brazo",
+       "ipa": "dhi: a:m"
+      },
+      {
+       "id": "v.7",
+       "en": "the hand, the hands",
+       "lv": "la mano, las manos",
+       "ipa": "dhe jänd, dhe jändz"
+      },
+      {
+       "id": "v.8",
+       "en": "the leg, the legs",
+       "lv": "la pierna, las piernas",
+       "ipa": "dhe leg, dhe legz"
+      },
+      {
+       "id": "v.9",
+       "en": "the foot, the feet",
+       "lv": "el pie, los pies",
+       "ipa": "dhe fut, dhe fi:t"
+      },
+      {
+       "id": "v.10",
+       "en": "round",
+       "lv": "redondo",
+       "ipa": "raund"
+      },
+      {
+       "id": "v.11",
+       "en": "long",
+       "lv": "largo",
+       "ipa": "long"
+      },
+      {
+       "id": "v.12",
+       "en": "short",
+       "lv": "corto",
+       "ipa": "sho:t"
+      },
+      {
+       "id": "v.13",
+       "en": "thick",
+       "lv": "grueso, gordo",
+       "ipa": "thik"
+      },
+      {
+       "id": "v.14",
+       "en": "thin",
+       "lv": "delgado, fino",
+       "ipa": "thin"
+      },
+      {
+       "id": "v.15",
+       "en": "the chest",
+       "lv": "el pecho",
+       "ipa": "dhe chest"
+      },
+      {
+       "id": "v.16",
+       "en": "in front",
+       "lv": "delante",
+       "ipa": "in frant"
+      },
+      {
+       "id": "v.17",
+       "en": "the back",
+       "lv": "la espalda",
+       "ipa": "dhe bäk"
+      },
+      {
+       "id": "v.18",
+       "en": "behind",
+       "lv": "detrás",
+       "ipa": "biJAIND"
+      },
+      {
+       "id": "v.19",
+       "en": "where?",
+       "lv": "¿dónde?",
+       "ipa": "uea"
+      },
+      {
+       "id": "v.20",
+       "en": "every, each",
+       "lv": "cada, todo",
+       "ipa": "EVri, i:ch"
+      },
+      {
+       "id": "v.21",
+       "en": "the finger",
+       "lv": "el dedo (de la mano)",
+       "ipa": "dhe FINGga"
+      },
+      {
+       "id": "v.22",
+       "en": "the toe",
+       "lv": "el dedo del pie",
+       "ipa": "dhe tou"
+      },
+      {
+       "id": "v.23",
+       "en": "both",
+       "lv": "ambos, los dos",
+       "ipa": "bouth"
+      },
+      {
+       "id": "v.24",
+       "en": "the nail, the nails",
+       "lv": "la uña, las uñas",
+       "ipa": "dhe neil, dhe neilz"
+      },
+      {
+       "id": "v.25",
+       "en": "cut",
+       "lv": "cortar",
+       "ipa": "kat"
+      },
+      {
+       "id": "v.26",
+       "en": "clean",
+       "lv": "limpiar",
+       "ipa": "kli:n"
+      },
+      {
+       "id": "v.27",
+       "en": "do exercises",
+       "lv": "hacer gimnasia",
+       "ipa": "du: EKsesaiziz"
+      },
+      {
+       "id": "v.28",
+       "en": "raise",
+       "lv": "levantar",
+       "ipa": "reiz"
+      },
+      {
+       "id": "v.29",
+       "en": "take a step",
+       "lv": "dar un paso",
+       "ipa": "teik e step"
+      },
+      {
+       "id": "v.30",
+       "en": "the step",
+       "lv": "el paso",
+       "ipa": "dhe step"
+      },
+      {
+       "id": "v.31",
+       "en": "stay",
+       "lv": "quedarse",
+       "ipa": "stei"
+      },
+      {
+       "id": "v.32",
+       "en": "turn round",
+       "lv": "darse la vuelta",
+       "ipa": "te:n raund"
+      },
+      {
+       "id": "v.33",
+       "en": "stretch out",
+       "lv": "estirar, extender",
+       "ipa": "strech aut"
+      },
+      {
+       "id": "v.34",
+       "en": "lower",
+       "lv": "bajar",
+       "ipa": "LOUa"
+      },
+      {
+       "id": "v.35",
+       "en": "turn",
+       "lv": "girar",
+       "ipa": "te:n"
+      },
+      {
+       "id": "v.36",
+       "en": "to the left",
+       "lv": "a la izquierda",
+       "ipa": "tu dhe left"
+      },
+      {
+       "id": "v.37",
+       "en": "to the right",
+       "lv": "a la derecha",
+       "ipa": "tu dhe rait"
+      },
+      {
+       "id": "v.38",
+       "en": "hold",
+       "lv": "sostener, sujetar",
+       "ipa": "jould"
+      },
+      {
+       "id": "v.39",
+       "en": "straight",
+       "lv": "recto; derecho",
+       "ipa": "streit"
+      },
+      {
+       "id": "v.40",
+       "en": "breathe",
+       "lv": "respirar",
+       "ipa": "bri:dh"
+      },
+      {
+       "id": "v.41",
+       "en": "deeply",
+       "lv": "profundamente, hondo",
+       "ipa": "DI:Pli"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronunciación",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Las letras th se pronuncian de dos maneras. En *thick* (thik), *thin* (thin) y *both* (bouth) el sonido es sordo, pero en *breathe* (bri:dh) es sonoro."
+      },
+      {
+       "id": "i.2",
+       "lv": "Las letras ea se pronuncian a menudo como una i larga: *clean* (kli:n), *each* (i:ch), *breathe* (bri:dh). Pero *head* suena con una e breve: (jed)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Las letras oo de *foot* se pronuncian como una u breve: (fut). En plural hay una i larga: *feet* (fi:t)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Las letras gh no se pronuncian: *right* (rait), *straight* (streit)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramática",
+   "groups": [
+    {
+     "title": "Los verbos de dos partes",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Algunos verbos tienen una segunda parte, por ejemplo *out*, *up*, *down*. No se puede omitir, porque a menudo cambia el significado. La terminación personal -s se añade a la primera parte."
+      },
+      {
+       "id": "g1.2",
+       "en": "stretch out — I stretch out, he stretches out",
+       "lv": "estirar — yo estiro, él estira"
+      },
+      {
+       "id": "g1.3",
+       "en": "stand up — I stand up, he stands up",
+       "lv": "levantarse — yo me levanto, él se levanta"
+      },
+      {
+       "id": "g1.4",
+       "en": "sit down — I sit down, he sits down",
+       "lv": "sentarse — yo me siento, él se sienta"
+      },
+      {
+       "id": "g1.5",
+       "lv": "Detrás de ch la terminación es -es: *stretch* → *stretches*."
+      }
+     ]
+    },
+    {
+     "title": "*turn round* — darse la vuelta",
+     "id": "g-turn",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "En español «darse la vuelta» lleva un pronombre: me doy, te das, se da. En inglés no hace falta ninguno."
+      },
+      {
+       "id": "g2.1",
+       "en": "I turn round",
+       "lv": "yo me doy la vuelta"
+      },
+      {
+       "id": "g2.2",
+       "en": "you turn round",
+       "lv": "tú te das la vuelta"
+      },
+      {
+       "id": "g2.3",
+       "en": "he / she turns round",
+       "lv": "él / ella se da la vuelta"
+      },
+      {
+       "id": "g2.4",
+       "en": "we turn round",
+       "lv": "nosotros nos damos la vuelta"
+      },
+      {
+       "id": "g2.5",
+       "en": "you turn round",
+       "lv": "vosotros os dais la vuelta"
+      },
+      {
+       "id": "g2.6",
+       "en": "they turn round",
+       "lv": "ellos / ellas se dan la vuelta"
+      }
+     ]
+    },
+    {
+     "title": "El imperativo con *turn round*",
+     "id": "g-pav1",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "Turn round!",
+       "lv": "¡Date la vuelta!"
+      },
+      {
+       "id": "g3.2",
+       "en": "Turn round!",
+       "lv": "¡Daos la vuelta! (a los amigos)"
+      },
+      {
+       "id": "g3.3",
+       "en": "Mrs Miller, please turn round!",
+       "lv": "¡Señora Miller, dese la vuelta, por favor!"
+      }
+     ]
+    },
+    {
+     "title": "*breathe* — respirar",
+     "id": "g-breathe",
+     "items": [
+      {
+       "id": "g4.1",
+       "en": "I breathe",
+       "lv": "yo respiro"
+      },
+      {
+       "id": "g4.2",
+       "en": "you breathe",
+       "lv": "tú respiras"
+      },
+      {
+       "id": "g4.3",
+       "en": "he / she breathes",
+       "lv": "él / ella respira"
+      },
+      {
+       "id": "g4.4",
+       "en": "we breathe",
+       "lv": "nosotros respiramos"
+      },
+      {
+       "id": "g4.5",
+       "en": "you breathe",
+       "lv": "vosotros respiráis"
+      },
+      {
+       "id": "g4.6",
+       "en": "they breathe",
+       "lv": "ellos / ellas respiran"
+      }
+     ]
+    },
+    {
+     "title": "El imperativo con *breathe*",
+     "id": "g-pav2",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "Paul, breathe deeply!",
+       "lv": "¡Paul, respira hondo!"
+      },
+      {
+       "id": "g5.2",
+       "en": "Paul and Frank, breathe deeply!",
+       "lv": "¡Paul y Frank, respirad hondo!"
+      },
+      {
+       "id": "g5.3",
+       "en": "Mrs Miller, please breathe deeply!",
+       "lv": "¡Señora Miller, respire hondo, por favor!"
+      }
+     ]
+    },
+    {
+     "title": "Las partes del cuerpo con *my*, *your*, *his*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "En español decimos «levanto la mano». En inglés se suele decir también de quién es la mano: *my* — mi, *your* — tu, vuestra, *his* — su (de él), *her* — su (de ella), *our* — nuestra, *their* — su (de ellos)."
+      },
+      {
+       "id": "g6.2",
+       "en": "I raise my hand.",
+       "lv": "Levanto la mano."
+      },
+      {
+       "id": "g6.3",
+       "en": "He raises his hand.",
+       "lv": "Él levanta la mano."
+      },
+      {
+       "id": "g6.4",
+       "en": "We cut our nails.",
+       "lv": "Nos cortamos las uñas."
+      }
+     ]
+    },
+    {
+     "title": "*every*, *each* y *both*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*every* y *each* significan «cada». Detrás, el sustantivo va en singular. *each* se dice si se piensa en cada uno por separado o si solo hay dos; *every*, si se habla de todos los de un grupo mayor."
+      },
+      {
+       "id": "g7.2",
+       "en": "every finger, each hand, each foot",
+       "lv": "cada dedo, cada mano, cada pie"
+      },
+      {
+       "id": "g7.3",
+       "lv": "*both* significa «ambos, los dos». Detrás, el sustantivo va en plural: *both hands* — las dos manos."
+      },
+      {
+       "id": "g7.4",
+       "lv": "«Todos» es *all*: *all the fingers* — todos los dedos."
+      }
+     ]
+    },
+    {
+     "title": "El plural con -s",
+     "items": [
+      {
+       "id": "g8.1",
+       "en": "the arm — the arms",
+       "lv": "el brazo — los brazos"
+      },
+      {
+       "id": "g8.2",
+       "en": "the hand — the hands",
+       "lv": "la mano — las manos"
+      },
+      {
+       "id": "g8.3",
+       "en": "the leg — the legs",
+       "lv": "la pierna — las piernas"
+      },
+      {
+       "id": "g8.4",
+       "en": "the toe — the toes",
+       "lv": "el dedo del pie — los dedos del pie"
+      }
+     ]
+    },
+    {
+     "title": "El plural irregular",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "A algunas palabras no se les añade -s, sino que cambia la palabra misma. Hay que aprenderlas."
+      },
+      {
+       "id": "g9.2",
+       "en": "the foot — the feet",
+       "lv": "el pie — los pies"
+      },
+      {
+       "id": "g9.3",
+       "en": "the tooth — the teeth",
+       "lv": "el diente — los dientes"
+      },
+      {
+       "id": "g9.4",
+       "en": "the man — the men",
+       "lv": "el hombre — los hombres"
+      },
+      {
+       "id": "g9.5",
+       "en": "the woman — the women",
+       "lv": "la mujer — las mujeres"
+      },
+      {
+       "id": "g9.6",
+       "en": "the child — the children",
+       "lv": "el niño — los niños"
+      }
+     ]
+    },
+    {
+     "title": "Una sola palabra para hombre y mujer",
+     "items": [
+      {
+       "id": "g10.1",
+       "lv": "En inglés, «profesor» y «profesora» son una misma palabra. También el plural es uno solo."
+      },
+      {
+       "id": "g10.2",
+       "en": "the teacher — the teachers",
+       "lv": "el profesor, la profesora — los profesores, las profesoras"
+      },
+      {
+       "id": "g10.3",
+       "en": "the pupil — the pupils",
+       "lv": "el alumno, la alumna — los alumnos, las alumnas"
+      },
+      {
+       "id": "g10.4",
+       "en": "the worker — the workers",
+       "lv": "el obrero, la obrera — los obreros, las obreras"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Ejercicio",
+   "intro": "Transforma la oración: yo → él → nosotros. Cambia también *my* → *his* → *our*.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "I raise my legs. → He raises his legs. → We raise our legs.",
+       "lv": "yo → él → nosotros"
+      },
+      {
+       "id": "u.2",
+       "en": "I raise my arms. → He raises his arms. → We raise our arms.",
+       "lv": "yo → él → nosotros"
+      },
+      {
+       "id": "u.3",
+       "en": "I take two steps. → He takes two steps. → We take two steps.",
+       "lv": "yo → él → nosotros"
+      },
+      {
+       "id": "u.4",
+       "en": "I stay standing. → He stays standing. → We stay standing.",
+       "lv": "yo → él → nosotros"
+      },
+      {
+       "id": "u.5",
+       "en": "I turn round. → He turns round. → We turn round.",
+       "lv": "yo → él → nosotros"
+      },
+      {
+       "id": "u.6",
+       "en": "I stretch out one arm. → He stretches out one arm. → We stretch out one arm.",
+       "lv": "yo → él → nosotros"
+      },
+      {
+       "id": "u.7",
+       "en": "I stretch out both arms. → He stretches out both arms. → We stretch out both arms.",
+       "lv": "yo → él → nosotros"
+      },
+      {
+       "id": "u.8",
+       "en": "I lower both arms. → He lowers both arms. → We lower both arms.",
+       "lv": "yo → él → nosotros"
+      },
+      {
+       "id": "u.9",
+       "en": "I turn my head to the left. → He turns his head to the left. → We turn our heads to the left.",
+       "lv": "yo → él → nosotros"
+      },
+      {
+       "id": "u.10",
+       "en": "I turn my head to the right. → He turns his head to the right. → We turn our heads to the right.",
+       "lv": "yo → él → nosotros"
+      },
+      {
+       "id": "u.11",
+       "en": "I hold my head straight. → He holds his head straight. → We hold our heads straight.",
+       "lv": "yo → él → nosotros"
+      },
+      {
+       "id": "u.12",
+       "en": "I breathe deeply. → He breathes deeply. → We breathe deeply.",
+       "lv": "yo → él → nosotros"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Traduce",
+   "intro": "Dilo en inglés. Después verás la respuesta en la tarjeta.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "¿Cuántos brazos tiene una persona?",
+       "en": "How many arms does a person have?",
+       "also": [
+        "How many arms has a person got?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "¿Cuántas piernas tienes?",
+       "en": "How many legs do you have?",
+       "also": [
+        "How many legs have you got?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "¿Cómo es la cabeza?",
+       "en": "What is the head like?",
+       "also": [
+        "What's the head like?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "¿Cómo es el tronco?",
+       "en": "What is the torso like?",
+       "also": [
+        "What's the torso like?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "¿Cómo es el brazo?",
+       "en": "What is the arm like?",
+       "also": [
+        "What's the arm like?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "¿Cómo es la pierna?",
+       "en": "What is the leg like?",
+       "also": [
+        "What's the leg like?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "El brazo es pequeño, pero la pierna es grande.",
+       "en": "The arm is small, but the leg is big."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "¿Dónde está el pecho?",
+       "en": "Where is the chest?",
+       "also": [
+        "Where's the chest?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "¿Dónde está la espalda?",
+       "en": "Where is the back?",
+       "also": [
+        "Where's the back?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "El pecho está delante, la espalda está detrás.",
+       "en": "The chest is in front; the back is behind."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "¿Cuántos dedos tiene la mano?",
+       "en": "How many fingers does the hand have?",
+       "also": [
+        "How many fingers does a hand have?",
+        "How many fingers has the hand got?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "La mano tiene cinco dedos.",
+       "en": "The hand has five fingers.",
+       "also": [
+        "A hand has five fingers."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "¿Cuántos dedos tienen dos manos?",
+       "en": "How many fingers do two hands have?",
+       "also": [
+        "How many fingers have two hands got?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Dos manos tienen diez dedos.",
+       "en": "Two hands have ten fingers."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "¿Qué tiene el dedo?",
+       "en": "What does the finger have?",
+       "also": [
+        "What does a finger have?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "El dedo tiene una uña.",
+       "en": "The finger has a nail.",
+       "also": [
+        "A finger has a nail."
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "¿Qué estás haciendo?",
+       "en": "What are you doing?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Me estoy cortando y limpiando las uñas.",
+       "en": "I am cutting and cleaning my nails.",
+       "also": [
+        "I'm cutting and cleaning my nails."
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "¿Qué está haciendo Paul?",
+       "en": "What is Paul doing?",
+       "also": [
+        "What's Paul doing?"
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Está haciendo gimnasia.",
+       "en": "He is doing exercises.",
+       "also": [
+        "He's doing exercises.",
+        "He is exercising."
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "¿Cómo están haciendo gimnasia?",
+       "en": "How are they doing their exercises?",
+       "also": [
+        "How are they doing exercises?",
+        "How are they exercising?"
+       ]
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Están levantando las piernas y los brazos.",
+       "en": "They are raising their legs and arms.",
+       "also": [
+        "They're raising their legs and arms.",
+        "They are raising their legs and their arms."
+       ]
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Están estirando los dos brazos.",
+       "en": "They are stretching out both arms.",
+       "also": [
+        "They're stretching out both arms."
+       ]
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Están bajando los dos brazos.",
+       "en": "They are lowering both arms.",
+       "also": [
+        "They're lowering both arms."
+       ]
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "Están girando la cabeza a la derecha.",
+       "en": "They are turning their heads to the right.",
+       "also": [
+        "They're turning their heads to the right."
+       ]
+      },
+      {
+       "id": "t.26",
+       "type": "translate",
+       "lv": "¿Quién está respirando hondo?",
+       "en": "Who is breathing deeply?",
+       "also": [
+        "Who's breathing deeply?"
+       ]
+      },
+      {
+       "id": "t.27",
+       "type": "translate",
+       "lv": "Peter y Anna están respirando hondo.",
+       "en": "Peter and Anna are breathing deeply."
+      },
+      {
+       "id": "t.28",
+       "type": "translate",
+       "lv": "¿Robert también está haciendo gimnasia?",
+       "en": "Is Robert doing exercises too?",
+       "also": [
+        "Is Robert also doing exercises?",
+        "Is Robert exercising too?"
+       ]
+      },
+      {
+       "id": "t.29",
+       "type": "translate",
+       "lv": "No, Robert y John no están haciendo gimnasia.",
+       "en": "No, Robert and John are not doing exercises.",
+       "also": [
+        "No, Robert and John aren't doing exercises.",
+        "No, Robert and John are not exercising."
+       ]
+      },
+      {
+       "id": "t.30",
+       "type": "translate",
+       "lv": "¡Robert, haz gimnasia!",
+       "en": "Robert, do your exercises!",
+       "also": [
+        "Robert, do exercises!",
+        "Robert, exercise!"
+       ]
+      },
+      {
+       "id": "t.31",
+       "type": "translate",
+       "lv": "¡Robert y John, haced gimnasia!",
+       "en": "Robert and John, do your exercises!",
+       "also": [
+        "Robert and John, do exercises!",
+        "Robert and John, exercise!"
+       ]
+      },
+      {
+       "id": "t.32",
+       "type": "translate",
+       "lv": "¡Señora Miller, haga gimnasia!",
+       "en": "Mrs Miller, do your exercises!",
+       "also": [
+        "Mrs Miller, please do your exercises!",
+        "Mrs Miller, do exercises!"
+       ]
+      },
+      {
+       "id": "t.33",
+       "type": "translate",
+       "lv": "¡Dad dos pasos y luego quedaos de pie!",
+       "en": "Take two steps and then stay standing!",
+       "also": [
+        "Take two steps and then stand still!"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

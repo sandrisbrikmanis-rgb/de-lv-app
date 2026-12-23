@@ -1,0 +1,393 @@
+{
+ "id": "pagePronouns",
+ "title": "Los pronombres",
+ "subtitle": "I, you, he …; me, you, him …; my, your, his …",
+ "intro": "Las formas de los pronombres: ¿quién? (sujeto), ¿qué? y ¿a quién? (complemento), la forma detrás de preposición y la posesión.",
+ "sections": [
+  {
+   "key": "kas",
+   "title": "¿Quién? — el sujeto",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.1",
+       "en": "I",
+       "lv": "yo",
+       "ipa": "ai"
+      },
+      {
+       "id": "n.2",
+       "en": "you",
+       "lv": "tú",
+       "ipa": "yu:"
+      },
+      {
+       "id": "n.3",
+       "en": "he",
+       "lv": "él",
+       "ipa": "ji:"
+      },
+      {
+       "id": "n.4",
+       "en": "she",
+       "lv": "ella",
+       "ipa": "shi:"
+      },
+      {
+       "id": "n.5",
+       "en": "it",
+       "lv": "él, ella, ello (una cosa, un animal)",
+       "ipa": "it"
+      },
+      {
+       "id": "n.6",
+       "en": "we",
+       "lv": "nosotros, nosotras",
+       "ipa": "ui:"
+      },
+      {
+       "id": "n.7",
+       "en": "you",
+       "lv": "vosotros, vosotras; usted, ustedes (de cortesía)",
+       "ipa": "yu:"
+      },
+      {
+       "id": "n.8",
+       "en": "they",
+       "lv": "ellos, ellas",
+       "ipa": "dhei"
+      },
+      {
+       "id": "n.9",
+       "lv": "*you* significa «tú», «vosotros», «vosotras» y también, en el trato de cortesía, «usted» y «ustedes». El significado se entiende por la situación."
+      },
+      {
+       "id": "n.10",
+       "lv": "*they* se dice de hombres, mujeres y cosas. En inglés no hay diferencia entre «ellos» y «ellas»."
+      },
+      {
+       "id": "n.11",
+       "lv": "Para las cosas se dice *it*, y no *he* ni *she*: *The table is low. It is brown.* — La mesa es baja. Es marrón."
+      },
+      {
+       "id": "n.12",
+       "lv": "*I* se escribe siempre con mayúscula, pero *you* en medio de la oración se escribe con minúscula, también en el trato de cortesía."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ko",
+   "title": "¿Qué? ¿A quién? — el complemento directo",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.1",
+       "en": "me",
+       "lv": "me",
+       "ipa": "mi:"
+      },
+      {
+       "id": "a.2",
+       "en": "you",
+       "lv": "te",
+       "ipa": "yu:"
+      },
+      {
+       "id": "a.3",
+       "en": "him",
+       "lv": "lo (a un hombre)",
+       "ipa": "jim"
+      },
+      {
+       "id": "a.4",
+       "en": "her",
+       "lv": "la (a una mujer)",
+       "ipa": "je:"
+      },
+      {
+       "id": "a.5",
+       "en": "it",
+       "lv": "lo, la (una cosa, un animal)",
+       "ipa": "it"
+      },
+      {
+       "id": "a.6",
+       "en": "us",
+       "lv": "nos",
+       "ipa": "as"
+      },
+      {
+       "id": "a.7",
+       "en": "you",
+       "lv": "vosotros, vosotras; usted, ustedes (de cortesía)",
+       "ipa": "yu:"
+      },
+      {
+       "id": "a.8",
+       "en": "them",
+       "lv": "los, las",
+       "ipa": "dhem"
+      },
+      {
+       "id": "a.9",
+       "lv": "*you* e *it* no cambian: son iguales como sujeto y como complemento."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kam",
+   "title": "¿A quién? — el complemento indirecto",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.0",
+       "lv": "En inglés las formas del complemento directo y del indirecto son iguales. *me* sirve para los dos, igual que «me» en español."
+      },
+      {
+       "id": "d.1",
+       "en": "me",
+       "lv": "me, a mí"
+      },
+      {
+       "id": "d.2",
+       "en": "you",
+       "lv": "te, a ti"
+      },
+      {
+       "id": "d.3",
+       "en": "him",
+       "lv": "le, a él"
+      },
+      {
+       "id": "d.4",
+       "en": "her",
+       "lv": "le, a ella"
+      },
+      {
+       "id": "d.5",
+       "en": "it",
+       "lv": "le (a una cosa, a un animal)"
+      },
+      {
+       "id": "d.6",
+       "en": "us",
+       "lv": "nos, a nosotros"
+      },
+      {
+       "id": "d.7",
+       "en": "you",
+       "lv": "os, a vosotros; le, les (a usted, a ustedes)"
+      },
+      {
+       "id": "d.8",
+       "en": "them",
+       "lv": "les, a ellos, a ellas"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "priev",
+   "title": "Detrás de preposición",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Detrás de preposición (*for*, *with*, *to*, *from* …) se usan las mismas formas: *me*, *him*, *her*, *us*, *them*."
+      },
+      {
+       "id": "p.1",
+       "en": "for me",
+       "lv": "me, a mí"
+      },
+      {
+       "id": "p.2",
+       "en": "for you",
+       "lv": "para ti, para vosotros, para usted, para ustedes"
+      },
+      {
+       "id": "p.3",
+       "en": "for him, for her",
+       "lv": "le, a él; le, a ella"
+      },
+      {
+       "id": "p.4",
+       "en": "for us",
+       "lv": "nos, a nosotros"
+      },
+      {
+       "id": "p.5",
+       "en": "for them",
+       "lv": "les, a ellos, a ellas"
+      },
+      {
+       "id": "p.6",
+       "en": "with me, with you",
+       "lv": "conmigo, contigo (lección 17)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "mans",
+   "title": "¿De quién? — la posesión",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "m.0",
+       "lv": "Estas palabras van delante del sustantivo y no cambian: *my book* — mi libro, *my books* — mis libros. Entonces no se usa artículo."
+      },
+      {
+       "id": "m.1",
+       "en": "my",
+       "lv": "mi, mis",
+       "ipa": "mai"
+      },
+      {
+       "id": "m.2",
+       "en": "your",
+       "lv": "tu, tus; vuestro, vuestra; su, sus (de usted, de ustedes)",
+       "ipa": "yo:"
+      },
+      {
+       "id": "m.3",
+       "en": "his",
+       "lv": "su, sus (de él)",
+       "ipa": "jiz"
+      },
+      {
+       "id": "m.4",
+       "en": "her",
+       "lv": "su, sus (de ella)",
+       "ipa": "je:"
+      },
+      {
+       "id": "m.5",
+       "en": "its",
+       "lv": "su, sus (de una cosa, de un animal)",
+       "ipa": "its"
+      },
+      {
+       "id": "m.6",
+       "en": "our",
+       "lv": "nuestro, nuestra",
+       "ipa": "aua"
+      },
+      {
+       "id": "m.7",
+       "en": "their",
+       "lv": "su, sus (de ellos, de ellas)",
+       "ipa": "dhea"
+      },
+      {
+       "id": "m.8",
+       "lv": "*her* tiene tres significados: «la», «le» y «su». *I see her.* — La veo. *I am helping her.* — Le estoy ayudando (a ella). *her book* — su libro"
+      },
+      {
+       "id": "m.9",
+       "lv": "No confundas: *its* — su, sus; *it's* = *it is* — es, está."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izvele",
+   "title": "¿Cómo elegir la forma?",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.1",
+       "en": "I, he, she, we, they",
+       "lv": "¿quién lo hace? — sujeto, delante del verbo"
+      },
+      {
+       "id": "k.2",
+       "en": "me, him, her, us, them",
+       "lv": "¿qué?, ¿a quién? — complemento, detrás del verbo o de una preposición"
+      },
+      {
+       "id": "k.3",
+       "en": "my, his, her, our, their",
+       "lv": "¿de quién? — posesión, delante del sustantivo"
+      },
+      {
+       "id": "k.4",
+       "lv": "En inglés el sujeto no se puede omitir (salvo en el imperativo: *Come!*): *I am singing.* — Estoy cantando."
+      },
+      {
+       "id": "k.5",
+       "lv": "El complemento va detrás del verbo, y no delante: *I see you.* — Te veo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "piemeri",
+   "title": "Ejemplos",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e.1",
+       "en": "I see you.",
+       "lv": "Te veo."
+      },
+      {
+       "id": "e.2",
+       "en": "I see him.",
+       "lv": "Lo veo (a él)."
+      },
+      {
+       "id": "e.3",
+       "en": "I see her.",
+       "lv": "La veo (a ella)."
+      },
+      {
+       "id": "e.4",
+       "en": "I am helping you.",
+       "lv": "Te estoy ayudando."
+      },
+      {
+       "id": "e.5",
+       "en": "I am giving him a book.",
+       "lv": "Le estoy dando un libro (a él)."
+      },
+      {
+       "id": "e.6",
+       "en": "We thank you.",
+       "lv": "Os damos las gracias."
+      },
+      {
+       "id": "e.7",
+       "en": "I like soup.",
+       "lv": "Me gusta la sopa."
+      },
+      {
+       "id": "e.9",
+       "en": "We like you.",
+       "lv": "Nos gustáis."
+      },
+      {
+       "id": "e.8",
+       "lv": "Cuidado con *like*: en español se dice «me gusta», pero en inglés el sujeto es *I*, y no *me*."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

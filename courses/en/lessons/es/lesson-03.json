@@ -1,0 +1,591 @@
+{
+ "id": "lesson3",
+ "title": "Lección 3",
+ "subtitle": "Diálogos, palabras, pronunciación, gramática y «Traduce»",
+ "intro": "Tercera lección: diálogos, palabras, pronunciación, gramática y traducción.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Diálogos / oraciones",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Who is doing sums and drawing? We are doing sums and drawing.",
+       "lv": "¿Quién está haciendo cuentas y dibujando? Nosotros estamos haciendo cuentas y dibujando."
+      },
+      {
+       "id": "d.2",
+       "en": "Who is coming? Paul and Anna are coming.",
+       "lv": "¿Quién viene? Vienen Paul y Anna."
+      },
+      {
+       "id": "d.3",
+       "en": "What is here? There is a table here.",
+       "lv": "¿Qué hay aquí? Aquí hay una mesa."
+      },
+      {
+       "id": "d.4",
+       "en": "What is there? There is a bench there.",
+       "lv": "¿Qué hay allí? Allí hay un banco."
+      },
+      {
+       "id": "d.5",
+       "en": "What is here? There is a book here.",
+       "lv": "¿Qué hay aquí? Aquí hay un libro."
+      },
+      {
+       "id": "d.6",
+       "en": "What is there? There is an exercise book there.",
+       "lv": "¿Qué hay allí? Allí hay un cuaderno."
+      },
+      {
+       "id": "d.7",
+       "en": "What is hanging here? A picture is hanging here.",
+       "lv": "¿Qué cuelga aquí? Aquí cuelga un cuadro."
+      },
+      {
+       "id": "d.8",
+       "en": "What is hanging there? A board is hanging there.",
+       "lv": "¿Qué cuelga allí? Allí cuelga una pizarra."
+      },
+      {
+       "id": "d.9",
+       "en": "What is the book like? The book is thick.",
+       "lv": "¿Cómo es el libro? El libro es grueso."
+      },
+      {
+       "id": "d.10",
+       "en": "What is the exercise book like? The exercise book is thin.",
+       "lv": "¿Cómo es el cuaderno? El cuaderno es fino."
+      },
+      {
+       "id": "d.11",
+       "en": "What is the bench like? The bench is low.",
+       "lv": "¿Cómo es el banco? El banco es bajo."
+      },
+      {
+       "id": "d.12",
+       "en": "What is the table like? The table is high.",
+       "lv": "¿Cómo es la mesa? La mesa es alta."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Palabras",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "who",
+       "lv": "quién (para personas)",
+       "ipa": "ju:"
+      },
+      {
+       "id": "v.2",
+       "en": "what",
+       "lv": "qué (para cosas)",
+       "ipa": "uot"
+      },
+      {
+       "id": "v.3",
+       "en": "here",
+       "lv": "aquí",
+       "ipa": "jia"
+      },
+      {
+       "id": "v.4",
+       "en": "there",
+       "lv": "allí",
+       "ipa": "dhea"
+      },
+      {
+       "id": "v.5",
+       "en": "the table",
+       "lv": "la mesa",
+       "ipa": "dhe TEIbl"
+      },
+      {
+       "id": "v.6",
+       "en": "a table",
+       "lv": "la mesa",
+       "ipa": "e TEIbl"
+      },
+      {
+       "id": "v.7",
+       "en": "the bench",
+       "lv": "el banco (para sentarse)",
+       "ipa": "dhe bench"
+      },
+      {
+       "id": "v.8",
+       "en": "a bench",
+       "lv": "el banco (para sentarse)",
+       "ipa": "e bench"
+      },
+      {
+       "id": "v.9",
+       "en": "there is",
+       "lv": "hay",
+       "ipa": "dhear iz"
+      },
+      {
+       "id": "v.10",
+       "en": "is there a book here?",
+       "lv": "¿hay un libro aquí?",
+       "ipa": "iz dhear e buk jia"
+      },
+      {
+       "id": "v.11",
+       "en": "the book",
+       "lv": "el libro",
+       "ipa": "dhe buk"
+      },
+      {
+       "id": "v.12",
+       "en": "a book",
+       "lv": "el libro",
+       "ipa": "e buk"
+      },
+      {
+       "id": "v.13",
+       "en": "hang",
+       "lv": "colgar, estar colgado",
+       "ipa": "jäng"
+      },
+      {
+       "id": "v.14",
+       "en": "hangs",
+       "lv": "cuelga",
+       "ipa": "jängz"
+      },
+      {
+       "id": "v.15",
+       "en": "the picture",
+       "lv": "el cuadro, la imagen",
+       "ipa": "dhe PIKcha"
+      },
+      {
+       "id": "v.16",
+       "en": "a picture",
+       "lv": "el cuadro, la imagen",
+       "ipa": "e PIKcha"
+      },
+      {
+       "id": "v.17",
+       "en": "the board",
+       "lv": "la pizarra",
+       "ipa": "dhe bo:d"
+      },
+      {
+       "id": "v.18",
+       "en": "a board",
+       "lv": "la pizarra",
+       "ipa": "e bo:d"
+      },
+      {
+       "id": "v.19",
+       "en": "what is it like?",
+       "lv": "¿cómo es?",
+       "ipa": "uot iz it laik"
+      },
+      {
+       "id": "v.20",
+       "en": "is",
+       "lv": "es, está",
+       "ipa": "iz"
+      },
+      {
+       "id": "v.21",
+       "en": "thick",
+       "lv": "grueso, gordo",
+       "ipa": "thik"
+      },
+      {
+       "id": "v.22",
+       "en": "the exercise book",
+       "lv": "el cuaderno",
+       "ipa": "dhi: EKsesaiz buk"
+      },
+      {
+       "id": "v.23",
+       "en": "an exercise book",
+       "lv": "el cuaderno",
+       "ipa": "en EKsesaiz buk"
+      },
+      {
+       "id": "v.24",
+       "en": "thin",
+       "lv": "fino, delgado",
+       "ipa": "thin"
+      },
+      {
+       "id": "v.25",
+       "en": "low",
+       "lv": "bajo",
+       "ipa": "lou"
+      },
+      {
+       "id": "v.26",
+       "en": "high",
+       "lv": "alto",
+       "ipa": "jai"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronunciación",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Las letras th tienen dos sonidos. En ambos casos la punta de la lengua toca los dientes de arriba. Sin voz, como la z de «zapato» en casi toda España: *thick* (thik), *thin* (thin). Con voz, como la d de «cada»: *the* (dhe), *there* (dhea)."
+      },
+      {
+       "id": "i.2",
+       "lv": "La letra h al principio de palabra normalmente se pronuncia, a diferencia de la h española. Es un soplo de aire suave, que entre paréntesis escribimos con j: *here* (jia), *hang* (jäng). En *who* no se pronuncia la letra w: (ju:)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Las letras gh de *high* no se pronuncian: (jai)."
+      },
+      {
+       "id": "i.4",
+       "lv": "En la pronunciación británica, la letra r no se oye al final de palabra ni delante de consonante: *here* (jia), *board* (bo:d). Si la palabra siguiente empieza por vocal, la r se oye: *there is* (dhear iz)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramática",
+   "groups": [
+    {
+     "title": "1. El sujeto",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "El sujeto responde a la pregunta *who?* o *what?* Con *who* se pregunta por personas, y con *what*, por cosas."
+      },
+      {
+       "id": "g1.2",
+       "en": "Who is singing? — She is singing.",
+       "lv": "¿Quién está cantando? — Ella está cantando."
+      },
+      {
+       "id": "g1.3",
+       "en": "What is here? — There is a book here.",
+       "lv": "¿Qué hay aquí? — Aquí hay un libro."
+      }
+     ]
+    },
+    {
+     "title": "2. Los artículos",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "En inglés los sustantivos no tienen género. Delante del sustantivo suele ir un artículo, que tampoco cambia según el género. El artículo determinado es *the* (el, la, los, las), y el indeterminado, *a* o *an* (un, una)."
+      },
+      {
+       "id": "g2.2",
+       "en": "the book — the books",
+       "lv": "artículo determinado: el libro — los libros"
+      },
+      {
+       "id": "g2.3",
+       "en": "the table — the tables",
+       "lv": "artículo determinado: la mesa — las mesas"
+      },
+      {
+       "id": "g2.4",
+       "en": "a book — some books",
+       "lv": "artículo indeterminado: un libro — unos libros"
+      },
+      {
+       "id": "g2.5",
+       "en": "an exercise book — some exercise books",
+       "lv": "*an* se usa delante de vocal: un cuaderno — unos cuadernos"
+      },
+      {
+       "id": "g2.6",
+       "lv": "*a* y *an* se usan solo en singular. Más sobre los artículos, en la página de gramática «Los artículos»."
+      }
+     ]
+    },
+    {
+     "title": "3. Los nombres propios",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Delante de los nombres de persona no se pone artículo."
+      },
+      {
+       "id": "g3.2",
+       "en": "Jack is playing, but Mary is singing.",
+       "lv": "Jack está jugando, pero Mary está cantando."
+      }
+     ]
+    },
+    {
+     "title": "4. El lugar del verbo",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "En la oración enunciativa va primero el sujeto y después el verbo. Las palabras *here* y *there* (aquí y allí) suelen ponerse al final de la oración."
+      },
+      {
+       "id": "g4.2",
+       "en": "A picture is hanging here.",
+       "lv": "Aquí cuelga un cuadro."
+      },
+      {
+       "id": "g4.3",
+       "en": "The picture is hanging here.",
+       "lv": "El cuadro cuelga aquí."
+      }
+     ]
+    },
+    {
+     "title": "5. *there is* y *there are*",
+     "id": "g-there",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Para decir que en un lugar existe o se encuentra algo, en inglés se usa normalmente *there is*, igual que en español se usa «hay»."
+      },
+      {
+       "id": "g5.2",
+       "en": "There is a table here.",
+       "lv": "Aquí hay una mesa."
+      },
+      {
+       "id": "g5.3",
+       "en": "There is a book here.",
+       "lv": "Aquí hay un libro."
+      },
+      {
+       "id": "g5.4",
+       "lv": "La palabra *there* al principio de la oración no significa «allí». Si quieres decir «allí», al final de la oración se pone otro *there*: *There is a bench there.* — Allí hay un banco."
+      },
+      {
+       "id": "g5.5",
+       "lv": "Si la cosa está colgada, se puede decir *is hanging*."
+      },
+      {
+       "id": "g5.6",
+       "en": "A board is hanging there.",
+       "lv": "Allí cuelga una pizarra."
+      },
+      {
+       "id": "g5.7",
+       "lv": "Detrás de *there is* se usa normalmente *a* o *an*, y no *the*. En plural se dice *there are*, aunque en español «hay» no cambia: *There are two books here.* — Aquí hay dos libros."
+      },
+      {
+       "id": "g5.8",
+       "lv": "En la pregunta, *is* y *are* van en primer lugar: *Is there a book here?* — ¿Hay un libro aquí?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Traduce",
+   "intro": "Di en inglés qué ocurre justo ahora. Después verás la respuesta en la tarjeta.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "¿Estás haciendo cuentas?",
+       "en": "Are you doing sums?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "No, no estoy haciendo cuentas, estoy dibujando.",
+       "en": "No, I am not doing sums; I am drawing.",
+       "also": [
+        "No, I'm not doing sums; I'm drawing."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "¿Qué hay allí? (una cosa)",
+       "en": "What is there?",
+       "also": [
+        "What's there?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Allí hay una mesa.",
+       "en": "There is a table there.",
+       "also": [
+        "There's a table there."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "¿Qué hay aquí? (una cosa)",
+       "en": "What is here?",
+       "also": [
+        "What's here?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Aquí hay un libro.",
+       "en": "There is a book here.",
+       "also": [
+        "There's a book here.",
+        "Here is a book.",
+        "Here's a book."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "¿Es fino el libro?",
+       "en": "Is the book thin?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "No, el libro es grueso.",
+       "en": "No, the book is thick."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "¿Qué es fino?",
+       "en": "What is thin?",
+       "also": [
+        "What's thin?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "El cuaderno es fino.",
+       "en": "The exercise book is thin."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "¿Cómo es el banco?",
+       "en": "What is the bench like?",
+       "also": [
+        "What's the bench like?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "El banco es bajo.",
+       "en": "The bench is low."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "¿Cómo es la mesa?",
+       "en": "What is the table like?",
+       "also": [
+        "What's the table like?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "La mesa es alta.",
+       "en": "The table is high."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "¿Hay un cuaderno allí?",
+       "en": "Is there an exercise book there?"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Sí, allí hay un cuaderno.",
+       "en": "Yes, there is an exercise book there.",
+       "also": [
+        "Yes, there's an exercise book there."
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "¿Viene Paul?",
+       "en": "Is Paul coming?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "No, Paul no viene, está de pie.",
+       "en": "No, Paul is not coming; he is standing.",
+       "also": [
+        "No, Paul isn't coming; he's standing."
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "¿Qué cuelga aquí?",
+       "en": "What is hanging here?",
+       "also": [
+        "What's hanging here?"
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Aquí cuelga un cuadro.",
+       "en": "A picture is hanging here.",
+       "also": [
+        "There is a picture hanging here.",
+        "There's a picture hanging here."
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "¿Qué cuelga allí?",
+       "en": "What is hanging there?",
+       "also": [
+        "What's hanging there?"
+       ]
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Allí cuelga una pizarra.",
+       "en": "A board is hanging there.",
+       "also": [
+        "There is a board hanging there.",
+        "There's a board hanging there."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
