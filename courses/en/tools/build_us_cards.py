@@ -8,8 +8,9 @@ d={'us':dic('en_US'),'gb':dic('en_GB')};OK=set('seize seized Seize seizes Wi Fi 
 def err(*a):
     global E;E+=1;print('E',*a)
 for b in sys.argv[1:]:
-    src=re.split(r'(?m)^(?=@ )',open(f'cards/txt/{b}.txt').read())[1:]
-    for v,dd in(('us','labojumi'),('gb','gb-labojumi')):
+    # papildus = kartītes vārdiem, kas ir tikai ASV kursā
+    src=re.split(r'(?m)^(?=@ )',open('variants/us/cards/papildus.txt' if b=='papildus' else f'cards/txt/{b}.txt').read())[1:]
+    for v,dd in(('us','labojumi'),)if b=='papildus' else(('us','labojumi'),('gb','gb-labojumi')):
         p=f'variants/us/cards/{dd}/{b}.tsv';R={}
         for i,l in enumerate(open(p) if os.path.exists(p) else [],1):
             x=l.rstrip('\n').split('\t')

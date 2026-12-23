@@ -1,0 +1,464 @@
+[
+ {
+  "id": "a2:423",
+  "level": "A2",
+  "en": "recognise",
+  "type": "POLY",
+  "translation": "Atpazīt • Atzīt",
+  "forms": [
+   "recognise",
+   "recognised"
+  ],
+  "explanation": [
+   "Galvenā doma: recognise ir atpazīt to, ko jau esi redzējis vai dzirdējis. Oficiālā valodā tas nozīmē atzīt.",
+   "Atpazīt var cilvēku, balsi, dziesmu vai vietu: recognise a voice — atpazīt balsi.",
+   "Atzīt var valsti, diplomu vai kāda darbu: be recognised as — būt atzītam par."
+  ],
+  "examples": [
+   {
+    "en": "I didn't recognise you without your glasses.",
+    "lv": "Bez brillēm es tevi neatpazinu."
+   },
+   {
+    "en": "Many countries recognised the new state.",
+    "lv": "Daudzas valstis atzina jauno valsti."
+   },
+   {
+    "en": "She recognised the song at once.",
+    "lv": "Viņa uzreiz atpazina dziesmu."
+   },
+   {
+    "en": "He is recognised as a great doctor.",
+    "lv": "Viņš ir atzīts par izcilu ārstu."
+   },
+   {
+    "en": "My dog recognises my steps.",
+    "lv": "Mans suns atpazīst manus soļus."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "know",
+    "meaning": "pazīt, zināt",
+    "example": "I know this street well. – Es labi pazīstu šo ielu."
+   },
+   {
+    "word": "admit",
+    "meaning": "atzīt (kļūdu)",
+    "example": "He admitted his mistake. – Viņš atzina savu kļūdu."
+   },
+   {
+    "word": "remember",
+    "meaning": "atcerēties",
+    "example": "Do you remember her name? – Vai tu atceries viņas vārdu?"
+   }
+  ],
+  "tip": [
+   "Ja aiz vārda ir cilvēks, seja, balss vai dziesma, tas ir atpazīt; ja valsts, diploms vai tiesības — atzīt.",
+   "Lietvārds ir recognition — atpazīšana vai atzinība."
+  ],
+  "important": [
+   "Ja kādu pazīsti jau sen, saki know. Recognise ir īss brīdis, kad saproti, kas tas ir.",
+   "Savu kļūdu atzīst ar admit, nevis recognise."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "recognise"
+     ],
+     "purple": [
+      "atpazīt",
+      "atzīt"
+     ]
+    },
+    {
+     "blue": [
+      "recognise a voice"
+     ],
+     "purple": [
+      "Atpazīt",
+      "atpazīt"
+     ]
+    },
+    {
+     "blue": [
+      "be recognised as"
+     ],
+     "purple": [
+      "Atzīt",
+      "atzītam"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "en": {
+      "blue": [
+       "recognise"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "neatpazinu"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "recognised"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "atzina"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "recognised"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "atpazina"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "recognised"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "atzīts"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "recognises"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "atpazīst"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "know"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pazīt, zināt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "admit"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "atzīt (kļūdu)"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "remember"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "atcerēties"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "atpazīt",
+      "atzīt"
+     ]
+    },
+    {
+     "blue": [
+      "recognition"
+     ],
+     "purple": [
+      "atpazīšana",
+      "atzinība"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "know",
+      "Recognise"
+     ]
+    },
+    {
+     "blue": [
+      "admit",
+      "recognise"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:423",
+  "level": "A2",
+  "en": "realise",
+  "type": "POLY",
+  "translation": "Saprast • Īstenot",
+  "forms": [
+   "realise",
+   "realised"
+  ],
+  "explanation": [
+   "Galvenā doma: realise ir pēkšņi saprast, aptvert kaut ko. Par sapni vai plānu tas nozīmē īstenot.",
+   "Nozīmē saprast aiz tā bieži ir that: I realised that I was late. — Es sapratu, ka kavēju.",
+   "Īstenot parasti ir ar dream, plan vai goal: realise a dream — īstenot sapni."
+  ],
+  "examples": [
+   {
+    "en": "I realised that I had no money with me.",
+    "lv": "Es sapratu, ka man nav līdzi naudas."
+   },
+   {
+    "en": "She realised her dream and opened a café.",
+    "lv": "Viņa īstenoja savu sapni un atvēra kafejnīcu."
+   },
+   {
+    "en": "Do you realise how dangerous this is?",
+    "lv": "Vai tu saproti, cik tas ir bīstami?"
+   },
+   {
+    "en": "They worked for years to realise their plans.",
+    "lv": "Viņi strādāja gadiem ilgi, lai īstenotu savus plānus."
+   },
+   {
+    "en": "He didn't realise it was Sunday.",
+    "lv": "Viņš neaptvēra, ka ir svētdiena."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "understand",
+    "meaning": "saprast (valodu, skaidrojumu)",
+    "example": "I don't understand this question. – Es nesaprotu šo jautājumu."
+   },
+   {
+    "word": "notice",
+    "meaning": "pamanīt",
+    "example": "Did you notice her new shoes? – Vai tu pamanīji viņas jaunās kurpes?"
+   },
+   {
+    "word": "come true",
+    "meaning": "piepildīties",
+    "example": "My dream came true. – Mans sapnis piepildījās."
+   }
+  ],
+  "tip": [
+   "Ja aiz vārda ir that, how vai why, tas ir saprast; ja dream vai plan — īstenot.",
+   "Suddenly I realised ir bieža frāze: pēkšņi es sapratu."
+  ],
+  "important": [
+   "Valodu vai uzdevumu saprot ar understand, nevis realise.",
+   "Ikdienā par sapni biežāk saka My dream came true. Realise a dream skan oficiālāk."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "realise"
+     ],
+     "purple": [
+      "saprast",
+      "īstenot"
+     ]
+    },
+    {
+     "blue": [
+      "that",
+      "I realised that I was late."
+     ],
+     "purple": [
+      "saprast",
+      "sapratu"
+     ]
+    },
+    {
+     "blue": [
+      "dream",
+      "plan",
+      "goal",
+      "realise a dream"
+     ],
+     "purple": [
+      "Īstenot",
+      "īstenot"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "en": {
+      "blue": [
+       "realised"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sapratu"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "realised"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "īstenoja"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "realise"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "saproti"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "realise"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "īstenotu"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "realise"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "neaptvēra"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "understand"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "saprast (valodu, skaidrojumu)"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "notice"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pamanīt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "come true"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "piepildīties"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "that",
+      "how",
+      "why",
+      "dream",
+      "plan"
+     ],
+     "purple": [
+      "saprast",
+      "īstenot"
+     ]
+    },
+    {
+     "blue": [
+      "Suddenly I realised"
+     ],
+     "purple": [
+      "sapratu"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "understand",
+      "realise"
+     ]
+    },
+    {
+     "blue": [
+      "My dream came true",
+      "Realise a dream"
+     ]
+    }
+   ]
+  }
+ }
+]

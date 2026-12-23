@@ -275232,6 +275232,2838 @@
 ]
 },
 {
+"id": "a2:423",
+"level": "A2",
+"en": "recognize",
+"type": "POLY",
+"translation": "Atpazīt • Atzīt",
+"forms": [
+"recognize",
+"recognized"
+],
+"explanation": [
+"Galvenā doma: recognize ir atpazīt to, ko jau esi redzējis vai dzirdējis. Oficiālā valodā tas nozīmē atzīt.",
+"Atpazīt var cilvēku, balsi, dziesmu vai vietu: recognize a voice — atpazīt balsi.",
+"Atzīt var valsti, diplomu vai kāda darbu: be recognized as — būt atzītam par."
+],
+"examples": [
+{
+"en": "I didn't recognize you without your glasses.",
+"lv": "Bez brillēm es tevi neatpazinu."
+},
+{
+"en": "Many countries recognized the new state.",
+"lv": "Daudzas valstis atzina jauno valsti."
+},
+{
+"en": "She recognized the song at once.",
+"lv": "Viņa uzreiz atpazina dziesmu."
+},
+{
+"en": "He is recognized as a great doctor.",
+"lv": "Viņš ir atzīts par izcilu ārstu."
+},
+{
+"en": "My dog recognizes my steps.",
+"lv": "Mans suns atpazīst manus soļus."
+}
+],
+"comparison": [
+{
+"word": "know",
+"meaning": "pazīt, zināt",
+"example": "I know this street well. – Es labi pazīstu šo ielu."
+},
+{
+"word": "admit",
+"meaning": "atzīt (kļūdu)",
+"example": "He admitted his mistake. – Viņš atzina savu kļūdu."
+},
+{
+"word": "remember",
+"meaning": "atcerēties",
+"example": "Do you remember her name? – Vai tu atceries viņas vārdu?"
+}
+],
+"tip": [
+"Ja aiz vārda ir cilvēks, seja, balss vai dziesma, tas ir atpazīt; ja valsts, diploms vai tiesības — atzīt.",
+"Lietvārds ir recognition — atpazīšana vai atzinība."
+],
+"important": [
+"Ja kādu pazīsti jau sen, saki know. Recognize ir īss brīdis, kad saproti, kas tas ir.",
+"Savu kļūdu atzīst ar admit, nevis recognize."
+],
+"check": "",
+"sectionAccents": {
+"explanation": [
+{
+"blue": [
+"recognize"
+],
+"purple": [
+"atpazīt",
+"atzīt"
+]
+},
+{
+"blue": [
+"recognize a voice"
+],
+"purple": [
+"Atpazīt",
+"atpazīt"
+]
+},
+{
+"blue": [
+"be recognized as"
+],
+"purple": [
+"Atzīt",
+"atzītam"
+]
+}
+],
+"examples": [
+{
+"en": {
+"blue": [
+"recognize"
+]
+},
+"lv": {
+"purple": [
+"neatpazinu"
+]
+}
+},
+{
+"en": {
+"blue": [
+"recognized"
+]
+},
+"lv": {
+"purple": [
+"atzina"
+]
+}
+},
+{
+"en": {
+"blue": [
+"recognized"
+]
+},
+"lv": {
+"purple": [
+"atpazina"
+]
+}
+},
+{
+"en": {
+"blue": [
+"recognized"
+]
+},
+"lv": {
+"purple": [
+"atzīts"
+]
+}
+},
+{
+"en": {
+"blue": [
+"recognizes"
+]
+},
+"lv": {
+"purple": [
+"atpazīst"
+]
+}
+}
+],
+"comparison": [
+{
+"word": {
+"green": [
+"know"
+]
+},
+"meaning": {
+"purple": [
+"pazīt, zināt"
+]
+}
+},
+{
+"word": {
+"green": [
+"admit"
+]
+},
+"meaning": {
+"purple": [
+"atzīt (kļūdu)"
+]
+}
+},
+{
+"word": {
+"green": [
+"remember"
+]
+},
+"meaning": {
+"purple": [
+"atcerēties"
+]
+}
+}
+],
+"tip": [
+{
+"purple": [
+"atpazīt",
+"atzīt"
+]
+},
+{
+"blue": [
+"recognition"
+],
+"purple": [
+"atpazīšana",
+"atzinība"
+]
+}
+],
+"important": [
+{
+"blue": [
+"know",
+"Recognize"
+]
+},
+{
+"blue": [
+"admit",
+"recognize"
+]
+}
+]
+},
+"ids": [
+"a2:423"
+]
+},
+{
+"id": "a2:423",
+"level": "A2",
+"en": "realize",
+"type": "POLY",
+"translation": "Saprast • Īstenot",
+"forms": [
+"realize",
+"realized"
+],
+"explanation": [
+"Galvenā doma: realize ir pēkšņi saprast, aptvert kaut ko. Par sapni vai plānu tas nozīmē īstenot.",
+"Nozīmē saprast aiz tā bieži ir that: I realized that I was late. — Es sapratu, ka kavēju.",
+"Īstenot parasti ir ar dream, plan vai goal: realize a dream — īstenot sapni."
+],
+"examples": [
+{
+"en": "I realized that I had no money with me.",
+"lv": "Es sapratu, ka man nav līdzi naudas."
+},
+{
+"en": "She realized her dream and opened a café.",
+"lv": "Viņa īstenoja savu sapni un atvēra kafejnīcu."
+},
+{
+"en": "Do you realize how dangerous this is?",
+"lv": "Vai tu saproti, cik tas ir bīstami?"
+},
+{
+"en": "They worked for years to realize their plans.",
+"lv": "Viņi strādāja gadiem ilgi, lai īstenotu savus plānus."
+},
+{
+"en": "He didn't realize it was Sunday.",
+"lv": "Viņš neaptvēra, ka ir svētdiena."
+}
+],
+"comparison": [
+{
+"word": "understand",
+"meaning": "saprast (valodu, skaidrojumu)",
+"example": "I don't understand this question. – Es nesaprotu šo jautājumu."
+},
+{
+"word": "notice",
+"meaning": "pamanīt",
+"example": "Did you notice her new shoes? – Vai tu pamanīji viņas jaunās kurpes?"
+},
+{
+"word": "come true",
+"meaning": "piepildīties",
+"example": "My dream came true. – Mans sapnis piepildījās."
+}
+],
+"tip": [
+"Ja aiz vārda ir that, how vai why, tas ir saprast; ja dream vai plan — īstenot.",
+"Suddenly I realized ir bieža frāze: pēkšņi es sapratu."
+],
+"important": [
+"Valodu vai uzdevumu saprot ar understand, nevis realize.",
+"Ikdienā par sapni biežāk saka My dream came true. Realize a dream skan oficiālāk."
+],
+"check": "",
+"sectionAccents": {
+"explanation": [
+{
+"blue": [
+"realize"
+],
+"purple": [
+"saprast",
+"īstenot"
+]
+},
+{
+"blue": [
+"that",
+"I realized that I was late."
+],
+"purple": [
+"saprast",
+"sapratu"
+]
+},
+{
+"blue": [
+"dream",
+"plan",
+"goal",
+"realize a dream"
+],
+"purple": [
+"Īstenot",
+"īstenot"
+]
+}
+],
+"examples": [
+{
+"en": {
+"blue": [
+"realized"
+]
+},
+"lv": {
+"purple": [
+"sapratu"
+]
+}
+},
+{
+"en": {
+"blue": [
+"realized"
+]
+},
+"lv": {
+"purple": [
+"īstenoja"
+]
+}
+},
+{
+"en": {
+"blue": [
+"realize"
+]
+},
+"lv": {
+"purple": [
+"saproti"
+]
+}
+},
+{
+"en": {
+"blue": [
+"realize"
+]
+},
+"lv": {
+"purple": [
+"īstenotu"
+]
+}
+},
+{
+"en": {
+"blue": [
+"realize"
+]
+},
+"lv": {
+"purple": [
+"neaptvēra"
+]
+}
+}
+],
+"comparison": [
+{
+"word": {
+"green": [
+"understand"
+]
+},
+"meaning": {
+"purple": [
+"saprast (valodu, skaidrojumu)"
+]
+}
+},
+{
+"word": {
+"green": [
+"notice"
+]
+},
+"meaning": {
+"purple": [
+"pamanīt"
+]
+}
+},
+{
+"word": {
+"green": [
+"come true"
+]
+},
+"meaning": {
+"purple": [
+"piepildīties"
+]
+}
+}
+],
+"tip": [
+{
+"blue": [
+"that",
+"how",
+"why",
+"dream",
+"plan"
+],
+"purple": [
+"saprast",
+"īstenot"
+]
+},
+{
+"blue": [
+"Suddenly I realized"
+],
+"purple": [
+"sapratu"
+]
+}
+],
+"important": [
+{
+"blue": [
+"understand",
+"realize"
+]
+},
+{
+"blue": [
+"My dream came true",
+"Realize a dream"
+]
+}
+]
+},
+"ids": [
+"a2:423"
+]
+},
+{
+"id": "b2:1069",
+"level": "B2",
+"en": "hood",
+"type": "POLY",
+"translation": "Kapuce • Motora pārsegs",
+"forms": [
+"hood"
+],
+"explanation": [
+"Galvenā doma: hood kaut ko apsedz no augšas: galvu — kapuce, automašīnas dzinēju — motora pārsegs.",
+"Kapuce ir pie jakas vai džempera. Džemperis ar kapuci ir a hoodie.",
+"Motora pārsegu paceļ, lai pārbaudītu dzinēju: under the hood — zem motora pārsega."
+],
+"examples": [
+{
+"en": "Put your hood up, it's raining.",
+"lv": "Uzvelc kapuci, līst."
+},
+{
+"en": "Smoke came from under the hood.",
+"lv": "No motora pārsega apakšas nāca dūmi."
+},
+{
+"en": "This coat has a warm hood.",
+"lv": "Šim mētelim ir silta kapuce."
+},
+{
+"en": "He opened the hood and checked the oil.",
+"lv": "Viņš atvēra motora pārsegu un pārbaudīja eļļu."
+},
+{
+"en": "The cat is sleeping on the hood of our car.",
+"lv": "Kaķis guļ uz mūsu mašīnas motora pārsega."
+}
+],
+"comparison": [
+{
+"word": "trunk",
+"meaning": "bagāžnieks; stumbrs",
+"example": "The bags are in the trunk. – Somas ir bagāžniekā."
+},
+{
+"word": "hat",
+"meaning": "cepure",
+"example": "Wear a hat in the sun. – Saulē valkā cepuri."
+},
+{
+"word": "cap",
+"meaning": "cepure ar nagu",
+"example": "He lost his baseball cap. – Viņš pazaudēja savu beisbola cepuri."
+}
+],
+"tip": [
+"Ar jacket, coat vai sweater tā ir kapuce, ar car, engine vai truck — motora pārsegs.",
+"Virtuvē range hood ir tvaika nosūcējs virs plīts."
+],
+"important": [
+"Britu angļu valodā motora pārsegs ir bonnet, nevis hood.",
+"Motora pārsegs ir priekšā, bagāžnieks aizmugurē: hood – trunk."
+],
+"check": "",
+"sectionAccents": {
+"explanation": [
+{
+"blue": [
+"hood"
+],
+"purple": [
+"kapuce",
+"motora pārsegs"
+]
+},
+{
+"blue": [
+"a hoodie"
+],
+"purple": [
+"Kapuce",
+"kapuci"
+]
+},
+{
+"blue": [
+"under the hood"
+],
+"purple": [
+"Motora pārsegu",
+"motora pārsega"
+]
+}
+],
+"examples": [
+{
+"en": {
+"blue": [
+"hood"
+]
+},
+"lv": {
+"purple": [
+"kapuci"
+]
+}
+},
+{
+"en": {
+"blue": [
+"hood"
+]
+},
+"lv": {
+"purple": [
+"motora pārsega"
+]
+}
+},
+{
+"en": {
+"blue": [
+"hood"
+]
+},
+"lv": {
+"purple": [
+"kapuce"
+]
+}
+},
+{
+"en": {
+"blue": [
+"hood"
+]
+},
+"lv": {
+"purple": [
+"motora pārsegu"
+]
+}
+},
+{
+"en": {
+"blue": [
+"hood"
+]
+},
+"lv": {
+"purple": [
+"motora pārsega"
+]
+}
+}
+],
+"comparison": [
+{
+"word": {
+"green": [
+"trunk"
+]
+},
+"meaning": {
+"purple": [
+"bagāžnieks",
+"stumbrs"
+]
+}
+},
+{
+"word": {
+"green": [
+"hat"
+]
+},
+"meaning": {
+"purple": [
+"cepure"
+]
+}
+},
+{
+"word": {
+"green": [
+"cap"
+]
+},
+"meaning": {
+"purple": [
+"cepure ar nagu"
+]
+}
+}
+],
+"tip": [
+{
+"blue": [
+"jacket",
+"coat",
+"sweater",
+"car",
+"engine",
+"truck"
+],
+"purple": [
+"kapuce",
+"motora pārsegs"
+]
+},
+{
+"blue": [
+"range hood"
+]
+}
+],
+"important": [
+{
+"blue": [
+"bonnet",
+"hood"
+],
+"purple": [
+"motora pārsegs"
+]
+},
+{
+"blue": [
+"hood",
+"trunk"
+],
+"purple": [
+"Motora pārsegs"
+]
+}
+]
+},
+"ids": [
+"b2:1069"
+]
+},
+{
+"id": "a2:758",
+"level": "A2",
+"en": "pitcher",
+"type": "POLY",
+"translation": "Krūka • Metējs",
+"forms": [
+"pitcher"
+],
+"explanation": [
+"Galvenā doma: pitcher ir krūka ar rokturi, no kuras lej dzērienus. Beisbolā tas ir metējs, kas met bumbu.",
+"Krūkas saturu pasaka ar of: a pitcher of water — krūka ūdens.",
+"Metējs stāv laukuma vidū un met bumbu sitējam. Darbības vārds ir pitch — mest."
+],
+"examples": [
+{
+"en": "There is a pitcher of lemonade on the table.",
+"lv": "Uz galda ir limonādes krūka."
+},
+{
+"en": "The pitcher threw the ball very fast.",
+"lv": "Metējs ļoti ātri aizmeta bumbu."
+},
+{
+"en": "Please fill the pitcher with ice water.",
+"lv": "Lūdzu, piepildi krūku ar ledusūdeni."
+},
+{
+"en": "Our team needs a new pitcher.",
+"lv": "Mūsu komandai vajag jaunu metēju."
+},
+{
+"en": "She broke my grandmother's glass pitcher.",
+"lv": "Viņa saplēsa manas vecmāmiņas stikla krūku."
+}
+],
+"comparison": [
+{
+"word": "glass",
+"meaning": "glāze; stikls",
+"example": "Can I have a glass of milk? – Vai drīkstu lūgt glāzi piena?"
+},
+{
+"word": "mug",
+"meaning": "krūze",
+"example": "He drinks tea from a big mug. – Viņš dzer tēju no lielas krūzes."
+},
+{
+"word": "catcher",
+"meaning": "ķērājs (beisbolā)",
+"example": "The catcher wears a mask. – Ķērājs valkā masku."
+}
+],
+"tip": [
+"Ar water, lemonade vai fill tā ir krūka, ar ball, team vai game — metējs.",
+"Restorānā var pasūtīt a pitcher of soda — krūku gāzētā dzēriena visam galdam."
+],
+"important": [
+"Britu angļu valodā krūka parasti ir jug.",
+"Nejauc pitcher un picture (attēls): vidū skan „č”, bet picture ir ar „k” skaņu pirms tā."
+],
+"check": "",
+"sectionAccents": {
+"explanation": [
+{
+"blue": [
+"pitcher"
+],
+"purple": [
+"krūka",
+"metējs"
+]
+},
+{
+"blue": [
+"of",
+"a pitcher of water"
+],
+"purple": [
+"Krūkas",
+"krūka"
+]
+},
+{
+"blue": [
+"pitch"
+],
+"purple": [
+"Metējs"
+]
+}
+],
+"examples": [
+{
+"en": {
+"blue": [
+"pitcher"
+]
+},
+"lv": {
+"purple": [
+"krūka"
+]
+}
+},
+{
+"en": {
+"blue": [
+"pitcher"
+]
+},
+"lv": {
+"purple": [
+"Metējs"
+]
+}
+},
+{
+"en": {
+"blue": [
+"pitcher"
+]
+},
+"lv": {
+"purple": [
+"krūku"
+]
+}
+},
+{
+"en": {
+"blue": [
+"pitcher"
+]
+},
+"lv": {
+"purple": [
+"metēju"
+]
+}
+},
+{
+"en": {
+"blue": [
+"pitcher"
+]
+},
+"lv": {
+"purple": [
+"krūku"
+]
+}
+}
+],
+"comparison": [
+{
+"word": {
+"green": [
+"glass"
+]
+},
+"meaning": {
+"purple": [
+"glāze",
+"stikls"
+]
+}
+},
+{
+"word": {
+"green": [
+"mug"
+]
+},
+"meaning": {
+"purple": [
+"krūze"
+]
+}
+},
+{
+"word": {
+"green": [
+"catcher"
+]
+},
+"meaning": {
+"purple": [
+"ķērājs (beisbolā)"
+]
+}
+}
+],
+"tip": [
+{
+"blue": [
+"water",
+"lemonade",
+"fill",
+"ball",
+"team",
+"game"
+],
+"purple": [
+"krūka",
+"metējs"
+]
+},
+{
+"blue": [
+"a pitcher of soda"
+],
+"purple": [
+"krūku"
+]
+}
+],
+"important": [
+{
+"blue": [
+"jug"
+],
+"purple": [
+"krūka"
+]
+},
+{
+"blue": [
+"pitcher",
+"picture"
+]
+}
+]
+},
+"ids": [
+"a2:758"
+]
+},
+{
+"id": "a2:1018",
+"level": "A2",
+"en": "grade",
+"type": "POLY",
+"translation": "Atzīme • Klase",
+"forms": [
+"grade",
+"grades",
+"graded"
+],
+"explanation": [
+"Galvenā doma: grade skolā ir atzīme par darbu vai klase, kurā mācies.",
+"Atzīmes Amerikā parasti ir burti no A līdz F: get an A — saņemt augstāko atzīmi.",
+"Klasi saka ar kārtas skaitli: the fifth grade — piektā klase, in third grade — trešajā klasē."
+],
+"examples": [
+{
+"en": "She got a good grade on her math test.",
+"lv": "Viņa matemātikas pārbaudījumā saņēma labu atzīmi."
+},
+{
+"en": "My son is in second grade.",
+"lv": "Mans dēls mācās otrajā klasē."
+},
+{
+"en": "His grades are better this year.",
+"lv": "Šogad viņa atzīmes ir labākas."
+},
+{
+"en": "What grade are you in?",
+"lv": "Kurā klasē tu mācies?"
+},
+{
+"en": "The teacher graded our essays last night.",
+"lv": "Skolotāja vakar vakarā novērtēja mūsu esejas."
+}
+],
+"comparison": [
+{
+"word": "class",
+"meaning": "klase (skolēnu grupa); stunda",
+"example": "There are twenty students in my class. – Manā klasē ir divdesmit skolēnu."
+},
+{
+"word": "test",
+"meaning": "pārbaudījums, kontroldarbs",
+"example": "We have a history test on Friday. – Piektdien mums ir vēstures kontroldarbs."
+},
+{
+"word": "degree",
+"meaning": "grāds",
+"example": "She has a degree in biology. – Viņai ir grāds bioloģijā."
+}
+],
+"tip": [
+"Ar get, good vai bad tā ir atzīme, ar first, second vai in — klase.",
+"Kā darbības vārds grade nozīmē labot un novērtēt darbus."
+],
+"important": [
+"Britu skolā atzīme ir mark, bet klase — year: Year 5.",
+"Grade ir gads skolā, class — skolēni, ar kuriem mācies kopā, vai viena stunda."
+],
+"check": "",
+"sectionAccents": {
+"explanation": [
+{
+"blue": [
+"grade"
+],
+"purple": [
+"atzīme",
+"klase"
+]
+},
+{
+"blue": [
+"get an A"
+],
+"purple": [
+"Atzīmes",
+"atzīmi"
+]
+},
+{
+"blue": [
+"the fifth grade",
+"in third grade"
+],
+"purple": [
+"Klasi",
+"klase",
+"klasē"
+]
+}
+],
+"examples": [
+{
+"en": {
+"blue": [
+"grade"
+]
+},
+"lv": {
+"purple": [
+"atzīmi"
+]
+}
+},
+{
+"en": {
+"blue": [
+"grade"
+]
+},
+"lv": {
+"purple": [
+"klasē"
+]
+}
+},
+{
+"en": {
+"blue": [
+"grades"
+]
+},
+"lv": {
+"purple": [
+"atzīmes"
+]
+}
+},
+{
+"en": {
+"blue": [
+"grade"
+]
+},
+"lv": {
+"purple": [
+"klasē"
+]
+}
+},
+{
+"en": {
+"blue": [
+"graded"
+]
+},
+"lv": {
+"purple": [
+"novērtēja"
+]
+}
+}
+],
+"comparison": [
+{
+"word": {
+"green": [
+"class"
+]
+},
+"meaning": {
+"purple": [
+"klase (skolēnu grupa)",
+"stunda"
+]
+}
+},
+{
+"word": {
+"green": [
+"test"
+]
+},
+"meaning": {
+"purple": [
+"pārbaudījums, kontroldarbs"
+]
+}
+},
+{
+"word": {
+"green": [
+"degree"
+]
+},
+"meaning": {
+"purple": [
+"grāds"
+]
+}
+}
+],
+"tip": [
+{
+"blue": [
+"get",
+"good",
+"bad",
+"first",
+"second",
+"in"
+],
+"purple": [
+"atzīme",
+"klase"
+]
+},
+{
+"blue": [
+"grade"
+],
+"purple": [
+"novērtēt"
+]
+}
+],
+"important": [
+{
+"blue": [
+"mark",
+"year",
+"Year 5"
+],
+"purple": [
+"atzīme",
+"klase"
+]
+},
+{
+"blue": [
+"Grade",
+"class"
+]
+}
+]
+},
+"ids": [
+"a2:1018"
+]
+},
+{
+"id": "a1:221",
+"level": "A1",
+"en": "yard",
+"type": "POLY",
+"translation": "Pagalms • Jards",
+"forms": [
+"yard",
+"yards"
+],
+"explanation": [
+"Galvenā doma: yard ir zeme ap māju — pagalms, parasti ar zāli. Tā ir arī garuma mērvienība jards.",
+"Mājas priekšā ir front yard, aiz mājas — backyard.",
+"Viens jards ir trīs pēdas jeb apmēram 91 centimetrs."
+],
+"examples": [
+{
+"en": "The children are playing in the yard.",
+"lv": "Bērni spēlējas pagalmā."
+},
+{
+"en": "The store is only a hundred yards away.",
+"lv": "Līdz veikalam ir tikai simt jardu."
+},
+{
+"en": "We have two apple trees in our yard.",
+"lv": "Mūsu pagalmā ir divas ābeles."
+},
+{
+"en": "I need three yards of fabric for the curtains.",
+"lv": "Aizkariem man vajag trīs jardus auduma."
+},
+{
+"en": "He cuts the grass in the front yard on Saturdays.",
+"lv": "Sestdienās viņš pļauj zāli pagalmā mājas priekšā."
+}
+],
+"comparison": [
+{
+"word": "garden",
+"meaning": "dārzs (puķes, dārzeņi)",
+"example": "She grows tomatoes in her garden. – Viņa savā dārzā audzē tomātus."
+},
+{
+"word": "foot",
+"meaning": "pēda",
+"example": "This table is six feet long. – Šis galds ir sešas pēdas garš."
+},
+{
+"word": "park",
+"meaning": "parks",
+"example": "Let's walk in the park. – Pastaigāsimies parkā!"
+}
+],
+"tip": [
+"Ar skaitli tie ir jardi, ar in the, front vai back — pagalms.",
+"Yard sale ir lietotu mantu tirdziņš mājas pagalmā."
+],
+"important": [
+"Britu angļu valodā zemi ap māju sauc par garden. Amerikāņiem garden ir vieta, kur aug puķes vai dārzeņi.",
+"Amerikāņu futbolā attālumu vienmēr mēra jardos, nevis metros."
+],
+"check": "",
+"sectionAccents": {
+"explanation": [
+{
+"blue": [
+"yard"
+],
+"purple": [
+"pagalms",
+"jards"
+]
+},
+{
+"blue": [
+"front yard",
+"backyard"
+]
+},
+{
+"purple": [
+"jards"
+]
+}
+],
+"examples": [
+{
+"en": {
+"blue": [
+"yard"
+]
+},
+"lv": {
+"purple": [
+"pagalmā"
+]
+}
+},
+{
+"en": {
+"blue": [
+"yards"
+]
+},
+"lv": {
+"purple": [
+"jardu"
+]
+}
+},
+{
+"en": {
+"blue": [
+"yard"
+]
+},
+"lv": {
+"purple": [
+"pagalmā"
+]
+}
+},
+{
+"en": {
+"blue": [
+"yards"
+]
+},
+"lv": {
+"purple": [
+"jardus"
+]
+}
+},
+{
+"en": {
+"blue": [
+"yard"
+]
+},
+"lv": {
+"purple": [
+"pagalmā"
+]
+}
+}
+],
+"comparison": [
+{
+"word": {
+"green": [
+"garden"
+]
+},
+"meaning": {
+"purple": [
+"dārzs (puķes, dārzeņi)"
+]
+}
+},
+{
+"word": {
+"green": [
+"foot"
+]
+},
+"meaning": {
+"purple": [
+"pēda"
+]
+}
+},
+{
+"word": {
+"green": [
+"park"
+]
+},
+"meaning": {
+"purple": [
+"parks"
+]
+}
+}
+],
+"tip": [
+{
+"blue": [
+"in the",
+"front",
+"back"
+],
+"purple": [
+"jardi",
+"pagalms"
+]
+},
+{
+"blue": [
+"Yard sale"
+],
+"purple": [
+"pagalmā"
+]
+}
+],
+"important": [
+{
+"blue": [
+"garden"
+]
+},
+{
+"purple": [
+"jardos"
+]
+}
+]
+},
+"ids": [
+"a1:221"
+]
+},
+{
+"id": "a2:1545",
+"level": "A2",
+"en": "scale",
+"type": "POLY",
+"translation": "Svari • Mērogs • Zvīņa",
+"forms": [
+"scale",
+"scales"
+],
+"explanation": [
+"Galvenā doma: scale ir svari, uz kuriem kaut ko sver, mērogs kartei vai notikumam un arī zivs zvīņa.",
+"Par lielumu saka on a large scale — lielā mērogā.",
+"On a scale of one to ten nozīmē vērtēt skalā no viens līdz desmit."
+],
+"examples": [
+{
+"en": "Step on the scale, please.",
+"lv": "Lūdzu, kāpiet uz svariem!"
+},
+{
+"en": "The scale of this map is very small.",
+"lv": "Šīs kartes mērogs ir ļoti mazs."
+},
+{
+"en": "The fish has silver scales.",
+"lv": "Zivij ir sudrabainas zvīņas."
+},
+{
+"en": "My kitchen scale is broken.",
+"lv": "Mani virtuves svari ir salūzuši."
+},
+{
+"en": "They grow rice on a large scale.",
+"lv": "Viņi audzē rīsus lielā mērogā."
+}
+],
+"comparison": [
+{
+"word": "weight",
+"meaning": "svars",
+"example": "What is the weight of this box? – Cik smaga ir šī kaste?"
+},
+{
+"word": "size",
+"meaning": "izmērs",
+"example": "These shoes are the wrong size. – Šīs kurpes ir nepareizā izmērā."
+},
+{
+"word": "skin",
+"meaning": "āda",
+"example": "The baby has soft skin. – Mazulim ir mīksta āda."
+}
+],
+"tip": [
+"Ar step on, kitchen vai bathroom tie ir svari, ar map vai large — mērogs, ar fish vai snake — zvīņas.",
+"Mūzikā scale ir gamma: play a scale — nospēlēt gammu."
+],
+"important": [
+"Latviski svari ir daudzskaitlī, bet amerikāņi parasti saka vienskaitlī: a scale. Briti saka scales.",
+"Svērt ir weigh, nevis scale: Weigh the apples. — Nosver ābolus."
+],
+"check": "",
+"sectionAccents": {
+"explanation": [
+{
+"blue": [
+"scale"
+],
+"purple": [
+"svari",
+"mērogs",
+"zvīņa"
+]
+},
+{
+"blue": [
+"on a large scale"
+],
+"purple": [
+"mērogā"
+]
+},
+{
+"blue": [
+"On a scale of one to ten"
+]
+}
+],
+"examples": [
+{
+"en": {
+"blue": [
+"scale"
+]
+},
+"lv": {
+"purple": [
+"svariem"
+]
+}
+},
+{
+"en": {
+"blue": [
+"scale"
+]
+},
+"lv": {
+"purple": [
+"mērogs"
+]
+}
+},
+{
+"en": {
+"blue": [
+"scales"
+]
+},
+"lv": {
+"purple": [
+"zvīņas"
+]
+}
+},
+{
+"en": {
+"blue": [
+"scale"
+]
+},
+"lv": {
+"purple": [
+"svari"
+]
+}
+},
+{
+"en": {
+"blue": [
+"scale"
+]
+},
+"lv": {
+"purple": [
+"mērogā"
+]
+}
+}
+],
+"comparison": [
+{
+"word": {
+"green": [
+"weight"
+]
+},
+"meaning": {
+"purple": [
+"svars"
+]
+}
+},
+{
+"word": {
+"green": [
+"size"
+]
+},
+"meaning": {
+"purple": [
+"izmērs"
+]
+}
+},
+{
+"word": {
+"green": [
+"skin"
+]
+},
+"meaning": {
+"purple": [
+"āda"
+]
+}
+}
+],
+"tip": [
+{
+"blue": [
+"step on",
+"kitchen",
+"bathroom",
+"map",
+"large",
+"fish",
+"snake"
+],
+"purple": [
+"svari",
+"mērogs",
+"zvīņas"
+]
+},
+{
+"blue": [
+"scale",
+"play a scale"
+]
+}
+],
+"important": [
+{
+"blue": [
+"a scale",
+"scales"
+],
+"purple": [
+"svari"
+]
+},
+{
+"blue": [
+"weigh",
+"scale",
+"Weigh the apples."
+]
+}
+]
+},
+"ids": [
+"a2:1545"
+]
+},
+{
+"id": "a1:378",
+"level": "A1",
+"en": "soda",
+"type": "POLY",
+"translation": "Gāzēts dzēriens • Soda",
+"forms": [
+"soda",
+"sodas"
+],
+"explanation": [
+"Galvenā doma: soda amerikāņiem visbiežāk ir salds gāzēts dzēriens, piemēram, kola. Virtuvē baking soda ir soda, ko liek mīklā.",
+"Vienu glāzi vai bundžu var skaitīt: a soda, two sodas.",
+"Gāzēts ūdens bez cukura ir club soda vai sparkling water."
+],
+"examples": [
+{
+"en": "Can I have a soda with ice?",
+"lv": "Vai varu dabūt gāzēto dzērienu ar ledu?"
+},
+{
+"en": "Add a teaspoon of baking soda.",
+"lv": "Pievieno tējkaroti sodas."
+},
+{
+"en": "We bought pizza and two sodas.",
+"lv": "Mēs nopirkām picu un divus gāzētos dzērienus."
+},
+{
+"en": "You can clean the sink with baking soda.",
+"lv": "Izlietni var iztīrīt ar sodu."
+},
+{
+"en": "There is too much sugar in soda.",
+"lv": "Gāzētajos dzērienos ir pārāk daudz cukura."
+}
+],
+"comparison": [
+{
+"word": "juice",
+"meaning": "sula",
+"example": "I drink orange juice in the morning. – No rīta es dzeru apelsīnu sulu."
+},
+{
+"word": "water",
+"meaning": "ūdens",
+"example": "I only want water. – Es gribu tikai ūdeni."
+},
+{
+"word": "baking powder",
+"meaning": "cepamais pulveris",
+"example": "This cake needs baking powder. – Šai kūkai vajag cepamo pulveri."
+}
+],
+"tip": [
+"Ar drink, can vai ice tas ir gāzēts dzēriens, ar baking — soda.",
+"Dažos ASV štatos gāzētu dzērienu sauc par pop."
+],
+"important": [
+"Britu angļu valodā gāzēts dzēriens ir fizzy drink.",
+"Receptē neaizmirsti baking: soda viena pati amerikānim ir dzēriens."
+],
+"check": "",
+"sectionAccents": {
+"explanation": [
+{
+"blue": [
+"soda",
+"baking soda"
+],
+"purple": [
+"gāzēts dzēriens",
+"soda"
+]
+},
+{
+"blue": [
+"a soda",
+"two sodas"
+]
+},
+{
+"blue": [
+"club soda",
+"sparkling water"
+]
+}
+],
+"examples": [
+{
+"en": {
+"blue": [
+"soda"
+]
+},
+"lv": {
+"purple": [
+"gāzēto dzērienu"
+]
+}
+},
+{
+"en": {
+"blue": [
+"soda"
+]
+},
+"lv": {
+"purple": [
+"sodas"
+]
+}
+},
+{
+"en": {
+"blue": [
+"sodas"
+]
+},
+"lv": {
+"purple": [
+"gāzētos dzērienus"
+]
+}
+},
+{
+"en": {
+"blue": [
+"soda"
+]
+},
+"lv": {
+"purple": [
+"sodu"
+]
+}
+},
+{
+"en": {
+"blue": [
+"soda"
+]
+},
+"lv": {
+"purple": [
+"Gāzētajos dzērienos"
+]
+}
+}
+],
+"comparison": [
+{
+"word": {
+"green": [
+"juice"
+]
+},
+"meaning": {
+"purple": [
+"sula"
+]
+}
+},
+{
+"word": {
+"green": [
+"water"
+]
+},
+"meaning": {
+"purple": [
+"ūdens"
+]
+}
+},
+{
+"word": {
+"green": [
+"baking powder"
+]
+},
+"meaning": {
+"purple": [
+"cepamais pulveris"
+]
+}
+}
+],
+"tip": [
+{
+"blue": [
+"drink",
+"can",
+"ice",
+"baking"
+],
+"purple": [
+"gāzēts dzēriens",
+"soda"
+]
+},
+{
+"blue": [
+"pop"
+],
+"purple": [
+"gāzētu dzērienu"
+]
+}
+],
+"important": [
+{
+"blue": [
+"fizzy drink"
+],
+"purple": [
+"gāzēts dzēriens"
+]
+},
+{
+"blue": [
+"baking",
+"soda"
+]
+}
+]
+},
+"ids": [
+"a1:378"
+]
+},
+{
+"id": "a2:841",
+"level": "A2",
+"en": "sick",
+"type": "POLY",
+"translation": "Slims • Slikta dūša • Apnicis",
+"forms": [
+"sick"
+],
+"explanation": [
+"Galvenā doma: sick ir slims, bet feel sick var nozīmēt arī, ka ir slikta dūša. Sick of nozīmē, ka kaut kas ir apnicis.",
+"Palikt mājās slimības dēļ ir stay home sick, piezvanīt uz darbu un pateikt, ka esi slims, — call in sick.",
+"Vemt pieklājīgi ir get sick vai be sick, sarunvalodā — throw up."
+],
+"examples": [
+{
+"en": "My daughter is sick and can't go to school.",
+"lv": "Mana meita ir slima un nevar iet uz skolu."
+},
+{
+"en": "I feel sick when I read in the car.",
+"lv": "Man ir slikta dūša, kad lasu mašīnā."
+},
+{
+"en": "I'm sick of this rain!",
+"lv": "Man ir apnicis šis lietus!"
+},
+{
+"en": "He called in sick yesterday.",
+"lv": "Vakar viņš piezvanīja uz darbu un pateica, ka ir slims."
+},
+{
+"en": "Too much candy made her sick.",
+"lv": "No pārāk daudz konfektēm viņai kļuva slikta dūša."
+}
+],
+"comparison": [
+{
+"word": "healthy",
+"meaning": "vesels; veselīgs",
+"example": "The whole family is healthy again. – Visa ģimene atkal ir vesela."
+},
+{
+"word": "tired",
+"meaning": "noguris",
+"example": "I'm too tired to talk. – Es esmu pārāk noguris, lai runātu."
+},
+{
+"word": "hurt",
+"meaning": "sāpēt; ievainots",
+"example": "My arm hurts. – Man sāp roka."
+}
+],
+"tip": [
+"Ar of tas ir apnicis, ar stomach, car vai boat — slikta dūša, citādi parasti slims.",
+"Carsick nozīmē, ka slikta dūša ir mašīnā, seasick — uz kuģa."
+],
+"important": [
+"Britu angļu valodā slims biežāk ir ill, bet be sick parasti nozīmē vemt.",
+"Saki I'm sick, nevis „I have sick”."
+],
+"check": "",
+"sectionAccents": {
+"explanation": [
+{
+"blue": [
+"sick",
+"feel sick",
+"Sick of"
+],
+"purple": [
+"slims",
+"slikta dūša",
+"apnicis"
+]
+},
+{
+"blue": [
+"stay home sick",
+"call in sick"
+],
+"purple": [
+"slims"
+]
+},
+{
+"blue": [
+"get sick",
+"be sick",
+"throw up"
+]
+}
+],
+"examples": [
+{
+"en": {
+"blue": [
+"sick"
+]
+},
+"lv": {
+"purple": [
+"slima"
+]
+}
+},
+{
+"en": {
+"blue": [
+"sick"
+]
+},
+"lv": {
+"purple": [
+"slikta dūša"
+]
+}
+},
+{
+"en": {
+"blue": [
+"sick"
+]
+},
+"lv": {
+"purple": [
+"apnicis"
+]
+}
+},
+{
+"en": {
+"blue": [
+"sick"
+]
+},
+"lv": {
+"purple": [
+"slims"
+]
+}
+},
+{
+"en": {
+"blue": [
+"sick"
+]
+},
+"lv": {
+"purple": [
+"slikta dūša"
+]
+}
+}
+],
+"comparison": [
+{
+"word": {
+"green": [
+"healthy"
+]
+},
+"meaning": {
+"purple": [
+"vesels",
+"veselīgs"
+]
+}
+},
+{
+"word": {
+"green": [
+"tired"
+]
+},
+"meaning": {
+"purple": [
+"noguris"
+]
+}
+},
+{
+"word": {
+"green": [
+"hurt"
+]
+},
+"meaning": {
+"purple": [
+"sāpēt",
+"ievainots"
+]
+}
+}
+],
+"tip": [
+{
+"blue": [
+"of",
+"stomach",
+"car",
+"boat"
+],
+"purple": [
+"apnicis",
+"slikta dūša",
+"slims"
+]
+},
+{
+"blue": [
+"Carsick",
+"seasick"
+],
+"purple": [
+"slikta dūša"
+]
+}
+],
+"important": [
+{
+"blue": [
+"ill",
+"be sick"
+],
+"purple": [
+"slims"
+]
+},
+{
+"blue": [
+"I'm sick"
+]
+}
+]
+},
+"ids": [
+"a2:841",
+"b1:3031"
+]
+},
+{
+"id": "a1:404",
+"level": "A1",
+"en": "meter",
+"type": "POLY",
+"translation": "Metrs • Skaitītājs",
+"forms": [
+"meter",
+"meters"
+],
+"explanation": [
+"Galvenā doma: meter ir garuma mērs metrs vai ierīce, kas mēra, — skaitītājs.",
+"Skaitītāja veidu pasaka vārds priekšā: water meter — ūdens skaitītājs, gas meter — gāzes skaitītājs.",
+"Parking meter ir stāvvietas automāts, kurā samaksā par laiku."
+],
+"examples": [
+{
+"en": "The pool is fifty meters long.",
+"lv": "Baseins ir piecdesmit metrus garš."
+},
+{
+"en": "A man came to read the electric meter.",
+"lv": "Atnāca vīrietis nolasīt elektrības skaitītāju."
+},
+{
+"en": "He is almost two meters tall.",
+"lv": "Viņš ir gandrīz divus metrus garš."
+},
+{
+"en": "The water meter is in the basement.",
+"lv": "Ūdens skaitītājs ir pagrabā."
+},
+{
+"en": "Put some coins in the parking meter.",
+"lv": "Iemet monētas stāvvietas automātā."
+}
+],
+"comparison": [
+{
+"word": "yard",
+"meaning": "jards; pagalms",
+"example": "A yard is shorter than a meter. – Jards ir īsāks par metru."
+},
+{
+"word": "mile",
+"meaning": "jūdze",
+"example": "The school is a mile from here. – Skola ir jūdzi no šejienes."
+},
+{
+"word": "ruler",
+"meaning": "lineāls",
+"example": "Draw the line with a ruler. – Novelc līniju ar lineālu."
+}
+],
+"tip": [
+"Ar skaitli tie ir metri, ar read, water vai gas — skaitītājs.",
+"Taksometrā the meter rāda, cik jāmaksā."
+],
+"important": [
+"Britu angļu valodā garuma mērs ir metre, bet skaitītājs arī ir meter.",
+"Ikdienā amerikāņi garumu parasti saka pēdās, jardos un jūdzēs, nevis metros."
+],
+"check": "",
+"sectionAccents": {
+"explanation": [
+{
+"blue": [
+"meter"
+],
+"purple": [
+"metrs",
+"skaitītājs"
+]
+},
+{
+"blue": [
+"water meter",
+"gas meter"
+],
+"purple": [
+"Skaitītāja",
+"skaitītājs"
+]
+},
+{
+"blue": [
+"Parking meter"
+]
+}
+],
+"examples": [
+{
+"en": {
+"blue": [
+"meters"
+]
+},
+"lv": {
+"purple": [
+"metrus"
+]
+}
+},
+{
+"en": {
+"blue": [
+"meter"
+]
+},
+"lv": {
+"purple": [
+"skaitītāju"
+]
+}
+},
+{
+"en": {
+"blue": [
+"meters"
+]
+},
+"lv": {
+"purple": [
+"metrus"
+]
+}
+},
+{
+"en": {
+"blue": [
+"meter"
+]
+},
+"lv": {
+"purple": [
+"skaitītājs"
+]
+}
+},
+{
+"en": {
+"blue": [
+"meter"
+]
+},
+"lv": {
+"purple": [
+"stāvvietas automātā"
+]
+}
+}
+],
+"comparison": [
+{
+"word": {
+"green": [
+"yard"
+]
+},
+"meaning": {
+"purple": [
+"jards",
+"pagalms"
+]
+}
+},
+{
+"word": {
+"green": [
+"mile"
+]
+},
+"meaning": {
+"purple": [
+"jūdze"
+]
+}
+},
+{
+"word": {
+"green": [
+"ruler"
+]
+},
+"meaning": {
+"purple": [
+"lineāls"
+]
+}
+}
+],
+"tip": [
+{
+"blue": [
+"read",
+"water",
+"gas"
+],
+"purple": [
+"metri",
+"skaitītājs"
+]
+},
+{
+"blue": [
+"the meter"
+]
+}
+],
+"important": [
+{
+"blue": [
+"metre",
+"meter"
+],
+"purple": [
+"skaitītājs"
+]
+},
+{
+"purple": [
+"metros"
+]
+}
+]
+},
+"ids": [
+"a1:404"
+]
+},
+{
+"id": "b1:1821",
+"level": "B1",
+"en": "corn",
+"type": "POLY",
+"translation": "Kukurūza • Varžacs",
+"forms": [
+"corn",
+"corns"
+],
+"explanation": [
+"Galvenā doma: corn ir dzeltenā kukurūza, bet uz kājas pirksta a corn ir varžacs.",
+"Kukurūza nav skaitāma: some corn. Vāle ir an ear of corn, vārīta kukurūza vālītē — corn on the cob.",
+"Varžacs ir skaitāms: a corn, two corns. Tas rodas no šaurām kurpēm."
+],
+"examples": [
+{
+"en": "We had chicken and corn for dinner.",
+"lv": "Vakariņās mums bija vista un kukurūza."
+},
+{
+"en": "I have a corn on my little toe.",
+"lv": "Man uz mazā kājas pirkstiņa ir varžacs."
+},
+{
+"en": "The farmer grows corn and potatoes.",
+"lv": "Zemnieks audzē kukurūzu un kartupeļus."
+},
+{
+"en": "New shoes gave him corns.",
+"lv": "No jaunajām kurpēm viņam radās varžacis."
+},
+{
+"en": "Do you like corn on the cob?",
+"lv": "Vai tev garšo vārīta kukurūza vālītē?"
+}
+],
+"comparison": [
+{
+"word": "wheat",
+"meaning": "kvieši",
+"example": "Bread is made from wheat. – Maizi gatavo no kviešiem."
+},
+{
+"word": "popcorn",
+"meaning": "popkorns",
+"example": "We always buy popcorn at the movies. – Kinoteātrī mēs vienmēr pērkam popkornu."
+},
+{
+"word": "blister",
+"meaning": "tulzna",
+"example": "I got a blister on my heel. – Man uz papēža radās tulzna."
+}
+],
+"tip": [
+"Ar eat, grow vai field tā ir kukurūza, ar toe, foot vai shoes — varžacs.",
+"Popcorn burtiski ir kukurūza, kas pārsprāgst: pop + corn."
+],
+"important": [
+"Britu angļu valodā corn var būt arī labība, piemēram, kvieši, un kukurūza laukā — maize.",
+"Vienu kukurūzas vāli nesauc par „a corn”. Saki an ear of corn."
+],
+"check": "",
+"sectionAccents": {
+"explanation": [
+{
+"blue": [
+"corn",
+"a corn"
+],
+"purple": [
+"kukurūza",
+"varžacs"
+]
+},
+{
+"blue": [
+"some corn",
+"an ear of corn",
+"corn on the cob"
+],
+"purple": [
+"Kukurūza",
+"kukurūza"
+]
+},
+{
+"blue": [
+"a corn",
+"two corns"
+],
+"purple": [
+"Varžacs"
+]
+}
+],
+"examples": [
+{
+"en": {
+"blue": [
+"corn"
+]
+},
+"lv": {
+"purple": [
+"kukurūza"
+]
+}
+},
+{
+"en": {
+"blue": [
+"corn"
+]
+},
+"lv": {
+"purple": [
+"varžacs"
+]
+}
+},
+{
+"en": {
+"blue": [
+"corn"
+]
+},
+"lv": {
+"purple": [
+"kukurūzu"
+]
+}
+},
+{
+"en": {
+"blue": [
+"corns"
+]
+},
+"lv": {
+"purple": [
+"varžacis"
+]
+}
+},
+{
+"en": {
+"blue": [
+"corn"
+]
+},
+"lv": {
+"purple": [
+"kukurūza"
+]
+}
+}
+],
+"comparison": [
+{
+"word": {
+"green": [
+"wheat"
+]
+},
+"meaning": {
+"purple": [
+"kvieši"
+]
+}
+},
+{
+"word": {
+"green": [
+"popcorn"
+]
+},
+"meaning": {
+"purple": [
+"popkorns"
+]
+}
+},
+{
+"word": {
+"green": [
+"blister"
+]
+},
+"meaning": {
+"purple": [
+"tulzna"
+]
+}
+}
+],
+"tip": [
+{
+"blue": [
+"eat",
+"grow",
+"field",
+"toe",
+"foot",
+"shoes"
+],
+"purple": [
+"kukurūza",
+"varžacs"
+]
+},
+{
+"blue": [
+"Popcorn",
+"pop",
+"corn"
+],
+"purple": [
+"kukurūza"
+]
+}
+],
+"important": [
+{
+"blue": [
+"corn",
+"maize"
+],
+"purple": [
+"kukurūza"
+]
+},
+{
+"blue": [
+"an ear of corn"
+],
+"purple": [
+"kukurūzas"
+]
+}
+]
+},
+"ids": [
+"b1:1821"
+]
+},
+{
+"id": "b1:3574",
+"level": "B1",
+"en": "host",
+"type": "POLY",
+"translation": "Raidījuma vadītājs • Saimnieks • Rīkot",
+"forms": [
+"host",
+"hosted"
+],
+"explanation": [
+"Galvenā doma: host ir cilvēks, kas uzņem citus: televīzijā — raidījuma vadītājs, mājās — saimnieks, kas gaida viesus.",
+"Kā darbības vārds host nozīmē rīkot pasākumu vai vadīt raidījumu: host a party — rīkot ballīti.",
+"Ģimene, kas uzņem apmaiņas skolēnu, ir host family — viesģimene."
+],
+"examples": [
+{
+"en": "The host asked the singer about her new album.",
+"lv": "Raidījuma vadītājs jautāja dziedātājai par viņas jauno albumu."
+},
+{
+"en": "Our host cooked a wonderful dinner.",
+"lv": "Mūsu saimnieks pagatavoja brīnišķīgas vakariņas."
+},
+{
+"en": "Which city will host the next Olympics?",
+"lv": "Kura pilsēta rīkos nākamās olimpiskās spēles?"
+},
+{
+"en": "She is the host of a morning show.",
+"lv": "Viņa ir rīta raidījuma vadītāja."
+},
+{
+"en": "They hosted a big party on New Year's Eve.",
+"lv": "Vecgada vakarā viņi rīkoja lielu ballīti."
+}
+],
+"comparison": [
+{
+"word": "guest",
+"meaning": "viesis",
+"example": "The guests brought flowers. – Viesi atnesa ziedus."
+},
+{
+"word": "owner",
+"meaning": "īpašnieks",
+"example": "Who is the owner of this dog? – Kas ir šī suņa īpašnieks?"
+},
+{
+"word": "organize",
+"meaning": "organizēt",
+"example": "We organize a trip every summer. – Katru vasaru mēs organizējam ceļojumu."
+}
+],
+"tip": [
+"Ar show tas ir raidījuma vadītājs, ar guests vai dinner — saimnieks, bet, ja aiz tā ir pasākums, — rīkot.",
+"Pretstats ir guest: host – guest (saimnieks – viesis)."
+],
+"important": [
+"Britu televīzijā raidījuma vadītāju biežāk sauc par presenter.",
+"Suņa vai mājas īpašnieks nav host, bet owner."
+],
+"check": "",
+"sectionAccents": {
+"explanation": [
+{
+"blue": [
+"host"
+],
+"purple": [
+"raidījuma vadītājs",
+"saimnieks"
+]
+},
+{
+"blue": [
+"host",
+"host a party"
+],
+"purple": [
+"rīkot"
+]
+},
+{
+"blue": [
+"host family"
+]
+}
+],
+"examples": [
+{
+"en": {
+"blue": [
+"host"
+]
+},
+"lv": {
+"purple": [
+"Raidījuma vadītājs"
+]
+}
+},
+{
+"en": {
+"blue": [
+"host"
+]
+},
+"lv": {
+"purple": [
+"saimnieks"
+]
+}
+},
+{
+"en": {
+"blue": [
+"host"
+]
+},
+"lv": {
+"purple": [
+"rīkos"
+]
+}
+},
+{
+"en": {
+"blue": [
+"host"
+]
+},
+"lv": {
+"purple": [
+"raidījuma vadītāja"
+]
+}
+},
+{
+"en": {
+"blue": [
+"hosted"
+]
+},
+"lv": {
+"purple": [
+"rīkoja"
+]
+}
+}
+],
+"comparison": [
+{
+"word": {
+"green": [
+"guest"
+]
+},
+"meaning": {
+"purple": [
+"viesis"
+]
+}
+},
+{
+"word": {
+"green": [
+"owner"
+]
+},
+"meaning": {
+"purple": [
+"īpašnieks"
+]
+}
+},
+{
+"word": {
+"green": [
+"organize"
+]
+},
+"meaning": {
+"purple": [
+"organizēt"
+]
+}
+}
+],
+"tip": [
+{
+"blue": [
+"show",
+"guests",
+"dinner"
+],
+"purple": [
+"raidījuma vadītājs",
+"saimnieks",
+"rīkot"
+]
+},
+{
+"blue": [
+"guest",
+"host"
+],
+"purple": [
+"saimnieks"
+]
+}
+],
+"important": [
+{
+"blue": [
+"presenter"
+],
+"purple": [
+"raidījuma vadītāju"
+]
+},
+{
+"blue": [
+"host",
+"owner"
+]
+}
+]
+},
+"ids": [
+"b1:3574",
+"b2:1335"
+]
+},
+{
 "id": "a1:366",
 "level": "A1",
 "en": "light",
