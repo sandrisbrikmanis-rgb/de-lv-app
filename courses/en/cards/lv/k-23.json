@@ -3744,9 +3744,9 @@
   ],
   "important": [
    "Bojātu pienu nesauc par tart. Tam der sour.",
-   "Uzmanies: britu sarunvalodā tart ir arī aizvainojošs vārds par sievieti. Par cilvēku to nelieto."
+   "Skābs piens nav tart, bet sour. Tart saka par ogām, āboliem un citronu."
   ],
-  "check": "JAUTĀJUMS: kartītē minēts, ka britu sarunvalodā tas ir aizvainojošs vārds par sievieti — atstāt vai izņemt?",
+  "check": "",
   "sectionAccents": {
    "explanation": [
     {
@@ -3903,7 +3903,9 @@
     },
     {
      "blue": [
-      "tart"
+      "tart",
+      "sour",
+      "Tart"
      ]
     }
    ]
@@ -8257,235 +8259,6 @@
      ],
      "purple": [
       "dīkstāvi"
-     ]
-    }
-   ]
-  }
- },
- {
-  "id": "b2:1350",
-  "level": "B2",
-  "en": "look into",
-  "type": "POLY",
-  "translation": "Ieskatīties • Izmeklēt",
-  "forms": [
-   "look into",
-   "looked into",
-   "looking into"
-  ],
-  "explanation": [
-   "Galvenā doma: look into burtiski ir ieskatīties kaut kur iekšā, bet biežāk tas nozīmē izmeklēt vai noskaidrot.",
-   "Nozīmē izmeklēt aiz tā ir problēma vai jautājums: look into the problem — izpētīt problēmu.",
-   "Papildinātājs vienmēr ir aiz into: look into it."
-  ],
-  "examples": [
-   {
-    "en": "She looked into the box and smiled.",
-    "lv": "Viņa ieskatījās kastē un pasmaidīja."
-   },
-   {
-    "en": "The police are looking into the accident.",
-    "lv": "Policija izmeklē negadījumu."
-   },
-   {
-    "en": "Thank you for your call. We'll look into it.",
-    "lv": "Paldies par zvanu! Mēs to noskaidrosim."
-   },
-   {
-    "en": "He looked into my eyes.",
-    "lv": "Viņš ieskatījās man acīs."
-   },
-   {
-    "en": "I'm looking into cheaper flights.",
-    "lv": "Es pētu, vai nav lētāku lidojumu."
-   }
-  ],
-  "comparison": [
-   {
-    "word": "look for",
-    "meaning": "meklēt",
-    "example": "I'm looking for my keys. – Es meklēju savas atslēgas."
-   },
-   {
-    "word": "look at",
-    "meaning": "skatīties uz",
-    "example": "Look at that dog! – Paskaties uz to suni!"
-   },
-   {
-    "word": "investigate",
-    "meaning": "izmeklēt (oficiāli)",
-    "example": "Two officers are investigating the crime. – Noziegumu izmeklē divi policisti."
-   }
-  ],
-  "tip": [
-   "Ja aiz look into ir istaba, kaste vai acis, tas ir ieskatīties. Ja ir problēma — izmeklēt.",
-   "Darbā I'll look into it ir pieklājīga atbilde: es to noskaidrošu."
-  ],
-  "important": [
-   "Nesajauc: look for — meklēt pazudušu lietu, look into — noskaidrot, kas noticis.",
-   "Nesaki „look it into”. Pareizi ir look into it."
-  ],
-  "check": "IZMEST: „ieskatīties” ir burtiska „look + into” nozīme; patstāvīga nozīme ir tikai „izmeklēt, noskaidrot”.",
-  "sectionAccents": {
-   "explanation": [
-    {
-     "blue": [
-      "look into"
-     ],
-     "purple": [
-      "ieskatīties",
-      "izmeklēt",
-      "noskaidrot"
-     ]
-    },
-    {
-     "blue": [
-      "look into the problem"
-     ],
-     "purple": [
-      "izmeklēt",
-      "izpētīt"
-     ]
-    },
-    {
-     "blue": [
-      "into",
-      "look into it"
-     ]
-    }
-   ],
-   "examples": [
-    {
-     "en": {
-      "blue": [
-       "looked into"
-      ]
-     },
-     "lv": {
-      "purple": [
-       "ieskatījās"
-      ]
-     }
-    },
-    {
-     "en": {
-      "blue": [
-       "looking into"
-      ]
-     },
-     "lv": {
-      "purple": [
-       "izmeklē"
-      ]
-     }
-    },
-    {
-     "en": {
-      "blue": [
-       "look into"
-      ]
-     },
-     "lv": {
-      "purple": [
-       "noskaidrosim"
-      ]
-     }
-    },
-    {
-     "en": {
-      "blue": [
-       "looked into"
-      ]
-     },
-     "lv": {
-      "purple": [
-       "ieskatījās"
-      ]
-     }
-    },
-    {
-     "en": {
-      "blue": [
-       "looking into"
-      ]
-     },
-     "lv": {
-      "purple": [
-       "pētu"
-      ]
-     }
-    }
-   ],
-   "comparison": [
-    {
-     "word": {
-      "green": [
-       "look for"
-      ]
-     },
-     "meaning": {
-      "purple": [
-       "meklēt"
-      ]
-     }
-    },
-    {
-     "word": {
-      "green": [
-       "look at"
-      ]
-     },
-     "meaning": {
-      "purple": [
-       "skatīties uz"
-      ]
-     }
-    },
-    {
-     "word": {
-      "green": [
-       "investigate"
-      ]
-     },
-     "meaning": {
-      "purple": [
-       "izmeklēt (oficiāli)"
-      ]
-     }
-    }
-   ],
-   "tip": [
-    {
-     "blue": [
-      "look into"
-     ],
-     "purple": [
-      "ieskatīties",
-      "izmeklēt"
-     ]
-    },
-    {
-     "blue": [
-      "I'll look into it"
-     ],
-     "purple": [
-      "noskaidrošu"
-     ]
-    }
-   ],
-   "important": [
-    {
-     "blue": [
-      "look for",
-      "look into"
-     ],
-     "purple": [
-      "noskaidrot"
-     ]
-    },
-    {
-     "blue": [
-      "look into it"
      ]
     }
    ]

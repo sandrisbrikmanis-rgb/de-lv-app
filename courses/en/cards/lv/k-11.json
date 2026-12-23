@@ -6170,10 +6170,10 @@
    "Rub nozīmē berzt: ar rubber izberž uzrakstīto."
   ],
   "important": [
-   "Amerikāņu angļu valodā dzēšgumija ir eraser. Rubber tur sarunvalodā ir prezervatīvs.",
+   "Amerikāņu angļu valodā dzēšgumija ir eraser.",
    "Košļājamā gumija nav rubber. Tā ir chewing gum."
   ],
-  "check": "JAUTĀJUMS: kartītē minēts, ka ASV sarunvalodā tas ir prezervatīvs — atstāt vai izņemt?",
+  "check": "",
   "sectionAccents": {
    "explanation": [
     {
@@ -6330,12 +6330,10 @@
    "important": [
     {
      "blue": [
-      "eraser",
-      "Rubber"
+      "eraser"
      ],
      "purple": [
-      "dzēšgumija",
-      "prezervatīvs"
+      "dzēšgumija"
      ]
     },
     {
@@ -9612,242 +9610,6 @@
      "blue": [
       "change",
       "transfer"
-     ]
-    }
-   ]
-  }
- },
- {
-  "id": "a2:6",
-  "level": "A2",
-  "en": "settled",
-  "type": "POLY",
-  "translation": "Nokārtots • Iedzīvojies • Nemainīgs",
-  "forms": [
-   "settled"
-  ],
-  "explanation": [
-   "Galvenā doma: settled nozīmē, ka viss ir vietā: lieta ir nokārtota, cilvēks — iedzīvojies, laiks — nemainīgs.",
-   "Par cilvēku parasti saka feel settled vai be settled: justies iedzīvojies jaunā vietā.",
-   "Tā ir darbības vārda settle forma; settle ir nokārtot vai apmesties."
-  ],
-  "examples": [
-   {
-    "en": "Good, that's settled. We leave on Monday.",
-    "lv": "Labi, tas ir nokārtots. Izbraucam pirmdien."
-   },
-   {
-    "en": "Is the question of money settled?",
-    "lv": "Vai naudas jautājums ir nokārtots?"
-   },
-   {
-    "en": "We feel settled in our new home.",
-    "lv": "Jaunajā mājā mēs jūtamies iedzīvojušies."
-   },
-   {
-    "en": "She is settled at her new school now.",
-    "lv": "Tagad viņa jaunajā skolā ir iedzīvojusies."
-   },
-   {
-    "en": "The weather will stay settled this week.",
-    "lv": "Šonedēļ laiks būs nemainīgs."
-   }
-  ],
-  "comparison": [
-   {
-    "word": "solved",
-    "meaning": "atrisināts",
-    "example": "The problem is solved. – Problēma ir atrisināta."
-   },
-   {
-    "word": "changeable",
-    "meaning": "mainīgs",
-    "example": "The weather is changeable in April. – Aprīlī laiks ir mainīgs."
-   },
-   {
-    "word": "at home",
-    "meaning": "kā mājās",
-    "example": "I feel at home here. – Es te jūtos kā mājās."
-   }
-  ],
-  "tip": [
-   "Skaties, par ko runā: question — nokārtots, cilvēks — iedzīvojies, weather — nemainīgs.",
-   "Pretstats ir unsettled: nemierīgs (par cilvēku) vai mainīgs (par laiku)."
-  ],
-  "important": [
-   "Settled weather parasti ir nemainīgi labs laiks: sauss un mierīgs.",
-   "„Iedzīvoties” kā darbība ir settle in: She settled in quickly. — Viņa ātri iedzīvojās."
-  ],
-  "check": "IZMEST: pārklājas ar kartīti settle (Apmesties • Nokārtot • Norēķināties • Nomierināties): settled ir tās forma ar īpašības vārda nozīmēm. Izlemt, vai vajag abas.",
-  "sectionAccents": {
-   "explanation": [
-    {
-     "blue": [
-      "settled"
-     ],
-     "purple": [
-      "nokārtota",
-      "iedzīvojies",
-      "nemainīgs"
-     ]
-    },
-    {
-     "blue": [
-      "feel settled",
-      "be settled"
-     ],
-     "purple": [
-      "iedzīvojies"
-     ]
-    },
-    {
-     "blue": [
-      "settle"
-     ],
-     "purple": [
-      "nokārtot",
-      "apmesties"
-     ]
-    }
-   ],
-   "examples": [
-    {
-     "en": {
-      "blue": [
-       "settled"
-      ]
-     },
-     "lv": {
-      "purple": [
-       "nokārtots"
-      ]
-     }
-    },
-    {
-     "en": {
-      "blue": [
-       "settled"
-      ]
-     },
-     "lv": {
-      "purple": [
-       "nokārtots"
-      ]
-     }
-    },
-    {
-     "en": {
-      "blue": [
-       "settled"
-      ]
-     },
-     "lv": {
-      "purple": [
-       "iedzīvojušies"
-      ]
-     }
-    },
-    {
-     "en": {
-      "blue": [
-       "settled"
-      ]
-     },
-     "lv": {
-      "purple": [
-       "iedzīvojusies"
-      ]
-     }
-    },
-    {
-     "en": {
-      "blue": [
-       "settled"
-      ]
-     },
-     "lv": {
-      "purple": [
-       "nemainīgs"
-      ]
-     }
-    }
-   ],
-   "comparison": [
-    {
-     "word": {
-      "green": [
-       "solved"
-      ]
-     },
-     "meaning": {
-      "purple": [
-       "atrisināts"
-      ]
-     }
-    },
-    {
-     "word": {
-      "green": [
-       "changeable"
-      ]
-     },
-     "meaning": {
-      "purple": [
-       "mainīgs"
-      ]
-     }
-    },
-    {
-     "word": {
-      "green": [
-       "at home"
-      ]
-     },
-     "meaning": {
-      "purple": [
-       "kā mājās"
-      ]
-     }
-    }
-   ],
-   "tip": [
-    {
-     "blue": [
-      "question",
-      "weather"
-     ],
-     "purple": [
-      "nokārtots",
-      "iedzīvojies",
-      "nemainīgs"
-     ]
-    },
-    {
-     "blue": [
-      "unsettled"
-     ],
-     "purple": [
-      "nemierīgs",
-      "mainīgs"
-     ]
-    }
-   ],
-   "important": [
-    {
-     "blue": [
-      "Settled weather"
-     ],
-     "purple": [
-      "nemainīgi"
-     ]
-    },
-    {
-     "blue": [
-      "settle in",
-      "She settled in quickly."
-     ],
-     "purple": [
-      "iedzīvojās"
      ]
     }
    ]
