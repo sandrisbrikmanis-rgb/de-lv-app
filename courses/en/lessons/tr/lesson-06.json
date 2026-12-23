@@ -1,0 +1,925 @@
+{
+ "id": "lesson6",
+ "title": "Ders 6",
+ "subtitle": "Sayılar, çoğul ve isimlerin çoğul biçimleri",
+ "intro": "Altıncı ders: sayılar, çoğul, çift ünlüler ve isimlerin çoğul biçimleri.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Diyaloglar / cümleler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "There is a pencil here.",
+       "lv": "Burada bir kurşun kalem var."
+      },
+      {
+       "id": "d.2",
+       "en": "There are some knives there.",
+       "lv": "Orada birkaç bıçak var."
+      },
+      {
+       "id": "d.3",
+       "en": "Edward takes one knife, two knives, three knives.",
+       "lv": "Edward bir bıçak, iki bıçak, üç bıçak alıyor."
+      },
+      {
+       "id": "d.4",
+       "en": "He puts the knives down again.",
+       "lv": "Bıçakları tekrar yerine bırakıyor."
+      },
+      {
+       "id": "d.5",
+       "en": "All the knives are sharp.",
+       "lv": "Bütün bıçaklar keskin."
+      },
+      {
+       "id": "d.6",
+       "en": "Then he takes a knife again.",
+       "lv": "Sonra yine bir bıçak alıyor."
+      },
+      {
+       "id": "d.7",
+       "en": "He opens the penknife.",
+       "lv": "Çakıyı açıyor."
+      },
+      {
+       "id": "d.8",
+       "en": "He takes the pencil.",
+       "lv": "Kurşun kalemi alıyor."
+      },
+      {
+       "id": "d.9",
+       "en": "He sharpens the pencil.",
+       "lv": "Kurşun kalemin ucunu açıyor."
+      },
+      {
+       "id": "d.10",
+       "en": "He puts down the penknife.",
+       "lv": "Çakıyı bırakıyor."
+      },
+      {
+       "id": "d.11",
+       "en": "He sits down and draws.",
+       "lv": "Yerine oturuyor ve resim çiziyor."
+      },
+      {
+       "id": "d.12",
+       "en": "What is he drawing? He is drawing a key.",
+       "lv": "Ne çiziyor? Bir anahtar çiziyor."
+      },
+      {
+       "id": "d.13",
+       "en": "Grace is drawing a window and a board.",
+       "lv": "Grace bir pencere ve bir yazı tahtası çiziyor."
+      },
+      {
+       "id": "d.14",
+       "en": "Anna is drawing a garden.",
+       "lv": "Anna bir bahçe çiziyor."
+      },
+      {
+       "id": "d.15",
+       "en": "There are four spoons here.",
+       "lv": "Burada dört kaşık var."
+      },
+      {
+       "id": "d.16",
+       "en": "There are five needles there.",
+       "lv": "Orada beş iğne var."
+      },
+      {
+       "id": "d.17",
+       "en": "Grace comes and counts the spoons: there is one spoon; there are two, three, four spoons.",
+       "lv": "Grace geliyor ve kaşıkları sayıyor: bir kaşık var; iki, üç, dört kaşık var."
+      },
+      {
+       "id": "d.18",
+       "en": "Anna counts the needles: there is one needle; there are two, three, four, five needles.",
+       "lv": "Anna iğneleri sayıyor: bir iğne var; iki, üç, dört, beş iğne var."
+      },
+      {
+       "id": "d.19",
+       "en": "How many needles are there here? There is one needle here. There are two, three, four needles there.",
+       "lv": "Burada kaç iğne var? Burada bir iğne var. Orada iki, üç, dört iğne var."
+      },
+      {
+       "id": "d.20",
+       "en": "There are five keys here. There are six spoons there.",
+       "lv": "Burada beş anahtar var. Orada altı kaşık var."
+      },
+      {
+       "id": "d.21",
+       "en": "What is this? This is a hammer. These are five hammers.",
+       "lv": "Bu ne? Bu bir çekiç. Bunlar beş çekiç."
+      },
+      {
+       "id": "d.22",
+       "en": "This is a lid. These are six lids.",
+       "lv": "Bu bir kapak. Bunlar altı kapak."
+      },
+      {
+       "id": "d.23",
+       "en": "This is a bucket. These are seven buckets.",
+       "lv": "Bu bir kova. Bunlar yedi kova."
+      },
+      {
+       "id": "d.24",
+       "en": "This is a plate. These are eight plates.",
+       "lv": "Bu bir tabak. Bunlar sekiz tabak."
+      },
+      {
+       "id": "d.25",
+       "en": "This is a car. These are nine cars.",
+       "lv": "Bu bir araba. Bunlar dokuz araba."
+      },
+      {
+       "id": "d.26",
+       "en": "This is a sledge. These are ten sledges.",
+       "lv": "Bu bir kızak. Bunlar on kızak."
+      },
+      {
+       "id": "d.27",
+       "en": "What are the things like?",
+       "lv": "Eşyalar nasıl?"
+      },
+      {
+       "id": "d.28",
+       "en": "The hammer is small. The hammers are small.",
+       "lv": "Çekiç küçük. Çekiçler küçük."
+      },
+      {
+       "id": "d.29",
+       "en": "The lid is big. The lids are big.",
+       "lv": "Kapak büyük. Kapaklar büyük."
+      },
+      {
+       "id": "d.30",
+       "en": "The bucket is full. The buckets are full.",
+       "lv": "Kova dolu. Kovalar dolu."
+      },
+      {
+       "id": "d.31",
+       "en": "The plate is empty. The plates are empty.",
+       "lv": "Tabak boş. Tabaklar boş."
+      },
+      {
+       "id": "d.32",
+       "en": "The car is heavy. The cars are heavy.",
+       "lv": "Araba ağır. Arabalar ağır."
+      },
+      {
+       "id": "d.33",
+       "en": "The sledge is light. The sledges are light.",
+       "lv": "Kızak hafif. Kızaklar hafif."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Kelimeler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "there is, there are",
+       "lv": "var, bulunuyor",
+       "ipa": "dhear iz, dhear a:"
+      },
+      {
+       "id": "v.3",
+       "en": "some",
+       "lv": "birkaç, bazı",
+       "ipa": "sam"
+      },
+      {
+       "id": "v.4",
+       "en": "put down",
+       "lv": "bırakmak",
+       "ipa": "put daun"
+      },
+      {
+       "id": "v.5",
+       "en": "again",
+       "lv": "yine, tekrar",
+       "ipa": "ıGEN"
+      },
+      {
+       "id": "v.6",
+       "en": "open",
+       "lv": "açmak",
+       "ipa": "OUpın"
+      },
+      {
+       "id": "v.7",
+       "en": "the penknife",
+       "lv": "çakı",
+       "ipa": "dhı PENnayf"
+      },
+      {
+       "id": "v.8",
+       "en": "sharpen",
+       "lv": "ucunu açmak, sivriltmek",
+       "ipa": "ŞA:pın"
+      },
+      {
+       "id": "v.9",
+       "en": "he sharpens",
+       "lv": "ucunu açar",
+       "ipa": "hi: ŞA:pınz"
+      },
+      {
+       "id": "v.10",
+       "en": "sit down",
+       "lv": "oturmak, yerine oturmak",
+       "ipa": "sit daun"
+      },
+      {
+       "id": "v.11",
+       "en": "sits down",
+       "lv": "yerine oturur",
+       "ipa": "sits daun"
+      },
+      {
+       "id": "v.12",
+       "en": "the key",
+       "lv": "anahtar",
+       "ipa": "dhı ki:"
+      },
+      {
+       "id": "v.13",
+       "en": "the window",
+       "lv": "pencere",
+       "ipa": "dhı WİNdou"
+      },
+      {
+       "id": "v.14",
+       "en": "the board",
+       "lv": "yazı tahtası",
+       "ipa": "dhı bo:d"
+      },
+      {
+       "id": "v.15",
+       "en": "the garden",
+       "lv": "bahçe",
+       "ipa": "dhı GA:dın"
+      },
+      {
+       "id": "v.16",
+       "en": "the spoon",
+       "lv": "kaşık",
+       "ipa": "dhı spu:n"
+      },
+      {
+       "id": "v.17",
+       "en": "count",
+       "lv": "saymak",
+       "ipa": "kaunt"
+      },
+      {
+       "id": "v.18",
+       "en": "the needle",
+       "lv": "iğne",
+       "ipa": "dhı Nİ:dl"
+      },
+      {
+       "id": "v.19",
+       "en": "what is this?",
+       "lv": "bu ne?",
+       "ipa": "wot iz dhis"
+      },
+      {
+       "id": "v.20",
+       "en": "the hammer",
+       "lv": "çekiç",
+       "ipa": "dhı HÄma"
+      },
+      {
+       "id": "v.21",
+       "en": "the hammers",
+       "lv": "çekiçler",
+       "ipa": "dhı HÄmaz"
+      },
+      {
+       "id": "v.22",
+       "en": "the lid",
+       "lv": "kapak",
+       "ipa": "dhı lid"
+      },
+      {
+       "id": "v.23",
+       "en": "the plate",
+       "lv": "tabak",
+       "ipa": "dhı pleyt"
+      },
+      {
+       "id": "v.24",
+       "en": "the car",
+       "lv": "araba",
+       "ipa": "dhı ka:"
+      },
+      {
+       "id": "v.25",
+       "en": "the sledge",
+       "lv": "kızak",
+       "ipa": "dhı slec"
+      },
+      {
+       "id": "v.26",
+       "en": "the thing",
+       "lv": "şey, eşya",
+       "ipa": "dhı thing"
+      },
+      {
+       "id": "v.27",
+       "en": "the things",
+       "lv": "şeyler, eşyalar",
+       "ipa": "dhı thingz"
+      },
+      {
+       "id": "v.28",
+       "en": "what are the things like?",
+       "lv": "eşyalar nasıl?",
+       "ipa": "wot a: dhı thingz layk"
+      },
+      {
+       "id": "v.29",
+       "en": "full",
+       "lv": "dolu",
+       "ipa": "ful"
+      },
+      {
+       "id": "v.30",
+       "en": "empty",
+       "lv": "boş",
+       "ipa": "EMPti"
+      },
+      {
+       "id": "v.31",
+       "en": "heavy",
+       "lv": "ağır",
+       "ipa": "HEvi"
+      },
+      {
+       "id": "v.32",
+       "en": "light",
+       "lv": "hafif",
+       "ipa": "layt"
+      },
+      {
+       "id": "v.33",
+       "en": "the bucket",
+       "lv": "kova",
+       "ipa": "dhı BAkit"
+      },
+      {
+       "id": "v.34",
+       "en": "how many?",
+       "lv": "kaç?",
+       "ipa": "hau MEni"
+      },
+      {
+       "id": "v.35",
+       "en": "how many needles?",
+       "lv": "kaç iğne?",
+       "ipa": "hau MEni Nİ:dlz"
+      },
+      {
+       "id": "v.36",
+       "en": "here, there",
+       "lv": "burada, orada",
+       "ipa": "hia, dhea"
+      },
+      {
+       "id": "v.37",
+       "en": "all",
+       "lv": "bütün, hepsi",
+       "ipa": "o:l"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Telaffuz",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Çift ünlüler tek hecede okunur: *five* (fayv), *plate* (pleyt), *count* (kaunt), *open* (OUpın)."
+      },
+      {
+       "id": "i.2",
+       "lv": "*eight* (eyt) ve *light* (layt) kelimelerindeki gh harfleri okunmaz."
+      },
+      {
+       "id": "i.3",
+       "lv": "Ünlünün uzunluğu kelimeyi değiştirir, bu yüzden kısa ve uzun ünlüleri açıkça ayır: *lid* (lid), *needle* (Nİ:dl); *full* (ful), *spoon* (spu:n)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Çoğul eki -s; p, t, k, f seslerinden sonra s okunur: *plates* (pleyts). Ünlülerden ve titreşimli ünsüzlerden sonra z gibi okunur: *keys* (ki:z), *spoons* (spu:nz). -es eki s, z, ş, ç, c seslerinden sonra (iz) okunur: *benches* (BENçiz)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Dilbilgisi",
+   "groups": [
+    {
+     "title": "1–10 arası sayılar",
+     "id": "g-num",
+     "items": [
+      {
+       "id": "g1.1",
+       "en": "one",
+       "lv": "bir",
+       "ipa": "wan"
+      },
+      {
+       "id": "g1.2",
+       "en": "two",
+       "lv": "iki",
+       "ipa": "tu:"
+      },
+      {
+       "id": "g1.3",
+       "en": "three",
+       "lv": "üç",
+       "ipa": "thri:"
+      },
+      {
+       "id": "g1.4",
+       "en": "four",
+       "lv": "dört",
+       "ipa": "fo:"
+      },
+      {
+       "id": "g1.5",
+       "en": "five",
+       "lv": "beş",
+       "ipa": "fayv"
+      },
+      {
+       "id": "g1.6",
+       "en": "six",
+       "lv": "altı",
+       "ipa": "siks"
+      },
+      {
+       "id": "g1.7",
+       "en": "seven",
+       "lv": "yedi",
+       "ipa": "SEvn"
+      },
+      {
+       "id": "g1.8",
+       "en": "eight",
+       "lv": "sekiz",
+       "ipa": "eyt"
+      },
+      {
+       "id": "g1.9",
+       "en": "nine",
+       "lv": "dokuz",
+       "ipa": "nayn"
+      },
+      {
+       "id": "g1.10",
+       "en": "ten",
+       "lv": "on",
+       "ipa": "ten"
+      }
+     ]
+    },
+    {
+     "title": "Bir: *one* ve *a*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Bir sayısı *one* diye söylenir ve bütün isimlerle aynıdır. Sayı önemli değilse *a* veya *an* denir: *a knife* — (herhangi) bir bıçak, *one knife* — bir (tek) bıçak."
+      },
+      {
+       "id": "g2.2",
+       "en": "one pupil",
+       "lv": "bir öğrenci (erkek veya kız)"
+      },
+      {
+       "id": "g2.3",
+       "en": "one child",
+       "lv": "bir çocuk"
+      },
+      {
+       "id": "g2.4",
+       "en": "one needle",
+       "lv": "bir iğne"
+      }
+     ]
+    },
+    {
+     "title": "*is* ve *are*",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Tekilde *is*, çoğulda *are* denir. *there is* ve *there are* için de aynı kural geçerlidir."
+      },
+      {
+       "id": "g3.2",
+       "en": "The pupil is small. The pupils are small.",
+       "lv": "Öğrenci küçük. Öğrenciler küçük."
+      },
+      {
+       "id": "g3.3",
+       "en": "There is a key here. There are two keys here.",
+       "lv": "Burada bir anahtar var. Burada iki anahtar var."
+      }
+     ]
+    },
+    {
+     "title": "Bu ne?",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Türkçede “bu” ve “bunlar” denir. İngilizcede *What is this?* diye sorulur; tekilde *This is*, çoğulda *These are* ile cevap verilir. Cinsiyet ayrımı yoktur."
+      },
+      {
+       "id": "g4.2",
+       "en": "This is a hammer.",
+       "lv": "Bu bir çekiç."
+      },
+      {
+       "id": "g4.3",
+       "en": "This is a needle.",
+       "lv": "Bu bir iğne."
+      },
+      {
+       "id": "g4.4",
+       "en": "These are hammers.",
+       "lv": "Bunlar çekiç."
+      },
+      {
+       "id": "g4.5",
+       "en": "These are needles.",
+       "lv": "Bunlar iğne."
+      },
+      {
+       "id": "g4.6",
+       "lv": "*It is* ve *They are* ile de cevap verilebilir: *It is a hammer.* *this* ve *these* hakkında daha fazlası 9. derste."
+      }
+     ]
+    },
+    {
+     "title": "Kızak",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "İngilizce *sledge* kelimesi, Türkçe “kızak” gibi hem tekil hem çoğul kullanılır; ama Türkçeden farklı olarak sayıdan sonra çoğul olur: *one sledge, ten sledges*."
+      }
+     ]
+    },
+    {
+     "title": "Çoğul",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Kelimelerin çoğu çoğulda -s eki alır. Türkçeden farklı olarak bu ek sayılardan sonra da gereklidir."
+      },
+      {
+       "id": "g6.2",
+       "en": "the plate → the plates",
+       "lv": "tabak → tabaklar"
+      },
+      {
+       "id": "g6.3",
+       "en": "the key → the keys",
+       "lv": "anahtar → anahtarlar"
+      },
+      {
+       "id": "g6.4",
+       "lv": "s, x, sh ve ch harflerinden sonra -es eklenir. Kelime ünsüz ve y ile bitiyorsa -ies yazılır. Bazı kelimelerde f veya fe yerine -ves gelir."
+      },
+      {
+       "id": "g6.5",
+       "en": "the bench → the benches",
+       "lv": "bank → banklar"
+      },
+      {
+       "id": "g6.6",
+       "en": "the city → the cities",
+       "lv": "şehir → şehirler"
+      },
+      {
+       "id": "g6.7",
+       "en": "the knife → the knives",
+       "lv": "bıçak → bıçaklar"
+      },
+      {
+       "id": "g6.8",
+       "lv": "Bazı kelimelerin çoğulunu ayrıca öğrenmek gerekir."
+      },
+      {
+       "id": "g6.9",
+       "en": "the child → the children",
+       "lv": "çocuk → çocuklar"
+      },
+      {
+       "id": "g6.10",
+       "en": "the man → the men",
+       "lv": "erkek → erkekler"
+      },
+      {
+       "id": "g6.11",
+       "en": "the woman → the women",
+       "lv": "kadın → kadınlar"
+      },
+      {
+       "id": "g6.12",
+       "lv": "*a* ve *an* çoğulda kullanılmaz: *This is a car. — These are cars.*"
+      }
+     ]
+    },
+    {
+     "title": "Kaç?",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*how many?* sayılabilen bütün isimlerle kullanılır. Türkçeden farklı olarak ardından çoğul gelir."
+      },
+      {
+       "id": "g7.2",
+       "en": "How many plates?",
+       "lv": "Kaç tabak?"
+      },
+      {
+       "id": "g7.3",
+       "en": "How many needles?",
+       "lv": "Kaç iğne?"
+      }
+     ]
+    },
+    {
+     "title": "*sit down* — yerine oturmak",
+     "id": "g-sent",
+     "items": [
+      {
+       "id": "g8.0",
+       "lv": "*sit* oturur durumda olmak, *sit down* ise yerine oturmak demektir. Türkçede ikisi için de çoğu zaman “oturmak” denir."
+      },
+      {
+       "id": "g8.1",
+       "en": "I sit down",
+       "lv": "ben yerime otururum"
+      },
+      {
+       "id": "g8.2",
+       "en": "you sit down",
+       "lv": "sen yerine oturursun"
+      },
+      {
+       "id": "g8.3",
+       "en": "he / she sits down",
+       "lv": "o yerine oturur"
+      },
+      {
+       "id": "g8.4",
+       "en": "we sit down",
+       "lv": "biz yerimize otururuz"
+      },
+      {
+       "id": "g8.5",
+       "en": "you sit down",
+       "lv": "siz yerinize oturursunuz"
+      },
+      {
+       "id": "g8.6",
+       "en": "they sit down",
+       "lv": "onlar yerlerine oturur"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Çevir",
+   "intro": "İngilizce söyle. Cevap daha sonra kartta görünür.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Paul bir kurşun kalem alıyor ve resim çiziyor.",
+       "en": "Paul takes a pencil and draws.",
+       "also": [
+        "Paul is taking a pencil and drawing.",
+        "Paul takes the pencil and draws."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ne çiziyor?",
+       "en": "What is he drawing?",
+       "also": [
+        "What's he drawing?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Bir kova çiziyor.",
+       "en": "He is drawing a bucket.",
+       "also": [
+        "He's drawing a bucket."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Kim araba çiziyor?",
+       "en": "Who is drawing a car?",
+       "also": [
+        "Who's drawing a car?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Kız bir kızak çiziyor.",
+       "en": "The girl is drawing a sledge.",
+       "also": [
+        "The girl is drawing the sledge."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Burada kaç iğne var?",
+       "en": "How many needles are there here?",
+       "also": [
+        "How many needles are here?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Burada altı iğne var.",
+       "en": "There are six needles here."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Kaç tabak?",
+       "en": "How many plates?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Üç iğne alıyorum.",
+       "en": "I am taking three needles.",
+       "also": [
+        "I'm taking three needles.",
+        "I take three needles."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "İki iğne bırakıyorum.",
+       "en": "I am putting down two needles.",
+       "also": [
+        "I'm putting down two needles.",
+        "I am putting two needles down.",
+        "I put down two needles."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Bıçakları ve tabakları kim sayıyor?",
+       "en": "Who is counting the knives and the plates?",
+       "also": [
+        "Who's counting the knives and the plates?",
+        "Who is counting the knives and plates?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Bu bir kapak.",
+       "en": "This is a lid.",
+       "also": [
+        "It is a lid.",
+        "It's a lid.",
+        "That is a lid.",
+        "That's a lid."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Bunlar kapak.",
+       "en": "These are lids.",
+       "also": [
+        "They are lids.",
+        "They're lids.",
+        "Those are lids."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Bu bir kurşun kalem.",
+       "en": "This is a pencil.",
+       "also": [
+        "It is a pencil.",
+        "It's a pencil.",
+        "That is a pencil.",
+        "That's a pencil."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Bunlar kurşun kalem.",
+       "en": "These are pencils.",
+       "also": [
+        "They are pencils.",
+        "They're pencils.",
+        "Those are pencils."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Öğretmen ne yapıyor?",
+       "en": "What is the teacher doing?",
+       "also": [
+        "What's the teacher doing?"
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Öğretmen bir bıçak alıyor ve kurşun kalemin ucunu açıyor.",
+       "en": "The teacher is taking a knife and sharpening the pencil.",
+       "also": [
+        "The teacher takes a knife and sharpens the pencil.",
+        "The teacher is taking a knife and sharpening a pencil."
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Bu ne?",
+       "en": "What is this?",
+       "also": [
+        "What's this?",
+        "What is that?",
+        "What's that?",
+        "What is it?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Bu bir tükenmez kalem.",
+       "en": "This is a pen.",
+       "also": [
+        "It is a pen.",
+        "It's a pen.",
+        "That is a pen.",
+        "That's a pen."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Tükenmez kalem nasıl?",
+       "en": "What is the pen like?",
+       "also": [
+        "What's the pen like?"
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Tükenmez kalem siyah.",
+       "en": "The pen is black."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

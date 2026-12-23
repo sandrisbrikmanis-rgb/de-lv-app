@@ -1,0 +1,545 @@
+{
+ "id": "lesson2",
+ "title": "Ders 2",
+ "subtitle": "Diyaloglar, kelimeler, telaffuz, dilbilgisi ve çeviri",
+ "intro": "İkinci ders: diyaloglar, kelimeler, telaffuz, dilbilgisi ve çeviri. Burada 1. dersin kelimeleri de tekrarlanır.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Diyaloglar / cümleler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Are you playing? No, I am not playing; I am working.",
+       "lv": "Oynuyor musun? Hayır, oynamıyorum, çalışıyorum."
+      },
+      {
+       "id": "d.2",
+       "en": "Paul is not asking; he is working.",
+       "lv": "Paul sormuyor, çalışıyor."
+      },
+      {
+       "id": "d.3",
+       "en": "Are you working? No, I am not working; I am singing.",
+       "lv": "Çalışıyor musun? Hayır, çalışmıyorum, şarkı söylüyorum."
+      },
+      {
+       "id": "d.4",
+       "en": "What is Paul doing? He is playing.",
+       "lv": "Paul ne yapıyor? Oynuyor."
+      },
+      {
+       "id": "d.5",
+       "en": "What is Mary doing? She is singing.",
+       "lv": "Mary ne yapıyor? Şarkı söylüyor."
+      },
+      {
+       "id": "d.6",
+       "en": "Paul is playing, but Mary is singing.",
+       "lv": "Paul oynuyor, ama Mary şarkı söylüyor."
+      },
+      {
+       "id": "d.7",
+       "en": "Are you singing? No, we are not singing; we are working.",
+       "lv": "Şarkı mı söylüyorsunuz? Hayır, şarkı söylemiyoruz, çalışıyoruz."
+      },
+      {
+       "id": "d.8",
+       "en": "What are Paul and Mary doing? They are asking. They are not answering.",
+       "lv": "Paul ve Mary ne yapıyor? Soruyorlar. Cevap vermiyorlar."
+      },
+      {
+       "id": "d.9",
+       "en": "Who is working? We are working. We are doing sums and drawing.",
+       "lv": "Kim çalışıyor? Biz çalışıyoruz. Hesap yapıyoruz ve resim çiziyoruz."
+      },
+      {
+       "id": "d.10",
+       "en": "They are coming, asking, answering, working, playing, singing and going.",
+       "lv": "Geliyorlar, soruyorlar, cevap veriyorlar, çalışıyorlar, oynuyorlar, şarkı söylüyorlar ve gidiyorlar."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Kelimeler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "play",
+       "lv": "oynamak; oyun oynamak",
+       "ipa": "pley"
+      },
+      {
+       "id": "v.2",
+       "en": "no",
+       "lv": "hayır",
+       "ipa": "nou"
+      },
+      {
+       "id": "v.3",
+       "en": "not",
+       "lv": "değil, -me/-ma",
+       "ipa": "not"
+      },
+      {
+       "id": "v.4",
+       "en": "work",
+       "lv": "çalışmak",
+       "ipa": "wö:k"
+      },
+      {
+       "id": "v.5",
+       "en": "ask",
+       "lv": "sormak",
+       "ipa": "a:sk"
+      },
+      {
+       "id": "v.6",
+       "en": "what is he / she doing?",
+       "lv": "ne yapıyor?",
+       "ipa": "wot iz hi: / şi: DU:ing"
+      },
+      {
+       "id": "v.7",
+       "en": "what are they doing?",
+       "lv": "ne yapıyorlar?",
+       "ipa": "wot a: dhey DU:ing"
+      },
+      {
+       "id": "v.8",
+       "en": "but",
+       "lv": "ama",
+       "ipa": "bat"
+      },
+      {
+       "id": "v.9",
+       "en": "answer",
+       "lv": "cevap vermek",
+       "ipa": "A:Nsa"
+      },
+      {
+       "id": "v.10",
+       "en": "do sums",
+       "lv": "hesap yapmak",
+       "ipa": "du: samz"
+      },
+      {
+       "id": "v.11",
+       "en": "draw",
+       "lv": "resim çizmek",
+       "ipa": "dro:"
+      },
+      {
+       "id": "v.12",
+       "en": "Mary",
+       "lv": "Mary",
+       "ipa": "MEAri"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Telaffuz",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Kelime sonundaki ve ünsüzden önceki r harfi Britanya telaffuzunda duyulmaz: *work* (wö:k), *answer* (A:Nsa)."
+      },
+      {
+       "id": "i.2",
+       "lv": "*answer* kelimesinde w harfi de okunmaz. *what* kelimesindeki wh harfleri w gibi okunur: (wot)."
+      },
+      {
+       "id": "i.3",
+       "lv": "*no* kelimesinde o harfi ou gibi okunur: (nou). *not* kelimesinde ise kısa bir o'dur: (not)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Parantez içindeki dh işareti, dil ucu üst dişlere değdirilerek söylenen titreşimli bir sestir; z'ye benzer, ama peltektir: *they* (dhey)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Dilbilgisi",
+   "groups": [
+    {
+     "title": "1. -s ve -ing ekleri",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Geniş zamanda *he* ve *she* kelimelerinden sonra fiil -s eki alır: *plays*, *works*, *asks*, *answers*, *draws*. Şu anda olan şeyler için *am*, *is* veya *are* + -ing denir: *playing*, *working*, *asking*, *answering*, *drawing*, *doing*."
+      }
+     ]
+    },
+    {
+     "title": "*answer* — cevap vermek",
+     "id": "g-resp",
+     "items": [
+      {
+       "id": "g2.1",
+       "en": "I answer",
+       "lv": "ben cevap veririm"
+      },
+      {
+       "id": "g2.2",
+       "en": "you answer",
+       "lv": "sen cevap verirsin"
+      },
+      {
+       "id": "g2.3",
+       "en": "he / she answers",
+       "lv": "o cevap verir"
+      },
+      {
+       "id": "g2.4",
+       "en": "we answer",
+       "lv": "biz cevap veririz"
+      },
+      {
+       "id": "g2.5",
+       "en": "you answer",
+       "lv": "siz cevap verirsiniz"
+      },
+      {
+       "id": "g2.6",
+       "en": "they answer",
+       "lv": "onlar cevap verir"
+      }
+     ]
+    },
+    {
+     "title": "*work* — çalışmak",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "I work",
+       "lv": "ben çalışırım"
+      },
+      {
+       "id": "g3.2",
+       "en": "you work",
+       "lv": "sen çalışırsın"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she works",
+       "lv": "o çalışır"
+      },
+      {
+       "id": "g3.4",
+       "en": "we work",
+       "lv": "biz çalışırız"
+      },
+      {
+       "id": "g3.5",
+       "en": "you work",
+       "lv": "siz çalışırsınız"
+      },
+      {
+       "id": "g3.6",
+       "en": "they work",
+       "lv": "onlar çalışır"
+      }
+     ]
+    },
+    {
+     "title": "*do* — yapmak",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "*he* ve *she* kelimelerinden sonra -es yazılır: *does*. Okunuş da değişir: *do* (du:), ama *does* (daz)."
+      },
+      {
+       "id": "g4.1",
+       "en": "I do",
+       "lv": "ben yaparım"
+      },
+      {
+       "id": "g4.2",
+       "en": "you do",
+       "lv": "sen yaparsın"
+      },
+      {
+       "id": "g4.3",
+       "en": "he / she does",
+       "lv": "o yapar"
+      },
+      {
+       "id": "g4.4",
+       "en": "we do",
+       "lv": "biz yaparız"
+      },
+      {
+       "id": "g4.5",
+       "en": "you do",
+       "lv": "siz yaparsınız"
+      },
+      {
+       "id": "g4.6",
+       "en": "they do",
+       "lv": "onlar yapar"
+      }
+     ]
+    },
+    {
+     "title": "*play* — oynamak",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "Şu anda olan şey -ing ile söylenir: *I am playing.* Sık sık veya genellikle olan şey bu tablodaki biçimlerle söylenir: *I play.*"
+      },
+      {
+       "id": "g5.1",
+       "en": "I play",
+       "lv": "ben oynarım"
+      },
+      {
+       "id": "g5.2",
+       "en": "you play",
+       "lv": "sen oynarsın"
+      },
+      {
+       "id": "g5.3",
+       "en": "he / she plays",
+       "lv": "o oynar"
+      },
+      {
+       "id": "g5.4",
+       "en": "we play",
+       "lv": "biz oynarız"
+      },
+      {
+       "id": "g5.5",
+       "en": "you play",
+       "lv": "siz oynarsınız"
+      },
+      {
+       "id": "g5.6",
+       "en": "they play",
+       "lv": "onlar oynar"
+      }
+     ]
+    },
+    {
+     "title": "2. Soru kelimesi",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Soru kelimesi, örneğin *what* — ne? veya *who* — kim?, cümlenin başında durur. *what* kelimesinden sonra *am*, *is* veya *are*, sonra kişi, en sonda da -ing ekli kelime gelir."
+      },
+      {
+       "id": "g6.2",
+       "en": "What are you doing?",
+       "lv": "Ne yapıyorsun?"
+      },
+      {
+       "id": "g6.3",
+       "en": "What is he doing?",
+       "lv": "O (erkek) ne yapıyor?"
+      },
+      {
+       "id": "g6.4",
+       "en": "What is she doing?",
+       "lv": "O (kadın) ne yapıyor?"
+      },
+      {
+       "id": "g6.5",
+       "en": "What are they doing?",
+       "lv": "Onlar ne yapıyor?"
+      }
+     ]
+    },
+    {
+     "title": "3. *not* ile olumsuzluk",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Cümlede *am*, *is* veya *are* varsa, *not* kelimesi hemen onun arkasına gelir."
+      },
+      {
+       "id": "g7.2",
+       "en": "He is not coming.",
+       "lv": "O gelmiyor."
+      },
+      {
+       "id": "g7.3",
+       "en": "They are not singing.",
+       "lv": "Onlar şarkı söylemiyor."
+      },
+      {
+       "id": "g7.4",
+       "lv": "Konuşmada kısaca şöyle denir: *I'm not*, *he isn't*, *they aren't*."
+      },
+      {
+       "id": "g7.5",
+       "lv": "Geniş zamanda *do not* (kısaca *don't*) denir, ama *he* ve *she* kelimelerinden sonra *does not* (kısaca *doesn't*) denir. O zaman fiil -s almaz."
+      },
+      {
+       "id": "g7.6",
+       "en": "I do not play.",
+       "lv": "Ben oynamam (genellikle oynamam)."
+      },
+      {
+       "id": "g7.7",
+       "en": "He does not play.",
+       "lv": "O oynamaz (genellikle oynamaz)."
+      },
+      {
+       "id": "g7.8",
+       "lv": "*no* “hayır” demektir, *not* ise “değil” veya -me/-ma ekinin karşılığıdır. Cevapta çoğu zaman ikisi birden bulunur."
+      },
+      {
+       "id": "g7.9",
+       "en": "No, I am not playing.",
+       "lv": "Hayır, oynamıyorum."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Çevir",
+   "intro": "Tam şu anda ne olduğunu İngilizce söyle. Cevap daha sonra kartta görünür.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kim soruyor?",
+       "en": "Who is asking?",
+       "also": [
+        "Who's asking?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Paul soruyor.",
+       "en": "Paul is asking."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Onlar soruyor.",
+       "en": "They are asking.",
+       "also": [
+        "They're asking."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Paul cevap veriyor mu?",
+       "en": "Is Paul answering?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Hayır, o cevap vermiyor, soruyor.",
+       "en": "No, he is not answering; he is asking.",
+       "also": [
+        "No, he isn't answering; he's asking.",
+        "No, he's not answering; he's asking."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Paul ve Mary şarkı mı söylüyor?",
+       "en": "Are Paul and Mary singing?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Hayır, şarkı söylemiyorlar, hesap yapıyorlar.",
+       "en": "No, they are not singing; they are doing sums.",
+       "also": [
+        "No, they aren't singing; they're doing sums.",
+        "No, they're not singing; they're doing sums."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Ne yapıyorsun?",
+       "en": "What are you doing?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Ayakta duruyorum ve şarkı söylüyorum.",
+       "en": "I am standing and singing.",
+       "also": [
+        "I'm standing and singing."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Resim mi çiziyorsunuz?",
+       "en": "Are you drawing?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Evet, resim çiziyoruz, ama Mary oynuyor.",
+       "en": "Yes, we are drawing, but Mary is playing.",
+       "also": [
+        "Yes, we're drawing, but Mary is playing."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Ne yapıyorsunuz?",
+       "en": "What are you doing?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Geliyoruz ve cevap veriyoruz.",
+       "en": "We are coming and answering.",
+       "also": [
+        "We're coming and answering."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Kim gidiyor?",
+       "en": "Who is going?",
+       "also": [
+        "Who's going?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Biz gidiyoruz.",
+       "en": "We are going.",
+       "also": [
+        "We're going."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

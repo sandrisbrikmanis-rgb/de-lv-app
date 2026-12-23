@@ -1,0 +1,479 @@
+{
+ "id": "lesson7",
+ "title": "Ders 7",
+ "subtitle": "Emir kipi, kibar hitap ve çoğul",
+ "intro": "Yedinci ders: emir kipi, kibar hitap ve çoğul.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Diyaloglar / cümleler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Jack, sing a song! What are you doing? I am singing a song.",
+       "lv": "Jack, bir şarkı söyle! Ne yapıyorsun? Bir şarkı söylüyorum."
+      },
+      {
+       "id": "d.2",
+       "en": "Jack and Helen, sing a song! What are you doing? We are singing a song.",
+       "lv": "Jack ve Helen, bir şarkı söyleyin! Ne yapıyorsunuz? Bir şarkı söylüyoruz."
+      },
+      {
+       "id": "d.3",
+       "en": "Mrs Miller, please sing a song! What are you doing? I am singing a song.",
+       "lv": "Bayan Miller, lütfen bir şarkı söyleyin! Ne yapıyorsunuz? Bir şarkı söylüyorum."
+      },
+      {
+       "id": "d.4",
+       "en": "Jack, count the plates! What is Jack doing? He is counting the plates.",
+       "lv": "Jack, tabakları say! Jack ne yapıyor? Tabakları sayıyor."
+      },
+      {
+       "id": "d.5",
+       "en": "Jack and Helen, count the plates! What are Jack and Helen doing? They are counting the plates.",
+       "lv": "Jack ve Helen, tabakları sayın! Jack ve Helen ne yapıyor? Tabakları sayıyorlar."
+      },
+      {
+       "id": "d.6",
+       "en": "Mrs Miller, please count the plates!",
+       "lv": "Bayan Miller, lütfen tabakları sayın!"
+      },
+      {
+       "id": "d.7",
+       "en": "Jack, open the window! What is Jack doing? He is opening the window.",
+       "lv": "Jack, pencereyi aç! Jack ne yapıyor? Pencereyi açıyor."
+      },
+      {
+       "id": "d.8",
+       "en": "Jack and Helen, open the windows! What are Jack and Helen doing? They are opening the windows.",
+       "lv": "Jack ve Helen, pencereleri açın! Jack ve Helen ne yapıyor? Pencereleri açıyorlar."
+      },
+      {
+       "id": "d.9",
+       "en": "Mrs Miller, please open all the windows!",
+       "lv": "Bayan Miller, lütfen bütün pencereleri açın!"
+      },
+      {
+       "id": "d.10",
+       "en": "Mrs Miller is opening all the windows.",
+       "lv": "Bayan Miller bütün pencereleri açıyor."
+      },
+      {
+       "id": "d.0",
+       "lv": "Bir şey gösterilirken veya adı söylenirken İngilizcede tek bir eşya için *This is …*, birden çok eşya için *These are …* denir. Türkçede burada “bu” ve “bunlar” denir."
+      },
+      {
+       "id": "d.11",
+       "en": "This is the mirror. These are the mirrors.",
+       "lv": "Bu ayna. Bunlar aynalar."
+      },
+      {
+       "id": "d.12",
+       "en": "This is the cloth. These are the cloths.",
+       "lv": "Bu bez. Bunlar bezler."
+      },
+      {
+       "id": "d.13",
+       "en": "This is the spade. These are the spades.",
+       "lv": "Bu kürek. Bunlar kürekler."
+      },
+      {
+       "id": "d.14",
+       "en": "This is the broom. These are the brooms.",
+       "lv": "Bu süpürge. Bunlar süpürgeler."
+      },
+      {
+       "id": "d.15",
+       "en": "This is the dustpan. These are the dustpans.",
+       "lv": "Bu faraş. Bunlar faraşlar."
+      },
+      {
+       "id": "d.16",
+       "en": "This is the bowl. These are the bowls.",
+       "lv": "Bu kâse. Bunlar kâseler."
+      },
+      {
+       "id": "d.17",
+       "en": "This is the room. These are the rooms.",
+       "lv": "Bu oda. Bunlar odalar."
+      },
+      {
+       "id": "d.18",
+       "en": "This is the bank. These are the banks.",
+       "lv": "Bu kıyı. Bunlar kıyılar."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Kelimeler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "sing",
+       "lv": "şarkı söylemek",
+       "ipa": "sing"
+      },
+      {
+       "id": "v.2",
+       "en": "sing!",
+       "lv": "şarkı söyle!",
+       "ipa": "sing"
+      },
+      {
+       "id": "v.3",
+       "en": "sing!",
+       "lv": "şarkı söyleyin! (birden çok kişiye)",
+       "ipa": "sing"
+      },
+      {
+       "id": "v.4",
+       "en": "please sing!",
+       "lv": "lütfen şarkı söyleyin! (kibarca)",
+       "ipa": "pli:z sing"
+      },
+      {
+       "id": "v.5",
+       "en": "the song",
+       "lv": "şarkı",
+       "ipa": "dhı song"
+      },
+      {
+       "id": "v.6",
+       "en": "you",
+       "lv": "siz (kibar)",
+       "ipa": "yu:"
+      },
+      {
+       "id": "v.7",
+       "en": "count",
+       "lv": "saymak",
+       "ipa": "kaunt"
+      },
+      {
+       "id": "v.8",
+       "en": "Mrs Miller",
+       "lv": "Bayan Miller",
+       "ipa": "Mİsiz Mİla"
+      },
+      {
+       "id": "v.9",
+       "en": "open",
+       "lv": "açmak",
+       "ipa": "OUpın"
+      },
+      {
+       "id": "v.10",
+       "en": "the window",
+       "lv": "pencere",
+       "ipa": "dhı WİNdou"
+      },
+      {
+       "id": "v.11",
+       "en": "all",
+       "lv": "bütün, hepsi",
+       "ipa": "o:l"
+      },
+      {
+       "id": "v.12",
+       "en": "the mirror",
+       "lv": "ayna",
+       "ipa": "dhı Mİra"
+      },
+      {
+       "id": "v.13",
+       "en": "the cloth",
+       "lv": "bez",
+       "ipa": "dhı kloth"
+      },
+      {
+       "id": "v.14",
+       "en": "the spade",
+       "lv": "kürek (toprak kazmak için)",
+       "ipa": "dhı speyd"
+      },
+      {
+       "id": "v.15",
+       "en": "the broom",
+       "lv": "süpürge",
+       "ipa": "dhı bru:m"
+      },
+      {
+       "id": "v.16",
+       "en": "the dustpan",
+       "lv": "faraş (toz ve çöp için)",
+       "ipa": "dhı DASTpän"
+      },
+      {
+       "id": "v.17",
+       "en": "the bowl",
+       "lv": "kâse",
+       "ipa": "dhı boul"
+      },
+      {
+       "id": "v.18",
+       "en": "the room",
+       "lv": "oda",
+       "ipa": "dhı ru:m"
+      },
+      {
+       "id": "v.19",
+       "en": "the bank",
+       "lv": "kıyı (nehir kenarı); aynı kelime “banka” anlamına da gelir",
+       "ipa": "dhı bänk"
+      },
+      {
+       "id": "v.20",
+       "en": "please",
+       "lv": "lütfen",
+       "ipa": "pli:z"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Telaffuz",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "*broom* (bru:m) ve *room* (ru:m) kelimelerindeki iki o harfi (oo) uzun u: olarak okunur."
+      },
+      {
+       "id": "i.2",
+       "lv": "*window* (WİNdou) ve *bowl* (boul) kelimelerindeki ow harfleri ou gibi okunur. *now* (nau) kelimesinde ise au gibi okunur."
+      },
+      {
+       "id": "i.3",
+       "lv": "Uzunca kelimelerin sonundaki vurgusuz er ve or kısa bir a gibi okunur, r duyulmaz: *Miller* (Mİla), *mirror* (Mİra)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Dilbilgisi",
+   "groups": [
+    {
+     "title": "1. Tek kişiye emir",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "İngilizcede emir, fiilin temel biçimidir. Ek almaz ve *you* kelimesi söylenmez."
+      },
+      {
+       "id": "g1.2",
+       "en": "sing!, count!, open!, answer!",
+       "lv": "şarkı söyle!, say!, aç!, cevap ver!"
+      },
+      {
+       "id": "g1.3",
+       "lv": "Neredeyse hiç istisna yoktur: geniş zamanda değişen fiiller de emirde temel biçimdedir (*he goes*, ama *Go!*)."
+      },
+      {
+       "id": "g1.4",
+       "en": "come!, go!, do!, go out!",
+       "lv": "gel!, git!, yap!, dışarı çık!"
+      }
+     ]
+    },
+    {
+     "title": "2. Birden çok kişiye emir",
+     "id": "g-vos",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Birden çok kişiye verilen emir tamamen aynıdır. Kime söylendiği hitaptan anlaşılır: *Jack, sing!* — Jack, şarkı söyle! *Jack and Helen, sing!* — Jack ve Helen, şarkı söyleyin!"
+      },
+      {
+       "id": "g2.2",
+       "en": "sing!, count!, open!, answer!, come!, go!",
+       "lv": "şarkı söyleyin!, sayın!, açın!, cevap verin!, gelin!, gidin!"
+      }
+     ]
+    },
+    {
+     "title": "3. Kibar emir",
+     "id": "g-usted",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Özel bir kibarlık biçimi yoktur. Kibarca rica etmek için *please* — lütfen — eklenir. Cümle başında ondan sonra virgül konmaz, ama cümle sonunda *please* kelimesinden önce virgül konur."
+      },
+      {
+       "id": "g3.2",
+       "en": "Please sing! Sing, please!",
+       "lv": "Lütfen şarkı söyleyin!"
+      },
+      {
+       "id": "g3.3",
+       "en": "Please open the window! Open the window, please!",
+       "lv": "Lütfen pencereyi açın!"
+      },
+      {
+       "id": "g3.4",
+       "lv": "Hitapta *Mrs* ve soyadı “bayan”, *Mr* ve soyadı “bay” demektir: *Mrs Miller* — Bayan Miller, *Mr Miller* — Bay Miller. Bunların önünde artikel yoktur."
+      }
+     ]
+    },
+    {
+     "title": "4. Olumsuz emir: *don't*",
+     "id": "g-dont",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Bir şeyi yapmak yasaksa veya gerekmiyorsa fiilin önüne *don't* konur. Tam biçimi *do not* şeklindedir."
+      },
+      {
+       "id": "g4.2",
+       "en": "Don't sing! Don't open the window!",
+       "lv": "Şarkı söyleme! Pencereyi açma!"
+      },
+      {
+       "id": "g4.3",
+       "en": "Please don't go!",
+       "lv": "Lütfen gitme! Lütfen gitmeyin!"
+      }
+     ]
+    },
+    {
+     "title": "5. *count* — saymak",
+     "id": "g-contar",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "I count",
+       "lv": "ben sayarım"
+      },
+      {
+       "id": "g5.2",
+       "en": "you count",
+       "lv": "sen sayarsın"
+      },
+      {
+       "id": "g5.3",
+       "en": "he / she counts",
+       "lv": "o sayar"
+      },
+      {
+       "id": "g5.4",
+       "en": "we count",
+       "lv": "biz sayarız"
+      },
+      {
+       "id": "g5.5",
+       "en": "you count",
+       "lv": "siz sayarsınız"
+      },
+      {
+       "id": "g5.6",
+       "en": "they count",
+       "lv": "onlar sayar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Alıştırma",
+   "intro": "Üç emir söyle: normal, olumsuz ve kibar.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "ask: Ask! / Don't ask! / Please ask!",
+       "lv": "sormak — sor! / sorma! / lütfen sorun!"
+      },
+      {
+       "id": "u.2",
+       "en": "answer: Answer! / Don't answer! / Please answer!",
+       "lv": "cevap vermek — cevap ver! / cevap verme! / lütfen cevap verin!"
+      },
+      {
+       "id": "u.3",
+       "en": "praise: Praise him! / Don't praise him! / Please praise him!",
+       "lv": "övmek — onu öv! / onu övme! / lütfen onu övün!"
+      },
+      {
+       "id": "u.4",
+       "en": "love: Love him! / Don't love him! / Please love him!",
+       "lv": "sevmek — onu sev! / onu sevme! / lütfen onu sevin!"
+      },
+      {
+       "id": "u.5",
+       "en": "count: Count! / Don't count! / Please count!",
+       "lv": "saymak — say! / sayma! / lütfen sayın!"
+      },
+      {
+       "id": "u.6",
+       "en": "show: Show it! / Don't show it! / Please show it!",
+       "lv": "göstermek — onu göster! / onu gösterme! / lütfen onu gösterin!"
+      },
+      {
+       "id": "u.7",
+       "en": "draw: Draw! / Don't draw! / Please draw!",
+       "lv": "resim çizmek — resim çiz! / resim çizme! / lütfen resim çizin!"
+      },
+      {
+       "id": "u.8",
+       "en": "do sums: Do sums! / Don't do sums! / Please do sums!",
+       "lv": "hesap yapmak — hesap yap! / hesap yapma! / lütfen hesap yapın!"
+      },
+      {
+       "id": "u.9",
+       "en": "work: Work! / Don't work! / Please work!",
+       "lv": "çalışmak — çalış! / çalışma! / lütfen çalışın!"
+      },
+      {
+       "id": "u.10",
+       "en": "come: Come! / Don't come! / Please come!",
+       "lv": "gelmek — gel! / gelme! / lütfen gelin!"
+      },
+      {
+       "id": "u.11",
+       "en": "go: Go! / Don't go! / Please go!",
+       "lv": "gitmek — git! / gitme! / lütfen gidin!"
+      },
+      {
+       "id": "u.12",
+       "en": "stand: Stand! / Don't stand! / Please stand!",
+       "lv": "ayakta durmak — ayakta dur! / ayakta durma! / lütfen ayakta durun!"
+      },
+      {
+       "id": "u.13",
+       "en": "open: Open it! / Don't open it! / Please open it!",
+       "lv": "açmak — onu aç! / onu açma! / lütfen onu açın!"
+      },
+      {
+       "id": "u.14",
+       "en": "sing: Sing! / Don't sing! / Please sing!",
+       "lv": "şarkı söylemek — şarkı söyle! / şarkı söyleme! / lütfen şarkı söyleyin!"
+      },
+      {
+       "id": "u.15",
+       "en": "do: Do it! / Don't do it! / Please do it!",
+       "lv": "yapmak — onu yap! / onu yapma! / lütfen onu yapın!"
+      },
+      {
+       "id": "u.16",
+       "en": "take: Take it! / Don't take it! / Please take it!",
+       "lv": "almak — onu al! / onu alma! / lütfen onu alın!"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

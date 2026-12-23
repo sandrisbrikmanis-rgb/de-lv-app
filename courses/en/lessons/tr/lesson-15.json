@@ -1,0 +1,864 @@
+{
+ "id": "lesson15",
+ "title": "Ders 15",
+ "subtitle": "should, may, eat, meyveler",
+ "intro": "On beşinci ders: should (-meli, -malı; görev), may (izni olmak), eat (yemek) ve meyve adları.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Metin / Okuma",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I should not take the knife because I must not peel the apple.",
+       "lv": "Bıçağı almamalıyım, çünkü elmayı soymam yasak."
+      },
+      {
+       "id": "d.2",
+       "en": "You should not take the knife because you must not peel the apple.",
+       "lv": "Bıçağı almamalısın, çünkü elmayı soyman yasak."
+      },
+      {
+       "id": "d.3",
+       "en": "He should not take the knife because he must not peel the apple.",
+       "lv": "O (erkek) bıçağı almamalı, çünkü elmayı soyması yasak."
+      },
+      {
+       "id": "d.4",
+       "en": "She should not take the knife because she must not peel the apple.",
+       "lv": "O (kadın) bıçağı almamalı, çünkü elmayı soyması yasak."
+      },
+      {
+       "id": "d.5",
+       "en": "The child should not take the knife because the child must not peel the apple.",
+       "lv": "Çocuk bıçağı almamalı, çünkü çocuğun elmayı soyması yasak."
+      },
+      {
+       "id": "d.6",
+       "en": "We should not take the knife because we must not peel the apple.",
+       "lv": "Bıçağı almamalıyız, çünkü elmayı soymamız yasak."
+      },
+      {
+       "id": "d.7",
+       "en": "You should not take the knife because you must not peel the apple.",
+       "lv": "Bıçağı almamalısınız, çünkü elmayı soymanız yasak."
+      },
+      {
+       "id": "d.8",
+       "en": "They should not take the knife because they must not peel the apple.",
+       "lv": "Onlar bıçağı almamalı, çünkü elmayı soymaları yasak."
+      },
+      {
+       "id": "d.9",
+       "en": "Fred, do you see the apples over there?",
+       "lv": "Fred, oradaki elmaları görüyor musun?"
+      },
+      {
+       "id": "d.10",
+       "en": "May I take a knife?",
+       "lv": "Bir bıçak alabilir miyim?"
+      },
+      {
+       "id": "d.11",
+       "en": "Yes, take a knife!",
+       "lv": "Evet, bir bıçak al!"
+      },
+      {
+       "id": "d.12",
+       "en": "What is the boy doing?",
+       "lv": "Erkek çocuk ne yapıyor?"
+      },
+      {
+       "id": "d.13",
+       "en": "He is taking a knife.",
+       "lv": "Bir bıçak alıyor."
+      },
+      {
+       "id": "d.14",
+       "en": "May Jack peel an apple?",
+       "lv": "Jack bir elma soyabilir mi?"
+      },
+      {
+       "id": "d.15",
+       "en": "Yes, he may peel an apple.",
+       "lv": "Evet, bir elma soyabilir."
+      },
+      {
+       "id": "d.16",
+       "en": "May Carol and Robert also peel an apple and cut it in half?",
+       "lv": "Carol ve Robert de bir elma soyup ikiye kesebilir mi?"
+      },
+      {
+       "id": "d.17",
+       "en": "Yes, they may peel the apple and cut it in half.",
+       "lv": "Evet, elmayı soyup ikiye kesebilirler."
+      },
+      {
+       "id": "d.18",
+       "en": "What do the children like eating?",
+       "lv": "Çocuklar ne yemeyi seviyor?"
+      },
+      {
+       "id": "d.19",
+       "en": "The children like eating apples, pears, plums and cherries.",
+       "lv": "Çocuklar elma, armut, erik ve kiraz yemeyi seviyor."
+      },
+      {
+       "id": "d.20",
+       "en": "Eat the apple!",
+       "lv": "Elmayı ye!"
+      },
+      {
+       "id": "d.21",
+       "en": "What is Lucy doing?",
+       "lv": "Lucy ne yapıyor?"
+      },
+      {
+       "id": "d.22",
+       "en": "She is eating the apple.",
+       "lv": "Elmayı yiyor."
+      },
+      {
+       "id": "d.23",
+       "en": "Mrs Miller, please eat an apple too!",
+       "lv": "Bayan Miller, lütfen siz de bir elma yiyin!"
+      },
+      {
+       "id": "d.24",
+       "en": "Mum, may we eat these pears?",
+       "lv": "Anne, bu armutları yiyebilir miyiz?"
+      },
+      {
+       "id": "d.25",
+       "en": "No, children, you should not eat these pears; they are not ripe, they are unripe.",
+       "lv": "Hayır çocuklar, bu armutları yememelisiniz; olgun değiller, hamlar."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Kelimeler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "should",
+       "lv": "-meli, -malı; gerekmek",
+       "ipa": "şud"
+      },
+      {
+       "id": "v.2",
+       "en": "I should",
+       "lv": "benim yapmam gerek, ben yapmak zorundayım",
+       "ipa": "ay şud"
+      },
+      {
+       "id": "v.3",
+       "en": "you should",
+       "lv": "senin yapman gerek, sen yapmak zorundasın",
+       "ipa": "yu: şud"
+      },
+      {
+       "id": "v.4",
+       "en": "he should",
+       "lv": "onun (erkek) yapması gerek, o yapmak zorunda",
+       "ipa": "hi: şud"
+      },
+      {
+       "id": "v.5",
+       "en": "she should",
+       "lv": "onun (kadın) yapması gerek, o yapmak zorunda",
+       "ipa": "şi: şud"
+      },
+      {
+       "id": "v.6",
+       "en": "we should",
+       "lv": "bizim yapmamız gerek, biz yapmak zorundayız",
+       "ipa": "wi: şud"
+      },
+      {
+       "id": "v.7",
+       "en": "you should",
+       "lv": "sizin yapmanız gerek, siz yapmak zorundasınız",
+       "ipa": "yu: şud"
+      },
+      {
+       "id": "v.8",
+       "en": "they should",
+       "lv": "onlar yapmalı",
+       "ipa": "dhey şud"
+      },
+      {
+       "id": "v.9",
+       "en": "may",
+       "lv": "-ebilmek (izni olmak)",
+       "ipa": "mey"
+      },
+      {
+       "id": "v.10",
+       "en": "I may",
+       "lv": "ben yapabilirim (iznim var)",
+       "ipa": "ay mey"
+      },
+      {
+       "id": "v.11",
+       "en": "you may",
+       "lv": "sen yapabilirsin (iznin var)",
+       "ipa": "yu: mey"
+      },
+      {
+       "id": "v.12",
+       "en": "he may",
+       "lv": "o (erkek) yapabilir (izni var)",
+       "ipa": "hi: mey"
+      },
+      {
+       "id": "v.13",
+       "en": "she may",
+       "lv": "o (kadın) yapabilir (izni var)",
+       "ipa": "şi: mey"
+      },
+      {
+       "id": "v.14",
+       "en": "we may",
+       "lv": "biz yapabiliriz (iznimiz var)",
+       "ipa": "wi: mey"
+      },
+      {
+       "id": "v.15",
+       "en": "you may",
+       "lv": "siz yapabilirsiniz (izniniz var)",
+       "ipa": "yu: mey"
+      },
+      {
+       "id": "v.16",
+       "en": "they may",
+       "lv": "onlar yapabilir (izinleri var)",
+       "ipa": "dhey mey"
+      },
+      {
+       "id": "v.43",
+       "en": "must not",
+       "lv": "-memeli, -mamalı; yasak olmak",
+       "ipa": "mast not"
+      },
+      {
+       "id": "v.17",
+       "en": "not",
+       "lv": "değil, -me/-ma",
+       "ipa": "not"
+      },
+      {
+       "id": "v.18",
+       "en": "the knife",
+       "lv": "bıçak",
+       "ipa": "dhı nayf"
+      },
+      {
+       "id": "v.19",
+       "en": "the apple",
+       "lv": "elma",
+       "ipa": "dhi: äpl"
+      },
+      {
+       "id": "v.20",
+       "en": "the apples",
+       "lv": "elmalar",
+       "ipa": "dhi: äplz"
+      },
+      {
+       "id": "v.21",
+       "en": "peel",
+       "lv": "soymak (kabuğunu)",
+       "ipa": "pi:l"
+      },
+      {
+       "id": "v.22",
+       "en": "cut in half",
+       "lv": "ikiye kesmek",
+       "ipa": "kat in ha:f"
+      },
+      {
+       "id": "v.23",
+       "en": "the pear",
+       "lv": "armut",
+       "ipa": "dhı pea"
+      },
+      {
+       "id": "v.24",
+       "en": "the pears",
+       "lv": "armutlar",
+       "ipa": "dhı peaz"
+      },
+      {
+       "id": "v.25",
+       "en": "the plum",
+       "lv": "erik",
+       "ipa": "dhı plam"
+      },
+      {
+       "id": "v.26",
+       "en": "the plums",
+       "lv": "erikler",
+       "ipa": "dhı plamz"
+      },
+      {
+       "id": "v.27",
+       "en": "the cherry",
+       "lv": "kiraz",
+       "ipa": "dhı ÇEri"
+      },
+      {
+       "id": "v.28",
+       "en": "the cherries",
+       "lv": "kirazlar",
+       "ipa": "dhı ÇEriz"
+      },
+      {
+       "id": "v.29",
+       "en": "I like eating",
+       "lv": "yemeyi seviyorum",
+       "ipa": "ay layk İ:Ting"
+      },
+      {
+       "id": "v.30",
+       "en": "ripe",
+       "lv": "olgun, olmuş",
+       "ipa": "rayp"
+      },
+      {
+       "id": "v.31",
+       "en": "unripe, not ripe",
+       "lv": "ham, olgunlaşmamış",
+       "ipa": "anRAYP, not rayp"
+      },
+      {
+       "id": "v.32",
+       "en": "take",
+       "lv": "almak",
+       "ipa": "teyk"
+      },
+      {
+       "id": "v.33",
+       "en": "I take",
+       "lv": "ben alırım",
+       "ipa": "ay teyk"
+      },
+      {
+       "id": "v.34",
+       "en": "you take",
+       "lv": "sen alırsın",
+       "ipa": "yu: teyk"
+      },
+      {
+       "id": "v.35",
+       "en": "he takes",
+       "lv": "o (erkek) alır",
+       "ipa": "hi: teyks"
+      },
+      {
+       "id": "v.36",
+       "en": "eat",
+       "lv": "yemek yemek, yemek",
+       "ipa": "i:t"
+      },
+      {
+       "id": "v.37",
+       "en": "I eat",
+       "lv": "ben yerim",
+       "ipa": "ay i:t"
+      },
+      {
+       "id": "v.38",
+       "en": "you eat",
+       "lv": "sen yersin",
+       "ipa": "yu: i:t"
+      },
+      {
+       "id": "v.39",
+       "en": "he eats",
+       "lv": "o (erkek) yer",
+       "ipa": "hi: i:ts"
+      },
+      {
+       "id": "v.40",
+       "en": "we eat",
+       "lv": "biz yeriz",
+       "ipa": "wi: i:t"
+      },
+      {
+       "id": "v.41",
+       "en": "you eat",
+       "lv": "siz yersiniz",
+       "ipa": "yu: i:t"
+      },
+      {
+       "id": "v.42",
+       "en": "they eat",
+       "lv": "onlar yer",
+       "ipa": "dhey i:t"
+      },
+      {
+       "id": "v.44",
+       "en": "taste",
+       "lv": "tadı olmak (yemeğin tadı)",
+       "ipa": "teyst"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Dilbilgisi",
+   "groups": [
+    {
+     "title": "*should* — -meli, -malı (görev)",
+     "id": "g-should",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "*should* + fiilin temel biçimi görev veya öğüt bildirir: böyle yapmak gerekir, çünkü uygun veya doğru olan budur. Türkçede bunun için -meli/-malı eki kullanılır."
+      },
+      {
+       "id": "g1.2",
+       "lv": "*should* kelimesinden sonra *to* gelmez: *You should eat.* — Yemek yemelisin."
+      }
+     ]
+    },
+    {
+     "title": "Karşılaştırma",
+     "id": "g-salid",
+     "items": [
+      {
+       "id": "g2.1",
+       "en": "have to",
+       "lv": "zorunluluktan dolayı gerekmek"
+      },
+      {
+       "id": "g2.2",
+       "en": "should",
+       "lv": "yükümlülük anlamında -meli, -malı"
+      },
+      {
+       "id": "g2.3",
+       "en": "I have to study.",
+       "lv": "Ders çalışmam gerek, çünkü bu zorunlu."
+      },
+      {
+       "id": "g2.4",
+       "en": "I should study.",
+       "lv": "Ders çalışmalıyım, çünkü bu benim görevim."
+      }
+     ]
+    },
+    {
+     "title": "*should* biçimleri",
+     "id": "g-shouldf",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "*should* bütün kişilerde aynıdır. *he* ve *she* kelimelerinden sonra -s eki almaz."
+      },
+      {
+       "id": "g3.1",
+       "en": "I should",
+       "lv": "ben yapmalıyım"
+      },
+      {
+       "id": "g3.2",
+       "en": "you should",
+       "lv": "sen yapmalısın"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she should",
+       "lv": "o yapmalı"
+      },
+      {
+       "id": "g3.4",
+       "en": "we should",
+       "lv": "biz yapmalıyız"
+      },
+      {
+       "id": "g3.5",
+       "en": "you should",
+       "lv": "siz yapmalısınız"
+      },
+      {
+       "id": "g3.6",
+       "en": "they should",
+       "lv": "onlar yapmalı"
+      },
+      {
+       "id": "g3.7",
+       "lv": "Olumsuzda *not* eklenir, soruda *should* başa gelir. *do* gerekmez: *You should not eat.* — Yemek yememelisin. *Should I eat?* — Yemek yemeli miyim?"
+      }
+     ]
+    },
+    {
+     "title": "*may* — izni olmak, -ebilmek",
+     "id": "g-may",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "*may* de bütün kişilerde aynıdır ve ondan sonra *to* gelmez. Konuşmada çoğu zaman *can* da denir: *Can I eat?* — Yemek yiyebilir miyim? *may* daha kibar duyulur."
+      },
+      {
+       "id": "g4.1",
+       "en": "I may",
+       "lv": "ben yapabilirim (iznim var)"
+      },
+      {
+       "id": "g4.2",
+       "en": "you may",
+       "lv": "sen yapabilirsin (iznin var)"
+      },
+      {
+       "id": "g4.3",
+       "en": "he / she may",
+       "lv": "o yapabilir (izni var)"
+      },
+      {
+       "id": "g4.4",
+       "en": "we may",
+       "lv": "biz yapabiliriz (iznimiz var)"
+      },
+      {
+       "id": "g4.5",
+       "en": "you may",
+       "lv": "siz yapabilirsiniz (izniniz var)"
+      },
+      {
+       "id": "g4.6",
+       "en": "they may",
+       "lv": "onlar yapabilir (izinleri var)"
+      }
+     ]
+    },
+    {
+     "title": "Yasak — *must not*",
+     "id": "g-mustnot",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "“Yasak” anlamı İngilizcede *must not* ile söylenir. Konuşmada çoğu zaman *can't* da denir. *may not* da doğrudur, ama “belki … değil” diye anlaşılabilir."
+      },
+      {
+       "id": "g5.2",
+       "en": "You must not eat the cherries.",
+       "lv": "Kirazları yemen yasak."
+      },
+      {
+       "id": "g5.3",
+       "en": "You should not eat the cherries.",
+       "lv": "Kirazları yememelisin."
+      },
+      {
+       "id": "g5.4",
+       "en": "You do not have to eat the cherries.",
+       "lv": "Kirazları yemek zorunda değilsin (yemeyebilirsin)."
+      }
+     ]
+    },
+    {
+     "title": "*eat* — yemek",
+     "id": "g-eat",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "*eat* sıradan bir fiildir: *he* ve *she* kelimelerinden sonra -s eklenir."
+      },
+      {
+       "id": "g6.1",
+       "en": "I eat",
+       "lv": "ben yerim"
+      },
+      {
+       "id": "g6.2",
+       "en": "you eat",
+       "lv": "sen yersin"
+      },
+      {
+       "id": "g6.3",
+       "en": "he / she eats",
+       "lv": "o yer"
+      },
+      {
+       "id": "g6.4",
+       "en": "we eat",
+       "lv": "biz yeriz"
+      },
+      {
+       "id": "g6.5",
+       "en": "you eat",
+       "lv": "siz yersiniz"
+      },
+      {
+       "id": "g6.6",
+       "en": "they eat",
+       "lv": "onlar yer"
+      }
+     ]
+    },
+    {
+     "title": "Severek yapmak",
+     "id": "g-like",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Bir şeyi severek yaptığını söylemek için İngilizcede *like* + -ing ekli fiil kullanılır. *like to eat* da denebilir."
+      },
+      {
+       "id": "g7.2",
+       "en": "I like eating cherries.",
+       "lv": "Kiraz yemeyi seviyorum."
+      },
+      {
+       "id": "g7.3",
+       "en": "The children like eating pears.",
+       "lv": "Çocuklar armut yemeyi seviyor."
+      }
+     ]
+    },
+    {
+     "title": "*cut in half*",
+     "id": "g-half",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "“İkiye kesmek” İngilizcede *cut in half* demektir. Kesilen şey hemen *cut* kelimesinden sonra gelir. Elmanın adı tekrar söylenmezse *it* denir: *cut it in half*."
+      },
+      {
+       "id": "g8.2",
+       "en": "I cut the apple in half.",
+       "lv": "Elmayı ikiye keserim."
+      },
+      {
+       "id": "g8.3",
+       "en": "I may cut it in half.",
+       "lv": "Onu ikiye kesebilirim."
+      }
+     ]
+    },
+    {
+     "title": "*some* ve *any*",
+     "id": "g-some",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Birkaç, biraz — olumlu cümlede *some*, soruda ve olumsuz cümlede genellikle *any*."
+      },
+      {
+       "id": "g9.2",
+       "en": "There are some pears here.",
+       "lv": "Burada birkaç armut var."
+      },
+      {
+       "id": "g9.3",
+       "en": "Are there any plums here?",
+       "lv": "Burada erik var mı?"
+      },
+      {
+       "id": "g9.4",
+       "en": "There are not any cherries here.",
+       "lv": "Burada hiç kiraz yok."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Telaffuz",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "*should* kelimesinde l harfi okunmaz: *should* (şud)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Kelime başındaki kn, n gibi okunur: *knife* (nayf)."
+      },
+      {
+       "id": "i.3",
+       "lv": "ea harfleri farklı biçimlerde okunabilir: *eat* (i:t), ama *pear* (pea)."
+      },
+      {
+       "id": "i.4",
+       "lv": "ch harfleri genellikle Türkçe ç gibi okunur: *cherry* (ÇEri)."
+      },
+      {
+       "id": "i.5",
+       "lv": "*half* kelimesinde l harfi okunmaz: *half* (ha:f)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Çevir",
+   "intro": "İngilizce söyle. Cevap daha sonra kartta görünür.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kim sağlıklı, kim çalışabilir?",
+       "en": "Who is healthy and who may work?",
+       "also": [
+        "Who is healthy and who can work?",
+        "Who is healthy, who may work?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Frank sağlıklı, çalışabilir.",
+       "en": "Frank is healthy; he may work.",
+       "also": [
+        "Frank is healthy; he can work.",
+        "Frank is healthy, he may work."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Dede çalışabilir mi?",
+       "en": "May Grandfather work?",
+       "also": [
+        "Can Grandfather work?",
+        "May the grandfather work?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Hayır, dede çalışamaz, çünkü o hasta.",
+       "en": "No, Grandfather must not work because he is ill.",
+       "also": [
+        "No, Grandfather mustn't work because he's ill.",
+        "No, Grandfather may not work because he is ill.",
+        "No, the grandfather must not work because he is ill.",
+        "No, Grandfather can't work because he's ill.",
+        "No, Grandfather cannot work because he is ill."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Anne, erikleri yiyebilir miyim?",
+       "en": "Mum, may I eat the plums?",
+       "also": [
+        "Mum, can I eat the plums?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Hayır, erikleri yememelisin, ham onlar.",
+       "en": "No, you should not eat the plums; they are unripe.",
+       "also": [
+        "No, you shouldn't eat the plums; they're unripe.",
+        "No, you should not eat the plums; they are not ripe."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Elma mı yiyorsun, armut mu?",
+       "en": "Are you eating an apple or a pear?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Bir armut yiyorum.",
+       "en": "I am eating a pear.",
+       "also": [
+        "I'm eating a pear."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Armudun tadı nasıl?",
+       "en": "How does the pear taste?",
+       "also": [
+        "What does the pear taste like?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Armudun tadı çok güzel.",
+       "en": "The pear tastes very good."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kim ders çalışmak zorunda?",
+       "en": "Who has to study?",
+       "also": [
+        "Who must study?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Öğrenci ders çalışmak zorunda.",
+       "en": "The pupil has to study.",
+       "also": [
+        "The pupil must study."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "O ilerlemek istiyor mu?",
+       "en": "Does he want to make progress?",
+       "also": [
+        "Does he want to get ahead?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Evet, ilerlemek istiyor.",
+       "en": "Yes, he wants to make progress.",
+       "also": [
+        "Yes, he wants to get ahead."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Çocuk bıçağı alabilir mi?",
+       "en": "May the child take the knife?",
+       "also": [
+        "Can the child take the knife?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Çocuk bıçağı almamalı, çünkü bıçak keskin.",
+       "en": "The child should not take the knife because the knife is sharp.",
+       "also": [
+        "The child shouldn't take the knife because the knife is sharp."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

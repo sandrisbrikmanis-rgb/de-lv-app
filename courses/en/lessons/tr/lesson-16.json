@@ -1,0 +1,829 @@
+{
+ "id": "lesson16",
+ "title": "Ders 16",
+ "subtitle": "kime? — who … to?, give, come closer",
+ "intro": "On altıncı ders: kime? (who … to?), give (vermek, hediye etmek), belong to, come closer to ve alıştırmalar.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Metin / Okuma",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Who is the father giving a book to?",
+       "lv": "Baba kime bir kitap hediye ediyor?"
+      },
+      {
+       "id": "d.2",
+       "en": "The father is giving his son a book.",
+       "lv": "Baba oğluna bir kitap hediye ediyor."
+      },
+      {
+       "id": "d.3",
+       "en": "The father is giving his sons books.",
+       "lv": "Baba oğullarına kitap hediye ediyor."
+      },
+      {
+       "id": "d.4",
+       "en": "Who is the mother coming closer to?",
+       "lv": "Anne kime yaklaşıyor?"
+      },
+      {
+       "id": "d.5",
+       "en": "The mother is coming closer to her daughter.",
+       "lv": "Anne kızına yaklaşıyor."
+      },
+      {
+       "id": "d.6",
+       "en": "The mother is coming closer to her daughters.",
+       "lv": "Anne kızlarına yaklaşıyor."
+      },
+      {
+       "id": "d.7",
+       "en": "Who is the farmer giving bread and milk to?",
+       "lv": "Çiftçi kadın kime ekmek ve süt veriyor?"
+      },
+      {
+       "id": "d.8",
+       "en": "The farmer is giving the child bread and milk.",
+       "lv": "Çiftçi kadın çocuğa ekmek ve süt veriyor."
+      },
+      {
+       "id": "d.9",
+       "en": "The farmer is giving the children bread and milk.",
+       "lv": "Çiftçi kadın çocuklara ekmek ve süt veriyor."
+      },
+      {
+       "id": "d.10",
+       "en": "Who do the children obey?",
+       "lv": "Çocuklar kimin sözünü dinliyor?"
+      },
+      {
+       "id": "d.11",
+       "en": "They obey their parents.",
+       "lv": "Anne babalarının sözünü dinliyorlar."
+      },
+      {
+       "id": "d.12",
+       "en": "Who does the dog obey?",
+       "lv": "Köpek kime itaat ediyor?"
+      },
+      {
+       "id": "d.13",
+       "en": "The dog obeys the farmer.",
+       "lv": "Köpek çiftçiye itaat ediyor."
+      },
+      {
+       "id": "d.14",
+       "en": "Who do the fields, the meadows and the forests belong to?",
+       "lv": "Tarlalar, çayırlar ve ormanlar kime ait?"
+      },
+      {
+       "id": "d.15",
+       "en": "The fields, the meadows and the forests belong to the farmers.",
+       "lv": "Tarlalar, çayırlar ve ormanlar köylülere ve köylü kadınlara ait."
+      },
+      {
+       "id": "d.16",
+       "en": "Who is the dog following?",
+       "lv": "Köpek kimi takip ediyor?"
+      },
+      {
+       "id": "d.17",
+       "en": "The dog is following the hunter.",
+       "lv": "Köpek avcıyı takip ediyor."
+      },
+      {
+       "id": "d.18",
+       "en": "The dog is loyal to the hunter.",
+       "lv": "Köpek avcıya sadık."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Kelimeler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "who … to?",
+       "lv": "kime?",
+       "ipa": "hu: … tu"
+      },
+      {
+       "id": "v.2",
+       "en": "give (as a present)",
+       "lv": "hediye etmek",
+       "ipa": "giv (äz ı PREznt)"
+      },
+      {
+       "id": "v.3",
+       "en": "to the son",
+       "lv": "oğula",
+       "ipa": "tu dhı san"
+      },
+      {
+       "id": "v.4",
+       "en": "to the sons",
+       "lv": "oğullara",
+       "ipa": "tu dhı sanz"
+      },
+      {
+       "id": "v.5",
+       "en": "come closer (to)",
+       "lv": "yaklaşmak",
+       "ipa": "kam KLOUsa (tu)"
+      },
+      {
+       "id": "v.6",
+       "en": "I come closer",
+       "lv": "ben yaklaşırım",
+       "ipa": "ay kam KLOUsa"
+      },
+      {
+       "id": "v.7",
+       "en": "you come closer",
+       "lv": "sen yaklaşırsın",
+       "ipa": "yu: kam KLOUsa"
+      },
+      {
+       "id": "v.8",
+       "en": "give",
+       "lv": "vermek",
+       "ipa": "giv"
+      },
+      {
+       "id": "v.9",
+       "en": "I give",
+       "lv": "ben veririm",
+       "ipa": "ay giv"
+      },
+      {
+       "id": "v.10",
+       "en": "you give",
+       "lv": "sen verirsin",
+       "ipa": "yu: giv"
+      },
+      {
+       "id": "v.11",
+       "en": "he gives",
+       "lv": "o (erkek) verir",
+       "ipa": "hi: givz"
+      },
+      {
+       "id": "v.12",
+       "en": "the farmer",
+       "lv": "çiftçi kadın",
+       "ipa": "dhı FA:ma"
+      },
+      {
+       "id": "v.13",
+       "en": "the bread",
+       "lv": "ekmek",
+       "ipa": "dhı bred"
+      },
+      {
+       "id": "v.14",
+       "en": "the milk",
+       "lv": "süt",
+       "ipa": "dhı milk"
+      },
+      {
+       "id": "v.15",
+       "en": "obey",
+       "lv": "itaat etmek, söz dinlemek",
+       "ipa": "ıBEY"
+      },
+      {
+       "id": "v.16",
+       "en": "the farmer",
+       "lv": "çiftçi",
+       "ipa": "dhı FA:ma"
+      },
+      {
+       "id": "v.17",
+       "en": "belong to",
+       "lv": "ait olmak",
+       "ipa": "biLONG tu"
+      },
+      {
+       "id": "v.18",
+       "en": "the field",
+       "lv": "tarla",
+       "ipa": "dhı fi:ld"
+      },
+      {
+       "id": "v.19",
+       "en": "the fields",
+       "lv": "tarlalar",
+       "ipa": "dhı fi:ldz"
+      },
+      {
+       "id": "v.20",
+       "en": "the meadow",
+       "lv": "çayır",
+       "ipa": "dhı MEdou"
+      },
+      {
+       "id": "v.21",
+       "en": "the meadows",
+       "lv": "çayırlar",
+       "ipa": "dhı MEdouz"
+      },
+      {
+       "id": "v.22",
+       "en": "the forest",
+       "lv": "orman",
+       "ipa": "dhı FOrist"
+      },
+      {
+       "id": "v.23",
+       "en": "the forests",
+       "lv": "ormanlar",
+       "ipa": "dhı FOrists"
+      },
+      {
+       "id": "v.24",
+       "en": "the farmer",
+       "lv": "köylü",
+       "ipa": "dhı FA:ma"
+      },
+      {
+       "id": "v.25",
+       "en": "the farmer",
+       "lv": "köylü kadın",
+       "ipa": "dhı FA:ma"
+      },
+      {
+       "id": "v.32",
+       "lv": "“Çiftçi”, “çiftçi kadın”, “köylü” ve “köylü kadın” İngilizcede tek ve aynı kelimedir: *farmer*."
+      },
+      {
+       "id": "v.26",
+       "en": "follow",
+       "lv": "izlemek, takip etmek",
+       "ipa": "FOlou"
+      },
+      {
+       "id": "v.27",
+       "en": "the hunter",
+       "lv": "avcı",
+       "ipa": "dhı HANta"
+      },
+      {
+       "id": "v.28",
+       "en": "loyal",
+       "lv": "sadık",
+       "ipa": "LOYıl"
+      },
+      {
+       "id": "v.29",
+       "en": "him, her",
+       "lv": "ona",
+       "ipa": "him, hö:"
+      },
+      {
+       "id": "v.30",
+       "en": "them",
+       "lv": "onlara",
+       "ipa": "dhem"
+      },
+      {
+       "id": "v.31",
+       "en": "the parents",
+       "lv": "anne baba, ebeveyn",
+       "ipa": "dhı PEArınts"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Dilbilgisi",
+   "groups": [
+    {
+     "title": "Kime? — *who … to?*",
+     "id": "g-kam",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "İngilizcede isim hâl eki almaz, yalnızca sahipliği (kimin?) *'s* gösterir. Türkçede “kime?” sorusunun cevabındaki -e/-a ekinin yerini kelime sırası veya *to* edatı tutar. Soruda *to* genellikle cümlenin sonunda durur."
+      },
+      {
+       "id": "g1.2",
+       "en": "Who is the farmer giving bread to?",
+       "lv": "Çiftçi kadın kime ekmek veriyor?"
+      },
+      {
+       "id": "g1.3",
+       "en": "The farmer is giving the child bread.",
+       "lv": "Çiftçi kadın çocuğa ekmek veriyor."
+      }
+     ]
+    },
+    {
+     "title": "Tekil",
+     "id": "g-vsk",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "*to* kullanıldığında yalnızca ismin önündeki bölüm değişir. Kelimenin kendisi aynı kalır."
+      },
+      {
+       "id": "g2.1",
+       "en": "the son → to the son",
+       "lv": "oğul → oğula"
+      },
+      {
+       "id": "g2.2",
+       "en": "the daughter → to the daughter",
+       "lv": "kız → kıza"
+      },
+      {
+       "id": "g2.3",
+       "en": "the child → to the child",
+       "lv": "çocuk → çocuğa"
+      },
+      {
+       "id": "g2.4",
+       "en": "a son → to a son",
+       "lv": "bir oğul → bir oğula"
+      },
+      {
+       "id": "g2.5",
+       "en": "a mother → to a mother",
+       "lv": "bir anne → bir anneye"
+      }
+     ]
+    },
+    {
+     "title": "Çoğul",
+     "id": "g-dsk",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Çoğulda da böyledir."
+      },
+      {
+       "id": "g3.1",
+       "en": "the sons → to the sons",
+       "lv": "oğullar → oğullara"
+      },
+      {
+       "id": "g3.2",
+       "en": "the daughters → to the daughters",
+       "lv": "kızlar → kızlara"
+      },
+      {
+       "id": "g3.3",
+       "en": "the children → to the children",
+       "lv": "çocuklar → çocuklara"
+      }
+     ]
+    },
+    {
+     "title": "İki kelime sırası",
+     "id": "g-kartiba",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "*give* fiilinden sonra iki türlü söylenebilir. Önce kime verildiği söylenirse *to* yoktur. Önce ne verildiği söylenirse kişiden önce *to* gerekir."
+      },
+      {
+       "id": "g4.2",
+       "en": "The father is giving his son a book.",
+       "lv": "Baba oğluna bir kitap hediye ediyor. (kime + ne)"
+      },
+      {
+       "id": "g4.3",
+       "en": "The father is giving a book to his son.",
+       "lv": "Baba bir kitabı oğluna hediye ediyor. (ne + *to* + kime)"
+      },
+      {
+       "id": "g4.4",
+       "en": "The father is giving him a book.",
+       "lv": "Baba ona bir kitap hediye ediyor."
+      },
+      {
+       "id": "g4.5",
+       "lv": "Türkçede “oğluna” kelimesinde kimin oğlu olduğunu ek gösterir. İngilizcede bunun için ayrı bir kelime gerekir: *his son*, *her daughter*, *their parents*."
+      }
+     ]
+    },
+    {
+     "title": "*to* ile mi, *to* olmadan mı?",
+     "id": "g-to",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Türkçedeki “kime?” her zaman *to* ile söylenmez. Bu kelimeleri *to* ile veya onsuz birlikte öğrenmek gerekir."
+      },
+      {
+       "id": "g5.2",
+       "en": "belong to, come closer to, be loyal to",
+       "lv": "ait olmak, yaklaşmak, sadık olmak — *to* ile"
+      },
+      {
+       "id": "g5.3",
+       "en": "obey, follow",
+       "lv": "itaat etmek, takip etmek — *to* olmadan"
+      },
+      {
+       "id": "g5.4",
+       "en": "The father is calling his son.",
+       "lv": "Baba oğlunu çağırıyor."
+      },
+      {
+       "id": "g5.5",
+       "en": "The father is coming closer to his son.",
+       "lv": "Baba oğluna yaklaşıyor."
+      }
+     ]
+    },
+    {
+     "title": "*give* — vermek",
+     "id": "g-give",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "*give* hem “vermek” hem “hediye etmek” anlamına gelir. Bunun bir hediye olduğunu açıkça söylemek gerekirse *as a present* eklenir."
+      },
+      {
+       "id": "g6.1",
+       "en": "I give",
+       "lv": "ben veririm"
+      },
+      {
+       "id": "g6.2",
+       "en": "you give",
+       "lv": "sen verirsin"
+      },
+      {
+       "id": "g6.3",
+       "en": "he / she gives",
+       "lv": "o verir"
+      },
+      {
+       "id": "g6.4",
+       "en": "we give",
+       "lv": "biz veririz"
+      },
+      {
+       "id": "g6.5",
+       "en": "you give",
+       "lv": "siz verirsiniz"
+      },
+      {
+       "id": "g6.6",
+       "en": "they give",
+       "lv": "onlar verir"
+      }
+     ]
+    },
+    {
+     "title": "*come closer* — yaklaşmak",
+     "id": "g-closer",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Kelime kelime “daha yakına gelmek” demektir. Yalnızca *come* değişir; kişiden veya eşyadan önce *to* konur."
+      },
+      {
+       "id": "g7.1",
+       "en": "I come closer",
+       "lv": "ben yaklaşırım"
+      },
+      {
+       "id": "g7.2",
+       "en": "you come closer",
+       "lv": "sen yaklaşırsın"
+      },
+      {
+       "id": "g7.3",
+       "en": "he / she comes closer",
+       "lv": "o yaklaşır"
+      },
+      {
+       "id": "g7.4",
+       "en": "we come closer",
+       "lv": "biz yaklaşırız"
+      },
+      {
+       "id": "g7.5",
+       "en": "you come closer",
+       "lv": "siz yaklaşırsınız"
+      },
+      {
+       "id": "g7.6",
+       "en": "they come closer",
+       "lv": "onlar yaklaşır"
+      }
+     ]
+    },
+    {
+     "title": "-s nereye eklenir",
+     "id": "g-s",
+     "items": [
+      {
+       "id": "g8.1",
+       "en": "I follow, you follow, he follows",
+       "lv": "izlemek, takip etmek"
+      },
+      {
+       "id": "g8.2",
+       "en": "I obey, you obey, he obeys",
+       "lv": "itaat etmek (y'den önce ünlü var, bu yüzden y kalır)"
+      },
+      {
+       "id": "g8.3",
+       "en": "it belongs, they belong",
+       "lv": "ait olmak"
+      },
+      {
+       "id": "g8.4",
+       "lv": "*belong* fiili -ing ile kullanılmaz: *The forest belongs to the farmer.* — Orman köylüye ait."
+      }
+     ]
+    },
+    {
+     "title": "Artikelsiz",
+     "id": "g-bez",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Maddeler ve birçok yiyecek, örneğin ekmek ve süt, sayılamaz, bu yüzden önlerinde *a* yoktur (ama: *an apple*). Genel olarak ekmek veya sütten söz ediliyorsa *the* da yoktur."
+      },
+      {
+       "id": "g9.2",
+       "en": "The farmer is giving the child bread and milk.",
+       "lv": "Çiftçi kadın çocuğa ekmek ve süt veriyor."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Telaffuz",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Kelime sonundaki ow harfleri çoğu zaman ou gibi okunur: *meadow* (MEdou), *follow* (FOlou)."
+      },
+      {
+       "id": "i.2",
+       "lv": "ea harfleri kısa e gibi de okunabilir: *bread* (bred), *meadow* (MEdou)."
+      },
+      {
+       "id": "i.3",
+       "lv": "*closer* kelimesindeki s harfi z değil, s gibi okunur: *closer* (KLOUsa)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Kelime ortasındaki ie harfleri çoğu zaman uzun i: gibi okunur: *field* (fi:ld)."
+      },
+      {
+       "id": "i.5",
+       "lv": "*obey* kelimesindeki ey harfleri, Türkçe “bey” kelimesindeki gibi okunur: *obey* (ıBEY)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Alıştırma",
+   "intro": "*call* (çağırmak) fiilinden sonra kişi hemen söylenir. *come closer* (yaklaşmak) fiilinden sonra *to* gerekir.",
+   "groups": [
+    {
+     "title": "*the* veya *to the* yerleştir",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "en": "The father is calling ... man.",
+       "answer": "The father is calling the man."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "en": "The father is coming closer ... farmer.",
+       "answer": "The father is coming closer to the farmer."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "en": "The father is calling ... woman.",
+       "answer": "The father is calling the woman."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "en": "The father is calling ... child.",
+       "answer": "The father is calling the child."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "en": "The father is coming closer ... daughter.",
+       "answer": "The father is coming closer to the daughter."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "en": "The father is coming closer ... teacher.",
+       "answer": "The father is coming closer to the teacher."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "en": "The father is calling ... son.",
+       "answer": "The father is calling the son."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "en": "The father is coming closer ... carpenter.",
+       "answer": "The father is coming closer to the carpenter."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "en": "The father is calling ... young woman.",
+       "answer": "The father is calling the young woman."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "en": "The father is calling ... teacher.",
+       "answer": "The father is calling the teacher."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "en": "The father is coming closer ... girl.",
+       "answer": "The father is coming closer to the girl."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "en": "The father is calling ... aunt.",
+       "answer": "The father is calling the aunt."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "en": "The father is coming closer ... hunter.",
+       "answer": "The father is coming closer to the hunter."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "en": "The father is calling ... farmer.",
+       "answer": "The father is calling the farmer."
+      }
+     ]
+    },
+    {
+     "title": "Çoğula çevir",
+     "items": [
+      {
+       "id": "u.1",
+       "en": "The father is calling the man, the woman, the child, the son, the young woman, the aunt. → The father is calling the men, the women, the children, the sons, the young women, the aunts.",
+       "lv": "tekil → çoğul"
+      },
+      {
+       "id": "u.2",
+       "en": "The father is coming closer to the farmer, the daughter, the teacher, the carpenter, the girl, the hunter. → The father is coming closer to the farmers, the daughters, the teachers, the carpenters, the girls, the hunters.",
+       "lv": "tekil → çoğul"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Çevir",
+   "intro": "İngilizce söyle. Cevap daha sonra kartta görünür. Erkek ve kadın için İngilizcede tek kelime vardır: çiftçiler ve çiftçi kadınlar — *the farmers*.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Baba kimi çağırıyor?",
+       "en": "Who is the father calling?",
+       "also": [
+        "Who's the father calling?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Oğlunu ve kızını çağırıyor.",
+       "en": "He is calling his son and his daughter.",
+       "also": [
+        "He's calling his son and his daughter.",
+        "He is calling his son and daughter.",
+        "He is calling the son and the daughter."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Bu orman kime ait?",
+       "en": "Who does this forest belong to?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Bu orman köylüye ait.",
+       "en": "This forest belongs to the farmer."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Köpek kime itaat ediyor?",
+       "en": "Who does the dog obey?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Köpek çiftçilere ve çiftçi kadınlara itaat ediyor.",
+       "en": "The dog obeys the farmers."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Avcının kaç köpeği var?",
+       "en": "How many dogs does the hunter have?",
+       "also": [
+        "How many dogs has the hunter got?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Avcının beş köpeği var.",
+       "en": "The hunter has five dogs.",
+       "also": [
+        "The hunter has got five dogs."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Köpek nasıl?",
+       "en": "What is the dog like?",
+       "also": [
+        "What's the dog like?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Köpek sadık.",
+       "en": "The dog is loyal."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Köpekler nasıl?",
+       "en": "What are the dogs like?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Köpekler sadık.",
+       "en": "The dogs are loyal."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Kim erkek ve kız öğrencilere yaklaşıyor?",
+       "en": "Who is coming closer to the pupils?",
+       "also": [
+        "Who's coming closer to the pupils?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Öğretmen erkek ve kız öğrencilere yaklaşıyor.",
+       "en": "The teacher is coming closer to the pupils."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

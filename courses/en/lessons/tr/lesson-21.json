@@ -1,0 +1,837 @@
+{
+ "id": "lesson21",
+ "title": "Ders 21",
+ "subtitle": "where … from? / where … to? / where?, from / out of / with",
+ "intro": "Yirmi birinci ders: where … from? (nereden?), where … to? (nereye?) ve where? (nerede?), from, out of ve with edatları.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Metin / Okuma",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "The woodcutters are working in the barn.",
+       "lv": "Oduncular ambarda çalışıyor."
+      },
+      {
+       "id": "d.2",
+       "en": "They are sawing and chopping wood.",
+       "lv": "Odun kesiyorlar ve yarıyorlar."
+      },
+      {
+       "id": "d.3",
+       "en": "They have saws and axes.",
+       "lv": "Testereleri ve baltaları var."
+      },
+      {
+       "id": "d.4",
+       "en": "Two men are sawing with one saw; one man is chopping wood with an axe.",
+       "lv": "İki adam bir testereyle odun kesiyor; bir adam baltayla odun yarıyor."
+      },
+      {
+       "id": "d.5",
+       "en": "The father is in the field.",
+       "lv": "Baba tarlada."
+      },
+      {
+       "id": "d.6",
+       "en": "He is coming from the field.",
+       "lv": "Tarladan geliyor."
+      },
+      {
+       "id": "d.7",
+       "en": "He has an axe in his hand.",
+       "lv": "Elinde bir balta var."
+      },
+      {
+       "id": "d.8",
+       "en": "He wants to go to the barn.",
+       "lv": "Ambara gitmek istiyor."
+      },
+      {
+       "id": "d.9",
+       "en": "He wants to help the woodcutters.",
+       "lv": "Odunculara yardım etmek istiyor."
+      },
+      {
+       "id": "d.10",
+       "en": "A man is climbing down from the mountain.",
+       "lv": "Bir adam dağdan aşağı iniyor."
+      },
+      {
+       "id": "d.11",
+       "en": "He is crossing the bridge and coming into the yard.",
+       "lv": "Köprüden geçiyor ve avluya varıyor."
+      },
+      {
+       "id": "d.12",
+       "en": "He wants to speak to the father.",
+       "lv": "Babayla konuşmak istiyor."
+      },
+      {
+       "id": "d.13",
+       "en": "The mother is coming out of the house.",
+       "lv": "Anne evden çıkıyor."
+      },
+      {
+       "id": "d.14",
+       "en": "She is going into the yard and calling the father.",
+       "lv": "Avluya gidiyor ve babayı çağırıyor."
+      },
+      {
+       "id": "d.15",
+       "en": "The father is coming out of the barn.",
+       "lv": "Baba ambardan çıkıyor."
+      },
+      {
+       "id": "d.16",
+       "en": "He is greeting the man and going into the room with him.",
+       "lv": "Adama selam veriyor ve onunla birlikte odaya giriyor."
+      },
+      {
+       "id": "d.17",
+       "en": "The farmer is coming out of the kitchen.",
+       "lv": "Çiftçi kadın mutfaktan çıkıyor."
+      },
+      {
+       "id": "d.18",
+       "en": "She has to fetch milk.",
+       "lv": "Süt getirmesi gerek."
+      },
+      {
+       "id": "d.19",
+       "en": "She is hurrying to the cellar.",
+       "lv": "Aceleyle bodruma gidiyor."
+      },
+      {
+       "id": "d.20",
+       "en": "She is taking the milk.",
+       "lv": "Sütü alıyor."
+      },
+      {
+       "id": "d.21",
+       "en": "She is climbing out of the cellar with a bucket.",
+       "lv": "Bir kovayla bodrumdan yukarı çıkıyor."
+      },
+      {
+       "id": "d.22",
+       "en": "She is going back to the kitchen.",
+       "lv": "Mutfağa geri dönüyor."
+      },
+      {
+       "id": "d.23",
+       "en": "She is working hard in the kitchen.",
+       "lv": "Mutfakta gayretle çalışıyor."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Kelimeler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "the woodcutter",
+       "lv": "oduncu",
+       "ipa": "dhı WUDkata"
+      },
+      {
+       "id": "v.2",
+       "en": "saw",
+       "lv": "testereyle kesmek",
+       "ipa": "so:"
+      },
+      {
+       "id": "v.3",
+       "en": "chop wood",
+       "lv": "odun yarmak",
+       "ipa": "çop wud"
+      },
+      {
+       "id": "v.4",
+       "en": "the axe",
+       "lv": "balta",
+       "ipa": "dhi: äks"
+      },
+      {
+       "id": "v.5",
+       "en": "from",
+       "lv": "-den, -dan",
+       "ipa": "from"
+      },
+      {
+       "id": "v.6",
+       "en": "out of",
+       "lv": "-den, -dan (içinden dışarı)",
+       "ipa": "aut ov"
+      },
+      {
+       "id": "v.7",
+       "en": "with",
+       "lv": "ile",
+       "ipa": "widh"
+      },
+      {
+       "id": "v.8",
+       "en": "help",
+       "lv": "yardım etmek",
+       "ipa": "help"
+      },
+      {
+       "id": "v.9",
+       "en": "come out of",
+       "lv": "-den, -dan çıkmak",
+       "ipa": "kam aut ov"
+      },
+      {
+       "id": "v.10",
+       "en": "I come out",
+       "lv": "ben çıkarım",
+       "ipa": "ay kam aut"
+      },
+      {
+       "id": "v.11",
+       "en": "you come out",
+       "lv": "sen çıkarsın",
+       "ipa": "yu: kam aut"
+      },
+      {
+       "id": "v.12",
+       "en": "he comes out",
+       "lv": "o (erkek) çıkar",
+       "ipa": "hi: kamz aut"
+      },
+      {
+       "id": "v.13",
+       "en": "climb down from",
+       "lv": "-den aşağı inmek",
+       "ipa": "klaym daun from"
+      },
+      {
+       "id": "v.14",
+       "en": "call",
+       "lv": "çağırmak",
+       "ipa": "ko:l"
+      },
+      {
+       "id": "v.15",
+       "en": "fetch",
+       "lv": "gidip getirmek",
+       "ipa": "feç"
+      },
+      {
+       "id": "v.16",
+       "en": "run, hurry",
+       "lv": "koşmak, acele etmek",
+       "ipa": "ran, HAri"
+      },
+      {
+       "id": "v.17",
+       "en": "come back, go back",
+       "lv": "geri dönmek",
+       "ipa": "kam bäk, gou bäk"
+      },
+      {
+       "id": "v.18",
+       "en": "find",
+       "lv": "bulmak",
+       "ipa": "faynd"
+      },
+      {
+       "id": "v.19",
+       "en": "see",
+       "lv": "görmek",
+       "ipa": "si:"
+      },
+      {
+       "id": "v.20",
+       "en": "you see",
+       "lv": "sen görürsün",
+       "ipa": "yu: si:"
+      },
+      {
+       "id": "v.21",
+       "en": "he sees",
+       "lv": "o (erkek) görür",
+       "ipa": "hi: si:z"
+      },
+      {
+       "id": "v.22",
+       "en": "work hard",
+       "lv": "gayretle çalışmak",
+       "ipa": "wö:k ha:d"
+      },
+      {
+       "id": "v.23",
+       "en": "the barn",
+       "lv": "ambar",
+       "ipa": "dhı ba:n"
+      },
+      {
+       "id": "v.24",
+       "en": "the field",
+       "lv": "tarla",
+       "ipa": "dhı fi:ld"
+      },
+      {
+       "id": "v.25",
+       "en": "the mountain",
+       "lv": "dağ",
+       "ipa": "dhı MAUNtin"
+      },
+      {
+       "id": "v.26",
+       "en": "the bridge",
+       "lv": "köprü",
+       "ipa": "dhı bric"
+      },
+      {
+       "id": "v.27",
+       "en": "the yard",
+       "lv": "avlu",
+       "ipa": "dhı ya:d"
+      },
+      {
+       "id": "v.28",
+       "en": "the cellar",
+       "lv": "bodrum",
+       "ipa": "dhı SEla"
+      },
+      {
+       "id": "v.29",
+       "en": "the kitchen",
+       "lv": "mutfak",
+       "ipa": "dhı Kİçin"
+      },
+      {
+       "id": "v.30",
+       "en": "the milk",
+       "lv": "süt",
+       "ipa": "dhı milk"
+      },
+      {
+       "id": "v.31",
+       "en": "the bucket",
+       "lv": "kova",
+       "ipa": "dhı BAkit"
+      },
+      {
+       "id": "v.32",
+       "en": "the saw",
+       "lv": "testere",
+       "ipa": "dhı so:"
+      },
+      {
+       "id": "v.33",
+       "en": "arrive",
+       "lv": "varmak, ulaşmak",
+       "ipa": "ıRAYV"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Dilbilgisi",
+   "groups": [
+    {
+     "title": "*from*, *out of*, *with*",
+     "id": "g-de",
+     "items": [
+      {
+       "id": "g1.1",
+       "en": "from",
+       "lv": "-den, -dan"
+      },
+      {
+       "id": "g1.2",
+       "en": "out of",
+       "lv": "-den, -dan, içinden dışarı (içeriden)"
+      },
+      {
+       "id": "g1.3",
+       "en": "with",
+       "lv": "ile"
+      },
+      {
+       "id": "g1.4",
+       "en": "with the man",
+       "lv": "adamla"
+      },
+      {
+       "id": "g1.5",
+       "en": "from the field",
+       "lv": "tarladan"
+      },
+      {
+       "id": "g1.6",
+       "en": "out of the kitchen",
+       "lv": "mutfaktan"
+      },
+      {
+       "id": "g1.7",
+       "lv": "Edattan sonra isim değişmez. Kişi zamirlerinin özel bir biçimi vardır: *with him* — onunla, *from her* — ondan."
+      },
+      {
+       "id": "g1.8",
+       "lv": "Türkçedeki “ile” her zaman *with* değildir: *speak to the father* — babayla konuşmak. İçindekiyle birlikte söylenen kapta da bu kelime kullanılmaz: *a bucket of milk* — bir kova süt."
+      }
+     ]
+    },
+    {
+     "title": "Nereden? — *where … from?*",
+     "id": "g-dedonde",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Türkçedeki -den/-dan eki İngilizcede farklı biçimlerde söylenir: *from* — bir yerden; *out of* — içeriden dışarı; *off* — bir yüzeyin üstünden. Soruda *from* sonda kalır."
+      },
+      {
+       "id": "g2.2",
+       "en": "The farmer is in the kitchen.",
+       "lv": "Çiftçi kadın mutfakta."
+      },
+      {
+       "id": "g2.3",
+       "en": "Where is she coming from?",
+       "lv": "O (kadın) nereden geliyor?"
+      },
+      {
+       "id": "g2.4",
+       "en": "She is coming out of the kitchen.",
+       "lv": "Mutfaktan çıkıyor."
+      },
+      {
+       "id": "g2.5",
+       "en": "The book is in the wardrobe.",
+       "lv": "Kitap dolapta."
+      },
+      {
+       "id": "g2.6",
+       "en": "I am taking the book out of the wardrobe.",
+       "lv": "Kitabı dolaptan çıkarıyorum."
+      },
+      {
+       "id": "g2.7",
+       "en": "The boy is on the roof.",
+       "lv": "Erkek çocuk çatıda."
+      },
+      {
+       "id": "g2.8",
+       "en": "He is climbing down from the roof.",
+       "lv": "Çatıdan iniyor."
+      },
+      {
+       "id": "g2.9",
+       "en": "I am taking the book off the wardrobe.",
+       "lv": "Kitabı dolabın üstünden alıyorum."
+      }
+     ]
+    },
+    {
+     "title": "*where … from?* / *where … to?* / *where?*",
+     "id": "g-trisj",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "Where is he coming from? — From the field.",
+       "lv": "Nereden geliyor? — Tarladan geliyor."
+      },
+      {
+       "id": "g3.2",
+       "en": "Where is he going? — To the barn.",
+       "lv": "Nereye gidiyor? — Ambara gidiyor."
+      },
+      {
+       "id": "g3.3",
+       "en": "Where is he working? — In the barn.",
+       "lv": "Nerede çalışıyor? — Ambarda çalışıyor."
+      },
+      {
+       "id": "g3.4",
+       "lv": "“Nereye?” sorusunda *to* genellikle söylenmez: *Where is he going?* “Nereden?” sorusunda ise *from* atlanamaz."
+      }
+     ]
+    },
+    {
+     "title": "Birinin evinden — *'s house*",
+     "id": "g-casade",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Birinin evinden geliniyorsa İngilizcede *'s* ve çoğu zaman *house* eklenir: *We are coming from a friend's house.* — Bir arkadaşın evinden geliyoruz. *friend* hem erkek hem kadın arkadaş için kullanılır."
+      }
+     ]
+    },
+    {
+     "title": "Malzeme",
+     "id": "g-mat",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Bir şeyin yapıldığı malzeme *made of* ile söylenir (20. ders). Malzeme iş sırasında çok değişiyorsa çoğu zaman *made from* denir."
+      },
+      {
+       "id": "g5.2",
+       "en": "The doors are made of wood.",
+       "lv": "Kapılar ahşaptan."
+      },
+      {
+       "id": "g5.3",
+       "en": "The windows are made of glass.",
+       "lv": "Pencereler camdan."
+      },
+      {
+       "id": "g5.4",
+       "en": "The pillows are made of feathers.",
+       "lv": "Yastıklar kuş tüyünden."
+      },
+      {
+       "id": "g5.5",
+       "en": "Clothes are made from wool.",
+       "lv": "Yünden giysi yapılır."
+      }
+     ]
+    },
+    {
+     "title": "*back* ve *again*",
+     "id": "g-volver",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*back* “geri” demektir: *go back* — geri gitmek, *come back* — geri gelmek. *again* “yine, tekrar” demektir ve genellikle cümlenin sonunda durur (17. ders)."
+      },
+      {
+       "id": "g6.2",
+       "en": "She is going back to the kitchen.",
+       "lv": "Mutfağa geri dönüyor."
+      },
+      {
+       "id": "g6.3",
+       "en": "She is working again.",
+       "lv": "O (kadın) tekrar çalışıyor."
+      }
+     ]
+    },
+    {
+     "title": "*come out* — çıkmak",
+     "id": "g-salir",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "*come out* — dışarı çıkmak (konuşana doğru), *go out* — dışarı çıkmak (konuşandan uzağa). Nereden çıkıldığı söylenirse *of* eklenir: *come out of the house*."
+      },
+      {
+       "id": "g7.1",
+       "en": "I come out",
+       "lv": "ben çıkarım"
+      },
+      {
+       "id": "g7.2",
+       "en": "you come out",
+       "lv": "sen çıkarsın"
+      },
+      {
+       "id": "g7.3",
+       "en": "he / she comes out",
+       "lv": "o çıkar"
+      },
+      {
+       "id": "g7.4",
+       "en": "we come out",
+       "lv": "biz çıkarız"
+      },
+      {
+       "id": "g7.5",
+       "en": "you come out",
+       "lv": "siz çıkarsınız"
+      },
+      {
+       "id": "g7.6",
+       "en": "they come out",
+       "lv": "onlar çıkar"
+      }
+     ]
+    },
+    {
+     "title": "*the axe*, *an axe*",
+     "id": "g-hacha",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "*axe* ünlüyle başlar, bu yüzden *a* değil, *an axe* denir. Çoğulu — *axes*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Telaffuz",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "*axe* kelimesindeki x harfi ks gibi okunur, sondaki e okunmaz: (äks)."
+      },
+      {
+       "id": "i.2",
+       "lv": "aw harfleri ve ll'den önceki a genellikle uzun o: gibi okunur: *saw* (so:), *call* (ko:l)."
+      },
+      {
+       "id": "i.3",
+       "lv": "tch harfleri ç gibi okunur, ch de genellikle ç gibi okunur: *chop* (çop), *fetch* (feç)."
+      },
+      {
+       "id": "i.4",
+       "lv": "*climb* (klaym), *find* (faynd) ve *arrive* (ıRAYV) kelimelerindeki i harfi ay gibi okunur."
+      },
+      {
+       "id": "i.5",
+       "lv": "Ünsüzden önceki r harfi Büyük Britanya'da okunmaz: *yard* (ya:d), *hard* (ha:d), *work* (wö:k)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Alıştırma",
+   "intro": "Okuma metnine göre cevap ver.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "Where is the father coming from? → He is coming from the field.",
+       "lv": "soru → cevap"
+      },
+      {
+       "id": "u.2",
+       "en": "Where does he want to go? → He wants to go to the barn.",
+       "lv": "soru → cevap"
+      },
+      {
+       "id": "u.3",
+       "en": "Where is he speaking to the woodcutters? → He is speaking to the woodcutters in the barn.",
+       "lv": "soru → cevap"
+      },
+      {
+       "id": "u.4",
+       "en": "Where is the man climbing down from? → He is climbing down from the mountain.",
+       "lv": "soru → cevap"
+      },
+      {
+       "id": "u.5",
+       "en": "Where is he going? → He is going into the yard.",
+       "lv": "soru → cevap"
+      },
+      {
+       "id": "u.6",
+       "en": "Where does he find the father? → He finds the father in the yard.",
+       "lv": "soru → cevap"
+      },
+      {
+       "id": "u.7",
+       "en": "Where is the mother coming from? → She is coming out of the house.",
+       "lv": "soru → cevap"
+      },
+      {
+       "id": "u.8",
+       "en": "Where is she going? → She is going into the yard.",
+       "lv": "soru → cevap"
+      },
+      {
+       "id": "u.9",
+       "en": "Where does she see the man? → She sees the man in the yard.",
+       "lv": "soru → cevap"
+      },
+      {
+       "id": "u.10",
+       "en": "Where is the farmer coming from? → She is coming out of the kitchen.",
+       "lv": "soru → cevap"
+      },
+      {
+       "id": "u.11",
+       "en": "Where is she hurrying to? → She is hurrying to the cellar.",
+       "lv": "soru → cevap"
+      },
+      {
+       "id": "u.12",
+       "en": "Where is there a bucket of milk? → There is a bucket of milk in the cellar.",
+       "lv": "soru → cevap"
+      },
+      {
+       "id": "u.13",
+       "en": "Where is she climbing out of? → She is climbing out of the cellar.",
+       "lv": "soru → cevap"
+      },
+      {
+       "id": "u.14",
+       "en": "Where is she going back to? → She is going back to the kitchen.",
+       "lv": "soru → cevap"
+      },
+      {
+       "id": "u.15",
+       "en": "Where is she working hard? → She is working hard in the kitchen.",
+       "lv": "soru → cevap"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Çevir",
+   "intro": "İngilizce söyle. Cevap daha sonra kartta görünür.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Bütün defterler çantada.",
+       "en": "All the exercise books are in the school bag.",
+       "also": [
+        "All the exercise books are in the bag."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Defterleri çantadan çıkarıyorum.",
+       "en": "I am taking the exercise books out of the school bag.",
+       "also": [
+        "I'm taking the exercise books out of the school bag.",
+        "I am taking the exercise books out of the bag.",
+        "I'm taking the exercise books out of the bag."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Saati cebimden çıkarıyorum.",
+       "en": "I am taking the watch out of my pocket.",
+       "also": [
+        "I'm taking the watch out of my pocket.",
+        "I am pulling the watch out of my pocket.",
+        "I'm pulling the watch out of my pocket."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Bodrumda bir kova süt duruyor.",
+       "en": "There is a bucket of milk in the cellar.",
+       "also": [
+        "There's a bucket of milk in the cellar.",
+        "The bucket of milk is in the cellar."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Kovayı bodrumdan çıkarıyorum.",
+       "en": "I am carrying the bucket out of the cellar.",
+       "also": [
+        "I'm carrying the bucket out of the cellar.",
+        "I am carrying the bucket from the cellar."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Şapkayı başımdan çıkarıyorum.",
+       "en": "I am taking the hat off my head.",
+       "also": [
+        "I'm taking the hat off my head.",
+        "I am taking off my hat.",
+        "I'm taking off my hat."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Resim duvarda asılı.",
+       "en": "The picture is hanging on the wall.",
+       "also": [
+        "The picture is on the wall."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Baba resmi duvardan indiriyor.",
+       "en": "The father is taking the picture off the wall.",
+       "also": [
+        "The father is taking the picture down from the wall."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Notalar piyanonun üstünde duruyor.",
+       "en": "The sheet music is on the piano."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Notaları piyanonun üstünden alıyorum.",
+       "en": "I am taking the sheet music off the piano.",
+       "also": [
+        "I'm taking the sheet music off the piano."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Bir arkadaşın evinden geliyoruz.",
+       "en": "We are coming from a friend's house.",
+       "also": [
+        "We're coming from a friend's house.",
+        "We are coming from a friend's."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Arkadaşımızın evinden geliyoruz.",
+       "en": "We are coming from our friend's house.",
+       "also": [
+        "We're coming from our friend's house.",
+        "We are coming from our friend's."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Öğretmenin evinden geliyoruz.",
+       "en": "We are coming from the teacher's house.",
+       "also": [
+        "We're coming from the teacher's house.",
+        "We are coming from the teacher's."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Herkes bir arkadaşın evinden veya öğretmenin evinden geliyor.",
+       "en": "Everyone is coming from a friend's house or from the teacher's house.",
+       "also": [
+        "Everyone is coming from a friend's or the teacher's house."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

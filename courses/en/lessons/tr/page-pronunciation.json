@@ -1,0 +1,663 @@
+{
+ "id": "pagePronunciation",
+ "title": "Telaffuz: ünlüler ve vurgu",
+ "subtitle": "Kısa ve uzun ünlüler; çift ünlüler; vurgusuz ünlü; vurgu",
+ "intro": "İngilizcede aynı harf farklı biçimlerde okunabilir. Bu yüzden her kelimeyi okunuşu ve vurgulu hecesiyle birlikte öğren.",
+ "sections": [
+  {
+   "key": "isie",
+   "title": "Kısa ünlüler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.0",
+       "lv": "Parantez içindeki okunuş yaklaşıktır ve Türkçe harflerle verilmiştir. Vurgulu hece büyük harflerle yazılır. ä işareti, “ben” kelimesindeki gibi çok açık bir e sesidir. th, dh, w ve ng Türk alfabesinde olmayan işaretlerdir: th peltek s, dh peltek z, w dudakları yuvarlayarak söylenen kısa u, ng ise “renk” kelimesindeki n gibidir."
+      },
+      {
+       "id": "v.1",
+       "en": "man",
+       "lv": "erkek, adam",
+       "ipa": "män"
+      },
+      {
+       "id": "v.2",
+       "en": "bed",
+       "lv": "yatak",
+       "ipa": "bed"
+      },
+      {
+       "id": "v.3",
+       "en": "sit",
+       "lv": "oturmak, oturur durumda olmak",
+       "ipa": "sit"
+      },
+      {
+       "id": "v.4",
+       "en": "not",
+       "lv": "değil, -me/-ma",
+       "ipa": "not"
+      },
+      {
+       "id": "v.5",
+       "en": "clock",
+       "lv": "saat (duvar saati)",
+       "ipa": "klok"
+      },
+      {
+       "id": "v.6",
+       "en": "but",
+       "lv": "ama",
+       "ipa": "bat"
+      },
+      {
+       "id": "v.7",
+       "en": "book",
+       "lv": "kitap",
+       "ipa": "buk"
+      },
+      {
+       "id": "v.8",
+       "lv": "Büyük Britanya'da *not* ve *clock* kelimelerinde kısa, açık bir o vardır."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "garie",
+   "title": "Uzun ünlüler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "g.0",
+       "lv": "Uzun ünlüleri arkalarına iki nokta koyarak yazıyoruz: a:, ö:, i:, o:, u:."
+      },
+      {
+       "id": "g.1",
+       "en": "see",
+       "lv": "görmek",
+       "ipa": "si:"
+      },
+      {
+       "id": "g.2",
+       "en": "blue",
+       "lv": "mavi",
+       "ipa": "blu:"
+      },
+      {
+       "id": "g.3",
+       "en": "car",
+       "lv": "araba",
+       "ipa": "ka:"
+      },
+      {
+       "id": "g.4",
+       "en": "door",
+       "lv": "kapı",
+       "ipa": "do:"
+      },
+      {
+       "id": "g.5",
+       "en": "girl",
+       "lv": "kız",
+       "ipa": "gö:l"
+      },
+      {
+       "id": "g.6",
+       "en": "word",
+       "lv": "kelime",
+       "ipa": "wö:d"
+      },
+      {
+       "id": "g.7",
+       "lv": "Büyük Britanya'da bu kelimelerde r okunmaz, yalnızca ünlüyü uzatır. *girl* ve *word* kelimelerindeki ö: sesi Türkçe ö ile tam aynı değildir: dil ağzın ortasındadır, dudaklar yuvarlanmaz."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pari",
+   "title": "Ses anlamı değiştirir",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Bu kelimeler yalnızca ünlüyle birbirinden ayrılır, bu yüzden onları dikkatle söyle."
+      },
+      {
+       "id": "p.1",
+       "en": "ship — sheep",
+       "lv": "gemi — koyun",
+       "ipa": "şip — şi:p"
+      },
+      {
+       "id": "p.2",
+       "en": "live — leave",
+       "lv": "yaşamak — ayrılmak",
+       "ipa": "liv — li:v"
+      },
+      {
+       "id": "p.3",
+       "en": "full — fool",
+       "lv": "dolu — aptal",
+       "ipa": "ful — fu:l"
+      },
+      {
+       "id": "p.4",
+       "en": "man — men",
+       "lv": "erkek — erkekler",
+       "ipa": "män — men"
+      },
+      {
+       "id": "p.5",
+       "en": "cat — cut",
+       "lv": "kedi — kesmek",
+       "ipa": "kät — kat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "divskani",
+   "title": "Çift ünlüler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "w.1",
+       "en": "say",
+       "lv": "söylemek, demek",
+       "ipa": "sey"
+      },
+      {
+       "id": "w.2",
+       "en": "name",
+       "lv": "kelime",
+       "ipa": "neym"
+      },
+      {
+       "id": "w.3",
+       "en": "my",
+       "lv": "benim",
+       "ipa": "may"
+      },
+      {
+       "id": "w.4",
+       "en": "go",
+       "lv": "gitmek",
+       "ipa": "gou"
+      },
+      {
+       "id": "w.5",
+       "en": "now",
+       "lv": "şimdi",
+       "ipa": "nau"
+      },
+      {
+       "id": "w.6",
+       "en": "boy",
+       "lv": "erkek çocuk",
+       "ipa": "boy"
+      },
+      {
+       "id": "w.7",
+       "en": "here",
+       "lv": "burada",
+       "ipa": "hia"
+      },
+      {
+       "id": "w.8",
+       "en": "chair",
+       "lv": "sandalye",
+       "ipa": "çea"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "neuzsverts",
+   "title": "Vurgusuz ünlü",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "x.0",
+       "lv": "Vurgusuz hecede ünlü, hangi harfle yazılırsa yazılsın, çoğu zaman çok kısa ve belirsizdir. Parantez içinde onu ı veya a ile yazıyoruz."
+      },
+      {
+       "id": "x.1",
+       "en": "about",
+       "lv": "hakkında; yaklaşık",
+       "ipa": "ıBAUT"
+      },
+      {
+       "id": "x.2",
+       "en": "teacher",
+       "lv": "öğretmen (erkek veya kadın)",
+       "ipa": "Tİ:ça"
+      },
+      {
+       "id": "x.3",
+       "en": "banana",
+       "lv": "muz",
+       "ipa": "bıNA:na"
+      },
+      {
+       "id": "x.4",
+       "en": "lemon",
+       "lv": "limon",
+       "ipa": "LEmın"
+      },
+      {
+       "id": "x.5",
+       "en": "a cup of tea",
+       "lv": "bir fincan çay",
+       "ipa": "ı kap ıv ti:"
+      },
+      {
+       "id": "x.6",
+       "lv": "*a*, *the*, *of*, *to*, *and* gibi küçük kelimeler de cümlede genellikle kısa ve zayıf okunur."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "e",
+   "title": "Kelime sonundaki sessiz e",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e.0",
+       "lv": "Kelime sonundaki e harfi genellikle okunmaz. Ondan önceki ünlü çoğu zaman harfin alfabedeki adı gibi okunur."
+      },
+      {
+       "id": "e.1",
+       "en": "hat — hate",
+       "lv": "şapka — nefret etmek",
+       "ipa": "hät — heyt"
+      },
+      {
+       "id": "e.2",
+       "en": "win — wine",
+       "lv": "kazanmak — şarap",
+       "ipa": "win — wayn"
+      },
+      {
+       "id": "e.3",
+       "en": "not — note",
+       "lv": "değil — not",
+       "ipa": "not — nout"
+      },
+      {
+       "id": "e.4",
+       "en": "cut — cute",
+       "lv": "kesmek — sevimli, şirin",
+       "ipa": "kat — kyu:t"
+      },
+      {
+       "id": "e.5",
+       "lv": "İstisnalar vardır: *come* (kam), *have* (häv), *give* (giv), *love* (lav)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "burti",
+   "title": "En sık görülen harf birleşimleri",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "b.1",
+       "en": "tree, read",
+       "lv": "ağaç, okumak — ee, ea",
+       "ipa": "tri:, ri:d"
+      },
+      {
+       "id": "b.2",
+       "en": "school, book",
+       "lv": "okul, kitap — oo uzun veya kısa okunur",
+       "ipa": "sku:l, buk"
+      },
+      {
+       "id": "b.3",
+       "en": "rain, day",
+       "lv": "yağmur, gün — ai, ay",
+       "ipa": "reyn, dey"
+      },
+      {
+       "id": "b.4",
+       "en": "night, light",
+       "lv": "gece, ışık — igh",
+       "ipa": "nayt, layt"
+      },
+      {
+       "id": "b.5",
+       "en": "house, brown",
+       "lv": "ev, kahverengi — ou, ow",
+       "ipa": "haus, braun"
+      },
+      {
+       "id": "b.6",
+       "en": "snow, boat",
+       "lv": "kar, tekne — ow, oa",
+       "ipa": "snou, bout"
+      },
+      {
+       "id": "b.7",
+       "en": "draw, autumn",
+       "lv": "resim çizmek, sonbahar — aw, au",
+       "ipa": "dro:, O:tım"
+      },
+      {
+       "id": "b.8",
+       "en": "bird, nurse",
+       "lv": "kuş, hemşire — ir, ur",
+       "ipa": "bö:d, nö:s"
+      },
+      {
+       "id": "b.9",
+       "lv": "Burada da istisnalar vardır: *bread* (bred) — ekmek, *friend* (frend) — arkadaş."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "a",
+   "title": "*ask*, *bath* kelimelerindeki a harfi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.0",
+       "lv": "Sık kullanılan birkaç kelimede Büyük Britanya'da uzun a:, ABD'de ise açık e (ä) söylenir."
+      },
+      {
+       "id": "a.1",
+       "en": "ask",
+       "lv": "sormak",
+       "ipa": "a:sk"
+      },
+      {
+       "id": "a.2",
+       "en": "bath",
+       "lv": "banyo, küvet",
+       "ipa": "ba:th"
+      },
+      {
+       "id": "a.3",
+       "en": "class",
+       "lv": "sınıf",
+       "ipa": "kla:s"
+      },
+      {
+       "id": "a.4",
+       "en": "dance",
+       "lv": "dans etmek",
+       "ipa": "da:ns"
+      },
+      {
+       "id": "a.5",
+       "en": "half",
+       "lv": "yarım",
+       "ipa": "ha:f"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "uzsvars",
+   "title": "Vurgu nerede?",
+   "groups": [
+    {
+     "title": "1. İki heceli isimler ve sıfatlar",
+     "items": [
+      {
+       "id": "u1.0",
+       "lv": "Vurgu genellikle birinci hecededir. Türkçede vurgu çoğu zaman son hecede olduğu için buna özellikle dikkat et."
+      },
+      {
+       "id": "u1.1",
+       "en": "table",
+       "lv": "masa",
+       "ipa": "TEYbl"
+      },
+      {
+       "id": "u1.2",
+       "en": "garden",
+       "lv": "bahçe",
+       "ipa": "GA:dın"
+      },
+      {
+       "id": "u1.3",
+       "en": "happy",
+       "lv": "mutlu",
+       "ipa": "HÄpi"
+      }
+     ]
+    },
+    {
+     "title": "2. İki heceli fiiller",
+     "items": [
+      {
+       "id": "u2.0",
+       "lv": "Vurgu çoğu zaman ikinci hecededir, ama her zaman değil: *answer* ve *listen* kelimelerinde birinci hecededir."
+      },
+      {
+       "id": "u2.1",
+       "en": "begin",
+       "lv": "başlamak",
+       "ipa": "biGİN"
+      },
+      {
+       "id": "u2.2",
+       "en": "forget",
+       "lv": "unutmak",
+       "ipa": "fıGET"
+      },
+      {
+       "id": "u2.3",
+       "en": "repeat",
+       "lv": "tekrarlamak",
+       "ipa": "riPİ:T"
+      }
+     ]
+    },
+    {
+     "title": "3. -tion ve -ic ile biten kelimeler",
+     "items": [
+      {
+       "id": "u3.0",
+       "lv": "Vurgu neredeyse her zaman bu eklerin hemen önündeki hecededir."
+      },
+      {
+       "id": "u3.1",
+       "en": "station",
+       "lv": "istasyon",
+       "ipa": "STEYşn"
+      },
+      {
+       "id": "u3.2",
+       "en": "information",
+       "lv": "bilgi",
+       "ipa": "infıMEYşn"
+      },
+      {
+       "id": "u3.3",
+       "en": "music",
+       "lv": "müzik",
+       "ipa": "MYU:zik"
+      }
+     ]
+    },
+    {
+     "title": "4. Birleşik kelimeler",
+     "items": [
+      {
+       "id": "u4.0",
+       "lv": "İki kelimeden oluşan isimlerde vurgu genellikle birinci bölümdedir."
+      },
+      {
+       "id": "u4.1",
+       "en": "bedroom",
+       "lv": "yatak odası",
+       "ipa": "BEDru:m"
+      },
+      {
+       "id": "u4.2",
+       "en": "homework",
+       "lv": "ev ödevi",
+       "ipa": "HOUMwö:k"
+      }
+     ]
+    },
+    {
+     "title": "5. Vurgu anlamı değiştirir",
+     "items": [
+      {
+       "id": "u5.1",
+       "en": "a present — to present",
+       "lv": "hediye — tanıştırmak, sunmak",
+       "ipa": "ı PREznt — tu priZENT"
+      },
+      {
+       "id": "u5.2",
+       "en": "a record — to record",
+       "lv": "rekor; kayıt — kaydetmek",
+       "ipa": "ı REko:d — tu riKO:D"
+      },
+      {
+       "id": "u5.3",
+       "en": "thirteen — thirty",
+       "lv": "on üç — otuz",
+       "ipa": "thö:Tİ:N — THÖ:ti"
+      },
+      {
+       "id": "u5.4",
+       "lv": "İngilizcede vurgu işareti yazılmaz ve kuralların istisnaları vardır. Vurguyu kelimeyle birlikte öğren."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gbusa",
+   "title": "Büyük Britanya'da ve ABD'de",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "z.0",
+       "lv": "Britanya ve Amerikan telaffuzu arasındaki en önemli farklar. İkisi de doğrudur, ama birini seç."
+      },
+      {
+       "id": "z.1",
+       "en": "door",
+       "lv": "kapı: Büyük Britanya'da (do:), ABD'de (do:r)"
+      },
+      {
+       "id": "z.2",
+       "en": "not",
+       "lv": "değil: Büyük Britanya'da (not), ABD'de (na:t)"
+      },
+      {
+       "id": "z.3",
+       "en": "ask",
+       "lv": "sormak: Büyük Britanya'da (a:sk), ABD'de (äsk)"
+      },
+      {
+       "id": "z.4",
+       "en": "new",
+       "lv": "yeni: Büyük Britanya'da (nyu:), ABD'de (nu:)"
+      },
+      {
+       "id": "z.5",
+       "en": "water",
+       "lv": "su: Büyük Britanya'da (WO:ta), ABD'de (WO:dır)"
+      },
+      {
+       "id": "z.6",
+       "en": "tomato",
+       "lv": "domates: Büyük Britanya'da (tıMA:tou), ABD'de (tıMEYdou)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "lekcijas",
+   "title": "1. ve 2. dersin telaffuz notları",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "l.1",
+       "lv": "*come* (kam): o harfi burada kısa a gibi okunur, sondaki e okunmaz."
+      },
+      {
+       "id": "l.2",
+       "lv": "*go* (gou), ama *do* (du:): bir harf, iki ses."
+      },
+      {
+       "id": "l.3",
+       "lv": "*goes* (gouz), ama *does* (daz)."
+      },
+      {
+       "id": "l.4",
+       "lv": "*work* (wö:k): w'den sonraki or çoğu zaman uzun ö: gibi okunur."
+      },
+      {
+       "id": "l.5",
+       "lv": "*ask* (a:sk) ve *answer* (A:Nsa): uzun a:. *answer* kelimesindeki w harfi okunmaz."
+      },
+      {
+       "id": "l.6",
+       "lv": "*draw* (dro:): aw uzun o: gibi okunur."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kopsavilkums",
+   "title": "Özet",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s.1",
+       "lv": "Ünlünün uzunluğu ve sesi anlamı değiştirir: *ship* — *sheep*, *man* — *men*."
+      },
+      {
+       "id": "s.2",
+       "lv": "Vurgusuz ünlü kısa ve belirsiz okunur: *about*, *teacher*."
+      },
+      {
+       "id": "s.3",
+       "lv": "Sondaki sessiz e, önceki ünlüyü değiştirir: *hat* — *hate*."
+      },
+      {
+       "id": "s.4",
+       "lv": "İsimlerde vurgu daha çok baştadır, fiillerde çoğu zaman ikinci hecededir."
+      },
+      {
+       "id": "s.5",
+       "lv": "Büyük Britanya'da ünlüden sonraki r, arkasından başka bir ünlü gelmiyorsa okunmaz: *car* (ka:), *door* (do:)."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

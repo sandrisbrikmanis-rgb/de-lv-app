@@ -1,0 +1,651 @@
+{
+ "id": "lesson14",
+ "title": "Ders 14",
+ "subtitle": "have to / must, want to, like",
+ "intro": "On dördüncü ders: have to ve must (gerekmek, zorunda olmak), want to (istemek) ve like (hoşuna gitmek, beğenmek).",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Metin / Okuma",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I have to study because I want to make progress.",
+       "lv": "Benim ders çalışmam gerek, çünkü ilerlemek istiyorum."
+      },
+      {
+       "id": "d.2",
+       "en": "You have to study because you want to make progress.",
+       "lv": "Senin ders çalışman gerek, çünkü ilerlemek istiyorsun."
+      },
+      {
+       "id": "d.3",
+       "en": "He has to study because he wants to make progress.",
+       "lv": "Onun (erkek) ders çalışması gerek, çünkü ilerlemek istiyor."
+      },
+      {
+       "id": "d.4",
+       "en": "She has to study because she wants to make progress.",
+       "lv": "Onun (kadın) ders çalışması gerek, çünkü ilerlemek istiyor."
+      },
+      {
+       "id": "d.5",
+       "en": "The child has to study because he wants to make progress.",
+       "lv": "Çocuğun ders çalışması gerek, çünkü ilerlemek istiyor."
+      },
+      {
+       "id": "d.6",
+       "en": "We have to study because we want to make progress.",
+       "lv": "Bizim ders çalışmamız gerek, çünkü ilerlemek istiyoruz."
+      },
+      {
+       "id": "d.7",
+       "en": "You have to study because you want to make progress.",
+       "lv": "Sizin ders çalışmanız gerek, çünkü ilerlemek istiyorsunuz."
+      },
+      {
+       "id": "d.8",
+       "en": "They have to study because they want to make progress.",
+       "lv": "Onların ders çalışması gerek, çünkü ilerlemek istiyorlar."
+      },
+      {
+       "id": "d.9",
+       "en": "I do not want to eat the soup because I do not like it.",
+       "lv": "Ben çorbayı içmek istemiyorum, çünkü hoşuma gitmiyor."
+      },
+      {
+       "id": "d.10",
+       "en": "You do not want to eat the soup because you do not like it.",
+       "lv": "Sen çorbayı içmek istemiyorsun, çünkü hoşuna gitmiyor."
+      },
+      {
+       "id": "d.11",
+       "en": "He does not want to eat the soup because he does not like it.",
+       "lv": "O (erkek) çorbayı içmek istemiyor, çünkü hoşuna gitmiyor."
+      },
+      {
+       "id": "d.12",
+       "en": "She does not want to eat the soup because she does not like it.",
+       "lv": "O (kadın) çorbayı içmek istemiyor, çünkü hoşuna gitmiyor."
+      },
+      {
+       "id": "d.13",
+       "en": "The child does not want to eat the soup because he does not like it.",
+       "lv": "Çocuk çorbayı içmek istemiyor, çünkü hoşuna gitmiyor."
+      },
+      {
+       "id": "d.14",
+       "en": "We do not want to eat the soup because we do not like it.",
+       "lv": "Biz çorbayı içmek istemiyoruz, çünkü hoşumuza gitmiyor."
+      },
+      {
+       "id": "d.15",
+       "en": "You do not want to eat the soup because you do not like it.",
+       "lv": "Siz çorbayı içmek istemiyorsunuz, çünkü hoşunuza gitmiyor."
+      },
+      {
+       "id": "d.16",
+       "en": "They do not want to eat the soup because they do not like it.",
+       "lv": "Onlar çorbayı içmek istemiyor, çünkü hoşlarına gitmiyor."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Kelimeler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "have to",
+       "lv": "gerekmek, -mek zorunda olmak",
+       "ipa": "häf tu"
+      },
+      {
+       "id": "v.2",
+       "en": "I have to",
+       "lv": "benim yapmam gerek, ben yapmak zorundayım",
+       "ipa": "ay häf tu"
+      },
+      {
+       "id": "v.3",
+       "en": "you have to",
+       "lv": "senin yapman gerek, sen yapmak zorundasın",
+       "ipa": "yu: häf tu"
+      },
+      {
+       "id": "v.4",
+       "en": "he has to",
+       "lv": "onun (erkek) yapması gerek, o yapmak zorunda",
+       "ipa": "hi: häs tu"
+      },
+      {
+       "id": "v.5",
+       "en": "she has to",
+       "lv": "onun (kadın) yapması gerek, o yapmak zorunda",
+       "ipa": "şi: häs tu"
+      },
+      {
+       "id": "v.6",
+       "en": "we have to",
+       "lv": "bizim yapmamız gerek, biz yapmak zorundayız",
+       "ipa": "wi: häf tu"
+      },
+      {
+       "id": "v.7",
+       "en": "you have to",
+       "lv": "sizin yapmanız gerek, siz yapmak zorundasınız",
+       "ipa": "yu: häf tu"
+      },
+      {
+       "id": "v.8",
+       "en": "they have to",
+       "lv": "onların yapması gerek, onlar yapmak zorunda",
+       "ipa": "dhey häf tu"
+      },
+      {
+       "id": "v.9",
+       "en": "study",
+       "lv": "öğrenmek, ders çalışmak",
+       "ipa": "STAdi"
+      },
+      {
+       "id": "v.10",
+       "en": "make progress",
+       "lv": "ilerlemek",
+       "ipa": "meyk PROUgrıs"
+      },
+      {
+       "id": "v.11",
+       "en": "want to",
+       "lv": "(bir şey yapmak) istemek",
+       "ipa": "wont tu"
+      },
+      {
+       "id": "v.12",
+       "en": "I want to",
+       "lv": "ben istiyorum",
+       "ipa": "ay wont tu"
+      },
+      {
+       "id": "v.13",
+       "en": "you want to",
+       "lv": "sen istiyorsun",
+       "ipa": "yu: wont tu"
+      },
+      {
+       "id": "v.14",
+       "en": "he wants to",
+       "lv": "o (erkek) istiyor",
+       "ipa": "hi: wonts tu"
+      },
+      {
+       "id": "v.15",
+       "en": "she wants to",
+       "lv": "o (kadın) istiyor",
+       "ipa": "şi: wonts tu"
+      },
+      {
+       "id": "v.16",
+       "en": "we want to",
+       "lv": "biz istiyoruz",
+       "ipa": "wi: wont tu"
+      },
+      {
+       "id": "v.17",
+       "en": "you want to",
+       "lv": "siz istiyorsunuz",
+       "ipa": "yu: wont tu"
+      },
+      {
+       "id": "v.18",
+       "en": "they want to",
+       "lv": "onlar istiyor",
+       "ipa": "dhey wont tu"
+      },
+      {
+       "id": "v.19",
+       "en": "like",
+       "lv": "hoşuna gitmek, beğenmek",
+       "ipa": "layk"
+      },
+      {
+       "id": "v.20",
+       "en": "I like it",
+       "lv": "hoşuma gidiyor, beğeniyorum",
+       "ipa": "ay layk it"
+      },
+      {
+       "id": "v.21",
+       "en": "I do not like it",
+       "lv": "hoşuma gitmiyor, beğenmiyorum",
+       "ipa": "ay du: not layk it"
+      },
+      {
+       "id": "v.22",
+       "en": "the soup",
+       "lv": "çorba",
+       "ipa": "dhı su:p"
+      },
+      {
+       "id": "v.23",
+       "en": "eat",
+       "lv": "yemek yemek, yemek",
+       "ipa": "i:t"
+      },
+      {
+       "id": "v.24",
+       "en": "me",
+       "lv": "bana, beni",
+       "ipa": "mi:"
+      },
+      {
+       "id": "v.25",
+       "en": "you",
+       "lv": "sana, seni",
+       "ipa": "yu:"
+      },
+      {
+       "id": "v.26",
+       "en": "him, her",
+       "lv": "ona, onu (erkek); ona, onu (kadın)",
+       "ipa": "him, hö:"
+      },
+      {
+       "id": "v.27",
+       "en": "us",
+       "lv": "bize, bizi",
+       "ipa": "as"
+      },
+      {
+       "id": "v.28",
+       "en": "you",
+       "lv": "size, sizi",
+       "ipa": "yu:"
+      },
+      {
+       "id": "v.29",
+       "en": "them",
+       "lv": "onlara, onları",
+       "ipa": "dhem"
+      },
+      {
+       "id": "v.30",
+       "en": "because",
+       "lv": "çünkü",
+       "ipa": "biKOZ"
+      },
+      {
+       "id": "v.31",
+       "en": "today",
+       "lv": "bugün",
+       "ipa": "tıDEY"
+      },
+      {
+       "id": "v.32",
+       "en": "buy",
+       "lv": "satın almak",
+       "ipa": "bay"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Dilbilgisi",
+   "groups": [
+    {
+     "title": "*have to* — gerekmek, zorunda olmak",
+     "id": "g-haveto",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "*have to* + fiilin temel biçimi “gerek”, “zorunda” anlamına gelir. Türkçede “ders çalışmam gerek” denir, İngilizcede ise cümle kişiyle başlar: *I have to study*. *he* ve *she* kelimelerinden sonra *has to* denir."
+      },
+      {
+       "id": "g1.1",
+       "en": "I have to study",
+       "lv": "benim ders çalışmam gerek"
+      },
+      {
+       "id": "g1.2",
+       "en": "you have to study",
+       "lv": "senin ders çalışman gerek"
+      },
+      {
+       "id": "g1.3",
+       "en": "he / she has to study",
+       "lv": "onun ders çalışması gerek"
+      },
+      {
+       "id": "g1.4",
+       "en": "we have to study",
+       "lv": "bizim ders çalışmamız gerek"
+      },
+      {
+       "id": "g1.5",
+       "en": "you have to study",
+       "lv": "sizin ders çalışmanız gerek"
+      },
+      {
+       "id": "g1.6",
+       "en": "they have to study",
+       "lv": "onların ders çalışması gerek"
+      },
+      {
+       "id": "g1.7",
+       "en": "Do you have to study?",
+       "lv": "Ders çalışman gerekiyor mu?"
+      }
+     ]
+    },
+    {
+     "title": "*must* — bu da “gerek, zorunda”",
+     "id": "g-must",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "*must* (mast) neredeyse *have to* ile aynı anlama gelir, yalnızca daha kesin duyulur. Bütün kişilerde aynıdır ve ondan sonra *to* gelmez."
+      },
+      {
+       "id": "g2.2",
+       "en": "I must study.",
+       "lv": "Ders çalışmam gerek."
+      },
+      {
+       "id": "g2.3",
+       "en": "He must study.",
+       "lv": "Onun (erkek) ders çalışması gerek."
+      },
+      {
+       "id": "g2.4",
+       "lv": "Olumsuzluğa dikkat et: *You do not have to come.* — Gelmek zorunda değilsin. Ama *You must not come.* — Gelmen yasak, gelmemelisin."
+      }
+     ]
+    },
+    {
+     "title": "*want to* — istemek",
+     "id": "g-want",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Bir şey yapmak isteniyorsa *want to* + temel biçim kullanılır. Bir eşya isteniyorsa *to* yoktur: *I want the soup.* — Çorbayı istiyorum."
+      },
+      {
+       "id": "g3.1",
+       "en": "I want to eat",
+       "lv": "yemek istiyorum"
+      },
+      {
+       "id": "g3.2",
+       "en": "you want to eat",
+       "lv": "yemek istiyorsun"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she wants to eat",
+       "lv": "o yemek istiyor"
+      },
+      {
+       "id": "g3.4",
+       "en": "we want to eat",
+       "lv": "yemek istiyoruz"
+      },
+      {
+       "id": "g3.5",
+       "en": "you want to eat",
+       "lv": "yemek istiyorsunuz"
+      },
+      {
+       "id": "g3.6",
+       "en": "they want to eat",
+       "lv": "onlar yemek istiyor"
+      }
+     ]
+    },
+    {
+     "title": "*like* — hoşuna gitmek, beğenmek",
+     "id": "g-like",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Türkçede “çorba hoşuma gidiyor” denir. İngilizcede ise bir şeyi beğenen kişi öznedir: *me* değil, *I like the soup*. Beğenilen şey *like* kelimesinden sonra gelir."
+      },
+      {
+       "id": "g4.2",
+       "en": "I like the soup.",
+       "lv": "Çorba hoşuma gidiyor."
+      },
+      {
+       "id": "g4.3",
+       "en": "He does not like the soup.",
+       "lv": "Çorba onun hoşuna gitmiyor."
+      },
+      {
+       "id": "g4.4",
+       "en": "We like the flowers.",
+       "lv": "Çiçekler hoşumuza gidiyor."
+      }
+     ]
+    },
+    {
+     "title": "Fiilden sonra *me*, *you*, *him* ...",
+     "id": "g-me",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Fiilden önce *I, you, he, she, it, we, they* gelir. Fiilden sonra *me, you, him, her, it, us, them* gelir."
+      },
+      {
+       "id": "g5.2",
+       "en": "I like him. He likes me.",
+       "lv": "Ben ondan (erkek) hoşlanıyorum. O benden hoşlanıyor."
+      },
+      {
+       "id": "g5.3",
+       "en": "We like her. She likes us.",
+       "lv": "Biz ondan (kadın) hoşlanıyoruz. O bizden hoşlanıyor."
+      },
+      {
+       "id": "g5.4",
+       "en": "You like them. They like you.",
+       "lv": "Sen onlardan hoşlanıyorsun. Onlar senden hoşlanıyor."
+      }
+     ]
+    },
+    {
+     "title": "Önemli",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Türkçede sık sık “ders çalışmam gerek”, “yazman gerek”, “gelmesi gerek” denir. İngilizcede böyle cümlelerde *have to* veya *must* kullanılır."
+      },
+      {
+       "id": "g6.2",
+       "en": "I have to study.",
+       "lv": "Ders çalışmam gerek."
+      },
+      {
+       "id": "g6.3",
+       "en": "You have to write the letter.",
+       "lv": "Mektubu yazman gerek."
+      },
+      {
+       "id": "g6.4",
+       "en": "He has to come today.",
+       "lv": "O bugün gelmek zorunda."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Telaffuz",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "*have to* kelimelerinde t'den önceki v genellikle f gibi okunur: (häf tu). *has to* kelimelerinde s genellikle z değil, s gibi okunur: (häs tu)."
+      },
+      {
+       "id": "i.2",
+       "lv": "*study* (STAdi), *us* (as) ve *must* (mast) kelimelerindeki u harfi kısa a gibi okunur."
+      },
+      {
+       "id": "i.3",
+       "lv": "*want* kelimesindeki a harfi kısa o gibi okunur: (wont)."
+      },
+      {
+       "id": "i.4",
+       "lv": "*eat* kelimesindeki ea harfleri uzun i: olarak okunur: (i:t). *soup* kelimesindeki ou harfleri uzun u: olarak okunur: (su:p)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Çevir",
+   "intro": "İngilizce söyle. Cevap daha sonra kartta görünür.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kim gayretle ders çalışmak istiyor?",
+       "en": "Who wants to study hard?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Bütün öğrenciler gayretle ders çalışmak istiyor.",
+       "en": "All the pupils want to study hard.",
+       "also": [
+        "All pupils want to study hard."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Bugün kim gelmek zorunda?",
+       "en": "Who has to come today?",
+       "also": [
+        "Who must come today?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Bugün ben gelmek zorundayım.",
+       "en": "I have to come today.",
+       "also": [
+        "I must come today."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Mektubu yazman gerek.",
+       "en": "You have to write the letter.",
+       "also": [
+        "You have to write a letter.",
+        "You must write the letter.",
+        "You must write a letter."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Kim gayretle ders çalışmak zorunda?",
+       "en": "Who has to study hard?",
+       "also": [
+        "Who must study hard?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Öğrenciler gayretle ders çalışmak zorunda.",
+       "en": "The pupils have to study hard.",
+       "also": [
+        "The pupils must study hard."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Çorbayı içmek istemiyorum, çünkü hoşuma gitmiyor.",
+       "en": "I do not want to eat the soup because I do not like it.",
+       "also": [
+        "I don't want to eat the soup because I don't like it."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Çorbayı kim içmek istiyor?",
+       "en": "Who wants to eat the soup?",
+       "also": [
+        "Who wants to eat soup?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ella çorbayı içmek istiyor.",
+       "en": "Ella wants to eat the soup.",
+       "also": [
+        "Ella wants to eat soup."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kitabı kim okumak zorunda?",
+       "en": "Who has to read the book?",
+       "also": [
+        "Who must read the book?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Erkek kardeş kitabı okumak zorunda.",
+       "en": "The brother has to read the book.",
+       "also": [
+        "The brother must read the book."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Şarkı söylemek istemiyorum.",
+       "en": "I do not want to sing.",
+       "also": [
+        "I don't want to sing."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Babanın bir masa alması gerek.",
+       "en": "The father has to buy a table.",
+       "also": [
+        "The father must buy a table."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

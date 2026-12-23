@@ -1,0 +1,567 @@
+{
+ "id": "lesson1",
+ "title": "Ders 1",
+ "subtitle": "Şimdiki ve geniş zamanda fiiller, kelimeler, dilbilgisi ve çeviri",
+ "intro": "Birinci ders: şimdiki ve geniş zamanda fiiller, kelimeler, telaffuz, dilbilgisi ve çeviri.",
+ "sections": [
+  {
+   "key": "verbi",
+   "title": "Geniş zamanda fiiller",
+   "intro": "Fiiller ve geniş zamandaki biçimleri.",
+   "groups": [
+    {
+     "title": "*come* — gelmek",
+     "items": [
+      {
+       "id": "k1.1",
+       "en": "I come",
+       "lv": "ben gelirim"
+      },
+      {
+       "id": "k1.2",
+       "en": "you come",
+       "lv": "sen gelirsin"
+      },
+      {
+       "id": "k1.3",
+       "en": "he / she comes",
+       "lv": "o gelir"
+      },
+      {
+       "id": "k1.4",
+       "en": "we come",
+       "lv": "biz geliriz"
+      },
+      {
+       "id": "k1.5",
+       "en": "you come",
+       "lv": "siz gelirsiniz"
+      },
+      {
+       "id": "k1.6",
+       "en": "they come",
+       "lv": "onlar gelir"
+      }
+     ]
+    },
+    {
+     "title": "*go* — gitmek",
+     "items": [
+      {
+       "id": "k2.1",
+       "en": "I go",
+       "lv": "ben giderim"
+      },
+      {
+       "id": "k2.2",
+       "en": "you go",
+       "lv": "sen gidersin"
+      },
+      {
+       "id": "k2.3",
+       "en": "he / she goes",
+       "lv": "o gider"
+      },
+      {
+       "id": "k2.4",
+       "en": "we go",
+       "lv": "biz gideriz"
+      },
+      {
+       "id": "k2.5",
+       "en": "you go",
+       "lv": "siz gidersiniz"
+      },
+      {
+       "id": "k2.6",
+       "en": "they go",
+       "lv": "onlar gider"
+      }
+     ]
+    },
+    {
+     "title": "*stand* — ayakta durmak",
+     "items": [
+      {
+       "id": "k3.1",
+       "en": "I stand",
+       "lv": "ben ayakta dururum"
+      },
+      {
+       "id": "k3.2",
+       "en": "you stand",
+       "lv": "sen ayakta durursun"
+      },
+      {
+       "id": "k3.3",
+       "en": "he / she stands",
+       "lv": "o ayakta durur"
+      },
+      {
+       "id": "k3.4",
+       "en": "we stand",
+       "lv": "biz ayakta dururuz"
+      },
+      {
+       "id": "k3.5",
+       "en": "you stand",
+       "lv": "siz ayakta durursunuz"
+      },
+      {
+       "id": "k3.6",
+       "en": "they stand",
+       "lv": "onlar ayakta durur"
+      }
+     ]
+    },
+    {
+     "title": "*sing* — şarkı söylemek",
+     "items": [
+      {
+       "id": "k4.1",
+       "en": "I sing",
+       "lv": "ben şarkı söylerim"
+      },
+      {
+       "id": "k4.2",
+       "en": "you sing",
+       "lv": "sen şarkı söylersin"
+      },
+      {
+       "id": "k4.3",
+       "en": "he / she sings",
+       "lv": "o şarkı söyler"
+      },
+      {
+       "id": "k4.4",
+       "en": "we sing",
+       "lv": "biz şarkı söyleriz"
+      },
+      {
+       "id": "k4.5",
+       "en": "you sing",
+       "lv": "siz şarkı söylersiniz"
+      },
+      {
+       "id": "k4.6",
+       "en": "they sing",
+       "lv": "onlar şarkı söyler"
+      }
+     ]
+    },
+    {
+     "title": "Örnekler",
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Tam şu anda olan şeyler için İngilizcede *am*, *is* veya *are* ve -ing ekli fiil kullanılır. Açıklaması “Dilbilgisi” bölümündedir."
+      },
+      {
+       "id": "p.1",
+       "en": "Are you standing? Yes, I am standing.",
+       "lv": "Ayakta mı duruyorsun? Evet, ayakta duruyorum."
+      },
+      {
+       "id": "p.2",
+       "en": "Is Albert standing? Yes, he is standing.",
+       "lv": "Albert ayakta mı duruyor? Evet, ayakta duruyor."
+      },
+      {
+       "id": "p.3",
+       "en": "Is Martha standing? Yes, she is standing.",
+       "lv": "Martha ayakta mı duruyor? Evet, ayakta duruyor."
+      },
+      {
+       "id": "p.4",
+       "en": "Who is coming and singing? Albert and Martha are coming and singing.",
+       "lv": "Kim geliyor ve şarkı söylüyor? Albert ve Martha geliyor ve şarkı söylüyor."
+      },
+      {
+       "id": "p.5",
+       "en": "Are you going? Yes, we are going.",
+       "lv": "Siz gidiyor musunuz? Evet, gidiyoruz."
+      },
+      {
+       "id": "p.6",
+       "en": "Who is standing and singing? Albert and Martha are standing and singing.",
+       "lv": "Kim ayakta duruyor ve şarkı söylüyor? Albert ve Martha ayakta duruyor ve şarkı söylüyor."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Kelimeler",
+   "intro": "Kelimelerin yaklaşık okunuşu parantez içinde Türkçe harflerle verilmiştir. İki nokta (:) kendinden önceki ünlünün uzun okunduğunu gösterir. Kelimede birden çok hece varsa vurgulu hece büyük harflerle yazılır. Türk alfabesinde olmayan w, ä, ng, th ve dh işaretleri özel sesleri gösterir; bunları harf harf okuma, açıklamaları bu derste ve sonraki derslerde var. Bunlara sonraki derslerde de dikkat et.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "we",
+       "lv": "biz",
+       "ipa": "wi:"
+      },
+      {
+       "id": "v.2",
+       "lv": "w harfi Türkçe v gibi değil, dudakları yuvarlayarak çok kısa bir u gibi okunur. Parantez içinde bu sesi w ile yazıyoruz."
+      },
+      {
+       "id": "v.3",
+       "en": "come",
+       "lv": "gelmek",
+       "ipa": "kam"
+      },
+      {
+       "id": "v.4",
+       "en": "go",
+       "lv": "gitmek",
+       "ipa": "gou"
+      },
+      {
+       "id": "v.5",
+       "en": "stand",
+       "lv": "durmak, ayakta durmak",
+       "ipa": "ständ"
+      },
+      {
+       "id": "v.6",
+       "en": "sing",
+       "lv": "şarkı söylemek",
+       "ipa": "sing"
+      },
+      {
+       "id": "v.7",
+       "en": "you come",
+       "lv": "sen gelirsin",
+       "ipa": "yu: kam"
+      },
+      {
+       "id": "v.8",
+       "en": "he comes",
+       "lv": "o (erkek) gelir",
+       "ipa": "hi: kamz"
+      },
+      {
+       "id": "v.9",
+       "en": "she comes",
+       "lv": "o (kadın) gelir",
+       "ipa": "şi: kamz"
+      },
+      {
+       "id": "v.10",
+       "en": "who?",
+       "lv": "kim?",
+       "ipa": "hu:"
+      },
+      {
+       "id": "v.11",
+       "en": "yes",
+       "lv": "evet",
+       "ipa": "yes"
+      },
+      {
+       "id": "v.12",
+       "en": "and",
+       "lv": "ve",
+       "ipa": "änd"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Telaffuz",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Kelimelerin doğru okunuşu derslerde Türkçe harflerle gösterilmiştir."
+      },
+      {
+       "id": "i.2",
+       "lv": "İngilizcede kelimeler çoğu zaman okunduğundan farklı yazılır, bu yüzden okunuşu kelimeyle birlikte öğren: *come* (kam), *who* (hu:)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Parantez içindeki ä işareti, “ben” kelimesindeki gibi çok açık bir e sesidir: *stand* (ständ), *and* (änd)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Kelime sonundaki ng harfleri, “renk” kelimesindeki n gibi genizden gelen tek bir ses olarak okunur, g ayrıca duyulmaz: *sing* (sing), *singing* (SİNGing)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Dilbilgisi",
+   "groups": [
+    {
+     "title": "Mastar",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Fiilin temel biçimi. İngilizcede bunun özel bir eki yoktur. Başka fiillerden sonra ve kelime listelerinde önünde çoğu zaman *to* bulunur."
+      },
+      {
+       "id": "g1.2",
+       "en": "to come, to go, to stand, to sing",
+       "lv": "gelmek, gitmek, ayakta durmak, şarkı söylemek"
+      }
+     ]
+    },
+    {
+     "title": "Geniş zaman ekleri",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Geniş zamanda hemen hemen bütün kişilerde temel biçim kullanılır. -s eki yalnızca özne *he*, *she*, *it* ya da tek bir kişi veya şey olduğunda eklenir: *he sings*, *Martha sings*."
+      },
+      {
+       "id": "g2.2",
+       "en": "sing",
+       "lv": "ben şarkı söylerim, sen şarkı söylersin, biz şarkı söyleriz, siz şarkı söylersiniz, onlar şarkı söyler"
+      },
+      {
+       "id": "g2.3",
+       "en": "sing + s = sings",
+       "lv": "o şarkı söyler"
+      },
+      {
+       "id": "g2.4",
+       "en": "go + es = goes",
+       "lv": "o gider"
+      },
+      {
+       "id": "g2.5",
+       "lv": "Bu zaman (*I sing*) sık sık, genellikle veya her zaman olan şeyler için kullanılır: *Martha sings.* — Martha şarkı söyler (bunu genellikle yapar)."
+      }
+     ]
+    },
+    {
+     "title": "Tam şu anda ne oluyor?",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Şu anda olan şeyler için şöyle denir: *am*, *is* veya *are* + -ing ekli fiil. Bu fark Türkçede de vardır: “şarkı söylerim” (genellikle) ve “şarkı söylüyorum” (şu anda)."
+      },
+      {
+       "id": "g3.2",
+       "en": "I am singing",
+       "lv": "ben (şimdi) şarkı söylüyorum"
+      },
+      {
+       "id": "g3.3",
+       "en": "you are singing",
+       "lv": "sen (şimdi) şarkı söylüyorsun"
+      },
+      {
+       "id": "g3.4",
+       "en": "he / she is singing",
+       "lv": "o (şimdi) şarkı söylüyor"
+      },
+      {
+       "id": "g3.5",
+       "en": "we are singing",
+       "lv": "biz (şimdi) şarkı söylüyoruz"
+      },
+      {
+       "id": "g3.6",
+       "en": "you are singing",
+       "lv": "siz (şimdi) şarkı söylüyorsunuz"
+      },
+      {
+       "id": "g3.7",
+       "en": "they are singing",
+       "lv": "onlar (şimdi) şarkı söylüyor"
+      },
+      {
+       "id": "g3.8",
+       "lv": "*come* kelimesinin sonundaki e, -ing ekinden önce düşer: *come* → *coming*."
+      },
+      {
+       "id": "g3.9",
+       "lv": "Konuşmada kısaca şöyle denir: *I'm*, *you're*, *he's*, *she's*, *we're*, *they're*."
+      }
+     ]
+    },
+    {
+     "title": "Soru cümleleri",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Cümlede *am*, *is* veya *are* varsa, soruda bu kelime kişinin önüne gelir."
+      },
+      {
+       "id": "g4.2",
+       "en": "You are coming. Are you coming?",
+       "lv": "Sen geliyorsun. Sen geliyor musun?"
+      },
+      {
+       "id": "g4.3",
+       "en": "He is singing. Is he singing?",
+       "lv": "O şarkı söylüyor. O şarkı mı söylüyor?"
+      },
+      {
+       "id": "g4.4",
+       "lv": "Geniş zamanda soru *do* ile başlar, ama kişi *he* veya *she* ise *does* ile başlar. O zaman fiil -s almaz."
+      },
+      {
+       "id": "g4.5",
+       "en": "You sing. Do you sing?",
+       "lv": "Sen şarkı söylersin. Sen şarkı söyler misin?"
+      },
+      {
+       "id": "g4.6",
+       "en": "He sings. Does he sing?",
+       "lv": "O şarkı söylüyor. O şarkı mı söylüyor?"
+      },
+      {
+       "id": "g4.7",
+       "lv": "*who* — kim? — ile sorulduğunda kelime sırası değişmez: *Who is singing?* — Kim şarkı söylüyor?"
+      }
+     ]
+    },
+    {
+     "title": "Kişi zamiri atlanamaz",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Türkçede yalnızca “Geliyorum” denebilir, çünkü kişi fiilin ekinden anlaşılır. İngilizcede kişiyi de her zaman söylemek gerekir, çünkü ek onu göstermez: *I am coming.*"
+      },
+      {
+       "id": "g5.2",
+       "en": "Are you coming? Yes, I am coming.",
+       "lv": "Geliyor musun? Evet, geliyorum."
+      }
+     ]
+    },
+    {
+     "title": "Kişi zamirlerinde fark",
+     "items": [
+      {
+       "id": "g6.1",
+       "en": "he comes",
+       "lv": "o (erkek) gelir"
+      },
+      {
+       "id": "g6.2",
+       "en": "she comes",
+       "lv": "o (kadın) gelir"
+      },
+      {
+       "id": "g6.3",
+       "en": "they come",
+       "lv": "onlar gelir (erkekler veya kadınlar)"
+      },
+      {
+       "id": "g6.4",
+       "lv": "*you* hem “sen”, hem “siz”, hem de kibar “siz” anlamına gelir. Anlamı durumdan anlaşılır."
+      },
+      {
+       "id": "g6.5",
+       "lv": "*I* — ben — cümle ortasında bile her zaman büyük harfle yazılır."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Çevir",
+   "intro": "Tam şu anda ne olduğunu İngilizce söyle. Cevap daha sonra kartta görünür.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Geliyor musun?",
+       "en": "Are you coming?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Evet, geliyorum.",
+       "en": "Yes, I am coming.",
+       "also": [
+        "Yes, I'm coming."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kim şarkı söylüyor?",
+       "en": "Who is singing?",
+       "also": [
+        "Who's singing?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Martha şarkı söylüyor.",
+       "en": "Martha is singing."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Onlar gidiyor mu?",
+       "en": "Are they going?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Evet, onlar gidiyor.",
+       "en": "Yes, they are going.",
+       "also": [
+        "Yes, they're going."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "O ayakta mı duruyor?",
+       "en": "Is he standing?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Evet, o ayakta duruyor.",
+       "en": "Yes, he is standing.",
+       "also": [
+        "Yes, he's standing."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Biz gidiyoruz.",
+       "en": "We are going.",
+       "also": [
+        "We're going."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Siz gidiyor musunuz?",
+       "en": "Are you going?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Albert ve Martha geliyor ve gidiyor.",
+       "en": "Albert and Martha are coming and going."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,950 @@
+{
+ "id": "lesson20",
+ "title": "Ders 20",
+ "subtitle": "the house, katlar, made of (neyden), into / out of",
+ "intro": "Yirminci ders: ev, katlar, sıra sayıları, made of ile malzeme ve zaman ifadeleri.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Metin / Okuma",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "This house is tall.",
+       "lv": "Bu ev yüksek."
+      },
+      {
+       "id": "d.2",
+       "en": "It has four floors.",
+       "lv": "Dört katı var."
+      },
+      {
+       "id": "d.3",
+       "en": "There are windows and doors in the outside walls.",
+       "lv": "Dış duvarlarda pencereler ve kapılar var."
+      },
+      {
+       "id": "d.4",
+       "en": "The outside walls are made of stone.",
+       "lv": "Dış duvarlar taştan."
+      },
+      {
+       "id": "d.5",
+       "en": "The inside walls and the doors are made of wood.",
+       "lv": "İç duvarlar ve kapılar ahşaptan."
+      },
+      {
+       "id": "d.6",
+       "en": "The windows are made of glass.",
+       "lv": "Pencereler camdan."
+      },
+      {
+       "id": "d.7",
+       "en": "There are ten flats in the house.",
+       "lv": "Evde on daire var."
+      },
+      {
+       "id": "d.8",
+       "en": "Each flat has three rooms, a hall and a kitchen.",
+       "lv": "Her dairede üç oda, bir antre ve bir mutfak var."
+      },
+      {
+       "id": "d.9",
+       "en": "Under the roof there is an attic.",
+       "lv": "Çatının altında tavan arası var."
+      },
+      {
+       "id": "d.10",
+       "en": "Under the house there is a cellar.",
+       "lv": "Evin altında bodrum var."
+      },
+      {
+       "id": "d.11",
+       "en": "There are three chimneys on the roof.",
+       "lv": "Çatının üstünde üç baca var."
+      },
+      {
+       "id": "d.12",
+       "en": "The chimney sweep is climbing onto the roof. He is cleaning the chimneys.",
+       "lv": "Baca temizleyicisi çatıya çıkıyor. Bacaları temizliyor."
+      },
+      {
+       "id": "d.13",
+       "en": "The city has many houses.",
+       "lv": "Şehirde çok ev var."
+      },
+      {
+       "id": "d.14",
+       "en": "There are many flats in the houses.",
+       "lv": "Evlerde çok daire var."
+      },
+      {
+       "id": "d.15",
+       "en": "Many people live in the flats.",
+       "lv": "Dairelerde çok insan yaşıyor."
+      },
+      {
+       "id": "d.16",
+       "en": "All the people work.",
+       "lv": "Bütün insanlar çalışıyor."
+      },
+      {
+       "id": "d.17",
+       "en": "All the people have to work.",
+       "lv": "Bütün insanlar çalışmak zorunda."
+      },
+      {
+       "id": "d.18",
+       "en": "We live on the third floor.",
+       "lv": "Üçüncü katta oturuyoruz."
+      },
+      {
+       "id": "d.19",
+       "en": "I have to carry the firewood up to the third floor.",
+       "lv": "Odunu üçüncü kata çıkarmam gerek."
+      },
+      {
+       "id": "d.20",
+       "en": "I am carrying the firewood to the kitchen.",
+       "lv": "Odunu mutfağa taşıyorum."
+      },
+      {
+       "id": "d.21",
+       "en": "I am putting the firewood into the stove.",
+       "lv": "Odunu sobaya koyuyorum."
+      },
+      {
+       "id": "d.22",
+       "en": "I am lighting the firewood.",
+       "lv": "Odunu yakıyorum."
+      },
+      {
+       "id": "d.23",
+       "en": "Soon the firewood is burning with a clear, bright flame.",
+       "lv": "Az sonra odun açık renkli, parlak bir alevle yanıyor."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Kelimeler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "the house",
+       "lv": "ev",
+       "ipa": "dhı haus"
+      },
+      {
+       "id": "v.2",
+       "en": "the floor",
+       "lv": "kat; yer, zemin",
+       "ipa": "dhı flo:"
+      },
+      {
+       "id": "v.3",
+       "en": "the stone wall",
+       "lv": "duvar, dış duvar",
+       "ipa": "dhı stoun wo:l"
+      },
+      {
+       "id": "v.4",
+       "en": "the stone",
+       "lv": "taş",
+       "ipa": "dhı stoun"
+      },
+      {
+       "id": "v.5",
+       "en": "the wood",
+       "lv": "tahta, ahşap (malzeme)",
+       "ipa": "dhı wud"
+      },
+      {
+       "id": "v.6",
+       "en": "the firewood",
+       "lv": "odun",
+       "ipa": "dhı FAYıwud"
+      },
+      {
+       "id": "v.7",
+       "en": "the glass",
+       "lv": "cam",
+       "ipa": "dhı gla:s"
+      },
+      {
+       "id": "v.8",
+       "en": "made of glass",
+       "lv": "camdan",
+       "ipa": "meyd ov gla:s"
+      },
+      {
+       "id": "v.9",
+       "en": "the flat",
+       "lv": "daire",
+       "ipa": "dhı flät"
+      },
+      {
+       "id": "v.10",
+       "en": "the hall",
+       "lv": "antre",
+       "ipa": "dhı ho:l"
+      },
+      {
+       "id": "v.11",
+       "en": "the kitchen",
+       "lv": "mutfak",
+       "ipa": "dhı Kİçin"
+      },
+      {
+       "id": "v.12",
+       "en": "the roof",
+       "lv": "çatı",
+       "ipa": "dhı ru:f"
+      },
+      {
+       "id": "v.13",
+       "en": "the attic",
+       "lv": "tavan arası",
+       "ipa": "dhi: ÄTik"
+      },
+      {
+       "id": "v.14",
+       "en": "the cellar",
+       "lv": "bodrum",
+       "ipa": "dhı SEla"
+      },
+      {
+       "id": "v.15",
+       "en": "the chimney",
+       "lv": "baca",
+       "ipa": "dhı ÇİMni"
+      },
+      {
+       "id": "v.16",
+       "en": "the chimney sweep",
+       "lv": "baca temizleyicisi",
+       "ipa": "dhı ÇİMni swi:p"
+      },
+      {
+       "id": "v.17",
+       "en": "the city",
+       "lv": "şehir",
+       "ipa": "dhı Sİti"
+      },
+      {
+       "id": "v.18",
+       "en": "live",
+       "lv": "yaşamak",
+       "ipa": "liv"
+      },
+      {
+       "id": "v.19",
+       "en": "carry",
+       "lv": "taşımak",
+       "ipa": "KÄri"
+      },
+      {
+       "id": "v.20",
+       "en": "climb",
+       "lv": "(yukarı) çıkmak, tırmanmak",
+       "ipa": "klaym"
+      },
+      {
+       "id": "v.21",
+       "en": "put into",
+       "lv": "içine koymak, sokmak",
+       "ipa": "put İNtu"
+      },
+      {
+       "id": "v.22",
+       "en": "the stove",
+       "lv": "soba",
+       "ipa": "dhı stouv"
+      },
+      {
+       "id": "v.23",
+       "en": "light",
+       "lv": "yakmak, tutuşturmak",
+       "ipa": "layt"
+      },
+      {
+       "id": "v.24",
+       "en": "soon",
+       "lv": "yakında",
+       "ipa": "su:n"
+      },
+      {
+       "id": "v.25",
+       "en": "burn",
+       "lv": "yanmak",
+       "ipa": "bö:n"
+      },
+      {
+       "id": "v.26",
+       "en": "the flame",
+       "lv": "alev",
+       "ipa": "dhı fleym"
+      },
+      {
+       "id": "v.27",
+       "en": "clear",
+       "lv": "açık, berrak",
+       "ipa": "klia"
+      },
+      {
+       "id": "v.28",
+       "en": "bright",
+       "lv": "parlak, aydınlık",
+       "ipa": "brayt"
+      },
+      {
+       "id": "v.29",
+       "en": "the door",
+       "lv": "kapı",
+       "ipa": "dhı do:"
+      },
+      {
+       "id": "v.30",
+       "en": "the window",
+       "lv": "pencere",
+       "ipa": "dhı WİNdou"
+      },
+      {
+       "id": "v.31",
+       "en": "the person, the people",
+       "lv": "insan, insanlar",
+       "ipa": "dhı PÖ:sın, dhı Pİ:pl"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Dilbilgisi",
+   "groups": [
+    {
+     "title": "Kat ve daire",
+     "id": "g-stavs",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Büyük Britanya'da *the ground floor* zemin kattır, *the first floor* ise onun üstündeki birinci kattır. Katlar Türkçedeki gibi sayılır, bu yüzden “üçüncü kat” *the third floor* demektir. ABD'de ise zemin kata birinci kat denir, saymaya oradan başlanır."
+      },
+      {
+       "id": "g1.2",
+       "en": "We live on the third floor.",
+       "lv": "Üçüncü katta oturuyoruz."
+      },
+      {
+       "id": "g1.3",
+       "en": "The flat has three rooms.",
+       "lv": "Dairenin üç odası var."
+      },
+      {
+       "id": "g1.4",
+       "lv": "Katta — *on*: *on the third floor*. Dairede — *in*: *in the flat*. *floor* “yer, zemin” anlamına da gelir."
+      }
+     ]
+    },
+    {
+     "title": "Sıra sayıları",
+     "id": "g-karta",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Sıra sayısı genellikle -th ile yapılır: *four* → *fourth*. İlk üçünü ayrıca öğrenmek gerekir. Önünde genellikle *the* bulunur: *the second house* — ikinci ev. Türkçede olduğu gibi cinsiyete göre değişmezler."
+      },
+      {
+       "id": "g2.2",
+       "en": "first",
+       "lv": "birinci"
+      },
+      {
+       "id": "g2.3",
+       "en": "second",
+       "lv": "ikinci"
+      },
+      {
+       "id": "g2.4",
+       "en": "third",
+       "lv": "üçüncü"
+      },
+      {
+       "id": "g2.5",
+       "en": "fourth",
+       "lv": "dördüncü"
+      },
+      {
+       "id": "g2.6",
+       "en": "fifth",
+       "lv": "beşinci"
+      }
+     ]
+    },
+    {
+     "title": "Neyden? — *made of* + malzeme",
+     "id": "g-de",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Bir şeyin yapıldığı malzeme *made of* ile, artikelsiz söylenir. Türkçede bunun için -den/-dan eki kullanılır. Soruda *of* sonda kalır: *What are the doors made of?* — Kapılar neyden yapılmış?"
+      },
+      {
+       "id": "g3.2",
+       "en": "The outside walls are made of stone.",
+       "lv": "Dış duvarlar taştan."
+      },
+      {
+       "id": "g3.3",
+       "en": "The doors are made of wood.",
+       "lv": "Kapılar ahşaptan."
+      },
+      {
+       "id": "g3.4",
+       "en": "The windows are made of glass.",
+       "lv": "Pencereler camdan."
+      },
+      {
+       "id": "g3.5",
+       "lv": "*wall* hem iç hem dış duvar için kullanılır. Evin dış duvarları *the outside walls*, tek başına duran taş duvar ise *a stone wall* diye söylenir."
+      }
+     ]
+    },
+    {
+     "title": "Ne zaman? — zaman ifadeleri",
+     "id": "g-kad",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "“Ne zaman?” İngilizcede *when?* demektir. *ago* (önce) kelimesi, Türkçedeki “üç gün önce” gibi, zamandan sonra gelir. Sık kullanılan zaman ifadeleri:"
+      },
+      {
+       "id": "g4.2",
+       "en": "during the day",
+       "lv": "gündüz"
+      },
+      {
+       "id": "g4.3",
+       "en": "at night",
+       "lv": "gece"
+      },
+      {
+       "id": "g4.4",
+       "en": "in summer",
+       "lv": "yazın"
+      },
+      {
+       "id": "g4.5",
+       "en": "in January",
+       "lv": "ocakta"
+      },
+      {
+       "id": "g4.6",
+       "en": "three days ago",
+       "lv": "üç gün önce"
+      }
+     ]
+    },
+    {
+     "title": "*into*, *onto*, *out of*",
+     "id": "g-al",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Nerede? — *in* (içinde) ve *on* (üstünde). Nereye? — *into* ve *onto*. “Bir yerden dışarı” ise *out of* demektir."
+      },
+      {
+       "id": "g5.2",
+       "en": "He is climbing onto the roof.",
+       "lv": "Çatıya çıkıyor. (nereye?)"
+      },
+      {
+       "id": "g5.3",
+       "en": "He is standing on the roof.",
+       "lv": "Çatının üstünde duruyor. (nerede?)"
+      },
+      {
+       "id": "g5.4",
+       "en": "into the kitchen, out of the house",
+       "lv": "mutfağa (nereye?), evden dışarı"
+      },
+      {
+       "id": "g5.5",
+       "en": "in the flat",
+       "lv": "dairede (nerede?)"
+      }
+     ]
+    },
+    {
+     "title": "İsim + isim",
+     "id": "g-salikt",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "İngilizcede iki isim çoğu zaman yan yana konur. Asıl kelime sonuncusudur, birincisi onun nasıl olduğunu söyler. Bir kısmı ayrı, bir kısmı bitişik yazılır."
+      },
+      {
+       "id": "g6.2",
+       "en": "the kitchen door",
+       "lv": "mutfak kapısı"
+      },
+      {
+       "id": "g6.3",
+       "en": "the stone house",
+       "lv": "taş ev"
+      },
+      {
+       "id": "g6.4",
+       "en": "the chimney sweep",
+       "lv": "baca temizleyicisi"
+      },
+      {
+       "id": "g6.5",
+       "en": "the fire + the wood = the firewood",
+       "lv": "odun"
+      }
+     ]
+    },
+    {
+     "title": "*light* — yakmak",
+     "id": "g-encender",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "*light* kelimesinin birkaç anlamı vardır: “yakmak”, “ışık” ve “hafif” veya “açık renkli”. Anlamı cümleden anlaşılır."
+      },
+      {
+       "id": "g7.1",
+       "en": "I light",
+       "lv": "ben yakarım"
+      },
+      {
+       "id": "g7.2",
+       "en": "you light",
+       "lv": "sen yakarsın"
+      },
+      {
+       "id": "g7.3",
+       "en": "he / she lights",
+       "lv": "o yakar"
+      },
+      {
+       "id": "g7.4",
+       "en": "we light",
+       "lv": "biz yakarız"
+      },
+      {
+       "id": "g7.5",
+       "en": "you light",
+       "lv": "siz yakarsınız"
+      },
+      {
+       "id": "g7.6",
+       "en": "they light",
+       "lv": "onlar yakar"
+      }
+     ]
+    },
+    {
+     "title": "*carry* ve *climb*",
+     "id": "g-subir",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "*carry* — taşımak, *climb* — çıkmak, tırmanmak. Yukarı taşınıyorsa *up* eklenir. *he* ve *she* ile: *he carries* (y → ies), *he climbs*."
+      },
+      {
+       "id": "g8.2",
+       "en": "I am carrying the firewood up to the third floor.",
+       "lv": "Odunu üçüncü kata çıkarıyorum."
+      },
+      {
+       "id": "g8.3",
+       "en": "The chimney sweep is climbing onto the roof.",
+       "lv": "Baca temizleyicisi çatıya çıkıyor."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Telaffuz",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "*climb* kelimesinin sonundaki b harfi okunmaz: (klaym)."
+      },
+      {
+       "id": "i.2",
+       "lv": "oo harfleri hem uzun hem kısa okunabilir: *roof* (ru:f), *soon* (su:n), ama *wood* (wud)."
+      },
+      {
+       "id": "i.3",
+       "lv": "tch harfleri ç gibi okunur, ch de genellikle ç gibi okunur: *chimney* (ÇİMni), *kitchen* (Kİçin)."
+      },
+      {
+       "id": "i.4",
+       "lv": "*light* (layt) ve *bright* (brayt) kelimelerindeki gh harfleri okunmaz."
+      },
+      {
+       "id": "i.5",
+       "lv": "*door* (do:) ve *floor* (flo:) kelimelerindeki oo harfleri uzun o: gibi okunur, r ise Büyük Britanya'da okunmaz."
+      },
+      {
+       "id": "i.6",
+       "lv": "*live* kelimesinde i kısadır ve sondaki e okunmaz: (liv)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Alıştırma",
+   "intro": "Nerede? — *in* veya *on*, nereye? — *into*. Unutma: *in front of*, ama *under* ve *cross* kelimelerinde *of* yoktur.",
+   "groups": [
+    {
+     "title": "*in*, *on*, *into*, *of* veya *the* yerleştir",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "en": "The wolf lives ... the forest.",
+       "answer": "The wolf lives in the forest."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "en": "This man lives ... the house.",
+       "answer": "This man lives in the house."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "en": "The chimney sweep is standing ... the roof.",
+       "answer": "The chimney sweep is standing on the roof."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "en": "The farmer works ... the field.",
+       "answer": "The farmer works in the field."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "en": "The farmer is working ... the meadow.",
+       "answer": "The farmer is working in the meadow."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "en": "The woodcutter is sawing the wood ... the barn.",
+       "answer": "The woodcutter is sawing the wood in the barn."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "en": "The pupil is putting the glass ... the table.",
+       "answer": "The pupil is putting the glass on the table."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "en": "The hunter is going ... the forest.",
+       "answer": "The hunter is going into the forest."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "en": "The cat is crawling under ... bench.",
+       "answer": "The cat is crawling under the bench."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "en": "The ball is rolling under ... wardrobe.",
+       "answer": "The ball is rolling under the wardrobe."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "en": "This man is crossing ... bridge.",
+       "answer": "This man is crossing the bridge."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "en": "That man is standing under ... bridge.",
+       "answer": "That man is standing under the bridge."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "en": "There is a mirror ... the wall.",
+       "answer": "There is a mirror on the wall."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "en": "The brother is putting the vase in front ... the mirror.",
+       "answer": "The brother is putting the vase in front of the mirror."
+      },
+      {
+       "id": "f.15",
+       "type": "fill",
+       "en": "The child likes running ... the street.",
+       "answer": "The child likes running into the street."
+      },
+      {
+       "id": "f.16",
+       "type": "fill",
+       "en": "The child likes playing ... the street.",
+       "answer": "The child likes playing in the street."
+      },
+      {
+       "id": "f.17",
+       "type": "fill",
+       "en": "The child likes playing ... the garden.",
+       "answer": "The child likes playing in the garden."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Çevir",
+   "intro": "İngilizce söyle. Cevap daha sonra kartta görünür.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Yüksek olan ne?",
+       "en": "What is tall?",
+       "also": [
+        "What's tall?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Evin kaç katı var?",
+       "en": "How many floors does the house have?",
+       "also": [
+        "How many floors has the house got?",
+        "How many floors are there in the house?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Pencereler ve kapılar nerede?",
+       "en": "Where are the windows and doors?",
+       "also": [
+        "Where are the windows and the doors?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Dış duvarlar neyden yapılmış?",
+       "en": "What are the outside walls made of?",
+       "also": [
+        "What are the walls made of?",
+        "What are the stone walls made of?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Kapılar neyden yapılmış?",
+       "en": "What are the doors made of?",
+       "also": [
+        "What is the door made of?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Pencereler neyden yapılmış?",
+       "en": "What are the windows made of?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Nerede on daire var?",
+       "en": "Where are there ten flats?",
+       "also": [
+        "Where are the ten flats?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Her dairede ne var?",
+       "en": "What is there in each flat?",
+       "also": [
+        "What is in each flat?",
+        "What does each flat have?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Bodrum nerede?",
+       "en": "Where is the cellar?",
+       "also": [
+        "Where's the cellar?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Tavan arası nerede?",
+       "en": "Where is the attic?",
+       "also": [
+        "Where's the attic?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Nerede üç baca var?",
+       "en": "Where are there three chimneys?",
+       "also": [
+        "Where are the three chimneys?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Baca temizleyicisi nereye çıkıyor?",
+       "en": "Where is the chimney sweep climbing?",
+       "also": [
+        "Where is the chimney sweep climbing to?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Nerede duruyor?",
+       "en": "Where is he standing?",
+       "also": [
+        "Where's he standing?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "O (erkek) ne yapıyor?",
+       "en": "What is he doing?",
+       "also": [
+        "What's he doing?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Şehirde ne var?",
+       "en": "What does the city have?",
+       "also": [
+        "What is there in the city?",
+        "What has the city got?",
+        "What is in the city?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Nerede çok daire var?",
+       "en": "Where are there many flats?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Birçok insan nerede yaşıyor?",
+       "en": "Where do many people live?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Kim çalışıyor?",
+       "en": "Who works?",
+       "also": [
+        "Who is working?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Kim çalışmak zorunda?",
+       "en": "Who has to work?",
+       "also": [
+        "Who must work?"
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Kaçıncı katta oturuyorsun?",
+       "en": "Which floor do you live on?",
+       "also": [
+        "What floor do you live on?"
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Odunu nereye taşıman gerek?",
+       "en": "Where do you have to carry the firewood?",
+       "also": [
+        "Where do you have to carry the firewood to?",
+        "Where must you carry the firewood?"
+       ]
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Odunu nereye koyuyorsun?",
+       "en": "Where are you putting the firewood?",
+       "also": [
+        "Where do you put the firewood?"
+       ]
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Neyi yakıyorsun?",
+       "en": "What are you lighting?",
+       "also": [
+        "What do you light?"
+       ]
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Parlak bir alevle yanan ne?",
+       "en": "What is burning brightly?",
+       "also": [
+        "What burns brightly?"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

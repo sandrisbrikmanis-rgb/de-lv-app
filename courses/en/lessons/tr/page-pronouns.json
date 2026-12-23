@@ -1,0 +1,393 @@
+{
+ "id": "pagePronouns",
+ "title": "Zamirler",
+ "subtitle": "I, you, he …; me, you, him …; my, your, his …",
+ "intro": "Zamir biçimleri: kim? (özne), kimi? ve kime? (nesne), edattan sonraki biçim ve sahiplik.",
+ "sections": [
+  {
+   "key": "kas",
+   "title": "Kim? — özne",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.1",
+       "en": "I",
+       "lv": "ben",
+       "ipa": "ay"
+      },
+      {
+       "id": "n.2",
+       "en": "you",
+       "lv": "sen",
+       "ipa": "yu:"
+      },
+      {
+       "id": "n.3",
+       "en": "he",
+       "lv": "o (erkek)",
+       "ipa": "hi:"
+      },
+      {
+       "id": "n.4",
+       "en": "she",
+       "lv": "o (kadın)",
+       "ipa": "şi:"
+      },
+      {
+       "id": "n.5",
+       "en": "it",
+       "lv": "o (eşya, hayvan)",
+       "ipa": "it"
+      },
+      {
+       "id": "n.6",
+       "en": "we",
+       "lv": "biz",
+       "ipa": "wi:"
+      },
+      {
+       "id": "n.7",
+       "en": "you",
+       "lv": "siz (çoğul veya kibar)",
+       "ipa": "yu:"
+      },
+      {
+       "id": "n.8",
+       "en": "they",
+       "lv": "onlar (insanlar ve eşyalar)",
+       "ipa": "dhey"
+      },
+      {
+       "id": "n.9",
+       "lv": "*you* hem “sen”, hem “siz”, hem de kibar “siz” anlamına gelir. Anlamı durumdan anlaşılır."
+      },
+      {
+       "id": "n.10",
+       "lv": "*they* erkekler, kadınlar ve eşyalar için kullanılır. Türkçe “onlar” gibi, erkek ve kadın ayrımı yoktur."
+      },
+      {
+       "id": "n.11",
+       "lv": "Eşyalar için *he* veya *she* değil, *it* denir: *The table is low. It is brown.* — Masa alçak. O kahverengi."
+      },
+      {
+       "id": "n.12",
+       "lv": "*I* her zaman büyük harfle, *you* ise cümle ortasında, kibar hitapta bile, küçük harfle yazılır."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ko",
+   "title": "Kimi? Neyi? — dolaysız nesne",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.1",
+       "en": "me",
+       "lv": "beni",
+       "ipa": "mi:"
+      },
+      {
+       "id": "a.2",
+       "en": "you",
+       "lv": "seni",
+       "ipa": "yu:"
+      },
+      {
+       "id": "a.3",
+       "en": "him",
+       "lv": "onu (erkeği)",
+       "ipa": "him"
+      },
+      {
+       "id": "a.4",
+       "en": "her",
+       "lv": "onu (kadını)",
+       "ipa": "hö:"
+      },
+      {
+       "id": "a.5",
+       "en": "it",
+       "lv": "onu (eşyayı, hayvanı)",
+       "ipa": "it"
+      },
+      {
+       "id": "a.6",
+       "en": "us",
+       "lv": "bizi",
+       "ipa": "as"
+      },
+      {
+       "id": "a.7",
+       "en": "you",
+       "lv": "siz (çoğul veya kibar)",
+       "ipa": "yu:"
+      },
+      {
+       "id": "a.8",
+       "en": "them",
+       "lv": "onları",
+       "ipa": "dhem"
+      },
+      {
+       "id": "a.9",
+       "lv": "*you* ve *it* değişmez: hem “kim?” hem “kimi?” sorusunda aynıdır."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kam",
+   "title": "Kime? — dolaylı nesne",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.0",
+       "lv": "İngilizcede “kimi?” ve “kime?” biçimleri aynıdır. *me* hem “beni” hem “bana” demektir."
+      },
+      {
+       "id": "d.1",
+       "en": "me",
+       "lv": "bana"
+      },
+      {
+       "id": "d.2",
+       "en": "you",
+       "lv": "sana"
+      },
+      {
+       "id": "d.3",
+       "en": "him",
+       "lv": "ona (erkeğe)"
+      },
+      {
+       "id": "d.4",
+       "en": "her",
+       "lv": "ona (kadına)"
+      },
+      {
+       "id": "d.5",
+       "en": "it",
+       "lv": "ona (eşyaya, hayvana)"
+      },
+      {
+       "id": "d.6",
+       "en": "us",
+       "lv": "bize"
+      },
+      {
+       "id": "d.7",
+       "en": "you",
+       "lv": "size (çoğul veya kibar)"
+      },
+      {
+       "id": "d.8",
+       "en": "them",
+       "lv": "onlara"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "priev",
+   "title": "Edattan sonra",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Edattan sonra (*for*, *with*, *to*, *from* …) aynı biçimler kullanılır: *me*, *him*, *her*, *us*, *them*."
+      },
+      {
+       "id": "p.1",
+       "en": "for me",
+       "lv": "bana"
+      },
+      {
+       "id": "p.2",
+       "en": "for you",
+       "lv": "senin için, sizin için (çoğul veya kibar)"
+      },
+      {
+       "id": "p.3",
+       "en": "for him, for her",
+       "lv": "ona"
+      },
+      {
+       "id": "p.4",
+       "en": "for us",
+       "lv": "bize"
+      },
+      {
+       "id": "p.5",
+       "en": "for them",
+       "lv": "onlara"
+      },
+      {
+       "id": "p.6",
+       "en": "with me, with you",
+       "lv": "benimle, seninle (17. ders)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "mans",
+   "title": "Kimin? — sahiplik",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "m.0",
+       "lv": "Bu kelimeler isimden önce durur ve değişmez: *my book* — benim kitabım, *my books* — benim kitaplarım. Bu durumda artikel kullanılmaz."
+      },
+      {
+       "id": "m.1",
+       "en": "my",
+       "lv": "benim",
+       "ipa": "may"
+      },
+      {
+       "id": "m.2",
+       "en": "your",
+       "lv": "senin; sizin (çoğul veya kibar)",
+       "ipa": "yo:"
+      },
+      {
+       "id": "m.3",
+       "en": "his",
+       "lv": "onun (erkeğin)",
+       "ipa": "hiz"
+      },
+      {
+       "id": "m.4",
+       "en": "her",
+       "lv": "onun (kadının)",
+       "ipa": "hö:"
+      },
+      {
+       "id": "m.5",
+       "en": "its",
+       "lv": "onun (eşyanın, hayvanın)",
+       "ipa": "its"
+      },
+      {
+       "id": "m.6",
+       "en": "our",
+       "lv": "bizim",
+       "ipa": "aua"
+      },
+      {
+       "id": "m.7",
+       "en": "their",
+       "lv": "onların",
+       "ipa": "dhea"
+      },
+      {
+       "id": "m.8",
+       "lv": "*her* kelimesinin üç anlamı vardır: onu, ona ve onun (kadın için). *I see her.* — Onu görüyorum. *I am helping her.* — Ona yardım ediyorum. *her book* — onun kitabı"
+      },
+      {
+       "id": "m.9",
+       "lv": "Karıştırma: *its* — onun (eşyanın, hayvanın); *it's* = *it is* — o …-dir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izvele",
+   "title": "Biçim nasıl seçilir?",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.1",
+       "en": "I, he, she, we, they",
+       "lv": "kim yapıyor? — özne, fiilden önce"
+      },
+      {
+       "id": "k.2",
+       "en": "me, him, her, us, them",
+       "lv": "kimi? kime? — nesne, fiilden veya edattan sonra"
+      },
+      {
+       "id": "k.3",
+       "en": "my, his, her, our, their",
+       "lv": "kimin? — sahiplik, isimden önce"
+      },
+      {
+       "id": "k.4",
+       "lv": "İngilizcede özne atlanamaz (emir dışında: *Come!*): *I am singing.* — Şarkı söylüyorum."
+      },
+      {
+       "id": "k.5",
+       "lv": "Nesne, Türkçeden farklı olarak, fiilden önce değil, fiilden sonra gelir: *I see you.* — Seni görüyorum."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "piemeri",
+   "title": "Örnekler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e.1",
+       "en": "I see you.",
+       "lv": "Seni görüyorum."
+      },
+      {
+       "id": "e.2",
+       "en": "I see him.",
+       "lv": "Onu (erkeği) görüyorum."
+      },
+      {
+       "id": "e.3",
+       "en": "I see her.",
+       "lv": "Onu (kadını) görüyorum."
+      },
+      {
+       "id": "e.4",
+       "en": "I am helping you.",
+       "lv": "Sana yardım ediyorum."
+      },
+      {
+       "id": "e.5",
+       "en": "I am giving him a book.",
+       "lv": "Ona bir kitap veriyorum."
+      },
+      {
+       "id": "e.6",
+       "en": "We thank you.",
+       "lv": "Size teşekkür ediyoruz."
+      },
+      {
+       "id": "e.7",
+       "en": "I like soup.",
+       "lv": "Çorba hoşuma gidiyor."
+      },
+      {
+       "id": "e.9",
+       "en": "We like you.",
+       "lv": "Sizden hoşlanıyoruz."
+      },
+      {
+       "id": "e.8",
+       "lv": "*like* fiiline dikkat et: Türkçede “hoşuma gidiyor” denir, ama İngilizcede özne *me* değil, *I* olur."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

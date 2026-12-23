@@ -1,0 +1,824 @@
+{
+ "id": "pageConsonants",
+ "title": "Ünsüzler ve harf birleşimleri",
+ "subtitle": "th, w, r, h, c, g, j, ch, sh, ph, gh, ng, s, t, x, qu",
+ "intro": "Bazı İngilizce ünsüzler ve harf birleşimleri Türkçe konuşan birinin beklediğinden farklı okunur, bazı harfler ise hiç okunmaz. Burada yeni başlayanlar için en önemli örnekler var.",
+ "sections": [
+  {
+   "key": "th",
+   "title": "th",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "th.0",
+       "lv": "Dil ucunu üst dişlere değdir ve hava üfle. Titreşimsiz sesi th, titreşimli sesi dh ile yazıyoruz. Bu iki ses Türkçede yoktur. s, z, t veya d deme!"
+      },
+      {
+       "id": "th.1",
+       "en": "thin",
+       "lv": "ince",
+       "ipa": "thin"
+      },
+      {
+       "id": "th.2",
+       "en": "three",
+       "lv": "üç",
+       "ipa": "thri:"
+      },
+      {
+       "id": "th.3",
+       "en": "mouth",
+       "lv": "ağız",
+       "ipa": "mauth"
+      },
+      {
+       "id": "th.4",
+       "en": "this",
+       "lv": "bu",
+       "ipa": "dhis"
+      },
+      {
+       "id": "th.5",
+       "en": "they",
+       "lv": "onlar",
+       "ipa": "dhey"
+      },
+      {
+       "id": "th.6",
+       "en": "mother",
+       "lv": "anne",
+       "ipa": "MAdha"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "w",
+   "title": "w ve v",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "w.0",
+       "lv": "w, dudaklar yuvarlanarak söylenen çok kısa bir u'dur. v, “ev” kelimesindeki Türkçe v gibi okunur. Bu fark anlamı değiştirir."
+      },
+      {
+       "id": "w.1",
+       "en": "we",
+       "lv": "biz",
+       "ipa": "wi:"
+      },
+      {
+       "id": "w.2",
+       "en": "window",
+       "lv": "pencere",
+       "ipa": "WİNdou"
+      },
+      {
+       "id": "w.3",
+       "en": "what?",
+       "lv": "ne? neyi?",
+       "ipa": "wot"
+      },
+      {
+       "id": "w.4",
+       "en": "very",
+       "lv": "çok",
+       "ipa": "VEri"
+      },
+      {
+       "id": "w.5",
+       "en": "wine — vine",
+       "lv": "şarap — asma",
+       "ipa": "wayn — vayn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "r",
+   "title": "r",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "r.0",
+       "lv": "Dil ucu diş etlerine yaklaşır, ama değmez ve titremez. Büyük Britanya'da r yalnızca ünlüden önce okunur."
+      },
+      {
+       "id": "r.1",
+       "en": "red",
+       "lv": "kırmızı",
+       "ipa": "red"
+      },
+      {
+       "id": "r.2",
+       "en": "room",
+       "lv": "oda",
+       "ipa": "ru:m"
+      },
+      {
+       "id": "r.3",
+       "en": "car",
+       "lv": "araba",
+       "ipa": "ka:"
+      },
+      {
+       "id": "r.4",
+       "en": "door",
+       "lv": "kapı",
+       "ipa": "do:"
+      },
+      {
+       "id": "r.5",
+       "en": "work",
+       "lv": "çalışmak",
+       "ipa": "wö:k"
+      },
+      {
+       "id": "r.6",
+       "en": "sister",
+       "lv": "kız kardeş",
+       "ipa": "SİSta"
+      },
+      {
+       "id": "r.7",
+       "en": "far — far away",
+       "lv": "uzak — çok uzakta",
+       "ipa": "fa: — fa:r ıWEY"
+      },
+      {
+       "id": "r.8",
+       "lv": "Sonraki kelime ünlüyle başlıyorsa r yeniden duyulur: *far away*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "h",
+   "title": "h",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "h.0",
+       "lv": "h, Türkçe h gibi hafif bir nefestir. Bazı kelimelerde okunmaz."
+      },
+      {
+       "id": "h.1",
+       "en": "house",
+       "lv": "ev",
+       "ipa": "haus"
+      },
+      {
+       "id": "h.2",
+       "en": "help",
+       "lv": "yardım etmek",
+       "ipa": "help"
+      },
+      {
+       "id": "h.3",
+       "en": "herb",
+       "lv": "şifalı ot, yemeklik ot",
+       "ipa": "hö:b"
+      },
+      {
+       "id": "h.4",
+       "en": "hour",
+       "lv": "saat (süre)",
+       "ipa": "aua"
+      },
+      {
+       "id": "h.5",
+       "en": "honest",
+       "lv": "dürüst",
+       "ipa": "Onist"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "c",
+   "title": "c",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "c.0",
+       "lv": "e, i ve y harflerinden önce c genellikle s gibi, başka yerlerde genellikle k gibi okunur (ch için ayrıca bak). Hiçbir zaman Türkçe c gibi okunmaz."
+      },
+      {
+       "id": "c.1",
+       "en": "city",
+       "lv": "şehir",
+       "ipa": "Sİti"
+      },
+      {
+       "id": "c.2",
+       "en": "pencil",
+       "lv": "kurşun kalem",
+       "ipa": "PENsl"
+      },
+      {
+       "id": "c.3",
+       "en": "cat",
+       "lv": "kedi",
+       "ipa": "kät"
+      },
+      {
+       "id": "c.4",
+       "en": "cup",
+       "lv": "fincan",
+       "ipa": "kap"
+      },
+      {
+       "id": "c.5",
+       "en": "clean",
+       "lv": "temiz",
+       "ipa": "kli:n"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "g",
+   "title": "g, j, dge ve y",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "g.0",
+       "lv": "g genellikle Türkçe g gibi okunur. e, i ve y harflerinden önce çoğu zaman Türkçe c gibi okunur. j ve dge her zaman Türkçe c gibi, kelime başındaki y ise Türkçe y gibi okunur."
+      },
+      {
+       "id": "g.1",
+       "en": "garden",
+       "lv": "bahçe",
+       "ipa": "GA:dın"
+      },
+      {
+       "id": "g.2",
+       "en": "page",
+       "lv": "sayfa",
+       "ipa": "peyc"
+      },
+      {
+       "id": "g.3",
+       "en": "orange",
+       "lv": "portakal",
+       "ipa": "Orinc"
+      },
+      {
+       "id": "g.4",
+       "en": "job",
+       "lv": "iş",
+       "ipa": "cob"
+      },
+      {
+       "id": "g.5",
+       "en": "bridge",
+       "lv": "köprü",
+       "ipa": "bric"
+      },
+      {
+       "id": "g.6",
+       "en": "yes",
+       "lv": "evet",
+       "ipa": "yes"
+      },
+      {
+       "id": "g.7",
+       "en": "young",
+       "lv": "genç",
+       "ipa": "yang"
+      },
+      {
+       "id": "g.8",
+       "lv": "e ve i harflerinden önce g'nin g gibi okunduğu istisnalar: *get* (get), *give* (giv), *girl* (gö:l)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ch",
+   "title": "ch, tch ve sh",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "ch.0",
+       "lv": "ch ve tch genellikle ç, sh ise ş gibi okunur. Bazı kelimelerde ch, k veya ş gibi okunur."
+      },
+      {
+       "id": "ch.1",
+       "en": "child",
+       "lv": "çocuk",
+       "ipa": "çayld"
+      },
+      {
+       "id": "ch.2",
+       "en": "lunch",
+       "lv": "öğle yemeği",
+       "ipa": "lanç"
+      },
+      {
+       "id": "ch.3",
+       "en": "watch",
+       "lv": "izlemek; kol saati",
+       "ipa": "woç"
+      },
+      {
+       "id": "ch.4",
+       "en": "shoe",
+       "lv": "ayakkabı",
+       "ipa": "şu:"
+      },
+      {
+       "id": "ch.5",
+       "en": "fish",
+       "lv": "balık",
+       "ipa": "fiş"
+      },
+      {
+       "id": "ch.6",
+       "en": "school",
+       "lv": "okul",
+       "ipa": "sku:l"
+      },
+      {
+       "id": "ch.7",
+       "en": "machine",
+       "lv": "makine",
+       "ipa": "mıŞİ:N"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ph",
+   "title": "ph ve gh",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "ph.0",
+       "lv": "ph, f gibi okunur. gh genellikle okunmaz, ama bazı kelimelerin sonunda f gibi okunur."
+      },
+      {
+       "id": "ph.1",
+       "en": "phone",
+       "lv": "telefon",
+       "ipa": "foun"
+      },
+      {
+       "id": "ph.2",
+       "en": "photo",
+       "lv": "fotoğraf",
+       "ipa": "FOUtou"
+      },
+      {
+       "id": "ph.3",
+       "en": "night",
+       "lv": "gece",
+       "ipa": "nayt"
+      },
+      {
+       "id": "ph.4",
+       "en": "daughter",
+       "lv": "kız evlat",
+       "ipa": "DO:ta"
+      },
+      {
+       "id": "ph.5",
+       "en": "enough",
+       "lv": "yeterli, yeterince",
+       "ipa": "iNAF"
+      },
+      {
+       "id": "ph.6",
+       "en": "laugh",
+       "lv": "gülmek",
+       "ipa": "la:f"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "klusie",
+   "title": "Okunmayan harfler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.1",
+       "en": "knife",
+       "lv": "bıçak — n'den önceki k",
+       "ipa": "nayf"
+      },
+      {
+       "id": "k.2",
+       "en": "know",
+       "lv": "bilmek — n'den önceki k",
+       "ipa": "nou"
+      },
+      {
+       "id": "k.3",
+       "en": "write",
+       "lv": "yazmak — r'den önceki w",
+       "ipa": "rayt"
+      },
+      {
+       "id": "k.4",
+       "en": "who?",
+       "lv": "kim? — w",
+       "ipa": "hu:"
+      },
+      {
+       "id": "k.5",
+       "en": "climb",
+       "lv": "tırmanmak — m'den sonraki b",
+       "ipa": "klaym"
+      },
+      {
+       "id": "k.6",
+       "en": "listen",
+       "lv": "dinlemek — t",
+       "ipa": "Lİsın"
+      },
+      {
+       "id": "k.7",
+       "en": "talk",
+       "lv": "konuşmak — l",
+       "ipa": "to:k"
+      },
+      {
+       "id": "k.8",
+       "en": "answer",
+       "lv": "cevap vermek; cevap — w",
+       "ipa": "A:Nsa"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ng",
+   "title": "ng",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "ng.0",
+       "lv": "Kelime sonundaki ng genizden gelen tek bir sestir, g ayrıca duyulmaz. Ama bazı kelimelerin ortasında g okunur."
+      },
+      {
+       "id": "ng.1",
+       "en": "sing",
+       "lv": "şarkı söylemek",
+       "ipa": "sing"
+      },
+      {
+       "id": "ng.2",
+       "en": "long",
+       "lv": "uzun",
+       "ipa": "long"
+      },
+      {
+       "id": "ng.3",
+       "en": "singing",
+       "lv": "şarkı söyleyerek; şarkı söyleme",
+       "ipa": "SİNGing"
+      },
+      {
+       "id": "ng.4",
+       "en": "finger",
+       "lv": "parmak",
+       "ipa": "FİNGga"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "s",
+   "title": "s ve -s eki",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s1.0",
+       "lv": "Kelime başında s genellikle Türkçe s gibi okunur. İki ünlü arasında ve kelime sonunda çoğu zaman z, bazı kelimelerde ş veya j gibi okunur."
+      },
+      {
+       "id": "s1.1",
+       "en": "sister",
+       "lv": "kız kardeş",
+       "ipa": "SİSta"
+      },
+      {
+       "id": "s1.2",
+       "en": "rose",
+       "lv": "gül",
+       "ipa": "rouz"
+      },
+      {
+       "id": "s1.3",
+       "en": "sugar",
+       "lv": "şeker",
+       "ipa": "ŞUga"
+      },
+      {
+       "id": "s1.4",
+       "en": "television",
+       "lv": "televizyon",
+       "ipa": "TElivijn"
+      }
+     ]
+    },
+    {
+     "title": "-s eki",
+     "items": [
+      {
+       "id": "s2.0",
+       "lv": "-s eki p, t, k, f ve th seslerinden sonra s, başka yerlerde z gibi okunur. s, z, ş, ç, j, c seslerinden sonra ayrı bir hece olarak (iz) okunur."
+      },
+      {
+       "id": "s2.1",
+       "en": "books",
+       "lv": "kitaplar",
+       "ipa": "buks"
+      },
+      {
+       "id": "s2.2",
+       "en": "she works",
+       "lv": "o (kadın) çalışır",
+       "ipa": "şi: wö:ks"
+      },
+      {
+       "id": "s2.3",
+       "en": "beds",
+       "lv": "yataklar",
+       "ipa": "bedz"
+      },
+      {
+       "id": "s2.4",
+       "en": "he plays",
+       "lv": "o (erkek) oynar",
+       "ipa": "hi: pleyz"
+      },
+      {
+       "id": "s2.5",
+       "en": "houses",
+       "lv": "evler",
+       "ipa": "HAUziz"
+      },
+      {
+       "id": "s2.6",
+       "en": "she watches",
+       "lv": "o (kadın) izler",
+       "ipa": "şi: WOçiz"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "t",
+   "title": "p, t, k",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.0",
+       "lv": "Vurgulu hecenin başında p, t ve k hafif bir nefesle okunur. s'den sonra bu nefes yoktur: *speak*."
+      },
+      {
+       "id": "t.1",
+       "en": "pen",
+       "lv": "tükenmez kalem",
+       "ipa": "pen"
+      },
+      {
+       "id": "t.2",
+       "en": "tea",
+       "lv": "çay",
+       "ipa": "ti:"
+      },
+      {
+       "id": "t.3",
+       "en": "key",
+       "lv": "anahtar",
+       "ipa": "ki:"
+      },
+      {
+       "id": "t.4",
+       "en": "speak",
+       "lv": "konuşmak",
+       "ipa": "spi:k"
+      }
+     ]
+    },
+    {
+     "title": "Kelime ortasındaki t",
+     "items": [
+      {
+       "id": "t2.0",
+       "lv": "Büyük Britanya'da iki ünlü arasındaki t genellikle açıkça okunur. ABD'de vurgusuz heceden önce hızlı ve yumuşak, neredeyse d gibi okunur."
+      },
+      {
+       "id": "t2.1",
+       "en": "water",
+       "lv": "su",
+       "ipa": "WO:ta"
+      },
+      {
+       "id": "t2.2",
+       "en": "letter",
+       "lv": "mektup",
+       "ipa": "LEta"
+      },
+      {
+       "id": "t2.3",
+       "en": "better",
+       "lv": "daha iyi",
+       "ipa": "BEta"
+      },
+      {
+       "id": "t2.4",
+       "en": "little",
+       "lv": "küçük",
+       "ipa": "Lİtl"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ju",
+   "title": "new, student, Tuesday",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "j.0",
+       "lv": "Uzun u: sesi u, ue veya ew ile yazılıyorsa, Büyük Britanya'da n, t ve d'den sonra genellikle bir y sesi duyulur. ABD'de bu y söylenmez. *do*, *two* ve *too* kelimelerinde hiçbir yerde y yoktur."
+      },
+      {
+       "id": "j.1",
+       "en": "new",
+       "lv": "genç",
+       "ipa": "nyu:"
+      },
+      {
+       "id": "j.2",
+       "en": "student",
+       "lv": "öğrenci (erkek veya kadın)",
+       "ipa": "STYU:dnt"
+      },
+      {
+       "id": "j.3",
+       "en": "Tuesday",
+       "lv": "salı",
+       "ipa": "TYU:Zdey"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "beigas",
+   "title": "Kelime sonundaki ünsüzler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "b.0",
+       "lv": "Kelime sonundaki b, d, g ve v seslerini p, t, k ve f yapma, çünkü bu anlamı değiştirir. b, d, g ve v'den önceki ünlü daha uzun okunur."
+      },
+      {
+       "id": "b.1",
+       "en": "bed — bet",
+       "lv": "yatak — bahse girmek",
+       "ipa": "bed — bet"
+      },
+      {
+       "id": "b.2",
+       "en": "bag — back",
+       "lv": "çanta — sırt",
+       "ipa": "bäg — bäk"
+      },
+      {
+       "id": "b.3",
+       "en": "leave — leaf",
+       "lv": "ayrılmak — yaprak",
+       "ipa": "li:v — li:f"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "x",
+   "title": "x ve qu",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "x.0",
+       "lv": "x genellikle ks gibi, ama vurgulu ünlüden önce çoğu zaman gz gibi okunur. qu, kw gibi okunur."
+      },
+      {
+       "id": "x.1",
+       "en": "taxi",
+       "lv": "taksi",
+       "ipa": "TÄKsi"
+      },
+      {
+       "id": "x.2",
+       "en": "box",
+       "lv": "kutu",
+       "ipa": "boks"
+      },
+      {
+       "id": "x.3",
+       "en": "exam",
+       "lv": "sınav",
+       "ipa": "igZÄM"
+      },
+      {
+       "id": "x.4",
+       "en": "quick",
+       "lv": "hızlı",
+       "ipa": "kwik"
+      },
+      {
+       "id": "x.5",
+       "en": "question",
+       "lv": "soru",
+       "ipa": "KWESçn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kopsavilkums",
+   "title": "Özet",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s.1",
+       "lv": "*th* → th veya dh, dil ucu üst dişlerde"
+      },
+      {
+       "id": "s.2",
+       "lv": "*w* → dudaklar yuvarlanarak söylenen kısa u"
+      },
+      {
+       "id": "s.3",
+       "lv": "*r* → Büyük Britanya'da yalnızca ünlüden önce, ABD'de her zaman"
+      },
+      {
+       "id": "s.4",
+       "lv": "*ce*, *ci*, *cy* → s"
+      },
+      {
+       "id": "s.5",
+       "lv": "*j*, *dge* → c"
+      },
+      {
+       "id": "s.6",
+       "lv": "*ch*, *tch* → ç; *sh* → ş"
+      },
+      {
+       "id": "s.7",
+       "lv": "*ph* → f; *gh* genellikle okunmaz"
+      },
+      {
+       "id": "s.8",
+       "lv": "*kn* → n; *wr* → r"
+      },
+      {
+       "id": "s.9",
+       "lv": "*qu* → kw; *x* → ks veya gz"
+      },
+      {
+       "id": "s.10",
+       "lv": "*-s* eki → s, z veya iz"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1029 @@
+{
+ "id": "lesson13",
+ "title": "Ders 13",
+ "subtitle": "The body — vücudun bölümleri, jimnastik, every / each / both ve çoğul",
+ "intro": "On üçüncü ders: vücut, vücudun bölümleri, jimnastik, every, each ve both, çoğul.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Metin / Okuma",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "A person has a head, a neck, a torso, two arms, two hands, two legs and two feet.",
+       "lv": "İnsanın bir başı, bir boynu, bir gövdesi, iki kolu, iki eli, iki bacağı ve iki ayağı var."
+      },
+      {
+       "id": "d.2",
+       "en": "What is the head like? The head is round.",
+       "lv": "Baş nasıl? Baş yuvarlak."
+      },
+      {
+       "id": "d.3",
+       "en": "The neck is short.",
+       "lv": "Boyun kısa."
+      },
+      {
+       "id": "d.4",
+       "en": "The torso is long.",
+       "lv": "Gövde uzun."
+      },
+      {
+       "id": "d.5",
+       "en": "The arm is long too.",
+       "lv": "Kol da uzun."
+      },
+      {
+       "id": "d.6",
+       "en": "The hand is small.",
+       "lv": "El küçük."
+      },
+      {
+       "id": "d.7",
+       "en": "The leg is thick.",
+       "lv": "Bacak kalın."
+      },
+      {
+       "id": "d.8",
+       "en": "The foot is thin.",
+       "lv": "Ayak ince."
+      },
+      {
+       "id": "d.9",
+       "en": "The chest is in front, but the back is behind.",
+       "lv": "Göğüs önde ama sırt arkada."
+      },
+      {
+       "id": "d.10",
+       "en": "Each hand has five fingers.",
+       "lv": "Her elin beş parmağı var."
+      },
+      {
+       "id": "d.11",
+       "en": "Both hands together have ten fingers.",
+       "lv": "İki elin toplam on parmağı var."
+      },
+      {
+       "id": "d.12",
+       "en": "Each foot has five toes.",
+       "lv": "Her ayağın beş parmağı var."
+      },
+      {
+       "id": "d.13",
+       "en": "Both feet together have ten toes.",
+       "lv": "İki ayağın toplam on parmağı var."
+      },
+      {
+       "id": "d.14",
+       "en": "Every finger and every toe has a nail.",
+       "lv": "Her el ve ayak parmağının bir tırnağı var."
+      },
+      {
+       "id": "d.15",
+       "en": "I often cut and clean my nails.",
+       "lv": "Tırnaklarımı sık sık keser ve temizlerim."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Kelimeler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "the body",
+       "lv": "vücut",
+       "ipa": "dhı BODi"
+      },
+      {
+       "id": "v.2",
+       "en": "the person",
+       "lv": "insan",
+       "ipa": "dhı PÖ:sın"
+      },
+      {
+       "id": "v.3",
+       "en": "the head",
+       "lv": "baş, kafa",
+       "ipa": "dhı hed"
+      },
+      {
+       "id": "v.4",
+       "en": "the neck",
+       "lv": "boyun",
+       "ipa": "dhı nek"
+      },
+      {
+       "id": "v.5",
+       "en": "the torso",
+       "lv": "gövde",
+       "ipa": "dhı TO:sou"
+      },
+      {
+       "id": "v.6",
+       "en": "the arm",
+       "lv": "kol",
+       "ipa": "dhi: a:m"
+      },
+      {
+       "id": "v.7",
+       "en": "the hand, the hands",
+       "lv": "el, eller",
+       "ipa": "dhı händ, dhı händz"
+      },
+      {
+       "id": "v.8",
+       "en": "the leg, the legs",
+       "lv": "bacak, bacaklar",
+       "ipa": "dhı leg, dhı legz"
+      },
+      {
+       "id": "v.9",
+       "en": "the foot, the feet",
+       "lv": "ayak, ayaklar",
+       "ipa": "dhı fut, dhı fi:t"
+      },
+      {
+       "id": "v.10",
+       "en": "round",
+       "lv": "yuvarlak",
+       "ipa": "raund"
+      },
+      {
+       "id": "v.11",
+       "en": "long",
+       "lv": "uzun",
+       "ipa": "long"
+      },
+      {
+       "id": "v.12",
+       "en": "short",
+       "lv": "kısa",
+       "ipa": "şo:t"
+      },
+      {
+       "id": "v.13",
+       "en": "thick",
+       "lv": "kalın",
+       "ipa": "thik"
+      },
+      {
+       "id": "v.14",
+       "en": "thin",
+       "lv": "ince",
+       "ipa": "thin"
+      },
+      {
+       "id": "v.15",
+       "en": "the chest",
+       "lv": "göğüs",
+       "ipa": "dhı çest"
+      },
+      {
+       "id": "v.16",
+       "en": "in front",
+       "lv": "önde",
+       "ipa": "in frant"
+      },
+      {
+       "id": "v.17",
+       "en": "the back",
+       "lv": "sırt",
+       "ipa": "dhı bäk"
+      },
+      {
+       "id": "v.18",
+       "en": "behind",
+       "lv": "arkada",
+       "ipa": "biHAYND"
+      },
+      {
+       "id": "v.19",
+       "en": "where?",
+       "lv": "nerede?",
+       "ipa": "wea"
+      },
+      {
+       "id": "v.20",
+       "en": "every, each",
+       "lv": "her",
+       "ipa": "EVri, i:ç"
+      },
+      {
+       "id": "v.21",
+       "en": "the finger",
+       "lv": "parmak",
+       "ipa": "dhı FİNGga"
+      },
+      {
+       "id": "v.22",
+       "en": "the toe",
+       "lv": "ayak parmağı",
+       "ipa": "dhı tou"
+      },
+      {
+       "id": "v.23",
+       "en": "both",
+       "lv": "her ikisi",
+       "ipa": "bouth"
+      },
+      {
+       "id": "v.24",
+       "en": "the nail, the nails",
+       "lv": "tırnak, tırnaklar",
+       "ipa": "dhı neyl, dhı neylz"
+      },
+      {
+       "id": "v.25",
+       "en": "cut",
+       "lv": "kesmek",
+       "ipa": "kat"
+      },
+      {
+       "id": "v.26",
+       "en": "clean",
+       "lv": "temizlemek",
+       "ipa": "kli:n"
+      },
+      {
+       "id": "v.27",
+       "en": "do exercises",
+       "lv": "jimnastik yapmak",
+       "ipa": "du: EKsısayziz"
+      },
+      {
+       "id": "v.28",
+       "en": "raise",
+       "lv": "kaldırmak",
+       "ipa": "reyz"
+      },
+      {
+       "id": "v.29",
+       "en": "take a step",
+       "lv": "adım atmak",
+       "ipa": "teyk ı step"
+      },
+      {
+       "id": "v.30",
+       "en": "the step",
+       "lv": "adım",
+       "ipa": "dhı step"
+      },
+      {
+       "id": "v.31",
+       "en": "stay",
+       "lv": "kalmak",
+       "ipa": "stey"
+      },
+      {
+       "id": "v.32",
+       "en": "turn round",
+       "lv": "arkasını dönmek",
+       "ipa": "tö:n raund"
+      },
+      {
+       "id": "v.33",
+       "en": "stretch out",
+       "lv": "uzatmak, germek",
+       "ipa": "streç aut"
+      },
+      {
+       "id": "v.34",
+       "en": "lower",
+       "lv": "indirmek",
+       "ipa": "LOUa"
+      },
+      {
+       "id": "v.35",
+       "en": "turn",
+       "lv": "çevirmek, döndürmek",
+       "ipa": "tö:n"
+      },
+      {
+       "id": "v.36",
+       "en": "to the left",
+       "lv": "sola",
+       "ipa": "tu dhı left"
+      },
+      {
+       "id": "v.37",
+       "en": "to the right",
+       "lv": "sağa",
+       "ipa": "tu dhı rayt"
+      },
+      {
+       "id": "v.38",
+       "en": "hold",
+       "lv": "tutmak",
+       "ipa": "hould"
+      },
+      {
+       "id": "v.39",
+       "en": "straight",
+       "lv": "düz, dik; dimdik",
+       "ipa": "streyt"
+      },
+      {
+       "id": "v.40",
+       "en": "breathe",
+       "lv": "nefes almak",
+       "ipa": "bri:dh"
+      },
+      {
+       "id": "v.41",
+       "en": "deeply",
+       "lv": "derin",
+       "ipa": "Dİ:Pli"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Telaffuz",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "th harfleri iki türlü okunur. *thick* (thik), *thin* (thin) ve *both* (bouth) kelimelerinde ses titreşimsiz, *breathe* (bri:dh) kelimesinde ise titreşimlidir."
+      },
+      {
+       "id": "i.2",
+       "lv": "ea harfleri çoğu zaman uzun i: olarak okunur: *clean* (kli:n), *each* (i:ç), *breathe* (bri:dh). Ama *head* kısa e ile okunur: (hed)."
+      },
+      {
+       "id": "i.3",
+       "lv": "*foot* kelimesindeki iki o harfi (oo) kısa u gibi okunur: (fut). Çoğulda uzun i: vardır: *feet* (fi:t)."
+      },
+      {
+       "id": "i.4",
+       "lv": "gh harfleri okunmaz: *right* (rayt), *straight* (streyt)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Dilbilgisi",
+   "groups": [
+    {
+     "title": "İki parçalı fiiller",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Bazı fiillerin ikinci bir parçası vardır, örneğin *out*, *up*, *down*. Bu parça atlanamaz, çünkü çoğu zaman anlamı değiştirir. Kişi eki -s birinci parçaya eklenir."
+      },
+      {
+       "id": "g1.2",
+       "en": "stretch out — I stretch out, he stretches out",
+       "lv": "uzatmak — ben uzatırım, o uzatır"
+      },
+      {
+       "id": "g1.3",
+       "en": "stand up — I stand up, he stands up",
+       "lv": "ayağa kalkmak — ben ayağa kalkarım, o ayağa kalkar"
+      },
+      {
+       "id": "g1.4",
+       "en": "sit down — I sit down, he sits down",
+       "lv": "yerine oturmak — ben yerime otururum, o yerine oturur"
+      },
+      {
+       "id": "g1.5",
+       "lv": "ch harflerinden sonra ek -es olur: *stretch* → *stretches*."
+      }
+     ]
+    },
+    {
+     "title": "*turn round* — arkasını dönmek",
+     "id": "g-turn",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Türkçede “arkasını dönmek” denir. İngilizcede “arkasını” veya “kendini” gibi ek bir kelime gerekmez."
+      },
+      {
+       "id": "g2.1",
+       "en": "I turn round",
+       "lv": "ben arkamı dönerim"
+      },
+      {
+       "id": "g2.2",
+       "en": "you turn round",
+       "lv": "sen arkanı dönersin"
+      },
+      {
+       "id": "g2.3",
+       "en": "he / she turns round",
+       "lv": "o arkasını döner"
+      },
+      {
+       "id": "g2.4",
+       "en": "we turn round",
+       "lv": "biz arkamızı döneriz"
+      },
+      {
+       "id": "g2.5",
+       "en": "you turn round",
+       "lv": "siz arkanızı dönersiniz"
+      },
+      {
+       "id": "g2.6",
+       "en": "they turn round",
+       "lv": "onlar arkasını döner"
+      }
+     ]
+    },
+    {
+     "title": "*turn round* ile emir",
+     "id": "g-pav1",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "Turn round!",
+       "lv": "Arkanı dön!"
+      },
+      {
+       "id": "g3.2",
+       "en": "Turn round!",
+       "lv": "Arkanızı dönün! (arkadaşlara)"
+      },
+      {
+       "id": "g3.3",
+       "en": "Mrs Miller, please turn round!",
+       "lv": "Bayan Miller, lütfen arkanızı dönün!"
+      }
+     ]
+    },
+    {
+     "title": "*breathe* — nefes almak",
+     "id": "g-breathe",
+     "items": [
+      {
+       "id": "g4.1",
+       "en": "I breathe",
+       "lv": "ben nefes alırım"
+      },
+      {
+       "id": "g4.2",
+       "en": "you breathe",
+       "lv": "sen nefes alırsın"
+      },
+      {
+       "id": "g4.3",
+       "en": "he / she breathes",
+       "lv": "o nefes alır"
+      },
+      {
+       "id": "g4.4",
+       "en": "we breathe",
+       "lv": "biz nefes alırız"
+      },
+      {
+       "id": "g4.5",
+       "en": "you breathe",
+       "lv": "siz nefes alırsınız"
+      },
+      {
+       "id": "g4.6",
+       "en": "they breathe",
+       "lv": "onlar nefes alır"
+      }
+     ]
+    },
+    {
+     "title": "*breathe* ile emir",
+     "id": "g-pav2",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "Paul, breathe deeply!",
+       "lv": "Paul, derin nefes al!"
+      },
+      {
+       "id": "g5.2",
+       "en": "Paul and Frank, breathe deeply!",
+       "lv": "Paul ve Frank, derin nefes alın!"
+      },
+      {
+       "id": "g5.3",
+       "en": "Mrs Miller, please breathe deeply!",
+       "lv": "Bayan Miller, lütfen derin nefes alın!"
+      }
+     ]
+    },
+    {
+     "title": "*my*, *your*, *his* ile vücudun bölümleri",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Türkçede “elimi kaldırıyorum” denir; elin kimin olduğunu ek gösterir. İngilizcede bunun için ayrı bir kelime kullanılır: *my* — benim, *your* — senin, sizin, *his* — onun (erkek), *her* — onun (kadın), *our* — bizim, *their* — onların."
+      },
+      {
+       "id": "g6.2",
+       "en": "I raise my hand.",
+       "lv": "Elimi kaldırırım."
+      },
+      {
+       "id": "g6.3",
+       "en": "He raises his hand.",
+       "lv": "Elini kaldırır."
+      },
+      {
+       "id": "g6.4",
+       "en": "We cut our nails.",
+       "lv": "Tırnaklarımızı keseriz."
+      }
+     ]
+    },
+    {
+     "title": "*every*, *each* ve *both*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*every* ve *each* “her” demektir. Bunlardan sonra isim, Türkçede olduğu gibi, tekildir. *each* teker teker her biri düşünüldüğünde veya yalnızca iki şey olduğunda; *every* ise daha büyük bir gruptaki hepsi için kullanılır."
+      },
+      {
+       "id": "g7.2",
+       "en": "every finger, each hand, each foot",
+       "lv": "her parmak, her el, her ayak"
+      },
+      {
+       "id": "g7.3",
+       "lv": "*both* “her iki” demektir. Türkçeden farklı olarak ondan sonra isim çoğuldur: *both hands* — her iki el."
+      },
+      {
+       "id": "g7.4",
+       "lv": "“Bütün” *all* demektir: *all the fingers* — bütün parmaklar."
+      }
+     ]
+    },
+    {
+     "title": "-s ile çoğul",
+     "items": [
+      {
+       "id": "g8.1",
+       "en": "the arm — the arms",
+       "lv": "kol — kollar"
+      },
+      {
+       "id": "g8.2",
+       "en": "the hand — the hands",
+       "lv": "el — eller"
+      },
+      {
+       "id": "g8.3",
+       "en": "the leg — the legs",
+       "lv": "bacak — bacaklar"
+      },
+      {
+       "id": "g8.4",
+       "en": "the toe — the toes",
+       "lv": "ayak parmağı — ayak parmakları"
+      }
+     ]
+    },
+    {
+     "title": "Düzensiz çoğul",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Bazı kelimelere -s eklenmez, kelimenin kendisi değişir. Bunları öğrenmek gerekir."
+      },
+      {
+       "id": "g9.2",
+       "en": "the foot — the feet",
+       "lv": "ayak — ayaklar"
+      },
+      {
+       "id": "g9.3",
+       "en": "the tooth — the teeth",
+       "lv": "diş — dişler"
+      },
+      {
+       "id": "g9.4",
+       "en": "the man — the men",
+       "lv": "erkek — erkekler"
+      },
+      {
+       "id": "g9.5",
+       "en": "the woman — the women",
+       "lv": "kadın — kadınlar"
+      },
+      {
+       "id": "g9.6",
+       "en": "the child — the children",
+       "lv": "çocuk — çocuklar"
+      }
+     ]
+    },
+    {
+     "title": "Erkek ve kadın için tek kelime",
+     "items": [
+      {
+       "id": "g10.1",
+       "lv": "İngilizcede, Türkçe “öğretmen” kelimesinde olduğu gibi, erkek ve kadın öğretmen için aynı kelime kullanılır. Çoğulu da tektir."
+      },
+      {
+       "id": "g10.2",
+       "en": "the teacher — the teachers",
+       "lv": "öğretmen (erkek veya kadın) — öğretmenler"
+      },
+      {
+       "id": "g10.3",
+       "en": "the pupil — the pupils",
+       "lv": "öğrenci (erkek veya kız) — öğrenciler"
+      },
+      {
+       "id": "g10.4",
+       "en": "the worker — the workers",
+       "lv": "işçi (erkek veya kadın) — işçiler"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Alıştırma",
+   "intro": "Cümleyi değiştir: ben → o → biz. *my* → *his* → *our* da değişir.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "I raise my legs. → He raises his legs. → We raise our legs.",
+       "lv": "ben → o → biz"
+      },
+      {
+       "id": "u.2",
+       "en": "I raise my arms. → He raises his arms. → We raise our arms.",
+       "lv": "ben → o → biz"
+      },
+      {
+       "id": "u.3",
+       "en": "I take two steps. → He takes two steps. → We take two steps.",
+       "lv": "ben → o → biz"
+      },
+      {
+       "id": "u.4",
+       "en": "I stay standing. → He stays standing. → We stay standing.",
+       "lv": "ben → o → biz"
+      },
+      {
+       "id": "u.5",
+       "en": "I turn round. → He turns round. → We turn round.",
+       "lv": "ben → o → biz"
+      },
+      {
+       "id": "u.6",
+       "en": "I stretch out one arm. → He stretches out one arm. → We stretch out one arm.",
+       "lv": "ben → o → biz"
+      },
+      {
+       "id": "u.7",
+       "en": "I stretch out both arms. → He stretches out both arms. → We stretch out both arms.",
+       "lv": "ben → o → biz"
+      },
+      {
+       "id": "u.8",
+       "en": "I lower both arms. → He lowers both arms. → We lower both arms.",
+       "lv": "ben → o → biz"
+      },
+      {
+       "id": "u.9",
+       "en": "I turn my head to the left. → He turns his head to the left. → We turn our heads to the left.",
+       "lv": "ben → o → biz"
+      },
+      {
+       "id": "u.10",
+       "en": "I turn my head to the right. → He turns his head to the right. → We turn our heads to the right.",
+       "lv": "ben → o → biz"
+      },
+      {
+       "id": "u.11",
+       "en": "I hold my head straight. → He holds his head straight. → We hold our heads straight.",
+       "lv": "ben → o → biz"
+      },
+      {
+       "id": "u.12",
+       "en": "I breathe deeply. → He breathes deeply. → We breathe deeply.",
+       "lv": "ben → o → biz"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Çevir",
+   "intro": "İngilizce söyle. Cevap daha sonra kartta görünür.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "İnsanın kaç kolu var?",
+       "en": "How many arms does a person have?",
+       "also": [
+        "How many arms has a person got?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Kaç bacağın var?",
+       "en": "How many legs do you have?",
+       "also": [
+        "How many legs have you got?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Baş nasıl?",
+       "en": "What is the head like?",
+       "also": [
+        "What's the head like?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Gövde nasıl?",
+       "en": "What is the torso like?",
+       "also": [
+        "What's the torso like?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Kol nasıl?",
+       "en": "What is the arm like?",
+       "also": [
+        "What's the arm like?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Bacak nasıl?",
+       "en": "What is the leg like?",
+       "also": [
+        "What's the leg like?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Kol küçük ama bacak büyük.",
+       "en": "The arm is small, but the leg is big."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Göğüs nerede?",
+       "en": "Where is the chest?",
+       "also": [
+        "Where's the chest?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Sırt nerede?",
+       "en": "Where is the back?",
+       "also": [
+        "Where's the back?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Göğüs önde, sırt arkada.",
+       "en": "The chest is in front; the back is behind."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Elin kaç parmağı var?",
+       "en": "How many fingers does the hand have?",
+       "also": [
+        "How many fingers does a hand have?",
+        "How many fingers has the hand got?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Elin beş parmağı var.",
+       "en": "The hand has five fingers.",
+       "also": [
+        "A hand has five fingers."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "İki elin kaç parmağı var?",
+       "en": "How many fingers do two hands have?",
+       "also": [
+        "How many fingers have two hands got?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "İki elin on parmağı var.",
+       "en": "Two hands have ten fingers."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Parmağın neyi var?",
+       "en": "What does the finger have?",
+       "also": [
+        "What does a finger have?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Parmağın bir tırnağı var.",
+       "en": "The finger has a nail.",
+       "also": [
+        "A finger has a nail."
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Ne yapıyorsun?",
+       "en": "What are you doing?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Tırnaklarımı kesiyorum ve temizliyorum.",
+       "en": "I am cutting and cleaning my nails.",
+       "also": [
+        "I'm cutting and cleaning my nails."
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Paul ne yapıyor?",
+       "en": "What is Paul doing?",
+       "also": [
+        "What's Paul doing?"
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "O jimnastik yapıyor.",
+       "en": "He is doing exercises.",
+       "also": [
+        "He's doing exercises.",
+        "He is exercising."
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Onlar nasıl jimnastik yapıyor?",
+       "en": "How are they doing their exercises?",
+       "also": [
+        "How are they doing exercises?",
+        "How are they exercising?"
+       ]
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Bacaklarını ve kollarını kaldırıyorlar.",
+       "en": "They are raising their legs and arms.",
+       "also": [
+        "They're raising their legs and arms.",
+        "They are raising their legs and their arms."
+       ]
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "İki kollarını da uzatıyorlar.",
+       "en": "They are stretching out both arms.",
+       "also": [
+        "They're stretching out both arms."
+       ]
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "İki kollarını da indiriyorlar.",
+       "en": "They are lowering both arms.",
+       "also": [
+        "They're lowering both arms."
+       ]
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "Başlarını sağa çeviriyorlar.",
+       "en": "They are turning their heads to the right.",
+       "also": [
+        "They're turning their heads to the right."
+       ]
+      },
+      {
+       "id": "t.26",
+       "type": "translate",
+       "lv": "Kim derin nefes alıyor?",
+       "en": "Who is breathing deeply?",
+       "also": [
+        "Who's breathing deeply?"
+       ]
+      },
+      {
+       "id": "t.27",
+       "type": "translate",
+       "lv": "Peter ve Anna derin nefes alıyor.",
+       "en": "Peter and Anna are breathing deeply."
+      },
+      {
+       "id": "t.28",
+       "type": "translate",
+       "lv": "Robert de jimnastik yapıyor mu?",
+       "en": "Is Robert doing exercises too?",
+       "also": [
+        "Is Robert also doing exercises?",
+        "Is Robert exercising too?"
+       ]
+      },
+      {
+       "id": "t.29",
+       "type": "translate",
+       "lv": "Hayır, Robert ve John jimnastik yapmıyor.",
+       "en": "No, Robert and John are not doing exercises.",
+       "also": [
+        "No, Robert and John aren't doing exercises.",
+        "No, Robert and John are not exercising."
+       ]
+      },
+      {
+       "id": "t.30",
+       "type": "translate",
+       "lv": "Robert, jimnastik yap!",
+       "en": "Robert, do your exercises!",
+       "also": [
+        "Robert, do exercises!",
+        "Robert, exercise!"
+       ]
+      },
+      {
+       "id": "t.31",
+       "type": "translate",
+       "lv": "Robert ve John, jimnastik yapın!",
+       "en": "Robert and John, do your exercises!",
+       "also": [
+        "Robert and John, do exercises!",
+        "Robert and John, exercise!"
+       ]
+      },
+      {
+       "id": "t.32",
+       "type": "translate",
+       "lv": "Bayan Miller, jimnastik yapın!",
+       "en": "Mrs Miller, do your exercises!",
+       "also": [
+        "Mrs Miller, please do your exercises!",
+        "Mrs Miller, do exercises!"
+       ]
+      },
+      {
+       "id": "t.33",
+       "type": "translate",
+       "lv": "İki adım atın ve sonra ayakta kalın!",
+       "en": "Take two steps and then stay standing!",
+       "also": [
+        "Take two steps and then stand still!"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,573 @@
+{
+ "id": "lesson5",
+ "title": "Ders 5",
+ "subtitle": "Who?, him ve her, sit ve iki cinsiyet için tek kelime",
+ "intro": "Beşinci ders: who? sorusu, him ve her kelimeleri, oturmak ve erkek öğretmen ile kadın öğretmen için tek kelime.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Diyaloglar / cümleler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Who is sitting and asking? The teacher is sitting and asking.",
+       "lv": "Kim oturuyor ve soruyor? Öğretmen oturuyor ve soruyor."
+      },
+      {
+       "id": "d.2",
+       "en": "Who is standing and answering? The pupil is standing and answering.",
+       "lv": "Kim ayakta duruyor ve cevap veriyor? Öğrenci ayakta duruyor ve cevap veriyor."
+      },
+      {
+       "id": "d.3",
+       "en": "How is the pupil answering? The pupil is answering well.",
+       "lv": "Öğrenci nasıl cevap veriyor? Öğrenci iyi cevap veriyor."
+      },
+      {
+       "id": "d.4",
+       "en": "Who is the teacher praising? The teacher is praising the pupil.",
+       "lv": "Öğretmen kimi övüyor? Öğretmen öğrenciyi övüyor."
+      },
+      {
+       "id": "d.5",
+       "en": "What is the pupil like? The pupil is small.",
+       "lv": "Öğrenci nasıl? Öğrenci küçük."
+      },
+      {
+       "id": "d.6",
+       "en": "Is the pupil small or big? He is small.",
+       "lv": "Öğrenci küçük mü, büyük mü? Küçük."
+      },
+      {
+       "id": "d.7",
+       "en": "Who is the teacher asking? She is asking the pupil.",
+       "lv": "Kadın öğretmen kime soruyor? Kız öğrenciye soruyor."
+      },
+      {
+       "id": "d.8",
+       "en": "How is the pupil answering? She is answering badly.",
+       "lv": "Kız öğrenci nasıl cevap veriyor? Kötü cevap veriyor."
+      },
+      {
+       "id": "d.9",
+       "en": "What is the teacher doing? She is scolding the pupil.",
+       "lv": "Kadın öğretmen ne yapıyor? Kız öğrenciyi azarlıyor."
+      },
+      {
+       "id": "d.10",
+       "en": "The pupil is not small; she is big.",
+       "lv": "Kız öğrenci küçük değil, büyük."
+      },
+      {
+       "id": "d.11",
+       "en": "A child is playing. The child is good.",
+       "lv": "Bir çocuk oynuyor. Çocuk uslu."
+      },
+      {
+       "id": "d.12",
+       "en": "The mother loves the child. The father praises the child.",
+       "lv": "Anne çocuğu seviyor. Baba çocuğu övüyor."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Kelimeler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "sit",
+       "lv": "oturmak, oturur durumda olmak",
+       "ipa": "sit"
+      },
+      {
+       "id": "v.2",
+       "en": "ask",
+       "lv": "sormak",
+       "ipa": "a:sk"
+      },
+      {
+       "id": "v.3",
+       "en": "the teacher",
+       "lv": "öğretmen (erkek veya kadın)",
+       "ipa": "dhı Tİ:ça"
+      },
+      {
+       "id": "v.4",
+       "en": "well",
+       "lv": "iyi",
+       "ipa": "wel"
+      },
+      {
+       "id": "v.5",
+       "en": "who?",
+       "lv": "kim? kimi? kime? (insan için)",
+       "ipa": "hu:"
+      },
+      {
+       "id": "v.6",
+       "en": "praise",
+       "lv": "övmek",
+       "ipa": "preyz"
+      },
+      {
+       "id": "v.7",
+       "en": "the pupil",
+       "lv": "öğrenci (erkek veya kız)",
+       "ipa": "dhı PYU:pl"
+      },
+      {
+       "id": "v.8",
+       "en": "small",
+       "lv": "küçük",
+       "ipa": "smo:l"
+      },
+      {
+       "id": "v.9",
+       "en": "big",
+       "lv": "büyük",
+       "ipa": "big"
+      },
+      {
+       "id": "v.10",
+       "en": "him",
+       "lv": "onu, ona (erkek veya erkek çocuk için)",
+       "ipa": "him"
+      },
+      {
+       "id": "v.11",
+       "en": "her",
+       "lv": "onu, ona (kadın veya kız için)",
+       "ipa": "hö:"
+      },
+      {
+       "id": "v.12",
+       "en": "badly",
+       "lv": "kötü",
+       "ipa": "BÄDli"
+      },
+      {
+       "id": "v.13",
+       "en": "scold",
+       "lv": "azarlamak",
+       "ipa": "skould"
+      },
+      {
+       "id": "v.14",
+       "en": "or",
+       "lv": "veya, ya da",
+       "ipa": "o:"
+      },
+      {
+       "id": "v.15",
+       "en": "the child",
+       "lv": "çocuk",
+       "ipa": "dhı çayld"
+      },
+      {
+       "id": "v.16",
+       "en": "good",
+       "lv": "iyi; uslu",
+       "ipa": "gud"
+      },
+      {
+       "id": "v.17",
+       "en": "the mother",
+       "lv": "anne",
+       "ipa": "dhı MAdha"
+      },
+      {
+       "id": "v.18",
+       "en": "love",
+       "lv": "sevmek",
+       "ipa": "lav"
+      },
+      {
+       "id": "v.19",
+       "en": "the father",
+       "lv": "baba",
+       "ipa": "dhı FA:dha"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Telaffuz",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "İki heceli isimlerde genellikle birinci hece vurgulanır: *teacher* (Tİ:ça), *pupil* (PYU:pl), *mother* (MAdha)."
+      },
+      {
+       "id": "i.2",
+       "lv": "ch harfleri genellikle Türkçe ç gibi okunur: *teacher* (Tİ:ça), *child* (çayld)."
+      },
+      {
+       "id": "i.3",
+       "lv": "*mother* ve *father* kelimelerindeki th titreşimli okunur: (MAdha), (FA:dha). Sondaki -er Britanya telaffuzunda kısa, vurgusuz, r'siz bir ünlüdür."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Dilbilgisi",
+   "groups": [
+    {
+     "title": "1. Kim? Kimi? Kime?",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Özne “kim?” veya “ne?” sorusuna cevap verir. Nesne ise “kimi?”, “neyi?” veya “kime?” sorusuna cevap verir."
+      },
+      {
+       "id": "g1.2",
+       "lv": "İngilizcede insanlar için bütün bu durumlarda *who?*, eşyalar için *what?* diye sorulur. Resmî yazı dilinde “kimi?” ve “kime?” yerine *whom?* da kullanılabilir."
+      },
+      {
+       "id": "g1.3",
+       "en": "Who is asking? — The teacher.",
+       "lv": "Kim soruyor? — Öğretmen."
+      },
+      {
+       "id": "g1.4",
+       "en": "Who is the teacher praising? — The pupil.",
+       "lv": "Öğretmen kimi övüyor? — Öğrenciyi."
+      },
+      {
+       "id": "g1.5",
+       "en": "What is the teacher taking? — A book.",
+       "lv": "Öğretmen ne alıyor? — Bir kitap."
+      },
+      {
+       "id": "g1.6",
+       "lv": "Farkı kelime sırası gösterir. *who* “kim?” anlamındaysa hemen ardından fiil gelir. *who* “kimi?” veya “kime?” anlamındaysa *is*, *are*, *do* veya *does*, sonra da kişi gerekir."
+      },
+      {
+       "id": "g1.7",
+       "en": "Who loves the child? — The mother.",
+       "lv": "Çocuğu kim seviyor? — Anne."
+      },
+      {
+       "id": "g1.8",
+       "en": "Who does the mother love? — The child.",
+       "lv": "Anne kimi seviyor? — Çocuğu."
+      }
+     ]
+    },
+    {
+     "title": "2. *him*, *her*, *it*",
+     "id": "g-him",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Fiilden sonra gelen isim değişmez, ama *he* ve *she* kelimeleri değişir: *he* → *him*, *she* → *her*. Eşya için burada da *it* denir."
+      },
+      {
+       "id": "g2.2",
+       "en": "The father praises him.",
+       "lv": "Baba onu övüyor. (erkek çocuğu)"
+      },
+      {
+       "id": "g2.3",
+       "en": "The mother loves her.",
+       "lv": "Anne onu seviyor. (kızı)"
+      },
+      {
+       "id": "g2.4",
+       "en": "The father takes it.",
+       "lv": "Baba onu alıyor. (kitabı)"
+      }
+     ]
+    },
+    {
+     "title": "3. *sit* — oturmak",
+     "id": "g-sent",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "I sit",
+       "lv": "ben otururum"
+      },
+      {
+       "id": "g3.2",
+       "en": "you sit",
+       "lv": "sen oturursun"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she sits",
+       "lv": "o oturur"
+      },
+      {
+       "id": "g3.4",
+       "en": "we sit",
+       "lv": "biz otururuz"
+      },
+      {
+       "id": "g3.5",
+       "en": "you sit",
+       "lv": "siz oturursunuz"
+      },
+      {
+       "id": "g3.6",
+       "en": "they sit",
+       "lv": "onlar oturur"
+      },
+      {
+       "id": "g3.7",
+       "lv": "Biri tam şu anda oturuyorsa şöyle denir: *I am sitting*, *she is sitting*. -ing ekinden önce iki t yazılır."
+      }
+     ]
+    },
+    {
+     "title": "4. *ask* — sormak",
+     "id": "g-ask",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Türkçede birine sorulur. İngilizcede ise kişi hemen *ask* fiilinden sonra, *to* olmadan söylenir."
+      },
+      {
+       "id": "g4.2",
+       "en": "Who is the teacher asking?",
+       "lv": "Öğretmen kime soruyor?"
+      },
+      {
+       "id": "g4.3",
+       "en": "The teacher is asking the pupil.",
+       "lv": "Öğretmen öğrenciye soruyor."
+      }
+     ]
+    },
+    {
+     "title": "5. İki cinsiyet için tek kelime",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "İnsanları anlatan birçok kelimenin erkekler ve kadınlar için tek biçimi vardır. Kimden söz edildiği *he* veya *she* kelimesinden anlaşılır."
+      },
+      {
+       "id": "g5.2",
+       "en": "the teacher",
+       "lv": "öğretmen (erkek veya kadın)"
+      },
+      {
+       "id": "g5.3",
+       "en": "the pupil",
+       "lv": "öğrenci (erkek veya kız)"
+      },
+      {
+       "id": "g5.4",
+       "en": "the boy, the girl",
+       "lv": "erkek çocuk, kız — burada kelimeler farklıdır"
+      }
+     ]
+    },
+    {
+     "title": "6. *well* ve *good*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*well* ve *badly* bir işin nasıl yapıldığını anlatır: *She answers well.* — İyi cevap verir. *good* ve *bad* ise birinin veya bir şeyin nasıl olduğunu anlatır: *a good pupil* — iyi bir öğrenci. Türkçede ikisi için de “iyi” ve “kötü” denir."
+      },
+      {
+       "id": "g6.2",
+       "lv": "Çocuk için *good* “uslu” anlamına da gelir. *well-behaved* de denebilir — uslu, terbiyeli."
+      }
+     ]
+    },
+    {
+     "title": "7. Kelime sırası",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Düz cümlede sıra genellikle şöyledir: özne — fiil — diğer ögeler. *then* kelimesi cümlenin başına veya fiilden önce konabilir."
+      },
+      {
+       "id": "g7.2",
+       "en": "Then the girl goes out and works.",
+       "lv": "Sonra kız dışarı çıkıyor ve çalışıyor."
+      },
+      {
+       "id": "g7.3",
+       "en": "The girl then goes out and works.",
+       "lv": "Kız sonra dışarı çıkıyor ve çalışıyor."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Çevir",
+   "intro": "İngilizce söyle. Cevap daha sonra kartta görünür.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Baba kimi seviyor?",
+       "en": "Who does the father love?",
+       "also": [
+        "Whom does the father love?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Kadın öğretmen kimi övüyor?",
+       "en": "Who is the teacher praising?",
+       "also": [
+        "Whom is the teacher praising?",
+        "Who's the teacher praising?",
+        "Who does the teacher praise?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Ne alıyorsun?",
+       "en": "What are you taking?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Kime soruyorsun?",
+       "en": "Who are you asking?",
+       "also": [
+        "Whom are you asking?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Öğretmen kimi azarlıyor?",
+       "en": "Who is the teacher scolding?",
+       "also": [
+        "Whom is the teacher scolding?",
+        "Who's the teacher scolding?",
+        "Who does the teacher scold?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Öğretmen öğrenciye soruyor.",
+       "en": "The teacher is asking the pupil.",
+       "also": [
+        "The teacher asks the pupil."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Öğrenci nasıl cevap veriyor?",
+       "en": "How is the pupil answering?",
+       "also": [
+        "How does the pupil answer?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Öğrenci kötü cevap veriyor.",
+       "en": "The pupil is answering badly.",
+       "also": [
+        "The pupil answers badly."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Kız öğrenci kötü mü cevap veriyor?",
+       "en": "Is the pupil answering badly?",
+       "also": [
+        "Does the pupil answer badly?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Hayır, kız öğrenci kötü cevap vermiyor, iyi cevap veriyor.",
+       "en": "No, the pupil is not answering badly; she is answering well.",
+       "also": [
+        "No, the pupil isn't answering badly; she's answering well."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kız tükenmez kalemi, kurşun kalemi ve bıçağı alıyor.",
+       "en": "The girl is taking the pen, the pencil and the knife.",
+       "also": [
+        "The girl is taking a pen, a pencil and a knife.",
+        "The girl takes the pen, the pencil and the knife."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Bıçağı ve tükenmez kalemi bırakıyor.",
+       "en": "She is putting down the knife and the pen.",
+       "also": [
+        "She's putting down the knife and the pen.",
+        "She is putting the knife and the pen down.",
+        "She puts down the knife and the pen."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Kız dışarı çıkıyor ve çalışıyor.",
+       "en": "The girl goes out and works.",
+       "also": [
+        "The girl is going out and working.",
+        "The girl goes outside and works."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Çocuk nasıl?",
+       "en": "What is the child like?",
+       "also": [
+        "What's the child like?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Çocuk uslu.",
+       "en": "The child is good.",
+       "also": [
+        "The child is well-behaved."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Baba ve anne çocuğu seviyor.",
+       "en": "The father and the mother love the child.",
+       "also": [
+        "The father and mother love the child."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

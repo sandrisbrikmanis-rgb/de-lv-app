@@ -1,0 +1,837 @@
+{
+ "id": "lesson11",
+ "title": "Ders 11",
+ "subtitle": "have, not any / no, sahiplik ve birleşik isimler",
+ "intro": "On birinci ders: have, not any ve no ile olumsuzluk, sahiplik bildirme, birleşik isimler ve because ile kelime sırası.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Diyaloglar / cümleler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I have a brother.",
+       "lv": "Benim bir erkek kardeşim var."
+      },
+      {
+       "id": "d.2",
+       "en": "You have a brother.",
+       "lv": "Senin bir erkek kardeşin var."
+      },
+      {
+       "id": "d.3",
+       "en": "He has a brother.",
+       "lv": "Onun (erkek) bir erkek kardeşi var."
+      },
+      {
+       "id": "d.4",
+       "en": "She has a brother.",
+       "lv": "Onun (kadın) bir erkek kardeşi var."
+      },
+      {
+       "id": "d.5",
+       "en": "The child has a brother.",
+       "lv": "Çocuğun bir erkek kardeşi var."
+      },
+      {
+       "id": "d.6",
+       "en": "We have a brother.",
+       "lv": "Bizim bir erkek kardeşimiz var."
+      },
+      {
+       "id": "d.7",
+       "en": "You have a brother.",
+       "lv": "Sizin bir erkek kardeşiniz var."
+      },
+      {
+       "id": "d.8",
+       "en": "They have a brother.",
+       "lv": "Onların bir erkek kardeşi var."
+      },
+      {
+       "id": "d.9",
+       "en": "I do not have any brothers.",
+       "lv": "Benim hiç erkek kardeşim yok."
+      },
+      {
+       "id": "d.10",
+       "en": "You do not have any brothers.",
+       "lv": "Senin hiç erkek kardeşin yok."
+      },
+      {
+       "id": "d.11",
+       "en": "He does not have any brothers.",
+       "lv": "Onun (erkek) hiç erkek kardeşi yok."
+      },
+      {
+       "id": "d.12",
+       "en": "She does not have any brothers.",
+       "lv": "Onun (kadın) hiç erkek kardeşi yok."
+      },
+      {
+       "id": "d.13",
+       "en": "The child does not have any brothers.",
+       "lv": "Çocuğun hiç erkek kardeşi yok."
+      },
+      {
+       "id": "d.14",
+       "en": "We do not have any brothers.",
+       "lv": "Bizim hiç erkek kardeşimiz yok."
+      },
+      {
+       "id": "d.15",
+       "en": "You do not have any brothers.",
+       "lv": "Sizin hiç erkek kardeşiniz yok."
+      },
+      {
+       "id": "d.16",
+       "en": "They do not have any brothers.",
+       "lv": "Onların hiç erkek kardeşi yok."
+      },
+      {
+       "id": "d.17",
+       "en": "I have a room.",
+       "lv": "Bir odam var."
+      },
+      {
+       "id": "d.18",
+       "en": "The room is not big, but it is bright and warm.",
+       "lv": "Oda büyük değil ama aydınlık ve sıcak."
+      },
+      {
+       "id": "d.19",
+       "en": "The room has a window.",
+       "lv": "Odanın bir penceresi var."
+      },
+      {
+       "id": "d.20",
+       "en": "The window is wide.",
+       "lv": "Pencere geniş."
+      },
+      {
+       "id": "d.21",
+       "en": "You have a desk.",
+       "lv": "Bir yazı masan var."
+      },
+      {
+       "id": "d.22",
+       "en": "There are three books there.",
+       "lv": "Orada üç kitap var."
+      },
+      {
+       "id": "d.23",
+       "en": "Anna has a pen, a pencil and a rubber.",
+       "lv": "Anna'nın bir tükenmez kalemi, bir kurşun kalemi ve bir silgisi var."
+      },
+      {
+       "id": "d.24",
+       "en": "Anna is writing and asks, “Frank, are you writing too?”",
+       "lv": "Anna yazıyor ve soruyor: “Frank, sen de yazıyor musun?”"
+      },
+      {
+       "id": "d.25",
+       "en": "Frank answers, “I cannot write. I do not have an exercise book, a pencil or a rubber.”",
+       "lv": "Frank cevap veriyor: “Yazamıyorum. Ne defterim ne kurşun kalemim ne de silgim var.”"
+      },
+      {
+       "id": "d.26",
+       "en": "Anna says, “Take this exercise book and this pencil. We will work together.”",
+       "lv": "Anna “Bu defteri ve bu kurşun kalemi al. Birlikte çalışacağız.” diyor."
+      },
+      {
+       "id": "d.27",
+       "en": "Anna and Frank often work together.",
+       "lv": "Anna ve Frank sık sık birlikte çalışır."
+      },
+      {
+       "id": "d.28",
+       "en": "They are friends.",
+       "lv": "Onlar arkadaş."
+      },
+      {
+       "id": "d.29",
+       "en": "What do you have? I have a wardrobe, a table and two chairs.",
+       "lv": "Neyin var? Bir dolabım, bir masam ve iki sandalyem var."
+      },
+      {
+       "id": "d.30",
+       "en": "What do you have? We have a table lamp, a bookshelf and a map.",
+       "lv": "Neyiniz var? Bir masa lambamız, bir kitap rafımız ve bir haritamız var."
+      },
+      {
+       "id": "d.31",
+       "en": "Who is happy?",
+       "lv": "Kim mutlu?"
+      },
+      {
+       "id": "d.32",
+       "en": "I am happy because I have a father and a mother.",
+       "lv": "Mutluyum, çünkü bir babam ve bir annem var."
+      },
+      {
+       "id": "d.33",
+       "en": "We are happy because we have brothers and sisters.",
+       "lv": "Mutluyuz, çünkü erkek ve kız kardeşlerimiz var."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Kelimeler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "I have",
+       "lv": "benim var",
+       "ipa": "ay häv"
+      },
+      {
+       "id": "v.2",
+       "en": "you have",
+       "lv": "senin var",
+       "ipa": "yu: häv"
+      },
+      {
+       "id": "v.3",
+       "en": "he has",
+       "lv": "onun var",
+       "ipa": "hi: häz"
+      },
+      {
+       "id": "v.4",
+       "en": "we have",
+       "lv": "bizim var",
+       "ipa": "wi: häv"
+      },
+      {
+       "id": "v.5",
+       "en": "you have",
+       "lv": "sizin var",
+       "ipa": "yu: häv"
+      },
+      {
+       "id": "v.6",
+       "en": "they have",
+       "lv": "onların var",
+       "ipa": "dhey häv"
+      },
+      {
+       "id": "v.7",
+       "en": "the brother",
+       "lv": "erkek kardeş",
+       "ipa": "dhı BRAdha"
+      },
+      {
+       "id": "v.8",
+       "en": "the brothers",
+       "lv": "erkek kardeşler",
+       "ipa": "dhı BRAdhaz"
+      },
+      {
+       "id": "v.9",
+       "en": "the room",
+       "lv": "oda",
+       "ipa": "dhı ru:m"
+      },
+      {
+       "id": "v.10",
+       "en": "is not",
+       "lv": "değil",
+       "ipa": "iz not"
+      },
+      {
+       "id": "v.11",
+       "en": "big",
+       "lv": "büyük",
+       "ipa": "big"
+      },
+      {
+       "id": "v.12",
+       "en": "bright",
+       "lv": "aydınlık",
+       "ipa": "brayt"
+      },
+      {
+       "id": "v.13",
+       "en": "warm",
+       "lv": "sıcak, ılık",
+       "ipa": "wo:m"
+      },
+      {
+       "id": "v.14",
+       "en": "wide",
+       "lv": "geniş",
+       "ipa": "wayd"
+      },
+      {
+       "id": "v.15",
+       "en": "the desk",
+       "lv": "yazı masası",
+       "ipa": "dhı desk"
+      },
+      {
+       "id": "v.16",
+       "en": "there",
+       "lv": "orada",
+       "ipa": "dhea"
+      },
+      {
+       "id": "v.17",
+       "en": "not any",
+       "lv": "hiç, hiçbir",
+       "ipa": "not ENi"
+      },
+      {
+       "id": "v.18",
+       "en": "together",
+       "lv": "birlikte",
+       "ipa": "tıGEdha"
+      },
+      {
+       "id": "v.19",
+       "en": "often",
+       "lv": "sık sık",
+       "ipa": "OFın"
+      },
+      {
+       "id": "v.20",
+       "en": "the friend",
+       "lv": "arkadaş",
+       "ipa": "dhı frend"
+      },
+      {
+       "id": "v.21",
+       "en": "the friends",
+       "lv": "arkadaşlar",
+       "ipa": "dhı frendz"
+      },
+      {
+       "id": "v.22",
+       "en": "the wardrobe",
+       "lv": "dolap",
+       "ipa": "dhı WO:droub"
+      },
+      {
+       "id": "v.23",
+       "en": "the chair",
+       "lv": "sandalye",
+       "ipa": "dhı çea"
+      },
+      {
+       "id": "v.24",
+       "en": "the chairs",
+       "lv": "sandalyeler",
+       "ipa": "dhı çeaz"
+      },
+      {
+       "id": "v.25",
+       "en": "the table lamp",
+       "lv": "masa lambası",
+       "ipa": "dhı TEYBl lämp"
+      },
+      {
+       "id": "v.26",
+       "en": "the bookshelf",
+       "lv": "kitap rafı",
+       "ipa": "dhı BUKşılf"
+      },
+      {
+       "id": "v.27",
+       "en": "the map",
+       "lv": "harita",
+       "ipa": "dhı mäp"
+      },
+      {
+       "id": "v.28",
+       "en": "the rubber",
+       "lv": "silgi",
+       "ipa": "dhı RABa"
+      },
+      {
+       "id": "v.29",
+       "en": "happy",
+       "lv": "mutlu",
+       "ipa": "HÄpi"
+      },
+      {
+       "id": "v.30",
+       "en": "because",
+       "lv": "çünkü",
+       "ipa": "biKOZ"
+      },
+      {
+       "id": "v.31",
+       "en": "the sister",
+       "lv": "kız kardeş",
+       "ipa": "dhı SİSta"
+      },
+      {
+       "id": "v.32",
+       "en": "the sisters",
+       "lv": "kız kardeşler",
+       "ipa": "dhı SİStaz"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Telaffuz",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Kelime başındaki h harfi, Türkçedeki h gibi hafif bir nefesle okunur: *have* (häv), *happy* (HÄpi)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Kelime ortasında iki ünlü arasındaki th harfleri çoğu zaman titreşimli, dh gibi okunur: *brother* (BRAdha), *together* (tıGEdha)."
+      },
+      {
+       "id": "i.3",
+       "lv": "*friend* kelimesindeki ie harfleri kısa e gibi okunur: (frend). *often* kelimesindeki t harfini birçok kişi okumaz: (OFın). t ile okumak da doğrudur."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Dilbilgisi",
+   "groups": [
+    {
+     "title": "*have* — sahiplik",
+     "id": "g-have",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "İngilizcede sahiplik *have* ile bildirilir. Türkçede bu şöyle söylenir: benim … var, senin … var, onun … var vb. *he*, *she* ve *it* kelimelerinden sonra biçim *has* olur."
+      },
+      {
+       "id": "g1.1",
+       "en": "I have",
+       "lv": "benim var"
+      },
+      {
+       "id": "g1.2",
+       "en": "you have",
+       "lv": "senin var"
+      },
+      {
+       "id": "g1.3",
+       "en": "he / she has",
+       "lv": "onun var"
+      },
+      {
+       "id": "g1.4",
+       "en": "we have",
+       "lv": "bizim var"
+      },
+      {
+       "id": "g1.5",
+       "en": "you have",
+       "lv": "sizin var"
+      },
+      {
+       "id": "g1.6",
+       "en": "they have",
+       "lv": "onların var"
+      }
+     ]
+    },
+    {
+     "title": "Türkçede “benim … var” ve İngilizcede özne",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Türkçede sahip olan kişi -in ekini alır (benim, babanın). İngilizcede ise bu kişi öznedir ve başta durur: *I*, *the father*."
+      },
+      {
+       "id": "g2.2",
+       "en": "I have a table.",
+       "lv": "Bir masam var."
+      },
+      {
+       "id": "g2.3",
+       "en": "The father has a book.",
+       "lv": "Babanın bir kitabı var."
+      },
+      {
+       "id": "g2.4",
+       "en": "They have a pencil.",
+       "lv": "Onların bir kurşun kalemi var."
+      }
+     ]
+    },
+    {
+     "title": "Soru ve olumsuzluk",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Diğer fiillerde olduğu gibi *do* veya *does* yardımıyla yapılır. *does* kelimesinden sonra *has* değil, *have* denir."
+      },
+      {
+       "id": "g3.2",
+       "en": "Do you have a desk?",
+       "lv": "Yazı masan var mı?"
+      },
+      {
+       "id": "g3.3",
+       "en": "Does he have a desk?",
+       "lv": "Onun (erkek) yazı masası var mı?"
+      },
+      {
+       "id": "g3.4",
+       "en": "He does not have a desk.",
+       "lv": "Onun (erkek) yazı masası yok."
+      }
+     ]
+    },
+    {
+     "title": "*have got* — konuşma dilinde",
+     "id": "g-got",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Büyük Britanya'da konuşmada çok sık *have got* denir. Anlamı aynıdır: *I have got* = *I have*. Kısaca: *I've got*, *he's got*."
+      },
+      {
+       "id": "g4.2",
+       "en": "I have got a brother.",
+       "lv": "Benim bir erkek kardeşim var."
+      },
+      {
+       "id": "g4.3",
+       "en": "Have you got a brother?",
+       "lv": "Erkek kardeşin var mı?"
+      },
+      {
+       "id": "g4.4",
+       "en": "He has not got a brother.",
+       "lv": "Onun (erkek) erkek kardeşi yok."
+      }
+     ]
+    },
+    {
+     "title": "*have* — emir",
+     "id": "g-pav",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "Have patience!",
+       "lv": "Sabırlı ol! Sabırlı olun!"
+      },
+      {
+       "id": "g5.2",
+       "en": "Mrs Miller, please have patience!",
+       "lv": "Bayan Miller, lütfen sabırlı olun!"
+      },
+      {
+       "id": "g5.3",
+       "en": "Have a nice day!",
+       "lv": "İyi günler!"
+      }
+     ]
+    },
+    {
+     "title": "*not any* ve *no* ile olumsuzluk",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Türkçede “hiç” ve “hiçbir” ile birlikte yüklem de olumsuz olur: “hiç … yok”, “hiçbir şey görmüyorum”. İngilizcede olumsuzluk yalnızca bir kez söylenir: ya *not ... any* ya da *no*."
+      },
+      {
+       "id": "g6.2",
+       "en": "I do not have any brothers.",
+       "lv": "Benim hiç erkek kardeşim yok."
+      },
+      {
+       "id": "g6.3",
+       "en": "I have no brothers.",
+       "lv": "Benim hiç erkek kardeşim yok."
+      },
+      {
+       "id": "g6.4",
+       "lv": "*any* ve *no* kelimelerinden sonra sayılabilen isimler genellikle çoğul olur. Birden çok şey olumsuz yapılıyorsa *or* ile bağlanır: *I do not have a pen or a pencil.* — Ne tükenmez kalemim ne de kurşun kalemim var."
+      }
+     ]
+    },
+    {
+     "title": "*because* ile kelime sırası",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*because* “çünkü” demektir. Ondan sonra kelime sırası değişmez. *because* kelimesinden önce genellikle virgül konmaz."
+      },
+      {
+       "id": "g7.2",
+       "en": "I am happy because I have brothers.",
+       "lv": "Mutluyum, çünkü erkek kardeşlerim var."
+      },
+      {
+       "id": "g7.3",
+       "en": "We are happy because we have sisters.",
+       "lv": "Mutluyuz, çünkü kız kardeşlerimiz var."
+      }
+     ]
+    },
+    {
+     "title": "Bu kimin? *'s* eki",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Önce sahibin adı söylenir ve *'s* eklenir. Kelime çoğulsa ve -s ile bitiyorsa yalnızca kesme işareti eklenir."
+      },
+      {
+       "id": "g8.2",
+       "en": "Anna's book",
+       "lv": "Anna'nın kitabı"
+      },
+      {
+       "id": "g8.3",
+       "en": "the teacher's desk",
+       "lv": "öğretmenin yazı masası"
+      },
+      {
+       "id": "g8.4",
+       "en": "the pupils' books",
+       "lv": "öğrencilerin kitapları"
+      }
+     ]
+    },
+    {
+     "title": "Birleşik isimler",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "İki isim yan yana konur. Asıl kelime sonuncusudur, birincisi onun nasıl olduğunu söyler; Türkçe “masa lambası” gibi. Birleşik isimlerin bir kısmı bitişik, bir kısmı ayrı yazılır. Vurgu genellikle birinci kelimededir."
+      },
+      {
+       "id": "g9.2",
+       "en": "the table + the lamp = the table lamp",
+       "lv": "masa lambası"
+      },
+      {
+       "id": "g9.3",
+       "en": "the book + the shelf = the bookshelf",
+       "lv": "kitap rafı"
+      },
+      {
+       "id": "g9.4",
+       "en": "the exercise + the book = the exercise book",
+       "lv": "defter"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Çevir",
+   "intro": "İngilizce söyle. Cevap daha sonra kartta görünür.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Senin neyin var?",
+       "en": "What do you have?",
+       "also": [
+        "What have you got?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Kitaplarım var.",
+       "en": "I have books.",
+       "also": [
+        "I have some books.",
+        "I've got books."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kitaplar nasıl?",
+       "en": "What are the books like?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Kitaplar kalın.",
+       "en": "The books are thick."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Bayan Miller, defteriniz var mı?",
+       "en": "Mrs Miller, do you have any exercise books?",
+       "also": [
+        "Mrs Miller, do you have exercise books?",
+        "Mrs Miller, have you got any exercise books?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Hiç defterim yok.",
+       "en": "I do not have any exercise books.",
+       "also": [
+        "I don't have any exercise books.",
+        "I have no exercise books.",
+        "I haven't got any exercise books."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Frank'in ne kurşun kalemi ne de silgisi var.",
+       "en": "Frank does not have a pencil or a rubber.",
+       "also": [
+        "Frank doesn't have a pencil or a rubber.",
+        "Frank does not have any pencils or rubbers.",
+        "Frank has no pencil and no rubber.",
+        "Frank hasn't got a pencil or a rubber."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Oda nasıl?",
+       "en": "What is the room like?",
+       "also": [
+        "What's the room like?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Oda büyük, aydınlık ve sıcak.",
+       "en": "The room is big, bright and warm.",
+       "also": [
+        "The room is large, bright and warm."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Yazı masan var mı?",
+       "en": "Do you have a desk?",
+       "also": [
+        "Have you got a desk?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Evet, bir yazı masam ve bir masa lambam var.",
+       "en": "Yes, I have a desk and a table lamp.",
+       "also": [
+        "Yes, I've got a desk and a table lamp."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Öğretmenin neyi var?",
+       "en": "What does the teacher have?",
+       "also": [
+        "What has the teacher got?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Öğretmenin çok kitabı ve bir kitap rafı var.",
+       "en": "The teacher has many books and a bookshelf.",
+       "also": [
+        "The teacher has a lot of books and a bookshelf."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Kim mutlu?",
+       "en": "Who is happy?",
+       "also": [
+        "Who's happy?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Çocuk mutlu, çünkü onun bir babası ve bir annesi var.",
+       "en": "The child is happy because he has a father and a mother.",
+       "also": [
+        "The child is happy because she has a father and a mother.",
+        "The child is happy because the child has a father and a mother."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Anna ne yapıyor?",
+       "en": "What is Anna doing?",
+       "also": [
+        "What's Anna doing?"
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "O yazıyor.",
+       "en": "She is writing.",
+       "also": [
+        "She's writing."
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Frank de yazıyor mu?",
+       "en": "Is Frank writing too?",
+       "also": [
+        "Is Frank also writing?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Hayır, Frank yazmıyor, resim çiziyor.",
+       "en": "No, Frank is not writing; he is drawing.",
+       "also": [
+        "No, Frank isn't writing; he's drawing."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Onlar ayakta mı duruyor?",
+       "en": "Are they standing?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Hayır, yerlerine oturuyorlar ve ders çalışıyorlar.",
+       "en": "No, they are sitting down and studying.",
+       "also": [
+        "No, they're sitting down and studying.",
+        "No, they sit down and study."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,801 @@
+{
+ "id": "lesson12",
+ "title": "Ders 12",
+ "subtitle": "Karşılaştırma dereceleri, than / as ... as, yaş, sıfatlar ve renkler",
+ "intro": "On ikinci ders: karşılaştırma dereceleri, than ve as ... as, yaş, sıfatlar ve renkler.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Diyaloglar / cümleler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "What is your name? My name is Jack Pitt.",
+       "lv": "Adın ne? Benim adım Jack Pitt."
+      },
+      {
+       "id": "d.2",
+       "en": "How many brothers do you have, Jack? I have one brother.",
+       "lv": "Kaç erkek kardeşin var, Jack? Bir erkek kardeşim var."
+      },
+      {
+       "id": "d.3",
+       "en": "What is his name? His name is Max.",
+       "lv": "Onun adı ne? Onun adı Max."
+      },
+      {
+       "id": "d.4",
+       "en": "Is Max tall? No, he is shorter than me.",
+       "lv": "Max uzun boylu mu? Hayır, benden kısa."
+      },
+      {
+       "id": "d.5",
+       "en": "How old are you? I am twelve years old.",
+       "lv": "Kaç yaşındasın? On iki yaşındayım."
+      },
+      {
+       "id": "d.6",
+       "en": "How old is Max? Max is ten years old.",
+       "lv": "Max kaç yaşında? Max on yaşında."
+      },
+      {
+       "id": "d.7",
+       "en": "How many sisters do you have? I have two sisters.",
+       "lv": "Kaç kız kardeşin var? İki kız kardeşim var."
+      },
+      {
+       "id": "d.8",
+       "en": "What are their names? Their names are Ella and Ivy.",
+       "lv": "Onların adları ne? Onların adları Ella ve Ivy."
+      },
+      {
+       "id": "d.9",
+       "en": "Ivy is older than me; she is thirteen years old.",
+       "lv": "Ivy benden büyük; on üç yaşında."
+      },
+      {
+       "id": "d.10",
+       "en": "She is as old as my cousin.",
+       "lv": "O, erkek kuzenimle aynı yaşta."
+      },
+      {
+       "id": "d.11",
+       "en": "Who is the oldest? The grandmother is the oldest.",
+       "lv": "En yaşlı kim? En yaşlı olan büyükanne."
+      },
+      {
+       "id": "d.12",
+       "en": "Who is older, Mrs Miller or the teacher?",
+       "lv": "Kim daha yaşlı, Bayan Miller mı, öğretmen mi?"
+      },
+      {
+       "id": "d.13",
+       "en": "Mrs Miller is as old as the teacher.",
+       "lv": "Bayan Miller öğretmenle aynı yaşta."
+      },
+      {
+       "id": "d.14",
+       "en": "Who is the youngest? Ella is the youngest.",
+       "lv": "En küçük kim? En küçük olan Ella."
+      },
+      {
+       "id": "d.15",
+       "en": "The brother is lazy, but the sister is hard-working.",
+       "lv": "Erkek kardeş tembel ama kız kardeş çalışkan."
+      },
+      {
+       "id": "d.16",
+       "en": "The pupil is short, but the teacher is tall.",
+       "lv": "Öğrenci kısa boylu ama öğretmen uzun boylu."
+      },
+      {
+       "id": "d.17",
+       "en": "The pupil is young, but the teacher is old.",
+       "lv": "Kız öğrenci genç ama kadın öğretmen yaşlı."
+      },
+      {
+       "id": "d.18",
+       "en": "The son is healthy, but the daughter is ill.",
+       "lv": "Oğul sağlıklı ama kız evlat hasta."
+      },
+      {
+       "id": "d.19",
+       "en": "The pen is blue; the pencil is brown.",
+       "lv": "Tükenmez kalem mavi, kurşun kalem kahverengi."
+      },
+      {
+       "id": "d.20",
+       "en": "The ruler is yellow; the rubber is grey.",
+       "lv": "Cetvel sarı, silgi gri."
+      },
+      {
+       "id": "d.21",
+       "en": "The tree is green; the flower is red.",
+       "lv": "Ağaç yeşil, çiçek kırmızı."
+      },
+      {
+       "id": "d.22",
+       "en": "The ink is black; the chalk is white.",
+       "lv": "Mürekkep siyah, tebeşir beyaz."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Kelimeler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "be called",
+       "lv": "adı … olmak",
+       "ipa": "bi: ko:ld"
+      },
+      {
+       "id": "v.2",
+       "en": "what is your name?",
+       "lv": "adın ne?",
+       "ipa": "wot iz yo: neym"
+      },
+      {
+       "id": "v.3",
+       "en": "my name is",
+       "lv": "benim adım",
+       "ipa": "may neym iz"
+      },
+      {
+       "id": "v.4",
+       "en": "the pit",
+       "lv": "çukur",
+       "ipa": "dhı pit"
+      },
+      {
+       "id": "v.5",
+       "en": "how many?",
+       "lv": "kaç?",
+       "ipa": "hau MEni"
+      },
+      {
+       "id": "v.6",
+       "en": "tall",
+       "lv": "uzun boylu",
+       "ipa": "to:l"
+      },
+      {
+       "id": "v.7",
+       "en": "short",
+       "lv": "kısa boylu",
+       "ipa": "şo:t"
+      },
+      {
+       "id": "v.8",
+       "en": "shorter than me",
+       "lv": "benden kısa",
+       "ipa": "ŞO:ta dhän mi:"
+      },
+      {
+       "id": "v.9",
+       "en": "older",
+       "lv": "yaşça daha büyük",
+       "ipa": "OULda"
+      },
+      {
+       "id": "v.10",
+       "en": "young",
+       "lv": "genç",
+       "ipa": "yang"
+      },
+      {
+       "id": "v.11",
+       "en": "younger",
+       "lv": "yaşça daha küçük",
+       "ipa": "YANGga"
+      },
+      {
+       "id": "v.12",
+       "en": "as old as",
+       "lv": "ile aynı yaşta",
+       "ipa": "äz ould äz"
+      },
+      {
+       "id": "v.13",
+       "en": "my",
+       "lv": "benim",
+       "ipa": "may"
+      },
+      {
+       "id": "v.14",
+       "en": "the cousin",
+       "lv": "kuzen (erkek veya kız)",
+       "ipa": "dhı KAZın"
+      },
+      {
+       "id": "v.15",
+       "en": "the oldest",
+       "lv": "yaşça en büyük",
+       "ipa": "dhi: OULdist"
+      },
+      {
+       "id": "v.16",
+       "en": "the youngest",
+       "lv": "yaşça en küçük",
+       "ipa": "dhı YANGgist"
+      },
+      {
+       "id": "v.17",
+       "en": "lazy",
+       "lv": "tembel",
+       "ipa": "LEYzi"
+      },
+      {
+       "id": "v.18",
+       "en": "hard-working",
+       "lv": "çalışkan",
+       "ipa": "ha:d WÖ:king"
+      },
+      {
+       "id": "v.19",
+       "en": "blue",
+       "lv": "mavi",
+       "ipa": "blu:"
+      },
+      {
+       "id": "v.20",
+       "en": "brown",
+       "lv": "kahverengi",
+       "ipa": "braun"
+      },
+      {
+       "id": "v.21",
+       "en": "yellow",
+       "lv": "sarı",
+       "ipa": "YELou"
+      },
+      {
+       "id": "v.22",
+       "en": "the ruler",
+       "lv": "cetvel",
+       "ipa": "dhı RU:la"
+      },
+      {
+       "id": "v.23",
+       "en": "grey",
+       "lv": "gri",
+       "ipa": "grey"
+      },
+      {
+       "id": "v.24",
+       "en": "the tree",
+       "lv": "ağaç",
+       "ipa": "dhı tri:"
+      },
+      {
+       "id": "v.25",
+       "en": "green",
+       "lv": "yeşil",
+       "ipa": "gri:n"
+      },
+      {
+       "id": "v.26",
+       "en": "the flower",
+       "lv": "çiçek",
+       "ipa": "dhı FLAUa"
+      },
+      {
+       "id": "v.27",
+       "en": "red",
+       "lv": "kırmızı",
+       "ipa": "red"
+      },
+      {
+       "id": "v.28",
+       "en": "the ink",
+       "lv": "mürekkep",
+       "ipa": "dhi: ink"
+      },
+      {
+       "id": "v.29",
+       "en": "the chalk",
+       "lv": "tebeşir",
+       "ipa": "dhı ço:k"
+      },
+      {
+       "id": "v.30",
+       "en": "white",
+       "lv": "beyaz",
+       "ipa": "wayt"
+      },
+      {
+       "id": "v.31",
+       "en": "black",
+       "lv": "siyah",
+       "ipa": "bläk"
+      },
+      {
+       "id": "v.32",
+       "en": "the son, the daughter",
+       "lv": "oğul, kız evlat",
+       "ipa": "dhı san, dhı DO:ta"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Telaffuz",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "*old* kelimesindeki o harfi ou gibi okunur: (ould). *yellow* kelimesinin sonundaki ow da böyledir: (YELou)."
+      },
+      {
+       "id": "i.2",
+       "lv": "*chalk* kelimesinde l harfi okunmaz: (ço:k). *white* kelimesinde h okunmaz: (wayt), *daughter* kelimesinde de gh okunmaz: (DO:ta)."
+      },
+      {
+       "id": "i.3",
+       "lv": "*young* kelimesinin sonunda yalnızca tek bir ng sesi vardır (yang), ama *younger* ve *youngest* kelimelerinde ondan sonra g de duyulur: (YANGga), (YANGgist)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Dilbilgisi",
+   "groups": [
+    {
+     "title": "Üstünlük derecesi",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Kısa sıfatlara -er eklenir. Uzun sıfatların önüne *more* (daha) konur. Karşılaştırma *than* (-den, -dan) ile yapılır."
+      },
+      {
+       "id": "g1.2",
+       "en": "tall — taller",
+       "lv": "uzun — daha uzun"
+      },
+      {
+       "id": "g1.3",
+       "en": "short — shorter",
+       "lv": "kısa, kısa boylu — daha kısa, daha kısa boylu"
+      },
+      {
+       "id": "g1.4",
+       "en": "big — bigger",
+       "lv": "büyük — daha büyük (g ikilenir)"
+      },
+      {
+       "id": "g1.5",
+       "en": "lazy — lazier",
+       "lv": "tembel — daha tembel (y harfi i olur)"
+      },
+      {
+       "id": "g1.6",
+       "en": "hard-working — more hard-working",
+       "lv": "çalışkan — daha çalışkan"
+      },
+      {
+       "id": "g1.7",
+       "en": "Max is shorter than me.",
+       "lv": "Max benden kısa."
+      },
+      {
+       "id": "g1.8",
+       "lv": "Konuşmada *than me* denir. *than I am* da denebilir — ikisi de “benden” demektir."
+      }
+     ]
+    },
+    {
+     "title": "Eşitlik: *as ... as*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Eşitlik *as ... as* (… kadar) ile söylenir. Sıfat temel biçiminde kalır."
+      },
+      {
+       "id": "g2.2",
+       "en": "Ivy is as tall as my cousin.",
+       "lv": "Ivy, erkek kuzenim kadar uzun boylu."
+      },
+      {
+       "id": "g2.3",
+       "en": "Ivy is as old as my cousin.",
+       "lv": "Ivy, erkek kuzenimle aynı yaşta."
+      },
+      {
+       "id": "g2.4",
+       "en": "Max is not as tall as Ralph.",
+       "lv": "Max, Ralph kadar uzun boylu değil."
+      }
+     ]
+    },
+    {
+     "title": "En üstünlük derecesi",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "En üstünlük derecesi *the* ve -est eki ile yapılır: *the tallest*. Uzun sıfatların önüne *the most* konur: *the most hard-working*."
+      },
+      {
+       "id": "g3.2",
+       "en": "Ella is the youngest.",
+       "lv": "En küçük olan Ella."
+      },
+      {
+       "id": "g3.3",
+       "en": "The grandmother is the oldest.",
+       "lv": "En yaşlı olan büyükanne."
+      }
+     ]
+    },
+    {
+     "title": "Yaş",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Türkçede “on yaşındayım” denir. İngilizcede de yaş için *have* değil, *am*, *is* veya *are* kullanılır."
+      },
+      {
+       "id": "g4.2",
+       "en": "I am ten years old.",
+       "lv": "Ben on yaşındayım."
+      },
+      {
+       "id": "g4.3",
+       "en": "Ivy is older than me.",
+       "lv": "Ivy benden büyük."
+      }
+     ]
+    },
+    {
+     "title": "Düzensiz karşılaştırma dereceleri",
+     "id": "g-irr",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "good — better — the best",
+       "lv": "iyi — daha iyi — en iyi"
+      },
+      {
+       "id": "g5.2",
+       "en": "bad — worse — the worst",
+       "lv": "kötü — daha kötü — en kötü"
+      },
+      {
+       "id": "g5.3",
+       "en": "much / many — more — the most",
+       "lv": "çok — daha çok — en çok"
+      },
+      {
+       "id": "g5.4",
+       "en": "little — less — the least",
+       "lv": "az — daha az — en az"
+      },
+      {
+       "id": "g5.5",
+       "en": "far — further — the furthest",
+       "lv": "uzak — daha uzak — en uzak"
+      }
+     ]
+    },
+    {
+     "title": "Renkler",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Renkler sıfattır ve İngilizcede, Türkçede olduğu gibi, değişmez: *the red flower* — kırmızı çiçek, *the red flowers* — kırmızı çiçekler."
+      },
+      {
+       "id": "g6.2",
+       "en": "What colour is the flower? It is red.",
+       "lv": "Çiçek ne renk? Kırmızı."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Çevir",
+   "intro": "İngilizce söyle. Cevap daha sonra kartta görünür.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kim daha büyük, sen mi, ben mi?",
+       "en": "Who is older, you or me?",
+       "also": [
+        "Who is older, you or I?",
+        "Who's older, you or me?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Sen benden büyüksün.",
+       "en": "You are older than me.",
+       "also": [
+        "You're older than me.",
+        "You are older than I am."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Yaşça en büyük kim?",
+       "en": "Who is the oldest?",
+       "also": [
+        "Who's the oldest?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Yaşça en büyük Paul.",
+       "en": "Paul is the oldest."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Adın ne?",
+       "en": "What is your name?",
+       "also": [
+        "What's your name?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Benim adım Peter.",
+       "en": "My name is Peter.",
+       "also": [
+        "My name's Peter.",
+        "I am called Peter."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Onun (erkek) adı ne?",
+       "en": "What is his name?",
+       "also": [
+        "What's his name?",
+        "What is he called?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Onun adı John.",
+       "en": "His name is John.",
+       "also": [
+        "His name's John.",
+        "He is called John."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Sizin adınız ne?",
+       "en": "What is your name?",
+       "also": [
+        "What's your name?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Siz kaç yaşındasınız?",
+       "en": "How old are you?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Ben 20 yaşındayım.",
+       "en": "I am twenty years old.",
+       "also": [
+        "I'm twenty years old.",
+        "I am twenty."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Max uzun boylu mu?",
+       "en": "Is Max tall?",
+       "also": [
+        "Is Max big?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Hayır, Max uzun boylu değil; Ralph daha uzun boylu.",
+       "en": "No, Max is not tall; Ralph is taller.",
+       "also": [
+        "No, Max isn't tall; Ralph is taller.",
+        "No, Max is not big; Ralph is bigger."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "En uzun boylu kim?",
+       "en": "Who is the tallest?",
+       "also": [
+        "Who's the tallest?",
+        "Who is the biggest?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "En uzun boylu Frank.",
+       "en": "Frank is the tallest.",
+       "also": [
+        "Frank is the biggest."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Anne kaç yaşında?",
+       "en": "How old is the mother?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Anne, babayla aynı yaşta.",
+       "en": "The mother is as old as the father."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Kaç kız kardeşin var?",
+       "en": "How many sisters do you have?",
+       "also": [
+        "How many sisters have you got?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Üç kız kardeşim var.",
+       "en": "I have three sisters.",
+       "also": [
+        "I've got three sisters."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Onların (kızların) adları ne?",
+       "en": "What are their names?",
+       "also": [
+        "What are they called?"
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Onların adları Ella, Martha ve Alice.",
+       "en": "Their names are Ella, Martha and Alice.",
+       "also": [
+        "They are called Ella, Martha and Alice."
+       ]
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Kaç erkek kardeşiniz var?",
+       "en": "How many brothers do you have?",
+       "also": [
+        "How many brothers have you got?"
+       ]
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Bir erkek kardeşim var.",
+       "en": "I have one brother.",
+       "also": [
+        "I have a brother.",
+        "I've got one brother."
+       ]
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Mürekkep ne renk?",
+       "en": "What colour is the ink?"
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "Siyah.",
+       "en": "It is black.",
+       "also": [
+        "It's black."
+       ]
+      },
+      {
+       "id": "t.26",
+       "type": "translate",
+       "lv": "Tebeşir ne renk?",
+       "en": "What colour is the chalk?"
+      },
+      {
+       "id": "t.27",
+       "type": "translate",
+       "lv": "Beyaz.",
+       "en": "It is white.",
+       "also": [
+        "It's white."
+       ]
+      },
+      {
+       "id": "t.28",
+       "type": "translate",
+       "lv": "Çiçekler ne renk?",
+       "en": "What colour are the flowers?"
+      },
+      {
+       "id": "t.29",
+       "type": "translate",
+       "lv": "Mavi, kırmızı, sarı ve beyaz.",
+       "en": "They are blue, red, yellow and white.",
+       "also": [
+        "They're blue, red, yellow and white."
+       ]
+      },
+      {
+       "id": "t.30",
+       "type": "translate",
+       "lv": "Erkek kardeş sağlıklı mı?",
+       "en": "Is the brother healthy?",
+       "also": [
+        "Is the brother well?"
+       ]
+      },
+      {
+       "id": "t.31",
+       "type": "translate",
+       "lv": "Evet, erkek kardeş sağlıklı ama kız kardeş hasta.",
+       "en": "Yes, the brother is healthy, but the sister is ill.",
+       "also": [
+        "Yes, the brother is well, but the sister is ill."
+       ]
+      },
+      {
+       "id": "t.32",
+       "type": "translate",
+       "lv": "Mutlu musunuz?",
+       "en": "Are you happy?"
+      },
+      {
+       "id": "t.33",
+       "type": "translate",
+       "lv": "Evet, mutluyuz, çünkü sağlıklıyız.",
+       "en": "Yes, we are happy because we are healthy.",
+       "also": [
+        "Yes, we're happy because we're healthy."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

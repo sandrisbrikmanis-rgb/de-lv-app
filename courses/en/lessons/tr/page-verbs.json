@@ -1,0 +1,717 @@
+{
+ "id": "pageVerbs",
+ "title": "Fiillerin temelleri",
+ "subtitle": "come, comes, coming; 1. ve 2. dersin fiilleri",
+ "intro": "1. ve 2. dersin fiilleri ile geniş ve şimdiki zaman biçimleri.",
+ "sections": [
+  {
+   "key": "formas",
+   "title": "En önemli üç biçim",
+   "groups": [
+    {
+     "title": "Temel biçim, -s ve -ing",
+     "items": [
+      {
+       "id": "r.0",
+       "lv": "İngilizce fiilin geniş ve şimdiki zamanda az biçimi vardır: temel biçim, -s ekli biçim ve -ing ekli biçim."
+      },
+      {
+       "id": "r.1",
+       "en": "I sing, you sing, we sing, they sing",
+       "lv": "temel biçim — hemen hemen bütün kişiler için"
+      },
+      {
+       "id": "r.2",
+       "en": "he sings, she sings, it sings",
+       "lv": "-s ekli biçim — yalnızca *he*, *she* ve *it* kelimelerinden sonra"
+      },
+      {
+       "id": "r.3",
+       "en": "I am singing",
+       "lv": "-ing ekli biçim — *am*, *is* veya *are* ile birlikte, tam şu anda olan şeyler için"
+      },
+      {
+       "id": "r.4",
+       "lv": "Bazı fiillere -es eklenir: *go* → *goes*, *do* → *does*. *goes* (gouz), *does* ise (daz) diye okunur."
+      },
+      {
+       "id": "r.5",
+       "lv": "Başka fiillerden sonra ve kelime listelerinde temel biçimin önünde çoğu zaman *to* bulunur: *to sing* — şarkı söylemek. Sözlükte *to* olmadan ara."
+      }
+     ]
+    },
+    {
+     "title": "*be* — olmak",
+     "id": "g-be",
+     "items": [
+      {
+       "id": "be.0",
+       "lv": "Yalnızca *be* fiilinin geniş zamanda üç farklı biçimi vardır: *am*, *is*, *are*. Bunları öğrenmek gerekir."
+      },
+      {
+       "id": "be.1",
+       "en": "I am",
+       "lv": "ben …-im"
+      },
+      {
+       "id": "be.2",
+       "en": "you are",
+       "lv": "sen …-sin"
+      },
+      {
+       "id": "be.3",
+       "en": "he / she / it is",
+       "lv": "o …-dir (erkek, kadın, eşya)"
+      },
+      {
+       "id": "be.4",
+       "en": "we are",
+       "lv": "biz …-iz"
+      },
+      {
+       "id": "be.5",
+       "en": "you are",
+       "lv": "siz …-siniz"
+      },
+      {
+       "id": "be.6",
+       "en": "they are",
+       "lv": "onlar …-dir"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l1",
+   "title": "1. dersin fiilleri",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v1.1",
+       "en": "come",
+       "lv": "gelmek",
+       "ipa": "kam"
+      },
+      {
+       "id": "v1.2",
+       "en": "go",
+       "lv": "gitmek",
+       "ipa": "gou"
+      },
+      {
+       "id": "v1.3",
+       "en": "stand",
+       "lv": "durmak, ayakta durmak",
+       "ipa": "ständ"
+      },
+      {
+       "id": "v1.4",
+       "en": "sing",
+       "lv": "şarkı söylemek",
+       "ipa": "sing"
+      }
+     ]
+    },
+    {
+     "title": "*come*",
+     "id": "g-come",
+     "items": [
+      {
+       "id": "come.1",
+       "en": "I come",
+       "lv": "ben gelirim"
+      },
+      {
+       "id": "come.2",
+       "en": "you come",
+       "lv": "sen gelirsin"
+      },
+      {
+       "id": "come.3",
+       "en": "he / she comes",
+       "lv": "o gelir"
+      },
+      {
+       "id": "come.4",
+       "en": "we come",
+       "lv": "biz geliriz"
+      },
+      {
+       "id": "come.5",
+       "en": "you come",
+       "lv": "siz gelirsiniz"
+      },
+      {
+       "id": "come.6",
+       "en": "they come",
+       "lv": "onlar gelir"
+      }
+     ]
+    },
+    {
+     "title": "*go*",
+     "id": "g-go",
+     "items": [
+      {
+       "id": "go.1",
+       "en": "I go",
+       "lv": "ben giderim"
+      },
+      {
+       "id": "go.2",
+       "en": "you go",
+       "lv": "sen gidersin"
+      },
+      {
+       "id": "go.3",
+       "en": "he / she goes",
+       "lv": "o gider"
+      },
+      {
+       "id": "go.4",
+       "en": "we go",
+       "lv": "biz gideriz"
+      },
+      {
+       "id": "go.5",
+       "en": "you go",
+       "lv": "siz gidersiniz"
+      },
+      {
+       "id": "go.6",
+       "en": "they go",
+       "lv": "onlar gider"
+      }
+     ]
+    },
+    {
+     "title": "*stand*",
+     "id": "g-stand",
+     "items": [
+      {
+       "id": "stand.1",
+       "en": "I stand",
+       "lv": "ben ayakta dururum"
+      },
+      {
+       "id": "stand.2",
+       "en": "you stand",
+       "lv": "sen ayakta durursun"
+      },
+      {
+       "id": "stand.3",
+       "en": "he / she stands",
+       "lv": "o ayakta durur"
+      },
+      {
+       "id": "stand.4",
+       "en": "we stand",
+       "lv": "biz ayakta dururuz"
+      },
+      {
+       "id": "stand.5",
+       "en": "you stand",
+       "lv": "siz ayakta durursunuz"
+      },
+      {
+       "id": "stand.6",
+       "en": "they stand",
+       "lv": "onlar ayakta durur"
+      }
+     ]
+    },
+    {
+     "title": "*sing*",
+     "id": "g-sing",
+     "items": [
+      {
+       "id": "sing.1",
+       "en": "I sing",
+       "lv": "ben şarkı söylerim"
+      },
+      {
+       "id": "sing.2",
+       "en": "you sing",
+       "lv": "sen şarkı söylersin"
+      },
+      {
+       "id": "sing.3",
+       "en": "he / she sings",
+       "lv": "o şarkı söyler"
+      },
+      {
+       "id": "sing.4",
+       "en": "we sing",
+       "lv": "biz şarkı söyleriz"
+      },
+      {
+       "id": "sing.5",
+       "en": "you sing",
+       "lv": "siz şarkı söylersiniz"
+      },
+      {
+       "id": "sing.6",
+       "en": "they sing",
+       "lv": "onlar şarkı söyler"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "2. dersin fiilleri",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v2.1",
+       "en": "play",
+       "lv": "oynamak; oyun oynamak",
+       "ipa": "pley"
+      },
+      {
+       "id": "v2.2",
+       "en": "work",
+       "lv": "çalışmak",
+       "ipa": "wö:k"
+      },
+      {
+       "id": "v2.3",
+       "en": "ask",
+       "lv": "sormak",
+       "ipa": "a:sk"
+      },
+      {
+       "id": "v2.4",
+       "en": "answer",
+       "lv": "cevap vermek",
+       "ipa": "A:Nsa"
+      },
+      {
+       "id": "v2.5",
+       "en": "do sums",
+       "lv": "hesap yapmak",
+       "ipa": "du: samz"
+      },
+      {
+       "id": "v2.6",
+       "en": "draw",
+       "lv": "resim çizmek",
+       "ipa": "dro:"
+      },
+      {
+       "id": "v2.7",
+       "en": "do",
+       "lv": "yapmak",
+       "ipa": "du:"
+      }
+     ]
+    },
+    {
+     "title": "*play*",
+     "id": "g-play",
+     "items": [
+      {
+       "id": "play.1",
+       "en": "I play",
+       "lv": "ben oynarım"
+      },
+      {
+       "id": "play.2",
+       "en": "you play",
+       "lv": "sen oynarsın"
+      },
+      {
+       "id": "play.3",
+       "en": "he / she plays",
+       "lv": "o oynar"
+      },
+      {
+       "id": "play.4",
+       "en": "we play",
+       "lv": "biz oynarız"
+      },
+      {
+       "id": "play.5",
+       "en": "you play",
+       "lv": "siz oynarsınız"
+      },
+      {
+       "id": "play.6",
+       "en": "they play",
+       "lv": "onlar oynar"
+      }
+     ]
+    },
+    {
+     "title": "*work*",
+     "id": "g-work",
+     "items": [
+      {
+       "id": "work.1",
+       "en": "I work",
+       "lv": "ben çalışırım"
+      },
+      {
+       "id": "work.2",
+       "en": "you work",
+       "lv": "sen çalışırsın"
+      },
+      {
+       "id": "work.3",
+       "en": "he / she works",
+       "lv": "o çalışır"
+      },
+      {
+       "id": "work.4",
+       "en": "we work",
+       "lv": "biz çalışırız"
+      },
+      {
+       "id": "work.5",
+       "en": "you work",
+       "lv": "siz çalışırsınız"
+      },
+      {
+       "id": "work.6",
+       "en": "they work",
+       "lv": "onlar çalışır"
+      }
+     ]
+    },
+    {
+     "title": "*ask*",
+     "id": "g-ask",
+     "items": [
+      {
+       "id": "ask.1",
+       "en": "I ask",
+       "lv": "ben sorarım"
+      },
+      {
+       "id": "ask.2",
+       "en": "you ask",
+       "lv": "sen sorarsın"
+      },
+      {
+       "id": "ask.3",
+       "en": "he / she asks",
+       "lv": "o sorar"
+      },
+      {
+       "id": "ask.4",
+       "en": "we ask",
+       "lv": "biz sorarız"
+      },
+      {
+       "id": "ask.5",
+       "en": "you ask",
+       "lv": "siz sorarsınız"
+      },
+      {
+       "id": "ask.6",
+       "en": "they ask",
+       "lv": "onlar sorar"
+      }
+     ]
+    },
+    {
+     "title": "*answer*",
+     "id": "g-answer",
+     "items": [
+      {
+       "id": "answer.1",
+       "en": "I answer",
+       "lv": "ben cevap veririm"
+      },
+      {
+       "id": "answer.2",
+       "en": "you answer",
+       "lv": "sen cevap verirsin"
+      },
+      {
+       "id": "answer.3",
+       "en": "he / she answers",
+       "lv": "o cevap verir"
+      },
+      {
+       "id": "answer.4",
+       "en": "we answer",
+       "lv": "biz cevap veririz"
+      },
+      {
+       "id": "answer.5",
+       "en": "you answer",
+       "lv": "siz cevap verirsiniz"
+      },
+      {
+       "id": "answer.6",
+       "en": "they answer",
+       "lv": "onlar cevap verir"
+      }
+     ]
+    },
+    {
+     "title": "*do sums*",
+     "id": "g-sums",
+     "items": [
+      {
+       "id": "sums.1",
+       "en": "I do sums",
+       "lv": "ben hesap yaparım"
+      },
+      {
+       "id": "sums.2",
+       "en": "you do sums",
+       "lv": "sen hesap yaparsın"
+      },
+      {
+       "id": "sums.3",
+       "en": "he / she does sums",
+       "lv": "o hesap yapar"
+      },
+      {
+       "id": "sums.4",
+       "en": "we do sums",
+       "lv": "biz hesap yaparız"
+      },
+      {
+       "id": "sums.5",
+       "en": "you do sums",
+       "lv": "siz hesap yaparsınız"
+      },
+      {
+       "id": "sums.6",
+       "en": "they do sums",
+       "lv": "onlar hesap yapar"
+      }
+     ]
+    },
+    {
+     "title": "*draw*",
+     "id": "g-draw",
+     "items": [
+      {
+       "id": "draw.1",
+       "en": "I draw",
+       "lv": "ben resim çizerim"
+      },
+      {
+       "id": "draw.2",
+       "en": "you draw",
+       "lv": "sen resim çizersin"
+      },
+      {
+       "id": "draw.3",
+       "en": "he / she draws",
+       "lv": "o resim çizer"
+      },
+      {
+       "id": "draw.4",
+       "en": "we draw",
+       "lv": "biz resim çizeriz"
+      },
+      {
+       "id": "draw.5",
+       "en": "you draw",
+       "lv": "siz resim çizersiniz"
+      },
+      {
+       "id": "draw.6",
+       "en": "they draw",
+       "lv": "onlar resim çizer"
+      }
+     ]
+    },
+    {
+     "title": "*do*",
+     "id": "g-do",
+     "items": [
+      {
+       "id": "do.1",
+       "en": "I do",
+       "lv": "ben yaparım"
+      },
+      {
+       "id": "do.2",
+       "en": "you do",
+       "lv": "sen yaparsın"
+      },
+      {
+       "id": "do.3",
+       "en": "he / she does",
+       "lv": "o yapar"
+      },
+      {
+       "id": "do.4",
+       "en": "we do",
+       "lv": "biz yaparız"
+      },
+      {
+       "id": "do.5",
+       "en": "you do",
+       "lv": "siz yaparsınız"
+      },
+      {
+       "id": "do.6",
+       "en": "they do",
+       "lv": "onlar yapar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ing",
+   "title": "Tam şu anda ne oluyor?",
+   "groups": [
+    {
+     "title": "*play* fiilinin -ing ekli biçimi",
+     "id": "g-ing",
+     "items": [
+      {
+       "id": "i.0",
+       "lv": "Şu anda olan şeyler için *am*, *is* veya *are* + -ing ekli fiil kullanılır. Türkçede buna -yor ekli şimdiki zaman karşılık gelir."
+      },
+      {
+       "id": "i.1",
+       "en": "I am playing",
+       "lv": "ben (şimdi) oynuyorum"
+      },
+      {
+       "id": "i.2",
+       "en": "you are playing",
+       "lv": "sen (şimdi) oynuyorsun"
+      },
+      {
+       "id": "i.3",
+       "en": "he / she is playing",
+       "lv": "o (şimdi) oynuyor"
+      },
+      {
+       "id": "i.4",
+       "en": "we are playing",
+       "lv": "biz (şimdi) oynuyoruz"
+      },
+      {
+       "id": "i.5",
+       "en": "you are playing",
+       "lv": "siz (şimdi) oynuyorsunuz"
+      },
+      {
+       "id": "i.6",
+       "en": "they are playing",
+       "lv": "onlar (şimdi) oynuyor"
+      }
+     ]
+    },
+    {
+     "title": "1. ve 2. dersin bütün fiilleri -ing ile",
+     "items": [
+      {
+       "id": "i2.1",
+       "en": "coming, going, standing, singing",
+       "lv": "gelmek, gitmek, ayakta durmak, şarkı söylemek"
+      },
+      {
+       "id": "i2.2",
+       "en": "playing, working, asking, answering",
+       "lv": "oynamak, çalışmak, sormak, cevap vermek"
+      },
+      {
+       "id": "i2.3",
+       "en": "doing sums, drawing, doing",
+       "lv": "hesap yapmak, resim çizmek, yapmak"
+      },
+      {
+       "id": "i2.4",
+       "lv": "Kelime sonundaki sessiz e, -ing ekinden önce düşer: *come* → *coming*. Ama: *be* → *being*, *see* → *seeing*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pagatne",
+   "title": "Geçmiş zaman biçimleri",
+   "groups": [
+    {
+     "title": "Düzensiz fiiller",
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Sözlükte düzensiz bir fiilin üç biçimi verilir: temel biçim, geçmiş zaman ve geçmiş zaman ortacı. Bunları birlikte öğrenmek gerekir, ama ilk derslerde henüz gerekli değildir."
+      },
+      {
+       "id": "p.1",
+       "en": "come — came — come",
+       "lv": "gelmek"
+      },
+      {
+       "id": "p.2",
+       "en": "go — went — gone",
+       "lv": "gitmek"
+      },
+      {
+       "id": "p.3",
+       "en": "stand — stood — stood",
+       "lv": "durmak, ayakta durmak"
+      },
+      {
+       "id": "p.4",
+       "en": "sing — sang — sung",
+       "lv": "şarkı söylemek"
+      },
+      {
+       "id": "p.5",
+       "en": "draw — drew — drawn",
+       "lv": "resim çizmek"
+      },
+      {
+       "id": "p.6",
+       "en": "do — did — done",
+       "lv": "yapmak"
+      },
+      {
+       "id": "p.7",
+       "en": "be — was / were — been",
+       "lv": "olmak"
+      }
+     ]
+    },
+    {
+     "title": "Düzenli fiiller",
+     "items": [
+      {
+       "id": "p2.0",
+       "lv": "Düzenli fiile geçmiş zamanda -ed eklenir ve iki geçmiş zaman biçimi aynıdır."
+      },
+      {
+       "id": "p2.1",
+       "en": "play — played — played",
+       "lv": "oynamak"
+      },
+      {
+       "id": "p2.2",
+       "en": "work — worked — worked",
+       "lv": "çalışmak"
+      },
+      {
+       "id": "p2.3",
+       "en": "ask — asked — asked",
+       "lv": "sormak"
+      },
+      {
+       "id": "p2.4",
+       "en": "answer — answered — answered",
+       "lv": "cevap vermek"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

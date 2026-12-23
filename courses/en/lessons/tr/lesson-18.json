@@ -1,0 +1,861 @@
+{
+ "id": "lesson18",
+ "title": "Ders 18",
+ "subtitle": "nereye? / nerede?, to / into / onto, in / on / at",
+ "intro": "On sekizinci ders: where? (nereye? ve nerede?), to, into, onto ve in, on, at edatları.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Metin / Okuma",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Where are you going?",
+       "lv": "Nereye gidiyorsun?"
+      },
+      {
+       "id": "d.2",
+       "en": "I am going to the table.",
+       "lv": "Masanın yanına gidiyorum."
+      },
+      {
+       "id": "d.3",
+       "en": "Where are you standing?",
+       "lv": "Nerede duruyorsun?"
+      },
+      {
+       "id": "d.4",
+       "en": "I am standing at the table.",
+       "lv": "Masanın yanında duruyorum."
+      },
+      {
+       "id": "d.5",
+       "en": "What are you carrying?",
+       "lv": "Ne taşıyorsun?"
+      },
+      {
+       "id": "d.6",
+       "en": "I am carrying a basket of apples.",
+       "lv": "İçinde elmalar olan bir sepet taşıyorum."
+      },
+      {
+       "id": "d.7",
+       "en": "Where are you putting the basket?",
+       "lv": "Sepeti nereye koyuyorsun?"
+      },
+      {
+       "id": "d.8",
+       "en": "I am putting the basket on the bench.",
+       "lv": "Sepeti bankın üstüne koyuyorum."
+      },
+      {
+       "id": "d.9",
+       "en": "Where is the basket?",
+       "lv": "Sepet nerede duruyor?"
+      },
+      {
+       "id": "d.10",
+       "en": "The basket is on the bench.",
+       "lv": "Sepet bankın üstünde duruyor."
+      },
+      {
+       "id": "d.11",
+       "en": "There is a small basket on the floor.",
+       "lv": "Yerde küçük bir sepet var."
+      },
+      {
+       "id": "d.12",
+       "en": "Where are you putting the ten apples?",
+       "lv": "On elmayı nereye koyuyorsun?"
+      },
+      {
+       "id": "d.13",
+       "en": "I am putting the ten apples into the small basket.",
+       "lv": "On elmayı küçük sepete koyuyorum."
+      },
+      {
+       "id": "d.14",
+       "en": "Where are the apples?",
+       "lv": "Elmalar nerede?"
+      },
+      {
+       "id": "d.15",
+       "en": "The apples are in the small basket.",
+       "lv": "Elmalar küçük sepette."
+      },
+      {
+       "id": "d.16",
+       "en": "There is a bucket of water on the floor.",
+       "lv": "Yerde bir kova su var."
+      },
+      {
+       "id": "d.17",
+       "en": "Pour the water into the jug!",
+       "lv": "Suyu sürahiye dök!"
+      },
+      {
+       "id": "d.18",
+       "en": "Where are you pouring the water?",
+       "lv": "Suyu nereye döküyorsun?"
+      },
+      {
+       "id": "d.19",
+       "en": "I am pouring the water into the jug.",
+       "lv": "Suyu sürahiye döküyorum."
+      },
+      {
+       "id": "d.20",
+       "en": "Where is the water now?",
+       "lv": "Su şimdi nerede?"
+      },
+      {
+       "id": "d.21",
+       "en": "The water is in the jug now.",
+       "lv": "Su şimdi sürahide."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Kelimeler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "where … (to)?",
+       "lv": "nereye?",
+       "ipa": "wea … (tu)"
+      },
+      {
+       "id": "v.2",
+       "en": "where?",
+       "lv": "nerede?",
+       "ipa": "wea"
+      },
+      {
+       "id": "v.3",
+       "en": "carry",
+       "lv": "taşımak",
+       "ipa": "KÄri"
+      },
+      {
+       "id": "v.4",
+       "en": "I carry",
+       "lv": "ben taşırım",
+       "ipa": "ay KÄri"
+      },
+      {
+       "id": "v.5",
+       "en": "you carry",
+       "lv": "sen taşırsın",
+       "ipa": "yu: KÄri"
+      },
+      {
+       "id": "v.6",
+       "en": "he / she carries",
+       "lv": "o taşır",
+       "ipa": "hi: / şi: KÄriz"
+      },
+      {
+       "id": "v.7",
+       "en": "the basket",
+       "lv": "sepet",
+       "ipa": "dhı BA:skit"
+      },
+      {
+       "id": "v.8",
+       "en": "the baskets",
+       "lv": "sepetler",
+       "ipa": "dhı BA:skits"
+      },
+      {
+       "id": "v.9",
+       "en": "the small basket",
+       "lv": "küçük sepet",
+       "ipa": "dhı smo:l BA:skit"
+      },
+      {
+       "id": "v.10",
+       "en": "put",
+       "lv": "koymak",
+       "ipa": "put"
+      },
+      {
+       "id": "v.11",
+       "en": "I put",
+       "lv": "ben koyarım",
+       "ipa": "ay put"
+      },
+      {
+       "id": "v.12",
+       "en": "put in, put into",
+       "lv": "içine koymak, sokmak",
+       "ipa": "put in, put İNtu"
+      },
+      {
+       "id": "v.13",
+       "en": "the water",
+       "lv": "su",
+       "ipa": "dhı WO:ta"
+      },
+      {
+       "id": "v.14",
+       "en": "pour",
+       "lv": "dökmek",
+       "ipa": "po:"
+      },
+      {
+       "id": "v.15",
+       "en": "the jug",
+       "lv": "sürahi",
+       "ipa": "dhı cag"
+      },
+      {
+       "id": "v.16",
+       "en": "the jugs",
+       "lv": "sürahiler",
+       "ipa": "dhı cagz"
+      },
+      {
+       "id": "v.17",
+       "en": "now",
+       "lv": "şimdi",
+       "ipa": "nau"
+      },
+      {
+       "id": "v.18",
+       "en": "at, by",
+       "lv": "yanında, bitişiğinde",
+       "ipa": "ät, bay"
+      },
+      {
+       "id": "v.19",
+       "en": "in",
+       "lv": "içinde, -de/-da (nerede?)",
+       "ipa": "in"
+      },
+      {
+       "id": "v.27",
+       "en": "into",
+       "lv": "içine, -e/-a (nereye?)",
+       "ipa": "İNtu"
+      },
+      {
+       "id": "v.20",
+       "en": "on, onto",
+       "lv": "üstünde, üstüne",
+       "ipa": "on, ONtu"
+      },
+      {
+       "id": "v.21",
+       "en": "to",
+       "lv": "-e/-a, -e doğru (yön)",
+       "ipa": "tu"
+      },
+      {
+       "id": "v.22",
+       "en": "the table",
+       "lv": "masa",
+       "ipa": "dhı TEYbl"
+      },
+      {
+       "id": "v.23",
+       "en": "the bench",
+       "lv": "bank",
+       "ipa": "dhı benç"
+      },
+      {
+       "id": "v.24",
+       "en": "the floor",
+       "lv": "yer, zemin",
+       "ipa": "dhı flo:"
+      },
+      {
+       "id": "v.25",
+       "en": "the bucket",
+       "lv": "kova",
+       "ipa": "dhı BAkit"
+      },
+      {
+       "id": "v.26",
+       "en": "the school bag",
+       "lv": "okul çantası",
+       "ipa": "dhı sku:l bäg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Dilbilgisi",
+   "groups": [
+    {
+     "title": "Nereye? ve nerede? — *where?*",
+     "id": "g-where",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "İngilizcede *where?* hem “nereye?” hem “nerede?” demektir. Farkı fiil ve edat gösterir: yön için *to*, *into*, *onto*, yer için *in*, *on*, *at*."
+      },
+      {
+       "id": "g1.2",
+       "lv": "“Nereye?” İngilizcede “nerede?” ile aynı biçimde sorulur: *Where are you going?* — Nereye gidiyorsun? Konuşmada bazen sonda *to* duyulur, ama bunu söylememek daha iyidir."
+      }
+     ]
+    },
+    {
+     "title": "Nereye? — *to*",
+     "id": "g-to",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Fiil bir yön gösteriyorsa (bir yere gitmek, gelmek, koşmak) *to* kullanılır."
+      },
+      {
+       "id": "g2.1",
+       "en": "I am going to the table.",
+       "lv": "Masanın yanına gidiyorum."
+      },
+      {
+       "id": "g2.2",
+       "en": "The children are going to the forest.",
+       "lv": "Çocuklar ormana gidiyor."
+      },
+      {
+       "id": "g2.3",
+       "en": "The farmer is going to the kitchen.",
+       "lv": "Çiftçi kadın mutfağa gidiyor."
+      }
+     ]
+    },
+    {
+     "title": "Nerede? — *in*, *on*, *at*",
+     "id": "g-in",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Fiil bir yerde bulunmayı gösteriyorsa *in* (içinde), *on* (üstünde) veya *at* (yanında) kullanılır."
+      },
+      {
+       "id": "g3.1",
+       "en": "The basket is on the bench.",
+       "lv": "Sepet bankın üstünde duruyor."
+      },
+      {
+       "id": "g3.2",
+       "en": "The apples are in the small basket.",
+       "lv": "Elmalar küçük sepette."
+      },
+      {
+       "id": "g3.3",
+       "en": "I am standing at the table.",
+       "lv": "Masanın yanında duruyorum."
+      }
+     ]
+    },
+    {
+     "title": "Koymak, içine koymak, içine dökmek",
+     "id": "g-put",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Bir şey içeri giriyorsa *into*, bir şeyin üstüne konuyorsa *onto* denir. *put* fiilinden sonra çoğu zaman *in* ve *on* yeterlidir."
+      },
+      {
+       "id": "g4.2",
+       "en": "I am putting the basket on the bench.",
+       "lv": "Sepeti bankın üstüne koyuyorum."
+      },
+      {
+       "id": "g4.3",
+       "en": "I am pouring the water into the jug.",
+       "lv": "Suyu sürahiye döküyorum."
+      },
+      {
+       "id": "g4.4",
+       "en": "I am putting the exercise books into the school bag.",
+       "lv": "Defterleri çantaya koyuyorum."
+      },
+      {
+       "id": "g4.5",
+       "en": "The dog is jumping onto the bench.",
+       "lv": "Köpek bankın üstüne atlıyor."
+      }
+     ]
+    },
+    {
+     "title": "*at*, *by* ve *on top of*",
+     "id": "g-by",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "at the table",
+       "lv": "masanın yanında"
+      },
+      {
+       "id": "g5.2",
+       "en": "by the tree",
+       "lv": "ağacın yanında"
+      },
+      {
+       "id": "g5.3",
+       "en": "on top of the wardrobe",
+       "lv": "dolabın üstünde"
+      },
+      {
+       "id": "g5.4",
+       "lv": "*by* “yanında, bitişiğinde” demektir. *on top of* bir şeyin en üstte olduğunu açıkça söylemek gerektiğinde kullanılır."
+      }
+     ]
+    },
+    {
+     "title": "“Nereye?” sorusuyla kullanılan fiiller",
+     "id": "g-virz",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "Bu fiiller çoğu zaman yön gösterir: onlardan sonra *to*, *into* veya *onto* gelir."
+      },
+      {
+       "id": "g6.1",
+       "en": "go",
+       "lv": "gitmek"
+      },
+      {
+       "id": "g6.2",
+       "en": "come",
+       "lv": "gelmek"
+      },
+      {
+       "id": "g6.3",
+       "en": "run",
+       "lv": "koşmak"
+      },
+      {
+       "id": "g6.4",
+       "en": "fly",
+       "lv": "uçmak"
+      },
+      {
+       "id": "g6.5",
+       "en": "jump",
+       "lv": "zıplamak, atlamak"
+      },
+      {
+       "id": "g6.6",
+       "en": "climb",
+       "lv": "yukarı çıkmak"
+      }
+     ]
+    },
+    {
+     "title": "“Nerede?” sorusuyla kullanılan fiiller",
+     "id": "g-vieta",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Bu fiiller çoğu zaman yer gösterir: onlardan sonra *in*, *on* veya *at* gelir."
+      },
+      {
+       "id": "g7.1",
+       "en": "be",
+       "lv": "olmak, bulunmak"
+      },
+      {
+       "id": "g7.2",
+       "en": "work",
+       "lv": "çalışmak"
+      },
+      {
+       "id": "g7.3",
+       "en": "live",
+       "lv": "yaşamak"
+      },
+      {
+       "id": "g7.4",
+       "en": "sit",
+       "lv": "oturmak, oturur durumda olmak"
+      },
+      {
+       "id": "g7.5",
+       "en": "play",
+       "lv": "oynamak"
+      },
+      {
+       "id": "g7.6",
+       "en": "stand",
+       "lv": "durmak, ayakta durmak"
+      }
+     ]
+    },
+    {
+     "title": "*to* olmadan",
+     "id": "g-home",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "*home* (eve), *here* (buraya) ve *there* (oraya) kelimelerinden önce yön için *to* kullanılmaz: *I am going home.* — Eve gidiyorum. *Come here!* — Buraya gel!"
+      }
+     ]
+    },
+    {
+     "title": "Madde adları",
+     "id": "g-viela",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Madde adları genellikle artikelsiz kullanılır."
+      },
+      {
+       "id": "g9.2",
+       "en": "I drink milk.",
+       "lv": "Süt içerim."
+      },
+      {
+       "id": "g9.3",
+       "en": "There is water in the bucket.",
+       "lv": "Kovada su var."
+      },
+      {
+       "id": "g9.4",
+       "lv": "Bir maddenin belirli bir miktarından söz ediliyorsa *the* kullanılır."
+      },
+      {
+       "id": "g9.5",
+       "en": "I am pouring the water into the jug.",
+       "lv": "Suyu sürahiye döküyorum."
+      },
+      {
+       "id": "g9.6",
+       "lv": "Bir kap, içindekiyle birlikte *of* ile söylenir: *a basket of apples* — bir sepet elma, *a bucket of water* — bir kova su."
+      }
+     ]
+    },
+    {
+     "title": "*in* + yer ve Türkçe karşılığı",
+     "id": "g-lok",
+     "items": [
+      {
+       "id": "g10.1",
+       "lv": "*in* + yer Türkçede çoğu zaman -de/-da ekiyle söylenir."
+      },
+      {
+       "id": "g10.2",
+       "en": "in the bucket",
+       "lv": "kovada"
+      },
+      {
+       "id": "g10.3",
+       "en": "in the room",
+       "lv": "odada"
+      }
+     ]
+    },
+    {
+     "title": "*put* ve *carry*",
+     "id": "g-putf",
+     "items": [
+      {
+       "id": "g11.0",
+       "lv": "*put* -ing ekinden önce t harfini ikiler: *putting*. *carry* kelimesinde *he* ve *she* kelimelerinden sonra y yerine ie yazılır: *he carries*."
+      },
+      {
+       "id": "g11.1",
+       "en": "I put",
+       "lv": "ben koyarım"
+      },
+      {
+       "id": "g11.2",
+       "en": "you put",
+       "lv": "sen koyarsın"
+      },
+      {
+       "id": "g11.3",
+       "en": "he / she puts",
+       "lv": "o koyar"
+      },
+      {
+       "id": "g11.4",
+       "en": "we put",
+       "lv": "biz koyarız"
+      },
+      {
+       "id": "g11.5",
+       "en": "you put",
+       "lv": "siz koyarsınız"
+      },
+      {
+       "id": "g11.6",
+       "en": "they put",
+       "lv": "onlar koyar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Telaffuz",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "*where* kelimesinde h harfi okunmaz: *where* (wea)."
+      },
+      {
+       "id": "i.2",
+       "lv": "*put* kelimesindeki u harfi u gibi, *jug* ve *bucket* kelimelerindeki u ise kısa a gibi okunur: *put* (put), *jug* (cag), *bucket* (BAkit)."
+      },
+      {
+       "id": "i.3",
+       "lv": "j harfi Türkçe c gibi okunur: *jug* (cag), *jump* (camp)."
+      },
+      {
+       "id": "i.4",
+       "lv": "*pour* kelimesindeki our harfleri uzun o: gibi okunur: *pour* (po:)."
+      },
+      {
+       "id": "i.5",
+       "lv": "*climb* kelimesinin sonundaki b okunmaz: *climb* (klaym)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Alıştırma",
+   "intro": "Nereye gidiyor? — *to*. Nereye koyuyor? — *on*. Nerede? — *in*, *on*, *at* veya *by*. Soruyu cevapla.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "Where is the girl going? (the forest, the garden, the meadow, the yard) → The girl is going to the forest, to the garden, to the meadow, to the yard.",
+       "lv": "soru → cevap"
+      },
+      {
+       "id": "u.2",
+       "en": "Where is she playing? (the forest, the garden, the meadow, the yard) → She is playing in the forest, in the garden, in the meadow, in the yard.",
+       "lv": "soru → cevap"
+      },
+      {
+       "id": "u.3",
+       "en": "Where is the farmer going? (the kitchen, the room, the hall, the cellar) → The farmer is going to the kitchen, to the room, to the hall, to the cellar.",
+       "lv": "soru → cevap"
+      },
+      {
+       "id": "u.4",
+       "en": "Where is she working? (the kitchen, the room, the hall, the cellar) → She is working in the kitchen, in the room, in the hall, in the cellar.",
+       "lv": "soru → cevap"
+      },
+      {
+       "id": "u.5",
+       "en": "Where are you putting the plate? (the bench, the chair, the table, the windowsill) → I am putting the plate on the bench, on the chair, on the table, on the windowsill.",
+       "lv": "soru → cevap"
+      },
+      {
+       "id": "u.6",
+       "en": "Where is the plate? (the bench, the chair, the table, the windowsill) → The plate is on the bench, on the chair, on the table, on the windowsill.",
+       "lv": "soru → cevap"
+      },
+      {
+       "id": "u.7",
+       "en": "Where is the man going? (this window, that table, the wall, the tree) → The man is going to this window, to that table, to the wall, to the tree.",
+       "lv": "soru → cevap"
+      },
+      {
+       "id": "u.8",
+       "en": "Where is the man standing? (this window, that table, the wall, the tree) → The man is standing at this window, at that table, by the wall, by the tree.",
+       "lv": "soru → cevap"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Çevir",
+   "intro": "İngilizce söyle. Cevap daha sonra kartta görünür.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Hademe nereye gidiyor?",
+       "en": "Where is the caretaker going?",
+       "also": [
+        "Where's the caretaker going?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Odaya gidiyor.",
+       "en": "He is going into the room.",
+       "also": [
+        "He's going into the room.",
+        "He is going to the room."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Nerede çalışıyor?",
+       "en": "Where is he working?",
+       "also": [
+        "Where's he working?",
+        "Where does he work?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Odada çalışıyor.",
+       "en": "He is working in the room.",
+       "also": [
+        "He's working in the room.",
+        "He works in the room."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Adam bankı pencerenin yanına koyuyor.",
+       "en": "The man is putting the bench by the window.",
+       "also": [
+        "The man is putting the bench at the window.",
+        "The man is putting the bench next to the window."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Bank pencerenin yanında duruyor.",
+       "en": "The bench is by the window.",
+       "also": [
+        "The bench is at the window.",
+        "The bench is next to the window."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Çocuklar ormana gidiyor.",
+       "en": "The children are going to the forest.",
+       "also": [
+        "The children are going into the forest."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Ormanda orman meyvesi topluyorlar.",
+       "en": "They are picking berries in the forest.",
+       "also": [
+        "They're picking berries in the forest."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Ormanda çok orman meyvesi buluyorlar.",
+       "en": "They are finding a lot of berries in the forest.",
+       "also": [
+        "They're finding a lot of berries in the forest.",
+        "They find a lot of berries in the forest.",
+        "They find many berries in the forest."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Anne sepeti dolabın üstüne koyuyor.",
+       "en": "The mother is putting the basket on top of the wardrobe.",
+       "also": [
+        "The mother is putting the basket on the wardrobe."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Sepet dolabın üstünde duruyor.",
+       "en": "The basket is on top of the wardrobe.",
+       "also": [
+        "The basket is on the wardrobe."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Öğrenci defterleri çantaya koyuyor.",
+       "en": "The pupil is putting the exercise books into the school bag.",
+       "also": [
+        "The pupil is putting the exercise books in the school bag.",
+        "The pupil is putting his exercise books into his school bag."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Defterler nerede?",
+       "en": "Where are the exercise books?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Defterler şimdi çantada.",
+       "en": "The exercise books are in the school bag now.",
+       "also": [
+        "The exercise books are now in the school bag.",
+        "Now the exercise books are in the school bag."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Öğretmen nereye gidiyor?",
+       "en": "Where is the teacher going?",
+       "also": [
+        "Where's the teacher going?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Sınıfa gidiyor.",
+       "en": "He is going into the classroom.",
+       "also": [
+        "He's going into the classroom.",
+        "He is going to the classroom."
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Öğretmen nerede oturuyor?",
+       "en": "Where is the teacher sitting?",
+       "also": [
+        "Where's the teacher sitting?"
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Öğretmen sınıfta oturuyor.",
+       "en": "The teacher is sitting in the classroom."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

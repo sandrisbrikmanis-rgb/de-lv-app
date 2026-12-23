@@ -1,0 +1,102 @@
+{
+ "d.2": {
+  "en": "Who is standing and answering? The student is standing and answering."
+ },
+ "d.3": {
+  "en": "How is the student answering? The student is answering well."
+ },
+ "d.4": {
+  "en": "Who is the teacher praising? The teacher is praising the student."
+ },
+ "d.5": {
+  "en": "What is the student like? The student is small."
+ },
+ "d.6": {
+  "en": "Is the student small or big? He is small."
+ },
+ "d.7": {
+  "en": "Who is the teacher asking? She is asking the student."
+ },
+ "d.8": {
+  "en": "How is the student answering? She is answering badly."
+ },
+ "d.9": {
+  "en": "What is the teacher doing? She is scolding the student."
+ },
+ "d.10": {
+  "en": "The student is not small; she is big."
+ },
+ "v.2": {
+  "ipa": "äsk"
+ },
+ "v.3": {
+  "ipa": "dhı Tİ:çır"
+ },
+ "v.7": {
+  "en": "the student",
+  "ipa": "dhı STU:dnt"
+ },
+ "v.11": {
+  "ipa": "hö:r"
+ },
+ "v.14": {
+  "ipa": "o:r"
+ },
+ "v.17": {
+  "ipa": "dhı MAdhır"
+ },
+ "v.19": {
+  "ipa": "dhı FA:dhır"
+ },
+ "i.1": {
+  "lv": "İki heceli isimlerde genellikle birinci hece vurgulanır: *teacher* (Tİ:çır), *student* (STU:dnt), *mother* (MAdhır)."
+ },
+ "i.2": {
+  "lv": "ch harfleri genellikle Türkçe ç gibi okunur: *teacher* (Tİ:çır), *child* (çayld)."
+ },
+ "i.3": {
+  "lv": "*mother* ve *father* kelimelerindeki th titreşimli okunur: (MAdhır), (FA:dhır). Sondaki -er kısa ve vurgusuzdur, r Amerikan telaffuzunda duyulur."
+ },
+ "g1.4": {
+  "en": "Who is the teacher praising? — The student."
+ },
+ "g4.3": {
+  "en": "The teacher is asking the student."
+ },
+ "g5.3": {
+  "en": "the student"
+ },
+ "g6.1": {
+  "lv": "*well* ve *badly* bir işin nasıl yapıldığını anlatır: *She answers well.* — İyi cevap verir. *good* ve *bad* ise birinin veya bir şeyin nasıl olduğunu anlatır: *a good student* — iyi bir öğrenci. Türkçede ikisi için de “iyi” ve “kötü” denir."
+ },
+ "t.6": {
+  "en": "The teacher is asking the student.",
+  "also": [
+   "The teacher asks the student."
+  ]
+ },
+ "t.7": {
+  "en": "How is the student answering?",
+  "also": [
+   "How does the student answer?"
+  ]
+ },
+ "t.8": {
+  "en": "The student is answering badly.",
+  "also": [
+   "The student answers badly."
+  ]
+ },
+ "t.9": {
+  "en": "Is the student answering badly?",
+  "also": [
+   "Does the student answer badly?"
+  ]
+ },
+ "t.10": {
+  "en": "No, the student is not answering badly; she is answering well.",
+  "also": [
+   "No, the student isn't answering badly; she's answering well."
+  ]
+ }
+}

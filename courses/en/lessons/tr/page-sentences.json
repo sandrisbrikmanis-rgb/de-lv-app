@@ -1,0 +1,352 @@
+{
+ "id": "pageSentences",
+ "title": "Cümle yapısı",
+ "subtitle": "Kelime sırası, soru, not",
+ "intro": "İngilizce cümlede kelime sırası kesindir: önce işi yapan, sonra fiil, sonra diğer ögeler. Soru ve olumsuzluk için yardımcı fiil gerekir: *am*, *is*, *are* veya *do*, *does*.",
+ "sections": [
+  {
+   "key": "kartiba",
+   "title": "Kelime sırası",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.0",
+       "lv": "Kim yapıyor? + fiil + neyi? + nerede? veya ne zaman? İngilizcede isimler, Türkçedeki gibi ek alarak kimin neyi yaptığını göstermez, bu yüzden kelimelerin yeri serbestçe değiştirilemez."
+      },
+      {
+       "id": "k.1",
+       "en": "Mary is singing.",
+       "lv": "Mary şarkı söylüyor."
+      },
+      {
+       "id": "k.2",
+       "en": "Paul is drawing a house.",
+       "lv": "Paul bir ev çiziyor."
+      },
+      {
+       "id": "k.3",
+       "en": "Paul sees Mary.",
+       "lv": "Paul Mary'yi görüyor."
+      },
+      {
+       "id": "k.4",
+       "en": "Mary sees Paul.",
+       "lv": "Mary Paul'ü görüyor."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautajums",
+   "title": "*am*, *is*, *are* ile soru",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "j.0",
+       "lv": "*am*, *is* veya *are* işi yapanın önüne geçer. İngilizcede Türkçedeki “mi” gibi ayrı bir soru kelimesi yoktur."
+      },
+      {
+       "id": "j.1",
+       "en": "You are coming.",
+       "lv": "Sen geliyorsun."
+      },
+      {
+       "id": "j.2",
+       "en": "Are you coming?",
+       "lv": "Geliyor musun?"
+      },
+      {
+       "id": "j.3",
+       "en": "He is singing.",
+       "lv": "O (erkek) şarkı söylüyor."
+      },
+      {
+       "id": "j.4",
+       "en": "Is he singing?",
+       "lv": "O (erkek) şarkı söylüyor mu?"
+      },
+      {
+       "id": "j.5",
+       "en": "Are you standing? Yes, I am standing.",
+       "lv": "Ayakta mı duruyorsun? Evet, ayakta duruyorum."
+      },
+      {
+       "id": "j.6",
+       "en": "Are you going? Yes, we are going.",
+       "lv": "Siz gidiyor musunuz? Evet, gidiyoruz."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "do",
+   "title": "*do*, *does* ile soru",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.0",
+       "lv": "Geniş zamanda (sık sık, her zaman, genel olarak) soru *do* ile, kişi *he*, *she* veya *it* ise *does* ile başlar. O zaman fiil -s almaz."
+      },
+      {
+       "id": "d.1",
+       "en": "You sing.",
+       "lv": "Sen şarkı söylersin."
+      },
+      {
+       "id": "d.2",
+       "en": "Do you sing?",
+       "lv": "Sen şarkı söyler misin?"
+      },
+      {
+       "id": "d.3",
+       "en": "He works.",
+       "lv": "O (erkek) çalışır."
+      },
+      {
+       "id": "d.4",
+       "en": "Does he work?",
+       "lv": "O (erkek) çalışır mı?"
+      },
+      {
+       "id": "d.5",
+       "lv": "*am*, *is*, *are* ve *do*, *does* aynı soruda birlikte kullanılmaz: *Are you singing?* veya *Do you sing?*"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "persona",
+   "title": "Kişi atlanamaz",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.0",
+       "lv": "Türkçede yalnızca “Şarkı söylüyorum” denebilir. İngilizcede *I*, *you*, *he* … söylenmelidir (emir dışında), çünkü fiilin biçimi kişiyi göstermez."
+      },
+      {
+       "id": "i.1",
+       "en": "I am singing.",
+       "lv": "Şarkı söylüyorum."
+      },
+      {
+       "id": "i.2",
+       "en": "Are you coming?",
+       "lv": "Geliyor musun?"
+      },
+      {
+       "id": "i.3",
+       "en": "He is singing, but she is working.",
+       "lv": "O (erkek) şarkı söylüyor ama o (kadın) çalışıyor."
+      },
+      {
+       "id": "i.4",
+       "en": "It is raining.",
+       "lv": "Yağmur yağıyor. Burada da *it* gerekir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautvardi",
+   "title": "Soru kelimesiyle sorular",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "q.0",
+       "lv": "Soru kelimesi (*what*, *who*, *where* …) en başta durur. Ondan sonra diğer sorulardaki sıra aynıdır."
+      },
+      {
+       "id": "q.1",
+       "en": "What are you doing?",
+       "lv": "Ne yapıyorsun?"
+      },
+      {
+       "id": "q.2",
+       "en": "What is he doing?",
+       "lv": "O (erkek) ne yapıyor?"
+      },
+      {
+       "id": "q.3",
+       "en": "What is she doing?",
+       "lv": "O (kadın) ne yapıyor?"
+      },
+      {
+       "id": "q.4",
+       "en": "What are they doing?",
+       "lv": "Onlar ne yapıyor?"
+      },
+      {
+       "id": "q.5",
+       "en": "Where do you work?",
+       "lv": "Nerede çalışırsın?"
+      },
+      {
+       "id": "q.6",
+       "en": "Who is singing?",
+       "lv": "Kim şarkı söylüyor?"
+      },
+      {
+       "id": "q.7",
+       "lv": "*who* “kim?” anlamındaysa *do* ve *does* gerekmez: *Who works here?* — Burada kim çalışır?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "noliegums",
+   "title": "*not* ile olumsuzluk",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.0",
+       "lv": "*not*, *am*, *is*, *are* kelimelerinden sonra gelir. Geniş zamanda fiilden önce *do not* veya *does not* denir."
+      },
+      {
+       "id": "n.1",
+       "en": "I am not playing.",
+       "lv": "Ben (şimdi) oynamıyorum."
+      },
+      {
+       "id": "n.2",
+       "en": "Paul is not asking.",
+       "lv": "Paul sormuyor."
+      },
+      {
+       "id": "n.3",
+       "en": "He is not coming.",
+       "lv": "O gelmiyor."
+      },
+      {
+       "id": "n.4",
+       "en": "They are not singing.",
+       "lv": "Onlar şarkı söylemiyor."
+      },
+      {
+       "id": "n.5",
+       "en": "I do not play.",
+       "lv": "Ben (genel olarak) oynamam."
+      },
+      {
+       "id": "n.6",
+       "en": "He does not work here.",
+       "lv": "O (erkek) burada çalışmaz."
+      },
+      {
+       "id": "n.7",
+       "lv": "Konuşmada kısaca şöyle denir: *isn't*, *aren't*, *don't*, *doesn't*. *I am not* farklı kısaltılır: *I'm not*."
+      },
+      {
+       "id": "n.8",
+       "lv": "“Hayır” *no*, “değil” ve -me/-ma eki ise *not* demektir: *Are you playing? No, I am not playing.* — Oynuyor musun? Hayır, oynamıyorum."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "isi",
+   "title": "Kısa cevaplar",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.0",
+       "lv": "İngilizcede çoğu zaman kısa cevap verilir, ama yalnızca *yes* veya *no* ile değil. Kişi ve yardımcı fiil tekrarlanır."
+      },
+      {
+       "id": "a.1",
+       "en": "Are you coming? Yes, I am.",
+       "lv": "Geliyor musun? Evet."
+      },
+      {
+       "id": "a.2",
+       "en": "Is he working? No, he is not.",
+       "lv": "O (erkek) çalışıyor mu? Hayır."
+      },
+      {
+       "id": "a.3",
+       "en": "Do you sing? Yes, I do.",
+       "lv": "Şarkı söyler misin? Evet."
+      },
+      {
+       "id": "a.4",
+       "en": "Does she draw? No, she does not.",
+       "lv": "O (kadın) resim çizer mi? Hayır."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "2. dersten cümleler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "en": "Are you playing? No, I am not playing; I am working.",
+       "lv": "Oynuyor musun? Hayır, oynamıyorum, çalışıyorum."
+      },
+      {
+       "id": "t.2",
+       "en": "Paul is not asking; he is working.",
+       "lv": "Paul sormuyor, çalışıyor."
+      },
+      {
+       "id": "t.3",
+       "en": "Are you working? No, I am not working; I am singing.",
+       "lv": "Çalışıyor musun? Hayır, çalışmıyorum, şarkı söylüyorum."
+      },
+      {
+       "id": "t.4",
+       "en": "What is Paul doing? He is playing.",
+       "lv": "Paul ne yapıyor? Oynuyor."
+      },
+      {
+       "id": "t.5",
+       "en": "What is Mary doing? She is singing.",
+       "lv": "Mary ne yapıyor? Şarkı söylüyor."
+      },
+      {
+       "id": "t.6",
+       "en": "Paul is playing, but Mary is singing.",
+       "lv": "Paul oynuyor, ama Mary şarkı söylüyor."
+      },
+      {
+       "id": "t.7",
+       "en": "Are you singing? No, we are not singing; we are working.",
+       "lv": "Şarkı mı söylüyorsunuz? Hayır, şarkı söylemiyoruz, çalışıyoruz."
+      },
+      {
+       "id": "t.8",
+       "en": "What are Paul and Mary doing? They are asking. They are not answering.",
+       "lv": "Paul ve Mary ne yapıyor? Soruyorlar. Cevap vermiyorlar."
+      },
+      {
+       "id": "t.9",
+       "en": "Who is working? We are working. We are doing sums and drawing.",
+       "lv": "Kim çalışıyor? Biz çalışıyoruz. Hesap yapıyoruz ve resim çiziyoruz."
+      },
+      {
+       "id": "t.10",
+       "en": "They are coming, asking, answering, working, playing, singing and going.",
+       "lv": "Geliyorlar, soruyorlar, cevap veriyorlar, çalışıyorlar, oynuyorlar, şarkı söylüyorlar ve gidiyorlar."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

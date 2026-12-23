@@ -1,0 +1,620 @@
+{
+ "id": "lesson9",
+ "title": "Ders 9",
+ "subtitle": "Birden çok eşya, this / that, tekil ve çoğul",
+ "intro": "Dokuzuncu ders: isimlerin çoğulu, this, that, these ve those işaret zamirleri, alıştırmalar ve çeviri.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Diyaloglar / cümleler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "There are several exercise books here.",
+       "lv": "Burada birkaç defter var."
+      },
+      {
+       "id": "d.2",
+       "en": "There are several pencils over there.",
+       "lv": "Orada birkaç kurşun kalem var."
+      },
+      {
+       "id": "d.3",
+       "en": "I take an exercise book.",
+       "lv": "Bir defter alıyorum."
+      },
+      {
+       "id": "d.4",
+       "en": "I open the exercise book.",
+       "lv": "Defteri açıyorum."
+      },
+      {
+       "id": "d.5",
+       "en": "I also take a pencil.",
+       "lv": "Bir kurşun kalem de alıyorum."
+      },
+      {
+       "id": "d.6",
+       "en": "I sharpen the pencil.",
+       "lv": "Kurşun kalemin ucunu açıyorum."
+      },
+      {
+       "id": "d.7",
+       "en": "I sit down and write slowly.",
+       "lv": "Yerime oturuyorum ve yavaş yazıyorum."
+      },
+      {
+       "id": "d.8",
+       "en": "I write fast.",
+       "lv": "Hızlı yazıyorum."
+      },
+      {
+       "id": "d.9",
+       "en": "I am no longer writing.",
+       "lv": "Artık yazmıyorum."
+      },
+      {
+       "id": "d.10",
+       "en": "I close the exercise book.",
+       "lv": "Defteri kapatıyorum."
+      },
+      {
+       "id": "d.11",
+       "en": "I put down the pencil.",
+       "lv": "Kurşun kalemi bırakıyorum."
+      },
+      {
+       "id": "d.12",
+       "en": "I am sitting calmly.",
+       "lv": "Sakin sakin oturuyorum."
+      },
+      {
+       "id": "d.13",
+       "en": "This letter is long.",
+       "lv": "Bu mektup uzun."
+      },
+      {
+       "id": "d.14",
+       "en": "This book is thick.",
+       "lv": "Bu kitap kalın."
+      },
+      {
+       "id": "d.15",
+       "en": "This bowl is clean.",
+       "lv": "Bu kâse temiz."
+      },
+      {
+       "id": "d.16",
+       "en": "These letters are long.",
+       "lv": "Bu mektuplar uzun."
+      },
+      {
+       "id": "d.17",
+       "en": "That letter is short.",
+       "lv": "O mektup kısa."
+      },
+      {
+       "id": "d.18",
+       "en": "That book is thin.",
+       "lv": "O kitap ince."
+      },
+      {
+       "id": "d.19",
+       "en": "That bowl is dirty.",
+       "lv": "O kâse kirli."
+      },
+      {
+       "id": "d.20",
+       "en": "Those letters are short.",
+       "lv": "O mektuplar kısa."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Kelimeler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "several",
+       "lv": "birkaç, çeşitli",
+       "ipa": "SEVrıl"
+      },
+      {
+       "id": "v.2",
+       "en": "also",
+       "lv": "de, da",
+       "ipa": "O:Lsou"
+      },
+      {
+       "id": "v.3",
+       "en": "slowly",
+       "lv": "yavaş",
+       "ipa": "SLOUli"
+      },
+      {
+       "id": "v.4",
+       "en": "fast",
+       "lv": "hızlı",
+       "ipa": "fa:st"
+      },
+      {
+       "id": "v.5",
+       "en": "more",
+       "lv": "daha, daha çok",
+       "ipa": "mo:"
+      },
+      {
+       "id": "v.6",
+       "en": "no longer",
+       "lv": "artık değil, artık … -me/-ma",
+       "ipa": "nou LONGga"
+      },
+      {
+       "id": "v.7",
+       "en": "close",
+       "lv": "kapatmak",
+       "ipa": "klouz"
+      },
+      {
+       "id": "v.8",
+       "en": "I close",
+       "lv": "kapatırım",
+       "ipa": "ay klouz"
+      },
+      {
+       "id": "v.9",
+       "en": "calmly",
+       "lv": "sakince",
+       "ipa": "KA:Mli"
+      },
+      {
+       "id": "v.10",
+       "en": "this",
+       "lv": "bu",
+       "ipa": "dhis"
+      },
+      {
+       "id": "v.11",
+       "en": "that",
+       "lv": "şu, o (daha uzaktaki)",
+       "ipa": "dhät"
+      },
+      {
+       "id": "v.11a",
+       "en": "these",
+       "lv": "bunlar; bu (çoğul isimle)",
+       "ipa": "dhi:z"
+      },
+      {
+       "id": "v.11b",
+       "en": "those",
+       "lv": "şunlar, onlar; şu, o (çoğul isimle, daha uzaktaki)",
+       "ipa": "dhouz"
+      },
+      {
+       "id": "v.12",
+       "en": "the letter",
+       "lv": "mektup",
+       "ipa": "dhı LEta"
+      },
+      {
+       "id": "v.13",
+       "en": "the letters",
+       "lv": "mektuplar",
+       "ipa": "dhı LEtaz"
+      },
+      {
+       "id": "v.14",
+       "en": "long",
+       "lv": "uzun",
+       "ipa": "long"
+      },
+      {
+       "id": "v.15",
+       "en": "short",
+       "lv": "kısa",
+       "ipa": "şo:t"
+      },
+      {
+       "id": "v.16",
+       "en": "clean",
+       "lv": "temiz",
+       "ipa": "kli:n"
+      },
+      {
+       "id": "v.17",
+       "en": "dirty",
+       "lv": "kirli",
+       "ipa": "DÖ:ti"
+      },
+      {
+       "id": "v.18",
+       "lv": "*calmly* (KA:Mli) kelimesindeki l harfi okunmaz."
+      },
+      {
+       "id": "v.19",
+       "lv": "*letter* (LEta) ve *dirty* (DÖ:ti) kelimelerindeki t harfi açıkça okunur, ama r duyulmaz."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Dilbilgisi",
+   "groups": [
+    {
+     "title": "İşaret zamirleri",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "*this* (bu) yakındaki şeyi, *that* (şu, o) daha uzaktaki şeyi gösterir. Türkçede olduğu gibi cinsiyet ayrımı yoktur: *this* bütün isimlerle aynıdır. Çoğulda *this* yerine *these*, *that* yerine *those* kullanılır."
+      },
+      {
+       "id": "g1.2",
+       "en": "this — these",
+       "lv": "bu — bunlar"
+      },
+      {
+       "id": "g1.3",
+       "en": "that — those",
+       "lv": "şu, o — şunlar, onlar"
+      },
+      {
+       "id": "g1.4",
+       "lv": "Ünlünün uzunluğuna dikkat et: *this* (dhis) kısa i ile, *these* (dhi:z) uzun i: ile okunur."
+      }
+     ]
+    },
+    {
+     "title": "Tekil",
+     "id": "g-vsk",
+     "items": [
+      {
+       "id": "g2.1",
+       "en": "this pencil",
+       "lv": "bu kurşun kalem"
+      },
+      {
+       "id": "g2.2",
+       "en": "that rubber",
+       "lv": "o silgi"
+      },
+      {
+       "id": "g2.3",
+       "en": "this exercise book",
+       "lv": "bu defter"
+      },
+      {
+       "id": "g2.4",
+       "lv": "Fiilden sonra biçim değişmez: *I take this pencil.* — Bu kurşun kalemi alıyorum."
+      }
+     ]
+    },
+    {
+     "title": "Çoğul",
+     "id": "g-dsk",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "these pencils",
+       "lv": "bu kurşun kalemler"
+      },
+      {
+       "id": "g3.2",
+       "en": "those rubbers",
+       "lv": "o silgiler"
+      },
+      {
+       "id": "g3.3",
+       "en": "these exercise books",
+       "lv": "bu defterler"
+      },
+      {
+       "id": "g3.4",
+       "lv": "Çoğulda hem iki kelime hem de fiil değişir: *This letter is long.* — *These letters are long.* Türkçede ise isimden önceki “bu” değişmez."
+      }
+     ]
+    },
+    {
+     "title": "Artikel kullanılmaz",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "İsmin önünde *this*, *that*, *these*, *those*, *many*, *several*, *some* veya bir sayı varsa genellikle artikel kullanılmaz. Belirli şeylerden söz ediliyorsa *all* kelimesinden sonra çoğu zaman *the* gelir."
+      },
+      {
+       "id": "g4.2",
+       "en": "many exercise books, several children, some books",
+       "lv": "birçok defter, birkaç çocuk, bazı kitaplar"
+      },
+      {
+       "id": "g4.3",
+       "en": "this pupil, that girl, this window, those knives",
+       "lv": "bu öğrenci, o kız, bu pencere, o bıçaklar"
+      },
+      {
+       "id": "g4.4",
+       "en": "all the pencils",
+       "lv": "bütün kurşun kalemler"
+      }
+     ]
+    },
+    {
+     "title": "*close* — kapatmak",
+     "id": "g-cerrar",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "I close",
+       "lv": "kapatırım"
+      },
+      {
+       "id": "g5.2",
+       "en": "you close",
+       "lv": "sen kapatırsın"
+      },
+      {
+       "id": "g5.3",
+       "en": "he / she closes",
+       "lv": "o kapatır"
+      },
+      {
+       "id": "g5.4",
+       "en": "we close",
+       "lv": "biz kapatırız"
+      },
+      {
+       "id": "g5.5",
+       "en": "you close",
+       "lv": "siz kapatırsınız"
+      },
+      {
+       "id": "g5.6",
+       "en": "they close",
+       "lv": "onlar kapatır"
+      },
+      {
+       "id": "g5.7",
+       "lv": "*closes* biçimi iki heceyle okunur: (KLOUziz)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Alıştırma",
+   "intro": "Cümleyi değiştir: 1) o, 2) biz, 3) isim çoğul.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "I take an exercise book. → He takes an exercise book. → We take an exercise book. → I take some exercise books.",
+       "lv": "ben → o → biz → çoğul isim"
+      },
+      {
+       "id": "u.2",
+       "en": "I open the exercise book. → He opens the exercise book. → We open the exercise book. → I open the exercise books.",
+       "lv": "ben → o → biz → çoğul isim"
+      },
+      {
+       "id": "u.3",
+       "en": "I also take a pencil. → He also takes a pencil. → We also take a pencil. → I also take some pencils.",
+       "lv": "ben → o → biz → çoğul isim"
+      },
+      {
+       "id": "u.4",
+       "en": "I sharpen the pencil. → He sharpens the pencil. → We sharpen the pencil. → I sharpen the pencils.",
+       "lv": "ben → o → biz → çoğul isim"
+      },
+      {
+       "id": "u.5",
+       "en": "I sit down and write slowly. → He sits down and writes slowly. → We sit down and write slowly.",
+       "lv": "ben → o → biz (cümlede isim yok)"
+      },
+      {
+       "id": "u.6",
+       "en": "I write fast. → He writes fast. → We write fast.",
+       "lv": "ben → o → biz (cümlede isim yok)"
+      },
+      {
+       "id": "u.7",
+       "en": "I close the exercise book. → He closes the exercise book. → We close the exercise book. → I close the exercise books.",
+       "lv": "ben → o → biz → çoğul isim"
+      },
+      {
+       "id": "u.8",
+       "en": "I put down the pencil. → He puts down the pencil. → We put down the pencil. → I put down the pencils.",
+       "lv": "ben → o → biz → çoğul isim"
+      },
+      {
+       "id": "u.9",
+       "en": "I am sitting calmly. → He is sitting calmly. → We are sitting calmly.",
+       "lv": "ben → o → biz (cümlede isim yok)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Çevir",
+   "intro": "İngilizce söyle. Cevap daha sonra kartta görünür.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kız yerine oturuyor ve bir mektup yazıyor.",
+       "en": "The girl sits down and writes a letter.",
+       "also": [
+        "The girl is sitting down and writing a letter."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Mektup kısa mı?",
+       "en": "Is the letter short?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Hayır, mektup kısa değil, uzun.",
+       "en": "No, the letter is not short; it is long.",
+       "also": [
+        "No, the letter isn't short; it's long."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Ne yapıyorsunuz?",
+       "en": "What are you doing?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Oturuyoruz ve okuyoruz.",
+       "en": "We are sitting and reading.",
+       "also": [
+        "We're sitting and reading."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Paul, otur ve oku!",
+       "en": "Paul, sit down and read!"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Öğretmenim, oturun ve okuyun!",
+       "en": "Sir, sit down and read!"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Çocuklar nasıl yazar?",
+       "en": "How do the children write?",
+       "also": [
+        "How are the children writing?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Hızlı mı yoksa yavaş mı yazarlar?",
+       "en": "Do they write fast or slowly?",
+       "also": [
+        "Do they write quickly or slowly?",
+        "Are they writing fast or slowly?",
+        "Are they writing quickly or slowly?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Çok yavaş yazarlar.",
+       "en": "They write very slowly.",
+       "also": [
+        "They are writing very slowly.",
+        "They're writing very slowly."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Bu tabak nasıl?",
+       "en": "What is this plate like?",
+       "also": [
+        "What's this plate like?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Bu tabak temiz değil, kirli.",
+       "en": "This plate is not clean; it is dirty.",
+       "also": [
+        "This plate isn't clean; it's dirty."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Mektuplar uzun mu yoksa kısa mı?",
+       "en": "Are the letters long or short?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Anna, bu kurşun kalemin ucunu aç!",
+       "en": "Anna, sharpen this pencil!"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Öğretmenim, lütfen bu kurşun kalemin ucunu açın!",
+       "en": "Sir, please sharpen this pencil!",
+       "also": [
+        "Sir, sharpen this pencil, please!"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "O kurşun kalemi bırak!",
+       "en": "Put down that pencil!",
+       "also": [
+        "Put that pencil down!"
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Pencereyi kapat!",
+       "en": "Close the window!",
+       "also": [
+        "Shut the window!"
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Kız sonunda ne yapıyor?",
+       "en": "What does the girl finally do?",
+       "also": [
+        "What is the girl finally doing?",
+        "What's the girl finally doing?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Pencereyi kapatıyor ve dışarı çıkıyor.",
+       "en": "She closes the window and goes out.",
+       "also": [
+        "She closes the window and goes outside.",
+        "She shuts the window and goes out.",
+        "She is closing the window and going out.",
+        "She's closing the window and going out."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
