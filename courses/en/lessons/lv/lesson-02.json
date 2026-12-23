@@ -12,17 +12,17 @@
      "items": [
       {
        "id": "d.1",
-       "en": "Are you playing? No, I am not playing, I am working.",
+       "en": "Are you playing? No, I am not playing; I am working.",
        "lv": "Vai tu spēlē? Nē, es nespēlēju, es strādāju."
       },
       {
        "id": "d.2",
-       "en": "Paul is not asking, he is working.",
+       "en": "Paul is not asking; he is working.",
        "lv": "Pols nejautā, viņš strādā."
       },
       {
        "id": "d.3",
-       "en": "Are you working? No, I am not working, I am singing.",
+       "en": "Are you working? No, I am not working; I am singing.",
        "lv": "Vai tu strādā? Nē, es nestrādāju, es dziedu."
       },
       {
@@ -42,7 +42,7 @@
       },
       {
        "id": "d.7",
-       "en": "Are you singing? No, we are not singing, we are working.",
+       "en": "Are you singing? No, we are not singing; we are working.",
        "lv": "Vai jūs dziedat? Nē, mēs nedziedam, mēs strādājam."
       },
       {
@@ -414,7 +414,7 @@
   {
    "key": "partulko",
    "title": "Pārtulko",
-   "intro": "Pasaki angliski. Kartītē pēc tam redzama atbilde.",
+   "intro": "Pasaki angliski, kas notiek tieši tagad. Kartītē pēc tam redzama atbilde.",
    "groups": [
     {
      "items": [
@@ -452,10 +452,10 @@
        "id": "t.5",
        "type": "translate",
        "lv": "Nē, viņš neatbild, viņš jautā.",
-       "en": "No, he is not answering, he is asking.",
+       "en": "No, he is not answering; he is asking.",
        "also": [
-        "No, he isn't answering, he's asking.",
-        "No, he's not answering, he's asking."
+        "No, he isn't answering; he's asking.",
+        "No, he's not answering; he's asking."
        ]
       },
       {
@@ -468,10 +468,10 @@
        "id": "t.7",
        "type": "translate",
        "lv": "Nē, viņi nedzied, viņi rēķina.",
-       "en": "No, they are not singing, they are doing sums.",
+       "en": "No, they are not singing; they are doing sums.",
        "also": [
-        "No, they aren't singing, they're doing sums.",
-        "No, they're not singing, they're doing sums."
+        "No, they aren't singing; they're doing sums.",
+        "No, they're not singing; they're doing sums."
        ]
       },
       {

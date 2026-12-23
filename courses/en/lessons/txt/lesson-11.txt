@@ -128,7 +128,7 @@ t t.3 | Kādas ir grāmatas? | What are the books like?
 t t.4 | Grāmatas ir biezas. | The books are thick.
 t t.5 | Millera kundze, vai Jums ir burtnīcas? | Mrs Miller, do you have any exercise books? | Mrs Miller, do you have exercise books? ;; Mrs Miller, have you got any exercise books?
 t t.6 | Man nav nevienas burtnīcas. | I do not have any exercise books. | I don't have any exercise books. ;; I have no exercise books. ;; I haven't got any exercise books.
-t t.7 | Frenkam nav neviena zīmuļa un nevienas dzēšgumijas. | Frank does not have a pencil or a rubber. | Frank doesn't have a pencil or a rubber. ;; Frank does not have any pencils or rubbers. ;; Frank has no pencil and no rubber.
+t t.7 | Frenkam nav neviena zīmuļa un nevienas dzēšgumijas. | Frank does not have a pencil or a rubber. | Frank doesn't have a pencil or a rubber. ;; Frank does not have any pencils or rubbers. ;; Frank has no pencil and no rubber. ;; Frank hasn't got a pencil or a rubber.
 t t.8 | Kāda ir istaba? | What is the room like? | What's the room like?
 t t.9 | Istaba ir liela, gaiša un silta. | The room is big, bright and warm. | The room is large, bright and warm.
 t t.10 | Vai tev ir rakstāmgalds? | Do you have a desk? | Have you got a desk?
@@ -142,4 +142,4 @@ t t.17 | Viņa raksta. | She is writing. | She's writing.
 t t.18 | Vai Frenks arī raksta? | Is Frank writing too? | Is Frank also writing?
 t t.19 | Nē, Frenks neraksta, viņš zīmē. | No, Frank is not writing; he is drawing. | No, Frank isn't writing; he's drawing.
 t t.20 | Vai viņi stāv? | Are they standing?
-t t.21 | Nē, viņi apsēžas un mācās. | No, they are sitting down and studying. | No, they're sitting down and studying.
+t t.21 | Nē, viņi apsēžas un mācās. | No, they are sitting down and studying. | No, they're sitting down and studying. ;; No, they sit down and study.

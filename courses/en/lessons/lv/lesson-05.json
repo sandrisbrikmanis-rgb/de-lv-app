@@ -57,7 +57,7 @@
       },
       {
        "id": "d.10",
-       "en": "The pupil is not small, she is big.",
+       "en": "The pupil is not small; she is big.",
        "lv": "Skolniece nav maza, viņa ir liela."
       },
       {
@@ -233,7 +233,7 @@
       },
       {
        "id": "g1.2",
-       "lv": "Angliski pēc cilvēkiem visos šajos gadījumos jautā *who?*, pēc priekšmetiem — *what?*."
+       "lv": "Angliski pēc cilvēkiem visos šajos gadījumos jautā *who?*, pēc priekšmetiem — *what?*. Oficiālā rakstu valodā „ko?” un „kam?” vietā var būt arī *whom?*."
       },
       {
        "id": "g1.3",
@@ -419,7 +419,7 @@
       {
        "id": "t.1",
        "type": "translate",
-       "lv": "Ko mīl tēvs?",
+       "lv": "Ko mīl tēvs? (cilvēku)",
        "en": "Who does the father love?",
        "also": [
         "Whom does the father love?"
@@ -428,11 +428,12 @@
       {
        "id": "t.2",
        "type": "translate",
-       "lv": "Ko slavē skolotāja?",
+       "lv": "Ko slavē skolotāja? (cilvēku)",
        "en": "Who is the teacher praising?",
        "also": [
         "Whom is the teacher praising?",
-        "Who's the teacher praising?"
+        "Who's the teacher praising?",
+        "Who does the teacher praise?"
        ]
       },
       {
@@ -453,11 +454,12 @@
       {
        "id": "t.5",
        "type": "translate",
-       "lv": "Ko peļ skolotājs?",
+       "lv": "Ko peļ skolotājs? (cilvēku)",
        "en": "Who is the teacher scolding?",
        "also": [
         "Whom is the teacher scolding?",
-        "Who's the teacher scolding?"
+        "Who's the teacher scolding?",
+        "Who does the teacher scold?"
        ]
       },
       {
@@ -500,9 +502,9 @@
        "id": "t.10",
        "type": "translate",
        "lv": "Nē, skolniece neatbild slikti, viņa atbild labi.",
-       "en": "No, the pupil is not answering badly, she is answering well.",
+       "en": "No, the pupil is not answering badly; she is answering well.",
        "also": [
-        "No, the pupil isn't answering badly, she's answering well."
+        "No, the pupil isn't answering badly; she's answering well."
        ]
       },
       {

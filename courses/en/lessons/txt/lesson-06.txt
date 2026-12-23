@@ -49,7 +49,7 @@ r v.11 | sits down | apsēžas | sits daun
 r v.12 | the key | atslēga | dhe kī
 r v.13 | the window | logs | dhe WINdou
 r v.14 | the board | tāfele | dhe bōd
-r v.15 | the garden | dārzs | dhe GĀdn
+r v.15 | the garden | dārzs | dhe GĀden
 r v.16 | the spoon | karote | dhe spūn
 r v.17 | count | skaitīt | kaunt
 r v.18 | the needle | adata | dhe NĪdl
@@ -139,7 +139,7 @@ t t.1 | Pols ņem zīmuli un zīmē. | Paul takes a pencil and draws. | Paul is 
 t t.2 | Ko viņš zīmē? | What is he drawing? | What's he drawing?
 t t.3 | Viņš zīmē spaini. | He is drawing a bucket. | He's drawing a bucket.
 t t.4 | Kas zīmē automašīnu? | Who is drawing a car? | Who's drawing a car?
-t t.5 | Meitene zīmē ragavas. | The girl is drawing a sledge.
+t t.5 | Meitene zīmē ragavas. | The girl is drawing a sledge. | The girl is drawing the sledge.
 t t.6 | Cik adatu ir šeit? | How many needles are there here? | How many needles are here?
 t t.7 | Šeit ir sešas adatas. | There are six needles here.
 t t.8 | Cik šķīvju? | How many plates?
@@ -151,8 +151,8 @@ t t.13 | Tie ir vāki. | These are lids. | They are lids. ;; They're lids. ;; Th
 t t.14 | Tas ir zīmulis. | This is a pencil. | It is a pencil. ;; It's a pencil. ;; That is a pencil. ;; That's a pencil.
 t t.15 | Tie ir zīmuļi. | These are pencils. | They are pencils. ;; They're pencils. ;; Those are pencils.
 t t.16 | Ko dara skolotājs? | What is the teacher doing? | What's the teacher doing?
-t t.17 | Skolotājs ņem nazi un uzsmailina zīmuli. | The teacher takes a knife and sharpens the pencil. | The teacher is taking a knife and sharpening the pencil.
-t t.18 | Kas tas ir? | What is this? | What's this? ;; What is that? ;; What's that?
+t t.17 | Skolotājs ņem nazi un uzsmailina zīmuli. | The teacher is taking a knife and sharpening the pencil. | The teacher takes a knife and sharpens the pencil. ;; The teacher is taking a knife and sharpening a pencil.
+t t.18 | Kas tas ir? | What is this? | What's this? ;; What is that? ;; What's that? ;; What is it?
 t t.19 | Tā ir pildspalva. | This is a pen. | It is a pen. ;; It's a pen. ;; That is a pen. ;; That's a pen.
 t t.20 | Kāda ir pildspalva? | What is the pen like? | What's the pen like?
 t t.21 | Pildspalva ir melna. | The pen is black.

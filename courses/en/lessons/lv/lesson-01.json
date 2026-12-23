@@ -320,7 +320,7 @@
      "items": [
       {
        "id": "g2.1",
-       "lv": "Parastajā tagadnē gandrīz visām personām ir pamatforma. Galotni -s pieliek tikai pēc *he*, *she* un *it*."
+       "lv": "Parastajā tagadnē gandrīz visām personām ir pamatforma. Galotni -s pieliek tikai tad, ja darītājs ir *he*, *she*, *it* vai viens cilvēks vai lieta: *he sings*, *Martha sings*."
       },
       {
        "id": "g2.2",
@@ -409,7 +409,7 @@
       },
       {
        "id": "g4.4",
-       "lv": "Parastajā tagadnē jautājumu sāk ar *do*, bet pēc *he* un *she* — ar *does*. Darbības vārds tad ir bez -s."
+       "lv": "Parastajā tagadnē jautājumu sāk ar *do*, bet, ja persona ir *he* vai *she*, — ar *does*. Darbības vārds tad ir bez -s."
       },
       {
        "id": "g4.5",
@@ -474,7 +474,7 @@
   {
    "key": "partulko",
    "title": "Pārtulko",
-   "intro": "Pasaki angliski. Kartītē pēc tam redzama atbilde.",
+   "intro": "Pasaki angliski, kas notiek tieši tagad. Kartītē pēc tam redzama atbilde.",
    "groups": [
     {
      "items": [

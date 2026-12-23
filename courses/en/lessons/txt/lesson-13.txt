@@ -56,7 +56,7 @@ r v.35 | turn | griezt, pagriezt | tēn
 r v.36 | to the left | pa kreisi | tu dhe left
 r v.37 | to the right | pa labi | tu dhe rait
 r v.38 | hold | turēt | hould
-r v.39 | straight | taisns | streit
+r v.39 | straight | taisns; taisni | streit
 r v.40 | breathe | elpot | brīdh
 r v.41 | deeply | dziļi | DĪPli
 S izruna | Izruna
@@ -138,7 +138,7 @@ r u.11 | I hold my head straight. → He holds his head straight. → We hold ou
 r u.12 | I breathe deeply. → He breathes deeply. → We breathe deeply. | es → viņš → mēs
 S partulko | Pārtulko | Pasaki angliski. Kartītē pēc tam redzama atbilde.
 G
-t t.1 | Cik cilvēkam ir roku? | How many arms does a person have?
+t t.1 | Cik cilvēkam ir roku? | How many arms does a person have? | How many arms has a person got?
 t t.2 | Cik tev ir kāju? | How many legs do you have? | How many legs have you got?
 t t.3 | Kāda ir galva? | What is the head like? | What's the head like?
 t t.4 | Kāds ir rumpis? | What is the torso like? | What's the torso like?
@@ -148,9 +148,9 @@ t t.7 | Roka ir maza, bet kāja ir liela. | The arm is small, but the leg is big
 t t.8 | Kur ir krūtis? | Where is the chest? | Where's the chest?
 t t.9 | Kur ir mugura? | Where is the back? | Where's the back?
 t t.10 | Krūtis ir priekšā, mugura ir aizmugurē. | The chest is in front; the back is behind.
-t t.11 | Cik pirkstu ir plaukstai? | How many fingers does the hand have? | How many fingers does a hand have?
+t t.11 | Cik pirkstu ir plaukstai? | How many fingers does the hand have? | How many fingers does a hand have? ;; How many fingers has the hand got?
 t t.12 | Plaukstai ir pieci pirksti. | The hand has five fingers. | A hand has five fingers.
-t t.13 | Cik pirkstu ir divām plaukstām? | How many fingers do two hands have?
+t t.13 | Cik pirkstu ir divām plaukstām? | How many fingers do two hands have? | How many fingers have two hands got?
 t t.14 | Divām plaukstām ir desmit pirkstu. | Two hands have ten fingers.
 t t.15 | Kas ir pirkstam? | What does the finger have? | What does a finger have?
 t t.16 | Pirkstam ir nags. | The finger has a nail. | A finger has a nail.

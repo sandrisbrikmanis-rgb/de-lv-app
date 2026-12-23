@@ -267,7 +267,7 @@
        "id": "v.15",
        "en": "the garden",
        "lv": "dārzs",
-       "ipa": "dhe GĀdn"
+       "ipa": "dhe GĀden"
       },
       {
        "id": "v.16",
@@ -756,7 +756,10 @@
        "id": "t.5",
        "type": "translate",
        "lv": "Meitene zīmē ragavas.",
-       "en": "The girl is drawing a sledge."
+       "en": "The girl is drawing a sledge.",
+       "also": [
+        "The girl is drawing the sledge."
+       ]
       },
       {
        "id": "t.6",
@@ -869,9 +872,10 @@
        "id": "t.17",
        "type": "translate",
        "lv": "Skolotājs ņem nazi un uzsmailina zīmuli.",
-       "en": "The teacher takes a knife and sharpens the pencil.",
+       "en": "The teacher is taking a knife and sharpening the pencil.",
        "also": [
-        "The teacher is taking a knife and sharpening the pencil."
+        "The teacher takes a knife and sharpens the pencil.",
+        "The teacher is taking a knife and sharpening a pencil."
        ]
       },
       {
@@ -882,7 +886,8 @@
        "also": [
         "What's this?",
         "What is that?",
-        "What's that?"
+        "What's that?",
+        "What is it?"
        ]
       },
       {

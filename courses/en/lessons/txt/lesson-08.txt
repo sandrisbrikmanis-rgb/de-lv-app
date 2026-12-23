@@ -6,9 +6,9 @@ r d.2 | The teacher greets the pupils and says, “Children, sit down!” | Skol
 r d.3 | The pupils sit down and take the books and the exercise books. | Skolnieki apsēžas un ņem grāmatas un burtnīcas.
 r d.4 | The teacher asks the pupils questions, but Paul speaks very quietly. | Skolotājs jautā skolniekiem, bet Pols runā ļoti klusi.
 r d.5 | The teacher says, “Paul, don't speak quietly, speak loudly!” | Skolotājs saka: „Pol, nerunā klusi, runā skaļi!”
-r d.6 | Now Paul is speaking loudly, all the pupils are speaking loudly. | Tagad Pols runā skaļi, visi skolnieki runā skaļi.
+r d.6 | Now Paul is speaking loudly; all the pupils are speaking loudly. | Tagad Pols runā skaļi, visi skolnieki runā skaļi.
 r d.7 | The teacher says, “Jack, take the book and read!” | Skolotājs saka: „Džek, ņem grāmatu un lasi!”
-r d.8 | Jack does not read well, he reads badly. | Džeks nelasa labi, viņš lasa slikti.
+r d.8 | Jack does not read well; he reads badly. | Džeks nelasa labi, viņš lasa slikti.
 r d.9 | Two pupils do not read loudly. They read quietly. | Divi skolnieki nelasa skaļi. Viņi lasa klusi.
 r d.10 | The teacher says, “Read loudly and clearly!” | Skolotājs saka: „Lasiet skaļi un skaidri!”
 r d.11 | Now all the pupils are reading loudly and clearly. | Tagad visi skolnieki lasa skaļi un skaidri.
@@ -21,7 +21,7 @@ r d.17 | This is the baker. There are many bakers here. | Tas ir maiznieks. Šei
 r d.18 | This is the tailor. These are the tailors. | Tas ir drēbnieks. Tie ir drēbnieki.
 r d.19 | This is the gardener. These are the gardeners. | Tas ir dārznieks. Tie ir dārznieki.
 r d.20 | This is a shoemaker. These are shoemakers. | Tas ir kurpnieks. Tie ir kurpnieki.
-n d.21 | Ja stāsta par notikumiem citu pēc cita, lieto parasto tagadni: *The teacher comes in. The pupils stand up.* Pie *now* — tagad — ir forma ar -ing: *Now Paul is speaking loudly.*
+n d.21 | Ja stāsta par notikumiem, kas notiek cits pēc cita, lieto parasto tagadni: *The teacher comes in. The pupils stand up.* Pie *now* — tagad — ir forma ar -ing: *Now Paul is speaking loudly.*
 S vardi | Vārdi
 G
 r v.1 | all | visi | ōl
@@ -143,6 +143,6 @@ t t.14 | Kas lasa skaļi? | Who is reading loudly? | Who's reading loudly? ;; Wh
 t t.15 | Skolniece lasa skaļi un skaidri. | The pupil is reading loudly and clearly. | The pupil reads loudly and clearly.
 t t.16 | Lasi labi! | Read well!
 t t.17 | Lasiet labi! | Read well!
-t t.18 | Džeks raksta labi, bet Anna raksta slikti. | Jack writes well, but Anna writes badly.
+t t.18 | Džeks raksta labi, bet Anna raksta slikti. | Jack writes well, but Anna writes badly. | Jack is writing well, but Anna is writing badly.
 t t.19 | Millera kundze, lūdzu, dziediet dziesmu! | Mrs Miller, please sing a song! | Mrs Miller, sing a song, please!
 t t.20 | Skolotāja kungs, lūdzu, sēdieties! | Sir, please sit down! | Please sit down, sir! ;; Sir, sit down, please!

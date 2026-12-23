@@ -10,7 +10,7 @@ r d.6 | Is the pupil small or big? He is small. | Vai skolnieks ir mazs vai liel
 r d.7 | Who is the teacher asking? She is asking the pupil. | Kam jautā skolotāja? Viņa jautā skolniecei.
 r d.8 | How is the pupil answering? She is answering badly. | Kā skolniece atbild? Viņa atbild slikti.
 r d.9 | What is the teacher doing? She is scolding the pupil. | Ko dara skolotāja? Viņa peļ skolnieci.
-r d.10 | The pupil is not small, she is big. | Skolniece nav maza, viņa ir liela.
+r d.10 | The pupil is not small; she is big. | Skolniece nav maza, viņa ir liela.
 r d.11 | A child is playing. The child is good. | Bērns spēlējas. Bērns ir rātns.
 r d.12 | The mother loves the child. The father praises the child. | Māte mīl bērnu. Tēvs slavē bērnu.
 S vardi | Vārdi
@@ -42,7 +42,7 @@ n i.3 | Vārdos *mother* un *father* burtus th izrunā ar balsi: (MAdha), (FĀdh
 S gramatika | Gramatika
 G 1. Kas? Ko? Kam?
 n g1.1 | Latviešu valodā teikuma priekšmets atbild uz jautājumu kas?, bet papildinātājs — uz ko? vai kam?.
-n g1.2 | Angliski pēc cilvēkiem visos šajos gadījumos jautā *who?*, pēc priekšmetiem — *what?*.
+n g1.2 | Angliski pēc cilvēkiem visos šajos gadījumos jautā *who?*, pēc priekšmetiem — *what?*. Oficiālā rakstu valodā „ko?” un „kam?” vietā var būt arī *whom?*.
 r g1.3 | Who is asking? — The teacher. | Kas jautā? — Skolotājs.
 r g1.4 | Who is the teacher praising? — The pupil. | Ko slavē skolotājs? — Skolnieku.
 r g1.5 | What is the teacher taking? — A book. | Ko ņem skolotājs? — Grāmatu.
@@ -80,16 +80,16 @@ r g7.2 | Then the girl goes out and works. | Tad meitene iet ārā un strādā.
 r g7.3 | The girl then goes out and works. | Meitene tad iet ārā un strādā.
 S partulko | Pārtulko | Pasaki angliski. Kartītē pēc tam redzama atbilde.
 G
-t t.1 | Ko mīl tēvs? | Who does the father love? | Whom does the father love?
-t t.2 | Ko slavē skolotāja? | Who is the teacher praising? | Whom is the teacher praising? ;; Who's the teacher praising?
+t t.1 | Ko mīl tēvs? (cilvēku) | Who does the father love? | Whom does the father love?
+t t.2 | Ko slavē skolotāja? (cilvēku) | Who is the teacher praising? | Whom is the teacher praising? ;; Who's the teacher praising? ;; Who does the teacher praise?
 t t.3 | Ko tu ņem? | What are you taking?
 t t.4 | Kam tu jautā? | Who are you asking? | Whom are you asking?
-t t.5 | Ko peļ skolotājs? | Who is the teacher scolding? | Whom is the teacher scolding? ;; Who's the teacher scolding?
+t t.5 | Ko peļ skolotājs? (cilvēku) | Who is the teacher scolding? | Whom is the teacher scolding? ;; Who's the teacher scolding? ;; Who does the teacher scold?
 t t.6 | Skolotājs jautā skolniekam. | The teacher is asking the pupil. | The teacher asks the pupil.
 t t.7 | Kā skolnieks atbild? | How is the pupil answering? | How does the pupil answer?
 t t.8 | Skolnieks atbild slikti. | The pupil is answering badly. | The pupil answers badly.
 t t.9 | Vai skolniece atbild slikti? | Is the pupil answering badly? | Does the pupil answer badly?
-t t.10 | Nē, skolniece neatbild slikti, viņa atbild labi. | No, the pupil is not answering badly, she is answering well. | No, the pupil isn't answering badly, she's answering well.
+t t.10 | Nē, skolniece neatbild slikti, viņa atbild labi. | No, the pupil is not answering badly; she is answering well. | No, the pupil isn't answering badly; she's answering well.
 t t.11 | Meitene ņem pildspalvu, zīmuli un nazi. | The girl is taking the pen, the pencil and the knife. | The girl is taking a pen, a pencil and a knife. ;; The girl takes the pen, the pencil and the knife.
 t t.12 | Viņa noliek nazi un pildspalvu. | She is putting down the knife and the pen. | She's putting down the knife and the pen. ;; She is putting the knife and the pen down. ;; She puts down the knife and the pen.
 t t.13 | Meitene iziet ārā un strādā. | The girl goes out and works. | The girl is going out and working. ;; The girl goes outside and works.

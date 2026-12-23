@@ -34,7 +34,9 @@
   "also": [
    "No, Grandfather mustn't work because he's sick.",
    "No, Grandfather may not work because he is sick.",
-   "No, the grandfather must not work because he is sick."
+   "No, the grandfather must not work because he is sick.",
+   "No, Grandfather can't work because he's sick.",
+   "No, Grandfather cannot work because he is sick."
   ]
  },
  "t.5": {
@@ -48,5 +50,8 @@
   "also": [
    "The student must study."
   ]
+ },
+ "v.29": {
+  "ipa": "ai laik ĪDing"
  }
 }

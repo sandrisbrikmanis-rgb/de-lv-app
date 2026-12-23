@@ -212,13 +212,13 @@
       {
        "id": "v.15",
        "en": "the jug",
-       "lv": "krūze",
+       "lv": "krūze (krūka)",
        "ipa": "dhe džag"
       },
       {
        "id": "v.16",
        "en": "the jugs",
-       "lv": "krūzes",
+       "lv": "krūzes (krūkas)",
        "ipa": "dhe džagz"
       },
       {
@@ -632,7 +632,7 @@
   {
    "key": "vingrinajums",
    "title": "Vingrinājums",
-   "intro": "Kurp? — *to*, kur? — *in*, *on*, *at* vai *by*. Atbildi uz jautājumu.",
+   "intro": "Kurp iet? — *to*. Kur noliek? — *on*. Kur ir? — *in*, *on*, *at* vai *by*. Atbildi uz jautājumu.",
    "groups": [
     {
      "items": [
@@ -729,7 +729,7 @@
       {
        "id": "t.5",
        "type": "translate",
-       "lv": "Vīrs noliek solu pie loga.",
+       "lv": "Vīrietis noliek solu pie loga.",
        "en": "The man is putting the bench by the window.",
        "also": [
         "The man is putting the bench at the window.",
@@ -750,7 +750,10 @@
        "id": "t.7",
        "type": "translate",
        "lv": "Bērni iet uz mežu.",
-       "en": "The children are going to the forest."
+       "en": "The children are going to the forest.",
+       "also": [
+        "The children are going into the forest."
+       ]
       },
       {
        "id": "t.8",

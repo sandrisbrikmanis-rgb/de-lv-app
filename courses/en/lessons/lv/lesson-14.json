@@ -152,7 +152,7 @@
        "id": "v.9",
        "en": "study",
        "lv": "mācīties",
-       "ipa": "STADi"
+       "ipa": "STAdi"
       },
       {
        "id": "v.10",
@@ -497,7 +497,7 @@
       },
       {
        "id": "i.2",
-       "lv": "Burtu u vārdos *study* (STADi), *us* (as) un *must* (mast) izrunā kā īsu a."
+       "lv": "Burtu u vārdos *study* (STAdi), *us* (as) un *must* (mast) izrunā kā īsu a."
       },
       {
        "id": "i.3",
@@ -558,7 +558,8 @@
        "en": "You have to write the letter.",
        "also": [
         "You have to write a letter.",
-        "You must write the letter."
+        "You must write the letter.",
+        "You must write a letter."
        ]
       },
       {
@@ -592,13 +593,19 @@
        "id": "t.9",
        "type": "translate",
        "lv": "Kas grib zupu ēst?",
-       "en": "Who wants to eat the soup?"
+       "en": "Who wants to eat the soup?",
+       "also": [
+        "Who wants to eat soup?"
+       ]
       },
       {
        "id": "t.10",
        "type": "translate",
        "lv": "Ella grib zupu ēst.",
-       "en": "Ella wants to eat the soup."
+       "en": "Ella wants to eat the soup.",
+       "also": [
+        "Ella wants to eat soup."
+       ]
       },
       {
        "id": "t.11",

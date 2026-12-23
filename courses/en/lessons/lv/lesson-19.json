@@ -156,13 +156,13 @@
        "id": "v.3",
        "en": "under",
        "lv": "zem",
-       "ipa": "ANde"
+       "ipa": "ANda"
       },
       {
        "id": "v.4",
        "en": "above, over",
        "lv": "virs",
-       "ipa": "eBAV, OUve"
+       "ipa": "eBAV, OUva"
       },
       {
        "id": "v.5",
@@ -192,7 +192,7 @@
        "id": "v.9",
        "en": "the mirror",
        "lv": "spogulis",
-       "ipa": "dhe MIre"
+       "ipa": "dhe MIra"
       },
       {
        "id": "v.10",
@@ -216,7 +216,7 @@
        "id": "v.13",
        "en": "the picture",
        "lv": "bilde, glezna",
-       "ipa": "dhe PIKče"
+       "ipa": "dhe PIKča"
       },
       {
        "id": "v.14",
@@ -228,13 +228,13 @@
        "id": "v.15",
        "en": "the grandfather",
        "lv": "vectēvs",
-       "ipa": "dhe GRÄNfādhe"
+       "ipa": "dhe GRÄNfādha"
       },
       {
        "id": "v.16",
        "en": "the grandmother",
        "lv": "vecmāmiņa",
-       "ipa": "dhe GRÄNmadhe"
+       "ipa": "dhe GRÄNmadha"
       },
       {
        "id": "v.17",
@@ -360,7 +360,7 @@
        "id": "v.37",
        "en": "the river",
        "lv": "upe",
-       "ipa": "dhe RIve"
+       "ipa": "dhe RIva"
       },
       {
        "id": "v.38",
@@ -610,7 +610,7 @@
      "items": [
       {
        "id": "g7.0",
-       "lv": "Pēc *he* un *she* pieliek -s. Pēc *show* vispirms nosauc, kam rāda, un tad — ko rāda: *He shows the teacher a map.* — Viņš rāda skolotājam karti."
+       "lv": "Pēc *he* un *she* pieliek -s. Pēc *show* parasti vispirms nosauc, kam rāda, un tad — ko rāda: *He shows the teacher a map.* — Viņš rāda skolotājam karti."
       },
       {
        "id": "g7.1",
@@ -675,11 +675,11 @@
       },
       {
        "id": "i.5",
-       "lv": "Burtu r vārda beigās Lielbritānijā neizrunā: *mirror* (MIre), *river* (RIve), *chair* (čea)."
+       "lv": "Burtu r vārda beigās Lielbritānijā neizrunā: *mirror* (MIra), *river* (RIva), *chair* (čea)."
       },
       {
        "id": "i.6",
-       "lv": "Burtus th vārdā *throw* izrunā bez balss (throu), bet vārdos *the* un *grandfather* — ar balsi: (dhe), (GRÄNfādhe)."
+       "lv": "Burtus th vārdā *throw* izrunā bez balss (throu), bet vārdos *the* un *grandfather* — ar balsi: (dhe), (GRÄNfādha)."
       }
      ]
     }
@@ -688,7 +688,7 @@
   {
    "key": "vingrinajums",
    "title": "Vingrinājums",
-   "intro": "Atceries: *to* — uz, līdz; *in* — iekšā; *at* — pie; *on* — uz virsmas. Saka *in front of*, bet *behind* un *under* ir bez *of*.",
+   "intro": "Atceries: *to* — uz, līdz; *in* — iekšā (arī *in the field* — uz lauka); *at* — pie; *on* — uz virsmas. Saka *in front of*, bet *behind* un *under* ir bez *of*.",
    "groups": [
     {
      "title": "Kurp? — ieliec *to*, *of*, *the* vai *and*",
@@ -841,7 +841,8 @@
        "en": "He shows the pupils many countries, cities, mountains, lakes and rivers.",
        "also": [
         "He is showing the pupils many countries, cities, mountains, lakes and rivers.",
-        "He's showing the pupils many countries, cities, mountains, lakes and rivers."
+        "He's showing the pupils many countries, cities, mountains, lakes and rivers.",
+        "He shows the pupils a lot of countries, cities, mountains, lakes and rivers."
        ]
       },
       {
@@ -872,7 +873,10 @@
        "id": "t.8",
        "type": "translate",
        "lv": "Viņš nosauc un parāda skolotājam pilsētas, kalnus un upes.",
-       "en": "He names the cities, mountains and rivers and shows them to the teacher."
+       "en": "He names the cities, mountains and rivers and shows them to the teacher.",
+       "also": [
+        "He names and shows the teacher the cities, mountains and rivers."
+       ]
       },
       {
        "id": "t.9",

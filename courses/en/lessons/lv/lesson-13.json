@@ -326,7 +326,7 @@
       {
        "id": "v.39",
        "en": "straight",
-       "lv": "taisns",
+       "lv": "taisns; taisni",
        "ipa": "streit"
       },
       {
@@ -734,7 +734,10 @@
        "id": "t.1",
        "type": "translate",
        "lv": "Cik cilvēkam ir roku?",
-       "en": "How many arms does a person have?"
+       "en": "How many arms does a person have?",
+       "also": [
+        "How many arms has a person got?"
+       ]
       },
       {
        "id": "t.2",
@@ -817,7 +820,8 @@
        "lv": "Cik pirkstu ir plaukstai?",
        "en": "How many fingers does the hand have?",
        "also": [
-        "How many fingers does a hand have?"
+        "How many fingers does a hand have?",
+        "How many fingers has the hand got?"
        ]
       },
       {
@@ -833,7 +837,10 @@
        "id": "t.13",
        "type": "translate",
        "lv": "Cik pirkstu ir divām plaukstām?",
-       "en": "How many fingers do two hands have?"
+       "en": "How many fingers do two hands have?",
+       "also": [
+        "How many fingers have two hands got?"
+       ]
       },
       {
        "id": "t.14",

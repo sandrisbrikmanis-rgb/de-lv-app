@@ -392,7 +392,7 @@
       },
       {
        "id": "i.4",
-       "lv": "Burtu y vārda beigās izrunā kā i: *healthy* (HELthi), *study* (STAdi), *very* (VEri)."
+       "lv": "Burtu y garāku vārdu beigās parasti izrunā kā i: *healthy* (HELthi), *study* (STAdi), *very* (VEri)."
       }
      ]
     }
@@ -638,11 +638,11 @@
        "id": "t.4",
        "type": "translate",
        "lv": "Nē, Pols nav vesels, viņš ir slims.",
-       "en": "No, Paul is not healthy, he is ill.",
+       "en": "No, Paul is not healthy; he is ill.",
        "also": [
-        "No, Paul isn't healthy, he's ill.",
-        "No, Paul is not well, he is ill.",
-        "No, Paul isn't well, he's ill."
+        "No, Paul isn't healthy; he's ill.",
+        "No, Paul is not well; he is ill.",
+        "No, Paul isn't well; he's ill."
        ]
       },
       {

@@ -15,7 +15,7 @@
   "en": "She is climbing out of the basement with a bucket."
  },
  "v.1": {
-  "ipa": "dhe WUDkater"
+  "ipa": "dhe WUDkader"
  },
  "v.3": {
   "ipa": "čāp wud"
@@ -48,12 +48,6 @@
  "v.28": {
   "en": "the basement",
   "ipa": "dhe BEISment"
- },
- "g2.5": {
-  "en": "The book is in the closet."
- },
- "g2.6": {
-  "en": "I am taking the book out of the closet."
  },
  "g-hacha": {
   "title": "*the ax*, *an ax*"
@@ -103,7 +97,8 @@
  "t.5": {
   "en": "I am carrying the bucket out of the basement.",
   "also": [
-   "I'm carrying the bucket out of the basement."
+   "I'm carrying the bucket out of the basement.",
+   "I am carrying the bucket from the basement."
   ]
  }
 }

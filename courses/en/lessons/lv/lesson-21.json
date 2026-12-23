@@ -28,7 +28,7 @@
       {
        "id": "d.4",
        "en": "Two men are sawing with one saw; one man is chopping wood with an axe.",
-       "lv": "Divi vīri zāģē ar vienu zāģi; viens vīrs skalda malku ar cirvi."
+       "lv": "Divi vīrieši zāģē ar vienu zāģi; viens vīrietis skalda malku ar cirvi."
       },
       {
        "id": "d.5",
@@ -58,11 +58,11 @@
       {
        "id": "d.10",
        "en": "A man is climbing down from the mountain.",
-       "lv": "Kāds vīrs kāpj lejā no kalna."
+       "lv": "Kāds vīrietis kāpj lejā no kalna."
       },
       {
        "id": "d.11",
-       "en": "He is crossing the bridge and arriving in the yard.",
+       "en": "He is crossing the bridge and coming into the yard.",
        "lv": "Viņš iet pāri tiltam un nonāk pagalmā."
       },
       {
@@ -139,7 +139,7 @@
        "id": "v.1",
        "en": "the woodcutter",
        "lv": "malkas cirtējs",
-       "ipa": "dhe WUDkate"
+       "ipa": "dhe WUDkata"
       },
       {
        "id": "v.2",
@@ -301,7 +301,7 @@
        "id": "v.28",
        "en": "the cellar",
        "lv": "pagrabs",
-       "ipa": "dhe SEle"
+       "ipa": "dhe SEla"
       },
       {
        "id": "v.29",
@@ -631,7 +631,7 @@
       },
       {
        "id": "u.5",
-       "en": "Where is he arriving? → He is arriving in the yard.",
+       "en": "Where is he coming to? → He is coming into the yard.",
        "lv": "jautājums → atbilde"
       },
       {
@@ -742,7 +742,8 @@
        "lv": "Es nesu spaini no pagraba.",
        "en": "I am carrying the bucket out of the cellar.",
        "also": [
-        "I'm carrying the bucket out of the cellar."
+        "I'm carrying the bucket out of the cellar.",
+        "I am carrying the bucket from the cellar."
        ]
       },
       {

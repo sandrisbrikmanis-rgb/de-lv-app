@@ -765,13 +765,19 @@
        "id": "t.7",
        "type": "translate",
        "lv": "Cik suņu ir medniekam?",
-       "en": "How many dogs does the hunter have?"
+       "en": "How many dogs does the hunter have?",
+       "also": [
+        "How many dogs has the hunter got?"
+       ]
       },
       {
        "id": "t.8",
        "type": "translate",
        "lv": "Medniekam ir pieci suņi.",
-       "en": "The hunter has five dogs."
+       "en": "The hunter has five dogs.",
+       "also": [
+        "The hunter has got five dogs."
+       ]
       },
       {
        "id": "t.9",

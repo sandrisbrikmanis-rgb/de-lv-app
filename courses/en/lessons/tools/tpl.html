@@ -1,5 +1,5 @@
-<!DOCTYPE html><html lang="lv"><head><meta charset="utf-8"><title>Spāņu lekciju paraugs</title>
-<meta name="claude:search" content="Spāņu valodas kursa 21 lekcija un 6 gramatikas lapas latviešu valodā: darbības vārdu tabulas, dialogi, vārdiņi, izruna, gramatika, tulkošanas teikumi un pavēles vingrinājums, 6 gramatikas lapas (artikuli, vietniekvārdi, izruna, līdzskaņi, darbības vārdu pamati, teikuma uzbūve) un tabula, kā 21 vācu lekcija pārtop spāņu lekcijās. Rindas, kas Spānijā un Meksikā atšķiras, rādītas blakus; ar pogām var skatīt tikai vienu variantu.">
+<!DOCTYPE html><html lang="lv"><head><meta charset="utf-8"><title>Angļu lekcijas latviski</title>
+<meta name="claude:search" content="Angļu valodas kursa 21 lekcija un 6 gramatikas lapas latviešu valodā, britu un amerikāņu variants blakus.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&family=Alegreya:wght@700&display=swap">
 <style>
@@ -17,21 +17,21 @@ h2{font-size:clamp(30px,5vw,42px)}.intro{margin-top:10px;max-width:66ch;color:va
 .part{margin-top:40px}h3{font-size:27px;padding-top:14px;border-top:3px solid var(--red)}
 .groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:24px 48px;margin-top:14px}
 h4{font-size:18px;font-weight:700;margin-bottom:4px}.row{padding:9px 0;border-bottom:1px solid var(--line)}
-.es{font-weight:700;font-size:18px}.lv,.ans{color:var(--soft)}.lvq{font-weight:500}.ans span{color:var(--ink);font-weight:700}
+.en{font-weight:700;font-size:18px}.lv,.ans{color:var(--soft)}.lvq{font-weight:500}.ans span{color:var(--ink);font-weight:700}
 .who,.rule{display:block;font-size:15px;font-weight:500;color:light-dark(#b3202a,#ff9a96)}
 .ex{display:flex;flex-wrap:wrap;gap:2px 18px;margin-top:2px}.row u{text-decoration:none;border-bottom:2px solid currentColor}
-.diff{display:grid;grid-template-columns:1fr 1fr;gap:8px}.diff>div{padding:8px 12px;border-radius:6px}.spain{background:var(--sp)}.mex{background:var(--mx)}
+.diff{display:grid;grid-template-columns:1fr 1fr;gap:8px}.diff>div{padding:8px 12px;border-radius:6px}.gb{background:var(--sp)}.us{background:var(--mx)}
 .diff .lv,.diff .ans{color:inherit}.diff i{font-style:normal;font-size:14px;font-weight:500;display:block}
-body[data-v=es] .mex,body[data-v=mx] .spain{display:none}body[data-v=es] .diff,body[data-v=mx] .diff{grid-template-columns:1fr}
+body[data-v=gb] .us,body[data-v=us] .gb{display:none}body[data-v=gb] .diff,body[data-v=us] .diff{grid-template-columns:1fr}
 [id^=lekcija]:not(#lekcija1),#articles,#pronouns,#pronunciation,#consonants,#verbs,#sentences,#plans{border-top:12px solid var(--red)}
-.ipa{font-weight:400;color:var(--soft)}h4 .sp,h4 .mx{padding:2px 8px;border-radius:4px}h4 .sp{background:var(--sp)}h4 .mx{background:var(--mx)}body[data-v=es] h4 .mx,body[data-v=mx] h4 .sp{display:none}
+.ipa{font-weight:400;color:var(--soft)}h4 .sp,h4 .mx{padding:2px 8px;border-radius:4px}h4 .sp{background:var(--sp)}h4 .mx{background:var(--mx)}body[data-v=gb] h4 .mx,body[data-v=us] h4 .sp{display:none}
 .scroll{overflow-x:auto;margin-top:16px}table{border-collapse:collapse;width:100%}th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--line)}th{font-weight:700}td:first-child{font-weight:700}
 @media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:3px 0}.stack td::before{content:attr(data-l)": ";color:var(--soft)}}
 @media(max-width:520px){.diff{grid-template-columns:1fr}nav button{padding:0 12px}}
 .lnav{position:static;border:0;display:flex;flex-wrap:wrap;gap:6px 14px;padding:14px max(5vw,16px) 0;max-width:1120px;margin:0 auto}.lnav a{color:inherit;font-weight:500;padding:8px 0}
 </style></head><body data-v="abi">
-<header class="band"><div class="in"><h1>Spāņu kurss: 21 lekcija un 6 gramatikas lapas</h1><p>Lekcijas ir tādas pašas kā vācu kursā: tie paši darbības vārdi, vārdiņi, piemēri un tulkošanas teikumi, tikai spāniski un ar spāņu cilvēku vārdiem. Novecojušie vārdi ir aizstāti visās lekcijās vienādi: spalvaskāts → pildspalva, spalva → zīmulis, jaunkundze → kundze. Kur Spānijā un Meksikā atšķiras, abi varianti ir blakus (@@N vietās).</p></div></header>
-<nav aria-label="Variants"><button id="v-abi" data-v="abi" aria-pressed="true">Abi varianti</button><button id="v-es" data-v="es" aria-pressed="false">Tikai Spānija</button><button id="v-mx" data-v="mx" aria-pressed="false">Tikai Meksika</button></nav>
+<header class="band"><div class="in"><h1>Angļu kurss: 21 lekcija un 6 gramatikas lapas</h1><p>Lekcijas ir tādas pašas kā vācu kursā: tie paši darbības vārdi, vārdiņi, piemēri un tulkošanas teikumi, tikai angliski un ar angļu cilvēku vārdiem. Novecojušie vārdi ir aizstāti visās lekcijās vienādi: spalvaskāts → pildspalva, spalva → zīmulis, jaunkundze → kundze. Kur britu un amerikāņu angļu valoda atšķiras, abi varianti ir blakus (@@N vietās).</p></div></header>
+<nav aria-label="Variants"><button id="v-abi" data-v="abi" aria-pressed="true">Abi varianti</button><button id="v-gb" data-v="gb" aria-pressed="false">Tikai GB</button><button id="v-us" data-v="us" aria-pressed="false">Tikai USA</button></nav>
 <main>@@A@@B</main>
 <script>{for(const c of document.querySelectorAll(".stack td")){c.dataset.l=c.closest("table").rows[0].cells[c.cellIndex].textContent}const b=[...document.querySelectorAll('nav button')];b.forEach(x=>x.onclick=()=>{document.body.dataset.v=x.dataset.v;b.forEach(y=>y.setAttribute('aria-pressed',y===x))})}</script>
 </body></html>

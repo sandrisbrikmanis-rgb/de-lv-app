@@ -32,7 +32,7 @@
       },
       {
        "id": "d.5",
-       "en": "Is the pen white? No, the pen is not white, it is black.",
+       "en": "Is the pen white? No, the pen is not white; it is black.",
        "lv": "Vai pildspalva ir balta? Nē, pildspalva nav balta, tā ir melna."
       },
       {
@@ -52,7 +52,7 @@
       },
       {
        "id": "d.9",
-       "en": "Is the pencil blunt? No, the pencil is not blunt, it is sharp.",
+       "en": "Is the pencil blunt? No, the pencil is not blunt; it is sharp.",
        "lv": "Vai zīmulis ir neass? Nē, zīmulis nav neass, tas ir smails."
       },
       {
@@ -72,7 +72,7 @@
       },
       {
        "id": "d.13",
-       "en": "Is the knife blunt? No, it is not blunt, it is sharp.",
+       "en": "Is the knife blunt? No, it is not blunt; it is sharp.",
        "lv": "Vai nazis ir neass? Nē, tas nav neass, tas ir ass."
       },
       {
@@ -231,7 +231,7 @@
       },
       {
        "id": "i.2",
-       "lv": "Burtu e vārda beigās parasti neizrunā, bet patskanis pirms tā skan kā alfabētā: *take* (teik), *white* (wait), *knife* (naif)."
+       "lv": "Burtu e vārda beigās parasti neizrunā, bet patskanis pirms tā bieži skan kā alfabētā: *take* (teik), *white* (wait), *knife* (naif)."
       },
       {
        "id": "i.3",
@@ -481,16 +481,17 @@
        "en": "The girl is taking a pen.",
        "also": [
         "The girl takes a pen.",
-        "The girl is taking the pen."
+        "The girl is taking the pen.",
+        "The girl takes the pen."
        ]
       },
       {
        "id": "t.2",
        "type": "translate",
        "lv": "Pildspalva nav balta, tā ir melna.",
-       "en": "The pen is not white, it is black.",
+       "en": "The pen is not white; it is black.",
        "also": [
-        "The pen isn't white, it's black."
+        "The pen isn't white; it's black."
        ]
       },
       {
@@ -500,7 +501,8 @@
        "en": "Paul is taking a pencil.",
        "also": [
         "Paul takes a pencil.",
-        "Paul is taking the pencil."
+        "Paul is taking the pencil.",
+        "Paul takes the pencil."
        ]
       },
       {
@@ -524,7 +526,8 @@
        "lv": "Vai viņš ņem nazi?",
        "en": "Is he taking a knife?",
        "also": [
-        "Is he taking the knife?"
+        "Is he taking the knife?",
+        "Does he take a knife?"
        ]
       },
       {
@@ -534,7 +537,8 @@
        "en": "No, he is taking a pencil.",
        "also": [
         "No, he's taking a pencil.",
-        "No, he is taking the pencil."
+        "No, he is taking the pencil.",
+        "No, he's taking the pencil."
        ]
       },
       {
@@ -545,7 +549,9 @@
        "also": [
         "He is putting the pencil down.",
         "He's putting down the pencil.",
-        "He puts down the pencil."
+        "He puts down the pencil.",
+        "He's putting the pencil down.",
+        "He puts the pencil down."
        ]
       },
       {
@@ -576,9 +582,10 @@
        "id": "t.12",
        "type": "translate",
        "lv": "Viņa iet ārā un strādā.",
-       "en": "She goes out and works.",
+       "en": "She is going out and working.",
        "also": [
-        "She is going out and working.",
+        "She's going out and working.",
+        "She goes out and works.",
         "She goes outside and works."
        ]
       },
@@ -588,7 +595,8 @@
        "lv": "Ko Helēna rāda?",
        "en": "What is Helen showing?",
        "also": [
-        "What's Helen showing?"
+        "What's Helen showing?",
+        "What does Helen show?"
        ]
       },
       {
@@ -598,7 +606,8 @@
        "en": "Helen is showing a book.",
        "also": [
         "Helen shows a book.",
-        "Helen is showing the book."
+        "Helen is showing the book.",
+        "Helen shows the book."
        ]
       },
       {

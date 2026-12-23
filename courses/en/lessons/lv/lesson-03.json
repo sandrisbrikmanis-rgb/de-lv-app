@@ -401,7 +401,7 @@
   {
    "key": "partulko",
    "title": "Pārtulko",
-   "intro": "Pasaki angliski. Kartītē pēc tam redzama atbilde.",
+   "intro": "Pasaki angliski, kas notiek tieši tagad. Kartītē pēc tam redzama atbilde.",
    "groups": [
     {
      "items": [
@@ -415,15 +415,15 @@
        "id": "t.2",
        "type": "translate",
        "lv": "Nē, es nerēķinu, es zīmēju.",
-       "en": "No, I am not doing sums, I am drawing.",
+       "en": "No, I am not doing sums; I am drawing.",
        "also": [
-        "No, I'm not doing sums, I'm drawing."
+        "No, I'm not doing sums; I'm drawing."
        ]
       },
       {
        "id": "t.3",
        "type": "translate",
-       "lv": "Kas tur stāv?",
+       "lv": "Kas tur stāv? (lieta)",
        "en": "What is there?",
        "also": [
         "What's there?"
@@ -441,7 +441,7 @@
       {
        "id": "t.5",
        "type": "translate",
-       "lv": "Kas šeit atrodas?",
+       "lv": "Kas šeit atrodas? (lieta)",
        "en": "What is here?",
        "also": [
         "What's here?"
@@ -453,7 +453,9 @@
        "lv": "Šeit atrodas grāmata.",
        "en": "There is a book here.",
        "also": [
-        "There's a book here."
+        "There's a book here.",
+        "Here is a book.",
+        "Here's a book."
        ]
       },
       {
@@ -538,9 +540,9 @@
        "id": "t.18",
        "type": "translate",
        "lv": "Nē, Pols nenāk, viņš stāv.",
-       "en": "No, Paul is not coming, he is standing.",
+       "en": "No, Paul is not coming; he is standing.",
        "also": [
-        "No, Paul isn't coming, he's standing."
+        "No, Paul isn't coming; he's standing."
        ]
       },
       {

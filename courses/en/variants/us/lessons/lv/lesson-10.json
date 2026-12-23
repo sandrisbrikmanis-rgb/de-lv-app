@@ -34,7 +34,8 @@
   "ipa": "sik"
  },
  "v.22": {
-  "ipa": "hārd WĒRking"
+  "ipa": "hārd WĒRking",
+  "en": "hardworking"
  },
  "v.23": {
   "ipa": "hārd"
@@ -58,11 +59,11 @@
   "lv": "Latviešu „būt” angliski ir viens darbības vārds *be*. To lieto visur: kas kāds ir, kāds viņš ir un kur viņš ir. *be* loka neregulāri, tāpēc formas labi jāiemācās. Darbības vārdu nedrīkst izlaist: *He is sick.* — Viņš slims."
  },
  "t.4": {
-  "en": "No, Paul is not healthy, he is sick.",
+  "en": "No, Paul is not healthy; he is sick.",
   "also": [
-   "No, Paul isn't healthy, he's sick.",
-   "No, Paul is not well, he is sick.",
-   "No, Paul isn't well, he's sick."
+   "No, Paul isn't healthy; he's sick.",
+   "No, Paul is not well; he is sick.",
+   "No, Paul isn't well; he's sick."
   ]
  }
 }

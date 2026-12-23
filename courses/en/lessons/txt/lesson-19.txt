@@ -29,20 +29,20 @@ S vardini | Vārdiņi
 G
 r v.1 | in front of | priekšā | in frant ov
 r v.2 | behind | aiz | biHAIND
-r v.3 | under | zem | ANde
-r v.4 | above, over | virs | eBAV, OUve
+r v.3 | under | zem | ANda
+r v.4 | above, over | virs | eBAV, OUva
 r v.5 | next to | blakus | nekst tu
 r v.6 | between | starp | biTWĪN
 r v.7 | throw | mest | throu
 r v.8 | put | nolikt, novietot | put
-r v.9 | the mirror | spogulis | dhe MIre
+r v.9 | the mirror | spogulis | dhe MIra
 r v.10 | the wardrobe | skapis | dhe WŌdroub
 r v.11 | the bucket | spainis | dhe BAkit
 r v.12 | the bench | sols | dhe benč
-r v.13 | the picture | bilde, glezna | dhe PIKče
+r v.13 | the picture | bilde, glezna | dhe PIKča
 r v.14 | the piano | klavieres | dhe piÄnou
-r v.15 | the grandfather | vectēvs | dhe GRÄNfādhe
-r v.16 | the grandmother | vecmāmiņa | dhe GRÄNmadhe
+r v.15 | the grandfather | vectēvs | dhe GRÄNfādha
+r v.16 | the grandmother | vecmāmiņa | dhe GRÄNmadha
 r v.17 | the chair | krēsls | dhe čea
 r v.18 | hang | pakārt; karāties | häng
 r v.19 | the fence | žogs | dhe fens
@@ -63,7 +63,7 @@ r v.33 | the country | zeme, valsts | dhe KANtri
 r v.34 | the city | pilsēta | dhe SIti
 r v.35 | the mountain | kalns | dhe MAUNtin
 r v.36 | the lake | ezers | dhe leik
-r v.37 | the river | upe | dhe RIve
+r v.37 | the river | upe | dhe RIva
 r v.38 | show | rādīt | šou
 r v.39 | name | nosaukt | neim
 r v.40 | this is how | tā, šādi | dhis iz hau
@@ -112,7 +112,7 @@ r g5.5 | The pupil is going up to the board. | Skolnieks pieiet pie tāfeles.
 G *the map* | g-mapa
 n g6.1 | *map* ir karte, kurā redzamas zemes, pilsētas un upes. Spēļu karte un apsveikuma kartīte angliski ir cits vārds — *card*.
 G *show*, *hang* | g-mostrar
-n g7.0 | Pēc *he* un *she* pieliek -s. Pēc *show* vispirms nosauc, kam rāda, un tad — ko rāda: *He shows the teacher a map.* — Viņš rāda skolotājam karti.
+n g7.0 | Pēc *he* un *she* pieliek -s. Pēc *show* parasti vispirms nosauc, kam rāda, un tad — ko rāda: *He shows the teacher a map.* — Viņš rāda skolotājam karti.
 r g7.1 | I show | es rādu
 r g7.2 | you show | tu rādi
 r g7.3 | he / she shows | viņš / viņa rāda
@@ -126,9 +126,9 @@ n i.1 | Vārdos *behind* un *between* uzsvērta ir otrā zilbe: biHAIND, biTWĪN
 n i.2 | Burtus ow vārdos *show*, *throw* un *grow* izrunā kā ou: (šou), (throu), (grou).
 n i.3 | Burtus ou katrā vārdā izrunā citādi: *country* (KANtri), bet *mountain* (MAUNtin).
 n i.4 | Burtus dge izrunā kā dž: *bridge* (bridž).
-n i.5 | Burtu r vārda beigās Lielbritānijā neizrunā: *mirror* (MIre), *river* (RIve), *chair* (čea).
-n i.6 | Burtus th vārdā *throw* izrunā bez balss (throu), bet vārdos *the* un *grandfather* — ar balsi: (dhe), (GRÄNfādhe).
-S vingrinajums | Vingrinājums | Atceries: *to* — uz, līdz; *in* — iekšā; *at* — pie; *on* — uz virsmas. Saka *in front of*, bet *behind* un *under* ir bez *of*.
+n i.5 | Burtu r vārda beigās Lielbritānijā neizrunā: *mirror* (MIra), *river* (RIva), *chair* (čea).
+n i.6 | Burtus th vārdā *throw* izrunā bez balss (throu), bet vārdos *the* un *grandfather* — ar balsi: (dhe), (GRÄNfādha).
+S vingrinajums | Vingrinājums | Atceries: *to* — uz, līdz; *in* — iekšā (arī *in the field* — uz lauka); *at* — pie; *on* — uz virsmas. Saka *in front of*, bet *behind* un *under* ir bez *of*.
 G Kurp? — ieliec *to*, *of*, *the* vai *and*
 f f.1 | Anna is going ... the garden. | Anna is going to the garden.
 f f.2 | Anna is going ... the pond. | Anna is going to the pond.
@@ -152,9 +152,9 @@ G
 t t.1 | Skolotājs nāk klasē. | The teacher comes into the classroom. | The teacher is coming into the classroom.
 t t.2 | Viņam ir karte rokā. | He has a map in his hand. | He has got a map in his hand. ;; He's got a map in his hand.
 t t.3 | Viņš piekar karti pie sienas. | He hangs the map on the wall. | He is hanging the map on the wall. ;; He's hanging the map on the wall.
-t t.4 | Viņš rāda skolniekiem un skolniecēm daudz zemju, pilsētu, kalnu, ezeru un upju. | He shows the pupils many countries, cities, mountains, lakes and rivers. | He is showing the pupils many countries, cities, mountains, lakes and rivers. ;; He's showing the pupils many countries, cities, mountains, lakes and rivers.
+t t.4 | Viņš rāda skolniekiem un skolniecēm daudz zemju, pilsētu, kalnu, ezeru un upju. | He shows the pupils many countries, cities, mountains, lakes and rivers. | He is showing the pupils many countries, cities, mountains, lakes and rivers. ;; He's showing the pupils many countries, cities, mountains, lakes and rivers. ;; He shows the pupils a lot of countries, cities, mountains, lakes and rivers.
 t t.5 | Tad skolotājs izsauc skolnieku. | Then the teacher calls a pupil.
 t t.6 | Skolnieks pieiet pie kartes. | The pupil goes up to the map. | The pupil is going up to the map.
 t t.7 | Viņš paliek stāvam kartes priekšā. | He stays standing in front of the map. | He stops in front of the map.
-t t.8 | Viņš nosauc un parāda skolotājam pilsētas, kalnus un upes. | He names the cities, mountains and rivers and shows them to the teacher.
+t t.8 | Viņš nosauc un parāda skolotājam pilsētas, kalnus un upes. | He names the cities, mountains and rivers and shows them to the teacher. | He names and shows the teacher the cities, mountains and rivers.
 t t.9 | Tā strādā skolotājs klasē. | This is how the teacher works in the classroom. | That is how the teacher works in the classroom.

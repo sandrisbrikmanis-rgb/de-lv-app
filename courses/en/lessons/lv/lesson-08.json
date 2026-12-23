@@ -37,7 +37,7 @@
       },
       {
        "id": "d.6",
-       "en": "Now Paul is speaking loudly, all the pupils are speaking loudly.",
+       "en": "Now Paul is speaking loudly; all the pupils are speaking loudly.",
        "lv": "Tagad Pols runā skaļi, visi skolnieki runā skaļi."
       },
       {
@@ -47,7 +47,7 @@
       },
       {
        "id": "d.8",
-       "en": "Jack does not read well, he reads badly.",
+       "en": "Jack does not read well; he reads badly.",
        "lv": "Džeks nelasa labi, viņš lasa slikti."
       },
       {
@@ -112,7 +112,7 @@
       },
       {
        "id": "d.21",
-       "lv": "Ja stāsta par notikumiem citu pēc cita, lieto parasto tagadni: *The teacher comes in. The pupils stand up.* Pie *now* — tagad — ir forma ar -ing: *Now Paul is speaking loudly.*"
+       "lv": "Ja stāsta par notikumiem, kas notiek cits pēc cita, lieto parasto tagadni: *The teacher comes in. The pupils stand up.* Pie *now* — tagad — ir forma ar -ing: *Now Paul is speaking loudly.*"
       }
      ]
     }
@@ -828,7 +828,10 @@
        "id": "t.18",
        "type": "translate",
        "lv": "Džeks raksta labi, bet Anna raksta slikti.",
-       "en": "Jack writes well, but Anna writes badly."
+       "en": "Jack writes well, but Anna writes badly.",
+       "also": [
+        "Jack is writing well, but Anna is writing badly."
+       ]
       },
       {
        "id": "t.19",

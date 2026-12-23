@@ -456,7 +456,10 @@
        "id": "t.1",
        "type": "translate",
        "lv": "Meitene apsēžas un raksta vēstuli.",
-       "en": "The girl sits down and writes a letter."
+       "en": "The girl sits down and writes a letter.",
+       "also": [
+        "The girl is sitting down and writing a letter."
+       ]
       },
       {
        "id": "t.2",
@@ -468,9 +471,9 @@
        "id": "t.3",
        "type": "translate",
        "lv": "Nē, vēstule nav īsa, tā ir gara.",
-       "en": "No, the letter is not short, it is long.",
+       "en": "No, the letter is not short; it is long.",
        "also": [
-        "No, the letter isn't short, it's long."
+        "No, the letter isn't short; it's long."
        ]
       },
       {
@@ -543,9 +546,9 @@
        "id": "t.12",
        "type": "translate",
        "lv": "Šis šķīvis nav tīrs, tas ir netīrs.",
-       "en": "This plate is not clean, it is dirty.",
+       "en": "This plate is not clean; it is dirty.",
        "also": [
-        "This plate isn't clean, it's dirty."
+        "This plate isn't clean; it's dirty."
        ]
       },
       {
@@ -591,7 +594,11 @@
        "id": "t.18",
        "type": "translate",
        "lv": "Ko meitene beidzot dara?",
-       "en": "What does the girl finally do?"
+       "en": "What does the girl finally do?",
+       "also": [
+        "What is the girl finally doing?",
+        "What's the girl finally doing?"
+       ]
       },
       {
        "id": "t.19",
@@ -600,7 +607,9 @@
        "en": "She closes the window and goes out.",
        "also": [
         "She closes the window and goes outside.",
-        "She shuts the window and goes out."
+        "She shuts the window and goes out.",
+        "She is closing the window and going out.",
+        "She's closing the window and going out."
        ]
       }
      ]

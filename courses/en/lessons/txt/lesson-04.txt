@@ -5,15 +5,15 @@ r d.1 | Paul comes and takes a pen. | Pols nāk un ņem pildspalvu.
 r d.2 | He shows the pen. | Viņš rāda pildspalvu.
 r d.3 | He asks: “What is the pen like?” | Viņš jautā: „Kāda ir pildspalva?”
 r d.4 | Helen answers: “The pen is black.” | Helēna atbild: „Pildspalva ir melna.”
-r d.5 | Is the pen white? No, the pen is not white, it is black. | Vai pildspalva ir balta? Nē, pildspalva nav balta, tā ir melna.
+r d.5 | Is the pen white? No, the pen is not white; it is black. | Vai pildspalva ir balta? Nē, pildspalva nav balta, tā ir melna.
 r d.6 | Mary comes and takes a pencil. | Mērija nāk un ņem zīmuli.
 r d.7 | She asks: “What is the pencil like?” | Viņa jautā: „Kāds ir zīmulis?”
 r d.8 | Helen answers: “The pencil is sharp.” | Helēna atbild: „Zīmulis ir smails.”
-r d.9 | Is the pencil blunt? No, the pencil is not blunt, it is sharp. | Vai zīmulis ir neass? Nē, zīmulis nav neass, tas ir smails.
+r d.9 | Is the pencil blunt? No, the pencil is not blunt; it is sharp. | Vai zīmulis ir neass? Nē, zīmulis nav neass, tas ir smails.
 r d.10 | What is the girl putting down? She is putting down the pencil. | Ko meitene noliek? Viņa noliek zīmuli.
 r d.11 | What are you taking? I am taking a knife. | Ko tu ņem? Es ņemu nazi.
 r d.12 | What is the knife like? The knife is sharp. | Kāds ir nazis? Nazis ir ass.
-r d.13 | Is the knife blunt? No, it is not blunt, it is sharp. | Vai nazis ir neass? Nē, tas nav neass, tas ir ass.
+r d.13 | Is the knife blunt? No, it is not blunt; it is sharp. | Vai nazis ir neass? Nē, tas nav neass, tas ir ass.
 r d.14 | What are you putting down? I am putting down the knife, the pencil and the pen. | Ko tu noliec? Es nolieku nazi, zīmuli un pildspalvu.
 r d.15 | Then I go out and work. | Tad es eju ārā un strādāju.
 S vardi | Vārdi
@@ -41,7 +41,7 @@ r v.22 | go out | iziet, iet ārā | gou aut
 S izruna | Izruna
 G
 n i.1 | Burtu k pirms n vārda sākumā neizrunā: *knife* (naif).
-n i.2 | Burtu e vārda beigās parasti neizrunā, bet patskanis pirms tā skan kā alfabētā: *take* (teik), *white* (wait), *knife* (naif).
+n i.2 | Burtu e vārda beigās parasti neizrunā, bet patskanis pirms tā bieži skan kā alfabētā: *take* (teik), *white* (wait), *knife* (naif).
 n i.3 | Burtus sh izrunā kā latviešu š: *show* (šou), *sharp* (šāp).
 n i.4 | Burti ow var skanēt divējādi: *show* (šou), bet *down* (daun).
 S gramatika | Gramatika
@@ -91,19 +91,19 @@ G 8. Mazs — *small* un *little* | g-little
 n g8.1 | Pamazināmās galotnes, kā latviešu vārdā „galdiņš”, angļu valodā lieto reti. Parasti pirms lietvārda liek *little* — mazs: *a little table* — galdiņš, *a little girl* — maza meitene, meitenīte.
 S partulko | Pārtulko | Pasaki angliski. Kartītē pēc tam redzama atbilde.
 G
-t t.1 | Meitene ņem pildspalvu. | The girl is taking a pen. | The girl takes a pen. ;; The girl is taking the pen.
-t t.2 | Pildspalva nav balta, tā ir melna. | The pen is not white, it is black. | The pen isn't white, it's black.
-t t.3 | Pols ņem zīmuli. | Paul is taking a pencil. | Paul takes a pencil. ;; Paul is taking the pencil.
+t t.1 | Meitene ņem pildspalvu. | The girl is taking a pen. | The girl takes a pen. ;; The girl is taking the pen. ;; The girl takes the pen.
+t t.2 | Pildspalva nav balta, tā ir melna. | The pen is not white; it is black. | The pen isn't white; it's black.
+t t.3 | Pols ņem zīmuli. | Paul is taking a pencil. | Paul takes a pencil. ;; Paul is taking the pencil. ;; Paul takes the pencil.
 t t.4 | Kāds ir zīmulis? | What is the pencil like? | What's the pencil like?
 t t.5 | Vai zīmulis ir smails? | Is the pencil sharp?
-t t.6 | Vai viņš ņem nazi? | Is he taking a knife? | Is he taking the knife?
-t t.7 | Nē, viņš ņem zīmuli. | No, he is taking a pencil. | No, he's taking a pencil. ;; No, he is taking the pencil.
-t t.8 | Viņš noliek zīmuli. | He is putting down the pencil. | He is putting the pencil down. ;; He's putting down the pencil. ;; He puts down the pencil.
+t t.6 | Vai viņš ņem nazi? | Is he taking a knife? | Is he taking the knife? ;; Does he take a knife?
+t t.7 | Nē, viņš ņem zīmuli. | No, he is taking a pencil. | No, he's taking a pencil. ;; No, he is taking the pencil. ;; No, he's taking the pencil.
+t t.8 | Viņš noliek zīmuli. | He is putting down the pencil. | He is putting the pencil down. ;; He's putting down the pencil. ;; He puts down the pencil. ;; He's putting the pencil down. ;; He puts the pencil down.
 t t.9 | Vai nazis ir neass? | Is the knife blunt?
 t t.10 | Nē, tas ir ass. | No, it is sharp. | No, it's sharp.
 t t.11 | Ko dara meitene? | What is the girl doing? | What's the girl doing?
-t t.12 | Viņa iet ārā un strādā. | She goes out and works. | She is going out and working. ;; She goes outside and works.
-t t.13 | Ko Helēna rāda? | What is Helen showing? | What's Helen showing?
-t t.14 | Helēna rāda grāmatu. | Helen is showing a book. | Helen shows a book. ;; Helen is showing the book.
+t t.12 | Viņa iet ārā un strādā. | She is going out and working. | She's going out and working. ;; She goes out and works. ;; She goes outside and works.
+t t.13 | Ko Helēna rāda? | What is Helen showing? | What's Helen showing? ;; What does Helen show?
+t t.14 | Helēna rāda grāmatu. | Helen is showing a book. | Helen shows a book. ;; Helen is showing the book. ;; Helen shows the book.
 t t.15 | Kāda ir grāmata? | What is the book like? | What's the book like?
 t t.16 | Grāmata ir maza. | The book is small.

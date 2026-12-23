@@ -17,8 +17,8 @@
       },
       {
        "id": "d.2",
-       "en": "It has three floors.",
-       "lv": "Tai ir trīs stāvi."
+       "en": "It has four floors.",
+       "lv": "Tai ir četri stāvi."
       },
       {
        "id": "d.3",
@@ -217,7 +217,7 @@
        "id": "v.14",
        "en": "the cellar",
        "lv": "pagrabs",
-       "ipa": "dhe SEle"
+       "ipa": "dhe SEla"
       },
       {
        "id": "v.15",
@@ -359,7 +359,7 @@
      "items": [
       {
        "id": "g2.1",
-       "lv": "Kārtas skaitli parasti darina ar -th: *four* → *fourth*. Pirmie trīs jāiemācās. Priekšā parasti ir *the*: *the second floor*. Pēc dzimtes tie nemainās."
+       "lv": "Kārtas skaitli parasti darina ar -th: *four* → *fourth*. Pirmie trīs jāiemācās. Priekšā parasti ir *the*: *the second house* — otrā māja. Pēc dzimtes tie nemainās."
       },
       {
        "id": "g2.2",
@@ -458,7 +458,7 @@
      "items": [
       {
        "id": "g5.1",
-       "lv": "Kur? — *in* (iekšā) un *on* (uz). Kurp? — *into* un *onto*. „Ārā no” ir *out of*. Artikuls *the* vienmēr paliek atsevišķi."
+       "lv": "Kur? — *in* (iekšā) un *on* (uz). Kurp? — *into* un *onto*. „Ārā no” ir *out of*."
       },
       {
        "id": "g5.2",
@@ -507,8 +507,8 @@
       },
       {
        "id": "g6.5",
-       "en": "the grandmother",
-       "lv": "vecmāmiņa"
+       "en": "the fire + the wood = the firewood",
+       "lv": "malka"
       }
      ]
     },
@@ -518,7 +518,7 @@
      "items": [
       {
        "id": "g7.0",
-       "lv": "*light* ir vairākas nozīmes: „aizdedzināt”, „gaisma” un „viegls” vai „gaišs”. Nozīmi saprot no teikuma."
+       "lv": "Vārdam *light* ir vairākas nozīmes: „aizdedzināt”, „gaisma” un „viegls” vai „gaišs”. Nozīmi saprot no teikuma."
       },
       {
        "id": "g7.1",
@@ -703,8 +703,8 @@
       {
        "id": "f.15",
        "type": "fill",
-       "en": "The child likes going out ... the street.",
-       "answer": "The child likes going out into the street."
+       "en": "The child likes running ... the street.",
+       "answer": "The child likes running into the street."
       },
       {
        "id": "f.16",
@@ -862,7 +862,8 @@
        "en": "What does the city have?",
        "also": [
         "What is there in the city?",
-        "What has the city got?"
+        "What has the city got?",
+        "What is in the city?"
        ]
       },
       {
