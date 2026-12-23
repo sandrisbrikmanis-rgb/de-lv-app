@@ -22,7 +22,7 @@ a2:919	Mathematik	maths			u	n		USAGE	ar vienskaitļa darbības vārdu: maths is 
 a2:920	Matratze	mattress	a	mattresses	c	n			
 a2:921	Mauer	wall	a	walls	c	n	DUP		a1:639
 a2:922	Mayonnaise	mayonnaise			u	n			
-a2:923	Medikament	medication	a	medications	c	n	R2-SYN		arī medicine → 924
+a2:923	Medikament	medication	a	medications	c	n	R2-SYN		ikdienā arī medicine (b1:171)
 a2:924	Medizin	medicine			u	n	HOM		medicīna; zāles → b1:171
 a2:925	mehrere	several				det			
 a2:926	mehrmals	several times				adv	R3-EXPR		
@@ -44,7 +44,7 @@ a2:941	mindestens	at least				adv	R3-EXPR
 a2:942	mischen	mix				v			
 a2:943	Mitarbeiter	member of staff	a	members of staff	c	n	R2-SYN		a member of staff – members of staff; arī employee (a2:40)
 a2:944	miteinander	with each other				adv	R3-EXPR		
-a2:945	mitgehen	go along				v		FORM	? go – went – gone; PONS: go with sb
+a2:945	mitgehen	go along				v		FORM	go – went – gone
 a2:946	Mitglied	member	a	members	c	n			
 a2:947	mitmachen	take part				v	R3-EXPR	FORM	take – took – taken
 a2:948	Mitte	middle	a	middles	c	n			
@@ -259,7 +259,7 @@ a2:1156	reparieren	repair				v	HOM
 a2:1157	reservieren	reserve				v			
 a2:1158	Rest	rest	a	rests	c	n	HOM		the rest = atlikums; atpūta → b1:2221; auduma atgriezums = remnant
 a2:1159	Restaurant	restaurant	a	restaurants	c	n			
-a2:1160	retten	rescue				v	R2-SYN		arī save → 1341
+a2:1160	retten	rescue				v	R2-SYN		arī save (save = arī taupīt, a2:1341)
 a2:1161	Rezeption	reception	a	receptions	c	n			
 a2:1162	Richtung	direction	a	directions	c	n	HOM		virziens; režija = b1:2254
 a2:1163	riechen	smell				v		FORM	smell – smelt – smelt (arī smelled)
@@ -393,7 +393,7 @@ a2:1290	sich entschuldigen	apologise				v
 a2:1291	sich erholen	rest • recover				v	R1		
 a2:1292	sich erkälten	catch a cold				v	R3-EXPR	FORM	catch – caught – caught
 a2:1293	sich freuen	be glad				v	R3-EXPR	FORM	be – was/were – been
-a2:1294	sich frisieren	do your hair				v	R3-EXPR	FORM	? do – did – done; your mainās pēc personas (PONS: hair done)
+a2:1294	sich frisieren	do your hair				v	R3-EXPR	FORM	do – did – done
 a2:1295	sich fühlen	feel				v	DUP		a2:538
 a2:1296	sich fürchten	be afraid				v	R3-EXPR	FORM	be – was/were – been; be afraid of
 a2:1297	sich interessieren	be interested				v	R3-EXPR	FORM	be – was/were – been; be interested in
@@ -402,7 +402,7 @@ a2:1299	sich setzen	sit down				v	R3-EXPR	FORM	sit – sat – sat
 a2:1300	sich treffen	meet				v		FORM	meet – met – met; bez „each other”
 a2:1301	sich üben	practise				v	DUP		a2:1481
 a2:1302	sich umziehen	get changed				v	R3-EXPR	FORM	get – got – got
-a2:1303	sich unterhalten	have a conversation				v	R3-EXPR	FORM	? have – had – had
+a2:1303	sich unterhalten	have a conversation				v	R3-EXPR	FORM	have – had – had
 a2:1304	sich verabreden	arrange to meet				v	R3-EXPR		
 a2:1305	sich verabschieden	say goodbye				v	R3-EXPR	FORM	say – said – said
 a2:1306	sich verheiraten	marry				v	R2-SYN	PAIR	marry someone (bez „with”) / get married (a1:274)
@@ -428,7 +428,7 @@ a2:1325	Sohle	sole	a	soles	c	n
 a2:1326	solange	as long as				conj	R3-EXPR		
 a2:1327	solcher	such				det			
 a2:1328	Soldat	soldier	a	soldiers	c	n			
-a2:1329	sondern	but rather				conj	R2-SYN		? not … but rather …; arī but (a1:21)
+a2:1329	sondern	but rather				conj	R2-SYN		not … but rather …; arī but (a1:21)
 a2:1330	Sonnenblume	sunflower	a	sunflowers	c	n			
 a2:1331	Sonnenbrille	sunglasses			pl	n			
 a2:1332	Sonnenschein	sunshine			u	n			

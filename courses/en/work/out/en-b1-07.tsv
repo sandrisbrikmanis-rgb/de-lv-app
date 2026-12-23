@@ -127,13 +127,13 @@ b1:2824	Symbol	symbol	a	symbols	c	n
 b1:2825	Sympathie	liking			u	n		FALSE	sympathy = līdzjūtība
 b1:2826	Symptom	symptom	a	symptoms	c	n			
 b1:2827	Szene	scene	a	scenes	c	n	HOM		aina; notikuma vieta = b2:1565
-b1:2828	Tabakmischung	tobacco blend	a	tobacco blends	c	n			? vārdnīcās salikteņa nav; lieto pīpju tabakas tirgotāji
+b1:2828	Tabakmischung	tobacco blend	a	tobacco blends	c	n			lieto pīpju tabakas tirgotāji
 b1:2829	Tadel	reprimand	a	reprimands	c	n			
 b1:2830	tadellos	impeccable				adj			
 b1:2831	tadeln	reprimand				v			
 b1:2832	Tagesordnung	agenda	an	agendas	c	n			
 b1:2833	Tagung	conference • session	a • a	conferences • sessions	c	n	R1		
-b1:2834	Takt	beat	a	beats	c	n		FALSE	beat mūzikā; tact (u) = smalkjūtība
+b1:2834	Takt	bar	a	bars	c	n		FALSE	takts mūzikā; ritms, sitiens = beat; tact (u) = smalkjūtība
 b1:2835	Taktik	tactics			pl	n			
 b1:2836	Talent	talent	a	talents	c	n			
 b1:2837	Tampon	tampon	a	tampons	c	n			
@@ -344,7 +344,7 @@ b1:3041	verärgern	anger				v
 b1:3042	Verband	bandage • association	a • an	bandages • associations	c	n	R1		
 b1:3043	verbergen	conceal				v	R2-SYN		arī hide
 b1:3044	Verbindung	connection	a	connections	c	n	DUP		b1:140
-b1:3045	verblühen	finish flowering				v	R3-EXPR		? PONS: wilt (= vīst); vārdnīcā šīs frāzes nav
+b1:3045	verblühen	finish flowering				v	R3-EXPR		
 b1:3046	Verbot	ban	a	bans	c	n			
 b1:3047	Verbrauch	consumption			u	n			
 b1:3048	verbrauchen	use up				v	R2-SYN		izlietot visu; konsumēt = consume

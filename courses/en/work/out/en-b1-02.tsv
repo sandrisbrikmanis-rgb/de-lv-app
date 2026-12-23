@@ -24,7 +24,7 @@ b1:471	Blüte	blossom	a	blossoms	c	n	R2-SYN	PAIR	blossom (koka zieds) / flower (
 b1:472	blutig	bloody				adj			GB sarunvalodā arī lamuvārds
 b1:473	Bockwurst	sausage	a	sausages	c	n	DUP		a2:1751
 b1:474	Bogen	bow • arc	a • an	bows • arcs	c	n	R1	USAGE	šaujamloks bow [bəʊ]; bow [baʊ] = paklanīties; arc = līnija
-b1:475	Bohnenkaffee	coffee beans			pl	n			PONS arī real coffee (pretstatā aizstājējam)
+b1:475	Bohnenkaffee	real coffee			u	n		USAGE	pretstatā aizstājējam vai šķīstošajai; kafijas pupiņas = coffee beans
 b1:476	bohren	drill				v			
 b1:477	Bohrer	drill	a	drills	c	n			
 b1:478	Bombe	bomb	a	bombs	c	n			beigu b neizrunā
@@ -159,7 +159,7 @@ b1:606	Drehbuch	screenplay	a	screenplays	c	n
 b1:607	Dreieck	triangle	a	triangles	c	n			
 b1:608	dreifach	triple				adj			
 b1:609	dringend	urgent				adj			
-b1:610	zu dritt	in threes				adv	R3-EXPR		? pa trim; trijatā: there were three of us
+b1:610	zu dritt	in threes				adv	R3-EXPR		pa trim; trijatā: there were three of us
 b1:611	drittens	thirdly				adv			
 b1:612	Droge	drug	a	drugs	c	n			narkotikas = drugs; drug arī zāles
 b1:613	Drogerie	chemist's	a	chemist's	c	n		USAGE	chemist's = veikals; chemist = arī ķīmiķis
@@ -211,7 +211,7 @@ b1:658	eilen	hurry				v
 b1:659	eilig	pressing				adj	R2-SYN		arī urgent; „es steidzos” = I'm in a hurry
 b1:660	einatmen	breathe in				v			
 b1:661	Einbahnstraße	one-way street	a	one-way streets	c	n			
-b1:662	einbegriffen	included				adj			
+b1:662	einbegriffen	included				adj		USAGE	aiz lietvārda: breakfast included; pirms lietvārda: including breakfast
 b1:663	sich einbilden	imagine				v			
 b1:664	einbrechen	break in				v		FORM	break – broke – broken
 b1:665	eindeutig	unambiguous				adj			

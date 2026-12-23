@@ -9,14 +9,14 @@ c1:6	ausschlaggebend	crucial				adj	R2-SYN
 c1:7	Belastbarkeit	resilience • load-bearing capacity			u	n	R1		cilvēka izturība / konstrukcijas nestspēja
 c1:8	akkreditieren	accredit				v			
 c1:9	Aktiengesellschaft	public limited company	a	public limited companies	c	n			saīsināti plc
-c1:10	Aktionsprogramm	action programme	an	action programmes	c	n			? vārdnīcā nav apstiprināts
+c1:10	Aktionsprogramm	action programme	an	action programmes	c	n			
 c1:11	Alarmbereitschaft	state of alert	a	states of alert	c	n			
 c1:12	Altweibersommer	Indian summer	an	Indian summers	c	n			daži to uzskata par aizskarošu
 c1:13	anfechten	contest				v			contest a will = apstrīdēt testamentu
 c1:14	allerseits	from all sides				adv	R3-EXPR		
 c1:15	anderweitig	elsewhere				adv			citur; citādi = otherwise (a2:1334)
-c1:16	Abrüstungsabkommen	disarmament treaty	a	disarmament treaties	c	n			? vārdnīcā nav apstiprināts
-c1:17	Abrüstungsverhandlungen	disarmament talks			pl	n			? vārdnīcā nav apstiprināts
+c1:16	Abrüstungsabkommen	disarmament treaty	a	disarmament treaties	c	n			
+c1:17	Abrüstungsverhandlungen	disarmament talks			pl	n			
 c1:18	Aal	eel	an	eels	c	n	DUP		b1:35
 c1:19	Abart	deviation • aberration	a • an	deviations • aberrations	c	n	R1		
 c1:20	abstumpfen	dull • desensitise				v	R1		
@@ -24,9 +24,9 @@ c1:21	Abtreibung	abortion	an	abortions	c	n
 c1:22	Affekt	emotional outburst	an	emotional outbursts	c	n			
 c1:23	ächten	ostracise				v			
 c1:24	Flottenstützpunkt	naval base	a	naval bases	c	n			
-c1:25	Flugwetter	flying weather			u	n			? vārdnīcā nav apstiprināts; good flying weather
+c1:25	Flugwetter	flying weather			u	n			good flying weather
 c1:26	Frachtbrief	consignment note	a	consignment notes	c	n			
-c1:27	Frachtgeld	freight charges			pl	n			? vārdnīcā nav apstiprināts
+c1:27	Frachtgeld	freight charges			pl	n			
 c1:28	Frauenrechtlerin	women's rights activist	a	women's rights activists	c	n			
 c1:29	Freikörperkultur	nudism			u	n			
 c1:30	Kinderschänder	paedophile	a	paedophiles	c	n			
@@ -38,7 +38,7 @@ c1:35	Anwalt	lawyer	a	lawyers	c	n	DUP		b1:1436
 c1:36	außergewöhnlich	out of the ordinary				adj	R2-SYN		arī unusual (b1:3702)
 c1:37	außerordentlich	extraordinary				adj			
 c1:38	Autokennzeichen	registration number	a	registration numbers	c	n		PAIR	numurs; pati plāksne = number plate
-c1:39	Bäckerhandwerk	baker's trade			u	n			? vārdnīcā nav apstiprināts; trade = amats
+c1:39	Bäckerhandwerk	baker's trade			u	n			trade = amats
 c1:40	bekannt geben	announce				v	DUP		b1:3378
 c1:41	Bergwanderung	mountain hike	a	mountain hikes	c	n			
 c1:42	beschäftigen	employ				v			
@@ -47,7 +47,7 @@ c1:44	Beschäftigung	occupation	an	occupations	c	n
 c1:45	beschleunigen	accelerate • speed up				v	R1	FORM	speed up – sped up – sped up
 c1:46	Besichtigung	viewing	a	viewings	c	n			dzīvokļa apskate; pilsētas, pils apskate = tour (a2:1713)
 c1:47	beurteilen	assess				v	DUP		b2:157
-c1:48	Autobahnbrücke	motorway bridge	a	motorway bridges	c	n			? vārdnīcā nav apstiprināts
+c1:48	Autobahnbrücke	motorway bridge	a	motorway bridges	c	n			
 c1:49	Eisenbahnbrücke	railway bridge	a	railway bridges	c	n			
 c1:50	Dampfbügeleisen	steam iron	a	steam irons	c	n			
 c1:51	Büroangestellte	office worker	an	office workers	c	n			
@@ -61,7 +61,7 @@ c1:58	Eisenbahnfahrt	train journey	a	train journeys	c	n
 c1:59	Eisenbahnstation	railway station	a	railway stations	c	n	DUP		a2:189
 c1:60	ekelhaft	disgusting				adj	DUP		b2:2065
 c1:61	Energieverbrauch	energy consumption			u	n			
-c1:62	Gartenerdbeere	garden strawberry	a	garden strawberries	c	n			? vārdnīcā nav apstiprināts
+c1:62	Gartenerdbeere	garden strawberry	a	garden strawberries	c	n			
 c1:63	erforderlich	required				adj	R2-SYN		
 c1:64	fabelhaft	fabulous				adj			
 c1:65	fehlerhaft	faulty				adj			
@@ -83,8 +83,8 @@ c1:80	Gipfel	peak • summit	a • a	peaks • summits	c	n	R1
 c1:81	Hausangestellte	domestic worker	a	domestic workers	c	n			
 c1:82	hinaufklettern	climb up				v			b beigās neizrunā
 c1:83	hintereinander	one behind the other				adv	R3-EXPR		
-c1:84	Hochzeitsbrauch	wedding custom	a	wedding customs	c	n			? vārdnīcā nav apstiprināts
-c1:85	Hochzeitsfeier	wedding celebration • wedding reception	a • a	wedding celebrations • wedding receptions	c	n	R1		? vārdnīcā nav apstiprināts
+c1:84	Hochzeitsbrauch	wedding custom	a	wedding customs	c	n			
+c1:85	Hochzeitsfeier	wedding celebration • wedding reception	a • a	wedding celebrations • wedding receptions	c	n	R1		
 c1:86	Hochzeitsreise	honeymoon	a	honeymoons	c	n	DUP		b1:914
 c1:87	identifizieren	identify				v			
 c1:88	Inflationsrate	inflation rate	an	inflation rates	c	n			
@@ -93,14 +93,14 @@ c1:90	Tasteninstrument	keyboard instrument	a	keyboard instruments	c	n
 c1:91	Jahreseinkommen	annual income	an	annual incomes	c	n			
 c1:92	Kabelanschluss	cable connection	a	cable connections	c	n			
 c1:93	Kabelfernsehen	cable television			u	n			arī cable TV
-c1:94	Kaltwasserhahn	cold-water tap	a	cold-water taps	c	n			? vārdnīcā nav apstiprināts
+c1:94	Kaltwasserhahn	cold tap	a	cold taps	c	n			
 c1:95	Pressekampagne	press campaign	a	press campaigns	c	n			
 c1:96	Kandidatenliste	list of candidates	a	lists of candidates	c	n			
 c1:97	Klage	complaint	a	complaints	c	n	DUP		b1:382
 c1:98	klagen	complain				v	DUP		b1:383
 c1:99	Kostenanschlag	cost estimate	a	cost estimates	c	n			
 c1:100	krampfhaft	convulsive				adj			
-c1:101	Krankheitsbild	clinical picture	a	clinical pictures	c	n			? vārdnīcā nav apstiprināts
+c1:101	Krankheitsbild	clinical picture	a	clinical pictures	c	n			
 c1:102	Lastkraftwagen	heavy goods vehicle	a	heavy goods vehicles	c	n	R2-SYN		saīsināti HGV; sarunā lorry
 c1:103	lebhaft	lively				adj	DUP		b1:1929
 c1:104	Leichtathletik	athletics			u	n	DUP		b1:174
@@ -111,7 +111,7 @@ c1:108	Ministerium	ministry	a	ministries	c	n
 c1:109	Missverständnis	misunderstanding	a	misunderstandings	c	n			
 c1:110	Modezeitschrift	fashion magazine	a	fashion magazines	c	n			
 c1:111	Morgendämmerung	dawn	a	dawns	c	n	DUP		b2:342
-c1:112	Morgengymnastik	morning exercises			pl	n			? vārdnīcā nav apstiprināts
+c1:112	Morgengymnastik	morning exercises			pl	n			
 c1:113	nahrhaft	nutritious				adj			
 c1:114	Nationaltracht	national costume	a	national costumes	c	n	DUP		b1:2898
 c1:115	Notar	notary	a	notaries	c	n			
@@ -132,12 +132,12 @@ c1:129	Rechtsanwalt	solicitor • barrister	a • a	solicitors • barristers	c	
 c1:130	Rekonstruktion	reconstruction	a	reconstructions	c	n	DUP		b2:2069
 c1:131	Rennen mit Hindernissen	obstacle race	an	obstacle races	c	n			
 c1:132	Reparaturkosten	repair costs			pl	n			
-c1:133	Rettungsstelle	first-aid post	a	first-aid posts	c	n			? vārdnīcā nav apstiprināts
+c1:133	Rettungsstelle	first aid post	a	first aid posts	c	n	DUP		b2:1548
 c1:134	rezeptpflichtig	prescription-only				adj			tikai pret recepti: prescription-only medicine
 c1:135	Schauspielhaus	playhouse	a	playhouses	c	n	R2-SYN		parasti saka theatre; Playhouse bieži teātra nosaukumā
 c1:136	Scheibenwischer	windscreen wiper	a	windscreen wipers	c	n			
 c1:137	Schiedsrichter	referee	a	referees	c	n		PAIR	futbolā, boksā referee; tenisā umpire; tiesā judge
-c1:138	Schlussverkauf	end-of-season sale	an	end-of-season sales	c	n			? vārdnīcā nav apstiprināts
+c1:138	Schlussverkauf	end-of-season sale	an	end-of-season sales	c	n			
 c1:139	schmerzhaft	painful				adj			
 c1:140	Schneewittchen	Snow White			np	n			
 c1:141	Schraubenzieher	screwdriver	a	screwdrivers	c	n			
@@ -154,7 +154,7 @@ c1:151	Stellvertreter	deputy	a	deputies	c	n		FALSE	deputy = vietnieks; deputāts
 c1:152	Steuererklärung	tax return	a	tax returns	c	n			
 c1:153	Strampelhöschen	romper suit	a	romper suits	c	n			
 c1:154	Stromverbrauch	electricity consumption			u	n			
-c1:155	Tagesnachrichten	daily news			u	n			? vārdnīcā nav apstiprināts
+c1:155	Tagesnachrichten	daily news			u	n			
 c1:156	Teilzeitarbeit	part-time job	a	part-time jobs	c	n	R2-SYN		darbs uz nepilnu laiku
 c1:157	Terminkalender	appointments diary	an	appointments diaries	c	n			
 c1:158	Thermosflasche	Thermos flask	a	Thermos flasks	c	n			
@@ -180,7 +180,7 @@ c1:177	Versicherung	insurance			u	n
 c1:178	sich verständigen	make oneself understood				v		FORM	make – made – made
 c1:179	verständlich	understandable • comprehensible				adj	R1	PAIR	comprehensible = saprotams; comprehensive = visaptverošs
 c1:180	Vertrag	contract	a	contracts	c	n			
-c1:181	voll beschäftigt	employed full-time				adj	R3-EXPR		? vārdnīcā nav apstiprināts
+c1:181	voll beschäftigt	employed full-time				adj	R3-EXPR		
 c1:182	Vorgesetzte	superior	a	superiors	c	n			
 c1:183	vorteilhaft	advantageous				adj			
 c1:184	Wettbewerb	competition	a	competitions	c	n	DUP		b1:3247
@@ -201,7 +201,7 @@ c1:198	Abkommen	accord	an	accords	c	n	R2-SYN		oficiāls starpvalstu nolīgums; i
 c1:199	Abschleppdienst	breakdown service	a	breakdown services	c	n	DUP		b1:2053
 c1:200	Abteilungsleiter	head of department	a	heads of department	c	n			
 c1:201	antifaschistisch	anti-fascist				adj			
-c1:202	Aufenthaltsdauer	length of stay			u	n			? vārdnīcā nav apstiprināts
+c1:202	Aufenthaltsdauer	length of stay			u	n			
 c1:203	augenscheinlich	evidently				adv			
 c1:204	Güteraustausch	exchange of goods	an	exchanges of goods	c	n			
 c1:205	Flottenbasis	naval base	a	naval bases	c	n	DUP		tas pats, kas c1:24 Flottenstützpunkt
@@ -245,7 +245,7 @@ c1:242	sich bewerben	apply				v	DUP		b1:3337
 c1:243	Bezugsperson	contact person • attachment figure	a • an	contact people • attachment figures	c	n	R1		attachment figure = tuvākais cilvēks (psiholoģijā)
 c1:244	Bildhauerkunst	sculpture			u	n			
 c1:245	Bilanz	balance sheet	a	balance sheets	c	n			
-c1:246	Finanzblockade	financial blockade	a	financial blockades	c	n			? vārdnīcā nav apstiprināts
+c1:246	Finanzblockade	financial blockade	a	financial blockades	c	n			
 c1:247	Blutuntersuchung	blood test	a	blood tests	c	n			
 c1:248	Blutsverwandte	blood relation	a	blood relations	c	n			
 c1:249	Botschafter	ambassador	an	ambassadors	c	n			
@@ -259,7 +259,7 @@ c1:256	dazwischenkommen	crop up				v
 c1:257	Haushaltsdefizit	budget deficit	a	budget deficits	c	n			
 c1:258	Zolldeklaration	customs declaration	a	customs declarations	c	n			
 c1:259	Delegation	delegation	a	delegations	c	n			
-c1:260	Eigentumsdelikt	property offence	a	property offences	c	n			? vārdnīcā nav apstiprināts
+c1:260	Eigentumsdelikt	property offence	a	property offences	c	n			
 c1:261	Verkehrsdelikt	traffic offence	a	traffic offences	c	n			
 c1:262	dementsprechend	accordingly				adv			
 c1:263	dessen ungeachtet	nonetheless				adv			
@@ -271,10 +271,10 @@ c1:268	diensttauglich	fit for military service				adj	R3-EXPR
 c1:269	Dieseltreibstoff	diesel fuel			u	n			
 c1:270	Diplomatie	diplomacy			u	n			
 c1:271	diplomatisch	diplomatic				adj			
-c1:272	Dirigentenstab	conductor's baton	a	conductor's batons	c	n			? vārdnīcā nav apstiprināts
+c1:272	Dirigentenstab	conductor's baton	a	conductor's batons	c	n			
 c1:273	Diskettenlaufwerk	floppy disk drive	a	floppy disk drives	c	n			
 c1:274	disqualifizieren	disqualify				v			
-c1:275	Durchfuhrverbot	transit ban	a	transit bans	c	n			? vārdnīcā nav apstiprināts
+c1:275	Durchfuhrverbot	transit ban	a	transit bans	c	n			
 c1:276	Durchgangsverkehr	through traffic			u	n			
 c1:277	ehrenhaft	respectable				adj	R2-SYN		
 c1:278	Einflusssphäre	sphere of influence	a	spheres of influence	c	n	DUP		tas pats, kas c1:223 Einflussbereich
@@ -282,13 +282,13 @@ c1:279	eingeschrieben	registered				adj
 c1:280	Währungseinheit	currency unit	a	currency units	c	n			
 c1:281	Einkommensteuer	income tax			u	n			
 c1:282	Einlage	deposit • enclosure	a • an	deposits • enclosures	c	n	R1		deposit = noguldījums; enclosure = pielikums vēstulei
-c1:283	einreden	make somebody believe • talk into				v	R1	FORM	? vārdnīcā nav apstiprināts; make – made – made; talk somebody into something
+c1:283	einreden	make somebody believe • talk into				v	R1	FORM	make – made – made; talk somebody into something
 c1:284	sich einschmeicheln	ingratiate oneself • curry favour				v	R1		curry favour with somebody
 c1:285	Einschreibebrief	registered letter	a	registered letters	c	n	DUP		b1:705
-c1:286	Einspruchsrecht	right to object • right of veto	a • a	right to objects • rights of veto	c	n	R1		? vārdnīcā nav apstiprināts
+c1:286	Einspruchsrecht	right to object • right of veto	a • a	right to objects • rights of veto	c	n	R1		
 c1:287	Einstandsgebühr	joining fee	a	joining fees	c	n	DUP		b2:582
-c1:288	Einverständnis	mutual understanding			u	n			
-c1:289	Eisenbahnunglück	train crash • rail disaster	a • a	train crashes • rail disasters	c	n	R1		? vārdnīcā nav apstiprināts
+c1:288	Einverständnis	mutual understanding • consent			u	n	R1		mutual understanding = saprašanās; consent = piekrišana
+c1:289	Eisenbahnunglück	train crash • rail disaster	a • a	train crashes • rail disasters	c	n	R1		
 c1:290	Eisenbahnverkehr	rail traffic			u	n			
 c1:291	Elektrizitätswerk	power station	a	power stations	c	n	DUP		b1:1609
 c1:292	Elementarbegriff	basic concept	a	basic concepts	c	n			
@@ -314,16 +314,16 @@ c1:311	Feuerversicherung	fire insurance			u	n
 c1:312	Feuerwerkskörper	firework	a	fireworks	c	n			
 c1:313	Fleckenentferner	stain remover	a	stain removers	c	n			
 c1:314	Flüchtlingslager	refugee camp	a	refugee camps	c	n			
-c1:315	Fortbildungskurse	further training course	a	further training courses	c	n			? vārdnīcā nav apstiprināts
+c1:315	Fortbildungskurse	further training course	a	further training courses	c	n			
 c1:316	fortgeschritten	advanced				adj			
 c1:317	fortschrittlich	progressive				adj			
 c1:318	Freilichtmuseum	open-air museum	an	open-air museums	c	n			
 c1:319	Friedensangebot	peace offer	a	peace offers	c	n		PAIR	peace offering parasti = dāvana, lai salabtu
 c1:320	Friedensvertrag	peace treaty	a	peace treaties	c	n			
-c1:321	Friedenspolitik	peace policy	a	peace policies	c	n			? vārdnīcā nav apstiprināts
+c1:321	Friedenspolitik	peace policy	a	peace policies	c	n			
 c1:322	Fuhrunternehmen	haulage company	a	haulage companies	c	n			
 c1:323	soziale Fürsorge	social welfare			u	n			
-c1:324	Auffassungsgabe	powers of comprehension			pl	n			? vārdnīcā nav apstiprināts
+c1:324	Auffassungsgabe	powers of comprehension			pl	n			
 c1:325	Gebrauchtwaren	second-hand goods			pl	n			
 c1:326	Geburtenrate	birth rate	a	birth rates	c	n			
 c1:327	Gefängniszelle	prison cell	a	prison cells	c	n			
@@ -337,21 +337,21 @@ c1:334	Geisterstunde	witching hour	a	witching hours	c	n
 c1:335	geistesabwesend	absent-minded				adj			
 c1:336	geisteskrank	mentally ill				adj			
 c1:337	geistesschwach	intellectually disabled				adj			neitrāls vārds; senie apzīmējumi (feeble-minded) ir aizskaroši
-c1:338	Geländefahrt	off-road drive	an	off-road drives	c	n			? vārdnīcā nav apstiprināts
+c1:338	Geländefahrt	off-road drive	an	off-road drives	c	n			
 c1:339	Geldentwertung	inflation			u	n	DUP		b1:1358
 c1:340	gelegentlich	occasionally				adv	DUP		b1:3299
 c1:341	Gemäldegalerie	picture gallery	a	picture galleries	c	n			
-c1:342	Gemäldesammlung	collection of paintings	a	collections of paintings	c	n			? vārdnīcā nav apstiprināts
+c1:342	Gemäldesammlung	collection of paintings	a	collections of paintings	c	n			
 c1:343	Gemeineigentum	public property			u	n			
 c1:344	Gemütsmensch	good-natured person	a	good-natured people	c	n		FORM	person – people
 c1:345	Genmanipulation	genetic manipulation			u	n			
 c1:346	Generalprobe	dress rehearsal	a	dress rehearsals	c	n			
 c1:347	Generalstreik	general strike	a	general strikes	c	n			
 c1:348	genmanipuliert	genetically modified				adj			saīsināti GM: GM food
-c1:349	Gepäckschein	luggage receipt	a	luggage receipts	c	n			? vārdnīcā nav apstiprināts
+c1:349	Gepäckschein	baggage receipt	a	baggage receipts	c	n			
 c1:350	Gepflogenheit	custom • practice	a • a	customs • practices	c	n	R1		
 c1:351	geradebiegen	straighten out				v			
-c1:352	Schwurgericht	jury court	a	jury courts	c	n			tiesa ar zvērinātajiem; PONS: court with a jury
+c1:352	Schwurgericht	court with a jury	a	court with a juries	c	n			tiesa ar zvērinātajiem; PONS: court with a jury
 c1:353	Gerichtshof	court of law • tribunal	a • a	courts of law • tribunals	c	n	R1		
 c1:354	geringschätzig	contemptuous • disdainful				adj	R1		
 c1:355	Gesamteindruck	overall impression	an	overall impressions	c	n			
@@ -372,7 +372,7 @@ c1:369	gewissermaßen	in a sense				adv	R3-EXPR		tā sakot = so to speak (b1:266
 c1:370	glaubhaft	credible • convincing				adj	R1		
 c1:371	gleichberechtigt	equal				adj	DUP		b2:493
 c1:372	Götzenverehrung	idolatry			u	n	DUP		b2:1018
-c1:373	Grenzverletzung	border violation	a	border violations	c	n			? vārdnīcā nav apstiprināts
+c1:373	Grenzverletzung	border violation	a	border violations	c	n			
 c1:374	Grundgesetz	basic law	a	basic laws	c	n			Vācijas pamatlikums: the Basic Law
 c1:375	Gütertransport	freight transport			u	n			
 c1:376	Haft	detention			u	n			apcietinājums; in custody = apcietinājumā
@@ -381,7 +381,7 @@ c1:378	haften	be liable				v			be liable for something
 c1:379	Haftung	liability			u	n			
 c1:380	Haltbarkeitsdauer	shelf life	a	shelf lives	c	n		FORM	shelf life – shelf lives
 c1:381	Handelspartner	trading partner	a	trading partners	c	n			
-c1:382	Handelsvertretung	trade mission	a	trade missions	c	n			? vārdnīcā nav apstiprināts
+c1:382	Handelsvertretung	trade mission	a	trade missions	c	n			
 c1:383	Hauptversammlung	general meeting	a	general meetings	c	n			
 c1:384	Hausdurchsuchung	house search	a	house searches	c	n			
 c1:385	Haushaltsartikel	household item	a	household items	c	n			
@@ -392,8 +392,8 @@ c1:389	Herrschaft	rule • dominion			u	n	R1
 c1:390	herunterkommen	become run-down				v	R3-EXPR	FORM	become – became – become; nokāpt lejā = come down
 c1:391	herunterstürzen	plummet				v			
 c1:392	sich hinreißen lassen	get carried away				v	R3-EXPR	FORM	get – got – got
-c1:393	Industrieabgase	industrial emissions			pl	n			? vārdnīcā nav apstiprināts
-c1:394	Industrieabwässer	industrial wastewater			u	n			? vārdnīcā nav apstiprināts
+c1:393	Industrieabgase	industrial emissions			pl	n			
+c1:394	Industrieabwässer	industrial wastewater			u	n			
 c1:395	Industrieanlage	industrial complex • industrial plant	an • an	industrial complexes • industrial plants	c	n	R1		
 c1:396	inhaftieren	take into custody				v	R3-EXPR	FORM	take – took – taken
 c1:397	Innenarchitekt	interior designer	an	interior designers	c	n			
@@ -401,16 +401,16 @@ c1:398	Innenminister	interior minister	an	interior ministers	c	n			Lielbritānij
 c1:399	Intensivstation	intensive care unit	an	intensive care units	c	n			saīsināti ICU
 c1:400	interpretieren	interpret				v	DUP		a2:112
 c1:401	Justiz	judiciary	a	judiciaries	c	n			parasti the judiciary
-c1:402	Kabinettsitzung	cabinet meeting	a	cabinet meetings	c	n			? vārdnīcā nav apstiprināts
+c1:402	Kabinettsitzung	cabinet meeting	a	cabinet meetings	c	n			
 c1:403	Kapitalverbrechen	serious crime	a	serious crimes	c	n		PAIR	capital crime = noziegums, par ko draud nāvessods
 c1:404	Kaution	security deposit • bail	a • a	security deposits • bails	c	n	R1		par dzīvokli = deposit; tiesā = bail (bez dsk.)
 c1:405	Koalition	coalition	a	coalitions	c	n			
 c1:406	körperbehindert	physically disabled				adj			disabled ir neitrāls; handicapped mūsdienās var aizskart
 c1:407	Krankheitserreger	pathogen	a	pathogens	c	n	DUP		b2:700
-c1:408	Kriegsbeschädigte	disabled war veteran	a	disabled war veterans	c	n			? vārdnīcā nav apstiprināts
+c1:408	Kriegsbeschädigte	disabled war veteran	a	disabled war veterans	c	n			
 c1:409	Kriegsgefangene	prisoner of war	a	prisoners of war	c	n			saīsināti POW
 c1:410	Kabinettskrise	cabinet crisis	a	cabinet crises	c	n	DUP		b2:1166
-c1:411	Lawinenwarnung	avalanche warning	an	avalanche warnings	c	n			? vārdnīcā nav apstiprināts
+c1:411	Lawinenwarnung	avalanche warning	an	avalanche warnings	c	n			
 c1:412	Lebenserwartung	life expectancy			u	n			
 c1:413	lebensgefährlich	life-threatening				adj			
 c1:414	Lebensgefährte	unmarried partner	an	unmarried partners	c	n			
@@ -421,31 +421,31 @@ c1:418	Liebesbeziehung	intimate relationship	an	intimate relationships	c	n
 c1:419	Liebeserklärung	declaration of love	a	declarations of love	c	n			
 c1:420	Linksextremismus	left-wing extremism			u	n			
 c1:421	Machtergreifung	seizure of power	a	seizures of power	c	n			
-c1:422	Machtübernahme	assumption of power	an	assumptions of power	c	n			? vārdnīcā nav apstiprināts
+c1:422	Machtübernahme	assumption of power	an	assumptions of power	c	n			
 c1:423	Magnetstreifen	magnetic strip	a	magnetic strips	c	n			
 c1:424	Marschflugkörper	cruise missile	a	cruise missiles	c	n			
 c1:425	Massenherstellung	mass production			u	n			
 c1:426	materialistisch	materialistic				adj			
 c1:427	Meineid	perjury			u	n			
 c1:428	menschenfeindlich	misanthropic				adj			
-c1:429	militärpflichtig	subject to conscription				adj	R2-SYN		? vārdnīcā nav apstiprināts
+c1:429	militärpflichtig	subject to conscription				adj	R2-SYN		
 c1:430	Nachschlagewerk	reference book	a	reference books	c	n			
 c1:431	namhaft	renowned				adj			
 c1:432	Nichtangriffspakt	non-aggression pact	a	non-aggression pacts	c	n			
 c1:433	niedergeschlagen	dejected				adj			
-c1:434	Ölembargo	oil embargo	an	oil embargoes	c	n		FORM	? vārdnīcā nav apstiprināts; embargo – embargoes
-c1:435	Oppositionsführer	opposition leader	an	opposition leaders	c	n			? vārdnīcā nav apstiprināts
+c1:434	Ölembargo	oil embargo	an	oil embargoes	c	n		FORM	embargo – embargoes
+c1:435	Oppositionsführer	opposition leader	an	opposition leaders	c	n			
 c1:436	Oppositionspartei	opposition party	an	opposition parties	c	n			
-c1:437	Originalausgabe	original edition	an	original editions	c	n			? vārdnīcā nav apstiprināts
+c1:437	Originalausgabe	original edition	an	original editions	c	n			
 c1:438	Originalfassung	original version	an	original versions	c	n			
-c1:439	Originalgemälde	original painting	an	original paintings	c	n			? vārdnīcā nav apstiprināts
-c1:440	Parteifunktionär	party official	a	party officials	c	n			? vārdnīcā nav apstiprināts
-c1:441	Pflichtlektüre	compulsory reading			u	n			? vārdnīcā nav apstiprināts
+c1:439	Originalgemälde	original painting	an	original paintings	c	n			
+c1:440	Parteifunktionär	party official	a	party officials	c	n			
+c1:441	Pflichtlektüre	required reading			u	n			
 c1:442	Preisfrage	quiz question	a	quiz questions	c	n			
 c1:443	Pressefreiheit	freedom of the press			u	n			
-c1:444	Pressevertreter	press representative	a	press representatives	c	n			? vārdnīcā nav apstiprināts
+c1:444	Pressevertreter	press representative	a	press representatives	c	n			
 c1:445	Presseerklärung	press release	a	press releases	c	n			
 c1:446	Produktionskosten	production costs			pl	n			
-c1:447	Produktionsweise	production method	a	production methods	c	n			? vārdnīcā nav apstiprināts
+c1:447	Produktionsweise	production method	a	production methods	c	n			
 c1:448	Rangierbahnhof	marshalling yard	a	marshalling yards	c	n			
 c1:449	rätselhaft	enigmatic				adj			mīklains; noslēpumains = mysterious (b2:2452)

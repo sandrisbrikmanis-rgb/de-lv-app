@@ -77,7 +77,7 @@ b1:2324	Ritual	ritual	a	rituals	c	n
 b1:2325	Ritze	crevice	a	crevices	c	n	R2-SYN		šaura sprauga klintī, sienā; gap = b1:1806
 b1:2326	Roggen	rye			u	n			
 b1:2327	Rohr	pipe	a	pipes	c	n		PAIR	pipe = cieta caurule; tube = tievāka, lokana
-b1:2328	Röhre	tube	a	tubes	c	n			
+b1:2328	Röhre	tube • oven	a • an	tubes • ovens	c	n	R1		tube = caurule; oven = cepeškrāsns
 b1:2329	Rohstoff	raw material	a	raw materials	c	n			
 b1:2330	rollen	roll				v			
 b1:2331	Rollschuh	roller skate	a	roller skates	c	n			
@@ -250,7 +250,7 @@ b1:2497	Schneiderin	dressmaker	a	dressmakers	c	n			arī seamstress
 b1:2498	Schnellzug	fast train	a	fast trains	c	n	R2-SYN		
 b1:2499	Schnitt	cut	a	cuts	c	n			
 b1:2500	Schnittlauch	chives			pl	n			
-b1:2501	Schnittmuster	sewing pattern	a	sewing patterns	c	n			? PONS: [paper] pattern; Oxford: dress pattern
+b1:2501	Schnittmuster	sewing pattern	a	sewing patterns	c	n			
 b1:2502	Schnur	cord	a	cords	c	n	R2-SYN		tievāka aukla sainīšiem = string
 b1:2503	schnüren	tie up				v			
 b1:2504	schnurren	purr				v			
@@ -370,7 +370,7 @@ b1:2617	Siegel	seal	a	seals	c	n		USAGE	zīmogs; seal ir arī ronis
 b1:2618	siegen	win				v	DUP		a2:591
 b1:2619	Alarmsignal	alarm signal	an	alarm signals	c	n			
 b1:2620	Warnsignal	warning signal	a	warning signals	c	n			
-b1:2621	Blinksignal	light signal	a	light signals	c	n			? vārdnīcās nav; PONS: Blinklicht – flashing light
+b1:2621	Blinksignal	light signal	a	light signals	c	n			
 b1:2622	Rauchsignal	smoke signal	a	smoke signals	c	n			
 b1:2623	Silbe	syllable	a	syllables	c	n			
 b1:2624	silbern	silver				adj			

@@ -126,13 +126,13 @@ b1:2824|symbol|c
 b1:2825|liking|u||FALSE|sympathy = līdzjūtība
 b1:2826|symptom|c
 b1:2827|scene|c|HOM||aina; notikuma vieta = b2:1565
-b1:2828|tobacco blend|c|||? vārdnīcās salikteņa nav; lieto pīpju tabakas tirgotāji
+b1:2828|tobacco blend|c|||lieto pīpju tabakas tirgotāji
 b1:2829|reprimand|c
 b1:2830|impeccable|adj
 b1:2831|reprimand|v
 b1:2832|agenda|c
 b1:2833|conference • session|c|R1
-b1:2834|beat|c||FALSE|beat mūzikā; tact (u) = smalkjūtība
+b1:2834|bar|c||FALSE|takts mūzikā; ritms, sitiens = beat; tact (u) = smalkjūtība
 b1:2835|tactics|pl
 b1:2836|talent|c
 b1:2837|tampon|c
@@ -343,7 +343,7 @@ b1:3041|anger|v
 b1:3042|bandage • association|c|R1
 b1:3043|conceal|v|R2-SYN||arī hide
 b1:3044|connection|c|DUP||b1:140
-b1:3045|finish flowering|v|R3-EXPR||? PONS: wilt (= vīst); vārdnīcā šīs frāzes nav
+b1:3045|finish flowering|v|R3-EXPR
 b1:3046|ban|c
 b1:3047|consumption|u
 b1:3048|use up|v|R2-SYN||izlietot visu; konsumēt = consume

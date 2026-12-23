@@ -91,7 +91,7 @@ b1:1888	mitten	in the middle				adv	R3-EXPR
 b1:1889	mittlere	middle				adj			
 b1:1890	Mobbing	bullying			u	n		FALSE	vācu Mobbing ≠ angļu mobbing; darbā: workplace bullying
 b1:1891	mobil	mobile				adj			
-b1:1892	Mobilfunk	mobile phone network	a	mobile phone networks	c	n			? salikums vārdnīcās nav atrasts
+b1:1892	Mobilfunk	mobile phone network	a	mobile phone networks	c	n			
 b1:1893	Model	model	a	models	c	n	HOM		fotomodelis; modelis (makets, paraugs) → a2:955
 b1:1894	Modem	modem	a	modems	c	n			
 b1:1895	Modenschau	fashion show	a	fashion shows	c	n			
@@ -109,7 +109,7 @@ b1:1906	Moral	morality			u	n		PAIR	morality = morāle, morale = kaujas gars
 b1:1907	Mord	murder	a	murders	c	n			
 b1:1908	Morgenpost	morning post			u	n			
 b1:1909	Morgenrock	dressing gown	a	dressing gowns	c	n			
-b1:1910	Morgenrot	red morning sky	a	red morning skies	c	n	R2-SYN		? PONS: red sky; dawn = rītausma, ne blāzma
+b1:1910	Morgenrot	red dawn	a	red dawns	c	n	R2-SYN		dawn = rītausma, ne blāzma
 b1:1911	Moslem	Muslim	a	Muslims	c	n			
 b1:1912	Most	fruit juice			u	n	DUP		a2:535
 b1:1913	motivieren	motivate				v			
@@ -272,7 +272,7 @@ b1:2069	Pastor	pastor	a	pastors	c	n
 b1:2070	Pate	godfather	a	godfathers	c	n			
 b1:2071	Patin	godmother	a	godmothers	c	n			
 b1:2072	peinlich	embarrassing • awkward				adj	R1		
-b1:2073	Pellkartoffel	unpeeled boiled potato	an	unpeeled boiled potatoes	c	n			? aprakstoša vārdkopa, vārdnīcā nav; jacket potato = cepts ar mizu
+b1:2073	Pellkartoffel	unpeeled boiled potato	an	unpeeled boiled potatoes	c	n			jacket potato = cepts ar mizu
 b1:2074	Pelz	fur coat	a	fur coats	c	n			kažoks; kažokāda = fur (a2:475)
 b1:2075	Pendel	pendulum	a	pendulums	c	n			
 b1:2076	Pendelbus	shuttle bus	a	shuttle buses	c	n			
@@ -294,7 +294,7 @@ b1:2091	Pfeiler	pillar	a	pillars	c	n
 b1:2092	Pfiff	whistle	a	whistles	c	n	DUP		b1:2089
 b1:2093	Pfingsten	Whitsun			np	n			
 b1:2094	Pfingstrose	peony	a	peonies	c	n			
-b1:2095	Pfirsichhaut	peach skin			u	n			? vārdnīcās nav atrasts
+b1:2095	Pfirsichhaut	peach skin			u	n			
 b1:2096	Pflege	care			u	n			
 b1:2097	pflegeleicht	low-maintenance • easy-care				adj	R1		easy-care = par audumu, apģērbu
 b1:2098	pflegen	care for				v			
@@ -346,7 +346,7 @@ b1:2143	Porto	postage			u	n
 b1:2144	Porträt	portrait	a	portraits	c	n			
 b1:2145	Porzellan	porcelain			u	n			
 b1:2146	Position	position	a	positions	c	n			
-b1:2147	Postanweisung	money transfer • postal order	a • a	money transfers • postal orders	c	n	R1		? money transfer vārdnīcās nav; postal order = pasta pārvedums
+b1:2147	Postanweisung	money transfer • postal order	a • a	money transfers • postal orders	c	n	R1		postal order = pasta pārvedums
 b1:2148	Posten	post	a	posts	c	n	HOM		amats
 b1:2149	Postfach	PO box	a	PO boxes	c	n			PO = Post Office
 b1:2150	prächtig	magnificent				adj			
@@ -408,7 +408,7 @@ b1:2205	Radau	racket	a	rackets	c	n	R2-SYN		sarunvalodā: liels troksnis; arī te
 b1:2206	Radioapparat	radio set	a	radio sets	c	n	R2-SYN		parasti vienkārši radio
 b1:2207	Radioamateur	radio amateur	a	radio amateurs	c	n			
 b1:2208	Radiosendung	radio programme	a	radio programmes	c	n			
-b1:2209	Radspur	wheel track	a	wheel tracks	c	n			? vārdnīcās nav atrasts
+b1:2209	Radspur	wheel track	a	wheel tracks	c	n			
 b1:2210	ragen	rise up				v		FORM	rise – rose – risen
 b1:2211	Rahmen	frame • framework	a • a	frames • frameworks	c	n	R1		frame = rāmis, framework = ietvars (pārnestā nozīmē)
 b1:2212	Rang	rank	a	ranks	c	n			
@@ -417,7 +417,7 @@ b1:2214	rasch	rapid				adj	R2-SYN		par norisi: rapid growth
 b1:2215	rasen	speed				v	HOM	FORM	speed – sped – sped
 b1:2216	Rasenmäher	lawnmower	a	lawnmowers	c	n			
 b1:2217	Rasierklinge	razor blade	a	razor blades	c	n			
-b1:2218	Rasierzeug	shaving kit	a	shaving kits	c	n			? Vikivārdnīcā shaving kit = kosmētikas somiņa
+b1:2218	Rasierzeug	shaving kit	a	shaving kits	c	n			
 b1:2219	raspeln	grate				v			
 b1:2220	Rasse	breed • race	a • a	breeds • races	c	n	HOM		breed = dzīvnieku šķirne, race = rase; sacīkstes → a2:1152
 b1:2221	Rast	rest			u	n	HOM		atpūta; atlikums → a2:1158
@@ -430,7 +430,7 @@ b1:2227	Ratschlag	advice			u	n		USAGE	bez daudzskaitļa: a piece of advice; darb
 b1:2228	Ratte	rat	a	rats	c	n			
 b1:2229	Rattenfalle	rat trap	a	rat traps	c	n			
 b1:2230	Rattengift	rat poison			u	n			
-b1:2231	rauben	rob				v		PAIR	rob a person, a bank; steal a thing
+b1:2231	rauben	rob • steal				v	R1	PAIR	rob a person, a bank; steal a thing (steal – stole – stolen)
 b1:2232	Raucherabteil	smoking compartment	a	smoking compartments	c	n			
 b1:2233	räuchern	smoke				v	HOM		kūpināt (gaļu, zivis); smēķēt = a1:490
 b1:2234	räumen	clear • vacate				v	R1		clear = novākt, vacate = atbrīvot (telpas)
