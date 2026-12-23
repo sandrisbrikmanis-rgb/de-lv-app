@@ -1,0 +1,567 @@
+{
+ "id": "lesson1",
+ "title": "Lekcija 1",
+ "subtitle": "Glagoli v sedanjiku, besedišče, slovnica in prevajanje",
+ "intro": "Prva lekcija: glagoli v sedanjiku, besedišče, izgovorjava, slovnica in prevajanje.",
+ "sections": [
+  {
+   "key": "verbi",
+   "title": "Glagoli v sedanjiku",
+   "intro": "Glagoli in njihove oblike v sedanjiku.",
+   "groups": [
+    {
+     "title": "*come* — priti, prihajati",
+     "items": [
+      {
+       "id": "k1.1",
+       "en": "I come",
+       "lv": "jaz pridem"
+      },
+      {
+       "id": "k1.2",
+       "en": "you come",
+       "lv": "ti prideš"
+      },
+      {
+       "id": "k1.3",
+       "en": "he / she comes",
+       "lv": "on / ona pride"
+      },
+      {
+       "id": "k1.4",
+       "en": "we come",
+       "lv": "mi pridemo"
+      },
+      {
+       "id": "k1.5",
+       "en": "you come",
+       "lv": "vi pridete"
+      },
+      {
+       "id": "k1.6",
+       "en": "they come",
+       "lv": "oni / one pridejo"
+      }
+     ]
+    },
+    {
+     "title": "*go* — iti",
+     "items": [
+      {
+       "id": "k2.1",
+       "en": "I go",
+       "lv": "jaz grem"
+      },
+      {
+       "id": "k2.2",
+       "en": "you go",
+       "lv": "ti greš"
+      },
+      {
+       "id": "k2.3",
+       "en": "he / she goes",
+       "lv": "on / ona gre"
+      },
+      {
+       "id": "k2.4",
+       "en": "we go",
+       "lv": "mi gremo"
+      },
+      {
+       "id": "k2.5",
+       "en": "you go",
+       "lv": "vi greste"
+      },
+      {
+       "id": "k2.6",
+       "en": "they go",
+       "lv": "oni / one gredo"
+      }
+     ]
+    },
+    {
+     "title": "*stand* — stati",
+     "items": [
+      {
+       "id": "k3.1",
+       "en": "I stand",
+       "lv": "jaz stojim"
+      },
+      {
+       "id": "k3.2",
+       "en": "you stand",
+       "lv": "ti stojiš"
+      },
+      {
+       "id": "k3.3",
+       "en": "he / she stands",
+       "lv": "on / ona stoji"
+      },
+      {
+       "id": "k3.4",
+       "en": "we stand",
+       "lv": "mi stojimo"
+      },
+      {
+       "id": "k3.5",
+       "en": "you stand",
+       "lv": "vi stojite"
+      },
+      {
+       "id": "k3.6",
+       "en": "they stand",
+       "lv": "oni / one stojijo"
+      }
+     ]
+    },
+    {
+     "title": "*sing* — peti",
+     "items": [
+      {
+       "id": "k4.1",
+       "en": "I sing",
+       "lv": "jaz pojem"
+      },
+      {
+       "id": "k4.2",
+       "en": "you sing",
+       "lv": "ti poješ"
+      },
+      {
+       "id": "k4.3",
+       "en": "he / she sings",
+       "lv": "on / ona poje"
+      },
+      {
+       "id": "k4.4",
+       "en": "we sing",
+       "lv": "mi pojemo"
+      },
+      {
+       "id": "k4.5",
+       "en": "you sing",
+       "lv": "vi pojete"
+      },
+      {
+       "id": "k4.6",
+       "en": "they sing",
+       "lv": "oni / one pojejo"
+      }
+     ]
+    },
+    {
+     "title": "Primeri",
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Za to, kar se dogaja prav zdaj, v angleščini uporabimo *am*, *is* ali *are* in glagol z -ing. Razlaga je v razdelku „Slovnica“."
+      },
+      {
+       "id": "p.1",
+       "en": "Are you standing? Yes, I am standing.",
+       "lv": "Ali stojiš? Da, stojim."
+      },
+      {
+       "id": "p.2",
+       "en": "Is Albert standing? Yes, he is standing.",
+       "lv": "Ali Albert stoji? Da, stoji."
+      },
+      {
+       "id": "p.3",
+       "en": "Is Martha standing? Yes, she is standing.",
+       "lv": "Ali Martha stoji? Da, stoji."
+      },
+      {
+       "id": "p.4",
+       "en": "Who is coming and singing? Albert and Martha are coming and singing.",
+       "lv": "Kdo prihaja in poje? Albert in Martha prihajata in pojeta."
+      },
+      {
+       "id": "p.5",
+       "en": "Are you going? Yes, we are going.",
+       "lv": "Ali greste? Da, gremo."
+      },
+      {
+       "id": "p.6",
+       "en": "Who is standing and singing? Albert and Martha are standing and singing.",
+       "lv": "Kdo stoji in poje? Albert in Martha stojita in pojeta."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Besedišče",
+   "intro": "Približna izgovorjava besed je navedena v oklepajih s slovenskimi črkami. Če ima beseda več zlogov, je naglašeni zlog zapisan z velikimi črkami. Dvopičje pomeni, da je samoglasnik pred njim dolg: a:, e:, i:, o:, u:. Znaka th in dh sta glasova, ki ju izgovorimo s konico jezika ob zgornjih zobeh: th je nezveneč, dh je zveneč. Črka h je samo rahel izdih, ng je en sam glas skozi nos, kot n v besedi „banka“. To velja tudi za vse naslednje lekcije.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "we",
+       "lv": "mi",
+       "ipa": "wi:"
+      },
+      {
+       "id": "v.2",
+       "lv": "Črko w izgovorimo kot zelo kratek u z zaokroženimi ustnicami, podobno kot slovenski v na koncu besede „siv“, in ne kot v v besedi „voda“. V oklepajih ta glas pišemo z w."
+      },
+      {
+       "id": "v.3",
+       "en": "come",
+       "lv": "priti, prihajati",
+       "ipa": "kam"
+      },
+      {
+       "id": "v.4",
+       "en": "go",
+       "lv": "iti",
+       "ipa": "gou"
+      },
+      {
+       "id": "v.5",
+       "en": "stand",
+       "lv": "stati",
+       "ipa": "ständ"
+      },
+      {
+       "id": "v.6",
+       "en": "sing",
+       "lv": "peti",
+       "ipa": "sing"
+      },
+      {
+       "id": "v.7",
+       "en": "you come",
+       "lv": "ti prideš",
+       "ipa": "ju: kam"
+      },
+      {
+       "id": "v.8",
+       "en": "he comes",
+       "lv": "on pride",
+       "ipa": "hi: kamz"
+      },
+      {
+       "id": "v.9",
+       "en": "she comes",
+       "lv": "ona pride",
+       "ipa": "ši: kamz"
+      },
+      {
+       "id": "v.10",
+       "en": "who?",
+       "lv": "kdo?",
+       "ipa": "hu:"
+      },
+      {
+       "id": "v.11",
+       "en": "yes",
+       "lv": "da",
+       "ipa": "jes"
+      },
+      {
+       "id": "v.12",
+       "en": "and",
+       "lv": "in",
+       "ipa": "änd"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izgovorjava",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Pravilna izgovorjava besed, zapisana s slovenskimi črkami, je navedena v lekcijah."
+      },
+      {
+       "id": "i.2",
+       "lv": "V angleščini se beseda pogosto piše drugače, kot se izgovori, zato se izgovorjavo uči skupaj z besedo: *come* (kam), *who* (hu:)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Znak ä v oklepajih je zelo širok e, še bolj odprt kot v besedi „žena“: *stand* (ständ), *and* (änd)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Črki ng na koncu besede izgovorimo kot en glas skozi nos, g se posebej ne sliši: *sing* (sing), *singing* (SINGing)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Slovnica",
+   "groups": [
+    {
+     "title": "Nedoločnik",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Osnovna oblika glagola. V angleščini nima posebne končnice. Za drugimi glagoli in v seznamih besed je pred njo pogosto *to*."
+      },
+      {
+       "id": "g1.2",
+       "en": "to come, to go, to stand, to sing",
+       "lv": "priti, iti, stati, peti"
+      }
+     ]
+    },
+    {
+     "title": "Končnice v sedanjiku",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "V navadnem sedanjiku imajo skoraj vse osebe osnovno obliko. Končnico -s dodamo samo, če je vršilec dejanja *he*, *she*, *it* ali ena oseba ali stvar: *he sings*, *Martha sings*."
+      },
+      {
+       "id": "g2.2",
+       "en": "sing",
+       "lv": "jaz pojem, ti poješ, mi pojemo, vi pojete, oni pojejo"
+      },
+      {
+       "id": "g2.3",
+       "en": "sing + s = sings",
+       "lv": "on / ona poje"
+      },
+      {
+       "id": "g2.4",
+       "en": "go + es = goes",
+       "lv": "on / ona gre"
+      },
+      {
+       "id": "g2.5",
+       "lv": "Ta sedanjik (*I sing*) uporabljamo za to, kar se dogaja pogosto, običajno ali vedno: *Martha sings.* — Martha poje (to počne redno)."
+      }
+     ]
+    },
+    {
+     "title": "Kaj se dogaja prav zdaj?",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Za to, kar se dogaja v tem trenutku, uporabimo: *am*, *is* ali *are* + glagol z -ing. V slovenščini je v obeh primerih isti sedanjik."
+      },
+      {
+       "id": "g3.2",
+       "en": "I am singing",
+       "lv": "jaz (zdaj) pojem"
+      },
+      {
+       "id": "g3.3",
+       "en": "you are singing",
+       "lv": "ti (zdaj) poješ"
+      },
+      {
+       "id": "g3.4",
+       "en": "he / she is singing",
+       "lv": "on / ona (zdaj) poje"
+      },
+      {
+       "id": "g3.5",
+       "en": "we are singing",
+       "lv": "mi (zdaj) pojemo"
+      },
+      {
+       "id": "g3.6",
+       "en": "you are singing",
+       "lv": "vi (zdaj) pojete"
+      },
+      {
+       "id": "g3.7",
+       "en": "they are singing",
+       "lv": "oni / one (zdaj) pojejo"
+      },
+      {
+       "id": "g3.8",
+       "lv": "Končni e besede *come* pred -ing izpade: *come* → *coming*."
+      },
+      {
+       "id": "g3.9",
+       "lv": "V pogovoru rečemo na kratko: *I'm*, *you're*, *he's*, *she's*, *we're*, *they're*."
+      }
+     ]
+    },
+    {
+     "title": "Vprašalni stavki",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Če je v povedi *am*, *is* ali *are*, to besedo v vprašanju postavimo pred osebo."
+      },
+      {
+       "id": "g4.2",
+       "en": "You are coming. Are you coming?",
+       "lv": "Ti prihajaš. Ali prihajaš?"
+      },
+      {
+       "id": "g4.3",
+       "en": "He is singing. Is he singing?",
+       "lv": "On poje. Ali on poje?"
+      },
+      {
+       "id": "g4.4",
+       "lv": "V navadnem sedanjiku vprašanje začnemo z *do*, če je oseba *he* ali *she*, pa z *does*. Glagol je takrat brez -s."
+      },
+      {
+       "id": "g4.5",
+       "en": "You sing. Do you sing?",
+       "lv": "Ti poješ. Ali ti poješ?"
+      },
+      {
+       "id": "g4.6",
+       "en": "He sings. Does he sing?",
+       "lv": "On poje. Ali on poje?"
+      },
+      {
+       "id": "g4.7",
+       "lv": "Če vprašamo z *who* — kdo?, se besedni red ne spremeni: *Who is singing?* — Kdo poje?"
+      }
+     ]
+    },
+    {
+     "title": "Osebnega zaimka ne smemo izpustiti",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "V slovenščini lahko rečemo „Prihajam“. V angleščini moramo vedno povedati tudi osebo, ker je končnica ne pokaže: *I am coming.*"
+      },
+      {
+       "id": "g5.2",
+       "en": "Are you coming? Yes, I am coming.",
+       "lv": "Ali prihajaš? Da, prihajam."
+      }
+     ]
+    },
+    {
+     "title": "Razlika med osebami",
+     "items": [
+      {
+       "id": "g6.1",
+       "en": "he comes",
+       "lv": "on pride"
+      },
+      {
+       "id": "g6.2",
+       "en": "she comes",
+       "lv": "ona pride"
+      },
+      {
+       "id": "g6.3",
+       "en": "they come",
+       "lv": "oni prihajajo, one prihajajo"
+      },
+      {
+       "id": "g6.4",
+       "lv": "*you* pomeni „ti“, „vidva“, „vi“ in tudi vljudnostni „vi“. Pomen razberemo iz okoliščin."
+      },
+      {
+       "id": "g6.5",
+       "lv": "*I* — jaz — vedno pišemo z veliko začetnico, tudi sredi povedi."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Prevedi",
+   "intro": "Povej po angleško, kaj se dogaja prav zdaj. Na kartici se potem pokaže odgovor.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Ali prihajaš?",
+       "en": "Are you coming?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Da, prihajam.",
+       "en": "Yes, I am coming.",
+       "also": [
+        "Yes, I'm coming."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kdo poje?",
+       "en": "Who is singing?",
+       "also": [
+        "Who's singing?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Martha poje.",
+       "en": "Martha is singing."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Ali oni gredo?",
+       "en": "Are they going?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Da, oni gredo.",
+       "en": "Yes, they are going.",
+       "also": [
+        "Yes, they're going."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Ali on stoji?",
+       "en": "Is he standing?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Da, on stoji.",
+       "en": "Yes, he is standing.",
+       "also": [
+        "Yes, he's standing."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Mi gremo.",
+       "en": "We are going.",
+       "also": [
+        "We're going."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ali vi greste?",
+       "en": "Are you going?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Albert in Martha prihajata in odhajata.",
+       "en": "Albert and Martha are coming and going."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,352 @@
+{
+ "id": "pageSentences",
+ "title": "Zgradba povedi",
+ "subtitle": "Besedni red, vprašanje, not",
+ "intro": "V angleški povedi je besedni red stalen: najprej tisti, ki dejanje opravlja, potem glagol, potem vse drugo. Za vprašanje in zanikanje je potreben pomožni glagol: *am*, *is*, *are* ali *do*, *does*.",
+ "sections": [
+  {
+   "key": "kartiba",
+   "title": "Besedni red",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.0",
+       "lv": "Kdo dela? + glagol + kaj? + kje? ali kdaj? Končnice samostalnikov ne pokažejo, kdo kaj dela, zato besed ne smemo prosto premikati."
+      },
+      {
+       "id": "k.1",
+       "en": "Mary is singing.",
+       "lv": "Mary poje."
+      },
+      {
+       "id": "k.2",
+       "en": "Paul is drawing a house.",
+       "lv": "Paul riše hišo."
+      },
+      {
+       "id": "k.3",
+       "en": "Paul sees Mary.",
+       "lv": "Paul vidi Mary."
+      },
+      {
+       "id": "k.4",
+       "en": "Mary sees Paul.",
+       "lv": "Mary vidi Paula."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautajums",
+   "title": "Vprašanje z *am*, *is*, *are*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "j.0",
+       "lv": "*am*, *is* ali *are* se postavi pred tistega, ki dejanje opravlja. Posebne besede za „ali“ v angleščini ni."
+      },
+      {
+       "id": "j.1",
+       "en": "You are coming.",
+       "lv": "Ti prihajaš."
+      },
+      {
+       "id": "j.2",
+       "en": "Are you coming?",
+       "lv": "Ali prihajaš?"
+      },
+      {
+       "id": "j.3",
+       "en": "He is singing.",
+       "lv": "On poje."
+      },
+      {
+       "id": "j.4",
+       "en": "Is he singing?",
+       "lv": "Ali on poje?"
+      },
+      {
+       "id": "j.5",
+       "en": "Are you standing? Yes, I am standing.",
+       "lv": "Ali stojiš? Da, stojim."
+      },
+      {
+       "id": "j.6",
+       "en": "Are you going? Yes, we are going.",
+       "lv": "Ali greste? Da, gremo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "do",
+   "title": "Vprašanje z *do*, *does*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.0",
+       "lv": "V navadnem sedanjiku (pogosto, vedno, na splošno) vprašanje začnemo z *do*, če je oseba *he*, *she* ali *it*, pa z *does*. Glagol je takrat brez -s."
+      },
+      {
+       "id": "d.1",
+       "en": "You sing.",
+       "lv": "Ti poješ."
+      },
+      {
+       "id": "d.2",
+       "en": "Do you sing?",
+       "lv": "Ali ti poješ?"
+      },
+      {
+       "id": "d.3",
+       "en": "He works.",
+       "lv": "On dela."
+      },
+      {
+       "id": "d.4",
+       "en": "Does he work?",
+       "lv": "Ali on dela?"
+      },
+      {
+       "id": "d.5",
+       "lv": "*am*, *is*, *are* in *do*, *does* v enem vprašanju ne uporabljamo skupaj: *Are you singing?* ali *Do you sing?*"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "persona",
+   "title": "Osebe ne smemo izpustiti",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.0",
+       "lv": "V slovenščini lahko rečemo „Pojem“. V angleščini je treba *I*, *you*, *he* … povedati (razen v velelniku), ker je oblika glagola ne pokaže."
+      },
+      {
+       "id": "i.1",
+       "en": "I am singing.",
+       "lv": "Pojem."
+      },
+      {
+       "id": "i.2",
+       "en": "Are you coming?",
+       "lv": "Ali prihajaš?"
+      },
+      {
+       "id": "i.3",
+       "en": "He is singing, but she is working.",
+       "lv": "On poje, ona pa dela."
+      },
+      {
+       "id": "i.4",
+       "en": "It is raining.",
+       "lv": "Dežuje. Tudi tukaj je potreben *it*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautvardi",
+   "title": "Vprašanja z vprašalnico",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "q.0",
+       "lv": "Vprašalnica (*what*, *who*, *where* …) je čisto na začetku. Za njo je enak besedni red kot v drugih vprašanjih."
+      },
+      {
+       "id": "q.1",
+       "en": "What are you doing?",
+       "lv": "Kaj delaš?"
+      },
+      {
+       "id": "q.2",
+       "en": "What is he doing?",
+       "lv": "Kaj dela on?"
+      },
+      {
+       "id": "q.3",
+       "en": "What is she doing?",
+       "lv": "Kaj dela ona?"
+      },
+      {
+       "id": "q.4",
+       "en": "What are they doing?",
+       "lv": "Kaj delajo oni?"
+      },
+      {
+       "id": "q.5",
+       "en": "Where do you work?",
+       "lv": "Kje delaš?"
+      },
+      {
+       "id": "q.6",
+       "en": "Who is singing?",
+       "lv": "Kdo poje?"
+      },
+      {
+       "id": "q.7",
+       "lv": "Če *who* pomeni „kdo?“, *do* in *does* nista potrebna: *Who works here?* — Kdo dela tukaj?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "noliegums",
+   "title": "Zanikanje z *not*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.0",
+       "lv": "*not* stoji za *am*, *is*, *are*. V navadnem sedanjiku pred glagolom rečemo *do not* ali *does not*."
+      },
+      {
+       "id": "n.1",
+       "en": "I am not playing.",
+       "lv": "(Zdaj) se ne igram."
+      },
+      {
+       "id": "n.2",
+       "en": "Paul is not asking.",
+       "lv": "Paul ne sprašuje."
+      },
+      {
+       "id": "n.3",
+       "en": "He is not coming.",
+       "lv": "On ne prihaja."
+      },
+      {
+       "id": "n.4",
+       "en": "They are not singing.",
+       "lv": "Oni / one ne pojejo."
+      },
+      {
+       "id": "n.5",
+       "en": "I do not play.",
+       "lv": "(Na splošno) se ne igram."
+      },
+      {
+       "id": "n.6",
+       "en": "He does not work here.",
+       "lv": "On ne dela tukaj."
+      },
+      {
+       "id": "n.7",
+       "lv": "V pogovoru rečemo na kratko: *isn't*, *aren't*, *don't*, *doesn't*. *I am not* krajšamo drugače: *I'm not*."
+      },
+      {
+       "id": "n.8",
+       "lv": "Samostojni odgovor „ne“ je *no*, „ne“ ob glagolu pa je *not*: *Are you playing? No, I am not playing.* — Ali se igraš? Ne, ne igram se."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "isi",
+   "title": "Kratki odgovori",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.0",
+       "lv": "V angleščini pogosto odgovorimo kratko, vendar ne samo z *yes* ali *no*. Ponovimo osebo in pomožni glagol."
+      },
+      {
+       "id": "a.1",
+       "en": "Are you coming? Yes, I am.",
+       "lv": "Ali prihajaš? Da."
+      },
+      {
+       "id": "a.2",
+       "en": "Is he working? No, he is not.",
+       "lv": "Ali on dela? Ne."
+      },
+      {
+       "id": "a.3",
+       "en": "Do you sing? Yes, I do.",
+       "lv": "Ali ti poješ? Da."
+      },
+      {
+       "id": "a.4",
+       "en": "Does she draw? No, she does not.",
+       "lv": "Ali ona riše? Ne."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Povedi iz 2. lekcije",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "en": "Are you playing? No, I am not playing; I am working.",
+       "lv": "Ali se igraš? Ne, ne igram se, delam."
+      },
+      {
+       "id": "t.2",
+       "en": "Paul is not asking; he is working.",
+       "lv": "Paul ne sprašuje, on dela."
+      },
+      {
+       "id": "t.3",
+       "en": "Are you working? No, I am not working; I am singing.",
+       "lv": "Ali delaš? Ne, ne delam, pojem."
+      },
+      {
+       "id": "t.4",
+       "en": "What is Paul doing? He is playing.",
+       "lv": "Kaj dela Paul? Igra se."
+      },
+      {
+       "id": "t.5",
+       "en": "What is Mary doing? She is singing.",
+       "lv": "Kaj dela Mary? Poje."
+      },
+      {
+       "id": "t.6",
+       "en": "Paul is playing, but Mary is singing.",
+       "lv": "Paul se igra, Mary pa poje."
+      },
+      {
+       "id": "t.7",
+       "en": "Are you singing? No, we are not singing; we are working.",
+       "lv": "Ali pojete? Ne, ne pojemo, delamo."
+      },
+      {
+       "id": "t.8",
+       "en": "What are Paul and Mary doing? They are asking. They are not answering.",
+       "lv": "Kaj delata Paul in Mary? Sprašujeta. Ne odgovarjata."
+      },
+      {
+       "id": "t.9",
+       "en": "Who is working? We are working. We are doing sums and drawing.",
+       "lv": "Kdo dela? Mi delamo. Računamo in rišemo."
+      },
+      {
+       "id": "t.10",
+       "en": "They are coming, asking, answering, working, playing, singing and going.",
+       "lv": "Prihajajo, sprašujejo, odgovarjajo, delajo, se igrajo, pojejo in gredo."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

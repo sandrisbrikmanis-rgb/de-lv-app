@@ -1,0 +1,780 @@
+{
+ "id": "lesson10",
+ "title": "Lekcija 10",
+ "subtitle": "be, can, zdravje, starost in poklici",
+ "intro": "Deseta lekcija: be, can, velelne oblike, zdravje, starost in poklici.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogi / povedi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I am healthy.",
+       "lv": "Jaz sem zdrav."
+      },
+      {
+       "id": "d.2",
+       "en": "You are healthy.",
+       "lv": "Ti si zdrav."
+      },
+      {
+       "id": "d.3",
+       "en": "He is healthy.",
+       "lv": "On je zdrav."
+      },
+      {
+       "id": "d.4",
+       "en": "She is healthy.",
+       "lv": "Ona je zdrava."
+      },
+      {
+       "id": "d.5",
+       "en": "The child is healthy.",
+       "lv": "Otrok je zdrav."
+      },
+      {
+       "id": "d.6",
+       "en": "We are healthy.",
+       "lv": "Mi smo zdravi."
+      },
+      {
+       "id": "d.7",
+       "en": "You are healthy.",
+       "lv": "Vi ste zdravi."
+      },
+      {
+       "id": "d.8",
+       "en": "They are healthy.",
+       "lv": "Oni so zdravi."
+      },
+      {
+       "id": "d.9",
+       "en": "I can work.",
+       "lv": "Jaz lahko delam."
+      },
+      {
+       "id": "d.10",
+       "en": "You can work.",
+       "lv": "Ti lahko delaš."
+      },
+      {
+       "id": "d.11",
+       "en": "He can work.",
+       "lv": "On lahko dela."
+      },
+      {
+       "id": "d.12",
+       "en": "She can work.",
+       "lv": "Ona lahko dela."
+      },
+      {
+       "id": "d.13",
+       "en": "The child can work.",
+       "lv": "Otrok lahko dela."
+      },
+      {
+       "id": "d.14",
+       "en": "We can work.",
+       "lv": "Mi lahko delamo."
+      },
+      {
+       "id": "d.15",
+       "en": "You can work.",
+       "lv": "Vi lahko delate."
+      },
+      {
+       "id": "d.16",
+       "en": "They can work.",
+       "lv": "Oni lahko delajo."
+      },
+      {
+       "id": "d.17",
+       "en": "Oscar, stay healthy!",
+       "lv": "Oscar, ostani zdrav!"
+      },
+      {
+       "id": "d.18",
+       "en": "Oscar and Frank, stay healthy!",
+       "lv": "Oscar in Frank, ostanita zdrava!"
+      },
+      {
+       "id": "d.19",
+       "en": "Mrs Miller, stay healthy!",
+       "lv": "Gospa Miller, ostanite zdravi!"
+      },
+      {
+       "id": "d.20",
+       "en": "I am a boy.",
+       "lv": "Sem deček."
+      },
+      {
+       "id": "d.21",
+       "en": "You are a girl.",
+       "lv": "Ti si deklica."
+      },
+      {
+       "id": "d.22",
+       "en": "He is a pupil.",
+       "lv": "On je učenec."
+      },
+      {
+       "id": "d.23",
+       "en": "She is a pupil.",
+       "lv": "Ona je učenka."
+      },
+      {
+       "id": "d.24",
+       "en": "What is the teacher? The teacher is a man.",
+       "lv": "Kaj je učitelj? Učitelj je moški."
+      },
+      {
+       "id": "d.25",
+       "en": "Who is a man? The teacher is a man.",
+       "lv": "Kdo je moški? Učitelj je moški."
+      },
+      {
+       "id": "d.26",
+       "en": "What is the teacher? The teacher is a woman.",
+       "lv": "Kaj je učiteljica? Učiteljica je ženska."
+      },
+      {
+       "id": "d.27",
+       "en": "Who is a woman? The teacher is a woman.",
+       "lv": "Kdo je ženska? Učiteljica je ženska."
+      },
+      {
+       "id": "d.28",
+       "en": "Who is healthy? I am healthy. We are healthy.",
+       "lv": "Kdo je zdrav? Jaz sem zdrav. Mi smo zdravi."
+      },
+      {
+       "id": "d.29",
+       "en": "Is Grandfather healthy? No, Grandfather is ill. He cannot work.",
+       "lv": "Ali je dedek zdrav? Ne, dedek je bolan. Ne more delati."
+      },
+      {
+       "id": "d.30",
+       "en": "Grandmother is healthy. She can work.",
+       "lv": "Babica je zdrava. Lahko dela."
+      },
+      {
+       "id": "d.31",
+       "en": "Jack and Frank, are you healthy? Yes, we are healthy. We can study hard.",
+       "lv": "Jack in Frank, ali sta zdrava? Da, zdrava sva. Lahko se pridno učiva."
+      },
+      {
+       "id": "d.32",
+       "en": "All the children are healthy. They can study hard.",
+       "lv": "Vsi otroci so zdravi. Lahko se pridno učijo."
+      },
+      {
+       "id": "d.33",
+       "en": "Adam, how old are you? I am ten years old.",
+       "lv": "Adam, koliko si star? Star sem deset let."
+      },
+      {
+       "id": "d.34",
+       "en": "How old is Anna? Anna is eight years old.",
+       "lv": "Koliko je stara Anna? Anna je stara osem let."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Besede",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "healthy",
+       "lv": "zdrav",
+       "ipa": "HELthi"
+      },
+      {
+       "id": "v.2",
+       "en": "I am healthy",
+       "lv": "jaz sem zdrav",
+       "ipa": "aj äm HELthi"
+      },
+      {
+       "id": "v.3",
+       "en": "you are",
+       "lv": "ti si",
+       "ipa": "ju: a:"
+      },
+      {
+       "id": "v.4",
+       "en": "we are",
+       "lv": "mi smo",
+       "ipa": "wi: a:"
+      },
+      {
+       "id": "v.5",
+       "en": "you are",
+       "lv": "vi ste",
+       "ipa": "ju: a:"
+      },
+      {
+       "id": "v.6",
+       "en": "can",
+       "lv": "moči (lahko)",
+       "ipa": "kän"
+      },
+      {
+       "id": "v.7",
+       "en": "I can",
+       "lv": "jaz lahko",
+       "ipa": "aj kän"
+      },
+      {
+       "id": "v.8",
+       "en": "you can",
+       "lv": "ti lahko",
+       "ipa": "ju: kän"
+      },
+      {
+       "id": "v.9",
+       "en": "he can",
+       "lv": "on lahko",
+       "ipa": "hi: kän"
+      },
+      {
+       "id": "v.10",
+       "en": "we can",
+       "lv": "mi lahko",
+       "ipa": "wi: kän"
+      },
+      {
+       "id": "v.11",
+       "en": "you can",
+       "lv": "vi lahko",
+       "ipa": "ju: kän"
+      },
+      {
+       "id": "v.12",
+       "en": "they can",
+       "lv": "oni lahko",
+       "ipa": "dhej kän"
+      },
+      {
+       "id": "v.12a",
+       "en": "he cannot",
+       "lv": "on ne more",
+       "ipa": "hi: KÄnot"
+      },
+      {
+       "id": "v.13",
+       "en": "stay healthy!",
+       "lv": "ostani zdrav!",
+       "ipa": "stej HELthi"
+      },
+      {
+       "id": "v.14",
+       "en": "stay healthy!",
+       "lv": "ostanite zdravi!",
+       "ipa": "stej HELthi"
+      },
+      {
+       "id": "v.15",
+       "en": "stay healthy!",
+       "lv": "ostanite zdravi! (vljudno)",
+       "ipa": "stej HELthi"
+      },
+      {
+       "id": "v.16",
+       "en": "the boy",
+       "lv": "deček",
+       "ipa": "dhe boj"
+      },
+      {
+       "id": "v.17",
+       "en": "the man",
+       "lv": "moški",
+       "ipa": "dhe män"
+      },
+      {
+       "id": "v.18",
+       "en": "the woman",
+       "lv": "ženska",
+       "ipa": "dhe WUmen"
+      },
+      {
+       "id": "v.19",
+       "en": "the grandfather",
+       "lv": "dedek",
+       "ipa": "dhe GRÄNfa:dha"
+      },
+      {
+       "id": "v.20",
+       "en": "the grandmother",
+       "lv": "babica",
+       "ipa": "dhe GRÄNmadha"
+      },
+      {
+       "id": "v.20a",
+       "lv": "Če *Grandfather* ali *Grandmother* uporabljamo kot ime človeka iz svoje družine, člena ni in besedo pišemo z veliko začetnico: *Grandfather is old.* — Dedek je star."
+      },
+      {
+       "id": "v.21",
+       "en": "ill",
+       "lv": "bolan",
+       "ipa": "il"
+      },
+      {
+       "id": "v.22",
+       "en": "hard-working",
+       "lv": "priden, marljiv",
+       "ipa": "ha:d WE:king"
+      },
+      {
+       "id": "v.23",
+       "en": "hard",
+       "lv": "pridno",
+       "ipa": "ha:d"
+      },
+      {
+       "id": "v.24",
+       "en": "study",
+       "lv": "učiti se",
+       "ipa": "STAdi"
+      },
+      {
+       "id": "v.25",
+       "en": "old",
+       "lv": "star",
+       "ipa": "ould"
+      },
+      {
+       "id": "v.26",
+       "en": "the year",
+       "lv": "leto",
+       "ipa": "dhe jia"
+      },
+      {
+       "id": "v.27",
+       "en": "the years",
+       "lv": "leta",
+       "ipa": "dhe jiaz"
+      },
+      {
+       "id": "v.28",
+       "en": "how old are you?",
+       "lv": "koliko si star?",
+       "ipa": "hau ould a: ju:"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izgovorjava",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Sredi povedi *can* izgovorimo šibko, skoraj (ken): *I can work.* Zanikano obliko *can't* izgovorimo jasno in dolgo: (ka:nt)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Črki th imata dva glasova: nezvenečega v besedi *healthy* (HELthi) in zvenečega v besedi *grandfather* (GRÄNfa:dha). Konica jezika je v obeh primerih ob zgornjih zobeh."
+      },
+      {
+       "id": "i.3",
+       "lv": "V besedi *woman* črko o izgovorimo kot kratki u: (WUmen). Množina je *women* (WImin) — ženske."
+      },
+      {
+       "id": "i.4",
+       "lv": "Črko y na koncu daljših besed običajno izgovorimo kot i: *healthy* (HELthi), *study* (STAdi), *very* (VEri)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Slovnica",
+   "groups": [
+    {
+     "title": "*be* — biti",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Slovenskemu „biti“ v angleščini ustreza glagol *be*. Uporabljamo ga povsod: kdo ali kaj je kdo, kakšen je in kje je. *be* spregamo nepravilno, zato se je treba oblike dobro naučiti. Glagola ne smemo izpustiti: *He is ill.* — On je bolan."
+      }
+     ]
+    },
+    {
+     "title": "*be* — sedanjik",
+     "id": "g-ser",
+     "items": [
+      {
+       "id": "g2.1",
+       "en": "I am",
+       "lv": "jaz sem"
+      },
+      {
+       "id": "g2.2",
+       "en": "you are",
+       "lv": "ti si"
+      },
+      {
+       "id": "g2.3",
+       "en": "he / she is",
+       "lv": "on / ona je"
+      },
+      {
+       "id": "g2.4",
+       "en": "we are",
+       "lv": "mi smo"
+      },
+      {
+       "id": "g2.5",
+       "en": "you are",
+       "lv": "vi ste"
+      },
+      {
+       "id": "g2.6",
+       "en": "they are",
+       "lv": "oni / one so"
+      }
+     ]
+    },
+    {
+     "title": "*be* — zanikanje",
+     "id": "g-estar",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Za *am*, *is* ali *are* postavimo *not*. V oklepajih je kratka oblika, ki jo uporabljamo v pogovoru."
+      },
+      {
+       "id": "g3.2",
+       "en": "I am not (I'm not)",
+       "lv": "jaz nisem"
+      },
+      {
+       "id": "g3.3",
+       "en": "you are not (you aren't)",
+       "lv": "ti nisi"
+      },
+      {
+       "id": "g3.4",
+       "en": "he / she is not (he / she isn't)",
+       "lv": "on / ona ni"
+      },
+      {
+       "id": "g3.5",
+       "en": "we are not (we aren't)",
+       "lv": "mi nismo"
+      },
+      {
+       "id": "g3.6",
+       "en": "you are not (you aren't)",
+       "lv": "vi niste"
+      },
+      {
+       "id": "g3.7",
+       "en": "they are not (they aren't)",
+       "lv": "oni / one niso"
+      }
+     ]
+    },
+    {
+     "title": "*be* — velelnik",
+     "id": "g-imp",
+     "items": [
+      {
+       "id": "g4.1",
+       "en": "Be good!",
+       "lv": "Bodi priden! Bodite pridni!"
+      },
+      {
+       "id": "g4.2",
+       "lv": "Za željo „ostani zdrav!“ je v angleščini primeren glagol *stay* (ostati): *Stay healthy!*"
+      }
+     ]
+    },
+    {
+     "title": "*can* — moči (lahko)",
+     "id": "g-poder",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "*can* je enak za vse osebe: za *he* in *she* ni končnice -s. Za *can* postavimo osnovno obliko glagola brez *to*."
+      },
+      {
+       "id": "g5.2",
+       "en": "I can",
+       "lv": "jaz lahko"
+      },
+      {
+       "id": "g5.3",
+       "en": "you can",
+       "lv": "ti lahko"
+      },
+      {
+       "id": "g5.4",
+       "en": "he / she can",
+       "lv": "on / ona lahko"
+      },
+      {
+       "id": "g5.5",
+       "en": "we can",
+       "lv": "mi lahko"
+      },
+      {
+       "id": "g5.6",
+       "en": "you can",
+       "lv": "vi lahko"
+      },
+      {
+       "id": "g5.7",
+       "en": "they can",
+       "lv": "oni / one lahko"
+      },
+      {
+       "id": "g5.8",
+       "lv": "Zanikana oblika je *cannot* (pišemo skupaj), v pogovoru *can't*. V vprašanju *can* postavimo pred osebo, *do* ni potreben."
+      },
+      {
+       "id": "g5.9",
+       "en": "He cannot work. Can he work?",
+       "lv": "On ne more delati. Ali lahko dela?"
+      }
+     ]
+    },
+    {
+     "title": "Starost",
+     "id": "g-age",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "V slovenščini rečemo „star sem deset let“. Tudi v angleščini za starost uporabljamo *be*, in ne *have*: *I am ten years old.* Krajše lahko rečemo tudi *I am ten.*"
+      },
+      {
+       "id": "g6.2",
+       "en": "How old are you?",
+       "lv": "Koliko si star?"
+      },
+      {
+       "id": "g6.3",
+       "en": "He is one year old.",
+       "lv": "On je star eno leto."
+      }
+     ]
+    },
+    {
+     "title": "Poklici z *a* ali *an*",
+     "id": "g-jobs",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Če povemo, kaj je kdo po poklicu, je pred besedo v ednini potreben *a* ali *an*. V množini člena ni."
+      },
+      {
+       "id": "g7.2",
+       "en": "He is a worker. She is a teacher.",
+       "lv": "On je delavec. Ona je učiteljica."
+      },
+      {
+       "id": "g7.3",
+       "en": "She is an engineer.",
+       "lv": "Ona je inženirka."
+      },
+      {
+       "id": "g7.4",
+       "en": "They are bakers.",
+       "lv": "Oni so peki."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Prevedi",
+   "intro": "Povej po angleško. Na kartici se potem pokaže odgovor.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Ali si zdrav?",
+       "en": "Are you healthy?",
+       "also": [
+        "Are you well?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Da, zdrav sem.",
+       "en": "Yes, I am healthy.",
+       "also": [
+        "Yes, I'm healthy.",
+        "Yes, I am well.",
+        "Yes, I'm well."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Ali je Paul zdrav?",
+       "en": "Is Paul healthy?",
+       "also": [
+        "Is Paul well?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Ne, Paul ni zdrav, bolan je.",
+       "en": "No, Paul is not healthy; he is ill.",
+       "also": [
+        "No, Paul isn't healthy; he's ill.",
+        "No, Paul is not well; he is ill.",
+        "No, Paul isn't well; he's ill."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Ali lahko dela?",
+       "en": "Can he work?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Ne, ne more delati.",
+       "en": "No, he cannot work.",
+       "also": [
+        "No, he can't work."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Ali je dedek star?",
+       "en": "Is Grandfather old?",
+       "also": [
+        "Is the grandfather old?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Da, zelo star je.",
+       "en": "Yes, he is very old.",
+       "also": [
+        "Yes, he's very old."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Dedek in babica sta zelo stara.",
+       "en": "Grandfather and Grandmother are very old.",
+       "also": [
+        "The grandfather and the grandmother are very old."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Koliko je star Adam?",
+       "en": "How old is Adam?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Adam je star devet let.",
+       "en": "Adam is nine years old.",
+       "also": [
+        "Adam is nine."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Kdo si?",
+       "en": "Who are you?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Sem moški.",
+       "en": "I am a man.",
+       "also": [
+        "I'm a man."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Ali je učitelj?",
+       "en": "Is he a teacher?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Ne, delavec je.",
+       "en": "No, he is a worker.",
+       "also": [
+        "No, he's a worker."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Kaj je učitelj?",
+       "en": "What is the teacher?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Učitelj je moški.",
+       "en": "The teacher is a man."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Kaj je učiteljica?",
+       "en": "What is the teacher?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Učiteljica je ženska.",
+       "en": "The teacher is a woman."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Kdo lahko dela?",
+       "en": "Who can work?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Vsi lahko delamo.",
+       "en": "We can all work.",
+       "also": [
+        "We all can work.",
+        "All of us can work."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

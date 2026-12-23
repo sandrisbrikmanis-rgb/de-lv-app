@@ -1,0 +1,591 @@
+{
+ "id": "lesson3",
+ "title": "Lekcija 3",
+ "subtitle": "Dialogi, besede, izgovorjava, slovnica in prevajanje",
+ "intro": "Tretja lekcija: dialogi, besede, izgovorjava, slovnica in prevajanje.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogi / povedi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Who is doing sums and drawing? We are doing sums and drawing.",
+       "lv": "Kdo računa in riše? Mi računamo in rišemo."
+      },
+      {
+       "id": "d.2",
+       "en": "Who is coming? Paul and Anna are coming.",
+       "lv": "Kdo prihaja? Paul in Anna prihajata."
+      },
+      {
+       "id": "d.3",
+       "en": "What is here? There is a table here.",
+       "lv": "Kaj stoji tukaj? Tukaj stoji miza."
+      },
+      {
+       "id": "d.4",
+       "en": "What is there? There is a bench there.",
+       "lv": "Kaj stoji tam? Tam stoji klop."
+      },
+      {
+       "id": "d.5",
+       "en": "What is here? There is a book here.",
+       "lv": "Kaj je tukaj? Tukaj je knjiga."
+      },
+      {
+       "id": "d.6",
+       "en": "What is there? There is an exercise book there.",
+       "lv": "Kaj je tam? Tam je zvezek."
+      },
+      {
+       "id": "d.7",
+       "en": "What is hanging here? A picture is hanging here.",
+       "lv": "Kaj visi tukaj? Tukaj visi slika."
+      },
+      {
+       "id": "d.8",
+       "en": "What is hanging there? A board is hanging there.",
+       "lv": "Kaj visi tam? Tam visi tabla."
+      },
+      {
+       "id": "d.9",
+       "en": "What is the book like? The book is thick.",
+       "lv": "Kakšna je knjiga? Knjiga je debela."
+      },
+      {
+       "id": "d.10",
+       "en": "What is the exercise book like? The exercise book is thin.",
+       "lv": "Kakšen je zvezek? Zvezek je tanek."
+      },
+      {
+       "id": "d.11",
+       "en": "What is the bench like? The bench is low.",
+       "lv": "Kakšna je klop? Klop je nizka."
+      },
+      {
+       "id": "d.12",
+       "en": "What is the table like? The table is high.",
+       "lv": "Kakšna je miza? Miza je visoka."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Besede",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "who",
+       "lv": "kdo (o človeku)",
+       "ipa": "hu:"
+      },
+      {
+       "id": "v.2",
+       "en": "what",
+       "lv": "kaj (o stvari)",
+       "ipa": "wot"
+      },
+      {
+       "id": "v.3",
+       "en": "here",
+       "lv": "tukaj",
+       "ipa": "hia"
+      },
+      {
+       "id": "v.4",
+       "en": "there",
+       "lv": "tam",
+       "ipa": "dhea"
+      },
+      {
+       "id": "v.5",
+       "en": "the table",
+       "lv": "miza",
+       "ipa": "dhe TEJbl"
+      },
+      {
+       "id": "v.6",
+       "en": "a table",
+       "lv": "miza",
+       "ipa": "e TEJbl"
+      },
+      {
+       "id": "v.7",
+       "en": "the bench",
+       "lv": "klop",
+       "ipa": "dhe benč"
+      },
+      {
+       "id": "v.8",
+       "en": "a bench",
+       "lv": "klop",
+       "ipa": "e benč"
+      },
+      {
+       "id": "v.9",
+       "en": "there is",
+       "lv": "je, nahaja se",
+       "ipa": "dhear iz"
+      },
+      {
+       "id": "v.10",
+       "en": "is there a book here?",
+       "lv": "ali je tukaj knjiga?",
+       "ipa": "iz dhear e buk hia"
+      },
+      {
+       "id": "v.11",
+       "en": "the book",
+       "lv": "knjiga",
+       "ipa": "dhe buk"
+      },
+      {
+       "id": "v.12",
+       "en": "a book",
+       "lv": "knjiga",
+       "ipa": "e buk"
+      },
+      {
+       "id": "v.13",
+       "en": "hang",
+       "lv": "viseti",
+       "ipa": "häng"
+      },
+      {
+       "id": "v.14",
+       "en": "hangs",
+       "lv": "visi",
+       "ipa": "hängz"
+      },
+      {
+       "id": "v.15",
+       "en": "the picture",
+       "lv": "slika",
+       "ipa": "dhe PIKča"
+      },
+      {
+       "id": "v.16",
+       "en": "a picture",
+       "lv": "slika",
+       "ipa": "e PIKča"
+      },
+      {
+       "id": "v.17",
+       "en": "the board",
+       "lv": "tabla",
+       "ipa": "dhe bo:d"
+      },
+      {
+       "id": "v.18",
+       "en": "a board",
+       "lv": "tabla",
+       "ipa": "e bo:d"
+      },
+      {
+       "id": "v.19",
+       "en": "what is it like?",
+       "lv": "kakšen je? kakšna je?",
+       "ipa": "wot iz it lajk"
+      },
+      {
+       "id": "v.20",
+       "en": "is",
+       "lv": "je",
+       "ipa": "iz"
+      },
+      {
+       "id": "v.21",
+       "en": "thick",
+       "lv": "debel",
+       "ipa": "thik"
+      },
+      {
+       "id": "v.22",
+       "en": "the exercise book",
+       "lv": "zvezek",
+       "ipa": "dhi: EKsesajz buk"
+      },
+      {
+       "id": "v.23",
+       "en": "an exercise book",
+       "lv": "zvezek",
+       "ipa": "en EKsesajz buk"
+      },
+      {
+       "id": "v.24",
+       "en": "thin",
+       "lv": "tanek",
+       "ipa": "thin"
+      },
+      {
+       "id": "v.25",
+       "en": "low",
+       "lv": "nizek",
+       "ipa": "lou"
+      },
+      {
+       "id": "v.26",
+       "en": "high",
+       "lv": "visok",
+       "ipa": "haj"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izgovorjava",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Črki th imata dva glasova. Konico jezika v obeh primerih prislonimo k zgornjim zobem. Nezveneče: *thick* (thik), *thin* (thin). Zveneče: *the* (dhe), *there* (dhea)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Črko h na začetku besede običajno izgovorimo: *here* (hia), *hang* (häng). V besedi *who* se črka w ne izgovori: (hu:)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Črki gh se v besedi *high* ne izgovorita: (haj)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Črke r na koncu besede in pred soglasnikom se v britanski izgovorjavi ne sliši: *here* (hia), *board* (bo:d). Če se naslednja beseda začne s samoglasnikom, se r sliši: *there is* (dhear iz)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Slovnica",
+   "groups": [
+    {
+     "title": "1. Osebek",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Osebek odgovarja na vprašanje *who?* ali *what?*. Z *who* vprašamo po ljudeh, z *what* pa po predmetih."
+      },
+      {
+       "id": "g1.2",
+       "en": "Who is singing? — She is singing.",
+       "lv": "Kdo poje? — Ona poje."
+      },
+      {
+       "id": "g1.3",
+       "en": "What is here? — There is a book here.",
+       "lv": "Kaj je tukaj? — Tukaj je knjiga."
+      }
+     ]
+    },
+    {
+     "title": "2. Členi",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "V angleščini samostalniki nimajo spola. Pred samostalnikom običajno stoji člen. Ne prevajamo ga. Določni člen je *the*, nedoločni pa *a* ali *an*."
+      },
+      {
+       "id": "g2.2",
+       "en": "the book — the books",
+       "lv": "določni člen: knjiga — knjige"
+      },
+      {
+       "id": "g2.3",
+       "en": "the table — the tables",
+       "lv": "določni člen: miza — mize"
+      },
+      {
+       "id": "g2.4",
+       "en": "a book — some books",
+       "lv": "nedoločni člen: knjiga — nekaj knjig"
+      },
+      {
+       "id": "g2.5",
+       "en": "an exercise book — some exercise books",
+       "lv": "*an* uporabljamo pred samoglasnikom: zvezek — nekaj zvezkov"
+      },
+      {
+       "id": "g2.6",
+       "lv": "*a* in *an* uporabljamo samo v ednini. Več o členih je na slovnični strani „Členi“."
+      }
+     ]
+    },
+    {
+     "title": "3. Lastna imena",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Pred imeni ljudi člena ne uporabljamo."
+      },
+      {
+       "id": "g3.2",
+       "en": "Jack is playing, but Mary is singing.",
+       "lv": "Jack se igra, Mary pa poje."
+      }
+     ]
+    },
+    {
+     "title": "4. Mesto glagola",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "V trdilni povedi je najprej osebek, potem glagol. Besedi *here* in *there* — tukaj in tam — običajno postavimo na konec povedi."
+      },
+      {
+       "id": "g4.2",
+       "en": "A picture is hanging here.",
+       "lv": "Tukaj visi slika."
+      },
+      {
+       "id": "g4.3",
+       "en": "The picture is hanging here.",
+       "lv": "Slika visi tukaj."
+      }
+     ]
+    },
+    {
+     "title": "5. *there is* in *there are*",
+     "id": "g-there",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "V slovenščini rečemo, da predmet nekje stoji, leži ali je. V angleščini običajno rečemo preprosto *there is* — je, nahaja se."
+      },
+      {
+       "id": "g5.2",
+       "en": "There is a table here.",
+       "lv": "Tukaj stoji miza."
+      },
+      {
+       "id": "g5.3",
+       "en": "There is a book here.",
+       "lv": "Tukaj je knjiga."
+      },
+      {
+       "id": "g5.4",
+       "lv": "Beseda *there* na začetku povedi ne pomeni „tam“. Če želimo povedati „tam“, dodamo na konec povedi še en *there*: *There is a bench there.* — Tam je klop."
+      },
+      {
+       "id": "g5.5",
+       "lv": "Če predmet visi, lahko rečemo *is hanging*."
+      },
+      {
+       "id": "g5.6",
+       "en": "A board is hanging there.",
+       "lv": "Tam visi tabla."
+      },
+      {
+       "id": "g5.7",
+       "lv": "Za *there is* običajno uporabljamo *a* ali *an*, ne *the*. V množini rečemo *there are*: *There are two books here.* — Tukaj sta dve knjigi."
+      },
+      {
+       "id": "g5.8",
+       "lv": "V vprašanju sta *is* in *are* na prvem mestu: *Is there a book here?* — Ali je tukaj knjiga?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Prevedi",
+   "intro": "Povej po angleško, kaj se dogaja prav zdaj. Na kartici se potem pokaže odgovor.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Ali računaš?",
+       "en": "Are you doing sums?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ne, ne računam, rišem.",
+       "en": "No, I am not doing sums; I am drawing.",
+       "also": [
+        "No, I'm not doing sums; I'm drawing."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kaj stoji tam? (stvar)",
+       "en": "What is there?",
+       "also": [
+        "What's there?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Tam stoji miza.",
+       "en": "There is a table there.",
+       "also": [
+        "There's a table there."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Kaj je tukaj? (stvar)",
+       "en": "What is here?",
+       "also": [
+        "What's here?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Tukaj je knjiga.",
+       "en": "There is a book here.",
+       "also": [
+        "There's a book here.",
+        "Here is a book.",
+        "Here's a book."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Ali je knjiga tanka?",
+       "en": "Is the book thin?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Ne, knjiga je debela.",
+       "en": "No, the book is thick."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Kaj je tanko?",
+       "en": "What is thin?",
+       "also": [
+        "What's thin?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Zvezek je tanek.",
+       "en": "The exercise book is thin."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kakšna je klop?",
+       "en": "What is the bench like?",
+       "also": [
+        "What's the bench like?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Klop je nizka.",
+       "en": "The bench is low."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Kakšna je miza?",
+       "en": "What is the table like?",
+       "also": [
+        "What's the table like?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Miza je visoka.",
+       "en": "The table is high."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Ali je tam zvezek?",
+       "en": "Is there an exercise book there?"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Da, tam je zvezek.",
+       "en": "Yes, there is an exercise book there.",
+       "also": [
+        "Yes, there's an exercise book there."
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Ali Paul prihaja?",
+       "en": "Is Paul coming?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Ne, Paul ne prihaja, on stoji.",
+       "en": "No, Paul is not coming; he is standing.",
+       "also": [
+        "No, Paul isn't coming; he's standing."
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Kaj visi tukaj?",
+       "en": "What is hanging here?",
+       "also": [
+        "What's hanging here?"
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Tukaj visi slika.",
+       "en": "A picture is hanging here.",
+       "also": [
+        "There is a picture hanging here.",
+        "There's a picture hanging here."
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Kaj visi tam?",
+       "en": "What is hanging there?",
+       "also": [
+        "What's hanging there?"
+       ]
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Tam visi tabla.",
+       "en": "A board is hanging there.",
+       "also": [
+        "There is a board hanging there.",
+        "There's a board hanging there."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

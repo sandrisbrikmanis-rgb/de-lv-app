@@ -1,0 +1,950 @@
+{
+ "id": "lesson20",
+ "title": "Lekcija 20",
+ "subtitle": "the house, nadstropja, made of (iz česa), into / out of",
+ "intro": "Dvajseta lekcija: hiša, nadstropja, vrstilni števniki, material z made of in časovni izrazi.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Besedilo / Branje",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "This house is tall.",
+       "lv": "Ta hiša je visoka."
+      },
+      {
+       "id": "d.2",
+       "en": "It has four floors.",
+       "lv": "Ima štiri etaže."
+      },
+      {
+       "id": "d.3",
+       "en": "There are windows and doors in the outside walls.",
+       "lv": "V zidovih so okna in vrata."
+      },
+      {
+       "id": "d.4",
+       "en": "The outside walls are made of stone.",
+       "lv": "Zidovi so iz kamna."
+      },
+      {
+       "id": "d.5",
+       "en": "The inside walls and the doors are made of wood.",
+       "lv": "Notranje stene in vrata so iz lesa."
+      },
+      {
+       "id": "d.6",
+       "en": "The windows are made of glass.",
+       "lv": "Okna so iz stekla."
+      },
+      {
+       "id": "d.7",
+       "en": "There are ten flats in the house.",
+       "lv": "V hiši je deset stanovanj."
+      },
+      {
+       "id": "d.8",
+       "en": "Each flat has three rooms, a hall and a kitchen.",
+       "lv": "Vsako stanovanje ima tri sobe, predsobo in kuhinjo."
+      },
+      {
+       "id": "d.9",
+       "en": "Under the roof there is an attic.",
+       "lv": "Pod streho je podstrešje."
+      },
+      {
+       "id": "d.10",
+       "en": "Under the house there is a cellar.",
+       "lv": "Pod hišo je klet."
+      },
+      {
+       "id": "d.11",
+       "en": "There are three chimneys on the roof.",
+       "lv": "Na strehi so trije dimniki."
+      },
+      {
+       "id": "d.12",
+       "en": "The chimney sweep is climbing onto the roof. He is cleaning the chimneys.",
+       "lv": "Dimnikar pleza na streho. Čisti dimnike."
+      },
+      {
+       "id": "d.13",
+       "en": "The city has many houses.",
+       "lv": "Mesto ima veliko hiš."
+      },
+      {
+       "id": "d.14",
+       "en": "There are many flats in the houses.",
+       "lv": "V hišah je veliko stanovanj."
+      },
+      {
+       "id": "d.15",
+       "en": "Many people live in the flats.",
+       "lv": "V stanovanjih živi veliko ljudi."
+      },
+      {
+       "id": "d.16",
+       "en": "All the people work.",
+       "lv": "Vsi ljudje delajo."
+      },
+      {
+       "id": "d.17",
+       "en": "All the people have to work.",
+       "lv": "Vsi ljudje morajo delati."
+      },
+      {
+       "id": "d.18",
+       "en": "We live on the third floor.",
+       "lv": "Stanujemo v tretjem nadstropju."
+      },
+      {
+       "id": "d.19",
+       "en": "I have to carry the firewood up to the third floor.",
+       "lv": "Drva moram nesti v tretje nadstropje."
+      },
+      {
+       "id": "d.20",
+       "en": "I am carrying the firewood to the kitchen.",
+       "lv": "Drva nesem v kuhinjo."
+      },
+      {
+       "id": "d.21",
+       "en": "I am putting the firewood into the stove.",
+       "lv": "Drva dajem v peč."
+      },
+      {
+       "id": "d.22",
+       "en": "I am lighting the firewood.",
+       "lv": "Prižigam drva."
+      },
+      {
+       "id": "d.23",
+       "en": "Soon the firewood is burning with a clear, bright flame.",
+       "lv": "Kmalu drva gorijo s svetlim, bleščečim plamenom."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Besedišče",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "the house",
+       "lv": "hiša",
+       "ipa": "dhe haus"
+      },
+      {
+       "id": "v.2",
+       "en": "the floor",
+       "lv": "nadstropje, etaža; tla",
+       "ipa": "dhe flo:"
+      },
+      {
+       "id": "v.3",
+       "en": "the stone wall",
+       "lv": "zid",
+       "ipa": "dhe stoun wo:l"
+      },
+      {
+       "id": "v.4",
+       "en": "the stone",
+       "lv": "kamen",
+       "ipa": "dhe stoun"
+      },
+      {
+       "id": "v.5",
+       "en": "the wood",
+       "lv": "les (material)",
+       "ipa": "dhe wud"
+      },
+      {
+       "id": "v.6",
+       "en": "the firewood",
+       "lv": "drva",
+       "ipa": "dhe FAJewud"
+      },
+      {
+       "id": "v.7",
+       "en": "the glass",
+       "lv": "steklo",
+       "ipa": "dhe gla:s"
+      },
+      {
+       "id": "v.8",
+       "en": "made of glass",
+       "lv": "iz stekla",
+       "ipa": "mejd ov gla:s"
+      },
+      {
+       "id": "v.9",
+       "en": "the flat",
+       "lv": "stanovanje",
+       "ipa": "dhe flät"
+      },
+      {
+       "id": "v.10",
+       "en": "the hall",
+       "lv": "predsoba",
+       "ipa": "dhe ho:l"
+      },
+      {
+       "id": "v.11",
+       "en": "the kitchen",
+       "lv": "kuhinja",
+       "ipa": "dhe KIčin"
+      },
+      {
+       "id": "v.12",
+       "en": "the roof",
+       "lv": "streha",
+       "ipa": "dhe ru:f"
+      },
+      {
+       "id": "v.13",
+       "en": "the attic",
+       "lv": "podstrešje",
+       "ipa": "dhi: ÄTik"
+      },
+      {
+       "id": "v.14",
+       "en": "the cellar",
+       "lv": "klet",
+       "ipa": "dhe SEla"
+      },
+      {
+       "id": "v.15",
+       "en": "the chimney",
+       "lv": "dimnik",
+       "ipa": "dhe ČIMni"
+      },
+      {
+       "id": "v.16",
+       "en": "the chimney sweep",
+       "lv": "dimnikar",
+       "ipa": "dhe ČIMni swi:p"
+      },
+      {
+       "id": "v.17",
+       "en": "the city",
+       "lv": "mesto",
+       "ipa": "dhe SIti"
+      },
+      {
+       "id": "v.18",
+       "en": "live",
+       "lv": "živeti",
+       "ipa": "liv"
+      },
+      {
+       "id": "v.19",
+       "en": "carry",
+       "lv": "nesti",
+       "ipa": "KÄri"
+      },
+      {
+       "id": "v.20",
+       "en": "climb",
+       "lv": "plezati (navzgor)",
+       "ipa": "klajm"
+      },
+      {
+       "id": "v.21",
+       "en": "put into",
+       "lv": "dati v, vtakniti",
+       "ipa": "put INtu"
+      },
+      {
+       "id": "v.22",
+       "en": "the stove",
+       "lv": "peč",
+       "ipa": "dhe stouv"
+      },
+      {
+       "id": "v.23",
+       "en": "light",
+       "lv": "prižgati",
+       "ipa": "lajt"
+      },
+      {
+       "id": "v.24",
+       "en": "soon",
+       "lv": "kmalu",
+       "ipa": "su:n"
+      },
+      {
+       "id": "v.25",
+       "en": "burn",
+       "lv": "goreti",
+       "ipa": "be:n"
+      },
+      {
+       "id": "v.26",
+       "en": "the flame",
+       "lv": "plamen",
+       "ipa": "dhe flejm"
+      },
+      {
+       "id": "v.27",
+       "en": "clear",
+       "lv": "svetel, jasen",
+       "ipa": "klia"
+      },
+      {
+       "id": "v.28",
+       "en": "bright",
+       "lv": "bleščeč, svetel",
+       "ipa": "brajt"
+      },
+      {
+       "id": "v.29",
+       "en": "the door",
+       "lv": "vrata",
+       "ipa": "dhe do:"
+      },
+      {
+       "id": "v.30",
+       "en": "the window",
+       "lv": "okno",
+       "ipa": "dhe WINdou"
+      },
+      {
+       "id": "v.31",
+       "en": "the person, the people",
+       "lv": "človek, ljudje",
+       "ipa": "dhe PE:sen, dhe PI:pl"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Slovnica",
+   "groups": [
+    {
+     "title": "Nadstropje in stanovanje",
+     "id": "g-stavs",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "V Veliki Britaniji je pritličje *the ground floor*, *the first floor* pa je prvo nadstropje, tako kot v slovenščini. Zato je „tretje nadstropje“ *the third floor*. V ZDA štejejo drugače: pritličje je tam že prva etaža, zato je vsaka številka za eno višja."
+      },
+      {
+       "id": "g1.2",
+       "en": "We live on the third floor.",
+       "lv": "Stanujemo v tretjem nadstropju."
+      },
+      {
+       "id": "g1.3",
+       "en": "The flat has three rooms.",
+       "lv": "Stanovanje ima tri sobe."
+      },
+      {
+       "id": "g1.4",
+       "lv": "V nadstropju — *on*: *on the third floor*. V stanovanju — *in*: *in the flat*. *floor* pomeni tudi „tla“."
+      }
+     ]
+    },
+    {
+     "title": "Vrstilni števniki",
+     "id": "g-karta",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Vrstilne števnike običajno tvorimo z -th: *four* → *fourth*. Prvih treh se je treba naučiti. Pred njimi je običajno *the*: *the second house* — druga hiša. Po spolu se ne spreminjajo."
+      },
+      {
+       "id": "g2.2",
+       "en": "first",
+       "lv": "prvi, prva"
+      },
+      {
+       "id": "g2.3",
+       "en": "second",
+       "lv": "drugi, druga"
+      },
+      {
+       "id": "g2.4",
+       "en": "third",
+       "lv": "tretji, tretja"
+      },
+      {
+       "id": "g2.5",
+       "en": "fourth",
+       "lv": "četrti, četrta"
+      },
+      {
+       "id": "g2.6",
+       "en": "fifth",
+       "lv": "peti, peta"
+      }
+     ]
+    },
+    {
+     "title": "Iz česa? — *made of* + material",
+     "id": "g-de",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Material, iz katerega je kaj narejeno, povemo z *made of*, brez člena. V vprašanju *of* ostane na koncu: *What are the doors made of?* — Iz česa so vrata?"
+      },
+      {
+       "id": "g3.2",
+       "en": "The outside walls are made of stone.",
+       "lv": "Zidovi so iz kamna."
+      },
+      {
+       "id": "g3.3",
+       "en": "The doors are made of wood.",
+       "lv": "Vrata so iz lesa."
+      },
+      {
+       "id": "g3.4",
+       "en": "The windows are made of glass.",
+       "lv": "Okna so iz stekla."
+      },
+      {
+       "id": "g3.5",
+       "lv": "*wall* pomeni „stena“ in tudi „zid“. Zunanji zidovi hiše so *the outside walls*, samostojen kamnit zid pa je *a stone wall*."
+      }
+     ]
+    },
+    {
+     "title": "Kdaj? — časovni izrazi",
+     "id": "g-kad",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "V angleščini je „kdaj?“ *when?*. Beseda *ago* (pred) stoji za časovnim izrazom, ne pred njim. Pogosti časovni izrazi:"
+      },
+      {
+       "id": "g4.2",
+       "en": "during the day",
+       "lv": "podnevi"
+      },
+      {
+       "id": "g4.3",
+       "en": "at night",
+       "lv": "ponoči"
+      },
+      {
+       "id": "g4.4",
+       "en": "in summer",
+       "lv": "poleti"
+      },
+      {
+       "id": "g4.5",
+       "en": "in January",
+       "lv": "januarja"
+      },
+      {
+       "id": "g4.6",
+       "en": "three days ago",
+       "lv": "pred tremi dnevi"
+      }
+     ]
+    },
+    {
+     "title": "*into*, *onto*, *out of*",
+     "id": "g-al",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Kje? — *in* (v) in *on* (na). Kam? — *into* in *onto*. „Ven iz“ je *out of*."
+      },
+      {
+       "id": "g5.2",
+       "en": "He is climbing onto the roof.",
+       "lv": "Pleza na streho. (kam?)"
+      },
+      {
+       "id": "g5.3",
+       "en": "He is standing on the roof.",
+       "lv": "Stoji na strehi. (kje?)"
+      },
+      {
+       "id": "g5.4",
+       "en": "into the kitchen, out of the house",
+       "lv": "v kuhinjo (kam?), iz hiše"
+      },
+      {
+       "id": "g5.5",
+       "en": "in the flat",
+       "lv": "v stanovanju (kje?)"
+      }
+     ]
+    },
+    {
+     "title": "Samostalnik + samostalnik",
+     "id": "g-salikt",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Dva samostalnika v angleščini pogosto postavimo drugega ob drugega. Glavna je zadnja beseda, prva pove, kakšna je. Nekatere pišemo narazen, druge skupaj."
+      },
+      {
+       "id": "g6.2",
+       "en": "the kitchen door",
+       "lv": "kuhinjska vrata"
+      },
+      {
+       "id": "g6.3",
+       "en": "the stone house",
+       "lv": "kamnita hiša"
+      },
+      {
+       "id": "g6.4",
+       "en": "the chimney sweep",
+       "lv": "dimnikar"
+      },
+      {
+       "id": "g6.5",
+       "en": "the fire + the wood = the firewood",
+       "lv": "drva"
+      }
+     ]
+    },
+    {
+     "title": "*light* — prižgati",
+     "id": "g-encender",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Beseda *light* ima več pomenov: „prižgati“, „svetloba“ in „lahek“ ali „svetel“. Pomen razberemo iz povedi."
+      },
+      {
+       "id": "g7.1",
+       "en": "I light",
+       "lv": "jaz prižgem"
+      },
+      {
+       "id": "g7.2",
+       "en": "you light",
+       "lv": "ti prižgeš"
+      },
+      {
+       "id": "g7.3",
+       "en": "he / she lights",
+       "lv": "on / ona prižge"
+      },
+      {
+       "id": "g7.4",
+       "en": "we light",
+       "lv": "mi prižgemo"
+      },
+      {
+       "id": "g7.5",
+       "en": "you light",
+       "lv": "vi prižgete"
+      },
+      {
+       "id": "g7.6",
+       "en": "they light",
+       "lv": "oni / one prižgejo"
+      }
+     ]
+    },
+    {
+     "title": "*carry* in *climb*",
+     "id": "g-subir",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "*carry* — nesti, *climb* — plezati. Če nesemo navzgor, dodamo *up*. Za *he* in *she*: *he carries* (y → ies), *he climbs*."
+      },
+      {
+       "id": "g8.2",
+       "en": "I am carrying the firewood up to the third floor.",
+       "lv": "Drva nesem v tretje nadstropje."
+      },
+      {
+       "id": "g8.3",
+       "en": "The chimney sweep is climbing onto the roof.",
+       "lv": "Dimnikar pleza na streho."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izgovorjava",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Črka b na koncu besede *climb* se ne izgovori: (klajm)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Črki oo izgovorimo dolgo ali kratko: *roof* (ru:f), *soon* (su:n), toda *wood* (wud)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Črke tch zvenijo kot č in tudi ch običajno zveni kot č: *chimney* (ČIMni), *kitchen* (KIčin)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Črki gh se v besedah *light* (lajt) in *bright* (brajt) ne izgovorita."
+      },
+      {
+       "id": "i.5",
+       "lv": "V besedah *door* (do:) in *floor* (flo:) črki oo izgovorimo kot dolgi o (o:), r pa se v Veliki Britaniji ne izgovori."
+      },
+      {
+       "id": "i.6",
+       "lv": "V besedi *live* je i kratek, končni e pa se ne izgovori: (liv)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Vaja",
+   "intro": "Kje? — *in* ali *on*, kam? — *into*. Zapomni si: *in front of*, toda *under* in *cross* sta brez *of*.",
+   "groups": [
+    {
+     "title": "Vstavi *in*, *on*, *into*, *of* ali *the*",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "en": "The wolf lives ... the forest.",
+       "answer": "The wolf lives in the forest."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "en": "This man lives ... the house.",
+       "answer": "This man lives in the house."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "en": "The chimney sweep is standing ... the roof.",
+       "answer": "The chimney sweep is standing on the roof."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "en": "The farmer works ... the field.",
+       "answer": "The farmer works in the field."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "en": "The farmer is working ... the meadow.",
+       "answer": "The farmer is working in the meadow."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "en": "The woodcutter is sawing the wood ... the barn.",
+       "answer": "The woodcutter is sawing the wood in the barn."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "en": "The pupil is putting the glass ... the table.",
+       "answer": "The pupil is putting the glass on the table."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "en": "The hunter is going ... the forest.",
+       "answer": "The hunter is going into the forest."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "en": "The cat is crawling under ... bench.",
+       "answer": "The cat is crawling under the bench."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "en": "The ball is rolling under ... wardrobe.",
+       "answer": "The ball is rolling under the wardrobe."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "en": "This man is crossing ... bridge.",
+       "answer": "This man is crossing the bridge."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "en": "That man is standing under ... bridge.",
+       "answer": "That man is standing under the bridge."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "en": "There is a mirror ... the wall.",
+       "answer": "There is a mirror on the wall."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "en": "The brother is putting the vase in front ... the mirror.",
+       "answer": "The brother is putting the vase in front of the mirror."
+      },
+      {
+       "id": "f.15",
+       "type": "fill",
+       "en": "The child likes running ... the street.",
+       "answer": "The child likes running into the street."
+      },
+      {
+       "id": "f.16",
+       "type": "fill",
+       "en": "The child likes playing ... the street.",
+       "answer": "The child likes playing in the street."
+      },
+      {
+       "id": "f.17",
+       "type": "fill",
+       "en": "The child likes playing ... the garden.",
+       "answer": "The child likes playing in the garden."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Prevedi",
+   "intro": "Povej po angleško. Na kartici se potem pokaže odgovor.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kaj je visoko?",
+       "en": "What is tall?",
+       "also": [
+        "What's tall?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Koliko etaž ima hiša?",
+       "en": "How many floors does the house have?",
+       "also": [
+        "How many floors has the house got?",
+        "How many floors are there in the house?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kje so okna in vrata?",
+       "en": "Where are the windows and doors?",
+       "also": [
+        "Where are the windows and the doors?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Iz česa so zidovi?",
+       "en": "What are the outside walls made of?",
+       "also": [
+        "What are the walls made of?",
+        "What are the stone walls made of?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Iz česa so vrata?",
+       "en": "What are the doors made of?",
+       "also": [
+        "What is the door made of?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Iz česa so okna?",
+       "en": "What are the windows made of?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Kje je deset stanovanj?",
+       "en": "Where are there ten flats?",
+       "also": [
+        "Where are the ten flats?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Kaj je v vsakem stanovanju?",
+       "en": "What is there in each flat?",
+       "also": [
+        "What is in each flat?",
+        "What does each flat have?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Kje je klet?",
+       "en": "Where is the cellar?",
+       "also": [
+        "Where's the cellar?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Kje je podstrešje?",
+       "en": "Where is the attic?",
+       "also": [
+        "Where's the attic?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kje so trije dimniki?",
+       "en": "Where are there three chimneys?",
+       "also": [
+        "Where are the three chimneys?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Kam pleza dimnikar?",
+       "en": "Where is the chimney sweep climbing?",
+       "also": [
+        "Where is the chimney sweep climbing to?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Kje stoji?",
+       "en": "Where is he standing?",
+       "also": [
+        "Where's he standing?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Kaj dela on?",
+       "en": "What is he doing?",
+       "also": [
+        "What's he doing?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Kaj ima mesto?",
+       "en": "What does the city have?",
+       "also": [
+        "What is there in the city?",
+        "What has the city got?",
+        "What is in the city?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Kje je veliko stanovanj?",
+       "en": "Where are there many flats?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Kje živi veliko ljudi?",
+       "en": "Where do many people live?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Kdo dela?",
+       "en": "Who works?",
+       "also": [
+        "Who is working?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Kdo mora delati?",
+       "en": "Who has to work?",
+       "also": [
+        "Who must work?"
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "V katerem nadstropju stanuješ?",
+       "en": "Which floor do you live on?",
+       "also": [
+        "What floor do you live on?"
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Kam moraš nesti drva?",
+       "en": "Where do you have to carry the firewood?",
+       "also": [
+        "Where do you have to carry the firewood to?",
+        "Where must you carry the firewood?"
+       ]
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Kam daješ drva?",
+       "en": "Where are you putting the firewood?",
+       "also": [
+        "Where do you put the firewood?"
+       ]
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Kaj prižigaš?",
+       "en": "What are you lighting?",
+       "also": [
+        "What do you light?"
+       ]
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Kaj gori s svetlim plamenom?",
+       "en": "What is burning brightly?",
+       "also": [
+        "What burns brightly?"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,479 @@
+{
+ "id": "lesson7",
+ "title": "Lekcija 7",
+ "subtitle": "Velelnik, vljudni nagovor in množina",
+ "intro": "Sedma lekcija: velelnik, vljudni nagovor in množina.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogi / povedi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Jack, sing a song! What are you doing? I am singing a song.",
+       "lv": "Jack, poj pesem! Kaj delaš? Pojem pesem."
+      },
+      {
+       "id": "d.2",
+       "en": "Jack and Helen, sing a song! What are you doing? We are singing a song.",
+       "lv": "Jack in Helen, pojta pesem! Kaj delata? Pojeva pesem."
+      },
+      {
+       "id": "d.3",
+       "en": "Mrs Miller, please sing a song! What are you doing? I am singing a song.",
+       "lv": "Gospa Miller, prosim, pojte pesem! Kaj delate? Pojem pesem."
+      },
+      {
+       "id": "d.4",
+       "en": "Jack, count the plates! What is Jack doing? He is counting the plates.",
+       "lv": "Jack, štej krožnike! Kaj dela Jack? Šteje krožnike."
+      },
+      {
+       "id": "d.5",
+       "en": "Jack and Helen, count the plates! What are Jack and Helen doing? They are counting the plates.",
+       "lv": "Jack in Helen, štejta krožnike! Kaj delata Jack in Helen? Štejeta krožnike."
+      },
+      {
+       "id": "d.6",
+       "en": "Mrs Miller, please count the plates!",
+       "lv": "Gospa Miller, prosim, štejte krožnike!"
+      },
+      {
+       "id": "d.7",
+       "en": "Jack, open the window! What is Jack doing? He is opening the window.",
+       "lv": "Jack, odpri okno! Kaj dela Jack? Odpira okno."
+      },
+      {
+       "id": "d.8",
+       "en": "Jack and Helen, open the windows! What are Jack and Helen doing? They are opening the windows.",
+       "lv": "Jack in Helen, odprita okna! Kaj delata Jack in Helen? Odpirata okna."
+      },
+      {
+       "id": "d.9",
+       "en": "Mrs Miller, please open all the windows!",
+       "lv": "Gospa Miller, prosim, odprite vsa okna!"
+      },
+      {
+       "id": "d.10",
+       "en": "Mrs Miller is opening all the windows.",
+       "lv": "Gospa Miller odpira vsa okna."
+      },
+      {
+       "id": "d.0",
+       "lv": "Kadar nekaj pokažemo ali poimenujemo, v angleščini za eno stvar rečemo *This is …*, za več stvari pa *These are …*. V slovenščini je tukaj „to je“ in „to so“."
+      },
+      {
+       "id": "d.11",
+       "en": "This is the mirror. These are the mirrors.",
+       "lv": "To je ogledalo. To so ogledala."
+      },
+      {
+       "id": "d.12",
+       "en": "This is the cloth. These are the cloths.",
+       "lv": "To je krpa. To so krpe."
+      },
+      {
+       "id": "d.13",
+       "en": "This is the spade. These are the spades.",
+       "lv": "To je lopata. To so lopate."
+      },
+      {
+       "id": "d.14",
+       "en": "This is the broom. These are the brooms.",
+       "lv": "To je metla. To so metle."
+      },
+      {
+       "id": "d.15",
+       "en": "This is the dustpan. These are the dustpans.",
+       "lv": "To je smetišnica. To so smetišnice."
+      },
+      {
+       "id": "d.16",
+       "en": "This is the bowl. These are the bowls.",
+       "lv": "To je skleda. To so sklede."
+      },
+      {
+       "id": "d.17",
+       "en": "This is the room. These are the rooms.",
+       "lv": "To je soba. To so sobe."
+      },
+      {
+       "id": "d.18",
+       "en": "This is the bank. These are the banks.",
+       "lv": "To je breg. To so bregovi."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Besede",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "sing",
+       "lv": "peti",
+       "ipa": "sing"
+      },
+      {
+       "id": "v.2",
+       "en": "sing!",
+       "lv": "poj!",
+       "ipa": "sing"
+      },
+      {
+       "id": "v.3",
+       "en": "sing!",
+       "lv": "pojte! (več osebam)",
+       "ipa": "sing"
+      },
+      {
+       "id": "v.4",
+       "en": "please sing!",
+       "lv": "pojte, prosim! (vljudno)",
+       "ipa": "pli:z sing"
+      },
+      {
+       "id": "v.5",
+       "en": "the song",
+       "lv": "pesem",
+       "ipa": "dhe song"
+      },
+      {
+       "id": "v.6",
+       "en": "you",
+       "lv": "vi (vljudno)",
+       "ipa": "ju:"
+      },
+      {
+       "id": "v.7",
+       "en": "count",
+       "lv": "šteti",
+       "ipa": "kaunt"
+      },
+      {
+       "id": "v.8",
+       "en": "Mrs Miller",
+       "lv": "gospa Miller",
+       "ipa": "MIsiz MIla"
+      },
+      {
+       "id": "v.9",
+       "en": "open",
+       "lv": "odpreti",
+       "ipa": "OUpen"
+      },
+      {
+       "id": "v.10",
+       "en": "the window",
+       "lv": "okno",
+       "ipa": "dhe WINdou"
+      },
+      {
+       "id": "v.11",
+       "en": "all",
+       "lv": "vsi, vse",
+       "ipa": "o:l"
+      },
+      {
+       "id": "v.12",
+       "en": "the mirror",
+       "lv": "ogledalo",
+       "ipa": "dhe MIra"
+      },
+      {
+       "id": "v.13",
+       "en": "the cloth",
+       "lv": "krpa",
+       "ipa": "dhe kloth"
+      },
+      {
+       "id": "v.14",
+       "en": "the spade",
+       "lv": "lopata (za kopanje)",
+       "ipa": "dhe spejd"
+      },
+      {
+       "id": "v.15",
+       "en": "the broom",
+       "lv": "metla",
+       "ipa": "dhe bru:m"
+      },
+      {
+       "id": "v.16",
+       "en": "the dustpan",
+       "lv": "smetišnica",
+       "ipa": "dhe DASTpän"
+      },
+      {
+       "id": "v.17",
+       "en": "the bowl",
+       "lv": "skleda",
+       "ipa": "dhe boul"
+      },
+      {
+       "id": "v.18",
+       "en": "the room",
+       "lv": "soba",
+       "ipa": "dhe ru:m"
+      },
+      {
+       "id": "v.19",
+       "en": "the bank",
+       "lv": "breg (ob reki); ista beseda pomeni tudi „banka“",
+       "ipa": "dhe bänk"
+      },
+      {
+       "id": "v.20",
+       "en": "please",
+       "lv": "prosim",
+       "ipa": "pli:z"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izgovorjava",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Dva oo v besedah *broom* (bru:m) in *room* (ru:m) izgovorimo kot dolgi u (u:)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Črki ow v besedah *window* (WINdou) in *bowl* (boul) izgovorimo kot ou. V besedi *now* (nau) zvenita kot au."
+      },
+      {
+       "id": "i.3",
+       "lv": "Nenaglašena er in or na koncu daljše besede izgovorimo kot kratek a, r pa se ne sliši: *Miller* (MIla), *mirror* (MIra)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Slovnica",
+   "groups": [
+    {
+     "title": "1. Velelnik za eno osebo",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Velelnik je v angleščini osnovna oblika glagola. Končnice ni in besede *you* ne izrečemo."
+      },
+      {
+       "id": "g1.2",
+       "en": "sing!, count!, open!, answer!",
+       "lv": "poj!, štej!, odpri!, odgovori!"
+      },
+      {
+       "id": "g1.3",
+       "lv": "Izjem skoraj ni: tudi glagoli, ki se v sedanjiku spreminjajo, imajo v velelniku osnovno obliko (*he goes*, toda *Go!*)."
+      },
+      {
+       "id": "g1.4",
+       "en": "come!, go!, do!, go out!",
+       "lv": "pridi!, pojdi!, naredi!, pojdi ven!"
+      }
+     ]
+    },
+    {
+     "title": "2. Velelnik za več oseb",
+     "id": "g-vos",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Velelnik za več oseb je popolnoma enak. Komu je namenjen, razberemo iz nagovora: *Jack, sing!* — Jack, poj! *Jack and Helen, sing!* — Jack in Helen, pojta!"
+      },
+      {
+       "id": "g2.2",
+       "en": "sing!, count!, open!, answer!, come!, go!",
+       "lv": "pojte!, štejte!, odprite!, odgovorite!, pridite!, pojdite!"
+      }
+     ]
+    },
+    {
+     "title": "3. Vljudni velelnik",
+     "id": "g-usted",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Posebne vljudnostne oblike ni. Za vljudno prošnjo dodamo *please* — prosim. Na začetku povedi za njim ni vejice, na koncu pa je pred *please* vejica."
+      },
+      {
+       "id": "g3.2",
+       "en": "Please sing! Sing, please!",
+       "lv": "Pojte, prosim!"
+      },
+      {
+       "id": "g3.3",
+       "en": "Please open the window! Open the window, please!",
+       "lv": "Odprite, prosim, okno!"
+      },
+      {
+       "id": "g3.4",
+       "lv": "V nagovoru *Mrs* in priimek pomenita „gospa“, *Mr* in priimek pa „gospod“: *Mrs Miller* — gospa Miller, *Mr Miller* — gospod Miller. Člena pred njima ni."
+      }
+     ]
+    },
+    {
+     "title": "4. Zanikani velelnik: *don't*",
+     "id": "g-dont",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Če česa ne smemo ali ni treba narediti, pred glagol postavimo *don't*. Polna oblika je *do not*."
+      },
+      {
+       "id": "g4.2",
+       "en": "Don't sing! Don't open the window!",
+       "lv": "Ne poj! Ne odpiraj okna!"
+      },
+      {
+       "id": "g4.3",
+       "en": "Please don't go!",
+       "lv": "Prosim, ne hodi! Prosim, ne hodite!"
+      }
+     ]
+    },
+    {
+     "title": "5. *count* — šteti",
+     "id": "g-contar",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "I count",
+       "lv": "jaz štejem"
+      },
+      {
+       "id": "g5.2",
+       "en": "you count",
+       "lv": "ti šteješ"
+      },
+      {
+       "id": "g5.3",
+       "en": "he / she counts",
+       "lv": "on / ona šteje"
+      },
+      {
+       "id": "g5.4",
+       "en": "we count",
+       "lv": "mi štejemo"
+      },
+      {
+       "id": "g5.5",
+       "en": "you count",
+       "lv": "vi štejete"
+      },
+      {
+       "id": "g5.6",
+       "en": "they count",
+       "lv": "oni / one štejejo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Vaja",
+   "intro": "Povej tri velelnike: navadnega, zanikanega in vljudnega.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "ask: Ask! / Don't ask! / Please ask!",
+       "lv": "vprašati — vprašaj! / ne sprašuj! / vprašajte, prosim!"
+      },
+      {
+       "id": "u.2",
+       "en": "answer: Answer! / Don't answer! / Please answer!",
+       "lv": "odgovoriti — odgovori! / ne odgovarjaj! / odgovorite, prosim!"
+      },
+      {
+       "id": "u.3",
+       "en": "praise: Praise him! / Don't praise him! / Please praise him!",
+       "lv": "hvaliti — hvali ga! / ne hvali ga! / hvalite ga, prosim!"
+      },
+      {
+       "id": "u.4",
+       "en": "love: Love him! / Don't love him! / Please love him!",
+       "lv": "ljubiti — ljubi ga! / ne ljubi ga! / ljubite ga, prosim!"
+      },
+      {
+       "id": "u.5",
+       "en": "count: Count! / Don't count! / Please count!",
+       "lv": "šteti — štej! / ne štej! / štejte, prosim!"
+      },
+      {
+       "id": "u.6",
+       "en": "show: Show it! / Don't show it! / Please show it!",
+       "lv": "pokazati — pokaži to! / ne kaži tega! / pokažite to, prosim!"
+      },
+      {
+       "id": "u.7",
+       "en": "draw: Draw! / Don't draw! / Please draw!",
+       "lv": "risati — riši! / ne riši! / rišite, prosim!"
+      },
+      {
+       "id": "u.8",
+       "en": "do sums: Do sums! / Don't do sums! / Please do sums!",
+       "lv": "računati — računaj! / ne računaj! / računajte, prosim!"
+      },
+      {
+       "id": "u.9",
+       "en": "work: Work! / Don't work! / Please work!",
+       "lv": "delati — delaj! / ne delaj! / delajte, prosim!"
+      },
+      {
+       "id": "u.10",
+       "en": "come: Come! / Don't come! / Please come!",
+       "lv": "priti — pridi! / ne prihajaj! / pridite, prosim!"
+      },
+      {
+       "id": "u.11",
+       "en": "go: Go! / Don't go! / Please go!",
+       "lv": "iti — pojdi! / ne hodi! / pojdite, prosim!"
+      },
+      {
+       "id": "u.12",
+       "en": "stand: Stand! / Don't stand! / Please stand!",
+       "lv": "stati — stoj! / ne stoj! / stojte, prosim!"
+      },
+      {
+       "id": "u.13",
+       "en": "open: Open it! / Don't open it! / Please open it!",
+       "lv": "odpreti — odpri to! / ne odpiraj tega! / odprite to, prosim!"
+      },
+      {
+       "id": "u.14",
+       "en": "sing: Sing! / Don't sing! / Please sing!",
+       "lv": "peti — poj! / ne poj! / pojte, prosim!"
+      },
+      {
+       "id": "u.15",
+       "en": "do: Do it! / Don't do it! / Please do it!",
+       "lv": "narediti — naredi to! / ne delaj tega! / naredite to, prosim!"
+      },
+      {
+       "id": "u.16",
+       "en": "take: Take it! / Don't take it! / Please take it!",
+       "lv": "vzeti — vzemi to! / ne jemlji tega! / vzemite to, prosim!"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

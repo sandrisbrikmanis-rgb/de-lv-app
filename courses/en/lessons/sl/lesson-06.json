@@ -1,0 +1,925 @@
+{
+ "id": "lesson6",
+ "title": "Lekcija 6",
+ "subtitle": "Števila, množina in množinske oblike samostalnikov",
+ "intro": "Šesta lekcija: števila, množina, dvoglasniki in množinske oblike samostalnikov.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogi / povedi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "There is a pencil here.",
+       "lv": "Tukaj je svinčnik."
+      },
+      {
+       "id": "d.2",
+       "en": "There are some knives there.",
+       "lv": "Tam je nekaj nožev."
+      },
+      {
+       "id": "d.3",
+       "en": "Edward takes one knife, two knives, three knives.",
+       "lv": "Edward vzame en nož, dva noža, tri nože."
+      },
+      {
+       "id": "d.4",
+       "en": "He puts the knives down again.",
+       "lv": "Nože spet odloži."
+      },
+      {
+       "id": "d.5",
+       "en": "All the knives are sharp.",
+       "lv": "Vsi noži so ostri."
+      },
+      {
+       "id": "d.6",
+       "en": "Then he takes a knife again.",
+       "lv": "Potem spet vzame nož."
+      },
+      {
+       "id": "d.7",
+       "en": "He opens the penknife.",
+       "lv": "Odpre žepni nož."
+      },
+      {
+       "id": "d.8",
+       "en": "He takes the pencil.",
+       "lv": "Vzame svinčnik."
+      },
+      {
+       "id": "d.9",
+       "en": "He sharpens the pencil.",
+       "lv": "Ošili svinčnik."
+      },
+      {
+       "id": "d.10",
+       "en": "He puts down the penknife.",
+       "lv": "Odloži žepni nož."
+      },
+      {
+       "id": "d.11",
+       "en": "He sits down and draws.",
+       "lv": "Usede se in riše."
+      },
+      {
+       "id": "d.12",
+       "en": "What is he drawing? He is drawing a key.",
+       "lv": "Kaj riše? Riše ključ."
+      },
+      {
+       "id": "d.13",
+       "en": "Grace is drawing a window and a board.",
+       "lv": "Grace riše okno in tablo."
+      },
+      {
+       "id": "d.14",
+       "en": "Anna is drawing a garden.",
+       "lv": "Anna riše vrt."
+      },
+      {
+       "id": "d.15",
+       "en": "There are four spoons here.",
+       "lv": "Tukaj so štiri žlice."
+      },
+      {
+       "id": "d.16",
+       "en": "There are five needles there.",
+       "lv": "Tam je pet igel."
+      },
+      {
+       "id": "d.17",
+       "en": "Grace comes and counts the spoons: there is one spoon; there are two, three, four spoons.",
+       "lv": "Grace pride in šteje žlice: tukaj je ena žlica; tukaj sta dve žlici, tukaj so tri, štiri žlice."
+      },
+      {
+       "id": "d.18",
+       "en": "Anna counts the needles: there is one needle; there are two, three, four, five needles.",
+       "lv": "Anna šteje igle: tukaj je ena igla; tukaj sta dve igli, tukaj so tri, štiri igle, tukaj je pet igel."
+      },
+      {
+       "id": "d.19",
+       "en": "How many needles are there here? There is one needle here. There are two, three, four needles there.",
+       "lv": "Koliko igel je tukaj? Tukaj je ena igla. Tam sta dve igli, tam so tri, štiri igle."
+      },
+      {
+       "id": "d.20",
+       "en": "There are five keys here. There are six spoons there.",
+       "lv": "Tukaj je pet ključev. Tam je šest žlic."
+      },
+      {
+       "id": "d.21",
+       "en": "What is this? This is a hammer. These are five hammers.",
+       "lv": "Kaj je to? To je kladivo. To je pet kladiv."
+      },
+      {
+       "id": "d.22",
+       "en": "This is a lid. These are six lids.",
+       "lv": "To je pokrov. To je šest pokrovov."
+      },
+      {
+       "id": "d.23",
+       "en": "This is a bucket. These are seven buckets.",
+       "lv": "To je vedro. To je sedem veder."
+      },
+      {
+       "id": "d.24",
+       "en": "This is a plate. These are eight plates.",
+       "lv": "To je krožnik. To je osem krožnikov."
+      },
+      {
+       "id": "d.25",
+       "en": "This is a car. These are nine cars.",
+       "lv": "To je avto. To je devet avtov."
+      },
+      {
+       "id": "d.26",
+       "en": "This is a sledge. These are ten sledges.",
+       "lv": "To so sani. To je desetero sani."
+      },
+      {
+       "id": "d.27",
+       "en": "What are the things like?",
+       "lv": "Kakšne so stvari?"
+      },
+      {
+       "id": "d.28",
+       "en": "The hammer is small. The hammers are small.",
+       "lv": "Kladivo je majhno. Kladiva so majhna."
+      },
+      {
+       "id": "d.29",
+       "en": "The lid is big. The lids are big.",
+       "lv": "Pokrov je velik. Pokrovi so veliki."
+      },
+      {
+       "id": "d.30",
+       "en": "The bucket is full. The buckets are full.",
+       "lv": "Vedro je polno. Vedra so polna."
+      },
+      {
+       "id": "d.31",
+       "en": "The plate is empty. The plates are empty.",
+       "lv": "Krožnik je prazen. Krožniki so prazni."
+      },
+      {
+       "id": "d.32",
+       "en": "The car is heavy. The cars are heavy.",
+       "lv": "Avto je težek. Avti so težki."
+      },
+      {
+       "id": "d.33",
+       "en": "The sledge is light. The sledges are light.",
+       "lv": "Sani so lahke. Sani so lahke (več sani)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Besede",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "there is, there are",
+       "lv": "je, nahaja se",
+       "ipa": "dhear iz, dhear a:"
+      },
+      {
+       "id": "v.3",
+       "en": "some",
+       "lv": "nekaj, nekateri, nekatere",
+       "ipa": "sam"
+      },
+      {
+       "id": "v.4",
+       "en": "put down",
+       "lv": "odložiti, odlagati",
+       "ipa": "put daun"
+      },
+      {
+       "id": "v.5",
+       "en": "again",
+       "lv": "spet",
+       "ipa": "eGEN"
+      },
+      {
+       "id": "v.6",
+       "en": "open",
+       "lv": "odpreti",
+       "ipa": "OUpen"
+      },
+      {
+       "id": "v.7",
+       "en": "the penknife",
+       "lv": "žepni nož",
+       "ipa": "dhe PENnajf"
+      },
+      {
+       "id": "v.8",
+       "en": "sharpen",
+       "lv": "ošiliti",
+       "ipa": "ŠA:pen"
+      },
+      {
+       "id": "v.9",
+       "en": "he sharpens",
+       "lv": "ošili",
+       "ipa": "hi: ŠA:penz"
+      },
+      {
+       "id": "v.10",
+       "en": "sit down",
+       "lv": "usesti se",
+       "ipa": "sit daun"
+      },
+      {
+       "id": "v.11",
+       "en": "sits down",
+       "lv": "se usede",
+       "ipa": "sits daun"
+      },
+      {
+       "id": "v.12",
+       "en": "the key",
+       "lv": "ključ",
+       "ipa": "dhe ki:"
+      },
+      {
+       "id": "v.13",
+       "en": "the window",
+       "lv": "okno",
+       "ipa": "dhe WINdou"
+      },
+      {
+       "id": "v.14",
+       "en": "the board",
+       "lv": "tabla",
+       "ipa": "dhe bo:d"
+      },
+      {
+       "id": "v.15",
+       "en": "the garden",
+       "lv": "vrt",
+       "ipa": "dhe GA:den"
+      },
+      {
+       "id": "v.16",
+       "en": "the spoon",
+       "lv": "žlica",
+       "ipa": "dhe spu:n"
+      },
+      {
+       "id": "v.17",
+       "en": "count",
+       "lv": "šteti",
+       "ipa": "kaunt"
+      },
+      {
+       "id": "v.18",
+       "en": "the needle",
+       "lv": "igla",
+       "ipa": "dhe NI:dl"
+      },
+      {
+       "id": "v.19",
+       "en": "what is this?",
+       "lv": "kaj je to?",
+       "ipa": "wot iz dhis"
+      },
+      {
+       "id": "v.20",
+       "en": "the hammer",
+       "lv": "kladivo",
+       "ipa": "dhe HÄma"
+      },
+      {
+       "id": "v.21",
+       "en": "the hammers",
+       "lv": "kladiva",
+       "ipa": "dhe HÄmaz"
+      },
+      {
+       "id": "v.22",
+       "en": "the lid",
+       "lv": "pokrov",
+       "ipa": "dhe lid"
+      },
+      {
+       "id": "v.23",
+       "en": "the plate",
+       "lv": "krožnik",
+       "ipa": "dhe plejt"
+      },
+      {
+       "id": "v.24",
+       "en": "the car",
+       "lv": "avto",
+       "ipa": "dhe ka:"
+      },
+      {
+       "id": "v.25",
+       "en": "the sledge",
+       "lv": "sani",
+       "ipa": "dhe sledž"
+      },
+      {
+       "id": "v.26",
+       "en": "the thing",
+       "lv": "stvar",
+       "ipa": "dhe thing"
+      },
+      {
+       "id": "v.27",
+       "en": "the things",
+       "lv": "stvari",
+       "ipa": "dhe thingz"
+      },
+      {
+       "id": "v.28",
+       "en": "what are the things like?",
+       "lv": "kakšne so stvari?",
+       "ipa": "wot a: dhe thingz lajk"
+      },
+      {
+       "id": "v.29",
+       "en": "full",
+       "lv": "poln",
+       "ipa": "ful"
+      },
+      {
+       "id": "v.30",
+       "en": "empty",
+       "lv": "prazen",
+       "ipa": "EMPti"
+      },
+      {
+       "id": "v.31",
+       "en": "heavy",
+       "lv": "težek",
+       "ipa": "HEvi"
+      },
+      {
+       "id": "v.32",
+       "en": "light",
+       "lv": "lahek",
+       "ipa": "lajt"
+      },
+      {
+       "id": "v.33",
+       "en": "the bucket",
+       "lv": "vedro",
+       "ipa": "dhe BAkit"
+      },
+      {
+       "id": "v.34",
+       "en": "how many?",
+       "lv": "koliko?",
+       "ipa": "hau MEni"
+      },
+      {
+       "id": "v.35",
+       "en": "how many needles?",
+       "lv": "koliko igel?",
+       "ipa": "hau MEni NI:dlz"
+      },
+      {
+       "id": "v.36",
+       "en": "here, there",
+       "lv": "tukaj, tam",
+       "ipa": "hia, dhea"
+      },
+      {
+       "id": "v.37",
+       "en": "all",
+       "lv": "vsi, vse",
+       "ipa": "o:l"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izgovorjava",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Dvoglasnik izgovorimo v enem zlogu: *five* (fajv), *plate* (plejt), *count* (kaunt), *open* (OUpen)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Črki gh se v besedah *eight* (ejt) in *light* (lajt) ne izgovorita."
+      },
+      {
+       "id": "i.3",
+       "lv": "Dolžina samoglasnika spremeni besedo, zato kratke in dolge samoglasnike jasno razlikuj: *lid* (lid), *needle* (NI:dl); *full* (ful), *spoon* (spu:n)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Množinski -s za p, t, k, f izgovorimo kot s: *plates* (plejts). Za samoglasniki in zvenečimi soglasniki zveni kot z: *keys* (ki:z), *spoons* (spu:nz). Končnico -es za s, z, š, č, dž izgovorimo (iz): *benches* (BENčiz)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Slovnica",
+   "groups": [
+    {
+     "title": "Števila 1–10",
+     "id": "g-num",
+     "items": [
+      {
+       "id": "g1.1",
+       "en": "one",
+       "lv": "ena",
+       "ipa": "wan"
+      },
+      {
+       "id": "g1.2",
+       "en": "two",
+       "lv": "dva, dve",
+       "ipa": "tu:"
+      },
+      {
+       "id": "g1.3",
+       "en": "three",
+       "lv": "tri",
+       "ipa": "thri:"
+      },
+      {
+       "id": "g1.4",
+       "en": "four",
+       "lv": "štiri",
+       "ipa": "fo:"
+      },
+      {
+       "id": "g1.5",
+       "en": "five",
+       "lv": "pet",
+       "ipa": "fajv"
+      },
+      {
+       "id": "g1.6",
+       "en": "six",
+       "lv": "šest",
+       "ipa": "siks"
+      },
+      {
+       "id": "g1.7",
+       "en": "seven",
+       "lv": "sedem",
+       "ipa": "SEvn"
+      },
+      {
+       "id": "g1.8",
+       "en": "eight",
+       "lv": "osem",
+       "ipa": "ejt"
+      },
+      {
+       "id": "g1.9",
+       "en": "nine",
+       "lv": "devet",
+       "ipa": "najn"
+      },
+      {
+       "id": "g1.10",
+       "en": "ten",
+       "lv": "deset",
+       "ipa": "ten"
+      }
+     ]
+    },
+    {
+     "title": "Ena: *one* in *a*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Število ena je *one* in je enako za vse samostalnike. Če število ni pomembno, rečemo *a* ali *an*: *a knife* — (neki) nož, *one knife* — en nož."
+      },
+      {
+       "id": "g2.2",
+       "en": "one pupil",
+       "lv": "en učenec, ena učenka"
+      },
+      {
+       "id": "g2.3",
+       "en": "one child",
+       "lv": "en otrok"
+      },
+      {
+       "id": "g2.4",
+       "en": "one needle",
+       "lv": "ena igla"
+      }
+     ]
+    },
+    {
+     "title": "*is* in *are*",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "V ednini rečemo *is*, v množini *are*. Angleščina nima dvojine: tudi za dve stvari rečemo tako kot za več stvari. Enako je s *there is* in *there are*."
+      },
+      {
+       "id": "g3.2",
+       "en": "The pupil is small. The pupils are small.",
+       "lv": "Učenec je majhen. Učenci so majhni."
+      },
+      {
+       "id": "g3.3",
+       "en": "There is a key here. There are two keys here.",
+       "lv": "Tukaj je ključ. Tukaj sta dva ključa."
+      }
+     ]
+    },
+    {
+     "title": "Kaj je to?",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "V slovenščini odgovorimo: to je, to sta, to so. V angleščini vprašamo *What is this?* in v ednini odgovorimo s *This is*, v množini pa s *These are*. Spola ni."
+      },
+      {
+       "id": "g4.2",
+       "en": "This is a hammer.",
+       "lv": "To je kladivo."
+      },
+      {
+       "id": "g4.3",
+       "en": "This is a needle.",
+       "lv": "To je igla."
+      },
+      {
+       "id": "g4.4",
+       "en": "These are hammers.",
+       "lv": "To so kladiva."
+      },
+      {
+       "id": "g4.5",
+       "en": "These are needles.",
+       "lv": "To so igle."
+      },
+      {
+       "id": "g4.6",
+       "lv": "Odgovorimo lahko tudi z *It is* in *They are*: *It is a hammer.* Več o *this* in *these* je v 9. lekciji."
+      }
+     ]
+    },
+    {
+     "title": "Sani",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Sani so v slovenščini samo v množini, angleški *sledge* pa uporabljamo v ednini in množini: *one sledge, ten sledges*."
+      }
+     ]
+    },
+    {
+     "title": "Množina",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Večini besed v množini dodamo -s."
+      },
+      {
+       "id": "g6.2",
+       "en": "the plate → the plates",
+       "lv": "krožnik → krožniki"
+      },
+      {
+       "id": "g6.3",
+       "en": "the key → the keys",
+       "lv": "ključ → ključi"
+      },
+      {
+       "id": "g6.4",
+       "lv": "Za s, x, sh in ch dodamo -es. Če se beseda konča na soglasnik in y, pišemo -ies. Nekatere besede imajo namesto f ali fe -ves."
+      },
+      {
+       "id": "g6.5",
+       "en": "the bench → the benches",
+       "lv": "klop → klopi"
+      },
+      {
+       "id": "g6.6",
+       "en": "the city → the cities",
+       "lv": "mesto → mesta"
+      },
+      {
+       "id": "g6.7",
+       "en": "the knife → the knives",
+       "lv": "nož → noži"
+      },
+      {
+       "id": "g6.8",
+       "lv": "Množino nekaterih besed se je treba naučiti posebej."
+      },
+      {
+       "id": "g6.9",
+       "en": "the child → the children",
+       "lv": "otrok → otroci"
+      },
+      {
+       "id": "g6.10",
+       "en": "the man → the men",
+       "lv": "moški → moški (množina)"
+      },
+      {
+       "id": "g6.11",
+       "en": "the woman → the women",
+       "lv": "ženska → ženske"
+      },
+      {
+       "id": "g6.12",
+       "lv": "*a* in *an* v množini ne uporabljamo: *This is a car. — These are cars.*"
+      }
+     ]
+    },
+    {
+     "title": "Koliko?",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*how many?* uporabljamo pri vseh samostalnikih, ki jih lahko štejemo. Za njim je množina."
+      },
+      {
+       "id": "g7.2",
+       "en": "How many plates?",
+       "lv": "Koliko krožnikov?"
+      },
+      {
+       "id": "g7.3",
+       "en": "How many needles?",
+       "lv": "Koliko igel?"
+      }
+     ]
+    },
+    {
+     "title": "*sit down* — usesti se",
+     "id": "g-sent",
+     "items": [
+      {
+       "id": "g8.0",
+       "lv": "*sit* je sedeti, *sit down* pa usesti se. Besede „se“ v angleščini tukaj ni."
+      },
+      {
+       "id": "g8.1",
+       "en": "I sit down",
+       "lv": "jaz se usedem"
+      },
+      {
+       "id": "g8.2",
+       "en": "you sit down",
+       "lv": "ti se usedeš"
+      },
+      {
+       "id": "g8.3",
+       "en": "he / she sits down",
+       "lv": "on / ona se usede"
+      },
+      {
+       "id": "g8.4",
+       "en": "we sit down",
+       "lv": "mi se usedemo"
+      },
+      {
+       "id": "g8.5",
+       "en": "you sit down",
+       "lv": "vi se usedete"
+      },
+      {
+       "id": "g8.6",
+       "en": "they sit down",
+       "lv": "oni / one se usedejo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Prevedi",
+   "intro": "Povej po angleško. Na kartici se potem pokaže odgovor.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Paul vzame svinčnik in riše.",
+       "en": "Paul takes a pencil and draws.",
+       "also": [
+        "Paul is taking a pencil and drawing.",
+        "Paul takes the pencil and draws."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Kaj riše?",
+       "en": "What is he drawing?",
+       "also": [
+        "What's he drawing?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Riše vedro.",
+       "en": "He is drawing a bucket.",
+       "also": [
+        "He's drawing a bucket."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Kdo riše avto?",
+       "en": "Who is drawing a car?",
+       "also": [
+        "Who's drawing a car?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Deklica riše sani.",
+       "en": "The girl is drawing a sledge.",
+       "also": [
+        "The girl is drawing the sledge."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Koliko igel je tukaj?",
+       "en": "How many needles are there here?",
+       "also": [
+        "How many needles are here?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Tukaj je šest igel.",
+       "en": "There are six needles here."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Koliko krožnikov?",
+       "en": "How many plates?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Jemljem tri igle.",
+       "en": "I am taking three needles.",
+       "also": [
+        "I'm taking three needles.",
+        "I take three needles."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Odlagam dve igli.",
+       "en": "I am putting down two needles.",
+       "also": [
+        "I'm putting down two needles.",
+        "I am putting two needles down.",
+        "I put down two needles."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kdo šteje nože in krožnike?",
+       "en": "Who is counting the knives and the plates?",
+       "also": [
+        "Who's counting the knives and the plates?",
+        "Who is counting the knives and plates?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "To je pokrov.",
+       "en": "This is a lid.",
+       "also": [
+        "It is a lid.",
+        "It's a lid.",
+        "That is a lid.",
+        "That's a lid."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "To so pokrovi.",
+       "en": "These are lids.",
+       "also": [
+        "They are lids.",
+        "They're lids.",
+        "Those are lids."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "To je svinčnik.",
+       "en": "This is a pencil.",
+       "also": [
+        "It is a pencil.",
+        "It's a pencil.",
+        "That is a pencil.",
+        "That's a pencil."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "To so svinčniki.",
+       "en": "These are pencils.",
+       "also": [
+        "They are pencils.",
+        "They're pencils.",
+        "Those are pencils."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Kaj dela učitelj?",
+       "en": "What is the teacher doing?",
+       "also": [
+        "What's the teacher doing?"
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Učitelj jemlje nož in šili svinčnik.",
+       "en": "The teacher is taking a knife and sharpening the pencil.",
+       "also": [
+        "The teacher takes a knife and sharpens the pencil.",
+        "The teacher is taking a knife and sharpening a pencil."
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Kaj je to?",
+       "en": "What is this?",
+       "also": [
+        "What's this?",
+        "What is that?",
+        "What's that?",
+        "What is it?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "To je kemični svinčnik.",
+       "en": "This is a pen.",
+       "also": [
+        "It is a pen.",
+        "It's a pen.",
+        "That is a pen.",
+        "That's a pen."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Kakšen je kemični svinčnik?",
+       "en": "What is the pen like?",
+       "also": [
+        "What's the pen like?"
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Kemični svinčnik je črn.",
+       "en": "The pen is black."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,393 @@
+{
+ "id": "pagePronouns",
+ "title": "Zaimki",
+ "subtitle": "I, you, he …; me, you, him …; my, your, his …",
+ "intro": "Oblike zaimkov: kdo? (osebek), koga? in komu? (predmet), oblika za predlogom in svojina.",
+ "sections": [
+  {
+   "key": "kas",
+   "title": "Kdo? — osebek",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.1",
+       "en": "I",
+       "lv": "jaz",
+       "ipa": "aj"
+      },
+      {
+       "id": "n.2",
+       "en": "you",
+       "lv": "ti",
+       "ipa": "ju:"
+      },
+      {
+       "id": "n.3",
+       "en": "he",
+       "lv": "on",
+       "ipa": "hi:"
+      },
+      {
+       "id": "n.4",
+       "en": "she",
+       "lv": "ona",
+       "ipa": "ši:"
+      },
+      {
+       "id": "n.5",
+       "en": "it",
+       "lv": "to; on, ona, ono (stvar, žival)",
+       "ipa": "it"
+      },
+      {
+       "id": "n.6",
+       "en": "we",
+       "lv": "mi",
+       "ipa": "wi:"
+      },
+      {
+       "id": "n.7",
+       "en": "you",
+       "lv": "vi; vi (vljudno)",
+       "ipa": "ju:"
+      },
+      {
+       "id": "n.8",
+       "en": "they",
+       "lv": "oni, one, ona",
+       "ipa": "dhej"
+      },
+      {
+       "id": "n.9",
+       "lv": "*you* pomeni „ti“, „vidva“, „vi“ in tudi vljudnostni „vi“. Pomen razberemo iz okoliščin."
+      },
+      {
+       "id": "n.10",
+       "lv": "*they* rečemo za moške, ženske in stvari. Razlike med „oni“ in „one“ v angleščini ni."
+      },
+      {
+       "id": "n.11",
+       "lv": "Za stvari rečemo *it*, ne *he* ali *she*: *The table is low. It is brown.* — Miza je nizka. Rjava je."
+      },
+      {
+       "id": "n.12",
+       "lv": "*I* vedno pišemo z veliko začetnico, *you* sredi povedi pa z malo, tudi v vljudnem nagovoru."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ko",
+   "title": "Koga? Kaj? — predmet v tožilniku",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.1",
+       "en": "me",
+       "lv": "mene, me",
+       "ipa": "mi:"
+      },
+      {
+       "id": "a.2",
+       "en": "you",
+       "lv": "tebe, te",
+       "ipa": "ju:"
+      },
+      {
+       "id": "a.3",
+       "en": "him",
+       "lv": "njega, ga (moškega)",
+       "ipa": "him"
+      },
+      {
+       "id": "a.4",
+       "en": "her",
+       "lv": "njo, jo (žensko)",
+       "ipa": "he:"
+      },
+      {
+       "id": "a.5",
+       "en": "it",
+       "lv": "to; ga, jo (stvar, žival)",
+       "ipa": "it"
+      },
+      {
+       "id": "a.6",
+       "en": "us",
+       "lv": "nas",
+       "ipa": "as"
+      },
+      {
+       "id": "a.7",
+       "en": "you",
+       "lv": "vi; vi (vljudno)",
+       "ipa": "ju:"
+      },
+      {
+       "id": "a.8",
+       "en": "them",
+       "lv": "njih, jih",
+       "ipa": "dhem"
+      },
+      {
+       "id": "a.9",
+       "lv": "*you* in *it* se ne spreminjata: enaka sta, ko vprašamo „kdo?“ in ko vprašamo „koga?“."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kam",
+   "title": "Komu? — predmet v dajalniku",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.0",
+       "lv": "V angleščini sta obliki za „koga?“ in „komu?“ enaki. *me* pomeni „mene“ in tudi „meni“."
+      },
+      {
+       "id": "d.1",
+       "en": "me",
+       "lv": "meni, mi"
+      },
+      {
+       "id": "d.2",
+       "en": "you",
+       "lv": "tebi, ti"
+      },
+      {
+       "id": "d.3",
+       "en": "him",
+       "lv": "njemu, mu"
+      },
+      {
+       "id": "d.4",
+       "en": "her",
+       "lv": "njej, ji"
+      },
+      {
+       "id": "d.5",
+       "en": "it",
+       "lv": "temu; mu, ji (stvari, živali)"
+      },
+      {
+       "id": "d.6",
+       "en": "us",
+       "lv": "nam"
+      },
+      {
+       "id": "d.7",
+       "en": "you",
+       "lv": "vam; vam (vljudno)"
+      },
+      {
+       "id": "d.8",
+       "en": "them",
+       "lv": "njim, jim"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "priev",
+   "title": "Za predlogom",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Za predlogom (*for*, *with*, *to*, *from* …) uporabljamo iste oblike: *me*, *him*, *her*, *us*, *them*."
+      },
+      {
+       "id": "p.1",
+       "en": "for me",
+       "lv": "meni, mi"
+      },
+      {
+       "id": "p.2",
+       "en": "for you",
+       "lv": "zate, za vas"
+      },
+      {
+       "id": "p.3",
+       "en": "for him, for her",
+       "lv": "njemu, njej; mu, ji"
+      },
+      {
+       "id": "p.4",
+       "en": "for us",
+       "lv": "nam"
+      },
+      {
+       "id": "p.5",
+       "en": "for them",
+       "lv": "njim, jim"
+      },
+      {
+       "id": "p.6",
+       "en": "with me, with you",
+       "lv": "z mano, s tabo (17. lekcija)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "mans",
+   "title": "Čigav? — svojina",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "m.0",
+       "lv": "Te besede stojijo pred samostalnikom in se ne spreminjajo: *my book* — moja knjiga, *my books* — moje knjige. Člena takrat ne uporabljamo."
+      },
+      {
+       "id": "m.1",
+       "en": "my",
+       "lv": "moj, moja",
+       "ipa": "maj"
+      },
+      {
+       "id": "m.2",
+       "en": "your",
+       "lv": "tvoj, tvoja; vaš, vaša; vaš (vljudno)",
+       "ipa": "jo:"
+      },
+      {
+       "id": "m.3",
+       "en": "his",
+       "lv": "njegov (moškega)",
+       "ipa": "hiz"
+      },
+      {
+       "id": "m.4",
+       "en": "her",
+       "lv": "njen",
+       "ipa": "he:"
+      },
+      {
+       "id": "m.5",
+       "en": "its",
+       "lv": "njegov, njen (o stvari ali živali)",
+       "ipa": "its"
+      },
+      {
+       "id": "m.6",
+       "en": "our",
+       "lv": "naš",
+       "ipa": "aua"
+      },
+      {
+       "id": "m.7",
+       "en": "their",
+       "lv": "njihov",
+       "ipa": "dhea"
+      },
+      {
+       "id": "m.8",
+       "lv": "*her* ima tri pomene: njo, njej in njen. *I see her.* — Vidim jo. *I am helping her.* — Pomagam ji. *her book* — njena knjiga"
+      },
+      {
+       "id": "m.9",
+       "lv": "Ne zamenjuj: *its* — njegov, njen; *it's* = *it is* — to je."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izvele",
+   "title": "Kako izbrati obliko?",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.1",
+       "en": "I, he, she, we, they",
+       "lv": "kdo dela? — osebek, pred glagolom"
+      },
+      {
+       "id": "k.2",
+       "en": "me, him, her, us, them",
+       "lv": "koga? komu? — predmet, za glagolom ali predlogom"
+      },
+      {
+       "id": "k.3",
+       "en": "my, his, her, our, their",
+       "lv": "čigav? — svojina, pred samostalnikom"
+      },
+      {
+       "id": "k.4",
+       "lv": "Osebka v angleščini ne smemo izpustiti (razen v velelniku: *Come!*): *I am singing.* — Pojem."
+      },
+      {
+       "id": "k.5",
+       "lv": "Predmet stoji za glagolom, ne pred njim: *I see you.* — Vidim te."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "piemeri",
+   "title": "Primeri",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e.1",
+       "en": "I see you.",
+       "lv": "Vidim te."
+      },
+      {
+       "id": "e.2",
+       "en": "I see him.",
+       "lv": "Vidim ga (moškega)."
+      },
+      {
+       "id": "e.3",
+       "en": "I see her.",
+       "lv": "Vidim jo (žensko)."
+      },
+      {
+       "id": "e.4",
+       "en": "I am helping you.",
+       "lv": "Pomagam ti."
+      },
+      {
+       "id": "e.5",
+       "en": "I am giving him a book.",
+       "lv": "Dajem mu knjigo."
+      },
+      {
+       "id": "e.6",
+       "en": "We thank you.",
+       "lv": "Zahvaljujemo se vam."
+      },
+      {
+       "id": "e.7",
+       "en": "I like soup.",
+       "lv": "Juha mi tekne."
+      },
+      {
+       "id": "e.9",
+       "en": "We like you.",
+       "lv": "Všeč ste nam."
+      },
+      {
+       "id": "e.8",
+       "lv": "Pazi pri *like*: v slovenščini rečemo „tekne mi“ ali „všeč mi je“, v angleščini pa je osebek *I*, ne *me*."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

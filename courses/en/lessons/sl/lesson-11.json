@@ -1,0 +1,837 @@
+{
+ "id": "lesson11",
+ "title": "Lekcija 11",
+ "subtitle": "have, not any / no, svojina in zloženi samostalniki",
+ "intro": "Enajsta lekcija: have, zanikanje z not any in no, izražanje svojine, zloženi samostalniki in besedni red z because.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogi / povedi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I have a brother.",
+       "lv": "Jaz imam brata."
+      },
+      {
+       "id": "d.2",
+       "en": "You have a brother.",
+       "lv": "Ti imaš brata."
+      },
+      {
+       "id": "d.3",
+       "en": "He has a brother.",
+       "lv": "On ima brata."
+      },
+      {
+       "id": "d.4",
+       "en": "She has a brother.",
+       "lv": "Ona ima brata."
+      },
+      {
+       "id": "d.5",
+       "en": "The child has a brother.",
+       "lv": "Otrok ima brata."
+      },
+      {
+       "id": "d.6",
+       "en": "We have a brother.",
+       "lv": "Mi imamo brata."
+      },
+      {
+       "id": "d.7",
+       "en": "You have a brother.",
+       "lv": "Vi imate brata."
+      },
+      {
+       "id": "d.8",
+       "en": "They have a brother.",
+       "lv": "Oni imajo brata."
+      },
+      {
+       "id": "d.9",
+       "en": "I do not have any brothers.",
+       "lv": "Jaz nimam nobenega brata."
+      },
+      {
+       "id": "d.10",
+       "en": "You do not have any brothers.",
+       "lv": "Ti nimaš nobenega brata."
+      },
+      {
+       "id": "d.11",
+       "en": "He does not have any brothers.",
+       "lv": "On nima nobenega brata."
+      },
+      {
+       "id": "d.12",
+       "en": "She does not have any brothers.",
+       "lv": "Ona nima nobenega brata."
+      },
+      {
+       "id": "d.13",
+       "en": "The child does not have any brothers.",
+       "lv": "Otrok nima nobenega brata."
+      },
+      {
+       "id": "d.14",
+       "en": "We do not have any brothers.",
+       "lv": "Mi nimamo nobenega brata."
+      },
+      {
+       "id": "d.15",
+       "en": "You do not have any brothers.",
+       "lv": "Vi nimate nobenega brata."
+      },
+      {
+       "id": "d.16",
+       "en": "They do not have any brothers.",
+       "lv": "Oni nimajo nobenega brata."
+      },
+      {
+       "id": "d.17",
+       "en": "I have a room.",
+       "lv": "Imam sobo."
+      },
+      {
+       "id": "d.18",
+       "en": "The room is not big, but it is bright and warm.",
+       "lv": "Soba ni velika, je pa svetla in topla."
+      },
+      {
+       "id": "d.19",
+       "en": "The room has a window.",
+       "lv": "Soba ima okno."
+      },
+      {
+       "id": "d.20",
+       "en": "The window is wide.",
+       "lv": "Okno je široko."
+      },
+      {
+       "id": "d.21",
+       "en": "You have a desk.",
+       "lv": "Imaš pisalno mizo."
+      },
+      {
+       "id": "d.22",
+       "en": "There are three books there.",
+       "lv": "Tam so tri knjige."
+      },
+      {
+       "id": "d.23",
+       "en": "Anna has a pen, a pencil and a rubber.",
+       "lv": "Anna ima kemični svinčnik, svinčnik in radirko."
+      },
+      {
+       "id": "d.24",
+       "en": "Anna is writing and asks, “Frank, are you writing too?”",
+       "lv": "Anna piše in vpraša: „Frank, ali tudi ti pišeš?“"
+      },
+      {
+       "id": "d.25",
+       "en": "Frank answers, “I cannot write. I do not have an exercise book, a pencil or a rubber.”",
+       "lv": "Frank odgovori: „Ne morem pisati. Nimam ne zvezka ne svinčnika ne radirke.“"
+      },
+      {
+       "id": "d.26",
+       "en": "Anna says, “Take this exercise book and this pencil. We will work together.”",
+       "lv": "Anna reče: „Vzemi ta zvezek in ta svinčnik. Delala bova skupaj.“"
+      },
+      {
+       "id": "d.27",
+       "en": "Anna and Frank often work together.",
+       "lv": "Anna in Frank pogosto delata skupaj."
+      },
+      {
+       "id": "d.28",
+       "en": "They are friends.",
+       "lv": "Prijatelja sta."
+      },
+      {
+       "id": "d.29",
+       "en": "What do you have? I have a wardrobe, a table and two chairs.",
+       "lv": "Kaj imaš? Imam omaro, mizo in dva stola."
+      },
+      {
+       "id": "d.30",
+       "en": "What do you have? We have a table lamp, a bookshelf and a map.",
+       "lv": "Kaj imate? Imamo namizno svetilko, knjižno polico in zemljevid."
+      },
+      {
+       "id": "d.31",
+       "en": "Who is happy?",
+       "lv": "Kdo je srečen?"
+      },
+      {
+       "id": "d.32",
+       "en": "I am happy because I have a father and a mother.",
+       "lv": "Srečen sem, ker imam očeta in mater."
+      },
+      {
+       "id": "d.33",
+       "en": "We are happy because we have brothers and sisters.",
+       "lv": "Srečni smo, ker imamo brate in sestre."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Besede",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "I have",
+       "lv": "jaz imam",
+       "ipa": "aj häv"
+      },
+      {
+       "id": "v.2",
+       "en": "you have",
+       "lv": "ti imaš",
+       "ipa": "ju: häv"
+      },
+      {
+       "id": "v.3",
+       "en": "he has",
+       "lv": "on ima",
+       "ipa": "hi: häz"
+      },
+      {
+       "id": "v.4",
+       "en": "we have",
+       "lv": "mi imamo",
+       "ipa": "wi: häv"
+      },
+      {
+       "id": "v.5",
+       "en": "you have",
+       "lv": "vi imate",
+       "ipa": "ju: häv"
+      },
+      {
+       "id": "v.6",
+       "en": "they have",
+       "lv": "oni imajo",
+       "ipa": "dhej häv"
+      },
+      {
+       "id": "v.7",
+       "en": "the brother",
+       "lv": "brat",
+       "ipa": "dhe BRAdha"
+      },
+      {
+       "id": "v.8",
+       "en": "the brothers",
+       "lv": "bratje",
+       "ipa": "dhe BRAdhaz"
+      },
+      {
+       "id": "v.9",
+       "en": "the room",
+       "lv": "soba",
+       "ipa": "dhe ru:m"
+      },
+      {
+       "id": "v.10",
+       "en": "is not",
+       "lv": "ni",
+       "ipa": "iz not"
+      },
+      {
+       "id": "v.11",
+       "en": "big",
+       "lv": "velik",
+       "ipa": "big"
+      },
+      {
+       "id": "v.12",
+       "en": "bright",
+       "lv": "svetel",
+       "ipa": "brajt"
+      },
+      {
+       "id": "v.13",
+       "en": "warm",
+       "lv": "topel",
+       "ipa": "wo:m"
+      },
+      {
+       "id": "v.14",
+       "en": "wide",
+       "lv": "širok",
+       "ipa": "wajd"
+      },
+      {
+       "id": "v.15",
+       "en": "the desk",
+       "lv": "pisalna miza",
+       "ipa": "dhe desk"
+      },
+      {
+       "id": "v.16",
+       "en": "there",
+       "lv": "tam",
+       "ipa": "dhea"
+      },
+      {
+       "id": "v.17",
+       "en": "not any",
+       "lv": "noben, nobena",
+       "ipa": "not ENi"
+      },
+      {
+       "id": "v.18",
+       "en": "together",
+       "lv": "skupaj",
+       "ipa": "teGEdha"
+      },
+      {
+       "id": "v.19",
+       "en": "often",
+       "lv": "pogosto",
+       "ipa": "OFen"
+      },
+      {
+       "id": "v.20",
+       "en": "the friend",
+       "lv": "prijatelj",
+       "ipa": "dhe frend"
+      },
+      {
+       "id": "v.21",
+       "en": "the friends",
+       "lv": "prijatelji",
+       "ipa": "dhe frendz"
+      },
+      {
+       "id": "v.22",
+       "en": "the wardrobe",
+       "lv": "omara",
+       "ipa": "dhe WO:droub"
+      },
+      {
+       "id": "v.23",
+       "en": "the chair",
+       "lv": "stol",
+       "ipa": "dhe čea"
+      },
+      {
+       "id": "v.24",
+       "en": "the chairs",
+       "lv": "stoli",
+       "ipa": "dhe čeaz"
+      },
+      {
+       "id": "v.25",
+       "en": "the table lamp",
+       "lv": "namizna svetilka",
+       "ipa": "dhe TEJBl lämp"
+      },
+      {
+       "id": "v.26",
+       "en": "the bookshelf",
+       "lv": "knjižna polica",
+       "ipa": "dhe BUKšelf"
+      },
+      {
+       "id": "v.27",
+       "en": "the map",
+       "lv": "zemljevid",
+       "ipa": "dhe mäp"
+      },
+      {
+       "id": "v.28",
+       "en": "the rubber",
+       "lv": "radirka",
+       "ipa": "dhe RABa"
+      },
+      {
+       "id": "v.29",
+       "en": "happy",
+       "lv": "srečen",
+       "ipa": "HÄpi"
+      },
+      {
+       "id": "v.30",
+       "en": "because",
+       "lv": "ker",
+       "ipa": "biKOZ"
+      },
+      {
+       "id": "v.31",
+       "en": "the sister",
+       "lv": "sestra",
+       "ipa": "dhe SISta"
+      },
+      {
+       "id": "v.32",
+       "en": "the sisters",
+       "lv": "sestre",
+       "ipa": "dhe SIStaz"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izgovorjava",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Črko h na začetku besede izgovorimo kot rahel izdih, mehkeje kot slovenski h: *have* (häv), *happy* (HÄpi)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Črki th sredi besede med samoglasnikoma pogosto izgovorimo zveneče, kot dh: *brother* (BRAdha), *together* (teGEdha)."
+      },
+      {
+       "id": "i.3",
+       "lv": "V besedi *friend* črki ie izgovorimo kot kratki e: (frend). V besedi *often* mnogi črke t ne izgovorijo: (OFen). Pravilno je tudi s t."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Slovnica",
+   "groups": [
+    {
+     "title": "*have* — svojina",
+     "id": "g-have",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "S *have* v angleščini izražamo svojino, tako kot v slovenščini z glagolom imeti: imam, imaš, ima itd. Za *he*, *she* in *it* je oblika *has*."
+      },
+      {
+       "id": "g1.1",
+       "en": "I have",
+       "lv": "jaz imam"
+      },
+      {
+       "id": "g1.2",
+       "en": "you have",
+       "lv": "ti imaš"
+      },
+      {
+       "id": "g1.3",
+       "en": "he / she has",
+       "lv": "on / ona ima"
+      },
+      {
+       "id": "g1.4",
+       "en": "we have",
+       "lv": "mi imamo"
+      },
+      {
+       "id": "g1.5",
+       "en": "you have",
+       "lv": "vi imate"
+      },
+      {
+       "id": "g1.6",
+       "en": "they have",
+       "lv": "oni / one imajo"
+      }
+     ]
+    },
+    {
+     "title": "Kdo ima? — osebek",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Kdor kaj ima, je v angleščini osebek in stoji na prvem mestu: *I*, *the father*. Tako je tudi v slovenščini: jaz imam, oče ima."
+      },
+      {
+       "id": "g2.2",
+       "en": "I have a table.",
+       "lv": "Imam mizo."
+      },
+      {
+       "id": "g2.3",
+       "en": "The father has a book.",
+       "lv": "Oče ima knjigo."
+      },
+      {
+       "id": "g2.4",
+       "en": "They have a pencil.",
+       "lv": "Oni imajo svinčnik."
+      }
+     ]
+    },
+    {
+     "title": "Vprašanje in zanikanje",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Tako kot pri drugih glagolih si pomagamo z *do* ali *does*. Za *does* rečemo *have*, ne *has*."
+      },
+      {
+       "id": "g3.2",
+       "en": "Do you have a desk?",
+       "lv": "Ali imaš pisalno mizo?"
+      },
+      {
+       "id": "g3.3",
+       "en": "Does he have a desk?",
+       "lv": "Ali on ima pisalno mizo?"
+      },
+      {
+       "id": "g3.4",
+       "en": "He does not have a desk.",
+       "lv": "On nima pisalne mize."
+      }
+     ]
+    },
+    {
+     "title": "*have got* — v pogovornem jeziku",
+     "id": "g-got",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "V Veliki Britaniji v pogovoru zelo pogosto rečejo *have got*. Pomen je isti: *I have got* = *I have*. Krajše: *I've got*, *he's got*."
+      },
+      {
+       "id": "g4.2",
+       "en": "I have got a brother.",
+       "lv": "Jaz imam brata."
+      },
+      {
+       "id": "g4.3",
+       "en": "Have you got a brother?",
+       "lv": "Ali imaš brata?"
+      },
+      {
+       "id": "g4.4",
+       "en": "He has not got a brother.",
+       "lv": "On nima brata."
+      }
+     ]
+    },
+    {
+     "title": "*have* — velelnik",
+     "id": "g-pav",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "Have patience!",
+       "lv": "Potrpi! Potrpite! (enemu ali več osebam)"
+      },
+      {
+       "id": "g5.2",
+       "en": "Mrs Miller, please have patience!",
+       "lv": "Gospa Miller, prosim, potrpite!"
+      },
+      {
+       "id": "g5.3",
+       "en": "Have a nice day!",
+       "lv": "Lep dan!"
+      }
+     ]
+    },
+    {
+     "title": "Zanikanje z *not any* in *no*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "V slovenščini je dvojno zanikanje: „nimam nobenega“. V angleščini zanikamo samo enkrat: ali z *not ... any* ali z *no*."
+      },
+      {
+       "id": "g6.2",
+       "en": "I do not have any brothers.",
+       "lv": "Jaz nimam nobenega brata."
+      },
+      {
+       "id": "g6.3",
+       "en": "I have no brothers.",
+       "lv": "Jaz nimam nobenega brata."
+      },
+      {
+       "id": "g6.4",
+       "lv": "Za *any* in *no* so števni samostalniki običajno v množini. Če zanikamo več stvari, jih povežemo z *or*: *I do not have a pen or a pencil.* — Nimam ne kemičnega svinčnika ne svinčnika."
+      }
+     ]
+    },
+    {
+     "title": "Besedni red z *because*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*because* pomeni „ker“. Za njim se besedni red ne spremeni. Drugače kot v slovenščini pred *because* običajno ni vejice."
+      },
+      {
+       "id": "g7.2",
+       "en": "I am happy because I have brothers.",
+       "lv": "Srečen sem, ker imam brate."
+      },
+      {
+       "id": "g7.3",
+       "en": "We are happy because we have sisters.",
+       "lv": "Srečni smo, ker imamo sestre."
+      }
+     ]
+    },
+    {
+     "title": "Čigavo je to? Končnica *'s*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Lastnika povemo najprej in mu dodamo *'s*. Če je beseda v množini in se konča na -s, dodamo samo opuščaj."
+      },
+      {
+       "id": "g8.2",
+       "en": "Anna's book",
+       "lv": "Annina knjiga"
+      },
+      {
+       "id": "g8.3",
+       "en": "the teacher's desk",
+       "lv": "učiteljeva pisalna miza"
+      },
+      {
+       "id": "g8.4",
+       "en": "the pupils' books",
+       "lv": "knjige učencev"
+      }
+     ]
+    },
+    {
+     "title": "Zloženi samostalniki",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Dva samostalnika postavimo drugega ob drugega. Glavna je zadnja beseda, prva pove, kakšna je. Nekatere zloženke pišemo skupaj, druge narazen. Naglas je običajno na prvi besedi."
+      },
+      {
+       "id": "g9.2",
+       "en": "the table + the lamp = the table lamp",
+       "lv": "namizna svetilka"
+      },
+      {
+       "id": "g9.3",
+       "en": "the book + the shelf = the bookshelf",
+       "lv": "knjižna polica"
+      },
+      {
+       "id": "g9.4",
+       "en": "the exercise + the book = the exercise book",
+       "lv": "zvezek"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Prevedi",
+   "intro": "Povej po angleško. Na kartici se potem pokaže odgovor.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kaj imaš?",
+       "en": "What do you have?",
+       "also": [
+        "What have you got?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Imam knjige.",
+       "en": "I have books.",
+       "also": [
+        "I have some books.",
+        "I've got books."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kakšne so knjige?",
+       "en": "What are the books like?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Knjige so debele.",
+       "en": "The books are thick."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Gospa Miller, ali imate kakšne zvezke?",
+       "en": "Mrs Miller, do you have any exercise books?",
+       "also": [
+        "Mrs Miller, do you have exercise books?",
+        "Mrs Miller, have you got any exercise books?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Nimam nobenega zvezka.",
+       "en": "I do not have any exercise books.",
+       "also": [
+        "I don't have any exercise books.",
+        "I have no exercise books.",
+        "I haven't got any exercise books."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Frank nima ne svinčnika ne radirke.",
+       "en": "Frank does not have a pencil or a rubber.",
+       "also": [
+        "Frank doesn't have a pencil or a rubber.",
+        "Frank does not have any pencils or rubbers.",
+        "Frank has no pencil and no rubber.",
+        "Frank hasn't got a pencil or a rubber."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Kakšna je soba?",
+       "en": "What is the room like?",
+       "also": [
+        "What's the room like?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Soba je velika, svetla in topla.",
+       "en": "The room is big, bright and warm.",
+       "also": [
+        "The room is large, bright and warm."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ali imaš pisalno mizo?",
+       "en": "Do you have a desk?",
+       "also": [
+        "Have you got a desk?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Da, imam pisalno mizo in namizno svetilko.",
+       "en": "Yes, I have a desk and a table lamp.",
+       "also": [
+        "Yes, I've got a desk and a table lamp."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Kaj ima učitelj?",
+       "en": "What does the teacher have?",
+       "also": [
+        "What has the teacher got?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Učitelj ima veliko knjig in knjižno polico.",
+       "en": "The teacher has many books and a bookshelf.",
+       "also": [
+        "The teacher has a lot of books and a bookshelf."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Kdo je srečen?",
+       "en": "Who is happy?",
+       "also": [
+        "Who's happy?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Otrok je srečen, ker ima očeta in mater.",
+       "en": "The child is happy because he has a father and a mother.",
+       "also": [
+        "The child is happy because she has a father and a mother.",
+        "The child is happy because the child has a father and a mother."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Kaj dela Anna?",
+       "en": "What is Anna doing?",
+       "also": [
+        "What's Anna doing?"
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Piše.",
+       "en": "She is writing.",
+       "also": [
+        "She's writing."
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Ali tudi Frank piše?",
+       "en": "Is Frank writing too?",
+       "also": [
+        "Is Frank also writing?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Ne, Frank ne piše, on riše.",
+       "en": "No, Frank is not writing; he is drawing.",
+       "also": [
+        "No, Frank isn't writing; he's drawing."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Ali stojijo?",
+       "en": "Are they standing?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Ne, usedajo se in se učijo.",
+       "en": "No, they are sitting down and studying.",
+       "also": [
+        "No, they're sitting down and studying.",
+        "No, they sit down and study."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

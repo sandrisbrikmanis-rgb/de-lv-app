@@ -1,0 +1,620 @@
+{
+ "id": "lesson9",
+ "title": "Lekcija 9",
+ "subtitle": "Več predmetov, this / that, ednina in množina",
+ "intro": "Deveta lekcija: množina samostalnikov, kazalni zaimki this, that, these in those, vaje in prevajanje.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogi / povedi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "There are several exercise books here.",
+       "lv": "Tukaj je več zvezkov."
+      },
+      {
+       "id": "d.2",
+       "en": "There are several pencils over there.",
+       "lv": "Tam je več svinčnikov."
+      },
+      {
+       "id": "d.3",
+       "en": "I take an exercise book.",
+       "lv": "Vzamem zvezek."
+      },
+      {
+       "id": "d.4",
+       "en": "I open the exercise book.",
+       "lv": "Odprem zvezek."
+      },
+      {
+       "id": "d.5",
+       "en": "I also take a pencil.",
+       "lv": "Vzamem tudi svinčnik."
+      },
+      {
+       "id": "d.6",
+       "en": "I sharpen the pencil.",
+       "lv": "Ošilim svinčnik."
+      },
+      {
+       "id": "d.7",
+       "en": "I sit down and write slowly.",
+       "lv": "Usedem se in pišem počasi."
+      },
+      {
+       "id": "d.8",
+       "en": "I write fast.",
+       "lv": "Pišem hitro."
+      },
+      {
+       "id": "d.9",
+       "en": "I am no longer writing.",
+       "lv": "Ne pišem več."
+      },
+      {
+       "id": "d.10",
+       "en": "I close the exercise book.",
+       "lv": "Zaprem zvezek."
+      },
+      {
+       "id": "d.11",
+       "en": "I put down the pencil.",
+       "lv": "Odložim svinčnik."
+      },
+      {
+       "id": "d.12",
+       "en": "I am sitting calmly.",
+       "lv": "Mirno sedim."
+      },
+      {
+       "id": "d.13",
+       "en": "This letter is long.",
+       "lv": "To pismo je dolgo."
+      },
+      {
+       "id": "d.14",
+       "en": "This book is thick.",
+       "lv": "Ta knjiga je debela."
+      },
+      {
+       "id": "d.15",
+       "en": "This bowl is clean.",
+       "lv": "Ta skleda je čista."
+      },
+      {
+       "id": "d.16",
+       "en": "These letters are long.",
+       "lv": "Ta pisma so dolga."
+      },
+      {
+       "id": "d.17",
+       "en": "That letter is short.",
+       "lv": "Tisto pismo je kratko."
+      },
+      {
+       "id": "d.18",
+       "en": "That book is thin.",
+       "lv": "Tista knjiga je tanka."
+      },
+      {
+       "id": "d.19",
+       "en": "That bowl is dirty.",
+       "lv": "Tista skleda je umazana."
+      },
+      {
+       "id": "d.20",
+       "en": "Those letters are short.",
+       "lv": "Tista pisma so kratka."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Besede",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "several",
+       "lv": "več",
+       "ipa": "SEVrel"
+      },
+      {
+       "id": "v.2",
+       "en": "also",
+       "lv": "tudi",
+       "ipa": "O:Lsou"
+      },
+      {
+       "id": "v.3",
+       "en": "slowly",
+       "lv": "počasi",
+       "ipa": "SLOUli"
+      },
+      {
+       "id": "v.4",
+       "en": "fast",
+       "lv": "hitro",
+       "ipa": "fa:st"
+      },
+      {
+       "id": "v.5",
+       "en": "more",
+       "lv": "več, bolj",
+       "ipa": "mo:"
+      },
+      {
+       "id": "v.6",
+       "en": "no longer",
+       "lv": "ne več",
+       "ipa": "nou LONGga"
+      },
+      {
+       "id": "v.7",
+       "en": "close",
+       "lv": "zapreti",
+       "ipa": "klouz"
+      },
+      {
+       "id": "v.8",
+       "en": "I close",
+       "lv": "jaz zaprem",
+       "ipa": "aj klouz"
+      },
+      {
+       "id": "v.9",
+       "en": "calmly",
+       "lv": "mirno",
+       "ipa": "KA:Mli"
+      },
+      {
+       "id": "v.10",
+       "en": "this",
+       "lv": "ta, to",
+       "ipa": "dhis"
+      },
+      {
+       "id": "v.11",
+       "en": "that",
+       "lv": "tisti, tista, tisto (dlje)",
+       "ipa": "dhät"
+      },
+      {
+       "id": "v.11a",
+       "en": "these",
+       "lv": "ti, te, ta",
+       "ipa": "dhi:z"
+      },
+      {
+       "id": "v.11b",
+       "en": "those",
+       "lv": "tisti, tiste, tista (dlje)",
+       "ipa": "dhouz"
+      },
+      {
+       "id": "v.12",
+       "en": "the letter",
+       "lv": "pismo",
+       "ipa": "dhe LEta"
+      },
+      {
+       "id": "v.13",
+       "en": "the letters",
+       "lv": "pisma",
+       "ipa": "dhe LEtaz"
+      },
+      {
+       "id": "v.14",
+       "en": "long",
+       "lv": "dolg",
+       "ipa": "long"
+      },
+      {
+       "id": "v.15",
+       "en": "short",
+       "lv": "kratek",
+       "ipa": "šo:t"
+      },
+      {
+       "id": "v.16",
+       "en": "clean",
+       "lv": "čist",
+       "ipa": "kli:n"
+      },
+      {
+       "id": "v.17",
+       "en": "dirty",
+       "lv": "umazan",
+       "ipa": "DE:ti"
+      },
+      {
+       "id": "v.18",
+       "lv": "Črka l se v besedi *calmly* (KA:Mli) ne izgovori."
+      },
+      {
+       "id": "v.19",
+       "lv": "Črko t v besedah *letter* (LEta) in *dirty* (DE:ti) izgovorimo razločno, r pa se ne sliši."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Slovnica",
+   "groups": [
+    {
+     "title": "Kazalni zaimki",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "*this* (ta, to) kaže na tisto, kar je blizu, *that* (tisti, tista, tisto) pa na tisto, kar je dlje. Spola ni: *this* velja za moški, ženski in srednji spol. V množini je namesto *this* beseda *these*, namesto *that* pa *those*."
+      },
+      {
+       "id": "g1.2",
+       "en": "this — these",
+       "lv": "ta, to — ti, te, ta"
+      },
+      {
+       "id": "g1.3",
+       "en": "that — those",
+       "lv": "tisti, tista, tisto — tisti, tiste, tista"
+      },
+      {
+       "id": "g1.4",
+       "lv": "Poslušaj dolžino samoglasnika: *this* (dhis) ima kratki i, *these* (dhi:z) pa dolgi i (i:)."
+      }
+     ]
+    },
+    {
+     "title": "Ednina",
+     "id": "g-vsk",
+     "items": [
+      {
+       "id": "g2.1",
+       "en": "this pencil",
+       "lv": "ta svinčnik"
+      },
+      {
+       "id": "g2.2",
+       "en": "that rubber",
+       "lv": "tista radirka"
+      },
+      {
+       "id": "g2.3",
+       "en": "this exercise book",
+       "lv": "ta zvezek"
+      },
+      {
+       "id": "g2.4",
+       "lv": "Za glagolom se oblika ne spremeni: *I take this pencil.* — Vzamem ta svinčnik."
+      }
+     ]
+    },
+    {
+     "title": "Množina",
+     "id": "g-dsk",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "these pencils",
+       "lv": "ti svinčniki"
+      },
+      {
+       "id": "g3.2",
+       "en": "those rubbers",
+       "lv": "tiste radirke"
+      },
+      {
+       "id": "g3.3",
+       "en": "these exercise books",
+       "lv": "ti zvezki"
+      },
+      {
+       "id": "g3.4",
+       "lv": "V množini se spremenita obe besedi in tudi glagol: *This letter is long.* — *These letters are long.*"
+      }
+     ]
+    },
+    {
+     "title": "Člena ne uporabljamo",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Če pred samostalnikom stoji *this*, *that*, *these*, *those*, *many*, *several*, *some* ali števnik, člena običajno ne uporabljamo. Za *all* je pogosto *the*, če govorimo o določenih stvareh."
+      },
+      {
+       "id": "g4.2",
+       "en": "many exercise books, several children, some books",
+       "lv": "veliko zvezkov, več otrok, nekaj knjig"
+      },
+      {
+       "id": "g4.3",
+       "en": "this pupil, that girl, this window, those knives",
+       "lv": "ta učenec, tista deklica, to okno, tisti noži"
+      },
+      {
+       "id": "g4.4",
+       "en": "all the pencils",
+       "lv": "vsi svinčniki"
+      }
+     ]
+    },
+    {
+     "title": "*close* — zapreti",
+     "id": "g-cerrar",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "I close",
+       "lv": "jaz zaprem"
+      },
+      {
+       "id": "g5.2",
+       "en": "you close",
+       "lv": "ti zapreš"
+      },
+      {
+       "id": "g5.3",
+       "en": "he / she closes",
+       "lv": "on / ona zapre"
+      },
+      {
+       "id": "g5.4",
+       "en": "we close",
+       "lv": "mi zapremo"
+      },
+      {
+       "id": "g5.5",
+       "en": "you close",
+       "lv": "vi zaprete"
+      },
+      {
+       "id": "g5.6",
+       "en": "they close",
+       "lv": "oni / one zaprejo"
+      },
+      {
+       "id": "g5.7",
+       "lv": "Obliko *closes* izgovorimo z dvema zlogoma: (KLOUziz)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Vaja",
+   "intro": "Pretvori poved: 1) on, 2) mi, 3) samostalnik v množini.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "I take an exercise book. → He takes an exercise book. → We take an exercise book. → I take some exercise books.",
+       "lv": "jaz → on → mi → samostalnik v množini"
+      },
+      {
+       "id": "u.2",
+       "en": "I open the exercise book. → He opens the exercise book. → We open the exercise book. → I open the exercise books.",
+       "lv": "jaz → on → mi → samostalnik v množini"
+      },
+      {
+       "id": "u.3",
+       "en": "I also take a pencil. → He also takes a pencil. → We also take a pencil. → I also take some pencils.",
+       "lv": "jaz → on → mi → samostalnik v množini"
+      },
+      {
+       "id": "u.4",
+       "en": "I sharpen the pencil. → He sharpens the pencil. → We sharpen the pencil. → I sharpen the pencils.",
+       "lv": "jaz → on → mi → samostalnik v množini"
+      },
+      {
+       "id": "u.5",
+       "en": "I sit down and write slowly. → He sits down and writes slowly. → We sit down and write slowly.",
+       "lv": "jaz → on → mi (samostalnika v povedi ni)"
+      },
+      {
+       "id": "u.6",
+       "en": "I write fast. → He writes fast. → We write fast.",
+       "lv": "jaz → on → mi (samostalnika v povedi ni)"
+      },
+      {
+       "id": "u.7",
+       "en": "I close the exercise book. → He closes the exercise book. → We close the exercise book. → I close the exercise books.",
+       "lv": "jaz → on → mi → samostalnik v množini"
+      },
+      {
+       "id": "u.8",
+       "en": "I put down the pencil. → He puts down the pencil. → We put down the pencil. → I put down the pencils.",
+       "lv": "jaz → on → mi → samostalnik v množini"
+      },
+      {
+       "id": "u.9",
+       "en": "I am sitting calmly. → He is sitting calmly. → We are sitting calmly.",
+       "lv": "jaz → on → mi (samostalnika v povedi ni)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Prevedi",
+   "intro": "Povej po angleško. Na kartici se potem pokaže odgovor.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Deklica se usede in piše pismo.",
+       "en": "The girl sits down and writes a letter.",
+       "also": [
+        "The girl is sitting down and writing a letter."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ali je pismo kratko?",
+       "en": "Is the letter short?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Ne, pismo ni kratko, dolgo je.",
+       "en": "No, the letter is not short; it is long.",
+       "also": [
+        "No, the letter isn't short; it's long."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Kaj delate?",
+       "en": "What are you doing?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Sedimo in beremo.",
+       "en": "We are sitting and reading.",
+       "also": [
+        "We're sitting and reading."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Paul, usedi se in beri!",
+       "en": "Paul, sit down and read!"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Gospod učitelj, usedite se in berite!",
+       "en": "Sir, sit down and read!"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Kako pišejo otroci?",
+       "en": "How do the children write?",
+       "also": [
+        "How are the children writing?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Ali pišejo hitro ali počasi?",
+       "en": "Do they write fast or slowly?",
+       "also": [
+        "Do they write quickly or slowly?",
+        "Are they writing fast or slowly?",
+        "Are they writing quickly or slowly?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Pišejo zelo počasi.",
+       "en": "They write very slowly.",
+       "also": [
+        "They are writing very slowly.",
+        "They're writing very slowly."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kakšen je ta krožnik?",
+       "en": "What is this plate like?",
+       "also": [
+        "What's this plate like?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Ta krožnik ni čist, umazan je.",
+       "en": "This plate is not clean; it is dirty.",
+       "also": [
+        "This plate isn't clean; it's dirty."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Ali so pisma dolga ali kratka?",
+       "en": "Are the letters long or short?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Anna, ošili ta svinčnik!",
+       "en": "Anna, sharpen this pencil!"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Gospod učitelj, prosim, ošilite ta svinčnik!",
+       "en": "Sir, please sharpen this pencil!",
+       "also": [
+        "Sir, sharpen this pencil, please!"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Odloži tisti svinčnik!",
+       "en": "Put down that pencil!",
+       "also": [
+        "Put that pencil down!"
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Zapri okno!",
+       "en": "Close the window!",
+       "also": [
+        "Shut the window!"
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Kaj deklica na koncu naredi?",
+       "en": "What does the girl finally do?",
+       "also": [
+        "What is the girl finally doing?",
+        "What's the girl finally doing?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Zapre okno in gre ven.",
+       "en": "She closes the window and goes out.",
+       "also": [
+        "She closes the window and goes outside.",
+        "She shuts the window and goes out.",
+        "She is closing the window and going out.",
+        "She's closing the window and going out."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

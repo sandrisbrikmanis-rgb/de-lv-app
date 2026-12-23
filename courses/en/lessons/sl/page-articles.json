@@ -1,0 +1,416 @@
+{
+ "id": "pageArticles",
+ "title": "Členi",
+ "subtitle": "the, a, an in brez člena",
+ "intro": "V angleščini samostalniki nimajo spola, zato je samo en določni člen: *the*. Naučiti se je treba, kdaj uporabljamo *the*, kdaj *a* ali *an* in kdaj člena ni.",
+ "sections": [
+  {
+   "key": "piemeri",
+   "title": "Primeri členov",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a1.1",
+       "en": "the table",
+       "lv": "miza"
+      },
+      {
+       "id": "a1.2",
+       "en": "the door",
+       "lv": "vrata"
+      },
+      {
+       "id": "a1.3",
+       "en": "the knife",
+       "lv": "nož"
+      },
+      {
+       "id": "a1.4",
+       "en": "the girl",
+       "lv": "deklica"
+      }
+     ]
+    },
+    {
+     "title": "Oblike členov",
+     "items": [
+      {
+       "id": "a2.0",
+       "lv": "*the* je enak za vse samostalnike, v ednini in množini. *a* in *an* uporabljamo samo v ednini."
+      },
+      {
+       "id": "a2.1",
+       "en": "the book — the books",
+       "lv": "(ta) knjiga — (te) knjige"
+      },
+      {
+       "id": "a2.2",
+       "en": "the house — the houses",
+       "lv": "(ta) hiša — (te) hiše"
+      },
+      {
+       "id": "a2.3",
+       "en": "a book — books",
+       "lv": "(neka) knjiga — knjige"
+      },
+      {
+       "id": "a2.4",
+       "en": "a house — some houses",
+       "lv": "(neka) hiša — nekaj hiš"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "a",
+   "title": "Pogosto A ali AN",
+   "intro": "*a* in *an* pomenita „neki, en“. Uporabljamo ju, če stvar ali osebo omenimo prvič ali če ni pomembno, katera točno je.",
+   "groups": [
+    {
+     "title": "Pravila",
+     "items": [
+      {
+       "id": "b1.1",
+       "en": "a book, a dog",
+       "lv": "pred soglasnikom: *a*"
+      },
+      {
+       "id": "b1.2",
+       "en": "an apple, an egg",
+       "lv": "pred samoglasnikom: *an*"
+      },
+      {
+       "id": "b1.3",
+       "en": "an hour",
+       "lv": "*an*, ker se črka h tukaj ne izgovori"
+      },
+      {
+       "id": "b1.4",
+       "en": "a university",
+       "lv": "*a*, ker se beseda začne z glasom j"
+      },
+      {
+       "id": "b1.5",
+       "en": "She is a teacher.",
+       "lv": "Ona je učiteljica. Pred poklicem je potreben *a* ali *an*."
+      },
+      {
+       "id": "b1.6",
+       "en": "twice a week",
+       "lv": "dvakrat na teden"
+      }
+     ]
+    },
+    {
+     "title": "Primeri",
+     "items": [
+      {
+       "id": "b2.1",
+       "en": "a man",
+       "lv": "moški"
+      },
+      {
+       "id": "b2.2",
+       "en": "a woman",
+       "lv": "ženska"
+      },
+      {
+       "id": "b2.3",
+       "en": "a child",
+       "lv": "otrok"
+      },
+      {
+       "id": "b2.4",
+       "en": "an animal",
+       "lv": "žival"
+      },
+      {
+       "id": "b2.5",
+       "en": "an old house",
+       "lv": "stara hiša"
+      },
+      {
+       "id": "b2.6",
+       "en": "a computer",
+       "lv": "računalnik"
+      },
+      {
+       "id": "b2.7",
+       "en": "an answer",
+       "lv": "odgovor"
+      },
+      {
+       "id": "b2.8",
+       "en": "a journey",
+       "lv": "potovanje"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "the",
+   "title": "Pogosto THE",
+   "intro": "*the* uporabljamo, če oba govorca vesta, o čem je govor.",
+   "groups": [
+    {
+     "title": "Pravila",
+     "items": [
+      {
+       "id": "c1.1",
+       "en": "There is a book here. The book is thick.",
+       "lv": "Tukaj je knjiga. Knjiga je debela. Prvič *a*, potem *the*."
+      },
+      {
+       "id": "c1.2",
+       "en": "Close the door!",
+       "lv": "Zapri vrata! Jasno je, katera vrata."
+      },
+      {
+       "id": "c1.3",
+       "en": "the sun, the moon",
+       "lv": "sonce, luna — obstaja samo ena takšna stvar"
+      },
+      {
+       "id": "c1.4",
+       "en": "the first day",
+       "lv": "prvi dan — pred vrstilnimi števniki"
+      },
+      {
+       "id": "c1.5",
+       "en": "the oldest house",
+       "lv": "najstarejša hiša — pred presežnikom"
+      },
+      {
+       "id": "c1.6",
+       "en": "the Thames, the Alps",
+       "lv": "Temza, Alpe — reke in gorske verige"
+      },
+      {
+       "id": "c1.7",
+       "en": "the piano",
+       "lv": "klavir: *She plays the piano.* — Ona igra klavir."
+      },
+      {
+       "id": "c1.8",
+       "en": "the United Kingdom, the USA",
+       "lv": "Združeno kraljestvo, ZDA"
+      }
+     ]
+    },
+    {
+     "title": "Primeri",
+     "items": [
+      {
+       "id": "c2.1",
+       "en": "the father",
+       "lv": "oče"
+      },
+      {
+       "id": "c2.2",
+       "en": "the mother",
+       "lv": "mati"
+      },
+      {
+       "id": "c2.3",
+       "en": "the city",
+       "lv": "mesto"
+      },
+      {
+       "id": "c2.4",
+       "en": "the song",
+       "lv": "pesem"
+      },
+      {
+       "id": "c2.5",
+       "en": "the weather",
+       "lv": "vreme"
+      },
+      {
+       "id": "c2.6",
+       "en": "the window",
+       "lv": "okno"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "bez",
+   "title": "Brez člena",
+   "intro": "Včasih pred samostalnikom ni nobenega člena.",
+   "groups": [
+    {
+     "title": "Pravila",
+     "items": [
+      {
+       "id": "d1.1",
+       "en": "I like books.",
+       "lv": "Knjige so mi všeč. Množina, govorimo o knjigah na splošno."
+      },
+      {
+       "id": "d1.2",
+       "en": "I like milk.",
+       "lv": "Mleko mi tekne. Snovi ne moremo šteti, zato ni *a*."
+      },
+      {
+       "id": "d1.3",
+       "en": "Anna, London, Latvia",
+       "lv": "imena ljudi, mest in večine držav"
+      },
+      {
+       "id": "d1.4",
+       "en": "on Monday, in August",
+       "lv": "v ponedeljek, avgusta"
+      },
+      {
+       "id": "d1.5",
+       "en": "at home, by bus",
+       "lv": "doma, z avtobusom"
+      },
+      {
+       "id": "d1.6",
+       "en": "go to school, go to bed",
+       "lv": "iti v šolo, iti spat"
+      },
+      {
+       "id": "d1.7",
+       "en": "my book, Anna's book",
+       "lv": "moja knjiga, Annina knjiga. Za *my*, *your* in imenom z *'s* člena ni."
+      }
+     ]
+    },
+    {
+     "title": "Primeri",
+     "items": [
+      {
+       "id": "d2.1",
+       "en": "parents",
+       "lv": "starši (oče in mati)"
+      },
+      {
+       "id": "d2.2",
+       "en": "children",
+       "lv": "otroci"
+      },
+      {
+       "id": "d2.3",
+       "en": "water",
+       "lv": "voda"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Kako izgovorimo člene?",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e1.1",
+       "en": "the book",
+       "lv": "knjiga",
+       "ipa": "dhe buk"
+      },
+      {
+       "id": "e1.2",
+       "en": "the apple",
+       "lv": "jabolko",
+       "ipa": "dhi: äpl"
+      },
+      {
+       "id": "e1.3",
+       "lv": "Pred samoglasnikom *the* izgovorimo (dhi:), pred soglasnikom pa (dhe). Pri glasu dh konico jezika prislonimo k zgornjim zobem."
+      },
+      {
+       "id": "e1.4",
+       "en": "a book",
+       "lv": "knjiga",
+       "ipa": "e buk"
+      },
+      {
+       "id": "e1.5",
+       "en": "an apple",
+       "lv": "jabolko",
+       "ipa": "en äpl"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "iznemumi",
+   "title": "Pomembne izjeme / naučiti se je treba skupaj",
+   "intro": "Teh zvez se je najbolje naučiti skupaj s členom ali brez njega.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "f1.1",
+       "en": "in the morning",
+       "lv": "zjutraj"
+      },
+      {
+       "id": "f1.2",
+       "en": "in the evening",
+       "lv": "zvečer"
+      },
+      {
+       "id": "f1.3",
+       "en": "at night",
+       "lv": "ponoči"
+      },
+      {
+       "id": "f1.4",
+       "en": "have breakfast",
+       "lv": "zajtrkovati"
+      },
+      {
+       "id": "f1.5",
+       "en": "have a cold",
+       "lv": "biti prehlajen"
+      },
+      {
+       "id": "f1.6",
+       "en": "go to the cinema",
+       "lv": "iti v kino"
+      },
+      {
+       "id": "f1.7",
+       "en": "go to work",
+       "lv": "iti v službo"
+      },
+      {
+       "id": "f1.8",
+       "en": "listen to the radio",
+       "lv": "poslušati radio"
+      },
+      {
+       "id": "f1.9",
+       "en": "watch television",
+       "lv": "gledati televizijo"
+      },
+      {
+       "id": "f1.10",
+       "en": "in hospital",
+       "lv": "v bolnišnici (kot pacient)"
+      },
+      {
+       "id": "f1.11",
+       "en": "What a day!",
+       "lv": "Kakšen dan!"
+      },
+      {
+       "id": "f1.12",
+       "lv": "Spola samostalnikov se ni treba učiti. Za ljudi rečemo *he* ali *she*, za stvari *it*."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
