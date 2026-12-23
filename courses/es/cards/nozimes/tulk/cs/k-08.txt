@@ -28,7 +28,7 @@ C cesta; stezka = Tato cesta vede k řece.
 C silnice = Silnice má hodně zatáček.
 C nástupiště = Na nástupišti je hodně lidí.
 T Když vedle stojí *tren* nebo číslo, mysli na _kolej_. Když vedle stojí *pública* nebo *aérea*, mysli na _cestu_.
-T Na jízdence znamená *vía* „přes“: *a Roma vía Milán* – do Říma přes Milán.
+T *Vía* na jízdence znamená „přes“: *a Roma vía Milán* – do Říma přes Milán.
 I Nástupiště, na kterém stojí lidé, je *el andén*. *La vía* je místo, kudy jezdí vlak.
 I Polní cesta nebo stezka se řekne *el camino*, ne *la vía*.
 
@@ -63,7 +63,7 @@ C jehla = Potřebuji nit a jehlu.
 C tříska = Mám v ruce třísku.
 T Talíř a ryba – _rybí kost_, zahrada a květina – _trn_.
 T Fráze *me da mala espina* znamená „připadá mi to podezřelé“.
-I V kuřecím mase jsou *huesos*, ne *espinas*. Slovo *espina* se používá jen pro _rybí kosti_.
+I V kuřecím mase jsou *huesos*, ne *espinas*: _rybí kosti_ má jen ryba.
 I Dřevěná tříska v prstu je obvykle *la astilla*, ne *la espina*.
 
 @ extraordinario | Skvělý • Mimořádný
@@ -197,7 +197,7 @@ E Pošťák nechává dopisy ve _vchodu_.
 C dveře = Zamkni dveře na klíč.
 C schodiště = Schodiště je úzké.
 C webová stránka = Webová stránka nefunguje.
-T Když je vedle řeč o domě, sousedech nebo schránkách, je to _vchod do domu_, když se čte nebo hledá, je to _portál_.
+T Když je řeč o domě, sousedech nebo schránkách, je to _vchod do domu_, když se čte nebo hledá, je to _portál_.
 T O Vánocích je *el portal de Belén* betlémský chlév s Ježíškem.
 I Dveře bytu jsou *la puerta*. *El portal* je společný _vchod_ celého domu.
 I Fotbalová branka není *el portal*: je to *la portería*.
@@ -205,7 +205,7 @@ I Fotbalová branka není *el portal*: je to *la portería*.
 @ santo | Svatý • Světec • Svátek (jmeniny)
 X Hlavní myšlenka: *santo* je přídavné jméno _svatý_ a podstatné jméno _světec_. *Mi santo* je také můj _svátek_, tedy jmeniny.
 X Před mužskými jmény bývá krátký tvar *san*: *San Pedro*. Před *Tomás*, *Toribio* a *Domingo* zůstává *Santo*.
-X V ženském rodě je *santa*: *la Semana Santa* – Svatý týden před Velikonocemi.
+X V ženském rodě je *santa*: *la Semana Santa* – _Svatý_ týden před Velikonocemi.
 E Jeruzalém je _svaté_ město.
 E Na stěně je obraz jednoho _světce_.
 E Dnes mám _svátek_.
@@ -273,7 +273,7 @@ I Česky se dá říct „_přejít_ přes ulici“, ale španělsky tam předlo
 @ el pastor | Pastýř, pastevec • Pastor, farář
 X Hlavní myšlenka: *pastor* je _pastýř_ nebo _pastevec_, který pase ovce či kozy, a také _pastor_, tedy protestantský _farář_.
 X Žena je *la pastora* – _pastýřka_ nebo _pastorka_, _farářka_.
-X Stejné slovo má i psí plemeno: *el pastor alemán* – německý ovčák.
+X Stejné slovo je i v názvu psího plemene: *el pastor alemán* – německý ovčák.
 E _Pastýř_ se stará o sto ovcí.
 E _Pastor_ mluví každou neděli v kostele.
 E _Pastevci_ spí v horách.
@@ -288,7 +288,7 @@ I Katolický kněz je *el cura* nebo *el sacerdote*, ne *el pastor*.
 I Nepleť si *el pastor* a *el pastel*: *el pastel* je dort.
 
 @ cepillar | Kartáčovat, čistit kartáčem • Hoblovat
-X Hlavní myšlenka: *cepillar* znamená _kartáčovat_ vlasy či srst nebo něco _čistit kartáčem_, ale truhlář tímto slovem říká, že _hobluje_ dřevo.
+X Hlavní myšlenka: *cepillar* znamená _kartáčovat_ vlasy či srst nebo něco _čistit kartáčem_, ale u truhláře znamená _hoblovat_ dřevo.
 X Pro vlastní vlasy nebo zuby se používá *cepillarse*: *me cepillo los dientes* – _čistím si_ zuby.
 X _Hoblovat_ se dá prkno nebo dveře: *cepillar la madera*.
 E Každé ráno _kartáčuji_ psa.
@@ -408,7 +408,7 @@ I *Instituto* není vysoká škola: ta se řekne *la universidad*.
 
 @ el/la caza | Lov • Zvěř, zvěřina • Stíhačka (letadlo)
 X Hlavní myšlenka: *la caza* je _lov_ a také _zvěř_ nebo _zvěřina_ – ulovená zvířata a jejich maso.
-X Jít na _lov_ se řekne *ir de caza*. Maso ze _zvěřiny_ je *la carne de caza*.
+X Jít na _lov_ se řekne *ir de caza*. Maso ze _zvěře_, tedy _zvěřina_, je *la carne de caza*.
 X S členem mužského rodu je *el caza* jiné slovo: vojenské letadlo, _stíhačka_.
 E V neděli chodí na _lov_.
 E Restaurace podává _zvěřinu_.
@@ -503,7 +503,7 @@ E Tenhle šampon obsahuje _heřmánek_.
 C čaj (černý nebo zelený) = Mám raději zelený čaj.
 C jablko = Tohle jablko je velmi sladké.
 C kopretina = Kopretina je bílá a žlutá.
-T Teplá, s medem, na bolavé břicho – _heřmánkový čaj_, studená, ve skleničce v Andalusii – _druh sherry_, louka – _heřmánek_.
+T Teplý nápoj s medem na bolavé břicho – _heřmánkový čaj_, studený nápoj ve skleničce v Andalusii – _druh sherry_, louka – _heřmánek_.
 T Slovo doslova znamená „jablíčko“: květ trochu voní po jablkách.
 I _Heřmánkovému čaji_ se španělsky neříká *té*: je to *una manzanilla* nebo *una infusión de manzanilla*.
 I Nepleť si ho se slovem *la mantequilla*: to je máslo.
@@ -760,7 +760,7 @@ C proud = Dnes nejde proud.
 C bolest svalů po sportu = Po běhání mě bolí svaly.
 T Noha, sport, noc – _křeč_, kabel, lampa, elektřina – _rána elektrickým proudem_.
 T V obou případech se sval náhle stáhne: tak se významy snadno propojí.
-I Bolest svalů den po sportu jsou *las agujetas*, ne *el calambre*.
+I Bolest svalů den po sportu se řekne *las agujetas*, ne *el calambre*.
 I Slovo je mužského rodu: *un calambre*, ne „una calambre“.
 
 @ la corona | Koruna (královská) • Věnec • Koruna (měna)

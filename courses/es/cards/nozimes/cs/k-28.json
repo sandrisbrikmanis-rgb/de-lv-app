@@ -471,7 +471,7 @@
   ],
   "explanation": [
    "Hlavní myšlenka: asediar znamená obléhat město nebo pevnost vojskem a v přeneseném významu na někoho neustále dotírat.",
-   "Když se ve válce řekne asediar, nikdo se nedostane dovnitř ani ven: asediar un castillo.",
+   "Ve válce asediar znamená, že se nikdo nedostane dovnitř ani ven: asediar un castillo.",
    "To, čím někdo dotírá, uvozuje předložka con: asediar con preguntas, asediar con llamadas."
   ],
   "examples": [
@@ -1196,7 +1196,7 @@
    }
   ],
   "tip": [
-   "Balonek a pneumatiku můžeš nafouknout, noticia nebo historia zveličit, noha nebo oko se se může otéct.",
+   "Balonek a pneumatiku můžeš nafouknout, noticia nebo historia zveličit, u nohy nebo oka s se jde o význam otéct.",
    "Hincharse a nebo hincharse de znamená dělat něco bez míry: me hinché de cerezas – přejedl jsem se třešní."
   ],
   "important": [
@@ -2086,7 +2086,7 @@
    {
     "word": "la rueda",
     "meaning": "kolo (součást vozidla)",
-    "example": "La bici tiene una rueda nueva. – Kolo má jedno nové kolo."
+    "example": "La bici tiene una rueda nueva. – Bicykl má jedno nové kolo."
    },
    {
     "word": "la película",
@@ -2277,7 +2277,7 @@
   "explanation": [
    "Hlavní myšlenka: calar znamená proniknout skrz: déšť může promočit oblečení, člověka můžeš prokouknout a myšlenka může zakořenit v hlavách.",
    "Hovorově je calar a alguien někoho prokouknout, pochopit, jaký doopravdy je.",
-   "O motoru se říká calarse: se me ha calado el coche – zhaslo mi auto."
+   "O motoru se říká calarse: se me ha calado el coche – zhasl mi motor."
   ],
   "examples": [
    {
@@ -2294,7 +2294,7 @@
    },
    {
     "es": "Se me caló el coche en el semáforo.",
-    "lv": "Na semaforu mi zhaslo auto."
+    "lv": "Na semaforu mi zhasl motor."
    },
    {
     "es": "Lo calé el primer día: es un mentiroso.",
@@ -2319,7 +2319,7 @@
    }
   ],
   "tip": [
-   "Déšť může promočit, člověka jde prokouknout, myšlenka může zakořenit a auto se se zhasnout.",
+   "Déšť může promočit, člověka jde prokouknout, myšlenka může zakořenit a u auta s se jde o význam zhasnout.",
    "Spojení calado hasta los huesos znamená „promoklý až na kost“."
   ],
   "important": [
@@ -2352,7 +2352,7 @@
       "se me ha calado el coche"
      ],
      "purple": [
-      "zhaslo"
+      "zhasl"
      ]
     }
    ],
@@ -2401,7 +2401,7 @@
      },
      "lv": {
       "purple": [
-       "zhaslo"
+       "zhasl"
       ]
      }
     },
@@ -5197,7 +5197,7 @@
   "comparison": [
    {
     "word": "comer",
-    "meaning": "jíst",
+    "meaning": "jíst; obědvat",
     "example": "Comemos a las dos. – Obědváme ve dvě."
    },
    {
@@ -5317,7 +5317,8 @@
      },
      "meaning": {
       "purple": [
-       "jíst"
+       "jíst",
+       "obědvat"
       ]
      }
     },
@@ -7020,7 +7021,7 @@
    "Pomůže příbuzné maldecir: mal je špatně a decir říkat."
   ],
   "important": [
-   "Když dětem mluvíš o sprostých slovech, řekni las palabrotas. Maldición zní v tomto významu knižněji.",
+   "V řeči k dětem se sprostým slovům říká las palabrotas. Maldición zní v tomto významu knižněji.",
    "Zvolání ¡Maldición! znamená „zatraceně!“. Častěji ho najdeš ve filmech a komiksech."
   ],
   "sectionAccents": {
@@ -7423,7 +7424,7 @@
   "explanation": [
    "Hlavní myšlenka: pitar znamená pískat na píšťalku, jak to dělá rozhodčí, nebo v autě troubit.",
    "Ve fotbale je pitar un penalti nařídit penaltu a pitar el final odpískat konec zápasu.",
-   "Hovorově o věci nebo podniku pitar znamená, že všechno dobře funguje, má to šlapat: el negocio pita."
+   "Hovorově, když jde o věc nebo podnik, znamená pitar šlapat, dobře fungovat: el negocio pita."
   ],
   "examples": [
    {
@@ -7647,12 +7648,12 @@
   "explanation": [
    "Hlavní myšlenka: el cumplido je kompliment, milá slova, ale přídavné jméno cumplido znamená splněný.",
    "Složit někomu kompliment se řekne se slovesem hacer: hacer un cumplido.",
-   "Splněný může být úkol nebo slib: misión cumplida."
+   "Splněný může být úkol, slib nebo termín: misión cumplida."
   ],
   "examples": [
    {
     "es": "Me hizo un cumplido por mi vestido.",
-    "lv": "Složil mi kompliment kvůli šatům."
+    "lv": "Složil mi kompliment k šatům."
    },
    {
     "es": "Misión cumplida: ya podemos descansar.",

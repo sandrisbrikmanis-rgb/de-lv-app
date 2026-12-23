@@ -1,0 +1,8982 @@
+[
+ {
+  "id": "b2:50",
+  "level": "B2",
+  "es": "derivar",
+  "type": "POLY",
+  "translation": "Vyplývať • Odvodiť • Nasmerovať",
+  "forms": [
+   "derivar",
+   "deriva",
+   "derivan",
+   "derivó"
+  ],
+  "explanation": [
+   "Hlavná myšlienka: derivar de znamená vyplývať z niečoho alebo pochádzať odniekiaľ: deriva del latín.",
+   "V jazykovede a matematike derivar znamená odvodiť: z jedného slova alebo funkcie získať iné.",
+   "S predmetom a predložkou a alebo hacia znamená nasmerovať inam: pacienta, dopravu alebo rozhovor."
+  ],
+  "examples": [
+   {
+    "es": "Muchos problemas derivan de la falta de sueño.",
+    "lv": "Veľa problémov vyplýva z nedostatku spánku."
+   },
+   {
+    "es": "Podemos derivar un adjetivo de este verbo.",
+    "lv": "Od tohto slovesa môžeme odvodiť prídavné meno."
+   },
+   {
+    "es": "El médico me derivó al especialista.",
+    "lv": "Lekár ma nasmeroval k špecialistovi."
+   },
+   {
+    "es": "La policía derivó el tráfico hacia otra calle.",
+    "lv": "Polícia nasmerovala dopravu do inej ulice."
+   },
+   {
+    "es": "Esta palabra deriva del árabe.",
+    "lv": "Toto slovo pochádza z arabčiny."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "proceder",
+    "meaning": "pochádzať",
+    "example": "Este vino procede de Italia. – Toto víno pochádza z Talianska."
+   },
+   {
+    "word": "desviar",
+    "meaning": "odkloniť",
+    "example": "Desviaron el autobús por las obras. – Autobus pre stavebné práce odklonili."
+   },
+   {
+    "word": "enviar",
+    "meaning": "poslať",
+    "example": "Envía el formulario por correo. – Pošli formulár poštou."
+   }
+  ],
+  "tip": [
+   "Po de hľadaj, z čoho niečo vyplýva, po a alebo hacia zasa, kam to niekto chce nasmerovať.",
+   "Podstatné meno la derivada je v matematike derivácia."
+  ],
+  "important": [
+   "Derivar en znamená prerásť do niečoho: La discusión derivó en una pelea – hádka prerástla do bitky.",
+   "Hovor derivar de, nie „derivar desde“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "derivar de",
+      "deriva del latín"
+     ],
+     "purple": [
+      "vyplývať"
+     ]
+    },
+    {
+     "blue": [
+      "derivar"
+     ],
+     "purple": [
+      "odvodiť"
+     ]
+    },
+    {
+     "blue": [
+      "a",
+      "hacia"
+     ],
+     "purple": [
+      "nasmerovať"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "derivan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vyplýva"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "derivar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "odvodiť"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "derivó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nasmeroval"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "derivó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nasmerovala"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "deriva"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pochádza"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "proceder"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pochádzať"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "desviar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "odkloniť"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "enviar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "poslať"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "de",
+      "a",
+      "hacia"
+     ],
+     "purple": [
+      "vyplýva",
+      "nasmerovať"
+     ]
+    },
+    {
+     "blue": [
+      "la derivada"
+     ],
+     "purple": [
+      "derivácia"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Derivar en",
+      "La discusión derivó en una pelea"
+     ]
+    },
+    {
+     "blue": [
+      "derivar de"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:117",
+  "level": "B2",
+  "es": "acreditar",
+  "type": "POLY",
+  "translation": "Preukázať • Akreditovať",
+  "forms": [
+   "acreditar",
+   "acredita",
+   "acreditó",
+   "acreditados"
+  ],
+  "explanation": [
+   "Hlavná myšlienka: acreditar znamená preukázať niečo dokladom alebo dôkazom, a ak ide o inštitúciu, novinára či diplomata, akreditovať.",
+   "Na úradoch žiadajú acreditar la identidad: dokladom preukázať, kto si.",
+   "Akreditovať znamená oficiálne uznať a dať oprávnenie na činnosť: un laboratorio acreditado."
+  ],
+  "examples": [
+   {
+    "es": "Este documento acredita su identidad.",
+    "lv": "Tento doklad preukazuje vašu totožnosť."
+   },
+   {
+    "es": "El festival acreditó a cien periodistas.",
+    "lv": "Festival akreditoval sto novinárov."
+   },
+   {
+    "es": "Tiene que acreditar sus estudios con un título.",
+    "lv": "Svoje vzdelanie musíte preukázať diplomom."
+   },
+   {
+    "es": "Solo pueden entrar los fotógrafos acreditados.",
+    "lv": "Vstúpiť smú iba akreditovaní fotografi."
+   },
+   {
+    "es": "El recibo acredita que he pagado.",
+    "lv": "Potvrdenka preukazuje, že som zaplatil."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "demostrar",
+    "meaning": "dokázať",
+    "example": "Voy a demostrar que tengo razón. – Dokážem, že mám pravdu."
+   },
+   {
+    "word": "el carné",
+    "meaning": "preukaz",
+    "example": "¿Llevas el carné de conducir? – Máš pri sebe vodičský preukaz?"
+   },
+   {
+    "word": "negar",
+    "meaning": "popierať",
+    "example": "Niega que estuvo allí. – Popiera, že tam bol."
+   }
+  ],
+  "tip": [
+   "Ak je vo vete documento, identidad alebo pago, ide o význam preukázať, ak periodista, embajador alebo laboratorio, o význam akreditovať.",
+   "Podstatné meno la acreditación často označuje preukaz, ktorý ľudia na podujatí nosia na krku."
+  ],
+  "important": [
+   "V bežnom rozhovore je „dokázať“ demostrar alebo probar. Acreditar je úradné slovo.",
+   "Toto slovo neznamená „veriť“: veriť je creer."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "acreditar"
+     ],
+     "purple": [
+      "preukázať",
+      "akreditovať"
+     ]
+    },
+    {
+     "blue": [
+      "acreditar la identidad"
+     ],
+     "purple": [
+      "preukázať"
+     ]
+    },
+    {
+     "blue": [
+      "un laboratorio acreditado"
+     ],
+     "purple": [
+      "Akreditovať"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "acredita"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "preukazuje"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "acreditó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "akreditoval"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "acreditar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "preukázať"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "acreditados"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "akreditovaní"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "acredita"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "preukazuje"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "demostrar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "dokázať"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el carné"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "preukaz"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "negar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "popierať"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "documento",
+      "identidad",
+      "pago",
+      "periodista",
+      "embajador",
+      "laboratorio"
+     ],
+     "purple": [
+      "preukázať",
+      "akreditovať"
+     ]
+    },
+    {
+     "blue": [
+      "la acreditación"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "demostrar",
+      "probar",
+      "Acreditar"
+     ]
+    },
+    {
+     "blue": [
+      "creer"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:175",
+  "level": "B2",
+  "es": "asediar",
+  "type": "POLY",
+  "translation": "Obliehať • Dobiedzať",
+  "forms": [
+   "asediar",
+   "asediaron",
+   "asedian",
+   "asediado"
+  ],
+  "explanation": [
+   "Hlavná myšlienka: asediar znamená obliehať mesto alebo pevnosť vojskom a v prenesenom význame do niekoho neustále dobiedzať.",
+   "Vo vojne asediar znamená, že sa nikto nedostane dnu ani von: asediar un castillo.",
+   "To, čím niekto dobiedza, uvádza predložka con: asediar con preguntas, asediar con llamadas."
+  ],
+  "examples": [
+   {
+    "es": "El ejército asedió la ciudad durante un año.",
+    "lv": "Armáda obliehala mesto celý rok."
+   },
+   {
+    "es": "Los periodistas asediaron a la actriz con preguntas.",
+    "lv": "Novinári dobiedzali do herečky otázkami."
+   },
+   {
+    "es": "Los enemigos asediaron el castillo.",
+    "lv": "Nepriatelia obliehali hrad."
+   },
+   {
+    "es": "Los vendedores asedian a los turistas en la playa.",
+    "lv": "Predavači na pláži dobiedzajú do turistov."
+   },
+   {
+    "es": "El futbolista se siente asediado por los fans.",
+    "lv": "Futbalista má pocit, že doň fanúšikovia dobiedzajú."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "rodear",
+    "meaning": "obklopiť; obkolesiť",
+    "example": "Un muro rodea el jardín. – Záhradu obklopuje múr."
+   },
+   {
+    "word": "molestar",
+    "meaning": "obťažovať; vyrušovať",
+    "example": "No molestes a tu hermana. – Nevyrušuj sestru."
+   },
+   {
+    "word": "el asedio",
+    "meaning": "obliehanie",
+    "example": "El asedio terminó en primavera. – Obliehanie sa skončilo na jar."
+   }
+  ],
+  "tip": [
+   "Ak je predmetom ciudad alebo castillo, ide o význam obliehať, ak človek, o význam dobiedzať.",
+   "Predstav si slávnu osobnosť, okolo ktorej stoja novinári: aj ona je ako obliehaná pevnosť."
+  ],
+  "important": [
+   "Sexuálne alebo dlhodobé obťažovanie sa vyjadruje slovami acosar a el acoso.",
+   "Jednoducho stáť okolo je rodear; asediar vždy vyjadruje nátlak."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "asediar"
+     ],
+     "purple": [
+      "obliehať",
+      "dobiedzať"
+     ]
+    },
+    {
+     "blue": [
+      "asediar",
+      "asediar un castillo"
+     ]
+    },
+    {
+     "blue": [
+      "con",
+      "asediar con preguntas",
+      "asediar con llamadas"
+     ],
+     "purple": [
+      "dobiedza"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "asedió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "obliehala"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "asediaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dobiedzali"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "asediaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "obliehali"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "asedian"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dobiedzajú"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "asediado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dobiedzajú"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "rodear"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "obklopiť",
+       "obkolesiť"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "molestar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "obťažovať",
+       "vyrušovať"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el asedio"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "obliehanie"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "ciudad",
+      "castillo"
+     ],
+     "purple": [
+      "obliehať",
+      "dobiedzať"
+     ]
+    },
+    {
+     "purple": [
+      "obliehaná"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "acosar",
+      "el acoso"
+     ]
+    },
+    {
+     "blue": [
+      "rodear",
+      "asediar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:192",
+  "level": "B2",
+  "es": "rescatar",
+  "type": "POLY",
+  "translation": "Zachrániť • Získať späť",
+  "forms": [
+   "rescatar",
+   "rescataron",
+   "rescató",
+   "rescatado"
+  ],
+  "explanation": [
+   "Hlavná myšlienka: rescatar znamená zachrániť človeka alebo zviera pred nebezpečenstvom, a ak ide o veci, peniaze či spomienky, získať späť.",
+   "Odkiaľ niekoho zachránia, vyjadruje predložka de: rescatar a alguien del mar.",
+   "Získať späť možno to, čo sa stratilo alebo na čo sa zabudlo: rescatar una tradición."
+  ],
+  "examples": [
+   {
+    "es": "Los bomberos rescataron a un gato del tejado.",
+    "lv": "Hasiči zachránili mačku zo strechy."
+   },
+   {
+    "es": "El técnico rescató las fotos del ordenador roto.",
+    "lv": "Technik získal späť fotky z pokazeného počítača."
+   },
+   {
+    "es": "Un barco rescató a los pescadores.",
+    "lv": "Rybárov zachránila loď."
+   },
+   {
+    "es": "Quieren rescatar una fiesta antigua del pueblo.",
+    "lv": "Chcú vzkriesiť starú dedinskú slávnosť."
+   },
+   {
+    "es": "El perro fue rescatado de la calle.",
+    "lv": "Psa zachránili z ulice."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "salvar",
+    "meaning": "zachrániť",
+    "example": "El médico le salvó la vida. – Lekár mu zachránil život."
+   },
+   {
+    "word": "recuperar",
+    "meaning": "získať späť",
+    "example": "He recuperado mi maleta. – Dostal som späť svoj kufor."
+   },
+   {
+    "word": "el rescate",
+    "meaning": "záchrana; výkupné",
+    "example": "El rescate duró toda la noche. – Záchrana trvala celú noc."
+   }
+  ],
+  "tip": [
+   "Ak je predmetom živá bytosť, ide o význam zachrániť, ak vec, údaje alebo tradícia, o význam získať späť.",
+   "Podstatné meno el rescate je záchrana aj peniaze, ktoré žiadajú únoscovia."
+  ],
+  "important": [
+   "Pred slovom, ktoré označuje človeka, treba a: rescatar a un niño, ale rescatar un documento.",
+   "Jednoducho nájsť stratené kľúče je encontrar, nie rescatar."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "rescatar"
+     ],
+     "purple": [
+      "zachrániť",
+      "získať späť"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "rescatar a alguien del mar"
+     ],
+     "purple": [
+      "zachránia"
+     ]
+    },
+    {
+     "blue": [
+      "rescatar una tradición"
+     ],
+     "purple": [
+      "Získať späť"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "rescataron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zachránili"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rescató"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "získal späť"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rescató"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zachránila"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rescatar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vzkriesiť"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rescatado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zachránili"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "salvar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "zachrániť"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "recuperar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "získať späť"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el rescate"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "záchrana",
+       "výkupné"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "zachrániť",
+      "získať späť"
+     ]
+    },
+    {
+     "blue": [
+      "el rescate"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "a",
+      "rescatar a un niño",
+      "rescatar un documento"
+     ]
+    },
+    {
+     "blue": [
+      "encontrar",
+      "rescatar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:195",
+  "level": "B2",
+  "es": "reventar",
+  "type": "POLY",
+  "translation": "Prasknúť • Štvať",
+  "forms": [
+   "reventar",
+   "revienta",
+   "reventó",
+   "reventado"
+  ],
+  "explanation": [
+   "Hlavná myšlienka: reventar znamená prudko prasknúť, napríklad o pneumatike alebo balóne, ale hovorové me revienta znamená „strašne ma to štve“.",
+   "V prítomnom čase sa e mení na ie: reviento, revientas, revienta, ale reventamos.",
+   "Vo význame „štvať“ sa veta tvorí ako pri slovese gustar: me revienta esperar."
+  ],
+  "examples": [
+   {
+    "es": "El globo reventó en mi mano.",
+    "lv": "Balón mi praskol v ruke."
+   },
+   {
+    "es": "Me revienta la gente que habla en el cine.",
+    "lv": "Štvú ma ľudia, ktorí sa v kine rozprávajú."
+   },
+   {
+    "es": "La rueda reventó en la autopista.",
+    "lv": "Na diaľnici praskla pneumatika."
+   },
+   {
+    "es": "La tubería ha reventado por el frío.",
+    "lv": "Od mrazu prasklo potrubie."
+   },
+   {
+    "es": "Le revienta levantarse temprano.",
+    "lv": "Štve ho skoré vstávanie."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "explotar",
+    "meaning": "vybuchnúť",
+    "example": "La bomba no explotó. – Bomba nevybuchla."
+   },
+   {
+    "word": "romperse",
+    "meaning": "rozbiť sa; zlomiť sa",
+    "example": "El vaso se rompió. – Pohár sa rozbil."
+   },
+   {
+    "word": "molestar",
+    "meaning": "prekážať; obťažovať",
+    "example": "Me molesta el humo. – Prekáža mi dym."
+   }
+  ],
+  "tip": [
+   "Pneumatika, balón alebo potrubie môže prasknúť; pri me, te alebo le a nejakej činnosti ide o význam štvať.",
+   "Estoy reventado hovorovo znamená „som úplne zničený“."
+  ],
+  "important": [
+   "Druhý význam je drsne hovorový. Zdvorilejšie je me molesta mucho.",
+   "Zvolanie ¡Que reviente! je veľmi hrubé, nepoužívaj ho."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "reventar",
+      "me revienta"
+     ],
+     "purple": [
+      "prasknúť",
+      "štve"
+     ]
+    },
+    {
+     "blue": [
+      "e",
+      "ie",
+      "reviento",
+      "revientas",
+      "revienta",
+      "reventamos"
+     ]
+    },
+    {
+     "blue": [
+      "gustar",
+      "me revienta esperar"
+     ],
+     "purple": [
+      "štvať"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "reventó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "praskol"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "revienta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Štvú"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "reventó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "praskla"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "reventado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "prasklo"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "revienta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Štve"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "explotar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vybuchnúť"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "romperse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "rozbiť sa",
+       "zlomiť sa"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "molestar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "prekážať",
+       "obťažovať"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "me",
+      "te",
+      "le"
+     ],
+     "purple": [
+      "prasknúť",
+      "štvať"
+     ]
+    },
+    {
+     "blue": [
+      "Estoy reventado"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "me molesta mucho"
+     ]
+    },
+    {
+     "blue": [
+      "¡Que reviente!"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:258",
+  "level": "B2",
+  "es": "hinchar",
+  "type": "POLY",
+  "translation": "Nafúkať • Zveličiť • Opuchnúť",
+  "forms": [
+   "hinchar",
+   "hincha",
+   "hinchó",
+   "hinchado",
+   "hincharse"
+  ],
+  "explanation": [
+   "Hlavná myšlienka: hinchar znamená nafúkať vzduchom, napríklad balón alebo pneumatiku, a ak ide o správy a čísla, zveličiť.",
+   "So se a časťou tela znamená opuchnúť: se me ha hinchado el pie – opuchla mi noha.",
+   "Sloveso je pravidelné: hincho, hinchas, hincha."
+  ],
+  "examples": [
+   {
+    "es": "Papá hincha los globos para la fiesta.",
+    "lv": "Otec nafukuje balóny na oslavu."
+   },
+   {
+    "es": "El periódico hinchó la noticia.",
+    "lv": "Noviny túto správu zveličili."
+   },
+   {
+    "es": "Se me ha hinchado la rodilla.",
+    "lv": "Opuchlo mi koleno."
+   },
+   {
+    "es": "Tengo que hinchar las ruedas de la bici.",
+    "lv": "Musím nafúkať kolesá na bicykli."
+   },
+   {
+    "es": "No hinches la historia, solo fue un susto.",
+    "lv": "Nezveličuj to, bolo to len zľaknutie."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "inflar",
+    "meaning": "nafúkať",
+    "example": "Infla el flotador, por favor. – Nafúkaj plávacie koleso, prosím."
+   },
+   {
+    "word": "exagerar",
+    "meaning": "preháňať",
+    "example": "No exageres, no es tan caro. – Nepreháňaj, nie je to také drahé."
+   },
+   {
+    "word": "soplar",
+    "meaning": "fúkať",
+    "example": "Sopla las velas. – Sfúkni sviečky."
+   }
+  ],
+  "tip": [
+   "Balón a pneumatika – nafúkať, noticia alebo historia – zveličiť, noha alebo oko so se – opuchnúť.",
+   "Hincharse a alebo hincharse de znamená robiť niečo bez miery: me hinché de cerezas – prejedol som sa čerešní."
+  ],
+  "important": [
+   "El hincha a la hincha je futbalový fanúšik a fanúšička.",
+   "Fúkať na sviečku alebo horúcu polievku je soplar, nie hinchar."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "hinchar"
+     ],
+     "purple": [
+      "nafúkať",
+      "zveličiť"
+     ]
+    },
+    {
+     "blue": [
+      "se",
+      "se me ha hinchado el pie"
+     ],
+     "purple": [
+      "opuchnúť",
+      "opuchla"
+     ]
+    },
+    {
+     "blue": [
+      "hincho",
+      "hinchas",
+      "hincha"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "hincha"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nafukuje"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hinchó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zveličili"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hinchado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Opuchlo"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hinchar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nafúkať"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hinches"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Nezveličuj"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "inflar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "nafúkať"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "exagerar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "preháňať"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "soplar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "fúkať"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "noticia",
+      "historia",
+      "se"
+     ],
+     "purple": [
+      "nafúkať",
+      "zveličiť",
+      "opuchnúť"
+     ]
+    },
+    {
+     "blue": [
+      "Hincharse a",
+      "hincharse de",
+      "me hinché de cerezas"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "El hincha",
+      "la hincha"
+     ]
+    },
+    {
+     "blue": [
+      "soplar",
+      "hinchar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:304",
+  "level": "B2",
+  "es": "incubar",
+  "type": "POLY",
+  "translation": "Sedieť na vajciach • Rozvíjať sa",
+  "forms": [
+   "incubar",
+   "incuba",
+   "incuban",
+   "incubando"
+  ],
+  "explanation": [
+   "Hlavná myšlienka: incubar znamená sedieť na vajciach, a ak ide o chorobu, tá sa v tele už rozvíja, hoci ešte nič nevidno.",
+   "O chorobe sa hovorí incubar una gripe: človek je nakazený, ale ešte naplno neochorel.",
+   "So se sa môže skryto rozvíjať aj kríza alebo konflikt: la crisis se incubaba."
+  ],
+  "examples": [
+   {
+    "es": "La gallina incuba los huevos.",
+    "lv": "Sliepka sedí na vajciach."
+   },
+   {
+    "es": "El virus se incuba en cinco días.",
+    "lv": "Vírus sa rozvíja päť dní."
+   },
+   {
+    "es": "Los pingüinos emperador incuban un solo huevo.",
+    "lv": "Tučniaky cisárske sedia iba na jednom vajci."
+   },
+   {
+    "es": "Creo que estoy incubando una gripe.",
+    "lv": "Myslím, že sa u mňa rozvíja chrípka."
+   },
+   {
+    "es": "El conflicto se incubó durante años.",
+    "lv": "Konflikt sa rozvíjal celé roky."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "poner huevos",
+    "meaning": "znášať vajcia",
+    "example": "Esta gallina pone huevos muy grandes. – Táto sliepka znáša veľmi veľké vajcia."
+   },
+   {
+    "word": "contagiar",
+    "meaning": "nakaziť",
+    "example": "Me has contagiado el resfriado. – Nakazil si ma nádchou."
+   },
+   {
+    "word": "enfermar",
+    "meaning": "ochorieť",
+    "example": "Enfermó durante el viaje. – Počas cesty ochorela."
+   }
+  ],
+  "tip": [
+   "Ak je vo vete vták alebo huevos, ide o význam sedieť na vajciach, ak virus, gripe alebo crisis, o význam rozvíjať sa.",
+   "El período de incubación je čas od nákazy po prvé príznaky choroby."
+  ],
+  "important": [
+   "Incubar neznamená „byť chorý“: je to čas pred príznakmi choroby.",
+   "Zniesť vajce je poner un huevo, nie incubar un huevo."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "incubar"
+     ],
+     "purple": [
+      "sedieť na vajciach",
+      "rozvíja"
+     ]
+    },
+    {
+     "blue": [
+      "incubar una gripe"
+     ]
+    },
+    {
+     "blue": [
+      "se",
+      "la crisis se incubaba"
+     ],
+     "purple": [
+      "rozvíjať"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "incuba"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sedí na vajciach"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "incuba"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sa rozvíja"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "incuban"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sedia"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "incubando"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "rozvíja"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "incubó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sa rozvíjal"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "poner huevos"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "znášať vajcia"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "contagiar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "nakaziť"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "enfermar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ochorieť"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "huevos",
+      "virus",
+      "gripe",
+      "crisis"
+     ],
+     "purple": [
+      "sedieť na vajciach",
+      "rozvíjať sa"
+     ]
+    },
+    {
+     "blue": [
+      "El período de incubación"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Incubar"
+     ]
+    },
+    {
+     "blue": [
+      "poner un huevo",
+      "incubar un huevo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:374",
+  "level": "B2",
+  "es": "desmentir",
+  "type": "POLY",
+  "translation": "Dementovať • Vyvrátiť",
+  "forms": [
+   "desmentir",
+   "desmiente",
+   "desmienten",
+   "desmintió"
+  ],
+  "explanation": [
+   "Hlavná myšlienka: desmentir znamená dementovať, teda vyhlásiť, že správa nie je pravdivá, alebo vyvrátiť – faktmi ukázať, že je mylná.",
+   "Ak je podmetom človek, zvyčajne ide o význam dementovať, ak pruebas alebo datos, o význam vyvrátiť.",
+   "Kmeň sa mení: v prítomnom čase desmiento, desmiente, v minulom desmintió, desmintieron."
+  ],
+  "examples": [
+   {
+    "es": "El ministro desmintió la noticia.",
+    "lv": "Minister správu dementoval."
+   },
+   {
+    "es": "Las pruebas desmienten sus palabras.",
+    "lv": "Dôkazy vyvracajú jeho slová."
+   },
+   {
+    "es": "La cantante desmiente que esté enferma.",
+    "lv": "Speváčka dementuje, že je chorá."
+   },
+   {
+    "es": "Los números desmienten esa teoría.",
+    "lv": "Čísla túto teóriu vyvracajú."
+   },
+   {
+    "es": "El club no quiso desmentir el rumor.",
+    "lv": "Klub nechcel fámu dementovať."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "negar",
+    "meaning": "poprieť; odmietnuť",
+    "example": "Negó con la cabeza. – Odmietavo pokrútil hlavou."
+   },
+   {
+    "word": "mentir",
+    "meaning": "klamať",
+    "example": "No me mientas. – Neklam mi."
+   },
+   {
+    "word": "confirmar",
+    "meaning": "potvrdiť",
+    "example": "El hotel confirmó la reserva. – Hotel potvrdil rezerváciu."
+   }
+  ],
+  "tip": [
+   "V slove sa skrýva mentir (klamať): desmentir je povedať alebo ukázať, že niečo je lož.",
+   "V správach sa často objavuje dvojica confirmar o desmentir – potvrdiť alebo dementovať."
+  ],
+  "important": [
+   "Dementovať možno správu alebo fámu. Ak dieťa popiera svoju vinu, použi negar.",
+   "V minulom čase je desmintió, nie „desmentió“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "desmentir"
+     ],
+     "purple": [
+      "dementovať",
+      "vyvrátiť"
+     ]
+    },
+    {
+     "blue": [
+      "pruebas",
+      "datos"
+     ],
+     "purple": [
+      "dementovať",
+      "vyvrátiť"
+     ]
+    },
+    {
+     "blue": [
+      "desmiento",
+      "desmiente",
+      "desmintió",
+      "desmintieron"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "desmintió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dementoval"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desmienten"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vyvracajú"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desmiente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dementuje"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desmienten"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vyvracajú"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desmentir"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dementovať"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "negar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "poprieť",
+       "odmietnuť"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "mentir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "klamať"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "confirmar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "potvrdiť"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "mentir",
+      "desmentir"
+     ]
+    },
+    {
+     "blue": [
+      "confirmar o desmentir"
+     ],
+     "purple": [
+      "dementovať"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "negar"
+     ],
+     "purple": [
+      "Dementovať"
+     ]
+    },
+    {
+     "blue": [
+      "desmintió"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:419",
+  "level": "B2",
+  "es": "espinoso",
+  "type": "POLY",
+  "translation": "Tŕnistý • Chúlostivý",
+  "forms": [
+   "espinoso",
+   "espinosa",
+   "espinosos",
+   "espinosas"
+  ],
+  "explanation": [
+   "Hlavná myšlienka: espinoso znamená pri rastline tŕnistý, pri otázke alebo téme chúlostivý, ťažký a nepríjemný.",
+   "Slovo pochádza z la espina – tŕň, osteň, ale aj rybia kosť.",
+   "Chúlostivý zvyčajne býva asunto, tema alebo cuestión: un tema espinoso."
+  ],
+  "examples": [
+   {
+    "es": "El cactus es una planta espinosa.",
+    "lv": "Kaktus je tŕnistá rastlina."
+   },
+   {
+    "es": "El dinero es un tema espinoso en mi familia.",
+    "lv": "Peniaze sú v mojej rodine chúlostivá téma."
+   },
+   {
+    "es": "El camino está lleno de arbustos espinosos.",
+    "lv": "Cesta je plná tŕnistých kríkov."
+   },
+   {
+    "es": "El periodista hizo una pregunta espinosa.",
+    "lv": "Novinár položil chúlostivú otázku."
+   },
+   {
+    "es": "Las ramas espinosas me rompieron la camisa.",
+    "lv": "Tŕnisté konáre mi roztrhli košeľu."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "delicado",
+    "meaning": "citlivý; krehký",
+    "example": "Es un asunto delicado. – Je to citlivá záležitosť."
+   },
+   {
+    "word": "difícil",
+    "meaning": "ťažký",
+    "example": "El examen fue difícil. – Skúška bola ťažká."
+   },
+   {
+    "word": "liso",
+    "meaning": "hladký",
+    "example": "Esta hoja es lisa y verde. – Tento list je hladký a zelený."
+   }
+  ],
+  "tip": [
+   "Rastlina – tŕnistý, téma rozhovoru – chúlostivý.",
+   "Predstav si to: tŕnistého kríka ani chúlostivej otázky sa radšej nedotýkaj."
+  ],
+  "important": [
+   "Tŕň ruže aj rybia kosť je to isté slovo: la espina.",
+   "Nepomýľ si ho s las espinacas – to je špenát."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "espinoso"
+     ],
+     "purple": [
+      "tŕnistý",
+      "chúlostivý"
+     ]
+    },
+    {
+     "blue": [
+      "la espina"
+     ]
+    },
+    {
+     "blue": [
+      "asunto",
+      "tema",
+      "cuestión",
+      "un tema espinoso"
+     ],
+     "purple": [
+      "Chúlostivý"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "espinosa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tŕnistá"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "espinoso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "chúlostivá"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "espinosos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tŕnistých"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "espinosa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "chúlostivú"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "espinosas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Tŕnisté"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "delicado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "citlivý",
+       "krehký"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "difícil"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ťažký"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "liso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "hladký"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "tŕnistý",
+      "chúlostivý"
+     ]
+    },
+    {
+     "purple": [
+      "tŕnistého",
+      "chúlostivej"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la espina"
+     ]
+    },
+    {
+     "blue": [
+      "las espinacas"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:436",
+  "level": "B2",
+  "es": "el rodaje",
+  "type": "POLY",
+  "translation": "Nakrúcanie • Zábeh",
+  "forms": [
+   "rodaje"
+  ],
+  "explanation": [
+   "Hlavná myšlienka: rodaje je nakrúcanie filmu, a ak ide o nové auto alebo motor, zábeh, prvé šetrné kilometre.",
+   "Oba významy pochádzajú zo slovesa rodar: kotúľať sa a tiež nakrúcať.",
+   "V prenesenom význame tener rodaje znamená „mať skúsenosti“: al equipo le falta rodaje."
+  ],
+  "examples": [
+   {
+    "es": "El rodaje de la serie duró tres meses.",
+    "lv": "Nakrúcanie seriálu trvalo tri mesiace."
+   },
+   {
+    "es": "El coche nuevo todavía está en rodaje.",
+    "lv": "Nové auto je ešte v zábehu."
+   },
+   {
+    "es": "Cortaron la calle por un rodaje.",
+    "lv": "Pre nakrúcanie uzavreli ulicu."
+   },
+   {
+    "es": "Durante el rodaje, no corras mucho con la moto.",
+    "lv": "Počas zábehu nechoď na motorke príliš rýchlo."
+   },
+   {
+    "es": "La actriz se puso enferma en pleno rodaje.",
+    "lv": "Herečka ochorela uprostred nakrúcania."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el montaje",
+    "meaning": "strih; montáž",
+    "example": "El montaje del vídeo es difícil. – Strih videa je náročný."
+   },
+   {
+    "word": "la rueda",
+    "meaning": "koleso",
+    "example": "La bici tiene una rueda nueva. – Bicykel má nové koleso."
+   },
+   {
+    "word": "la película",
+    "meaning": "film",
+    "example": "La película dura dos horas. – Film trvá dve hodiny."
+   }
+  ],
+  "tip": [
+   "Pri slovách película, serie alebo actor ide o nakrúcanie, pri coche, moto alebo motor o zábeh.",
+   "Nakrúcať film je rodar: Rodaron la película en Almería."
+  ],
+  "important": [
+   "Natočiť domáce video telefónom je grabar. El rodaje je nakrúcanie skutočného filmu alebo seriálu.",
+   "Slovo je mužského rodu: el rodaje, nie „la rodaje“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "rodaje"
+     ],
+     "purple": [
+      "nakrúcanie",
+      "zábeh"
+     ]
+    },
+    {
+     "blue": [
+      "rodar"
+     ]
+    },
+    {
+     "blue": [
+      "tener rodaje",
+      "al equipo le falta rodaje"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "rodaje"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Nakrúcanie"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rodaje"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zábehu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rodaje"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nakrúcanie"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rodaje"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zábehu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rodaje"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nakrúcania"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el montaje"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "strih",
+       "montáž"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la rueda"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "koleso"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la película"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "film"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "película",
+      "serie",
+      "actor",
+      "coche",
+      "moto",
+      "motor"
+     ],
+     "purple": [
+      "nakrúcanie",
+      "zábeh"
+     ]
+    },
+    {
+     "blue": [
+      "rodar",
+      "Rodaron la película en Almería."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "grabar",
+      "El rodaje"
+     ]
+    },
+    {
+     "blue": [
+      "el rodaje"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:483",
+  "level": "B2",
+  "es": "calar",
+  "type": "POLY",
+  "translation": "Premočiť • Prekuknúť • Zakoreniť sa • Zhasnúť",
+  "forms": [
+   "calar",
+   "caló",
+   "calado",
+   "calé"
+  ],
+  "explanation": [
+   "Hlavná myšlienka: calar znamená preniknúť cez niečo: dážď môže premočiť šaty, človeka môžeš prekuknúť a myšlienka sa môže zakoreniť v mysliach.",
+   "Hovorovo calar a alguien znamená niekoho prekuknúť, pochopiť, aký naozaj je.",
+   "O motore sa hovorí calarse: se me ha calado el coche – zhaslo mi auto."
+  ],
+  "examples": [
+   {
+    "es": "La lluvia me caló hasta los huesos.",
+    "lv": "Dážď ma premočil až do kosti."
+   },
+   {
+    "es": "Te he calado: quieres dinero.",
+    "lv": "Prekukol som ťa: chceš peniaze."
+   },
+   {
+    "es": "Su mensaje caló en los jóvenes.",
+    "lv": "Jej posolstvo sa v mladých zakorenilo."
+   },
+   {
+    "es": "Se me caló el coche en el semáforo.",
+    "lv": "Na semafore mi zhaslo auto."
+   },
+   {
+    "es": "Lo calé el primer día: es un mentiroso.",
+    "lv": "Prekukol som ho hneď prvý deň: je to klamár."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "mojar",
+    "meaning": "namočiť",
+    "example": "No mojes el libro. – Nenamoč knihu."
+   },
+   {
+    "word": "engañar",
+    "meaning": "oklamať",
+    "example": "A mí no me engañas. – Mňa neoklameš."
+   },
+   {
+    "word": "arrancar",
+    "meaning": "naštartovať; vytrhnúť",
+    "example": "El coche no arranca. – Auto neštartuje."
+   }
+  ],
+  "tip": [
+   "Dážď – premočiť, človek – prekuknúť, myšlienka – zakoreniť sa, auto so se – zhasnúť.",
+   "Spojenie calado hasta los huesos znamená „premočený do poslednej nitky“."
+  ],
+  "important": [
+   "Nepomýľ si calar s callar (mlčať): jedno l alebo dve menia význam.",
+   "Calarse sa dá povedať aj o človeku: me he calado – celý som premokol."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "calar"
+     ],
+     "purple": [
+      "premočiť",
+      "prekuknúť",
+      "zakoreniť"
+     ]
+    },
+    {
+     "blue": [
+      "calar a alguien"
+     ],
+     "purple": [
+      "prekuknúť"
+     ]
+    },
+    {
+     "blue": [
+      "calarse",
+      "se me ha calado el coche"
+     ],
+     "purple": [
+      "zhaslo"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "caló"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "premočil"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "calado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Prekukol"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "caló"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zakorenilo"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "caló"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zhaslo"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "calé"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Prekukol"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "mojar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "namočiť"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "engañar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "oklamať"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "arrancar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "naštartovať",
+       "vytrhnúť"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "se"
+     ],
+     "purple": [
+      "premočiť",
+      "prekuknúť",
+      "zakoreniť sa",
+      "zhasnúť"
+     ]
+    },
+    {
+     "blue": [
+      "calado hasta los huesos"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "calar",
+      "callar",
+      "l"
+     ]
+    },
+    {
+     "blue": [
+      "Calarse",
+      "me he calado"
+     ],
+     "purple": [
+      "premokol"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:484",
+  "level": "B2",
+  "es": "colar",
+  "type": "POLY",
+  "translation": "Precediť • Podstrčiť • Vkradnúť sa",
+  "forms": [
+   "colar",
+   "cuela",
+   "colaron",
+   "coló"
+  ],
+  "explanation": [
+   "Hlavná myšlienka: colar znamená precediť tekutinu cez sitko a hovorovo podstrčiť niekomu niečo falošné alebo neplatné.",
+   "So se znamená vkradnúť sa bez lístka alebo sa predbehnúť v rade: colarse en el metro, colarse en la cola.",
+   "V prítomnom čase sa o mení na ue: cuelo, cuelas, cuela, ale colamos."
+  ],
+  "examples": [
+   {
+    "es": "Cuela el té antes de servirlo.",
+    "lv": "Preceď čaj, skôr ako ho naleješ."
+   },
+   {
+    "es": "Me colaron un billete falso.",
+    "lv": "Podstrčili mi falošnú bankovku."
+   },
+   {
+    "es": "Se coló en el concierto sin entrada.",
+    "lv": "Vkradol sa na koncert bez vstupenky."
+   },
+   {
+    "es": "Hay que colar el caldo.",
+    "lv": "Vývar treba precediť."
+   },
+   {
+    "es": "¡Eh, no te cueles! Estamos en la cola.",
+    "lv": "Hej, nepredbiehaj sa! Stojíme v rade."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el colador",
+    "meaning": "sitko",
+    "example": "¿Dónde está el colador? – Kde je sitko?"
+   },
+   {
+    "word": "engañar",
+    "meaning": "oklamať; podviesť",
+    "example": "El vendedor engañó a mi abuelo. – Predavač podviedol môjho starého otca."
+   },
+   {
+    "word": "hacer cola",
+    "meaning": "stáť v rade",
+    "example": "Hacemos cola para entrar. – Stojíme v rade, aby sme sa dostali dnu."
+   }
+  ],
+  "tip": [
+   "V kuchyni ide o význam precediť, pri falzifikáte podstrčiť, so se vkradnúť sa.",
+   "Hovorové eso no cuela znamená „to ti nikto nezožerie“."
+  ],
+  "important": [
+   "Nepomýľ si colar s la cola: hacer cola je poctivo stáť v rade, ale colarse je predbiehať sa.",
+   "Colarse por alguien je hovorové: zaľúbiť sa do niekoho až po uši."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "colar"
+     ],
+     "purple": [
+      "precediť",
+      "podstrčiť"
+     ]
+    },
+    {
+     "blue": [
+      "se",
+      "colarse en el metro",
+      "colarse en la cola"
+     ],
+     "purple": [
+      "vkradnúť sa"
+     ]
+    },
+    {
+     "blue": [
+      "o",
+      "ue",
+      "cuelo",
+      "cuelas",
+      "cuela",
+      "colamos"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Cuela"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Preceď"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "colaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Podstrčili"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "coló"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Vkradol sa"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "colar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "precediť"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cueles"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nepredbiehaj sa"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el colador"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sitko"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "engañar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "oklamať",
+       "podviesť"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "hacer cola"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "stáť v rade"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "se"
+     ],
+     "purple": [
+      "precediť",
+      "podstrčiť",
+      "vkradnúť sa"
+     ]
+    },
+    {
+     "blue": [
+      "eso no cuela"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "colar",
+      "la cola",
+      "hacer cola",
+      "colarse"
+     ]
+    },
+    {
+     "blue": [
+      "Colarse por alguien"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:623",
+  "level": "B2",
+  "es": "desplegar",
+  "type": "POLY",
+  "translation": "Rozložiť • Rozvinúť • Prejaviť",
+  "forms": [
+   "desplegar",
+   "despliega",
+   "desplegó",
+   "desplegaron"
+  ],
+  "explanation": [
+   "Hlavná myšlienka: desplegar znamená rozložiť niečo zložené, napríklad mapu, zástavu alebo krídla.",
+   "Ak ide o armádu, políciu alebo činnosť, znamená rozvinúť: desplegar tropas.",
+   "Ak ide o vlastnosti, znamená naplno prejaviť: desplegar energía, desplegar talento."
+  ],
+  "examples": [
+   {
+    "es": "Desplegó el mapa sobre la mesa.",
+    "lv": "Rozložil mapu na stole."
+   },
+   {
+    "es": "El gobierno desplegó mil soldados en la frontera.",
+    "lv": "Vláda rozvinula na hranici tisíc vojakov."
+   },
+   {
+    "es": "La bailarina despliega todo su talento.",
+    "lv": "Tanečnica prejavuje celý svoj talent."
+   },
+   {
+    "es": "El águila despliega las alas.",
+    "lv": "Orol rozkladá krídla."
+   },
+   {
+    "es": "Los vecinos desplegaron una gran actividad.",
+    "lv": "Susedia rozvinuli čulú činnosť."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "doblar",
+    "meaning": "zložiť; zahnúť",
+    "example": "Dobla la servilleta. – Zlož obrúsok."
+   },
+   {
+    "word": "abrir",
+    "meaning": "otvoriť",
+    "example": "Abre la ventana. – Otvor okno."
+   },
+   {
+    "word": "mostrar",
+    "meaning": "ukázať",
+    "example": "Te muestro mi habitación. – Ukážem ti svoju izbu."
+   }
+  ],
+  "tip": [
+   "Papier alebo látka – rozložiť, vojaci alebo činnosť – rozvinúť, talent a energia – prejaviť.",
+   "Opakom prvého významu je plegar – zložiť."
+  ],
+  "important": [
+   "V prítomnom čase sa e mení na ie: despliego, despliega, ale desplegamos.",
+   "V 1. osobe jednotného čísla minulého času sa pridáva u: desplegué, ale desplegó."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "desplegar"
+     ],
+     "purple": [
+      "rozložiť"
+     ]
+    },
+    {
+     "blue": [
+      "desplegar tropas"
+     ],
+     "purple": [
+      "rozvinúť"
+     ]
+    },
+    {
+     "blue": [
+      "desplegar energía",
+      "desplegar talento"
+     ],
+     "purple": [
+      "prejaviť"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Desplegó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Rozložil"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desplegó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "rozvinula"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "despliega"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "prejavuje"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "despliega"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "rozkladá"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desplegaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "rozvinuli"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "doblar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "zložiť",
+       "zahnúť"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "abrir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "otvoriť"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "mostrar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ukázať"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "rozložiť",
+      "rozvinúť",
+      "prejaviť"
+     ]
+    },
+    {
+     "blue": [
+      "plegar"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "e",
+      "ie",
+      "despliego",
+      "despliega",
+      "desplegamos"
+     ]
+    },
+    {
+     "blue": [
+      "u",
+      "desplegué",
+      "desplegó"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:969",
+  "level": "B2",
+  "es": "la fianza",
+  "type": "POLY",
+  "translation": "Kaucia • Záruka",
+  "forms": [
+   "fianza"
+  ],
+  "explanation": [
+   "Hlavná myšlienka: fianza je kaucia, ktorú zložíš pri prenájme bytu alebo auta a neskôr ju dostaneš späť.",
+   "Na súde je fianza kaucia, za ktorú zadržaného prepustia do súdneho procesu: en libertad bajo fianza.",
+   "V zmluvách to môže byť aj záruka: niekto sľúbi, že zaplatí za druhého."
+  ],
+  "examples": [
+   {
+    "es": "Pagamos dos meses de fianza por el piso.",
+    "lv": "Za byt sme zaplatili kauciu vo výške dvoch mesačných nájmov."
+   },
+   {
+    "es": "El juez lo dejó libre bajo fianza.",
+    "lv": "Sudca ho prepustil na kauciu."
+   },
+   {
+    "es": "Mi padre firmó una fianza por mi hermano.",
+    "lv": "Môj otec podpísal záruku za môjho brata."
+   },
+   {
+    "es": "¿Me devuelven la fianza al final?",
+    "lv": "Vrátia mi na konci kauciu?"
+   },
+   {
+    "es": "El banco pide una fianza para dar el crédito.",
+    "lv": "Banka žiada na poskytnutie úveru záruku."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el alquiler",
+    "meaning": "nájom; nájomné",
+    "example": "El alquiler sube cada año. – Nájomné každý rok stúpa."
+   },
+   {
+    "word": "la garantía",
+    "meaning": "záruka (na tovar)",
+    "example": "El móvil tiene tres años de garantía. – Mobil má trojročnú záruku."
+   },
+   {
+    "word": "el fiador",
+    "meaning": "ručiteľ",
+    "example": "Mi tío es el fiador. – Môj strýko je ručiteľ."
+   }
+  ],
+  "tip": [
+   "Ak sa peniaze zložia a vrátia, je to kaucia, ak sa podpisuje za iného človeka, je to záruka.",
+   "Slovo je príbuzné s fiarse – dôverovať: No me fío de él."
+  ],
+  "important": [
+   "Záruka na tovar v obchode je la garantía, nie la fianza.",
+   "Človek, ktorý ručí, je el fiador alebo el avalista."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "fianza"
+     ],
+     "purple": [
+      "kaucia"
+     ]
+    },
+    {
+     "blue": [
+      "fianza",
+      "en libertad bajo fianza"
+     ],
+     "purple": [
+      "kaucia"
+     ]
+    },
+    {
+     "purple": [
+      "záruka"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "fianza"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kauciu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fianza"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kauciu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fianza"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "záruku"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fianza"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kauciu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fianza"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "záruku"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el alquiler"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "nájom",
+       "nájomné"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la garantía"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "záruka"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el fiador"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ručiteľ"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "kaucia",
+      "záruka"
+     ]
+    },
+    {
+     "blue": [
+      "fiarse",
+      "No me fío de él."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la garantía",
+      "la fianza"
+     ]
+    },
+    {
+     "blue": [
+      "el fiador",
+      "el avalista"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:977",
+  "level": "B2",
+  "es": "curtido",
+  "type": "POLY",
+  "translation": "Ostrieľaný • Vyčinený • Ošľahaný",
+  "forms": [
+   "curtido",
+   "curtida",
+   "curtidos",
+   "curtidas"
+  ],
+  "explanation": [
+   "Hlavná myšlienka: curtido znamená pri človeku ostrieľaný a skúsený, pri koži ako materiáli vyčinený.",
+   "Pri tvári a rukách znamená ošľahaný vetrom a slnkom, s drsnou kožou: un rostro curtido por el sol.",
+   "Slovo pochádza zo slovesa curtir – činiť kožu; život takto „spracuje“ aj človeka."
+  ],
+  "examples": [
+   {
+    "es": "Es un marinero curtido, no teme las tormentas.",
+    "lv": "Je to ostrieľaný námorník, búrok sa nebojí."
+   },
+   {
+    "es": "El bolso es de piel curtida.",
+    "lv": "Kabelka je z vyčinenej kože."
+   },
+   {
+    "es": "El campesino tiene la cara curtida por el sol.",
+    "lv": "Roľník má tvár ošľahanú slnkom."
+   },
+   {
+    "es": "Son políticos curtidos en mil debates.",
+    "lv": "Sú to politici ostrieľaní v tisícke debát."
+   },
+   {
+    "es": "Sus manos curtidas muestran años de trabajo.",
+    "lv": "Jeho ošľahané ruky svedčia o rokoch práce."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "moreno",
+    "meaning": "opálený; tmavovlasý",
+    "example": "Has vuelto muy moreno de la playa. – Vrátil si sa z pláže veľmi opálený."
+   },
+   {
+    "word": "el cuero",
+    "meaning": "koža (materiál)",
+    "example": "Llevo un cinturón de cuero. – Mám na sebe kožený opasok."
+   },
+   {
+    "word": "novato",
+    "meaning": "nováčik",
+    "example": "El conductor es novato. – Vodič je nováčik."
+   }
+  ],
+  "tip": [
+   "Povolanie alebo en so skúsenosťou – ostrieľaný, piel ako materiál – vyčinený, cara a manos – ošľahaný.",
+   "Curtido en hovorí, kde človek získal skúsenosti: curtido en la guerra."
+  ],
+  "important": [
+   "O peknom opálení po dovolenke povedz moreno. Curtido je drsná koža, ktorá bola roky na slnku.",
+   "Nepomýľ si ho s cortado: to je káva s trochou mlieka."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "curtido"
+     ],
+     "purple": [
+      "ostrieľaný",
+      "vyčinený"
+     ]
+    },
+    {
+     "blue": [
+      "un rostro curtido por el sol"
+     ],
+     "purple": [
+      "ošľahaný"
+     ]
+    },
+    {
+     "blue": [
+      "curtir"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "curtido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ostrieľaný"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "curtida"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vyčinenej"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "curtida"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ošľahanú"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "curtidos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ostrieľaní"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "curtidas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ošľahané"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "moreno"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "opálený",
+       "tmavovlasý"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el cuero"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "koža"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "novato"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "nováčik"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "en",
+      "piel",
+      "cara",
+      "manos"
+     ],
+     "purple": [
+      "ostrieľaný",
+      "vyčinený",
+      "ošľahaný"
+     ]
+    },
+    {
+     "blue": [
+      "Curtido en",
+      "curtido en la guerra"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "moreno",
+      "Curtido"
+     ]
+    },
+    {
+     "blue": [
+      "cortado"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:1045",
+  "level": "B2",
+  "es": "la fundición",
+  "type": "POLY",
+  "translation": "Tavenie • Zlievareň • Liatina",
+  "forms": [
+   "fundición"
+  ],
+  "explanation": [
+   "Hlavná myšlienka: fundición je tavenie kovu a tiež miesto, kde sa to robí, teda zlievareň.",
+   "Ako materiál je la fundición liatina: una estufa de fundición.",
+   "Slovo pochádza zo slovesa fundir – taviť."
+  ],
+  "examples": [
+   {
+    "es": "La fundición del oro necesita mucho calor.",
+    "lv": "Tavenie zlata si vyžaduje veľké teplo."
+   },
+   {
+    "es": "Mi abuelo trabajó en una fundición.",
+    "lv": "Môj starý otec pracoval v zlievarni."
+   },
+   {
+    "es": "Tenemos una estufa de fundición.",
+    "lv": "Máme pec z liatiny."
+   },
+   {
+    "es": "En esta fundición se hacen campanas.",
+    "lv": "V tejto zlievarni sa vyrábajú zvony."
+   },
+   {
+    "es": "El museo explica la fundición del hierro.",
+    "lv": "Múzeum vysvetľuje tavenie železa."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "fundir",
+    "meaning": "taviť; roztopiť",
+    "example": "El sol funde la nieve. – Slnko topí sneh."
+   },
+   {
+    "word": "el hierro",
+    "meaning": "železo",
+    "example": "La puerta es de hierro. – Dvere sú zo železa."
+   },
+   {
+    "word": "el acero",
+    "meaning": "oceľ",
+    "example": "El cuchillo es de acero. – Nôž je z ocele."
+   }
+  ],
+  "tip": [
+   "Ak sa tam pracuje alebo niečo vyrába, je to zlievareň, ak po de nasleduje kov, je to tavenie, ak je pec alebo panvica de fundición, je to liatina.",
+   "Slovo fundido opisuje to, čo je roztavené: queso fundido – tavený syr."
+  ],
+  "important": [
+   "Liatina sa volá aj el hierro fundido.",
+   "Nepomýľ si ju s la fundación: to je nadácia alebo založenie."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "fundición"
+     ],
+     "purple": [
+      "tavenie",
+      "zlievareň"
+     ]
+    },
+    {
+     "blue": [
+      "la fundición",
+      "una estufa de fundición"
+     ],
+     "purple": [
+      "liatina"
+     ]
+    },
+    {
+     "blue": [
+      "fundir"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "fundición"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Tavenie"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fundición"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zlievarni"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fundición"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "liatiny"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fundición"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zlievarni"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fundición"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tavenie"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "fundir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "taviť",
+       "roztopiť"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el hierro"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "železo"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el acero"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "oceľ"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "de",
+      "de fundición"
+     ],
+     "purple": [
+      "zlievareň",
+      "tavenie",
+      "liatina"
+     ]
+    },
+    {
+     "blue": [
+      "fundido",
+      "queso fundido"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el hierro fundido"
+     ],
+     "purple": [
+      "Liatina"
+     ]
+    },
+    {
+     "blue": [
+      "la fundación"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:1176",
+  "level": "B2",
+  "es": "secuestrar",
+  "type": "POLY",
+  "translation": "Uniesť • Zhabať na príkaz súdu",
+  "forms": [
+   "secuestrar",
+   "secuestraron",
+   "secuestró",
+   "secuestrado"
+  ],
+  "explanation": [
+   "Hlavná myšlienka: secuestrar znamená uniesť človeka alebo lietadlo a držať ich v zajatí, aby sa niečo dosiahlo.",
+   "V jazyku právnikov secuestrar znamená zhabať na príkaz súdu, napríklad časopis, knihu alebo majetok.",
+   "Význam často určí to, kto dej vykonáva: zločinec chce uniesť, el juez dá zhabať."
+  ],
+  "examples": [
+   {
+    "es": "Secuestraron al hijo del empresario.",
+    "lv": "Uniesli podnikateľovho syna."
+   },
+   {
+    "es": "El juez ordenó secuestrar la revista.",
+    "lv": "Sudca nariadil zhabať časopis."
+   },
+   {
+    "es": "Dos hombres secuestraron el avión.",
+    "lv": "Lietadlo uniesli dvaja muži."
+   },
+   {
+    "es": "El juzgado secuestró todos los ejemplares del libro.",
+    "lv": "Súd dal zhabať všetky výtlačky knihy."
+   },
+   {
+    "es": "El periodista estuvo secuestrado tres meses.",
+    "lv": "Novinár bol unesený a tri mesiace ho držali v zajatí."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "robar",
+    "meaning": "ukradnúť",
+    "example": "Alguien robó el cuadro. – Niekto ukradol obraz."
+   },
+   {
+    "word": "el rehén",
+    "meaning": "rukojemník",
+    "example": "Los rehenes están libres. – Rukojemníci sú na slobode."
+   },
+   {
+    "word": "embargar",
+    "meaning": "obstaviť; exekučne zabaviť",
+    "example": "El banco embargó la casa. – Banka dala dom exekučne zabaviť."
+   }
+  ],
+  "tip": [
+   "Ak je predmetom človek alebo lietadlo, ide o význam uniesť, ak je tam juez a tlačovina alebo majetok, o význam zhabať.",
+   "Podstatné meno el secuestro je únos, el secuestrador je únosca."
+  ],
+  "important": [
+   "Ukradnúť vec je robar. Ak je páchateľom zločinec, secuestrar sa týka ľudí alebo dopravného prostriedku s ľuďmi.",
+   "Zabaviť dom pre dlh je zvyčajne embargar, nie secuestrar."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "secuestrar"
+     ],
+     "purple": [
+      "uniesť"
+     ]
+    },
+    {
+     "blue": [
+      "secuestrar"
+     ],
+     "purple": [
+      "zhabať na príkaz súdu"
+     ]
+    },
+    {
+     "blue": [
+      "el juez"
+     ],
+     "purple": [
+      "uniesť",
+      "zhabať"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Secuestraron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Uniesli"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "secuestrar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zhabať"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "secuestraron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "uniesli"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "secuestró"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zhabať"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "secuestrado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "unesený"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "robar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ukradnúť"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el rehén"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "rukojemník"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "embargar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "obstaviť",
+       "exekučne zabaviť"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "juez"
+     ],
+     "purple": [
+      "uniesť",
+      "zhabať"
+     ]
+    },
+    {
+     "blue": [
+      "el secuestro",
+      "el secuestrador"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "robar",
+      "secuestrar"
+     ]
+    },
+    {
+     "blue": [
+      "embargar",
+      "secuestrar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:1264",
+  "level": "B2",
+  "es": "hermético",
+  "type": "POLY",
+  "translation": "Hermetický • Uzavretý • Ťažko zrozumiteľný",
+  "forms": [
+   "hermético",
+   "hermética",
+   "herméticos"
+  ],
+  "explanation": [
+   "Hlavná myšlienka: hermético znamená hermetický, uzatvorený tak tesne, že neprenikne vzduch ani voda.",
+   "O človeku znamená uzavretý: nehovorí, čo si myslí alebo čo cíti.",
+   "O poézii alebo texte znamená ťažko zrozumiteľný: un poema hermético."
+  ],
+  "examples": [
+   {
+    "es": "Guarda el queso en un recipiente hermético.",
+    "lv": "Syr uchovávaj v hermetickej nádobe."
+   },
+   {
+    "es": "Mi jefe es muy hermético, nunca habla de su vida.",
+    "lv": "Môj šéf je veľmi uzavretý, nikdy nehovorí o svojom živote."
+   },
+   {
+    "es": "Este poema es hermético para mí.",
+    "lv": "Táto báseň je pre mňa ťažko zrozumiteľná."
+   },
+   {
+    "es": "El bote tiene una tapa hermética.",
+    "lv": "Nádoba má hermetické veko."
+   },
+   {
+    "es": "Escribe textos herméticos que pocos entienden.",
+    "lv": "Píše ťažko zrozumiteľné texty, ktorým málokto rozumie."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "cerrado",
+    "meaning": "zatvorený",
+    "example": "El museo está cerrado. – Múzeum je zatvorené."
+   },
+   {
+    "word": "abierto",
+    "meaning": "otvorený",
+    "example": "Es una chica muy abierta. – Je to veľmi otvorené dievča."
+   },
+   {
+    "word": "claro",
+    "meaning": "jasný",
+    "example": "Tu explicación es muy clara. – Tvoje vysvetlenie je veľmi jasné."
+   }
+  ],
+  "tip": [
+   "Nádoba – hermetický, človek – uzavretý, text – ťažko zrozumiteľný.",
+   "Vo všetkých významoch niečo neprenikne: vzduch, city alebo zmysel."
+  ],
+  "important": [
+   "Zamknuté dvere sú cerrado con llave, nie hermético.",
+   "Hanblivý človek je tímido. Hermético je ten, kto vedome nič neprezradí."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "hermético"
+     ],
+     "purple": [
+      "hermetický"
+     ]
+    },
+    {
+     "purple": [
+      "uzavretý"
+     ]
+    },
+    {
+     "blue": [
+      "un poema hermético"
+     ],
+     "purple": [
+      "ťažko zrozumiteľný"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "hermético"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hermetickej"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hermético"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "uzavretý"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hermético"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ťažko zrozumiteľná"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hermética"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hermetické"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "herméticos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ťažko zrozumiteľné"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "cerrado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "zatvorený"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "abierto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "otvorený"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "claro"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "jasný"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "hermetický",
+      "uzavretý",
+      "ťažko zrozumiteľný"
+     ]
+    },
+    {}
+   ],
+   "important": [
+    {
+     "blue": [
+      "cerrado con llave",
+      "hermético"
+     ]
+    },
+    {
+     "blue": [
+      "tímido",
+      "Hermético"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:1462",
+  "level": "B2",
+  "es": "acuñar",
+  "type": "POLY",
+  "translation": "Raziť mince • Zaviesť nové slovo",
+  "forms": [
+   "acuñar",
+   "acuñó",
+   "acuñaron",
+   "acuñan"
+  ],
+  "explanation": [
+   "Hlavná myšlienka: acuñar znamená raziť mince a v prenesenom význame zaviesť do jazyka nové slovo alebo termín.",
+   "V prvom význame je predmetom moneda alebo medalla: acuñar una moneda.",
+   "V druhom význame je predmetom término, expresión alebo palabra: acuñar un término."
+  ],
+  "examples": [
+   {
+    "es": "El país acuñó una moneda nueva.",
+    "lv": "Krajina vyrazila novú mincu."
+   },
+   {
+    "es": "¿Quién acuñó esta palabra?",
+    "lv": "Kto zaviedol toto slovo?"
+   },
+   {
+    "es": "Los romanos acuñaron monedas de plata.",
+    "lv": "Rimania razili strieborné mince."
+   },
+   {
+    "es": "Un escritor acuñó el término hace cien años.",
+    "lv": "Tento termín zaviedol pred sto rokmi istý spisovateľ."
+   },
+   {
+    "es": "Aquí acuñan medallas de oro.",
+    "lv": "Tu razia zlaté medaily."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la moneda",
+    "meaning": "minca; mena",
+    "example": "Tengo una moneda de dos euros. – Mám dvojeurovú mincu."
+   },
+   {
+    "word": "inventar",
+    "meaning": "vynájsť; vymyslieť",
+    "example": "¿Quién inventó la bombilla? – Kto vynašiel žiarovku?"
+   },
+   {
+    "word": "imprimir",
+    "meaning": "tlačiť; vytlačiť",
+    "example": "Imprime dos copias, por favor. – Vytlač dve kópie, prosím."
+   }
+  ],
+  "tip": [
+   "Pozri sa na predmet: kov – raziť, slovo – zaviesť.",
+   "Obraz: nové slovo sa ako nová minca dostane do obehu a začnú ho používať všetci."
+  ],
+  "important": [
+   "Papierové peniaze sa nerazia, ale tlačia: imprimir billetes.",
+   "Nepomýľ si ho s cuñado: el cuñado je švagor."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "acuñar"
+     ],
+     "purple": [
+      "raziť mince",
+      "zaviesť",
+      "nové slovo"
+     ]
+    },
+    {
+     "blue": [
+      "moneda",
+      "medalla",
+      "acuñar una moneda"
+     ]
+    },
+    {
+     "blue": [
+      "término",
+      "expresión",
+      "palabra",
+      "acuñar un término"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "acuñó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vyrazila"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "acuñó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zaviedol"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "acuñaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "razili"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "acuñó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zaviedol"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "acuñan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "razia"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la moneda"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "minca",
+       "mena"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "inventar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vynájsť",
+       "vymyslieť"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "imprimir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tlačiť",
+       "vytlačiť"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "raziť",
+      "zaviesť"
+     ]
+    },
+    {}
+   ],
+   "important": [
+    {
+     "blue": [
+      "imprimir billetes"
+     ]
+    },
+    {
+     "blue": [
+      "cuñado",
+      "el cuñado"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:1641",
+  "level": "B2",
+  "es": "filtrarse",
+  "type": "POLY",
+  "translation": "Presakovať • Uniknúť",
+  "forms": [
+   "filtrarse",
+   "filtra",
+   "filtró",
+   "filtraron",
+   "filtrado"
+  ],
+  "explanation": [
+   "Hlavná myšlienka: filtrarse pri vode a svetle znamená presakovať alebo prenikať, pri tajných informáciách uniknúť.",
+   "Miesto uvádza predložka por: el agua se filtra por la pared.",
+   "O správe sa hovorí filtrarse a la prensa – uniknúť do tlače."
+  ],
+  "examples": [
+   {
+    "es": "El agua se filtra por el techo.",
+    "lv": "Voda presakuje cez strop."
+   },
+   {
+    "es": "La noticia se filtró a la prensa.",
+    "lv": "Správa unikla do tlače."
+   },
+   {
+    "es": "La luz se filtra entre las hojas.",
+    "lv": "Svetlo preniká pomedzi listy."
+   },
+   {
+    "es": "Se filtraron las preguntas del examen.",
+    "lv": "Unikli otázky na skúšku."
+   },
+   {
+    "es": "La lluvia se ha filtrado hasta el sótano.",
+    "lv": "Dážď presiakol až do pivnice."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "gotear",
+    "meaning": "kvapkať",
+    "example": "El grifo gotea toda la noche. – Z kohútika celú noc kvapká."
+   },
+   {
+    "word": "el filtro",
+    "meaning": "filter",
+    "example": "Cambia el filtro del café. – Vymeň filter na kávu."
+   },
+   {
+    "word": "el secreto",
+    "meaning": "tajomstvo",
+    "example": "Es un secreto entre nosotros. – Je to tajomstvo medzi nami."
+   }
+  ],
+  "tip": [
+   "Voda môže presakovať a svetlo prenikať, správy, údaje a fotky môžu uniknúť.",
+   "Podstatné meno la filtración sa hodí na oba významy: priesak v stene alebo únik údajov."
+  ],
+  "important": [
+   "Bez se dej vykonáva človek: filtrar el agua je filtrovať vodu, filtrar una noticia je úmyselne vypustiť správu.",
+   "O kohútiku, z ktorého kvapká, sa hovorí gotea. Filtrarse sa použije, keď voda preniká cez stenu alebo strop."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "filtrarse"
+     ],
+     "purple": [
+      "presakovať",
+      "uniknúť"
+     ]
+    },
+    {
+     "blue": [
+      "por",
+      "el agua se filtra por la pared"
+     ]
+    },
+    {
+     "blue": [
+      "filtrarse a la prensa"
+     ],
+     "purple": [
+      "uniknúť"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "filtra"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "presakuje"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "filtró"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "unikla"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "filtra"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "preniká"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "filtraron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Unikli"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "filtrado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "presiakol"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "gotear"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kvapkať"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el filtro"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "filter"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el secreto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tajomstvo"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "presakovať",
+      "uniknúť"
+     ]
+    },
+    {
+     "blue": [
+      "la filtración"
+     ],
+     "purple": [
+      "priesak",
+      "únik"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "se",
+      "filtrar el agua",
+      "filtrar una noticia"
+     ]
+    },
+    {
+     "blue": [
+      "gotea",
+      "Filtrarse"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:1644",
+  "level": "B2",
+  "es": "el simulador",
+  "type": "POLY",
+  "translation": "Simulátor • Simulant",
+  "forms": [
+   "simulador",
+   "simuladores",
+   "simuladora"
+  ],
+  "explanation": [
+   "Hlavná myšlienka: simulador je simulátor, zariadenie alebo program napodobňujúci skutočnosť, a ak ide o človeka, simulant, ktorý niečo predstiera.",
+   "Druh zariadenia upresňuje predložka de: un simulador de vuelo – letecký simulátor.",
+   "Simulantka je la simuladora, ale zariadenie je vždy el simulador."
+  ],
+  "examples": [
+   {
+    "es": "Los pilotos entrenan en un simulador.",
+    "lv": "Piloti trénujú na simulátore."
+   },
+   {
+    "es": "No está enfermo, es un simulador.",
+    "lv": "Nie je chorý, je to simulant."
+   },
+   {
+    "es": "Este simulador calcula tu hipoteca.",
+    "lv": "Tento simulátor vypočíta tvoju hypotéku."
+   },
+   {
+    "es": "El médico descubrió a la simuladora.",
+    "lv": "Lekár odhalil simulantku."
+   },
+   {
+    "es": "En la autoescuela hay dos simuladores.",
+    "lv": "V autoškole sú dva simulátory."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "fingir",
+    "meaning": "predstierať",
+    "example": "Finge que duerme. – Predstiera, že spí."
+   },
+   {
+    "word": "el mentiroso",
+    "meaning": "klamár",
+    "example": "No le creas, es un mentiroso. – Never mu, je to klamár."
+   },
+   {
+    "word": "la máquina",
+    "meaning": "stroj; prístroj",
+    "example": "La máquina está apagada. – Prístroj je vypnutý."
+   }
+  ],
+  "tip": [
+   "Pri slovách vuelo, conducción alebo hipoteca ide o simulátor, pri chorobe a predstieraní o simulanta.",
+   "Oba významy pochádzajú zo slovesa simular – napodobňovať, predstierať."
+  ],
+  "important": [
+   "Ak ide o človeka, je to výčitka: simulador iba predstiera, že je chorý alebo nešťastný.",
+   "Vo futbale sa pád bez príčiny volá simulación a možno zaň dostať žltú kartu."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "simulador"
+     ],
+     "purple": [
+      "simulátor",
+      "simulant"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "un simulador de vuelo"
+     ],
+     "purple": [
+      "simulátor"
+     ]
+    },
+    {
+     "blue": [
+      "la simuladora",
+      "el simulador"
+     ],
+     "purple": [
+      "Simulantka"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "simulador"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "simulátore"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "simulador"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "simulant"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "simulador"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "simulátor"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "simuladora"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "simulantku"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "simuladores"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "simulátory"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "fingir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "predstierať"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el mentiroso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "klamár"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la máquina"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "stroj",
+       "prístroj"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "vuelo",
+      "conducción",
+      "hipoteca"
+     ],
+     "purple": [
+      "simulátor",
+      "simulanta"
+     ]
+    },
+    {
+     "blue": [
+      "simular"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "simulador"
+     ]
+    },
+    {
+     "blue": [
+      "simulación"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:1678",
+  "level": "B2",
+  "es": "el vástago",
+  "type": "POLY",
+  "translation": "Výhonok • Potomok",
+  "forms": [
+   "vástago",
+   "vástagos"
+  ],
+  "explanation": [
+   "Hlavná myšlienka: vástago je výhonok rastliny, mladý prírastok, a v prenesenom význame potomok človeka, syn alebo dcéra.",
+   "Rastline vyrastá z koreňa alebo kmeňa: un vástago del olivo.",
+   "O ľuďoch sa používa v knihách a správach, často v súvislosti so slávnymi rodmi."
+  ],
+  "examples": [
+   {
+    "es": "Al rosal le ha salido un vástago.",
+    "lv": "Ružovému kríku vyrástol výhonok."
+   },
+   {
+    "es": "El rey tuvo tres vástagos.",
+    "lv": "Kráľ mal troch potomkov."
+   },
+   {
+    "es": "Corta los vástagos secos del árbol.",
+    "lv": "Odrež suché výhonky stromu."
+   },
+   {
+    "es": "Es el último vástago de una familia de músicos.",
+    "lv": "Je posledným potomkom hudobníckej rodiny."
+   },
+   {
+    "es": "Del tronco viejo nació un vástago verde.",
+    "lv": "Zo starého kmeňa vyrástol zelený výhonok."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el hijo",
+    "meaning": "syn; dieťa",
+    "example": "Tengo un hijo y dos hijas. – Mám syna a dve dcéry."
+   },
+   {
+    "word": "la rama",
+    "meaning": "konár",
+    "example": "El pájaro está en la rama. – Vták sedí na konári."
+   },
+   {
+    "word": "el antepasado",
+    "meaning": "predok",
+    "example": "Mis antepasados eran pescadores. – Moji predkovia boli rybári."
+   }
+  ],
+  "tip": [
+   "V záhrade je to výhonok, v rodinnej histórii potomok.",
+   "Pomôže ti obraz rodokmeňa: dieťa vyrastá z rodiny ako výhonok zo stromu."
+  ],
+  "important": [
+   "O vlastnom dieťati povedz v rozhovore mi hijo alebo mi hija. Mi vástago znie slávnostne alebo žartovne.",
+   "Aj dcéra je el vástago: slovo je vždy mužského rodu."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "vástago"
+     ],
+     "purple": [
+      "výhonok",
+      "potomok"
+     ]
+    },
+    {
+     "blue": [
+      "un vástago del olivo"
+     ]
+    },
+    {}
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "vástago"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "výhonok"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vástagos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "potomkov"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vástagos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "výhonky"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vástago"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "potomkom"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vástago"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "výhonok"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el hijo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "syn",
+       "dieťa"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la rama"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "konár"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el antepasado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "predok"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "výhonok",
+      "potomok"
+     ]
+    },
+    {
+     "purple": [
+      "výhonok"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "mi hijo",
+      "mi hija",
+      "Mi vástago"
+     ]
+    },
+    {
+     "blue": [
+      "el vástago"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:1754",
+  "level": "B2",
+  "es": "el tímpano",
+  "type": "POLY",
+  "translation": "Ušný bubienok • Tympanón",
+  "forms": [
+   "tímpano",
+   "tímpanos"
+  ],
+  "explanation": [
+   "Hlavná myšlienka: tímpano je ušný bubienok, tenká blanka v uchu, ktorú rozochvieva zvuk.",
+   "V architektúre je el tímpano tympanón: trojuholník pod strechou chrámu alebo polkruhová plocha nad dverami kostola.",
+   "Pri uchu sa objavujú slová oído a romperse, pri stavbe iglesia, puerta, esculturas."
+  ],
+  "examples": [
+   {
+    "es": "El ruido me rompió el tímpano.",
+    "lv": "Hluk mi pretrhol ušný bubienok."
+   },
+   {
+    "es": "El tímpano de la iglesia tiene figuras de piedra.",
+    "lv": "Tympanón kostola zdobia kamenné postavy."
+   },
+   {
+    "es": "El médico me miró los tímpanos.",
+    "lv": "Lekár mi pozrel ušné bubienky."
+   },
+   {
+    "es": "En el tímpano del templo se ve un caballo.",
+    "lv": "Na tympanóne chrámu vidno koňa."
+   },
+   {
+    "es": "Con el tímpano roto no puedes nadar.",
+    "lv": "S prasknutým ušným bubienkom nesmieš plávať."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el oído",
+    "meaning": "sluch; ucho",
+    "example": "Me duele el oído. – Bolí ma ucho."
+   },
+   {
+    "word": "la oreja",
+    "meaning": "ucho",
+    "example": "El perro tiene las orejas largas. – Pes má dlhé uši."
+   },
+   {
+    "word": "el tambor",
+    "meaning": "bubon",
+    "example": "Mi hijo toca el tambor. – Môj syn hrá na bubon."
+   }
+  ],
+  "tip": [
+   "U lekára je to ušný bubienok, na prehliadke chrámu alebo katedrály tympanón.",
+   "Predstav si bubon: ušný bubienok je napnutý rovnako ako koža na bubne."
+  ],
+  "important": [
+   "Orchestrálne tympany sú po španielsky zvyčajne los timbales, nie los tímpanos.",
+   "Prízvuk je na prvej slabike a značka prízvuku zostáva aj v množnom čísle: los tímpanos."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "tímpano"
+     ],
+     "purple": [
+      "ušný bubienok"
+     ]
+    },
+    {
+     "blue": [
+      "el tímpano"
+     ],
+     "purple": [
+      "tympanón"
+     ]
+    },
+    {
+     "blue": [
+      "oído",
+      "romperse",
+      "iglesia",
+      "puerta",
+      "esculturas"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "tímpano"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ušný bubienok"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tímpano"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Tympanón"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tímpanos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ušné bubienky"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tímpano"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tympanóne"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tímpano"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ušným bubienkom"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el oído"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sluch",
+       "ucho"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la oreja"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ucho"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el tambor"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bubon"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "ušný bubienok",
+      "tympanón"
+     ]
+    },
+    {
+     "purple": [
+      "ušný bubienok"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "los timbales",
+      "los tímpanos"
+     ]
+    },
+    {
+     "blue": [
+      "los tímpanos"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:1873",
+  "level": "B2",
+  "es": "digerir",
+  "type": "POLY",
+  "translation": "Stráviť • Vstrebať a prijať",
+  "forms": [
+   "digerir",
+   "digiere",
+   "digerí",
+   "digerido"
+  ],
+  "explanation": [
+   "Hlavná myšlienka: digerir znamená stráviť jedlo, a ak ide o správu, prehru alebo knihu, pomaly ju vstrebať a prijať.",
+   "Ak ide o jedlo, vo vete bývajú slová estómago, comida: digerir bien la leche.",
+   "Kmeň sa mení: digiero, digiere, ale digerimos. V minulom čase je digirió."
+  ],
+  "examples": [
+   {
+    "es": "Mi abuelo no digiere bien la carne.",
+    "lv": "Môj starý otec zle trávi mäso."
+   },
+   {
+    "es": "Necesito tiempo para digerir la noticia.",
+    "lv": "Potrebujem čas, aby som tú správu vstrebal a prijal."
+   },
+   {
+    "es": "El arroz se digiere fácilmente.",
+    "lv": "Ryža sa ľahko trávi."
+   },
+   {
+    "es": "Todavía no ha digerido la derrota.",
+    "lv": "Ešte neprijal prehru."
+   },
+   {
+    "es": "Cené tarde y no digerí bien la cena.",
+    "lv": "Večeral som neskoro a večeru som dobre nestrávil."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "comer",
+    "meaning": "jesť",
+    "example": "Comemos a las dos. – Obedujeme o druhej."
+   },
+   {
+    "word": "aceptar",
+    "meaning": "prijať",
+    "example": "Acepto tu invitación. – Prijímam tvoje pozvanie."
+   },
+   {
+    "word": "masticar",
+    "meaning": "žuť",
+    "example": "Mastica bien la comida. – Jedlo dobre požuj."
+   }
+  ],
+  "tip": [
+   "Ak je predmetom jedlo, ide o význam stráviť, ak noticia, derrota alebo cambio, o význam vstrebať a prijať.",
+   "Aj po slovensky možno zlú správu „stráviť“, takže tento obraz je ľahko pochopiteľný."
+  ],
+  "important": [
+   "Digerir sa deje v žalúdku, žuť zubami je masticar.",
+   "V minulom čase je digirió, nie „digerió“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "digerir"
+     ],
+     "purple": [
+      "stráviť",
+      "vstrebať a prijať"
+     ]
+    },
+    {
+     "blue": [
+      "estómago",
+      "comida",
+      "digerir bien la leche"
+     ]
+    },
+    {
+     "blue": [
+      "digiero",
+      "digiere",
+      "digerimos",
+      "digirió"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "digiere"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "trávi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "digerir"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vstrebal a prijal"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "digiere"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "trávi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "digerido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "neprijal"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "digerí"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nestrávil"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "comer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "jesť"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "aceptar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "prijať"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "masticar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "žuť"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "noticia",
+      "derrota",
+      "cambio"
+     ],
+     "purple": [
+      "stráviť",
+      "vstrebať a prijať"
+     ]
+    },
+    {
+     "purple": [
+      "stráviť"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Digerir",
+      "masticar"
+     ]
+    },
+    {
+     "blue": [
+      "digirió"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:1904",
+  "level": "B2",
+  "es": "el legado",
+  "type": "POLY",
+  "translation": "Odkaz • Vyslanec",
+  "forms": [
+   "legado"
+  ],
+  "explanation": [
+   "Hlavná myšlienka: legado je odkaz – majetok, ktorý niekto zanechá v závete, a tiež kultúra alebo myšlienky, ktoré po človeku zostanú.",
+   "V histórii a v cirkvi je el legado vyslanec: el legado del papa – pápežský vyslanec.",
+   "To, čo po niekom zostáva v kultúre, často spresní prídavné meno: un legado cultural, un legado artístico."
+  ],
+  "examples": [
+   {
+    "es": "El pintor dejó un gran legado.",
+    "lv": "Maliar zanechal veľký odkaz."
+   },
+   {
+    "es": "El papa envió un legado a Francia.",
+    "lv": "Pápež poslal do Francúzska vyslanca."
+   },
+   {
+    "es": "El acueducto es un legado de los romanos.",
+    "lv": "Akvadukt je odkazom Rimanov."
+   },
+   {
+    "es": "El legado habló con el rey en nombre del papa.",
+    "lv": "Vyslanec hovoril s kráľom v mene pápeža."
+   },
+   {
+    "es": "Mi abuela dejó un legado de mil euros a la escuela.",
+    "lv": "Moja stará mama zanechala škole odkaz vo výške tisíc eur."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la herencia",
+    "meaning": "dedičstvo",
+    "example": "Compró un barco con la herencia. – Z dedičstva si kúpila loď."
+   },
+   {
+    "word": "el embajador",
+    "meaning": "veľvyslanec",
+    "example": "El embajador vive en Madrid. – Veľvyslanec žije v Madride."
+   },
+   {
+    "word": "el testamento",
+    "meaning": "závet",
+    "example": "Mi tía ha hecho testamento. – Moja teta napísala závet."
+   }
+  ],
+  "tip": [
+   "Ak ho niekto deja alebo ho niekto uchováva, je to odkaz, ak legado sám cestuje a hovorí, je to vyslanec.",
+   "Sloveso legar znamená odkázať v závete alebo zanechať budúcim generáciám."
+  ],
+  "important": [
+   "Bežné dedičstvo v rodine – dom, peniaze – je la herencia. El legado patrí skôr do jazyka kultúry alebo závetov.",
+   "Dnešný zástupca štátu je el embajador alebo el enviado, nie el legado."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "legado"
+     ],
+     "purple": [
+      "odkaz"
+     ]
+    },
+    {
+     "blue": [
+      "el legado",
+      "el legado del papa"
+     ],
+     "purple": [
+      "vyslanec"
+     ]
+    },
+    {
+     "blue": [
+      "un legado cultural",
+      "un legado artístico"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "legado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "odkaz"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "legado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vyslanca"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "legado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "odkazom"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "legado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Vyslanec"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "legado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "odkaz"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la herencia"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "dedičstvo"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el embajador"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "veľvyslanec"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el testamento"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "závet"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "deja",
+      "legado"
+     ],
+     "purple": [
+      "odkaz",
+      "vyslanec"
+     ]
+    },
+    {
+     "blue": [
+      "legar"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la herencia",
+      "El legado"
+     ]
+    },
+    {
+     "blue": [
+      "el embajador",
+      "el enviado",
+      "el legado"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:1924",
+  "level": "B2",
+  "es": "mediar",
+  "type": "POLY",
+  "translation": "Sprostredkovať zmier • Uplynúť • Byť uprostred",
+  "forms": [
+   "mediar",
+   "media",
+   "mediaron",
+   "medió",
+   "median"
+  ],
+  "explanation": [
+   "Hlavná myšlienka: mediar znamená stáť medzi stranami: sprostredkovať zmier medzi ľuďmi, ktorí sa hádajú.",
+   "Ak ide o čas, znamená uplynúť medzi dvoma udalosťami: mediaron tres años.",
+   "Ak ide o vzdialenosť alebo rozdiel, znamená byť uprostred medzi dvoma stranami: entre los dos pueblos media un río."
+  ],
+  "examples": [
+   {
+    "es": "Mi tía medió en la pelea entre mis primos.",
+    "lv": "Moja teta sprostredkovala zmier v hádke mojich bratrancov."
+   },
+   {
+    "es": "Entre las dos guerras mediaron veinte años.",
+    "lv": "Medzi oboma vojnami uplynulo dvadsať rokov."
+   },
+   {
+    "es": "Entre su casa y la mía media un parque.",
+    "lv": "Medzi jej domom a mojím je park."
+   },
+   {
+    "es": "La ONU quiere mediar en el conflicto.",
+    "lv": "OSN chce v konflikte sprostredkovať zmier."
+   },
+   {
+    "es": "Entre los dos exámenes median solo tres días.",
+    "lv": "Medzi oboma skúškami uplynú iba tri dni."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el mediador",
+    "meaning": "sprostredkovateľ",
+    "example": "Buscamos un mediador neutral. – Hľadáme neutrálneho sprostredkovateľa."
+   },
+   {
+    "word": "pasar",
+    "meaning": "plynúť; stať sa",
+    "example": "El tiempo pasa volando. – Čas letí ako voda."
+   },
+   {
+    "word": "separar",
+    "meaning": "oddeliť",
+    "example": "Separa la ropa blanca de la negra. – Oddeľ bielu bielizeň od čiernej."
+   }
+  ],
+  "tip": [
+   "Ak je podmetom človek alebo organizácia, ide o význam sprostredkovať zmier, ak roky alebo dni, uplynúť, ak miesto alebo vec, byť uprostred.",
+   "V slove počuť medio (stred) a to je spoločná myšlienka všetkých významov."
+  ],
+  "important": [
+   "V rozhovore o čase použi pasar: han pasado dos años. Mediar tu znie knižne.",
+   "Media je aj iné slovo: media hora je polhodina a la media je pančucha alebo priemer."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "mediar"
+     ],
+     "purple": [
+      "sprostredkovať zmier"
+     ]
+    },
+    {
+     "blue": [
+      "mediaron tres años"
+     ],
+     "purple": [
+      "uplynúť"
+     ]
+    },
+    {
+     "blue": [
+      "entre los dos pueblos media un río"
+     ],
+     "purple": [
+      "byť uprostred"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "medió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sprostredkovala zmier"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mediaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "uplynulo"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "media"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "je"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mediar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sprostredkovať zmier"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "median"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "uplynú"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el mediador"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sprostredkovateľ"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "pasar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "plynúť",
+       "stať sa"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "separar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "oddeliť"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "sprostredkovať zmier",
+      "uplynúť",
+      "byť uprostred"
+     ]
+    },
+    {
+     "blue": [
+      "medio"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "pasar",
+      "han pasado dos años",
+      "Mediar"
+     ]
+    },
+    {
+     "blue": [
+      "Media",
+      "media hora",
+      "la media"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:1955",
+  "level": "B2",
+  "es": "la amonestación",
+  "type": "POLY",
+  "translation": "Napomenutie • Ohlášky",
+  "forms": [
+   "amonestación",
+   "amonestaciones"
+  ],
+  "explanation": [
+   "Hlavná myšlienka: amonestación je oficiálne napomenutie alebo výstraha v práci, v škole či v športe.",
+   "Vo futbale je amonestación napomenutie žltou kartou.",
+   "V kostole sú las amonestaciones v množnom čísle ohlášky: oznámi sa, kto sa chce sobášiť."
+  ],
+  "examples": [
+   {
+    "es": "El alumno recibió una amonestación por llegar tarde.",
+    "lv": "Žiak dostal napomenutie za neskorý príchod."
+   },
+   {
+    "es": "El cura leyó las amonestaciones el domingo.",
+    "lv": "Kňaz v nedeľu prečítal ohlášky."
+   },
+   {
+    "es": "Tras dos amonestaciones, el árbitro expulsa al jugador.",
+    "lv": "Po dvoch napomenutiach rozhodca hráča vylúči."
+   },
+   {
+    "es": "La empresa le envió una amonestación por escrito.",
+    "lv": "Firma mu poslala písomné napomenutie."
+   },
+   {
+    "es": "Antes de la boda se publican las amonestaciones.",
+    "lv": "Pred svadbou sa zverejňujú ohlášky."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la advertencia",
+    "meaning": "varovanie",
+    "example": "Fue solo una advertencia. – Bolo to iba varovanie."
+   },
+   {
+    "word": "la multa",
+    "meaning": "pokuta",
+    "example": "Me pusieron una multa por aparcar mal. – Dostal som pokutu za zlé parkovanie."
+   },
+   {
+    "word": "el despido",
+    "meaning": "výpoveď; prepustenie",
+    "example": "El despido fue injusto. – Prepustenie bolo nespravodlivé."
+   }
+  ],
+  "tip": [
+   "V škole, v práci a v športe je to napomenutie, v kostole pred svadbou sú to ohlášky.",
+   "Sloveso je amonestar: El árbitro amonestó al portero."
+  ],
+  "important": [
+   "Vo význame ohlášky je slovo takmer vždy v množnom čísle: las amonestaciones.",
+   "Keď mama karhá dieťa, nie je to una amonestación, ale una bronca alebo una regañina."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "amonestación"
+     ],
+     "purple": [
+      "napomenutie"
+     ]
+    },
+    {
+     "blue": [
+      "amonestación"
+     ],
+     "purple": [
+      "napomenutie"
+     ]
+    },
+    {
+     "blue": [
+      "las amonestaciones"
+     ],
+     "purple": [
+      "ohlášky"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "amonestación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "napomenutie"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "amonestaciones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ohlášky"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "amonestaciones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "napomenutiach"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "amonestación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "napomenutie"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "amonestaciones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ohlášky"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la advertencia"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "varovanie"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la multa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pokuta"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el despido"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "výpoveď",
+       "prepustenie"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "napomenutie",
+      "ohlášky"
+     ]
+    },
+    {
+     "blue": [
+      "amonestar",
+      "El árbitro amonestó al portero."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "las amonestaciones"
+     ],
+     "purple": [
+      "ohlášky"
+     ]
+    },
+    {
+     "blue": [
+      "una amonestación",
+      "una bronca",
+      "una regañina"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:1964",
+  "level": "B2",
+  "es": "el listado",
+  "type": "POLY",
+  "translation": "Zoznam • Pruhovaný",
+  "forms": [
+   "listado",
+   "listada",
+   "listados"
+  ],
+  "explanation": [
+   "Hlavná myšlienka: el listado je zoznam, často dlhý a vytlačený z počítača, ale prídavné meno listado znamená pruhovaný.",
+   "Čo zoznam obsahuje, vyjadruje predložka de: un listado de precios.",
+   "Vo význame pruhovaný stojí slovo za podstatným menom a mení koncovku: una tela listada."
+  ],
+  "examples": [
+   {
+    "es": "Necesito el listado de clientes.",
+    "lv": "Potrebujem zoznam klientov."
+   },
+   {
+    "es": "La cebra tiene la piel listada.",
+    "lv": "Zebra má pruhovanú kožu."
+   },
+   {
+    "es": "Mi nombre no está en el listado.",
+    "lv": "Moje meno nie je v zozname."
+   },
+   {
+    "es": "El camarero lleva un chaleco listado.",
+    "lv": "Čašník má na sebe pruhovanú vestu."
+   },
+   {
+    "es": "Imprime los listados de la semana.",
+    "lv": "Vytlač zoznamy na tento týždeň."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la lista",
+    "meaning": "zoznam; pruh",
+    "example": "He hecho la lista de la compra. – Napísal som nákupný zoznam."
+   },
+   {
+    "word": "de rayas",
+    "meaning": "pruhovaný",
+    "example": "Tengo un jersey de rayas. – Mám pruhovaný sveter."
+   },
+   {
+    "word": "listo",
+    "meaning": "hotový; múdry",
+    "example": "¿Estás listo? – Si hotový?"
+   }
+  ],
+  "tip": [
+   "S el pred slovom a de za ním je to zoznam, za podstatným menom, ktoré označuje látku alebo kožu, znamená pruhovaný.",
+   "Rovnako je to s la lista: je to zoznam aj pruh."
+  ],
+  "important": [
+   "Nákupný zoznam doma je la lista, nie el listado.",
+   "Pruhovaná košeľa je bežne una camisa de rayas. Listado je v tomto význame zriedkavejšie."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el listado",
+      "listado"
+     ],
+     "purple": [
+      "zoznam",
+      "pruhovaný"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "un listado de precios"
+     ],
+     "purple": [
+      "zoznam"
+     ]
+    },
+    {
+     "blue": [
+      "una tela listada"
+     ],
+     "purple": [
+      "pruhovaný"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "listado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zoznam"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "listada"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pruhovanú"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "listado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zozname"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "listado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pruhovanú"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "listados"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zoznamy"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la lista"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "zoznam",
+       "pruh"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "de rayas"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pruhovaný"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "listo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "hotový",
+       "múdry"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "el",
+      "de"
+     ],
+     "purple": [
+      "zoznam",
+      "pruhovaný"
+     ]
+    },
+    {
+     "blue": [
+      "la lista"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la lista",
+      "el listado"
+     ]
+    },
+    {
+     "blue": [
+      "una camisa de rayas",
+      "Listado"
+     ],
+     "purple": [
+      "Pruhovaná"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:2081",
+  "level": "B2",
+  "es": "adjudicar",
+  "type": "POLY",
+  "translation": "Prideliť • Vybojovať • Privlastniť si",
+  "forms": [
+   "adjudicar",
+   "adjudicaron",
+   "adjudicó",
+   "adjudicarse"
+  ],
+  "explanation": [
+   "Hlavná myšlienka: adjudicar znamená oficiálne prideliť niekomu zákazku, byt, cenu alebo tovar v dražbe.",
+   "So se v športe adjudicarse znamená vybojovať: adjudicarse la victoria.",
+   "So se to môže byť aj privlastniť si niečo, čo ti nepatrí: adjudicarse el mérito."
+  ],
+  "examples": [
+   {
+    "es": "El ayuntamiento adjudicó la obra a una empresa local.",
+    "lv": "Radnica pridelila stavebné práce miestnej firme."
+   },
+   {
+    "es": "La ciclista se adjudicó la carrera.",
+    "lv": "Cyklistka vybojovala víťazstvo v pretekoch."
+   },
+   {
+    "es": "El jefe se adjudicó mi idea.",
+    "lv": "Šéf si privlastnil môj nápad."
+   },
+   {
+    "es": "Les adjudicaron un piso barato.",
+    "lv": "Pridelili im lacný byt."
+   },
+   {
+    "es": "En la subasta adjudicaron el cuadro por mil euros.",
+    "lv": "Na dražbe obraz vydražili za tisíc eur."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "dar",
+    "meaning": "dať; podať",
+    "example": "Dame la sal, por favor. – Podaj mi soľ, prosím."
+   },
+   {
+    "word": "ganar",
+    "meaning": "vyhrať; zarobiť",
+    "example": "Ganamos el partido. – Vyhrali sme zápas."
+   },
+   {
+    "word": "repartir",
+    "meaning": "rozdať; rozdeliť",
+    "example": "La profesora reparte los libros. – Učiteľka rozdáva knihy."
+   }
+  ],
+  "tip": [
+   "Bez se inštitúcia niečo dáva inému: prideliť. So se niekto niečo získa pre seba: vybojovať alebo privlastniť si.",
+   "Na dražbe slovo ¡Adjudicado! znamená „predané!“."
+  ],
+  "important": [
+   "V 1. osobe jednotného čísla minulého času sa píše qu: adjudiqué, ale adjudicó.",
+   "Na darček sa toto slovo nehodí: darovať je regalar."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "adjudicar"
+     ],
+     "purple": [
+      "prideliť"
+     ]
+    },
+    {
+     "blue": [
+      "se",
+      "adjudicarse",
+      "adjudicarse la victoria"
+     ],
+     "purple": [
+      "vybojovať"
+     ]
+    },
+    {
+     "blue": [
+      "se",
+      "adjudicarse el mérito"
+     ],
+     "purple": [
+      "privlastniť si"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "adjudicó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pridelila"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "adjudicó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vybojovala"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "adjudicó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "si privlastnil"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "adjudicaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Pridelili"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "adjudicaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vydražili"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "dar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "dať",
+       "podať"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ganar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vyhrať",
+       "zarobiť"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "repartir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "rozdať",
+       "rozdeliť"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "se"
+     ],
+     "purple": [
+      "prideliť",
+      "vybojovať",
+      "privlastniť si"
+     ]
+    },
+    {
+     "blue": [
+      "¡Adjudicado!"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "qu",
+      "adjudiqué",
+      "adjudicó"
+     ]
+    },
+    {
+     "blue": [
+      "regalar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:2135",
+  "level": "B2",
+  "es": "la villa",
+  "type": "POLY",
+  "translation": "Vila • Mestečko",
+  "forms": [
+   "villa",
+   "villas"
+  ],
+  "explanation": [
+   "Hlavná myšlienka: villa je vila, veľký dom so záhradou, a tiež mestečko, často s dávnou históriou.",
+   "Pri význame mestečko bývajú slová histórica, medieval, marinera: una villa medieval.",
+   "Olympijská dedina pre športovcov je la villa olímpica."
+  ],
+  "examples": [
+   {
+    "es": "Alquilaron una villa con piscina.",
+    "lv": "Prenajali si vilu s bazénom."
+   },
+   {
+    "es": "Es una villa medieval con castillo.",
+    "lv": "Je to stredoveké mestečko s hradom."
+   },
+   {
+    "es": "La villa del actor tiene diez habitaciones.",
+    "lv": "Hercova vila má desať izieb."
+   },
+   {
+    "es": "Toda la villa celebra la fiesta en agosto.",
+    "lv": "Celé mestečko oslavuje v auguste svoj sviatok."
+   },
+   {
+    "es": "En la costa hay villas muy caras.",
+    "lv": "Na pobreží sú veľmi drahé vily."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el chalé",
+    "meaning": "rodinný dom",
+    "example": "Viven en un chalé a las afueras. – Bývajú v rodinnom dome na predmestí."
+   },
+   {
+    "word": "el pueblo",
+    "meaning": "dedina; ľud",
+    "example": "Mi pueblo tiene una sola tienda. – V mojej dedine je iba jeden obchod."
+   },
+   {
+    "word": "la ciudad",
+    "meaning": "mesto",
+    "example": "La ciudad es muy ruidosa. – Mesto je veľmi hlučné."
+   }
+  ],
+  "tip": [
+   "Ak má piscina a majiteľa, je to vila, ak má obyvateľov a slávnosti, je to mestečko.",
+   "Mnohé miestne názvy sa začínajú na Villa, napríklad Villanueva – „nové mestečko“."
+  ],
+  "important": [
+   "Obyčajná dedina alebo malé mesto je v rozhovore el pueblo. Villa je historické označenie.",
+   "Aj Madrid sa nazýva la Villa, hoci je to veľké mesto."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "villa"
+     ],
+     "purple": [
+      "vila",
+      "mestečko"
+     ]
+    },
+    {
+     "blue": [
+      "histórica",
+      "medieval",
+      "marinera",
+      "una villa medieval"
+     ],
+     "purple": [
+      "mestečko"
+     ]
+    },
+    {
+     "blue": [
+      "la villa olímpica"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "villa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vilu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "villa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mestečko"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "villa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vila"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "villa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mestečko"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "villas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vily"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el chalé"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "rodinný dom"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el pueblo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "dedina",
+       "ľud"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la ciudad"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "mesto"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "piscina"
+     ],
+     "purple": [
+      "vila",
+      "mestečko"
+     ]
+    },
+    {
+     "blue": [
+      "Villa",
+      "Villanueva"
+     ],
+     "purple": [
+      "mestečko"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el pueblo",
+      "Villa"
+     ]
+    },
+    {
+     "blue": [
+      "la Villa"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:2218",
+  "level": "B2",
+  "es": "herido",
+  "type": "POLY",
+  "translation": "Zranený • Dotknutý",
+  "forms": [
+   "herido",
+   "herida",
+   "heridos"
+  ],
+  "explanation": [
+   "Hlavná myšlienka: herido znamená pri tele zranený, pri citoch a hrdosti dotknutý.",
+   "Závažnosť vyjadruje grave alebo leve: herido grave, herido leve.",
+   "Ako podstatné meno je el herido a la herida zranený a zranená: hay tres heridos."
+  ],
+  "examples": [
+   {
+    "es": "El soldado está herido en la pierna.",
+    "lv": "Vojak je zranený na nohe."
+   },
+   {
+    "es": "Se sintió herida por tus palabras.",
+    "lv": "Cítila sa dotknutá tvojimi slovami."
+   },
+   {
+    "es": "En el accidente hubo cinco heridos.",
+    "lv": "Pri nehode bolo päť zranených."
+   },
+   {
+    "es": "Tiene el orgullo herido.",
+    "lv": "Má dotknutú hrdosť."
+   },
+   {
+    "es": "Encontramos un pájaro herido.",
+    "lv": "Našli sme zraneného vtáka."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "enfermo",
+    "meaning": "chorý",
+    "example": "Mi compañero está enfermo. – Môj kolega je chorý."
+   },
+   {
+    "word": "ofendido",
+    "meaning": "urazený",
+    "example": "Está ofendido porque no lo invitaste. – Je urazený, lebo si ho nepozval."
+   },
+   {
+    "word": "ileso",
+    "meaning": "nezranený",
+    "example": "El conductor salió ileso. – Vodič vyviazol bez zranenia."
+   }
+  ],
+  "tip": [
+   "Ak je vo vete časť tela, lekár alebo nehoda, ide o význam zranený, ak orgullo, palabras alebo sentimientos, o význam dotknutý.",
+   "Sloveso je herir: hiere – zraňuje alebo uráža."
+  ],
+  "important": [
+   "La herida je často aj „rana“: La herida duele. – Rana bolí.",
+   "Slovo sa začína na h, ktoré sa nevyslovuje: píš herido, nie „erido“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "herido"
+     ],
+     "purple": [
+      "zranený",
+      "dotknutý"
+     ]
+    },
+    {
+     "blue": [
+      "grave",
+      "leve",
+      "herido grave",
+      "herido leve"
+     ]
+    },
+    {
+     "blue": [
+      "el herido",
+      "la herida",
+      "hay tres heridos"
+     ],
+     "purple": [
+      "zranený",
+      "zranená"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "herido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zranený"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "herida"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dotknutá"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "heridos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zranených"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "herido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dotknutú"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "herido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zraneného"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "enfermo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "chorý"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ofendido"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "urazený"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ileso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "nezranený"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "orgullo",
+      "palabras",
+      "sentimientos"
+     ],
+     "purple": [
+      "zranený",
+      "dotknutý"
+     ]
+    },
+    {
+     "blue": [
+      "herir",
+      "hiere"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "La herida",
+      "La herida duele."
+     ]
+    },
+    {
+     "blue": [
+      "h",
+      "herido"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:2277",
+  "level": "B2",
+  "es": "la maldición",
+  "type": "POLY",
+  "translation": "Kliatba • Nadávka",
+  "forms": [
+   "maldición",
+   "maldiciones"
+  ],
+  "explanation": [
+   "Hlavná myšlienka: maldición je kliatba, ktorá prináša nešťastie, a tiež nadávka, ktorú niekto vykríkne v hneve.",
+   "V rozprávkach sa hovorí echar una maldición a alguien – uvaliť na niekoho kliatbu.",
+   "O hrubých slovách sa hovorí soltar una maldición – vypustiť z úst nadávku."
+  ],
+  "examples": [
+   {
+    "es": "La bruja le echó una maldición al príncipe.",
+    "lv": "Čarodejnica uvalila na princa kliatbu."
+   },
+   {
+    "es": "Se golpeó el pie y soltó una maldición.",
+    "lv": "Udrel sa do nohy a vyletela z neho nadávka."
+   },
+   {
+    "es": "Dicen que esta casa tiene una maldición.",
+    "lv": "Hovorí sa, že na tomto dome leží kliatba."
+   },
+   {
+    "es": "El camionero gritaba maldiciones en el atasco.",
+    "lv": "Kamionista v zápche vykrikoval nadávky."
+   },
+   {
+    "es": "El beso rompió la maldición.",
+    "lv": "Bozk zlomil kliatbu."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la palabrota",
+    "meaning": "vulgárne slovo",
+    "example": "No digas palabrotas. – Nehovor vulgárne slová."
+   },
+   {
+    "word": "la bendición",
+    "meaning": "požehnanie",
+    "example": "El cura le dio su bendición. – Kňaz jej dal svoje požehnanie."
+   },
+   {
+    "word": "maldecir",
+    "meaning": "preklínať; nadávať",
+    "example": "El viejo maldice su suerte. – Starec preklína svoj osud."
+   }
+  ],
+  "tip": [
+   "V rozprávke s čarodejníkom alebo čarodejnicou je to kliatba, po údere do prsta nadávka.",
+   "Zapamätať si to pomáha príbuzné sloveso maldecir: mal je zle a decir je hovoriť."
+  ],
+  "important": [
+   "Pre deti sú vulgárne slová las palabrotas. Maldición je v tomto význame knižnejšie.",
+   "Zvolanie ¡Maldición! znamená „dočerta!“. Častejšie ho nájdeš vo filmoch a komiksoch."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "maldición"
+     ],
+     "purple": [
+      "kliatba",
+      "nadávka"
+     ]
+    },
+    {
+     "blue": [
+      "echar una maldición a alguien"
+     ],
+     "purple": [
+      "kliatbu"
+     ]
+    },
+    {
+     "blue": [
+      "soltar una maldición"
+     ],
+     "purple": [
+      "nadávku"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "maldición"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kliatbu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "maldición"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nadávka"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "maldición"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kliatba"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "maldiciones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nadávky"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "maldición"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kliatbu"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la palabrota"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vulgárne slovo"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la bendición"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "požehnanie"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "maldecir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "preklínať",
+       "nadávať"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "kliatba",
+      "nadávka"
+     ]
+    },
+    {
+     "blue": [
+      "maldecir",
+      "mal",
+      "decir"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "las palabrotas",
+      "Maldición"
+     ]
+    },
+    {
+     "blue": [
+      "¡Maldición!"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:2281",
+  "level": "B2",
+  "es": "el encanto",
+  "type": "POLY",
+  "translation": "Čaro • Kúzlo",
+  "forms": [
+   "encanto",
+   "encantos"
+  ],
+  "explanation": [
+   "Hlavná myšlienka: encanto je čaro, to zvláštne, čo sa nám na človeku alebo mieste páči, a v rozprávkach kúzlo.",
+   "O mieste sa hovorí tener encanto: un barrio con encanto – štvrť s osobitým čarom.",
+   "Kúzlo sa dá zlomiť: romper el encanto."
+  ],
+  "examples": [
+   {
+    "es": "Este pueblo tiene mucho encanto.",
+    "lv": "Táto dedina má veľké čaro."
+   },
+   {
+    "es": "El encanto se rompió a medianoche.",
+    "lv": "Kúzlo sa o polnoci zlomilo."
+   },
+   {
+    "es": "Nos alojamos en un hotel con encanto.",
+    "lv": "Ubytovali sme sa v hoteli s čarom."
+   },
+   {
+    "es": "El príncipe se convirtió en rana por un encanto.",
+    "lv": "Princ sa pre kúzlo premenil na žabu."
+   },
+   {
+    "es": "Usó todos sus encantos para convencerme.",
+    "lv": "Použila celé svoje čaro, aby ma presvedčila."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la magia",
+    "meaning": "mágia; čaro",
+    "example": "El niño cree en la magia. – Dieťa verí na mágiu."
+   },
+   {
+    "word": "el hechizo",
+    "meaning": "kúzlo",
+    "example": "La bruja preparó un hechizo. – Čarodejnica pripravila kúzlo."
+   },
+   {
+    "word": "la belleza",
+    "meaning": "krása",
+    "example": "La belleza del lago es famosa. – Krása jazera je povestná."
+   }
+  ],
+  "tip": [
+   "So slovami tener alebo con je to čaro, v rozprávke s princom a čarodejnicou kúzlo.",
+   "Ser un encanto znamená „byť veľmi milý človek“: Tu abuela es un encanto."
+  ],
+  "important": [
+   "V Španielsku je encanto aj milé oslovenie: Hola, encanto.",
+   "Encantado (teší ma) je iné slovo, má iba ten istý základ."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "encanto"
+     ],
+     "purple": [
+      "čaro",
+      "kúzlo"
+     ]
+    },
+    {
+     "blue": [
+      "tener encanto",
+      "un barrio con encanto"
+     ],
+     "purple": [
+      "čarom"
+     ]
+    },
+    {
+     "blue": [
+      "romper el encanto"
+     ],
+     "purple": [
+      "Kúzlo"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "encanto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "čaro"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "encanto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kúzlo"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "encanto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "čarom"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "encanto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kúzlo"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "encantos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "čaro"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la magia"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "mágia",
+       "čaro"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el hechizo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kúzlo"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la belleza"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "krása"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "tener",
+      "con"
+     ],
+     "purple": [
+      "čaro",
+      "kúzlo"
+     ]
+    },
+    {
+     "blue": [
+      "Ser un encanto",
+      "Tu abuela es un encanto."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "encanto",
+      "Hola, encanto."
+     ]
+    },
+    {
+     "blue": [
+      "Encantado"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:2292",
+  "level": "B2",
+  "es": "pitar",
+  "type": "POLY",
+  "translation": "Pískať • Trúbiť • Dobre ísť",
+  "forms": [
+   "pitar",
+   "pitó",
+   "pitan",
+   "pita"
+  ],
+  "explanation": [
+   "Hlavná myšlienka: pitar znamená pískať na píšťalke, ako to robí rozhodca, alebo trúbiť v aute.",
+   "Vo futbale pitar un penalti znamená nariadiť pokutový kop, pitar el final zasa odpískať koniec zápasu.",
+   "Hovorovo o veci alebo podniku pitar znamená dobre ísť, fungovať: el negocio pita."
+  ],
+  "examples": [
+   {
+    "es": "El árbitro pitó el final del partido.",
+    "lv": "Rozhodca odpískal koniec zápasu."
+   },
+   {
+    "es": "Los coches pitan en el atasco.",
+    "lv": "Autá v zápche trúbia."
+   },
+   {
+    "es": "El nuevo bar pita muy bien.",
+    "lv": "Nový bar ide veľmi dobre."
+   },
+   {
+    "es": "No pites, hay un hospital aquí al lado.",
+    "lv": "Netrúb, hneď vedľa je nemocnica."
+   },
+   {
+    "es": "El público pitó al portero.",
+    "lv": "Diváci brankára vypískali."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "silbar",
+    "meaning": "pískať si",
+    "example": "Mi padre silba en la ducha. – Môj otec si v sprche píska."
+   },
+   {
+    "word": "el pito",
+    "meaning": "píšťalka",
+    "example": "El entrenador tiene un pito. – Tréner má píšťalku."
+   },
+   {
+    "word": "funcionar",
+    "meaning": "fungovať",
+    "example": "El ascensor no funciona. – Výťah nefunguje."
+   }
+  ],
+  "tip": [
+   "Rozhodca píska, vodič trúbi, a ak ide o podnik alebo plán, pita znamená, že dobre ide.",
+   "Salir pitando znamená veľmi rýchlo odbehnúť: Me voy pitando."
+  ],
+  "important": [
+   "Pískať si melódiu perami je silbar, nie pitar.",
+   "Me pitan los oídos znamená „zvoní mi v ušiach“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "pitar"
+     ],
+     "purple": [
+      "pískať",
+      "trúbiť"
+     ]
+    },
+    {
+     "blue": [
+      "pitar un penalti",
+      "pitar el final"
+     ],
+     "purple": [
+      "odpískať"
+     ]
+    },
+    {
+     "blue": [
+      "pitar",
+      "el negocio pita"
+     ],
+     "purple": [
+      "dobre ísť"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "pitó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "odpískal"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pitan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "trúbia"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pita"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ide",
+       "dobre"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pites"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Netrúb"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pitó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vypískali"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "silbar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pískať si"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el pito"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "píšťalka"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "funcionar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "fungovať"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "pita"
+     ],
+     "purple": [
+      "píska",
+      "trúbi",
+      "dobre ide"
+     ]
+    },
+    {
+     "blue": [
+      "Salir pitando",
+      "Me voy pitando."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "silbar",
+      "pitar"
+     ]
+    },
+    {
+     "blue": [
+      "Me pitan los oídos"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:2376",
+  "level": "B2",
+  "es": "el cumplido",
+  "type": "POLY",
+  "translation": "Kompliment • Splnený",
+  "forms": [
+   "cumplido",
+   "cumplida",
+   "cumplidos"
+  ],
+  "explanation": [
+   "Hlavná myšlienka: el cumplido je kompliment, príjemné slová, ale prídavné meno cumplido znamená splnený.",
+   "Zložiť niekomu kompliment sa povie so slovesom hacer: hacer un cumplido.",
+   "Splnený môže byť sľub, termín alebo úloha: misión cumplida."
+  ],
+  "examples": [
+   {
+    "es": "Me hizo un cumplido por mi vestido.",
+    "lv": "Zložil mi kompliment za šaty."
+   },
+   {
+    "es": "Misión cumplida: ya podemos descansar.",
+    "lv": "Úloha splnená: teraz už môžeme oddychovať."
+   },
+   {
+    "es": "Gracias por el cumplido.",
+    "lv": "Ďakujem za kompliment."
+   },
+   {
+    "es": "Es una promesa cumplida.",
+    "lv": "Je to splnený sľub."
+   },
+   {
+    "es": "No le gustan los cumplidos.",
+    "lv": "Nemá rada komplimenty."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el piropo",
+    "meaning": "poklona (za vzhľad)",
+    "example": "Le echó un piropo en la calle. – Na ulici jej zložil poklonu."
+   },
+   {
+    "word": "cumplir",
+    "meaning": "splniť; plniť",
+    "example": "Siempre cumple su palabra. – Vždy dodrží slovo."
+   },
+   {
+    "word": "la crítica",
+    "meaning": "kritika",
+    "example": "Su crítica me ayudó mucho. – Jeho kritika mi veľmi pomohla."
+   }
+  ],
+  "tip": [
+   "Po hacer alebo gracias por je to kompliment, po misión, promesa alebo objetivo znamená splnený.",
+   "Spojenie por cumplido znamená „zo zdvorilosti“: Lo dijo por cumplido."
+  ],
+  "important": [
+   "Narodeniny sú el cumpleaños, nie el cumplido, hoci základ je ten istý.",
+   "Pri veku cumplidos znamená „dovŕšených“: tiene treinta años cumplidos – má dovŕšených tridsať rokov."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el cumplido",
+      "cumplido"
+     ],
+     "purple": [
+      "kompliment",
+      "splnený"
+     ]
+    },
+    {
+     "blue": [
+      "hacer",
+      "hacer un cumplido"
+     ],
+     "purple": [
+      "kompliment"
+     ]
+    },
+    {
+     "blue": [
+      "misión cumplida"
+     ],
+     "purple": [
+      "Splnený"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "cumplido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kompliment"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cumplida"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "splnená"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cumplido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kompliment"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cumplida"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "splnený"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cumplidos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "komplimenty"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el piropo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "poklona"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "cumplir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "splniť",
+       "plniť"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la crítica"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kritika"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "hacer",
+      "gracias por",
+      "misión",
+      "promesa",
+      "objetivo"
+     ],
+     "purple": [
+      "kompliment",
+      "splnený"
+     ]
+    },
+    {
+     "blue": [
+      "por cumplido",
+      "Lo dijo por cumplido."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el cumpleaños",
+      "el cumplido"
+     ]
+    },
+    {
+     "blue": [
+      "cumplidos",
+      "tiene treinta años cumplidos"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:2395",
+  "level": "B2",
+  "es": "el/la teniente",
+  "type": "POLY",
+  "translation": "Poručík • Zástupca starostu • Nahluchlý",
+  "forms": [
+   "teniente",
+   "tenientes"
+  ],
+  "explanation": [
+   "Hlavná myšlienka: teniente je poručík v armáde, ale v spojení teniente de alcalde zástupca starostu.",
+   "Hovorovo estar teniente znamená byť nahluchlý.",
+   "Tvar je pre oba rody rovnaký: el teniente, la teniente."
+  ],
+  "examples": [
+   {
+    "es": "El teniente da las órdenes.",
+    "lv": "Poručík dáva rozkazy."
+   },
+   {
+    "es": "La teniente de alcalde abrió la feria.",
+    "lv": "Zástupkyňa starostu otvorila jarmok."
+   },
+   {
+    "es": "Habla más alto, el abuelo está un poco teniente.",
+    "lv": "Hovor hlasnejšie, starý otec je trochu nahluchlý."
+   },
+   {
+    "es": "Mi prima es teniente del ejército.",
+    "lv": "Moja sesternica je poručíčka v armáde."
+   },
+   {
+    "es": "Los tenientes saludaron al general.",
+    "lv": "Poručíci pozdravili generála."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el capitán",
+    "meaning": "kapitán",
+    "example": "El capitán habla con sus soldados. – Kapitán sa rozpráva so svojimi vojakmi."
+   },
+   {
+    "word": "sordo",
+    "meaning": "hluchý",
+    "example": "Mi vecino es sordo de un oído. – Môj sused je hluchý na jedno ucho."
+   },
+   {
+    "word": "el alcalde",
+    "meaning": "starosta",
+    "example": "El alcalde vive en mi calle. – Starosta býva v mojej ulici."
+   }
+  ],
+  "tip": [
+   "V armáde je to poručík, s de alcalde zástupca starostu, s estar znamená nahluchlý.",
+   "Slovo doslova znamená „ten, kto drží“ (miesto iného), preto aj zástupca."
+  ],
+  "important": [
+   "Estar teniente je žartovne hovorové. Neutrálne sa povie no oye bien.",
+   "Vyššia hodnosť teniente coronel je podplukovník."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "teniente",
+      "teniente de alcalde"
+     ],
+     "purple": [
+      "poručík",
+      "zástupca starostu"
+     ]
+    },
+    {
+     "blue": [
+      "estar teniente"
+     ],
+     "purple": [
+      "nahluchlý"
+     ]
+    },
+    {
+     "blue": [
+      "el teniente",
+      "la teniente"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "teniente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Poručík"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "teniente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Zástupkyňa starostu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "teniente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nahluchlý"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "teniente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "poručíčka"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tenientes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Poručíci"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el capitán"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kapitán"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "sordo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "hluchý"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el alcalde"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "starosta"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "de alcalde",
+      "estar"
+     ],
+     "purple": [
+      "poručík",
+      "zástupca starostu",
+      "nahluchlý"
+     ]
+    },
+    {
+     "purple": [
+      "zástupca"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Estar teniente",
+      "no oye bien"
+     ]
+    },
+    {
+     "blue": [
+      "teniente coronel"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:2473",
+  "level": "B2",
+  "es": "la lanzadera",
+  "type": "POLY",
+  "translation": "Kyvadlový autobus • Raketoplán • Člnok",
+  "forms": [
+   "lanzadera"
+  ],
+  "explanation": [
+   "Hlavná myšlienka: lanzadera je niečo, čo stále premáva sem a tam, najčastejšie kyvadlový autobus medzi dvoma miestami.",
+   "Vo vesmíre je la lanzadera espacial raketoplán, ktorý môže letieť viackrát.",
+   "Pôvodný význam je člnok: v tkáčskom stave ťahá niť z jednej strany na druhú."
+  ],
+  "examples": [
+   {
+    "es": "Una lanzadera une el aeropuerto con el hotel.",
+    "lv": "Letisko a hotel spája kyvadlový autobus."
+   },
+   {
+    "es": "La lanzadera espacial aterrizó sin problemas.",
+    "lv": "Raketoplán pristál bez problémov."
+   },
+   {
+    "es": "La tejedora mueve la lanzadera muy rápido.",
+    "lv": "Tkáčka veľmi rýchlo pohybuje člnkom."
+   },
+   {
+    "es": "La lanzadera sale cada diez minutos.",
+    "lv": "Kyvadlový autobus odchádza každých desať minút."
+   },
+   {
+    "es": "En el museo hay una lanzadera de madera.",
+    "lv": "V múzeu je drevený člnok."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el autobús",
+    "meaning": "autobus",
+    "example": "El autobús va lleno. – Autobus je plný."
+   },
+   {
+    "word": "el cohete",
+    "meaning": "raketa",
+    "example": "El cohete ya está en el espacio. – Raketa je už vo vesmíre."
+   },
+   {
+    "word": "el telar",
+    "meaning": "tkáčsky stav",
+    "example": "Mi bisabuela tenía un telar. – Moja prababička mala tkáčsky stav."
+   }
+  ],
+  "tip": [
+   "Na letisku a pri podujatiach je to kyvadlový autobus, s espacial raketoplán, pri tkáčke člnok.",
+   "Predstav si člnok, ktorý behá sem a tam: rovnako jazdí aj kyvadlový autobus."
+  ],
+  "important": [
+   "Bežný mestský autobus je el autobús. La lanzadera premáva iba medzi niekoľkými miestami.",
+   "Často sa hovorí aj el autobús lanzadera a vtedy je spojenie mužského rodu, lebo hlavným slovom je autobús."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "lanzadera"
+     ],
+     "purple": [
+      "kyvadlový autobus"
+     ]
+    },
+    {
+     "blue": [
+      "la lanzadera espacial"
+     ],
+     "purple": [
+      "raketoplán"
+     ]
+    },
+    {
+     "purple": [
+      "člnok"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "lanzadera"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kyvadlový autobus"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lanzadera"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Raketoplán"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lanzadera"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "člnkom"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lanzadera"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kyvadlový autobus"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lanzadera"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "člnok"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el autobús"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "autobus"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el cohete"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "raketa"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el telar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tkáčsky stav"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "espacial"
+     ],
+     "purple": [
+      "kyvadlový autobus",
+      "raketoplán",
+      "člnok"
+     ]
+    },
+    {
+     "purple": [
+      "člnok",
+      "kyvadlový autobus"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el autobús",
+      "La lanzadera"
+     ]
+    },
+    {
+     "blue": [
+      "el autobús lanzadera",
+      "autobús"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:2558",
+  "level": "B2",
+  "es": "la combinación",
+  "type": "POLY",
+  "translation": "Kombinácia • Kombiné",
+  "forms": [
+   "combinación",
+   "combinaciones"
+  ],
+  "explanation": [
+   "Hlavná myšlienka: combinación je kombinácia, teda spojenie farieb, číslic alebo chutí, a pri oblečení kombiné.",
+   "Pri trezore je la combinación číselný kód: la combinación de la caja fuerte.",
+   "Kombiné sa nosí pod šatami alebo sukňou, aby nepresvitali."
+  ],
+  "examples": [
+   {
+    "es": "Me gusta esta combinación de colores.",
+    "lv": "Páči sa mi táto kombinácia farieb."
+   },
+   {
+    "es": "Lleva una combinación blanca debajo del vestido.",
+    "lv": "Pod šatami má biele kombiné."
+   },
+   {
+    "es": "He olvidado la combinación de la caja fuerte.",
+    "lv": "Zabudol som kombináciu od trezoru."
+   },
+   {
+    "es": "La abuela guarda dos combinaciones de seda.",
+    "lv": "Stará mama má odložené dve hodvábne kombiné."
+   },
+   {
+    "es": "Queso y miel es una combinación perfecta.",
+    "lv": "Syr a med sú dokonalá kombinácia."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la mezcla",
+    "meaning": "zmes",
+    "example": "Es una mezcla de agua y harina. – Je to zmes vody a múky."
+   },
+   {
+    "word": "combinar",
+    "meaning": "kombinovať; ladiť",
+    "example": "Esa corbata no combina con la camisa. – Tá kravata neladí s košeľou."
+   },
+   {
+    "word": "la falda",
+    "meaning": "sukňa",
+    "example": "Esta falda es demasiado corta. – Táto sukňa je príliš krátka."
+   }
+  ],
+  "tip": [
+   "Ak sa to nosí na tele, je to kombiné, ak sa spájajú farby, číslice alebo chute, je to kombinácia.",
+   "V doprave buena combinación znamená pohodlný prestup: hay buena combinación de metro y autobús."
+  ],
+  "important": [
+   "Pracovná kombinéza je el mono, nie la combinación.",
+   "V množnom čísle značka prízvuku mizne: la combinación, las combinaciones."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "combinación"
+     ],
+     "purple": [
+      "kombinácia",
+      "kombiné"
+     ]
+    },
+    {
+     "blue": [
+      "la combinación",
+      "la combinación de la caja fuerte"
+     ]
+    },
+    {
+     "purple": [
+      "Kombiné"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "combinación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kombinácia"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "combinación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kombiné"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "combinación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kombináciu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "combinaciones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kombiné"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "combinación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kombinácia"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la mezcla"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "zmes"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "combinar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kombinovať",
+       "ladiť"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la falda"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sukňa"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "kombiné",
+      "kombinácia"
+     ]
+    },
+    {
+     "blue": [
+      "buena combinación",
+      "hay buena combinación de metro y autobús"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el mono",
+      "la combinación"
+     ]
+    },
+    {
+     "blue": [
+      "la combinación",
+      "las combinaciones"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:2562",
+  "level": "B2",
+  "es": "notable",
+  "type": "POLY",
+  "translation": "Pozoruhodný • Známka „chválitebný“",
+  "forms": [
+   "notable",
+   "notables"
+  ],
+  "explanation": [
+   "Hlavná myšlienka: notable znamená pozoruhodný, taký, čo sa nedá prehliadnuť, ale v škole je un notable známka „chválitebný“.",
+   "V Španielsku notable zvyčajne zodpovedá siedmim alebo ôsmim bodom z desiatich.",
+   "Ako prídavné meno sa podľa rodu nemení: un cambio notable, una mejora notable."
+  ],
+  "examples": [
+   {
+    "es": "Hay una diferencia notable entre los dos vinos.",
+    "lv": "Medzi oboma vínami je pozoruhodný rozdiel."
+   },
+   {
+    "es": "He sacado un notable en historia.",
+    "lv": "Z dejepisu som dostal známku „chválitebný“."
+   },
+   {
+    "es": "Es una escritora notable.",
+    "lv": "Je to pozoruhodná spisovateľka."
+   },
+   {
+    "es": "Con tres notables, sus padres están contentos.",
+    "lv": "S tromi známkami „chválitebný“ sú jeho rodičia spokojní."
+   },
+   {
+    "es": "El enfermo muestra una mejora notable.",
+    "lv": "U chorého vidno pozoruhodné zlepšenie."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el sobresaliente",
+    "meaning": "známka „výborný“",
+    "example": "Sacó un sobresaliente en música. – Z hudobnej výchovy dostala výbornú."
+   },
+   {
+    "word": "el aprobado",
+    "meaning": "známka „dostatočný“",
+    "example": "Con un aprobado me conformo. – Uspokojím sa aj s dostatočnou."
+   },
+   {
+    "word": "famoso",
+    "meaning": "slávny",
+    "example": "Es un cocinero famoso. – Je to slávny kuchár."
+   }
+  ],
+  "tip": [
+   "So sacar a školským predmetom je to známka, inde znamená pozoruhodný.",
+   "Známky od najhoršej po najlepšiu: suspenso, aprobado, bien, notable, sobresaliente."
+  ],
+  "important": [
+   "„Dostať“ známku je sacar: sacar un notable, nie „recibir un notable“.",
+   "Slovo la nota je známka všeobecne, el notable je jedna konkrétna známka."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "notable",
+      "un notable"
+     ],
+     "purple": [
+      "pozoruhodný",
+      "známka „chválitebný“"
+     ]
+    },
+    {
+     "blue": [
+      "notable"
+     ]
+    },
+    {
+     "blue": [
+      "un cambio notable",
+      "una mejora notable"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "notable"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pozoruhodný"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "notable"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "známku „chválitebný“"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "notable"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pozoruhodná"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "notables"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "známkami „chválitebný“"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "notable"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pozoruhodné"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el sobresaliente"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "známka „výborný“"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el aprobado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "známka „dostatočný“"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "famoso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "slávny"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "sacar"
+     ],
+     "purple": [
+      "známka",
+      "pozoruhodný"
+     ]
+    },
+    {
+     "blue": [
+      "suspenso",
+      "aprobado",
+      "bien",
+      "notable",
+      "sobresaliente"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "sacar",
+      "sacar un notable"
+     ],
+     "purple": [
+      "známku"
+     ]
+    },
+    {
+     "blue": [
+      "la nota",
+      "el notable"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:2601",
+  "level": "B2",
+  "es": "distinguido",
+  "type": "POLY",
+  "translation": "Významný • Elegantný • Vážený",
+  "forms": [
+   "distinguido",
+   "distinguida",
+   "distinguidos"
+  ],
+  "explanation": [
+   "Hlavná myšlienka: distinguido je významný človek, ktorého si iní vážia, alebo človek elegantný vzhľadom a správaním.",
+   "V listoch Distinguido señor znamená „Vážený pán“; je to veľmi oficiálne oslovenie.",
+   "Koncovka sa mení: distinguido, distinguida, distinguidos, distinguidas."
+  ],
+  "examples": [
+   {
+    "es": "Es una científica distinguida.",
+    "lv": "Je to významná vedkyňa."
+   },
+   {
+    "es": "Una señora muy distinguida entró en el salón.",
+    "lv": "Do sály vošla veľmi elegantná dáma."
+   },
+   {
+    "es": "Distinguido señor García: le escribo por el anuncio.",
+    "lv": "Vážený pán García, píšem vám v súvislosti s inzerátom."
+   },
+   {
+    "es": "Su tío tiene un aire distinguido.",
+    "lv": "Jej strýko pôsobí elegantným dojmom."
+   },
+   {
+    "es": "Al acto vinieron médicos distinguidos.",
+    "lv": "Na podujatie prišli významní lekári."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "estimado",
+    "meaning": "vážený",
+    "example": "Estimada clienta: gracias por su compra. – Vážená zákazníčka, ďakujeme za váš nákup."
+   },
+   {
+    "word": "querido",
+    "meaning": "milý; drahý",
+    "example": "Querida Ana: ¿cómo estás? – Milá Ana, ako sa máš?"
+   },
+   {
+    "word": "vulgar",
+    "meaning": "vulgárny; obyčajný",
+    "example": "Usa un lenguaje vulgar. – Používa vulgárny jazyk."
+   }
+  ],
+  "tip": [
+   "Na začiatku listu znamená vážený, pri správaní a obliekaní elegantný, pri úspechoch významný.",
+   "Slovo pochádza zo slovesa distinguir – rozlíšiť: taký človek sa od ostatných odlišuje."
+  ],
+  "important": [
+   "V dnešných e-mailoch sa častejšie píše Estimado alebo Estimada. Distinguido je veľmi slávnostné.",
+   "V španielskom liste sa za oslovením píše dvojbodka: Distinguida señora:, nie čiarka."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "distinguido"
+     ],
+     "purple": [
+      "významný",
+      "elegantný"
+     ]
+    },
+    {
+     "blue": [
+      "Distinguido señor"
+     ],
+     "purple": [
+      "Vážený"
+     ]
+    },
+    {
+     "blue": [
+      "distinguido",
+      "distinguida",
+      "distinguidos",
+      "distinguidas"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "distinguida"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "významná"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "distinguida"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "elegantná"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Distinguido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Vážený"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "distinguido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "elegantným"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "distinguidos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "významní"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "estimado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vážený"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "querido"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "milý",
+       "drahý"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "vulgar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vulgárny",
+       "obyčajný"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "vážený",
+      "elegantný",
+      "významný"
+     ]
+    },
+    {
+     "blue": [
+      "distinguir"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Estimado",
+      "Estimada",
+      "Distinguido"
+     ]
+    },
+    {
+     "blue": [
+      "Distinguida señora:"
+     ]
+    }
+   ]
+  }
+ }
+]

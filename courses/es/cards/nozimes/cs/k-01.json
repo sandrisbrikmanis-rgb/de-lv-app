@@ -1914,7 +1914,7 @@
   ],
   "important": [
    "De pronto neznamená brzy: je to „najednou“.",
-   "To, že je ráno časně, se ve Španělsku dá říct slovem pronto i slovem temprano; druhé slovo nikdy neznamená „zanedlouho“."
+   "Že je brzy ráno, se dá ve Španělsku říct slovem pronto i slovem temprano; druhé slovo nikdy neznamená „zanedlouho“."
   ],
   "sectionAccents": {
    "explanation": [
@@ -3521,7 +3521,7 @@
    "O počasí se říká hace fresco – venku je chladno."
   ],
   "important": [
-   "Fresco není tak studené jako frío: je to příjemně nebo mírně chladný.",
+   "Fresco není tak studené jako frío: znamená příjemně nebo mírně chladný.",
    "Pozor, když to říkáš o člověku: Es un fresco je výtka, ne kompliment."
   ],
   "sectionAccents": {
@@ -3974,7 +3974,7 @@
   ],
   "important": [
    "Stejně vypadá ženský rod přídavného jména caro (drahý): una casa cara je drahý dům.",
-   "Strana ulice nebo břeh řeky je el lado, ne la cara."
+   "Strana ulice nebo řeky je el lado, ne la cara."
   ],
   "sectionAccents": {
    "explanation": [
@@ -4198,8 +4198,8 @@
    "Nauč se spojení sano y salvo – živý a zdravý."
   ],
   "important": [
-   "Pozor na podobné santo: sano je zdravý, santo svatý. Liší se jediným písmenem.",
-   "„Nemocný“ je enfermo a „zdraví“ jako podstatné jméno je la salud, ne „el sano“."
+   "Sano neznamená „celý, neporušený“: celý den je un día entero, ne „un día sano“.",
+   "Nepleť si sano a santo (svatý): liší se jediným písmenem."
   ],
   "sectionAccents": {
    "explanation": [
@@ -4348,17 +4348,14 @@
    "important": [
     {
      "blue": [
-      "santo",
-      "sano"
-     ],
-     "purple": [
-      "zdravý"
+      "Sano",
+      "un día entero"
      ]
     },
     {
      "blue": [
-      "enfermo",
-      "la salud"
+      "sano",
+      "santo"
      ]
     }
    ]
@@ -4835,7 +4832,7 @@
   "explanation": [
    "Hlavní myšlenka: na těle je cuello krk, ale na košili nebo kabátu je to límec.",
    "Význam ukazuje slovo vedle: el cuello de la jirafa – krk žirafy, el cuello de la camisa – límec košile.",
-   "I láhev má hrdlo, španělsky krk: el cuello de la botella."
+   "I láhev má ve španělštině krk, česky říkáme hrdlo: el cuello de la botella."
   ],
   "examples": [
    {
@@ -4878,7 +4875,7 @@
   ],
   "tip": [
    "Je-li ve větě košile, kabát nebo šaty, je cuello límec, jinak je to krk.",
-   "Svetr s rolákem, tedy s vysokým límcem, je un jersey de cuello alto."
+   "Rolák, tedy svetr s vysokým límcem, je un jersey de cuello alto."
   ],
   "important": [
    "Když jsi nachlazený a bolí tě v krku, řekni Me duele la garganta, ne Me duele el cuello.",
@@ -4910,7 +4907,6 @@
       "el cuello de la botella"
      ],
      "purple": [
-      "hrdlo",
       "krk"
      ]
     }
@@ -5339,7 +5335,7 @@
   ],
   "important": [
    "Slovo je mužského rodu: el café, un café solo, ne „una café“.",
-   "Piš čárku nad e: café, v množném čísle cafés."
+   "Nezapomeň na čárku: café, v množném čísle cafés."
   ],
   "sectionAccents": {
    "explanation": [
@@ -5506,7 +5502,6 @@
     },
     {
      "blue": [
-      "e",
       "café",
       "cafés"
      ]
@@ -7156,7 +7151,7 @@
   "examples": [
    {
     "es": "Mañana voy a pintar la cocina.",
-    "lv": "Zítra budu natírat kuchyň."
+    "lv": "Zítra budu natírat stěny v kuchyni."
    },
    {
     "es": "Mi tía pinta flores y paisajes.",
@@ -7370,7 +7365,7 @@
   "level": "A1",
   "es": "el metro",
   "type": "POLY",
-  "translation": "Metr • Metro • Metr (měřidlo)",
+  "translation": "Metr (jednotka) • Metro • Metr (měřidlo)",
   "forms": [
    "metro",
    "metros"
@@ -7391,7 +7386,7 @@
    },
    {
     "es": "¿Tienes un metro para medir la ventana?",
-    "lv": "Máš metr, abych změřil okno?"
+    "lv": "Máš metr na změření okna?"
    },
    {
     "es": "La piscina está a cien metros.",
@@ -8347,7 +8342,7 @@
   ],
   "important": [
    "Dva lidé, kteří se mají rádi, jsou una pareja, ne „un par“.",
-   "Ve výrazu un par de následuje podstatné jméno v množném čísle bez členu: un par de minutos, ne „un par de los minutos“."
+   "Pozor na význam: un par de días často neznamená přesně dva dny, ale jen „několik, pár“ dní, stejně jako v češtině."
   ],
   "sectionAccents": {
    "explanation": [
@@ -8509,8 +8504,10 @@
     },
     {
      "blue": [
-      "un par de",
-      "un par de minutos"
+      "un par de días"
+     ],
+     "purple": [
+      "pár"
      ]
     }
    ]
