@@ -1,0 +1,864 @@
+{
+ "id": "lesson15",
+ "title": "Lecția 15",
+ "subtitle": "should, may, eat, fructele",
+ "intro": "A cincisprezecea lecție: should (ar trebui, datorie), may (a avea voie), eat (a mânca) și numele fructelor.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Text / Lectură",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I should not take the knife because I must not peel the apple.",
+       "lv": "Eu nu ar trebui să iau cuțitul pentru că nu am voie să cojesc mărul."
+      },
+      {
+       "id": "d.2",
+       "en": "You should not take the knife because you must not peel the apple.",
+       "lv": "Tu nu ar trebui să iei cuțitul pentru că nu ai voie să cojești mărul."
+      },
+      {
+       "id": "d.3",
+       "en": "He should not take the knife because he must not peel the apple.",
+       "lv": "El nu ar trebui să ia cuțitul pentru că nu are voie să cojească mărul."
+      },
+      {
+       "id": "d.4",
+       "en": "She should not take the knife because she must not peel the apple.",
+       "lv": "Ea nu ar trebui să ia cuțitul pentru că nu are voie să cojească mărul."
+      },
+      {
+       "id": "d.5",
+       "en": "The child should not take the knife because the child must not peel the apple.",
+       "lv": "Copilul nu ar trebui să ia cuțitul pentru că nu are voie să cojească mărul."
+      },
+      {
+       "id": "d.6",
+       "en": "We should not take the knife because we must not peel the apple.",
+       "lv": "Noi nu ar trebui să luăm cuțitul pentru că nu avem voie să cojim mărul."
+      },
+      {
+       "id": "d.7",
+       "en": "You should not take the knife because you must not peel the apple.",
+       "lv": "Voi nu ar trebui să luați cuțitul pentru că nu aveți voie să cojiți mărul."
+      },
+      {
+       "id": "d.8",
+       "en": "They should not take the knife because they must not peel the apple.",
+       "lv": "Ei nu ar trebui să ia cuțitul pentru că nu au voie să cojească mărul."
+      },
+      {
+       "id": "d.9",
+       "en": "Fred, do you see the apples over there?",
+       "lv": "Fred, vezi merele de acolo?"
+      },
+      {
+       "id": "d.10",
+       "en": "May I take a knife?",
+       "lv": "Am voie să iau un cuțit?"
+      },
+      {
+       "id": "d.11",
+       "en": "Yes, take a knife!",
+       "lv": "Da, ia un cuțit!"
+      },
+      {
+       "id": "d.12",
+       "en": "What is the boy doing?",
+       "lv": "Ce face băiatul?"
+      },
+      {
+       "id": "d.13",
+       "en": "He is taking a knife.",
+       "lv": "El ia un cuțit."
+      },
+      {
+       "id": "d.14",
+       "en": "May Jack peel an apple?",
+       "lv": "Jack are voie să cojească un măr?"
+      },
+      {
+       "id": "d.15",
+       "en": "Yes, he may peel an apple.",
+       "lv": "Da, el are voie să cojească un măr."
+      },
+      {
+       "id": "d.16",
+       "en": "May Carol and Robert also peel an apple and cut it in half?",
+       "lv": "Carol și Robert au și ei voie să cojească un măr și să îl taie în două?"
+      },
+      {
+       "id": "d.17",
+       "en": "Yes, they may peel the apple and cut it in half.",
+       "lv": "Da, ei au voie să cojească mărul și să îl taie în două."
+      },
+      {
+       "id": "d.18",
+       "en": "What do the children like eating?",
+       "lv": "Ce le place copiilor să mănânce?"
+      },
+      {
+       "id": "d.19",
+       "en": "The children like eating apples, pears, plums and cherries.",
+       "lv": "Copiilor le place să mănânce mere, pere, prune și cireșe."
+      },
+      {
+       "id": "d.20",
+       "en": "Eat the apple!",
+       "lv": "Mănâncă mărul!"
+      },
+      {
+       "id": "d.21",
+       "en": "What is Lucy doing?",
+       "lv": "Ce face Lucy?"
+      },
+      {
+       "id": "d.22",
+       "en": "She is eating the apple.",
+       "lv": "Ea mănâncă mărul."
+      },
+      {
+       "id": "d.23",
+       "en": "Mrs Miller, please eat an apple too!",
+       "lv": "Doamnă Miller, vă rog, mâncați și dumneavoastră un măr!"
+      },
+      {
+       "id": "d.24",
+       "en": "Mum, may we eat these pears?",
+       "lv": "Mamă, avem voie să mâncăm aceste pere?"
+      },
+      {
+       "id": "d.25",
+       "en": "No, children, you should not eat these pears; they are not ripe, they are unripe.",
+       "lv": "Nu, copii, nu ar trebui să mâncați aceste pere; nu sunt coapte, sunt necoapte."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Cuvinte",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "should",
+       "lv": "ar trebui, a avea datoria",
+       "ipa": "șud"
+      },
+      {
+       "id": "v.2",
+       "en": "I should",
+       "lv": "eu trebuie să",
+       "ipa": "ai șud"
+      },
+      {
+       "id": "v.3",
+       "en": "you should",
+       "lv": "tu trebuie să",
+       "ipa": "iu: șud"
+      },
+      {
+       "id": "v.4",
+       "en": "he should",
+       "lv": "el trebuie să",
+       "ipa": "hi: șud"
+      },
+      {
+       "id": "v.5",
+       "en": "she should",
+       "lv": "ea trebuie să",
+       "ipa": "și: șud"
+      },
+      {
+       "id": "v.6",
+       "en": "we should",
+       "lv": "noi trebuie să",
+       "ipa": "ui: șud"
+      },
+      {
+       "id": "v.7",
+       "en": "you should",
+       "lv": "voi trebuie să",
+       "ipa": "iu: șud"
+      },
+      {
+       "id": "v.8",
+       "en": "they should",
+       "lv": "ei / ele ar trebui să",
+       "ipa": "dhei șud"
+      },
+      {
+       "id": "v.9",
+       "en": "may",
+       "lv": "a avea voie",
+       "ipa": "mei"
+      },
+      {
+       "id": "v.10",
+       "en": "I may",
+       "lv": "eu am voie",
+       "ipa": "ai mei"
+      },
+      {
+       "id": "v.11",
+       "en": "you may",
+       "lv": "tu ai voie",
+       "ipa": "iu: mei"
+      },
+      {
+       "id": "v.12",
+       "en": "he may",
+       "lv": "el are voie",
+       "ipa": "hi: mei"
+      },
+      {
+       "id": "v.13",
+       "en": "she may",
+       "lv": "ea are voie",
+       "ipa": "și: mei"
+      },
+      {
+       "id": "v.14",
+       "en": "we may",
+       "lv": "noi avem voie",
+       "ipa": "ui: mei"
+      },
+      {
+       "id": "v.15",
+       "en": "you may",
+       "lv": "voi aveți voie",
+       "ipa": "iu: mei"
+      },
+      {
+       "id": "v.16",
+       "en": "they may",
+       "lv": "ei / ele au voie",
+       "ipa": "dhei mei"
+      },
+      {
+       "id": "v.43",
+       "en": "must not",
+       "lv": "a nu avea voie",
+       "ipa": "mast not"
+      },
+      {
+       "id": "v.17",
+       "en": "not",
+       "lv": "nu",
+       "ipa": "not"
+      },
+      {
+       "id": "v.18",
+       "en": "the knife",
+       "lv": "cuțit",
+       "ipa": "dhă naif"
+      },
+      {
+       "id": "v.19",
+       "en": "the apple",
+       "lv": "măr",
+       "ipa": "dhi: äpl"
+      },
+      {
+       "id": "v.20",
+       "en": "the apples",
+       "lv": "mere",
+       "ipa": "dhi: äplz"
+      },
+      {
+       "id": "v.21",
+       "en": "peel",
+       "lv": "a coji",
+       "ipa": "pi:l"
+      },
+      {
+       "id": "v.22",
+       "en": "cut in half",
+       "lv": "a tăia în două",
+       "ipa": "kat in ha:f"
+      },
+      {
+       "id": "v.23",
+       "en": "the pear",
+       "lv": "pară",
+       "ipa": "dhă pe-a"
+      },
+      {
+       "id": "v.24",
+       "en": "the pears",
+       "lv": "pere",
+       "ipa": "dhă pe-az"
+      },
+      {
+       "id": "v.25",
+       "en": "the plum",
+       "lv": "prună",
+       "ipa": "dhă plam"
+      },
+      {
+       "id": "v.26",
+       "en": "the plums",
+       "lv": "prune",
+       "ipa": "dhă plamz"
+      },
+      {
+       "id": "v.27",
+       "en": "the cherry",
+       "lv": "cireașă",
+       "ipa": "dhă CEri"
+      },
+      {
+       "id": "v.28",
+       "en": "the cherries",
+       "lv": "cireșe",
+       "ipa": "dhă CEriz"
+      },
+      {
+       "id": "v.29",
+       "en": "I like eating",
+       "lv": "îmi place să mănânc",
+       "ipa": "ai laik I:Ting"
+      },
+      {
+       "id": "v.30",
+       "en": "ripe",
+       "lv": "copt, coaptă",
+       "ipa": "raip"
+      },
+      {
+       "id": "v.31",
+       "en": "unripe, not ripe",
+       "lv": "necopt, necoaptă",
+       "ipa": "anRAIP, not raip"
+      },
+      {
+       "id": "v.32",
+       "en": "take",
+       "lv": "a lua",
+       "ipa": "teik"
+      },
+      {
+       "id": "v.33",
+       "en": "I take",
+       "lv": "eu iau",
+       "ipa": "ai teik"
+      },
+      {
+       "id": "v.34",
+       "en": "you take",
+       "lv": "tu iei",
+       "ipa": "iu: teik"
+      },
+      {
+       "id": "v.35",
+       "en": "he takes",
+       "lv": "el ia",
+       "ipa": "hi: teiks"
+      },
+      {
+       "id": "v.36",
+       "en": "eat",
+       "lv": "a mânca",
+       "ipa": "i:t"
+      },
+      {
+       "id": "v.37",
+       "en": "I eat",
+       "lv": "eu mănânc",
+       "ipa": "ai i:t"
+      },
+      {
+       "id": "v.38",
+       "en": "you eat",
+       "lv": "tu mănânci",
+       "ipa": "iu: i:t"
+      },
+      {
+       "id": "v.39",
+       "en": "he eats",
+       "lv": "el mănâncă",
+       "ipa": "hi: i:ts"
+      },
+      {
+       "id": "v.40",
+       "en": "we eat",
+       "lv": "noi mâncăm",
+       "ipa": "ui: i:t"
+      },
+      {
+       "id": "v.41",
+       "en": "you eat",
+       "lv": "voi mâncați",
+       "ipa": "iu: i:t"
+      },
+      {
+       "id": "v.42",
+       "en": "they eat",
+       "lv": "ei / ele mănâncă",
+       "ipa": "dhei i:t"
+      },
+      {
+       "id": "v.44",
+       "en": "taste",
+       "lv": "a avea gust (despre mâncare)",
+       "ipa": "teist"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatică",
+   "groups": [
+    {
+     "title": "*should* — ar trebui (datorie)",
+     "id": "g-should",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "*should* + forma de bază a verbului înseamnă „ar trebui” în sensul de datorie sau de sfat: așa se cuvine sau așa este corect."
+      },
+      {
+       "id": "g1.2",
+       "lv": "După *should* nu se pune *to*: *You should eat.* — Ar trebui să mănânci."
+      }
+     ]
+    },
+    {
+     "title": "Comparație",
+     "id": "g-salid",
+     "items": [
+      {
+       "id": "g2.1",
+       "en": "have to",
+       "lv": "a trebui din necesitate"
+      },
+      {
+       "id": "g2.2",
+       "en": "should",
+       "lv": "ar trebui, în sensul de datorie"
+      },
+      {
+       "id": "g2.3",
+       "en": "I have to study.",
+       "lv": "Trebuie să învăț, pentru că este necesar."
+      },
+      {
+       "id": "g2.4",
+       "en": "I should study.",
+       "lv": "Ar trebui să învăț, pentru că este datoria mea."
+      }
+     ]
+    },
+    {
+     "title": "Formele lui *should*",
+     "id": "g-shouldf",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "*should* este la fel la toate persoanele. După *he* și *she* nu apare terminația -s."
+      },
+      {
+       "id": "g3.1",
+       "en": "I should",
+       "lv": "eu ar trebui să"
+      },
+      {
+       "id": "g3.2",
+       "en": "you should",
+       "lv": "tu ar trebui să"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she should",
+       "lv": "el / ea ar trebui să"
+      },
+      {
+       "id": "g3.4",
+       "en": "we should",
+       "lv": "noi ar trebui să"
+      },
+      {
+       "id": "g3.5",
+       "en": "you should",
+       "lv": "voi ar trebui să"
+      },
+      {
+       "id": "g3.6",
+       "en": "they should",
+       "lv": "ei / ele ar trebui să"
+      },
+      {
+       "id": "g3.7",
+       "lv": "La negație se adaugă *not*, iar la întrebare *should* se pune în față. *do* nu este necesar: *You should not eat.* — Nu ar trebui să mănânci. *Should I eat?* — Ar trebui să mănânc?"
+      }
+     ]
+    },
+    {
+     "title": "*may* — a avea voie",
+     "id": "g-may",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Și *may* este la fel la toate persoanele, iar după el nu se pune *to*. În conversație se spune des și *can*: *Can I eat?* — Am voie să mănânc? *may* sună mai politicos."
+      },
+      {
+       "id": "g4.1",
+       "en": "I may",
+       "lv": "eu am voie"
+      },
+      {
+       "id": "g4.2",
+       "en": "you may",
+       "lv": "tu ai voie"
+      },
+      {
+       "id": "g4.3",
+       "en": "he / she may",
+       "lv": "el / ea are voie"
+      },
+      {
+       "id": "g4.4",
+       "en": "we may",
+       "lv": "noi avem voie"
+      },
+      {
+       "id": "g4.5",
+       "en": "you may",
+       "lv": "voi aveți voie"
+      },
+      {
+       "id": "g4.6",
+       "en": "they may",
+       "lv": "ei / ele au voie"
+      }
+     ]
+    },
+    {
+     "title": "Nu este voie — *must not*",
+     "id": "g-mustnot",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "„A nu avea voie” este în engleză *must not*. În conversație se spune des și *can't*. *may not* este de asemenea corect, dar poate fi înțeles ca „poate că nu”."
+      },
+      {
+       "id": "g5.2",
+       "en": "You must not eat the cherries.",
+       "lv": "Nu ai voie să mănânci cireșele."
+      },
+      {
+       "id": "g5.3",
+       "en": "You should not eat the cherries.",
+       "lv": "Nu ar trebui să mănânci cireșele."
+      },
+      {
+       "id": "g5.4",
+       "en": "You do not have to eat the cherries.",
+       "lv": "Nu este nevoie să mănânci cireșele (poți și să nu le mănânci)."
+      }
+     ]
+    },
+    {
+     "title": "*eat* — a mânca",
+     "id": "g-eat",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "*eat* este un verb obișnuit: după *he* și *she* se adaugă -s."
+      },
+      {
+       "id": "g6.1",
+       "en": "I eat",
+       "lv": "eu mănânc"
+      },
+      {
+       "id": "g6.2",
+       "en": "you eat",
+       "lv": "tu mănânci"
+      },
+      {
+       "id": "g6.3",
+       "en": "he / she eats",
+       "lv": "el / ea mănâncă"
+      },
+      {
+       "id": "g6.4",
+       "en": "we eat",
+       "lv": "noi mâncăm"
+      },
+      {
+       "id": "g6.5",
+       "en": "you eat",
+       "lv": "voi mâncați"
+      },
+      {
+       "id": "g6.6",
+       "en": "they eat",
+       "lv": "ei / ele mănâncă"
+      }
+     ]
+    },
+    {
+     "title": "„Îmi place să fac ceva”",
+     "id": "g-like",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Pentru „îmi place să fac ceva” se spune în engleză *like* + verbul cu -ing. Se poate spune și *like to eat*."
+      },
+      {
+       "id": "g7.2",
+       "en": "I like eating cherries.",
+       "lv": "Îmi place să mănânc cireșe."
+      },
+      {
+       "id": "g7.3",
+       "en": "The children like eating pears.",
+       "lv": "Copiilor le place să mănânce pere."
+      }
+     ]
+    },
+    {
+     "title": "*cut in half*",
+     "id": "g-half",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "„A tăia în două” este în engleză *cut in half*. Ceea ce tai se pune imediat după *cut*. Dacă nu mai numești mărul încă o dată, spui *it*: *cut it in half*."
+      },
+      {
+       "id": "g8.2",
+       "en": "I cut the apple in half.",
+       "lv": "Tai mărul în două."
+      },
+      {
+       "id": "g8.3",
+       "en": "I may cut it in half.",
+       "lv": "Am voie să îl tai în două."
+      }
+     ]
+    },
+    {
+     "title": "*some* și *any*",
+     "id": "g-some",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Câțiva, niște — în afirmații *some*, în întrebări și negații de obicei *any*."
+      },
+      {
+       "id": "g9.2",
+       "en": "There are some pears here.",
+       "lv": "Aici sunt câteva pere."
+      },
+      {
+       "id": "g9.3",
+       "en": "Are there any plums here?",
+       "lv": "Sunt prune aici?"
+      },
+      {
+       "id": "g9.4",
+       "en": "There are not any cherries here.",
+       "lv": "Aici nu sunt cireșe."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronunție",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "În cuvântul *should* nu se pronunță litera l: *should* (șud)."
+      },
+      {
+       "id": "i.2",
+       "lv": "La începutul cuvântului, kn se pronunță n: *knife* (naif)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Literele ea pot suna diferit: *eat* (i:t), dar *pear* (pe-a)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Literele ch sună de obicei ca în „cer”: *cherry* (CEri)."
+      },
+      {
+       "id": "i.5",
+       "lv": "În cuvântul *half* nu se pronunță litera l: *half* (ha:f)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Tradu",
+   "intro": "Spune în engleză. Pe cartonaș apare apoi răspunsul.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Cine este sănătos, cine are voie să lucreze?",
+       "en": "Who is healthy and who may work?",
+       "also": [
+        "Who is healthy and who can work?",
+        "Who is healthy, who may work?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Frank este sănătos, el are voie să lucreze.",
+       "en": "Frank is healthy; he may work.",
+       "also": [
+        "Frank is healthy; he can work.",
+        "Frank is healthy, he may work."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Bunicul are voie să lucreze?",
+       "en": "May Grandfather work?",
+       "also": [
+        "Can Grandfather work?",
+        "May the grandfather work?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Nu, bunicul nu are voie să lucreze, pentru că este bolnav.",
+       "en": "No, Grandfather must not work because he is ill.",
+       "also": [
+        "No, Grandfather mustn't work because he's ill.",
+        "No, Grandfather may not work because he is ill.",
+        "No, the grandfather must not work because he is ill.",
+        "No, Grandfather can't work because he's ill.",
+        "No, Grandfather cannot work because he is ill."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Mamă, am voie să mănânc prunele?",
+       "en": "Mum, may I eat the plums?",
+       "also": [
+        "Mum, can I eat the plums?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Nu, prunele nu ar trebui să le mănânci, sunt necoapte.",
+       "en": "No, you should not eat the plums; they are unripe.",
+       "also": [
+        "No, you shouldn't eat the plums; they're unripe.",
+        "No, you should not eat the plums; they are not ripe."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Mănânci un măr sau o pară?",
+       "en": "Are you eating an apple or a pear?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Mănânc o pară.",
+       "en": "I am eating a pear.",
+       "also": [
+        "I'm eating a pear."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Cum e para la gust?",
+       "en": "How does the pear taste?",
+       "also": [
+        "What does the pear taste like?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Para are un gust foarte bun.",
+       "en": "The pear tastes very good."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Cine trebuie să învețe?",
+       "en": "Who has to study?",
+       "also": [
+        "Who must study?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Elevul trebuie să învețe.",
+       "en": "The pupil has to study.",
+       "also": [
+        "The pupil must study."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "El vrea să progreseze?",
+       "en": "Does he want to make progress?",
+       "also": [
+        "Does he want to get ahead?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Da, el vrea să progreseze.",
+       "en": "Yes, he wants to make progress.",
+       "also": [
+        "Yes, he wants to get ahead."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Copilul are voie să ia cuțitul?",
+       "en": "May the child take the knife?",
+       "also": [
+        "Can the child take the knife?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Copilul nu ar trebui să ia cuțitul pentru că cuțitul este ascuțit.",
+       "en": "The child should not take the knife because the knife is sharp.",
+       "also": [
+        "The child shouldn't take the knife because the knife is sharp."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

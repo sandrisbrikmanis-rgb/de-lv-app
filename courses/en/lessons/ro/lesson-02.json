@@ -1,0 +1,545 @@
+{
+ "id": "lesson2",
+ "title": "Lecția 2",
+ "subtitle": "Dialoguri, cuvinte, pronunție, gramatică și traducere",
+ "intro": "A doua lecție: dialoguri, cuvinte, pronunție, gramatică și traducere. Aici se repetă și cuvintele din lecția 1.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialoguri / propoziții",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Are you playing? No, I am not playing; I am working.",
+       "lv": "Te joci? Nu, nu mă joc, lucrez."
+      },
+      {
+       "id": "d.2",
+       "en": "Paul is not asking; he is working.",
+       "lv": "Paul nu întreabă, el lucrează."
+      },
+      {
+       "id": "d.3",
+       "en": "Are you working? No, I am not working; I am singing.",
+       "lv": "Lucrezi? Nu, nu lucrez, cânt."
+      },
+      {
+       "id": "d.4",
+       "en": "What is Paul doing? He is playing.",
+       "lv": "Ce face Paul? Se joacă."
+      },
+      {
+       "id": "d.5",
+       "en": "What is Mary doing? She is singing.",
+       "lv": "Ce face Mary? Cântă."
+      },
+      {
+       "id": "d.6",
+       "en": "Paul is playing, but Mary is singing.",
+       "lv": "Paul se joacă, dar Mary cântă."
+      },
+      {
+       "id": "d.7",
+       "en": "Are you singing? No, we are not singing; we are working.",
+       "lv": "Cântați? Nu, nu cântăm, lucrăm."
+      },
+      {
+       "id": "d.8",
+       "en": "What are Paul and Mary doing? They are asking. They are not answering.",
+       "lv": "Ce fac Paul și Mary? Întreabă. Nu răspund."
+      },
+      {
+       "id": "d.9",
+       "en": "Who is working? We are working. We are doing sums and drawing.",
+       "lv": "Cine lucrează? Noi lucrăm. Socotim și desenăm."
+      },
+      {
+       "id": "d.10",
+       "en": "They are coming, asking, answering, working, playing, singing and going.",
+       "lv": "Ei vin, întreabă, răspund, lucrează, se joacă, cântă și merg."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Cuvinte",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "play",
+       "lv": "a se juca; a juca",
+       "ipa": "plei"
+      },
+      {
+       "id": "v.2",
+       "en": "no",
+       "lv": "nu",
+       "ipa": "nou"
+      },
+      {
+       "id": "v.3",
+       "en": "not",
+       "lv": "nu",
+       "ipa": "not"
+      },
+      {
+       "id": "v.4",
+       "en": "work",
+       "lv": "a lucra",
+       "ipa": "uă:k"
+      },
+      {
+       "id": "v.5",
+       "en": "ask",
+       "lv": "a întreba",
+       "ipa": "a:sk"
+      },
+      {
+       "id": "v.6",
+       "en": "what is he / she doing?",
+       "lv": "ce face el / ea?",
+       "ipa": "uot iz hi: / și: DU:ing"
+      },
+      {
+       "id": "v.7",
+       "en": "what are they doing?",
+       "lv": "ce fac ei / ele?",
+       "ipa": "uot a: dhei DU:ing"
+      },
+      {
+       "id": "v.8",
+       "en": "but",
+       "lv": "dar",
+       "ipa": "bat"
+      },
+      {
+       "id": "v.9",
+       "en": "answer",
+       "lv": "a răspunde",
+       "ipa": "A:Nsa"
+      },
+      {
+       "id": "v.10",
+       "en": "do sums",
+       "lv": "a socoti",
+       "ipa": "du: samz"
+      },
+      {
+       "id": "v.11",
+       "en": "draw",
+       "lv": "a desena",
+       "ipa": "dro:"
+      },
+      {
+       "id": "v.12",
+       "en": "Mary",
+       "lv": "Mary",
+       "ipa": "ME-Ari"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronunție",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Litera r de la sfârșitul cuvântului și dinaintea unei consoane nu se aude în pronunția britanică: *work* (uă:k), *answer* (A:Nsa)."
+      },
+      {
+       "id": "i.2",
+       "lv": "În cuvântul *answer* nu se pronunță nici litera w. Literele wh din cuvântul *what* se pronunță ca w, adică un u scurt: (uot)."
+      },
+      {
+       "id": "i.3",
+       "lv": "În cuvântul *no*, litera o sună ou, ca în „nou”: (nou). În cuvântul *not* este un o scurt: (not)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Semnul dh din paranteze este un sunet sonor, care se pronunță cu vârful limbii la dinții de sus, aproape ca un z rostit cu limba între dinți: *they* (dhei)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatică",
+   "groups": [
+    {
+     "title": "1. Terminațiile -s și -ing",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "După *he* și *she*, la prezentul simplu apare terminația -s: *plays*, *works*, *asks*, *answers*, *draws*. Pentru ceea ce se întâmplă acum se spune *am*, *is* sau *are* + -ing: *playing*, *working*, *asking*, *answering*, *drawing*, *doing*."
+      }
+     ]
+    },
+    {
+     "title": "*answer* — a răspunde",
+     "id": "g-resp",
+     "items": [
+      {
+       "id": "g2.1",
+       "en": "I answer",
+       "lv": "eu răspund"
+      },
+      {
+       "id": "g2.2",
+       "en": "you answer",
+       "lv": "tu răspunzi"
+      },
+      {
+       "id": "g2.3",
+       "en": "he / she answers",
+       "lv": "el / ea răspunde"
+      },
+      {
+       "id": "g2.4",
+       "en": "we answer",
+       "lv": "noi răspundem"
+      },
+      {
+       "id": "g2.5",
+       "en": "you answer",
+       "lv": "voi răspundeți"
+      },
+      {
+       "id": "g2.6",
+       "en": "they answer",
+       "lv": "ei / ele răspund"
+      }
+     ]
+    },
+    {
+     "title": "*work* — a lucra",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "I work",
+       "lv": "eu lucrez"
+      },
+      {
+       "id": "g3.2",
+       "en": "you work",
+       "lv": "tu lucrezi"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she works",
+       "lv": "el / ea lucrează"
+      },
+      {
+       "id": "g3.4",
+       "en": "we work",
+       "lv": "noi lucrăm"
+      },
+      {
+       "id": "g3.5",
+       "en": "you work",
+       "lv": "voi lucrați"
+      },
+      {
+       "id": "g3.6",
+       "en": "they work",
+       "lv": "ei / ele lucrează"
+      }
+     ]
+    },
+    {
+     "title": "*do* — a face",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "După *he* și *she* se scrie -es: *does*. Se schimbă și pronunția: *do* (du:), dar *does* (daz)."
+      },
+      {
+       "id": "g4.1",
+       "en": "I do",
+       "lv": "eu fac"
+      },
+      {
+       "id": "g4.2",
+       "en": "you do",
+       "lv": "tu faci"
+      },
+      {
+       "id": "g4.3",
+       "en": "he / she does",
+       "lv": "el / ea face"
+      },
+      {
+       "id": "g4.4",
+       "en": "we do",
+       "lv": "noi facem"
+      },
+      {
+       "id": "g4.5",
+       "en": "you do",
+       "lv": "voi faceți"
+      },
+      {
+       "id": "g4.6",
+       "en": "they do",
+       "lv": "ei / ele fac"
+      }
+     ]
+    },
+    {
+     "title": "*play* — a se juca",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "Ceea ce se întâmplă acum se spune cu -ing: *I am playing.* Ceea ce se întâmplă des sau de obicei se spune cu formele din acest tabel: *I play.*"
+      },
+      {
+       "id": "g5.1",
+       "en": "I play",
+       "lv": "eu mă joc"
+      },
+      {
+       "id": "g5.2",
+       "en": "you play",
+       "lv": "tu te joci"
+      },
+      {
+       "id": "g5.3",
+       "en": "he / she plays",
+       "lv": "el / ea se joacă"
+      },
+      {
+       "id": "g5.4",
+       "en": "we play",
+       "lv": "noi ne jucăm"
+      },
+      {
+       "id": "g5.5",
+       "en": "you play",
+       "lv": "voi vă jucați"
+      },
+      {
+       "id": "g5.6",
+       "en": "they play",
+       "lv": "ei / ele se joacă"
+      }
+     ]
+    },
+    {
+     "title": "2. Cuvântul interogativ",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Cuvântul interogativ, de exemplu *what* — ce? sau *who* — cine?, stă la începutul propoziției. După *what* se pune *am*, *is* sau *are*, apoi persoana și, la sfârșit, cuvântul cu -ing."
+      },
+      {
+       "id": "g6.2",
+       "en": "What are you doing?",
+       "lv": "Ce faci?"
+      },
+      {
+       "id": "g6.3",
+       "en": "What is he doing?",
+       "lv": "Ce face el?"
+      },
+      {
+       "id": "g6.4",
+       "en": "What is she doing?",
+       "lv": "Ce face ea?"
+      },
+      {
+       "id": "g6.5",
+       "en": "What are they doing?",
+       "lv": "Ce fac ei / ele?"
+      }
+     ]
+    },
+    {
+     "title": "3. Negația cu *not*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Dacă în propoziție este *am*, *is* sau *are*, cuvântul *not* se pune imediat după el."
+      },
+      {
+       "id": "g7.2",
+       "en": "He is not coming.",
+       "lv": "El nu vine."
+      },
+      {
+       "id": "g7.3",
+       "en": "They are not singing.",
+       "lv": "Ei nu cântă."
+      },
+      {
+       "id": "g7.4",
+       "lv": "În conversație se spune pe scurt: *I'm not*, *he isn't*, *they aren't*."
+      },
+      {
+       "id": "g7.5",
+       "lv": "La prezentul simplu se spune *do not* (pe scurt *don't*), iar după *he* și *she* — *does not* (pe scurt *doesn't*). Verbul este atunci fără -s."
+      },
+      {
+       "id": "g7.6",
+       "en": "I do not play.",
+       "lv": "Eu nu mă joc (de obicei)."
+      },
+      {
+       "id": "g7.7",
+       "en": "He does not play.",
+       "lv": "El nu se joacă (de obicei)."
+      },
+      {
+       "id": "g7.8",
+       "lv": "*no* este răspunsul „nu”, iar *not* este „nu” de lângă verb. În răspuns apar adesea amândouă."
+      },
+      {
+       "id": "g7.9",
+       "en": "No, I am not playing.",
+       "lv": "Nu, nu mă joc."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Tradu",
+   "intro": "Spune în engleză ce se întâmplă chiar acum. Pe cartonaș apare apoi răspunsul.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Cine întreabă?",
+       "en": "Who is asking?",
+       "also": [
+        "Who's asking?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Paul întreabă.",
+       "en": "Paul is asking."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Ei întreabă.",
+       "en": "They are asking.",
+       "also": [
+        "They're asking."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Paul răspunde?",
+       "en": "Is Paul answering?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Nu, el nu răspunde, el întreabă.",
+       "en": "No, he is not answering; he is asking.",
+       "also": [
+        "No, he isn't answering; he's asking.",
+        "No, he's not answering; he's asking."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Paul și Mary cântă?",
+       "en": "Are Paul and Mary singing?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Nu, ei nu cântă, ei socotesc.",
+       "en": "No, they are not singing; they are doing sums.",
+       "also": [
+        "No, they aren't singing; they're doing sums.",
+        "No, they're not singing; they're doing sums."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Ce faci?",
+       "en": "What are you doing?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Stau în picioare și cânt.",
+       "en": "I am standing and singing.",
+       "also": [
+        "I'm standing and singing."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Desenați?",
+       "en": "Are you drawing?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Da, desenăm, dar Mary se joacă.",
+       "en": "Yes, we are drawing, but Mary is playing.",
+       "also": [
+        "Yes, we're drawing, but Mary is playing."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Ce faceți?",
+       "en": "What are you doing?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Venim și răspundem.",
+       "en": "We are coming and answering.",
+       "also": [
+        "We're coming and answering."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Cine merge?",
+       "en": "Who is going?",
+       "also": [
+        "Who's going?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Noi mergem.",
+       "en": "We are going.",
+       "also": [
+        "We're going."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

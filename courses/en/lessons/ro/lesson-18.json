@@ -1,0 +1,861 @@
+{
+ "id": "lesson18",
+ "title": "Lecția 18",
+ "subtitle": "încotro? / unde?, to / into / onto, in / on / at",
+ "intro": "A optsprezecea lecție: where? (încotro? și unde?), prepozițiile to, into, onto și in, on, at.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Text / Lectură",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Where are you going?",
+       "lv": "Încotro mergi?"
+      },
+      {
+       "id": "d.2",
+       "en": "I am going to the table.",
+       "lv": "Merg la masă."
+      },
+      {
+       "id": "d.3",
+       "en": "Where are you standing?",
+       "lv": "Unde stai?"
+      },
+      {
+       "id": "d.4",
+       "en": "I am standing at the table.",
+       "lv": "Stau lângă masă."
+      },
+      {
+       "id": "d.5",
+       "en": "What are you carrying?",
+       "lv": "Ce duci?"
+      },
+      {
+       "id": "d.6",
+       "en": "I am carrying a basket of apples.",
+       "lv": "Duc un coș cu mere."
+      },
+      {
+       "id": "d.7",
+       "en": "Where are you putting the basket?",
+       "lv": "Unde pui coșul?"
+      },
+      {
+       "id": "d.8",
+       "en": "I am putting the basket on the bench.",
+       "lv": "Pun coșul pe bancă."
+      },
+      {
+       "id": "d.9",
+       "en": "Where is the basket?",
+       "lv": "Unde stă coșul?"
+      },
+      {
+       "id": "d.10",
+       "en": "The basket is on the bench.",
+       "lv": "Coșul stă pe bancă."
+      },
+      {
+       "id": "d.11",
+       "en": "There is a small basket on the floor.",
+       "lv": "Pe podea stă un coșuleț."
+      },
+      {
+       "id": "d.12",
+       "en": "Where are you putting the ten apples?",
+       "lv": "Unde pui cele zece mere?"
+      },
+      {
+       "id": "d.13",
+       "en": "I am putting the ten apples into the small basket.",
+       "lv": "Pun cele zece mere în coșuleț."
+      },
+      {
+       "id": "d.14",
+       "en": "Where are the apples?",
+       "lv": "Unde sunt merele?"
+      },
+      {
+       "id": "d.15",
+       "en": "The apples are in the small basket.",
+       "lv": "Merele sunt în coșuleț."
+      },
+      {
+       "id": "d.16",
+       "en": "There is a bucket of water on the floor.",
+       "lv": "Pe podea stă o găleată cu apă."
+      },
+      {
+       "id": "d.17",
+       "en": "Pour the water into the jug!",
+       "lv": "Toarnă apa în ulcior!"
+      },
+      {
+       "id": "d.18",
+       "en": "Where are you pouring the water?",
+       "lv": "Unde torni apa?"
+      },
+      {
+       "id": "d.19",
+       "en": "I am pouring the water into the jug.",
+       "lv": "Torn apa în ulcior."
+      },
+      {
+       "id": "d.20",
+       "en": "Where is the water now?",
+       "lv": "Unde este apa acum?"
+      },
+      {
+       "id": "d.21",
+       "en": "The water is in the jug now.",
+       "lv": "Apa este acum în ulcior."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Cuvinte",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "where … (to)?",
+       "lv": "încotro?",
+       "ipa": "ue-a … (tu)"
+      },
+      {
+       "id": "v.2",
+       "en": "where?",
+       "lv": "unde?",
+       "ipa": "ue-a"
+      },
+      {
+       "id": "v.3",
+       "en": "carry",
+       "lv": "a duce",
+       "ipa": "KÄri"
+      },
+      {
+       "id": "v.4",
+       "en": "I carry",
+       "lv": "eu duc",
+       "ipa": "ai KÄri"
+      },
+      {
+       "id": "v.5",
+       "en": "you carry",
+       "lv": "tu duci",
+       "ipa": "iu: KÄri"
+      },
+      {
+       "id": "v.6",
+       "en": "he / she carries",
+       "lv": "el / ea duce",
+       "ipa": "hi: / și: KÄriz"
+      },
+      {
+       "id": "v.7",
+       "en": "the basket",
+       "lv": "coș",
+       "ipa": "dhă BA:skit"
+      },
+      {
+       "id": "v.8",
+       "en": "the baskets",
+       "lv": "coșuri",
+       "ipa": "dhă BA:skits"
+      },
+      {
+       "id": "v.9",
+       "en": "the small basket",
+       "lv": "coșuleț",
+       "ipa": "dhă smo:l BA:skit"
+      },
+      {
+       "id": "v.10",
+       "en": "put",
+       "lv": "a pune",
+       "ipa": "put"
+      },
+      {
+       "id": "v.11",
+       "en": "I put",
+       "lv": "eu pun",
+       "ipa": "ai put"
+      },
+      {
+       "id": "v.12",
+       "en": "put in, put into",
+       "lv": "a pune înăuntru, a băga",
+       "ipa": "put in, put INtu"
+      },
+      {
+       "id": "v.13",
+       "en": "the water",
+       "lv": "apă",
+       "ipa": "dhă UO:ta"
+      },
+      {
+       "id": "v.14",
+       "en": "pour",
+       "lv": "a turna",
+       "ipa": "po:"
+      },
+      {
+       "id": "v.15",
+       "en": "the jug",
+       "lv": "ulcior, cană mare",
+       "ipa": "dhă giag"
+      },
+      {
+       "id": "v.16",
+       "en": "the jugs",
+       "lv": "ulcioare, căni mari",
+       "ipa": "dhă giagz"
+      },
+      {
+       "id": "v.17",
+       "en": "now",
+       "lv": "acum",
+       "ipa": "nau"
+      },
+      {
+       "id": "v.18",
+       "en": "at, by",
+       "lv": "lângă",
+       "ipa": "ät, bai"
+      },
+      {
+       "id": "v.19",
+       "en": "in",
+       "lv": "în, înăuntru (unde?)",
+       "ipa": "in"
+      },
+      {
+       "id": "v.27",
+       "en": "into",
+       "lv": "în, înăuntru (încotro?)",
+       "ipa": "INtu"
+      },
+      {
+       "id": "v.20",
+       "en": "on, onto",
+       "lv": "pe (deasupra, la suprafață)",
+       "ipa": "on, ONtu"
+      },
+      {
+       "id": "v.21",
+       "en": "to",
+       "lv": "la, spre, în (direcție)",
+       "ipa": "tu"
+      },
+      {
+       "id": "v.22",
+       "en": "the table",
+       "lv": "masă",
+       "ipa": "dhă TEIbl"
+      },
+      {
+       "id": "v.23",
+       "en": "the bench",
+       "lv": "bancă",
+       "ipa": "dhă benci"
+      },
+      {
+       "id": "v.24",
+       "en": "the floor",
+       "lv": "podea",
+       "ipa": "dhă flo:"
+      },
+      {
+       "id": "v.25",
+       "en": "the bucket",
+       "lv": "găleată",
+       "ipa": "dhă BAkit"
+      },
+      {
+       "id": "v.26",
+       "en": "the school bag",
+       "lv": "ghiozdan",
+       "ipa": "dhă sku:l bäg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatică",
+   "groups": [
+    {
+     "title": "Încotro? și unde? — *where?*",
+     "id": "g-where",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "*where?* înseamnă în engleză și „încotro?”, și „unde?”, la fel ca „unde” în română. Diferența o arată verbul și prepoziția: pentru direcție *to*, *into*, *onto*, pentru loc *in*, *on*, *at*."
+      },
+      {
+       "id": "g1.2",
+       "lv": "„Încotro?” se întreabă în engleză la fel ca „unde?”: *Where are you going?* — Încotro mergi? În conversație se aude uneori *to* la sfârșit, dar mai bine nu îl spui."
+      }
+     ]
+    },
+    {
+     "title": "Încotro? — *to*",
+     "id": "g-to",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Dacă acțiunea arată o direcție (a merge, a veni, a alerga undeva), se folosește *to*."
+      },
+      {
+       "id": "g2.1",
+       "en": "I am going to the table.",
+       "lv": "Merg la masă."
+      },
+      {
+       "id": "g2.2",
+       "en": "The children are going to the forest.",
+       "lv": "Copiii merg în pădure."
+      },
+      {
+       "id": "g2.3",
+       "en": "The farmer is going to the kitchen.",
+       "lv": "Fermiera merge la bucătărie."
+      }
+     ]
+    },
+    {
+     "title": "Unde? — *in*, *on*, *at*",
+     "id": "g-in",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Dacă acțiunea arată locul în care se află ceva, se folosește *in* (în, înăuntru), *on* (pe, la suprafață) sau *at* (la, lângă)."
+      },
+      {
+       "id": "g3.1",
+       "en": "The basket is on the bench.",
+       "lv": "Coșul stă pe bancă."
+      },
+      {
+       "id": "g3.2",
+       "en": "The apples are in the small basket.",
+       "lv": "Merele sunt în coșuleț."
+      },
+      {
+       "id": "g3.3",
+       "en": "I am standing at the table.",
+       "lv": "Stau lângă masă."
+      }
+     ]
+    },
+    {
+     "title": "A pune, a băga, a turna",
+     "id": "g-put",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Dacă ceva ajunge înăuntru, se spune *into*; dacă ajunge la suprafață — *onto*. După *put* sunt adesea de ajuns *in* și *on*."
+      },
+      {
+       "id": "g4.2",
+       "en": "I am putting the basket on the bench.",
+       "lv": "Pun coșul pe bancă."
+      },
+      {
+       "id": "g4.3",
+       "en": "I am pouring the water into the jug.",
+       "lv": "Torn apa în ulcior."
+      },
+      {
+       "id": "g4.4",
+       "en": "I am putting the exercise books into the school bag.",
+       "lv": "Pun caietele în ghiozdan."
+      },
+      {
+       "id": "g4.5",
+       "en": "The dog is jumping onto the bench.",
+       "lv": "Câinele sare pe bancă."
+      }
+     ]
+    },
+    {
+     "title": "*at*, *by* și *on top of*",
+     "id": "g-by",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "at the table",
+       "lv": "lângă masă"
+      },
+      {
+       "id": "g5.2",
+       "en": "by the tree",
+       "lv": "lângă copac"
+      },
+      {
+       "id": "g5.3",
+       "en": "on top of the wardrobe",
+       "lv": "pe dulap"
+      },
+      {
+       "id": "g5.4",
+       "lv": "*by* înseamnă „lângă”. *on top of* se folosește când trebuie spus clar că ceva se află chiar pe partea de sus a unui lucru."
+      }
+     ]
+    },
+    {
+     "title": "Verbe cu încotro?",
+     "id": "g-virz",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "Aceste verbe arată adesea o direcție: după ele urmează *to*, *into* sau *onto*."
+      },
+      {
+       "id": "g6.1",
+       "en": "go",
+       "lv": "a merge"
+      },
+      {
+       "id": "g6.2",
+       "en": "come",
+       "lv": "a veni"
+      },
+      {
+       "id": "g6.3",
+       "en": "run",
+       "lv": "a alerga"
+      },
+      {
+       "id": "g6.4",
+       "en": "fly",
+       "lv": "a zbura"
+      },
+      {
+       "id": "g6.5",
+       "en": "jump",
+       "lv": "a sări"
+      },
+      {
+       "id": "g6.6",
+       "en": "climb",
+       "lv": "a urca"
+      }
+     ]
+    },
+    {
+     "title": "Verbe cu unde?",
+     "id": "g-vieta",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Aceste verbe arată adesea un loc: după ele urmează *in*, *on* sau *at*."
+      },
+      {
+       "id": "g7.1",
+       "en": "be",
+       "lv": "a fi, a se afla"
+      },
+      {
+       "id": "g7.2",
+       "en": "work",
+       "lv": "a lucra"
+      },
+      {
+       "id": "g7.3",
+       "en": "live",
+       "lv": "a locui, a trăi"
+      },
+      {
+       "id": "g7.4",
+       "en": "sit",
+       "lv": "a sta jos, a ședea"
+      },
+      {
+       "id": "g7.5",
+       "en": "play",
+       "lv": "a se juca, a juca"
+      },
+      {
+       "id": "g7.6",
+       "en": "stand",
+       "lv": "a sta în picioare"
+      }
+     ]
+    },
+    {
+     "title": "Fără *to*",
+     "id": "g-home",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Înainte de *home* (acasă), *here* (aici, încoace) și *there* (acolo, într-acolo) nu se folosește *to* pentru direcție: *I am going home.* — Merg acasă. *Come here!* — Vino aici!"
+      }
+     ]
+    },
+    {
+     "title": "Nume de materii",
+     "id": "g-viela",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Numele de materii stau de obicei fără articol."
+      },
+      {
+       "id": "g9.2",
+       "en": "I drink milk.",
+       "lv": "Beau lapte."
+      },
+      {
+       "id": "g9.3",
+       "en": "There is water in the bucket.",
+       "lv": "În găleată este apă."
+      },
+      {
+       "id": "g9.4",
+       "lv": "Dacă este vorba despre o cantitate anumită dintr-o materie, se folosește *the*."
+      },
+      {
+       "id": "g9.5",
+       "en": "I am pouring the water into the jug.",
+       "lv": "Torn apa în ulcior."
+      },
+      {
+       "id": "g9.6",
+       "lv": "Un vas împreună cu conținutul lui se numește cu *of*: *a basket of apples* — un coș cu mere, *a bucket of water* — o găleată cu apă."
+      }
+     ]
+    },
+    {
+     "title": "*in* + loc în română",
+     "id": "g-lok",
+     "items": [
+      {
+       "id": "g10.1",
+       "lv": "*in* + loc se traduce în română de obicei cu „în”."
+      },
+      {
+       "id": "g10.2",
+       "en": "in the bucket",
+       "lv": "în găleată"
+      },
+      {
+       "id": "g10.3",
+       "en": "in the room",
+       "lv": "în cameră"
+      }
+     ]
+    },
+    {
+     "title": "*put* și *carry*",
+     "id": "g-putf",
+     "items": [
+      {
+       "id": "g11.0",
+       "lv": "La *put*, litera t se dublează înainte de -ing: *putting*. La cuvântul *carry*, după *he* și *she*, y devine ie: *he carries*."
+      },
+      {
+       "id": "g11.1",
+       "en": "I put",
+       "lv": "eu pun"
+      },
+      {
+       "id": "g11.2",
+       "en": "you put",
+       "lv": "tu pui"
+      },
+      {
+       "id": "g11.3",
+       "en": "he / she puts",
+       "lv": "el / ea pune"
+      },
+      {
+       "id": "g11.4",
+       "en": "we put",
+       "lv": "noi punem"
+      },
+      {
+       "id": "g11.5",
+       "en": "you put",
+       "lv": "voi puneți"
+      },
+      {
+       "id": "g11.6",
+       "en": "they put",
+       "lv": "ei / ele pun"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronunție",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "În cuvântul *where* nu se pronunță litera h: *where* (ue-a)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Litera u din cuvântul *put* sună u, dar în cuvintele *jug* și *bucket* sună ca un a scurt: *put* (put), *jug* (giag), *bucket* (BAkit)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Litera j sună ca g din „geam”: *jug* (giag), *jump* (giamp)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Literele our din cuvântul *pour* sună ca un o lung (o:): *pour* (po:)."
+      },
+      {
+       "id": "i.5",
+       "lv": "La sfârșitul cuvântului *climb* nu se pronunță b: *climb* (klaim)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Exercițiu",
+   "intro": "Încotro merge? — *to*. Unde pune? — *on*. Unde este? — *in*, *on*, *at* sau *by*. Răspunde la întrebare.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "Where is the girl going? (the forest, the garden, the meadow, the yard) → The girl is going to the forest, to the garden, to the meadow, to the yard.",
+       "lv": "întrebare → răspuns"
+      },
+      {
+       "id": "u.2",
+       "en": "Where is she playing? (the forest, the garden, the meadow, the yard) → She is playing in the forest, in the garden, in the meadow, in the yard.",
+       "lv": "întrebare → răspuns"
+      },
+      {
+       "id": "u.3",
+       "en": "Where is the farmer going? (the kitchen, the room, the hall, the cellar) → The farmer is going to the kitchen, to the room, to the hall, to the cellar.",
+       "lv": "întrebare → răspuns"
+      },
+      {
+       "id": "u.4",
+       "en": "Where is she working? (the kitchen, the room, the hall, the cellar) → She is working in the kitchen, in the room, in the hall, in the cellar.",
+       "lv": "întrebare → răspuns"
+      },
+      {
+       "id": "u.5",
+       "en": "Where are you putting the plate? (the bench, the chair, the table, the windowsill) → I am putting the plate on the bench, on the chair, on the table, on the windowsill.",
+       "lv": "întrebare → răspuns"
+      },
+      {
+       "id": "u.6",
+       "en": "Where is the plate? (the bench, the chair, the table, the windowsill) → The plate is on the bench, on the chair, on the table, on the windowsill.",
+       "lv": "întrebare → răspuns"
+      },
+      {
+       "id": "u.7",
+       "en": "Where is the man going? (this window, that table, the wall, the tree) → The man is going to this window, to that table, to the wall, to the tree.",
+       "lv": "întrebare → răspuns"
+      },
+      {
+       "id": "u.8",
+       "en": "Where is the man standing? (this window, that table, the wall, the tree) → The man is standing at this window, at that table, by the wall, by the tree.",
+       "lv": "întrebare → răspuns"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Tradu",
+   "intro": "Spune în engleză. Pe cartonaș apare apoi răspunsul.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Încotro merge îngrijitorul?",
+       "en": "Where is the caretaker going?",
+       "also": [
+        "Where's the caretaker going?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "El merge în cameră.",
+       "en": "He is going into the room.",
+       "also": [
+        "He's going into the room.",
+        "He is going to the room."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Unde lucrează el?",
+       "en": "Where is he working?",
+       "also": [
+        "Where's he working?",
+        "Where does he work?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "El lucrează în cameră.",
+       "en": "He is working in the room.",
+       "also": [
+        "He's working in the room.",
+        "He works in the room."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Bărbatul pune banca lângă fereastră.",
+       "en": "The man is putting the bench by the window.",
+       "also": [
+        "The man is putting the bench at the window.",
+        "The man is putting the bench next to the window."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Banca stă lângă fereastră.",
+       "en": "The bench is by the window.",
+       "also": [
+        "The bench is at the window.",
+        "The bench is next to the window."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Copiii merg în pădure.",
+       "en": "The children are going to the forest.",
+       "also": [
+        "The children are going into the forest."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "În pădure, ei culeg fructe de pădure.",
+       "en": "They are picking berries in the forest.",
+       "also": [
+        "They're picking berries in the forest."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Ei găsesc în pădure multe fructe de pădure.",
+       "en": "They are finding a lot of berries in the forest.",
+       "also": [
+        "They're finding a lot of berries in the forest.",
+        "They find a lot of berries in the forest.",
+        "They find many berries in the forest."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Mama pune coșul pe dulap.",
+       "en": "The mother is putting the basket on top of the wardrobe.",
+       "also": [
+        "The mother is putting the basket on the wardrobe."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Coșul stă pe dulap.",
+       "en": "The basket is on top of the wardrobe.",
+       "also": [
+        "The basket is on the wardrobe."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Elevul pune caietele în ghiozdan.",
+       "en": "The pupil is putting the exercise books into the school bag.",
+       "also": [
+        "The pupil is putting the exercise books in the school bag.",
+        "The pupil is putting his exercise books into his school bag."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Unde sunt caietele?",
+       "en": "Where are the exercise books?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Caietele sunt acum în ghiozdan.",
+       "en": "The exercise books are in the school bag now.",
+       "also": [
+        "The exercise books are now in the school bag.",
+        "Now the exercise books are in the school bag."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Încotro merge profesorul?",
+       "en": "Where is the teacher going?",
+       "also": [
+        "Where's the teacher going?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "El merge în clasă.",
+       "en": "He is going into the classroom.",
+       "also": [
+        "He's going into the classroom.",
+        "He is going to the classroom."
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Unde stă așezat profesorul?",
+       "en": "Where is the teacher sitting?",
+       "also": [
+        "Where's the teacher sitting?"
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Profesorul stă așezat în clasă.",
+       "en": "The teacher is sitting in the classroom."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

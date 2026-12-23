@@ -1,0 +1,663 @@
+{
+ "id": "pagePronunciation",
+ "title": "Pronunția: vocalele și accentul",
+ "subtitle": "Vocalele scurte și lungi; diftongii; vocala neaccentuată; accentul",
+ "intro": "În engleză, una și aceeași literă se poate pronunța diferit. De aceea învață fiecare cuvânt împreună cu pronunția și cu silaba accentuată.",
+ "sections": [
+  {
+   "key": "isie",
+   "title": "Vocalele scurte",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.0",
+       "lv": "Pronunția din paranteze este aproximativă, cu litere românești. Silaba accentuată este scrisă cu majuscule. Semnul ä este un e foarte deschis, între e și a. Semnele th și dh se pronunță cu vârful limbii la dinții de sus, fără voce și cu voce. Grupurile ce, ci, ge, gi, ghe și ghi se citesc ca în română: ci și gi ca în „ciocan” și „geam”, chiar și la sfârșitul cuvântului, iar ghe și ghi ca în „ghete” și „ghid”. Numai în grupul ng, g nu se citește separat, nici înainte de e sau i."
+      },
+      {
+       "id": "v.1",
+       "en": "man",
+       "lv": "bărbat",
+       "ipa": "män"
+      },
+      {
+       "id": "v.2",
+       "en": "bed",
+       "lv": "pat",
+       "ipa": "bed"
+      },
+      {
+       "id": "v.3",
+       "en": "sit",
+       "lv": "a sta jos, a ședea",
+       "ipa": "sit"
+      },
+      {
+       "id": "v.4",
+       "en": "not",
+       "lv": "nu",
+       "ipa": "not"
+      },
+      {
+       "id": "v.5",
+       "en": "clock",
+       "lv": "ceas",
+       "ipa": "klok"
+      },
+      {
+       "id": "v.6",
+       "en": "but",
+       "lv": "dar",
+       "ipa": "bat"
+      },
+      {
+       "id": "v.7",
+       "en": "book",
+       "lv": "carte",
+       "ipa": "buk"
+      },
+      {
+       "id": "v.8",
+       "lv": "În Marea Britanie, în cuvintele *not* și *clock* este un o scurt, deschis."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "garie",
+   "title": "Vocalele lungi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "g.0",
+       "lv": "Vocalele lungi le notăm cu două puncte: a:, ă:, i:, o:, u:."
+      },
+      {
+       "id": "g.1",
+       "en": "see",
+       "lv": "a vedea",
+       "ipa": "si:"
+      },
+      {
+       "id": "g.2",
+       "en": "blue",
+       "lv": "albastru",
+       "ipa": "blu:"
+      },
+      {
+       "id": "g.3",
+       "en": "car",
+       "lv": "mașină",
+       "ipa": "ka:"
+      },
+      {
+       "id": "g.4",
+       "en": "door",
+       "lv": "ușă",
+       "ipa": "do:"
+      },
+      {
+       "id": "g.5",
+       "en": "girl",
+       "lv": "fată",
+       "ipa": "gă:l"
+      },
+      {
+       "id": "g.6",
+       "en": "word",
+       "lv": "cuvânt",
+       "ipa": "uă:d"
+      },
+      {
+       "id": "g.7",
+       "lv": "În Marea Britanie, r nu se pronunță în aceste cuvinte, ci doar lungește vocala. Sunetul ă: din cuvintele *girl* și *word* seamănă cu ă din română, dar este lung: limba este în mijlocul gurii, iar buzele nu sunt rotunjite."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pari",
+   "title": "Sunetul schimbă sensul",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Aceste cuvinte se deosebesc numai prin vocală, de aceea pronunță-le cu grijă."
+      },
+      {
+       "id": "p.1",
+       "en": "ship — sheep",
+       "lv": "corabie, vapor — oaie",
+       "ipa": "șip — și:p"
+      },
+      {
+       "id": "p.2",
+       "en": "live — leave",
+       "lv": "a locui, a trăi — a pleca",
+       "ipa": "liv — li:v"
+      },
+      {
+       "id": "p.3",
+       "en": "full — fool",
+       "lv": "plin — prost",
+       "ipa": "ful — fu:l"
+      },
+      {
+       "id": "p.4",
+       "en": "man — men",
+       "lv": "bărbat — bărbați",
+       "ipa": "män — men"
+      },
+      {
+       "id": "p.5",
+       "en": "cat — cut",
+       "lv": "pisică — a tăia",
+       "ipa": "kät — kat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "divskani",
+   "title": "Diftongii",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "w.1",
+       "en": "say",
+       "lv": "a spune",
+       "ipa": "sei"
+      },
+      {
+       "id": "w.2",
+       "en": "name",
+       "lv": "cuvânt",
+       "ipa": "neim"
+      },
+      {
+       "id": "w.3",
+       "en": "my",
+       "lv": "meu, mea",
+       "ipa": "mai"
+      },
+      {
+       "id": "w.4",
+       "en": "go",
+       "lv": "a merge",
+       "ipa": "gou"
+      },
+      {
+       "id": "w.5",
+       "en": "now",
+       "lv": "acum",
+       "ipa": "nau"
+      },
+      {
+       "id": "w.6",
+       "en": "boy",
+       "lv": "băiat",
+       "ipa": "boi"
+      },
+      {
+       "id": "w.7",
+       "en": "here",
+       "lv": "aici",
+       "ipa": "hi-a"
+      },
+      {
+       "id": "w.8",
+       "en": "chair",
+       "lv": "scaun",
+       "ipa": "ce-a"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "neuzsverts",
+   "title": "Vocala neaccentuată",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "x.0",
+       "lv": "În silaba neaccentuată, vocala este adesea foarte scurtă și neclară, indiferent de literă. În paranteze o notăm de obicei cu ă sau a."
+      },
+      {
+       "id": "x.1",
+       "en": "about",
+       "lv": "despre; aproximativ",
+       "ipa": "ăBAUT"
+      },
+      {
+       "id": "x.2",
+       "en": "teacher",
+       "lv": "profesor, profesoară",
+       "ipa": "TI:cia"
+      },
+      {
+       "id": "x.3",
+       "en": "banana",
+       "lv": "banană",
+       "ipa": "băNA:na"
+      },
+      {
+       "id": "x.4",
+       "en": "lemon",
+       "lv": "lămâie",
+       "ipa": "LEmăn"
+      },
+      {
+       "id": "x.5",
+       "en": "a cup of tea",
+       "lv": "o ceașcă de ceai",
+       "ipa": "ă kap ăv ti:"
+      },
+      {
+       "id": "x.6",
+       "lv": "Și cuvintele mici *a*, *the*, *of*, *to*, *and* se pronunță de obicei scurt și slab în propoziție."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "e",
+   "title": "Litera e mută de la sfârșitul cuvântului",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e.0",
+       "lv": "Litera e de la sfârșitul cuvântului de obicei nu se pronunță. Vocala dinaintea ei sună adesea la fel ca numele literei în alfabetul englez."
+      },
+      {
+       "id": "e.1",
+       "en": "hat — hate",
+       "lv": "pălărie — a urî",
+       "ipa": "hät — heit"
+      },
+      {
+       "id": "e.2",
+       "en": "win — wine",
+       "lv": "a câștiga — vin",
+       "ipa": "uin — uain"
+      },
+      {
+       "id": "e.3",
+       "en": "not — note",
+       "lv": "nu — notiță",
+       "ipa": "not — nout"
+      },
+      {
+       "id": "e.4",
+       "en": "cut — cute",
+       "lv": "a tăia — drăguț",
+       "ipa": "kat — kiu:t"
+      },
+      {
+       "id": "e.5",
+       "lv": "Există excepții: *come* (kam), *have* (häv), *give* (ghiv), *love* (lav)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "burti",
+   "title": "Cele mai frecvente grupuri de litere",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "b.1",
+       "en": "tree, read",
+       "lv": "copac, a citi — ee, ea",
+       "ipa": "tri:, ri:d"
+      },
+      {
+       "id": "b.2",
+       "en": "school, book",
+       "lv": "școală, carte — oo este lung sau scurt",
+       "ipa": "sku:l, buk"
+      },
+      {
+       "id": "b.3",
+       "en": "rain, day",
+       "lv": "ploaie, zi — ai, ay",
+       "ipa": "rein, dei"
+      },
+      {
+       "id": "b.4",
+       "en": "night, light",
+       "lv": "noapte, lumină — igh",
+       "ipa": "nait, lait"
+      },
+      {
+       "id": "b.5",
+       "en": "house, brown",
+       "lv": "casă, maro — ou, ow",
+       "ipa": "haus, braun"
+      },
+      {
+       "id": "b.6",
+       "en": "snow, boat",
+       "lv": "zăpadă, barcă — ow, oa",
+       "ipa": "snou, bout"
+      },
+      {
+       "id": "b.7",
+       "en": "draw, autumn",
+       "lv": "a desena, toamnă — aw, au",
+       "ipa": "dro:, O:tăm"
+      },
+      {
+       "id": "b.8",
+       "en": "bird, nurse",
+       "lv": "pasăre, asistentă medicală — ir, ur",
+       "ipa": "bă:d, nă:s"
+      },
+      {
+       "id": "b.9",
+       "lv": "Și aici există excepții: *bread* (bred) — pâine, *friend* (frend) — prieten."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "a",
+   "title": "Litera a în cuvintele *ask*, *bath*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.0",
+       "lv": "În mai multe cuvinte frecvente, în Marea Britanie se spune un a lung (a:), iar în SUA — un e foarte deschis (ä)."
+      },
+      {
+       "id": "a.1",
+       "en": "ask",
+       "lv": "a întreba",
+       "ipa": "a:sk"
+      },
+      {
+       "id": "a.2",
+       "en": "bath",
+       "lv": "baie, cadă",
+       "ipa": "ba:th"
+      },
+      {
+       "id": "a.3",
+       "en": "class",
+       "lv": "clasă",
+       "ipa": "kla:s"
+      },
+      {
+       "id": "a.4",
+       "en": "dance",
+       "lv": "a dansa",
+       "ipa": "da:ns"
+      },
+      {
+       "id": "a.5",
+       "en": "half",
+       "lv": "jumătate",
+       "ipa": "ha:f"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "uzsvars",
+   "title": "Unde cade accentul?",
+   "groups": [
+    {
+     "title": "1. Substantive și adjective cu două silabe",
+     "items": [
+      {
+       "id": "u1.0",
+       "lv": "Accentul este de obicei pe prima silabă, pe când în română cade adesea pe ultima sau pe penultima."
+      },
+      {
+       "id": "u1.1",
+       "en": "table",
+       "lv": "masă",
+       "ipa": "TEIbl"
+      },
+      {
+       "id": "u1.2",
+       "en": "garden",
+       "lv": "grădină",
+       "ipa": "GA:dăn"
+      },
+      {
+       "id": "u1.3",
+       "en": "happy",
+       "lv": "fericit",
+       "ipa": "HÄpi"
+      }
+     ]
+    },
+    {
+     "title": "2. Verbe cu două silabe",
+     "items": [
+      {
+       "id": "u2.0",
+       "lv": "Accentul este adesea pe a doua silabă, dar nu întotdeauna: *answer* și *listen* îl au pe prima."
+      },
+      {
+       "id": "u2.1",
+       "en": "begin",
+       "lv": "a începe",
+       "ipa": "biGHIN"
+      },
+      {
+       "id": "u2.2",
+       "en": "forget",
+       "lv": "a uita",
+       "ipa": "făGHET"
+      },
+      {
+       "id": "u2.3",
+       "en": "repeat",
+       "lv": "a repeta",
+       "ipa": "riPI:T"
+      }
+     ]
+    },
+    {
+     "title": "3. Cuvinte cu -tion și -ic",
+     "items": [
+      {
+       "id": "u3.0",
+       "lv": "Accentul este aproape întotdeauna chiar înaintea acestei terminații."
+      },
+      {
+       "id": "u3.1",
+       "en": "station",
+       "lv": "gară, stație",
+       "ipa": "STEIșn"
+      },
+      {
+       "id": "u3.2",
+       "en": "information",
+       "lv": "informație",
+       "ipa": "infăMEIșn"
+      },
+      {
+       "id": "u3.3",
+       "en": "music",
+       "lv": "muzică",
+       "ipa": "MIU:zik"
+      }
+     ]
+    },
+    {
+     "title": "4. Cuvinte compuse",
+     "items": [
+      {
+       "id": "u4.0",
+       "lv": "La substantivele formate din două cuvinte, accentul este de obicei pe prima parte."
+      },
+      {
+       "id": "u4.1",
+       "en": "bedroom",
+       "lv": "dormitor",
+       "ipa": "BEDru:m"
+      },
+      {
+       "id": "u4.2",
+       "en": "homework",
+       "lv": "temă pentru acasă",
+       "ipa": "HOUMuă:k"
+      }
+     ]
+    },
+    {
+     "title": "5. Accentul schimbă sensul",
+     "items": [
+      {
+       "id": "u5.1",
+       "en": "a present — to present",
+       "lv": "cadou — a prezenta, a înmâna",
+       "ipa": "ă PREznt — tu priZENT"
+      },
+      {
+       "id": "u5.2",
+       "en": "a record — to record",
+       "lv": "record; înregistrare — a înregistra",
+       "ipa": "ă REko:d — tu riKO:D"
+      },
+      {
+       "id": "u5.3",
+       "en": "thirteen — thirty",
+       "lv": "treisprezece — treizeci",
+       "ipa": "thă:TI:N — THĂ:ti"
+      },
+      {
+       "id": "u5.4",
+       "lv": "În engleză accentul nu se notează în scris, iar regulile au excepții. Învață accentul împreună cu cuvântul."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gbusa",
+   "title": "În Marea Britanie și în SUA",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "z.0",
+       "lv": "Cele mai importante diferențe dintre pronunția britanică și cea americană. Ambele sunt corecte, dar alege una."
+      },
+      {
+       "id": "z.1",
+       "en": "door",
+       "lv": "ușă: în Marea Britanie (do:), în SUA (do:r)"
+      },
+      {
+       "id": "z.2",
+       "en": "not",
+       "lv": "nu: în Marea Britanie (not), în SUA (na:t)"
+      },
+      {
+       "id": "z.3",
+       "en": "ask",
+       "lv": "a întreba: în Marea Britanie (a:sk), în SUA (äsk)"
+      },
+      {
+       "id": "z.4",
+       "en": "new",
+       "lv": "nou: în Marea Britanie (niu:), în SUA (nu:)"
+      },
+      {
+       "id": "z.5",
+       "en": "water",
+       "lv": "apă: în Marea Britanie (UO:ta), în SUA (UO:dăr)"
+      },
+      {
+       "id": "z.6",
+       "en": "tomato",
+       "lv": "roșie: în Marea Britanie (tăMA:tou), în SUA (tăMEIdou)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "lekcijas",
+   "title": "Note de pronunție la lecțiile 1 și 2",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "l.1",
+       "lv": "*come* (kam): litera o sună aici ca un a scurt, iar e de la sfârșit nu se pronunță."
+      },
+      {
+       "id": "l.2",
+       "lv": "*go* (gou), dar *do* (du:): o literă, două sunete."
+      },
+      {
+       "id": "l.3",
+       "lv": "*goes* (gouz), dar *does* (daz)."
+      },
+      {
+       "id": "l.4",
+       "lv": "*work* (uă:k): or după w sună adesea ca un ă lung (ă:)."
+      },
+      {
+       "id": "l.5",
+       "lv": "*ask* (a:sk) și *answer* (A:Nsa): a lung (a:). Litera w din cuvântul *answer* nu se pronunță."
+      },
+      {
+       "id": "l.6",
+       "lv": "*draw* (dro:): aw sună ca un o lung (o:)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kopsavilkums",
+   "title": "Rezumat",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s.1",
+       "lv": "Lungimea și sunetul vocalei schimbă sensul: *ship* — *sheep*, *man* — *men*."
+      },
+      {
+       "id": "s.2",
+       "lv": "Vocala neaccentuată se pronunță scurt și neclar: *about*, *teacher*."
+      },
+      {
+       "id": "s.3",
+       "lv": "Litera e mută de la sfârșit schimbă vocala dinainte: *hat* — *hate*."
+      },
+      {
+       "id": "s.4",
+       "lv": "La substantive accentul este mai des la început, la verbe adesea pe a doua silabă."
+      },
+      {
+       "id": "s.5",
+       "lv": "În Marea Britanie, r după o vocală nu se pronunță dacă nu urmează altă vocală: *car* (ka:), *door* (do:)."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

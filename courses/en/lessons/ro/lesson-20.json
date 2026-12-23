@@ -1,0 +1,950 @@
+{
+ "id": "lesson20",
+ "title": "Lecția 20",
+ "subtitle": "the house, etajele, made of (din ce), into / out of",
+ "intro": "A douăzecea lecție: casa, etajele, numeralele ordinale, materialul cu made of și cuvintele care exprimă timpul.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Text / Lectură",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "This house is tall.",
+       "lv": "Această casă este înaltă."
+      },
+      {
+       "id": "d.2",
+       "en": "It has four floors.",
+       "lv": "Ea are patru niveluri."
+      },
+      {
+       "id": "d.3",
+       "en": "There are windows and doors in the outside walls.",
+       "lv": "În zidurile exterioare sunt ferestre și uși."
+      },
+      {
+       "id": "d.4",
+       "en": "The outside walls are made of stone.",
+       "lv": "Zidurile exterioare sunt din piatră."
+      },
+      {
+       "id": "d.5",
+       "en": "The inside walls and the doors are made of wood.",
+       "lv": "Pereții interiori și ușile sunt din lemn."
+      },
+      {
+       "id": "d.6",
+       "en": "The windows are made of glass.",
+       "lv": "Ferestrele sunt din sticlă."
+      },
+      {
+       "id": "d.7",
+       "en": "There are ten flats in the house.",
+       "lv": "În casă sunt zece apartamente."
+      },
+      {
+       "id": "d.8",
+       "en": "Each flat has three rooms, a hall and a kitchen.",
+       "lv": "Fiecare apartament are trei camere, un hol și o bucătărie."
+      },
+      {
+       "id": "d.9",
+       "en": "Under the roof there is an attic.",
+       "lv": "Sub acoperiș este podul."
+      },
+      {
+       "id": "d.10",
+       "en": "Under the house there is a cellar.",
+       "lv": "Sub casă este pivnița."
+      },
+      {
+       "id": "d.11",
+       "en": "There are three chimneys on the roof.",
+       "lv": "Pe acoperiș sunt trei coșuri de fum."
+      },
+      {
+       "id": "d.12",
+       "en": "The chimney sweep is climbing onto the roof. He is cleaning the chimneys.",
+       "lv": "Coșarul urcă pe acoperiș. El curăță coșurile de fum."
+      },
+      {
+       "id": "d.13",
+       "en": "The city has many houses.",
+       "lv": "Orașul are multe case."
+      },
+      {
+       "id": "d.14",
+       "en": "There are many flats in the houses.",
+       "lv": "În case sunt multe apartamente."
+      },
+      {
+       "id": "d.15",
+       "en": "Many people live in the flats.",
+       "lv": "În apartamente locuiesc mulți oameni."
+      },
+      {
+       "id": "d.16",
+       "en": "All the people work.",
+       "lv": "Toți oamenii lucrează."
+      },
+      {
+       "id": "d.17",
+       "en": "All the people have to work.",
+       "lv": "Toți oamenii trebuie să lucreze."
+      },
+      {
+       "id": "d.18",
+       "en": "We live on the third floor.",
+       "lv": "Locuim la etajul al treilea."
+      },
+      {
+       "id": "d.19",
+       "en": "I have to carry the firewood up to the third floor.",
+       "lv": "Trebuie să duc lemnele la etajul al treilea."
+      },
+      {
+       "id": "d.20",
+       "en": "I am carrying the firewood to the kitchen.",
+       "lv": "Duc lemnele în bucătărie."
+      },
+      {
+       "id": "d.21",
+       "en": "I am putting the firewood into the stove.",
+       "lv": "Bag lemnele în sobă."
+      },
+      {
+       "id": "d.22",
+       "en": "I am lighting the firewood.",
+       "lv": "Aprind lemnele."
+      },
+      {
+       "id": "d.23",
+       "en": "Soon the firewood is burning with a clear, bright flame.",
+       "lv": "Curând lemnele ard cu o flacără luminoasă și strălucitoare."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Cuvinte",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "the house",
+       "lv": "casă",
+       "ipa": "dhă haus"
+      },
+      {
+       "id": "v.2",
+       "en": "the floor",
+       "lv": "etaj, nivel; podea",
+       "ipa": "dhă flo:"
+      },
+      {
+       "id": "v.3",
+       "en": "the stone wall",
+       "lv": "zid",
+       "ipa": "dhă stoun uo:l"
+      },
+      {
+       "id": "v.4",
+       "en": "the stone",
+       "lv": "piatră",
+       "ipa": "dhă stoun"
+      },
+      {
+       "id": "v.5",
+       "en": "the wood",
+       "lv": "lemn (material)",
+       "ipa": "dhă uud"
+      },
+      {
+       "id": "v.6",
+       "en": "the firewood",
+       "lv": "lemne de foc",
+       "ipa": "dhă FAIăuud"
+      },
+      {
+       "id": "v.7",
+       "en": "the glass",
+       "lv": "sticlă",
+       "ipa": "dhă gla:s"
+      },
+      {
+       "id": "v.8",
+       "en": "made of glass",
+       "lv": "din sticlă",
+       "ipa": "meid ov gla:s"
+      },
+      {
+       "id": "v.9",
+       "en": "the flat",
+       "lv": "apartament",
+       "ipa": "dhă flät"
+      },
+      {
+       "id": "v.10",
+       "en": "the hall",
+       "lv": "hol",
+       "ipa": "dhă ho:l"
+      },
+      {
+       "id": "v.11",
+       "en": "the kitchen",
+       "lv": "bucătărie",
+       "ipa": "dhă KIcin"
+      },
+      {
+       "id": "v.12",
+       "en": "the roof",
+       "lv": "acoperiș",
+       "ipa": "dhă ru:f"
+      },
+      {
+       "id": "v.13",
+       "en": "the attic",
+       "lv": "pod (sub acoperiș)",
+       "ipa": "dhi: ÄTik"
+      },
+      {
+       "id": "v.14",
+       "en": "the cellar",
+       "lv": "pivniță",
+       "ipa": "dhă SEla"
+      },
+      {
+       "id": "v.15",
+       "en": "the chimney",
+       "lv": "coș de fum",
+       "ipa": "dhă CIMni"
+      },
+      {
+       "id": "v.16",
+       "en": "the chimney sweep",
+       "lv": "coșar",
+       "ipa": "dhă CIMni sui:p"
+      },
+      {
+       "id": "v.17",
+       "en": "the city",
+       "lv": "oraș",
+       "ipa": "dhă SIti"
+      },
+      {
+       "id": "v.18",
+       "en": "live",
+       "lv": "a locui, a trăi",
+       "ipa": "liv"
+      },
+      {
+       "id": "v.19",
+       "en": "carry",
+       "lv": "a duce",
+       "ipa": "KÄri"
+      },
+      {
+       "id": "v.20",
+       "en": "climb",
+       "lv": "a urca",
+       "ipa": "klaim"
+      },
+      {
+       "id": "v.21",
+       "en": "put into",
+       "lv": "a pune înăuntru, a băga",
+       "ipa": "put INtu"
+      },
+      {
+       "id": "v.22",
+       "en": "the stove",
+       "lv": "sobă",
+       "ipa": "dhă stouv"
+      },
+      {
+       "id": "v.23",
+       "en": "light",
+       "lv": "a aprinde",
+       "ipa": "lait"
+      },
+      {
+       "id": "v.24",
+       "en": "soon",
+       "lv": "curând",
+       "ipa": "su:n"
+      },
+      {
+       "id": "v.25",
+       "en": "burn",
+       "lv": "a arde",
+       "ipa": "bă:n"
+      },
+      {
+       "id": "v.26",
+       "en": "the flame",
+       "lv": "flacără",
+       "ipa": "dhă fleim"
+      },
+      {
+       "id": "v.27",
+       "en": "clear",
+       "lv": "clar, luminos",
+       "ipa": "kli-a"
+      },
+      {
+       "id": "v.28",
+       "en": "bright",
+       "lv": "strălucitor, luminos",
+       "ipa": "brait"
+      },
+      {
+       "id": "v.29",
+       "en": "the door",
+       "lv": "ușă",
+       "ipa": "dhă do:"
+      },
+      {
+       "id": "v.30",
+       "en": "the window",
+       "lv": "fereastră",
+       "ipa": "dhă UINdou"
+      },
+      {
+       "id": "v.31",
+       "en": "the person, the people",
+       "lv": "om, oameni",
+       "ipa": "dhă PĂ:săn, dhă PI:pl"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatică",
+   "groups": [
+    {
+     "title": "Etajul și apartamentul",
+     "id": "g-stavs",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "În Marea Britanie etajele se numără ca în română: *the ground floor* este parterul, iar *the first floor* este etajul întâi. De aceea „etajul al treilea” este *the third floor*. În SUA numărătoarea începe de la parter, deci fiecare etaj are un număr mai mare cu unu."
+      },
+      {
+       "id": "g1.2",
+       "en": "We live on the third floor.",
+       "lv": "Locuim la etajul al treilea."
+      },
+      {
+       "id": "g1.3",
+       "en": "The flat has three rooms.",
+       "lv": "Apartamentul are trei camere."
+      },
+      {
+       "id": "g1.4",
+       "lv": "La etaj — *on*: *on the third floor*. În apartament — *in*: *in the flat*. *floor* înseamnă și „podea”."
+      }
+     ]
+    },
+    {
+     "title": "Numeralele ordinale",
+     "id": "g-karta",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Numeralul ordinal se formează de obicei cu -th: *four* → *fourth*. Primele trei trebuie învățate. În față stă de obicei *the*: *the second house* — a doua casă. Ele nu se schimbă după gen."
+      },
+      {
+       "id": "g2.2",
+       "en": "first",
+       "lv": "primul, prima"
+      },
+      {
+       "id": "g2.3",
+       "en": "second",
+       "lv": "al doilea, a doua"
+      },
+      {
+       "id": "g2.4",
+       "en": "third",
+       "lv": "al treilea, a treia"
+      },
+      {
+       "id": "g2.5",
+       "en": "fourth",
+       "lv": "al patrulea, a patra"
+      },
+      {
+       "id": "g2.6",
+       "en": "fifth",
+       "lv": "al cincilea, a cincea"
+      }
+     ]
+    },
+    {
+     "title": "Din ce? — *made of* + material",
+     "id": "g-de",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Materialul din care este făcut ceva se numește cu *made of*, fără articol. La întrebare, *of* rămâne la sfârșit: *What are the doors made of?* — Din ce sunt ușile?"
+      },
+      {
+       "id": "g3.2",
+       "en": "The outside walls are made of stone.",
+       "lv": "Zidurile exterioare sunt din piatră."
+      },
+      {
+       "id": "g3.3",
+       "en": "The doors are made of wood.",
+       "lv": "Ușile sunt din lemn."
+      },
+      {
+       "id": "g3.4",
+       "en": "The windows are made of glass.",
+       "lv": "Ferestrele sunt din sticlă."
+      },
+      {
+       "id": "g3.5",
+       "lv": "*wall* înseamnă și „perete”, și „zid”. Zidurile exterioare ale casei sunt *the outside walls*, iar un zid de piatră separat — *a stone wall*."
+      }
+     ]
+    },
+    {
+     "title": "Când? — cuvinte care exprimă timpul",
+     "id": "g-kad",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "În engleză, „când?” este *when?*. Cuvântul *ago* (acum, în urmă cu) stă după timp, nu înaintea lui. Cuvinte folosite des pentru timp:"
+      },
+      {
+       "id": "g4.2",
+       "en": "during the day",
+       "lv": "ziua"
+      },
+      {
+       "id": "g4.3",
+       "en": "at night",
+       "lv": "noaptea"
+      },
+      {
+       "id": "g4.4",
+       "en": "in summer",
+       "lv": "vara"
+      },
+      {
+       "id": "g4.5",
+       "en": "in January",
+       "lv": "în ianuarie"
+      },
+      {
+       "id": "g4.6",
+       "en": "three days ago",
+       "lv": "acum trei zile"
+      }
+     ]
+    },
+    {
+     "title": "*into*, *onto*, *out of*",
+     "id": "g-al",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Unde? — *in* (în) și *on* (pe). Încotro? — *into* și *onto*. „Afară din” este *out of*."
+      },
+      {
+       "id": "g5.2",
+       "en": "He is climbing onto the roof.",
+       "lv": "El urcă pe acoperiș. (încotro?)"
+      },
+      {
+       "id": "g5.3",
+       "en": "He is standing on the roof.",
+       "lv": "El stă pe acoperiș. (unde?)"
+      },
+      {
+       "id": "g5.4",
+       "en": "into the kitchen, out of the house",
+       "lv": "în bucătărie (încotro?), afară din casă"
+      },
+      {
+       "id": "g5.5",
+       "en": "in the flat",
+       "lv": "în apartament (unde?)"
+      }
+     ]
+    },
+    {
+     "title": "Substantiv + substantiv",
+     "id": "g-salikt",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "În engleză, două substantive se pun adesea unul lângă altul. Cuvântul principal este ultimul, iar primul arată cum este el. Unele se scriu separat, altele — împreună."
+      },
+      {
+       "id": "g6.2",
+       "en": "the kitchen door",
+       "lv": "ușa bucătăriei"
+      },
+      {
+       "id": "g6.3",
+       "en": "the stone house",
+       "lv": "casă de piatră"
+      },
+      {
+       "id": "g6.4",
+       "en": "the chimney sweep",
+       "lv": "coșar"
+      },
+      {
+       "id": "g6.5",
+       "en": "the fire + the wood = the firewood",
+       "lv": "lemne de foc"
+      }
+     ]
+    },
+    {
+     "title": "*light* — a aprinde",
+     "id": "g-encender",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Cuvântul *light* are mai multe sensuri: „a aprinde”, „lumină” și „ușor” sau „luminos, deschis”. Sensul se înțelege din propoziție."
+      },
+      {
+       "id": "g7.1",
+       "en": "I light",
+       "lv": "eu aprind"
+      },
+      {
+       "id": "g7.2",
+       "en": "you light",
+       "lv": "tu aprinzi"
+      },
+      {
+       "id": "g7.3",
+       "en": "he / she lights",
+       "lv": "el / ea aprinde"
+      },
+      {
+       "id": "g7.4",
+       "en": "we light",
+       "lv": "noi aprindem"
+      },
+      {
+       "id": "g7.5",
+       "en": "you light",
+       "lv": "voi aprindeți"
+      },
+      {
+       "id": "g7.6",
+       "en": "they light",
+       "lv": "ei / ele aprind"
+      }
+     ]
+    },
+    {
+     "title": "*carry* și *climb*",
+     "id": "g-subir",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "*carry* — a duce, *climb* — a urca. Dacă duci ceva în sus, adaugi *up*. După *he* și *she*: *he carries* (y → ies), *he climbs*."
+      },
+      {
+       "id": "g8.2",
+       "en": "I am carrying the firewood up to the third floor.",
+       "lv": "Duc lemnele sus, la etajul al treilea."
+      },
+      {
+       "id": "g8.3",
+       "en": "The chimney sweep is climbing onto the roof.",
+       "lv": "Coșarul urcă pe acoperiș."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronunție",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Litera b de la sfârșitul cuvântului *climb* nu se pronunță: (klaim)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Literele oo se pronunță când lung, când scurt: *roof* (ru:f), *soon* (su:n), dar *wood* (uud)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Literele tch sună ca ci din „ciocan”, iar ch sună de obicei la fel: *chimney* (CIMni), *kitchen* (KIcin)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Literele gh din cuvintele *light* (lait) și *bright* (brait) nu se pronunță."
+      },
+      {
+       "id": "i.5",
+       "lv": "În cuvintele *door* (do:) și *floor* (flo:), literele oo se pronunță ca un o lung (o:), iar r nu se pronunță în Marea Britanie."
+      },
+      {
+       "id": "i.6",
+       "lv": "În cuvântul *live*, i este scurt, iar e de la sfârșit nu se pronunță: (liv)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Exercițiu",
+   "intro": "Unde? — *in* sau *on*, încotro? — *into*. Ține minte: *in front of*, dar *under* și *cross* sunt fără *of*.",
+   "groups": [
+    {
+     "title": "Completează cu *in*, *on*, *into*, *of* sau *the*",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "en": "The wolf lives ... the forest.",
+       "answer": "The wolf lives in the forest."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "en": "This man lives ... the house.",
+       "answer": "This man lives in the house."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "en": "The chimney sweep is standing ... the roof.",
+       "answer": "The chimney sweep is standing on the roof."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "en": "The farmer works ... the field.",
+       "answer": "The farmer works in the field."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "en": "The farmer is working ... the meadow.",
+       "answer": "The farmer is working in the meadow."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "en": "The woodcutter is sawing the wood ... the barn.",
+       "answer": "The woodcutter is sawing the wood in the barn."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "en": "The pupil is putting the glass ... the table.",
+       "answer": "The pupil is putting the glass on the table."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "en": "The hunter is going ... the forest.",
+       "answer": "The hunter is going into the forest."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "en": "The cat is crawling under ... bench.",
+       "answer": "The cat is crawling under the bench."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "en": "The ball is rolling under ... wardrobe.",
+       "answer": "The ball is rolling under the wardrobe."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "en": "This man is crossing ... bridge.",
+       "answer": "This man is crossing the bridge."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "en": "That man is standing under ... bridge.",
+       "answer": "That man is standing under the bridge."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "en": "There is a mirror ... the wall.",
+       "answer": "There is a mirror on the wall."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "en": "The brother is putting the vase in front ... the mirror.",
+       "answer": "The brother is putting the vase in front of the mirror."
+      },
+      {
+       "id": "f.15",
+       "type": "fill",
+       "en": "The child likes running ... the street.",
+       "answer": "The child likes running into the street."
+      },
+      {
+       "id": "f.16",
+       "type": "fill",
+       "en": "The child likes playing ... the street.",
+       "answer": "The child likes playing in the street."
+      },
+      {
+       "id": "f.17",
+       "type": "fill",
+       "en": "The child likes playing ... the garden.",
+       "answer": "The child likes playing in the garden."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Tradu",
+   "intro": "Spune în engleză. Pe cartonaș apare apoi răspunsul.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Ce este înalt?",
+       "en": "What is tall?",
+       "also": [
+        "What's tall?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Câte niveluri are casa?",
+       "en": "How many floors does the house have?",
+       "also": [
+        "How many floors has the house got?",
+        "How many floors are there in the house?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Unde sunt ferestrele și ușile?",
+       "en": "Where are the windows and doors?",
+       "also": [
+        "Where are the windows and the doors?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Din ce sunt zidurile exterioare?",
+       "en": "What are the outside walls made of?",
+       "also": [
+        "What are the walls made of?",
+        "What are the stone walls made of?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Din ce sunt ușile?",
+       "en": "What are the doors made of?",
+       "also": [
+        "What is the door made of?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Din ce sunt ferestrele?",
+       "en": "What are the windows made of?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Unde sunt zece apartamente?",
+       "en": "Where are there ten flats?",
+       "also": [
+        "Where are the ten flats?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Ce este în fiecare apartament?",
+       "en": "What is there in each flat?",
+       "also": [
+        "What is in each flat?",
+        "What does each flat have?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Unde este pivnița?",
+       "en": "Where is the cellar?",
+       "also": [
+        "Where's the cellar?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Unde este podul?",
+       "en": "Where is the attic?",
+       "also": [
+        "Where's the attic?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Unde sunt trei coșuri de fum?",
+       "en": "Where are there three chimneys?",
+       "also": [
+        "Where are the three chimneys?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Încotro urcă coșarul?",
+       "en": "Where is the chimney sweep climbing?",
+       "also": [
+        "Where is the chimney sweep climbing to?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Unde stă el?",
+       "en": "Where is he standing?",
+       "also": [
+        "Where's he standing?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Ce face el?",
+       "en": "What is he doing?",
+       "also": [
+        "What's he doing?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Ce are orașul?",
+       "en": "What does the city have?",
+       "also": [
+        "What is there in the city?",
+        "What has the city got?",
+        "What is in the city?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Unde sunt multe apartamente?",
+       "en": "Where are there many flats?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Unde locuiesc mulți oameni?",
+       "en": "Where do many people live?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Cine lucrează?",
+       "en": "Who works?",
+       "also": [
+        "Who is working?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Cine trebuie să lucreze?",
+       "en": "Who has to work?",
+       "also": [
+        "Who must work?"
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "La ce etaj locuiești?",
+       "en": "Which floor do you live on?",
+       "also": [
+        "What floor do you live on?"
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Încotro trebuie să duci lemnele?",
+       "en": "Where do you have to carry the firewood?",
+       "also": [
+        "Where do you have to carry the firewood to?",
+        "Where must you carry the firewood?"
+       ]
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Încotro bagi lemnele?",
+       "en": "Where are you putting the firewood?",
+       "also": [
+        "Where do you put the firewood?"
+       ]
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Ce aprinzi?",
+       "en": "What are you lighting?",
+       "also": [
+        "What do you light?"
+       ]
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Ce arde cu o flacără luminoasă?",
+       "en": "What is burning brightly?",
+       "also": [
+        "What burns brightly?"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

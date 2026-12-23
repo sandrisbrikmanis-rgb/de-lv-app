@@ -1,0 +1,573 @@
+{
+ "id": "lesson5",
+ "title": "Lecția 5",
+ "subtitle": "Who?, him și her, sit și un singur cuvânt pentru ambele genuri",
+ "intro": "A cincea lecție: întrebarea who?, cuvintele him și her, a sta jos și un singur cuvânt pentru profesor și profesoară.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialoguri / propoziții",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Who is sitting and asking? The teacher is sitting and asking.",
+       "lv": "Cine stă jos și întreabă? Profesorul stă jos și întreabă."
+      },
+      {
+       "id": "d.2",
+       "en": "Who is standing and answering? The pupil is standing and answering.",
+       "lv": "Cine stă în picioare și răspunde? Elevul stă în picioare și răspunde."
+      },
+      {
+       "id": "d.3",
+       "en": "How is the pupil answering? The pupil is answering well.",
+       "lv": "Cum răspunde elevul? Elevul răspunde bine."
+      },
+      {
+       "id": "d.4",
+       "en": "Who is the teacher praising? The teacher is praising the pupil.",
+       "lv": "Pe cine laudă profesorul? Profesorul îl laudă pe elev."
+      },
+      {
+       "id": "d.5",
+       "en": "What is the pupil like? The pupil is small.",
+       "lv": "Cum este elevul? Elevul este mic."
+      },
+      {
+       "id": "d.6",
+       "en": "Is the pupil small or big? He is small.",
+       "lv": "Elevul este mic sau mare? Este mic."
+      },
+      {
+       "id": "d.7",
+       "en": "Who is the teacher asking? She is asking the pupil.",
+       "lv": "Pe cine întreabă profesoara? Ea o întreabă pe elevă."
+      },
+      {
+       "id": "d.8",
+       "en": "How is the pupil answering? She is answering badly.",
+       "lv": "Cum răspunde eleva? Ea răspunde prost."
+      },
+      {
+       "id": "d.9",
+       "en": "What is the teacher doing? She is scolding the pupil.",
+       "lv": "Ce face profesoara? O ceartă pe elevă."
+      },
+      {
+       "id": "d.10",
+       "en": "The pupil is not small; she is big.",
+       "lv": "Eleva nu este mică, este mare."
+      },
+      {
+       "id": "d.11",
+       "en": "A child is playing. The child is good.",
+       "lv": "Un copil se joacă. Copilul este ascultător."
+      },
+      {
+       "id": "d.12",
+       "en": "The mother loves the child. The father praises the child.",
+       "lv": "Mama iubește copilul. Tatăl laudă copilul."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Cuvinte",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "sit",
+       "lv": "a sta jos, a ședea",
+       "ipa": "sit"
+      },
+      {
+       "id": "v.2",
+       "en": "ask",
+       "lv": "a întreba",
+       "ipa": "a:sk"
+      },
+      {
+       "id": "v.3",
+       "en": "the teacher",
+       "lv": "profesor, profesoară",
+       "ipa": "dhă TI:cia"
+      },
+      {
+       "id": "v.4",
+       "en": "well",
+       "lv": "bine",
+       "ipa": "uel"
+      },
+      {
+       "id": "v.5",
+       "en": "who?",
+       "lv": "cine? pe cine? cui? (despre oameni)",
+       "ipa": "hu:"
+      },
+      {
+       "id": "v.6",
+       "en": "praise",
+       "lv": "a lăuda",
+       "ipa": "preiz"
+      },
+      {
+       "id": "v.7",
+       "en": "the pupil",
+       "lv": "elev, elevă",
+       "ipa": "dhă PIU:pl"
+      },
+      {
+       "id": "v.8",
+       "en": "small",
+       "lv": "mic",
+       "ipa": "smo:l"
+      },
+      {
+       "id": "v.9",
+       "en": "big",
+       "lv": "mare",
+       "ipa": "big"
+      },
+      {
+       "id": "v.10",
+       "en": "him",
+       "lv": "îl, pe el, lui (despre un bărbat sau un băiat)",
+       "ipa": "him"
+      },
+      {
+       "id": "v.11",
+       "en": "her",
+       "lv": "o, pe ea, ei (despre o femeie sau o fată)",
+       "ipa": "hă:"
+      },
+      {
+       "id": "v.12",
+       "en": "badly",
+       "lv": "rău, prost",
+       "ipa": "BÄDli"
+      },
+      {
+       "id": "v.13",
+       "en": "scold",
+       "lv": "a certa",
+       "ipa": "skould"
+      },
+      {
+       "id": "v.14",
+       "en": "or",
+       "lv": "sau",
+       "ipa": "o:"
+      },
+      {
+       "id": "v.15",
+       "en": "the child",
+       "lv": "copil",
+       "ipa": "dhă ciaild"
+      },
+      {
+       "id": "v.16",
+       "en": "good",
+       "lv": "bun; ascultător",
+       "ipa": "gud"
+      },
+      {
+       "id": "v.17",
+       "en": "the mother",
+       "lv": "mamă",
+       "ipa": "dhă MAdha"
+      },
+      {
+       "id": "v.18",
+       "en": "love",
+       "lv": "a iubi",
+       "ipa": "lav"
+      },
+      {
+       "id": "v.19",
+       "en": "the father",
+       "lv": "tată",
+       "ipa": "dhă FA:dha"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronunție",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "La substantivele de două silabe se accentuează de obicei prima silabă: *teacher* (TI:cia), *pupil* (PIU:pl), *mother* (MAdha)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Literele ch nu se citesc ca în română, ci de obicei ca în „ciocan”: *teacher* (TI:cia), *child* (ciaild)."
+      },
+      {
+       "id": "i.3",
+       "lv": "În cuvintele *mother* și *father*, literele th se pronunță cu voce: (MAdha), (FA:dha). Terminația -er este în pronunția britanică o vocală scurtă, neaccentuată, fără r."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatică",
+   "groups": [
+    {
+     "title": "1. Cine? Pe cine? Cui?",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "În română, subiectul răspunde la întrebarea cine? sau ce?, iar complementul — la pe cine?, ce? sau cui?."
+      },
+      {
+       "id": "g1.2",
+       "lv": "În engleză, în toate aceste cazuri, despre oameni se întreabă *who?*, iar despre lucruri — *what?*. În limba scrisă oficială, în loc de „pe cine?” și „cui?” poate apărea și *whom?*."
+      },
+      {
+       "id": "g1.3",
+       "en": "Who is asking? — The teacher.",
+       "lv": "Cine întreabă? — Profesorul."
+      },
+      {
+       "id": "g1.4",
+       "en": "Who is the teacher praising? — The pupil.",
+       "lv": "Pe cine laudă profesorul? — Pe elev."
+      },
+      {
+       "id": "g1.5",
+       "en": "What is the teacher taking? — A book.",
+       "lv": "Ce ia profesorul? — O carte."
+      },
+      {
+       "id": "g1.6",
+       "lv": "Diferența o arată ordinea cuvintelor. Dacă *who* înseamnă „cine?”, verbul urmează imediat. Dacă *who* înseamnă „pe cine?” sau „cui?”, este nevoie de *is*, *are*, *do* sau *does* și apoi de persoană."
+      },
+      {
+       "id": "g1.7",
+       "en": "Who loves the child? — The mother.",
+       "lv": "Cine iubește copilul? — Mama."
+      },
+      {
+       "id": "g1.8",
+       "en": "Who does the mother love? — The child.",
+       "lv": "Pe cine iubește mama? — Pe copil."
+      }
+     ]
+    },
+    {
+     "title": "2. *him*, *her*, *it*",
+     "id": "g-him",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Substantivul nu se schimbă după verb, dar cuvintele *he* și *she* se schimbă: *he* → *him*, *she* → *her*. Pentru un lucru se spune și aici *it*."
+      },
+      {
+       "id": "g2.2",
+       "en": "The father praises him.",
+       "lv": "Tatăl îl laudă. (pe băiat)"
+      },
+      {
+       "id": "g2.3",
+       "en": "The mother loves her.",
+       "lv": "Mama o iubește. (pe fată)"
+      },
+      {
+       "id": "g2.4",
+       "en": "The father takes it.",
+       "lv": "Tatăl o ia. (cartea)"
+      }
+     ]
+    },
+    {
+     "title": "3. *sit* — a sta jos",
+     "id": "g-sent",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "I sit",
+       "lv": "eu stau jos"
+      },
+      {
+       "id": "g3.2",
+       "en": "you sit",
+       "lv": "tu stai jos"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she sits",
+       "lv": "el / ea stă jos"
+      },
+      {
+       "id": "g3.4",
+       "en": "we sit",
+       "lv": "noi stăm jos"
+      },
+      {
+       "id": "g3.5",
+       "en": "you sit",
+       "lv": "voi stați jos"
+      },
+      {
+       "id": "g3.6",
+       "en": "they sit",
+       "lv": "ei / ele stau jos"
+      },
+      {
+       "id": "g3.7",
+       "lv": "Dacă cineva stă jos chiar acum, se spune: *I am sitting*, *she is sitting*. Înainte de -ing se scriu doi t."
+      }
+     ]
+    },
+    {
+     "title": "4. *ask* — a întreba",
+     "id": "g-ask",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "În română întrebi pe cineva. În engleză persoana se pune imediat după *ask*, fără *to*."
+      },
+      {
+       "id": "g4.2",
+       "en": "Who is the teacher asking?",
+       "lv": "Pe cine întreabă profesorul?"
+      },
+      {
+       "id": "g4.3",
+       "en": "The teacher is asking the pupil.",
+       "lv": "Profesorul îl întreabă pe elev."
+      }
+     ]
+    },
+    {
+     "title": "5. Un singur cuvânt pentru ambele genuri",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Multe cuvinte care numesc persoane au o singură formă pentru bărbați și femei. Despre cine este vorba se înțelege din *he* sau *she*."
+      },
+      {
+       "id": "g5.2",
+       "en": "the teacher",
+       "lv": "profesor, profesoară"
+      },
+      {
+       "id": "g5.3",
+       "en": "the pupil",
+       "lv": "elev, elevă"
+      },
+      {
+       "id": "g5.4",
+       "en": "the boy, the girl",
+       "lv": "băiatul, fata — aici cuvintele sunt diferite"
+      }
+     ]
+    },
+    {
+     "title": "6. *well* și *good*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*well* și *badly* răspund la întrebarea cum? despre o acțiune: *She answers well.* — Ea răspunde bine. *good* și *bad* arată cum este cineva sau ceva: *a good pupil* — un elev bun."
+      },
+      {
+       "id": "g6.2",
+       "lv": "Despre un copil, *good* înseamnă și „ascultător”. Se poate spune și *well-behaved* — cuminte, bine-crescut."
+      }
+     ]
+    },
+    {
+     "title": "7. Ordinea cuvintelor",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Într-o propoziție enunțiativă, ordinea este de obicei: subiect — verb — restul. Cuvântul *then* se poate pune la începutul propoziției sau înaintea verbului."
+      },
+      {
+       "id": "g7.2",
+       "en": "Then the girl goes out and works.",
+       "lv": "Apoi fata iese afară și lucrează."
+      },
+      {
+       "id": "g7.3",
+       "en": "The girl then goes out and works.",
+       "lv": "Fata iese apoi afară și lucrează."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Tradu",
+   "intro": "Spune în engleză. Pe cartonaș apare apoi răspunsul.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Pe cine iubește tatăl?",
+       "en": "Who does the father love?",
+       "also": [
+        "Whom does the father love?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Pe cine laudă profesoara?",
+       "en": "Who is the teacher praising?",
+       "also": [
+        "Whom is the teacher praising?",
+        "Who's the teacher praising?",
+        "Who does the teacher praise?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Ce iei?",
+       "en": "What are you taking?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Pe cine întrebi?",
+       "en": "Who are you asking?",
+       "also": [
+        "Whom are you asking?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Pe cine ceartă profesorul?",
+       "en": "Who is the teacher scolding?",
+       "also": [
+        "Whom is the teacher scolding?",
+        "Who's the teacher scolding?",
+        "Who does the teacher scold?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Profesorul îl întreabă pe elev.",
+       "en": "The teacher is asking the pupil.",
+       "also": [
+        "The teacher asks the pupil."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Cum răspunde elevul?",
+       "en": "How is the pupil answering?",
+       "also": [
+        "How does the pupil answer?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Elevul răspunde prost.",
+       "en": "The pupil is answering badly.",
+       "also": [
+        "The pupil answers badly."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Eleva răspunde prost?",
+       "en": "Is the pupil answering badly?",
+       "also": [
+        "Does the pupil answer badly?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Nu, eleva nu răspunde prost, ea răspunde bine.",
+       "en": "No, the pupil is not answering badly; she is answering well.",
+       "also": [
+        "No, the pupil isn't answering badly; she's answering well."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Fata ia pixul, creionul și cuțitul.",
+       "en": "The girl is taking the pen, the pencil and the knife.",
+       "also": [
+        "The girl is taking a pen, a pencil and a knife.",
+        "The girl takes the pen, the pencil and the knife."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Ea pune jos cuțitul și pixul.",
+       "en": "She is putting down the knife and the pen.",
+       "also": [
+        "She's putting down the knife and the pen.",
+        "She is putting the knife and the pen down.",
+        "She puts down the knife and the pen."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Fata iese afară și lucrează.",
+       "en": "The girl goes out and works.",
+       "also": [
+        "The girl is going out and working.",
+        "The girl goes outside and works."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Cum este copilul?",
+       "en": "What is the child like?",
+       "also": [
+        "What's the child like?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Copilul este ascultător.",
+       "en": "The child is good.",
+       "also": [
+        "The child is well-behaved."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Tatăl și mama iubesc copilul.",
+       "en": "The father and the mother love the child.",
+       "also": [
+        "The father and mother love the child."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

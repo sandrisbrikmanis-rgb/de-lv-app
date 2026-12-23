@@ -1,0 +1,925 @@
+{
+ "id": "lesson6",
+ "title": "Lecția 6",
+ "subtitle": "Numeralele, pluralul și formele de plural ale substantivelor",
+ "intro": "A șasea lecție: numeralele, pluralul, diftongii și formele de plural ale substantivelor.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialoguri / propoziții",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "There is a pencil here.",
+       "lv": "Aici se află un creion."
+      },
+      {
+       "id": "d.2",
+       "en": "There are some knives there.",
+       "lv": "Acolo se află câteva cuțite."
+      },
+      {
+       "id": "d.3",
+       "en": "Edward takes one knife, two knives, three knives.",
+       "lv": "Edward ia un cuțit, două cuțite, trei cuțite."
+      },
+      {
+       "id": "d.4",
+       "en": "He puts the knives down again.",
+       "lv": "El pune jos cuțitele din nou."
+      },
+      {
+       "id": "d.5",
+       "en": "All the knives are sharp.",
+       "lv": "Toate cuțitele sunt ascuțite."
+      },
+      {
+       "id": "d.6",
+       "en": "Then he takes a knife again.",
+       "lv": "Apoi el ia din nou un cuțit."
+      },
+      {
+       "id": "d.7",
+       "en": "He opens the penknife.",
+       "lv": "El deschide briceagul."
+      },
+      {
+       "id": "d.8",
+       "en": "He takes the pencil.",
+       "lv": "El ia creionul."
+      },
+      {
+       "id": "d.9",
+       "en": "He sharpens the pencil.",
+       "lv": "El ascute creionul."
+      },
+      {
+       "id": "d.10",
+       "en": "He puts down the penknife.",
+       "lv": "El pune jos briceagul."
+      },
+      {
+       "id": "d.11",
+       "en": "He sits down and draws.",
+       "lv": "El se așază și desenează."
+      },
+      {
+       "id": "d.12",
+       "en": "What is he drawing? He is drawing a key.",
+       "lv": "Ce desenează? Desenează o cheie."
+      },
+      {
+       "id": "d.13",
+       "en": "Grace is drawing a window and a board.",
+       "lv": "Grace desenează o fereastră și o tablă."
+      },
+      {
+       "id": "d.14",
+       "en": "Anna is drawing a garden.",
+       "lv": "Anna desenează o grădină."
+      },
+      {
+       "id": "d.15",
+       "en": "There are four spoons here.",
+       "lv": "Aici sunt patru linguri."
+      },
+      {
+       "id": "d.16",
+       "en": "There are five needles there.",
+       "lv": "Acolo sunt cinci ace."
+      },
+      {
+       "id": "d.17",
+       "en": "Grace comes and counts the spoons: there is one spoon; there are two, three, four spoons.",
+       "lv": "Grace vine și numără lingurile: este o lingură; sunt două, trei, patru linguri."
+      },
+      {
+       "id": "d.18",
+       "en": "Anna counts the needles: there is one needle; there are two, three, four, five needles.",
+       "lv": "Anna numără acele: este un ac; sunt două, trei, patru, cinci ace."
+      },
+      {
+       "id": "d.19",
+       "en": "How many needles are there here? There is one needle here. There are two, three, four needles there.",
+       "lv": "Câte ace sunt aici? Aici este un ac. Acolo sunt două, trei, patru ace."
+      },
+      {
+       "id": "d.20",
+       "en": "There are five keys here. There are six spoons there.",
+       "lv": "Aici sunt cinci chei. Acolo sunt șase linguri."
+      },
+      {
+       "id": "d.21",
+       "en": "What is this? This is a hammer. These are five hammers.",
+       "lv": "Ce este acesta? Acesta este un ciocan. Acestea sunt cinci ciocane."
+      },
+      {
+       "id": "d.22",
+       "en": "This is a lid. These are six lids.",
+       "lv": "Acesta este un capac. Acestea sunt șase capace."
+      },
+      {
+       "id": "d.23",
+       "en": "This is a bucket. These are seven buckets.",
+       "lv": "Aceasta este o găleată. Acestea sunt șapte găleți."
+      },
+      {
+       "id": "d.24",
+       "en": "This is a plate. These are eight plates.",
+       "lv": "Aceasta este o farfurie. Acestea sunt opt farfurii."
+      },
+      {
+       "id": "d.25",
+       "en": "This is a car. These are nine cars.",
+       "lv": "Aceasta este o mașină. Acestea sunt nouă mașini."
+      },
+      {
+       "id": "d.26",
+       "en": "This is a sledge. These are ten sledges.",
+       "lv": "Aceasta este o sanie. Acestea sunt zece sănii."
+      },
+      {
+       "id": "d.27",
+       "en": "What are the things like?",
+       "lv": "Cum sunt lucrurile?"
+      },
+      {
+       "id": "d.28",
+       "en": "The hammer is small. The hammers are small.",
+       "lv": "Ciocanul este mic. Ciocanele sunt mici."
+      },
+      {
+       "id": "d.29",
+       "en": "The lid is big. The lids are big.",
+       "lv": "Capacul este mare. Capacele sunt mari."
+      },
+      {
+       "id": "d.30",
+       "en": "The bucket is full. The buckets are full.",
+       "lv": "Găleata este plină. Gălețile sunt pline."
+      },
+      {
+       "id": "d.31",
+       "en": "The plate is empty. The plates are empty.",
+       "lv": "Farfuria este goală. Farfuriile sunt goale."
+      },
+      {
+       "id": "d.32",
+       "en": "The car is heavy. The cars are heavy.",
+       "lv": "Mașina este grea. Mașinile sunt grele."
+      },
+      {
+       "id": "d.33",
+       "en": "The sledge is light. The sledges are light.",
+       "lv": "Sania este ușoară. Săniile sunt ușoare."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Cuvinte",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "there is, there are",
+       "lv": "este, se află",
+       "ipa": "dhe-ar iz, dhe-ar a:"
+      },
+      {
+       "id": "v.3",
+       "en": "some",
+       "lv": "câțiva, câteva",
+       "ipa": "sam"
+      },
+      {
+       "id": "v.4",
+       "en": "put down",
+       "lv": "a pune jos",
+       "ipa": "put daun"
+      },
+      {
+       "id": "v.5",
+       "en": "again",
+       "lv": "din nou",
+       "ipa": "ăGHEN"
+      },
+      {
+       "id": "v.6",
+       "en": "open",
+       "lv": "a deschide",
+       "ipa": "OUpăn"
+      },
+      {
+       "id": "v.7",
+       "en": "the penknife",
+       "lv": "briceag",
+       "ipa": "dhă PENnaif"
+      },
+      {
+       "id": "v.8",
+       "en": "sharpen",
+       "lv": "a ascuți",
+       "ipa": "ȘA:păn"
+      },
+      {
+       "id": "v.9",
+       "en": "he sharpens",
+       "lv": "el ascute",
+       "ipa": "hi: ȘA:pănz"
+      },
+      {
+       "id": "v.10",
+       "en": "sit down",
+       "lv": "a se așeza",
+       "ipa": "sit daun"
+      },
+      {
+       "id": "v.11",
+       "en": "sits down",
+       "lv": "se așază",
+       "ipa": "sits daun"
+      },
+      {
+       "id": "v.12",
+       "en": "the key",
+       "lv": "cheie",
+       "ipa": "dhă ki:"
+      },
+      {
+       "id": "v.13",
+       "en": "the window",
+       "lv": "fereastră",
+       "ipa": "dhă UINdou"
+      },
+      {
+       "id": "v.14",
+       "en": "the board",
+       "lv": "tablă",
+       "ipa": "dhă bo:d"
+      },
+      {
+       "id": "v.15",
+       "en": "the garden",
+       "lv": "grădină",
+       "ipa": "dhă GA:dăn"
+      },
+      {
+       "id": "v.16",
+       "en": "the spoon",
+       "lv": "lingură",
+       "ipa": "dhă spu:n"
+      },
+      {
+       "id": "v.17",
+       "en": "count",
+       "lv": "a număra",
+       "ipa": "kaunt"
+      },
+      {
+       "id": "v.18",
+       "en": "the needle",
+       "lv": "ac",
+       "ipa": "dhă NI:dl"
+      },
+      {
+       "id": "v.19",
+       "en": "what is this?",
+       "lv": "ce este asta?",
+       "ipa": "uot iz dhis"
+      },
+      {
+       "id": "v.20",
+       "en": "the hammer",
+       "lv": "ciocan",
+       "ipa": "dhă HÄma"
+      },
+      {
+       "id": "v.21",
+       "en": "the hammers",
+       "lv": "ciocane",
+       "ipa": "dhă HÄmaz"
+      },
+      {
+       "id": "v.22",
+       "en": "the lid",
+       "lv": "capac",
+       "ipa": "dhă lid"
+      },
+      {
+       "id": "v.23",
+       "en": "the plate",
+       "lv": "farfurie",
+       "ipa": "dhă pleit"
+      },
+      {
+       "id": "v.24",
+       "en": "the car",
+       "lv": "mașină",
+       "ipa": "dhă ka:"
+      },
+      {
+       "id": "v.25",
+       "en": "the sledge",
+       "lv": "sanie",
+       "ipa": "dhă slegi"
+      },
+      {
+       "id": "v.26",
+       "en": "the thing",
+       "lv": "lucru",
+       "ipa": "dhă thing"
+      },
+      {
+       "id": "v.27",
+       "en": "the things",
+       "lv": "lucruri",
+       "ipa": "dhă thingz"
+      },
+      {
+       "id": "v.28",
+       "en": "what are the things like?",
+       "lv": "cum sunt lucrurile?",
+       "ipa": "uot a: dhă thingz laik"
+      },
+      {
+       "id": "v.29",
+       "en": "full",
+       "lv": "plin",
+       "ipa": "ful"
+      },
+      {
+       "id": "v.30",
+       "en": "empty",
+       "lv": "gol",
+       "ipa": "EMPti"
+      },
+      {
+       "id": "v.31",
+       "en": "heavy",
+       "lv": "greu",
+       "ipa": "HEvi"
+      },
+      {
+       "id": "v.32",
+       "en": "light",
+       "lv": "ușor",
+       "ipa": "lait"
+      },
+      {
+       "id": "v.33",
+       "en": "the bucket",
+       "lv": "găleată",
+       "ipa": "dhă BAkit"
+      },
+      {
+       "id": "v.34",
+       "en": "how many?",
+       "lv": "câți?, câte?",
+       "ipa": "hau MEni"
+      },
+      {
+       "id": "v.35",
+       "en": "how many needles?",
+       "lv": "câte ace?",
+       "ipa": "hau MEni NI:dlz"
+      },
+      {
+       "id": "v.36",
+       "en": "here, there",
+       "lv": "aici, acolo",
+       "ipa": "hi-a, dhe-a"
+      },
+      {
+       "id": "v.37",
+       "en": "all",
+       "lv": "toți, toate",
+       "ipa": "o:l"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronunție",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Diftongii se pronunță într-o singură silabă: *five* (faiv), *plate* (pleit), *count* (kaunt), *open* (OUpăn)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Literele gh din cuvintele *eight* (eit) și *light* (lait) nu se pronunță."
+      },
+      {
+       "id": "i.3",
+       "lv": "Lungimea vocalei schimbă cuvântul, de aceea deosebește clar vocalele scurte de cele lungi, notate cu două puncte: *lid* (lid), *needle* (NI:dl); *full* (ful), *spoon* (spu:n)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Terminația de plural -s se pronunță s după p, t, k, f: *plates* (pleits). După vocale și consoane sonore sună z: *keys* (ki:z), *spoons* (spu:nz). Terminația -es după s, z, ș și după sunetele din „ciocan” și „geam” se pronunță (iz): *benches* (BENciz)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatică",
+   "groups": [
+    {
+     "title": "Numerele 1–10",
+     "id": "g-num",
+     "items": [
+      {
+       "id": "g1.1",
+       "en": "one",
+       "lv": "unu",
+       "ipa": "uan"
+      },
+      {
+       "id": "g1.2",
+       "en": "two",
+       "lv": "doi, două",
+       "ipa": "tu:"
+      },
+      {
+       "id": "g1.3",
+       "en": "three",
+       "lv": "trei",
+       "ipa": "thri:"
+      },
+      {
+       "id": "g1.4",
+       "en": "four",
+       "lv": "patru",
+       "ipa": "fo:"
+      },
+      {
+       "id": "g1.5",
+       "en": "five",
+       "lv": "cinci",
+       "ipa": "faiv"
+      },
+      {
+       "id": "g1.6",
+       "en": "six",
+       "lv": "șase",
+       "ipa": "siks"
+      },
+      {
+       "id": "g1.7",
+       "en": "seven",
+       "lv": "șapte",
+       "ipa": "SEvn"
+      },
+      {
+       "id": "g1.8",
+       "en": "eight",
+       "lv": "opt",
+       "ipa": "eit"
+      },
+      {
+       "id": "g1.9",
+       "en": "nine",
+       "lv": "nouă",
+       "ipa": "nain"
+      },
+      {
+       "id": "g1.10",
+       "en": "ten",
+       "lv": "zece",
+       "ipa": "ten"
+      }
+     ]
+    },
+    {
+     "title": "Unu: *one* și *a*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Numeralul unu este *one* și este același pentru toate substantivele, pe când în română spunem un sau o. Dacă numărul nu este important, se spune *a* sau *an*: *a knife* — un cuțit (oarecare), *one knife* — un singur cuțit."
+      },
+      {
+       "id": "g2.2",
+       "en": "one pupil",
+       "lv": "un elev, o elevă"
+      },
+      {
+       "id": "g2.3",
+       "en": "one child",
+       "lv": "un copil"
+      },
+      {
+       "id": "g2.4",
+       "en": "one needle",
+       "lv": "un ac"
+      }
+     ]
+    },
+    {
+     "title": "*is* și *are*",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "La singular se spune *is*, la plural — *are*. La fel este cu *there is* și *there are*."
+      },
+      {
+       "id": "g3.2",
+       "en": "The pupil is small. The pupils are small.",
+       "lv": "Elevul este mic. Elevii sunt mici."
+      },
+      {
+       "id": "g3.3",
+       "en": "There is a key here. There are two keys here.",
+       "lv": "Aici este o cheie. Aici sunt două chei."
+      }
+     ]
+    },
+    {
+     "title": "Ce este asta?",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "În română se spune acesta, aceasta, aceștia, acestea. În engleză întrebi *What is this?* și răspunzi la singular cu *This is*, la plural cu *These are*. Nu există gen."
+      },
+      {
+       "id": "g4.2",
+       "en": "This is a hammer.",
+       "lv": "Acesta este un ciocan."
+      },
+      {
+       "id": "g4.3",
+       "en": "This is a needle.",
+       "lv": "Acesta este un ac."
+      },
+      {
+       "id": "g4.4",
+       "en": "These are hammers.",
+       "lv": "Acestea sunt ciocane."
+      },
+      {
+       "id": "g4.5",
+       "en": "These are needles.",
+       "lv": "Acestea sunt ace."
+      },
+      {
+       "id": "g4.6",
+       "lv": "Poți răspunde și cu *It is* și *They are*: *It is a hammer.* Mai multe despre *this* și *these* — în lecția 9."
+      }
+     ]
+    },
+    {
+     "title": "Sania",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "La fel ca „sanie” în română, *sledge* se folosește la singular și la plural: *one sledge, ten sledges*."
+      }
+     ]
+    },
+    {
+     "title": "Plural",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "La majoritatea cuvintelor, la plural se adaugă -s."
+      },
+      {
+       "id": "g6.2",
+       "en": "the plate → the plates",
+       "lv": "farfurie → farfurii"
+      },
+      {
+       "id": "g6.3",
+       "en": "the key → the keys",
+       "lv": "cheie → chei"
+      },
+      {
+       "id": "g6.4",
+       "lv": "După s, x, sh și ch se adaugă -es. Dacă un cuvânt se termină în consoană și y, se scrie -ies. La unele cuvinte, în loc de f sau fe apare -ves."
+      },
+      {
+       "id": "g6.5",
+       "en": "the bench → the benches",
+       "lv": "bancă → bănci"
+      },
+      {
+       "id": "g6.6",
+       "en": "the city → the cities",
+       "lv": "oraș → orașe"
+      },
+      {
+       "id": "g6.7",
+       "en": "the knife → the knives",
+       "lv": "cuțit → cuțite"
+      },
+      {
+       "id": "g6.8",
+       "lv": "Pluralul unor cuvinte trebuie învățat separat."
+      },
+      {
+       "id": "g6.9",
+       "en": "the child → the children",
+       "lv": "copil → copii"
+      },
+      {
+       "id": "g6.10",
+       "en": "the man → the men",
+       "lv": "bărbat → bărbați"
+      },
+      {
+       "id": "g6.11",
+       "en": "the woman → the women",
+       "lv": "femeie → femei"
+      },
+      {
+       "id": "g6.12",
+       "lv": "*a* și *an* nu se folosesc la plural: *This is a car. — These are cars.*"
+      }
+     ]
+    },
+    {
+     "title": "Câți? Câte?",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*how many?* se folosește cu toate substantivele care se pot număra. După el urmează pluralul."
+      },
+      {
+       "id": "g7.2",
+       "en": "How many plates?",
+       "lv": "Câte farfurii?"
+      },
+      {
+       "id": "g7.3",
+       "en": "How many needles?",
+       "lv": "Câte ace?"
+      }
+     ]
+    },
+    {
+     "title": "*sit down* — a se așeza",
+     "id": "g-sent",
+     "items": [
+      {
+       "id": "g8.0",
+       "lv": "*sit* înseamnă a sta jos, *sit down* — a se așeza. Cuvântul „se” (mă, te, ne, vă) nu se traduce aici în engleză."
+      },
+      {
+       "id": "g8.1",
+       "en": "I sit down",
+       "lv": "eu mă așez"
+      },
+      {
+       "id": "g8.2",
+       "en": "you sit down",
+       "lv": "tu te așezi"
+      },
+      {
+       "id": "g8.3",
+       "en": "he / she sits down",
+       "lv": "el / ea se așază"
+      },
+      {
+       "id": "g8.4",
+       "en": "we sit down",
+       "lv": "noi ne așezăm"
+      },
+      {
+       "id": "g8.5",
+       "en": "you sit down",
+       "lv": "voi vă așezați"
+      },
+      {
+       "id": "g8.6",
+       "en": "they sit down",
+       "lv": "ei / ele se așază"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Tradu",
+   "intro": "Spune în engleză. Pe cartonaș apare apoi răspunsul.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Paul ia un creion și desenează.",
+       "en": "Paul takes a pencil and draws.",
+       "also": [
+        "Paul is taking a pencil and drawing.",
+        "Paul takes the pencil and draws."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ce desenează el?",
+       "en": "What is he drawing?",
+       "also": [
+        "What's he drawing?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "El desenează o găleată.",
+       "en": "He is drawing a bucket.",
+       "also": [
+        "He's drawing a bucket."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Cine desenează o mașină?",
+       "en": "Who is drawing a car?",
+       "also": [
+        "Who's drawing a car?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Fata desenează o sanie.",
+       "en": "The girl is drawing a sledge.",
+       "also": [
+        "The girl is drawing the sledge."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Câte ace sunt aici?",
+       "en": "How many needles are there here?",
+       "also": [
+        "How many needles are here?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Aici sunt șase ace.",
+       "en": "There are six needles here."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Câte farfurii?",
+       "en": "How many plates?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Iau trei ace.",
+       "en": "I am taking three needles.",
+       "also": [
+        "I'm taking three needles.",
+        "I take three needles."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Pun jos două ace.",
+       "en": "I am putting down two needles.",
+       "also": [
+        "I'm putting down two needles.",
+        "I am putting two needles down.",
+        "I put down two needles."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Cine numără cuțitele și farfuriile?",
+       "en": "Who is counting the knives and the plates?",
+       "also": [
+        "Who's counting the knives and the plates?",
+        "Who is counting the knives and plates?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Acesta este un capac.",
+       "en": "This is a lid.",
+       "also": [
+        "It is a lid.",
+        "It's a lid.",
+        "That is a lid.",
+        "That's a lid."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Acestea sunt capace.",
+       "en": "These are lids.",
+       "also": [
+        "They are lids.",
+        "They're lids.",
+        "Those are lids."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Acesta este un creion.",
+       "en": "This is a pencil.",
+       "also": [
+        "It is a pencil.",
+        "It's a pencil.",
+        "That is a pencil.",
+        "That's a pencil."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Acestea sunt creioane.",
+       "en": "These are pencils.",
+       "also": [
+        "They are pencils.",
+        "They're pencils.",
+        "Those are pencils."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Ce face profesorul?",
+       "en": "What is the teacher doing?",
+       "also": [
+        "What's the teacher doing?"
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Profesorul ia un cuțit și ascute creionul.",
+       "en": "The teacher is taking a knife and sharpening the pencil.",
+       "also": [
+        "The teacher takes a knife and sharpens the pencil.",
+        "The teacher is taking a knife and sharpening a pencil."
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Ce este asta?",
+       "en": "What is this?",
+       "also": [
+        "What's this?",
+        "What is that?",
+        "What's that?",
+        "What is it?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Acesta este un pix.",
+       "en": "This is a pen.",
+       "also": [
+        "It is a pen.",
+        "It's a pen.",
+        "That is a pen.",
+        "That's a pen."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Cum este pixul?",
+       "en": "What is the pen like?",
+       "also": [
+        "What's the pen like?"
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Pixul este negru.",
+       "en": "The pen is black."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

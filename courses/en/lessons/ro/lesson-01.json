@@ -1,0 +1,567 @@
+{
+ "id": "lesson1",
+ "title": "Lecția 1",
+ "subtitle": "Verbe la prezent, cuvinte, gramatică și traducere",
+ "intro": "Prima lecție: verbe la prezent, cuvinte, pronunție, gramatică și traducere.",
+ "sections": [
+  {
+   "key": "verbi",
+   "title": "Verbe la prezent",
+   "intro": "Verbele și formele lor la prezent.",
+   "groups": [
+    {
+     "title": "*come* — a veni",
+     "items": [
+      {
+       "id": "k1.1",
+       "en": "I come",
+       "lv": "eu vin"
+      },
+      {
+       "id": "k1.2",
+       "en": "you come",
+       "lv": "tu vii"
+      },
+      {
+       "id": "k1.3",
+       "en": "he / she comes",
+       "lv": "el / ea vine"
+      },
+      {
+       "id": "k1.4",
+       "en": "we come",
+       "lv": "noi venim"
+      },
+      {
+       "id": "k1.5",
+       "en": "you come",
+       "lv": "voi veniți"
+      },
+      {
+       "id": "k1.6",
+       "en": "they come",
+       "lv": "ei / ele vin"
+      }
+     ]
+    },
+    {
+     "title": "*go* — a merge",
+     "items": [
+      {
+       "id": "k2.1",
+       "en": "I go",
+       "lv": "eu merg"
+      },
+      {
+       "id": "k2.2",
+       "en": "you go",
+       "lv": "tu mergi"
+      },
+      {
+       "id": "k2.3",
+       "en": "he / she goes",
+       "lv": "el / ea merge"
+      },
+      {
+       "id": "k2.4",
+       "en": "we go",
+       "lv": "noi mergem"
+      },
+      {
+       "id": "k2.5",
+       "en": "you go",
+       "lv": "voi mergeți"
+      },
+      {
+       "id": "k2.6",
+       "en": "they go",
+       "lv": "ei / ele merg"
+      }
+     ]
+    },
+    {
+     "title": "*stand* — a sta în picioare",
+     "items": [
+      {
+       "id": "k3.1",
+       "en": "I stand",
+       "lv": "eu stau în picioare"
+      },
+      {
+       "id": "k3.2",
+       "en": "you stand",
+       "lv": "tu stai în picioare"
+      },
+      {
+       "id": "k3.3",
+       "en": "he / she stands",
+       "lv": "el / ea stă în picioare"
+      },
+      {
+       "id": "k3.4",
+       "en": "we stand",
+       "lv": "noi stăm în picioare"
+      },
+      {
+       "id": "k3.5",
+       "en": "you stand",
+       "lv": "voi stați în picioare"
+      },
+      {
+       "id": "k3.6",
+       "en": "they stand",
+       "lv": "ei / ele stau în picioare"
+      }
+     ]
+    },
+    {
+     "title": "*sing* — a cânta",
+     "items": [
+      {
+       "id": "k4.1",
+       "en": "I sing",
+       "lv": "eu cânt"
+      },
+      {
+       "id": "k4.2",
+       "en": "you sing",
+       "lv": "tu cânți"
+      },
+      {
+       "id": "k4.3",
+       "en": "he / she sings",
+       "lv": "el / ea cântă"
+      },
+      {
+       "id": "k4.4",
+       "en": "we sing",
+       "lv": "noi cântăm"
+      },
+      {
+       "id": "k4.5",
+       "en": "you sing",
+       "lv": "voi cântați"
+      },
+      {
+       "id": "k4.6",
+       "en": "they sing",
+       "lv": "ei / ele cântă"
+      }
+     ]
+    },
+    {
+     "title": "Exemple",
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Pentru ceea ce se întâmplă chiar acum, în engleză se spune *am*, *is* sau *are* și verbul cu -ing. Explicația este în secțiunea „Gramatică”."
+      },
+      {
+       "id": "p.1",
+       "en": "Are you standing? Yes, I am standing.",
+       "lv": "Stai în picioare? Da, stau în picioare."
+      },
+      {
+       "id": "p.2",
+       "en": "Is Albert standing? Yes, he is standing.",
+       "lv": "Albert stă în picioare? Da, el stă în picioare."
+      },
+      {
+       "id": "p.3",
+       "en": "Is Martha standing? Yes, she is standing.",
+       "lv": "Martha stă în picioare? Da, ea stă în picioare."
+      },
+      {
+       "id": "p.4",
+       "en": "Who is coming and singing? Albert and Martha are coming and singing.",
+       "lv": "Cine vine și cântă? Albert și Martha vin și cântă."
+      },
+      {
+       "id": "p.5",
+       "en": "Are you going? Yes, we are going.",
+       "lv": "Voi mergeți? Da, mergem."
+      },
+      {
+       "id": "p.6",
+       "en": "Who is standing and singing? Albert and Martha are standing and singing.",
+       "lv": "Cine stă în picioare și cântă? Albert și Martha stau în picioare și cântă."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Cuvinte",
+   "intro": "Pronunția aproximativă a cuvintelor este dată în paranteze, cu litere românești. Două puncte după o vocală arată că vocala este lungă. Grupurile ce, ci, ge, gi, ghe și ghi se citesc ca în română: ci și gi ca în „ciocan” și „geam”, chiar și la sfârșitul cuvântului, iar ghe și ghi ca în „ghete” și „ghid”. Numai în grupul ng, g nu se citește separat, nici înainte de e sau i. H este doar o expirație ușoară. Cratima desparte două vocale care nu se contopesc. Dacă un cuvânt are mai multe silabe, silaba accentuată este scrisă cu majuscule. Regula este valabilă și în lecțiile următoare.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "we",
+       "lv": "noi",
+       "ipa": "ui:"
+      },
+      {
+       "id": "v.2",
+       "lv": "Litera w se pronunță ca un u foarte scurt, cu buzele rotunjite, ca în „ziua”, nu ca v. În paranteze o notăm cu u."
+      },
+      {
+       "id": "v.3",
+       "en": "come",
+       "lv": "a veni",
+       "ipa": "kam"
+      },
+      {
+       "id": "v.4",
+       "en": "go",
+       "lv": "a merge",
+       "ipa": "gou"
+      },
+      {
+       "id": "v.5",
+       "en": "stand",
+       "lv": "a sta în picioare",
+       "ipa": "ständ"
+      },
+      {
+       "id": "v.6",
+       "en": "sing",
+       "lv": "a cânta",
+       "ipa": "sing"
+      },
+      {
+       "id": "v.7",
+       "en": "you come",
+       "lv": "tu vii",
+       "ipa": "iu: kam"
+      },
+      {
+       "id": "v.8",
+       "en": "he comes",
+       "lv": "el vine",
+       "ipa": "hi: kamz"
+      },
+      {
+       "id": "v.9",
+       "en": "she comes",
+       "lv": "ea vine",
+       "ipa": "și: kamz"
+      },
+      {
+       "id": "v.10",
+       "en": "who?",
+       "lv": "cine?",
+       "ipa": "hu:"
+      },
+      {
+       "id": "v.11",
+       "en": "yes",
+       "lv": "da",
+       "ipa": "ies"
+      },
+      {
+       "id": "v.12",
+       "en": "and",
+       "lv": "și",
+       "ipa": "änd"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronunție",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Pronunția corectă a cuvintelor, notată cu litere românești, este dată în lecții."
+      },
+      {
+       "id": "i.2",
+       "lv": "În engleză, cuvintele se scriu adesea altfel decât se pronunță, de aceea învață pronunția odată cu cuvântul: *come* (kam), *who* (hu:)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Semnul ä din paranteze este un e foarte deschis, între e și a; gura se deschide larg: *stand* (ständ), *and* (änd)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Literele ng de la sfârșitul cuvântului se pronunță ca un singur sunet nazal, ca n din „bancă”; g nu se aude separat: *sing* (sing), *singing* (SINGing)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatică",
+   "groups": [
+    {
+     "title": "Infinitivul",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Forma de bază a verbului. În engleză nu are o terminație specială. După alte verbe și în listele de cuvinte, în față apare adesea *to*."
+      },
+      {
+       "id": "g1.2",
+       "en": "to come, to go, to stand, to sing",
+       "lv": "a veni, a merge, a sta în picioare, a cânta"
+      }
+     ]
+    },
+    {
+     "title": "Terminațiile prezentului",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "La prezentul simplu, aproape toate persoanele au forma de bază. Terminația -s se adaugă numai dacă subiectul este *he*, *she*, *it* sau o singură persoană ori un singur lucru: *he sings*, *Martha sings*."
+      },
+      {
+       "id": "g2.2",
+       "en": "sing",
+       "lv": "eu cânt, tu cânți, noi cântăm, voi cântați, ei cântă"
+      },
+      {
+       "id": "g2.3",
+       "en": "sing + s = sings",
+       "lv": "el / ea cântă"
+      },
+      {
+       "id": "g2.4",
+       "en": "go + es = goes",
+       "lv": "el / ea merge"
+      },
+      {
+       "id": "g2.5",
+       "lv": "Acest prezent (*I sing*) se folosește pentru ceea ce se întâmplă des, de obicei sau întotdeauna: *Martha sings.* — Martha cântă (obișnuiește să cânte)."
+      }
+     ]
+    },
+    {
+     "title": "Ce se întâmplă chiar acum?",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Pentru ceea ce se întâmplă în acest moment se spune: *am*, *is* sau *are* + verbul cu -ing. În română, în ambele cazuri se folosește același prezent."
+      },
+      {
+       "id": "g3.2",
+       "en": "I am singing",
+       "lv": "eu cânt (acum)"
+      },
+      {
+       "id": "g3.3",
+       "en": "you are singing",
+       "lv": "tu cânți (acum)"
+      },
+      {
+       "id": "g3.4",
+       "en": "he / she is singing",
+       "lv": "el / ea cântă (acum)"
+      },
+      {
+       "id": "g3.5",
+       "en": "we are singing",
+       "lv": "noi cântăm (acum)"
+      },
+      {
+       "id": "g3.6",
+       "en": "you are singing",
+       "lv": "voi cântați (acum)"
+      },
+      {
+       "id": "g3.7",
+       "en": "they are singing",
+       "lv": "ei / ele cântă (acum)"
+      },
+      {
+       "id": "g3.8",
+       "lv": "Litera e de la sfârșitul cuvântului *come* dispare înainte de -ing: *come* → *coming*."
+      },
+      {
+       "id": "g3.9",
+       "lv": "În conversație se spune pe scurt: *I'm*, *you're*, *he's*, *she's*, *we're*, *they're*."
+      }
+     ]
+    },
+    {
+     "title": "Propoziții interogative",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Dacă în propoziție este *am*, *is* sau *are*, la întrebare acest cuvânt se pune înaintea persoanei."
+      },
+      {
+       "id": "g4.2",
+       "en": "You are coming. Are you coming?",
+       "lv": "Tu vii. Tu vii?"
+      },
+      {
+       "id": "g4.3",
+       "en": "He is singing. Is he singing?",
+       "lv": "El cântă. El cântă?"
+      },
+      {
+       "id": "g4.4",
+       "lv": "La prezentul simplu, întrebarea începe cu *do*, iar dacă persoana este *he* sau *she* — cu *does*. Verbul este atunci fără -s."
+      },
+      {
+       "id": "g4.5",
+       "en": "You sing. Do you sing?",
+       "lv": "Tu cânți. Tu cânți?"
+      },
+      {
+       "id": "g4.6",
+       "en": "He sings. Does he sing?",
+       "lv": "El cântă. El cântă?"
+      },
+      {
+       "id": "g4.7",
+       "lv": "Dacă întrebi cu *who* — cine?, ordinea cuvintelor nu se schimbă: *Who is singing?* — Cine cântă?"
+      }
+     ]
+    },
+    {
+     "title": "Persoana nu se poate omite",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "În română poți spune doar „Vin”. În engleză trebuie spusă întotdeauna și persoana, pentru că terminația nu o arată: *I am coming.*"
+      },
+      {
+       "id": "g5.2",
+       "en": "Are you coming? Yes, I am coming.",
+       "lv": "Vii? Da, vin."
+      }
+     ]
+    },
+    {
+     "title": "Diferența de persoană",
+     "items": [
+      {
+       "id": "g6.1",
+       "en": "he comes",
+       "lv": "el vine"
+      },
+      {
+       "id": "g6.2",
+       "en": "she comes",
+       "lv": "ea vine"
+      },
+      {
+       "id": "g6.3",
+       "en": "they come",
+       "lv": "ei vin, ele vin"
+      },
+      {
+       "id": "g6.4",
+       "lv": "*you* înseamnă și „tu”, și „voi”, și forma de politețe „dumneavoastră”. Sensul se înțelege din situație."
+      },
+      {
+       "id": "g6.5",
+       "lv": "*I* — eu — se scrie întotdeauna cu literă mare, chiar și în mijlocul propoziției."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Tradu",
+   "intro": "Spune în engleză ce se întâmplă chiar acum. Pe cartonaș apare apoi răspunsul.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Vii?",
+       "en": "Are you coming?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Da, vin.",
+       "en": "Yes, I am coming.",
+       "also": [
+        "Yes, I'm coming."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Cine cântă?",
+       "en": "Who is singing?",
+       "also": [
+        "Who's singing?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Martha cântă.",
+       "en": "Martha is singing."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Ei merg?",
+       "en": "Are they going?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Da, ei merg.",
+       "en": "Yes, they are going.",
+       "also": [
+        "Yes, they're going."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "El stă în picioare?",
+       "en": "Is he standing?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Da, el stă în picioare.",
+       "en": "Yes, he is standing.",
+       "also": [
+        "Yes, he's standing."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Noi mergem.",
+       "en": "We are going.",
+       "also": [
+        "We're going."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Voi mergeți?",
+       "en": "Are you going?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Albert și Martha vin și pleacă.",
+       "en": "Albert and Martha are coming and going."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

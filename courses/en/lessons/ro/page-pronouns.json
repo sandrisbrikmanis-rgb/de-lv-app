@@ -1,0 +1,393 @@
+{
+ "id": "pagePronouns",
+ "title": "Pronumele",
+ "subtitle": "I, you, he …; me, you, him …; my, your, his …",
+ "intro": "Formele pronumelor: cine? (subiectul), pe cine? ce? și cui? (complementul), forma de după prepoziție și posesia.",
+ "sections": [
+  {
+   "key": "kas",
+   "title": "Cine? — subiectul",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.1",
+       "en": "I",
+       "lv": "eu",
+       "ipa": "ai"
+      },
+      {
+       "id": "n.2",
+       "en": "you",
+       "lv": "tu",
+       "ipa": "iu:"
+      },
+      {
+       "id": "n.3",
+       "en": "he",
+       "lv": "el",
+       "ipa": "hi:"
+      },
+      {
+       "id": "n.4",
+       "en": "she",
+       "lv": "ea",
+       "ipa": "și:"
+      },
+      {
+       "id": "n.5",
+       "en": "it",
+       "lv": "el, ea (lucru, animal)",
+       "ipa": "it"
+      },
+      {
+       "id": "n.6",
+       "en": "we",
+       "lv": "noi",
+       "ipa": "ui:"
+      },
+      {
+       "id": "n.7",
+       "en": "you",
+       "lv": "voi; dumneavoastră (de politețe)",
+       "ipa": "iu:"
+      },
+      {
+       "id": "n.8",
+       "en": "they",
+       "lv": "ei, ele",
+       "ipa": "dhei"
+      },
+      {
+       "id": "n.9",
+       "lv": "*you* înseamnă și „tu”, și „voi”, și forma de politețe „dumneavoastră”. Sensul se înțelege din situație."
+      },
+      {
+       "id": "n.10",
+       "lv": "*they* se spune despre bărbați, femei și lucruri. În engleză nu există diferență între „ei” și „ele”."
+      },
+      {
+       "id": "n.11",
+       "lv": "Despre lucruri se spune *it*, nu *he* sau *she*: *The table is low. It is brown.* — Masa este joasă. Este maro."
+      },
+      {
+       "id": "n.12",
+       "lv": "*I* se scrie întotdeauna cu literă mare, iar *you* în mijlocul propoziției — cu literă mică, chiar și în adresarea politicoasă."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ko",
+   "title": "Pe cine? Ce? — complementul direct",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.1",
+       "en": "me",
+       "lv": "pe mine, mă",
+       "ipa": "mi:"
+      },
+      {
+       "id": "a.2",
+       "en": "you",
+       "lv": "pe tine, te",
+       "ipa": "iu:"
+      },
+      {
+       "id": "a.3",
+       "en": "him",
+       "lv": "pe el, îl (bărbat)",
+       "ipa": "him"
+      },
+      {
+       "id": "a.4",
+       "en": "her",
+       "lv": "pe ea, o (femeie)",
+       "ipa": "hă:"
+      },
+      {
+       "id": "a.5",
+       "en": "it",
+       "lv": "îl, o (lucru, animal)",
+       "ipa": "it"
+      },
+      {
+       "id": "a.6",
+       "en": "us",
+       "lv": "pe noi, ne",
+       "ipa": "as"
+      },
+      {
+       "id": "a.7",
+       "en": "you",
+       "lv": "voi; dumneavoastră (de politețe)",
+       "ipa": "iu:"
+      },
+      {
+       "id": "a.8",
+       "en": "them",
+       "lv": "pe ei, îi; pe ele, le",
+       "ipa": "dhem"
+      },
+      {
+       "id": "a.9",
+       "lv": "*you* și *it* nu se schimbă: sunt la fel când întrebi „cine?” și când întrebi „pe cine?” sau „ce?”."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kam",
+   "title": "Cui? — complementul indirect",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.0",
+       "lv": "În engleză, formele pentru „pe cine?” și „cui?” sunt la fel. *me* înseamnă și „pe mine”, și „mie”."
+      },
+      {
+       "id": "d.1",
+       "en": "me",
+       "lv": "îmi, mie"
+      },
+      {
+       "id": "d.2",
+       "en": "you",
+       "lv": "îți, ție"
+      },
+      {
+       "id": "d.3",
+       "en": "him",
+       "lv": "îi, lui"
+      },
+      {
+       "id": "d.4",
+       "en": "her",
+       "lv": "îi, ei"
+      },
+      {
+       "id": "d.5",
+       "en": "it",
+       "lv": "îi, lui, ei (unui lucru, unui animal)"
+      },
+      {
+       "id": "d.6",
+       "en": "us",
+       "lv": "ne, nouă"
+      },
+      {
+       "id": "d.7",
+       "en": "you",
+       "lv": "vă, vouă; vă, dumneavoastră (de politețe)"
+      },
+      {
+       "id": "d.8",
+       "en": "them",
+       "lv": "le, lor"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "priev",
+   "title": "După prepoziție",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "După o prepoziție (*for*, *with*, *to*, *from* …) se folosesc aceleași forme: *me*, *him*, *her*, *us*, *them*."
+      },
+      {
+       "id": "p.1",
+       "en": "for me",
+       "lv": "îmi, mie"
+      },
+      {
+       "id": "p.2",
+       "en": "for you",
+       "lv": "pentru tine, pentru voi, pentru dumneavoastră"
+      },
+      {
+       "id": "p.3",
+       "en": "for him, for her",
+       "lv": "îi, lui, ei"
+      },
+      {
+       "id": "p.4",
+       "en": "for us",
+       "lv": "ne, nouă"
+      },
+      {
+       "id": "p.5",
+       "en": "for them",
+       "lv": "le, lor"
+      },
+      {
+       "id": "p.6",
+       "en": "with me, with you",
+       "lv": "cu mine, cu tine (lecția 17)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "mans",
+   "title": "Al cui? — posesia",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "m.0",
+       "lv": "Aceste cuvinte stau înaintea substantivului și nu se schimbă: *my book* — cartea mea, *my books* — cărțile mele. Atunci nu se folosește articol."
+      },
+      {
+       "id": "m.1",
+       "en": "my",
+       "lv": "meu, mea",
+       "ipa": "mai"
+      },
+      {
+       "id": "m.2",
+       "en": "your",
+       "lv": "tău, ta; vostru, voastră; dumneavoastră",
+       "ipa": "io:"
+      },
+      {
+       "id": "m.3",
+       "en": "his",
+       "lv": "lui (al unui bărbat)",
+       "ipa": "hiz"
+      },
+      {
+       "id": "m.4",
+       "en": "her",
+       "lv": "ei (al unei femei)",
+       "ipa": "hă:"
+      },
+      {
+       "id": "m.5",
+       "en": "its",
+       "lv": "lui, ei (al unui lucru, al unui animal)",
+       "ipa": "its"
+      },
+      {
+       "id": "m.6",
+       "en": "our",
+       "lv": "nostru, noastră",
+       "ipa": "aua"
+      },
+      {
+       "id": "m.7",
+       "en": "their",
+       "lv": "lor",
+       "ipa": "dhe-a"
+      },
+      {
+       "id": "m.8",
+       "lv": "*her* are trei sensuri: „pe ea, o”, „ei, îi” și „al ei”. *I see her.* — O văd. *I am helping her.* — Îi dau ajutor. *her book* — cartea ei"
+      },
+      {
+       "id": "m.9",
+       "lv": "Nu confunda: *its* — lui, ei (al unui lucru); *it's* = *it is* — este."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izvele",
+   "title": "Cum alegi forma?",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.1",
+       "en": "I, he, she, we, they",
+       "lv": "cine face acțiunea? — subiectul, înaintea verbului"
+      },
+      {
+       "id": "k.2",
+       "en": "me, him, her, us, them",
+       "lv": "pe cine? ce? cui? — complementul, după verb sau prepoziție"
+      },
+      {
+       "id": "k.3",
+       "en": "my, his, her, our, their",
+       "lv": "al cui? — posesia, înaintea substantivului"
+      },
+      {
+       "id": "k.4",
+       "lv": "În engleză subiectul nu se poate omite (cu excepția imperativului: *Come!*): *I am singing.* — Cânt."
+      },
+      {
+       "id": "k.5",
+       "lv": "Complementul stă după verb, nu înaintea lui: *I see you.* — Te văd."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "piemeri",
+   "title": "Exemple",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e.1",
+       "en": "I see you.",
+       "lv": "Te văd."
+      },
+      {
+       "id": "e.2",
+       "en": "I see him.",
+       "lv": "Îl văd."
+      },
+      {
+       "id": "e.3",
+       "en": "I see her.",
+       "lv": "O văd."
+      },
+      {
+       "id": "e.4",
+       "en": "I am helping you.",
+       "lv": "Te ajut."
+      },
+      {
+       "id": "e.5",
+       "en": "I am giving him a book.",
+       "lv": "Îi dau o carte."
+      },
+      {
+       "id": "e.6",
+       "en": "We thank you.",
+       "lv": "Vă mulțumim."
+      },
+      {
+       "id": "e.7",
+       "en": "I like soup.",
+       "lv": "Îmi place supa."
+      },
+      {
+       "id": "e.9",
+       "en": "We like you.",
+       "lv": "Ne place de voi."
+      },
+      {
+       "id": "e.8",
+       "lv": "Atenție la *like*: în română se spune „îmi place”, dar în engleză subiectul este *I*, nu *me*."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

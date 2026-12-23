@@ -1,0 +1,416 @@
+{
+ "id": "pageArticles",
+ "title": "Articolele",
+ "subtitle": "the, a, an și fără articol",
+ "intro": "În engleză substantivele nu au gen, de aceea există un singur articol hotărât, *the*. Trebuie să înveți când se folosește *the*, când *a* sau *an* și când nu se pune articol.",
+ "sections": [
+  {
+   "key": "piemeri",
+   "title": "Exemple de articole",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a1.1",
+       "en": "the table",
+       "lv": "masă"
+      },
+      {
+       "id": "a1.2",
+       "en": "the door",
+       "lv": "ușă"
+      },
+      {
+       "id": "a1.3",
+       "en": "the knife",
+       "lv": "cuțit"
+      },
+      {
+       "id": "a1.4",
+       "en": "the girl",
+       "lv": "fată"
+      }
+     ]
+    },
+    {
+     "title": "Formele articolelor",
+     "items": [
+      {
+       "id": "a2.0",
+       "lv": "*the* este la fel pentru toate substantivele, la singular și la plural. *a* și *an* se folosesc numai la singular."
+      },
+      {
+       "id": "a2.1",
+       "en": "the book — the books",
+       "lv": "cartea — cărțile"
+      },
+      {
+       "id": "a2.2",
+       "en": "the house — the houses",
+       "lv": "casa — casele"
+      },
+      {
+       "id": "a2.3",
+       "en": "a book — books",
+       "lv": "o carte — cărți"
+      },
+      {
+       "id": "a2.4",
+       "en": "a house — some houses",
+       "lv": "o casă — câteva case"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "a",
+   "title": "Des cu A sau AN",
+   "intro": "*a* și *an* înseamnă „un, o”. Se folosesc când un lucru sau o persoană este menționată prima dată sau când nu este important care anume este.",
+   "groups": [
+    {
+     "title": "Reguli",
+     "items": [
+      {
+       "id": "b1.1",
+       "en": "a book, a dog",
+       "lv": "înaintea unei consoane: *a*"
+      },
+      {
+       "id": "b1.2",
+       "en": "an apple, an egg",
+       "lv": "înaintea unei vocale: *an*"
+      },
+      {
+       "id": "b1.3",
+       "en": "an hour",
+       "lv": "*an*, pentru că litera h nu se pronunță aici"
+      },
+      {
+       "id": "b1.4",
+       "en": "a university",
+       "lv": "*a*, pentru că la început se aude un i scurt, ca în „iute”, care se comportă ca o consoană"
+      },
+      {
+       "id": "b1.5",
+       "en": "She is a teacher.",
+       "lv": "Ea este profesoară. Înaintea profesiei este nevoie de *a* sau *an*."
+      },
+      {
+       "id": "b1.6",
+       "en": "twice a week",
+       "lv": "de două ori pe săptămână"
+      }
+     ]
+    },
+    {
+     "title": "Exemple",
+     "items": [
+      {
+       "id": "b2.1",
+       "en": "a man",
+       "lv": "bărbat"
+      },
+      {
+       "id": "b2.2",
+       "en": "a woman",
+       "lv": "femeie"
+      },
+      {
+       "id": "b2.3",
+       "en": "a child",
+       "lv": "copil"
+      },
+      {
+       "id": "b2.4",
+       "en": "an animal",
+       "lv": "un animal"
+      },
+      {
+       "id": "b2.5",
+       "en": "an old house",
+       "lv": "o casă veche"
+      },
+      {
+       "id": "b2.6",
+       "en": "a computer",
+       "lv": "calculator"
+      },
+      {
+       "id": "b2.7",
+       "en": "an answer",
+       "lv": "un răspuns"
+      },
+      {
+       "id": "b2.8",
+       "en": "a journey",
+       "lv": "călătorie"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "the",
+   "title": "Des cu THE",
+   "intro": "*the* se folosește când ambii vorbitori știu despre ce este vorba.",
+   "groups": [
+    {
+     "title": "Reguli",
+     "items": [
+      {
+       "id": "c1.1",
+       "en": "There is a book here. The book is thick.",
+       "lv": "Aici este o carte. Cartea este groasă. Prima dată *a*, apoi *the*."
+      },
+      {
+       "id": "c1.2",
+       "en": "Close the door!",
+       "lv": "Închide ușa! Este clar care ușă."
+      },
+      {
+       "id": "c1.3",
+       "en": "the sun, the moon",
+       "lv": "soarele, luna — există numai unul singur"
+      },
+      {
+       "id": "c1.4",
+       "en": "the first day",
+       "lv": "prima zi — înaintea numeralelor ordinale"
+      },
+      {
+       "id": "c1.5",
+       "en": "the oldest house",
+       "lv": "cea mai veche casă — înaintea superlativului"
+      },
+      {
+       "id": "c1.6",
+       "en": "the Thames, the Alps",
+       "lv": "Tamisa, Alpii — râuri și lanțuri muntoase"
+      },
+      {
+       "id": "c1.7",
+       "en": "the piano",
+       "lv": "pianul: *She plays the piano.* — Ea cântă la pian."
+      },
+      {
+       "id": "c1.8",
+       "en": "the United Kingdom, the USA",
+       "lv": "Regatul Unit, SUA"
+      }
+     ]
+    },
+    {
+     "title": "Exemple",
+     "items": [
+      {
+       "id": "c2.1",
+       "en": "the father",
+       "lv": "tată"
+      },
+      {
+       "id": "c2.2",
+       "en": "the mother",
+       "lv": "mamă"
+      },
+      {
+       "id": "c2.3",
+       "en": "the city",
+       "lv": "oraș"
+      },
+      {
+       "id": "c2.4",
+       "en": "the song",
+       "lv": "cântec"
+      },
+      {
+       "id": "c2.5",
+       "en": "the weather",
+       "lv": "vremea"
+      },
+      {
+       "id": "c2.6",
+       "en": "the window",
+       "lv": "fereastră"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "bez",
+   "title": "Fără articol",
+   "intro": "Uneori înaintea substantivului nu se pune niciun articol.",
+   "groups": [
+    {
+     "title": "Reguli",
+     "items": [
+      {
+       "id": "d1.1",
+       "en": "I like books.",
+       "lv": "Îmi plac cărțile. Plural, este vorba despre cărți în general."
+      },
+      {
+       "id": "d1.2",
+       "en": "I like milk.",
+       "lv": "Îmi place laptele. Materiile nu se pot număra, de aceea nu se pune *a*."
+      },
+      {
+       "id": "d1.3",
+       "en": "Anna, London, Latvia",
+       "lv": "numele de persoane, de orașe și ale celor mai multe țări"
+      },
+      {
+       "id": "d1.4",
+       "en": "on Monday, in August",
+       "lv": "luni, în august"
+      },
+      {
+       "id": "d1.5",
+       "en": "at home, by bus",
+       "lv": "acasă, cu autobuzul"
+      },
+      {
+       "id": "d1.6",
+       "en": "go to school, go to bed",
+       "lv": "a merge la școală, a merge la culcare"
+      },
+      {
+       "id": "d1.7",
+       "en": "my book, Anna's book",
+       "lv": "cartea mea, cartea Annei. După *my*, *your* și un cuvânt cu *'s* nu se pune articol."
+      }
+     ]
+    },
+    {
+     "title": "Exemple",
+     "items": [
+      {
+       "id": "d2.1",
+       "en": "parents",
+       "lv": "părinți (tatăl și mama)"
+      },
+      {
+       "id": "d2.2",
+       "en": "children",
+       "lv": "copii"
+      },
+      {
+       "id": "d2.3",
+       "en": "water",
+       "lv": "apă"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Cum se pronunță articolele?",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e1.1",
+       "en": "the book",
+       "lv": "carte",
+       "ipa": "dhă buk"
+      },
+      {
+       "id": "e1.2",
+       "en": "the apple",
+       "lv": "măr",
+       "ipa": "dhi: äpl"
+      },
+      {
+       "id": "e1.3",
+       "lv": "Înaintea unei vocale, *the* se pronunță (dhi:), înaintea unei consoane — (dhă). Pentru sunetul dh, vârful limbii atinge dinții de sus."
+      },
+      {
+       "id": "e1.4",
+       "en": "a book",
+       "lv": "carte",
+       "ipa": "ă buk"
+      },
+      {
+       "id": "e1.5",
+       "en": "an apple",
+       "lv": "măr",
+       "ipa": "ăn äpl"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "iznemumi",
+   "title": "Excepții importante / de învățat împreună",
+   "intro": "Aceste expresii se învață cel mai bine împreună cu articolul sau fără el.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "f1.1",
+       "en": "in the morning",
+       "lv": "dimineața"
+      },
+      {
+       "id": "f1.2",
+       "en": "in the evening",
+       "lv": "seara"
+      },
+      {
+       "id": "f1.3",
+       "en": "at night",
+       "lv": "noaptea"
+      },
+      {
+       "id": "f1.4",
+       "en": "have breakfast",
+       "lv": "a lua micul dejun"
+      },
+      {
+       "id": "f1.5",
+       "en": "have a cold",
+       "lv": "a fi răcit"
+      },
+      {
+       "id": "f1.6",
+       "en": "go to the cinema",
+       "lv": "a merge la cinema"
+      },
+      {
+       "id": "f1.7",
+       "en": "go to work",
+       "lv": "a merge la serviciu"
+      },
+      {
+       "id": "f1.8",
+       "en": "listen to the radio",
+       "lv": "a asculta radioul"
+      },
+      {
+       "id": "f1.9",
+       "en": "watch television",
+       "lv": "a se uita la televizor"
+      },
+      {
+       "id": "f1.10",
+       "en": "in hospital",
+       "lv": "la spital (ca pacient)"
+      },
+      {
+       "id": "f1.11",
+       "en": "What a day!",
+       "lv": "Ce zi!"
+      },
+      {
+       "id": "f1.12",
+       "lv": "Genul substantivelor nu trebuie învățat. Despre oameni se spune *he* sau *she*, despre lucruri — *it*."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

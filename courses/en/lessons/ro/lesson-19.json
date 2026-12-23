@@ -1,0 +1,895 @@
+{
+ "id": "lesson19",
+ "title": "Lecția 19",
+ "subtitle": "in front of, behind, under, above, next to, between",
+ "intro": "A nouăsprezecea lecție: in front of, behind, under, above, next to și between — încotro? și unde?",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Text / Lectură",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Where is the woman going?",
+       "lv": "Încotro merge femeia?"
+      },
+      {
+       "id": "d.2",
+       "en": "She is stepping in front of the mirror.",
+       "lv": "Ea se duce în fața oglinzii."
+      },
+      {
+       "id": "d.3",
+       "en": "Where is she standing?",
+       "lv": "Unde stă ea?"
+      },
+      {
+       "id": "d.4",
+       "en": "She is standing in front of the mirror.",
+       "lv": "Ea stă în fața oglinzii."
+      },
+      {
+       "id": "d.5",
+       "en": "Where is the child throwing the ball?",
+       "lv": "Încotro aruncă copilul mingea?"
+      },
+      {
+       "id": "d.6",
+       "en": "He is throwing the ball behind the wardrobe.",
+       "lv": "El aruncă mingea în spatele dulapului."
+      },
+      {
+       "id": "d.7",
+       "en": "Where is the ball?",
+       "lv": "Unde se află mingea?"
+      },
+      {
+       "id": "d.8",
+       "en": "The ball is behind the wardrobe.",
+       "lv": "Mingea se află în spatele dulapului."
+      },
+      {
+       "id": "d.9",
+       "en": "Where is the boy putting the bucket?",
+       "lv": "Unde pune băiatul găleata?"
+      },
+      {
+       "id": "d.10",
+       "en": "He is putting the bucket under the bench.",
+       "lv": "El pune găleata sub bancă."
+      },
+      {
+       "id": "d.11",
+       "en": "Where is the bucket?",
+       "lv": "Unde stă găleata?"
+      },
+      {
+       "id": "d.12",
+       "en": "The bucket is under the bench.",
+       "lv": "Găleata stă sub bancă."
+      },
+      {
+       "id": "d.13",
+       "en": "Where is the father hanging the picture?",
+       "lv": "Unde agață tatăl tabloul?"
+      },
+      {
+       "id": "d.14",
+       "en": "He is hanging the picture above the piano.",
+       "lv": "El agață tabloul deasupra pianului."
+      },
+      {
+       "id": "d.15",
+       "en": "Where is the picture hanging?",
+       "lv": "Unde atârnă tabloul?"
+      },
+      {
+       "id": "d.16",
+       "en": "The picture is hanging above the piano.",
+       "lv": "Tabloul atârnă deasupra pianului."
+      },
+      {
+       "id": "d.17",
+       "en": "Where is the boy sitting down?",
+       "lv": "Unde se așază băiatul?"
+      },
+      {
+       "id": "d.18",
+       "en": "He is sitting down next to his grandfather and grandmother.",
+       "lv": "El se așază lângă bunic și bunică."
+      },
+      {
+       "id": "d.19",
+       "en": "Where is he sitting?",
+       "lv": "Unde stă el așezat?"
+      },
+      {
+       "id": "d.20",
+       "en": "He is sitting next to his grandfather and grandmother.",
+       "lv": "El stă așezat lângă bunic și bunică."
+      },
+      {
+       "id": "d.21",
+       "en": "Where is the farmer putting the chair?",
+       "lv": "Unde pune fermiera scaunul?"
+      },
+      {
+       "id": "d.22",
+       "en": "She is putting the chair between the piano and the mirror.",
+       "lv": "Ea pune scaunul între pian și oglindă."
+      },
+      {
+       "id": "d.23",
+       "en": "Where is the chair?",
+       "lv": "Unde stă scaunul?"
+      },
+      {
+       "id": "d.24",
+       "en": "The chair is between the piano and the mirror.",
+       "lv": "Scaunul stă între pian și oglindă."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Cuvinte",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "in front of",
+       "lv": "în față",
+       "ipa": "in frant ov"
+      },
+      {
+       "id": "v.2",
+       "en": "behind",
+       "lv": "în spatele",
+       "ipa": "biHAIND"
+      },
+      {
+       "id": "v.3",
+       "en": "under",
+       "lv": "sub",
+       "ipa": "ANda"
+      },
+      {
+       "id": "v.4",
+       "en": "above, over",
+       "lv": "deasupra",
+       "ipa": "ăBAV, OUva"
+      },
+      {
+       "id": "v.5",
+       "en": "next to",
+       "lv": "lângă",
+       "ipa": "nekst tu"
+      },
+      {
+       "id": "v.6",
+       "en": "between",
+       "lv": "între",
+       "ipa": "biTUI:N"
+      },
+      {
+       "id": "v.7",
+       "en": "throw",
+       "lv": "a arunca",
+       "ipa": "throu"
+      },
+      {
+       "id": "v.8",
+       "en": "put",
+       "lv": "a pune, a așeza",
+       "ipa": "put"
+      },
+      {
+       "id": "v.9",
+       "en": "the mirror",
+       "lv": "oglindă",
+       "ipa": "dhă MIra"
+      },
+      {
+       "id": "v.10",
+       "en": "the wardrobe",
+       "lv": "dulap",
+       "ipa": "dhă UO:droub"
+      },
+      {
+       "id": "v.11",
+       "en": "the bucket",
+       "lv": "găleată",
+       "ipa": "dhă BAkit"
+      },
+      {
+       "id": "v.12",
+       "en": "the bench",
+       "lv": "bancă",
+       "ipa": "dhă benci"
+      },
+      {
+       "id": "v.13",
+       "en": "the picture",
+       "lv": "tablou",
+       "ipa": "dhă PIKcia"
+      },
+      {
+       "id": "v.14",
+       "en": "the piano",
+       "lv": "pian",
+       "ipa": "dhă piÄnou"
+      },
+      {
+       "id": "v.15",
+       "en": "the grandfather",
+       "lv": "bunic",
+       "ipa": "dhă GRÄNfa:dha"
+      },
+      {
+       "id": "v.16",
+       "en": "the grandmother",
+       "lv": "bunică",
+       "ipa": "dhă GRÄNmadha"
+      },
+      {
+       "id": "v.17",
+       "en": "the chair",
+       "lv": "scaun",
+       "ipa": "dhă ce-a"
+      },
+      {
+       "id": "v.18",
+       "en": "hang",
+       "lv": "a agăța; a atârna",
+       "ipa": "häng"
+      },
+      {
+       "id": "v.19",
+       "en": "the fence",
+       "lv": "gard",
+       "ipa": "dhă fens"
+      },
+      {
+       "id": "v.20",
+       "en": "the bridge",
+       "lv": "pod",
+       "ipa": "dhă brigi"
+      },
+      {
+       "id": "v.21",
+       "en": "cross",
+       "lv": "a traversa, a trece peste",
+       "ipa": "kros"
+      },
+      {
+       "id": "v.22",
+       "en": "plant",
+       "lv": "a planta",
+       "ipa": "pla:nt"
+      },
+      {
+       "id": "v.23",
+       "en": "the bush",
+       "lv": "tufiș",
+       "ipa": "dhă buș"
+      },
+      {
+       "id": "v.24",
+       "en": "grow",
+       "lv": "a crește",
+       "ipa": "grou"
+      },
+      {
+       "id": "v.25",
+       "en": "the mill",
+       "lv": "moară",
+       "ipa": "dhă mil"
+      },
+      {
+       "id": "v.26",
+       "en": "the barn",
+       "lv": "șură",
+       "ipa": "dhă ba:n"
+      },
+      {
+       "id": "v.27",
+       "en": "the pond",
+       "lv": "iaz",
+       "ipa": "dhă pond"
+      },
+      {
+       "id": "v.28",
+       "en": "the garden",
+       "lv": "grădină",
+       "ipa": "dhă GA:dăn"
+      },
+      {
+       "id": "v.29",
+       "en": "the field",
+       "lv": "câmp",
+       "ipa": "dhă fi:ld"
+      },
+      {
+       "id": "v.30",
+       "en": "the gazebo",
+       "lv": "foișor",
+       "ipa": "dhă găZI:bou"
+      },
+      {
+       "id": "v.31",
+       "en": "the wall",
+       "lv": "perete",
+       "ipa": "dhă uo:l"
+      },
+      {
+       "id": "v.32",
+       "en": "the map",
+       "lv": "hartă",
+       "ipa": "dhă mäp"
+      },
+      {
+       "id": "v.33",
+       "en": "the country",
+       "lv": "țară",
+       "ipa": "dhă KANtri"
+      },
+      {
+       "id": "v.34",
+       "en": "the city",
+       "lv": "oraș",
+       "ipa": "dhă SIti"
+      },
+      {
+       "id": "v.35",
+       "en": "the mountain",
+       "lv": "munte",
+       "ipa": "dhă MAUNtin"
+      },
+      {
+       "id": "v.36",
+       "en": "the lake",
+       "lv": "lac",
+       "ipa": "dhă leik"
+      },
+      {
+       "id": "v.37",
+       "en": "the river",
+       "lv": "râu",
+       "ipa": "dhă RIva"
+      },
+      {
+       "id": "v.38",
+       "en": "show",
+       "lv": "a arăta",
+       "ipa": "șou"
+      },
+      {
+       "id": "v.39",
+       "en": "name",
+       "lv": "a numi",
+       "ipa": "neim"
+      },
+      {
+       "id": "v.40",
+       "en": "this is how",
+       "lv": "așa, în felul acesta",
+       "ipa": "dhis iz hau"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatică",
+   "groups": [
+    {
+     "title": "Prepoziții",
+     "id": "g-priev",
+     "items": [
+      {
+       "id": "g1.1",
+       "en": "in front of",
+       "lv": "în față"
+      },
+      {
+       "id": "g1.2",
+       "en": "behind",
+       "lv": "în spatele"
+      },
+      {
+       "id": "g1.3",
+       "en": "under",
+       "lv": "sub"
+      },
+      {
+       "id": "g1.4",
+       "en": "above, over",
+       "lv": "deasupra"
+      },
+      {
+       "id": "g1.5",
+       "en": "next to",
+       "lv": "lângă"
+      },
+      {
+       "id": "g1.6",
+       "en": "between",
+       "lv": "între"
+      },
+      {
+       "id": "g1.7",
+       "lv": "Prepoziția stă înaintea substantivului: *in front of the mirror* — în fața oglinzii. *in front* cere *of*, *next* cere *to*, dar *behind*, *under*, *above* și *between* se folosesc fără *of*."
+      },
+      {
+       "id": "g1.8",
+       "lv": "*above* și *over* înseamnă amândouă „deasupra”. *over* înseamnă și „peste”: *go over the bridge* — a trece peste pod."
+      }
+     ]
+    },
+    {
+     "title": "Încotro? și unde? — aceeași prepoziție",
+     "id": "g-kurp",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "În engleză, *where?* înseamnă și „unde?”, și „încotro?”. Substantivul nu se schimbă, iar aceste prepoziții sunt aceleași în ambele cazuri. Dacă există mișcare, o arată verbul: *is putting* (pune), *is sitting down* (se așază) — încotro?; *is* (este, se află), *is sitting* (stă așezat) — unde?"
+      },
+      {
+       "id": "g2.2",
+       "en": "He is putting the bucket under the bench.",
+       "lv": "El pune găleata sub bancă."
+      },
+      {
+       "id": "g2.3",
+       "en": "The bucket is under the bench.",
+       "lv": "Găleata stă sub bancă."
+      },
+      {
+       "id": "g2.4",
+       "en": "He is sitting down next to his grandfather.",
+       "lv": "El se așază lângă bunic."
+      },
+      {
+       "id": "g2.5",
+       "en": "He is sitting next to his grandfather.",
+       "lv": "El stă așezat lângă bunic."
+      }
+     ]
+    },
+    {
+     "title": "Rezumat: încotro?",
+     "id": "g-kopkurp",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "He is going into the room.",
+       "lv": "El merge în cameră."
+      },
+      {
+       "id": "g3.2",
+       "en": "He is going to the piano.",
+       "lv": "El merge la pian."
+      },
+      {
+       "id": "g3.3",
+       "en": "He is going into the yard.",
+       "lv": "El merge în curte."
+      },
+      {
+       "id": "g3.4",
+       "en": "He is stepping in front of the board.",
+       "lv": "El se duce în fața tablei."
+      },
+      {
+       "id": "g3.5",
+       "en": "He is going behind the fence.",
+       "lv": "El merge în spatele gardului."
+      },
+      {
+       "id": "g3.6",
+       "en": "He is going under the tree.",
+       "lv": "El merge sub copac."
+      },
+      {
+       "id": "g3.7",
+       "en": "He is crossing the bridge.",
+       "lv": "El trece podul."
+      },
+      {
+       "id": "g3.8",
+       "en": "He is sitting down next to the gazebo.",
+       "lv": "El se așază lângă foișor."
+      },
+      {
+       "id": "g3.9",
+       "en": "He is sitting down between his brother and his sister.",
+       "lv": "El se așază între fratele și sora lui."
+      }
+     ]
+    },
+    {
+     "title": "Rezumat: unde?",
+     "id": "g-kopkur",
+     "items": [
+      {
+       "id": "g4.1",
+       "en": "He is in the room.",
+       "lv": "El este în cameră."
+      },
+      {
+       "id": "g4.2",
+       "en": "He is at the piano.",
+       "lv": "El este la pian."
+      },
+      {
+       "id": "g4.3",
+       "en": "He is in the yard.",
+       "lv": "El este în curte."
+      },
+      {
+       "id": "g4.4",
+       "en": "He is standing in front of the board.",
+       "lv": "El stă în fața tablei."
+      },
+      {
+       "id": "g4.5",
+       "en": "He is behind the fence.",
+       "lv": "El este în spatele gardului."
+      },
+      {
+       "id": "g4.6",
+       "en": "He is under the tree.",
+       "lv": "El este sub copac."
+      },
+      {
+       "id": "g4.7",
+       "en": "He is on the bridge.",
+       "lv": "El este pe pod."
+      },
+      {
+       "id": "g4.8",
+       "en": "He is sitting next to the gazebo.",
+       "lv": "El stă așezat lângă foișor."
+      },
+      {
+       "id": "g4.9",
+       "en": "He is sitting between his brother and his sister.",
+       "lv": "El stă așezat între fratele și sora lui."
+      }
+     ]
+    },
+    {
+     "title": "*go to* / *go into* / *go up to*",
+     "id": "g-entrar",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "*go to* — a merge la; *go into* — a intra în; *come into* — a intra, a veni înăuntru; *go up to* — a se apropia de; *go out of* — a ieși din."
+      },
+      {
+       "id": "g5.2",
+       "en": "The pupil is going to school.",
+       "lv": "Elevul merge la școală."
+      },
+      {
+       "id": "g5.3",
+       "en": "The teacher is going into the classroom.",
+       "lv": "Profesorul intră în clasă."
+      },
+      {
+       "id": "g5.4",
+       "en": "We are going out of the house.",
+       "lv": "Ieșim din casă."
+      },
+      {
+       "id": "g5.5",
+       "en": "The pupil is going up to the board.",
+       "lv": "Elevul se apropie de tablă."
+      }
+     ]
+    },
+    {
+     "title": "*the map*",
+     "id": "g-mapa",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*map* este harta pe care se văd țări, orașe și râuri. Pentru cartea de joc și pentru felicitare există în engleză alt cuvânt — *card*."
+      }
+     ]
+    },
+    {
+     "title": "*show*, *hang*",
+     "id": "g-mostrar",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "După *he* și *she* se adaugă -s. După *show* se numește de obicei mai întâi cui îi arăți, apoi ce arăți: *He shows the teacher a map.* — El îi arată profesorului o hartă."
+      },
+      {
+       "id": "g7.1",
+       "en": "I show",
+       "lv": "eu arăt"
+      },
+      {
+       "id": "g7.2",
+       "en": "you show",
+       "lv": "tu arăți"
+      },
+      {
+       "id": "g7.3",
+       "en": "he / she shows",
+       "lv": "el / ea arată"
+      },
+      {
+       "id": "g7.4",
+       "en": "we show",
+       "lv": "noi arătăm"
+      },
+      {
+       "id": "g7.5",
+       "en": "you show",
+       "lv": "voi arătați"
+      },
+      {
+       "id": "g7.6",
+       "en": "they show",
+       "lv": "ei / ele arată"
+      },
+      {
+       "id": "g7.7",
+       "en": "I hang, you hang, he hangs",
+       "lv": "eu agăț, tu agăți, el agață"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronunție",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "În cuvintele *behind* și *between* este accentuată a doua silabă: biHAIND, biTUI:N."
+      },
+      {
+       "id": "i.2",
+       "lv": "Literele ow din cuvintele *show*, *throw* și *grow* se pronunță ou: (șou), (throu), (grou)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Literele ou se pronunță diferit de la un cuvânt la altul: *country* (KANtri), dar *mountain* (MAUNtin)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Literele dge se pronunță ca g din „geam”: *bridge* (brigi)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Litera r de la sfârșitul cuvântului de obicei nu se pronunță în Marea Britanie (se aude numai dacă următorul cuvânt începe cu o vocală): *mirror* (MIra), *river* (RIva), *chair* (ce-a)."
+      },
+      {
+       "id": "i.6",
+       "lv": "Literele th din cuvântul *throw* se pronunță fără voce (throu), iar în cuvintele *the* și *grandfather* — cu voce: (dhă), (GRÄNfa:dha)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Exercițiu",
+   "intro": "Ține minte: *to* — la, spre, până la; *in* — în (și *in the field* — pe câmp); *at* — la, lângă; *on* — pe o suprafață. Se spune *in front of*, dar *behind* și *under* sunt fără *of*.",
+   "groups": [
+    {
+     "title": "Încotro? — completează cu *to*, *of*, *the* sau *and*",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "en": "Anna is going ... the garden.",
+       "answer": "Anna is going to the garden."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "en": "Anna is going ... the pond.",
+       "answer": "Anna is going to the pond."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "en": "Anna is stepping in front ... the mill.",
+       "answer": "Anna is stepping in front of the mill."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "en": "Anna is going behind ... barn.",
+       "answer": "Anna is going behind the barn."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "en": "Anna is going ... the field.",
+       "answer": "Anna is going to the field."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "en": "Anna is crossing ... bridge.",
+       "answer": "Anna is crossing the bridge."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "en": "Anna is sitting down under ... tree.",
+       "answer": "Anna is sitting down under the tree."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "en": "Anna is sitting down between the bush ... the gazebo.",
+       "answer": "Anna is sitting down between the bush and the gazebo."
+      }
+     ]
+    },
+    {
+     "title": "Unde? — completează cu *in*, *at*, *on*, *of*, *the* sau *and*",
+     "items": [
+      {
+       "id": "f.9",
+       "type": "fill",
+       "en": "Anna is often ... the garden.",
+       "answer": "Anna is often in the garden."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "en": "Anna is often ... the pond.",
+       "answer": "Anna is often at the pond."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "en": "Anna is often in front ... the mill.",
+       "answer": "Anna is often in front of the mill."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "en": "Anna is often behind ... barn.",
+       "answer": "Anna is often behind the barn."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "en": "Anna is often ... the field.",
+       "answer": "Anna is often in the field."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "en": "Anna is often ... the bridge.",
+       "answer": "Anna is often on the bridge."
+      },
+      {
+       "id": "f.15",
+       "type": "fill",
+       "en": "Anna is often under ... tree.",
+       "answer": "Anna is often under the tree."
+      },
+      {
+       "id": "f.16",
+       "type": "fill",
+       "en": "Anna is often between the bush ... the gazebo.",
+       "answer": "Anna is often between the bush and the gazebo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Tradu",
+   "intro": "Spune în engleză. Aceasta este o povestire în care acțiunile urmează una după alta, de aceea folosește prezentul simplu: *he comes*, *he shows*. Pe cartonaș apare apoi răspunsul.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Profesorul intră în clasă.",
+       "en": "The teacher comes into the classroom.",
+       "also": [
+        "The teacher is coming into the classroom."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "El are o hartă în mână.",
+       "en": "He has a map in his hand.",
+       "also": [
+        "He has got a map in his hand.",
+        "He's got a map in his hand."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "El agață harta pe perete.",
+       "en": "He hangs the map on the wall.",
+       "also": [
+        "He is hanging the map on the wall.",
+        "He's hanging the map on the wall."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "El le arată elevilor și elevelor multe țări, orașe, munți, lacuri și râuri.",
+       "en": "He shows the pupils many countries, cities, mountains, lakes and rivers.",
+       "also": [
+        "He is showing the pupils many countries, cities, mountains, lakes and rivers.",
+        "He's showing the pupils many countries, cities, mountains, lakes and rivers.",
+        "He shows the pupils a lot of countries, cities, mountains, lakes and rivers."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Apoi profesorul cheamă un elev.",
+       "en": "Then the teacher calls a pupil."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Elevul se apropie de hartă.",
+       "en": "The pupil goes up to the map.",
+       "also": [
+        "The pupil is going up to the map."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "El rămâne în picioare în fața hărții.",
+       "en": "He stays standing in front of the map.",
+       "also": [
+        "He stops in front of the map."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "El numește orașele, munții și râurile și i le arată profesorului.",
+       "en": "He names the cities, mountains and rivers and shows them to the teacher.",
+       "also": [
+        "He names and shows the teacher the cities, mountains and rivers."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Așa lucrează profesorul în clasă.",
+       "en": "This is how the teacher works in the classroom.",
+       "also": [
+        "That is how the teacher works in the classroom."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

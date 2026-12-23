@@ -1,0 +1,801 @@
+{
+ "id": "lesson12",
+ "title": "Lecția 12",
+ "subtitle": "Gradele de comparație, than / as ... as, vârsta, adjectivele și culorile",
+ "intro": "A douăsprezecea lecție: gradele de comparație, than și as ... as, vârsta, adjectivele și culorile.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialoguri / propoziții",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "What is your name? My name is Jack Pitt.",
+       "lv": "Cum te cheamă? Mă cheamă Jack Pitt."
+      },
+      {
+       "id": "d.2",
+       "en": "How many brothers do you have, Jack? I have one brother.",
+       "lv": "Câți frați ai, Jack? Am un frate."
+      },
+      {
+       "id": "d.3",
+       "en": "What is his name? His name is Max.",
+       "lv": "Cum îl cheamă? Îl cheamă Max."
+      },
+      {
+       "id": "d.4",
+       "en": "Is Max tall? No, he is shorter than me.",
+       "lv": "Max este înalt? Nu, este mai scund decât mine."
+      },
+      {
+       "id": "d.5",
+       "en": "How old are you? I am twelve years old.",
+       "lv": "Câți ani ai? Am doisprezece ani."
+      },
+      {
+       "id": "d.6",
+       "en": "How old is Max? Max is ten years old.",
+       "lv": "Câți ani are Max? Max are zece ani."
+      },
+      {
+       "id": "d.7",
+       "en": "How many sisters do you have? I have two sisters.",
+       "lv": "Câte surori ai? Am două surori."
+      },
+      {
+       "id": "d.8",
+       "en": "What are their names? Their names are Ella and Ivy.",
+       "lv": "Cum le cheamă? Le cheamă Ella și Ivy."
+      },
+      {
+       "id": "d.9",
+       "en": "Ivy is older than me; she is thirteen years old.",
+       "lv": "Ivy este mai mare decât mine; are treisprezece ani."
+      },
+      {
+       "id": "d.10",
+       "en": "She is as old as my cousin.",
+       "lv": "Ea are aceeași vârstă ca vărul meu."
+      },
+      {
+       "id": "d.11",
+       "en": "Who is the oldest? The grandmother is the oldest.",
+       "lv": "Cine este cel mai în vârstă? Bunica este cea mai în vârstă."
+      },
+      {
+       "id": "d.12",
+       "en": "Who is older, Mrs Miller or the teacher?",
+       "lv": "Cine este mai în vârstă, doamna Miller sau profesorul?"
+      },
+      {
+       "id": "d.13",
+       "en": "Mrs Miller is as old as the teacher.",
+       "lv": "Doamna Miller este la fel de în vârstă ca profesorul."
+      },
+      {
+       "id": "d.14",
+       "en": "Who is the youngest? Ella is the youngest.",
+       "lv": "Cine este cea mai tânără? Ella este cea mai tânără."
+      },
+      {
+       "id": "d.15",
+       "en": "The brother is lazy, but the sister is hard-working.",
+       "lv": "Fratele este leneș, dar sora este harnică."
+      },
+      {
+       "id": "d.16",
+       "en": "The pupil is short, but the teacher is tall.",
+       "lv": "Elevul este scund, dar profesorul este înalt."
+      },
+      {
+       "id": "d.17",
+       "en": "The pupil is young, but the teacher is old.",
+       "lv": "Eleva este tânără, dar profesoara este în vârstă."
+      },
+      {
+       "id": "d.18",
+       "en": "The son is healthy, but the daughter is ill.",
+       "lv": "Fiul este sănătos, dar fiica este bolnavă."
+      },
+      {
+       "id": "d.19",
+       "en": "The pen is blue; the pencil is brown.",
+       "lv": "Pixul este albastru, creionul este maro."
+      },
+      {
+       "id": "d.20",
+       "en": "The ruler is yellow; the rubber is grey.",
+       "lv": "Rigla este galbenă, radiera este gri."
+      },
+      {
+       "id": "d.21",
+       "en": "The tree is green; the flower is red.",
+       "lv": "Copacul este verde, floarea este roșie."
+      },
+      {
+       "id": "d.22",
+       "en": "The ink is black; the chalk is white.",
+       "lv": "Cerneala este neagră, creta este albă."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Cuvinte",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "be called",
+       "lv": "a se numi",
+       "ipa": "bi: ko:ld"
+      },
+      {
+       "id": "v.2",
+       "en": "what is your name?",
+       "lv": "cum te cheamă?",
+       "ipa": "uot iz io: neim"
+      },
+      {
+       "id": "v.3",
+       "en": "my name is",
+       "lv": "mă cheamă",
+       "ipa": "mai neim iz"
+      },
+      {
+       "id": "v.4",
+       "en": "the pit",
+       "lv": "groapă",
+       "ipa": "dhă pit"
+      },
+      {
+       "id": "v.5",
+       "en": "how many?",
+       "lv": "câți?, câte?",
+       "ipa": "hau MEni"
+      },
+      {
+       "id": "v.6",
+       "en": "tall",
+       "lv": "înalt",
+       "ipa": "to:l"
+      },
+      {
+       "id": "v.7",
+       "en": "short",
+       "lv": "scund",
+       "ipa": "șo:t"
+      },
+      {
+       "id": "v.8",
+       "en": "shorter than me",
+       "lv": "mai scund decât mine",
+       "ipa": "ȘO:ta dhän mi:"
+      },
+      {
+       "id": "v.9",
+       "en": "older",
+       "lv": "mai în vârstă, mai mare",
+       "ipa": "OULda"
+      },
+      {
+       "id": "v.10",
+       "en": "young",
+       "lv": "tânăr",
+       "ipa": "iang"
+      },
+      {
+       "id": "v.11",
+       "en": "younger",
+       "lv": "mai tânăr, mai mic",
+       "ipa": "IANGga"
+      },
+      {
+       "id": "v.12",
+       "en": "as old as",
+       "lv": "de aceeași vârstă ca",
+       "ipa": "äz ould äz"
+      },
+      {
+       "id": "v.13",
+       "en": "my",
+       "lv": "meu, mea",
+       "ipa": "mai"
+      },
+      {
+       "id": "v.14",
+       "en": "the cousin",
+       "lv": "văr (și verișoară)",
+       "ipa": "dhă KAZăn"
+      },
+      {
+       "id": "v.15",
+       "en": "the oldest",
+       "lv": "cel mai în vârstă, cea mai în vârstă",
+       "ipa": "dhi: OULdist"
+      },
+      {
+       "id": "v.16",
+       "en": "the youngest",
+       "lv": "cel mai tânăr, cea mai tânără",
+       "ipa": "dhă IANGghist"
+      },
+      {
+       "id": "v.17",
+       "en": "lazy",
+       "lv": "leneș",
+       "ipa": "LEIzi"
+      },
+      {
+       "id": "v.18",
+       "en": "hard-working",
+       "lv": "harnic",
+       "ipa": "ha:d UĂ:king"
+      },
+      {
+       "id": "v.19",
+       "en": "blue",
+       "lv": "albastru",
+       "ipa": "blu:"
+      },
+      {
+       "id": "v.20",
+       "en": "brown",
+       "lv": "maro",
+       "ipa": "braun"
+      },
+      {
+       "id": "v.21",
+       "en": "yellow",
+       "lv": "galben",
+       "ipa": "IELou"
+      },
+      {
+       "id": "v.22",
+       "en": "the ruler",
+       "lv": "riglă",
+       "ipa": "dhă RU:la"
+      },
+      {
+       "id": "v.23",
+       "en": "grey",
+       "lv": "gri",
+       "ipa": "grei"
+      },
+      {
+       "id": "v.24",
+       "en": "the tree",
+       "lv": "copac",
+       "ipa": "dhă tri:"
+      },
+      {
+       "id": "v.25",
+       "en": "green",
+       "lv": "verde",
+       "ipa": "gri:n"
+      },
+      {
+       "id": "v.26",
+       "en": "the flower",
+       "lv": "floare",
+       "ipa": "dhă FLAUa"
+      },
+      {
+       "id": "v.27",
+       "en": "red",
+       "lv": "roșu",
+       "ipa": "red"
+      },
+      {
+       "id": "v.28",
+       "en": "the ink",
+       "lv": "cerneală",
+       "ipa": "dhi: ink"
+      },
+      {
+       "id": "v.29",
+       "en": "the chalk",
+       "lv": "cretă",
+       "ipa": "dhă cio:k"
+      },
+      {
+       "id": "v.30",
+       "en": "white",
+       "lv": "alb",
+       "ipa": "uait"
+      },
+      {
+       "id": "v.31",
+       "en": "black",
+       "lv": "negru",
+       "ipa": "bläk"
+      },
+      {
+       "id": "v.32",
+       "en": "the son, the daughter",
+       "lv": "fiu, fiică",
+       "ipa": "dhă san, dhă DO:ta"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronunție",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Litera o din cuvântul *old* se pronunță ou: (ould). La fel sună ow la sfârșitul cuvântului *yellow*: (IELou)."
+      },
+      {
+       "id": "i.2",
+       "lv": "În cuvântul *chalk* nu se pronunță litera l: (cio:k). În cuvântul *white* nu se pronunță h: (uait), iar în cuvântul *daughter* nu se pronunță gh: (DO:ta)."
+      },
+      {
+       "id": "i.3",
+       "lv": "La sfârșitul cuvântului *young* este un singur sunet, ng (iang), dar în cuvintele *younger* și *youngest* după el se aude și g: (IANGga), (IANGghist)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatică",
+   "groups": [
+    {
+     "title": "Comparativul",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Adjectivelor scurte li se adaugă -er. Înaintea cuvintelor mai lungi se pune *more* (mai). Comparația se face cu *than* (decât)."
+      },
+      {
+       "id": "g1.2",
+       "en": "tall — taller",
+       "lv": "înalt — mai înalt"
+      },
+      {
+       "id": "g1.3",
+       "en": "short — shorter",
+       "lv": "scurt, scund — mai scurt, mai scund"
+      },
+      {
+       "id": "g1.4",
+       "en": "big — bigger",
+       "lv": "mare — mai mare (g se dublează)"
+      },
+      {
+       "id": "g1.5",
+       "en": "lazy — lazier",
+       "lv": "leneș — mai leneș (y se transformă în i)"
+      },
+      {
+       "id": "g1.6",
+       "en": "hard-working — more hard-working",
+       "lv": "harnic — mai harnic"
+      },
+      {
+       "id": "g1.7",
+       "en": "Max is shorter than me.",
+       "lv": "Max este mai scund decât mine."
+      },
+      {
+       "id": "g1.8",
+       "lv": "În conversație se spune *than me*. Se poate spune și *than I am* — decât sunt eu."
+      }
+     ]
+    },
+    {
+     "title": "Egalitatea: *as ... as*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Egalitatea se exprimă cu *as ... as* (la fel de ... ca). Adjectivul rămâne la gradul pozitiv."
+      },
+      {
+       "id": "g2.2",
+       "en": "Ivy is as tall as my cousin.",
+       "lv": "Ivy este la fel de înaltă ca vărul meu."
+      },
+      {
+       "id": "g2.3",
+       "en": "Ivy is as old as my cousin.",
+       "lv": "Ivy este la fel de în vârstă ca vărul meu."
+      },
+      {
+       "id": "g2.4",
+       "en": "Max is not as tall as Ralph.",
+       "lv": "Max nu este la fel de înalt ca Ralph."
+      }
+     ]
+    },
+    {
+     "title": "Superlativul",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Superlativul se formează cu *the* și terminația -est: *the tallest*. Înaintea cuvintelor mai lungi se pune *the most*: *the most hard-working*."
+      },
+      {
+       "id": "g3.2",
+       "en": "Ella is the youngest.",
+       "lv": "Ella este cea mai tânără."
+      },
+      {
+       "id": "g3.3",
+       "en": "The grandmother is the oldest.",
+       "lv": "Bunica este cea mai în vârstă."
+      }
+     ]
+    },
+    {
+     "title": "Vârsta",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "În română spunem „am zece ani”. În engleză, pentru vârstă nu se folosește *have*, ci *am*, *is* sau *are*."
+      },
+      {
+       "id": "g4.2",
+       "en": "I am ten years old.",
+       "lv": "Am zece ani."
+      },
+      {
+       "id": "g4.3",
+       "en": "Ivy is older than me.",
+       "lv": "Ivy este mai mare decât mine."
+      }
+     ]
+    },
+    {
+     "title": "Grade de comparație neregulate",
+     "id": "g-irr",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "good — better — the best",
+       "lv": "bun — mai bun — cel mai bun"
+      },
+      {
+       "id": "g5.2",
+       "en": "bad — worse — the worst",
+       "lv": "rău — mai rău — cel mai rău"
+      },
+      {
+       "id": "g5.3",
+       "en": "much / many — more — the most",
+       "lv": "mult — mai mult — cel mai mult"
+      },
+      {
+       "id": "g5.4",
+       "en": "little — less — the least",
+       "lv": "puțin — mai puțin — cel mai puțin"
+      },
+      {
+       "id": "g5.5",
+       "en": "far — further — the furthest",
+       "lv": "departe — mai departe — cel mai departe"
+      }
+     ]
+    },
+    {
+     "title": "Culorile",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Culorile sunt adjective, iar în engleză ele nu se schimbă: *the red flower* — floarea roșie, *the red flowers* — florile roșii."
+      },
+      {
+       "id": "g6.2",
+       "en": "What colour is the flower? It is red.",
+       "lv": "Ce culoare are floarea? Este roșie."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Tradu",
+   "intro": "Spune în engleză. Pe cartonaș apare apoi răspunsul.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Cine este mai în vârstă, tu sau eu?",
+       "en": "Who is older, you or me?",
+       "also": [
+        "Who is older, you or I?",
+        "Who's older, you or me?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Tu ești mai în vârstă decât mine.",
+       "en": "You are older than me.",
+       "also": [
+        "You're older than me.",
+        "You are older than I am."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Cine este cel mai în vârstă?",
+       "en": "Who is the oldest?",
+       "also": [
+        "Who's the oldest?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Paul este cel mai în vârstă.",
+       "en": "Paul is the oldest."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Cum te cheamă?",
+       "en": "What is your name?",
+       "also": [
+        "What's your name?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Mă cheamă Peter.",
+       "en": "My name is Peter.",
+       "also": [
+        "My name's Peter.",
+        "I am called Peter."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Cum îl cheamă?",
+       "en": "What is his name?",
+       "also": [
+        "What's his name?",
+        "What is he called?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Îl cheamă John.",
+       "en": "His name is John.",
+       "also": [
+        "His name's John.",
+        "He is called John."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Cum vă numiți?",
+       "en": "What is your name?",
+       "also": [
+        "What's your name?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Câți ani aveți?",
+       "en": "How old are you?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Am 20 de ani.",
+       "en": "I am twenty years old.",
+       "also": [
+        "I'm twenty years old.",
+        "I am twenty."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Max este înalt?",
+       "en": "Is Max tall?",
+       "also": [
+        "Is Max big?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Nu, Max nu este înalt, Ralph este mai înalt.",
+       "en": "No, Max is not tall; Ralph is taller.",
+       "also": [
+        "No, Max isn't tall; Ralph is taller.",
+        "No, Max is not big; Ralph is bigger."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Cine este cel mai înalt?",
+       "en": "Who is the tallest?",
+       "also": [
+        "Who's the tallest?",
+        "Who is the biggest?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Frank este cel mai înalt.",
+       "en": "Frank is the tallest.",
+       "also": [
+        "Frank is the biggest."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Câți ani are mama?",
+       "en": "How old is the mother?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Mama este la fel de în vârstă ca tatăl.",
+       "en": "The mother is as old as the father."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Câte surori ai?",
+       "en": "How many sisters do you have?",
+       "also": [
+        "How many sisters have you got?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Am trei surori.",
+       "en": "I have three sisters.",
+       "also": [
+        "I've got three sisters."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Cum le cheamă?",
+       "en": "What are their names?",
+       "also": [
+        "What are they called?"
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Le cheamă Ella, Martha și Alice.",
+       "en": "Their names are Ella, Martha and Alice.",
+       "also": [
+        "They are called Ella, Martha and Alice."
+       ]
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Câți frați aveți dumneavoastră?",
+       "en": "How many brothers do you have?",
+       "also": [
+        "How many brothers have you got?"
+       ]
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Am un frate.",
+       "en": "I have one brother.",
+       "also": [
+        "I have a brother.",
+        "I've got one brother."
+       ]
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Ce culoare are cerneala?",
+       "en": "What colour is the ink?"
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "Este neagră.",
+       "en": "It is black.",
+       "also": [
+        "It's black."
+       ]
+      },
+      {
+       "id": "t.26",
+       "type": "translate",
+       "lv": "Ce culoare are creta?",
+       "en": "What colour is the chalk?"
+      },
+      {
+       "id": "t.27",
+       "type": "translate",
+       "lv": "Este albă.",
+       "en": "It is white.",
+       "also": [
+        "It's white."
+       ]
+      },
+      {
+       "id": "t.28",
+       "type": "translate",
+       "lv": "Ce culoare au florile?",
+       "en": "What colour are the flowers?"
+      },
+      {
+       "id": "t.29",
+       "type": "translate",
+       "lv": "Sunt albastre, roșii, galbene și albe.",
+       "en": "They are blue, red, yellow and white.",
+       "also": [
+        "They're blue, red, yellow and white."
+       ]
+      },
+      {
+       "id": "t.30",
+       "type": "translate",
+       "lv": "Fratele este sănătos?",
+       "en": "Is the brother healthy?",
+       "also": [
+        "Is the brother well?"
+       ]
+      },
+      {
+       "id": "t.31",
+       "type": "translate",
+       "lv": "Da, fratele este sănătos, dar sora este bolnavă.",
+       "en": "Yes, the brother is healthy, but the sister is ill.",
+       "also": [
+        "Yes, the brother is well, but the sister is ill."
+       ]
+      },
+      {
+       "id": "t.32",
+       "type": "translate",
+       "lv": "Sunteți fericiți?",
+       "en": "Are you happy?"
+      },
+      {
+       "id": "t.33",
+       "type": "translate",
+       "lv": "Da, suntem fericiți pentru că suntem sănătoși.",
+       "en": "Yes, we are happy because we are healthy.",
+       "also": [
+        "Yes, we're happy because we're healthy."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

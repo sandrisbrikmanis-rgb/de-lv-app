@@ -1,0 +1,837 @@
+{
+ "id": "lesson11",
+ "title": "Lecția 11",
+ "subtitle": "have, not any / no, posesia și substantivele compuse",
+ "intro": "A unsprezecea lecție: have, negația cu not any și no, exprimarea posesiei, substantivele compuse și ordinea cuvintelor cu because.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialoguri / propoziții",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I have a brother.",
+       "lv": "Eu am un frate."
+      },
+      {
+       "id": "d.2",
+       "en": "You have a brother.",
+       "lv": "Tu ai un frate."
+      },
+      {
+       "id": "d.3",
+       "en": "He has a brother.",
+       "lv": "El are un frate."
+      },
+      {
+       "id": "d.4",
+       "en": "She has a brother.",
+       "lv": "Ea are un frate."
+      },
+      {
+       "id": "d.5",
+       "en": "The child has a brother.",
+       "lv": "Copilul are un frate."
+      },
+      {
+       "id": "d.6",
+       "en": "We have a brother.",
+       "lv": "Noi avem un frate."
+      },
+      {
+       "id": "d.7",
+       "en": "You have a brother.",
+       "lv": "Voi aveți un frate."
+      },
+      {
+       "id": "d.8",
+       "en": "They have a brother.",
+       "lv": "Ei au un frate."
+      },
+      {
+       "id": "d.9",
+       "en": "I do not have any brothers.",
+       "lv": "Eu nu am niciun frate."
+      },
+      {
+       "id": "d.10",
+       "en": "You do not have any brothers.",
+       "lv": "Tu nu ai niciun frate."
+      },
+      {
+       "id": "d.11",
+       "en": "He does not have any brothers.",
+       "lv": "El nu are niciun frate."
+      },
+      {
+       "id": "d.12",
+       "en": "She does not have any brothers.",
+       "lv": "Ea nu are niciun frate."
+      },
+      {
+       "id": "d.13",
+       "en": "The child does not have any brothers.",
+       "lv": "Copilul nu are niciun frate."
+      },
+      {
+       "id": "d.14",
+       "en": "We do not have any brothers.",
+       "lv": "Noi nu avem niciun frate."
+      },
+      {
+       "id": "d.15",
+       "en": "You do not have any brothers.",
+       "lv": "Voi nu aveți niciun frate."
+      },
+      {
+       "id": "d.16",
+       "en": "They do not have any brothers.",
+       "lv": "Ei nu au niciun frate."
+      },
+      {
+       "id": "d.17",
+       "en": "I have a room.",
+       "lv": "Am o cameră."
+      },
+      {
+       "id": "d.18",
+       "en": "The room is not big, but it is bright and warm.",
+       "lv": "Camera nu este mare, dar este luminoasă și caldă."
+      },
+      {
+       "id": "d.19",
+       "en": "The room has a window.",
+       "lv": "Camera are o fereastră."
+      },
+      {
+       "id": "d.20",
+       "en": "The window is wide.",
+       "lv": "Fereastra este lată."
+      },
+      {
+       "id": "d.21",
+       "en": "You have a desk.",
+       "lv": "Ai un birou."
+      },
+      {
+       "id": "d.22",
+       "en": "There are three books there.",
+       "lv": "Acolo se află trei cărți."
+      },
+      {
+       "id": "d.23",
+       "en": "Anna has a pen, a pencil and a rubber.",
+       "lv": "Anna are un pix, un creion și o radieră."
+      },
+      {
+       "id": "d.24",
+       "en": "Anna is writing and asks, “Frank, are you writing too?”",
+       "lv": "Anna scrie și întreabă: „Frank, scrii și tu?”"
+      },
+      {
+       "id": "d.25",
+       "en": "Frank answers, “I cannot write. I do not have an exercise book, a pencil or a rubber.”",
+       "lv": "Frank răspunde: „Nu pot scrie. Nu am nici caiet, nici creion, nici radieră.”"
+      },
+      {
+       "id": "d.26",
+       "en": "Anna says, “Take this exercise book and this pencil. We will work together.”",
+       "lv": "Anna spune: „Ia acest caiet și acest creion. Vom lucra împreună.”"
+      },
+      {
+       "id": "d.27",
+       "en": "Anna and Frank often work together.",
+       "lv": "Anna și Frank lucrează des împreună."
+      },
+      {
+       "id": "d.28",
+       "en": "They are friends.",
+       "lv": "Ei sunt prieteni."
+      },
+      {
+       "id": "d.29",
+       "en": "What do you have? I have a wardrobe, a table and two chairs.",
+       "lv": "Ce ai? Am un dulap, o masă și două scaune."
+      },
+      {
+       "id": "d.30",
+       "en": "What do you have? We have a table lamp, a bookshelf and a map.",
+       "lv": "Ce aveți? Avem o lampă de birou, un raft de cărți și o hartă."
+      },
+      {
+       "id": "d.31",
+       "en": "Who is happy?",
+       "lv": "Cine este fericit?"
+      },
+      {
+       "id": "d.32",
+       "en": "I am happy because I have a father and a mother.",
+       "lv": "Sunt fericit pentru că am un tată și o mamă."
+      },
+      {
+       "id": "d.33",
+       "en": "We are happy because we have brothers and sisters.",
+       "lv": "Suntem fericiți pentru că avem frați și surori."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Cuvinte",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "I have",
+       "lv": "eu am",
+       "ipa": "ai häv"
+      },
+      {
+       "id": "v.2",
+       "en": "you have",
+       "lv": "tu ai",
+       "ipa": "iu: häv"
+      },
+      {
+       "id": "v.3",
+       "en": "he has",
+       "lv": "el are",
+       "ipa": "hi: häz"
+      },
+      {
+       "id": "v.4",
+       "en": "we have",
+       "lv": "noi avem",
+       "ipa": "ui: häv"
+      },
+      {
+       "id": "v.5",
+       "en": "you have",
+       "lv": "voi aveți",
+       "ipa": "iu: häv"
+      },
+      {
+       "id": "v.6",
+       "en": "they have",
+       "lv": "ei au",
+       "ipa": "dhei häv"
+      },
+      {
+       "id": "v.7",
+       "en": "the brother",
+       "lv": "frate",
+       "ipa": "dhă BRAdha"
+      },
+      {
+       "id": "v.8",
+       "en": "the brothers",
+       "lv": "frați",
+       "ipa": "dhă BRAdhaz"
+      },
+      {
+       "id": "v.9",
+       "en": "the room",
+       "lv": "cameră",
+       "ipa": "dhă ru:m"
+      },
+      {
+       "id": "v.10",
+       "en": "is not",
+       "lv": "nu este",
+       "ipa": "iz not"
+      },
+      {
+       "id": "v.11",
+       "en": "big",
+       "lv": "mare",
+       "ipa": "big"
+      },
+      {
+       "id": "v.12",
+       "en": "bright",
+       "lv": "luminos",
+       "ipa": "brait"
+      },
+      {
+       "id": "v.13",
+       "en": "warm",
+       "lv": "cald",
+       "ipa": "uo:m"
+      },
+      {
+       "id": "v.14",
+       "en": "wide",
+       "lv": "lat",
+       "ipa": "uaid"
+      },
+      {
+       "id": "v.15",
+       "en": "the desk",
+       "lv": "birou, masă de scris",
+       "ipa": "dhă desk"
+      },
+      {
+       "id": "v.16",
+       "en": "there",
+       "lv": "acolo",
+       "ipa": "dhe-a"
+      },
+      {
+       "id": "v.17",
+       "en": "not any",
+       "lv": "niciun, nicio",
+       "ipa": "not ENi"
+      },
+      {
+       "id": "v.18",
+       "en": "together",
+       "lv": "împreună",
+       "ipa": "tăGHEdha"
+      },
+      {
+       "id": "v.19",
+       "en": "often",
+       "lv": "des",
+       "ipa": "OFăn"
+      },
+      {
+       "id": "v.20",
+       "en": "the friend",
+       "lv": "prieten",
+       "ipa": "dhă frend"
+      },
+      {
+       "id": "v.21",
+       "en": "the friends",
+       "lv": "prieteni",
+       "ipa": "dhă frendz"
+      },
+      {
+       "id": "v.22",
+       "en": "the wardrobe",
+       "lv": "dulap",
+       "ipa": "dhă UO:droub"
+      },
+      {
+       "id": "v.23",
+       "en": "the chair",
+       "lv": "scaun",
+       "ipa": "dhă ce-a"
+      },
+      {
+       "id": "v.24",
+       "en": "the chairs",
+       "lv": "scaune",
+       "ipa": "dhă ce-az"
+      },
+      {
+       "id": "v.25",
+       "en": "the table lamp",
+       "lv": "lampă de birou",
+       "ipa": "dhă TEIBl lämp"
+      },
+      {
+       "id": "v.26",
+       "en": "the bookshelf",
+       "lv": "raft de cărți",
+       "ipa": "dhă BUKșălf"
+      },
+      {
+       "id": "v.27",
+       "en": "the map",
+       "lv": "hartă",
+       "ipa": "dhă mäp"
+      },
+      {
+       "id": "v.28",
+       "en": "the rubber",
+       "lv": "radieră",
+       "ipa": "dhă RABa"
+      },
+      {
+       "id": "v.29",
+       "en": "happy",
+       "lv": "fericit",
+       "ipa": "HÄpi"
+      },
+      {
+       "id": "v.30",
+       "en": "because",
+       "lv": "pentru că",
+       "ipa": "biKOZ"
+      },
+      {
+       "id": "v.31",
+       "en": "the sister",
+       "lv": "soră",
+       "ipa": "dhă SISta"
+      },
+      {
+       "id": "v.32",
+       "en": "the sisters",
+       "lv": "surori",
+       "ipa": "dhă SIStaz"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronunție",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Litera h de la începutul cuvântului se pronunță ca o expirație ușoară, fără frecare puternică: *have* (häv), *happy* (HÄpi)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Literele th din mijlocul cuvântului, între vocale, se pronunță adesea sonor, ca dh: *brother* (BRAdha), *together* (tăGHEdha)."
+      },
+      {
+       "id": "i.3",
+       "lv": "În cuvântul *friend*, literele ie se pronunță ca un e scurt: (frend). În cuvântul *often*, mulți nu pronunță litera t: (OFăn). Este corect și cu t."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatică",
+   "groups": [
+    {
+     "title": "*have* — posesia",
+     "id": "g-have",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "Cu *have* se exprimă în engleză posesia, la fel ca în română cu „a avea”: eu am, tu ai, el are etc. După *he*, *she* și *it* forma este *has*."
+      },
+      {
+       "id": "g1.1",
+       "en": "I have",
+       "lv": "eu am"
+      },
+      {
+       "id": "g1.2",
+       "en": "you have",
+       "lv": "tu ai"
+      },
+      {
+       "id": "g1.3",
+       "en": "he / she has",
+       "lv": "el / ea are"
+      },
+      {
+       "id": "g1.4",
+       "en": "we have",
+       "lv": "noi avem"
+      },
+      {
+       "id": "g1.5",
+       "en": "you have",
+       "lv": "voi aveți"
+      },
+      {
+       "id": "g1.6",
+       "en": "they have",
+       "lv": "ei / ele au"
+      }
+     ]
+    },
+    {
+     "title": "Posesorul este subiectul",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "În engleză, la fel ca în română, cel care are ceva este subiectul (eu am, tatăl are) și stă pe primul loc: *I*, *the father*."
+      },
+      {
+       "id": "g2.2",
+       "en": "I have a table.",
+       "lv": "Am o masă."
+      },
+      {
+       "id": "g2.3",
+       "en": "The father has a book.",
+       "lv": "Tatăl are o carte."
+      },
+      {
+       "id": "g2.4",
+       "en": "They have a pencil.",
+       "lv": "Ei au un creion."
+      }
+     ]
+    },
+    {
+     "title": "Întrebarea și negația",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "La fel ca la alte verbe, se folosește verbul ajutător *do* sau *does*. După *does* se spune *have*, nu *has*."
+      },
+      {
+       "id": "g3.2",
+       "en": "Do you have a desk?",
+       "lv": "Ai un birou?"
+      },
+      {
+       "id": "g3.3",
+       "en": "Does he have a desk?",
+       "lv": "El are un birou?"
+      },
+      {
+       "id": "g3.4",
+       "en": "He does not have a desk.",
+       "lv": "El nu are birou."
+      }
+     ]
+    },
+    {
+     "title": "*have got* — în limba vorbită",
+     "id": "g-got",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "În Marea Britanie, în conversație se spune foarte des *have got*. Sensul este același: *I have got* = *I have*. Pe scurt: *I've got*, *he's got*."
+      },
+      {
+       "id": "g4.2",
+       "en": "I have got a brother.",
+       "lv": "Eu am un frate."
+      },
+      {
+       "id": "g4.3",
+       "en": "Have you got a brother?",
+       "lv": "Ai un frate?"
+      },
+      {
+       "id": "g4.4",
+       "en": "He has not got a brother.",
+       "lv": "El nu are frate."
+      }
+     ]
+    },
+    {
+     "title": "*have* — imperativul",
+     "id": "g-pav",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "Have patience!",
+       "lv": "Ai răbdare! Aveți răbdare!"
+      },
+      {
+       "id": "g5.2",
+       "en": "Mrs Miller, please have patience!",
+       "lv": "Doamnă Miller, vă rog, aveți răbdare!"
+      },
+      {
+       "id": "g5.3",
+       "en": "Have a nice day!",
+       "lv": "O zi frumoasă!"
+      }
+     ]
+    },
+    {
+     "title": "Negația cu *not any* și *no*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "În română negația este dublă: „nu am niciun”. În engleză se neagă o singură dată: fie cu *not ... any*, fie cu *no*."
+      },
+      {
+       "id": "g6.2",
+       "en": "I do not have any brothers.",
+       "lv": "Eu nu am niciun frate."
+      },
+      {
+       "id": "g6.3",
+       "en": "I have no brothers.",
+       "lv": "Eu nu am niciun frate."
+      },
+      {
+       "id": "g6.4",
+       "lv": "După *any* și *no*, cuvintele care se pot număra se pun de obicei la plural. Dacă negi mai multe lucruri, le legi cu *or*: *I do not have a pen or a pencil.* — Nu am nici pix, nici creion."
+      }
+     ]
+    },
+    {
+     "title": "Ordinea cuvintelor cu *because*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*because* înseamnă „pentru că”. După el ordinea cuvintelor nu se schimbă. Înainte de *because* de obicei nu se pune virgulă."
+      },
+      {
+       "id": "g7.2",
+       "en": "I am happy because I have brothers.",
+       "lv": "Sunt fericit pentru că am frați."
+      },
+      {
+       "id": "g7.3",
+       "en": "We are happy because we have sisters.",
+       "lv": "Suntem fericiți pentru că avem surori."
+      }
+     ]
+    },
+    {
+     "title": "Al cui este? Terminația *'s*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Posesorul se numește primul și i se adaugă *'s*. Dacă cuvântul este la plural și se termină în -s, se adaugă numai apostroful."
+      },
+      {
+       "id": "g8.2",
+       "en": "Anna's book",
+       "lv": "cartea Annei"
+      },
+      {
+       "id": "g8.3",
+       "en": "the teacher's desk",
+       "lv": "biroul profesorului"
+      },
+      {
+       "id": "g8.4",
+       "en": "the pupils' books",
+       "lv": "cărțile elevilor"
+      }
+     ]
+    },
+    {
+     "title": "Substantive compuse",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Două substantive se pun unul lângă altul. Cuvântul principal este ultimul, iar primul arată cum este el. Unele cuvinte compuse se scriu împreună, altele — separat. Accentul cade de obicei pe primul cuvânt."
+      },
+      {
+       "id": "g9.2",
+       "en": "the table + the lamp = the table lamp",
+       "lv": "lampă de birou"
+      },
+      {
+       "id": "g9.3",
+       "en": "the book + the shelf = the bookshelf",
+       "lv": "raft de cărți"
+      },
+      {
+       "id": "g9.4",
+       "en": "the exercise + the book = the exercise book",
+       "lv": "caiet"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Tradu",
+   "intro": "Spune în engleză. Pe cartonaș apare apoi răspunsul.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Ce ai?",
+       "en": "What do you have?",
+       "also": [
+        "What have you got?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Am cărți.",
+       "en": "I have books.",
+       "also": [
+        "I have some books.",
+        "I've got books."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Cum sunt cărțile?",
+       "en": "What are the books like?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Cărțile sunt groase.",
+       "en": "The books are thick."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Doamnă Miller, aveți caiete?",
+       "en": "Mrs Miller, do you have any exercise books?",
+       "also": [
+        "Mrs Miller, do you have exercise books?",
+        "Mrs Miller, have you got any exercise books?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Nu am niciun caiet.",
+       "en": "I do not have any exercise books.",
+       "also": [
+        "I don't have any exercise books.",
+        "I have no exercise books.",
+        "I haven't got any exercise books."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Frank nu are niciun creion și nicio radieră.",
+       "en": "Frank does not have a pencil or a rubber.",
+       "also": [
+        "Frank doesn't have a pencil or a rubber.",
+        "Frank does not have any pencils or rubbers.",
+        "Frank has no pencil and no rubber.",
+        "Frank hasn't got a pencil or a rubber."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Cum este camera?",
+       "en": "What is the room like?",
+       "also": [
+        "What's the room like?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Camera este mare, luminoasă și caldă.",
+       "en": "The room is big, bright and warm.",
+       "also": [
+        "The room is large, bright and warm."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ai un birou?",
+       "en": "Do you have a desk?",
+       "also": [
+        "Have you got a desk?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Da, am un birou și o lampă de birou.",
+       "en": "Yes, I have a desk and a table lamp.",
+       "also": [
+        "Yes, I've got a desk and a table lamp."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Ce are profesorul?",
+       "en": "What does the teacher have?",
+       "also": [
+        "What has the teacher got?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Profesorul are multe cărți și un raft de cărți.",
+       "en": "The teacher has many books and a bookshelf.",
+       "also": [
+        "The teacher has a lot of books and a bookshelf."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Cine este fericit?",
+       "en": "Who is happy?",
+       "also": [
+        "Who's happy?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Copilul este fericit pentru că are un tată și o mamă.",
+       "en": "The child is happy because he has a father and a mother.",
+       "also": [
+        "The child is happy because she has a father and a mother.",
+        "The child is happy because the child has a father and a mother."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Ce face Anna?",
+       "en": "What is Anna doing?",
+       "also": [
+        "What's Anna doing?"
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Ea scrie.",
+       "en": "She is writing.",
+       "also": [
+        "She's writing."
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Scrie și Frank?",
+       "en": "Is Frank writing too?",
+       "also": [
+        "Is Frank also writing?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Nu, Frank nu scrie, el desenează.",
+       "en": "No, Frank is not writing; he is drawing.",
+       "also": [
+        "No, Frank isn't writing; he's drawing."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Ei stau în picioare?",
+       "en": "Are they standing?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Nu, ei se așază și învață.",
+       "en": "No, they are sitting down and studying.",
+       "also": [
+        "No, they're sitting down and studying.",
+        "No, they sit down and study."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

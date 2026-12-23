@@ -1,0 +1,829 @@
+{
+ "id": "lesson16",
+ "title": "Lecția 16",
+ "subtitle": "cui? — who … to?, give, come closer",
+ "intro": "A șaisprezecea lecție: cui? (who … to?), give (a da, a dărui), belong to, come closer to și exerciții.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Text / Lectură",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Who is the father giving a book to?",
+       "lv": "Cui îi dăruiește tatăl o carte?"
+      },
+      {
+       "id": "d.2",
+       "en": "The father is giving his son a book.",
+       "lv": "Tatăl îi dăruiește fiului o carte."
+      },
+      {
+       "id": "d.3",
+       "en": "The father is giving his sons books.",
+       "lv": "Tatăl le dăruiește fiilor cărți."
+      },
+      {
+       "id": "d.4",
+       "en": "Who is the mother coming closer to?",
+       "lv": "De cine se apropie mama?"
+      },
+      {
+       "id": "d.5",
+       "en": "The mother is coming closer to her daughter.",
+       "lv": "Mama se apropie de fiică."
+      },
+      {
+       "id": "d.6",
+       "en": "The mother is coming closer to her daughters.",
+       "lv": "Mama se apropie de fiice."
+      },
+      {
+       "id": "d.7",
+       "en": "Who is the farmer giving bread and milk to?",
+       "lv": "Cui îi dă fermiera pâine și lapte?"
+      },
+      {
+       "id": "d.8",
+       "en": "The farmer is giving the child bread and milk.",
+       "lv": "Fermiera îi dă copilului pâine și lapte."
+      },
+      {
+       "id": "d.9",
+       "en": "The farmer is giving the children bread and milk.",
+       "lv": "Fermiera le dă copiilor pâine și lapte."
+      },
+      {
+       "id": "d.10",
+       "en": "Who do the children obey?",
+       "lv": "De cine ascultă copiii?"
+      },
+      {
+       "id": "d.11",
+       "en": "They obey their parents.",
+       "lv": "Ei ascultă de părinți."
+      },
+      {
+       "id": "d.12",
+       "en": "Who does the dog obey?",
+       "lv": "De cine ascultă câinele?"
+      },
+      {
+       "id": "d.13",
+       "en": "The dog obeys the farmer.",
+       "lv": "Câinele ascultă de fermier."
+      },
+      {
+       "id": "d.14",
+       "en": "Who do the fields, the meadows and the forests belong to?",
+       "lv": "Cui aparțin câmpurile, pajiștile și pădurile?"
+      },
+      {
+       "id": "d.15",
+       "en": "The fields, the meadows and the forests belong to the farmers.",
+       "lv": "Câmpurile, pajiștile și pădurile aparțin țăranilor și țărăncilor."
+      },
+      {
+       "id": "d.16",
+       "en": "Who is the dog following?",
+       "lv": "Pe cine urmează câinele?"
+      },
+      {
+       "id": "d.17",
+       "en": "The dog is following the hunter.",
+       "lv": "Câinele îl urmează pe vânător."
+      },
+      {
+       "id": "d.18",
+       "en": "The dog is loyal to the hunter.",
+       "lv": "Câinele îi este credincios vânătorului."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Cuvinte",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "who … to?",
+       "lv": "cui?",
+       "ipa": "hu: … tu"
+      },
+      {
+       "id": "v.2",
+       "en": "give (as a present)",
+       "lv": "a dărui",
+       "ipa": "ghiv (äz ă PREznt)"
+      },
+      {
+       "id": "v.3",
+       "en": "to the son",
+       "lv": "fiului",
+       "ipa": "tu dhă san"
+      },
+      {
+       "id": "v.4",
+       "en": "to the sons",
+       "lv": "fiilor",
+       "ipa": "tu dhă sanz"
+      },
+      {
+       "id": "v.5",
+       "en": "come closer (to)",
+       "lv": "a se apropia",
+       "ipa": "kam KLOUsa (tu)"
+      },
+      {
+       "id": "v.6",
+       "en": "I come closer",
+       "lv": "eu mă apropii",
+       "ipa": "ai kam KLOUsa"
+      },
+      {
+       "id": "v.7",
+       "en": "you come closer",
+       "lv": "tu te apropii",
+       "ipa": "iu: kam KLOUsa"
+      },
+      {
+       "id": "v.8",
+       "en": "give",
+       "lv": "a da",
+       "ipa": "ghiv"
+      },
+      {
+       "id": "v.9",
+       "en": "I give",
+       "lv": "eu dau",
+       "ipa": "ai ghiv"
+      },
+      {
+       "id": "v.10",
+       "en": "you give",
+       "lv": "tu dai",
+       "ipa": "iu: ghiv"
+      },
+      {
+       "id": "v.11",
+       "en": "he gives",
+       "lv": "el dă",
+       "ipa": "hi: ghivz"
+      },
+      {
+       "id": "v.12",
+       "en": "the farmer",
+       "lv": "fermieră",
+       "ipa": "dhă FA:ma"
+      },
+      {
+       "id": "v.13",
+       "en": "the bread",
+       "lv": "pâine",
+       "ipa": "dhă bred"
+      },
+      {
+       "id": "v.14",
+       "en": "the milk",
+       "lv": "lapte",
+       "ipa": "dhă milk"
+      },
+      {
+       "id": "v.15",
+       "en": "obey",
+       "lv": "a asculta (de cineva)",
+       "ipa": "ăBEI"
+      },
+      {
+       "id": "v.16",
+       "en": "the farmer",
+       "lv": "fermier",
+       "ipa": "dhă FA:ma"
+      },
+      {
+       "id": "v.17",
+       "en": "belong to",
+       "lv": "a aparține",
+       "ipa": "biLONG tu"
+      },
+      {
+       "id": "v.18",
+       "en": "the field",
+       "lv": "câmp, ogor",
+       "ipa": "dhă fi:ld"
+      },
+      {
+       "id": "v.19",
+       "en": "the fields",
+       "lv": "câmpuri, ogoare",
+       "ipa": "dhă fi:ldz"
+      },
+      {
+       "id": "v.20",
+       "en": "the meadow",
+       "lv": "pajiște",
+       "ipa": "dhă MEdou"
+      },
+      {
+       "id": "v.21",
+       "en": "the meadows",
+       "lv": "pajiști",
+       "ipa": "dhă MEdouz"
+      },
+      {
+       "id": "v.22",
+       "en": "the forest",
+       "lv": "pădure",
+       "ipa": "dhă FOrist"
+      },
+      {
+       "id": "v.23",
+       "en": "the forests",
+       "lv": "păduri",
+       "ipa": "dhă FOrists"
+      },
+      {
+       "id": "v.24",
+       "en": "the farmer",
+       "lv": "țăran",
+       "ipa": "dhă FA:ma"
+      },
+      {
+       "id": "v.25",
+       "en": "the farmer",
+       "lv": "țărancă",
+       "ipa": "dhă FA:ma"
+      },
+      {
+       "id": "v.32",
+       "lv": "Fermier, fermieră, țăran și țărancă sunt în engleză unul și același cuvânt: *farmer*."
+      },
+      {
+       "id": "v.26",
+       "en": "follow",
+       "lv": "a urma",
+       "ipa": "FOlou"
+      },
+      {
+       "id": "v.27",
+       "en": "the hunter",
+       "lv": "vânător",
+       "ipa": "dhă HANta"
+      },
+      {
+       "id": "v.28",
+       "en": "loyal",
+       "lv": "credincios",
+       "ipa": "LOIăl"
+      },
+      {
+       "id": "v.29",
+       "en": "him, her",
+       "lv": "îi, lui, ei",
+       "ipa": "him, hă:"
+      },
+      {
+       "id": "v.30",
+       "en": "them",
+       "lv": "le, lor",
+       "ipa": "dhem"
+      },
+      {
+       "id": "v.31",
+       "en": "the parents",
+       "lv": "părinți",
+       "ipa": "dhă PE-Arănts"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatică",
+   "groups": [
+    {
+     "title": "Cui? — *who … to?*",
+     "id": "g-kam",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "În engleză substantivul nu se schimbă după caz, numai posesia (al cui?) este arătată de *'s*. Ceea ce în română arată terminația (fiului, fiicei), în engleză arată ordinea cuvintelor sau prepoziția *to*. La întrebare, *to* stă de obicei la sfârșitul propoziției."
+      },
+      {
+       "id": "g1.2",
+       "en": "Who is the farmer giving bread to?",
+       "lv": "Cui îi dă fermiera pâine?"
+      },
+      {
+       "id": "g1.3",
+       "en": "The farmer is giving the child bread.",
+       "lv": "Fermiera îi dă copilului pâine."
+      }
+     ]
+    },
+    {
+     "title": "Singular",
+     "id": "g-vsk",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Cu *to* se schimbă numai ceea ce stă înaintea substantivului. Cuvântul însuși rămâne la fel."
+      },
+      {
+       "id": "g2.1",
+       "en": "the son → to the son",
+       "lv": "fiul → fiului"
+      },
+      {
+       "id": "g2.2",
+       "en": "the daughter → to the daughter",
+       "lv": "fiica → fiicei"
+      },
+      {
+       "id": "g2.3",
+       "en": "the child → to the child",
+       "lv": "copilul → copilului"
+      },
+      {
+       "id": "g2.4",
+       "en": "a son → to a son",
+       "lv": "un fiu → unui fiu"
+      },
+      {
+       "id": "g2.5",
+       "en": "a mother → to a mother",
+       "lv": "o mamă → unei mame"
+      }
+     ]
+    },
+    {
+     "title": "Plural",
+     "id": "g-dsk",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "La plural este la fel."
+      },
+      {
+       "id": "g3.1",
+       "en": "the sons → to the sons",
+       "lv": "fiii → fiilor"
+      },
+      {
+       "id": "g3.2",
+       "en": "the daughters → to the daughters",
+       "lv": "fiicele → fiicelor"
+      },
+      {
+       "id": "g3.3",
+       "en": "the children → to the children",
+       "lv": "copiii → copiilor"
+      }
+     ]
+    },
+    {
+     "title": "Două ordini ale cuvintelor",
+     "id": "g-kartiba",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "După *give* se poate spune în două feluri. Dacă numești mai întâi cui îi dai, *to* nu apare. Dacă numești mai întâi ce dai, înaintea persoanei este nevoie de *to*."
+      },
+      {
+       "id": "g4.2",
+       "en": "The father is giving his son a book.",
+       "lv": "Tatăl îi dăruiește fiului o carte. (cui + ce)"
+      },
+      {
+       "id": "g4.3",
+       "en": "The father is giving a book to his son.",
+       "lv": "Tatăl îi dăruiește o carte fiului. (ce + *to* + cui)"
+      },
+      {
+       "id": "g4.4",
+       "en": "The father is giving him a book.",
+       "lv": "Tatăl îi dăruiește lui o carte."
+      },
+      {
+       "id": "g4.5",
+       "lv": "În română este de ajuns „fiului”, dar în engleză se spune de obicei și al cui este fiul: *his son*, *her daughter*, *their parents*."
+      }
+     ]
+    },
+    {
+     "title": "Cu *to* sau fără *to*?",
+     "id": "g-to",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Românescul „cui?” nu înseamnă întotdeauna *to*. Aceste cuvinte trebuie învățate împreună cu *to* sau fără el."
+      },
+      {
+       "id": "g5.2",
+       "en": "belong to, come closer to, be loyal to",
+       "lv": "a aparține, a se apropia, a fi credincios — cu *to*"
+      },
+      {
+       "id": "g5.3",
+       "en": "obey, follow",
+       "lv": "a asculta de cineva, a urma — fără *to*"
+      },
+      {
+       "id": "g5.4",
+       "en": "The father is calling his son.",
+       "lv": "Tatăl îl cheamă pe fiu."
+      },
+      {
+       "id": "g5.5",
+       "en": "The father is coming closer to his son.",
+       "lv": "Tatăl se apropie de fiu."
+      }
+     ]
+    },
+    {
+     "title": "*give* — a da",
+     "id": "g-give",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "*give* înseamnă și „a da”, și „a dărui”. Dacă trebuie spus clar că este un cadou, se adaugă *as a present*."
+      },
+      {
+       "id": "g6.1",
+       "en": "I give",
+       "lv": "eu dau"
+      },
+      {
+       "id": "g6.2",
+       "en": "you give",
+       "lv": "tu dai"
+      },
+      {
+       "id": "g6.3",
+       "en": "he / she gives",
+       "lv": "el / ea dă"
+      },
+      {
+       "id": "g6.4",
+       "en": "we give",
+       "lv": "noi dăm"
+      },
+      {
+       "id": "g6.5",
+       "en": "you give",
+       "lv": "voi dați"
+      },
+      {
+       "id": "g6.6",
+       "en": "they give",
+       "lv": "ei / ele dau"
+      }
+     ]
+    },
+    {
+     "title": "*come closer* — a se apropia",
+     "id": "g-closer",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Literal înseamnă „a veni mai aproape”. Se schimbă numai *come*; înaintea persoanei sau a lucrului se pune *to*."
+      },
+      {
+       "id": "g7.1",
+       "en": "I come closer",
+       "lv": "eu mă apropii"
+      },
+      {
+       "id": "g7.2",
+       "en": "you come closer",
+       "lv": "tu te apropii"
+      },
+      {
+       "id": "g7.3",
+       "en": "he / she comes closer",
+       "lv": "el / ea se apropie"
+      },
+      {
+       "id": "g7.4",
+       "en": "we come closer",
+       "lv": "noi ne apropiem"
+      },
+      {
+       "id": "g7.5",
+       "en": "you come closer",
+       "lv": "voi vă apropiați"
+      },
+      {
+       "id": "g7.6",
+       "en": "they come closer",
+       "lv": "ei / ele se apropie"
+      }
+     ]
+    },
+    {
+     "title": "Unde se adaugă -s",
+     "id": "g-s",
+     "items": [
+      {
+       "id": "g8.1",
+       "en": "I follow, you follow, he follows",
+       "lv": "a urma"
+      },
+      {
+       "id": "g8.2",
+       "en": "I obey, you obey, he obeys",
+       "lv": "a asculta de cineva (înainte de y este o vocală, de aceea y rămâne)"
+      },
+      {
+       "id": "g8.3",
+       "en": "it belongs, they belong",
+       "lv": "a aparține"
+      },
+      {
+       "id": "g8.4",
+       "lv": "*belong* nu se folosește cu -ing: *The forest belongs to the farmer.* — Pădurea aparține țăranului."
+      }
+     ]
+    },
+    {
+     "title": "Fără articol",
+     "id": "g-bez",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Materiile și multe alimente, de exemplu pâinea și laptele, nu se pot număra, de aceea înaintea lor nu se pune *a* (dar: *an apple*). Dacă este vorba despre pâine sau lapte în general, nu se pune nici *the*."
+      },
+      {
+       "id": "g9.2",
+       "en": "The farmer is giving the child bread and milk.",
+       "lv": "Fermiera îi dă copilului pâine și lapte."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronunție",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Literele ow de la sfârșitul cuvântului se pronunță adesea ou: *meadow* (MEdou), *follow* (FOlou)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Literele ea pot suna și ca un e scurt: *bread* (bred), *meadow* (MEdou)."
+      },
+      {
+       "id": "i.3",
+       "lv": "În cuvântul *closer*, litera s se pronunță s, nu z: *closer* (KLOUsa)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Literele ie din mijlocul cuvântului sună adesea ca un i lung (i:): *field* (fi:ld)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Literele ey din cuvântul *obey* sună ei: *obey* (ăBEI)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Exercițiu",
+   "intro": "După *call* (a chema), persoana se numește imediat. După *come closer* (a se apropia) este nevoie de *to*.",
+   "groups": [
+    {
+     "title": "Completează cu *the* sau *to the*",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "en": "The father is calling ... man.",
+       "answer": "The father is calling the man."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "en": "The father is coming closer ... farmer.",
+       "answer": "The father is coming closer to the farmer."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "en": "The father is calling ... woman.",
+       "answer": "The father is calling the woman."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "en": "The father is calling ... child.",
+       "answer": "The father is calling the child."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "en": "The father is coming closer ... daughter.",
+       "answer": "The father is coming closer to the daughter."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "en": "The father is coming closer ... teacher.",
+       "answer": "The father is coming closer to the teacher."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "en": "The father is calling ... son.",
+       "answer": "The father is calling the son."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "en": "The father is coming closer ... carpenter.",
+       "answer": "The father is coming closer to the carpenter."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "en": "The father is calling ... young woman.",
+       "answer": "The father is calling the young woman."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "en": "The father is calling ... teacher.",
+       "answer": "The father is calling the teacher."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "en": "The father is coming closer ... girl.",
+       "answer": "The father is coming closer to the girl."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "en": "The father is calling ... aunt.",
+       "answer": "The father is calling the aunt."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "en": "The father is coming closer ... hunter.",
+       "answer": "The father is coming closer to the hunter."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "en": "The father is calling ... farmer.",
+       "answer": "The father is calling the farmer."
+      }
+     ]
+    },
+    {
+     "title": "Pune la plural",
+     "items": [
+      {
+       "id": "u.1",
+       "en": "The father is calling the man, the woman, the child, the son, the young woman, the aunt. → The father is calling the men, the women, the children, the sons, the young women, the aunts.",
+       "lv": "singular → plural"
+      },
+      {
+       "id": "u.2",
+       "en": "The father is coming closer to the farmer, the daughter, the teacher, the carpenter, the girl, the hunter. → The father is coming closer to the farmers, the daughters, the teachers, the carpenters, the girls, the hunters.",
+       "lv": "singular → plural"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Tradu",
+   "intro": "Spune în engleză. Pe cartonaș apare apoi răspunsul. Pentru bărbat și femeie există în engleză un singur cuvânt: fermieri și fermiere — *the farmers*.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Pe cine cheamă tatăl?",
+       "en": "Who is the father calling?",
+       "also": [
+        "Who's the father calling?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "El îi cheamă pe fiu și pe fiică.",
+       "en": "He is calling his son and his daughter.",
+       "also": [
+        "He's calling his son and his daughter.",
+        "He is calling his son and daughter.",
+        "He is calling the son and the daughter."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Cui aparține această pădure?",
+       "en": "Who does this forest belong to?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Această pădure aparține țăranului.",
+       "en": "This forest belongs to the farmer."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "De cine ascultă câinele?",
+       "en": "Who does the dog obey?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Câinele ascultă de fermieri și de fermiere.",
+       "en": "The dog obeys the farmers."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Câți câini are vânătorul?",
+       "en": "How many dogs does the hunter have?",
+       "also": [
+        "How many dogs has the hunter got?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Vânătorul are cinci câini.",
+       "en": "The hunter has five dogs.",
+       "also": [
+        "The hunter has got five dogs."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Cum este câinele?",
+       "en": "What is the dog like?",
+       "also": [
+        "What's the dog like?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Câinele este credincios.",
+       "en": "The dog is loyal."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Cum sunt câinii?",
+       "en": "What are the dogs like?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Câinii sunt credincioși.",
+       "en": "The dogs are loyal."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Cine se apropie de elevi și eleve?",
+       "en": "Who is coming closer to the pupils?",
+       "also": [
+        "Who's coming closer to the pupils?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Profesorul se apropie de elevi și eleve.",
+       "en": "The teacher is coming closer to the pupils."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

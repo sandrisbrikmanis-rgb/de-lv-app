@@ -1,0 +1,651 @@
+{
+ "id": "lesson14",
+ "title": "Lecția 14",
+ "subtitle": "have to / must, want to, like",
+ "intro": "A paisprezecea lecție: have to și must (a trebui), want to (a vrea) și like (a plăcea).",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Text / Lectură",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I have to study because I want to make progress.",
+       "lv": "Eu trebuie să învăț pentru că vreau să progresez."
+      },
+      {
+       "id": "d.2",
+       "en": "You have to study because you want to make progress.",
+       "lv": "Tu trebuie să înveți pentru că vrei să progresezi."
+      },
+      {
+       "id": "d.3",
+       "en": "He has to study because he wants to make progress.",
+       "lv": "El trebuie să învețe pentru că vrea să progreseze."
+      },
+      {
+       "id": "d.4",
+       "en": "She has to study because she wants to make progress.",
+       "lv": "Ea trebuie să învețe pentru că vrea să progreseze."
+      },
+      {
+       "id": "d.5",
+       "en": "The child has to study because he wants to make progress.",
+       "lv": "Copilul trebuie să învețe pentru că vrea să progreseze."
+      },
+      {
+       "id": "d.6",
+       "en": "We have to study because we want to make progress.",
+       "lv": "Noi trebuie să învățăm pentru că vrem să progresăm."
+      },
+      {
+       "id": "d.7",
+       "en": "You have to study because you want to make progress.",
+       "lv": "Voi trebuie să învățați pentru că vreți să progresați."
+      },
+      {
+       "id": "d.8",
+       "en": "They have to study because they want to make progress.",
+       "lv": "Ei trebuie să învețe pentru că vor să progreseze."
+      },
+      {
+       "id": "d.9",
+       "en": "I do not want to eat the soup because I do not like it.",
+       "lv": "Eu nu vreau să mănânc supa pentru că nu îmi place."
+      },
+      {
+       "id": "d.10",
+       "en": "You do not want to eat the soup because you do not like it.",
+       "lv": "Tu nu vrei să mănânci supa pentru că nu îți place."
+      },
+      {
+       "id": "d.11",
+       "en": "He does not want to eat the soup because he does not like it.",
+       "lv": "El nu vrea să mănânce supa pentru că nu îi place."
+      },
+      {
+       "id": "d.12",
+       "en": "She does not want to eat the soup because she does not like it.",
+       "lv": "Ea nu vrea să mănânce supa pentru că nu îi place."
+      },
+      {
+       "id": "d.13",
+       "en": "The child does not want to eat the soup because he does not like it.",
+       "lv": "Copilul nu vrea să mănânce supa pentru că nu îi place."
+      },
+      {
+       "id": "d.14",
+       "en": "We do not want to eat the soup because we do not like it.",
+       "lv": "Noi nu vrem să mâncăm supa pentru că nu ne place."
+      },
+      {
+       "id": "d.15",
+       "en": "You do not want to eat the soup because you do not like it.",
+       "lv": "Voi nu vreți să mâncați supa pentru că nu vă place."
+      },
+      {
+       "id": "d.16",
+       "en": "They do not want to eat the soup because they do not like it.",
+       "lv": "Ei nu vor să mănânce supa pentru că nu le place."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Cuvinte",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "have to",
+       "lv": "a trebui să",
+       "ipa": "häf tu"
+      },
+      {
+       "id": "v.2",
+       "en": "I have to",
+       "lv": "eu trebuie să",
+       "ipa": "ai häf tu"
+      },
+      {
+       "id": "v.3",
+       "en": "you have to",
+       "lv": "tu trebuie să",
+       "ipa": "iu: häf tu"
+      },
+      {
+       "id": "v.4",
+       "en": "he has to",
+       "lv": "el trebuie să",
+       "ipa": "hi: häs tu"
+      },
+      {
+       "id": "v.5",
+       "en": "she has to",
+       "lv": "ea trebuie să",
+       "ipa": "și: häs tu"
+      },
+      {
+       "id": "v.6",
+       "en": "we have to",
+       "lv": "noi trebuie să",
+       "ipa": "ui: häf tu"
+      },
+      {
+       "id": "v.7",
+       "en": "you have to",
+       "lv": "voi trebuie să",
+       "ipa": "iu: häf tu"
+      },
+      {
+       "id": "v.8",
+       "en": "they have to",
+       "lv": "ei trebuie să",
+       "ipa": "dhei häf tu"
+      },
+      {
+       "id": "v.9",
+       "en": "study",
+       "lv": "a învăța",
+       "ipa": "STAdi"
+      },
+      {
+       "id": "v.10",
+       "en": "make progress",
+       "lv": "a progresa, a face progrese",
+       "ipa": "meik PROUgrăs"
+      },
+      {
+       "id": "v.11",
+       "en": "want to",
+       "lv": "a vrea (să facă ceva)",
+       "ipa": "uont tu"
+      },
+      {
+       "id": "v.12",
+       "en": "I want to",
+       "lv": "eu vreau",
+       "ipa": "ai uont tu"
+      },
+      {
+       "id": "v.13",
+       "en": "you want to",
+       "lv": "tu vrei",
+       "ipa": "iu: uont tu"
+      },
+      {
+       "id": "v.14",
+       "en": "he wants to",
+       "lv": "el vrea",
+       "ipa": "hi: uonts tu"
+      },
+      {
+       "id": "v.15",
+       "en": "she wants to",
+       "lv": "ea vrea",
+       "ipa": "și: uonts tu"
+      },
+      {
+       "id": "v.16",
+       "en": "we want to",
+       "lv": "noi vrem",
+       "ipa": "ui: uont tu"
+      },
+      {
+       "id": "v.17",
+       "en": "you want to",
+       "lv": "voi vreți",
+       "ipa": "iu: uont tu"
+      },
+      {
+       "id": "v.18",
+       "en": "they want to",
+       "lv": "ei / ele vor",
+       "ipa": "dhei uont tu"
+      },
+      {
+       "id": "v.19",
+       "en": "like",
+       "lv": "a plăcea",
+       "ipa": "laik"
+      },
+      {
+       "id": "v.20",
+       "en": "I like it",
+       "lv": "îmi place",
+       "ipa": "ai laik it"
+      },
+      {
+       "id": "v.21",
+       "en": "I do not like it",
+       "lv": "nu îmi place",
+       "ipa": "ai du: not laik it"
+      },
+      {
+       "id": "v.22",
+       "en": "the soup",
+       "lv": "supă",
+       "ipa": "dhă su:p"
+      },
+      {
+       "id": "v.23",
+       "en": "eat",
+       "lv": "a mânca",
+       "ipa": "i:t"
+      },
+      {
+       "id": "v.24",
+       "en": "me",
+       "lv": "mie, îmi; pe mine, mă",
+       "ipa": "mi:"
+      },
+      {
+       "id": "v.25",
+       "en": "you",
+       "lv": "ție, îți; pe tine, te",
+       "ipa": "iu:"
+      },
+      {
+       "id": "v.26",
+       "en": "him, her",
+       "lv": "lui, îi; pe el, îl; ei, îi; pe ea, o",
+       "ipa": "him, hă:"
+      },
+      {
+       "id": "v.27",
+       "en": "us",
+       "lv": "nouă, ne; pe noi, ne",
+       "ipa": "as"
+      },
+      {
+       "id": "v.28",
+       "en": "you",
+       "lv": "vouă, vă; pe voi, vă",
+       "ipa": "iu:"
+      },
+      {
+       "id": "v.29",
+       "en": "them",
+       "lv": "lor, le; pe ei, îi; pe ele, le",
+       "ipa": "dhem"
+      },
+      {
+       "id": "v.30",
+       "en": "because",
+       "lv": "pentru că",
+       "ipa": "biKOZ"
+      },
+      {
+       "id": "v.31",
+       "en": "today",
+       "lv": "azi",
+       "ipa": "tăDEI"
+      },
+      {
+       "id": "v.32",
+       "en": "buy",
+       "lv": "a cumpăra",
+       "ipa": "bai"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatică",
+   "groups": [
+    {
+     "title": "*have to* — a trebui",
+     "id": "g-haveto",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "*have to* + forma de bază a verbului înseamnă „a trebui să”. În română „trebuie” rămâne la fel la toate persoanele, iar persoana se vede din al doilea verb: trebuie să învăț. În engleză se începe cu persoana: *I have to study*. După *he* și *she* se spune *has to*."
+      },
+      {
+       "id": "g1.1",
+       "en": "I have to study",
+       "lv": "eu trebuie să învăț"
+      },
+      {
+       "id": "g1.2",
+       "en": "you have to study",
+       "lv": "tu trebuie să înveți"
+      },
+      {
+       "id": "g1.3",
+       "en": "he / she has to study",
+       "lv": "el / ea trebuie să învețe"
+      },
+      {
+       "id": "g1.4",
+       "en": "we have to study",
+       "lv": "noi trebuie să învățăm"
+      },
+      {
+       "id": "g1.5",
+       "en": "you have to study",
+       "lv": "voi trebuie să învățați"
+      },
+      {
+       "id": "g1.6",
+       "en": "they have to study",
+       "lv": "ei / ele trebuie să învețe"
+      },
+      {
+       "id": "g1.7",
+       "en": "Do you have to study?",
+       "lv": "Trebuie să înveți?"
+      }
+     ]
+    },
+    {
+     "title": "*must* — tot „trebuie”",
+     "id": "g-must",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "*must* (mast) înseamnă aproape același lucru ca *have to*, numai că sună mai ferm. Este la fel la toate persoanele, iar după el nu se pune *to*."
+      },
+      {
+       "id": "g2.2",
+       "en": "I must study.",
+       "lv": "Trebuie să învăț."
+      },
+      {
+       "id": "g2.3",
+       "en": "He must study.",
+       "lv": "El trebuie să învețe."
+      },
+      {
+       "id": "g2.4",
+       "lv": "Atenție la negație: *You do not have to come.* — Nu este nevoie să vii. Dar *You must not come.* — Nu ai voie să vii."
+      }
+     ]
+    },
+    {
+     "title": "*want to* — a vrea",
+     "id": "g-want",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Dacă vrei să faci ceva, spui *want to* + forma de bază. Dacă vrei un lucru, *to* nu apare: *I want the soup.* — Vreau supa."
+      },
+      {
+       "id": "g3.1",
+       "en": "I want to eat",
+       "lv": "eu vreau să mănânc"
+      },
+      {
+       "id": "g3.2",
+       "en": "you want to eat",
+       "lv": "tu vrei să mănânci"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she wants to eat",
+       "lv": "el / ea vrea să mănânce"
+      },
+      {
+       "id": "g3.4",
+       "en": "we want to eat",
+       "lv": "noi vrem să mâncăm"
+      },
+      {
+       "id": "g3.5",
+       "en": "you want to eat",
+       "lv": "voi vreți să mâncați"
+      },
+      {
+       "id": "g3.6",
+       "en": "they want to eat",
+       "lv": "ei / ele vor să mănânce"
+      }
+     ]
+    },
+    {
+     "title": "*like* — a plăcea",
+     "id": "g-like",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "În română spunem „îmi place supa”. În engleză, cel căruia îi place ceva este subiectul: *I like the soup*, nu *me*. Ceea ce place stă după *like*."
+      },
+      {
+       "id": "g4.2",
+       "en": "I like the soup.",
+       "lv": "Îmi place supa."
+      },
+      {
+       "id": "g4.3",
+       "en": "He does not like the soup.",
+       "lv": "Lui nu îi place supa."
+      },
+      {
+       "id": "g4.4",
+       "en": "We like the flowers.",
+       "lv": "Ne plac florile."
+      }
+     ]
+    },
+    {
+     "title": "*me*, *you*, *him* ... după verb",
+     "id": "g-me",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Înaintea verbului stau *I, you, he, she, it, we, they*. După verb stau *me, you, him, her, it, us, them*."
+      },
+      {
+       "id": "g5.2",
+       "en": "I like him. He likes me.",
+       "lv": "Îmi place de el. Lui îi place de mine."
+      },
+      {
+       "id": "g5.3",
+       "en": "We like her. She likes us.",
+       "lv": "Ne place de ea. Ei îi place de noi."
+      },
+      {
+       "id": "g5.4",
+       "en": "You like them. They like you.",
+       "lv": "Îți place de ei. Lor le place de tine."
+      }
+     ]
+    },
+    {
+     "title": "Important",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "În română spunem adesea „trebuie să învăț”, „trebuie să scrii”, „trebuie să vină”. În engleză, în astfel de propoziții se folosește *have to* sau *must*."
+      },
+      {
+       "id": "g6.2",
+       "en": "I have to study.",
+       "lv": "Trebuie să învăț."
+      },
+      {
+       "id": "g6.3",
+       "en": "You have to write the letter.",
+       "lv": "Tu trebuie să scrii scrisoarea."
+      },
+      {
+       "id": "g6.4",
+       "en": "He has to come today.",
+       "lv": "El trebuie să vină azi."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronunție",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "În *have to*, litera v dinaintea lui t sună de obicei f: (häf tu). În *has to*, litera s sună de obicei s, nu z: (häs tu)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Litera u din cuvintele *study* (STAdi), *us* (as) și *must* (mast) se pronunță ca un a scurt."
+      },
+      {
+       "id": "i.3",
+       "lv": "Litera a din cuvântul *want* se pronunță ca un o scurt: (uont)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Literele ea din cuvântul *eat* se pronunță ca un i lung (i:): (i:t). Literele ou din cuvântul *soup* se pronunță ca un u lung (u:): (su:p)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Tradu",
+   "intro": "Spune în engleză. Pe cartonaș apare apoi răspunsul.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Cine vrea să învețe cu sârguință?",
+       "en": "Who wants to study hard?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Toți elevii vor să învețe cu sârguință.",
+       "en": "All the pupils want to study hard.",
+       "also": [
+        "All pupils want to study hard."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Cine trebuie să vină azi?",
+       "en": "Who has to come today?",
+       "also": [
+        "Who must come today?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Eu trebuie să vin azi.",
+       "en": "I have to come today.",
+       "also": [
+        "I must come today."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Tu trebuie să scrii scrisoarea.",
+       "en": "You have to write the letter.",
+       "also": [
+        "You have to write a letter.",
+        "You must write the letter.",
+        "You must write a letter."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Cine trebuie să învețe cu sârguință?",
+       "en": "Who has to study hard?",
+       "also": [
+        "Who must study hard?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Elevii trebuie să învețe cu sârguință.",
+       "en": "The pupils have to study hard.",
+       "also": [
+        "The pupils must study hard."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Nu vreau să mănânc supa pentru că nu îmi place.",
+       "en": "I do not want to eat the soup because I do not like it.",
+       "also": [
+        "I don't want to eat the soup because I don't like it."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Cine vrea să mănânce supa?",
+       "en": "Who wants to eat the soup?",
+       "also": [
+        "Who wants to eat soup?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ella vrea să mănânce supa.",
+       "en": "Ella wants to eat the soup.",
+       "also": [
+        "Ella wants to eat soup."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Cine trebuie să citească cartea?",
+       "en": "Who has to read the book?",
+       "also": [
+        "Who must read the book?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Fratele trebuie să citească cartea.",
+       "en": "The brother has to read the book.",
+       "also": [
+        "The brother must read the book."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Nu vreau să cânt.",
+       "en": "I do not want to sing.",
+       "also": [
+        "I don't want to sing."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Tatăl trebuie să cumpere o masă.",
+       "en": "The father has to buy a table.",
+       "also": [
+        "The father must buy a table."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,591 @@
+{
+ "id": "lesson3",
+ "title": "Lecția 3",
+ "subtitle": "Dialoguri, cuvinte, pronunție, gramatică și traducere",
+ "intro": "A treia lecție: dialoguri, cuvinte, pronunție, gramatică și traducere.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialoguri / propoziții",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Who is doing sums and drawing? We are doing sums and drawing.",
+       "lv": "Cine socotește și desenează? Noi socotim și desenăm."
+      },
+      {
+       "id": "d.2",
+       "en": "Who is coming? Paul and Anna are coming.",
+       "lv": "Cine vine? Vin Paul și Anna."
+      },
+      {
+       "id": "d.3",
+       "en": "What is here? There is a table here.",
+       "lv": "Ce este aici? Aici este o masă."
+      },
+      {
+       "id": "d.4",
+       "en": "What is there? There is a bench there.",
+       "lv": "Ce este acolo? Acolo este o bancă."
+      },
+      {
+       "id": "d.5",
+       "en": "What is here? There is a book here.",
+       "lv": "Ce se află aici? Aici se află o carte."
+      },
+      {
+       "id": "d.6",
+       "en": "What is there? There is an exercise book there.",
+       "lv": "Ce se află acolo? Acolo se află un caiet."
+      },
+      {
+       "id": "d.7",
+       "en": "What is hanging here? A picture is hanging here.",
+       "lv": "Ce atârnă aici? Aici atârnă un tablou."
+      },
+      {
+       "id": "d.8",
+       "en": "What is hanging there? A board is hanging there.",
+       "lv": "Ce atârnă acolo? Acolo atârnă o tablă."
+      },
+      {
+       "id": "d.9",
+       "en": "What is the book like? The book is thick.",
+       "lv": "Cum este cartea? Cartea este groasă."
+      },
+      {
+       "id": "d.10",
+       "en": "What is the exercise book like? The exercise book is thin.",
+       "lv": "Cum este caietul? Caietul este subțire."
+      },
+      {
+       "id": "d.11",
+       "en": "What is the bench like? The bench is low.",
+       "lv": "Cum este banca? Banca este joasă."
+      },
+      {
+       "id": "d.12",
+       "en": "What is the table like? The table is high.",
+       "lv": "Cum este masa? Masa este înaltă."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Cuvinte",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "who",
+       "lv": "cine (despre oameni)",
+       "ipa": "hu:"
+      },
+      {
+       "id": "v.2",
+       "en": "what",
+       "lv": "ce (despre lucruri)",
+       "ipa": "uot"
+      },
+      {
+       "id": "v.3",
+       "en": "here",
+       "lv": "aici",
+       "ipa": "hi-a"
+      },
+      {
+       "id": "v.4",
+       "en": "there",
+       "lv": "acolo",
+       "ipa": "dhe-a"
+      },
+      {
+       "id": "v.5",
+       "en": "the table",
+       "lv": "masă",
+       "ipa": "dhă TEIbl"
+      },
+      {
+       "id": "v.6",
+       "en": "a table",
+       "lv": "masă",
+       "ipa": "ă TEIbl"
+      },
+      {
+       "id": "v.7",
+       "en": "the bench",
+       "lv": "bancă",
+       "ipa": "dhă benci"
+      },
+      {
+       "id": "v.8",
+       "en": "a bench",
+       "lv": "bancă",
+       "ipa": "ă benci"
+      },
+      {
+       "id": "v.9",
+       "en": "there is",
+       "lv": "este, se află",
+       "ipa": "dhe-ar iz"
+      },
+      {
+       "id": "v.10",
+       "en": "is there a book here?",
+       "lv": "este / se află aici o carte?",
+       "ipa": "iz dhe-ar ă buk hi-a"
+      },
+      {
+       "id": "v.11",
+       "en": "the book",
+       "lv": "carte",
+       "ipa": "dhă buk"
+      },
+      {
+       "id": "v.12",
+       "en": "a book",
+       "lv": "carte",
+       "ipa": "ă buk"
+      },
+      {
+       "id": "v.13",
+       "en": "hang",
+       "lv": "a atârna",
+       "ipa": "häng"
+      },
+      {
+       "id": "v.14",
+       "en": "hangs",
+       "lv": "atârnă",
+       "ipa": "hängz"
+      },
+      {
+       "id": "v.15",
+       "en": "the picture",
+       "lv": "tablou",
+       "ipa": "dhă PIKcia"
+      },
+      {
+       "id": "v.16",
+       "en": "a picture",
+       "lv": "tablou",
+       "ipa": "ă PIKcia"
+      },
+      {
+       "id": "v.17",
+       "en": "the board",
+       "lv": "tablă",
+       "ipa": "dhă bo:d"
+      },
+      {
+       "id": "v.18",
+       "en": "a board",
+       "lv": "tablă",
+       "ipa": "ă bo:d"
+      },
+      {
+       "id": "v.19",
+       "en": "what is it like?",
+       "lv": "cum este?",
+       "ipa": "uot iz it laik"
+      },
+      {
+       "id": "v.20",
+       "en": "is",
+       "lv": "este",
+       "ipa": "iz"
+      },
+      {
+       "id": "v.21",
+       "en": "thick",
+       "lv": "gros",
+       "ipa": "thik"
+      },
+      {
+       "id": "v.22",
+       "en": "the exercise book",
+       "lv": "caiet",
+       "ipa": "dhi: EKsăsaiz buk"
+      },
+      {
+       "id": "v.23",
+       "en": "an exercise book",
+       "lv": "caiet",
+       "ipa": "ăn EKsăsaiz buk"
+      },
+      {
+       "id": "v.24",
+       "en": "thin",
+       "lv": "subțire",
+       "ipa": "thin"
+      },
+      {
+       "id": "v.25",
+       "en": "low",
+       "lv": "jos, scund",
+       "ipa": "lou"
+      },
+      {
+       "id": "v.26",
+       "en": "high",
+       "lv": "înalt",
+       "ipa": "hai"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronunție",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Literele th au două sunete. În ambele cazuri vârful limbii atinge dinții de sus. Fără voce, aproape ca un s rostit cu limba între dinți, notat th: *thick* (thik), *thin* (thin). Cu voce, notat dh: *the* (dhă), *there* (dhe-a)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Litera h de la începutul cuvântului se pronunță de obicei: *here* (hi-a), *hang* (häng). În cuvântul *who* nu se pronunță litera w: (hu:)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Literele gh din cuvântul *high* nu se pronunță: (hai)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Litera r de la sfârșitul cuvântului și dinaintea unei consoane nu se aude în pronunția britanică: *here* (hi-a), *board* (bo:d). Dacă următorul cuvânt începe cu o vocală, r se aude: *there is* (dhe-ar iz)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatică",
+   "groups": [
+    {
+     "title": "1. Subiectul",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Subiectul răspunde la întrebarea *who?* sau *what?*. Cu *who* întrebi despre oameni, cu *what* — despre lucruri."
+      },
+      {
+       "id": "g1.2",
+       "en": "Who is singing? — She is singing.",
+       "lv": "Cine cântă? — Ea cântă."
+      },
+      {
+       "id": "g1.3",
+       "en": "What is here? — There is a book here.",
+       "lv": "Ce se află aici? — Aici se află o carte."
+      }
+     ]
+    },
+    {
+     "title": "2. Articolele",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "În engleză substantivele nu au gen. Înaintea substantivului stă de obicei un articol. Articolul hotărât este *the*, cel nehotărât — *a* sau *an*. În română articolul hotărât se adaugă la sfârșitul cuvântului: carte, cartea. În listele de cuvinte dăm de obicei forma de dicționar, fără articol."
+      },
+      {
+       "id": "g2.2",
+       "en": "the book — the books",
+       "lv": "articolul hotărât: cartea — cărțile"
+      },
+      {
+       "id": "g2.3",
+       "en": "the table — the tables",
+       "lv": "articolul hotărât: masa — mesele"
+      },
+      {
+       "id": "g2.4",
+       "en": "a book — some books",
+       "lv": "articolul nehotărât: o carte — câteva cărți"
+      },
+      {
+       "id": "g2.5",
+       "en": "an exercise book — some exercise books",
+       "lv": "*an* se folosește înaintea unei vocale: un caiet — câteva caiete"
+      },
+      {
+       "id": "g2.6",
+       "lv": "*a* și *an* se folosesc numai la singular. Mai multe despre articole găsești în pagina de gramatică „Articolele”."
+      }
+     ]
+    },
+    {
+     "title": "3. Numele proprii",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Înaintea numelor de persoane nu se folosește articol."
+      },
+      {
+       "id": "g3.2",
+       "en": "Jack is playing, but Mary is singing.",
+       "lv": "Jack se joacă, dar Mary cântă."
+      }
+     ]
+    },
+    {
+     "title": "4. Locul verbului",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Într-o propoziție enunțiativă, mai întâi vine subiectul, apoi verbul. Cuvintele *here* și *there* — aici și acolo — se pun de obicei la sfârșitul propoziției."
+      },
+      {
+       "id": "g4.2",
+       "en": "A picture is hanging here.",
+       "lv": "Aici atârnă un tablou."
+      },
+      {
+       "id": "g4.3",
+       "en": "The picture is hanging here.",
+       "lv": "Tabloul atârnă aici."
+      }
+     ]
+    },
+    {
+     "title": "5. *there is* și *there are*",
+     "id": "g-there",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "În română spunem că un obiect stă, se află sau este undeva. În engleză se spune de obicei simplu *there is* — este, se află."
+      },
+      {
+       "id": "g5.2",
+       "en": "There is a table here.",
+       "lv": "Aici este o masă."
+      },
+      {
+       "id": "g5.3",
+       "en": "There is a book here.",
+       "lv": "Aici se află o carte."
+      },
+      {
+       "id": "g5.4",
+       "lv": "Cuvântul *there* de la începutul propoziției nu înseamnă „acolo”. Dacă vrei să spui „acolo”, la sfârșitul propoziției mai pui un *there*: *There is a bench there.* — Acolo este o bancă."
+      },
+      {
+       "id": "g5.5",
+       "lv": "Dacă un obiect atârnă, poți spune *is hanging*."
+      },
+      {
+       "id": "g5.6",
+       "en": "A board is hanging there.",
+       "lv": "Acolo atârnă o tablă."
+      },
+      {
+       "id": "g5.7",
+       "lv": "După *there is* se folosește de obicei *a* sau *an*, nu *the*. La plural se spune *there are*: *There are two books here.* — Aici sunt două cărți."
+      },
+      {
+       "id": "g5.8",
+       "lv": "La întrebare, *is* și *are* stau pe primul loc: *Is there a book here?* — Este o carte aici?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Tradu",
+   "intro": "Spune în engleză ce se întâmplă chiar acum. Pe cartonaș apare apoi răspunsul.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Socotești?",
+       "en": "Are you doing sums?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Nu, nu socotesc, desenez.",
+       "en": "No, I am not doing sums; I am drawing.",
+       "also": [
+        "No, I'm not doing sums; I'm drawing."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Ce este acolo?",
+       "en": "What is there?",
+       "also": [
+        "What's there?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Acolo este o masă.",
+       "en": "There is a table there.",
+       "also": [
+        "There's a table there."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Ce se află aici?",
+       "en": "What is here?",
+       "also": [
+        "What's here?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Aici se află o carte.",
+       "en": "There is a book here.",
+       "also": [
+        "There's a book here.",
+        "Here is a book.",
+        "Here's a book."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Cartea este subțire?",
+       "en": "Is the book thin?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Nu, cartea este groasă.",
+       "en": "No, the book is thick."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Ce este subțire?",
+       "en": "What is thin?",
+       "also": [
+        "What's thin?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Caietul este subțire.",
+       "en": "The exercise book is thin."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Cum este banca?",
+       "en": "What is the bench like?",
+       "also": [
+        "What's the bench like?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Banca este joasă.",
+       "en": "The bench is low."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Cum este masa?",
+       "en": "What is the table like?",
+       "also": [
+        "What's the table like?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Masa este înaltă.",
+       "en": "The table is high."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Este / se află acolo un caiet?",
+       "en": "Is there an exercise book there?"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Da, acolo se află un caiet.",
+       "en": "Yes, there is an exercise book there.",
+       "also": [
+        "Yes, there's an exercise book there."
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Vine Paul?",
+       "en": "Is Paul coming?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Nu, Paul nu vine, el stă în picioare.",
+       "en": "No, Paul is not coming; he is standing.",
+       "also": [
+        "No, Paul isn't coming; he's standing."
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Ce atârnă aici?",
+       "en": "What is hanging here?",
+       "also": [
+        "What's hanging here?"
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Aici atârnă un tablou.",
+       "en": "A picture is hanging here.",
+       "also": [
+        "There is a picture hanging here.",
+        "There's a picture hanging here."
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Ce atârnă acolo?",
+       "en": "What is hanging there?",
+       "also": [
+        "What's hanging there?"
+       ]
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Acolo atârnă o tablă.",
+       "en": "A board is hanging there.",
+       "also": [
+        "There is a board hanging there.",
+        "There's a board hanging there."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,352 @@
+{
+ "id": "pageSentences",
+ "title": "Structura propoziției",
+ "subtitle": "Ordinea cuvintelor, întrebarea, not",
+ "intro": "În propoziția engleză, ordinea cuvintelor este strictă: mai întâi cine face acțiunea, apoi verbul, apoi restul. Pentru întrebare și negație este nevoie de un cuvânt ajutător: *am*, *is*, *are* sau *do*, *does*.",
+ "sections": [
+  {
+   "key": "kartiba",
+   "title": "Ordinea cuvintelor",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.0",
+       "lv": "Cine face? + verbul + ce? pe cine? + unde? sau când? Nimic din forma substantivului nu arată cine și ce face, de aceea cuvintele nu se pot muta liber."
+      },
+      {
+       "id": "k.1",
+       "en": "Mary is singing.",
+       "lv": "Mary cântă."
+      },
+      {
+       "id": "k.2",
+       "en": "Paul is drawing a house.",
+       "lv": "Paul desenează o casă."
+      },
+      {
+       "id": "k.3",
+       "en": "Paul sees Mary.",
+       "lv": "Paul o vede pe Mary."
+      },
+      {
+       "id": "k.4",
+       "en": "Mary sees Paul.",
+       "lv": "Mary îl vede pe Paul."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautajums",
+   "title": "Întrebarea cu *am*, *is*, *are*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "j.0",
+       "lv": "*am*, *is* sau *are* trece înaintea celui care face acțiunea. În română întrebarea se recunoaște adesea numai după intonație, în engleză se schimbă ordinea cuvintelor."
+      },
+      {
+       "id": "j.1",
+       "en": "You are coming.",
+       "lv": "Tu vii."
+      },
+      {
+       "id": "j.2",
+       "en": "Are you coming?",
+       "lv": "Vii?"
+      },
+      {
+       "id": "j.3",
+       "en": "He is singing.",
+       "lv": "El cântă."
+      },
+      {
+       "id": "j.4",
+       "en": "Is he singing?",
+       "lv": "Cântă el?"
+      },
+      {
+       "id": "j.5",
+       "en": "Are you standing? Yes, I am standing.",
+       "lv": "Stai în picioare? Da, stau în picioare."
+      },
+      {
+       "id": "j.6",
+       "en": "Are you going? Yes, we are going.",
+       "lv": "Voi mergeți? Da, mergem."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "do",
+   "title": "Întrebarea cu *do*, *does*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.0",
+       "lv": "La prezentul simplu (des, întotdeauna, în general), întrebarea începe cu *do*, iar dacă persoana este *he*, *she* sau *it*, — cu *does*. Verbul este atunci fără -s."
+      },
+      {
+       "id": "d.1",
+       "en": "You sing.",
+       "lv": "Tu cânți."
+      },
+      {
+       "id": "d.2",
+       "en": "Do you sing?",
+       "lv": "Tu cânți?"
+      },
+      {
+       "id": "d.3",
+       "en": "He works.",
+       "lv": "El lucrează."
+      },
+      {
+       "id": "d.4",
+       "en": "Does he work?",
+       "lv": "El lucrează?"
+      },
+      {
+       "id": "d.5",
+       "lv": "*am*, *is*, *are* și *do*, *does* nu se folosesc împreună în aceeași întrebare: *Are you singing?* sau *Do you sing?*"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "persona",
+   "title": "Persoana nu se poate omite",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.0",
+       "lv": "În română poți spune doar „Cânt”. În engleză *I*, *you*, *he* … trebuie spuse (cu excepția imperativului), pentru că forma verbului nu arată persoana."
+      },
+      {
+       "id": "i.1",
+       "en": "I am singing.",
+       "lv": "Cânt."
+      },
+      {
+       "id": "i.2",
+       "en": "Are you coming?",
+       "lv": "Vii?"
+      },
+      {
+       "id": "i.3",
+       "en": "He is singing, but she is working.",
+       "lv": "El cântă, dar ea lucrează."
+      },
+      {
+       "id": "i.4",
+       "en": "It is raining.",
+       "lv": "Plouă. Și aici este nevoie de *it*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautvardi",
+   "title": "Întrebări cu un cuvânt interogativ",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "q.0",
+       "lv": "Cuvântul interogativ (*what*, *who*, *where* …) stă chiar la început. După el urmează aceeași ordine ca în celelalte întrebări."
+      },
+      {
+       "id": "q.1",
+       "en": "What are you doing?",
+       "lv": "Ce faci?"
+      },
+      {
+       "id": "q.2",
+       "en": "What is he doing?",
+       "lv": "Ce face el?"
+      },
+      {
+       "id": "q.3",
+       "en": "What is she doing?",
+       "lv": "Ce face ea?"
+      },
+      {
+       "id": "q.4",
+       "en": "What are they doing?",
+       "lv": "Ce fac ei?"
+      },
+      {
+       "id": "q.5",
+       "en": "Where do you work?",
+       "lv": "Unde lucrezi?"
+      },
+      {
+       "id": "q.6",
+       "en": "Who is singing?",
+       "lv": "Cine cântă?"
+      },
+      {
+       "id": "q.7",
+       "lv": "Dacă *who* înseamnă „cine?”, nu este nevoie de *do* și *does*: *Who works here?* — Cine lucrează aici?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "noliegums",
+   "title": "Negația cu *not*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.0",
+       "lv": "*not* stă după *am*, *is*, *are*. La prezentul simplu, înaintea verbului se spune *do not* sau *does not*."
+      },
+      {
+       "id": "n.1",
+       "en": "I am not playing.",
+       "lv": "Eu nu mă joc (acum)."
+      },
+      {
+       "id": "n.2",
+       "en": "Paul is not asking.",
+       "lv": "Paul nu întreabă."
+      },
+      {
+       "id": "n.3",
+       "en": "He is not coming.",
+       "lv": "El nu vine."
+      },
+      {
+       "id": "n.4",
+       "en": "They are not singing.",
+       "lv": "Ei / ele nu cântă."
+      },
+      {
+       "id": "n.5",
+       "en": "I do not play.",
+       "lv": "Eu nu mă joc (în general)."
+      },
+      {
+       "id": "n.6",
+       "en": "He does not work here.",
+       "lv": "El nu lucrează aici."
+      },
+      {
+       "id": "n.7",
+       "lv": "În conversație se spune pe scurt: *isn't*, *aren't*, *don't*, *doesn't*. *I am not* se scurtează altfel: *I'm not*."
+      },
+      {
+       "id": "n.8",
+       "lv": "Răspunsul „nu” este *no*, iar „nu” de lângă verb este *not*: *Are you playing? No, I am not playing.* — Te joci? Nu, nu mă joc."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "isi",
+   "title": "Răspunsuri scurte",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.0",
+       "lv": "În engleză se răspunde adesea scurt, dar nu numai cu *yes* sau *no*. Repetă persoana și cuvântul ajutător."
+      },
+      {
+       "id": "a.1",
+       "en": "Are you coming? Yes, I am.",
+       "lv": "Vii? Da."
+      },
+      {
+       "id": "a.2",
+       "en": "Is he working? No, he is not.",
+       "lv": "El lucrează? Nu."
+      },
+      {
+       "id": "a.3",
+       "en": "Do you sing? Yes, I do.",
+       "lv": "Tu cânți? Da."
+      },
+      {
+       "id": "a.4",
+       "en": "Does she draw? No, she does not.",
+       "lv": "Ea desenează? Nu."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Propoziții din lecția 2",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "en": "Are you playing? No, I am not playing; I am working.",
+       "lv": "Te joci? Nu, nu mă joc, lucrez."
+      },
+      {
+       "id": "t.2",
+       "en": "Paul is not asking; he is working.",
+       "lv": "Paul nu întreabă, el lucrează."
+      },
+      {
+       "id": "t.3",
+       "en": "Are you working? No, I am not working; I am singing.",
+       "lv": "Lucrezi? Nu, nu lucrez, cânt."
+      },
+      {
+       "id": "t.4",
+       "en": "What is Paul doing? He is playing.",
+       "lv": "Ce face Paul? Se joacă."
+      },
+      {
+       "id": "t.5",
+       "en": "What is Mary doing? She is singing.",
+       "lv": "Ce face Mary? Cântă."
+      },
+      {
+       "id": "t.6",
+       "en": "Paul is playing, but Mary is singing.",
+       "lv": "Paul se joacă, dar Mary cântă."
+      },
+      {
+       "id": "t.7",
+       "en": "Are you singing? No, we are not singing; we are working.",
+       "lv": "Cântați? Nu, nu cântăm, lucrăm."
+      },
+      {
+       "id": "t.8",
+       "en": "What are Paul and Mary doing? They are asking. They are not answering.",
+       "lv": "Ce fac Paul și Mary? Întreabă. Nu răspund."
+      },
+      {
+       "id": "t.9",
+       "en": "Who is working? We are working. We are doing sums and drawing.",
+       "lv": "Cine lucrează? Noi lucrăm. Socotim și desenăm."
+      },
+      {
+       "id": "t.10",
+       "en": "They are coming, asking, answering, working, playing, singing and going.",
+       "lv": "Ei vin, întreabă, răspund, lucrează, se joacă, cântă și merg."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

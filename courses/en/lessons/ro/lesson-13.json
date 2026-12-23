@@ -1,0 +1,1029 @@
+{
+ "id": "lesson13",
+ "title": "Lecția 13",
+ "subtitle": "The body — părțile corpului, gimnastica, every / each / both și pluralul",
+ "intro": "A treisprezecea lecție: corpul, părțile corpului, gimnastica, every, each și both, pluralul.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Text / Lectură",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "A person has a head, a neck, a torso, two arms, two hands, two legs and two feet.",
+       "lv": "Omul are un cap, un gât, un trunchi, două brațe, două mâini, două picioare și două labe ale picioarelor."
+      },
+      {
+       "id": "d.2",
+       "en": "What is the head like? The head is round.",
+       "lv": "Cum este capul? Capul este rotund."
+      },
+      {
+       "id": "d.3",
+       "en": "The neck is short.",
+       "lv": "Gâtul este scurt."
+      },
+      {
+       "id": "d.4",
+       "en": "The torso is long.",
+       "lv": "Trunchiul este lung."
+      },
+      {
+       "id": "d.5",
+       "en": "The arm is long too.",
+       "lv": "Și brațul este lung."
+      },
+      {
+       "id": "d.6",
+       "en": "The hand is small.",
+       "lv": "Mâna este mică."
+      },
+      {
+       "id": "d.7",
+       "en": "The leg is thick.",
+       "lv": "Piciorul este gros."
+      },
+      {
+       "id": "d.8",
+       "en": "The foot is thin.",
+       "lv": "Laba piciorului este subțire."
+      },
+      {
+       "id": "d.9",
+       "en": "The chest is in front, but the back is behind.",
+       "lv": "Pieptul este în față, dar spatele este în spate."
+      },
+      {
+       "id": "d.10",
+       "en": "Each hand has five fingers.",
+       "lv": "Fiecare mână are cinci degete."
+      },
+      {
+       "id": "d.11",
+       "en": "Both hands together have ten fingers.",
+       "lv": "Ambele mâini au împreună zece degete."
+      },
+      {
+       "id": "d.12",
+       "en": "Each foot has five toes.",
+       "lv": "Fiecare labă a piciorului are cinci degete."
+      },
+      {
+       "id": "d.13",
+       "en": "Both feet together have ten toes.",
+       "lv": "Ambele labe ale picioarelor au împreună zece degete."
+      },
+      {
+       "id": "d.14",
+       "en": "Every finger and every toe has a nail.",
+       "lv": "Fiecare deget de la mână și de la picior are o unghie."
+      },
+      {
+       "id": "d.15",
+       "en": "I often cut and clean my nails.",
+       "lv": "Îmi tai și îmi curăț des unghiile."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Cuvinte",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "the body",
+       "lv": "corp",
+       "ipa": "dhă BODi"
+      },
+      {
+       "id": "v.2",
+       "en": "the person",
+       "lv": "om",
+       "ipa": "dhă PĂ:săn"
+      },
+      {
+       "id": "v.3",
+       "en": "the head",
+       "lv": "cap",
+       "ipa": "dhă hed"
+      },
+      {
+       "id": "v.4",
+       "en": "the neck",
+       "lv": "gât",
+       "ipa": "dhă nek"
+      },
+      {
+       "id": "v.5",
+       "en": "the torso",
+       "lv": "trunchi",
+       "ipa": "dhă TO:sou"
+      },
+      {
+       "id": "v.6",
+       "en": "the arm",
+       "lv": "braț",
+       "ipa": "dhi: a:m"
+      },
+      {
+       "id": "v.7",
+       "en": "the hand, the hands",
+       "lv": "mână, mâini",
+       "ipa": "dhă händ, dhă händz"
+      },
+      {
+       "id": "v.8",
+       "en": "the leg, the legs",
+       "lv": "picior, picioare",
+       "ipa": "dhă leg, dhă legz"
+      },
+      {
+       "id": "v.9",
+       "en": "the foot, the feet",
+       "lv": "laba piciorului, labele picioarelor",
+       "ipa": "dhă fut, dhă fi:t"
+      },
+      {
+       "id": "v.10",
+       "en": "round",
+       "lv": "rotund",
+       "ipa": "raund"
+      },
+      {
+       "id": "v.11",
+       "en": "long",
+       "lv": "lung",
+       "ipa": "long"
+      },
+      {
+       "id": "v.12",
+       "en": "short",
+       "lv": "scurt",
+       "ipa": "șo:t"
+      },
+      {
+       "id": "v.13",
+       "en": "thick",
+       "lv": "gros",
+       "ipa": "thik"
+      },
+      {
+       "id": "v.14",
+       "en": "thin",
+       "lv": "subțire",
+       "ipa": "thin"
+      },
+      {
+       "id": "v.15",
+       "en": "the chest",
+       "lv": "piept",
+       "ipa": "dhă cest"
+      },
+      {
+       "id": "v.16",
+       "en": "in front",
+       "lv": "în față",
+       "ipa": "in frant"
+      },
+      {
+       "id": "v.17",
+       "en": "the back",
+       "lv": "spate",
+       "ipa": "dhă bäk"
+      },
+      {
+       "id": "v.18",
+       "en": "behind",
+       "lv": "în spate",
+       "ipa": "biHAIND"
+      },
+      {
+       "id": "v.19",
+       "en": "where?",
+       "lv": "unde?",
+       "ipa": "ue-a"
+      },
+      {
+       "id": "v.20",
+       "en": "every, each",
+       "lv": "fiecare",
+       "ipa": "EVri, i:ci"
+      },
+      {
+       "id": "v.21",
+       "en": "the finger",
+       "lv": "deget",
+       "ipa": "dhă FINGga"
+      },
+      {
+       "id": "v.22",
+       "en": "the toe",
+       "lv": "deget de la picior",
+       "ipa": "dhă tou"
+      },
+      {
+       "id": "v.23",
+       "en": "both",
+       "lv": "amândoi, amândouă",
+       "ipa": "bouth"
+      },
+      {
+       "id": "v.24",
+       "en": "the nail, the nails",
+       "lv": "unghie, unghii",
+       "ipa": "dhă neil, dhă neilz"
+      },
+      {
+       "id": "v.25",
+       "en": "cut",
+       "lv": "a tăia",
+       "ipa": "kat"
+      },
+      {
+       "id": "v.26",
+       "en": "clean",
+       "lv": "a curăța",
+       "ipa": "kli:n"
+      },
+      {
+       "id": "v.27",
+       "en": "do exercises",
+       "lv": "a face gimnastică",
+       "ipa": "du: EKsăsaiziz"
+      },
+      {
+       "id": "v.28",
+       "en": "raise",
+       "lv": "a ridica",
+       "ipa": "reiz"
+      },
+      {
+       "id": "v.29",
+       "en": "take a step",
+       "lv": "a face un pas",
+       "ipa": "teik ă step"
+      },
+      {
+       "id": "v.30",
+       "en": "the step",
+       "lv": "pas",
+       "ipa": "dhă step"
+      },
+      {
+       "id": "v.31",
+       "en": "stay",
+       "lv": "a rămâne",
+       "ipa": "stei"
+      },
+      {
+       "id": "v.32",
+       "en": "turn round",
+       "lv": "a se întoarce",
+       "ipa": "tă:n raund"
+      },
+      {
+       "id": "v.33",
+       "en": "stretch out",
+       "lv": "a întinde",
+       "ipa": "streci aut"
+      },
+      {
+       "id": "v.34",
+       "en": "lower",
+       "lv": "a coborî",
+       "ipa": "LOUa"
+      },
+      {
+       "id": "v.35",
+       "en": "turn",
+       "lv": "a întoarce, a roti",
+       "ipa": "tă:n"
+      },
+      {
+       "id": "v.36",
+       "en": "to the left",
+       "lv": "la stânga",
+       "ipa": "tu dhă left"
+      },
+      {
+       "id": "v.37",
+       "en": "to the right",
+       "lv": "la dreapta",
+       "ipa": "tu dhă rait"
+      },
+      {
+       "id": "v.38",
+       "en": "hold",
+       "lv": "a ține",
+       "ipa": "hould"
+      },
+      {
+       "id": "v.39",
+       "en": "straight",
+       "lv": "drept",
+       "ipa": "streit"
+      },
+      {
+       "id": "v.40",
+       "en": "breathe",
+       "lv": "a respira",
+       "ipa": "bri:dh"
+      },
+      {
+       "id": "v.41",
+       "en": "deeply",
+       "lv": "adânc",
+       "ipa": "DI:Pli"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronunție",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Literele th se pronunță în două feluri. În cuvintele *thick* (thik), *thin* (thin) și *both* (bouth) sunetul este fără voce, iar în cuvântul *breathe* (bri:dh) — cu voce."
+      },
+      {
+       "id": "i.2",
+       "lv": "Literele ea se pronunță adesea ca un i lung (i:): *clean* (kli:n), *each* (i:ci), *breathe* (bri:dh). Dar *head* sună cu un e scurt: (hed)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Literele oo din cuvântul *foot* se pronunță ca un u scurt: (fut). La plural este un i lung (i:): *feet* (fi:t)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Literele gh nu se pronunță: *right* (rait), *straight* (streit)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatică",
+   "groups": [
+    {
+     "title": "Verbe din două părți",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Unele verbe au o a doua parte, de exemplu *out*, *up*, *down*. Ea nu se poate omite, pentru că schimbă adesea sensul. Terminația de persoană -s se adaugă la prima parte."
+      },
+      {
+       "id": "g1.2",
+       "en": "stretch out — I stretch out, he stretches out",
+       "lv": "a întinde — eu întind, el întinde"
+      },
+      {
+       "id": "g1.3",
+       "en": "stand up — I stand up, he stands up",
+       "lv": "a se ridica — eu mă ridic, el se ridică"
+      },
+      {
+       "id": "g1.4",
+       "en": "sit down — I sit down, he sits down",
+       "lv": "a se așeza — eu mă așez, el se așază"
+      },
+      {
+       "id": "g1.5",
+       "lv": "După ch terminația este -es: *stretch* → *stretches*."
+      }
+     ]
+    },
+    {
+     "title": "*turn round* — a se întoarce",
+     "id": "g-turn",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "În română, „a se întoarce” este un verb reflexiv. În engleză nu este nevoie de niciun „se”."
+      },
+      {
+       "id": "g2.1",
+       "en": "I turn round",
+       "lv": "eu mă întorc"
+      },
+      {
+       "id": "g2.2",
+       "en": "you turn round",
+       "lv": "tu te întorci"
+      },
+      {
+       "id": "g2.3",
+       "en": "he / she turns round",
+       "lv": "el / ea se întoarce"
+      },
+      {
+       "id": "g2.4",
+       "en": "we turn round",
+       "lv": "noi ne întoarcem"
+      },
+      {
+       "id": "g2.5",
+       "en": "you turn round",
+       "lv": "voi vă întoarceți"
+      },
+      {
+       "id": "g2.6",
+       "en": "they turn round",
+       "lv": "ei / ele se întorc"
+      }
+     ]
+    },
+    {
+     "title": "Imperativul cu *turn round*",
+     "id": "g-pav1",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "Turn round!",
+       "lv": "Întoarce-te!"
+      },
+      {
+       "id": "g3.2",
+       "en": "Turn round!",
+       "lv": "Întoarceți-vă! (către prieteni)"
+      },
+      {
+       "id": "g3.3",
+       "en": "Mrs Miller, please turn round!",
+       "lv": "Doamnă Miller, vă rog, întoarceți-vă!"
+      }
+     ]
+    },
+    {
+     "title": "*breathe* — a respira",
+     "id": "g-breathe",
+     "items": [
+      {
+       "id": "g4.1",
+       "en": "I breathe",
+       "lv": "eu respir"
+      },
+      {
+       "id": "g4.2",
+       "en": "you breathe",
+       "lv": "tu respiri"
+      },
+      {
+       "id": "g4.3",
+       "en": "he / she breathes",
+       "lv": "el / ea respiră"
+      },
+      {
+       "id": "g4.4",
+       "en": "we breathe",
+       "lv": "noi respirăm"
+      },
+      {
+       "id": "g4.5",
+       "en": "you breathe",
+       "lv": "voi respirați"
+      },
+      {
+       "id": "g4.6",
+       "en": "they breathe",
+       "lv": "ei / ele respiră"
+      }
+     ]
+    },
+    {
+     "title": "Imperativul cu *breathe*",
+     "id": "g-pav2",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "Paul, breathe deeply!",
+       "lv": "Paul, respiră adânc!"
+      },
+      {
+       "id": "g5.2",
+       "en": "Paul and Frank, breathe deeply!",
+       "lv": "Paul și Frank, respirați adânc!"
+      },
+      {
+       "id": "g5.3",
+       "en": "Mrs Miller, please breathe deeply!",
+       "lv": "Doamnă Miller, vă rog, respirați adânc!"
+      }
+     ]
+    },
+    {
+     "title": "Părțile corpului cu *my*, *your*, *his*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "În română spunem „ridic mâna”. În engleză se spune de obicei și a cui este mâna: *my* — mea, *your* — ta, voastră, *his* — lui, *her* — ei, *our* — noastră, *their* — lor."
+      },
+      {
+       "id": "g6.2",
+       "en": "I raise my hand.",
+       "lv": "Ridic mâna."
+      },
+      {
+       "id": "g6.3",
+       "en": "He raises his hand.",
+       "lv": "El ridică mâna."
+      },
+      {
+       "id": "g6.4",
+       "en": "We cut our nails.",
+       "lv": "Ne tăiem unghiile."
+      }
+     ]
+    },
+    {
+     "title": "*every*, *each* și *both*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*every* și *each* înseamnă „fiecare”. După ele substantivul este la singular. *each* se spune când te gândești la fiecare în parte sau când sunt numai doi; *every* — despre toți dintr-un grup mai mare."
+      },
+      {
+       "id": "g7.2",
+       "en": "every finger, each hand, each foot",
+       "lv": "fiecare deget, fiecare mână, fiecare labă a piciorului"
+      },
+      {
+       "id": "g7.3",
+       "lv": "*both* înseamnă „amândoi, amândouă”. După el substantivul este la plural: *both hands* — ambele mâini."
+      },
+      {
+       "id": "g7.4",
+       "lv": "„Toți, toate” este *all*: *all the fingers* — toate degetele."
+      }
+     ]
+    },
+    {
+     "title": "Pluralul cu -s",
+     "items": [
+      {
+       "id": "g8.1",
+       "en": "the arm — the arms",
+       "lv": "braț — brațe"
+      },
+      {
+       "id": "g8.2",
+       "en": "the hand — the hands",
+       "lv": "mână — mâini"
+      },
+      {
+       "id": "g8.3",
+       "en": "the leg — the legs",
+       "lv": "picior — picioare"
+      },
+      {
+       "id": "g8.4",
+       "en": "the toe — the toes",
+       "lv": "deget de la picior — degete de la picioare"
+      }
+     ]
+    },
+    {
+     "title": "Pluralul neregulat",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Unor cuvinte nu li se adaugă -s, ci se schimbă cuvântul însuși. Ele trebuie învățate."
+      },
+      {
+       "id": "g9.2",
+       "en": "the foot — the feet",
+       "lv": "laba piciorului — labele picioarelor"
+      },
+      {
+       "id": "g9.3",
+       "en": "the tooth — the teeth",
+       "lv": "dinte — dinți"
+      },
+      {
+       "id": "g9.4",
+       "en": "the man — the men",
+       "lv": "bărbat — bărbați"
+      },
+      {
+       "id": "g9.5",
+       "en": "the woman — the women",
+       "lv": "femeie — femei"
+      },
+      {
+       "id": "g9.6",
+       "en": "the child — the children",
+       "lv": "copil — copii"
+      }
+     ]
+    },
+    {
+     "title": "Un singur cuvânt pentru bărbat și femeie",
+     "items": [
+      {
+       "id": "g10.1",
+       "lv": "În engleză, pentru profesor și profesoară se folosește unul și același cuvânt. Și la plural este tot un singur cuvânt."
+      },
+      {
+       "id": "g10.2",
+       "en": "the teacher — the teachers",
+       "lv": "profesor, profesoară — profesori, profesoare"
+      },
+      {
+       "id": "g10.3",
+       "en": "the pupil — the pupils",
+       "lv": "elev, elevă — elevi, eleve"
+      },
+      {
+       "id": "g10.4",
+       "en": "the worker — the workers",
+       "lv": "muncitor, muncitoare — muncitori, muncitoare"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Exercițiu",
+   "intro": "Transformă propoziția: eu → el → noi. Se schimbă și *my* → *his* → *our*.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "I raise my legs. → He raises his legs. → We raise our legs.",
+       "lv": "eu → el → noi"
+      },
+      {
+       "id": "u.2",
+       "en": "I raise my arms. → He raises his arms. → We raise our arms.",
+       "lv": "eu → el → noi"
+      },
+      {
+       "id": "u.3",
+       "en": "I take two steps. → He takes two steps. → We take two steps.",
+       "lv": "eu → el → noi"
+      },
+      {
+       "id": "u.4",
+       "en": "I stay standing. → He stays standing. → We stay standing.",
+       "lv": "eu → el → noi"
+      },
+      {
+       "id": "u.5",
+       "en": "I turn round. → He turns round. → We turn round.",
+       "lv": "eu → el → noi"
+      },
+      {
+       "id": "u.6",
+       "en": "I stretch out one arm. → He stretches out one arm. → We stretch out one arm.",
+       "lv": "eu → el → noi"
+      },
+      {
+       "id": "u.7",
+       "en": "I stretch out both arms. → He stretches out both arms. → We stretch out both arms.",
+       "lv": "eu → el → noi"
+      },
+      {
+       "id": "u.8",
+       "en": "I lower both arms. → He lowers both arms. → We lower both arms.",
+       "lv": "eu → el → noi"
+      },
+      {
+       "id": "u.9",
+       "en": "I turn my head to the left. → He turns his head to the left. → We turn our heads to the left.",
+       "lv": "eu → el → noi"
+      },
+      {
+       "id": "u.10",
+       "en": "I turn my head to the right. → He turns his head to the right. → We turn our heads to the right.",
+       "lv": "eu → el → noi"
+      },
+      {
+       "id": "u.11",
+       "en": "I hold my head straight. → He holds his head straight. → We hold our heads straight.",
+       "lv": "eu → el → noi"
+      },
+      {
+       "id": "u.12",
+       "en": "I breathe deeply. → He breathes deeply. → We breathe deeply.",
+       "lv": "eu → el → noi"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Tradu",
+   "intro": "Spune în engleză. Pe cartonaș apare apoi răspunsul.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Câte brațe are omul?",
+       "en": "How many arms does a person have?",
+       "also": [
+        "How many arms has a person got?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Câte picioare ai?",
+       "en": "How many legs do you have?",
+       "also": [
+        "How many legs have you got?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Cum este capul?",
+       "en": "What is the head like?",
+       "also": [
+        "What's the head like?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Cum este trunchiul?",
+       "en": "What is the torso like?",
+       "also": [
+        "What's the torso like?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Cum este brațul?",
+       "en": "What is the arm like?",
+       "also": [
+        "What's the arm like?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Cum este piciorul?",
+       "en": "What is the leg like?",
+       "also": [
+        "What's the leg like?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Brațul este mic, dar piciorul este mare.",
+       "en": "The arm is small, but the leg is big."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Unde este pieptul?",
+       "en": "Where is the chest?",
+       "also": [
+        "Where's the chest?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Unde este spatele?",
+       "en": "Where is the back?",
+       "also": [
+        "Where's the back?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Pieptul este în față, spatele este în spate.",
+       "en": "The chest is in front; the back is behind."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Câte degete are mâna?",
+       "en": "How many fingers does the hand have?",
+       "also": [
+        "How many fingers does a hand have?",
+        "How many fingers has the hand got?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Mâna are cinci degete.",
+       "en": "The hand has five fingers.",
+       "also": [
+        "A hand has five fingers."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Câte degete au două mâini?",
+       "en": "How many fingers do two hands have?",
+       "also": [
+        "How many fingers have two hands got?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Două mâini au zece degete.",
+       "en": "Two hands have ten fingers."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Ce are degetul?",
+       "en": "What does the finger have?",
+       "also": [
+        "What does a finger have?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Degetul are o unghie.",
+       "en": "The finger has a nail.",
+       "also": [
+        "A finger has a nail."
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Ce faci?",
+       "en": "What are you doing?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Îmi tai și îmi curăț unghiile.",
+       "en": "I am cutting and cleaning my nails.",
+       "also": [
+        "I'm cutting and cleaning my nails."
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Ce face Paul?",
+       "en": "What is Paul doing?",
+       "also": [
+        "What's Paul doing?"
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Face gimnastică.",
+       "en": "He is doing exercises.",
+       "also": [
+        "He's doing exercises.",
+        "He is exercising."
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Cum fac ei gimnastică?",
+       "en": "How are they doing their exercises?",
+       "also": [
+        "How are they doing exercises?",
+        "How are they exercising?"
+       ]
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Ei ridică picioarele și brațele.",
+       "en": "They are raising their legs and arms.",
+       "also": [
+        "They're raising their legs and arms.",
+        "They are raising their legs and their arms."
+       ]
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Ei întind ambele brațe.",
+       "en": "They are stretching out both arms.",
+       "also": [
+        "They're stretching out both arms."
+       ]
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Ei coboară ambele brațe.",
+       "en": "They are lowering both arms.",
+       "also": [
+        "They're lowering both arms."
+       ]
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "Ei întorc capul la dreapta.",
+       "en": "They are turning their heads to the right.",
+       "also": [
+        "They're turning their heads to the right."
+       ]
+      },
+      {
+       "id": "t.26",
+       "type": "translate",
+       "lv": "Cine respiră adânc?",
+       "en": "Who is breathing deeply?",
+       "also": [
+        "Who's breathing deeply?"
+       ]
+      },
+      {
+       "id": "t.27",
+       "type": "translate",
+       "lv": "Peter și Anna respiră adânc.",
+       "en": "Peter and Anna are breathing deeply."
+      },
+      {
+       "id": "t.28",
+       "type": "translate",
+       "lv": "Face și Robert gimnastică?",
+       "en": "Is Robert doing exercises too?",
+       "also": [
+        "Is Robert also doing exercises?",
+        "Is Robert exercising too?"
+       ]
+      },
+      {
+       "id": "t.29",
+       "type": "translate",
+       "lv": "Nu, Robert și John nu fac gimnastică.",
+       "en": "No, Robert and John are not doing exercises.",
+       "also": [
+        "No, Robert and John aren't doing exercises.",
+        "No, Robert and John are not exercising."
+       ]
+      },
+      {
+       "id": "t.30",
+       "type": "translate",
+       "lv": "Robert, fă gimnastică!",
+       "en": "Robert, do your exercises!",
+       "also": [
+        "Robert, do exercises!",
+        "Robert, exercise!"
+       ]
+      },
+      {
+       "id": "t.31",
+       "type": "translate",
+       "lv": "Robert și John, faceți gimnastică!",
+       "en": "Robert and John, do your exercises!",
+       "also": [
+        "Robert and John, do exercises!",
+        "Robert and John, exercise!"
+       ]
+      },
+      {
+       "id": "t.32",
+       "type": "translate",
+       "lv": "Doamnă Miller, faceți gimnastică!",
+       "en": "Mrs Miller, do your exercises!",
+       "also": [
+        "Mrs Miller, please do your exercises!",
+        "Mrs Miller, do exercises!"
+       ]
+      },
+      {
+       "id": "t.33",
+       "type": "translate",
+       "lv": "Faceți doi pași și apoi rămâneți în picioare!",
+       "en": "Take two steps and then stay standing!",
+       "also": [
+        "Take two steps and then stand still!"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

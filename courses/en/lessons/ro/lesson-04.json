@@ -1,0 +1,633 @@
+{
+ "id": "lesson4",
+ "title": "Lecția 4",
+ "subtitle": "Complementul direct, take, go out și adjectivele",
+ "intro": "A patra lecție: complementul direct, verbele take și go out și adjectivele.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialoguri / propoziții",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Paul comes and takes a pen.",
+       "lv": "Paul vine și ia un pix."
+      },
+      {
+       "id": "d.2",
+       "en": "He shows the pen.",
+       "lv": "El arată pixul."
+      },
+      {
+       "id": "d.3",
+       "en": "He asks: “What is the pen like?”",
+       "lv": "El întreabă: „Cum este pixul?”"
+      },
+      {
+       "id": "d.4",
+       "en": "Helen answers: “The pen is black.”",
+       "lv": "Helen răspunde: „Pixul este negru.”"
+      },
+      {
+       "id": "d.5",
+       "en": "Is the pen white? No, the pen is not white; it is black.",
+       "lv": "Pixul este alb? Nu, pixul nu este alb, este negru."
+      },
+      {
+       "id": "d.6",
+       "en": "Mary comes and takes a pencil.",
+       "lv": "Mary vine și ia un creion."
+      },
+      {
+       "id": "d.7",
+       "en": "She asks: “What is the pencil like?”",
+       "lv": "Ea întreabă: „Cum este creionul?”"
+      },
+      {
+       "id": "d.8",
+       "en": "Helen answers: “The pencil is sharp.”",
+       "lv": "Helen răspunde: „Creionul este ascuțit.”"
+      },
+      {
+       "id": "d.9",
+       "en": "Is the pencil blunt? No, the pencil is not blunt; it is sharp.",
+       "lv": "Creionul este bont? Nu, creionul nu este bont, este ascuțit."
+      },
+      {
+       "id": "d.10",
+       "en": "What is the girl putting down? She is putting down the pencil.",
+       "lv": "Ce pune jos fata? Ea pune jos creionul."
+      },
+      {
+       "id": "d.11",
+       "en": "What are you taking? I am taking a knife.",
+       "lv": "Ce iei? Iau un cuțit."
+      },
+      {
+       "id": "d.12",
+       "en": "What is the knife like? The knife is sharp.",
+       "lv": "Cum este cuțitul? Cuțitul este ascuțit."
+      },
+      {
+       "id": "d.13",
+       "en": "Is the knife blunt? No, it is not blunt; it is sharp.",
+       "lv": "Cuțitul este tocit? Nu, nu este tocit, este ascuțit."
+      },
+      {
+       "id": "d.14",
+       "en": "What are you putting down? I am putting down the knife, the pencil and the pen.",
+       "lv": "Ce pui jos? Pun jos cuțitul, creionul și pixul."
+      },
+      {
+       "id": "d.15",
+       "en": "Then I go out and work.",
+       "lv": "Apoi ies afară și lucrez."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Cuvinte",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "take",
+       "lv": "a lua",
+       "ipa": "teik"
+      },
+      {
+       "id": "v.2",
+       "en": "he takes",
+       "lv": "el ia",
+       "ipa": "hi: teiks"
+      },
+      {
+       "id": "v.3",
+       "en": "the pen",
+       "lv": "pix",
+       "ipa": "dhă pen"
+      },
+      {
+       "id": "v.4",
+       "en": "a pen",
+       "lv": "un pix",
+       "ipa": "ă pen"
+      },
+      {
+       "id": "v.5",
+       "en": "show",
+       "lv": "a arăta",
+       "ipa": "șou"
+      },
+      {
+       "id": "v.6",
+       "en": "shows",
+       "lv": "arată",
+       "ipa": "șouz"
+      },
+      {
+       "id": "v.7",
+       "en": "black",
+       "lv": "negru",
+       "ipa": "bläk"
+      },
+      {
+       "id": "v.8",
+       "en": "white",
+       "lv": "alb",
+       "ipa": "uait"
+      },
+      {
+       "id": "v.9",
+       "en": "the pencil",
+       "lv": "creion",
+       "ipa": "dhă PENsl"
+      },
+      {
+       "id": "v.10",
+       "en": "a pencil",
+       "lv": "un creion",
+       "ipa": "ă PENsl"
+      },
+      {
+       "id": "v.11",
+       "en": "blunt",
+       "lv": "bont, tocit (despre creion și cuțit)",
+       "ipa": "blant"
+      },
+      {
+       "id": "v.13",
+       "en": "put down",
+       "lv": "a pune jos",
+       "ipa": "put daun"
+      },
+      {
+       "id": "v.14",
+       "en": "puts down",
+       "lv": "pune jos",
+       "ipa": "puts daun"
+      },
+      {
+       "id": "v.15",
+       "en": "the girl",
+       "lv": "fată",
+       "ipa": "dhă gă:l"
+      },
+      {
+       "id": "v.16",
+       "en": "the knife",
+       "lv": "cuțit",
+       "ipa": "dhă naif"
+      },
+      {
+       "id": "v.17",
+       "en": "a knife",
+       "lv": "un cuțit",
+       "ipa": "ă naif"
+      },
+      {
+       "id": "v.18",
+       "en": "sharp",
+       "lv": "ascuțit",
+       "ipa": "șa:p"
+      },
+      {
+       "id": "v.20",
+       "en": "then",
+       "lv": "apoi, după aceea",
+       "ipa": "dhăn"
+      },
+      {
+       "id": "v.21",
+       "en": "outside",
+       "lv": "afară",
+       "ipa": "autSAID"
+      },
+      {
+       "id": "v.22",
+       "en": "go out",
+       "lv": "a ieși, a merge afară",
+       "ipa": "gou aut"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronunție",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Litera k dinaintea lui n la începutul cuvântului nu se pronunță: *knife* (naif)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Litera e de la sfârșitul cuvântului de obicei nu se pronunță, dar vocala dinaintea ei sună adesea ca în alfabetul englez: *take* (teik), *white* (uait), *knife* (naif)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Literele sh se pronunță ca ș din „șase”: *show* (șou), *sharp* (șa:p)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Literele ow pot suna în două feluri: *show* (șou), dar *down* (daun)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatică",
+   "groups": [
+    {
+     "title": "1. Complementul direct",
+     "id": "g-tp",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "În română, înaintea complementului direct care numește o persoană se pune adesea „pe”: îl laudă pe elev. În engleză nu există un astfel de cuvânt, iar substantivul și articolul nu se schimbă. Complementul se recunoaște după loc: stă după verb."
+      },
+      {
+       "id": "g1.2",
+       "en": "The pen is black.",
+       "lv": "Pixul este negru."
+      },
+      {
+       "id": "g1.3",
+       "en": "Paul takes the pen.",
+       "lv": "Paul ia pixul."
+      },
+      {
+       "id": "g1.4",
+       "en": "The girl puts down the knife.",
+       "lv": "Fata pune jos cuțitul."
+      }
+     ]
+    },
+    {
+     "title": "2. *take* — a lua",
+     "id": "g-take",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "După *he* și *she* se adaugă -s. Înainte de -ing, e de la sfârșit dispare: *take* → *taking*."
+      },
+      {
+       "id": "g2.1",
+       "en": "I take",
+       "lv": "eu iau"
+      },
+      {
+       "id": "g2.2",
+       "en": "you take",
+       "lv": "tu iei"
+      },
+      {
+       "id": "g2.3",
+       "en": "he / she takes",
+       "lv": "el / ea ia"
+      },
+      {
+       "id": "g2.4",
+       "en": "we take",
+       "lv": "noi luăm"
+      },
+      {
+       "id": "g2.5",
+       "en": "you take",
+       "lv": "voi luați"
+      },
+      {
+       "id": "g2.6",
+       "en": "they take",
+       "lv": "ei / ele iau"
+      },
+      {
+       "id": "g2.7",
+       "lv": "Când povestești cum acțiunile urmează una după alta, folosești aceste forme: *Paul comes and takes a pen.* Când întrebi ce se întâmplă chiar acum, folosești -ing: *What are you taking?*"
+      }
+     ]
+    },
+    {
+     "title": "3. Pronumele",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "he",
+       "lv": "el (bărbat sau băiat)"
+      },
+      {
+       "id": "g3.2",
+       "en": "she",
+       "lv": "ea (femeie sau fată)"
+      },
+      {
+       "id": "g3.3",
+       "en": "it",
+       "lv": "el, ea (lucru)"
+      },
+      {
+       "id": "g3.4",
+       "en": "they",
+       "lv": "ei, ele (oameni și lucruri)"
+      },
+      {
+       "id": "g3.5",
+       "lv": "Pentru un singur lucru se spune *it*, pentru mai multe — *they*, iar acest cuvânt nu se poate omite: *What is the book like? It is small.* — Cum este cartea? Este mică."
+      }
+     ]
+    },
+    {
+     "title": "4. *go out* — a ieși, a merge afară",
+     "id": "g-goout",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Acest verb este format din două cuvinte. Se schimbă numai primul: *goes out*."
+      },
+      {
+       "id": "g4.1",
+       "en": "I go out",
+       "lv": "eu ies afară"
+      },
+      {
+       "id": "g4.2",
+       "en": "you go out",
+       "lv": "tu ieși afară"
+      },
+      {
+       "id": "g4.3",
+       "en": "he / she goes out",
+       "lv": "el / ea iese afară"
+      },
+      {
+       "id": "g4.4",
+       "en": "we go out",
+       "lv": "noi ieșim afară"
+      },
+      {
+       "id": "g4.5",
+       "en": "you go out",
+       "lv": "voi ieșiți afară"
+      },
+      {
+       "id": "g4.6",
+       "en": "they go out",
+       "lv": "ei / ele ies afară"
+      },
+      {
+       "id": "g4.7",
+       "lv": "La fel este cu *put down* — a pune jos. Poți spune *put down the pencil* și *put the pencil down*. Înainte de -ing se scriu doi t: *putting*."
+      }
+     ]
+    },
+    {
+     "title": "5. Adjectivele",
+     "id": "g-ipv",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "În engleză adjectivul nu se schimbă nici după gen, nici după număr."
+      },
+      {
+       "id": "g5.2",
+       "en": "the pen is small",
+       "lv": "pixul este mic"
+      },
+      {
+       "id": "g5.3",
+       "en": "the girl is small",
+       "lv": "fata este mică"
+      },
+      {
+       "id": "g5.4",
+       "en": "the knife is small",
+       "lv": "cuțitul este mic"
+      },
+      {
+       "id": "g5.5",
+       "en": "the knives are small",
+       "lv": "cuțitele sunt mici"
+      },
+      {
+       "id": "g5.6",
+       "lv": "Adjectivul nu se schimbă nici înaintea substantivului: *a small book, small books* — o carte mică, cărți mici."
+      }
+     ]
+    },
+    {
+     "title": "6. Negația cu *not*",
+     "id": "g-no",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Și cu un adjectiv, *not* se pune imediat după *is* sau *are*."
+      },
+      {
+       "id": "g6.2",
+       "en": "The pen is not white.",
+       "lv": "Pixul nu este alb."
+      },
+      {
+       "id": "g6.3",
+       "en": "The knife is not sharp.",
+       "lv": "Cuțitul nu este ascuțit."
+      }
+     ]
+    },
+    {
+     "title": "7. *What is … like?*",
+     "id": "g-like",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Întrebarea „cum este?” este în engleză *What is … like?* Cuvântul *like* stă la sfârșit: *What is the knife like?* — Cum este cuțitul? În răspuns *like* nu apare: *The knife is sharp.*"
+      }
+     ]
+    },
+    {
+     "title": "8. Mic — *small* și *little*",
+     "id": "g-little",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Diminutivele, ca „măsuță” în română, se folosesc rar în engleză. De obicei înaintea substantivului se pune *little* — mic: *a little table* — măsuță, *a little girl* — fată mică, fetiță."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Tradu",
+   "intro": "Spune în engleză. Pe cartonaș apare apoi răspunsul.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Fata ia un pix.",
+       "en": "The girl is taking a pen.",
+       "also": [
+        "The girl takes a pen.",
+        "The girl is taking the pen.",
+        "The girl takes the pen."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Pixul nu este alb, este negru.",
+       "en": "The pen is not white; it is black.",
+       "also": [
+        "The pen isn't white; it's black."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Paul ia un creion.",
+       "en": "Paul is taking a pencil.",
+       "also": [
+        "Paul takes a pencil.",
+        "Paul is taking the pencil.",
+        "Paul takes the pencil."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Cum este creionul?",
+       "en": "What is the pencil like?",
+       "also": [
+        "What's the pencil like?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Creionul este ascuțit?",
+       "en": "Is the pencil sharp?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "El ia un cuțit?",
+       "en": "Is he taking a knife?",
+       "also": [
+        "Is he taking the knife?",
+        "Does he take a knife?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Nu, el ia un creion.",
+       "en": "No, he is taking a pencil.",
+       "also": [
+        "No, he's taking a pencil.",
+        "No, he is taking the pencil.",
+        "No, he's taking the pencil."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "El pune jos creionul.",
+       "en": "He is putting down the pencil.",
+       "also": [
+        "He is putting the pencil down.",
+        "He's putting down the pencil.",
+        "He puts down the pencil.",
+        "He's putting the pencil down.",
+        "He puts the pencil down."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Cuțitul este tocit?",
+       "en": "Is the knife blunt?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Nu, este ascuțit.",
+       "en": "No, it is sharp.",
+       "also": [
+        "No, it's sharp."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Ce face fata?",
+       "en": "What is the girl doing?",
+       "also": [
+        "What's the girl doing?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Ea iese afară și lucrează.",
+       "en": "She is going out and working.",
+       "also": [
+        "She's going out and working.",
+        "She goes out and works.",
+        "She goes outside and works."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Ce arată Helen?",
+       "en": "What is Helen showing?",
+       "also": [
+        "What's Helen showing?",
+        "What does Helen show?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Helen arată o carte.",
+       "en": "Helen is showing a book.",
+       "also": [
+        "Helen shows a book.",
+        "Helen is showing the book.",
+        "Helen shows the book."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Cum este cartea?",
+       "en": "What is the book like?",
+       "also": [
+        "What's the book like?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Cartea este mică.",
+       "en": "The book is small."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

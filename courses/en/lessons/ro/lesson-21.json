@@ -1,0 +1,837 @@
+{
+ "id": "lesson21",
+ "title": "Lecția 21",
+ "subtitle": "where … from? / where … to? / where?, from / out of / with",
+ "intro": "A douăzeci și una lecție: where … from? (de unde?), where … to? (încotro?) și where? (unde?), prepozițiile from, out of și with.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Text / Lectură",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "The woodcutters are working in the barn.",
+       "lv": "Tăietorii de lemne lucrează în șură."
+      },
+      {
+       "id": "d.2",
+       "en": "They are sawing and chopping wood.",
+       "lv": "Ei taie lemne cu fierăstrăul și le despică."
+      },
+      {
+       "id": "d.3",
+       "en": "They have saws and axes.",
+       "lv": "Ei au fierăstraie și securi."
+      },
+      {
+       "id": "d.4",
+       "en": "Two men are sawing with one saw; one man is chopping wood with an axe.",
+       "lv": "Doi bărbați taie lemne cu un singur fierăstrău; un bărbat despică lemne cu o secure."
+      },
+      {
+       "id": "d.5",
+       "en": "The father is in the field.",
+       "lv": "Tatăl este pe câmp."
+      },
+      {
+       "id": "d.6",
+       "en": "He is coming from the field.",
+       "lv": "El vine de pe câmp."
+      },
+      {
+       "id": "d.7",
+       "en": "He has an axe in his hand.",
+       "lv": "El are o secure în mână."
+      },
+      {
+       "id": "d.8",
+       "en": "He wants to go to the barn.",
+       "lv": "El vrea să meargă în șură."
+      },
+      {
+       "id": "d.9",
+       "en": "He wants to help the woodcutters.",
+       "lv": "El vrea să îi ajute pe tăietorii de lemne."
+      },
+      {
+       "id": "d.10",
+       "en": "A man is climbing down from the mountain.",
+       "lv": "Un bărbat coboară de pe munte."
+      },
+      {
+       "id": "d.11",
+       "en": "He is crossing the bridge and coming into the yard.",
+       "lv": "El trece peste pod și ajunge în curte."
+      },
+      {
+       "id": "d.12",
+       "en": "He wants to speak to the father.",
+       "lv": "El vrea să vorbească cu tatăl."
+      },
+      {
+       "id": "d.13",
+       "en": "The mother is coming out of the house.",
+       "lv": "Mama iese din casă."
+      },
+      {
+       "id": "d.14",
+       "en": "She is going into the yard and calling the father.",
+       "lv": "Ea merge în curte și îl cheamă pe tată."
+      },
+      {
+       "id": "d.15",
+       "en": "The father is coming out of the barn.",
+       "lv": "Tatăl iese din șură."
+      },
+      {
+       "id": "d.16",
+       "en": "He is greeting the man and going into the room with him.",
+       "lv": "El îl salută pe bărbat și intră cu el în cameră."
+      },
+      {
+       "id": "d.17",
+       "en": "The farmer is coming out of the kitchen.",
+       "lv": "Fermiera iese din bucătărie."
+      },
+      {
+       "id": "d.18",
+       "en": "She has to fetch milk.",
+       "lv": "Ea trebuie să se ducă după lapte."
+      },
+      {
+       "id": "d.19",
+       "en": "She is hurrying to the cellar.",
+       "lv": "Ea se grăbește spre pivniță."
+      },
+      {
+       "id": "d.20",
+       "en": "She is taking the milk.",
+       "lv": "Ea ia laptele."
+      },
+      {
+       "id": "d.21",
+       "en": "She is climbing out of the cellar with a bucket.",
+       "lv": "Ea urcă din pivniță cu o găleată."
+      },
+      {
+       "id": "d.22",
+       "en": "She is going back to the kitchen.",
+       "lv": "Ea se întoarce în bucătărie."
+      },
+      {
+       "id": "d.23",
+       "en": "She is working hard in the kitchen.",
+       "lv": "Ea lucrează cu sârguință în bucătărie."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Cuvinte",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "the woodcutter",
+       "lv": "tăietor de lemne",
+       "ipa": "dhă UUDkata"
+      },
+      {
+       "id": "v.2",
+       "en": "saw",
+       "lv": "a tăia cu fierăstrăul",
+       "ipa": "so:"
+      },
+      {
+       "id": "v.3",
+       "en": "chop wood",
+       "lv": "a despica lemne",
+       "ipa": "ciop uud"
+      },
+      {
+       "id": "v.4",
+       "en": "the axe",
+       "lv": "secure",
+       "ipa": "dhi: äks"
+      },
+      {
+       "id": "v.5",
+       "en": "from",
+       "lv": "de la, din, de pe",
+       "ipa": "from"
+      },
+      {
+       "id": "v.6",
+       "en": "out of",
+       "lv": "din, afară din",
+       "ipa": "aut ov"
+      },
+      {
+       "id": "v.7",
+       "en": "with",
+       "lv": "cu",
+       "ipa": "uidh"
+      },
+      {
+       "id": "v.8",
+       "en": "help",
+       "lv": "a ajuta",
+       "ipa": "help"
+      },
+      {
+       "id": "v.9",
+       "en": "come out of",
+       "lv": "a ieși din",
+       "ipa": "kam aut ov"
+      },
+      {
+       "id": "v.10",
+       "en": "I come out",
+       "lv": "eu ies",
+       "ipa": "ai kam aut"
+      },
+      {
+       "id": "v.11",
+       "en": "you come out",
+       "lv": "tu ieși",
+       "ipa": "iu: kam aut"
+      },
+      {
+       "id": "v.12",
+       "en": "he comes out",
+       "lv": "el iese",
+       "ipa": "hi: kamz aut"
+      },
+      {
+       "id": "v.13",
+       "en": "climb down from",
+       "lv": "a coborî de pe, a coborî din",
+       "ipa": "klaim daun from"
+      },
+      {
+       "id": "v.14",
+       "en": "call",
+       "lv": "a chema",
+       "ipa": "ko:l"
+      },
+      {
+       "id": "v.15",
+       "en": "fetch",
+       "lv": "a merge după, a aduce",
+       "ipa": "feci"
+      },
+      {
+       "id": "v.16",
+       "en": "run, hurry",
+       "lv": "a alerga, a se grăbi",
+       "ipa": "ran, HAri"
+      },
+      {
+       "id": "v.17",
+       "en": "come back, go back",
+       "lv": "a se întoarce",
+       "ipa": "kam bäk, gou bäk"
+      },
+      {
+       "id": "v.18",
+       "en": "find",
+       "lv": "a găsi",
+       "ipa": "faind"
+      },
+      {
+       "id": "v.19",
+       "en": "see",
+       "lv": "a vedea",
+       "ipa": "si:"
+      },
+      {
+       "id": "v.20",
+       "en": "you see",
+       "lv": "tu vezi",
+       "ipa": "iu: si:"
+      },
+      {
+       "id": "v.21",
+       "en": "he sees",
+       "lv": "el vede",
+       "ipa": "hi: si:z"
+      },
+      {
+       "id": "v.22",
+       "en": "work hard",
+       "lv": "a lucra cu sârguință",
+       "ipa": "uă:k ha:d"
+      },
+      {
+       "id": "v.23",
+       "en": "the barn",
+       "lv": "șură",
+       "ipa": "dhă ba:n"
+      },
+      {
+       "id": "v.24",
+       "en": "the field",
+       "lv": "câmp",
+       "ipa": "dhă fi:ld"
+      },
+      {
+       "id": "v.25",
+       "en": "the mountain",
+       "lv": "munte",
+       "ipa": "dhă MAUNtin"
+      },
+      {
+       "id": "v.26",
+       "en": "the bridge",
+       "lv": "pod",
+       "ipa": "dhă brigi"
+      },
+      {
+       "id": "v.27",
+       "en": "the yard",
+       "lv": "curte",
+       "ipa": "dhă ia:d"
+      },
+      {
+       "id": "v.28",
+       "en": "the cellar",
+       "lv": "pivniță",
+       "ipa": "dhă SEla"
+      },
+      {
+       "id": "v.29",
+       "en": "the kitchen",
+       "lv": "bucătărie",
+       "ipa": "dhă KIcin"
+      },
+      {
+       "id": "v.30",
+       "en": "the milk",
+       "lv": "lapte",
+       "ipa": "dhă milk"
+      },
+      {
+       "id": "v.31",
+       "en": "the bucket",
+       "lv": "găleată",
+       "ipa": "dhă BAkit"
+      },
+      {
+       "id": "v.32",
+       "en": "the saw",
+       "lv": "fierăstrău",
+       "ipa": "dhă so:"
+      },
+      {
+       "id": "v.33",
+       "en": "arrive",
+       "lv": "a ajunge, a sosi",
+       "ipa": "ăRAIV"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatică",
+   "groups": [
+    {
+     "title": "*from*, *out of*, *with*",
+     "id": "g-de",
+     "items": [
+      {
+       "id": "g1.1",
+       "en": "from",
+       "lv": "de la, din, de pe"
+      },
+      {
+       "id": "g1.2",
+       "en": "out of",
+       "lv": "din, afară din (din interior)"
+      },
+      {
+       "id": "g1.3",
+       "en": "with",
+       "lv": "cu"
+      },
+      {
+       "id": "g1.4",
+       "en": "with the man",
+       "lv": "cu bărbatul"
+      },
+      {
+       "id": "g1.5",
+       "en": "from the field",
+       "lv": "de pe câmp"
+      },
+      {
+       "id": "g1.6",
+       "en": "out of the kitchen",
+       "lv": "din bucătărie"
+      },
+      {
+       "id": "g1.7",
+       "lv": "Substantivul nu se schimbă după prepoziție. Pronumele personale au o formă specială: *with him* — cu el, *from her* — de la ea."
+      },
+      {
+       "id": "g1.8",
+       "lv": "Nu orice „cu” din română este *with*: *speak to the father* — a vorbi cu tatăl, *a bucket of milk* — o găleată cu lapte."
+      }
+     ]
+    },
+    {
+     "title": "De unde? — *where … from?*",
+     "id": "g-dedonde",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Și în engleză există mai multe cuvinte pentru „de unde?”: *from* — de la un loc; *out of* — din interior; *off* — de pe o suprafață. La întrebare, *from* rămâne la sfârșit."
+      },
+      {
+       "id": "g2.2",
+       "en": "The farmer is in the kitchen.",
+       "lv": "Fermiera este în bucătărie."
+      },
+      {
+       "id": "g2.3",
+       "en": "Where is she coming from?",
+       "lv": "De unde vine ea?"
+      },
+      {
+       "id": "g2.4",
+       "en": "She is coming out of the kitchen.",
+       "lv": "Ea iese din bucătărie."
+      },
+      {
+       "id": "g2.5",
+       "en": "The book is in the wardrobe.",
+       "lv": "Cartea este în dulap."
+      },
+      {
+       "id": "g2.6",
+       "en": "I am taking the book out of the wardrobe.",
+       "lv": "Scot cartea din dulap."
+      },
+      {
+       "id": "g2.7",
+       "en": "The boy is on the roof.",
+       "lv": "Băiatul este pe acoperiș."
+      },
+      {
+       "id": "g2.8",
+       "en": "He is climbing down from the roof.",
+       "lv": "El coboară de pe acoperiș."
+      },
+      {
+       "id": "g2.9",
+       "en": "I am taking the book off the wardrobe.",
+       "lv": "Iau cartea de pe dulap."
+      }
+     ]
+    },
+    {
+     "title": "*where … from?* / *where … to?* / *where?*",
+     "id": "g-trisj",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "Where is he coming from? — From the field.",
+       "lv": "De unde vine el? — De pe câmp."
+      },
+      {
+       "id": "g3.2",
+       "en": "Where is he going? — To the barn.",
+       "lv": "Încotro merge el? — În șură."
+      },
+      {
+       "id": "g3.3",
+       "en": "Where is he working? — In the barn.",
+       "lv": "Unde lucrează el? — În șură."
+      },
+      {
+       "id": "g3.4",
+       "lv": "La întrebarea „încotro?”, cuvântul *to* de obicei nu se spune: *Where is he going?* La întrebarea „de unde?”, cuvântul *from* nu se poate omite."
+      }
+     ]
+    },
+    {
+     "title": "De la cineva — *'s house*",
+     "id": "g-casade",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Dacă vii de la casa cuiva, în engleză se adaugă *'s* și adesea și *house*: *We are coming from a friend's house.* — Venim de la un prieten. *friend* înseamnă și prieten, și prietenă."
+      }
+     ]
+    },
+    {
+     "title": "Material",
+     "id": "g-mat",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Materialul din care este făcut ceva se numește cu *made of* (lecția 20). Dacă materialul se transformă mult în timpul lucrului, se spune adesea *made from*."
+      },
+      {
+       "id": "g5.2",
+       "en": "The doors are made of wood.",
+       "lv": "Ușile sunt din lemn."
+      },
+      {
+       "id": "g5.3",
+       "en": "The windows are made of glass.",
+       "lv": "Ferestrele sunt din sticlă."
+      },
+      {
+       "id": "g5.4",
+       "en": "The pillows are made of feathers.",
+       "lv": "Pernele sunt din pene."
+      },
+      {
+       "id": "g5.5",
+       "en": "Clothes are made from wool.",
+       "lv": "Din lână se fac haine."
+      }
+     ]
+    },
+    {
+     "title": "*back* și *again*",
+     "id": "g-volver",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*back* înseamnă „înapoi”: *go back* — a merge înapoi, *come back* — a se întoarce. *again* înseamnă „din nou” și stă de obicei la sfârșitul propoziției (lecția 17)."
+      },
+      {
+       "id": "g6.2",
+       "en": "She is going back to the kitchen.",
+       "lv": "Ea se întoarce în bucătărie."
+      },
+      {
+       "id": "g6.3",
+       "en": "She is working again.",
+       "lv": "Ea lucrează din nou."
+      }
+     ]
+    },
+    {
+     "title": "*come out* — a ieși",
+     "id": "g-salir",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "*come out* — a ieși (spre vorbitor), *go out* — a ieși (dinspre vorbitor). Dacă spui de unde, adaugi *of*: *come out of the house*."
+      },
+      {
+       "id": "g7.1",
+       "en": "I come out",
+       "lv": "eu ies"
+      },
+      {
+       "id": "g7.2",
+       "en": "you come out",
+       "lv": "tu ieși"
+      },
+      {
+       "id": "g7.3",
+       "en": "he / she comes out",
+       "lv": "el / ea iese"
+      },
+      {
+       "id": "g7.4",
+       "en": "we come out",
+       "lv": "noi ieșim"
+      },
+      {
+       "id": "g7.5",
+       "en": "you come out",
+       "lv": "voi ieșiți"
+      },
+      {
+       "id": "g7.6",
+       "en": "they come out",
+       "lv": "ei / ele ies"
+      }
+     ]
+    },
+    {
+     "title": "*the axe*, *an axe*",
+     "id": "g-hacha",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "*axe* începe cu o vocală, de aceea se spune *an axe*, nu *a*. La plural — *axes*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronunție",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Litera x din cuvântul *axe* sună ks, iar e de la sfârșit nu se pronunță: (äks)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Literele aw și a înainte de ll sună de obicei ca un o lung (o:): *saw* (so:), *call* (ko:l)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Literele tch sună ca ci din „ciocan”, iar ch sună de obicei la fel: *chop* (ciop), *fetch* (feci)."
+      },
+      {
+       "id": "i.4",
+       "lv": "În cuvintele *climb* (klaim), *find* (faind) și *arrive* (ăRAIV), litera i sună ai."
+      },
+      {
+       "id": "i.5",
+       "lv": "Litera r dinaintea unei consoane nu se pronunță în Marea Britanie: *yard* (ia:d), *hard* (ha:d), *work* (uă:k)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Exercițiu",
+   "intro": "Răspunde pe baza textului de lectură.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "Where is the father coming from? → He is coming from the field.",
+       "lv": "întrebare → răspuns"
+      },
+      {
+       "id": "u.2",
+       "en": "Where does he want to go? → He wants to go to the barn.",
+       "lv": "întrebare → răspuns"
+      },
+      {
+       "id": "u.3",
+       "en": "Where is he speaking to the woodcutters? → He is speaking to the woodcutters in the barn.",
+       "lv": "întrebare → răspuns"
+      },
+      {
+       "id": "u.4",
+       "en": "Where is the man climbing down from? → He is climbing down from the mountain.",
+       "lv": "întrebare → răspuns"
+      },
+      {
+       "id": "u.5",
+       "en": "Where is he going? → He is going into the yard.",
+       "lv": "întrebare → răspuns"
+      },
+      {
+       "id": "u.6",
+       "en": "Where does he find the father? → He finds the father in the yard.",
+       "lv": "întrebare → răspuns"
+      },
+      {
+       "id": "u.7",
+       "en": "Where is the mother coming from? → She is coming out of the house.",
+       "lv": "întrebare → răspuns"
+      },
+      {
+       "id": "u.8",
+       "en": "Where is she going? → She is going into the yard.",
+       "lv": "întrebare → răspuns"
+      },
+      {
+       "id": "u.9",
+       "en": "Where does she see the man? → She sees the man in the yard.",
+       "lv": "întrebare → răspuns"
+      },
+      {
+       "id": "u.10",
+       "en": "Where is the farmer coming from? → She is coming out of the kitchen.",
+       "lv": "întrebare → răspuns"
+      },
+      {
+       "id": "u.11",
+       "en": "Where is she hurrying to? → She is hurrying to the cellar.",
+       "lv": "întrebare → răspuns"
+      },
+      {
+       "id": "u.12",
+       "en": "Where is there a bucket of milk? → There is a bucket of milk in the cellar.",
+       "lv": "întrebare → răspuns"
+      },
+      {
+       "id": "u.13",
+       "en": "Where is she climbing out of? → She is climbing out of the cellar.",
+       "lv": "întrebare → răspuns"
+      },
+      {
+       "id": "u.14",
+       "en": "Where is she going back to? → She is going back to the kitchen.",
+       "lv": "întrebare → răspuns"
+      },
+      {
+       "id": "u.15",
+       "en": "Where is she working hard? → She is working hard in the kitchen.",
+       "lv": "întrebare → răspuns"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Tradu",
+   "intro": "Spune în engleză. Pe cartonaș apare apoi răspunsul.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Toate caietele sunt în ghiozdan.",
+       "en": "All the exercise books are in the school bag.",
+       "also": [
+        "All the exercise books are in the bag."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Scot caietele din ghiozdan.",
+       "en": "I am taking the exercise books out of the school bag.",
+       "also": [
+        "I'm taking the exercise books out of the school bag.",
+        "I am taking the exercise books out of the bag.",
+        "I'm taking the exercise books out of the bag."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Scot ceasul din buzunar.",
+       "en": "I am taking the watch out of my pocket.",
+       "also": [
+        "I'm taking the watch out of my pocket.",
+        "I am pulling the watch out of my pocket.",
+        "I'm pulling the watch out of my pocket."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "O găleată cu lapte stă în pivniță.",
+       "en": "There is a bucket of milk in the cellar.",
+       "also": [
+        "There's a bucket of milk in the cellar.",
+        "The bucket of milk is in the cellar."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Scot găleata din pivniță.",
+       "en": "I am carrying the bucket out of the cellar.",
+       "also": [
+        "I'm carrying the bucket out of the cellar.",
+        "I am carrying the bucket from the cellar."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Îmi scot pălăria de pe cap.",
+       "en": "I am taking the hat off my head.",
+       "also": [
+        "I'm taking the hat off my head.",
+        "I am taking off my hat.",
+        "I'm taking off my hat."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Tabloul atârnă pe perete.",
+       "en": "The picture is hanging on the wall.",
+       "also": [
+        "The picture is on the wall."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Tatăl ia tabloul de pe perete.",
+       "en": "The father is taking the picture off the wall.",
+       "also": [
+        "The father is taking the picture down from the wall."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Notele stau pe pian.",
+       "en": "The sheet music is on the piano."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Iau notele de pe pian.",
+       "en": "I am taking the sheet music off the piano.",
+       "also": [
+        "I'm taking the sheet music off the piano."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Venim de la un prieten.",
+       "en": "We are coming from a friend's house.",
+       "also": [
+        "We're coming from a friend's house.",
+        "We are coming from a friend's."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Venim de la prietena noastră.",
+       "en": "We are coming from our friend's house.",
+       "also": [
+        "We're coming from our friend's house.",
+        "We are coming from our friend's."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Venim de la profesor.",
+       "en": "We are coming from the teacher's house.",
+       "also": [
+        "We're coming from the teacher's house.",
+        "We are coming from the teacher's."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Toți vin de la un prieten sau de la profesor.",
+       "en": "Everyone is coming from a friend's house or from the teacher's house.",
+       "also": [
+        "Everyone is coming from a friend's or the teacher's house."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
