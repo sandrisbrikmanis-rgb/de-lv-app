@@ -1,0 +1,801 @@
+{
+ "id": "lesson12",
+ "title": "Lekcia 12",
+ "subtitle": "Stupňovanie, than / as ... as, vek, prídavné mená a farby",
+ "intro": "Dvanásta lekcia: stupňovanie, than a as ... as, vek, prídavné mená a farby.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialógy / vety",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "What is your name? My name is Jack Pitt.",
+       "lv": "Ako sa voláš? Volám sa Jack Pitt."
+      },
+      {
+       "id": "d.2",
+       "en": "How many brothers do you have, Jack? I have one brother.",
+       "lv": "Koľko máš bratov, Jack? Mám jedného brata."
+      },
+      {
+       "id": "d.3",
+       "en": "What is his name? His name is Max.",
+       "lv": "Ako sa volá? Volá sa Max."
+      },
+      {
+       "id": "d.4",
+       "en": "Is Max tall? No, he is shorter than me.",
+       "lv": "Je Max vysoký? Nie, je nižší ako ja."
+      },
+      {
+       "id": "d.5",
+       "en": "How old are you? I am twelve years old.",
+       "lv": "Koľko máš rokov? Mám dvanásť rokov."
+      },
+      {
+       "id": "d.6",
+       "en": "How old is Max? Max is ten years old.",
+       "lv": "Koľko rokov má Max? Max má desať rokov."
+      },
+      {
+       "id": "d.7",
+       "en": "How many sisters do you have? I have two sisters.",
+       "lv": "Koľko máš sestier? Mám dve sestry."
+      },
+      {
+       "id": "d.8",
+       "en": "What are their names? Their names are Ella and Ivy.",
+       "lv": "Ako sa volajú? Volajú sa Ella a Ivy."
+      },
+      {
+       "id": "d.9",
+       "en": "Ivy is older than me; she is thirteen years old.",
+       "lv": "Ivy je staršia ako ja; má trinásť rokov."
+      },
+      {
+       "id": "d.10",
+       "en": "She is as old as my cousin.",
+       "lv": "Je rovnako stará ako môj bratranec."
+      },
+      {
+       "id": "d.11",
+       "en": "Who is the oldest? The grandmother is the oldest.",
+       "lv": "Kto je najstarší? Najstaršia je stará mama."
+      },
+      {
+       "id": "d.12",
+       "en": "Who is older, Mrs Miller or the teacher?",
+       "lv": "Kto je starší, pani Miller alebo učiteľ?"
+      },
+      {
+       "id": "d.13",
+       "en": "Mrs Miller is as old as the teacher.",
+       "lv": "Pani Miller je rovnako stará ako učiteľ."
+      },
+      {
+       "id": "d.14",
+       "en": "Who is the youngest? Ella is the youngest.",
+       "lv": "Kto je najmladší? Najmladšia je Ella."
+      },
+      {
+       "id": "d.15",
+       "en": "The brother is lazy, but the sister is hard-working.",
+       "lv": "Brat je lenivý, ale sestra je usilovná."
+      },
+      {
+       "id": "d.16",
+       "en": "The pupil is short, but the teacher is tall.",
+       "lv": "Žiak je nízky, ale učiteľ je vysoký."
+      },
+      {
+       "id": "d.17",
+       "en": "The pupil is young, but the teacher is old.",
+       "lv": "Žiačka je mladá, ale učiteľka je stará."
+      },
+      {
+       "id": "d.18",
+       "en": "The son is healthy, but the daughter is ill.",
+       "lv": "Syn je zdravý, ale dcéra je chorá."
+      },
+      {
+       "id": "d.19",
+       "en": "The pen is blue; the pencil is brown.",
+       "lv": "Pero je modré, ceruzka je hnedá."
+      },
+      {
+       "id": "d.20",
+       "en": "The ruler is yellow; the rubber is grey.",
+       "lv": "Pravítko je žlté, guma je sivá."
+      },
+      {
+       "id": "d.21",
+       "en": "The tree is green; the flower is red.",
+       "lv": "Strom je zelený, kvet je červený."
+      },
+      {
+       "id": "d.22",
+       "en": "The ink is black; the chalk is white.",
+       "lv": "Atrament je čierny, krieda je biela."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Slová",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "be called",
+       "lv": "volať sa",
+       "ipa": "bí kóld"
+      },
+      {
+       "id": "v.2",
+       "en": "what is your name?",
+       "lv": "ako sa voláš?",
+       "ipa": "wot iz jó nejm"
+      },
+      {
+       "id": "v.3",
+       "en": "my name is",
+       "lv": "volám sa",
+       "ipa": "maj nejm iz"
+      },
+      {
+       "id": "v.4",
+       "en": "the pit",
+       "lv": "jama",
+       "ipa": "dhe pit"
+      },
+      {
+       "id": "v.5",
+       "en": "how many?",
+       "lv": "koľko?",
+       "ipa": "hau MEny"
+      },
+      {
+       "id": "v.6",
+       "en": "tall",
+       "lv": "vysoký (o postave)",
+       "ipa": "tól"
+      },
+      {
+       "id": "v.7",
+       "en": "short",
+       "lv": "nízky (o postave)",
+       "ipa": "šót"
+      },
+      {
+       "id": "v.8",
+       "en": "shorter than me",
+       "lv": "nižší ako ja",
+       "ipa": "ŠÓta dhän mí"
+      },
+      {
+       "id": "v.9",
+       "en": "older",
+       "lv": "starší",
+       "ipa": "OULda"
+      },
+      {
+       "id": "v.10",
+       "en": "young",
+       "lv": "mladý",
+       "ipa": "jang"
+      },
+      {
+       "id": "v.11",
+       "en": "younger",
+       "lv": "mladší",
+       "ipa": "JANGga"
+      },
+      {
+       "id": "v.12",
+       "en": "as old as",
+       "lv": "rovnako starý ako",
+       "ipa": "äz ould äz"
+      },
+      {
+       "id": "v.13",
+       "en": "my",
+       "lv": "môj, moja",
+       "ipa": "maj"
+      },
+      {
+       "id": "v.14",
+       "en": "the cousin",
+       "lv": "bratranec (aj sesternica)",
+       "ipa": "dhe KAZen"
+      },
+      {
+       "id": "v.15",
+       "en": "the oldest",
+       "lv": "najstarší, najstaršia",
+       "ipa": "dhí OULdyst"
+      },
+      {
+       "id": "v.16",
+       "en": "the youngest",
+       "lv": "najmladší, najmladšia",
+       "ipa": "dhe JANGgist"
+      },
+      {
+       "id": "v.17",
+       "en": "lazy",
+       "lv": "lenivý",
+       "ipa": "LEJzi"
+      },
+      {
+       "id": "v.18",
+       "en": "hard-working",
+       "lv": "usilovný, pracovitý",
+       "ipa": "hád WÉking"
+      },
+      {
+       "id": "v.19",
+       "en": "blue",
+       "lv": "modrý",
+       "ipa": "blú"
+      },
+      {
+       "id": "v.20",
+       "en": "brown",
+       "lv": "hnedý",
+       "ipa": "braun"
+      },
+      {
+       "id": "v.21",
+       "en": "yellow",
+       "lv": "žltý",
+       "ipa": "JELou"
+      },
+      {
+       "id": "v.22",
+       "en": "the ruler",
+       "lv": "pravítko",
+       "ipa": "dhe RÚla"
+      },
+      {
+       "id": "v.23",
+       "en": "grey",
+       "lv": "sivý",
+       "ipa": "grej"
+      },
+      {
+       "id": "v.24",
+       "en": "the tree",
+       "lv": "strom",
+       "ipa": "dhe trí"
+      },
+      {
+       "id": "v.25",
+       "en": "green",
+       "lv": "zelený",
+       "ipa": "grín"
+      },
+      {
+       "id": "v.26",
+       "en": "the flower",
+       "lv": "kvet",
+       "ipa": "dhe FLAUa"
+      },
+      {
+       "id": "v.27",
+       "en": "red",
+       "lv": "červený",
+       "ipa": "red"
+      },
+      {
+       "id": "v.28",
+       "en": "the ink",
+       "lv": "atrament",
+       "ipa": "dhí ink"
+      },
+      {
+       "id": "v.29",
+       "en": "the chalk",
+       "lv": "krieda",
+       "ipa": "dhe čók"
+      },
+      {
+       "id": "v.30",
+       "en": "white",
+       "lv": "biely",
+       "ipa": "wajt"
+      },
+      {
+       "id": "v.31",
+       "en": "black",
+       "lv": "čierny",
+       "ipa": "bläk"
+      },
+      {
+       "id": "v.32",
+       "en": "the son, the daughter",
+       "lv": "syn, dcéra",
+       "ipa": "dhe san, dhe DÓta"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Výslovnosť",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Písmeno o sa v slove *old* vyslovuje ako ou: (ould). Rovnako znie ow na konci slova *yellow*: (JELou)."
+      },
+      {
+       "id": "i.2",
+       "lv": "V slove *chalk* sa nevyslovuje písmeno l: (čók). V slove *white* sa nevyslovuje h: (wajt) a v slove *daughter* sa nevyslovuje gh: (DÓta)."
+      },
+      {
+       "id": "i.3",
+       "lv": "V slove *young* je na konci iba jedna hláska ng (jang), ale v slovách *younger* a *youngest* po nej počuť aj g: (JANGga), (JANGgist)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "Druhý stupeň",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Ku krátkym prídavným menám sa pridáva -er. Pred dlhšie slová sa dáva *more* (viac). Porovnáva sa pomocou *than* (ako, než)."
+      },
+      {
+       "id": "g1.2",
+       "en": "tall — taller",
+       "lv": "vysoký — vyšší"
+      },
+      {
+       "id": "g1.3",
+       "en": "short — shorter",
+       "lv": "krátky, nízky — kratší, nižší"
+      },
+      {
+       "id": "g1.4",
+       "en": "big — bigger",
+       "lv": "veľký — väčší (g sa zdvojuje)"
+      },
+      {
+       "id": "g1.5",
+       "en": "lazy — lazier",
+       "lv": "lenivý — lenivejší (y sa mení na i)"
+      },
+      {
+       "id": "g1.6",
+       "en": "hard-working — more hard-working",
+       "lv": "usilovný — usilovnejší"
+      },
+      {
+       "id": "g1.7",
+       "en": "Max is shorter than me.",
+       "lv": "Max je nižší ako ja."
+      },
+      {
+       "id": "g1.8",
+       "lv": "V rozhovore sa hovorí *than me*. Dá sa povedať aj *than I am* — než som ja."
+      }
+     ]
+    },
+    {
+     "title": "Rovnosť: *as ... as*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Rovnosť sa vyjadruje pomocou *as ... as* (rovnako ... ako). Prídavné meno zostáva v prvom stupni."
+      },
+      {
+       "id": "g2.2",
+       "en": "Ivy is as tall as my cousin.",
+       "lv": "Ivy je rovnako vysoká ako môj bratranec."
+      },
+      {
+       "id": "g2.3",
+       "en": "Ivy is as old as my cousin.",
+       "lv": "Ivy je rovnako stará ako môj bratranec."
+      },
+      {
+       "id": "g2.4",
+       "en": "Max is not as tall as Ralph.",
+       "lv": "Max nie je taký vysoký ako Ralph."
+      }
+     ]
+    },
+    {
+     "title": "Tretí stupeň",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Tretí stupeň sa tvorí pomocou *the* a koncovky -est: *the tallest*. Pred dlhšie slová sa dáva *the most*: *the most hard-working*."
+      },
+      {
+       "id": "g3.2",
+       "en": "Ella is the youngest.",
+       "lv": "Ella je najmladšia."
+      },
+      {
+       "id": "g3.3",
+       "en": "The grandmother is the oldest.",
+       "lv": "Stará mama je najstaršia."
+      }
+     ]
+    },
+    {
+     "title": "Vek",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Po slovensky hovoríme „mám desať rokov“. Po anglicky sa pri veku nepoužíva *have*, ale *am*, *is* alebo *are*."
+      },
+      {
+       "id": "g4.2",
+       "en": "I am ten years old.",
+       "lv": "Mám desať rokov."
+      },
+      {
+       "id": "g4.3",
+       "en": "Ivy is older than me.",
+       "lv": "Ivy je staršia ako ja."
+      }
+     ]
+    },
+    {
+     "title": "Nepravidelné stupňovanie",
+     "id": "g-irr",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "good — better — the best",
+       "lv": "dobrý — lepší — najlepší"
+      },
+      {
+       "id": "g5.2",
+       "en": "bad — worse — the worst",
+       "lv": "zlý — horší — najhorší"
+      },
+      {
+       "id": "g5.3",
+       "en": "much / many — more — the most",
+       "lv": "veľa — viac — najviac"
+      },
+      {
+       "id": "g5.4",
+       "en": "little — less — the least",
+       "lv": "málo — menej — najmenej"
+      },
+      {
+       "id": "g5.5",
+       "en": "far — further — the furthest",
+       "lv": "ďaleko — ďalej — najďalej"
+      }
+     ]
+    },
+    {
+     "title": "Farby",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Farby sú prídavné mená a v angličtine sa nemenia: *the red flower* — červený kvet, *the red flowers* — červené kvety."
+      },
+      {
+       "id": "g6.2",
+       "en": "What colour is the flower? It is red.",
+       "lv": "Akej farby je kvet? Je červený."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Prelož",
+   "intro": "Povedz po anglicky. Na kartičke sa potom ukáže odpoveď.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kto je starší, ty alebo ja?",
+       "en": "Who is older, you or me?",
+       "also": [
+        "Who is older, you or I?",
+        "Who's older, you or me?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ty si starší ako ja.",
+       "en": "You are older than me.",
+       "also": [
+        "You're older than me.",
+        "You are older than I am."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kto je najstarší?",
+       "en": "Who is the oldest?",
+       "also": [
+        "Who's the oldest?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Paul je najstarší.",
+       "en": "Paul is the oldest."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Ako sa voláš?",
+       "en": "What is your name?",
+       "also": [
+        "What's your name?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Volám sa Peter.",
+       "en": "My name is Peter.",
+       "also": [
+        "My name's Peter.",
+        "I am called Peter."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Ako sa volá?",
+       "en": "What is his name?",
+       "also": [
+        "What's his name?",
+        "What is he called?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Volá sa John.",
+       "en": "His name is John.",
+       "also": [
+        "His name's John.",
+        "He is called John."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Ako sa voláte?",
+       "en": "What is your name?",
+       "also": [
+        "What's your name?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Koľko máte rokov?",
+       "en": "How old are you?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Mám 20 rokov.",
+       "en": "I am twenty years old.",
+       "also": [
+        "I'm twenty years old.",
+        "I am twenty."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Je Max vysoký?",
+       "en": "Is Max tall?",
+       "also": [
+        "Is Max big?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Nie, Max nie je vysoký, Ralph je vyšší.",
+       "en": "No, Max is not tall; Ralph is taller.",
+       "also": [
+        "No, Max isn't tall; Ralph is taller.",
+        "No, Max is not big; Ralph is bigger."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Kto je najvyšší?",
+       "en": "Who is the tallest?",
+       "also": [
+        "Who's the tallest?",
+        "Who is the biggest?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Frank je najvyšší.",
+       "en": "Frank is the tallest.",
+       "also": [
+        "Frank is the biggest."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Koľko rokov má matka?",
+       "en": "How old is the mother?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Matka je rovnako stará ako otec.",
+       "en": "The mother is as old as the father."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Koľko máš sestier?",
+       "en": "How many sisters do you have?",
+       "also": [
+        "How many sisters have you got?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Mám tri sestry.",
+       "en": "I have three sisters.",
+       "also": [
+        "I've got three sisters."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Ako sa volajú?",
+       "en": "What are their names?",
+       "also": [
+        "What are they called?"
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Volajú sa Ella, Martha a Alice.",
+       "en": "Their names are Ella, Martha and Alice.",
+       "also": [
+        "They are called Ella, Martha and Alice."
+       ]
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Koľko máte bratov?",
+       "en": "How many brothers do you have?",
+       "also": [
+        "How many brothers have you got?"
+       ]
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Mám jedného brata.",
+       "en": "I have one brother.",
+       "also": [
+        "I have a brother.",
+        "I've got one brother."
+       ]
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Akej farby je atrament?",
+       "en": "What colour is the ink?"
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "Je čierny.",
+       "en": "It is black.",
+       "also": [
+        "It's black."
+       ]
+      },
+      {
+       "id": "t.26",
+       "type": "translate",
+       "lv": "Akej farby je krieda?",
+       "en": "What colour is the chalk?"
+      },
+      {
+       "id": "t.27",
+       "type": "translate",
+       "lv": "Je biela.",
+       "en": "It is white.",
+       "also": [
+        "It's white."
+       ]
+      },
+      {
+       "id": "t.28",
+       "type": "translate",
+       "lv": "Akej farby sú kvety?",
+       "en": "What colour are the flowers?"
+      },
+      {
+       "id": "t.29",
+       "type": "translate",
+       "lv": "Sú modré, červené, žlté a biele.",
+       "en": "They are blue, red, yellow and white.",
+       "also": [
+        "They're blue, red, yellow and white."
+       ]
+      },
+      {
+       "id": "t.30",
+       "type": "translate",
+       "lv": "Je brat zdravý?",
+       "en": "Is the brother healthy?",
+       "also": [
+        "Is the brother well?"
+       ]
+      },
+      {
+       "id": "t.31",
+       "type": "translate",
+       "lv": "Áno, brat je zdravý, ale sestra je chorá.",
+       "en": "Yes, the brother is healthy, but the sister is ill.",
+       "also": [
+        "Yes, the brother is well, but the sister is ill."
+       ]
+      },
+      {
+       "id": "t.32",
+       "type": "translate",
+       "lv": "Ste šťastní?",
+       "en": "Are you happy?"
+      },
+      {
+       "id": "t.33",
+       "type": "translate",
+       "lv": "Áno, sme šťastní, lebo sme zdraví.",
+       "en": "Yes, we are happy because we are healthy.",
+       "also": [
+        "Yes, we're happy because we're healthy."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

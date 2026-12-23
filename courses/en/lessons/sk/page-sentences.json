@@ -1,0 +1,352 @@
+{
+ "id": "pageSentences",
+ "title": "Stavba vety",
+ "subtitle": "Slovosled, otázka, not",
+ "intro": "V anglickej vete je slovosled pevný: najprv ten, kto niečo robí, potom sloveso, potom ostatné. Otázka a zápor potrebujú pomocné sloveso: *am*, *is*, *are* alebo *do*, *does*.",
+ "sections": [
+  {
+   "key": "kartiba",
+   "title": "Slovosled",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.0",
+       "lv": "Kto robí? + sloveso + čo? + kde? alebo kedy? Koncovky podstatných mien neukazujú, kto čo robí, preto sa slová nesmú voľne premiestňovať."
+      },
+      {
+       "id": "k.1",
+       "en": "Mary is singing.",
+       "lv": "Mary spieva."
+      },
+      {
+       "id": "k.2",
+       "en": "Paul is drawing a house.",
+       "lv": "Paul kreslí dom."
+      },
+      {
+       "id": "k.3",
+       "en": "Paul sees Mary.",
+       "lv": "Paul vidí Mary."
+      },
+      {
+       "id": "k.4",
+       "en": "Mary sees Paul.",
+       "lv": "Mary vidí Paula."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautajums",
+   "title": "Otázka s *am*, *is*, *are*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "j.0",
+       "lv": "*am*, *is* alebo *are* sa postaví pred toho, kto niečo robí. Osobitné opytovacie slovíčko netreba, rovnako ako v slovenčine."
+      },
+      {
+       "id": "j.1",
+       "en": "You are coming.",
+       "lv": "Ty prichádzaš."
+      },
+      {
+       "id": "j.2",
+       "en": "Are you coming?",
+       "lv": "Prichádzaš?"
+      },
+      {
+       "id": "j.3",
+       "en": "He is singing.",
+       "lv": "On spieva."
+      },
+      {
+       "id": "j.4",
+       "en": "Is he singing?",
+       "lv": "Spieva on?"
+      },
+      {
+       "id": "j.5",
+       "en": "Are you standing? Yes, I am standing.",
+       "lv": "Stojíš? Áno, stojím."
+      },
+      {
+       "id": "j.6",
+       "en": "Are you going? Yes, we are going.",
+       "lv": "Idete? Áno, ideme."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "do",
+   "title": "Otázka s *do*, *does*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.0",
+       "lv": "V jednoduchom prítomnom čase (často, vždy, všeobecne) sa otázka začína slovom *do*, a ak je osobou *he*, *she* alebo *it*, slovom *does*. Sloveso je potom bez -s."
+      },
+      {
+       "id": "d.1",
+       "en": "You sing.",
+       "lv": "Ty spievaš."
+      },
+      {
+       "id": "d.2",
+       "en": "Do you sing?",
+       "lv": "Spievaš?"
+      },
+      {
+       "id": "d.3",
+       "en": "He works.",
+       "lv": "On pracuje."
+      },
+      {
+       "id": "d.4",
+       "en": "Does he work?",
+       "lv": "Pracuje?"
+      },
+      {
+       "id": "d.5",
+       "lv": "*am*, *is*, *are* a *do*, *does* sa v jednej otázke spolu nepoužívajú: *Are you singing?* alebo *Do you sing?*"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "persona",
+   "title": "Osoba sa nesmie vynechať",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.0",
+       "lv": "Po slovensky možno povedať „Spievam“. Po anglicky treba *I*, *you*, *he* … povedať (okrem rozkazu), lebo tvar slovesa osobu neukazuje."
+      },
+      {
+       "id": "i.1",
+       "en": "I am singing.",
+       "lv": "Spievam."
+      },
+      {
+       "id": "i.2",
+       "en": "Are you coming?",
+       "lv": "Prichádzaš?"
+      },
+      {
+       "id": "i.3",
+       "en": "He is singing, but she is working.",
+       "lv": "On spieva, ale ona pracuje."
+      },
+      {
+       "id": "i.4",
+       "en": "It is raining.",
+       "lv": "Prší. Aj tu treba *it*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautvardi",
+   "title": "Otázky s opytovacím slovom",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "q.0",
+       "lv": "Opytovacie slovo (*what*, *who*, *where* …) je na samom začiatku. Za ním je rovnaký slovosled ako v iných otázkach."
+      },
+      {
+       "id": "q.1",
+       "en": "What are you doing?",
+       "lv": "Čo robíš?"
+      },
+      {
+       "id": "q.2",
+       "en": "What is he doing?",
+       "lv": "Čo robí on?"
+      },
+      {
+       "id": "q.3",
+       "en": "What is she doing?",
+       "lv": "Čo robí ona?"
+      },
+      {
+       "id": "q.4",
+       "en": "What are they doing?",
+       "lv": "Čo robia oni?"
+      },
+      {
+       "id": "q.5",
+       "en": "Where do you work?",
+       "lv": "Kde pracuješ?"
+      },
+      {
+       "id": "q.6",
+       "en": "Who is singing?",
+       "lv": "Kto spieva?"
+      },
+      {
+       "id": "q.7",
+       "lv": "Ak *who* znamená „kto?“, *do* a *does* netreba: *Who works here?* — Kto tu pracuje?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "noliegums",
+   "title": "Zápor s *not*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.0",
+       "lv": "*not* stojí za *am*, *is*, *are*. V jednoduchom prítomnom čase sa pred slovesom hovorí *do not* alebo *does not*."
+      },
+      {
+       "id": "n.1",
+       "en": "I am not playing.",
+       "lv": "Ja sa (teraz) nehrám."
+      },
+      {
+       "id": "n.2",
+       "en": "Paul is not asking.",
+       "lv": "Paul sa nepýta."
+      },
+      {
+       "id": "n.3",
+       "en": "He is not coming.",
+       "lv": "On neprichádza."
+      },
+      {
+       "id": "n.4",
+       "en": "They are not singing.",
+       "lv": "Oni / ony nespievajú."
+      },
+      {
+       "id": "n.5",
+       "en": "I do not play.",
+       "lv": "Ja sa (zvyčajne) nehrám."
+      },
+      {
+       "id": "n.6",
+       "en": "He does not work here.",
+       "lv": "On tu nepracuje."
+      },
+      {
+       "id": "n.7",
+       "lv": "V rozhovore sa používajú krátke tvary: *isn't*, *aren't*, *don't*, *doesn't*. *I am not* sa skracuje inak: *I'm not*."
+      },
+      {
+       "id": "n.8",
+       "lv": "„nie“ ako odpoveď je *no*, ale „ne-“ pri slovese je *not*: *Are you playing? No, I am not playing.* — Hráš sa? Nie, nehrám sa."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "isi",
+   "title": "Krátke odpovede",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.0",
+       "lv": "Po anglicky sa často odpovedá krátko, ale nielen *yes* alebo *no*. Opakuje sa osoba a pomocné sloveso."
+      },
+      {
+       "id": "a.1",
+       "en": "Are you coming? Yes, I am.",
+       "lv": "Prichádzaš? Áno."
+      },
+      {
+       "id": "a.2",
+       "en": "Is he working? No, he is not.",
+       "lv": "Pracuje? Nie."
+      },
+      {
+       "id": "a.3",
+       "en": "Do you sing? Yes, I do.",
+       "lv": "Spievaš? Áno."
+      },
+      {
+       "id": "a.4",
+       "en": "Does she draw? No, she does not.",
+       "lv": "Kreslí? Nie."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Vety z 2. lekcie",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "en": "Are you playing? No, I am not playing; I am working.",
+       "lv": "Hráš sa? Nie, nehrám sa, pracujem."
+      },
+      {
+       "id": "t.2",
+       "en": "Paul is not asking; he is working.",
+       "lv": "Paul sa nepýta, pracuje."
+      },
+      {
+       "id": "t.3",
+       "en": "Are you working? No, I am not working; I am singing.",
+       "lv": "Pracuješ? Nie, nepracujem, spievam."
+      },
+      {
+       "id": "t.4",
+       "en": "What is Paul doing? He is playing.",
+       "lv": "Čo robí Paul? Hrá sa."
+      },
+      {
+       "id": "t.5",
+       "en": "What is Mary doing? She is singing.",
+       "lv": "Čo robí Mary? Spieva."
+      },
+      {
+       "id": "t.6",
+       "en": "Paul is playing, but Mary is singing.",
+       "lv": "Paul sa hrá, ale Mary spieva."
+      },
+      {
+       "id": "t.7",
+       "en": "Are you singing? No, we are not singing; we are working.",
+       "lv": "Spievate? Nie, nespievame, pracujeme."
+      },
+      {
+       "id": "t.8",
+       "en": "What are Paul and Mary doing? They are asking. They are not answering.",
+       "lv": "Čo robia Paul a Mary? Pýtajú sa. Neodpovedajú."
+      },
+      {
+       "id": "t.9",
+       "en": "Who is working? We are working. We are doing sums and drawing.",
+       "lv": "Kto pracuje? My pracujeme. Počítame a kreslíme."
+      },
+      {
+       "id": "t.10",
+       "en": "They are coming, asking, answering, working, playing, singing and going.",
+       "lv": "Prichádzajú, pýtajú sa, odpovedajú, pracujú, hrajú sa, spievajú a idú."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

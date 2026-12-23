@@ -1,0 +1,651 @@
+{
+ "id": "lesson14",
+ "title": "Lekcia 14",
+ "subtitle": "have to / must, want to, like",
+ "intro": "Štrnásta lekcia: have to a must (musieť), want to (chcieť) a like (páčiť sa, chutiť).",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Text / Čítanie",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I have to study because I want to make progress.",
+       "lv": "Ja sa musím učiť, lebo chcem napredovať."
+      },
+      {
+       "id": "d.2",
+       "en": "You have to study because you want to make progress.",
+       "lv": "Ty sa musíš učiť, lebo chceš napredovať."
+      },
+      {
+       "id": "d.3",
+       "en": "He has to study because he wants to make progress.",
+       "lv": "On sa musí učiť, lebo chce napredovať."
+      },
+      {
+       "id": "d.4",
+       "en": "She has to study because she wants to make progress.",
+       "lv": "Ona sa musí učiť, lebo chce napredovať."
+      },
+      {
+       "id": "d.5",
+       "en": "The child has to study because he wants to make progress.",
+       "lv": "Dieťa sa musí učiť, lebo chce napredovať."
+      },
+      {
+       "id": "d.6",
+       "en": "We have to study because we want to make progress.",
+       "lv": "My sa musíme učiť, lebo chceme napredovať."
+      },
+      {
+       "id": "d.7",
+       "en": "You have to study because you want to make progress.",
+       "lv": "Vy sa musíte učiť, lebo chcete napredovať."
+      },
+      {
+       "id": "d.8",
+       "en": "They have to study because they want to make progress.",
+       "lv": "Oni sa musia učiť, lebo chcú napredovať."
+      },
+      {
+       "id": "d.9",
+       "en": "I do not want to eat the soup because I do not like it.",
+       "lv": "Ja nechcem jesť polievku, lebo mi nechutí."
+      },
+      {
+       "id": "d.10",
+       "en": "You do not want to eat the soup because you do not like it.",
+       "lv": "Ty nechceš jesť polievku, lebo ti nechutí."
+      },
+      {
+       "id": "d.11",
+       "en": "He does not want to eat the soup because he does not like it.",
+       "lv": "On nechce jesť polievku, lebo mu nechutí."
+      },
+      {
+       "id": "d.12",
+       "en": "She does not want to eat the soup because she does not like it.",
+       "lv": "Ona nechce jesť polievku, lebo jej nechutí."
+      },
+      {
+       "id": "d.13",
+       "en": "The child does not want to eat the soup because he does not like it.",
+       "lv": "Dieťa nechce jesť polievku, lebo mu nechutí."
+      },
+      {
+       "id": "d.14",
+       "en": "We do not want to eat the soup because we do not like it.",
+       "lv": "My nechceme jesť polievku, lebo nám nechutí."
+      },
+      {
+       "id": "d.15",
+       "en": "You do not want to eat the soup because you do not like it.",
+       "lv": "Vy nechcete jesť polievku, lebo vám nechutí."
+      },
+      {
+       "id": "d.16",
+       "en": "They do not want to eat the soup because they do not like it.",
+       "lv": "Oni nechcú jesť polievku, lebo im nechutí."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Slovíčka",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "have to",
+       "lv": "musieť",
+       "ipa": "häf tu"
+      },
+      {
+       "id": "v.2",
+       "en": "I have to",
+       "lv": "ja musím",
+       "ipa": "aj häf tu"
+      },
+      {
+       "id": "v.3",
+       "en": "you have to",
+       "lv": "ty musíš",
+       "ipa": "jú häf tu"
+      },
+      {
+       "id": "v.4",
+       "en": "he has to",
+       "lv": "on musí",
+       "ipa": "hí häs tu"
+      },
+      {
+       "id": "v.5",
+       "en": "she has to",
+       "lv": "ona musí",
+       "ipa": "ší häs tu"
+      },
+      {
+       "id": "v.6",
+       "en": "we have to",
+       "lv": "my musíme",
+       "ipa": "wí häf tu"
+      },
+      {
+       "id": "v.7",
+       "en": "you have to",
+       "lv": "vy musíte",
+       "ipa": "jú häf tu"
+      },
+      {
+       "id": "v.8",
+       "en": "they have to",
+       "lv": "oni musia",
+       "ipa": "dhej häf tu"
+      },
+      {
+       "id": "v.9",
+       "en": "study",
+       "lv": "učiť sa",
+       "ipa": "STAdy"
+      },
+      {
+       "id": "v.10",
+       "en": "make progress",
+       "lv": "napredovať",
+       "ipa": "mejk PROUgres"
+      },
+      {
+       "id": "v.11",
+       "en": "want to",
+       "lv": "chcieť (niečo robiť)",
+       "ipa": "wont tu"
+      },
+      {
+       "id": "v.12",
+       "en": "I want to",
+       "lv": "ja chcem",
+       "ipa": "aj wont tu"
+      },
+      {
+       "id": "v.13",
+       "en": "you want to",
+       "lv": "ty chceš",
+       "ipa": "jú wont tu"
+      },
+      {
+       "id": "v.14",
+       "en": "he wants to",
+       "lv": "on chce",
+       "ipa": "hí wonts tu"
+      },
+      {
+       "id": "v.15",
+       "en": "she wants to",
+       "lv": "ona chce",
+       "ipa": "ší wonts tu"
+      },
+      {
+       "id": "v.16",
+       "en": "we want to",
+       "lv": "my chceme",
+       "ipa": "wí wont tu"
+      },
+      {
+       "id": "v.17",
+       "en": "you want to",
+       "lv": "vy chcete",
+       "ipa": "jú wont tu"
+      },
+      {
+       "id": "v.18",
+       "en": "they want to",
+       "lv": "oni / ony chcú",
+       "ipa": "dhej wont tu"
+      },
+      {
+       "id": "v.19",
+       "en": "like",
+       "lv": "páčiť sa, chutiť",
+       "ipa": "lajk"
+      },
+      {
+       "id": "v.20",
+       "en": "I like it",
+       "lv": "páči sa mi to, chutí mi to",
+       "ipa": "aj lajk it"
+      },
+      {
+       "id": "v.21",
+       "en": "I do not like it",
+       "lv": "nepáči sa mi to, nechutí mi to",
+       "ipa": "aj dú not lajk it"
+      },
+      {
+       "id": "v.22",
+       "en": "the soup",
+       "lv": "polievka",
+       "ipa": "dhe súp"
+      },
+      {
+       "id": "v.23",
+       "en": "eat",
+       "lv": "jesť",
+       "ipa": "ít"
+      },
+      {
+       "id": "v.24",
+       "en": "me",
+       "lv": "mi, mne; ma, mňa",
+       "ipa": "mí"
+      },
+      {
+       "id": "v.25",
+       "en": "you",
+       "lv": "ti, tebe; ťa, teba",
+       "ipa": "jú"
+      },
+      {
+       "id": "v.26",
+       "en": "him, her",
+       "lv": "mu, jemu; ho, jeho; jej, ju",
+       "ipa": "him, hé"
+      },
+      {
+       "id": "v.27",
+       "en": "us",
+       "lv": "nám, nás",
+       "ipa": "as"
+      },
+      {
+       "id": "v.28",
+       "en": "you",
+       "lv": "vám, vás",
+       "ipa": "jú"
+      },
+      {
+       "id": "v.29",
+       "en": "them",
+       "lv": "im, nim; ich, nich",
+       "ipa": "dhem"
+      },
+      {
+       "id": "v.30",
+       "en": "because",
+       "lv": "lebo, pretože",
+       "ipa": "biKOZ"
+      },
+      {
+       "id": "v.31",
+       "en": "today",
+       "lv": "dnes",
+       "ipa": "teDEJ"
+      },
+      {
+       "id": "v.32",
+       "en": "buy",
+       "lv": "kúpiť, kupovať",
+       "ipa": "baj"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "*have to* — musieť",
+     "id": "g-haveto",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "*have to* + základný tvar slovesa znamená „musieť“, „je potrebné“. Podmetom je ten, kto musí niečo urobiť, tak ako v slovenčine, ale po anglicky ho treba vždy povedať: „musím sa učiť“ — *I have to study*. Po *he* a *she* sa hovorí *has to*."
+      },
+      {
+       "id": "g1.1",
+       "en": "I have to study",
+       "lv": "ja sa musím učiť"
+      },
+      {
+       "id": "g1.2",
+       "en": "you have to study",
+       "lv": "ty sa musíš učiť"
+      },
+      {
+       "id": "g1.3",
+       "en": "he / she has to study",
+       "lv": "on / ona sa musí učiť"
+      },
+      {
+       "id": "g1.4",
+       "en": "we have to study",
+       "lv": "my sa musíme učiť"
+      },
+      {
+       "id": "g1.5",
+       "en": "you have to study",
+       "lv": "vy sa musíte učiť"
+      },
+      {
+       "id": "g1.6",
+       "en": "they have to study",
+       "lv": "oni / ony sa musia učiť"
+      },
+      {
+       "id": "g1.7",
+       "en": "Do you have to study?",
+       "lv": "Musíš sa učiť?"
+      }
+     ]
+    },
+    {
+     "title": "*must* — tiež „musieť“",
+     "id": "g-must",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "*must* (mast) znamená takmer to isté čo *have to*, len znie prísnejšie. Pre všetky osoby je rovnaké a nenasleduje po ňom *to*."
+      },
+      {
+       "id": "g2.2",
+       "en": "I must study.",
+       "lv": "Musím sa učiť."
+      },
+      {
+       "id": "g2.3",
+       "en": "He must study.",
+       "lv": "Musí sa učiť."
+      },
+      {
+       "id": "g2.4",
+       "lv": "Pozor na zápor: *You do not have to come.* — Nemusíš prísť. Ale *You must not come.* — Nesmieš prísť."
+      }
+     ]
+    },
+    {
+     "title": "*want to* — chcieť",
+     "id": "g-want",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Ak chceme niečo robiť, hovoríme *want to* + základný tvar. Ak chceme nejakú vec, *to* tam nie je: *I want the soup.* — Chcem polievku."
+      },
+      {
+       "id": "g3.1",
+       "en": "I want to eat",
+       "lv": "ja chcem jesť"
+      },
+      {
+       "id": "g3.2",
+       "en": "you want to eat",
+       "lv": "ty chceš jesť"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she wants to eat",
+       "lv": "on / ona chce jesť"
+      },
+      {
+       "id": "g3.4",
+       "en": "we want to eat",
+       "lv": "my chceme jesť"
+      },
+      {
+       "id": "g3.5",
+       "en": "you want to eat",
+       "lv": "vy chcete jesť"
+      },
+      {
+       "id": "g3.6",
+       "en": "they want to eat",
+       "lv": "oni / ony chcú jesť"
+      }
+     ]
+    },
+    {
+     "title": "*like* — páčiť sa, chutiť",
+     "id": "g-like",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Po slovensky hovoríme „chutí mi polievka“. Po anglicky je podmetom ten, komu sa niečo páči alebo chutí: *I like the soup*, nie *me*. To, čo sa páči, stojí za *like*."
+      },
+      {
+       "id": "g4.2",
+       "en": "I like the soup.",
+       "lv": "Chutí mi polievka."
+      },
+      {
+       "id": "g4.3",
+       "en": "He does not like the soup.",
+       "lv": "Nechutí mu polievka."
+      },
+      {
+       "id": "g4.4",
+       "en": "We like the flowers.",
+       "lv": "Páčia sa nám kvety."
+      }
+     ]
+    },
+    {
+     "title": "*me*, *you*, *him* ... za slovesom",
+     "id": "g-me",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Pred slovesom je *I, you, he, she, it, we, they*. Za slovesom je *me, you, him, her, it, us, them*."
+      },
+      {
+       "id": "g5.2",
+       "en": "I like him. He likes me.",
+       "lv": "Páči sa mi on. Ja sa páčim jemu."
+      },
+      {
+       "id": "g5.3",
+       "en": "We like her. She likes us.",
+       "lv": "Páči sa nám ona. My sa páčime jej."
+      },
+      {
+       "id": "g5.4",
+       "en": "You like them. They like you.",
+       "lv": "Páčia sa ti oni. Ty sa páčiš im."
+      }
+     ]
+    },
+    {
+     "title": "Dôležité",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Po slovensky hovoríme „musím sa učiť“, „musíš písať“, „musí prísť“. Po anglicky sa v takýchto vetách používa *have to* alebo *must*."
+      },
+      {
+       "id": "g6.2",
+       "en": "I have to study.",
+       "lv": "Musím sa učiť."
+      },
+      {
+       "id": "g6.3",
+       "en": "You have to write the letter.",
+       "lv": "Musíš napísať list."
+      },
+      {
+       "id": "g6.4",
+       "en": "He has to come today.",
+       "lv": "Musí dnes prísť."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Výslovnosť",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "V slovách *have to* znie písmeno v pred t zvyčajne ako f: (häf tu). V slovách *has to* znie písmeno s zvyčajne ako s, nie z: (häs tu)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Písmeno u sa v slovách *study* (STAdy), *us* (as) a *must* (mast) vyslovuje ako krátke a."
+      },
+      {
+       "id": "i.3",
+       "lv": "Písmeno a sa v slove *want* vyslovuje ako krátke o: (wont)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Písmená ea sa v slove *eat* vyslovujú ako dlhé í: (ít). Písmená ou sa v slove *soup* vyslovujú ako dlhé ú: (súp)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Prelož",
+   "intro": "Povedz po anglicky. Na kartičke sa potom ukáže odpoveď.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kto sa chce usilovne učiť?",
+       "en": "Who wants to study hard?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Všetci žiaci sa chcú usilovne učiť.",
+       "en": "All the pupils want to study hard.",
+       "also": [
+        "All pupils want to study hard."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kto musí dnes prísť?",
+       "en": "Who has to come today?",
+       "also": [
+        "Who must come today?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Musím dnes prísť.",
+       "en": "I have to come today.",
+       "also": [
+        "I must come today."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Musíš napísať list.",
+       "en": "You have to write the letter.",
+       "also": [
+        "You have to write a letter.",
+        "You must write the letter.",
+        "You must write a letter."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Kto sa musí usilovne učiť?",
+       "en": "Who has to study hard?",
+       "also": [
+        "Who must study hard?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Žiaci sa musia usilovne učiť.",
+       "en": "The pupils have to study hard.",
+       "also": [
+        "The pupils must study hard."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Nechcem jesť polievku, lebo mi nechutí.",
+       "en": "I do not want to eat the soup because I do not like it.",
+       "also": [
+        "I don't want to eat the soup because I don't like it."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Kto chce jesť polievku?",
+       "en": "Who wants to eat the soup?",
+       "also": [
+        "Who wants to eat soup?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ella chce jesť polievku.",
+       "en": "Ella wants to eat the soup.",
+       "also": [
+        "Ella wants to eat soup."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kto musí čítať knihu?",
+       "en": "Who has to read the book?",
+       "also": [
+        "Who must read the book?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Brat musí čítať knihu.",
+       "en": "The brother has to read the book.",
+       "also": [
+        "The brother must read the book."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Nechcem spievať.",
+       "en": "I do not want to sing.",
+       "also": [
+        "I don't want to sing."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Otec musí kúpiť stôl.",
+       "en": "The father has to buy a table.",
+       "also": [
+        "The father must buy a table."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,573 @@
+{
+ "id": "lesson5",
+ "title": "Lekcia 5",
+ "subtitle": "Who?, him a her, sit a jedno slovo pre oba rody",
+ "intro": "Piata lekcia: otázka who?, slová him a her, sedieť a jedno slovo pre učiteľa aj učiteľku.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialógy / vety",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Who is sitting and asking? The teacher is sitting and asking.",
+       "lv": "Kto sedí a pýta sa? Učiteľ sedí a pýta sa."
+      },
+      {
+       "id": "d.2",
+       "en": "Who is standing and answering? The pupil is standing and answering.",
+       "lv": "Kto stojí a odpovedá? Žiak stojí a odpovedá."
+      },
+      {
+       "id": "d.3",
+       "en": "How is the pupil answering? The pupil is answering well.",
+       "lv": "Ako odpovedá žiak? Žiak odpovedá dobre."
+      },
+      {
+       "id": "d.4",
+       "en": "Who is the teacher praising? The teacher is praising the pupil.",
+       "lv": "Koho chváli učiteľ? Učiteľ chváli žiaka."
+      },
+      {
+       "id": "d.5",
+       "en": "What is the pupil like? The pupil is small.",
+       "lv": "Aký je žiak? Žiak je malý."
+      },
+      {
+       "id": "d.6",
+       "en": "Is the pupil small or big? He is small.",
+       "lv": "Je žiak malý alebo veľký? Je malý."
+      },
+      {
+       "id": "d.7",
+       "en": "Who is the teacher asking? She is asking the pupil.",
+       "lv": "Koho sa pýta učiteľka? Pýta sa žiačky."
+      },
+      {
+       "id": "d.8",
+       "en": "How is the pupil answering? She is answering badly.",
+       "lv": "Ako odpovedá žiačka? Odpovedá zle."
+      },
+      {
+       "id": "d.9",
+       "en": "What is the teacher doing? She is scolding the pupil.",
+       "lv": "Čo robí učiteľka? Karhá žiačku."
+      },
+      {
+       "id": "d.10",
+       "en": "The pupil is not small; she is big.",
+       "lv": "Žiačka nie je malá, je veľká."
+      },
+      {
+       "id": "d.11",
+       "en": "A child is playing. The child is good.",
+       "lv": "Dieťa sa hrá. Dieťa je poslušné."
+      },
+      {
+       "id": "d.12",
+       "en": "The mother loves the child. The father praises the child.",
+       "lv": "Matka miluje dieťa. Otec chváli dieťa."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Slová",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "sit",
+       "lv": "sedieť",
+       "ipa": "sit"
+      },
+      {
+       "id": "v.2",
+       "en": "ask",
+       "lv": "pýtať sa",
+       "ipa": "ásk"
+      },
+      {
+       "id": "v.3",
+       "en": "the teacher",
+       "lv": "učiteľ, učiteľka",
+       "ipa": "dhe TÝča"
+      },
+      {
+       "id": "v.4",
+       "en": "well",
+       "lv": "dobre",
+       "ipa": "wel"
+      },
+      {
+       "id": "v.5",
+       "en": "who?",
+       "lv": "kto? koho? komu? (o človeku)",
+       "ipa": "hú"
+      },
+      {
+       "id": "v.6",
+       "en": "praise",
+       "lv": "chváliť",
+       "ipa": "prejz"
+      },
+      {
+       "id": "v.7",
+       "en": "the pupil",
+       "lv": "žiak, žiačka",
+       "ipa": "dhe PJÚpl"
+      },
+      {
+       "id": "v.8",
+       "en": "small",
+       "lv": "malý",
+       "ipa": "smól"
+      },
+      {
+       "id": "v.9",
+       "en": "big",
+       "lv": "veľký",
+       "ipa": "big"
+      },
+      {
+       "id": "v.10",
+       "en": "him",
+       "lv": "ho, jeho, mu (o mužovi alebo chlapcovi)",
+       "ipa": "him"
+      },
+      {
+       "id": "v.11",
+       "en": "her",
+       "lv": "ju, jej (o žene alebo dievčati)",
+       "ipa": "hé"
+      },
+      {
+       "id": "v.12",
+       "en": "badly",
+       "lv": "zle",
+       "ipa": "BÄDly"
+      },
+      {
+       "id": "v.13",
+       "en": "scold",
+       "lv": "karhať",
+       "ipa": "skould"
+      },
+      {
+       "id": "v.14",
+       "en": "or",
+       "lv": "alebo",
+       "ipa": "ó"
+      },
+      {
+       "id": "v.15",
+       "en": "the child",
+       "lv": "dieťa",
+       "ipa": "dhe čajld"
+      },
+      {
+       "id": "v.16",
+       "en": "good",
+       "lv": "dobrý; poslušný",
+       "ipa": "gud"
+      },
+      {
+       "id": "v.17",
+       "en": "the mother",
+       "lv": "matka",
+       "ipa": "dhe MAdha"
+      },
+      {
+       "id": "v.18",
+       "en": "love",
+       "lv": "milovať",
+       "ipa": "lav"
+      },
+      {
+       "id": "v.19",
+       "en": "the father",
+       "lv": "otec",
+       "ipa": "dhe FÁdha"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Výslovnosť",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "V dvojslabičných podstatných menách je prízvuk zvyčajne na prvej slabike: *teacher* (TÝča), *pupil* (PJÚpl), *mother* (MAdha)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Písmená ch sa zvyčajne vyslovujú ako slovenské č: *teacher* (TÝča), *child* (čajld)."
+      },
+      {
+       "id": "i.3",
+       "lv": "V slovách *mother* a *father* sa th vyslovuje s hlasom: (MAdha), (FÁdha). Koncové -er je v britskej výslovnosti krátka neprízvučná samohláska bez r."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "1. Kto? Koho? Komu?",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "V slovenčine podmet odpovedá na otázku kto? alebo čo?, predmet na otázku koho?, čo? alebo komu?."
+      },
+      {
+       "id": "g1.2",
+       "lv": "Po anglicky sa na ľudí vo všetkých týchto prípadoch pýtame slovom *who?*, na veci slovom *what?*. Vo formálnom písanom jazyku môže byť namiesto „koho?“ a „komu?“ aj *whom?*."
+      },
+      {
+       "id": "g1.3",
+       "en": "Who is asking? — The teacher.",
+       "lv": "Kto sa pýta? — Učiteľ."
+      },
+      {
+       "id": "g1.4",
+       "en": "Who is the teacher praising? — The pupil.",
+       "lv": "Koho chváli učiteľ? — Žiaka."
+      },
+      {
+       "id": "g1.5",
+       "en": "What is the teacher taking? — A book.",
+       "lv": "Čo berie učiteľ? — Knihu."
+      },
+      {
+       "id": "g1.6",
+       "lv": "Rozdiel ukazuje slovosled. Ak *who* znamená „kto?“, sloveso nasleduje hneď. Ak *who* znamená „koho?“ alebo „komu?“, treba *is*, *are*, *do* alebo *does* a potom osobu."
+      },
+      {
+       "id": "g1.7",
+       "en": "Who loves the child? — The mother.",
+       "lv": "Kto miluje dieťa? — Matka."
+      },
+      {
+       "id": "g1.8",
+       "en": "Who does the mother love? — The child.",
+       "lv": "Koho miluje matka? — Dieťa."
+      }
+     ]
+    },
+    {
+     "title": "2. *him*, *her*, *it*",
+     "id": "g-him",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Podstatné meno sa za slovesom nemení, ale slová *he* a *she* áno: *he* → *him*, *she* → *her*. O veci aj tu hovoríme *it*."
+      },
+      {
+       "id": "g2.2",
+       "en": "The father praises him.",
+       "lv": "Otec ho chváli. (chlapca)"
+      },
+      {
+       "id": "g2.3",
+       "en": "The mother loves her.",
+       "lv": "Matka ju miluje. (dcéru)"
+      },
+      {
+       "id": "g2.4",
+       "en": "The father takes it.",
+       "lv": "Otec ju berie. (knihu)"
+      }
+     ]
+    },
+    {
+     "title": "3. *sit* — sedieť",
+     "id": "g-sent",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "I sit",
+       "lv": "ja sedím"
+      },
+      {
+       "id": "g3.2",
+       "en": "you sit",
+       "lv": "ty sedíš"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she sits",
+       "lv": "on / ona sedí"
+      },
+      {
+       "id": "g3.4",
+       "en": "we sit",
+       "lv": "my sedíme"
+      },
+      {
+       "id": "g3.5",
+       "en": "you sit",
+       "lv": "vy sedíte"
+      },
+      {
+       "id": "g3.6",
+       "en": "they sit",
+       "lv": "oni / ony sedia"
+      },
+      {
+       "id": "g3.7",
+       "lv": "Ak niekto sedí práve teraz, hovoríme: *I am sitting*, *she is sitting*. Pred -ing sa píšu dve t."
+      }
+     ]
+    },
+    {
+     "title": "4. *ask* — pýtať sa",
+     "id": "g-ask",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Po slovensky sa pýtame niekoho a používame „sa“. Po anglicky sa osoba dáva hneď za *ask*, bez *to* a bez zvratného zámena."
+      },
+      {
+       "id": "g4.2",
+       "en": "Who is the teacher asking?",
+       "lv": "Koho sa pýta učiteľ?"
+      },
+      {
+       "id": "g4.3",
+       "en": "The teacher is asking the pupil.",
+       "lv": "Učiteľ sa pýta žiaka."
+      }
+     ]
+    },
+    {
+     "title": "5. Jedno slovo pre oba rody",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Mnohé slová označujúce ľudí majú jeden tvar pre mužov aj ženy. O kom je reč, pochopíme podľa *he* alebo *she*."
+      },
+      {
+       "id": "g5.2",
+       "en": "the teacher",
+       "lv": "učiteľ, učiteľka"
+      },
+      {
+       "id": "g5.3",
+       "en": "the pupil",
+       "lv": "žiak, žiačka"
+      },
+      {
+       "id": "g5.4",
+       "en": "the boy, the girl",
+       "lv": "chlapec, dievča — tu sú slová odlišné"
+      }
+     ]
+    },
+    {
+     "title": "6. *well* a *good*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*well* a *badly* odpovedajú na otázku ako?: *She answers well.* — Odpovedá dobre. *good* a *bad* odpovedajú na otázku aký?: *a good pupil* — dobrý žiak."
+      },
+      {
+       "id": "g6.2",
+       "lv": "O dieťati *good* znamená aj „poslušný“. Dá sa povedať aj *well-behaved* — poslušný, dobre vychovaný."
+      }
+     ]
+    },
+    {
+     "title": "7. Slovosled",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "V oznamovacej vete je zvyčajne: podmet — sloveso — ostatné. Slovo *then* môže stáť na začiatku vety alebo pred slovesom."
+      },
+      {
+       "id": "g7.2",
+       "en": "Then the girl goes out and works.",
+       "lv": "Potom ide dievča von a pracuje."
+      },
+      {
+       "id": "g7.3",
+       "en": "The girl then goes out and works.",
+       "lv": "Dievča ide potom von a pracuje."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Prelož",
+   "intro": "Povedz po anglicky. Na kartičke sa potom ukáže odpoveď.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Koho miluje otec?",
+       "en": "Who does the father love?",
+       "also": [
+        "Whom does the father love?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Koho chváli učiteľka?",
+       "en": "Who is the teacher praising?",
+       "also": [
+        "Whom is the teacher praising?",
+        "Who's the teacher praising?",
+        "Who does the teacher praise?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Čo berieš?",
+       "en": "What are you taking?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Koho sa pýtaš?",
+       "en": "Who are you asking?",
+       "also": [
+        "Whom are you asking?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Koho karhá učiteľ?",
+       "en": "Who is the teacher scolding?",
+       "also": [
+        "Whom is the teacher scolding?",
+        "Who's the teacher scolding?",
+        "Who does the teacher scold?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Učiteľ sa pýta žiaka.",
+       "en": "The teacher is asking the pupil.",
+       "also": [
+        "The teacher asks the pupil."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Ako odpovedá žiak?",
+       "en": "How is the pupil answering?",
+       "also": [
+        "How does the pupil answer?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Žiak odpovedá zle.",
+       "en": "The pupil is answering badly.",
+       "also": [
+        "The pupil answers badly."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Odpovedá žiačka zle?",
+       "en": "Is the pupil answering badly?",
+       "also": [
+        "Does the pupil answer badly?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Nie, žiačka neodpovedá zle, odpovedá dobre.",
+       "en": "No, the pupil is not answering badly; she is answering well.",
+       "also": [
+        "No, the pupil isn't answering badly; she's answering well."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Dievča berie pero, ceruzku a nôž.",
+       "en": "The girl is taking the pen, the pencil and the knife.",
+       "also": [
+        "The girl is taking a pen, a pencil and a knife.",
+        "The girl takes the pen, the pencil and the knife."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Odkladá nôž a pero.",
+       "en": "She is putting down the knife and the pen.",
+       "also": [
+        "She's putting down the knife and the pen.",
+        "She is putting the knife and the pen down.",
+        "She puts down the knife and the pen."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Dievča ide von a pracuje.",
+       "en": "The girl goes out and works.",
+       "also": [
+        "The girl is going out and working.",
+        "The girl goes outside and works."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Aké je dieťa?",
+       "en": "What is the child like?",
+       "also": [
+        "What's the child like?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Dieťa je poslušné.",
+       "en": "The child is good.",
+       "also": [
+        "The child is well-behaved."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Otec a matka milujú dieťa.",
+       "en": "The father and the mother love the child.",
+       "also": [
+        "The father and mother love the child."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

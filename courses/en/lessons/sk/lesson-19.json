@@ -1,0 +1,895 @@
+{
+ "id": "lesson19",
+ "title": "Lekcia 19",
+ "subtitle": "in front of, behind, under, above, next to, between",
+ "intro": "Devätnásta lekcia: in front of, behind, under, above, next to a between — kam? a kde?",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Text / Čítanie",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Where is the woman going?",
+       "lv": "Kam ide žena?"
+      },
+      {
+       "id": "d.2",
+       "en": "She is stepping in front of the mirror.",
+       "lv": "Stavia sa pred zrkadlo."
+      },
+      {
+       "id": "d.3",
+       "en": "Where is she standing?",
+       "lv": "Kde stojí?"
+      },
+      {
+       "id": "d.4",
+       "en": "She is standing in front of the mirror.",
+       "lv": "Stojí pred zrkadlom."
+      },
+      {
+       "id": "d.5",
+       "en": "Where is the child throwing the ball?",
+       "lv": "Kam hádže dieťa loptu?"
+      },
+      {
+       "id": "d.6",
+       "en": "He is throwing the ball behind the wardrobe.",
+       "lv": "Hádže loptu za skriňu."
+      },
+      {
+       "id": "d.7",
+       "en": "Where is the ball?",
+       "lv": "Kde je lopta?"
+      },
+      {
+       "id": "d.8",
+       "en": "The ball is behind the wardrobe.",
+       "lv": "Lopta je za skriňou."
+      },
+      {
+       "id": "d.9",
+       "en": "Where is the boy putting the bucket?",
+       "lv": "Kam stavia chlapec vedro?"
+      },
+      {
+       "id": "d.10",
+       "en": "He is putting the bucket under the bench.",
+       "lv": "Stavia vedro pod lavicu."
+      },
+      {
+       "id": "d.11",
+       "en": "Where is the bucket?",
+       "lv": "Kde stojí vedro?"
+      },
+      {
+       "id": "d.12",
+       "en": "The bucket is under the bench.",
+       "lv": "Vedro stojí pod lavicou."
+      },
+      {
+       "id": "d.13",
+       "en": "Where is the father hanging the picture?",
+       "lv": "Kam vešia otec obraz?"
+      },
+      {
+       "id": "d.14",
+       "en": "He is hanging the picture above the piano.",
+       "lv": "Vešia obraz nad klavír."
+      },
+      {
+       "id": "d.15",
+       "en": "Where is the picture hanging?",
+       "lv": "Kde visí obraz?"
+      },
+      {
+       "id": "d.16",
+       "en": "The picture is hanging above the piano.",
+       "lv": "Obraz visí nad klavírom."
+      },
+      {
+       "id": "d.17",
+       "en": "Where is the boy sitting down?",
+       "lv": "Kam si sadá chlapec?"
+      },
+      {
+       "id": "d.18",
+       "en": "He is sitting down next to his grandfather and grandmother.",
+       "lv": "Sadá si vedľa starého otca a starej mamy."
+      },
+      {
+       "id": "d.19",
+       "en": "Where is he sitting?",
+       "lv": "Kde sedí?"
+      },
+      {
+       "id": "d.20",
+       "en": "He is sitting next to his grandfather and grandmother.",
+       "lv": "Sedí vedľa starého otca a starej mamy."
+      },
+      {
+       "id": "d.21",
+       "en": "Where is the farmer putting the chair?",
+       "lv": "Kam stavia farmárka stoličku?"
+      },
+      {
+       "id": "d.22",
+       "en": "She is putting the chair between the piano and the mirror.",
+       "lv": "Stavia stoličku medzi klavír a zrkadlo."
+      },
+      {
+       "id": "d.23",
+       "en": "Where is the chair?",
+       "lv": "Kde stojí stolička?"
+      },
+      {
+       "id": "d.24",
+       "en": "The chair is between the piano and the mirror.",
+       "lv": "Stolička stojí medzi klavírom a zrkadlom."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Slovíčka",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "in front of",
+       "lv": "vpredu",
+       "ipa": "in frant ov"
+      },
+      {
+       "id": "v.2",
+       "en": "behind",
+       "lv": "za",
+       "ipa": "biHAJND"
+      },
+      {
+       "id": "v.3",
+       "en": "under",
+       "lv": "pod",
+       "ipa": "ANda"
+      },
+      {
+       "id": "v.4",
+       "en": "above, over",
+       "lv": "nad",
+       "ipa": "eBAV, OUva"
+      },
+      {
+       "id": "v.5",
+       "en": "next to",
+       "lv": "vedľa",
+       "ipa": "nekst tu"
+      },
+      {
+       "id": "v.6",
+       "en": "between",
+       "lv": "medzi",
+       "ipa": "biTWÍN"
+      },
+      {
+       "id": "v.7",
+       "en": "throw",
+       "lv": "hádzať",
+       "ipa": "throu"
+      },
+      {
+       "id": "v.8",
+       "en": "put",
+       "lv": "klásť, postaviť",
+       "ipa": "put"
+      },
+      {
+       "id": "v.9",
+       "en": "the mirror",
+       "lv": "zrkadlo",
+       "ipa": "dhe MIra"
+      },
+      {
+       "id": "v.10",
+       "en": "the wardrobe",
+       "lv": "skriňa",
+       "ipa": "dhe WÓdroub"
+      },
+      {
+       "id": "v.11",
+       "en": "the bucket",
+       "lv": "vedro",
+       "ipa": "dhe BAkit"
+      },
+      {
+       "id": "v.12",
+       "en": "the bench",
+       "lv": "lavica",
+       "ipa": "dhe benč"
+      },
+      {
+       "id": "v.13",
+       "en": "the picture",
+       "lv": "obraz",
+       "ipa": "dhe PIKča"
+      },
+      {
+       "id": "v.14",
+       "en": "the piano",
+       "lv": "klavír",
+       "ipa": "dhe piÄnou"
+      },
+      {
+       "id": "v.15",
+       "en": "the grandfather",
+       "lv": "starý otec",
+       "ipa": "dhe GRÄNfádha"
+      },
+      {
+       "id": "v.16",
+       "en": "the grandmother",
+       "lv": "stará mama",
+       "ipa": "dhe GRÄNmadha"
+      },
+      {
+       "id": "v.17",
+       "en": "the chair",
+       "lv": "stolička",
+       "ipa": "dhe čea"
+      },
+      {
+       "id": "v.18",
+       "en": "hang",
+       "lv": "zavesiť, vešať; visieť",
+       "ipa": "häng"
+      },
+      {
+       "id": "v.19",
+       "en": "the fence",
+       "lv": "plot",
+       "ipa": "dhe fens"
+      },
+      {
+       "id": "v.20",
+       "en": "the bridge",
+       "lv": "most",
+       "ipa": "dhe bridž"
+      },
+      {
+       "id": "v.21",
+       "en": "cross",
+       "lv": "prejsť cez, prechádzať cez",
+       "ipa": "kros"
+      },
+      {
+       "id": "v.22",
+       "en": "plant",
+       "lv": "sadiť",
+       "ipa": "plánt"
+      },
+      {
+       "id": "v.23",
+       "en": "the bush",
+       "lv": "ker",
+       "ipa": "dhe buš"
+      },
+      {
+       "id": "v.24",
+       "en": "grow",
+       "lv": "rásť",
+       "ipa": "grou"
+      },
+      {
+       "id": "v.25",
+       "en": "the mill",
+       "lv": "mlyn",
+       "ipa": "dhe mil"
+      },
+      {
+       "id": "v.26",
+       "en": "the barn",
+       "lv": "stodola",
+       "ipa": "dhe bán"
+      },
+      {
+       "id": "v.27",
+       "en": "the pond",
+       "lv": "rybník",
+       "ipa": "dhe pond"
+      },
+      {
+       "id": "v.28",
+       "en": "the garden",
+       "lv": "záhrada",
+       "ipa": "dhe GÁden"
+      },
+      {
+       "id": "v.29",
+       "en": "the field",
+       "lv": "pole",
+       "ipa": "dhe fíld"
+      },
+      {
+       "id": "v.30",
+       "en": "the gazebo",
+       "lv": "altánok",
+       "ipa": "dhe geZÍbou"
+      },
+      {
+       "id": "v.31",
+       "en": "the wall",
+       "lv": "stena",
+       "ipa": "dhe wól"
+      },
+      {
+       "id": "v.32",
+       "en": "the map",
+       "lv": "mapa",
+       "ipa": "dhe mäp"
+      },
+      {
+       "id": "v.33",
+       "en": "the country",
+       "lv": "krajina",
+       "ipa": "dhe KANtri"
+      },
+      {
+       "id": "v.34",
+       "en": "the city",
+       "lv": "mesto",
+       "ipa": "dhe SIty"
+      },
+      {
+       "id": "v.35",
+       "en": "the mountain",
+       "lv": "hora",
+       "ipa": "dhe MAUNtyn"
+      },
+      {
+       "id": "v.36",
+       "en": "the lake",
+       "lv": "jazero",
+       "ipa": "dhe lejk"
+      },
+      {
+       "id": "v.37",
+       "en": "the river",
+       "lv": "rieka",
+       "ipa": "dhe RIva"
+      },
+      {
+       "id": "v.38",
+       "en": "show",
+       "lv": "ukazovať",
+       "ipa": "šou"
+      },
+      {
+       "id": "v.39",
+       "en": "name",
+       "lv": "menovať, vymenovať",
+       "ipa": "nejm"
+      },
+      {
+       "id": "v.40",
+       "en": "this is how",
+       "lv": "takto, tak",
+       "ipa": "dhis iz hau"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "Predložky",
+     "id": "g-priev",
+     "items": [
+      {
+       "id": "g1.1",
+       "en": "in front of",
+       "lv": "vpredu"
+      },
+      {
+       "id": "g1.2",
+       "en": "behind",
+       "lv": "za"
+      },
+      {
+       "id": "g1.3",
+       "en": "under",
+       "lv": "pod"
+      },
+      {
+       "id": "g1.4",
+       "en": "above, over",
+       "lv": "nad"
+      },
+      {
+       "id": "g1.5",
+       "en": "next to",
+       "lv": "vedľa"
+      },
+      {
+       "id": "g1.6",
+       "en": "between",
+       "lv": "medzi"
+      },
+      {
+       "id": "g1.7",
+       "lv": "Predložka stojí pred podstatným menom: *in front of the mirror* — pred zrkadlom. Po *in front* treba *of*, po *next* treba *to*, ale *behind*, *under*, *above* a *between* sú bez *of*."
+      },
+      {
+       "id": "g1.8",
+       "lv": "*above* aj *over* znamenajú „nad“. *over* znamená aj „cez“: *go over the bridge* — ísť cez most."
+      }
+     ]
+    },
+    {
+     "title": "Kam? a kde? — tá istá predložka",
+     "id": "g-kurp",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Anglické *where?* znamená „kde?“ aj „kam?“. V slovenčine rozdiel ukazuje pád (pod lavicu — pod lavicou), ale v angličtine sa podstatné meno nemení a tieto predložky sú v oboch prípadoch rovnaké. Či ide o pohyb, ukazuje sloveso: *is putting* (kladie), *is sitting down* (sadá si) — kam?; *is* (je, nachádza sa), *is sitting* (sedí) — kde?"
+      },
+      {
+       "id": "g2.2",
+       "en": "He is putting the bucket under the bench.",
+       "lv": "Stavia vedro pod lavicu."
+      },
+      {
+       "id": "g2.3",
+       "en": "The bucket is under the bench.",
+       "lv": "Vedro stojí pod lavicou."
+      },
+      {
+       "id": "g2.4",
+       "en": "He is sitting down next to his grandfather.",
+       "lv": "Sadá si vedľa starého otca."
+      },
+      {
+       "id": "g2.5",
+       "en": "He is sitting next to his grandfather.",
+       "lv": "Sedí vedľa starého otca."
+      }
+     ]
+    },
+    {
+     "title": "Zhrnutie: kam?",
+     "id": "g-kopkurp",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "He is going into the room.",
+       "lv": "Ide do izby."
+      },
+      {
+       "id": "g3.2",
+       "en": "He is going to the piano.",
+       "lv": "Ide ku klavíru."
+      },
+      {
+       "id": "g3.3",
+       "en": "He is going into the yard.",
+       "lv": "Ide na dvor."
+      },
+      {
+       "id": "g3.4",
+       "en": "He is stepping in front of the board.",
+       "lv": "Stavia sa pred tabuľu."
+      },
+      {
+       "id": "g3.5",
+       "en": "He is going behind the fence.",
+       "lv": "Ide za plot."
+      },
+      {
+       "id": "g3.6",
+       "en": "He is going under the tree.",
+       "lv": "Ide pod strom."
+      },
+      {
+       "id": "g3.7",
+       "en": "He is crossing the bridge.",
+       "lv": "Prechádza cez most."
+      },
+      {
+       "id": "g3.8",
+       "en": "He is sitting down next to the gazebo.",
+       "lv": "Sadá si vedľa altánku."
+      },
+      {
+       "id": "g3.9",
+       "en": "He is sitting down between his brother and his sister.",
+       "lv": "Sadá si medzi brata a sestru."
+      }
+     ]
+    },
+    {
+     "title": "Zhrnutie: kde?",
+     "id": "g-kopkur",
+     "items": [
+      {
+       "id": "g4.1",
+       "en": "He is in the room.",
+       "lv": "Je v izbe."
+      },
+      {
+       "id": "g4.2",
+       "en": "He is at the piano.",
+       "lv": "Je pri klavíri."
+      },
+      {
+       "id": "g4.3",
+       "en": "He is in the yard.",
+       "lv": "Je na dvore."
+      },
+      {
+       "id": "g4.4",
+       "en": "He is standing in front of the board.",
+       "lv": "Stojí pred tabuľou."
+      },
+      {
+       "id": "g4.5",
+       "en": "He is behind the fence.",
+       "lv": "Je za plotom."
+      },
+      {
+       "id": "g4.6",
+       "en": "He is under the tree.",
+       "lv": "Je pod stromom."
+      },
+      {
+       "id": "g4.7",
+       "en": "He is on the bridge.",
+       "lv": "Je na moste."
+      },
+      {
+       "id": "g4.8",
+       "en": "He is sitting next to the gazebo.",
+       "lv": "Sedí vedľa altánku."
+      },
+      {
+       "id": "g4.9",
+       "en": "He is sitting between his brother and his sister.",
+       "lv": "Sedí medzi bratom a sestrou."
+      }
+     ]
+    },
+    {
+     "title": "*go to* / *go into* / *go up to*",
+     "id": "g-entrar",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "*go to* — ísť do, na, k; *go into* — vojsť do; *come into* — vojsť dnu (smerom k hovoriacemu); *go up to* — pristúpiť k; *go out of* — vyjsť z."
+      },
+      {
+       "id": "g5.2",
+       "en": "The pupil is going to school.",
+       "lv": "Žiak ide do školy."
+      },
+      {
+       "id": "g5.3",
+       "en": "The teacher is going into the classroom.",
+       "lv": "Učiteľ vchádza do triedy."
+      },
+      {
+       "id": "g5.4",
+       "en": "We are going out of the house.",
+       "lv": "Vychádzame z domu."
+      },
+      {
+       "id": "g5.5",
+       "en": "The pupil is going up to the board.",
+       "lv": "Žiak pristupuje k tabuli."
+      }
+     ]
+    },
+    {
+     "title": "*the map*",
+     "id": "g-mapa",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*map* je mapa, na ktorej vidno krajiny, mestá a rieky. Hracia karta a pohľadnica s blahoželaním majú po anglicky iné slovo — *card*."
+      }
+     ]
+    },
+    {
+     "title": "*show*, *hang*",
+     "id": "g-mostrar",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Po *he* a *she* sa pridáva -s. Po *show* sa zvyčajne najprv uvádza, komu ukazujeme, a potom, čo ukazujeme: *He shows the teacher a map.* — Ukazuje učiteľovi mapu."
+      },
+      {
+       "id": "g7.1",
+       "en": "I show",
+       "lv": "ja ukazujem"
+      },
+      {
+       "id": "g7.2",
+       "en": "you show",
+       "lv": "ty ukazuješ"
+      },
+      {
+       "id": "g7.3",
+       "en": "he / she shows",
+       "lv": "on / ona ukazuje"
+      },
+      {
+       "id": "g7.4",
+       "en": "we show",
+       "lv": "my ukazujeme"
+      },
+      {
+       "id": "g7.5",
+       "en": "you show",
+       "lv": "vy ukazujete"
+      },
+      {
+       "id": "g7.6",
+       "en": "they show",
+       "lv": "oni / ony ukazujú"
+      },
+      {
+       "id": "g7.7",
+       "en": "I hang, you hang, he hangs",
+       "lv": "ja vešiam, ty vešiaš, on vešia"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Výslovnosť",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "V slovách *behind* a *between* je prízvuk na druhej slabike: biHAJND, biTWÍN."
+      },
+      {
+       "id": "i.2",
+       "lv": "Písmená ow sa v slovách *show*, *throw* a *grow* vyslovujú ako ou: (šou), (throu), (grou)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Písmená ou sa v každom slove vyslovujú inak: *country* (KANtri), ale *mountain* (MAUNtyn)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Písmená dge sa vyslovujú ako dž: *bridge* (bridž)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Písmeno r sa na konci slova v Británii zvyčajne nevyslovuje (počuť ho len vtedy, keď sa ďalšie slovo začína samohláskou): *mirror* (MIra), *river* (RIva), *chair* (čea)."
+      },
+      {
+       "id": "i.6",
+       "lv": "Písmená th sa v slove *throw* vyslovujú bez hlasu (throu), ale v slovách *the* a *grandfather* s hlasom: (dhe), (GRÄNfádha)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Cvičenie",
+   "intro": "Pamätaj si: *to* — do, k; *in* — v, vnútri (aj *in the field* — na poli); *at* — pri; *on* — na povrchu. Hovorí sa *in front of*, ale *behind* a *under* sú bez *of*.",
+   "groups": [
+    {
+     "title": "Kam? — doplň *to*, *of*, *the* alebo *and*",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "en": "Anna is going ... the garden.",
+       "answer": "Anna is going to the garden."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "en": "Anna is going ... the pond.",
+       "answer": "Anna is going to the pond."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "en": "Anna is stepping in front ... the mill.",
+       "answer": "Anna is stepping in front of the mill."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "en": "Anna is going behind ... barn.",
+       "answer": "Anna is going behind the barn."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "en": "Anna is going ... the field.",
+       "answer": "Anna is going to the field."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "en": "Anna is crossing ... bridge.",
+       "answer": "Anna is crossing the bridge."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "en": "Anna is sitting down under ... tree.",
+       "answer": "Anna is sitting down under the tree."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "en": "Anna is sitting down between the bush ... the gazebo.",
+       "answer": "Anna is sitting down between the bush and the gazebo."
+      }
+     ]
+    },
+    {
+     "title": "Kde? — doplň *in*, *at*, *on*, *of*, *the* alebo *and*",
+     "items": [
+      {
+       "id": "f.9",
+       "type": "fill",
+       "en": "Anna is often ... the garden.",
+       "answer": "Anna is often in the garden."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "en": "Anna is often ... the pond.",
+       "answer": "Anna is often at the pond."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "en": "Anna is often in front ... the mill.",
+       "answer": "Anna is often in front of the mill."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "en": "Anna is often behind ... barn.",
+       "answer": "Anna is often behind the barn."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "en": "Anna is often ... the field.",
+       "answer": "Anna is often in the field."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "en": "Anna is often ... the bridge.",
+       "answer": "Anna is often on the bridge."
+      },
+      {
+       "id": "f.15",
+       "type": "fill",
+       "en": "Anna is often under ... tree.",
+       "answer": "Anna is often under the tree."
+      },
+      {
+       "id": "f.16",
+       "type": "fill",
+       "en": "Anna is often between the bush ... the gazebo.",
+       "answer": "Anna is often between the bush and the gazebo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Prelož",
+   "intro": "Povedz po anglicky. Je to príbeh, v ktorom deje nasledujú po sebe, preto používaj jednoduchý prítomný čas: *he comes*, *he shows*. Na kartičke sa potom ukáže odpoveď.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Učiteľ vchádza do triedy.",
+       "en": "The teacher comes into the classroom.",
+       "also": [
+        "The teacher is coming into the classroom."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Má v ruke mapu.",
+       "en": "He has a map in his hand.",
+       "also": [
+        "He has got a map in his hand.",
+        "He's got a map in his hand."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Vešia mapu na stenu.",
+       "en": "He hangs the map on the wall.",
+       "also": [
+        "He is hanging the map on the wall.",
+        "He's hanging the map on the wall."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Ukazuje žiakom a žiačkam veľa krajín, miest, hôr, jazier a riek.",
+       "en": "He shows the pupils many countries, cities, mountains, lakes and rivers.",
+       "also": [
+        "He is showing the pupils many countries, cities, mountains, lakes and rivers.",
+        "He's showing the pupils many countries, cities, mountains, lakes and rivers.",
+        "He shows the pupils a lot of countries, cities, mountains, lakes and rivers."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Potom učiteľ vyvoláva žiaka.",
+       "en": "Then the teacher calls a pupil."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Žiak pristupuje k mape.",
+       "en": "The pupil goes up to the map.",
+       "also": [
+        "The pupil is going up to the map."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Zostáva stáť pred mapou.",
+       "en": "He stays standing in front of the map.",
+       "also": [
+        "He stops in front of the map."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Menuje a ukazuje učiteľovi mestá, hory a rieky.",
+       "en": "He names the cities, mountains and rivers and shows them to the teacher.",
+       "also": [
+        "He names and shows the teacher the cities, mountains and rivers."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Tak pracuje učiteľ v triede.",
+       "en": "This is how the teacher works in the classroom.",
+       "also": [
+        "That is how the teacher works in the classroom."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

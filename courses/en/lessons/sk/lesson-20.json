@@ -1,0 +1,950 @@
+{
+ "id": "lesson20",
+ "title": "Lekcia 20",
+ "subtitle": "the house, poschodia, made of (z čoho), into / out of",
+ "intro": "Dvadsiata lekcia: dom, poschodia, radové číslovky, materiál s made of a časové výrazy.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Text / Čítanie",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "This house is tall.",
+       "lv": "Tento dom je vysoký."
+      },
+      {
+       "id": "d.2",
+       "en": "It has four floors.",
+       "lv": "Má štyri podlažia."
+      },
+      {
+       "id": "d.3",
+       "en": "There are windows and doors in the outside walls.",
+       "lv": "V múroch sú okná a dvere."
+      },
+      {
+       "id": "d.4",
+       "en": "The outside walls are made of stone.",
+       "lv": "Múry sú z kameňa."
+      },
+      {
+       "id": "d.5",
+       "en": "The inside walls and the doors are made of wood.",
+       "lv": "Vnútorné steny a dvere sú z dreva."
+      },
+      {
+       "id": "d.6",
+       "en": "The windows are made of glass.",
+       "lv": "Okná sú zo skla."
+      },
+      {
+       "id": "d.7",
+       "en": "There are ten flats in the house.",
+       "lv": "V dome je desať bytov."
+      },
+      {
+       "id": "d.8",
+       "en": "Each flat has three rooms, a hall and a kitchen.",
+       "lv": "Každý byt má tri izby, predsieň a kuchyňu."
+      },
+      {
+       "id": "d.9",
+       "en": "Under the roof there is an attic.",
+       "lv": "Pod strechou je povala."
+      },
+      {
+       "id": "d.10",
+       "en": "Under the house there is a cellar.",
+       "lv": "Pod domom je pivnica."
+      },
+      {
+       "id": "d.11",
+       "en": "There are three chimneys on the roof.",
+       "lv": "Na streche sú tri komíny."
+      },
+      {
+       "id": "d.12",
+       "en": "The chimney sweep is climbing onto the roof. He is cleaning the chimneys.",
+       "lv": "Kominár lezie na strechu. Čistí komíny."
+      },
+      {
+       "id": "d.13",
+       "en": "The city has many houses.",
+       "lv": "Mesto má veľa domov."
+      },
+      {
+       "id": "d.14",
+       "en": "There are many flats in the houses.",
+       "lv": "V domoch je veľa bytov."
+      },
+      {
+       "id": "d.15",
+       "en": "Many people live in the flats.",
+       "lv": "V bytoch býva veľa ľudí."
+      },
+      {
+       "id": "d.16",
+       "en": "All the people work.",
+       "lv": "Všetci ľudia pracujú."
+      },
+      {
+       "id": "d.17",
+       "en": "All the people have to work.",
+       "lv": "Všetci ľudia musia pracovať."
+      },
+      {
+       "id": "d.18",
+       "en": "We live on the third floor.",
+       "lv": "Bývame na treťom poschodí."
+      },
+      {
+       "id": "d.19",
+       "en": "I have to carry the firewood up to the third floor.",
+       "lv": "Musím vyniesť drevo na tretie poschodie."
+      },
+      {
+       "id": "d.20",
+       "en": "I am carrying the firewood to the kitchen.",
+       "lv": "Nesiem drevo do kuchyne."
+      },
+      {
+       "id": "d.21",
+       "en": "I am putting the firewood into the stove.",
+       "lv": "Kladiem drevo do pece."
+      },
+      {
+       "id": "d.22",
+       "en": "I am lighting the firewood.",
+       "lv": "Zapaľujem drevo."
+      },
+      {
+       "id": "d.23",
+       "en": "Soon the firewood is burning with a clear, bright flame.",
+       "lv": "Čoskoro drevo horí jasným, žiarivým plameňom."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Slovíčka",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "the house",
+       "lv": "dom",
+       "ipa": "dhe haus"
+      },
+      {
+       "id": "v.2",
+       "en": "the floor",
+       "lv": "poschodie, podlažie; dlážka",
+       "ipa": "dhe fló"
+      },
+      {
+       "id": "v.3",
+       "en": "the stone wall",
+       "lv": "múr",
+       "ipa": "dhe stoun wól"
+      },
+      {
+       "id": "v.4",
+       "en": "the stone",
+       "lv": "kameň",
+       "ipa": "dhe stoun"
+      },
+      {
+       "id": "v.5",
+       "en": "the wood",
+       "lv": "drevo (materiál)",
+       "ipa": "dhe wud"
+      },
+      {
+       "id": "v.6",
+       "en": "the firewood",
+       "lv": "drevo (na kúrenie)",
+       "ipa": "dhe FAJewud"
+      },
+      {
+       "id": "v.7",
+       "en": "the glass",
+       "lv": "sklo",
+       "ipa": "dhe glás"
+      },
+      {
+       "id": "v.8",
+       "en": "made of glass",
+       "lv": "zo skla",
+       "ipa": "mejd ov glás"
+      },
+      {
+       "id": "v.9",
+       "en": "the flat",
+       "lv": "byt",
+       "ipa": "dhe flät"
+      },
+      {
+       "id": "v.10",
+       "en": "the hall",
+       "lv": "predsieň",
+       "ipa": "dhe hól"
+      },
+      {
+       "id": "v.11",
+       "en": "the kitchen",
+       "lv": "kuchyňa",
+       "ipa": "dhe KIčin"
+      },
+      {
+       "id": "v.12",
+       "en": "the roof",
+       "lv": "strecha",
+       "ipa": "dhe rúf"
+      },
+      {
+       "id": "v.13",
+       "en": "the attic",
+       "lv": "povala",
+       "ipa": "dhí ÄTyk"
+      },
+      {
+       "id": "v.14",
+       "en": "the cellar",
+       "lv": "pivnica",
+       "ipa": "dhe SEla"
+      },
+      {
+       "id": "v.15",
+       "en": "the chimney",
+       "lv": "komín",
+       "ipa": "dhe ČIMny"
+      },
+      {
+       "id": "v.16",
+       "en": "the chimney sweep",
+       "lv": "kominár",
+       "ipa": "dhe ČIMny swíp"
+      },
+      {
+       "id": "v.17",
+       "en": "the city",
+       "lv": "mesto",
+       "ipa": "dhe SIty"
+      },
+      {
+       "id": "v.18",
+       "en": "live",
+       "lv": "žiť, bývať",
+       "ipa": "lyv"
+      },
+      {
+       "id": "v.19",
+       "en": "carry",
+       "lv": "niesť",
+       "ipa": "KÄri"
+      },
+      {
+       "id": "v.20",
+       "en": "climb",
+       "lv": "liezť, stúpať (hore)",
+       "ipa": "klajm"
+      },
+      {
+       "id": "v.21",
+       "en": "put into",
+       "lv": "vložiť, strčiť",
+       "ipa": "put INtu"
+      },
+      {
+       "id": "v.22",
+       "en": "the stove",
+       "lv": "pec",
+       "ipa": "dhe stouv"
+      },
+      {
+       "id": "v.23",
+       "en": "light",
+       "lv": "zapáliť",
+       "ipa": "lajt"
+      },
+      {
+       "id": "v.24",
+       "en": "soon",
+       "lv": "čoskoro",
+       "ipa": "sún"
+      },
+      {
+       "id": "v.25",
+       "en": "burn",
+       "lv": "horieť",
+       "ipa": "bén"
+      },
+      {
+       "id": "v.26",
+       "en": "the flame",
+       "lv": "plameň",
+       "ipa": "dhe flejm"
+      },
+      {
+       "id": "v.27",
+       "en": "clear",
+       "lv": "jasný, čistý",
+       "ipa": "klya"
+      },
+      {
+       "id": "v.28",
+       "en": "bright",
+       "lv": "žiarivý, jasný",
+       "ipa": "brajt"
+      },
+      {
+       "id": "v.29",
+       "en": "the door",
+       "lv": "dvere",
+       "ipa": "dhe dó"
+      },
+      {
+       "id": "v.30",
+       "en": "the window",
+       "lv": "okno",
+       "ipa": "dhe WINdou"
+      },
+      {
+       "id": "v.31",
+       "en": "the person, the people",
+       "lv": "človek, ľudia",
+       "ipa": "dhe PÉsen, dhe PÍpl"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "Poschodie a byt",
+     "id": "g-stavs",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "V Británii je *the ground floor* prízemie a *the first floor* je prvé poschodie, rovnako ako v slovenčine. Preto „tretie poschodie“ je *the third floor*. V USA sa ako prvé podlažie počíta už prízemie, takže naše tretie poschodie je tam štvrté."
+      },
+      {
+       "id": "g1.2",
+       "en": "We live on the third floor.",
+       "lv": "Bývame na treťom poschodí."
+      },
+      {
+       "id": "g1.3",
+       "en": "The flat has three rooms.",
+       "lv": "Byt má tri izby."
+      },
+      {
+       "id": "g1.4",
+       "lv": "Na poschodí — *on*: *on the third floor*. V byte — *in*: *in the flat*. *floor* znamená aj „dlážka“."
+      }
+     ]
+    },
+    {
+     "title": "Radové číslovky",
+     "id": "g-karta",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Radové číslovky sa zvyčajne tvoria pomocou -th: *four* → *fourth*. Prvé tri sa treba naučiť. Pred nimi je zvyčajne *the*: *the second house* — druhý dom. Podľa rodu sa nemenia."
+      },
+      {
+       "id": "g2.2",
+       "en": "first",
+       "lv": "prvý, prvá"
+      },
+      {
+       "id": "g2.3",
+       "en": "second",
+       "lv": "druhý, druhá"
+      },
+      {
+       "id": "g2.4",
+       "en": "third",
+       "lv": "tretí, tretia"
+      },
+      {
+       "id": "g2.5",
+       "en": "fourth",
+       "lv": "štvrtý, štvrtá"
+      },
+      {
+       "id": "g2.6",
+       "en": "fifth",
+       "lv": "piaty, piata"
+      }
+     ]
+    },
+    {
+     "title": "Z čoho? — *made of* + materiál",
+     "id": "g-de",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Materiál, z ktorého niečo je, sa vyjadruje pomocou *made of*, bez člena. V otázke zostáva *of* na konci: *What are the doors made of?* — Z čoho sú dvere?"
+      },
+      {
+       "id": "g3.2",
+       "en": "The outside walls are made of stone.",
+       "lv": "Múry sú z kameňa."
+      },
+      {
+       "id": "g3.3",
+       "en": "The doors are made of wood.",
+       "lv": "Dvere sú z dreva."
+      },
+      {
+       "id": "g3.4",
+       "en": "The windows are made of glass.",
+       "lv": "Okná sú zo skla."
+      },
+      {
+       "id": "g3.5",
+       "lv": "*wall* znamená „stena“ aj „múr“. Vonkajšie múry domu sú *the outside walls*, ale samostatný kamenný múr je *a stone wall*."
+      }
+     ]
+    },
+    {
+     "title": "Kedy? — časové výrazy",
+     "id": "g-kad",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "„Kedy?“ je po anglicky *when?*. Slovo *ago* (pred) stojí za časovým údajom, nie pred ním. Často používané časové výrazy:"
+      },
+      {
+       "id": "g4.2",
+       "en": "during the day",
+       "lv": "cez deň"
+      },
+      {
+       "id": "g4.3",
+       "en": "at night",
+       "lv": "v noci"
+      },
+      {
+       "id": "g4.4",
+       "en": "in summer",
+       "lv": "v lete"
+      },
+      {
+       "id": "g4.5",
+       "en": "in January",
+       "lv": "v januári"
+      },
+      {
+       "id": "g4.6",
+       "en": "three days ago",
+       "lv": "pred tromi dňami"
+      }
+     ]
+    },
+    {
+     "title": "*into*, *onto*, *out of*",
+     "id": "g-al",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Kde? — *in* (v) a *on* (na). Kam? — *into* a *onto*. „Von z“ je *out of*."
+      },
+      {
+       "id": "g5.2",
+       "en": "He is climbing onto the roof.",
+       "lv": "Lezie na strechu. (kam?)"
+      },
+      {
+       "id": "g5.3",
+       "en": "He is standing on the roof.",
+       "lv": "Stojí na streche. (kde?)"
+      },
+      {
+       "id": "g5.4",
+       "en": "into the kitchen, out of the house",
+       "lv": "do kuchyne (kam?), von z domu"
+      },
+      {
+       "id": "g5.5",
+       "en": "in the flat",
+       "lv": "v byte (kde?)"
+      }
+     ]
+    },
+    {
+     "title": "Podstatné meno + podstatné meno",
+     "id": "g-salikt",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Dve podstatné mená sa v angličtine často dávajú vedľa seba. Hlavné je posledné slovo, prvé hovorí, aké to je. Niektoré sa píšu oddelene, iné spolu."
+      },
+      {
+       "id": "g6.2",
+       "en": "the kitchen door",
+       "lv": "kuchynské dvere"
+      },
+      {
+       "id": "g6.3",
+       "en": "the stone house",
+       "lv": "kamenný dom"
+      },
+      {
+       "id": "g6.4",
+       "en": "the chimney sweep",
+       "lv": "kominár"
+      },
+      {
+       "id": "g6.5",
+       "en": "the fire + the wood = the firewood",
+       "lv": "drevo (na kúrenie)"
+      }
+     ]
+    },
+    {
+     "title": "*light* — zapáliť",
+     "id": "g-encender",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Slovo *light* má viac významov: „zapáliť“, „svetlo“ a „ľahký“ alebo „svetlý“. Význam pochopíme z vety."
+      },
+      {
+       "id": "g7.1",
+       "en": "I light",
+       "lv": "ja zapaľujem"
+      },
+      {
+       "id": "g7.2",
+       "en": "you light",
+       "lv": "ty zapaľuješ"
+      },
+      {
+       "id": "g7.3",
+       "en": "he / she lights",
+       "lv": "on / ona zapaľuje"
+      },
+      {
+       "id": "g7.4",
+       "en": "we light",
+       "lv": "my zapaľujeme"
+      },
+      {
+       "id": "g7.5",
+       "en": "you light",
+       "lv": "vy zapaľujete"
+      },
+      {
+       "id": "g7.6",
+       "en": "they light",
+       "lv": "oni / ony zapaľujú"
+      }
+     ]
+    },
+    {
+     "title": "*carry* a *climb*",
+     "id": "g-subir",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "*carry* — niesť, *climb* — liezť, stúpať. Ak sa niečo nesie hore, pridáva sa *up*. Po *he* a *she*: *he carries* (y → ies), *he climbs*."
+      },
+      {
+       "id": "g8.2",
+       "en": "I am carrying the firewood up to the third floor.",
+       "lv": "Vynášam drevo na tretie poschodie."
+      },
+      {
+       "id": "g8.3",
+       "en": "The chimney sweep is climbing onto the roof.",
+       "lv": "Kominár lezie na strechu."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Výslovnosť",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Písmeno b sa na konci slova *climb* nevyslovuje: (klajm)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Písmená oo sa vyslovujú dlho aj krátko: *roof* (rúf), *soon* (sún), ale *wood* (wud)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Písmená tch znejú ako č a aj ch zvyčajne znie ako č: *chimney* (ČIMny), *kitchen* (KIčin)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Písmená gh sa v slovách *light* (lajt) a *bright* (brajt) nevyslovujú."
+      },
+      {
+       "id": "i.5",
+       "lv": "V slovách *door* (dó) a *floor* (fló) sa písmená oo vyslovujú ako dlhé ó, ale r sa v Británii nevyslovuje."
+      },
+      {
+       "id": "i.6",
+       "lv": "V slove *live* je i krátke a koncové e sa nevyslovuje: (lyv)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Cvičenie",
+   "intro": "Kde? — *in* alebo *on*, kam? — *into*. Pamätaj si: *in front of*, ale *under* a *cross* sú bez *of*.",
+   "groups": [
+    {
+     "title": "Doplň *in*, *on*, *into*, *of* alebo *the*",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "en": "The wolf lives ... the forest.",
+       "answer": "The wolf lives in the forest."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "en": "This man lives ... the house.",
+       "answer": "This man lives in the house."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "en": "The chimney sweep is standing ... the roof.",
+       "answer": "The chimney sweep is standing on the roof."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "en": "The farmer works ... the field.",
+       "answer": "The farmer works in the field."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "en": "The farmer is working ... the meadow.",
+       "answer": "The farmer is working in the meadow."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "en": "The woodcutter is sawing the wood ... the barn.",
+       "answer": "The woodcutter is sawing the wood in the barn."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "en": "The pupil is putting the glass ... the table.",
+       "answer": "The pupil is putting the glass on the table."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "en": "The hunter is going ... the forest.",
+       "answer": "The hunter is going into the forest."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "en": "The cat is crawling under ... bench.",
+       "answer": "The cat is crawling under the bench."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "en": "The ball is rolling under ... wardrobe.",
+       "answer": "The ball is rolling under the wardrobe."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "en": "This man is crossing ... bridge.",
+       "answer": "This man is crossing the bridge."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "en": "That man is standing under ... bridge.",
+       "answer": "That man is standing under the bridge."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "en": "There is a mirror ... the wall.",
+       "answer": "There is a mirror on the wall."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "en": "The brother is putting the vase in front ... the mirror.",
+       "answer": "The brother is putting the vase in front of the mirror."
+      },
+      {
+       "id": "f.15",
+       "type": "fill",
+       "en": "The child likes running ... the street.",
+       "answer": "The child likes running into the street."
+      },
+      {
+       "id": "f.16",
+       "type": "fill",
+       "en": "The child likes playing ... the street.",
+       "answer": "The child likes playing in the street."
+      },
+      {
+       "id": "f.17",
+       "type": "fill",
+       "en": "The child likes playing ... the garden.",
+       "answer": "The child likes playing in the garden."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Prelož",
+   "intro": "Povedz po anglicky. Na kartičke sa potom ukáže odpoveď.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Čo je vysoké?",
+       "en": "What is tall?",
+       "also": [
+        "What's tall?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Koľko podlaží má dom?",
+       "en": "How many floors does the house have?",
+       "also": [
+        "How many floors has the house got?",
+        "How many floors are there in the house?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kde sú okná a dvere?",
+       "en": "Where are the windows and doors?",
+       "also": [
+        "Where are the windows and the doors?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Z čoho sú múry?",
+       "en": "What are the outside walls made of?",
+       "also": [
+        "What are the walls made of?",
+        "What are the stone walls made of?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Z čoho sú dvere?",
+       "en": "What are the doors made of?",
+       "also": [
+        "What is the door made of?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Z čoho sú okná?",
+       "en": "What are the windows made of?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Kde je desať bytov?",
+       "en": "Where are there ten flats?",
+       "also": [
+        "Where are the ten flats?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Čo je v každom byte?",
+       "en": "What is there in each flat?",
+       "also": [
+        "What is in each flat?",
+        "What does each flat have?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Kde je pivnica?",
+       "en": "Where is the cellar?",
+       "also": [
+        "Where's the cellar?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Kde je povala?",
+       "en": "Where is the attic?",
+       "also": [
+        "Where's the attic?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kde sú tri komíny?",
+       "en": "Where are there three chimneys?",
+       "also": [
+        "Where are the three chimneys?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Kam lezie kominár?",
+       "en": "Where is the chimney sweep climbing?",
+       "also": [
+        "Where is the chimney sweep climbing to?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Kde stojí?",
+       "en": "Where is he standing?",
+       "also": [
+        "Where's he standing?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Čo robí on?",
+       "en": "What is he doing?",
+       "also": [
+        "What's he doing?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Čo má mesto?",
+       "en": "What does the city have?",
+       "also": [
+        "What is there in the city?",
+        "What has the city got?",
+        "What is in the city?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Kde je veľa bytov?",
+       "en": "Where are there many flats?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Kde býva veľa ľudí?",
+       "en": "Where do many people live?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Kto pracuje?",
+       "en": "Who works?",
+       "also": [
+        "Who is working?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Kto musí pracovať?",
+       "en": "Who has to work?",
+       "also": [
+        "Who must work?"
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Na ktorom poschodí bývaš?",
+       "en": "Which floor do you live on?",
+       "also": [
+        "What floor do you live on?"
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Kam musíš niesť drevo?",
+       "en": "Where do you have to carry the firewood?",
+       "also": [
+        "Where do you have to carry the firewood to?",
+        "Where must you carry the firewood?"
+       ]
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Kam kladieš drevo?",
+       "en": "Where are you putting the firewood?",
+       "also": [
+        "Where do you put the firewood?"
+       ]
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Čo zapaľuješ?",
+       "en": "What are you lighting?",
+       "also": [
+        "What do you light?"
+       ]
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Čo horí jasným plameňom?",
+       "en": "What is burning brightly?",
+       "also": [
+        "What burns brightly?"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,864 @@
+{
+ "id": "lesson15",
+ "title": "Lekcia 15",
+ "subtitle": "should, may, eat, ovocie",
+ "intro": "Pätnásta lekcia: should (mal by, povinnosť), may (smieť), eat (jesť) a názvy ovocia.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Text / Čítanie",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I should not take the knife because I must not peel the apple.",
+       "lv": "Nemal by som brať nôž, lebo nesmiem šúpať jablko."
+      },
+      {
+       "id": "d.2",
+       "en": "You should not take the knife because you must not peel the apple.",
+       "lv": "Nemal by si brať nôž, lebo nesmieš šúpať jablko."
+      },
+      {
+       "id": "d.3",
+       "en": "He should not take the knife because he must not peel the apple.",
+       "lv": "On by nemal brať nôž, lebo nesmie šúpať jablko."
+      },
+      {
+       "id": "d.4",
+       "en": "She should not take the knife because she must not peel the apple.",
+       "lv": "Ona by nemala brať nôž, lebo nesmie šúpať jablko."
+      },
+      {
+       "id": "d.5",
+       "en": "The child should not take the knife because the child must not peel the apple.",
+       "lv": "Dieťa by nemalo brať nôž, lebo dieťa nesmie šúpať jablko."
+      },
+      {
+       "id": "d.6",
+       "en": "We should not take the knife because we must not peel the apple.",
+       "lv": "Nemali by sme brať nôž, lebo nesmieme šúpať jablko."
+      },
+      {
+       "id": "d.7",
+       "en": "You should not take the knife because you must not peel the apple.",
+       "lv": "Nemali by ste brať nôž, lebo nesmiete šúpať jablko."
+      },
+      {
+       "id": "d.8",
+       "en": "They should not take the knife because they must not peel the apple.",
+       "lv": "Oni by nemali brať nôž, lebo nesmú šúpať jablko."
+      },
+      {
+       "id": "d.9",
+       "en": "Fred, do you see the apples over there?",
+       "lv": "Fred, vidíš tam tie jablká?"
+      },
+      {
+       "id": "d.10",
+       "en": "May I take a knife?",
+       "lv": "Smiem si vziať nôž?"
+      },
+      {
+       "id": "d.11",
+       "en": "Yes, take a knife!",
+       "lv": "Áno, vezmi si nôž!"
+      },
+      {
+       "id": "d.12",
+       "en": "What is the boy doing?",
+       "lv": "Čo robí chlapec?"
+      },
+      {
+       "id": "d.13",
+       "en": "He is taking a knife.",
+       "lv": "Berie nôž."
+      },
+      {
+       "id": "d.14",
+       "en": "May Jack peel an apple?",
+       "lv": "Smie Jack ošúpať jablko?"
+      },
+      {
+       "id": "d.15",
+       "en": "Yes, he may peel an apple.",
+       "lv": "Áno, smie ošúpať jablko."
+      },
+      {
+       "id": "d.16",
+       "en": "May Carol and Robert also peel an apple and cut it in half?",
+       "lv": "Smú aj Carol a Robert ošúpať jablko a rozkrojiť ho na polovice?"
+      },
+      {
+       "id": "d.17",
+       "en": "Yes, they may peel the apple and cut it in half.",
+       "lv": "Áno, smú ošúpať jablko a rozkrojiť ho na polovice."
+      },
+      {
+       "id": "d.18",
+       "en": "What do the children like eating?",
+       "lv": "Čo rady jedia deti?"
+      },
+      {
+       "id": "d.19",
+       "en": "The children like eating apples, pears, plums and cherries.",
+       "lv": "Deti rady jedia jablká, hrušky, slivky a čerešne."
+      },
+      {
+       "id": "d.20",
+       "en": "Eat the apple!",
+       "lv": "Jedz jablko!"
+      },
+      {
+       "id": "d.21",
+       "en": "What is Lucy doing?",
+       "lv": "Čo robí Lucy?"
+      },
+      {
+       "id": "d.22",
+       "en": "She is eating the apple.",
+       "lv": "Je jablko."
+      },
+      {
+       "id": "d.23",
+       "en": "Mrs Miller, please eat an apple too!",
+       "lv": "Pani Miller, prosím, zjedzte aj Vy jablko!"
+      },
+      {
+       "id": "d.24",
+       "en": "Mum, may we eat these pears?",
+       "lv": "Mama, smieme jesť tieto hrušky?"
+      },
+      {
+       "id": "d.25",
+       "en": "No, children, you should not eat these pears; they are not ripe, they are unripe.",
+       "lv": "Nie, deti, tieto hrušky by ste nemali jesť; nie sú zrelé, sú nezrelé."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Slovíčka",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "should",
+       "lv": "mal by (niečo urobiť), mať povinnosť",
+       "ipa": "šud"
+      },
+      {
+       "id": "v.2",
+       "en": "I should",
+       "lv": "ja musím",
+       "ipa": "aj šud"
+      },
+      {
+       "id": "v.3",
+       "en": "you should",
+       "lv": "ty musíš",
+       "ipa": "jú šud"
+      },
+      {
+       "id": "v.4",
+       "en": "he should",
+       "lv": "on musí",
+       "ipa": "hí šud"
+      },
+      {
+       "id": "v.5",
+       "en": "she should",
+       "lv": "ona musí",
+       "ipa": "ší šud"
+      },
+      {
+       "id": "v.6",
+       "en": "we should",
+       "lv": "my musíme",
+       "ipa": "wí šud"
+      },
+      {
+       "id": "v.7",
+       "en": "you should",
+       "lv": "vy musíte",
+       "ipa": "jú šud"
+      },
+      {
+       "id": "v.8",
+       "en": "they should",
+       "lv": "oni / ony by mali (niečo urobiť)",
+       "ipa": "dhej šud"
+      },
+      {
+       "id": "v.9",
+       "en": "may",
+       "lv": "smieť, môcť (mať dovolené)",
+       "ipa": "mej"
+      },
+      {
+       "id": "v.10",
+       "en": "I may",
+       "lv": "ja smiem",
+       "ipa": "aj mej"
+      },
+      {
+       "id": "v.11",
+       "en": "you may",
+       "lv": "ty smieš",
+       "ipa": "jú mej"
+      },
+      {
+       "id": "v.12",
+       "en": "he may",
+       "lv": "on smie",
+       "ipa": "hí mej"
+      },
+      {
+       "id": "v.13",
+       "en": "she may",
+       "lv": "ona smie",
+       "ipa": "ší mej"
+      },
+      {
+       "id": "v.14",
+       "en": "we may",
+       "lv": "my smieme",
+       "ipa": "wí mej"
+      },
+      {
+       "id": "v.15",
+       "en": "you may",
+       "lv": "vy smiete",
+       "ipa": "jú mej"
+      },
+      {
+       "id": "v.16",
+       "en": "they may",
+       "lv": "oni / ony smú",
+       "ipa": "dhej mej"
+      },
+      {
+       "id": "v.43",
+       "en": "must not",
+       "lv": "nesmieť",
+       "ipa": "mast not"
+      },
+      {
+       "id": "v.17",
+       "en": "not",
+       "lv": "nie, ne-",
+       "ipa": "not"
+      },
+      {
+       "id": "v.18",
+       "en": "the knife",
+       "lv": "nôž",
+       "ipa": "dhe najf"
+      },
+      {
+       "id": "v.19",
+       "en": "the apple",
+       "lv": "jablko",
+       "ipa": "dhí äpl"
+      },
+      {
+       "id": "v.20",
+       "en": "the apples",
+       "lv": "jablká",
+       "ipa": "dhí äplz"
+      },
+      {
+       "id": "v.21",
+       "en": "peel",
+       "lv": "šúpať",
+       "ipa": "píl"
+      },
+      {
+       "id": "v.22",
+       "en": "cut in half",
+       "lv": "rozkrojiť na polovice",
+       "ipa": "kat in háf"
+      },
+      {
+       "id": "v.23",
+       "en": "the pear",
+       "lv": "hruška",
+       "ipa": "dhe pea"
+      },
+      {
+       "id": "v.24",
+       "en": "the pears",
+       "lv": "hrušky",
+       "ipa": "dhe peaz"
+      },
+      {
+       "id": "v.25",
+       "en": "the plum",
+       "lv": "slivka",
+       "ipa": "dhe plam"
+      },
+      {
+       "id": "v.26",
+       "en": "the plums",
+       "lv": "slivky",
+       "ipa": "dhe plamz"
+      },
+      {
+       "id": "v.27",
+       "en": "the cherry",
+       "lv": "čerešňa",
+       "ipa": "dhe ČEri"
+      },
+      {
+       "id": "v.28",
+       "en": "the cherries",
+       "lv": "čerešne",
+       "ipa": "dhe ČEriz"
+      },
+      {
+       "id": "v.29",
+       "en": "I like eating",
+       "lv": "rád jem",
+       "ipa": "aj lajk ÍTyng"
+      },
+      {
+       "id": "v.30",
+       "en": "ripe",
+       "lv": "zrelý, zrelá",
+       "ipa": "rajp"
+      },
+      {
+       "id": "v.31",
+       "en": "unripe, not ripe",
+       "lv": "nezrelý, nedozretý",
+       "ipa": "anRAJP, not rajp"
+      },
+      {
+       "id": "v.32",
+       "en": "take",
+       "lv": "brať",
+       "ipa": "tejk"
+      },
+      {
+       "id": "v.33",
+       "en": "I take",
+       "lv": "ja beriem",
+       "ipa": "aj tejk"
+      },
+      {
+       "id": "v.34",
+       "en": "you take",
+       "lv": "ty berieš",
+       "ipa": "jú tejk"
+      },
+      {
+       "id": "v.35",
+       "en": "he takes",
+       "lv": "on berie",
+       "ipa": "hí tejks"
+      },
+      {
+       "id": "v.36",
+       "en": "eat",
+       "lv": "jesť",
+       "ipa": "ít"
+      },
+      {
+       "id": "v.37",
+       "en": "I eat",
+       "lv": "ja jem",
+       "ipa": "aj ít"
+      },
+      {
+       "id": "v.38",
+       "en": "you eat",
+       "lv": "ty ješ",
+       "ipa": "jú ít"
+      },
+      {
+       "id": "v.39",
+       "en": "he eats",
+       "lv": "on je",
+       "ipa": "hí íts"
+      },
+      {
+       "id": "v.40",
+       "en": "we eat",
+       "lv": "my jeme",
+       "ipa": "wí ít"
+      },
+      {
+       "id": "v.41",
+       "en": "you eat",
+       "lv": "vy jete",
+       "ipa": "jú ít"
+      },
+      {
+       "id": "v.42",
+       "en": "they eat",
+       "lv": "oni / ony jedia",
+       "ipa": "dhej ít"
+      },
+      {
+       "id": "v.44",
+       "en": "taste",
+       "lv": "chutiť (o chuti jedla)",
+       "ipa": "tejst"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "*should* — mal by (povinnosť)",
+     "id": "g-should",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "*should* + základný tvar slovesa znamená „mal by, mala by“ v zmysle povinnosti alebo rady: treba to urobiť, lebo sa to patrí alebo je to správne. Je to miernejšie ako „musieť“."
+      },
+      {
+       "id": "g1.2",
+       "lv": "Po *should* nie je *to*: *You should eat.* — Mal by si jesť."
+      }
+     ]
+    },
+    {
+     "title": "Porovnanie",
+     "id": "g-salid",
+     "items": [
+      {
+       "id": "g2.1",
+       "en": "have to",
+       "lv": "musieť z nevyhnutnosti"
+      },
+      {
+       "id": "g2.2",
+       "en": "should",
+       "lv": "mal by (niečo urobiť) v zmysle povinnosti"
+      },
+      {
+       "id": "g2.3",
+       "en": "I have to study.",
+       "lv": "Musím sa učiť, lebo je to nevyhnutné."
+      },
+      {
+       "id": "g2.4",
+       "en": "I should study.",
+       "lv": "Mal by som sa učiť, lebo je to moja povinnosť."
+      }
+     ]
+    },
+    {
+     "title": "Tvary *should*",
+     "id": "g-shouldf",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "*should* je vo všetkých osobách rovnaké. Po *he* a *she* nemá koncovku -s."
+      },
+      {
+       "id": "g3.1",
+       "en": "I should",
+       "lv": "ja by som mal (niečo urobiť)"
+      },
+      {
+       "id": "g3.2",
+       "en": "you should",
+       "lv": "ty by si mal (niečo urobiť)"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she should",
+       "lv": "on by mal / ona by mala (niečo urobiť)"
+      },
+      {
+       "id": "g3.4",
+       "en": "we should",
+       "lv": "my by sme mali (niečo urobiť)"
+      },
+      {
+       "id": "g3.5",
+       "en": "you should",
+       "lv": "vy by ste mali (niečo urobiť)"
+      },
+      {
+       "id": "g3.6",
+       "en": "they should",
+       "lv": "oni / ony by mali (niečo urobiť)"
+      },
+      {
+       "id": "g3.7",
+       "lv": "V zápore sa pridáva *not*, v otázke sa *should* dáva na začiatok. *do* netreba: *You should not eat.* — Nemal by si jesť. *Should I eat?* — Mal by som jesť?"
+      }
+     ]
+    },
+    {
+     "title": "*may* — smieť",
+     "id": "g-may",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Aj *may* je vo všetkých osobách rovnaké a nie je po ňom *to*. V rozhovore sa často hovorí aj *can*: *Can I eat?* — Môžem jesť? *may* znie zdvorilejšie."
+      },
+      {
+       "id": "g4.1",
+       "en": "I may",
+       "lv": "ja smiem"
+      },
+      {
+       "id": "g4.2",
+       "en": "you may",
+       "lv": "ty smieš"
+      },
+      {
+       "id": "g4.3",
+       "en": "he / she may",
+       "lv": "on / ona smie"
+      },
+      {
+       "id": "g4.4",
+       "en": "we may",
+       "lv": "my smieme"
+      },
+      {
+       "id": "g4.5",
+       "en": "you may",
+       "lv": "vy smiete"
+      },
+      {
+       "id": "g4.6",
+       "en": "they may",
+       "lv": "oni / ony smú"
+      }
+     ]
+    },
+    {
+     "title": "Nesmie sa — *must not*",
+     "id": "g-mustnot",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "„Nesmie“ je po anglicky *must not*. V rozhovore sa často hovorí aj *can't*. Aj *may not* je správne, ale dá sa chápať aj ako „možno nie“."
+      },
+      {
+       "id": "g5.2",
+       "en": "You must not eat the cherries.",
+       "lv": "Nesmieš jesť čerešne."
+      },
+      {
+       "id": "g5.3",
+       "en": "You should not eat the cherries.",
+       "lv": "Nemal by si jesť čerešne."
+      },
+      {
+       "id": "g5.4",
+       "en": "You do not have to eat the cherries.",
+       "lv": "Nemusíš jesť čerešne (môžeš ich aj nechať)."
+      }
+     ]
+    },
+    {
+     "title": "*eat* — jesť",
+     "id": "g-eat",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "*eat* je bežné sloveso: po *he* a *she* sa pridáva -s."
+      },
+      {
+       "id": "g6.1",
+       "en": "I eat",
+       "lv": "ja jem"
+      },
+      {
+       "id": "g6.2",
+       "en": "you eat",
+       "lv": "ty ješ"
+      },
+      {
+       "id": "g6.3",
+       "en": "he / she eats",
+       "lv": "on / ona je"
+      },
+      {
+       "id": "g6.4",
+       "en": "we eat",
+       "lv": "my jeme"
+      },
+      {
+       "id": "g6.5",
+       "en": "you eat",
+       "lv": "vy jete"
+      },
+      {
+       "id": "g6.6",
+       "en": "they eat",
+       "lv": "oni / ony jedia"
+      }
+     ]
+    },
+    {
+     "title": "Rád",
+     "id": "g-like",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Namiesto slovenského „rád“ sa po anglicky hovorí *like* + sloveso s -ing. Dá sa povedať aj *like to eat*."
+      },
+      {
+       "id": "g7.2",
+       "en": "I like eating cherries.",
+       "lv": "Rád jem čerešne."
+      },
+      {
+       "id": "g7.3",
+       "en": "The children like eating pears.",
+       "lv": "Deti rady jedia hrušky."
+      }
+     ]
+    },
+    {
+     "title": "*cut in half*",
+     "id": "g-half",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "„Rozkrojiť na polovice“ je po anglicky *cut in half*. To, čo krájame, sa dáva hneď za *cut*. Ak jablko nechceme menovať znova, povieme *it*: *cut it in half*."
+      },
+      {
+       "id": "g8.2",
+       "en": "I cut the apple in half.",
+       "lv": "Krájam jablko na polovice."
+      },
+      {
+       "id": "g8.3",
+       "en": "I may cut it in half.",
+       "lv": "Smiem ho rozkrojiť na polovice."
+      }
+     ]
+    },
+    {
+     "title": "*some* a *any*",
+     "id": "g-some",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Niekoľko, trochu — v kladnej vete *some*, v otázke a zápore zvyčajne *any*."
+      },
+      {
+       "id": "g9.2",
+       "en": "There are some pears here.",
+       "lv": "Je tu niekoľko hrušiek."
+      },
+      {
+       "id": "g9.3",
+       "en": "Are there any plums here?",
+       "lv": "Sú tu slivky?"
+      },
+      {
+       "id": "g9.4",
+       "en": "There are not any cherries here.",
+       "lv": "Nie sú tu čerešne."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Výslovnosť",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "V slove *should* sa písmeno l nevyslovuje: *should* (šud)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Na začiatku slova sa kn vyslovuje ako n: *knife* (najf)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Písmená ea môžu znieť rôzne: *eat* (ít), ale *pear* (pea)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Písmená ch zvyčajne znejú ako slovenské č: *cherry* (ČEri)."
+      },
+      {
+       "id": "i.5",
+       "lv": "V slove *half* sa písmeno l nevyslovuje: *half* (háf)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Prelož",
+   "intro": "Povedz po anglicky. Na kartičke sa potom ukáže odpoveď.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kto je zdravý, kto smie pracovať?",
+       "en": "Who is healthy and who may work?",
+       "also": [
+        "Who is healthy and who can work?",
+        "Who is healthy, who may work?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Frank je zdravý, smie pracovať.",
+       "en": "Frank is healthy; he may work.",
+       "also": [
+        "Frank is healthy; he can work.",
+        "Frank is healthy, he may work."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Smie starý otec pracovať?",
+       "en": "May Grandfather work?",
+       "also": [
+        "Can Grandfather work?",
+        "May the grandfather work?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Nie, starý otec nesmie pracovať, lebo je chorý.",
+       "en": "No, Grandfather must not work because he is ill.",
+       "also": [
+        "No, Grandfather mustn't work because he's ill.",
+        "No, Grandfather may not work because he is ill.",
+        "No, the grandfather must not work because he is ill.",
+        "No, Grandfather can't work because he's ill.",
+        "No, Grandfather cannot work because he is ill."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Mama, smiem jesť slivky?",
+       "en": "Mum, may I eat the plums?",
+       "also": [
+        "Mum, can I eat the plums?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Nie, slivky by si nemal jesť, sú nezrelé.",
+       "en": "No, you should not eat the plums; they are unripe.",
+       "also": [
+        "No, you shouldn't eat the plums; they're unripe.",
+        "No, you should not eat the plums; they are not ripe."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Ješ jablko alebo hrušku?",
+       "en": "Are you eating an apple or a pear?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Jem hrušku.",
+       "en": "I am eating a pear.",
+       "also": [
+        "I'm eating a pear."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Ako chutí hruška?",
+       "en": "How does the pear taste?",
+       "also": [
+        "What does the pear taste like?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Hruška chutí veľmi dobre.",
+       "en": "The pear tastes very good."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kto sa musí učiť?",
+       "en": "Who has to study?",
+       "also": [
+        "Who must study?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Žiak sa musí učiť.",
+       "en": "The pupil has to study.",
+       "also": [
+        "The pupil must study."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Chce napredovať?",
+       "en": "Does he want to make progress?",
+       "also": [
+        "Does he want to get ahead?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Áno, chce napredovať.",
+       "en": "Yes, he wants to make progress.",
+       "also": [
+        "Yes, he wants to get ahead."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Smie dieťa brať nôž?",
+       "en": "May the child take the knife?",
+       "also": [
+        "Can the child take the knife?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Dieťa by nemalo brať nôž, lebo nôž je ostrý.",
+       "en": "The child should not take the knife because the knife is sharp.",
+       "also": [
+        "The child shouldn't take the knife because the knife is sharp."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

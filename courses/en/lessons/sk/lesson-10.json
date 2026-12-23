@@ -1,0 +1,780 @@
+{
+ "id": "lesson10",
+ "title": "Lekcia 10",
+ "subtitle": "be, can, zdravie, vek a povolania",
+ "intro": "Desiata lekcia: be, can, tvary rozkazu, zdravie, vek a povolania.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialógy / vety",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I am healthy.",
+       "lv": "Ja som zdravý."
+      },
+      {
+       "id": "d.2",
+       "en": "You are healthy.",
+       "lv": "Ty si zdravý."
+      },
+      {
+       "id": "d.3",
+       "en": "He is healthy.",
+       "lv": "On je zdravý."
+      },
+      {
+       "id": "d.4",
+       "en": "She is healthy.",
+       "lv": "Ona je zdravá."
+      },
+      {
+       "id": "d.5",
+       "en": "The child is healthy.",
+       "lv": "Dieťa je zdravé."
+      },
+      {
+       "id": "d.6",
+       "en": "We are healthy.",
+       "lv": "My sme zdraví."
+      },
+      {
+       "id": "d.7",
+       "en": "You are healthy.",
+       "lv": "Vy ste zdraví."
+      },
+      {
+       "id": "d.8",
+       "en": "They are healthy.",
+       "lv": "Oni sú zdraví."
+      },
+      {
+       "id": "d.9",
+       "en": "I can work.",
+       "lv": "Ja môžem pracovať."
+      },
+      {
+       "id": "d.10",
+       "en": "You can work.",
+       "lv": "Ty môžeš pracovať."
+      },
+      {
+       "id": "d.11",
+       "en": "He can work.",
+       "lv": "On môže pracovať."
+      },
+      {
+       "id": "d.12",
+       "en": "She can work.",
+       "lv": "Ona môže pracovať."
+      },
+      {
+       "id": "d.13",
+       "en": "The child can work.",
+       "lv": "Dieťa môže pracovať."
+      },
+      {
+       "id": "d.14",
+       "en": "We can work.",
+       "lv": "My môžeme pracovať."
+      },
+      {
+       "id": "d.15",
+       "en": "You can work.",
+       "lv": "Vy môžete pracovať."
+      },
+      {
+       "id": "d.16",
+       "en": "They can work.",
+       "lv": "Oni môžu pracovať."
+      },
+      {
+       "id": "d.17",
+       "en": "Oscar, stay healthy!",
+       "lv": "Oscar, buď zdravý!"
+      },
+      {
+       "id": "d.18",
+       "en": "Oscar and Frank, stay healthy!",
+       "lv": "Oscar a Frank, buďte zdraví!"
+      },
+      {
+       "id": "d.19",
+       "en": "Mrs Miller, stay healthy!",
+       "lv": "Pani Miller, buďte zdravá!"
+      },
+      {
+       "id": "d.20",
+       "en": "I am a boy.",
+       "lv": "Som chlapec."
+      },
+      {
+       "id": "d.21",
+       "en": "You are a girl.",
+       "lv": "Si dievča."
+      },
+      {
+       "id": "d.22",
+       "en": "He is a pupil.",
+       "lv": "On je žiak."
+      },
+      {
+       "id": "d.23",
+       "en": "She is a pupil.",
+       "lv": "Ona je žiačka."
+      },
+      {
+       "id": "d.24",
+       "en": "What is the teacher? The teacher is a man.",
+       "lv": "Čo je učiteľ? Učiteľ je muž."
+      },
+      {
+       "id": "d.25",
+       "en": "Who is a man? The teacher is a man.",
+       "lv": "Kto je muž? Učiteľ je muž."
+      },
+      {
+       "id": "d.26",
+       "en": "What is the teacher? The teacher is a woman.",
+       "lv": "Čo je učiteľka? Učiteľka je žena."
+      },
+      {
+       "id": "d.27",
+       "en": "Who is a woman? The teacher is a woman.",
+       "lv": "Kto je žena? Učiteľka je žena."
+      },
+      {
+       "id": "d.28",
+       "en": "Who is healthy? I am healthy. We are healthy.",
+       "lv": "Kto je zdravý? Ja som zdravý. My sme zdraví."
+      },
+      {
+       "id": "d.29",
+       "en": "Is Grandfather healthy? No, Grandfather is ill. He cannot work.",
+       "lv": "Je starý otec zdravý? Nie, starý otec je chorý. Nemôže pracovať."
+      },
+      {
+       "id": "d.30",
+       "en": "Grandmother is healthy. She can work.",
+       "lv": "Stará mama je zdravá. Môže pracovať."
+      },
+      {
+       "id": "d.31",
+       "en": "Jack and Frank, are you healthy? Yes, we are healthy. We can study hard.",
+       "lv": "Jack a Frank, ste zdraví? Áno, sme zdraví. Môžeme sa usilovne učiť."
+      },
+      {
+       "id": "d.32",
+       "en": "All the children are healthy. They can study hard.",
+       "lv": "Všetky deti sú zdravé. Môžu sa usilovne učiť."
+      },
+      {
+       "id": "d.33",
+       "en": "Adam, how old are you? I am ten years old.",
+       "lv": "Adam, koľko máš rokov? Mám desať rokov."
+      },
+      {
+       "id": "d.34",
+       "en": "How old is Anna? Anna is eight years old.",
+       "lv": "Koľko rokov má Anna? Anna má osem rokov."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Slová",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "healthy",
+       "lv": "zdravý",
+       "ipa": "HELthi"
+      },
+      {
+       "id": "v.2",
+       "en": "I am healthy",
+       "lv": "ja som zdravý",
+       "ipa": "aj äm HELthi"
+      },
+      {
+       "id": "v.3",
+       "en": "you are",
+       "lv": "ty si",
+       "ipa": "jú á"
+      },
+      {
+       "id": "v.4",
+       "en": "we are",
+       "lv": "my sme",
+       "ipa": "wí á"
+      },
+      {
+       "id": "v.5",
+       "en": "you are",
+       "lv": "vy ste",
+       "ipa": "jú á"
+      },
+      {
+       "id": "v.6",
+       "en": "can",
+       "lv": "môcť",
+       "ipa": "kän"
+      },
+      {
+       "id": "v.7",
+       "en": "I can",
+       "lv": "ja môžem",
+       "ipa": "aj kän"
+      },
+      {
+       "id": "v.8",
+       "en": "you can",
+       "lv": "ty môžeš",
+       "ipa": "jú kän"
+      },
+      {
+       "id": "v.9",
+       "en": "he can",
+       "lv": "on môže",
+       "ipa": "hí kän"
+      },
+      {
+       "id": "v.10",
+       "en": "we can",
+       "lv": "my môžeme",
+       "ipa": "wí kän"
+      },
+      {
+       "id": "v.11",
+       "en": "you can",
+       "lv": "vy môžete",
+       "ipa": "jú kän"
+      },
+      {
+       "id": "v.12",
+       "en": "they can",
+       "lv": "oni môžu",
+       "ipa": "dhej kän"
+      },
+      {
+       "id": "v.12a",
+       "en": "he cannot",
+       "lv": "on nemôže",
+       "ipa": "hí KÄnot"
+      },
+      {
+       "id": "v.13",
+       "en": "stay healthy!",
+       "lv": "buď zdravý!",
+       "ipa": "stej HELthi"
+      },
+      {
+       "id": "v.14",
+       "en": "stay healthy!",
+       "lv": "buďte zdraví!",
+       "ipa": "stej HELthi"
+      },
+      {
+       "id": "v.15",
+       "en": "stay healthy!",
+       "lv": "buďte zdravý! (zdvorilo)",
+       "ipa": "stej HELthi"
+      },
+      {
+       "id": "v.16",
+       "en": "the boy",
+       "lv": "chlapec",
+       "ipa": "dhe boj"
+      },
+      {
+       "id": "v.17",
+       "en": "the man",
+       "lv": "muž",
+       "ipa": "dhe män"
+      },
+      {
+       "id": "v.18",
+       "en": "the woman",
+       "lv": "žena",
+       "ipa": "dhe WUmen"
+      },
+      {
+       "id": "v.19",
+       "en": "the grandfather",
+       "lv": "starý otec",
+       "ipa": "dhe GRÄNfádha"
+      },
+      {
+       "id": "v.20",
+       "en": "the grandmother",
+       "lv": "stará mama",
+       "ipa": "dhe GRÄNmadha"
+      },
+      {
+       "id": "v.20a",
+       "lv": "Ak sa *Grandfather* alebo *Grandmother* používa ako meno člena vlastnej rodiny, člen sa nepíše a slovo sa začína veľkým písmenom: *Grandfather is old.* — Starý otec je starý."
+      },
+      {
+       "id": "v.21",
+       "en": "ill",
+       "lv": "chorý",
+       "ipa": "il"
+      },
+      {
+       "id": "v.22",
+       "en": "hard-working",
+       "lv": "usilovný, pracovitý",
+       "ipa": "hád WÉking"
+      },
+      {
+       "id": "v.23",
+       "en": "hard",
+       "lv": "usilovne",
+       "ipa": "hád"
+      },
+      {
+       "id": "v.24",
+       "en": "study",
+       "lv": "učiť sa",
+       "ipa": "STAdy"
+      },
+      {
+       "id": "v.25",
+       "en": "old",
+       "lv": "starý",
+       "ipa": "ould"
+      },
+      {
+       "id": "v.26",
+       "en": "the year",
+       "lv": "rok",
+       "ipa": "dhe jia"
+      },
+      {
+       "id": "v.27",
+       "en": "the years",
+       "lv": "roky",
+       "ipa": "dhe jiaz"
+      },
+      {
+       "id": "v.28",
+       "en": "how old are you?",
+       "lv": "koľko máš rokov?",
+       "ipa": "hau ould á jú"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Výslovnosť",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Uprostred vety sa *can* vyslovuje slabo, takmer (ken): *I can work.* Zápor *can't* sa vyslovuje zreteľne a dlho: (kánt)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Písmená th majú dve výslovnosti: bez hlasu v slove *healthy* (HELthi) a s hlasom v slove *grandfather* (GRÄNfádha). Špička jazyka je v oboch prípadoch pri horných zuboch."
+      },
+      {
+       "id": "i.3",
+       "lv": "V slove *woman* sa písmeno o vyslovuje ako krátke u: (WUmen). Množné číslo je *women* (WImin) — ženy."
+      },
+      {
+       "id": "i.4",
+       "lv": "Písmeno y sa na konci dlhších slov zvyčajne vyslovuje ako i: *healthy* (HELthi), *study* (STAdy), *very* (VEri)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "*be* — byť",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Slovenskému „byť“ zodpovedá v angličtine jediné sloveso *be*. Používa sa všade: kto alebo čo niekto je, aký je a kde je. *be* sa časuje nepravidelne, preto sa jeho tvary treba dobre naučiť. Sloveso sa nesmie vynechať: *He is ill.* — Je chorý."
+      }
+     ]
+    },
+    {
+     "title": "*be* — prítomný čas",
+     "id": "g-ser",
+     "items": [
+      {
+       "id": "g2.1",
+       "en": "I am",
+       "lv": "ja som"
+      },
+      {
+       "id": "g2.2",
+       "en": "you are",
+       "lv": "ty si"
+      },
+      {
+       "id": "g2.3",
+       "en": "he / she is",
+       "lv": "on / ona je"
+      },
+      {
+       "id": "g2.4",
+       "en": "we are",
+       "lv": "my sme"
+      },
+      {
+       "id": "g2.5",
+       "en": "you are",
+       "lv": "vy ste"
+      },
+      {
+       "id": "g2.6",
+       "en": "they are",
+       "lv": "oni / ony sú"
+      }
+     ]
+    },
+    {
+     "title": "*be* — zápor",
+     "id": "g-estar",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Za *am*, *is* alebo *are* sa dáva *not*. V zátvorkách je krátky tvar, ktorý sa používa v rozhovore."
+      },
+      {
+       "id": "g3.2",
+       "en": "I am not (I'm not)",
+       "lv": "ja nie som"
+      },
+      {
+       "id": "g3.3",
+       "en": "you are not (you aren't)",
+       "lv": "ty nie si"
+      },
+      {
+       "id": "g3.4",
+       "en": "he / she is not (he / she isn't)",
+       "lv": "on / ona nie je"
+      },
+      {
+       "id": "g3.5",
+       "en": "we are not (we aren't)",
+       "lv": "my nie sme"
+      },
+      {
+       "id": "g3.6",
+       "en": "you are not (you aren't)",
+       "lv": "vy nie ste"
+      },
+      {
+       "id": "g3.7",
+       "en": "they are not (they aren't)",
+       "lv": "oni / ony nie sú"
+      }
+     ]
+    },
+    {
+     "title": "*be* — rozkaz",
+     "id": "g-imp",
+     "items": [
+      {
+       "id": "g4.1",
+       "en": "Be good!",
+       "lv": "Buď poslušný! Buďte poslušní!"
+      },
+      {
+       "id": "g4.2",
+       "lv": "Pre želanie „buď zdravý!“ sa v angličtine dobre hodí sloveso *stay* (zostať): *Stay healthy!*"
+      }
+     ]
+    },
+    {
+     "title": "*can* — môcť",
+     "id": "g-poder",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "*can* je pre všetky osoby rovnaké: po *he* a *she* nemá koncovku -s. Za *can* nasleduje základný tvar slovesa bez *to*."
+      },
+      {
+       "id": "g5.2",
+       "en": "I can",
+       "lv": "ja môžem"
+      },
+      {
+       "id": "g5.3",
+       "en": "you can",
+       "lv": "ty môžeš"
+      },
+      {
+       "id": "g5.4",
+       "en": "he / she can",
+       "lv": "on / ona môže"
+      },
+      {
+       "id": "g5.5",
+       "en": "we can",
+       "lv": "my môžeme"
+      },
+      {
+       "id": "g5.6",
+       "en": "you can",
+       "lv": "vy môžete"
+      },
+      {
+       "id": "g5.7",
+       "en": "they can",
+       "lv": "oni / ony môžu"
+      },
+      {
+       "id": "g5.8",
+       "lv": "Zápor je *cannot* (píše sa spolu), v rozhovore *can't*. V otázke sa *can* dáva pred osobu, *do* netreba."
+      },
+      {
+       "id": "g5.9",
+       "en": "He cannot work. Can he work?",
+       "lv": "Nemôže pracovať. Môže pracovať?"
+      }
+     ]
+    },
+    {
+     "title": "Vek",
+     "id": "g-age",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Po slovensky hovoríme „mám desať rokov“, ale po anglicky sa pri veku používa *be*, nie *have*: *I am ten years old.* Krátko sa dá povedať aj *I am ten.*"
+      },
+      {
+       "id": "g6.2",
+       "en": "How old are you?",
+       "lv": "Koľko máš rokov?"
+      },
+      {
+       "id": "g6.3",
+       "en": "He is one year old.",
+       "lv": "Má jeden rok."
+      }
+     ]
+    },
+    {
+     "title": "Povolania s *a* alebo *an*",
+     "id": "g-jobs",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Ak hovoríme, aké má niekto povolanie, pred slovom v jednotnom čísle treba *a* alebo *an*. V množnom čísle člen nie je."
+      },
+      {
+       "id": "g7.2",
+       "en": "He is a worker. She is a teacher.",
+       "lv": "On je robotník. Ona je učiteľka."
+      },
+      {
+       "id": "g7.3",
+       "en": "She is an engineer.",
+       "lv": "Je inžinierka."
+      },
+      {
+       "id": "g7.4",
+       "en": "They are bakers.",
+       "lv": "Sú pekári."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Prelož",
+   "intro": "Povedz po anglicky. Na kartičke sa potom ukáže odpoveď.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Si zdravý?",
+       "en": "Are you healthy?",
+       "also": [
+        "Are you well?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Áno, som zdravý.",
+       "en": "Yes, I am healthy.",
+       "also": [
+        "Yes, I'm healthy.",
+        "Yes, I am well.",
+        "Yes, I'm well."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Je Paul zdravý?",
+       "en": "Is Paul healthy?",
+       "also": [
+        "Is Paul well?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Nie, Paul nie je zdravý, je chorý.",
+       "en": "No, Paul is not healthy; he is ill.",
+       "also": [
+        "No, Paul isn't healthy; he's ill.",
+        "No, Paul is not well; he is ill.",
+        "No, Paul isn't well; he's ill."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Môže pracovať?",
+       "en": "Can he work?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Nie, nemôže pracovať.",
+       "en": "No, he cannot work.",
+       "also": [
+        "No, he can't work."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Je starý otec starý?",
+       "en": "Is Grandfather old?",
+       "also": [
+        "Is the grandfather old?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Áno, je veľmi starý.",
+       "en": "Yes, he is very old.",
+       "also": [
+        "Yes, he's very old."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Starý otec a stará mama sú veľmi starí.",
+       "en": "Grandfather and Grandmother are very old.",
+       "also": [
+        "The grandfather and the grandmother are very old."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Koľko rokov má Adam?",
+       "en": "How old is Adam?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Adam má deväť rokov.",
+       "en": "Adam is nine years old.",
+       "also": [
+        "Adam is nine."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Kto si?",
+       "en": "Who are you?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Som muž.",
+       "en": "I am a man.",
+       "also": [
+        "I'm a man."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Je učiteľ?",
+       "en": "Is he a teacher?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Nie, je robotník.",
+       "en": "No, he is a worker.",
+       "also": [
+        "No, he's a worker."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Čo je učiteľ?",
+       "en": "What is the teacher?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Učiteľ je muž.",
+       "en": "The teacher is a man."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Čo je učiteľka?",
+       "en": "What is the teacher?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Učiteľka je žena.",
+       "en": "The teacher is a woman."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Kto môže pracovať?",
+       "en": "Who can work?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Všetci môžeme pracovať.",
+       "en": "We can all work.",
+       "also": [
+        "We all can work.",
+        "All of us can work."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

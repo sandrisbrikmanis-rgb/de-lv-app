@@ -1,0 +1,864 @@
+{
+ "id": "lesson17",
+ "title": "Lekcia 17",
+ "subtitle": "with, what … with? / who … with?, again",
+ "intro": "Sedemnásta lekcia: with (s), what … with? / who … with? (čím? / s kým?), with me / with you a again (opäť).",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Text / Čítanie",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "The boy has a spade.",
+       "lv": "Chlapec má rýľ."
+      },
+      {
+       "id": "d.2",
+       "en": "He wants to dig a hole.",
+       "lv": "Chce vykopať jamu."
+      },
+      {
+       "id": "d.3",
+       "en": "What is he digging the hole with?",
+       "lv": "Čím kope jamu?"
+      },
+      {
+       "id": "d.4",
+       "en": "He is digging the hole with the spade.",
+       "lv": "Kope jamu rýľom."
+      },
+      {
+       "id": "d.5",
+       "en": "The girl has a ball.",
+       "lv": "Dievča má loptu."
+      },
+      {
+       "id": "d.6",
+       "en": "The girl is playing with the ball.",
+       "lv": "Dievča sa hrá s loptou."
+      },
+      {
+       "id": "d.7",
+       "en": "She is throwing the ball.",
+       "lv": "Hádže loptu."
+      },
+      {
+       "id": "d.8",
+       "en": "What is the girl catching the ball with?",
+       "lv": "Čím chytá dievča loptu?"
+      },
+      {
+       "id": "d.9",
+       "en": "The girl is catching the ball with her hands again.",
+       "lv": "Dievča opäť chytá loptu rukami."
+      },
+      {
+       "id": "d.10",
+       "en": "The caretaker has a broom.",
+       "lv": "Školník má metlu."
+      },
+      {
+       "id": "d.11",
+       "en": "What is he sweeping the floor with?",
+       "lv": "Čím zametá dlážku?"
+      },
+      {
+       "id": "d.12",
+       "en": "He is sweeping the floor with the broom.",
+       "lv": "Zametá dlážku metlou."
+      },
+      {
+       "id": "d.13",
+       "en": "The caretaker has a cloth.",
+       "lv": "Školníčka má handru."
+      },
+      {
+       "id": "d.14",
+       "en": "She is dusting with the cloth.",
+       "lv": "Utiera prach handrou."
+      },
+      {
+       "id": "d.15",
+       "en": "Who is helping the caretaker?",
+       "lv": "Kto pomáha školníčke?"
+      },
+      {
+       "id": "d.16",
+       "en": "The sister is helping the caretaker.",
+       "lv": "Sestra pomáha školníčke."
+      },
+      {
+       "id": "d.17",
+       "en": "The caretaker is thanking the sister.",
+       "lv": "Školníčka ďakuje sestre."
+      },
+      {
+       "id": "d.18",
+       "en": "Who is the brother speaking to?",
+       "lv": "S kým hovorí brat?"
+      },
+      {
+       "id": "d.19",
+       "en": "He is speaking to his friend Paul, to his friend Mary, to the girl.",
+       "lv": "Hovorí s priateľom Paulom, s priateľkou Mary, s dievčaťom."
+      },
+      {
+       "id": "d.20",
+       "en": "He is speaking to his friends and to the girls.",
+       "lv": "Hovorí s priateľmi a priateľkami a s dievčatami."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Slovíčka",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "the spade",
+       "lv": "rýľ",
+       "ipa": "dhe spejd"
+      },
+      {
+       "id": "v.2",
+       "en": "the hole",
+       "lv": "jama",
+       "ipa": "dhe houl"
+      },
+      {
+       "id": "v.3",
+       "en": "dig",
+       "lv": "kopať",
+       "ipa": "dyg"
+      },
+      {
+       "id": "v.4",
+       "en": "what … with?",
+       "lv": "čím? s čím? (o veciach)",
+       "ipa": "wot … widh"
+      },
+      {
+       "id": "v.5",
+       "en": "the ball",
+       "lv": "lopta",
+       "ipa": "dhe ból"
+      },
+      {
+       "id": "v.6",
+       "en": "throw",
+       "lv": "hádzať",
+       "ipa": "throu"
+      },
+      {
+       "id": "v.7",
+       "en": "catch",
+       "lv": "chytať, chytiť",
+       "ipa": "käč"
+      },
+      {
+       "id": "v.8",
+       "en": "catch again",
+       "lv": "opäť chytiť",
+       "ipa": "käč eGEN"
+      },
+      {
+       "id": "v.9",
+       "en": "again",
+       "lv": "opäť",
+       "ipa": "eGEN"
+      },
+      {
+       "id": "v.10",
+       "en": "the caretaker",
+       "lv": "školník",
+       "ipa": "dhe KEAtejka"
+      },
+      {
+       "id": "v.11",
+       "en": "the caretaker",
+       "lv": "školníčka",
+       "ipa": "dhe KEAtejka"
+      },
+      {
+       "id": "v.12",
+       "en": "the broom",
+       "lv": "metla",
+       "ipa": "dhe brúm"
+      },
+      {
+       "id": "v.13",
+       "en": "sweep",
+       "lv": "zametať metlou",
+       "ipa": "swíp"
+      },
+      {
+       "id": "v.14",
+       "en": "the floor",
+       "lv": "dlážka",
+       "ipa": "dhe fló"
+      },
+      {
+       "id": "v.15",
+       "en": "the cloth",
+       "lv": "handra",
+       "ipa": "dhe kloth"
+      },
+      {
+       "id": "v.16",
+       "en": "clean, wipe",
+       "lv": "čistiť, utierať",
+       "ipa": "klýn, wajp"
+      },
+      {
+       "id": "v.17",
+       "en": "dust",
+       "lv": "utierať prach",
+       "ipa": "dast"
+      },
+      {
+       "id": "v.18",
+       "en": "help",
+       "lv": "pomáhať",
+       "ipa": "help"
+      },
+      {
+       "id": "v.19",
+       "en": "thank",
+       "lv": "ďakovať",
+       "ipa": "thänk"
+      },
+      {
+       "id": "v.20",
+       "en": "the friend",
+       "lv": "priateľ",
+       "ipa": "dhe frend"
+      },
+      {
+       "id": "v.21",
+       "en": "the friend",
+       "lv": "priateľka",
+       "ipa": "dhe frend"
+      },
+      {
+       "id": "v.22",
+       "en": "the friends",
+       "lv": "priatelia, priateľky",
+       "ipa": "dhe frendz"
+      },
+      {
+       "id": "v.23",
+       "en": "with",
+       "lv": "s / so",
+       "ipa": "widh"
+      },
+      {
+       "id": "v.24",
+       "en": "who … with?",
+       "lv": "s kým? (o ľuďoch)",
+       "ipa": "hú … widh"
+      },
+      {
+       "id": "v.29",
+       "en": "speak to",
+       "lv": "hovoriť s (niekým)",
+       "ipa": "spík tu"
+      },
+      {
+       "id": "v.25",
+       "en": "the dust",
+       "lv": "prach",
+       "ipa": "dhe dast"
+      },
+      {
+       "id": "v.26",
+       "en": "the brother",
+       "lv": "brat",
+       "ipa": "dhe BRAdha"
+      },
+      {
+       "id": "v.27",
+       "en": "the sister",
+       "lv": "sestra",
+       "ipa": "dhe SISta"
+      },
+      {
+       "id": "v.28",
+       "en": "with me, with you",
+       "lv": "so mnou, s tebou",
+       "ipa": "widh mí, widh jú"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "*with* — s, so",
+     "id": "g-with",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Predložka *with* znamená „s, so“. Používa sa aj pri nástroji, kde slovenčina predložku nemá a stačí jej inštrumentál. Podstatné meno sa po nej nemení: *with the spade* — rýľom, *with the hands* — rukami."
+      }
+     ]
+    },
+    {
+     "title": "*who … with?* / *what … with?*",
+     "id": "g-withq",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Angličtina má dve otázky: *who … with?* — s kým? (o ľuďoch), *what … with?* — čím? s čím? (o veciach). V otázke stojí slovo *with* zvyčajne na konci vety."
+      },
+      {
+       "id": "g2.2",
+       "en": "Who is the brother playing with?",
+       "lv": "S kým sa hrá brat?"
+      },
+      {
+       "id": "g2.3",
+       "en": "What is the boy digging the hole with?",
+       "lv": "Čím kope chlapec jamu?"
+      }
+     ]
+    },
+    {
+     "title": "Hovoriť s niekým — *speak to*",
+     "id": "g-speak",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Po *speak* sa namiesto slovenského „s“ zvyčajne hovorí *to*. Počuť aj *speak with*, najmä v USA."
+      },
+      {
+       "id": "g3.2",
+       "en": "Who is the brother speaking to?",
+       "lv": "S kým hovorí brat?"
+      },
+      {
+       "id": "g3.3",
+       "en": "He is speaking to the girl.",
+       "lv": "Hovorí s dievčaťom."
+      }
+     ]
+    },
+    {
+     "title": "*with* + podstatné meno",
+     "id": "g-withl",
+     "items": [
+      {
+       "id": "g4.1",
+       "en": "with the spade",
+       "lv": "rýľom"
+      },
+      {
+       "id": "g4.2",
+       "en": "with the ball",
+       "lv": "s loptou"
+      },
+      {
+       "id": "g4.3",
+       "en": "with the broom",
+       "lv": "metlou"
+      },
+      {
+       "id": "g4.4",
+       "en": "with the cloth",
+       "lv": "handrou"
+      },
+      {
+       "id": "g4.5",
+       "en": "with my friend",
+       "lv": "s (mojím) priateľom, s (mojou) priateľkou"
+      },
+      {
+       "id": "g4.6",
+       "en": "with my sister",
+       "lv": "s (mojou) sestrou"
+      },
+      {
+       "id": "g4.7",
+       "en": "with my hands",
+       "lv": "(mojimi) rukami"
+      },
+      {
+       "id": "g4.8",
+       "en": "with my friends",
+       "lv": "s (mojimi) priateľmi, s (mojimi) priateľkami"
+      },
+      {
+       "id": "g4.9",
+       "en": "with the girls",
+       "lv": "s dievčatami"
+      },
+      {
+       "id": "g4.10",
+       "lv": "Pred časťami tela a členmi rodiny sa po anglicky zvyčajne povie, čí sú: *my*, *his*, *her*, *our*. Po slovensky sa to nehovorí: *She is catching the ball with her hands.* — Chytá loptu rukami."
+      }
+     ]
+    },
+    {
+     "title": "*with me*, *with you*",
+     "id": "g-withme",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Po *with* sa používajú tie isté tvary ako v 14. lekcii: *me, you, him, her, us, them*."
+      },
+      {
+       "id": "g5.2",
+       "en": "with me",
+       "lv": "so mnou"
+      },
+      {
+       "id": "g5.3",
+       "en": "with you",
+       "lv": "s tebou, s vami"
+      },
+      {
+       "id": "g5.4",
+       "en": "with him, with her",
+       "lv": "s ním, s ňou"
+      },
+      {
+       "id": "g5.5",
+       "en": "with us",
+       "lv": "s nami"
+      },
+      {
+       "id": "g5.6",
+       "en": "with them",
+       "lv": "s nimi"
+      },
+      {
+       "id": "g5.7",
+       "en": "Are you playing with me?",
+       "lv": "Hráš sa so mnou?"
+      },
+      {
+       "id": "g5.8",
+       "en": "Yes, I am playing with you.",
+       "lv": "Áno, hrám sa s tebou."
+      }
+     ]
+    },
+    {
+     "title": "*again* — opäť",
+     "id": "g-again",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "*again* stojí zvyčajne na konci vety. K slovu *catch* sa po *he* a *she* pridáva -es: *catches* (KÄčiz)."
+      },
+      {
+       "id": "g6.1",
+       "en": "I catch the ball again",
+       "lv": "ja opäť chytám loptu"
+      },
+      {
+       "id": "g6.2",
+       "en": "you catch the ball again",
+       "lv": "ty opäť chytáš loptu"
+      },
+      {
+       "id": "g6.3",
+       "en": "he / she catches the ball again",
+       "lv": "on / ona opäť chytá loptu"
+      },
+      {
+       "id": "g6.4",
+       "en": "we catch the ball again",
+       "lv": "my opäť chytáme loptu"
+      },
+      {
+       "id": "g6.5",
+       "en": "you catch the ball again",
+       "lv": "vy opäť chytáte loptu"
+      },
+      {
+       "id": "g6.6",
+       "en": "they catch the ball again",
+       "lv": "oni / ony opäť chytajú loptu"
+      }
+     ]
+    },
+    {
+     "title": "Slovesá s -s a -ing",
+     "id": "g-formas",
+     "items": [
+      {
+       "id": "g7.1",
+       "en": "I throw, you throw, he throws",
+       "lv": "ja hádžem, ty hádžeš, on hádže"
+      },
+      {
+       "id": "g7.2",
+       "en": "I sweep, you sweep, he sweeps",
+       "lv": "ja zametám, ty zametáš, on zametá"
+      },
+      {
+       "id": "g7.3",
+       "en": "dig → he is digging",
+       "lv": "kopať → on (teraz) kope; g sa píše dvakrát"
+      },
+      {
+       "id": "g7.4",
+       "en": "wipe → she is wiping",
+       "lv": "utierať → ona (teraz) utiera; e vypadáva"
+      }
+     ]
+    },
+    {
+     "title": "*sweep* / *wipe* / *dust*",
+     "id": "g-sweep",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Všetky tri slovesá znamenajú čistiť povrch, ale používajú sa rôzne: zametať, utierať, utierať prach."
+      },
+      {
+       "id": "g8.2",
+       "en": "sweep",
+       "lv": "zametať metlou"
+      },
+      {
+       "id": "g8.3",
+       "en": "We are sweeping with the broom.",
+       "lv": "Zametáme metlou."
+      },
+      {
+       "id": "g8.4",
+       "en": "wipe; dust",
+       "lv": "utierať handrou; utierať prach"
+      },
+      {
+       "id": "g8.5",
+       "en": "We are dusting.",
+       "lv": "Utierame prach."
+      },
+      {
+       "id": "g8.6",
+       "en": "We are wiping the board.",
+       "lv": "Utierame tabuľu."
+      }
+     ]
+    },
+    {
+     "title": "Ďakovať a pomáhať",
+     "id": "g-help",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Po *help* a *thank* sa osoba uvádza hneď, bez *to*: *help the brother* — pomáhať bratovi, *thank the sister* — ďakovať sestre."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Výslovnosť",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Písmená th môžu znieť dvojako. S hlasom: *with* (widh), *brother* (BRAdha). Bez hlasu: *throw* (throu), *thank* (thänk)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Na začiatku slova sa wh zvyčajne vyslovuje ako w: *what* (wot), ale *who* sa vyslovuje (hú)."
+      },
+      {
+       "id": "i.3",
+       "lv": "V slove *catch* znejú písmená tch ako č: *catch* (käč)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Písmená ee zvyčajne znejú ako dlhé í: *sweep* (swíp)."
+      },
+      {
+       "id": "i.5",
+       "lv": "V slove *friend* sa písmeno i nevyslovuje: *friend* (frend)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Cvičenie",
+   "intro": "Odpovedz v jednotnom čísle, potom v množnom čísle.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "Who does the farmer see? (the hunter, the miller, the carpenter) → The farmer sees the hunter, the miller, the carpenter. → The farmer sees the hunters, the millers, the carpenters.",
+       "lv": "otázka → jednotné číslo → množné číslo"
+      },
+      {
+       "id": "u.2",
+       "en": "What does the farmer see? (the broom, the spade, the garden) → The farmer sees the broom, the spade, the garden. → The farmer sees the brooms, the spades, the gardens.",
+       "lv": "otázka → jednotné číslo → množné číslo"
+      },
+      {
+       "id": "u.3",
+       "en": "Who is the farmer speaking to? (the cousin, the friend, the girl) → The farmer is speaking to the cousin, to the friend, to the girl. → The farmer is speaking to the cousins, to the friends, to the girls.",
+       "lv": "otázka → jednotné číslo → množné číslo"
+      },
+      {
+       "id": "u.4",
+       "en": "What is the farmer working with? (the spade, this axe, that saw) → The farmer is working with the spade, with this axe, with that saw. → The farmer is working with the spades, with these axes, with those saws.",
+       "lv": "otázka → jednotné číslo → množné číslo"
+      },
+      {
+       "id": "u.5",
+       "en": "Who is the farmer helping? (this carpenter, that woman, the young woman) → The farmer is helping this carpenter, that woman, the young woman. → The farmer is helping these carpenters, those women, the young women.",
+       "lv": "otázka → jednotné číslo → množné číslo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Prelož",
+   "intro": "Povedz po anglicky. Na kartičke sa potom ukáže odpoveď.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Čo je širšie, dvere alebo okno?",
+       "en": "Which is wider, the door or the window?",
+       "also": [
+        "What is wider, the door or the window?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Dvere sú širšie ako okno.",
+       "en": "The door is wider than the window."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Čo utiera dievča?",
+       "en": "What is the girl wiping?",
+       "also": [
+        "What's the girl wiping?",
+        "What is the girl cleaning?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Dievča utiera tabuľu.",
+       "en": "The girl is wiping the board.",
+       "also": [
+        "The girl is cleaning the board."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Čím utiera dievča prach?",
+       "en": "What is the girl dusting with?",
+       "also": [
+        "What's the girl dusting with?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "S kým hovorí dievča?",
+       "en": "Who is the girl speaking to?",
+       "also": [
+        "Who's the girl speaking to?",
+        "Who is the girl talking to?",
+        "Who is the girl speaking with?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Hovorí so záhradníkom.",
+       "en": "She is speaking to the gardener.",
+       "also": [
+        "She's speaking to the gardener.",
+        "She is talking to the gardener.",
+        "She is speaking with the gardener."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Hovorí s priateľom?",
+       "en": "Is she speaking to her friend?",
+       "also": [
+        "Is she speaking to a friend?",
+        "Is she talking to her friend?",
+        "Is she speaking with her friend?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Nie, hovorí s priateľmi.",
+       "en": "No, she is speaking to her friends.",
+       "also": [
+        "No, she's speaking to her friends.",
+        "No, she is talking to her friends.",
+        "No, she is speaking with her friends."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Komu pomáha chlapec?",
+       "en": "Who is the boy helping?",
+       "also": [
+        "Who's the boy helping?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Pomáha záhradníkovi.",
+       "en": "He is helping the gardener.",
+       "also": [
+        "He's helping the gardener."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Čím strihá papier na polovice?",
+       "en": "What is he cutting the paper in half with?",
+       "also": [
+        "What's he cutting the paper in half with?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Strihá papier na polovice nožnicami.",
+       "en": "He is cutting the paper in half with the scissors.",
+       "also": [
+        "He's cutting the paper in half with the scissors.",
+        "He is cutting the paper in half with scissors."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Čím kreslí brat?",
+       "en": "What is the brother drawing with?",
+       "also": [
+        "What's the brother drawing with?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Kreslí ceruzkou a kriedou.",
+       "en": "He is drawing with a pencil and chalk.",
+       "also": [
+        "He's drawing with a pencil and chalk.",
+        "He is drawing with the pencil and the chalk."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Čím držíš rýľ?",
+       "en": "What are you holding the spade with?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Držím rýľ rukou.",
+       "en": "I am holding the spade with my hand.",
+       "also": [
+        "I'm holding the spade with my hand."
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Čím pracujeme?",
+       "en": "What do we work with?",
+       "also": [
+        "What are we working with?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Pracujeme rukami.",
+       "en": "We work with our hands.",
+       "also": [
+        "We are working with our hands."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Čím vidíme?",
+       "en": "What do we see with?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Vidíme očami.",
+       "en": "We see with our eyes."
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Čím počujeme?",
+       "en": "What do we hear with?"
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Počujeme ušami.",
+       "en": "We hear with our ears."
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "S kým ide brat?",
+       "en": "Who is the brother going with?",
+       "also": [
+        "Who's the brother going with?"
+       ]
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "Brat ide s otcom, s matkou, s učiteľom, so strýkom, s tetou a s bratrancom.",
+       "en": "The brother is going with his father, his mother, his teacher, his uncle, his aunt and his cousin.",
+       "also": [
+        "The brother is going with the father, the mother, the teacher, the uncle, the aunt and the cousin."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,545 @@
+{
+ "id": "lesson2",
+ "title": "Lekcia 2",
+ "subtitle": "Dialógy, slová, výslovnosť, gramatika a preklad",
+ "intro": "Druhá lekcia: dialógy, slová, výslovnosť, gramatika a preklad. Opakujú sa tu aj slová z 1. lekcie.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialógy / vety",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Are you playing? No, I am not playing; I am working.",
+       "lv": "Hráš sa? Nie, nehrám sa, pracujem."
+      },
+      {
+       "id": "d.2",
+       "en": "Paul is not asking; he is working.",
+       "lv": "Paul sa nepýta, pracuje."
+      },
+      {
+       "id": "d.3",
+       "en": "Are you working? No, I am not working; I am singing.",
+       "lv": "Pracuješ? Nie, nepracujem, spievam."
+      },
+      {
+       "id": "d.4",
+       "en": "What is Paul doing? He is playing.",
+       "lv": "Čo robí Paul? Hrá sa."
+      },
+      {
+       "id": "d.5",
+       "en": "What is Mary doing? She is singing.",
+       "lv": "Čo robí Mary? Spieva."
+      },
+      {
+       "id": "d.6",
+       "en": "Paul is playing, but Mary is singing.",
+       "lv": "Paul sa hrá, ale Mary spieva."
+      },
+      {
+       "id": "d.7",
+       "en": "Are you singing? No, we are not singing; we are working.",
+       "lv": "Spievate? Nie, nespievame, pracujeme."
+      },
+      {
+       "id": "d.8",
+       "en": "What are Paul and Mary doing? They are asking. They are not answering.",
+       "lv": "Čo robia Paul a Mary? Pýtajú sa. Neodpovedajú."
+      },
+      {
+       "id": "d.9",
+       "en": "Who is working? We are working. We are doing sums and drawing.",
+       "lv": "Kto pracuje? My pracujeme. Počítame a kreslíme."
+      },
+      {
+       "id": "d.10",
+       "en": "They are coming, asking, answering, working, playing, singing and going.",
+       "lv": "Prichádzajú, pýtajú sa, odpovedajú, pracujú, hrajú sa, spievajú a idú."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Slová",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "play",
+       "lv": "hrať sa; hrať",
+       "ipa": "plej"
+      },
+      {
+       "id": "v.2",
+       "en": "no",
+       "lv": "nie",
+       "ipa": "nou"
+      },
+      {
+       "id": "v.3",
+       "en": "not",
+       "lv": "nie, ne-",
+       "ipa": "not"
+      },
+      {
+       "id": "v.4",
+       "en": "work",
+       "lv": "pracovať",
+       "ipa": "wék"
+      },
+      {
+       "id": "v.5",
+       "en": "ask",
+       "lv": "pýtať sa",
+       "ipa": "ásk"
+      },
+      {
+       "id": "v.6",
+       "en": "what is he / she doing?",
+       "lv": "čo robí on / ona?",
+       "ipa": "wot iz hí / ší DÚing"
+      },
+      {
+       "id": "v.7",
+       "en": "what are they doing?",
+       "lv": "čo robia oni / ony?",
+       "ipa": "wot á dhej DÚing"
+      },
+      {
+       "id": "v.8",
+       "en": "but",
+       "lv": "ale",
+       "ipa": "bat"
+      },
+      {
+       "id": "v.9",
+       "en": "answer",
+       "lv": "odpovedať",
+       "ipa": "ÁNsa"
+      },
+      {
+       "id": "v.10",
+       "en": "do sums",
+       "lv": "počítať (príklady)",
+       "ipa": "dú samz"
+      },
+      {
+       "id": "v.11",
+       "en": "draw",
+       "lv": "kresliť",
+       "ipa": "dró"
+      },
+      {
+       "id": "v.12",
+       "en": "Mary",
+       "lv": "Mary",
+       "ipa": "MEAri"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Výslovnosť",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Písmeno r na konci slova a pred spoluhláskou v britskej výslovnosti nepočuť: *work* (wék), *answer* (ÁNsa)."
+      },
+      {
+       "id": "i.2",
+       "lv": "V slove *answer* sa nevyslovuje ani písmeno w. Písmená wh v slove *what* sa vyslovujú ako w: (wot)."
+      },
+      {
+       "id": "i.3",
+       "lv": "V slove *no* znie písmeno o ako ou: (nou). V slove *not* je to krátke o: (not)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Znak dh v zátvorkách je znelá hláska, ktorá sa vyslovuje so špičkou jazyka pri horných zuboch: *they* (dhej)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "1. Koncovky -s a -ing",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Po *he* a *she* je v jednoduchom prítomnom čase koncovka -s: *plays*, *works*, *asks*, *answers*, *draws*. O tom, čo sa deje teraz, hovoríme pomocou *am*, *is* alebo *are* + -ing: *playing*, *working*, *asking*, *answering*, *drawing*, *doing*."
+      }
+     ]
+    },
+    {
+     "title": "*answer* — odpovedať",
+     "id": "g-resp",
+     "items": [
+      {
+       "id": "g2.1",
+       "en": "I answer",
+       "lv": "ja odpovedám"
+      },
+      {
+       "id": "g2.2",
+       "en": "you answer",
+       "lv": "ty odpovedáš"
+      },
+      {
+       "id": "g2.3",
+       "en": "he / she answers",
+       "lv": "on / ona odpovedá"
+      },
+      {
+       "id": "g2.4",
+       "en": "we answer",
+       "lv": "my odpovedáme"
+      },
+      {
+       "id": "g2.5",
+       "en": "you answer",
+       "lv": "vy odpovedáte"
+      },
+      {
+       "id": "g2.6",
+       "en": "they answer",
+       "lv": "oni / ony odpovedajú"
+      }
+     ]
+    },
+    {
+     "title": "*work* — pracovať",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "I work",
+       "lv": "ja pracujem"
+      },
+      {
+       "id": "g3.2",
+       "en": "you work",
+       "lv": "ty pracuješ"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she works",
+       "lv": "on / ona pracuje"
+      },
+      {
+       "id": "g3.4",
+       "en": "we work",
+       "lv": "my pracujeme"
+      },
+      {
+       "id": "g3.5",
+       "en": "you work",
+       "lv": "vy pracujete"
+      },
+      {
+       "id": "g3.6",
+       "en": "they work",
+       "lv": "oni / ony pracujú"
+      }
+     ]
+    },
+    {
+     "title": "*do* — robiť",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Po *he* a *she* sa píše -es: *does*. Mení sa aj výslovnosť: *do* (dú), ale *does* (daz)."
+      },
+      {
+       "id": "g4.1",
+       "en": "I do",
+       "lv": "ja robím"
+      },
+      {
+       "id": "g4.2",
+       "en": "you do",
+       "lv": "ty robíš"
+      },
+      {
+       "id": "g4.3",
+       "en": "he / she does",
+       "lv": "on / ona robí"
+      },
+      {
+       "id": "g4.4",
+       "en": "we do",
+       "lv": "my robíme"
+      },
+      {
+       "id": "g4.5",
+       "en": "you do",
+       "lv": "vy robíte"
+      },
+      {
+       "id": "g4.6",
+       "en": "they do",
+       "lv": "oni / ony robia"
+      }
+     ]
+    },
+    {
+     "title": "*play* — hrať sa",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "Čo sa deje teraz, to vyjadruje tvar s -ing: *I am playing.* Čo sa deje často alebo zvyčajne, to vyjadrujú tvary z tejto tabuľky: *I play.*"
+      },
+      {
+       "id": "g5.1",
+       "en": "I play",
+       "lv": "ja sa hrám"
+      },
+      {
+       "id": "g5.2",
+       "en": "you play",
+       "lv": "ty sa hráš"
+      },
+      {
+       "id": "g5.3",
+       "en": "he / she plays",
+       "lv": "on / ona sa hrá"
+      },
+      {
+       "id": "g5.4",
+       "en": "we play",
+       "lv": "my sa hráme"
+      },
+      {
+       "id": "g5.5",
+       "en": "you play",
+       "lv": "vy sa hráte"
+      },
+      {
+       "id": "g5.6",
+       "en": "they play",
+       "lv": "oni / ony sa hrajú"
+      }
+     ]
+    },
+    {
+     "title": "2. Opytovacie slovo",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Opytovacie slovo, napríklad *what* — čo? alebo *who* — kto?, stojí na začiatku vety. Po *what* nasleduje *am*, *is* alebo *are*, potom osoba a na konci slovo s -ing."
+      },
+      {
+       "id": "g6.2",
+       "en": "What are you doing?",
+       "lv": "Čo robíš?"
+      },
+      {
+       "id": "g6.3",
+       "en": "What is he doing?",
+       "lv": "Čo robí on?"
+      },
+      {
+       "id": "g6.4",
+       "en": "What is she doing?",
+       "lv": "Čo robí ona?"
+      },
+      {
+       "id": "g6.5",
+       "en": "What are they doing?",
+       "lv": "Čo robia oni / ony?"
+      }
+     ]
+    },
+    {
+     "title": "3. Zápor s *not*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Ak je vo vete *am*, *is* alebo *are*, slovo *not* sa dáva hneď za ne."
+      },
+      {
+       "id": "g7.2",
+       "en": "He is not coming.",
+       "lv": "On neprichádza."
+      },
+      {
+       "id": "g7.3",
+       "en": "They are not singing.",
+       "lv": "Nespievajú."
+      },
+      {
+       "id": "g7.4",
+       "lv": "V rozhovore sa používajú krátke tvary: *I'm not*, *he isn't*, *they aren't*."
+      },
+      {
+       "id": "g7.5",
+       "lv": "V jednoduchom prítomnom čase sa hovorí *do not* (krátko *don't*), ale po *he* a *she* — *does not* (krátko *doesn't*). Sloveso je potom bez -s."
+      },
+      {
+       "id": "g7.6",
+       "en": "I do not play.",
+       "lv": "Nehrám sa (zvyčajne sa nehrávam)."
+      },
+      {
+       "id": "g7.7",
+       "en": "He does not play.",
+       "lv": "Nehrá sa (zvyčajne sa nehráva)."
+      },
+      {
+       "id": "g7.8",
+       "lv": "*no* znamená „nie“ ako odpoveď, *not* popiera sloveso ako slovenské „ne-“. V odpovedi sú často obe."
+      },
+      {
+       "id": "g7.9",
+       "en": "No, I am not playing.",
+       "lv": "Nie, nehrám sa."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Prelož",
+   "intro": "Povedz po anglicky, čo sa deje práve teraz. Na kartičke sa potom ukáže odpoveď.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kto sa pýta?",
+       "en": "Who is asking?",
+       "also": [
+        "Who's asking?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Paul sa pýta.",
+       "en": "Paul is asking."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Oni sa pýtajú.",
+       "en": "They are asking.",
+       "also": [
+        "They're asking."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Odpovedá Paul?",
+       "en": "Is Paul answering?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Nie, neodpovedá, pýta sa.",
+       "en": "No, he is not answering; he is asking.",
+       "also": [
+        "No, he isn't answering; he's asking.",
+        "No, he's not answering; he's asking."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Spievajú Paul a Mary?",
+       "en": "Are Paul and Mary singing?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Nie, nespievajú, počítajú.",
+       "en": "No, they are not singing; they are doing sums.",
+       "also": [
+        "No, they aren't singing; they're doing sums.",
+        "No, they're not singing; they're doing sums."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Čo robíš?",
+       "en": "What are you doing?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Stojím a spievam.",
+       "en": "I am standing and singing.",
+       "also": [
+        "I'm standing and singing."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Kreslíte?",
+       "en": "Are you drawing?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Áno, kreslíme, ale Mary sa hrá.",
+       "en": "Yes, we are drawing, but Mary is playing.",
+       "also": [
+        "Yes, we're drawing, but Mary is playing."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Čo robíte?",
+       "en": "What are you doing?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Prichádzame a odpovedáme.",
+       "en": "We are coming and answering.",
+       "also": [
+        "We're coming and answering."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Kto ide?",
+       "en": "Who is going?",
+       "also": [
+        "Who's going?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Ideme.",
+       "en": "We are going.",
+       "also": [
+        "We're going."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

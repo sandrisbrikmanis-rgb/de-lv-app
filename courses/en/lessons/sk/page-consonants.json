@@ -1,0 +1,824 @@
+{
+ "id": "pageConsonants",
+ "title": "Spoluhlásky a spojenia písmen",
+ "subtitle": "th, w, r, h, c, g, j, ch, sh, ph, gh, ng, s, t, x, qu",
+ "intro": "Niektoré anglické spoluhlásky a spojenia písmen znejú inak, ako by Slovák čakal, a niektoré písmená sa nevyslovujú vôbec. Tu sú najdôležitejšie príklady pre začiatočníka.",
+ "sections": [
+  {
+   "key": "th",
+   "title": "th",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "th.0",
+       "lv": "Špičku jazyka prilož k horným zubom a fúkaj vzduch. Neznelú hlásku zapisujeme th, znelú dh. Nevyslovuj s, z, t ani d a zápis th nečítaj ako t a h!"
+      },
+      {
+       "id": "th.1",
+       "en": "thin",
+       "lv": "tenký",
+       "ipa": "thin"
+      },
+      {
+       "id": "th.2",
+       "en": "three",
+       "lv": "tri",
+       "ipa": "thrí"
+      },
+      {
+       "id": "th.3",
+       "en": "mouth",
+       "lv": "ústa",
+       "ipa": "mauth"
+      },
+      {
+       "id": "th.4",
+       "en": "this",
+       "lv": "tento, táto",
+       "ipa": "dhis"
+      },
+      {
+       "id": "th.5",
+       "en": "they",
+       "lv": "oni, ony",
+       "ipa": "dhej"
+      },
+      {
+       "id": "th.6",
+       "en": "mother",
+       "lv": "matka",
+       "ipa": "MAdha"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "w",
+   "title": "w a v",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "w.0",
+       "lv": "w je veľmi krátke u so zaokrúhlenými perami. v znie ako slovenské v v slove „voda“, aj na konci slova. Rozdiel mení význam."
+      },
+      {
+       "id": "w.1",
+       "en": "we",
+       "lv": "my",
+       "ipa": "wí"
+      },
+      {
+       "id": "w.2",
+       "en": "window",
+       "lv": "okno",
+       "ipa": "WINdou"
+      },
+      {
+       "id": "w.3",
+       "en": "what?",
+       "lv": "čo? aký?",
+       "ipa": "wot"
+      },
+      {
+       "id": "w.4",
+       "en": "very",
+       "lv": "veľmi",
+       "ipa": "VEri"
+      },
+      {
+       "id": "w.5",
+       "en": "wine — vine",
+       "lv": "víno — vinič",
+       "ipa": "wajn — vajn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "r",
+   "title": "r",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "r.0",
+       "lv": "Špička jazyka sa približuje k ďasnám, ale nedotýka sa ich a nekmitá. V Británii sa r vyslovuje iba pred samohláskou."
+      },
+      {
+       "id": "r.1",
+       "en": "red",
+       "lv": "červený",
+       "ipa": "red"
+      },
+      {
+       "id": "r.2",
+       "en": "room",
+       "lv": "izba",
+       "ipa": "rúm"
+      },
+      {
+       "id": "r.3",
+       "en": "car",
+       "lv": "auto",
+       "ipa": "ká"
+      },
+      {
+       "id": "r.4",
+       "en": "door",
+       "lv": "dvere",
+       "ipa": "dó"
+      },
+      {
+       "id": "r.5",
+       "en": "work",
+       "lv": "pracovať",
+       "ipa": "wék"
+      },
+      {
+       "id": "r.6",
+       "en": "sister",
+       "lv": "sestra",
+       "ipa": "SISta"
+      },
+      {
+       "id": "r.7",
+       "en": "far — far away",
+       "lv": "ďaleko — veľmi ďaleko, ďaleko preč",
+       "ipa": "fá — fár eWEJ"
+      },
+      {
+       "id": "r.8",
+       "lv": "Ak sa ďalšie slovo začína samohláskou, r znova počuť: *far away*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "h",
+   "title": "h",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "h.0",
+       "lv": "h je ľahký výdych, nie slovenské ch ani znelé slovenské h. V niektorých slovách sa nevyslovuje."
+      },
+      {
+       "id": "h.1",
+       "en": "house",
+       "lv": "dom",
+       "ipa": "haus"
+      },
+      {
+       "id": "h.2",
+       "en": "help",
+       "lv": "pomáhať",
+       "ipa": "help"
+      },
+      {
+       "id": "h.3",
+       "en": "herb",
+       "lv": "bylinka (do jedla)",
+       "ipa": "héb"
+      },
+      {
+       "id": "h.4",
+       "en": "hour",
+       "lv": "hodina",
+       "ipa": "aua"
+      },
+      {
+       "id": "h.5",
+       "en": "honest",
+       "lv": "čestný",
+       "ipa": "Onyst"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "c",
+   "title": "c",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "c.0",
+       "lv": "Pred e, i a y písmeno c zvyčajne znie ako s, inde zvyčajne ako k (o ch pozri osobitne). Ako slovenské c neznie nikdy."
+      },
+      {
+       "id": "c.1",
+       "en": "city",
+       "lv": "mesto",
+       "ipa": "SIty"
+      },
+      {
+       "id": "c.2",
+       "en": "pencil",
+       "lv": "ceruzka",
+       "ipa": "PENsl"
+      },
+      {
+       "id": "c.3",
+       "en": "cat",
+       "lv": "mačka, kocúr",
+       "ipa": "kät"
+      },
+      {
+       "id": "c.4",
+       "en": "cup",
+       "lv": "šálka",
+       "ipa": "kap"
+      },
+      {
+       "id": "c.5",
+       "en": "clean",
+       "lv": "čistý",
+       "ipa": "klýn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "g",
+   "title": "g, j, dge a y",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "g.0",
+       "lv": "g zvyčajne znie ako slovenské g. Pred e, i a y často znie ako dž. j a dge znejú vždy ako dž, ale y na začiatku slova znie ako slovenské j."
+      },
+      {
+       "id": "g.1",
+       "en": "garden",
+       "lv": "záhrada",
+       "ipa": "GÁden"
+      },
+      {
+       "id": "g.2",
+       "en": "page",
+       "lv": "strana (v knihe)",
+       "ipa": "pejdž"
+      },
+      {
+       "id": "g.3",
+       "en": "orange",
+       "lv": "pomaranč",
+       "ipa": "Orindž"
+      },
+      {
+       "id": "g.4",
+       "en": "job",
+       "lv": "práca, zamestnanie",
+       "ipa": "džob"
+      },
+      {
+       "id": "g.5",
+       "en": "bridge",
+       "lv": "most",
+       "ipa": "bridž"
+      },
+      {
+       "id": "g.6",
+       "en": "yes",
+       "lv": "áno",
+       "ipa": "jes"
+      },
+      {
+       "id": "g.7",
+       "en": "young",
+       "lv": "mladý",
+       "ipa": "jang"
+      },
+      {
+       "id": "g.8",
+       "lv": "Výnimky, kde g pred e a i znie ako g: *get* (get), *give* (giv), *girl* (gél)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ch",
+   "title": "ch, tch a sh",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "ch.0",
+       "lv": "ch a tch zvyčajne znejú ako č, sh znie ako š. V niektorých slovách znie ch ako k alebo š."
+      },
+      {
+       "id": "ch.1",
+       "en": "child",
+       "lv": "dieťa",
+       "ipa": "čajld"
+      },
+      {
+       "id": "ch.2",
+       "en": "lunch",
+       "lv": "obed",
+       "ipa": "lanč"
+      },
+      {
+       "id": "ch.3",
+       "en": "watch",
+       "lv": "pozerať sa; náramkové hodinky",
+       "ipa": "woč"
+      },
+      {
+       "id": "ch.4",
+       "en": "shoe",
+       "lv": "topánka",
+       "ipa": "šú"
+      },
+      {
+       "id": "ch.5",
+       "en": "fish",
+       "lv": "ryba",
+       "ipa": "fiš"
+      },
+      {
+       "id": "ch.6",
+       "en": "school",
+       "lv": "škola",
+       "ipa": "skúl"
+      },
+      {
+       "id": "ch.7",
+       "en": "machine",
+       "lv": "stroj, prístroj",
+       "ipa": "meŠÍN"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ph",
+   "title": "ph a gh",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "ph.0",
+       "lv": "ph znie ako f. gh sa zvyčajne nevyslovuje, ale na konci niektorých slov znie ako f."
+      },
+      {
+       "id": "ph.1",
+       "en": "phone",
+       "lv": "telefón",
+       "ipa": "foun"
+      },
+      {
+       "id": "ph.2",
+       "en": "photo",
+       "lv": "fotografia",
+       "ipa": "FOUtou"
+      },
+      {
+       "id": "ph.3",
+       "en": "night",
+       "lv": "noc",
+       "ipa": "najt"
+      },
+      {
+       "id": "ph.4",
+       "en": "daughter",
+       "lv": "dcéra",
+       "ipa": "DÓta"
+      },
+      {
+       "id": "ph.5",
+       "en": "enough",
+       "lv": "dosť",
+       "ipa": "iNAF"
+      },
+      {
+       "id": "ph.6",
+       "en": "laugh",
+       "lv": "smiať sa",
+       "ipa": "láf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "klusie",
+   "title": "Písmená, ktoré sa nevyslovujú",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.1",
+       "en": "knife",
+       "lv": "nôž — k pred n",
+       "ipa": "najf"
+      },
+      {
+       "id": "k.2",
+       "en": "know",
+       "lv": "vedieť — k pred n",
+       "ipa": "nou"
+      },
+      {
+       "id": "k.3",
+       "en": "write",
+       "lv": "písať — w pred r",
+       "ipa": "rajt"
+      },
+      {
+       "id": "k.4",
+       "en": "who?",
+       "lv": "kto? — w",
+       "ipa": "hú"
+      },
+      {
+       "id": "k.5",
+       "en": "climb",
+       "lv": "liezť — b po m",
+       "ipa": "klajm"
+      },
+      {
+       "id": "k.6",
+       "en": "listen",
+       "lv": "počúvať — t",
+       "ipa": "LYsen"
+      },
+      {
+       "id": "k.7",
+       "en": "talk",
+       "lv": "hovoriť, rozprávať — l",
+       "ipa": "tók"
+      },
+      {
+       "id": "k.8",
+       "en": "answer",
+       "lv": "odpovedať; odpoveď — w",
+       "ipa": "ÁNsa"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ng",
+   "title": "ng",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "ng.0",
+       "lv": "ng je na konci slova jedna hláska cez nos, g osobitne nepočuť. Uprostred niektorých slov sa však g vyslovuje."
+      },
+      {
+       "id": "ng.1",
+       "en": "sing",
+       "lv": "spievať",
+       "ipa": "sing"
+      },
+      {
+       "id": "ng.2",
+       "en": "long",
+       "lv": "dlhý",
+       "ipa": "long"
+      },
+      {
+       "id": "ng.3",
+       "en": "singing",
+       "lv": "spievajúc; spievanie",
+       "ipa": "SINGing"
+      },
+      {
+       "id": "ng.4",
+       "en": "finger",
+       "lv": "prst",
+       "ipa": "FINGga"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "s",
+   "title": "s a koncovka -s",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s1.0",
+       "lv": "Na začiatku slova s zvyčajne znie ako slovenské s. Medzi samohláskami a na konci slova často znie ako z, v niektorých slovách ako š alebo ž."
+      },
+      {
+       "id": "s1.1",
+       "en": "sister",
+       "lv": "sestra",
+       "ipa": "SISta"
+      },
+      {
+       "id": "s1.2",
+       "en": "rose",
+       "lv": "ruža",
+       "ipa": "rouz"
+      },
+      {
+       "id": "s1.3",
+       "en": "sugar",
+       "lv": "cukor",
+       "ipa": "ŠUga"
+      },
+      {
+       "id": "s1.4",
+       "en": "television",
+       "lv": "televízia",
+       "ipa": "TElyvižn"
+      }
+     ]
+    },
+    {
+     "title": "Koncovka -s",
+     "items": [
+      {
+       "id": "s2.0",
+       "lv": "Koncovka -s znie ako s po p, t, k, f a th, inde ako z. Po s, z, š, č, ž, dž sa vyslovuje ako samostatná slabika (iz)."
+      },
+      {
+       "id": "s2.1",
+       "en": "books",
+       "lv": "knihy",
+       "ipa": "buks"
+      },
+      {
+       "id": "s2.2",
+       "en": "she works",
+       "lv": "ona pracuje",
+       "ipa": "ší wéks"
+      },
+      {
+       "id": "s2.3",
+       "en": "beds",
+       "lv": "postele",
+       "ipa": "bedz"
+      },
+      {
+       "id": "s2.4",
+       "en": "he plays",
+       "lv": "on sa hrá",
+       "ipa": "hí plejz"
+      },
+      {
+       "id": "s2.5",
+       "en": "houses",
+       "lv": "domy",
+       "ipa": "HAUziz"
+      },
+      {
+       "id": "s2.6",
+       "en": "she watches",
+       "lv": "ona sa pozerá",
+       "ipa": "ší WOčiz"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "t",
+   "title": "p, t, k",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.0",
+       "lv": "Na začiatku prízvučnej slabiky sa p, t a k vyslovujú s ľahkým výdychom. Po s tento výdych nie je: *speak*."
+      },
+      {
+       "id": "t.1",
+       "en": "pen",
+       "lv": "pero",
+       "ipa": "pen"
+      },
+      {
+       "id": "t.2",
+       "en": "tea",
+       "lv": "čaj",
+       "ipa": "tý"
+      },
+      {
+       "id": "t.3",
+       "en": "key",
+       "lv": "kľúč",
+       "ipa": "kí"
+      },
+      {
+       "id": "t.4",
+       "en": "speak",
+       "lv": "hovoriť",
+       "ipa": "spík"
+      }
+     ]
+    },
+    {
+     "title": "t uprostred slova",
+     "items": [
+      {
+       "id": "t2.0",
+       "lv": "V Británii sa t medzi samohláskami zvyčajne vyslovuje zreteľne. V USA pred neprízvučnou slabikou znie rýchlo a mäkko, takmer ako d."
+      },
+      {
+       "id": "t2.1",
+       "en": "water",
+       "lv": "voda",
+       "ipa": "WÓta"
+      },
+      {
+       "id": "t2.2",
+       "en": "letter",
+       "lv": "list",
+       "ipa": "LEta"
+      },
+      {
+       "id": "t2.3",
+       "en": "better",
+       "lv": "lepší; lepšie",
+       "ipa": "BEta"
+      },
+      {
+       "id": "t2.4",
+       "en": "little",
+       "lv": "malý",
+       "ipa": "LYtl"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ju",
+   "title": "new, student, Tuesday",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "j.0",
+       "lv": "Ak sa dlhé ú píše ako u, ue alebo ew, v Británii po n, t a d zvyčajne počuť j. V USA sa toto j nevyslovuje. V slovách *do*, *two* a *too* nie je j nikde."
+      },
+      {
+       "id": "j.1",
+       "en": "new",
+       "lv": "mladý",
+       "ipa": "njú"
+      },
+      {
+       "id": "j.2",
+       "en": "student",
+       "lv": "študent, študentka",
+       "ipa": "STJÚdnt"
+      },
+      {
+       "id": "j.3",
+       "en": "Tuesday",
+       "lv": "utorok",
+       "ipa": "TJÚZdej"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "beigas",
+   "title": "Spoluhlásky na konci slova",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "b.0",
+       "lv": "Na konci slova nemeň b, d a g na p, t a k, ako sa to robí v slovenčine, a v nevyslovuj ako f ani ako krátke u, lebo to mení význam. Samohláska pred b, d, g a v sa vyslovuje dlhšie."
+      },
+      {
+       "id": "b.1",
+       "en": "bed — bet",
+       "lv": "posteľ — staviť sa",
+       "ipa": "bed — bet"
+      },
+      {
+       "id": "b.2",
+       "en": "bag — back",
+       "lv": "taška — chrbát",
+       "ipa": "bäg — bäk"
+      },
+      {
+       "id": "b.3",
+       "en": "leave — leaf",
+       "lv": "odísť, odcestovať — list (na strome)",
+       "ipa": "lýv — lýf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "x",
+   "title": "x a qu",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "x.0",
+       "lv": "x zvyčajne znie ako ks, ale pred prízvučnou samohláskou často ako gz. qu znie ako kw."
+      },
+      {
+       "id": "x.1",
+       "en": "taxi",
+       "lv": "taxík",
+       "ipa": "TÄKsi"
+      },
+      {
+       "id": "x.2",
+       "en": "box",
+       "lv": "škatuľa",
+       "ipa": "boks"
+      },
+      {
+       "id": "x.3",
+       "en": "exam",
+       "lv": "skúška",
+       "ipa": "igZÄM"
+      },
+      {
+       "id": "x.4",
+       "en": "quick",
+       "lv": "rýchly",
+       "ipa": "kwik"
+      },
+      {
+       "id": "x.5",
+       "en": "question",
+       "lv": "otázka",
+       "ipa": "KWESčn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kopsavilkums",
+   "title": "Zhrnutie",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s.1",
+       "lv": "*th* → th alebo dh, špička jazyka pri horných zuboch"
+      },
+      {
+       "id": "s.2",
+       "lv": "*w* → krátke u so zaokrúhlenými perami"
+      },
+      {
+       "id": "s.3",
+       "lv": "*r* → v Británii iba pred samohláskou, v USA vždy"
+      },
+      {
+       "id": "s.4",
+       "lv": "*ce*, *ci*, *cy* → s"
+      },
+      {
+       "id": "s.5",
+       "lv": "*j*, *dge* → dž"
+      },
+      {
+       "id": "s.6",
+       "lv": "*ch*, *tch* → č; *sh* → š"
+      },
+      {
+       "id": "s.7",
+       "lv": "*ph* → f; *gh* sa zvyčajne nevyslovuje"
+      },
+      {
+       "id": "s.8",
+       "lv": "*kn* → n; *wr* → r"
+      },
+      {
+       "id": "s.9",
+       "lv": "*qu* → kw; *x* → ks alebo gz"
+      },
+      {
+       "id": "s.10",
+       "lv": "koncovka *-s* → s, z alebo iz"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,567 @@
+{
+ "id": "lesson1",
+ "title": "Lekcia 1",
+ "subtitle": "Slovesá v prítomnom čase, slovíčka, gramatika a preklad",
+ "intro": "Prvá lekcia: slovesá v prítomnom čase, slovíčka, výslovnosť, gramatika a preklad.",
+ "sections": [
+  {
+   "key": "verbi",
+   "title": "Slovesá v prítomnom čase",
+   "intro": "Slovesá a ich tvary v prítomnom čase.",
+   "groups": [
+    {
+     "title": "*come* — prichádzať / prísť",
+     "items": [
+      {
+       "id": "k1.1",
+       "en": "I come",
+       "lv": "ja prichádzam"
+      },
+      {
+       "id": "k1.2",
+       "en": "you come",
+       "lv": "ty prichádzaš"
+      },
+      {
+       "id": "k1.3",
+       "en": "he / she comes",
+       "lv": "on / ona prichádza"
+      },
+      {
+       "id": "k1.4",
+       "en": "we come",
+       "lv": "my prichádzame"
+      },
+      {
+       "id": "k1.5",
+       "en": "you come",
+       "lv": "vy prichádzate"
+      },
+      {
+       "id": "k1.6",
+       "en": "they come",
+       "lv": "oni / ony prichádzajú"
+      }
+     ]
+    },
+    {
+     "title": "*go* — ísť",
+     "items": [
+      {
+       "id": "k2.1",
+       "en": "I go",
+       "lv": "ja idem"
+      },
+      {
+       "id": "k2.2",
+       "en": "you go",
+       "lv": "ty ideš"
+      },
+      {
+       "id": "k2.3",
+       "en": "he / she goes",
+       "lv": "on / ona ide"
+      },
+      {
+       "id": "k2.4",
+       "en": "we go",
+       "lv": "my ideme"
+      },
+      {
+       "id": "k2.5",
+       "en": "you go",
+       "lv": "vy idete"
+      },
+      {
+       "id": "k2.6",
+       "en": "they go",
+       "lv": "oni / ony idú"
+      }
+     ]
+    },
+    {
+     "title": "*stand* — stáť",
+     "items": [
+      {
+       "id": "k3.1",
+       "en": "I stand",
+       "lv": "ja stojím"
+      },
+      {
+       "id": "k3.2",
+       "en": "you stand",
+       "lv": "ty stojíš"
+      },
+      {
+       "id": "k3.3",
+       "en": "he / she stands",
+       "lv": "on / ona stojí"
+      },
+      {
+       "id": "k3.4",
+       "en": "we stand",
+       "lv": "my stojíme"
+      },
+      {
+       "id": "k3.5",
+       "en": "you stand",
+       "lv": "vy stojíte"
+      },
+      {
+       "id": "k3.6",
+       "en": "they stand",
+       "lv": "oni / ony stoja"
+      }
+     ]
+    },
+    {
+     "title": "*sing* — spievať",
+     "items": [
+      {
+       "id": "k4.1",
+       "en": "I sing",
+       "lv": "ja spievam"
+      },
+      {
+       "id": "k4.2",
+       "en": "you sing",
+       "lv": "ty spievaš"
+      },
+      {
+       "id": "k4.3",
+       "en": "he / she sings",
+       "lv": "on / ona spieva"
+      },
+      {
+       "id": "k4.4",
+       "en": "we sing",
+       "lv": "my spievame"
+      },
+      {
+       "id": "k4.5",
+       "en": "you sing",
+       "lv": "vy spievate"
+      },
+      {
+       "id": "k4.6",
+       "en": "they sing",
+       "lv": "oni / ony spievajú"
+      }
+     ]
+    },
+    {
+     "title": "Príklady",
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "O tom, čo sa deje práve teraz, sa po anglicky hovorí pomocou *am*, *is* alebo *are* a slovesa s -ing. Vysvetlenie nájdeš v časti „Gramatika“."
+      },
+      {
+       "id": "p.1",
+       "en": "Are you standing? Yes, I am standing.",
+       "lv": "Stojíš? Áno, stojím."
+      },
+      {
+       "id": "p.2",
+       "en": "Is Albert standing? Yes, he is standing.",
+       "lv": "Stojí Albert? Áno, stojí."
+      },
+      {
+       "id": "p.3",
+       "en": "Is Martha standing? Yes, she is standing.",
+       "lv": "Stojí Martha? Áno, stojí."
+      },
+      {
+       "id": "p.4",
+       "en": "Who is coming and singing? Albert and Martha are coming and singing.",
+       "lv": "Kto prichádza a spieva? Albert a Martha prichádzajú a spievajú."
+      },
+      {
+       "id": "p.5",
+       "en": "Are you going? Yes, we are going.",
+       "lv": "Idete? Áno, ideme."
+      },
+      {
+       "id": "p.6",
+       "en": "Who is standing and singing? Albert and Martha are standing and singing.",
+       "lv": "Kto stojí a spieva? Albert a Martha stoja a spievajú."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Slovíčka",
+   "intro": "Približná výslovnosť slov je uvedená v zátvorkách slovenskými písmenami. Ak má slovo viac slabík, prízvučná slabika je napísaná veľkými písmenami. Dĺžeň označuje dlhú samohlásku. Spoluhlásky d, t, n, l čítaj vždy tvrdo, aj pred e a i. Písmeno h je len ľahký výdych, nie znelé slovenské h. Zápisy th a dh označujú jednu hlásku, ktorú slovenčina nemá: jazyk je pri horných zuboch, th je bez hlasu, dh s hlasom. Platí to aj v ďalších lekciách.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "we",
+       "lv": "my",
+       "ipa": "wí"
+      },
+      {
+       "id": "v.2",
+       "lv": "Písmeno w sa vyslovuje ako veľmi krátke u so zaokrúhlenými perami, nie ako slovenské v. V zátvorkách ho zapisujeme ako w."
+      },
+      {
+       "id": "v.3",
+       "en": "come",
+       "lv": "prichádzať / prísť",
+       "ipa": "kam"
+      },
+      {
+       "id": "v.4",
+       "en": "go",
+       "lv": "ísť",
+       "ipa": "gou"
+      },
+      {
+       "id": "v.5",
+       "en": "stand",
+       "lv": "stáť",
+       "ipa": "ständ"
+      },
+      {
+       "id": "v.6",
+       "en": "sing",
+       "lv": "spievať",
+       "ipa": "sing"
+      },
+      {
+       "id": "v.7",
+       "en": "you come",
+       "lv": "ty prichádzaš",
+       "ipa": "jú kam"
+      },
+      {
+       "id": "v.8",
+       "en": "he comes",
+       "lv": "on prichádza",
+       "ipa": "hí kamz"
+      },
+      {
+       "id": "v.9",
+       "en": "she comes",
+       "lv": "ona prichádza",
+       "ipa": "ší kamz"
+      },
+      {
+       "id": "v.10",
+       "en": "who?",
+       "lv": "kto?",
+       "ipa": "hú"
+      },
+      {
+       "id": "v.11",
+       "en": "yes",
+       "lv": "áno",
+       "ipa": "jes"
+      },
+      {
+       "id": "v.12",
+       "en": "and",
+       "lv": "a",
+       "ipa": "änd"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Výslovnosť",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Správna výslovnosť slov, zapísaná slovenskými písmenami, je uvedená v lekciách."
+      },
+      {
+       "id": "i.2",
+       "lv": "V angličtine sa slová často píšu inak, ako sa vyslovujú, preto sa výslovnosť uč spolu so slovom: *come* (kam), *who* (hú)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Znak ä v zátvorkách je široké, otvorené e, pri ktorom sú ústa otvorené viac než pri slovenskom e: *stand* (ständ), *and* (änd)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Písmená ng na konci slova sa vyslovujú ako jedna hláska cez nos, podobne ako n v slove „banka“; g osobitne nepočuť: *sing* (sing), *singing* (SINGing)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "Neurčitok",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Základný tvar slovesa. V angličtine nemá osobitnú koncovku. Po iných slovesách a v zoznamoch slov pred ním často stojí *to*."
+      },
+      {
+       "id": "g1.2",
+       "en": "to come, to go, to stand, to sing",
+       "lv": "prichádzať, ísť, stáť, spievať"
+      }
+     ]
+    },
+    {
+     "title": "Koncovky v prítomnom čase",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "V jednoduchom prítomnom čase má takmer každá osoba základný tvar. Koncovka -s sa pridáva iba vtedy, keď je podmetom *he*, *she*, *it* alebo jeden človek či jedna vec: *he sings*, *Martha sings*."
+      },
+      {
+       "id": "g2.2",
+       "en": "sing",
+       "lv": "ja spievam, ty spievaš, my spievame, vy spievate, oni spievajú"
+      },
+      {
+       "id": "g2.3",
+       "en": "sing + s = sings",
+       "lv": "on / ona spieva"
+      },
+      {
+       "id": "g2.4",
+       "en": "go + es = goes",
+       "lv": "on / ona ide"
+      },
+      {
+       "id": "g2.5",
+       "lv": "Tento prítomný čas (*I sing*) sa používa o tom, čo sa deje často, zvyčajne alebo vždy: *Martha sings.* — Martha spieva (zvyčajne to robieva)."
+      }
+     ]
+    },
+    {
+     "title": "Čo sa deje práve teraz?",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "O tom, čo sa deje v tejto chvíli, sa hovorí: *am*, *is* alebo *are* + sloveso s -ing. V slovenčine je v oboch prípadoch ten istý prítomný čas."
+      },
+      {
+       "id": "g3.2",
+       "en": "I am singing",
+       "lv": "ja (teraz) spievam"
+      },
+      {
+       "id": "g3.3",
+       "en": "you are singing",
+       "lv": "ty (teraz) spievaš"
+      },
+      {
+       "id": "g3.4",
+       "en": "he / she is singing",
+       "lv": "on / ona (teraz) spieva"
+      },
+      {
+       "id": "g3.5",
+       "en": "we are singing",
+       "lv": "my (teraz) spievame"
+      },
+      {
+       "id": "g3.6",
+       "en": "you are singing",
+       "lv": "vy (teraz) spievate"
+      },
+      {
+       "id": "g3.7",
+       "en": "they are singing",
+       "lv": "oni / ony (teraz) spievajú"
+      },
+      {
+       "id": "g3.8",
+       "lv": "Koncové e v slove *come* pred -ing vypadáva: *come* → *coming*."
+      },
+      {
+       "id": "g3.9",
+       "lv": "V rozhovore sa používajú krátke tvary: *I'm*, *you're*, *he's*, *she's*, *we're*, *they're*."
+      }
+     ]
+    },
+    {
+     "title": "Opytovacie vety",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Ak je vo vete *am*, *is* alebo *are*, v otázke sa toto slovo dáva pred osobu."
+      },
+      {
+       "id": "g4.2",
+       "en": "You are coming. Are you coming?",
+       "lv": "Ty prichádzaš. Prichádzaš?"
+      },
+      {
+       "id": "g4.3",
+       "en": "He is singing. Is he singing?",
+       "lv": "On spieva. Spieva?"
+      },
+      {
+       "id": "g4.4",
+       "lv": "V jednoduchom prítomnom čase sa otázka začína slovom *do*, a ak je osobou *he* alebo *she*, slovom *does*. Sloveso je potom bez -s."
+      },
+      {
+       "id": "g4.5",
+       "en": "You sing. Do you sing?",
+       "lv": "Spievaš. Spievaš?"
+      },
+      {
+       "id": "g4.6",
+       "en": "He sings. Does he sing?",
+       "lv": "On spieva. Spieva?"
+      },
+      {
+       "id": "g4.7",
+       "lv": "Ak sa pýtame slovom *who* — kto?, slovosled sa nemení: *Who is singing?* — Kto spieva?"
+      }
+     ]
+    },
+    {
+     "title": "Osobné zámeno sa nesmie vynechať",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Po slovensky stačí povedať „Prichádzam“. Po anglicky treba vždy povedať aj osobu, lebo koncovka ju neukazuje: *I am coming.*"
+      },
+      {
+       "id": "g5.2",
+       "en": "Are you coming? Yes, I am coming.",
+       "lv": "Prichádzaš? Áno, prichádzam."
+      }
+     ]
+    },
+    {
+     "title": "Rozlíšenie osôb",
+     "items": [
+      {
+       "id": "g6.1",
+       "en": "he comes",
+       "lv": "on prichádza"
+      },
+      {
+       "id": "g6.2",
+       "en": "she comes",
+       "lv": "ona prichádza"
+      },
+      {
+       "id": "g6.3",
+       "en": "they come",
+       "lv": "oni prichádzajú, ony prichádzajú"
+      },
+      {
+       "id": "g6.4",
+       "lv": "*you* znamená „ty“, „vy“ aj zdvorilé „Vy“. Význam pochopíme zo situácie."
+      },
+      {
+       "id": "g6.5",
+       "lv": "*I* — ja — sa vždy píše s veľkým písmenom, aj uprostred vety."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Prelož",
+   "intro": "Povedz po anglicky, čo sa deje práve teraz. Na kartičke sa potom ukáže odpoveď.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Prichádzaš?",
+       "en": "Are you coming?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Áno, prichádzam.",
+       "en": "Yes, I am coming.",
+       "also": [
+        "Yes, I'm coming."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kto spieva?",
+       "en": "Who is singing?",
+       "also": [
+        "Who's singing?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Martha spieva.",
+       "en": "Martha is singing."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Idú?",
+       "en": "Are they going?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Áno, idú.",
+       "en": "Yes, they are going.",
+       "also": [
+        "Yes, they're going."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Stojí on?",
+       "en": "Is he standing?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Áno, on stojí.",
+       "en": "Yes, he is standing.",
+       "also": [
+        "Yes, he's standing."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Ideme.",
+       "en": "We are going.",
+       "also": [
+        "We're going."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Idete?",
+       "en": "Are you going?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Albert a Martha prichádzajú a odchádzajú.",
+       "en": "Albert and Martha are coming and going."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
