@@ -44,19 +44,19 @@
 "ū": "ú",
 "rules": [
 [
-"([dtnDTN])i",
+"([dtnlDTNL])i",
 "\\1y"
 ],
 [
-"([dtnDTN])I",
+"([dtnlDTNL])I",
 "\\1Y"
 ],
 [
-"([dtnDTN])í",
+"([dtnlDTNL])í",
 "\\1ý"
 ],
 [
-"([dtnDTN])Í",
+"([dtnlDTNL])Í",
 "\\1Ý"
 ]
 ]

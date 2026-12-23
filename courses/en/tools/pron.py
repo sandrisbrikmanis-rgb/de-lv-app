@@ -2,7 +2,7 @@
 import json,os,re
 D=os.path.dirname(os.path.abspath(__file__))
 TOK=['dž','th','dh','ng','ei','ai','oi','au','ou','ea','ia']
-WEAK={'e','en','dhe','ez','te','dhen','ev','et','fe','em','es'}   # neuzsvērti vienzilbes vārdi
+WEAK={'e','en','dhe','ez','te','dhen','ev','et','fe','em','es','ken'}   # neuzsvērti vienzilbes vārdi
 W=re.compile(r"[A-Za-zÀ-ž]+")
 def upper(s,l):
     if l=='tr':s=s.replace('i','İ')
@@ -11,6 +11,7 @@ class Pron:
     def __init__(s,l):
         s.l=l;s.t=json.load(open(f'{D}/pron/{l}.json'))
     def word(s,w):
+        w=re.sub(r'(BRA|GE)DH',r'\1dh',w)   # zilbes robeža kā MAdha
         i=0;u=[];poly=w!=w.lower()
         while i<len(w):
             n=2 if w[i:i+2].lower() in TOK else 1

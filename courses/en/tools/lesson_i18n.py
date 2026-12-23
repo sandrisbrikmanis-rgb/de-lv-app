@@ -48,7 +48,7 @@ def texts():
     return O
 def order():return [(i,t,c) for i,((t,ipa),c) in enumerate((x for x in texts().items() if not x[0][1]),1)]
 STAR=re.compile(r'\*[^*]+\*');PL=re.compile(r'\{[^{}]*\}')
-LAT=re.compile(r'latvi|lettisch|lettesch|letton|lettone|letón|letton|letão|letã|letsk|lettisk|латыш|латыс|латв|латиськ|латис|латви|łotew|łotys|lotyš|lotyš|latvij|läti|lett |leton|letonc|letoni|λετον|lets(?:e)? |latvia',re.I)
+LAT=re.compile(r'latvi|lettisch|lettesch|letton|lettone|letón|letton|letão|letã|letsk|lettisk|латыш|латыс|латв|латиськ|латис|латви|łotew|łotys|lotyš|lotyš|latvij|läti|\blett |\bleton|letonc|letoni|λετον|lets(?:e)? |latvia',re.I)
 def problems(lv,tr,en=''):
     p=[]
     if sorted(STAR.findall(lv))!=sorted(STAR.findall(tr)):p.append('angļu vārdi *…* atšķiras')
@@ -105,7 +105,7 @@ def asm(l):
         o[key(t)]=PL.sub(lambda m:P(m[0][1:-1]),tr[i])
     for (t,ipa),_ in texts().items():
         if ipa:o[key(t,1)]=P(t)
-    for e in E[:150]:print(e)
+    for e in E[:12]:print(e)
     print(l,'kļūdas:',len(E))
     os.makedirs(f'{EN}/lessons/i18n',exist_ok=True)
     json.dump(o,open(f'{EN}/lessons/i18n/{l}.json','w'),ensure_ascii=False,indent=0,sort_keys=True);return not E
