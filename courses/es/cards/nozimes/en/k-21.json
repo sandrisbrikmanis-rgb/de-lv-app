@@ -2100,7 +2100,7 @@
    },
    {
     "es": "No seas perezoso y ayúdame.",
-    "lv": "Don’t be lazy and help me."
+    "lv": "Don’t be lazy, help me!"
    },
    {
     "es": "Hemos visto un perezoso en el zoo.",
@@ -7667,8 +7667,8 @@
    },
    {
     "word": "rendirse",
-    "meaning": "surrender",
-    "example": "¡No te rindas! – Don’t surrender!"
+    "meaning": "surrender, give up",
+    "example": "¡No te rindas! – Don’t give up!"
    },
    {
     "word": "insistir",
@@ -7796,7 +7796,8 @@
      },
      "meaning": {
       "purple": [
-       "surrender"
+       "surrender",
+       "give up"
       ]
      }
     },
@@ -8371,7 +8372,7 @@
    "With se it is to sacrifice yourself: Se sacrifica por sus hijos. — She sacrifices herself for her children."
   ],
   "important": [
-   "To put a child to sleep at bedtime is dormir a un niño, never ever sacrificar.",
+   "To put a child to sleep at bedtime is dormir a un niño, never sacrificar.",
    "A person hurt in an accident is la víctima, not el sacrificio."
   ],
   "sectionAccents": {
