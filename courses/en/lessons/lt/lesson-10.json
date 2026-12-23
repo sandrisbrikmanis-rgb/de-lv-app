@@ -1,0 +1,780 @@
+{
+ "id": "lesson10",
+ "title": "10 pamoka",
+ "subtitle": "be, can, sveikata, amžius ir profesijos",
+ "intro": "Dešimtoji pamoka: be, can, liepiamosios nuosakos formos, sveikata, amžius ir profesijos.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogai / sakiniai",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I am healthy.",
+       "lv": "Aš esu sveikas."
+      },
+      {
+       "id": "d.2",
+       "en": "You are healthy.",
+       "lv": "Tu esi sveikas."
+      },
+      {
+       "id": "d.3",
+       "en": "He is healthy.",
+       "lv": "Jis yra sveikas."
+      },
+      {
+       "id": "d.4",
+       "en": "She is healthy.",
+       "lv": "Ji yra sveika."
+      },
+      {
+       "id": "d.5",
+       "en": "The child is healthy.",
+       "lv": "Vaikas yra sveikas."
+      },
+      {
+       "id": "d.6",
+       "en": "We are healthy.",
+       "lv": "Mes esame sveiki."
+      },
+      {
+       "id": "d.7",
+       "en": "You are healthy.",
+       "lv": "Jūs esate sveiki."
+      },
+      {
+       "id": "d.8",
+       "en": "They are healthy.",
+       "lv": "Jie yra sveiki."
+      },
+      {
+       "id": "d.9",
+       "en": "I can work.",
+       "lv": "Aš galiu dirbti."
+      },
+      {
+       "id": "d.10",
+       "en": "You can work.",
+       "lv": "Tu gali dirbti."
+      },
+      {
+       "id": "d.11",
+       "en": "He can work.",
+       "lv": "Jis gali dirbti."
+      },
+      {
+       "id": "d.12",
+       "en": "She can work.",
+       "lv": "Ji gali dirbti."
+      },
+      {
+       "id": "d.13",
+       "en": "The child can work.",
+       "lv": "Vaikas gali dirbti."
+      },
+      {
+       "id": "d.14",
+       "en": "We can work.",
+       "lv": "Mes galime dirbti."
+      },
+      {
+       "id": "d.15",
+       "en": "You can work.",
+       "lv": "Jūs galite dirbti."
+      },
+      {
+       "id": "d.16",
+       "en": "They can work.",
+       "lv": "Jie gali dirbti."
+      },
+      {
+       "id": "d.17",
+       "en": "Oscar, stay healthy!",
+       "lv": "Oscarai, būk sveikas!"
+      },
+      {
+       "id": "d.18",
+       "en": "Oscar and Frank, stay healthy!",
+       "lv": "Oscarai ir Frankai, būkite sveiki!"
+      },
+      {
+       "id": "d.19",
+       "en": "Mrs Miller, stay healthy!",
+       "lv": "Ponia Miller, būkite sveika!"
+      },
+      {
+       "id": "d.20",
+       "en": "I am a boy.",
+       "lv": "Aš esu berniukas."
+      },
+      {
+       "id": "d.21",
+       "en": "You are a girl.",
+       "lv": "Tu esi mergaitė."
+      },
+      {
+       "id": "d.22",
+       "en": "He is a pupil.",
+       "lv": "Jis yra mokinys."
+      },
+      {
+       "id": "d.23",
+       "en": "She is a pupil.",
+       "lv": "Ji yra mokinė."
+      },
+      {
+       "id": "d.24",
+       "en": "What is the teacher? The teacher is a man.",
+       "lv": "Kas yra mokytojas? Mokytojas yra vyras."
+      },
+      {
+       "id": "d.25",
+       "en": "Who is a man? The teacher is a man.",
+       "lv": "Kas yra vyras? Mokytojas yra vyras."
+      },
+      {
+       "id": "d.26",
+       "en": "What is the teacher? The teacher is a woman.",
+       "lv": "Kas yra mokytoja? Mokytoja yra moteris."
+      },
+      {
+       "id": "d.27",
+       "en": "Who is a woman? The teacher is a woman.",
+       "lv": "Kas yra moteris? Mokytoja yra moteris."
+      },
+      {
+       "id": "d.28",
+       "en": "Who is healthy? I am healthy. We are healthy.",
+       "lv": "Kas yra sveikas? Aš esu sveikas. Mes esame sveiki."
+      },
+      {
+       "id": "d.29",
+       "en": "Is Grandfather healthy? No, Grandfather is ill. He cannot work.",
+       "lv": "Ar senelis sveikas? Ne, senelis serga. Jis negali dirbti."
+      },
+      {
+       "id": "d.30",
+       "en": "Grandmother is healthy. She can work.",
+       "lv": "Senelė yra sveika. Ji gali dirbti."
+      },
+      {
+       "id": "d.31",
+       "en": "Jack and Frank, are you healthy? Yes, we are healthy. We can study hard.",
+       "lv": "Jackai ir Frankai, ar jūs sveiki? Taip, mes sveiki. Mes galime stropiai mokytis."
+      },
+      {
+       "id": "d.32",
+       "en": "All the children are healthy. They can study hard.",
+       "lv": "Visi vaikai yra sveiki. Jie gali stropiai mokytis."
+      },
+      {
+       "id": "d.33",
+       "en": "Adam, how old are you? I am ten years old.",
+       "lv": "Adamai, kiek tau metų? Man dešimt metų."
+      },
+      {
+       "id": "d.34",
+       "en": "How old is Anna? Anna is eight years old.",
+       "lv": "Kiek Annai metų? Annai aštuoneri metai."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Žodžiai",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "healthy",
+       "lv": "sveikas",
+       "ipa": "HELthi"
+      },
+      {
+       "id": "v.2",
+       "en": "I am healthy",
+       "lv": "aš esu sveikas",
+       "ipa": "ai äm HELthi"
+      },
+      {
+       "id": "v.3",
+       "en": "you are",
+       "lv": "tu esi",
+       "ipa": "jū a:"
+      },
+      {
+       "id": "v.4",
+       "en": "we are",
+       "lv": "mes esame",
+       "ipa": "wy a:"
+      },
+      {
+       "id": "v.5",
+       "en": "you are",
+       "lv": "jūs esate",
+       "ipa": "jū a:"
+      },
+      {
+       "id": "v.6",
+       "en": "can",
+       "lv": "galėti",
+       "ipa": "kän"
+      },
+      {
+       "id": "v.7",
+       "en": "I can",
+       "lv": "aš galiu",
+       "ipa": "ai kän"
+      },
+      {
+       "id": "v.8",
+       "en": "you can",
+       "lv": "tu gali",
+       "ipa": "jū kän"
+      },
+      {
+       "id": "v.9",
+       "en": "he can",
+       "lv": "jis gali",
+       "ipa": "hy kän"
+      },
+      {
+       "id": "v.10",
+       "en": "we can",
+       "lv": "mes galime",
+       "ipa": "wy kän"
+      },
+      {
+       "id": "v.11",
+       "en": "you can",
+       "lv": "jūs galite",
+       "ipa": "jū kän"
+      },
+      {
+       "id": "v.12",
+       "en": "they can",
+       "lv": "jie gali",
+       "ipa": "dhei kän"
+      },
+      {
+       "id": "v.12a",
+       "en": "he cannot",
+       "lv": "jis negali",
+       "ipa": "hy KÄnot"
+      },
+      {
+       "id": "v.13",
+       "en": "stay healthy!",
+       "lv": "būk sveikas!",
+       "ipa": "stei HELthi"
+      },
+      {
+       "id": "v.14",
+       "en": "stay healthy!",
+       "lv": "būkite sveiki!",
+       "ipa": "stei HELthi"
+      },
+      {
+       "id": "v.15",
+       "en": "stay healthy!",
+       "lv": "būkite sveikas! (mandagiai)",
+       "ipa": "stei HELthi"
+      },
+      {
+       "id": "v.16",
+       "en": "the boy",
+       "lv": "berniukas",
+       "ipa": "dhe boi"
+      },
+      {
+       "id": "v.17",
+       "en": "the man",
+       "lv": "vyras",
+       "ipa": "dhe män"
+      },
+      {
+       "id": "v.18",
+       "en": "the woman",
+       "lv": "moteris",
+       "ipa": "dhe WUmen"
+      },
+      {
+       "id": "v.19",
+       "en": "the grandfather",
+       "lv": "senelis",
+       "ipa": "dhe GRÄNfa:dha"
+      },
+      {
+       "id": "v.20",
+       "en": "the grandmother",
+       "lv": "senelė",
+       "ipa": "dhe GRÄNmadha"
+      },
+      {
+       "id": "v.20a",
+       "lv": "Jei *Grandfather* arba *Grandmother* vartojami kaip savo šeimos nario vardas, artikelio nėra ir rašoma didžiąja raide: *Grandfather is old.* — Senelis yra senas."
+      },
+      {
+       "id": "v.21",
+       "en": "ill",
+       "lv": "sergantis, ligotas",
+       "ipa": "il"
+      },
+      {
+       "id": "v.22",
+       "en": "hard-working",
+       "lv": "stropus",
+       "ipa": "ha:d WE:king"
+      },
+      {
+       "id": "v.23",
+       "en": "hard",
+       "lv": "stropiai",
+       "ipa": "ha:d"
+      },
+      {
+       "id": "v.24",
+       "en": "study",
+       "lv": "mokytis",
+       "ipa": "STAdi"
+      },
+      {
+       "id": "v.25",
+       "en": "old",
+       "lv": "senas",
+       "ipa": "ould"
+      },
+      {
+       "id": "v.26",
+       "en": "the year",
+       "lv": "metai",
+       "ipa": "dhe jija"
+      },
+      {
+       "id": "v.27",
+       "en": "the years",
+       "lv": "metai",
+       "ipa": "dhe jijaz"
+      },
+      {
+       "id": "v.28",
+       "en": "how old are you?",
+       "lv": "kiek tau metų?",
+       "ipa": "hau ould a: jū"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Tarimas",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Sakinio viduryje *can* tariamas silpnai, beveik (ken): *I can work.* Neiginys *can't* tariamas aiškiai ir ilgai: (ka:nt)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Raidės th žymi du garsus: duslų žodyje *healthy* (HELthi) ir skardų žodyje *grandfather* (GRÄNfa:dha). Liežuvio galiukas abiem atvejais prie viršutinių dantų."
+      },
+      {
+       "id": "i.3",
+       "lv": "Žodyje *woman* raidė o tariama kaip trumpa u: (WUmen). Daugiskaita yra *women* (WImin) — moterys."
+      },
+      {
+       "id": "i.4",
+       "lv": "Raidė y ilgesnių žodžių gale paprastai tariama kaip i: *healthy* (HELthi), *study* (STAdi), *very* (VEri)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "*be* — būti",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Lietuvių „būti“ angliškai yra vienas veiksmažodis *be*. Jis vartojamas visur: kas kas nors yra, koks jis yra ir kur jis yra. *be* kaitomas netaisyklingai, todėl formas reikia gerai išmokti. Lietuviškai „yra“ dažnai praleidžiame, bet angliškai veiksmažodžio praleisti negalima: *He is ill.* — Jis sergantis."
+      }
+     ]
+    },
+    {
+     "title": "*be* — esamasis laikas",
+     "id": "g-ser",
+     "items": [
+      {
+       "id": "g2.1",
+       "en": "I am",
+       "lv": "aš esu"
+      },
+      {
+       "id": "g2.2",
+       "en": "you are",
+       "lv": "tu esi"
+      },
+      {
+       "id": "g2.3",
+       "en": "he / she is",
+       "lv": "jis / ji yra"
+      },
+      {
+       "id": "g2.4",
+       "en": "we are",
+       "lv": "mes esame"
+      },
+      {
+       "id": "g2.5",
+       "en": "you are",
+       "lv": "jūs esate"
+      },
+      {
+       "id": "g2.6",
+       "en": "they are",
+       "lv": "jie / jos yra"
+      }
+     ]
+    },
+    {
+     "title": "*be* — neigimas",
+     "id": "g-estar",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Po *am*, *is* arba *are* eina *not*. Skliausteliuose yra trumpoji forma, vartojama pokalbyje."
+      },
+      {
+       "id": "g3.2",
+       "en": "I am not (I'm not)",
+       "lv": "aš nesu"
+      },
+      {
+       "id": "g3.3",
+       "en": "you are not (you aren't)",
+       "lv": "tu nesi"
+      },
+      {
+       "id": "g3.4",
+       "en": "he / she is not (he / she isn't)",
+       "lv": "jis / ji nėra"
+      },
+      {
+       "id": "g3.5",
+       "en": "we are not (we aren't)",
+       "lv": "mes nesame"
+      },
+      {
+       "id": "g3.6",
+       "en": "you are not (you aren't)",
+       "lv": "jūs nesate"
+      },
+      {
+       "id": "g3.7",
+       "en": "they are not (they aren't)",
+       "lv": "jie / jos nėra"
+      }
+     ]
+    },
+    {
+     "title": "*be* — liepiamoji nuosaka",
+     "id": "g-imp",
+     "items": [
+      {
+       "id": "g4.1",
+       "en": "Be good!",
+       "lv": "Būk klusnus! Būkite klusnūs!"
+      },
+      {
+       "id": "g4.2",
+       "lv": "Linkint „būk sveikas!“ angliškai gerai tinka veiksmažodis *stay* (likti): *Stay healthy!*"
+      }
+     ]
+    },
+    {
+     "title": "*can* — galėti",
+     "id": "g-poder",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "*can* visiems asmenims vienodas: po *he* ir *she* galūnės -s nėra. Po *can* eina pagrindinė veiksmažodžio forma be *to*."
+      },
+      {
+       "id": "g5.2",
+       "en": "I can",
+       "lv": "aš galiu"
+      },
+      {
+       "id": "g5.3",
+       "en": "you can",
+       "lv": "tu gali"
+      },
+      {
+       "id": "g5.4",
+       "en": "he / she can",
+       "lv": "jis / ji gali"
+      },
+      {
+       "id": "g5.5",
+       "en": "we can",
+       "lv": "mes galime"
+      },
+      {
+       "id": "g5.6",
+       "en": "you can",
+       "lv": "jūs galite"
+      },
+      {
+       "id": "g5.7",
+       "en": "they can",
+       "lv": "jie / jos gali"
+      },
+      {
+       "id": "g5.8",
+       "lv": "Neiginys yra *cannot* (rašoma kartu), pokalbyje *can't*. Klausime *can* eina prieš asmenį, *do* nereikia."
+      },
+      {
+       "id": "g5.9",
+       "en": "He cannot work. Can he work?",
+       "lv": "Jis negali dirbti. Ar jis gali dirbti?"
+      }
+     ]
+    },
+    {
+     "title": "Amžius",
+     "id": "g-age",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Lietuviškai sakome „man dešimt metų“, o angliškai kalbant apie amžių vartojamas *be*, o ne *have*: *I am ten years old.* Trumpai galima sakyti ir *I am ten.*"
+      },
+      {
+       "id": "g6.2",
+       "en": "How old are you?",
+       "lv": "Kiek tau metų?"
+      },
+      {
+       "id": "g6.3",
+       "en": "He is one year old.",
+       "lv": "Jam vieneri metai."
+      }
+     ]
+    },
+    {
+     "title": "Profesijos su *a* arba *an*",
+     "id": "g-jobs",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Kai pasakoma, kas žmogus yra pagal profesiją, prieš vienaskaitos žodį reikia *a* arba *an*. Daugiskaitoje artikelio nėra."
+      },
+      {
+       "id": "g7.2",
+       "en": "He is a worker. She is a teacher.",
+       "lv": "Jis yra darbininkas. Ji yra mokytoja."
+      },
+      {
+       "id": "g7.3",
+       "en": "She is an engineer.",
+       "lv": "Ji yra inžinierė."
+      },
+      {
+       "id": "g7.4",
+       "en": "They are bakers.",
+       "lv": "Jie yra kepėjai."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Išversk",
+   "intro": "Pasakyk angliškai. Paskui kortelėje matysi atsakymą.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Ar tu sveikas?",
+       "en": "Are you healthy?",
+       "also": [
+        "Are you well?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Taip, aš sveikas.",
+       "en": "Yes, I am healthy.",
+       "also": [
+        "Yes, I'm healthy.",
+        "Yes, I am well.",
+        "Yes, I'm well."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Ar Paulas sveikas?",
+       "en": "Is Paul healthy?",
+       "also": [
+        "Is Paul well?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Ne, Paulas nėra sveikas, jis serga.",
+       "en": "No, Paul is not healthy; he is ill.",
+       "also": [
+        "No, Paul isn't healthy; he's ill.",
+        "No, Paul is not well; he is ill.",
+        "No, Paul isn't well; he's ill."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Ar jis gali dirbti?",
+       "en": "Can he work?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Ne, jis negali dirbti.",
+       "en": "No, he cannot work.",
+       "also": [
+        "No, he can't work."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Ar senelis senas?",
+       "en": "Is Grandfather old?",
+       "also": [
+        "Is the grandfather old?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Taip, jis labai senas.",
+       "en": "Yes, he is very old.",
+       "also": [
+        "Yes, he's very old."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Senelis ir senelė labai seni.",
+       "en": "Grandfather and Grandmother are very old.",
+       "also": [
+        "The grandfather and the grandmother are very old."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Kiek metų Adamui?",
+       "en": "How old is Adam?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Adamui devyneri metai.",
+       "en": "Adam is nine years old.",
+       "also": [
+        "Adam is nine."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Kas tu esi?",
+       "en": "Who are you?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Aš esu vyras.",
+       "en": "I am a man.",
+       "also": [
+        "I'm a man."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Ar jis mokytojas?",
+       "en": "Is he a teacher?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Ne, jis darbininkas.",
+       "en": "No, he is a worker.",
+       "also": [
+        "No, he's a worker."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Kas yra mokytojas?",
+       "en": "What is the teacher?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Mokytojas yra vyras.",
+       "en": "The teacher is a man."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Kas yra mokytoja?",
+       "en": "What is the teacher?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Mokytoja yra moteris.",
+       "en": "The teacher is a woman."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Kas gali dirbti?",
+       "en": "Who can work?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Mes visi galime dirbti.",
+       "en": "We can all work.",
+       "also": [
+        "We all can work.",
+        "All of us can work."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

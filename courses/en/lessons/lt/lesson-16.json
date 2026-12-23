@@ -1,0 +1,829 @@
+{
+ "id": "lesson16",
+ "title": "16 pamoka",
+ "subtitle": "kam? — who … to?, give, come closer",
+ "intro": "Šešioliktoji pamoka: kam? (who … to?), give (duoti, dovanoti), belong to, come closer to ir pratimai.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekstas / Skaitymas",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Who is the father giving a book to?",
+       "lv": "Kam tėvas dovanoja knygą?"
+      },
+      {
+       "id": "d.2",
+       "en": "The father is giving his son a book.",
+       "lv": "Tėvas dovanoja sūnui knygą."
+      },
+      {
+       "id": "d.3",
+       "en": "The father is giving his sons books.",
+       "lv": "Tėvas dovanoja sūnums knygas."
+      },
+      {
+       "id": "d.4",
+       "en": "Who is the mother coming closer to?",
+       "lv": "Prie ko artėja motina?"
+      },
+      {
+       "id": "d.5",
+       "en": "The mother is coming closer to her daughter.",
+       "lv": "Motina artėja prie dukters."
+      },
+      {
+       "id": "d.6",
+       "en": "The mother is coming closer to her daughters.",
+       "lv": "Motina artėja prie dukterų."
+      },
+      {
+       "id": "d.7",
+       "en": "Who is the farmer giving bread and milk to?",
+       "lv": "Kam ūkininkė duoda duonos ir pieno?"
+      },
+      {
+       "id": "d.8",
+       "en": "The farmer is giving the child bread and milk.",
+       "lv": "Ūkininkė duoda vaikui duonos ir pieno."
+      },
+      {
+       "id": "d.9",
+       "en": "The farmer is giving the children bread and milk.",
+       "lv": "Ūkininkė duoda vaikams duonos ir pieno."
+      },
+      {
+       "id": "d.10",
+       "en": "Who do the children obey?",
+       "lv": "Kam paklūsta vaikai?"
+      },
+      {
+       "id": "d.11",
+       "en": "They obey their parents.",
+       "lv": "Jie paklūsta tėvams."
+      },
+      {
+       "id": "d.12",
+       "en": "Who does the dog obey?",
+       "lv": "Kam paklūsta šuo?"
+      },
+      {
+       "id": "d.13",
+       "en": "The dog obeys the farmer.",
+       "lv": "Šuo paklūsta ūkininkui."
+      },
+      {
+       "id": "d.14",
+       "en": "Who do the fields, the meadows and the forests belong to?",
+       "lv": "Kam priklauso laukai, pievos ir miškai?"
+      },
+      {
+       "id": "d.15",
+       "en": "The fields, the meadows and the forests belong to the farmers.",
+       "lv": "Laukai, pievos ir miškai priklauso valstiečiams ir valstietėms."
+      },
+      {
+       "id": "d.16",
+       "en": "Who is the dog following?",
+       "lv": "Ką seka šuo?"
+      },
+      {
+       "id": "d.17",
+       "en": "The dog is following the hunter.",
+       "lv": "Šuo seka medžiotoją."
+      },
+      {
+       "id": "d.18",
+       "en": "The dog is loyal to the hunter.",
+       "lv": "Šuo yra ištikimas medžiotojui."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Žodžiai",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "who … to?",
+       "lv": "kam?",
+       "ipa": "hū … tu"
+      },
+      {
+       "id": "v.2",
+       "en": "give (as a present)",
+       "lv": "dovanoti",
+       "ipa": "giv (äz e PREznt)"
+      },
+      {
+       "id": "v.3",
+       "en": "to the son",
+       "lv": "sūnui",
+       "ipa": "tu dhe san"
+      },
+      {
+       "id": "v.4",
+       "en": "to the sons",
+       "lv": "sūnums",
+       "ipa": "tu dhe sanz"
+      },
+      {
+       "id": "v.5",
+       "en": "come closer (to)",
+       "lv": "artėti",
+       "ipa": "kam KLOUsa (tu)"
+      },
+      {
+       "id": "v.6",
+       "en": "I come closer",
+       "lv": "aš artėju",
+       "ipa": "ai kam KLOUsa"
+      },
+      {
+       "id": "v.7",
+       "en": "you come closer",
+       "lv": "tu artėji",
+       "ipa": "jū kam KLOUsa"
+      },
+      {
+       "id": "v.8",
+       "en": "give",
+       "lv": "duoti",
+       "ipa": "giv"
+      },
+      {
+       "id": "v.9",
+       "en": "I give",
+       "lv": "aš duodu",
+       "ipa": "ai giv"
+      },
+      {
+       "id": "v.10",
+       "en": "you give",
+       "lv": "tu duodi",
+       "ipa": "jū giv"
+      },
+      {
+       "id": "v.11",
+       "en": "he gives",
+       "lv": "jis duoda",
+       "ipa": "hy givz"
+      },
+      {
+       "id": "v.12",
+       "en": "the farmer",
+       "lv": "ūkininkė",
+       "ipa": "dhe FA:ma"
+      },
+      {
+       "id": "v.13",
+       "en": "the bread",
+       "lv": "duona",
+       "ipa": "dhe bred"
+      },
+      {
+       "id": "v.14",
+       "en": "the milk",
+       "lv": "pienas",
+       "ipa": "dhe milk"
+      },
+      {
+       "id": "v.15",
+       "en": "obey",
+       "lv": "paklusti",
+       "ipa": "eBEI"
+      },
+      {
+       "id": "v.16",
+       "en": "the farmer",
+       "lv": "ūkininkas",
+       "ipa": "dhe FA:ma"
+      },
+      {
+       "id": "v.17",
+       "en": "belong to",
+       "lv": "priklausyti",
+       "ipa": "biLONG tu"
+      },
+      {
+       "id": "v.18",
+       "en": "the field",
+       "lv": "laukas, dirva",
+       "ipa": "dhe fyld"
+      },
+      {
+       "id": "v.19",
+       "en": "the fields",
+       "lv": "laukai, dirvos",
+       "ipa": "dhe fyldz"
+      },
+      {
+       "id": "v.20",
+       "en": "the meadow",
+       "lv": "pieva",
+       "ipa": "dhe MEdou"
+      },
+      {
+       "id": "v.21",
+       "en": "the meadows",
+       "lv": "pievos",
+       "ipa": "dhe MEdouz"
+      },
+      {
+       "id": "v.22",
+       "en": "the forest",
+       "lv": "miškas",
+       "ipa": "dhe FOrist"
+      },
+      {
+       "id": "v.23",
+       "en": "the forests",
+       "lv": "miškai",
+       "ipa": "dhe FOrists"
+      },
+      {
+       "id": "v.24",
+       "en": "the farmer",
+       "lv": "valstietis",
+       "ipa": "dhe FA:ma"
+      },
+      {
+       "id": "v.25",
+       "en": "the farmer",
+       "lv": "valstietė",
+       "ipa": "dhe FA:ma"
+      },
+      {
+       "id": "v.32",
+       "lv": "Ūkininkas, ūkininkė, valstietis ir valstietė angliškai yra tas pats žodis: *farmer*."
+      },
+      {
+       "id": "v.26",
+       "en": "follow",
+       "lv": "sekti",
+       "ipa": "FOlou"
+      },
+      {
+       "id": "v.27",
+       "en": "the hunter",
+       "lv": "medžiotojas",
+       "ipa": "dhe HANta"
+      },
+      {
+       "id": "v.28",
+       "en": "loyal",
+       "lv": "ištikimas",
+       "ipa": "LOIel"
+      },
+      {
+       "id": "v.29",
+       "en": "him, her",
+       "lv": "jam, jai",
+       "ipa": "him, he:"
+      },
+      {
+       "id": "v.30",
+       "en": "them",
+       "lv": "jiems, joms",
+       "ipa": "dhem"
+      },
+      {
+       "id": "v.31",
+       "en": "the parents",
+       "lv": "tėvai",
+       "ipa": "dhe PEArents"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "Kam? — *who … to?*",
+     "id": "g-kam",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Anglų kalboje daiktavardis linksniais nekaitomas, tik priklausymą (kieno?) rodo *'s*. Lietuvių naudininką „kam?“ rodo žodžių tvarka arba prielinksnis *to*. Klausime *to* paprastai stovi sakinio gale."
+      },
+      {
+       "id": "g1.2",
+       "en": "Who is the farmer giving bread to?",
+       "lv": "Kam ūkininkė duoda duonos?"
+      },
+      {
+       "id": "g1.3",
+       "en": "The farmer is giving the child bread.",
+       "lv": "Ūkininkė duoda vaikui duonos."
+      }
+     ]
+    },
+    {
+     "title": "Vienaskaita",
+     "id": "g-vsk",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Su *to* keičiasi tik tai, kas stovi prieš daiktavardį. Pats žodis lieka toks pat."
+      },
+      {
+       "id": "g2.1",
+       "en": "the son → to the son",
+       "lv": "sūnus → sūnui"
+      },
+      {
+       "id": "g2.2",
+       "en": "the daughter → to the daughter",
+       "lv": "duktė → dukteriai"
+      },
+      {
+       "id": "g2.3",
+       "en": "the child → to the child",
+       "lv": "vaikas → vaikui"
+      },
+      {
+       "id": "g2.4",
+       "en": "a son → to a son",
+       "lv": "sūnus → kuriam nors sūnui"
+      },
+      {
+       "id": "g2.5",
+       "en": "a mother → to a mother",
+       "lv": "motina → kuriai nors motinai"
+      }
+     ]
+    },
+    {
+     "title": "Daugiskaita",
+     "id": "g-dsk",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Daugiskaitoje yra taip pat."
+      },
+      {
+       "id": "g3.1",
+       "en": "the sons → to the sons",
+       "lv": "sūnūs → sūnums"
+      },
+      {
+       "id": "g3.2",
+       "en": "the daughters → to the daughters",
+       "lv": "dukterys → dukterims"
+      },
+      {
+       "id": "g3.3",
+       "en": "the children → to the children",
+       "lv": "vaikai → vaikams"
+      }
+     ]
+    },
+    {
+     "title": "Dvi žodžių tvarkos",
+     "id": "g-kartiba",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Po *give* galima sakyti dvejopai. Jei pirma pasakoma, kam duodama, *to* nėra. Jei pirma pasakoma, kas duodama, prieš žmogų reikia *to*."
+      },
+      {
+       "id": "g4.2",
+       "en": "The father is giving his son a book.",
+       "lv": "Tėvas dovanoja sūnui knygą. (kam + ką)"
+      },
+      {
+       "id": "g4.3",
+       "en": "The father is giving a book to his son.",
+       "lv": "Tėvas dovanoja knygą sūnui. (ką + *to* + kam)"
+      },
+      {
+       "id": "g4.4",
+       "en": "The father is giving him a book.",
+       "lv": "Tėvas dovanoja jam knygą."
+      },
+      {
+       "id": "g4.5",
+       "lv": "Lietuviškai pakanka „sūnui“, o angliškai paprastai pasakoma, kieno tas sūnus: *his son*, *her daughter*, *their parents*."
+      }
+     ]
+    },
+    {
+     "title": "Su *to* ar be *to*?",
+     "id": "g-to",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Lietuvių „kam?“ ne visada yra *to*. Šiuos žodžius reikia išmokti kartu su *to* arba be jo."
+      },
+      {
+       "id": "g5.2",
+       "en": "belong to, come closer to, be loyal to",
+       "lv": "priklausyti, artėti, būti ištikimam — su *to*"
+      },
+      {
+       "id": "g5.3",
+       "en": "obey, follow",
+       "lv": "paklusti, sekti — be *to*"
+      },
+      {
+       "id": "g5.4",
+       "en": "The father is calling his son.",
+       "lv": "Tėvas šaukia sūnų."
+      },
+      {
+       "id": "g5.5",
+       "en": "The father is coming closer to his son.",
+       "lv": "Tėvas artėja prie sūnaus."
+      }
+     ]
+    },
+    {
+     "title": "*give* — duoti",
+     "id": "g-give",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "*give* reiškia ir „duoti“, ir „dovanoti“. Jei reikia aiškiai pasakyti, kad tai dovana, pridedama *as a present*."
+      },
+      {
+       "id": "g6.1",
+       "en": "I give",
+       "lv": "aš duodu"
+      },
+      {
+       "id": "g6.2",
+       "en": "you give",
+       "lv": "tu duodi"
+      },
+      {
+       "id": "g6.3",
+       "en": "he / she gives",
+       "lv": "jis / ji duoda"
+      },
+      {
+       "id": "g6.4",
+       "en": "we give",
+       "lv": "mes duodame"
+      },
+      {
+       "id": "g6.5",
+       "en": "you give",
+       "lv": "jūs duodate"
+      },
+      {
+       "id": "g6.6",
+       "en": "they give",
+       "lv": "jie / jos duoda"
+      }
+     ]
+    },
+    {
+     "title": "*come closer* — artėti",
+     "id": "g-closer",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Pažodžiui tai „ateiti arčiau“. Keičiasi tik *come*; prieš žmogų ar daiktą dedama *to*."
+      },
+      {
+       "id": "g7.1",
+       "en": "I come closer",
+       "lv": "aš artėju"
+      },
+      {
+       "id": "g7.2",
+       "en": "you come closer",
+       "lv": "tu artėji"
+      },
+      {
+       "id": "g7.3",
+       "en": "he / she comes closer",
+       "lv": "jis / ji artėja"
+      },
+      {
+       "id": "g7.4",
+       "en": "we come closer",
+       "lv": "mes artėjame"
+      },
+      {
+       "id": "g7.5",
+       "en": "you come closer",
+       "lv": "jūs artėjate"
+      },
+      {
+       "id": "g7.6",
+       "en": "they come closer",
+       "lv": "jie / jos artėja"
+      }
+     ]
+    },
+    {
+     "title": "Kur pridedama -s",
+     "id": "g-s",
+     "items": [
+      {
+       "id": "g8.1",
+       "en": "I follow, you follow, he follows",
+       "lv": "sekti"
+      },
+      {
+       "id": "g8.2",
+       "en": "I obey, you obey, he obeys",
+       "lv": "paklusti (prieš y yra balsis, todėl y lieka)"
+      },
+      {
+       "id": "g8.3",
+       "en": "it belongs, they belong",
+       "lv": "priklausyti"
+      },
+      {
+       "id": "g8.4",
+       "lv": "*belong* nevartojamas su -ing: *The forest belongs to the farmer.* — Miškas priklauso valstiečiui."
+      }
+     ]
+    },
+    {
+     "title": "Be artikelio",
+     "id": "g-bez",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Medžiagų ir daugelio valgių, pavyzdžiui, duonos ir pieno, skaičiuoti negalima, todėl prieš juos nėra *a* (bet: *an apple*). Jei kalbama apie duoną ar pieną apskritai, nėra ir *the*."
+      },
+      {
+       "id": "g9.2",
+       "en": "The farmer is giving the child bread and milk.",
+       "lv": "Ūkininkė duoda vaikui duonos ir pieno."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Tarimas",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Raidės ow žodžio gale dažnai tariamos kaip ou: *meadow* (MEdou), *follow* (FOlou)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Raidės ea gali skambėti ir kaip trumpa e: *bread* (bred), *meadow* (MEdou)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Žodyje *closer* raidė s tariama kaip s, o ne z: *closer* (KLOUsa)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Raidės ie žodžio viduryje dažnai skamba kaip ilga y: *field* (fyld)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Raidės ey žodyje *obey* skamba kaip ei: *obey* (eBEI)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Pratimas",
+   "intro": "Po *call* (šaukti) žmogus įvardijamas iškart. Po *come closer* (artėti) reikia *to*.",
+   "groups": [
+    {
+     "title": "Įrašyk *the* arba *to the*",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "en": "The father is calling ... man.",
+       "answer": "The father is calling the man."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "en": "The father is coming closer ... farmer.",
+       "answer": "The father is coming closer to the farmer."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "en": "The father is calling ... woman.",
+       "answer": "The father is calling the woman."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "en": "The father is calling ... child.",
+       "answer": "The father is calling the child."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "en": "The father is coming closer ... daughter.",
+       "answer": "The father is coming closer to the daughter."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "en": "The father is coming closer ... teacher.",
+       "answer": "The father is coming closer to the teacher."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "en": "The father is calling ... son.",
+       "answer": "The father is calling the son."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "en": "The father is coming closer ... carpenter.",
+       "answer": "The father is coming closer to the carpenter."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "en": "The father is calling ... young woman.",
+       "answer": "The father is calling the young woman."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "en": "The father is calling ... teacher.",
+       "answer": "The father is calling the teacher."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "en": "The father is coming closer ... girl.",
+       "answer": "The father is coming closer to the girl."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "en": "The father is calling ... aunt.",
+       "answer": "The father is calling the aunt."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "en": "The father is coming closer ... hunter.",
+       "answer": "The father is coming closer to the hunter."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "en": "The father is calling ... farmer.",
+       "answer": "The father is calling the farmer."
+      }
+     ]
+    },
+    {
+     "title": "Paversk daugiskaita",
+     "items": [
+      {
+       "id": "u.1",
+       "en": "The father is calling the man, the woman, the child, the son, the young woman, the aunt. → The father is calling the men, the women, the children, the sons, the young women, the aunts.",
+       "lv": "vienaskaita → daugiskaita"
+      },
+      {
+       "id": "u.2",
+       "en": "The father is coming closer to the farmer, the daughter, the teacher, the carpenter, the girl, the hunter. → The father is coming closer to the farmers, the daughters, the teachers, the carpenters, the girls, the hunters.",
+       "lv": "vienaskaita → daugiskaita"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Išversk",
+   "intro": "Pasakyk angliškai. Paskui kortelėje matysi atsakymą. Vyrui ir moteriai angliškai yra vienas žodis: ūkininkai ir ūkininkės — *the farmers*.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Ką šaukia tėvas?",
+       "en": "Who is the father calling?",
+       "also": [
+        "Who's the father calling?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Jis šaukia sūnų ir dukterį.",
+       "en": "He is calling his son and his daughter.",
+       "also": [
+        "He's calling his son and his daughter.",
+        "He is calling his son and daughter.",
+        "He is calling the son and the daughter."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kam priklauso šis miškas?",
+       "en": "Who does this forest belong to?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Šis miškas priklauso valstiečiui.",
+       "en": "This forest belongs to the farmer."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Kam paklūsta šuo?",
+       "en": "Who does the dog obey?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Šuo paklūsta ūkininkams ir ūkininkėms.",
+       "en": "The dog obeys the farmers."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Kiek šunų turi medžiotojas?",
+       "en": "How many dogs does the hunter have?",
+       "also": [
+        "How many dogs has the hunter got?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Medžiotojas turi penkis šunis.",
+       "en": "The hunter has five dogs.",
+       "also": [
+        "The hunter has got five dogs."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Koks yra šuo?",
+       "en": "What is the dog like?",
+       "also": [
+        "What's the dog like?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Šuo ištikimas.",
+       "en": "The dog is loyal."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kokie yra šunys?",
+       "en": "What are the dogs like?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Šunys ištikimi.",
+       "en": "The dogs are loyal."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Kas artėja prie mokinių (berniukų ir mergaičių)?",
+       "en": "Who is coming closer to the pupils?",
+       "also": [
+        "Who's coming closer to the pupils?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Mokytojas artėja prie mokinių (berniukų ir mergaičių).",
+       "en": "The teacher is coming closer to the pupils."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

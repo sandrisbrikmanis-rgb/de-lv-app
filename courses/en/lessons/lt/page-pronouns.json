@@ -1,0 +1,393 @@
+{
+ "id": "pagePronouns",
+ "title": "Įvardžiai",
+ "subtitle": "I, you, he …; me, you, him …; my, your, his …",
+ "intro": "Įvardžių formos: kas? (veiksnys), ką? ir kam? (papildinys), forma po prielinksnio ir priklausymas.",
+ "sections": [
+  {
+   "key": "kas",
+   "title": "Kas? — veiksnys",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.1",
+       "en": "I",
+       "lv": "aš",
+       "ipa": "ai"
+      },
+      {
+       "id": "n.2",
+       "en": "you",
+       "lv": "tu",
+       "ipa": "jū"
+      },
+      {
+       "id": "n.3",
+       "en": "he",
+       "lv": "jis",
+       "ipa": "hy"
+      },
+      {
+       "id": "n.4",
+       "en": "she",
+       "lv": "ji",
+       "ipa": "šy"
+      },
+      {
+       "id": "n.5",
+       "en": "it",
+       "lv": "jis, ji, tai (daiktas, gyvūnas)",
+       "ipa": "it"
+      },
+      {
+       "id": "n.6",
+       "en": "we",
+       "lv": "mes",
+       "ipa": "wy"
+      },
+      {
+       "id": "n.7",
+       "en": "you",
+       "lv": "jūs; Jūs (mandagiai)",
+       "ipa": "jū"
+      },
+      {
+       "id": "n.8",
+       "en": "they",
+       "lv": "jie, jos; tie, tos",
+       "ipa": "dhei"
+      },
+      {
+       "id": "n.9",
+       "lv": "*you* reiškia ir „tu“, ir „jūs“, ir mandagų „Jūs“. Reikšmė suprantama iš situacijos."
+      },
+      {
+       "id": "n.10",
+       "lv": "*they* sakoma apie vyrus, moteris ir daiktus. Skirtumo tarp „jie“ ir „jos“ angliškai nėra."
+      },
+      {
+       "id": "n.11",
+       "lv": "Apie daiktus sakoma *it*, o ne *he* ar *she*: *The table is low. It is brown.* — Stalas yra žemas. Jis yra rudas."
+      },
+      {
+       "id": "n.12",
+       "lv": "*I* visada rašoma didžiąja raide, o *you* sakinio viduryje — mažąja, net mandagiai kreipiantis."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ko",
+   "title": "Ką? — tiesioginis papildinys",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.1",
+       "en": "me",
+       "lv": "mane",
+       "ipa": "my"
+      },
+      {
+       "id": "a.2",
+       "en": "you",
+       "lv": "tave",
+       "ipa": "jū"
+      },
+      {
+       "id": "a.3",
+       "en": "him",
+       "lv": "jį (vyrą)",
+       "ipa": "him"
+      },
+      {
+       "id": "a.4",
+       "en": "her",
+       "lv": "ją (moterį)",
+       "ipa": "he:"
+      },
+      {
+       "id": "a.5",
+       "en": "it",
+       "lv": "jį, ją, tai (daiktą, gyvūną)",
+       "ipa": "it"
+      },
+      {
+       "id": "a.6",
+       "en": "us",
+       "lv": "mus",
+       "ipa": "as"
+      },
+      {
+       "id": "a.7",
+       "en": "you",
+       "lv": "jūs; Jūs (mandagiai)",
+       "ipa": "jū"
+      },
+      {
+       "id": "a.8",
+       "en": "them",
+       "lv": "juos, jas; tuos, tas",
+       "ipa": "dhem"
+      },
+      {
+       "id": "a.9",
+       "lv": "*you* ir *it* nesikeičia: jie vienodi, kai klausiama „kas?“ ir kai klausiama „ką?“."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kam",
+   "title": "Kam? — netiesioginis papildinys",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.0",
+       "lv": "Angliškai „ką?“ ir „kam?“ formos vienodos. *me* reiškia ir „mane“, ir „man“."
+      },
+      {
+       "id": "d.1",
+       "en": "me",
+       "lv": "man"
+      },
+      {
+       "id": "d.2",
+       "en": "you",
+       "lv": "tau"
+      },
+      {
+       "id": "d.3",
+       "en": "him",
+       "lv": "jam"
+      },
+      {
+       "id": "d.4",
+       "en": "her",
+       "lv": "jai"
+      },
+      {
+       "id": "d.5",
+       "en": "it",
+       "lv": "jam, jai, tam (daiktui, gyvūnui)"
+      },
+      {
+       "id": "d.6",
+       "en": "us",
+       "lv": "mums"
+      },
+      {
+       "id": "d.7",
+       "en": "you",
+       "lv": "jums; Jums (mandagiai)"
+      },
+      {
+       "id": "d.8",
+       "en": "them",
+       "lv": "jiems, joms; tiems, toms"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "priev",
+   "title": "Po prielinksnio",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Po prielinksnio (*for*, *with*, *to*, *from* …) vartojamos tos pačios formos: *me*, *him*, *her*, *us*, *them*."
+      },
+      {
+       "id": "p.1",
+       "en": "for me",
+       "lv": "man"
+      },
+      {
+       "id": "p.2",
+       "en": "for you",
+       "lv": "tau, jums, Jums"
+      },
+      {
+       "id": "p.3",
+       "en": "for him, for her",
+       "lv": "jam, jai"
+      },
+      {
+       "id": "p.4",
+       "en": "for us",
+       "lv": "mums"
+      },
+      {
+       "id": "p.5",
+       "en": "for them",
+       "lv": "jiems, joms"
+      },
+      {
+       "id": "p.6",
+       "en": "with me, with you",
+       "lv": "su manimi, su tavimi (17 pamoka)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "mans",
+   "title": "Kieno? — priklausymas",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "m.0",
+       "lv": "Šie žodžiai stovi prieš daiktavardį ir nesikeičia, kaip ir lietuvių „mano“: *my book* — mano knyga, *my books* — mano knygos. Artikelis tada nevartojamas."
+      },
+      {
+       "id": "m.1",
+       "en": "my",
+       "lv": "mano",
+       "ipa": "mai"
+      },
+      {
+       "id": "m.2",
+       "en": "your",
+       "lv": "tavo; jūsų; Jūsų",
+       "ipa": "jo:"
+      },
+      {
+       "id": "m.3",
+       "en": "his",
+       "lv": "jo (vyro)",
+       "ipa": "hiz"
+      },
+      {
+       "id": "m.4",
+       "en": "her",
+       "lv": "jos (moters)",
+       "ipa": "he:"
+      },
+      {
+       "id": "m.5",
+       "en": "its",
+       "lv": "jo, jos (daikto, gyvūno)",
+       "ipa": "its"
+      },
+      {
+       "id": "m.6",
+       "en": "our",
+       "lv": "mūsų",
+       "ipa": "aua"
+      },
+      {
+       "id": "m.7",
+       "en": "their",
+       "lv": "jų",
+       "ipa": "dhea"
+      },
+      {
+       "id": "m.8",
+       "lv": "*her* turi tris reikšmes: ją, jai ir jos. *I see her.* — Aš ją matau. *I am helping her.* — Aš jai padedu. *her book* — jos knyga"
+      },
+      {
+       "id": "m.9",
+       "lv": "Nesupainiok: *its* — jo, jos; *it's* = *it is* — tai yra."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izvele",
+   "title": "Kaip pasirinkti formą?",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.1",
+       "en": "I, he, she, we, they",
+       "lv": "kas daro? — veiksnys, prieš veiksmažodį"
+      },
+      {
+       "id": "k.2",
+       "en": "me, him, her, us, them",
+       "lv": "ką? kam? — papildinys, po veiksmažodžio arba prielinksnio"
+      },
+      {
+       "id": "k.3",
+       "en": "my, his, her, our, their",
+       "lv": "kieno? — priklausymas, prieš daiktavardį"
+      },
+      {
+       "id": "k.4",
+       "lv": "Veiksnio angliškai praleisti negalima (išskyrus liepimą: *Come!*): *I am singing.* — Aš dainuoju."
+      },
+      {
+       "id": "k.5",
+       "lv": "Papildinys stovi po veiksmažodžio, o ne prieš jį: *I see you.* — Aš tave matau."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "piemeri",
+   "title": "Pavyzdžiai",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e.1",
+       "en": "I see you.",
+       "lv": "Aš tave matau."
+      },
+      {
+       "id": "e.2",
+       "en": "I see him.",
+       "lv": "Aš jį (vyrą) matau."
+      },
+      {
+       "id": "e.3",
+       "en": "I see her.",
+       "lv": "Aš ją (moterį) matau."
+      },
+      {
+       "id": "e.4",
+       "en": "I am helping you.",
+       "lv": "Aš tau padedu."
+      },
+      {
+       "id": "e.5",
+       "en": "I am giving him a book.",
+       "lv": "Aš duodu jam knygą."
+      },
+      {
+       "id": "e.6",
+       "en": "We thank you.",
+       "lv": "Mes jums dėkojame."
+      },
+      {
+       "id": "e.7",
+       "en": "I like soup.",
+       "lv": "Man patinka sriuba."
+      },
+      {
+       "id": "e.9",
+       "en": "We like you.",
+       "lv": "Jūs mums patinkate."
+      },
+      {
+       "id": "e.8",
+       "lv": "Atsargiai su *like*: lietuviškai sakome „man patinka“, o angliškai veiksnys yra *I*, ne *me*."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,620 @@
+{
+ "id": "lesson9",
+ "title": "9 pamoka",
+ "subtitle": "Keli daiktai, this / that, vienaskaita ir daugiskaita",
+ "intro": "Devintoji pamoka: daiktavardžių daugiskaita, parodomieji įvardžiai this, that, these ir those, pratimai ir vertimas.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogai / sakiniai",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "There are several exercise books here.",
+       "lv": "Čia yra keletas sąsiuvinių."
+      },
+      {
+       "id": "d.2",
+       "en": "There are several pencils over there.",
+       "lv": "Ten yra keletas pieštukų."
+      },
+      {
+       "id": "d.3",
+       "en": "I take an exercise book.",
+       "lv": "Aš imu sąsiuvinį."
+      },
+      {
+       "id": "d.4",
+       "en": "I open the exercise book.",
+       "lv": "Aš atverčiu sąsiuvinį."
+      },
+      {
+       "id": "d.5",
+       "en": "I also take a pencil.",
+       "lv": "Aš imu ir pieštuką."
+      },
+      {
+       "id": "d.6",
+       "en": "I sharpen the pencil.",
+       "lv": "Aš padrožiu pieštuką."
+      },
+      {
+       "id": "d.7",
+       "en": "I sit down and write slowly.",
+       "lv": "Aš atsisėdu ir rašau lėtai."
+      },
+      {
+       "id": "d.8",
+       "en": "I write fast.",
+       "lv": "Aš rašau greitai."
+      },
+      {
+       "id": "d.9",
+       "en": "I am no longer writing.",
+       "lv": "Aš neberašau."
+      },
+      {
+       "id": "d.10",
+       "en": "I close the exercise book.",
+       "lv": "Aš užverčiu sąsiuvinį."
+      },
+      {
+       "id": "d.11",
+       "en": "I put down the pencil.",
+       "lv": "Aš padedu pieštuką."
+      },
+      {
+       "id": "d.12",
+       "en": "I am sitting calmly.",
+       "lv": "Aš sėdžiu ramiai."
+      },
+      {
+       "id": "d.13",
+       "en": "This letter is long.",
+       "lv": "Šis laiškas yra ilgas."
+      },
+      {
+       "id": "d.14",
+       "en": "This book is thick.",
+       "lv": "Ši knyga yra stora."
+      },
+      {
+       "id": "d.15",
+       "en": "This bowl is clean.",
+       "lv": "Šis dubuo yra švarus."
+      },
+      {
+       "id": "d.16",
+       "en": "These letters are long.",
+       "lv": "Šie laiškai yra ilgi."
+      },
+      {
+       "id": "d.17",
+       "en": "That letter is short.",
+       "lv": "Tas laiškas yra trumpas."
+      },
+      {
+       "id": "d.18",
+       "en": "That book is thin.",
+       "lv": "Ta knyga yra plona."
+      },
+      {
+       "id": "d.19",
+       "en": "That bowl is dirty.",
+       "lv": "Tas dubuo yra nešvarus."
+      },
+      {
+       "id": "d.20",
+       "en": "Those letters are short.",
+       "lv": "Tie laiškai yra trumpi."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Žodžiai",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "several",
+       "lv": "keletas, keli, kelios",
+       "ipa": "SEVrel"
+      },
+      {
+       "id": "v.2",
+       "en": "also",
+       "lv": "taip pat",
+       "ipa": "O:Lsou"
+      },
+      {
+       "id": "v.3",
+       "en": "slowly",
+       "lv": "lėtai",
+       "ipa": "SLOUli"
+      },
+      {
+       "id": "v.4",
+       "en": "fast",
+       "lv": "greitai",
+       "ipa": "fa:st"
+      },
+      {
+       "id": "v.5",
+       "en": "more",
+       "lv": "daugiau",
+       "ipa": "mo:"
+      },
+      {
+       "id": "v.6",
+       "en": "no longer",
+       "lv": "nebe, daugiau ne",
+       "ipa": "nou LONGga"
+      },
+      {
+       "id": "v.7",
+       "en": "close",
+       "lv": "uždaryti, užversti",
+       "ipa": "klouz"
+      },
+      {
+       "id": "v.8",
+       "en": "I close",
+       "lv": "aš uždarau",
+       "ipa": "ai klouz"
+      },
+      {
+       "id": "v.9",
+       "en": "calmly",
+       "lv": "ramiai",
+       "ipa": "KA:Mli"
+      },
+      {
+       "id": "v.10",
+       "en": "this",
+       "lv": "šis, ši",
+       "ipa": "dhis"
+      },
+      {
+       "id": "v.11",
+       "en": "that",
+       "lv": "tas, ta (toliau)",
+       "ipa": "dhät"
+      },
+      {
+       "id": "v.11a",
+       "en": "these",
+       "lv": "šie, šios",
+       "ipa": "dhyz"
+      },
+      {
+       "id": "v.11b",
+       "en": "those",
+       "lv": "tie, tos (toliau)",
+       "ipa": "dhouz"
+      },
+      {
+       "id": "v.12",
+       "en": "the letter",
+       "lv": "laiškas",
+       "ipa": "dhe LEta"
+      },
+      {
+       "id": "v.13",
+       "en": "the letters",
+       "lv": "laiškai",
+       "ipa": "dhe LEtaz"
+      },
+      {
+       "id": "v.14",
+       "en": "long",
+       "lv": "ilgas",
+       "ipa": "long"
+      },
+      {
+       "id": "v.15",
+       "en": "short",
+       "lv": "trumpas",
+       "ipa": "šo:t"
+      },
+      {
+       "id": "v.16",
+       "en": "clean",
+       "lv": "švarus",
+       "ipa": "klyn"
+      },
+      {
+       "id": "v.17",
+       "en": "dirty",
+       "lv": "nešvarus",
+       "ipa": "DE:ti"
+      },
+      {
+       "id": "v.18",
+       "lv": "Raidė l žodyje *calmly* (KA:Mli) netariama."
+      },
+      {
+       "id": "v.19",
+       "lv": "Raidė t žodžiuose *letter* (LEta) ir *dirty* (DE:ti) tariama aiškiai, o r negirdima."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "Parodomieji įvardžiai",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "*this* (šis, ši) rodo tai, kas yra arti, *that* (tas, ta) — tai, kas yra toliau. Giminės nėra: *this* tinka ir „šis“, ir „ši“. Daugiskaitoje vietoj *this* yra *these*, vietoj *that* — *those*."
+      },
+      {
+       "id": "g1.2",
+       "en": "this — these",
+       "lv": "šis, ši — šie, šios"
+      },
+      {
+       "id": "g1.3",
+       "en": "that — those",
+       "lv": "tas, ta — tie, tos"
+      },
+      {
+       "id": "g1.4",
+       "lv": "Klausykis balsio ilgumo: *this* (dhis) turi trumpą i, *these* (dhyz) — ilgą y."
+      }
+     ]
+    },
+    {
+     "title": "Vienaskaita",
+     "id": "g-vsk",
+     "items": [
+      {
+       "id": "g2.1",
+       "en": "this pencil",
+       "lv": "šis pieštukas"
+      },
+      {
+       "id": "g2.2",
+       "en": "that rubber",
+       "lv": "tas trintukas"
+      },
+      {
+       "id": "g2.3",
+       "en": "this exercise book",
+       "lv": "šis sąsiuvinis"
+      },
+      {
+       "id": "g2.4",
+       "lv": "Po veiksmažodžio forma nesikeičia: *I take this pencil.* — Aš imu šį pieštuką."
+      }
+     ]
+    },
+    {
+     "title": "Daugiskaita",
+     "id": "g-dsk",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "these pencils",
+       "lv": "šie pieštukai"
+      },
+      {
+       "id": "g3.2",
+       "en": "those rubbers",
+       "lv": "tie trintukai"
+      },
+      {
+       "id": "g3.3",
+       "en": "these exercise books",
+       "lv": "šie sąsiuviniai"
+      },
+      {
+       "id": "g3.4",
+       "lv": "Daugiskaitoje keičiasi abu žodžiai, taip pat ir veiksmažodis: *This letter is long.* — *These letters are long.*"
+      }
+     ]
+    },
+    {
+     "title": "Artikelis nevartojamas",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Jei prieš daiktavardį stovi *this*, *that*, *these*, *those*, *many*, *several*, *some* arba skaitvardis, artikelis paprastai nevartojamas. Po *all* dažnai eina *the*, jei kalbama apie konkrečius daiktus."
+      },
+      {
+       "id": "g4.2",
+       "en": "many exercise books, several children, some books",
+       "lv": "daug sąsiuvinių, keletas vaikų, kelios knygos"
+      },
+      {
+       "id": "g4.3",
+       "en": "this pupil, that girl, this window, those knives",
+       "lv": "šis mokinys, ta mergaitė, šis langas, tie peiliai"
+      },
+      {
+       "id": "g4.4",
+       "en": "all the pencils",
+       "lv": "visi pieštukai"
+      }
+     ]
+    },
+    {
+     "title": "*close* — uždaryti",
+     "id": "g-cerrar",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "I close",
+       "lv": "aš uždarau"
+      },
+      {
+       "id": "g5.2",
+       "en": "you close",
+       "lv": "tu uždarai"
+      },
+      {
+       "id": "g5.3",
+       "en": "he / she closes",
+       "lv": "jis / ji uždaro"
+      },
+      {
+       "id": "g5.4",
+       "en": "we close",
+       "lv": "mes uždarome"
+      },
+      {
+       "id": "g5.5",
+       "en": "you close",
+       "lv": "jūs uždarote"
+      },
+      {
+       "id": "g5.6",
+       "en": "they close",
+       "lv": "jie / jos uždaro"
+      },
+      {
+       "id": "g5.7",
+       "lv": "Forma *closes* tariama dviem skiemenimis: (KLOUziz)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Pratimas",
+   "intro": "Pakeisk sakinį: 1) jis, 2) mes, 3) daiktavardis daugiskaita.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "I take an exercise book. → He takes an exercise book. → We take an exercise book. → I take some exercise books.",
+       "lv": "aš → jis → mes → daiktavardis daugiskaita"
+      },
+      {
+       "id": "u.2",
+       "en": "I open the exercise book. → He opens the exercise book. → We open the exercise book. → I open the exercise books.",
+       "lv": "aš → jis → mes → daiktavardis daugiskaita"
+      },
+      {
+       "id": "u.3",
+       "en": "I also take a pencil. → He also takes a pencil. → We also take a pencil. → I also take some pencils.",
+       "lv": "aš → jis → mes → daiktavardis daugiskaita"
+      },
+      {
+       "id": "u.4",
+       "en": "I sharpen the pencil. → He sharpens the pencil. → We sharpen the pencil. → I sharpen the pencils.",
+       "lv": "aš → jis → mes → daiktavardis daugiskaita"
+      },
+      {
+       "id": "u.5",
+       "en": "I sit down and write slowly. → He sits down and writes slowly. → We sit down and write slowly.",
+       "lv": "aš → jis → mes (daiktavardžio sakinyje nėra)"
+      },
+      {
+       "id": "u.6",
+       "en": "I write fast. → He writes fast. → We write fast.",
+       "lv": "aš → jis → mes (daiktavardžio sakinyje nėra)"
+      },
+      {
+       "id": "u.7",
+       "en": "I close the exercise book. → He closes the exercise book. → We close the exercise book. → I close the exercise books.",
+       "lv": "aš → jis → mes → daiktavardis daugiskaita"
+      },
+      {
+       "id": "u.8",
+       "en": "I put down the pencil. → He puts down the pencil. → We put down the pencil. → I put down the pencils.",
+       "lv": "aš → jis → mes → daiktavardis daugiskaita"
+      },
+      {
+       "id": "u.9",
+       "en": "I am sitting calmly. → He is sitting calmly. → We are sitting calmly.",
+       "lv": "aš → jis → mes (daiktavardžio sakinyje nėra)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Išversk",
+   "intro": "Pasakyk angliškai. Paskui kortelėje matysi atsakymą.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Mergaitė atsisėda ir rašo laišką.",
+       "en": "The girl sits down and writes a letter.",
+       "also": [
+        "The girl is sitting down and writing a letter."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ar laiškas trumpas?",
+       "en": "Is the letter short?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Ne, laiškas nėra trumpas, jis ilgas.",
+       "en": "No, the letter is not short; it is long.",
+       "also": [
+        "No, the letter isn't short; it's long."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Ką jūs darote?",
+       "en": "What are you doing?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Mes sėdime ir skaitome.",
+       "en": "We are sitting and reading.",
+       "also": [
+        "We're sitting and reading."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Paulai, atsisėsk ir skaityk!",
+       "en": "Paul, sit down and read!"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Pone mokytojau, atsisėskite ir skaitykite!",
+       "en": "Sir, sit down and read!"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Kaip vaikai rašo?",
+       "en": "How do the children write?",
+       "also": [
+        "How are the children writing?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Ar jie rašo greitai, ar lėtai?",
+       "en": "Do they write fast or slowly?",
+       "also": [
+        "Do they write quickly or slowly?",
+        "Are they writing fast or slowly?",
+        "Are they writing quickly or slowly?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Jie rašo labai lėtai.",
+       "en": "They write very slowly.",
+       "also": [
+        "They are writing very slowly.",
+        "They're writing very slowly."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kokia yra ši lėkštė?",
+       "en": "What is this plate like?",
+       "also": [
+        "What's this plate like?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Ši lėkštė nėra švari, ji nešvari.",
+       "en": "This plate is not clean; it is dirty.",
+       "also": [
+        "This plate isn't clean; it's dirty."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Ar laiškai ilgi, ar trumpi?",
+       "en": "Are the letters long or short?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Anna, padrožk šį pieštuką!",
+       "en": "Anna, sharpen this pencil!"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Pone mokytojau, prašom padrožti šį pieštuką!",
+       "en": "Sir, please sharpen this pencil!",
+       "also": [
+        "Sir, sharpen this pencil, please!"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Padėk tą pieštuką!",
+       "en": "Put down that pencil!",
+       "also": [
+        "Put that pencil down!"
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Uždaryk langą!",
+       "en": "Close the window!",
+       "also": [
+        "Shut the window!"
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Ką mergaitė pagaliau daro?",
+       "en": "What does the girl finally do?",
+       "also": [
+        "What is the girl finally doing?",
+        "What's the girl finally doing?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Ji uždaro langą ir išeina laukan.",
+       "en": "She closes the window and goes out.",
+       "also": [
+        "She closes the window and goes outside.",
+        "She shuts the window and goes out.",
+        "She is closing the window and going out.",
+        "She's closing the window and going out."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

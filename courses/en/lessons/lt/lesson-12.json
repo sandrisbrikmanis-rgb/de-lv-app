@@ -1,0 +1,801 @@
+{
+ "id": "lesson12",
+ "title": "12 pamoka",
+ "subtitle": "Laipsniavimas, than / as ... as, amžius, būdvardžiai ir spalvos",
+ "intro": "Dvyliktoji pamoka: laipsniavimas, than ir as ... as, amžius, būdvardžiai ir spalvos.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogai / sakiniai",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "What is your name? My name is Jack Pitt.",
+       "lv": "Kuo tu vardu? Mano vardas Jackas Pittas."
+      },
+      {
+       "id": "d.2",
+       "en": "How many brothers do you have, Jack? I have one brother.",
+       "lv": "Kiek tu turi brolių, Jackai? Aš turiu vieną brolį."
+      },
+      {
+       "id": "d.3",
+       "en": "What is his name? His name is Max.",
+       "lv": "Kuo jis vardu? Jo vardas Maxas."
+      },
+      {
+       "id": "d.4",
+       "en": "Is Max tall? No, he is shorter than me.",
+       "lv": "Ar Maxas aukštas? Ne, jis žemesnis už mane."
+      },
+      {
+       "id": "d.5",
+       "en": "How old are you? I am twelve years old.",
+       "lv": "Kiek tau metų? Man dvylika metų."
+      },
+      {
+       "id": "d.6",
+       "en": "How old is Max? Max is ten years old.",
+       "lv": "Kiek metų Maxui? Maxui dešimt metų."
+      },
+      {
+       "id": "d.7",
+       "en": "How many sisters do you have? I have two sisters.",
+       "lv": "Kiek tu turi seserų? Aš turiu dvi seseris."
+      },
+      {
+       "id": "d.8",
+       "en": "What are their names? Their names are Ella and Ivy.",
+       "lv": "Kuo jos vardu? Jų vardai Ella ir Ivy."
+      },
+      {
+       "id": "d.9",
+       "en": "Ivy is older than me; she is thirteen years old.",
+       "lv": "Ivy vyresnė už mane; jai trylika metų."
+      },
+      {
+       "id": "d.10",
+       "en": "She is as old as my cousin.",
+       "lv": "Ji tokio pat amžiaus kaip mano pusbrolis."
+      },
+      {
+       "id": "d.11",
+       "en": "Who is the oldest? The grandmother is the oldest.",
+       "lv": "Kas vyriausias? Senelė yra vyriausia."
+      },
+      {
+       "id": "d.12",
+       "en": "Who is older, Mrs Miller or the teacher?",
+       "lv": "Kas vyresnis, ponia Miller ar mokytojas?"
+      },
+      {
+       "id": "d.13",
+       "en": "Mrs Miller is as old as the teacher.",
+       "lv": "Ponia Miller yra tokio pat amžiaus kaip mokytojas."
+      },
+      {
+       "id": "d.14",
+       "en": "Who is the youngest? Ella is the youngest.",
+       "lv": "Kas jauniausia? Ella yra jauniausia."
+      },
+      {
+       "id": "d.15",
+       "en": "The brother is lazy, but the sister is hard-working.",
+       "lv": "Brolis yra tingus, bet sesuo yra stropi."
+      },
+      {
+       "id": "d.16",
+       "en": "The pupil is short, but the teacher is tall.",
+       "lv": "Mokinys yra žemas, bet mokytojas yra aukštas."
+      },
+      {
+       "id": "d.17",
+       "en": "The pupil is young, but the teacher is old.",
+       "lv": "Mokinė yra jauna, bet mokytoja yra sena."
+      },
+      {
+       "id": "d.18",
+       "en": "The son is healthy, but the daughter is ill.",
+       "lv": "Sūnus yra sveikas, bet duktė serga."
+      },
+      {
+       "id": "d.19",
+       "en": "The pen is blue; the pencil is brown.",
+       "lv": "Rašiklis yra mėlynas, pieštukas yra rudas."
+      },
+      {
+       "id": "d.20",
+       "en": "The ruler is yellow; the rubber is grey.",
+       "lv": "Liniuotė yra geltona, trintukas yra pilkas."
+      },
+      {
+       "id": "d.21",
+       "en": "The tree is green; the flower is red.",
+       "lv": "Medis yra žalias, gėlė yra raudona."
+      },
+      {
+       "id": "d.22",
+       "en": "The ink is black; the chalk is white.",
+       "lv": "Rašalas yra juodas, kreida yra balta."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Žodžiai",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "be called",
+       "lv": "vadintis, būti vardu",
+       "ipa": "by ko:ld"
+      },
+      {
+       "id": "v.2",
+       "en": "what is your name?",
+       "lv": "kuo tu vardu?",
+       "ipa": "wot iz jo: neim"
+      },
+      {
+       "id": "v.3",
+       "en": "my name is",
+       "lv": "mano vardas",
+       "ipa": "mai neim iz"
+      },
+      {
+       "id": "v.4",
+       "en": "the pit",
+       "lv": "duobė",
+       "ipa": "dhe pit"
+      },
+      {
+       "id": "v.5",
+       "en": "how many?",
+       "lv": "kiek?",
+       "ipa": "hau MEni"
+      },
+      {
+       "id": "v.6",
+       "en": "tall",
+       "lv": "aukštas (ūgio)",
+       "ipa": "to:l"
+      },
+      {
+       "id": "v.7",
+       "en": "short",
+       "lv": "žemas (ūgio)",
+       "ipa": "šo:t"
+      },
+      {
+       "id": "v.8",
+       "en": "shorter than me",
+       "lv": "žemesnis už mane",
+       "ipa": "ŠO:ta dhän my"
+      },
+      {
+       "id": "v.9",
+       "en": "older",
+       "lv": "vyresnis",
+       "ipa": "OULda"
+      },
+      {
+       "id": "v.10",
+       "en": "young",
+       "lv": "jaunas",
+       "ipa": "jang"
+      },
+      {
+       "id": "v.11",
+       "en": "younger",
+       "lv": "jaunesnis",
+       "ipa": "JANGga"
+      },
+      {
+       "id": "v.12",
+       "en": "as old as",
+       "lv": "tokio pat amžiaus kaip",
+       "ipa": "äz ould äz"
+      },
+      {
+       "id": "v.13",
+       "en": "my",
+       "lv": "mano",
+       "ipa": "mai"
+      },
+      {
+       "id": "v.14",
+       "en": "the cousin",
+       "lv": "pusbrolis (taip pat pusseserė)",
+       "ipa": "dhe KAZen"
+      },
+      {
+       "id": "v.15",
+       "en": "the oldest",
+       "lv": "vyriausias, vyriausia",
+       "ipa": "dhy OULdist"
+      },
+      {
+       "id": "v.16",
+       "en": "the youngest",
+       "lv": "jauniausias, jauniausia",
+       "ipa": "dhe JANGgist"
+      },
+      {
+       "id": "v.17",
+       "en": "lazy",
+       "lv": "tingus",
+       "ipa": "LEIzi"
+      },
+      {
+       "id": "v.18",
+       "en": "hard-working",
+       "lv": "stropus",
+       "ipa": "ha:d WE:king"
+      },
+      {
+       "id": "v.19",
+       "en": "blue",
+       "lv": "mėlynas",
+       "ipa": "blū"
+      },
+      {
+       "id": "v.20",
+       "en": "brown",
+       "lv": "rudas",
+       "ipa": "braun"
+      },
+      {
+       "id": "v.21",
+       "en": "yellow",
+       "lv": "geltonas",
+       "ipa": "JELou"
+      },
+      {
+       "id": "v.22",
+       "en": "the ruler",
+       "lv": "liniuotė",
+       "ipa": "dhe RŪla"
+      },
+      {
+       "id": "v.23",
+       "en": "grey",
+       "lv": "pilkas",
+       "ipa": "grei"
+      },
+      {
+       "id": "v.24",
+       "en": "the tree",
+       "lv": "medis",
+       "ipa": "dhe try"
+      },
+      {
+       "id": "v.25",
+       "en": "green",
+       "lv": "žalias",
+       "ipa": "gryn"
+      },
+      {
+       "id": "v.26",
+       "en": "the flower",
+       "lv": "gėlė",
+       "ipa": "dhe FLAUa"
+      },
+      {
+       "id": "v.27",
+       "en": "red",
+       "lv": "raudonas",
+       "ipa": "red"
+      },
+      {
+       "id": "v.28",
+       "en": "the ink",
+       "lv": "rašalas",
+       "ipa": "dhy ink"
+      },
+      {
+       "id": "v.29",
+       "en": "the chalk",
+       "lv": "kreida",
+       "ipa": "dhe čo:k"
+      },
+      {
+       "id": "v.30",
+       "en": "white",
+       "lv": "baltas",
+       "ipa": "wait"
+      },
+      {
+       "id": "v.31",
+       "en": "black",
+       "lv": "juodas",
+       "ipa": "bläk"
+      },
+      {
+       "id": "v.32",
+       "en": "the son, the daughter",
+       "lv": "sūnus, duktė",
+       "ipa": "dhe san, dhe DO:ta"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Tarimas",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Raidė o žodyje *old* tariama kaip ou: (ould). Taip pat skamba ow žodžio *yellow* gale: (JELou)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Žodyje *chalk* raidė l netariama: (čo:k). Žodyje *white* netariama h: (wait), o žodyje *daughter* netariamos gh: (DO:ta)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Žodžio *young* gale yra tik vienas garsas ng (jang), bet žodžiuose *younger* ir *youngest* po jo girdima ir g: (JANGga), (JANGgist)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "Aukštesnysis laipsnis",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Trumpiems būdvardžiams pridedama -er. Prieš ilgesnius žodžius dedama *more* (labiau). Lyginama su *than* (negu, už)."
+      },
+      {
+       "id": "g1.2",
+       "en": "tall — taller",
+       "lv": "aukštas — aukštesnis"
+      },
+      {
+       "id": "g1.3",
+       "en": "short — shorter",
+       "lv": "trumpas, žemo ūgio — trumpesnis, žemesnis"
+      },
+      {
+       "id": "g1.4",
+       "en": "big — bigger",
+       "lv": "didelis — didesnis (g dvigubinama)"
+      },
+      {
+       "id": "g1.5",
+       "en": "lazy — lazier",
+       "lv": "tingus — tingesnis (y virsta i)"
+      },
+      {
+       "id": "g1.6",
+       "en": "hard-working — more hard-working",
+       "lv": "stropus — stropesnis"
+      },
+      {
+       "id": "g1.7",
+       "en": "Max is shorter than me.",
+       "lv": "Maxas yra žemesnis už mane."
+      },
+      {
+       "id": "g1.8",
+       "lv": "Pokalbyje sakoma *than me*. Galima sakyti ir *than I am* — negu aš."
+      }
+     ]
+    },
+    {
+     "title": "Lygybė: *as ... as*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Lygybė reiškiama *as ... as* (toks pat ... kaip). Būdvardis lieka nelyginamojo laipsnio."
+      },
+      {
+       "id": "g2.2",
+       "en": "Ivy is as tall as my cousin.",
+       "lv": "Ivy yra tokia pat aukšta kaip mano pusbrolis."
+      },
+      {
+       "id": "g2.3",
+       "en": "Ivy is as old as my cousin.",
+       "lv": "Ivy yra tokio pat amžiaus kaip mano pusbrolis."
+      },
+      {
+       "id": "g2.4",
+       "en": "Max is not as tall as Ralph.",
+       "lv": "Maxas nėra toks aukštas kaip Ralphas."
+      }
+     ]
+    },
+    {
+     "title": "Aukščiausiasis laipsnis",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Aukščiausiasis laipsnis sudaromas su *the* ir galūne -est: *the tallest*. Prieš ilgesnius žodžius dedama *the most*: *the most hard-working*."
+      },
+      {
+       "id": "g3.2",
+       "en": "Ella is the youngest.",
+       "lv": "Ella yra jauniausia."
+      },
+      {
+       "id": "g3.3",
+       "en": "The grandmother is the oldest.",
+       "lv": "Senelė yra vyriausia."
+      }
+     ]
+    },
+    {
+     "title": "Amžius",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Lietuviškai sakome „man dešimt metų“. Angliškai apie amžių vartojama ne *have*, o *am*, *is* arba *are*."
+      },
+      {
+       "id": "g4.2",
+       "en": "I am ten years old.",
+       "lv": "Man dešimt metų."
+      },
+      {
+       "id": "g4.3",
+       "en": "Ivy is older than me.",
+       "lv": "Ivy yra vyresnė už mane."
+      }
+     ]
+    },
+    {
+     "title": "Netaisyklingas laipsniavimas",
+     "id": "g-irr",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "good — better — the best",
+       "lv": "geras — geresnis — geriausias"
+      },
+      {
+       "id": "g5.2",
+       "en": "bad — worse — the worst",
+       "lv": "blogas — blogesnis — blogiausias"
+      },
+      {
+       "id": "g5.3",
+       "en": "much / many — more — the most",
+       "lv": "daug — daugiau — daugiausia"
+      },
+      {
+       "id": "g5.4",
+       "en": "little — less — the least",
+       "lv": "mažai — mažiau — mažiausiai"
+      },
+      {
+       "id": "g5.5",
+       "en": "far — further — the furthest",
+       "lv": "toli — toliau — toliausiai"
+      }
+     ]
+    },
+    {
+     "title": "Spalvos",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Spalvos yra būdvardžiai, ir angliškai jie nesikeičia: *the red flower* — raudona gėlė, *the red flowers* — raudonos gėlės."
+      },
+      {
+       "id": "g6.2",
+       "en": "What colour is the flower? It is red.",
+       "lv": "Kokios spalvos yra gėlė? Ji raudona."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Išversk",
+   "intro": "Pasakyk angliškai. Paskui kortelėje matysi atsakymą.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kas vyresnis, tu ar aš?",
+       "en": "Who is older, you or me?",
+       "also": [
+        "Who is older, you or I?",
+        "Who's older, you or me?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Tu vyresnis už mane.",
+       "en": "You are older than me.",
+       "also": [
+        "You're older than me.",
+        "You are older than I am."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kas vyriausias?",
+       "en": "Who is the oldest?",
+       "also": [
+        "Who's the oldest?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Paulas yra vyriausias.",
+       "en": "Paul is the oldest."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Kuo tu vardu?",
+       "en": "What is your name?",
+       "also": [
+        "What's your name?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Mano vardas Peteris.",
+       "en": "My name is Peter.",
+       "also": [
+        "My name's Peter.",
+        "I am called Peter."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Kuo jis vardu?",
+       "en": "What is his name?",
+       "also": [
+        "What's his name?",
+        "What is he called?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Jo vardas Johnas.",
+       "en": "His name is John.",
+       "also": [
+        "His name's John.",
+        "He is called John."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Kuo Jūs vardu?",
+       "en": "What is your name?",
+       "also": [
+        "What's your name?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Kiek Jums metų?",
+       "en": "How old are you?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Man 20 metų.",
+       "en": "I am twenty years old.",
+       "also": [
+        "I'm twenty years old.",
+        "I am twenty."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Ar Maxas aukštas?",
+       "en": "Is Max tall?",
+       "also": [
+        "Is Max big?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Ne, Maxas nėra aukštas, Ralphas yra aukštesnis.",
+       "en": "No, Max is not tall; Ralph is taller.",
+       "also": [
+        "No, Max isn't tall; Ralph is taller.",
+        "No, Max is not big; Ralph is bigger."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Kas aukščiausias?",
+       "en": "Who is the tallest?",
+       "also": [
+        "Who's the tallest?",
+        "Who is the biggest?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Frankas yra aukščiausias.",
+       "en": "Frank is the tallest.",
+       "also": [
+        "Frank is the biggest."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Kiek metų motinai?",
+       "en": "How old is the mother?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Motina tokio pat amžiaus kaip tėvas.",
+       "en": "The mother is as old as the father."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Kiek tu turi seserų?",
+       "en": "How many sisters do you have?",
+       "also": [
+        "How many sisters have you got?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Aš turiu tris seseris.",
+       "en": "I have three sisters.",
+       "also": [
+        "I've got three sisters."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Kuo jos vardu?",
+       "en": "What are their names?",
+       "also": [
+        "What are they called?"
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Jų vardai Ella, Martha ir Alice.",
+       "en": "Their names are Ella, Martha and Alice.",
+       "also": [
+        "They are called Ella, Martha and Alice."
+       ]
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Kiek brolių Jūs turite?",
+       "en": "How many brothers do you have?",
+       "also": [
+        "How many brothers have you got?"
+       ]
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Aš turiu vieną brolį.",
+       "en": "I have one brother.",
+       "also": [
+        "I have a brother.",
+        "I've got one brother."
+       ]
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Kokios spalvos yra rašalas?",
+       "en": "What colour is the ink?"
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "Jis juodas.",
+       "en": "It is black.",
+       "also": [
+        "It's black."
+       ]
+      },
+      {
+       "id": "t.26",
+       "type": "translate",
+       "lv": "Kokios spalvos yra kreida?",
+       "en": "What colour is the chalk?"
+      },
+      {
+       "id": "t.27",
+       "type": "translate",
+       "lv": "Ji balta.",
+       "en": "It is white.",
+       "also": [
+        "It's white."
+       ]
+      },
+      {
+       "id": "t.28",
+       "type": "translate",
+       "lv": "Kokios spalvos yra gėlės?",
+       "en": "What colour are the flowers?"
+      },
+      {
+       "id": "t.29",
+       "type": "translate",
+       "lv": "Jos mėlynos, raudonos, geltonos ir baltos.",
+       "en": "They are blue, red, yellow and white.",
+       "also": [
+        "They're blue, red, yellow and white."
+       ]
+      },
+      {
+       "id": "t.30",
+       "type": "translate",
+       "lv": "Ar brolis sveikas?",
+       "en": "Is the brother healthy?",
+       "also": [
+        "Is the brother well?"
+       ]
+      },
+      {
+       "id": "t.31",
+       "type": "translate",
+       "lv": "Taip, brolis sveikas, bet sesuo serga.",
+       "en": "Yes, the brother is healthy, but the sister is ill.",
+       "also": [
+        "Yes, the brother is well, but the sister is ill."
+       ]
+      },
+      {
+       "id": "t.32",
+       "type": "translate",
+       "lv": "Ar jūs laimingi?",
+       "en": "Are you happy?"
+      },
+      {
+       "id": "t.33",
+       "type": "translate",
+       "lv": "Taip, mes laimingi, nes esame sveiki.",
+       "en": "Yes, we are happy because we are healthy.",
+       "also": [
+        "Yes, we're happy because we're healthy."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

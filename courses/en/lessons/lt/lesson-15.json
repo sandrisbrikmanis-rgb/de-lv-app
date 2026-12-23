@@ -1,0 +1,864 @@
+{
+ "id": "lesson15",
+ "title": "15 pamoka",
+ "subtitle": "should, may, eat, vaisiai",
+ "intro": "Penkioliktoji pamoka: should (reikėtų, pareiga), may (galima), eat (valgyti) ir vaisių pavadinimai.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekstas / Skaitymas",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I should not take the knife because I must not peel the apple.",
+       "lv": "Man nereikėtų imti peilio, nes man negalima skusti obuolio."
+      },
+      {
+       "id": "d.2",
+       "en": "You should not take the knife because you must not peel the apple.",
+       "lv": "Tau nereikėtų imti peilio, nes tau negalima skusti obuolio."
+      },
+      {
+       "id": "d.3",
+       "en": "He should not take the knife because he must not peel the apple.",
+       "lv": "Jam nereikėtų imti peilio, nes jam negalima skusti obuolio."
+      },
+      {
+       "id": "d.4",
+       "en": "She should not take the knife because she must not peel the apple.",
+       "lv": "Jai nereikėtų imti peilio, nes jai negalima skusti obuolio."
+      },
+      {
+       "id": "d.5",
+       "en": "The child should not take the knife because the child must not peel the apple.",
+       "lv": "Vaikui nereikėtų imti peilio, nes vaikui negalima skusti obuolio."
+      },
+      {
+       "id": "d.6",
+       "en": "We should not take the knife because we must not peel the apple.",
+       "lv": "Mums nereikėtų imti peilio, nes mums negalima skusti obuolio."
+      },
+      {
+       "id": "d.7",
+       "en": "You should not take the knife because you must not peel the apple.",
+       "lv": "Jums nereikėtų imti peilio, nes jums negalima skusti obuolio."
+      },
+      {
+       "id": "d.8",
+       "en": "They should not take the knife because they must not peel the apple.",
+       "lv": "Jiems nereikėtų imti peilio, nes jiems negalima skusti obuolio."
+      },
+      {
+       "id": "d.9",
+       "en": "Fred, do you see the apples over there?",
+       "lv": "Fredai, ar tu matai ten obuolius?"
+      },
+      {
+       "id": "d.10",
+       "en": "May I take a knife?",
+       "lv": "Ar man galima paimti peilį?"
+      },
+      {
+       "id": "d.11",
+       "en": "Yes, take a knife!",
+       "lv": "Taip, imk peilį!"
+      },
+      {
+       "id": "d.12",
+       "en": "What is the boy doing?",
+       "lv": "Ką daro berniukas?"
+      },
+      {
+       "id": "d.13",
+       "en": "He is taking a knife.",
+       "lv": "Jis ima peilį."
+      },
+      {
+       "id": "d.14",
+       "en": "May Jack peel an apple?",
+       "lv": "Ar Jackui galima nuskusti obuolį?"
+      },
+      {
+       "id": "d.15",
+       "en": "Yes, he may peel an apple.",
+       "lv": "Taip, jam galima nuskusti obuolį."
+      },
+      {
+       "id": "d.16",
+       "en": "May Carol and Robert also peel an apple and cut it in half?",
+       "lv": "Ar Carol ir Robertui irgi galima nuskusti obuolį ir perpjauti jį pusiau?"
+      },
+      {
+       "id": "d.17",
+       "en": "Yes, they may peel the apple and cut it in half.",
+       "lv": "Taip, jiems galima nuskusti obuolį ir perpjauti jį pusiau."
+      },
+      {
+       "id": "d.18",
+       "en": "What do the children like eating?",
+       "lv": "Ką vaikai mielai valgo?"
+      },
+      {
+       "id": "d.19",
+       "en": "The children like eating apples, pears, plums and cherries.",
+       "lv": "Vaikai mielai valgo obuolius, kriaušes, slyvas ir vyšnias."
+      },
+      {
+       "id": "d.20",
+       "en": "Eat the apple!",
+       "lv": "Valgyk obuolį!"
+      },
+      {
+       "id": "d.21",
+       "en": "What is Lucy doing?",
+       "lv": "Ką daro Lucy?"
+      },
+      {
+       "id": "d.22",
+       "en": "She is eating the apple.",
+       "lv": "Ji valgo obuolį."
+      },
+      {
+       "id": "d.23",
+       "en": "Mrs Miller, please eat an apple too!",
+       "lv": "Ponia Miller, prašau, valgykite ir Jūs obuolį!"
+      },
+      {
+       "id": "d.24",
+       "en": "Mum, may we eat these pears?",
+       "lv": "Mama, ar mums galima valgyti šias kriaušes?"
+      },
+      {
+       "id": "d.25",
+       "en": "No, children, you should not eat these pears; they are not ripe, they are unripe.",
+       "lv": "Ne, vaikai, šių kriaušių jums nereikėtų valgyti; jos neprinokusios, jos žalios."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Žodžiai",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "should",
+       "lv": "reikėtų, derėtų (pareiga, patarimas)",
+       "ipa": "šud"
+      },
+      {
+       "id": "v.2",
+       "en": "I should",
+       "lv": "aš turiu, man reikia",
+       "ipa": "ai šud"
+      },
+      {
+       "id": "v.3",
+       "en": "you should",
+       "lv": "tu turi, tau reikia",
+       "ipa": "jū šud"
+      },
+      {
+       "id": "v.4",
+       "en": "he should",
+       "lv": "jis turi, jam reikia",
+       "ipa": "hy šud"
+      },
+      {
+       "id": "v.5",
+       "en": "she should",
+       "lv": "ji turi, jai reikia",
+       "ipa": "šy šud"
+      },
+      {
+       "id": "v.6",
+       "en": "we should",
+       "lv": "mes turime, mums reikia",
+       "ipa": "wy šud"
+      },
+      {
+       "id": "v.7",
+       "en": "you should",
+       "lv": "jūs turite, jums reikia",
+       "ipa": "jū šud"
+      },
+      {
+       "id": "v.8",
+       "en": "they should",
+       "lv": "jiems / joms reikėtų",
+       "ipa": "dhei šud"
+      },
+      {
+       "id": "v.9",
+       "en": "may",
+       "lv": "būti leidžiama, galima",
+       "ipa": "mei"
+      },
+      {
+       "id": "v.10",
+       "en": "I may",
+       "lv": "man galima",
+       "ipa": "ai mei"
+      },
+      {
+       "id": "v.11",
+       "en": "you may",
+       "lv": "tau galima",
+       "ipa": "jū mei"
+      },
+      {
+       "id": "v.12",
+       "en": "he may",
+       "lv": "jam galima",
+       "ipa": "hy mei"
+      },
+      {
+       "id": "v.13",
+       "en": "she may",
+       "lv": "jai galima",
+       "ipa": "šy mei"
+      },
+      {
+       "id": "v.14",
+       "en": "we may",
+       "lv": "mums galima",
+       "ipa": "wy mei"
+      },
+      {
+       "id": "v.15",
+       "en": "you may",
+       "lv": "jums galima",
+       "ipa": "jū mei"
+      },
+      {
+       "id": "v.16",
+       "en": "they may",
+       "lv": "jiems / joms galima",
+       "ipa": "dhei mei"
+      },
+      {
+       "id": "v.43",
+       "en": "must not",
+       "lv": "negalima, draudžiama",
+       "ipa": "mast not"
+      },
+      {
+       "id": "v.17",
+       "en": "not",
+       "lv": "ne (neiginys)",
+       "ipa": "not"
+      },
+      {
+       "id": "v.18",
+       "en": "the knife",
+       "lv": "peilis",
+       "ipa": "dhe naif"
+      },
+      {
+       "id": "v.19",
+       "en": "the apple",
+       "lv": "obuolys",
+       "ipa": "dhy äpl"
+      },
+      {
+       "id": "v.20",
+       "en": "the apples",
+       "lv": "obuoliai",
+       "ipa": "dhy äplz"
+      },
+      {
+       "id": "v.21",
+       "en": "peel",
+       "lv": "skusti (peiliu); lupti",
+       "ipa": "pyl"
+      },
+      {
+       "id": "v.22",
+       "en": "cut in half",
+       "lv": "perpjauti pusiau",
+       "ipa": "kat in ha:f"
+      },
+      {
+       "id": "v.23",
+       "en": "the pear",
+       "lv": "kriaušė",
+       "ipa": "dhe pea"
+      },
+      {
+       "id": "v.24",
+       "en": "the pears",
+       "lv": "kriaušės",
+       "ipa": "dhe peaz"
+      },
+      {
+       "id": "v.25",
+       "en": "the plum",
+       "lv": "slyva",
+       "ipa": "dhe plam"
+      },
+      {
+       "id": "v.26",
+       "en": "the plums",
+       "lv": "slyvos",
+       "ipa": "dhe plamz"
+      },
+      {
+       "id": "v.27",
+       "en": "the cherry",
+       "lv": "vyšnia",
+       "ipa": "dhe ČEri"
+      },
+      {
+       "id": "v.28",
+       "en": "the cherries",
+       "lv": "vyšnios",
+       "ipa": "dhe ČEriz"
+      },
+      {
+       "id": "v.29",
+       "en": "I like eating",
+       "lv": "aš mielai valgau",
+       "ipa": "ai laik YTing"
+      },
+      {
+       "id": "v.30",
+       "en": "ripe",
+       "lv": "prinokęs, prinokusi",
+       "ipa": "raip"
+      },
+      {
+       "id": "v.31",
+       "en": "unripe, not ripe",
+       "lv": "neprinokęs, žalias",
+       "ipa": "anRAIP, not raip"
+      },
+      {
+       "id": "v.32",
+       "en": "take",
+       "lv": "imti",
+       "ipa": "teik"
+      },
+      {
+       "id": "v.33",
+       "en": "I take",
+       "lv": "aš imu",
+       "ipa": "ai teik"
+      },
+      {
+       "id": "v.34",
+       "en": "you take",
+       "lv": "tu imi",
+       "ipa": "jū teik"
+      },
+      {
+       "id": "v.35",
+       "en": "he takes",
+       "lv": "jis ima",
+       "ipa": "hy teiks"
+      },
+      {
+       "id": "v.36",
+       "en": "eat",
+       "lv": "valgyti",
+       "ipa": "yt"
+      },
+      {
+       "id": "v.37",
+       "en": "I eat",
+       "lv": "aš valgau",
+       "ipa": "ai yt"
+      },
+      {
+       "id": "v.38",
+       "en": "you eat",
+       "lv": "tu valgai",
+       "ipa": "jū yt"
+      },
+      {
+       "id": "v.39",
+       "en": "he eats",
+       "lv": "jis valgo",
+       "ipa": "hy yts"
+      },
+      {
+       "id": "v.40",
+       "en": "we eat",
+       "lv": "mes valgome",
+       "ipa": "wy yt"
+      },
+      {
+       "id": "v.41",
+       "en": "you eat",
+       "lv": "jūs valgote",
+       "ipa": "jū yt"
+      },
+      {
+       "id": "v.42",
+       "en": "they eat",
+       "lv": "jie / jos valgo",
+       "ipa": "dhei yt"
+      },
+      {
+       "id": "v.44",
+       "en": "taste",
+       "lv": "būti kokio nors skonio (apie maistą)",
+       "ipa": "teist"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "*should* — reikėtų (pareiga)",
+     "id": "g-should",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "*should* + pagrindinė veiksmažodžio forma reiškia „reikėtų“, kai kalbama apie pareigą ar patarimą: taip reikia daryti, nes taip dera arba taip teisinga. Lietuviškai galima sakyti ir „turėtum“."
+      },
+      {
+       "id": "g1.2",
+       "lv": "Po *should* nėra *to*: *You should eat.* — Tau reikėtų valgyti."
+      }
+     ]
+    },
+    {
+     "title": "Palyginimas",
+     "id": "g-salid",
+     "items": [
+      {
+       "id": "g2.1",
+       "en": "have to",
+       "lv": "turėti ką daryti iš būtinybės"
+      },
+      {
+       "id": "g2.2",
+       "en": "should",
+       "lv": "reikėti dėl pareigos"
+      },
+      {
+       "id": "g2.3",
+       "en": "I have to study.",
+       "lv": "Aš turiu mokytis, nes tai būtina."
+      },
+      {
+       "id": "g2.4",
+       "en": "I should study.",
+       "lv": "Aš turėčiau mokytis, nes tai mano pareiga."
+      }
+     ]
+    },
+    {
+     "title": "*should* formos",
+     "id": "g-shouldf",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "*should* visiems asmenims vienodas. Po *he* ir *she* galūnės -s nėra."
+      },
+      {
+       "id": "g3.1",
+       "en": "I should",
+       "lv": "man reikėtų"
+      },
+      {
+       "id": "g3.2",
+       "en": "you should",
+       "lv": "tau reikėtų"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she should",
+       "lv": "jam / jai reikėtų"
+      },
+      {
+       "id": "g3.4",
+       "en": "we should",
+       "lv": "mums reikėtų"
+      },
+      {
+       "id": "g3.5",
+       "en": "you should",
+       "lv": "jums reikėtų"
+      },
+      {
+       "id": "g3.6",
+       "en": "they should",
+       "lv": "jiems / joms reikėtų"
+      },
+      {
+       "id": "g3.7",
+       "lv": "Neigiant pridedama *not*, klausime *should* keliamas į priekį. *do* nereikia: *You should not eat.* — Tau nereikėtų valgyti. *Should I eat?* — Ar man reikėtų valgyti?"
+      }
+     ]
+    },
+    {
+     "title": "*may* — galima",
+     "id": "g-may",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "*may* irgi visiems asmenims vienodas, ir po jo nėra *to*. Pokalbyje dažnai sakoma ir *can*: *Can I eat?* — Ar man galima valgyti? *may* skamba mandagiau."
+      },
+      {
+       "id": "g4.1",
+       "en": "I may",
+       "lv": "man galima"
+      },
+      {
+       "id": "g4.2",
+       "en": "you may",
+       "lv": "tau galima"
+      },
+      {
+       "id": "g4.3",
+       "en": "he / she may",
+       "lv": "jam / jai galima"
+      },
+      {
+       "id": "g4.4",
+       "en": "we may",
+       "lv": "mums galima"
+      },
+      {
+       "id": "g4.5",
+       "en": "you may",
+       "lv": "jums galima"
+      },
+      {
+       "id": "g4.6",
+       "en": "they may",
+       "lv": "jiems / joms galima"
+      }
+     ]
+    },
+    {
+     "title": "Negalima — *must not*",
+     "id": "g-mustnot",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "„Negalima“ angliškai yra *must not*. Pokalbyje dažnai sakoma ir *can't*. *may not* irgi taisyklinga, bet tai galima suprasti kaip „galbūt ne“."
+      },
+      {
+       "id": "g5.2",
+       "en": "You must not eat the cherries.",
+       "lv": "Tau negalima valgyti vyšnių."
+      },
+      {
+       "id": "g5.3",
+       "en": "You should not eat the cherries.",
+       "lv": "Tau nereikėtų valgyti vyšnių."
+      },
+      {
+       "id": "g5.4",
+       "en": "You do not have to eat the cherries.",
+       "lv": "Tau nebūtina valgyti vyšnių (gali ir nevalgyti)."
+      }
+     ]
+    },
+    {
+     "title": "*eat* — valgyti",
+     "id": "g-eat",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "*eat* yra įprastas veiksmažodis: po *he* ir *she* pridedama -s."
+      },
+      {
+       "id": "g6.1",
+       "en": "I eat",
+       "lv": "aš valgau"
+      },
+      {
+       "id": "g6.2",
+       "en": "you eat",
+       "lv": "tu valgai"
+      },
+      {
+       "id": "g6.3",
+       "en": "he / she eats",
+       "lv": "jis / ji valgo"
+      },
+      {
+       "id": "g6.4",
+       "en": "we eat",
+       "lv": "mes valgome"
+      },
+      {
+       "id": "g6.5",
+       "en": "you eat",
+       "lv": "jūs valgote"
+      },
+      {
+       "id": "g6.6",
+       "en": "they eat",
+       "lv": "jie / jos valgo"
+      }
+     ]
+    },
+    {
+     "title": "Mielai",
+     "id": "g-like",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Vietoj žodžio „mielai“ angliškai sakoma *like* + veiksmažodis su -ing. Galima sakyti ir *like to eat*."
+      },
+      {
+       "id": "g7.2",
+       "en": "I like eating cherries.",
+       "lv": "Aš mielai valgau vyšnias."
+      },
+      {
+       "id": "g7.3",
+       "en": "The children like eating pears.",
+       "lv": "Vaikai mielai valgo kriaušes."
+      }
+     ]
+    },
+    {
+     "title": "*cut in half*",
+     "id": "g-half",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "„Perpjauti pusiau“ angliškai yra *cut in half*. Tai, kas pjaunama, eina iškart po *cut*. Jei obuolys antrą kartą neįvardijamas, sakoma *it*: *cut it in half*."
+      },
+      {
+       "id": "g8.2",
+       "en": "I cut the apple in half.",
+       "lv": "Aš perpjaunu obuolį pusiau."
+      },
+      {
+       "id": "g8.3",
+       "en": "I may cut it in half.",
+       "lv": "Man galima jį perpjauti pusiau."
+      }
+     ]
+    },
+    {
+     "title": "*some* ir *any*",
+     "id": "g-some",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Keli, šiek tiek — teigiant *some*, klausiant ir neigiant paprastai *any*."
+      },
+      {
+       "id": "g9.2",
+       "en": "There are some pears here.",
+       "lv": "Čia yra kelios kriaušės."
+      },
+      {
+       "id": "g9.3",
+       "en": "Are there any plums here?",
+       "lv": "Ar čia yra slyvų?"
+      },
+      {
+       "id": "g9.4",
+       "en": "There are not any cherries here.",
+       "lv": "Čia nėra vyšnių."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Tarimas",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Žodyje *should* raidė l netariama: *should* (šud)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Žodžio pradžioje kn tariama kaip n: *knife* (naif)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Raidės ea gali skambėti įvairiai: *eat* (yt), bet *pear* (pea)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Raidės ch paprastai skamba kaip lietuvių č: *cherry* (ČEri)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Žodyje *half* raidė l netariama: *half* (ha:f)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Išversk",
+   "intro": "Pasakyk angliškai. Paskui kortelėje matysi atsakymą.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kas sveikas, kam galima dirbti?",
+       "en": "Who is healthy and who may work?",
+       "also": [
+        "Who is healthy and who can work?",
+        "Who is healthy, who may work?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Frankas sveikas, jam galima dirbti.",
+       "en": "Frank is healthy; he may work.",
+       "also": [
+        "Frank is healthy; he can work.",
+        "Frank is healthy, he may work."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Ar seneliui galima dirbti?",
+       "en": "May Grandfather work?",
+       "also": [
+        "Can Grandfather work?",
+        "May the grandfather work?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Ne, seneliui negalima dirbti, nes jis serga.",
+       "en": "No, Grandfather must not work because he is ill.",
+       "also": [
+        "No, Grandfather mustn't work because he's ill.",
+        "No, Grandfather may not work because he is ill.",
+        "No, the grandfather must not work because he is ill.",
+        "No, Grandfather can't work because he's ill.",
+        "No, Grandfather cannot work because he is ill."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Mama, ar man galima valgyti slyvas?",
+       "en": "Mum, may I eat the plums?",
+       "also": [
+        "Mum, can I eat the plums?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Ne, slyvų tau nereikėtų valgyti, jos neprinokusios.",
+       "en": "No, you should not eat the plums; they are unripe.",
+       "also": [
+        "No, you shouldn't eat the plums; they're unripe.",
+        "No, you should not eat the plums; they are not ripe."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Ar tu valgai obuolį, ar kriaušę?",
+       "en": "Are you eating an apple or a pear?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Aš valgau kriaušę.",
+       "en": "I am eating a pear.",
+       "also": [
+        "I'm eating a pear."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Kokio skonio kriaušė?",
+       "en": "How does the pear taste?",
+       "also": [
+        "What does the pear taste like?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Kriaušė labai skani.",
+       "en": "The pear tastes very good."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kas turi mokytis?",
+       "en": "Who has to study?",
+       "also": [
+        "Who must study?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Mokinys turi mokytis.",
+       "en": "The pupil has to study.",
+       "also": [
+        "The pupil must study."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Ar jis nori daryti pažangą?",
+       "en": "Does he want to make progress?",
+       "also": [
+        "Does he want to get ahead?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Taip, jis nori daryti pažangą.",
+       "en": "Yes, he wants to make progress.",
+       "also": [
+        "Yes, he wants to get ahead."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Ar vaikui galima imti peilį?",
+       "en": "May the child take the knife?",
+       "also": [
+        "Can the child take the knife?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Vaikui nereikėtų imti peilio, nes peilis aštrus.",
+       "en": "The child should not take the knife because the knife is sharp.",
+       "also": [
+        "The child shouldn't take the knife because the knife is sharp."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

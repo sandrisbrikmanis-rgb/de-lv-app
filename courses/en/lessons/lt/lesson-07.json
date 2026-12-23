@@ -1,0 +1,479 @@
+{
+ "id": "lesson7",
+ "title": "7 pamoka",
+ "subtitle": "Liepiamoji nuosaka, mandagus kreipimasis ir daugiskaita",
+ "intro": "Septintoji pamoka: liepiamoji nuosaka, mandagus kreipimasis ir daugiskaita.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogai / sakiniai",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Jack, sing a song! What are you doing? I am singing a song.",
+       "lv": "Jackai, dainuok dainą! Ką tu darai? Aš dainuoju dainą."
+      },
+      {
+       "id": "d.2",
+       "en": "Jack and Helen, sing a song! What are you doing? We are singing a song.",
+       "lv": "Jackai ir Helen, dainuokite dainą! Ką jūs darote? Mes dainuojame dainą."
+      },
+      {
+       "id": "d.3",
+       "en": "Mrs Miller, please sing a song! What are you doing? I am singing a song.",
+       "lv": "Ponia Miller, dainuokite, prašau, dainą! Ką Jūs darote? Aš dainuoju dainą."
+      },
+      {
+       "id": "d.4",
+       "en": "Jack, count the plates! What is Jack doing? He is counting the plates.",
+       "lv": "Jackai, skaičiuok lėkštes! Ką daro Jackas? Jis skaičiuoja lėkštes."
+      },
+      {
+       "id": "d.5",
+       "en": "Jack and Helen, count the plates! What are Jack and Helen doing? They are counting the plates.",
+       "lv": "Jackai ir Helen, skaičiuokite lėkštes! Ką daro Jackas ir Helen? Jie skaičiuoja lėkštes."
+      },
+      {
+       "id": "d.6",
+       "en": "Mrs Miller, please count the plates!",
+       "lv": "Ponia Miller, skaičiuokite, prašau, lėkštes!"
+      },
+      {
+       "id": "d.7",
+       "en": "Jack, open the window! What is Jack doing? He is opening the window.",
+       "lv": "Jackai, atidaryk langą! Ką daro Jackas? Jis atidaro langą."
+      },
+      {
+       "id": "d.8",
+       "en": "Jack and Helen, open the windows! What are Jack and Helen doing? They are opening the windows.",
+       "lv": "Jackai ir Helen, atidarykite langus! Ką daro Jackas ir Helen? Jie atidaro langus."
+      },
+      {
+       "id": "d.9",
+       "en": "Mrs Miller, please open all the windows!",
+       "lv": "Ponia Miller, atidarykite, prašau, visus langus!"
+      },
+      {
+       "id": "d.10",
+       "en": "Mrs Miller is opening all the windows.",
+       "lv": "Ponia Miller atidaro visus langus."
+      },
+      {
+       "id": "d.0",
+       "lv": "Kai ką nors parodome ar įvardijame, angliškai apie vieną daiktą sakoma *This is …*, apie kelis — *These are …*. Lietuviškai abiem atvejais sakome „tai“."
+      },
+      {
+       "id": "d.11",
+       "en": "This is the mirror. These are the mirrors.",
+       "lv": "Tai veidrodis. Tai veidrodžiai."
+      },
+      {
+       "id": "d.12",
+       "en": "This is the cloth. These are the cloths.",
+       "lv": "Tai šluostė. Tai šluostės."
+      },
+      {
+       "id": "d.13",
+       "en": "This is the spade. These are the spades.",
+       "lv": "Tai kastuvas. Tai kastuvai."
+      },
+      {
+       "id": "d.14",
+       "en": "This is the broom. These are the brooms.",
+       "lv": "Tai šluota. Tai šluotos."
+      },
+      {
+       "id": "d.15",
+       "en": "This is the dustpan. These are the dustpans.",
+       "lv": "Tai semtuvėlis. Tai semtuvėliai."
+      },
+      {
+       "id": "d.16",
+       "en": "This is the bowl. These are the bowls.",
+       "lv": "Tai dubuo. Tai dubenys."
+      },
+      {
+       "id": "d.17",
+       "en": "This is the room. These are the rooms.",
+       "lv": "Tai kambarys. Tai kambariai."
+      },
+      {
+       "id": "d.18",
+       "en": "This is the bank. These are the banks.",
+       "lv": "Tai krantas. Tai krantai."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Žodžiai",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "sing",
+       "lv": "dainuoti",
+       "ipa": "sing"
+      },
+      {
+       "id": "v.2",
+       "en": "sing!",
+       "lv": "dainuok!",
+       "ipa": "sing"
+      },
+      {
+       "id": "v.3",
+       "en": "sing!",
+       "lv": "dainuokite! (keliems)",
+       "ipa": "sing"
+      },
+      {
+       "id": "v.4",
+       "en": "please sing!",
+       "lv": "dainuokite, prašau! (mandagiai)",
+       "ipa": "plyz sing"
+      },
+      {
+       "id": "v.5",
+       "en": "the song",
+       "lv": "daina",
+       "ipa": "dhe song"
+      },
+      {
+       "id": "v.6",
+       "en": "you",
+       "lv": "Jūs",
+       "ipa": "jū"
+      },
+      {
+       "id": "v.7",
+       "en": "count",
+       "lv": "skaičiuoti",
+       "ipa": "kaunt"
+      },
+      {
+       "id": "v.8",
+       "en": "Mrs Miller",
+       "lv": "ponia Miller",
+       "ipa": "MIsiz MIla"
+      },
+      {
+       "id": "v.9",
+       "en": "open",
+       "lv": "atidaryti",
+       "ipa": "OUpen"
+      },
+      {
+       "id": "v.10",
+       "en": "the window",
+       "lv": "langas",
+       "ipa": "dhe WINdou"
+      },
+      {
+       "id": "v.11",
+       "en": "all",
+       "lv": "visi, visos",
+       "ipa": "o:l"
+      },
+      {
+       "id": "v.12",
+       "en": "the mirror",
+       "lv": "veidrodis",
+       "ipa": "dhe MIra"
+      },
+      {
+       "id": "v.13",
+       "en": "the cloth",
+       "lv": "šluostė",
+       "ipa": "dhe kloth"
+      },
+      {
+       "id": "v.14",
+       "en": "the spade",
+       "lv": "kastuvas (kasti)",
+       "ipa": "dhe speid"
+      },
+      {
+       "id": "v.15",
+       "en": "the broom",
+       "lv": "šluota",
+       "ipa": "dhe brūm"
+      },
+      {
+       "id": "v.16",
+       "en": "the dustpan",
+       "lv": "semtuvėlis (šiukšlėms)",
+       "ipa": "dhe DASTpän"
+      },
+      {
+       "id": "v.17",
+       "en": "the bowl",
+       "lv": "dubuo",
+       "ipa": "dhe boul"
+      },
+      {
+       "id": "v.18",
+       "en": "the room",
+       "lv": "kambarys",
+       "ipa": "dhe rūm"
+      },
+      {
+       "id": "v.19",
+       "en": "the bank",
+       "lv": "krantas (prie upės); tas pats žodis reiškia ir „bankas“",
+       "ipa": "dhe bänk"
+      },
+      {
+       "id": "v.20",
+       "en": "please",
+       "lv": "prašom, prašau",
+       "ipa": "plyz"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Tarimas",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Dvi raidės oo žodžiuose *broom* (brūm) ir *room* (rūm) tariamos kaip ilga ū."
+      },
+      {
+       "id": "i.2",
+       "lv": "Raidės ow žodžiuose *window* (WINdou) ir *bowl* (boul) tariamos kaip ou. Žodyje *now* (nau) jos skamba kaip au."
+      },
+      {
+       "id": "i.3",
+       "lv": "Nekirčiuotos er ir or ilgesnio žodžio gale tariamos kaip trumpa a, o r negirdima: *Miller* (MIla), *mirror* (MIra)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "1. Liepimas vienam žmogui",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Liepiant angliškai vartojama pagrindinė veiksmažodžio forma. Galūnės nėra, ir žodis *you* nesakomas."
+      },
+      {
+       "id": "g1.2",
+       "en": "sing!, count!, open!, answer!",
+       "lv": "dainuok!, skaičiuok!, atidaryk!, atsakyk!"
+      },
+      {
+       "id": "g1.3",
+       "lv": "Išimčių beveik nėra: ir tie žodžiai, kurie esamajame laike keičiasi, liepiant turi pagrindinę formą (*he goes*, bet *Go!*)."
+      },
+      {
+       "id": "g1.4",
+       "en": "come!, go!, do!, go out!",
+       "lv": "ateik!, eik!, daryk!, išeik!"
+      }
+     ]
+    },
+    {
+     "title": "2. Liepimas keliems žmonėms",
+     "id": "g-vos",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Liepimas keliems žmonėms yra lygiai toks pat. Kam sakoma, suprantama iš kreipinio: *Jack, sing!* — Jackai, dainuok! *Jack and Helen, sing!* — Jackai ir Helen, dainuokite!"
+      },
+      {
+       "id": "g2.2",
+       "en": "sing!, count!, open!, answer!, come!, go!",
+       "lv": "dainuokite!, skaičiuokite!, atidarykite!, atsakykite!, ateikite!, eikite!"
+      }
+     ]
+    },
+    {
+     "title": "3. Mandagus prašymas",
+     "id": "g-usted",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Ypatingos mandagios formos nėra. Norint paprašyti mandagiai, pridedama *please* — prašau. Sakinio pradžioje po jo kablelis nededamas, o gale prieš *please* kablelis yra."
+      },
+      {
+       "id": "g3.2",
+       "en": "Please sing! Sing, please!",
+       "lv": "Dainuokite, prašau!"
+      },
+      {
+       "id": "g3.3",
+       "en": "Please open the window! Open the window, please!",
+       "lv": "Atidarykite, prašau, langą!"
+      },
+      {
+       "id": "g3.4",
+       "lv": "Kreipiantis *Mrs* ir pavardė reiškia „ponia“, *Mr* ir pavardė — „ponas“: *Mrs Miller* — ponia Miller, *Mr Miller* — ponas Milleris. Prieš juos artikelio nėra."
+      }
+     ]
+    },
+    {
+     "title": "4. Draudimas: *don't*",
+     "id": "g-dont",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Jei ko nors daryti negalima ar nereikia, prieš veiksmažodį dedama *don't*. Pilna forma yra *do not*."
+      },
+      {
+       "id": "g4.2",
+       "en": "Don't sing! Don't open the window!",
+       "lv": "Nedainuok! Neatidaryk lango!"
+      },
+      {
+       "id": "g4.3",
+       "en": "Please don't go!",
+       "lv": "Prašau, neik! Prašau, neikite!"
+      }
+     ]
+    },
+    {
+     "title": "5. *count* — skaičiuoti",
+     "id": "g-contar",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "I count",
+       "lv": "aš skaičiuoju"
+      },
+      {
+       "id": "g5.2",
+       "en": "you count",
+       "lv": "tu skaičiuoji"
+      },
+      {
+       "id": "g5.3",
+       "en": "he / she counts",
+       "lv": "jis / ji skaičiuoja"
+      },
+      {
+       "id": "g5.4",
+       "en": "we count",
+       "lv": "mes skaičiuojame"
+      },
+      {
+       "id": "g5.5",
+       "en": "you count",
+       "lv": "jūs skaičiuojate"
+      },
+      {
+       "id": "g5.6",
+       "en": "they count",
+       "lv": "jie / jos skaičiuoja"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Pratimas",
+   "intro": "Pasakyk tris liepimus: paprastą, neigiamą ir mandagų.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "ask: Ask! / Don't ask! / Please ask!",
+       "lv": "klausti — klausk! / neklausk! / klauskite, prašau!"
+      },
+      {
+       "id": "u.2",
+       "en": "answer: Answer! / Don't answer! / Please answer!",
+       "lv": "atsakyti — atsakyk! / neatsakyk! / atsakykite, prašau!"
+      },
+      {
+       "id": "u.3",
+       "en": "praise: Praise him! / Don't praise him! / Please praise him!",
+       "lv": "girti — girk jį! / negirk jo! / girkite jį, prašau!"
+      },
+      {
+       "id": "u.4",
+       "en": "love: Love him! / Don't love him! / Please love him!",
+       "lv": "mylėti — mylėk jį! / nemylėk jo! / mylėkite jį, prašau!"
+      },
+      {
+       "id": "u.5",
+       "en": "count: Count! / Don't count! / Please count!",
+       "lv": "skaičiuoti — skaičiuok! / neskaičiuok! / skaičiuokite, prašau!"
+      },
+      {
+       "id": "u.6",
+       "en": "show: Show it! / Don't show it! / Please show it!",
+       "lv": "rodyti — rodyk tai! / nerodyk to! / rodykite tai, prašau!"
+      },
+      {
+       "id": "u.7",
+       "en": "draw: Draw! / Don't draw! / Please draw!",
+       "lv": "piešti — piešk! / nepiešk! / pieškite, prašau!"
+      },
+      {
+       "id": "u.8",
+       "en": "do sums: Do sums! / Don't do sums! / Please do sums!",
+       "lv": "skaičiuoti (spręsti uždavinius) — skaičiuok! / neskaičiuok! / skaičiuokite, prašau!"
+      },
+      {
+       "id": "u.9",
+       "en": "work: Work! / Don't work! / Please work!",
+       "lv": "dirbti — dirbk! / nedirbk! / dirbkite, prašau!"
+      },
+      {
+       "id": "u.10",
+       "en": "come: Come! / Don't come! / Please come!",
+       "lv": "ateiti — ateik! / neateik! / ateikite, prašau!"
+      },
+      {
+       "id": "u.11",
+       "en": "go: Go! / Don't go! / Please go!",
+       "lv": "eiti — eik! / neik! / eikite, prašau!"
+      },
+      {
+       "id": "u.12",
+       "en": "stand: Stand! / Don't stand! / Please stand!",
+       "lv": "stovėti — stovėk! / nestovėk! / stovėkite, prašau!"
+      },
+      {
+       "id": "u.13",
+       "en": "open: Open it! / Don't open it! / Please open it!",
+       "lv": "atidaryti — atidaryk tai! / neatidaryk to! / atidarykite tai, prašau!"
+      },
+      {
+       "id": "u.14",
+       "en": "sing: Sing! / Don't sing! / Please sing!",
+       "lv": "dainuoti — dainuok! / nedainuok! / dainuokite, prašau!"
+      },
+      {
+       "id": "u.15",
+       "en": "do: Do it! / Don't do it! / Please do it!",
+       "lv": "daryti — daryk tai! / nedaryk to! / darykite tai, prašau!"
+      },
+      {
+       "id": "u.16",
+       "en": "take: Take it! / Don't take it! / Please take it!",
+       "lv": "imti — imk tai! / neimk to! / imkite tai, prašau!"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

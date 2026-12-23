@@ -1,0 +1,651 @@
+{
+ "id": "lesson14",
+ "title": "14 pamoka",
+ "subtitle": "have to / must, want to, like",
+ "intro": "Keturioliktoji pamoka: have to ir must (reikia, turėti ką daryti), want to (norėti) ir like (patikti, būti skaniam).",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekstas / Skaitymas",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I have to study because I want to make progress.",
+       "lv": "Aš turiu mokytis, nes noriu daryti pažangą."
+      },
+      {
+       "id": "d.2",
+       "en": "You have to study because you want to make progress.",
+       "lv": "Tu turi mokytis, nes nori daryti pažangą."
+      },
+      {
+       "id": "d.3",
+       "en": "He has to study because he wants to make progress.",
+       "lv": "Jis turi mokytis, nes nori daryti pažangą."
+      },
+      {
+       "id": "d.4",
+       "en": "She has to study because she wants to make progress.",
+       "lv": "Ji turi mokytis, nes nori daryti pažangą."
+      },
+      {
+       "id": "d.5",
+       "en": "The child has to study because he wants to make progress.",
+       "lv": "Vaikas turi mokytis, nes jis nori daryti pažangą."
+      },
+      {
+       "id": "d.6",
+       "en": "We have to study because we want to make progress.",
+       "lv": "Mes turime mokytis, nes norime daryti pažangą."
+      },
+      {
+       "id": "d.7",
+       "en": "You have to study because you want to make progress.",
+       "lv": "Jūs turite mokytis, nes norite daryti pažangą."
+      },
+      {
+       "id": "d.8",
+       "en": "They have to study because they want to make progress.",
+       "lv": "Jie turi mokytis, nes nori daryti pažangą."
+      },
+      {
+       "id": "d.9",
+       "en": "I do not want to eat the soup because I do not like it.",
+       "lv": "Aš nenoriu valgyti sriubos, nes ji man neskani."
+      },
+      {
+       "id": "d.10",
+       "en": "You do not want to eat the soup because you do not like it.",
+       "lv": "Tu nenori valgyti sriubos, nes ji tau neskani."
+      },
+      {
+       "id": "d.11",
+       "en": "He does not want to eat the soup because he does not like it.",
+       "lv": "Jis nenori valgyti sriubos, nes ji jam neskani."
+      },
+      {
+       "id": "d.12",
+       "en": "She does not want to eat the soup because she does not like it.",
+       "lv": "Ji nenori valgyti sriubos, nes sriuba jai neskani."
+      },
+      {
+       "id": "d.13",
+       "en": "The child does not want to eat the soup because he does not like it.",
+       "lv": "Vaikas nenori valgyti sriubos, nes ji jam neskani."
+      },
+      {
+       "id": "d.14",
+       "en": "We do not want to eat the soup because we do not like it.",
+       "lv": "Mes nenorime valgyti sriubos, nes ji mums neskani."
+      },
+      {
+       "id": "d.15",
+       "en": "You do not want to eat the soup because you do not like it.",
+       "lv": "Jūs nenorite valgyti sriubos, nes ji jums neskani."
+      },
+      {
+       "id": "d.16",
+       "en": "They do not want to eat the soup because they do not like it.",
+       "lv": "Jie nenori valgyti sriubos, nes ji jiems neskani."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Žodžiai",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "have to",
+       "lv": "turėti (ką daryti), reikėti",
+       "ipa": "häf tu"
+      },
+      {
+       "id": "v.2",
+       "en": "I have to",
+       "lv": "aš turiu, man reikia",
+       "ipa": "ai häf tu"
+      },
+      {
+       "id": "v.3",
+       "en": "you have to",
+       "lv": "tu turi, tau reikia",
+       "ipa": "jū häf tu"
+      },
+      {
+       "id": "v.4",
+       "en": "he has to",
+       "lv": "jis turi, jam reikia",
+       "ipa": "hy häs tu"
+      },
+      {
+       "id": "v.5",
+       "en": "she has to",
+       "lv": "ji turi, jai reikia",
+       "ipa": "šy häs tu"
+      },
+      {
+       "id": "v.6",
+       "en": "we have to",
+       "lv": "mes turime, mums reikia",
+       "ipa": "wy häf tu"
+      },
+      {
+       "id": "v.7",
+       "en": "you have to",
+       "lv": "jūs turite, jums reikia",
+       "ipa": "jū häf tu"
+      },
+      {
+       "id": "v.8",
+       "en": "they have to",
+       "lv": "jie turi, jiems reikia",
+       "ipa": "dhei häf tu"
+      },
+      {
+       "id": "v.9",
+       "en": "study",
+       "lv": "mokytis",
+       "ipa": "STAdi"
+      },
+      {
+       "id": "v.10",
+       "en": "make progress",
+       "lv": "daryti pažangą",
+       "ipa": "meik PROUgres"
+      },
+      {
+       "id": "v.11",
+       "en": "want to",
+       "lv": "norėti (ką daryti)",
+       "ipa": "wont tu"
+      },
+      {
+       "id": "v.12",
+       "en": "I want to",
+       "lv": "aš noriu",
+       "ipa": "ai wont tu"
+      },
+      {
+       "id": "v.13",
+       "en": "you want to",
+       "lv": "tu nori",
+       "ipa": "jū wont tu"
+      },
+      {
+       "id": "v.14",
+       "en": "he wants to",
+       "lv": "jis nori",
+       "ipa": "hy wonts tu"
+      },
+      {
+       "id": "v.15",
+       "en": "she wants to",
+       "lv": "ji nori",
+       "ipa": "šy wonts tu"
+      },
+      {
+       "id": "v.16",
+       "en": "we want to",
+       "lv": "mes norime",
+       "ipa": "wy wont tu"
+      },
+      {
+       "id": "v.17",
+       "en": "you want to",
+       "lv": "jūs norite",
+       "ipa": "jū wont tu"
+      },
+      {
+       "id": "v.18",
+       "en": "they want to",
+       "lv": "jie / jos nori",
+       "ipa": "dhei wont tu"
+      },
+      {
+       "id": "v.19",
+       "en": "like",
+       "lv": "patikti, būti skaniam",
+       "ipa": "laik"
+      },
+      {
+       "id": "v.20",
+       "en": "I like it",
+       "lv": "man tai patinka, man tai skanu",
+       "ipa": "ai laik it"
+      },
+      {
+       "id": "v.21",
+       "en": "I do not like it",
+       "lv": "man tai nepatinka, man tai neskanu",
+       "ipa": "ai dū not laik it"
+      },
+      {
+       "id": "v.22",
+       "en": "the soup",
+       "lv": "sriuba",
+       "ipa": "dhe sūp"
+      },
+      {
+       "id": "v.23",
+       "en": "eat",
+       "lv": "valgyti",
+       "ipa": "yt"
+      },
+      {
+       "id": "v.24",
+       "en": "me",
+       "lv": "man, mane",
+       "ipa": "my"
+      },
+      {
+       "id": "v.25",
+       "en": "you",
+       "lv": "tau, tave",
+       "ipa": "jū"
+      },
+      {
+       "id": "v.26",
+       "en": "him, her",
+       "lv": "jam, jį; jai, ją",
+       "ipa": "him, he:"
+      },
+      {
+       "id": "v.27",
+       "en": "us",
+       "lv": "mums, mus",
+       "ipa": "as"
+      },
+      {
+       "id": "v.28",
+       "en": "you",
+       "lv": "jums, jus",
+       "ipa": "jū"
+      },
+      {
+       "id": "v.29",
+       "en": "them",
+       "lv": "jiems, joms; juos, jas",
+       "ipa": "dhem"
+      },
+      {
+       "id": "v.30",
+       "en": "because",
+       "lv": "nes",
+       "ipa": "biKOZ"
+      },
+      {
+       "id": "v.31",
+       "en": "today",
+       "lv": "šiandien",
+       "ipa": "teDEI"
+      },
+      {
+       "id": "v.32",
+       "en": "buy",
+       "lv": "pirkti",
+       "ipa": "bai"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "*have to* — turėti ką daryti, reikėti",
+     "id": "g-haveto",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "*have to* + pagrindinė veiksmažodžio forma reiškia „reikia“, „turiu ką daryti“. Lietuviškai galima sakyti „man reikia mokytis“, bet angliškai, kaip ir „aš turiu mokytis“, sakinys pradedamas asmeniu: *I have to study*. Po *he* ir *she* sakoma *has to*."
+      },
+      {
+       "id": "g1.1",
+       "en": "I have to study",
+       "lv": "aš turiu mokytis"
+      },
+      {
+       "id": "g1.2",
+       "en": "you have to study",
+       "lv": "tu turi mokytis"
+      },
+      {
+       "id": "g1.3",
+       "en": "he / she has to study",
+       "lv": "jis / ji turi mokytis"
+      },
+      {
+       "id": "g1.4",
+       "en": "we have to study",
+       "lv": "mes turime mokytis"
+      },
+      {
+       "id": "g1.5",
+       "en": "you have to study",
+       "lv": "jūs turite mokytis"
+      },
+      {
+       "id": "g1.6",
+       "en": "they have to study",
+       "lv": "jie / jos turi mokytis"
+      },
+      {
+       "id": "g1.7",
+       "en": "Do you have to study?",
+       "lv": "Ar tu turi mokytis?"
+      }
+     ]
+    },
+    {
+     "title": "*must* — irgi „turėti ką daryti“",
+     "id": "g-must",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "*must* (mast) reiškia beveik tą patį kaip *have to*, tik skamba griežčiau. Jis visiems asmenims vienodas, ir po jo nėra *to*."
+      },
+      {
+       "id": "g2.2",
+       "en": "I must study.",
+       "lv": "Aš turiu mokytis."
+      },
+      {
+       "id": "g2.3",
+       "en": "He must study.",
+       "lv": "Jis turi mokytis."
+      },
+      {
+       "id": "g2.4",
+       "lv": "Būk atsargus su neiginiu: *You do not have to come.* — Tau nereikia ateiti. Bet *You must not come.* — Tau negalima ateiti."
+      }
+     ]
+    },
+    {
+     "title": "*want to* — norėti",
+     "id": "g-want",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Kai norima ką nors daryti, sakoma *want to* + pagrindinė forma. Kai norima kokio nors daikto, *to* nėra: *I want the soup.* — Aš noriu sriubos."
+      },
+      {
+       "id": "g3.1",
+       "en": "I want to eat",
+       "lv": "aš noriu valgyti"
+      },
+      {
+       "id": "g3.2",
+       "en": "you want to eat",
+       "lv": "tu nori valgyti"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she wants to eat",
+       "lv": "jis / ji nori valgyti"
+      },
+      {
+       "id": "g3.4",
+       "en": "we want to eat",
+       "lv": "mes norime valgyti"
+      },
+      {
+       "id": "g3.5",
+       "en": "you want to eat",
+       "lv": "jūs norite valgyti"
+      },
+      {
+       "id": "g3.6",
+       "en": "they want to eat",
+       "lv": "jie / jos nori valgyti"
+      }
+     ]
+    },
+    {
+     "title": "*like* — patikti, būti skaniam",
+     "id": "g-like",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Lietuviškai sakome „man patinka sriuba“. Angliškai tas, kam kas nors patinka ar skanu, yra veiksnys: *I like the soup*, o ne *me*. Tai, kas patinka, stovi po *like*."
+      },
+      {
+       "id": "g4.2",
+       "en": "I like the soup.",
+       "lv": "Man patinka sriuba."
+      },
+      {
+       "id": "g4.3",
+       "en": "He does not like the soup.",
+       "lv": "Jam nepatinka sriuba."
+      },
+      {
+       "id": "g4.4",
+       "en": "We like the flowers.",
+       "lv": "Mums patinka gėlės."
+      }
+     ]
+    },
+    {
+     "title": "*me*, *you*, *him* ... po veiksmažodžio",
+     "id": "g-me",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Prieš veiksmažodį stovi *I, you, he, she, it, we, they*. Po veiksmažodžio stovi *me, you, him, her, it, us, them*."
+      },
+      {
+       "id": "g5.2",
+       "en": "I like him. He likes me.",
+       "lv": "Man patinka jis. Jam patinku aš."
+      },
+      {
+       "id": "g5.3",
+       "en": "We like her. She likes us.",
+       "lv": "Mums patinka ji. Jai patinkame mes."
+      },
+      {
+       "id": "g5.4",
+       "en": "You like them. They like you.",
+       "lv": "Tau patinka jie. Jiems patinki tu."
+      }
+     ]
+    },
+    {
+     "title": "Svarbu",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Lietuviškai galima sakyti „man reikia mokytis“, „tau reikia rašyti“, „jam reikia ateiti“. Angliškai tokiuose sakiniuose vartojama *have to* arba *must*."
+      },
+      {
+       "id": "g6.2",
+       "en": "I have to study.",
+       "lv": "Aš turiu mokytis."
+      },
+      {
+       "id": "g6.3",
+       "en": "You have to write the letter.",
+       "lv": "Tu turi parašyti laišką."
+      },
+      {
+       "id": "g6.4",
+       "en": "He has to come today.",
+       "lv": "Jis šiandien turi ateiti."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Tarimas",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Žodžiuose *have to* raidė v prieš t paprastai skamba kaip f: (häf tu). Žodžiuose *has to* raidė s paprastai skamba kaip s, o ne z: (häs tu)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Raidė u žodžiuose *study* (STAdi), *us* (as) ir *must* (mast) tariama kaip trumpa a."
+      },
+      {
+       "id": "i.3",
+       "lv": "Raidė a žodyje *want* tariama kaip trumpas o: (wont)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Raidės ea žodyje *eat* tariamos kaip ilga y: (yt). Raidės ou žodyje *soup* tariamos kaip ilga ū: (sūp)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Išversk",
+   "intro": "Pasakyk angliškai. Paskui kortelėje matysi atsakymą.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kas nori stropiai mokytis?",
+       "en": "Who wants to study hard?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Visi mokiniai nori stropiai mokytis.",
+       "en": "All the pupils want to study hard.",
+       "also": [
+        "All pupils want to study hard."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kas šiandien turi ateiti?",
+       "en": "Who has to come today?",
+       "also": [
+        "Who must come today?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Aš šiandien turiu ateiti.",
+       "en": "I have to come today.",
+       "also": [
+        "I must come today."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Tu turi parašyti laišką.",
+       "en": "You have to write the letter.",
+       "also": [
+        "You have to write a letter.",
+        "You must write the letter.",
+        "You must write a letter."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Kas turi stropiai mokytis?",
+       "en": "Who has to study hard?",
+       "also": [
+        "Who must study hard?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Mokiniai turi stropiai mokytis.",
+       "en": "The pupils have to study hard.",
+       "also": [
+        "The pupils must study hard."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Aš nenoriu valgyti sriubos, nes ji man neskani.",
+       "en": "I do not want to eat the soup because I do not like it.",
+       "also": [
+        "I don't want to eat the soup because I don't like it."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Kas nori valgyti sriubą?",
+       "en": "Who wants to eat the soup?",
+       "also": [
+        "Who wants to eat soup?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ella nori valgyti sriubą.",
+       "en": "Ella wants to eat the soup.",
+       "also": [
+        "Ella wants to eat soup."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kas turi perskaityti knygą?",
+       "en": "Who has to read the book?",
+       "also": [
+        "Who must read the book?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Brolis turi perskaityti knygą.",
+       "en": "The brother has to read the book.",
+       "also": [
+        "The brother must read the book."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Aš nenoriu dainuoti.",
+       "en": "I do not want to sing.",
+       "also": [
+        "I don't want to sing."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Tėvas turi nupirkti stalą.",
+       "en": "The father has to buy a table.",
+       "also": [
+        "The father must buy a table."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

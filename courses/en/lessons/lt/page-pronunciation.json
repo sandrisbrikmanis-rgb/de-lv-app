@@ -1,0 +1,663 @@
+{
+ "id": "pagePronunciation",
+ "title": "Tarimas: balsiai ir kirtis",
+ "subtitle": "Trumpieji ir ilgieji balsiai; dvibalsiai; nekirčiuotas balsis; kirtis",
+ "intro": "Anglų kalboje ta pati raidė gali būti tariama skirtingai. Todėl kiekvieną žodį mokykis kartu su tarimu ir kirčiuotu skiemeniu.",
+ "sections": [
+  {
+   "key": "isie",
+   "title": "Trumpieji balsiai",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.0",
+       "lv": "Tarimas skliausteliuose yra apytikslis, užrašytas lietuviškomis raidėmis. Kirčiuotas skiemuo rašomas didžiosiomis raidėmis. Ženklas ä yra labai plati e, panaši į e žodyje „eglė“. Ženklas h — lengvas iškvėpimas, w — trumpas u suapvalintomis lūpomis, th ir dh — garsai, tariami liežuvio galiuką priglaudus prie viršutinių dantų."
+      },
+      {
+       "id": "v.1",
+       "en": "man",
+       "lv": "vyras",
+       "ipa": "män"
+      },
+      {
+       "id": "v.2",
+       "en": "bed",
+       "lv": "lova",
+       "ipa": "bed"
+      },
+      {
+       "id": "v.3",
+       "en": "sit",
+       "lv": "sėdėti",
+       "ipa": "sit"
+      },
+      {
+       "id": "v.4",
+       "en": "not",
+       "lv": "ne (neiginys)",
+       "ipa": "not"
+      },
+      {
+       "id": "v.5",
+       "en": "clock",
+       "lv": "laikrodis",
+       "ipa": "klok"
+      },
+      {
+       "id": "v.6",
+       "en": "but",
+       "lv": "bet",
+       "ipa": "bat"
+      },
+      {
+       "id": "v.7",
+       "en": "book",
+       "lv": "knyga",
+       "ipa": "buk"
+      },
+      {
+       "id": "v.8",
+       "lv": "Didžiojoje Britanijoje žodžiuose *not* ir *clock* yra trumpas atviras o."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "garie",
+   "title": "Ilgieji balsiai",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "g.0",
+       "lv": "Ilguosius balsius rašome su dvitaškiu arba ilgąja raide: a:, e:, y, o:, ū."
+      },
+      {
+       "id": "g.1",
+       "en": "see",
+       "lv": "matyti",
+       "ipa": "sy"
+      },
+      {
+       "id": "g.2",
+       "en": "blue",
+       "lv": "mėlynas",
+       "ipa": "blū"
+      },
+      {
+       "id": "g.3",
+       "en": "car",
+       "lv": "automobilis",
+       "ipa": "ka:"
+      },
+      {
+       "id": "g.4",
+       "en": "door",
+       "lv": "durys",
+       "ipa": "do:"
+      },
+      {
+       "id": "g.5",
+       "en": "girl",
+       "lv": "mergaitė",
+       "ipa": "ge:l"
+      },
+      {
+       "id": "g.6",
+       "en": "word",
+       "lv": "žodis",
+       "ipa": "we:d"
+      },
+      {
+       "id": "g.7",
+       "lv": "Didžiojoje Britanijoje r šiuose žodžiuose netariama, ji tik pailgina balsį. Garsas e: žodžiuose *girl* ir *word* nėra nei lietuvių e, nei ė: liežuvis yra burnos viduryje, lūpos nesuapvalintos."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pari",
+   "title": "Garsas keičia reikšmę",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Šie žodžiai skiriasi tik balsiu, todėl tark juos rūpestingai."
+      },
+      {
+       "id": "p.1",
+       "en": "ship — sheep",
+       "lv": "laivas — avis",
+       "ipa": "šip — šyp"
+      },
+      {
+       "id": "p.2",
+       "en": "live — leave",
+       "lv": "gyventi — išvykti",
+       "ipa": "liv — lyv"
+      },
+      {
+       "id": "p.3",
+       "en": "full — fool",
+       "lv": "pilnas — kvailys",
+       "ipa": "ful — fūl"
+      },
+      {
+       "id": "p.4",
+       "en": "man — men",
+       "lv": "vyras — vyrai",
+       "ipa": "män — men"
+      },
+      {
+       "id": "p.5",
+       "en": "cat — cut",
+       "lv": "katinas — pjauti",
+       "ipa": "kät — kat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "divskani",
+   "title": "Dvibalsiai",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "w.1",
+       "en": "say",
+       "lv": "sakyti",
+       "ipa": "sei"
+      },
+      {
+       "id": "w.2",
+       "en": "name",
+       "lv": "žodis",
+       "ipa": "neim"
+      },
+      {
+       "id": "w.3",
+       "en": "my",
+       "lv": "mano",
+       "ipa": "mai"
+      },
+      {
+       "id": "w.4",
+       "en": "go",
+       "lv": "eiti",
+       "ipa": "gou"
+      },
+      {
+       "id": "w.5",
+       "en": "now",
+       "lv": "dabar",
+       "ipa": "nau"
+      },
+      {
+       "id": "w.6",
+       "en": "boy",
+       "lv": "berniukas",
+       "ipa": "boi"
+      },
+      {
+       "id": "w.7",
+       "en": "here",
+       "lv": "čia",
+       "ipa": "hija"
+      },
+      {
+       "id": "w.8",
+       "en": "chair",
+       "lv": "kėdė",
+       "ipa": "čea"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "neuzsverts",
+   "title": "Nekirčiuotas balsis",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "x.0",
+       "lv": "Nekirčiuotame skiemenyje balsis dažnai yra labai trumpas ir neaiškus, kad ir kokia būtų raidė. Skliausteliuose jį rašome e arba a."
+      },
+      {
+       "id": "x.1",
+       "en": "about",
+       "lv": "apie; maždaug",
+       "ipa": "eBAUT"
+      },
+      {
+       "id": "x.2",
+       "en": "teacher",
+       "lv": "mokytojas, mokytoja",
+       "ipa": "TYča"
+      },
+      {
+       "id": "x.3",
+       "en": "banana",
+       "lv": "bananas",
+       "ipa": "beNA:na"
+      },
+      {
+       "id": "x.4",
+       "en": "lemon",
+       "lv": "citrina",
+       "ipa": "LEmen"
+      },
+      {
+       "id": "x.5",
+       "en": "a cup of tea",
+       "lv": "puodelis arbatos",
+       "ipa": "e kap ev ty"
+      },
+      {
+       "id": "x.6",
+       "lv": "Mažieji žodžiai *a*, *the*, *of*, *to*, *and* sakinyje irgi paprastai tariami trumpai ir silpnai."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "e",
+   "title": "Nebylioji e žodžio gale",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e.0",
+       "lv": "Raidė e žodžio gale paprastai netariama. Balsis prieš ją dažnai skamba taip pat kaip raidės pavadinimas abėcėlėje."
+      },
+      {
+       "id": "e.1",
+       "en": "hat — hate",
+       "lv": "skrybėlė — nekęsti",
+       "ipa": "hät — heit"
+      },
+      {
+       "id": "e.2",
+       "en": "win — wine",
+       "lv": "laimėti — vynas",
+       "ipa": "win — wain"
+      },
+      {
+       "id": "e.3",
+       "en": "not — note",
+       "lv": "ne — pastaba",
+       "ipa": "not — nout"
+      },
+      {
+       "id": "e.4",
+       "en": "cut — cute",
+       "lv": "pjauti — mielas, žavus",
+       "ipa": "kat — kjūt"
+      },
+      {
+       "id": "e.5",
+       "lv": "Yra išimčių: *come* (kam), *have* (häv), *give* (giv), *love* (lav)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "burti",
+   "title": "Dažniausi raidžių junginiai",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "b.1",
+       "en": "tree, read",
+       "lv": "medis, skaityti — ee, ea",
+       "ipa": "try, ryd"
+      },
+      {
+       "id": "b.2",
+       "en": "school, book",
+       "lv": "mokykla, knyga — oo yra ilgas arba trumpas",
+       "ipa": "skūl, buk"
+      },
+      {
+       "id": "b.3",
+       "en": "rain, day",
+       "lv": "lietus, diena — ai, ay",
+       "ipa": "rein, dei"
+      },
+      {
+       "id": "b.4",
+       "en": "night, light",
+       "lv": "naktis, šviesa — igh",
+       "ipa": "nait, lait"
+      },
+      {
+       "id": "b.5",
+       "en": "house, brown",
+       "lv": "namas, rudas — ou, ow",
+       "ipa": "haus, braun"
+      },
+      {
+       "id": "b.6",
+       "en": "snow, boat",
+       "lv": "sniegas, valtis — ow, oa",
+       "ipa": "snou, bout"
+      },
+      {
+       "id": "b.7",
+       "en": "draw, autumn",
+       "lv": "piešti, ruduo — aw, au",
+       "ipa": "dro:, O:tem"
+      },
+      {
+       "id": "b.8",
+       "en": "bird, nurse",
+       "lv": "paukštis, slaugytoja — ir, ur",
+       "ipa": "be:d, ne:s"
+      },
+      {
+       "id": "b.9",
+       "lv": "Čia irgi yra išimčių: *bread* (bred) — duona, *friend* (frend) — draugas."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "a",
+   "title": "Raidė a žodžiuose *ask*, *bath*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.0",
+       "lv": "Keliuose dažnuose žodžiuose Didžiojoje Britanijoje tariama ilga a:, o JAV — plati e (ä)."
+      },
+      {
+       "id": "a.1",
+       "en": "ask",
+       "lv": "klausti",
+       "ipa": "a:sk"
+      },
+      {
+       "id": "a.2",
+       "en": "bath",
+       "lv": "vonia",
+       "ipa": "ba:th"
+      },
+      {
+       "id": "a.3",
+       "en": "class",
+       "lv": "klasė",
+       "ipa": "kla:s"
+      },
+      {
+       "id": "a.4",
+       "en": "dance",
+       "lv": "šokti",
+       "ipa": "da:ns"
+      },
+      {
+       "id": "a.5",
+       "en": "half",
+       "lv": "pusė",
+       "ipa": "ha:f"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "uzsvars",
+   "title": "Kur kirtis?",
+   "groups": [
+    {
+     "title": "1. Dviskiemeniai daiktavardžiai ir būdvardžiai",
+     "items": [
+      {
+       "id": "u1.0",
+       "lv": "Kirtis paprastai krinta į pirmąjį skiemenį. Lietuvių kalboje jis gali būti bet kuriame skiemenyje."
+      },
+      {
+       "id": "u1.1",
+       "en": "table",
+       "lv": "stalas",
+       "ipa": "TEIbl"
+      },
+      {
+       "id": "u1.2",
+       "en": "garden",
+       "lv": "sodas",
+       "ipa": "GA:den"
+      },
+      {
+       "id": "u1.3",
+       "en": "happy",
+       "lv": "laimingas",
+       "ipa": "HÄpi"
+      }
+     ]
+    },
+    {
+     "title": "2. Dviskiemeniai veiksmažodžiai",
+     "items": [
+      {
+       "id": "u2.0",
+       "lv": "Kirtis dažnai krinta į antrąjį skiemenį, bet ne visada: žodžiuose *answer* ir *listen* jis krinta į pirmąjį."
+      },
+      {
+       "id": "u2.1",
+       "en": "begin",
+       "lv": "pradėti",
+       "ipa": "biGIN"
+      },
+      {
+       "id": "u2.2",
+       "en": "forget",
+       "lv": "pamiršti",
+       "ipa": "feGET"
+      },
+      {
+       "id": "u2.3",
+       "en": "repeat",
+       "lv": "pakartoti",
+       "ipa": "riPYT"
+      }
+     ]
+    },
+    {
+     "title": "3. Žodžiai su -tion ir -ic",
+     "items": [
+      {
+       "id": "u3.0",
+       "lv": "Kirtis beveik visada yra tiesiai prieš šią galūnę."
+      },
+      {
+       "id": "u3.1",
+       "en": "station",
+       "lv": "stotis",
+       "ipa": "STEIšn"
+      },
+      {
+       "id": "u3.2",
+       "en": "information",
+       "lv": "informacija",
+       "ipa": "infeMEIšn"
+      },
+      {
+       "id": "u3.3",
+       "en": "music",
+       "lv": "muzika",
+       "ipa": "MJŪzik"
+      }
+     ]
+    },
+    {
+     "title": "4. Sudurtiniai žodžiai",
+     "items": [
+      {
+       "id": "u4.0",
+       "lv": "Daiktavardžiuose, sudarytuose iš dviejų žodžių, kirtis paprastai krinta į pirmąją dalį."
+      },
+      {
+       "id": "u4.1",
+       "en": "bedroom",
+       "lv": "miegamasis",
+       "ipa": "BEDrūm"
+      },
+      {
+       "id": "u4.2",
+       "en": "homework",
+       "lv": "namų darbai",
+       "ipa": "HOUMwe:k"
+      }
+     ]
+    },
+    {
+     "title": "5. Kirtis keičia reikšmę",
+     "items": [
+      {
+       "id": "u5.1",
+       "en": "a present — to present",
+       "lv": "dovana — pristatyti, įteikti",
+       "ipa": "e PREznt — tu priZENT"
+      },
+      {
+       "id": "u5.2",
+       "en": "a record — to record",
+       "lv": "rekordas; įrašas — įrašyti",
+       "ipa": "e REko:d — tu riKO:D"
+      },
+      {
+       "id": "u5.3",
+       "en": "thirteen — thirty",
+       "lv": "trylika — trisdešimt",
+       "ipa": "the:TYN — THE:ti"
+      },
+      {
+       "id": "u5.4",
+       "lv": "Anglų kalboje kirčio ženklai nerašomi, o taisyklės turi išimčių. Kirčio mokykis kartu su žodžiu."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gbusa",
+   "title": "Didžiojoje Britanijoje ir JAV",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "z.0",
+       "lv": "Svarbiausi britų ir amerikiečių tarimo skirtumai. Abu taisyklingi, bet pasirink vieną."
+      },
+      {
+       "id": "z.1",
+       "en": "door",
+       "lv": "durys: Didžiojoje Britanijoje (do:), JAV (do:r)"
+      },
+      {
+       "id": "z.2",
+       "en": "not",
+       "lv": "ne: Didžiojoje Britanijoje (not), JAV (na:t)"
+      },
+      {
+       "id": "z.3",
+       "en": "ask",
+       "lv": "klausti: Didžiojoje Britanijoje (a:sk), JAV (äsk)"
+      },
+      {
+       "id": "z.4",
+       "en": "new",
+       "lv": "naujas: Didžiojoje Britanijoje (njū), JAV (nū)"
+      },
+      {
+       "id": "z.5",
+       "en": "water",
+       "lv": "vanduo: Didžiojoje Britanijoje (WO:ta), JAV (WO:der)"
+      },
+      {
+       "id": "z.6",
+       "en": "tomato",
+       "lv": "pomidoras: Didžiojoje Britanijoje (teMA:tou), JAV (teMEIdou)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "lekcijas",
+   "title": "1 ir 2 pamokų tarimo pastabos",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "l.1",
+       "lv": "*come* (kam): raidė o čia skamba kaip trumpa a, galinė e netariama."
+      },
+      {
+       "id": "l.2",
+       "lv": "*go* (gou), bet *do* (dū): viena raidė, du garsai."
+      },
+      {
+       "id": "l.3",
+       "lv": "*goes* (gouz), bet *does* (daz)."
+      },
+      {
+       "id": "l.4",
+       "lv": "*work* (we:k): or po w dažnai skamba kaip ilga e:."
+      },
+      {
+       "id": "l.5",
+       "lv": "*ask* (a:sk) ir *answer* (A:Nsa): ilga a:. Raidė w žodyje *answer* netariama."
+      },
+      {
+       "id": "l.6",
+       "lv": "*draw* (dro:): aw skamba kaip ilgas o:."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kopsavilkums",
+   "title": "Santrauka",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s.1",
+       "lv": "Balsio ilgumas ir garsas keičia reikšmę: *ship* — *sheep*, *man* — *men*."
+      },
+      {
+       "id": "s.2",
+       "lv": "Nekirčiuotas balsis tariamas trumpai ir neaiškiai: *about*, *teacher*."
+      },
+      {
+       "id": "s.3",
+       "lv": "Nebylioji e gale keičia prieš ją esantį balsį: *hat* — *hate*."
+      },
+      {
+       "id": "s.4",
+       "lv": "Daiktavardžių kirtis dažniau yra pradžioje, veiksmažodžių — dažnai antrajame skiemenyje."
+      },
+      {
+       "id": "s.5",
+       "lv": "Didžiojoje Britanijoje r po balsio netariama, jei neina kitas balsis: *car* (ka:), *door* (do:)."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

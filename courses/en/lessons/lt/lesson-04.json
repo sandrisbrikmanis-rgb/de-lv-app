@@ -1,0 +1,633 @@
+{
+ "id": "lesson4",
+ "title": "4 pamoka",
+ "subtitle": "Tiesioginis papildinys, take, go out ir būdvardžiai",
+ "intro": "Ketvirtoji pamoka: tiesioginis papildinys, veiksmažodžiai take ir go out ir būdvardžiai.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogai / sakiniai",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Paul comes and takes a pen.",
+       "lv": "Paulas ateina ir ima rašiklį."
+      },
+      {
+       "id": "d.2",
+       "en": "He shows the pen.",
+       "lv": "Jis rodo rašiklį."
+      },
+      {
+       "id": "d.3",
+       "en": "He asks: “What is the pen like?”",
+       "lv": "Jis klausia: „Koks yra rašiklis?“"
+      },
+      {
+       "id": "d.4",
+       "en": "Helen answers: “The pen is black.”",
+       "lv": "Helen atsako: „Rašiklis yra juodas.“"
+      },
+      {
+       "id": "d.5",
+       "en": "Is the pen white? No, the pen is not white; it is black.",
+       "lv": "Ar rašiklis baltas? Ne, rašiklis nėra baltas, jis juodas."
+      },
+      {
+       "id": "d.6",
+       "en": "Mary comes and takes a pencil.",
+       "lv": "Mary ateina ir ima pieštuką."
+      },
+      {
+       "id": "d.7",
+       "en": "She asks: “What is the pencil like?”",
+       "lv": "Ji klausia: „Koks yra pieštukas?“"
+      },
+      {
+       "id": "d.8",
+       "en": "Helen answers: “The pencil is sharp.”",
+       "lv": "Helen atsako: „Pieštukas yra smailus.“"
+      },
+      {
+       "id": "d.9",
+       "en": "Is the pencil blunt? No, the pencil is not blunt; it is sharp.",
+       "lv": "Ar pieštukas atbukęs? Ne, pieštukas nėra atbukęs, jis smailus."
+      },
+      {
+       "id": "d.10",
+       "en": "What is the girl putting down? She is putting down the pencil.",
+       "lv": "Ką mergaitė padeda? Ji padeda pieštuką."
+      },
+      {
+       "id": "d.11",
+       "en": "What are you taking? I am taking a knife.",
+       "lv": "Ką tu imi? Aš imu peilį."
+      },
+      {
+       "id": "d.12",
+       "en": "What is the knife like? The knife is sharp.",
+       "lv": "Koks yra peilis? Peilis yra aštrus."
+      },
+      {
+       "id": "d.13",
+       "en": "Is the knife blunt? No, it is not blunt; it is sharp.",
+       "lv": "Ar peilis atšipęs? Ne, jis nėra atšipęs, jis aštrus."
+      },
+      {
+       "id": "d.14",
+       "en": "What are you putting down? I am putting down the knife, the pencil and the pen.",
+       "lv": "Ką tu padedi? Aš padedu peilį, pieštuką ir rašiklį."
+      },
+      {
+       "id": "d.15",
+       "en": "Then I go out and work.",
+       "lv": "Paskui aš išeinu ir dirbu."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Žodžiai",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "take",
+       "lv": "imti",
+       "ipa": "teik"
+      },
+      {
+       "id": "v.2",
+       "en": "he takes",
+       "lv": "jis ima",
+       "ipa": "hy teiks"
+      },
+      {
+       "id": "v.3",
+       "en": "the pen",
+       "lv": "rašiklis",
+       "ipa": "dhe pen"
+      },
+      {
+       "id": "v.4",
+       "en": "a pen",
+       "lv": "rašiklis, rašiklį",
+       "ipa": "e pen"
+      },
+      {
+       "id": "v.5",
+       "en": "show",
+       "lv": "rodyti",
+       "ipa": "šou"
+      },
+      {
+       "id": "v.6",
+       "en": "shows",
+       "lv": "rodo",
+       "ipa": "šouz"
+      },
+      {
+       "id": "v.7",
+       "en": "black",
+       "lv": "juodas",
+       "ipa": "bläk"
+      },
+      {
+       "id": "v.8",
+       "en": "white",
+       "lv": "baltas",
+       "ipa": "wait"
+      },
+      {
+       "id": "v.9",
+       "en": "the pencil",
+       "lv": "pieštukas",
+       "ipa": "dhe PENsl"
+      },
+      {
+       "id": "v.10",
+       "en": "a pencil",
+       "lv": "pieštukas, pieštuką",
+       "ipa": "e PENsl"
+      },
+      {
+       "id": "v.11",
+       "en": "blunt",
+       "lv": "atbukęs, atšipęs (apie pieštuką ir peilį)",
+       "ipa": "blant"
+      },
+      {
+       "id": "v.13",
+       "en": "put down",
+       "lv": "padėti",
+       "ipa": "put daun"
+      },
+      {
+       "id": "v.14",
+       "en": "puts down",
+       "lv": "padeda",
+       "ipa": "puts daun"
+      },
+      {
+       "id": "v.15",
+       "en": "the girl",
+       "lv": "mergaitė",
+       "ipa": "dhe ge:l"
+      },
+      {
+       "id": "v.16",
+       "en": "the knife",
+       "lv": "peilis",
+       "ipa": "dhe naif"
+      },
+      {
+       "id": "v.17",
+       "en": "a knife",
+       "lv": "peilis, peilį",
+       "ipa": "e naif"
+      },
+      {
+       "id": "v.18",
+       "en": "sharp",
+       "lv": "aštrus, smailus",
+       "ipa": "ša:p"
+      },
+      {
+       "id": "v.20",
+       "en": "then",
+       "lv": "paskui, po to",
+       "ipa": "dhen"
+      },
+      {
+       "id": "v.21",
+       "en": "outside",
+       "lv": "lauke, į lauką",
+       "ipa": "autSAID"
+      },
+      {
+       "id": "v.22",
+       "en": "go out",
+       "lv": "išeiti",
+       "ipa": "gou aut"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Tarimas",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Raidė k prieš n žodžio pradžioje netariama: *knife* (naif)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Raidė e žodžio gale paprastai netariama, bet balsis prieš ją dažnai skamba kaip abėcėlėje: *take* (teik), *white* (wait), *knife* (naif)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Raidės sh tariamos kaip lietuvių š: *show* (šou), *sharp* (ša:p)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Raidės ow gali skambėti dvejopai: *show* (šou), bet *down* (daun)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "1. Tiesioginis papildinys",
+     "id": "g-tp",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Lietuvių kalboje keičiasi papildinio galūnė: rašiklis → rašiklį. Anglų kalboje daiktavardis ir artikelis nesikeičia. Papildinys atpažįstamas iš vietos: jis stovi po veiksmažodžio."
+      },
+      {
+       "id": "g1.2",
+       "en": "The pen is black.",
+       "lv": "Rašiklis yra juodas."
+      },
+      {
+       "id": "g1.3",
+       "en": "Paul takes the pen.",
+       "lv": "Paulas ima rašiklį."
+      },
+      {
+       "id": "g1.4",
+       "en": "The girl puts down the knife.",
+       "lv": "Mergaitė padeda peilį."
+      }
+     ]
+    },
+    {
+     "title": "2. *take* — imti",
+     "id": "g-take",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Po *he* ir *she* pridedama -s. Prieš -ing galinė e dingsta: *take* → *taking*."
+      },
+      {
+       "id": "g2.1",
+       "en": "I take",
+       "lv": "aš imu"
+      },
+      {
+       "id": "g2.2",
+       "en": "you take",
+       "lv": "tu imi"
+      },
+      {
+       "id": "g2.3",
+       "en": "he / she takes",
+       "lv": "jis / ji ima"
+      },
+      {
+       "id": "g2.4",
+       "en": "we take",
+       "lv": "mes imame"
+      },
+      {
+       "id": "g2.5",
+       "en": "you take",
+       "lv": "jūs imate"
+      },
+      {
+       "id": "g2.6",
+       "en": "they take",
+       "lv": "jie / jos ima"
+      },
+      {
+       "id": "g2.7",
+       "lv": "Kai pasakojama, kaip veiksmai eina vienas po kito, vartojamos šios formos: *Paul comes and takes a pen.* Kai klausiama, kas vyksta kaip tik dabar, vartojama -ing: *What are you taking?*"
+      }
+     ]
+    },
+    {
+     "title": "3. Įvardžiai",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "he",
+       "lv": "jis (vyras arba berniukas)"
+      },
+      {
+       "id": "g3.2",
+       "en": "she",
+       "lv": "ji (moteris arba mergaitė)"
+      },
+      {
+       "id": "g3.3",
+       "en": "it",
+       "lv": "jis, ji, tai (daiktas)"
+      },
+      {
+       "id": "g3.4",
+       "en": "they",
+       "lv": "jie, jos; tie, tos (žmonės ir daiktai)"
+      },
+      {
+       "id": "g3.5",
+       "lv": "Apie vieną daiktą sakoma *it*, apie kelis — *they*, ir šio žodžio praleisti negalima: *What is the book like? It is small.* — Kokia yra knyga? Ji yra maža."
+      }
+     ]
+    },
+    {
+     "title": "4. *go out* — išeiti, eiti į lauką",
+     "id": "g-goout",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Šį veiksmažodį sudaro du žodžiai. Keičiasi tik pirmasis: *goes out*."
+      },
+      {
+       "id": "g4.1",
+       "en": "I go out",
+       "lv": "aš išeinu"
+      },
+      {
+       "id": "g4.2",
+       "en": "you go out",
+       "lv": "tu išeini"
+      },
+      {
+       "id": "g4.3",
+       "en": "he / she goes out",
+       "lv": "jis / ji išeina"
+      },
+      {
+       "id": "g4.4",
+       "en": "we go out",
+       "lv": "mes išeiname"
+      },
+      {
+       "id": "g4.5",
+       "en": "you go out",
+       "lv": "jūs išeinate"
+      },
+      {
+       "id": "g4.6",
+       "en": "they go out",
+       "lv": "jie / jos išeina"
+      },
+      {
+       "id": "g4.7",
+       "lv": "Taip pat yra su *put down* — padėti. Galima sakyti *put down the pencil* ir *put the pencil down*. Prieš -ing rašomos dvi t: *putting*."
+      }
+     ]
+    },
+    {
+     "title": "5. Būdvardžiai",
+     "id": "g-ipv",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Anglų kalboje būdvardis nekaitomas nei gimine, nei skaičiumi."
+      },
+      {
+       "id": "g5.2",
+       "en": "the pen is small",
+       "lv": "rašiklis yra mažas"
+      },
+      {
+       "id": "g5.3",
+       "en": "the girl is small",
+       "lv": "mergaitė yra maža"
+      },
+      {
+       "id": "g5.4",
+       "en": "the knife is small",
+       "lv": "peilis yra mažas"
+      },
+      {
+       "id": "g5.5",
+       "en": "the knives are small",
+       "lv": "peiliai yra maži"
+      },
+      {
+       "id": "g5.6",
+       "lv": "Būdvardis nesikeičia ir prieš daiktavardį: *a small book, small books* — maža knyga, mažos knygos."
+      }
+     ]
+    },
+    {
+     "title": "6. Neigimas su *not*",
+     "id": "g-no",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Ir su būdvardžiu *not* eina iškart po *is* arba *are*."
+      },
+      {
+       "id": "g6.2",
+       "en": "The pen is not white.",
+       "lv": "Rašiklis nėra baltas."
+      },
+      {
+       "id": "g6.3",
+       "en": "The knife is not sharp.",
+       "lv": "Peilis nėra aštrus."
+      }
+     ]
+    },
+    {
+     "title": "7. *What is … like?*",
+     "id": "g-like",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Klausimas „koks yra?“, „kokia yra?“ angliškai yra *What is … like?* Žodis *like* stovi gale: *What is the knife like?* — Koks yra peilis? Atsakyme *like* nėra: *The knife is sharp.*"
+      }
+     ]
+    },
+    {
+     "title": "8. Mažas — *small* ir *little*",
+     "id": "g-little",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Mažybinės priesagos, kaip lietuvių žodyje „staliukas“, anglų kalboje vartojamos retai. Paprastai prieš daiktavardį dedama *little* — mažas: *a little table* — staliukas, *a little girl* — maža mergaitė, mergytė."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Išversk",
+   "intro": "Pasakyk angliškai. Paskui kortelėje matysi atsakymą.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Mergaitė ima rašiklį.",
+       "en": "The girl is taking a pen.",
+       "also": [
+        "The girl takes a pen.",
+        "The girl is taking the pen.",
+        "The girl takes the pen."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Rašiklis nėra baltas, jis juodas.",
+       "en": "The pen is not white; it is black.",
+       "also": [
+        "The pen isn't white; it's black."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Paulas ima pieštuką.",
+       "en": "Paul is taking a pencil.",
+       "also": [
+        "Paul takes a pencil.",
+        "Paul is taking the pencil.",
+        "Paul takes the pencil."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Koks yra pieštukas?",
+       "en": "What is the pencil like?",
+       "also": [
+        "What's the pencil like?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Ar pieštukas smailus?",
+       "en": "Is the pencil sharp?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Ar jis ima peilį?",
+       "en": "Is he taking a knife?",
+       "also": [
+        "Is he taking the knife?",
+        "Does he take a knife?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Ne, jis ima pieštuką.",
+       "en": "No, he is taking a pencil.",
+       "also": [
+        "No, he's taking a pencil.",
+        "No, he is taking the pencil.",
+        "No, he's taking the pencil."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Jis padeda pieštuką.",
+       "en": "He is putting down the pencil.",
+       "also": [
+        "He is putting the pencil down.",
+        "He's putting down the pencil.",
+        "He puts down the pencil.",
+        "He's putting the pencil down.",
+        "He puts the pencil down."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Ar peilis atšipęs?",
+       "en": "Is the knife blunt?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ne, jis aštrus.",
+       "en": "No, it is sharp.",
+       "also": [
+        "No, it's sharp."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Ką daro mergaitė?",
+       "en": "What is the girl doing?",
+       "also": [
+        "What's the girl doing?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Ji išeina ir dirba.",
+       "en": "She is going out and working.",
+       "also": [
+        "She's going out and working.",
+        "She goes out and works.",
+        "She goes outside and works."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Ką Helen rodo?",
+       "en": "What is Helen showing?",
+       "also": [
+        "What's Helen showing?",
+        "What does Helen show?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Helen rodo knygą.",
+       "en": "Helen is showing a book.",
+       "also": [
+        "Helen shows a book.",
+        "Helen is showing the book.",
+        "Helen shows the book."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Kokia yra knyga?",
+       "en": "What is the book like?",
+       "also": [
+        "What's the book like?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Knyga yra maža.",
+       "en": "The book is small."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

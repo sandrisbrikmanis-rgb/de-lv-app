@@ -1,0 +1,573 @@
+{
+ "id": "lesson5",
+ "title": "5 pamoka",
+ "subtitle": "Who?, him ir her, sit ir vienas žodis abiem giminėms",
+ "intro": "Penktoji pamoka: klausimas who?, žodžiai him ir her, sėdėti ir vienas žodis mokytojui ir mokytojai.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogai / sakiniai",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Who is sitting and asking? The teacher is sitting and asking.",
+       "lv": "Kas sėdi ir klausia? Mokytojas sėdi ir klausia."
+      },
+      {
+       "id": "d.2",
+       "en": "Who is standing and answering? The pupil is standing and answering.",
+       "lv": "Kas stovi ir atsako? Mokinys stovi ir atsako."
+      },
+      {
+       "id": "d.3",
+       "en": "How is the pupil answering? The pupil is answering well.",
+       "lv": "Kaip mokinys atsako? Mokinys atsako gerai."
+      },
+      {
+       "id": "d.4",
+       "en": "Who is the teacher praising? The teacher is praising the pupil.",
+       "lv": "Ką giria mokytojas? Mokytojas giria mokinį."
+      },
+      {
+       "id": "d.5",
+       "en": "What is the pupil like? The pupil is small.",
+       "lv": "Koks yra mokinys? Mokinys yra mažas."
+      },
+      {
+       "id": "d.6",
+       "en": "Is the pupil small or big? He is small.",
+       "lv": "Mokinys mažas ar didelis? Jis mažas."
+      },
+      {
+       "id": "d.7",
+       "en": "Who is the teacher asking? She is asking the pupil.",
+       "lv": "Ko klausia mokytoja? Ji klausia mokinės."
+      },
+      {
+       "id": "d.8",
+       "en": "How is the pupil answering? She is answering badly.",
+       "lv": "Kaip mokinė atsako? Ji atsako blogai."
+      },
+      {
+       "id": "d.9",
+       "en": "What is the teacher doing? She is scolding the pupil.",
+       "lv": "Ką daro mokytoja? Ji bara mokinę."
+      },
+      {
+       "id": "d.10",
+       "en": "The pupil is not small; she is big.",
+       "lv": "Mokinė nėra maža, ji didelė."
+      },
+      {
+       "id": "d.11",
+       "en": "A child is playing. The child is good.",
+       "lv": "Vaikas žaidžia. Vaikas yra klusnus."
+      },
+      {
+       "id": "d.12",
+       "en": "The mother loves the child. The father praises the child.",
+       "lv": "Motina myli vaiką. Tėvas giria vaiką."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Žodžiai",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "sit",
+       "lv": "sėdėti",
+       "ipa": "sit"
+      },
+      {
+       "id": "v.2",
+       "en": "ask",
+       "lv": "klausti",
+       "ipa": "a:sk"
+      },
+      {
+       "id": "v.3",
+       "en": "the teacher",
+       "lv": "mokytojas, mokytoja",
+       "ipa": "dhe TYča"
+      },
+      {
+       "id": "v.4",
+       "en": "well",
+       "lv": "gerai",
+       "ipa": "wel"
+      },
+      {
+       "id": "v.5",
+       "en": "who?",
+       "lv": "kas? ką? ko? kam? (apie žmogų)",
+       "ipa": "hū"
+      },
+      {
+       "id": "v.6",
+       "en": "praise",
+       "lv": "girti",
+       "ipa": "preiz"
+      },
+      {
+       "id": "v.7",
+       "en": "the pupil",
+       "lv": "mokinys, mokinė",
+       "ipa": "dhe PJŪpl"
+      },
+      {
+       "id": "v.8",
+       "en": "small",
+       "lv": "mažas",
+       "ipa": "smo:l"
+      },
+      {
+       "id": "v.9",
+       "en": "big",
+       "lv": "didelis",
+       "ipa": "big"
+      },
+      {
+       "id": "v.10",
+       "en": "him",
+       "lv": "jį, jam (apie vyrą arba berniuką)",
+       "ipa": "him"
+      },
+      {
+       "id": "v.11",
+       "en": "her",
+       "lv": "ją, jai (apie moterį arba mergaitę)",
+       "ipa": "he:"
+      },
+      {
+       "id": "v.12",
+       "en": "badly",
+       "lv": "blogai",
+       "ipa": "BÄDli"
+      },
+      {
+       "id": "v.13",
+       "en": "scold",
+       "lv": "barti",
+       "ipa": "skould"
+      },
+      {
+       "id": "v.14",
+       "en": "or",
+       "lv": "ar, arba",
+       "ipa": "o:"
+      },
+      {
+       "id": "v.15",
+       "en": "the child",
+       "lv": "vaikas",
+       "ipa": "dhe čaild"
+      },
+      {
+       "id": "v.16",
+       "en": "good",
+       "lv": "geras; klusnus",
+       "ipa": "gud"
+      },
+      {
+       "id": "v.17",
+       "en": "the mother",
+       "lv": "motina",
+       "ipa": "dhe MAdha"
+      },
+      {
+       "id": "v.18",
+       "en": "love",
+       "lv": "mylėti",
+       "ipa": "lav"
+      },
+      {
+       "id": "v.19",
+       "en": "the father",
+       "lv": "tėvas",
+       "ipa": "dhe FA:dha"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Tarimas",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Dviskiemeniuose daiktavardžiuose paprastai kirčiuojamas pirmasis skiemuo: *teacher* (TYča), *pupil* (PJŪpl), *mother* (MAdha)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Raidės ch paprastai tariamos kaip lietuvių č, o ne kaip ch žodyje „choras“: *teacher* (TYča), *child* (čaild)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Žodžiuose *mother* ir *father* raidės th tariamos su balsu: (MAdha), (FA:dha). Galinė -er britų tarime yra trumpas nekirčiuotas balsis be r."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "1. Kas? Ką? Kam?",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Lietuvių kalboje veiksnys atsako į klausimą kas?, o papildinys — į klausimus ką?, ko? arba kam?."
+      },
+      {
+       "id": "g1.2",
+       "lv": "Angliškai apie žmones visais šiais atvejais klausiama *who?*, apie daiktus — *what?*. Oficialioje rašomojoje kalboje vietoj „ką?“ ir „kam?“ gali būti ir *whom?*."
+      },
+      {
+       "id": "g1.3",
+       "en": "Who is asking? — The teacher.",
+       "lv": "Kas klausia? — Mokytojas."
+      },
+      {
+       "id": "g1.4",
+       "en": "Who is the teacher praising? — The pupil.",
+       "lv": "Ką giria mokytojas? — Mokinį."
+      },
+      {
+       "id": "g1.5",
+       "en": "What is the teacher taking? — A book.",
+       "lv": "Ką ima mokytojas? — Knygą."
+      },
+      {
+       "id": "g1.6",
+       "lv": "Skirtumą rodo žodžių tvarka. Jei *who* reiškia „kas?“, iškart eina veiksmažodis. Jei *who* reiškia „ką?“ arba „kam?“, reikia *is*, *are*, *do* arba *does*, o tada asmens."
+      },
+      {
+       "id": "g1.7",
+       "en": "Who loves the child? — The mother.",
+       "lv": "Kas myli vaiką? — Motina."
+      },
+      {
+       "id": "g1.8",
+       "en": "Who does the mother love? — The child.",
+       "lv": "Ką myli motina? — Vaiką."
+      }
+     ]
+    },
+    {
+     "title": "2. *him*, *her*, *it*",
+     "id": "g-him",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Daiktavardis po veiksmažodžio nesikeičia, bet žodžiai *he* ir *she* keičiasi: *he* → *him*, *she* → *her*. Apie daiktą ir čia sakoma *it*."
+      },
+      {
+       "id": "g2.2",
+       "en": "The father praises him.",
+       "lv": "Tėvas jį giria. (berniuką)"
+      },
+      {
+       "id": "g2.3",
+       "en": "The mother loves her.",
+       "lv": "Motina ją myli. (mergaitę)"
+      },
+      {
+       "id": "g2.4",
+       "en": "The father takes it.",
+       "lv": "Tėvas ją ima. (knygą)"
+      }
+     ]
+    },
+    {
+     "title": "3. *sit* — sėdėti",
+     "id": "g-sent",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "I sit",
+       "lv": "aš sėdžiu"
+      },
+      {
+       "id": "g3.2",
+       "en": "you sit",
+       "lv": "tu sėdi"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she sits",
+       "lv": "jis / ji sėdi"
+      },
+      {
+       "id": "g3.4",
+       "en": "we sit",
+       "lv": "mes sėdime"
+      },
+      {
+       "id": "g3.5",
+       "en": "you sit",
+       "lv": "jūs sėdite"
+      },
+      {
+       "id": "g3.6",
+       "en": "they sit",
+       "lv": "jie / jos sėdi"
+      },
+      {
+       "id": "g3.7",
+       "lv": "Jei kas nors sėdi kaip tik dabar, sakoma: *I am sitting*, *she is sitting*. Prieš -ing rašomos dvi t."
+      }
+     ]
+    },
+    {
+     "title": "4. *ask* — klausti",
+     "id": "g-ask",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Lietuviškai klausiame ko nors (kilmininkas): klausti mokinio. Angliškai žmogus įvardijamas iškart po *ask*, be *to*."
+      },
+      {
+       "id": "g4.2",
+       "en": "Who is the teacher asking?",
+       "lv": "Ko klausia mokytojas?"
+      },
+      {
+       "id": "g4.3",
+       "en": "The teacher is asking the pupil.",
+       "lv": "Mokytojas klausia mokinio."
+      }
+     ]
+    },
+    {
+     "title": "5. Vienas žodis abiem giminėms",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Daugelis žodžių, reiškiančių žmones, turi vieną formą vyrams ir moterims. Apie ką kalbama, suprantama iš *he* arba *she*."
+      },
+      {
+       "id": "g5.2",
+       "en": "the teacher",
+       "lv": "mokytojas, mokytoja"
+      },
+      {
+       "id": "g5.3",
+       "en": "the pupil",
+       "lv": "mokinys, mokinė"
+      },
+      {
+       "id": "g5.4",
+       "en": "the boy, the girl",
+       "lv": "berniukas, mergaitė — čia žodžiai skiriasi"
+      }
+     ]
+    },
+    {
+     "title": "6. *well* ir *good*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*well* ir *badly* atsako į klausimą kaip?: *She answers well.* — Ji atsako gerai. *good* ir *bad* atsako į klausimą koks?: *a good pupil* — geras mokinys."
+      },
+      {
+       "id": "g6.2",
+       "lv": "Apie vaiką *good* reiškia ir „klusnus“. Galima sakyti ir *well-behaved* — klusnus, gerai išauklėtas."
+      }
+     ]
+    },
+    {
+     "title": "7. Žodžių tvarka",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Konstatuojamajame sakinyje paprastai: veiksnys — veiksmažodis — visa kita. Žodis *then* gali stovėti sakinio pradžioje arba prieš veiksmažodį."
+      },
+      {
+       "id": "g7.2",
+       "en": "Then the girl goes out and works.",
+       "lv": "Paskui mergaitė išeina ir dirba."
+      },
+      {
+       "id": "g7.3",
+       "en": "The girl then goes out and works.",
+       "lv": "Mergaitė paskui išeina ir dirba."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Išversk",
+   "intro": "Pasakyk angliškai. Paskui kortelėje matysi atsakymą.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Ką myli tėvas? (žmogų)",
+       "en": "Who does the father love?",
+       "also": [
+        "Whom does the father love?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ką giria mokytoja? (žmogų)",
+       "en": "Who is the teacher praising?",
+       "also": [
+        "Whom is the teacher praising?",
+        "Who's the teacher praising?",
+        "Who does the teacher praise?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Ką tu imi?",
+       "en": "What are you taking?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Ko tu klausi?",
+       "en": "Who are you asking?",
+       "also": [
+        "Whom are you asking?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Ką bara mokytojas? (žmogų)",
+       "en": "Who is the teacher scolding?",
+       "also": [
+        "Whom is the teacher scolding?",
+        "Who's the teacher scolding?",
+        "Who does the teacher scold?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Mokytojas klausia mokinio.",
+       "en": "The teacher is asking the pupil.",
+       "also": [
+        "The teacher asks the pupil."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Kaip atsako mokinys?",
+       "en": "How is the pupil answering?",
+       "also": [
+        "How does the pupil answer?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Mokinys atsako blogai.",
+       "en": "The pupil is answering badly.",
+       "also": [
+        "The pupil answers badly."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Ar mokinė atsako blogai?",
+       "en": "Is the pupil answering badly?",
+       "also": [
+        "Does the pupil answer badly?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ne, mokinė neatsako blogai, ji atsako gerai.",
+       "en": "No, the pupil is not answering badly; she is answering well.",
+       "also": [
+        "No, the pupil isn't answering badly; she's answering well."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Mergaitė ima rašiklį, pieštuką ir peilį.",
+       "en": "The girl is taking the pen, the pencil and the knife.",
+       "also": [
+        "The girl is taking a pen, a pencil and a knife.",
+        "The girl takes the pen, the pencil and the knife."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Ji padeda peilį ir rašiklį.",
+       "en": "She is putting down the knife and the pen.",
+       "also": [
+        "She's putting down the knife and the pen.",
+        "She is putting the knife and the pen down.",
+        "She puts down the knife and the pen."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Mergaitė išeina ir dirba.",
+       "en": "The girl goes out and works.",
+       "also": [
+        "The girl is going out and working.",
+        "The girl goes outside and works."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Koks yra vaikas?",
+       "en": "What is the child like?",
+       "also": [
+        "What's the child like?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Vaikas yra klusnus.",
+       "en": "The child is good.",
+       "also": [
+        "The child is well-behaved."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Tėvas ir motina myli vaiką.",
+       "en": "The father and the mother love the child.",
+       "also": [
+        "The father and mother love the child."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

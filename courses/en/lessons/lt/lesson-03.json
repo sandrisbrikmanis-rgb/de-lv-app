@@ -1,0 +1,591 @@
+{
+ "id": "lesson3",
+ "title": "3 pamoka",
+ "subtitle": "Dialogai, žodžiai, tarimas, gramatika ir vertimas",
+ "intro": "Trečioji pamoka: dialogai, žodžiai, tarimas, gramatika ir vertimas.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogai / sakiniai",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Who is doing sums and drawing? We are doing sums and drawing.",
+       "lv": "Kas skaičiuoja ir piešia? Mes skaičiuojame ir piešiame."
+      },
+      {
+       "id": "d.2",
+       "en": "Who is coming? Paul and Anna are coming.",
+       "lv": "Kas ateina? Ateina Paulas ir Anna."
+      },
+      {
+       "id": "d.3",
+       "en": "What is here? There is a table here.",
+       "lv": "Kas čia stovi? Čia stovi stalas."
+      },
+      {
+       "id": "d.4",
+       "en": "What is there? There is a bench there.",
+       "lv": "Kas ten stovi? Ten stovi suolas."
+      },
+      {
+       "id": "d.5",
+       "en": "What is here? There is a book here.",
+       "lv": "Kas čia yra? Čia yra knyga."
+      },
+      {
+       "id": "d.6",
+       "en": "What is there? There is an exercise book there.",
+       "lv": "Kas ten yra? Ten yra sąsiuvinis."
+      },
+      {
+       "id": "d.7",
+       "en": "What is hanging here? A picture is hanging here.",
+       "lv": "Kas čia kabo? Čia kabo paveikslas."
+      },
+      {
+       "id": "d.8",
+       "en": "What is hanging there? A board is hanging there.",
+       "lv": "Kas ten kabo? Ten kabo lenta."
+      },
+      {
+       "id": "d.9",
+       "en": "What is the book like? The book is thick.",
+       "lv": "Kokia yra knyga? Knyga yra stora."
+      },
+      {
+       "id": "d.10",
+       "en": "What is the exercise book like? The exercise book is thin.",
+       "lv": "Koks yra sąsiuvinis? Sąsiuvinis yra plonas."
+      },
+      {
+       "id": "d.11",
+       "en": "What is the bench like? The bench is low.",
+       "lv": "Koks yra suolas? Suolas yra žemas."
+      },
+      {
+       "id": "d.12",
+       "en": "What is the table like? The table is high.",
+       "lv": "Koks yra stalas? Stalas yra aukštas."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Žodžiai",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "who",
+       "lv": "kas (apie žmogų)",
+       "ipa": "hū"
+      },
+      {
+       "id": "v.2",
+       "en": "what",
+       "lv": "kas, ką (apie daiktą)",
+       "ipa": "wot"
+      },
+      {
+       "id": "v.3",
+       "en": "here",
+       "lv": "čia",
+       "ipa": "hija"
+      },
+      {
+       "id": "v.4",
+       "en": "there",
+       "lv": "ten",
+       "ipa": "dhea"
+      },
+      {
+       "id": "v.5",
+       "en": "the table",
+       "lv": "stalas",
+       "ipa": "dhe TEIbl"
+      },
+      {
+       "id": "v.6",
+       "en": "a table",
+       "lv": "stalas",
+       "ipa": "e TEIbl"
+      },
+      {
+       "id": "v.7",
+       "en": "the bench",
+       "lv": "suolas",
+       "ipa": "dhe benč"
+      },
+      {
+       "id": "v.8",
+       "en": "a bench",
+       "lv": "suolas",
+       "ipa": "e benč"
+      },
+      {
+       "id": "v.9",
+       "en": "there is",
+       "lv": "yra",
+       "ipa": "dhear iz"
+      },
+      {
+       "id": "v.10",
+       "en": "is there a book here?",
+       "lv": "ar čia yra knyga?",
+       "ipa": "iz dhear e buk hija"
+      },
+      {
+       "id": "v.11",
+       "en": "the book",
+       "lv": "knyga",
+       "ipa": "dhe buk"
+      },
+      {
+       "id": "v.12",
+       "en": "a book",
+       "lv": "knyga",
+       "ipa": "e buk"
+      },
+      {
+       "id": "v.13",
+       "en": "hang",
+       "lv": "kaboti",
+       "ipa": "häng"
+      },
+      {
+       "id": "v.14",
+       "en": "hangs",
+       "lv": "kabo",
+       "ipa": "hängz"
+      },
+      {
+       "id": "v.15",
+       "en": "the picture",
+       "lv": "paveikslas",
+       "ipa": "dhe PIKča"
+      },
+      {
+       "id": "v.16",
+       "en": "a picture",
+       "lv": "paveikslas",
+       "ipa": "e PIKča"
+      },
+      {
+       "id": "v.17",
+       "en": "the board",
+       "lv": "lenta",
+       "ipa": "dhe bo:d"
+      },
+      {
+       "id": "v.18",
+       "en": "a board",
+       "lv": "lenta",
+       "ipa": "e bo:d"
+      },
+      {
+       "id": "v.19",
+       "en": "what is it like?",
+       "lv": "koks jis yra? kokia ji yra?",
+       "ipa": "wot iz it laik"
+      },
+      {
+       "id": "v.20",
+       "en": "is",
+       "lv": "yra",
+       "ipa": "iz"
+      },
+      {
+       "id": "v.21",
+       "en": "thick",
+       "lv": "storas",
+       "ipa": "thik"
+      },
+      {
+       "id": "v.22",
+       "en": "the exercise book",
+       "lv": "sąsiuvinis",
+       "ipa": "dhy EKsesaiz buk"
+      },
+      {
+       "id": "v.23",
+       "en": "an exercise book",
+       "lv": "sąsiuvinis",
+       "ipa": "en EKsesaiz buk"
+      },
+      {
+       "id": "v.24",
+       "en": "thin",
+       "lv": "plonas",
+       "ipa": "thin"
+      },
+      {
+       "id": "v.25",
+       "en": "low",
+       "lv": "žemas",
+       "ipa": "lou"
+      },
+      {
+       "id": "v.26",
+       "en": "high",
+       "lv": "aukštas",
+       "ipa": "hai"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Tarimas",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Raidės th žymi du garsus. Abiem atvejais liežuvio galiukas glaudžiamas prie viršutinių dantų. Be balso: *thick* (thik), *thin* (thin). Su balsu: *the* (dhe), *there* (dhea)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Raidė h žodžio pradžioje paprastai tariama: *here* (hija), *hang* (häng). Žodyje *who* netariama raidė w: (hū)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Raidės gh žodyje *high* netariamos: (hai)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Raidė r žodžio gale ir prieš priebalsį britų tarime negirdima: *here* (hija), *board* (bo:d). Jei kitas žodis prasideda balsiu, r girdima: *there is* (dhear iz)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "1. Veiksnys",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Veiksnys atsako į klausimą *who?* arba *what?*. Su *who* klausiama apie žmones, su *what* — apie daiktus."
+      },
+      {
+       "id": "g1.2",
+       "en": "Who is singing? — She is singing.",
+       "lv": "Kas dainuoja? — Ji dainuoja."
+      },
+      {
+       "id": "g1.3",
+       "en": "What is here? — There is a book here.",
+       "lv": "Kas čia yra? — Čia yra knyga."
+      }
+     ]
+    },
+    {
+     "title": "2. Artikeliai",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Anglų kalbos daiktavardžiai neturi giminės. Prieš daiktavardį paprastai stovi artikelis. Jis neverčiamas. Žymimasis artikelis yra *the*, nežymimasis — *a* arba *an*."
+      },
+      {
+       "id": "g2.2",
+       "en": "the book — the books",
+       "lv": "žymimasis artikelis: knyga — knygos"
+      },
+      {
+       "id": "g2.3",
+       "en": "the table — the tables",
+       "lv": "žymimasis artikelis: stalas — stalai"
+      },
+      {
+       "id": "g2.4",
+       "en": "a book — some books",
+       "lv": "nežymimasis artikelis: knyga — kelios knygos"
+      },
+      {
+       "id": "g2.5",
+       "en": "an exercise book — some exercise books",
+       "lv": "*an* vartojamas prieš balsį: sąsiuvinis — keli sąsiuviniai"
+      },
+      {
+       "id": "g2.6",
+       "lv": "*a* ir *an* vartojami tik vienaskaitoje. Daugiau apie artikelius — gramatikos puslapyje „Artikeliai“."
+      }
+     ]
+    },
+    {
+     "title": "3. Vardai",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Prieš žmonių vardus artikelis nevartojamas."
+      },
+      {
+       "id": "g3.2",
+       "en": "Jack is playing, but Mary is singing.",
+       "lv": "Jackas žaidžia, bet Mary dainuoja."
+      }
+     ]
+    },
+    {
+     "title": "4. Veiksmažodžio vieta",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Konstatuojamajame sakinyje pirmiausia eina veiksnys, tada veiksmažodis. Žodžiai *here* ir *there* — čia ir ten — paprastai stovi sakinio gale."
+      },
+      {
+       "id": "g4.2",
+       "en": "A picture is hanging here.",
+       "lv": "Čia kabo paveikslas."
+      },
+      {
+       "id": "g4.3",
+       "en": "The picture is hanging here.",
+       "lv": "Paveikslas kabo čia."
+      }
+     ]
+    },
+    {
+     "title": "5. *there is* ir *there are*",
+     "id": "g-there",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Lietuviškai sakome, kad daiktas stovi, guli ar yra. Angliškai paprastai sakoma tiesiog *there is* — yra."
+      },
+      {
+       "id": "g5.2",
+       "en": "There is a table here.",
+       "lv": "Čia stovi stalas."
+      },
+      {
+       "id": "g5.3",
+       "en": "There is a book here.",
+       "lv": "Čia yra knyga."
+      },
+      {
+       "id": "g5.4",
+       "lv": "Žodis *there* sakinio pradžioje nereiškia „ten“. Jei nori pasakyti „ten“, sakinio gale pridėk dar vieną *there*: *There is a bench there.* — Ten yra suolas."
+      },
+      {
+       "id": "g5.5",
+       "lv": "Jei daiktas kabo, galima sakyti *is hanging*."
+      },
+      {
+       "id": "g5.6",
+       "en": "A board is hanging there.",
+       "lv": "Ten kabo lenta."
+      },
+      {
+       "id": "g5.7",
+       "lv": "Po *there is* paprastai vartojamas *a* arba *an*, o ne *the*. Daugiskaitoje sakoma *there are*: *There are two books here.* — Čia yra dvi knygos."
+      },
+      {
+       "id": "g5.8",
+       "lv": "Klausime *is* ir *are* yra pirmoje vietoje: *Is there a book here?* — Ar čia yra knyga?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Išversk",
+   "intro": "Pasakyk angliškai, kas vyksta kaip tik dabar. Paskui kortelėje matysi atsakymą.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Ar tu skaičiuoji?",
+       "en": "Are you doing sums?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ne, aš neskaičiuoju, aš piešiu.",
+       "en": "No, I am not doing sums; I am drawing.",
+       "also": [
+        "No, I'm not doing sums; I'm drawing."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kas ten stovi? (daiktas)",
+       "en": "What is there?",
+       "also": [
+        "What's there?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Ten stovi stalas.",
+       "en": "There is a table there.",
+       "also": [
+        "There's a table there."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Kas čia yra? (daiktas)",
+       "en": "What is here?",
+       "also": [
+        "What's here?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Čia yra knyga.",
+       "en": "There is a book here.",
+       "also": [
+        "There's a book here.",
+        "Here is a book.",
+        "Here's a book."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Ar knyga plona?",
+       "en": "Is the book thin?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Ne, knyga stora.",
+       "en": "No, the book is thick."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Kas yra plonas?",
+       "en": "What is thin?",
+       "also": [
+        "What's thin?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Sąsiuvinis yra plonas.",
+       "en": "The exercise book is thin."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Koks yra suolas?",
+       "en": "What is the bench like?",
+       "also": [
+        "What's the bench like?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Suolas yra žemas.",
+       "en": "The bench is low."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Koks yra stalas?",
+       "en": "What is the table like?",
+       "also": [
+        "What's the table like?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Stalas yra aukštas.",
+       "en": "The table is high."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Ar ten yra sąsiuvinis?",
+       "en": "Is there an exercise book there?"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Taip, ten yra sąsiuvinis.",
+       "en": "Yes, there is an exercise book there.",
+       "also": [
+        "Yes, there's an exercise book there."
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Ar Paulas ateina?",
+       "en": "Is Paul coming?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Ne, Paulas neateina, jis stovi.",
+       "en": "No, Paul is not coming; he is standing.",
+       "also": [
+        "No, Paul isn't coming; he's standing."
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Kas čia kabo?",
+       "en": "What is hanging here?",
+       "also": [
+        "What's hanging here?"
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Čia kabo paveikslas.",
+       "en": "A picture is hanging here.",
+       "also": [
+        "There is a picture hanging here.",
+        "There's a picture hanging here."
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Kas ten kabo?",
+       "en": "What is hanging there?",
+       "also": [
+        "What's hanging there?"
+       ]
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Ten kabo lenta.",
+       "en": "A board is hanging there.",
+       "also": [
+        "There is a board hanging there.",
+        "There's a board hanging there."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,895 @@
+{
+ "id": "lesson19",
+ "title": "19 pamoka",
+ "subtitle": "in front of, behind, under, above, next to, between",
+ "intro": "Devynioliktoji pamoka: in front of, behind, under, above, next to ir between — kryptis ir vieta.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekstas / Skaitymas",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Where is the woman going?",
+       "lv": "Kur eina moteris?"
+      },
+      {
+       "id": "d.2",
+       "en": "She is stepping in front of the mirror.",
+       "lv": "Ji atsistoja priešais veidrodį."
+      },
+      {
+       "id": "d.3",
+       "en": "Where is she standing?",
+       "lv": "Kur ji stovi?"
+      },
+      {
+       "id": "d.4",
+       "en": "She is standing in front of the mirror.",
+       "lv": "Ji stovi priešais veidrodį."
+      },
+      {
+       "id": "d.5",
+       "en": "Where is the child throwing the ball?",
+       "lv": "Kur vaikas meta kamuolį?"
+      },
+      {
+       "id": "d.6",
+       "en": "He is throwing the ball behind the wardrobe.",
+       "lv": "Jis meta kamuolį už spintos."
+      },
+      {
+       "id": "d.7",
+       "en": "Where is the ball?",
+       "lv": "Kur yra kamuolys?"
+      },
+      {
+       "id": "d.8",
+       "en": "The ball is behind the wardrobe.",
+       "lv": "Kamuolys yra už spintos."
+      },
+      {
+       "id": "d.9",
+       "en": "Where is the boy putting the bucket?",
+       "lv": "Kur berniukas pastato kibirą?"
+      },
+      {
+       "id": "d.10",
+       "en": "He is putting the bucket under the bench.",
+       "lv": "Jis pastato kibirą po suolu."
+      },
+      {
+       "id": "d.11",
+       "en": "Where is the bucket?",
+       "lv": "Kur stovi kibiras?"
+      },
+      {
+       "id": "d.12",
+       "en": "The bucket is under the bench.",
+       "lv": "Kibiras stovi po suolu."
+      },
+      {
+       "id": "d.13",
+       "en": "Where is the father hanging the picture?",
+       "lv": "Kur tėvas pakabina paveikslą?"
+      },
+      {
+       "id": "d.14",
+       "en": "He is hanging the picture above the piano.",
+       "lv": "Jis pakabina paveikslą virš pianino."
+      },
+      {
+       "id": "d.15",
+       "en": "Where is the picture hanging?",
+       "lv": "Kur kabo paveikslas?"
+      },
+      {
+       "id": "d.16",
+       "en": "The picture is hanging above the piano.",
+       "lv": "Paveikslas kabo virš pianino."
+      },
+      {
+       "id": "d.17",
+       "en": "Where is the boy sitting down?",
+       "lv": "Kur atsisėda berniukas?"
+      },
+      {
+       "id": "d.18",
+       "en": "He is sitting down next to his grandfather and grandmother.",
+       "lv": "Jis atsisėda šalia senelio ir senelės."
+      },
+      {
+       "id": "d.19",
+       "en": "Where is he sitting?",
+       "lv": "Kur jis sėdi?"
+      },
+      {
+       "id": "d.20",
+       "en": "He is sitting next to his grandfather and grandmother.",
+       "lv": "Jis sėdi šalia senelio ir senelės."
+      },
+      {
+       "id": "d.21",
+       "en": "Where is the farmer putting the chair?",
+       "lv": "Kur ūkininkė pastato kėdę?"
+      },
+      {
+       "id": "d.22",
+       "en": "She is putting the chair between the piano and the mirror.",
+       "lv": "Ji pastato kėdę tarp pianino ir veidrodžio."
+      },
+      {
+       "id": "d.23",
+       "en": "Where is the chair?",
+       "lv": "Kur stovi kėdė?"
+      },
+      {
+       "id": "d.24",
+       "en": "The chair is between the piano and the mirror.",
+       "lv": "Kėdė stovi tarp pianino ir veidrodžio."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Žodžiai",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "in front of",
+       "lv": "priekyje",
+       "ipa": "in frant ov"
+      },
+      {
+       "id": "v.2",
+       "en": "behind",
+       "lv": "už",
+       "ipa": "biHAIND"
+      },
+      {
+       "id": "v.3",
+       "en": "under",
+       "lv": "po",
+       "ipa": "ANda"
+      },
+      {
+       "id": "v.4",
+       "en": "above, over",
+       "lv": "virš",
+       "ipa": "eBAV, OUva"
+      },
+      {
+       "id": "v.5",
+       "en": "next to",
+       "lv": "šalia",
+       "ipa": "nekst tu"
+      },
+      {
+       "id": "v.6",
+       "en": "between",
+       "lv": "tarp",
+       "ipa": "biTWYN"
+      },
+      {
+       "id": "v.7",
+       "en": "throw",
+       "lv": "mesti",
+       "ipa": "throu"
+      },
+      {
+       "id": "v.8",
+       "en": "put",
+       "lv": "padėti, pastatyti",
+       "ipa": "put"
+      },
+      {
+       "id": "v.9",
+       "en": "the mirror",
+       "lv": "veidrodis",
+       "ipa": "dhe MIra"
+      },
+      {
+       "id": "v.10",
+       "en": "the wardrobe",
+       "lv": "spinta",
+       "ipa": "dhe WO:droub"
+      },
+      {
+       "id": "v.11",
+       "en": "the bucket",
+       "lv": "kibiras",
+       "ipa": "dhe BAkit"
+      },
+      {
+       "id": "v.12",
+       "en": "the bench",
+       "lv": "suolas",
+       "ipa": "dhe benč"
+      },
+      {
+       "id": "v.13",
+       "en": "the picture",
+       "lv": "paveikslas",
+       "ipa": "dhe PIKča"
+      },
+      {
+       "id": "v.14",
+       "en": "the piano",
+       "lv": "pianinas",
+       "ipa": "dhe piÄnou"
+      },
+      {
+       "id": "v.15",
+       "en": "the grandfather",
+       "lv": "senelis",
+       "ipa": "dhe GRÄNfa:dha"
+      },
+      {
+       "id": "v.16",
+       "en": "the grandmother",
+       "lv": "senelė",
+       "ipa": "dhe GRÄNmadha"
+      },
+      {
+       "id": "v.17",
+       "en": "the chair",
+       "lv": "kėdė",
+       "ipa": "dhe čea"
+      },
+      {
+       "id": "v.18",
+       "en": "hang",
+       "lv": "pakabinti; kaboti",
+       "ipa": "häng"
+      },
+      {
+       "id": "v.19",
+       "en": "the fence",
+       "lv": "tvora",
+       "ipa": "dhe fens"
+      },
+      {
+       "id": "v.20",
+       "en": "the bridge",
+       "lv": "tiltas",
+       "ipa": "dhe bridž"
+      },
+      {
+       "id": "v.21",
+       "en": "cross",
+       "lv": "pereiti, eiti per",
+       "ipa": "kros"
+      },
+      {
+       "id": "v.22",
+       "en": "plant",
+       "lv": "sodinti",
+       "ipa": "pla:nt"
+      },
+      {
+       "id": "v.23",
+       "en": "the bush",
+       "lv": "krūmas",
+       "ipa": "dhe buš"
+      },
+      {
+       "id": "v.24",
+       "en": "grow",
+       "lv": "augti",
+       "ipa": "grou"
+      },
+      {
+       "id": "v.25",
+       "en": "the mill",
+       "lv": "malūnas",
+       "ipa": "dhe mil"
+      },
+      {
+       "id": "v.26",
+       "en": "the barn",
+       "lv": "daržinė",
+       "ipa": "dhe ba:n"
+      },
+      {
+       "id": "v.27",
+       "en": "the pond",
+       "lv": "tvenkinys",
+       "ipa": "dhe pond"
+      },
+      {
+       "id": "v.28",
+       "en": "the garden",
+       "lv": "sodas",
+       "ipa": "dhe GA:den"
+      },
+      {
+       "id": "v.29",
+       "en": "the field",
+       "lv": "laukas",
+       "ipa": "dhe fyld"
+      },
+      {
+       "id": "v.30",
+       "en": "the gazebo",
+       "lv": "pavėsinė",
+       "ipa": "dhe geZYbou"
+      },
+      {
+       "id": "v.31",
+       "en": "the wall",
+       "lv": "siena",
+       "ipa": "dhe wo:l"
+      },
+      {
+       "id": "v.32",
+       "en": "the map",
+       "lv": "žemėlapis",
+       "ipa": "dhe mäp"
+      },
+      {
+       "id": "v.33",
+       "en": "the country",
+       "lv": "šalis, valstybė",
+       "ipa": "dhe KANtri"
+      },
+      {
+       "id": "v.34",
+       "en": "the city",
+       "lv": "miestas",
+       "ipa": "dhe SIti"
+      },
+      {
+       "id": "v.35",
+       "en": "the mountain",
+       "lv": "kalnas",
+       "ipa": "dhe MAUNtin"
+      },
+      {
+       "id": "v.36",
+       "en": "the lake",
+       "lv": "ežeras",
+       "ipa": "dhe leik"
+      },
+      {
+       "id": "v.37",
+       "en": "the river",
+       "lv": "upė",
+       "ipa": "dhe RIva"
+      },
+      {
+       "id": "v.38",
+       "en": "show",
+       "lv": "rodyti",
+       "ipa": "šou"
+      },
+      {
+       "id": "v.39",
+       "en": "name",
+       "lv": "įvardyti, pavadinti",
+       "ipa": "neim"
+      },
+      {
+       "id": "v.40",
+       "en": "this is how",
+       "lv": "taip, šitaip",
+       "ipa": "dhis iz hau"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "Prielinksniai",
+     "id": "g-priev",
+     "items": [
+      {
+       "id": "g1.1",
+       "en": "in front of",
+       "lv": "priekyje"
+      },
+      {
+       "id": "g1.2",
+       "en": "behind",
+       "lv": "už"
+      },
+      {
+       "id": "g1.3",
+       "en": "under",
+       "lv": "po"
+      },
+      {
+       "id": "g1.4",
+       "en": "above, over",
+       "lv": "virš"
+      },
+      {
+       "id": "g1.5",
+       "en": "next to",
+       "lv": "šalia"
+      },
+      {
+       "id": "g1.6",
+       "en": "between",
+       "lv": "tarp"
+      },
+      {
+       "id": "g1.7",
+       "lv": "Prielinksnis stovi prieš daiktavardį: *in front of the mirror* — priešais veidrodį. Po *in front* reikia *of*, po *next* reikia *to*, o *behind*, *under*, *above* ir *between* vartojami be *of*."
+      },
+      {
+       "id": "g1.8",
+       "lv": "*above* ir *over* abu reiškia „virš“. *over* reiškia ir „per“: *go over the bridge* — eiti per tiltą."
+      }
+     ]
+    },
+    {
+     "title": "Kryptis ir vieta — tas pats prielinksnis",
+     "id": "g-kurp",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Angliškai *where?* klausia ir vietos, ir krypties, kaip lietuvių „kur?“. Daiktavardis nesikeičia, ir šie prielinksniai abiem atvejais tie patys. Ar yra judėjimas, rodo veiksmažodis: *is putting* (padeda), *is sitting down* (atsisėda) — kryptis; *is* (yra), *is sitting* (sėdi) — vieta."
+      },
+      {
+       "id": "g2.2",
+       "en": "He is putting the bucket under the bench.",
+       "lv": "Jis pastato kibirą po suolu."
+      },
+      {
+       "id": "g2.3",
+       "en": "The bucket is under the bench.",
+       "lv": "Kibiras stovi po suolu."
+      },
+      {
+       "id": "g2.4",
+       "en": "He is sitting down next to his grandfather.",
+       "lv": "Jis atsisėda šalia senelio."
+      },
+      {
+       "id": "g2.5",
+       "en": "He is sitting next to his grandfather.",
+       "lv": "Jis sėdi šalia senelio."
+      }
+     ]
+    },
+    {
+     "title": "Santrauka: kur? (kryptis)",
+     "id": "g-kopkurp",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "He is going into the room.",
+       "lv": "Jis eina į kambarį."
+      },
+      {
+       "id": "g3.2",
+       "en": "He is going to the piano.",
+       "lv": "Jis eina prie pianino."
+      },
+      {
+       "id": "g3.3",
+       "en": "He is going into the yard.",
+       "lv": "Jis eina į kiemą."
+      },
+      {
+       "id": "g3.4",
+       "en": "He is stepping in front of the board.",
+       "lv": "Jis atsistoja priešais lentą."
+      },
+      {
+       "id": "g3.5",
+       "en": "He is going behind the fence.",
+       "lv": "Jis eina už tvoros."
+      },
+      {
+       "id": "g3.6",
+       "en": "He is going under the tree.",
+       "lv": "Jis eina po medžiu."
+      },
+      {
+       "id": "g3.7",
+       "en": "He is crossing the bridge.",
+       "lv": "Jis eina per tiltą."
+      },
+      {
+       "id": "g3.8",
+       "en": "He is sitting down next to the gazebo.",
+       "lv": "Jis atsisėda šalia pavėsinės."
+      },
+      {
+       "id": "g3.9",
+       "en": "He is sitting down between his brother and his sister.",
+       "lv": "Jis atsisėda tarp brolio ir sesers."
+      }
+     ]
+    },
+    {
+     "title": "Santrauka: kur? (vieta)",
+     "id": "g-kopkur",
+     "items": [
+      {
+       "id": "g4.1",
+       "en": "He is in the room.",
+       "lv": "Jis yra kambaryje."
+      },
+      {
+       "id": "g4.2",
+       "en": "He is at the piano.",
+       "lv": "Jis yra prie pianino."
+      },
+      {
+       "id": "g4.3",
+       "en": "He is in the yard.",
+       "lv": "Jis yra kieme."
+      },
+      {
+       "id": "g4.4",
+       "en": "He is standing in front of the board.",
+       "lv": "Jis stovi priešais lentą."
+      },
+      {
+       "id": "g4.5",
+       "en": "He is behind the fence.",
+       "lv": "Jis yra už tvoros."
+      },
+      {
+       "id": "g4.6",
+       "en": "He is under the tree.",
+       "lv": "Jis yra po medžiu."
+      },
+      {
+       "id": "g4.7",
+       "en": "He is on the bridge.",
+       "lv": "Jis yra ant tilto."
+      },
+      {
+       "id": "g4.8",
+       "en": "He is sitting next to the gazebo.",
+       "lv": "Jis sėdi šalia pavėsinės."
+      },
+      {
+       "id": "g4.9",
+       "en": "He is sitting between his brother and his sister.",
+       "lv": "Jis sėdi tarp brolio ir sesers."
+      }
+     ]
+    },
+    {
+     "title": "*go to* / *go into* / *go up to*",
+     "id": "g-entrar",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "*go to* — eiti į; *go into* — įeiti; *come into* — ateiti į vidų; *go up to* — prieiti prie; *go out of* — išeiti iš."
+      },
+      {
+       "id": "g5.2",
+       "en": "The pupil is going to school.",
+       "lv": "Mokinys eina į mokyklą."
+      },
+      {
+       "id": "g5.3",
+       "en": "The teacher is going into the classroom.",
+       "lv": "Mokytojas įeina į klasę."
+      },
+      {
+       "id": "g5.4",
+       "en": "We are going out of the house.",
+       "lv": "Mes išeiname iš namo."
+      },
+      {
+       "id": "g5.5",
+       "en": "The pupil is going up to the board.",
+       "lv": "Mokinys prieina prie lentos."
+      }
+     ]
+    },
+    {
+     "title": "*the map*",
+     "id": "g-mapa",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*map* yra žemėlapis, kuriame matyti šalys, miestai ir upės. Lošimo korta ir sveikinimo atvirukas angliškai yra kitas žodis — *card*."
+      }
+     ]
+    },
+    {
+     "title": "*show*, *hang*",
+     "id": "g-mostrar",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Po *he* ir *she* pridedama -s. Po *show* paprastai pirma pasakoma, kam rodoma, o tada — kas rodoma: *He shows the teacher a map.* — Jis rodo mokytojui žemėlapį."
+      },
+      {
+       "id": "g7.1",
+       "en": "I show",
+       "lv": "aš rodau"
+      },
+      {
+       "id": "g7.2",
+       "en": "you show",
+       "lv": "tu rodai"
+      },
+      {
+       "id": "g7.3",
+       "en": "he / she shows",
+       "lv": "jis / ji rodo"
+      },
+      {
+       "id": "g7.4",
+       "en": "we show",
+       "lv": "mes rodome"
+      },
+      {
+       "id": "g7.5",
+       "en": "you show",
+       "lv": "jūs rodote"
+      },
+      {
+       "id": "g7.6",
+       "en": "they show",
+       "lv": "jie / jos rodo"
+      },
+      {
+       "id": "g7.7",
+       "en": "I hang, you hang, he hangs",
+       "lv": "aš pakabinu, tu pakabini, jis pakabina"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Tarimas",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Žodžiuose *behind* ir *between* kirčiuojamas antrasis skiemuo: biHAIND, biTWYN."
+      },
+      {
+       "id": "i.2",
+       "lv": "Raidės ow žodžiuose *show*, *throw* ir *grow* tariamos kaip ou: (šou), (throu), (grou)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Raidės ou kiekviename žodyje tariamos kitaip: *country* (KANtri), bet *mountain* (MAUNtin)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Raidės dge tariamos kaip dž: *bridge* (bridž)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Raidė r žodžio gale Didžiojoje Britanijoje paprastai netariama (ji girdima tik tada, kai kitas žodis prasideda balsiu): *mirror* (MIra), *river* (RIva), *chair* (čea)."
+      },
+      {
+       "id": "i.6",
+       "lv": "Raidės th žodyje *throw* tariamos be balso (throu), o žodžiuose *the* ir *grandfather* — su balsu: (dhe), (GRÄNfa:dha)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Pratimas",
+   "intro": "Atsimink: *to* — į, iki; *in* — viduje (taip pat *in the field* — lauke, dirvoje); *at* — prie; *on* — ant paviršiaus. Sakoma *in front of*, bet *behind* ir *under* vartojami be *of*.",
+   "groups": [
+    {
+     "title": "Kryptis — įrašyk *to*, *of*, *the* arba *and*",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "en": "Anna is going ... the garden.",
+       "answer": "Anna is going to the garden."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "en": "Anna is going ... the pond.",
+       "answer": "Anna is going to the pond."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "en": "Anna is stepping in front ... the mill.",
+       "answer": "Anna is stepping in front of the mill."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "en": "Anna is going behind ... barn.",
+       "answer": "Anna is going behind the barn."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "en": "Anna is going ... the field.",
+       "answer": "Anna is going to the field."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "en": "Anna is crossing ... bridge.",
+       "answer": "Anna is crossing the bridge."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "en": "Anna is sitting down under ... tree.",
+       "answer": "Anna is sitting down under the tree."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "en": "Anna is sitting down between the bush ... the gazebo.",
+       "answer": "Anna is sitting down between the bush and the gazebo."
+      }
+     ]
+    },
+    {
+     "title": "Vieta — įrašyk *in*, *at*, *on*, *of*, *the* arba *and*",
+     "items": [
+      {
+       "id": "f.9",
+       "type": "fill",
+       "en": "Anna is often ... the garden.",
+       "answer": "Anna is often in the garden."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "en": "Anna is often ... the pond.",
+       "answer": "Anna is often at the pond."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "en": "Anna is often in front ... the mill.",
+       "answer": "Anna is often in front of the mill."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "en": "Anna is often behind ... barn.",
+       "answer": "Anna is often behind the barn."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "en": "Anna is often ... the field.",
+       "answer": "Anna is often in the field."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "en": "Anna is often ... the bridge.",
+       "answer": "Anna is often on the bridge."
+      },
+      {
+       "id": "f.15",
+       "type": "fill",
+       "en": "Anna is often under ... tree.",
+       "answer": "Anna is often under the tree."
+      },
+      {
+       "id": "f.16",
+       "type": "fill",
+       "en": "Anna is often between the bush ... the gazebo.",
+       "answer": "Anna is often between the bush and the gazebo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Išversk",
+   "intro": "Pasakyk angliškai. Tai pasakojimas, kuriame veiksmai eina vienas po kito, todėl vartok paprastąjį esamąjį laiką: *he comes*, *he shows*. Paskui kortelėje matysi atsakymą.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Mokytojas ateina į klasę.",
+       "en": "The teacher comes into the classroom.",
+       "also": [
+        "The teacher is coming into the classroom."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Jis turi žemėlapį rankoje.",
+       "en": "He has a map in his hand.",
+       "also": [
+        "He has got a map in his hand.",
+        "He's got a map in his hand."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Jis pakabina žemėlapį ant sienos.",
+       "en": "He hangs the map on the wall.",
+       "also": [
+        "He is hanging the map on the wall.",
+        "He's hanging the map on the wall."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Jis rodo mokiniams ir mokinėms daug šalių, miestų, kalnų, ežerų ir upių.",
+       "en": "He shows the pupils many countries, cities, mountains, lakes and rivers.",
+       "also": [
+        "He is showing the pupils many countries, cities, mountains, lakes and rivers.",
+        "He's showing the pupils many countries, cities, mountains, lakes and rivers.",
+        "He shows the pupils a lot of countries, cities, mountains, lakes and rivers."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Paskui mokytojas iškviečia mokinį.",
+       "en": "Then the teacher calls a pupil."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Mokinys prieina prie žemėlapio.",
+       "en": "The pupil goes up to the map.",
+       "also": [
+        "The pupil is going up to the map."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Jis lieka stovėti priešais žemėlapį.",
+       "en": "He stays standing in front of the map.",
+       "also": [
+        "He stops in front of the map."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Jis įvardija ir parodo mokytojui miestus, kalnus ir upes.",
+       "en": "He names the cities, mountains and rivers and shows them to the teacher.",
+       "also": [
+        "He names and shows the teacher the cities, mountains and rivers."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Taip mokytojas dirba klasėje.",
+       "en": "This is how the teacher works in the classroom.",
+       "also": [
+        "That is how the teacher works in the classroom."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

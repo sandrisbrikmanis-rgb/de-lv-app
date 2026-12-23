@@ -1,0 +1,1029 @@
+{
+ "id": "lesson13",
+ "title": "13 pamoka",
+ "subtitle": "The body — kūno dalys, mankšta, every / each / both ir daugiskaita",
+ "intro": "Tryliktoji pamoka: kūnas, kūno dalys, mankšta, every, each ir both, daugiskaita.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekstas / Skaitymas",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "A person has a head, a neck, a torso, two arms, two hands, two legs and two feet.",
+       "lv": "Žmogus turi galvą, kaklą, liemenį, dvi rankas, dvi plaštakas, dvi kojas ir dvi pėdas."
+      },
+      {
+       "id": "d.2",
+       "en": "What is the head like? The head is round.",
+       "lv": "Kokia yra galva? Galva yra apvali."
+      },
+      {
+       "id": "d.3",
+       "en": "The neck is short.",
+       "lv": "Kaklas yra trumpas."
+      },
+      {
+       "id": "d.4",
+       "en": "The torso is long.",
+       "lv": "Liemuo yra ilgas."
+      },
+      {
+       "id": "d.5",
+       "en": "The arm is long too.",
+       "lv": "Ranka taip pat yra ilga."
+      },
+      {
+       "id": "d.6",
+       "en": "The hand is small.",
+       "lv": "Plaštaka yra maža."
+      },
+      {
+       "id": "d.7",
+       "en": "The leg is thick.",
+       "lv": "Koja yra stora."
+      },
+      {
+       "id": "d.8",
+       "en": "The foot is thin.",
+       "lv": "Pėda yra plona."
+      },
+      {
+       "id": "d.9",
+       "en": "The chest is in front, but the back is behind.",
+       "lv": "Krūtinė yra priekyje, o nugara yra užpakalyje."
+      },
+      {
+       "id": "d.10",
+       "en": "Each hand has five fingers.",
+       "lv": "Kiekviena plaštaka turi penkis pirštus."
+      },
+      {
+       "id": "d.11",
+       "en": "Both hands together have ten fingers.",
+       "lv": "Abi plaštakos kartu turi dešimt pirštų."
+      },
+      {
+       "id": "d.12",
+       "en": "Each foot has five toes.",
+       "lv": "Kiekviena pėda turi penkis pirštus."
+      },
+      {
+       "id": "d.13",
+       "en": "Both feet together have ten toes.",
+       "lv": "Abi pėdos kartu turi dešimt pirštų."
+      },
+      {
+       "id": "d.14",
+       "en": "Every finger and every toe has a nail.",
+       "lv": "Kiekvienas rankos ir kojos pirštas turi nagą."
+      },
+      {
+       "id": "d.15",
+       "en": "I often cut and clean my nails.",
+       "lv": "Aš dažnai karpau ir valau nagus."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Žodžiai",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "the body",
+       "lv": "kūnas",
+       "ipa": "dhe BODi"
+      },
+      {
+       "id": "v.2",
+       "en": "the person",
+       "lv": "žmogus",
+       "ipa": "dhe PE:sen"
+      },
+      {
+       "id": "v.3",
+       "en": "the head",
+       "lv": "galva",
+       "ipa": "dhe hed"
+      },
+      {
+       "id": "v.4",
+       "en": "the neck",
+       "lv": "kaklas",
+       "ipa": "dhe nek"
+      },
+      {
+       "id": "v.5",
+       "en": "the torso",
+       "lv": "liemuo",
+       "ipa": "dhe TO:sou"
+      },
+      {
+       "id": "v.6",
+       "en": "the arm",
+       "lv": "ranka",
+       "ipa": "dhy a:m"
+      },
+      {
+       "id": "v.7",
+       "en": "the hand, the hands",
+       "lv": "plaštaka, plaštakos",
+       "ipa": "dhe händ, dhe händz"
+      },
+      {
+       "id": "v.8",
+       "en": "the leg, the legs",
+       "lv": "koja, kojos",
+       "ipa": "dhe leg, dhe legz"
+      },
+      {
+       "id": "v.9",
+       "en": "the foot, the feet",
+       "lv": "pėda, pėdos",
+       "ipa": "dhe fut, dhe fyt"
+      },
+      {
+       "id": "v.10",
+       "en": "round",
+       "lv": "apvalus",
+       "ipa": "raund"
+      },
+      {
+       "id": "v.11",
+       "en": "long",
+       "lv": "ilgas",
+       "ipa": "long"
+      },
+      {
+       "id": "v.12",
+       "en": "short",
+       "lv": "trumpas",
+       "ipa": "šo:t"
+      },
+      {
+       "id": "v.13",
+       "en": "thick",
+       "lv": "storas",
+       "ipa": "thik"
+      },
+      {
+       "id": "v.14",
+       "en": "thin",
+       "lv": "plonas",
+       "ipa": "thin"
+      },
+      {
+       "id": "v.15",
+       "en": "the chest",
+       "lv": "krūtinė",
+       "ipa": "dhe čest"
+      },
+      {
+       "id": "v.16",
+       "en": "in front",
+       "lv": "priekyje",
+       "ipa": "in frant"
+      },
+      {
+       "id": "v.17",
+       "en": "the back",
+       "lv": "nugara",
+       "ipa": "dhe bäk"
+      },
+      {
+       "id": "v.18",
+       "en": "behind",
+       "lv": "užpakalyje",
+       "ipa": "biHAIND"
+      },
+      {
+       "id": "v.19",
+       "en": "where?",
+       "lv": "kur?",
+       "ipa": "wea"
+      },
+      {
+       "id": "v.20",
+       "en": "every, each",
+       "lv": "kiekvienas, kiekviena",
+       "ipa": "EVri, yč"
+      },
+      {
+       "id": "v.21",
+       "en": "the finger",
+       "lv": "pirštas",
+       "ipa": "dhe FINGga"
+      },
+      {
+       "id": "v.22",
+       "en": "the toe",
+       "lv": "kojos pirštas",
+       "ipa": "dhe tou"
+      },
+      {
+       "id": "v.23",
+       "en": "both",
+       "lv": "abu, abi",
+       "ipa": "bouth"
+      },
+      {
+       "id": "v.24",
+       "en": "the nail, the nails",
+       "lv": "nagas, nagai",
+       "ipa": "dhe neil, dhe neilz"
+      },
+      {
+       "id": "v.25",
+       "en": "cut",
+       "lv": "pjauti, kirpti",
+       "ipa": "kat"
+      },
+      {
+       "id": "v.26",
+       "en": "clean",
+       "lv": "valyti",
+       "ipa": "klyn"
+      },
+      {
+       "id": "v.27",
+       "en": "do exercises",
+       "lv": "mankštintis",
+       "ipa": "dū EKsesaiziz"
+      },
+      {
+       "id": "v.28",
+       "en": "raise",
+       "lv": "kelti",
+       "ipa": "reiz"
+      },
+      {
+       "id": "v.29",
+       "en": "take a step",
+       "lv": "žengti žingsnį",
+       "ipa": "teik e step"
+      },
+      {
+       "id": "v.30",
+       "en": "the step",
+       "lv": "žingsnis",
+       "ipa": "dhe step"
+      },
+      {
+       "id": "v.31",
+       "en": "stay",
+       "lv": "likti",
+       "ipa": "stei"
+      },
+      {
+       "id": "v.32",
+       "en": "turn round",
+       "lv": "apsisukti",
+       "ipa": "te:n raund"
+      },
+      {
+       "id": "v.33",
+       "en": "stretch out",
+       "lv": "ištiesti",
+       "ipa": "streč aut"
+      },
+      {
+       "id": "v.34",
+       "en": "lower",
+       "lv": "nuleisti",
+       "ipa": "LOUa"
+      },
+      {
+       "id": "v.35",
+       "en": "turn",
+       "lv": "sukti, pasukti",
+       "ipa": "te:n"
+      },
+      {
+       "id": "v.36",
+       "en": "to the left",
+       "lv": "į kairę",
+       "ipa": "tu dhe left"
+      },
+      {
+       "id": "v.37",
+       "en": "to the right",
+       "lv": "į dešinę",
+       "ipa": "tu dhe rait"
+      },
+      {
+       "id": "v.38",
+       "en": "hold",
+       "lv": "laikyti",
+       "ipa": "hould"
+      },
+      {
+       "id": "v.39",
+       "en": "straight",
+       "lv": "tiesus; tiesiai",
+       "ipa": "streit"
+      },
+      {
+       "id": "v.40",
+       "en": "breathe",
+       "lv": "kvėpuoti",
+       "ipa": "brydh"
+      },
+      {
+       "id": "v.41",
+       "en": "deeply",
+       "lv": "giliai",
+       "ipa": "DYPli"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Tarimas",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Raidės th tariamos dvejopai. Žodžiuose *thick* (thik), *thin* (thin) ir *both* (bouth) garsas yra be balso, o žodyje *breathe* (brydh) — su balsu."
+      },
+      {
+       "id": "i.2",
+       "lv": "Raidės ea dažnai tariamos kaip ilga y: *clean* (klyn), *each* (yč), *breathe* (brydh). Bet *head* skamba su trumpa e: (hed)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Raidės oo žodyje *foot* tariamos kaip trumpa u: (fut). Daugiskaitoje yra ilga y: *feet* (fyt)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Raidės gh netariamos: *right* (rait), *straight* (streit)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "Dviejų dalių veiksmažodžiai",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Kai kurie veiksmažodžiai turi antrą dalį, pavyzdžiui, *out*, *up*, *down*. Jos praleisti negalima, nes ji dažnai keičia reikšmę. Asmens galūnė -s pridedama prie pirmosios dalies."
+      },
+      {
+       "id": "g1.2",
+       "en": "stretch out — I stretch out, he stretches out",
+       "lv": "ištiesti — aš ištiesiu, jis ištiesia"
+      },
+      {
+       "id": "g1.3",
+       "en": "stand up — I stand up, he stands up",
+       "lv": "atsistoti — aš atsistoju, jis atsistoja"
+      },
+      {
+       "id": "g1.4",
+       "en": "sit down — I sit down, he sits down",
+       "lv": "atsisėsti — aš atsisėdu, jis atsisėda"
+      },
+      {
+       "id": "g1.5",
+       "lv": "Po ch galūnė yra -es: *stretch* → *stretches*."
+      }
+     ]
+    },
+    {
+     "title": "*turn round* — apsisukti",
+     "id": "g-turn",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Lietuviškai „apsisukti“ yra sangrąžinis veiksmažodis. Angliškai jokio sangrąžos žodžio nereikia."
+      },
+      {
+       "id": "g2.1",
+       "en": "I turn round",
+       "lv": "aš apsisuku"
+      },
+      {
+       "id": "g2.2",
+       "en": "you turn round",
+       "lv": "tu apsisuki"
+      },
+      {
+       "id": "g2.3",
+       "en": "he / she turns round",
+       "lv": "jis / ji apsisuka"
+      },
+      {
+       "id": "g2.4",
+       "en": "we turn round",
+       "lv": "mes apsisukame"
+      },
+      {
+       "id": "g2.5",
+       "en": "you turn round",
+       "lv": "jūs apsisukate"
+      },
+      {
+       "id": "g2.6",
+       "en": "they turn round",
+       "lv": "jie / jos apsisuka"
+      }
+     ]
+    },
+    {
+     "title": "Liepimas su *turn round*",
+     "id": "g-pav1",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "Turn round!",
+       "lv": "Apsisuk!"
+      },
+      {
+       "id": "g3.2",
+       "en": "Turn round!",
+       "lv": "Apsisukite! (draugams)"
+      },
+      {
+       "id": "g3.3",
+       "en": "Mrs Miller, please turn round!",
+       "lv": "Ponia Miller, prašau, apsisukite!"
+      }
+     ]
+    },
+    {
+     "title": "*breathe* — kvėpuoti",
+     "id": "g-breathe",
+     "items": [
+      {
+       "id": "g4.1",
+       "en": "I breathe",
+       "lv": "aš kvėpuoju"
+      },
+      {
+       "id": "g4.2",
+       "en": "you breathe",
+       "lv": "tu kvėpuoji"
+      },
+      {
+       "id": "g4.3",
+       "en": "he / she breathes",
+       "lv": "jis / ji kvėpuoja"
+      },
+      {
+       "id": "g4.4",
+       "en": "we breathe",
+       "lv": "mes kvėpuojame"
+      },
+      {
+       "id": "g4.5",
+       "en": "you breathe",
+       "lv": "jūs kvėpuojate"
+      },
+      {
+       "id": "g4.6",
+       "en": "they breathe",
+       "lv": "jie / jos kvėpuoja"
+      }
+     ]
+    },
+    {
+     "title": "Liepimas su *breathe*",
+     "id": "g-pav2",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "Paul, breathe deeply!",
+       "lv": "Paulai, kvėpuok giliai!"
+      },
+      {
+       "id": "g5.2",
+       "en": "Paul and Frank, breathe deeply!",
+       "lv": "Paulai ir Frankai, kvėpuokite giliai!"
+      },
+      {
+       "id": "g5.3",
+       "en": "Mrs Miller, please breathe deeply!",
+       "lv": "Ponia Miller, prašau, kvėpuokite giliai!"
+      }
+     ]
+    },
+    {
+     "title": "Kūno dalys su *my*, *your*, *his*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Lietuviškai sakome „aš pakeliu ranką“. Angliškai paprastai pasakoma ir tai, kieno ta ranka: *my* — mano, *your* — tavo, jūsų, *his* — jo, *her* — jos, *our* — mūsų, *their* — jų."
+      },
+      {
+       "id": "g6.2",
+       "en": "I raise my hand.",
+       "lv": "Aš pakeliu ranką."
+      },
+      {
+       "id": "g6.3",
+       "en": "He raises his hand.",
+       "lv": "Jis pakelia ranką."
+      },
+      {
+       "id": "g6.4",
+       "en": "We cut our nails.",
+       "lv": "Mes karpome nagus."
+      }
+     ]
+    },
+    {
+     "title": "*every*, *each* ir *both*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*every* ir *each* reiškia „kiekvienas“. Po jų daiktavardis yra vienaskaitos. *each* sakoma, kai galvojama apie kiekvieną atskirai arba kai yra tik du; *every* — apie visus didesnėje grupėje."
+      },
+      {
+       "id": "g7.2",
+       "en": "every finger, each hand, each foot",
+       "lv": "kiekvienas pirštas, kiekviena plaštaka, kiekviena pėda"
+      },
+      {
+       "id": "g7.3",
+       "lv": "*both* reiškia „abu“. Po jo daiktavardis yra daugiskaitos: *both hands* — abi plaštakos."
+      },
+      {
+       "id": "g7.4",
+       "lv": "„Visi“ yra *all*: *all the fingers* — visi pirštai."
+      }
+     ]
+    },
+    {
+     "title": "Daugiskaita su -s",
+     "items": [
+      {
+       "id": "g8.1",
+       "en": "the arm — the arms",
+       "lv": "ranka — rankos"
+      },
+      {
+       "id": "g8.2",
+       "en": "the hand — the hands",
+       "lv": "plaštaka — plaštakos"
+      },
+      {
+       "id": "g8.3",
+       "en": "the leg — the legs",
+       "lv": "koja — kojos"
+      },
+      {
+       "id": "g8.4",
+       "en": "the toe — the toes",
+       "lv": "kojos pirštas — kojų pirštai"
+      }
+     ]
+    },
+    {
+     "title": "Netaisyklinga daugiskaita",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Kai kuriems žodžiams -s nepridedama, o keičiasi pats žodis. Juos reikia išmokti."
+      },
+      {
+       "id": "g9.2",
+       "en": "the foot — the feet",
+       "lv": "pėda — pėdos"
+      },
+      {
+       "id": "g9.3",
+       "en": "the tooth — the teeth",
+       "lv": "dantis — dantys"
+      },
+      {
+       "id": "g9.4",
+       "en": "the man — the men",
+       "lv": "vyras — vyrai"
+      },
+      {
+       "id": "g9.5",
+       "en": "the woman — the women",
+       "lv": "moteris — moterys"
+      },
+      {
+       "id": "g9.6",
+       "en": "the child — the children",
+       "lv": "vaikas — vaikai"
+      }
+     ]
+    },
+    {
+     "title": "Vienas žodis vyrui ir moteriai",
+     "items": [
+      {
+       "id": "g10.1",
+       "lv": "Angliškai mokytojas ir mokytoja yra tas pats žodis. Daugiskaita taip pat viena."
+      },
+      {
+       "id": "g10.2",
+       "en": "the teacher — the teachers",
+       "lv": "mokytojas, mokytoja — mokytojai, mokytojos"
+      },
+      {
+       "id": "g10.3",
+       "en": "the pupil — the pupils",
+       "lv": "mokinys, mokinė — mokiniai, mokinės"
+      },
+      {
+       "id": "g10.4",
+       "en": "the worker — the workers",
+       "lv": "darbininkas, darbininkė — darbininkai, darbininkės"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Pratimas",
+   "intro": "Pakeisk sakinį: aš → jis → mes. Keičiasi ir *my* → *his* → *our*.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "I raise my legs. → He raises his legs. → We raise our legs.",
+       "lv": "aš → jis → mes"
+      },
+      {
+       "id": "u.2",
+       "en": "I raise my arms. → He raises his arms. → We raise our arms.",
+       "lv": "aš → jis → mes"
+      },
+      {
+       "id": "u.3",
+       "en": "I take two steps. → He takes two steps. → We take two steps.",
+       "lv": "aš → jis → mes"
+      },
+      {
+       "id": "u.4",
+       "en": "I stay standing. → He stays standing. → We stay standing.",
+       "lv": "aš → jis → mes"
+      },
+      {
+       "id": "u.5",
+       "en": "I turn round. → He turns round. → We turn round.",
+       "lv": "aš → jis → mes"
+      },
+      {
+       "id": "u.6",
+       "en": "I stretch out one arm. → He stretches out one arm. → We stretch out one arm.",
+       "lv": "aš → jis → mes"
+      },
+      {
+       "id": "u.7",
+       "en": "I stretch out both arms. → He stretches out both arms. → We stretch out both arms.",
+       "lv": "aš → jis → mes"
+      },
+      {
+       "id": "u.8",
+       "en": "I lower both arms. → He lowers both arms. → We lower both arms.",
+       "lv": "aš → jis → mes"
+      },
+      {
+       "id": "u.9",
+       "en": "I turn my head to the left. → He turns his head to the left. → We turn our heads to the left.",
+       "lv": "aš → jis → mes"
+      },
+      {
+       "id": "u.10",
+       "en": "I turn my head to the right. → He turns his head to the right. → We turn our heads to the right.",
+       "lv": "aš → jis → mes"
+      },
+      {
+       "id": "u.11",
+       "en": "I hold my head straight. → He holds his head straight. → We hold our heads straight.",
+       "lv": "aš → jis → mes"
+      },
+      {
+       "id": "u.12",
+       "en": "I breathe deeply. → He breathes deeply. → We breathe deeply.",
+       "lv": "aš → jis → mes"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Išversk",
+   "intro": "Pasakyk angliškai. Paskui kortelėje matysi atsakymą.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kiek rankų turi žmogus?",
+       "en": "How many arms does a person have?",
+       "also": [
+        "How many arms has a person got?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Kiek kojų tu turi?",
+       "en": "How many legs do you have?",
+       "also": [
+        "How many legs have you got?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kokia yra galva?",
+       "en": "What is the head like?",
+       "also": [
+        "What's the head like?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Koks yra liemuo?",
+       "en": "What is the torso like?",
+       "also": [
+        "What's the torso like?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Kokia yra ranka?",
+       "en": "What is the arm like?",
+       "also": [
+        "What's the arm like?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Kokia yra koja?",
+       "en": "What is the leg like?",
+       "also": [
+        "What's the leg like?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Ranka maža, bet koja didelė.",
+       "en": "The arm is small, but the leg is big."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Kur yra krūtinė?",
+       "en": "Where is the chest?",
+       "also": [
+        "Where's the chest?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Kur yra nugara?",
+       "en": "Where is the back?",
+       "also": [
+        "Where's the back?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Krūtinė yra priekyje, nugara yra užpakalyje.",
+       "en": "The chest is in front; the back is behind."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kiek pirštų turi plaštaka?",
+       "en": "How many fingers does the hand have?",
+       "also": [
+        "How many fingers does a hand have?",
+        "How many fingers has the hand got?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Plaštaka turi penkis pirštus.",
+       "en": "The hand has five fingers.",
+       "also": [
+        "A hand has five fingers."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Kiek pirštų turi dvi plaštakos?",
+       "en": "How many fingers do two hands have?",
+       "also": [
+        "How many fingers have two hands got?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Dvi plaštakos turi dešimt pirštų.",
+       "en": "Two hands have ten fingers."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Ką turi pirštas?",
+       "en": "What does the finger have?",
+       "also": [
+        "What does a finger have?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Pirštas turi nagą.",
+       "en": "The finger has a nail.",
+       "also": [
+        "A finger has a nail."
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Ką tu darai?",
+       "en": "What are you doing?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Aš karpau ir valau nagus.",
+       "en": "I am cutting and cleaning my nails.",
+       "also": [
+        "I'm cutting and cleaning my nails."
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Ką Paulas daro?",
+       "en": "What is Paul doing?",
+       "also": [
+        "What's Paul doing?"
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Jis mankštinasi.",
+       "en": "He is doing exercises.",
+       "also": [
+        "He's doing exercises.",
+        "He is exercising."
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Kaip jie mankštinasi?",
+       "en": "How are they doing their exercises?",
+       "also": [
+        "How are they doing exercises?",
+        "How are they exercising?"
+       ]
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Jie kelia kojas ir rankas.",
+       "en": "They are raising their legs and arms.",
+       "also": [
+        "They're raising their legs and arms.",
+        "They are raising their legs and their arms."
+       ]
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Jie ištiesia abi rankas.",
+       "en": "They are stretching out both arms.",
+       "also": [
+        "They're stretching out both arms."
+       ]
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Jie nuleidžia abi rankas.",
+       "en": "They are lowering both arms.",
+       "also": [
+        "They're lowering both arms."
+       ]
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "Jie pasuka galvą į dešinę.",
+       "en": "They are turning their heads to the right.",
+       "also": [
+        "They're turning their heads to the right."
+       ]
+      },
+      {
+       "id": "t.26",
+       "type": "translate",
+       "lv": "Kas giliai kvėpuoja?",
+       "en": "Who is breathing deeply?",
+       "also": [
+        "Who's breathing deeply?"
+       ]
+      },
+      {
+       "id": "t.27",
+       "type": "translate",
+       "lv": "Peteris ir Anna kvėpuoja giliai.",
+       "en": "Peter and Anna are breathing deeply."
+      },
+      {
+       "id": "t.28",
+       "type": "translate",
+       "lv": "Ar Robertas irgi mankštinasi?",
+       "en": "Is Robert doing exercises too?",
+       "also": [
+        "Is Robert also doing exercises?",
+        "Is Robert exercising too?"
+       ]
+      },
+      {
+       "id": "t.29",
+       "type": "translate",
+       "lv": "Ne, Robertas ir Johnas nesimankština.",
+       "en": "No, Robert and John are not doing exercises.",
+       "also": [
+        "No, Robert and John aren't doing exercises.",
+        "No, Robert and John are not exercising."
+       ]
+      },
+      {
+       "id": "t.30",
+       "type": "translate",
+       "lv": "Robertai, mankštinkis!",
+       "en": "Robert, do your exercises!",
+       "also": [
+        "Robert, do exercises!",
+        "Robert, exercise!"
+       ]
+      },
+      {
+       "id": "t.31",
+       "type": "translate",
+       "lv": "Robertai ir Johnai, mankštinkitės!",
+       "en": "Robert and John, do your exercises!",
+       "also": [
+        "Robert and John, do exercises!",
+        "Robert and John, exercise!"
+       ]
+      },
+      {
+       "id": "t.32",
+       "type": "translate",
+       "lv": "Ponia Miller, mankštinkitės!",
+       "en": "Mrs Miller, do your exercises!",
+       "also": [
+        "Mrs Miller, please do your exercises!",
+        "Mrs Miller, do exercises!"
+       ]
+      },
+      {
+       "id": "t.33",
+       "type": "translate",
+       "lv": "Ženkite du žingsnius, o tada likite stovėti!",
+       "en": "Take two steps and then stay standing!",
+       "also": [
+        "Take two steps and then stand still!"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

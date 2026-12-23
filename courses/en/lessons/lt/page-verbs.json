@@ -1,0 +1,717 @@
+{
+ "id": "pageVerbs",
+ "title": "Veiksmažodžių pagrindai",
+ "subtitle": "come, comes, coming; 1 ir 2 pamokų veiksmažodžiai",
+ "intro": "1 ir 2 pamokų veiksmažodžiai ir jų esamojo laiko formos.",
+ "sections": [
+  {
+   "key": "formas",
+   "title": "Trys svarbiausios formos",
+   "groups": [
+    {
+     "title": "Pagrindinė forma, -s ir -ing",
+     "items": [
+      {
+       "id": "r.0",
+       "lv": "Anglų kalbos veiksmažodis esamajame laike turi mažai formų: pagrindinę formą, formą su -s ir formą su -ing."
+      },
+      {
+       "id": "r.1",
+       "en": "I sing, you sing, we sing, they sing",
+       "lv": "pagrindinė forma — beveik visiems asmenims"
+      },
+      {
+       "id": "r.2",
+       "en": "he sings, she sings, it sings",
+       "lv": "forma su -s — tik po *he*, *she* ir *it*"
+      },
+      {
+       "id": "r.3",
+       "en": "I am singing",
+       "lv": "forma su -ing — kartu su *am*, *is* arba *are* apie tai, kas vyksta kaip tik dabar"
+      },
+      {
+       "id": "r.4",
+       "lv": "Kai kuriems žodžiams pridedama -es: *go* → *goes*, *do* → *does*. Tariama *goes* (gouz), bet *does* (daz)."
+      },
+      {
+       "id": "r.5",
+       "lv": "Po kitų veiksmažodžių ir žodžių sąrašuose prieš pagrindinę formą dažnai stovi *to*: *to sing* — dainuoti. Žodyne ieškok be *to*."
+      }
+     ]
+    },
+    {
+     "title": "*be* — būti",
+     "id": "g-be",
+     "items": [
+      {
+       "id": "be.0",
+       "lv": "Tik veiksmažodis *be* esamajame laike turi tris skirtingas formas: *am*, *is*, *are*. Jas reikia išmokti."
+      },
+      {
+       "id": "be.1",
+       "en": "I am",
+       "lv": "aš esu"
+      },
+      {
+       "id": "be.2",
+       "en": "you are",
+       "lv": "tu esi"
+      },
+      {
+       "id": "be.3",
+       "en": "he / she / it is",
+       "lv": "jis / ji / tai yra"
+      },
+      {
+       "id": "be.4",
+       "en": "we are",
+       "lv": "mes esame"
+      },
+      {
+       "id": "be.5",
+       "en": "you are",
+       "lv": "jūs esate"
+      },
+      {
+       "id": "be.6",
+       "en": "they are",
+       "lv": "jie / jos yra"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l1",
+   "title": "1 pamokos veiksmažodžiai",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v1.1",
+       "en": "come",
+       "lv": "ateiti",
+       "ipa": "kam"
+      },
+      {
+       "id": "v1.2",
+       "en": "go",
+       "lv": "eiti",
+       "ipa": "gou"
+      },
+      {
+       "id": "v1.3",
+       "en": "stand",
+       "lv": "stovėti",
+       "ipa": "ständ"
+      },
+      {
+       "id": "v1.4",
+       "en": "sing",
+       "lv": "dainuoti",
+       "ipa": "sing"
+      }
+     ]
+    },
+    {
+     "title": "*come*",
+     "id": "g-come",
+     "items": [
+      {
+       "id": "come.1",
+       "en": "I come",
+       "lv": "aš ateinu"
+      },
+      {
+       "id": "come.2",
+       "en": "you come",
+       "lv": "tu ateini"
+      },
+      {
+       "id": "come.3",
+       "en": "he / she comes",
+       "lv": "jis / ji ateina"
+      },
+      {
+       "id": "come.4",
+       "en": "we come",
+       "lv": "mes ateiname"
+      },
+      {
+       "id": "come.5",
+       "en": "you come",
+       "lv": "jūs ateinate"
+      },
+      {
+       "id": "come.6",
+       "en": "they come",
+       "lv": "jie / jos ateina"
+      }
+     ]
+    },
+    {
+     "title": "*go*",
+     "id": "g-go",
+     "items": [
+      {
+       "id": "go.1",
+       "en": "I go",
+       "lv": "aš einu"
+      },
+      {
+       "id": "go.2",
+       "en": "you go",
+       "lv": "tu eini"
+      },
+      {
+       "id": "go.3",
+       "en": "he / she goes",
+       "lv": "jis / ji eina"
+      },
+      {
+       "id": "go.4",
+       "en": "we go",
+       "lv": "mes einame"
+      },
+      {
+       "id": "go.5",
+       "en": "you go",
+       "lv": "jūs einate"
+      },
+      {
+       "id": "go.6",
+       "en": "they go",
+       "lv": "jie / jos eina"
+      }
+     ]
+    },
+    {
+     "title": "*stand*",
+     "id": "g-stand",
+     "items": [
+      {
+       "id": "stand.1",
+       "en": "I stand",
+       "lv": "aš stoviu"
+      },
+      {
+       "id": "stand.2",
+       "en": "you stand",
+       "lv": "tu stovi"
+      },
+      {
+       "id": "stand.3",
+       "en": "he / she stands",
+       "lv": "jis / ji stovi"
+      },
+      {
+       "id": "stand.4",
+       "en": "we stand",
+       "lv": "mes stovime"
+      },
+      {
+       "id": "stand.5",
+       "en": "you stand",
+       "lv": "jūs stovite"
+      },
+      {
+       "id": "stand.6",
+       "en": "they stand",
+       "lv": "jie / jos stovi"
+      }
+     ]
+    },
+    {
+     "title": "*sing*",
+     "id": "g-sing",
+     "items": [
+      {
+       "id": "sing.1",
+       "en": "I sing",
+       "lv": "aš dainuoju"
+      },
+      {
+       "id": "sing.2",
+       "en": "you sing",
+       "lv": "tu dainuoji"
+      },
+      {
+       "id": "sing.3",
+       "en": "he / she sings",
+       "lv": "jis / ji dainuoja"
+      },
+      {
+       "id": "sing.4",
+       "en": "we sing",
+       "lv": "mes dainuojame"
+      },
+      {
+       "id": "sing.5",
+       "en": "you sing",
+       "lv": "jūs dainuojate"
+      },
+      {
+       "id": "sing.6",
+       "en": "they sing",
+       "lv": "jie / jos dainuoja"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "2 pamokos veiksmažodžiai",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v2.1",
+       "en": "play",
+       "lv": "žaisti",
+       "ipa": "plei"
+      },
+      {
+       "id": "v2.2",
+       "en": "work",
+       "lv": "dirbti",
+       "ipa": "we:k"
+      },
+      {
+       "id": "v2.3",
+       "en": "ask",
+       "lv": "klausti",
+       "ipa": "a:sk"
+      },
+      {
+       "id": "v2.4",
+       "en": "answer",
+       "lv": "atsakyti",
+       "ipa": "A:Nsa"
+      },
+      {
+       "id": "v2.5",
+       "en": "do sums",
+       "lv": "skaičiuoti (spręsti uždavinius)",
+       "ipa": "dū samz"
+      },
+      {
+       "id": "v2.6",
+       "en": "draw",
+       "lv": "piešti",
+       "ipa": "dro:"
+      },
+      {
+       "id": "v2.7",
+       "en": "do",
+       "lv": "daryti",
+       "ipa": "dū"
+      }
+     ]
+    },
+    {
+     "title": "*play*",
+     "id": "g-play",
+     "items": [
+      {
+       "id": "play.1",
+       "en": "I play",
+       "lv": "aš žaidžiu"
+      },
+      {
+       "id": "play.2",
+       "en": "you play",
+       "lv": "tu žaidi"
+      },
+      {
+       "id": "play.3",
+       "en": "he / she plays",
+       "lv": "jis / ji žaidžia"
+      },
+      {
+       "id": "play.4",
+       "en": "we play",
+       "lv": "mes žaidžiame"
+      },
+      {
+       "id": "play.5",
+       "en": "you play",
+       "lv": "jūs žaidžiate"
+      },
+      {
+       "id": "play.6",
+       "en": "they play",
+       "lv": "jie / jos žaidžia"
+      }
+     ]
+    },
+    {
+     "title": "*work*",
+     "id": "g-work",
+     "items": [
+      {
+       "id": "work.1",
+       "en": "I work",
+       "lv": "aš dirbu"
+      },
+      {
+       "id": "work.2",
+       "en": "you work",
+       "lv": "tu dirbi"
+      },
+      {
+       "id": "work.3",
+       "en": "he / she works",
+       "lv": "jis / ji dirba"
+      },
+      {
+       "id": "work.4",
+       "en": "we work",
+       "lv": "mes dirbame"
+      },
+      {
+       "id": "work.5",
+       "en": "you work",
+       "lv": "jūs dirbate"
+      },
+      {
+       "id": "work.6",
+       "en": "they work",
+       "lv": "jie / jos dirba"
+      }
+     ]
+    },
+    {
+     "title": "*ask*",
+     "id": "g-ask",
+     "items": [
+      {
+       "id": "ask.1",
+       "en": "I ask",
+       "lv": "aš klausiu"
+      },
+      {
+       "id": "ask.2",
+       "en": "you ask",
+       "lv": "tu klausi"
+      },
+      {
+       "id": "ask.3",
+       "en": "he / she asks",
+       "lv": "jis / ji klausia"
+      },
+      {
+       "id": "ask.4",
+       "en": "we ask",
+       "lv": "mes klausiame"
+      },
+      {
+       "id": "ask.5",
+       "en": "you ask",
+       "lv": "jūs klausiate"
+      },
+      {
+       "id": "ask.6",
+       "en": "they ask",
+       "lv": "jie / jos klausia"
+      }
+     ]
+    },
+    {
+     "title": "*answer*",
+     "id": "g-answer",
+     "items": [
+      {
+       "id": "answer.1",
+       "en": "I answer",
+       "lv": "aš atsakau"
+      },
+      {
+       "id": "answer.2",
+       "en": "you answer",
+       "lv": "tu atsakai"
+      },
+      {
+       "id": "answer.3",
+       "en": "he / she answers",
+       "lv": "jis / ji atsako"
+      },
+      {
+       "id": "answer.4",
+       "en": "we answer",
+       "lv": "mes atsakome"
+      },
+      {
+       "id": "answer.5",
+       "en": "you answer",
+       "lv": "jūs atsakote"
+      },
+      {
+       "id": "answer.6",
+       "en": "they answer",
+       "lv": "jie / jos atsako"
+      }
+     ]
+    },
+    {
+     "title": "*do sums*",
+     "id": "g-sums",
+     "items": [
+      {
+       "id": "sums.1",
+       "en": "I do sums",
+       "lv": "aš skaičiuoju"
+      },
+      {
+       "id": "sums.2",
+       "en": "you do sums",
+       "lv": "tu skaičiuoji"
+      },
+      {
+       "id": "sums.3",
+       "en": "he / she does sums",
+       "lv": "jis / ji skaičiuoja"
+      },
+      {
+       "id": "sums.4",
+       "en": "we do sums",
+       "lv": "mes skaičiuojame"
+      },
+      {
+       "id": "sums.5",
+       "en": "you do sums",
+       "lv": "jūs skaičiuojate"
+      },
+      {
+       "id": "sums.6",
+       "en": "they do sums",
+       "lv": "jie / jos skaičiuoja"
+      }
+     ]
+    },
+    {
+     "title": "*draw*",
+     "id": "g-draw",
+     "items": [
+      {
+       "id": "draw.1",
+       "en": "I draw",
+       "lv": "aš piešiu"
+      },
+      {
+       "id": "draw.2",
+       "en": "you draw",
+       "lv": "tu pieši"
+      },
+      {
+       "id": "draw.3",
+       "en": "he / she draws",
+       "lv": "jis / ji piešia"
+      },
+      {
+       "id": "draw.4",
+       "en": "we draw",
+       "lv": "mes piešiame"
+      },
+      {
+       "id": "draw.5",
+       "en": "you draw",
+       "lv": "jūs piešiate"
+      },
+      {
+       "id": "draw.6",
+       "en": "they draw",
+       "lv": "jie / jos piešia"
+      }
+     ]
+    },
+    {
+     "title": "*do*",
+     "id": "g-do",
+     "items": [
+      {
+       "id": "do.1",
+       "en": "I do",
+       "lv": "aš darau"
+      },
+      {
+       "id": "do.2",
+       "en": "you do",
+       "lv": "tu darai"
+      },
+      {
+       "id": "do.3",
+       "en": "he / she does",
+       "lv": "jis / ji daro"
+      },
+      {
+       "id": "do.4",
+       "en": "we do",
+       "lv": "mes darome"
+      },
+      {
+       "id": "do.5",
+       "en": "you do",
+       "lv": "jūs darote"
+      },
+      {
+       "id": "do.6",
+       "en": "they do",
+       "lv": "jie / jos daro"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ing",
+   "title": "Kas vyksta kaip tik dabar?",
+   "groups": [
+    {
+     "title": "*play* su -ing",
+     "id": "g-ing",
+     "items": [
+      {
+       "id": "i.0",
+       "lv": "Apie tai, kas vyksta šią akimirką, sakoma *am*, *is* arba *are* + veiksmažodis su -ing. Lietuviškai tai tas pats esamasis laikas."
+      },
+      {
+       "id": "i.1",
+       "en": "I am playing",
+       "lv": "aš (dabar) žaidžiu"
+      },
+      {
+       "id": "i.2",
+       "en": "you are playing",
+       "lv": "tu (dabar) žaidi"
+      },
+      {
+       "id": "i.3",
+       "en": "he / she is playing",
+       "lv": "jis / ji (dabar) žaidžia"
+      },
+      {
+       "id": "i.4",
+       "en": "we are playing",
+       "lv": "mes (dabar) žaidžiame"
+      },
+      {
+       "id": "i.5",
+       "en": "you are playing",
+       "lv": "jūs (dabar) žaidžiate"
+      },
+      {
+       "id": "i.6",
+       "en": "they are playing",
+       "lv": "jie / jos (dabar) žaidžia"
+      }
+     ]
+    },
+    {
+     "title": "Visi 1 ir 2 pamokų žodžiai su -ing",
+     "items": [
+      {
+       "id": "i2.1",
+       "en": "coming, going, standing, singing",
+       "lv": "ateiti, eiti, stovėti, dainuoti"
+      },
+      {
+       "id": "i2.2",
+       "en": "playing, working, asking, answering",
+       "lv": "žaisti, dirbti, klausti, atsakyti"
+      },
+      {
+       "id": "i2.3",
+       "en": "doing sums, drawing, doing",
+       "lv": "skaičiuoti, piešti, daryti"
+      },
+      {
+       "id": "i2.4",
+       "lv": "Nebylioji e žodžio gale prieš -ing dingsta: *come* → *coming*. Bet: *be* → *being*, *see* → *seeing*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pagatne",
+   "title": "Būtojo laiko formos",
+   "groups": [
+    {
+     "title": "Netaisyklingieji",
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Žodyne nurodomos trys netaisyklingojo veiksmažodžio formos: pagrindinė forma, būtasis laikas ir būtojo laiko dalyvis. Jas reikia išmokti kartu, bet pirmosiose pamokose jų dar nereikia."
+      },
+      {
+       "id": "p.1",
+       "en": "come — came — come",
+       "lv": "ateiti"
+      },
+      {
+       "id": "p.2",
+       "en": "go — went — gone",
+       "lv": "eiti"
+      },
+      {
+       "id": "p.3",
+       "en": "stand — stood — stood",
+       "lv": "stovėti"
+      },
+      {
+       "id": "p.4",
+       "en": "sing — sang — sung",
+       "lv": "dainuoti"
+      },
+      {
+       "id": "p.5",
+       "en": "draw — drew — drawn",
+       "lv": "piešti"
+      },
+      {
+       "id": "p.6",
+       "en": "do — did — done",
+       "lv": "daryti"
+      },
+      {
+       "id": "p.7",
+       "en": "be — was / were — been",
+       "lv": "būti"
+      }
+     ]
+    },
+    {
+     "title": "Taisyklingieji",
+     "items": [
+      {
+       "id": "p2.0",
+       "lv": "Taisyklingajam veiksmažodžiui būtajame laike pridedama -ed, ir abi būtojo laiko formos yra vienodos."
+      },
+      {
+       "id": "p2.1",
+       "en": "play — played — played",
+       "lv": "žaisti"
+      },
+      {
+       "id": "p2.2",
+       "en": "work — worked — worked",
+       "lv": "dirbti"
+      },
+      {
+       "id": "p2.3",
+       "en": "ask — asked — asked",
+       "lv": "klausti"
+      },
+      {
+       "id": "p2.4",
+       "en": "answer — answered — answered",
+       "lv": "atsakyti"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

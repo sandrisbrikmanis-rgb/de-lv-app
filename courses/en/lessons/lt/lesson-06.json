@@ -1,0 +1,925 @@
+{
+ "id": "lesson6",
+ "title": "6 pamoka",
+ "subtitle": "Skaičiai, daugiskaita ir daiktavardžių daugiskaitos formos",
+ "intro": "Šeštoji pamoka: skaičiai, daugiskaita, dvibalsiai ir daiktavardžių daugiskaitos formos.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogai / sakiniai",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "There is a pencil here.",
+       "lv": "Čia yra pieštukas."
+      },
+      {
+       "id": "d.2",
+       "en": "There are some knives there.",
+       "lv": "Ten yra keli peiliai."
+      },
+      {
+       "id": "d.3",
+       "en": "Edward takes one knife, two knives, three knives.",
+       "lv": "Edwardas ima vieną peilį, du peilius, tris peilius."
+      },
+      {
+       "id": "d.4",
+       "en": "He puts the knives down again.",
+       "lv": "Jis vėl padeda peilius."
+      },
+      {
+       "id": "d.5",
+       "en": "All the knives are sharp.",
+       "lv": "Visi peiliai yra aštrūs."
+      },
+      {
+       "id": "d.6",
+       "en": "Then he takes a knife again.",
+       "lv": "Paskui jis vėl ima peilį."
+      },
+      {
+       "id": "d.7",
+       "en": "He opens the penknife.",
+       "lv": "Jis atlenkia lenktinį peilį."
+      },
+      {
+       "id": "d.8",
+       "en": "He takes the pencil.",
+       "lv": "Jis ima pieštuką."
+      },
+      {
+       "id": "d.9",
+       "en": "He sharpens the pencil.",
+       "lv": "Jis padrožia pieštuką."
+      },
+      {
+       "id": "d.10",
+       "en": "He puts down the penknife.",
+       "lv": "Jis padeda lenktinį peilį."
+      },
+      {
+       "id": "d.11",
+       "en": "He sits down and draws.",
+       "lv": "Jis atsisėda ir piešia."
+      },
+      {
+       "id": "d.12",
+       "en": "What is he drawing? He is drawing a key.",
+       "lv": "Ką jis piešia? Jis piešia raktą."
+      },
+      {
+       "id": "d.13",
+       "en": "Grace is drawing a window and a board.",
+       "lv": "Grace piešia langą ir lentą."
+      },
+      {
+       "id": "d.14",
+       "en": "Anna is drawing a garden.",
+       "lv": "Anna piešia sodą."
+      },
+      {
+       "id": "d.15",
+       "en": "There are four spoons here.",
+       "lv": "Čia yra keturi šaukštai."
+      },
+      {
+       "id": "d.16",
+       "en": "There are five needles there.",
+       "lv": "Ten yra penkios adatos."
+      },
+      {
+       "id": "d.17",
+       "en": "Grace comes and counts the spoons: there is one spoon; there are two, three, four spoons.",
+       "lv": "Grace ateina ir skaičiuoja šaukštus: yra vienas šaukštas; yra du, trys, keturi šaukštai."
+      },
+      {
+       "id": "d.18",
+       "en": "Anna counts the needles: there is one needle; there are two, three, four, five needles.",
+       "lv": "Anna skaičiuoja adatas: yra viena adata; yra dvi, trys, keturios, penkios adatos."
+      },
+      {
+       "id": "d.19",
+       "en": "How many needles are there here? There is one needle here. There are two, three, four needles there.",
+       "lv": "Kiek čia yra adatų? Čia yra viena adata. Ten yra dvi, trys, keturios adatos."
+      },
+      {
+       "id": "d.20",
+       "en": "There are five keys here. There are six spoons there.",
+       "lv": "Čia yra penki raktai. Ten yra šeši šaukštai."
+      },
+      {
+       "id": "d.21",
+       "en": "What is this? This is a hammer. These are five hammers.",
+       "lv": "Kas tai? Tai plaktukas. Tai penki plaktukai."
+      },
+      {
+       "id": "d.22",
+       "en": "This is a lid. These are six lids.",
+       "lv": "Tai dangtis. Tai šeši dangčiai."
+      },
+      {
+       "id": "d.23",
+       "en": "This is a bucket. These are seven buckets.",
+       "lv": "Tai kibiras. Tai septyni kibirai."
+      },
+      {
+       "id": "d.24",
+       "en": "This is a plate. These are eight plates.",
+       "lv": "Tai lėkštė. Tai aštuonios lėkštės."
+      },
+      {
+       "id": "d.25",
+       "en": "This is a car. These are nine cars.",
+       "lv": "Tai automobilis. Tai devyni automobiliai."
+      },
+      {
+       "id": "d.26",
+       "en": "This is a sledge. These are ten sledges.",
+       "lv": "Tai rogės. Tai dešimt rogių."
+      },
+      {
+       "id": "d.27",
+       "en": "What are the things like?",
+       "lv": "Kokie yra daiktai?"
+      },
+      {
+       "id": "d.28",
+       "en": "The hammer is small. The hammers are small.",
+       "lv": "Plaktukas yra mažas. Plaktukai yra maži."
+      },
+      {
+       "id": "d.29",
+       "en": "The lid is big. The lids are big.",
+       "lv": "Dangtis yra didelis. Dangčiai yra dideli."
+      },
+      {
+       "id": "d.30",
+       "en": "The bucket is full. The buckets are full.",
+       "lv": "Kibiras yra pilnas. Kibirai yra pilni."
+      },
+      {
+       "id": "d.31",
+       "en": "The plate is empty. The plates are empty.",
+       "lv": "Lėkštė yra tuščia. Lėkštės yra tuščios."
+      },
+      {
+       "id": "d.32",
+       "en": "The car is heavy. The cars are heavy.",
+       "lv": "Automobilis yra sunkus. Automobiliai yra sunkūs."
+      },
+      {
+       "id": "d.33",
+       "en": "The sledge is light. The sledges are light.",
+       "lv": "Rogės yra lengvos. Rogės yra lengvos (kelerios)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Žodžiai",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "there is, there are",
+       "lv": "yra",
+       "ipa": "dhear iz, dhear a:"
+      },
+      {
+       "id": "v.3",
+       "en": "some",
+       "lv": "keli, kelios",
+       "ipa": "sam"
+      },
+      {
+       "id": "v.4",
+       "en": "put down",
+       "lv": "padėti",
+       "ipa": "put daun"
+      },
+      {
+       "id": "v.5",
+       "en": "again",
+       "lv": "vėl",
+       "ipa": "eGEN"
+      },
+      {
+       "id": "v.6",
+       "en": "open",
+       "lv": "atidaryti, atverti",
+       "ipa": "OUpen"
+      },
+      {
+       "id": "v.7",
+       "en": "the penknife",
+       "lv": "lenktinis peilis",
+       "ipa": "dhe PENnaif"
+      },
+      {
+       "id": "v.8",
+       "en": "sharpen",
+       "lv": "padrožti",
+       "ipa": "ŠA:pen"
+      },
+      {
+       "id": "v.9",
+       "en": "he sharpens",
+       "lv": "jis padrožia",
+       "ipa": "hy ŠA:penz"
+      },
+      {
+       "id": "v.10",
+       "en": "sit down",
+       "lv": "atsisėsti",
+       "ipa": "sit daun"
+      },
+      {
+       "id": "v.11",
+       "en": "sits down",
+       "lv": "atsisėda",
+       "ipa": "sits daun"
+      },
+      {
+       "id": "v.12",
+       "en": "the key",
+       "lv": "raktas",
+       "ipa": "dhe ky"
+      },
+      {
+       "id": "v.13",
+       "en": "the window",
+       "lv": "langas",
+       "ipa": "dhe WINdou"
+      },
+      {
+       "id": "v.14",
+       "en": "the board",
+       "lv": "lenta",
+       "ipa": "dhe bo:d"
+      },
+      {
+       "id": "v.15",
+       "en": "the garden",
+       "lv": "sodas",
+       "ipa": "dhe GA:den"
+      },
+      {
+       "id": "v.16",
+       "en": "the spoon",
+       "lv": "šaukštas",
+       "ipa": "dhe spūn"
+      },
+      {
+       "id": "v.17",
+       "en": "count",
+       "lv": "skaičiuoti",
+       "ipa": "kaunt"
+      },
+      {
+       "id": "v.18",
+       "en": "the needle",
+       "lv": "adata",
+       "ipa": "dhe NYdl"
+      },
+      {
+       "id": "v.19",
+       "en": "what is this?",
+       "lv": "kas tai?",
+       "ipa": "wot iz dhis"
+      },
+      {
+       "id": "v.20",
+       "en": "the hammer",
+       "lv": "plaktukas",
+       "ipa": "dhe HÄma"
+      },
+      {
+       "id": "v.21",
+       "en": "the hammers",
+       "lv": "plaktukai",
+       "ipa": "dhe HÄmaz"
+      },
+      {
+       "id": "v.22",
+       "en": "the lid",
+       "lv": "dangtis",
+       "ipa": "dhe lid"
+      },
+      {
+       "id": "v.23",
+       "en": "the plate",
+       "lv": "lėkštė",
+       "ipa": "dhe pleit"
+      },
+      {
+       "id": "v.24",
+       "en": "the car",
+       "lv": "automobilis",
+       "ipa": "dhe ka:"
+      },
+      {
+       "id": "v.25",
+       "en": "the sledge",
+       "lv": "rogės",
+       "ipa": "dhe sledž"
+      },
+      {
+       "id": "v.26",
+       "en": "the thing",
+       "lv": "daiktas",
+       "ipa": "dhe thing"
+      },
+      {
+       "id": "v.27",
+       "en": "the things",
+       "lv": "daiktai",
+       "ipa": "dhe thingz"
+      },
+      {
+       "id": "v.28",
+       "en": "what are the things like?",
+       "lv": "kokie yra daiktai?",
+       "ipa": "wot a: dhe thingz laik"
+      },
+      {
+       "id": "v.29",
+       "en": "full",
+       "lv": "pilnas",
+       "ipa": "ful"
+      },
+      {
+       "id": "v.30",
+       "en": "empty",
+       "lv": "tuščias",
+       "ipa": "EMPti"
+      },
+      {
+       "id": "v.31",
+       "en": "heavy",
+       "lv": "sunkus",
+       "ipa": "HEvi"
+      },
+      {
+       "id": "v.32",
+       "en": "light",
+       "lv": "lengvas",
+       "ipa": "lait"
+      },
+      {
+       "id": "v.33",
+       "en": "the bucket",
+       "lv": "kibiras",
+       "ipa": "dhe BAkit"
+      },
+      {
+       "id": "v.34",
+       "en": "how many?",
+       "lv": "kiek?",
+       "ipa": "hau MEni"
+      },
+      {
+       "id": "v.35",
+       "en": "how many needles?",
+       "lv": "kiek adatų?",
+       "ipa": "hau MEni NYdlz"
+      },
+      {
+       "id": "v.36",
+       "en": "here, there",
+       "lv": "čia, ten",
+       "ipa": "hija, dhea"
+      },
+      {
+       "id": "v.37",
+       "en": "all",
+       "lv": "visi, visos",
+       "ipa": "o:l"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Tarimas",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Dvibalsiai tariami vienu skiemeniu: *five* (faiv), *plate* (pleit), *count* (kaunt), *open* (OUpen)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Raidės gh žodžiuose *eight* (eit) ir *light* (lait) netariamos."
+      },
+      {
+       "id": "i.3",
+       "lv": "Balsio ilgumas keičia žodį, todėl trumpuosius ir ilguosius balsius aiškiai skirk: *lid* (lid), *needle* (NYdl); *full* (ful), *spoon* (spūn)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Daugiskaitos -s po p, t, k, f tariama kaip s: *plates* (pleits). Po balsių ir skardžiųjų priebalsių ji skamba kaip z: *keys* (kyz), *spoons* (spūnz). Galūnė -es po s, z, š, č, dž tariama (iz): *benches* (BENčiz)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "Skaičiai 1–10",
+     "id": "g-num",
+     "items": [
+      {
+       "id": "g1.1",
+       "en": "one",
+       "lv": "vienas",
+       "ipa": "wan"
+      },
+      {
+       "id": "g1.2",
+       "en": "two",
+       "lv": "du, dvi",
+       "ipa": "tū"
+      },
+      {
+       "id": "g1.3",
+       "en": "three",
+       "lv": "trys",
+       "ipa": "thry"
+      },
+      {
+       "id": "g1.4",
+       "en": "four",
+       "lv": "keturi, keturios",
+       "ipa": "fo:"
+      },
+      {
+       "id": "g1.5",
+       "en": "five",
+       "lv": "penki, penkios",
+       "ipa": "faiv"
+      },
+      {
+       "id": "g1.6",
+       "en": "six",
+       "lv": "šeši, šešios",
+       "ipa": "siks"
+      },
+      {
+       "id": "g1.7",
+       "en": "seven",
+       "lv": "septyni, septynios",
+       "ipa": "SEvn"
+      },
+      {
+       "id": "g1.8",
+       "en": "eight",
+       "lv": "aštuoni, aštuonios",
+       "ipa": "eit"
+      },
+      {
+       "id": "g1.9",
+       "en": "nine",
+       "lv": "devyni, devynios",
+       "ipa": "nain"
+      },
+      {
+       "id": "g1.10",
+       "en": "ten",
+       "lv": "dešimt",
+       "ipa": "ten"
+      }
+     ]
+    },
+    {
+     "title": "Vienas: *one* ir *a*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Skaičius vienas yra *one*, ir jis visiems daiktavardžiams vienodas. Jei skaičius nesvarbus, sakoma *a* arba *an*: *a knife* — (kažkoks) peilis, *one knife* — vienas peilis."
+      },
+      {
+       "id": "g2.2",
+       "en": "one pupil",
+       "lv": "vienas mokinys, viena mokinė"
+      },
+      {
+       "id": "g2.3",
+       "en": "one child",
+       "lv": "vienas vaikas"
+      },
+      {
+       "id": "g2.4",
+       "en": "one needle",
+       "lv": "viena adata"
+      }
+     ]
+    },
+    {
+     "title": "*is* ir *are*",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Vienaskaitoje sakoma *is*, daugiskaitoje — *are*. Taip pat yra su *there is* ir *there are*."
+      },
+      {
+       "id": "g3.2",
+       "en": "The pupil is small. The pupils are small.",
+       "lv": "Mokinys yra mažas. Mokiniai yra maži."
+      },
+      {
+       "id": "g3.3",
+       "en": "There is a key here. There are two keys here.",
+       "lv": "Čia yra raktas. Čia yra du raktai."
+      }
+     ]
+    },
+    {
+     "title": "Kas tai?",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Lietuviškai apie vieną ir apie kelis daiktus sakome tiesiog „tai“. Angliškai klausiama *What is this?* ir atsakoma vienaskaita *This is*, daugiskaita *These are*. Giminės nėra."
+      },
+      {
+       "id": "g4.2",
+       "en": "This is a hammer.",
+       "lv": "Tai plaktukas."
+      },
+      {
+       "id": "g4.3",
+       "en": "This is a needle.",
+       "lv": "Tai adata."
+      },
+      {
+       "id": "g4.4",
+       "en": "These are hammers.",
+       "lv": "Tai plaktukai."
+      },
+      {
+       "id": "g4.5",
+       "en": "These are needles.",
+       "lv": "Tai adatos."
+      },
+      {
+       "id": "g4.6",
+       "lv": "Atsakyti galima ir su *It is* bei *They are*: *It is a hammer.* Daugiau apie *this* ir *these* — 9 pamokoje."
+      }
+     ]
+    },
+    {
+     "title": "Rogės",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Lietuvių kalboje rogės turi tik daugiskaitą, o angliškai *sledge* vartojamas vienaskaita ir daugiskaita: *one sledge, ten sledges*."
+      }
+     ]
+    },
+    {
+     "title": "Daugiskaita",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Daugumai žodžių daugiskaitoje pridedama -s."
+      },
+      {
+       "id": "g6.2",
+       "en": "the plate → the plates",
+       "lv": "lėkštė → lėkštės"
+      },
+      {
+       "id": "g6.3",
+       "en": "the key → the keys",
+       "lv": "raktas → raktai"
+      },
+      {
+       "id": "g6.4",
+       "lv": "Po s, x, sh ir ch pridedama -es. Jei žodis baigiasi priebalsiu ir y, rašoma -ies. Kai kuriuose žodžiuose vietoj f arba fe yra -ves."
+      },
+      {
+       "id": "g6.5",
+       "en": "the bench → the benches",
+       "lv": "suolas → suolai"
+      },
+      {
+       "id": "g6.6",
+       "en": "the city → the cities",
+       "lv": "miestas → miestai"
+      },
+      {
+       "id": "g6.7",
+       "en": "the knife → the knives",
+       "lv": "peilis → peiliai"
+      },
+      {
+       "id": "g6.8",
+       "lv": "Kai kurių žodžių daugiskaitą reikia išmokti atskirai."
+      },
+      {
+       "id": "g6.9",
+       "en": "the child → the children",
+       "lv": "vaikas → vaikai"
+      },
+      {
+       "id": "g6.10",
+       "en": "the man → the men",
+       "lv": "vyras → vyrai"
+      },
+      {
+       "id": "g6.11",
+       "en": "the woman → the women",
+       "lv": "moteris → moterys"
+      },
+      {
+       "id": "g6.12",
+       "lv": "*a* ir *an* daugiskaitoje nevartojami: *This is a car. — These are cars.*"
+      }
+     ]
+    },
+    {
+     "title": "Kiek?",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*how many?* vartojama su visais daiktavardžiais, kuriuos galima skaičiuoti. Po jo eina daugiskaita."
+      },
+      {
+       "id": "g7.2",
+       "en": "How many plates?",
+       "lv": "Kiek lėkščių?"
+      },
+      {
+       "id": "g7.3",
+       "en": "How many needles?",
+       "lv": "Kiek adatų?"
+      }
+     ]
+    },
+    {
+     "title": "*sit down* — atsisėsti",
+     "id": "g-sent",
+     "items": [
+      {
+       "id": "g8.0",
+       "lv": "*sit* reiškia sėdėti, *sit down* — atsisėsti. Sangrąžos, lietuviškai reiškiamos -si-, angliškai čia nėra."
+      },
+      {
+       "id": "g8.1",
+       "en": "I sit down",
+       "lv": "aš atsisėdu"
+      },
+      {
+       "id": "g8.2",
+       "en": "you sit down",
+       "lv": "tu atsisėdi"
+      },
+      {
+       "id": "g8.3",
+       "en": "he / she sits down",
+       "lv": "jis / ji atsisėda"
+      },
+      {
+       "id": "g8.4",
+       "en": "we sit down",
+       "lv": "mes atsisėdame"
+      },
+      {
+       "id": "g8.5",
+       "en": "you sit down",
+       "lv": "jūs atsisėdate"
+      },
+      {
+       "id": "g8.6",
+       "en": "they sit down",
+       "lv": "jie / jos atsisėda"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Išversk",
+   "intro": "Pasakyk angliškai. Paskui kortelėje matysi atsakymą.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Paulas ima pieštuką ir piešia.",
+       "en": "Paul takes a pencil and draws.",
+       "also": [
+        "Paul is taking a pencil and drawing.",
+        "Paul takes the pencil and draws."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ką jis piešia?",
+       "en": "What is he drawing?",
+       "also": [
+        "What's he drawing?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Jis piešia kibirą.",
+       "en": "He is drawing a bucket.",
+       "also": [
+        "He's drawing a bucket."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Kas piešia automobilį?",
+       "en": "Who is drawing a car?",
+       "also": [
+        "Who's drawing a car?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Mergaitė piešia roges.",
+       "en": "The girl is drawing a sledge.",
+       "also": [
+        "The girl is drawing the sledge."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Kiek čia yra adatų?",
+       "en": "How many needles are there here?",
+       "also": [
+        "How many needles are here?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Čia yra šešios adatos.",
+       "en": "There are six needles here."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Kiek lėkščių?",
+       "en": "How many plates?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Aš imu tris adatas.",
+       "en": "I am taking three needles.",
+       "also": [
+        "I'm taking three needles.",
+        "I take three needles."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Aš padedu dvi adatas.",
+       "en": "I am putting down two needles.",
+       "also": [
+        "I'm putting down two needles.",
+        "I am putting two needles down.",
+        "I put down two needles."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kas skaičiuoja peilius ir lėkštes?",
+       "en": "Who is counting the knives and the plates?",
+       "also": [
+        "Who's counting the knives and the plates?",
+        "Who is counting the knives and plates?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Tai dangtis.",
+       "en": "This is a lid.",
+       "also": [
+        "It is a lid.",
+        "It's a lid.",
+        "That is a lid.",
+        "That's a lid."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Tai dangčiai.",
+       "en": "These are lids.",
+       "also": [
+        "They are lids.",
+        "They're lids.",
+        "Those are lids."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Tai pieštukas.",
+       "en": "This is a pencil.",
+       "also": [
+        "It is a pencil.",
+        "It's a pencil.",
+        "That is a pencil.",
+        "That's a pencil."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Tai pieštukai.",
+       "en": "These are pencils.",
+       "also": [
+        "They are pencils.",
+        "They're pencils.",
+        "Those are pencils."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Ką daro mokytojas?",
+       "en": "What is the teacher doing?",
+       "also": [
+        "What's the teacher doing?"
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Mokytojas ima peilį ir padrožia pieštuką.",
+       "en": "The teacher is taking a knife and sharpening the pencil.",
+       "also": [
+        "The teacher takes a knife and sharpens the pencil.",
+        "The teacher is taking a knife and sharpening a pencil."
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Kas tai?",
+       "en": "What is this?",
+       "also": [
+        "What's this?",
+        "What is that?",
+        "What's that?",
+        "What is it?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Tai rašiklis.",
+       "en": "This is a pen.",
+       "also": [
+        "It is a pen.",
+        "It's a pen.",
+        "That is a pen.",
+        "That's a pen."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Koks yra rašiklis?",
+       "en": "What is the pen like?",
+       "also": [
+        "What's the pen like?"
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Rašiklis yra juodas.",
+       "en": "The pen is black."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

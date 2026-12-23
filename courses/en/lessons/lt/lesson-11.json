@@ -1,0 +1,837 @@
+{
+ "id": "lesson11",
+ "title": "11 pamoka",
+ "subtitle": "have, not any / no, priklausymas ir sudurtiniai daiktavardžiai",
+ "intro": "Vienuoliktoji pamoka: have, neigimas su not any ir no, priklausymo raiška, sudurtiniai daiktavardžiai ir žodžių tvarka su because.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogai / sakiniai",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I have a brother.",
+       "lv": "Aš turiu brolį."
+      },
+      {
+       "id": "d.2",
+       "en": "You have a brother.",
+       "lv": "Tu turi brolį."
+      },
+      {
+       "id": "d.3",
+       "en": "He has a brother.",
+       "lv": "Jis turi brolį."
+      },
+      {
+       "id": "d.4",
+       "en": "She has a brother.",
+       "lv": "Ji turi brolį."
+      },
+      {
+       "id": "d.5",
+       "en": "The child has a brother.",
+       "lv": "Vaikas turi brolį."
+      },
+      {
+       "id": "d.6",
+       "en": "We have a brother.",
+       "lv": "Mes turime brolį."
+      },
+      {
+       "id": "d.7",
+       "en": "You have a brother.",
+       "lv": "Jūs turite brolį."
+      },
+      {
+       "id": "d.8",
+       "en": "They have a brother.",
+       "lv": "Jie turi brolį."
+      },
+      {
+       "id": "d.9",
+       "en": "I do not have any brothers.",
+       "lv": "Aš neturiu nė vieno brolio."
+      },
+      {
+       "id": "d.10",
+       "en": "You do not have any brothers.",
+       "lv": "Tu neturi nė vieno brolio."
+      },
+      {
+       "id": "d.11",
+       "en": "He does not have any brothers.",
+       "lv": "Jis neturi nė vieno brolio."
+      },
+      {
+       "id": "d.12",
+       "en": "She does not have any brothers.",
+       "lv": "Ji neturi nė vieno brolio."
+      },
+      {
+       "id": "d.13",
+       "en": "The child does not have any brothers.",
+       "lv": "Vaikas neturi nė vieno brolio."
+      },
+      {
+       "id": "d.14",
+       "en": "We do not have any brothers.",
+       "lv": "Mes neturime nė vieno brolio."
+      },
+      {
+       "id": "d.15",
+       "en": "You do not have any brothers.",
+       "lv": "Jūs neturite nė vieno brolio."
+      },
+      {
+       "id": "d.16",
+       "en": "They do not have any brothers.",
+       "lv": "Jie neturi nė vieno brolio."
+      },
+      {
+       "id": "d.17",
+       "en": "I have a room.",
+       "lv": "Aš turiu kambarį."
+      },
+      {
+       "id": "d.18",
+       "en": "The room is not big, but it is bright and warm.",
+       "lv": "Kambarys nėra didelis, bet jis šviesus ir šiltas."
+      },
+      {
+       "id": "d.19",
+       "en": "The room has a window.",
+       "lv": "Kambaryje yra langas."
+      },
+      {
+       "id": "d.20",
+       "en": "The window is wide.",
+       "lv": "Langas yra platus."
+      },
+      {
+       "id": "d.21",
+       "en": "You have a desk.",
+       "lv": "Tu turi rašomąjį stalą."
+      },
+      {
+       "id": "d.22",
+       "en": "There are three books there.",
+       "lv": "Ten yra trys knygos."
+      },
+      {
+       "id": "d.23",
+       "en": "Anna has a pen, a pencil and a rubber.",
+       "lv": "Anna turi rašiklį, pieštuką ir trintuką."
+      },
+      {
+       "id": "d.24",
+       "en": "Anna is writing and asks, “Frank, are you writing too?”",
+       "lv": "Anna rašo ir klausia: „Frankai, ar tu irgi rašai?“"
+      },
+      {
+       "id": "d.25",
+       "en": "Frank answers, “I cannot write. I do not have an exercise book, a pencil or a rubber.”",
+       "lv": "Frankas atsako: „Aš negaliu rašyti. Aš neturiu nei sąsiuvinio, nei pieštuko, nei trintuko.“"
+      },
+      {
+       "id": "d.26",
+       "en": "Anna says, “Take this exercise book and this pencil. We will work together.”",
+       "lv": "Anna sako: „Imk šį sąsiuvinį ir šį pieštuką. Mes dirbsime kartu.“"
+      },
+      {
+       "id": "d.27",
+       "en": "Anna and Frank often work together.",
+       "lv": "Anna ir Frankas dažnai dirba kartu."
+      },
+      {
+       "id": "d.28",
+       "en": "They are friends.",
+       "lv": "Jie yra draugai."
+      },
+      {
+       "id": "d.29",
+       "en": "What do you have? I have a wardrobe, a table and two chairs.",
+       "lv": "Ką tu turi? Aš turiu spintą, stalą ir dvi kėdes."
+      },
+      {
+       "id": "d.30",
+       "en": "What do you have? We have a table lamp, a bookshelf and a map.",
+       "lv": "Ką jūs turite? Mes turime stalinę lempą, knygų lentyną ir žemėlapį."
+      },
+      {
+       "id": "d.31",
+       "en": "Who is happy?",
+       "lv": "Kas yra laimingas?"
+      },
+      {
+       "id": "d.32",
+       "en": "I am happy because I have a father and a mother.",
+       "lv": "Aš esu laimingas, nes turiu tėvą ir motiną."
+      },
+      {
+       "id": "d.33",
+       "en": "We are happy because we have brothers and sisters.",
+       "lv": "Mes esame laimingi, nes turime brolių ir seserų."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Žodžiai",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "I have",
+       "lv": "aš turiu",
+       "ipa": "ai häv"
+      },
+      {
+       "id": "v.2",
+       "en": "you have",
+       "lv": "tu turi",
+       "ipa": "jū häv"
+      },
+      {
+       "id": "v.3",
+       "en": "he has",
+       "lv": "jis turi",
+       "ipa": "hy häz"
+      },
+      {
+       "id": "v.4",
+       "en": "we have",
+       "lv": "mes turime",
+       "ipa": "wy häv"
+      },
+      {
+       "id": "v.5",
+       "en": "you have",
+       "lv": "jūs turite",
+       "ipa": "jū häv"
+      },
+      {
+       "id": "v.6",
+       "en": "they have",
+       "lv": "jie turi",
+       "ipa": "dhei häv"
+      },
+      {
+       "id": "v.7",
+       "en": "the brother",
+       "lv": "brolis",
+       "ipa": "dhe BRADHa"
+      },
+      {
+       "id": "v.8",
+       "en": "the brothers",
+       "lv": "broliai",
+       "ipa": "dhe BRADHaz"
+      },
+      {
+       "id": "v.9",
+       "en": "the room",
+       "lv": "kambarys",
+       "ipa": "dhe rūm"
+      },
+      {
+       "id": "v.10",
+       "en": "is not",
+       "lv": "nėra",
+       "ipa": "iz not"
+      },
+      {
+       "id": "v.11",
+       "en": "big",
+       "lv": "didelis",
+       "ipa": "big"
+      },
+      {
+       "id": "v.12",
+       "en": "bright",
+       "lv": "šviesus",
+       "ipa": "brait"
+      },
+      {
+       "id": "v.13",
+       "en": "warm",
+       "lv": "šiltas",
+       "ipa": "wo:m"
+      },
+      {
+       "id": "v.14",
+       "en": "wide",
+       "lv": "platus",
+       "ipa": "waid"
+      },
+      {
+       "id": "v.15",
+       "en": "the desk",
+       "lv": "rašomasis stalas",
+       "ipa": "dhe desk"
+      },
+      {
+       "id": "v.16",
+       "en": "there",
+       "lv": "ten",
+       "ipa": "dhea"
+      },
+      {
+       "id": "v.17",
+       "en": "not any",
+       "lv": "joks, jokia; nė vienas, nė viena",
+       "ipa": "not ENi"
+      },
+      {
+       "id": "v.18",
+       "en": "together",
+       "lv": "kartu",
+       "ipa": "teGEDHa"
+      },
+      {
+       "id": "v.19",
+       "en": "often",
+       "lv": "dažnai",
+       "ipa": "OFen"
+      },
+      {
+       "id": "v.20",
+       "en": "the friend",
+       "lv": "draugas",
+       "ipa": "dhe frend"
+      },
+      {
+       "id": "v.21",
+       "en": "the friends",
+       "lv": "draugai",
+       "ipa": "dhe frendz"
+      },
+      {
+       "id": "v.22",
+       "en": "the wardrobe",
+       "lv": "spinta",
+       "ipa": "dhe WO:droub"
+      },
+      {
+       "id": "v.23",
+       "en": "the chair",
+       "lv": "kėdė",
+       "ipa": "dhe čea"
+      },
+      {
+       "id": "v.24",
+       "en": "the chairs",
+       "lv": "kėdės",
+       "ipa": "dhe čeaz"
+      },
+      {
+       "id": "v.25",
+       "en": "the table lamp",
+       "lv": "stalinė lempa",
+       "ipa": "dhe TEIBl lämp"
+      },
+      {
+       "id": "v.26",
+       "en": "the bookshelf",
+       "lv": "knygų lentyna",
+       "ipa": "dhe BUKšelf"
+      },
+      {
+       "id": "v.27",
+       "en": "the map",
+       "lv": "žemėlapis",
+       "ipa": "dhe mäp"
+      },
+      {
+       "id": "v.28",
+       "en": "the rubber",
+       "lv": "trintukas",
+       "ipa": "dhe RABa"
+      },
+      {
+       "id": "v.29",
+       "en": "happy",
+       "lv": "laimingas",
+       "ipa": "HÄpi"
+      },
+      {
+       "id": "v.30",
+       "en": "because",
+       "lv": "nes",
+       "ipa": "biKOZ"
+      },
+      {
+       "id": "v.31",
+       "en": "the sister",
+       "lv": "sesuo",
+       "ipa": "dhe SISta"
+      },
+      {
+       "id": "v.32",
+       "en": "the sisters",
+       "lv": "seserys",
+       "ipa": "dhe SIStaz"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Tarimas",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Raidė h žodžio pradžioje tariama kaip lengvas iškvėpimas, o ne kaip lietuvių ch: *have* (häv), *happy* (HÄpi)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Raidės th žodžio viduryje tarp balsių dažnai tariamos skardžiai, kaip dh: *brother* (BRADHa), *together* (teGEDHa)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Žodyje *friend* raidės ie tariamos kaip trumpa e: (frend). Žodyje *often* raidės t daugelis netaria: (OFen). Taisyklinga ir su t."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "*have* — turėti",
+     "id": "g-have",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "Žodžiu *have* anglų kalboje reiškiamas turėjimas, kaip lietuviškai: aš turiu, tu turi, jis turi ir t. t. Po *he*, *she* ir *it* forma yra *has*."
+      },
+      {
+       "id": "g1.1",
+       "en": "I have",
+       "lv": "aš turiu"
+      },
+      {
+       "id": "g1.2",
+       "en": "you have",
+       "lv": "tu turi"
+      },
+      {
+       "id": "g1.3",
+       "en": "he / she has",
+       "lv": "jis / ji turi"
+      },
+      {
+       "id": "g1.4",
+       "en": "we have",
+       "lv": "mes turime"
+      },
+      {
+       "id": "g1.5",
+       "en": "you have",
+       "lv": "jūs turite"
+      },
+      {
+       "id": "g1.6",
+       "en": "they have",
+       "lv": "jie / jos turi"
+      }
+     ]
+    },
+    {
+     "title": "Turėtojas yra sakinio veiksnys",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Tas, kas turi, angliškai, kaip ir lietuviškai, yra veiksnys ir stovi pirmas: *I*, *the father*."
+      },
+      {
+       "id": "g2.2",
+       "en": "I have a table.",
+       "lv": "Aš turiu stalą."
+      },
+      {
+       "id": "g2.3",
+       "en": "The father has a book.",
+       "lv": "Tėvas turi knygą."
+      },
+      {
+       "id": "g2.4",
+       "en": "They have a pencil.",
+       "lv": "Jie turi pieštuką."
+      }
+     ]
+    },
+    {
+     "title": "Klausimas ir neigimas",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Kaip ir su kitais veiksmažodžiais, padeda *do* arba *does*. Po *does* sakoma *have*, o ne *has*."
+      },
+      {
+       "id": "g3.2",
+       "en": "Do you have a desk?",
+       "lv": "Ar tu turi rašomąjį stalą?"
+      },
+      {
+       "id": "g3.3",
+       "en": "Does he have a desk?",
+       "lv": "Ar jis turi rašomąjį stalą?"
+      },
+      {
+       "id": "g3.4",
+       "en": "He does not have a desk.",
+       "lv": "Jis neturi rašomojo stalo."
+      }
+     ]
+    },
+    {
+     "title": "*have got* — šnekamojoje kalboje",
+     "id": "g-got",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Didžiojoje Britanijoje pokalbyje labai dažnai sakoma *have got*. Reikšmė ta pati: *I have got* = *I have*. Trumpai: *I've got*, *he's got*."
+      },
+      {
+       "id": "g4.2",
+       "en": "I have got a brother.",
+       "lv": "Aš turiu brolį."
+      },
+      {
+       "id": "g4.3",
+       "en": "Have you got a brother?",
+       "lv": "Ar tu turi brolį?"
+      },
+      {
+       "id": "g4.4",
+       "en": "He has not got a brother.",
+       "lv": "Jis neturi brolio."
+      }
+     ]
+    },
+    {
+     "title": "*have* — liepiamoji nuosaka",
+     "id": "g-pav",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "Have patience!",
+       "lv": "Turėk kantrybės! Turėkite kantrybės!"
+      },
+      {
+       "id": "g5.2",
+       "en": "Mrs Miller, please have patience!",
+       "lv": "Ponia Miller, prašau, turėkite kantrybės!"
+      },
+      {
+       "id": "g5.3",
+       "en": "Have a nice day!",
+       "lv": "Geros dienos!"
+      }
+     ]
+    },
+    {
+     "title": "Neigimas su *not any* ir *no*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Lietuviškai neigiama du kartus: „neturiu jokio“, „neturiu nė vieno“. Angliškai neigiama tik vieną kartą: arba *not ... any*, arba *no*."
+      },
+      {
+       "id": "g6.2",
+       "en": "I do not have any brothers.",
+       "lv": "Aš neturiu nė vieno brolio."
+      },
+      {
+       "id": "g6.3",
+       "en": "I have no brothers.",
+       "lv": "Aš neturiu nė vieno brolio."
+      },
+      {
+       "id": "g6.4",
+       "lv": "Po *any* ir *no* skaičiuojamieji daiktavardžiai paprastai vartojami daugiskaita. Jei neigiami keli daiktai, jie jungiami žodžiu *or*: *I do not have a pen or a pencil.* — Aš neturiu nei rašiklio, nei pieštuko."
+      }
+     ]
+    },
+    {
+     "title": "Žodžių tvarka su *because*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*because* reiškia „nes“. Po jo žodžių tvarka nesikeičia. Kablelis prieš *because* paprastai nededamas."
+      },
+      {
+       "id": "g7.2",
+       "en": "I am happy because I have brothers.",
+       "lv": "Aš esu laimingas, nes turiu brolių."
+      },
+      {
+       "id": "g7.3",
+       "en": "We are happy because we have sisters.",
+       "lv": "Mes esame laimingi, nes turime seserų."
+      }
+     ]
+    },
+    {
+     "title": "Kieno tai? Galūnė *'s*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Savininkas įvardijamas pirmas ir pridedama *'s*. Jei žodis yra daugiskaitos ir baigiasi -s, pridedamas tik apostrofas."
+      },
+      {
+       "id": "g8.2",
+       "en": "Anna's book",
+       "lv": "Annos knyga"
+      },
+      {
+       "id": "g8.3",
+       "en": "the teacher's desk",
+       "lv": "mokytojo rašomasis stalas"
+      },
+      {
+       "id": "g8.4",
+       "en": "the pupils' books",
+       "lv": "mokinių knygos"
+      }
+     ]
+    },
+    {
+     "title": "Sudurtiniai daiktavardžiai",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Du daiktavardžiai rašomi greta. Pagrindinis yra paskutinis žodis, pirmasis pasako, koks jis. Dalis sudurtinių žodžių rašoma kartu, dalis — atskirai. Kirtis paprastai krinta į pirmąjį žodį."
+      },
+      {
+       "id": "g9.2",
+       "en": "the table + the lamp = the table lamp",
+       "lv": "stalinė lempa"
+      },
+      {
+       "id": "g9.3",
+       "en": "the book + the shelf = the bookshelf",
+       "lv": "knygų lentyna"
+      },
+      {
+       "id": "g9.4",
+       "en": "the exercise + the book = the exercise book",
+       "lv": "sąsiuvinis"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Išversk",
+   "intro": "Pasakyk angliškai. Paskui kortelėje matysi atsakymą.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Ką tu turi?",
+       "en": "What do you have?",
+       "also": [
+        "What have you got?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Aš turiu knygų.",
+       "en": "I have books.",
+       "also": [
+        "I have some books.",
+        "I've got books."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kokios yra knygos?",
+       "en": "What are the books like?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Knygos storos.",
+       "en": "The books are thick."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Ponia Miller, ar Jūs turite sąsiuvinių?",
+       "en": "Mrs Miller, do you have any exercise books?",
+       "also": [
+        "Mrs Miller, do you have exercise books?",
+        "Mrs Miller, have you got any exercise books?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Aš neturiu nė vieno sąsiuvinio.",
+       "en": "I do not have any exercise books.",
+       "also": [
+        "I don't have any exercise books.",
+        "I have no exercise books.",
+        "I haven't got any exercise books."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Frankas neturi nei pieštuko, nei trintuko.",
+       "en": "Frank does not have a pencil or a rubber.",
+       "also": [
+        "Frank doesn't have a pencil or a rubber.",
+        "Frank does not have any pencils or rubbers.",
+        "Frank has no pencil and no rubber.",
+        "Frank hasn't got a pencil or a rubber."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Koks yra kambarys?",
+       "en": "What is the room like?",
+       "also": [
+        "What's the room like?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Kambarys didelis, šviesus ir šiltas.",
+       "en": "The room is big, bright and warm.",
+       "also": [
+        "The room is large, bright and warm."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ar tu turi rašomąjį stalą?",
+       "en": "Do you have a desk?",
+       "also": [
+        "Have you got a desk?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Taip, aš turiu rašomąjį stalą ir stalinę lempą.",
+       "en": "Yes, I have a desk and a table lamp.",
+       "also": [
+        "Yes, I've got a desk and a table lamp."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Ką turi mokytojas?",
+       "en": "What does the teacher have?",
+       "also": [
+        "What has the teacher got?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Mokytojas turi daug knygų ir knygų lentyną.",
+       "en": "The teacher has many books and a bookshelf.",
+       "also": [
+        "The teacher has a lot of books and a bookshelf."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Kas yra laimingas?",
+       "en": "Who is happy?",
+       "also": [
+        "Who's happy?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Vaikas laimingas, nes jis turi tėvą ir motiną.",
+       "en": "The child is happy because he has a father and a mother.",
+       "also": [
+        "The child is happy because she has a father and a mother.",
+        "The child is happy because the child has a father and a mother."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Ką daro Anna?",
+       "en": "What is Anna doing?",
+       "also": [
+        "What's Anna doing?"
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Ji rašo.",
+       "en": "She is writing.",
+       "also": [
+        "She's writing."
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Ar Frankas irgi rašo?",
+       "en": "Is Frank writing too?",
+       "also": [
+        "Is Frank also writing?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Ne, Frankas nerašo, jis piešia.",
+       "en": "No, Frank is not writing; he is drawing.",
+       "also": [
+        "No, Frank isn't writing; he's drawing."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Ar jie stovi?",
+       "en": "Are they standing?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Ne, jie atsisėda ir mokosi.",
+       "en": "No, they are sitting down and studying.",
+       "also": [
+        "No, they're sitting down and studying.",
+        "No, they sit down and study."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
