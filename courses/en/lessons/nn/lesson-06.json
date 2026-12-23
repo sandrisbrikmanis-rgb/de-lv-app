@@ -1,0 +1,925 @@
+{
+ "id": "lesson6",
+ "title": "Leksjon 6",
+ "subtitle": "Tal, fleirtal og fleirtalsformer av substantiv",
+ "intro": "Sjette leksjon: tal, fleirtal, diftongar og fleirtalsformer av substantiv.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogar / setningar",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "There is a pencil here.",
+       "lv": "Her ligg det ein blyant."
+      },
+      {
+       "id": "d.2",
+       "en": "There are some knives there.",
+       "lv": "Der ligg det nokre knivar."
+      },
+      {
+       "id": "d.3",
+       "en": "Edward takes one knife, two knives, three knives.",
+       "lv": "Edward tek éin kniv, to knivar, tre knivar."
+      },
+      {
+       "id": "d.4",
+       "en": "He puts the knives down again.",
+       "lv": "Han legg frå seg knivane igjen."
+      },
+      {
+       "id": "d.5",
+       "en": "All the knives are sharp.",
+       "lv": "Alle knivane er kvasse."
+      },
+      {
+       "id": "d.6",
+       "en": "Then he takes a knife again.",
+       "lv": "Så tek han ein kniv igjen."
+      },
+      {
+       "id": "d.7",
+       "en": "He opens the penknife.",
+       "lv": "Han opnar lommekniven."
+      },
+      {
+       "id": "d.8",
+       "en": "He takes the pencil.",
+       "lv": "Han tek blyanten."
+      },
+      {
+       "id": "d.9",
+       "en": "He sharpens the pencil.",
+       "lv": "Han spissar blyanten."
+      },
+      {
+       "id": "d.10",
+       "en": "He puts down the penknife.",
+       "lv": "Han legg frå seg lommekniven."
+      },
+      {
+       "id": "d.11",
+       "en": "He sits down and draws.",
+       "lv": "Han set seg og teiknar."
+      },
+      {
+       "id": "d.12",
+       "en": "What is he drawing? He is drawing a key.",
+       "lv": "Kva teiknar han? Han teiknar ein nøkkel."
+      },
+      {
+       "id": "d.13",
+       "en": "Grace is drawing a window and a board.",
+       "lv": "Grace teiknar eit vindauge og ei tavle."
+      },
+      {
+       "id": "d.14",
+       "en": "Anna is drawing a garden.",
+       "lv": "Anna teiknar ein hage."
+      },
+      {
+       "id": "d.15",
+       "en": "There are four spoons here.",
+       "lv": "Her er det fire skeier."
+      },
+      {
+       "id": "d.16",
+       "en": "There are five needles there.",
+       "lv": "Der er det fem nåler."
+      },
+      {
+       "id": "d.17",
+       "en": "Grace comes and counts the spoons: there is one spoon; there are two, three, four spoons.",
+       "lv": "Grace kjem og tel skeiene: det er éi skei; det er to, tre, fire skeier."
+      },
+      {
+       "id": "d.18",
+       "en": "Anna counts the needles: there is one needle; there are two, three, four, five needles.",
+       "lv": "Anna tel nålene: det er éi nål; det er to, tre, fire, fem nåler."
+      },
+      {
+       "id": "d.19",
+       "en": "How many needles are there here? There is one needle here. There are two, three, four needles there.",
+       "lv": "Kor mange nåler er det her? Her er det éi nål. Der er det to, tre, fire nåler."
+      },
+      {
+       "id": "d.20",
+       "en": "There are five keys here. There are six spoons there.",
+       "lv": "Her er det fem nøklar. Der er det seks skeier."
+      },
+      {
+       "id": "d.21",
+       "en": "What is this? This is a hammer. These are five hammers.",
+       "lv": "Kva er dette? Det er ein hammar. Det er fem hamrar."
+      },
+      {
+       "id": "d.22",
+       "en": "This is a lid. These are six lids.",
+       "lv": "Det er eit lok. Det er seks lok."
+      },
+      {
+       "id": "d.23",
+       "en": "This is a bucket. These are seven buckets.",
+       "lv": "Det er ei bøtte. Det er sju bøtter."
+      },
+      {
+       "id": "d.24",
+       "en": "This is a plate. These are eight plates.",
+       "lv": "Det er ein tallerken. Det er åtte tallerkenar."
+      },
+      {
+       "id": "d.25",
+       "en": "This is a car. These are nine cars.",
+       "lv": "Det er ein bil. Det er ni bilar."
+      },
+      {
+       "id": "d.26",
+       "en": "This is a sledge. These are ten sledges.",
+       "lv": "Det er ein slede. Det er ti sledar."
+      },
+      {
+       "id": "d.27",
+       "en": "What are the things like?",
+       "lv": "Korleis er tinga?"
+      },
+      {
+       "id": "d.28",
+       "en": "The hammer is small. The hammers are small.",
+       "lv": "Hammaren er liten. Hamrane er små."
+      },
+      {
+       "id": "d.29",
+       "en": "The lid is big. The lids are big.",
+       "lv": "Loket er stort. Loka er store."
+      },
+      {
+       "id": "d.30",
+       "en": "The bucket is full. The buckets are full.",
+       "lv": "Bøtta er full. Bøttene er fulle."
+      },
+      {
+       "id": "d.31",
+       "en": "The plate is empty. The plates are empty.",
+       "lv": "Tallerkenen er tom. Tallerkenane er tomme."
+      },
+      {
+       "id": "d.32",
+       "en": "The car is heavy. The cars are heavy.",
+       "lv": "Bilen er tung. Bilane er tunge."
+      },
+      {
+       "id": "d.33",
+       "en": "The sledge is light. The sledges are light.",
+       "lv": "Sleden er lett. Sledane er lette."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Ord",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "there is, there are",
+       "lv": "det er, det finst",
+       "ipa": "dhæar iz, dhæar a:"
+      },
+      {
+       "id": "v.3",
+       "en": "some",
+       "lv": "nokre",
+       "ipa": "sam"
+      },
+      {
+       "id": "v.4",
+       "en": "put down",
+       "lv": "leggje frå seg",
+       "ipa": "pot daon"
+      },
+      {
+       "id": "v.5",
+       "en": "again",
+       "lv": "igjen",
+       "ipa": "eGEN"
+      },
+      {
+       "id": "v.6",
+       "en": "open",
+       "lv": "opne",
+       "ipa": "ÅOpen"
+      },
+      {
+       "id": "v.7",
+       "en": "the penknife",
+       "lv": "lommekniven",
+       "ipa": "dhe PENnaif"
+      },
+      {
+       "id": "v.8",
+       "en": "sharpen",
+       "lv": "spisse",
+       "ipa": "SJA:pen"
+      },
+      {
+       "id": "v.9",
+       "en": "he sharpens",
+       "lv": "han spissar",
+       "ipa": "hi: SJA:penz"
+      },
+      {
+       "id": "v.10",
+       "en": "sit down",
+       "lv": "setje seg",
+       "ipa": "sit daon"
+      },
+      {
+       "id": "v.11",
+       "en": "sits down",
+       "lv": "set seg",
+       "ipa": "sits daon"
+      },
+      {
+       "id": "v.12",
+       "en": "the key",
+       "lv": "nøkkelen",
+       "ipa": "dhe ki:"
+      },
+      {
+       "id": "v.13",
+       "en": "the window",
+       "lv": "vindauget",
+       "ipa": "dhe WINdåo"
+      },
+      {
+       "id": "v.14",
+       "en": "the board",
+       "lv": "tavla",
+       "ipa": "dhe bå:d"
+      },
+      {
+       "id": "v.15",
+       "en": "the garden",
+       "lv": "hagen",
+       "ipa": "dhe GA:den"
+      },
+      {
+       "id": "v.16",
+       "en": "the spoon",
+       "lv": "skeia",
+       "ipa": "dhe spo:n"
+      },
+      {
+       "id": "v.17",
+       "en": "count",
+       "lv": "telje",
+       "ipa": "kaont"
+      },
+      {
+       "id": "v.18",
+       "en": "the needle",
+       "lv": "nåla",
+       "ipa": "dhe NI:dl"
+      },
+      {
+       "id": "v.19",
+       "en": "what is this?",
+       "lv": "kva er dette?",
+       "ipa": "wåt iz dhis"
+      },
+      {
+       "id": "v.20",
+       "en": "the hammer",
+       "lv": "hammaren",
+       "ipa": "dhe HÆma"
+      },
+      {
+       "id": "v.21",
+       "en": "the hammers",
+       "lv": "hamrane",
+       "ipa": "dhe HÆmaz"
+      },
+      {
+       "id": "v.22",
+       "en": "the lid",
+       "lv": "loket",
+       "ipa": "dhe lid"
+      },
+      {
+       "id": "v.23",
+       "en": "the plate",
+       "lv": "tallerkenen",
+       "ipa": "dhe pleit"
+      },
+      {
+       "id": "v.24",
+       "en": "the car",
+       "lv": "bilen",
+       "ipa": "dhe ka:"
+      },
+      {
+       "id": "v.25",
+       "en": "the sledge",
+       "lv": "sleden",
+       "ipa": "dhe sledzj"
+      },
+      {
+       "id": "v.26",
+       "en": "the thing",
+       "lv": "tingen",
+       "ipa": "dhe thing"
+      },
+      {
+       "id": "v.27",
+       "en": "the things",
+       "lv": "tinga",
+       "ipa": "dhe thingz"
+      },
+      {
+       "id": "v.28",
+       "en": "what are the things like?",
+       "lv": "korleis er tinga?",
+       "ipa": "wåt a: dhe thingz laik"
+      },
+      {
+       "id": "v.29",
+       "en": "full",
+       "lv": "full",
+       "ipa": "fol"
+      },
+      {
+       "id": "v.30",
+       "en": "empty",
+       "lv": "tom",
+       "ipa": "EMPti"
+      },
+      {
+       "id": "v.31",
+       "en": "heavy",
+       "lv": "tung",
+       "ipa": "HEvi"
+      },
+      {
+       "id": "v.32",
+       "en": "light",
+       "lv": "lett",
+       "ipa": "lait"
+      },
+      {
+       "id": "v.33",
+       "en": "the bucket",
+       "lv": "bøtta",
+       "ipa": "dhe BAkit"
+      },
+      {
+       "id": "v.34",
+       "en": "how many?",
+       "lv": "kor mange?",
+       "ipa": "hao MEni"
+      },
+      {
+       "id": "v.35",
+       "en": "how many needles?",
+       "lv": "kor mange nåler?",
+       "ipa": "hao MEni NI:dlz"
+      },
+      {
+       "id": "v.36",
+       "en": "here, there",
+       "lv": "her, der",
+       "ipa": "hia, dhæa"
+      },
+      {
+       "id": "v.37",
+       "en": "all",
+       "lv": "alle",
+       "ipa": "å:l"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uttale",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Diftongar blir uttalte i éi staving: *five* (faiv), *plate* (pleit), *count* (kaont), *open* (ÅOpen)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Bokstavane gh i orda *eight* (eit) og *light* (lait) er stumme."
+      },
+      {
+       "id": "i.3",
+       "lv": "Lengda på vokalen kan gje eit anna ord, så skil tydeleg mellom korte og lange vokalar: *lid* (lid), *needle* (NI:dl); *full* (fol), *spoon* (spo:n)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Fleirtals-s etter p, t, k, f blir uttalt som s: *plates* (pleits). Etter vokalar og stemte konsonantar lyder han som z, ein stemt s: *keys* (ki:z), *spoons* (spo:nz). Endinga -es etter s, z, sj, tsj, dzj blir uttalt (iz): *benches* (BENtsjiz)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatikk",
+   "groups": [
+    {
+     "title": "Tala 1–10",
+     "id": "g-num",
+     "items": [
+      {
+       "id": "g1.1",
+       "en": "one",
+       "lv": "ein",
+       "ipa": "wan"
+      },
+      {
+       "id": "g1.2",
+       "en": "two",
+       "lv": "to",
+       "ipa": "to:"
+      },
+      {
+       "id": "g1.3",
+       "en": "three",
+       "lv": "tre",
+       "ipa": "thri:"
+      },
+      {
+       "id": "g1.4",
+       "en": "four",
+       "lv": "fire",
+       "ipa": "få:"
+      },
+      {
+       "id": "g1.5",
+       "en": "five",
+       "lv": "fem",
+       "ipa": "faiv"
+      },
+      {
+       "id": "g1.6",
+       "en": "six",
+       "lv": "seks",
+       "ipa": "siks"
+      },
+      {
+       "id": "g1.7",
+       "en": "seven",
+       "lv": "sju",
+       "ipa": "SEvn"
+      },
+      {
+       "id": "g1.8",
+       "en": "eight",
+       "lv": "åtte",
+       "ipa": "eit"
+      },
+      {
+       "id": "g1.9",
+       "en": "nine",
+       "lv": "ni",
+       "ipa": "nain"
+      },
+      {
+       "id": "g1.10",
+       "en": "ten",
+       "lv": "ti",
+       "ipa": "ten"
+      }
+     ]
+    },
+    {
+     "title": "Éin: *one* og *a*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Talet éin heiter *one*, og det er likt for alle substantiv. Når talet ikkje er viktig, seier ein *a* eller *an*: *a knife* — ein kniv, *one knife* — éin kniv."
+      },
+      {
+       "id": "g2.2",
+       "en": "one pupil",
+       "lv": "éin elev"
+      },
+      {
+       "id": "g2.3",
+       "en": "one child",
+       "lv": "eitt barn"
+      },
+      {
+       "id": "g2.4",
+       "en": "one needle",
+       "lv": "éi nål"
+      }
+     ]
+    },
+    {
+     "title": "*is* og *are*",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "I eintal seier ein *is*, i fleirtal *are*. Slik er det også med *there is* og *there are*."
+      },
+      {
+       "id": "g3.2",
+       "en": "The pupil is small. The pupils are small.",
+       "lv": "Eleven er liten. Elevane er små."
+      },
+      {
+       "id": "g3.3",
+       "en": "There is a key here. There are two keys here.",
+       "lv": "Her er det ein nøkkel. Her er det to nøklar."
+      }
+     ]
+    },
+    {
+     "title": "Kva er dette?",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "På engelsk spør ein *What is this?* og svarar med *This is* i eintal og *These are* i fleirtal, utan skilnad på kjønn. På norsk seier vi «det er» i begge tilfella."
+      },
+      {
+       "id": "g4.2",
+       "en": "This is a hammer.",
+       "lv": "Det er ein hammar."
+      },
+      {
+       "id": "g4.3",
+       "en": "This is a needle.",
+       "lv": "Det er ei nål."
+      },
+      {
+       "id": "g4.4",
+       "en": "These are hammers.",
+       "lv": "Det er hamrar."
+      },
+      {
+       "id": "g4.5",
+       "en": "These are needles.",
+       "lv": "Det er nåler."
+      },
+      {
+       "id": "g4.6",
+       "lv": "Ein kan også svare med *It is* og *They are*: *It is a hammer.* Meir om *this* og *these* i leksjon 9."
+      }
+     ]
+    },
+    {
+     "title": "Sleden",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "*sledge* har både eintal og fleirtal, slik som «slede» på norsk: *one sledge, ten sledges*."
+      }
+     ]
+    },
+    {
+     "title": "Fleirtal",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Dei fleste ord får -s i fleirtal."
+      },
+      {
+       "id": "g6.2",
+       "en": "the plate → the plates",
+       "lv": "tallerkenen → tallerkenane"
+      },
+      {
+       "id": "g6.3",
+       "en": "the key → the keys",
+       "lv": "nøkkelen → nøklane"
+      },
+      {
+       "id": "g6.4",
+       "lv": "Etter s, x, sh og ch legg ein til -es. Når ordet sluttar på konsonant og y, skriv ein -ies. Nokre ord får -ves i staden for f eller fe."
+      },
+      {
+       "id": "g6.5",
+       "en": "the bench → the benches",
+       "lv": "benken → benkene"
+      },
+      {
+       "id": "g6.6",
+       "en": "the city → the cities",
+       "lv": "byen → byane"
+      },
+      {
+       "id": "g6.7",
+       "en": "the knife → the knives",
+       "lv": "kniven → knivane"
+      },
+      {
+       "id": "g6.8",
+       "lv": "Fleirtalet av nokre ord må ein lære for seg."
+      },
+      {
+       "id": "g6.9",
+       "en": "the child → the children",
+       "lv": "barnet → borna"
+      },
+      {
+       "id": "g6.10",
+       "en": "the man → the men",
+       "lv": "mannen → mennene"
+      },
+      {
+       "id": "g6.11",
+       "en": "the woman → the women",
+       "lv": "kvinna → kvinnene"
+      },
+      {
+       "id": "g6.12",
+       "lv": "*a* og *an* brukar ein ikkje i fleirtal: *This is a car. — These are cars.*"
+      }
+     ]
+    },
+    {
+     "title": "Kor mange?",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*how many?* brukar ein med alle substantiv som kan teljast. Etter det kjem fleirtal."
+      },
+      {
+       "id": "g7.2",
+       "en": "How many plates?",
+       "lv": "Kor mange tallerkenar?"
+      },
+      {
+       "id": "g7.3",
+       "en": "How many needles?",
+       "lv": "Kor mange nåler?"
+      }
+     ]
+    },
+    {
+     "title": "*sit down* — setje seg",
+     "id": "g-sent",
+     "items": [
+      {
+       "id": "g8.0",
+       "lv": "*sit* er å sitje, *sit down* er å setje seg. Ordet «seg» seier ein ikkje på engelsk her."
+      },
+      {
+       "id": "g8.1",
+       "en": "I sit down",
+       "lv": "eg set meg"
+      },
+      {
+       "id": "g8.2",
+       "en": "you sit down",
+       "lv": "du set deg"
+      },
+      {
+       "id": "g8.3",
+       "en": "he / she sits down",
+       "lv": "han / ho set seg"
+      },
+      {
+       "id": "g8.4",
+       "en": "we sit down",
+       "lv": "vi set oss"
+      },
+      {
+       "id": "g8.5",
+       "en": "you sit down",
+       "lv": "de set dykk"
+      },
+      {
+       "id": "g8.6",
+       "en": "they sit down",
+       "lv": "dei set seg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Omset",
+   "intro": "Sei det på engelsk. På kortet ser du svaret etterpå.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Paul tek ein blyant og teiknar.",
+       "en": "Paul takes a pencil and draws.",
+       "also": [
+        "Paul is taking a pencil and drawing.",
+        "Paul takes the pencil and draws."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Kva teiknar han?",
+       "en": "What is he drawing?",
+       "also": [
+        "What's he drawing?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Han teiknar ei bøtte.",
+       "en": "He is drawing a bucket.",
+       "also": [
+        "He's drawing a bucket."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Kven teiknar ein bil?",
+       "en": "Who is drawing a car?",
+       "also": [
+        "Who's drawing a car?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Jenta teiknar ein slede.",
+       "en": "The girl is drawing a sledge.",
+       "also": [
+        "The girl is drawing the sledge."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Kor mange nåler er det her?",
+       "en": "How many needles are there here?",
+       "also": [
+        "How many needles are here?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Her er det seks nåler.",
+       "en": "There are six needles here."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Kor mange tallerkenar?",
+       "en": "How many plates?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Eg tek tre nåler.",
+       "en": "I am taking three needles.",
+       "also": [
+        "I'm taking three needles.",
+        "I take three needles."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Eg legg frå meg to nåler.",
+       "en": "I am putting down two needles.",
+       "also": [
+        "I'm putting down two needles.",
+        "I am putting two needles down.",
+        "I put down two needles."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kven tel knivane og tallerkenane?",
+       "en": "Who is counting the knives and the plates?",
+       "also": [
+        "Who's counting the knives and the plates?",
+        "Who is counting the knives and plates?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Det er eit lok.",
+       "en": "This is a lid.",
+       "also": [
+        "It is a lid.",
+        "It's a lid.",
+        "That is a lid.",
+        "That's a lid."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Det er lok (fleire).",
+       "en": "These are lids.",
+       "also": [
+        "They are lids.",
+        "They're lids.",
+        "Those are lids."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Det er ein blyant.",
+       "en": "This is a pencil.",
+       "also": [
+        "It is a pencil.",
+        "It's a pencil.",
+        "That is a pencil.",
+        "That's a pencil."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Det er blyantar.",
+       "en": "These are pencils.",
+       "also": [
+        "They are pencils.",
+        "They're pencils.",
+        "Those are pencils."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Kva gjer læraren?",
+       "en": "What is the teacher doing?",
+       "also": [
+        "What's the teacher doing?"
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Læraren tek ein kniv og spissar blyanten.",
+       "en": "The teacher is taking a knife and sharpening the pencil.",
+       "also": [
+        "The teacher takes a knife and sharpens the pencil.",
+        "The teacher is taking a knife and sharpening a pencil."
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Kva er dette?",
+       "en": "What is this?",
+       "also": [
+        "What's this?",
+        "What is that?",
+        "What's that?",
+        "What is it?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Det er ein penn.",
+       "en": "This is a pen.",
+       "also": [
+        "It is a pen.",
+        "It's a pen.",
+        "That is a pen.",
+        "That's a pen."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Korleis er pennen?",
+       "en": "What is the pen like?",
+       "also": [
+        "What's the pen like?"
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Pennen er svart.",
+       "en": "The pen is black."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

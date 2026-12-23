@@ -1,0 +1,352 @@
+{
+ "id": "pageSentences",
+ "title": "Setningsbygnad",
+ "subtitle": "Ordstilling, spørsmål, not",
+ "intro": "I ei engelsk setning er ordstillinga streng: først den som gjer noko, så verbet, så resten. Spørsmål og nekting treng eit hjelpeverb: *am*, *is*, *are* eller *do*, *does*.",
+ "sections": [
+  {
+   "key": "kartiba",
+   "title": "Ordstilling",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.0",
+       "lv": "Kven gjer noko? + verb + kva? + kvar? eller når? Substantiva har inga ending som viser kven som gjer kva, difor kan ein ikkje fritt byte om på orda."
+      },
+      {
+       "id": "k.1",
+       "en": "Mary is singing.",
+       "lv": "Mary syng."
+      },
+      {
+       "id": "k.2",
+       "en": "Paul is drawing a house.",
+       "lv": "Paul teiknar eit hus."
+      },
+      {
+       "id": "k.3",
+       "en": "Paul sees Mary.",
+       "lv": "Paul ser Mary."
+      },
+      {
+       "id": "k.4",
+       "en": "Mary sees Paul.",
+       "lv": "Mary ser Paul."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautajums",
+   "title": "Spørsmål med *am*, *is*, *are*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "j.0",
+       "lv": "*am*, *is* eller *are* stiller seg framfor den som gjer noko, slik som verbet på norsk: Er han …?"
+      },
+      {
+       "id": "j.1",
+       "en": "You are coming.",
+       "lv": "Du kjem."
+      },
+      {
+       "id": "j.2",
+       "en": "Are you coming?",
+       "lv": "Kjem du?"
+      },
+      {
+       "id": "j.3",
+       "en": "He is singing.",
+       "lv": "Han syng."
+      },
+      {
+       "id": "j.4",
+       "en": "Is he singing?",
+       "lv": "Syng han?"
+      },
+      {
+       "id": "j.5",
+       "en": "Are you standing? Yes, I am standing.",
+       "lv": "Står du? Ja, eg står."
+      },
+      {
+       "id": "j.6",
+       "en": "Are you going? Yes, we are going.",
+       "lv": "Går de? Ja, vi går."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "do",
+   "title": "Spørsmål med *do*, *does*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.0",
+       "lv": "I vanleg presens (ofte, alltid, generelt) byrjar spørsmålet med *do*, men med *does* når personen er *he*, *she* eller *it*. Verbet står då utan -s."
+      },
+      {
+       "id": "d.1",
+       "en": "You sing.",
+       "lv": "Du syng."
+      },
+      {
+       "id": "d.2",
+       "en": "Do you sing?",
+       "lv": "Syng du?"
+      },
+      {
+       "id": "d.3",
+       "en": "He works.",
+       "lv": "Han arbeider."
+      },
+      {
+       "id": "d.4",
+       "en": "Does he work?",
+       "lv": "Arbeider han?"
+      },
+      {
+       "id": "d.5",
+       "lv": "*am*, *is*, *are* og *do*, *does* brukar ein ikkje saman i det same spørsmålet: *Are you singing?* eller *Do you sing?*"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "persona",
+   "title": "Personen kan ikkje utelatast",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.0",
+       "lv": "Som på norsk må ein på engelsk ta med *I*, *you*, *he* … (unnateke i imperativ), for verbforma viser ikkje personen."
+      },
+      {
+       "id": "i.1",
+       "en": "I am singing.",
+       "lv": "Eg syng."
+      },
+      {
+       "id": "i.2",
+       "en": "Are you coming?",
+       "lv": "Kjem du?"
+      },
+      {
+       "id": "i.3",
+       "en": "He is singing, but she is working.",
+       "lv": "Han syng, men ho arbeider."
+      },
+      {
+       "id": "i.4",
+       "en": "It is raining.",
+       "lv": "Det regnar. Også her må ein ha *it*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautvardi",
+   "title": "Spørsmål med spørjeord",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "q.0",
+       "lv": "Spørjeordet (*what*, *who*, *where* …) står heilt først. Etter det er rekkjefølgja den same som i andre spørsmål."
+      },
+      {
+       "id": "q.1",
+       "en": "What are you doing?",
+       "lv": "Kva gjer du?"
+      },
+      {
+       "id": "q.2",
+       "en": "What is he doing?",
+       "lv": "Kva gjer han?"
+      },
+      {
+       "id": "q.3",
+       "en": "What is she doing?",
+       "lv": "Kva gjer ho?"
+      },
+      {
+       "id": "q.4",
+       "en": "What are they doing?",
+       "lv": "Kva gjer dei?"
+      },
+      {
+       "id": "q.5",
+       "en": "Where do you work?",
+       "lv": "Kvar arbeider du?"
+      },
+      {
+       "id": "q.6",
+       "en": "Who is singing?",
+       "lv": "Kven syng?"
+      },
+      {
+       "id": "q.7",
+       "lv": "Når *who* er subjekt, trengst ikkje *do* og *does*: *Who works here?* — Kven arbeider her?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "noliegums",
+   "title": "Nekting med *not*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.0",
+       "lv": "*not* står etter *am*, *is*, *are*. I vanleg presens seier ein *do not* eller *does not* framfor verbet."
+      },
+      {
+       "id": "n.1",
+       "en": "I am not playing.",
+       "lv": "Eg leikar ikkje (no)."
+      },
+      {
+       "id": "n.2",
+       "en": "Paul is not asking.",
+       "lv": "Paul spør ikkje."
+      },
+      {
+       "id": "n.3",
+       "en": "He is not coming.",
+       "lv": "Han kjem ikkje."
+      },
+      {
+       "id": "n.4",
+       "en": "They are not singing.",
+       "lv": "Dei syng ikkje."
+      },
+      {
+       "id": "n.5",
+       "en": "I do not play.",
+       "lv": "Eg leikar ikkje (til vanleg)."
+      },
+      {
+       "id": "n.6",
+       "en": "He does not work here.",
+       "lv": "Han arbeider ikkje her."
+      },
+      {
+       "id": "n.7",
+       "lv": "I samtale brukar ein kortformer: *isn't*, *aren't*, *don't*, *doesn't*. *I am not* kortar ein av annleis: *I'm not*."
+      },
+      {
+       "id": "n.8",
+       "lv": "«nei» er *no*, men «ikkje» er *not*: *Are you playing? No, I am not playing.* — Leikar du? Nei, eg leikar ikkje."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "isi",
+   "title": "Korte svar",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.0",
+       "lv": "På engelsk svarar ein ofte kort, men ikkje berre med *yes* eller *no*. Ein tek opp att personen og hjelpeverbet."
+      },
+      {
+       "id": "a.1",
+       "en": "Are you coming? Yes, I am.",
+       "lv": "Kjem du? Ja."
+      },
+      {
+       "id": "a.2",
+       "en": "Is he working? No, he is not.",
+       "lv": "Arbeider han? Nei."
+      },
+      {
+       "id": "a.3",
+       "en": "Do you sing? Yes, I do.",
+       "lv": "Syng du? Ja."
+      },
+      {
+       "id": "a.4",
+       "en": "Does she draw? No, she does not.",
+       "lv": "Teiknar ho? Nei."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Setningar frå leksjon 2",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "en": "Are you playing? No, I am not playing; I am working.",
+       "lv": "Leikar du? Nei, eg leikar ikkje, eg arbeider."
+      },
+      {
+       "id": "t.2",
+       "en": "Paul is not asking; he is working.",
+       "lv": "Paul spør ikkje, han arbeider."
+      },
+      {
+       "id": "t.3",
+       "en": "Are you working? No, I am not working; I am singing.",
+       "lv": "Arbeider du? Nei, eg arbeider ikkje, eg syng."
+      },
+      {
+       "id": "t.4",
+       "en": "What is Paul doing? He is playing.",
+       "lv": "Kva gjer Paul? Han leikar."
+      },
+      {
+       "id": "t.5",
+       "en": "What is Mary doing? She is singing.",
+       "lv": "Kva gjer Mary? Ho syng."
+      },
+      {
+       "id": "t.6",
+       "en": "Paul is playing, but Mary is singing.",
+       "lv": "Paul leikar, men Mary syng."
+      },
+      {
+       "id": "t.7",
+       "en": "Are you singing? No, we are not singing; we are working.",
+       "lv": "Syng de? Nei, vi syng ikkje, vi arbeider."
+      },
+      {
+       "id": "t.8",
+       "en": "What are Paul and Mary doing? They are asking. They are not answering.",
+       "lv": "Kva gjer Paul og Mary? Dei spør. Dei svarar ikkje."
+      },
+      {
+       "id": "t.9",
+       "en": "Who is working? We are working. We are doing sums and drawing.",
+       "lv": "Kven arbeider? Vi arbeider. Vi reknar og teiknar."
+      },
+      {
+       "id": "t.10",
+       "en": "They are coming, asking, answering, working, playing, singing and going.",
+       "lv": "Dei kjem, spør, svarar, arbeider, leikar, syng og går."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

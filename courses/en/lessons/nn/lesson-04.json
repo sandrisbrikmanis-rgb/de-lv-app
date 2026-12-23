@@ -1,0 +1,633 @@
+{
+ "id": "lesson4",
+ "title": "Leksjon 4",
+ "subtitle": "Direkte objekt, take, go out og adjektiv",
+ "intro": "Fjerde leksjon: direkte objekt, verba take og go out og adjektiv.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogar / setningar",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Paul comes and takes a pen.",
+       "lv": "Paul kjem og tek ein penn."
+      },
+      {
+       "id": "d.2",
+       "en": "He shows the pen.",
+       "lv": "Han viser fram pennen."
+      },
+      {
+       "id": "d.3",
+       "en": "He asks: “What is the pen like?”",
+       "lv": "Han spør: «Korleis er pennen?»"
+      },
+      {
+       "id": "d.4",
+       "en": "Helen answers: “The pen is black.”",
+       "lv": "Helen svarar: «Pennen er svart.»"
+      },
+      {
+       "id": "d.5",
+       "en": "Is the pen white? No, the pen is not white; it is black.",
+       "lv": "Er pennen kvit? Nei, pennen er ikkje kvit, han er svart."
+      },
+      {
+       "id": "d.6",
+       "en": "Mary comes and takes a pencil.",
+       "lv": "Mary kjem og tek ein blyant."
+      },
+      {
+       "id": "d.7",
+       "en": "She asks: “What is the pencil like?”",
+       "lv": "Ho spør: «Korleis er blyanten?»"
+      },
+      {
+       "id": "d.8",
+       "en": "Helen answers: “The pencil is sharp.”",
+       "lv": "Helen svarar: «Blyanten er spiss.»"
+      },
+      {
+       "id": "d.9",
+       "en": "Is the pencil blunt? No, the pencil is not blunt; it is sharp.",
+       "lv": "Er blyanten butt? Nei, blyanten er ikkje butt, han er spiss."
+      },
+      {
+       "id": "d.10",
+       "en": "What is the girl putting down? She is putting down the pencil.",
+       "lv": "Kva legg jenta frå seg? Ho legg frå seg blyanten."
+      },
+      {
+       "id": "d.11",
+       "en": "What are you taking? I am taking a knife.",
+       "lv": "Kva tek du? Eg tek ein kniv."
+      },
+      {
+       "id": "d.12",
+       "en": "What is the knife like? The knife is sharp.",
+       "lv": "Korleis er kniven? Kniven er kvass."
+      },
+      {
+       "id": "d.13",
+       "en": "Is the knife blunt? No, it is not blunt; it is sharp.",
+       "lv": "Er kniven sløv? Nei, han er ikkje sløv, han er kvass."
+      },
+      {
+       "id": "d.14",
+       "en": "What are you putting down? I am putting down the knife, the pencil and the pen.",
+       "lv": "Kva legg du frå deg? Eg legg frå meg kniven, blyanten og pennen."
+      },
+      {
+       "id": "d.15",
+       "en": "Then I go out and work.",
+       "lv": "Så går eg ut og arbeider."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Ord",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "take",
+       "lv": "ta",
+       "ipa": "teik"
+      },
+      {
+       "id": "v.2",
+       "en": "he takes",
+       "lv": "han tek",
+       "ipa": "hi: teiks"
+      },
+      {
+       "id": "v.3",
+       "en": "the pen",
+       "lv": "pennen",
+       "ipa": "dhe pen"
+      },
+      {
+       "id": "v.4",
+       "en": "a pen",
+       "lv": "ein penn",
+       "ipa": "e pen"
+      },
+      {
+       "id": "v.5",
+       "en": "show",
+       "lv": "vise",
+       "ipa": "sjåo"
+      },
+      {
+       "id": "v.6",
+       "en": "shows",
+       "lv": "viser",
+       "ipa": "sjåoz"
+      },
+      {
+       "id": "v.7",
+       "en": "black",
+       "lv": "svart",
+       "ipa": "blæk"
+      },
+      {
+       "id": "v.8",
+       "en": "white",
+       "lv": "kvit",
+       "ipa": "wait"
+      },
+      {
+       "id": "v.9",
+       "en": "the pencil",
+       "lv": "blyanten",
+       "ipa": "dhe PENsl"
+      },
+      {
+       "id": "v.10",
+       "en": "a pencil",
+       "lv": "ein blyant",
+       "ipa": "e PENsl"
+      },
+      {
+       "id": "v.11",
+       "en": "blunt",
+       "lv": "sløv, butt (om blyant og kniv)",
+       "ipa": "blant"
+      },
+      {
+       "id": "v.13",
+       "en": "put down",
+       "lv": "leggje frå seg",
+       "ipa": "pot daon"
+      },
+      {
+       "id": "v.14",
+       "en": "puts down",
+       "lv": "legg frå seg",
+       "ipa": "pots daon"
+      },
+      {
+       "id": "v.15",
+       "en": "the girl",
+       "lv": "jenta",
+       "ipa": "dhe gø:l"
+      },
+      {
+       "id": "v.16",
+       "en": "the knife",
+       "lv": "kniven",
+       "ipa": "dhe naif"
+      },
+      {
+       "id": "v.17",
+       "en": "a knife",
+       "lv": "ein kniv",
+       "ipa": "e naif"
+      },
+      {
+       "id": "v.18",
+       "en": "sharp",
+       "lv": "kvass, spiss",
+       "ipa": "sja:p"
+      },
+      {
+       "id": "v.20",
+       "en": "then",
+       "lv": "så, etterpå",
+       "ipa": "dhen"
+      },
+      {
+       "id": "v.21",
+       "en": "outside",
+       "lv": "ute, ut",
+       "ipa": "aotSAID"
+      },
+      {
+       "id": "v.22",
+       "en": "go out",
+       "lv": "gå ut",
+       "ipa": "gåo aot"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uttale",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Bokstaven k framfor n først i ordet er stum: *knife* (naif)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Bokstaven e i slutten av eit ord er vanlegvis stum, men vokalen føre lyder ofte som i alfabetet: *take* (teik), *white* (wait), *knife* (naif)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Bokstavane sh blir uttalte som norsk sj i «sjø»: *show* (sjåo), *sharp* (sja:p)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Bokstavane ow kan lyde på to måtar: *show* (sjåo), men *down* (daon)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatikk",
+   "groups": [
+    {
+     "title": "1. Direkte objekt",
+     "id": "g-tp",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "På engelsk endrar verken substantivet eller artikkelen seg når ordet er objekt, akkurat som på norsk: pennen er svart, eg tek pennen. Objektet kjenner ein att på plassen: det står etter verbet."
+      },
+      {
+       "id": "g1.2",
+       "en": "The pen is black.",
+       "lv": "Pennen er svart."
+      },
+      {
+       "id": "g1.3",
+       "en": "Paul takes the pen.",
+       "lv": "Paul tek pennen."
+      },
+      {
+       "id": "g1.4",
+       "en": "The girl puts down the knife.",
+       "lv": "Jenta legg frå seg kniven."
+      }
+     ]
+    },
+    {
+     "title": "2. *take* — ta",
+     "id": "g-take",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Etter *he* og *she* legg ein til -s. Framfor -ing fell den siste e-en bort: *take* → *taking*."
+      },
+      {
+       "id": "g2.1",
+       "en": "I take",
+       "lv": "eg tek"
+      },
+      {
+       "id": "g2.2",
+       "en": "you take",
+       "lv": "du tek"
+      },
+      {
+       "id": "g2.3",
+       "en": "he / she takes",
+       "lv": "han / ho tek"
+      },
+      {
+       "id": "g2.4",
+       "en": "we take",
+       "lv": "vi tek"
+      },
+      {
+       "id": "g2.5",
+       "en": "you take",
+       "lv": "de tek"
+      },
+      {
+       "id": "g2.6",
+       "en": "they take",
+       "lv": "dei tek"
+      },
+      {
+       "id": "g2.7",
+       "lv": "Når ein fortel korleis handlingar følgjer etter kvarandre, brukar ein desse formene: *Paul comes and takes a pen.* Når ein spør kva som skjer akkurat no, brukar ein -ing: *What are you taking?*"
+      }
+     ]
+    },
+    {
+     "title": "3. Pronomen",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "he",
+       "lv": "han (mann eller gut)"
+      },
+      {
+       "id": "g3.2",
+       "en": "she",
+       "lv": "ho (kvinne eller jente)"
+      },
+      {
+       "id": "g3.3",
+       "en": "it",
+       "lv": "han, ho, det (om ting)"
+      },
+      {
+       "id": "g3.4",
+       "en": "they",
+       "lv": "dei (menneske og ting)"
+      },
+      {
+       "id": "g3.5",
+       "lv": "Om éin ting seier ein *it*, om fleire *they*, og dette ordet kan ikkje utelatast: *What is the book like? It is small.* — Korleis er boka? Ho er lita."
+      }
+     ]
+    },
+    {
+     "title": "4. *go out* — gå ut",
+     "id": "g-goout",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Dette verbet er sett saman av to ord. Berre det første endrar seg: *goes out*."
+      },
+      {
+       "id": "g4.1",
+       "en": "I go out",
+       "lv": "eg går ut"
+      },
+      {
+       "id": "g4.2",
+       "en": "you go out",
+       "lv": "du går ut"
+      },
+      {
+       "id": "g4.3",
+       "en": "he / she goes out",
+       "lv": "han / ho går ut"
+      },
+      {
+       "id": "g4.4",
+       "en": "we go out",
+       "lv": "vi går ut"
+      },
+      {
+       "id": "g4.5",
+       "en": "you go out",
+       "lv": "de går ut"
+      },
+      {
+       "id": "g4.6",
+       "en": "they go out",
+       "lv": "dei går ut"
+      },
+      {
+       "id": "g4.7",
+       "lv": "Slik er det også med *put down* — leggje frå seg. Ein kan seie *put down the pencil* og *put the pencil down*. Framfor -ing skriv ein to t-ar: *putting*."
+      }
+     ]
+    },
+    {
+     "title": "5. Adjektiv",
+     "id": "g-ipv",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "På engelsk endrar ikkje adjektivet seg etter kjønn eller tal, slik det gjer på norsk (liten, lita, lite, små)."
+      },
+      {
+       "id": "g5.2",
+       "en": "the pen is small",
+       "lv": "pennen er liten"
+      },
+      {
+       "id": "g5.3",
+       "en": "the girl is small",
+       "lv": "jenta er lita"
+      },
+      {
+       "id": "g5.4",
+       "en": "the knife is small",
+       "lv": "kniven er liten"
+      },
+      {
+       "id": "g5.5",
+       "en": "the knives are small",
+       "lv": "knivane er små"
+      },
+      {
+       "id": "g5.6",
+       "lv": "Adjektivet endrar seg heller ikkje framfor substantivet: *a small book, small books* — ei lita bok, små bøker."
+      }
+     ]
+    },
+    {
+     "title": "6. Nekting med *not*",
+     "id": "g-no",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Også med adjektiv set ein *not* rett etter *is* eller *are*."
+      },
+      {
+       "id": "g6.2",
+       "en": "The pen is not white.",
+       "lv": "Pennen er ikkje kvit."
+      },
+      {
+       "id": "g6.3",
+       "en": "The knife is not sharp.",
+       "lv": "Kniven er ikkje kvass."
+      }
+     ]
+    },
+    {
+     "title": "7. *What is … like?*",
+     "id": "g-like",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Spørsmålet «korleis er …?» heiter på engelsk *What is … like?* Ordet *like* står sist: *What is the knife like?* — Korleis er kniven? I svaret er *like* ikkje med: *The knife is sharp.*"
+      }
+     ]
+    },
+    {
+     "title": "8. Liten — *small* og *little*",
+     "id": "g-little",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Engelsk har to vanlege ord for «liten». Når ein vil seie at noko er lite og gjerne litt søtt, set ein oftast *little* framfor substantivet: *a little table* — eit lite bord, *a little girl* — ei lita jente."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Omset",
+   "intro": "Sei det på engelsk. På kortet ser du svaret etterpå.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Jenta tek ein penn.",
+       "en": "The girl is taking a pen.",
+       "also": [
+        "The girl takes a pen.",
+        "The girl is taking the pen.",
+        "The girl takes the pen."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Pennen er ikkje kvit, han er svart.",
+       "en": "The pen is not white; it is black.",
+       "also": [
+        "The pen isn't white; it's black."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Paul tek ein blyant.",
+       "en": "Paul is taking a pencil.",
+       "also": [
+        "Paul takes a pencil.",
+        "Paul is taking the pencil.",
+        "Paul takes the pencil."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Korleis er blyanten?",
+       "en": "What is the pencil like?",
+       "also": [
+        "What's the pencil like?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Er blyanten spiss?",
+       "en": "Is the pencil sharp?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Tek han ein kniv?",
+       "en": "Is he taking a knife?",
+       "also": [
+        "Is he taking the knife?",
+        "Does he take a knife?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Nei, han tek ein blyant.",
+       "en": "No, he is taking a pencil.",
+       "also": [
+        "No, he's taking a pencil.",
+        "No, he is taking the pencil.",
+        "No, he's taking the pencil."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Han legg frå seg blyanten.",
+       "en": "He is putting down the pencil.",
+       "also": [
+        "He is putting the pencil down.",
+        "He's putting down the pencil.",
+        "He puts down the pencil.",
+        "He's putting the pencil down.",
+        "He puts the pencil down."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Er kniven sløv?",
+       "en": "Is the knife blunt?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Nei, han er kvass.",
+       "en": "No, it is sharp.",
+       "also": [
+        "No, it's sharp."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kva gjer jenta?",
+       "en": "What is the girl doing?",
+       "also": [
+        "What's the girl doing?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Ho går ut og arbeider.",
+       "en": "She is going out and working.",
+       "also": [
+        "She's going out and working.",
+        "She goes out and works.",
+        "She goes outside and works."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Kva viser Helen fram?",
+       "en": "What is Helen showing?",
+       "also": [
+        "What's Helen showing?",
+        "What does Helen show?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Helen viser fram ei bok.",
+       "en": "Helen is showing a book.",
+       "also": [
+        "Helen shows a book.",
+        "Helen is showing the book.",
+        "Helen shows the book."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Korleis er boka?",
+       "en": "What is the book like?",
+       "also": [
+        "What's the book like?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Boka er lita.",
+       "en": "The book is small."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

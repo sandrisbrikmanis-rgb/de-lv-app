@@ -1,0 +1,717 @@
+{
+ "id": "pageVerbs",
+ "title": "Grunnlaget for verba",
+ "subtitle": "come, comes, coming; verba frå leksjon 1 og 2",
+ "intro": "Verba frå leksjon 1 og 2 og formene deira i presens.",
+ "sections": [
+  {
+   "key": "formas",
+   "title": "Dei tre viktigaste formene",
+   "groups": [
+    {
+     "title": "Grunnforma, -s og -ing",
+     "items": [
+      {
+       "id": "r.0",
+       "lv": "Det engelske verbet har få former i presens: grunnforma, forma med -s og forma med -ing."
+      },
+      {
+       "id": "r.1",
+       "en": "I sing, you sing, we sing, they sing",
+       "lv": "grunnforma — for nesten alle personar"
+      },
+      {
+       "id": "r.2",
+       "en": "he sings, she sings, it sings",
+       "lv": "forma med -s — berre etter *he*, *she* og *it*"
+      },
+      {
+       "id": "r.3",
+       "en": "I am singing",
+       "lv": "forma med -ing — saman med *am*, *is* eller *are* om det som skjer akkurat no"
+      },
+      {
+       "id": "r.4",
+       "lv": "Nokre ord får -es: *go* → *goes*, *do* → *does*. Ein uttalar *goes* (gåoz), men *does* (daz)."
+      },
+      {
+       "id": "r.5",
+       "lv": "Etter andre verb og i ordlister står ofte *to* framfor grunnforma: *to sing* — syngje. I ordboka leitar du utan *to*."
+      }
+     ]
+    },
+    {
+     "title": "*be* — vere",
+     "id": "g-be",
+     "items": [
+      {
+       "id": "be.0",
+       "lv": "Berre verbet *be* har tre ulike former i presens: *am*, *is*, *are*. Dei må ein lære."
+      },
+      {
+       "id": "be.1",
+       "en": "I am",
+       "lv": "eg er"
+      },
+      {
+       "id": "be.2",
+       "en": "you are",
+       "lv": "du er"
+      },
+      {
+       "id": "be.3",
+       "en": "he / she / it is",
+       "lv": "han / ho / det er"
+      },
+      {
+       "id": "be.4",
+       "en": "we are",
+       "lv": "vi er"
+      },
+      {
+       "id": "be.5",
+       "en": "you are",
+       "lv": "de er"
+      },
+      {
+       "id": "be.6",
+       "en": "they are",
+       "lv": "dei er"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l1",
+   "title": "Verba frå leksjon 1",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v1.1",
+       "en": "come",
+       "lv": "kome",
+       "ipa": "kam"
+      },
+      {
+       "id": "v1.2",
+       "en": "go",
+       "lv": "gå",
+       "ipa": "gåo"
+      },
+      {
+       "id": "v1.3",
+       "en": "stand",
+       "lv": "stå",
+       "ipa": "stænd"
+      },
+      {
+       "id": "v1.4",
+       "en": "sing",
+       "lv": "syngje",
+       "ipa": "sing"
+      }
+     ]
+    },
+    {
+     "title": "*come*",
+     "id": "g-come",
+     "items": [
+      {
+       "id": "come.1",
+       "en": "I come",
+       "lv": "eg kjem"
+      },
+      {
+       "id": "come.2",
+       "en": "you come",
+       "lv": "du kjem"
+      },
+      {
+       "id": "come.3",
+       "en": "he / she comes",
+       "lv": "han / ho kjem"
+      },
+      {
+       "id": "come.4",
+       "en": "we come",
+       "lv": "vi kjem"
+      },
+      {
+       "id": "come.5",
+       "en": "you come",
+       "lv": "de kjem"
+      },
+      {
+       "id": "come.6",
+       "en": "they come",
+       "lv": "dei kjem"
+      }
+     ]
+    },
+    {
+     "title": "*go*",
+     "id": "g-go",
+     "items": [
+      {
+       "id": "go.1",
+       "en": "I go",
+       "lv": "eg går"
+      },
+      {
+       "id": "go.2",
+       "en": "you go",
+       "lv": "du går"
+      },
+      {
+       "id": "go.3",
+       "en": "he / she goes",
+       "lv": "han / ho går"
+      },
+      {
+       "id": "go.4",
+       "en": "we go",
+       "lv": "vi går"
+      },
+      {
+       "id": "go.5",
+       "en": "you go",
+       "lv": "de går"
+      },
+      {
+       "id": "go.6",
+       "en": "they go",
+       "lv": "dei går"
+      }
+     ]
+    },
+    {
+     "title": "*stand*",
+     "id": "g-stand",
+     "items": [
+      {
+       "id": "stand.1",
+       "en": "I stand",
+       "lv": "eg står"
+      },
+      {
+       "id": "stand.2",
+       "en": "you stand",
+       "lv": "du står"
+      },
+      {
+       "id": "stand.3",
+       "en": "he / she stands",
+       "lv": "han / ho står"
+      },
+      {
+       "id": "stand.4",
+       "en": "we stand",
+       "lv": "vi står"
+      },
+      {
+       "id": "stand.5",
+       "en": "you stand",
+       "lv": "de står"
+      },
+      {
+       "id": "stand.6",
+       "en": "they stand",
+       "lv": "dei står"
+      }
+     ]
+    },
+    {
+     "title": "*sing*",
+     "id": "g-sing",
+     "items": [
+      {
+       "id": "sing.1",
+       "en": "I sing",
+       "lv": "eg syng"
+      },
+      {
+       "id": "sing.2",
+       "en": "you sing",
+       "lv": "du syng"
+      },
+      {
+       "id": "sing.3",
+       "en": "he / she sings",
+       "lv": "han / ho syng"
+      },
+      {
+       "id": "sing.4",
+       "en": "we sing",
+       "lv": "vi syng"
+      },
+      {
+       "id": "sing.5",
+       "en": "you sing",
+       "lv": "de syng"
+      },
+      {
+       "id": "sing.6",
+       "en": "they sing",
+       "lv": "dei syng"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Verba frå leksjon 2",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v2.1",
+       "en": "play",
+       "lv": "leike; spele",
+       "ipa": "plei"
+      },
+      {
+       "id": "v2.2",
+       "en": "work",
+       "lv": "arbeide",
+       "ipa": "wø:k"
+      },
+      {
+       "id": "v2.3",
+       "en": "ask",
+       "lv": "spørje",
+       "ipa": "a:sk"
+      },
+      {
+       "id": "v2.4",
+       "en": "answer",
+       "lv": "svare",
+       "ipa": "A:Nsa"
+      },
+      {
+       "id": "v2.5",
+       "en": "do sums",
+       "lv": "rekne",
+       "ipa": "do: samz"
+      },
+      {
+       "id": "v2.6",
+       "en": "draw",
+       "lv": "teikne",
+       "ipa": "drå:"
+      },
+      {
+       "id": "v2.7",
+       "en": "do",
+       "lv": "gjere",
+       "ipa": "do:"
+      }
+     ]
+    },
+    {
+     "title": "*play*",
+     "id": "g-play",
+     "items": [
+      {
+       "id": "play.1",
+       "en": "I play",
+       "lv": "eg leikar"
+      },
+      {
+       "id": "play.2",
+       "en": "you play",
+       "lv": "du leikar"
+      },
+      {
+       "id": "play.3",
+       "en": "he / she plays",
+       "lv": "han / ho leikar"
+      },
+      {
+       "id": "play.4",
+       "en": "we play",
+       "lv": "vi leikar"
+      },
+      {
+       "id": "play.5",
+       "en": "you play",
+       "lv": "de leikar"
+      },
+      {
+       "id": "play.6",
+       "en": "they play",
+       "lv": "dei leikar"
+      }
+     ]
+    },
+    {
+     "title": "*work*",
+     "id": "g-work",
+     "items": [
+      {
+       "id": "work.1",
+       "en": "I work",
+       "lv": "eg arbeider"
+      },
+      {
+       "id": "work.2",
+       "en": "you work",
+       "lv": "du arbeider"
+      },
+      {
+       "id": "work.3",
+       "en": "he / she works",
+       "lv": "han / ho arbeider"
+      },
+      {
+       "id": "work.4",
+       "en": "we work",
+       "lv": "vi arbeider"
+      },
+      {
+       "id": "work.5",
+       "en": "you work",
+       "lv": "de arbeider"
+      },
+      {
+       "id": "work.6",
+       "en": "they work",
+       "lv": "dei arbeider"
+      }
+     ]
+    },
+    {
+     "title": "*ask*",
+     "id": "g-ask",
+     "items": [
+      {
+       "id": "ask.1",
+       "en": "I ask",
+       "lv": "eg spør"
+      },
+      {
+       "id": "ask.2",
+       "en": "you ask",
+       "lv": "du spør"
+      },
+      {
+       "id": "ask.3",
+       "en": "he / she asks",
+       "lv": "han / ho spør"
+      },
+      {
+       "id": "ask.4",
+       "en": "we ask",
+       "lv": "vi spør"
+      },
+      {
+       "id": "ask.5",
+       "en": "you ask",
+       "lv": "de spør"
+      },
+      {
+       "id": "ask.6",
+       "en": "they ask",
+       "lv": "dei spør"
+      }
+     ]
+    },
+    {
+     "title": "*answer*",
+     "id": "g-answer",
+     "items": [
+      {
+       "id": "answer.1",
+       "en": "I answer",
+       "lv": "eg svarar"
+      },
+      {
+       "id": "answer.2",
+       "en": "you answer",
+       "lv": "du svarar"
+      },
+      {
+       "id": "answer.3",
+       "en": "he / she answers",
+       "lv": "han / ho svarar"
+      },
+      {
+       "id": "answer.4",
+       "en": "we answer",
+       "lv": "vi svarar"
+      },
+      {
+       "id": "answer.5",
+       "en": "you answer",
+       "lv": "de svarar"
+      },
+      {
+       "id": "answer.6",
+       "en": "they answer",
+       "lv": "dei svarar"
+      }
+     ]
+    },
+    {
+     "title": "*do sums*",
+     "id": "g-sums",
+     "items": [
+      {
+       "id": "sums.1",
+       "en": "I do sums",
+       "lv": "eg reknar"
+      },
+      {
+       "id": "sums.2",
+       "en": "you do sums",
+       "lv": "du reknar"
+      },
+      {
+       "id": "sums.3",
+       "en": "he / she does sums",
+       "lv": "han / ho reknar"
+      },
+      {
+       "id": "sums.4",
+       "en": "we do sums",
+       "lv": "vi reknar"
+      },
+      {
+       "id": "sums.5",
+       "en": "you do sums",
+       "lv": "de reknar"
+      },
+      {
+       "id": "sums.6",
+       "en": "they do sums",
+       "lv": "dei reknar"
+      }
+     ]
+    },
+    {
+     "title": "*draw*",
+     "id": "g-draw",
+     "items": [
+      {
+       "id": "draw.1",
+       "en": "I draw",
+       "lv": "eg teiknar"
+      },
+      {
+       "id": "draw.2",
+       "en": "you draw",
+       "lv": "du teiknar"
+      },
+      {
+       "id": "draw.3",
+       "en": "he / she draws",
+       "lv": "han / ho teiknar"
+      },
+      {
+       "id": "draw.4",
+       "en": "we draw",
+       "lv": "vi teiknar"
+      },
+      {
+       "id": "draw.5",
+       "en": "you draw",
+       "lv": "de teiknar"
+      },
+      {
+       "id": "draw.6",
+       "en": "they draw",
+       "lv": "dei teiknar"
+      }
+     ]
+    },
+    {
+     "title": "*do*",
+     "id": "g-do",
+     "items": [
+      {
+       "id": "do.1",
+       "en": "I do",
+       "lv": "eg gjer"
+      },
+      {
+       "id": "do.2",
+       "en": "you do",
+       "lv": "du gjer"
+      },
+      {
+       "id": "do.3",
+       "en": "he / she does",
+       "lv": "han / ho gjer"
+      },
+      {
+       "id": "do.4",
+       "en": "we do",
+       "lv": "vi gjer"
+      },
+      {
+       "id": "do.5",
+       "en": "you do",
+       "lv": "de gjer"
+      },
+      {
+       "id": "do.6",
+       "en": "they do",
+       "lv": "dei gjer"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ing",
+   "title": "Kva skjer akkurat no?",
+   "groups": [
+    {
+     "title": "*play* med -ing",
+     "id": "g-ing",
+     "items": [
+      {
+       "id": "i.0",
+       "lv": "Om det som skjer i denne augneblinken, seier ein *am*, *is* eller *are* + verbet med -ing. På norsk brukar vi den same presensforma."
+      },
+      {
+       "id": "i.1",
+       "en": "I am playing",
+       "lv": "eg leikar (no)"
+      },
+      {
+       "id": "i.2",
+       "en": "you are playing",
+       "lv": "du leikar (no)"
+      },
+      {
+       "id": "i.3",
+       "en": "he / she is playing",
+       "lv": "han / ho leikar (no)"
+      },
+      {
+       "id": "i.4",
+       "en": "we are playing",
+       "lv": "vi leikar (no)"
+      },
+      {
+       "id": "i.5",
+       "en": "you are playing",
+       "lv": "de leikar (no)"
+      },
+      {
+       "id": "i.6",
+       "en": "they are playing",
+       "lv": "dei leikar (no)"
+      }
+     ]
+    },
+    {
+     "title": "Alle verba frå leksjon 1 og 2 med -ing",
+     "items": [
+      {
+       "id": "i2.1",
+       "en": "coming, going, standing, singing",
+       "lv": "kome, gå, stå, syngje"
+      },
+      {
+       "id": "i2.2",
+       "en": "playing, working, asking, answering",
+       "lv": "leike, arbeide, spørje, svare"
+      },
+      {
+       "id": "i2.3",
+       "en": "doing sums, drawing, doing",
+       "lv": "rekne, teikne, gjere"
+      },
+      {
+       "id": "i2.4",
+       "lv": "Stum e i slutten av ordet fell bort framfor -ing: *come* → *coming*. Men: *be* → *being*, *see* → *seeing*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pagatne",
+   "title": "Fortidsformer",
+   "groups": [
+    {
+     "title": "Uregelrette",
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "I ordboka har eit uregelrett verb tre former: grunnforma, preteritum og perfektum partisipp. Dei må ein lære saman, men i dei første leksjonane trengst dei ikkje enno."
+      },
+      {
+       "id": "p.1",
+       "en": "come — came — come",
+       "lv": "kome"
+      },
+      {
+       "id": "p.2",
+       "en": "go — went — gone",
+       "lv": "gå"
+      },
+      {
+       "id": "p.3",
+       "en": "stand — stood — stood",
+       "lv": "stå"
+      },
+      {
+       "id": "p.4",
+       "en": "sing — sang — sung",
+       "lv": "syngje"
+      },
+      {
+       "id": "p.5",
+       "en": "draw — drew — drawn",
+       "lv": "teikne"
+      },
+      {
+       "id": "p.6",
+       "en": "do — did — done",
+       "lv": "gjere"
+      },
+      {
+       "id": "p.7",
+       "en": "be — was / were — been",
+       "lv": "vere"
+      }
+     ]
+    },
+    {
+     "title": "Regelrette",
+     "items": [
+      {
+       "id": "p2.0",
+       "lv": "Eit regelrett verb får -ed i fortid, og begge fortidsformene er like."
+      },
+      {
+       "id": "p2.1",
+       "en": "play — played — played",
+       "lv": "leike, spele"
+      },
+      {
+       "id": "p2.2",
+       "en": "work — worked — worked",
+       "lv": "arbeide"
+      },
+      {
+       "id": "p2.3",
+       "en": "ask — asked — asked",
+       "lv": "spørje"
+      },
+      {
+       "id": "p2.4",
+       "en": "answer — answered — answered",
+       "lv": "svare"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,837 @@
+{
+ "id": "lesson11",
+ "title": "Leksjon 11",
+ "subtitle": "have, not any / no, eige og samansette substantiv",
+ "intro": "Ellevte leksjon: have, nekting med not any og no, å uttrykkje eige, samansette substantiv og ordstilling med because.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogar / setningar",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I have a brother.",
+       "lv": "Eg har ein bror."
+      },
+      {
+       "id": "d.2",
+       "en": "You have a brother.",
+       "lv": "Du har ein bror."
+      },
+      {
+       "id": "d.3",
+       "en": "He has a brother.",
+       "lv": "Han har ein bror."
+      },
+      {
+       "id": "d.4",
+       "en": "She has a brother.",
+       "lv": "Ho har ein bror."
+      },
+      {
+       "id": "d.5",
+       "en": "The child has a brother.",
+       "lv": "Barnet har ein bror."
+      },
+      {
+       "id": "d.6",
+       "en": "We have a brother.",
+       "lv": "Vi har ein bror."
+      },
+      {
+       "id": "d.7",
+       "en": "You have a brother.",
+       "lv": "De har ein bror."
+      },
+      {
+       "id": "d.8",
+       "en": "They have a brother.",
+       "lv": "Dei har ein bror."
+      },
+      {
+       "id": "d.9",
+       "en": "I do not have any brothers.",
+       "lv": "Eg har ingen brør."
+      },
+      {
+       "id": "d.10",
+       "en": "You do not have any brothers.",
+       "lv": "Du har ingen brør."
+      },
+      {
+       "id": "d.11",
+       "en": "He does not have any brothers.",
+       "lv": "Han har ingen brør."
+      },
+      {
+       "id": "d.12",
+       "en": "She does not have any brothers.",
+       "lv": "Ho har ingen brør."
+      },
+      {
+       "id": "d.13",
+       "en": "The child does not have any brothers.",
+       "lv": "Barnet har ingen brør."
+      },
+      {
+       "id": "d.14",
+       "en": "We do not have any brothers.",
+       "lv": "Vi har ingen brør."
+      },
+      {
+       "id": "d.15",
+       "en": "You do not have any brothers.",
+       "lv": "De har ingen brør."
+      },
+      {
+       "id": "d.16",
+       "en": "They do not have any brothers.",
+       "lv": "Dei har ingen brør."
+      },
+      {
+       "id": "d.17",
+       "en": "I have a room.",
+       "lv": "Eg har eit rom."
+      },
+      {
+       "id": "d.18",
+       "en": "The room is not big, but it is bright and warm.",
+       "lv": "Rommet er ikkje stort, men det er lyst og varmt."
+      },
+      {
+       "id": "d.19",
+       "en": "The room has a window.",
+       "lv": "Rommet har eit vindauge."
+      },
+      {
+       "id": "d.20",
+       "en": "The window is wide.",
+       "lv": "Vindauget er breitt."
+      },
+      {
+       "id": "d.21",
+       "en": "You have a desk.",
+       "lv": "Du har eit skrivebord."
+      },
+      {
+       "id": "d.22",
+       "en": "There are three books there.",
+       "lv": "Der ligg det tre bøker."
+      },
+      {
+       "id": "d.23",
+       "en": "Anna has a pen, a pencil and a rubber.",
+       "lv": "Anna har ein penn, ein blyant og eit viskelêr."
+      },
+      {
+       "id": "d.24",
+       "en": "Anna is writing and asks, “Frank, are you writing too?”",
+       "lv": "Anna skriv og spør: «Frank, skriv du også?»"
+      },
+      {
+       "id": "d.25",
+       "en": "Frank answers, “I cannot write. I do not have an exercise book, a pencil or a rubber.”",
+       "lv": "Frank svarar: «Eg kan ikkje skrive. Eg har verken skrivebok, blyant eller viskelêr.»"
+      },
+      {
+       "id": "d.26",
+       "en": "Anna says, “Take this exercise book and this pencil. We will work together.”",
+       "lv": "Anna seier: «Ta denne skriveboka og denne blyanten. Vi skal arbeide saman.»"
+      },
+      {
+       "id": "d.27",
+       "en": "Anna and Frank often work together.",
+       "lv": "Anna og Frank arbeider ofte saman."
+      },
+      {
+       "id": "d.28",
+       "en": "They are friends.",
+       "lv": "Dei er vener."
+      },
+      {
+       "id": "d.29",
+       "en": "What do you have? I have a wardrobe, a table and two chairs.",
+       "lv": "Kva har du? Eg har eit skap, eit bord og to stolar."
+      },
+      {
+       "id": "d.30",
+       "en": "What do you have? We have a table lamp, a bookshelf and a map.",
+       "lv": "Kva har de? Vi har ei bordlampe, ei bokhylle og eit kart."
+      },
+      {
+       "id": "d.31",
+       "en": "Who is happy?",
+       "lv": "Kven er lykkeleg?"
+      },
+      {
+       "id": "d.32",
+       "en": "I am happy because I have a father and a mother.",
+       "lv": "Eg er lykkeleg, for eg har ein far og ei mor."
+      },
+      {
+       "id": "d.33",
+       "en": "We are happy because we have brothers and sisters.",
+       "lv": "Vi er lykkelege, for vi har brør og systrer."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Ord",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "I have",
+       "lv": "eg har",
+       "ipa": "ai hæv"
+      },
+      {
+       "id": "v.2",
+       "en": "you have",
+       "lv": "du har",
+       "ipa": "jo: hæv"
+      },
+      {
+       "id": "v.3",
+       "en": "he has",
+       "lv": "han har",
+       "ipa": "hi: hæz"
+      },
+      {
+       "id": "v.4",
+       "en": "we have",
+       "lv": "vi har",
+       "ipa": "wi: hæv"
+      },
+      {
+       "id": "v.5",
+       "en": "you have",
+       "lv": "de har",
+       "ipa": "jo: hæv"
+      },
+      {
+       "id": "v.6",
+       "en": "they have",
+       "lv": "dei har",
+       "ipa": "dhei hæv"
+      },
+      {
+       "id": "v.7",
+       "en": "the brother",
+       "lv": "broren",
+       "ipa": "dhe BRAdha"
+      },
+      {
+       "id": "v.8",
+       "en": "the brothers",
+       "lv": "brørne",
+       "ipa": "dhe BRAdhaz"
+      },
+      {
+       "id": "v.9",
+       "en": "the room",
+       "lv": "rommet",
+       "ipa": "dhe ro:m"
+      },
+      {
+       "id": "v.10",
+       "en": "is not",
+       "lv": "er ikkje",
+       "ipa": "iz nåt"
+      },
+      {
+       "id": "v.11",
+       "en": "big",
+       "lv": "stor",
+       "ipa": "big"
+      },
+      {
+       "id": "v.12",
+       "en": "bright",
+       "lv": "lys",
+       "ipa": "brait"
+      },
+      {
+       "id": "v.13",
+       "en": "warm",
+       "lv": "varm",
+       "ipa": "wå:m"
+      },
+      {
+       "id": "v.14",
+       "en": "wide",
+       "lv": "brei",
+       "ipa": "waid"
+      },
+      {
+       "id": "v.15",
+       "en": "the desk",
+       "lv": "skrivebordet",
+       "ipa": "dhe desk"
+      },
+      {
+       "id": "v.16",
+       "en": "there",
+       "lv": "der",
+       "ipa": "dhæa"
+      },
+      {
+       "id": "v.17",
+       "en": "not any",
+       "lv": "ingen, inga, inkje",
+       "ipa": "nåt ENi"
+      },
+      {
+       "id": "v.18",
+       "en": "together",
+       "lv": "saman",
+       "ipa": "teGEdha"
+      },
+      {
+       "id": "v.19",
+       "en": "often",
+       "lv": "ofte",
+       "ipa": "ÅFen"
+      },
+      {
+       "id": "v.20",
+       "en": "the friend",
+       "lv": "venen",
+       "ipa": "dhe frend"
+      },
+      {
+       "id": "v.21",
+       "en": "the friends",
+       "lv": "venene",
+       "ipa": "dhe frendz"
+      },
+      {
+       "id": "v.22",
+       "en": "the wardrobe",
+       "lv": "skapet",
+       "ipa": "dhe WÅ:dråob"
+      },
+      {
+       "id": "v.23",
+       "en": "the chair",
+       "lv": "stolen",
+       "ipa": "dhe tsjæa"
+      },
+      {
+       "id": "v.24",
+       "en": "the chairs",
+       "lv": "stolane",
+       "ipa": "dhe tsjæaz"
+      },
+      {
+       "id": "v.25",
+       "en": "the table lamp",
+       "lv": "bordlampa",
+       "ipa": "dhe TEIBl læmp"
+      },
+      {
+       "id": "v.26",
+       "en": "the bookshelf",
+       "lv": "bokhylla",
+       "ipa": "dhe BOKsjelf"
+      },
+      {
+       "id": "v.27",
+       "en": "the map",
+       "lv": "kartet",
+       "ipa": "dhe mæp"
+      },
+      {
+       "id": "v.28",
+       "en": "the rubber",
+       "lv": "viskelêret",
+       "ipa": "dhe RABa"
+      },
+      {
+       "id": "v.29",
+       "en": "happy",
+       "lv": "lykkeleg",
+       "ipa": "HÆpi"
+      },
+      {
+       "id": "v.30",
+       "en": "because",
+       "lv": "for, fordi",
+       "ipa": "biKÅZ"
+      },
+      {
+       "id": "v.31",
+       "en": "the sister",
+       "lv": "systera",
+       "ipa": "dhe SISta"
+      },
+      {
+       "id": "v.32",
+       "en": "the sisters",
+       "lv": "systrene",
+       "ipa": "dhe SIStaz"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uttale",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Bokstaven h først i ordet er ei lita, mjuk utpusting, som norsk h i «ha»: *have* (hæv), *happy* (HÆpi)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Bokstavane th inne i ordet mellom vokalar blir ofte uttalte med stemme, som dh: *brother* (BRAdha), *together* (teGEdha)."
+      },
+      {
+       "id": "i.3",
+       "lv": "I ordet *friend* blir ie uttalt som ein kort e: (frend). I ordet *often* lèt mange vere å uttale t: (ÅFen). Med t er også rett."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatikk",
+   "groups": [
+    {
+     "title": "*have* — ha, eige",
+     "id": "g-have",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "Med *have* seier ein på engelsk kva nokon har, slik som med «ha» på norsk: eg har, du har, han har osv. Etter *he*, *she* og *it* er forma *has*."
+      },
+      {
+       "id": "g1.1",
+       "en": "I have",
+       "lv": "eg har"
+      },
+      {
+       "id": "g1.2",
+       "en": "you have",
+       "lv": "du har"
+      },
+      {
+       "id": "g1.3",
+       "en": "he / she has",
+       "lv": "han / ho har"
+      },
+      {
+       "id": "g1.4",
+       "en": "we have",
+       "lv": "vi har"
+      },
+      {
+       "id": "g1.5",
+       "en": "you have",
+       "lv": "de har"
+      },
+      {
+       "id": "g1.6",
+       "en": "they have",
+       "lv": "dei har"
+      }
+     ]
+    },
+    {
+     "title": "Den som har noko, er subjekt",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Den som har eller eig noko, er subjekt og står først i setninga, slik som på norsk (eg har, faren har): *I*, *the father*."
+      },
+      {
+       "id": "g2.2",
+       "en": "I have a table.",
+       "lv": "Eg har eit bord."
+      },
+      {
+       "id": "g2.3",
+       "en": "The father has a book.",
+       "lv": "Faren har ei bok."
+      },
+      {
+       "id": "g2.4",
+       "en": "They have a pencil.",
+       "lv": "Dei har ein blyant."
+      }
+     ]
+    },
+    {
+     "title": "Spørsmål og nekting",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Som med andre verb tek ein *do* eller *does* til hjelp. Etter *does* seier ein *have*, ikkje *has*."
+      },
+      {
+       "id": "g3.2",
+       "en": "Do you have a desk?",
+       "lv": "Har du eit skrivebord?"
+      },
+      {
+       "id": "g3.3",
+       "en": "Does he have a desk?",
+       "lv": "Har han eit skrivebord?"
+      },
+      {
+       "id": "g3.4",
+       "en": "He does not have a desk.",
+       "lv": "Han har ikkje noko skrivebord."
+      }
+     ]
+    },
+    {
+     "title": "*have got* — i daglegtale",
+     "id": "g-got",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "I Storbritannia seier ein svært ofte *have got* i samtale. Tydinga er den same: *I have got* = *I have*. Kort: *I've got*, *he's got*."
+      },
+      {
+       "id": "g4.2",
+       "en": "I have got a brother.",
+       "lv": "Eg har ein bror."
+      },
+      {
+       "id": "g4.3",
+       "en": "Have you got a brother?",
+       "lv": "Har du ein bror?"
+      },
+      {
+       "id": "g4.4",
+       "en": "He has not got a brother.",
+       "lv": "Han har ingen bror."
+      }
+     ]
+    },
+    {
+     "title": "*have* — imperativ",
+     "id": "g-pav",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "Have patience!",
+       "lv": "Ver tolmodig! (til éin eller fleire)"
+      },
+      {
+       "id": "g5.2",
+       "en": "Mrs Miller, please have patience!",
+       "lv": "Fru Miller, ver tolmodig, er De snill!"
+      },
+      {
+       "id": "g5.3",
+       "en": "Have a nice day!",
+       "lv": "Ha ein fin dag!"
+      }
+     ]
+    },
+    {
+     "title": "Nekting med *not any* og *no*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "På engelsk nektar ein berre éin gong, slik som på norsk: anten *not ... any* (ikkje nokon) eller *no* (ingen)."
+      },
+      {
+       "id": "g6.2",
+       "en": "I do not have any brothers.",
+       "lv": "Eg har ingen brør."
+      },
+      {
+       "id": "g6.3",
+       "en": "I have no brothers.",
+       "lv": "Eg har ingen brør."
+      },
+      {
+       "id": "g6.4",
+       "lv": "Etter *any* og *no* set ein vanlegvis teljelege ord i fleirtal. Når ein nektar fleire ting, bind ein dei saman med *or*: *I do not have a pen or a pencil.* — Eg har verken penn eller blyant."
+      }
+     ]
+    },
+    {
+     "title": "Ordstilling med *because*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*because* tyder «fordi, for». Etter det endrar ikkje ordstillinga seg. Framfor *because* set ein vanlegvis ikkje komma."
+      },
+      {
+       "id": "g7.2",
+       "en": "I am happy because I have brothers.",
+       "lv": "Eg er lykkeleg, for eg har brør."
+      },
+      {
+       "id": "g7.3",
+       "en": "We are happy because we have sisters.",
+       "lv": "Vi er lykkelege, for vi har systrer."
+      }
+     ]
+    },
+    {
+     "title": "Kven eig det? Endinga *'s*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Eigaren nemner ein først og legg til *'s*. Når ordet står i fleirtal og sluttar på -s, legg ein berre til ein apostrof."
+      },
+      {
+       "id": "g8.2",
+       "en": "Anna's book",
+       "lv": "boka til Anna"
+      },
+      {
+       "id": "g8.3",
+       "en": "the teacher's desk",
+       "lv": "skrivebordet til læraren"
+      },
+      {
+       "id": "g8.4",
+       "en": "the pupils' books",
+       "lv": "bøkene til elevane"
+      }
+     ]
+    },
+    {
+     "title": "Samansette substantiv",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Ein set to substantiv ved sida av kvarandre. Hovudordet er det siste, det første fortel kva slag det er. Nokre samansette ord skriv ein i eitt, andre i to ord. Trykket ligg vanlegvis på det første ordet."
+      },
+      {
+       "id": "g9.2",
+       "en": "the table + the lamp = the table lamp",
+       "lv": "bordlampa"
+      },
+      {
+       "id": "g9.3",
+       "en": "the book + the shelf = the bookshelf",
+       "lv": "bokhylla"
+      },
+      {
+       "id": "g9.4",
+       "en": "the exercise + the book = the exercise book",
+       "lv": "skriveboka"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Omset",
+   "intro": "Sei det på engelsk. På kortet ser du svaret etterpå.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kva har du?",
+       "en": "What do you have?",
+       "also": [
+        "What have you got?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Eg har bøker.",
+       "en": "I have books.",
+       "also": [
+        "I have some books.",
+        "I've got books."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Korleis er bøkene?",
+       "en": "What are the books like?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Bøkene er tjukke.",
+       "en": "The books are thick."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Fru Miller, har De skrivebøker?",
+       "en": "Mrs Miller, do you have any exercise books?",
+       "also": [
+        "Mrs Miller, do you have exercise books?",
+        "Mrs Miller, have you got any exercise books?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Eg har ingen skrivebøker.",
+       "en": "I do not have any exercise books.",
+       "also": [
+        "I don't have any exercise books.",
+        "I have no exercise books.",
+        "I haven't got any exercise books."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Frank har verken blyant eller viskelêr.",
+       "en": "Frank does not have a pencil or a rubber.",
+       "also": [
+        "Frank doesn't have a pencil or a rubber.",
+        "Frank does not have any pencils or rubbers.",
+        "Frank has no pencil and no rubber.",
+        "Frank hasn't got a pencil or a rubber."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Korleis er rommet?",
+       "en": "What is the room like?",
+       "also": [
+        "What's the room like?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Rommet er stort, lyst og varmt.",
+       "en": "The room is big, bright and warm.",
+       "also": [
+        "The room is large, bright and warm."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Har du eit skrivebord?",
+       "en": "Do you have a desk?",
+       "also": [
+        "Have you got a desk?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Ja, eg har eit skrivebord og ei bordlampe.",
+       "en": "Yes, I have a desk and a table lamp.",
+       "also": [
+        "Yes, I've got a desk and a table lamp."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Kva har læraren?",
+       "en": "What does the teacher have?",
+       "also": [
+        "What has the teacher got?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Læraren har mange bøker og ei bokhylle.",
+       "en": "The teacher has many books and a bookshelf.",
+       "also": [
+        "The teacher has a lot of books and a bookshelf."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Kven er lykkeleg?",
+       "en": "Who is happy?",
+       "also": [
+        "Who's happy?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Barnet er lykkeleg, for det har ein far og ei mor.",
+       "en": "The child is happy because he has a father and a mother.",
+       "also": [
+        "The child is happy because she has a father and a mother.",
+        "The child is happy because the child has a father and a mother."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Kva gjer Anna?",
+       "en": "What is Anna doing?",
+       "also": [
+        "What's Anna doing?"
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Ho skriv.",
+       "en": "She is writing.",
+       "also": [
+        "She's writing."
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Skriv Frank også?",
+       "en": "Is Frank writing too?",
+       "also": [
+        "Is Frank also writing?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Nei, Frank skriv ikkje, han teiknar.",
+       "en": "No, Frank is not writing; he is drawing.",
+       "also": [
+        "No, Frank isn't writing; he's drawing."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Står dei?",
+       "en": "Are they standing?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Nei, dei set seg og studerer.",
+       "en": "No, they are sitting down and studying.",
+       "also": [
+        "No, they're sitting down and studying.",
+        "No, they sit down and study."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

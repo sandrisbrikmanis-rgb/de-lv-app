@@ -1,0 +1,567 @@
+{
+ "id": "lesson1",
+ "title": "Leksjon 1",
+ "subtitle": "Verb i presens, gloser, grammatikk og omsetjing",
+ "intro": "Første leksjon: verb i presens, gloser, uttale, grammatikk og omsetjing.",
+ "sections": [
+  {
+   "key": "verbi",
+   "title": "Verb i presens",
+   "intro": "Verb og formene deira i presens.",
+   "groups": [
+    {
+     "title": "*come* — kome",
+     "items": [
+      {
+       "id": "k1.1",
+       "en": "I come",
+       "lv": "eg kjem"
+      },
+      {
+       "id": "k1.2",
+       "en": "you come",
+       "lv": "du kjem"
+      },
+      {
+       "id": "k1.3",
+       "en": "he / she comes",
+       "lv": "han / ho kjem"
+      },
+      {
+       "id": "k1.4",
+       "en": "we come",
+       "lv": "vi kjem"
+      },
+      {
+       "id": "k1.5",
+       "en": "you come",
+       "lv": "de kjem"
+      },
+      {
+       "id": "k1.6",
+       "en": "they come",
+       "lv": "dei kjem"
+      }
+     ]
+    },
+    {
+     "title": "*go* — gå",
+     "items": [
+      {
+       "id": "k2.1",
+       "en": "I go",
+       "lv": "eg går"
+      },
+      {
+       "id": "k2.2",
+       "en": "you go",
+       "lv": "du går"
+      },
+      {
+       "id": "k2.3",
+       "en": "he / she goes",
+       "lv": "han / ho går"
+      },
+      {
+       "id": "k2.4",
+       "en": "we go",
+       "lv": "vi går"
+      },
+      {
+       "id": "k2.5",
+       "en": "you go",
+       "lv": "de går"
+      },
+      {
+       "id": "k2.6",
+       "en": "they go",
+       "lv": "dei går"
+      }
+     ]
+    },
+    {
+     "title": "*stand* — stå",
+     "items": [
+      {
+       "id": "k3.1",
+       "en": "I stand",
+       "lv": "eg står"
+      },
+      {
+       "id": "k3.2",
+       "en": "you stand",
+       "lv": "du står"
+      },
+      {
+       "id": "k3.3",
+       "en": "he / she stands",
+       "lv": "han / ho står"
+      },
+      {
+       "id": "k3.4",
+       "en": "we stand",
+       "lv": "vi står"
+      },
+      {
+       "id": "k3.5",
+       "en": "you stand",
+       "lv": "de står"
+      },
+      {
+       "id": "k3.6",
+       "en": "they stand",
+       "lv": "dei står"
+      }
+     ]
+    },
+    {
+     "title": "*sing* — syngje",
+     "items": [
+      {
+       "id": "k4.1",
+       "en": "I sing",
+       "lv": "eg syng"
+      },
+      {
+       "id": "k4.2",
+       "en": "you sing",
+       "lv": "du syng"
+      },
+      {
+       "id": "k4.3",
+       "en": "he / she sings",
+       "lv": "han / ho syng"
+      },
+      {
+       "id": "k4.4",
+       "en": "we sing",
+       "lv": "vi syng"
+      },
+      {
+       "id": "k4.5",
+       "en": "you sing",
+       "lv": "de syng"
+      },
+      {
+       "id": "k4.6",
+       "en": "they sing",
+       "lv": "dei syng"
+      }
+     ]
+    },
+    {
+     "title": "Døme",
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Om det som skjer akkurat no, brukar ein på engelsk *am*, *is* eller *are* og verbet med -ing. Forklaringa står i delen «Grammatikk»."
+      },
+      {
+       "id": "p.1",
+       "en": "Are you standing? Yes, I am standing.",
+       "lv": "Står du? Ja, eg står."
+      },
+      {
+       "id": "p.2",
+       "en": "Is Albert standing? Yes, he is standing.",
+       "lv": "Står Albert? Ja, han står."
+      },
+      {
+       "id": "p.3",
+       "en": "Is Martha standing? Yes, she is standing.",
+       "lv": "Står Martha? Ja, ho står."
+      },
+      {
+       "id": "p.4",
+       "en": "Who is coming and singing? Albert and Martha are coming and singing.",
+       "lv": "Kven kjem og syng? Albert og Martha kjem og syng."
+      },
+      {
+       "id": "p.5",
+       "en": "Are you going? Yes, we are going.",
+       "lv": "Går de? Ja, vi går."
+      },
+      {
+       "id": "p.6",
+       "en": "Who is standing and singing? Albert and Martha are standing and singing.",
+       "lv": "Kven står og syng? Albert og Martha står og syng."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Gloser",
+   "intro": "I parentes står den omtrentlege uttalen av orda, skriven med norske bokstavar. Kolon viser at vokalen føre er lang: a:, i:, o:. Les o som i «sol» og å som i «gå». Teiknet z er ein stemt s, og th og dh er lydar med tungespissen mot dei øvre framtennene: th utan stemme, dh med stemme. Bokstavane k og g er alltid harde, også framfor i. Har ordet fleire stavingar, er stavinga med trykk skriven med store bokstavar. Hugs dette i leksjonane framover også.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "we",
+       "lv": "vi",
+       "ipa": "wi:"
+      },
+      {
+       "id": "v.2",
+       "lv": "Bokstaven w blir uttalt som ein svært kort norsk o (som i «ost») med runda lepper, ikkje som norsk v. I parentesane skriv vi han med w."
+      },
+      {
+       "id": "v.3",
+       "en": "come",
+       "lv": "kome",
+       "ipa": "kam"
+      },
+      {
+       "id": "v.4",
+       "en": "go",
+       "lv": "gå",
+       "ipa": "gåo"
+      },
+      {
+       "id": "v.5",
+       "en": "stand",
+       "lv": "stå",
+       "ipa": "stænd"
+      },
+      {
+       "id": "v.6",
+       "en": "sing",
+       "lv": "syngje",
+       "ipa": "sing"
+      },
+      {
+       "id": "v.7",
+       "en": "you come",
+       "lv": "du kjem",
+       "ipa": "jo: kam"
+      },
+      {
+       "id": "v.8",
+       "en": "he comes",
+       "lv": "han kjem",
+       "ipa": "hi: kamz"
+      },
+      {
+       "id": "v.9",
+       "en": "she comes",
+       "lv": "ho kjem",
+       "ipa": "sji: kamz"
+      },
+      {
+       "id": "v.10",
+       "en": "who?",
+       "lv": "kven?",
+       "ipa": "ho:"
+      },
+      {
+       "id": "v.11",
+       "en": "yes",
+       "lv": "ja",
+       "ipa": "jes"
+      },
+      {
+       "id": "v.12",
+       "en": "and",
+       "lv": "og",
+       "ipa": "ænd"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uttale",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Rett uttale av orda, skriven med norske bokstavar, står i leksjonane."
+      },
+      {
+       "id": "i.2",
+       "lv": "På engelsk skriv ein ofte ord annleis enn ein uttalar dei. Lær difor uttalen saman med ordet: *come* (kam), *who* (ho:)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Teiknet æ i parentesane er ein open æ som i ordet «ærleg»: *stand* (stænd), *and* (ænd)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Bokstavane ng i slutten av eit ord blir uttalte som éin lyd gjennom nasen, som i «song». Ein høyrer ingen eigen g: *sing* (sing), *singing* (SINGing)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatikk",
+   "groups": [
+    {
+     "title": "Infinitiv",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Grunnforma av verbet. På engelsk har ho inga særskild ending. Etter andre verb og i ordlister står ofte *to* framfor."
+      },
+      {
+       "id": "g1.2",
+       "en": "to come, to go, to stand, to sing",
+       "lv": "kome, gå, stå, syngje"
+      }
+     ]
+    },
+    {
+     "title": "Presensendingar",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "I vanleg presens har nesten alle personar grunnforma. Endinga -s kjem berre til når subjektet er *he*, *she*, *it* eller éin person eller ting: *he sings*, *Martha sings*."
+      },
+      {
+       "id": "g2.2",
+       "en": "sing",
+       "lv": "eg syng, du syng, vi syng, de syng, dei syng"
+      },
+      {
+       "id": "g2.3",
+       "en": "sing + s = sings",
+       "lv": "han / ho syng"
+      },
+      {
+       "id": "g2.4",
+       "en": "go + es = goes",
+       "lv": "han / ho går"
+      },
+      {
+       "id": "g2.5",
+       "lv": "Denne presensforma (*I sing*) brukar ein om det som skjer ofte, vanlegvis eller alltid: *Martha sings.* — Martha syng (ho pleier å gjere det)."
+      }
+     ]
+    },
+    {
+     "title": "Kva skjer akkurat no?",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Om det som skjer i denne augneblinken, seier ein *am*, *is* eller *are* + verbet med -ing. På norsk brukar vi den same presensforma i begge tilfella."
+      },
+      {
+       "id": "g3.2",
+       "en": "I am singing",
+       "lv": "eg syng (no)"
+      },
+      {
+       "id": "g3.3",
+       "en": "you are singing",
+       "lv": "du syng (no)"
+      },
+      {
+       "id": "g3.4",
+       "en": "he / she is singing",
+       "lv": "han / ho syng (no)"
+      },
+      {
+       "id": "g3.5",
+       "en": "we are singing",
+       "lv": "vi syng (no)"
+      },
+      {
+       "id": "g3.6",
+       "en": "you are singing",
+       "lv": "de syng (no)"
+      },
+      {
+       "id": "g3.7",
+       "en": "they are singing",
+       "lv": "dei syng (no)"
+      },
+      {
+       "id": "g3.8",
+       "lv": "Den siste e-en i *come* fell bort framfor -ing: *come* → *coming*."
+      },
+      {
+       "id": "g3.9",
+       "lv": "I samtale brukar ein kortformer: *I'm*, *you're*, *he's*, *she's*, *we're*, *they're*."
+      }
+     ]
+    },
+    {
+     "title": "Spørjesetningar",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Når setninga har *am*, *is* eller *are*, set ein dette ordet framfor subjektet i spørsmål."
+      },
+      {
+       "id": "g4.2",
+       "en": "You are coming. Are you coming?",
+       "lv": "Du kjem. Kjem du?"
+      },
+      {
+       "id": "g4.3",
+       "en": "He is singing. Is he singing?",
+       "lv": "Han syng. Syng han?"
+      },
+      {
+       "id": "g4.4",
+       "lv": "I vanleg presens byrjar spørsmålet med *do*, men med *does* når personen er *he* eller *she*. Verbet står då utan -s."
+      },
+      {
+       "id": "g4.5",
+       "en": "You sing. Do you sing?",
+       "lv": "Du syng. Syng du?"
+      },
+      {
+       "id": "g4.6",
+       "en": "He sings. Does he sing?",
+       "lv": "Han syng. Syng han?"
+      },
+      {
+       "id": "g4.7",
+       "lv": "Når ein spør med *who* — kven?, endrar ikkje ordstillinga seg: *Who is singing?* — Kven syng?"
+      }
+     ]
+    },
+    {
+     "title": "Pronomenet kan ikkje utelatast",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "På engelsk må ein alltid ta med personen, slik som på norsk («eg kjem»), for endinga viser han ikkje: *I am coming.*"
+      },
+      {
+       "id": "g5.2",
+       "en": "Are you coming? Yes, I am coming.",
+       "lv": "Kjem du? Ja, eg kjem."
+      }
+     ]
+    },
+    {
+     "title": "Skilnad i person",
+     "items": [
+      {
+       "id": "g6.1",
+       "en": "he comes",
+       "lv": "han kjem"
+      },
+      {
+       "id": "g6.2",
+       "en": "she comes",
+       "lv": "ho kjem"
+      },
+      {
+       "id": "g6.3",
+       "en": "they come",
+       "lv": "dei kjem (om menn og om kvinner)"
+      },
+      {
+       "id": "g6.4",
+       "lv": "*you* tyder både «du», «de» og høfleg «De». Kva som er meint, skjønar ein av situasjonen."
+      },
+      {
+       "id": "g6.5",
+       "lv": "*I* — eg — skriv ein alltid med stor bokstav, også midt i ei setning."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Omset",
+   "intro": "Sei på engelsk kva som skjer akkurat no. På kortet ser du svaret etterpå.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kjem du?",
+       "en": "Are you coming?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ja, eg kjem.",
+       "en": "Yes, I am coming.",
+       "also": [
+        "Yes, I'm coming."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kven syng?",
+       "en": "Who is singing?",
+       "also": [
+        "Who's singing?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Martha syng.",
+       "en": "Martha is singing."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Går dei?",
+       "en": "Are they going?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Ja, dei går.",
+       "en": "Yes, they are going.",
+       "also": [
+        "Yes, they're going."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Står han?",
+       "en": "Is he standing?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Ja, han står.",
+       "en": "Yes, he is standing.",
+       "also": [
+        "Yes, he's standing."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Vi går.",
+       "en": "We are going.",
+       "also": [
+        "We're going."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Går de?",
+       "en": "Are you going?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Albert og Martha kjem og går.",
+       "en": "Albert and Martha are coming and going."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

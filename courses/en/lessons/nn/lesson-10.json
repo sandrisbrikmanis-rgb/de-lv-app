@@ -1,0 +1,780 @@
+{
+ "id": "lesson10",
+ "title": "Leksjon 10",
+ "subtitle": "be, can, helse, alder og yrke",
+ "intro": "Tiande leksjon: be, can, imperativformer, helse, alder og yrke.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogar / setningar",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I am healthy.",
+       "lv": "Eg er frisk."
+      },
+      {
+       "id": "d.2",
+       "en": "You are healthy.",
+       "lv": "Du er frisk."
+      },
+      {
+       "id": "d.3",
+       "en": "He is healthy.",
+       "lv": "Han er frisk."
+      },
+      {
+       "id": "d.4",
+       "en": "She is healthy.",
+       "lv": "Ho er frisk."
+      },
+      {
+       "id": "d.5",
+       "en": "The child is healthy.",
+       "lv": "Barnet er friskt."
+      },
+      {
+       "id": "d.6",
+       "en": "We are healthy.",
+       "lv": "Vi er friske."
+      },
+      {
+       "id": "d.7",
+       "en": "You are healthy.",
+       "lv": "De er friske."
+      },
+      {
+       "id": "d.8",
+       "en": "They are healthy.",
+       "lv": "Dei er friske."
+      },
+      {
+       "id": "d.9",
+       "en": "I can work.",
+       "lv": "Eg kan arbeide."
+      },
+      {
+       "id": "d.10",
+       "en": "You can work.",
+       "lv": "Du kan arbeide."
+      },
+      {
+       "id": "d.11",
+       "en": "He can work.",
+       "lv": "Han kan arbeide."
+      },
+      {
+       "id": "d.12",
+       "en": "She can work.",
+       "lv": "Ho kan arbeide."
+      },
+      {
+       "id": "d.13",
+       "en": "The child can work.",
+       "lv": "Barnet kan arbeide."
+      },
+      {
+       "id": "d.14",
+       "en": "We can work.",
+       "lv": "Vi kan arbeide."
+      },
+      {
+       "id": "d.15",
+       "en": "You can work.",
+       "lv": "De kan arbeide."
+      },
+      {
+       "id": "d.16",
+       "en": "They can work.",
+       "lv": "Dei kan arbeide."
+      },
+      {
+       "id": "d.17",
+       "en": "Oscar, stay healthy!",
+       "lv": "Oscar, hald deg frisk!"
+      },
+      {
+       "id": "d.18",
+       "en": "Oscar and Frank, stay healthy!",
+       "lv": "Oscar og Frank, hald dykk friske!"
+      },
+      {
+       "id": "d.19",
+       "en": "Mrs Miller, stay healthy!",
+       "lv": "Fru Miller, hald Dykk frisk!"
+      },
+      {
+       "id": "d.20",
+       "en": "I am a boy.",
+       "lv": "Eg er ein gut."
+      },
+      {
+       "id": "d.21",
+       "en": "You are a girl.",
+       "lv": "Du er ei jente."
+      },
+      {
+       "id": "d.22",
+       "en": "He is a pupil.",
+       "lv": "Han er elev."
+      },
+      {
+       "id": "d.23",
+       "en": "She is a pupil.",
+       "lv": "Ho er elev."
+      },
+      {
+       "id": "d.24",
+       "en": "What is the teacher? The teacher is a man.",
+       "lv": "Kva er læraren? Læraren er ein mann."
+      },
+      {
+       "id": "d.25",
+       "en": "Who is a man? The teacher is a man.",
+       "lv": "Kven er ein mann? Læraren er ein mann."
+      },
+      {
+       "id": "d.26",
+       "en": "What is the teacher? The teacher is a woman.",
+       "lv": "Kva er læraren? Læraren er ei kvinne."
+      },
+      {
+       "id": "d.27",
+       "en": "Who is a woman? The teacher is a woman.",
+       "lv": "Kven er ei kvinne? Læraren er ei kvinne."
+      },
+      {
+       "id": "d.28",
+       "en": "Who is healthy? I am healthy. We are healthy.",
+       "lv": "Kven er frisk? Eg er frisk. Vi er friske."
+      },
+      {
+       "id": "d.29",
+       "en": "Is Grandfather healthy? No, Grandfather is ill. He cannot work.",
+       "lv": "Er bestefar frisk? Nei, bestefar er sjuk. Han kan ikkje arbeide."
+      },
+      {
+       "id": "d.30",
+       "en": "Grandmother is healthy. She can work.",
+       "lv": "Bestemor er frisk. Ho kan arbeide."
+      },
+      {
+       "id": "d.31",
+       "en": "Jack and Frank, are you healthy? Yes, we are healthy. We can study hard.",
+       "lv": "Jack og Frank, er de friske? Ja, vi er friske. Vi kan studere flittig."
+      },
+      {
+       "id": "d.32",
+       "en": "All the children are healthy. They can study hard.",
+       "lv": "Alle borna er friske. Dei kan studere flittig."
+      },
+      {
+       "id": "d.33",
+       "en": "Adam, how old are you? I am ten years old.",
+       "lv": "Adam, kor gammal er du? Eg er ti år."
+      },
+      {
+       "id": "d.34",
+       "en": "How old is Anna? Anna is eight years old.",
+       "lv": "Kor gammal er Anna? Anna er åtte år."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Ord",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "healthy",
+       "lv": "frisk",
+       "ipa": "HELthi"
+      },
+      {
+       "id": "v.2",
+       "en": "I am healthy",
+       "lv": "eg er frisk",
+       "ipa": "ai æm HELthi"
+      },
+      {
+       "id": "v.3",
+       "en": "you are",
+       "lv": "du er",
+       "ipa": "jo: a:"
+      },
+      {
+       "id": "v.4",
+       "en": "we are",
+       "lv": "vi er",
+       "ipa": "wi: a:"
+      },
+      {
+       "id": "v.5",
+       "en": "you are",
+       "lv": "de er",
+       "ipa": "jo: a:"
+      },
+      {
+       "id": "v.6",
+       "en": "can",
+       "lv": "kunne",
+       "ipa": "kæn"
+      },
+      {
+       "id": "v.7",
+       "en": "I can",
+       "lv": "eg kan",
+       "ipa": "ai kæn"
+      },
+      {
+       "id": "v.8",
+       "en": "you can",
+       "lv": "du kan",
+       "ipa": "jo: kæn"
+      },
+      {
+       "id": "v.9",
+       "en": "he can",
+       "lv": "han kan",
+       "ipa": "hi: kæn"
+      },
+      {
+       "id": "v.10",
+       "en": "we can",
+       "lv": "vi kan",
+       "ipa": "wi: kæn"
+      },
+      {
+       "id": "v.11",
+       "en": "you can",
+       "lv": "de kan",
+       "ipa": "jo: kæn"
+      },
+      {
+       "id": "v.12",
+       "en": "they can",
+       "lv": "dei kan",
+       "ipa": "dhei kæn"
+      },
+      {
+       "id": "v.12a",
+       "en": "he cannot",
+       "lv": "han kan ikkje",
+       "ipa": "hi: KÆnåt"
+      },
+      {
+       "id": "v.13",
+       "en": "stay healthy!",
+       "lv": "hald deg frisk!",
+       "ipa": "stei HELthi"
+      },
+      {
+       "id": "v.14",
+       "en": "stay healthy!",
+       "lv": "hald dykk friske! (til fleire)",
+       "ipa": "stei HELthi"
+      },
+      {
+       "id": "v.15",
+       "en": "stay healthy!",
+       "lv": "hald Dykk frisk! (høfleg)",
+       "ipa": "stei HELthi"
+      },
+      {
+       "id": "v.16",
+       "en": "the boy",
+       "lv": "guten",
+       "ipa": "dhe båi"
+      },
+      {
+       "id": "v.17",
+       "en": "the man",
+       "lv": "mannen",
+       "ipa": "dhe mæn"
+      },
+      {
+       "id": "v.18",
+       "en": "the woman",
+       "lv": "kvinna",
+       "ipa": "dhe WOmen"
+      },
+      {
+       "id": "v.19",
+       "en": "the grandfather",
+       "lv": "bestefaren",
+       "ipa": "dhe GRÆNfa:dha"
+      },
+      {
+       "id": "v.20",
+       "en": "the grandmother",
+       "lv": "bestemora",
+       "ipa": "dhe GRÆNmadha"
+      },
+      {
+       "id": "v.20a",
+       "lv": "Når ein brukar *Grandfather* eller *Grandmother* som namn på ein i sin eigen familie, er det ingen artikkel, og ein skriv ordet med stor bokstav: *Grandfather is old.* — Bestefar er gammal."
+      },
+      {
+       "id": "v.21",
+       "en": "ill",
+       "lv": "sjuk",
+       "ipa": "il"
+      },
+      {
+       "id": "v.22",
+       "en": "hard-working",
+       "lv": "flittig",
+       "ipa": "ha:d WØ:king"
+      },
+      {
+       "id": "v.23",
+       "en": "hard",
+       "lv": "flittig",
+       "ipa": "ha:d"
+      },
+      {
+       "id": "v.24",
+       "en": "study",
+       "lv": "studere, lære",
+       "ipa": "STAdi"
+      },
+      {
+       "id": "v.25",
+       "en": "old",
+       "lv": "gammal",
+       "ipa": "åold"
+      },
+      {
+       "id": "v.26",
+       "en": "the year",
+       "lv": "året",
+       "ipa": "dhe jia"
+      },
+      {
+       "id": "v.27",
+       "en": "the years",
+       "lv": "åra",
+       "ipa": "dhe jiaz"
+      },
+      {
+       "id": "v.28",
+       "en": "how old are you?",
+       "lv": "kor gammal er du?",
+       "ipa": "hao åold a: jo:"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uttale",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Midt i setninga blir *can* uttalt svakt, nesten (ken): *I can work.* Nektinga *can't* blir uttalt tydeleg og langt: (ka:nt)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Bokstavane th har to lydar: ustemt i ordet *healthy* (HELthi) og stemt i ordet *grandfather* (GRÆNfa:dha). Tungespissen er i begge tilfella mot dei øvre framtennene."
+      },
+      {
+       "id": "i.3",
+       "lv": "I ordet *woman* blir bokstaven o uttalt som ein kort norsk o, som i «ost»: (WOmen). Fleirtalet er *women* (WImin) — kvinner."
+      },
+      {
+       "id": "i.4",
+       "lv": "Bokstaven y i slutten av lengre ord blir vanlegvis uttalt som i: *healthy* (HELthi), *study* (STAdi), *very* (VEri)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatikk",
+   "groups": [
+    {
+     "title": "*be* — vere",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Det norske «vere» er på engelsk eitt verb, *be*. Ein brukar det overalt: om kva nokon er, korleis nokon er og kvar nokon er. *be* er uregelrett, så formene må ein lære godt. Verbet kan ikkje utelatast: *He is ill.* — Han er sjuk."
+      }
+     ]
+    },
+    {
+     "title": "*be* — presens",
+     "id": "g-ser",
+     "items": [
+      {
+       "id": "g2.1",
+       "en": "I am",
+       "lv": "eg er"
+      },
+      {
+       "id": "g2.2",
+       "en": "you are",
+       "lv": "du er"
+      },
+      {
+       "id": "g2.3",
+       "en": "he / she is",
+       "lv": "han / ho er"
+      },
+      {
+       "id": "g2.4",
+       "en": "we are",
+       "lv": "vi er"
+      },
+      {
+       "id": "g2.5",
+       "en": "you are",
+       "lv": "de er"
+      },
+      {
+       "id": "g2.6",
+       "en": "they are",
+       "lv": "dei er"
+      }
+     ]
+    },
+    {
+     "title": "*be* — nekting",
+     "id": "g-estar",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Etter *am*, *is* eller *are* set ein *not*. I parentes står kortforma, som ein brukar i samtale."
+      },
+      {
+       "id": "g3.2",
+       "en": "I am not (I'm not)",
+       "lv": "eg er ikkje"
+      },
+      {
+       "id": "g3.3",
+       "en": "you are not (you aren't)",
+       "lv": "du er ikkje"
+      },
+      {
+       "id": "g3.4",
+       "en": "he / she is not (he / she isn't)",
+       "lv": "han / ho er ikkje"
+      },
+      {
+       "id": "g3.5",
+       "en": "we are not (we aren't)",
+       "lv": "vi er ikkje"
+      },
+      {
+       "id": "g3.6",
+       "en": "you are not (you aren't)",
+       "lv": "de er ikkje"
+      },
+      {
+       "id": "g3.7",
+       "en": "they are not (they aren't)",
+       "lv": "dei er ikkje"
+      }
+     ]
+    },
+    {
+     "title": "*be* — imperativ",
+     "id": "g-imp",
+     "items": [
+      {
+       "id": "g4.1",
+       "en": "Be good!",
+       "lv": "Ver snill! (til éin eller fleire)"
+      },
+      {
+       "id": "g4.2",
+       "lv": "Når ein ønskjer nokon god helse, passar verbet *stay* (halde seg, bli verande) godt på engelsk: *Stay healthy!*"
+      }
+     ]
+    },
+    {
+     "title": "*can* — kunne",
+     "id": "g-poder",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "*can* er likt for alle personar: etter *he* og *she* er det inga ending -s. Etter *can* set ein grunnforma av verbet utan *to*."
+      },
+      {
+       "id": "g5.2",
+       "en": "I can",
+       "lv": "eg kan"
+      },
+      {
+       "id": "g5.3",
+       "en": "you can",
+       "lv": "du kan"
+      },
+      {
+       "id": "g5.4",
+       "en": "he / she can",
+       "lv": "han / ho kan"
+      },
+      {
+       "id": "g5.5",
+       "en": "we can",
+       "lv": "vi kan"
+      },
+      {
+       "id": "g5.6",
+       "en": "you can",
+       "lv": "de kan"
+      },
+      {
+       "id": "g5.7",
+       "en": "they can",
+       "lv": "dei kan"
+      },
+      {
+       "id": "g5.8",
+       "lv": "Nektinga er *cannot* (skriv ein i eitt ord), i samtale *can't*. I spørsmål set ein *can* framfor personen, og *do* trengst ikkje."
+      },
+      {
+       "id": "g5.9",
+       "en": "He cannot work. Can he work?",
+       "lv": "Han kan ikkje arbeide. Kan han arbeide?"
+      }
+     ]
+    },
+    {
+     "title": "Alder",
+     "id": "g-age",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Om alder brukar ein på engelsk *be*, ikkje *have*, akkurat som «vere» på norsk: *I am ten years old.* Kort kan ein også seie *I am ten.*"
+      },
+      {
+       "id": "g6.2",
+       "en": "How old are you?",
+       "lv": "Kor gammal er du?"
+      },
+      {
+       "id": "g6.3",
+       "en": "He is one year old.",
+       "lv": "Han er eitt år."
+      }
+     ]
+    },
+    {
+     "title": "Yrke med *a* eller *an*",
+     "id": "g-jobs",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Når ein seier kva yrke nokon har, må det stå *a* eller *an* framfor ordet i eintal. På norsk seier vi berre «ho er lærar». I fleirtal er det ingen artikkel."
+      },
+      {
+       "id": "g7.2",
+       "en": "He is a worker. She is a teacher.",
+       "lv": "Han er arbeidar. Ho er lærar."
+      },
+      {
+       "id": "g7.3",
+       "en": "She is an engineer.",
+       "lv": "Ho er ingeniør."
+      },
+      {
+       "id": "g7.4",
+       "en": "They are bakers.",
+       "lv": "Dei er bakarar."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Omset",
+   "intro": "Sei det på engelsk. På kortet ser du svaret etterpå.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Er du frisk?",
+       "en": "Are you healthy?",
+       "also": [
+        "Are you well?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ja, eg er frisk.",
+       "en": "Yes, I am healthy.",
+       "also": [
+        "Yes, I'm healthy.",
+        "Yes, I am well.",
+        "Yes, I'm well."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Er Paul frisk?",
+       "en": "Is Paul healthy?",
+       "also": [
+        "Is Paul well?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Nei, Paul er ikkje frisk, han er sjuk.",
+       "en": "No, Paul is not healthy; he is ill.",
+       "also": [
+        "No, Paul isn't healthy; he's ill.",
+        "No, Paul is not well; he is ill.",
+        "No, Paul isn't well; he's ill."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Kan han arbeide?",
+       "en": "Can he work?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Nei, han kan ikkje arbeide.",
+       "en": "No, he cannot work.",
+       "also": [
+        "No, he can't work."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Er bestefar gammal?",
+       "en": "Is Grandfather old?",
+       "also": [
+        "Is the grandfather old?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Ja, han er svært gammal.",
+       "en": "Yes, he is very old.",
+       "also": [
+        "Yes, he's very old."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Bestefar og bestemor er svært gamle.",
+       "en": "Grandfather and Grandmother are very old.",
+       "also": [
+        "The grandfather and the grandmother are very old."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Kor gammal er Adam?",
+       "en": "How old is Adam?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Adam er ni år gammal.",
+       "en": "Adam is nine years old.",
+       "also": [
+        "Adam is nine."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Kven er du?",
+       "en": "Who are you?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Eg er ein mann.",
+       "en": "I am a man.",
+       "also": [
+        "I'm a man."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Er han lærar?",
+       "en": "Is he a teacher?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Nei, han er arbeidar.",
+       "en": "No, he is a worker.",
+       "also": [
+        "No, he's a worker."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Kva er læraren?",
+       "en": "What is the teacher?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Læraren er ein mann.",
+       "en": "The teacher is a man."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Kva er læraren? (om ei kvinne)",
+       "en": "What is the teacher?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Læraren er ei kvinne.",
+       "en": "The teacher is a woman."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Kven kan arbeide?",
+       "en": "Who can work?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Vi kan alle arbeide.",
+       "en": "We can all work.",
+       "also": [
+        "We all can work.",
+        "All of us can work."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

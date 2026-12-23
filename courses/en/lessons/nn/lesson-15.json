@@ -1,0 +1,864 @@
+{
+ "id": "lesson15",
+ "title": "Leksjon 15",
+ "subtitle": "should, may, eat, frukt",
+ "intro": "Femtande leksjon: should (burde, plikt), may (få lov til), eat (ete) og ord for frukt.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekst / Lesing",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I should not take the knife because I must not peel the apple.",
+       "lv": "Eg bør ikkje ta kniven, for eg får ikkje lov til å skrelle eplet."
+      },
+      {
+       "id": "d.2",
+       "en": "You should not take the knife because you must not peel the apple.",
+       "lv": "Du bør ikkje ta kniven, for du får ikkje lov til å skrelle eplet."
+      },
+      {
+       "id": "d.3",
+       "en": "He should not take the knife because he must not peel the apple.",
+       "lv": "Han bør ikkje ta kniven, for han får ikkje lov til å skrelle eplet."
+      },
+      {
+       "id": "d.4",
+       "en": "She should not take the knife because she must not peel the apple.",
+       "lv": "Ho bør ikkje ta kniven, for ho får ikkje lov til å skrelle eplet."
+      },
+      {
+       "id": "d.5",
+       "en": "The child should not take the knife because the child must not peel the apple.",
+       "lv": "Barnet bør ikkje ta kniven, for barnet får ikkje lov til å skrelle eplet."
+      },
+      {
+       "id": "d.6",
+       "en": "We should not take the knife because we must not peel the apple.",
+       "lv": "Vi bør ikkje ta kniven, for vi får ikkje lov til å skrelle eplet."
+      },
+      {
+       "id": "d.7",
+       "en": "You should not take the knife because you must not peel the apple.",
+       "lv": "De bør ikkje ta kniven, for de får ikkje lov til å skrelle eplet."
+      },
+      {
+       "id": "d.8",
+       "en": "They should not take the knife because they must not peel the apple.",
+       "lv": "Dei bør ikkje ta kniven, for dei får ikkje lov til å skrelle eplet."
+      },
+      {
+       "id": "d.9",
+       "en": "Fred, do you see the apples over there?",
+       "lv": "Fred, ser du epla der borte?"
+      },
+      {
+       "id": "d.10",
+       "en": "May I take a knife?",
+       "lv": "Får eg lov til å ta ein kniv?"
+      },
+      {
+       "id": "d.11",
+       "en": "Yes, take a knife!",
+       "lv": "Ja, ta ein kniv!"
+      },
+      {
+       "id": "d.12",
+       "en": "What is the boy doing?",
+       "lv": "Kva gjer guten?"
+      },
+      {
+       "id": "d.13",
+       "en": "He is taking a knife.",
+       "lv": "Han tek ein kniv."
+      },
+      {
+       "id": "d.14",
+       "en": "May Jack peel an apple?",
+       "lv": "Får Jack lov til å skrelle eit eple?"
+      },
+      {
+       "id": "d.15",
+       "en": "Yes, he may peel an apple.",
+       "lv": "Ja, han får lov til å skrelle eit eple."
+      },
+      {
+       "id": "d.16",
+       "en": "May Carol and Robert also peel an apple and cut it in half?",
+       "lv": "Får Carol og Robert også lov til å skrelle eit eple og skjere det i to?"
+      },
+      {
+       "id": "d.17",
+       "en": "Yes, they may peel the apple and cut it in half.",
+       "lv": "Ja, dei får lov til å skrelle eplet og skjere det i to."
+      },
+      {
+       "id": "d.18",
+       "en": "What do the children like eating?",
+       "lv": "Kva likar borna å ete?"
+      },
+      {
+       "id": "d.19",
+       "en": "The children like eating apples, pears, plums and cherries.",
+       "lv": "Borna likar å ete eple, pærer, plommer og kirsebær."
+      },
+      {
+       "id": "d.20",
+       "en": "Eat the apple!",
+       "lv": "Et eplet!"
+      },
+      {
+       "id": "d.21",
+       "en": "What is Lucy doing?",
+       "lv": "Kva gjer Lucy?"
+      },
+      {
+       "id": "d.22",
+       "en": "She is eating the apple.",
+       "lv": "Ho et eplet."
+      },
+      {
+       "id": "d.23",
+       "en": "Mrs Miller, please eat an apple too!",
+       "lv": "Fru Miller, ver så snill og et eit eple, De også!"
+      },
+      {
+       "id": "d.24",
+       "en": "Mum, may we eat these pears?",
+       "lv": "Mamma, får vi lov til å ete desse pærene?"
+      },
+      {
+       "id": "d.25",
+       "en": "No, children, you should not eat these pears; they are not ripe, they are unripe.",
+       "lv": "Nei, born, de bør ikkje ete desse pærene; dei er ikkje mogne, dei er umogne."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Gloser",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "should",
+       "lv": "burde (plikt)",
+       "ipa": "sjod"
+      },
+      {
+       "id": "v.2",
+       "en": "I should",
+       "lv": "eg må",
+       "ipa": "ai sjod"
+      },
+      {
+       "id": "v.3",
+       "en": "you should",
+       "lv": "du må",
+       "ipa": "jo: sjod"
+      },
+      {
+       "id": "v.4",
+       "en": "he should",
+       "lv": "han må",
+       "ipa": "hi: sjod"
+      },
+      {
+       "id": "v.5",
+       "en": "she should",
+       "lv": "ho må",
+       "ipa": "sji: sjod"
+      },
+      {
+       "id": "v.6",
+       "en": "we should",
+       "lv": "vi må",
+       "ipa": "wi: sjod"
+      },
+      {
+       "id": "v.7",
+       "en": "you should",
+       "lv": "de må",
+       "ipa": "jo: sjod"
+      },
+      {
+       "id": "v.8",
+       "en": "they should",
+       "lv": "dei bør",
+       "ipa": "dhei sjod"
+      },
+      {
+       "id": "v.9",
+       "en": "may",
+       "lv": "få lov til",
+       "ipa": "mei"
+      },
+      {
+       "id": "v.10",
+       "en": "I may",
+       "lv": "eg får lov",
+       "ipa": "ai mei"
+      },
+      {
+       "id": "v.11",
+       "en": "you may",
+       "lv": "du får lov",
+       "ipa": "jo: mei"
+      },
+      {
+       "id": "v.12",
+       "en": "he may",
+       "lv": "han får lov",
+       "ipa": "hi: mei"
+      },
+      {
+       "id": "v.13",
+       "en": "she may",
+       "lv": "ho får lov",
+       "ipa": "sji: mei"
+      },
+      {
+       "id": "v.14",
+       "en": "we may",
+       "lv": "vi får lov",
+       "ipa": "wi: mei"
+      },
+      {
+       "id": "v.15",
+       "en": "you may",
+       "lv": "de får lov",
+       "ipa": "jo: mei"
+      },
+      {
+       "id": "v.16",
+       "en": "they may",
+       "lv": "dei får lov",
+       "ipa": "dhei mei"
+      },
+      {
+       "id": "v.43",
+       "en": "must not",
+       "lv": "ikkje få lov til",
+       "ipa": "mast nåt"
+      },
+      {
+       "id": "v.17",
+       "en": "not",
+       "lv": "ikkje",
+       "ipa": "nåt"
+      },
+      {
+       "id": "v.18",
+       "en": "the knife",
+       "lv": "kniven",
+       "ipa": "dhe naif"
+      },
+      {
+       "id": "v.19",
+       "en": "the apple",
+       "lv": "eplet",
+       "ipa": "dhi: æpl"
+      },
+      {
+       "id": "v.20",
+       "en": "the apples",
+       "lv": "epla",
+       "ipa": "dhi: æplz"
+      },
+      {
+       "id": "v.21",
+       "en": "peel",
+       "lv": "skrelle",
+       "ipa": "pi:l"
+      },
+      {
+       "id": "v.22",
+       "en": "cut in half",
+       "lv": "skjere i to",
+       "ipa": "kat in ha:f"
+      },
+      {
+       "id": "v.23",
+       "en": "the pear",
+       "lv": "pæra",
+       "ipa": "dhe pæa"
+      },
+      {
+       "id": "v.24",
+       "en": "the pears",
+       "lv": "pærene",
+       "ipa": "dhe pæaz"
+      },
+      {
+       "id": "v.25",
+       "en": "the plum",
+       "lv": "plomma",
+       "ipa": "dhe plam"
+      },
+      {
+       "id": "v.26",
+       "en": "the plums",
+       "lv": "plommene",
+       "ipa": "dhe plamz"
+      },
+      {
+       "id": "v.27",
+       "en": "the cherry",
+       "lv": "kirsebæret",
+       "ipa": "dhe TSJEri"
+      },
+      {
+       "id": "v.28",
+       "en": "the cherries",
+       "lv": "kirsebæra",
+       "ipa": "dhe TSJEriz"
+      },
+      {
+       "id": "v.29",
+       "en": "I like eating",
+       "lv": "eg likar å ete",
+       "ipa": "ai laik I:Ting"
+      },
+      {
+       "id": "v.30",
+       "en": "ripe",
+       "lv": "mogen",
+       "ipa": "raip"
+      },
+      {
+       "id": "v.31",
+       "en": "unripe, not ripe",
+       "lv": "umogen, ikkje mogen",
+       "ipa": "anRAIP, nåt raip"
+      },
+      {
+       "id": "v.32",
+       "en": "take",
+       "lv": "ta",
+       "ipa": "teik"
+      },
+      {
+       "id": "v.33",
+       "en": "I take",
+       "lv": "eg tek",
+       "ipa": "ai teik"
+      },
+      {
+       "id": "v.34",
+       "en": "you take",
+       "lv": "du tek",
+       "ipa": "jo: teik"
+      },
+      {
+       "id": "v.35",
+       "en": "he takes",
+       "lv": "han tek",
+       "ipa": "hi: teiks"
+      },
+      {
+       "id": "v.36",
+       "en": "eat",
+       "lv": "ete",
+       "ipa": "i:t"
+      },
+      {
+       "id": "v.37",
+       "en": "I eat",
+       "lv": "eg et",
+       "ipa": "ai i:t"
+      },
+      {
+       "id": "v.38",
+       "en": "you eat",
+       "lv": "du et",
+       "ipa": "jo: i:t"
+      },
+      {
+       "id": "v.39",
+       "en": "he eats",
+       "lv": "han et",
+       "ipa": "hi: i:ts"
+      },
+      {
+       "id": "v.40",
+       "en": "we eat",
+       "lv": "vi et",
+       "ipa": "wi: i:t"
+      },
+      {
+       "id": "v.41",
+       "en": "you eat",
+       "lv": "de et",
+       "ipa": "jo: i:t"
+      },
+      {
+       "id": "v.42",
+       "en": "they eat",
+       "lv": "dei et",
+       "ipa": "dhei i:t"
+      },
+      {
+       "id": "v.44",
+       "en": "taste",
+       "lv": "smake (om smaken av mat)",
+       "ipa": "teist"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatikk",
+   "groups": [
+    {
+     "title": "*should* — burde (plikt)",
+     "id": "g-should",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "*should* + grunnforma av verbet tyder «bør» og uttrykkjer plikt eller råd: ein bør gjere det fordi det høver seg eller er rett."
+      },
+      {
+       "id": "g1.2",
+       "lv": "Etter *should* står det ikkje *to*: *You should eat.* — Du bør ete."
+      }
+     ]
+    },
+    {
+     "title": "Samanlikning",
+     "id": "g-salid",
+     "items": [
+      {
+       "id": "g2.1",
+       "en": "have to",
+       "lv": "måtte (fordi det er nødvendig)"
+      },
+      {
+       "id": "g2.2",
+       "en": "should",
+       "lv": "burde (plikt)"
+      },
+      {
+       "id": "g2.3",
+       "en": "I have to study.",
+       "lv": "Eg må studere, fordi det er nødvendig."
+      },
+      {
+       "id": "g2.4",
+       "en": "I should study.",
+       "lv": "Eg bør studere, fordi det er plikta mi."
+      }
+     ]
+    },
+    {
+     "title": "Formene av *should*",
+     "id": "g-shouldf",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "*should* er likt i alle personar. Etter *he* og *she* er det inga ending -s."
+      },
+      {
+       "id": "g3.1",
+       "en": "I should",
+       "lv": "eg bør"
+      },
+      {
+       "id": "g3.2",
+       "en": "you should",
+       "lv": "du bør"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she should",
+       "lv": "han / ho bør"
+      },
+      {
+       "id": "g3.4",
+       "en": "we should",
+       "lv": "vi bør"
+      },
+      {
+       "id": "g3.5",
+       "en": "you should",
+       "lv": "de bør"
+      },
+      {
+       "id": "g3.6",
+       "en": "they should",
+       "lv": "dei bør"
+      },
+      {
+       "id": "g3.7",
+       "lv": "I nekting legg ein til *not*, i spørsmål set ein *should* først. *do* trengst ikkje: *You should not eat.* — Du bør ikkje ete. *Should I eat?* — Bør eg ete?"
+      }
+     ]
+    },
+    {
+     "title": "*may* — få lov til",
+     "id": "g-may",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "*may* er også likt i alle personar, og etter det står det ikkje *to*. I samtale seier ein ofte *can* også: *Can I eat?* — Får eg ete? *may* lyder høflegare."
+      },
+      {
+       "id": "g4.1",
+       "en": "I may",
+       "lv": "eg får lov"
+      },
+      {
+       "id": "g4.2",
+       "en": "you may",
+       "lv": "du får lov"
+      },
+      {
+       "id": "g4.3",
+       "en": "he / she may",
+       "lv": "han / ho får lov"
+      },
+      {
+       "id": "g4.4",
+       "en": "we may",
+       "lv": "vi får lov"
+      },
+      {
+       "id": "g4.5",
+       "en": "you may",
+       "lv": "de får lov"
+      },
+      {
+       "id": "g4.6",
+       "en": "they may",
+       "lv": "dei får lov"
+      }
+     ]
+    },
+    {
+     "title": "Ikkje lov — *must not*",
+     "id": "g-mustnot",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "«Får ikkje lov til» heiter på engelsk *must not*. I samtale seier ein ofte *can't* også. *may not* er også rett, men det kan bli forstått som «kanskje ikkje»."
+      },
+      {
+       "id": "g5.2",
+       "en": "You must not eat the cherries.",
+       "lv": "Du får ikkje lov til å ete kirsebæra."
+      },
+      {
+       "id": "g5.3",
+       "en": "You should not eat the cherries.",
+       "lv": "Du bør ikkje ete kirsebæra."
+      },
+      {
+       "id": "g5.4",
+       "en": "You do not have to eat the cherries.",
+       "lv": "Du treng ikkje ete kirsebæra (du kan la vere)."
+      }
+     ]
+    },
+    {
+     "title": "*eat* — ete",
+     "id": "g-eat",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "*eat* er eit vanleg verb: etter *he* og *she* legg ein til -s."
+      },
+      {
+       "id": "g6.1",
+       "en": "I eat",
+       "lv": "eg et"
+      },
+      {
+       "id": "g6.2",
+       "en": "you eat",
+       "lv": "du et"
+      },
+      {
+       "id": "g6.3",
+       "en": "he / she eats",
+       "lv": "han / ho et"
+      },
+      {
+       "id": "g6.4",
+       "en": "we eat",
+       "lv": "vi et"
+      },
+      {
+       "id": "g6.5",
+       "en": "you eat",
+       "lv": "de et"
+      },
+      {
+       "id": "g6.6",
+       "en": "they eat",
+       "lv": "dei et"
+      }
+     ]
+    },
+    {
+     "title": "Gjerne",
+     "id": "g-like",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "For «gjerne» seier ein på engelsk *like* + verbet med -ing. Ein kan også seie *like to eat*."
+      },
+      {
+       "id": "g7.2",
+       "en": "I like eating cherries.",
+       "lv": "Eg et gjerne kirsebær."
+      },
+      {
+       "id": "g7.3",
+       "en": "The children like eating pears.",
+       "lv": "Borna et gjerne pærer."
+      }
+     ]
+    },
+    {
+     "title": "*cut in half*",
+     "id": "g-half",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "«Skjere i to» heiter på engelsk *cut in half*. Det ein skjer, set ein rett etter *cut*. Når ein ikkje nemner eplet ein gong til, seier ein *it*: *cut it in half*."
+      },
+      {
+       "id": "g8.2",
+       "en": "I cut the apple in half.",
+       "lv": "Eg skjer eplet i to."
+      },
+      {
+       "id": "g8.3",
+       "en": "I may cut it in half.",
+       "lv": "Eg får lov til å skjere det i to."
+      }
+     ]
+    },
+    {
+     "title": "*some* og *any*",
+     "id": "g-some",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Nokre, litt — i utsegner *some*, i spørsmål og nekting vanlegvis *any*."
+      },
+      {
+       "id": "g9.2",
+       "en": "There are some pears here.",
+       "lv": "Her er det nokre pærer."
+      },
+      {
+       "id": "g9.3",
+       "en": "Are there any plums here?",
+       "lv": "Er det plommer her?"
+      },
+      {
+       "id": "g9.4",
+       "en": "There are not any cherries here.",
+       "lv": "Her er det ingen kirsebær."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uttale",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "I ordet *should* er l stum: *should* (sjod)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Først i ordet blir kn uttalt som n: *knife* (naif)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Bokstavane ea kan lyde ulikt: *eat* (i:t), men *pear* (pæa)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Bokstavane ch lyder vanlegvis som tsj, som i «tsjekkisk»: *cherry* (TSJEri)."
+      },
+      {
+       "id": "i.5",
+       "lv": "I ordet *half* er l stum: *half* (ha:f)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Omset",
+   "intro": "Sei det på engelsk. På kortet ser du svaret etterpå.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kven er frisk, kven får lov til å arbeide?",
+       "en": "Who is healthy and who may work?",
+       "also": [
+        "Who is healthy and who can work?",
+        "Who is healthy, who may work?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Frank er frisk, han får lov til å arbeide.",
+       "en": "Frank is healthy; he may work.",
+       "also": [
+        "Frank is healthy; he can work.",
+        "Frank is healthy, he may work."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Får bestefar lov til å arbeide?",
+       "en": "May Grandfather work?",
+       "also": [
+        "Can Grandfather work?",
+        "May the grandfather work?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Nei, bestefar får ikkje lov til å arbeide, for han er sjuk.",
+       "en": "No, Grandfather must not work because he is ill.",
+       "also": [
+        "No, Grandfather mustn't work because he's ill.",
+        "No, Grandfather may not work because he is ill.",
+        "No, the grandfather must not work because he is ill.",
+        "No, Grandfather can't work because he's ill.",
+        "No, Grandfather cannot work because he is ill."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Mamma, får eg lov til å ete plommene?",
+       "en": "Mum, may I eat the plums?",
+       "also": [
+        "Mum, can I eat the plums?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Nei, plommene bør du ikkje ete, dei er umogne.",
+       "en": "No, you should not eat the plums; they are unripe.",
+       "also": [
+        "No, you shouldn't eat the plums; they're unripe.",
+        "No, you should not eat the plums; they are not ripe."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Et du eit eple eller ei pære?",
+       "en": "Are you eating an apple or a pear?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Eg et ei pære.",
+       "en": "I am eating a pear.",
+       "also": [
+        "I'm eating a pear."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Korleis smakar pæra?",
+       "en": "How does the pear taste?",
+       "also": [
+        "What does the pear taste like?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Pæra smakar svært godt.",
+       "en": "The pear tastes very good."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kven må studere?",
+       "en": "Who has to study?",
+       "also": [
+        "Who must study?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Eleven må studere.",
+       "en": "The pupil has to study.",
+       "also": [
+        "The pupil must study."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Vil han gjere framsteg?",
+       "en": "Does he want to make progress?",
+       "also": [
+        "Does he want to get ahead?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Ja, han vil gjere framsteg.",
+       "en": "Yes, he wants to make progress.",
+       "also": [
+        "Yes, he wants to get ahead."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Får barnet lov til å ta kniven?",
+       "en": "May the child take the knife?",
+       "also": [
+        "Can the child take the knife?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Barnet bør ikkje ta kniven, for kniven er kvass.",
+       "en": "The child should not take the knife because the knife is sharp.",
+       "also": [
+        "The child shouldn't take the knife because the knife is sharp."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

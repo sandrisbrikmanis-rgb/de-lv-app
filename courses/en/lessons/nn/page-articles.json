@@ -1,0 +1,416 @@
+{
+ "id": "pageArticles",
+ "title": "Artiklar",
+ "subtitle": "the, a, an og utan artikkel",
+ "intro": "Engelske substantiv har ikkje kjønn, difor finst det berre éin bunden artikkel, *the*. Du må lære når ein brukar *the*, når ein brukar *a* eller *an*, og når det ikkje er nokon artikkel.",
+ "sections": [
+  {
+   "key": "piemeri",
+   "title": "Døme på artiklar",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a1.1",
+       "en": "the table",
+       "lv": "bordet"
+      },
+      {
+       "id": "a1.2",
+       "en": "the door",
+       "lv": "døra"
+      },
+      {
+       "id": "a1.3",
+       "en": "the knife",
+       "lv": "kniven"
+      },
+      {
+       "id": "a1.4",
+       "en": "the girl",
+       "lv": "jenta"
+      }
+     ]
+    },
+    {
+     "title": "Former av artikkelen",
+     "items": [
+      {
+       "id": "a2.0",
+       "lv": "*the* er likt for alle substantiv, i eintal og fleirtal. *a* og *an* brukar ein berre i eintal."
+      },
+      {
+       "id": "a2.1",
+       "en": "the book — the books",
+       "lv": "boka — bøkene"
+      },
+      {
+       "id": "a2.2",
+       "en": "the house — the houses",
+       "lv": "huset — husa"
+      },
+      {
+       "id": "a2.3",
+       "en": "a book — books",
+       "lv": "ei bok — bøker"
+      },
+      {
+       "id": "a2.4",
+       "en": "a house — some houses",
+       "lv": "eit hus — nokre hus"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "a",
+   "title": "Ofte A eller AN",
+   "intro": "*a* og *an* svarar til «ein, ei, eit». Ein brukar dei når ein nemner ein ting eller ein person for første gong, eller når det ikkje er viktig kven eller kva det er.",
+   "groups": [
+    {
+     "title": "Reglar",
+     "items": [
+      {
+       "id": "b1.1",
+       "en": "a book, a dog",
+       "lv": "framfor konsonant: *a*"
+      },
+      {
+       "id": "b1.2",
+       "en": "an apple, an egg",
+       "lv": "framfor vokal: *an*"
+      },
+      {
+       "id": "b1.3",
+       "en": "an hour",
+       "lv": "*an*, fordi h er stum her"
+      },
+      {
+       "id": "b1.4",
+       "en": "a university",
+       "lv": "*a*, fordi ordet byrjar med lyden j"
+      },
+      {
+       "id": "b1.5",
+       "en": "She is a teacher.",
+       "lv": "Ho er lærar. Framfor yrke må det stå *a* eller *an*."
+      },
+      {
+       "id": "b1.6",
+       "en": "twice a week",
+       "lv": "to gonger i veka"
+      }
+     ]
+    },
+    {
+     "title": "Døme",
+     "items": [
+      {
+       "id": "b2.1",
+       "en": "a man",
+       "lv": "mannen"
+      },
+      {
+       "id": "b2.2",
+       "en": "a woman",
+       "lv": "kvinna"
+      },
+      {
+       "id": "b2.3",
+       "en": "a child",
+       "lv": "barnet"
+      },
+      {
+       "id": "b2.4",
+       "en": "an animal",
+       "lv": "eit dyr"
+      },
+      {
+       "id": "b2.5",
+       "en": "an old house",
+       "lv": "eit gammalt hus"
+      },
+      {
+       "id": "b2.6",
+       "en": "a computer",
+       "lv": "ei datamaskin"
+      },
+      {
+       "id": "b2.7",
+       "en": "an answer",
+       "lv": "eit svar"
+      },
+      {
+       "id": "b2.8",
+       "en": "a journey",
+       "lv": "ei reise"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "the",
+   "title": "Ofte THE",
+   "intro": "*the* brukar ein når begge som snakkar, veit kva det gjeld.",
+   "groups": [
+    {
+     "title": "Reglar",
+     "items": [
+      {
+       "id": "c1.1",
+       "en": "There is a book here. The book is thick.",
+       "lv": "Her er det ei bok. Boka er tjukk. Første gongen *a*, etterpå *the*."
+      },
+      {
+       "id": "c1.2",
+       "en": "Close the door!",
+       "lv": "Lat att døra! Det er klart kva dør det gjeld."
+      },
+      {
+       "id": "c1.3",
+       "en": "the sun, the moon",
+       "lv": "sola, månen — det finst berre éin av kvar"
+      },
+      {
+       "id": "c1.4",
+       "en": "the first day",
+       "lv": "den første dagen — framfor ordenstal"
+      },
+      {
+       "id": "c1.5",
+       "en": "the oldest house",
+       "lv": "det eldste huset — framfor superlativ"
+      },
+      {
+       "id": "c1.6",
+       "en": "the Thames, the Alps",
+       "lv": "Themsen, Alpane — elvar og fjellkjeder"
+      },
+      {
+       "id": "c1.7",
+       "en": "the piano",
+       "lv": "pianoet: *She plays the piano.* — Ho spelar piano."
+      },
+      {
+       "id": "c1.8",
+       "en": "the United Kingdom, the USA",
+       "lv": "Det sameinte kongeriket, USA"
+      }
+     ]
+    },
+    {
+     "title": "Døme",
+     "items": [
+      {
+       "id": "c2.1",
+       "en": "the father",
+       "lv": "faren"
+      },
+      {
+       "id": "c2.2",
+       "en": "the mother",
+       "lv": "mora"
+      },
+      {
+       "id": "c2.3",
+       "en": "the city",
+       "lv": "byen"
+      },
+      {
+       "id": "c2.4",
+       "en": "the song",
+       "lv": "songen"
+      },
+      {
+       "id": "c2.5",
+       "en": "the weather",
+       "lv": "vêret"
+      },
+      {
+       "id": "c2.6",
+       "en": "the window",
+       "lv": "vindauget"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "bez",
+   "title": "Utan artikkel",
+   "intro": "Av og til står det ingen artikkel framfor substantivet.",
+   "groups": [
+    {
+     "title": "Reglar",
+     "items": [
+      {
+       "id": "d1.1",
+       "en": "I like books.",
+       "lv": "Eg likar bøker. Fleirtal, det gjeld bøker generelt."
+      },
+      {
+       "id": "d1.2",
+       "en": "I like milk.",
+       "lv": "Eg likar mjølk. Stoff kan ikkje teljast, difor ikkje *a*."
+      },
+      {
+       "id": "d1.3",
+       "en": "Anna, London, Latvia",
+       "lv": "namn på menneske, byar og dei fleste land"
+      },
+      {
+       "id": "d1.4",
+       "en": "on Monday, in August",
+       "lv": "på måndag, i august"
+      },
+      {
+       "id": "d1.5",
+       "en": "at home, by bus",
+       "lv": "heime, med buss"
+      },
+      {
+       "id": "d1.6",
+       "en": "go to school, go to bed",
+       "lv": "gå på skulen, leggje seg"
+      },
+      {
+       "id": "d1.7",
+       "en": "my book, Anna's book",
+       "lv": "boka mi, boka til Anna. Etter *my*, *your* og eit ord med *'s* er det ingen artikkel."
+      }
+     ]
+    },
+    {
+     "title": "Døme",
+     "items": [
+      {
+       "id": "d2.1",
+       "en": "parents",
+       "lv": "foreldre (far og mor)"
+      },
+      {
+       "id": "d2.2",
+       "en": "children",
+       "lv": "borna"
+      },
+      {
+       "id": "d2.3",
+       "en": "water",
+       "lv": "vatnet"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Korleis uttalar ein artiklane?",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e1.1",
+       "en": "the book",
+       "lv": "boka",
+       "ipa": "dhe bok"
+      },
+      {
+       "id": "e1.2",
+       "en": "the apple",
+       "lv": "eplet",
+       "ipa": "dhi: æpl"
+      },
+      {
+       "id": "e1.3",
+       "lv": "Framfor vokal blir *the* uttalt (dhi:), framfor konsonant (dhe). For lyden dh set ein tungespissen mot dei øvre framtennene."
+      },
+      {
+       "id": "e1.4",
+       "en": "a book",
+       "lv": "boka",
+       "ipa": "e bok"
+      },
+      {
+       "id": "e1.5",
+       "en": "an apple",
+       "lv": "eplet",
+       "ipa": "en æpl"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "iznemumi",
+   "title": "Viktige unntak / må lærast saman",
+   "intro": "Desse uttrykka lærer du best saman med artikkelen eller utan han.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "f1.1",
+       "en": "in the morning",
+       "lv": "om morgonen"
+      },
+      {
+       "id": "f1.2",
+       "en": "in the evening",
+       "lv": "om kvelden"
+      },
+      {
+       "id": "f1.3",
+       "en": "at night",
+       "lv": "om natta"
+      },
+      {
+       "id": "f1.4",
+       "en": "have breakfast",
+       "lv": "ete frukost"
+      },
+      {
+       "id": "f1.5",
+       "en": "have a cold",
+       "lv": "vere forkjølt"
+      },
+      {
+       "id": "f1.6",
+       "en": "go to the cinema",
+       "lv": "gå på kino"
+      },
+      {
+       "id": "f1.7",
+       "en": "go to work",
+       "lv": "gå på arbeid"
+      },
+      {
+       "id": "f1.8",
+       "en": "listen to the radio",
+       "lv": "høyre på radio"
+      },
+      {
+       "id": "f1.9",
+       "en": "watch television",
+       "lv": "sjå på fjernsyn"
+      },
+      {
+       "id": "f1.10",
+       "en": "in hospital",
+       "lv": "på sjukehus (som pasient)"
+      },
+      {
+       "id": "f1.11",
+       "en": "What a day!",
+       "lv": "For ein dag!"
+      },
+      {
+       "id": "f1.12",
+       "lv": "Du treng ikkje lære kjønnet til substantiva. Om menneske seier ein *he* eller *she*, om ting *it*."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

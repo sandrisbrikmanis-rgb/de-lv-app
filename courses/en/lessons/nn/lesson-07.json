@@ -1,0 +1,479 @@
+{
+ "id": "lesson7",
+ "title": "Leksjon 7",
+ "subtitle": "Imperativ, høfleg tiltale og fleirtal",
+ "intro": "Sjuande leksjon: imperativ, høfleg tiltale og fleirtal.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogar / setningar",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Jack, sing a song! What are you doing? I am singing a song.",
+       "lv": "Jack, syng ein song! Kva gjer du? Eg syng ein song."
+      },
+      {
+       "id": "d.2",
+       "en": "Jack and Helen, sing a song! What are you doing? We are singing a song.",
+       "lv": "Jack og Helen, syng ein song! Kva gjer de? Vi syng ein song."
+      },
+      {
+       "id": "d.3",
+       "en": "Mrs Miller, please sing a song! What are you doing? I am singing a song.",
+       "lv": "Fru Miller, ver så snill og syng ein song! Kva gjer De? Eg syng ein song."
+      },
+      {
+       "id": "d.4",
+       "en": "Jack, count the plates! What is Jack doing? He is counting the plates.",
+       "lv": "Jack, tel tallerkenane! Kva gjer Jack? Han tel tallerkenane."
+      },
+      {
+       "id": "d.5",
+       "en": "Jack and Helen, count the plates! What are Jack and Helen doing? They are counting the plates.",
+       "lv": "Jack og Helen, tel tallerkenane! Kva gjer Jack og Helen? Dei tel tallerkenane."
+      },
+      {
+       "id": "d.6",
+       "en": "Mrs Miller, please count the plates!",
+       "lv": "Fru Miller, ver så snill og tel tallerkenane!"
+      },
+      {
+       "id": "d.7",
+       "en": "Jack, open the window! What is Jack doing? He is opening the window.",
+       "lv": "Jack, opne vindauget! Kva gjer Jack? Han opnar vindauget."
+      },
+      {
+       "id": "d.8",
+       "en": "Jack and Helen, open the windows! What are Jack and Helen doing? They are opening the windows.",
+       "lv": "Jack og Helen, opne vindauga! Kva gjer Jack og Helen? Dei opnar vindauga."
+      },
+      {
+       "id": "d.9",
+       "en": "Mrs Miller, please open all the windows!",
+       "lv": "Fru Miller, ver så snill og opne alle vindauga!"
+      },
+      {
+       "id": "d.10",
+       "en": "Mrs Miller is opening all the windows.",
+       "lv": "Fru Miller opnar alle vindauga."
+      },
+      {
+       "id": "d.0",
+       "lv": "Når ein viser fram eller nemner noko, seier ein på engelsk *This is …* om éin ting og *These are …* om fleire. På norsk seier vi «det er» i begge tilfella."
+      },
+      {
+       "id": "d.11",
+       "en": "This is the mirror. These are the mirrors.",
+       "lv": "Det er spegelen. Det er speglane."
+      },
+      {
+       "id": "d.12",
+       "en": "This is the cloth. These are the cloths.",
+       "lv": "Det er kluten. Det er klutane."
+      },
+      {
+       "id": "d.13",
+       "en": "This is the spade. These are the spades.",
+       "lv": "Det er spaden. Det er spadane."
+      },
+      {
+       "id": "d.14",
+       "en": "This is the broom. These are the brooms.",
+       "lv": "Det er kosten. Det er kostane."
+      },
+      {
+       "id": "d.15",
+       "en": "This is the dustpan. These are the dustpans.",
+       "lv": "Det er feiebrettet. Det er feiebretta."
+      },
+      {
+       "id": "d.16",
+       "en": "This is the bowl. These are the bowls.",
+       "lv": "Det er bollen. Det er bollane."
+      },
+      {
+       "id": "d.17",
+       "en": "This is the room. These are the rooms.",
+       "lv": "Det er rommet. Det er romma."
+      },
+      {
+       "id": "d.18",
+       "en": "This is the bank. These are the banks.",
+       "lv": "Det er elvebreidda. Det er elvebreiddene."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Ord",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "sing",
+       "lv": "syngje",
+       "ipa": "sing"
+      },
+      {
+       "id": "v.2",
+       "en": "sing!",
+       "lv": "syng!",
+       "ipa": "sing"
+      },
+      {
+       "id": "v.3",
+       "en": "sing!",
+       "lv": "syng! (til fleire)",
+       "ipa": "sing"
+      },
+      {
+       "id": "v.4",
+       "en": "please sing!",
+       "lv": "syng, er De snill! (høfleg)",
+       "ipa": "pli:z sing"
+      },
+      {
+       "id": "v.5",
+       "en": "the song",
+       "lv": "songen",
+       "ipa": "dhe sång"
+      },
+      {
+       "id": "v.6",
+       "en": "you",
+       "lv": "De (høfleg)",
+       "ipa": "jo:"
+      },
+      {
+       "id": "v.7",
+       "en": "count",
+       "lv": "telje",
+       "ipa": "kaont"
+      },
+      {
+       "id": "v.8",
+       "en": "Mrs Miller",
+       "lv": "fru Miller",
+       "ipa": "MIsiz MIla"
+      },
+      {
+       "id": "v.9",
+       "en": "open",
+       "lv": "opne",
+       "ipa": "ÅOpen"
+      },
+      {
+       "id": "v.10",
+       "en": "the window",
+       "lv": "vindauget",
+       "ipa": "dhe WINdåo"
+      },
+      {
+       "id": "v.11",
+       "en": "all",
+       "lv": "alle",
+       "ipa": "å:l"
+      },
+      {
+       "id": "v.12",
+       "en": "the mirror",
+       "lv": "spegelen",
+       "ipa": "dhe MIra"
+      },
+      {
+       "id": "v.13",
+       "en": "the cloth",
+       "lv": "kluten",
+       "ipa": "dhe klåth"
+      },
+      {
+       "id": "v.14",
+       "en": "the spade",
+       "lv": "spaden (til å grave med)",
+       "ipa": "dhe speid"
+      },
+      {
+       "id": "v.15",
+       "en": "the broom",
+       "lv": "kosten",
+       "ipa": "dhe bro:m"
+      },
+      {
+       "id": "v.16",
+       "en": "the dustpan",
+       "lv": "feiebrettet (til støv)",
+       "ipa": "dhe DASTpæn"
+      },
+      {
+       "id": "v.17",
+       "en": "the bowl",
+       "lv": "bollen",
+       "ipa": "dhe båol"
+      },
+      {
+       "id": "v.18",
+       "en": "the room",
+       "lv": "rommet",
+       "ipa": "dhe ro:m"
+      },
+      {
+       "id": "v.19",
+       "en": "the bank",
+       "lv": "elvebreidda; det same ordet tyder også «bank»",
+       "ipa": "dhe bænk"
+      },
+      {
+       "id": "v.20",
+       "en": "please",
+       "lv": "ver så snill",
+       "ipa": "pli:z"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uttale",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "To o-ar i orda *broom* (bro:m) og *room* (ro:m) blir uttalte som ein lang o (o:), som i «sol»."
+      },
+      {
+       "id": "i.2",
+       "lv": "Bokstavane ow i orda *window* (WINdåo) og *bowl* (båol) blir uttalte som åo. I ordet *now* (nao) lyder dei som ao."
+      },
+      {
+       "id": "i.3",
+       "lv": "Endingane er og or utan trykk i lengre ord blir uttalte som ein kort a, og r høyrer ein ikkje: *Miller* (MIla), *mirror* (MIra)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatikk",
+   "groups": [
+    {
+     "title": "1. Imperativ til éin person",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Imperativ på engelsk er grunnforma av verbet. Ho har inga ending, og ordet *you* seier ein ikkje."
+      },
+      {
+       "id": "g1.2",
+       "en": "sing!, count!, open!, answer!",
+       "lv": "syng!, tel!, opne!, svar!"
+      },
+      {
+       "id": "g1.3",
+       "lv": "Det finst nesten ingen unntak: også ord som endrar seg i presens, har grunnforma i imperativ (*he goes*, men *Go!*)."
+      },
+      {
+       "id": "g1.4",
+       "en": "come!, go!, do!, go out!",
+       "lv": "kom!, gå!, gjer!, gå ut!"
+      }
+     ]
+    },
+    {
+     "title": "2. Imperativ til fleire personar",
+     "id": "g-vos",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Imperativ til fleire personar er heilt lik. Kven ein snakkar til, skjønar ein av tiltalen: *Jack, sing!* — Jack, syng! *Jack and Helen, sing!* — Jack og Helen, syng!"
+      },
+      {
+       "id": "g2.2",
+       "en": "sing!, count!, open!, answer!, come!, go!",
+       "lv": "syng!, tel!, opne!, svar!, kom!, gå! (til fleire)"
+      }
+     ]
+    },
+    {
+     "title": "3. Høfleg imperativ",
+     "id": "g-usted",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Det finst inga særskild høfleg form. Når ein vil be høfleg, legg ein til *please* — ver så snill. Først i setninga set ein ikkje komma etter ordet, men sist i setninga står det komma framfor *please*."
+      },
+      {
+       "id": "g3.2",
+       "en": "Please sing! Sing, please!",
+       "lv": "Ver så snill og syng!"
+      },
+      {
+       "id": "g3.3",
+       "en": "Please open the window! Open the window, please!",
+       "lv": "Ver så snill og opne vindauget!"
+      },
+      {
+       "id": "g3.4",
+       "lv": "I tiltale tyder *Mrs* og etternamn «fru», *Mr* og etternamn «herr»: *Mrs Miller* — fru Miller, *Mr Miller* — herr Miller. Det står ingen artikkel framfor."
+      }
+     ]
+    },
+    {
+     "title": "4. Nektande imperativ: *don't*",
+     "id": "g-dont",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Når nokon ikkje har lov til eller ikkje bør gjere noko, set ein *don't* framfor verbet. Den fulle forma er *do not*."
+      },
+      {
+       "id": "g4.2",
+       "en": "Don't sing! Don't open the window!",
+       "lv": "Ikkje syng! Ikkje opne vindauget!"
+      },
+      {
+       "id": "g4.3",
+       "en": "Please don't go!",
+       "lv": "Ver så snill, ikkje gå!"
+      }
+     ]
+    },
+    {
+     "title": "5. *count* — telje",
+     "id": "g-contar",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "I count",
+       "lv": "eg tel"
+      },
+      {
+       "id": "g5.2",
+       "en": "you count",
+       "lv": "du tel"
+      },
+      {
+       "id": "g5.3",
+       "en": "he / she counts",
+       "lv": "han / ho tel"
+      },
+      {
+       "id": "g5.4",
+       "en": "we count",
+       "lv": "vi tel"
+      },
+      {
+       "id": "g5.5",
+       "en": "you count",
+       "lv": "de tel"
+      },
+      {
+       "id": "g5.6",
+       "en": "they count",
+       "lv": "dei tel"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Øving",
+   "intro": "Sei tre former av imperativ: vanleg, nektande og høfleg.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "ask: Ask! / Don't ask! / Please ask!",
+       "lv": "spørje — spør! / ikkje spør! / spør, er De snill!"
+      },
+      {
+       "id": "u.2",
+       "en": "answer: Answer! / Don't answer! / Please answer!",
+       "lv": "svare — svar! / ikkje svar! / svar, er De snill!"
+      },
+      {
+       "id": "u.3",
+       "en": "praise: Praise him! / Don't praise him! / Please praise him!",
+       "lv": "rose — ros han! / ikkje ros han! / ros han, er De snill!"
+      },
+      {
+       "id": "u.4",
+       "en": "love: Love him! / Don't love him! / Please love him!",
+       "lv": "elske — elsk han! / ikkje elsk han! / elsk han, er De snill!"
+      },
+      {
+       "id": "u.5",
+       "en": "count: Count! / Don't count! / Please count!",
+       "lv": "telje — tel! / ikkje tel! / tel, er De snill!"
+      },
+      {
+       "id": "u.6",
+       "en": "show: Show it! / Don't show it! / Please show it!",
+       "lv": "vise — vis det! / ikkje vis det! / vis det, er De snill!"
+      },
+      {
+       "id": "u.7",
+       "en": "draw: Draw! / Don't draw! / Please draw!",
+       "lv": "teikne — teikn! / ikkje teikn! / teikn, er De snill!"
+      },
+      {
+       "id": "u.8",
+       "en": "do sums: Do sums! / Don't do sums! / Please do sums!",
+       "lv": "rekne — rekn! / ikkje rekn! / rekn, er De snill!"
+      },
+      {
+       "id": "u.9",
+       "en": "work: Work! / Don't work! / Please work!",
+       "lv": "arbeide — arbeid! / ikkje arbeid! / arbeid, er De snill!"
+      },
+      {
+       "id": "u.10",
+       "en": "come: Come! / Don't come! / Please come!",
+       "lv": "kome — kom! / ikkje kom! / kom, er De snill!"
+      },
+      {
+       "id": "u.11",
+       "en": "go: Go! / Don't go! / Please go!",
+       "lv": "gå — gå! / ikkje gå! / gå, er De snill!"
+      },
+      {
+       "id": "u.12",
+       "en": "stand: Stand! / Don't stand! / Please stand!",
+       "lv": "stå — stå! / ikkje stå! / stå, er De snill!"
+      },
+      {
+       "id": "u.13",
+       "en": "open: Open it! / Don't open it! / Please open it!",
+       "lv": "opne — opne det! / ikkje opne det! / opne det, er De snill!"
+      },
+      {
+       "id": "u.14",
+       "en": "sing: Sing! / Don't sing! / Please sing!",
+       "lv": "syngje — syng! / ikkje syng! / syng, er De snill!"
+      },
+      {
+       "id": "u.15",
+       "en": "do: Do it! / Don't do it! / Please do it!",
+       "lv": "gjere — gjer det! / ikkje gjer det! / gjer det, er De snill!"
+      },
+      {
+       "id": "u.16",
+       "en": "take: Take it! / Don't take it! / Please take it!",
+       "lv": "ta — ta det! / ikkje ta det! / ta det, er De snill!"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

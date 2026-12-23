@@ -1,0 +1,1029 @@
+{
+ "id": "lesson13",
+ "title": "Leksjon 13",
+ "subtitle": "The body — kroppsdelane, gymnastikk, every / each / both og fleirtal",
+ "intro": "Trettande leksjon: kroppen, kroppsdelane, gymnastikk, every, each og both, fleirtal.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekst / Lesing",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "A person has a head, a neck, a torso, two arms, two hands, two legs and two feet.",
+       "lv": "Mennesket har eit hovud, ein hals, ein overkropp, to armar, to hender, to bein og to føter."
+      },
+      {
+       "id": "d.2",
+       "en": "What is the head like? The head is round.",
+       "lv": "Korleis er hovudet? Hovudet er rundt."
+      },
+      {
+       "id": "d.3",
+       "en": "The neck is short.",
+       "lv": "Halsen er kort."
+      },
+      {
+       "id": "d.4",
+       "en": "The torso is long.",
+       "lv": "Overkroppen er lang."
+      },
+      {
+       "id": "d.5",
+       "en": "The arm is long too.",
+       "lv": "Armen er også lang."
+      },
+      {
+       "id": "d.6",
+       "en": "The hand is small.",
+       "lv": "Handa er lita."
+      },
+      {
+       "id": "d.7",
+       "en": "The leg is thick.",
+       "lv": "Beinet er tjukt."
+      },
+      {
+       "id": "d.8",
+       "en": "The foot is thin.",
+       "lv": "Foten er tynn."
+      },
+      {
+       "id": "d.9",
+       "en": "The chest is in front, but the back is behind.",
+       "lv": "Brystet er framme, men ryggen er bak."
+      },
+      {
+       "id": "d.10",
+       "en": "Each hand has five fingers.",
+       "lv": "Kvar hand har fem fingrar."
+      },
+      {
+       "id": "d.11",
+       "en": "Both hands together have ten fingers.",
+       "lv": "Begge hendene har til saman ti fingrar."
+      },
+      {
+       "id": "d.12",
+       "en": "Each foot has five toes.",
+       "lv": "Kvar fot har fem tær."
+      },
+      {
+       "id": "d.13",
+       "en": "Both feet together have ten toes.",
+       "lv": "Begge føtene har til saman ti tær."
+      },
+      {
+       "id": "d.14",
+       "en": "Every finger and every toe has a nail.",
+       "lv": "Kvar finger og kvar tå har ein nagl."
+      },
+      {
+       "id": "d.15",
+       "en": "I often cut and clean my nails.",
+       "lv": "Eg klipper og reinsar neglene ofte."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Gloser",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "the body",
+       "lv": "kroppen",
+       "ipa": "dhe BÅDi"
+      },
+      {
+       "id": "v.2",
+       "en": "the person",
+       "lv": "mennesket",
+       "ipa": "dhe PØ:sen"
+      },
+      {
+       "id": "v.3",
+       "en": "the head",
+       "lv": "hovudet",
+       "ipa": "dhe hed"
+      },
+      {
+       "id": "v.4",
+       "en": "the neck",
+       "lv": "halsen",
+       "ipa": "dhe nek"
+      },
+      {
+       "id": "v.5",
+       "en": "the torso",
+       "lv": "overkroppen",
+       "ipa": "dhe TÅ:såo"
+      },
+      {
+       "id": "v.6",
+       "en": "the arm",
+       "lv": "armen",
+       "ipa": "dhi: a:m"
+      },
+      {
+       "id": "v.7",
+       "en": "the hand, the hands",
+       "lv": "handa, hendene",
+       "ipa": "dhe hænd, dhe hændz"
+      },
+      {
+       "id": "v.8",
+       "en": "the leg, the legs",
+       "lv": "beinet, beina",
+       "ipa": "dhe leg, dhe legz"
+      },
+      {
+       "id": "v.9",
+       "en": "the foot, the feet",
+       "lv": "foten, føtene",
+       "ipa": "dhe fot, dhe fi:t"
+      },
+      {
+       "id": "v.10",
+       "en": "round",
+       "lv": "rund",
+       "ipa": "raond"
+      },
+      {
+       "id": "v.11",
+       "en": "long",
+       "lv": "lang",
+       "ipa": "lång"
+      },
+      {
+       "id": "v.12",
+       "en": "short",
+       "lv": "kort",
+       "ipa": "sjå:t"
+      },
+      {
+       "id": "v.13",
+       "en": "thick",
+       "lv": "tjukk",
+       "ipa": "thik"
+      },
+      {
+       "id": "v.14",
+       "en": "thin",
+       "lv": "tynn",
+       "ipa": "thin"
+      },
+      {
+       "id": "v.15",
+       "en": "the chest",
+       "lv": "brystet",
+       "ipa": "dhe tsjest"
+      },
+      {
+       "id": "v.16",
+       "en": "in front",
+       "lv": "framme",
+       "ipa": "in frant"
+      },
+      {
+       "id": "v.17",
+       "en": "the back",
+       "lv": "ryggen",
+       "ipa": "dhe bæk"
+      },
+      {
+       "id": "v.18",
+       "en": "behind",
+       "lv": "bak",
+       "ipa": "biHAIND"
+      },
+      {
+       "id": "v.19",
+       "en": "where?",
+       "lv": "kvar?",
+       "ipa": "wæa"
+      },
+      {
+       "id": "v.20",
+       "en": "every, each",
+       "lv": "kvar, kvart",
+       "ipa": "EVri, i:tsj"
+      },
+      {
+       "id": "v.21",
+       "en": "the finger",
+       "lv": "fingeren",
+       "ipa": "dhe FINGga"
+      },
+      {
+       "id": "v.22",
+       "en": "the toe",
+       "lv": "tåa",
+       "ipa": "dhe tåo"
+      },
+      {
+       "id": "v.23",
+       "en": "both",
+       "lv": "begge",
+       "ipa": "båoth"
+      },
+      {
+       "id": "v.24",
+       "en": "the nail, the nails",
+       "lv": "naglen, neglene",
+       "ipa": "dhe neil, dhe neilz"
+      },
+      {
+       "id": "v.25",
+       "en": "cut",
+       "lv": "skjere, klippe",
+       "ipa": "kat"
+      },
+      {
+       "id": "v.26",
+       "en": "clean",
+       "lv": "reinse",
+       "ipa": "kli:n"
+      },
+      {
+       "id": "v.27",
+       "en": "do exercises",
+       "lv": "gjere øvingar",
+       "ipa": "do: EKsesaiziz"
+      },
+      {
+       "id": "v.28",
+       "en": "raise",
+       "lv": "lyfte",
+       "ipa": "reiz"
+      },
+      {
+       "id": "v.29",
+       "en": "take a step",
+       "lv": "ta eit steg",
+       "ipa": "teik e step"
+      },
+      {
+       "id": "v.30",
+       "en": "the step",
+       "lv": "steget",
+       "ipa": "dhe step"
+      },
+      {
+       "id": "v.31",
+       "en": "stay",
+       "lv": "bli (verande)",
+       "ipa": "stei"
+      },
+      {
+       "id": "v.32",
+       "en": "turn round",
+       "lv": "snu seg",
+       "ipa": "tø:n raond"
+      },
+      {
+       "id": "v.33",
+       "en": "stretch out",
+       "lv": "strekkje ut",
+       "ipa": "stretsj aot"
+      },
+      {
+       "id": "v.34",
+       "en": "lower",
+       "lv": "senke",
+       "ipa": "LÅOa"
+      },
+      {
+       "id": "v.35",
+       "en": "turn",
+       "lv": "dreie, snu",
+       "ipa": "tø:n"
+      },
+      {
+       "id": "v.36",
+       "en": "to the left",
+       "lv": "til venstre",
+       "ipa": "to dhe left"
+      },
+      {
+       "id": "v.37",
+       "en": "to the right",
+       "lv": "til høgre",
+       "ipa": "to dhe rait"
+      },
+      {
+       "id": "v.38",
+       "en": "hold",
+       "lv": "halde",
+       "ipa": "håold"
+      },
+      {
+       "id": "v.39",
+       "en": "straight",
+       "lv": "rett; rett fram",
+       "ipa": "streit"
+      },
+      {
+       "id": "v.40",
+       "en": "breathe",
+       "lv": "puste",
+       "ipa": "bri:dh"
+      },
+      {
+       "id": "v.41",
+       "en": "deeply",
+       "lv": "djupt",
+       "ipa": "DI:Pli"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uttale",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Bokstavane th blir uttalte på to måtar. I orda *thick* (thik), *thin* (thin) og *both* (båoth) er lyden ustemt, men i ordet *breathe* (bri:dh) er han stemt."
+      },
+      {
+       "id": "i.2",
+       "lv": "Bokstavane ea blir ofte uttalte som ein lang i (i:): *clean* (kli:n), *each* (i:tsj), *breathe* (bri:dh). Men *head* har ein kort e: (hed)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Bokstavane oo i ordet *foot* blir uttalte som ein kort norsk o, som i «ost»: (fot). I fleirtal er det ein lang i (i:): *feet* (fi:t)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Bokstavane gh er stumme: *right* (rait), *straight* (streit)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatikk",
+   "groups": [
+    {
+     "title": "Verb med to delar",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Nokre verb har ein del til, til dømes *out*, *up*, *down*. Han kan ikkje utelatast, for han endrar ofte tydinga. Personendinga -s legg ein til den første delen."
+      },
+      {
+       "id": "g1.2",
+       "en": "stretch out — I stretch out, he stretches out",
+       "lv": "strekkje ut — eg strekkjer ut, han strekkjer ut"
+      },
+      {
+       "id": "g1.3",
+       "en": "stand up — I stand up, he stands up",
+       "lv": "reise seg — eg reiser meg, han reiser seg"
+      },
+      {
+       "id": "g1.4",
+       "en": "sit down — I sit down, he sits down",
+       "lv": "setje seg — eg set meg, han set seg"
+      },
+      {
+       "id": "g1.5",
+       "lv": "Etter ch er endinga -es: *stretch* → *stretches*."
+      }
+     ]
+    },
+    {
+     "title": "*turn round* — snu seg",
+     "id": "g-turn",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "På norsk heiter det «snu seg». På engelsk trengst det ikkje noko «seg»."
+      },
+      {
+       "id": "g2.1",
+       "en": "I turn round",
+       "lv": "eg snur meg"
+      },
+      {
+       "id": "g2.2",
+       "en": "you turn round",
+       "lv": "du snur deg"
+      },
+      {
+       "id": "g2.3",
+       "en": "he / she turns round",
+       "lv": "han / ho snur seg"
+      },
+      {
+       "id": "g2.4",
+       "en": "we turn round",
+       "lv": "vi snur oss"
+      },
+      {
+       "id": "g2.5",
+       "en": "you turn round",
+       "lv": "de snur dykk"
+      },
+      {
+       "id": "g2.6",
+       "en": "they turn round",
+       "lv": "dei snur seg"
+      }
+     ]
+    },
+    {
+     "title": "Imperativ med *turn round*",
+     "id": "g-pav1",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "Turn round!",
+       "lv": "Snu deg!"
+      },
+      {
+       "id": "g3.2",
+       "en": "Turn round!",
+       "lv": "Snu dykk! (til vener)"
+      },
+      {
+       "id": "g3.3",
+       "en": "Mrs Miller, please turn round!",
+       "lv": "Fru Miller, ver så snill og snu Dykk!"
+      }
+     ]
+    },
+    {
+     "title": "*breathe* — puste",
+     "id": "g-breathe",
+     "items": [
+      {
+       "id": "g4.1",
+       "en": "I breathe",
+       "lv": "eg pustar"
+      },
+      {
+       "id": "g4.2",
+       "en": "you breathe",
+       "lv": "du pustar"
+      },
+      {
+       "id": "g4.3",
+       "en": "he / she breathes",
+       "lv": "han / ho pustar"
+      },
+      {
+       "id": "g4.4",
+       "en": "we breathe",
+       "lv": "vi pustar"
+      },
+      {
+       "id": "g4.5",
+       "en": "you breathe",
+       "lv": "de pustar"
+      },
+      {
+       "id": "g4.6",
+       "en": "they breathe",
+       "lv": "dei pustar"
+      }
+     ]
+    },
+    {
+     "title": "Imperativ med *breathe*",
+     "id": "g-pav2",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "Paul, breathe deeply!",
+       "lv": "Paul, pust djupt!"
+      },
+      {
+       "id": "g5.2",
+       "en": "Paul and Frank, breathe deeply!",
+       "lv": "Paul og Frank, pust djupt!"
+      },
+      {
+       "id": "g5.3",
+       "en": "Mrs Miller, please breathe deeply!",
+       "lv": "Fru Miller, ver så snill og pust djupt!"
+      }
+     ]
+    },
+    {
+     "title": "Kroppsdelar med *my*, *your*, *his*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "På norsk seier vi ofte berre «eg lyfter handa». På engelsk seier ein vanlegvis også kven si hand det er: *my* — min, *your* — din, dykkar, *his* — hans, *her* — hennar, *our* — vår, *their* — deira."
+      },
+      {
+       "id": "g6.2",
+       "en": "I raise my hand.",
+       "lv": "Eg lyfter handa."
+      },
+      {
+       "id": "g6.3",
+       "en": "He raises his hand.",
+       "lv": "Han lyfter handa."
+      },
+      {
+       "id": "g6.4",
+       "en": "We cut our nails.",
+       "lv": "Vi klipper neglene."
+      }
+     ]
+    },
+    {
+     "title": "*every*, *each* og *both*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*every* og *each* tyder «kvar». Etter dei står substantivet i eintal. *each* brukar ein når ein tenkjer på kvar einskild, eller når det berre er to; *every* om alle i ei større gruppe."
+      },
+      {
+       "id": "g7.2",
+       "en": "every finger, each hand, each foot",
+       "lv": "kvar finger, kvar hand, kvar fot"
+      },
+      {
+       "id": "g7.3",
+       "lv": "*both* tyder «begge». Etter det står substantivet i fleirtal: *both hands* — begge hendene."
+      },
+      {
+       "id": "g7.4",
+       "lv": "«Alle» heiter *all*: *all the fingers* — alle fingrane."
+      }
+     ]
+    },
+    {
+     "title": "Fleirtal på -s",
+     "items": [
+      {
+       "id": "g8.1",
+       "en": "the arm — the arms",
+       "lv": "armen — armane"
+      },
+      {
+       "id": "g8.2",
+       "en": "the hand — the hands",
+       "lv": "handa — hendene"
+      },
+      {
+       "id": "g8.3",
+       "en": "the leg — the legs",
+       "lv": "beinet — beina"
+      },
+      {
+       "id": "g8.4",
+       "en": "the toe — the toes",
+       "lv": "tåa — tærne"
+      }
+     ]
+    },
+    {
+     "title": "Uregelrett fleirtal",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Nokre ord får ikkje -s, men sjølve ordet endrar seg. Dei må ein lære."
+      },
+      {
+       "id": "g9.2",
+       "en": "the foot — the feet",
+       "lv": "foten — føtene"
+      },
+      {
+       "id": "g9.3",
+       "en": "the tooth — the teeth",
+       "lv": "tanna — tennene"
+      },
+      {
+       "id": "g9.4",
+       "en": "the man — the men",
+       "lv": "mannen — mennene"
+      },
+      {
+       "id": "g9.5",
+       "en": "the woman — the women",
+       "lv": "kvinna — kvinnene"
+      },
+      {
+       "id": "g9.6",
+       "en": "the child — the children",
+       "lv": "barnet — borna"
+      }
+     ]
+    },
+    {
+     "title": "Eitt ord for mann og kvinne",
+     "items": [
+      {
+       "id": "g10.1",
+       "lv": "På engelsk er det same ordet for ein mannleg og ein kvinneleg lærar, slik som på norsk. Fleirtalet er også det same."
+      },
+      {
+       "id": "g10.2",
+       "en": "the teacher — the teachers",
+       "lv": "læraren — lærarane (menn og kvinner)"
+      },
+      {
+       "id": "g10.3",
+       "en": "the pupil — the pupils",
+       "lv": "eleven — elevane (gutar og jenter)"
+      },
+      {
+       "id": "g10.4",
+       "en": "the worker — the workers",
+       "lv": "arbeidaren — arbeidarane (menn og kvinner)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Øving",
+   "intro": "Gjer om setninga: eg → han → vi. *my* → *his* → *our* endrar seg også.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "I raise my legs. → He raises his legs. → We raise our legs.",
+       "lv": "eg → han → vi"
+      },
+      {
+       "id": "u.2",
+       "en": "I raise my arms. → He raises his arms. → We raise our arms.",
+       "lv": "eg → han → vi"
+      },
+      {
+       "id": "u.3",
+       "en": "I take two steps. → He takes two steps. → We take two steps.",
+       "lv": "eg → han → vi"
+      },
+      {
+       "id": "u.4",
+       "en": "I stay standing. → He stays standing. → We stay standing.",
+       "lv": "eg → han → vi"
+      },
+      {
+       "id": "u.5",
+       "en": "I turn round. → He turns round. → We turn round.",
+       "lv": "eg → han → vi"
+      },
+      {
+       "id": "u.6",
+       "en": "I stretch out one arm. → He stretches out one arm. → We stretch out one arm.",
+       "lv": "eg → han → vi"
+      },
+      {
+       "id": "u.7",
+       "en": "I stretch out both arms. → He stretches out both arms. → We stretch out both arms.",
+       "lv": "eg → han → vi"
+      },
+      {
+       "id": "u.8",
+       "en": "I lower both arms. → He lowers both arms. → We lower both arms.",
+       "lv": "eg → han → vi"
+      },
+      {
+       "id": "u.9",
+       "en": "I turn my head to the left. → He turns his head to the left. → We turn our heads to the left.",
+       "lv": "eg → han → vi"
+      },
+      {
+       "id": "u.10",
+       "en": "I turn my head to the right. → He turns his head to the right. → We turn our heads to the right.",
+       "lv": "eg → han → vi"
+      },
+      {
+       "id": "u.11",
+       "en": "I hold my head straight. → He holds his head straight. → We hold our heads straight.",
+       "lv": "eg → han → vi"
+      },
+      {
+       "id": "u.12",
+       "en": "I breathe deeply. → He breathes deeply. → We breathe deeply.",
+       "lv": "eg → han → vi"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Omset",
+   "intro": "Sei det på engelsk. På kortet ser du svaret etterpå.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kor mange armar har eit menneske?",
+       "en": "How many arms does a person have?",
+       "also": [
+        "How many arms has a person got?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Kor mange bein har du?",
+       "en": "How many legs do you have?",
+       "also": [
+        "How many legs have you got?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Korleis er hovudet?",
+       "en": "What is the head like?",
+       "also": [
+        "What's the head like?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Korleis er overkroppen?",
+       "en": "What is the torso like?",
+       "also": [
+        "What's the torso like?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Korleis er armen?",
+       "en": "What is the arm like?",
+       "also": [
+        "What's the arm like?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Korleis er beinet?",
+       "en": "What is the leg like?",
+       "also": [
+        "What's the leg like?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Armen er liten, men beinet er stort.",
+       "en": "The arm is small, but the leg is big."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Kvar er brystet?",
+       "en": "Where is the chest?",
+       "also": [
+        "Where's the chest?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Kvar er ryggen?",
+       "en": "Where is the back?",
+       "also": [
+        "Where's the back?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Brystet er framme, ryggen er bak.",
+       "en": "The chest is in front; the back is behind."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kor mange fingrar har handa?",
+       "en": "How many fingers does the hand have?",
+       "also": [
+        "How many fingers does a hand have?",
+        "How many fingers has the hand got?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Handa har fem fingrar.",
+       "en": "The hand has five fingers.",
+       "also": [
+        "A hand has five fingers."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Kor mange fingrar har to hender?",
+       "en": "How many fingers do two hands have?",
+       "also": [
+        "How many fingers have two hands got?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "To hender har ti fingrar.",
+       "en": "Two hands have ten fingers."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Kva har fingeren?",
+       "en": "What does the finger have?",
+       "also": [
+        "What does a finger have?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Fingeren har ein nagl.",
+       "en": "The finger has a nail.",
+       "also": [
+        "A finger has a nail."
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Kva gjer du?",
+       "en": "What are you doing?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Eg klipper og reinsar neglene.",
+       "en": "I am cutting and cleaning my nails.",
+       "also": [
+        "I'm cutting and cleaning my nails."
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Kva gjer Paul?",
+       "en": "What is Paul doing?",
+       "also": [
+        "What's Paul doing?"
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Han gjer øvingar.",
+       "en": "He is doing exercises.",
+       "also": [
+        "He's doing exercises.",
+        "He is exercising."
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Korleis gjer dei øvingane sine?",
+       "en": "How are they doing their exercises?",
+       "also": [
+        "How are they doing exercises?",
+        "How are they exercising?"
+       ]
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Dei lyfter beina og armane.",
+       "en": "They are raising their legs and arms.",
+       "also": [
+        "They're raising their legs and arms.",
+        "They are raising their legs and their arms."
+       ]
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Dei strekkjer ut begge armane.",
+       "en": "They are stretching out both arms.",
+       "also": [
+        "They're stretching out both arms."
+       ]
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Dei senkar begge armane.",
+       "en": "They are lowering both arms.",
+       "also": [
+        "They're lowering both arms."
+       ]
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "Dei dreier hovudet til høgre.",
+       "en": "They are turning their heads to the right.",
+       "also": [
+        "They're turning their heads to the right."
+       ]
+      },
+      {
+       "id": "t.26",
+       "type": "translate",
+       "lv": "Kven pustar djupt?",
+       "en": "Who is breathing deeply?",
+       "also": [
+        "Who's breathing deeply?"
+       ]
+      },
+      {
+       "id": "t.27",
+       "type": "translate",
+       "lv": "Peter og Anna pustar djupt.",
+       "en": "Peter and Anna are breathing deeply."
+      },
+      {
+       "id": "t.28",
+       "type": "translate",
+       "lv": "Gjer Robert øvingar også?",
+       "en": "Is Robert doing exercises too?",
+       "also": [
+        "Is Robert also doing exercises?",
+        "Is Robert exercising too?"
+       ]
+      },
+      {
+       "id": "t.29",
+       "type": "translate",
+       "lv": "Nei, Robert og John gjer ikkje øvingar.",
+       "en": "No, Robert and John are not doing exercises.",
+       "also": [
+        "No, Robert and John aren't doing exercises.",
+        "No, Robert and John are not exercising."
+       ]
+      },
+      {
+       "id": "t.30",
+       "type": "translate",
+       "lv": "Robert, gjer øvingane dine!",
+       "en": "Robert, do your exercises!",
+       "also": [
+        "Robert, do exercises!",
+        "Robert, exercise!"
+       ]
+      },
+      {
+       "id": "t.31",
+       "type": "translate",
+       "lv": "Robert og John, gjer øvingane dykkar!",
+       "en": "Robert and John, do your exercises!",
+       "also": [
+        "Robert and John, do exercises!",
+        "Robert and John, exercise!"
+       ]
+      },
+      {
+       "id": "t.32",
+       "type": "translate",
+       "lv": "Fru Miller, gjer øvingane Dykkar!",
+       "en": "Mrs Miller, do your exercises!",
+       "also": [
+        "Mrs Miller, please do your exercises!",
+        "Mrs Miller, do exercises!"
+       ]
+      },
+      {
+       "id": "t.33",
+       "type": "translate",
+       "lv": "Ta to steg, og bli så ståande! (høfleg form)",
+       "en": "Take two steps and then stay standing!",
+       "also": [
+        "Take two steps and then stand still!"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

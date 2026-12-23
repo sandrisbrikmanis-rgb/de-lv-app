@@ -1,0 +1,824 @@
+{
+ "id": "pageConsonants",
+ "title": "Konsonantar og bokstavkombinasjonar",
+ "subtitle": "th, w, r, h, c, g, j, ch, sh, ph, gh, ng, s, t, x, qu",
+ "intro": "Nokre engelske konsonantar og bokstavkombinasjonar lyder annleis enn ein nordmann ventar, og nokre bokstavar er heilt stumme. Her er dei viktigaste døma for nybyrjarar.",
+ "sections": [
+  {
+   "key": "th",
+   "title": "th",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "th.0",
+       "lv": "Set tungespissen mot dei øvre framtennene og blås ut luft. Den ustemte lyden skriv vi th, den stemte dh. Ikkje sei s, z, t eller d!"
+      },
+      {
+       "id": "th.1",
+       "en": "thin",
+       "lv": "tynn",
+       "ipa": "thin"
+      },
+      {
+       "id": "th.2",
+       "en": "three",
+       "lv": "tre",
+       "ipa": "thri:"
+      },
+      {
+       "id": "th.3",
+       "en": "mouth",
+       "lv": "munn",
+       "ipa": "maoth"
+      },
+      {
+       "id": "th.4",
+       "en": "this",
+       "lv": "denne, dette",
+       "ipa": "dhis"
+      },
+      {
+       "id": "th.5",
+       "en": "they",
+       "lv": "dei",
+       "ipa": "dhei"
+      },
+      {
+       "id": "th.6",
+       "en": "mother",
+       "lv": "mora",
+       "ipa": "MAdha"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "w",
+   "title": "w og v",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "w.0",
+       "lv": "w er ein svært kort norsk o (som i «ost») med runda lepper. v lyder som norsk v. Skilnaden endrar tydinga."
+      },
+      {
+       "id": "w.1",
+       "en": "we",
+       "lv": "vi",
+       "ipa": "wi:"
+      },
+      {
+       "id": "w.2",
+       "en": "window",
+       "lv": "vindauget",
+       "ipa": "WINdåo"
+      },
+      {
+       "id": "w.3",
+       "en": "what?",
+       "lv": "kva?",
+       "ipa": "wåt"
+      },
+      {
+       "id": "w.4",
+       "en": "very",
+       "lv": "svært",
+       "ipa": "VEri"
+      },
+      {
+       "id": "w.5",
+       "en": "wine — vine",
+       "lv": "vin — vinranke",
+       "ipa": "wain — vain"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "r",
+   "title": "r",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "r.0",
+       "lv": "Tungespissen nærmar seg tannkjøttet, men rører ikkje ved det og dirrar ikkje. I Storbritannia blir r uttalt berre framfor vokal."
+      },
+      {
+       "id": "r.1",
+       "en": "red",
+       "lv": "raud",
+       "ipa": "red"
+      },
+      {
+       "id": "r.2",
+       "en": "room",
+       "lv": "rommet",
+       "ipa": "ro:m"
+      },
+      {
+       "id": "r.3",
+       "en": "car",
+       "lv": "bilen",
+       "ipa": "ka:"
+      },
+      {
+       "id": "r.4",
+       "en": "door",
+       "lv": "døra",
+       "ipa": "då:"
+      },
+      {
+       "id": "r.5",
+       "en": "work",
+       "lv": "arbeide",
+       "ipa": "wø:k"
+      },
+      {
+       "id": "r.6",
+       "en": "sister",
+       "lv": "systera",
+       "ipa": "SISta"
+      },
+      {
+       "id": "r.7",
+       "en": "far — far away",
+       "lv": "langt — langt borte",
+       "ipa": "fa: — fa:r eWEI"
+      },
+      {
+       "id": "r.8",
+       "lv": "Når neste ord byrjar med vokal, høyrer ein r igjen: *far away*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "h",
+   "title": "h",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "h.0",
+       "lv": "h er ei lita, mjuk utpusting, som norsk h i «ha». I nokre ord er han stum."
+      },
+      {
+       "id": "h.1",
+       "en": "house",
+       "lv": "huset",
+       "ipa": "haos"
+      },
+      {
+       "id": "h.2",
+       "en": "help",
+       "lv": "hjelpe",
+       "ipa": "help"
+      },
+      {
+       "id": "h.3",
+       "en": "herb",
+       "lv": "urt",
+       "ipa": "hø:b"
+      },
+      {
+       "id": "h.4",
+       "en": "hour",
+       "lv": "time",
+       "ipa": "aoa"
+      },
+      {
+       "id": "h.5",
+       "en": "honest",
+       "lv": "ærleg",
+       "ipa": "Ånist"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "c",
+   "title": "c",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "c.0",
+       "lv": "Framfor e, i og y lyder c vanlegvis som s, elles vanlegvis som k (om ch, sjå for seg)."
+      },
+      {
+       "id": "c.1",
+       "en": "city",
+       "lv": "byen",
+       "ipa": "SIti"
+      },
+      {
+       "id": "c.2",
+       "en": "pencil",
+       "lv": "blyanten",
+       "ipa": "PENsl"
+      },
+      {
+       "id": "c.3",
+       "en": "cat",
+       "lv": "katt",
+       "ipa": "kæt"
+      },
+      {
+       "id": "c.4",
+       "en": "cup",
+       "lv": "kopp",
+       "ipa": "kap"
+      },
+      {
+       "id": "c.5",
+       "en": "clean",
+       "lv": "rein",
+       "ipa": "kli:n"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "g",
+   "title": "g, j, dge og y",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "g.0",
+       "lv": "g lyder vanlegvis som g i norsk «god». Framfor e, i og y lyder han ofte som dzj, altså d og ein stemt sj. j og dge lyder alltid som dzj, men y først i ordet lyder som norsk j."
+      },
+      {
+       "id": "g.1",
+       "en": "garden",
+       "lv": "hagen",
+       "ipa": "GA:den"
+      },
+      {
+       "id": "g.2",
+       "en": "page",
+       "lv": "side",
+       "ipa": "peidzj"
+      },
+      {
+       "id": "g.3",
+       "en": "orange",
+       "lv": "appelsin",
+       "ipa": "Årindzj"
+      },
+      {
+       "id": "g.4",
+       "en": "job",
+       "lv": "jobb",
+       "ipa": "dzjåb"
+      },
+      {
+       "id": "g.5",
+       "en": "bridge",
+       "lv": "brua",
+       "ipa": "bridzj"
+      },
+      {
+       "id": "g.6",
+       "en": "yes",
+       "lv": "ja",
+       "ipa": "jes"
+      },
+      {
+       "id": "g.7",
+       "en": "young",
+       "lv": "ung",
+       "ipa": "jang"
+      },
+      {
+       "id": "g.8",
+       "lv": "Unntak der g framfor e og i lyder som g: *get* (get), *give* (giv), *girl* (gø:l)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ch",
+   "title": "ch, tch og sh",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "ch.0",
+       "lv": "ch og tch lyder vanlegvis som tsj, sh lyder som sj. I nokre ord lyder ch som k eller sj."
+      },
+      {
+       "id": "ch.1",
+       "en": "child",
+       "lv": "barnet",
+       "ipa": "tsjaild"
+      },
+      {
+       "id": "ch.2",
+       "en": "lunch",
+       "lv": "lunsj",
+       "ipa": "lantsj"
+      },
+      {
+       "id": "ch.3",
+       "en": "watch",
+       "lv": "sjå på; armbandsur",
+       "ipa": "wåtsj"
+      },
+      {
+       "id": "ch.4",
+       "en": "shoe",
+       "lv": "sko",
+       "ipa": "sjo:"
+      },
+      {
+       "id": "ch.5",
+       "en": "fish",
+       "lv": "fisk",
+       "ipa": "fisj"
+      },
+      {
+       "id": "ch.6",
+       "en": "school",
+       "lv": "skule",
+       "ipa": "sko:l"
+      },
+      {
+       "id": "ch.7",
+       "en": "machine",
+       "lv": "maskin",
+       "ipa": "meSJI:N"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ph",
+   "title": "ph og gh",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "ph.0",
+       "lv": "ph lyder som f. gh er vanlegvis stum, men i slutten av nokre ord lyder han som f."
+      },
+      {
+       "id": "ph.1",
+       "en": "phone",
+       "lv": "telefon",
+       "ipa": "fåon"
+      },
+      {
+       "id": "ph.2",
+       "en": "photo",
+       "lv": "foto, fotografi",
+       "ipa": "FÅOtåo"
+      },
+      {
+       "id": "ph.3",
+       "en": "night",
+       "lv": "natt",
+       "ipa": "nait"
+      },
+      {
+       "id": "ph.4",
+       "en": "daughter",
+       "lv": "dotter",
+       "ipa": "DÅ:ta"
+      },
+      {
+       "id": "ph.5",
+       "en": "enough",
+       "lv": "nok",
+       "ipa": "iNAF"
+      },
+      {
+       "id": "ph.6",
+       "en": "laugh",
+       "lv": "le",
+       "ipa": "la:f"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "klusie",
+   "title": "Stumme bokstavar",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.1",
+       "en": "knife",
+       "lv": "kniv — k framfor n",
+       "ipa": "naif"
+      },
+      {
+       "id": "k.2",
+       "en": "know",
+       "lv": "vite — k framfor n",
+       "ipa": "nåo"
+      },
+      {
+       "id": "k.3",
+       "en": "write",
+       "lv": "skrive — w framfor r",
+       "ipa": "rait"
+      },
+      {
+       "id": "k.4",
+       "en": "who?",
+       "lv": "kven? — w",
+       "ipa": "ho:"
+      },
+      {
+       "id": "k.5",
+       "en": "climb",
+       "lv": "klatre — b etter m",
+       "ipa": "klaim"
+      },
+      {
+       "id": "k.6",
+       "en": "listen",
+       "lv": "lytte — t",
+       "ipa": "LIsen"
+      },
+      {
+       "id": "k.7",
+       "en": "talk",
+       "lv": "snakke — l",
+       "ipa": "tå:k"
+      },
+      {
+       "id": "k.8",
+       "en": "answer",
+       "lv": "svare; svar — w",
+       "ipa": "A:Nsa"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ng",
+   "title": "ng",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "ng.0",
+       "lv": "ng i slutten av ordet er éin lyd gjennom nasen, som i norsk «song», og ein høyrer ingen eigen g. Inne i nokre ord blir g likevel uttalt."
+      },
+      {
+       "id": "ng.1",
+       "en": "sing",
+       "lv": "syngje",
+       "ipa": "sing"
+      },
+      {
+       "id": "ng.2",
+       "en": "long",
+       "lv": "lang",
+       "ipa": "lång"
+      },
+      {
+       "id": "ng.3",
+       "en": "singing",
+       "lv": "syngjande; synging",
+       "ipa": "SINGing"
+      },
+      {
+       "id": "ng.4",
+       "en": "finger",
+       "lv": "fingeren",
+       "ipa": "FINGga"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "s",
+   "title": "s og endinga -s",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s1.0",
+       "lv": "Først i ordet lyder s vanlegvis som norsk s. Mellom vokalar og i slutten av ordet lyder han ofte som z, ein stemt s, i nokre ord som sj eller zj (stemt sj)."
+      },
+      {
+       "id": "s1.1",
+       "en": "sister",
+       "lv": "systera",
+       "ipa": "SISta"
+      },
+      {
+       "id": "s1.2",
+       "en": "rose",
+       "lv": "rose",
+       "ipa": "råoz"
+      },
+      {
+       "id": "s1.3",
+       "en": "sugar",
+       "lv": "sukker",
+       "ipa": "SJOga"
+      },
+      {
+       "id": "s1.4",
+       "en": "television",
+       "lv": "fjernsyn",
+       "ipa": "TElivizjn"
+      }
+     ]
+    },
+    {
+     "title": "Endinga -s",
+     "items": [
+      {
+       "id": "s2.0",
+       "lv": "Endinga -s lyder som s etter p, t, k, f og th, men elles som z. Etter s, z, sj, tsj, zj, dzj blir ho uttalt som ei eiga staving (iz)."
+      },
+      {
+       "id": "s2.1",
+       "en": "books",
+       "lv": "bøker",
+       "ipa": "boks"
+      },
+      {
+       "id": "s2.2",
+       "en": "she works",
+       "lv": "ho arbeider",
+       "ipa": "sji: wø:ks"
+      },
+      {
+       "id": "s2.3",
+       "en": "beds",
+       "lv": "senger",
+       "ipa": "bedz"
+      },
+      {
+       "id": "s2.4",
+       "en": "he plays",
+       "lv": "han leikar",
+       "ipa": "hi: pleiz"
+      },
+      {
+       "id": "s2.5",
+       "en": "houses",
+       "lv": "hus",
+       "ipa": "HAOziz"
+      },
+      {
+       "id": "s2.6",
+       "en": "she watches",
+       "lv": "ho ser på",
+       "ipa": "sji: WÅtsjiz"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "t",
+   "title": "p, t, k",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.0",
+       "lv": "Først i ei staving med trykk blir p, t og k uttalte med eit lite pust, slik som på norsk. Etter s er det ikkje noko pust: *speak*."
+      },
+      {
+       "id": "t.1",
+       "en": "pen",
+       "lv": "pennen",
+       "ipa": "pen"
+      },
+      {
+       "id": "t.2",
+       "en": "tea",
+       "lv": "te",
+       "ipa": "ti:"
+      },
+      {
+       "id": "t.3",
+       "en": "key",
+       "lv": "nøkkelen",
+       "ipa": "ki:"
+      },
+      {
+       "id": "t.4",
+       "en": "speak",
+       "lv": "snakke",
+       "ipa": "spi:k"
+      }
+     ]
+    },
+    {
+     "title": "t inne i ordet",
+     "items": [
+      {
+       "id": "t2.0",
+       "lv": "I Storbritannia blir t mellom vokalar vanlegvis uttalt tydeleg. I USA lyder han framfor ei staving utan trykk raskt og mjukt, nesten som d."
+      },
+      {
+       "id": "t2.1",
+       "en": "water",
+       "lv": "vatnet",
+       "ipa": "WÅ:ta"
+      },
+      {
+       "id": "t2.2",
+       "en": "letter",
+       "lv": "brevet",
+       "ipa": "LEta"
+      },
+      {
+       "id": "t2.3",
+       "en": "better",
+       "lv": "betre",
+       "ipa": "BEta"
+      },
+      {
+       "id": "t2.4",
+       "en": "little",
+       "lv": "liten",
+       "ipa": "LItl"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ju",
+   "title": "new, student, Tuesday",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "j.0",
+       "lv": "Når ein lang o: er skriven med u, ue eller ew, høyrer ein i Storbritannia vanlegvis ein j etter n, t og d. I USA seier ein ikkje denne j-en. I orda *do*, *two* og *too* er det ingen j nokon stad."
+      },
+      {
+       "id": "j.1",
+       "en": "new",
+       "lv": "ung",
+       "ipa": "njo:"
+      },
+      {
+       "id": "j.2",
+       "en": "student",
+       "lv": "student",
+       "ipa": "STJO:dnt"
+      },
+      {
+       "id": "j.3",
+       "en": "Tuesday",
+       "lv": "tysdag",
+       "ipa": "TJO:Zdei"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "beigas",
+   "title": "Konsonantar i slutten av ordet",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "b.0",
+       "lv": "I slutten av ordet må du ikkje gjere b, d, g og v om til p, t, k og f, for det endrar tydinga. Vokalen framfor b, d, g og v blir uttalt lengre."
+      },
+      {
+       "id": "b.1",
+       "en": "bed — bet",
+       "lv": "seng — vedde",
+       "ipa": "bed — bet"
+      },
+      {
+       "id": "b.2",
+       "en": "bag — back",
+       "lv": "veske — rygg",
+       "ipa": "bæg — bæk"
+      },
+      {
+       "id": "b.3",
+       "en": "leave — leaf",
+       "lv": "reise bort — blad (på eit tre)",
+       "ipa": "li:v — li:f"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "x",
+   "title": "x og qu",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "x.0",
+       "lv": "x lyder vanlegvis som ks, men framfor ein vokal med trykk ofte som gz. qu lyder som kw."
+      },
+      {
+       "id": "x.1",
+       "en": "taxi",
+       "lv": "taxi",
+       "ipa": "TÆKsi"
+      },
+      {
+       "id": "x.2",
+       "en": "box",
+       "lv": "boks, kasse",
+       "ipa": "båks"
+      },
+      {
+       "id": "x.3",
+       "en": "exam",
+       "lv": "eksamen",
+       "ipa": "igZÆM"
+      },
+      {
+       "id": "x.4",
+       "en": "quick",
+       "lv": "rask",
+       "ipa": "kwik"
+      },
+      {
+       "id": "x.5",
+       "en": "question",
+       "lv": "spørsmål",
+       "ipa": "KWEStsjn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kopsavilkums",
+   "title": "Oversyn",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s.1",
+       "lv": "*th* → th eller dh, tungespissen mot dei øvre framtennene"
+      },
+      {
+       "id": "s.2",
+       "lv": "*w* → kort norsk o (som i «ost») med runda lepper"
+      },
+      {
+       "id": "s.3",
+       "lv": "*r* → i Storbritannia berre framfor vokal, i USA alltid"
+      },
+      {
+       "id": "s.4",
+       "lv": "*ce*, *ci*, *cy* → s"
+      },
+      {
+       "id": "s.5",
+       "lv": "*j*, *dge* → dzj"
+      },
+      {
+       "id": "s.6",
+       "lv": "*ch*, *tch* → tsj; *sh* → sj"
+      },
+      {
+       "id": "s.7",
+       "lv": "*ph* → f; *gh* er vanlegvis stum"
+      },
+      {
+       "id": "s.8",
+       "lv": "*kn* → n; *wr* → r"
+      },
+      {
+       "id": "s.9",
+       "lv": "*qu* → kw; *x* → ks eller gz"
+      },
+      {
+       "id": "s.10",
+       "lv": "endinga *-s* → s, z eller iz"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
