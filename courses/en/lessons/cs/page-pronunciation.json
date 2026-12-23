@@ -1,0 +1,663 @@
+{
+ "id": "pagePronunciation",
+ "title": "Výslovnost: samohlásky a přízvuk",
+ "subtitle": "Krátké a dlouhé samohlásky; dvojhlásky; nepřízvučná samohláska; přízvuk",
+ "intro": "V angličtině se jedno a totéž písmeno může vyslovovat různě. Proto se každé slovo uč společně s výslovností a přízvučnou slabikou.",
+ "sections": [
+  {
+   "key": "isie",
+   "title": "Krátké samohlásky",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.0",
+       "lv": "Výslovnost v závorkách je přibližná, zapsaná českými písmeny. Přízvučná slabika je napsána velkými písmeny. Po d, t, n píšeme y, ý místo i, í, aby se tyto souhlásky nečetly měkce. Značka ä je široké e, hláska mezi českým e a a. Značka w je krátké u se zaokrouhlenými rty, th a dh jsou neznělá a znělá hláska se špičkou jazyka u horních zubů a h je jen lehký neznělý výdech."
+      },
+      {
+       "id": "v.1",
+       "en": "man",
+       "lv": "muž",
+       "ipa": "män"
+      },
+      {
+       "id": "v.2",
+       "en": "bed",
+       "lv": "postel",
+       "ipa": "bed"
+      },
+      {
+       "id": "v.3",
+       "en": "sit",
+       "lv": "sedět",
+       "ipa": "sit"
+      },
+      {
+       "id": "v.4",
+       "en": "not",
+       "lv": "ne (zápor ne- u slovesa)",
+       "ipa": "not"
+      },
+      {
+       "id": "v.5",
+       "en": "clock",
+       "lv": "hodiny",
+       "ipa": "klok"
+      },
+      {
+       "id": "v.6",
+       "en": "but",
+       "lv": "ale",
+       "ipa": "bat"
+      },
+      {
+       "id": "v.7",
+       "en": "book",
+       "lv": "kniha",
+       "ipa": "buk"
+      },
+      {
+       "id": "v.8",
+       "lv": "Ve Velké Británii je ve slovech *not* a *clock* krátké otevřené o."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "garie",
+   "title": "Dlouhé samohlásky",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "g.0",
+       "lv": "Dlouhé samohlásky zapisujeme s čárkou: á, é, í, ó, ú."
+      },
+      {
+       "id": "g.1",
+       "en": "see",
+       "lv": "vidět",
+       "ipa": "sí"
+      },
+      {
+       "id": "g.2",
+       "en": "blue",
+       "lv": "modrý",
+       "ipa": "blú"
+      },
+      {
+       "id": "g.3",
+       "en": "car",
+       "lv": "auto",
+       "ipa": "ká"
+      },
+      {
+       "id": "g.4",
+       "en": "door",
+       "lv": "dveře",
+       "ipa": "dó"
+      },
+      {
+       "id": "g.5",
+       "en": "girl",
+       "lv": "dívka",
+       "ipa": "gél"
+      },
+      {
+       "id": "g.6",
+       "en": "word",
+       "lv": "slovo",
+       "ipa": "wéd"
+      },
+      {
+       "id": "g.7",
+       "lv": "Ve Velké Británii se r v těchto slovech nevyslovuje, jen prodlužuje samohlásku. Hláska é ve slovech *girl* a *word* není úplně české é: jazyk je uprostřed úst, rty nejsou zaokrouhlené."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pari",
+   "title": "Hláska mění význam",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Tato slova se liší jen samohláskou, proto je vyslovuj pečlivě."
+      },
+      {
+       "id": "p.1",
+       "en": "ship — sheep",
+       "lv": "loď — ovce",
+       "ipa": "šip — šíp"
+      },
+      {
+       "id": "p.2",
+       "en": "live — leave",
+       "lv": "žít — odjet",
+       "ipa": "liv — lív"
+      },
+      {
+       "id": "p.3",
+       "en": "full — fool",
+       "lv": "plný — hlupák",
+       "ipa": "ful — fúl"
+      },
+      {
+       "id": "p.4",
+       "en": "man — men",
+       "lv": "muž — muži",
+       "ipa": "män — men"
+      },
+      {
+       "id": "p.5",
+       "en": "cat — cut",
+       "lv": "kočka — řezat",
+       "ipa": "kät — kat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "divskani",
+   "title": "Dvojhlásky",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "w.1",
+       "en": "say",
+       "lv": "říkat, říct",
+       "ipa": "sej"
+      },
+      {
+       "id": "w.2",
+       "en": "name",
+       "lv": "slovo",
+       "ipa": "nejm"
+      },
+      {
+       "id": "w.3",
+       "en": "my",
+       "lv": "můj",
+       "ipa": "maj"
+      },
+      {
+       "id": "w.4",
+       "en": "go",
+       "lv": "jít",
+       "ipa": "gou"
+      },
+      {
+       "id": "w.5",
+       "en": "now",
+       "lv": "teď",
+       "ipa": "nau"
+      },
+      {
+       "id": "w.6",
+       "en": "boy",
+       "lv": "chlapec",
+       "ipa": "boj"
+      },
+      {
+       "id": "w.7",
+       "en": "here",
+       "lv": "tady",
+       "ipa": "hia"
+      },
+      {
+       "id": "w.8",
+       "en": "chair",
+       "lv": "židle",
+       "ipa": "čea"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "neuzsverts",
+   "title": "Nepřízvučná samohláska",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "x.0",
+       "lv": "V nepřízvučné slabice je samohláska často velmi krátká a nejasná, ať je tam jakékoli písmeno. V závorkách ji zapisujeme jako e nebo a."
+      },
+      {
+       "id": "x.1",
+       "en": "about",
+       "lv": "o; přibližně",
+       "ipa": "eBAUT"
+      },
+      {
+       "id": "x.2",
+       "en": "teacher",
+       "lv": "učitel, učitelka",
+       "ipa": "TÝča"
+      },
+      {
+       "id": "x.3",
+       "en": "banana",
+       "lv": "banán",
+       "ipa": "beNÁna"
+      },
+      {
+       "id": "x.4",
+       "en": "lemon",
+       "lv": "citron",
+       "ipa": "LEmen"
+      },
+      {
+       "id": "x.5",
+       "en": "a cup of tea",
+       "lv": "šálek čaje",
+       "ipa": "e kap ev tý"
+      },
+      {
+       "id": "x.6",
+       "lv": "Také malá slova *a*, *the*, *of*, *to*, *and* se ve větě obvykle vyslovují krátce a slabě."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "e",
+   "title": "Němé e na konci slova",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e.0",
+       "lv": "Písmeno e na konci slova se obvykle nevyslovuje. Samohláska před ním zní často stejně jako název písmena v anglické abecedě."
+      },
+      {
+       "id": "e.1",
+       "en": "hat — hate",
+       "lv": "klobouk — nenávidět",
+       "ipa": "hät — hejt"
+      },
+      {
+       "id": "e.2",
+       "en": "win — wine",
+       "lv": "vyhrát — víno",
+       "ipa": "win — wajn"
+      },
+      {
+       "id": "e.3",
+       "en": "not — note",
+       "lv": "ne — poznámka",
+       "ipa": "not — nout"
+      },
+      {
+       "id": "e.4",
+       "en": "cut — cute",
+       "lv": "řezat — roztomilý, milý",
+       "ipa": "kat — kjút"
+      },
+      {
+       "id": "e.5",
+       "lv": "Existují výjimky: *come* (kam), *have* (häv), *give* (giv), *love* (lav)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "burti",
+   "title": "Nejčastější skupiny písmen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "b.1",
+       "en": "tree, read",
+       "lv": "strom, číst — ee, ea",
+       "ipa": "trí, ríd"
+      },
+      {
+       "id": "b.2",
+       "en": "school, book",
+       "lv": "škola, kniha — oo je dlouhé nebo krátké",
+       "ipa": "skúl, buk"
+      },
+      {
+       "id": "b.3",
+       "en": "rain, day",
+       "lv": "déšť, den — ai, ay",
+       "ipa": "rejn, dej"
+      },
+      {
+       "id": "b.4",
+       "en": "night, light",
+       "lv": "noc, světlo — igh",
+       "ipa": "najt, lajt"
+      },
+      {
+       "id": "b.5",
+       "en": "house, brown",
+       "lv": "dům, hnědý — ou, ow",
+       "ipa": "haus, braun"
+      },
+      {
+       "id": "b.6",
+       "en": "snow, boat",
+       "lv": "sníh, člun — ow, oa",
+       "ipa": "snou, bout"
+      },
+      {
+       "id": "b.7",
+       "en": "draw, autumn",
+       "lv": "kreslit, podzim — aw, au",
+       "ipa": "dró, Ótem"
+      },
+      {
+       "id": "b.8",
+       "en": "bird, nurse",
+       "lv": "pták, zdravotní sestra — ir, ur",
+       "ipa": "béd, nés"
+      },
+      {
+       "id": "b.9",
+       "lv": "I tady jsou výjimky: *bread* (bred) — chléb, *friend* (frend) — přítel."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "a",
+   "title": "Písmeno a ve slovech *ask*, *bath*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.0",
+       "lv": "V řadě častých slov se ve Velké Británii říká dlouhé á, ale v USA široké e (ä)."
+      },
+      {
+       "id": "a.1",
+       "en": "ask",
+       "lv": "ptát se",
+       "ipa": "ásk"
+      },
+      {
+       "id": "a.2",
+       "en": "bath",
+       "lv": "vana",
+       "ipa": "báth"
+      },
+      {
+       "id": "a.3",
+       "en": "class",
+       "lv": "třída",
+       "ipa": "klás"
+      },
+      {
+       "id": "a.4",
+       "en": "dance",
+       "lv": "tančit",
+       "ipa": "dáns"
+      },
+      {
+       "id": "a.5",
+       "en": "half",
+       "lv": "polovina",
+       "ipa": "háf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "uzsvars",
+   "title": "Kde je přízvuk?",
+   "groups": [
+    {
+     "title": "1. Podstatná a přídavná jména se dvěma slabikami",
+     "items": [
+      {
+       "id": "u1.0",
+       "lv": "Přízvuk je obvykle na první slabice, stejně jako v češtině."
+      },
+      {
+       "id": "u1.1",
+       "en": "table",
+       "lv": "stůl",
+       "ipa": "TEJbl"
+      },
+      {
+       "id": "u1.2",
+       "en": "garden",
+       "lv": "zahrada",
+       "ipa": "GÁden"
+      },
+      {
+       "id": "u1.3",
+       "en": "happy",
+       "lv": "šťastný",
+       "ipa": "HÄpi"
+      }
+     ]
+    },
+    {
+     "title": "2. Slovesa se dvěma slabikami",
+     "items": [
+      {
+       "id": "u2.0",
+       "lv": "Přízvuk je často na druhé slabice, ale ne vždy: *answer* a *listen* ho mají na první."
+      },
+      {
+       "id": "u2.1",
+       "en": "begin",
+       "lv": "začít",
+       "ipa": "biGIN"
+      },
+      {
+       "id": "u2.2",
+       "en": "forget",
+       "lv": "zapomenout",
+       "ipa": "feGET"
+      },
+      {
+       "id": "u2.3",
+       "en": "repeat",
+       "lv": "opakovat",
+       "ipa": "riPÍT"
+      }
+     ]
+    },
+    {
+     "title": "3. Slova s -tion a -ic",
+     "items": [
+      {
+       "id": "u3.0",
+       "lv": "Přízvuk je téměř vždy těsně před touto koncovkou."
+      },
+      {
+       "id": "u3.1",
+       "en": "station",
+       "lv": "stanice, nádraží",
+       "ipa": "STEJšn"
+      },
+      {
+       "id": "u3.2",
+       "en": "information",
+       "lv": "informace",
+       "ipa": "infeMEJšn"
+      },
+      {
+       "id": "u3.3",
+       "en": "music",
+       "lv": "hudba",
+       "ipa": "MJÚzik"
+      }
+     ]
+    },
+    {
+     "title": "4. Složená slova",
+     "items": [
+      {
+       "id": "u4.0",
+       "lv": "U podstatných jmen složených ze dvou slov je přízvuk obvykle na první části."
+      },
+      {
+       "id": "u4.1",
+       "en": "bedroom",
+       "lv": "ložnice",
+       "ipa": "BEDrúm"
+      },
+      {
+       "id": "u4.2",
+       "en": "homework",
+       "lv": "domácí úkol",
+       "ipa": "HOUMwék"
+      }
+     ]
+    },
+    {
+     "title": "5. Přízvuk mění význam",
+     "items": [
+      {
+       "id": "u5.1",
+       "en": "a present — to present",
+       "lv": "dárek — představit, předat",
+       "ipa": "e PREznt — tu priZENT"
+      },
+      {
+       "id": "u5.2",
+       "en": "a record — to record",
+       "lv": "rekord; záznam — nahrát",
+       "ipa": "e REkód — tu riKÓD"
+      },
+      {
+       "id": "u5.3",
+       "en": "thirteen — thirty",
+       "lv": "třináct — třicet",
+       "ipa": "théTÝN — THÉty"
+      },
+      {
+       "id": "u5.4",
+       "lv": "V angličtině se přízvuk v písmu neoznačuje a pravidla mají výjimky. Přízvuk se uč společně se slovem."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gbusa",
+   "title": "Ve Velké Británii a v USA",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "z.0",
+       "lv": "Nejdůležitější rozdíly mezi britskou a americkou výslovností. Obě jsou správné, ale vyber si jednu."
+      },
+      {
+       "id": "z.1",
+       "en": "door",
+       "lv": "dveře: ve Velké Británii (dó), v USA (dór)"
+      },
+      {
+       "id": "z.2",
+       "en": "not",
+       "lv": "ne: ve Velké Británii (not), v USA (nát)"
+      },
+      {
+       "id": "z.3",
+       "en": "ask",
+       "lv": "ptát se: ve Velké Británii (ásk), v USA (äsk)"
+      },
+      {
+       "id": "z.4",
+       "en": "new",
+       "lv": "nový: ve Velké Británii (njú), v USA (nú)"
+      },
+      {
+       "id": "z.5",
+       "en": "water",
+       "lv": "voda: ve Velké Británii (WÓta), v USA (WÓder)"
+      },
+      {
+       "id": "z.6",
+       "en": "tomato",
+       "lv": "rajče: ve Velké Británii (teMÁtou), v USA (teMEJdou)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "lekcijas",
+   "title": "Poznámky k výslovnosti z 1. a 2. lekce",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "l.1",
+       "lv": "*come* (kam): písmeno o tu zní jako krátké a, koncové e se nevyslovuje."
+      },
+      {
+       "id": "l.2",
+       "lv": "*go* (gou), ale *do* (dú): jedno písmeno, dvě hlásky."
+      },
+      {
+       "id": "l.3",
+       "lv": "*goes* (gouz), ale *does* (daz)."
+      },
+      {
+       "id": "l.4",
+       "lv": "*work* (wék): or po w často zní jako dlouhé é."
+      },
+      {
+       "id": "l.5",
+       "lv": "*ask* (ásk) a *answer* (ÁNsa): dlouhé á. Písmeno w se ve slově *answer* nevyslovuje."
+      },
+      {
+       "id": "l.6",
+       "lv": "*draw* (dró): aw zní jako dlouhé ó."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kopsavilkums",
+   "title": "Shrnutí",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s.1",
+       "lv": "Délka a zvuk samohlásky mění význam: *ship* — *sheep*, *man* — *men*."
+      },
+      {
+       "id": "s.2",
+       "lv": "Nepřízvučná samohláska se vyslovuje krátce a nejasně: *about*, *teacher*."
+      },
+      {
+       "id": "s.3",
+       "lv": "Němé e na konci mění předchozí samohlásku: *hat* — *hate*."
+      },
+      {
+       "id": "s.4",
+       "lv": "U podstatných jmen je přízvuk častěji na začátku, u sloves často na druhé slabice."
+      },
+      {
+       "id": "s.5",
+       "lv": "Ve Velké Británii se r po samohlásce nevyslovuje, pokud nenásleduje další samohláska: *car* (ká), *door* (dó)."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

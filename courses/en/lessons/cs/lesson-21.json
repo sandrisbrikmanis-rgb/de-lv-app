@@ -1,0 +1,837 @@
+{
+ "id": "lesson21",
+ "title": "Lekce 21",
+ "subtitle": "where … from? / where … to? / where?, from / out of / with",
+ "intro": "Dvacátá první lekce: where … from? (odkud?), where … to? (kam?) a where? (kde?), předložky from, out of a with.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Text / Čtení",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "The woodcutters are working in the barn.",
+       "lv": "Dřevorubci pracují ve stodole."
+      },
+      {
+       "id": "d.2",
+       "en": "They are sawing and chopping wood.",
+       "lv": "Řežou a štípou dříví."
+      },
+      {
+       "id": "d.3",
+       "en": "They have saws and axes.",
+       "lv": "Mají pily a sekery."
+      },
+      {
+       "id": "d.4",
+       "en": "Two men are sawing with one saw; one man is chopping wood with an axe.",
+       "lv": "Dva muži řežou jednou pilou; jeden muž štípe dříví sekerou."
+      },
+      {
+       "id": "d.5",
+       "en": "The father is in the field.",
+       "lv": "Otec je na poli."
+      },
+      {
+       "id": "d.6",
+       "en": "He is coming from the field.",
+       "lv": "Přichází z pole."
+      },
+      {
+       "id": "d.7",
+       "en": "He has an axe in his hand.",
+       "lv": "V ruce má sekeru."
+      },
+      {
+       "id": "d.8",
+       "en": "He wants to go to the barn.",
+       "lv": "Chce jít do stodoly."
+      },
+      {
+       "id": "d.9",
+       "en": "He wants to help the woodcutters.",
+       "lv": "Chce pomoct dřevorubcům."
+      },
+      {
+       "id": "d.10",
+       "en": "A man is climbing down from the mountain.",
+       "lv": "Nějaký muž schází z hory."
+      },
+      {
+       "id": "d.11",
+       "en": "He is crossing the bridge and coming into the yard.",
+       "lv": "Jde přes most a přichází na dvůr."
+      },
+      {
+       "id": "d.12",
+       "en": "He wants to speak to the father.",
+       "lv": "Chce mluvit s otcem."
+      },
+      {
+       "id": "d.13",
+       "en": "The mother is coming out of the house.",
+       "lv": "Matka vychází z domu."
+      },
+      {
+       "id": "d.14",
+       "en": "She is going into the yard and calling the father.",
+       "lv": "Jde na dvůr a volá otce."
+      },
+      {
+       "id": "d.15",
+       "en": "The father is coming out of the barn.",
+       "lv": "Otec vychází ze stodoly."
+      },
+      {
+       "id": "d.16",
+       "en": "He is greeting the man and going into the room with him.",
+       "lv": "Zdraví muže a vchází s ním do pokoje."
+      },
+      {
+       "id": "d.17",
+       "en": "The farmer is coming out of the kitchen.",
+       "lv": "Farmářka vychází z kuchyně."
+      },
+      {
+       "id": "d.18",
+       "en": "She has to fetch milk.",
+       "lv": "Musí jít pro mléko."
+      },
+      {
+       "id": "d.19",
+       "en": "She is hurrying to the cellar.",
+       "lv": "Spěchá do sklepa."
+      },
+      {
+       "id": "d.20",
+       "en": "She is taking the milk.",
+       "lv": "Bere mléko."
+      },
+      {
+       "id": "d.21",
+       "en": "She is climbing out of the cellar with a bucket.",
+       "lv": "Vylézá ze sklepa s kbelíkem."
+      },
+      {
+       "id": "d.22",
+       "en": "She is going back to the kitchen.",
+       "lv": "Vrací se do kuchyně."
+      },
+      {
+       "id": "d.23",
+       "en": "She is working hard in the kitchen.",
+       "lv": "Pilně pracuje v kuchyni."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Slovíčka",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "the woodcutter",
+       "lv": "dřevorubec",
+       "ipa": "dhe WUDkata"
+      },
+      {
+       "id": "v.2",
+       "en": "saw",
+       "lv": "řezat pilou",
+       "ipa": "só"
+      },
+      {
+       "id": "v.3",
+       "en": "chop wood",
+       "lv": "štípat dříví",
+       "ipa": "čop wud"
+      },
+      {
+       "id": "v.4",
+       "en": "the axe",
+       "lv": "sekera",
+       "ipa": "dhí äks"
+      },
+      {
+       "id": "v.5",
+       "en": "from",
+       "lv": "z, od",
+       "ipa": "from"
+      },
+      {
+       "id": "v.6",
+       "en": "out of",
+       "lv": "z, ven z",
+       "ipa": "aut ov"
+      },
+      {
+       "id": "v.7",
+       "en": "with",
+       "lv": "s, se",
+       "ipa": "widh"
+      },
+      {
+       "id": "v.8",
+       "en": "help",
+       "lv": "pomáhat",
+       "ipa": "help"
+      },
+      {
+       "id": "v.9",
+       "en": "come out of",
+       "lv": "vyjít z",
+       "ipa": "kam aut ov"
+      },
+      {
+       "id": "v.10",
+       "en": "I come out",
+       "lv": "já vycházím",
+       "ipa": "aj kam aut"
+      },
+      {
+       "id": "v.11",
+       "en": "you come out",
+       "lv": "ty vycházíš",
+       "ipa": "jú kam aut"
+      },
+      {
+       "id": "v.12",
+       "en": "he comes out",
+       "lv": "on vychází",
+       "ipa": "hí kamz aut"
+      },
+      {
+       "id": "v.13",
+       "en": "climb down from",
+       "lv": "sejít z, slézt z",
+       "ipa": "klajm daun from"
+      },
+      {
+       "id": "v.14",
+       "en": "call",
+       "lv": "volat",
+       "ipa": "kól"
+      },
+      {
+       "id": "v.15",
+       "en": "fetch",
+       "lv": "jít pro, přinést",
+       "ipa": "feč"
+      },
+      {
+       "id": "v.16",
+       "en": "run, hurry",
+       "lv": "běžet, spěchat",
+       "ipa": "ran, HAri"
+      },
+      {
+       "id": "v.17",
+       "en": "come back, go back",
+       "lv": "vrátit se, jít zpátky",
+       "ipa": "kam bäk, gou bäk"
+      },
+      {
+       "id": "v.18",
+       "en": "find",
+       "lv": "najít",
+       "ipa": "fajnd"
+      },
+      {
+       "id": "v.19",
+       "en": "see",
+       "lv": "vidět",
+       "ipa": "sí"
+      },
+      {
+       "id": "v.20",
+       "en": "you see",
+       "lv": "ty vidíš",
+       "ipa": "jú sí"
+      },
+      {
+       "id": "v.21",
+       "en": "he sees",
+       "lv": "on vidí",
+       "ipa": "hí síz"
+      },
+      {
+       "id": "v.22",
+       "en": "work hard",
+       "lv": "pilně pracovat",
+       "ipa": "wék hád"
+      },
+      {
+       "id": "v.23",
+       "en": "the barn",
+       "lv": "stodola",
+       "ipa": "dhe bán"
+      },
+      {
+       "id": "v.24",
+       "en": "the field",
+       "lv": "pole",
+       "ipa": "dhe fíld"
+      },
+      {
+       "id": "v.25",
+       "en": "the mountain",
+       "lv": "hora",
+       "ipa": "dhe MAUNtyn"
+      },
+      {
+       "id": "v.26",
+       "en": "the bridge",
+       "lv": "most",
+       "ipa": "dhe bridž"
+      },
+      {
+       "id": "v.27",
+       "en": "the yard",
+       "lv": "dvůr",
+       "ipa": "dhe jád"
+      },
+      {
+       "id": "v.28",
+       "en": "the cellar",
+       "lv": "sklep",
+       "ipa": "dhe SEla"
+      },
+      {
+       "id": "v.29",
+       "en": "the kitchen",
+       "lv": "kuchyně",
+       "ipa": "dhe KIčin"
+      },
+      {
+       "id": "v.30",
+       "en": "the milk",
+       "lv": "mléko",
+       "ipa": "dhe milk"
+      },
+      {
+       "id": "v.31",
+       "en": "the bucket",
+       "lv": "kbelík",
+       "ipa": "dhe BAkit"
+      },
+      {
+       "id": "v.32",
+       "en": "the saw",
+       "lv": "pila",
+       "ipa": "dhe só"
+      },
+      {
+       "id": "v.33",
+       "en": "arrive",
+       "lv": "přijít, dorazit",
+       "ipa": "eRAJV"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "*from*, *out of*, *with*",
+     "id": "g-de",
+     "items": [
+      {
+       "id": "g1.1",
+       "en": "from",
+       "lv": "z, od"
+      },
+      {
+       "id": "g1.2",
+       "en": "out of",
+       "lv": "z, ven z (zevnitř)"
+      },
+      {
+       "id": "g1.3",
+       "en": "with",
+       "lv": "s, se"
+      },
+      {
+       "id": "g1.4",
+       "en": "with the man",
+       "lv": "s mužem"
+      },
+      {
+       "id": "g1.5",
+       "en": "from the field",
+       "lv": "z pole"
+      },
+      {
+       "id": "g1.6",
+       "en": "out of the kitchen",
+       "lv": "z kuchyně"
+      },
+      {
+       "id": "g1.7",
+       "lv": "Podstatné jméno se po předložce nemění. Osobní zájmena mají zvláštní tvar: *with him* — s ním, *from her* — od ní."
+      },
+      {
+       "id": "g1.8",
+       "lv": "Ne každé české „s“ je *with*: *speak to the father* — mluvit s otcem, *a bucket of milk* — kbelík s mlékem."
+      }
+     ]
+    },
+    {
+     "title": "Odkud? — *where … from?*",
+     "id": "g-dedonde",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "České „z“ se anglicky vyjadřuje různě: *from* — z nějakého místa; *out of* — ven zevnitř; *off* — pryč z povrchu. V otázce zůstává *from* na konci."
+      },
+      {
+       "id": "g2.2",
+       "en": "The farmer is in the kitchen.",
+       "lv": "Farmářka je v kuchyni."
+      },
+      {
+       "id": "g2.3",
+       "en": "Where is she coming from?",
+       "lv": "Odkud přichází ona?"
+      },
+      {
+       "id": "g2.4",
+       "en": "She is coming out of the kitchen.",
+       "lv": "Vychází z kuchyně."
+      },
+      {
+       "id": "g2.5",
+       "en": "The book is in the wardrobe.",
+       "lv": "Kniha je ve skříni."
+      },
+      {
+       "id": "g2.6",
+       "en": "I am taking the book out of the wardrobe.",
+       "lv": "Vyndávám knihu ze skříně."
+      },
+      {
+       "id": "g2.7",
+       "en": "The boy is on the roof.",
+       "lv": "Chlapec je na střeše."
+      },
+      {
+       "id": "g2.8",
+       "en": "He is climbing down from the roof.",
+       "lv": "Slézá ze střechy."
+      },
+      {
+       "id": "g2.9",
+       "en": "I am taking the book off the wardrobe.",
+       "lv": "Sundávám knihu ze skříně."
+      }
+     ]
+    },
+    {
+     "title": "*where … from?* / *where … to?* / *where?*",
+     "id": "g-trisj",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "Where is he coming from? — From the field.",
+       "lv": "Odkud přichází? — Z pole."
+      },
+      {
+       "id": "g3.2",
+       "en": "Where is he going? — To the barn.",
+       "lv": "Kam jde? — Do stodoly."
+      },
+      {
+       "id": "g3.3",
+       "en": "Where is he working? — In the barn.",
+       "lv": "Kde pracuje? — Ve stodole."
+      },
+      {
+       "id": "g3.4",
+       "lv": "V otázce „kam?“ se slovo *to* obvykle neříká: *Where is he going?* V otázce „odkud?“ se slovo *from* vynechat nesmí."
+      }
+     ]
+    },
+    {
+     "title": "Od někoho — *'s house*",
+     "id": "g-casade",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Přichází-li někdo z domu jiného člověka, anglicky se přidává *'s* a často také *house*: *We are coming from a friend's house.* — Přicházíme od přítele. *friend* je přítel i přítelkyně."
+      }
+     ]
+    },
+    {
+     "title": "Materiál",
+     "id": "g-mat",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Materiál, z něhož něco je, se uvádí pomocí *made of* (20. lekce). Pokud se materiál při zpracování hodně promění, často se říká *made from*."
+      },
+      {
+       "id": "g5.2",
+       "en": "The doors are made of wood.",
+       "lv": "Dveře jsou ze dřeva."
+      },
+      {
+       "id": "g5.3",
+       "en": "The windows are made of glass.",
+       "lv": "Okna jsou ze skla."
+      },
+      {
+       "id": "g5.4",
+       "en": "The pillows are made of feathers.",
+       "lv": "Polštáře jsou z peří."
+      },
+      {
+       "id": "g5.5",
+       "en": "Clothes are made from wool.",
+       "lv": "Z vlny se vyrábí oblečení."
+      }
+     ]
+    },
+    {
+     "title": "*back* a *again*",
+     "id": "g-volver",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*back* znamená „zpátky“: *go back* — jít zpátky, *come back* — vrátit se. *again* znamená „znovu, zase“ a stojí obvykle na konci věty (17. lekce)."
+      },
+      {
+       "id": "g6.2",
+       "en": "She is going back to the kitchen.",
+       "lv": "Vrací se do kuchyně."
+      },
+      {
+       "id": "g6.3",
+       "en": "She is working again.",
+       "lv": "Znovu pracuje."
+      }
+     ]
+    },
+    {
+     "title": "*come out* — vyjít ven",
+     "id": "g-salir",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "*come out* — vyjít (směrem k mluvčímu), *go out* — vyjít (pryč od mluvčího). Říkáme-li, odkud, přidává se *of*: *come out of the house*."
+      },
+      {
+       "id": "g7.1",
+       "en": "I come out",
+       "lv": "já vycházím"
+      },
+      {
+       "id": "g7.2",
+       "en": "you come out",
+       "lv": "ty vycházíš"
+      },
+      {
+       "id": "g7.3",
+       "en": "he / she comes out",
+       "lv": "on / ona vychází"
+      },
+      {
+       "id": "g7.4",
+       "en": "we come out",
+       "lv": "my vycházíme"
+      },
+      {
+       "id": "g7.5",
+       "en": "you come out",
+       "lv": "vy vycházíte"
+      },
+      {
+       "id": "g7.6",
+       "en": "they come out",
+       "lv": "oni / ony vycházejí"
+      }
+     ]
+    },
+    {
+     "title": "*the axe*, *an axe*",
+     "id": "g-hacha",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "*axe* začíná samohláskou, proto se říká *an axe*, ne *a*. V množném čísle — *axes*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Výslovnost",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Písmeno x zní ve slově *axe* jako ks a koncové e se nevyslovuje: (äks)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Písmena aw a písmeno a před ll obvykle znějí jako dlouhé ó: *saw* (só), *call* (kól)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Písmena tch znějí jako č a také ch obvykle zní jako č: *chop* (čop), *fetch* (feč)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Ve slovech *climb* (klajm), *find* (fajnd) a *arrive* (eRAJV) zní písmeno i jako aj."
+      },
+      {
+       "id": "i.5",
+       "lv": "Písmeno r před souhláskou se ve Velké Británii nevyslovuje: *yard* (jád), *hard* (hád), *work* (wék)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Cvičení",
+   "intro": "Odpovídej podle textu ke čtení.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "Where is the father coming from? → He is coming from the field.",
+       "lv": "otázka → odpověď"
+      },
+      {
+       "id": "u.2",
+       "en": "Where does he want to go? → He wants to go to the barn.",
+       "lv": "otázka → odpověď"
+      },
+      {
+       "id": "u.3",
+       "en": "Where is he speaking to the woodcutters? → He is speaking to the woodcutters in the barn.",
+       "lv": "otázka → odpověď"
+      },
+      {
+       "id": "u.4",
+       "en": "Where is the man climbing down from? → He is climbing down from the mountain.",
+       "lv": "otázka → odpověď"
+      },
+      {
+       "id": "u.5",
+       "en": "Where is he going? → He is going into the yard.",
+       "lv": "otázka → odpověď"
+      },
+      {
+       "id": "u.6",
+       "en": "Where does he find the father? → He finds the father in the yard.",
+       "lv": "otázka → odpověď"
+      },
+      {
+       "id": "u.7",
+       "en": "Where is the mother coming from? → She is coming out of the house.",
+       "lv": "otázka → odpověď"
+      },
+      {
+       "id": "u.8",
+       "en": "Where is she going? → She is going into the yard.",
+       "lv": "otázka → odpověď"
+      },
+      {
+       "id": "u.9",
+       "en": "Where does she see the man? → She sees the man in the yard.",
+       "lv": "otázka → odpověď"
+      },
+      {
+       "id": "u.10",
+       "en": "Where is the farmer coming from? → She is coming out of the kitchen.",
+       "lv": "otázka → odpověď"
+      },
+      {
+       "id": "u.11",
+       "en": "Where is she hurrying to? → She is hurrying to the cellar.",
+       "lv": "otázka → odpověď"
+      },
+      {
+       "id": "u.12",
+       "en": "Where is there a bucket of milk? → There is a bucket of milk in the cellar.",
+       "lv": "otázka → odpověď"
+      },
+      {
+       "id": "u.13",
+       "en": "Where is she climbing out of? → She is climbing out of the cellar.",
+       "lv": "otázka → odpověď"
+      },
+      {
+       "id": "u.14",
+       "en": "Where is she going back to? → She is going back to the kitchen.",
+       "lv": "otázka → odpověď"
+      },
+      {
+       "id": "u.15",
+       "en": "Where is she working hard? → She is working hard in the kitchen.",
+       "lv": "otázka → odpověď"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Přelož",
+   "intro": "Řekni anglicky. Na kartičce se potom ukáže odpověď.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Všechny sešity jsou v tašce.",
+       "en": "All the exercise books are in the school bag.",
+       "also": [
+        "All the exercise books are in the bag."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Vyndávám sešity z tašky.",
+       "en": "I am taking the exercise books out of the school bag.",
+       "also": [
+        "I'm taking the exercise books out of the school bag.",
+        "I am taking the exercise books out of the bag.",
+        "I'm taking the exercise books out of the bag."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Vytahuji hodinky z kapsy.",
+       "en": "I am taking the watch out of my pocket.",
+       "also": [
+        "I'm taking the watch out of my pocket.",
+        "I am pulling the watch out of my pocket.",
+        "I'm pulling the watch out of my pocket."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Kbelík s mlékem stojí ve sklepě.",
+       "en": "There is a bucket of milk in the cellar.",
+       "also": [
+        "There's a bucket of milk in the cellar.",
+        "The bucket of milk is in the cellar."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Nesu kbelík ze sklepa.",
+       "en": "I am carrying the bucket out of the cellar.",
+       "also": [
+        "I'm carrying the bucket out of the cellar.",
+        "I am carrying the bucket from the cellar."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Sundávám klobouk z hlavy.",
+       "en": "I am taking the hat off my head.",
+       "also": [
+        "I'm taking the hat off my head.",
+        "I am taking off my hat.",
+        "I'm taking off my hat."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Obraz visí na stěně.",
+       "en": "The picture is hanging on the wall.",
+       "also": [
+        "The picture is on the wall."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Otec sundává obraz ze stěny.",
+       "en": "The father is taking the picture off the wall.",
+       "also": [
+        "The father is taking the picture down from the wall."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Noty leží na klavíru.",
+       "en": "The sheet music is on the piano."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Sundávám noty z klavíru.",
+       "en": "I am taking the sheet music off the piano.",
+       "also": [
+        "I'm taking the sheet music off the piano."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Přicházíme od přítele.",
+       "en": "We are coming from a friend's house.",
+       "also": [
+        "We're coming from a friend's house.",
+        "We are coming from a friend's."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Přicházíme od své přítelkyně.",
+       "en": "We are coming from our friend's house.",
+       "also": [
+        "We're coming from our friend's house.",
+        "We are coming from our friend's."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Přicházíme od učitele.",
+       "en": "We are coming from the teacher's house.",
+       "also": [
+        "We're coming from the teacher's house.",
+        "We are coming from the teacher's."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Všichni přicházejí od přítele nebo od učitele.",
+       "en": "Everyone is coming from a friend's house or from the teacher's house.",
+       "also": [
+        "Everyone is coming from a friend's or the teacher's house."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

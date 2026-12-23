@@ -1,0 +1,861 @@
+{
+ "id": "lesson18",
+ "title": "Lekce 18",
+ "subtitle": "kam? / kde?, to / into / onto, in / on / at",
+ "intro": "Osmnáctá lekce: where? (kam? a kde?), předložky to, into, onto a in, on, at.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Text / Čtení",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Where are you going?",
+       "lv": "Kam jdeš?"
+      },
+      {
+       "id": "d.2",
+       "en": "I am going to the table.",
+       "lv": "Jdu ke stolu."
+      },
+      {
+       "id": "d.3",
+       "en": "Where are you standing?",
+       "lv": "Kde stojíš?"
+      },
+      {
+       "id": "d.4",
+       "en": "I am standing at the table.",
+       "lv": "Stojím u stolu."
+      },
+      {
+       "id": "d.5",
+       "en": "What are you carrying?",
+       "lv": "Co neseš?"
+      },
+      {
+       "id": "d.6",
+       "en": "I am carrying a basket of apples.",
+       "lv": "Nesu koš s jablky."
+      },
+      {
+       "id": "d.7",
+       "en": "Where are you putting the basket?",
+       "lv": "Kam stavíš koš?"
+      },
+      {
+       "id": "d.8",
+       "en": "I am putting the basket on the bench.",
+       "lv": "Stavím koš na lavici."
+      },
+      {
+       "id": "d.9",
+       "en": "Where is the basket?",
+       "lv": "Kde stojí koš?"
+      },
+      {
+       "id": "d.10",
+       "en": "The basket is on the bench.",
+       "lv": "Koš stojí na lavici."
+      },
+      {
+       "id": "d.11",
+       "en": "There is a small basket on the floor.",
+       "lv": "Na podlaze stojí košíček."
+      },
+      {
+       "id": "d.12",
+       "en": "Where are you putting the ten apples?",
+       "lv": "Kam dáváš deset jablek?"
+      },
+      {
+       "id": "d.13",
+       "en": "I am putting the ten apples into the small basket.",
+       "lv": "Dávám deset jablek do košíčku."
+      },
+      {
+       "id": "d.14",
+       "en": "Where are the apples?",
+       "lv": "Kde jsou jablka?"
+      },
+      {
+       "id": "d.15",
+       "en": "The apples are in the small basket.",
+       "lv": "Jablka jsou v košíčku."
+      },
+      {
+       "id": "d.16",
+       "en": "There is a bucket of water on the floor.",
+       "lv": "Na podlaze stojí kbelík s vodou."
+      },
+      {
+       "id": "d.17",
+       "en": "Pour the water into the jug!",
+       "lv": "Nalij vodu do džbánu!"
+      },
+      {
+       "id": "d.18",
+       "en": "Where are you pouring the water?",
+       "lv": "Kam liješ vodu?"
+      },
+      {
+       "id": "d.19",
+       "en": "I am pouring the water into the jug.",
+       "lv": "Liji vodu do džbánu."
+      },
+      {
+       "id": "d.20",
+       "en": "Where is the water now?",
+       "lv": "Kde je teď voda?"
+      },
+      {
+       "id": "d.21",
+       "en": "The water is in the jug now.",
+       "lv": "Voda je teď ve džbánu."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Slovíčka",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "where … (to)?",
+       "lv": "kam?",
+       "ipa": "wea … (tu)"
+      },
+      {
+       "id": "v.2",
+       "en": "where?",
+       "lv": "kde?",
+       "ipa": "wea"
+      },
+      {
+       "id": "v.3",
+       "en": "carry",
+       "lv": "nést",
+       "ipa": "KÄri"
+      },
+      {
+       "id": "v.4",
+       "en": "I carry",
+       "lv": "já nesu",
+       "ipa": "aj KÄri"
+      },
+      {
+       "id": "v.5",
+       "en": "you carry",
+       "lv": "ty neseš",
+       "ipa": "jú KÄri"
+      },
+      {
+       "id": "v.6",
+       "en": "he / she carries",
+       "lv": "on / ona nese",
+       "ipa": "hí / ší KÄriz"
+      },
+      {
+       "id": "v.7",
+       "en": "the basket",
+       "lv": "koš",
+       "ipa": "dhe BÁskit"
+      },
+      {
+       "id": "v.8",
+       "en": "the baskets",
+       "lv": "koše",
+       "ipa": "dhe BÁskits"
+      },
+      {
+       "id": "v.9",
+       "en": "the small basket",
+       "lv": "košíček",
+       "ipa": "dhe smól BÁskit"
+      },
+      {
+       "id": "v.10",
+       "en": "put",
+       "lv": "položit, postavit, dát",
+       "ipa": "put"
+      },
+      {
+       "id": "v.11",
+       "en": "I put",
+       "lv": "já pokládám",
+       "ipa": "aj put"
+      },
+      {
+       "id": "v.12",
+       "en": "put in, put into",
+       "lv": "vložit, dát dovnitř",
+       "ipa": "put in, put INtu"
+      },
+      {
+       "id": "v.13",
+       "en": "the water",
+       "lv": "voda",
+       "ipa": "dhe WÓta"
+      },
+      {
+       "id": "v.14",
+       "en": "pour",
+       "lv": "lít",
+       "ipa": "pó"
+      },
+      {
+       "id": "v.15",
+       "en": "the jug",
+       "lv": "džbán",
+       "ipa": "dhe džag"
+      },
+      {
+       "id": "v.16",
+       "en": "the jugs",
+       "lv": "džbány",
+       "ipa": "dhe džagz"
+      },
+      {
+       "id": "v.17",
+       "en": "now",
+       "lv": "teď",
+       "ipa": "nau"
+      },
+      {
+       "id": "v.18",
+       "en": "at, by",
+       "lv": "u, vedle",
+       "ipa": "ät, baj"
+      },
+      {
+       "id": "v.19",
+       "en": "in",
+       "lv": "v, uvnitř (kde?)",
+       "ipa": "in"
+      },
+      {
+       "id": "v.27",
+       "en": "into",
+       "lv": "do, dovnitř (kam?)",
+       "ipa": "INtu"
+      },
+      {
+       "id": "v.20",
+       "en": "on, onto",
+       "lv": "na (na povrchu)",
+       "ipa": "on, ONtu"
+      },
+      {
+       "id": "v.21",
+       "en": "to",
+       "lv": "k, do (směrem)",
+       "ipa": "tu"
+      },
+      {
+       "id": "v.22",
+       "en": "the table",
+       "lv": "stůl",
+       "ipa": "dhe TEJbl"
+      },
+      {
+       "id": "v.23",
+       "en": "the bench",
+       "lv": "lavice",
+       "ipa": "dhe benč"
+      },
+      {
+       "id": "v.24",
+       "en": "the floor",
+       "lv": "podlaha",
+       "ipa": "dhe fló"
+      },
+      {
+       "id": "v.25",
+       "en": "the bucket",
+       "lv": "kbelík",
+       "ipa": "dhe BAkit"
+      },
+      {
+       "id": "v.26",
+       "en": "the school bag",
+       "lv": "školní taška",
+       "ipa": "dhe skúl bäg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "Kam? a kde? — *where?*",
+     "id": "g-where",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "*where?* znamená v angličtině „kam?“ i „kde?“. Rozdíl ukazuje sloveso a předložka: pro směr *to*, *into*, *onto*, pro místo *in*, *on*, *at*."
+      },
+      {
+       "id": "g1.2",
+       "lv": "Na „kam?“ se anglicky ptáme stejně jako na „kde?“: *Where are you going?* — Kam jdeš? V hovoru je někdy na konci slyšet *to*, ale lépe je ho neříkat."
+      }
+     ]
+    },
+    {
+     "title": "Kam? — *to*",
+     "id": "g-to",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Ukazuje-li děj směr (jít, přicházet, běžet někam), používá se *to*."
+      },
+      {
+       "id": "g2.1",
+       "en": "I am going to the table.",
+       "lv": "Jdu ke stolu."
+      },
+      {
+       "id": "g2.2",
+       "en": "The children are going to the forest.",
+       "lv": "Děti jdou do lesa."
+      },
+      {
+       "id": "g2.3",
+       "en": "The farmer is going to the kitchen.",
+       "lv": "Farmářka jde do kuchyně."
+      }
+     ]
+    },
+    {
+     "title": "Kde? — *in*, *on*, *at*",
+     "id": "g-in",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Ukazuje-li děj místo, kde něco je, používá se *in* (uvnitř), *on* (na povrchu) nebo *at* (u)."
+      },
+      {
+       "id": "g3.1",
+       "en": "The basket is on the bench.",
+       "lv": "Koš stojí na lavici."
+      },
+      {
+       "id": "g3.2",
+       "en": "The apples are in the small basket.",
+       "lv": "Jablka jsou v košíčku."
+      },
+      {
+       "id": "g3.3",
+       "en": "I am standing at the table.",
+       "lv": "Stojím u stolu."
+      }
+     ]
+    },
+    {
+     "title": "Položit, vložit, nalít",
+     "id": "g-put",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Dostane-li se něco dovnitř, říká se *into*; na povrch — *onto*. Po *put* často stačí *in* a *on*."
+      },
+      {
+       "id": "g4.2",
+       "en": "I am putting the basket on the bench.",
+       "lv": "Stavím koš na lavici."
+      },
+      {
+       "id": "g4.3",
+       "en": "I am pouring the water into the jug.",
+       "lv": "Liji vodu do džbánu."
+      },
+      {
+       "id": "g4.4",
+       "en": "I am putting the exercise books into the school bag.",
+       "lv": "Dávám sešity do tašky."
+      },
+      {
+       "id": "g4.5",
+       "en": "The dog is jumping onto the bench.",
+       "lv": "Pes skáče na lavici."
+      }
+     ]
+    },
+    {
+     "title": "*at*, *by* a *on top of*",
+     "id": "g-by",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "at the table",
+       "lv": "u stolu"
+      },
+      {
+       "id": "g5.2",
+       "en": "by the tree",
+       "lv": "u stromu"
+      },
+      {
+       "id": "g5.3",
+       "en": "on top of the wardrobe",
+       "lv": "na skříni"
+      },
+      {
+       "id": "g5.4",
+       "lv": "*by* znamená „u, vedle“. *on top of* se používá, když je třeba jasně říct, že něco je úplně nahoře."
+      }
+     ]
+    },
+    {
+     "title": "Slovesa s kam?",
+     "id": "g-virz",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "Tato slovesa často ukazují směr: následuje po nich *to*, *into* nebo *onto*."
+      },
+      {
+       "id": "g6.1",
+       "en": "go",
+       "lv": "jít"
+      },
+      {
+       "id": "g6.2",
+       "en": "come",
+       "lv": "přicházet, přijít"
+      },
+      {
+       "id": "g6.3",
+       "en": "run",
+       "lv": "běžet"
+      },
+      {
+       "id": "g6.4",
+       "en": "fly",
+       "lv": "letět"
+      },
+      {
+       "id": "g6.5",
+       "en": "jump",
+       "lv": "skákat"
+      },
+      {
+       "id": "g6.6",
+       "en": "climb",
+       "lv": "lézt nahoru, stoupat"
+      }
+     ]
+    },
+    {
+     "title": "Slovesa s kde?",
+     "id": "g-vieta",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Tato slovesa často ukazují místo: následuje po nich *in*, *on* nebo *at*."
+      },
+      {
+       "id": "g7.1",
+       "en": "be",
+       "lv": "být, nacházet se"
+      },
+      {
+       "id": "g7.2",
+       "en": "work",
+       "lv": "pracovat"
+      },
+      {
+       "id": "g7.3",
+       "en": "live",
+       "lv": "žít, bydlet"
+      },
+      {
+       "id": "g7.4",
+       "en": "sit",
+       "lv": "sedět"
+      },
+      {
+       "id": "g7.5",
+       "en": "play",
+       "lv": "hrát, hrát si"
+      },
+      {
+       "id": "g7.6",
+       "en": "stand",
+       "lv": "stát"
+      }
+     ]
+    },
+    {
+     "title": "Bez *to*",
+     "id": "g-home",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Před *home* (domů), *here* (sem) a *there* (tam) se pro směr *to* nepoužívá: *I am going home.* — Jdu domů. *Come here!* — Pojď sem!"
+      }
+     ]
+    },
+    {
+     "title": "Látková jména",
+     "id": "g-viela",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Látková jména stojí obvykle bez členu."
+      },
+      {
+       "id": "g9.2",
+       "en": "I drink milk.",
+       "lv": "Piji mléko."
+      },
+      {
+       "id": "g9.3",
+       "en": "There is water in the bucket.",
+       "lv": "V kbelíku je voda."
+      },
+      {
+       "id": "g9.4",
+       "lv": "Mluvíme-li o určitém množství látky, používá se *the*."
+      },
+      {
+       "id": "g9.5",
+       "en": "I am pouring the water into the jug.",
+       "lv": "Liji vodu do džbánu."
+      },
+      {
+       "id": "g9.6",
+       "lv": "Nádoba s obsahem se vyjadřuje pomocí *of*: *a basket of apples* — koš s jablky, *a bucket of water* — kbelík s vodou."
+      }
+     ]
+    },
+    {
+     "title": "*in* + místo v češtině",
+     "id": "g-lok",
+     "items": [
+      {
+       "id": "g10.1",
+       "lv": "*in* + místo je v češtině obvykle „v“ a šestý pád."
+      },
+      {
+       "id": "g10.2",
+       "en": "in the bucket",
+       "lv": "v kbelíku"
+      },
+      {
+       "id": "g10.3",
+       "en": "in the room",
+       "lv": "v pokoji"
+      }
+     ]
+    },
+    {
+     "title": "*put* a *carry*",
+     "id": "g-putf",
+     "items": [
+      {
+       "id": "g11.0",
+       "lv": "*put* před -ing zdvojuje písmeno t: *putting*. U slova *carry* se po *he* a *she* y mění na ie: *he carries*."
+      },
+      {
+       "id": "g11.1",
+       "en": "I put",
+       "lv": "já pokládám"
+      },
+      {
+       "id": "g11.2",
+       "en": "you put",
+       "lv": "ty pokládáš"
+      },
+      {
+       "id": "g11.3",
+       "en": "he / she puts",
+       "lv": "on / ona pokládá"
+      },
+      {
+       "id": "g11.4",
+       "en": "we put",
+       "lv": "my pokládáme"
+      },
+      {
+       "id": "g11.5",
+       "en": "you put",
+       "lv": "vy pokládáte"
+      },
+      {
+       "id": "g11.6",
+       "en": "they put",
+       "lv": "oni / ony pokládají"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Výslovnost",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Ve slově *where* se písmeno h nevyslovuje: *where* (wea)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Písmeno u zní ve slově *put* jako u, ale ve slovech *jug* a *bucket* jako krátké a: *put* (put), *jug* (džag), *bucket* (BAkit)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Písmeno j zní jako dž: *jug* (džag), *jump* (džamp)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Písmena our ve slově *pour* znějí jako dlouhé ó: *pour* (pó)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Na konci slova *climb* se b nevyslovuje: *climb* (klajm)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Cvičení",
+   "intro": "Kam někdo jde? — *to*. Kam něco dává? — *on*. Kde je? — *in*, *on*, *at* nebo *by*. Odpověz na otázku.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "Where is the girl going? (the forest, the garden, the meadow, the yard) → The girl is going to the forest, to the garden, to the meadow, to the yard.",
+       "lv": "otázka → odpověď"
+      },
+      {
+       "id": "u.2",
+       "en": "Where is she playing? (the forest, the garden, the meadow, the yard) → She is playing in the forest, in the garden, in the meadow, in the yard.",
+       "lv": "otázka → odpověď"
+      },
+      {
+       "id": "u.3",
+       "en": "Where is the farmer going? (the kitchen, the room, the hall, the cellar) → The farmer is going to the kitchen, to the room, to the hall, to the cellar.",
+       "lv": "otázka → odpověď"
+      },
+      {
+       "id": "u.4",
+       "en": "Where is she working? (the kitchen, the room, the hall, the cellar) → She is working in the kitchen, in the room, in the hall, in the cellar.",
+       "lv": "otázka → odpověď"
+      },
+      {
+       "id": "u.5",
+       "en": "Where are you putting the plate? (the bench, the chair, the table, the windowsill) → I am putting the plate on the bench, on the chair, on the table, on the windowsill.",
+       "lv": "otázka → odpověď"
+      },
+      {
+       "id": "u.6",
+       "en": "Where is the plate? (the bench, the chair, the table, the windowsill) → The plate is on the bench, on the chair, on the table, on the windowsill.",
+       "lv": "otázka → odpověď"
+      },
+      {
+       "id": "u.7",
+       "en": "Where is the man going? (this window, that table, the wall, the tree) → The man is going to this window, to that table, to the wall, to the tree.",
+       "lv": "otázka → odpověď"
+      },
+      {
+       "id": "u.8",
+       "en": "Where is the man standing? (this window, that table, the wall, the tree) → The man is standing at this window, at that table, by the wall, by the tree.",
+       "lv": "otázka → odpověď"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Přelož",
+   "intro": "Řekni anglicky. Na kartičce se potom ukáže odpověď.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kam jde školník?",
+       "en": "Where is the caretaker going?",
+       "also": [
+        "Where's the caretaker going?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Jde do pokoje.",
+       "en": "He is going into the room.",
+       "also": [
+        "He's going into the room.",
+        "He is going to the room."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kde pracuje?",
+       "en": "Where is he working?",
+       "also": [
+        "Where's he working?",
+        "Where does he work?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Pracuje v pokoji.",
+       "en": "He is working in the room.",
+       "also": [
+        "He's working in the room.",
+        "He works in the room."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Muž staví lavici k oknu.",
+       "en": "The man is putting the bench by the window.",
+       "also": [
+        "The man is putting the bench at the window.",
+        "The man is putting the bench next to the window."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Lavice stojí u okna.",
+       "en": "The bench is by the window.",
+       "also": [
+        "The bench is at the window.",
+        "The bench is next to the window."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Děti jdou do lesa.",
+       "en": "The children are going to the forest.",
+       "also": [
+        "The children are going into the forest."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Sbírají v lese bobule.",
+       "en": "They are picking berries in the forest.",
+       "also": [
+        "They're picking berries in the forest."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Nacházejí v lese mnoho bobulí.",
+       "en": "They are finding a lot of berries in the forest.",
+       "also": [
+        "They're finding a lot of berries in the forest.",
+        "They find a lot of berries in the forest.",
+        "They find many berries in the forest."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Matka staví koš na skříň.",
+       "en": "The mother is putting the basket on top of the wardrobe.",
+       "also": [
+        "The mother is putting the basket on the wardrobe."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Koš stojí na skříni.",
+       "en": "The basket is on top of the wardrobe.",
+       "also": [
+        "The basket is on the wardrobe."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Žák dává sešity do tašky.",
+       "en": "The pupil is putting the exercise books into the school bag.",
+       "also": [
+        "The pupil is putting the exercise books in the school bag.",
+        "The pupil is putting his exercise books into his school bag."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Kde jsou sešity?",
+       "en": "Where are the exercise books?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Sešity jsou teď v tašce.",
+       "en": "The exercise books are in the school bag now.",
+       "also": [
+        "The exercise books are now in the school bag.",
+        "Now the exercise books are in the school bag."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Kam jde učitel?",
+       "en": "Where is the teacher going?",
+       "also": [
+        "Where's the teacher going?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Jde do třídy.",
+       "en": "He is going into the classroom.",
+       "also": [
+        "He's going into the classroom.",
+        "He is going to the classroom."
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Kde sedí učitel?",
+       "en": "Where is the teacher sitting?",
+       "also": [
+        "Where's the teacher sitting?"
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Učitel sedí ve třídě.",
+       "en": "The teacher is sitting in the classroom."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

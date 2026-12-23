@@ -1,0 +1,633 @@
+{
+ "id": "lesson4",
+ "title": "Lekce 4",
+ "subtitle": "Přímý předmět, take, go out a přídavná jména",
+ "intro": "Čtvrtá lekce: přímý předmět, slovesa take a go out a přídavná jména.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogy / věty",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Paul comes and takes a pen.",
+       "lv": "Paul přichází a bere propisku."
+      },
+      {
+       "id": "d.2",
+       "en": "He shows the pen.",
+       "lv": "Ukazuje propisku."
+      },
+      {
+       "id": "d.3",
+       "en": "He asks: “What is the pen like?”",
+       "lv": "Ptá se: „Jaká je propiska?“"
+      },
+      {
+       "id": "d.4",
+       "en": "Helen answers: “The pen is black.”",
+       "lv": "Helen odpovídá: „Propiska je černá.“"
+      },
+      {
+       "id": "d.5",
+       "en": "Is the pen white? No, the pen is not white; it is black.",
+       "lv": "Je propiska bílá? Ne, propiska není bílá, je černá."
+      },
+      {
+       "id": "d.6",
+       "en": "Mary comes and takes a pencil.",
+       "lv": "Mary přichází a bere tužku."
+      },
+      {
+       "id": "d.7",
+       "en": "She asks: “What is the pencil like?”",
+       "lv": "Ptá se: „Jaká je tužka?“"
+      },
+      {
+       "id": "d.8",
+       "en": "Helen answers: “The pencil is sharp.”",
+       "lv": "Helen odpovídá: „Tužka je ořezaná.“"
+      },
+      {
+       "id": "d.9",
+       "en": "Is the pencil blunt? No, the pencil is not blunt; it is sharp.",
+       "lv": "Je tužka tupá? Ne, tužka není tupá, je ořezaná."
+      },
+      {
+       "id": "d.10",
+       "en": "What is the girl putting down? She is putting down the pencil.",
+       "lv": "Co odkládá dívka? Odkládá tužku."
+      },
+      {
+       "id": "d.11",
+       "en": "What are you taking? I am taking a knife.",
+       "lv": "Co bereš? Beru nůž."
+      },
+      {
+       "id": "d.12",
+       "en": "What is the knife like? The knife is sharp.",
+       "lv": "Jaký je nůž? Nůž je ostrý."
+      },
+      {
+       "id": "d.13",
+       "en": "Is the knife blunt? No, it is not blunt; it is sharp.",
+       "lv": "Je nůž tupý? Ne, není tupý, je ostrý."
+      },
+      {
+       "id": "d.14",
+       "en": "What are you putting down? I am putting down the knife, the pencil and the pen.",
+       "lv": "Co odkládáš? Odkládám nůž, tužku a propisku."
+      },
+      {
+       "id": "d.15",
+       "en": "Then I go out and work.",
+       "lv": "Potom jdu ven a pracuji."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Slova",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "take",
+       "lv": "brát",
+       "ipa": "tejk"
+      },
+      {
+       "id": "v.2",
+       "en": "he takes",
+       "lv": "on bere",
+       "ipa": "hí tejks"
+      },
+      {
+       "id": "v.3",
+       "en": "the pen",
+       "lv": "propiska",
+       "ipa": "dhe pen"
+      },
+      {
+       "id": "v.4",
+       "en": "a pen",
+       "lv": "propiska, propisku",
+       "ipa": "e pen"
+      },
+      {
+       "id": "v.5",
+       "en": "show",
+       "lv": "ukazovat",
+       "ipa": "šou"
+      },
+      {
+       "id": "v.6",
+       "en": "shows",
+       "lv": "ukazuje",
+       "ipa": "šouz"
+      },
+      {
+       "id": "v.7",
+       "en": "black",
+       "lv": "černý",
+       "ipa": "bläk"
+      },
+      {
+       "id": "v.8",
+       "en": "white",
+       "lv": "bílý",
+       "ipa": "wajt"
+      },
+      {
+       "id": "v.9",
+       "en": "the pencil",
+       "lv": "tužka",
+       "ipa": "dhe PENsl"
+      },
+      {
+       "id": "v.10",
+       "en": "a pencil",
+       "lv": "tužka, tužku",
+       "ipa": "e PENsl"
+      },
+      {
+       "id": "v.11",
+       "en": "blunt",
+       "lv": "tupý (o tužce a noži)",
+       "ipa": "blant"
+      },
+      {
+       "id": "v.13",
+       "en": "put down",
+       "lv": "odložit, položit",
+       "ipa": "put daun"
+      },
+      {
+       "id": "v.14",
+       "en": "puts down",
+       "lv": "odkládá",
+       "ipa": "puts daun"
+      },
+      {
+       "id": "v.15",
+       "en": "the girl",
+       "lv": "dívka",
+       "ipa": "dhe gél"
+      },
+      {
+       "id": "v.16",
+       "en": "the knife",
+       "lv": "nůž",
+       "ipa": "dhe najf"
+      },
+      {
+       "id": "v.17",
+       "en": "a knife",
+       "lv": "nůž (v obou pádech)",
+       "ipa": "e najf"
+      },
+      {
+       "id": "v.18",
+       "en": "sharp",
+       "lv": "ostrý, ořezaný",
+       "ipa": "šáp"
+      },
+      {
+       "id": "v.20",
+       "en": "then",
+       "lv": "potom, pak",
+       "ipa": "dhen"
+      },
+      {
+       "id": "v.21",
+       "en": "outside",
+       "lv": "venku, ven",
+       "ipa": "autSAJD"
+      },
+      {
+       "id": "v.22",
+       "en": "go out",
+       "lv": "vyjít, jít ven",
+       "ipa": "gou aut"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Výslovnost",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Písmeno k před n se na začátku slova nevyslovuje: *knife* (najf)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Písmeno e na konci slova se obvykle nevyslovuje, ale samohláska před ním často zní jako v anglické abecedě: *take* (tejk), *white* (wajt), *knife* (najf)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Písmena sh se vyslovují jako české š: *show* (šou), *sharp* (šáp)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Písmena ow mohou znít dvojím způsobem: *show* (šou), ale *down* (daun)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "1. Přímý předmět",
+     "id": "g-tp",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "V češtině se u předmětu mění koncovka: propiska → propisku. V angličtině se podstatné jméno ani člen nemění. Předmět poznáš podle místa: stojí za slovesem."
+      },
+      {
+       "id": "g1.2",
+       "en": "The pen is black.",
+       "lv": "Propiska je černá."
+      },
+      {
+       "id": "g1.3",
+       "en": "Paul takes the pen.",
+       "lv": "Paul bere propisku."
+      },
+      {
+       "id": "g1.4",
+       "en": "The girl puts down the knife.",
+       "lv": "Dívka odkládá nůž."
+      }
+     ]
+    },
+    {
+     "title": "2. *take* — brát",
+     "id": "g-take",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Po *he* a *she* se přidává -s. Před -ing koncové e mizí: *take* → *taking*."
+      },
+      {
+       "id": "g2.1",
+       "en": "I take",
+       "lv": "já beru"
+      },
+      {
+       "id": "g2.2",
+       "en": "you take",
+       "lv": "ty bereš"
+      },
+      {
+       "id": "g2.3",
+       "en": "he / she takes",
+       "lv": "on / ona bere"
+      },
+      {
+       "id": "g2.4",
+       "en": "we take",
+       "lv": "my bereme"
+      },
+      {
+       "id": "g2.5",
+       "en": "you take",
+       "lv": "vy berete"
+      },
+      {
+       "id": "g2.6",
+       "en": "they take",
+       "lv": "oni / ony berou"
+      },
+      {
+       "id": "g2.7",
+       "lv": "Vyprávíme-li, jak děje následují po sobě, používáme tyto tvary: *Paul comes and takes a pen.* Ptáme-li se, co se děje právě teď, používáme -ing: *What are you taking?*"
+      }
+     ]
+    },
+    {
+     "title": "3. Zájmena",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "he",
+       "lv": "on (muž nebo chlapec)"
+      },
+      {
+       "id": "g3.2",
+       "en": "she",
+       "lv": "ona (žena nebo dívka)"
+      },
+      {
+       "id": "g3.3",
+       "en": "it",
+       "lv": "to, ono; on, ona (věc)"
+      },
+      {
+       "id": "g3.4",
+       "en": "they",
+       "lv": "oni, ony, ona; ti, ty, ta (lidé i věci)"
+      },
+      {
+       "id": "g3.5",
+       "lv": "O jedné věci se říká *it*, o více věcech *they* a toto slovo se nesmí vynechat: *What is the book like? It is small.* — Jaká je kniha? Je malá."
+      }
+     ]
+    },
+    {
+     "title": "4. *go out* — vyjít, jít ven",
+     "id": "g-goout",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Toto sloveso se skládá ze dvou slov. Mění se jen první: *goes out*."
+      },
+      {
+       "id": "g4.1",
+       "en": "I go out",
+       "lv": "já jdu ven"
+      },
+      {
+       "id": "g4.2",
+       "en": "you go out",
+       "lv": "ty jdeš ven"
+      },
+      {
+       "id": "g4.3",
+       "en": "he / she goes out",
+       "lv": "on / ona jde ven"
+      },
+      {
+       "id": "g4.4",
+       "en": "we go out",
+       "lv": "my jdeme ven"
+      },
+      {
+       "id": "g4.5",
+       "en": "you go out",
+       "lv": "vy jdete ven"
+      },
+      {
+       "id": "g4.6",
+       "en": "they go out",
+       "lv": "oni / ony jdou ven"
+      },
+      {
+       "id": "g4.7",
+       "lv": "Stejné je to u *put down* — odložit. Lze říct *put down the pencil* i *put the pencil down*. Před -ing se píšou dvě t: *putting*."
+      }
+     ]
+    },
+    {
+     "title": "5. Přídavná jména",
+     "id": "g-ipv",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Přídavné jméno se v angličtině nemění podle rodu ani podle čísla."
+      },
+      {
+       "id": "g5.2",
+       "en": "the pen is small",
+       "lv": "propiska je malá"
+      },
+      {
+       "id": "g5.3",
+       "en": "the girl is small",
+       "lv": "dívka je malá"
+      },
+      {
+       "id": "g5.4",
+       "en": "the knife is small",
+       "lv": "nůž je malý"
+      },
+      {
+       "id": "g5.5",
+       "en": "the knives are small",
+       "lv": "nože jsou malé"
+      },
+      {
+       "id": "g5.6",
+       "lv": "Přídavné jméno se nemění ani před podstatným jménem: *a small book, small books* — malá kniha, malé knihy."
+      }
+     ]
+    },
+    {
+     "title": "6. Zápor s *not*",
+     "id": "g-no",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Také s přídavným jménem stojí *not* hned za *is* nebo *are*."
+      },
+      {
+       "id": "g6.2",
+       "en": "The pen is not white.",
+       "lv": "Propiska není bílá."
+      },
+      {
+       "id": "g6.3",
+       "en": "The knife is not sharp.",
+       "lv": "Nůž není ostrý."
+      }
+     ]
+    },
+    {
+     "title": "7. *What is … like?*",
+     "id": "g-like",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Otázka „jaký je?“, „jaká je?“ zní anglicky *What is … like?* Slovo *like* stojí na konci: *What is the knife like?* — Jaký je nůž? V odpovědi *like* není: *The knife is sharp.*"
+      }
+     ]
+    },
+    {
+     "title": "8. Malý — *small* a *little*",
+     "id": "g-little",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Zdrobňovací přípony, jako v českém slově „stoleček“, se v angličtině používají zřídka. Před podstatné jméno se obvykle dává *little* — malý: *a little table* — stoleček, *a little girl* — malá dívka, holčička."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Přelož",
+   "intro": "Řekni anglicky. Na kartičce se potom ukáže odpověď.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Dívka bere propisku.",
+       "en": "The girl is taking a pen.",
+       "also": [
+        "The girl takes a pen.",
+        "The girl is taking the pen.",
+        "The girl takes the pen."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Propiska není bílá, je černá.",
+       "en": "The pen is not white; it is black.",
+       "also": [
+        "The pen isn't white; it's black."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Paul bere tužku.",
+       "en": "Paul is taking a pencil.",
+       "also": [
+        "Paul takes a pencil.",
+        "Paul is taking the pencil.",
+        "Paul takes the pencil."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Jaká je tužka?",
+       "en": "What is the pencil like?",
+       "also": [
+        "What's the pencil like?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Je tužka ořezaná?",
+       "en": "Is the pencil sharp?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Bere nůž?",
+       "en": "Is he taking a knife?",
+       "also": [
+        "Is he taking the knife?",
+        "Does he take a knife?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Ne, bere tužku.",
+       "en": "No, he is taking a pencil.",
+       "also": [
+        "No, he's taking a pencil.",
+        "No, he is taking the pencil.",
+        "No, he's taking the pencil."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Odkládá tužku.",
+       "en": "He is putting down the pencil.",
+       "also": [
+        "He is putting the pencil down.",
+        "He's putting down the pencil.",
+        "He puts down the pencil.",
+        "He's putting the pencil down.",
+        "He puts the pencil down."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Je nůž tupý?",
+       "en": "Is the knife blunt?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ne, je ostrý.",
+       "en": "No, it is sharp.",
+       "also": [
+        "No, it's sharp."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Co dělá dívka?",
+       "en": "What is the girl doing?",
+       "also": [
+        "What's the girl doing?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Jde ven a pracuje.",
+       "en": "She is going out and working.",
+       "also": [
+        "She's going out and working.",
+        "She goes out and works.",
+        "She goes outside and works."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Co ukazuje Helen?",
+       "en": "What is Helen showing?",
+       "also": [
+        "What's Helen showing?",
+        "What does Helen show?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Helen ukazuje knihu.",
+       "en": "Helen is showing a book.",
+       "also": [
+        "Helen shows a book.",
+        "Helen is showing the book.",
+        "Helen shows the book."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Jaká je kniha?",
+       "en": "What is the book like?",
+       "also": [
+        "What's the book like?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Kniha je malá.",
+       "en": "The book is small."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

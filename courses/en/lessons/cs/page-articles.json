@@ -1,0 +1,416 @@
+{
+ "id": "pageArticles",
+ "title": "Členy",
+ "subtitle": "the, a, an a podstatná jména bez členu",
+ "intro": "Podstatná jména v angličtině nemají rod, proto je jen jeden určitý člen *the*. Musíš se naučit, kdy se používá *the*, kdy *a* nebo *an* a kdy člen není.",
+ "sections": [
+  {
+   "key": "piemeri",
+   "title": "Příklady členů",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a1.1",
+       "en": "the table",
+       "lv": "stůl"
+      },
+      {
+       "id": "a1.2",
+       "en": "the door",
+       "lv": "dveře"
+      },
+      {
+       "id": "a1.3",
+       "en": "the knife",
+       "lv": "nůž"
+      },
+      {
+       "id": "a1.4",
+       "en": "the girl",
+       "lv": "dívka"
+      }
+     ]
+    },
+    {
+     "title": "Tvary členů",
+     "items": [
+      {
+       "id": "a2.0",
+       "lv": "*the* je stejné pro všechna podstatná jména v jednotném i množném čísle. *a* a *an* se používají jen v jednotném čísle."
+      },
+      {
+       "id": "a2.1",
+       "en": "the book — the books",
+       "lv": "(ta) kniha — (ty) knihy"
+      },
+      {
+       "id": "a2.2",
+       "en": "the house — the houses",
+       "lv": "(ten) dům — (ty) domy"
+      },
+      {
+       "id": "a2.3",
+       "en": "a book — books",
+       "lv": "(nějaká) kniha — knihy"
+      },
+      {
+       "id": "a2.4",
+       "en": "a house — some houses",
+       "lv": "(nějaký) dům — několik domů"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "a",
+   "title": "Často A nebo AN",
+   "intro": "*a* a *an* znamenají „nějaký, jeden“. Používají se, když se o věci nebo člověku mluví poprvé nebo když není důležité, který přesně to je.",
+   "groups": [
+    {
+     "title": "Pravidla",
+     "items": [
+      {
+       "id": "b1.1",
+       "en": "a book, a dog",
+       "lv": "před souhláskou: *a*"
+      },
+      {
+       "id": "b1.2",
+       "en": "an apple, an egg",
+       "lv": "před samohláskou: *an*"
+      },
+      {
+       "id": "b1.3",
+       "en": "an hour",
+       "lv": "*an*, protože písmeno h se tady nevyslovuje"
+      },
+      {
+       "id": "b1.4",
+       "en": "a university",
+       "lv": "*a*, protože slovo začíná hláskou j"
+      },
+      {
+       "id": "b1.5",
+       "en": "She is a teacher.",
+       "lv": "Ona je učitelka. Před povoláním je potřeba *a* nebo *an*."
+      },
+      {
+       "id": "b1.6",
+       "en": "twice a week",
+       "lv": "dvakrát týdně"
+      }
+     ]
+    },
+    {
+     "title": "Příklady",
+     "items": [
+      {
+       "id": "b2.1",
+       "en": "a man",
+       "lv": "muž"
+      },
+      {
+       "id": "b2.2",
+       "en": "a woman",
+       "lv": "žena"
+      },
+      {
+       "id": "b2.3",
+       "en": "a child",
+       "lv": "dítě"
+      },
+      {
+       "id": "b2.4",
+       "en": "an animal",
+       "lv": "zvíře"
+      },
+      {
+       "id": "b2.5",
+       "en": "an old house",
+       "lv": "starý dům"
+      },
+      {
+       "id": "b2.6",
+       "en": "a computer",
+       "lv": "počítač"
+      },
+      {
+       "id": "b2.7",
+       "en": "an answer",
+       "lv": "odpověď"
+      },
+      {
+       "id": "b2.8",
+       "en": "a journey",
+       "lv": "cesta"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "the",
+   "title": "Často THE",
+   "intro": "*the* se používá, když oba mluvčí vědí, o čem je řeč.",
+   "groups": [
+    {
+     "title": "Pravidla",
+     "items": [
+      {
+       "id": "c1.1",
+       "en": "There is a book here. The book is thick.",
+       "lv": "Tady je kniha. Kniha je tlustá. Poprvé *a*, potom *the*."
+      },
+      {
+       "id": "c1.2",
+       "en": "Close the door!",
+       "lv": "Zavři dveře! Je jasné, které dveře."
+      },
+      {
+       "id": "c1.3",
+       "en": "the sun, the moon",
+       "lv": "slunce, měsíc — je jen jedno takové"
+      },
+      {
+       "id": "c1.4",
+       "en": "the first day",
+       "lv": "první den — před řadovými číslovkami"
+      },
+      {
+       "id": "c1.5",
+       "en": "the oldest house",
+       "lv": "nejstarší dům — před třetím stupněm"
+      },
+      {
+       "id": "c1.6",
+       "en": "the Thames, the Alps",
+       "lv": "Temže, Alpy — řeky a pohoří"
+      },
+      {
+       "id": "c1.7",
+       "en": "the piano",
+       "lv": "klavír: *She plays the piano.* — Hraje na klavír."
+      },
+      {
+       "id": "c1.8",
+       "en": "the United Kingdom, the USA",
+       "lv": "Spojené království, USA"
+      }
+     ]
+    },
+    {
+     "title": "Příklady",
+     "items": [
+      {
+       "id": "c2.1",
+       "en": "the father",
+       "lv": "otec"
+      },
+      {
+       "id": "c2.2",
+       "en": "the mother",
+       "lv": "matka"
+      },
+      {
+       "id": "c2.3",
+       "en": "the city",
+       "lv": "město"
+      },
+      {
+       "id": "c2.4",
+       "en": "the song",
+       "lv": "písnička"
+      },
+      {
+       "id": "c2.5",
+       "en": "the weather",
+       "lv": "počasí"
+      },
+      {
+       "id": "c2.6",
+       "en": "the window",
+       "lv": "okno"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "bez",
+   "title": "Bez členu",
+   "intro": "Někdy před podstatným jménem žádný člen není.",
+   "groups": [
+    {
+     "title": "Pravidla",
+     "items": [
+      {
+       "id": "d1.1",
+       "en": "I like books.",
+       "lv": "Mám rád knihy. Množné číslo, mluví se o knihách obecně."
+      },
+      {
+       "id": "d1.2",
+       "en": "I like milk.",
+       "lv": "Mám rád mléko. Látky se nedají počítat, proto tam není *a*."
+      },
+      {
+       "id": "d1.3",
+       "en": "Anna, London, Latvia",
+       "lv": "jména lidí, měst a většiny států"
+      },
+      {
+       "id": "d1.4",
+       "en": "on Monday, in August",
+       "lv": "v pondělí, v srpnu"
+      },
+      {
+       "id": "d1.5",
+       "en": "at home, by bus",
+       "lv": "doma, autobusem"
+      },
+      {
+       "id": "d1.6",
+       "en": "go to school, go to bed",
+       "lv": "chodit do školy, jít spát"
+      },
+      {
+       "id": "d1.7",
+       "en": "my book, Anna's book",
+       "lv": "moje kniha, Annina kniha. Po *my*, *your* a slově s *'s* člen není."
+      }
+     ]
+    },
+    {
+     "title": "Příklady",
+     "items": [
+      {
+       "id": "d2.1",
+       "en": "parents",
+       "lv": "rodiče (otec a matka)"
+      },
+      {
+       "id": "d2.2",
+       "en": "children",
+       "lv": "děti"
+      },
+      {
+       "id": "d2.3",
+       "en": "water",
+       "lv": "voda"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Jak se členy vyslovují?",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e1.1",
+       "en": "the book",
+       "lv": "kniha",
+       "ipa": "dhe buk"
+      },
+      {
+       "id": "e1.2",
+       "en": "the apple",
+       "lv": "jablko",
+       "ipa": "dhí äpl"
+      },
+      {
+       "id": "e1.3",
+       "lv": "Před samohláskou se *the* vyslovuje (dhí), před souhláskou — (dhe). Při hlásce dh přilož špičku jazyka k horním zubům."
+      },
+      {
+       "id": "e1.4",
+       "en": "a book",
+       "lv": "kniha",
+       "ipa": "e buk"
+      },
+      {
+       "id": "e1.5",
+       "en": "an apple",
+       "lv": "jablko",
+       "ipa": "en äpl"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "iznemumi",
+   "title": "Důležité výjimky / nauč se jako celek",
+   "intro": "Tato spojení je nejlepší naučit se rovnou se členem nebo bez něj.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "f1.1",
+       "en": "in the morning",
+       "lv": "ráno"
+      },
+      {
+       "id": "f1.2",
+       "en": "in the evening",
+       "lv": "večer"
+      },
+      {
+       "id": "f1.3",
+       "en": "at night",
+       "lv": "v noci"
+      },
+      {
+       "id": "f1.4",
+       "en": "have breakfast",
+       "lv": "snídat"
+      },
+      {
+       "id": "f1.5",
+       "en": "have a cold",
+       "lv": "být nachlazený"
+      },
+      {
+       "id": "f1.6",
+       "en": "go to the cinema",
+       "lv": "jít do kina"
+      },
+      {
+       "id": "f1.7",
+       "en": "go to work",
+       "lv": "jít do práce"
+      },
+      {
+       "id": "f1.8",
+       "en": "listen to the radio",
+       "lv": "poslouchat rádio"
+      },
+      {
+       "id": "f1.9",
+       "en": "watch television",
+       "lv": "dívat se na televizi"
+      },
+      {
+       "id": "f1.10",
+       "en": "in hospital",
+       "lv": "v nemocnici (jako pacient)"
+      },
+      {
+       "id": "f1.11",
+       "en": "What a day!",
+       "lv": "To je ale den!"
+      },
+      {
+       "id": "f1.12",
+       "lv": "Rod podstatných jmen se učit nemusíš. O lidech se říká *he* nebo *she*, o věcech — *it*."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

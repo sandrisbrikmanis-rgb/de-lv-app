@@ -1,0 +1,860 @@
+{
+ "id": "lesson8",
+ "title": "Lekce 8",
+ "subtitle": "stand up a sit down, koncovky -s, -es, -ies a say, tell, speak",
+ "intro": "Osmá lekce: slovesa bez „se“ a „si“ (stand up, sit down), koncovky -s, -es a -ies, rozkaz a povolání.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogy / věty",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "The teacher comes in. All the pupils stand up and greet the teacher. They say, “Good morning, sir!”",
+       "lv": "Učitel vchází. Všichni žáci vstávají a zdraví učitele. Říkají: „Dobré ráno, pane učiteli!“"
+      },
+      {
+       "id": "d.2",
+       "en": "The teacher greets the pupils and says, “Children, sit down!”",
+       "lv": "Učitel zdraví žáky a říká: „Děti, posaďte se!“"
+      },
+      {
+       "id": "d.3",
+       "en": "The pupils sit down and take the books and the exercise books.",
+       "lv": "Žáci si sedají a berou knihy a sešity."
+      },
+      {
+       "id": "d.4",
+       "en": "The teacher asks the pupils questions, but Paul speaks very quietly.",
+       "lv": "Učitel klade žákům otázky, ale Paul mluví velmi potichu."
+      },
+      {
+       "id": "d.5",
+       "en": "The teacher says, “Paul, don't speak quietly, speak loudly!”",
+       "lv": "Učitel říká: „Paule, nemluv potichu, mluv nahlas!“"
+      },
+      {
+       "id": "d.6",
+       "en": "Now Paul is speaking loudly; all the pupils are speaking loudly.",
+       "lv": "Teď Paul mluví nahlas, všichni žáci mluví nahlas."
+      },
+      {
+       "id": "d.7",
+       "en": "The teacher says, “Jack, take the book and read!”",
+       "lv": "Učitel říká: „Jacku, vezmi knihu a čti!“"
+      },
+      {
+       "id": "d.8",
+       "en": "Jack does not read well; he reads badly.",
+       "lv": "Jack nečte dobře, čte špatně."
+      },
+      {
+       "id": "d.9",
+       "en": "Two pupils do not read loudly. They read quietly.",
+       "lv": "Dva žáci nečtou nahlas. Čtou potichu."
+      },
+      {
+       "id": "d.10",
+       "en": "The teacher says, “Read loudly and clearly!”",
+       "lv": "Učitel říká: „Čtěte nahlas a zřetelně!“"
+      },
+      {
+       "id": "d.11",
+       "en": "Now all the pupils are reading loudly and clearly.",
+       "lv": "Teď všichni žáci čtou nahlas a zřetelně."
+      },
+      {
+       "id": "d.12",
+       "en": "Then the pupils write.",
+       "lv": "Potom žáci píšou."
+      },
+      {
+       "id": "d.13",
+       "en": "Finally the teacher tells a story, and the pupils listen.",
+       "lv": "Nakonec učitel vypráví příběh a žáci poslouchají."
+      },
+      {
+       "id": "d.14",
+       "en": "This is the worker. These are two workers.",
+       "lv": "To je dělník. To jsou dva dělníci."
+      },
+      {
+       "id": "d.15",
+       "en": "This is the miller. These are three millers.",
+       "lv": "To je mlynář. To jsou tři mlynáři."
+      },
+      {
+       "id": "d.16",
+       "en": "This is the carpenter. These are some carpenters.",
+       "lv": "To je truhlář. To je několik truhlářů."
+      },
+      {
+       "id": "d.17",
+       "en": "This is the baker. There are many bakers here.",
+       "lv": "To je pekař. Je tady mnoho pekařů."
+      },
+      {
+       "id": "d.18",
+       "en": "This is the tailor. These are the tailors.",
+       "lv": "To je krejčí. To jsou krejčí."
+      },
+      {
+       "id": "d.19",
+       "en": "This is the gardener. These are the gardeners.",
+       "lv": "To je zahradník. To jsou zahradníci."
+      },
+      {
+       "id": "d.20",
+       "en": "This is a shoemaker. These are shoemakers.",
+       "lv": "To je švec. To jsou ševci."
+      },
+      {
+       "id": "d.21",
+       "lv": "Vyprávíme-li o dějích, které následují jeden po druhém, používáme přítomný čas prostý: *The teacher comes in. The pupils stand up.* U slova *now* — teď — je tvar s -ing: *Now Paul is speaking loudly.*"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Slova",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "all",
+       "lv": "všichni",
+       "ipa": "ól"
+      },
+      {
+       "id": "v.2",
+       "en": "stand up",
+       "lv": "vstát, postavit se",
+       "ipa": "ständ ap"
+      },
+      {
+       "id": "v.3",
+       "en": "they stand up",
+       "lv": "vstávají",
+       "ipa": "dhej ständ ap"
+      },
+      {
+       "id": "v.4",
+       "en": "greet",
+       "lv": "zdravit",
+       "ipa": "grít"
+      },
+      {
+       "id": "v.5",
+       "en": "good morning",
+       "lv": "dobré ráno",
+       "ipa": "gud MÓnyng"
+      },
+      {
+       "id": "v.6",
+       "en": "good",
+       "lv": "dobrý",
+       "ipa": "gud"
+      },
+      {
+       "id": "v.7",
+       "en": "the morning",
+       "lv": "ráno",
+       "ipa": "dhe MÓnyng"
+      },
+      {
+       "id": "v.8",
+       "en": "sir",
+       "lv": "pan, pane (oslovení bez příjmení)",
+       "ipa": "sé"
+      },
+      {
+       "id": "v.8a",
+       "lv": "Ve škole se učitel často oslovuje *sir*, učitelka — *Miss*: *Good morning, Miss!*"
+      },
+      {
+       "id": "v.9",
+       "en": "the children",
+       "lv": "děti",
+       "ipa": "dhe ČILdren"
+      },
+      {
+       "id": "v.10",
+       "en": "sit down!",
+       "lv": "posaďte se!",
+       "ipa": "sit daun"
+      },
+      {
+       "id": "v.11",
+       "en": "they sit down",
+       "lv": "sedají si",
+       "ipa": "dhej sit daun"
+      },
+      {
+       "id": "v.12",
+       "en": "say",
+       "lv": "říkat, říct",
+       "ipa": "sej"
+      },
+      {
+       "id": "v.13",
+       "en": "he says",
+       "lv": "on říká",
+       "ipa": "hí sez"
+      },
+      {
+       "id": "v.14",
+       "en": "speak",
+       "lv": "mluvit",
+       "ipa": "spík"
+      },
+      {
+       "id": "v.15",
+       "en": "he speaks",
+       "lv": "mluví",
+       "ipa": "hí spíks"
+      },
+      {
+       "id": "v.16",
+       "en": "very",
+       "lv": "velmi",
+       "ipa": "VEri"
+      },
+      {
+       "id": "v.17",
+       "en": "quietly",
+       "lv": "potichu",
+       "ipa": "KWAJetli"
+      },
+      {
+       "id": "v.18",
+       "en": "loudly",
+       "lv": "nahlas",
+       "ipa": "LAUDli"
+      },
+      {
+       "id": "v.19",
+       "en": "now",
+       "lv": "teď",
+       "ipa": "nau"
+      },
+      {
+       "id": "v.20",
+       "en": "read",
+       "lv": "číst",
+       "ipa": "ríd"
+      },
+      {
+       "id": "v.21",
+       "en": "read!",
+       "lv": "čti!",
+       "ipa": "ríd"
+      },
+      {
+       "id": "v.22",
+       "en": "clearly",
+       "lv": "jasně, zřetelně",
+       "ipa": "KLIAli"
+      },
+      {
+       "id": "v.23",
+       "en": "write",
+       "lv": "psát",
+       "ipa": "rajt"
+      },
+      {
+       "id": "v.24",
+       "en": "finally",
+       "lv": "konečně, nakonec",
+       "ipa": "FAJNeli"
+      },
+      {
+       "id": "v.25",
+       "en": "tell",
+       "lv": "vyprávět; také říct (někomu)",
+       "ipa": "tel"
+      },
+      {
+       "id": "v.26",
+       "en": "the story",
+       "lv": "příběh",
+       "ipa": "dhe STÓri"
+      },
+      {
+       "id": "v.27",
+       "en": "listen",
+       "lv": "poslouchat",
+       "ipa": "LIsen"
+      },
+      {
+       "id": "v.28",
+       "en": "they listen",
+       "lv": "poslouchají",
+       "ipa": "dhej LIsen"
+      },
+      {
+       "id": "v.29",
+       "en": "many",
+       "lv": "mnozí, mnoho",
+       "ipa": "MEny"
+      },
+      {
+       "id": "v.30",
+       "en": "the worker",
+       "lv": "dělník",
+       "ipa": "dhe WÉka"
+      },
+      {
+       "id": "v.31",
+       "en": "the miller",
+       "lv": "mlynář",
+       "ipa": "dhe MIla"
+      },
+      {
+       "id": "v.32",
+       "en": "the carpenter",
+       "lv": "truhlář",
+       "ipa": "dhe KÁpenta"
+      },
+      {
+       "id": "v.33",
+       "en": "the baker",
+       "lv": "pekař",
+       "ipa": "dhe BEJka"
+      },
+      {
+       "id": "v.34",
+       "en": "the tailor",
+       "lv": "krejčí",
+       "ipa": "dhe TEJla"
+      },
+      {
+       "id": "v.35",
+       "en": "the gardener",
+       "lv": "zahradník",
+       "ipa": "dhe GÁDna"
+      },
+      {
+       "id": "v.36",
+       "en": "the shoemaker",
+       "lv": "švec",
+       "ipa": "dhe ŠÚmejka"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Výslovnost",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Některá písmena se píšou, ale nevyslovují: w ve slově *write* (rajt), t ve slově *listen* (LIsen)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Slovo *says* se vyslovuje krátce — (sez), ne (sejz). *say* je (sej)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Písmena ea se ve slovech *read* (ríd), *speak* (spík) a *please* (plíz) vyslovují jako dlouhé í."
+      },
+      {
+       "id": "i.4",
+       "lv": "Názvy mnoha povolání končí na -er. Tato koncovka se vyslovuje jako krátké nepřízvučné a, r není slyšet: *worker* (WÉka), *baker* (BEJka)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "1. Koncovky -s, -es, -ies",
+     "id": "g-decir",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Po *he*, *she* a *it* se ke slovesu obvykle přidává -s. Vzor — *say* (říkat):"
+      },
+      {
+       "id": "g1.2",
+       "en": "I say",
+       "lv": "já říkám"
+      },
+      {
+       "id": "g1.3",
+       "en": "you say",
+       "lv": "ty říkáš"
+      },
+      {
+       "id": "g1.4",
+       "en": "he / she says",
+       "lv": "on / ona říká"
+      },
+      {
+       "id": "g1.5",
+       "en": "we say",
+       "lv": "my říkáme"
+      },
+      {
+       "id": "g1.6",
+       "en": "you say",
+       "lv": "vy říkáte"
+      },
+      {
+       "id": "g1.7",
+       "en": "they say",
+       "lv": "oni / ony říkají"
+      },
+      {
+       "id": "g1.8",
+       "lv": "Končí-li slovo na -o, -s, -x, -sh nebo -ch, přidává se -es. Je-li na konci souhláska a y, píše se místo y -ies."
+      },
+      {
+       "id": "g1.9",
+       "en": "go — he goes, do — he does, catch — he catches",
+       "lv": "jít — on jde, dělat — on dělá, chytat — on chytá"
+      },
+      {
+       "id": "g1.10",
+       "en": "study — he studies, carry — he carries",
+       "lv": "učit se — on se učí, nést — on nese"
+      }
+     ]
+    },
+    {
+     "title": "2. *write* — psát",
+     "id": "g-ir",
+     "items": [
+      {
+       "id": "g2.1",
+       "en": "I write",
+       "lv": "já píšu"
+      },
+      {
+       "id": "g2.2",
+       "en": "you write",
+       "lv": "ty píšeš"
+      },
+      {
+       "id": "g2.3",
+       "en": "he / she writes",
+       "lv": "on / ona píše"
+      },
+      {
+       "id": "g2.4",
+       "en": "we write",
+       "lv": "my píšeme"
+      },
+      {
+       "id": "g2.5",
+       "en": "you write",
+       "lv": "vy píšete"
+      },
+      {
+       "id": "g2.6",
+       "en": "they write",
+       "lv": "oni / ony píšou"
+      }
+     ]
+    },
+    {
+     "title": "3. Vstát a sednout si — bez „se“ a „si“",
+     "id": "g-refl",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Česká zvratná slovesa mají „se“ nebo „si“: sednout si, posadit se. V angličtině nic takového není. Často stačí sloveso a malé slovíčko: *stand up* — vstát (na nohy), *get up* — vstát (ráno z postele), *sit down* — sednout si."
+      },
+      {
+       "id": "g3.2",
+       "en": "I stand up",
+       "lv": "já vstávám"
+      },
+      {
+       "id": "g3.3",
+       "en": "you stand up",
+       "lv": "ty vstáváš"
+      },
+      {
+       "id": "g3.4",
+       "en": "he / she stands up",
+       "lv": "on / ona vstává"
+      },
+      {
+       "id": "g3.5",
+       "en": "we stand up",
+       "lv": "my vstáváme"
+      },
+      {
+       "id": "g3.6",
+       "en": "you stand up",
+       "lv": "vy vstáváte"
+      },
+      {
+       "id": "g3.7",
+       "en": "they stand up",
+       "lv": "oni / ony vstávají"
+      },
+      {
+       "id": "g3.8",
+       "lv": "Slovo *myself* — se, sebe — se používá, když děj míří na mě samého: *I see myself in the mirror.* — Vidím se v zrcadle. Může znamenat i „sám“: *I do it myself.* — Dělám to sám."
+      }
+     ]
+    },
+    {
+     "title": "4. Rozkaz",
+     "id": "g-pav",
+     "items": [
+      {
+       "id": "g4.1",
+       "en": "speak!, read!, write!, say!",
+       "lv": "mluv!, čti!, piš!, řekni!"
+      },
+      {
+       "id": "g4.2",
+       "en": "speak!, read!, write!, say!",
+       "lv": "mluvte!, čtěte!, pište!, řekněte!"
+      },
+      {
+       "id": "g4.3",
+       "en": "Sit down! Please sit down!",
+       "lv": "Sedni si! Posaďte se, prosím!"
+      },
+      {
+       "id": "g4.4",
+       "lv": "V záporném rozkazu stojí na začátku *don't*: *Don't speak quietly!* — Nemluv potichu!"
+      }
+     ]
+    },
+    {
+     "title": "5. *say*, *tell* a *speak*",
+     "id": "g-say",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "*say* — říkat: *He says, “Sit down!”* — Říká: „Posaďte se!“"
+      },
+      {
+       "id": "g5.2",
+       "lv": "*tell* — vyprávět nebo říct někomu: *She tells a story.* — Vypráví příběh."
+      },
+      {
+       "id": "g5.3",
+       "lv": "*speak* — mluvit: *He speaks loudly.* — Mluví nahlas."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Cvičení",
+   "intro": "Po *he*, *she* a podstatném jménu v jednotném čísle má sloveso koncovku -s. Po *I*, *you*, *we*, *they* a podstatném jménu v množném čísle ji nemá.",
+   "groups": [
+    {
+     "title": "Doplň *greet* nebo *greets*",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "en": "The child ... the teacher.",
+       "answer": "The child greets the teacher."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "en": "The children ... the teacher.",
+       "answer": "The children greet the teacher."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "en": "The boy ... the girl.",
+       "answer": "The boy greets the girl."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "en": "We ... the pupil.",
+       "answer": "We greet the pupil."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "en": "She ... the pupils.",
+       "answer": "She greets the pupils."
+      }
+     ]
+    },
+    {
+     "title": "Doplň *take* nebo *takes*",
+     "items": [
+      {
+       "id": "f.6",
+       "type": "fill",
+       "en": "The pupil ... the bucket.",
+       "answer": "The pupil takes the bucket."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "en": "The pupils ... the plates.",
+       "answer": "The pupils take the plates."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "en": "Jack ... the hammer.",
+       "answer": "Jack takes the hammer."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "en": "I ... the key.",
+       "answer": "I take the key."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "en": "Helen ... the bowl.",
+       "answer": "Helen takes the bowl."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "en": "You ... the needle.",
+       "answer": "You take the needle."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "en": "They ... the knife.",
+       "answer": "They take the knife."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "en": "She ... the mirror.",
+       "answer": "She takes the mirror."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "en": "We ... the book.",
+       "answer": "We take the book."
+      },
+      {
+       "id": "f.15",
+       "type": "fill",
+       "en": "The pupil ... the exercise book.",
+       "answer": "The pupil takes the exercise book."
+      },
+      {
+       "id": "f.16",
+       "type": "fill",
+       "en": "The children ... the pencils.",
+       "answer": "The children take the pencils."
+      },
+      {
+       "id": "f.17",
+       "type": "fill",
+       "en": "The teacher ... the pen.",
+       "answer": "The teacher takes the pen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Přelož",
+   "intro": "Řekni anglicky. Na kartičce se potom ukáže odpověď.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Pozdrav učitele!",
+       "en": "Greet the teacher!"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Koho zdravíš?",
+       "en": "Who are you greeting?",
+       "also": [
+        "Whom are you greeting?",
+        "Who do you greet?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Zdravím mladou ženu.",
+       "en": "I am greeting the young woman.",
+       "also": [
+        "I'm greeting the young woman.",
+        "I greet the young woman."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Otevřete všechna okna!",
+       "en": "Open all the windows!"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Otvíráme všechna okna.",
+       "en": "We are opening all the windows.",
+       "also": [
+        "We're opening all the windows.",
+        "We open all the windows."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Otevřel jsi okno?",
+       "en": "Did you open the window?",
+       "also": [
+        "Have you opened the window?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Ne, neotevřel jsem okno.",
+       "en": "No, I did not open the window.",
+       "also": [
+        "No, I didn't open the window.",
+        "No, I have not opened the window.",
+        "No, I haven't opened the window."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Všichni žáci si sedají.",
+       "en": "All the pupils sit down.",
+       "also": [
+        "All the pupils are sitting down."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Paule, posaď se!",
+       "en": "Paul, sit down!"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Děti, posaďte se!",
+       "en": "Children, sit down!"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Nemluv potichu!",
+       "en": "Don't speak quietly!",
+       "also": [
+        "Do not speak quietly!"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Jak mluví?",
+       "en": "How does he speak?",
+       "also": [
+        "How is he speaking?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Všichni žáci mluví nahlas.",
+       "en": "All the pupils are speaking loudly.",
+       "also": [
+        "All the pupils speak loudly."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Kdo čte nahlas?",
+       "en": "Who is reading loudly?",
+       "also": [
+        "Who's reading loudly?",
+        "Who reads loudly?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Žákyně čte nahlas a zřetelně.",
+       "en": "The pupil is reading loudly and clearly.",
+       "also": [
+        "The pupil reads loudly and clearly."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Čti dobře!",
+       "en": "Read well!"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Čtěte dobře!",
+       "en": "Read well!"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Jack píše dobře, ale Anna píše špatně.",
+       "en": "Jack writes well, but Anna writes badly.",
+       "also": [
+        "Jack is writing well, but Anna is writing badly."
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Paní Millerová, prosím, zpívejte písničku!",
+       "en": "Mrs Miller, please sing a song!",
+       "also": [
+        "Mrs Miller, sing a song, please!"
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Pane učiteli, prosím, posaďte se!",
+       "en": "Sir, please sit down!",
+       "also": [
+        "Please sit down, sir!",
+        "Sir, sit down, please!"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

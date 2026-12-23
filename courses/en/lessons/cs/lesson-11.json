@@ -1,0 +1,837 @@
+{
+ "id": "lesson11",
+ "title": "Lekce 11",
+ "subtitle": "have, not any / no, vlastnictví a složená podstatná jména",
+ "intro": "Jedenáctá lekce: have, zápor s not any a no, vyjádření vlastnictví, složená podstatná jména a slovosled s because.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogy / věty",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I have a brother.",
+       "lv": "Já mám bratra."
+      },
+      {
+       "id": "d.2",
+       "en": "You have a brother.",
+       "lv": "Ty máš bratra."
+      },
+      {
+       "id": "d.3",
+       "en": "He has a brother.",
+       "lv": "On má bratra."
+      },
+      {
+       "id": "d.4",
+       "en": "She has a brother.",
+       "lv": "Ona má bratra."
+      },
+      {
+       "id": "d.5",
+       "en": "The child has a brother.",
+       "lv": "Dítě má bratra."
+      },
+      {
+       "id": "d.6",
+       "en": "We have a brother.",
+       "lv": "My máme bratra."
+      },
+      {
+       "id": "d.7",
+       "en": "You have a brother.",
+       "lv": "Vy máte bratra."
+      },
+      {
+       "id": "d.8",
+       "en": "They have a brother.",
+       "lv": "Oni mají bratra."
+      },
+      {
+       "id": "d.9",
+       "en": "I do not have any brothers.",
+       "lv": "Já nemám žádného bratra."
+      },
+      {
+       "id": "d.10",
+       "en": "You do not have any brothers.",
+       "lv": "Ty nemáš žádného bratra."
+      },
+      {
+       "id": "d.11",
+       "en": "He does not have any brothers.",
+       "lv": "On nemá žádného bratra."
+      },
+      {
+       "id": "d.12",
+       "en": "She does not have any brothers.",
+       "lv": "Ona nemá žádného bratra."
+      },
+      {
+       "id": "d.13",
+       "en": "The child does not have any brothers.",
+       "lv": "Dítě nemá žádného bratra."
+      },
+      {
+       "id": "d.14",
+       "en": "We do not have any brothers.",
+       "lv": "My nemáme žádného bratra."
+      },
+      {
+       "id": "d.15",
+       "en": "You do not have any brothers.",
+       "lv": "Vy nemáte žádného bratra."
+      },
+      {
+       "id": "d.16",
+       "en": "They do not have any brothers.",
+       "lv": "Oni nemají žádného bratra."
+      },
+      {
+       "id": "d.17",
+       "en": "I have a room.",
+       "lv": "Mám pokoj."
+      },
+      {
+       "id": "d.18",
+       "en": "The room is not big, but it is bright and warm.",
+       "lv": "Pokoj není velký, ale je světlý a teplý."
+      },
+      {
+       "id": "d.19",
+       "en": "The room has a window.",
+       "lv": "V pokoji je okno."
+      },
+      {
+       "id": "d.20",
+       "en": "The window is wide.",
+       "lv": "Okno je široké."
+      },
+      {
+       "id": "d.21",
+       "en": "You have a desk.",
+       "lv": "Máš psací stůl."
+      },
+      {
+       "id": "d.22",
+       "en": "There are three books there.",
+       "lv": "Tam jsou tři knihy."
+      },
+      {
+       "id": "d.23",
+       "en": "Anna has a pen, a pencil and a rubber.",
+       "lv": "Anna má propisku, tužku a gumu."
+      },
+      {
+       "id": "d.24",
+       "en": "Anna is writing and asks, “Frank, are you writing too?”",
+       "lv": "Anna píše a ptá se: „Franku, ty také píšeš?“"
+      },
+      {
+       "id": "d.25",
+       "en": "Frank answers, “I cannot write. I do not have an exercise book, a pencil or a rubber.”",
+       "lv": "Frank odpovídá: „Nemohu psát. Nemám ani sešit, ani tužku, ani gumu.“"
+      },
+      {
+       "id": "d.26",
+       "en": "Anna says, “Take this exercise book and this pencil. We will work together.”",
+       "lv": "Anna říká: „Vezmi si tento sešit a tuto tužku. Budeme pracovat spolu.“"
+      },
+      {
+       "id": "d.27",
+       "en": "Anna and Frank often work together.",
+       "lv": "Anna a Frank často pracují spolu."
+      },
+      {
+       "id": "d.28",
+       "en": "They are friends.",
+       "lv": "Jsou to přátelé."
+      },
+      {
+       "id": "d.29",
+       "en": "What do you have? I have a wardrobe, a table and two chairs.",
+       "lv": "Co máš? Mám skříň, stůl a dvě židle."
+      },
+      {
+       "id": "d.30",
+       "en": "What do you have? We have a table lamp, a bookshelf and a map.",
+       "lv": "Co máte? Máme stolní lampu, polici na knihy a zeměpisnou mapu."
+      },
+      {
+       "id": "d.31",
+       "en": "Who is happy?",
+       "lv": "Kdo je šťastný?"
+      },
+      {
+       "id": "d.32",
+       "en": "I am happy because I have a father and a mother.",
+       "lv": "Jsem šťastný, protože mám otce a matku."
+      },
+      {
+       "id": "d.33",
+       "en": "We are happy because we have brothers and sisters.",
+       "lv": "Jsme šťastní, protože máme bratry a sestry."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Slova",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "I have",
+       "lv": "já mám",
+       "ipa": "aj häv"
+      },
+      {
+       "id": "v.2",
+       "en": "you have",
+       "lv": "ty máš",
+       "ipa": "jú häv"
+      },
+      {
+       "id": "v.3",
+       "en": "he has",
+       "lv": "on má",
+       "ipa": "hí häz"
+      },
+      {
+       "id": "v.4",
+       "en": "we have",
+       "lv": "my máme",
+       "ipa": "wí häv"
+      },
+      {
+       "id": "v.5",
+       "en": "you have",
+       "lv": "vy máte",
+       "ipa": "jú häv"
+      },
+      {
+       "id": "v.6",
+       "en": "they have",
+       "lv": "oni mají",
+       "ipa": "dhej häv"
+      },
+      {
+       "id": "v.7",
+       "en": "the brother",
+       "lv": "bratr",
+       "ipa": "dhe BRAdha"
+      },
+      {
+       "id": "v.8",
+       "en": "the brothers",
+       "lv": "bratři",
+       "ipa": "dhe BRAdhaz"
+      },
+      {
+       "id": "v.9",
+       "en": "the room",
+       "lv": "pokoj",
+       "ipa": "dhe rúm"
+      },
+      {
+       "id": "v.10",
+       "en": "is not",
+       "lv": "není",
+       "ipa": "iz not"
+      },
+      {
+       "id": "v.11",
+       "en": "big",
+       "lv": "velký",
+       "ipa": "big"
+      },
+      {
+       "id": "v.12",
+       "en": "bright",
+       "lv": "světlý",
+       "ipa": "brajt"
+      },
+      {
+       "id": "v.13",
+       "en": "warm",
+       "lv": "teplý",
+       "ipa": "wóm"
+      },
+      {
+       "id": "v.14",
+       "en": "wide",
+       "lv": "široký",
+       "ipa": "wajd"
+      },
+      {
+       "id": "v.15",
+       "en": "the desk",
+       "lv": "psací stůl",
+       "ipa": "dhe desk"
+      },
+      {
+       "id": "v.16",
+       "en": "there",
+       "lv": "tam",
+       "ipa": "dhea"
+      },
+      {
+       "id": "v.17",
+       "en": "not any",
+       "lv": "žádný, žádná",
+       "ipa": "not ENy"
+      },
+      {
+       "id": "v.18",
+       "en": "together",
+       "lv": "spolu, společně",
+       "ipa": "teGEdha"
+      },
+      {
+       "id": "v.19",
+       "en": "often",
+       "lv": "často",
+       "ipa": "OFen"
+      },
+      {
+       "id": "v.20",
+       "en": "the friend",
+       "lv": "přítel",
+       "ipa": "dhe frend"
+      },
+      {
+       "id": "v.21",
+       "en": "the friends",
+       "lv": "přátelé",
+       "ipa": "dhe frendz"
+      },
+      {
+       "id": "v.22",
+       "en": "the wardrobe",
+       "lv": "skříň",
+       "ipa": "dhe WÓdroub"
+      },
+      {
+       "id": "v.23",
+       "en": "the chair",
+       "lv": "židle",
+       "ipa": "dhe čea"
+      },
+      {
+       "id": "v.24",
+       "en": "the chairs",
+       "lv": "židle (množné číslo)",
+       "ipa": "dhe čeaz"
+      },
+      {
+       "id": "v.25",
+       "en": "the table lamp",
+       "lv": "stolní lampa",
+       "ipa": "dhe TEJBl lämp"
+      },
+      {
+       "id": "v.26",
+       "en": "the bookshelf",
+       "lv": "police na knihy",
+       "ipa": "dhe BUKšelf"
+      },
+      {
+       "id": "v.27",
+       "en": "the map",
+       "lv": "zeměpisná mapa",
+       "ipa": "dhe mäp"
+      },
+      {
+       "id": "v.28",
+       "en": "the rubber",
+       "lv": "guma",
+       "ipa": "dhe RABa"
+      },
+      {
+       "id": "v.29",
+       "en": "happy",
+       "lv": "šťastný",
+       "ipa": "HÄpi"
+      },
+      {
+       "id": "v.30",
+       "en": "because",
+       "lv": "protože",
+       "ipa": "biKOZ"
+      },
+      {
+       "id": "v.31",
+       "en": "the sister",
+       "lv": "sestra",
+       "ipa": "dhe SISta"
+      },
+      {
+       "id": "v.32",
+       "en": "the sisters",
+       "lv": "sestry",
+       "ipa": "dhe SIStaz"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Výslovnost",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Písmeno h na začátku slova se vyslovuje jako lehký výdech, ne jako české ch: *have* (häv), *happy* (HÄpi)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Písmena th se uprostřed slova mezi samohláskami často vyslovují zněle, jako dh: *brother* (BRAdha), *together* (teGEdha)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Ve slově *friend* se písmena ie vyslovují jako krátké e: (frend). Ve slově *often* mnozí písmeno t nevyslovují: (OFen). Správně je to i s t."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "*have* — vlastnictví",
+     "id": "g-have",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "Sloveso *have* vyjadřuje v angličtině vlastnictví stejně jako české „mít“: mám, máš, má atd. Po *he*, *she* a *it* je tvar *has*."
+      },
+      {
+       "id": "g1.1",
+       "en": "I have",
+       "lv": "já mám"
+      },
+      {
+       "id": "g1.2",
+       "en": "you have",
+       "lv": "ty máš"
+      },
+      {
+       "id": "g1.3",
+       "en": "he / she has",
+       "lv": "on / ona má"
+      },
+      {
+       "id": "g1.4",
+       "en": "we have",
+       "lv": "my máme"
+      },
+      {
+       "id": "g1.5",
+       "en": "you have",
+       "lv": "vy máte"
+      },
+      {
+       "id": "g1.6",
+       "en": "they have",
+       "lv": "oni / ony mají"
+      }
+     ]
+    },
+    {
+     "title": "Vlastník je v angličtině podmět",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "V angličtině je ten, komu něco patří, podmětem stejně jako v české větě se slovesem „mít“ a stojí na prvním místě: *I*, *the father*."
+      },
+      {
+       "id": "g2.2",
+       "en": "I have a table.",
+       "lv": "Mám stůl."
+      },
+      {
+       "id": "g2.3",
+       "en": "The father has a book.",
+       "lv": "Otec má knihu."
+      },
+      {
+       "id": "g2.4",
+       "en": "They have a pencil.",
+       "lv": "Mají tužku."
+      }
+     ]
+    },
+    {
+     "title": "Otázka a zápor",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Stejně jako u jiných sloves si pomáháme slovem *do* nebo *does*. Po *does* se říká *have*, ne *has*."
+      },
+      {
+       "id": "g3.2",
+       "en": "Do you have a desk?",
+       "lv": "Máš psací stůl?"
+      },
+      {
+       "id": "g3.3",
+       "en": "Does he have a desk?",
+       "lv": "Má on psací stůl?"
+      },
+      {
+       "id": "g3.4",
+       "en": "He does not have a desk.",
+       "lv": "On nemá psací stůl."
+      }
+     ]
+    },
+    {
+     "title": "*have got* — v hovorovém jazyce",
+     "id": "g-got",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Ve Velké Británii se v hovoru velmi často říká *have got*. Význam je stejný: *I have got* = *I have*. Krátce: *I've got*, *he's got*."
+      },
+      {
+       "id": "g4.2",
+       "en": "I have got a brother.",
+       "lv": "Já mám bratra."
+      },
+      {
+       "id": "g4.3",
+       "en": "Have you got a brother?",
+       "lv": "Máš bratra?"
+      },
+      {
+       "id": "g4.4",
+       "en": "He has not got a brother.",
+       "lv": "On nemá bratra."
+      }
+     ]
+    },
+    {
+     "title": "*have* — rozkaz",
+     "id": "g-pav",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "Have patience!",
+       "lv": "Měj trpělivost! Mějte trpělivost!"
+      },
+      {
+       "id": "g5.2",
+       "en": "Mrs Miller, please have patience!",
+       "lv": "Paní Millerová, prosím, mějte trpělivost!"
+      },
+      {
+       "id": "g5.3",
+       "en": "Have a nice day!",
+       "lv": "Hezký den!"
+      }
+     ]
+    },
+    {
+     "title": "Zápor s *not any* a *no*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "V češtině je dvojí zápor: „nemám žádného“. V angličtině se zápor vyjadřuje jen jednou: buď *not ... any*, nebo *no*."
+      },
+      {
+       "id": "g6.2",
+       "en": "I do not have any brothers.",
+       "lv": "Já nemám žádného bratra."
+      },
+      {
+       "id": "g6.3",
+       "en": "I have no brothers.",
+       "lv": "Já nemám žádného bratra."
+      },
+      {
+       "id": "g6.4",
+       "lv": "Po *any* a *no* jsou počitatelná podstatná jména obvykle v množném čísle. Popíráme-li více věcí, spojujeme je slovem *or*: *I do not have a pen or a pencil.* — Nemám ani propisku, ani tužku."
+      }
+     ]
+    },
+    {
+     "title": "Slovosled s *because*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*because* znamená „protože“. Slovosled se po něm nemění. Čárka se před *because* na rozdíl od češtiny obvykle nepíše."
+      },
+      {
+       "id": "g7.2",
+       "en": "I am happy because I have brothers.",
+       "lv": "Jsem šťastný, protože mám bratry."
+      },
+      {
+       "id": "g7.3",
+       "en": "We are happy because we have sisters.",
+       "lv": "Jsme šťastní, protože máme sestry."
+      }
+     ]
+    },
+    {
+     "title": "Komu to patří? Koncovka *'s*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Vlastník se uvádí první a přidává se k němu *'s*. Je-li slovo v množném čísle a končí na -s, přidává se jen apostrof."
+      },
+      {
+       "id": "g8.2",
+       "en": "Anna's book",
+       "lv": "Annina kniha"
+      },
+      {
+       "id": "g8.3",
+       "en": "the teacher's desk",
+       "lv": "učitelův psací stůl"
+      },
+      {
+       "id": "g8.4",
+       "en": "the pupils' books",
+       "lv": "knihy žáků"
+      }
+     ]
+    },
+    {
+     "title": "Složená podstatná jména",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Dvě podstatná jména se kladou vedle sebe. Hlavní je poslední slovo, první říká, jaké to je. Některá složená slova se píšou dohromady, jiná zvlášť. Přízvuk je obvykle na prvním slově."
+      },
+      {
+       "id": "g9.2",
+       "en": "the table + the lamp = the table lamp",
+       "lv": "stolní lampa"
+      },
+      {
+       "id": "g9.3",
+       "en": "the book + the shelf = the bookshelf",
+       "lv": "police na knihy"
+      },
+      {
+       "id": "g9.4",
+       "en": "the exercise + the book = the exercise book",
+       "lv": "sešit"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Přelož",
+   "intro": "Řekni anglicky. Na kartičce se potom ukáže odpověď.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Co máš?",
+       "en": "What do you have?",
+       "also": [
+        "What have you got?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Mám knihy.",
+       "en": "I have books.",
+       "also": [
+        "I have some books.",
+        "I've got books."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Jaké jsou knihy?",
+       "en": "What are the books like?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Knihy jsou tlusté.",
+       "en": "The books are thick."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Paní Millerová, máte nějaké sešity?",
+       "en": "Mrs Miller, do you have any exercise books?",
+       "also": [
+        "Mrs Miller, do you have exercise books?",
+        "Mrs Miller, have you got any exercise books?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Nemám žádný sešit.",
+       "en": "I do not have any exercise books.",
+       "also": [
+        "I don't have any exercise books.",
+        "I have no exercise books.",
+        "I haven't got any exercise books."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Frank nemá žádnou tužku ani gumu.",
+       "en": "Frank does not have a pencil or a rubber.",
+       "also": [
+        "Frank doesn't have a pencil or a rubber.",
+        "Frank does not have any pencils or rubbers.",
+        "Frank has no pencil and no rubber.",
+        "Frank hasn't got a pencil or a rubber."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Jaký je pokoj?",
+       "en": "What is the room like?",
+       "also": [
+        "What's the room like?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Pokoj je velký, světlý a teplý.",
+       "en": "The room is big, bright and warm.",
+       "also": [
+        "The room is large, bright and warm."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Máš psací stůl?",
+       "en": "Do you have a desk?",
+       "also": [
+        "Have you got a desk?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Ano, mám psací stůl a stolní lampu.",
+       "en": "Yes, I have a desk and a table lamp.",
+       "also": [
+        "Yes, I've got a desk and a table lamp."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Co má učitel?",
+       "en": "What does the teacher have?",
+       "also": [
+        "What has the teacher got?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Učitel má mnoho knih a polici na knihy.",
+       "en": "The teacher has many books and a bookshelf.",
+       "also": [
+        "The teacher has a lot of books and a bookshelf."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Kdo je šťastný?",
+       "en": "Who is happy?",
+       "also": [
+        "Who's happy?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Dítě je šťastné, protože má otce a matku.",
+       "en": "The child is happy because he has a father and a mother.",
+       "also": [
+        "The child is happy because she has a father and a mother.",
+        "The child is happy because the child has a father and a mother."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Co dělá Anna?",
+       "en": "What is Anna doing?",
+       "also": [
+        "What's Anna doing?"
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Píše.",
+       "en": "She is writing.",
+       "also": [
+        "She's writing."
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Píše Frank také?",
+       "en": "Is Frank writing too?",
+       "also": [
+        "Is Frank also writing?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Ne, Frank nepíše, kreslí.",
+       "en": "No, Frank is not writing; he is drawing.",
+       "also": [
+        "No, Frank isn't writing; he's drawing."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Stojí oni?",
+       "en": "Are they standing?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Ne, sedají si a učí se.",
+       "en": "No, they are sitting down and studying.",
+       "also": [
+        "No, they're sitting down and studying.",
+        "No, they sit down and study."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

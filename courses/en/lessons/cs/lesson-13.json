@@ -1,0 +1,1029 @@
+{
+ "id": "lesson13",
+ "title": "Lekce 13",
+ "subtitle": "The body — části těla, cvičení, every / each / both a množné číslo",
+ "intro": "Třináctá lekce: tělo, části těla, cvičení, every, each a both, množné číslo.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Text / Čtení",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "A person has a head, a neck, a torso, two arms, two hands, two legs and two feet.",
+       "lv": "Člověk má hlavu, krk, trup, dvě paže, dvě ruce, dvě nohy a dvě chodidla."
+      },
+      {
+       "id": "d.2",
+       "en": "What is the head like? The head is round.",
+       "lv": "Jaká je hlava? Hlava je kulatá."
+      },
+      {
+       "id": "d.3",
+       "en": "The neck is short.",
+       "lv": "Krk je krátký."
+      },
+      {
+       "id": "d.4",
+       "en": "The torso is long.",
+       "lv": "Trup je dlouhý."
+      },
+      {
+       "id": "d.5",
+       "en": "The arm is long too.",
+       "lv": "Paže je také dlouhá."
+      },
+      {
+       "id": "d.6",
+       "en": "The hand is small.",
+       "lv": "Ruka je malá."
+      },
+      {
+       "id": "d.7",
+       "en": "The leg is thick.",
+       "lv": "Noha je tlustá."
+      },
+      {
+       "id": "d.8",
+       "en": "The foot is thin.",
+       "lv": "Chodidlo je úzké."
+      },
+      {
+       "id": "d.9",
+       "en": "The chest is in front, but the back is behind.",
+       "lv": "Hruď je vpředu, ale záda jsou vzadu."
+      },
+      {
+       "id": "d.10",
+       "en": "Each hand has five fingers.",
+       "lv": "Každá ruka má pět prstů."
+      },
+      {
+       "id": "d.11",
+       "en": "Both hands together have ten fingers.",
+       "lv": "Obě ruce mají dohromady deset prstů."
+      },
+      {
+       "id": "d.12",
+       "en": "Each foot has five toes.",
+       "lv": "Každé chodidlo má pět prstů."
+      },
+      {
+       "id": "d.13",
+       "en": "Both feet together have ten toes.",
+       "lv": "Obě chodidla mají dohromady deset prstů."
+      },
+      {
+       "id": "d.14",
+       "en": "Every finger and every toe has a nail.",
+       "lv": "Každý prst na ruce i na noze má nehet."
+      },
+      {
+       "id": "d.15",
+       "en": "I often cut and clean my nails.",
+       "lv": "Často si stříhám a čistím nehty."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Slovíčka",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "the body",
+       "lv": "tělo",
+       "ipa": "dhe BODy"
+      },
+      {
+       "id": "v.2",
+       "en": "the person",
+       "lv": "člověk",
+       "ipa": "dhe PÉsen"
+      },
+      {
+       "id": "v.3",
+       "en": "the head",
+       "lv": "hlava",
+       "ipa": "dhe hed"
+      },
+      {
+       "id": "v.4",
+       "en": "the neck",
+       "lv": "krk",
+       "ipa": "dhe nek"
+      },
+      {
+       "id": "v.5",
+       "en": "the torso",
+       "lv": "trup",
+       "ipa": "dhe TÓsou"
+      },
+      {
+       "id": "v.6",
+       "en": "the arm",
+       "lv": "paže",
+       "ipa": "dhí ám"
+      },
+      {
+       "id": "v.7",
+       "en": "the hand, the hands",
+       "lv": "ruka, ruce",
+       "ipa": "dhe händ, dhe händz"
+      },
+      {
+       "id": "v.8",
+       "en": "the leg, the legs",
+       "lv": "noha, nohy",
+       "ipa": "dhe leg, dhe legz"
+      },
+      {
+       "id": "v.9",
+       "en": "the foot, the feet",
+       "lv": "chodidlo, chodidla",
+       "ipa": "dhe fut, dhe fít"
+      },
+      {
+       "id": "v.10",
+       "en": "round",
+       "lv": "kulatý",
+       "ipa": "raund"
+      },
+      {
+       "id": "v.11",
+       "en": "long",
+       "lv": "dlouhý",
+       "ipa": "long"
+      },
+      {
+       "id": "v.12",
+       "en": "short",
+       "lv": "krátký",
+       "ipa": "šót"
+      },
+      {
+       "id": "v.13",
+       "en": "thick",
+       "lv": "tlustý",
+       "ipa": "thik"
+      },
+      {
+       "id": "v.14",
+       "en": "thin",
+       "lv": "tenký, úzký",
+       "ipa": "thin"
+      },
+      {
+       "id": "v.15",
+       "en": "the chest",
+       "lv": "hruď",
+       "ipa": "dhe čest"
+      },
+      {
+       "id": "v.16",
+       "en": "in front",
+       "lv": "vpředu",
+       "ipa": "in frant"
+      },
+      {
+       "id": "v.17",
+       "en": "the back",
+       "lv": "záda",
+       "ipa": "dhe bäk"
+      },
+      {
+       "id": "v.18",
+       "en": "behind",
+       "lv": "vzadu",
+       "ipa": "biHAJND"
+      },
+      {
+       "id": "v.19",
+       "en": "where?",
+       "lv": "kde?",
+       "ipa": "wea"
+      },
+      {
+       "id": "v.20",
+       "en": "every, each",
+       "lv": "každý, každá",
+       "ipa": "EVri, íč"
+      },
+      {
+       "id": "v.21",
+       "en": "the finger",
+       "lv": "prst",
+       "ipa": "dhe FINGga"
+      },
+      {
+       "id": "v.22",
+       "en": "the toe",
+       "lv": "prst u nohy",
+       "ipa": "dhe tou"
+      },
+      {
+       "id": "v.23",
+       "en": "both",
+       "lv": "oba, obě",
+       "ipa": "bouth"
+      },
+      {
+       "id": "v.24",
+       "en": "the nail, the nails",
+       "lv": "nehet, nehty",
+       "ipa": "dhe nejl, dhe nejlz"
+      },
+      {
+       "id": "v.25",
+       "en": "cut",
+       "lv": "stříhat, krájet",
+       "ipa": "kat"
+      },
+      {
+       "id": "v.26",
+       "en": "clean",
+       "lv": "čistit",
+       "ipa": "klín"
+      },
+      {
+       "id": "v.27",
+       "en": "do exercises",
+       "lv": "cvičit",
+       "ipa": "dú EKsesajziz"
+      },
+      {
+       "id": "v.28",
+       "en": "raise",
+       "lv": "zvedat",
+       "ipa": "rejz"
+      },
+      {
+       "id": "v.29",
+       "en": "take a step",
+       "lv": "udělat krok",
+       "ipa": "tejk e step"
+      },
+      {
+       "id": "v.30",
+       "en": "the step",
+       "lv": "krok",
+       "ipa": "dhe step"
+      },
+      {
+       "id": "v.31",
+       "en": "stay",
+       "lv": "zůstat",
+       "ipa": "stej"
+      },
+      {
+       "id": "v.32",
+       "en": "turn round",
+       "lv": "otočit se",
+       "ipa": "tén raund"
+      },
+      {
+       "id": "v.33",
+       "en": "stretch out",
+       "lv": "natáhnout",
+       "ipa": "streč aut"
+      },
+      {
+       "id": "v.34",
+       "en": "lower",
+       "lv": "spustit, dát dolů",
+       "ipa": "LOUa"
+      },
+      {
+       "id": "v.35",
+       "en": "turn",
+       "lv": "otáčet",
+       "ipa": "tén"
+      },
+      {
+       "id": "v.36",
+       "en": "to the left",
+       "lv": "doleva",
+       "ipa": "tu dhe left"
+      },
+      {
+       "id": "v.37",
+       "en": "to the right",
+       "lv": "doprava",
+       "ipa": "tu dhe rajt"
+      },
+      {
+       "id": "v.38",
+       "en": "hold",
+       "lv": "držet",
+       "ipa": "hould"
+      },
+      {
+       "id": "v.39",
+       "en": "straight",
+       "lv": "rovný; rovně",
+       "ipa": "strejt"
+      },
+      {
+       "id": "v.40",
+       "en": "breathe",
+       "lv": "dýchat",
+       "ipa": "brídh"
+      },
+      {
+       "id": "v.41",
+       "en": "deeply",
+       "lv": "zhluboka",
+       "ipa": "DÝPli"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Výslovnost",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Písmena th se vyslovují dvojím způsobem. Ve slovech *thick* (thik), *thin* (thin) a *both* (bouth) je hláska bez hlasu, ale ve slově *breathe* (brídh) — s hlasem."
+      },
+      {
+       "id": "i.2",
+       "lv": "Písmena ea se často vyslovují jako dlouhé í: *clean* (klín), *each* (íč), *breathe* (brídh). Ale *head* zní s krátkým e: (hed)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Písmena oo se ve slově *foot* vyslovují jako krátké u: (fut). V množném čísle je dlouhé í: *feet* (fít)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Písmena gh se nevyslovují: *right* (rajt), *straight* (strejt)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "Slovesa ze dvou částí",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Některá slovesa mají druhou část, například *out*, *up*, *down*. Nesmí se vynechat, protože často mění význam. Koncovka osoby -s se přidává k první části."
+      },
+      {
+       "id": "g1.2",
+       "en": "stretch out — I stretch out, he stretches out",
+       "lv": "natáhnout — já natahuji, on natahuje"
+      },
+      {
+       "id": "g1.3",
+       "en": "stand up — I stand up, he stands up",
+       "lv": "vstát — já vstávám, on vstává"
+      },
+      {
+       "id": "g1.4",
+       "en": "sit down — I sit down, he sits down",
+       "lv": "sednout si — já si sedám, on si sedá"
+      },
+      {
+       "id": "g1.5",
+       "lv": "Po ch je koncovka -es: *stretch* → *stretches*."
+      }
+     ]
+    },
+    {
+     "title": "*turn round* — otočit se",
+     "id": "g-turn",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "České „otočit se“ je zvratné sloveso. V angličtině žádné „se“ není potřeba."
+      },
+      {
+       "id": "g2.1",
+       "en": "I turn round",
+       "lv": "já se otáčím"
+      },
+      {
+       "id": "g2.2",
+       "en": "you turn round",
+       "lv": "ty se otáčíš"
+      },
+      {
+       "id": "g2.3",
+       "en": "he / she turns round",
+       "lv": "on / ona se otáčí"
+      },
+      {
+       "id": "g2.4",
+       "en": "we turn round",
+       "lv": "my se otáčíme"
+      },
+      {
+       "id": "g2.5",
+       "en": "you turn round",
+       "lv": "vy se otáčíte"
+      },
+      {
+       "id": "g2.6",
+       "en": "they turn round",
+       "lv": "oni / ony se otáčejí"
+      }
+     ]
+    },
+    {
+     "title": "Rozkaz s *turn round*",
+     "id": "g-pav1",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "Turn round!",
+       "lv": "Otoč se!"
+      },
+      {
+       "id": "g3.2",
+       "en": "Turn round!",
+       "lv": "Otočte se! (kamarádům)"
+      },
+      {
+       "id": "g3.3",
+       "en": "Mrs Miller, please turn round!",
+       "lv": "Paní Millerová, prosím, otočte se!"
+      }
+     ]
+    },
+    {
+     "title": "*breathe* — dýchat",
+     "id": "g-breathe",
+     "items": [
+      {
+       "id": "g4.1",
+       "en": "I breathe",
+       "lv": "já dýchám"
+      },
+      {
+       "id": "g4.2",
+       "en": "you breathe",
+       "lv": "ty dýcháš"
+      },
+      {
+       "id": "g4.3",
+       "en": "he / she breathes",
+       "lv": "on / ona dýchá"
+      },
+      {
+       "id": "g4.4",
+       "en": "we breathe",
+       "lv": "my dýcháme"
+      },
+      {
+       "id": "g4.5",
+       "en": "you breathe",
+       "lv": "vy dýcháte"
+      },
+      {
+       "id": "g4.6",
+       "en": "they breathe",
+       "lv": "oni / ony dýchají"
+      }
+     ]
+    },
+    {
+     "title": "Rozkaz s *breathe*",
+     "id": "g-pav2",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "Paul, breathe deeply!",
+       "lv": "Paule, dýchej zhluboka!"
+      },
+      {
+       "id": "g5.2",
+       "en": "Paul and Frank, breathe deeply!",
+       "lv": "Paule a Franku, dýchejte zhluboka!"
+      },
+      {
+       "id": "g5.3",
+       "en": "Mrs Miller, please breathe deeply!",
+       "lv": "Paní Millerová, prosím, dýchejte zhluboka!"
+      }
+     ]
+    },
+    {
+     "title": "Části těla s *my*, *your*, *his*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Česky říkáme „zvedám ruku“. Anglicky se obvykle řekne i to, čí ruka to je: *my* — moje, *your* — tvoje, vaše, *his* — jeho, *her* — její, *our* — naše, *their* — jejich."
+      },
+      {
+       "id": "g6.2",
+       "en": "I raise my hand.",
+       "lv": "Zvedám ruku."
+      },
+      {
+       "id": "g6.3",
+       "en": "He raises his hand.",
+       "lv": "On zvedá ruku."
+      },
+      {
+       "id": "g6.4",
+       "en": "We cut our nails.",
+       "lv": "Stříháme si nehty."
+      }
+     ]
+    },
+    {
+     "title": "*every*, *each* a *both*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*every* a *each* znamenají „každý“. Podstatné jméno po nich je v jednotném čísle. *each* se říká, když myslíme na každého zvlášť nebo když jsou jen dva; *every* — o všech ve větší skupině."
+      },
+      {
+       "id": "g7.2",
+       "en": "every finger, each hand, each foot",
+       "lv": "každý prst, každá ruka, každé chodidlo"
+      },
+      {
+       "id": "g7.3",
+       "lv": "*both* znamená „oba“. Podstatné jméno po něm je v množném čísle: *both hands* — obě ruce."
+      },
+      {
+       "id": "g7.4",
+       "lv": "„Všichni“ je *all*: *all the fingers* — všechny prsty."
+      }
+     ]
+    },
+    {
+     "title": "Množné číslo na -s",
+     "items": [
+      {
+       "id": "g8.1",
+       "en": "the arm — the arms",
+       "lv": "paže — paže (množné číslo)"
+      },
+      {
+       "id": "g8.2",
+       "en": "the hand — the hands",
+       "lv": "ruka — ruce"
+      },
+      {
+       "id": "g8.3",
+       "en": "the leg — the legs",
+       "lv": "noha — nohy"
+      },
+      {
+       "id": "g8.4",
+       "en": "the toe — the toes",
+       "lv": "prst u nohy — prsty u nohou"
+      }
+     ]
+    },
+    {
+     "title": "Nepravidelné množné číslo",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "K některým slovům se -s nepřidává, ale mění se samo slovo. Musíš se je naučit."
+      },
+      {
+       "id": "g9.2",
+       "en": "the foot — the feet",
+       "lv": "chodidlo — chodidla"
+      },
+      {
+       "id": "g9.3",
+       "en": "the tooth — the teeth",
+       "lv": "zub — zuby"
+      },
+      {
+       "id": "g9.4",
+       "en": "the man — the men",
+       "lv": "muž — muži"
+      },
+      {
+       "id": "g9.5",
+       "en": "the woman — the women",
+       "lv": "žena — ženy"
+      },
+      {
+       "id": "g9.6",
+       "en": "the child — the children",
+       "lv": "dítě — děti"
+      }
+     ]
+    },
+    {
+     "title": "Jedno slovo pro muže i ženu",
+     "items": [
+      {
+       "id": "g10.1",
+       "lv": "V angličtině je učitel a učitelka jedno a totéž slovo. Také množné číslo je jen jedno."
+      },
+      {
+       "id": "g10.2",
+       "en": "the teacher — the teachers",
+       "lv": "učitel, učitelka — učitelé, učitelky"
+      },
+      {
+       "id": "g10.3",
+       "en": "the pupil — the pupils",
+       "lv": "žák, žákyně — žáci, žákyně"
+      },
+      {
+       "id": "g10.4",
+       "en": "the worker — the workers",
+       "lv": "dělník, dělnice — dělníci, dělnice"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Cvičení",
+   "intro": "Přetvoř větu: já → on → my. Mění se i *my* → *his* → *our*.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "I raise my legs. → He raises his legs. → We raise our legs.",
+       "lv": "já → on → my"
+      },
+      {
+       "id": "u.2",
+       "en": "I raise my arms. → He raises his arms. → We raise our arms.",
+       "lv": "já → on → my"
+      },
+      {
+       "id": "u.3",
+       "en": "I take two steps. → He takes two steps. → We take two steps.",
+       "lv": "já → on → my"
+      },
+      {
+       "id": "u.4",
+       "en": "I stay standing. → He stays standing. → We stay standing.",
+       "lv": "já → on → my"
+      },
+      {
+       "id": "u.5",
+       "en": "I turn round. → He turns round. → We turn round.",
+       "lv": "já → on → my"
+      },
+      {
+       "id": "u.6",
+       "en": "I stretch out one arm. → He stretches out one arm. → We stretch out one arm.",
+       "lv": "já → on → my"
+      },
+      {
+       "id": "u.7",
+       "en": "I stretch out both arms. → He stretches out both arms. → We stretch out both arms.",
+       "lv": "já → on → my"
+      },
+      {
+       "id": "u.8",
+       "en": "I lower both arms. → He lowers both arms. → We lower both arms.",
+       "lv": "já → on → my"
+      },
+      {
+       "id": "u.9",
+       "en": "I turn my head to the left. → He turns his head to the left. → We turn our heads to the left.",
+       "lv": "já → on → my"
+      },
+      {
+       "id": "u.10",
+       "en": "I turn my head to the right. → He turns his head to the right. → We turn our heads to the right.",
+       "lv": "já → on → my"
+      },
+      {
+       "id": "u.11",
+       "en": "I hold my head straight. → He holds his head straight. → We hold our heads straight.",
+       "lv": "já → on → my"
+      },
+      {
+       "id": "u.12",
+       "en": "I breathe deeply. → He breathes deeply. → We breathe deeply.",
+       "lv": "já → on → my"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Přelož",
+   "intro": "Řekni anglicky. Na kartičce se potom ukáže odpověď.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kolik paží má člověk?",
+       "en": "How many arms does a person have?",
+       "also": [
+        "How many arms has a person got?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Kolik máš nohou?",
+       "en": "How many legs do you have?",
+       "also": [
+        "How many legs have you got?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Jaká je hlava?",
+       "en": "What is the head like?",
+       "also": [
+        "What's the head like?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Jaký je trup?",
+       "en": "What is the torso like?",
+       "also": [
+        "What's the torso like?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Jaká je paže?",
+       "en": "What is the arm like?",
+       "also": [
+        "What's the arm like?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Jaká je noha?",
+       "en": "What is the leg like?",
+       "also": [
+        "What's the leg like?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Paže je malá, ale noha je velká.",
+       "en": "The arm is small, but the leg is big."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Kde je hruď?",
+       "en": "Where is the chest?",
+       "also": [
+        "Where's the chest?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Kde jsou záda?",
+       "en": "Where is the back?",
+       "also": [
+        "Where's the back?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Hruď je vpředu, záda jsou vzadu.",
+       "en": "The chest is in front; the back is behind."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kolik prstů má ruka?",
+       "en": "How many fingers does the hand have?",
+       "also": [
+        "How many fingers does a hand have?",
+        "How many fingers has the hand got?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Ruka má pět prstů.",
+       "en": "The hand has five fingers.",
+       "also": [
+        "A hand has five fingers."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Kolik prstů mají dvě ruce?",
+       "en": "How many fingers do two hands have?",
+       "also": [
+        "How many fingers have two hands got?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Dvě ruce mají deset prstů.",
+       "en": "Two hands have ten fingers."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Co má prst?",
+       "en": "What does the finger have?",
+       "also": [
+        "What does a finger have?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Prst má nehet.",
+       "en": "The finger has a nail.",
+       "also": [
+        "A finger has a nail."
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Co děláš?",
+       "en": "What are you doing?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Stříhám a čistím si nehty.",
+       "en": "I am cutting and cleaning my nails.",
+       "also": [
+        "I'm cutting and cleaning my nails."
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Co dělá Paul?",
+       "en": "What is Paul doing?",
+       "also": [
+        "What's Paul doing?"
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Cvičí.",
+       "en": "He is doing exercises.",
+       "also": [
+        "He's doing exercises.",
+        "He is exercising."
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Jak cvičí?",
+       "en": "How are they doing their exercises?",
+       "also": [
+        "How are they doing exercises?",
+        "How are they exercising?"
+       ]
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Zvedají nohy a paže.",
+       "en": "They are raising their legs and arms.",
+       "also": [
+        "They're raising their legs and arms.",
+        "They are raising their legs and their arms."
+       ]
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Natahují obě paže.",
+       "en": "They are stretching out both arms.",
+       "also": [
+        "They're stretching out both arms."
+       ]
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Spouštějí obě paže.",
+       "en": "They are lowering both arms.",
+       "also": [
+        "They're lowering both arms."
+       ]
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "Otáčejí hlavu doprava.",
+       "en": "They are turning their heads to the right.",
+       "also": [
+        "They're turning their heads to the right."
+       ]
+      },
+      {
+       "id": "t.26",
+       "type": "translate",
+       "lv": "Kdo dýchá zhluboka?",
+       "en": "Who is breathing deeply?",
+       "also": [
+        "Who's breathing deeply?"
+       ]
+      },
+      {
+       "id": "t.27",
+       "type": "translate",
+       "lv": "Peter a Anna dýchají zhluboka.",
+       "en": "Peter and Anna are breathing deeply."
+      },
+      {
+       "id": "t.28",
+       "type": "translate",
+       "lv": "Cvičí Robert také?",
+       "en": "Is Robert doing exercises too?",
+       "also": [
+        "Is Robert also doing exercises?",
+        "Is Robert exercising too?"
+       ]
+      },
+      {
+       "id": "t.29",
+       "type": "translate",
+       "lv": "Ne, Robert a John necvičí.",
+       "en": "No, Robert and John are not doing exercises.",
+       "also": [
+        "No, Robert and John aren't doing exercises.",
+        "No, Robert and John are not exercising."
+       ]
+      },
+      {
+       "id": "t.30",
+       "type": "translate",
+       "lv": "Roberte, cvič!",
+       "en": "Robert, do your exercises!",
+       "also": [
+        "Robert, do exercises!",
+        "Robert, exercise!"
+       ]
+      },
+      {
+       "id": "t.31",
+       "type": "translate",
+       "lv": "Roberte a Johne, cvičte!",
+       "en": "Robert and John, do your exercises!",
+       "also": [
+        "Robert and John, do exercises!",
+        "Robert and John, exercise!"
+       ]
+      },
+      {
+       "id": "t.32",
+       "type": "translate",
+       "lv": "Paní Millerová, cvičte!",
+       "en": "Mrs Miller, do your exercises!",
+       "also": [
+        "Mrs Miller, please do your exercises!",
+        "Mrs Miller, do exercises!"
+       ]
+      },
+      {
+       "id": "t.33",
+       "type": "translate",
+       "lv": "Udělejte dva kroky a pak zůstaňte stát!",
+       "en": "Take two steps and then stay standing!",
+       "also": [
+        "Take two steps and then stand still!"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

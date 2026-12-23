@@ -1,0 +1,83 @@
+{
+ "d.1": {
+  "en": "Who is doing math and drawing? We are doing math and drawing."
+ },
+ "d.6": {
+  "en": "What is there? There is a notebook there."
+ },
+ "d.10": {
+  "en": "What is the notebook like? The notebook is thin."
+ },
+ "v.2": {
+  "ipa": "wat"
+ },
+ "v.3": {
+  "ipa": "hir"
+ },
+ "v.4": {
+  "ipa": "dher"
+ },
+ "v.9": {
+  "ipa": "dher iz"
+ },
+ "v.10": {
+  "ipa": "iz dher e buk hir"
+ },
+ "v.15": {
+  "ipa": "dhe PIKčer"
+ },
+ "v.16": {
+  "ipa": "e PIKčer"
+ },
+ "v.17": {
+  "ipa": "dhe bórd"
+ },
+ "v.18": {
+  "ipa": "e bórd"
+ },
+ "v.19": {
+  "ipa": "wat iz it lajk"
+ },
+ "v.22": {
+  "en": "the notebook",
+  "ipa": "dhe NOUTbuk"
+ },
+ "v.23": {
+  "en": "a notebook",
+  "ipa": "e NOUTbuk"
+ },
+ "i.1": {
+  "lv": "Písmena th označují dvě hlásky, které čeština nemá. V obou případech přilož špičku jazyka k horním zubům. Bez hlasu (něco mezi t a s): *thick* (thik), *thin* (thin). S hlasem: *the* (dhe), *there* (dher)."
+ },
+ "i.2": {
+  "lv": "Písmeno h na začátku slova se obvykle vyslovuje: *here* (hir), *hang* (häng). Ve slově *who* se nevyslovuje písmeno w: (hú)."
+ },
+ "i.4": {
+  "lv": "Písmeno r je v americké výslovnosti slyšet vždy: *here* (hir), *board* (bórd), *there is* (dher iz)."
+ },
+ "g2.5": {
+  "en": "an eraser — some erasers",
+  "lv": "*an* se používá před samohláskou: guma — několik gum"
+ },
+ "t.1": {
+  "en": "Are you doing math?"
+ },
+ "t.2": {
+  "en": "No, I am not doing math; I am drawing.",
+  "also": [
+   "No, I'm not doing math; I'm drawing."
+  ]
+ },
+ "t.10": {
+  "en": "The notebook is thin."
+ },
+ "t.15": {
+  "en": "Is there a notebook there?"
+ },
+ "t.16": {
+  "en": "Yes, there is a notebook there.",
+  "also": [
+   "Yes, there's a notebook there."
+  ]
+ }
+}

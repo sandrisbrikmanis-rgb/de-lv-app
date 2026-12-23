@@ -1,0 +1,717 @@
+{
+ "id": "pageVerbs",
+ "title": "Základy sloves",
+ "subtitle": "come, comes, coming; slovesa z 1. a 2. lekce",
+ "intro": "Slovesa z 1. a 2. lekce a jejich tvary v přítomném čase.",
+ "sections": [
+  {
+   "key": "formas",
+   "title": "Tři nejdůležitější tvary",
+   "groups": [
+    {
+     "title": "Základní tvar, -s a -ing",
+     "items": [
+      {
+       "id": "r.0",
+       "lv": "Anglické sloveso má v přítomném čase málo tvarů: základní tvar, tvar s -s a tvar s -ing."
+      },
+      {
+       "id": "r.1",
+       "en": "I sing, you sing, we sing, they sing",
+       "lv": "základní tvar — téměř pro všechny osoby"
+      },
+      {
+       "id": "r.2",
+       "en": "he sings, she sings, it sings",
+       "lv": "tvar s -s — jen po *he*, *she* a *it*"
+      },
+      {
+       "id": "r.3",
+       "en": "I am singing",
+       "lv": "tvar s -ing — spolu s *am*, *is* nebo *are* o tom, co se děje právě teď"
+      },
+      {
+       "id": "r.4",
+       "lv": "K některým slovesům se přidává -es: *go* → *goes*, *do* → *does*. Vyslovuje se *goes* (gouz), ale *does* (daz)."
+      },
+      {
+       "id": "r.5",
+       "lv": "Po jiných slovesech a v seznamech slovíček je před základním tvarem často *to*: *to sing* — zpívat. Ve slovníku hledej bez *to*."
+      }
+     ]
+    },
+    {
+     "title": "*be* — být",
+     "id": "g-be",
+     "items": [
+      {
+       "id": "be.0",
+       "lv": "Jen sloveso *be* má v přítomném čase tři různé tvary: *am*, *is*, *are*. Musíš se je naučit."
+      },
+      {
+       "id": "be.1",
+       "en": "I am",
+       "lv": "já jsem"
+      },
+      {
+       "id": "be.2",
+       "en": "you are",
+       "lv": "ty jsi"
+      },
+      {
+       "id": "be.3",
+       "en": "he / she / it is",
+       "lv": "on / ona / to je"
+      },
+      {
+       "id": "be.4",
+       "en": "we are",
+       "lv": "my jsme"
+      },
+      {
+       "id": "be.5",
+       "en": "you are",
+       "lv": "vy jste"
+      },
+      {
+       "id": "be.6",
+       "en": "they are",
+       "lv": "oni / ony jsou"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l1",
+   "title": "Slovesa z 1. lekce",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v1.1",
+       "en": "come",
+       "lv": "přicházet, přijít",
+       "ipa": "kam"
+      },
+      {
+       "id": "v1.2",
+       "en": "go",
+       "lv": "jít",
+       "ipa": "gou"
+      },
+      {
+       "id": "v1.3",
+       "en": "stand",
+       "lv": "stát",
+       "ipa": "ständ"
+      },
+      {
+       "id": "v1.4",
+       "en": "sing",
+       "lv": "zpívat",
+       "ipa": "sing"
+      }
+     ]
+    },
+    {
+     "title": "*come*",
+     "id": "g-come",
+     "items": [
+      {
+       "id": "come.1",
+       "en": "I come",
+       "lv": "já přicházím"
+      },
+      {
+       "id": "come.2",
+       "en": "you come",
+       "lv": "ty přicházíš"
+      },
+      {
+       "id": "come.3",
+       "en": "he / she comes",
+       "lv": "on / ona přichází"
+      },
+      {
+       "id": "come.4",
+       "en": "we come",
+       "lv": "my přicházíme"
+      },
+      {
+       "id": "come.5",
+       "en": "you come",
+       "lv": "vy přicházíte"
+      },
+      {
+       "id": "come.6",
+       "en": "they come",
+       "lv": "oni / ony přicházejí"
+      }
+     ]
+    },
+    {
+     "title": "*go*",
+     "id": "g-go",
+     "items": [
+      {
+       "id": "go.1",
+       "en": "I go",
+       "lv": "já jdu"
+      },
+      {
+       "id": "go.2",
+       "en": "you go",
+       "lv": "ty jdeš"
+      },
+      {
+       "id": "go.3",
+       "en": "he / she goes",
+       "lv": "on / ona jde"
+      },
+      {
+       "id": "go.4",
+       "en": "we go",
+       "lv": "my jdeme"
+      },
+      {
+       "id": "go.5",
+       "en": "you go",
+       "lv": "vy jdete"
+      },
+      {
+       "id": "go.6",
+       "en": "they go",
+       "lv": "oni / ony jdou"
+      }
+     ]
+    },
+    {
+     "title": "*stand*",
+     "id": "g-stand",
+     "items": [
+      {
+       "id": "stand.1",
+       "en": "I stand",
+       "lv": "já stojím"
+      },
+      {
+       "id": "stand.2",
+       "en": "you stand",
+       "lv": "ty stojíš"
+      },
+      {
+       "id": "stand.3",
+       "en": "he / she stands",
+       "lv": "on / ona stojí"
+      },
+      {
+       "id": "stand.4",
+       "en": "we stand",
+       "lv": "my stojíme"
+      },
+      {
+       "id": "stand.5",
+       "en": "you stand",
+       "lv": "vy stojíte"
+      },
+      {
+       "id": "stand.6",
+       "en": "they stand",
+       "lv": "oni / ony stojí"
+      }
+     ]
+    },
+    {
+     "title": "*sing*",
+     "id": "g-sing",
+     "items": [
+      {
+       "id": "sing.1",
+       "en": "I sing",
+       "lv": "já zpívám"
+      },
+      {
+       "id": "sing.2",
+       "en": "you sing",
+       "lv": "ty zpíváš"
+      },
+      {
+       "id": "sing.3",
+       "en": "he / she sings",
+       "lv": "on / ona zpívá"
+      },
+      {
+       "id": "sing.4",
+       "en": "we sing",
+       "lv": "my zpíváme"
+      },
+      {
+       "id": "sing.5",
+       "en": "you sing",
+       "lv": "vy zpíváte"
+      },
+      {
+       "id": "sing.6",
+       "en": "they sing",
+       "lv": "oni / ony zpívají"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Slovesa z 2. lekce",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v2.1",
+       "en": "play",
+       "lv": "hrát; hrát si",
+       "ipa": "plej"
+      },
+      {
+       "id": "v2.2",
+       "en": "work",
+       "lv": "pracovat",
+       "ipa": "wék"
+      },
+      {
+       "id": "v2.3",
+       "en": "ask",
+       "lv": "ptát se",
+       "ipa": "ásk"
+      },
+      {
+       "id": "v2.4",
+       "en": "answer",
+       "lv": "odpovídat",
+       "ipa": "ÁNsa"
+      },
+      {
+       "id": "v2.5",
+       "en": "do sums",
+       "lv": "počítat (řešit příklady)",
+       "ipa": "dú samz"
+      },
+      {
+       "id": "v2.6",
+       "en": "draw",
+       "lv": "kreslit",
+       "ipa": "dró"
+      },
+      {
+       "id": "v2.7",
+       "en": "do",
+       "lv": "dělat",
+       "ipa": "dú"
+      }
+     ]
+    },
+    {
+     "title": "*play*",
+     "id": "g-play",
+     "items": [
+      {
+       "id": "play.1",
+       "en": "I play",
+       "lv": "já si hraji"
+      },
+      {
+       "id": "play.2",
+       "en": "you play",
+       "lv": "ty si hraješ"
+      },
+      {
+       "id": "play.3",
+       "en": "he / she plays",
+       "lv": "on / ona si hraje"
+      },
+      {
+       "id": "play.4",
+       "en": "we play",
+       "lv": "my si hrajeme"
+      },
+      {
+       "id": "play.5",
+       "en": "you play",
+       "lv": "vy si hrajete"
+      },
+      {
+       "id": "play.6",
+       "en": "they play",
+       "lv": "oni / ony si hrají"
+      }
+     ]
+    },
+    {
+     "title": "*work*",
+     "id": "g-work",
+     "items": [
+      {
+       "id": "work.1",
+       "en": "I work",
+       "lv": "já pracuji"
+      },
+      {
+       "id": "work.2",
+       "en": "you work",
+       "lv": "ty pracuješ"
+      },
+      {
+       "id": "work.3",
+       "en": "he / she works",
+       "lv": "on / ona pracuje"
+      },
+      {
+       "id": "work.4",
+       "en": "we work",
+       "lv": "my pracujeme"
+      },
+      {
+       "id": "work.5",
+       "en": "you work",
+       "lv": "vy pracujete"
+      },
+      {
+       "id": "work.6",
+       "en": "they work",
+       "lv": "oni / ony pracují"
+      }
+     ]
+    },
+    {
+     "title": "*ask*",
+     "id": "g-ask",
+     "items": [
+      {
+       "id": "ask.1",
+       "en": "I ask",
+       "lv": "já se ptám"
+      },
+      {
+       "id": "ask.2",
+       "en": "you ask",
+       "lv": "ty se ptáš"
+      },
+      {
+       "id": "ask.3",
+       "en": "he / she asks",
+       "lv": "on / ona se ptá"
+      },
+      {
+       "id": "ask.4",
+       "en": "we ask",
+       "lv": "my se ptáme"
+      },
+      {
+       "id": "ask.5",
+       "en": "you ask",
+       "lv": "vy se ptáte"
+      },
+      {
+       "id": "ask.6",
+       "en": "they ask",
+       "lv": "oni / ony se ptají"
+      }
+     ]
+    },
+    {
+     "title": "*answer*",
+     "id": "g-answer",
+     "items": [
+      {
+       "id": "answer.1",
+       "en": "I answer",
+       "lv": "já odpovídám"
+      },
+      {
+       "id": "answer.2",
+       "en": "you answer",
+       "lv": "ty odpovídáš"
+      },
+      {
+       "id": "answer.3",
+       "en": "he / she answers",
+       "lv": "on / ona odpovídá"
+      },
+      {
+       "id": "answer.4",
+       "en": "we answer",
+       "lv": "my odpovídáme"
+      },
+      {
+       "id": "answer.5",
+       "en": "you answer",
+       "lv": "vy odpovídáte"
+      },
+      {
+       "id": "answer.6",
+       "en": "they answer",
+       "lv": "oni / ony odpovídají"
+      }
+     ]
+    },
+    {
+     "title": "*do sums*",
+     "id": "g-sums",
+     "items": [
+      {
+       "id": "sums.1",
+       "en": "I do sums",
+       "lv": "já počítám"
+      },
+      {
+       "id": "sums.2",
+       "en": "you do sums",
+       "lv": "ty počítáš"
+      },
+      {
+       "id": "sums.3",
+       "en": "he / she does sums",
+       "lv": "on / ona počítá"
+      },
+      {
+       "id": "sums.4",
+       "en": "we do sums",
+       "lv": "my počítáme"
+      },
+      {
+       "id": "sums.5",
+       "en": "you do sums",
+       "lv": "vy počítáte"
+      },
+      {
+       "id": "sums.6",
+       "en": "they do sums",
+       "lv": "oni / ony počítají"
+      }
+     ]
+    },
+    {
+     "title": "*draw*",
+     "id": "g-draw",
+     "items": [
+      {
+       "id": "draw.1",
+       "en": "I draw",
+       "lv": "já kreslím"
+      },
+      {
+       "id": "draw.2",
+       "en": "you draw",
+       "lv": "ty kreslíš"
+      },
+      {
+       "id": "draw.3",
+       "en": "he / she draws",
+       "lv": "on / ona kreslí"
+      },
+      {
+       "id": "draw.4",
+       "en": "we draw",
+       "lv": "my kreslíme"
+      },
+      {
+       "id": "draw.5",
+       "en": "you draw",
+       "lv": "vy kreslíte"
+      },
+      {
+       "id": "draw.6",
+       "en": "they draw",
+       "lv": "oni / ony kreslí"
+      }
+     ]
+    },
+    {
+     "title": "*do*",
+     "id": "g-do",
+     "items": [
+      {
+       "id": "do.1",
+       "en": "I do",
+       "lv": "já dělám"
+      },
+      {
+       "id": "do.2",
+       "en": "you do",
+       "lv": "ty děláš"
+      },
+      {
+       "id": "do.3",
+       "en": "he / she does",
+       "lv": "on / ona dělá"
+      },
+      {
+       "id": "do.4",
+       "en": "we do",
+       "lv": "my děláme"
+      },
+      {
+       "id": "do.5",
+       "en": "you do",
+       "lv": "vy děláte"
+      },
+      {
+       "id": "do.6",
+       "en": "they do",
+       "lv": "oni / ony dělají"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ing",
+   "title": "Co se děje právě teď?",
+   "groups": [
+    {
+     "title": "*play* s -ing",
+     "id": "g-ing",
+     "items": [
+      {
+       "id": "i.0",
+       "lv": "O tom, co se děje v této chvíli, se říká *am*, *is* nebo *are* + sloveso s -ing. V češtině je to stejný přítomný čas."
+      },
+      {
+       "id": "i.1",
+       "en": "I am playing",
+       "lv": "já si (teď) hraji"
+      },
+      {
+       "id": "i.2",
+       "en": "you are playing",
+       "lv": "ty si (teď) hraješ"
+      },
+      {
+       "id": "i.3",
+       "en": "he / she is playing",
+       "lv": "on / ona si (teď) hraje"
+      },
+      {
+       "id": "i.4",
+       "en": "we are playing",
+       "lv": "my si (teď) hrajeme"
+      },
+      {
+       "id": "i.5",
+       "en": "you are playing",
+       "lv": "vy si (teď) hrajete"
+      },
+      {
+       "id": "i.6",
+       "en": "they are playing",
+       "lv": "oni / ony si (teď) hrají"
+      }
+     ]
+    },
+    {
+     "title": "Všechna slova z 1. a 2. lekce s -ing",
+     "items": [
+      {
+       "id": "i2.1",
+       "en": "coming, going, standing, singing",
+       "lv": "přicházet, jít, stát, zpívat"
+      },
+      {
+       "id": "i2.2",
+       "en": "playing, working, asking, answering",
+       "lv": "hrát si, pracovat, ptát se, odpovídat"
+      },
+      {
+       "id": "i2.3",
+       "en": "doing sums, drawing, doing",
+       "lv": "počítat, kreslit, dělat"
+      },
+      {
+       "id": "i2.4",
+       "lv": "Němé e na konci slova před -ing mizí: *come* → *coming*. Ale: *be* → *being*, *see* → *seeing*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pagatne",
+   "title": "Tvary minulého času",
+   "groups": [
+    {
+     "title": "Nepravidelná slovesa",
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Ve slovníku se u nepravidelného slovesa uvádějí tři tvary: základní tvar, minulý čas a příčestí minulé. Je třeba se je naučit společně, ale v prvních lekcích ještě nejsou potřeba."
+      },
+      {
+       "id": "p.1",
+       "en": "come — came — come",
+       "lv": "přicházet, přijít"
+      },
+      {
+       "id": "p.2",
+       "en": "go — went — gone",
+       "lv": "jít"
+      },
+      {
+       "id": "p.3",
+       "en": "stand — stood — stood",
+       "lv": "stát"
+      },
+      {
+       "id": "p.4",
+       "en": "sing — sang — sung",
+       "lv": "zpívat"
+      },
+      {
+       "id": "p.5",
+       "en": "draw — drew — drawn",
+       "lv": "kreslit"
+      },
+      {
+       "id": "p.6",
+       "en": "do — did — done",
+       "lv": "dělat"
+      },
+      {
+       "id": "p.7",
+       "en": "be — was / were — been",
+       "lv": "být"
+      }
+     ]
+    },
+    {
+     "title": "Pravidelná slovesa",
+     "items": [
+      {
+       "id": "p2.0",
+       "lv": "K pravidelnému slovesu se v minulém čase přidává -ed a oba minulé tvary jsou stejné."
+      },
+      {
+       "id": "p2.1",
+       "en": "play — played — played",
+       "lv": "hrát"
+      },
+      {
+       "id": "p2.2",
+       "en": "work — worked — worked",
+       "lv": "pracovat"
+      },
+      {
+       "id": "p2.3",
+       "en": "ask — asked — asked",
+       "lv": "ptát se"
+      },
+      {
+       "id": "p2.4",
+       "en": "answer — answered — answered",
+       "lv": "odpovídat"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,393 @@
+{
+ "id": "pagePronouns",
+ "title": "Zájmena",
+ "subtitle": "I, you, he …; me, you, him …; my, your, his …",
+ "intro": "Tvary zájmen: kdo? (podmět), koho? co? a komu? (předmět), tvar po předložce a přivlastnění.",
+ "sections": [
+  {
+   "key": "kas",
+   "title": "Kdo? — podmět",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.1",
+       "en": "I",
+       "lv": "já",
+       "ipa": "aj"
+      },
+      {
+       "id": "n.2",
+       "en": "you",
+       "lv": "ty",
+       "ipa": "jú"
+      },
+      {
+       "id": "n.3",
+       "en": "he",
+       "lv": "on",
+       "ipa": "hí"
+      },
+      {
+       "id": "n.4",
+       "en": "she",
+       "lv": "ona",
+       "ipa": "ší"
+      },
+      {
+       "id": "n.5",
+       "en": "it",
+       "lv": "to, ono (věc, zvíře)",
+       "ipa": "it"
+      },
+      {
+       "id": "n.6",
+       "en": "we",
+       "lv": "my",
+       "ipa": "wí"
+      },
+      {
+       "id": "n.7",
+       "en": "you",
+       "lv": "vy; Vy (zdvořile)",
+       "ipa": "jú"
+      },
+      {
+       "id": "n.8",
+       "en": "they",
+       "lv": "oni, ony, ona; ti, ty, ta",
+       "ipa": "dhej"
+      },
+      {
+       "id": "n.9",
+       "lv": "*you* znamená „ty“, „vy“ i zdvořilé „Vy“. Význam poznáš ze situace."
+      },
+      {
+       "id": "n.10",
+       "lv": "*they* se říká o mužích, ženách i věcech. Rozdíl mezi „oni“ a „ony“ v angličtině není."
+      },
+      {
+       "id": "n.11",
+       "lv": "O věcech se říká *it*, ne *he* nebo *she*: *The table is low. It is brown.* — Stůl je nízký. Je hnědý."
+      },
+      {
+       "id": "n.12",
+       "lv": "*I* se vždy píše velkým písmenem, ale *you* uprostřed věty malým, i při zdvořilém oslovení."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ko",
+   "title": "Koho? co? — přímý předmět",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.1",
+       "en": "me",
+       "lv": "mě",
+       "ipa": "mí"
+      },
+      {
+       "id": "a.2",
+       "en": "you",
+       "lv": "tě",
+       "ipa": "jú"
+      },
+      {
+       "id": "a.3",
+       "en": "him",
+       "lv": "jeho, ho (muže)",
+       "ipa": "him"
+      },
+      {
+       "id": "a.4",
+       "en": "her",
+       "lv": "ji (ženu)",
+       "ipa": "hé"
+      },
+      {
+       "id": "a.5",
+       "en": "it",
+       "lv": "to; ho, ji (věc, zvíře)",
+       "ipa": "it"
+      },
+      {
+       "id": "a.6",
+       "en": "us",
+       "lv": "nás",
+       "ipa": "as"
+      },
+      {
+       "id": "a.7",
+       "en": "you",
+       "lv": "vy; Vy (zdvořile)",
+       "ipa": "jú"
+      },
+      {
+       "id": "a.8",
+       "en": "them",
+       "lv": "je; ty, ta",
+       "ipa": "dhem"
+      },
+      {
+       "id": "a.9",
+       "lv": "*you* a *it* se nemění: jsou stejné na otázku „kdo? co?“ i na otázku „koho? co?“."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kam",
+   "title": "Komu? — nepřímý předmět",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.0",
+       "lv": "Tvary pro „koho? co?“ a „komu? čemu?“ jsou v angličtině stejné. *me* znamená „mě“ i „mně, mi“."
+      },
+      {
+       "id": "d.1",
+       "en": "me",
+       "lv": "mi, mně"
+      },
+      {
+       "id": "d.2",
+       "en": "you",
+       "lv": "ti, tobě"
+      },
+      {
+       "id": "d.3",
+       "en": "him",
+       "lv": "jemu, mu"
+      },
+      {
+       "id": "d.4",
+       "en": "her",
+       "lv": "jí"
+      },
+      {
+       "id": "d.5",
+       "en": "it",
+       "lv": "tomu; jemu, jí (věci, zvířeti)"
+      },
+      {
+       "id": "d.6",
+       "en": "us",
+       "lv": "nám"
+      },
+      {
+       "id": "d.7",
+       "en": "you",
+       "lv": "vám; Vám (zdvořile)"
+      },
+      {
+       "id": "d.8",
+       "en": "them",
+       "lv": "jim; těm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "priev",
+   "title": "Po předložce",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Po předložce (*for*, *with*, *to*, *from* …) se používají stejné tvary: *me*, *him*, *her*, *us*, *them*."
+      },
+      {
+       "id": "p.1",
+       "en": "for me",
+       "lv": "mi, mně"
+      },
+      {
+       "id": "p.2",
+       "en": "for you",
+       "lv": "pro tebe, pro vás, pro Vás"
+      },
+      {
+       "id": "p.3",
+       "en": "for him, for her",
+       "lv": "mu, jí"
+      },
+      {
+       "id": "p.4",
+       "en": "for us",
+       "lv": "nám"
+      },
+      {
+       "id": "p.5",
+       "en": "for them",
+       "lv": "jim"
+      },
+      {
+       "id": "p.6",
+       "en": "with me, with you",
+       "lv": "se mnou, s tebou (17. lekce)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "mans",
+   "title": "Čí? — přivlastnění",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "m.0",
+       "lv": "Tato slova stojí před podstatným jménem a nemění se: *my book* — moje kniha, *my books* — moje knihy. Člen se pak nepoužívá."
+      },
+      {
+       "id": "m.1",
+       "en": "my",
+       "lv": "můj, moje",
+       "ipa": "maj"
+      },
+      {
+       "id": "m.2",
+       "en": "your",
+       "lv": "tvůj, tvoje; váš, vaše; Váš, Vaše",
+       "ipa": "jó"
+      },
+      {
+       "id": "m.3",
+       "en": "his",
+       "lv": "jeho (muže)",
+       "ipa": "hiz"
+      },
+      {
+       "id": "m.4",
+       "en": "her",
+       "lv": "její",
+       "ipa": "hé"
+      },
+      {
+       "id": "m.5",
+       "en": "its",
+       "lv": "jeho, její (věci, zvířete)",
+       "ipa": "its"
+      },
+      {
+       "id": "m.6",
+       "en": "our",
+       "lv": "náš, naše",
+       "ipa": "aua"
+      },
+      {
+       "id": "m.7",
+       "en": "their",
+       "lv": "jejich",
+       "ipa": "dhea"
+      },
+      {
+       "id": "m.8",
+       "lv": "*her* má tři významy: ji, jí a její. *I see her.* — Vidím ji. *I am helping her.* — Pomáhám jí. *her book* — její kniha"
+      },
+      {
+       "id": "m.9",
+       "lv": "Nepleť si: *its* — jeho, její (o věci); *it's* = *it is* — to je."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izvele",
+   "title": "Jak vybrat správný tvar?",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.1",
+       "en": "I, he, she, we, they",
+       "lv": "kdo to dělá? — podmět, před slovesem"
+      },
+      {
+       "id": "k.2",
+       "en": "me, him, her, us, them",
+       "lv": "koho? co? komu? — předmět, za slovesem nebo předložkou"
+      },
+      {
+       "id": "k.3",
+       "en": "my, his, her, our, their",
+       "lv": "čí? — přivlastnění, před podstatným jménem"
+      },
+      {
+       "id": "k.4",
+       "lv": "Podmět se v angličtině nesmí vynechat (kromě rozkazu: *Come!*): *I am singing.* — Zpívám."
+      },
+      {
+       "id": "k.5",
+       "lv": "Předmět stojí za slovesem, ne před ním: *I see you.* — Vidím tě."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "piemeri",
+   "title": "Příklady",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e.1",
+       "en": "I see you.",
+       "lv": "Vidím tě."
+      },
+      {
+       "id": "e.2",
+       "en": "I see him.",
+       "lv": "Vidím ho (muže)."
+      },
+      {
+       "id": "e.3",
+       "en": "I see her.",
+       "lv": "Vidím ji (ženu)."
+      },
+      {
+       "id": "e.4",
+       "en": "I am helping you.",
+       "lv": "Pomáhám ti."
+      },
+      {
+       "id": "e.5",
+       "en": "I am giving him a book.",
+       "lv": "Dávám mu knihu."
+      },
+      {
+       "id": "e.6",
+       "en": "We thank you.",
+       "lv": "Děkujeme vám."
+      },
+      {
+       "id": "e.7",
+       "en": "I like soup.",
+       "lv": "Polévka mi chutná."
+      },
+      {
+       "id": "e.9",
+       "en": "We like you.",
+       "lv": "Máme vás rádi."
+      },
+      {
+       "id": "e.8",
+       "lv": "Pozor na *like*: česky říkáme „chutná mi“, ale v angličtině je podmětem *I*, ne *me*."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

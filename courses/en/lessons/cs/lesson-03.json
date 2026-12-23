@@ -1,0 +1,591 @@
+{
+ "id": "lesson3",
+ "title": "Lekce 3",
+ "subtitle": "Dialogy, slova, výslovnost, gramatika a překlad",
+ "intro": "Třetí lekce: dialogy, slova, výslovnost, gramatika a překlad.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogy / věty",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Who is doing sums and drawing? We are doing sums and drawing.",
+       "lv": "Kdo počítá a kreslí? My počítáme a kreslíme."
+      },
+      {
+       "id": "d.2",
+       "en": "Who is coming? Paul and Anna are coming.",
+       "lv": "Kdo přichází? Přicházejí Paul a Anna."
+      },
+      {
+       "id": "d.3",
+       "en": "What is here? There is a table here.",
+       "lv": "Co tady stojí? Tady stojí stůl."
+      },
+      {
+       "id": "d.4",
+       "en": "What is there? There is a bench there.",
+       "lv": "Co tam stojí? Tam stojí lavice."
+      },
+      {
+       "id": "d.5",
+       "en": "What is here? There is a book here.",
+       "lv": "Co je tady? Tady je kniha."
+      },
+      {
+       "id": "d.6",
+       "en": "What is there? There is an exercise book there.",
+       "lv": "Co je tam? Tam je sešit."
+      },
+      {
+       "id": "d.7",
+       "en": "What is hanging here? A picture is hanging here.",
+       "lv": "Co tady visí? Tady visí obraz."
+      },
+      {
+       "id": "d.8",
+       "en": "What is hanging there? A board is hanging there.",
+       "lv": "Co tam visí? Tam visí tabule."
+      },
+      {
+       "id": "d.9",
+       "en": "What is the book like? The book is thick.",
+       "lv": "Jaká je kniha? Kniha je tlustá."
+      },
+      {
+       "id": "d.10",
+       "en": "What is the exercise book like? The exercise book is thin.",
+       "lv": "Jaký je sešit? Sešit je tenký."
+      },
+      {
+       "id": "d.11",
+       "en": "What is the bench like? The bench is low.",
+       "lv": "Jaká je lavice? Lavice je nízká."
+      },
+      {
+       "id": "d.12",
+       "en": "What is the table like? The table is high.",
+       "lv": "Jaký je stůl? Stůl je vysoký."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Slova",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "who",
+       "lv": "kdo (o člověku)",
+       "ipa": "hú"
+      },
+      {
+       "id": "v.2",
+       "en": "what",
+       "lv": "co (o věci)",
+       "ipa": "wot"
+      },
+      {
+       "id": "v.3",
+       "en": "here",
+       "lv": "tady",
+       "ipa": "hia"
+      },
+      {
+       "id": "v.4",
+       "en": "there",
+       "lv": "tam",
+       "ipa": "dhea"
+      },
+      {
+       "id": "v.5",
+       "en": "the table",
+       "lv": "stůl",
+       "ipa": "dhe TEJbl"
+      },
+      {
+       "id": "v.6",
+       "en": "a table",
+       "lv": "stůl",
+       "ipa": "e TEJbl"
+      },
+      {
+       "id": "v.7",
+       "en": "the bench",
+       "lv": "lavice",
+       "ipa": "dhe benč"
+      },
+      {
+       "id": "v.8",
+       "en": "a bench",
+       "lv": "lavice",
+       "ipa": "e benč"
+      },
+      {
+       "id": "v.9",
+       "en": "there is",
+       "lv": "je, nachází se",
+       "ipa": "dhear iz"
+      },
+      {
+       "id": "v.10",
+       "en": "is there a book here?",
+       "lv": "je tady kniha?",
+       "ipa": "iz dhear e buk hia"
+      },
+      {
+       "id": "v.11",
+       "en": "the book",
+       "lv": "kniha",
+       "ipa": "dhe buk"
+      },
+      {
+       "id": "v.12",
+       "en": "a book",
+       "lv": "kniha",
+       "ipa": "e buk"
+      },
+      {
+       "id": "v.13",
+       "en": "hang",
+       "lv": "viset",
+       "ipa": "häng"
+      },
+      {
+       "id": "v.14",
+       "en": "hangs",
+       "lv": "visí",
+       "ipa": "hängz"
+      },
+      {
+       "id": "v.15",
+       "en": "the picture",
+       "lv": "obraz",
+       "ipa": "dhe PIKča"
+      },
+      {
+       "id": "v.16",
+       "en": "a picture",
+       "lv": "obraz",
+       "ipa": "e PIKča"
+      },
+      {
+       "id": "v.17",
+       "en": "the board",
+       "lv": "tabule",
+       "ipa": "dhe bód"
+      },
+      {
+       "id": "v.18",
+       "en": "a board",
+       "lv": "tabule",
+       "ipa": "e bód"
+      },
+      {
+       "id": "v.19",
+       "en": "what is it like?",
+       "lv": "jaký to je? jaká to je? jaké to je?",
+       "ipa": "wot iz it lajk"
+      },
+      {
+       "id": "v.20",
+       "en": "is",
+       "lv": "je",
+       "ipa": "iz"
+      },
+      {
+       "id": "v.21",
+       "en": "thick",
+       "lv": "tlustý",
+       "ipa": "thik"
+      },
+      {
+       "id": "v.22",
+       "en": "the exercise book",
+       "lv": "sešit",
+       "ipa": "dhí EKsesajz buk"
+      },
+      {
+       "id": "v.23",
+       "en": "an exercise book",
+       "lv": "sešit",
+       "ipa": "en EKsesajz buk"
+      },
+      {
+       "id": "v.24",
+       "en": "thin",
+       "lv": "tenký",
+       "ipa": "thin"
+      },
+      {
+       "id": "v.25",
+       "en": "low",
+       "lv": "nízký",
+       "ipa": "lou"
+      },
+      {
+       "id": "v.26",
+       "en": "high",
+       "lv": "vysoký",
+       "ipa": "haj"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Výslovnost",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Písmena th označují dvě hlásky, které čeština nemá. V obou případech přilož špičku jazyka k horním zubům. Bez hlasu (něco mezi t a s): *thick* (thik), *thin* (thin). S hlasem: *the* (dhe), *there* (dhea)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Písmeno h na začátku slova se obvykle vyslovuje: *here* (hia), *hang* (häng). Ve slově *who* se nevyslovuje písmeno w: (hú)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Písmena gh ve slově *high* se nevyslovují: (haj)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Písmeno r na konci slova a před souhláskou není v britské výslovnosti slyšet: *here* (hia), *board* (bód). Začíná-li další slovo samohláskou, r je slyšet: *there is* (dhear iz)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "1. Podmět",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Podmět odpovídá na otázku *who?* nebo *what?*. Slovem *who* se ptáme na lidi, slovem *what* na věci."
+      },
+      {
+       "id": "g1.2",
+       "en": "Who is singing? — She is singing.",
+       "lv": "Kdo zpívá? — Ona zpívá."
+      },
+      {
+       "id": "g1.3",
+       "en": "What is here? — There is a book here.",
+       "lv": "Co je tady? — Tady je kniha."
+      }
+     ]
+    },
+    {
+     "title": "2. Členy",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Podstatná jména v angličtině nemají rod. Před podstatným jménem obvykle stojí člen. Nepřekládá se. Určitý člen je *the*, neurčitý — *a* nebo *an*."
+      },
+      {
+       "id": "g2.2",
+       "en": "the book — the books",
+       "lv": "určitý člen: kniha — knihy"
+      },
+      {
+       "id": "g2.3",
+       "en": "the table — the tables",
+       "lv": "určitý člen: stůl — stoly"
+      },
+      {
+       "id": "g2.4",
+       "en": "a book — some books",
+       "lv": "neurčitý člen: kniha — několik knih"
+      },
+      {
+       "id": "g2.5",
+       "en": "an exercise book — some exercise books",
+       "lv": "*an* se používá před samohláskou: sešit — několik sešitů"
+      },
+      {
+       "id": "g2.6",
+       "lv": "*a* a *an* se používají jen v jednotném čísle. Více o členech najdeš na stránce gramatiky „Členy“."
+      }
+     ]
+    },
+    {
+     "title": "3. Vlastní jména",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Před jmény lidí se člen nepoužívá."
+      },
+      {
+       "id": "g3.2",
+       "en": "Jack is playing, but Mary is singing.",
+       "lv": "Jack si hraje, ale Mary zpívá."
+      }
+     ]
+    },
+    {
+     "title": "4. Místo slovesa",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "V oznamovací větě je nejdřív podmět, potom sloveso. Slova *here* a *there* — tady a tam — stojí obvykle na konci věty."
+      },
+      {
+       "id": "g4.2",
+       "en": "A picture is hanging here.",
+       "lv": "Tady visí obraz."
+      },
+      {
+       "id": "g4.3",
+       "en": "The picture is hanging here.",
+       "lv": "Obraz visí tady."
+      }
+     ]
+    },
+    {
+     "title": "5. *there is* a *there are*",
+     "id": "g-there",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Česky říkáme, že věc stojí, leží nebo je. Anglicky se obvykle řekne prostě *there is* — je, nachází se."
+      },
+      {
+       "id": "g5.2",
+       "en": "There is a table here.",
+       "lv": "Tady stojí stůl."
+      },
+      {
+       "id": "g5.3",
+       "en": "There is a book here.",
+       "lv": "Tady je kniha."
+      },
+      {
+       "id": "g5.4",
+       "lv": "Slovo *there* na začátku věty neznamená „tam“. Chceš-li říct „tam“, dej na konec věty ještě jedno *there*: *There is a bench there.* — Tam je lavice."
+      },
+      {
+       "id": "g5.5",
+       "lv": "Pokud věc visí, lze říct *is hanging*."
+      },
+      {
+       "id": "g5.6",
+       "en": "A board is hanging there.",
+       "lv": "Tam visí tabule."
+      },
+      {
+       "id": "g5.7",
+       "lv": "Po *there is* se obvykle používá *a* nebo *an*, ne *the*. V množném čísle se říká *there are*: *There are two books here.* — Tady jsou dvě knihy."
+      },
+      {
+       "id": "g5.8",
+       "lv": "V otázce jsou *is* a *are* na prvním místě: *Is there a book here?* — Je tady kniha?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Přelož",
+   "intro": "Řekni anglicky, co se děje právě teď. Na kartičce se potom ukáže odpověď.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Počítáš?",
+       "en": "Are you doing sums?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ne, nepočítám, kreslím.",
+       "en": "No, I am not doing sums; I am drawing.",
+       "also": [
+        "No, I'm not doing sums; I'm drawing."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Co tam stojí? (věc)",
+       "en": "What is there?",
+       "also": [
+        "What's there?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Tam stojí stůl.",
+       "en": "There is a table there.",
+       "also": [
+        "There's a table there."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Co je tady? (věc)",
+       "en": "What is here?",
+       "also": [
+        "What's here?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Tady je kniha.",
+       "en": "There is a book here.",
+       "also": [
+        "There's a book here.",
+        "Here is a book.",
+        "Here's a book."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Je kniha tenká?",
+       "en": "Is the book thin?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Ne, kniha je tlustá.",
+       "en": "No, the book is thick."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Co je tenké?",
+       "en": "What is thin?",
+       "also": [
+        "What's thin?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Sešit je tenký.",
+       "en": "The exercise book is thin."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Jaká je lavice?",
+       "en": "What is the bench like?",
+       "also": [
+        "What's the bench like?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Lavice je nízká.",
+       "en": "The bench is low."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Jaký je stůl?",
+       "en": "What is the table like?",
+       "also": [
+        "What's the table like?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Stůl je vysoký.",
+       "en": "The table is high."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Je tam sešit?",
+       "en": "Is there an exercise book there?"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Ano, tam je sešit.",
+       "en": "Yes, there is an exercise book there.",
+       "also": [
+        "Yes, there's an exercise book there."
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Přichází Paul?",
+       "en": "Is Paul coming?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Ne, Paul nepřichází, stojí.",
+       "en": "No, Paul is not coming; he is standing.",
+       "also": [
+        "No, Paul isn't coming; he's standing."
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Co tady visí?",
+       "en": "What is hanging here?",
+       "also": [
+        "What's hanging here?"
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Tady visí obraz.",
+       "en": "A picture is hanging here.",
+       "also": [
+        "There is a picture hanging here.",
+        "There's a picture hanging here."
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Co tam visí?",
+       "en": "What is hanging there?",
+       "also": [
+        "What's hanging there?"
+       ]
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Tam visí tabule.",
+       "en": "A board is hanging there.",
+       "also": [
+        "There is a board hanging there.",
+        "There's a board hanging there."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
