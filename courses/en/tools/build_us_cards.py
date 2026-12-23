@@ -1,0 +1,43 @@
+"""python3 tools/build_us_cards.py k-01 … — pielieto variants/us/cards/labojumi (ASV) un gb-labojumi (GB) pamatkartītēm un pārbauda.
+Rinda: vārds⇥esošā rinda⇥jaunā rinda⇥iemesls; vai vārds⇥NAV⇥-⇥iemesls (variantā paliek viena nozīme)."""
+import re,sys,os,glob,json,subprocess
+from spylls.hunspell import Dictionary as D
+os.chdir(os.path.dirname(os.path.abspath(__file__))+'/..')
+def dic(n):return D.from_files(glob.glob(f'/home/claude/w/hs/**/{n}.dic',recursive=True)[0][:-4])
+d={'us':dic('en_US'),'gb':dic('en_GB')};OK=set('Wi Fi th nd rd ie ing ful im ou un ment ly ent proDUCE PROduce SURvey surVEY'.split());E=0
+def err(*a):
+    global E;E+=1;print('E',*a)
+for b in sys.argv[1:]:
+    src=re.split(r'(?m)^(?=@ )',open(f'cards/txt/{b}.txt').read())[1:]
+    for v,dd in(('us','labojumi'),('gb','gb-labojumi')):
+        p=f'variants/us/cards/{dd}/{b}.tsv';R={}
+        for i,l in enumerate(open(p) if os.path.exists(p) else [],1):
+            x=l.rstrip('\n').split('\t')
+            if len(x)!=4:err(p,i,'vajag 4 laukus');continue
+            R.setdefault(x[0],[]).append(x[1:])
+        out=[];nav=[];ch=0;names=[re.match(r'@ (.+?) \| ',c)[1] for c in src]
+        for w in R:
+            if w not in names:err(v,w,'nav šajā partijā')
+        for w,c in zip(names,src):
+            r=R.get(w,[])
+            if any(x[0]=='NAV' for x in r):nav.append(w);continue
+            for old,new,_ in r:
+                if c.count(old+'\n')!=1:err(v,w,'rinda nav atrasta burtiski:',old[:80])
+                elif old==new:err(v,w,'nemainīta rinda',old[:60])
+                elif old[:1]!=new[:1]:err(v,w,'cits rindas veids',new[:60])
+                c=c.replace(old+'\n',new+'\n')
+            ch+=bool(r);h=c.split('\n')[0]
+            if '(GB)' in h or '(ASV)' in h:err(v,w,'virsrakstā palika (GB)/(ASV)')
+            if ' • ' not in h.split(' | ')[3]:err(v,w,'tikai viena nozīme — vajag NAV')
+            for l in c.split('\n'):
+                en=''
+                if l[:2]=='E ':en=l[2:].split(' = ')[0]
+                elif l[:2]=='C ':q=l[2:].split(' = ');en=q[2].split(' – ')[0]
+                for t in re.findall(r"[A-Za-z]+(?:'[a-z]+)?",en.replace('*','')):
+                    if not d[v].lookup(t) and t not in OK and (d['gb'].lookup(t) or d['us'].lookup(t)):err(v,w,'rakstība',t)
+            out.append(c)
+        o=f'variants/us/cards/build/{v}';os.makedirs(o,exist_ok=True);open(f'{o}/{b}.txt','w').write(''.join(out))
+        r=subprocess.run([sys.executable,'tools/build_cards.py',f'{o}/{b}.txt',f'{o}/{b}.json'],capture_output=True,text=True)
+        if r.returncode:err(v,b,r.stderr[-400:])
+        print(b,v,'kartītes',len(out),'mainītas',ch,'NAV',nav,r.stdout.replace('\n',' ')[:600])
+print('KĻŪDAS',E)

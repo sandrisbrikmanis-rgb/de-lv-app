@@ -1,0 +1,104 @@
+5	player	football team → soccer team	E A football team has eleven *players*. = Futbola komandā ir vienpadsmit _spēlētāju_.
+12	player	athlete → track and field athlete; athletes → track and field athlete	C athlete = sportists; vieglatlēts = The athletes train every day. – Sportisti trenējas katru dienu.
+15	player	athlete → track and field athlete	I Skrējējs vai peldētājs nav *player*. Saki *runner*, *swimmer* vai *athlete*.
+21	station	GB/ASV piezīme; petrol station → gas station	X Degvielas uzpildes _stacija_ britiem ir *petrol station*, amerikāņiem — *gas station*.
+26	station	underground → subway	E There are two underground *stations* in this street. = Šajā ielā ir divas metro _stacijas_.
+35	stone	VIRSRAKSTS	@ stone | a2:1377 | A2 | Akmens • Kauliņš (auglī) (GB) | stone, stones
+36	stone	GB/ASV piezīme; stone → rock	X Galvenā doma: *stone* ir _akmens_. Britu angļu valodā tā sauc arī cieto _kauliņu_ ķiršos, plūmēs un persikos.
+37	stone	stone → rock	X Kā materiāls *stone* ir bez *a*: *a house made of stone* — māja no _akmens_.
+38	stone	stone → rock	X Dārgakmens ir *a precious stone*.
+39	stone	stone → rock	E The boy threw a *stone* into the lake. = Zēns iemeta ezerā _akmeni_.
+40	stone	stones → rock	E Take the *stones* out of the cherries. = Izņem no ķiršiem _kauliņus_.
+41	stone	stone → rock	E The old bridge is made of *stone*. = Vecais tilts ir no _akmens_.
+42	stone	stone → rock	E A peach has one big *stone*. = Persikam ir viens liels _kauliņš_.
+43	stone	stones → rock	E The path is covered with small *stones*. = Taka ir klāta ar maziem _akmeņiem_.
+47	stone	stone → rock	T Augļos: viens ciets *stone* (plūme), daudzi mazi *pips* (ābols).
+49	stone	GB/ASV piezīme	I Amerikāņi augļa _kauliņu_ sauc par *pit*.
+50	stone	GB/ASV piezīme; stone → rock	I Briti savu svaru bieži saka vienībās *stone*: viens *stone* ir apmēram 6,35 kg. Tad vārds paliek vienskaitlī: *ten stone*.
+67	die	GB/ASV piezīme	I Sarunā daudzi arī vienu _kauliņu_ sauc par *a dice*. To bieži dzirdēsi Lielbritānijā.
+93	disturb	neighbours (rakstība); neighbours → neighbor	E The loud music *disturbs* the neighbours. = Skaļā mūzika _traucē_ kaimiņus.
+94	disturb	film → movie	E Some scenes in the film *disturbed* the audience. = Dažas filmas ainas skatītājus _satrauca_.
+131	wallpaper	racing car → race car	C poster = plakāts = He has a poster of a racing car. – Viņam ir plakāts ar sacīkšu mašīnu.
+154	theatre	VIRSRAKSTS	@ theatre | a2:1437 | A2 | Teātris • Operāciju zāle (GB) | theatre, theatres
+155	theatre	GB/ASV piezīme; theatre (rakstība); theatre → theater	X Galvenā doma: *theatre* parasti ir _teātris_. Britu slimnīcā tā ir _operāciju zāle_.
+156	theatre	theatre (rakstība); theatre → theater	X Pilns slimnīcas nosaukums ir *operating theatre*, bet mediķi saka arī tikai *theatre*, bez artikula: *in theatre*.
+157	theatre	lecture theatre → lecture hall; theatre (rakstība)	X Universitātē *lecture theatre* ir liela _lekciju zāle_.
+158	theatre	theatre (rakstība); theatre → theater	E We went to the *theatre* on Saturday. = Sestdien mēs bijām _teātrī_.
+159	theatre	theatre (rakstība); theatre → theater	E The patient is in *theatre* now. = Pacients tagad ir _operāciju zālē_.
+160	theatre	theatre (rakstība); theatre → theater	E The *theatre* was full. = _Teātris_ bija pilns.
+161	theatre	theatre (rakstība); theatre → theater	E The surgeon left the operating *theatre* at midnight. = Ķirurgs izgāja no _operāciju zāles_ pusnaktī.
+162	theatre	theatres (rakstība); theatres → theater	E London has many famous *theatres*. = Londonā ir daudz slavenu _teātru_.
+163	theatre	cinema → movie theater	C cinema = kinoteātris = What's on at the cinema tonight? – Ko šovakar rāda kinoteātrī?
+167	theatre	film → movie	T _Teātrī_ skatās *a play*, kinoteātrī — *a film*.
+168	theatre	GB/ASV piezīme; theatre (rakstība); theatre → theater	I Briti raksta *theatre*, amerikāņi — *theater*. Kinoteātris ASV ir *movie theater*.
+169	theatre	GB/ASV piezīme; theatre (rakstība); theatre → theater	I _Operāciju zāle_ ASV ir *operating room*, nevis *theatre*.
+173	deep	metres (rakstība); metres → meter	X Izmēru liek pirms vārda: *two metres deep* — divus metrus _dziļš_.
+177	deep	metre (rakstība); metre → meter	E The snow was half a metre *deep*. = Sniegs bija pusmetru _dziļš_.
+182	deep	metres (rakstība); metres → meter	C high = augsts = The wall is two metres high. – Siena ir divus metrus augsta.
+222	practise	practise (rakstība); practise → practice	X Galvenā doma: *practise* ir darīt kaut ko atkal un atkal: _vingrināties_, lai prastu labāk, vai _praktizēt_ savā profesijā.
+223	practise	practise (rakstība); practise → practice	X Aiz *practise* darbības vārds ir formā ar -ing: *practise speaking* — _vingrināties_ runāt.
+224	practise	practise (rakstība); practise → practice	X _Praktizēt_ saka par ārstiem, juristiem un ticību: *practise law* — _strādāt par juristu_.
+225	practise	practises (rakstība); practises → practice	E She *practises* the piano every day. = Viņa katru dienu _vingrinās_ klavierspēlē.
+226	practise	practised (rakstība); practised → practiced	E Dr Brown has *practised* here since 2005. = Dr. Brauns šeit _praktizē_ kopš 2005. gada.
+227	practise	garden → yard (pie mājas); practised (rakstība); practised → practiced	E We *practised* our dance in the garden. = Mēs dārzā _vingrinājāmies_ dejot savu deju.
+228	practise	practise (rakstība); practise → practice	E You need to *practise* parking. = Tev _jāvingrinās_ novietot mašīnu stāvvietā.
+229	practise	practising (rakstība)	E He is a *practising* lawyer. = Viņš ir _praktizējošs_ jurists.
+233	practise	practise (rakstība); practise → practice	T Ja aiz *practise* ir prasme (*the guitar*, *English*), tas ir _vingrināties_; ja profesija (*medicine*, *law*) — _praktizēt_.
+234	practise	GB/ASV piezīme; practise (rakstība); practise → practice	T Britu rakstībā darbības vārds ir ar s, bet lietvārds ar c: *to practise*, *the practice*.
+235	practise	GB/ASV piezīme	I Amerikāņi abus raksta ar c: *practice*.
+236	practise	practise (rakstība); practise → practice	I Saki *practise swimming*, nevis „practise to swim”.
+249	exercise	sport → sports	C sport = sports = What sport do you like? – Kāds sports tev patīk?
+264	practice	GB/ASV piezīme	C surgery = ārsta prakse (GB); operācija = The surgery opens at eight. – Ārsta praksi atver astoņos.
+269	practice	GB/ASV piezīme; practise (rakstība); practise → practice	I Britu rakstībā lietvārds ir *practice* ar c, darbības vārds — *practise* ar s. Amerikāņi abus raksta *practice*.
+315	traffic	transport → transportation	C transport = transports = Public transport is cheap here. – Sabiedriskais transports šeit ir lēts.
+327	hide	present → host • moderate	E She *hid* the present under the bed. = Viņa _paslēpa_ dāvanu zem gultas.
+329	hide	wardrobe → closet	E The cat likes to *hide* in the wardrobe. = Kaķim patīk _slēpties_ skapī.
+340	carriage	VIRSRAKSTS	@ carriage | a2:1548 | A2 | Vagons (GB) • Kariete | carriage, carriages
+341	carriage	carriage → car	X Galvenā doma: *carriage* ir tas, kurā ved cilvēkus: vilciena _vagons_ vai zirgu vilkta _kariete_.
+342	carriage	GB/ASV piezīme	X _Vagona_ nozīme ir britu. Amerikāņi pasažieru _vagonu_ sauc par *car*.
+343	carriage	carriage → car; drawn → tied	X _Karieti_ precizē ar *horse-drawn*: *a horse-drawn carriage* — zirgu _pajūgs_ vai _kariete_.
+344	carriage	carriage → car	E Our seats are in the last *carriage*. = Mūsu vietas ir pēdējā _vagonā_.
+345	carriage	carriage → car	E The queen arrived in a golden *carriage*. = Karaliene ieradās zelta _karietē_.
+346	carriage	carriages → car	E This train has eight *carriages*. = Šim vilcienam ir astoņi _vagoni_.
+347	carriage	carriage → car	E Two white horses pulled the *carriage*. = _Karieti_ vilka divi balti zirgi.
+348	carriage	carriage → car	E Is there a quiet *carriage* on this train? = Vai šajā vilcienā ir klusais _vagons_?
+353	carriage	carriage → car	T *Cart* ved kravu un ir vienkāršs, *carriage* ved cilvēkus.
+355	carriage	GB/ASV piezīme; carriage → car; wagon → freight car	I Preču _vagons_ britiem ir *wagon*, nevis *carriage*.
+374	hike	VIRSRAKSTS	@ hike | a2:1554 | A2 | Pārgājiens • Cenu kāpums (ASV) | hike, hiked, hiking
+375	hike	GB/ASV piezīme	X Galvenā doma: *hike* ir garš gājiens dabā — _pārgājiens_. Ziņās, īpaši ASV, tas ir arī straujš _cenu kāpums_.
+400	laundry	GB/ASV piezīme	C washing = mazgājamā vai izmazgātā veļa (GB) = Hang the washing outside. – Izkar veļu ārā.
+404	laundry	GB/ASV piezīme	T Britu mājās bieži dzirdēsi *do the washing* — tas pats, kas *do the laundry*.
+417	drive away	taxi → cab/taxi	C drive off = aizbraukt (tūlīt) = The taxi drove off. – Taksometrs aizbrauca.
+451	manner	behaviour (rakstība); behaviour → behavior	C behaviour = uzvedība = His behaviour at school is good. – Viņa uzvedība skolā ir laba.
+463	far	film → movie	E This book is *far* better than the film. = Šī grāmata ir _daudz_ labāka par filmu.
+467	far	shop → store	C near = tuvu = The shop is near my house. – Veikals ir tuvu manai mājai.
+472	far	kilometres (rakstība); kilometres → kilometer	I Ar skaitli *far* nelieto: *It's two kilometres away*, nevis „It's two kilometres far”.
+490	further	GB/ASV piezīme	I Britiem *further education* ir mācības pēc skolas, bet ne universitātē; universitāte ir *higher education*.
+506	workshop	shop → store	I Lai gan vārdā ir *shop*, tas nav veikals.
+518	fairly	film → movie	C quite = diezgan = The film was quite good. – Filma bija diezgan laba.
+522	fairly	a bit → a little	T Kāpums: *a bit* – *fairly* – *very*.
+524	fairly	a bit → a little	I *Fairly* neliek pirms pārākās pakāpes: saki *a bit bigger*, nevis „fairly bigger”.
+583	discount	per cent → percent	E I got a ten per cent *discount* on these shoes. = Šīm kurpēm es dabūju desmit procentu _atlaidi_.
+585	discount	shop → store	E The shop offers big *discounts* in January. = Veikals janvārī piedāvā lielas _atlaides_.
+596	fork	garden → yard (pie mājas)	X Dārzā *fork* vai *garden fork* ir _dakša_ zemes rakšanai.
+602	fork	garden → yard (pie mājas)	E He dug the garden with a *fork*. = Viņš uzraka dārzu ar _dakšu_.
+605	fork	crossroads → intersection	C crossroads = krustojums = Go straight on at the crossroads. – Krustojumā brauc taisni.
+608	fork	crossroads → intersection	I *Fork* ir divi ceļi no viena, *crossroads* — vieta, kur ceļi krustojas.
+641	nurse	nursery → day care center	T *Nursery* ir bērnudārzs vai bērnistaba, bet slimnieku kopšana ir *nursing*.
+652	link	jeweller (rakstība)	E The jeweller removed two *links* from my watch bracelet. = Juvelieris izņēma no mana pulksteņa metāla aproces divus _posmus_.
+668	project	film → movie	E They *projected* the film onto a white wall. = Viņi _projicēja_ filmu uz baltas sienas.
+679	quiz	VIRSRAKSTS	@ quiz | a2:1706 | A2 | Viktorīna • Īss kontroldarbs (ASV) | quiz, quizzes
+680	quiz	GB/ASV piezīme	X Galvenā doma: *quiz* ir jautājumi, uz kuriem jāatbild: izklaidei — _viktorīna_, amerikāņu skolā — _īss kontroldarbs_.
+682	quiz	pub → bar	X Televīzijas _viktorīna_ ir *quiz show*, bet krogā — *pub quiz*.
+683	quiz	pub → bar	E We won the *quiz* at the pub. = Mēs krogā uzvarējām _viktorīnā_.
+691	quiz	GB/ASV piezīme	T Ja *quiz* ir televīzijā, krogā vai žurnālā, tā ir _viktorīna_; ja ASV skolā — _īss kontroldarbs_.
+693	quiz	GB/ASV piezīme	I Britu skolā _kontroldarbs_ parasti ir *test*, nevis *quiz*.
+694	quiz	GB/ASV piezīme; maths (rakstība); maths → math	I Matemātika amerikāņiem ir *math*, britiem — *maths*.
+715	magazine	sports → sports	X _Žurnāla_ veidu pasaka vārds pirms tā: *a sports magazine*, *a women's magazine*.
+723	magazine	shop → store	C shop = veikals = The shop is closed on Sundays. – Svētdienās veikals ir slēgts.
+727	magazine	shop → store	I *Magazine* nav veikals, lai gan skan līdzīgi krievu vārdam. Veikals ir *shop* vai *store*.
+773	conclusion	film → movie	C end = beigas = I cried at the end of the film. – Filmas beigās es raudāju.
+781	send off	VIRSRAKSTS	@ send off | b1:77 | B1 | Nosūtīt • Noraidīt no laukuma (GB) | send off, sent off
+787	send off	parcel → package	E Have you *sent off* the parcel? = Vai tu jau _nosūtīji_ paku?
+793	send off	parcel → package	T Ja papildinātājs ir *letter*, *form* vai *parcel*, tas ir _nosūtīt_; ja *player* — _noraidīt_.
+796	send off	GB/ASV piezīme	I Amerikāņi par _noraidīšanu_ parasti saka *eject*: *He was ejected from the game.*

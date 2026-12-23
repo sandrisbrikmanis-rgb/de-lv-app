@@ -1,0 +1,102 @@
+6	cut	shop → store	E The shop has *cut* its prices. = Veikals ir _samazinājis_ cenas.
+21	step	stone → rock	X Kā darbības vārds *step* nozīmē _spert soli_ vai _uzkāpt_: *step on a stone* — _uzkāpt_ uz akmens.
+27	step	lift → elevator	C stairs = kāpnes = Take the stairs, not the lift. – Kāp pa kāpnēm, nevis brauc ar liftu.
+62	even	flat → apartment	C flat = plakans, līdzens; dzīvoklis = The land here is flat. – Šeit zeme ir līdzena.
+73	sort	rubbish → trash	E We *sort* our rubbish at home. = Mēs mājās _šķirojam_ atkritumus.
+75	sort	colour (rakstība); colour → color	E She *sorted* the socks by colour. = Viņa _sašķiroja_ zeķes pēc krāsas.
+83	sort	GB/ASV piezīme	I *Sort*, *kind* un *type* nozīmē gandrīz to pašu. *Sort* biežāk dzird britu angļu valodā.
+94	save	tap → faucet	E Turn off the tap and *save* water. = Aizgriez krānu un _taupi_ ūdeni.
+123	plug	GB/ASV piezīme; socket → electrical outlet	X _Kontaktdakšu_ iesprauž kontaktligzdā, kas britu angļu valodā ir *socket*.
+129	plug	socket → electrical outlet	C socket = kontaktligzda = The socket is behind the sofa. – Kontaktligzda ir aiz dīvāna.
+134	plug	GB/ASV piezīme; socket → electrical outlet	I Ikdienā arī kontaktligzdu dažreiz sauc par *plug*, bet precīzi tā ir *socket* (GB) vai *outlet* (ASV).
+137	boot	VIRSRAKSTS	@ boot | a2:1382 | A2 | Zābaks • Bagāžnieks (GB) | boot, boots
+138	boot	GB/ASV piezīme	X Galvenā doma: *boot* ir _zābaks_, bet britu angļu valodā arī automašīnas _bagāžnieks_.
+140	boot	GB/ASV piezīme; football → soccer	X Futbola apavi britu angļu valodā ir *football boots*.
+147	boot	GB/ASV piezīme	C trunk = bagāžnieks (ASV) = The bags are in the trunk. – Somas ir bagāžniekā.
+151	boot	GB/ASV piezīme	I Amerikāņi automašīnas _bagāžnieku_ sauc par *trunk*, nevis *boot*.
+180	argument	bar → measure	C fight = kautiņš, cīņa = There was a fight outside the bar. – Pie bāra bija kautiņš.
+199	stress	holiday → vacation	C relaxed = atslābis, mierīgs = I feel relaxed on holiday. – Atvaļinājumā es jūtos atslābis.
+201	stress	present → host • moderate	T Angļu valodā _uzsvars_ var mainīt vārdu: *a present* ar _uzsvaru_ sākumā ir dāvana, *to present* ar _uzsvaru_ beigās — iepazīstināt.
+215	study	maths (rakstība); maths → math	C teach = mācīt (citus) = He teaches maths. – Viņš māca matemātiku.
+216	study	second floor → third floor	C office = birojs = The office is on the second floor. – Birojs ir trešajā stāvā.
+223	tablet	tablet → pill	X Galvenā doma: *tablet* ir gan _tablete_, ko norij, gan _planšetdators_ ar skārienekrānu.
+224	tablet	tablet → pill; tablets → pill	X Abām nozīmēm daudzskaitlis ir *tablets*. Nozīmi parāda darbības vārds: *take a tablet* — iedzert _tableti_, *use a tablet* — lietot _planšetdatoru_.
+225	tablet	tablet → pill	X _Planšetdatorā_ kaut ko dara ar *on*: *on my tablet* — manā _planšetdatorā_.
+226	tablet	tablet → pill	E Take one *tablet* after breakfast. = Pēc brokastīm iedzer vienu _tableti_.
+227	tablet	tablet → pill	E The children are watching cartoons on the *tablet*. = Bērni skatās multfilmas _planšetdatorā_.
+228	tablet	tablets → pill	E These *tablets* are for headaches. = Šīs _tabletes_ ir pret galvassāpēm.
+229	tablet	tablet → pill	E My *tablet* needs charging. = Mans _planšetdators_ ir jāuzlādē.
+230	tablet	tablet → pill	E I read the news on my *tablet*. = Es lasu ziņas _planšetdatorā_.
+235	tablet	tablet → pill	T *A clay tablet* ir māla plāksnīte ar senu rakstu. Arī _planšetdators_ ir plakans kā plāksnīte.
+236	tablet	tablet → pill	I Nesaki „drink a tablet”. Pareizi ir *take a tablet* — iedzert _tableti_.
+237	tablet	GB/ASV piezīme	I Sarunā par _tableti_ ļoti bieži saka *pill*, it īpaši amerikāņi.
+243	part	film → movie	E The best *part* of the film is the end. = Filmas labākā _daļa_ ir beigas.
+251	part	film → movie	T Ar *of* tā ir _daļa_, ar *car* vai *machine* — _detaļa_, ar *play* vai *film* un aktieri — _loma_.
+257	share	share → stock	X Galvenā doma: *share* nozīmē _dalīties_ ar kādu vai kaut ko lietot kopā. Lietvārds ir katra _daļa_ vai uzņēmuma _akcija_.
+258	share	share → stock	X Darbības vārdam liek *with*: *share a room with somebody* — _dalīt_ istabu ar kādu.
+259	share	share → stock	X Internetā *share* nozīmē _kopīgot_: *share a photo* — _kopīgot_ fotogrāfiju.
+260	share	share → stock	E Let's *share* this pizza. = _Padalīsimies_ ar šo picu!
+261	share	share → stock	E Everyone paid their *share* of the bill. = Katrs samaksāja savu rēķina _daļu_.
+262	share	shares → stock	E He bought *shares* in a small company. = Viņš nopirka neliela uzņēmuma _akcijas_.
+263	share	flat → apartment; share → stock	E I *share* a flat with two friends. = Es _dalu_ dzīvokli ar diviem draugiem.
+264	share	holiday → vacation	E She *shared* her holiday photos online. = Viņa internetā _kopīgoja_ atvaļinājuma fotogrāfijas.
+269	share	share → stock	T *Part* ir jebkura daļa, *share* — tā _daļa_, kas pienākas kādam cilvēkam.
+270	share	share → stock	I Veikala akcija ar zemākām cenām nav *share*, bet *special offer* vai *sale*.
+271	share	share → stock	I *Share* ir lietot kopā, *divide* — sadalīt gabalos: *Divide the cake and share it.* — Sadali kūku un _padalies_ ar to.
+292	great	film → movie	X _Lielisks_ var būt viss, kas patīk: *a great film* — _lieliska_ filma. Kā atbilde: *Great!* — _Lieliski!_
+299	great	garden → yard (pie mājas)	C big = liels (izmērā) = They have a big garden. – Viņiem ir liels dārzs.
+315	top	wardrobe → closet	E The cat is on *top* of the wardrobe. = Kaķis ir _uz_ skapja.
+330	gate	garden → yard (pie mājas)	E The dog is waiting at the garden *gate*. = Suns gaida pie dārza _vārtiem_.
+336	gate	garden → yard (pie mājas)	T Ar *garden*, *fence* un *close* tie ir _vārti_, ar *flight* un numuru — _izeja_.
+345	goal	kilometres (rakstība); kilometres → kilometer	E My *goal* is to run ten kilometres. = Mans _mērķis_ ir noskriet desmit kilometrus.
+358	coach	VIRSRAKSTS	@ coach | a2:1457 | A2 | Treneris • Tālsatiksmes autobuss (GB) • Kariete | coach, coaches
+359	coach	GB/ASV piezīme	X Galvenā doma: *coach* ir _treneris_, britu angļu valodā arī _tālsatiksmes autobuss_, bet pasakās — _kariete_.
+366	coach	football team → soccer team	E She *coaches* the girls' football team. = Viņa _trenē_ meiteņu futbola komandu.
+368	coach	GB/ASV piezīme	C trainer = treneris (sporta zālē); sporta apavs (GB) = My trainer made me a plan. – Treneris man sastādīja plānu.
+369	coach	ill → sick	C teacher = skolotājs = The teacher is ill today. – Skolotāja šodien ir slima.
+370	coach	football → soccer	T Ar *team*, *football* un *training* tas ir _treneris_, ar *by*, *station* un *leaves* — _autobuss_, ar *horses* — _kariete_.
+371	coach	GB/ASV piezīme	T *Coach station* Lielbritānijā ir _tālsatiksmes autobusu_ stacija.
+372	coach	GB/ASV piezīme	I Pilsētas autobuss ir *bus*. *Coach* britiem ir ērts _autobuss_ gariem braucieniem.
+373	coach	GB/ASV piezīme	I Amerikāņi _tālsatiksmes autobusu_ parasti sauc par *bus*, un *fly coach* viņiem nozīmē lidot ekonomiskajā klasē.
+381	tear	trousers → pants	E He *tore* his trousers on the fence. = Viņš pret žogu _saplēsa_ bikses.
+402	drop	stones → rock	C throw = mest (ar nolūku) = Don't throw stones! – Nemet akmeņus!
+430	accident	motorway → highway	E There was an *accident* on the motorway. = Uz automaģistrāles notika _negadījums_.
+458	lesson	GB/ASV piezīme	I Amerikāņu angļu valodā skolas _stundu_ parasti sauc par *class*.
+472	spend	holiday → vacation	T *Money*, *euros* vai cena — _tērēt_. *Time*, *weekend* vai *holiday* — _pavadīt_.
+491	sale	GB/ASV piezīme	I Nejauc *for sale* (kaut ko _pārdod_) un *on sale*. *On sale* britiem parasti nozīmē, ka prece ir nopērkama, amerikāņiem — ka tai ir atlaide.
+492	sale	GB/ASV piezīme; shop assistant → sales clerk	I _Pārdevējs_ veikalā britu angļu valodā ir *shop assistant*, amerikāņu angļu valodā — *salesperson* vai *sales clerk*.
+518	quarter	ill → sick	E A *quarter* of the class is ill. = _Ceturtdaļa_ klases ir slima.
+525	quarter	GB/ASV piezīme	I Amerikā *a quarter* ir arī 25 centu monēta — _ceturtdaļa_ dolāra.
+526	quarter	GB/ASV piezīme	I Ēku grupa starp četrām ielām amerikāņu angļu valodā ir *block*, nevis *quarter*.
+543	past	shop → store	I Nejauc *past* un *passed*. *He passed the shop* un *He walked past the shop* — viņš pagāja _garām_ veikalam.
+556	careful	tidy → neat	C tidy = kārtīgs = Keep your desk tidy. – Uzturi savu galdu kārtībā.
+572	introduce	present → host • moderate	C present = pasniegt, prezentēt = She presented her project. – Viņa prezentēja savu projektu.
+594	forward	GB/ASV piezīme	I Britu angļu valodā par kustību saka arī *forwards*. Frāzē *look forward to* galotnes *-s* nav.
+601	grow	garden → yard (pie mājas)	E We *grow* tomatoes in our garden. = Mēs savā dārzā _audzējam_ tomātus.
+604	grow	centimetres (rakstība); centimetres → centimeter	E He has *grown* five centimetres this year. = Šogad viņš ir _paaudzies_ par pieciem centimetriem.
+683	draw	drawn → tied	X Formas: *draw*, *drew*, *drawn*.
+732	purse	VIRSRAKSTS	@ purse | a2:1674 | A2 | Naudas maks (GB) • Rokassomiņa (ASV) | purse
+733	purse	GB/ASV piezīme; purse → wallet	X Galvenā doma: *purse* Lielbritānijā ir sievietes _naudas maks_, bet Amerikā — _rokassomiņa_.
+734	purse	GB/ASV piezīme; handbag → purse; purse → wallet	X Britu angļu valodā _rokassomiņa_ ir *handbag*, un *purse* tajā ieliek.
+735	purse	GB/ASV piezīme	X Vīrieša maks gan britiem, gan amerikāņiem ir *wallet*.
+736	purse	purse → wallet	E She took a coin out of her *purse*. = Viņa izņēma no _naudas maka_ monētu.
+737	purse	purse → wallet	E My *purse* is empty, can you pay? = Mans _maks_ ir tukšs, vai vari samaksāt tu?
+738	purse	purse → wallet	E In New York she bought a leather *purse* with a long strap. = Ņujorkā viņa nopirka ādas _rokassomiņu_ ar garu siksniņu.
+739	purse	purse → wallet	E Somebody stole my *purse* from my bag. = Kāds nozaga no manas somas _naudas maku_.
+740	purse	purse → wallet	E "My keys are in my *purse*," said the woman from Chicago. = „Manas atslēgas ir _rokassomiņā_,” teica sieviete no Čikāgas.
+741	purse	taxi → cab/taxi	C wallet = maks (parasti vīrieša) = He left his wallet in the taxi. – Viņš atstāja maku taksometrā.
+742	purse	GB/ASV piezīme; handbag → purse	C handbag = rokassomiņa (GB) = Her handbag is on the chair. – Viņas rokassomiņa ir uz krēsla.
+744	purse	GB/ASV piezīme; purse → wallet	T Noskaidro, kas runā: brits ar *purse* domā _naudas maku_, amerikānis — _rokassomiņu_.
+746	purse	GB/ASV piezīme; handbag → purse; purse → wallet	I Lielbritānijā „rokassomiņa” nav *purse*, bet *handbag* vai *bag*.
+747	purse	GB/ASV piezīme; purse → wallet	I Nelielu _maciņu_ monētām amerikāņi sauc par *a coin purse*.
+749	tip	VIRSRAKSTS	@ tip | a2:1735 | A2 | Padoms • Dzeramnauda • Gals • Izgāztuve (GB) | tip, tips
+750	tip	GB/ASV piezīme	X Galvenā doma: *tip* var būt noderīgs _padoms_, _dzeramnauda_ viesmīlim, kaut kā _gals_ vai britu angļu valodā atkritumu _izgāztuve_.
+764	tip	GB/ASV piezīme	I Amerikāņu angļu valodā _izgāztuve_ ir *dump*, nevis *tip*.
+768	move	move house → move	X _Pārvākties_: *move to London* — _pārvākties_ uz Londonu, *move house* — mainīt dzīvesvietu.
+771	move	flat → apartment	E We are *moving* to a new flat in May. = Maijā mēs _pārvācamies_ uz jaunu dzīvokli.
+774	move	wardrobe → closet	E Can you help me *move* the wardrobe? = Vai vari man palīdzēt _pārbīdīt_ skapi?
+778	move	film → movie; flat → apartment	T Ar *house*, *flat* un *to* tas ir _pārvākties_, ar *story* vai *film* — _aizkustināt_, šahā — _gājiens_.
+779	move	film → movie	T *A moving film* ir _aizkustinoša_ filma, nevis filma, kas _kustas_.
+781	move	GB/ASV piezīme	I Vārdā *movie* (filma) slēpjas *move*: bilde, kas _kustas_. Tā saka galvenokārt amerikāņi.
+788	show	favourite (rakstība); favourite → darling • favorite	E My favourite *show* is on TV tonight. = Šovakar televīzijā ir mans mīļākais _raidījums_.
+793	show	programme (rakstība); programme → program	C programme = raidījums; programma = I heard a programme about birds. – Es dzirdēju raidījumu par putniem.
