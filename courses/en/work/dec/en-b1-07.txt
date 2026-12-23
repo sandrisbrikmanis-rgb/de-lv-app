@@ -3,12 +3,12 @@ b1:2701|splash|v
 b1:2702|sparkling mineral water|u|||Sprudel = gāzēts minerālūdens
 b1:2703|jump|c
 b1:2704|springboard • diving board|c|R1|FALSE|trampoline = batuts
-b1:2705|spring|c|HOM||atspere; pavasaris → a1:206
+b1:2705|spring|c|HOM||atspere; pavasaris = a1:206
 b1:2706|ski jump|c
 b1:2707|spit|v||FORM|spit – spat – spat
 b1:2708|reel|c
 b1:2709|track • trace|c|R1||parasti daudzskaitlī: tracks
-b1:2710|rod|c|R2-SYN||pole → b1:2725; kārtslēkšanā pole
+b1:2710|pole|c|DUP||b1:2725
 b1:2711|stable|adj
 b1:2712|sting|c
 b1:2713|gooseberry|c
@@ -16,20 +16,20 @@ b1:2714|city railway|c|||Wikipedia (en): Stadtbahn = city railway
 b1:2715|city dweller|c
 b1:2716|steel|u
 b1:2717|cowshed|c|||zirgiem stable, cūkām pigsty
-b1:2718|trunk|c|||arī tree trunk
+b1:2718|trunk|c|HOM||koka stumbrs; arī tree trunk; ziloņa snuķis = b1:2364
 b1:2719|come from|v||FORM|come – came – come
-b1:2720|state|c
+b1:2720|state|c|HOM||stāvoklis; valsts → a1:697
 b1:2721|registry office|c
 b1:2722|constant|adj
 b1:2723|sidelight|c|||parasti daudzskaitlī: sidelights
 b1:2724|point of view|c
 b1:2725|pole|c
-b1:2726|strength|u
+b1:2726|strength|u|DUP||a2:839
 b1:2727|strengthen|v
 b1:2728|instead of|prep|R3-EXPR
 b1:2729|dam|c
 b1:2730|prick • stab|v|R1||prick ar adatu, stab ar nazi
-b1:2731|stick • insert|v|R1|FORM|stick – stuck – stuck
+b1:2731|stick|v||FORM|stick – stuck – stuck
 b1:2732|pin|c
 b1:2733|stiff|adj
 b1:2734|increase|v
@@ -38,7 +38,7 @@ b1:2736|earthenware|u
 b1:2737|stony|adj
 b1:2738|hard coal|u|R2-SYN||ikdienā vienkārši coal
 b1:2739|cep|c
-b1:2740|position|c
+b1:2740|position|c|DUP||b1:2146
 b1:2741|mortal|adj
 b1:2742|constellation|c
 b1:2743|shooting star|c
@@ -53,49 +53,49 @@ b1:2751|stepdaughter|c
 b1:2752|stepfather|c
 b1:2753|stem • handle|c|R1||augam stem, darbarīkam handle
 b1:2754|bullfight|c
-b1:2755|pencil • pen|c|R1||pencil arī a1:102
-b1:2756|establish|v|R2-SYN||arī found (found – founded)
+b1:2755|pen|c|||zīmulis = pencil
+b1:2756|establish|v|HOM||dibināt; arī found (found – founded); konstatēt = b1:893
 b1:2757|foundation|c|||organizācija; fund = naudas fonds
 b1:2758|silence|u
 b1:2759|breastfeed|v||FORM|breastfeed – breastfed – breastfed
 b1:2760|voting|u
 b1:2761|voting rights|pl|||arī the right to vote
-b1:2762|mood|c
+b1:2762|atmosphere|c|R2-SYN||noskaņojums telpā, starp cilvēkiem; garastāvoklis = mood (a2:864)
 b1:2763|ballot paper|c
 b1:2764|scholarship|c
 b1:2765|high-heeled shoe|c|||sarunvalodā high heels
-b1:2766|moan • groan|v|R1||groan parasti no sāpēm
+b1:2766|moan|v|||stenēt no sāpēm arī groan (b2:79)
 b1:2767|stumble|v
 b1:2768|stuff|v
-b1:2769|cancel|v|||GB cancelled
+b1:2769|cancel|v|DUP||a2:11
 b1:2770|disturbance|c|||tehnisks traucējums = fault
 b1:2771|blow • push|c|R1
 b1:2772|shock absorber|c
-b1:2773|push|v
+b1:2773|push|v|DUP||a2:1218
 b1:2774|tusk|c
 b1:2775|stutter|v
-b1:2776|punish|v
+b1:2776|punish|v|DUP||b1:399
 b1:2777|ray • beam|c|R1||ray saules stars, beam gaismas kūlis
-b1:2778|shine • beam|v|R1|FORM|shine – shone – shone
+b1:2778|beam|v|||arī plaši smaidīt
 b1:2779|strand of hair|c
 b1:2780|tight • sturdy|adj|R1
 b1:2781|hooded beach chair|c|||Wikipedia (en), Strandkorb: hooded beach chair
 b1:2782|traffic regulations|pl
 b1:2783|shrub|c|R2-SYN||arī bush
-b1:2784|stretch • distance|c|R1
-b1:2785|stretch|v
+b1:2784|stretch|c|||ceļa posms
+b1:2785|stretch|v|DUP||b1:2664
 b1:2786|prank|c|||play a prank on somebody
-b1:2787|cross out • delete|v|R1
+b1:2787|cross out|v|||dzēst datus = delete (b1:1799)
 b1:2788|patrol|c
 b1:2789|stripe • strip|c|R1|PAIR|stripe svītra rakstā, strip šaura josla
 b1:2790|strike|c
-b1:2791|strike|v||FORM|strike – struck – struck; arī go on strike
+b1:2791|strike|v|HOM|FORM|streikot (arī go on strike); iesist → b2:2433; strike – struck – struck
 b1:2792|argue|v
 b1:2793|strict|adj
 b1:2794|scatter|v
-b1:2795|line|c
+b1:2795|line|c|DUP||a2:890
 b1:2796|barcode|c
-b1:2797|rope|c
+b1:2797|rope|c|DUP||a2:1270
 b1:2798|knitting needle|c
 b1:2799|knitwear|u
 b1:2800|straw|u
@@ -105,17 +105,17 @@ b1:2803|current|c|||ūdens vai gaisa straume
 b1:2804|whirlpool|c
 b1:2805|stucco|u
 b1:2806|study|c||USAGE|study = pētījums; studies = arī studijas
-b1:2807|step|c
+b1:2807|step|c|HOM||pakāpiens; solis = a2:1251
 b1:2808|mute|adj|||dumb šai nozīmē ir aizskarošs
 b1:2809|blunt|adj
 b1:2810|hourly|adv|||arī every hour
-b1:2811|stupid|adj
+b1:2811|stupid|adj|DUP||a2:362
 b1:2812|storm|c
 b1:2813|striker • forward|c|R1||striker futbolā
 b1:2814|stormy|adj
 b1:2815|fall|c
 b1:2816|fall down|v||FORM|fall – fell – fallen
-b1:2817|support|c
+b1:2817|prop|c|R2-SYN||balsts, kas ko notur; atbalsts = support
 b1:2818|prop up|v|R2-SYN||fiziski; support → b1:3023
 b1:2819|addiction|c|||addiction to something
 b1:2820|southern|adj
@@ -125,7 +125,7 @@ b1:2823|fresh water|u
 b1:2824|symbol|c
 b1:2825|liking|u||FALSE|sympathy = līdzjūtība
 b1:2826|symptom|c
-b1:2827|scene|c
+b1:2827|scene|c|HOM||aina; notikuma vieta = b2:1565
 b1:2828|tobacco blend|c|||? vārdnīcās salikteņa nav; lieto pīpju tabakas tirgotāji
 b1:2829|reprimand|c
 b1:2830|impeccable|adj
@@ -136,43 +136,43 @@ b1:2834|beat|c||FALSE|beat mūzikā; tact (u) = smalkjūtība
 b1:2835|tactics|pl
 b1:2836|talent|c
 b1:2837|tampon|c
-b1:2838|tank|c
+b1:2838|tank|c|HOM||tvertne; tanks → b1:2055
 b1:2839|wallpaper|v
-b1:2840|brave|adj
+b1:2840|courageous|adj|R2-SYN||
 b1:2841|tariff|c||USAGE|cenrādis; ziņās biežāk = muitas nodoklis
 b1:2842|camouflage • disguise|v|R1
 b1:2843|key|c|HOM||taustiņš; atslēga → a1:514
-b1:2844|feel|v||FORM|feel – felt – felt
+b1:2844|feel|v|DUP||b1:283
 b1:2845|act|c
 b1:2846|offender|c|R2-SYN||arī perpetrator
-b1:2847|active|adj
-b1:2848|activity|c
+b1:2847|active|adj|DUP||a2:28
+b1:2848|activity|c|DUP||a2:29
 b1:2849|crime scene|c
 b1:2850|fact|c
-b1:2851|actually|adv||FALSE|actually = patiesībā, ne „aktuāli”
-b1:2852|paw|c
+b1:2851|in fact|adv|R2-SYN||arī actually (a2:378)
+b1:2852|paw|c|DUP||b1:2104
 b1:2853|dew|u
-b1:2854|mooring line|c|R2-SYN||vispārīgi rope → b1:2797
+b1:2854|mooring line|c|R2-SYN||vispārīgi rope → a2:1270
 b1:2855|pigeon loft|c
-b1:2856|deaf|adj|||deaf-mute, deaf and dumb ir aizskaroši (NAD)
+b1:2856|deaf|adj|DUP||b1:3672
 b1:2857|dive|v|||dived; ASV arī dove
 b1:2858|diver|c
 b1:2859|baptism • christening|c|R1
 b1:2860|baptise • christen|v|R1
-b1:2861|suitable • fit|adj|R1
+b1:2861|fit|adj
 b1:2862|stagger|v
-b1:2863|exchange|c
+b1:2863|exchange|c|DUP||b1:216
 b1:2864|deceive|v
 b1:2865|thaw|c
 b1:2866|pond|c
 b1:2867|dough|u
 b1:2868|participation|u
-b1:2869|take part • participate|v|R1|FORM|take – took – taken; take part in
+b1:2869|take part • participate|v|DUP||a2:947
 b1:2870|participant|c
 b1:2871|partly|adv
 b1:2872|partially|adv|R2-SYN
 b1:2873|payment in instalments|u
-b1:2874|fax|c
+b1:2874|fax|c|DUP||b1:875
 b1:2875|phonecard|c
 b1:2876|phone box|c
 b1:2877|telegram|c
@@ -183,7 +183,7 @@ b1:2881|textiles|pl
 b1:2882|counter|c|||veikalā; bārā bar
 b1:2883|depth|c
 b1:2884|underground car park|c
-b1:2885|freezer compartment|c
+b1:2885|freezer|c|R2-SYN
 b1:2886|lowlands|pl
 b1:2887|pet shop|c
 b1:2888|title|c
@@ -195,7 +195,7 @@ b1:2893|tone|c|R2-SYN||sound → a1:359
 b1:2894|tonne|c
 b1:2895|potter|c
 b1:2896|kill|v
-b1:2897|tour|c|R2-SYN||trip → a1:707
+b1:2897|tour|c|DUP||b1:2361
 b1:2898|national costume|c
 b1:2899|sluggish|adj|R2-SYN||lazy = slinks
 b1:2900|carrier|c
@@ -205,10 +205,10 @@ b1:2903|trust|v
 b1:2904|mourning|u||PAIR|mourning / morning
 b1:2905|mourn|v
 b1:2906|wedding ceremony|c
-b1:2907|meeting|c
-b1:2908|hit|c
+b1:2907|meeting|c|HOM||tikšanās ar kādu; sēde, apspriede → b1:2632
+b1:2908|hit|c|HOM||trāpījums; dziesma = b1:2447
 b1:2909|drive • do|v|R1|FORM|drive – drove – driven; do sport
-b1:2910|fuel|c
+b1:2910|fuel|c|DUP||b1:502
 b1:2911|separate|v
 b1:2912|safe|c
 b1:2913|step • kick|v|R1
@@ -219,47 +219,47 @@ b1:2917|urge|c
 b1:2918|footstep • kick|c|R1||footstep solis, kick spēriens
 b1:2919|footboard|c|||automobilim running board
 b1:2920|triumph|c
-b1:2921|flea market|c
+b1:2921|flea market|c|DUP||a2:501
 b1:2922|drum|v
 b1:2923|tropics|pl|||the tropics
-b1:2924|drop|c
+b1:2924|drop|c|DUP||a2:1473
 b1:2925|consolation|c
 b1:2926|comfort|v
 b1:2927|defiant|adj|R2-SYN||stubborn = stūrgalvīgs
 b1:2928|murky|adj|R2-SYN||arī cloudy (par šķidrumu)
 b1:2929|rubble|u
 b1:2930|trump card|c
-b1:2931|squad|c
+b1:2931|squad|c|DUP||b1:1444
 b1:2932|troupe • military unit|c|R1|PAIR|troupe aktieri; troops karavīri
-b1:2933|turkey|c|||putns; valsts Turkey ar lielo burtu
+b1:2933|turkey|c|HOM||putns tītars; valsts Turkey (b1:3693) ar lielo burtu
 b1:2934|turkey hen|c
-b1:2935|capable|adj
+b1:2935|capable|adj|DUP||b1:856
 b1:2936|gymnast|c
 b1:2937|gym|c||FALSE|gym, ne Gymnasium (grammar school)
 b1:2938|gymnastic exercise|c
-b1:2939|nasty|adj|R2-SYN||bad → a1:513
+b1:2939|bad|adj|DUP||a1:513
 b1:2940|overview|c
-b1:2941|on top of each other|adv|R3-EXPR
+b1:2941|on top of each other|adv|DUP||a2:109
 b1:2942|crossing|c|||pāri ūdenim
 b1:2943|superfluous|adj
 b1:2944|overcrowded|adj
 b1:2945|transition|c
-b1:2946|hand over|v
+b1:2946|hand over|v|DUP||a2:5
 b1:2947|in general • at all|adv|R1||at all noliegumos un jautājumos
 b1:2948|overtake|v||FORM|overtake – overtook – overtaken
 b1:2949|survive|v
-b1:2950|consider|v|||arī think over
+b1:2950|consider|v|DUP||b1:262
 b1:2951|take over|v||FORM|take – took – taken
-b1:2952|cross|v
+b1:2952|cross|v|DUP||b1:1633
 b1:2953|persuade|v||PAIR|persuade pierunāt / convince pārliecināt
 b1:2954|overlook|v
-b1:2955|outline|c|R2-SYN||overview → b1:2940
+b1:2955|outline|c|HOM||īss pārskats; overview → b1:2940; kontūra → b2:1794
 b1:2956|overtime|u||FORM|bez daudzskaitļa
 b1:2957|exaggerate|v
 b1:2958|overcome|v||FORM|overcome – overcame – overcome
 b1:2959|convince|v
 b1:2960|make sure|v|R3-EXPR|FORM|make – made – made
-b1:2961|cover|c
+b1:2961|cover|c|DUP||b1:1323
 b1:2962|usual|adj
 b1:2963|submarine|c
 b1:2964|by the way|adv|R3-EXPR
@@ -271,13 +271,13 @@ b1:2969|handling|u
 b1:2970|surround|v
 b1:2971|handle|v
 b1:2972|the other way round|adv|R3-EXPR
-b1:2973|all around|adv|R3-EXPR
+b1:2973|all around|adv|DUP||b1:2317
 b1:2974|turn back|v
 b1:2975|change somebody's clothes|v|R3-EXPR
-b1:2976|get changed|v|R3-EXPR|FORM|get – got – got
+b1:2976|get changed|v|DUP||a2:1302
 b1:2977|perish • be killed|v|R1
 b1:2978|diversion|c
-b1:2979|envelope|c
+b1:2979|envelope|c|DUP||a2:293
 b1:2980|look around|v
 b1:2981|circumstance|c
 b1:2982|rearrange|v
@@ -286,7 +286,7 @@ b1:2984|environment|c
 b1:2985|knock over • overturn|v|R1
 b1:2986|independent|adj|||independent of
 b1:2987|inattentive|adj
-b1:2988|definitely|adv
+b1:2988|without fail|adv|R2-SYN||par pienākumu, lūgumu; definitely = a2:244
 b1:2989|uncomfortable|adj
 b1:2990|indefinite|adj
 b1:2991|unusable|adj
@@ -295,7 +295,7 @@ b1:2993|infinite|adj
 b1:2994|drawn|adj|||noun: a draw = neizšķirts
 b1:2995|unexpected|adj
 b1:2996|impatience|u
-b1:2997|enormous|adj
+b1:2997|tremendous|adj|R2-SYN||
 b1:2998|uninviting|adj
 b1:2999|inaccurate • imprecise|adj|R1
 b1:3000|insufficient|adj
@@ -312,10 +312,10 @@ b1:3010|injustice|c
 b1:3011|incorrect|adj|R2-SYN||wrong → a1:173
 b1:3012|irregular|adj
 b1:3013|restlessness • unrest|u|R1||unrest sabiedrībā
-b1:3014|nonsense|u
+b1:3014|nonsense|u|DUP||b1:2192
 b1:3015|interrupt|v
 b1:3016|accommodate|v||USAGE|divi c un divi m
-b1:3017|meanwhile|adv
+b1:3017|meanwhile|adv|DUP||a2:715
 b1:3018|underpass|c|||gājējiem GB arī subway
 b1:3019|entertain|v
 b1:3020|accommodation|u||FORM|GB bez daudzskaitļa
@@ -324,7 +324,7 @@ b1:3022|differ|v|||differ from
 b1:3023|support|v
 b1:3024|investigate|v|||ārsts: examine
 b1:3025|investigation|c|||pie ārsta: examination
-b1:3026|sign|v
+b1:3026|sign|v|DUP||a2:1503
 b1:3027|unreasonable|adj
 b1:3028|impudent|adj
 b1:3029|not far from|prep|R3-EXPR
@@ -334,40 +334,40 @@ b1:3032|ancient|adj
 b1:3033|cause|c
 b1:3034|fatherland|c|||arī homeland
 b1:3035|violet|c
-b1:3036|arrange|v
+b1:3036|arrange|v|DUP||b1:170
 b1:3037|alter|v|R2-SYN||arī change
-b1:3038|change|v
-b1:3039|change|c
-b1:3040|process|v
+b1:3038|change|v|DUP||a2:35
+b1:3039|change|c|DUP||a2:36
+b1:3040|process|v|DUP||b1:253
 b1:3041|anger|v
 b1:3042|bandage • association|c|R1
 b1:3043|conceal|v|R2-SYN||arī hide
-b1:3044|connection|c
+b1:3044|connection|c|DUP||b1:140
 b1:3045|finish flowering|v|R3-EXPR||? PONS: wilt (= vīst); vārdnīcā šīs frāzes nav
 b1:3046|ban|c
 b1:3047|consumption|u
-b1:3048|consume|v
+b1:3048|use up|v|R2-SYN||izlietot visu; konsumēt = consume
 b1:3049|crime|c
 b1:3050|spread|v||FORM|spread – spread – spread
 b1:3051|spread|v|DUP||b1:3050
-b1:3052|burn|v||FORM|burn – burnt/burned
+b1:3052|burn|v|DUP||a2:289
 b1:3053|suspicion|c
 b1:3054|suspicious|adj
 b1:3055|spoil|v||FORM|spoil – spoilt/spoiled
 b1:3056|earnings|pl
 b1:3057|double|v
 b1:3058|society • club|c|R1
-b1:3059|agree|v|||agree on something
+b1:3059|agree|v|DUP||b1:3362
 b1:3060|pursue • persecute|v|R1|PAIR|pursue sekot, dzīties; persecute vajāt
 b1:3061|offence|c
 b1:3062|forgetful|adj
 b1:3063|comparison|c
 b1:3064|pleasure|c
 b1:3065|enlarge|v|R2-SYN
-b1:3066|expand|v|R2-SYN
-b1:3067|behave|v
-b1:3068|behaviour|u
-b1:3069|relationship|c
+b1:3066|expand|v|DUP||b1:831
+b1:3067|behave|v|DUP||b1:341
+b1:3068|behaviour|u|DUP||b1:342
+b1:3069|relationship|c|DUP||b1:434
 b1:3070|marry off|v
 b1:3071|prevent|v
 b1:3072|get lost|v|R3-EXPR|FORM|get – got – got
@@ -375,11 +375,11 @@ b1:3073|run|v|HOM|FORM|run – ran – run; skriet → a1:357
 b1:3074|publishing house|c
 b1:3075|injury|c
 b1:3076|loss|c
-b1:3077|reason|u|||veselais saprāts = common sense
-b1:3078|assembly|c|R2-SYN||arī meeting → b1:2907
+b1:3077|reason|u|HOM||saprāts; veselais saprāts = common sense; iemesls = a2:606
+b1:3078|assembly|c|HOM||sapulce; arī meeting → b1:2907; montāža → b1:1902
 b1:3079|wrong|adj|DUP||a1:173
-b1:3080|reduce|v
-b1:3081|shorten|v
+b1:3080|reduce|v|DUP||b1:38
+b1:3081|shorten|v|DUP||b1:1682
 b1:3082|extend|v
 b1:3083|rely on|v
 b1:3084|relocate • reschedule|v|R1||vieta: relocate; laiks: reschedule
@@ -389,16 +389,16 @@ b1:3087|avoid|v|||avoid doing something
 b1:3088|rent out|v|||GB arī let
 b1:3089|suspect|v
 b1:3090|presumably|adv|R2-SYN||probably = droši vien
-b1:3091|sensible • reasonable|adj|R1|FALSE|sensible = saprātīgs; jūtīgs = sensitive
-b1:3092|pack • wrap|v|R1
+b1:3091|sensible|adj||FALSE|sensible = saprātīgs; jūtīgs = sensitive
+b1:3092|pack • wrap|v|DUP||a2:389
 b1:3093|betray|v
 b1:3094|miscalculate|v
-b1:3095|go away|v||FORM|go – went – gone
+b1:3095|go away|v|DUP||a2:10
 b1:3096|assemble|v|R2-SYN||arī bring together
 b1:3097|gather|v
-b1:3098|miss|v
-b1:3099|give as a present|v|R3-EXPR|FORM|give – gave – given
-b1:3100|postpone|v
+b1:3098|miss|v|DUP||a2:1520
+b1:3099|give as a present|v|DUP||a2:1215
+b1:3100|put off|v|R2-SYN|FORM|put – put – put; atlikt oficiāli = postpone (a2:140)
 b1:3101|oversleep • sleep through|v|R1|FORM|oversleep – overslept – overslept
 b1:3102|insure|v||PAIR|insure apdrošināt / ensure nodrošināt
 b1:3103|make certain • take out insurance|v|R1|FORM|make – made – made; take – took – taken
@@ -406,45 +406,45 @@ b1:3104|supply|v
 b1:3105|stock up|v|||stock up on something
 b1:3106|be late|v|R3-EXPR|FORM|be – was/were – been
 b1:3107|make a slip of the tongue|v|R3-EXPR|FORM|make – made – made
-b1:3108|promise|c
+b1:3108|promise|c|DUP||a2:1524
 b1:3109|mind|c
 b1:3110|reinforce|v
 b1:3111|intensify|v
 b1:3112|hiding place|c
-b1:3113|block • plug|v|R1
+b1:3113|plug|v|||arī block
 b1:3114|attempt|c
 b1:3115|defend|v
 b1:3116|defend oneself|v|R3-EXPR
 b1:3117|distribute|v
 b1:3118|tolerate|v
-b1:3119|get on|v||FORM|get – got – got; get on well with somebody
-b1:3120|familiar|adj|||familiar with something
+b1:3119|get on|v|HOM|FORM|get – got – got; get on well with somebody; iekāpt → a2:394
+b1:3120|familiar|adj|DUP||a2:224
 b1:3121|represent|v
 b1:3122|representative|c
-b1:3123|cause|v
+b1:3123|cause|v|DUP||b1:133
 b1:3124|administration|c
 b1:3125|related|adj|||related to
 b1:3126|relative|c
 b1:3127|relative|c|DUP||b1:3126
 b1:3128|confuse|v
-b1:3129|make use of|v|R2-SYN|FORM|make – made – made; use → a1:83
+b1:3129|make use of|v|DUP||a2:1028
 b1:3130|forgive|v||FORM|forgive – forgave – forgiven
 b1:3131|forgiveness|u
-b1:3132|give up • do without|v|R1|FORM|give – gave – given
+b1:3132|give up • do without|v|DUP||a2:115
 b1:3133|video clip|c
 b1:3134|livestock|u
 b1:3135|multiple • many times|adj|R1||multiple īpašības v.; many times apstākļa v.
 b1:3136|quadrilateral|c
-b1:3137|violin|c
+b1:3137|violin|c|DUP||a2:573
 b1:3138|virus|c
-b1:3139|people|c|HOM|FORM|a people – peoples (tauta); cilvēki → a1:371
+b1:3139|people|c|HOM|FORM|tauta: a people – peoples; cilvēki = a1:371
 b1:3140|folk song|c
 b1:3141|completely|adv
-b1:3142|of age|adj|R3-EXPR||come of age = kļūt pilngadīgam
+b1:3142|of age|adj|DUP||b1:1926
 b1:3143|full moon|c
-b1:3144|complete|adj
+b1:3144|complete|adj|DUP||b1:1572
 b1:3145|in advance|adv|R3-EXPR
 b1:3146|preparation|c
 b1:3147|role model|c
-b1:3148|demonstrate|v
+b1:3148|demonstrate|v|DUP||b1:575
 b1:3149|process|c

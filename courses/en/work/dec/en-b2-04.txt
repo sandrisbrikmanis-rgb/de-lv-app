@@ -4,8 +4,8 @@ b2:1352|estate|c|HOM|USAGE|mirušā manta; estate arī = muiža, dzīvojamais ra
 b2:1353|obituary|c
 b2:1354|leniency|u
 b2:1355|have detention|v|R3-EXPR|FORM|have – had – had
-b2:1356|subsequent • additional|adj|R1
-b2:1357|proof|u
+b2:1356|subsequent|adj|||papildu = additional (b1:3781)
+b2:1357|evidence|u|R2-SYN|FORM|nav daudzskaitļa; a piece of evidence
 b2:1358|afterword • epilogue|c|R1
 b2:1359|culture medium|c||FORM|daudzskaitlis: culture media
 b2:1360|by the name of • in the name of|prep|R1||nosaukums • kāda uzdevumā
@@ -28,26 +28,26 @@ b2:1376|neutrality|u
 b2:1377|disregard • non-compliance|u|R1
 b2:1378|void • trivial|adj|R1||nederīgs • niecīgs
 b2:1379|decline|c
-b2:1380|put down • stop work|v|R1|FORM|put – put – put
-b2:1381|sediment • precipitation|u|R1||nogulsnes • nokrišņi
+b2:1380|lay down • stop work|v|R1|FORM|lay – laid – laid; nolikt (ieročus, vainagu) / pārtraukt darbu
+b2:1381|precipitation|u|||nokrišņi; nogulsnes = sediment
 b2:1382|vileness|u
 b2:1383|never again|adv|R3-EXPR
 b2:1384|nominate|v
 b2:1385|standardise|v
 b2:1386|if necessary|adv|R3-EXPR
-b2:1387|emergency • state of emergency|c|R1
+b2:1387|state of emergency|c
 b2:1388|self-defence|u|||in self-defence = aizstāvoties
 b2:1389|efficiency|u
 b2:1390|timber|u
 b2:1391|upper hand|u||USAGE|vienmēr ar the: gain the upper hand
 b2:1392|colonel|c||USAGE|izruna: [ˈkɜːnl]
 b2:1393|even though|conj|R2-SYN
-b2:1394|care • protection|u|R1
+b2:1394|care • protection|u|DUP||b1:2532
 b2:1395|oboe|c
-b2:1396|keep under surveillance • observe|v|R1|FORM|keep – kept – kept
+b2:1396|keep under surveillance|v|R3-EXPR|FORM|keep – kept – kept
 b2:1397|fruit growing|u
 b2:1398|revelation|c
-b2:1399|candid|adj
+b2:1399|frank|adj|R2-SYN||
 b2:1400|organic farmer|c
 b2:1401|ecosystem|c
 b2:1402|oil well|c
@@ -58,14 +58,14 @@ b2:1406|oil crop|c|||FAO AGROVOC: oil crops
 b2:1407|Olympic champion|c
 b2:1408|computer operator|c
 b2:1409|opposition|u
-b2:1410|order • instruction|c|R1
+b2:1410|order • instruction|c|DUP||a2:61
 b2:1411|organ recipient|c
 b2:1412|organ removal|u
 b2:1413|organ donation|u
 b2:1414|organist|c
 b2:1415|orgasm|c
-b2:1416|Eastern|adj||USAGE|oriental par cilvēkiem ir aizskarošs
-b2:1417|locate|v
+b2:1416|Eastern|adj|HOM|USAGE|Austrumu zemju (Āzijas); oriental par cilvēkiem ir aizskarošs; austrumu puse = b1:2045
+b2:1417|pinpoint|v|R2-SYN||precīzi noteikt vietu
 b2:1418|local time|u
 b2:1419|mate|v
 b2:1420|lease|c
@@ -73,15 +73,15 @@ b2:1421|lease agreement|c|R2-SYN
 b2:1422|lease|v|HOM||lietvārds un darbības vārds
 b2:1423|Palm Sunday|np
 b2:1424|bulletproof glass|u
-b2:1425|safe|c|HOM||lietvārds seifs; īpašības vārds safe = drošs
-b2:1426|password • slogan|c|R1
+b2:1425|safe|c|DUP||b1:2912
+b2:1426|password • slogan|c|DUP||a2:1062
 b2:1427|party membership card|c
 b2:1428|biased|adj
 b2:1429|partisan|adj|||lietvārds partisan arī = partizāns
 b2:1430|independent|adj|HOM||politikā: bez partijas
 b2:1431|party member|c
 b2:1432|party conference|c
-b2:1433|particle • grain|c|R1
+b2:1433|particle|c|||graudiņš = grain (a2:834)
 b2:1434|Catholic priest • Father|c|R1||Father = uzruna priesterim
 b2:1435|peep show|c
 b2:1436|water level|c
@@ -90,7 +90,7 @@ b2:1438|fastidious|adj|R2-SYN
 b2:1439|penis|c
 b2:1440|personnel file|c||PAIR|personnel = personāls; personal = personisks
 b2:1441|stilt house|c
-b2:1442|seize|v
+b2:1442|impound|v|R2-SYN||oficiāli apķīlāt mantu
 b2:1443|pawn ticket|c
 b2:1444|courtesy call|c
 b2:1445|do shoddy work • botch|v|R1|FORM|do – did – done
@@ -108,7 +108,7 @@ b2:1456|poltergeist|c
 b2:1457|porn|u
 b2:1458|porous|adj
 b2:1459|farce|c
-b2:1460|prank|c
+b2:1460|prank|c|DUP||b1:2786
 b2:1461|poste restante|adv
 b2:1462|shape • mint|v|R1||veidot • kalt naudu
 b2:1463|succinct|adj||FALSE|pregnant = grūtniece, nevis prägnant
@@ -122,12 +122,12 @@ b2:1470|press officer • press secretary|c|R1
 b2:1471|propaganda|u
 b2:1472|propagate|v
 b2:1473|prostitution|u
-b2:1474|provisional • temporary|adj|R1
+b2:1474|temporary|adj|||
 b2:1475|horsepower|u||FORM|bez -s: 100 horsepower
 b2:1476|psychological terror|u
 b2:1477|putsch|c
 b2:1478|qualify|v
-b2:1479|quantity|c
+b2:1479|quantity|c|DUP||a2:933
 b2:1480|pour out • swell|v|R1|FORM|swell – swelled – swollen
 b2:1481|diagonally opposite|adv|R2-SYN
 b2:1482|sign for|v
@@ -135,41 +135,41 @@ b2:1483|quota|c
 b2:1484|rabbi|c
 b2:1485|etching|c
 b2:1486|radioactivity|u
-b2:1487|radio amateur|c
-b2:1488|refined • cunning|adj|R1||rafinēts • viltīgs
+b2:1487|radio amateur|c|DUP||b1:2207
+b2:1488|refined|adj|||rafinēts; viltīgs = cunning (b1:2451)
 b2:1489|field margin|c|||JNCC (GB): arable field margins
 b2:1490|rancid|adj
 b2:1491|rough • hoarse|adj|R1||raupjš • aizsmacis
 b2:1492|furs|pl
 b2:1493|space flight|c
-b2:1494|volume|c
+b2:1494|volume|c|HOM||tilpums, apjoms; sējums → b1:238
 b2:1495|realism|u
 b2:1496|without rights|adj|R3-EXPR
-b2:1497|lawful|adj
+b2:1497|legitimate|adj|R2-SYN
 b2:1498|legal adviser|c
 b2:1499|having legal capacity|adj|R3-EXPR
 b2:1500|constitutional state|c|||Wikipedia (en), Rechtsstaat: a constitutional state
-b2:1501|stretch|v
+b2:1501|stretch|v|DUP||b1:2664
 b2:1502|freedom of speech|u
 b2:1503|edit|v
-b2:1504|talkative|adj
+b2:1504|talkative|adj|DUP||b1:1091
 b2:1505|reference|c
-b2:1506|lively • active|adj|R1
+b2:1506|lively • active|adj|DUP||b1:1929
 b2:1507|disorderly|adj
 b2:1508|breach of the rules|c
 b2:1509|rain|u|DUP||tas pats, kas a1:493 Regen
 b2:1510|band of rain|c
 b2:1511|movement • emotion|c|R1
 b2:1512|motionless|adj
-b2:1513|empire • realm|c|R1
+b2:1513|empire • realm|c|DUP||a2:1141
 b2:1514|school-leaving examination|c
 b2:1515|school-leaving certificate|c
 b2:1516|irritable|adj
 b2:1517|relevant|adj
 b2:1518|relief|c|||mākslā un ģeogrāfijā; relief (u) = atvieglojums
 b2:1519|profitable|adj
-b2:1520|resolution|c
-b2:1521|pay back • take revenge|v|R1|FORM|pay – paid – paid; take – took – taken
+b2:1520|resolution|c|DUP||b1:380
+b2:1521|pay back|v||FORM|pay – paid – paid
 b2:1522|topping-out ceremony|c
 b2:1523|ring line|c|||Wikipedia (en), Berlin Ringbahn
 b2:1524|grass snake|c
@@ -177,15 +177,15 @@ b2:1525|rival|c
 b2:1526|compete|v
 b2:1527|relapse|c
 b2:1528|decrease|c
-b2:1529|support|u
+b2:1529|backing|u|R2-SYN||atbalsts, ko dod citi; arī support (b1:3709)
 b2:1530|inconsiderate • ruthless|adj|R1
 b2:1531|backward • overdue|adj|R1||atpalicis • nokavēts (maksājums)
 b2:1532|resignation|c
-b2:1533|reprimand|c
-b2:1534|praise|v
+b2:1533|rebuke|c|R2-SYN||arī reprimand (b1:2829)
+b2:1534|praise|v|DUP||a2:894
 b2:1535|sentimental|adj
 b2:1536|wrinkle • frown|v|R1
-b2:1537|armament|u
+b2:1537|armament|u|DUP||b1:183
 b2:1538|sabotage|u
 b2:1539|expertise|u
 b2:1540|knowledgeable|adj
@@ -203,7 +203,7 @@ b2:1551|statutes|pl
 b2:1552|whistle • rush|v|R1||svilpt • drāzties
 b2:1553|skull|c
 b2:1554|damages|pl||USAGE|damages = kompensācija; damage (u) = bojājums
-b2:1555|harm • damage|v|R1
+b2:1555|harm • damage|v|DUP||b1:3354
 b2:1556|creative work|u
 b2:1557|sound insulation|u
 b2:1558|silencer|c
@@ -213,12 +213,12 @@ b2:1561|sharp-eyed • observant|adj|R1
 b2:1562|astute • sharp-witted|adj|R1
 b2:1563|shade • nuance|c|R1
 b2:1564|shudder|v
-b2:1565|scene|c
+b2:1565|scene|c|HOM||notikuma vieta: at the scene; aina = b1:2827
 b2:1566|exhibit|c
-b2:1567|divorce • separate|v|R1
+b2:1567|divorce|v|||šķirt laulību; atdalīt = separate (b1:2911)
 b2:1568|partition|c
 b2:1569|crown • parting|c|R1||galvvidus • celiņš matos
-b2:1570|fail|v
+b2:1570|fall through|v|R2-SYN|FORM|fall – fell – fallen; plāns izjūk = the plan falls through
 b2:1571|mischievous|adj
 b2:1572|scold|v
 b2:1573|care about|v
@@ -226,8 +226,8 @@ b2:1574|sunroof|c
 b2:1575|bolt • black marketeer|c|R1||aizbīdnis • spekulants
 b2:1576|shipbuilding|u
 b2:1577|shipwreck|c
-b2:1578|shipping|u
-b2:1579|shimmer|v
+b2:1578|shipping|u|DUP||b1:2430
+b2:1579|shimmer|v|DUP||b1:2436
 b2:1580|battlefield|c
 b2:1581|sleepwalk|v
 b2:1582|stroke|c
@@ -236,7 +236,7 @@ b2:1584|catchword|c|R2-SYN
 b2:1585|ejector seat|c
 b2:1586|as quickly as possible|adv|R3-EXPR
 b2:1587|final word|c
-b2:1588|disgrace|u
+b2:1588|disgrace|u|DUP||b1:2408
 b2:1589|parasite|c
 b2:1590|flatter|v
 b2:1591|compensation|u|||par sāpēm un ciešanām: for pain and suffering
@@ -245,12 +245,12 @@ b2:1593|sulk|v
 b2:1594|smuggling|u
 b2:1595|snapshot|c
 b2:1596|merciless|adj
-b2:1597|creative|adj
-b2:1598|creation|c
+b2:1597|creative|adj|DUP||b1:1626
+b2:1598|creation|c|DUP||a2:106
 b2:1599|stride|v||FORM|stride – strode; 3. formu praktiski nelieto
 b2:1600|petition|c
 b2:1601|shrill|adj
-b2:1602|steep • brusque|adj|R1||stāvs • skarbs, nelaipns
+b2:1602|brusque|adj|||par cilvēku, toni; stāvs = steep
 b2:1603|shoe factory|c
 b2:1604|IOU • promissory note|c|R1||IOU = I owe you
 b2:1605|firearm|c
@@ -276,28 +276,28 @@ b2:1624|glider pilot|c
 b2:1625|glider|c
 b2:1626|eyesight|u
 b2:1627|natural silk|u
-b2:1628|being|u
+b2:1628|being|u|HOM||esamība; būtne → b2:2058
 b2:1629|self-esteem|u
 b2:1630|cost price|u
 b2:1631|self-criticism|u
 b2:1632|selfless|adj
 b2:1633|suicide|u
-b2:1634|automatic|adj
+b2:1634|automatic|adj|DUP||a2:174
 b2:1635|senate|c
 b2:1636|scythe blade|c
-b2:1637|sensitive|adj||FALSE|sensible = saprātīgs
+b2:1637|sensitive|adj|DUP||b1:744
 b2:1638|separatism|u
-b2:1639|epidemic|c
+b2:1639|epidemic|c|DUP||b2:658
 b2:1640|source of an epidemic|c
 b2:1641|seep|v
 b2:1642|victorious|adj
 b2:1643|silversmith|c
 b2:1644|simulator|c
 b2:1645|simulate|v
-b2:1646|symbol|c
-b2:1647|moral • virtuous|adj|R1
+b2:1646|symbol|c|DUP||b1:2824
+b2:1647|virtuous|adj|||
 b2:1648|scalpel|c
-b2:1649|shrewd|adj|R2-SYN|FALSE|GB smart parasti = elegants
+b2:1649|shrewd|adj|DUP||b2:977
 b2:1650|provided that|conj
 b2:1651|mercenary|c
 b2:1652|in solidarity|adj|R3-EXPR
@@ -311,8 +311,8 @@ b2:1659|duty of care|c
 b2:1660|custody|u
 b2:1661|socialism|u
 b2:1662|socialist|adj
-b2:1663|split • division|c|R1
-b2:1664|sparse • meagre|adj|R1||rets • niecīgs
+b2:1663|split|c|||
+b2:1664|sparse|adj|||trūcīgs, niecīgs = meagre (b1:1471)
 b2:1665|sperm|u
 b2:1666|specific|adj
 b2:1667|sphere|c
@@ -339,11 +339,11 @@ b2:1687|statesman|c||FORM|daudzskaitlis: statesmen
 b2:1688|coup|c||USAGE|izruna: [kuː]; pilnā forma: coup d'état
 b2:1689|stabilise|v
 b2:1690|steelworks|c||FORM|daudzskaitlis: steelworks
-b2:1691|rigid • stiff|adj|R1
+b2:1691|rigid|adj|||
 b2:1692|stare|v
-b2:1693|headstrong|adj|R2-SYN
-b2:1694|obstinate|adj
-b2:1695|place • site|c|R1
+b2:1693|headstrong|adj|DUP||b2:528
+b2:1694|obstinate|adj|DUP||b2:526
+b2:1695|site|c|||
 b2:1696|statutes|pl|DUP||tas pats, kas b2:1551 Satzung
 b2:1697|wanted poster|c
 b2:1698|sterile|adj
@@ -361,10 +361,10 @@ b2:1709|stripper|c
 b2:1710|stripper|c|DUP||tas pats, kas b2:1709 Stripper
 b2:1711|striptease|c
 b2:1712|vagrant|c
-b2:1713|piece rate|c
+b2:1713|piece rate|c|DUP||b2:1236
 b2:1714|tuition fees|pl
 b2:1715|stubborn|adj
-b2:1716|military base|c
+b2:1716|military base|c|DUP||b2:138
 b2:1717|search operation|c
 b2:1718|panelling|u
 b2:1719|opencast mining|u
@@ -373,7 +373,7 @@ b2:1721|daily wage|c
 b2:1722|day labourer|c
 b2:1723|be in session|v|R3-EXPR|FORM|be – was/were – been
 b2:1724|bravery|u
-b2:1725|drive • vigour|u|R1
+b2:1725|drive|u|HOM||enerģija, spars; dzinējs = b1:158
 b2:1726|telegraph|v
 b2:1727|terrorism|u
 b2:1728|test subject|c
@@ -383,11 +383,11 @@ b2:1731|profundity|u
 b2:1732|rabies|u
 b2:1733|sound • tint|v|R1||skanēt • ietonēt
 b2:1734|potter's wheel|c
-b2:1735|fool|c
+b2:1735|fool|c|DUP||b1:621
 b2:1736|write-off|c
 b2:1737|death certificate|c
-b2:1738|shoot dead|v||FORM|shoot – shot – shot
-b2:1739|beat to death|v|R3-EXPR|FORM|beat – beat – beaten
+b2:1738|shoot dead|v|DUP||b2:704
+b2:1739|beat to death|v|DUP||b2:705
 b2:1740|satellite|c|DUP||tas pats, kas b2:1549 Satellit
 b2:1741|stretcher|c
 b2:1742|launch vehicle|c
@@ -398,52 +398,52 @@ b2:1746|apt|adj
 b2:1747|anti-personnel mine|c
 b2:1748|open-hearted|adj
 b2:1749|disloyal • unfaithful|adj|R1
-b2:1750|driving force|c
+b2:1750|driving force|c|DUP||b1:158
 b2:1751|triumphal arch|c
 b2:1752|triumphal procession|c
 b2:1753|drainage|u
 b2:1754|eardrum|c
-b2:1755|deceive|v
+b2:1755|deceive|v|DUP||b1:2864
 b2:1756|deceptive|adj
 b2:1757|virtue|c
 b2:1758|fanfare|c
-b2:1759|deliver|v
-b2:1760|agreement|c
+b2:1759|convey|v|R2-SYN||convey a message, greetings
+b2:1760|agreement|c|DUP||b1:66
 b2:1761|run over|v||FORM|run – ran – run
 b2:1762|raid • attack|v|R1
-b2:1763|abundance|u
+b2:1763|abundance|u|DUP||b1:963
 b2:1764|demand too much|v|R3-EXPR
 b2:1765|transfer • convict|v|R1||pārvest • pierādīt vainu
 b2:1766|ignore • omit|v|R1
 b2:1767|fail to hear • pretend not to hear|v|R3-EXPR
 b2:1768|leave to|v||FORM|leave – left – left; leave it to me
 b2:1769|overload|u
-b2:1770|consideration|u
-b2:1771|pass on • forward|v|R1
+b2:1770|reflection|c|R2-SYN||pārdomas; arī atspulgs spogulī
+b2:1771|forward|v|||pārsūtīt vēstuli, e-pastu
 b2:1772|overtiredness|u
 b2:1773|overestimate|v
-b2:1774|cross • exceed|v|R1||robežu • ātrumu, normu
+b2:1774|exceed|v|||normu, ātrumu; robežu: cross
 b2:1775|clearly laid out|adj|R3-EXPR
 b2:1776|relocate|v
-b2:1777|come through • survive|v|R1|FORM|come – came – come
+b2:1777|come through|v||FORM|come – came – come
 b2:1778|transmit|v|||slimību, signālu; tulkot = translate
 b2:1779|violate • step over|v|R1||likumu • pāri kaut kam
-b2:1780|overpower • overcome|v|R1|FORM|overcome – overcame – overcome
+b2:1780|overpower|v
 b2:1781|peremptory|adj||FALSE|ultimate = galīgs, augstākais
 b2:1782|ultrasound|u
 b2:1783|rework|v
 b2:1784|upheaval|c
 b2:1785|rethink|v||FORM|rethink – rethought – rethought
 b2:1786|encompass • embrace|v|R1||aptvert • apskaut
-b2:1787|environment|c
+b2:1787|environment|c|DUP||b1:2984
 b2:1788|reshape|v
 b2:1789|ask around|v
 b2:1790|vicinity|u
-b2:1791|orbit • circle|v|R1
-b2:1792|circulation|u
+b2:1791|orbit|v|||
+b2:1792|circulation|u|DUP||b1:1631
 b2:1793|orbit|c
-b2:1794|outline|c
-b2:1795|enclose • surround|v|R1
+b2:1794|outline|c|HOM||kontūra; pārskats → b1:2955
+b2:1795|enclose • surround|v|DUP||b1:2970
 b2:1796|paraphrase • rewrite|v|R1|FORM|rewrite – rewrote – rewritten
 b2:1797|retrain|v
 b2:1798|reversal • sudden change|c|R1

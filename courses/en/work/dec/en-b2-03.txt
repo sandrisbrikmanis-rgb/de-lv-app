@@ -2,10 +2,10 @@ b2:900|calm • self-controlled|adj|R1
 b2:901|familiar • fluent|adj|R1||fluent = tekošs (par valodu)
 b2:902|in a good mood|adj|R3-EXPR|USAGE|?gelaunt lieto ar īp. vārdu: in a good / bad mood; in a mood = sliktā omā
 b2:903|fine|c|HOM||naudas sods; fine (adj) = smalks, labi
-b2:904|donation|c
+b2:904|donation|c|DUP||b1:2680
 b2:905|bank deposit|c|||naudas noguldījums bankā
 b2:906|circulation of money|u
-b2:907|convenient|adj
+b2:907|convenient|adj|DUP||a2:232
 b2:908|scholar|c|R2-SYN||īpaši humanitārajās zinātnēs; dabaszinātnieks = scientist
 b2:909|lover|c
 b2:910|vow|c|||take / make a vow
@@ -15,19 +15,19 @@ b2:913|spouse|c|DUP||b2:912
 b2:914|in accordance with|prep|R3-EXPR
 b2:915|measured|adj
 b2:916|bloodbath|c
-b2:917|mixture|c
+b2:917|mixture|c|DUP||b1:1878
 b2:918|vegetable growing|u
 b2:919|disposition|c|||raksturs, daba; a cheerful disposition
 b2:920|warm-hearted|adj
 b2:921|geneticist|c
 b2:922|genetic material|u
 b2:923|gene mutation|c
-b2:924|recover|v|||recover from an illness
+b2:924|recuperate|v|R2-SYN||recuperate from an illness; arī recover
 b2:925|recovery|u
-b2:926|nape|c|||biežāk: the nape of the neck
+b2:926|nape|c|DUP||b1:1954
 b2:927|feel embarrassed|v|R3-EXPR|FORM|feel – felt – felt
-b2:928|comrade|c
-b2:929|comrade|c|DUP||b2:928
+b2:928|comrade|c|DUP||b1:1451
+b2:929|comrade|c|DUP||b1:1451
 b2:930|undemanding|adj|R2-SYN
 b2:931|satisfaction|u
 b2:932|luggage rack|c
@@ -35,7 +35,7 @@ b2:933|luggage van|c
 b2:934|end up • turn out|v|R1||end up = nonākt, nokļūt; turn out well = izdoties
 b2:935|at random|adv|R3-EXPR
 b2:936|silently|adv
-b2:937|gossip|u||USAGE|neskaitāms: some gossip; a gossip = tenkotājs
+b2:937|gossip|u|DUP||b1:1520
 b2:938|clot • curdle|v|R1||clot = sarecēt (asinis); curdle = sarecēt, sakupt (piens)
 b2:939|skeleton|c
 b2:940|scaffolding|u||USAGE|neskaitāms, bez daudzskaitļa
@@ -50,25 +50,25 @@ b2:948|cannon|c
 b2:949|chatter|u
 b2:950|let alone|conj|R3-EXPR
 b2:951|swift|adj|R2-SYN
-b2:952|tumour|c
+b2:952|tumour|c|DUP||b2:2653
 b2:953|ulcer|c
 b2:954|journeyman|c||FORM|journeyman – journeymen
-b2:955|join|v|||join a group (bez to)
+b2:955|join|v|DUP||b1:323
 b2:956|facial feature|c
 b2:957|mindset|c|R2-SYN||uzskati un noskaņojums; PONS: conviction (= pārliecība)
 b2:958|mockery|u
 b2:959|intuition|u
 b2:960|take shape|v|R3-EXPR|FORM|take – took – taken
 b2:961|confession|c
-b2:962|confess|v|||confess to something
+b2:962|confess|v|HOM||atzīt, atzīties (confess to something); izsūdzēt grēkus → b2:2493
 b2:963|rock|u|||iezis kā viela; a rock = klints, akmens
 b2:964|stand • chassis|c|R1|FORM|dsk. chassis (raksta tāpat)
 b2:965|undergrowth|u|||PONS; blīvs krūmājs, biezoknis = thicket
 b2:966|formal request|c|R2-SYN
 b2:967|gearbox|c
-b2:968|spotted|adj
-b2:969|guarantee|c
-b2:970|grant|v
+b2:968|dotted|adj|R2-SYN||par audumu arī polka-dotted
+b2:969|guarantee|c|DUP||b1:979
+b2:970|grant|v|DUP||b2:235
 b2:971|by force|adv|R3-EXPR
 b2:972|act of violence|c
 b2:973|deft|adj|R2-SYN
@@ -96,30 +96,30 @@ b2:994|bald head|c
 b2:995|receding hairline|c
 b2:996|composed|adj|R2-SYN
 b2:997|parable|c
-b2:998|glide • slide|v|R1|FORM|slide – slid – slid
-b2:999|limb • link|c|R1||limb = ekstremitāte; link = ķēdes posms
+b2:998|glide|v|||slīdēt gludi, planēt; slide → a2:1181
+b2:999|limb|c|||limb = ekstremitāte; ķēdes posms = link (b1:1500)
 b2:1000|subdivide|v|R2-SYN
-b2:1001|smoulder|v
+b2:1001|smoulder|v|DUP||b2:1617
 b2:1002|gape|v|||gape at somebody
 b2:1003|glow|v
 b2:1004|intense heat|u|||kvēlošas ogles = embers
 b2:1005|mercy|u
 b2:1006|bread of charity|u|||Langenscheidt: Gnadenbrot; live on somebody's charity
-b2:1007|merciful • gracious|adj|R1
+b2:1007|gracious|adj|||žēlsirdīgs = merciful (b2:135)
 b2:1008|vein of gold|c
 b2:1009|gold bar|c|||arī gold ingot
 b2:1010|gold alloy|c
 b2:1011|gold mine|c
 b2:1012|gold panner|c|||?pan for gold = skalot zeltu; vārdnīcās šķirkļa nav
 b2:1013|goldsmith|c
-b2:1014|gondola • cable car|c|R1
+b2:1014|gondola|c|||
 b2:1015|benefactor • patron|c|R1|FALSE|patron = mecenāts, arī pastāvīgs klients; patrona = cartridge
 b2:1016|deity|c
 b2:1017|idol|c
 b2:1018|idolatry|u
 b2:1019|excavation|c|||bieži dsk.: excavations
 b2:1020|horrible|adj
-b2:1021|dawn|v|HOM
+b2:1021|dawn|v|DUP||b2:341
 b2:1022|dread|v|||dread something / doing something
 b2:1023|cruel|adj
 b2:1024|grave|adj|HOM||a grave mistake; grave (n) = kaps
@@ -141,14 +141,14 @@ b2:1039|floor plan|c|||ēkas stāva plāns
 b2:1040|welcoming speech|c
 b2:1041|elastic|u
 b2:1042|goodwill|u
-b2:1043|favourite • protégé|c|R1
+b2:1043|protégé|c
 b2:1044|gargle|v
 b2:1045|casting • downpour|c|R1||casting = lējums; downpour = lietusgāze
 b2:1046|expert report|c
 b2:1047|kindness • quality|u|R1
 b2:1048|shipment of goods|c
 b2:1049|mark of quality|c
-b2:1050|approve of|v
+b2:1050|approve of|v|DUP||b2:248
 b2:1051|good-natured|adj
 b2:1052|moult|v
 b2:1053|covetous|adj|R2-SYN
@@ -161,13 +161,13 @@ b2:1059|merchant fleet|c
 b2:1060|quality grade|c
 b2:1061|suspension bridge|c
 b2:1062|hanging loop|c
-b2:1063|tease|v
-b2:1064|handle|v
+b2:1063|tease|v|DUP||b1:1969
+b2:1064|handle|v|DUP||b1:2971
 b2:1065|urine|u
 b2:1066|snow crust|c
 b2:1067|harden|v
-b2:1068|persistent • obstinate|adj|R1
-b2:1069|bonnet • cover|c|R1||bonnet = cepurīte, arī auto motora pārsegs
+b2:1068|persistent|adj|||neatlaidīgs; stūrgalvīgs = obstinate (b2:526)
+b2:1069|bonnet|c|||cepurīte; arī auto motora pārsegs
 b2:1070|housekeeping|u
 b2:1071|head of the household|c|||namatēvs viesiem = host
 b2:1072|household goods|pl
@@ -180,7 +180,7 @@ b2:1078|saint|c
 b2:1079|shrine|c
 b2:1080|medical science|u|R2-SYN
 b2:1081|medicinal spring|c
-b2:1082|sanatorium|c
+b2:1082|sanatorium|c|DUP||b1:2381
 b2:1083|alternative practitioner|c
 b2:1084|stateless|adj|||bez pavalstniecības; without a homeland = bez dzimtenes
 b2:1085|homecoming|c
@@ -188,11 +188,11 @@ b2:1086|DIY enthusiast|c|||DIY = do it yourself
 b2:1087|thermal power station|c|||pēc LV; vācu Heizkraftwerk = combined heat and power plant (TEC)
 b2:1088|heating oil • fuel oil|u|R1
 b2:1089|heroic deed|c
-b2:1090|hinder|v
+b2:1090|impede|v|R2-SYN
 b2:1091|hindrance • inhibition|c|R1||hindrance = šķērslis; inhibition = psiholoģiska aizture
 b2:1092|hang|v|HOM|FORM|pakārt cilvēku: hang – hanged – hanged (ne hung)
-b2:1093|lower • belittle|v|R1||lower = pazemināt; belittle = noniecināt
-b2:1094|approach • tackle|v|R1||approach somebody (bez to)
+b2:1093|belittle|v|||noniecināt; pazemināt = lower (b1:2600)
+b2:1094|tackle|v|||ķerties pie darba, problēmas; tuvoties = approach
 b2:1095|go up to|v||FORM|go – went – gone
 b2:1096|come up|v||FORM|come – came – come
 b2:1097|emerge|v|R2-SYN
@@ -203,7 +203,7 @@ b2:1101|turn out to be|v|R3-EXPR
 b2:1102|tart|adj
 b2:1103|rule|v|HOM
 b2:1104|highlight|v|R2-SYN
-b2:1105|evoke • cause|v|R1||evoke = modināt (jūtas); cause = izraisīt
+b2:1105|evoke|v|||evoke = modināt (jūtas, atmiņas); izraisīt vispār = cause (b1:133)
 b2:1106|distinguish oneself|v|R3-EXPR
 b2:1107|palpitations|pl
 b2:1108|weak heart|c
@@ -212,7 +212,7 @@ b2:1110|incitement|u
 b2:1111|incite • hound|v|R1||incite = kūdīt; hound = vajāt
 b2:1112|feign|v|R2-SYN
 b2:1113|hay fever|u
-b2:1114|in this way|adv|R3-EXPR
+b2:1114|in this way|adv|DUP||b1:552
 b2:1115|aid campaign|c
 b2:1116|relief service|c
 b2:1117|give away|v||FORM|give – gave – given
@@ -220,9 +220,9 @@ b2:1118|abandon oneself to|v|R3-EXPR
 b2:1119|captivate|v|R2-SYN
 b2:1120|respect|c|HOM||in this respect = šajā ziņā
 b2:1121|with regard to|prep|R3-EXPR
-b2:1122|deceive|v
+b2:1122|deceive|v|DUP||b1:2864
 b2:1123|ambush|c
-b2:1124|embezzle|v|||piesavināties naudu; izvairīties no nodokļiem = evade taxes
+b2:1124|embezzle|v|DUP||b2:1844
 b2:1125|drive across|v||FORM|drive – drove – driven
 b2:1126|brain tumour|c
 b2:1127|brain cell|c
@@ -248,7 +248,7 @@ b2:1146|measure of capacity|c
 b2:1147|ridicule|u|R2-SYN
 b2:1148|hell|u
 b2:1149|jolt|v
-b2:1150|fee|c|||autora honorārs = royalties
+b2:1150|fee|c|HOM||honorārs (mākslinieka, ārsta u. c.); autora honorārs = royalties; nodeva → b1:1001
 b2:1151|humanitarian|adj
 b2:1152|hypnosis|u
 b2:1153|mortgage|c||USAGE|t neizrunā
@@ -259,8 +259,8 @@ b2:1157|red-handed|adv|||catch somebody red-handed
 b2:1158|incompatible|adj
 b2:1159|domestic policy|u||PAIR|policy = politikas kurss; politics = politika kā joma
 b2:1160|be inherent in|v|R3-EXPR|FORM|be – was/were – been
-b2:1161|stage|v|HOM
-b2:1162|intervention|c
+b2:1161|stage|v|DUP||b1:196
+b2:1162|intervention|c|DUP||b2:559
 b2:1163|investment|c
 b2:1164|insane|adj
 b2:1165|drug addict|c|||Junkie ir sarunvaloda; izvēlēts neitrāls vārds
@@ -275,9 +275,9 @@ b2:1173|career woman|c||FORM|woman – women
 b2:1174|purchasing power|u
 b2:1175|whooping cough|u
 b2:1176|kidnap|v
-b2:1177|kill|v|||sarunvalodā: bump off
+b2:1177|kill|v|DUP||b1:2896
 b2:1178|valve|c
-b2:1179|social class • category|c|R1
+b2:1179|social class|c|||
 b2:1180|classless|adj
 b2:1181|classify|v
 b2:1182|clinic|c||FALSE|clinic biežāk = ambulatora iestāde; liela slimnīca = hospital
@@ -291,12 +291,12 @@ b2:1189|competent|adj
 b2:1190|plot|c|R2-SYN
 b2:1191|consequence • consistency|c|R1|FALSE|consequence = sekas; konsekvence = consistency
 b2:1192|consulate|c
-b2:1193|consumption|u
+b2:1193|consumption|u|DUP||b1:3047
 b2:1194|consumer goods|pl
 b2:1195|convert|v
 b2:1196|concept • draft|c|R1
 b2:1197|corps|c||PAIR|izruna „kor”, dsk. corps; corpse = līķis
-b2:1198|bribe|v
+b2:1198|bribe|v|DUP||b2:214
 b2:1199|corrupt|adj
 b2:1200|cosmonaut|c
 b2:1201|cancer • crayfish|c|R1||cancer = slimība (parasti bez artikula); crayfish = dzīvnieks
@@ -323,48 +323,48 @@ b2:1221|disk drive|c
 b2:1222|listen carefully • eavesdrop|v|R1||eavesdrop on somebody = slepeni noklausīties
 b2:1223|risk of avalanches|u
 b2:1224|avalanche victim|c
-b2:1225|leader|c
+b2:1225|leader|c|DUP||b1:961
 b2:1226|legalise|v
 b2:1227|professorship|c|R2-SYN||arī chair
-b2:1228|physical • biological|adj|R1||biological father = īstais tēvs
+b2:1228|bodily • biological|adj|R1||bodily = miesīgs; biological father = īstais tēvs
 b2:1229|bodyguard|c
 b2:1230|mortuary|c
 b2:1231|lightweight|c
 b2:1232|gullible|adj
 b2:1233|reckless|adj
 b2:1234|chronic illness|c
-b2:1235|passable|adj
+b2:1235|tolerable|adj|R2-SYN||
 b2:1236|piece rate|c
 b2:1237|editorial|c
 b2:1238|handbook|c
-b2:1239|lecturer • editor|c|R1||lecturer = lektors augstskolā; editor = redaktors
+b2:1239|lecturer|c|||lektors augstskolā
 b2:1240|lesbian|c
 b2:1241|password-protected|adj
 b2:1242|neon sign|c
-b2:1243|deny|v|||deny doing something
+b2:1243|deny|v|HOM||noliegt (deny doing something); liegt, atteikt → b2:1932
 b2:1244|liberal|adj
 b2:1245|love affair|c
 b2:1246|caress|v
 b2:1247|slovenly|adj
-b2:1248|relieve • soothe|v|R1
+b2:1248|relieve|v|||relieve pain
 b2:1249|lisp|v
 b2:1250|ruse|c|R2-SYN
-b2:1251|cunning|adj
+b2:1251|crafty|adj|R2-SYN||
 b2:1252|advertising pillar|c
 b2:1253|punched tape|u
 b2:1254|punch card|c
 b2:1255|wage cut|c
 b2:1256|pay rise|c
 b2:1257|ransom|c
-b2:1258|slogan • password|c|R1
+b2:1258|slogan|c
 b2:1259|lion's mane|c
 b2:1260|lion's paw|c
 b2:1261|air defence|u
 b2:1262|air bath|c
 b2:1263|aerial photograph|c
 b2:1264|airtight|adj
-b2:1265|aviation|u
-b2:1266|airport|c
+b2:1265|aviation|u|DUP||b2:807
+b2:1266|airport|c|DUP||a2:503
 b2:1267|airmail|u
 b2:1268|airgun|c
 b2:1269|hijacker|c
@@ -373,11 +373,11 @@ b2:1271|rise to power|c
 b2:1272|lust for power|u
 b2:1273|mighty|adj
 b2:1274|stomach acid|u
-b2:1275|master's degree|c
+b2:1275|master's degree|c|DUP||b2:2508
 b2:1276|mowing|u
 b2:1277|combine harvester|c
-b2:1278|meal • feast|c|R1||feast = mielasts
-b2:1279|remind|v||PAIR|remind = atgādināt; remember = atcerēties
+b2:1278|feast|c
+b2:1279|remind|v|DUP||a2:420
 b2:1280|reminder letter|c
 b2:1281|manifesto|c
 b2:1282|manipulate|v
@@ -414,11 +414,11 @@ b2:1312|mite|c
 b2:1313|dust mite|c
 b2:1314|alleviate • mitigate|v|R1||alleviate pain; mitigating circumstances
 b2:1315|militant|adj
-b2:1316|armed forces|pl
+b2:1316|military|c|R2-SYN||parasti ar the: the military
 b2:1317|military service|u
 b2:1318|exempt from military service|adj|R3-EXPR
 b2:1319|lesser|adj|R2-SYN||to a lesser extent; mazāk = less
-b2:1320|reduction|c
+b2:1320|reduction|c|DUP||b1:37
 b2:1321|inferior|adj|||inferior to something
 b2:1322|disregard|v
 b2:1323|disapprove of|v
@@ -433,7 +433,7 @@ b2:1331|intermediary|c
 b2:1332|collaborate|v|||collaborate with somebody on something
 b2:1333|person in the know|c||FORM|person – people
 b2:1334|mobilise|v
-b2:1335|present • moderate|v|R1||present = vadīt raidījumu; moderate = vadīt diskusiju, forumu
+b2:1335|present • moderate|v|HOM||present = vadīt raidījumu; moderate = vadīt diskusiju, forumu
 b2:1336|decisive factor|c
 b2:1337|monthly magazine|c
 b2:1338|waste disposal|u
@@ -446,5 +446,5 @@ b2:1344|mutate|v
 b2:1345|mysticism|u
 b2:1346|umbilical cord|c
 b2:1347|replica|c
-b2:1348|emphasis • reprint|c|R1|FORM|emphasis – emphases
+b2:1348|reprint|c
 b2:1349|emphatic|adj

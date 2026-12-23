@@ -3,31 +3,31 @@ b2:0	Verantwortung	responsibility			u	n		USAGE	responsibility for (ne: of)
 b2:1	beeinflussen	influence				v		USAGE	influence sb, bez „on”; lietvārds: influence on
 b2:2	Voraussetzung	prerequisite	a	prerequisites	c	n			
 b2:3	nachhaltig	sustainable				adj			
-b2:4	zustimmen	agree				v		USAGE	agree with sb, agree to sth
-b2:5	widersprechen	object				v		USAGE	object to; contradict = runāt pretī
+b2:4	zustimmen	agree				v	HOM	USAGE	piekrist: agree with sb, agree to sth; vienoties = b1:3362
+b2:5	widersprechen	contradict				v	R2-SYN		runāt pretī; contradict somebody, bez to
 b2:6	Entwicklung	development			u	n			
 b2:7	Akrobat	acrobat	an	acrobats	c	n			
 b2:8	Akrobatik	acrobatics			u	n		FORM	vienmēr ar -s, bez daudzskaitļa
 b2:9	Akt	act • document	an • a	acts • documents	c	n	R1		
-b2:10	akzeptabel	acceptable				adj			
+b2:10	akzeptabel	acceptable				adj	DUP		b1:126
 b2:11	Alibi	alibi	an	alibis	c	n			
 b2:12	Alkoholismus	alcoholism			u	n			
-b2:13	anbelangen	concern				v			as far as I'm concerned = kas attiecas uz mani
+b2:13	anbelangen	concern				v	DUP		b1:408
 b2:14	Analyse	analysis	an	analyses	c	n		FORM	analysis – analyses
 b2:15	Anbau	extension • cultivation	an	extensions	c	n	R1		extension = piebūve; cultivation (audzēšana) neskaitāms
-b2:16	anfertigen	produce				v	R2-SYN		
-b2:17	anführen	cite • lead				v	R1	FORM	lead – led – led
-b2:18	angebracht	appropriate				adj	R2-SYN		
-b2:19	angehen	concern • take action against				v	R1	FORM	take – took – taken
+b2:16	anfertigen	produce				v	DUP		b1:2166
+b2:17	anführen	cite				v			minēt (piemēru); vadīt = lead (a2:539)
+b2:18	angebracht	appropriate				adj	DUP		b1:109
+b2:19	angehen	take action against				v	R3-EXPR	FORM	take – took – taken
 b2:20	angehören	belong to				v			
 b2:21	Aktienkurs	share price	a	share prices	c	n			
 b2:22	allerhand	all sorts of				adj	R3-EXPR		
 b2:23	andererseits	on the other hand				adv	R3-EXPR		
-b2:24	andernfalls	otherwise				adv			
+b2:24	andernfalls	or else				conj	R2-SYN		pretējā gadījumā
 b2:25	anbrechen	begin • break open				v	R1	FORM	begin – began – begun; break – broke – broken
 b2:26	anbremsen	start braking				v	R3-EXPR		
-b2:27	sich anfreunden	make friends				v	R3-EXPR	FORM	make – made – made; make friends with sb
-b2:28	angeblich	allegedly • apparently				adv	R1		
+b2:27	sich anfreunden	make friends				v	DUP		b1:281
+b2:28	angeblich	allegedly				adv			
 b2:29	angeboren	innate • congenital				adj	R1		congenital – medicīnā
 b2:30	angelegt	created • invested				adj	R1		
 b2:31	angeordnet	ordered				adj			
@@ -41,11 +41,11 @@ b2:38	Abendgebet	evening prayer	an	evening prayers	c	n
 b2:39	Abenteuerlust	thirst for adventure			u	n			
 b2:40	Abfallprodukt	waste product	a	waste products	c	n			
 b2:41	abfällig	derogatory				adj			
-b2:42	abfertigen	dispatch • serve				v	R1		
+b2:42	abfertigen	dispatch				v			
 b2:43	sich abfinden	come to terms with				v	R3-EXPR	FORM	come – came – come
 b2:44	abgesehen	apart from				prep	R3-EXPR		
 b2:45	abgespannt	weary				adj	R2-SYN		
-b2:46	abgetan	settled				adj			
+b2:46	abgetan	settled				adj	DUP		a2:6
 b2:47	abgrenzen	demarcate • distance oneself				v	R1		distance oneself from
 b2:48	Abgrund	abyss	an	abysses	c	n			
 b2:49	abhören	tap • bug				v	R1	PAIR	tap a phone / bug a room (paslēpt mikrofonu)
@@ -58,39 +58,39 @@ b2:55	Abrüstung	disarmament			u	n
 b2:56	Absatzmarkt	sales market	a	sales markets	c	n			? vārdnīcās neapstiprināts; PONS: market
 b2:57	abscheulich	revolting				adj	R2-SYN		
 b2:58	abschieben	push away • deport				v	R1		
-b2:59	abschlagen	chop off • refuse				v	R1		
+b2:59	abschlagen	chop off				v			noraidīt = turn down, reject
 b2:60	abschleppen	tow away				v			
 b2:61	abschrecken	deter • cool rapidly				v	R1		deter = atturēt ar bailēm; cool rapidly – virtuvē, tehnikā
-b2:62	Abschrift	transcript • copy	a • a	transcripts • copies	c	n	R1		
+b2:62	Abschrift	transcript	a	transcripts	c	n			
 b2:63	absondern	secrete • isolate				v	R1		
 b2:64	Abstammung	descent			u	n	R2-SYN	PAIR	descent = izcelsme / decent = pieklājīgs
 b2:65	Abstecher	detour • short trip	a • a	detours • short trips	c	n	R1		
 b2:66	abstimmen	vote • coordinate				v	R1		
 b2:67	Abstimmung	vote	a	votes	c	n			
 b2:68	abstoßend	repulsive				adj			
-b2:69	Absturz	crash • fall	a • a	crashes • falls	c	n	R1		
+b2:69	Absturz	crash	a	crashes	c	n			lidmašīnas nogāšanās; kritiens = fall (b1:2815)
 b2:70	absurd	absurd				adj			
 b2:71	abtragen	clear away • wear out				v	R1	FORM	wear – wore – worn
 b2:72	abtreten	resign • cede				v	R1		
-b2:73	abweichen	differ • deviate				v	R1		
-b2:74	abweisen	reject				v			
+b2:73	abweichen	deviate				v			deviate from
+b2:74	abweisen	reject				v	DUP		b1:61
 b2:75	abwenden	avert				v	R2-SYN		
 b2:76	Affäre	affair	an	affairs	c	n			
 b2:77	sich abwenden	turn away from				v			
 b2:78	Abzweigung	turn-off • branch	a • a	turn-offs • branches	c	n	R1		
 b2:79	ächzen	groan				v			
-b2:80	affig	affected • conceited				adj	R1		
+b2:80	affig	affected				adj			samākslots, manierīgs
 b2:81	alsogleich	at once				adv	R3-EXPR		
 b2:82	analysieren	analyse				v			
-b2:83	Andeutung	hint • indication	a • an	hints • indications	c	n	R1		
-b2:84	andeuten	indicate • hint				v	R1		
+b2:83	Andeutung	hint • indication	a • an	hints • indications	c	n	DUP		b1:3260
+b2:84	andeuten	indicate • hint				v	DUP		b1:148
 b2:85	Anmut	grace			u	n			
 b2:86	annähernd	approximate				adj			apst. vārds: approximately
 b2:87	Anorak	anorak	an	anoraks	c	n			
-b2:88	Anwärter	candidate • contender	a • a	candidates • contenders	c	n	R1		
-b2:89	Areal	area	an	areas	c	n			
+b2:88	Anwärter	contender	a	contenders	c	n			
+b2:89	Areal	area	an	areas	c	n	DUP		a2:568
 b2:90	Arie	aria	an	arias	c	n			
-b2:91	Armsessel	armchair	an	armchairs	c	n			
+b2:91	Armsessel	armchair	an	armchairs	c	n	DUP		a2:1282
 b2:92	Aster	aster	an	asters	c	n			
 b2:93	Atombombe	atomic bomb	an	atomic bombs	c	n			
 b2:94	Atomenergie	nuclear energy			u	n			
@@ -98,7 +98,7 @@ b2:95	ausbeuten	exploit				v
 b2:96	Ausbeutung	exploitation			u	n			
 b2:97	Auktion	auction	an	auctions	c	n			
 b2:98	sich aufdrängen	impose oneself on				v	R3-EXPR		
-b2:99	Aufruf	appeal • call	an • a	appeals • calls	c	n	R1		
+b2:99	Aufruf	appeal • call	an • a	appeals • calls	c	n	DUP		b1:164
 b2:100	Aufschluss	explanation	an	explanations	c	n			
 b2:101	Augenleiden	eye disease	an	eye diseases	c	n			
 b2:102	Augenmaß	eye for distance			u	n			have a good eye for distance
@@ -107,18 +107,18 @@ b2:104	Äußerung	comment • expression	a • an	comments • expressions	c	n	R
 b2:105	aussetzen	expose • suspend				v	R1		expose sb to sth = pakļaut
 b2:106	aussichtslos	hopeless				adj			
 b2:107	ausspannen	unharness • relax				v	R1		
-b2:108	ausstatten	equip • furnish				v	R1		
+b2:108	ausstatten	equip				v			
 b2:109	aussterben	die out				v		FORM	die – dying
-b2:110	ausstopfen	stuff				v			
-b2:111	ausströmen	flow out • radiate				v	R1		
-b2:112	austragen	deliver • fight out				v	R1	FORM	fight – fought – fought
+b2:110	ausstopfen	stuff				v	DUP		b1:2768
+b2:111	ausströmen	flow out				v			izstarot = radiate (a2:160)
+b2:112	austragen	deliver • fight out				v	DUP		a2:886
 b2:113	austreiben	drive out • wean off				v	R1	FORM	drive – drove – driven
-b2:114	austreten	stamp out • leave				v	R1	FORM	leave – left – left; stamp out = izmīt (uguni)
-b2:115	auswärtig	foreign				adj			
+b2:114	austreten	stamp out • leave				v	HOM	FORM	leave – left – left; izstāties = leave; stamp out = izmīt (uguni)
+b2:115	auswärtig	foreign				adj	DUP		b1:3400
 b2:116	ausweichend	evasive				adj			
 b2:117	ausweisen	expel • prove				v	R1		
 b2:118	auswerfen	throw out • eject				v	R1	FORM	throw – threw – thrown
-b2:119	auswerten	evaluate				v			
+b2:119	auswerten	evaluate				v	DUP		b1:425
 b2:120	auszeichnen	honour • stand out				v	R1	FORM	stand – stood – stood
 b2:121	Auszeichnung	award • decoration	an • a	awards • decorations	c	n	R1		
 b2:122	autonom	autonomous				adj			
@@ -131,7 +131,7 @@ b2:128	Bankleitzahl	sort code	a	sort codes	c	n
 b2:129	Bankraub	bank robbery	a	bank robberies	c	n			
 b2:130	Bankscheck	banker's draft	a	banker's drafts	c	n			
 b2:131	Banküberfall	bank raid	a	bank raids	c	n	R2-SYN		
-b2:132	Bankrott	bankruptcy			u	n			
+b2:132	Bankrott	bankruptcy			u	n	DUP		b1:2125
 b2:133	Barbarei	barbarism			u	n			
 b2:134	barhäuptig	bareheaded				adj			
 b2:135	barmherzig	merciful • compassionate				adj	R1		
@@ -146,22 +146,22 @@ b2:143	Bauleiter	site manager	a	site managers	c	n
 b2:144	Baumschule	tree nursery	a	tree nurseries	c	n			
 b2:145	Bauwesen	construction			u	n			
 b2:146	bebauen	cultivate • build on				v	R1	FORM	build – built – built
-b2:147	bedürfen	require				v			
+b2:147	bedürfen	require				v	DUP		a2:229
 b2:148	befallen	afflict • attack				v	R1		
-b2:149	sich befassen	deal with				v		FORM	deal – dealt – dealt
-b2:150	Beförderung	transport • promotion	a	promotions	c	n	R1		transport (pārvadāšana) neskaitāms; promotion = paaugstinājums
-b2:151	Befugnis	authority			u	n			
-b2:152	begehren	desire • demand				v	R1		
+b2:149	sich befassen	deal with				v	HOM	FORM	deal – dealt – dealt; nodarboties ar tēmu; nokārtot → b1:799
+b2:150	Beförderung	promotion	a	promotions	c	n			paaugstinājums amatā; pārvadāšana = transport
+b2:151	Befugnis	authority			u	n	HOM		pilnvara (u); iestāde (c) → b1:310
+b2:152	begehren	desire				v			
 b2:153	begierig	eager				adj			
 b2:154	begnadigen	pardon				v			
 b2:155	sich begnügen	content oneself with				v	R3-EXPR		
 b2:156	begünstigen	favour • promote				v	R1		
 b2:157	begutachten	assess				v			
 b2:158	beharren	insist • persist				v	R1	USAGE	insist on, persist in
-b2:159	beharrlich	persistent				adj			
-b2:160	behüten	protect				v			
+b2:159	beharrlich	persistent				adj	DUP		b2:1068
+b2:160	behüten	safeguard				v	R2-SYN		oficiāli: safeguard interests, rights
 b2:161	Beihilfe	allowance • grant	an • a	allowances • grants	c	n	R1		
-b2:162	beiläufig	casual				adj			in passing = garām ejot
+b2:162	beiläufig	incidental				adj	R2-SYN		
 b2:163	beispiellos	unprecedented				adj			
 b2:164	Beistand	assistance			u	n	R2-SYN		
 b2:165	beistehen	assist				v	R2-SYN		
@@ -170,7 +170,7 @@ b2:167	beiwohnen	attend				v		USAGE	attend a meeting, bez „to”
 b2:168	beizen	etch • stain				v	R1		
 b2:169	bejahen	affirm				v			
 b2:170	bejahrt	elderly				adj			
-b2:171	bekennen	confess				v	R2-SYN		
+b2:171	bekennen	confess				v	DUP		b2:962
 b2:172	bekräftigen	reaffirm				v	R2-SYN		
 b2:173	Fußbodenbelag	floor covering	a	floor coverings	c	n			
 b2:174	Straßenbelag	road surface	a	road surfaces	c	n			
@@ -182,19 +182,19 @@ b2:179	beleben	revive				v
 b2:180	sich beleben	come to life				v	R3-EXPR	FORM	come – came – come
 b2:181	beleibt	stout				adj			
 b2:182	belichten	expose				v	HOM		foto: expose a film; pakļaut → aussetzen
-b2:183	Belieben	liking • wish	a • a	likings • wishes	c	n	R1		
-b2:184	belustigen	amuse				v			
-b2:185	sich bemächtigen	seize				v			
+b2:183	Belieben	liking • wish	a • a	likings • wishes	c	n	DUP		b1:2825
+b2:184	belustigen	amuse				v	DUP		b1:107
+b2:185	sich bemächtigen	seize				v	DUP		b1:788
 b2:186	Benennung	designation	a	designations	c	n			
 b2:187	Steuerberater	tax consultant	a	tax consultants	c	n			
 b2:188	berechtigen	entitle				v		USAGE	be entitled to
 b2:189	beredt	eloquent				adj			daiļrunīgs; talkative = pļāpīgs
 b2:190	bereichern	enrich				v			
 b2:191	Bergbau	mining			u	n			
-b2:192	bergen	rescue • harvest				v	R1		
+b2:192	bergen	rescue • harvest				v	DUP		a2:1160
 b2:193	Bergmann	miner	a	miners	c	n		PAIR	miner = kalnracis / minor = nepilngadīgais
-b2:194	Bergwerk	mine	a	mines	c	n			
-b2:195	bersten	crack • burst				v	R1	FORM	burst – burst – burst
+b2:194	Bergwerk	mine	a	mines	c	n	DUP		b1:1877
+b2:195	bersten	crack • burst				v	HOM	FORM	crack = plaisāt; burst = plīst (burst – burst – burst); krakšķēt → b1:1543
 b2:196	berufen	appoint				v			
 b2:197	sich berufen	refer to				v			
 b2:198	beruhen	be based on				v	R3-EXPR		
@@ -209,47 +209,47 @@ b2:206	beschwören	swear • implore				v	R1	FORM	swear – swore – sworn
 b2:207	besessen	obsessed • possessed				adj	R1	PAIR	obsessed with (ideju) / possessed by (dēmonu)
 b2:208	besiedeln	settle • populate				v	R1		
 b2:209	Besinnung	consciousness			u	n	DUP		tas pats, kas b2:236 Bewusstsein
-b2:210	bespielen	record				v			
+b2:210	bespielen	record				v	DUP		a2:150
 b2:211	Bestand	stock • inventory	a • an	stocks • inventories	c	n	R1		
-b2:212	beständig	constant				adj			
-b2:213	bestärken	strengthen • encourage				v	R1		
+b2:212	beständig	constant				adj	DUP		b1:2722
+b2:213	bestärken	strengthen • encourage				v	DUP		a2:131
 b2:214	bestechen	bribe				v			
-b2:215	bestechlich	corrupt				adj			
-b2:216	bestrahlen	irradiate • illuminate				v	R1		
-b2:217	bestreiten	dispute • cover				v	R1		cover the costs = segt izdevumus
+b2:215	bestechlich	corrupt				adj	DUP		b2:1199
+b2:216	bestrahlen	irradiate				v			
+b2:217	bestreiten	dispute				v			apstrīdēt; segt izdevumus = cover the costs
 b2:218	bestürzt	dismayed • bewildered				adj	R1		
 b2:219	sich betätigen	engage in • participate in				v	R1		
-b2:220	Betäubung	anaesthesia			u	n			
+b2:220	Betäubung	anaesthesia			u	n	DUP		b1:1960
 b2:221	beteuern	assert				v			
-b2:222	Betracht	consideration			u	n			take into consideration = ņemt vērā
-b2:223	sich betragen	behave				v			
+b2:222	Betracht	consideration			u	n	DUP		b2:720
+b2:223	sich betragen	behave				v	DUP		b1:341
 b2:224	Betriebsrat	works council	a	works councils	c	n			
 b2:225	Betrug	fraud • deceit			u	n	R1		
 b2:226	beurlauben	grant leave • suspend				v	R1		
 b2:227	Beute	loot • prey			u	n	R1		loot = laupījums; prey = medījums
-b2:228	Bewaffnung	armament			u	n			
+b2:228	Bewaffnung	armament			u	n	DUP		b1:183
 b2:229	sich bewähren	prove oneself				v	R3-EXPR		
 b2:230	bewährt	tried and tested				adj	R3-EXPR		
-b2:231	bewältigen	overcome • cope with				v	R1	FORM	overcome – overcame – overcome
+b2:231	bewältigen	overcome • cope with				v	DUP		b1:2958
 b2:232	bewandert	well-versed				adj			well-versed in
 b2:233	Bewässerung	irrigation			u	n			
-b2:234	Bewerbung	application	an	applications	c	n			
+b2:234	Bewerbung	job application	a	job applications	c	n	R2-SYN		pieteikums darbam ar visiem dokumentiem
 b2:235	bewilligen	grant				v			
 b2:236	Bewusstsein	consciousness			u	n		PAIR	consciousness = samaņa / conscience = sirdsapziņa
 b2:237	bezähmen	restrain				v	R2-SYN		
 b2:238	bezeugen	testify to				v			
-b2:239	Bezug	connection • cover	a • a	connections • covers	c	n	R1		cover = pārvalks
+b2:239	Bezug	relation	a	relations	c	n	R2-SYN		in relation to = attiecībā uz; pārvalks = cover (b1:1323)
 b2:240	bezüglich	regarding				prep			
-b2:241	bezwingen	conquer				v	R2-SYN		
-b2:242	biegsam	supple • flexible				adj	R1		
-b2:243	Biegung	bend	a	bends	c	n			
+b2:241	bezwingen	conquer				v	HOM		pārvarēt (bailes, kalnu); iekarot → b1:812
+b2:242	biegsam	supple				adj			arī flexible (b1:3477)
+b2:243	Biegung	curve	a	curves	c	n	R2-SYN		līks, izliekts; ceļa līkums = bend
 b2:244	bisweilen	at times				adv	R3-EXPR		
 b2:245	Bildhauer	sculptor	a	sculptors	c	n			
 b2:246	bildlich	figurative				adj			
-b2:247	Bildnis	portrait	a	portraits	c	n			
+b2:247	Bildnis	portrait	a	portraits	c	n	DUP		b1:2144
 b2:248	billigen	approve of				v			
-b2:249	Bindung	bond • binding	a • a	bonds • bindings	c	n	R1		ķīmiska / emocionāla saite; binding = slēpju stiprinājums
-b2:250	binnen	within				prep			
+b2:249	Bindung	bond	a	bonds	c	n			ķīmiska / emocionāla saite; slēpju stiprinājums = binding
+b2:250	binnen	within				prep	DUP		b1:1371
 b2:251	Binnenhandel	domestic trade			u	n			
 b2:252	Bienenwachs	beeswax			u	n			
 b2:253	Bienenstock	beehive	a	beehives	c	n			
@@ -263,7 +263,7 @@ b2:260	Blasorchester	wind orchestra	a	wind orchestras	c	n
 b2:261	Bleigehalt	lead content			u	n		USAGE	lead (svins) izrunā „led”
 b2:262	bleihaltig	containing lead				adj	R3-EXPR	USAGE	lead (svins) izrunā „led”
 b2:263	bleichen	bleach				v			
-b2:264	blenden	dazzle • deceive				v	R1		
+b2:264	blenden	dazzle				v			
 b2:265	Blindgänger	unexploded bomb • dud	an • a	unexploded bombs • duds	c	n	R1		
 b2:266	Blitzableiter	lightning conductor	a	lightning conductors	c	n		USAGE	lightning (zibens) – nejaukt ar lighting (apgaismojums)
 b2:267	Blitzlicht	flash	a	flashes	c	n			flashlight (ASV) = kabatas lukturītis
@@ -287,10 +287,10 @@ b2:284	Bootssteg	landing stage	a	landing stages	c	n
 b2:285	Bord	board			u	n	HOM		on board = uz klāja; overboard = pār bortu
 b2:286	Bordbuch	logbook	a	logbooks	c	n			
 b2:287	Börse	stock exchange	a	stock exchanges	c	n			
-b2:288	Borte	border • trim	a • a	borders • trims	c	n	R1		auduma apmale
-b2:289	Böschung	slope • embankment	a • an	slopes • embankments	c	n	R1		
+b2:288	Borte	trim	a	trims	c	n			auduma apmale; robeža = border (a2:603)
+b2:289	Böschung	slope • embankment	a • an	slopes • embankments	c	n	DUP		b1:52
 b2:290	Bote	messenger	a	messengers	c	n			
-b2:291	brach	fallow • uncultivated				adj	R1		
+b2:291	brach	fallow				adj			
 b2:292	Brandschaden	fire damage			u	n			
 b2:293	Brandstätte	scene of the fire	a	scenes of the fire	c	n			
 b2:294	Brandanschlag	arson attack	an	arson attacks	c	n			
@@ -302,7 +302,7 @@ b2:299	Brauerei	brewery	a	breweries	c	n
 b2:300	Braunkohle	brown coal			u	n			
 b2:301	Brettsegeln	windsurfing			u	n			
 b2:302	Briefbombe	letter bomb	a	letter bombs	c	n			
-b2:303	brillant	brilliant				adj			
+b2:303	brillant	brilliant				adj	HOM		lielisks; ģeniāls = b1:1059
 b2:304	brüten	brood				v			brood over = drūmi prātot
 b2:305	Buche	beech	a	beeches	c	n		PAIR	beech = dižskābardis / beach = pludmale
 b2:306	Buchführer	bookkeeper	a	bookkeepers	c	n			
@@ -317,9 +317,9 @@ b2:314	Bundesland	federal state	a	federal states	c	n
 b2:315	Bundesstaat	federation	a	federations	c	n			
 b2:316	Bundeswehr	German Armed Forces			pl	n		FORM	tikai daudzskaitlī
 b2:317	Bündnis	alliance	an	alliances	c	n			
-b2:318	Bürde	burden	a	burdens	c	n			
+b2:318	Bürde	burden	a	burdens	c	n	DUP		b1:1727
 b2:319	Bürge	guarantor	a	guarantors	c	n			
-b2:320	bürgen	vouch for • guarantee				v	R1		
+b2:320	bürgen	vouch for				v			garantēt = guarantee (b1:3487)
 b2:321	bürgerlich	civic • bourgeois				adj	R1		
 b2:322	Chaot	chaotic person	a	chaotic people	c	n			
 b2:323	chartern	charter				v			
@@ -339,71 +339,71 @@ b2:336	Dachs	badger	a	badgers	c	n
 b2:337	Dachziegel	roof tile	a	roof tiles	c	n			
 b2:338	Dahlie	dahlia	a	dahlias	c	n			
 b2:339	damalig	of that time				adj	R3-EXPR		
-b2:340	Damm	dam	a	dams	c	n			
+b2:340	Damm	dam	a	dams	c	n	DUP		b1:2729
 b2:341	dämmern	get dark • dawn				v	R1	FORM	get – got – got
 b2:342	Dämmerung	dusk • dawn			u	n	R1	PAIR	dusk = krēsla vakarā; dawn = rītausma
 b2:343	dampfen	steam				v			
 b2:344	dämpfen	muffle • steam				v	R1		muffle = klusināt; steam = tvaicēt
 b2:345	Dämpfer	damper	a	dampers	c	n			
 b2:346	Dampfheizung	steam heating			u	n			
-b2:347	darbieten	present				v			
-b2:348	Darbietung	performance	a	performances	c	n			
+b2:347	darbieten	present				v	DUP		b1:3606
+b2:348	Darbietung	performance	a	performances	c	n	DUP		b1:3165
 b2:349	darlegen	set out • explain				v	R1	FORM	set – set – set
 b2:350	Darlehen	loan	a	loans	c	n			
 b2:351	Darm	intestine	an	intestines	c	n			
 b2:352	Darminfektion	intestinal infection	an	intestinal infections	c	n			
 b2:353	Darstellung	portrayal • account	a • an	portrayals • accounts	c	n	R1		
-b2:354	Dasein	existence			u	n			
+b2:354	Dasein	existence			u	n	DUP		b1:565
 b2:355	dasjenige	the one				pron	DUP		tas pats, kas b2:381 derjenige
 b2:356	Datei	file	a	files	c	n			
-b2:357	Datenspeicher	data storage • memory			u	n	R1		
+b2:357	Datenspeicher	data storage			u	n			datora atmiņa = memory (a2:421)
 b2:358	Datenträger	storage medium	a	storage media	c	n		FORM	medium – media
 b2:359	Dattel	date	a	dates	c	n	HOM		datele; arī datums (a1:131)
 b2:360	Daune	down			u	n	HOM		dūnas; arī „lejup”
 b2:361	Dealer	drug dealer	a	drug dealers	c	n			
 b2:362	Debatte	debate	a	debates	c	n			
 b2:363	Deck	deck	a	decks	c	n			
-b2:364	Defekt	defect • fault	a • a	defects • faults	c	n	R1		
+b2:364	Defekt	defect	a	defects	c	n			
 b2:365	Defizit	deficit • shortage	a • a	deficits • shortages	c	n	R1		
 b2:366	dehnbar	elastic • stretchy				adj	R1		
-b2:367	dehnen	stretch				v			
+b2:367	dehnen	stretch				v	DUP		b1:2664
 b2:368	deinerseits	on your part				adv	R3-EXPR		
-b2:369	deinetwegen	because of you • for your sake				adv	R3-EXPR		
-b2:370	Deklaration	declaration	a	declarations	c	n			
+b2:369	deinetwegen	for your sake				adv	R3-EXPR		tevis dēļ (tavā labā); arī because of you (b1:840)
+b2:370	Deklaration	declaration	a	declarations	c	n	DUP		b1:795
 b2:371	Delegierte	delegate	a	delegates	c	n			
-b2:372	delikat	delicate • delicious				adj	R1		
-b2:373	Delikt	offence	an	offences	c	n	R2-SYN		
-b2:374	dementieren	deny				v		FORM	deny – denied – denied
-b2:375	Demission	resignation	a	resignations	c	n			
+b2:372	delikat	delicate • delicious				adj	DUP		b2:2785; a1:361
+b2:373	Delikt	offence	an	offences	c	n	DUP		b1:3061
+b2:374	dementieren	deny				v	DUP		b2:1243
+b2:375	Demission	resignation	a	resignations	c	n	DUP		b2:1532
 b2:376	demütigen	humiliate				v			
 b2:377	denkbar	conceivable				adj			
 b2:378	deplatziert	out of place				adj	R3-EXPR		
 b2:379	deponieren	deposit				v			
 b2:380	derartig	such				adj		USAGE	such a thing, such people
 b2:381	derjenige	the one				pron	R3-EXPR		the one who / the one that
-b2:382	deuten	interpret • point to				v	R1		
+b2:382	deuten	interpret • point to				v	DUP		a2:112
 b2:383	Deutung	interpretation	an	interpretations	c	n			
 b2:384	Devisen	foreign currency			u	n			
 b2:385	Devisenbörse	foreign exchange market	a	foreign exchange markets	c	n			
-b2:386	Devisenkurs	exchange rate	an	exchange rates	c	n			
-b2:387	Dezernat	squad	a	squads	c	n			policijas nodaļa, piem., drugs squad
+b2:386	Devisenkurs	exchange rate	an	exchange rates	c	n	DUP		b1:3207
+b2:387	Dezernat	squad	a	squads	c	n	HOM		policijas nodaļa, piem., drugs squad; sastāvs, vienība → b1:1444
 b2:388	Morddezernat	murder squad	a	murder squads	c	n			
-b2:389	Dia	slide	a	slides	c	n			
+b2:389	Dia	slide	a	slides	c	n	HOM		diapozitīvs; slidkalniņš → b1:2367
 b2:390	Diagnose	diagnosis	a	diagnoses	c	n		FORM	diagnosis – diagnoses
-b2:391	Dialekt	dialect	a	dialects	c	n			
+b2:391	Dialekt	dialect	a	dialects	c	n	DUP		b1:1925
 b2:392	Diätkost	dietetic food			u	n			
 b2:393	dichten	write poetry				v	R3-EXPR	FORM	write – wrote – written
-b2:394	Dichtung	poetry			u	n			
+b2:394	Dichtung	poetry			u	n	DUP		b1:2130
 b2:395	Dickicht	thicket	a	thickets	c	n			
-b2:396	dickköpfig	obstinate				adj	R2-SYN		
+b2:396	dickköpfig	pig-headed				adj	R2-SYN		nedaudz noniecinoši
 b2:397	diejenige	the one				pron	DUP		tas pats, kas b2:381 derjenige
 b2:398	Diele	floorboard • hall	a • a	floorboards • halls	c	n	R1		hall = priekštelpa; arī zāle
 b2:399	diensthabend	on duty				adj	R3-EXPR		
-b2:400	dienstlich	official				adj			
+b2:400	dienstlich	official				adj	DUP		b1:2017
 b2:401	diesseits	on this side of				prep	R3-EXPR		
-b2:402	dingen	hire				v			
-b2:403	Direktion	management			u	n			
-b2:404	Dirigent	conductor	a	conductors	c	n		USAGE	diriģents; arī konduktors
+b2:402	dingen	hire				v	DUP		b2:2466
+b2:403	Direktion	management			u	n	DUP		a2:880
+b2:404	Dirigent	conductor	a	conductors	c	n	HOM	USAGE	orķestra diriģents; konduktors = b1:2403
 b2:405	Diskette	floppy disk	a	floppy disks	c	n			
 b2:406	diskret	discreet				adj		PAIR	discreet = diskrēts / discrete = atsevišķs
 b2:407	Diskuswerfen	discus throwing			u	n			
@@ -412,16 +412,16 @@ b2:409	Dividende	dividend	a	dividends	c	n
 b2:410	Dock	dock	a	docks	c	n			
 b2:411	Dohle	jackdaw	a	jackdaws	c	n			
 b2:412	Dom	cathedral	a	cathedrals	c	n		FALSE	dome = kupols
-b2:413	donnern	thunder • rumble				v	R1		
+b2:413	donnern	thunder				v			
 b2:414	dopen	dope				v			
 b2:415	Doping	doping			u	n			viela: performance-enhancing drug
 b2:416	doppelsinnig	ambiguous				adj			
 b2:417	Doppelzentner	quintal	a	quintals	c	n			100 kg; reti lietots vārds
 b2:418	Dorn	thorn	a	thorns	c	n			
 b2:419	dornig	thorny				adj			
-b2:420	dörren	dry				v		FORM	dry – dried – dried
+b2:420	dörren	dry				v	DUP		a2:1471
 b2:421	Dörrgemüse	dried vegetables			pl	n			
-b2:422	Dörrobst	dried fruit			u	n			
+b2:422	Dörrobst	dried fruit			u	n	DUP		b1:232
 b2:423	Dorsch	cod	a	cod	c	n		FORM	daudzskaitlis: cod
 b2:424	Dosenfleisch	tinned meat			u	n			
 b2:425	Dosenmilch	condensed milk			u	n			
@@ -430,22 +430,22 @@ b2:427	Dosis	dose	a	doses	c	n
 b2:428	Dotterblume	marsh marigold	a	marsh marigolds	c	n			
 b2:429	Dragee	dragée	a	dragées	c	n			
 b2:430	drahtlos	wireless				adj			
-b2:431	Drahtseilbahn	cable railway	a	cable railways	c	n			
+b2:431	Drahtseilbahn	cable railway	a	cable railways	c	n	DUP		b1:2586
 b2:432	Dramatiker	dramatist • playwright	a • a	dramatists • playwrights	c	n	R1		
-b2:433	Drang	urge • drive	an • a	urges • drives	c	n	R1		
-b2:434	drängen	push • urge				v	R1		
-b2:435	Dreck	dirt • mud			u	n	R1		
-b2:436	Dreharbeiten	filming			u	n			
+b2:433	Drang	urge • drive	an • a	urges • drives	c	n	DUP		b1:2917
+b2:434	drängen	urge				v			urge sb to do sth
+b2:435	Dreck	filth			u	n	R2-SYN		dubļi = mud (b1:2449)
+b2:436	Dreharbeiten	filming			u	n	DUP		b1:895
 b2:437	Drehbank	lathe	a	lathes	c	n			
 b2:438	Drehbleistift	propelling pencil	a	propelling pencils	c	n			
-b2:439	Drehung	rotation • revolution	a • a	rotations • revolutions	c	n	R1		
+b2:439	Drehung	rotation	a	rotations	c	n			viens apgrieziens arī revolution
 b2:440	Dreisprung	triple jump			u	n			
-b2:441	dreschen	thresh • beat				v	R1	FORM	beat – beat – beaten; beat egg whites
+b2:441	dreschen	thresh				v			
 b2:442	Dressman	male model	a	male models	c	n			
 b2:443	dringen	penetrate • insist on				v	R1		
 b2:444	Drogensucht	drug addiction			u	n			
 b2:445	Drohung	threat	a	threats	c	n			
 b2:446	Drops	fruit drop	a	fruit drops	c	n			
 b2:447	Drossel	thrush	a	thrushes	c	n			
-b2:448	drosseln	throttle • stifle				v	R1		
+b2:448	drosseln	throttle				v			
 b2:449	Nadeldrucker	dot-matrix printer	a	dot-matrix printers	c	n			

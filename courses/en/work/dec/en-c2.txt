@@ -4,17 +4,17 @@ c2:2|validity|u|||argumenta, pamatojuma pamatotība
 c2:3|unequivocal|adj
 c2:4|interaction|c
 c2:5|illustrate|v
-c2:6|conclusion|c
-c2:7|duty of care|c
+c2:6|conclusion|c|HOM||secinājums; noslēgums → b1:73
+c2:7|duty of care|c|DUP||b2:1659
 c2:8|initial letter|c
 c2:9|quotation mark|c|||parasti daudzskaitlī; GB arī inverted commas
-c2:10|final exam|c
+c2:10|final exam|c|DUP||b1:56
 c2:11|work permit|c
 c2:12|participant card|c|||? salikums avotos nav apstiprināts
 c2:13|battery-powered|adj
 c2:14|supervise|v
 c2:15|living conditions|pl
-c2:16|consulting room|c|||LV „ārsta kabinets”; PONS vācu vārdam: treatment room
+c2:16|treatment room|c|R2-SYN
 c2:17|for example|adv|R3-EXPR
 c2:18|membership fee|c
 c2:19|notify|v|||notify someone of something
@@ -22,16 +22,16 @@ c2:20|petrol voucher|c|||? caurspīdīgs salikums, avotos nav
 c2:21|petrol can|c
 c2:22|petrol consumption|u|||PONS: fuel consumption (degvielas patēriņš)
 c2:23|convenience|u|R2-SYN||ērtība, izdevīgums; comfort = komforts
-c2:24|take into account|v|R3-EXPR|FORM|take – took – taken
+c2:24|take into account|v|DUP||a2:210
 c2:25|vocational training|u
 c2:26|inkjet printer|c
 c2:27|unit of weight|c
-c2:28|basic knowledge|u||USAGE|knowledge nav daudzskaitļa
+c2:28|basic knowledge|u|DUP||b1:1157
 c2:29|come to meet • accommodate|v|R1|FORM|come – came – come; accommodate = piekāpties, izpalīdzēt
 c2:30|second-hand car|c
-c2:31|birth certificate|c
+c2:31|birth certificate|c|DUP||c1:67
 c2:32|payslip|c
-c2:33|pay rise|c
+c2:33|salary increase|c|R2-SYN||
 c2:34|concussion|c|||GB bieži neskaitāms: suffer concussion
 c2:35|left-luggage office|c
 c2:36|managing director|c
@@ -46,9 +46,9 @@ c2:44|disaster relief service|c
 c2:45|reimbursement of expenses|u
 c2:46|cost increase|c|||? caurspīdīgs salikums, avotos nav
 c2:47|health insurance|u
-c2:48|symptom|c|||slimības simptoms
+c2:48|symptom|c|DUP||b1:2826
 c2:49|disease carrier|c|||carrier = pārnēsātājs
-c2:50|kindness|u
+c2:50|kindness|u|DUP||b2:1047
 c2:51|air pollution|u
 c2:52|pneumonia|u||USAGE|p sākumā neizrunā
 c2:53|fog light|c|||GB arī fog lamp
@@ -66,9 +66,9 @@ c2:64|tram driver|c
 c2:65|tram line|c
 c2:66|flyover|c
 c2:67|pedestrian subway|c||FALSE|GB subway = gājēju tunelis, ASV subway = metro
-c2:68|responsible|adj|||responsible for something
+c2:68|responsible|adj|DUP||b1:3780
 c2:69|road accident|c
-c2:70|publish|v
+c2:70|publish|v|DUP||b1:1247
 c2:71|worsen|v|||worsen something; pasliktināties → deteriorate
 c2:72|deteriorate|v|R2-SYN||sarunvalodā get worse
 c2:73|job interview|c
@@ -76,7 +76,7 @@ c2:74|weather forecast|c
 c2:75|windscreen|c
 c2:76|sight|c|HOM||apskates vieta; parasti daudzskaitlī: see the sights
 c2:77|adventure story|c
-c2:78|parliament|c
+c2:78|parliament|c|DUP||c1:118
 c2:79|residence permit|c
 c2:80|exchange of ideas|c
 c2:81|disability card|c|||tā ES dokumenta nosaukumā: European Disability Card
@@ -84,17 +84,17 @@ c2:82|housing cooperative|c
 c2:83|unemployment benefit|u
 c2:84|educational grant|c
 c2:85|management consultant|c
-c2:86|reporter • correspondent|c|R1
+c2:86|reporter • correspondent|c|DUP||b1:2292
 c2:87|job title|c
 c2:88|occupation regime|c
-c2:89|occupying army|c|||PONS: Besatzungsarmee
+c2:89|occupying army|c|DUP||b2:200
 c2:90|population density|u
 c2:91|photojournalist|c
 c2:92|economic bloc|c||PAIR|bloc valstu bloks / block kvartāls, kluce
 c2:93|economic blockade|c|||? caurspīdīgs salikums, avotos nav
 c2:94|blood transfusion|c
 c2:95|computer simulation|c
-c2:96|computer science|u
+c2:96|computer science|u|DUP||b1:1361
 c2:97|information deficit|c
 c2:98|offence against public morals|c|||? pēc LV nozīmes; dsk. offences; vācu juridiski: sexual offence
 c2:99|drug squad|c
@@ -115,7 +115,7 @@ c2:113|determination|u
 c2:114|developing country|c
 c2:115|snack bar|c
 c2:116|government statement|c
-c2:117|achievement|c
+c2:117|accomplishment|c|R2-SYN
 c2:118|adult education|u
 c2:119|parachuting|u
 c2:120|peace terms|pl|||? salikums avotos nav apstiprināts
@@ -137,7 +137,7 @@ c2:135|working group|c
 c2:136|village community|c
 c2:137|research group|c
 c2:138|overhaul|c
-c2:139|general meeting|c
+c2:139|general meeting|c|DUP||c1:383
 c2:140|cooperative|c
 c2:141|sense of justice|u
 c2:142|arbitration tribunal|c
@@ -148,9 +148,9 @@ c2:146|speed limit|c
 c2:147|speed check|c
 c2:148|speed measurement|c
 c2:149|speeding|u
-c2:150|social|adj
+c2:150|societal|adj|R2-SYN||par sabiedrību kopumā; social = a2:1338
 c2:151|social order|c
-c2:152|bill|c|HOM||likumprojekts; bill arī = rēķins
+c2:152|bill|c|DUP||c1:302
 c2:153|legislative power|u
 c2:154|union dues|pl
 c2:155|union member|c
@@ -159,10 +159,10 @@ c2:157|summit conference|c
 c2:158|equal rights|pl
 c2:159|staple food|c
 c2:160|trade agreement|c
-c2:161|household|c
+c2:161|household|c|DUP||b1:1214
 c2:162|budget committee|c|||? caurspīdīgs salikums, avotos nav
 c2:163|heart transplant|c
-c2:164|legacy|c|R2-SYN||arī pārnestā nozīmē; inheritance = mantojums (nauda, manta)
+c2:164|legacy|c|DUP||b2:1904
 c2:165|cabinet decision|c
 c2:166|cabinet member|c|||GB ministrs arī cabinet minister
 c2:167|coalition partner|c
@@ -176,7 +176,7 @@ c2:174|team competition|c|||? caurspīdīgs salikums, avotos nav
 c2:175|market economy|c
 c2:176|differences of opinion|pl
 c2:177|championship match|c|||? caurspīdīgs salikums, avotos nav
-c2:178|humane|adj||PAIR|humane cilvēcīgs / human cilvēka
+c2:178|humane|adj|DUP||b1:1867
 c2:179|minority government|c
 c2:180|maternity leave|u
 c2:181|second job • sideline|c|R1
@@ -193,8 +193,8 @@ c2:191|written complaint|c|||? caurspīdīgs salikums, avotos nav
 c2:192|termination of pregnancy|c|R2-SYN||medicīnisks nosaukums; ikdienā abortion
 c2:193|right to self-determination|u|||the right to self-determination
 c2:194|survival instinct|c|DUP||c2:170
-c2:195|self-defence|u
-c2:196|nationality|c||FALSE|pavalstniecība, ne tikai tautība; arī citizenship
+c2:195|self-defence|u|DUP||b2:1388
+c2:196|citizenship|u|R2-SYN||pavalstniecība; nationality = a2:997
 c2:197|tax relief|u
 c2:198|penal code|c
 c2:199|subsidiary|c
@@ -208,8 +208,8 @@ c2:206|as a basis|adv|R3-EXPR
 c2:207|in favour of|prep|R3-EXPR
 c2:208|able|adj|||be able to do something
 c2:209|able|adj|DUP||c2:208
-c2:210|in working order|adj|R3-EXPR
+c2:210|in good condition|adj|R2-SYN||kārtībā, labā stāvoklī; darbojošs = in working order (b1:1382)
 c2:211|in working order|adj|DUP||c2:210
 c2:212|to what extent|adv|R3-EXPR
-c2:213|how far|adv|R3-EXPR||PONS: inwieweit; tas pats, kas to what extent
-c2:214|expert|c
+c2:213|to what extent|adv|DUP||c2:212
+c2:214|expert|c|DUP||b1:846

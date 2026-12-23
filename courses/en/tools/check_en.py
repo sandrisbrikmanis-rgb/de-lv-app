@@ -71,8 +71,13 @@ for i,r in rows.items():
     if r['rule']!='DUP':
         for w in ws: by[(w,r['pos'])].append((i,r))
     elif not r['note']: E.append('DUP bez norādes '+k)
+if not PART:
+    for i,r in rows.items():
+        if r['rule']=='DUP':
+            for q in re.findall(r'[abc][12]:\d+',r['note'])[:1] or ['?']:
+                if q not in rows or rows[q]['rule'] in('DUP','R3-SKIP'): E.append(f'DUP norāda uz izlaistu: {i} → {q}')
 for w,v in by.items():
-    if len(v)>1 and any(r['rule']!='HOM' for _,r in v): (W if any(' • ' in r['en'] for _,r in v) else E).append(f"dublikāts bez HOM/DUP: {w[0]} ← "+', '.join(f"{i} {r['de']} [{r['rule']}]" for i,r in v))
+    if len(v)>1 and any(r['rule']!='HOM' for _,r in v): (W if sum(' • ' not in r['en'] for _,r in v if r['rule']!='HOM')<2 else E).append(f"dublikāts bez HOM/DUP: {w[0]} ← "+', '.join(f"{i} {r['de']} [{r['rule']}]" for i,r in v))
 live=[r for r in rows.values() if r['rule'] not in('DUP','R3-SKIP')]
 print('rindas',len(rows),'kursā paliek',len(live),dict(collections.Counter(r['rule'] for r in rows.values())),dict(collections.Counter(r['card'] for r in live)),'US',len(U))
 print('KĻŪDAS',len(E));print('\n'.join(E));print('PĀRSKATĪT',len(W));print('\n'.join(W)); sys.exit(bool(E))

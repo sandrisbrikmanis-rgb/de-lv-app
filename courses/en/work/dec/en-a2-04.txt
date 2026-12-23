@@ -4,13 +4,13 @@ a2:1352|spider|c
 a2:1353|pencil sharpener|c
 a2:1354|sport|u
 a2:1355|type of sport|c|R3-EXPR
-a2:1356|athlete|c||USAGE|GB athlete bieži = vieglatlēts
+a2:1356|athlete|c|HOM|USAGE|sportists; GB athlete bieži = vieglatlēts → b1:1753
 a2:1357|jump|v
 a2:1358|rinse|v
 a2:1359|state|c|DUP||tas pats, kas a1:697 Staat
 a2:1360|stadium|c
 a2:1361|start|c
-a2:1362|take off|v|R2-SYN|FORM|take – took – taken; par lidmašīnu; sacensībās: start
+a2:1362|take off|v|HOM|FORM|take – took – taken; par lidmašīnu: pacelties; sacensībās: start; novilkt = a2:169
 a2:1363|station|c
 a2:1364|take place|v|R3-EXPR|FORM|take – took – taken
 a2:1365|traffic jam|c
@@ -27,7 +27,7 @@ a2:1375|steal|v||FORM|steal – stole – stolen
 a2:1376|climb • rise|v|R1|FORM|rise – rose – risen
 a2:1377|stone|c
 a2:1378|spot|c|R2-SYN|PAIR|place / spot: spot = konkrēta vieta
-a2:1379|stamp|c
+a2:1379|stamp|c|HOM||zīmogs; pastmarka = a2:291
 a2:1380|die|v||FORM|die – died – died; dying (ar y)
 a2:1381|steer|v||PAIR|steer = stūrēt; vadīt auto = drive
 a2:1382|boot|c
@@ -59,7 +59,7 @@ a2:1407|sum|c
 a2:1408|sweater|c|R2-SYN||džemperis: jumper → a1:485
 a2:1409|system|c
 a2:1410|tobacco|u
-a2:1411|table|c|HOM||tabula; galds → a1:599
+a2:1411|table|c|HOM||tabula; galds = a1:599
 a2:1412|tray|c||FALSE|Tablett = tray; tablet = tablete
 a2:1413|tablet|c|HOM||tablete; planšetdators → a2:1731
 a2:1414|blackboard • plaque|c|R1
@@ -77,9 +77,9 @@ a2:1425|taxi rank|c
 a2:1426|technology|u
 a2:1427|tea bag|c
 a2:1428|teapot|c
-a2:1429|part • component|c|R1
+a2:1429|part|c
 a2:1430|share • divide|v|R1|PAIR|share = dalīties; divide = sadalīt
-a2:1431|phone call|c
+a2:1431|telephone conversation|c|R2-SYN||
 a2:1432|temperature|c
 a2:1433|tennis court|c
 a2:1434|tennis racket|c
@@ -89,7 +89,7 @@ a2:1437|theatre|c
 a2:1438|topic|c
 a2:1439|thermometer|c
 a2:1440|ticket|c|DUP||tas pats, kas a1:733 Fahrkarte
-a2:1441|deep • low|adj|R1
+a2:1441|deep|adj|||zems = low
 a2:1442|ink|u
 a2:1443|carpenter|c
 a2:1444|table tennis|u
@@ -115,7 +115,7 @@ a2:1463|grape juice|u
 a2:1464|dream|c
 a2:1465|dream|v||FORM|dreamed vai dreamt
 a2:1466|sad|adj
-a2:1467|meet|v||FORM|meet – met – met
+a2:1467|meet|v|DUP||a2:1300
 a2:1468|meeting point|c
 a2:1469|trick|c
 a2:1470|dry|adj|HOM
@@ -138,18 +138,18 @@ a2:1486|left • remaining|adj|R1
 a2:1487|exercise • practice|c|R1
 a2:1488|shore • bank|c|R1|PAIR|jūras, ezera: shore; upes: bank
 a2:1489|hug|v
-a2:1490|for free • in vain|adv|R1
+a2:1490|in vain|adv|R3-EXPR||veltīgi; bez maksas = for free
 a2:1491|change trains|v|R3-EXPR||arī change buses; īsāk: change
 a2:1492|exchange|v
 a2:1493|move house|v|R3-EXPR
 a2:1494|unpleasant|adj
 a2:1495|unknown|adj
 a2:1496|accident|c
-a2:1497|roughly|adv|R2-SYN
+a2:1497|roughly|adv|DUP||a2:439
 a2:1498|university|c||USAGE|a university (ne an)
 a2:1499|impossible|adj
-a2:1500|lesson|c
-a2:1501|teach|v||FORM|teach – taught – taught
+a2:1500|lesson|c|HOM||nodarbība, mācību stunda; (dzīves) mācība = b2:2315
+a2:1501|teach|v|DUP||a2:874
 a2:1502|difference|c
 a2:1503|sign|v
 a2:1504|signature|c
@@ -168,14 +168,14 @@ a2:1516|traffic lights|pl||FORM|parasti daudzskaitlī
 a2:1517|means of transport|c|R3-EXPR|FORM|daudzskaitlis tāds pats
 a2:1518|demand|v
 a2:1519|leave|v|HOM|FORM|leave – left – left; atstāt, ļaut → a1:356
-a2:1520|miss|v||USAGE|miss the bus = nokavēt autobusu
+a2:1520|miss|v|HOM|USAGE|nokavēt: miss the bus; ilgoties = b1:3718, netrāpīt = b2:2638
 a2:1521|crazy|adj
 a2:1522|various|adj
 a2:1523|disappear|v
 a2:1524|promise|c
 a2:1525|hide|v||FORM|hide – hid – hidden
 a2:1526|video|c
-a2:1527|quarter|c
+a2:1527|quarter|c|HOM||ceturtdaļa; gada ceturksnis → b1:2191
 a2:1528|business card|c
 a2:1529|visa|c
 a2:1530|vitamin|c
@@ -189,13 +189,13 @@ a2:1537|read aloud|v|R3-EXPR|FORM|read – read – read
 a2:1538|late morning|c|R2-SYN||? PONS: morning; precizēts, jo morning = Morgen (a1:418)
 a2:1539|at the front|adv|R3-EXPR
 a2:1540|suggestion|c
-a2:1541|careful|adj
+a2:1541|careful|adj|HOM||piesardzīgs; rūpīgs → b1:2653
 a2:1542|introduce|v||USAGE|introduce sb to sb
 a2:1543|advantage|c
 a2:1544|forward|adv
 a2:1545|scales|pl||FORM|svari – daudzskaitlī
 a2:1546|awake|adj
-a2:1547|grow|v||FORM|grow – grew – grown
+a2:1547|grow|v|HOM|FORM|augt; audzēt → b1:18; grow – grew – grown
 a2:1548|carriage|c|R2-SYN||vagons; automašīna: car → a1:63
 a2:1549|choose|v||FORM|choose – chose – chosen
 a2:1550|true|adj
@@ -207,10 +207,10 @@ a2:1555|goods|pl||FORM|tikai daudzskaitlī
 a2:1556|warmth|u
 a2:1557|warn|v
 a2:1558|washbasin|c
-a2:1559|laundry|u
+a2:1559|laundry|u|HOM||veļa (neskaitāms); veļas mazgātava → b1:3196
 a2:1560|washing machine|c
 a2:1561|watermelon|c
-a2:1562|change|v
+a2:1562|change|v|DUP||a2:35
 a2:1563|wake|v||FORM|wake – woke – woken; arī wake up
 a2:1564|alarm clock|c
 a2:1565|way • path|c|DUP||tas pats, kas a1:647 Weg
@@ -253,12 +253,12 @@ a2:1601|circus|c
 a2:1602|plait|c
 a2:1603|be closed|v|R3-EXPR
 a2:1604|prepare food|v|R3-EXPR
-a2:1605|cover|v
+a2:1605|cover up|v|R2-SYN||apsegt pilnībā
 a2:1606|satisfied|adj||USAGE|satisfied with
 a2:1607|home|u
 a2:1608|listen to|v|R2-SYN|PAIR|hear = dzirdēt; listen to = klausīties
 a2:1609|future|c||USAGE|in the future
-a2:1610|finally • last|adv|R1
+a2:1610|last|adv|||pēdējoreiz; beidzot = finally (a2:1229)
 a2:1611|to begin with|adv|R3-EXPR
 a2:1612|put on weight|v|R3-EXPR|FORM|put – put – put
 a2:1613|tongue|c
@@ -283,7 +283,7 @@ a2:1631|still • yet|adv|DUP||tas pats, kas a1:451 noch
 a2:1632|not until|adv|R3-EXPR
 a2:1633|only|adv|DUP||tas pats, kas a1:456 nur
 a2:1634|above • across|prep|R1||over → a1:608
-a2:1635|inside|adv
+a2:1635|inside|adv|DUP||a2:357
 a2:1636|straight away • the same|adv|DUP||tas pats, kas a1:243 gleich
 a2:1637|also|adv|DUP||tas pats, kas a1:48 auch
 a2:1638|hunch|c
@@ -293,9 +293,9 @@ a2:1641|working day|c
 a2:1642|exciting|adj
 a2:1643|education|u|||arodam: training → a2:1459
 a2:1644|spend|v|HOM|FORM|spend – spent – spent; naudu; laiku → a2:1511
-a2:1645|go out|v||FORM|go – went – gone
+a2:1645|go out|v|HOM|FORM|go – went – gone; iziet; izdzist → b2:688
 a2:1646|unpack|v
-a2:1647|rest|v
+a2:1647|rest|v|DUP||a2:1291
 a2:1648|apprentice|c
 a2:1649|except|prep
 a2:1650|babysitter|c
@@ -304,14 +304,14 @@ a2:1652|building site|c
 a2:1653|answer|v|DUP||tas pats, kas a1:36 antworten
 a2:1654|finish|v
 a2:1655|blog|c
-a2:1656|stupid|adj
+a2:1656|stupid|adj|DUP||a2:362
 a2:1657|book|v|HOM||rezervēt; grāmata → a1:116
 a2:1658|chat|v
-a2:1659|club|c
+a2:1659|club|c|DUP||a2:819
 a2:1660|on Tuesdays|adv|R3-EXPR
 a2:1661|discuss|v||USAGE|discuss sth, bez „about”
 a2:1662|on Thursdays|adv|R3-EXPR
-a2:1663|spouse|c||USAGE|oficiāls vārds; sarunā husband / wife
+a2:1663|spouse|c|DUP||b2:912
 a2:1664|discount|c
 a2:1665|Europe|np
 a2:1666|timetable|c
@@ -329,34 +329,34 @@ a2:1677|craftsman|c||FORM|daudzskaitlis: craftsmen
 a2:1678|hopefully|adv
 a2:1679|knowledge|u||FORM|nav daudzskaitļa
 a2:1680|strange|adj
-a2:1681|check|v||FALSE|control = vadīt, ne pārbaudīt
+a2:1681|inspect|v|R2-SYN||oficiāli pārbaudīt; control = vadīt, ne pārbaudīt
 a2:1682|concert|c
 a2:1683|nurse|c
 a2:1684|detective film|c|||? PONS: detective novel, thriller
 a2:1685|laptop|c
 a2:1686|be sorry|v|R3-EXPR
-a2:1687|link|c
+a2:1687|link|c|HOM||saite (internetā); ķēdes posms → b1:1500
 a2:1688|Luxembourg|np
 a2:1689|Luxembourger|c
 a2:1690|Luxembourgish|adj|||? PONS: Luxembourgian; Luxembourgish rakstība pārbaudīta
 a2:1691|mechanic|c
 a2:1692|on Wednesdays|adv|R3-EXPR
 a2:1693|on Mondays|adv|R3-EXPR
-a2:1694|scooter|c
+a2:1694|motor scooter|c|R2-SYN||
 a2:1695|name|c
 a2:1696|next door|adv|R3-EXPR
 a2:1697|noodle|c||USAGE|parasti daudzskaitlī; itāļu: pasta
-a2:1698|next|adj
+a2:1698|next|adj|DUP||a2:984
 a2:1699|online|adv
 a2:1700|plan|v
 a2:1701|police officer|c
-a2:1702|poster|c
+a2:1702|poster|c|DUP||a2:1088
 a2:1703|inexpensive|adj
 a2:1704|product|c
 a2:1705|project|c
 a2:1706|quiz|c||FORM|daudzskaitlis: quizzes
 a2:1707|radio|c
-a2:1708|out|adv
+a2:1708|out|adv|DUP||a2:652
 a2:1709|dry cleaner's|c
 a2:1710|renovate|v
 a2:1711|recipe • prescription|c|R1|FALSE|ēdiena: recipe; ārsta: prescription; receipt = čeks
@@ -371,7 +371,7 @@ a2:1719|sporty|adj
 a2:1720|sports ground|c
 a2:1721|street map|c
 a2:1722|star|c|HOM||slavenība; debess zvaigzne → a1:577
-a2:1723|floor|c||USAGE|GB first floor = 2. stāvs
+a2:1723|storey|c|R2-SYN|USAGE|storey – storeys; a three-storey house; kurā stāvā: on the … floor
 a2:1724|stressful|adj
 a2:1725|super|adj
 a2:1726|supermarket|c
@@ -383,14 +383,14 @@ a2:1731|tablet|c|HOM||planšetdators; tablete → a2:1413
 a2:1732|pocket money|u
 a2:1733|team|c
 a2:1734|technician|c
-a2:1735|tip|c
+a2:1735|tip|c|HOM||padoms; smaile = b1:2686, dzeramnauda = b1:3691
 a2:1736|typical|adj||USAGE|typical of
 a2:1737|move|c
 a2:1738|delay|c
 a2:1739|four times|adv|R3-EXPR
 a2:1740|beforehand|adv
 a2:1741|at the front|adv|DUP||tas pats, kas a2:1539 vorn[e]
-a2:1742|at least|adv|R3-EXPR
+a2:1742|at least|adv|DUP||a2:941
 a2:1743|winter|c
 a2:1744|really|adv
 a2:1745|joke|c
@@ -407,7 +407,7 @@ a2:1755|show|v||FORM|show – showed – shown
 a2:1756|magazine|c||FALSE|magazine = žurnāls, ne veikals
 a2:1757|tent|c
 a2:1758|centre|c
-a2:1759|note|c
+a2:1759|note|c|DUP||a2:1021
 a2:1760|Austria|np
 a2:1761|Austrian|c|HOM
 a2:1762|Austrian|adj|HOM

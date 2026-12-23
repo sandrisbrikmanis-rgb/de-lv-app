@@ -1,29 +1,29 @@
 id	de	en	en_article	en_plural	en_count	pos	rule	card	note
 a2:450	Fahrgast	passenger	a	passengers	c	n			
 a2:451	Fahrkartenautomat	ticket machine	a	ticket machines	c	n			
-a2:452	Fahrt	journey	a	journeys	c	n		PAIR	journey = brauciens; trip = izbraukums (a1:707); travel – neskaitāms
+a2:452	Fahrt	trip	a	trips	c	n	HOM	PAIR	brauciens, reiss; ekskursija → a1:707; ceļojums = journey (a2:1145)
 a2:453	Fahrtreppe	escalator	an	escalators	c	n			
 a2:454	Fahrzeug	vehicle	a	vehicles	c	n			
 a2:455	Fall	case	a	cases	c	n			
 a2:456	fallen	fall				v		FORM	fall – fell – fallen
 a2:457	falten	fold				v			
 a2:458	Familienstand	marital status			u	n			
-a2:459	Fan	fan	a	fans	c	n			
+a2:459	Fan	fan	a	fans	c	n	HOM		līdzjutējs; vēdeklis → a2:445
 a2:460	fangen	catch				v		FORM	catch – caught – caught
 a2:461	färben	dye				v	R2-SYN	PAIR	dye = krāsot matus, audumu; paint = krāsot ar krāsu (a1:391)
-a2:462	Farbstift	coloured pencil	a	coloured pencils	c	n			
+a2:462	Farbstift	coloured pencil	a	coloured pencils	c	n	DUP		a2:301
 a2:463	Farm	farm	a	farms	c	n			
 a2:464	Faust	fist	a	fists	c	n			
-a2:465	Federball	badminton			u	n			
+a2:465	Federball	badminton			u	n	DUP		a2:186
 a2:466	fegen	sweep				v		FORM	sweep – swept – swept
-a2:467	fehlen	be missing • lack				v	R1		something is missing; he lacks time
+a2:467	fehlen	be missing				v	R3-EXPR	FORM	be – was/were – been; something is missing
 a2:468	Feier	celebration	a	celebrations	c	n			
 a2:469	Feierabend	end of work			u	n			darba dienas beigas; after work = pēc darba; finish work = beigt darbu
 a2:470	feiern	celebrate				v			
 a2:471	Feiertag	public holiday	a	public holidays	c	n	R2-SYN		holiday viens pats biežāk = brīvdienas, atvaļinājums (a1:695)
 a2:472	fein	fine • exquisite				adj	R1		fine = smalks; exquisite = izsmalcināts
 a2:473	Feind	enemy	an	enemies	c	n			
-a2:474	Feld	field	a	fields	c	n			
+a2:474	Feld	field	a	fields	c	n	HOM		lauks; joma → b1:353
 a2:475	Fell	fur			u	n			dzīvnieka spalva, kažokāda; kažoks (apģērbs) = fur coat
 a2:476	Fensterbrett	windowsill	a	windowsills	c	n			
 a2:477	Ferienhaus	holiday home	a	holiday homes	c	n			
@@ -47,7 +47,7 @@ a2:494	Fischsuppe	fish soup			u	n
 a2:495	flach	flat • shallow				adj	R1		flat = plakans; shallow = sekls
 a2:496	Flaschenöffner	bottle opener	a	bottle openers	c	n			
 a2:497	Fleck	stain • spot	a • a	stains • spots	c	n	R1		stain = netīrs traips; spot = plankums
-a2:498	fleißig	hard-working • diligent				adj	R1		
+a2:498	fleißig	hard-working				adj			
 a2:499	Fliege	fly • bow tie	a • a	flies • bow ties	c	n	R1		fly = muša; bow tie = tauriņš (kaklasaite)
 a2:500	Fliese	tile	a	tiles	c	n			
 a2:501	Flohmarkt	flea market	a	flea markets	c	n			
@@ -63,13 +63,13 @@ a2:510	Form	shape • form	a • a	shapes • forms	c	n	R1	PAIR	shape = ārējā
 a2:511	formen	shape				v	HOM		veidot, piešķirt formu; lietvārds shape → a2:510
 a2:512	Formular	form	a	forms	c	n	HOM		veidlapa; veids → a2:510
 a2:513	fort	away				adv			
-a2:514	fortgehen	go away				v		FORM	go away – went away – gone away
+a2:514	fortgehen	go away				v	HOM	FORM	go away – went away – gone away; aiziet projām; aizceļot = a2:10
 a2:515	Fotograf	photographer	a	photographers	c	n		PAIR	photographer = fotogrāfs; photograph = fotogrāfija (attēls)
 a2:516	Fotografie	photograph	a	photographs	c	n	R2-SYN	PAIR	attēls; photography = fotografēšana; photo → a1:195
 a2:517	Fragebogen	questionnaire	a	questionnaires	c	n			
 a2:518	Freibad	outdoor swimming pool	an	outdoor swimming pools	c	n			
 a2:519	Freiheit	freedom			u	n			
-a2:520	fremd	foreign • unfamiliar				adj	R1		foreign = svešzemju; unfamiliar = nepazīstams; strange = dīvains
+a2:520	fremd	unfamiliar				adj			ārzemju = foreign; dīvains = strange
 a2:521	Fremdsprache	foreign language	a	foreign languages	c	n			
 a2:522	Freude	joy			u	n			
 a2:523	freuen	please				v	HOM		iepriecināt; „lūdzu” → a1:93; be pleased = priecāties
@@ -87,7 +87,7 @@ a2:534	Frucht	fruit			u	n	DUP		a1:693; viens auglis = a piece of fruit
 a2:535	Fruchtsaft	fruit juice			u	n			
 a2:536	früher	earlier • former				adv	R1	USAGE	earlier = agrāk; former = bijušais; „agrāk mēdza” = used to
 a2:537	Fuchs	fox	a	foxes	c	n			
-a2:538	fühlen	feel				v		FORM	feel – felt – felt
+a2:538	fühlen	feel				v	HOM	FORM	just, justies; feel – felt – felt; aptaustīt = b1:283
 a2:539	führen	lead				v		FORM	lead – led – led
 a2:540	füllen	fill				v			
 a2:541	Füllfederhalter	fountain pen	a	fountain pens	c	n			tintes pildspalva; lodīšu → a2:849
@@ -95,16 +95,16 @@ a2:542	funktionieren	function				v	R2-SYN		sarunā biežāk work: it doesn't wor
 a2:543	furchtbar	terrible				adj			
 a2:544	Fußballfeld	football pitch	a	football pitches	c	n			
 a2:545	Fußballspieler	footballer	a	footballers	c	n			
-a2:546	Fußboden	floor	a	floors	c	n			
+a2:546	Fußboden	floor	a	floors	c	n	DUP		a2:272
 a2:547	Fußgänger	pedestrian	a	pedestrians	c	n			
-a2:548	Fußweg	pavement • footpath	a • a	pavements • footpaths	c	n	R1		pavement = ietve; footpath = gājēju ceļš
+a2:548	Fußweg	footpath	a	footpaths	c	n			gājēju ceļš; ietve = pavement
 a2:549	füttern	feed				v		FORM	feed – fed – fed
 a2:550	Galerie	gallery	a	galleries	c	n			
 a2:551	Gang	passage • course	a • a	passages • courses	c	n	R1		passage = gaitenis; course = ēdiena kārta; gaita = walk
 a2:552	Gans	goose	a	geese	c	n		FORM	goose – geese
 a2:553	gar	at all • cooked				adv	R1		not at all = pavisam ne; cooked = gatavs (ēdiens), arī done
 a2:554	Garderobe	cloakroom • dressing room	a • a	cloakrooms • dressing rooms	c	n	R1	FALSE	cloakroom = garderobe; dressing room = ģērbtuve; wardrobe = skapis
-a2:555	Gardine	curtain	a	curtains	c	n			
+a2:555	Gardine	curtain	a	curtains	c	n	DUP		a2:1536
 a2:556	Gärtner	gardener	a	gardeners	c	n			
 a2:557	Gas	gas			u	n			
 a2:558	Gasse	alley	an	alleys	c	n			
@@ -119,7 +119,7 @@ a2:566	Gefängnis	prison	a	prisons	c	n
 a2:567	Gefühl	feeling	a	feelings	c	n			jūtas = feelings
 a2:568	Gegend	area • neighbourhood	an • a	areas • neighbourhoods	c	n	R1		area = apvidus; neighbourhood = apkaime
 a2:569	Gegenstand	object • subject	an • a	objects • subjects	c	n	R1	PAIR	object = priekšmets; subject = temats
-a2:570	gegenüber	opposite • towards				prep	R1		opposite = pretī; towards = pret (kādu)
+a2:570	gegenüber	opposite				prep			pretī; virzienā uz = towards (b1:753)
 a2:571	Geheimnis	secret	a	secrets	c	n			
 a2:572	gehören	belong				v		USAGE	belong to: it belongs to me
 a2:573	Geige	violin	a	violins	c	n			
@@ -131,7 +131,7 @@ a2:578	Gepäck	luggage			u	n		USAGE	nav daudzskaitļa: a piece of luggage
 a2:579	gerade	straight				adj			
 a2:580	Gericht	dish • court	a • a	dishes • courts	c	n	R1		dish = ēdiens; court = tiesa
 a2:581	Geschäft	shop	a	shops	c	n	DUP		a1:349
-a2:582	Geschenk	present • gift	a • a	presents • gifts	c	n	R1	FALSE	gift = dāvana; vācu Gift = inde (poison)
+a2:582	Geschenk	present	a	presents	c	n	HOM	FALSE	dāvana; tagadne = b1:1024. gift arī dāvana; vācu Gift = poison
 a2:583	Geschirr	dishes			pl	n			trauki; viens dish arī ēdiens (a2:580)
 a2:584	Geschmack	taste	a	tastes	c	n			
 a2:585	Geschwister	brothers and sisters • siblings			pl	n	DUP		a1:234
@@ -143,7 +143,7 @@ a2:590	Gewicht	weight			u	n
 a2:591	gewinnen	win				v		FORM	win – won – won
 a2:592	gewöhnlich	ordinary				adj			
 a2:593	Gewürz	spice	a	spices	c	n			
-a2:594	gießen	water • pour				v	R1		water = laistīt (augus); pour = liet
+a2:594	gießen	water				v		USAGE	laistīt augus; liet = pour
 a2:595	glatt	smooth • slippery				adj	R1		smooth = gluds; slippery = slidens
 a2:596	Glückwunsch	congratulations			pl	n		USAGE	parasti daudzskaitlī: congratulations on …
 a2:597	Glühwein	mulled wine			u	n			
@@ -153,9 +153,9 @@ a2:600	graben	dig				v		FORM	dig – dug – dug
 a2:601	gratis	free of charge				adv	R3-EXPR		
 a2:602	gratulieren	congratulate				v		USAGE	congratulate somebody on something
 a2:603	Grenze	border	a	borders	c	n			
-a2:604	Grießbrei	semolina			u	n			
+a2:604	Grießbrei	semolina pudding	a	semolina puddings	c	n	R2-SYN		manna = semolina
 a2:605	Grill	barbecue • grill	a • a	barbecues • grills	c	n	R1		
-a2:606	Grund	reason	a	reasons	c	n			
+a2:606	Grund	reason	a	reasons	c	n	HOM		iemesls; saprāts = b1:3077
 a2:607	Grundschule	primary school	a	primary schools	c	n			
 a2:608	Gulasch	goulash			u	n			
 a2:609	Gummi	rubber			u	n	HOM		materiāls; dzēšgumija → a1:489
@@ -172,7 +172,7 @@ a2:619	Hahn	cockerel	a	cockerels	c	n
 a2:620	Hähnchen	chicken			u	n	HOM		vistas gaļa; vista → a1:326; dzīvs cālis = chick
 a2:621	Halbfinale	semi-final	a	semi-finals	c	n			
 a2:622	Halbzeit	half-time			u	n			
-a2:623	Halle	hall	a	halls	c	n			
+a2:623	Halle	hall	a	halls	c	n	DUP		a2:1182
 a2:624	Hallenbad	indoor swimming pool	an	indoor swimming pools	c	n			
 a2:625	halt!	stop				int	HOM		
 a2:626	Hammer	hammer	a	hammers	c	n			
@@ -192,12 +192,12 @@ a2:639	hauptsächlich	mainly				adv
 a2:640	Hausarzt	family doctor	a	family doctors	c	n			Lielbritānijā parasti GP
 a2:641	Hausfrau	housewife	a	housewives	c	n		FORM	housewife – housewives
 a2:642	Haut	skin			u	n			
-a2:643	heben	lift				v			
+a2:643	heben	lift				v	DUP		a2:118
 a2:644	Hefe	yeast			u	n			
 a2:645	Heidelbeere	bilberry	a	bilberries	c	n		PAIR	bilberry = meža mellene; blueberry = krūmmellene
 a2:646	heilen	cure • heal				v	R1	PAIR	cure = izārstēt; heal = dziedēt; treat = ārstēt
 a2:647	Heim	home • shelter	a • a	homes • shelters	c	n	R1		home = mājoklis; shelter = patversme
-a2:648	heizen	heat				v			
+a2:648	heizen	heat				v	DUP		a2:431
 a2:649	Heizung	heating			u	n			
 a2:650	hell	bright • light				adj	R1		
 a2:651	her	over here				adv	DUP		a2:663 hierher
@@ -254,8 +254,8 @@ a2:701	immens	immense				adj
 a2:702	indem	by • while				conj	R1	USAGE	by + -ing: by doing; while = kamēr
 a2:703	Information	information			u	n	DUP		a1:710
 a2:704	informieren	inform				v			
-a2:705	innen	inside				adv			
-a2:706	insbesondere	especially				adv			
+a2:705	innen	inside				adv	DUP		a2:357
+a2:706	insbesondere	in particular				adv	R2-SYN		arī especially (a2:240)
 a2:707	Insekt	insect	an	insects	c	n			
 a2:708	Insel	island	an	islands	c	n			
 a2:709	insgesamt	in total • altogether				adv	R1	PAIR	altogether = pavisam; all together = visi kopā
@@ -265,7 +265,7 @@ a2:712	interessant	interesting				adj		PAIR	interesting = interesants; intereste
 a2:713	Interesse	interest	an	interests	c	n			
 a2:714	Internet	internet			u	n		USAGE	the internet; on the internet
 a2:715	inzwischen	meanwhile				adv			
-a2:716	irgendein	some • any				det	R1	PAIR	any – jautājumos un noliegumos
+a2:716	irgendein	some • any				det	HOM	PAIR	some = kaut kāds, kaut; any – jautājumos un noliegumos; daži → a2:384
 a2:717	irgendwas	something				pron	DUP		a1:169
 a2:718	irgendwie	somehow				adv			
 a2:719	irgendwo	somewhere				adv			
@@ -276,11 +276,11 @@ a2:723	jährlich	annually				adv			arī every year
 a2:724	Jazz	jazz			u	n			
 a2:725	je	per				prep			pa, uz (katru); jebkad → a2:728 ever
 a2:726	jedes Mal	every time				adv	R3-EXPR		
-a2:727	jedoch	however				adv			
+a2:727	jedoch	however				adv	DUP		a2:346
 a2:728	jemals	ever				adv			
 a2:729	jemanden baden	bath				v	HOM	PAIR	bath the baby = vannot; lietvārds bath → a1:64
 a2:730	jener	that				det	HOM		tas, tā; saiklis „ka” → a1:130
-a2:731	jetzig	current				adj		FALSE	current = pašreizējais; actual = faktiskais
+a2:731	jetzig	current				adj	DUP		a2:30
 a2:732	Job	temporary job	a	temporary jobs	c	n			
 a2:733	jobben	do casual work				v	R3-EXPR	FORM	do – did – done
 a2:734	joggen	jog				v			
@@ -308,7 +308,7 @@ a2:755	kämmen	comb				v
 a2:756	Kanal	channel • canal	a • a	channels • canals	c	n	R1	PAIR	channel = TV kanāls; canal = ūdens kanāls
 a2:757	Kaninchen	rabbit	a	rabbits	c	n			
 a2:758	Kanne	jug	a	jugs	c	n			
-a2:759	kapieren	grasp				v	R2-SYN		saprast; parasti understand (a1:621)
+a2:759	kapieren	grasp				v	HOM		aptvert, saprast; parasti understand (a1:621); satvert = b1:1140
 a2:760	Kapitel	chapter	a	chapters	c	n			
 a2:761	Kappe	baseball cap	a	baseball caps	c	n	R2-SYN		cepure ar nagu; cepure → a1:425 cap
 a2:762	kaputt	broken				adj			
@@ -358,24 +358,24 @@ a2:805	klar	clear				adj
 a2:806	Klavier	piano	a	pianos	c	n		FORM	vienskaitlis: a piano; daudzskaitlis pianos
 a2:807	kleben	glue				v			
 a2:808	Klebestift	glue stick	a	glue sticks	c	n			
-a2:809	kleiden	dress				v	HOM		ģērbt; kleita → a1:337
+a2:809	kleiden	dress				v	DUP		a2:49
 a2:810	Kleidung	clothing			u	n	R2-SYN		a piece of clothing = apģērba gabals
 a2:811	Kleinbus	minibus	a	minibuses	c	n			
 a2:812	Kleingarten	allotment	an	allotments	c	n			
 a2:813	Kleingeld	small change			u	n			
 a2:814	klettern	climb				v		USAGE	b neizrunā
 a2:815	klicken	click				v			
-a2:816	Klingel	bell • doorbell	a • a	bells • doorbells	c	n	R1		
+a2:816	Klingel	doorbell	a	doorbells	c	n			durvju zvans; zvans vispār, baznīcas zvans = bell (b1:1130)
 a2:817	klingeln	ring				v		FORM	ring – rang – rung
 a2:818	klopfen	knock				v		USAGE	k neizrunā; knock on the door
 a2:819	Klub	club	a	clubs	c	n			
-a2:820	knabbern	nibble • gnaw				v	R1		nibble = našķēties; gnaw = grauzt (kaulu)
+a2:820	knabbern	nibble				v			našķēties, pagrauzt; grauzt = gnaw (b1:1955)
 a2:821	Knie	knee	a	knees	c	n			
 a2:822	knien	kneel				v		FORM	kneel – knelt – knelt
 a2:823	Knochen	bone	a	bones	c	n			
 a2:824	Knopf	button	a	buttons	c	n			
 a2:825	Koffer	suitcase	a	suitcases	c	n			
-a2:826	Konfekt	sweet • chocolate	a • a	sweets • chocolates	c	n	R1		sweet = konfekte; chocolate = šokolādes konfekte
+a2:826	Konfekt	sweet • chocolate	a • a	sweets • chocolates	c	n	DUP		a2:274
 a2:827	König	king	a	kings	c	n			
 a2:828	Königin	queen	a	queens	c	n			
 a2:829	Kontakt	contact	a	contacts	c	n			
@@ -399,13 +399,13 @@ a2:846	Kreuz	cross	a	crosses	c	n
 a2:847	Krieg	war	a	wars	c	n			
 a2:848	Kugel	bullet • sphere	a • a	bullets • spheres	c	n	R1		bullet = lode; sphere = sfēra; bumba = ball (a1:71)
 a2:849	Kugelschreiber	ballpoint pen	a	ballpoint pens	c	n			Lielbritānijā arī biro
-a2:850	kühl	cool				adj			
+a2:850	kühl	cool				adj	HOM		vēss; forši → b1:3440
 a2:851	kühlen	chill				v			
 a2:852	Kunst	art			u	n			
 a2:853	Künstler	artist	an	artists	c	n			
 a2:854	kurz	short				adj			
 a2:855	Kuscheltier	soft toy	a	soft toys	c	n			
-a2:856	Lage	situation	a	situations	c	n			
+a2:856	Lage	situation	a	situations	c	n	DUP		a2:1317
 a2:857	Laken	bed sheet	a	bed sheets	c	n	R2-SYN		bieži vienkārši sheet
 a2:858	Lamm	lamb	a	lambs	c	n			
 a2:859	Landkarte	map	a	maps	c	n		FALSE	map = karte; mape = folder
@@ -426,18 +426,18 @@ a2:873	Lehrbuch	textbook	a	textbooks	c	n
 a2:874	lehren	teach				v		FORM	teach – taught – taught
 a2:875	Leid	suffering • grief			u	n	R1		suffering = ciešanas; grief = bēdas
 a2:876	leiden	suffer				v		USAGE	suffer from something
-a2:877	leihen	lend • borrow				v	R1	PAIR	lend = aizdot; borrow = aizņemties; lend – lent
-a2:878	leiten	manage				v	R2-SYN		vadīt uzņēmumu, nodaļu; lead → a2:539
+a2:877	leihen	lend				v		FORM	lend – lent – lent; lend = aizdot, borrow = aizņemties (a2:276)
+a2:878	leiten	manage				v	HOM		vadīt uzņēmumu, nodaļu; lead → a2:539; tikt galā → b2:2449
 a2:879	Leiter	manager	a	managers	c	n			
 a2:880	Leitung	management			u	n			
 a2:881	Lenkrad	steering wheel	a	steering wheels	c	n			
 a2:882	Leser	reader	a	readers	c	n			
-a2:883	leuchten	shine				v		FORM	shine – shone – shone
-a2:884	lieber	rather				adv		USAGE	I'd rather go = es labāk ietu
+a2:883	leuchten	shine				v	DUP		a2:1214
+a2:884	lieber	rather				adv	HOM	USAGE	labāk: I'd rather go = es labāk ietu; drīzāk → b1:647
 a2:885	Liebling	darling • favourite	a • a	darlings • favourites	c	n	R1		
 a2:886	liefern	deliver				v			
 a2:887	Lieferung	delivery	a	deliveries	c	n			
-a2:888	liegen	be located				v	R3-EXPR		atrasties; gulēt (horizontāli) = lie (a1:377)
+a2:888	liegen	be situated				v	R2-SYN		atrasties (par vietu); gulēt (horizontāli) = lie (a1:377)
 a2:889	legen	lay				v		FORM	lay – laid – laid; nejaukt ar lie – lay – lain
 a2:890	Linie	line	a	lines	c	n			
 a2:891	Lippe	lip	a	lips	c	n			
@@ -446,6 +446,6 @@ a2:893	Literatur	literature			u	n
 a2:894	loben	praise				v			
 a2:895	Loch	hole	a	holes	c	n			
 a2:896	Logo	logo	a	logos	c	n			
-a2:897	Lokal	restaurant • pub	a • a	restaurants • pubs	c	n	R1	FALSE	local = vietējais
+a2:897	Lokal	restaurant • pub	a • a	restaurants • pubs	c	n	DUP		a2:1159; b1:3531
 a2:898	los	loose				adj		PAIR	loose = vaļīgs; lose = zaudēt; „kas notiek?” = what's going on?
-a2:899	losfahren	set off				v		FORM	set off – set off – set off
+a2:899	losfahren	drive off				v	R2-SYN	FORM	drive – drove – driven

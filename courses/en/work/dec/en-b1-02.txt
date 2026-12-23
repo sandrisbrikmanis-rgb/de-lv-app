@@ -7,7 +7,7 @@ b1:455|bladder • blister|c|R1||urīnpūslis / čulga uz ādas; burbulis = bubb
 b1:456|leaf through|v|||leaf through a magazine
 b1:457|sheet metal|u
 b1:458|lead|u|HOM|USAGE|svins: izrunā [led]; lead (vadīt) – [li:d]
-b1:459|pale|adj
+b1:459|pale|adj|DUP||a2:260
 b1:460|look|v|DUP||tas pats, kas a1:510 schauen
 b1:461|blind person|c
 b1:462|blink|v|||par gaismu; blink arī mirkšķināt acis
@@ -21,29 +21,29 @@ b1:469|bulb|c|HOM||puķu sīpols; bulb arī spuldze; ēdamais sīpols = onion
 b1:470|blood pressure|u
 b1:471|blossom|c|R2-SYN|PAIR|blossom (koka zieds) / flower (puķe)
 b1:472|bloody|adj|||GB sarunvalodā arī lamuvārds
-b1:473|sausage|c|||vārīta desiņa; vācu šķirne = bockwurst
+b1:473|sausage|c|DUP||a2:1751
 b1:474|bow • arc|c|R1|USAGE|šaujamloks bow [bəʊ]; bow [baʊ] = paklanīties; arc = līnija
 b1:475|coffee beans|pl|||PONS arī real coffee (pretstatā aizstājējam)
 b1:476|drill|v
 b1:477|drill|c
 b1:478|bomb|c|||beigu b neizrunā
-b1:479|receipt|c||USAGE|p neizrunā; recepte ēdienam = recipe
+b1:479|sales receipt|c|R2-SYN||p neizrunā; vispārīgi receipt = a2:1117
 b1:480|boat trip|c
 b1:481|boat hire|u
 b1:482|embassy|c|||vēsts = message
 b1:483|boutique|c
-b1:484|box|c
+b1:484|box|c|DUP||a2:775
 b1:485|amateur boxer|c
 b1:486|professional boxer|c
 b1:487|boxing ring|c
 b1:488|sector|c|R2-SYN||tautsaimniecības nozare; arī industry
-b1:489|fire|c
+b1:489|fire|c|DUP||a2:484
 b1:490|roast chicken|c
-b1:491|oven|c
-b1:492|custom|c
+b1:491|oven|c|DUP||a2:183
+b1:492|custom|c|DUP||b1:2629
 b1:493|usable|adj
 b1:494|shower|c|DUP||tas pats, kas a1:151 Dusche
-b1:495|break|v||FORM|break – broke – broken
+b1:495|break|v|DUP||a2:763
 b1:496|width|c
 b1:497|footbrake|c
 b1:498|handbrake|c
@@ -56,7 +56,7 @@ b1:504|writing paper|u|||arī notepaper
 b1:505|wallet|c||PAIR|GB wallet (banknotēm) / purse (monētām)
 b1:506|chunk|c|R2-SYN|PAIR|chunk (biezs gabals) / piece
 b1:507|brooch|c
-b1:508|crust|c
+b1:508|crust|c|DUP||b1:1651
 b1:509|fracture|c
 b1:510|broth|u
 b1:511|stock cube|c
@@ -65,18 +65,18 @@ b1:513|hum|v
 b1:514|well|c|HOM||aka
 b1:515|brutal|adj
 b1:516|book fair|c
-b1:517|bookshop|c
+b1:517|bookshop|c|DUP||a2:297
 b1:518|tin|c|DUP||tas pats, kas b1:601 Dose
 b1:519|bay|c
 b1:520|buckwheat|u
 b1:521|bend down|v||FORM|bend – bent – bent
-b1:522|kiosk|c
-b1:523|stage|c
+b1:522|kiosk|c|DUP||a2:800
+b1:523|stage|c|HOM||skatuve; posms → b1:74
 b1:524|meatball|c||FALSE|cutlet nav LV kotlete, bet karbonāde
 b1:525|bull|c
 b1:526|union|c
 b1:527|bundle|c
-b1:528|castle|c||PAIR|castle (nocietināta pils) / palace; t neizrunā
+b1:528|castle|c|DUP||a2:1234
 b1:529|citizen|c
 b1:530|brush|v|||ar suku; ar ķemmi = comb
 b1:531|bush|c
@@ -88,7 +88,7 @@ b1:536|casting|u
 b1:537|cello|c
 b1:538|champagne|u
 b1:539|chaos|u|||ch izrunā [k]
-b1:540|check|v
+b1:540|check|v|DUP||a2:1108
 b1:541|chemical|adj
 b1:542|microchip|c|R2-SYN||arī chip
 b1:543|smart card|c
@@ -97,20 +97,20 @@ b1:545|Christian|c
 b1:546|clip|c
 b1:547|code|c
 b1:548|college|c
-b1:549|cup|c|HOM||balva sportā
+b1:549|cup|c|HOM||sporta kauss; tase = a1:590
 b1:550|cursor|c
 b1:551|attic|c
 b1:552|in this way|adv|R3-EXPR
 b1:553|in contrast|adv|R3-EXPR||arī by contrast
 b1:554|at home|adv|R3-EXPR
-b1:555|therefore|adv
-b1:556|there|adv|DUP||tas pats, kas a1:142 dort
+b1:555|therefore|adv|DUP||a2:338
+b1:556|there|adv|DUP||a1:126
 b1:557|draughts|u||USAGE|spēle: Draughts is..., vienskaitlis
 b1:558|steam|u
-b1:559|gratitude|u
+b1:559|gratitude|u|DUP||a2:323
 b1:560|grateful|adj
 b1:561|about it • to it|adv|R3-EXPR
-b1:562|from it|adv|R3-EXPR
+b1:562|from it|adv|DUP||a2:328
 b1:563|depict|v
 b1:564|including|prep
 b1:565|existence|u
@@ -118,7 +118,7 @@ b1:566|the same|pron|HOM
 b1:567|duration|u
 b1:568|thumb|c|||beigu b neizrunā
 b1:569|in between|adv|R3-EXPR
-b1:570|cover|v
+b1:570|lay the table|v|R2-SYN|FORM|segt galdu; lay – laid – laid
 b1:571|definition|c
 b1:572|democracy|c
 b1:573|democratic|adj
@@ -131,13 +131,13 @@ b1:579|all the|adv|R3-EXPR|USAGE|jo labāk = all the better; jo..., jo... = the 
 b1:580|detail|c
 b1:581|detective|c
 b1:582|dialogue|c
-b1:583|diet|c
+b1:583|diet|c|HOM||diēta: be on a diet; uzturs = b1:1600
 b1:584|dense|adj
 b1:585|poet|c
 b1:586|thief|c||FORM|thief – thieves
 b1:587|theft|c
-b1:588|serve|v
-b1:589|service|c
+b1:588|serve|v|HOM||kalpot, dienēt; apkalpot → a2:213
+b1:589|service|c|HOM||dienests; apkalpošana → a2:214
 b1:590|business trip|c
 b1:591|the same|pron|DUP||tas pats, kas b1:566 dasselbe
 b1:592|dictation|c
@@ -175,10 +175,10 @@ b1:623|duet|c
 b1:624|mess|c
 b1:625|drive through|v||FORM|drive – drove – driven
 b1:626|diarrhoea|u
-b1:627|fail|v|||fail an exam
+b1:627|fail|v|HOM||fail an exam; arī neizdoties; pievilt, nedarboties → b2:1932
 b1:628|carry out|v
 b1:629|passage|c
-b1:630|go through|v||FORM|go – went – gone
+b1:630|go through|v|HOM|FORM|iziet cauri; pārdzīvot → b2:479; go – went – gone
 b1:631|hold out|v||FORM|hold – held – held
 b1:632|get through|v||FORM|get – got – got
 b1:633|let through|v||FORM|let – let – let
@@ -192,19 +192,19 @@ b1:640|plain|c|HOM||līdzenums
 b1:641|angular|adj
 b1:642|effect|c||PAIR|effect (efekts) / affect (ietekmēt)
 b1:643|effective|adj||PAIR|effective (iedarbīgs) / efficient (ražīgs)
-b1:644|marriage|c||PAIR|marriage (laulība) / wedding (kāzas)
+b1:644|marriage|c|DUP||a2:375
 b1:645|former|adj
 b1:646|formerly|adv
-b1:647|rather|adv
+b1:647|rather|adv|HOM||drīzāk; labāk (I'd rather) → a2:884
 b1:648|honour|u|||h neizrunā
 b1:649|oak|c
 b1:650|squirrel|c
-b1:651|pancake|c
+b1:651|pancake|c|DUP||a2:1072
 b1:652|jealousy|u
 b1:653|own|adj||USAGE|my own, nevis an own
 b1:654|characteristic|c|R2-SYN||arī quality
 b1:655|property|u
-b1:656|owner|c
+b1:656|owner|c|DUP||a2:239
 b1:657|be suitable|v|R3-EXPR
 b1:658|hurry|v
 b1:659|pressing|adj|R2-SYN||arī urgent; „es steidzos” = I'm in a hurry
@@ -222,20 +222,20 @@ b1:670|occur to|v|R3-EXPR|USAGE|it occurred to me that...
 b1:671|plain|adj|HOM||bez raksta, vienā krāsā
 b1:672|influence|c
 b1:673|insert|v
-b1:674|introduce|v
+b1:674|introduce|v|HOM||ieviest; iepazīstināt = a2:1542
 b1:675|introduction|c
 b1:676|settle in|v|R2-SYN||pierast jaunā vietā
 b1:677|keep to|v||FORM|keep – kept – kept
-b1:678|local|adj
-b1:679|unit • unity|c|R1|PAIR|unit (mērvienība) / unity (saliedētība, neskaitāms)
+b1:678|local|adj|DUP||b1:2043
+b1:679|unit|c|||mērvienība, daļa; vienotība = unity (b2:561)
 b1:680|unit of length|c
 b1:681|uniform|adj
 b1:682|catch up with|v||FORM|catch – caught – caught
-b1:683|in agreement|adj|R3-EXPR
+b1:683|in agreement|adj|DUP||a2:397
 b1:684|unite|v
-b1:685|agree|v||USAGE|agree on something
+b1:685|agree|v|DUP||b1:3362
 b1:686|more or less|adv|R3-EXPR
-b1:687|agreement|c
+b1:687|agreement|c|DUP||b1:66
 b1:688|one-year-old • annual|adj|R1||bērns / augs; two-year-old, bez -s pie year
 b1:689|income|u
 b1:690|let in|v||FORM|let – let – let
@@ -244,8 +244,8 @@ b1:692|introduction|c|DUP||tas pats, kas b1:675 Einführung
 b1:693|interfere|v||USAGE|interfere in something
 b1:694|revenue|u|||ieņēmumi; veikala kases ieņēmumi GB arī takings
 b1:695|take • occupy|v|HOM|FORM|take – took – taken; ieņemt zāles = take medicine
-b1:696|classify • arrange|v|R1
-b1:697|submit|v
+b1:696|categorise|v|R2-SYN||ierindot kategorijā; klasificēt
+b1:697|submit|v|HOM||iesniegt; pakļauties → b2:1850
 b1:698|entry|u
 b1:699|furnish|v
 b1:700|furnishings|pl|||dzīvokļa iekārta; ierīču iekārtas = equipment
@@ -254,9 +254,9 @@ b1:702|hammer in|v|||naglu; izsist logu = smash
 b1:703|lock in • include|v|R1
 b1:704|restrict|v
 b1:705|registered letter|c
-b1:706|acknowledge|v|R2-SYN||arī see, realise
+b1:706|acknowledge|v|DUP||b1:3376
 b1:707|one-sided|adj
-b1:708|deploy • appoint|v|R2-SYN||arī use; ievietot = insert
+b1:708|deploy|v|||arī use; ievietot = insert; iecelt amatā = appoint
 b1:709|lock up|v
 b1:710|once|adv|HOM||kādreiz, reiz; once arī vienreiz
 b1:711|plug in|v|||kontaktā; ielikt kabatā = put in one's pocket
@@ -268,7 +268,7 @@ b1:716|enter|v|HOM||ierakstīt sarakstā, datos
 b1:717|turn up|v|R2-SYN||arī arrive
 b1:718|enter|v|HOM|USAGE|enter a room, bez into
 b1:719|immigrate|v||PAIR|immigrate (iebraukt) / emigrate (izbraukt)
-b1:720|wrap|v|||w neizrunā
+b1:720|wrap|v|DUP||a2:389
 b1:721|detail|c|DUP||tas pats, kas b1:580 Detail
 b1:722|only child|c
 b1:723|individual|adj
@@ -287,30 +287,30 @@ b1:735|electricity|u
 b1:736|element|c
 b1:737|elementary|adj
 b1:738|misery|u
-b1:739|reception|c
+b1:739|reception|c|HOM||pieņemšana, saņemšana; viesnīcas reģistratūra = a2:1161
 b1:740|receive|v
 b1:741|recipient|c
 b1:742|recommendation|c
-b1:743|feel|v||FORM|feel – felt – felt
+b1:743|feel|v|DUP||a2:538
 b1:744|sensitive|adj||FALSE|sensible = saprātīgs, nevis jutīgs
 b1:745|final|adj
 b1:746|endless|adj
 b1:747|terminus|c
 b1:748|energy source|c
 b1:749|ensemble|c
-b1:750|remove|v
+b1:750|remove|v|DUP||b1:67
 b1:751|move away|v
-b1:752|distance|c
+b1:752|distance|c|DUP||a2:14
 b1:753|towards|prep
 b1:754|contain|v
 b1:755|escape|v
 b1:756|dismiss|v
-b1:757|decide|v
+b1:757|decide|v|DUP||b1:2
 b1:758|decisive|adj
-b1:759|decision|c||USAGE|make a decision
+b1:759|decision|c|DUP||b1:3458
 b1:760|dreadful|adj
 b1:761|correspond to|v
-b1:762|arise|v||FORM|arise – arose – arisen
+b1:762|come into being|v|R2-SYN|FORM|come – came – come
 b1:763|disappoint|v
 b1:764|develop|v
 b1:765|develop|v|DUP||tas pats, kas b1:764 entwickeln; bez oneself
@@ -321,13 +321,13 @@ b1:769|earthquake|c
 b1:770|wild strawberry|c
 b1:771|peanut|c
 b1:772|crude oil|u||FALSE|petrol = benzīns; petroleum = nafta
-b1:773|continent|c
-b1:774|event|c
+b1:773|continent|c|DUP||b1:3537
+b1:774|event|c|HOM||notikums; sarīkojums = b1:3711
 b1:775|invent|v
 b1:776|invention|c
 b1:777|unsuccessful|adj
 b1:778|successful|adj
-b1:779|require|v
+b1:779|call for|v|R2-SYN||situācija prasa: it calls for patience
 b1:780|pleasing|adj
 b1:781|freeze to death|v|R3-EXPR|FORM|freeze – froze – frozen
 b1:782|refresh|v
@@ -339,9 +339,9 @@ b1:787|result|c
 b1:788|seize|v|R2-SYN
 b1:789|receive|v|DUP||tas pats, kas b1:740 empfangen
 b1:790|be preserved|v|R3-EXPR
-b1:791|heat|v
+b1:791|heat|v|DUP||a2:431
 b1:792|heat up|v
-b1:793|raise|v||PAIR|raise (paaugstināt) / rise (celties)
+b1:793|raise|v|HOM|PAIR|paaugstināt; raise (celt) / rise (celties); sagādāt naudu = b2:2427
 b1:794|cool down|v
 b1:795|declaration|c|R2-SYN||arī statement; paskaidrojums = explanation
 b1:796|fall ill|v|R3-EXPR|FORM|fall – fell – fallen
@@ -352,47 +352,47 @@ b1:800|make easier|v|R3-EXPR|FORM|make – made – made; formāli facilitate
 b1:801|learn|v|DUP||tas pats, kas a1:4 lernen
 b1:802|enable|v||USAGE|enable somebody to do something
 b1:803|tire|v
-b1:804|cheer up|v
-b1:805|encourage|v
-b1:806|feed|v||FORM|feed – fed – fed
-b1:807|live on|v|||live on fish; dzīvnieki: feed on
+b1:804|cheer up|v|DUP||a2:119
+b1:805|encourage|v|DUP||a2:131
+b1:806|feed|v|DUP||a2:549
+b1:807|live on|v|HOM||pārtikt: live on fish; dzīvnieki: feed on; dzīvot tālāk = b2:2609
 b1:808|nutrition|u
 b1:809|renew|v
 b1:810|harvest|c
 b1:811|harvest|v
 b1:812|conquer|v
 b1:813|open|v|DUP||tas pats, kas a1:460 öffnen
-b1:814|guess|v
+b1:814|guess|v|DUP||a2:1124
 b1:815|construct|v|R2-SYN||arī build, erect
 b1:816|substitute|c
 b1:817|spare part|c
-b1:818|appear|v
+b1:818|appear|v|DUP||a2:147
 b1:819|exhausted|adj
 b1:820|get a fright|v|R3-EXPR|FORM|get – got – got
 b1:821|replace|v
 b1:822|astonishment|u
 b1:823|provide|v|R2-SYN||padomu, atbildi = give; atļauju = grant
-b1:824|profit • yield|c|R1||peļņa / raža
+b1:824|yield|c|||raža; arī ienesīgums
 b1:825|drown|v
-b1:826|wake up|v||FORM|wake – woke – woken
+b1:826|wake up|v|DUP||b1:3392
 b1:827|mention|v
-b1:828|warm up|v
+b1:828|warm up|v|DUP||a2:148
 b1:829|expectation|c
 b1:830|awaken|v|R2-SYN||arī pārnestā nozīmē: awaken interest
 b1:831|expand|v
 b1:832|reply|v|R2-SYN|PAIR|reply to a letter / answer a letter
-b1:833|catch|v||FORM|catch – caught – caught
+b1:833|catch|v|DUP||a2:460
 b1:834|tale|c|R2-SYN||arī story
-b1:835|produce|v
-b1:836|product|c
-b1:837|bring up|v||FORM|bring – brought – brought
+b1:835|generate|v|R2-SYN||enerģiju, siltumu; preces: produce, manufacture
+b1:836|product|c|DUP||a2:1704
+b1:837|bring up|v|DUP||a2:151
 b1:838|upbringing|u||PAIR|upbringing (ģimenē) / education (izglītība)
 b1:839|quite a few|det|R3-EXPR||diezgan daudzi, ne tikai daži (a few)
 b1:840|because of you|adv|R3-EXPR
 b1:841|possibly|adv||FALSE|eventually = galu galā, nevis eventuāli
 b1:842|eternal|adj
-b1:843|exact|adj
-b1:844|exam|c
+b1:843|exact|adj|DUP||a2:576
+b1:844|exam|c|DUP||a2:1109
 b1:845|exist|v
 b1:846|expert|c
 b1:847|explode|v
@@ -401,7 +401,7 @@ b1:849|express train|c
 b1:850|extra • separately|adv|R1
 b1:851|extreme|adj
 b1:852|skilled worker|c
-b1:853|specialist|c
+b1:853|medical specialist|c|R2-SYN||ārsts speciālists; ikdienā arī specialist
 b1:854|specialist shop|c
 b1:855|bland • dull|adj|R1||ēdiens / garlaicīgs
 b1:856|capable|adj||USAGE|capable of doing
@@ -417,7 +417,7 @@ b1:865|brightly coloured|adj|R2-SYN
 b1:866|colour film|c
 b1:867|carnival|c
 b1:868|barrel|c
-b1:869|grasp|v|R2-SYN
+b1:869|grasp|v|DUP||b1:1140
 b1:870|fast|v|HOM||gavēt; fast arī ātrs
 b1:871|fascinate|v
 b1:872|lazy|adj
@@ -434,17 +434,17 @@ b1:882|delicates|pl
 b1:883|cliff|c
 b1:884|vacation course|c|||PONS (BRIT); vacation GB = augstskolas brīvlaiks
 b1:885|stay away|v
-b1:886|distance|c|DUP||tas pats, kas b1:752 Entfernung; tālumā = in the distance
+b1:886|distance|c|DUP||a2:14
 b1:887|heel|c
 b1:888|skill|c
 b1:889|hold tight|v|R3-EXPR|FORM|hold – held – held
-b1:890|determine|v
+b1:890|determine|v|DUP||b1:397
 b1:891|festive|adj
 b1:892|set|v|R2-SYN|FORM|set – set – set; set a date, a price
-b1:893|establish|v|||konstatēt faktu; establish arī dibināt
+b1:893|establish|v|HOM||konstatēt faktu; dibināt = b1:2756
 b1:894|fire|v|||abas nozīmes: šaut un atlaist no darba
 b1:895|filming|u
 b1:896|filter|v
 b1:897|finance|v
 b1:898|thimble|c
-b1:899|dark|adj
+b1:899|dark|adj|DUP||a2:363

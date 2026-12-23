@@ -16,7 +16,7 @@ b1:1813	Macht	power			u	n
 b1:1814	mager	lean				adj	R2-SYN		kalsns; arī liesa (gaļa); tievs = thin
 b1:1815	Magie	magic			u	n			
 b1:1816	mähen	mow				v		FORM	mow – mowed – mown
-b1:1817	mahlen	grind				v		FORM	grind – ground – ground
+b1:1817	mahlen	grind				v	HOM	FORM	samalt; grind – ground – ground; slīpēt = b1:2457
 b1:1818	Maifeier	May Day			np	n			
 b1:1819	Maiglöckchen	lily of the valley	a	lilies of the valley	c	n			
 b1:1820	Mailbox	mailbox	a	mailboxes	c	n			e-pasta kastīte; ASV arī parastā pastkastīte
@@ -25,8 +25,8 @@ b1:1822	Maiskolben	corncob	a	corncobs	c	n
 b1:1823	Makler	estate agent • broker	an • a	estate agents • brokers	c	n	R1		estate agent = nekustamo īpašumu, broker = biržas u. c. mākleris
 b1:1824	Makulatur	waste paper			u	n			
 b1:1825	Mal	mark	a	marks	c	n	HOM		
-b1:1826	Malerei	painting			u	n			māksla; painting (c) = glezna
-b1:1827	mancherlei	various				adj			
+b1:1826	Malerei	painting			u	n	HOM		glezniecība (neskaitāms); glezna = b1:1050
+b1:1827	mancherlei	various				adj	DUP		a2:1522
 b1:1828	Mandel	almond	an	almonds	c	n			
 b1:1829	Mangel	lack			u	n	HOM		a lack of something
 b1:1830	mangeln	lack				v	HOM	USAGE	man trūkst laika = I lack time (bez „of”)
@@ -52,12 +52,12 @@ b1:1849	Mast	mast	a	masts	c	n
 b1:1850	Matrose	sailor	a	sailors	c	n			
 b1:1851	matt	dull • matt				adj	R1		dull = blāvs, nespodrs; matt = matēts
 b1:1852	Maul	snout	a	snouts	c	n	R2-SYN		purns; muzzle = arī uzpurnis → b1:1853
-b1:1853	Maulkorb	muzzle	a	muzzles	c	n			
+b1:1853	Maulkorb	muzzle	a	muzzles	c	n	HOM		uzpurnis; dzīvnieka purns = b1:2492
 b1:1854	Maulwurf	mole	a	moles	c	n			
 b1:1855	Maurer	bricklayer	a	bricklayers	c	n			
 b1:1856	mechanisch	mechanical				adj			
 b1:1857	Meerrettich	horseradish			u	n			
-b1:1858	mehrfach	multiple				adj			
+b1:1858	mehrfach	repeated				adj	R2-SYN		vairākkārt atkārtots
 b1:1859	Mehrheit	majority	a	majorities	c	n			
 b1:1860	meinetwegen	as far as I'm concerned • for my sake				adv	R3-EXPR		ja runa par mani; manis dēļ
 b1:1861	meistern	cope with • master				v	R1		
@@ -68,19 +68,19 @@ b1:1865	Mensa	university canteen	a	university canteens	c	n	R2-SYN
 b1:1866	Menschheit	humanity			u	n			
 b1:1867	menschlich	humane				adj		PAIR	humane = cilvēcīgs, human = cilvēka
 b1:1868	Merkmal	feature	a	features	c	n			
-b1:1869	merkwürdig	odd				adj	R2-SYN		arī: nepāra (skaitlis)
+b1:1869	merkwürdig	odd				adj	HOM		savāds; nepāra (skaitlis) = b2:1827
 b1:1870	Messe	trade fair	a	trade fairs	c	n	R2-SYN		
 b1:1871	Messung	measurement	a	measurements	c	n			
 b1:1872	Miene	facial expression	a	facial expressions	c	n			
-b1:1873	Mietvertrag	rental agreement • lease	a • a	rental agreements • leases	c	n	R1		GB mājoklim arī tenancy agreement
+b1:1873	Mietvertrag	rental agreement	a	rental agreements	c	n			GB mājoklim arī tenancy agreement; nomai arī lease (b2:1420)
 b1:1874	mild	mild				adj			
 b1:1875	Minderheit	minority	a	minorities	c	n			
 b1:1876	minderjährig	underage				adj			
 b1:1877	Mine	mine	a	mines	c	n			
 b1:1878	Mischung	mixture	a	mixtures	c	n			
-b1:1879	miserabel	dreadful • pitiful				adj	R1	FALSE	miserable = nelaimīgs, nomākts
-b1:1880	Misserfolg	failure	a	failures	c	n			
-b1:1881	misslingen	fail				v			
+b1:1879	miserabel	pitiful				adj		FALSE	miserable = nelaimīgs, nomākts
+b1:1880	Misserfolg	failure	a	failures	c	n	HOM		neveiksme; cilvēks (neveiksminieks) = b2:1911
+b1:1881	misslingen	fail				v	DUP		b1:627
 b1:1882	mitführen	take along				v		FORM	take – took – taken
 b1:1883	Mitgefühl	sympathy			u	n		FALSE	sympathy = līdzjūtība, ne simpātija
 b1:1884	Mitleid	pity			u	n	R2-SYN		žēlums; sympathy → b1:1883
@@ -88,20 +88,20 @@ b1:1885	Mitteilung	notification	a	notifications	c	n
 b1:1886	Mittelalter	Middle Ages			pl	n			the Middle Ages
 b1:1887	mittelmäßig	mediocre				adj			
 b1:1888	mitten	in the middle				adv	R3-EXPR		
-b1:1889	mittlere	average • middle				adj	R1		
+b1:1889	mittlere	middle				adj			
 b1:1890	Mobbing	bullying			u	n		FALSE	vācu Mobbing ≠ angļu mobbing; darbā: workplace bullying
 b1:1891	mobil	mobile				adj			
 b1:1892	Mobilfunk	mobile phone network	a	mobile phone networks	c	n			? salikums vārdnīcās nav atrasts
-b1:1893	Model	model	a	models	c	n			
+b1:1893	Model	model	a	models	c	n	HOM		fotomodelis; modelis (makets, paraugs) → a2:955
 b1:1894	Modem	modem	a	modems	c	n			
 b1:1895	Modenschau	fashion show	a	fashion shows	c	n			
 b1:1896	Mohn	poppy	a	poppies	c	n			
 b1:1897	Molkerei	dairy	a	dairies	c	n		PAIR	dairy = pienotava, diary = dienasgrāmata
-b1:1898	momentan	currently				adv			
+b1:1898	momentan	at the moment				adv	R2-SYN		
 b1:1899	Monatsgehalt	monthly salary	a	monthly salaries	c	n			
 b1:1900	Mönch	monk	a	monks	c	n			
 b1:1901	Mondschein	moonlight			u	n			
-b1:1902	Montage	assembly			u	n			
+b1:1902	Montage	assembly			u	n	HOM		montāža; sapulce → b1:3078
 b1:1903	Moor	bog	a	bogs	c	n		FALSE	moor = virsājs, tīrelis
 b1:1904	Moos	moss			u	n			
 b1:1905	Moosbeere	cranberry	a	cranberries	c	n			
@@ -111,7 +111,7 @@ b1:1908	Morgenpost	morning post			u	n
 b1:1909	Morgenrock	dressing gown	a	dressing gowns	c	n			
 b1:1910	Morgenrot	red morning sky	a	red morning skies	c	n	R2-SYN		? PONS: red sky; dawn = rītausma, ne blāzma
 b1:1911	Moslem	Muslim	a	Muslims	c	n			
-b1:1912	Most	fruit juice			u	n		FALSE	most = vairums; Most (DE dienvidos arī) = cider
+b1:1912	Most	fruit juice			u	n	DUP		a2:535
 b1:1913	motivieren	motivate				v			
 b1:1914	Motorboot	motorboat	a	motorboats	c	n			
 b1:1915	Motorsport	motorsport			u	n			
@@ -127,10 +127,10 @@ b1:1924	Mumps	mumps			u	n		FORM	forma ar -s, bet vienskaitlis: mumps is …
 b1:1925	Mundart	dialect	a	dialects	c	n			
 b1:1926	mündig	of age				adj	R3-EXPR		come of age = kļūt pilngadīgam
 b1:1927	mündlich	oral				adj			
-b1:1928	Mündung	mouth	a	mouths	c	n	HOM		upes grīva
+b1:1928	Mündung	mouth	a	mouths	c	n	HOM		upes grīva; mute = a1:421
 b1:1929	munter	lively				adj			
 b1:1930	murmeln	mutter				v			
-b1:1931	Muschel	shell	a	shells	c	n			
+b1:1931	Muschel	seashell	a	seashells	c	n	R2-SYN		ēdama gliemene = mussel
 b1:1932	Musikstück	piece of music	a	pieces of music	c	n			
 b1:1933	Muskel	muscle	a	muscles	c	n			
 b1:1934	mustern	scrutinise				v			
@@ -138,16 +138,16 @@ b1:1935	mutlos	discouraged				adj
 b1:1936	mütterlich	maternal • motherly				adj	R1		
 b1:1937	Muttermal	birthmark	a	birthmarks	c	n			
 b1:1938	Nabel	navel	a	navels	c	n			
-b1:1939	nachahmen	imitate				v			
+b1:1939	nachahmen	imitate				v	DUP		a2:980
 b1:1940	nachdem	after				conj	HOM		
 b1:1941	Nachfolger	successor	a	successors	c	n			
-b1:1942	Nachfrage	demand			u	n			
+b1:1942	Nachfrage	demand			u	n	HOM		pieprasījums (tirgū); prasība → b1:3478
 b1:1943	nachgeben	give in				v		FORM	give – gave – given
 b1:1944	nachholen	catch up on				v		FORM	catch – caught – caught
 b1:1945	Nachkomme	descendant	a	descendants	c	n			
 b1:1946	nachlässig	careless				adj			
 b1:1947	nachprüfen	verify				v	R2-SYN		
-b1:1948	nächstens	shortly				adv	R2-SYN	FALSE	shortly = drīzumā; īsumā = briefly
+b1:1948	nächstens	shortly				adv	DUP		a2:333
 b1:1949	Nachteil	disadvantage	a	disadvantages	c	n			
 b1:1950	Nachtigall	nightingale	a	nightingales	c	n			
 b1:1951	Nachtklub	nightclub	a	nightclubs	c	n			
@@ -160,7 +160,7 @@ b1:1957	nähren	nourish				v	R2-SYN		barot (uzturēt); feed = dot ēst
 b1:1958	Naht	seam	a	seams	c	n			
 b1:1959	Narbe	scar	a	scars	c	n			
 b1:1960	Narkose	anaesthesia			u	n			ķirurģijā parasti: a general anaesthetic
-b1:1961	Narr	fool	a	fools	c	n			
+b1:1961	Narr	fool	a	fools	c	n	DUP		b1:621
 b1:1962	Naschwerk	confectionery			u	n	R2-SYN		saldumi kā preču grupa; sweets = konfektes
 b1:1963	Nation	nation	a	nations	c	n			
 b1:1964	nebenbei	incidentally				adv	R2-SYN		arī: by the way
@@ -174,12 +174,12 @@ b1:1971	neigen	tend				v		USAGE	tend to do something
 b1:1972	Neigung	inclination	an	inclinations	c	n			
 b1:1973	Gewürznelke	clove	a	cloves	c	n			
 b1:1974	Nerv	nerve	a	nerves	c	n			
-b1:1975	nerven	irritate				v	R2-SYN		
-b1:1976	Nessel	nettle	a	nettles	c	n			
+b1:1975	nerven	irritate				v	HOM		kaitināt; kairināt = b1:2278
+b1:1976	Nessel	nettle	a	nettles	c	n	DUP		b1:501
 b1:1977	Neuheit	novelty	a	novelties	c	n			
 b1:1978	Neuigkeit	piece of news	a	pieces of news	c	n		USAGE	news ir neskaitāms: a piece of news
 b1:1979	Neumond	new moon	a	new moons	c	n			
-b1:1980	nieder	down				adv			
+b1:1980	nieder	down				adv	DUP		a2:658
 b1:1981	Niederlage	defeat	a	defeats	c	n			
 b1:1982	niederknien	kneel down				v		FORM	kneel – knelt – knelt; k neizrunā
 b1:1983	Niere	kidney	a	kidneys	c	n			
@@ -196,19 +196,19 @@ b1:1993	Notaufnahme	accident and emergency department	an	accident and emergency 
 b1:1994	Notausgang	emergency exit	an	emergency exits	c	n			
 b1:1995	Notdienst	emergency service	an	emergency services	c	n			
 b1:1996	Notfall	emergency	an	emergencies	c	n			
-b1:1997	notwendig	necessary				adj			
+b1:1997	notwendig	necessary				adj	DUP		a2:1020
 b1:1998	nüchtern	sober				adj			
-b1:1999	nutzbar	usable				adj			
+b1:1999	nutzbar	usable				adj	DUP		b1:493
 b1:2000	Nutzen	benefit	a	benefits	c	n			
-b1:2001	nutzlos	useless • futile				adj	R1		futile = veltīgs, bez rezultāta
+b1:2001	nutzlos	useless				adj			
 b1:2002	Oase	oasis	an	oases	c	n		FORM	oasis – oases
 b1:2003	Obdach	shelter			u	n			
 b1:2004	Obdachlose	homeless person	a	homeless people	c	n			daudzskaitlī: homeless people, the homeless
 b1:2005	Oberfläche	surface	a	surfaces	c	n			
-b1:2006	oberhalb	above				prep			
+b1:2006	oberhalb	above				prep	DUP		a2:1634
 b1:2007	Oberhemd	shirt	a	shirts	c	n	DUP		a1:278
 b1:2008	Oberschule	secondary school	a	secondary schools	c	n			
-b1:2009	Objekt	object	an	objects	c	n			
+b1:2009	Objekt	object	an	objects	c	n	DUP		a2:569
 b1:2010	obligatorisch	compulsory				adj			
 b1:2011	Obstschale	fruit bowl	a	fruit bowls	c	n			
 b1:2012	Ochse	ox	an	oxen	c	n		FORM	ox – oxen
@@ -218,7 +218,7 @@ b1:2015	offenbar	evident				adj	R2-SYN		arī: obvious
 b1:2016	öffentlich	public				adj			
 b1:2017	offiziell	official				adj			
 b1:2018	Offizier	officer	an	officers	c	n		PAIR	officer = virsnieks, official = amatpersona
-b1:2019	Öffnung	opening	an	openings	c	n			
+b1:2019	Öffnung	opening	an	openings	c	n	HOM		atvere; atklāšana → b2:695
 b1:2020	Ohnmacht	unconsciousness			u	n			
 b1:2021	Ohrfeige	slap	a	slaps	c	n			
 b1:2022	Ökologie	ecology			u	n			
@@ -235,7 +235,7 @@ b1:2032	Opernhaus	opera house	an	opera houses	c	n
 b1:2033	Opfer	victim • sacrifice	a • a	victims • sacrifices	c	n	R1	PAIR	victim = cietušais, sacrifice = ziedojums, upuris (rituālā)
 b1:2034	opfern	sacrifice				v	HOM		
 b1:2035	Orchester	orchestra	an	orchestras	c	n			
-b1:2036	Ordner	folder	a	folders	c	n			
+b1:2036	Ordner	folder	a	folders	c	n	DUP		a2:912
 b1:2037	Organ	organ	an	organs	c	n	HOM		ķermeņa orgāns
 b1:2038	Organisation	organisation	an	organisations	c	n			
 b1:2039	Organismus	organism	an	organisms	c	n			
@@ -243,7 +243,7 @@ b1:2040	Orgel	organ	an	organs	c	n	HOM		ērģeles
 b1:2041	sich orientieren	orientate oneself				v			
 b1:2042	Original	original	an	originals	c	n			
 b1:2043	örtlich	local				adj			
-b1:2044	Ortschaft	settlement	a	settlements	c	n			
+b1:2044	Ortschaft	settlement	a	settlements	c	n	DUP		b1:147
 b1:2045	östlich	eastern				adj			
 b1:2046	Overall	overalls			pl	n			
 b1:2047	Ozon	ozone			u	n			
@@ -262,7 +262,7 @@ b1:2059	Paradies	paradise			u	n
 b1:2060	parallel	parallel				adj			
 b1:2061	Parkgebühr	parking fee	a	parking fees	c	n			
 b1:2062	Parkverbot	parking ban	a	parking bans	c	n			
-b1:2063	Parterre	ground floor	a	ground floors	c	n		USAGE	GB ground floor = pirmais stāvs, first floor = otrais stāvs
+b1:2063	Parterre	ground floor	a	ground floors	c	n	DUP		a2:417
 b1:2064	Partie	game	a	games	c	n	DUP		a1:571; šaha partija = a game of chess
 b1:2065	Partnerschaft	partnership	a	partnerships	c	n			
 b1:2066	Passierschein	pass	a	passes	c	n			
@@ -273,11 +273,11 @@ b1:2070	Pate	godfather	a	godfathers	c	n
 b1:2071	Patin	godmother	a	godmothers	c	n			
 b1:2072	peinlich	embarrassing • awkward				adj	R1		
 b1:2073	Pellkartoffel	unpeeled boiled potato	an	unpeeled boiled potatoes	c	n			? aprakstoša vārdkopa, vārdnīcā nav; jacket potato = cepts ar mizu
-b1:2074	Pelz	fur • fur coat	a • a	furs • fur coats	c	n	R1		fur = kažokāda, fur coat = kažoks
+b1:2074	Pelz	fur coat	a	fur coats	c	n			kažoks; kažokāda = fur (a2:475)
 b1:2075	Pendel	pendulum	a	pendulums	c	n			
 b1:2076	Pendelbus	shuttle bus	a	shuttle buses	c	n			
 b1:2077	Pendelzug	commuter train	a	commuter trains	c	n			
-b1:2078	per	by				prep	HOM		pa pastu = by post, ar vilcienu = by train
+b1:2078	per	by				prep	HOM		pa pastu = by post, ar vilcienu = by train; blakus = a1:78
 b1:2079	Periode	period	a	periods	c	n			
 b1:2080	Personalabteilung	human resources department	a	human resources departments	c	n			īsāk: HR department
 b1:2081	Petroleum	paraffin			u	n		FALSE	petroleum = nafta
@@ -319,19 +319,19 @@ b1:2116	Planetarium	planetarium	a	planetariums	c	n
 b1:2117	plangemäß	according to plan				adv	R3-EXPR		
 b1:2118	planmäßig	planned • systematic				adj	R1		
 b1:2119	plantschen	splash about				v			
-b1:2120	Plast	plastic			u	n			
-b1:2121	platt	flat				adj	HOM		
+b1:2120	Plast	plastic			u	n	DUP		b1:3598
+b1:2121	platt	flat				adj	DUP		a2:495
 b1:2122	platzen	burst				v		FORM	burst – burst – burst
 b1:2123	platzieren	place				v	HOM		
-b1:2124	plaudern	chat				v			
+b1:2124	plaudern	chat				v	HOM		tērzēt klātienē; čatot → a2:1658
 b1:2125	Pleite	bankruptcy			u	n			
-b1:2126	plump	clumsy				adj		FALSE	plump = apaļīgs, tukls
+b1:2126	plump	clumsy				adj	DUP		b1:3002
 b1:2127	Plunder	junk			u	n			
 b1:2128	plündern	loot				v			
-b1:2129	pochen	knock				v			
+b1:2129	pochen	knock				v	DUP		a2:818
 b1:2130	Poesie	poetry			u	n			
 b1:2131	pokern	play poker				v	R3-EXPR		
-b1:2132	Pol	pole	a	poles	c	n			ģeogrāfijā, fizikā; pole = arī miets
+b1:2132	Pol	pole	a	poles	c	n	HOM		Zemes, magnēta pols; kārts → b1:2725
 b1:2133	Polarfuchs	Arctic fox	an	Arctic foxes	c	n			
 b1:2134	Polarkreis	polar circle	a	polar circles	c	n			konkrēti: Arctic Circle, Antarctic Circle
 b1:2135	Polarlicht	aurora borealis			u	n	R2-SYN		zinātniskāk; ikdienā northern lights → b1:1989
@@ -360,19 +360,19 @@ b1:2157	Preisliste	price list	a	price lists	c	n
 b1:2158	Preissenkung	price reduction	a	price reductions	c	n			
 b1:2159	Presse	press			u	n			the press
 b1:2160	prima	first-class				adj			
-b1:2161	Prinzip	principle	a	principles	c	n		PAIR	principle = princips, principal = galvenais; direktors
+b1:2161	Prinzip	principle	a	principles	c	n	DUP		b1:1159
 b1:2162	Prise	pinch	a	pinches	c	n			a pinch of salt
-b1:2163	pro	per				prep			par (katru): per person
-b1:2164	Probe	sample • rehearsal	a • a	samples • rehearsals	c	n	R1		paraugs • mēģinājums; pārbaude = test
+b1:2163	pro	per				prep	DUP		a2:725
+b1:2164	Probe	rehearsal	a	rehearsals	c	n			teātra mēģinājums; paraugs = sample; pārbaude = test
 b1:2165	Produktion	production			u	n			
 b1:2166	produzieren	produce				v			
-b1:2167	Profit	profit	a	profits	c	n			
+b1:2167	Profit	profit	a	profits	c	n	DUP		b1:1105
 b1:2168	Prognose	forecast	a	forecasts	c	n			medicīnā: prognosis
 b1:2169	Projektor	projector	a	projectors	c	n			
 b1:2170	Promenade	promenade	a	promenades	c	n			
 b1:2171	prominent	prominent				adj			
 b1:2172	prompt	promptly				adv	R2-SYN		
-b1:2173	Prospekt	brochure	a	brochures	c	n		FALSE	prospectus = skolas vai akciju emisijas prospekts
+b1:2173	Prospekt	leaflet	a	leaflets	c	n	R2-SYN	FALSE	reklāmas lapiņa; prospectus = skolas vai akciju emisijas prospekts
 b1:2174	protestieren	protest				v			
 b1:2175	Protokoll	minutes			pl	n	HOM	FALSE	sēdes protokols; protocol = diplomātiskais, datu protokols
 b1:2176	Prozentsatz	percentage	a	percentages	c	n			
@@ -385,7 +385,7 @@ b1:2182	Pulver	powder			u	n
 b1:2183	Pumpe	pump	a	pumps	c	n	HOM		
 b1:2184	pumpen	pump				v	HOM		
 b1:2185	Puppentheater	puppet theatre	a	puppet theatres	c	n			
-b1:2186	Putz	plaster			u	n			
+b1:2186	Putz	plaster			u	n	HOM		sienas apmetums; ģipsis = b1:1114, plāksteris = a2:1077
 b1:2187	Qual	agony			u	n			
 b1:2188	quälen	torment				v	HOM		
 b1:2189	Qualm	smoke			u	n	HOM		
@@ -401,7 +401,7 @@ b1:2198	quetschen	squeeze				v
 b1:2199	Quirl	whisk	a	whisks	c	n			
 b1:2200	Rabe	raven	a	ravens	c	n			
 b1:2201	Rache	revenge			u	n			
-b1:2202	Rachen	throat	a	throats	c	n			
+b1:2202	Rachen	throat	a	throats	c	n	DUP		b1:1487
 b1:2203	rächen	avenge				v		PAIR	avenge (v), revenge (n)
 b1:2204	sich rächen	take revenge				v	R3-EXPR	FORM	take – took – taken; take revenge on somebody
 b1:2205	Radau	racket	a	rackets	c	n	R2-SYN		sarunvalodā: liels troksnis; arī tenisa rakete
@@ -413,15 +413,15 @@ b1:2210	ragen	rise up				v		FORM	rise – rose – risen
 b1:2211	Rahmen	frame • framework	a • a	frames • frameworks	c	n	R1		frame = rāmis, framework = ietvars (pārnestā nozīmē)
 b1:2212	Rang	rank	a	ranks	c	n			
 b1:2213	Ranzen	satchel	a	satchels	c	n			
-b1:2214	rasch	quick				adj			
+b1:2214	rasch	rapid				adj	R2-SYN		par norisi: rapid growth
 b1:2215	rasen	speed				v	HOM	FORM	speed – sped – sped
 b1:2216	Rasenmäher	lawnmower	a	lawnmowers	c	n			
 b1:2217	Rasierklinge	razor blade	a	razor blades	c	n			
 b1:2218	Rasierzeug	shaving kit	a	shaving kits	c	n			? Vikivārdnīcā shaving kit = kosmētikas somiņa
 b1:2219	raspeln	grate				v			
-b1:2220	Rasse	breed • race	a • a	breeds • races	c	n	R1		breed = dzīvnieku šķirne, race = rase
-b1:2221	Rast	rest			u	n	HOM		
-b1:2222	rasten	rest				v	HOM		
+b1:2220	Rasse	breed • race	a • a	breeds • races	c	n	HOM		breed = dzīvnieku šķirne, race = rase; sacīkstes → a2:1152
+b1:2221	Rast	rest			u	n	HOM		atpūta; atlikums → a2:1158
+b1:2222	rasten	take a break				v	R2-SYN	FORM	take – took – taken; apstāties atpūsties ceļā
 b1:2223	Rat	council	a	councils	c	n		PAIR	council = padome, counsel = padoms, advokāts
 b1:2224	Rate	instalment	an	instalments	c	n		FALSE	rate = likme, temps
 b1:2225	Ratenzahlung	payment by instalments			u	n			
@@ -432,20 +432,20 @@ b1:2229	Rattenfalle	rat trap	a	rat traps	c	n
 b1:2230	Rattengift	rat poison			u	n			
 b1:2231	rauben	rob				v		PAIR	rob a person, a bank; steal a thing
 b1:2232	Raucherabteil	smoking compartment	a	smoking compartments	c	n			
-b1:2233	räuchern	smoke				v	HOM		kūpināt (gaļu, zivis); smēķēt → a1:490
+b1:2233	räuchern	smoke				v	HOM		kūpināt (gaļu, zivis); smēķēt = a1:490
 b1:2234	räumen	clear • vacate				v	R1		clear = novākt, vacate = atbrīvot (telpas)
 b1:2235	Raumschiff	spaceship	a	spaceships	c	n			
 b1:2236	Rausch	intoxication			u	n			
-b1:2237	rauschen	rustle				v			t neizrunā
-b1:2238	Rauschgift	drug	a	drugs	c	n			arī: zāles
+b1:2237	rauschen	rustle				v	DUP		b1:1550
+b1:2238	Rauschgift	drug	a	drugs	c	n	DUP		b1:612
 b1:2239	reagieren	react				v			
 b1:2240	Reaktion	reaction	a	reactions	c	n			
 b1:2241	realisieren	implement				v		FALSE	realise parasti = aptvert, saprast
-b1:2242	Rechen	rake	a	rakes	c	n			
+b1:2242	Rechen	rake	a	rakes	c	n	DUP		b1:1200
 b1:2243	rechtfertigen	justify				v			
 b1:2244	rechtzeitig	in time				adv	R3-EXPR	PAIR	in time = laikus, on time = precīzi laikā
 b1:2245	Reck	high bar	a	high bars	c	n			
 b1:2246	Redakteur	editor	an	editors	c	n			
 b1:2247	Redaktion	editorial office	an	editorial offices	c	n			
-b1:2248	Redensart	expression	an	expressions	c	n			
+b1:2248	Redensart	idiom	an	idioms	c	n	R2-SYN		nemainīgs izteiciens
 b1:2249	Redner	speaker	a	speakers	c	n	HOM		arī: skaļrunis

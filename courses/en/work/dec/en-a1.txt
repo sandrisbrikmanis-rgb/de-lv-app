@@ -76,7 +76,7 @@ a1:74|tree|c
 a1:75|mean|v||FORM|mean – meant
 a1:76|strawberry|c
 a1:77|begin|v|R2-SYN|FORM|begin – began – begun
-a1:78|by|prep|R2-SYN||pie, blakus; pie cilvēka: at somebody's
+a1:78|by|prep|HOM||pie, blakus; pie cilvēka: at somebody's; pa (pastu) = b1:2078
 a1:79|both|det
 a1:80|leg|c||USAGE|kāja: leg / foot
 a1:81|example|c
@@ -123,7 +123,7 @@ a1:121|café|c
 a1:122|CD|c
 a1:123|computer|c
 a1:124|cousin|c
-a1:125|cousin|c|DUP||angļu cousin abām dzimtēm
+a1:125|cousin|c|DUP||a1:124; angļu cousin abām dzimtēm
 a1:126|there|adv
 a1:127|thank|v
 a1:128|then|adv||PAIR|then / than
@@ -191,7 +191,7 @@ a1:189|fish|c||FORM|daudzskaitlis fish
 a1:190|bottle|c
 a1:191|meat|u
 a1:192|fly|v||FORM|fly – flew – flown
-a1:193|plane|c|||der GB un US; pilnā forma GB aeroplane, US airplane
+a1:193|plane|c|HOM||lidmašīna; der GB un US (GB aeroplane, US airplane); ēvele = b1:1284
 a1:194|river|c
 a1:195|photo|c
 a1:196|question|c
@@ -204,7 +204,7 @@ a1:202|friend • girlfriend|c|R1|USAGE|girlfriend parasti = mīļotā meitene
 a1:203|friendly • kind|adj|R1
 a1:204|fresh|adj
 a1:205|early|adj
-a1:206|spring|c
+a1:206|spring|c|HOM||pavasaris; atspere = b1:2705, avots = b1:2194
 a1:207|breakfast|c
 a1:208|have breakfast|v|R3-EXPR
 a1:209|five|num
@@ -369,7 +369,7 @@ a1:367|unfortunately|adv
 a1:368|quiet|adj||PAIR|quiet / quite
 a1:369|read|v||FORM|read – read (izruna red)
 a1:370|last|adj
-a1:371|people|pl||FORM|people are
+a1:371|people|pl|HOM|FORM|cilvēki: people are; tauta = b1:3139
 a1:372|light|c
 a1:373|dear|adj
 a1:374|love|u
@@ -394,7 +394,7 @@ a1:392|sometimes|adv
 a1:393|mandarin|c
 a1:394|man|c||FORM|man – men; vīrs → a1:728 husband
 a1:395|jam|u||FALSE|marmalade = tikai citrusaugļu ievārījums
-a1:396|March|np
+a1:396|March|np|HOM||mēnesis, vienmēr ar lielo burtu
 a1:397|mouse|c||FORM|mouse – mice
 a1:398|sea|c
 a1:399|flour|u
@@ -419,7 +419,7 @@ a1:417|tomorrow|adv
 a1:418|morning|c
 a1:419|in the morning|adv|R3-EXPR
 a1:420|tired|adj
-a1:421|mouth|c
+a1:421|mouth|c|HOM||mute; upes grīva = b1:1928
 a1:422|music|u
 a1:423|must • have to|v|R1|PAIR|must / have to; mustn't = nedrīkst
 a1:424|mother|c
@@ -488,7 +488,7 @@ a1:486|point|c
 a1:487|clean|v|HOM
 a1:488|ride a bike|v|R3-EXPR
 a1:489|rubber|c
-a1:490|smoke|v
+a1:490|smoke|v|HOM||smēķēt; kūpināt = b1:2233
 a1:491|right|adv
 a1:492|talk|v|R2-SYN
 a1:493|rain|u
@@ -575,7 +575,7 @@ a1:573|toy|c
 a1:574|language|c
 a1:575|strong|adj
 a1:576|stand|v||FORM|stand – stood
-a1:577|star|c
+a1:577|star|c|HOM||debess zvaigzne; slavenība → a2:1722
 a1:578|street|c||PAIR|street / road
 a1:579|tram|c
 a1:580|piece|c
@@ -588,7 +588,7 @@ a1:586|day|c
 a1:587|aunt|c
 a1:588|dance|v
 a1:589|bag|c
-a1:590|cup|c
+a1:590|cup|c|HOM||tase; sporta kauss = b1:549
 a1:591|taxi|c
 a1:592|tea|u
 a1:593|phone|c
@@ -597,7 +597,7 @@ a1:595|plate|c
 a1:596|expensive|adj
 a1:597|text|c
 a1:598|animal|c
-a1:599|table|c
+a1:599|table|c|HOM||galds; tabula = a2:1411
 a1:600|daughter|c
 a1:601|toilet|c
 a1:602|tomato|c||FORM|tomato – tomatoes
@@ -605,7 +605,7 @@ a1:603|stairs|pl
 a1:604|drink|v|HOM|FORM|drink – drank – drunk
 a1:605|do|v|DUP||a1:386 do • make
 a1:606|door|c
-a1:607|underground|u
+a1:607|underground|u|HOM||metro; pagrīde = b2:1837
 a1:608|over • about|prep|R1
 a1:609|everywhere|adv
 a1:610|the day after tomorrow|adv|R3-EXPR

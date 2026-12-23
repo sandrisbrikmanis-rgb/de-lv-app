@@ -2,31 +2,31 @@ b2:0|responsibility|u||USAGE|responsibility for (ne: of)
 b2:1|influence|v||USAGE|influence sb, bez „on”; lietvārds: influence on
 b2:2|prerequisite|c
 b2:3|sustainable|adj
-b2:4|agree|v||USAGE|agree with sb, agree to sth
-b2:5|object|v||USAGE|object to; contradict = runāt pretī
+b2:4|agree|v|HOM|USAGE|piekrist: agree with sb, agree to sth; vienoties = b1:3362
+b2:5|contradict|v|R2-SYN||runāt pretī; contradict somebody, bez to
 b2:6|development|u
 b2:7|acrobat|c
 b2:8|acrobatics|u||FORM|vienmēr ar -s, bez daudzskaitļa
 b2:9|act • document|c
-b2:10|acceptable|adj
+b2:10|acceptable|adj|DUP||b1:126
 b2:11|alibi|c
 b2:12|alcoholism|u
-b2:13|concern|v|||as far as I'm concerned = kas attiecas uz mani
+b2:13|concern|v|DUP||b1:408
 b2:14|analysis|c||FORM|analysis – analyses
 b2:15|extension • cultivation|c|||extension = piebūve; cultivation (audzēšana) neskaitāms
-b2:16|produce|v|R2-SYN
-b2:17|cite • lead|v||FORM|lead – led – led
-b2:18|appropriate|adj|R2-SYN
-b2:19|concern • take action against|v||FORM|take – took – taken
+b2:16|produce|v|DUP||b1:2166
+b2:17|cite|v|||minēt (piemēru); vadīt = lead (a2:539)
+b2:18|appropriate|adj|DUP||b1:109
+b2:19|take action against|v|R3-EXPR|FORM|take – took – taken
 b2:20|belong to|v
 b2:21|share price|c
 b2:22|all sorts of|adj|R3-EXPR
 b2:23|on the other hand|adv|R3-EXPR
-b2:24|otherwise|adv
+b2:24|or else|conj|R2-SYN||pretējā gadījumā
 b2:25|begin • break open|v||FORM|begin – began – begun; break – broke – broken
 b2:26|start braking|v|R3-EXPR
-b2:27|make friends|v|R3-EXPR|FORM|make – made – made; make friends with sb
-b2:28|allegedly • apparently|adv
+b2:27|make friends|v|DUP||b1:281
+b2:28|allegedly|adv
 b2:29|innate • congenital|adj|||congenital – medicīnā
 b2:30|created • invested|adj
 b2:31|ordered|adj
@@ -40,11 +40,11 @@ b2:38|evening prayer|c
 b2:39|thirst for adventure|u
 b2:40|waste product|c
 b2:41|derogatory|adj
-b2:42|dispatch • serve|v
+b2:42|dispatch|v|||
 b2:43|come to terms with|v|R3-EXPR|FORM|come – came – come
 b2:44|apart from|prep|R3-EXPR
 b2:45|weary|adj|R2-SYN
-b2:46|settled|adj
+b2:46|settled|adj|DUP||a2:6
 b2:47|demarcate • distance oneself|v|||distance oneself from
 b2:48|abyss|c
 b2:49|tap • bug|v||PAIR|tap a phone / bug a room (paslēpt mikrofonu)
@@ -57,39 +57,39 @@ b2:55|disarmament|u
 b2:56|sales market|c|||? vārdnīcās neapstiprināts; PONS: market
 b2:57|revolting|adj|R2-SYN
 b2:58|push away • deport|v
-b2:59|chop off • refuse|v
+b2:59|chop off|v|||noraidīt = turn down, reject
 b2:60|tow away|v
 b2:61|deter • cool rapidly|v|||deter = atturēt ar bailēm; cool rapidly – virtuvē, tehnikā
-b2:62|transcript • copy|c
+b2:62|transcript|c
 b2:63|secrete • isolate|v
 b2:64|descent|u|R2-SYN|PAIR|descent = izcelsme / decent = pieklājīgs
 b2:65|detour • short trip|c
 b2:66|vote • coordinate|v
 b2:67|vote|c
 b2:68|repulsive|adj
-b2:69|crash • fall|c
+b2:69|crash|c|||lidmašīnas nogāšanās; kritiens = fall (b1:2815)
 b2:70|absurd|adj
 b2:71|clear away • wear out|v||FORM|wear – wore – worn
 b2:72|resign • cede|v
-b2:73|differ • deviate|v
-b2:74|reject|v
+b2:73|deviate|v|||deviate from
+b2:74|reject|v|DUP||b1:61
 b2:75|avert|v|R2-SYN
 b2:76|affair|c
 b2:77|turn away from|v
 b2:78|turn-off • branch|c
 b2:79|groan|v
-b2:80|affected • conceited|adj
+b2:80|affected|adj|||samākslots, manierīgs
 b2:81|at once|adv|R3-EXPR
 b2:82|analyse|v
-b2:83|hint • indication|c
-b2:84|indicate • hint|v
+b2:83|hint • indication|c|DUP||b1:3260
+b2:84|indicate • hint|v|DUP||b1:148
 b2:85|grace|u
 b2:86|approximate|adj|||apst. vārds: approximately
 b2:87|anorak|c
-b2:88|candidate • contender|c
-b2:89|area|c
+b2:88|contender|c|||
+b2:89|area|c|DUP||a2:568
 b2:90|aria|c
-b2:91|armchair|c
+b2:91|armchair|c|DUP||a2:1282
 b2:92|aster|c
 b2:93|atomic bomb|c
 b2:94|nuclear energy|u
@@ -97,7 +97,7 @@ b2:95|exploit|v
 b2:96|exploitation|u
 b2:97|auction|c
 b2:98|impose oneself on|v|R3-EXPR
-b2:99|appeal • call|c
+b2:99|appeal • call|c|DUP||b1:164
 b2:100|explanation|c
 b2:101|eye disease|c
 b2:102|eye for distance|u|||have a good eye for distance
@@ -106,18 +106,18 @@ b2:104|comment • expression|c
 b2:105|expose • suspend|v|||expose sb to sth = pakļaut
 b2:106|hopeless|adj
 b2:107|unharness • relax|v
-b2:108|equip • furnish|v
+b2:108|equip|v|||
 b2:109|die out|v||FORM|die – dying
-b2:110|stuff|v
-b2:111|flow out • radiate|v
-b2:112|deliver • fight out|v||FORM|fight – fought – fought
+b2:110|stuff|v|DUP||b1:2768
+b2:111|flow out|v|||izstarot = radiate (a2:160)
+b2:112|deliver • fight out|v|DUP||a2:886
 b2:113|drive out • wean off|v||FORM|drive – drove – driven
-b2:114|stamp out • leave|v||FORM|leave – left – left; stamp out = izmīt (uguni)
-b2:115|foreign|adj
+b2:114|stamp out • leave|v|HOM|FORM|leave – left – left; izstāties = leave; stamp out = izmīt (uguni)
+b2:115|foreign|adj|DUP||b1:3400
 b2:116|evasive|adj
 b2:117|expel • prove|v
 b2:118|throw out • eject|v||FORM|throw – threw – thrown
-b2:119|evaluate|v
+b2:119|evaluate|v|DUP||b1:425
 b2:120|honour • stand out|v||FORM|stand – stood – stood
 b2:121|award • decoration|c
 b2:122|autonomous|adj
@@ -130,7 +130,7 @@ b2:128|sort code|c
 b2:129|bank robbery|c
 b2:130|banker's draft|c
 b2:131|bank raid|c|R2-SYN
-b2:132|bankruptcy|u
+b2:132|bankruptcy|u|DUP||b1:2125
 b2:133|barbarism|u
 b2:134|bareheaded|adj
 b2:135|merciful • compassionate|adj
@@ -145,22 +145,22 @@ b2:143|site manager|c
 b2:144|tree nursery|c
 b2:145|construction|u
 b2:146|cultivate • build on|v||FORM|build – built – built
-b2:147|require|v
+b2:147|require|v|DUP||a2:229
 b2:148|afflict • attack|v
-b2:149|deal with|v||FORM|deal – dealt – dealt
-b2:150|transport • promotion|c|||transport (pārvadāšana) neskaitāms; promotion = paaugstinājums
-b2:151|authority|u
-b2:152|desire • demand|v
+b2:149|deal with|v|HOM|FORM|deal – dealt – dealt; nodarboties ar tēmu; nokārtot → b1:799
+b2:150|promotion|c|||paaugstinājums amatā; pārvadāšana = transport
+b2:151|authority|u|HOM||pilnvara (u); iestāde (c) → b1:310
+b2:152|desire|v
 b2:153|eager|adj
 b2:154|pardon|v
 b2:155|content oneself with|v|R3-EXPR
 b2:156|favour • promote|v
 b2:157|assess|v
 b2:158|insist • persist|v||USAGE|insist on, persist in
-b2:159|persistent|adj
-b2:160|protect|v
+b2:159|persistent|adj|DUP||b2:1068
+b2:160|safeguard|v|R2-SYN||oficiāli: safeguard interests, rights
 b2:161|allowance • grant|c
-b2:162|casual|adj|||in passing = garām ejot
+b2:162|incidental|adj|R2-SYN
 b2:163|unprecedented|adj
 b2:164|assistance|u|R2-SYN
 b2:165|assist|v|R2-SYN
@@ -169,7 +169,7 @@ b2:167|attend|v||USAGE|attend a meeting, bez „to”
 b2:168|etch • stain|v
 b2:169|affirm|v
 b2:170|elderly|adj
-b2:171|confess|v|R2-SYN
+b2:171|confess|v|DUP||b2:962
 b2:172|reaffirm|v|R2-SYN
 b2:173|floor covering|c
 b2:174|road surface|c
@@ -181,19 +181,19 @@ b2:179|revive|v
 b2:180|come to life|v|R3-EXPR|FORM|come – came – come
 b2:181|stout|adj
 b2:182|expose|v|HOM||foto: expose a film; pakļaut → aussetzen
-b2:183|liking • wish|c
-b2:184|amuse|v
-b2:185|seize|v
+b2:183|liking • wish|c|DUP||b1:2825
+b2:184|amuse|v|DUP||b1:107
+b2:185|seize|v|DUP||b1:788
 b2:186|designation|c
 b2:187|tax consultant|c
 b2:188|entitle|v||USAGE|be entitled to
 b2:189|eloquent|adj|||daiļrunīgs; talkative = pļāpīgs
 b2:190|enrich|v
 b2:191|mining|u
-b2:192|rescue • harvest|v
+b2:192|rescue • harvest|v|DUP||a2:1160
 b2:193|miner|c||PAIR|miner = kalnracis / minor = nepilngadīgais
-b2:194|mine|c
-b2:195|crack • burst|v||FORM|burst – burst – burst
+b2:194|mine|c|DUP||b1:1877
+b2:195|crack • burst|v|HOM|FORM|crack = plaisāt; burst = plīst (burst – burst – burst); krakšķēt → b1:1543
 b2:196|appoint|v
 b2:197|refer to|v
 b2:198|be based on|v|R3-EXPR
@@ -208,47 +208,47 @@ b2:206|swear • implore|v||FORM|swear – swore – sworn
 b2:207|obsessed • possessed|adj||PAIR|obsessed with (ideju) / possessed by (dēmonu)
 b2:208|settle • populate|v
 b2:209|consciousness|u|DUP||tas pats, kas b2:236 Bewusstsein
-b2:210|record|v
+b2:210|record|v|DUP||a2:150
 b2:211|stock • inventory|c
-b2:212|constant|adj
-b2:213|strengthen • encourage|v
+b2:212|constant|adj|DUP||b1:2722
+b2:213|strengthen • encourage|v|DUP||a2:131
 b2:214|bribe|v
-b2:215|corrupt|adj
-b2:216|irradiate • illuminate|v
-b2:217|dispute • cover|v|||cover the costs = segt izdevumus
+b2:215|corrupt|adj|DUP||b2:1199
+b2:216|irradiate|v
+b2:217|dispute|v|||apstrīdēt; segt izdevumus = cover the costs
 b2:218|dismayed • bewildered|adj
 b2:219|engage in • participate in|v
-b2:220|anaesthesia|u
+b2:220|anaesthesia|u|DUP||b1:1960
 b2:221|assert|v
-b2:222|consideration|u|||take into consideration = ņemt vērā
-b2:223|behave|v
+b2:222|consideration|u|DUP||b2:720
+b2:223|behave|v|DUP||b1:341
 b2:224|works council|c
 b2:225|fraud • deceit|u
 b2:226|grant leave • suspend|v
 b2:227|loot • prey|u|||loot = laupījums; prey = medījums
-b2:228|armament|u
+b2:228|armament|u|DUP||b1:183
 b2:229|prove oneself|v|R3-EXPR
 b2:230|tried and tested|adj|R3-EXPR
-b2:231|overcome • cope with|v||FORM|overcome – overcame – overcome
+b2:231|overcome • cope with|v|DUP||b1:2958
 b2:232|well-versed|adj|||well-versed in
 b2:233|irrigation|u
-b2:234|application|c
+b2:234|job application|c|R2-SYN||pieteikums darbam ar visiem dokumentiem
 b2:235|grant|v
 b2:236|consciousness|u||PAIR|consciousness = samaņa / conscience = sirdsapziņa
 b2:237|restrain|v|R2-SYN
 b2:238|testify to|v
-b2:239|connection • cover|c|||cover = pārvalks
+b2:239|relation|c|R2-SYN||in relation to = attiecībā uz; pārvalks = cover (b1:1323)
 b2:240|regarding|prep
-b2:241|conquer|v|R2-SYN
-b2:242|supple • flexible|adj
-b2:243|bend|c
+b2:241|conquer|v|HOM||pārvarēt (bailes, kalnu); iekarot → b1:812
+b2:242|supple|adj|||arī flexible (b1:3477)
+b2:243|curve|c|R2-SYN||līks, izliekts; ceļa līkums = bend
 b2:244|at times|adv|R3-EXPR
 b2:245|sculptor|c
 b2:246|figurative|adj
-b2:247|portrait|c
+b2:247|portrait|c|DUP||b1:2144
 b2:248|approve of|v
-b2:249|bond • binding|c|||ķīmiska / emocionāla saite; binding = slēpju stiprinājums
-b2:250|within|prep
+b2:249|bond|c|||ķīmiska / emocionāla saite; slēpju stiprinājums = binding
+b2:250|within|prep|DUP||b1:1371
 b2:251|domestic trade|u
 b2:252|beeswax|u
 b2:253|beehive|c
@@ -262,7 +262,7 @@ b2:260|wind orchestra|c
 b2:261|lead content|u||USAGE|lead (svins) izrunā „led”
 b2:262|containing lead|adj|R3-EXPR|USAGE|lead (svins) izrunā „led”
 b2:263|bleach|v
-b2:264|dazzle • deceive|v
+b2:264|dazzle|v|||
 b2:265|unexploded bomb • dud|c
 b2:266|lightning conductor|c||USAGE|lightning (zibens) – nejaukt ar lighting (apgaismojums)
 b2:267|flash|c|||flashlight (ASV) = kabatas lukturītis
@@ -286,10 +286,10 @@ b2:284|landing stage|c
 b2:285|board|u|HOM||on board = uz klāja; overboard = pār bortu
 b2:286|logbook|c
 b2:287|stock exchange|c
-b2:288|border • trim|c|||auduma apmale
-b2:289|slope • embankment|c
+b2:288|trim|c|||auduma apmale; robeža = border (a2:603)
+b2:289|slope • embankment|c|DUP||b1:52
 b2:290|messenger|c
-b2:291|fallow • uncultivated|adj
+b2:291|fallow|adj
 b2:292|fire damage|u
 b2:293|scene of the fire|c
 b2:294|arson attack|c
@@ -301,7 +301,7 @@ b2:299|brewery|c
 b2:300|brown coal|u
 b2:301|windsurfing|u
 b2:302|letter bomb|c
-b2:303|brilliant|adj
+b2:303|brilliant|adj|HOM||lielisks; ģeniāls = b1:1059
 b2:304|brood|v|||brood over = drūmi prātot
 b2:305|beech|c||PAIR|beech = dižskābardis / beach = pludmale
 b2:306|bookkeeper|c
@@ -316,9 +316,9 @@ b2:314|federal state|c
 b2:315|federation|c
 b2:316|German Armed Forces|pl||FORM|tikai daudzskaitlī
 b2:317|alliance|c
-b2:318|burden|c
+b2:318|burden|c|DUP||b1:1727
 b2:319|guarantor|c
-b2:320|vouch for • guarantee|v
+b2:320|vouch for|v|||garantēt = guarantee (b1:3487)
 b2:321|civic • bourgeois|adj
 b2:322|chaotic person|c
 b2:323|charter|v
@@ -338,71 +338,71 @@ b2:336|badger|c
 b2:337|roof tile|c
 b2:338|dahlia|c
 b2:339|of that time|adj|R3-EXPR
-b2:340|dam|c
+b2:340|dam|c|DUP||b1:2729
 b2:341|get dark • dawn|v||FORM|get – got – got
 b2:342|dusk • dawn|u||PAIR|dusk = krēsla vakarā; dawn = rītausma
 b2:343|steam|v
 b2:344|muffle • steam|v|||muffle = klusināt; steam = tvaicēt
 b2:345|damper|c
 b2:346|steam heating|u
-b2:347|present|v
-b2:348|performance|c
+b2:347|present|v|DUP||b1:3606
+b2:348|performance|c|DUP||b1:3165
 b2:349|set out • explain|v||FORM|set – set – set
 b2:350|loan|c
 b2:351|intestine|c
 b2:352|intestinal infection|c
 b2:353|portrayal • account|c
-b2:354|existence|u
+b2:354|existence|u|DUP||b1:565
 b2:355|the one|pron|DUP||tas pats, kas b2:381 derjenige
 b2:356|file|c
-b2:357|data storage • memory|u
+b2:357|data storage|u|||datora atmiņa = memory (a2:421)
 b2:358|storage medium|c||FORM|medium – media
 b2:359|date|c|HOM||datele; arī datums (a1:131)
 b2:360|down|u|HOM||dūnas; arī „lejup”
 b2:361|drug dealer|c
 b2:362|debate|c
 b2:363|deck|c
-b2:364|defect • fault|c
+b2:364|defect|c|||
 b2:365|deficit • shortage|c
 b2:366|elastic • stretchy|adj
-b2:367|stretch|v
+b2:367|stretch|v|DUP||b1:2664
 b2:368|on your part|adv|R3-EXPR
-b2:369|because of you • for your sake|adv|R3-EXPR
-b2:370|declaration|c
+b2:369|for your sake|adv|R3-EXPR||tevis dēļ (tavā labā); arī because of you (b1:840)
+b2:370|declaration|c|DUP||b1:795
 b2:371|delegate|c
-b2:372|delicate • delicious|adj
-b2:373|offence|c|R2-SYN
-b2:374|deny|v||FORM|deny – denied – denied
-b2:375|resignation|c
+b2:372|delicate • delicious|adj|DUP||b2:2785; a1:361
+b2:373|offence|c|DUP||b1:3061
+b2:374|deny|v|DUP||b2:1243
+b2:375|resignation|c|DUP||b2:1532
 b2:376|humiliate|v
 b2:377|conceivable|adj
 b2:378|out of place|adj|R3-EXPR
 b2:379|deposit|v
 b2:380|such|adj||USAGE|such a thing, such people
 b2:381|the one|pron|R3-EXPR||the one who / the one that
-b2:382|interpret • point to|v
+b2:382|interpret • point to|v|DUP||a2:112
 b2:383|interpretation|c
 b2:384|foreign currency|u
 b2:385|foreign exchange market|c
-b2:386|exchange rate|c
-b2:387|squad|c|||policijas nodaļa, piem., drugs squad
+b2:386|exchange rate|c|DUP||b1:3207
+b2:387|squad|c|HOM||policijas nodaļa, piem., drugs squad; sastāvs, vienība → b1:1444
 b2:388|murder squad|c
-b2:389|slide|c
+b2:389|slide|c|HOM||diapozitīvs; slidkalniņš → b1:2367
 b2:390|diagnosis|c||FORM|diagnosis – diagnoses
-b2:391|dialect|c
+b2:391|dialect|c|DUP||b1:1925
 b2:392|dietetic food|u
 b2:393|write poetry|v|R3-EXPR|FORM|write – wrote – written
-b2:394|poetry|u
+b2:394|poetry|u|DUP||b1:2130
 b2:395|thicket|c
-b2:396|obstinate|adj|R2-SYN
+b2:396|pig-headed|adj|R2-SYN||nedaudz noniecinoši
 b2:397|the one|pron|DUP||tas pats, kas b2:381 derjenige
 b2:398|floorboard • hall|c|||hall = priekštelpa; arī zāle
 b2:399|on duty|adj|R3-EXPR
-b2:400|official|adj
+b2:400|official|adj|DUP||b1:2017
 b2:401|on this side of|prep|R3-EXPR
-b2:402|hire|v
-b2:403|management|u
-b2:404|conductor|c||USAGE|diriģents; arī konduktors
+b2:402|hire|v|DUP||b2:2466
+b2:403|management|u|DUP||a2:880
+b2:404|conductor|c|HOM|USAGE|orķestra diriģents; konduktors = b1:2403
 b2:405|floppy disk|c
 b2:406|discreet|adj||PAIR|discreet = diskrēts / discrete = atsevišķs
 b2:407|discus throwing|u
@@ -411,16 +411,16 @@ b2:409|dividend|c
 b2:410|dock|c
 b2:411|jackdaw|c
 b2:412|cathedral|c||FALSE|dome = kupols
-b2:413|thunder • rumble|v
+b2:413|thunder|v
 b2:414|dope|v
 b2:415|doping|u|||viela: performance-enhancing drug
 b2:416|ambiguous|adj
 b2:417|quintal|c|||100 kg; reti lietots vārds
 b2:418|thorn|c
 b2:419|thorny|adj
-b2:420|dry|v||FORM|dry – dried – dried
+b2:420|dry|v|DUP||a2:1471
 b2:421|dried vegetables|pl
-b2:422|dried fruit|u
+b2:422|dried fruit|u|DUP||b1:232
 b2:423|cod|c||FORM|daudzskaitlis: cod
 b2:424|tinned meat|u
 b2:425|condensed milk|u
@@ -429,22 +429,22 @@ b2:427|dose|c
 b2:428|marsh marigold|c
 b2:429|dragée|c
 b2:430|wireless|adj
-b2:431|cable railway|c
+b2:431|cable railway|c|DUP||b1:2586
 b2:432|dramatist • playwright|c
-b2:433|urge • drive|c
-b2:434|push • urge|v
-b2:435|dirt • mud|u
-b2:436|filming|u
+b2:433|urge • drive|c|DUP||b1:2917
+b2:434|urge|v|||urge sb to do sth
+b2:435|filth|u|R2-SYN||dubļi = mud (b1:2449)
+b2:436|filming|u|DUP||b1:895
 b2:437|lathe|c
 b2:438|propelling pencil|c
-b2:439|rotation • revolution|c
+b2:439|rotation|c|||viens apgrieziens arī revolution
 b2:440|triple jump|u
-b2:441|thresh • beat|v||FORM|beat – beat – beaten; beat egg whites
+b2:441|thresh|v
 b2:442|male model|c
 b2:443|penetrate • insist on|v
 b2:444|drug addiction|u
 b2:445|threat|c
 b2:446|fruit drop|c
 b2:447|thrush|c
-b2:448|throttle • stifle|v
+b2:448|throttle|v
 b2:449|dot-matrix printer|c

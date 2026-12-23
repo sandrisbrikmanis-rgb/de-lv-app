@@ -5,17 +5,17 @@ c2:2	Stichhaltigkeit	validity			u	n			argumenta, pamatojuma pamatotība
 c2:3	unmissverständlich	unequivocal				adj			
 c2:4	Wechselwirkung	interaction	an	interactions	c	n			
 c2:5	veranschaulichen	illustrate				v			
-c2:6	Schlussfolgerung	conclusion	a	conclusions	c	n			
-c2:7	Sorgfaltspflicht	duty of care	a	duties of care	c	n			
+c2:6	Schlussfolgerung	conclusion	a	conclusions	c	n	HOM		secinājums; noslēgums → b1:73
+c2:7	Sorgfaltspflicht	duty of care	a	duties of care	c	n	DUP		b2:1659
 c2:8	Anfangsbuchstabe	initial letter	an	initial letters	c	n			
 c2:9	Anführungszeichen	quotation mark	a	quotation marks	c	n			parasti daudzskaitlī; GB arī inverted commas
-c2:10	Abschlussprüfung	final exam	a	final exams	c	n			
+c2:10	Abschlussprüfung	final exam	a	final exams	c	n	DUP		b1:56
 c2:11	Arbeitserlaubnis	work permit	a	work permits	c	n			
 c2:12	Teilnehmerausweis	participant card	a	participant cards	c	n			? salikums avotos nav apstiprināts
 c2:13	batteriebetrieben	battery-powered				adj			
 c2:14	beaufsichtigen	supervise				v			
 c2:15	Lebensbedingungen	living conditions			pl	n			
-c2:16	Behandlungsraum	consulting room	a	consulting rooms	c	n			LV „ārsta kabinets”; PONS vācu vārdam: treatment room
+c2:16	Behandlungsraum	treatment room	a	treatment rooms	c	n	R2-SYN		
 c2:17	beispielsweise	for example				adv	R3-EXPR		
 c2:18	Mitgliedsbeitrag	membership fee	a	membership fees	c	n			
 c2:19	benachrichtigen	notify				v			notify someone of something
@@ -23,16 +23,16 @@ c2:20	Benzingutschein	petrol voucher	a	petrol vouchers	c	n			? caurspīdīgs sal
 c2:21	Benzinkanister	petrol can	a	petrol cans	c	n			
 c2:22	Benzinverbrauch	petrol consumption			u	n			PONS: fuel consumption (degvielas patēriņš)
 c2:23	Bequemlichkeit	convenience			u	n	R2-SYN		ērtība, izdevīgums; comfort = komforts
-c2:24	berücksichtigen	take into account				v	R3-EXPR	FORM	take – took – taken
+c2:24	berücksichtigen	take into account				v	DUP		a2:210
 c2:25	Berufsausbildung	vocational training			u	n			
 c2:26	Tintenstrahldrucker	inkjet printer	an	inkjet printers	c	n			
 c2:27	Gewichtseinheit	unit of weight	a	units of weight	c	n			
-c2:28	Elementarkenntnisse	basic knowledge			u	n		USAGE	knowledge nav daudzskaitļa
+c2:28	Elementarkenntnisse	basic knowledge			u	n	DUP		b1:1157
 c2:29	entgegenkommen	come to meet • accommodate				v	R1	FORM	come – came – come; accommodate = piekāpties, izpalīdzēt
 c2:30	Gebrauchtwagen	second-hand car	a	second-hand cars	c	n			
-c2:31	Geburtsurkunde	birth certificate	a	birth certificates	c	n			
+c2:31	Geburtsurkunde	birth certificate	a	birth certificates	c	n	DUP		c1:67
 c2:32	Gehaltsabrechnung	payslip	a	payslips	c	n			
-c2:33	Gehaltserhöhung	pay rise	a	pay rises	c	n			
+c2:33	Gehaltserhöhung	salary increase	a	salary increases	c	n	R2-SYN		
 c2:34	Gehirnerschütterung	concussion	a	concussions	c	n			GB bieži neskaitāms: suffer concussion
 c2:35	Gepäckaufbewahrung	left-luggage office	a	left-luggage offices	c	n			
 c2:36	Geschäftsführer	managing director	a	managing directors	c	n			
@@ -47,9 +47,9 @@ c2:44	Katastrophendienst	disaster relief service	a	disaster relief services	c	n
 c2:45	Kostenerstattung	reimbursement of expenses			u	n			
 c2:46	Kostensteigerung	cost increase	a	cost increases	c	n			? caurspīdīgs salikums, avotos nav
 c2:47	Krankenversicherung	health insurance			u	n			
-c2:48	Krankheitssymptom	symptom	a	symptoms	c	n			slimības simptoms
+c2:48	Krankheitssymptom	symptom	a	symptoms	c	n	DUP		b1:2826
 c2:49	Krankheitsüberträger	disease carrier	a	disease carriers	c	n			carrier = pārnēsātājs
-c2:50	Liebenswürdigkeit	kindness			u	n			
+c2:50	Liebenswürdigkeit	kindness			u	n	DUP		b2:1047
 c2:51	Luftverschmutzung	air pollution			u	n			
 c2:52	Lungenentzündung	pneumonia			u	n		USAGE	p sākumā neizrunā
 c2:53	Nebelscheinwerfer	fog light	a	fog lights	c	n			GB arī fog lamp
@@ -67,9 +67,9 @@ c2:64	Straßenbahnführer	tram driver	a	tram drivers	c	n
 c2:65	Straßenbahnstrecke	tram line	a	tram lines	c	n			
 c2:66	Straßenüberführung	flyover	a	flyovers	c	n			
 c2:67	Straßenunterführung	pedestrian subway	a	pedestrian subways	c	n		FALSE	GB subway = gājēju tunelis, ASV subway = metro
-c2:68	verantwortlich	responsible				adj			responsible for something
+c2:68	verantwortlich	responsible				adj	DUP		b1:3780
 c2:69	Verkehrsunfall	road accident	a	road accidents	c	n			
-c2:70	veröffentlichen	publish				v			
+c2:70	veröffentlichen	publish				v	DUP		b1:1247
 c2:71	verschlechtern	worsen				v			worsen something; pasliktināties → deteriorate
 c2:72	sich verschlechtern	deteriorate				v	R2-SYN		sarunvalodā get worse
 c2:73	Vorstellungsgespräch	job interview	a	job interviews	c	n			
@@ -77,7 +77,7 @@ c2:74	Wettervorhersage	weather forecast	a	weather forecasts	c	n
 c2:75	Windschutzscheibe	windscreen	a	windscreens	c	n			
 c2:76	Sehenswürdigkeit	sight	a	sights	c	n	HOM		apskates vieta; parasti daudzskaitlī: see the sights
 c2:77	Abenteuergeschichte	adventure story	an	adventure stories	c	n			
-c2:78	Abgeordnetenhaus	parliament	a	parliaments	c	n			
+c2:78	Abgeordnetenhaus	parliament	a	parliaments	c	n	DUP		c1:118
 c2:79	Aufenthaltsgenehmigung	residence permit	a	residence permits	c	n			
 c2:80	Gedankenaustausch	exchange of ideas	an	exchanges of ideas	c	n			
 c2:81	Behindertenausweis	disability card	a	disability cards	c	n			tā ES dokumenta nosaukumā: European Disability Card
@@ -85,17 +85,17 @@ c2:82	Baugenossenschaft	housing cooperative	a	housing cooperatives	c	n
 c2:83	Arbeitslosenbeihilfe	unemployment benefit			u	n			
 c2:84	Ausbildungsbeihilfe	educational grant	an	educational grants	c	n			
 c2:85	Unternehmensberater	management consultant	a	management consultants	c	n			
-c2:86	Berichterstatter	reporter • correspondent	a • a	reporters • correspondents	c	n	R1		
+c2:86	Berichterstatter	reporter • correspondent	a • a	reporters • correspondents	c	n	DUP		b1:2292
 c2:87	Berufsbezeichnung	job title	a	job titles	c	n			
 c2:88	Besatzungsregime	occupation regime	an	occupation regimes	c	n			
-c2:89	Besatzungstruppen	occupying army	an	occupying armies	c	n			PONS: Besatzungsarmee
+c2:89	Besatzungstruppen	occupying army	an	occupying armies	c	n	DUP		b2:200
 c2:90	Bevölkerungsdichte	population density			u	n			
 c2:91	Bildberichterstatter	photojournalist	a	photojournalists	c	n			
 c2:92	Wirtschaftsblock	economic bloc	an	economic blocs	c	n		PAIR	bloc valstu bloks / block kvartāls, kluce
 c2:93	Wirtschaftsblockade	economic blockade	an	economic blockades	c	n			? caurspīdīgs salikums, avotos nav
 c2:94	Bluttransfusion	blood transfusion	a	blood transfusions	c	n			
 c2:95	Computersimulation	computer simulation	a	computer simulations	c	n			
-c2:96	Computerwissenschaft	computer science			u	n			
+c2:96	Computerwissenschaft	computer science			u	n	DUP		b1:1361
 c2:97	Informationsdefizit	information deficit	an	information deficits	c	n			
 c2:98	Sittlichkeitsdelikt	offence against public morals	an	offences against public morals	c	n			? pēc LV nozīmes; dsk. offences; vācu juridiski: sexual offence
 c2:99	Rauschgiftdezernat	drug squad	a	drug squads	c	n			
@@ -116,7 +116,7 @@ c2:113	Entschlossenheit	determination			u	n
 c2:114	Entwicklungsland	developing country	a	developing countries	c	n			
 c2:115	Erfrischungsraum	snack bar	a	snack bars	c	n			
 c2:116	Regierungserklärung	government statement	a	government statements	c	n			
-c2:117	Errungenschaft	achievement	an	achievements	c	n			
+c2:117	Errungenschaft	accomplishment	an	accomplishments	c	n	R2-SYN		
 c2:118	Erwachsenenbildung	adult education			u	n			
 c2:119	Fallschirmspringen	parachuting			u	n			
 c2:120	Friedensbedingungen	peace terms			pl	n			? salikums avotos nav apstiprināts
@@ -138,7 +138,7 @@ c2:135	Arbeitsgemeinschaft	working group	a	working groups	c	n
 c2:136	Dorfgemeinschaft	village community	a	village communities	c	n			
 c2:137	Forschungsgemeinschaft	research group	a	research groups	c	n			
 c2:138	Generalreparatur	overhaul	an	overhauls	c	n			
-c2:139	Generalversammlung	general meeting	a	general meetings	c	n			
+c2:139	Generalversammlung	general meeting	a	general meetings	c	n	DUP		c1:383
 c2:140	Genossenschaft	cooperative	a	cooperatives	c	n			
 c2:141	Gerechtigkeitsgefühl	sense of justice			u	n			
 c2:142	Schiedsgericht	arbitration tribunal	an	arbitration tribunals	c	n			
@@ -149,9 +149,9 @@ c2:146	Geschwindigkeitsbegrenzung	speed limit	a	speed limits	c	n
 c2:147	Geschwindigkeitskontrolle	speed check	a	speed checks	c	n			
 c2:148	Geschwindigkeitsmessung	speed measurement	a	speed measurements	c	n			
 c2:149	Geschwindigkeitsüberschreitung	speeding			u	n			
-c2:150	gesellschaftlich	social				adj			
+c2:150	gesellschaftlich	societal				adj	R2-SYN		par sabiedrību kopumā; social = a2:1338
 c2:151	Gesellschaftsordnung	social order	a	social orders	c	n			
-c2:152	Gesetzesvorlage	bill	a	bills	c	n	HOM		likumprojekts; bill arī = rēķins
+c2:152	Gesetzesvorlage	bill	a	bills	c	n	DUP		c1:302
 c2:153	gesetzgebende Gewalt	legislative power			u	n			
 c2:154	Gewerkschaftsbeitrag	union dues			pl	n			
 c2:155	Gewerkschaftsmitglied	union member	a	union members	c	n			
@@ -160,10 +160,10 @@ c2:157	Gipfelkonferenz	summit conference	a	summit conferences	c	n
 c2:158	Gleichberechtigung	equal rights			pl	n			
 c2:159	Grundnahrungsmittel	staple food	a	staple foods	c	n			
 c2:160	Handelsabkommen	trade agreement	a	trade agreements	c	n			
-c2:161	Hausgemeinschaft	household	a	households	c	n			
+c2:161	Hausgemeinschaft	household	a	households	c	n	DUP		b1:1214
 c2:162	Haushaltsausschuss	budget committee	a	budget committees	c	n			? caurspīdīgs salikums, avotos nav
 c2:163	Herztransplantation	heart transplant	a	heart transplants	c	n			
-c2:164	Hinterlassenschaft	legacy	a	legacies	c	n	R2-SYN		arī pārnestā nozīmē; inheritance = mantojums (nauda, manta)
+c2:164	Hinterlassenschaft	legacy	a	legacies	c	n	DUP		b2:1904
 c2:165	Kabinettsbeschluss	cabinet decision	a	cabinet decisions	c	n			
 c2:166	Kabinettsmitglied	cabinet member	a	cabinet members	c	n			GB ministrs arī cabinet minister
 c2:167	Koalitionspartner	coalition partner	a	coalition partners	c	n			
@@ -177,7 +177,7 @@ c2:174	Mannschaftskampf	team competition	a	team competitions	c	n			? caurspīdī
 c2:175	Marktwirtschaft	market economy	a	market economies	c	n			
 c2:176	Meinungsverschiedenheiten	differences of opinion			pl	n			
 c2:177	Meisterschaftsspiel	championship match	a	championship matches	c	n			? caurspīdīgs salikums, avotos nav
-c2:178	menschenfreundlich	humane				adj		PAIR	humane cilvēcīgs / human cilvēka
+c2:178	menschenfreundlich	humane				adj	DUP		b1:1867
 c2:179	Minderheitsregierung	minority government	a	minority governments	c	n			
 c2:180	Mutterschaftsurlaub	maternity leave			u	n			
 c2:181	Nebenbeschäftigung	second job • sideline	a • a	second jobs • sidelines	c	n	R1		
@@ -194,8 +194,8 @@ c2:191	Beschwerdeschrift	written complaint	a	written complaints	c	n			? caurspī
 c2:192	Schwangerschaftsabbruch	termination of pregnancy	a	terminations of pregnancy	c	n	R2-SYN		medicīnisks nosaukums; ikdienā abortion
 c2:193	Selbstbestimmungsrecht	right to self-determination			u	n			the right to self-determination
 c2:194	Selbsterhaltungstrieb	survival instinct	a	survival instincts	c	n	DUP		c2:170
-c2:195	Selbstverteidigung	self-defence			u	n			
-c2:196	Staatsangehörigkeit	nationality	a	nationalities	c	n		FALSE	pavalstniecība, ne tikai tautība; arī citizenship
+c2:195	Selbstverteidigung	self-defence			u	n	DUP		b2:1388
+c2:196	Staatsangehörigkeit	citizenship			u	n	R2-SYN		pavalstniecība; nationality = a2:997
 c2:197	Steuererleichterung	tax relief			u	n			
 c2:198	Strafgesetzbuch	penal code	a	penal codes	c	n			
 c2:199	Tochtergesellschaft	subsidiary	a	subsidiaries	c	n			
@@ -209,8 +209,8 @@ c2:206	zugrunde, zu Grunde	as a basis				adv	R3-EXPR
 c2:207	zugunsten, zu Gunsten	in favour of				prep	R3-EXPR		
 c2:208	imstande	able				adj			be able to do something
 c2:209	im Stande	able				adj	DUP		c2:208
-c2:210	instand	in working order				adj	R3-EXPR		
+c2:210	instand	in good condition				adj	R2-SYN		kārtībā, labā stāvoklī; darbojošs = in working order (b1:1382)
 c2:211	in Stand	in working order				adj	DUP		c2:210
 c2:212	inwiefern	to what extent				adv	R3-EXPR		
-c2:213	inwieweit	how far				adv	R3-EXPR		PONS: inwieweit; tas pats, kas to what extent
-c2:214	Sachverständige	expert	an	experts	c	n			
+c2:213	inwieweit	to what extent				adv	DUP		c2:212
+c2:214	Sachverständige	expert	an	experts	c	n	DUP		b1:846

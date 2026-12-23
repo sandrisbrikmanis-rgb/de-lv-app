@@ -4,7 +4,7 @@ b2:2251	erstaunlich	amazing				adj
 b2:2252	Cent	cent	a	cents	c	n			
 b2:2253	chinesisch	Chinese				adj	HOM		ar lielo burtu
 b2:2254	Ross	horse	a	horses	c	n	DUP		a1:474; Ross literāri: steed
-b2:2255	anstatt	instead of				prep		PAIR	instead of + vārds / instead (viens pats)
+b2:2255	anstatt	instead of				prep	DUP		b1:2728
 b2:2256	weitergehen	walk on				v			
 b2:2257	verfluchen	curse				v	HOM		
 b2:2258	Geisel	hostage	a	hostages	c	n			
@@ -15,22 +15,22 @@ b2:2262	dahinter	behind it				adv	R3-EXPR
 b2:2263	spanisch	Spanish				adj		USAGE	ar lielo burtu
 b2:2264	bestens	very well				adv	R3-EXPR		
 b2:2265	wonach	after which				adv	R3-EXPR		
-b2:2266	nachsehen	check				v			
-b2:2267	bewaffnen	arm				v	HOM		lietvārds arm = roka
+b2:2266	nachsehen	check				v	DUP		a2:1108
+b2:2267	bewaffnen	arm				v	DUP		b1:182
 b2:2268	Inspektor	inspector	an	inspectors	c	n			
-b2:2269	wiederkommen	come back				v		FORM	come back – came back – come back
+b2:2269	wiederkommen	come back				v	DUP		a2:1615
 b2:2270	festnehmen	detain				v	R2-SYN		aizturēt; arrest = arestēt
 b2:2271	Wut	rage			u	n			
 b2:2272	Kommandant	commander	a	commanders	c	n			
 b2:2273	hiermit	hereby				adv			oficiālos tekstos
-b2:2274	reingehen	go in				v		FORM	go in – went in – gone in
+b2:2274	reingehen	go in				v	DUP		a2:669
 b2:2275	Experiment	experiment	an	experiments	c	n			
 b2:2276	verschaffen	procure				v			formāls; ikdienā: get
 b2:2277	Fluch	curse	a	curses	c	n	HOM		
 b2:2278	dramatisch	dramatic				adj			
 b2:2279	Besitz	possession	a	possessions	c	n			
 b2:2280	Spion	spy	a	spies	c	n			
-b2:2281	Zauber	magic			u	n			
+b2:2281	Zauber	magic			u	n	DUP		b1:1815
 b2:2282	Ewigkeit	eternity			u	n			
 b2:2283	vorgehen	take action				v	R2-SYN	FORM	take – took – taken
 b2:2284	flehen	plead				v	R2-SYN		
@@ -44,104 +44,104 @@ b2:2291	Bursche	lad	a	lads	c	n	R2-SYN		sarunvalodā
 b2:2292	piepen	beep				v			
 b2:2293	Terrorist	terrorist	a	terrorists	c	n			
 b2:2294	beeindruckend	impressive				adj		PAIR	impressive (iespaidīgs) / impressed (iespaidots)
-b2:2295	zerbrechen	break				v		FORM	break – broke – broken
+b2:2295	zerbrechen	shatter				v	R2-SYN		saplīst drumslās (stikls, trauks)
 b2:2296	heutzutage	nowadays				adv			
 b2:2297	Gouverneur	governor	a	governors	c	n			
 b2:2298	Rakete	rocket	a	rockets	c	n			militāra raķete: missile
 b2:2299	unterliegen	be defeated				v	R2-SYN		
-b2:2300	ahnen	sense				v			
+b2:2300	ahnen	sense				v	DUP		b1:3650
 b2:2301	beeindruckt	impressed				adj		PAIR	impressed by; impressive = iespaidīgs
 b2:2302	aufgrund	due to				prep			
 b2:2303	Vision	vision	a	visions	c	n			
 b2:2304	stattdessen	instead				adv		PAIR	instead / instead of
-b2:2305	Ritter	knight	a	knights	c	n		USAGE	k neizrunā (kā night)
+b2:2305	Ritter	knight	a	knights	c	n	HOM	USAGE	bruņinieks; k neizrunā (kā night); šaha zirdziņš = b1:2699
 b2:2306	losgehen	kick off				v	R2-SYN		sarunvalodā
 b2:2307	Albtraum	nightmare	a	nightmares	c	n			
-b2:2308	Kreatur	creature	a	creatures	c	n			
+b2:2308	Kreatur	creature	a	creatures	c	n	DUP		b2:946
 b2:2309	Klient	client	a	clients	c	n			pakalpojuma klients; veikalā: customer
 b2:2310	Tiger	tiger	a	tigers	c	n			
 b2:2311	albern	silly				adj			
 b2:2312	sicherlich	certainly				adv			
 b2:2313	umlegen	reposition				v			
 b2:2314	Franzose	Frenchman	a	Frenchmen	c	n		FORM	Frenchman – Frenchmen
-b2:2315	Lektion	lesson	a	lessons	c	n			arī mācību stunda
+b2:2315	Lektion	lesson	a	lessons	c	n	HOM		mācība: learn a lesson; mācību stunda = a2:1500
 b2:2316	Diamant	diamond	a	diamonds	c	n			
 b2:2317	magisch	magical				adj			
 b2:2318	hierbleiben	stay here				v	R3-EXPR		
 b2:2319	irgendwer	somebody				pron	R2-SYN		= someone
-b2:2320	Applaus	applause			u	n		FORM	nav daudzskaitļa
-b2:2321	vereinen	unite				v			
+b2:2320	Applaus	applause			u	n	DUP		b1:313
+b2:2321	vereinen	unite				v	DUP		b1:684
 b2:2322	Motiv	motive	a	motives	c	n		FALSE	motive = iemesls, pamudinājums; mūzikā: motif
 b2:2323	pinkeln	pee				v			sarunvalodā
 b2:2324	rausgehen	go outside				v	R2-SYN	FORM	go – went – gone
-b2:2325	wehren	defend oneself				v	R3-EXPR		oneself → myself, yourself …
-b2:2326	Legende	legend	a	legends	c	n			
+b2:2325	wehren	defend oneself				v	DUP		b1:3116
+b2:2326	Legende	legend	a	legends	c	n	DUP		b1:2373
 b2:2327	winzig	tiny				adj			
-b2:2328	Schwachsinn	rubbish			u	n	R2-SYN		sarunvalodā; arī: atkritumi
+b2:2328	Schwachsinn	rubbish			u	n	HOM		sarunvalodā: muļķības; atkritumi → a2:4
 b2:2329	italienisch	Italian				adj	HOM		ar lielo burtu
 b2:2330	zusammenarbeiten	work together				v	R2-SYN		
 b2:2331	Sicht	visibility			u	n			
-b2:2332	erneut	once again				adv	R2-SYN		
-b2:2333	Wirklichkeit	reality			u	n			
+b2:2332	erneut	once again				adv	DUP		a2:1016
+b2:2333	Wirklichkeit	reality			u	n	DUP		b1:3612
 b2:2334	Junior	junior	a	juniors	c	n			
-b2:2335	irgend	some • any				det	R1	PAIR	some / any; kaut kas: something / anything
+b2:2335	irgend	some • any				det	DUP		a2:716
 b2:2336	Bestie	beast	a	beasts	c	n			
 b2:2337	Knall	bang	a	bangs	c	n			
 b2:2338	Korrektur	correction	a	corrections	c	n			
 b2:2339	britisch	British				adj		USAGE	ar lielo burtu
-b2:2340	Meeting	meeting	a	meetings	c	n			
+b2:2340	Meeting	meeting	a	meetings	c	n	DUP		b1:2632
 b2:2341	technisch	technical				adj			
 b2:2342	engagieren	engage				v	R2-SYN		formāls; ikdienā: hire
 b2:2343	abschneiden	cut off				v		FORM	cut off – cut off – cut off
-b2:2344	ausrechnen	calculate				v			
+b2:2344	ausrechnen	calculate				v	DUP		a2:1130
 b2:2345	ungern	reluctantly				adv			
 b2:2346	japanisch	Japanese				adj	HOM		ar lielo burtu
 b2:2347	unsichtbar	invisible				adj			
 b2:2348	auflegen	hang up				v		FORM	hang up – hung up
 b2:2349	Roboter	robot	a	robots	c	n			
-b2:2350	hinsetzen	sit down				v		FORM	sit down – sat down
+b2:2350	hinsetzen	sit down				v	DUP		a2:1299
 b2:2351	verstorben	deceased				adj			
 b2:2352	ausdenken	think up				v		FORM	think up – thought up
 b2:2353	Chinese	Chinese	a	Chinese	c	n	HOM	FORM	cilvēks; daudzskaitlis arī Chinese
 b2:2354	aushalten	endure				v			
 b2:2355	wegwerfen	throw away				v		FORM	throw away – threw away – thrown away
 b2:2356	Clown	clown	a	clowns	c	n			
-b2:2357	Pool	pool	a	pools	c	n			
+b2:2357	Pool	pool	a	pools	c	n	DUP		b1:258
 b2:2358	weswegen	why				adv	DUP		a1:643
-b2:2359	krass	extreme				adj			
+b2:2359	krass	stark				adj	R2-SYN		stark contrast = krass pretstats
 b2:2360	Kommissar	commissioner	a	commissioners	c	n			policijas izmeklētājs: inspector
 b2:2361	Phase	phase	a	phases	c	n			
-b2:2362	Safe	safe	a	safes	c	n		FORM	safe – safes
+b2:2362	Safe	safe	a	safes	c	n	DUP		b1:2912
 b2:2363	wovor	of what				pron	R3-EXPR		What are you afraid of?
 b2:2364	durchziehen	go through with				v		FORM	go – went – gone; go through with it
 b2:2365	verhungern	starve to death				v	R3-EXPR		
-b2:2366	vertreiben	drive away				v		FORM	drive away – drove away – driven away
+b2:2366	vertreiben	chase away				v	R2-SYN		arī drive away
 b2:2367	verwunden	wound				v		PAIR	wound (ieroča brūce) / injure (negadījumā)
 b2:2368	Teddy	teddy bear	a	teddy bears	c	n			
 b2:2369	erstmal	first of all				adv	DUP		a1:670
 b2:2370	Munition	ammunition			u	n			
-b2:2371	Anzeichen	indication	an	indications	c	n	R2-SYN		
-b2:2372	Kram	stuff			u	n		FORM	nav daudzskaitļa
+b2:2371	Anzeichen	indication	an	indications	c	n	DUP		b1:21
+b2:2372	Kram	clutter			u	n	R2-SYN		nekārtīgi samestas, nevajadzīgas lietas
 b2:2373	keinerlei	absolutely no				det	R3-EXPR		absolutely no reason
 b2:2374	Alien	alien	an	aliens	c	n			
-b2:2375	entgehen	escape				v			
+b2:2375	entgehen	escape				v	DUP		b1:755
 b2:2376	Kompliment	compliment	a	compliments	c	n		PAIR	compliment / complement
 b2:2377	Medium	medium	a	mediums	c	n		FORM	medium – media
-b2:2378	Tempel	temple	a	temples	c	n			
+b2:2378	Tempel	temple	a	temples	c	n	HOM		templis; deniņi → b1:2441
 b2:2379	Tagebuch	diary	a	diaries	c	n		PAIR	diary / dairy (piena produkti)
-b2:2380	professionell	professional				adj			
-b2:2381	fesseln	tie up				v			
-b2:2382	infizieren	infect				v			
+b2:2380	professionell	professional				adj	DUP		b1:3418
+b2:2381	fesseln	bind				v	R2-SYN	FORM	bind – bound – bound
+b2:2382	infizieren	infect				v	DUP		a2:63
 b2:2383	Version	version	a	versions	c	n			
 b2:2384	hopp	come on				int	R3-EXPR		
 b2:2385	Baron	baron	a	barons	c	n			
 b2:2386	Option	option	an	options	c	n			
-b2:2387	eklig	disgusting				adj			
+b2:2387	eklig	disgusting				adj	DUP		b2:2065
 b2:2388	klassisch	classical				adj		PAIR	classical (mūzika) / classic (tipisks)
-b2:2389	ablaufen	proceed				v			
+b2:2389	ablaufen	proceed				v	DUP		b2:2113
 b2:2390	Assistent	assistant	an	assistants	c	n			
 b2:2391	sehnen	long for				v			
-b2:2392	hilfreich	helpful				adj			
+b2:2392	hilfreich	helpful				adj	HOM		noderīgs; izpalīdzīgs → b1:307
 b2:2393	quietschen	squeak				v			
 b2:2394	Zauberer	wizard	a	wizards	c	n			
 b2:2395	Leutnant	lieutenant	a	lieutenants	c	n		USAGE	izruna: GB lef-, US loo-
@@ -151,8 +151,8 @@ b2:2398	Freak	oddball	an	oddballs	c	n			sarunvalodā
 b2:2399	eigenartig	peculiar				adj	R2-SYN		
 b2:2400	Verlass	reliance			u	n			
 b2:2401	Gebiss	set of teeth	a	sets of teeth	c	n	R3-EXPR		daudzskaitlis: sets of teeth
-b2:2402	ausprobieren	try out				v			
-b2:2403	Liebhaber	lover	a	lovers	c	n			
+b2:2402	ausprobieren	try out				v	DUP		a1:482
+b2:2403	Liebhaber	lover	a	lovers	c	n	DUP		b2:909
 b2:2404	Bande	gang	a	gangs	c	n			
 b2:2405	Witwe	widow	a	widows	c	n			
 b2:2406	Mandant	client	a	clients	c	n	DUP		b2:2309
@@ -170,36 +170,36 @@ b2:2417	tragisch	tragic				adj
 b2:2418	Folter	torture			u	n			
 b2:2419	Pfeil	arrow	an	arrows	c	n			
 b2:2420	hinweg	over				adv	HOM		
-b2:2421	ausrauben	rob				v		PAIR	rob a person / steal a thing
-b2:2422	verleihen	lend				v		FORM	lend – lent; lend (aizdot) / borrow (aizņemties)
+b2:2421	ausrauben	rob				v	DUP		b1:2231
+b2:2422	verleihen	lend				v	DUP		a2:877
 b2:2423	ausbrechen	break out				v		FORM	break out – broke out – broken out
 b2:2424	ausnutzen	take advantage of				v		FORM	take – took – taken
 b2:2425	Abdruck	imprint	an	imprints	c	n			
 b2:2426	doof	daft				adj	R2-SYN		sarunvalodā
-b2:2427	aufbringen	raise				v			raise money
-b2:2428	apropos	incidentally				adv	R2-SYN		= by the way
-b2:2429	ansonsten	otherwise				adv			
+b2:2427	aufbringen	raise				v	HOM		sagādāt naudu: raise money; paaugstināt = b1:793
+b2:2428	apropos	incidentally				adv	DUP		b1:1964
+b2:2429	ansonsten	otherwise				adv	DUP		a2:1334
 b2:2430	charmant	charming				adj			
-b2:2431	fies	nasty				adj			
-b2:2432	ausliefern	hand over				v			
-b2:2433	zuschlagen	strike				v		FORM	strike – struck
+b2:2431	fies	nasty				adj	DUP		b1:1051
+b2:2432	ausliefern	extradite				v	R2-SYN		izdot citai valstij (noziedznieku)
+b2:2433	zuschlagen	strike				v	HOM	FORM	iesist; streikot → b1:2791; strike – struck – struck
 b2:2434	Anblick	sight	a	sights	c	n			
-b2:2435	verschonen	spare				v			
+b2:2435	verschonen	spare				v	DUP		b1:2506
 b2:2436	aua	ouch				int			
-b2:2437	Gewinner	winner	a	winners	c	n			
+b2:2437	Gewinner	winner	a	winners	c	n	DUP		a2:1313
 b2:2438	Teenager	teenager	a	teenagers	c	n			
-b2:2439	Coach	coach	a	coaches	c	n			
+b2:2439	Coach	coach	a	coaches	c	n	DUP		a2:1457
 b2:2440	sacht	gently				adv			
 b2:2441	Single	single person	a	single people	c	n	R3-EXPR	FORM	single people
 b2:2442	Biest	beast	a	beasts	c	n	DUP		b2:2336
 b2:2443	Thron	throne	a	thrones	c	n			
 b2:2444	riskant	risky				adj			
-b2:2445	antreten	take up				v		FORM	take up a post; take – took – taken
+b2:2445	antreten	take up				v	HOM	FORM	take up a post = stāties amatā; aizņemt → b1:329
 b2:2446	Bandit	bandit	a	bandits	c	n			
-b2:2447	Staffel	series	a	series	c	n		FORM	daudzskaitlis arī series
+b2:2447	Staffel	series	a	series	c	n	HOM	FORM	seriāla sezona; vsk. un dsk. series; sērija = a2:1278
 b2:2448	Timing	timing			u	n			
-b2:2449	hinkriegen	manage				v			
-b2:2450	sichergehen	make sure				v		FORM	make sure – made sure
+b2:2449	hinkriegen	manage				v	HOM		tikt galā, paspēt izdarīt (manage to do); vadīt → a2:878
+b2:2450	sichergehen	make sure				v	DUP		b1:2960
 b2:2451	kreischen	shriek				v			
 b2:2452	geheimnisvoll	mysterious				adj			
 b2:2453	Trank	beverage	a	beverages	c	n	R2-SYN		formāls; burvju dzēriens: potion
@@ -207,10 +207,10 @@ b2:2454	mitspielen	join in				v
 b2:2455	enorm	enormous				adj			
 b2:2456	wissenschaftlich	scientific				adj			
 b2:2457	Koma	coma	a	comas	c	n			
-b2:2458	bewusstlos	unconscious				adj			
+b2:2458	bewusstlos	unconscious				adj	HOM		bezsamaņā; neapzināts → b2:1819
 b2:2459	Hai	shark	a	sharks	c	n			
 b2:2460	Sirene	siren	a	sirens	c	n			
-b2:2461	Kutsche	carriage	a	carriages	c	n			
+b2:2461	Kutsche	carriage	a	carriages	c	n	HOM		kariete; vilciena vagons = a2:1548
 b2:2462	Wurm	worm	a	worms	c	n			
 b2:2463	vorfahren	drive up				v		FORM	drive up – drove up – driven up
 b2:2464	Football	American football			u	n			
@@ -224,8 +224,8 @@ b2:2471	Whisky	whisky			u	n
 b2:2472	Spinner	crackpot	a	crackpots	c	n			sarunvalodā
 b2:2473	Shuttle	shuttle	a	shuttles	c	n			
 b2:2474	Herzog	duke	a	dukes	c	n			
-b2:2475	Zugriff	access			u	n		FORM	nav daudzskaitļa; access to
-b2:2476	krachen	crack				v			
+b2:2475	Zugriff	access			u	n	DUP		b1:3283
+b2:2476	krachen	crack				v	DUP		b1:1543
 b2:2477	hinfahren	drive there				v	R3-EXPR	FORM	drive – drove – driven
 b2:2478	fernhalten	keep away				v		FORM	keep away – kept away
 b2:2479	inspirieren	inspire				v			
@@ -238,22 +238,22 @@ b2:2485	Tattoo	tattoo	a	tattoos	c	n
 b2:2486	vielmals	many times				adv	R3-EXPR		
 b2:2487	Dschungel	jungle	a	jungles	c	n			
 b2:2488	Strategie	strategy	a	strategies	c	n			
-b2:2489	untergehen	sink				v		FORM	sink – sank – sunk
+b2:2489	untergehen	sink				v	DUP		b1:2626
 b2:2490	Rebell	rebel	a	rebels	c	n			
-b2:2491	nirgendwohin	nowhere				adv			
-b2:2492	besoffen	drunk				adj			
-b2:2493	beichten	confess				v			
+b2:2491	nirgendwohin	nowhere				adv	DUP		a2:1015
+b2:2492	besoffen	drunk				adj	DUP		b1:3426
+b2:2493	beichten	confess				v	HOM		izsūdzēt grēkus (baznīcā); atzīties → b2:962
 b2:2494	bedrohlich	threatening				adj			
 b2:2495	hurra	hooray				int			
 b2:2496	widerstehen	resist				v			
-b2:2497	Schwachkopf	fool	a	fools	c	n			
-b2:2498	rauskriegen	find out				v		FORM	find out – found out
+b2:2497	Schwachkopf	idiot	an	idiots	c	n	R2-SYN		rupjāk nekā fool (b1:621)
+b2:2498	rauskriegen	find out				v	DUP		a2:418
 b2:2499	Unschuld	innocence			u	n			
 b2:2500	Sensor	sensor	a	sensors	c	n			
-b2:2501	Nachbarschaft	neighbourhood	a	neighbourhoods	c	n			
+b2:2501	Nachbarschaft	neighbourhood	a	neighbourhoods	c	n	DUP		a2:568
 b2:2502	bewirken	bring about				v		FORM	bring about – brought about
 b2:2503	flirten	flirt				v			
-b2:2504	ausleihen	borrow				v		PAIR	borrow (aizņemties) / lend (aizdot)
+b2:2504	ausleihen	borrow				v	DUP		a2:276
 b2:2505	Zivilist	civilian	a	civilians	c	n			
 b2:2506	Zwang	coercion			u	n			
 b2:2507	wegkommen	get away				v		FORM	get away – got away
@@ -263,63 +263,63 @@ b2:2510	Episode	episode	an	episodes	c	n
 b2:2511	Set	set	a	sets	c	n			
 b2:2512	betteln	beg				v			
 b2:2513	einmalig	one-off				adj			
-b2:2514	Abreise	departure	a	departures	c	n			
+b2:2514	Abreise	departure	a	departures	c	n	DUP		a2:3
 b2:2515	Japaner	Japanese	a	Japanese	c	n	HOM	FORM	cilvēks; daudzskaitlis arī Japanese
 b2:2516	Galaxie	galaxy	a	galaxies	c	n			
 b2:2517	Aufstand	uprising	an	uprisings	c	n			
 b2:2518	Melodie	melody	a	melodies	c	n			
-b2:2519	Argument	argument	an	arguments	c	n		FALSE	arī: strīds
+b2:2519	Argument	argument	an	arguments	c	n	HOM	FALSE	arguments, pamatojums; strīds → a2:1401
 b2:2520	naiv	naive				adj			
 b2:2521	kooperieren	cooperate				v			
-b2:2522	erstellen	create				v			
+b2:2522	erstellen	draw up				v	R2-SYN	FORM	draw – drew – drawn; plānu, sarakstu, līgumu
 b2:2523	Flieger	plane	a	planes	c	n	DUP		a1:193
-b2:2524	Schublade	drawer	a	drawers	c	n			
+b2:2524	Schublade	drawer	a	drawers	c	n	DUP		b1:2521
 b2:2525	registrieren	register				v			
 b2:2526	reinziehen	pull in				v			
-b2:2527	aufbewahren	keep				v		FORM	keep – kept
+b2:2527	aufbewahren	keep				v	DUP		a2:118
 b2:2528	Zigarre	cigar	a	cigars	c	n			
 b2:2529	Baseball	baseball			u	n			
 b2:2530	zufolge	according to				prep			
-b2:2531	pur	pure				adj			
+b2:2531	pur	pure				adj	DUP		a2:1144
 b2:2532	wobei	whereby				conj			formāls
 b2:2533	Zeremonie	ceremony	a	ceremonies	c	n			
 b2:2534	Emotion	emotion	an	emotions	c	n			
 b2:2535	Kokain	cocaine			u	n			
 b2:2536	schubsen	shove				v			
 b2:2537	egoistisch	selfish				adj			
-b2:2538	fertigmachen	finish				v			
-b2:2539	hierhin	over here				adv	R2-SYN		here → a1:282
-b2:2540	vergraben	bury				v		USAGE	izrunā kā berry
-b2:2541	Trip	trip	a	trips	c	n			
-b2:2542	hoffnungslos	hopeless				adj			
-b2:2543	verdecken	cover				v			
+b2:2538	fertigmachen	finish				v	DUP		a2:1654
+b2:2539	hierhin	over here				adv	DUP		a2:663
+b2:2540	vergraben	bury				v	DUP		b1:270
+b2:2541	Trip	trip	a	trips	c	n	DUP		a2:452
+b2:2542	hoffnungslos	hopeless				adj	DUP		b2:106
+b2:2543	verdecken	cover				v	DUP		b1:42
 b2:2544	Dinner	dinner	a	dinners	c	n	DUP		a1:19
-b2:2545	reinlassen	let in				v		FORM	let in – let in
-b2:2546	Sektor	sector	a	sectors	c	n			
+b2:2545	reinlassen	let in				v	DUP		b1:690
+b2:2546	Sektor	sector	a	sectors	c	n	DUP		b1:488
 b2:2547	griechisch	Greek				adj		USAGE	ar lielo burtu
-b2:2548	Heirat	marriage	a	marriages	c	n		PAIR	marriage (laulība) / wedding (kāzas)
+b2:2548	Heirat	marriage	a	marriages	c	n	DUP		a2:375
 b2:2549	antik	antique				adj		PAIR	antique (senlieta) / ancient (sens)
 b2:2550	arabisch	Arabic • Arab				adj	R1	PAIR	Arabic (valoda) / Arab (cilvēki, valstis)
 b2:2551	zart	tender				adj			
 b2:2552	genetisch	genetic				adj			
 b2:2553	verdorben	spoilt				adj			arī: izlutināts
-b2:2554	Marsch	march	a	marches	c	n			
+b2:2554	Marsch	march	a	marches	c	n	HOM		maršs (karavīru, mūzikā); gājiens → a2:129
 b2:2555	abgefahren	wild				adj	HOM		sarunvalodā; arī: savvaļas
 b2:2556	Anfall	fit	a	fits	c	n	HOM		arī: a fit of rage
 b2:2557	Zentimeter	centimetre	a	centimetres	c	n			
 b2:2558	Kombination	combination	a	combinations	c	n			
 b2:2559	erstechen	stab to death				v	R3-EXPR	FORM	stabbed
 b2:2560	Halloween	Halloween			np	n			
-b2:2561	quasi	so to speak				adv	R3-EXPR		
+b2:2561	quasi	as it were				adv	R2-SYN		arī so to speak (b1:2660)
 b2:2562	bemerkenswert	remarkable				adj			
 b2:2563	Abschaum	scum			u	n			rupjš par cilvēkiem
 b2:2564	andermal	another time				adv	R3-EXPR		
-b2:2565	ernennen	appoint				v			
-b2:2566	hinrichten	execute				v			
+b2:2565	ernennen	appoint				v	DUP		b2:196
+b2:2566	hinrichten	execute				v	HOM		sodīt ar nāvi; izpildīt = b2:1981
 b2:2567	Profil	profile	a	profiles	c	n			
 b2:2568	unfassbar	inconceivable				adj	R2-SYN		
 b2:2569	weltweit	worldwide				adv			
-b2:2570	Flagge	flag	a	flags	c	n			
+b2:2570	Flagge	flag	a	flags	c	n	DUP		a2:447
 b2:2571	zukommen	come towards				v	R2-SYN	FORM	come – came – come
 b2:2572	Perle	pearl	a	pearls	c	n			
 b2:2573	biologisch	biological				adj			
@@ -341,9 +341,9 @@ b2:2588	Mutti	mummy	a	mummies	c	n			arī: mūmija
 b2:2589	Wal	whale	a	whales	c	n			
 b2:2590	anstarren	stare at				v			
 b2:2591	himmlisch	heavenly				adj			
-b2:2592	aufsetzen	put on				v		FORM	put on – put on
+b2:2592	aufsetzen	put on				v	DUP		a1:30
 b2:2593	Ranch	ranch	a	ranches	c	n			
-b2:2594	Krach	noise	a	noises	c	n			
+b2:2594	Krach	noise	a	noises	c	n	DUP		a2:863
 b2:2595	Abzug	deduction	a	deductions	c	n			
 b2:2596	programmieren	program				v		USAGE	programmed; GB lietvārds programme (TV), program (dators)
 b2:2597	futtern	scoff				v	R2-SYN		sarunvalodā; arī: izsmiet
@@ -353,12 +353,12 @@ b2:2600	vorwerfen	reproach				v			reproach somebody for something
 b2:2601	vornehm	distinguished				adj			
 b2:2602	ansetzen	schedule				v			
 b2:2603	provozieren	provoke				v			
-b2:2604	benennen	name				v	HOM		
+b2:2604	benennen	name				v	DUP		a1:437
 b2:2605	davonkommen	get off lightly				v	R3-EXPR	FORM	get off – got off
 b2:2606	Prophet	prophet	a	prophets	c	n		PAIR	prophet / profit (peļņa) skan vienādi
 b2:2607	Mafia	mafia	a	mafias	c	n			
 b2:2608	rauslassen	let out				v		FORM	let out – let out
-b2:2609	weiterleben	live on				v			
+b2:2609	weiterleben	live on				v	HOM		dzīvot tālāk; pārtikt = b1:807
 b2:2610	Samurai	samurai	a	samurais	c	n		FORM	daudzskaitlis arī samurai
 b2:2611	Frequenz	frequency	a	frequencies	c	n			
 b2:2612	ticken	tick				v			
@@ -373,21 +373,21 @@ b2:2620	basieren	be based				v			be based on
 b2:2621	vermasseln	mess up				v	R2-SYN		sarunvalodā
 b2:2622	Italiener	Italian	an	Italians	c	n	HOM		cilvēks; daudzskaitlis Italians
 b2:2623	quitt	quits				adj			we're quits; quit = pamest
-b2:2624	physisch	physical				adj		FALSE	physical = fizisks; physicist = fiziķis, physician = ārsts
+b2:2624	physisch	physical				adj	DUP		b1:1594
 b2:2625	Champion	champion	a	champions	c	n			
 b2:2626	Tower	control tower	a	control towers	c	n			
-b2:2627	auftreiben	get hold of				v		FORM	get hold of – got hold of
+b2:2627	auftreiben	get hold of				v	DUP		b1:389
 b2:2628	Fee	fairy	a	fairies	c	n			
 b2:2629	Angesicht	face	a	faces	c	n	DUP		a1:235
 b2:2630	zusammenhalten	stick together				v		FORM	stick together – stuck together
 b2:2631	wegtreten	step back				v			
 b2:2632	vorgeben	pretend				v		FALSE	pretend = izlikties, ne pretendēt
-b2:2633	mittlerweile	meanwhile				adv			
+b2:2633	mittlerweile	in the meantime				adv	R2-SYN		arī meanwhile (a2:715)
 b2:2634	plagen	plague				v	R2-SYN		
-b2:2635	aufwecken	wake up				v		FORM	wake up – woke up – woken up
-b2:2636	einbringen	bring in				v		FORM	bring in – brought in
-b2:2637	Standort	location	a	locations	c	n			
-b2:2638	verfehlen	miss				v			
+b2:2635	aufwecken	wake up				v	DUP		b1:3392
+b2:2636	einbringen	bring in				v	DUP		b2:568
+b2:2637	Standort	location	a	locations	c	n	DUP		a2:1046
+b2:2638	verfehlen	miss				v	HOM		netrāpīt: miss the target; nokavēt = a2:1520
 b2:2639	Einsamkeit	loneliness			u	n			
 b2:2640	mitfahren	get a lift				v	R3-EXPR	FORM	get – got; can I get a lift?
 b2:2641	Butler	butler	a	butlers	c	n			
@@ -406,31 +406,31 @@ b2:2653	Tumor	tumour	a	tumours	c	n
 b2:2654	nachkommen	follow on				v	R2-SYN		
 b2:2655	selbe	same				adj		USAGE	vienmēr the same
 b2:2656	aufsuchen	go to see				v	R2-SYN	FORM	go – went – gone
-b2:2657	lutschen	suck				v			
-b2:2658	ohnehin	anyway				adv			
+b2:2657	lutschen	suck				v	DUP		b1:2391
+b2:2658	ohnehin	anyway				adv	DUP		b1:2658
 b2:2659	Formel	formula	a	formulas	c	n		FORM	formulas; zinātnē arī formulae
-b2:2660	derzeit	currently				adv			
+b2:2660	derzeit	currently				adv	DUP		a2:1616
 b2:2661	katholisch	Catholic				adj		USAGE	ar lielo burtu
 b2:2662	Brite	Briton	a	Britons	c	n			cilvēks; British = britu
-b2:2663	mitbekommen	catch				v		FORM	catch – caught; I didn't catch that
+b2:2663	mitbekommen	catch				v	HOM	FORM	catch – caught; uztvert, sadzirdēt: I didn't catch that; noķert = a2:460
 b2:2664	Echo	echo	an	echoes	c	n		FORM	echo – echoes
 b2:2665	wimmern	whimper				v			
 b2:2666	talentiert	talented				adj			
 b2:2667	herrje	oh dear				int	R3-EXPR		
-b2:2668	Allianz	alliance	an	alliances	c	n			
+b2:2668	Allianz	alliance	an	alliances	c	n	DUP		b2:317
 b2:2669	Henker	executioner	an	executioners	c	n			
 b2:2670	ergehen	fare				v			formāls; fare well / badly
-b2:2671	Flecken	stain	a	stains	c	n			
+b2:2671	Flecken	stain	a	stains	c	n	DUP		a2:497
 b2:2672	heimkommen	come home				v		FORM	come home – came home – come home
 b2:2673	schmuggeln	smuggle				v			
 b2:2674	auffliegen	be exposed				v	R3-EXPR		
 b2:2675	Donut	doughnut	a	doughnuts	c	n			
 b2:2676	Charme	charm			u	n			
 b2:2677	Depression	depression			u	n			
-b2:2678	zusammenbrechen	collapse				v			
+b2:2678	zusammenbrechen	collapse				v	DUP		b1:714
 b2:2679	reichlich	plentiful				adj			
 b2:2680	Bischof	bishop	a	bishops	c	n			
-b2:2681	Anwesen	estate	an	estates	c	n			
+b2:2681	Anwesen	estate	an	estates	c	n	DUP		b1:1165
 b2:2682	liebevoll	loving				adj			
 b2:2683	schnallen	catch on				v	R2-SYN	FORM	catch on – caught on; sarunvalodā
 b2:2684	Eindringling	intruder	an	intruders	c	n			
@@ -439,13 +439,13 @@ b2:2686	lesbisch	lesbian				adj
 b2:2687	ducken	duck				v	HOM		lietvārds duck = pīle
 b2:2688	elektronisch	electronic				adj			
 b2:2689	zueinander	to each other				adv	R3-EXPR		
-b2:2690	weitergeben	pass on				v			
-b2:2691	Hit	hit	a	hits	c	n			
+b2:2690	weitergeben	pass on				v	DUP		b1:3404
+b2:2691	Hit	hit	a	hits	c	n	DUP		b1:2447
 b2:2692	Transporter	van	a	vans	c	n			
 b2:2693	eingreifen	intervene				v			
 b2:2694	Autogramm	autograph	an	autographs	c	n			
-b2:2695	armselig	pitiful				adj			
+b2:2695	armselig	pitiful				adj	DUP		b1:1879
 b2:2696	Sumpf	swamp	a	swamps	c	n			
 b2:2697	klammern	cling				v		FORM	cling – clung; cling to
-b2:2698	Casino	casino	a	casinos	c	n			
+b2:2698	Casino	casino	a	casinos	c	n	DUP		a2:771
 b2:2699	Therapeut	therapist	a	therapists	c	n			

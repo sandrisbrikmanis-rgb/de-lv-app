@@ -1,12 +1,12 @@
-c1:450|interior designer|c
+c1:450|interior decorator|c|R2-SYN||
 c1:451|accountability|u
-c1:452|illegal|adj
+c1:452|illegal|adj|DUP||b1:1340
 c1:453|tabloid press|u|||the tabloid press
 c1:454|head of government|c
 c1:455|ruling party|c
 c1:456|change of government|c
 c1:457|pension entitlement|c|||? PONS: right to a pension
-c1:458|pensioner|c
+c1:458|pensioner|c|DUP||a2:1154
 c1:459|republican|adj
 c1:460|sanction|c|HOM
 c1:461|sanction|v|HOM|USAGE|divas pretējas nozīmes: atļaut un sodīt
@@ -20,9 +20,9 @@ c1:468|gliding|u
 c1:469|self-government • local government|u|R1||local government = pašvaldība (iestāde)
 c1:470|self-satisfied|adj
 c1:471|sensational report|c|||? caurspīdīgs salikums, avotos nav
-c1:472|settled|adj|||sedentary = arī mazkustīgs
+c1:472|settled|adj|HOM||vienā vietā dzīvojošs; nokārtots → a2:6
 c1:473|symphony orchestra|c
-c1:474|illusion|c|||maņu mānīšanās; halucinācija = hallucination
+c1:474|illusion|c|DUP||b1:1341
 c1:475|conflict situation|c|||? caurspīdīgs salikums, avotos nav
 c1:476|crisis situation|c|||? caurspīdīgs salikums, avotos nav; krīze = crisis
 c1:477|summer solstice|c
@@ -31,7 +31,7 @@ c1:479|top performance|c
 c1:480|national|c|R2-SYN||pavalstnieks: a Latvian national
 c1:481|public prosecutor|c
 c1:482|state secret|c
-c1:483|tax revenue|u
+c1:483|tax revenue|u|DUP||b2:1699
 c1:484|entitled to vote|adj|R3-EXPR
 c1:485|university applicant|c
 c1:486|synchronise • dub|v|R1||dub = dublēt filmu; dubbed, dubbing
@@ -55,26 +55,26 @@ c1:503|sullen|adj
 c1:504|expiry date|c
 c1:505|constitution|c
 c1:506|rape|v
-c1:507|make sure|v|R3-EXPR|FORM|make – made
+c1:507|make sure|v|DUP||b1:2960
 c1:508|benefit • concession|c|R1||concession = atvieglojums, atlaide
 c1:509|arrest|v
 c1:510|relatively|adv
 c1:511|negotiations|pl
-c1:512|conceal|v|R2-SYN||slēpt; turēt slepenībā = keep secret
+c1:512|keep secret|v|R2-SYN|FORM|keep – kept – kept; keep something secret
 c1:513|traffic density|u
-c1:514|transport|u
+c1:514|transport system|c|R2-SYN
 c1:515|obligation|c
 c1:516|conspiracy|c
 c1:517|sue|v
 c1:518|neglect|v
 c1:519|oblige|v
 c1:520|undertake|v||FORM|undertake – undertook – undertaken
-c1:521|withdraw|v||FORM|withdraw – withdrew – withdrawn
+c1:521|withdraw|v|HOM|FORM|noslēgties sevī; izņemt naudu → b1:3361; withdraw – withdrew – withdrawn
 c1:522|locked • reserved|adj|R1||reserved = noslēgts (cilvēks)
 c1:523|encrypt|v
-c1:524|prescribe|v
+c1:524|prescribe|v|DUP||b2:1928
 c1:525|withhold|v||FORM|withhold – withheld; withhold information
-c1:526|inform|v
+c1:526|inform|v|DUP||a2:704
 c1:527|test facility|c
 c1:528|testing ground|c
 c1:529|series of tests|c
@@ -83,12 +83,12 @@ c1:531|convict|v|||convict someone of a crime
 c1:532|duplicate|v
 c1:533|perfect|v||USAGE|darbības vārdam uzsvars uz otrās zilbes
 c1:534|improve one's knowledge|v|R3-EXPR
-c1:535|implement • realise|v|R1|FALSE|realise biežāk = saprast, apjaust
+c1:535|implement • realise|v|DUP||b1:2241
 c1:536|referendum|c
 c1:537|public consultation|c|R2-SYN||tautas aptauja; referendums = referendum
 c1:538|plenary session • general assembly|c|R1
-c1:539|prejudiced • biased|adj|R1
-c1:540|horizontal|adj
+c1:539|prejudiced|adj
+c1:540|horizontal|adj|DUP||b1:3734
 c1:541|ceasefire|c
 c1:542|firearms licence|c
 c1:543|eligible to vote|adj|R3-EXPR||PONS: entitled to vote
@@ -102,19 +102,19 @@ c1:550|alternative civilian service|u|||PONS: alternative to national service
 c1:551|willow catkin|c
 c1:552|world view|c
 c1:553|sheet lightning|u
-c1:554|unlawful|adj|R2-SYN
+c1:554|unlawful|adj|DUP||c1:365
 c1:555|restore|v
 c1:556|collapse • coincide|v|R1||sabrukt / sagadīties
 c1:557|compile|v|||sastādīt sarakstu, vārdnīcu
 c1:558|surcharge • supplement|c|R1
-c1:559|relate to • refer to|v|R1
-c1:560|intend|v|||intend to do something
+c1:559|relate to|v
+c1:560|intend|v|DUP||b1:3160
 c1:561|insinuate|v
-c1:562|presuppose|v
-c1:563|protect • preserve|v|R1
+c1:562|presuppose|v|DUP||b2:1986
+c1:563|protect • preserve|v|DUP||b1:381
 c1:564|maintain|v
 c1:565|hectare|c
-c1:566|wheelbarrow|c
-c1:567|disabled person|c|R2-SYN|USAGE|cripple ir aizvainojošs vārds, kursā neliek
-c1:568|mud • slush|u|R1||slush = kūstošs sniegs
+c1:566|wheelbarrow|c|DUP||b1:2522
+c1:567|disabled person|c|DUP||b1:309
+c1:568|slush|u|||kūstošs sniegs ar dubļiem; dubļi = mud (b1:2449)
 c1:569|panther|c

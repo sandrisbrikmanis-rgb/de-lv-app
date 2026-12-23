@@ -1,22 +1,22 @@
 c1:0|perception|u
-c1:1|ensure|v||PAIR|ensure = nodrošināt; insure = apdrošināt
-c1:2|consequence • impact|c|R1
+c1:1|ensure|v|DUP||b2:2416
+c1:2|impact|c|HOM||iedarbība, ietekme (impact on); sekas = consequence (b1:929); trieciens → a2:134
 c1:3|disputed • controversial|adj|R1
-c1:4|official statement • comment|c|R2-SYN
+c1:4|official statement|c|||
 c1:5|comprehend • follow|v|R1||follow somebody's reasoning = sekot domu gaitai
-c1:6|decisive|adj
+c1:6|crucial|adj|R2-SYN
 c1:7|resilience • load-bearing capacity|u|R1||cilvēka izturība / konstrukcijas nestspēja
 c1:8|accredit|v
 c1:9|public limited company|c|||saīsināti plc
 c1:10|action programme|c|||? vārdnīcā nav apstiprināts
 c1:11|state of alert|c
 c1:12|Indian summer|c|||daži to uzskata par aizskarošu
-c1:13|contest • dispute|v|R1||contest a will = apstrīdēt testamentu
+c1:13|contest|v|||contest a will = apstrīdēt testamentu
 c1:14|from all sides|adv|R3-EXPR
-c1:15|elsewhere • otherwise|adv|R1
+c1:15|elsewhere|adv|||citur; citādi = otherwise (a2:1334)
 c1:16|disarmament treaty|c|||? vārdnīcā nav apstiprināts
 c1:17|disarmament talks|pl|||? vārdnīcā nav apstiprināts
-c1:18|eel|c
+c1:18|eel|c|DUP||b1:35
 c1:19|deviation • aberration|c|R1
 c1:20|dull • desensitise|v|R1
 c1:21|abortion|c
@@ -31,21 +31,21 @@ c1:29|nudism|u
 c1:30|paedophile|c
 c1:31|child abuse|u
 c1:32|civil code|c
-c1:33|share|c||FALSE|akcija biržā; akcija veikalā = special offer
-c1:34|dusk|u||PAIR|dusk = vakarā, dawn = rītā
-c1:35|lawyer|c
-c1:36|unusual|adj
+c1:33|share|c|HOM|FALSE|akcija biržā; akcija veikalā = special offer; daļa = b1:155
+c1:34|dusk|u|DUP||b2:342
+c1:35|lawyer|c|DUP||b1:1436
+c1:36|out of the ordinary|adj|R2-SYN||arī unusual (b1:3702)
 c1:37|extraordinary|adj
 c1:38|registration number|c||PAIR|numurs; pati plāksne = number plate
 c1:39|baker's trade|u|||? vārdnīcā nav apstiprināts; trade = amats
-c1:40|announce|v
+c1:40|announce|v|DUP||b1:3378
 c1:41|mountain hike|c
 c1:42|employ|v
 c1:43|occupy oneself|v|R3-EXPR||occupy oneself with something
 c1:44|occupation|c
 c1:45|accelerate • speed up|v|R1|FORM|speed up – sped up – sped up
-c1:46|tour • viewing|c|R1||pilsētas, pils apskate = tour; dzīvokļa apskate = viewing
-c1:47|assess|v
+c1:46|viewing|c|||dzīvokļa apskate; pilsētas, pils apskate = tour (a2:1713)
+c1:47|assess|v|DUP||b2:157
 c1:48|motorway bridge|c|||? vārdnīcā nav apstiprināts
 c1:49|railway bridge|c
 c1:50|steam iron|c
@@ -54,16 +54,16 @@ c1:52|characteristic|adj|||characteristic of
 c1:53|diplomat|c
 c1:54|documentary|c
 c1:55|average|adj|||vidēji (apst. v.) = on average
-c1:56|cross out|v
+c1:56|cross out|v|DUP||b1:2787
 c1:57|detached house|c
 c1:58|train journey|c
-c1:59|railway station|c
-c1:60|disgusting|adj
+c1:59|railway station|c|DUP||a2:189
+c1:60|disgusting|adj|DUP||b2:2065
 c1:61|energy consumption|u
 c1:62|garden strawberry|c|||? vārdnīcā nav apstiprināts
 c1:63|required|adj|R2-SYN
 c1:64|fabulous|adj
-c1:65|faulty • incorrect|adj|R1||ierīce = faulty; atbilde = incorrect
+c1:65|faulty|adj|||
 c1:66|as follows|adv|R3-EXPR
 c1:67|birth certificate|c
 c1:68|against each other|adv|R3-EXPR
@@ -71,20 +71,20 @@ c1:69|vegetable garden|c
 c1:70|porter|c|||cilvēks, kas nes bagāžu
 c1:71|business|adj|HOM||tikai lietvārda priekšā: business trip
 c1:72|businessman|c||FORM|businessman – businessmen
-c1:73|historical|adj||PAIR|historical = vēstures; historic = vēsturiski nozīmīgs
+c1:73|historical|adj|DUP||b1:1282
 c1:74|tasteless|adj
 c1:75|tasteful|adj||PAIR|tasteful = gaumīgs; tasty = garšīgs
-c1:76|legal|adj
-c1:77|point of view|c
+c1:76|legal|adj|DUP||b1:1744
+c1:77|point of view|c|DUP||b1:2724
 c1:78|weightlifting|u
 c1:79|conscientious|adj||PAIR|conscientious = apzinīgs; conscious = pie samaņas
 c1:80|peak • summit|c|R1
-c1:81|maid • domestic worker|c|R1
+c1:81|domestic worker|c|||
 c1:82|climb up|v|||b beigās neizrunā
 c1:83|one behind the other|adv|R3-EXPR
 c1:84|wedding custom|c|||? vārdnīcā nav apstiprināts
 c1:85|wedding celebration • wedding reception|c|R1||? vārdnīcā nav apstiprināts
-c1:86|honeymoon|c
+c1:86|honeymoon|c|DUP||b1:914
 c1:87|identify|v
 c1:88|inflation rate|c
 c1:89|percussion instrument|c
@@ -95,40 +95,40 @@ c1:93|cable television|u|||arī cable TV
 c1:94|cold-water tap|c|||? vārdnīcā nav apstiprināts
 c1:95|press campaign|c
 c1:96|list of candidates|c
-c1:97|complaint|c
-c1:98|complain|v|||complain about something, to somebody
+c1:97|complaint|c|DUP||b1:382
+c1:98|complain|v|DUP||b1:383
 c1:99|cost estimate|c
 c1:100|convulsive|adj
 c1:101|clinical picture|c|||? vārdnīcā nav apstiprināts
 c1:102|heavy goods vehicle|c|R2-SYN||saīsināti HGV; sarunā lorry
-c1:103|lively|adj|||īpašības vārds, kaut beidzas ar -ly
-c1:104|athletics|u||FORM|ar darbības vārdu vienskaitlī: athletics is
+c1:103|lively|adj|DUP||b1:1929
+c1:104|athletics|u|DUP||b1:174
 c1:105|value added tax • VAT|u|R1
 c1:106|opinion poll|c
 c1:107|human rights|pl
 c1:108|ministry|c
 c1:109|misunderstanding|c
 c1:110|fashion magazine|c
-c1:111|dawn|c
+c1:111|dawn|c|DUP||b2:342
 c1:112|morning exercises|pl|||? vārdnīcā nav apstiprināts
 c1:113|nutritious|adj
-c1:114|national costume|c
+c1:114|national costume|c|DUP||b1:2898
 c1:115|notary|c
 c1:116|emergency doctor|c
 c1:117|public • publicity|u|R1|USAGE|sabiedrība = the public (ar the); in public = atklāti
 c1:118|parliament|c
-c1:119|party|c|HOM||politiskā partija; puse līgumā vai tiesā
+c1:119|party|c|HOM||politiskā partija; puse līgumā vai tiesā; ballīte → a2:1058
 c1:120|personality|c
 c1:121|police unit|c
 c1:122|police patrol|c
 c1:123|pollen allergy|c
 c1:124|three-piece suite|c||PAIR|suite [swiːt] = mēbeles; suit = uzvalks
-c1:125|prime minister • premier|c|R1
+c1:125|prime minister • premier|c|DUP||b2:2509
 c1:126|process • trial|c|R1|FALSE|tiesas process = trial, nevis process
 c1:127|processor|c
 c1:128|radio broadcast|c
 c1:129|solicitor • barrister|c|R1|PAIR|solicitor konsultē un kārto lietas, barrister uzstājas tiesā
-c1:130|reconstruction|c
+c1:130|reconstruction|c|DUP||b2:2069
 c1:131|obstacle race|c
 c1:132|repair costs|pl
 c1:133|first-aid post|c|||? vārdnīcā nav apstiprināts
@@ -147,57 +147,57 @@ c1:145|daughter-in-law|c||FORM|daughter-in-law – daughters-in-law
 c1:146|father-in-law|c||FORM|father-in-law – fathers-in-law
 c1:147|self-service|u
 c1:148|pole vaulting|u
-c1:149|sightseeing tour|c
+c1:149|sightseeing tour|c|DUP||b1:2360
 c1:150|get stuck|v||FORM|get – got – got
 c1:151|deputy|c||FALSE|deputy = vietnieks; deputāts = member of parliament
 c1:152|tax return|c
 c1:153|romper suit|c
 c1:154|electricity consumption|u
 c1:155|daily news|u|||? vārdnīcā nav apstiprināts
-c1:156|part-time work|u
+c1:156|part-time job|c|R2-SYN||darbs uz nepilnu laiku
 c1:157|appointments diary|c
 c1:158|Thermos flask|c
 c1:159|sign of the zodiac|c
-c1:160|transport|v
-c1:161|flood|c
+c1:160|transport|v|DUP||b1:277
+c1:161|flood|c|DUP||b2:1144
 c1:162|enterprise • venture|c|R1
-c1:163|underline|v
-c1:164|incomprehensible|adj
+c1:163|underline|v|DUP||a2:66
+c1:164|incomprehensible|adj|DUP||b2:1811
 c1:165|marriage certificate|c
 c1:166|judgement • verdict|c|R1|PAIR|verdict = zvērināto lēmums, vainīgs vai nē
-c1:167|organise|v
+c1:167|organise|v|DUP||b1:3323
 c1:168|take responsibility for|v|R3-EXPR|FORM|take – took – taken
-c1:169|responsibility|c
-c1:170|agreement|c
+c1:169|responsibility|c|DUP||b2:0
+c1:170|agreement|c|DUP||b1:66
 c1:171|past|u|||parasti the past
-c1:172|traffic jam|c
+c1:172|traffic jam|c|DUP||a2:1365
 c1:173|embarrassment|u
-c1:174|lock|v
-c1:175|swallow|v
+c1:174|lock|v|DUP||a2:13
+c1:175|swallow|v|DUP||a2:1235
 c1:176|waste|v
 c1:177|insurance|u
-c1:178|communicate • make oneself understood|v|R1|FORM|make – made – made
+c1:178|make oneself understood|v||FORM|make – made – made
 c1:179|understandable • comprehensible|adj|R1|PAIR|comprehensible = saprotams; comprehensive = visaptverošs
 c1:180|contract|c
 c1:181|employed full-time|adj|R3-EXPR||? vārdnīcā nav apstiprināts
 c1:182|superior|c
 c1:183|advantageous|adj
-c1:184|competition|c||FALSE|konkurss = competition, nevis concourse
+c1:184|competition|c|DUP||b1:3247
 c1:185|be satisfied • settle for|v|R1||be satisfied with something, settle for something
 c1:186|bring together|v||FORM|bring – brought – brought
 c1:187|summarise|v
 c1:188|be connected|v|R3-EXPR||be connected with something
-c1:189|attention|u
+c1:189|attention|u|DUP||a2:22
 c1:190|television programme|c
 c1:191|landscape • scenery|c|R1|FORM|scenery nav daudzskaitļa
 c1:192|spelling|u
-c1:193|crossroads|c||FORM|a crossroads – two crossroads
-c1:194|choice • election|c|R1||izvēle = choice; vēlēšanas = election
+c1:193|crossroads|c|DUP||b1:1634
+c1:194|election|c|||vēlēšanas; izvēle = choice (a2:164)
 c1:195|challenge|c
-c1:196|waste disposal|u
-c1:197|member of parliament • delegate|c|R1||saīsināti MP
+c1:196|waste disposal|u|DUP||b2:1338
+c1:197|member of parliament|c|||saīsināti MP; delegāts = delegate (b2:371)
 c1:198|accord|c|R2-SYN||oficiāls starpvalstu nolīgums; ikdienā agreement
-c1:199|breakdown service|c
+c1:199|breakdown service|c|DUP||b1:2053
 c1:200|head of department|c
 c1:201|anti-fascist|adj
 c1:202|length of stay|u|||? vārdnīcā nav apstiprināts
@@ -207,20 +207,20 @@ c1:205|naval base|c|DUP||tas pats, kas c1:24 Flottenstützpunkt
 c1:206|basic research|u||FORM|research nav daudzskaitļa
 c1:207|noteworthy|adj
 c1:208|demand • claim|v|R1
-c1:209|consumer goods|pl
+c1:209|consumer goods|pl|DUP||b2:1194
 c1:210|unconditional • unreserved|adj|R1
 c1:211|self-consciousness|u||FALSE|samulsums; nav pašapziņa (self-confidence)
 c1:212|authenticate • notarise|v|R1
-c1:213|congratulate|v|||congratulate somebody on something
-c1:214|mutual • bilateral|adj|R1||mutual trust; bilateral agreement
+c1:213|congratulate|v|DUP||a2:602
+c1:214|bilateral|adj|||bilateral agreement
 c1:215|family allowance|c|||Lielbritānijā tagad: child benefit
 c1:216|exemplary|adj
-c1:217|mourn • lament|v|R1
+c1:217|lament|v|||sērot = mourn (b1:2905)
 c1:218|dental plaque|u
 c1:219|workforce|c
 c1:220|disadvantage|v
 c1:221|careers adviser|c
-c1:222|deliberate • confer|v|R1
+c1:222|deliberate|v|||apspriesties = confer (b1:347); deliberate (īp. vārds) = tīšs
 c1:223|sphere of influence|c
 c1:224|willing • obliging|adj|R1
 c1:225|careers advice|u||FORM|advice nav daudzskaitļa
@@ -229,18 +229,18 @@ c1:227|vocation • calling|c|R1
 c1:228|occupying power|c
 c1:229|nature • quality|u|HOM||lietas daba, īpašības; nature arī = daba (mežs, lauki)
 c1:230|certify|v
-c1:231|certificate|c
-c1:232|seize • confiscate|v|R1
-c1:233|accuse|v|||accuse somebody of something
-c1:234|peculiarity|c
-c1:235|considerable • substantial|adj|R1|PAIR|considerable = ievērojams; considerate = iejūtīgs
+c1:231|certificate|c|DUP||b1:3768
+c1:232|confiscate|v|||
+c1:233|accuse|v|DUP||a2:48
+c1:234|peculiarity|c|DUP||b2:523
+c1:235|substantial|adj|R2-SYN
 c1:236|operating costs|pl
 c1:237|operating system|c
-c1:238|authorise|v
+c1:238|empower|v|R2-SYN||empower sb to do sth
 c1:239|forthcoming|adj
-c1:240|prove oneself|v|R3-EXPR
+c1:240|prove oneself|v|DUP||b2:229
 c1:241|physical evidence|u||FORM|evidence nav daudzskaitļa
-c1:242|apply|v|||apply for a job
+c1:242|apply|v|DUP||b1:3337
 c1:243|contact person • attachment figure|c|R1||attachment figure = tuvākais cilvēks (psiholoģijā)
 c1:244|sculpture|u
 c1:245|balance sheet|c
@@ -253,8 +253,8 @@ c1:251|computer language|c
 c1:252|roof rack|c
 c1:253|data transfer|u|R2-SYN
 c1:254|data transmission|u
-c1:255|lasting • durable|adj|R1||lasting peace; durable material
-c1:256|crop up • intervene|v|R1
+c1:255|lasting|adj|||lasting peace; izturīgs = durable (b1:1186)
+c1:256|crop up|v
 c1:257|budget deficit|c
 c1:258|customs declaration|c
 c1:259|delegation|c
@@ -264,7 +264,7 @@ c1:262|accordingly|adv
 c1:263|nonetheless|adv
 c1:264|intelligence service|c
 c1:265|rescue service|c
-c1:266|service|c
+c1:266|service|c|HOM||pakalpojums (skaitāms: a service); apkalpošana → a2:214
 c1:267|liable for military service|adj|R3-EXPR
 c1:268|fit for military service|adj|R3-EXPR
 c1:269|diesel fuel|u
@@ -275,7 +275,7 @@ c1:273|floppy disk drive|c
 c1:274|disqualify|v
 c1:275|transit ban|c|||? vārdnīcā nav apstiprināts
 c1:276|through traffic|u
-c1:277|honourable|adj|||h neizrunā
+c1:277|respectable|adj|R2-SYN
 c1:278|sphere of influence|c|DUP||tas pats, kas c1:223 Einflussbereich
 c1:279|registered|adj
 c1:280|currency unit|c
@@ -283,24 +283,24 @@ c1:281|income tax|u
 c1:282|deposit • enclosure|c|R1||deposit = noguldījums; enclosure = pielikums vēstulei
 c1:283|make somebody believe • talk into|v|R1|FORM|? vārdnīcā nav apstiprināts; make – made – made; talk somebody into something
 c1:284|ingratiate oneself • curry favour|v|R1||curry favour with somebody
-c1:285|registered letter|c
+c1:285|registered letter|c|DUP||b1:705
 c1:286|right to object • right of veto|c|R1||? vārdnīcā nav apstiprināts
-c1:287|joining fee|c
-c1:288|consent • mutual understanding|u|R1
+c1:287|joining fee|c|DUP||b2:582
+c1:288|mutual understanding|u
 c1:289|train crash • rail disaster|c|R1||? vārdnīcā nav apstiprināts
 c1:290|rail traffic|u
-c1:291|power station|c
+c1:291|power station|c|DUP||b1:1609
 c1:292|basic concept|c
 c1:293|basic rule|c
 c1:294|energy production|u
 c1:295|energy supply|c
 c1:296|counter • set against|v|R1|FORM|set – set – set
-c1:297|resist|v|||resist something, bez against
+c1:297|resist|v|DUP||b2:2496
 c1:298|compensate|v|||compensate somebody for something
 c1:299|make up one's mind|v|R2-SYN|FORM|make – made – made
-c1:300|determined|adj
-c1:301|decipher|v
-c1:302|bill|c|HOM||likumprojekts; arī rēķins
+c1:300|resolute|adj|R2-SYN
+c1:301|decode|v|R2-SYN
+c1:302|bill|c|HOM||likumprojekts; rēķins = a2:1131
 c1:303|addiction treatment|u
 c1:304|hereditary disease|c
 c1:305|declaration of war|c
@@ -331,14 +331,14 @@ c1:329|poultry farming|u
 c1:330|freezing point|c
 c1:331|salary cut|c
 c1:332|seal of confession|u
-c1:333|stroke|c
+c1:333|stroke|c|DUP||b2:1582
 c1:334|witching hour|c
 c1:335|absent-minded|adj
 c1:336|mentally ill|adj
 c1:337|intellectually disabled|adj|||neitrāls vārds; senie apzīmējumi (feeble-minded) ir aizskaroši
 c1:338|off-road drive|c|||? vārdnīcā nav apstiprināts
-c1:339|inflation|u
-c1:340|occasionally|adv
+c1:339|inflation|u|DUP||b1:1358
+c1:340|occasionally|adv|DUP||b1:3299
 c1:341|picture gallery|c
 c1:342|collection of paintings|c|||? vārdnīcā nav apstiprināts
 c1:343|public property|u
@@ -364,17 +364,17 @@ c1:362|legislative|adj
 c1:363|lawless|adj
 c1:364|lawful|adj
 c1:365|unlawful|adj
-c1:366|horizon|c
+c1:366|horizon|c|DUP||b1:1310
 c1:367|share of the profits|c
 c1:368|pangs of conscience|pl
-c1:369|in a sense • so to speak|adv|R1
+c1:369|in a sense|adv|R3-EXPR||tā sakot = so to speak (b1:2660)
 c1:370|credible • convincing|adj|R1
-c1:371|equal|adj|||have equal rights = būt līdztiesīgam
-c1:372|idolatry|u
+c1:371|equal|adj|DUP||b2:493
+c1:372|idolatry|u|DUP||b2:1018
 c1:373|border violation|c|||? vārdnīcā nav apstiprināts
-c1:374|basic law • constitution|c|R1||Vācijas pamatlikums: Basic Law
+c1:374|basic law|c|||Vācijas pamatlikums: the Basic Law
 c1:375|freight transport|u
-c1:376|custody • detention|u|R1||in custody = apcietinājumā
+c1:376|detention|u|||apcietinājums; in custody = apcietinājumā
 c1:377|arrest warrant|c
 c1:378|be liable|v|||be liable for something
 c1:379|liability|u
@@ -388,7 +388,7 @@ c1:386|domestic help|u
 c1:387|skin inflammation|c
 c1:388|heroic|adj
 c1:389|rule • dominion|u|R1
-c1:390|come down • become run-down|v|R1|FORM|come – came – come; become – became – become
+c1:390|become run-down|v|R3-EXPR|FORM|become – became – become; nokāpt lejā = come down
 c1:391|plummet|v
 c1:392|get carried away|v|R3-EXPR|FORM|get – got – got
 c1:393|industrial emissions|pl|||? vārdnīcā nav apstiprināts
@@ -398,17 +398,17 @@ c1:396|take into custody|v|R3-EXPR|FORM|take – took – taken
 c1:397|interior designer|c
 c1:398|interior minister|c|||Lielbritānijā: Home Secretary
 c1:399|intensive care unit|c|||saīsināti ICU
-c1:400|interpret|v
+c1:400|interpret|v|DUP||a2:112
 c1:401|judiciary|c|||parasti the judiciary
 c1:402|cabinet meeting|c|||? vārdnīcā nav apstiprināts
 c1:403|serious crime|c||PAIR|capital crime = noziegums, par ko draud nāvessods
 c1:404|security deposit • bail|c|R1||par dzīvokli = deposit; tiesā = bail (bez dsk.)
 c1:405|coalition|c
 c1:406|physically disabled|adj|||disabled ir neitrāls; handicapped mūsdienās var aizskart
-c1:407|pathogen|c
+c1:407|pathogen|c|DUP||b2:700
 c1:408|disabled war veteran|c|||? vārdnīcā nav apstiprināts
 c1:409|prisoner of war|c|||saīsināti POW
-c1:410|cabinet crisis|c||FORM|? vārdnīcā nav apstiprināts; crisis – crises
+c1:410|cabinet crisis|c|DUP||b2:1166
 c1:411|avalanche warning|c|||? vārdnīcā nav apstiprināts
 c1:412|life expectancy|u
 c1:413|life-threatening|adj
@@ -447,4 +447,4 @@ c1:445|press release|c
 c1:446|production costs|pl
 c1:447|production method|c|||? vārdnīcā nav apstiprināts
 c1:448|marshalling yard|c
-c1:449|mysterious • enigmatic|adj|R1
+c1:449|enigmatic|adj|||mīklains; noslēpumains = mysterious (b2:2452)

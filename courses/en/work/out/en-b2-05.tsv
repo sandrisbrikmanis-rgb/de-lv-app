@@ -1,55 +1,55 @@
 id	de	en	en_article	en_plural	en_count	pos	rule	card	note
 b2:1800	umsiedeln	resettle				v			
 b2:1801	umständlich	cumbersome • long-winded				adj	R1	USAGE	cumbersome = apgrūtinošs; long-winded = pārāk plaši izklāstīts
-b2:1802	Umsturz	coup	a	coups	c	n			p neizrunā; dsk. coups
-b2:1803	umwandeln	convert				v			
-b2:1804	umwickeln	wrap				v			w neizrunā; wrapped, wrapping
-b2:1805	unangebracht	inappropriate • out of place				adj	R1		
+b2:1802	Umsturz	coup	a	coups	c	n	DUP		b2:1688
+b2:1803	umwandeln	convert				v	DUP		b2:1195
+b2:1804	umwickeln	wrap				v	DUP		a2:389
+b2:1805	unangebracht	inappropriate				adj			arī out of place (b2:378)
 b2:1806	unanständig	indecent • improper				adj	R1		
 b2:1807	unaufhörlich	incessant				adj			
-b2:1808	unbarmherzig	merciless				adj			
+b2:1808	unbarmherzig	pitiless				adj	R2-SYN		
 b2:1809	unbebaut	uncultivated • undeveloped				adj	R1		uncultivated = neapstrādāts; undeveloped = neapbūvēts
-b2:1810	unbedacht	thoughtless				adj			
+b2:1810	unbedacht	thoughtless				adj	DUP		b1:1006
 b2:1811	unbegreiflich	incomprehensible				adj			
 b2:1812	unbegründet	unfounded				adj			
-b2:1813	unbehaglich	uneasy				adj			
-b2:1814	unbekümmert	carefree				adj			
+b2:1813	unbehaglich	uneasy				adj	DUP		b2:1340
+b2:1814	unbekümmert	carefree				adj	DUP		b1:2654
 b2:1815	unbemerkbar	imperceptible				adj			
 b2:1816	unberechenbar	unpredictable				adj			
 b2:1817	unbeschränkt	unlimited				adj			
 b2:1818	unbestechlich	incorruptible				adj			
-b2:1819	unbewusst	unconscious				adj			arī „bezsamaņā”
+b2:1819	unbewusst	unconscious				adj	HOM		neapzināts; bezsamaņā → b2:2458
 b2:1820	undenkbar	unthinkable				adj			
 b2:1821	unentbehrlich	indispensable				adj			
 b2:1822	unentgeltlich	free of charge				adj	R3-EXPR		
 b2:1823	unerhört	unheard-of				adj			
 b2:1824	unerträglich	unbearable				adj			
 b2:1825	Unfug	mischief			u	n		FORM	bez daudzskaitļa un bez a
-b2:1826	ungeachtet	despite				prep		USAGE	despite bez „of”, bet: in spite of
-b2:1827	ungerade	crooked • odd				adj	R1		odd number = nepāra skaitlis; crooked = līks
-b2:1828	Union	union	a	unions	c	n			
+b2:1826	ungeachtet	despite				prep	DUP		b1:3358
+b2:1827	ungerade	odd				adj	HOM		nepāra skaitlis: odd number; savāds = b1:1869
+b2:1828	Union	union	a	unions	c	n	DUP		b1:526
 b2:1829	Unkosten	expenses			pl	n			
 b2:1830	unmenschlich	inhuman				adj			
-b2:1831	unnütz	useless				adj			
+b2:1831	unnütz	useless				adj	DUP		b1:2001
 b2:1832	Unstimmigkeit	disagreement • discrepancy	a • a	disagreements • discrepancies	c	n	R1		discrepancy = neatbilstība datos vai skaitļos
-b2:1833	unterbreiten	submit				v	HOM		iesniegt; pakļauties → sich unterwerfen
+b2:1833	unterbreiten	put forward				v	R2-SYN	FORM	put – put – put; put forward a proposal = iesniegt priekšlikumu
 b2:1834	unterdrücken	suppress • oppress				v	R1	PAIR	suppress = nomākt (jūtas, dumpi); oppress = apspiest (tautu)
 b2:1835	untereinander	among themselves				adv	R3-EXPR	USAGE	mainās pēc personas: among ourselves, among yourselves
 b2:1836	Untergang	sunset • downfall	a • a	sunsets • downfalls	c	n	R1		sunset = saules riets; downfall = bojāeja, sabrukums
-b2:1837	Untergrund	underground			u	n	HOM		pagrīde (the underground); metro → U-Bahn
+b2:1837	Untergrund	underground			u	n	HOM		pagrīde (the underground); metro = a1:607
 b2:1838	Unterhalt	maintenance			u	n	HOM		uzturlīdzekļi; tehniskā apkope → Wartung
 b2:1839	unterirdisch	underground				adj	HOM		apakšzemes-
 b2:1840	unterjochen	subjugate				v			
 b2:1841	Unterlage	mat • document	a • a	mats • documents	c	n	R1		mat = paliktnis; documents = dokumentācija
-b2:1842	unterlassen	refrain from • omit				v	R1		refrain from doing = atturēties; omit = izlaist, nepaveikt
+b2:1842	unterlassen	refrain from				v			refrain from doing = atturēties, nedarīt
 b2:1843	unterordnen	subordinate				v			
 b2:1844	unterschlagen	embezzle				v			
 b2:1845	Unterstellung	insinuation	an	insinuations	c	n			
-b2:1846	Untertan	subject	a	subjects	c	n			monarha pavalstnieks; arī temats, mācību priekšmets
-b2:1847	untertauchen	dive • submerge				v	R1		dive = ienirt; submerge = iegremdēt
-b2:1848	unterweisen	instruct				v			
+b2:1846	Untertan	subject	a	subjects	c	n	HOM		monarha pavalstnieks; mācību priekšmets = a2:444
+b2:1847	untertauchen	submerge				v			nirt = dive (b1:2857)
+b2:1848	unterweisen	instruct				v	HOM		ierādīt, apmācīt; dot norādījumu = b1:160
 b2:1849	unterwerfen	subdue				v			
-b2:1850	sich unterwerfen	submit				v	HOM		pakļauties (submit to); iesniegt → unterbreiten
+b2:1850	sich unterwerfen	submit				v	HOM		pakļauties (submit to); iesniegt → b1:697
 b2:1851	untragbar	intolerable				adj			
 b2:1852	unüberlegt	rash				adj			
 b2:1853	unvermeidlich	inevitable				adj			
@@ -62,7 +62,7 @@ b2:1859	üppig	lush				adj			par augiem un zaļumu
 b2:1860	Urheber	originator	an	originators	c	n			
 b2:1861	Urheberrecht	copyright			u	n			
 b2:1862	Urkunde	official document	an	official documents	c	n	R2-SYN		
-b2:1863	Ursprung	origin	an	origins	c	n			
+b2:1863	Ursprung	origin	an	origins	c	n	DUP		b1:1254
 b2:1864	ursprünglich	original				adj			
 b2:1865	vage	vague				adj			
 b2:1866	väterlich	paternal • fatherly				adj	R1		paternal = tēva-; fatherly = tēvišķīgs
@@ -77,19 +77,19 @@ b2:1874	Verdienst	merit	a	merits	c	n
 b2:1875	Verdruss	annoyance	an	annoyances	c	n			
 b2:1876	verdünnen	dilute • thin				v	R1		dilute = atšķaidīt; thin = padarīt plānāku
 b2:1877	verehren	revere				v			
-b2:1878	vereinigen	unite				v			
+b2:1878	vereinigen	unify				v	R2-SYN		
 b2:1879	sich vereinigen	merge				v	R2-SYN		merge with = apvienoties ar
 b2:1880	Vereinigung	association • unification	an • a	associations • unifications	c	n	R1		association = biedrība; unification = apvienošana
 b2:1881	vererben	bequeath				v			
-b2:1882	Verfahren	procedure • process	a • a	procedures • processes	c	n	R1		tiesā: proceedings (dsk.)
-b2:1883	Verfall	decay • decline			u	n	R1		
+b2:1882	Verfahren	procedure	a	procedures	c	n			tiesā: proceedings (dsk.)
+b2:1883	Verfall	decay			u	n			
 b2:1884	verfallen	decay • decline				v	R1		
-b2:1885	Verfasser	author	an	authors	c	n			
+b2:1885	Verfasser	author	an	authors	c	n	DUP		a2:176
 b2:1886	verfügen	decree • have at your disposal				v	R1	FORM	have – had – had; decree = noteikt ar rīkojumu
-b2:1887	Verfügung	order	an	orders	c	n			
+b2:1887	Verfügung	order	an	orders	c	n	DUP		a2:61
 b2:1888	verführen	seduce				v			
-b2:1889	vergeblich	futile				adj			apstākļa vārds: in vain = velti
-b2:1890	Vergehen	offence	an	offences	c	n			
+b2:1889	vergeblich	futile				adj	DUP		b1:3302
+b2:1890	Vergehen	offence	an	offences	c	n	DUP		b1:3061
 b2:1891	vergeuden	squander				v			
 b2:1892	vergiften	poison				v			
 b2:1893	verhandeln	negotiate				v			
@@ -99,23 +99,23 @@ b2:1896	verhöhnen	ridicule				v
 b2:1897	Verhör	interrogation	an	interrogations	c	n			
 b2:1898	verhören	interrogate				v			
 b2:1899	sich verhören	mishear				v		FORM	mishear – misheard – misheard
-b2:1900	verhüten	avert • guard against				v	R1		avert = novērst; guard against = izsargāties
-b2:1901	Verlauf	course	a	courses	c	n			
+b2:1900	verhüten	guard against				v	R3-EXPR		
+b2:1901	Verlauf	course	a	courses	c	n	DUP		b1:59
 b2:1902	Verleger	publisher	a	publishers	c	n			
 b2:1903	Verleih	hire			u	n			
 b2:1904	Vermächtnis	legacy	a	legacies	c	n			
-b2:1905	Vermerk	note	a	notes	c	n			
+b2:1905	Vermerk	note	a	notes	c	n	DUP		a2:1021
 b2:1906	Vermögen	fortune • ability	a • an	fortunes • abilities	c	n	R1		fortune = bagātība, arī laime; ability = spēja
-b2:1907	Vermutung	assumption	an	assumptions	c	n			
+b2:1907	Vermutung	supposition	a	suppositions	c	n	R2-SYN		
 b2:1908	Vernehmung	police questioning			u	n			
 b2:1909	Verrat	betrayal • treason			u	n	R1		treason = valsts nodevība
 b2:1910	Vers	verse	a	verses	c	n			dziesmas vai dzejoļa pants; viena rinda = line
-b2:1911	Versager	failure	a	failures	c	n			par cilvēku; arī „neveiksme”
+b2:1911	Versager	failure	a	failures	c	n	HOM		neveiksminieks (cilvēks); neveiksme = b1:1880
 b2:1912	Verschluss	fastener	a	fasteners	c	n			t neizrunā
 b2:1913	Versehen	oversight	an	oversights	c	n			
 b2:1914	verkommen	degenerate				v			
 b2:1915	verkörpern	embody				v			
-b2:1916	verkraften	cope with				v	R3-EXPR		
+b2:1916	verkraften	cope with				v	DUP		b1:1861
 b2:1917	verkümmern	wither				v			
 b2:1918	verkünden	proclaim				v			
 b2:1919	verleumden	slander				v			
@@ -123,39 +123,39 @@ b2:1920	vermehren	increase • propagate				v	R1		propagate = pavairot (augus)
 b2:1921	sich vermehren	multiply • breed				v	R1	FORM	breed – bred – bred
 b2:1922	vermessen	survey				v			uzmērīt zemi; arī aptaujāt
 b2:1923	vermindern	lessen				v	R2-SYN		arī reduce
-b2:1924	vermitteln	mediate • arrange				v	R1		mediate = būt starpniekam; arrange = sagādāt
+b2:1924	vermitteln	mediate				v			mediate between = būt starpniekam
 b2:1925	vermögend	wealthy				adj			
 b2:1926	verneinen	negate				v			
-b2:1927	vernichten	destroy				v			
+b2:1927	vernichten	destroy				v	DUP		b1:3767
 b2:1928	verordnen	prescribe • order				v	R1		prescribe = parakstīt (zāles)
 b2:1929	verpfänden	pawn • pledge				v	R1		pawn = ieķīlāt lombardā
 b2:1930	verrechnen	offset • settle				v	R1	FORM	offset – offset – offset
 b2:1931	verrenken	dislocate				v			
-b2:1932	versagen	deny • fail				v	R1		deny = liegt, atteikt; fail = pievilt, nedarboties
+b2:1932	versagen	deny • fail				v	HOM		deny = liegt, atteikt; fail = pievilt, nedarboties; noliegt → b2:1243, izgāzties → b1:627
 b2:1933	sich versehen	make a mistake				v	R3-EXPR	FORM	make – made – made
-b2:1934	versetzen	transfer				v			
+b2:1934	versetzen	transfer				v	HOM		pārcelt citā darbā, vietā; pārskaitīt naudu = a1:780
 b2:1935	verseuchen	contaminate				v			
 b2:1936	versiegeln	seal				v			
-b2:1937	versinken	sink				v		FORM	sink – sank – sunk
+b2:1937	versinken	sink				v	DUP		b1:2626
 b2:1938	versöhnen	reconcile				v			
 b2:1939	sich versöhnen	be reconciled				v	R3-EXPR	FORM	be – was/were – been; be reconciled with
 b2:1940	verspielen	gamble away				v	R3-EXPR		
-b2:1941	verspotten	mock				v			
-b2:1942	verständig	sensible				adj		FALSE	sensible = saprātīgs; vācu sensibel = sensitive
+b2:1941	verspotten	mock				v	DUP		b2:1673
+b2:1942	verständig	sensible				adj	DUP		b1:3091
 b2:1943	verstauchen	sprain				v			
 b2:1944	versteigern	auction				v			
-b2:1945	sich verstellen	pretend				v			
+b2:1945	sich verstellen	pretend				v	DUP		b2:2632
 b2:1946	Verstorbene	deceased			u	n		USAGE	vienmēr ar „the”: the deceased (vsk. un dsk.)
 b2:1947	Versuchung	temptation	a	temptations	c	n			
-b2:1948	vertagen	adjourn • postpone				v	R1		adjourn = pārtraukt un atlikt (sēdi)
+b2:1948	vertagen	adjourn				v			pārtraukt un atlikt (sēdi)
 b2:1949	vertiefen	deepen				v			
 b2:1950	Vertretung	substitution • representation			u	n	R1		
-b2:1951	verwalten	administer • manage				v	R1		
+b2:1951	verwalten	administer				v			
 b2:1952	verwandeln	transform				v			
-b2:1953	verweigern	refuse				v			
+b2:1953	verweigern	refuse				v	DUP		b1:3217
 b2:1954	verweilen	linger				v			
-b2:1955	Verweis	reprimand	a	reprimands	c	n			
-b2:1956	Verwendung	use	a	uses	c	n		PAIR	lietvārdā izrunā [s], darbības vārdā [z]
+b2:1955	Verweis	reprimand	a	reprimands	c	n	DUP		b1:2829
+b2:1956	Verwendung	use	a	uses	c	n	DUP		a2:70
 b2:1957	verwickeln	entangle • involve				v	R1		entangle = samudžināt; involve = iejaukt
 b2:1958	verwirren	confuse • bewilder				v	R1		
 b2:1959	Verwirrung	confusion			u	n			
@@ -164,62 +164,62 @@ b2:1961	verwundern	astonish				v
 b2:1962	sich verwundern	be astonished				v	R3-EXPR	FORM	be – was/were – been; be astonished at/by
 b2:1963	Verwüstung	devastation			u	n			
 b2:1964	Verzeichnis	directory	a	directories	c	n	R2-SYN		arī list
-b2:1965	verzögern	delay				v			
+b2:1965	verzögern	delay				v	DUP		a2:117
 b2:1966	sich verzögern	be delayed				v	R3-EXPR	FORM	be – was/were – been
 b2:1967	verzollen	pay duty on				v	R3-EXPR	FORM	pay – paid – paid
 b2:1968	verzweifeln	despair				v			
 b2:1969	verzweifelt	desperate				adj			
-b2:1970	Viehbestand	livestock			u	n		FORM	bez daudzskaitļa
+b2:1970	Viehbestand	livestock			u	n	DUP		b1:3134
 b2:1971	Viehzucht	livestock farming			u	n			
 b2:1972	Vielfalt	diversity			u	n			
 b2:1973	vielseitig	versatile				adj			
 b2:1974	visuell	visual				adj			
 b2:1975	Volkszählung	census	a	censuses	c	n			
-b2:1976	vollbringen	accomplish				v			
-b2:1977	vollenden	complete				v			
-b2:1978	vollkommen	complete • completely				adj	R1		complete = pilnīgs; completely = pilnīgi
+b2:1976	vollbringen	accomplish				v	DUP		a2:1199
+b2:1977	vollenden	complete				v	DUP		b1:269
+b2:1978	vollkommen	complete • completely				adj	DUP		b1:1572
 b2:1979	Vollmacht	power of attorney	a	powers of attorney	c	n			
 b2:1980	vollzählig	all present				adj	R3-EXPR		
-b2:1981	vollziehen	execute				v			arī „sodīt ar nāvi”
-b2:1982	Volumen	volume	a	volumes	c	n			
+b2:1981	vollziehen	execute				v	HOM		izpildīt (rīkojumu, spriedumu); sodīt ar nāvi = b2:2566
+b2:1982	Volumen	volume	a	volumes	c	n	DUP		b2:1494
 b2:1983	Vorahnung	premonition	a	premonitions	c	n			
-b2:1984	voran	ahead • in front				adv	R1		
+b2:1984	voran	ahead				adv			
 b2:1985	voraussehen	foresee				v		FORM	foresee – foresaw – foreseen
-b2:1986	voraussetzen	presuppose • require				v	R1		
-b2:1987	Vorbehalt	proviso • reservation	a • a	provisos • reservations	c	n	R1		proviso = nosacījums; reservation = iebilde, arī rezervācija
+b2:1986	voraussetzen	presuppose				v			
+b2:1987	Vorbehalt	proviso	a	provisos	c	n			
 b2:1988	vorbestraft	previously convicted				adj	R3-EXPR		
-b2:1989	vorbeugen	prevent				v			
+b2:1989	vorbeugen	prevent				v	DUP		b1:3071
 b2:1990	Vorbildung	prior knowledge			u	n			
 b2:1991	vorder	front				adj			
 b2:1992	Vordergrund	foreground	a	foregrounds	c	n			
 b2:1993	vordringen	advance				v			
-b2:1994	Vorfall	occurrence	an	occurrences	c	n	R2-SYN		
+b2:1994	Vorfall	occurrence	an	occurrences	c	n	DUP		b2:944
 b2:1995	vorfristig	ahead of schedule				adv	R3-EXPR		
 b2:1996	Vorkehrung	precaution	a	precautions	c	n			
 b2:1997	Vorliebe	preference	a	preferences	c	n			
-b2:1998	vornehmen	carry out • undertake				v	R1	FORM	undertake – undertook – undertaken
+b2:1998	vornehmen	carry out • undertake				v	DUP		b1:628
 b2:1999	vornherein	from the outset				adv	R3-EXPR		
-b2:2000	Vorrecht	privilege	a	privileges	c	n			
+b2:2000	Vorrecht	prerogative	a	prerogatives	c	n	R2-SYN		oficiāli
 b2:2001	vorsätzlich	deliberate				adj			
 b2:2002	Vorspiel	prelude	a	preludes	c	n			
 b2:2003	Vorsprung	projection • lead	a • a	projections • leads	c	n	R1		projection = izcilnis; lead [li:d] = pārsvars
 b2:2004	Vorstand	executive board	an	executive boards	c	n			
 b2:2005	Vorstrafe	previous conviction	a	previous convictions	c	n			
-b2:2006	vortragen	perform • recite				v	R1		
-b2:2007	vortrefflich	splendid				adj	R2-SYN		
+b2:2006	vortragen	perform • recite				v	HOM		perform = izpildīt, atskaņot; recite = deklamēt; veikt → b1:218
+b2:2007	vortrefflich	splendid				adj	DUP		b1:2151
 b2:2008	Vorverkauf	advance sale	an	advance sales	c	n			
 b2:2009	Vorwahl	dialling code	a	dialling codes	c	n			
 b2:2010	Vorwand	pretext	a	pretexts	c	n			
 b2:2011	Vorwort	foreword	a	forewords	c	n		PAIR	foreword = priekšvārds; forward = uz priekšu
 b2:2012	Vorwurf	reproach	a	reproaches	c	n			
 b2:2013	vorzeitig	premature				adj			
-b2:2014	vorzüglich	excellent				adj			
+b2:2014	vorzüglich	excellent				adj	DUP		b2:2787
 b2:2015	Wacholder	juniper	a	junipers	c	n			
 b2:2016	Wachsamkeit	vigilance			u	n			
 b2:2017	Wade	calf	a	calves	c	n	HOM	FORM	ikri; dsk. calves; teļš → Kalb; l neizrunā
 b2:2018	Wahlbezirk	constituency	a	constituencies	c	n			
 b2:2019	Wahlfach	optional subject	an	optional subjects	c	n			
-b2:2020	Wahlkampf	election campaign	an	election campaigns	c	n			
+b2:2020	Wahlkampf	election campaign	an	election campaigns	c	n	DUP		b1:1457
 b2:2021	Wahlrecht	right to vote			u	n			
 b2:2022	Wählscheibe	dial	a	dials	c	n			
 b2:2023	wahren	preserve				v			
@@ -227,11 +227,11 @@ b2:2024	wahrnehmen	perceive				v
 b2:2025	Waisenheim	orphanage	an	orphanages	c	n			
 b2:2026	Wall	embankment	an	embankments	c	n			
 b2:2027	wankelmütig	fickle • indecisive				adj	R1		
-b2:2028	wanken	stagger • waver				v	R1		stagger = grīļoties; waver = svārstīties
+b2:2028	wanken	sway				v	R2-SYN		
 b2:2029	Warenausgabe	collection point	a	collection points	c	n			preču saņemšanas vieta; Oxford: collection point
 b2:2030	Warnanlage	warning system	a	warning systems	c	n			
 b2:2031	Wartung	maintenance			u	n	HOM		tehniskā apkope; uzturlīdzekļi → Unterhalt
-b2:2032	Wasserspiegel	water level	a	water levels	c	n			
+b2:2032	Wasserspiegel	water surface	a	water surfaces	c	n	R2-SYN		ūdens virsma; līmenis = water level (b2:1436)
 b2:2033	Wasserstoff	hydrogen			u	n			
 b2:2034	Wasserwerfer	water cannon	a	water cannon	c	n			
 b2:2035	weben	weave				v		FORM	weave – wove – woven
@@ -239,7 +239,7 @@ b2:2036	Weber	weaver	a	weavers	c	n
 b2:2037	Wegstrecke	stretch of road	a	stretches of road	c	n			
 b2:2038	Wegwerfware	disposable item	a	disposable items	c	n			
 b2:2039	Wehe	drift	a	drifts	c	n			snowdrift = kupena; sand drift = smilšu sanesums
-b2:2040	Wehrdienst	military service			u	n			
+b2:2040	Wehrdienst	military service			u	n	DUP		b2:1317
 b2:2041	Wehrpflicht	conscription			u	n			arī call-up
 b2:2042	Weib	woman	a	women	c	n	DUP		tas pats, kas a1:198 Frau; vāciski nievājoši
 b2:2043	Weinbau	wine-growing			u	n			
@@ -248,28 +248,28 @@ b2:2045	weitsichtig	long-sighted • far-sighted				adj	R1	PAIR	long-sighted = p
 b2:2046	Welpe	puppy	a	puppies	c	n			
 b2:2047	Weltlage	international situation	an	international situations	c	n			
 b2:2048	Weltmacht	world power	a	world powers	c	n			
-b2:2049	Weltraumfahrt	space flight	a	space flights	c	n			
+b2:2049	Weltraumfahrt	space travel			u	n	R2-SYN		neskaitāms; viens lidojums = space flight (b2:1493)
 b2:2050	Wendepunkt	turning point	a	turning points	c	n			
 b2:2051	Werft	shipyard	a	shipyards	c	n			
 b2:2052	Werkbank	workbench	a	workbenches	c	n			
 b2:2053	Werkhalle	factory building • workshop	a • a	factory buildings • workshops	c	n	R1		
-b2:2054	Werkstoff	material	a	materials	c	n			
+b2:2054	Werkstoff	material	a	materials	c	n	DUP		a2:918
 b2:2055	Werktätige	working person	a	working people	c	n		FORM	dsk. working people
-b2:2056	Werkteil	component	a	components	c	n			
-b2:2057	Wertpapier	security	a	securities	c	n		USAGE	šajā nozīmē parasti dsk. securities; arī „drošība”
+b2:2056	Werkteil	component	a	components	c	n	DUP		b1:394
+b2:2057	Wertpapier	security	a	securities	c	n	HOM	USAGE	vērtspapīrs, parasti dsk. securities; drošība → a2:1310
 b2:2058	Wesen	being • essence	a • an	beings • essences	c	n	R1		being = būtne; essence = būtība
 b2:2059	Wettlauf	running race	a	running races	c	n	R2-SYN		
-b2:2060	Wettrennen	race	a	races	c	n			
+b2:2060	Wettrennen	race	a	races	c	n	DUP		a2:1152
 b2:2061	Wettrudern	rowing race	a	rowing races	c	n			
 b2:2062	Wettschwimmen	swimming race	a	swimming races	c	n			
 b2:2063	wider	against				prep	DUP		tas pats, kas a1:226 gegen
 b2:2064	widerlegen	refute				v			
 b2:2065	widerlich	disgusting				adj			
-b2:2066	Widerrede	objection	an	objections	c	n			
-b2:2067	sich widersetzen	resist • oppose				v	R1		bez „to”: resist something, oppose something
+b2:2066	Widerrede	objection	an	objections	c	n	DUP		b2:581
+b2:2067	sich widersetzen	oppose				v			bez to: oppose something
 b2:2068	Widmung	dedication	a	dedications	c	n			
 b2:2069	Wiederaufbau	reconstruction			u	n			
-b2:2070	wiedergeben	give back • reproduce				v	R1	FORM	give – gave – given
+b2:2070	wiedergeben	reproduce				v			atdot = give back
 b2:2071	wildern	poach				v			
 b2:2072	Willkür	arbitrariness			u	n			
 b2:2073	Windbeutel	profiterole	a	profiteroles	c	n			arī cream puff (PONS)
@@ -278,7 +278,7 @@ b2:2075	zielbewusst	purposeful				adj
 b2:2076	Zivildienst	civilian service			u	n			
 b2:2077	zollfrei	duty-free				adj			
 b2:2078	zollpflichtig	dutiable				adj			
-b2:2079	Zucht	breeding • cultivation			u	n	R1		breeding = lopu audzēšana; cultivation = augu audzēšana
+b2:2079	Zucht	breeding			u	n			lopu audzēšana; augu audzēšana = cultivation (b2:15)
 b2:2080	Zuckerrübe	sugar beet			u	n			
 b2:2081	zuerkennen	award				v			
 b2:2082	Zuflucht	refuge	a	refuges	c	n			
@@ -286,7 +286,7 @@ b2:2083	Zufluss	tributary	a	tributaries	c	n
 b2:2084	zureden	coax				v	R2-SYN		pierunāt ar labu
 b2:2085	zürnen	be angry				v	R3-EXPR	FORM	be – was/were – been
 b2:2086	zurückprallen	rebound • bounce back				v	R1		
-b2:2087	zurückweisen	reject				v			
+b2:2087	zurückweisen	reject				v	DUP		b1:61
 b2:2088	Zusage	acceptance			u	n			
 b2:2089	zusammenfügen	join together				v	R3-EXPR		
 b2:2090	zusammenlegen	put together • combine				v	R1	FORM	put – put – put
@@ -295,23 +295,23 @@ b2:2092	zuströmen	flow in				v	R3-EXPR
 b2:2093	zuteilen	allocate				v			
 b2:2094	zutrauen	think capable of				v	R3-EXPR	FORM	think – thought – thought; think somebody capable of something
 b2:2095	Zuversicht	confidence			u	n			
-b2:2096	Zuwachs	increase	an	increases	c	n			
-b2:2097	zuweisen	assign				v			
+b2:2096	Zuwachs	increase	an	increases	c	n	DUP		b1:3462
+b2:2097	zuweisen	assign				v	DUP		a2:146
 b2:2098	Zuwendung	allowance • attention	an	allowances	c	n	R1		allowance = pabalsts; attention = uzmanība
 b2:2099	zuwider	contrary to				prep	R3-EXPR		
 b2:2100	zwanglos	informal				adj			
 b2:2101	zweckmäßig	suitable • practical				adj	R1		
 b2:2102	zweifellos	undoubtedly				adv			
 b2:2103	Zwielicht	twilight			u	n			
-b2:2104	Zwirn	thread	a	threads	c	n			
+b2:2104	Zwirn	thread	a	threads	c	n	DUP		a2:446
 b2:2105	Zwischenfall	incident	an	incidents	c	n			
-b2:2106	Zwischenraum	gap	a	gaps	c	n			
-b2:2107	wechseln	change				v			
-b2:2108	bieten	provide				v	R2-SYN		arī offer
-b2:2109	anbieten	offer				v			
-b2:2110	fordern	demand				v			
-b2:2111	fördern	promote • support				v	R1		
-b2:2112	sich verlaufen	get lost				v	R3-EXPR	FORM	get – got – got
+b2:2106	Zwischenraum	gap	a	gaps	c	n	DUP		b1:1806
+b2:2107	wechseln	change				v	DUP		a2:35
+b2:2108	bieten	provide				v	DUP		b1:823
+b2:2109	anbieten	offer				v	DUP		b1:449
+b2:2110	fordern	demand				v	DUP		a2:1518
+b2:2111	fördern	promote • support				v	DUP		b1:932
+b2:2112	sich verlaufen	lose one's way				v	R2-SYN	FORM	lose – lost – lost; I lost my way
 b2:2113	verlaufen	proceed				v			
 b2:2114	wollen	want				v	DUP		tas pats, kas a1:413
 b2:2115	zur					prep	R3-SKIP		zu + der: to the
@@ -322,12 +322,12 @@ b2:2119	wovon	from what				adv	R3-EXPR	USAGE	jautājumā parasti: What … from?
 b2:2120	wozu	what for				adv	R3-EXPR		
 b2:2121	diesmal	this time				adv	R3-EXPR		
 b2:2122	Fang	catch	a	catches	c	n			
-b2:2123	mies	lousy				adj	R2-SYN		sarunvaloda
+b2:2123	mies	rotten				adj	R2-SYN		sarunvaloda; arī sapuvis
 b2:2124	Wolf	wolf	a	wolves	c	n		FORM	dsk. wolves
 b2:2125	womit	with what				adv	R3-EXPR	USAGE	jautājumā parasti: What … with?
 b2:2126	Diener	servant	a	servants	c	n			
 b2:2127	Kilo	kilo	a	kilos	c	n			
-b2:2128	hinlegen	put down				v		FORM	put – put – put
+b2:2128	hinlegen	put down				v	DUP		a2:16
 b2:2129	Euro	euro	a	euros	c	n			
 b2:2130	verziehen	grimace				v			arī pull a face
 b2:2131	Zaun	fence	a	fences	c	n			
@@ -337,8 +337,8 @@ b2:2134	Info	info			u	n		FORM	bez daudzskaitļa un bez a
 b2:2135	Villa	villa	a	villas	c	n			
 b2:2136	Quartier	quarters			pl	n			quarter vsk. = ceturtdaļa
 b2:2137	erstatten	reimburse				v			
-b2:2138	Level	level	a	levels	c	n			
-b2:2139	Knabe	boy	a	boys	c	n			
+b2:2138	Level	level	a	levels	c	n	DUP		b1:1986
+b2:2139	Knabe	boy	a	boys	c	n	DUP		a2:739
 b2:2140	Ehrlichkeit	honesty			u	n			h neizrunā
 b2:2141	Perspektive	perspective	a	perspectives	c	n			
 b2:2142	Vetter	cousin	a	cousins	c	n	DUP		tas pats, kas a1:124
@@ -346,16 +346,16 @@ b2:2143	Trompete	trumpet	a	trumpets	c	n
 b2:2144	schwindlig	dizzy				adj			
 b2:2145	abwischen	wipe off				v			
 b2:2146	Knecht	farmhand	a	farmhands	c	n			
-b2:2147	Reiz	appeal			u	n			
+b2:2147	Reiz	appeal			u	n	HOM		pievilcība; aicinājums = b1:164
 b2:2148	Pasta	pasta			u	n			makaroni kā ēdiens
 b2:2149	Magd	maid	a	maids	c	n			
 b2:2150	woraus	out of what				adv	R3-EXPR	USAGE	jautājumā parasti: What … out of?
-b2:2151	auffangen	catch				v		FORM	catch – caught – caught
+b2:2151	auffangen	catch				v	DUP		a2:460
 b2:2152	Berliner	Berliner	a	Berliners	c	n			
 b2:2153	Kommode	chest of drawers	a	chests of drawers	c	n			
 b2:2154	beschneiden	prune				v			apgriezt kokus; arī trim
 b2:2155	Pudel	poodle	a	poodles	c	n			
-b2:2156	runter	down				adv			
+b2:2156	runter	down				adv	DUP		a2:658
 b2:2157	dran	on it • one's turn				adv	R1		it's my turn = mana kārta
 b2:2158	verloren	lost				adj			
 b2:2159	Teufel	devil	a	devils	c	n			
@@ -363,42 +363,42 @@ b2:2160	Mama	mum	a	mums	c	n
 b2:2161	drauf	on top				adv	R3-EXPR		
 b2:2162	Papa	dad	a	dads	c	n			
 b2:2163	Dollar	dollar	a	dollars	c	n			
-b2:2164	umbringen	kill				v			
+b2:2164	umbringen	kill				v	DUP		b1:2896
 b2:2165	Kumpel	mate	a	mates	c	n			sarunvaloda
-b2:2166	herausfinden	find out				v		FORM	find – found – found
+b2:2166	herausfinden	find out				v	DUP		a2:418
 b2:2167	nochmal	once more				adv	DUP		tas pats, kas a1:701
 b2:2168	Zeug	stuff			u	n		FORM	bez daudzskaitļa
 b2:2169	General	general	a	generals	c	n			
-b2:2170	Boss	boss	a	bosses	c	n			
+b2:2170	Boss	boss	a	bosses	c	n	DUP		b1:3313
 b2:2171	schnappen	grab				v			
 b2:2172	antun	inflict				v			inflict something on somebody
 b2:2173	ermorden	murder				v			
 b2:2174	irgendetwas	anything				pron	R2-SYN	PAIR	anything jautājumos un noliegumos; citur something
 b2:2175	offensichtlich	obviously				adv			
-b2:2176	entfernt	distant				adj			
-b2:2177	hinterlassen	leave behind				v	R3-EXPR	FORM	leave – left – left
+b2:2176	entfernt	distant				adj	DUP		a2:478
+b2:2177	hinterlassen	leave behind				v	DUP		b1:1777
 b2:2178	Drink	drink	a	drinks	c	n	DUP		tas pats, kas a1:239 Getränk
 b2:2179	Schicksal	fate	a	fates	c	n			
-b2:2180	auftauchen	turn up				v	R2-SYN		
-b2:2181	klauen	steal				v		FORM	steal – stole – stolen
-b2:2182	vergeben	forgive				v		FORM	forgive – forgave – forgiven
+b2:2180	auftauchen	turn up				v	DUP		b1:717
+b2:2181	klauen	steal				v	DUP		a2:1375
+b2:2182	vergeben	forgive				v	DUP		b1:3130
 b2:2183	abhauen	clear off				v			sarunvaloda
 b2:2184	besorgt	worried				adj			
-b2:2185	soweit	as far as				conj	R3-EXPR		as far as I know = cik zinu
+b2:2185	soweit	insofar as				conj	R2-SYN		ciktāl; formāli
 b2:2186	Monster	monster	a	monsters	c	n			
 b2:2187	entspannen	relax				v			
 b2:2188	Mission	mission	a	missions	c	n			
 b2:2189	Deal	deal	a	deals	c	n			
 b2:2190	worauf	on what				adv	R3-EXPR	USAGE	jautājumā parasti: What … on? wait FOR
-b2:2191	reinkommen	come in				v		FORM	come – came – come
+b2:2191	reinkommen	come in				v	DUP		b2:549
 b2:2192	hingehen	go there				v	R3-EXPR	FORM	go – went – gone
-b2:2193	rauskommen	come out				v		FORM	come – came – come
+b2:2193	rauskommen	come out				v	DUP		b1:1248
 b2:2194	entschieden	determined				adj			
 b2:2195	Stopp	stop	a	stops	c	n			
 b2:2196	Prinz	prince	a	princes	c	n			
 b2:2197	Prinzessin	princess	a	princesses	c	n			
-b2:2198	Scherz	joke	a	jokes	c	n			
-b2:2199	wundervoll	marvellous				adj	R2-SYN		
+b2:2198	Scherz	joke	a	jokes	c	n	DUP		a2:1745
+b2:2199	wundervoll	marvellous				adj	DUP		a2:656
 b2:2200	Tausend	thousand				num			two thousand (bez -s), bet thousands of people
 b2:2201	amerikanisch	American				adj			
 b2:2202	englisch	English				adj			
@@ -417,34 +417,34 @@ b2:2214	loswerden	get rid of				v	R3-EXPR	FORM	get – got – got
 b2:2215	Zelle	cell	a	cells	c	n			
 b2:2216	irgendjemand	anybody				pron	R2-SYN	PAIR	anybody jautājumos un noliegumos; citur somebody
 b2:2217	woran	by what • of what				adv	R1	USAGE	jautājumā parasti: How …? What … of?
-b2:2218	wund	wounded • sore				adj	R1		wounded = ievainots; sore = jēls, sāpošs
+b2:2218	wund	wounded				adj			ievainots; sāpīgs = sore (a2:1568)
 b2:2219	durchsuchen	search				v			
 b2:2220	woanders	somewhere else				adv	R3-EXPR		
 b2:2221	russisch	Russian				adj			
 b2:2222	Pfund	pound	a	pounds	c	n			
-b2:2223	heulen	howl				v	R2-SYN		skaļi raudāt; arī gaudot (par vilku)
-b2:2224	weggehen	go away				v		FORM	go – went – gone
-b2:2225	weglaufen	run away				v		FORM	run – ran – run
+b2:2223	heulen	howl				v	HOM		skaļi raudāt; gaudot → b1:1422
+b2:2224	weggehen	go away				v	DUP		a2:514
+b2:2225	weglaufen	run away				v	DUP		b1:938
 b2:2226	Riese	giant	a	giants	c	n			
-b2:2227	aufbauen	construct • build up				v	R1	FORM	build – built – built
+b2:2227	aufbauen	construct • build up				v	DUP		b1:815
 b2:2228	Jude	Jew	a	Jews	c	n			
 b2:2229	dreckig	filthy				adj	R2-SYN		
-b2:2230	anfassen	touch				v			
+b2:2230	anfassen	touch				v	DUP		b1:371
 b2:2231	rausholen	pull out				v			
 b2:2232	weiterhin	still				adv	DUP	USAGE	tas pats, kas a1:451 noch; arī turpmāk darīt = continue to do
 b2:2233	Story	story	a	stories	c	n	DUP		tas pats, kas a1:233 Geschichte
 b2:2234	Priester	priest	a	priests	c	n			
 b2:2235	immerhin	all the same • after all				adv	R1		
 b2:2236	medizinisch	medical				adj			
-b2:2237	definitiv	definitely				adv			
-b2:2238	Universum	universe	a	universes	c	n			
-b2:2239	Crew	crew	a	crews	c	n			
-b2:2240	betreten	enter				v			bez „into”: enter the room
-b2:2241	wegnehmen	take away				v		FORM	take – took – taken
+b2:2237	definitiv	definitely				adv	DUP		a2:244
+b2:2238	Universum	universe	a	universes	c	n	DUP		b1:3228
+b2:2239	Crew	crew	a	crews	c	n	DUP		b2:200
+b2:2240	betreten	enter				v	DUP		b1:718
+b2:2241	wegnehmen	take away				v	HOM	FORM	take – took – taken; atņemt; aizvest projām → b2:820
 b2:2242	Herrgott	Lord God			np	n			
 b2:2243	segnen	bless				v			
 b2:2244	ausreden	finish speaking • have your say				v	R1	FORM	have – had – had
-b2:2245	erschaffen	create				v			
+b2:2245	erschaffen	create				v	DUP		b1:1629
 b2:2246	Feigling	coward	a	cowards	c	n			
 b2:2247	sexuell	sexual				adj			
 b2:2248	vorbeikommen	drop by				v			

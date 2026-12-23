@@ -15,7 +15,7 @@ b1:1813|power|u
 b1:1814|lean|adj|R2-SYN||kalsns; arī liesa (gaļa); tievs = thin
 b1:1815|magic|u
 b1:1816|mow|v||FORM|mow – mowed – mown
-b1:1817|grind|v||FORM|grind – ground – ground
+b1:1817|grind|v|HOM|FORM|samalt; grind – ground – ground; slīpēt = b1:2457
 b1:1818|May Day|np
 b1:1819|lily of the valley|c
 b1:1820|mailbox|c|||e-pasta kastīte; ASV arī parastā pastkastīte
@@ -24,8 +24,8 @@ b1:1822|corncob|c
 b1:1823|estate agent • broker|c|R1||estate agent = nekustamo īpašumu, broker = biržas u. c. mākleris
 b1:1824|waste paper|u
 b1:1825|mark|c|HOM
-b1:1826|painting|u|||māksla; painting (c) = glezna
-b1:1827|various|adj
+b1:1826|painting|u|HOM||glezniecība (neskaitāms); glezna = b1:1050
+b1:1827|various|adj|DUP||a2:1522
 b1:1828|almond|c
 b1:1829|lack|u|HOM||a lack of something
 b1:1830|lack|v|HOM|USAGE|man trūkst laika = I lack time (bez „of”)
@@ -51,12 +51,12 @@ b1:1849|mast|c
 b1:1850|sailor|c
 b1:1851|dull • matt|adj|R1||dull = blāvs, nespodrs; matt = matēts
 b1:1852|snout|c|R2-SYN||purns; muzzle = arī uzpurnis → b1:1853
-b1:1853|muzzle|c
+b1:1853|muzzle|c|HOM||uzpurnis; dzīvnieka purns = b1:2492
 b1:1854|mole|c
 b1:1855|bricklayer|c
 b1:1856|mechanical|adj
 b1:1857|horseradish|u
-b1:1858|multiple|adj
+b1:1858|repeated|adj|R2-SYN||vairākkārt atkārtots
 b1:1859|majority|c
 b1:1860|as far as I'm concerned • for my sake|adv|R3-EXPR||ja runa par mani; manis dēļ
 b1:1861|cope with • master|v|R1
@@ -67,19 +67,19 @@ b1:1865|university canteen|c|R2-SYN
 b1:1866|humanity|u
 b1:1867|humane|adj||PAIR|humane = cilvēcīgs, human = cilvēka
 b1:1868|feature|c
-b1:1869|odd|adj|R2-SYN||arī: nepāra (skaitlis)
+b1:1869|odd|adj|HOM||savāds; nepāra (skaitlis) = b2:1827
 b1:1870|trade fair|c|R2-SYN
 b1:1871|measurement|c
 b1:1872|facial expression|c
-b1:1873|rental agreement • lease|c|R1||GB mājoklim arī tenancy agreement
+b1:1873|rental agreement|c|||GB mājoklim arī tenancy agreement; nomai arī lease (b2:1420)
 b1:1874|mild|adj
 b1:1875|minority|c
 b1:1876|underage|adj
 b1:1877|mine|c
 b1:1878|mixture|c
-b1:1879|dreadful • pitiful|adj|R1|FALSE|miserable = nelaimīgs, nomākts
-b1:1880|failure|c
-b1:1881|fail|v
+b1:1879|pitiful|adj||FALSE|miserable = nelaimīgs, nomākts
+b1:1880|failure|c|HOM||neveiksme; cilvēks (neveiksminieks) = b2:1911
+b1:1881|fail|v|DUP||b1:627
 b1:1882|take along|v||FORM|take – took – taken
 b1:1883|sympathy|u||FALSE|sympathy = līdzjūtība, ne simpātija
 b1:1884|pity|u|R2-SYN||žēlums; sympathy → b1:1883
@@ -87,20 +87,20 @@ b1:1885|notification|c
 b1:1886|Middle Ages|pl|||the Middle Ages
 b1:1887|mediocre|adj
 b1:1888|in the middle|adv|R3-EXPR
-b1:1889|average • middle|adj|R1
+b1:1889|middle|adj
 b1:1890|bullying|u||FALSE|vācu Mobbing ≠ angļu mobbing; darbā: workplace bullying
 b1:1891|mobile|adj
 b1:1892|mobile phone network|c|||? salikums vārdnīcās nav atrasts
-b1:1893|model|c
+b1:1893|model|c|HOM||fotomodelis; modelis (makets, paraugs) → a2:955
 b1:1894|modem|c
 b1:1895|fashion show|c
 b1:1896|poppy|c
 b1:1897|dairy|c||PAIR|dairy = pienotava, diary = dienasgrāmata
-b1:1898|currently|adv
+b1:1898|at the moment|adv|R2-SYN||
 b1:1899|monthly salary|c
 b1:1900|monk|c
 b1:1901|moonlight|u
-b1:1902|assembly|u
+b1:1902|assembly|u|HOM||montāža; sapulce → b1:3078
 b1:1903|bog|c||FALSE|moor = virsājs, tīrelis
 b1:1904|moss|u
 b1:1905|cranberry|c
@@ -110,7 +110,7 @@ b1:1908|morning post|u
 b1:1909|dressing gown|c
 b1:1910|red morning sky|c|R2-SYN||? PONS: red sky; dawn = rītausma, ne blāzma
 b1:1911|Muslim|c
-b1:1912|fruit juice|u||FALSE|most = vairums; Most (DE dienvidos arī) = cider
+b1:1912|fruit juice|u|DUP||a2:535
 b1:1913|motivate|v
 b1:1914|motorboat|c
 b1:1915|motorsport|u
@@ -126,10 +126,10 @@ b1:1924|mumps|u||FORM|forma ar -s, bet vienskaitlis: mumps is …
 b1:1925|dialect|c
 b1:1926|of age|adj|R3-EXPR||come of age = kļūt pilngadīgam
 b1:1927|oral|adj
-b1:1928|mouth|c|HOM||upes grīva
+b1:1928|mouth|c|HOM||upes grīva; mute = a1:421
 b1:1929|lively|adj
 b1:1930|mutter|v
-b1:1931|shell|c
+b1:1931|seashell|c|R2-SYN||ēdama gliemene = mussel
 b1:1932|piece of music|c
 b1:1933|muscle|c
 b1:1934|scrutinise|v
@@ -137,16 +137,16 @@ b1:1935|discouraged|adj
 b1:1936|maternal • motherly|adj|R1
 b1:1937|birthmark|c
 b1:1938|navel|c
-b1:1939|imitate|v
+b1:1939|imitate|v|DUP||a2:980
 b1:1940|after|conj|HOM
 b1:1941|successor|c
-b1:1942|demand|u
+b1:1942|demand|u|HOM||pieprasījums (tirgū); prasība → b1:3478
 b1:1943|give in|v||FORM|give – gave – given
 b1:1944|catch up on|v||FORM|catch – caught – caught
 b1:1945|descendant|c
 b1:1946|careless|adj
 b1:1947|verify|v|R2-SYN
-b1:1948|shortly|adv|R2-SYN|FALSE|shortly = drīzumā; īsumā = briefly
+b1:1948|shortly|adv|DUP||a2:333
 b1:1949|disadvantage|c
 b1:1950|nightingale|c
 b1:1951|nightclub|c
@@ -159,7 +159,7 @@ b1:1957|nourish|v|R2-SYN||barot (uzturēt); feed = dot ēst
 b1:1958|seam|c
 b1:1959|scar|c
 b1:1960|anaesthesia|u|||ķirurģijā parasti: a general anaesthetic
-b1:1961|fool|c
+b1:1961|fool|c|DUP||b1:621
 b1:1962|confectionery|u|R2-SYN||saldumi kā preču grupa; sweets = konfektes
 b1:1963|nation|c
 b1:1964|incidentally|adv|R2-SYN||arī: by the way
@@ -173,12 +173,12 @@ b1:1971|tend|v||USAGE|tend to do something
 b1:1972|inclination|c
 b1:1973|clove|c
 b1:1974|nerve|c
-b1:1975|irritate|v|R2-SYN
-b1:1976|nettle|c
+b1:1975|irritate|v|HOM||kaitināt; kairināt = b1:2278
+b1:1976|nettle|c|DUP||b1:501
 b1:1977|novelty|c
 b1:1978|piece of news|c||USAGE|news ir neskaitāms: a piece of news
 b1:1979|new moon|c
-b1:1980|down|adv
+b1:1980|down|adv|DUP||a2:658
 b1:1981|defeat|c
 b1:1982|kneel down|v||FORM|kneel – knelt – knelt; k neizrunā
 b1:1983|kidney|c
@@ -195,19 +195,19 @@ b1:1993|accident and emergency department|c|||saīsināti A&E
 b1:1994|emergency exit|c
 b1:1995|emergency service|c
 b1:1996|emergency|c
-b1:1997|necessary|adj
+b1:1997|necessary|adj|DUP||a2:1020
 b1:1998|sober|adj
-b1:1999|usable|adj
+b1:1999|usable|adj|DUP||b1:493
 b1:2000|benefit|c
-b1:2001|useless • futile|adj|R1||futile = veltīgs, bez rezultāta
+b1:2001|useless|adj
 b1:2002|oasis|c||FORM|oasis – oases
 b1:2003|shelter|u
 b1:2004|homeless person|c|||daudzskaitlī: homeless people, the homeless
 b1:2005|surface|c
-b1:2006|above|prep
+b1:2006|above|prep|DUP||a2:1634
 b1:2007|shirt|c|DUP||a1:278
 b1:2008|secondary school|c
-b1:2009|object|c
+b1:2009|object|c|DUP||a2:569
 b1:2010|compulsory|adj
 b1:2011|fruit bowl|c
 b1:2012|ox|c||FORM|ox – oxen
@@ -217,7 +217,7 @@ b1:2015|evident|adj|R2-SYN||arī: obvious
 b1:2016|public|adj
 b1:2017|official|adj
 b1:2018|officer|c||PAIR|officer = virsnieks, official = amatpersona
-b1:2019|opening|c
+b1:2019|opening|c|HOM||atvere; atklāšana → b2:695
 b1:2020|unconsciousness|u
 b1:2021|slap|c
 b1:2022|ecology|u
@@ -234,7 +234,7 @@ b1:2032|opera house|c
 b1:2033|victim • sacrifice|c|R1|PAIR|victim = cietušais, sacrifice = ziedojums, upuris (rituālā)
 b1:2034|sacrifice|v|HOM
 b1:2035|orchestra|c
-b1:2036|folder|c
+b1:2036|folder|c|DUP||a2:912
 b1:2037|organ|c|HOM||ķermeņa orgāns
 b1:2038|organisation|c
 b1:2039|organism|c
@@ -242,7 +242,7 @@ b1:2040|organ|c|HOM||ērģeles
 b1:2041|orientate oneself|v
 b1:2042|original|c
 b1:2043|local|adj
-b1:2044|settlement|c
+b1:2044|settlement|c|DUP||b1:147
 b1:2045|eastern|adj
 b1:2046|overalls|pl
 b1:2047|ozone|u
@@ -261,7 +261,7 @@ b1:2059|paradise|u
 b1:2060|parallel|adj
 b1:2061|parking fee|c
 b1:2062|parking ban|c
-b1:2063|ground floor|c||USAGE|GB ground floor = pirmais stāvs, first floor = otrais stāvs
+b1:2063|ground floor|c|DUP||a2:417
 b1:2064|game|c|DUP||a1:571; šaha partija = a game of chess
 b1:2065|partnership|c
 b1:2066|pass|c
@@ -272,11 +272,11 @@ b1:2070|godfather|c
 b1:2071|godmother|c
 b1:2072|embarrassing • awkward|adj|R1
 b1:2073|unpeeled boiled potato|c|||? aprakstoša vārdkopa, vārdnīcā nav; jacket potato = cepts ar mizu
-b1:2074|fur • fur coat|c|R1||fur = kažokāda, fur coat = kažoks
+b1:2074|fur coat|c|||kažoks; kažokāda = fur (a2:475)
 b1:2075|pendulum|c
 b1:2076|shuttle bus|c
 b1:2077|commuter train|c
-b1:2078|by|prep|HOM||pa pastu = by post, ar vilcienu = by train
+b1:2078|by|prep|HOM||pa pastu = by post, ar vilcienu = by train; blakus = a1:78
 b1:2079|period|c
 b1:2080|human resources department|c|||īsāk: HR department
 b1:2081|paraffin|u||FALSE|petroleum = nafta
@@ -318,19 +318,19 @@ b1:2116|planetarium|c
 b1:2117|according to plan|adv|R3-EXPR
 b1:2118|planned • systematic|adj|R1
 b1:2119|splash about|v
-b1:2120|plastic|u
-b1:2121|flat|adj|HOM
+b1:2120|plastic|u|DUP||b1:3598
+b1:2121|flat|adj|DUP||a2:495
 b1:2122|burst|v||FORM|burst – burst – burst
 b1:2123|place|v|HOM
-b1:2124|chat|v
+b1:2124|chat|v|HOM||tērzēt klātienē; čatot → a2:1658
 b1:2125|bankruptcy|u
-b1:2126|clumsy|adj||FALSE|plump = apaļīgs, tukls
+b1:2126|clumsy|adj|DUP||b1:3002
 b1:2127|junk|u
 b1:2128|loot|v
-b1:2129|knock|v
+b1:2129|knock|v|DUP||a2:818
 b1:2130|poetry|u
 b1:2131|play poker|v|R3-EXPR
-b1:2132|pole|c|||ģeogrāfijā, fizikā; pole = arī miets
+b1:2132|pole|c|HOM||Zemes, magnēta pols; kārts → b1:2725
 b1:2133|Arctic fox|c
 b1:2134|polar circle|c|||konkrēti: Arctic Circle, Antarctic Circle
 b1:2135|aurora borealis|u|R2-SYN||zinātniskāk; ikdienā northern lights → b1:1989
@@ -359,19 +359,19 @@ b1:2157|price list|c
 b1:2158|price reduction|c
 b1:2159|press|u|||the press
 b1:2160|first-class|adj
-b1:2161|principle|c||PAIR|principle = princips, principal = galvenais; direktors
+b1:2161|principle|c|DUP||b1:1159
 b1:2162|pinch|c|||a pinch of salt
-b1:2163|per|prep|||par (katru): per person
-b1:2164|sample • rehearsal|c|R1||paraugs • mēģinājums; pārbaude = test
+b1:2163|per|prep|DUP||a2:725
+b1:2164|rehearsal|c|||teātra mēģinājums; paraugs = sample; pārbaude = test
 b1:2165|production|u
 b1:2166|produce|v
-b1:2167|profit|c
+b1:2167|profit|c|DUP||b1:1105
 b1:2168|forecast|c|||medicīnā: prognosis
 b1:2169|projector|c
 b1:2170|promenade|c
 b1:2171|prominent|adj
 b1:2172|promptly|adv|R2-SYN
-b1:2173|brochure|c||FALSE|prospectus = skolas vai akciju emisijas prospekts
+b1:2173|leaflet|c|R2-SYN|FALSE|reklāmas lapiņa; prospectus = skolas vai akciju emisijas prospekts
 b1:2174|protest|v
 b1:2175|minutes|pl|HOM|FALSE|sēdes protokols; protocol = diplomātiskais, datu protokols
 b1:2176|percentage|c
@@ -384,7 +384,7 @@ b1:2182|powder|u
 b1:2183|pump|c|HOM
 b1:2184|pump|v|HOM
 b1:2185|puppet theatre|c
-b1:2186|plaster|u
+b1:2186|plaster|u|HOM||sienas apmetums; ģipsis = b1:1114, plāksteris = a2:1077
 b1:2187|agony|u
 b1:2188|torment|v|HOM
 b1:2189|smoke|u|HOM
@@ -400,7 +400,7 @@ b1:2198|squeeze|v
 b1:2199|whisk|c
 b1:2200|raven|c
 b1:2201|revenge|u
-b1:2202|throat|c
+b1:2202|throat|c|DUP||b1:1487
 b1:2203|avenge|v||PAIR|avenge (v), revenge (n)
 b1:2204|take revenge|v|R3-EXPR|FORM|take – took – taken; take revenge on somebody
 b1:2205|racket|c|R2-SYN||sarunvalodā: liels troksnis; arī tenisa rakete
@@ -412,15 +412,15 @@ b1:2210|rise up|v||FORM|rise – rose – risen
 b1:2211|frame • framework|c|R1||frame = rāmis, framework = ietvars (pārnestā nozīmē)
 b1:2212|rank|c
 b1:2213|satchel|c
-b1:2214|quick|adj
+b1:2214|rapid|adj|R2-SYN||par norisi: rapid growth
 b1:2215|speed|v|HOM|FORM|speed – sped – sped
 b1:2216|lawnmower|c
 b1:2217|razor blade|c
 b1:2218|shaving kit|c|||? Vikivārdnīcā shaving kit = kosmētikas somiņa
 b1:2219|grate|v
-b1:2220|breed • race|c|R1||breed = dzīvnieku šķirne, race = rase
-b1:2221|rest|u|HOM
-b1:2222|rest|v|HOM
+b1:2220|breed • race|c|HOM||breed = dzīvnieku šķirne, race = rase; sacīkstes → a2:1152
+b1:2221|rest|u|HOM||atpūta; atlikums → a2:1158
+b1:2222|take a break|v|R2-SYN|FORM|take – took – taken; apstāties atpūsties ceļā
 b1:2223|council|c||PAIR|council = padome, counsel = padoms, advokāts
 b1:2224|instalment|c||FALSE|rate = likme, temps
 b1:2225|payment by instalments|u
@@ -431,20 +431,20 @@ b1:2229|rat trap|c
 b1:2230|rat poison|u
 b1:2231|rob|v||PAIR|rob a person, a bank; steal a thing
 b1:2232|smoking compartment|c
-b1:2233|smoke|v|HOM||kūpināt (gaļu, zivis); smēķēt → a1:490
+b1:2233|smoke|v|HOM||kūpināt (gaļu, zivis); smēķēt = a1:490
 b1:2234|clear • vacate|v|R1||clear = novākt, vacate = atbrīvot (telpas)
 b1:2235|spaceship|c
 b1:2236|intoxication|u
-b1:2237|rustle|v|||t neizrunā
-b1:2238|drug|c|||arī: zāles
+b1:2237|rustle|v|DUP||b1:1550
+b1:2238|drug|c|DUP||b1:612
 b1:2239|react|v
 b1:2240|reaction|c
 b1:2241|implement|v||FALSE|realise parasti = aptvert, saprast
-b1:2242|rake|c
+b1:2242|rake|c|DUP||b1:1200
 b1:2243|justify|v
 b1:2244|in time|adv|R3-EXPR|PAIR|in time = laikus, on time = precīzi laikā
 b1:2245|high bar|c
 b1:2246|editor|c
 b1:2247|editorial office|c
-b1:2248|expression|c
+b1:2248|idiom|c|R2-SYN||nemainīgs izteiciens
 b1:2249|speaker|c|HOM||arī: skaļrunis

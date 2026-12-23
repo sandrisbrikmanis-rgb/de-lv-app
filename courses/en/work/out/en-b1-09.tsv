@@ -7,45 +7,45 @@ b1:3604	Protest	protest	a	protests	c	n
 b1:3605	Präsentation	presentation	a	presentations	c	n			
 b1:3606	präsentieren	present				v			
 b1:3607	Qualifikation	qualification	a	qualifications	c	n			
-b1:3608	Rabatt	discount	a	discounts	c	n			
+b1:3608	Rabatt	discount	a	discounts	c	n	DUP		a2:1664
 b1:3609	Radfahrer	cyclist	a	cyclists	c	n			
-b1:3610	rauf	up				adv			
+b1:3610	rauf	up				adv	DUP		b1:1246
 b1:3611	realistisch	realistic				adj			
 b1:3612	Realität	reality			u	n			
-b1:3613	Recherche	investigation	an	investigations	c	n	R2-SYN		
+b1:3613	Recherche	research			u	n	DUP		b1:3479
 b1:3614	Rechner	computer	a	computers	c	n	DUP		tas pats, kas a1:123 Computer
-b1:3615	rechtlich	legal				adj			
-b1:3616	reduzieren	reduce				v			
+b1:3615	rechtlich	legal				adj	HOM		juridisks: legal advice; likumīgs = b1:1744
+b1:3616	reduzieren	reduce				v	DUP		b1:38
 b1:3617	Reform	reform	a	reforms	c	n			
 b1:3618	regional	regional				adj			
-b1:3619	Reklame	advertising			u	n		FORM	bez daudzskaitļa; viena reklāma = an advertisement
-b1:3620	Reportage	report	a	reports	c	n			
+b1:3619	Reklame	advertising			u	n	DUP		a2:1577
+b1:3620	Reportage	report	a	reports	c	n	DUP		b1:362
 b1:3621	Reservierung	reservation	a	reservations	c	n			
-b1:3622	Respekt	respect			u	n			
+b1:3622	Respekt	respect			u	n	DUP		a2:22
 b1:3623	Rufnummer	phone number	a	phone numbers	c	n			
 b1:3624	runterwerfen	throw down				v		FORM	throw – threw – thrown
 b1:3625	Rückmeldung	feedback			u	n		FORM	bez daudzskaitļa un bez a
 b1:3626	salzig	salty				adj			
 b1:3627	Sandwich	sandwich	a	sandwiches	c	n	DUP		tas pats, kas a1:112 Brot (sviestmaize)
-b1:3628	Sauce	sauce	a	sauces	c	n			
+b1:3628	Sauce	sauce	a	sauces	c	n	DUP		a2:1337
 b1:3629	schick	smart				adj	R2-SYN		arī gudrs
 b1:3630	schminken	put on make-up				v	R3-EXPR	FORM	put – put – put
-b1:3631	Schreck	fright	a	frights	c	n			
+b1:3631	Schreck	scare	a	scares	c	n	R2-SYN		pēkšņs izbīlis: give sb a scare
 b1:3632	Schulden	debts			pl	n			b neizrunā
 b1:3633	Schweiz	Switzerland			np	n			
 b1:3634	selber	myself • yourself				pron	R1	USAGE	mainās pēc personas: himself, herself, ourselves …
-b1:3635	Show	show	a	shows	c	n			
+b1:3635	Show	show	a	shows	c	n	HOM		šovs, izrāde; izstāde = b1:2412
 b1:3636	siezen	address formally				v	R3-EXPR		? angliski „Sie” nav; vārdkopa vārdnīcās nav atrasta
 b1:3637	sinnvoll	meaningful				adj			
 b1:3638	Smartphone	smartphone	a	smartphones	c	n			
-b1:3639	Snack	snack	a	snacks	c	n			
+b1:3639	Snack	snack	a	snacks	c	n	DUP		a2:700
 b1:3640	sodass	so that				conj	R3-EXPR		
 b1:3641	Software	software			u	n		FORM	bez daudzskaitļa un bez a
 b1:3642	Song	song	a	songs	c	n	DUP		tas pats, kas a1:376 Lied
 b1:3643	Souvenir	souvenir	a	souvenirs	c	n			
 b1:3644	soviel	as far as				conj	R3-EXPR		as far as I know = cik zinu
 b1:3645	Sozialarbeiter	social worker	a	social workers	c	n			
-b1:3646	spazieren	stroll				v	R2-SYN		
+b1:3646	spazieren	stroll				v	DUP		b1:2459
 b1:3647	speziell	special				adj			
 b1:3648	Spot	commercial	a	commercials	c	n			
 b1:3649	spätestens	at the latest				adv	R3-EXPR		
@@ -59,7 +59,7 @@ b1:3656	Steward	steward	a	stewards	c	n			neitrāli: flight attendant
 b1:3657	stilistisch	stylistic				adj			
 b1:3658	strafbar	punishable				adj			
 b1:3659	Strafzettel	parking ticket	a	parking tickets	c	n			
-b1:3660	Struktur	structure	a	structures	c	n			
+b1:3660	Struktur	structure	a	structures	c	n	DUP		a2:106
 b1:3661	Studierende	student	a	students	c	n	DUP		tas pats, kas a1:581 Student
 b1:3662	Studio	studio	a	studios	c	n			
 b1:3663	städtisch	municipal • urban				adj	R1		municipal = pašvaldības; urban = pilsētai raksturīgs
@@ -70,9 +70,9 @@ b1:3667	Tagesablauf	daily routine	a	daily routines	c	n
 b1:3668	tagsüber	during the day				adv	R3-EXPR		
 b1:3669	tanken	refuel				v			arī fill up
 b1:3670	Taschentuch	handkerchief	a	handkerchiefs	c	n			
-b1:3671	Tastatur	keyboard	a	keyboards	c	n			
+b1:3671	Tastatur	keyboard	a	keyboards	c	n	DUP		a2:793
 b1:3672	taub	deaf				adj			
-b1:3673	Technologie	technology	a	technologies	c	n			
+b1:3673	Technologie	technology	a	technologies	c	n	DUP		a2:1426
 b1:3674	Teilzeit	part-time work			u	n			work part-time = strādāt nepilnu slodzi
 b1:3675	Tennis	tennis			u	n			
 b1:3676	Terminal	terminal	a	terminals	c	n			
@@ -90,34 +90,34 @@ b1:3687	Tram	tram	a	trams	c	n	DUP		tas pats, kas a1:579 Straßenbahn
 b1:3688	Transport	transport			u	n			
 b1:3689	Trend	trend	a	trends	c	n			
 b1:3690	Trennung	separation	a	separations	c	n			
-b1:3691	Trinkgeld	tip	a	tips	c	n			
+b1:3691	Trinkgeld	tip	a	tips	c	n	HOM		dzeramnauda; padoms = a2:1735
 b1:3692	twittern	tweet				v			
-b1:3693	Türkei	Turkey			np	n			
+b1:3693	Türkei	Turkey			np	n	HOM		valsts, ar lielo burtu; putns turkey → b1:2933
 b1:3694	türkisch	Turkish				adj			
 b1:3695	Ukraine	Ukraine			np	n		USAGE	mūsdienās bez the
 b1:3696	Ukrainer	Ukrainian	a	Ukrainians	c	n			
 b1:3697	ukrainisch	Ukrainian				adj			
 b1:3698	Umfrage	survey	a	surveys	c	n			
 b1:3699	umso	all the more				adv	R3-EXPR		
-b1:3700	Umtausch	exchange	an	exchanges	c	n			
+b1:3700	Umtausch	exchange	an	exchanges	c	n	DUP		b1:216
 b1:3701	Umweltschutz	environmental protection			u	n			
 b1:3702	ungewöhnlich	unusual				adj			
 b1:3703	unheimlich	eerie				adj			sarunvalodā creepy
 b1:3704	Uniform	uniform	a	uniforms	c	n			
-b1:3705	Unterhaltung	conversation	a	conversations	c	n			
+b1:3705	Unterhaltung	conversation	a	conversations	c	n	DUP		a2:587
 b1:3706	Unterlagen	documents			pl	n			
 b1:3707	Unternehmer	entrepreneur	an	entrepreneurs	c	n			
 b1:3708	unterschiedlich	different				adj			
 b1:3709	Unterstützung	support			u	n			
 b1:3710	Verabredung	date	a	dates	c	n	HOM	USAGE	randiņš, privāta tikšanās; datums = a1:131
-b1:3711	Veranstaltung	event	an	events	c	n			
+b1:3711	Veranstaltung	event	an	events	c	n	HOM		pasākums, sarīkojums; notikums = b1:774
 b1:3712	Verbrecher	criminal	a	criminals	c	n			
 b1:3713	vergnügt	cheerful				adj	DUP		tas pats, kas a1:385 lustig
 b1:3714	Verkehrszeichen	road sign	a	road signs	c	n			
 b1:3715	verliebt	in love				adj	R3-EXPR		in love with sb
 b1:3716	Verlierer	loser	a	losers	c	n			loser (viens o) / lose (zaudēt) / loose (vaļīgs)
 b1:3717	Vermietung	renting out			u	n			
-b1:3718	vermissen	miss				v			
+b1:3718	vermissen	miss				v	HOM		ilgoties: I miss you; nokavēt = a2:1520
 b1:3719	Vermittlung	mediation			u	n			
 b1:3720	verpflegen	cater for				v	R2-SYN		PONS: cater = gādāt ēdienu; feed = barot
 b1:3721	verschmutzen	pollute				v			
@@ -129,10 +129,10 @@ b1:3726	virtuell	virtual				adj
 b1:3727	Vollzeit	full-time work			u	n			work full-time = strādāt pilnu slodzi
 b1:3728	voneinander	from each other				adv	R3-EXPR		
 b1:3729	voraussichtlich	expected				adj			
-b1:3730	vorhaben	plan				v			planned, planning
-b1:3731	vorhin	just now				adv	R3-EXPR		
+b1:3730	vorhaben	plan				v	DUP		a2:1700
+b1:3731	vorhin	a moment ago				adv	R2-SYN		
 b1:3732	vormittags	in the morning				adv	DUP		tas pats, kas a1:419 morgens; vēlāk: late in the morning
-b1:3733	vorne	at the front				adv	R3-EXPR		
+b1:3733	vorne	at the front				adv	DUP		a2:1539
 b1:3734	waagerecht	horizontal				adj			
 b1:3735	wahnsinnig	mad				adj			
 b1:3736	Wanderung	hike	a	hikes	c	n			
@@ -140,12 +140,12 @@ b1:3737	Waschmittel	detergent	a	detergents	c	n
 b1:3738	wiederholt	repeatedly				adv			
 b1:3739	Wiederholung	repetition	a	repetitions	c	n			
 b1:3740	wirken	take effect				v	R3-EXPR	FORM	take – took – taken
-b1:3741	Wirkung	effect	an	effects	c	n		PAIR	effect (iedarbība) / affect (ietekmēt)
+b1:3741	Wirkung	effect	an	effects	c	n	DUP		b1:642
 b1:3742	Wirt	publican	a	publicans	c	n	R2-SYN		arī landlord (a1:769 = izīrētājs)
 b1:3743	Wirtschaft	economy	an	economies	c	n			
 b1:3744	Wissenschaft	science	a	sciences	c	n			
 b1:3745	Wissenschaftler	scientist	a	scientists	c	n			
-b1:3746	wohl	probably				adv			
+b1:3746	wohl	probably				adv	DUP		a2:1553
 b1:3747	Wohnort	place of residence	a	places of residence	c	n			daudzskaitlis: places of residence
 b1:3748	Wohnsitz	registered address	a	registered addresses	c	n			? vārdnīcās nav atrasts; PONS: domicile
 b1:3749	Wolle	wool			u	n			
@@ -162,7 +162,7 @@ b1:3759	Zahncreme	toothpaste			u	n
 b1:3760	Zange	pliers			pl	n			a pair of pliers
 b1:3761	Zeichen	sign	a	signs	c	n			
 b1:3762	Zeichnung	drawing	a	drawings	c	n			
-b1:3763	Zeile	line	a	lines	c	n			
+b1:3763	Zeile	line	a	lines	c	n	HOM		teksta rinda; līnija → a2:890
 b1:3764	Zeitpunkt	point in time	a	points in time	c	n			daudzskaitlis: points in time
 b1:3765	zelten	camp				v			
 b1:3766	zentral	central				adj			
@@ -170,14 +170,14 @@ b1:3767	zerstören	destroy				v
 b1:3768	Zertifikat	certificate	a	certificates	c	n			
 b1:3769	Zeuge	witness	a	witnesses	c	n			
 b1:3770	Zeugin	witness	a	witnesses	c	n	DUP		tas pats, kas b1:3769 Zeuge
-b1:3771	zugehen	take place				v	R2-SYN	FORM	take – took – taken
+b1:3771	zugehen	take place				v	DUP		a2:1364
 b1:3772	zugänglich	accessible				adj			
 b1:3773	zukünftig	future				adj			
-b1:3774	zumindest	at least				adv	R3-EXPR		
-b1:3775	zuordnen	assign				v			vingrinājumos: match
-b1:3776	zurechtkommen	cope				v			cope with sth
+b1:3774	zumindest	at least				adv	DUP		a2:941
+b1:3775	zuordnen	assign				v	HOM		piekārtot, attiecināt uz grupu; vingrinājumos: match; uzdot = a2:146
+b1:3776	zurechtkommen	cope				v	DUP		b1:1518
 b1:3777	zusagen	agree				v	DUP		tas pats, kas b1:3362
-b1:3778	zuschauen	watch				v	DUP		tas pats, kas b1:3293 zusehen
+b1:3778	zuschauen	watch				v	DUP		a2:1622
 b1:3779	Zustimmung	consent			u	n			
 b1:3780	zuständig	responsible				adj			responsible for sth
 b1:3781	zusätzlich	additional				adj			
@@ -187,10 +187,10 @@ b1:3784	zählen	count				v
 b1:3785	ängstlich	timid				adj	R2-SYN		
 b1:3786	öfter	more often				adv	R3-EXPR		
 b1:3787	Übernachtung	overnight stay	an	overnight stays	c	n			
-b1:3788	überprüfen	check				v			
+b1:3788	überprüfen	examine				v	R2-SYN		rūpīgi pārbaudīt; check = a2:1108
 b1:3789	Überraschung	surprise	a	surprises	c	n			
 b1:3790	Übersetzer	translator	a	translators	c	n			
 b1:3791	Übersetzung	translation	a	translations	c	n			
-b1:3792	Überstunde	overtime			u	n		FORM	bez daudzskaitļa: do overtime
+b1:3792	Überstunde	overtime			u	n	DUP		b1:2956
 b1:3793	Überweisung	bank transfer	a	bank transfers	c	n			
 b1:3794	Überzeugung	conviction	a	convictions	c	n			

@@ -77,7 +77,7 @@ a1:74	Baum	tree	a	trees	c	n
 a1:75	bedeuten	mean				v		FORM	mean – meant
 a1:76	Erdbeere	strawberry	a	strawberries	c	n			
 a1:77	beginnen	begin				v	R2-SYN	FORM	begin – began – begun
-a1:78	bei	by				prep	R2-SYN		pie, blakus; pie cilvēka: at somebody's
+a1:78	bei	by				prep	HOM		pie, blakus; pie cilvēka: at somebody's; pa (pastu) = b1:2078
 a1:79	beide	both				det			
 a1:80	Bein	leg	a	legs	c	n		USAGE	kāja: leg / foot
 a1:81	Beispiel	example	an	examples	c	n			
@@ -124,7 +124,7 @@ a1:121	Café	café	a	cafés	c	n
 a1:122	CD	CD	a	CDs	c	n			
 a1:123	Computer	computer	a	computers	c	n			
 a1:124	Cousin	cousin	a	cousins	c	n			
-a1:125	Cousine	cousin	a	cousins	c	n	DUP		angļu cousin abām dzimtēm
+a1:125	Cousine	cousin	a	cousins	c	n	DUP		a1:124; angļu cousin abām dzimtēm
 a1:126	da	there				adv			
 a1:127	danken	thank				v			
 a1:128	dann	then				adv		PAIR	then / than
@@ -192,7 +192,7 @@ a1:189	Fisch	fish	a	fish	c	n		FORM	daudzskaitlis fish
 a1:190	Flasche	bottle	a	bottles	c	n			
 a1:191	Fleisch	meat			u	n			
 a1:192	fliegen	fly				v		FORM	fly – flew – flown
-a1:193	Flugzeug	plane	a	planes	c	n			der GB un US; pilnā forma GB aeroplane, US airplane
+a1:193	Flugzeug	plane	a	planes	c	n	HOM		lidmašīna; der GB un US (GB aeroplane, US airplane); ēvele = b1:1284
 a1:194	Fluss	river	a	rivers	c	n			
 a1:195	Foto	photo	a	photos	c	n			
 a1:196	Frage	question	a	questions	c	n			
@@ -205,7 +205,7 @@ a1:202	Freundin	friend • girlfriend	a • a	friends • girlfriends	c	n	R1	USA
 a1:203	freundlich	friendly • kind				adj	R1		
 a1:204	frisch	fresh				adj			
 a1:205	früh	early				adj			
-a1:206	Frühling	spring	a	springs	c	n			
+a1:206	Frühling	spring	a	springs	c	n	HOM		pavasaris; atspere = b1:2705, avots = b1:2194
 a1:207	Frühstück	breakfast	a	breakfasts	c	n			
 a1:208	frühstücken	have breakfast				v	R3-EXPR		
 a1:209	fünf	five				num			
@@ -370,7 +370,7 @@ a1:367	leider	unfortunately				adv
 a1:368	leise	quiet				adj		PAIR	quiet / quite
 a1:369	lesen	read				v		FORM	read – read (izruna red)
 a1:370	letzte	last				adj			
-a1:371	Leute	people			pl	n		FORM	people are
+a1:371	Leute	people			pl	n	HOM	FORM	cilvēki: people are; tauta = b1:3139
 a1:372	Licht	light	a	lights	c	n			
 a1:373	lieb	dear				adj			
 a1:374	Liebe	love			u	n			
@@ -395,7 +395,7 @@ a1:392	manchmal	sometimes				adv
 a1:393	Mandarine	mandarin	a	mandarins	c	n			
 a1:394	Mann	man	a	men	c	n		FORM	man – men; vīrs → a1:728 husband
 a1:395	Marmelade	jam			u	n		FALSE	marmalade = tikai citrusaugļu ievārījums
-a1:396	März	March			np	n			
+a1:396	März	March			np	n	HOM		mēnesis, vienmēr ar lielo burtu
 a1:397	Maus	mouse	a	mice	c	n		FORM	mouse – mice
 a1:398	Meer	sea	a	seas	c	n			
 a1:399	Mehl	flour			u	n			
@@ -420,7 +420,7 @@ a1:417	morgen	tomorrow				adv
 a1:418	Morgen	morning	a	mornings	c	n			
 a1:419	morgens	in the morning				adv	R3-EXPR		
 a1:420	müde	tired				adj			
-a1:421	Mund	mouth	a	mouths	c	n			
+a1:421	Mund	mouth	a	mouths	c	n	HOM		mute; upes grīva = b1:1928
 a1:422	Musik	music			u	n			
 a1:423	müssen	must • have to				v	R1	PAIR	must / have to; mustn't = nedrīkst
 a1:424	Mutter	mother	a	mothers	c	n			
@@ -489,7 +489,7 @@ a1:486	Punkt	point	a	points	c	n
 a1:487	putzen	clean				v	HOM		
 a1:488	Rad fahren	ride a bike				v	R3-EXPR		
 a1:489	Radiergummi	rubber	a	rubbers	c	n			
-a1:490	rauchen	smoke				v			
+a1:490	rauchen	smoke				v	HOM		smēķēt; kūpināt = b1:2233
 a1:491	rechts	right				adv			
 a1:492	reden	talk				v	R2-SYN		
 a1:493	Regen	rain			u	n			
@@ -576,7 +576,7 @@ a1:573	Spielzeug	toy	a	toys	c	n
 a1:574	Sprache	language	a	languages	c	n			
 a1:575	stark	strong				adj			
 a1:576	stehen	stand				v		FORM	stand – stood
-a1:577	Stern	star	a	stars	c	n			
+a1:577	Stern	star	a	stars	c	n	HOM		debess zvaigzne; slavenība → a2:1722
 a1:578	Straße	street	a	streets	c	n		PAIR	street / road
 a1:579	Straßenbahn	tram	a	trams	c	n			
 a1:580	Stück	piece	a	pieces	c	n			
@@ -589,7 +589,7 @@ a1:586	Tag	day	a	days	c	n
 a1:587	Tante	aunt	an	aunts	c	n			
 a1:588	tanzen	dance				v			
 a1:589	Tasche	bag	a	bags	c	n			
-a1:590	Tasse	cup	a	cups	c	n			
+a1:590	Tasse	cup	a	cups	c	n	HOM		tase; sporta kauss = b1:549
 a1:591	Taxi	taxi	a	taxis	c	n			
 a1:592	Tee	tea			u	n			
 a1:593	Telefon	phone	a	phones	c	n			
@@ -598,7 +598,7 @@ a1:595	Teller	plate	a	plates	c	n
 a1:596	teuer	expensive				adj			
 a1:597	Text	text	a	texts	c	n			
 a1:598	Tier	animal	an	animals	c	n			
-a1:599	Tisch	table	a	tables	c	n			
+a1:599	Tisch	table	a	tables	c	n	HOM		galds; tabula = a2:1411
 a1:600	Tochter	daughter	a	daughters	c	n			
 a1:601	Toilette	toilet	a	toilets	c	n			
 a1:602	Tomate	tomato	a	tomatoes	c	n		FORM	tomato – tomatoes
@@ -606,7 +606,7 @@ a1:603	Treppe	stairs			pl	n
 a1:604	trinken	drink				v	HOM	FORM	drink – drank – drunk
 a1:605	tun	do				v	DUP		a1:386 do • make
 a1:606	Tür	door	a	doors	c	n			
-a1:607	U-Bahn	underground			u	n			
+a1:607	U-Bahn	underground			u	n	HOM		metro; pagrīde = b2:1837
 a1:608	über	over • about				prep	R1		
 a1:609	überall	everywhere				adv			
 a1:610	übermorgen	the day after tomorrow				adv	R3-EXPR		

@@ -8,11 +8,11 @@ a2:5	abgeben	hand in • hand over				v	R1		iesniegt = hand in; nodot = hand ove
 a2:6	abgemacht	settled • agreed				adj	R1		
 a2:7	abholen	pick up				v			
 a2:8	holen	fetch				v			aiziet pakaļ un atnest; ikdienā arī get
-a2:9	bringen	deliver				v	R2-SYN		atnest = bring (a1:111)
-a2:10	abreisen	go away				v	R2-SYN	FORM	go – went – gone; aizceļot, piem., go away for a week
+a2:9	bringen	deliver				v	DUP		a2:886
+a2:10	abreisen	go away				v	HOM	FORM	go – went – gone; aizceļot: go away for a week; aiziet projām = a2:514
 a2:11	absagen	cancel				v			
 a2:12	abschalten	switch off				v	R2-SYN		
-a2:13	abschließen	lock • finish				v	R1		aizslēgt = lock; pabeigt = finish
+a2:13	abschließen	lock				v			aizslēgt; pabeigt = finish (a2:1654)
 a2:14	Abstand	distance	a	distances	c	n			
 a2:15	absteigen	get down • stay in a hotel				v	R1		
 a2:16	abstellen	put down • cut off				v	R1	FORM	put – put – put; cut – cut – cut; cut off = atslēgt padevi
@@ -22,7 +22,7 @@ a2:19	abwarten	wait and see				v	R3-EXPR
 a2:20	abwesend	absent				adj			
 a2:21	Achse	axle • axis	an • an	axles • axes	c	n	R1	FORM	axle = riteņu ass; axis = līnija, dsk. axes
 a2:22	Achtung	respect • attention			u	n	R1		
-a2:23	Acker	field	a	fields	c	n			
+a2:23	Acker	field	a	fields	c	n	DUP		a2:474
 a2:24	Adler	eagle	an	eagles	c	n			
 a2:25	Adventszeit	Advent			np	n			
 a2:26	Aerobic	aerobics			u	n		FORM	forma ar -s, bet neskaitāms
@@ -40,7 +40,7 @@ a2:37	Angebot	offer	an	offers	c	n
 a2:38	angesehen	respected				adj			
 a2:39	angespannt	tense				adj			
 a2:40	Angestellte	employee	an	employees	c	n		PAIR	employee = darbinieks; employer = darba devējs
-a2:41	angewandt	applied • practical				adj	R1		
+a2:41	angewandt	applied				adj			applied sciences
 a2:42	angreifen	attack				v			
 a2:43	Angriff	attack	an	attacks	c	n			
 a2:44	Anhänger	trailer • supporter	a • a	trailers • supporters	c	n	R1		kulons = pendant
@@ -50,13 +50,13 @@ a2:47	Anklage	accusation	an	accusations	c	n			tiesā arī charge
 a2:48	anklagen	accuse				v			accuse somebody of
 a2:49	ankleiden	dress				v			
 a2:50	anklicken	click on				v			
-a2:51	anklopfen	knock				v			knock on / at the door
+a2:51	anklopfen	knock				v	DUP		a2:818
 a2:52	Ankunft	arrival	an	arrivals	c	n			
-a2:53	Anlass	reason • occasion	a • an	reasons • occasions	c	n	R1		
+a2:53	Anlass	occasion	an	occasions	c	n			
 a2:54	anlässlich	on the occasion of				prep	R3-EXPR		
 a2:55	anlegen	attach				v			
 a2:56	Anleitung	instructions			pl	n			
-a2:57	anmelden	register				v			
+a2:57	anmelden	sign up				v	R2-SYN		sign up for a course; oficiāli register
 a2:58	Anmeldung	application • registration	an • a	applications • registrations	c	n	R1		
 a2:59	annehmen	accept				v	DUP		tas pats, kas a2:31 akzeptieren
 a2:60	anordnen	order • arrange				v	R1		pavēlēt = order; sakārtot = arrange
@@ -73,7 +73,7 @@ a2:70	Anwendung	use • application	a • an	uses • applications	c	n	R1
 a2:71	anwesend	present				adj			
 a2:72	Anwesenheit	presence			u	n			
 a2:73	Anzahl	number	a	numbers	c	n	HOM		skaits: the number of; numurs = a1:455
-a2:74	Anzeige	advertisement • notice	an • a	advertisements • notices	c	n	R1		
+a2:74	Anzeige	advertisement	an	advertisements	c	n			paziņojums = notice (b1:1862)
 a2:75	anzünden	light				v	HOM	FORM	light – lit – lit
 a2:76	Apotheke	pharmacy	a	pharmacies	c	n			britu ikdienā arī chemist's
 a2:77	Apparat	device	a	devices	c	n			
@@ -81,7 +81,7 @@ a2:78	Äquator	equator			np	n			ar artikulu: the equator
 a2:79	Arbeiter	worker	a	workers	c	n			
 a2:80	arbeitslos	unemployed				adj			
 a2:81	Arbeitslose	unemployed person	an	unemployed people	c	n			bezdarbnieki = the unemployed
-a2:82	Ärger	anger • annoyance			u	n	R1		
+a2:82	Ärger	anger			u	n			
 a2:83	ärgerlich	annoying • annoyed				adj	R1	PAIR	annoying = kaitinošs; annoyed = sadusmots
 a2:84	ärgern	annoy				v			
 a2:85	Arm	arm	an	arms	c	n	DUP		tas pats, kas a1:44 Arm
@@ -102,7 +102,7 @@ a2:99	Atom	atom	an	atoms	c	n
 a2:100	attraktiv	attractive				adj			
 a2:101	auf der Stelle	on the spot				adv	R3-EXPR		
 a2:102	auf die Schulter klopfen	pat on the shoulder				v	R3-EXPR		
-a2:103	auf einmal	suddenly				adv			
+a2:103	auf einmal	all of a sudden				adv	R2-SYN		
 a2:104	auf jeden Fall	in any case				adv	R3-EXPR		
 a2:105	auf und ab	back and forth • up and down				adv	R3-EXPR		
 a2:106	Aufbau	structure • creation	a • a	structures • creations	c	n	R1		uzbūve = structure; izveide = creation
@@ -126,14 +126,14 @@ a2:123	aufknöpfen	unbutton				v
 a2:124	aufkochen	bring to the boil				v	R3-EXPR	FORM	bring – brought – brought
 a2:125	aufkommen	arise				v		FORM	arise – arose – arisen
 a2:126	aufladen	charge				v			
-a2:127	Auflage	circulation			u	n			avīzēm; grāmatām print run
+a2:127	Auflage	circulation			u	n	HOM		tirāža (avīzēm; grāmatām print run); cirkulācija → b1:1631
 a2:128	auflösen	dissolve				v			
-a2:129	Aufmarsch	march • demonstration	a • a	marches • demonstrations	c	n	R1		
+a2:129	Aufmarsch	march	a	marches	c	n			gājiens; demonstrācija → b1:574
 a2:130	aufmerksam	attentive				adj			
 a2:131	aufmuntern	encourage				v			
 a2:132	Aufnahme	recording • admission	a • an	recordings • admissions	c	n	R1		ieraksts = recording; uzņemšana = admission; fotoattēls = photo
-a2:133	aufnehmen	admit				v			uzņemt skolā, slimnīcā; uzņemt filmu = film
-a2:134	Aufprall	impact	an	impacts	c	n			
+a2:133	aufnehmen	admit				v	HOM		uzņemt skolā, slimnīcā; uzņemt filmu = film; atzīt = b1:3284
+a2:134	Aufprall	impact	an	impacts	c	n	HOM		trieciens; ietekme, sekas → c1:2
 a2:135	aufräumen	tidy up				v			
 a2:136	aufregen	upset				v		FORM	upset – upset – upset
 a2:137	Aufregung	excitement			u	n			
@@ -148,24 +148,24 @@ a2:145	auftauen	thaw				v			arī par ledu un sniegu
 a2:146	auftragen	assign • apply				v	R1		uzdot = assign; uzklāt = apply
 a2:147	auftreten	appear				v			
 a2:148	aufwärmen	warm up				v			
-a2:149	aufwenden	spend				v		FORM	spend – spent – spent; naudu, laiku
+a2:149	aufwenden	spend				v	DUP		a2:1644
 a2:150	aufzeichnen	record				v			
-a2:151	aufziehen	bring up • tease				v	R1	FORM	bring – brought – brought
+a2:151	aufziehen	bring up				v		FORM	bring – brought – brought
 a2:152	Augenarzt	eye specialist	an	eye specialists	c	n			
 a2:153	Augentropfen	eye drops			pl	n			
-a2:154	ausarbeiten	work out				v			
+a2:154	ausarbeiten	work out				v	HOM		izstrādāt plānu; izdoties = b1:1516
 a2:155	ausbessern	mend				v			
 a2:156	ausbilden	train				v	HOM		apmācīt; vilciens = a1:671
 a2:157	ausgraben	dig up				v		FORM	dig – dug – dug
 a2:158	außerdem	besides				adv		PAIR	besides = turklāt; beside = blakus
 a2:159	aussteigen	get off • drop out				v	R1	PAIR	get off (bus, train) / get out of (car)
 a2:160	ausstrahlen	radiate				v			
-a2:161	aussuchen	pick				v	R2-SYN		
+a2:161	aussuchen	pick				v	HOM		izvēlēties; noplūkt → a2:1080
 a2:162	austrinken	drink up				v		FORM	drink – drank – drunk
 a2:163	Ausverkauf	clearance sale	a	clearance sales	c	n			
 a2:164	Auswahl	selection • choice	a • a	selections • choices	c	n	R1		
-a2:165	auswählen	choose				v		FORM	choose – chose – chosen
-a2:166	auswärts	away				adv			arī par spēli izbraukumā: an away game
+a2:165	auswählen	select				v	R2-SYN		select from; arī choose (a2:1549)
+a2:166	auswärts	away from home				adv	R2-SYN		spēle izbraukumā: an away game
 a2:167	Ausweis	ID card	an	ID cards	c	n			
 a2:168	auswendig	by heart				adv	R3-EXPR		
 a2:169	ausziehen	take off • move out				v	R1	FORM	take – took – taken
@@ -212,20 +212,20 @@ a2:209	Baumwolle	cotton			u	n
 a2:210	beachten	observe • take into account				v	R1		
 a2:211	Becher	mug	a	mugs	c	n			
 a2:212	Bedeutung	meaning	a	meanings	c	n			
-a2:213	bedienen	serve				v			
-a2:214	Bedienung	service			u	n			
+a2:213	bedienen	serve				v	HOM		apkalpot, pasniegt; kalpot → b1:588
+a2:214	Bedienung	service			u	n	HOM		apkalpošana, serviss; dienests → b1:589, pakalpojums → c1:266
 a2:215	Beere	berry	a	berries	c	n			
 a2:216	Beet	bed	a	beds	c	n	HOM		dobe: flower bed, vegetable bed
-a2:217	Beginn	start	a	starts	c	n	R2-SYN		
+a2:217	Beginn	start	a	starts	c	n	DUP		a2:1361
 a2:218	begleiten	accompany				v			
 a2:219	begrüßen	greet				v	DUP		tas pats, kas a1:257 grüßen
 a2:220	Begrüßung	greeting	a	greetings	c	n	DUP		tas pats, kas a1:256 Gruß
-a2:221	behalten	keep • remember				v	R1	FORM	keep – kept – kept
+a2:221	behalten	keep				v		FORM	keep – kept – kept; atcerēties = remember (b1:7)
 a2:222	beinahe	nearly				adv	R2-SYN		
 a2:223	beißen	bite				v		FORM	bite – bit – bitten
 a2:224	bekannt	known • familiar				adj	R1		
-a2:225	bekannt machen	introduce				v			
-a2:226	Bekannte	acquaintance	an	acquaintances	c	n			
+a2:225	bekannt machen	introduce				v	DUP		a2:1542
+a2:226	Bekannte	acquaintance	an	acquaintances	c	n	HOM		paziņa (cilvēks); pazīšanās → b1:325
 a2:227	beliebt	popular				adj			
 a2:228	bellen	bark				v			
 a2:229	benötigen	require				v	R2-SYN		ikdienā need (a1:106)
@@ -242,7 +242,7 @@ a2:239	Besitzer	owner	an	owners	c	n
 a2:240	besonders	especially				adv			
 a2:241	Besteck	cutlery			u	n			
 a2:242	bestellen	order				v			
-a2:243	Bestellung	order	an	orders	c	n			
+a2:243	Bestellung	order	an	orders	c	n	HOM		pasūtījums; kārtība = a2:1045, rīkojums = a2:61
 a2:244	bestimmt	definitely				adv			
 a2:245	Besucher	visitor	a	visitors	c	n	DUP		tas pats, kas a1:88 Besucher
 a2:246	beten	pray				v			
@@ -271,11 +271,11 @@ a2:268	Blumentopf	flowerpot	a	flowerpots	c	n
 a2:269	Bluse	blouse	a	blouses	c	n			
 a2:270	Blut	blood			u	n			
 a2:271	bluten	bleed				v		FORM	bleed – bled – bled
-a2:272	Boden	floor • ground	a • a	floors • grounds	c	n	R1	PAIR	floor = grīda; ground = zeme ārā; soil = augsne
+a2:272	Boden	floor • ground	a • a	floors • grounds	c	n	HOM	PAIR	floor = grīda; ground = zeme ārā; soil = augsne; stāvs → a2:437
 a2:273	Bohne	bean	a	beans	c	n			
 a2:274	Bonbon	sweet	a	sweets	c	n	HOM		konfekte; salds = a1:585
 a2:275	Bootfahren	boating			u	n			
-a2:276	borgen	borrow • lend				v	R1	PAIR	borrow = aizņemties; lend = aizdot (lend – lent – lent)
+a2:276	borgen	borrow				v		PAIR	borrow = aizņemties; lend = aizdot (a2:877)
 a2:277	böse	evil • angry				adj	R1		
 a2:278	Bowling	bowling			u	n			
 a2:279	Boxen	boxing			u	n			
@@ -290,7 +290,7 @@ a2:287	Bremse	brake • horsefly	a • a	brakes • horseflies	c	n	R1	PAIR	brake
 a2:288	bremsen	brake				v			
 a2:289	brennen	burn				v		FORM	burn – burnt / burned
 a2:290	Briefkasten	postbox • letterbox	a • a	postboxes • letterboxes	c	n	R1		postbox = pasta kastīte uz ielas; letterbox = mājas durvīs
-a2:291	Briefmarke	stamp	a	stamps	c	n			
+a2:291	Briefmarke	stamp	a	stamps	c	n	HOM		pastmarka; zīmogs = a2:1379
 a2:292	Briefträger	postman	a	postmen	c	n			
 a2:293	Briefumschlag	envelope	an	envelopes	c	n			
 a2:294	Brotlaib	loaf	a	loaves	c	n		FORM	loaf – loaves; a loaf of bread
@@ -305,7 +305,7 @@ a2:302	Bürgersteig	pavement	a	pavements	c	n		USAGE	britiem ietve, ASV ielas seg
 a2:303	Bürste	brush	a	brushes	c	n			
 a2:304	Cafeteria	cafeteria	a	cafeterias	c	n			
 a2:305	CD-Player	CD player	a	CD players	c	n			
-a2:306	Chance	chance • opportunity	a • an	chances • opportunities	c	n	R1		
+a2:306	Chance	chance	a	chances	c	n			izdevība = opportunity (b1:1046)
 a2:307	Charakter	character	a	characters	c	n			
 a2:308	Chemie	chemistry			u	n			
 a2:309	Chor	choir	a	choirs	c	n			
@@ -313,7 +313,7 @@ a2:310	Cocktail	cocktail	a	cocktails	c	n
 a2:311	Comic	comic	a	comics	c	n			
 a2:312	Computerspiel	computer game	a	computer games	c	n			
 a2:313	Cornflakes	cornflakes			pl	n			
-a2:314	Creme	cream			u	n			
+a2:314	Creme	cream			u	n	HOM		krēms; krējums = a2:1185
 a2:315	dabei	present • in addition				adv	R1		klāt = present; turklāt = in addition
 a2:316	dabei sein	be present				v	R3-EXPR	FORM	am, is, are – was, were – been
 a2:317	Dach	roof	a	roofs	c	n		FORM	roof – roofs
@@ -339,12 +339,12 @@ a2:336	Paprika	pepper • paprika	a • a	peppers • paprikas	c	n	R1	FALSE	dār
 a2:337	Jugendliche	young person	a	young people	c	n		FORM	dsk. young people
 a2:338	deshalb	therefore				adv			
 a2:339	deswegen	for that reason				adv	R3-EXPR		
-a2:340	deutlich	clear				adj			
+a2:340	deutlich	clear				adj	DUP		a2:805
 a2:341	dick	thick				adj			
 a2:342	dies und jenes	this and that				pron	R3-EXPR		
 a2:343	Dill	dill			u	n			
 a2:344	direkt	direct				adj			
-a2:345	Direktor	director	a	directors	c	n			skolas direktors = head teacher
+a2:345	Direktor	director	a	directors	c	n	HOM		uzņēmuma direktors; skolas = head teacher; režisors = b1:2258
 a2:346	doch	however				adv			
 a2:347	Doktor	doctor	a	doctors	c	n	DUP		tas pats, kas a1:46 Arzt
 a2:348	Dokument	document	a	documents	c	n			
@@ -361,7 +361,7 @@ a2:358	Drittel	third	a	thirds	c	n	HOM		trešdaļa; trešais = a1:148
 a2:359	drüben	over there • on the other side				adv	R3-EXPR		
 a2:360	drücken	press				v			
 a2:361	Drucker	printer	a	printers	c	n			
-a2:362	dumm	stupid • silly				adj	R1		
+a2:362	dumm	stupid				adj			
 a2:363	dunkel	dark				adj			
 a2:364	dünn	thin				adj			
 a2:365	durch	through				prep			
@@ -383,18 +383,18 @@ a2:380	Eimer	bucket	a	buckets	c	n
 a2:381	einander	each other				pron	R3-EXPR		
 a2:382	eineinhalb	one and a half				num	R3-EXPR		
 a2:383	Eingang	entrance	an	entrances	c	n			
-a2:384	einige	some • a few				det	R1	PAIR	a few = daži; few = maz
-a2:385	Einkauf	shopping • purchase			u	n	R1		iepirkšanās = shopping (u); pirkums = a purchase (c)
+a2:384	einige	some • a few				det	HOM	PAIR	some = daži; a few = daži; few = maz; kaut kāds → a2:716
+a2:385	Einkauf	shopping			u	n			iepirkšanās; pirkums = purchase (a2:778)
 a2:386	Einkaufszentrum	shopping centre	a	shopping centres	c	n			
 a2:387	einladen	invite				v			
 a2:388	Einladung	invitation	an	invitations	c	n			
-a2:389	einpacken	pack • wrap				v	R1		pack = salikt somā, kastē; wrap = ietīt papīrā
+a2:389	einpacken	wrap				v		USAGE	w neizrunā; wrapped, wrapping; sakravāt = pack
 a2:390	einsam	lonely				adj		PAIR	lonely = vientuļš; alone = viens pats
 a2:391	einschalten	switch on				v	R2-SYN		
 a2:392	einschenken	pour				v			
 a2:393	einschlafen	fall asleep • go numb				v	R1	FORM	fall – fell – fallen; go – went – gone
 a2:394	einsteigen	get on • get in				v	R1	PAIR	get on (bus, train) / get in (car)
-a2:395	Eintritt	admission			u	n	R2-SYN		
+a2:395	Eintritt	admission			u	n	HOM		ieeja, ieejas maksa; uzņemšana → a2:132
 a2:396	Eintrittskarte	admission ticket	an	admission tickets	c	n			
 a2:397	einverstanden	in agreement				adj	R3-EXPR		
 a2:398	Einwohner	inhabitant	an	inhabitants	c	n			
@@ -408,20 +408,20 @@ a2:405	elektrisch	electric				adj
 a2:406	Ellbogen	elbow	an	elbows	c	n			
 a2:407	empfehlen	recommend				v			
 a2:408	enden	end				v			
-a2:409	endlich	finally				adv			
+a2:409	endlich	at last				adv	R2-SYN		beidzot (pēc ilgas gaidīšanas)
 a2:410	eng	narrow • tight				adj	R1		iela = narrow; apģērbs = tight
 a2:411	Enkel	grandson	a	grandsons	c	n			
 a2:412	entdecken	discover				v			
 a2:413	Ente	duck	a	ducks	c	n			
 a2:414	entlang	along				prep			
-a2:415	entschuldigen	excuse • forgive				v	R1	FORM	forgive – forgave – forgiven
+a2:415	entschuldigen	excuse				v			piedot = forgive
 a2:416	entweder	either				conj		PAIR	either … or = vai nu … vai; neither … nor = ne … ne
 a2:417	Erdgeschoss	ground floor	a	ground floors	c	n		USAGE	britu first floor = otrais stāvs
-a2:418	erfahren	find out • experience				v	R1	FORM	find – found – found
+a2:418	erfahren	find out				v		FORM	find – found – found
 a2:419	Erfolg	success			u	n			
 a2:420	erinnern	remind				v		PAIR	remind = atgādināt; remember = atcerēties
 a2:421	Erinnerung	memory	a	memories	c	n			
-a2:422	Erkältung	cold	a	colds	c	n			have a cold, catch a cold
+a2:422	Erkältung	cold	a	colds	c	n	HOM		saaukstēšanās (have a cold, catch a cold); aukstums → a2:752
 a2:423	erkennen	recognise • realise				v	R1		atpazīt = recognise; saprast = realise
 a2:424	erklären	explain				v			explain something to somebody
 a2:425	erlauben	allow				v			
