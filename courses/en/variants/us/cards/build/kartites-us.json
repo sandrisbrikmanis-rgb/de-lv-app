@@ -275239,6 +275239,7 @@
 "translation": "Atpazīt • Atzīt",
 "forms": [
 "recognize",
+"recognizes",
 "recognized"
 ],
 "explanation": [
@@ -275291,7 +275292,7 @@
 ],
 "important": [
 "Ja kādu pazīsti jau sen, saki know. Recognize ir īss brīdis, kad saproti, kas tas ir.",
-"Savu kļūdu atzīst ar admit, nevis recognize."
+"Atzīties savā kļūdā ir admit. Recognize a mistake nozīmē saprast, ka kļūda ir."
 ],
 "check": "",
 "sectionAccents": {
@@ -275451,7 +275452,7 @@
 {
 "blue": [
 "admit",
-"recognize"
+"Recognize a mistake"
 ]
 }
 ]
@@ -275955,7 +275956,7 @@
 "examples": [
 {
 "en": "There is a pitcher of lemonade on the table.",
-"lv": "Uz galda ir limonādes krūka."
+"lv": "Uz galda ir krūka ar limonādi."
 },
 {
 "en": "The pitcher threw the ball very fast.",
@@ -276228,7 +276229,7 @@
 {
 "word": "degree",
 "meaning": "grāds",
-"example": "She has a degree in biology. – Viņai ir grāds bioloģijā."
+"example": "He has a degree in math. – Viņam ir grāds matemātikā."
 }
 ],
 "tip": [
@@ -276236,7 +276237,7 @@
 "Kā darbības vārds grade nozīmē labot un novērtēt darbus."
 ],
 "important": [
-"Britu skolā atzīme ir mark, bet klase — year: Year 5.",
+"Britu skolā atzīme bieži ir mark (eksāmenos arī grade), bet klase — year: Year 5.",
 "Grade ir gads skolā, class — skolēni, ar kuriem mācies kopā, vai viena stunda."
 ],
 "check": "",
@@ -276401,6 +276402,7 @@
 {
 "blue": [
 "mark",
+"grade",
 "year",
 "Year 5"
 ],
@@ -276462,7 +276464,7 @@
 {
 "word": "garden",
 "meaning": "dārzs (puķes, dārzeņi)",
-"example": "She grows tomatoes in her garden. – Viņa savā dārzā audzē tomātus."
+"example": "She has roses in her garden. – Viņas dārzā aug rozes."
 },
 {
 "word": "foot",
@@ -276472,7 +276474,7 @@
 {
 "word": "park",
 "meaning": "parks",
-"example": "Let's walk in the park. – Pastaigāsimies parkā!"
+"example": "We eat lunch in the park. – Mēs ēdam pusdienas parkā."
 }
 ],
 "tip": [
@@ -276650,20 +276652,20 @@
 "level": "A2",
 "en": "scale",
 "type": "POLY",
-"translation": "Svari • Mērogs • Zvīņa",
+"translation": "Svari • Mērogs • Skala • Zvīņa",
 "forms": [
 "scale",
 "scales"
 ],
 "explanation": [
-"Galvenā doma: scale ir svari, uz kuriem kaut ko sver, mērogs kartei vai notikumam un arī zivs zvīņa.",
+"Galvenā doma: scale ir svari, uz kuriem kaut ko sver, mērogs kartei, vērtējuma skala un arī zivs zvīņa.",
 "Par lielumu saka on a large scale — lielā mērogā.",
 "On a scale of one to ten nozīmē vērtēt skalā no viens līdz desmit."
 ],
 "examples": [
 {
 "en": "Step on the scale, please.",
-"lv": "Lūdzu, kāpiet uz svariem!"
+"lv": "Lūdzu, kāp uz svariem!"
 },
 {
 "en": "The scale of this map is very small.",
@@ -276674,8 +276676,8 @@
 "lv": "Zivij ir sudrabainas zvīņas."
 },
 {
-"en": "My kitchen scale is broken.",
-"lv": "Mani virtuves svari ir salūzuši."
+"en": "Rate your pain on a scale of one to ten.",
+"lv": "Novērtē sāpes skalā no viens līdz desmit."
 },
 {
 "en": "They grow rice on a large scale.",
@@ -276696,11 +276698,11 @@
 {
 "word": "skin",
 "meaning": "āda",
-"example": "The baby has soft skin. – Mazulim ir mīksta āda."
+"example": "Too much sun is bad for your skin. – Pārāk daudz saules kaitē ādai."
 }
 ],
 "tip": [
-"Ar step on, kitchen vai bathroom tie ir svari, ar map vai large — mērogs, ar fish vai snake — zvīņas.",
+"Ar step on, kitchen vai bathroom tie ir svari, ar map vai large — mērogs, ar one to ten — skala, ar fish vai snake — zvīņas.",
 "Mūzikā scale ir gamma: play a scale — nospēlēt gammu."
 ],
 "important": [
@@ -276717,6 +276719,7 @@
 "purple": [
 "svari",
 "mērogs",
+"skala",
 "zvīņa"
 ]
 },
@@ -276731,6 +276734,9 @@
 {
 "blue": [
 "On a scale of one to ten"
+],
+"purple": [
+"skalā"
 ]
 }
 ],
@@ -276779,7 +276785,7 @@
 },
 "lv": {
 "purple": [
-"svari"
+"skalā"
 ]
 }
 },
@@ -276842,12 +276848,14 @@
 "bathroom",
 "map",
 "large",
+"one to ten",
 "fish",
 "snake"
 ],
 "purple": [
 "svari",
 "mērogs",
+"skala",
 "zvīņas"
 ]
 },
@@ -276899,7 +276907,7 @@
 "examples": [
 {
 "en": "Can I have a soda with ice?",
-"lv": "Vai varu dabūt gāzēto dzērienu ar ledu?"
+"lv": "Vai varu dabūt gāzētu dzērienu ar ledu?"
 },
 {
 "en": "Add a teaspoon of baking soda.",
@@ -276907,7 +276915,7 @@
 },
 {
 "en": "We bought pizza and two sodas.",
-"lv": "Mēs nopirkām picu un divus gāzētos dzērienus."
+"lv": "Mēs nopirkām picu un divus gāzētus dzērienus."
 },
 {
 "en": "You can clean the sink with baking soda.",
@@ -276978,7 +276986,7 @@
 },
 "lv": {
 "purple": [
-"gāzēto dzērienu"
+"gāzētu dzērienu"
 ]
 }
 },
@@ -277002,7 +277010,7 @@
 },
 "lv": {
 "purple": [
-"gāzētos dzērienus"
+"gāzētus dzērienus"
 ]
 }
 },
@@ -277124,7 +277132,7 @@
 "explanation": [
 "Galvenā doma: sick ir slims, bet feel sick var nozīmēt arī, ka ir slikta dūša. Sick of nozīmē, ka kaut kas ir apnicis.",
 "Palikt mājās slimības dēļ ir stay home sick, piezvanīt uz darbu un pateikt, ka esi slims, — call in sick.",
-"Vemt pieklājīgi ir get sick vai be sick, sarunvalodā — throw up."
+"Get sick parasti nozīmē saslimt, bet dažreiz arī vemt. Sarunvalodā vemt ir throw up."
 ],
 "examples": [
 {
@@ -277199,8 +277207,7 @@
 },
 {
 "blue": [
-"get sick",
-"be sick",
+"Get sick",
 "throw up"
 ]
 }
@@ -277404,7 +277411,7 @@
 {
 "word": "ruler",
 "meaning": "lineāls",
-"example": "Draw the line with a ruler. – Novelc līniju ar lineālu."
+"example": "I need a ruler for math class. – Matemātikas stundai man vajag lineālu."
 }
 ],
 "tip": [
@@ -277596,7 +277603,7 @@
 "explanation": [
 "Galvenā doma: corn ir dzeltenā kukurūza, bet uz kājas pirksta a corn ir varžacs.",
 "Kukurūza nav skaitāma: some corn. Vāle ir an ear of corn, vārīta kukurūza vālītē — corn on the cob.",
-"Varžacs ir skaitāms: a corn, two corns. Tas rodas no šaurām kurpēm."
+"Varžacs ir skaitāma: a corn, two corns. Tā rodas no šaurām kurpēm."
 ],
 "examples": [
 {
@@ -277642,7 +277649,7 @@
 "Popcorn burtiski ir kukurūza, kas pārsprāgst: pop + corn."
 ],
 "important": [
-"Britu angļu valodā corn var būt arī labība, piemēram, kvieši, un kukurūza laukā — maize.",
+"Britu angļu valodā corn var būt arī labība, piemēram, kvieši. Kukurūza laukā tur ir maize, bet uz šķīvja — sweetcorn.",
 "Vienu kukurūzas vāli nesauc par „a corn”. Saki an ear of corn."
 ],
 "check": "",
@@ -277809,10 +277816,11 @@
 {
 "blue": [
 "corn",
-"maize"
+"maize",
+"sweetcorn"
 ],
 "purple": [
-"kukurūza"
+"Kukurūza"
 ]
 },
 {
@@ -277875,7 +277883,7 @@
 {
 "word": "owner",
 "meaning": "īpašnieks",
-"example": "Who is the owner of this dog? – Kas ir šī suņa īpašnieks?"
+"example": "The owner of the store is very kind. – Veikala īpašnieks ir ļoti laipns."
 },
 {
 "word": "organize",
