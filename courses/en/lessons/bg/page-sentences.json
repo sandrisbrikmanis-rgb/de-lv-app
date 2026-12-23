@@ -1,0 +1,352 @@
+{
+ "id": "pageSentences",
+ "title": "Строеж на изречението",
+ "subtitle": "Словоред, въпрос, not",
+ "intro": "В английското изречение словоредът е строг: първо този, който върши действието, после глаголът, после останалото. За въпрос и отрицание е нужна помощна дума: *am*, *is*, *are* или *do*, *does*.",
+ "sections": [
+  {
+   "key": "kartiba",
+   "title": "Словоред",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.0",
+       "lv": "Кой върши действието? + глагол + какво? + къде? или кога? Нищо в самите съществителни не показва кой какво прави, затова думите не може свободно да си сменят местата."
+      },
+      {
+       "id": "k.1",
+       "en": "Mary is singing.",
+       "lv": "Мери пее."
+      },
+      {
+       "id": "k.2",
+       "en": "Paul is drawing a house.",
+       "lv": "Пол рисува къща."
+      },
+      {
+       "id": "k.3",
+       "en": "Paul sees Mary.",
+       "lv": "Пол вижда Мери."
+      },
+      {
+       "id": "k.4",
+       "en": "Mary sees Paul.",
+       "lv": "Мери вижда Пол."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautajums",
+   "title": "Въпрос с *am*, *is*, *are*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "j.0",
+       "lv": "*am*, *is* или *are* застава пред този, който върши действието. Отделна дума за „ли“ на английски няма."
+      },
+      {
+       "id": "j.1",
+       "en": "You are coming.",
+       "lv": "Ти идваш."
+      },
+      {
+       "id": "j.2",
+       "en": "Are you coming?",
+       "lv": "Идваш ли?"
+      },
+      {
+       "id": "j.3",
+       "en": "He is singing.",
+       "lv": "Той пее."
+      },
+      {
+       "id": "j.4",
+       "en": "Is he singing?",
+       "lv": "Пее ли той?"
+      },
+      {
+       "id": "j.5",
+       "en": "Are you standing? Yes, I am standing.",
+       "lv": "Стоиш ли? Да, стоя."
+      },
+      {
+       "id": "j.6",
+       "en": "Are you going? Yes, we are going.",
+       "lv": "Отивате ли вие? Да, отиваме."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "do",
+   "title": "Въпрос с *do*, *does*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.0",
+       "lv": "В обикновеното сегашно време (често, винаги, изобщо) въпросът започва с *do*, а ако лицето е *he*, *she* или *it* — с *does*. Тогава глаголът е без -s."
+      },
+      {
+       "id": "d.1",
+       "en": "You sing.",
+       "lv": "Ти пееш."
+      },
+      {
+       "id": "d.2",
+       "en": "Do you sing?",
+       "lv": "Пееш ли?"
+      },
+      {
+       "id": "d.3",
+       "en": "He works.",
+       "lv": "Той работи."
+      },
+      {
+       "id": "d.4",
+       "en": "Does he work?",
+       "lv": "Работи ли той?"
+      },
+      {
+       "id": "d.5",
+       "lv": "*am*, *is*, *are* и *do*, *does* не се използват заедно в един въпрос: *Are you singing?* или *Do you sing?*"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "persona",
+   "title": "Лицето не може да се изпуска",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.0",
+       "lv": "На български може да се каже „Пея“. На английски *I*, *you*, *he* … трябва да се каже (освен при заповед), защото формата на глагола не го показва."
+      },
+      {
+       "id": "i.1",
+       "en": "I am singing.",
+       "lv": "Пея."
+      },
+      {
+       "id": "i.2",
+       "en": "Are you coming?",
+       "lv": "Идваш ли?"
+      },
+      {
+       "id": "i.3",
+       "en": "He is singing, but she is working.",
+       "lv": "Той пее, а тя работи."
+      },
+      {
+       "id": "i.4",
+       "en": "It is raining.",
+       "lv": "Вали дъжд. И тук трябва *it*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautvardi",
+   "title": "Въпроси с въпросителна дума",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "q.0",
+       "lv": "Въпросителната дума (*what*, *who*, *where* …) е в самото начало. След нея редът е същият като в другите въпроси."
+      },
+      {
+       "id": "q.1",
+       "en": "What are you doing?",
+       "lv": "Какво правиш?"
+      },
+      {
+       "id": "q.2",
+       "en": "What is he doing?",
+       "lv": "Какво прави той?"
+      },
+      {
+       "id": "q.3",
+       "en": "What is she doing?",
+       "lv": "Какво прави тя?"
+      },
+      {
+       "id": "q.4",
+       "en": "What are they doing?",
+       "lv": "Какво правят те?"
+      },
+      {
+       "id": "q.5",
+       "en": "Where do you work?",
+       "lv": "Къде работиш?"
+      },
+      {
+       "id": "q.6",
+       "en": "Who is singing?",
+       "lv": "Кой пее?"
+      },
+      {
+       "id": "q.7",
+       "lv": "Ако *who* означава „кой?“, *do* и *does* не са нужни: *Who works here?* — Кой работи тук?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "noliegums",
+   "title": "Отрицание с *not*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.0",
+       "lv": "*not* стои след *am*, *is*, *are*. В обикновеното сегашно време пред глагола се казва *do not* или *does not*."
+      },
+      {
+       "id": "n.1",
+       "en": "I am not playing.",
+       "lv": "Аз не играя (сега)."
+      },
+      {
+       "id": "n.2",
+       "en": "Paul is not asking.",
+       "lv": "Пол не пита."
+      },
+      {
+       "id": "n.3",
+       "en": "He is not coming.",
+       "lv": "Той не идва."
+      },
+      {
+       "id": "n.4",
+       "en": "They are not singing.",
+       "lv": "Те не пеят."
+      },
+      {
+       "id": "n.5",
+       "en": "I do not play.",
+       "lv": "Аз не играя (изобщо)."
+      },
+      {
+       "id": "n.6",
+       "en": "He does not work here.",
+       "lv": "Той не работи тук."
+      },
+      {
+       "id": "n.7",
+       "lv": "В разговор се казва кратко: *isn't*, *aren't*, *don't*, *doesn't*. *I am not* се съкращава по друг начин: *I'm not*."
+      },
+      {
+       "id": "n.8",
+       "lv": "„Не“ като отговор е *no*, а „не“ пред глагол е *not*: *Are you playing? No, I am not playing.* — Играеш ли? Не, не играя."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "isi",
+   "title": "Кратки отговори",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.0",
+       "lv": "На английски често се отговаря кратко, но не само с *yes* или *no*. Повтаря се лицето и помощната дума."
+      },
+      {
+       "id": "a.1",
+       "en": "Are you coming? Yes, I am.",
+       "lv": "Идваш ли? Да."
+      },
+      {
+       "id": "a.2",
+       "en": "Is he working? No, he is not.",
+       "lv": "Работи ли той? Не."
+      },
+      {
+       "id": "a.3",
+       "en": "Do you sing? Yes, I do.",
+       "lv": "Пееш ли? Да."
+      },
+      {
+       "id": "a.4",
+       "en": "Does she draw? No, she does not.",
+       "lv": "Рисува ли тя? Не."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Изречения от урок 2",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "en": "Are you playing? No, I am not playing; I am working.",
+       "lv": "Играеш ли? Не, не играя, работя."
+      },
+      {
+       "id": "t.2",
+       "en": "Paul is not asking; he is working.",
+       "lv": "Пол не пита, той работи."
+      },
+      {
+       "id": "t.3",
+       "en": "Are you working? No, I am not working; I am singing.",
+       "lv": "Работиш ли? Не, не работя, пея."
+      },
+      {
+       "id": "t.4",
+       "en": "What is Paul doing? He is playing.",
+       "lv": "Какво прави Пол? Той играе."
+      },
+      {
+       "id": "t.5",
+       "en": "What is Mary doing? She is singing.",
+       "lv": "Какво прави Мери? Тя пее."
+      },
+      {
+       "id": "t.6",
+       "en": "Paul is playing, but Mary is singing.",
+       "lv": "Пол играе, а Мери пее."
+      },
+      {
+       "id": "t.7",
+       "en": "Are you singing? No, we are not singing; we are working.",
+       "lv": "Пеете ли вие? Не, ние не пеем, ние работим."
+      },
+      {
+       "id": "t.8",
+       "en": "What are Paul and Mary doing? They are asking. They are not answering.",
+       "lv": "Какво правят Пол и Мери? Те питат. Те не отговарят."
+      },
+      {
+       "id": "t.9",
+       "en": "Who is working? We are working. We are doing sums and drawing.",
+       "lv": "Кой работи? Ние работим. Ние смятаме и рисуваме."
+      },
+      {
+       "id": "t.10",
+       "en": "They are coming, asking, answering, working, playing, singing and going.",
+       "lv": "Те идват, питат, отговарят, работят, играят, пеят и отиват."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

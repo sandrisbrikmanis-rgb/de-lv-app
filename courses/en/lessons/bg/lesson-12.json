@@ -1,0 +1,801 @@
+{
+ "id": "lesson12",
+ "title": "Урок 12",
+ "subtitle": "Степени за сравнение, than / as ... as, възраст, прилагателни и цветове",
+ "intro": "Дванайсети урок: степени за сравнение, than и as ... as, възраст, прилагателни и цветове.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Диалози / изречения",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "What is your name? My name is Jack Pitt.",
+       "lv": "Как се казваш? Казвам се Джак Пит."
+      },
+      {
+       "id": "d.2",
+       "en": "How many brothers do you have, Jack? I have one brother.",
+       "lv": "Колко братя имаш, Джак? Имам един брат."
+      },
+      {
+       "id": "d.3",
+       "en": "What is his name? His name is Max.",
+       "lv": "Как се казва той? Казва се Макс."
+      },
+      {
+       "id": "d.4",
+       "en": "Is Max tall? No, he is shorter than me.",
+       "lv": "Висок ли е Макс? Не, той е по-нисък от мен."
+      },
+      {
+       "id": "d.5",
+       "en": "How old are you? I am twelve years old.",
+       "lv": "На колко години си? На дванайсет години съм."
+      },
+      {
+       "id": "d.6",
+       "en": "How old is Max? Max is ten years old.",
+       "lv": "На колко години е Макс? Макс е на десет години."
+      },
+      {
+       "id": "d.7",
+       "en": "How many sisters do you have? I have two sisters.",
+       "lv": "Колко сестри имаш? Имам две сестри."
+      },
+      {
+       "id": "d.8",
+       "en": "What are their names? Their names are Ella and Ivy.",
+       "lv": "Как се казват те? Казват се Ела и Айви."
+      },
+      {
+       "id": "d.9",
+       "en": "Ivy is older than me; she is thirteen years old.",
+       "lv": "Айви е по-голяма от мен; тя е на тринайсет години."
+      },
+      {
+       "id": "d.10",
+       "en": "She is as old as my cousin.",
+       "lv": "Тя е на същата възраст като братовчед ми."
+      },
+      {
+       "id": "d.11",
+       "en": "Who is the oldest? The grandmother is the oldest.",
+       "lv": "Кой е най-стар? Бабата е най-стара."
+      },
+      {
+       "id": "d.12",
+       "en": "Who is older, Mrs Miller or the teacher?",
+       "lv": "Кой е по-възрастен, госпожа Милър или учителят?"
+      },
+      {
+       "id": "d.13",
+       "en": "Mrs Miller is as old as the teacher.",
+       "lv": "Госпожа Милър е на същата възраст като учителя."
+      },
+      {
+       "id": "d.14",
+       "en": "Who is the youngest? Ella is the youngest.",
+       "lv": "Коя е най-малката? Най-малката е Ела."
+      },
+      {
+       "id": "d.15",
+       "en": "The brother is lazy, but the sister is hard-working.",
+       "lv": "Братът е мързелив, а сестрата е прилежна."
+      },
+      {
+       "id": "d.16",
+       "en": "The pupil is short, but the teacher is tall.",
+       "lv": "Ученикът е нисък, а учителят е висок."
+      },
+      {
+       "id": "d.17",
+       "en": "The pupil is young, but the teacher is old.",
+       "lv": "Ученичката е млада, а учителката е възрастна."
+      },
+      {
+       "id": "d.18",
+       "en": "The son is healthy, but the daughter is ill.",
+       "lv": "Синът е здрав, а дъщерята е болна."
+      },
+      {
+       "id": "d.19",
+       "en": "The pen is blue; the pencil is brown.",
+       "lv": "Химикалката е синя, моливът е кафяв."
+      },
+      {
+       "id": "d.20",
+       "en": "The ruler is yellow; the rubber is grey.",
+       "lv": "Линийката е жълта, гумата е сива."
+      },
+      {
+       "id": "d.21",
+       "en": "The tree is green; the flower is red.",
+       "lv": "Дървото е зелено, цветето е червено."
+      },
+      {
+       "id": "d.22",
+       "en": "The ink is black; the chalk is white.",
+       "lv": "Мастилото е черно, тебеширът е бял."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Думи",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "be called",
+       "lv": "казвам се",
+       "ipa": "би: ко:лд"
+      },
+      {
+       "id": "v.2",
+       "en": "what is your name?",
+       "lv": "как се казваш?",
+       "ipa": "уот из йо: нейм"
+      },
+      {
+       "id": "v.3",
+       "en": "my name is",
+       "lv": "казвам се",
+       "ipa": "май нейм из"
+      },
+      {
+       "id": "v.4",
+       "en": "the pit",
+       "lv": "яма",
+       "ipa": "ðъ пит"
+      },
+      {
+       "id": "v.5",
+       "en": "how many?",
+       "lv": "колко?",
+       "ipa": "хау МЕни"
+      },
+      {
+       "id": "v.6",
+       "en": "tall",
+       "lv": "висок (на ръст)",
+       "ipa": "то:л"
+      },
+      {
+       "id": "v.7",
+       "en": "short",
+       "lv": "нисък (на ръст)",
+       "ipa": "шо:т"
+      },
+      {
+       "id": "v.8",
+       "en": "shorter than me",
+       "lv": "по-нисък от мен",
+       "ipa": "ШО:та ðæн ми:"
+      },
+      {
+       "id": "v.9",
+       "en": "older",
+       "lv": "по-стар",
+       "ipa": "ОУЛда"
+      },
+      {
+       "id": "v.10",
+       "en": "young",
+       "lv": "млад",
+       "ipa": "йанг"
+      },
+      {
+       "id": "v.11",
+       "en": "younger",
+       "lv": "по-млад",
+       "ipa": "ЙАНГга"
+      },
+      {
+       "id": "v.12",
+       "en": "as old as",
+       "lv": "на същата възраст като",
+       "ipa": "æз оулд æз"
+      },
+      {
+       "id": "v.13",
+       "en": "my",
+       "lv": "мой, моя",
+       "ipa": "май"
+      },
+      {
+       "id": "v.14",
+       "en": "the cousin",
+       "lv": "братовчед (също и братовчедка)",
+       "ipa": "ðъ КАЗън"
+      },
+      {
+       "id": "v.15",
+       "en": "the oldest",
+       "lv": "най-старият, най-старата",
+       "ipa": "ðи: ОУЛдист"
+      },
+      {
+       "id": "v.16",
+       "en": "the youngest",
+       "lv": "най-младият, най-младата",
+       "ipa": "ðъ ЙАНГгист"
+      },
+      {
+       "id": "v.17",
+       "en": "lazy",
+       "lv": "мързелив",
+       "ipa": "ЛЕЙзи"
+      },
+      {
+       "id": "v.18",
+       "en": "hard-working",
+       "lv": "прилежен",
+       "ipa": "ха:д УЪ:кинг"
+      },
+      {
+       "id": "v.19",
+       "en": "blue",
+       "lv": "син",
+       "ipa": "блу:"
+      },
+      {
+       "id": "v.20",
+       "en": "brown",
+       "lv": "кафяв",
+       "ipa": "браун"
+      },
+      {
+       "id": "v.21",
+       "en": "yellow",
+       "lv": "жълт",
+       "ipa": "ЙЕЛоу"
+      },
+      {
+       "id": "v.22",
+       "en": "the ruler",
+       "lv": "линийка",
+       "ipa": "ðъ РУ:ла"
+      },
+      {
+       "id": "v.23",
+       "en": "grey",
+       "lv": "сив",
+       "ipa": "грей"
+      },
+      {
+       "id": "v.24",
+       "en": "the tree",
+       "lv": "дърво",
+       "ipa": "ðъ три:"
+      },
+      {
+       "id": "v.25",
+       "en": "green",
+       "lv": "зелен",
+       "ipa": "гри:н"
+      },
+      {
+       "id": "v.26",
+       "en": "the flower",
+       "lv": "цвете",
+       "ipa": "ðъ ФЛАУа"
+      },
+      {
+       "id": "v.27",
+       "en": "red",
+       "lv": "червен",
+       "ipa": "ред"
+      },
+      {
+       "id": "v.28",
+       "en": "the ink",
+       "lv": "мастило",
+       "ipa": "ðи: инк"
+      },
+      {
+       "id": "v.29",
+       "en": "the chalk",
+       "lv": "тебешир",
+       "ipa": "ðъ чо:к"
+      },
+      {
+       "id": "v.30",
+       "en": "white",
+       "lv": "бял",
+       "ipa": "уайт"
+      },
+      {
+       "id": "v.31",
+       "en": "black",
+       "lv": "черен",
+       "ipa": "блæк"
+      },
+      {
+       "id": "v.32",
+       "en": "the son, the daughter",
+       "lv": "син, дъщеря",
+       "ipa": "ðъ сан, ðъ ДО:та"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Произношение",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Буквата o в думата *old* се произнася като оу: (оулд). Така звучи и ow в края на думата *yellow*: (ЙЕЛоу)."
+      },
+      {
+       "id": "i.2",
+       "lv": "В думата *chalk* буквата l не се произнася: (чо:к). В думата *white* не се произнася h: (уайт), а в думата *daughter* — gh: (ДО:та)."
+      },
+      {
+       "id": "i.3",
+       "lv": "В края на думата *young* има само един звук, носовото ng (йанг), но в думите *younger* и *youngest* след него се чува и г: (ЙАНГга), (ЙАНГгист)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Граматика",
+   "groups": [
+    {
+     "title": "Сравнителна степен",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Кратките прилагателни получават -er. Пред по-дългите се поставя *more* (повече). Сравнява се с *than* (от, отколкото)."
+      },
+      {
+       "id": "g1.2",
+       "en": "tall — taller",
+       "lv": "висок — по-висок"
+      },
+      {
+       "id": "g1.3",
+       "en": "short — shorter",
+       "lv": "къс, нисък — по-къс, по-нисък"
+      },
+      {
+       "id": "g1.4",
+       "en": "big — bigger",
+       "lv": "голям — по-голям (g се удвоява)"
+      },
+      {
+       "id": "g1.5",
+       "en": "lazy — lazier",
+       "lv": "мързелив — по-мързелив (y се превръща в i)"
+      },
+      {
+       "id": "g1.6",
+       "en": "hard-working — more hard-working",
+       "lv": "прилежен — по-прилежен"
+      },
+      {
+       "id": "g1.7",
+       "en": "Max is shorter than me.",
+       "lv": "Макс е по-нисък от мен."
+      },
+      {
+       "id": "g1.8",
+       "lv": "В разговор се казва *than me*. Може да се каже и *than I am* — отколкото съм аз."
+      }
+     ]
+    },
+    {
+     "title": "Еднаквост: *as ... as*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Еднаквостта се изразява с *as ... as* (толкова ... колкото). Прилагателното остава в основната си форма."
+      },
+      {
+       "id": "g2.2",
+       "en": "Ivy is as tall as my cousin.",
+       "lv": "Айви е толкова висока, колкото братовчед ми."
+      },
+      {
+       "id": "g2.3",
+       "en": "Ivy is as old as my cousin.",
+       "lv": "Айви е на същата възраст като братовчед ми."
+      },
+      {
+       "id": "g2.4",
+       "en": "Max is not as tall as Ralph.",
+       "lv": "Макс не е толкова висок, колкото Ралф."
+      }
+     ]
+    },
+    {
+     "title": "Превъзходна степен",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Превъзходната степен се образува с *the* и окончанието -est: *the tallest*. Пред по-дългите думи се поставя *the most*: *the most hard-working*."
+      },
+      {
+       "id": "g3.2",
+       "en": "Ella is the youngest.",
+       "lv": "Ела е най-малката."
+      },
+      {
+       "id": "g3.3",
+       "en": "The grandmother is the oldest.",
+       "lv": "Бабата е най-стара."
+      }
+     ]
+    },
+    {
+     "title": "Възраст",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "На български казваме „на десет години съм“. И на английски за възрастта не се използва *have*, а *am*, *is* или *are*."
+      },
+      {
+       "id": "g4.2",
+       "en": "I am ten years old.",
+       "lv": "На десет години съм."
+      },
+      {
+       "id": "g4.3",
+       "en": "Ivy is older than me.",
+       "lv": "Айви е по-голяма от мен."
+      }
+     ]
+    },
+    {
+     "title": "Неправилни степени за сравнение",
+     "id": "g-irr",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "good — better — the best",
+       "lv": "добър — по-добър — най-добър"
+      },
+      {
+       "id": "g5.2",
+       "en": "bad — worse — the worst",
+       "lv": "лош — по-лош — най-лош"
+      },
+      {
+       "id": "g5.3",
+       "en": "much / many — more — the most",
+       "lv": "много — повече — най-много"
+      },
+      {
+       "id": "g5.4",
+       "en": "little — less — the least",
+       "lv": "малко — по-малко — най-малко"
+      },
+      {
+       "id": "g5.5",
+       "en": "far — further — the furthest",
+       "lv": "далече — по-далече — най-далече"
+      }
+     ]
+    },
+    {
+     "title": "Цветове",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Цветовете са прилагателни и на английски те не се променят: *the red flower* — червеното цвете, *the red flowers* — червените цветя."
+      },
+      {
+       "id": "g6.2",
+       "en": "What colour is the flower? It is red.",
+       "lv": "Какъв цвят е цветето? То е червено."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Преведи",
+   "intro": "Кажи на английски. След това отговорът се вижда на картата.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Кой е по-стар, ти или аз?",
+       "en": "Who is older, you or me?",
+       "also": [
+        "Who is older, you or I?",
+        "Who's older, you or me?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ти си по-стар от мен.",
+       "en": "You are older than me.",
+       "also": [
+        "You're older than me.",
+        "You are older than I am."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Кой е най-стар?",
+       "en": "Who is the oldest?",
+       "also": [
+        "Who's the oldest?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Пол е най-старият.",
+       "en": "Paul is the oldest."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Как се казваш?",
+       "en": "What is your name?",
+       "also": [
+        "What's your name?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Казвам се Питър.",
+       "en": "My name is Peter.",
+       "also": [
+        "My name's Peter.",
+        "I am called Peter."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Как се казва той?",
+       "en": "What is his name?",
+       "also": [
+        "What's his name?",
+        "What is he called?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Той се казва Джон.",
+       "en": "His name is John.",
+       "also": [
+        "His name's John.",
+        "He is called John."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Как се казвате Вие?",
+       "en": "What is your name?",
+       "also": [
+        "What's your name?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "На колко години сте Вие?",
+       "en": "How old are you?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Аз съм на 20 години.",
+       "en": "I am twenty years old.",
+       "also": [
+        "I'm twenty years old.",
+        "I am twenty."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Висок ли е Макс?",
+       "en": "Is Max tall?",
+       "also": [
+        "Is Max big?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Не, Макс не е висок, Ралф е по-висок.",
+       "en": "No, Max is not tall; Ralph is taller.",
+       "also": [
+        "No, Max isn't tall; Ralph is taller.",
+        "No, Max is not big; Ralph is bigger."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Кой е най-висок?",
+       "en": "Who is the tallest?",
+       "also": [
+        "Who's the tallest?",
+        "Who is the biggest?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Франк е най-високият.",
+       "en": "Frank is the tallest.",
+       "also": [
+        "Frank is the biggest."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "На колко години е майката?",
+       "en": "How old is the mother?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Майката е на същата възраст като бащата.",
+       "en": "The mother is as old as the father."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Колко сестри имаш?",
+       "en": "How many sisters do you have?",
+       "also": [
+        "How many sisters have you got?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Имам три сестри.",
+       "en": "I have three sisters.",
+       "also": [
+        "I've got three sisters."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Как се казват те?",
+       "en": "What are their names?",
+       "also": [
+        "What are they called?"
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Те се казват Ела, Марта и Алис.",
+       "en": "Their names are Ella, Martha and Alice.",
+       "also": [
+        "They are called Ella, Martha and Alice."
+       ]
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Колко братя имате Вие?",
+       "en": "How many brothers do you have?",
+       "also": [
+        "How many brothers have you got?"
+       ]
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Имам един брат.",
+       "en": "I have one brother.",
+       "also": [
+        "I have a brother.",
+        "I've got one brother."
+       ]
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Какъв цвят е мастилото?",
+       "en": "What colour is the ink?"
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "То е черно.",
+       "en": "It is black.",
+       "also": [
+        "It's black."
+       ]
+      },
+      {
+       "id": "t.26",
+       "type": "translate",
+       "lv": "Какъв цвят е тебеширът?",
+       "en": "What colour is the chalk?"
+      },
+      {
+       "id": "t.27",
+       "type": "translate",
+       "lv": "Той е бял.",
+       "en": "It is white.",
+       "also": [
+        "It's white."
+       ]
+      },
+      {
+       "id": "t.28",
+       "type": "translate",
+       "lv": "Какъв цвят са цветята?",
+       "en": "What colour are the flowers?"
+      },
+      {
+       "id": "t.29",
+       "type": "translate",
+       "lv": "Те са сини, червени, жълти и бели.",
+       "en": "They are blue, red, yellow and white.",
+       "also": [
+        "They're blue, red, yellow and white."
+       ]
+      },
+      {
+       "id": "t.30",
+       "type": "translate",
+       "lv": "Здрав ли е братът?",
+       "en": "Is the brother healthy?",
+       "also": [
+        "Is the brother well?"
+       ]
+      },
+      {
+       "id": "t.31",
+       "type": "translate",
+       "lv": "Да, братът е здрав, но сестрата е болна.",
+       "en": "Yes, the brother is healthy, but the sister is ill.",
+       "also": [
+        "Yes, the brother is well, but the sister is ill."
+       ]
+      },
+      {
+       "id": "t.32",
+       "type": "translate",
+       "lv": "Щастливи ли сте вие?",
+       "en": "Are you happy?"
+      },
+      {
+       "id": "t.33",
+       "type": "translate",
+       "lv": "Да, ние сме щастливи, защото сме здрави.",
+       "en": "Yes, we are happy because we are healthy.",
+       "also": [
+        "Yes, we're happy because we're healthy."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

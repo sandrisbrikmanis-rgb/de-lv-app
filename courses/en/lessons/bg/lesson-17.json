@@ -1,0 +1,864 @@
+{
+ "id": "lesson17",
+ "title": "Урок 17",
+ "subtitle": "with, what … with? / who … with?, again",
+ "intro": "Седемнайсети урок: with (с), what … with? / who … with? (с какво? с кого?), with me / with you и again (отново).",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Текст / Четене",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "The boy has a spade.",
+       "lv": "Момчето има лопата."
+      },
+      {
+       "id": "d.2",
+       "en": "He wants to dig a hole.",
+       "lv": "То иска да изкопае яма."
+      },
+      {
+       "id": "d.3",
+       "en": "What is he digging the hole with?",
+       "lv": "С какво копае то ямата?"
+      },
+      {
+       "id": "d.4",
+       "en": "He is digging the hole with the spade.",
+       "lv": "То копае ямата с лопатата."
+      },
+      {
+       "id": "d.5",
+       "en": "The girl has a ball.",
+       "lv": "Момичето има топка."
+      },
+      {
+       "id": "d.6",
+       "en": "The girl is playing with the ball.",
+       "lv": "Момичето играе с топката."
+      },
+      {
+       "id": "d.7",
+       "en": "She is throwing the ball.",
+       "lv": "То хвърля топката."
+      },
+      {
+       "id": "d.8",
+       "en": "What is the girl catching the ball with?",
+       "lv": "С какво хваща топката момичето?"
+      },
+      {
+       "id": "d.9",
+       "en": "The girl is catching the ball with her hands again.",
+       "lv": "Момичето отново хваща топката с ръце."
+      },
+      {
+       "id": "d.10",
+       "en": "The caretaker has a broom.",
+       "lv": "Училищният чистач има метла."
+      },
+      {
+       "id": "d.11",
+       "en": "What is he sweeping the floor with?",
+       "lv": "С какво мете той пода?"
+      },
+      {
+       "id": "d.12",
+       "en": "He is sweeping the floor with the broom.",
+       "lv": "Той мете пода с метлата."
+      },
+      {
+       "id": "d.13",
+       "en": "The caretaker has a cloth.",
+       "lv": "Училищната чистачка има парцал."
+      },
+      {
+       "id": "d.14",
+       "en": "She is dusting with the cloth.",
+       "lv": "Тя бърше прах с парцала."
+      },
+      {
+       "id": "d.15",
+       "en": "Who is helping the caretaker?",
+       "lv": "Кой помага на чистачката?"
+      },
+      {
+       "id": "d.16",
+       "en": "The sister is helping the caretaker.",
+       "lv": "Сестрата помага на чистачката."
+      },
+      {
+       "id": "d.17",
+       "en": "The caretaker is thanking the sister.",
+       "lv": "Чистачката благодари на сестрата."
+      },
+      {
+       "id": "d.18",
+       "en": "Who is the brother speaking to?",
+       "lv": "С кого говори братът?"
+      },
+      {
+       "id": "d.19",
+       "en": "He is speaking to his friend Paul, to his friend Mary, to the girl.",
+       "lv": "Той говори с приятеля си Пол, с приятелката си Мери, с момичето."
+      },
+      {
+       "id": "d.20",
+       "en": "He is speaking to his friends and to the girls.",
+       "lv": "Той говори с приятелите си и с момичетата."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Думи",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "the spade",
+       "lv": "лопата",
+       "ipa": "ðъ спейд"
+      },
+      {
+       "id": "v.2",
+       "en": "the hole",
+       "lv": "яма",
+       "ipa": "ðъ хоул"
+      },
+      {
+       "id": "v.3",
+       "en": "dig",
+       "lv": "копая",
+       "ipa": "диг"
+      },
+      {
+       "id": "v.4",
+       "en": "what … with?",
+       "lv": "с какво? (за предмети)",
+       "ipa": "уот … уиð"
+      },
+      {
+       "id": "v.5",
+       "en": "the ball",
+       "lv": "топка",
+       "ipa": "ðъ бо:л"
+      },
+      {
+       "id": "v.6",
+       "en": "throw",
+       "lv": "хвърлям",
+       "ipa": "θроу"
+      },
+      {
+       "id": "v.7",
+       "en": "catch",
+       "lv": "хващам",
+       "ipa": "кæч"
+      },
+      {
+       "id": "v.8",
+       "en": "catch again",
+       "lv": "отново хващам",
+       "ipa": "кæч ъГЕН"
+      },
+      {
+       "id": "v.9",
+       "en": "again",
+       "lv": "отново",
+       "ipa": "ъГЕН"
+      },
+      {
+       "id": "v.10",
+       "en": "the caretaker",
+       "lv": "училищен чистач",
+       "ipa": "ðъ КЕАтейка"
+      },
+      {
+       "id": "v.11",
+       "en": "the caretaker",
+       "lv": "училищна чистачка",
+       "ipa": "ðъ КЕАтейка"
+      },
+      {
+       "id": "v.12",
+       "en": "the broom",
+       "lv": "метла",
+       "ipa": "ðъ бру:м"
+      },
+      {
+       "id": "v.13",
+       "en": "sweep",
+       "lv": "мета с метла",
+       "ipa": "суи:п"
+      },
+      {
+       "id": "v.14",
+       "en": "the floor",
+       "lv": "под",
+       "ipa": "ðъ фло:"
+      },
+      {
+       "id": "v.15",
+       "en": "the cloth",
+       "lv": "парцал",
+       "ipa": "ðъ клоθ"
+      },
+      {
+       "id": "v.16",
+       "en": "clean, wipe",
+       "lv": "чистя, бърша",
+       "ipa": "кли:н, уайп"
+      },
+      {
+       "id": "v.17",
+       "en": "dust",
+       "lv": "бърша прах",
+       "ipa": "даст"
+      },
+      {
+       "id": "v.18",
+       "en": "help",
+       "lv": "помагам",
+       "ipa": "хелп"
+      },
+      {
+       "id": "v.19",
+       "en": "thank",
+       "lv": "благодаря",
+       "ipa": "θæнк"
+      },
+      {
+       "id": "v.20",
+       "en": "the friend",
+       "lv": "приятел",
+       "ipa": "ðъ френд"
+      },
+      {
+       "id": "v.21",
+       "en": "the friend",
+       "lv": "приятелка",
+       "ipa": "ðъ френд"
+      },
+      {
+       "id": "v.22",
+       "en": "the friends",
+       "lv": "приятели, приятелки",
+       "ipa": "ðъ френдз"
+      },
+      {
+       "id": "v.23",
+       "en": "with",
+       "lv": "с",
+       "ipa": "уиð"
+      },
+      {
+       "id": "v.24",
+       "en": "who … with?",
+       "lv": "с кого? (за хора)",
+       "ipa": "ху: … уиð"
+      },
+      {
+       "id": "v.29",
+       "en": "speak to",
+       "lv": "говоря с",
+       "ipa": "спи:к ту"
+      },
+      {
+       "id": "v.25",
+       "en": "the dust",
+       "lv": "прах",
+       "ipa": "ðъ даст"
+      },
+      {
+       "id": "v.26",
+       "en": "the brother",
+       "lv": "брат",
+       "ipa": "ðъ БРАÐа"
+      },
+      {
+       "id": "v.27",
+       "en": "the sister",
+       "lv": "сестра",
+       "ipa": "ðъ СИСта"
+      },
+      {
+       "id": "v.28",
+       "en": "with me, with you",
+       "lv": "с мен, с теб",
+       "ipa": "уиð ми:, уиð йу:"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Граматика",
+   "groups": [
+    {
+     "title": "*with* — с",
+     "id": "g-with",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Предлогът *with* означава „с“. Съществителното след него не се променя: *with the spade* — с лопатата, *with the hands* — с ръцете."
+      }
+     ]
+    },
+    {
+     "title": "*who … with?* / *what … with?*",
+     "id": "g-withq",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "На български питаме „с кого?“ и „с какво?“. На английски: *who … with?* — за хора, *what … with?* — за предмети. Във въпроса думата *with* обикновено стои в края на изречението."
+      },
+      {
+       "id": "g2.2",
+       "en": "Who is the brother playing with?",
+       "lv": "С кого играе братът?"
+      },
+      {
+       "id": "g2.3",
+       "en": "What is the boy digging the hole with?",
+       "lv": "С какво копае момчето ямата?"
+      }
+     ]
+    },
+    {
+     "title": "Говоря с — *speak to*",
+     "id": "g-speak",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "След *speak* вместо българското „с“ обикновено се казва *to*. Може да се чуе и *speak with*, особено в САЩ."
+      },
+      {
+       "id": "g3.2",
+       "en": "Who is the brother speaking to?",
+       "lv": "С кого говори братът?"
+      },
+      {
+       "id": "g3.3",
+       "en": "He is speaking to the girl.",
+       "lv": "Той говори с момичето."
+      }
+     ]
+    },
+    {
+     "title": "*with* + съществително",
+     "id": "g-withl",
+     "items": [
+      {
+       "id": "g4.1",
+       "en": "with the spade",
+       "lv": "с лопатата"
+      },
+      {
+       "id": "g4.2",
+       "en": "with the ball",
+       "lv": "с топката"
+      },
+      {
+       "id": "g4.3",
+       "en": "with the broom",
+       "lv": "с метлата"
+      },
+      {
+       "id": "g4.4",
+       "en": "with the cloth",
+       "lv": "с парцала"
+      },
+      {
+       "id": "g4.5",
+       "en": "with my friend",
+       "lv": "с моя приятел, с моята приятелка"
+      },
+      {
+       "id": "g4.6",
+       "en": "with my sister",
+       "lv": "с моята сестра, със сестра ми"
+      },
+      {
+       "id": "g4.7",
+       "en": "with my hands",
+       "lv": "с моите ръце, с ръцете си"
+      },
+      {
+       "id": "g4.8",
+       "en": "with my friends",
+       "lv": "с моите приятели, с моите приятелки"
+      },
+      {
+       "id": "g4.9",
+       "en": "with the girls",
+       "lv": "с момичетата"
+      },
+      {
+       "id": "g4.10",
+       "lv": "Пред частите на тялото и членовете на семейството на английски обикновено се казва чии са: *my*, *his*, *her*, *our*. На български това често се пропуска: *She is catching the ball with her hands.* — Тя хваща топката с ръце."
+      }
+     ]
+    },
+    {
+     "title": "*with me*, *with you*",
+     "id": "g-withme",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "След *with* се използват същите форми като в урок 14: *me, you, him, her, us, them*."
+      },
+      {
+       "id": "g5.2",
+       "en": "with me",
+       "lv": "с мен"
+      },
+      {
+       "id": "g5.3",
+       "en": "with you",
+       "lv": "с теб, с вас"
+      },
+      {
+       "id": "g5.4",
+       "en": "with him, with her",
+       "lv": "с него, с нея"
+      },
+      {
+       "id": "g5.5",
+       "en": "with us",
+       "lv": "с нас"
+      },
+      {
+       "id": "g5.6",
+       "en": "with them",
+       "lv": "с тях"
+      },
+      {
+       "id": "g5.7",
+       "en": "Are you playing with me?",
+       "lv": "Играеш ли с мен?"
+      },
+      {
+       "id": "g5.8",
+       "en": "Yes, I am playing with you.",
+       "lv": "Да, играя с теб."
+      }
+     ]
+    },
+    {
+     "title": "*again* — отново",
+     "id": "g-again",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "*again* обикновено стои в края на изречението. Глаголът *catch* след *he* и *she* получава -es: *catches* (КÆчиз)."
+      },
+      {
+       "id": "g6.1",
+       "en": "I catch the ball again",
+       "lv": "аз отново хващам топката"
+      },
+      {
+       "id": "g6.2",
+       "en": "you catch the ball again",
+       "lv": "ти отново хващаш топката"
+      },
+      {
+       "id": "g6.3",
+       "en": "he / she catches the ball again",
+       "lv": "той / тя отново хваща топката"
+      },
+      {
+       "id": "g6.4",
+       "en": "we catch the ball again",
+       "lv": "ние отново хващаме топката"
+      },
+      {
+       "id": "g6.5",
+       "en": "you catch the ball again",
+       "lv": "вие отново хващате топката"
+      },
+      {
+       "id": "g6.6",
+       "en": "they catch the ball again",
+       "lv": "те отново хващат топката"
+      }
+     ]
+    },
+    {
+     "title": "Глаголи с -s и -ing",
+     "id": "g-formas",
+     "items": [
+      {
+       "id": "g7.1",
+       "en": "I throw, you throw, he throws",
+       "lv": "аз хвърлям, ти хвърляш, той хвърля"
+      },
+      {
+       "id": "g7.2",
+       "en": "I sweep, you sweep, he sweeps",
+       "lv": "аз мета, ти метеш, той мете"
+      },
+      {
+       "id": "g7.3",
+       "en": "dig → he is digging",
+       "lv": "копая → той копае (сега); g се пише два пъти"
+      },
+      {
+       "id": "g7.4",
+       "en": "wipe → she is wiping",
+       "lv": "бърша → тя бърше (сега); e изпада"
+      }
+     ]
+    },
+    {
+     "title": "*sweep* / *wipe* / *dust*",
+     "id": "g-sweep",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "И трите означават да чистим нещо: метем или бършем, но употребата им е различна."
+      },
+      {
+       "id": "g8.2",
+       "en": "sweep",
+       "lv": "мета с метла"
+      },
+      {
+       "id": "g8.3",
+       "en": "We are sweeping with the broom.",
+       "lv": "Ние метем с метлата."
+      },
+      {
+       "id": "g8.4",
+       "en": "wipe; dust",
+       "lv": "бърша с парцал; бърша прах"
+      },
+      {
+       "id": "g8.5",
+       "en": "We are dusting.",
+       "lv": "Ние бършем прах."
+      },
+      {
+       "id": "g8.6",
+       "en": "We are wiping the board.",
+       "lv": "Ние бършем дъската."
+      }
+     ]
+    },
+    {
+     "title": "Благодаря и помагам",
+     "id": "g-help",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "На български казваме „помагам на“ и „благодаря на“, но на английски след *help* и *thank* човекът се назовава веднага, без *to*: *help the brother* — помагам на брата, *thank the sister* — благодаря на сестрата."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Произношение",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Буквите th може да звучат по два начина. С глас: *with* (уиð), *brother* (БРАÐа). Без глас: *throw* (θроу), *thank* (θæнк)."
+      },
+      {
+       "id": "i.2",
+       "lv": "В началото на думата wh обикновено се произнася като w, което пишем с у: *what* (уот), но *who* се произнася (ху:)."
+      },
+      {
+       "id": "i.3",
+       "lv": "В думата *catch* буквите tch звучат като ч: *catch* (кæч)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Буквите ee обикновено звучат като дълго и (и:): *sweep* (суи:п)."
+      },
+      {
+       "id": "i.5",
+       "lv": "В думата *friend* буквата i не се произнася: *friend* (френд)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Упражнение",
+   "intro": "Отговори в единствено, а после в множествено число.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "Who does the farmer see? (the hunter, the miller, the carpenter) → The farmer sees the hunter, the miller, the carpenter. → The farmer sees the hunters, the millers, the carpenters.",
+       "lv": "въпрос → единствено число → множествено число"
+      },
+      {
+       "id": "u.2",
+       "en": "What does the farmer see? (the broom, the spade, the garden) → The farmer sees the broom, the spade, the garden. → The farmer sees the brooms, the spades, the gardens.",
+       "lv": "въпрос → единствено число → множествено число"
+      },
+      {
+       "id": "u.3",
+       "en": "Who is the farmer speaking to? (the cousin, the friend, the girl) → The farmer is speaking to the cousin, to the friend, to the girl. → The farmer is speaking to the cousins, to the friends, to the girls.",
+       "lv": "въпрос → единствено число → множествено число"
+      },
+      {
+       "id": "u.4",
+       "en": "What is the farmer working with? (the spade, this axe, that saw) → The farmer is working with the spade, with this axe, with that saw. → The farmer is working with the spades, with these axes, with those saws.",
+       "lv": "въпрос → единствено число → множествено число"
+      },
+      {
+       "id": "u.5",
+       "en": "Who is the farmer helping? (this carpenter, that woman, the young woman) → The farmer is helping this carpenter, that woman, the young woman. → The farmer is helping these carpenters, those women, the young women.",
+       "lv": "въпрос → единствено число → множествено число"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Преведи",
+   "intro": "Кажи на английски. След това отговорът се вижда на картата.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Кое е по-широко, вратата или прозорецът?",
+       "en": "Which is wider, the door or the window?",
+       "also": [
+        "What is wider, the door or the window?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Вратата е по-широка от прозореца.",
+       "en": "The door is wider than the window."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Какво бърше момичето?",
+       "en": "What is the girl wiping?",
+       "also": [
+        "What's the girl wiping?",
+        "What is the girl cleaning?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Момичето бърше дъската.",
+       "en": "The girl is wiping the board.",
+       "also": [
+        "The girl is cleaning the board."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "С какво бърше прах момичето?",
+       "en": "What is the girl dusting with?",
+       "also": [
+        "What's the girl dusting with?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "С кого говори момичето?",
+       "en": "Who is the girl speaking to?",
+       "also": [
+        "Who's the girl speaking to?",
+        "Who is the girl talking to?",
+        "Who is the girl speaking with?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "То говори с градинаря.",
+       "en": "She is speaking to the gardener.",
+       "also": [
+        "She's speaking to the gardener.",
+        "She is talking to the gardener.",
+        "She is speaking with the gardener."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Говори ли то с приятеля си?",
+       "en": "Is she speaking to her friend?",
+       "also": [
+        "Is she speaking to a friend?",
+        "Is she talking to her friend?",
+        "Is she speaking with her friend?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Не, то говори с приятелите си.",
+       "en": "No, she is speaking to her friends.",
+       "also": [
+        "No, she's speaking to her friends.",
+        "No, she is talking to her friends.",
+        "No, she is speaking with her friends."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "На кого помага момчето?",
+       "en": "Who is the boy helping?",
+       "also": [
+        "Who's the boy helping?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Той помага на градинаря.",
+       "en": "He is helping the gardener.",
+       "also": [
+        "He's helping the gardener."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "С какво разрязва той хартията на две?",
+       "en": "What is he cutting the paper in half with?",
+       "also": [
+        "What's he cutting the paper in half with?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Той разрязва хартията на две с ножицата.",
+       "en": "He is cutting the paper in half with the scissors.",
+       "also": [
+        "He's cutting the paper in half with the scissors.",
+        "He is cutting the paper in half with scissors."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "С какво рисува братът?",
+       "en": "What is the brother drawing with?",
+       "also": [
+        "What's the brother drawing with?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Той рисува с молив и тебешир.",
+       "en": "He is drawing with a pencil and chalk.",
+       "also": [
+        "He's drawing with a pencil and chalk.",
+        "He is drawing with the pencil and the chalk."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "С какво държиш лопатата?",
+       "en": "What are you holding the spade with?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Държа лопатата с ръка.",
+       "en": "I am holding the spade with my hand.",
+       "also": [
+        "I'm holding the spade with my hand."
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "С какво работим ние?",
+       "en": "What do we work with?",
+       "also": [
+        "What are we working with?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Ние работим с ръцете.",
+       "en": "We work with our hands.",
+       "also": [
+        "We are working with our hands."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "С какво виждаме ние?",
+       "en": "What do we see with?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Ние виждаме с очите.",
+       "en": "We see with our eyes."
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "С какво чуваме ние?",
+       "en": "What do we hear with?"
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Ние чуваме с ушите.",
+       "en": "We hear with our ears."
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "С кого отива братът?",
+       "en": "Who is the brother going with?",
+       "also": [
+        "Who's the brother going with?"
+       ]
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "Братът отива с баща си, с майка си, с учителя си, с чичо си, с леля си и с братовчед си.",
+       "en": "The brother is going with his father, his mother, his teacher, his uncle, his aunt and his cousin.",
+       "also": [
+        "The brother is going with the father, the mother, the teacher, the uncle, the aunt and the cousin."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1029 @@
+{
+ "id": "lesson13",
+ "title": "Урок 13",
+ "subtitle": "The body — части на тялото, гимнастика, every / each / both и множествено число",
+ "intro": "Тринайсети урок: тялото, части на тялото, гимнастика, every, each и both, множествено число.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Текст / Четене",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "A person has a head, a neck, a torso, two arms, two hands, two legs and two feet.",
+       "lv": "Човекът има глава, шия, торс, две ръце, две длани, два крака и две стъпала."
+      },
+      {
+       "id": "d.2",
+       "en": "What is the head like? The head is round.",
+       "lv": "Каква е главата? Главата е кръгла."
+      },
+      {
+       "id": "d.3",
+       "en": "The neck is short.",
+       "lv": "Шията е къса."
+      },
+      {
+       "id": "d.4",
+       "en": "The torso is long.",
+       "lv": "Торсът е дълъг."
+      },
+      {
+       "id": "d.5",
+       "en": "The arm is long too.",
+       "lv": "Ръката също е дълга."
+      },
+      {
+       "id": "d.6",
+       "en": "The hand is small.",
+       "lv": "Дланта е малка."
+      },
+      {
+       "id": "d.7",
+       "en": "The leg is thick.",
+       "lv": "Кракът е дебел."
+      },
+      {
+       "id": "d.8",
+       "en": "The foot is thin.",
+       "lv": "Стъпалото е тънко."
+      },
+      {
+       "id": "d.9",
+       "en": "The chest is in front, but the back is behind.",
+       "lv": "Гърдите са отпред, а гърбът е отзад."
+      },
+      {
+       "id": "d.10",
+       "en": "Each hand has five fingers.",
+       "lv": "Всяка длан има пет пръста."
+      },
+      {
+       "id": "d.11",
+       "en": "Both hands together have ten fingers.",
+       "lv": "Двете длани заедно имат десет пръста."
+      },
+      {
+       "id": "d.12",
+       "en": "Each foot has five toes.",
+       "lv": "Всяко стъпало има пет пръста."
+      },
+      {
+       "id": "d.13",
+       "en": "Both feet together have ten toes.",
+       "lv": "Двете стъпала заедно имат десет пръста."
+      },
+      {
+       "id": "d.14",
+       "en": "Every finger and every toe has a nail.",
+       "lv": "Всеки пръст на ръката и на крака има нокът."
+      },
+      {
+       "id": "d.15",
+       "en": "I often cut and clean my nails.",
+       "lv": "Често си режа и чистя ноктите."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Думи",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "the body",
+       "lv": "тяло",
+       "ipa": "ðъ БОДи"
+      },
+      {
+       "id": "v.2",
+       "en": "the person",
+       "lv": "човек",
+       "ipa": "ðъ ПЪ:сън"
+      },
+      {
+       "id": "v.3",
+       "en": "the head",
+       "lv": "глава",
+       "ipa": "ðъ хед"
+      },
+      {
+       "id": "v.4",
+       "en": "the neck",
+       "lv": "шия",
+       "ipa": "ðъ нек"
+      },
+      {
+       "id": "v.5",
+       "en": "the torso",
+       "lv": "торс",
+       "ipa": "ðъ ТО:соу"
+      },
+      {
+       "id": "v.6",
+       "en": "the arm",
+       "lv": "ръка",
+       "ipa": "ðи: а:м"
+      },
+      {
+       "id": "v.7",
+       "en": "the hand, the hands",
+       "lv": "длан, длани (ръка, ръце)",
+       "ipa": "ðъ хæнд, ðъ хæндз"
+      },
+      {
+       "id": "v.8",
+       "en": "the leg, the legs",
+       "lv": "крак, крака",
+       "ipa": "ðъ лег, ðъ легз"
+      },
+      {
+       "id": "v.9",
+       "en": "the foot, the feet",
+       "lv": "стъпало, стъпала",
+       "ipa": "ðъ фут, ðъ фи:т"
+      },
+      {
+       "id": "v.10",
+       "en": "round",
+       "lv": "кръгъл",
+       "ipa": "раунд"
+      },
+      {
+       "id": "v.11",
+       "en": "long",
+       "lv": "дълъг",
+       "ipa": "лонг"
+      },
+      {
+       "id": "v.12",
+       "en": "short",
+       "lv": "къс, кратък",
+       "ipa": "шо:т"
+      },
+      {
+       "id": "v.13",
+       "en": "thick",
+       "lv": "дебел",
+       "ipa": "θик"
+      },
+      {
+       "id": "v.14",
+       "en": "thin",
+       "lv": "тънък",
+       "ipa": "θин"
+      },
+      {
+       "id": "v.15",
+       "en": "the chest",
+       "lv": "гърди",
+       "ipa": "ðъ чест"
+      },
+      {
+       "id": "v.16",
+       "en": "in front",
+       "lv": "отпред",
+       "ipa": "ин франт"
+      },
+      {
+       "id": "v.17",
+       "en": "the back",
+       "lv": "гръб",
+       "ipa": "ðъ бæк"
+      },
+      {
+       "id": "v.18",
+       "en": "behind",
+       "lv": "отзад",
+       "ipa": "биХАЙНД"
+      },
+      {
+       "id": "v.19",
+       "en": "where?",
+       "lv": "къде?",
+       "ipa": "уеа"
+      },
+      {
+       "id": "v.20",
+       "en": "every, each",
+       "lv": "всеки, всяка",
+       "ipa": "ЕВри, и:ч"
+      },
+      {
+       "id": "v.21",
+       "en": "the finger",
+       "lv": "пръст",
+       "ipa": "ðъ ФИНГга"
+      },
+      {
+       "id": "v.22",
+       "en": "the toe",
+       "lv": "пръст на крака",
+       "ipa": "ðъ тоу"
+      },
+      {
+       "id": "v.23",
+       "en": "both",
+       "lv": "двата, двете",
+       "ipa": "боуθ"
+      },
+      {
+       "id": "v.24",
+       "en": "the nail, the nails",
+       "lv": "нокът, нокти",
+       "ipa": "ðъ нейл, ðъ нейлз"
+      },
+      {
+       "id": "v.25",
+       "en": "cut",
+       "lv": "режа, подрязвам",
+       "ipa": "кат"
+      },
+      {
+       "id": "v.26",
+       "en": "clean",
+       "lv": "чистя",
+       "ipa": "кли:н"
+      },
+      {
+       "id": "v.27",
+       "en": "do exercises",
+       "lv": "правя гимнастика",
+       "ipa": "ду: ЕКсъсайзиз"
+      },
+      {
+       "id": "v.28",
+       "en": "raise",
+       "lv": "вдигам",
+       "ipa": "рейз"
+      },
+      {
+       "id": "v.29",
+       "en": "take a step",
+       "lv": "правя крачка",
+       "ipa": "тейк ъ степ"
+      },
+      {
+       "id": "v.30",
+       "en": "the step",
+       "lv": "крачка",
+       "ipa": "ðъ степ"
+      },
+      {
+       "id": "v.31",
+       "en": "stay",
+       "lv": "оставам",
+       "ipa": "стей"
+      },
+      {
+       "id": "v.32",
+       "en": "turn round",
+       "lv": "обръщам се",
+       "ipa": "тъ:н раунд"
+      },
+      {
+       "id": "v.33",
+       "en": "stretch out",
+       "lv": "протягам",
+       "ipa": "стреч аут"
+      },
+      {
+       "id": "v.34",
+       "en": "lower",
+       "lv": "спускам, свалям",
+       "ipa": "ЛОУа"
+      },
+      {
+       "id": "v.35",
+       "en": "turn",
+       "lv": "въртя, завъртам",
+       "ipa": "тъ:н"
+      },
+      {
+       "id": "v.36",
+       "en": "to the left",
+       "lv": "наляво",
+       "ipa": "ту ðъ лефт"
+      },
+      {
+       "id": "v.37",
+       "en": "to the right",
+       "lv": "надясно",
+       "ipa": "ту ðъ райт"
+      },
+      {
+       "id": "v.38",
+       "en": "hold",
+       "lv": "държа",
+       "ipa": "хоулд"
+      },
+      {
+       "id": "v.39",
+       "en": "straight",
+       "lv": "прав; право, изправено",
+       "ipa": "стрейт"
+      },
+      {
+       "id": "v.40",
+       "en": "breathe",
+       "lv": "дишам",
+       "ipa": "бри:ð"
+      },
+      {
+       "id": "v.41",
+       "en": "deeply",
+       "lv": "дълбоко",
+       "ipa": "ДИ:Пли"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Произношение",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Буквите th се произнасят по два начина. В думите *thick* (θик), *thin* (θин) и *both* (боуθ) звукът е без глас, а в думата *breathe* (бри:ð) — с глас."
+      },
+      {
+       "id": "i.2",
+       "lv": "Буквите ea често се произнасят като дълго и (и:): *clean* (кли:н), *each* (и:ч), *breathe* (бри:ð). Но *head* звучи с кратко е: (хед)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Буквите oo в думата *foot* се произнасят като кратко у: (фут). В множествено число има дълго и (и:): *feet* (фи:т)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Буквите gh не се произнасят: *right* (райт), *straight* (стрейт)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Граматика",
+   "groups": [
+    {
+     "title": "Глаголи от две части",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Някои глаголи имат втора част, например *out*, *up*, *down*. Тя не може да се изпуска, защото често променя значението. Окончанието -s за лице се добавя към първата част."
+      },
+      {
+       "id": "g1.2",
+       "en": "stretch out — I stretch out, he stretches out",
+       "lv": "протягам — аз протягам, той протяга"
+      },
+      {
+       "id": "g1.3",
+       "en": "stand up — I stand up, he stands up",
+       "lv": "ставам — аз ставам, той става"
+      },
+      {
+       "id": "g1.4",
+       "en": "sit down — I sit down, he sits down",
+       "lv": "сядам — аз сядам, той сяда"
+      },
+      {
+       "id": "g1.5",
+       "lv": "След ch окончанието е -es: *stretch* → *stretches*."
+      }
+     ]
+    },
+    {
+     "title": "*turn round* — обръщам се",
+     "id": "g-turn",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "На български „обръщам се“ е възвратен глагол. На английски не е нужна никаква дума за „се“."
+      },
+      {
+       "id": "g2.1",
+       "en": "I turn round",
+       "lv": "аз се обръщам"
+      },
+      {
+       "id": "g2.2",
+       "en": "you turn round",
+       "lv": "ти се обръщаш"
+      },
+      {
+       "id": "g2.3",
+       "en": "he / she turns round",
+       "lv": "той / тя се обръща"
+      },
+      {
+       "id": "g2.4",
+       "en": "we turn round",
+       "lv": "ние се обръщаме"
+      },
+      {
+       "id": "g2.5",
+       "en": "you turn round",
+       "lv": "вие се обръщате"
+      },
+      {
+       "id": "g2.6",
+       "en": "they turn round",
+       "lv": "те се обръщат"
+      }
+     ]
+    },
+    {
+     "title": "Заповед с *turn round*",
+     "id": "g-pav1",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "Turn round!",
+       "lv": "Обърни се!"
+      },
+      {
+       "id": "g3.2",
+       "en": "Turn round!",
+       "lv": "Обърнете се! (към приятели)"
+      },
+      {
+       "id": "g3.3",
+       "en": "Mrs Miller, please turn round!",
+       "lv": "Госпожо Милър, моля, обърнете се!"
+      }
+     ]
+    },
+    {
+     "title": "*breathe* — дишам",
+     "id": "g-breathe",
+     "items": [
+      {
+       "id": "g4.1",
+       "en": "I breathe",
+       "lv": "аз дишам"
+      },
+      {
+       "id": "g4.2",
+       "en": "you breathe",
+       "lv": "ти дишаш"
+      },
+      {
+       "id": "g4.3",
+       "en": "he / she breathes",
+       "lv": "той / тя диша"
+      },
+      {
+       "id": "g4.4",
+       "en": "we breathe",
+       "lv": "ние дишаме"
+      },
+      {
+       "id": "g4.5",
+       "en": "you breathe",
+       "lv": "вие дишате"
+      },
+      {
+       "id": "g4.6",
+       "en": "they breathe",
+       "lv": "те дишат"
+      }
+     ]
+    },
+    {
+     "title": "Заповед с *breathe*",
+     "id": "g-pav2",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "Paul, breathe deeply!",
+       "lv": "Пол, дишай дълбоко!"
+      },
+      {
+       "id": "g5.2",
+       "en": "Paul and Frank, breathe deeply!",
+       "lv": "Пол и Франк, дишайте дълбоко!"
+      },
+      {
+       "id": "g5.3",
+       "en": "Mrs Miller, please breathe deeply!",
+       "lv": "Госпожо Милър, моля, дишайте дълбоко!"
+      }
+     ]
+    },
+    {
+     "title": "Части на тялото с *my*, *your*, *his*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "На български казваме „вдигам ръка“. На английски обикновено се казва и чия е ръката: *my* — моята, *your* — твоята, вашата, *his* — неговата, *her* — нейната, *our* — нашата, *their* — тяхната."
+      },
+      {
+       "id": "g6.2",
+       "en": "I raise my hand.",
+       "lv": "Вдигам ръка."
+      },
+      {
+       "id": "g6.3",
+       "en": "He raises his hand.",
+       "lv": "Той вдига ръка."
+      },
+      {
+       "id": "g6.4",
+       "en": "We cut our nails.",
+       "lv": "Ние си режем ноктите."
+      }
+     ]
+    },
+    {
+     "title": "*every*, *each* и *both*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*every* и *each* означават „всеки“. След тях съществителното е в единствено число. *each* се казва, когато мислим за всеки поотделно или когато са само два предмета; *every* — за всички в по-голяма група."
+      },
+      {
+       "id": "g7.2",
+       "en": "every finger, each hand, each foot",
+       "lv": "всеки пръст, всяка длан, всяко стъпало"
+      },
+      {
+       "id": "g7.3",
+       "lv": "*both* означава „двата, двете“. След него съществителното е в множествено число: *both hands* — двете длани."
+      },
+      {
+       "id": "g7.4",
+       "lv": "„Всички“ е *all*: *all the fingers* — всички пръсти."
+      }
+     ]
+    },
+    {
+     "title": "Множествено число с -s",
+     "items": [
+      {
+       "id": "g8.1",
+       "en": "the arm — the arms",
+       "lv": "ръка — ръце"
+      },
+      {
+       "id": "g8.2",
+       "en": "the hand — the hands",
+       "lv": "длан — длани"
+      },
+      {
+       "id": "g8.3",
+       "en": "the leg — the legs",
+       "lv": "крак — крака"
+      },
+      {
+       "id": "g8.4",
+       "en": "the toe — the toes",
+       "lv": "пръст на крака — пръсти на краката"
+      }
+     ]
+    },
+    {
+     "title": "Неправилно множествено число",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Някои думи не получават -s, а се променя самата дума. Те трябва да се научат."
+      },
+      {
+       "id": "g9.2",
+       "en": "the foot — the feet",
+       "lv": "стъпало — стъпала"
+      },
+      {
+       "id": "g9.3",
+       "en": "the tooth — the teeth",
+       "lv": "зъб — зъби"
+      },
+      {
+       "id": "g9.4",
+       "en": "the man — the men",
+       "lv": "мъж — мъже"
+      },
+      {
+       "id": "g9.5",
+       "en": "the woman — the women",
+       "lv": "жена — жени"
+      },
+      {
+       "id": "g9.6",
+       "en": "the child — the children",
+       "lv": "дете — деца"
+      }
+     ]
+    },
+    {
+     "title": "Една дума за мъж и жена",
+     "items": [
+      {
+       "id": "g10.1",
+       "lv": "На английски учител и учителка са една и съща дума. И множественото число е едно."
+      },
+      {
+       "id": "g10.2",
+       "en": "the teacher — the teachers",
+       "lv": "учител, учителка — учители, учителки"
+      },
+      {
+       "id": "g10.3",
+       "en": "the pupil — the pupils",
+       "lv": "ученик, ученичка — ученици, ученички"
+      },
+      {
+       "id": "g10.4",
+       "en": "the worker — the workers",
+       "lv": "работник, работничка — работници, работнички"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Упражнение",
+   "intro": "Преобразувай изречението: аз → той → ние. Променя се и *my* → *his* → *our*.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "I raise my legs. → He raises his legs. → We raise our legs.",
+       "lv": "аз → той → ние"
+      },
+      {
+       "id": "u.2",
+       "en": "I raise my arms. → He raises his arms. → We raise our arms.",
+       "lv": "аз → той → ние"
+      },
+      {
+       "id": "u.3",
+       "en": "I take two steps. → He takes two steps. → We take two steps.",
+       "lv": "аз → той → ние"
+      },
+      {
+       "id": "u.4",
+       "en": "I stay standing. → He stays standing. → We stay standing.",
+       "lv": "аз → той → ние"
+      },
+      {
+       "id": "u.5",
+       "en": "I turn round. → He turns round. → We turn round.",
+       "lv": "аз → той → ние"
+      },
+      {
+       "id": "u.6",
+       "en": "I stretch out one arm. → He stretches out one arm. → We stretch out one arm.",
+       "lv": "аз → той → ние"
+      },
+      {
+       "id": "u.7",
+       "en": "I stretch out both arms. → He stretches out both arms. → We stretch out both arms.",
+       "lv": "аз → той → ние"
+      },
+      {
+       "id": "u.8",
+       "en": "I lower both arms. → He lowers both arms. → We lower both arms.",
+       "lv": "аз → той → ние"
+      },
+      {
+       "id": "u.9",
+       "en": "I turn my head to the left. → He turns his head to the left. → We turn our heads to the left.",
+       "lv": "аз → той → ние"
+      },
+      {
+       "id": "u.10",
+       "en": "I turn my head to the right. → He turns his head to the right. → We turn our heads to the right.",
+       "lv": "аз → той → ние"
+      },
+      {
+       "id": "u.11",
+       "en": "I hold my head straight. → He holds his head straight. → We hold our heads straight.",
+       "lv": "аз → той → ние"
+      },
+      {
+       "id": "u.12",
+       "en": "I breathe deeply. → He breathes deeply. → We breathe deeply.",
+       "lv": "аз → той → ние"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Преведи",
+   "intro": "Кажи на английски. След това отговорът се вижда на картата.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Колко ръце има човекът?",
+       "en": "How many arms does a person have?",
+       "also": [
+        "How many arms has a person got?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Колко крака имаш?",
+       "en": "How many legs do you have?",
+       "also": [
+        "How many legs have you got?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Каква е главата?",
+       "en": "What is the head like?",
+       "also": [
+        "What's the head like?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Какъв е торсът?",
+       "en": "What is the torso like?",
+       "also": [
+        "What's the torso like?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Каква е ръката?",
+       "en": "What is the arm like?",
+       "also": [
+        "What's the arm like?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Какъв е кракът?",
+       "en": "What is the leg like?",
+       "also": [
+        "What's the leg like?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Ръката е малка, а кракът е голям.",
+       "en": "The arm is small, but the leg is big."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Къде са гърдите?",
+       "en": "Where is the chest?",
+       "also": [
+        "Where's the chest?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Къде е гърбът?",
+       "en": "Where is the back?",
+       "also": [
+        "Where's the back?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Гърдите са отпред, гърбът е отзад.",
+       "en": "The chest is in front; the back is behind."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Колко пръста има дланта?",
+       "en": "How many fingers does the hand have?",
+       "also": [
+        "How many fingers does a hand have?",
+        "How many fingers has the hand got?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Дланта има пет пръста.",
+       "en": "The hand has five fingers.",
+       "also": [
+        "A hand has five fingers."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Колко пръста имат двете длани?",
+       "en": "How many fingers do two hands have?",
+       "also": [
+        "How many fingers have two hands got?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Двете длани имат десет пръста.",
+       "en": "Two hands have ten fingers."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Какво има пръстът?",
+       "en": "What does the finger have?",
+       "also": [
+        "What does a finger have?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Пръстът има нокът.",
+       "en": "The finger has a nail.",
+       "also": [
+        "A finger has a nail."
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Какво правиш?",
+       "en": "What are you doing?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Подрязвам и чистя ноктите.",
+       "en": "I am cutting and cleaning my nails.",
+       "also": [
+        "I'm cutting and cleaning my nails."
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Какво прави Пол?",
+       "en": "What is Paul doing?",
+       "also": [
+        "What's Paul doing?"
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Той прави гимнастика.",
+       "en": "He is doing exercises.",
+       "also": [
+        "He's doing exercises.",
+        "He is exercising."
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Как правят гимнастика те?",
+       "en": "How are they doing their exercises?",
+       "also": [
+        "How are they doing exercises?",
+        "How are they exercising?"
+       ]
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Те вдигат краката и ръцете.",
+       "en": "They are raising their legs and arms.",
+       "also": [
+        "They're raising their legs and arms.",
+        "They are raising their legs and their arms."
+       ]
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Те протягат двете си ръце.",
+       "en": "They are stretching out both arms.",
+       "also": [
+        "They're stretching out both arms."
+       ]
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Те спускат двете си ръце.",
+       "en": "They are lowering both arms.",
+       "also": [
+        "They're lowering both arms."
+       ]
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "Те завъртат главата надясно.",
+       "en": "They are turning their heads to the right.",
+       "also": [
+        "They're turning their heads to the right."
+       ]
+      },
+      {
+       "id": "t.26",
+       "type": "translate",
+       "lv": "Кой диша дълбоко?",
+       "en": "Who is breathing deeply?",
+       "also": [
+        "Who's breathing deeply?"
+       ]
+      },
+      {
+       "id": "t.27",
+       "type": "translate",
+       "lv": "Питър и Ана дишат дълбоко.",
+       "en": "Peter and Anna are breathing deeply."
+      },
+      {
+       "id": "t.28",
+       "type": "translate",
+       "lv": "И Робърт ли прави гимнастика?",
+       "en": "Is Robert doing exercises too?",
+       "also": [
+        "Is Robert also doing exercises?",
+        "Is Robert exercising too?"
+       ]
+      },
+      {
+       "id": "t.29",
+       "type": "translate",
+       "lv": "Не, Робърт и Джон не правят гимнастика.",
+       "en": "No, Robert and John are not doing exercises.",
+       "also": [
+        "No, Robert and John aren't doing exercises.",
+        "No, Robert and John are not exercising."
+       ]
+      },
+      {
+       "id": "t.30",
+       "type": "translate",
+       "lv": "Робърт, прави гимнастика!",
+       "en": "Robert, do your exercises!",
+       "also": [
+        "Robert, do exercises!",
+        "Robert, exercise!"
+       ]
+      },
+      {
+       "id": "t.31",
+       "type": "translate",
+       "lv": "Робърт и Джон, правете гимнастика!",
+       "en": "Robert and John, do your exercises!",
+       "also": [
+        "Robert and John, do exercises!",
+        "Robert and John, exercise!"
+       ]
+      },
+      {
+       "id": "t.32",
+       "type": "translate",
+       "lv": "Госпожо Милър, правете гимнастика!",
+       "en": "Mrs Miller, do your exercises!",
+       "also": [
+        "Mrs Miller, please do your exercises!",
+        "Mrs Miller, do exercises!"
+       ]
+      },
+      {
+       "id": "t.33",
+       "type": "translate",
+       "lv": "Направете две крачки и после останете прави!",
+       "en": "Take two steps and then stay standing!",
+       "also": [
+        "Take two steps and then stand still!"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

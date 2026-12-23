@@ -1,0 +1,780 @@
+{
+ "id": "lesson10",
+ "title": "Урок 10",
+ "subtitle": "be, can, здраве, възраст и професии",
+ "intro": "Десети урок: be, can, форми за заповед, здраве, възраст и професии.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Диалози / изречения",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I am healthy.",
+       "lv": "Аз съм здрав."
+      },
+      {
+       "id": "d.2",
+       "en": "You are healthy.",
+       "lv": "Ти си здрав."
+      },
+      {
+       "id": "d.3",
+       "en": "He is healthy.",
+       "lv": "Той е здрав."
+      },
+      {
+       "id": "d.4",
+       "en": "She is healthy.",
+       "lv": "Тя е здрава."
+      },
+      {
+       "id": "d.5",
+       "en": "The child is healthy.",
+       "lv": "Детето е здраво."
+      },
+      {
+       "id": "d.6",
+       "en": "We are healthy.",
+       "lv": "Ние сме здрави."
+      },
+      {
+       "id": "d.7",
+       "en": "You are healthy.",
+       "lv": "Вие сте здрави."
+      },
+      {
+       "id": "d.8",
+       "en": "They are healthy.",
+       "lv": "Те са здрави."
+      },
+      {
+       "id": "d.9",
+       "en": "I can work.",
+       "lv": "Аз мога да работя."
+      },
+      {
+       "id": "d.10",
+       "en": "You can work.",
+       "lv": "Ти можеш да работиш."
+      },
+      {
+       "id": "d.11",
+       "en": "He can work.",
+       "lv": "Той може да работи."
+      },
+      {
+       "id": "d.12",
+       "en": "She can work.",
+       "lv": "Тя може да работи."
+      },
+      {
+       "id": "d.13",
+       "en": "The child can work.",
+       "lv": "Детето може да работи."
+      },
+      {
+       "id": "d.14",
+       "en": "We can work.",
+       "lv": "Ние можем да работим."
+      },
+      {
+       "id": "d.15",
+       "en": "You can work.",
+       "lv": "Вие можете да работите."
+      },
+      {
+       "id": "d.16",
+       "en": "They can work.",
+       "lv": "Те могат да работят."
+      },
+      {
+       "id": "d.17",
+       "en": "Oscar, stay healthy!",
+       "lv": "Оскар, бъди здрав!"
+      },
+      {
+       "id": "d.18",
+       "en": "Oscar and Frank, stay healthy!",
+       "lv": "Оскар и Франк, бъдете здрави!"
+      },
+      {
+       "id": "d.19",
+       "en": "Mrs Miller, stay healthy!",
+       "lv": "Госпожо Милър, бъдете здрава!"
+      },
+      {
+       "id": "d.20",
+       "en": "I am a boy.",
+       "lv": "Аз съм момче."
+      },
+      {
+       "id": "d.21",
+       "en": "You are a girl.",
+       "lv": "Ти си момиче."
+      },
+      {
+       "id": "d.22",
+       "en": "He is a pupil.",
+       "lv": "Той е ученик."
+      },
+      {
+       "id": "d.23",
+       "en": "She is a pupil.",
+       "lv": "Тя е ученичка."
+      },
+      {
+       "id": "d.24",
+       "en": "What is the teacher? The teacher is a man.",
+       "lv": "Какво е учителят? Учителят е мъж."
+      },
+      {
+       "id": "d.25",
+       "en": "Who is a man? The teacher is a man.",
+       "lv": "Кой е мъж? Учителят е мъж."
+      },
+      {
+       "id": "d.26",
+       "en": "What is the teacher? The teacher is a woman.",
+       "lv": "Какво е учителката? Учителката е жена."
+      },
+      {
+       "id": "d.27",
+       "en": "Who is a woman? The teacher is a woman.",
+       "lv": "Коя е жена? Учителката е жена."
+      },
+      {
+       "id": "d.28",
+       "en": "Who is healthy? I am healthy. We are healthy.",
+       "lv": "Кой е здрав? Аз съм здрав. Ние сме здрави."
+      },
+      {
+       "id": "d.29",
+       "en": "Is Grandfather healthy? No, Grandfather is ill. He cannot work.",
+       "lv": "Здрав ли е дядо? Не, дядо е болен. Той не може да работи."
+      },
+      {
+       "id": "d.30",
+       "en": "Grandmother is healthy. She can work.",
+       "lv": "Баба е здрава. Тя може да работи."
+      },
+      {
+       "id": "d.31",
+       "en": "Jack and Frank, are you healthy? Yes, we are healthy. We can study hard.",
+       "lv": "Джак и Франк, здрави ли сте? Да, здрави сме. Можем да учим прилежно."
+      },
+      {
+       "id": "d.32",
+       "en": "All the children are healthy. They can study hard.",
+       "lv": "Всички деца са здрави. Те могат да учат прилежно."
+      },
+      {
+       "id": "d.33",
+       "en": "Adam, how old are you? I am ten years old.",
+       "lv": "Адам, на колко години си? На десет години съм."
+      },
+      {
+       "id": "d.34",
+       "en": "How old is Anna? Anna is eight years old.",
+       "lv": "На колко години е Ана? Ана е на осем години."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Думи",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "healthy",
+       "lv": "здрав",
+       "ipa": "ХЕЛθи"
+      },
+      {
+       "id": "v.2",
+       "en": "I am healthy",
+       "lv": "аз съм здрав",
+       "ipa": "ай æм ХЕЛθи"
+      },
+      {
+       "id": "v.3",
+       "en": "you are",
+       "lv": "ти си",
+       "ipa": "йу: а:"
+      },
+      {
+       "id": "v.4",
+       "en": "we are",
+       "lv": "ние сме",
+       "ipa": "уи: а:"
+      },
+      {
+       "id": "v.5",
+       "en": "you are",
+       "lv": "вие сте",
+       "ipa": "йу: а:"
+      },
+      {
+       "id": "v.6",
+       "en": "can",
+       "lv": "мога",
+       "ipa": "кæн"
+      },
+      {
+       "id": "v.7",
+       "en": "I can",
+       "lv": "аз мога",
+       "ipa": "ай кæн"
+      },
+      {
+       "id": "v.8",
+       "en": "you can",
+       "lv": "ти можеш",
+       "ipa": "йу: кæн"
+      },
+      {
+       "id": "v.9",
+       "en": "he can",
+       "lv": "той може",
+       "ipa": "хи: кæн"
+      },
+      {
+       "id": "v.10",
+       "en": "we can",
+       "lv": "ние можем",
+       "ipa": "уи: кæн"
+      },
+      {
+       "id": "v.11",
+       "en": "you can",
+       "lv": "вие можете",
+       "ipa": "йу: кæн"
+      },
+      {
+       "id": "v.12",
+       "en": "they can",
+       "lv": "те могат",
+       "ipa": "ðей кæн"
+      },
+      {
+       "id": "v.12a",
+       "en": "he cannot",
+       "lv": "той не може",
+       "ipa": "хи: КÆнот"
+      },
+      {
+       "id": "v.13",
+       "en": "stay healthy!",
+       "lv": "бъди здрав!",
+       "ipa": "стей ХЕЛθи"
+      },
+      {
+       "id": "v.14",
+       "en": "stay healthy!",
+       "lv": "бъдете здрави!",
+       "ipa": "стей ХЕЛθи"
+      },
+      {
+       "id": "v.15",
+       "en": "stay healthy!",
+       "lv": "бъдете здрав! (учтиво)",
+       "ipa": "стей ХЕЛθи"
+      },
+      {
+       "id": "v.16",
+       "en": "the boy",
+       "lv": "момче",
+       "ipa": "ðъ бой"
+      },
+      {
+       "id": "v.17",
+       "en": "the man",
+       "lv": "мъж",
+       "ipa": "ðъ мæн"
+      },
+      {
+       "id": "v.18",
+       "en": "the woman",
+       "lv": "жена",
+       "ipa": "ðъ УУмън"
+      },
+      {
+       "id": "v.19",
+       "en": "the grandfather",
+       "lv": "дядо",
+       "ipa": "ðъ ГРÆНфа:ðа"
+      },
+      {
+       "id": "v.20",
+       "en": "the grandmother",
+       "lv": "баба",
+       "ipa": "ðъ ГРÆНмаðа"
+      },
+      {
+       "id": "v.20a",
+       "lv": "Ако *Grandfather* или *Grandmother* се използва като име за човек от собственото семейство, няма член и се пише с главна буква: *Grandfather is old.* — Дядо е стар."
+      },
+      {
+       "id": "v.21",
+       "en": "ill",
+       "lv": "болен",
+       "ipa": "ил"
+      },
+      {
+       "id": "v.22",
+       "en": "hard-working",
+       "lv": "прилежен",
+       "ipa": "ха:д УЪ:кинг"
+      },
+      {
+       "id": "v.23",
+       "en": "hard",
+       "lv": "прилежно",
+       "ipa": "ха:д"
+      },
+      {
+       "id": "v.24",
+       "en": "study",
+       "lv": "уча",
+       "ipa": "СТАди"
+      },
+      {
+       "id": "v.25",
+       "en": "old",
+       "lv": "стар",
+       "ipa": "оулд"
+      },
+      {
+       "id": "v.26",
+       "en": "the year",
+       "lv": "година",
+       "ipa": "ðъ йиа"
+      },
+      {
+       "id": "v.27",
+       "en": "the years",
+       "lv": "години",
+       "ipa": "ðъ йиаз"
+      },
+      {
+       "id": "v.28",
+       "en": "how old are you?",
+       "lv": "на колко години си?",
+       "ipa": "хау оулд а: йу:"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Произношение",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "В средата на изречението *can* се произнася слабо, почти (кън): *I can work.* Отрицанието *can't* се произнася ясно и дълго: (ка:нт)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Буквите th имат два звука: беззвучен в думата *healthy* (ХЕЛθи) и звучен в думата *grandfather* (ГРÆНфа:ðа). И в двата случая върхът на езика е до горните зъби."
+      },
+      {
+       "id": "i.3",
+       "lv": "В думата *woman* буквата o се произнася като кратко у: (УУмън). Множественото число е *women* (УИмин) — жени."
+      },
+      {
+       "id": "i.4",
+       "lv": "Буквата y в края на по-дълги думи обикновено се произнася като и: *healthy* (ХЕЛθи), *study* (СТАди), *very* (ВЕри)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Граматика",
+   "groups": [
+    {
+     "title": "*be* — съм",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "На българското „съм“ на английски отговаря един глагол, *be*. Той се използва навсякъде: какъв е някой по професия, как изглежда или се чувства и къде е. *be* се спряга неправилно, затова формите трябва да се научат добре. Глаголът не може да се изпуска: *He is ill.* — Той е болен."
+      }
+     ]
+    },
+    {
+     "title": "*be* — сегашно време",
+     "id": "g-ser",
+     "items": [
+      {
+       "id": "g2.1",
+       "en": "I am",
+       "lv": "аз съм"
+      },
+      {
+       "id": "g2.2",
+       "en": "you are",
+       "lv": "ти си"
+      },
+      {
+       "id": "g2.3",
+       "en": "he / she is",
+       "lv": "той / тя е"
+      },
+      {
+       "id": "g2.4",
+       "en": "we are",
+       "lv": "ние сме"
+      },
+      {
+       "id": "g2.5",
+       "en": "you are",
+       "lv": "вие сте"
+      },
+      {
+       "id": "g2.6",
+       "en": "they are",
+       "lv": "те са"
+      }
+     ]
+    },
+    {
+     "title": "*be* — отрицание",
+     "id": "g-estar",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "След *am*, *is* или *are* се поставя *not*. В скобите е кратката форма, която се използва в разговор."
+      },
+      {
+       "id": "g3.2",
+       "en": "I am not (I'm not)",
+       "lv": "аз не съм"
+      },
+      {
+       "id": "g3.3",
+       "en": "you are not (you aren't)",
+       "lv": "ти не си"
+      },
+      {
+       "id": "g3.4",
+       "en": "he / she is not (he / she isn't)",
+       "lv": "той / тя не е"
+      },
+      {
+       "id": "g3.5",
+       "en": "we are not (we aren't)",
+       "lv": "ние не сме"
+      },
+      {
+       "id": "g3.6",
+       "en": "you are not (you aren't)",
+       "lv": "вие не сте"
+      },
+      {
+       "id": "g3.7",
+       "en": "they are not (they aren't)",
+       "lv": "те не са"
+      }
+     ]
+    },
+    {
+     "title": "*be* — заповед",
+     "id": "g-imp",
+     "items": [
+      {
+       "id": "g4.1",
+       "en": "Be good!",
+       "lv": "Бъди послушен! Бъдете послушни!"
+      },
+      {
+       "id": "g4.2",
+       "lv": "За пожеланието „бъди здрав!“ на английски добре подхожда глаголът *stay* (оставам): *Stay healthy!*"
+      }
+     ]
+    },
+    {
+     "title": "*can* — мога",
+     "id": "g-poder",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "*can* е еднакъв за всички лица: след *he* и *she* няма окончание -s. След *can* стои основната форма на глагола без *to*."
+      },
+      {
+       "id": "g5.2",
+       "en": "I can",
+       "lv": "аз мога"
+      },
+      {
+       "id": "g5.3",
+       "en": "you can",
+       "lv": "ти можеш"
+      },
+      {
+       "id": "g5.4",
+       "en": "he / she can",
+       "lv": "той / тя може"
+      },
+      {
+       "id": "g5.5",
+       "en": "we can",
+       "lv": "ние можем"
+      },
+      {
+       "id": "g5.6",
+       "en": "you can",
+       "lv": "вие можете"
+      },
+      {
+       "id": "g5.7",
+       "en": "they can",
+       "lv": "те могат"
+      },
+      {
+       "id": "g5.8",
+       "lv": "Отрицанието е *cannot* (пише се слято), в разговор *can't*. Във въпроса *can* се поставя пред лицето, *do* не е нужно."
+      },
+      {
+       "id": "g5.9",
+       "en": "He cannot work. Can he work?",
+       "lv": "Той не може да работи. Може ли той да работи?"
+      }
+     ]
+    },
+    {
+     "title": "Възраст",
+     "id": "g-age",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "На български казваме „на десет години съм“ и на английски за възрастта също се използва *be*, а не *have*: *I am ten years old.* Кратко може да се каже и *I am ten.*"
+      },
+      {
+       "id": "g6.2",
+       "en": "How old are you?",
+       "lv": "На колко години си?"
+      },
+      {
+       "id": "g6.3",
+       "en": "He is one year old.",
+       "lv": "Той е на една година."
+      }
+     ]
+    },
+    {
+     "title": "Професии с *a* или *an*",
+     "id": "g-jobs",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Когато казваме какъв е човек по професия, пред думата в единствено число трябва *a* или *an*. В множествено число няма член."
+      },
+      {
+       "id": "g7.2",
+       "en": "He is a worker. She is a teacher.",
+       "lv": "Той е работник. Тя е учителка."
+      },
+      {
+       "id": "g7.3",
+       "en": "She is an engineer.",
+       "lv": "Тя е инженерка."
+      },
+      {
+       "id": "g7.4",
+       "en": "They are bakers.",
+       "lv": "Те са хлебари."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Преведи",
+   "intro": "Кажи на английски. След това отговорът се вижда на картата.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Здрав ли си?",
+       "en": "Are you healthy?",
+       "also": [
+        "Are you well?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Да, здрав съм.",
+       "en": "Yes, I am healthy.",
+       "also": [
+        "Yes, I'm healthy.",
+        "Yes, I am well.",
+        "Yes, I'm well."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Здрав ли е Пол?",
+       "en": "Is Paul healthy?",
+       "also": [
+        "Is Paul well?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Не, Пол не е здрав, той е болен.",
+       "en": "No, Paul is not healthy; he is ill.",
+       "also": [
+        "No, Paul isn't healthy; he's ill.",
+        "No, Paul is not well; he is ill.",
+        "No, Paul isn't well; he's ill."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Може ли той да работи?",
+       "en": "Can he work?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Не, той не може да работи.",
+       "en": "No, he cannot work.",
+       "also": [
+        "No, he can't work."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Стар ли е дядо?",
+       "en": "Is Grandfather old?",
+       "also": [
+        "Is the grandfather old?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Да, той е много стар.",
+       "en": "Yes, he is very old.",
+       "also": [
+        "Yes, he's very old."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Дядо и баба са много стари.",
+       "en": "Grandfather and Grandmother are very old.",
+       "also": [
+        "The grandfather and the grandmother are very old."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "На колко години е Адам?",
+       "en": "How old is Adam?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Адам е на девет години.",
+       "en": "Adam is nine years old.",
+       "also": [
+        "Adam is nine."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Кой си ти?",
+       "en": "Who are you?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Аз съм мъж.",
+       "en": "I am a man.",
+       "also": [
+        "I'm a man."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Учител ли е той?",
+       "en": "Is he a teacher?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Не, той е работник.",
+       "en": "No, he is a worker.",
+       "also": [
+        "No, he's a worker."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Какво е учителят?",
+       "en": "What is the teacher?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Учителят е мъж.",
+       "en": "The teacher is a man."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Какво е учителката?",
+       "en": "What is the teacher?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Учителката е жена.",
+       "en": "The teacher is a woman."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Кой може да работи?",
+       "en": "Who can work?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Всички ние можем да работим.",
+       "en": "We can all work.",
+       "also": [
+        "We all can work.",
+        "All of us can work."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

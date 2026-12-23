@@ -1,0 +1,573 @@
+{
+ "id": "lesson5",
+ "title": "Урок 5",
+ "subtitle": "Who?, him и her, sit и една дума за двата рода",
+ "intro": "Пети урок: въпросът who?, думите him и her, седя и една дума за учител и учителка.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Диалози / изречения",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Who is sitting and asking? The teacher is sitting and asking.",
+       "lv": "Кой седи и пита? Учителят седи и пита."
+      },
+      {
+       "id": "d.2",
+       "en": "Who is standing and answering? The pupil is standing and answering.",
+       "lv": "Кой стои и отговаря? Ученикът стои и отговаря."
+      },
+      {
+       "id": "d.3",
+       "en": "How is the pupil answering? The pupil is answering well.",
+       "lv": "Как отговаря ученикът? Ученикът отговаря добре."
+      },
+      {
+       "id": "d.4",
+       "en": "Who is the teacher praising? The teacher is praising the pupil.",
+       "lv": "Кого хвали учителят? Учителят хвали ученика."
+      },
+      {
+       "id": "d.5",
+       "en": "What is the pupil like? The pupil is small.",
+       "lv": "Какъв е ученикът? Ученикът е малък."
+      },
+      {
+       "id": "d.6",
+       "en": "Is the pupil small or big? He is small.",
+       "lv": "Малък или голям е ученикът? Той е малък."
+      },
+      {
+       "id": "d.7",
+       "en": "Who is the teacher asking? She is asking the pupil.",
+       "lv": "Кого пита учителката? Тя пита ученичката."
+      },
+      {
+       "id": "d.8",
+       "en": "How is the pupil answering? She is answering badly.",
+       "lv": "Как отговаря ученичката? Тя отговаря лошо."
+      },
+      {
+       "id": "d.9",
+       "en": "What is the teacher doing? She is scolding the pupil.",
+       "lv": "Какво прави учителката? Тя мъмри ученичката."
+      },
+      {
+       "id": "d.10",
+       "en": "The pupil is not small; she is big.",
+       "lv": "Ученичката не е малка, тя е голяма."
+      },
+      {
+       "id": "d.11",
+       "en": "A child is playing. The child is good.",
+       "lv": "Едно дете играе. Детето е послушно."
+      },
+      {
+       "id": "d.12",
+       "en": "The mother loves the child. The father praises the child.",
+       "lv": "Майката обича детето. Бащата хвали детето."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Думи",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "sit",
+       "lv": "седя",
+       "ipa": "сит"
+      },
+      {
+       "id": "v.2",
+       "en": "ask",
+       "lv": "питам",
+       "ipa": "а:ск"
+      },
+      {
+       "id": "v.3",
+       "en": "the teacher",
+       "lv": "учител, учителка",
+       "ipa": "ðъ ТИ:ча"
+      },
+      {
+       "id": "v.4",
+       "en": "well",
+       "lv": "добре",
+       "ipa": "уел"
+      },
+      {
+       "id": "v.5",
+       "en": "who?",
+       "lv": "кой? кого? на кого? (за човек)",
+       "ipa": "ху:"
+      },
+      {
+       "id": "v.6",
+       "en": "praise",
+       "lv": "хваля",
+       "ipa": "прейз"
+      },
+      {
+       "id": "v.7",
+       "en": "the pupil",
+       "lv": "ученик, ученичка",
+       "ipa": "ðъ ПЙУ:пл"
+      },
+      {
+       "id": "v.8",
+       "en": "small",
+       "lv": "малък",
+       "ipa": "смо:л"
+      },
+      {
+       "id": "v.9",
+       "en": "big",
+       "lv": "голям",
+       "ipa": "биг"
+      },
+      {
+       "id": "v.10",
+       "en": "him",
+       "lv": "него, го; на него, му (за мъж или момче)",
+       "ipa": "хим"
+      },
+      {
+       "id": "v.11",
+       "en": "her",
+       "lv": "нея, я; на нея, ѝ (за жена или момиче)",
+       "ipa": "хъ:"
+      },
+      {
+       "id": "v.12",
+       "en": "badly",
+       "lv": "лошо",
+       "ipa": "БÆДли"
+      },
+      {
+       "id": "v.13",
+       "en": "scold",
+       "lv": "мъмря",
+       "ipa": "скоулд"
+      },
+      {
+       "id": "v.14",
+       "en": "or",
+       "lv": "или",
+       "ipa": "о:"
+      },
+      {
+       "id": "v.15",
+       "en": "the child",
+       "lv": "дете",
+       "ipa": "ðъ чайлд"
+      },
+      {
+       "id": "v.16",
+       "en": "good",
+       "lv": "добър; послушен",
+       "ipa": "гуд"
+      },
+      {
+       "id": "v.17",
+       "en": "the mother",
+       "lv": "майка",
+       "ipa": "ðъ МАðа"
+      },
+      {
+       "id": "v.18",
+       "en": "love",
+       "lv": "обичам",
+       "ipa": "лав"
+      },
+      {
+       "id": "v.19",
+       "en": "the father",
+       "lv": "баща",
+       "ipa": "ðъ ФА:ðа"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Произношение",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "При двусричните съществителни ударението обикновено е на първата сричка: *teacher* (ТИ:ча), *pupil* (ПЙУ:пл), *mother* (МАðа)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Буквите ch обикновено се произнасят като българското ч: *teacher* (ТИ:ча), *child* (чайлд)."
+      },
+      {
+       "id": "i.3",
+       "lv": "В думите *mother* и *father* буквите th се произнасят с глас: (МАðа), (ФА:ðа). Крайното -er в британското произношение е кратка неударена гласна без r."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Граматика",
+   "groups": [
+    {
+     "title": "1. Кой? Кого? На кого?",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Подлогът отговаря на въпроса кой? или какво?, а допълнението — на въпроса кого?, какво? или на кого?."
+      },
+      {
+       "id": "g1.2",
+       "lv": "На английски за хора във всички тези случаи се пита с *who?*, за предмети — с *what?*. В официалния писмен език вместо „кого?“ и „на кого?“ може да има и *whom?*."
+      },
+      {
+       "id": "g1.3",
+       "en": "Who is asking? — The teacher.",
+       "lv": "Кой пита? — Учителят."
+      },
+      {
+       "id": "g1.4",
+       "en": "Who is the teacher praising? — The pupil.",
+       "lv": "Кого хвали учителят? — Ученика."
+      },
+      {
+       "id": "g1.5",
+       "en": "What is the teacher taking? — A book.",
+       "lv": "Какво взема учителят? — Книга."
+      },
+      {
+       "id": "g1.6",
+       "lv": "Разликата се вижда от словореда. Ако *who* означава „кой?“, глаголът идва веднага. Ако *who* означава „кого?“ или „на кого?“, трябва *is*, *are*, *do* или *does* и после лицето."
+      },
+      {
+       "id": "g1.7",
+       "en": "Who loves the child? — The mother.",
+       "lv": "Кой обича детето? — Майката."
+      },
+      {
+       "id": "g1.8",
+       "en": "Who does the mother love? — The child.",
+       "lv": "Кого обича майката? — Детето."
+      }
+     ]
+    },
+    {
+     "title": "2. *him*, *her*, *it*",
+     "id": "g-him",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Съществителното след глагола не се променя, но думите *he* и *she* се променят: *he* → *him*, *she* → *her*. За предмет и тук се казва *it*."
+      },
+      {
+       "id": "g2.2",
+       "en": "The father praises him.",
+       "lv": "Бащата го хвали. (момчето)"
+      },
+      {
+       "id": "g2.3",
+       "en": "The mother loves her.",
+       "lv": "Майката я обича. (дъщерята)"
+      },
+      {
+       "id": "g2.4",
+       "en": "The father takes it.",
+       "lv": "Бащата я взема. (книгата)"
+      }
+     ]
+    },
+    {
+     "title": "3. *sit* — седя",
+     "id": "g-sent",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "I sit",
+       "lv": "аз седя"
+      },
+      {
+       "id": "g3.2",
+       "en": "you sit",
+       "lv": "ти седиш"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she sits",
+       "lv": "той / тя седи"
+      },
+      {
+       "id": "g3.4",
+       "en": "we sit",
+       "lv": "ние седим"
+      },
+      {
+       "id": "g3.5",
+       "en": "you sit",
+       "lv": "вие седите"
+      },
+      {
+       "id": "g3.6",
+       "en": "they sit",
+       "lv": "те седят"
+      },
+      {
+       "id": "g3.7",
+       "lv": "Ако някой седи точно сега, се казва: *I am sitting*, *she is sitting*. Пред -ing се пишат две t."
+      }
+     ]
+    },
+    {
+     "title": "4. *ask* — питам",
+     "id": "g-ask",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "На английски, както и на български (питам учителя), човекът се назовава веднага след *ask*, без *to*."
+      },
+      {
+       "id": "g4.2",
+       "en": "Who is the teacher asking?",
+       "lv": "Кого пита учителят?"
+      },
+      {
+       "id": "g4.3",
+       "en": "The teacher is asking the pupil.",
+       "lv": "Учителят пита ученика."
+      }
+     ]
+    },
+    {
+     "title": "5. Една дума за двата рода",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Много думи за хора имат една форма за мъже и жени. За кого става дума, се разбира от *he* или *she*."
+      },
+      {
+       "id": "g5.2",
+       "en": "the teacher",
+       "lv": "учител, учителка"
+      },
+      {
+       "id": "g5.3",
+       "en": "the pupil",
+       "lv": "ученик, ученичка"
+      },
+      {
+       "id": "g5.4",
+       "en": "the boy, the girl",
+       "lv": "момче, момиче — тук думите са различни"
+      }
+     ]
+    },
+    {
+     "title": "6. *well* и *good*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*well* и *badly* отговарят на въпроса как?: *She answers well.* — Тя отговаря добре. *good* и *bad* отговарят на въпроса какъв?: *a good pupil* — добър ученик."
+      },
+      {
+       "id": "g6.2",
+       "lv": "За дете *good* означава и „послушен“. Може да се каже и *well-behaved* — послушен, добре възпитан."
+      }
+     ]
+    },
+    {
+     "title": "7. Словоред",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "В съобщителното изречение обикновено редът е: подлог — глагол — останалото. Думата *then* може да стои в началото на изречението или пред глагола."
+      },
+      {
+       "id": "g7.2",
+       "en": "Then the girl goes out and works.",
+       "lv": "После момичето излиза и работи."
+      },
+      {
+       "id": "g7.3",
+       "en": "The girl then goes out and works.",
+       "lv": "Момичето после излиза и работи."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Преведи",
+   "intro": "Кажи на английски. След това отговорът се вижда на картата.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Кого обича бащата?",
+       "en": "Who does the father love?",
+       "also": [
+        "Whom does the father love?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Кого хвали учителката?",
+       "en": "Who is the teacher praising?",
+       "also": [
+        "Whom is the teacher praising?",
+        "Who's the teacher praising?",
+        "Who does the teacher praise?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Какво вземаш?",
+       "en": "What are you taking?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Кого питаш?",
+       "en": "Who are you asking?",
+       "also": [
+        "Whom are you asking?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Кого мъмри учителят?",
+       "en": "Who is the teacher scolding?",
+       "also": [
+        "Whom is the teacher scolding?",
+        "Who's the teacher scolding?",
+        "Who does the teacher scold?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Учителят пита ученика.",
+       "en": "The teacher is asking the pupil.",
+       "also": [
+        "The teacher asks the pupil."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Как отговаря ученикът?",
+       "en": "How is the pupil answering?",
+       "also": [
+        "How does the pupil answer?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Ученикът отговаря лошо.",
+       "en": "The pupil is answering badly.",
+       "also": [
+        "The pupil answers badly."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Лошо ли отговаря ученичката?",
+       "en": "Is the pupil answering badly?",
+       "also": [
+        "Does the pupil answer badly?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Не, ученичката не отговаря лошо, тя отговаря добре.",
+       "en": "No, the pupil is not answering badly; she is answering well.",
+       "also": [
+        "No, the pupil isn't answering badly; she's answering well."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Момичето взема химикалката, молива и ножа.",
+       "en": "The girl is taking the pen, the pencil and the knife.",
+       "also": [
+        "The girl is taking a pen, a pencil and a knife.",
+        "The girl takes the pen, the pencil and the knife."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "То оставя ножа и химикалката.",
+       "en": "She is putting down the knife and the pen.",
+       "also": [
+        "She's putting down the knife and the pen.",
+        "She is putting the knife and the pen down.",
+        "She puts down the knife and the pen."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Момичето излиза и работи.",
+       "en": "The girl goes out and works.",
+       "also": [
+        "The girl is going out and working.",
+        "The girl goes outside and works."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Какво е детето?",
+       "en": "What is the child like?",
+       "also": [
+        "What's the child like?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Детето е послушно.",
+       "en": "The child is good.",
+       "also": [
+        "The child is well-behaved."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Бащата и майката обичат детето.",
+       "en": "The father and the mother love the child.",
+       "also": [
+        "The father and mother love the child."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,717 @@
+{
+ "id": "pageVerbs",
+ "title": "Основи на глаголите",
+ "subtitle": "come, comes, coming; глаголите от урок 1 и урок 2",
+ "intro": "Глаголите от урок 1 и урок 2 и техните форми в сегашно време.",
+ "sections": [
+  {
+   "key": "formas",
+   "title": "Трите най-важни форми",
+   "groups": [
+    {
+     "title": "Основна форма, -s и -ing",
+     "items": [
+      {
+       "id": "r.0",
+       "lv": "Английският глагол има малко форми в сегашно време: основна форма, форма с -s и форма с -ing."
+      },
+      {
+       "id": "r.1",
+       "en": "I sing, you sing, we sing, they sing",
+       "lv": "основна форма — почти за всички лица"
+      },
+      {
+       "id": "r.2",
+       "en": "he sings, she sings, it sings",
+       "lv": "форма с -s — само след *he*, *she* и *it*"
+      },
+      {
+       "id": "r.3",
+       "en": "I am singing",
+       "lv": "форма с -ing — заедно с *am*, *is* или *are* за това, което става точно сега"
+      },
+      {
+       "id": "r.4",
+       "lv": "Някои думи получават -es: *go* → *goes*, *do* → *does*. Произнасят се *goes* (гоуз), но *does* (даз)."
+      },
+      {
+       "id": "r.5",
+       "lv": "След други глаголи и в списъците с думи пред основната форма често стои *to*: *to sing* — пея. В речника търси без *to*."
+      }
+     ]
+    },
+    {
+     "title": "*be* — съм",
+     "id": "g-be",
+     "items": [
+      {
+       "id": "be.0",
+       "lv": "Само глаголът *be* има три различни форми в сегашно време: *am*, *is*, *are*. Те трябва да се научат."
+      },
+      {
+       "id": "be.1",
+       "en": "I am",
+       "lv": "аз съм"
+      },
+      {
+       "id": "be.2",
+       "en": "you are",
+       "lv": "ти си"
+      },
+      {
+       "id": "be.3",
+       "en": "he / she / it is",
+       "lv": "той / тя / то е"
+      },
+      {
+       "id": "be.4",
+       "en": "we are",
+       "lv": "ние сме"
+      },
+      {
+       "id": "be.5",
+       "en": "you are",
+       "lv": "вие сте"
+      },
+      {
+       "id": "be.6",
+       "en": "they are",
+       "lv": "те са"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l1",
+   "title": "Глаголите от урок 1",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v1.1",
+       "en": "come",
+       "lv": "идвам",
+       "ipa": "кам"
+      },
+      {
+       "id": "v1.2",
+       "en": "go",
+       "lv": "отивам",
+       "ipa": "гоу"
+      },
+      {
+       "id": "v1.3",
+       "en": "stand",
+       "lv": "стоя (прав)",
+       "ipa": "стæнд"
+      },
+      {
+       "id": "v1.4",
+       "en": "sing",
+       "lv": "пея",
+       "ipa": "синг"
+      }
+     ]
+    },
+    {
+     "title": "*come*",
+     "id": "g-come",
+     "items": [
+      {
+       "id": "come.1",
+       "en": "I come",
+       "lv": "аз идвам"
+      },
+      {
+       "id": "come.2",
+       "en": "you come",
+       "lv": "ти идваш"
+      },
+      {
+       "id": "come.3",
+       "en": "he / she comes",
+       "lv": "той / тя идва"
+      },
+      {
+       "id": "come.4",
+       "en": "we come",
+       "lv": "ние идваме"
+      },
+      {
+       "id": "come.5",
+       "en": "you come",
+       "lv": "вие идвате"
+      },
+      {
+       "id": "come.6",
+       "en": "they come",
+       "lv": "те идват"
+      }
+     ]
+    },
+    {
+     "title": "*go*",
+     "id": "g-go",
+     "items": [
+      {
+       "id": "go.1",
+       "en": "I go",
+       "lv": "аз отивам"
+      },
+      {
+       "id": "go.2",
+       "en": "you go",
+       "lv": "ти отиваш"
+      },
+      {
+       "id": "go.3",
+       "en": "he / she goes",
+       "lv": "той / тя отива"
+      },
+      {
+       "id": "go.4",
+       "en": "we go",
+       "lv": "ние отиваме"
+      },
+      {
+       "id": "go.5",
+       "en": "you go",
+       "lv": "вие отивате"
+      },
+      {
+       "id": "go.6",
+       "en": "they go",
+       "lv": "те отиват"
+      }
+     ]
+    },
+    {
+     "title": "*stand*",
+     "id": "g-stand",
+     "items": [
+      {
+       "id": "stand.1",
+       "en": "I stand",
+       "lv": "аз стоя"
+      },
+      {
+       "id": "stand.2",
+       "en": "you stand",
+       "lv": "ти стоиш"
+      },
+      {
+       "id": "stand.3",
+       "en": "he / she stands",
+       "lv": "той / тя стои"
+      },
+      {
+       "id": "stand.4",
+       "en": "we stand",
+       "lv": "ние стоим"
+      },
+      {
+       "id": "stand.5",
+       "en": "you stand",
+       "lv": "вие стоите"
+      },
+      {
+       "id": "stand.6",
+       "en": "they stand",
+       "lv": "те стоят"
+      }
+     ]
+    },
+    {
+     "title": "*sing*",
+     "id": "g-sing",
+     "items": [
+      {
+       "id": "sing.1",
+       "en": "I sing",
+       "lv": "аз пея"
+      },
+      {
+       "id": "sing.2",
+       "en": "you sing",
+       "lv": "ти пееш"
+      },
+      {
+       "id": "sing.3",
+       "en": "he / she sings",
+       "lv": "той / тя пее"
+      },
+      {
+       "id": "sing.4",
+       "en": "we sing",
+       "lv": "ние пеем"
+      },
+      {
+       "id": "sing.5",
+       "en": "you sing",
+       "lv": "вие пеете"
+      },
+      {
+       "id": "sing.6",
+       "en": "they sing",
+       "lv": "те пеят"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Глаголите от урок 2",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v2.1",
+       "en": "play",
+       "lv": "играя; играя си",
+       "ipa": "плей"
+      },
+      {
+       "id": "v2.2",
+       "en": "work",
+       "lv": "работя",
+       "ipa": "уъ:к"
+      },
+      {
+       "id": "v2.3",
+       "en": "ask",
+       "lv": "питам",
+       "ipa": "а:ск"
+      },
+      {
+       "id": "v2.4",
+       "en": "answer",
+       "lv": "отговарям",
+       "ipa": "А:Нса"
+      },
+      {
+       "id": "v2.5",
+       "en": "do sums",
+       "lv": "смятам",
+       "ipa": "ду: самз"
+      },
+      {
+       "id": "v2.6",
+       "en": "draw",
+       "lv": "рисувам",
+       "ipa": "дро:"
+      },
+      {
+       "id": "v2.7",
+       "en": "do",
+       "lv": "правя",
+       "ipa": "ду:"
+      }
+     ]
+    },
+    {
+     "title": "*play*",
+     "id": "g-play",
+     "items": [
+      {
+       "id": "play.1",
+       "en": "I play",
+       "lv": "аз играя"
+      },
+      {
+       "id": "play.2",
+       "en": "you play",
+       "lv": "ти играеш"
+      },
+      {
+       "id": "play.3",
+       "en": "he / she plays",
+       "lv": "той / тя играе"
+      },
+      {
+       "id": "play.4",
+       "en": "we play",
+       "lv": "ние играем"
+      },
+      {
+       "id": "play.5",
+       "en": "you play",
+       "lv": "вие играете"
+      },
+      {
+       "id": "play.6",
+       "en": "they play",
+       "lv": "те играят"
+      }
+     ]
+    },
+    {
+     "title": "*work*",
+     "id": "g-work",
+     "items": [
+      {
+       "id": "work.1",
+       "en": "I work",
+       "lv": "аз работя"
+      },
+      {
+       "id": "work.2",
+       "en": "you work",
+       "lv": "ти работиш"
+      },
+      {
+       "id": "work.3",
+       "en": "he / she works",
+       "lv": "той / тя работи"
+      },
+      {
+       "id": "work.4",
+       "en": "we work",
+       "lv": "ние работим"
+      },
+      {
+       "id": "work.5",
+       "en": "you work",
+       "lv": "вие работите"
+      },
+      {
+       "id": "work.6",
+       "en": "they work",
+       "lv": "те работят"
+      }
+     ]
+    },
+    {
+     "title": "*ask*",
+     "id": "g-ask",
+     "items": [
+      {
+       "id": "ask.1",
+       "en": "I ask",
+       "lv": "аз питам"
+      },
+      {
+       "id": "ask.2",
+       "en": "you ask",
+       "lv": "ти питаш"
+      },
+      {
+       "id": "ask.3",
+       "en": "he / she asks",
+       "lv": "той / тя пита"
+      },
+      {
+       "id": "ask.4",
+       "en": "we ask",
+       "lv": "ние питаме"
+      },
+      {
+       "id": "ask.5",
+       "en": "you ask",
+       "lv": "вие питате"
+      },
+      {
+       "id": "ask.6",
+       "en": "they ask",
+       "lv": "те питат"
+      }
+     ]
+    },
+    {
+     "title": "*answer*",
+     "id": "g-answer",
+     "items": [
+      {
+       "id": "answer.1",
+       "en": "I answer",
+       "lv": "аз отговарям"
+      },
+      {
+       "id": "answer.2",
+       "en": "you answer",
+       "lv": "ти отговаряш"
+      },
+      {
+       "id": "answer.3",
+       "en": "he / she answers",
+       "lv": "той / тя отговаря"
+      },
+      {
+       "id": "answer.4",
+       "en": "we answer",
+       "lv": "ние отговаряме"
+      },
+      {
+       "id": "answer.5",
+       "en": "you answer",
+       "lv": "вие отговаряте"
+      },
+      {
+       "id": "answer.6",
+       "en": "they answer",
+       "lv": "те отговарят"
+      }
+     ]
+    },
+    {
+     "title": "*do sums*",
+     "id": "g-sums",
+     "items": [
+      {
+       "id": "sums.1",
+       "en": "I do sums",
+       "lv": "аз смятам"
+      },
+      {
+       "id": "sums.2",
+       "en": "you do sums",
+       "lv": "ти смяташ"
+      },
+      {
+       "id": "sums.3",
+       "en": "he / she does sums",
+       "lv": "той / тя смята"
+      },
+      {
+       "id": "sums.4",
+       "en": "we do sums",
+       "lv": "ние смятаме"
+      },
+      {
+       "id": "sums.5",
+       "en": "you do sums",
+       "lv": "вие смятате"
+      },
+      {
+       "id": "sums.6",
+       "en": "they do sums",
+       "lv": "те смятат"
+      }
+     ]
+    },
+    {
+     "title": "*draw*",
+     "id": "g-draw",
+     "items": [
+      {
+       "id": "draw.1",
+       "en": "I draw",
+       "lv": "аз рисувам"
+      },
+      {
+       "id": "draw.2",
+       "en": "you draw",
+       "lv": "ти рисуваш"
+      },
+      {
+       "id": "draw.3",
+       "en": "he / she draws",
+       "lv": "той / тя рисува"
+      },
+      {
+       "id": "draw.4",
+       "en": "we draw",
+       "lv": "ние рисуваме"
+      },
+      {
+       "id": "draw.5",
+       "en": "you draw",
+       "lv": "вие рисувате"
+      },
+      {
+       "id": "draw.6",
+       "en": "they draw",
+       "lv": "те рисуват"
+      }
+     ]
+    },
+    {
+     "title": "*do*",
+     "id": "g-do",
+     "items": [
+      {
+       "id": "do.1",
+       "en": "I do",
+       "lv": "аз правя"
+      },
+      {
+       "id": "do.2",
+       "en": "you do",
+       "lv": "ти правиш"
+      },
+      {
+       "id": "do.3",
+       "en": "he / she does",
+       "lv": "той / тя прави"
+      },
+      {
+       "id": "do.4",
+       "en": "we do",
+       "lv": "ние правим"
+      },
+      {
+       "id": "do.5",
+       "en": "you do",
+       "lv": "вие правите"
+      },
+      {
+       "id": "do.6",
+       "en": "they do",
+       "lv": "те правят"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ing",
+   "title": "Какво става точно сега?",
+   "groups": [
+    {
+     "title": "*play* с -ing",
+     "id": "g-ing",
+     "items": [
+      {
+       "id": "i.0",
+       "lv": "За това, което става в този момент, се казва *am*, *is* или *are* + глагол с -ing. На български това е същото сегашно време."
+      },
+      {
+       "id": "i.1",
+       "en": "I am playing",
+       "lv": "аз играя (сега)"
+      },
+      {
+       "id": "i.2",
+       "en": "you are playing",
+       "lv": "ти играеш (сега)"
+      },
+      {
+       "id": "i.3",
+       "en": "he / she is playing",
+       "lv": "той / тя играе (сега)"
+      },
+      {
+       "id": "i.4",
+       "en": "we are playing",
+       "lv": "ние играем (сега)"
+      },
+      {
+       "id": "i.5",
+       "en": "you are playing",
+       "lv": "вие играете (сега)"
+      },
+      {
+       "id": "i.6",
+       "en": "they are playing",
+       "lv": "те играят (сега)"
+      }
+     ]
+    },
+    {
+     "title": "Всички думи от урок 1 и урок 2 с -ing",
+     "items": [
+      {
+       "id": "i2.1",
+       "en": "coming, going, standing, singing",
+       "lv": "идвам, отивам, стоя, пея"
+      },
+      {
+       "id": "i2.2",
+       "en": "playing, working, asking, answering",
+       "lv": "играя, работя, питам, отговарям"
+      },
+      {
+       "id": "i2.3",
+       "en": "doing sums, drawing, doing",
+       "lv": "смятам, рисувам, правя"
+      },
+      {
+       "id": "i2.4",
+       "lv": "Нямото e в края на думата изпада пред -ing: *come* → *coming*. Но: *be* → *being*, *see* → *seeing*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pagatne",
+   "title": "Форми за минало време",
+   "groups": [
+    {
+     "title": "Неправилни",
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "В речника за неправилния глагол се дават три форми: основна форма, минало време и минало причастие. Те трябва да се научат заедно, но в първите уроци още не са нужни."
+      },
+      {
+       "id": "p.1",
+       "en": "come — came — come",
+       "lv": "идвам"
+      },
+      {
+       "id": "p.2",
+       "en": "go — went — gone",
+       "lv": "отивам"
+      },
+      {
+       "id": "p.3",
+       "en": "stand — stood — stood",
+       "lv": "стоя (прав)"
+      },
+      {
+       "id": "p.4",
+       "en": "sing — sang — sung",
+       "lv": "пея"
+      },
+      {
+       "id": "p.5",
+       "en": "draw — drew — drawn",
+       "lv": "рисувам"
+      },
+      {
+       "id": "p.6",
+       "en": "do — did — done",
+       "lv": "правя"
+      },
+      {
+       "id": "p.7",
+       "en": "be — was / were — been",
+       "lv": "съм"
+      }
+     ]
+    },
+    {
+     "title": "Правилни",
+     "items": [
+      {
+       "id": "p2.0",
+       "lv": "Правилният глагол в минало време получава -ed и двете форми за минало време са еднакви."
+      },
+      {
+       "id": "p2.1",
+       "en": "play — played — played",
+       "lv": "играя"
+      },
+      {
+       "id": "p2.2",
+       "en": "work — worked — worked",
+       "lv": "работя"
+      },
+      {
+       "id": "p2.3",
+       "en": "ask — asked — asked",
+       "lv": "питам"
+      },
+      {
+       "id": "p2.4",
+       "en": "answer — answered — answered",
+       "lv": "отговарям"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

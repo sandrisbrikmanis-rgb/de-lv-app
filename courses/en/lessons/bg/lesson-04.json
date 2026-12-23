@@ -1,0 +1,633 @@
+{
+ "id": "lesson4",
+ "title": "Урок 4",
+ "subtitle": "Пряко допълнение, take, go out и прилагателни",
+ "intro": "Четвърти урок: пряко допълнение, глаголите take и go out и прилагателни.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Диалози / изречения",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Paul comes and takes a pen.",
+       "lv": "Пол идва и взема химикалка."
+      },
+      {
+       "id": "d.2",
+       "en": "He shows the pen.",
+       "lv": "Той показва химикалката."
+      },
+      {
+       "id": "d.3",
+       "en": "He asks: “What is the pen like?”",
+       "lv": "Той пита: „Каква е химикалката?“"
+      },
+      {
+       "id": "d.4",
+       "en": "Helen answers: “The pen is black.”",
+       "lv": "Хелън отговаря: „Химикалката е черна.“"
+      },
+      {
+       "id": "d.5",
+       "en": "Is the pen white? No, the pen is not white; it is black.",
+       "lv": "Бяла ли е химикалката? Не, химикалката не е бяла, тя е черна."
+      },
+      {
+       "id": "d.6",
+       "en": "Mary comes and takes a pencil.",
+       "lv": "Мери идва и взема молив."
+      },
+      {
+       "id": "d.7",
+       "en": "She asks: “What is the pencil like?”",
+       "lv": "Тя пита: „Какъв е моливът?“"
+      },
+      {
+       "id": "d.8",
+       "en": "Helen answers: “The pencil is sharp.”",
+       "lv": "Хелън отговаря: „Моливът е остър.“"
+      },
+      {
+       "id": "d.9",
+       "en": "Is the pencil blunt? No, the pencil is not blunt; it is sharp.",
+       "lv": "Тъп ли е моливът? Не, моливът не е тъп, той е остър."
+      },
+      {
+       "id": "d.10",
+       "en": "What is the girl putting down? She is putting down the pencil.",
+       "lv": "Какво оставя момичето? То оставя молива."
+      },
+      {
+       "id": "d.11",
+       "en": "What are you taking? I am taking a knife.",
+       "lv": "Какво вземаш? Вземам нож."
+      },
+      {
+       "id": "d.12",
+       "en": "What is the knife like? The knife is sharp.",
+       "lv": "Какъв е ножът? Ножът е остър."
+      },
+      {
+       "id": "d.13",
+       "en": "Is the knife blunt? No, it is not blunt; it is sharp.",
+       "lv": "Тъп ли е ножът? Не, той не е тъп, той е остър."
+      },
+      {
+       "id": "d.14",
+       "en": "What are you putting down? I am putting down the knife, the pencil and the pen.",
+       "lv": "Какво оставяш? Оставям ножа, молива и химикалката."
+      },
+      {
+       "id": "d.15",
+       "en": "Then I go out and work.",
+       "lv": "После излизам и работя."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Думи",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "take",
+       "lv": "вземам",
+       "ipa": "тейк"
+      },
+      {
+       "id": "v.2",
+       "en": "he takes",
+       "lv": "той взема",
+       "ipa": "хи: тейкс"
+      },
+      {
+       "id": "v.3",
+       "en": "the pen",
+       "lv": "химикалка",
+       "ipa": "ðъ пен"
+      },
+      {
+       "id": "v.4",
+       "en": "a pen",
+       "lv": "химикалка",
+       "ipa": "ъ пен"
+      },
+      {
+       "id": "v.5",
+       "en": "show",
+       "lv": "показвам",
+       "ipa": "шоу"
+      },
+      {
+       "id": "v.6",
+       "en": "shows",
+       "lv": "показва",
+       "ipa": "шоуз"
+      },
+      {
+       "id": "v.7",
+       "en": "black",
+       "lv": "черен",
+       "ipa": "блæк"
+      },
+      {
+       "id": "v.8",
+       "en": "white",
+       "lv": "бял",
+       "ipa": "уайт"
+      },
+      {
+       "id": "v.9",
+       "en": "the pencil",
+       "lv": "молив",
+       "ipa": "ðъ ПЕНсл"
+      },
+      {
+       "id": "v.10",
+       "en": "a pencil",
+       "lv": "молив",
+       "ipa": "ъ ПЕНсл"
+      },
+      {
+       "id": "v.11",
+       "en": "blunt",
+       "lv": "тъп (за молив и нож)",
+       "ipa": "блант"
+      },
+      {
+       "id": "v.13",
+       "en": "put down",
+       "lv": "оставям",
+       "ipa": "пут даун"
+      },
+      {
+       "id": "v.14",
+       "en": "puts down",
+       "lv": "оставя",
+       "ipa": "путс даун"
+      },
+      {
+       "id": "v.15",
+       "en": "the girl",
+       "lv": "момиче",
+       "ipa": "ðъ гъ:л"
+      },
+      {
+       "id": "v.16",
+       "en": "the knife",
+       "lv": "нож",
+       "ipa": "ðъ найф"
+      },
+      {
+       "id": "v.17",
+       "en": "a knife",
+       "lv": "нож",
+       "ipa": "ъ найф"
+      },
+      {
+       "id": "v.18",
+       "en": "sharp",
+       "lv": "остър",
+       "ipa": "ша:п"
+      },
+      {
+       "id": "v.20",
+       "en": "then",
+       "lv": "после, след това",
+       "ipa": "ðън"
+      },
+      {
+       "id": "v.21",
+       "en": "outside",
+       "lv": "навън",
+       "ipa": "аутСАЙД"
+      },
+      {
+       "id": "v.22",
+       "en": "go out",
+       "lv": "излизам",
+       "ipa": "гоу аут"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Произношение",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Буквата k пред n в началото на думата не се произнася: *knife* (найф)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Буквата e в края на думата обикновено не се произнася, но гласната преди нея често звучи като името си в азбуката: *take* (тейк), *white* (уайт), *knife* (найф)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Буквите sh се произнасят като българското ш: *show* (шоу), *sharp* (ша:п)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Буквите ow може да звучат по два начина: *show* (шоу), но *down* (даун)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Граматика",
+   "groups": [
+    {
+     "title": "1. Пряко допълнение",
+     "id": "g-tp",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "На български при допълнение понякога се променя членът: моливът → молива. В английския език съществителното и членът не се променят. Допълнението се познава по мястото: то стои след глагола."
+      },
+      {
+       "id": "g1.2",
+       "en": "The pen is black.",
+       "lv": "Химикалката е черна."
+      },
+      {
+       "id": "g1.3",
+       "en": "Paul takes the pen.",
+       "lv": "Пол взема химикалката."
+      },
+      {
+       "id": "g1.4",
+       "en": "The girl puts down the knife.",
+       "lv": "Момичето оставя ножа."
+      }
+     ]
+    },
+    {
+     "title": "2. *take* — вземам",
+     "id": "g-take",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "След *he* и *she* се добавя -s. Пред -ing крайното e изпада: *take* → *taking*."
+      },
+      {
+       "id": "g2.1",
+       "en": "I take",
+       "lv": "аз вземам"
+      },
+      {
+       "id": "g2.2",
+       "en": "you take",
+       "lv": "ти вземаш"
+      },
+      {
+       "id": "g2.3",
+       "en": "he / she takes",
+       "lv": "той / тя взема"
+      },
+      {
+       "id": "g2.4",
+       "en": "we take",
+       "lv": "ние вземаме"
+      },
+      {
+       "id": "g2.5",
+       "en": "you take",
+       "lv": "вие вземате"
+      },
+      {
+       "id": "g2.6",
+       "en": "they take",
+       "lv": "те вземат"
+      },
+      {
+       "id": "g2.7",
+       "lv": "Когато разказваме как действията следват едно след друго, използваме тези форми: *Paul comes and takes a pen.* Когато питаме какво става точно сега, използваме -ing: *What are you taking?*"
+      }
+     ]
+    },
+    {
+     "title": "3. Местоимения",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "he",
+       "lv": "той (мъж или момче)"
+      },
+      {
+       "id": "g3.2",
+       "en": "she",
+       "lv": "тя (жена или момиче)"
+      },
+      {
+       "id": "g3.3",
+       "en": "it",
+       "lv": "то, той, тя (предмет)"
+      },
+      {
+       "id": "g3.4",
+       "en": "they",
+       "lv": "те (хора и предмети)"
+      },
+      {
+       "id": "g3.5",
+       "lv": "За един предмет се казва *it*, за няколко — *they*, и тази дума не може да се изпуска: *What is the book like? It is small.* — Каква е книгата? Тя е малка."
+      }
+     ]
+    },
+    {
+     "title": "4. *go out* — излизам",
+     "id": "g-goout",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Този глагол се състои от две думи. Променя се само първата: *goes out*."
+      },
+      {
+       "id": "g4.1",
+       "en": "I go out",
+       "lv": "аз излизам"
+      },
+      {
+       "id": "g4.2",
+       "en": "you go out",
+       "lv": "ти излизаш"
+      },
+      {
+       "id": "g4.3",
+       "en": "he / she goes out",
+       "lv": "той / тя излиза"
+      },
+      {
+       "id": "g4.4",
+       "en": "we go out",
+       "lv": "ние излизаме"
+      },
+      {
+       "id": "g4.5",
+       "en": "you go out",
+       "lv": "вие излизате"
+      },
+      {
+       "id": "g4.6",
+       "en": "they go out",
+       "lv": "те излизат"
+      },
+      {
+       "id": "g4.7",
+       "lv": "Така е и с *put down* — оставям. Може да се каже *put down the pencil* и *put the pencil down*. Пред -ing се пишат две t: *putting*."
+      }
+     ]
+    },
+    {
+     "title": "5. Прилагателни",
+     "id": "g-ipv",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "В английския език прилагателното не се променя нито по род, нито по число."
+      },
+      {
+       "id": "g5.2",
+       "en": "the pen is small",
+       "lv": "химикалката е малка"
+      },
+      {
+       "id": "g5.3",
+       "en": "the girl is small",
+       "lv": "момичето е малко"
+      },
+      {
+       "id": "g5.4",
+       "en": "the knife is small",
+       "lv": "ножът е малък"
+      },
+      {
+       "id": "g5.5",
+       "en": "the knives are small",
+       "lv": "ножовете са малки"
+      },
+      {
+       "id": "g5.6",
+       "lv": "Прилагателното не се променя и пред съществително: *a small book, small books* — малка книга, малки книги."
+      }
+     ]
+    },
+    {
+     "title": "6. Отрицание с *not*",
+     "id": "g-no",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "И с прилагателно *not* се поставя веднага след *is* или *are*."
+      },
+      {
+       "id": "g6.2",
+       "en": "The pen is not white.",
+       "lv": "Химикалката не е бяла."
+      },
+      {
+       "id": "g6.3",
+       "en": "The knife is not sharp.",
+       "lv": "Ножът не е остър."
+      }
+     ]
+    },
+    {
+     "title": "7. *What is … like?*",
+     "id": "g-like",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Въпросът „какъв е?“, „каква е?“ на английски е *What is … like?* Думата *like* стои в края: *What is the knife like?* — Какъв е ножът? В отговора *like* няма: *The knife is sharp.*"
+      }
+     ]
+    },
+    {
+     "title": "8. Малък — *small* и *little*",
+     "id": "g-little",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Умалителни окончания, както в българската дума „масичка“, в английския език се използват рядко. Обикновено пред съществителното се поставя *little* — малък: *a little table* — масичка, *a little girl* — малко момиче, момиченце."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Преведи",
+   "intro": "Кажи на английски. След това отговорът се вижда на картата.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Момичето взема химикалка.",
+       "en": "The girl is taking a pen.",
+       "also": [
+        "The girl takes a pen.",
+        "The girl is taking the pen.",
+        "The girl takes the pen."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Химикалката не е бяла, тя е черна.",
+       "en": "The pen is not white; it is black.",
+       "also": [
+        "The pen isn't white; it's black."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Пол взема молив.",
+       "en": "Paul is taking a pencil.",
+       "also": [
+        "Paul takes a pencil.",
+        "Paul is taking the pencil.",
+        "Paul takes the pencil."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Какъв е моливът?",
+       "en": "What is the pencil like?",
+       "also": [
+        "What's the pencil like?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Остър ли е моливът?",
+       "en": "Is the pencil sharp?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Взема ли той нож?",
+       "en": "Is he taking a knife?",
+       "also": [
+        "Is he taking the knife?",
+        "Does he take a knife?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Не, той взема молив.",
+       "en": "No, he is taking a pencil.",
+       "also": [
+        "No, he's taking a pencil.",
+        "No, he is taking the pencil.",
+        "No, he's taking the pencil."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Той оставя молива.",
+       "en": "He is putting down the pencil.",
+       "also": [
+        "He is putting the pencil down.",
+        "He's putting down the pencil.",
+        "He puts down the pencil.",
+        "He's putting the pencil down.",
+        "He puts the pencil down."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Тъп ли е ножът?",
+       "en": "Is the knife blunt?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Не, той е остър.",
+       "en": "No, it is sharp.",
+       "also": [
+        "No, it's sharp."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Какво прави момичето?",
+       "en": "What is the girl doing?",
+       "also": [
+        "What's the girl doing?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "То излиза и работи.",
+       "en": "She is going out and working.",
+       "also": [
+        "She's going out and working.",
+        "She goes out and works.",
+        "She goes outside and works."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Какво показва Хелън?",
+       "en": "What is Helen showing?",
+       "also": [
+        "What's Helen showing?",
+        "What does Helen show?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Хелън показва книга.",
+       "en": "Helen is showing a book.",
+       "also": [
+        "Helen shows a book.",
+        "Helen is showing the book.",
+        "Helen shows the book."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Каква е книгата?",
+       "en": "What is the book like?",
+       "also": [
+        "What's the book like?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Книгата е малка.",
+       "en": "The book is small."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,545 @@
+{
+ "id": "lesson2",
+ "title": "Урок 2",
+ "subtitle": "Диалози, думи, произношение, граматика и превод",
+ "intro": "Втори урок: диалози, думи, произношение, граматика и превод. Тук се повтарят и думите от урок 1.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Диалози / изречения",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Are you playing? No, I am not playing; I am working.",
+       "lv": "Играеш ли? Не, не играя, работя."
+      },
+      {
+       "id": "d.2",
+       "en": "Paul is not asking; he is working.",
+       "lv": "Пол не пита, той работи."
+      },
+      {
+       "id": "d.3",
+       "en": "Are you working? No, I am not working; I am singing.",
+       "lv": "Работиш ли? Не, не работя, пея."
+      },
+      {
+       "id": "d.4",
+       "en": "What is Paul doing? He is playing.",
+       "lv": "Какво прави Пол? Той играе."
+      },
+      {
+       "id": "d.5",
+       "en": "What is Mary doing? She is singing.",
+       "lv": "Какво прави Мери? Тя пее."
+      },
+      {
+       "id": "d.6",
+       "en": "Paul is playing, but Mary is singing.",
+       "lv": "Пол играе, а Мери пее."
+      },
+      {
+       "id": "d.7",
+       "en": "Are you singing? No, we are not singing; we are working.",
+       "lv": "Пеете ли вие? Не, ние не пеем, ние работим."
+      },
+      {
+       "id": "d.8",
+       "en": "What are Paul and Mary doing? They are asking. They are not answering.",
+       "lv": "Какво правят Пол и Мери? Те питат. Те не отговарят."
+      },
+      {
+       "id": "d.9",
+       "en": "Who is working? We are working. We are doing sums and drawing.",
+       "lv": "Кой работи? Ние работим. Ние смятаме и рисуваме."
+      },
+      {
+       "id": "d.10",
+       "en": "They are coming, asking, answering, working, playing, singing and going.",
+       "lv": "Те идват, питат, отговарят, работят, играят, пеят и отиват."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Думи",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "play",
+       "lv": "играя",
+       "ipa": "плей"
+      },
+      {
+       "id": "v.2",
+       "en": "no",
+       "lv": "не (като отговор)",
+       "ipa": "ноу"
+      },
+      {
+       "id": "v.3",
+       "en": "not",
+       "lv": "не (пред глагол)",
+       "ipa": "нот"
+      },
+      {
+       "id": "v.4",
+       "en": "work",
+       "lv": "работя",
+       "ipa": "уъ:к"
+      },
+      {
+       "id": "v.5",
+       "en": "ask",
+       "lv": "питам",
+       "ipa": "а:ск"
+      },
+      {
+       "id": "v.6",
+       "en": "what is he / she doing?",
+       "lv": "какво прави той / тя?",
+       "ipa": "уот из хи: / ши: ДУ:инг"
+      },
+      {
+       "id": "v.7",
+       "en": "what are they doing?",
+       "lv": "какво правят те?",
+       "ipa": "уот а: ðей ДУ:инг"
+      },
+      {
+       "id": "v.8",
+       "en": "but",
+       "lv": "но",
+       "ipa": "бат"
+      },
+      {
+       "id": "v.9",
+       "en": "answer",
+       "lv": "отговарям",
+       "ipa": "А:Нса"
+      },
+      {
+       "id": "v.10",
+       "en": "do sums",
+       "lv": "смятам",
+       "ipa": "ду: самз"
+      },
+      {
+       "id": "v.11",
+       "en": "draw",
+       "lv": "рисувам",
+       "ipa": "дро:"
+      },
+      {
+       "id": "v.12",
+       "en": "Mary",
+       "lv": "Мери",
+       "ipa": "МЕАри"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Произношение",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "В британското произношение буквата r в края на думата и пред съгласна не се чува: *work* (уъ:к), *answer* (А:Нса)."
+      },
+      {
+       "id": "i.2",
+       "lv": "В думата *answer* не се произнася и буквата w. Буквите wh в думата *what* се произнасят като w, което пишем с у: (уот)."
+      },
+      {
+       "id": "i.3",
+       "lv": "В думата *no* буквата o звучи като оу: (ноу). В думата *not* тя е кратко о: (нот)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Знакът ð в скобите е звучен съгласен звук. Произнася се с върха на езика до горните зъби, а въздухът минава свободно: *they* (ðей)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Граматика",
+   "groups": [
+    {
+     "title": "1. Окончанията -s и -ing",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "След *he* и *she* в обикновеното сегашно време има окончание -s: *plays*, *works*, *asks*, *answers*, *draws*. За това, което става сега, се казва *am*, *is* или *are* + -ing: *playing*, *working*, *asking*, *answering*, *drawing*, *doing*."
+      }
+     ]
+    },
+    {
+     "title": "*answer* — отговарям",
+     "id": "g-resp",
+     "items": [
+      {
+       "id": "g2.1",
+       "en": "I answer",
+       "lv": "аз отговарям"
+      },
+      {
+       "id": "g2.2",
+       "en": "you answer",
+       "lv": "ти отговаряш"
+      },
+      {
+       "id": "g2.3",
+       "en": "he / she answers",
+       "lv": "той / тя отговаря"
+      },
+      {
+       "id": "g2.4",
+       "en": "we answer",
+       "lv": "ние отговаряме"
+      },
+      {
+       "id": "g2.5",
+       "en": "you answer",
+       "lv": "вие отговаряте"
+      },
+      {
+       "id": "g2.6",
+       "en": "they answer",
+       "lv": "те отговарят"
+      }
+     ]
+    },
+    {
+     "title": "*work* — работя",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "I work",
+       "lv": "аз работя"
+      },
+      {
+       "id": "g3.2",
+       "en": "you work",
+       "lv": "ти работиш"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she works",
+       "lv": "той / тя работи"
+      },
+      {
+       "id": "g3.4",
+       "en": "we work",
+       "lv": "ние работим"
+      },
+      {
+       "id": "g3.5",
+       "en": "you work",
+       "lv": "вие работите"
+      },
+      {
+       "id": "g3.6",
+       "en": "they work",
+       "lv": "те работят"
+      }
+     ]
+    },
+    {
+     "title": "*do* — правя",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "След *he* и *she* се пише -es: *does*. Променя се и произношението: *do* (ду:), но *does* (даз)."
+      },
+      {
+       "id": "g4.1",
+       "en": "I do",
+       "lv": "аз правя"
+      },
+      {
+       "id": "g4.2",
+       "en": "you do",
+       "lv": "ти правиш"
+      },
+      {
+       "id": "g4.3",
+       "en": "he / she does",
+       "lv": "той / тя прави"
+      },
+      {
+       "id": "g4.4",
+       "en": "we do",
+       "lv": "ние правим"
+      },
+      {
+       "id": "g4.5",
+       "en": "you do",
+       "lv": "вие правите"
+      },
+      {
+       "id": "g4.6",
+       "en": "they do",
+       "lv": "те правят"
+      }
+     ]
+    },
+    {
+     "title": "*play* — играя",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "Това, което става сега, се казва с -ing: *I am playing.* Това, което става често или обикновено, се казва с формите от тази таблица: *I play.*"
+      },
+      {
+       "id": "g5.1",
+       "en": "I play",
+       "lv": "аз играя"
+      },
+      {
+       "id": "g5.2",
+       "en": "you play",
+       "lv": "ти играеш"
+      },
+      {
+       "id": "g5.3",
+       "en": "he / she plays",
+       "lv": "той / тя играе"
+      },
+      {
+       "id": "g5.4",
+       "en": "we play",
+       "lv": "ние играем"
+      },
+      {
+       "id": "g5.5",
+       "en": "you play",
+       "lv": "вие играете"
+      },
+      {
+       "id": "g5.6",
+       "en": "they play",
+       "lv": "те играят"
+      }
+     ]
+    },
+    {
+     "title": "2. Въпросителна дума",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Въпросителната дума, например *what* — какво? или *who* — кой?, стои в началото на изречението. След *what* идва *am*, *is* или *are*, после лицето и накрая думата с -ing."
+      },
+      {
+       "id": "g6.2",
+       "en": "What are you doing?",
+       "lv": "Какво правиш?"
+      },
+      {
+       "id": "g6.3",
+       "en": "What is he doing?",
+       "lv": "Какво прави той?"
+      },
+      {
+       "id": "g6.4",
+       "en": "What is she doing?",
+       "lv": "Какво прави тя?"
+      },
+      {
+       "id": "g6.5",
+       "en": "What are they doing?",
+       "lv": "Какво правят те?"
+      }
+     ]
+    },
+    {
+     "title": "3. Отрицание с *not*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Ако в изречението има *am*, *is* или *are*, думата *not* се поставя веднага след него."
+      },
+      {
+       "id": "g7.2",
+       "en": "He is not coming.",
+       "lv": "Той не идва."
+      },
+      {
+       "id": "g7.3",
+       "en": "They are not singing.",
+       "lv": "Те не пеят."
+      },
+      {
+       "id": "g7.4",
+       "lv": "В разговор се казва кратко: *I'm not*, *he isn't*, *they aren't*."
+      },
+      {
+       "id": "g7.5",
+       "lv": "В обикновеното сегашно време се казва *do not* (кратко *don't*), а след *he* и *she* — *does not* (кратко *doesn't*). Тогава глаголът е без -s."
+      },
+      {
+       "id": "g7.6",
+       "en": "I do not play.",
+       "lv": "Аз не играя (по принцип)."
+      },
+      {
+       "id": "g7.7",
+       "en": "He does not play.",
+       "lv": "Той не играе (по принцип)."
+      },
+      {
+       "id": "g7.8",
+       "lv": "На български и двете думи са „не“: *no* е отговор на въпрос, а *not* отрича глагола. В отговора често ги има и двете."
+      },
+      {
+       "id": "g7.9",
+       "en": "No, I am not playing.",
+       "lv": "Не, не играя."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Преведи",
+   "intro": "Кажи на английски какво става точно сега. След това отговорът се вижда на картата.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Кой пита?",
+       "en": "Who is asking?",
+       "also": [
+        "Who's asking?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Пол пита.",
+       "en": "Paul is asking."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Те питат.",
+       "en": "They are asking.",
+       "also": [
+        "They're asking."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Отговаря ли Пол?",
+       "en": "Is Paul answering?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Не, той не отговаря, той пита.",
+       "en": "No, he is not answering; he is asking.",
+       "also": [
+        "No, he isn't answering; he's asking.",
+        "No, he's not answering; he's asking."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Пеят ли Пол и Мери?",
+       "en": "Are Paul and Mary singing?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Не, те не пеят, те смятат.",
+       "en": "No, they are not singing; they are doing sums.",
+       "also": [
+        "No, they aren't singing; they're doing sums.",
+        "No, they're not singing; they're doing sums."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Какво правиш?",
+       "en": "What are you doing?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Аз стоя и пея.",
+       "en": "I am standing and singing.",
+       "also": [
+        "I'm standing and singing."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Рисувате ли вие?",
+       "en": "Are you drawing?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Да, ние рисуваме, а Мери играе.",
+       "en": "Yes, we are drawing, but Mary is playing.",
+       "also": [
+        "Yes, we're drawing, but Mary is playing."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Какво правите вие?",
+       "en": "What are you doing?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Ние идваме и отговаряме.",
+       "en": "We are coming and answering.",
+       "also": [
+        "We're coming and answering."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Кой отива?",
+       "en": "Who is going?",
+       "also": [
+        "Who's going?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Ние отиваме.",
+       "en": "We are going.",
+       "also": [
+        "We're going."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

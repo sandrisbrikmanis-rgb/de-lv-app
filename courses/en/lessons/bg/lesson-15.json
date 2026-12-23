@@ -1,0 +1,864 @@
+{
+ "id": "lesson15",
+ "title": "Урок 15",
+ "subtitle": "should, may, eat, плодове",
+ "intro": "Петнайсети урок: should (трябва, задължение), may (позволено ми е), eat (ям) и думи за плодове.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Текст / Четене",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I should not take the knife because I must not peel the apple.",
+       "lv": "Аз не трябва да вземам ножа, защото не ми е позволено да беля ябълката."
+      },
+      {
+       "id": "d.2",
+       "en": "You should not take the knife because you must not peel the apple.",
+       "lv": "Ти не трябва да вземаш ножа, защото не ти е позволено да белиш ябълката."
+      },
+      {
+       "id": "d.3",
+       "en": "He should not take the knife because he must not peel the apple.",
+       "lv": "Той не трябва да взема ножа, защото не му е позволено да бели ябълката."
+      },
+      {
+       "id": "d.4",
+       "en": "She should not take the knife because she must not peel the apple.",
+       "lv": "Тя не трябва да взема ножа, защото не ѝ е позволено да бели ябълката."
+      },
+      {
+       "id": "d.5",
+       "en": "The child should not take the knife because the child must not peel the apple.",
+       "lv": "Детето не трябва да взема ножа, защото не му е позволено да бели ябълката."
+      },
+      {
+       "id": "d.6",
+       "en": "We should not take the knife because we must not peel the apple.",
+       "lv": "Ние не трябва да вземаме ножа, защото не ни е позволено да белим ябълката."
+      },
+      {
+       "id": "d.7",
+       "en": "You should not take the knife because you must not peel the apple.",
+       "lv": "Вие не трябва да вземате ножа, защото не ви е позволено да белите ябълката."
+      },
+      {
+       "id": "d.8",
+       "en": "They should not take the knife because they must not peel the apple.",
+       "lv": "Те не трябва да вземат ножа, защото не им е позволено да белят ябълката."
+      },
+      {
+       "id": "d.9",
+       "en": "Fred, do you see the apples over there?",
+       "lv": "Фред, виждаш ли ябълките там?"
+      },
+      {
+       "id": "d.10",
+       "en": "May I take a knife?",
+       "lv": "Може ли да взема нож?"
+      },
+      {
+       "id": "d.11",
+       "en": "Yes, take a knife!",
+       "lv": "Да, вземи нож!"
+      },
+      {
+       "id": "d.12",
+       "en": "What is the boy doing?",
+       "lv": "Какво прави момчето?"
+      },
+      {
+       "id": "d.13",
+       "en": "He is taking a knife.",
+       "lv": "То взема нож."
+      },
+      {
+       "id": "d.14",
+       "en": "May Jack peel an apple?",
+       "lv": "Може ли Джак да обели една ябълка?"
+      },
+      {
+       "id": "d.15",
+       "en": "Yes, he may peel an apple.",
+       "lv": "Да, той може да обели една ябълка."
+      },
+      {
+       "id": "d.16",
+       "en": "May Carol and Robert also peel an apple and cut it in half?",
+       "lv": "Може ли и Карол и Робърт да обелят една ябълка и да я разрежат на две?"
+      },
+      {
+       "id": "d.17",
+       "en": "Yes, they may peel the apple and cut it in half.",
+       "lv": "Да, те могат да обелят ябълката и да я разрежат на две."
+      },
+      {
+       "id": "d.18",
+       "en": "What do the children like eating?",
+       "lv": "Какво обичат да ядат децата?"
+      },
+      {
+       "id": "d.19",
+       "en": "The children like eating apples, pears, plums and cherries.",
+       "lv": "Децата обичат да ядат ябълки, круши, сливи и череши."
+      },
+      {
+       "id": "d.20",
+       "en": "Eat the apple!",
+       "lv": "Изяж ябълката!"
+      },
+      {
+       "id": "d.21",
+       "en": "What is Lucy doing?",
+       "lv": "Какво прави Луси?"
+      },
+      {
+       "id": "d.22",
+       "en": "She is eating the apple.",
+       "lv": "Тя яде ябълката."
+      },
+      {
+       "id": "d.23",
+       "en": "Mrs Miller, please eat an apple too!",
+       "lv": "Госпожо Милър, моля, изяжте и Вие една ябълка!"
+      },
+      {
+       "id": "d.24",
+       "en": "Mum, may we eat these pears?",
+       "lv": "Мамо, може ли да ядем от тези круши?"
+      },
+      {
+       "id": "d.25",
+       "en": "No, children, you should not eat these pears; they are not ripe, they are unripe.",
+       "lv": "Не, деца, не трябва да ядете тези круши; те не са узрели, те са зелени."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Думи",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "should",
+       "lv": "трябва, длъжен съм",
+       "ipa": "шуд"
+      },
+      {
+       "id": "v.2",
+       "en": "I should",
+       "lv": "аз трябва да",
+       "ipa": "ай шуд"
+      },
+      {
+       "id": "v.3",
+       "en": "you should",
+       "lv": "ти трябва да",
+       "ipa": "йу: шуд"
+      },
+      {
+       "id": "v.4",
+       "en": "he should",
+       "lv": "той трябва да",
+       "ipa": "хи: шуд"
+      },
+      {
+       "id": "v.5",
+       "en": "she should",
+       "lv": "тя трябва да",
+       "ipa": "ши: шуд"
+      },
+      {
+       "id": "v.6",
+       "en": "we should",
+       "lv": "ние трябва да",
+       "ipa": "уи: шуд"
+      },
+      {
+       "id": "v.7",
+       "en": "you should",
+       "lv": "вие трябва да",
+       "ipa": "йу: шуд"
+      },
+      {
+       "id": "v.8",
+       "en": "they should",
+       "lv": "те трябва (длъжни са)",
+       "ipa": "ðей шуд"
+      },
+      {
+       "id": "v.9",
+       "en": "may",
+       "lv": "може, позволено ми е",
+       "ipa": "мей"
+      },
+      {
+       "id": "v.10",
+       "en": "I may",
+       "lv": "аз мога (позволено ми е)",
+       "ipa": "ай мей"
+      },
+      {
+       "id": "v.11",
+       "en": "you may",
+       "lv": "ти можеш (позволено ти е)",
+       "ipa": "йу: мей"
+      },
+      {
+       "id": "v.12",
+       "en": "he may",
+       "lv": "той може (позволено му е)",
+       "ipa": "хи: мей"
+      },
+      {
+       "id": "v.13",
+       "en": "she may",
+       "lv": "тя може (позволено ѝ е)",
+       "ipa": "ши: мей"
+      },
+      {
+       "id": "v.14",
+       "en": "we may",
+       "lv": "ние можем (позволено ни е)",
+       "ipa": "уи: мей"
+      },
+      {
+       "id": "v.15",
+       "en": "you may",
+       "lv": "вие можете (позволено ви е)",
+       "ipa": "йу: мей"
+      },
+      {
+       "id": "v.16",
+       "en": "they may",
+       "lv": "те могат (позволено им е)",
+       "ipa": "ðей мей"
+      },
+      {
+       "id": "v.43",
+       "en": "must not",
+       "lv": "не бива, не е позволено",
+       "ipa": "маст нот"
+      },
+      {
+       "id": "v.17",
+       "en": "not",
+       "lv": "не (пред глагол)",
+       "ipa": "нот"
+      },
+      {
+       "id": "v.18",
+       "en": "the knife",
+       "lv": "нож",
+       "ipa": "ðъ найф"
+      },
+      {
+       "id": "v.19",
+       "en": "the apple",
+       "lv": "ябълка",
+       "ipa": "ðи: æпл"
+      },
+      {
+       "id": "v.20",
+       "en": "the apples",
+       "lv": "ябълки",
+       "ipa": "ðи: æплз"
+      },
+      {
+       "id": "v.21",
+       "en": "peel",
+       "lv": "беля",
+       "ipa": "пи:л"
+      },
+      {
+       "id": "v.22",
+       "en": "cut in half",
+       "lv": "разрязвам на две",
+       "ipa": "кат ин ха:ф"
+      },
+      {
+       "id": "v.23",
+       "en": "the pear",
+       "lv": "круша",
+       "ipa": "ðъ пеа"
+      },
+      {
+       "id": "v.24",
+       "en": "the pears",
+       "lv": "круши",
+       "ipa": "ðъ пеаз"
+      },
+      {
+       "id": "v.25",
+       "en": "the plum",
+       "lv": "слива",
+       "ipa": "ðъ плам"
+      },
+      {
+       "id": "v.26",
+       "en": "the plums",
+       "lv": "сливи",
+       "ipa": "ðъ пламз"
+      },
+      {
+       "id": "v.27",
+       "en": "the cherry",
+       "lv": "череша",
+       "ipa": "ðъ ЧЕри"
+      },
+      {
+       "id": "v.28",
+       "en": "the cherries",
+       "lv": "череши",
+       "ipa": "ðъ ЧЕриз"
+      },
+      {
+       "id": "v.29",
+       "en": "I like eating",
+       "lv": "обичам да ям",
+       "ipa": "ай лайк И:Тинг"
+      },
+      {
+       "id": "v.30",
+       "en": "ripe",
+       "lv": "узрял, узряла",
+       "ipa": "райп"
+      },
+      {
+       "id": "v.31",
+       "en": "unripe, not ripe",
+       "lv": "неузрял, неузряла",
+       "ipa": "анРАЙП, нот райп"
+      },
+      {
+       "id": "v.32",
+       "en": "take",
+       "lv": "вземам",
+       "ipa": "тейк"
+      },
+      {
+       "id": "v.33",
+       "en": "I take",
+       "lv": "аз вземам",
+       "ipa": "ай тейк"
+      },
+      {
+       "id": "v.34",
+       "en": "you take",
+       "lv": "ти вземаш",
+       "ipa": "йу: тейк"
+      },
+      {
+       "id": "v.35",
+       "en": "he takes",
+       "lv": "той взема",
+       "ipa": "хи: тейкс"
+      },
+      {
+       "id": "v.36",
+       "en": "eat",
+       "lv": "ям",
+       "ipa": "и:т"
+      },
+      {
+       "id": "v.37",
+       "en": "I eat",
+       "lv": "аз ям",
+       "ipa": "ай и:т"
+      },
+      {
+       "id": "v.38",
+       "en": "you eat",
+       "lv": "ти ядеш",
+       "ipa": "йу: и:т"
+      },
+      {
+       "id": "v.39",
+       "en": "he eats",
+       "lv": "той яде",
+       "ipa": "хи: и:тс"
+      },
+      {
+       "id": "v.40",
+       "en": "we eat",
+       "lv": "ние ядем",
+       "ipa": "уи: и:т"
+      },
+      {
+       "id": "v.41",
+       "en": "you eat",
+       "lv": "вие ядете",
+       "ipa": "йу: и:т"
+      },
+      {
+       "id": "v.42",
+       "en": "they eat",
+       "lv": "те ядат",
+       "ipa": "ðей и:т"
+      },
+      {
+       "id": "v.44",
+       "en": "taste",
+       "lv": "имам вкус (за вкуса на храна)",
+       "ipa": "тейст"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Граматика",
+   "groups": [
+    {
+     "title": "*should* — трябва (задължение)",
+     "id": "g-should",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "*should* + основната форма на глагола означава „трябва“ в смисъл на задължение или съвет: така се прави, защото е прилично или правилно. На български често казваме и „би трябвало“."
+      },
+      {
+       "id": "g1.2",
+       "lv": "След *should* няма *to*: *You should eat.* — Трябва да ядеш."
+      }
+     ]
+    },
+    {
+     "title": "Сравнение",
+     "id": "g-salid",
+     "items": [
+      {
+       "id": "g2.1",
+       "en": "have to",
+       "lv": "трябва по необходимост"
+      },
+      {
+       "id": "g2.2",
+       "en": "should",
+       "lv": "трябва в смисъл на задължение"
+      },
+      {
+       "id": "g2.3",
+       "en": "I have to study.",
+       "lv": "Трябва да уча, защото това е необходимо."
+      },
+      {
+       "id": "g2.4",
+       "en": "I should study.",
+       "lv": "Трябва да уча, защото това е мое задължение."
+      }
+     ]
+    },
+    {
+     "title": "Форми на *should*",
+     "id": "g-shouldf",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "*should* е еднакъв за всички лица. След *he* и *she* няма окончание -s."
+      },
+      {
+       "id": "g3.1",
+       "en": "I should",
+       "lv": "аз трябва (длъжен съм)"
+      },
+      {
+       "id": "g3.2",
+       "en": "you should",
+       "lv": "ти трябва (длъжен си)"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she should",
+       "lv": "той / тя трябва (длъжен / длъжна е)"
+      },
+      {
+       "id": "g3.4",
+       "en": "we should",
+       "lv": "ние трябва (длъжни сме)"
+      },
+      {
+       "id": "g3.5",
+       "en": "you should",
+       "lv": "вие трябва (длъжни сте)"
+      },
+      {
+       "id": "g3.6",
+       "en": "they should",
+       "lv": "те трябва (длъжни са)"
+      },
+      {
+       "id": "g3.7",
+       "lv": "При отрицание се добавя *not*, при въпрос *should* се поставя отпред. *do* не е нужно: *You should not eat.* — Не трябва да ядеш. *Should I eat?* — Трябва ли да ям?"
+      }
+     ]
+    },
+    {
+     "title": "*may* — може, позволено ми е",
+     "id": "g-may",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "И *may* е еднакъв за всички лица и след него няма *to*. В разговор често се казва и *can*: *Can I eat?* — Може ли да ям? *may* звучи по-учтиво."
+      },
+      {
+       "id": "g4.1",
+       "en": "I may",
+       "lv": "аз мога (позволено ми е)"
+      },
+      {
+       "id": "g4.2",
+       "en": "you may",
+       "lv": "ти можеш (позволено ти е)"
+      },
+      {
+       "id": "g4.3",
+       "en": "he / she may",
+       "lv": "той / тя може"
+      },
+      {
+       "id": "g4.4",
+       "en": "we may",
+       "lv": "ние можем (позволено ни е)"
+      },
+      {
+       "id": "g4.5",
+       "en": "you may",
+       "lv": "вие можете (позволено ви е)"
+      },
+      {
+       "id": "g4.6",
+       "en": "they may",
+       "lv": "те могат (позволено им е)"
+      }
+     ]
+    },
+    {
+     "title": "Не бива — *must not*",
+     "id": "g-mustnot",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "„Не бива“, „забранено е“ на английски е *must not*. В разговор често се казва и *can't*. *may not* също е правилно, но може да се разбере като „може би не“."
+      },
+      {
+       "id": "g5.2",
+       "en": "You must not eat the cherries.",
+       "lv": "Не бива да ядеш черешите (забранено е)."
+      },
+      {
+       "id": "g5.3",
+       "en": "You should not eat the cherries.",
+       "lv": "Не трябва да ядеш черешите (не е добре)."
+      },
+      {
+       "id": "g5.4",
+       "en": "You do not have to eat the cherries.",
+       "lv": "Не е нужно да ядеш черешите (можеш и да не ги ядеш)."
+      }
+     ]
+    },
+    {
+     "title": "*eat* — ям",
+     "id": "g-eat",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "*eat* е обикновен глагол: след *he* и *she* се добавя -s."
+      },
+      {
+       "id": "g6.1",
+       "en": "I eat",
+       "lv": "аз ям"
+      },
+      {
+       "id": "g6.2",
+       "en": "you eat",
+       "lv": "ти ядеш"
+      },
+      {
+       "id": "g6.3",
+       "en": "he / she eats",
+       "lv": "той / тя яде"
+      },
+      {
+       "id": "g6.4",
+       "en": "we eat",
+       "lv": "ние ядем"
+      },
+      {
+       "id": "g6.5",
+       "en": "you eat",
+       "lv": "вие ядете"
+      },
+      {
+       "id": "g6.6",
+       "en": "they eat",
+       "lv": "те ядат"
+      }
+     ]
+    },
+    {
+     "title": "Обичам да …",
+     "id": "g-like",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "За „обичам да“ на английски се казва *like* + глагол с -ing. Може да се каже и *like to eat*."
+      },
+      {
+       "id": "g7.2",
+       "en": "I like eating cherries.",
+       "lv": "Обичам да ям череши."
+      },
+      {
+       "id": "g7.3",
+       "en": "The children like eating pears.",
+       "lv": "Децата обичат да ядат круши."
+      }
+     ]
+    },
+    {
+     "title": "*cut in half*",
+     "id": "g-half",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "„Разрязвам на две“ на английски е *cut in half*. Това, което режем, се поставя веднага след *cut*. Ако не назоваваме ябълката отново, казваме *it*: *cut it in half*."
+      },
+      {
+       "id": "g8.2",
+       "en": "I cut the apple in half.",
+       "lv": "Разрязвам ябълката на две."
+      },
+      {
+       "id": "g8.3",
+       "en": "I may cut it in half.",
+       "lv": "Позволено ми е да я разрежа на две."
+      }
+     ]
+    },
+    {
+     "title": "*some* и *any*",
+     "id": "g-some",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Няколко, малко — в твърдение *some*, във въпрос и отрицание обикновено *any*."
+      },
+      {
+       "id": "g9.2",
+       "en": "There are some pears here.",
+       "lv": "Тук има няколко круши."
+      },
+      {
+       "id": "g9.3",
+       "en": "Are there any plums here?",
+       "lv": "Има ли тук сливи?"
+      },
+      {
+       "id": "g9.4",
+       "en": "There are not any cherries here.",
+       "lv": "Тук няма череши."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Произношение",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "В думата *should* буквата l не се произнася: *should* (шуд)."
+      },
+      {
+       "id": "i.2",
+       "lv": "В началото на думата kn се произнася като н: *knife* (найф)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Буквите ea може да звучат различно: *eat* (и:т), но *pear* (пеа)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Буквите ch обикновено звучат като българското ч: *cherry* (ЧЕри)."
+      },
+      {
+       "id": "i.5",
+       "lv": "В думата *half* буквата l не се произнася: *half* (ха:ф)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Преведи",
+   "intro": "Кажи на английски. След това отговорът се вижда на картата.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Кой е здрав, кой може да работи?",
+       "en": "Who is healthy and who may work?",
+       "also": [
+        "Who is healthy and who can work?",
+        "Who is healthy, who may work?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Франк е здрав, той може да работи.",
+       "en": "Frank is healthy; he may work.",
+       "also": [
+        "Frank is healthy; he can work.",
+        "Frank is healthy, he may work."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Може ли дядо да работи?",
+       "en": "May Grandfather work?",
+       "also": [
+        "Can Grandfather work?",
+        "May the grandfather work?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Не, дядо не бива да работи, защото е болен.",
+       "en": "No, Grandfather must not work because he is ill.",
+       "also": [
+        "No, Grandfather mustn't work because he's ill.",
+        "No, Grandfather may not work because he is ill.",
+        "No, the grandfather must not work because he is ill.",
+        "No, Grandfather can't work because he's ill.",
+        "No, Grandfather cannot work because he is ill."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Мамо, може ли да ям от сливите?",
+       "en": "Mum, may I eat the plums?",
+       "also": [
+        "Mum, can I eat the plums?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Не, не трябва да ядеш сливите, те са неузрели.",
+       "en": "No, you should not eat the plums; they are unripe.",
+       "also": [
+        "No, you shouldn't eat the plums; they're unripe.",
+        "No, you should not eat the plums; they are not ripe."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Ябълка или круша ядеш?",
+       "en": "Are you eating an apple or a pear?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Ям круша.",
+       "en": "I am eating a pear.",
+       "also": [
+        "I'm eating a pear."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Каква е на вкус крушата?",
+       "en": "How does the pear taste?",
+       "also": [
+        "What does the pear taste like?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Крушата е много вкусна.",
+       "en": "The pear tastes very good."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Кой трябва да учи?",
+       "en": "Who has to study?",
+       "also": [
+        "Who must study?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Ученикът трябва да учи.",
+       "en": "The pupil has to study.",
+       "also": [
+        "The pupil must study."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Иска ли той да напредва?",
+       "en": "Does he want to make progress?",
+       "also": [
+        "Does he want to get ahead?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Да, той иска да напредва.",
+       "en": "Yes, he wants to make progress.",
+       "also": [
+        "Yes, he wants to get ahead."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Може ли детето да вземе ножа?",
+       "en": "May the child take the knife?",
+       "also": [
+        "Can the child take the knife?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Детето не трябва да взема ножа, защото ножът е остър.",
+       "en": "The child should not take the knife because the knife is sharp.",
+       "also": [
+        "The child shouldn't take the knife because the knife is sharp."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "d.1": {
+  "en": "Who is doing math and drawing? We are doing math and drawing."
+ },
+ "d.6": {
+  "en": "What is there? There is a notebook there."
+ },
+ "d.10": {
+  "en": "What is the notebook like? The notebook is thin."
+ },
+ "v.2": {
+  "ipa": "уат"
+ },
+ "v.3": {
+  "ipa": "хир"
+ },
+ "v.4": {
+  "ipa": "ðер"
+ },
+ "v.9": {
+  "ipa": "ðер из"
+ },
+ "v.10": {
+  "ipa": "из ðер ъ бук хир"
+ },
+ "v.15": {
+  "ipa": "ðъ ПИКчър"
+ },
+ "v.16": {
+  "ipa": "ъ ПИКчър"
+ },
+ "v.17": {
+  "ipa": "ðъ бо:рд"
+ },
+ "v.18": {
+  "ipa": "ъ бо:рд"
+ },
+ "v.19": {
+  "ipa": "уат из ит лайк"
+ },
+ "v.22": {
+  "en": "the notebook",
+  "ipa": "ðъ НОУТбук"
+ },
+ "v.23": {
+  "en": "a notebook",
+  "ipa": "ъ НОУТбук"
+ },
+ "i.1": {
+  "lv": "Буквите th имат два звука. И в двата случая върхът на езика е до горните зъби. Без глас, в скобите θ: *thick* (θик), *thin* (θин). С глас, в скобите ð: *the* (ðъ), *there* (ðер)."
+ },
+ "i.2": {
+  "lv": "Буквата h в началото на думата обикновено се произнася: *here* (хир), *hang* (хæнг). В думата *who* не се произнася буквата w: (ху:)."
+ },
+ "i.4": {
+  "lv": "Буквата r в американското произношение се чува винаги: *here* (хир), *board* (бо:рд), *there is* (ðер из)."
+ },
+ "g2.5": {
+  "en": "an eraser — some erasers",
+  "lv": "*an* се използва пред гласна: гума — няколко гуми"
+ },
+ "t.1": {
+  "en": "Are you doing math?"
+ },
+ "t.2": {
+  "en": "No, I am not doing math; I am drawing.",
+  "also": [
+   "No, I'm not doing math; I'm drawing."
+  ]
+ },
+ "t.10": {
+  "en": "The notebook is thin."
+ },
+ "t.15": {
+  "en": "Is there a notebook there?"
+ },
+ "t.16": {
+  "en": "Yes, there is a notebook there.",
+  "also": [
+   "Yes, there's a notebook there."
+  ]
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "d.1": {
+  "en": "The boy has a shovel."
+ },
+ "d.4": {
+  "en": "He is digging the hole with the shovel."
+ },
+ "d.10": {
+  "en": "The janitor has a broom."
+ },
+ "d.13": {
+  "en": "The janitor has a cloth."
+ },
+ "d.15": {
+  "en": "Who is helping the janitor?"
+ },
+ "d.16": {
+  "en": "The sister is helping the janitor."
+ },
+ "d.17": {
+  "en": "The janitor is thanking the sister."
+ },
+ "v.1": {
+  "en": "the shovel",
+  "ipa": "ðъ ШАвъл"
+ },
+ "v.4": {
+  "ipa": "уат … уиð"
+ },
+ "v.10": {
+  "en": "the janitor",
+  "ipa": "ðъ ДЖÆнидър"
+ },
+ "v.11": {
+  "en": "the janitor",
+  "ipa": "ðъ ДЖÆнидър"
+ },
+ "v.14": {
+  "ipa": "ðъ фло:р"
+ },
+ "v.15": {
+  "ipa": "ðъ кло:θ"
+ },
+ "v.26": {
+  "ipa": "ðъ БРАÐър"
+ },
+ "v.27": {
+  "ipa": "ðъ СИСтър"
+ },
+ "g1.1": {
+  "lv": "Предлогът *with* означава „с“. Съществителното след него не се променя: *with the shovel* — с лопатата, *with the hands* — с ръцете."
+ },
+ "g3.1": {
+  "lv": "След *speak* вместо българското „с“ обикновено се казва *to*. В САЩ често се казва и *speak with*."
+ },
+ "g4.1": {
+  "en": "with the shovel"
+ },
+ "i.1": {
+  "lv": "Буквите th може да звучат по два начина. С глас: *with* (уиð), *brother* (БРАÐър). Без глас: *throw* (θроу), *thank* (θæнк)."
+ },
+ "i.2": {
+  "lv": "В началото на думата wh обикновено се произнася като w, което пишем с у: *what* (уат), но *who* се произнася (ху:)."
+ },
+ "u.2": {
+  "en": "What does the farmer see? (the broom, the shovel, the garden) → The farmer sees the broom, the shovel, the garden. → The farmer sees the brooms, the shovels, the gardens."
+ },
+ "u.4": {
+  "en": "What is the farmer working with? (the shovel, this ax, that saw) → The farmer is working with the shovel, with this ax, with that saw. → The farmer is working with the shovels, with these axes, with those saws."
+ },
+ "t.16": {
+  "en": "What are you holding the shovel with?"
+ },
+ "t.17": {
+  "en": "I am holding the shovel with my hand.",
+  "also": [
+   "I'm holding the shovel with my hand."
+  ]
+ }
+}
