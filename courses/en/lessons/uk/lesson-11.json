@@ -1,0 +1,837 @@
+{
+ "id": "lesson11",
+ "title": "Урок 11",
+ "subtitle": "have, not any / no, належність і складні іменники",
+ "intro": "Одинадцятий урок: have, заперечення з not any та no, вираження належності, складні іменники та порядок слів із because.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Діалоги / речення",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I have a brother.",
+       "lv": "У мене є брат."
+      },
+      {
+       "id": "d.2",
+       "en": "You have a brother.",
+       "lv": "У тебе є брат."
+      },
+      {
+       "id": "d.3",
+       "en": "He has a brother.",
+       "lv": "У нього є брат."
+      },
+      {
+       "id": "d.4",
+       "en": "She has a brother.",
+       "lv": "У неї є брат."
+      },
+      {
+       "id": "d.5",
+       "en": "The child has a brother.",
+       "lv": "У дитини є брат."
+      },
+      {
+       "id": "d.6",
+       "en": "We have a brother.",
+       "lv": "У нас є брат."
+      },
+      {
+       "id": "d.7",
+       "en": "You have a brother.",
+       "lv": "У вас є брат."
+      },
+      {
+       "id": "d.8",
+       "en": "They have a brother.",
+       "lv": "У них є брат."
+      },
+      {
+       "id": "d.9",
+       "en": "I do not have any brothers.",
+       "lv": "У мене немає жодного брата."
+      },
+      {
+       "id": "d.10",
+       "en": "You do not have any brothers.",
+       "lv": "У тебе немає жодного брата."
+      },
+      {
+       "id": "d.11",
+       "en": "He does not have any brothers.",
+       "lv": "У нього немає жодного брата."
+      },
+      {
+       "id": "d.12",
+       "en": "She does not have any brothers.",
+       "lv": "У неї немає жодного брата."
+      },
+      {
+       "id": "d.13",
+       "en": "The child does not have any brothers.",
+       "lv": "У дитини немає жодного брата."
+      },
+      {
+       "id": "d.14",
+       "en": "We do not have any brothers.",
+       "lv": "У нас немає жодного брата."
+      },
+      {
+       "id": "d.15",
+       "en": "You do not have any brothers.",
+       "lv": "У вас немає жодного брата."
+      },
+      {
+       "id": "d.16",
+       "en": "They do not have any brothers.",
+       "lv": "У них немає жодного брата."
+      },
+      {
+       "id": "d.17",
+       "en": "I have a room.",
+       "lv": "У мене є кімната."
+      },
+      {
+       "id": "d.18",
+       "en": "The room is not big, but it is bright and warm.",
+       "lv": "Кімната не велика, але вона світла й тепла."
+      },
+      {
+       "id": "d.19",
+       "en": "The room has a window.",
+       "lv": "У кімнаті є вікно."
+      },
+      {
+       "id": "d.20",
+       "en": "The window is wide.",
+       "lv": "Вікно широке."
+      },
+      {
+       "id": "d.21",
+       "en": "You have a desk.",
+       "lv": "У тебе є письмовий стіл."
+      },
+      {
+       "id": "d.22",
+       "en": "There are three books there.",
+       "lv": "Там лежать три книжки."
+      },
+      {
+       "id": "d.23",
+       "en": "Anna has a pen, a pencil and a rubber.",
+       "lv": "В Анни є ручка, олівець і гумка."
+      },
+      {
+       "id": "d.24",
+       "en": "Anna is writing and asks, “Frank, are you writing too?”",
+       "lv": "Анна пише й питає: «Френку, ти теж пишеш?»"
+      },
+      {
+       "id": "d.25",
+       "en": "Frank answers, “I cannot write. I do not have an exercise book, a pencil or a rubber.”",
+       "lv": "Френк відповідає: «Я не можу писати. У мене немає ні зошита, ні олівця, ні гумки»."
+      },
+      {
+       "id": "d.26",
+       "en": "Anna says, “Take this exercise book and this pencil. We will work together.”",
+       "lv": "Анна каже: «Візьми цей зошит і цей олівець. Ми працюватимемо разом»."
+      },
+      {
+       "id": "d.27",
+       "en": "Anna and Frank often work together.",
+       "lv": "Анна і Френк часто працюють разом."
+      },
+      {
+       "id": "d.28",
+       "en": "They are friends.",
+       "lv": "Вони друзі."
+      },
+      {
+       "id": "d.29",
+       "en": "What do you have? I have a wardrobe, a table and two chairs.",
+       "lv": "Що в тебе є? У мене є шафа, стіл і два стільці."
+      },
+      {
+       "id": "d.30",
+       "en": "What do you have? We have a table lamp, a bookshelf and a map.",
+       "lv": "Що у вас є? У нас є настільна лампа, книжкова полиця й географічна карта."
+      },
+      {
+       "id": "d.31",
+       "en": "Who is happy?",
+       "lv": "Хто щасливий?"
+      },
+      {
+       "id": "d.32",
+       "en": "I am happy because I have a father and a mother.",
+       "lv": "Я щасливий, бо в мене є батько й мати."
+      },
+      {
+       "id": "d.33",
+       "en": "We are happy because we have brothers and sisters.",
+       "lv": "Ми щасливі, бо в нас є брати й сестри."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Слова",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "I have",
+       "lv": "у мене є",
+       "ipa": "ай гæв"
+      },
+      {
+       "id": "v.2",
+       "en": "you have",
+       "lv": "у тебе є",
+       "ipa": "йу: гæв"
+      },
+      {
+       "id": "v.3",
+       "en": "he has",
+       "lv": "у нього є",
+       "ipa": "гі: гæз"
+      },
+      {
+       "id": "v.4",
+       "en": "we have",
+       "lv": "у нас є",
+       "ipa": "уі: гæв"
+      },
+      {
+       "id": "v.5",
+       "en": "you have",
+       "lv": "у вас є",
+       "ipa": "йу: гæв"
+      },
+      {
+       "id": "v.6",
+       "en": "they have",
+       "lv": "у них є",
+       "ipa": "ðей гæв"
+      },
+      {
+       "id": "v.7",
+       "en": "the brother",
+       "lv": "брат",
+       "ipa": "ðе БРАÐа"
+      },
+      {
+       "id": "v.8",
+       "en": "the brothers",
+       "lv": "брати",
+       "ipa": "ðе БРАÐаз"
+      },
+      {
+       "id": "v.9",
+       "en": "the room",
+       "lv": "кімната",
+       "ipa": "ðе ру:м"
+      },
+      {
+       "id": "v.10",
+       "en": "is not",
+       "lv": "не є",
+       "ipa": "из нот"
+      },
+      {
+       "id": "v.11",
+       "en": "big",
+       "lv": "великий",
+       "ipa": "биґ"
+      },
+      {
+       "id": "v.12",
+       "en": "bright",
+       "lv": "світлий",
+       "ipa": "брайт"
+      },
+      {
+       "id": "v.13",
+       "en": "warm",
+       "lv": "теплий",
+       "ipa": "уо:м"
+      },
+      {
+       "id": "v.14",
+       "en": "wide",
+       "lv": "широкий",
+       "ipa": "уайд"
+      },
+      {
+       "id": "v.15",
+       "en": "the desk",
+       "lv": "письмовий стіл",
+       "ipa": "ðе деск"
+      },
+      {
+       "id": "v.16",
+       "en": "there",
+       "lv": "там",
+       "ipa": "ðеа"
+      },
+      {
+       "id": "v.17",
+       "en": "not any",
+       "lv": "жоден, жодна",
+       "ipa": "нот ЕНі"
+      },
+      {
+       "id": "v.18",
+       "en": "together",
+       "lv": "разом",
+       "ipa": "теҐЕÐа"
+      },
+      {
+       "id": "v.19",
+       "en": "often",
+       "lv": "часто",
+       "ipa": "ОФен"
+      },
+      {
+       "id": "v.20",
+       "en": "the friend",
+       "lv": "друг",
+       "ipa": "ðе френд"
+      },
+      {
+       "id": "v.21",
+       "en": "the friends",
+       "lv": "друзі",
+       "ipa": "ðе френдз"
+      },
+      {
+       "id": "v.22",
+       "en": "the wardrobe",
+       "lv": "шафа",
+       "ipa": "ðе УО:дроуб"
+      },
+      {
+       "id": "v.23",
+       "en": "the chair",
+       "lv": "стілець",
+       "ipa": "ðе чеа"
+      },
+      {
+       "id": "v.24",
+       "en": "the chairs",
+       "lv": "стільці",
+       "ipa": "ðе чеаз"
+      },
+      {
+       "id": "v.25",
+       "en": "the table lamp",
+       "lv": "настільна лампа",
+       "ipa": "ðе ТЕЙБл лæмп"
+      },
+      {
+       "id": "v.26",
+       "en": "the bookshelf",
+       "lv": "книжкова полиця",
+       "ipa": "ðе БУКшелф"
+      },
+      {
+       "id": "v.27",
+       "en": "the map",
+       "lv": "географічна карта",
+       "ipa": "ðе мæп"
+      },
+      {
+       "id": "v.28",
+       "en": "the rubber",
+       "lv": "гумка",
+       "ipa": "ðе РАБа"
+      },
+      {
+       "id": "v.29",
+       "en": "happy",
+       "lv": "щасливий",
+       "ipa": "ГÆпі"
+      },
+      {
+       "id": "v.30",
+       "en": "because",
+       "lv": "бо, тому що",
+       "ipa": "биКОЗ"
+      },
+      {
+       "id": "v.31",
+       "en": "the sister",
+       "lv": "сестра",
+       "ipa": "ðе СИСта"
+      },
+      {
+       "id": "v.32",
+       "en": "the sisters",
+       "lv": "сестри",
+       "ipa": "ðе СИСтаз"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Вимова",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Літеру h на початку слова вимовляють як легкий видих, а не як українське х; у дужках ми пишемо г: *have* (гæв), *happy* (ГÆпі)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Літери th у середині слова між голосними часто вимовляють дзвінко, як ð: *brother* (БРАÐа), *together* (теҐЕÐа)."
+      },
+      {
+       "id": "i.3",
+       "lv": "У слові *friend* літери ie вимовляють як коротке е: (френд). У слові *often* багато хто не вимовляє літеру t: (ОФен). Вимова з t теж правильна."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Граматика",
+   "groups": [
+    {
+     "title": "*have* — належність",
+     "id": "g-have",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "Словом *have* в англійській мові виражають належність. Українською кажуть: у мене є, у тебе є, у нього є тощо. Після *he*, *she* та *it* форма — *has*."
+      },
+      {
+       "id": "g1.1",
+       "en": "I have",
+       "lv": "у мене є"
+      },
+      {
+       "id": "g1.2",
+       "en": "you have",
+       "lv": "у тебе є"
+      },
+      {
+       "id": "g1.3",
+       "en": "he / she has",
+       "lv": "у нього / у неї є"
+      },
+      {
+       "id": "g1.4",
+       "en": "we have",
+       "lv": "у нас є"
+      },
+      {
+       "id": "g1.5",
+       "en": "you have",
+       "lv": "у вас є"
+      },
+      {
+       "id": "g1.6",
+       "en": "they have",
+       "lv": "у них є"
+      }
+     ]
+    },
+    {
+     "title": "Українське «у мене є» та англійський підмет",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "В українській мові того, кому щось належить, називають у родовому відмінку з прийменником «у» (у мене, у батька). В англійській це підмет, і він стоїть першим: *I*, *the father*."
+      },
+      {
+       "id": "g2.2",
+       "en": "I have a table.",
+       "lv": "У мене є стіл."
+      },
+      {
+       "id": "g2.3",
+       "en": "The father has a book.",
+       "lv": "У батька є книжка."
+      },
+      {
+       "id": "g2.4",
+       "en": "They have a pencil.",
+       "lv": "У них є олівець."
+      }
+     ]
+    },
+    {
+     "title": "Питання й заперечення",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Як і з іншими дієсловами, на допомогу беруть *do* або *does*. Після *does* кажуть *have*, а не *has*."
+      },
+      {
+       "id": "g3.2",
+       "en": "Do you have a desk?",
+       "lv": "У тебе є письмовий стіл?"
+      },
+      {
+       "id": "g3.3",
+       "en": "Does he have a desk?",
+       "lv": "У нього є письмовий стіл?"
+      },
+      {
+       "id": "g3.4",
+       "en": "He does not have a desk.",
+       "lv": "У нього немає письмового стола."
+      }
+     ]
+    },
+    {
+     "title": "*have got* — у розмовній мові",
+     "id": "g-got",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "У Великій Британії в розмові дуже часто кажуть *have got*. Значення те саме: *I have got* = *I have*. Коротко: *I've got*, *he's got*."
+      },
+      {
+       "id": "g4.2",
+       "en": "I have got a brother.",
+       "lv": "У мене є брат."
+      },
+      {
+       "id": "g4.3",
+       "en": "Have you got a brother?",
+       "lv": "У тебе є брат?"
+      },
+      {
+       "id": "g4.4",
+       "en": "He has not got a brother.",
+       "lv": "У нього немає брата."
+      }
+     ]
+    },
+    {
+     "title": "*have* — наказовий спосіб",
+     "id": "g-pav",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "Have patience!",
+       "lv": "Май терпіння! Майте терпіння!"
+      },
+      {
+       "id": "g5.2",
+       "en": "Mrs Miller, please have patience!",
+       "lv": "Пані Міллер, майте, будь ласка, терпіння!"
+      },
+      {
+       "id": "g5.3",
+       "en": "Have a nice day!",
+       "lv": "Гарного дня!"
+      }
+     ]
+    },
+    {
+     "title": "Заперечення з *not any* і *no*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "В українській мові є подвійне заперечення: «немає жодного». Англійською заперечують лише один раз: або *not ... any*, або *no*."
+      },
+      {
+       "id": "g6.2",
+       "en": "I do not have any brothers.",
+       "lv": "У мене немає жодного брата."
+      },
+      {
+       "id": "g6.3",
+       "en": "I have no brothers.",
+       "lv": "У мене немає жодного брата."
+      },
+      {
+       "id": "g6.4",
+       "lv": "Після *any* та *no* іменники, які можна полічити, зазвичай ставлять у множині. Якщо заперечують кілька речей, їх з’єднують словом *or*: *I do not have a pen or a pencil.* — У мене немає ні ручки, ні олівця."
+      }
+     ]
+    },
+    {
+     "title": "Порядок слів із *because*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*because* означає «бо», «тому що». Після нього порядок слів не змінюється. Кому перед *because* зазвичай не ставлять, на відміну від української мови."
+      },
+      {
+       "id": "g7.2",
+       "en": "I am happy because I have brothers.",
+       "lv": "Я щасливий, бо в мене є брати."
+      },
+      {
+       "id": "g7.3",
+       "en": "We are happy because we have sisters.",
+       "lv": "Ми щасливі, бо в нас є сестри."
+      }
+     ]
+    },
+    {
+     "title": "Чиє це? Закінчення *'s*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Власника називають першим і додають *'s*. Якщо слово стоїть у множині й закінчується на -s, додають лише апостроф."
+      },
+      {
+       "id": "g8.2",
+       "en": "Anna's book",
+       "lv": "книжка Анни"
+      },
+      {
+       "id": "g8.3",
+       "en": "the teacher's desk",
+       "lv": "письмовий стіл учителя"
+      },
+      {
+       "id": "g8.4",
+       "en": "the pupils' books",
+       "lv": "книжки учнів"
+      }
+     ]
+    },
+    {
+     "title": "Складні іменники",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Два іменники ставлять поруч. Головне — останнє слово, а перше каже, яке воно. Частину складних слів пишуть разом, частину — окремо. Наголос зазвичай на першому слові."
+      },
+      {
+       "id": "g9.2",
+       "en": "the table + the lamp = the table lamp",
+       "lv": "настільна лампа"
+      },
+      {
+       "id": "g9.3",
+       "en": "the book + the shelf = the bookshelf",
+       "lv": "книжкова полиця"
+      },
+      {
+       "id": "g9.4",
+       "en": "the exercise + the book = the exercise book",
+       "lv": "зошит"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Переклади",
+   "intro": "Скажи англійською. Відповідь потім видно на картці.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Що в тебе є?",
+       "en": "What do you have?",
+       "also": [
+        "What have you got?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "У мене є книжки.",
+       "en": "I have books.",
+       "also": [
+        "I have some books.",
+        "I've got books."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Які книжки?",
+       "en": "What are the books like?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Книжки товсті.",
+       "en": "The books are thick."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Пані Міллер, у Вас є зошити?",
+       "en": "Mrs Miller, do you have any exercise books?",
+       "also": [
+        "Mrs Miller, do you have exercise books?",
+        "Mrs Miller, have you got any exercise books?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "У мене немає жодного зошита.",
+       "en": "I do not have any exercise books.",
+       "also": [
+        "I don't have any exercise books.",
+        "I have no exercise books.",
+        "I haven't got any exercise books."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "У Френка немає ні олівця, ні гумки.",
+       "en": "Frank does not have a pencil or a rubber.",
+       "also": [
+        "Frank doesn't have a pencil or a rubber.",
+        "Frank does not have any pencils or rubbers.",
+        "Frank has no pencil and no rubber.",
+        "Frank hasn't got a pencil or a rubber."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Яка кімната?",
+       "en": "What is the room like?",
+       "also": [
+        "What's the room like?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Кімната велика, світла й тепла.",
+       "en": "The room is big, bright and warm.",
+       "also": [
+        "The room is large, bright and warm."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "У тебе є письмовий стіл?",
+       "en": "Do you have a desk?",
+       "also": [
+        "Have you got a desk?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Так, у мене є письмовий стіл і настільна лампа.",
+       "en": "Yes, I have a desk and a table lamp.",
+       "also": [
+        "Yes, I've got a desk and a table lamp."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Що є в учителя?",
+       "en": "What does the teacher have?",
+       "also": [
+        "What has the teacher got?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "У вчителя багато книжок і книжкова полиця.",
+       "en": "The teacher has many books and a bookshelf.",
+       "also": [
+        "The teacher has a lot of books and a bookshelf."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Хто щасливий?",
+       "en": "Who is happy?",
+       "also": [
+        "Who's happy?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Дитина щаслива, бо в неї є батько й мати.",
+       "en": "The child is happy because he has a father and a mother.",
+       "also": [
+        "The child is happy because she has a father and a mother.",
+        "The child is happy because the child has a father and a mother."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Що робить Анна?",
+       "en": "What is Anna doing?",
+       "also": [
+        "What's Anna doing?"
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Вона пише.",
+       "en": "She is writing.",
+       "also": [
+        "She's writing."
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Френк теж пише?",
+       "en": "Is Frank writing too?",
+       "also": [
+        "Is Frank also writing?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Ні, Френк не пише, він малює.",
+       "en": "No, Frank is not writing; he is drawing.",
+       "also": [
+        "No, Frank isn't writing; he's drawing."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Вони стоять?",
+       "en": "Are they standing?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Ні, вони сідають і вчаться.",
+       "en": "No, they are sitting down and studying.",
+       "also": [
+        "No, they're sitting down and studying.",
+        "No, they sit down and study."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

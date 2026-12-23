@@ -1,0 +1,352 @@
+{
+ "id": "pageSentences",
+ "title": "Будова речення",
+ "subtitle": "Порядок слів, питання, not",
+ "intro": "В англійському реченні порядок слів суворий: спочатку той, хто виконує дію, потім дієслово, потім решта. Для питання й заперечення потрібне допоміжне слово: *am*, *is*, *are* або *do*, *does*.",
+ "sections": [
+  {
+   "key": "kartiba",
+   "title": "Порядок слів",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.0",
+       "lv": "Хто виконує дію? + дієслово + що? + де? або коли? Закінчення іменників не показують, хто що робить, тому слова не можна вільно переставляти."
+      },
+      {
+       "id": "k.1",
+       "en": "Mary is singing.",
+       "lv": "Мері співає."
+      },
+      {
+       "id": "k.2",
+       "en": "Paul is drawing a house.",
+       "lv": "Пол малює будинок."
+      },
+      {
+       "id": "k.3",
+       "en": "Paul sees Mary.",
+       "lv": "Пол бачить Мері."
+      },
+      {
+       "id": "k.4",
+       "en": "Mary sees Paul.",
+       "lv": "Мері бачить Пола."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautajums",
+   "title": "Питання з *am*, *is*, *are*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "j.0",
+       "lv": "*am*, *is* або *are* стає перед тим, хто виконує дію. Окремого слова «чи» в англійській мові тут немає."
+      },
+      {
+       "id": "j.1",
+       "en": "You are coming.",
+       "lv": "Ти йдеш сюди."
+      },
+      {
+       "id": "j.2",
+       "en": "Are you coming?",
+       "lv": "Ти йдеш сюди?"
+      },
+      {
+       "id": "j.3",
+       "en": "He is singing.",
+       "lv": "Він співає."
+      },
+      {
+       "id": "j.4",
+       "en": "Is he singing?",
+       "lv": "Він співає?"
+      },
+      {
+       "id": "j.5",
+       "en": "Are you standing? Yes, I am standing.",
+       "lv": "Ти стоїш? Так, я стою."
+      },
+      {
+       "id": "j.6",
+       "en": "Are you going? Yes, we are going.",
+       "lv": "Ви йдете? Так, ми йдемо."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "do",
+   "title": "Питання з *do*, *does*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.0",
+       "lv": "У звичайному теперішньому часі (часто, завжди, загалом) питання починають із *do*, а якщо особа — *he*, *she* або *it*, то з *does*. Дієслово тоді не має -s."
+      },
+      {
+       "id": "d.1",
+       "en": "You sing.",
+       "lv": "Ти співаєш."
+      },
+      {
+       "id": "d.2",
+       "en": "Do you sing?",
+       "lv": "Ти співаєш?"
+      },
+      {
+       "id": "d.3",
+       "en": "He works.",
+       "lv": "Він працює."
+      },
+      {
+       "id": "d.4",
+       "en": "Does he work?",
+       "lv": "Він працює?"
+      },
+      {
+       "id": "d.5",
+       "lv": "*am*, *is*, *are* та *do*, *does* в одному питанні разом не вживають: *Are you singing?* або *Do you sing?*"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "persona",
+   "title": "Особу не можна пропускати",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.0",
+       "lv": "Українською можна сказати «Співаю». Англійською *I*, *you*, *he* … треба називати (крім наказового способу), бо форма дієслова особу не показує."
+      },
+      {
+       "id": "i.1",
+       "en": "I am singing.",
+       "lv": "Я співаю."
+      },
+      {
+       "id": "i.2",
+       "en": "Are you coming?",
+       "lv": "Ти йдеш сюди?"
+      },
+      {
+       "id": "i.3",
+       "en": "He is singing, but she is working.",
+       "lv": "Він співає, а вона працює."
+      },
+      {
+       "id": "i.4",
+       "en": "It is raining.",
+       "lv": "Іде дощ. Тут теж потрібне *it*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautvardi",
+   "title": "Питання з питальним словом",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "q.0",
+       "lv": "Питальне слово (*what*, *who*, *where* …) стоїть на самому початку. Після нього порядок такий самий, як в інших питаннях."
+      },
+      {
+       "id": "q.1",
+       "en": "What are you doing?",
+       "lv": "Що ти робиш?"
+      },
+      {
+       "id": "q.2",
+       "en": "What is he doing?",
+       "lv": "Що він робить?"
+      },
+      {
+       "id": "q.3",
+       "en": "What is she doing?",
+       "lv": "Що вона робить?"
+      },
+      {
+       "id": "q.4",
+       "en": "What are they doing?",
+       "lv": "Що вони роблять?"
+      },
+      {
+       "id": "q.5",
+       "en": "Where do you work?",
+       "lv": "Де ти працюєш?"
+      },
+      {
+       "id": "q.6",
+       "en": "Who is singing?",
+       "lv": "Хто співає?"
+      },
+      {
+       "id": "q.7",
+       "lv": "Якщо *who* означає «хто?», *do* та *does* не потрібні: *Who works here?* — Хто тут працює?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "noliegums",
+   "title": "Заперечення з *not*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.0",
+       "lv": "*not* стоїть після *am*, *is*, *are*. У звичайному теперішньому часі перед дієсловом кажуть *do not* або *does not*."
+      },
+      {
+       "id": "n.1",
+       "en": "I am not playing.",
+       "lv": "Я (зараз) не граю."
+      },
+      {
+       "id": "n.2",
+       "en": "Paul is not asking.",
+       "lv": "Пол не питає."
+      },
+      {
+       "id": "n.3",
+       "en": "He is not coming.",
+       "lv": "Він не йде сюди."
+      },
+      {
+       "id": "n.4",
+       "en": "They are not singing.",
+       "lv": "Вони не співають."
+      },
+      {
+       "id": "n.5",
+       "en": "I do not play.",
+       "lv": "Я (взагалі) не граю."
+      },
+      {
+       "id": "n.6",
+       "en": "He does not work here.",
+       "lv": "Він тут не працює."
+      },
+      {
+       "id": "n.7",
+       "lv": "У розмові кажуть коротко: *isn't*, *aren't*, *don't*, *doesn't*. *I am not* скорочують інакше: *I'm not*."
+      },
+      {
+       "id": "n.8",
+       "lv": "«ні» — це *no*, а «не» — це *not*: *Are you playing? No, I am not playing.* — Ти граєш? Ні, я не граю."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "isi",
+   "title": "Короткі відповіді",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.0",
+       "lv": "Англійською часто відповідають коротко, але не лише *yes* або *no*. Повторюють особу й допоміжне слово."
+      },
+      {
+       "id": "a.1",
+       "en": "Are you coming? Yes, I am.",
+       "lv": "Ти йдеш сюди? Так."
+      },
+      {
+       "id": "a.2",
+       "en": "Is he working? No, he is not.",
+       "lv": "Він працює? Ні."
+      },
+      {
+       "id": "a.3",
+       "en": "Do you sing? Yes, I do.",
+       "lv": "Ти співаєш? Так."
+      },
+      {
+       "id": "a.4",
+       "en": "Does she draw? No, she does not.",
+       "lv": "Вона малює? Ні."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Речення з уроку 2",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "en": "Are you playing? No, I am not playing; I am working.",
+       "lv": "Ти граєш? Ні, я не граю, я працюю."
+      },
+      {
+       "id": "t.2",
+       "en": "Paul is not asking; he is working.",
+       "lv": "Пол не питає, він працює."
+      },
+      {
+       "id": "t.3",
+       "en": "Are you working? No, I am not working; I am singing.",
+       "lv": "Ти працюєш? Ні, я не працюю, я співаю."
+      },
+      {
+       "id": "t.4",
+       "en": "What is Paul doing? He is playing.",
+       "lv": "Що робить Пол? Він грає."
+      },
+      {
+       "id": "t.5",
+       "en": "What is Mary doing? She is singing.",
+       "lv": "Що робить Мері? Вона співає."
+      },
+      {
+       "id": "t.6",
+       "en": "Paul is playing, but Mary is singing.",
+       "lv": "Пол грає, а Мері співає."
+      },
+      {
+       "id": "t.7",
+       "en": "Are you singing? No, we are not singing; we are working.",
+       "lv": "Ви співаєте? Ні, ми не співаємо, ми працюємо."
+      },
+      {
+       "id": "t.8",
+       "en": "What are Paul and Mary doing? They are asking. They are not answering.",
+       "lv": "Що роблять Пол і Мері? Вони питають. Вони не відповідають."
+      },
+      {
+       "id": "t.9",
+       "en": "Who is working? We are working. We are doing sums and drawing.",
+       "lv": "Хто працює? Ми працюємо. Ми рахуємо й малюємо."
+      },
+      {
+       "id": "t.10",
+       "en": "They are coming, asking, answering, working, playing, singing and going.",
+       "lv": "Вони приходять, питають, відповідають, працюють, грають, співають та йдуть."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,925 @@
+{
+ "id": "lesson6",
+ "title": "Урок 6",
+ "subtitle": "Числа, множина та форми множини іменників",
+ "intro": "Шостий урок: числа, множина, дифтонги та форми множини іменників.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Діалоги / речення",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "There is a pencil here.",
+       "lv": "Тут лежить олівець."
+      },
+      {
+       "id": "d.2",
+       "en": "There are some knives there.",
+       "lv": "Там лежить кілька ножів."
+      },
+      {
+       "id": "d.3",
+       "en": "Edward takes one knife, two knives, three knives.",
+       "lv": "Едвард бере один ніж, два ножі, три ножі."
+      },
+      {
+       "id": "d.4",
+       "en": "He puts the knives down again.",
+       "lv": "Він знову кладе ножі."
+      },
+      {
+       "id": "d.5",
+       "en": "All the knives are sharp.",
+       "lv": "Усі ножі гострі."
+      },
+      {
+       "id": "d.6",
+       "en": "Then he takes a knife again.",
+       "lv": "Потім він знову бере ніж."
+      },
+      {
+       "id": "d.7",
+       "en": "He opens the penknife.",
+       "lv": "Він розкриває складаний ніж."
+      },
+      {
+       "id": "d.8",
+       "en": "He takes the pencil.",
+       "lv": "Він бере олівець."
+      },
+      {
+       "id": "d.9",
+       "en": "He sharpens the pencil.",
+       "lv": "Він загострює олівець."
+      },
+      {
+       "id": "d.10",
+       "en": "He puts down the penknife.",
+       "lv": "Він кладе складаний ніж."
+      },
+      {
+       "id": "d.11",
+       "en": "He sits down and draws.",
+       "lv": "Він сідає й малює."
+      },
+      {
+       "id": "d.12",
+       "en": "What is he drawing? He is drawing a key.",
+       "lv": "Що він малює? Він малює ключ."
+      },
+      {
+       "id": "d.13",
+       "en": "Grace is drawing a window and a board.",
+       "lv": "Грейс малює вікно й дошку."
+      },
+      {
+       "id": "d.14",
+       "en": "Anna is drawing a garden.",
+       "lv": "Анна малює сад."
+      },
+      {
+       "id": "d.15",
+       "en": "There are four spoons here.",
+       "lv": "Тут чотири ложки."
+      },
+      {
+       "id": "d.16",
+       "en": "There are five needles there.",
+       "lv": "Там п’ять голок."
+      },
+      {
+       "id": "d.17",
+       "en": "Grace comes and counts the spoons: there is one spoon; there are two, three, four spoons.",
+       "lv": "Грейс приходить і лічить ложки: є одна ложка; є дві, три, чотири ложки."
+      },
+      {
+       "id": "d.18",
+       "en": "Anna counts the needles: there is one needle; there are two, three, four, five needles.",
+       "lv": "Анна лічить голки: є одна голка; є дві, три, чотири, п’ять голок."
+      },
+      {
+       "id": "d.19",
+       "en": "How many needles are there here? There is one needle here. There are two, three, four needles there.",
+       "lv": "Скільки тут голок? Тут одна голка. Там дві, три, чотири голки."
+      },
+      {
+       "id": "d.20",
+       "en": "There are five keys here. There are six spoons there.",
+       "lv": "Тут п’ять ключів. Там шість ложок."
+      },
+      {
+       "id": "d.21",
+       "en": "What is this? This is a hammer. These are five hammers.",
+       "lv": "Що це? Це молоток. Це п’ять молотків."
+      },
+      {
+       "id": "d.22",
+       "en": "This is a lid. These are six lids.",
+       "lv": "Це кришка. Це шість кришок."
+      },
+      {
+       "id": "d.23",
+       "en": "This is a bucket. These are seven buckets.",
+       "lv": "Це відро. Це сім відер."
+      },
+      {
+       "id": "d.24",
+       "en": "This is a plate. These are eight plates.",
+       "lv": "Це тарілка. Це вісім тарілок."
+      },
+      {
+       "id": "d.25",
+       "en": "This is a car. These are nine cars.",
+       "lv": "Це автомобіль. Це дев’ять автомобілів."
+      },
+      {
+       "id": "d.26",
+       "en": "This is a sledge. These are ten sledges.",
+       "lv": "Це сани. Це десятеро саней."
+      },
+      {
+       "id": "d.27",
+       "en": "What are the things like?",
+       "lv": "Які ці речі?"
+      },
+      {
+       "id": "d.28",
+       "en": "The hammer is small. The hammers are small.",
+       "lv": "Молоток маленький. Молотки маленькі."
+      },
+      {
+       "id": "d.29",
+       "en": "The lid is big. The lids are big.",
+       "lv": "Кришка велика. Кришки великі."
+      },
+      {
+       "id": "d.30",
+       "en": "The bucket is full. The buckets are full.",
+       "lv": "Відро повне. Відра повні."
+      },
+      {
+       "id": "d.31",
+       "en": "The plate is empty. The plates are empty.",
+       "lv": "Тарілка порожня. Тарілки порожні."
+      },
+      {
+       "id": "d.32",
+       "en": "The car is heavy. The cars are heavy.",
+       "lv": "Автомобіль важкий. Автомобілі важкі."
+      },
+      {
+       "id": "d.33",
+       "en": "The sledge is light. The sledges are light.",
+       "lv": "Сани легкі. Сани легкі (кілька саней)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Слова",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "there is, there are",
+       "lv": "є, знаходиться",
+       "ipa": "ðеар из, ðеар а:"
+      },
+      {
+       "id": "v.3",
+       "en": "some",
+       "lv": "деякі, кілька",
+       "ipa": "сам"
+      },
+      {
+       "id": "v.4",
+       "en": "put down",
+       "lv": "класти",
+       "ipa": "пут даун"
+      },
+      {
+       "id": "v.5",
+       "en": "again",
+       "lv": "знову",
+       "ipa": "еҐЕН"
+      },
+      {
+       "id": "v.6",
+       "en": "open",
+       "lv": "відчиняти, відкривати; розгортати (зошит)",
+       "ipa": "ОУпен"
+      },
+      {
+       "id": "v.7",
+       "en": "the penknife",
+       "lv": "складаний ніж",
+       "ipa": "ðе ПЕНнайф"
+      },
+      {
+       "id": "v.8",
+       "en": "sharpen",
+       "lv": "загострювати",
+       "ipa": "ША:пен"
+      },
+      {
+       "id": "v.9",
+       "en": "he sharpens",
+       "lv": "він загострює",
+       "ipa": "гі: ША:пенз"
+      },
+      {
+       "id": "v.10",
+       "en": "sit down",
+       "lv": "сідати",
+       "ipa": "сит даун"
+      },
+      {
+       "id": "v.11",
+       "en": "sits down",
+       "lv": "сідає",
+       "ipa": "ситс даун"
+      },
+      {
+       "id": "v.12",
+       "en": "the key",
+       "lv": "ключ",
+       "ipa": "ðе кі:"
+      },
+      {
+       "id": "v.13",
+       "en": "the window",
+       "lv": "вікно",
+       "ipa": "ðе УИНдоу"
+      },
+      {
+       "id": "v.14",
+       "en": "the board",
+       "lv": "дошка",
+       "ipa": "ðе бо:д"
+      },
+      {
+       "id": "v.15",
+       "en": "the garden",
+       "lv": "сад",
+       "ipa": "ðе ҐА:ден"
+      },
+      {
+       "id": "v.16",
+       "en": "the spoon",
+       "lv": "ложка",
+       "ipa": "ðе спу:н"
+      },
+      {
+       "id": "v.17",
+       "en": "count",
+       "lv": "лічити",
+       "ipa": "каунт"
+      },
+      {
+       "id": "v.18",
+       "en": "the needle",
+       "lv": "голка",
+       "ipa": "ðе НІ:дл"
+      },
+      {
+       "id": "v.19",
+       "en": "what is this?",
+       "lv": "що це?",
+       "ipa": "уот из ðис"
+      },
+      {
+       "id": "v.20",
+       "en": "the hammer",
+       "lv": "молоток",
+       "ipa": "ðе ГÆма"
+      },
+      {
+       "id": "v.21",
+       "en": "the hammers",
+       "lv": "молотки",
+       "ipa": "ðе ГÆмаз"
+      },
+      {
+       "id": "v.22",
+       "en": "the lid",
+       "lv": "кришка",
+       "ipa": "ðе лид"
+      },
+      {
+       "id": "v.23",
+       "en": "the plate",
+       "lv": "тарілка",
+       "ipa": "ðе плейт"
+      },
+      {
+       "id": "v.24",
+       "en": "the car",
+       "lv": "автомобіль",
+       "ipa": "ðе ка:"
+      },
+      {
+       "id": "v.25",
+       "en": "the sledge",
+       "lv": "сани",
+       "ipa": "ðе следж"
+      },
+      {
+       "id": "v.26",
+       "en": "the thing",
+       "lv": "річ",
+       "ipa": "ðе θинг"
+      },
+      {
+       "id": "v.27",
+       "en": "the things",
+       "lv": "речі",
+       "ipa": "ðе θингз"
+      },
+      {
+       "id": "v.28",
+       "en": "what are the things like?",
+       "lv": "які ці речі?",
+       "ipa": "уот а: ðе θингз лайк"
+      },
+      {
+       "id": "v.29",
+       "en": "full",
+       "lv": "повний",
+       "ipa": "фул"
+      },
+      {
+       "id": "v.30",
+       "en": "empty",
+       "lv": "порожній",
+       "ipa": "ЕМПті"
+      },
+      {
+       "id": "v.31",
+       "en": "heavy",
+       "lv": "важкий",
+       "ipa": "ГЕві"
+      },
+      {
+       "id": "v.32",
+       "en": "light",
+       "lv": "легкий",
+       "ipa": "лайт"
+      },
+      {
+       "id": "v.33",
+       "en": "the bucket",
+       "lv": "відро",
+       "ipa": "ðе БАкит"
+      },
+      {
+       "id": "v.34",
+       "en": "how many?",
+       "lv": "скільки?",
+       "ipa": "гау МЕні"
+      },
+      {
+       "id": "v.35",
+       "en": "how many needles?",
+       "lv": "скільки голок?",
+       "ipa": "гау МЕні НІ:длз"
+      },
+      {
+       "id": "v.36",
+       "en": "here, there",
+       "lv": "тут, там",
+       "ipa": "гіа, ðеа"
+      },
+      {
+       "id": "v.37",
+       "en": "all",
+       "lv": "усі",
+       "ipa": "о:л"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Вимова",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Дифтонги вимовляють в одному складі: *five* (файв), *plate* (плейт), *count* (каунт), *open* (ОУпен)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Літери gh у словах *eight* (ейт) і *light* (лайт) не вимовляють."
+      },
+      {
+       "id": "i.3",
+       "lv": "Довгота голосного змінює слово, тому чітко розрізняй короткі й довгі голосні (довгі мають двокрапку): *lid* (лид), *needle* (НІ:дл); *full* (фул), *spoon* (спу:н)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Закінчення множини -s після п, т, к, ф вимовляють як с: *plates* (плейтс). Після голосних і дзвінких приголосних воно звучить як з: *keys* (кі:з), *spoons* (спу:нз). Закінчення -es після с, з, ш, ч, дж вимовляють (из): *benches* (БЕНчиз)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Граматика",
+   "groups": [
+    {
+     "title": "Числа 1–10",
+     "id": "g-num",
+     "items": [
+      {
+       "id": "g1.1",
+       "en": "one",
+       "lv": "один",
+       "ipa": "уан"
+      },
+      {
+       "id": "g1.2",
+       "en": "two",
+       "lv": "два, дві",
+       "ipa": "ту:"
+      },
+      {
+       "id": "g1.3",
+       "en": "three",
+       "lv": "три",
+       "ipa": "θрі:"
+      },
+      {
+       "id": "g1.4",
+       "en": "four",
+       "lv": "чотири",
+       "ipa": "фо:"
+      },
+      {
+       "id": "g1.5",
+       "en": "five",
+       "lv": "п’ять",
+       "ipa": "файв"
+      },
+      {
+       "id": "g1.6",
+       "en": "six",
+       "lv": "шість",
+       "ipa": "сикс"
+      },
+      {
+       "id": "g1.7",
+       "en": "seven",
+       "lv": "сім",
+       "ipa": "СЕвн"
+      },
+      {
+       "id": "g1.8",
+       "en": "eight",
+       "lv": "вісім",
+       "ipa": "ейт"
+      },
+      {
+       "id": "g1.9",
+       "en": "nine",
+       "lv": "дев’ять",
+       "ipa": "найн"
+      },
+      {
+       "id": "g1.10",
+       "en": "ten",
+       "lv": "десять",
+       "ipa": "тен"
+      }
+     ]
+    },
+    {
+     "title": "Один: *one* та *a*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Числівник один — це *one*, і він однаковий для всіх іменників. Якщо кількість не важлива, кажуть *a* або *an*: *a knife* — (якийсь) ніж, *one knife* — один ніж."
+      },
+      {
+       "id": "g2.2",
+       "en": "one pupil",
+       "lv": "один учень, одна учениця"
+      },
+      {
+       "id": "g2.3",
+       "en": "one child",
+       "lv": "одна дитина"
+      },
+      {
+       "id": "g2.4",
+       "en": "one needle",
+       "lv": "одна голка"
+      }
+     ]
+    },
+    {
+     "title": "*is* та *are*",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "В однині кажуть *is*, у множині — *are*. Так само з *there is* та *there are*."
+      },
+      {
+       "id": "g3.2",
+       "en": "The pupil is small. The pupils are small.",
+       "lv": "Учень маленький. Учні маленькі."
+      },
+      {
+       "id": "g3.3",
+       "en": "There is a key here. There are two keys here.",
+       "lv": "Тут є ключ. Тут є два ключі."
+      }
+     ]
+    },
+    {
+     "title": "Що це?",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "В українській мові слово «це» тут не змінюється. Англійською питають *What is this?* і відповідають в однині *This is*, у множині *These are*. Роду немає."
+      },
+      {
+       "id": "g4.2",
+       "en": "This is a hammer.",
+       "lv": "Це молоток."
+      },
+      {
+       "id": "g4.3",
+       "en": "This is a needle.",
+       "lv": "Це голка."
+      },
+      {
+       "id": "g4.4",
+       "en": "These are hammers.",
+       "lv": "Це молотки."
+      },
+      {
+       "id": "g4.5",
+       "en": "These are needles.",
+       "lv": "Це голки."
+      },
+      {
+       "id": "g4.6",
+       "lv": "Відповісти можна й так: *It is* та *They are*: *It is a hammer.* Більше про *this* і *these* — в уроці 9."
+      }
+     ]
+    },
+    {
+     "title": "Сани",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Сани в українській мові мають лише множину, а англійське *sledge* вживають в однині та множині: *one sledge, ten sledges*."
+      }
+     ]
+    },
+    {
+     "title": "Множина",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Більшість слів у множині отримує -s."
+      },
+      {
+       "id": "g6.2",
+       "en": "the plate → the plates",
+       "lv": "тарілка → тарілки"
+      },
+      {
+       "id": "g6.3",
+       "en": "the key → the keys",
+       "lv": "ключ → ключі"
+      },
+      {
+       "id": "g6.4",
+       "lv": "Після s, x, sh і ch додають -es. Якщо слово закінчується на приголосну та y, пишуть -ies. У деяких слів замість f або fe пишуть -ves."
+      },
+      {
+       "id": "g6.5",
+       "en": "the bench → the benches",
+       "lv": "лава → лави"
+      },
+      {
+       "id": "g6.6",
+       "en": "the city → the cities",
+       "lv": "місто → міста"
+      },
+      {
+       "id": "g6.7",
+       "en": "the knife → the knives",
+       "lv": "ніж → ножі"
+      },
+      {
+       "id": "g6.8",
+       "lv": "Множину деяких слів треба вивчити окремо."
+      },
+      {
+       "id": "g6.9",
+       "en": "the child → the children",
+       "lv": "дитина → діти"
+      },
+      {
+       "id": "g6.10",
+       "en": "the man → the men",
+       "lv": "чоловік → чоловіки"
+      },
+      {
+       "id": "g6.11",
+       "en": "the woman → the women",
+       "lv": "жінка → жінки"
+      },
+      {
+       "id": "g6.12",
+       "lv": "*a* та *an* у множині не вживають: *This is a car. — These are cars.*"
+      }
+     ]
+    },
+    {
+     "title": "Скільки?",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*how many?* уживають з усіма іменниками, які можна полічити. Після нього стоїть множина."
+      },
+      {
+       "id": "g7.2",
+       "en": "How many plates?",
+       "lv": "Скільки тарілок?"
+      },
+      {
+       "id": "g7.3",
+       "en": "How many needles?",
+       "lv": "Скільки голок?"
+      }
+     ]
+    },
+    {
+     "title": "*sit down* — сідати",
+     "id": "g-sent",
+     "items": [
+      {
+       "id": "g8.0",
+       "lv": "*sit* — це сидіти, *sit down* — сідати. Слова «себе» тут немає, як і в українській мові."
+      },
+      {
+       "id": "g8.1",
+       "en": "I sit down",
+       "lv": "я сідаю"
+      },
+      {
+       "id": "g8.2",
+       "en": "you sit down",
+       "lv": "ти сідаєш"
+      },
+      {
+       "id": "g8.3",
+       "en": "he / she sits down",
+       "lv": "він / вона сідає"
+      },
+      {
+       "id": "g8.4",
+       "en": "we sit down",
+       "lv": "ми сідаємо"
+      },
+      {
+       "id": "g8.5",
+       "en": "you sit down",
+       "lv": "ви сідаєте"
+      },
+      {
+       "id": "g8.6",
+       "en": "they sit down",
+       "lv": "вони сідають"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Переклади",
+   "intro": "Скажи англійською. Відповідь потім видно на картці.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Пол бере олівець і малює.",
+       "en": "Paul takes a pencil and draws.",
+       "also": [
+        "Paul is taking a pencil and drawing.",
+        "Paul takes the pencil and draws."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Що він малює?",
+       "en": "What is he drawing?",
+       "also": [
+        "What's he drawing?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Він малює відро.",
+       "en": "He is drawing a bucket.",
+       "also": [
+        "He's drawing a bucket."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Хто малює автомобіль?",
+       "en": "Who is drawing a car?",
+       "also": [
+        "Who's drawing a car?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Дівчинка малює сани.",
+       "en": "The girl is drawing a sledge.",
+       "also": [
+        "The girl is drawing the sledge."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Скільки тут голок?",
+       "en": "How many needles are there here?",
+       "also": [
+        "How many needles are here?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Тут шість голок.",
+       "en": "There are six needles here."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Скільки тарілок?",
+       "en": "How many plates?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Я беру три голки.",
+       "en": "I am taking three needles.",
+       "also": [
+        "I'm taking three needles.",
+        "I take three needles."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Я кладу дві голки.",
+       "en": "I am putting down two needles.",
+       "also": [
+        "I'm putting down two needles.",
+        "I am putting two needles down.",
+        "I put down two needles."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Хто лічить ножі й тарілки?",
+       "en": "Who is counting the knives and the plates?",
+       "also": [
+        "Who's counting the knives and the plates?",
+        "Who is counting the knives and plates?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Це кришка.",
+       "en": "This is a lid.",
+       "also": [
+        "It is a lid.",
+        "It's a lid.",
+        "That is a lid.",
+        "That's a lid."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Це кришки.",
+       "en": "These are lids.",
+       "also": [
+        "They are lids.",
+        "They're lids.",
+        "Those are lids."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Це олівець.",
+       "en": "This is a pencil.",
+       "also": [
+        "It is a pencil.",
+        "It's a pencil.",
+        "That is a pencil.",
+        "That's a pencil."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Це олівці.",
+       "en": "These are pencils.",
+       "also": [
+        "They are pencils.",
+        "They're pencils.",
+        "Those are pencils."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Що робить учитель?",
+       "en": "What is the teacher doing?",
+       "also": [
+        "What's the teacher doing?"
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Учитель бере ніж і загострює олівець.",
+       "en": "The teacher is taking a knife and sharpening the pencil.",
+       "also": [
+        "The teacher takes a knife and sharpens the pencil.",
+        "The teacher is taking a knife and sharpening a pencil."
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Що це?",
+       "en": "What is this?",
+       "also": [
+        "What's this?",
+        "What is that?",
+        "What's that?",
+        "What is it?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Це ручка.",
+       "en": "This is a pen.",
+       "also": [
+        "It is a pen.",
+        "It's a pen.",
+        "That is a pen.",
+        "That's a pen."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Яка ручка?",
+       "en": "What is the pen like?",
+       "also": [
+        "What's the pen like?"
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Ручка чорна.",
+       "en": "The pen is black."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

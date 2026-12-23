@@ -1,0 +1,633 @@
+{
+ "id": "lesson4",
+ "title": "Урок 4",
+ "subtitle": "Прямий додаток, take, go out і прикметники",
+ "intro": "Четвертий урок: прямий додаток, дієслова take і go out та прикметники.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Діалоги / речення",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Paul comes and takes a pen.",
+       "lv": "Пол приходить і бере ручку."
+      },
+      {
+       "id": "d.2",
+       "en": "He shows the pen.",
+       "lv": "Він показує ручку."
+      },
+      {
+       "id": "d.3",
+       "en": "He asks: “What is the pen like?”",
+       "lv": "Він питає: «Яка ручка?»"
+      },
+      {
+       "id": "d.4",
+       "en": "Helen answers: “The pen is black.”",
+       "lv": "Гелен відповідає: «Ручка чорна»."
+      },
+      {
+       "id": "d.5",
+       "en": "Is the pen white? No, the pen is not white; it is black.",
+       "lv": "Ручка біла? Ні, ручка не біла, вона чорна."
+      },
+      {
+       "id": "d.6",
+       "en": "Mary comes and takes a pencil.",
+       "lv": "Мері приходить і бере олівець."
+      },
+      {
+       "id": "d.7",
+       "en": "She asks: “What is the pencil like?”",
+       "lv": "Вона питає: «Який олівець?»"
+      },
+      {
+       "id": "d.8",
+       "en": "Helen answers: “The pencil is sharp.”",
+       "lv": "Гелен відповідає: «Олівець гострий»."
+      },
+      {
+       "id": "d.9",
+       "en": "Is the pencil blunt? No, the pencil is not blunt; it is sharp.",
+       "lv": "Олівець тупий? Ні, олівець не тупий, він гострий."
+      },
+      {
+       "id": "d.10",
+       "en": "What is the girl putting down? She is putting down the pencil.",
+       "lv": "Що кладе дівчинка? Вона кладе олівець."
+      },
+      {
+       "id": "d.11",
+       "en": "What are you taking? I am taking a knife.",
+       "lv": "Що ти береш? Я беру ніж."
+      },
+      {
+       "id": "d.12",
+       "en": "What is the knife like? The knife is sharp.",
+       "lv": "Який ніж? Ніж гострий."
+      },
+      {
+       "id": "d.13",
+       "en": "Is the knife blunt? No, it is not blunt; it is sharp.",
+       "lv": "Ніж тупий? Ні, він не тупий, він гострий."
+      },
+      {
+       "id": "d.14",
+       "en": "What are you putting down? I am putting down the knife, the pencil and the pen.",
+       "lv": "Що ти кладеш? Я кладу ніж, олівець і ручку."
+      },
+      {
+       "id": "d.15",
+       "en": "Then I go out and work.",
+       "lv": "Потім я виходжу надвір і працюю."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Слова",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "take",
+       "lv": "брати",
+       "ipa": "тейк"
+      },
+      {
+       "id": "v.2",
+       "en": "he takes",
+       "lv": "він бере",
+       "ipa": "гі: тейкс"
+      },
+      {
+       "id": "v.3",
+       "en": "the pen",
+       "lv": "ручка",
+       "ipa": "ðе пен"
+      },
+      {
+       "id": "v.4",
+       "en": "a pen",
+       "lv": "ручка, ручку",
+       "ipa": "е пен"
+      },
+      {
+       "id": "v.5",
+       "en": "show",
+       "lv": "показувати",
+       "ipa": "шоу"
+      },
+      {
+       "id": "v.6",
+       "en": "shows",
+       "lv": "показує",
+       "ipa": "шоуз"
+      },
+      {
+       "id": "v.7",
+       "en": "black",
+       "lv": "чорний",
+       "ipa": "блæк"
+      },
+      {
+       "id": "v.8",
+       "en": "white",
+       "lv": "білий",
+       "ipa": "уайт"
+      },
+      {
+       "id": "v.9",
+       "en": "the pencil",
+       "lv": "олівець",
+       "ipa": "ðе ПЕНсл"
+      },
+      {
+       "id": "v.10",
+       "en": "a pencil",
+       "lv": "олівець",
+       "ipa": "е ПЕНсл"
+      },
+      {
+       "id": "v.11",
+       "en": "blunt",
+       "lv": "тупий (про олівець і ніж)",
+       "ipa": "блант"
+      },
+      {
+       "id": "v.13",
+       "en": "put down",
+       "lv": "класти",
+       "ipa": "пут даун"
+      },
+      {
+       "id": "v.14",
+       "en": "puts down",
+       "lv": "кладе",
+       "ipa": "путс даун"
+      },
+      {
+       "id": "v.15",
+       "en": "the girl",
+       "lv": "дівчинка",
+       "ipa": "ðе ґе:л"
+      },
+      {
+       "id": "v.16",
+       "en": "the knife",
+       "lv": "ніж",
+       "ipa": "ðе найф"
+      },
+      {
+       "id": "v.17",
+       "en": "a knife",
+       "lv": "ніж",
+       "ipa": "е найф"
+      },
+      {
+       "id": "v.18",
+       "en": "sharp",
+       "lv": "гострий",
+       "ipa": "ша:п"
+      },
+      {
+       "id": "v.20",
+       "en": "then",
+       "lv": "потім, після цього",
+       "ipa": "ðен"
+      },
+      {
+       "id": "v.21",
+       "en": "outside",
+       "lv": "надворі, назовні",
+       "ipa": "аутСАЙД"
+      },
+      {
+       "id": "v.22",
+       "en": "go out",
+       "lv": "виходити, іти надвір",
+       "ipa": "ґоу аут"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Вимова",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Літеру k перед n на початку слова не вимовляють: *knife* (найф)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Літеру e в кінці слова зазвичай не вимовляють, але голосна перед нею часто звучить як в алфавіті: *take* (тейк), *white* (уайт), *knife* (найф)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Літери sh вимовляють як українське ш: *show* (шоу), *sharp* (ша:п)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Літери ow можуть звучати по-різному: *show* (шоу), але *down* (даун)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Граматика",
+   "groups": [
+    {
+     "title": "1. Прямий додаток",
+     "id": "g-tp",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "В українській мові в додатка змінюється закінчення: ручка → ручку. В англійській мові іменник та артикль не змінюються. Додаток упізнають за місцем: він стоїть після дієслова."
+      },
+      {
+       "id": "g1.2",
+       "en": "The pen is black.",
+       "lv": "Ручка чорна."
+      },
+      {
+       "id": "g1.3",
+       "en": "Paul takes the pen.",
+       "lv": "Пол бере ручку."
+      },
+      {
+       "id": "g1.4",
+       "en": "The girl puts down the knife.",
+       "lv": "Дівчинка кладе ніж."
+      }
+     ]
+    },
+    {
+     "title": "2. *take* — брати",
+     "id": "g-take",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Після *he* та *she* додають -s. Перед -ing кінцева e зникає: *take* → *taking*."
+      },
+      {
+       "id": "g2.1",
+       "en": "I take",
+       "lv": "я беру"
+      },
+      {
+       "id": "g2.2",
+       "en": "you take",
+       "lv": "ти береш"
+      },
+      {
+       "id": "g2.3",
+       "en": "he / she takes",
+       "lv": "він / вона бере"
+      },
+      {
+       "id": "g2.4",
+       "en": "we take",
+       "lv": "ми беремо"
+      },
+      {
+       "id": "g2.5",
+       "en": "you take",
+       "lv": "ви берете"
+      },
+      {
+       "id": "g2.6",
+       "en": "they take",
+       "lv": "вони беруть"
+      },
+      {
+       "id": "g2.7",
+       "lv": "Якщо розповідають, як дії відбуваються одна за одною, уживають ці форми: *Paul comes and takes a pen.* Якщо питають, що відбувається просто зараз, уживають -ing: *What are you taking?*"
+      }
+     ]
+    },
+    {
+     "title": "3. Займенники",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "he",
+       "lv": "він (чоловік або хлопчик)"
+      },
+      {
+       "id": "g3.2",
+       "en": "she",
+       "lv": "вона (жінка або дівчинка)"
+      },
+      {
+       "id": "g3.3",
+       "en": "it",
+       "lv": "воно; він, вона (річ)"
+      },
+      {
+       "id": "g3.4",
+       "en": "they",
+       "lv": "вони (люди й речі)"
+      },
+      {
+       "id": "g3.5",
+       "lv": "Про одну річ кажуть *it*, про кілька — *they*, і це слово не можна пропускати: *What is the book like? It is small.* — Яка книжка? Вона маленька."
+      }
+     ]
+    },
+    {
+     "title": "4. *go out* — виходити, іти надвір",
+     "id": "g-goout",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Це дієслово складається з двох слів. Змінюється лише перше: *goes out*."
+      },
+      {
+       "id": "g4.1",
+       "en": "I go out",
+       "lv": "я виходжу надвір"
+      },
+      {
+       "id": "g4.2",
+       "en": "you go out",
+       "lv": "ти виходиш надвір"
+      },
+      {
+       "id": "g4.3",
+       "en": "he / she goes out",
+       "lv": "він / вона виходить надвір"
+      },
+      {
+       "id": "g4.4",
+       "en": "we go out",
+       "lv": "ми виходимо надвір"
+      },
+      {
+       "id": "g4.5",
+       "en": "you go out",
+       "lv": "ви виходите надвір"
+      },
+      {
+       "id": "g4.6",
+       "en": "they go out",
+       "lv": "вони виходять надвір"
+      },
+      {
+       "id": "g4.7",
+       "lv": "Так само й *put down* — класти. Можна сказати *put down the pencil* і *put the pencil down*. Перед -ing пишуть дві літери t: *putting*."
+      }
+     ]
+    },
+    {
+     "title": "5. Прикметники",
+     "id": "g-ipv",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "В англійській мові прикметник не змінюється ні за родами, ні за числами."
+      },
+      {
+       "id": "g5.2",
+       "en": "the pen is small",
+       "lv": "ручка маленька"
+      },
+      {
+       "id": "g5.3",
+       "en": "the girl is small",
+       "lv": "дівчинка маленька"
+      },
+      {
+       "id": "g5.4",
+       "en": "the knife is small",
+       "lv": "ніж маленький"
+      },
+      {
+       "id": "g5.5",
+       "en": "the knives are small",
+       "lv": "ножі маленькі"
+      },
+      {
+       "id": "g5.6",
+       "lv": "Прикметник не змінюється й перед іменником: *a small book, small books* — маленька книжка, маленькі книжки."
+      }
+     ]
+    },
+    {
+     "title": "6. Заперечення з *not*",
+     "id": "g-no",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "З прикметником *not* теж ставлять одразу після *is* або *are*."
+      },
+      {
+       "id": "g6.2",
+       "en": "The pen is not white.",
+       "lv": "Ручка не біла."
+      },
+      {
+       "id": "g6.3",
+       "en": "The knife is not sharp.",
+       "lv": "Ніж не гострий."
+      }
+     ]
+    },
+    {
+     "title": "7. *What is … like?*",
+     "id": "g-like",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Питання «який?», «яка?» англійською — *What is … like?* Слово *like* стоїть у кінці: *What is the knife like?* — Який ніж? У відповіді *like* немає: *The knife is sharp.*"
+      }
+     ]
+    },
+    {
+     "title": "8. Маленький — *small* і *little*",
+     "id": "g-little",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Зменшувальні суфікси, як в українському слові «столик», в англійській мові вживають рідко. Зазвичай перед іменником ставлять *little* — маленький: *a little table* — столик, *a little girl* — маленька дівчинка."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Переклади",
+   "intro": "Скажи англійською. Відповідь потім видно на картці.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Дівчинка бере ручку.",
+       "en": "The girl is taking a pen.",
+       "also": [
+        "The girl takes a pen.",
+        "The girl is taking the pen.",
+        "The girl takes the pen."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ручка не біла, вона чорна.",
+       "en": "The pen is not white; it is black.",
+       "also": [
+        "The pen isn't white; it's black."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Пол бере олівець.",
+       "en": "Paul is taking a pencil.",
+       "also": [
+        "Paul takes a pencil.",
+        "Paul is taking the pencil.",
+        "Paul takes the pencil."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Який олівець?",
+       "en": "What is the pencil like?",
+       "also": [
+        "What's the pencil like?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Олівець гострий?",
+       "en": "Is the pencil sharp?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Він бере ніж?",
+       "en": "Is he taking a knife?",
+       "also": [
+        "Is he taking the knife?",
+        "Does he take a knife?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Ні, він бере олівець.",
+       "en": "No, he is taking a pencil.",
+       "also": [
+        "No, he's taking a pencil.",
+        "No, he is taking the pencil.",
+        "No, he's taking the pencil."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Він кладе олівець.",
+       "en": "He is putting down the pencil.",
+       "also": [
+        "He is putting the pencil down.",
+        "He's putting down the pencil.",
+        "He puts down the pencil.",
+        "He's putting the pencil down.",
+        "He puts the pencil down."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Ніж тупий?",
+       "en": "Is the knife blunt?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ні, він гострий.",
+       "en": "No, it is sharp.",
+       "also": [
+        "No, it's sharp."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Що робить дівчинка?",
+       "en": "What is the girl doing?",
+       "also": [
+        "What's the girl doing?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Вона виходить надвір і працює.",
+       "en": "She is going out and working.",
+       "also": [
+        "She's going out and working.",
+        "She goes out and works.",
+        "She goes outside and works."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Що показує Гелен?",
+       "en": "What is Helen showing?",
+       "also": [
+        "What's Helen showing?",
+        "What does Helen show?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Гелен показує книжку.",
+       "en": "Helen is showing a book.",
+       "also": [
+        "Helen shows a book.",
+        "Helen is showing the book.",
+        "Helen shows the book."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Яка книжка?",
+       "en": "What is the book like?",
+       "also": [
+        "What's the book like?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Книжка маленька.",
+       "en": "The book is small."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

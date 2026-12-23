@@ -1,0 +1,651 @@
+{
+ "id": "lesson14",
+ "title": "Урок 14",
+ "subtitle": "have to / must, want to, like",
+ "intro": "Чотирнадцятий урок: have to і must (треба, мусити), want to (хотіти) і like (подобатися, смакувати).",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Текст / Читання",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I have to study because I want to make progress.",
+       "lv": "Мені треба вчитися, бо я хочу робити успіхи."
+      },
+      {
+       "id": "d.2",
+       "en": "You have to study because you want to make progress.",
+       "lv": "Тобі треба вчитися, бо ти хочеш робити успіхи."
+      },
+      {
+       "id": "d.3",
+       "en": "He has to study because he wants to make progress.",
+       "lv": "Йому треба вчитися, бо він хоче робити успіхи."
+      },
+      {
+       "id": "d.4",
+       "en": "She has to study because she wants to make progress.",
+       "lv": "Їй треба вчитися, бо вона хоче робити успіхи."
+      },
+      {
+       "id": "d.5",
+       "en": "The child has to study because he wants to make progress.",
+       "lv": "Дитині треба вчитися, бо вона хоче робити успіхи."
+      },
+      {
+       "id": "d.6",
+       "en": "We have to study because we want to make progress.",
+       "lv": "Нам треба вчитися, бо ми хочемо робити успіхи."
+      },
+      {
+       "id": "d.7",
+       "en": "You have to study because you want to make progress.",
+       "lv": "Вам треба вчитися, бо ви хочете робити успіхи."
+      },
+      {
+       "id": "d.8",
+       "en": "They have to study because they want to make progress.",
+       "lv": "Їм треба вчитися, бо вони хочуть робити успіхи."
+      },
+      {
+       "id": "d.9",
+       "en": "I do not want to eat the soup because I do not like it.",
+       "lv": "Я не хочу їсти суп, бо він мені не смакує."
+      },
+      {
+       "id": "d.10",
+       "en": "You do not want to eat the soup because you do not like it.",
+       "lv": "Ти не хочеш їсти суп, бо він тобі не смакує."
+      },
+      {
+       "id": "d.11",
+       "en": "He does not want to eat the soup because he does not like it.",
+       "lv": "Він не хоче їсти суп, бо він йому не смакує."
+      },
+      {
+       "id": "d.12",
+       "en": "She does not want to eat the soup because she does not like it.",
+       "lv": "Вона не хоче їсти суп, бо він їй не смакує."
+      },
+      {
+       "id": "d.13",
+       "en": "The child does not want to eat the soup because he does not like it.",
+       "lv": "Дитина не хоче їсти суп, бо він їй не смакує."
+      },
+      {
+       "id": "d.14",
+       "en": "We do not want to eat the soup because we do not like it.",
+       "lv": "Ми не хочемо їсти суп, бо він нам не смакує."
+      },
+      {
+       "id": "d.15",
+       "en": "You do not want to eat the soup because you do not like it.",
+       "lv": "Ви не хочете їсти суп, бо він вам не смакує."
+      },
+      {
+       "id": "d.16",
+       "en": "They do not want to eat the soup because they do not like it.",
+       "lv": "Вони не хочуть їсти суп, бо він їм не смакує."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Слова",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "have to",
+       "lv": "мусити, бути змушеним",
+       "ipa": "гæф ту"
+      },
+      {
+       "id": "v.2",
+       "en": "I have to",
+       "lv": "мені треба, я мушу",
+       "ipa": "ай гæф ту"
+      },
+      {
+       "id": "v.3",
+       "en": "you have to",
+       "lv": "тобі треба, ти мусиш",
+       "ipa": "йу: гæф ту"
+      },
+      {
+       "id": "v.4",
+       "en": "he has to",
+       "lv": "йому треба, він мусить",
+       "ipa": "гі: гæс ту"
+      },
+      {
+       "id": "v.5",
+       "en": "she has to",
+       "lv": "їй треба, вона мусить",
+       "ipa": "ші: гæс ту"
+      },
+      {
+       "id": "v.6",
+       "en": "we have to",
+       "lv": "нам треба, ми мусимо",
+       "ipa": "уі: гæф ту"
+      },
+      {
+       "id": "v.7",
+       "en": "you have to",
+       "lv": "вам треба, ви мусите",
+       "ipa": "йу: гæф ту"
+      },
+      {
+       "id": "v.8",
+       "en": "they have to",
+       "lv": "їм треба, вони мусять",
+       "ipa": "ðей гæф ту"
+      },
+      {
+       "id": "v.9",
+       "en": "study",
+       "lv": "учитися",
+       "ipa": "СТАді"
+      },
+      {
+       "id": "v.10",
+       "en": "make progress",
+       "lv": "робити успіхи, просуватися вперед",
+       "ipa": "мейк ПРОУґрес"
+      },
+      {
+       "id": "v.11",
+       "en": "want to",
+       "lv": "хотіти (щось робити)",
+       "ipa": "уонт ту"
+      },
+      {
+       "id": "v.12",
+       "en": "I want to",
+       "lv": "я хочу",
+       "ipa": "ай уонт ту"
+      },
+      {
+       "id": "v.13",
+       "en": "you want to",
+       "lv": "ти хочеш",
+       "ipa": "йу: уонт ту"
+      },
+      {
+       "id": "v.14",
+       "en": "he wants to",
+       "lv": "він хоче",
+       "ipa": "гі: уонтс ту"
+      },
+      {
+       "id": "v.15",
+       "en": "she wants to",
+       "lv": "вона хоче",
+       "ipa": "ші: уонтс ту"
+      },
+      {
+       "id": "v.16",
+       "en": "we want to",
+       "lv": "ми хочемо",
+       "ipa": "уі: уонт ту"
+      },
+      {
+       "id": "v.17",
+       "en": "you want to",
+       "lv": "ви хочете",
+       "ipa": "йу: уонт ту"
+      },
+      {
+       "id": "v.18",
+       "en": "they want to",
+       "lv": "вони хочуть",
+       "ipa": "ðей уонт ту"
+      },
+      {
+       "id": "v.19",
+       "en": "like",
+       "lv": "подобатися, смакувати",
+       "ipa": "лайк"
+      },
+      {
+       "id": "v.20",
+       "en": "I like it",
+       "lv": "мені це подобається, мені це смакує",
+       "ipa": "ай лайк ит"
+      },
+      {
+       "id": "v.21",
+       "en": "I do not like it",
+       "lv": "мені це не подобається, мені це не смакує",
+       "ipa": "ай ду: нот лайк ит"
+      },
+      {
+       "id": "v.22",
+       "en": "the soup",
+       "lv": "суп",
+       "ipa": "ðе су:п"
+      },
+      {
+       "id": "v.23",
+       "en": "eat",
+       "lv": "їсти",
+       "ipa": "і:т"
+      },
+      {
+       "id": "v.24",
+       "en": "me",
+       "lv": "мені, мене",
+       "ipa": "мі:"
+      },
+      {
+       "id": "v.25",
+       "en": "you",
+       "lv": "тобі, тебе",
+       "ipa": "йу:"
+      },
+      {
+       "id": "v.26",
+       "en": "him, her",
+       "lv": "йому, його; їй, її",
+       "ipa": "гим, ге:"
+      },
+      {
+       "id": "v.27",
+       "en": "us",
+       "lv": "нам, нас",
+       "ipa": "ас"
+      },
+      {
+       "id": "v.28",
+       "en": "you",
+       "lv": "вам, вас",
+       "ipa": "йу:"
+      },
+      {
+       "id": "v.29",
+       "en": "them",
+       "lv": "їм, їх",
+       "ipa": "ðем"
+      },
+      {
+       "id": "v.30",
+       "en": "because",
+       "lv": "бо, тому що",
+       "ipa": "биКОЗ"
+      },
+      {
+       "id": "v.31",
+       "en": "today",
+       "lv": "сьогодні",
+       "ipa": "теДЕЙ"
+      },
+      {
+       "id": "v.32",
+       "en": "buy",
+       "lv": "купувати",
+       "ipa": "бай"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Граматика",
+   "groups": [
+    {
+     "title": "*have to* — мусити, треба",
+     "id": "g-haveto",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "*have to* + основна форма дієслова означає «треба», «мусити». Українською кажемо «мені треба вчитися», а англійською починають з особи: *I have to study*. Після *he* та *she* кажуть *has to*."
+      },
+      {
+       "id": "g1.1",
+       "en": "I have to study",
+       "lv": "мені треба вчитися"
+      },
+      {
+       "id": "g1.2",
+       "en": "you have to study",
+       "lv": "тобі треба вчитися"
+      },
+      {
+       "id": "g1.3",
+       "en": "he / she has to study",
+       "lv": "йому / їй треба вчитися"
+      },
+      {
+       "id": "g1.4",
+       "en": "we have to study",
+       "lv": "нам треба вчитися"
+      },
+      {
+       "id": "g1.5",
+       "en": "you have to study",
+       "lv": "вам треба вчитися"
+      },
+      {
+       "id": "g1.6",
+       "en": "they have to study",
+       "lv": "їм треба вчитися"
+      },
+      {
+       "id": "g1.7",
+       "en": "Do you have to study?",
+       "lv": "Тобі треба вчитися?"
+      }
+     ]
+    },
+    {
+     "title": "*must* — теж «мусити»",
+     "id": "g-must",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "*must* (маст) означає майже те саме, що й *have to*, лише звучить суворіше. Воно однакове для всіх осіб, і після нього немає *to*."
+      },
+      {
+       "id": "g2.2",
+       "en": "I must study.",
+       "lv": "Мені треба вчитися."
+      },
+      {
+       "id": "g2.3",
+       "en": "He must study.",
+       "lv": "Йому треба вчитися."
+      },
+      {
+       "id": "g2.4",
+       "lv": "Будь уважним із запереченням: *You do not have to come.* — Тобі не треба приходити. Але *You must not come.* — Тобі не можна приходити."
+      }
+     ]
+    },
+    {
+     "title": "*want to* — хотіти",
+     "id": "g-want",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Якщо хочуть щось зробити, кажуть *want to* + основна форма. Якщо хочуть якусь річ, *to* немає: *I want the soup.* — Я хочу суп."
+      },
+      {
+       "id": "g3.1",
+       "en": "I want to eat",
+       "lv": "я хочу їсти"
+      },
+      {
+       "id": "g3.2",
+       "en": "you want to eat",
+       "lv": "ти хочеш їсти"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she wants to eat",
+       "lv": "він / вона хоче їсти"
+      },
+      {
+       "id": "g3.4",
+       "en": "we want to eat",
+       "lv": "ми хочемо їсти"
+      },
+      {
+       "id": "g3.5",
+       "en": "you want to eat",
+       "lv": "ви хочете їсти"
+      },
+      {
+       "id": "g3.6",
+       "en": "they want to eat",
+       "lv": "вони хочуть їсти"
+      }
+     ]
+    },
+    {
+     "title": "*like* — подобатися, смакувати",
+     "id": "g-like",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Українською кажемо «мені смакує суп». В англійській мові той, кому щось подобається або смакує, — підмет: *I like the soup*, а не *me*. Те, що подобається, стоїть після *like*."
+      },
+      {
+       "id": "g4.2",
+       "en": "I like the soup.",
+       "lv": "Мені смакує суп."
+      },
+      {
+       "id": "g4.3",
+       "en": "He does not like the soup.",
+       "lv": "Йому не смакує суп."
+      },
+      {
+       "id": "g4.4",
+       "en": "We like the flowers.",
+       "lv": "Нам подобаються квіти."
+      }
+     ]
+    },
+    {
+     "title": "*me*, *you*, *him* ... після дієслова",
+     "id": "g-me",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Перед дієсловом стоять *I, you, he, she, it, we, they*. Після дієслова стоять *me, you, him, her, it, us, them*."
+      },
+      {
+       "id": "g5.2",
+       "en": "I like him. He likes me.",
+       "lv": "Мені подобається він. Йому подобаюся я."
+      },
+      {
+       "id": "g5.3",
+       "en": "We like her. She likes us.",
+       "lv": "Нам подобається вона. Їй подобаємося ми."
+      },
+      {
+       "id": "g5.4",
+       "en": "You like them. They like you.",
+       "lv": "Тобі подобаються вони. Їм подобаєшся ти."
+      }
+     ]
+    },
+    {
+     "title": "Важливо",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Українською ми часто кажемо «мені треба вчитися», «тобі треба писати», «йому треба прийти». Англійською в таких реченнях уживають *have to* або *must*."
+      },
+      {
+       "id": "g6.2",
+       "en": "I have to study.",
+       "lv": "Мені треба вчитися."
+      },
+      {
+       "id": "g6.3",
+       "en": "You have to write the letter.",
+       "lv": "Тобі треба написати листа."
+      },
+      {
+       "id": "g6.4",
+       "en": "He has to come today.",
+       "lv": "Йому сьогодні треба прийти."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Вимова",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "У словах *have to* літера v перед t зазвичай звучить як ф: (гæф ту). У словах *has to* літера s зазвичай звучить як с, а не з: (гæс ту)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Літеру u у словах *study* (СТАді), *us* (ас) і *must* (маст) вимовляють як коротке а."
+      },
+      {
+       "id": "i.3",
+       "lv": "Літеру a у слові *want* вимовляють як коротке о: (уонт)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Літери ea у слові *eat* вимовляють як довге і: — (і:т). Літери ou у слові *soup* вимовляють як довге у: — (су:п)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Переклади",
+   "intro": "Скажи англійською. Відповідь потім видно на картці.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Хто хоче старанно вчитися?",
+       "en": "Who wants to study hard?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Усі учні хочуть старанно вчитися.",
+       "en": "All the pupils want to study hard.",
+       "also": [
+        "All pupils want to study hard."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Кому сьогодні треба прийти?",
+       "en": "Who has to come today?",
+       "also": [
+        "Who must come today?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Мені сьогодні треба прийти.",
+       "en": "I have to come today.",
+       "also": [
+        "I must come today."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Тобі треба написати листа.",
+       "en": "You have to write the letter.",
+       "also": [
+        "You have to write a letter.",
+        "You must write the letter.",
+        "You must write a letter."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Кому треба старанно вчитися?",
+       "en": "Who has to study hard?",
+       "also": [
+        "Who must study hard?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Учням треба старанно вчитися.",
+       "en": "The pupils have to study hard.",
+       "also": [
+        "The pupils must study hard."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Я не хочу їсти суп, бо він мені не смакує.",
+       "en": "I do not want to eat the soup because I do not like it.",
+       "also": [
+        "I don't want to eat the soup because I don't like it."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Хто хоче їсти суп?",
+       "en": "Who wants to eat the soup?",
+       "also": [
+        "Who wants to eat soup?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Елла хоче їсти суп.",
+       "en": "Ella wants to eat the soup.",
+       "also": [
+        "Ella wants to eat soup."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Кому треба прочитати книжку?",
+       "en": "Who has to read the book?",
+       "also": [
+        "Who must read the book?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Братові треба прочитати книжку.",
+       "en": "The brother has to read the book.",
+       "also": [
+        "The brother must read the book."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Я не хочу співати.",
+       "en": "I do not want to sing.",
+       "also": [
+        "I don't want to sing."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Батькові треба купити стіл.",
+       "en": "The father has to buy a table.",
+       "also": [
+        "The father must buy a table."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,864 @@
+{
+ "id": "lesson15",
+ "title": "Урок 15",
+ "subtitle": "should, may, eat, фрукти",
+ "intro": "П’ятнадцятий урок: should (слід, обов’язок), may (мати дозвіл), eat (їсти) і назви фруктів.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Текст / Читання",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I should not take the knife because I must not peel the apple.",
+       "lv": "Мені не слід брати ніж, бо мені не можна чистити яблуко."
+      },
+      {
+       "id": "d.2",
+       "en": "You should not take the knife because you must not peel the apple.",
+       "lv": "Тобі не слід брати ніж, бо тобі не можна чистити яблуко."
+      },
+      {
+       "id": "d.3",
+       "en": "He should not take the knife because he must not peel the apple.",
+       "lv": "Йому не слід брати ніж, бо йому не можна чистити яблуко."
+      },
+      {
+       "id": "d.4",
+       "en": "She should not take the knife because she must not peel the apple.",
+       "lv": "Їй не слід брати ніж, бо їй не можна чистити яблуко."
+      },
+      {
+       "id": "d.5",
+       "en": "The child should not take the knife because the child must not peel the apple.",
+       "lv": "Дитині не слід брати ніж, бо їй не можна чистити яблуко."
+      },
+      {
+       "id": "d.6",
+       "en": "We should not take the knife because we must not peel the apple.",
+       "lv": "Нам не слід брати ніж, бо нам не можна чистити яблуко."
+      },
+      {
+       "id": "d.7",
+       "en": "You should not take the knife because you must not peel the apple.",
+       "lv": "Вам не слід брати ніж, бо вам не можна чистити яблуко."
+      },
+      {
+       "id": "d.8",
+       "en": "They should not take the knife because they must not peel the apple.",
+       "lv": "Їм не слід брати ніж, бо їм не можна чистити яблуко."
+      },
+      {
+       "id": "d.9",
+       "en": "Fred, do you see the apples over there?",
+       "lv": "Фреде, ти бачиш там яблука?"
+      },
+      {
+       "id": "d.10",
+       "en": "May I take a knife?",
+       "lv": "Можна мені взяти ніж?"
+      },
+      {
+       "id": "d.11",
+       "en": "Yes, take a knife!",
+       "lv": "Так, візьми ніж!"
+      },
+      {
+       "id": "d.12",
+       "en": "What is the boy doing?",
+       "lv": "Що робить хлопчик?"
+      },
+      {
+       "id": "d.13",
+       "en": "He is taking a knife.",
+       "lv": "Він бере ніж."
+      },
+      {
+       "id": "d.14",
+       "en": "May Jack peel an apple?",
+       "lv": "Джекові можна почистити яблуко?"
+      },
+      {
+       "id": "d.15",
+       "en": "Yes, he may peel an apple.",
+       "lv": "Так, йому можна почистити яблуко."
+      },
+      {
+       "id": "d.16",
+       "en": "May Carol and Robert also peel an apple and cut it in half?",
+       "lv": "Керол і Робертові теж можна почистити яблуко й розрізати його навпіл?"
+      },
+      {
+       "id": "d.17",
+       "en": "Yes, they may peel the apple and cut it in half.",
+       "lv": "Так, їм можна почистити яблуко й розрізати його навпіл."
+      },
+      {
+       "id": "d.18",
+       "en": "What do the children like eating?",
+       "lv": "Що діти люблять їсти?"
+      },
+      {
+       "id": "d.19",
+       "en": "The children like eating apples, pears, plums and cherries.",
+       "lv": "Діти люблять їсти яблука, груші, сливи та вишні."
+      },
+      {
+       "id": "d.20",
+       "en": "Eat the apple!",
+       "lv": "Їж яблуко!"
+      },
+      {
+       "id": "d.21",
+       "en": "What is Lucy doing?",
+       "lv": "Що робить Люсі?"
+      },
+      {
+       "id": "d.22",
+       "en": "She is eating the apple.",
+       "lv": "Вона їсть яблуко."
+      },
+      {
+       "id": "d.23",
+       "en": "Mrs Miller, please eat an apple too!",
+       "lv": "Пані Міллер, з’їжте, будь ласка, і Ви яблуко!"
+      },
+      {
+       "id": "d.24",
+       "en": "Mum, may we eat these pears?",
+       "lv": "Мамо, нам можна їсти ці груші?"
+      },
+      {
+       "id": "d.25",
+       "en": "No, children, you should not eat these pears; they are not ripe, they are unripe.",
+       "lv": "Ні, діти, ці груші вам не слід їсти; вони не стиглі, вони зелені."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Слова",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "should",
+       "lv": "слід (щось робити), бути повинним",
+       "ipa": "шуд"
+      },
+      {
+       "id": "v.2",
+       "en": "I should",
+       "lv": "мені треба, я мушу",
+       "ipa": "ай шуд"
+      },
+      {
+       "id": "v.3",
+       "en": "you should",
+       "lv": "тобі треба, ти мусиш",
+       "ipa": "йу: шуд"
+      },
+      {
+       "id": "v.4",
+       "en": "he should",
+       "lv": "йому треба, він мусить",
+       "ipa": "гі: шуд"
+      },
+      {
+       "id": "v.5",
+       "en": "she should",
+       "lv": "їй треба, вона мусить",
+       "ipa": "ші: шуд"
+      },
+      {
+       "id": "v.6",
+       "en": "we should",
+       "lv": "нам треба, ми мусимо",
+       "ipa": "уі: шуд"
+      },
+      {
+       "id": "v.7",
+       "en": "you should",
+       "lv": "вам треба, ви мусите",
+       "ipa": "йу: шуд"
+      },
+      {
+       "id": "v.8",
+       "en": "they should",
+       "lv": "вони повинні / їм слід",
+       "ipa": "ðей шуд"
+      },
+      {
+       "id": "v.9",
+       "en": "may",
+       "lv": "мати дозвіл, могти",
+       "ipa": "мей"
+      },
+      {
+       "id": "v.10",
+       "en": "I may",
+       "lv": "мені можна",
+       "ipa": "ай мей"
+      },
+      {
+       "id": "v.11",
+       "en": "you may",
+       "lv": "тобі можна",
+       "ipa": "йу: мей"
+      },
+      {
+       "id": "v.12",
+       "en": "he may",
+       "lv": "йому можна",
+       "ipa": "гі: мей"
+      },
+      {
+       "id": "v.13",
+       "en": "she may",
+       "lv": "їй можна",
+       "ipa": "ші: мей"
+      },
+      {
+       "id": "v.14",
+       "en": "we may",
+       "lv": "нам можна",
+       "ipa": "уі: мей"
+      },
+      {
+       "id": "v.15",
+       "en": "you may",
+       "lv": "вам можна",
+       "ipa": "йу: мей"
+      },
+      {
+       "id": "v.16",
+       "en": "they may",
+       "lv": "їм можна",
+       "ipa": "ðей мей"
+      },
+      {
+       "id": "v.43",
+       "en": "must not",
+       "lv": "не можна, не мати дозволу",
+       "ipa": "маст нот"
+      },
+      {
+       "id": "v.17",
+       "en": "not",
+       "lv": "не",
+       "ipa": "нот"
+      },
+      {
+       "id": "v.18",
+       "en": "the knife",
+       "lv": "ніж",
+       "ipa": "ðе найф"
+      },
+      {
+       "id": "v.19",
+       "en": "the apple",
+       "lv": "яблуко",
+       "ipa": "ðі: æпл"
+      },
+      {
+       "id": "v.20",
+       "en": "the apples",
+       "lv": "яблука",
+       "ipa": "ðі: æплз"
+      },
+      {
+       "id": "v.21",
+       "en": "peel",
+       "lv": "чистити (від шкірки)",
+       "ipa": "пі:л"
+      },
+      {
+       "id": "v.22",
+       "en": "cut in half",
+       "lv": "розрізати навпіл",
+       "ipa": "кат ин га:ф"
+      },
+      {
+       "id": "v.23",
+       "en": "the pear",
+       "lv": "груша",
+       "ipa": "ðе пеа"
+      },
+      {
+       "id": "v.24",
+       "en": "the pears",
+       "lv": "груші",
+       "ipa": "ðе пеаз"
+      },
+      {
+       "id": "v.25",
+       "en": "the plum",
+       "lv": "слива",
+       "ipa": "ðе плам"
+      },
+      {
+       "id": "v.26",
+       "en": "the plums",
+       "lv": "сливи",
+       "ipa": "ðе пламз"
+      },
+      {
+       "id": "v.27",
+       "en": "the cherry",
+       "lv": "вишня",
+       "ipa": "ðе ЧЕрі"
+      },
+      {
+       "id": "v.28",
+       "en": "the cherries",
+       "lv": "вишні",
+       "ipa": "ðе ЧЕриз"
+      },
+      {
+       "id": "v.29",
+       "en": "I like eating",
+       "lv": "я люблю їсти",
+       "ipa": "ай лайк І:Тинг"
+      },
+      {
+       "id": "v.30",
+       "en": "ripe",
+       "lv": "стиглий, стигла",
+       "ipa": "райп"
+      },
+      {
+       "id": "v.31",
+       "en": "unripe, not ripe",
+       "lv": "нестиглий, зелений (про плоди)",
+       "ipa": "анРАЙП, нот райп"
+      },
+      {
+       "id": "v.32",
+       "en": "take",
+       "lv": "брати",
+       "ipa": "тейк"
+      },
+      {
+       "id": "v.33",
+       "en": "I take",
+       "lv": "я беру",
+       "ipa": "ай тейк"
+      },
+      {
+       "id": "v.34",
+       "en": "you take",
+       "lv": "ти береш",
+       "ipa": "йу: тейк"
+      },
+      {
+       "id": "v.35",
+       "en": "he takes",
+       "lv": "він бере",
+       "ipa": "гі: тейкс"
+      },
+      {
+       "id": "v.36",
+       "en": "eat",
+       "lv": "їсти",
+       "ipa": "і:т"
+      },
+      {
+       "id": "v.37",
+       "en": "I eat",
+       "lv": "я їм",
+       "ipa": "ай і:т"
+      },
+      {
+       "id": "v.38",
+       "en": "you eat",
+       "lv": "ти їси",
+       "ipa": "йу: і:т"
+      },
+      {
+       "id": "v.39",
+       "en": "he eats",
+       "lv": "він їсть",
+       "ipa": "гі: і:тс"
+      },
+      {
+       "id": "v.40",
+       "en": "we eat",
+       "lv": "ми їмо",
+       "ipa": "уі: і:т"
+      },
+      {
+       "id": "v.41",
+       "en": "you eat",
+       "lv": "ви їсте",
+       "ipa": "йу: і:т"
+      },
+      {
+       "id": "v.42",
+       "en": "they eat",
+       "lv": "вони їдять",
+       "ipa": "ðей і:т"
+      },
+      {
+       "id": "v.44",
+       "en": "taste",
+       "lv": "смакувати (про смак їжі)",
+       "ipa": "тейст"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Граматика",
+   "groups": [
+    {
+     "title": "*should* — бути повинним (обов’язок)",
+     "id": "g-should",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "*should* + основна форма дієслова означає «слід», «повинен» у значенні обов’язку або поради: так треба робити, бо так годиться або так правильно. Українською часто кажуть також «варто було б»."
+      },
+      {
+       "id": "g1.2",
+       "lv": "Після *should* немає *to*: *You should eat.* — Тобі слід їсти."
+      }
+     ]
+    },
+    {
+     "title": "Порівняння",
+     "id": "g-salid",
+     "items": [
+      {
+       "id": "g2.1",
+       "en": "have to",
+       "lv": "мусити через необхідність"
+      },
+      {
+       "id": "g2.2",
+       "en": "should",
+       "lv": "бути повинним через обов’язок"
+      },
+      {
+       "id": "g2.3",
+       "en": "I have to study.",
+       "lv": "Мені треба вчитися, бо це необхідно."
+      },
+      {
+       "id": "g2.4",
+       "en": "I should study.",
+       "lv": "Я повинен учитися, бо це мій обов’язок."
+      }
+     ]
+    },
+    {
+     "title": "Форми *should*",
+     "id": "g-shouldf",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "*should* однакове для всіх осіб. Після *he* та *she* закінчення -s немає."
+      },
+      {
+       "id": "g3.1",
+       "en": "I should",
+       "lv": "я повинен / мені слід"
+      },
+      {
+       "id": "g3.2",
+       "en": "you should",
+       "lv": "ти повинен / тобі слід"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she should",
+       "lv": "він повинен, вона повинна / йому, їй слід"
+      },
+      {
+       "id": "g3.4",
+       "en": "we should",
+       "lv": "ми повинні / нам слід"
+      },
+      {
+       "id": "g3.5",
+       "en": "you should",
+       "lv": "ви повинні / вам слід"
+      },
+      {
+       "id": "g3.6",
+       "en": "they should",
+       "lv": "вони повинні / їм слід"
+      },
+      {
+       "id": "g3.7",
+       "lv": "У запереченні додають *not*, у питанні *should* ставлять на початок. *do* не потрібне: *You should not eat.* — Тобі не слід їсти. *Should I eat?* — Мені слід їсти?"
+      }
+     ]
+    },
+    {
+     "title": "*may* — мати дозвіл",
+     "id": "g-may",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "*may* теж однакове для всіх осіб, і після нього немає *to*. У розмові часто кажуть також *can*: *Can I eat?* — Можна мені їсти? *may* звучить ввічливіше."
+      },
+      {
+       "id": "g4.1",
+       "en": "I may",
+       "lv": "мені можна"
+      },
+      {
+       "id": "g4.2",
+       "en": "you may",
+       "lv": "тобі можна"
+      },
+      {
+       "id": "g4.3",
+       "en": "he / she may",
+       "lv": "йому / їй можна"
+      },
+      {
+       "id": "g4.4",
+       "en": "we may",
+       "lv": "нам можна"
+      },
+      {
+       "id": "g4.5",
+       "en": "you may",
+       "lv": "вам можна"
+      },
+      {
+       "id": "g4.6",
+       "en": "they may",
+       "lv": "їм можна"
+      }
+     ]
+    },
+    {
+     "title": "Не можна — *must not*",
+     "id": "g-mustnot",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "«Не можна» англійською — *must not*. У розмові часто кажуть також *can't*. *may not* теж правильно, але це можна зрозуміти як «можливо, не»."
+      },
+      {
+       "id": "g5.2",
+       "en": "You must not eat the cherries.",
+       "lv": "Тобі не можна їсти вишні."
+      },
+      {
+       "id": "g5.3",
+       "en": "You should not eat the cherries.",
+       "lv": "Тобі не слід їсти вишні."
+      },
+      {
+       "id": "g5.4",
+       "en": "You do not have to eat the cherries.",
+       "lv": "Тобі не обов’язково їсти вишні (можеш і не їсти)."
+      }
+     ]
+    },
+    {
+     "title": "*eat* — їсти",
+     "id": "g-eat",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "*eat* — звичайне дієслово: після *he* та *she* додають -s."
+      },
+      {
+       "id": "g6.1",
+       "en": "I eat",
+       "lv": "я їм"
+      },
+      {
+       "id": "g6.2",
+       "en": "you eat",
+       "lv": "ти їси"
+      },
+      {
+       "id": "g6.3",
+       "en": "he / she eats",
+       "lv": "він / вона їсть"
+      },
+      {
+       "id": "g6.4",
+       "en": "we eat",
+       "lv": "ми їмо"
+      },
+      {
+       "id": "g6.5",
+       "en": "you eat",
+       "lv": "ви їсте"
+      },
+      {
+       "id": "g6.6",
+       "en": "they eat",
+       "lv": "вони їдять"
+      }
+     ]
+    },
+    {
+     "title": "Любити щось робити",
+     "id": "g-like",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Щоб сказати «люблю щось робити», англійською вживають *like* + дієслово з -ing. Можна сказати й *like to eat*."
+      },
+      {
+       "id": "g7.2",
+       "en": "I like eating cherries.",
+       "lv": "Я люблю їсти вишні."
+      },
+      {
+       "id": "g7.3",
+       "en": "The children like eating pears.",
+       "lv": "Діти люблять їсти груші."
+      }
+     ]
+    },
+    {
+     "title": "*cut in half*",
+     "id": "g-half",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "«Розрізати навпіл» англійською — *cut in half*. Те, що розрізають, ставлять одразу після *cut*. Якщо яблуко не називають ще раз, кажуть *it*: *cut it in half*."
+      },
+      {
+       "id": "g8.2",
+       "en": "I cut the apple in half.",
+       "lv": "Я розрізаю яблуко навпіл."
+      },
+      {
+       "id": "g8.3",
+       "en": "I may cut it in half.",
+       "lv": "Мені можна розрізати його навпіл."
+      }
+     ]
+    },
+    {
+     "title": "*some* та *any*",
+     "id": "g-some",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Кілька, трохи — у ствердженні *some*, у питанні й запереченні зазвичай *any*."
+      },
+      {
+       "id": "g9.2",
+       "en": "There are some pears here.",
+       "lv": "Тут є кілька груш."
+      },
+      {
+       "id": "g9.3",
+       "en": "Are there any plums here?",
+       "lv": "Тут є сливи?"
+      },
+      {
+       "id": "g9.4",
+       "en": "There are not any cherries here.",
+       "lv": "Тут немає вишень."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Вимова",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "У слові *should* літеру l не вимовляють: *should* (шуд)."
+      },
+      {
+       "id": "i.2",
+       "lv": "На початку слова kn вимовляють як н: *knife* (найф)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Літери ea можуть звучати по-різному: *eat* (і:т), але *pear* (пеа)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Літери ch зазвичай звучать як українське ч: *cherry* (ЧЕрі)."
+      },
+      {
+       "id": "i.5",
+       "lv": "У слові *half* літеру l не вимовляють: *half* (га:ф)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Переклади",
+   "intro": "Скажи англійською. Відповідь потім видно на картці.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Хто здоровий, кому можна працювати?",
+       "en": "Who is healthy and who may work?",
+       "also": [
+        "Who is healthy and who can work?",
+        "Who is healthy, who may work?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Френк здоровий, йому можна працювати.",
+       "en": "Frank is healthy; he may work.",
+       "also": [
+        "Frank is healthy; he can work.",
+        "Frank is healthy, he may work."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Дідусеві можна працювати?",
+       "en": "May Grandfather work?",
+       "also": [
+        "Can Grandfather work?",
+        "May the grandfather work?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Ні, дідусеві не можна працювати, бо він хворий.",
+       "en": "No, Grandfather must not work because he is ill.",
+       "also": [
+        "No, Grandfather mustn't work because he's ill.",
+        "No, Grandfather may not work because he is ill.",
+        "No, the grandfather must not work because he is ill.",
+        "No, Grandfather can't work because he's ill.",
+        "No, Grandfather cannot work because he is ill."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Мамо, мені можна їсти сливи?",
+       "en": "Mum, may I eat the plums?",
+       "also": [
+        "Mum, can I eat the plums?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Ні, сливи тобі не слід їсти, вони нестиглі.",
+       "en": "No, you should not eat the plums; they are unripe.",
+       "also": [
+        "No, you shouldn't eat the plums; they're unripe.",
+        "No, you should not eat the plums; they are not ripe."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Ти їси яблуко чи грушу?",
+       "en": "Are you eating an apple or a pear?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Я їм грушу.",
+       "en": "I am eating a pear.",
+       "also": [
+        "I'm eating a pear."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Як смакує груша?",
+       "en": "How does the pear taste?",
+       "also": [
+        "What does the pear taste like?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Груша смакує дуже добре.",
+       "en": "The pear tastes very good."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Кому треба вчитися?",
+       "en": "Who has to study?",
+       "also": [
+        "Who must study?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Учневі треба вчитися.",
+       "en": "The pupil has to study.",
+       "also": [
+        "The pupil must study."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Він хоче робити успіхи?",
+       "en": "Does he want to make progress?",
+       "also": [
+        "Does he want to get ahead?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Так, він хоче робити успіхи.",
+       "en": "Yes, he wants to make progress.",
+       "also": [
+        "Yes, he wants to get ahead."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Дитині можна брати ніж?",
+       "en": "May the child take the knife?",
+       "also": [
+        "Can the child take the knife?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Дитині не слід брати ніж, бо ніж гострий.",
+       "en": "The child should not take the knife because the knife is sharp.",
+       "also": [
+        "The child shouldn't take the knife because the knife is sharp."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
