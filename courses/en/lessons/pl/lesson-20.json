@@ -1,0 +1,950 @@
+{
+ "id": "lesson20",
+ "title": "Lekcja 20",
+ "subtitle": "the house, piętra, made of (z czego), into / out of",
+ "intro": "Lekcja dwudziesta: dom, piętra, liczebniki porządkowe, materiał z made of i określenia czasu.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekst / Czytanie",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "This house is tall.",
+       "lv": "Ten dom jest wysoki."
+      },
+      {
+       "id": "d.2",
+       "en": "It has four floors.",
+       "lv": "Ma cztery kondygnacje."
+      },
+      {
+       "id": "d.3",
+       "en": "There are windows and doors in the outside walls.",
+       "lv": "W murach są okna i drzwi."
+      },
+      {
+       "id": "d.4",
+       "en": "The outside walls are made of stone.",
+       "lv": "Mury są z kamienia."
+      },
+      {
+       "id": "d.5",
+       "en": "The inside walls and the doors are made of wood.",
+       "lv": "Ściany wewnętrzne i drzwi są z drewna."
+      },
+      {
+       "id": "d.6",
+       "en": "The windows are made of glass.",
+       "lv": "Okna są ze szkła."
+      },
+      {
+       "id": "d.7",
+       "en": "There are ten flats in the house.",
+       "lv": "W domu jest dziesięć mieszkań."
+      },
+      {
+       "id": "d.8",
+       "en": "Each flat has three rooms, a hall and a kitchen.",
+       "lv": "W każdym mieszkaniu są trzy pokoje, przedpokój i kuchnia."
+      },
+      {
+       "id": "d.9",
+       "en": "Under the roof there is an attic.",
+       "lv": "Pod dachem jest strych."
+      },
+      {
+       "id": "d.10",
+       "en": "Under the house there is a cellar.",
+       "lv": "Pod domem jest piwnica."
+      },
+      {
+       "id": "d.11",
+       "en": "There are three chimneys on the roof.",
+       "lv": "Na dachu są trzy kominy."
+      },
+      {
+       "id": "d.12",
+       "en": "The chimney sweep is climbing onto the roof. He is cleaning the chimneys.",
+       "lv": "Kominiarz wchodzi na dach. Czyści kominy."
+      },
+      {
+       "id": "d.13",
+       "en": "The city has many houses.",
+       "lv": "W mieście jest dużo domów."
+      },
+      {
+       "id": "d.14",
+       "en": "There are many flats in the houses.",
+       "lv": "W domach jest dużo mieszkań."
+      },
+      {
+       "id": "d.15",
+       "en": "Many people live in the flats.",
+       "lv": "W mieszkaniach mieszka wielu ludzi."
+      },
+      {
+       "id": "d.16",
+       "en": "All the people work.",
+       "lv": "Wszyscy ludzie pracują."
+      },
+      {
+       "id": "d.17",
+       "en": "All the people have to work.",
+       "lv": "Wszyscy ludzie muszą pracować."
+      },
+      {
+       "id": "d.18",
+       "en": "We live on the third floor.",
+       "lv": "Mieszkamy na trzecim piętrze."
+      },
+      {
+       "id": "d.19",
+       "en": "I have to carry the firewood up to the third floor.",
+       "lv": "Muszę wnieść drewno na trzecie piętro."
+      },
+      {
+       "id": "d.20",
+       "en": "I am carrying the firewood to the kitchen.",
+       "lv": "Niosę drewno do kuchni."
+      },
+      {
+       "id": "d.21",
+       "en": "I am putting the firewood into the stove.",
+       "lv": "Wkładam drewno do pieca."
+      },
+      {
+       "id": "d.22",
+       "en": "I am lighting the firewood.",
+       "lv": "Zapalam drewno."
+      },
+      {
+       "id": "d.23",
+       "en": "Soon the firewood is burning with a clear, bright flame.",
+       "lv": "Wkrótce drewno pali się jasnym, błyszczącym płomieniem."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Słówka",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "the house",
+       "lv": "dom",
+       "ipa": "dhe hałs"
+      },
+      {
+       "id": "v.2",
+       "en": "the floor",
+       "lv": "piętro, kondygnacja; podłoga",
+       "ipa": "dhe flo:"
+      },
+      {
+       "id": "v.3",
+       "en": "the stone wall",
+       "lv": "mur",
+       "ipa": "dhe stołn ło:l"
+      },
+      {
+       "id": "v.4",
+       "en": "the stone",
+       "lv": "kamień",
+       "ipa": "dhe stołn"
+      },
+      {
+       "id": "v.5",
+       "en": "the wood",
+       "lv": "drewno (materiał)",
+       "ipa": "dhe łud"
+      },
+      {
+       "id": "v.6",
+       "en": "the firewood",
+       "lv": "drewno (na opał)",
+       "ipa": "dhe FAJełud"
+      },
+      {
+       "id": "v.7",
+       "en": "the glass",
+       "lv": "szkło",
+       "ipa": "dhe gla:s"
+      },
+      {
+       "id": "v.8",
+       "en": "made of glass",
+       "lv": "ze szkła",
+       "ipa": "mejd ow gla:s"
+      },
+      {
+       "id": "v.9",
+       "en": "the flat",
+       "lv": "mieszkanie",
+       "ipa": "dhe flät"
+      },
+      {
+       "id": "v.10",
+       "en": "the hall",
+       "lv": "przedpokój",
+       "ipa": "dhe ho:l"
+      },
+      {
+       "id": "v.11",
+       "en": "the kitchen",
+       "lv": "kuchnia",
+       "ipa": "dhe KYczyn"
+      },
+      {
+       "id": "v.12",
+       "en": "the roof",
+       "lv": "dach",
+       "ipa": "dhe ru:f"
+      },
+      {
+       "id": "v.13",
+       "en": "the attic",
+       "lv": "strych",
+       "ipa": "dhi: ÄTyk"
+      },
+      {
+       "id": "v.14",
+       "en": "the cellar",
+       "lv": "piwnica",
+       "ipa": "dhe SEla"
+      },
+      {
+       "id": "v.15",
+       "en": "the chimney",
+       "lv": "komin",
+       "ipa": "dhe CZYMny"
+      },
+      {
+       "id": "v.16",
+       "en": "the chimney sweep",
+       "lv": "kominiarz",
+       "ipa": "dhe CZYMny słi:p"
+      },
+      {
+       "id": "v.17",
+       "en": "the city",
+       "lv": "miasto",
+       "ipa": "dhe SYty"
+      },
+      {
+       "id": "v.18",
+       "en": "live",
+       "lv": "mieszkać, żyć",
+       "ipa": "lyw"
+      },
+      {
+       "id": "v.19",
+       "en": "carry",
+       "lv": "nieść",
+       "ipa": "KÄry"
+      },
+      {
+       "id": "v.20",
+       "en": "climb",
+       "lv": "wchodzić, wspinać się (na górę)",
+       "ipa": "klajm"
+      },
+      {
+       "id": "v.21",
+       "en": "put into",
+       "lv": "wkładać",
+       "ipa": "put YNtu"
+      },
+      {
+       "id": "v.22",
+       "en": "the stove",
+       "lv": "piec",
+       "ipa": "dhe stołw"
+      },
+      {
+       "id": "v.23",
+       "en": "light",
+       "lv": "zapalać",
+       "ipa": "lajt"
+      },
+      {
+       "id": "v.24",
+       "en": "soon",
+       "lv": "wkrótce",
+       "ipa": "su:n"
+      },
+      {
+       "id": "v.25",
+       "en": "burn",
+       "lv": "palić się",
+       "ipa": "be:n"
+      },
+      {
+       "id": "v.26",
+       "en": "the flame",
+       "lv": "płomień",
+       "ipa": "dhe flejm"
+      },
+      {
+       "id": "v.27",
+       "en": "clear",
+       "lv": "jasny, wyraźny",
+       "ipa": "klija"
+      },
+      {
+       "id": "v.28",
+       "en": "bright",
+       "lv": "błyszczący, jasny",
+       "ipa": "brajt"
+      },
+      {
+       "id": "v.29",
+       "en": "the door",
+       "lv": "drzwi",
+       "ipa": "dhe do:"
+      },
+      {
+       "id": "v.30",
+       "en": "the window",
+       "lv": "okno",
+       "ipa": "dhe ŁYNdoł"
+      },
+      {
+       "id": "v.31",
+       "en": "the person, the people",
+       "lv": "człowiek, ludzie",
+       "ipa": "dhe PE:sen, dhe PI:pl"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatyka",
+   "groups": [
+    {
+     "title": "Piętro i mieszkanie",
+     "id": "g-stavs",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "W Wielkiej Brytanii piętra liczy się tak samo jak po polsku: parter to *the ground floor*, a pierwsze piętro to *the first floor*. Dlatego „trzecie piętro” to *the third floor*. W USA parter liczy się już jako pierwszy, więc numer jest tam o jeden wyższy niż po polsku."
+      },
+      {
+       "id": "g1.2",
+       "en": "We live on the third floor.",
+       "lv": "Mieszkamy na trzecim piętrze."
+      },
+      {
+       "id": "g1.3",
+       "en": "The flat has three rooms.",
+       "lv": "W mieszkaniu są trzy pokoje."
+      },
+      {
+       "id": "g1.4",
+       "lv": "Na piętrze — *on*: *on the third floor*. W mieszkaniu — *in*: *in the flat*. *floor* znaczy także „podłoga”."
+      }
+     ]
+    },
+    {
+     "title": "Liczebniki porządkowe",
+     "id": "g-karta",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Liczebniki porządkowe tworzy się zwykle za pomocą -th: *four* → *fourth*. Pierwszych trzech trzeba się nauczyć. Przed nimi stoi zwykle *the*: *the second house* — drugi dom. Nie odmieniają się one przez rodzaje."
+      },
+      {
+       "id": "g2.2",
+       "en": "first",
+       "lv": "pierwszy, pierwsza"
+      },
+      {
+       "id": "g2.3",
+       "en": "second",
+       "lv": "drugi, druga"
+      },
+      {
+       "id": "g2.4",
+       "en": "third",
+       "lv": "trzeci, trzecia"
+      },
+      {
+       "id": "g2.5",
+       "en": "fourth",
+       "lv": "czwarty, czwarta"
+      },
+      {
+       "id": "g2.6",
+       "en": "fifth",
+       "lv": "piąty, piąta"
+      }
+     ]
+    },
+    {
+     "title": "Z czego? — *made of* + materiał",
+     "id": "g-de",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Materiał, z którego coś jest, podaje się po *made of*, bez rodzajnika. W pytaniu *of* zostaje na końcu: *What are the doors made of?* — Z czego są drzwi?"
+      },
+      {
+       "id": "g3.2",
+       "en": "The outside walls are made of stone.",
+       "lv": "Mury są z kamienia."
+      },
+      {
+       "id": "g3.3",
+       "en": "The doors are made of wood.",
+       "lv": "Drzwi są z drewna."
+      },
+      {
+       "id": "g3.4",
+       "en": "The windows are made of glass.",
+       "lv": "Okna są ze szkła."
+      },
+      {
+       "id": "g3.5",
+       "lv": "*wall* znaczy zarówno „ściana”, jak i „mur”. Zewnętrzne mury domu to *the outside walls*, a pojedynczy kamienny mur — *a stone wall*."
+      }
+     ]
+    },
+    {
+     "title": "Kiedy? — określenia czasu",
+     "id": "g-kad",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Po angielsku „kiedy?” to *when?*. Słowo *ago* (temu) stoi, tak jak po polsku, po określeniu czasu, a nie przed nim. Często używane określenia czasu:"
+      },
+      {
+       "id": "g4.2",
+       "en": "during the day",
+       "lv": "w dzień"
+      },
+      {
+       "id": "g4.3",
+       "en": "at night",
+       "lv": "w nocy"
+      },
+      {
+       "id": "g4.4",
+       "en": "in summer",
+       "lv": "latem"
+      },
+      {
+       "id": "g4.5",
+       "en": "in January",
+       "lv": "w styczniu"
+      },
+      {
+       "id": "g4.6",
+       "en": "three days ago",
+       "lv": "trzy dni temu"
+      }
+     ]
+    },
+    {
+     "title": "*into*, *onto*, *out of*",
+     "id": "g-al",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Gdzie? — *in* (w) i *on* (na). Dokąd? — *into* i *onto*. Ruch na zewnątrz, „z”, to *out of*."
+      },
+      {
+       "id": "g5.2",
+       "en": "He is climbing onto the roof.",
+       "lv": "On wchodzi na dach. (dokąd?)"
+      },
+      {
+       "id": "g5.3",
+       "en": "He is standing on the roof.",
+       "lv": "On stoi na dachu. (gdzie?)"
+      },
+      {
+       "id": "g5.4",
+       "en": "into the kitchen, out of the house",
+       "lv": "do kuchni (dokąd?), z domu"
+      },
+      {
+       "id": "g5.5",
+       "en": "in the flat",
+       "lv": "w mieszkaniu (gdzie?)"
+      }
+     ]
+    },
+    {
+     "title": "Rzeczownik + rzeczownik",
+     "id": "g-salikt",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Po angielsku często stawia się dwa rzeczowniki obok siebie. Najważniejsze jest ostatnie słowo, a pierwsze mówi, jakie ono jest. Część takich nazw pisze się osobno, część — łącznie."
+      },
+      {
+       "id": "g6.2",
+       "en": "the kitchen door",
+       "lv": "drzwi do kuchni"
+      },
+      {
+       "id": "g6.3",
+       "en": "the stone house",
+       "lv": "kamienny dom"
+      },
+      {
+       "id": "g6.4",
+       "en": "the chimney sweep",
+       "lv": "kominiarz"
+      },
+      {
+       "id": "g6.5",
+       "en": "the fire + the wood = the firewood",
+       "lv": "drewno (na opał)"
+      }
+     ]
+    },
+    {
+     "title": "*light* — zapalać",
+     "id": "g-encender",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Słowo *light* ma kilka znaczeń: „zapalać”, „światło” oraz „lekki” lub „jasny”. Znaczenie wynika ze zdania."
+      },
+      {
+       "id": "g7.1",
+       "en": "I light",
+       "lv": "ja zapalam"
+      },
+      {
+       "id": "g7.2",
+       "en": "you light",
+       "lv": "ty zapalasz"
+      },
+      {
+       "id": "g7.3",
+       "en": "he / she lights",
+       "lv": "on / ona zapala"
+      },
+      {
+       "id": "g7.4",
+       "en": "we light",
+       "lv": "my zapalamy"
+      },
+      {
+       "id": "g7.5",
+       "en": "you light",
+       "lv": "wy zapalacie"
+      },
+      {
+       "id": "g7.6",
+       "en": "they light",
+       "lv": "oni / one zapalają"
+      }
+     ]
+    },
+    {
+     "title": "*carry* i *climb*",
+     "id": "g-subir",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "*carry* — nieść, *climb* — wchodzić, wspinać się. Jeśli niesie się coś na górę, dodaje się *up*. Po *he* i *she*: *he carries* (y → ies), *he climbs*."
+      },
+      {
+       "id": "g8.2",
+       "en": "I am carrying the firewood up to the third floor.",
+       "lv": "Wnoszę drewno na trzecie piętro."
+      },
+      {
+       "id": "g8.3",
+       "en": "The chimney sweep is climbing onto the roof.",
+       "lv": "Kominiarz wchodzi na dach."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Wymowa",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Litery b na końcu słowa *climb* się nie wymawia: (klajm)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Litery oo wymawia się długo lub krótko: *roof* (ru:f), *soon* (su:n), ale *wood* (łud)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Litery tch brzmią jak cz, a ch także brzmi zwykle jak cz: *chimney* (CZYMny), *kitchen* (KYczyn)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Liter gh w słowach *light* (lajt) i *bright* (brajt) się nie wymawia."
+      },
+      {
+       "id": "i.5",
+       "lv": "W słowach *door* (do:) i *floor* (flo:) litery oo wymawia się jak długie o, a r w Wielkiej Brytanii się nie wymawia."
+      },
+      {
+       "id": "i.6",
+       "lv": "W słowie *live* i jest krótkie, a końcowego e się nie wymawia: (lyw)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Ćwiczenie",
+   "intro": "Gdzie? — *in* lub *on*, dokąd? — *into*. Zapamiętaj: *in front of*, ale *under* i *cross* są bez *of*.",
+   "groups": [
+    {
+     "title": "Wstaw *in*, *on*, *into*, *of* lub *the*",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "en": "The wolf lives ... the forest.",
+       "answer": "The wolf lives in the forest."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "en": "This man lives ... the house.",
+       "answer": "This man lives in the house."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "en": "The chimney sweep is standing ... the roof.",
+       "answer": "The chimney sweep is standing on the roof."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "en": "The farmer works ... the field.",
+       "answer": "The farmer works in the field."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "en": "The farmer is working ... the meadow.",
+       "answer": "The farmer is working in the meadow."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "en": "The woodcutter is sawing the wood ... the barn.",
+       "answer": "The woodcutter is sawing the wood in the barn."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "en": "The pupil is putting the glass ... the table.",
+       "answer": "The pupil is putting the glass on the table."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "en": "The hunter is going ... the forest.",
+       "answer": "The hunter is going into the forest."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "en": "The cat is crawling under ... bench.",
+       "answer": "The cat is crawling under the bench."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "en": "The ball is rolling under ... wardrobe.",
+       "answer": "The ball is rolling under the wardrobe."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "en": "This man is crossing ... bridge.",
+       "answer": "This man is crossing the bridge."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "en": "That man is standing under ... bridge.",
+       "answer": "That man is standing under the bridge."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "en": "There is a mirror ... the wall.",
+       "answer": "There is a mirror on the wall."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "en": "The brother is putting the vase in front ... the mirror.",
+       "answer": "The brother is putting the vase in front of the mirror."
+      },
+      {
+       "id": "f.15",
+       "type": "fill",
+       "en": "The child likes running ... the street.",
+       "answer": "The child likes running into the street."
+      },
+      {
+       "id": "f.16",
+       "type": "fill",
+       "en": "The child likes playing ... the street.",
+       "answer": "The child likes playing in the street."
+      },
+      {
+       "id": "f.17",
+       "type": "fill",
+       "en": "The child likes playing ... the garden.",
+       "answer": "The child likes playing in the garden."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Przetłumacz",
+   "intro": "Powiedz po angielsku. Potem na karcie zobaczysz odpowiedź.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Co jest wysokie?",
+       "en": "What is tall?",
+       "also": [
+        "What's tall?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ile kondygnacji ma dom?",
+       "en": "How many floors does the house have?",
+       "also": [
+        "How many floors has the house got?",
+        "How many floors are there in the house?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Gdzie są okna i drzwi?",
+       "en": "Where are the windows and doors?",
+       "also": [
+        "Where are the windows and the doors?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Z czego są mury?",
+       "en": "What are the outside walls made of?",
+       "also": [
+        "What are the walls made of?",
+        "What are the stone walls made of?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Z czego są drzwi?",
+       "en": "What are the doors made of?",
+       "also": [
+        "What is the door made of?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Z czego są okna?",
+       "en": "What are the windows made of?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Gdzie jest dziesięć mieszkań?",
+       "en": "Where are there ten flats?",
+       "also": [
+        "Where are the ten flats?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Co jest w każdym mieszkaniu?",
+       "en": "What is there in each flat?",
+       "also": [
+        "What is in each flat?",
+        "What does each flat have?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Gdzie jest piwnica?",
+       "en": "Where is the cellar?",
+       "also": [
+        "Where's the cellar?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Gdzie jest strych?",
+       "en": "Where is the attic?",
+       "also": [
+        "Where's the attic?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Gdzie są trzy kominy?",
+       "en": "Where are there three chimneys?",
+       "also": [
+        "Where are the three chimneys?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Dokąd wchodzi kominiarz?",
+       "en": "Where is the chimney sweep climbing?",
+       "also": [
+        "Where is the chimney sweep climbing to?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Gdzie on stoi?",
+       "en": "Where is he standing?",
+       "also": [
+        "Where's he standing?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Co on robi?",
+       "en": "What is he doing?",
+       "also": [
+        "What's he doing?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Co jest w mieście?",
+       "en": "What does the city have?",
+       "also": [
+        "What is there in the city?",
+        "What has the city got?",
+        "What is in the city?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Gdzie jest dużo mieszkań?",
+       "en": "Where are there many flats?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Gdzie mieszka wielu ludzi?",
+       "en": "Where do many people live?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Kto pracuje?",
+       "en": "Who works?",
+       "also": [
+        "Who is working?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Kto musi pracować?",
+       "en": "Who has to work?",
+       "also": [
+        "Who must work?"
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Na którym piętrze mieszkasz?",
+       "en": "Which floor do you live on?",
+       "also": [
+        "What floor do you live on?"
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Dokąd musisz zanieść drewno?",
+       "en": "Where do you have to carry the firewood?",
+       "also": [
+        "Where do you have to carry the firewood to?",
+        "Where must you carry the firewood?"
+       ]
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Gdzie wkładasz drewno?",
+       "en": "Where are you putting the firewood?",
+       "also": [
+        "Where do you put the firewood?"
+       ]
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Co zapalasz?",
+       "en": "What are you lighting?",
+       "also": [
+        "What do you light?"
+       ]
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Co pali się jasnym płomieniem?",
+       "en": "What is burning brightly?",
+       "also": [
+        "What burns brightly?"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

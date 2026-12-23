@@ -1,0 +1,352 @@
+{
+ "id": "pageSentences",
+ "title": "Budowa zdania",
+ "subtitle": "Szyk wyrazów, pytanie, not",
+ "intro": "W zdaniu angielskim szyk wyrazów jest ścisły: najpierw ten, kto wykonuje czynność, potem czasownik, potem reszta. Pytanie i przeczenie wymagają słowa pomocniczego: *am*, *is*, *are* lub *do*, *does*.",
+ "sections": [
+  {
+   "key": "kartiba",
+   "title": "Szyk wyrazów",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.0",
+       "lv": "Kto wykonuje czynność? + czasownik + kogo? co? + gdzie? lub kiedy? Końcówki rzeczowników nie pokazują, kto co robi, dlatego słów nie wolno swobodnie przestawiać."
+      },
+      {
+       "id": "k.1",
+       "en": "Mary is singing.",
+       "lv": "Mary śpiewa."
+      },
+      {
+       "id": "k.2",
+       "en": "Paul is drawing a house.",
+       "lv": "Paul rysuje dom."
+      },
+      {
+       "id": "k.3",
+       "en": "Paul sees Mary.",
+       "lv": "Paul widzi Mary."
+      },
+      {
+       "id": "k.4",
+       "en": "Mary sees Paul.",
+       "lv": "Mary widzi Paula."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautajums",
+   "title": "Pytanie z *am*, *is*, *are*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "j.0",
+       "lv": "*am*, *is* lub *are* staje przed tym, kto wykonuje czynność. Osobnego słowa „czy” w języku angielskim nie ma."
+      },
+      {
+       "id": "j.1",
+       "en": "You are coming.",
+       "lv": "Przychodzisz."
+      },
+      {
+       "id": "j.2",
+       "en": "Are you coming?",
+       "lv": "Czy przychodzisz?"
+      },
+      {
+       "id": "j.3",
+       "en": "He is singing.",
+       "lv": "On śpiewa."
+      },
+      {
+       "id": "j.4",
+       "en": "Is he singing?",
+       "lv": "Czy on śpiewa?"
+      },
+      {
+       "id": "j.5",
+       "en": "Are you standing? Yes, I am standing.",
+       "lv": "Czy stoisz? Tak, stoję."
+      },
+      {
+       "id": "j.6",
+       "en": "Are you going? Yes, we are going.",
+       "lv": "Czy wy idziecie? Tak, idziemy."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "do",
+   "title": "Pytanie z *do*, *does*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.0",
+       "lv": "W zwykłym czasie teraźniejszym (często, zawsze, w ogóle) pytanie zaczyna się od *do*, a jeśli osobą jest *he*, *she* lub *it* — od *does*. Czasownik jest wtedy bez -s."
+      },
+      {
+       "id": "d.1",
+       "en": "You sing.",
+       "lv": "Śpiewasz."
+      },
+      {
+       "id": "d.2",
+       "en": "Do you sing?",
+       "lv": "Czy śpiewasz?"
+      },
+      {
+       "id": "d.3",
+       "en": "He works.",
+       "lv": "On pracuje."
+      },
+      {
+       "id": "d.4",
+       "en": "Does he work?",
+       "lv": "Czy on pracuje?"
+      },
+      {
+       "id": "d.5",
+       "lv": "*am*, *is*, *are* i *do*, *does* nie występują razem w jednym pytaniu: *Are you singing?* lub *Do you sing?*"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "persona",
+   "title": "Zaimka osobowego nie wolno opuszczać",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.0",
+       "lv": "Po polsku można powiedzieć „Śpiewam”. Po angielsku *I*, *you*, *he* … trzeba wypowiedzieć (z wyjątkiem trybu rozkazującego), bo forma czasownika tego nie pokazuje."
+      },
+      {
+       "id": "i.1",
+       "en": "I am singing.",
+       "lv": "Śpiewam."
+      },
+      {
+       "id": "i.2",
+       "en": "Are you coming?",
+       "lv": "Czy przychodzisz?"
+      },
+      {
+       "id": "i.3",
+       "en": "He is singing, but she is working.",
+       "lv": "On śpiewa, ale ona pracuje."
+      },
+      {
+       "id": "i.4",
+       "en": "It is raining.",
+       "lv": "Pada deszcz. Tutaj także potrzebne jest *it*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautvardi",
+   "title": "Pytania z wyrazem pytającym",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "q.0",
+       "lv": "Wyraz pytający (*what*, *who*, *where* …) stoi na samym początku. Po nim szyk jest taki sam jak w innych pytaniach."
+      },
+      {
+       "id": "q.1",
+       "en": "What are you doing?",
+       "lv": "Co robisz?"
+      },
+      {
+       "id": "q.2",
+       "en": "What is he doing?",
+       "lv": "Co on robi?"
+      },
+      {
+       "id": "q.3",
+       "en": "What is she doing?",
+       "lv": "Co ona robi?"
+      },
+      {
+       "id": "q.4",
+       "en": "What are they doing?",
+       "lv": "Co oni robią?"
+      },
+      {
+       "id": "q.5",
+       "en": "Where do you work?",
+       "lv": "Gdzie pracujesz?"
+      },
+      {
+       "id": "q.6",
+       "en": "Who is singing?",
+       "lv": "Kto śpiewa?"
+      },
+      {
+       "id": "q.7",
+       "lv": "Jeśli *who* znaczy „kto?”, *do* i *does* nie są potrzebne: *Who works here?* — Kto tu pracuje?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "noliegums",
+   "title": "Przeczenie z *not*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.0",
+       "lv": "*not* stoi po *am*, *is*, *are*. W zwykłym czasie teraźniejszym przed czasownikiem mówi się *do not* lub *does not*."
+      },
+      {
+       "id": "n.1",
+       "en": "I am not playing.",
+       "lv": "Nie bawię się (teraz)."
+      },
+      {
+       "id": "n.2",
+       "en": "Paul is not asking.",
+       "lv": "Paul nie pyta."
+      },
+      {
+       "id": "n.3",
+       "en": "He is not coming.",
+       "lv": "On nie przychodzi."
+      },
+      {
+       "id": "n.4",
+       "en": "They are not singing.",
+       "lv": "Oni / one nie śpiewają."
+      },
+      {
+       "id": "n.5",
+       "en": "I do not play.",
+       "lv": "Nie bawię się (w ogóle, zwykle)."
+      },
+      {
+       "id": "n.6",
+       "en": "He does not work here.",
+       "lv": "On tu nie pracuje."
+      },
+      {
+       "id": "n.7",
+       "lv": "W rozmowie używa się form skróconych: *isn't*, *aren't*, *don't*, *doesn't*. *I am not* skraca się inaczej: *I'm not*."
+      },
+      {
+       "id": "n.8",
+       "lv": "„Nie” jako odpowiedź to *no*, a „nie” przy czasowniku to *not*: *Are you playing? No, I am not playing.* — Czy się bawisz? Nie, nie bawię się."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "isi",
+   "title": "Krótkie odpowiedzi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.0",
+       "lv": "Po angielsku często odpowiada się krótko, ale nie tylko *yes* lub *no*. Powtórz osobę i słowo pomocnicze."
+      },
+      {
+       "id": "a.1",
+       "en": "Are you coming? Yes, I am.",
+       "lv": "Czy przychodzisz? Tak."
+      },
+      {
+       "id": "a.2",
+       "en": "Is he working? No, he is not.",
+       "lv": "Czy on pracuje? Nie."
+      },
+      {
+       "id": "a.3",
+       "en": "Do you sing? Yes, I do.",
+       "lv": "Czy śpiewasz? Tak."
+      },
+      {
+       "id": "a.4",
+       "en": "Does she draw? No, she does not.",
+       "lv": "Czy ona rysuje? Nie."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Zdania z lekcji 2",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "en": "Are you playing? No, I am not playing; I am working.",
+       "lv": "Czy się bawisz? Nie, nie bawię się, pracuję."
+      },
+      {
+       "id": "t.2",
+       "en": "Paul is not asking; he is working.",
+       "lv": "Paul nie pyta, on pracuje."
+      },
+      {
+       "id": "t.3",
+       "en": "Are you working? No, I am not working; I am singing.",
+       "lv": "Czy pracujesz? Nie, nie pracuję, śpiewam."
+      },
+      {
+       "id": "t.4",
+       "en": "What is Paul doing? He is playing.",
+       "lv": "Co robi Paul? Bawi się."
+      },
+      {
+       "id": "t.5",
+       "en": "What is Mary doing? She is singing.",
+       "lv": "Co robi Mary? Śpiewa."
+      },
+      {
+       "id": "t.6",
+       "en": "Paul is playing, but Mary is singing.",
+       "lv": "Paul się bawi, a Mary śpiewa."
+      },
+      {
+       "id": "t.7",
+       "en": "Are you singing? No, we are not singing; we are working.",
+       "lv": "Czy śpiewacie? Nie, nie śpiewamy, pracujemy."
+      },
+      {
+       "id": "t.8",
+       "en": "What are Paul and Mary doing? They are asking. They are not answering.",
+       "lv": "Co robią Paul i Mary? Pytają. Nie odpowiadają."
+      },
+      {
+       "id": "t.9",
+       "en": "Who is working? We are working. We are doing sums and drawing.",
+       "lv": "Kto pracuje? My pracujemy. Rachujemy i rysujemy."
+      },
+      {
+       "id": "t.10",
+       "en": "They are coming, asking, answering, working, playing, singing and going.",
+       "lv": "Przychodzą, pytają, odpowiadają, pracują, bawią się, śpiewają i idą."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,479 @@
+{
+ "id": "lesson7",
+ "title": "Lekcja 7",
+ "subtitle": "Tryb rozkazujący, forma grzecznościowa i liczba mnoga",
+ "intro": "Lekcja siódma: tryb rozkazujący, forma grzecznościowa i liczba mnoga.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogi / zdania",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Jack, sing a song! What are you doing? I am singing a song.",
+       "lv": "Jack, zaśpiewaj piosenkę! Co robisz? Śpiewam piosenkę."
+      },
+      {
+       "id": "d.2",
+       "en": "Jack and Helen, sing a song! What are you doing? We are singing a song.",
+       "lv": "Jack i Helen, zaśpiewajcie piosenkę! Co robicie? Śpiewamy piosenkę."
+      },
+      {
+       "id": "d.3",
+       "en": "Mrs Miller, please sing a song! What are you doing? I am singing a song.",
+       "lv": "Pani Miller, proszę zaśpiewać piosenkę! Co pani robi? Śpiewam piosenkę."
+      },
+      {
+       "id": "d.4",
+       "en": "Jack, count the plates! What is Jack doing? He is counting the plates.",
+       "lv": "Jack, policz talerze! Co robi Jack? Liczy talerze."
+      },
+      {
+       "id": "d.5",
+       "en": "Jack and Helen, count the plates! What are Jack and Helen doing? They are counting the plates.",
+       "lv": "Jack i Helen, policzcie talerze! Co robią Jack i Helen? Liczą talerze."
+      },
+      {
+       "id": "d.6",
+       "en": "Mrs Miller, please count the plates!",
+       "lv": "Pani Miller, proszę policzyć talerze!"
+      },
+      {
+       "id": "d.7",
+       "en": "Jack, open the window! What is Jack doing? He is opening the window.",
+       "lv": "Jack, otwórz okno! Co robi Jack? Otwiera okno."
+      },
+      {
+       "id": "d.8",
+       "en": "Jack and Helen, open the windows! What are Jack and Helen doing? They are opening the windows.",
+       "lv": "Jack i Helen, otwórzcie okna! Co robią Jack i Helen? Otwierają okna."
+      },
+      {
+       "id": "d.9",
+       "en": "Mrs Miller, please open all the windows!",
+       "lv": "Pani Miller, proszę otworzyć wszystkie okna!"
+      },
+      {
+       "id": "d.10",
+       "en": "Mrs Miller is opening all the windows.",
+       "lv": "Pani Miller otwiera wszystkie okna."
+      },
+      {
+       "id": "d.0",
+       "lv": "Gdy coś się pokazuje lub nazywa, po angielsku o jednej rzeczy mówi się *This is …*, a o kilku — *These are …*. Po polsku jest tu „to jest” i „to są”."
+      },
+      {
+       "id": "d.11",
+       "en": "This is the mirror. These are the mirrors.",
+       "lv": "To jest lustro. To są lustra."
+      },
+      {
+       "id": "d.12",
+       "en": "This is the cloth. These are the cloths.",
+       "lv": "To jest ścierka. To są ścierki."
+      },
+      {
+       "id": "d.13",
+       "en": "This is the spade. These are the spades.",
+       "lv": "To jest łopata. To są łopaty."
+      },
+      {
+       "id": "d.14",
+       "en": "This is the broom. These are the brooms.",
+       "lv": "To jest miotła. To są miotły."
+      },
+      {
+       "id": "d.15",
+       "en": "This is the dustpan. These are the dustpans.",
+       "lv": "To jest szufelka. To są szufelki."
+      },
+      {
+       "id": "d.16",
+       "en": "This is the bowl. These are the bowls.",
+       "lv": "To jest miska. To są miski."
+      },
+      {
+       "id": "d.17",
+       "en": "This is the room. These are the rooms.",
+       "lv": "To jest pokój. To są pokoje."
+      },
+      {
+       "id": "d.18",
+       "en": "This is the bank. These are the banks.",
+       "lv": "To jest brzeg. To są brzegi."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Słowa",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "sing",
+       "lv": "śpiewać",
+       "ipa": "syng"
+      },
+      {
+       "id": "v.2",
+       "en": "sing!",
+       "lv": "śpiewaj!",
+       "ipa": "syng"
+      },
+      {
+       "id": "v.3",
+       "en": "sing!",
+       "lv": "śpiewajcie! (do kilku osób)",
+       "ipa": "syng"
+      },
+      {
+       "id": "v.4",
+       "en": "please sing!",
+       "lv": "proszę śpiewać! (grzecznie)",
+       "ipa": "pli:z syng"
+      },
+      {
+       "id": "v.5",
+       "en": "the song",
+       "lv": "piosenka",
+       "ipa": "dhe song"
+      },
+      {
+       "id": "v.6",
+       "en": "you",
+       "lv": "pan, pani",
+       "ipa": "ju:"
+      },
+      {
+       "id": "v.7",
+       "en": "count",
+       "lv": "liczyć",
+       "ipa": "kałnt"
+      },
+      {
+       "id": "v.8",
+       "en": "Mrs Miller",
+       "lv": "pani Miller",
+       "ipa": "MYsyz MYla"
+      },
+      {
+       "id": "v.9",
+       "en": "open",
+       "lv": "otwierać",
+       "ipa": "OŁpen"
+      },
+      {
+       "id": "v.10",
+       "en": "the window",
+       "lv": "okno",
+       "ipa": "dhe ŁYNdoł"
+      },
+      {
+       "id": "v.11",
+       "en": "all",
+       "lv": "wszyscy, wszystkie",
+       "ipa": "o:l"
+      },
+      {
+       "id": "v.12",
+       "en": "the mirror",
+       "lv": "lustro",
+       "ipa": "dhe MYra"
+      },
+      {
+       "id": "v.13",
+       "en": "the cloth",
+       "lv": "ścierka",
+       "ipa": "dhe kloth"
+      },
+      {
+       "id": "v.14",
+       "en": "the spade",
+       "lv": "łopata (do kopania)",
+       "ipa": "dhe spejd"
+      },
+      {
+       "id": "v.15",
+       "en": "the broom",
+       "lv": "miotła",
+       "ipa": "dhe bru:m"
+      },
+      {
+       "id": "v.16",
+       "en": "the dustpan",
+       "lv": "szufelka (na śmieci)",
+       "ipa": "dhe DASTpän"
+      },
+      {
+       "id": "v.17",
+       "en": "the bowl",
+       "lv": "miska",
+       "ipa": "dhe bołl"
+      },
+      {
+       "id": "v.18",
+       "en": "the room",
+       "lv": "pokój",
+       "ipa": "dhe ru:m"
+      },
+      {
+       "id": "v.19",
+       "en": "the bank",
+       "lv": "brzeg (rzeki); to samo słowo znaczy także „bank”",
+       "ipa": "dhe bänk"
+      },
+      {
+       "id": "v.20",
+       "en": "please",
+       "lv": "proszę",
+       "ipa": "pli:z"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Wymowa",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Dwie litery oo w słowach *broom* (bru:m) i *room* (ru:m) wymawia się jak długie u."
+      },
+      {
+       "id": "i.2",
+       "lv": "Litery ow w słowach *window* (ŁYNdoł) i *bowl* (bołl) wymawia się jak oł. W słowie *now* (nał) brzmią jak ał."
+      },
+      {
+       "id": "i.3",
+       "lv": "Nieakcentowane er i or na końcu dłuższego słowa wymawia się jak krótkie a, a r nie słychać: *Miller* (MYla), *mirror* (MYra)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatyka",
+   "groups": [
+    {
+     "title": "1. Polecenie dla jednej osoby",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Tryb rozkazujący to w języku angielskim podstawowa forma czasownika. Nie ma końcówki, a słowa *you* się nie mówi."
+      },
+      {
+       "id": "g1.2",
+       "en": "sing!, count!, open!, answer!",
+       "lv": "śpiewaj!, licz!, otwórz!, odpowiedz!"
+      },
+      {
+       "id": "g1.3",
+       "lv": "Wyjątków prawie nie ma: także czasowniki, które zmieniają się w czasie teraźniejszym, mają w trybie rozkazującym formę podstawową (*he goes*, ale *Go!*)."
+      },
+      {
+       "id": "g1.4",
+       "en": "come!, go!, do!, go out!",
+       "lv": "przyjdź!, idź!, zrób!, wyjdź!"
+      }
+     ]
+    },
+    {
+     "title": "2. Polecenie dla kilku osób",
+     "id": "g-vos",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Polecenie dla kilku osób brzmi dokładnie tak samo. Do kogo się mówi, wynika ze zwrotu: *Jack, sing!* — Jack, śpiewaj! *Jack and Helen, sing!* — Jack i Helen, śpiewajcie!"
+      },
+      {
+       "id": "g2.2",
+       "en": "sing!, count!, open!, answer!, come!, go!",
+       "lv": "śpiewajcie!, liczcie!, otwórzcie!, odpowiedzcie!, przyjdźcie!, idźcie!"
+      }
+     ]
+    },
+    {
+     "title": "3. Grzeczne polecenie",
+     "id": "g-usted",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Osobnej formy grzecznościowej nie ma. Aby grzecznie poprosić, dodaj *please* — proszę. Na początku zdania nie stawia się po nim przecinka, ale na końcu przed *please* przecinek jest."
+      },
+      {
+       "id": "g3.2",
+       "en": "Please sing! Sing, please!",
+       "lv": "Proszę śpiewać!"
+      },
+      {
+       "id": "g3.3",
+       "en": "Please open the window! Open the window, please!",
+       "lv": "Proszę otworzyć okno!"
+      },
+      {
+       "id": "g3.4",
+       "lv": "W zwrotach *Mrs* z nazwiskiem znaczy „pani”, a *Mr* z nazwiskiem — „pan”: *Mrs Miller* — pani Miller, *Mr Miller* — pan Miller. Rodzajnika przed nimi nie ma."
+      }
+     ]
+    },
+    {
+     "title": "4. Zakaz: *don't*",
+     "id": "g-dont",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Jeśli czegoś nie wolno lub nie należy robić, przed czasownikiem stawia się *don't*. Pełna forma to *do not*."
+      },
+      {
+       "id": "g4.2",
+       "en": "Don't sing! Don't open the window!",
+       "lv": "Nie śpiewaj! Nie otwieraj okna!"
+      },
+      {
+       "id": "g4.3",
+       "en": "Please don't go!",
+       "lv": "Proszę, nie idź! Proszę nie iść!"
+      }
+     ]
+    },
+    {
+     "title": "5. *count* — liczyć",
+     "id": "g-contar",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "I count",
+       "lv": "ja liczę"
+      },
+      {
+       "id": "g5.2",
+       "en": "you count",
+       "lv": "ty liczysz"
+      },
+      {
+       "id": "g5.3",
+       "en": "he / she counts",
+       "lv": "on / ona liczy"
+      },
+      {
+       "id": "g5.4",
+       "en": "we count",
+       "lv": "my liczymy"
+      },
+      {
+       "id": "g5.5",
+       "en": "you count",
+       "lv": "wy liczycie"
+      },
+      {
+       "id": "g5.6",
+       "en": "they count",
+       "lv": "oni / one liczą"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Ćwiczenie",
+   "intro": "Podaj trzy polecenia: zwykłe, przeczące i grzeczne.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "ask: Ask! / Don't ask! / Please ask!",
+       "lv": "pytać — zapytaj! / nie pytaj! / proszę zapytać!"
+      },
+      {
+       "id": "u.2",
+       "en": "answer: Answer! / Don't answer! / Please answer!",
+       "lv": "odpowiadać — odpowiedz! / nie odpowiadaj! / proszę odpowiedzieć!"
+      },
+      {
+       "id": "u.3",
+       "en": "praise: Praise him! / Don't praise him! / Please praise him!",
+       "lv": "chwalić — pochwal go! / nie chwal go! / proszę go pochwalić!"
+      },
+      {
+       "id": "u.4",
+       "en": "love: Love him! / Don't love him! / Please love him!",
+       "lv": "kochać — kochaj go! / nie kochaj go! / proszę go kochać!"
+      },
+      {
+       "id": "u.5",
+       "en": "count: Count! / Don't count! / Please count!",
+       "lv": "liczyć — licz! / nie licz! / proszę liczyć!"
+      },
+      {
+       "id": "u.6",
+       "en": "show: Show it! / Don't show it! / Please show it!",
+       "lv": "pokazywać — pokaż to! / nie pokazuj tego! / proszę to pokazać!"
+      },
+      {
+       "id": "u.7",
+       "en": "draw: Draw! / Don't draw! / Please draw!",
+       "lv": "rysować — rysuj! / nie rysuj! / proszę rysować!"
+      },
+      {
+       "id": "u.8",
+       "en": "do sums: Do sums! / Don't do sums! / Please do sums!",
+       "lv": "rachować — rachuj! / nie rachuj! / proszę rachować!"
+      },
+      {
+       "id": "u.9",
+       "en": "work: Work! / Don't work! / Please work!",
+       "lv": "pracować — pracuj! / nie pracuj! / proszę pracować!"
+      },
+      {
+       "id": "u.10",
+       "en": "come: Come! / Don't come! / Please come!",
+       "lv": "przychodzić — przyjdź! / nie przychodź! / proszę przyjść!"
+      },
+      {
+       "id": "u.11",
+       "en": "go: Go! / Don't go! / Please go!",
+       "lv": "iść — idź! / nie idź! / proszę iść!"
+      },
+      {
+       "id": "u.12",
+       "en": "stand: Stand! / Don't stand! / Please stand!",
+       "lv": "stać — stój! / nie stój! / proszę stać!"
+      },
+      {
+       "id": "u.13",
+       "en": "open: Open it! / Don't open it! / Please open it!",
+       "lv": "otwierać — otwórz to! / nie otwieraj tego! / proszę to otworzyć!"
+      },
+      {
+       "id": "u.14",
+       "en": "sing: Sing! / Don't sing! / Please sing!",
+       "lv": "śpiewać — śpiewaj! / nie śpiewaj! / proszę śpiewać!"
+      },
+      {
+       "id": "u.15",
+       "en": "do: Do it! / Don't do it! / Please do it!",
+       "lv": "robić — zrób to! / nie rób tego! / proszę to zrobić!"
+      },
+      {
+       "id": "u.16",
+       "en": "take: Take it! / Don't take it! / Please take it!",
+       "lv": "brać — weź to! / nie bierz tego! / proszę to wziąć!"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

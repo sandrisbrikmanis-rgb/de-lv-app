@@ -1,0 +1,837 @@
+{
+ "id": "lesson11",
+ "title": "Lekcja 11",
+ "subtitle": "have, not any / no, posiadanie i rzeczowniki złożone",
+ "intro": "Lekcja jedenasta: have, przeczenie z not any i no, wyrażanie posiadania, rzeczowniki złożone i szyk wyrazów z because.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogi / zdania",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I have a brother.",
+       "lv": "Ja mam brata."
+      },
+      {
+       "id": "d.2",
+       "en": "You have a brother.",
+       "lv": "Ty masz brata."
+      },
+      {
+       "id": "d.3",
+       "en": "He has a brother.",
+       "lv": "On ma brata."
+      },
+      {
+       "id": "d.4",
+       "en": "She has a brother.",
+       "lv": "Ona ma brata."
+      },
+      {
+       "id": "d.5",
+       "en": "The child has a brother.",
+       "lv": "Dziecko ma brata."
+      },
+      {
+       "id": "d.6",
+       "en": "We have a brother.",
+       "lv": "My mamy brata."
+      },
+      {
+       "id": "d.7",
+       "en": "You have a brother.",
+       "lv": "Wy macie brata."
+      },
+      {
+       "id": "d.8",
+       "en": "They have a brother.",
+       "lv": "Oni mają brata."
+      },
+      {
+       "id": "d.9",
+       "en": "I do not have any brothers.",
+       "lv": "Ja nie mam żadnego brata."
+      },
+      {
+       "id": "d.10",
+       "en": "You do not have any brothers.",
+       "lv": "Ty nie masz żadnego brata."
+      },
+      {
+       "id": "d.11",
+       "en": "He does not have any brothers.",
+       "lv": "On nie ma żadnego brata."
+      },
+      {
+       "id": "d.12",
+       "en": "She does not have any brothers.",
+       "lv": "Ona nie ma żadnego brata."
+      },
+      {
+       "id": "d.13",
+       "en": "The child does not have any brothers.",
+       "lv": "Dziecko nie ma żadnego brata."
+      },
+      {
+       "id": "d.14",
+       "en": "We do not have any brothers.",
+       "lv": "My nie mamy żadnego brata."
+      },
+      {
+       "id": "d.15",
+       "en": "You do not have any brothers.",
+       "lv": "Wy nie macie żadnego brata."
+      },
+      {
+       "id": "d.16",
+       "en": "They do not have any brothers.",
+       "lv": "Oni nie mają żadnego brata."
+      },
+      {
+       "id": "d.17",
+       "en": "I have a room.",
+       "lv": "Mam pokój."
+      },
+      {
+       "id": "d.18",
+       "en": "The room is not big, but it is bright and warm.",
+       "lv": "Pokój nie jest duży, ale jest jasny i ciepły."
+      },
+      {
+       "id": "d.19",
+       "en": "The room has a window.",
+       "lv": "W pokoju jest okno."
+      },
+      {
+       "id": "d.20",
+       "en": "The window is wide.",
+       "lv": "Okno jest szerokie."
+      },
+      {
+       "id": "d.21",
+       "en": "You have a desk.",
+       "lv": "Masz biurko."
+      },
+      {
+       "id": "d.22",
+       "en": "There are three books there.",
+       "lv": "Tam leżą trzy książki."
+      },
+      {
+       "id": "d.23",
+       "en": "Anna has a pen, a pencil and a rubber.",
+       "lv": "Anna ma długopis, ołówek i gumkę."
+      },
+      {
+       "id": "d.24",
+       "en": "Anna is writing and asks, “Frank, are you writing too?”",
+       "lv": "Anna pisze i pyta: „Frank, czy ty też piszesz?”"
+      },
+      {
+       "id": "d.25",
+       "en": "Frank answers, “I cannot write. I do not have an exercise book, a pencil or a rubber.”",
+       "lv": "Frank odpowiada: „Nie mogę pisać. Nie mam ani zeszytu, ani ołówka, ani gumki”."
+      },
+      {
+       "id": "d.26",
+       "en": "Anna says, “Take this exercise book and this pencil. We will work together.”",
+       "lv": "Anna mówi: „Weź ten zeszyt i ten ołówek. Będziemy pracować razem”."
+      },
+      {
+       "id": "d.27",
+       "en": "Anna and Frank often work together.",
+       "lv": "Anna i Frank często pracują razem."
+      },
+      {
+       "id": "d.28",
+       "en": "They are friends.",
+       "lv": "Są przyjaciółmi."
+      },
+      {
+       "id": "d.29",
+       "en": "What do you have? I have a wardrobe, a table and two chairs.",
+       "lv": "Co masz? Mam szafę, stół i dwa krzesła."
+      },
+      {
+       "id": "d.30",
+       "en": "What do you have? We have a table lamp, a bookshelf and a map.",
+       "lv": "Co macie? Mamy lampę biurkową, półkę na książki i mapę."
+      },
+      {
+       "id": "d.31",
+       "en": "Who is happy?",
+       "lv": "Kto jest szczęśliwy?"
+      },
+      {
+       "id": "d.32",
+       "en": "I am happy because I have a father and a mother.",
+       "lv": "Jestem szczęśliwy, bo mam ojca i matkę."
+      },
+      {
+       "id": "d.33",
+       "en": "We are happy because we have brothers and sisters.",
+       "lv": "Jesteśmy szczęśliwi, bo mamy braci i siostry."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Słowa",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "I have",
+       "lv": "ja mam",
+       "ipa": "aj häw"
+      },
+      {
+       "id": "v.2",
+       "en": "you have",
+       "lv": "ty masz",
+       "ipa": "ju: häw"
+      },
+      {
+       "id": "v.3",
+       "en": "he has",
+       "lv": "on ma",
+       "ipa": "hi: häz"
+      },
+      {
+       "id": "v.4",
+       "en": "we have",
+       "lv": "my mamy",
+       "ipa": "łi: häw"
+      },
+      {
+       "id": "v.5",
+       "en": "you have",
+       "lv": "wy macie",
+       "ipa": "ju: häw"
+      },
+      {
+       "id": "v.6",
+       "en": "they have",
+       "lv": "oni mają",
+       "ipa": "dhej häw"
+      },
+      {
+       "id": "v.7",
+       "en": "the brother",
+       "lv": "brat",
+       "ipa": "dhe BRAdha"
+      },
+      {
+       "id": "v.8",
+       "en": "the brothers",
+       "lv": "bracia",
+       "ipa": "dhe BRAdhaz"
+      },
+      {
+       "id": "v.9",
+       "en": "the room",
+       "lv": "pokój",
+       "ipa": "dhe ru:m"
+      },
+      {
+       "id": "v.10",
+       "en": "is not",
+       "lv": "nie jest",
+       "ipa": "yz not"
+      },
+      {
+       "id": "v.11",
+       "en": "big",
+       "lv": "duży",
+       "ipa": "byg"
+      },
+      {
+       "id": "v.12",
+       "en": "bright",
+       "lv": "jasny",
+       "ipa": "brajt"
+      },
+      {
+       "id": "v.13",
+       "en": "warm",
+       "lv": "ciepły",
+       "ipa": "ło:m"
+      },
+      {
+       "id": "v.14",
+       "en": "wide",
+       "lv": "szeroki",
+       "ipa": "łajd"
+      },
+      {
+       "id": "v.15",
+       "en": "the desk",
+       "lv": "biurko",
+       "ipa": "dhe desk"
+      },
+      {
+       "id": "v.16",
+       "en": "there",
+       "lv": "tam",
+       "ipa": "dhea"
+      },
+      {
+       "id": "v.17",
+       "en": "not any",
+       "lv": "żaden, żadna",
+       "ipa": "not ENy"
+      },
+      {
+       "id": "v.18",
+       "en": "together",
+       "lv": "razem",
+       "ipa": "teGEdha"
+      },
+      {
+       "id": "v.19",
+       "en": "often",
+       "lv": "często",
+       "ipa": "OFen"
+      },
+      {
+       "id": "v.20",
+       "en": "the friend",
+       "lv": "przyjaciel",
+       "ipa": "dhe frend"
+      },
+      {
+       "id": "v.21",
+       "en": "the friends",
+       "lv": "przyjaciele",
+       "ipa": "dhe frendz"
+      },
+      {
+       "id": "v.22",
+       "en": "the wardrobe",
+       "lv": "szafa",
+       "ipa": "dhe ŁO:drołb"
+      },
+      {
+       "id": "v.23",
+       "en": "the chair",
+       "lv": "krzesło",
+       "ipa": "dhe czea"
+      },
+      {
+       "id": "v.24",
+       "en": "the chairs",
+       "lv": "krzesła",
+       "ipa": "dhe czeaz"
+      },
+      {
+       "id": "v.25",
+       "en": "the table lamp",
+       "lv": "lampa biurkowa",
+       "ipa": "dhe TEJBl lämp"
+      },
+      {
+       "id": "v.26",
+       "en": "the bookshelf",
+       "lv": "półka na książki",
+       "ipa": "dhe BUKszelf"
+      },
+      {
+       "id": "v.27",
+       "en": "the map",
+       "lv": "mapa",
+       "ipa": "dhe mäp"
+      },
+      {
+       "id": "v.28",
+       "en": "the rubber",
+       "lv": "gumka (do mazania)",
+       "ipa": "dhe RABa"
+      },
+      {
+       "id": "v.29",
+       "en": "happy",
+       "lv": "szczęśliwy",
+       "ipa": "HÄpy"
+      },
+      {
+       "id": "v.30",
+       "en": "because",
+       "lv": "bo, ponieważ",
+       "ipa": "byKOZ"
+      },
+      {
+       "id": "v.31",
+       "en": "the sister",
+       "lv": "siostra",
+       "ipa": "dhe SYSta"
+      },
+      {
+       "id": "v.32",
+       "en": "the sisters",
+       "lv": "siostry",
+       "ipa": "dhe SYStaz"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Wymowa",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Literę h na początku słowa wymawia się jak lekki wydech, a nie jak polskie ch: *have* (häw), *happy* (HÄpy)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Litery th w środku słowa między samogłoskami często wymawia się dźwięcznie, jako dh: *brother* (BRAdha), *together* (teGEdha)."
+      },
+      {
+       "id": "i.3",
+       "lv": "W słowie *friend* litery ie wymawia się jak krótkie e: (frend). W słowie *often* wiele osób nie wymawia litery t: (OFen). Wymowa z t też jest poprawna."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatyka",
+   "groups": [
+    {
+     "title": "*have* — posiadanie",
+     "id": "g-have",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "Za pomocą *have* wyraża się w języku angielskim posiadanie. Po polsku mówi się: mam, masz, ma itd. Po *he*, *she* i *it* forma brzmi *has*."
+      },
+      {
+       "id": "g1.1",
+       "en": "I have",
+       "lv": "ja mam"
+      },
+      {
+       "id": "g1.2",
+       "en": "you have",
+       "lv": "ty masz"
+      },
+      {
+       "id": "g1.3",
+       "en": "he / she has",
+       "lv": "on / ona ma"
+      },
+      {
+       "id": "g1.4",
+       "en": "we have",
+       "lv": "my mamy"
+      },
+      {
+       "id": "g1.5",
+       "en": "you have",
+       "lv": "wy macie"
+      },
+      {
+       "id": "g1.6",
+       "en": "they have",
+       "lv": "oni / one mają"
+      }
+     ]
+    },
+    {
+     "title": "Właściciel jest podmiotem",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Ten, kto coś ma, jest podmiotem, tak jak w polskim zdaniu „Ojciec ma książkę”. Po angielsku stoi on na pierwszym miejscu i nie wolno go opuszczać: *I*, *the father*."
+      },
+      {
+       "id": "g2.2",
+       "en": "I have a table.",
+       "lv": "Mam stół."
+      },
+      {
+       "id": "g2.3",
+       "en": "The father has a book.",
+       "lv": "Ojciec ma książkę."
+      },
+      {
+       "id": "g2.4",
+       "en": "They have a pencil.",
+       "lv": "Oni mają ołówek."
+      }
+     ]
+    },
+    {
+     "title": "Pytanie i przeczenie",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Tak jak przy innych czasownikach, używa się pomocniczego *do* lub *does*. Po *does* mówi się *have*, a nie *has*."
+      },
+      {
+       "id": "g3.2",
+       "en": "Do you have a desk?",
+       "lv": "Czy masz biurko?"
+      },
+      {
+       "id": "g3.3",
+       "en": "Does he have a desk?",
+       "lv": "Czy on ma biurko?"
+      },
+      {
+       "id": "g3.4",
+       "en": "He does not have a desk.",
+       "lv": "On nie ma biurka."
+      }
+     ]
+    },
+    {
+     "title": "*have got* — w języku potocznym",
+     "id": "g-got",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "W Wielkiej Brytanii w rozmowie bardzo często mówi się *have got*. Znaczenie jest takie samo: *I have got* = *I have*. Krótko: *I've got*, *he's got*."
+      },
+      {
+       "id": "g4.2",
+       "en": "I have got a brother.",
+       "lv": "Ja mam brata."
+      },
+      {
+       "id": "g4.3",
+       "en": "Have you got a brother?",
+       "lv": "Czy masz brata?"
+      },
+      {
+       "id": "g4.4",
+       "en": "He has not got a brother.",
+       "lv": "On nie ma brata."
+      }
+     ]
+    },
+    {
+     "title": "*have* — tryb rozkazujący",
+     "id": "g-pav",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "Have patience!",
+       "lv": "Cierpliwości! (do jednej osoby lub do kilku)"
+      },
+      {
+       "id": "g5.2",
+       "en": "Mrs Miller, please have patience!",
+       "lv": "Pani Miller, proszę o cierpliwość!"
+      },
+      {
+       "id": "g5.3",
+       "en": "Have a nice day!",
+       "lv": "Miłego dnia!"
+      }
+     ]
+    },
+    {
+     "title": "Przeczenie z *not any* i *no*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "W języku polskim przeczenie jest podwójne: „nie mam żadnego”. Po angielsku przeczy się tylko raz: albo *not ... any*, albo *no*."
+      },
+      {
+       "id": "g6.2",
+       "en": "I do not have any brothers.",
+       "lv": "Ja nie mam żadnego brata."
+      },
+      {
+       "id": "g6.3",
+       "en": "I have no brothers.",
+       "lv": "Ja nie mam żadnego brata."
+      },
+      {
+       "id": "g6.4",
+       "lv": "Po *any* i *no* rzeczowniki policzalne stawia się zwykle w liczbie mnogiej. Jeśli przeczenie dotyczy kilku rzeczy, łączy się je słowem *or*: *I do not have a pen or a pencil.* — Nie mam ani długopisu, ani ołówka."
+      }
+     ]
+    },
+    {
+     "title": "Szyk wyrazów z *because*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*because* znaczy „bo”, „ponieważ”. Szyk wyrazów po nim się nie zmienia. Przecinka przed *because* zwykle się nie stawia."
+      },
+      {
+       "id": "g7.2",
+       "en": "I am happy because I have brothers.",
+       "lv": "Jestem szczęśliwy, bo mam braci."
+      },
+      {
+       "id": "g7.3",
+       "en": "We are happy because we have sisters.",
+       "lv": "Jesteśmy szczęśliwi, bo mamy siostry."
+      }
+     ]
+    },
+    {
+     "title": "Do kogo to należy? Końcówka *'s*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Właściciela wymienia się najpierw i dodaje *'s*. Jeśli słowo jest w liczbie mnogiej i kończy się na -s, dodaje się tylko apostrof."
+      },
+      {
+       "id": "g8.2",
+       "en": "Anna's book",
+       "lv": "książka Anny"
+      },
+      {
+       "id": "g8.3",
+       "en": "the teacher's desk",
+       "lv": "biurko nauczyciela"
+      },
+      {
+       "id": "g8.4",
+       "en": "the pupils' books",
+       "lv": "książki uczniów"
+      }
+     ]
+    },
+    {
+     "title": "Rzeczowniki złożone",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Dwa rzeczowniki stawia się obok siebie. Najważniejsze jest ostatnie słowo, a pierwsze mówi, jakie ono jest. Część słów złożonych pisze się łącznie, część — osobno. Akcent pada zwykle na pierwsze słowo."
+      },
+      {
+       "id": "g9.2",
+       "en": "the table + the lamp = the table lamp",
+       "lv": "lampa biurkowa"
+      },
+      {
+       "id": "g9.3",
+       "en": "the book + the shelf = the bookshelf",
+       "lv": "półka na książki"
+      },
+      {
+       "id": "g9.4",
+       "en": "the exercise + the book = the exercise book",
+       "lv": "zeszyt"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Przetłumacz",
+   "intro": "Powiedz po angielsku. Potem na karcie zobaczysz odpowiedź.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Co masz?",
+       "en": "What do you have?",
+       "also": [
+        "What have you got?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Mam książki.",
+       "en": "I have books.",
+       "also": [
+        "I have some books.",
+        "I've got books."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Jakie są książki?",
+       "en": "What are the books like?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Książki są grube.",
+       "en": "The books are thick."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Pani Miller, czy ma pani zeszyty?",
+       "en": "Mrs Miller, do you have any exercise books?",
+       "also": [
+        "Mrs Miller, do you have exercise books?",
+        "Mrs Miller, have you got any exercise books?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Nie mam żadnego zeszytu.",
+       "en": "I do not have any exercise books.",
+       "also": [
+        "I don't have any exercise books.",
+        "I have no exercise books.",
+        "I haven't got any exercise books."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Frank nie ma ani ołówka, ani gumki.",
+       "en": "Frank does not have a pencil or a rubber.",
+       "also": [
+        "Frank doesn't have a pencil or a rubber.",
+        "Frank does not have any pencils or rubbers.",
+        "Frank has no pencil and no rubber.",
+        "Frank hasn't got a pencil or a rubber."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Jaki jest pokój?",
+       "en": "What is the room like?",
+       "also": [
+        "What's the room like?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Pokój jest duży, jasny i ciepły.",
+       "en": "The room is big, bright and warm.",
+       "also": [
+        "The room is large, bright and warm."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Czy masz biurko?",
+       "en": "Do you have a desk?",
+       "also": [
+        "Have you got a desk?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Tak, mam biurko i lampę biurkową.",
+       "en": "Yes, I have a desk and a table lamp.",
+       "also": [
+        "Yes, I've got a desk and a table lamp."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Co ma nauczyciel?",
+       "en": "What does the teacher have?",
+       "also": [
+        "What has the teacher got?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Nauczyciel ma dużo książek i półkę na książki.",
+       "en": "The teacher has many books and a bookshelf.",
+       "also": [
+        "The teacher has a lot of books and a bookshelf."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Kto jest szczęśliwy?",
+       "en": "Who is happy?",
+       "also": [
+        "Who's happy?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Dziecko jest szczęśliwe, bo ma ojca i matkę.",
+       "en": "The child is happy because he has a father and a mother.",
+       "also": [
+        "The child is happy because she has a father and a mother.",
+        "The child is happy because the child has a father and a mother."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Co robi Anna?",
+       "en": "What is Anna doing?",
+       "also": [
+        "What's Anna doing?"
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Ona pisze.",
+       "en": "She is writing.",
+       "also": [
+        "She's writing."
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Czy Frank też pisze?",
+       "en": "Is Frank writing too?",
+       "also": [
+        "Is Frank also writing?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Nie, Frank nie pisze, on rysuje.",
+       "en": "No, Frank is not writing; he is drawing.",
+       "also": [
+        "No, Frank isn't writing; he's drawing."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Czy oni stoją?",
+       "en": "Are they standing?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Nie, oni siadają i się uczą.",
+       "en": "No, they are sitting down and studying.",
+       "also": [
+        "No, they're sitting down and studying.",
+        "No, they sit down and study."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

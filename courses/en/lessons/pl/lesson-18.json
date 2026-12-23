@@ -1,0 +1,861 @@
+{
+ "id": "lesson18",
+ "title": "Lekcja 18",
+ "subtitle": "dokąd? / gdzie?, to / into / onto, in / on / at",
+ "intro": "Lekcja osiemnasta: where? (dokąd? i gdzie?), przyimki to, into, onto oraz in, on, at.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekst / Czytanie",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Where are you going?",
+       "lv": "Dokąd idziesz?"
+      },
+      {
+       "id": "d.2",
+       "en": "I am going to the table.",
+       "lv": "Idę do stołu."
+      },
+      {
+       "id": "d.3",
+       "en": "Where are you standing?",
+       "lv": "Gdzie stoisz?"
+      },
+      {
+       "id": "d.4",
+       "en": "I am standing at the table.",
+       "lv": "Stoję przy stole."
+      },
+      {
+       "id": "d.5",
+       "en": "What are you carrying?",
+       "lv": "Co niesiesz?"
+      },
+      {
+       "id": "d.6",
+       "en": "I am carrying a basket of apples.",
+       "lv": "Niosę kosz z jabłkami."
+      },
+      {
+       "id": "d.7",
+       "en": "Where are you putting the basket?",
+       "lv": "Gdzie stawiasz kosz?"
+      },
+      {
+       "id": "d.8",
+       "en": "I am putting the basket on the bench.",
+       "lv": "Stawiam kosz na ławce."
+      },
+      {
+       "id": "d.9",
+       "en": "Where is the basket?",
+       "lv": "Gdzie stoi kosz?"
+      },
+      {
+       "id": "d.10",
+       "en": "The basket is on the bench.",
+       "lv": "Kosz stoi na ławce."
+      },
+      {
+       "id": "d.11",
+       "en": "There is a small basket on the floor.",
+       "lv": "Na podłodze stoi koszyczek."
+      },
+      {
+       "id": "d.12",
+       "en": "Where are you putting the ten apples?",
+       "lv": "Gdzie wkładasz dziesięć jabłek?"
+      },
+      {
+       "id": "d.13",
+       "en": "I am putting the ten apples into the small basket.",
+       "lv": "Wkładam dziesięć jabłek do koszyczka."
+      },
+      {
+       "id": "d.14",
+       "en": "Where are the apples?",
+       "lv": "Gdzie są jabłka?"
+      },
+      {
+       "id": "d.15",
+       "en": "The apples are in the small basket.",
+       "lv": "Jabłka są w koszyczku."
+      },
+      {
+       "id": "d.16",
+       "en": "There is a bucket of water on the floor.",
+       "lv": "Na podłodze stoi wiadro z wodą."
+      },
+      {
+       "id": "d.17",
+       "en": "Pour the water into the jug!",
+       "lv": "Wlej wodę do dzbana!"
+      },
+      {
+       "id": "d.18",
+       "en": "Where are you pouring the water?",
+       "lv": "Dokąd wlewasz wodę?"
+      },
+      {
+       "id": "d.19",
+       "en": "I am pouring the water into the jug.",
+       "lv": "Wlewam wodę do dzbana."
+      },
+      {
+       "id": "d.20",
+       "en": "Where is the water now?",
+       "lv": "Gdzie jest teraz woda?"
+      },
+      {
+       "id": "d.21",
+       "en": "The water is in the jug now.",
+       "lv": "Woda jest teraz w dzbanie."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Słówka",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "where … (to)?",
+       "lv": "dokąd?",
+       "ipa": "łea … (tu)"
+      },
+      {
+       "id": "v.2",
+       "en": "where?",
+       "lv": "gdzie?",
+       "ipa": "łea"
+      },
+      {
+       "id": "v.3",
+       "en": "carry",
+       "lv": "nieść",
+       "ipa": "KÄry"
+      },
+      {
+       "id": "v.4",
+       "en": "I carry",
+       "lv": "ja niosę",
+       "ipa": "aj KÄry"
+      },
+      {
+       "id": "v.5",
+       "en": "you carry",
+       "lv": "ty niesiesz",
+       "ipa": "ju: KÄry"
+      },
+      {
+       "id": "v.6",
+       "en": "he / she carries",
+       "lv": "on / ona niesie",
+       "ipa": "hi: / szi: KÄryz"
+      },
+      {
+       "id": "v.7",
+       "en": "the basket",
+       "lv": "kosz",
+       "ipa": "dhe BA:skyt"
+      },
+      {
+       "id": "v.8",
+       "en": "the baskets",
+       "lv": "kosze",
+       "ipa": "dhe BA:skyts"
+      },
+      {
+       "id": "v.9",
+       "en": "the small basket",
+       "lv": "koszyczek",
+       "ipa": "dhe smo:l BA:skyt"
+      },
+      {
+       "id": "v.10",
+       "en": "put",
+       "lv": "kłaść, stawiać",
+       "ipa": "put"
+      },
+      {
+       "id": "v.11",
+       "en": "I put",
+       "lv": "ja kładę",
+       "ipa": "aj put"
+      },
+      {
+       "id": "v.12",
+       "en": "put in, put into",
+       "lv": "wkładać",
+       "ipa": "put yn, put YNtu"
+      },
+      {
+       "id": "v.13",
+       "en": "the water",
+       "lv": "woda",
+       "ipa": "dhe ŁO:ta"
+      },
+      {
+       "id": "v.14",
+       "en": "pour",
+       "lv": "lać, nalewać",
+       "ipa": "po:"
+      },
+      {
+       "id": "v.15",
+       "en": "the jug",
+       "lv": "dzban",
+       "ipa": "dhe dżag"
+      },
+      {
+       "id": "v.16",
+       "en": "the jugs",
+       "lv": "dzbany",
+       "ipa": "dhe dżagz"
+      },
+      {
+       "id": "v.17",
+       "en": "now",
+       "lv": "teraz",
+       "ipa": "nał"
+      },
+      {
+       "id": "v.18",
+       "en": "at, by",
+       "lv": "przy, obok",
+       "ipa": "ät, baj"
+      },
+      {
+       "id": "v.19",
+       "en": "in",
+       "lv": "w (gdzie?)",
+       "ipa": "yn"
+      },
+      {
+       "id": "v.27",
+       "en": "into",
+       "lv": "do (dokąd? do środka)",
+       "ipa": "YNtu"
+      },
+      {
+       "id": "v.20",
+       "en": "on, onto",
+       "lv": "na (na powierzchni)",
+       "ipa": "on, ONtu"
+      },
+      {
+       "id": "v.21",
+       "en": "to",
+       "lv": "do (w kierunku)",
+       "ipa": "tu"
+      },
+      {
+       "id": "v.22",
+       "en": "the table",
+       "lv": "stół",
+       "ipa": "dhe TEJbl"
+      },
+      {
+       "id": "v.23",
+       "en": "the bench",
+       "lv": "ławka",
+       "ipa": "dhe bencz"
+      },
+      {
+       "id": "v.24",
+       "en": "the floor",
+       "lv": "podłoga",
+       "ipa": "dhe flo:"
+      },
+      {
+       "id": "v.25",
+       "en": "the bucket",
+       "lv": "wiadro",
+       "ipa": "dhe BAkyt"
+      },
+      {
+       "id": "v.26",
+       "en": "the school bag",
+       "lv": "plecak szkolny",
+       "ipa": "dhe sku:l bäg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatyka",
+   "groups": [
+    {
+     "title": "Dokąd? i gdzie? — *where?*",
+     "id": "g-where",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "*where?* znaczy po angielsku zarówno „dokąd?”, jak i „gdzie?”. Różnicę pokazuje czasownik i przyimek: przy kierunku *to*, *into*, *onto*, przy miejscu *in*, *on*, *at*."
+      },
+      {
+       "id": "g1.2",
+       "lv": "O „dokąd?” pyta się po angielsku tak samo jak o „gdzie?”: *Where are you going?* — Dokąd idziesz? W rozmowie czasem słychać na końcu *to*, ale lepiej tego nie mówić."
+      }
+     ]
+    },
+    {
+     "title": "Dokąd? — *to*",
+     "id": "g-to",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Jeśli czynność wskazuje kierunek (iść, przychodzić, biec dokądś), używa się *to*."
+      },
+      {
+       "id": "g2.1",
+       "en": "I am going to the table.",
+       "lv": "Idę do stołu."
+      },
+      {
+       "id": "g2.2",
+       "en": "The children are going to the forest.",
+       "lv": "Dzieci idą do lasu."
+      },
+      {
+       "id": "g2.3",
+       "en": "The farmer is going to the kitchen.",
+       "lv": "Farmerka idzie do kuchni."
+      }
+     ]
+    },
+    {
+     "title": "Gdzie? — *in*, *on*, *at*",
+     "id": "g-in",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Jeśli czynność wskazuje miejsce, używa się *in* (w środku), *on* (na powierzchni) lub *at* (przy)."
+      },
+      {
+       "id": "g3.1",
+       "en": "The basket is on the bench.",
+       "lv": "Kosz stoi na ławce."
+      },
+      {
+       "id": "g3.2",
+       "en": "The apples are in the small basket.",
+       "lv": "Jabłka są w koszyczku."
+      },
+      {
+       "id": "g3.3",
+       "en": "I am standing at the table.",
+       "lv": "Stoję przy stole."
+      }
+     ]
+    },
+    {
+     "title": "Kłaść, wkładać, nalewać",
+     "id": "g-put",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Jeśli coś trafia do środka, mówi się *into*; jeśli na powierzchnię — *onto*. Po *put* często wystarcza *in* i *on*."
+      },
+      {
+       "id": "g4.2",
+       "en": "I am putting the basket on the bench.",
+       "lv": "Stawiam kosz na ławce."
+      },
+      {
+       "id": "g4.3",
+       "en": "I am pouring the water into the jug.",
+       "lv": "Wlewam wodę do dzbana."
+      },
+      {
+       "id": "g4.4",
+       "en": "I am putting the exercise books into the school bag.",
+       "lv": "Wkładam zeszyty do plecaka."
+      },
+      {
+       "id": "g4.5",
+       "en": "The dog is jumping onto the bench.",
+       "lv": "Pies skacze na ławkę."
+      }
+     ]
+    },
+    {
+     "title": "*at*, *by* i *on top of*",
+     "id": "g-by",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "at the table",
+       "lv": "przy stole"
+      },
+      {
+       "id": "g5.2",
+       "en": "by the tree",
+       "lv": "przy drzewie"
+      },
+      {
+       "id": "g5.3",
+       "en": "on top of the wardrobe",
+       "lv": "na szafie"
+      },
+      {
+       "id": "g5.4",
+       "lv": "*by* znaczy „przy, obok”. *on top of* stosuje się, gdy trzeba wyraźnie powiedzieć, że coś jest na samej górze."
+      }
+     ]
+    },
+    {
+     "title": "Czasowniki z pytaniem dokąd?",
+     "id": "g-virz",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "Te czasowniki często wskazują kierunek: po nich stoi *to*, *into* lub *onto*."
+      },
+      {
+       "id": "g6.1",
+       "en": "go",
+       "lv": "iść"
+      },
+      {
+       "id": "g6.2",
+       "en": "come",
+       "lv": "przychodzić"
+      },
+      {
+       "id": "g6.3",
+       "en": "run",
+       "lv": "biec, biegać"
+      },
+      {
+       "id": "g6.4",
+       "en": "fly",
+       "lv": "lecieć, latać"
+      },
+      {
+       "id": "g6.5",
+       "en": "jump",
+       "lv": "skakać"
+      },
+      {
+       "id": "g6.6",
+       "en": "climb",
+       "lv": "wchodzić na górę"
+      }
+     ]
+    },
+    {
+     "title": "Czasowniki z pytaniem gdzie?",
+     "id": "g-vieta",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Te czasowniki często wskazują miejsce: po nich stoi *in*, *on* lub *at*."
+      },
+      {
+       "id": "g7.1",
+       "en": "be",
+       "lv": "być, znajdować się"
+      },
+      {
+       "id": "g7.2",
+       "en": "work",
+       "lv": "pracować"
+      },
+      {
+       "id": "g7.3",
+       "en": "live",
+       "lv": "mieszkać, żyć"
+      },
+      {
+       "id": "g7.4",
+       "en": "sit",
+       "lv": "siedzieć"
+      },
+      {
+       "id": "g7.5",
+       "en": "play",
+       "lv": "grać, bawić się"
+      },
+      {
+       "id": "g7.6",
+       "en": "stand",
+       "lv": "stać"
+      }
+     ]
+    },
+    {
+     "title": "Bez *to*",
+     "id": "g-home",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Przed *home* (do domu), *here* (tutaj) i *there* (tam) nie używa się *to* oznaczającego kierunek: *I am going home.* — Idę do domu. *Come here!* — Chodź tutaj!"
+      }
+     ]
+    },
+    {
+     "title": "Nazwy substancji",
+     "id": "g-viela",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Nazwy substancji występują zwykle bez rodzajnika."
+      },
+      {
+       "id": "g9.2",
+       "en": "I drink milk.",
+       "lv": "Piję mleko."
+      },
+      {
+       "id": "g9.3",
+       "en": "There is water in the bucket.",
+       "lv": "W wiadrze jest woda."
+      },
+      {
+       "id": "g9.4",
+       "lv": "Gdy mowa o określonej ilości substancji, używa się *the*."
+      },
+      {
+       "id": "g9.5",
+       "en": "I am pouring the water into the jug.",
+       "lv": "Wlewam wodę do dzbana."
+      },
+      {
+       "id": "g9.6",
+       "lv": "Naczynie z zawartością nazywa się za pomocą *of*: *a basket of apples* — kosz z jabłkami, *a bucket of water* — wiadro z wodą."
+      }
+     ]
+    },
+    {
+     "title": "*in* + miejsce po polsku",
+     "id": "g-lok",
+     "items": [
+      {
+       "id": "g10.1",
+       "lv": "*in* + miejsce to po polsku zwykle „w” z miejscownikiem."
+      },
+      {
+       "id": "g10.2",
+       "en": "in the bucket",
+       "lv": "w wiadrze"
+      },
+      {
+       "id": "g10.3",
+       "en": "in the room",
+       "lv": "w pokoju"
+      }
+     ]
+    },
+    {
+     "title": "*put* i *carry*",
+     "id": "g-putf",
+     "items": [
+      {
+       "id": "g11.0",
+       "lv": "W *put* przed -ing podwaja się litera t: *putting*. W słowie *carry* po *he* i *she* y zmienia się w ie: *he carries*."
+      },
+      {
+       "id": "g11.1",
+       "en": "I put",
+       "lv": "ja kładę"
+      },
+      {
+       "id": "g11.2",
+       "en": "you put",
+       "lv": "ty kładziesz"
+      },
+      {
+       "id": "g11.3",
+       "en": "he / she puts",
+       "lv": "on / ona kładzie"
+      },
+      {
+       "id": "g11.4",
+       "en": "we put",
+       "lv": "my kładziemy"
+      },
+      {
+       "id": "g11.5",
+       "en": "you put",
+       "lv": "wy kładziecie"
+      },
+      {
+       "id": "g11.6",
+       "en": "they put",
+       "lv": "oni / one kładą"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Wymowa",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "W słowie *where* nie wymawia się litery h: *where* (łea)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Litera u w słowie *put* brzmi jak u, a w słowach *jug* i *bucket* jak krótkie a: *put* (put), *jug* (dżag), *bucket* (BAkyt)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Litera j brzmi jak polskie dż: *jug* (dżag), *jump* (dżamp)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Litery our w słowie *pour* brzmią jak długie o: *pour* (po:)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Na końcu słowa *climb* nie wymawia się b: *climb* (klajm)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Ćwiczenie",
+   "intro": "Dokąd idzie? — *to*. Gdzie kładzie? — *on*. Gdzie jest? — *in*, *on*, *at* lub *by*. Odpowiedz na pytanie.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "Where is the girl going? (the forest, the garden, the meadow, the yard) → The girl is going to the forest, to the garden, to the meadow, to the yard.",
+       "lv": "pytanie → odpowiedź"
+      },
+      {
+       "id": "u.2",
+       "en": "Where is she playing? (the forest, the garden, the meadow, the yard) → She is playing in the forest, in the garden, in the meadow, in the yard.",
+       "lv": "pytanie → odpowiedź"
+      },
+      {
+       "id": "u.3",
+       "en": "Where is the farmer going? (the kitchen, the room, the hall, the cellar) → The farmer is going to the kitchen, to the room, to the hall, to the cellar.",
+       "lv": "pytanie → odpowiedź"
+      },
+      {
+       "id": "u.4",
+       "en": "Where is she working? (the kitchen, the room, the hall, the cellar) → She is working in the kitchen, in the room, in the hall, in the cellar.",
+       "lv": "pytanie → odpowiedź"
+      },
+      {
+       "id": "u.5",
+       "en": "Where are you putting the plate? (the bench, the chair, the table, the windowsill) → I am putting the plate on the bench, on the chair, on the table, on the windowsill.",
+       "lv": "pytanie → odpowiedź"
+      },
+      {
+       "id": "u.6",
+       "en": "Where is the plate? (the bench, the chair, the table, the windowsill) → The plate is on the bench, on the chair, on the table, on the windowsill.",
+       "lv": "pytanie → odpowiedź"
+      },
+      {
+       "id": "u.7",
+       "en": "Where is the man going? (this window, that table, the wall, the tree) → The man is going to this window, to that table, to the wall, to the tree.",
+       "lv": "pytanie → odpowiedź"
+      },
+      {
+       "id": "u.8",
+       "en": "Where is the man standing? (this window, that table, the wall, the tree) → The man is standing at this window, at that table, by the wall, by the tree.",
+       "lv": "pytanie → odpowiedź"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Przetłumacz",
+   "intro": "Powiedz po angielsku. Potem na karcie zobaczysz odpowiedź.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Dokąd idzie woźny?",
+       "en": "Where is the caretaker going?",
+       "also": [
+        "Where's the caretaker going?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Idzie do pokoju.",
+       "en": "He is going into the room.",
+       "also": [
+        "He's going into the room.",
+        "He is going to the room."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Gdzie on pracuje?",
+       "en": "Where is he working?",
+       "also": [
+        "Where's he working?",
+        "Where does he work?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Pracuje w pokoju.",
+       "en": "He is working in the room.",
+       "also": [
+        "He's working in the room.",
+        "He works in the room."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Mężczyzna stawia ławkę przy oknie.",
+       "en": "The man is putting the bench by the window.",
+       "also": [
+        "The man is putting the bench at the window.",
+        "The man is putting the bench next to the window."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Ławka stoi przy oknie.",
+       "en": "The bench is by the window.",
+       "also": [
+        "The bench is at the window.",
+        "The bench is next to the window."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Dzieci idą do lasu.",
+       "en": "The children are going to the forest.",
+       "also": [
+        "The children are going into the forest."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "W lesie zbierają jagody.",
+       "en": "They are picking berries in the forest.",
+       "also": [
+        "They're picking berries in the forest."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "W lesie znajdują dużo jagód.",
+       "en": "They are finding a lot of berries in the forest.",
+       "also": [
+        "They're finding a lot of berries in the forest.",
+        "They find a lot of berries in the forest.",
+        "They find many berries in the forest."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Matka stawia kosz na szafie.",
+       "en": "The mother is putting the basket on top of the wardrobe.",
+       "also": [
+        "The mother is putting the basket on the wardrobe."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kosz stoi na szafie.",
+       "en": "The basket is on top of the wardrobe.",
+       "also": [
+        "The basket is on the wardrobe."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Uczeń wkłada zeszyty do plecaka.",
+       "en": "The pupil is putting the exercise books into the school bag.",
+       "also": [
+        "The pupil is putting the exercise books in the school bag.",
+        "The pupil is putting his exercise books into his school bag."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Gdzie są zeszyty?",
+       "en": "Where are the exercise books?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Zeszyty są teraz w plecaku.",
+       "en": "The exercise books are in the school bag now.",
+       "also": [
+        "The exercise books are now in the school bag.",
+        "Now the exercise books are in the school bag."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Dokąd idzie nauczyciel?",
+       "en": "Where is the teacher going?",
+       "also": [
+        "Where's the teacher going?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Idzie do klasy.",
+       "en": "He is going into the classroom.",
+       "also": [
+        "He's going into the classroom.",
+        "He is going to the classroom."
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Gdzie siedzi nauczyciel?",
+       "en": "Where is the teacher sitting?",
+       "also": [
+        "Where's the teacher sitting?"
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Nauczyciel siedzi w klasie.",
+       "en": "The teacher is sitting in the classroom."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

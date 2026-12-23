@@ -1,0 +1,591 @@
+{
+ "id": "lesson3",
+ "title": "Lekcja 3",
+ "subtitle": "Dialogi, słowa, wymowa, gramatyka i tłumaczenie",
+ "intro": "Lekcja trzecia: dialogi, słowa, wymowa, gramatyka i tłumaczenie.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogi / zdania",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Who is doing sums and drawing? We are doing sums and drawing.",
+       "lv": "Kto rachuje i rysuje? My rachujemy i rysujemy."
+      },
+      {
+       "id": "d.2",
+       "en": "Who is coming? Paul and Anna are coming.",
+       "lv": "Kto przychodzi? Przychodzą Paul i Anna."
+      },
+      {
+       "id": "d.3",
+       "en": "What is here? There is a table here.",
+       "lv": "Co tu stoi? Tu stoi stół."
+      },
+      {
+       "id": "d.4",
+       "en": "What is there? There is a bench there.",
+       "lv": "Co tam stoi? Tam stoi ławka."
+      },
+      {
+       "id": "d.5",
+       "en": "What is here? There is a book here.",
+       "lv": "Co tu leży? Tu leży książka."
+      },
+      {
+       "id": "d.6",
+       "en": "What is there? There is an exercise book there.",
+       "lv": "Co tam leży? Tam leży zeszyt."
+      },
+      {
+       "id": "d.7",
+       "en": "What is hanging here? A picture is hanging here.",
+       "lv": "Co tu wisi? Tu wisi obraz."
+      },
+      {
+       "id": "d.8",
+       "en": "What is hanging there? A board is hanging there.",
+       "lv": "Co tam wisi? Tam wisi tablica."
+      },
+      {
+       "id": "d.9",
+       "en": "What is the book like? The book is thick.",
+       "lv": "Jaka jest książka? Książka jest gruba."
+      },
+      {
+       "id": "d.10",
+       "en": "What is the exercise book like? The exercise book is thin.",
+       "lv": "Jaki jest zeszyt? Zeszyt jest cienki."
+      },
+      {
+       "id": "d.11",
+       "en": "What is the bench like? The bench is low.",
+       "lv": "Jaka jest ławka? Ławka jest niska."
+      },
+      {
+       "id": "d.12",
+       "en": "What is the table like? The table is high.",
+       "lv": "Jaki jest stół? Stół jest wysoki."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Słowa",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "who",
+       "lv": "kto (o człowieku)",
+       "ipa": "hu:"
+      },
+      {
+       "id": "v.2",
+       "en": "what",
+       "lv": "co (o rzeczy)",
+       "ipa": "łot"
+      },
+      {
+       "id": "v.3",
+       "en": "here",
+       "lv": "tu, tutaj",
+       "ipa": "hija"
+      },
+      {
+       "id": "v.4",
+       "en": "there",
+       "lv": "tam",
+       "ipa": "dhea"
+      },
+      {
+       "id": "v.5",
+       "en": "the table",
+       "lv": "stół",
+       "ipa": "dhe TEJbl"
+      },
+      {
+       "id": "v.6",
+       "en": "a table",
+       "lv": "stół",
+       "ipa": "e TEJbl"
+      },
+      {
+       "id": "v.7",
+       "en": "the bench",
+       "lv": "ławka",
+       "ipa": "dhe bencz"
+      },
+      {
+       "id": "v.8",
+       "en": "a bench",
+       "lv": "ławka",
+       "ipa": "e bencz"
+      },
+      {
+       "id": "v.9",
+       "en": "there is",
+       "lv": "jest, znajduje się",
+       "ipa": "dhear yz"
+      },
+      {
+       "id": "v.10",
+       "en": "is there a book here?",
+       "lv": "czy jest tu książka?",
+       "ipa": "yz dhear e buk hija"
+      },
+      {
+       "id": "v.11",
+       "en": "the book",
+       "lv": "książka",
+       "ipa": "dhe buk"
+      },
+      {
+       "id": "v.12",
+       "en": "a book",
+       "lv": "książka",
+       "ipa": "e buk"
+      },
+      {
+       "id": "v.13",
+       "en": "hang",
+       "lv": "wisieć",
+       "ipa": "häng"
+      },
+      {
+       "id": "v.14",
+       "en": "hangs",
+       "lv": "wisi",
+       "ipa": "hängz"
+      },
+      {
+       "id": "v.15",
+       "en": "the picture",
+       "lv": "obraz",
+       "ipa": "dhe PYKcza"
+      },
+      {
+       "id": "v.16",
+       "en": "a picture",
+       "lv": "obraz",
+       "ipa": "e PYKcza"
+      },
+      {
+       "id": "v.17",
+       "en": "the board",
+       "lv": "tablica",
+       "ipa": "dhe bo:d"
+      },
+      {
+       "id": "v.18",
+       "en": "a board",
+       "lv": "tablica",
+       "ipa": "e bo:d"
+      },
+      {
+       "id": "v.19",
+       "en": "what is it like?",
+       "lv": "jaki on jest? jaka ona jest? jakie to jest?",
+       "ipa": "łot yz yt lajk"
+      },
+      {
+       "id": "v.20",
+       "en": "is",
+       "lv": "jest",
+       "ipa": "yz"
+      },
+      {
+       "id": "v.21",
+       "en": "thick",
+       "lv": "gruby",
+       "ipa": "thyk"
+      },
+      {
+       "id": "v.22",
+       "en": "the exercise book",
+       "lv": "zeszyt",
+       "ipa": "dhi: EKsesajz buk"
+      },
+      {
+       "id": "v.23",
+       "en": "an exercise book",
+       "lv": "zeszyt",
+       "ipa": "en EKsesajz buk"
+      },
+      {
+       "id": "v.24",
+       "en": "thin",
+       "lv": "cienki",
+       "ipa": "thyn"
+      },
+      {
+       "id": "v.25",
+       "en": "low",
+       "lv": "niski",
+       "ipa": "loł"
+      },
+      {
+       "id": "v.26",
+       "en": "high",
+       "lv": "wysoki",
+       "ipa": "haj"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Wymowa",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Litery th oznaczają dwa dźwięki. W obu przypadkach czubek języka dotyka górnych zębów. Bezdźwięczny, podobny do s, ale bez syczenia: *thick* (thyk), *thin* (thyn). Dźwięczny: *the* (dhe), *there* (dhea)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Literę h na początku słowa zwykle się wymawia, ale lżej niż po polsku, jak samo chuchnięcie: *here* (hija), *hang* (häng). W słowie *who* nie wymawia się litery w: (hu:)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Liter gh w słowie *high* się nie wymawia: (haj)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Litery r na końcu słowa i przed spółgłoską w wymowie brytyjskiej nie słychać: *here* (hija), *board* (bo:d). Jeśli następne słowo zaczyna się od samogłoski, r słychać: *there is* (dhear yz)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatyka",
+   "groups": [
+    {
+     "title": "1. Podmiot",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Podmiot odpowiada na pytanie *who?* lub *what?*. Za pomocą *who* pyta się o ludzi, a za pomocą *what* — o przedmioty."
+      },
+      {
+       "id": "g1.2",
+       "en": "Who is singing? — She is singing.",
+       "lv": "Kto śpiewa? — Ona śpiewa."
+      },
+      {
+       "id": "g1.3",
+       "en": "What is here? — There is a book here.",
+       "lv": "Co tu leży? — Tu leży książka."
+      }
+     ]
+    },
+    {
+     "title": "2. Rodzajniki",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "W języku angielskim rzeczowniki nie mają rodzaju. Przed rzeczownikiem zwykle stoi rodzajnik. Nie tłumaczy się go. Rodzajnik określony to *the*, nieokreślony — *a* lub *an*."
+      },
+      {
+       "id": "g2.2",
+       "en": "the book — the books",
+       "lv": "rodzajnik określony: książka — książki"
+      },
+      {
+       "id": "g2.3",
+       "en": "the table — the tables",
+       "lv": "rodzajnik określony: stół — stoły"
+      },
+      {
+       "id": "g2.4",
+       "en": "a book — some books",
+       "lv": "rodzajnik nieokreślony: książka — kilka książek"
+      },
+      {
+       "id": "g2.5",
+       "en": "an exercise book — some exercise books",
+       "lv": "*an* stosuje się przed samogłoską: zeszyt — kilka zeszytów"
+      },
+      {
+       "id": "g2.6",
+       "lv": "*a* i *an* stosuje się tylko w liczbie pojedynczej. Więcej o rodzajnikach — na stronie gramatycznej „Rodzajniki”."
+      }
+     ]
+    },
+    {
+     "title": "3. Imiona",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Przed imionami ludzi nie stawia się rodzajnika."
+      },
+      {
+       "id": "g3.2",
+       "en": "Jack is playing, but Mary is singing.",
+       "lv": "Jack się bawi, a Mary śpiewa."
+      }
+     ]
+    },
+    {
+     "title": "4. Miejsce czasownika",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "W zdaniu oznajmującym najpierw stoi podmiot, potem czasownik. Słowa *here* i *there* — tu i tam — stawia się zwykle na końcu zdania."
+      },
+      {
+       "id": "g4.2",
+       "en": "A picture is hanging here.",
+       "lv": "Tu wisi obraz."
+      },
+      {
+       "id": "g4.3",
+       "en": "The picture is hanging here.",
+       "lv": "Obraz wisi tu."
+      }
+     ]
+    },
+    {
+     "title": "5. *there is* i *there are*",
+     "id": "g-there",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Po polsku mówi się, że przedmiot stoi, leży albo jest. Po angielsku zwykle mówi się po prostu *there is* — jest, znajduje się."
+      },
+      {
+       "id": "g5.2",
+       "en": "There is a table here.",
+       "lv": "Tu stoi stół."
+      },
+      {
+       "id": "g5.3",
+       "en": "There is a book here.",
+       "lv": "Tu leży książka."
+      },
+      {
+       "id": "g5.4",
+       "lv": "Słowo *there* na początku zdania nie znaczy „tam”. Jeśli chcesz powiedzieć „tam”, na końcu zdania dodaj jeszcze jedno *there*: *There is a bench there.* — Tam jest ławka."
+      },
+      {
+       "id": "g5.5",
+       "lv": "Jeśli przedmiot wisi, można powiedzieć *is hanging*."
+      },
+      {
+       "id": "g5.6",
+       "en": "A board is hanging there.",
+       "lv": "Tam wisi tablica."
+      },
+      {
+       "id": "g5.7",
+       "lv": "Po *there is* zwykle stosuje się *a* lub *an*, a nie *the*. W liczbie mnogiej mówi się *there are*: *There are two books here.* — Tu są dwie książki."
+      },
+      {
+       "id": "g5.8",
+       "lv": "W pytaniu *is* i *are* stoją na pierwszym miejscu: *Is there a book here?* — Czy jest tu książka?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Przetłumacz",
+   "intro": "Powiedz po angielsku, co dzieje się właśnie teraz. Potem na karcie zobaczysz odpowiedź.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Czy rachujesz?",
+       "en": "Are you doing sums?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Nie, nie rachuję, rysuję.",
+       "en": "No, I am not doing sums; I am drawing.",
+       "also": [
+        "No, I'm not doing sums; I'm drawing."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Co tam stoi? (rzecz)",
+       "en": "What is there?",
+       "also": [
+        "What's there?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Tam stoi stół.",
+       "en": "There is a table there.",
+       "also": [
+        "There's a table there."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Co tu leży? (rzecz)",
+       "en": "What is here?",
+       "also": [
+        "What's here?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Tu leży książka.",
+       "en": "There is a book here.",
+       "also": [
+        "There's a book here.",
+        "Here is a book.",
+        "Here's a book."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Czy książka jest cienka?",
+       "en": "Is the book thin?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Nie, książka jest gruba.",
+       "en": "No, the book is thick."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Co jest cienkie?",
+       "en": "What is thin?",
+       "also": [
+        "What's thin?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Zeszyt jest cienki.",
+       "en": "The exercise book is thin."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Jaka jest ławka?",
+       "en": "What is the bench like?",
+       "also": [
+        "What's the bench like?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Ławka jest niska.",
+       "en": "The bench is low."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Jaki jest stół?",
+       "en": "What is the table like?",
+       "also": [
+        "What's the table like?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Stół jest wysoki.",
+       "en": "The table is high."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Czy leży tam zeszyt?",
+       "en": "Is there an exercise book there?"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Tak, tam leży zeszyt.",
+       "en": "Yes, there is an exercise book there.",
+       "also": [
+        "Yes, there's an exercise book there."
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Czy Paul przychodzi?",
+       "en": "Is Paul coming?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Nie, Paul nie przychodzi, on stoi.",
+       "en": "No, Paul is not coming; he is standing.",
+       "also": [
+        "No, Paul isn't coming; he's standing."
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Co tu wisi?",
+       "en": "What is hanging here?",
+       "also": [
+        "What's hanging here?"
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Tu wisi obraz.",
+       "en": "A picture is hanging here.",
+       "also": [
+        "There is a picture hanging here.",
+        "There's a picture hanging here."
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Co tam wisi?",
+       "en": "What is hanging there?",
+       "also": [
+        "What's hanging there?"
+       ]
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Tam wisi tablica.",
+       "en": "A board is hanging there.",
+       "also": [
+        "There is a board hanging there.",
+        "There's a board hanging there."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

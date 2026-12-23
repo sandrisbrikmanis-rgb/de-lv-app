@@ -1,0 +1,864 @@
+{
+ "id": "lesson15",
+ "title": "Lekcja 15",
+ "subtitle": "should, may, eat, owoce",
+ "intro": "Lekcja piętnasta: should (powinien, obowiązek), may (mieć pozwolenie, wolno), eat (jeść) i nazwy owoców.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekst / Czytanie",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I should not take the knife because I must not peel the apple.",
+       "lv": "Ja nie powinienem brać noża, bo nie wolno mi obierać jabłka."
+      },
+      {
+       "id": "d.2",
+       "en": "You should not take the knife because you must not peel the apple.",
+       "lv": "Ty nie powinieneś brać noża, bo nie wolno ci obierać jabłka."
+      },
+      {
+       "id": "d.3",
+       "en": "He should not take the knife because he must not peel the apple.",
+       "lv": "On nie powinien brać noża, bo nie wolno mu obierać jabłka."
+      },
+      {
+       "id": "d.4",
+       "en": "She should not take the knife because she must not peel the apple.",
+       "lv": "Ona nie powinna brać noża, bo nie wolno jej obierać jabłka."
+      },
+      {
+       "id": "d.5",
+       "en": "The child should not take the knife because the child must not peel the apple.",
+       "lv": "Dziecko nie powinno brać noża, bo nie wolno mu obierać jabłka."
+      },
+      {
+       "id": "d.6",
+       "en": "We should not take the knife because we must not peel the apple.",
+       "lv": "My nie powinniśmy brać noża, bo nie wolno nam obierać jabłka."
+      },
+      {
+       "id": "d.7",
+       "en": "You should not take the knife because you must not peel the apple.",
+       "lv": "Wy nie powinniście brać noża, bo nie wolno wam obierać jabłka."
+      },
+      {
+       "id": "d.8",
+       "en": "They should not take the knife because they must not peel the apple.",
+       "lv": "Oni nie powinni brać noża, bo nie wolno im obierać jabłka."
+      },
+      {
+       "id": "d.9",
+       "en": "Fred, do you see the apples over there?",
+       "lv": "Fred, czy widzisz tam jabłka?"
+      },
+      {
+       "id": "d.10",
+       "en": "May I take a knife?",
+       "lv": "Czy mogę wziąć nóż?"
+      },
+      {
+       "id": "d.11",
+       "en": "Yes, take a knife!",
+       "lv": "Tak, weź nóż!"
+      },
+      {
+       "id": "d.12",
+       "en": "What is the boy doing?",
+       "lv": "Co robi chłopiec?"
+      },
+      {
+       "id": "d.13",
+       "en": "He is taking a knife.",
+       "lv": "Bierze nóż."
+      },
+      {
+       "id": "d.14",
+       "en": "May Jack peel an apple?",
+       "lv": "Czy Jackowi wolno obrać jabłko?"
+      },
+      {
+       "id": "d.15",
+       "en": "Yes, he may peel an apple.",
+       "lv": "Tak, wolno mu obrać jabłko."
+      },
+      {
+       "id": "d.16",
+       "en": "May Carol and Robert also peel an apple and cut it in half?",
+       "lv": "Czy Carol i Robert też mogą obrać jabłko i przeciąć je na pół?"
+      },
+      {
+       "id": "d.17",
+       "en": "Yes, they may peel the apple and cut it in half.",
+       "lv": "Tak, wolno im obrać jabłko i przeciąć je na pół."
+      },
+      {
+       "id": "d.18",
+       "en": "What do the children like eating?",
+       "lv": "Co dzieci lubią jeść?"
+      },
+      {
+       "id": "d.19",
+       "en": "The children like eating apples, pears, plums and cherries.",
+       "lv": "Dzieci lubią jeść jabłka, gruszki, śliwki i wiśnie."
+      },
+      {
+       "id": "d.20",
+       "en": "Eat the apple!",
+       "lv": "Jedz jabłko!"
+      },
+      {
+       "id": "d.21",
+       "en": "What is Lucy doing?",
+       "lv": "Co robi Lucy?"
+      },
+      {
+       "id": "d.22",
+       "en": "She is eating the apple.",
+       "lv": "Je jabłko."
+      },
+      {
+       "id": "d.23",
+       "en": "Mrs Miller, please eat an apple too!",
+       "lv": "Pani Miller, proszę też zjeść jabłko!"
+      },
+      {
+       "id": "d.24",
+       "en": "Mum, may we eat these pears?",
+       "lv": "Mamo, czy możemy zjeść te gruszki?"
+      },
+      {
+       "id": "d.25",
+       "en": "No, children, you should not eat these pears; they are not ripe, they are unripe.",
+       "lv": "Nie, dzieci, nie powinniście jeść tych gruszek; nie są dojrzałe, są niedojrzałe."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Słówka",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "should",
+       "lv": "powinien, powinna (obowiązek, rada)",
+       "ipa": "szud"
+      },
+      {
+       "id": "v.2",
+       "en": "I should",
+       "lv": "ja muszę",
+       "ipa": "aj szud"
+      },
+      {
+       "id": "v.3",
+       "en": "you should",
+       "lv": "ty musisz",
+       "ipa": "ju: szud"
+      },
+      {
+       "id": "v.4",
+       "en": "he should",
+       "lv": "on musi",
+       "ipa": "hi: szud"
+      },
+      {
+       "id": "v.5",
+       "en": "she should",
+       "lv": "ona musi",
+       "ipa": "szi: szud"
+      },
+      {
+       "id": "v.6",
+       "en": "we should",
+       "lv": "my musimy",
+       "ipa": "łi: szud"
+      },
+      {
+       "id": "v.7",
+       "en": "you should",
+       "lv": "wy musicie",
+       "ipa": "ju: szud"
+      },
+      {
+       "id": "v.8",
+       "en": "they should",
+       "lv": "oni powinni / one powinny",
+       "ipa": "dhej szud"
+      },
+      {
+       "id": "v.9",
+       "en": "may",
+       "lv": "mieć pozwolenie, móc (wolno)",
+       "ipa": "mej"
+      },
+      {
+       "id": "v.10",
+       "en": "I may",
+       "lv": "wolno mi",
+       "ipa": "aj mej"
+      },
+      {
+       "id": "v.11",
+       "en": "you may",
+       "lv": "wolno ci",
+       "ipa": "ju: mej"
+      },
+      {
+       "id": "v.12",
+       "en": "he may",
+       "lv": "wolno mu",
+       "ipa": "hi: mej"
+      },
+      {
+       "id": "v.13",
+       "en": "she may",
+       "lv": "wolno jej",
+       "ipa": "szi: mej"
+      },
+      {
+       "id": "v.14",
+       "en": "we may",
+       "lv": "wolno nam",
+       "ipa": "łi: mej"
+      },
+      {
+       "id": "v.15",
+       "en": "you may",
+       "lv": "wolno wam",
+       "ipa": "ju: mej"
+      },
+      {
+       "id": "v.16",
+       "en": "they may",
+       "lv": "wolno im",
+       "ipa": "dhej mej"
+      },
+      {
+       "id": "v.43",
+       "en": "must not",
+       "lv": "nie wolno",
+       "ipa": "mast not"
+      },
+      {
+       "id": "v.17",
+       "en": "not",
+       "lv": "nie",
+       "ipa": "not"
+      },
+      {
+       "id": "v.18",
+       "en": "the knife",
+       "lv": "nóż",
+       "ipa": "dhe najf"
+      },
+      {
+       "id": "v.19",
+       "en": "the apple",
+       "lv": "jabłko",
+       "ipa": "dhi: äpl"
+      },
+      {
+       "id": "v.20",
+       "en": "the apples",
+       "lv": "jabłka",
+       "ipa": "dhi: äplz"
+      },
+      {
+       "id": "v.21",
+       "en": "peel",
+       "lv": "obierać",
+       "ipa": "pi:l"
+      },
+      {
+       "id": "v.22",
+       "en": "cut in half",
+       "lv": "przecinać na pół",
+       "ipa": "kat yn ha:f"
+      },
+      {
+       "id": "v.23",
+       "en": "the pear",
+       "lv": "gruszka",
+       "ipa": "dhe pea"
+      },
+      {
+       "id": "v.24",
+       "en": "the pears",
+       "lv": "gruszki",
+       "ipa": "dhe peaz"
+      },
+      {
+       "id": "v.25",
+       "en": "the plum",
+       "lv": "śliwka",
+       "ipa": "dhe plam"
+      },
+      {
+       "id": "v.26",
+       "en": "the plums",
+       "lv": "śliwki",
+       "ipa": "dhe plamz"
+      },
+      {
+       "id": "v.27",
+       "en": "the cherry",
+       "lv": "wiśnia",
+       "ipa": "dhe CZEry"
+      },
+      {
+       "id": "v.28",
+       "en": "the cherries",
+       "lv": "wiśnie",
+       "ipa": "dhe CZEryz"
+      },
+      {
+       "id": "v.29",
+       "en": "I like eating",
+       "lv": "lubię jeść",
+       "ipa": "aj lajk I:Tyng"
+      },
+      {
+       "id": "v.30",
+       "en": "ripe",
+       "lv": "dojrzały, dojrzała",
+       "ipa": "rajp"
+      },
+      {
+       "id": "v.31",
+       "en": "unripe, not ripe",
+       "lv": "niedojrzały, niedojrzała",
+       "ipa": "anRAJP, not rajp"
+      },
+      {
+       "id": "v.32",
+       "en": "take",
+       "lv": "brać",
+       "ipa": "tejk"
+      },
+      {
+       "id": "v.33",
+       "en": "I take",
+       "lv": "ja biorę",
+       "ipa": "aj tejk"
+      },
+      {
+       "id": "v.34",
+       "en": "you take",
+       "lv": "ty bierzesz",
+       "ipa": "ju: tejk"
+      },
+      {
+       "id": "v.35",
+       "en": "he takes",
+       "lv": "on bierze",
+       "ipa": "hi: tejks"
+      },
+      {
+       "id": "v.36",
+       "en": "eat",
+       "lv": "jeść",
+       "ipa": "i:t"
+      },
+      {
+       "id": "v.37",
+       "en": "I eat",
+       "lv": "ja jem",
+       "ipa": "aj i:t"
+      },
+      {
+       "id": "v.38",
+       "en": "you eat",
+       "lv": "ty jesz",
+       "ipa": "ju: i:t"
+      },
+      {
+       "id": "v.39",
+       "en": "he eats",
+       "lv": "on je",
+       "ipa": "hi: i:ts"
+      },
+      {
+       "id": "v.40",
+       "en": "we eat",
+       "lv": "my jemy",
+       "ipa": "łi: i:t"
+      },
+      {
+       "id": "v.41",
+       "en": "you eat",
+       "lv": "wy jecie",
+       "ipa": "ju: i:t"
+      },
+      {
+       "id": "v.42",
+       "en": "they eat",
+       "lv": "oni / one jedzą",
+       "ipa": "dhej i:t"
+      },
+      {
+       "id": "v.44",
+       "en": "taste",
+       "lv": "smakować (o smaku jedzenia)",
+       "ipa": "tejst"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatyka",
+   "groups": [
+    {
+     "title": "*should* — powinien (obowiązek)",
+     "id": "g-should",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "*should* + podstawowa forma czasownika znaczy „powinien” w sensie obowiązku lub rady: tak trzeba zrobić, bo tak wypada albo tak jest słusznie."
+      },
+      {
+       "id": "g1.2",
+       "lv": "Po *should* nie ma *to*: *You should eat.* — Powinieneś jeść."
+      }
+     ]
+    },
+    {
+     "title": "Porównanie",
+     "id": "g-salid",
+     "items": [
+      {
+       "id": "g2.1",
+       "en": "have to",
+       "lv": "musieć z konieczności"
+      },
+      {
+       "id": "g2.2",
+       "en": "should",
+       "lv": "powinien, powinna (obowiązek)"
+      },
+      {
+       "id": "g2.3",
+       "en": "I have to study.",
+       "lv": "Muszę się uczyć, bo to konieczne."
+      },
+      {
+       "id": "g2.4",
+       "en": "I should study.",
+       "lv": "Powinienem się uczyć, bo to mój obowiązek."
+      }
+     ]
+    },
+    {
+     "title": "Formy *should*",
+     "id": "g-shouldf",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "*should* jest takie samo we wszystkich osobach. Po *he* i *she* nie ma końcówki -s."
+      },
+      {
+       "id": "g3.1",
+       "en": "I should",
+       "lv": "ja powinienem / powinnam"
+      },
+      {
+       "id": "g3.2",
+       "en": "you should",
+       "lv": "ty powinieneś / powinnaś"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she should",
+       "lv": "on powinien / ona powinna"
+      },
+      {
+       "id": "g3.4",
+       "en": "we should",
+       "lv": "my powinniśmy"
+      },
+      {
+       "id": "g3.5",
+       "en": "you should",
+       "lv": "wy powinniście"
+      },
+      {
+       "id": "g3.6",
+       "en": "they should",
+       "lv": "oni powinni / one powinny"
+      },
+      {
+       "id": "g3.7",
+       "lv": "W przeczeniu dodaje się *not*, a w pytaniu *should* stawia się na początku. *do* nie jest potrzebne: *You should not eat.* — Nie powinieneś jeść. *Should I eat?* — Czy powinienem jeść?"
+      }
+     ]
+    },
+    {
+     "title": "*may* — mieć pozwolenie (wolno mi, mogę)",
+     "id": "g-may",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Także *may* jest takie samo we wszystkich osobach i nie ma po nim *to*. W rozmowie często mówi się też *can*: *Can I eat?* — Czy mogę jeść? *may* brzmi grzeczniej."
+      },
+      {
+       "id": "g4.1",
+       "en": "I may",
+       "lv": "wolno mi"
+      },
+      {
+       "id": "g4.2",
+       "en": "you may",
+       "lv": "wolno ci"
+      },
+      {
+       "id": "g4.3",
+       "en": "he / she may",
+       "lv": "wolno mu / jej"
+      },
+      {
+       "id": "g4.4",
+       "en": "we may",
+       "lv": "wolno nam"
+      },
+      {
+       "id": "g4.5",
+       "en": "you may",
+       "lv": "wolno wam"
+      },
+      {
+       "id": "g4.6",
+       "en": "they may",
+       "lv": "wolno im"
+      }
+     ]
+    },
+    {
+     "title": "Nie wolno — *must not*",
+     "id": "g-mustnot",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "„Nie wolno” to po angielsku *must not*. W rozmowie często mówi się też *can't*. *may not* także jest poprawne, ale można je zrozumieć jako „może nie”."
+      },
+      {
+       "id": "g5.2",
+       "en": "You must not eat the cherries.",
+       "lv": "Nie wolno ci jeść wiśni."
+      },
+      {
+       "id": "g5.3",
+       "en": "You should not eat the cherries.",
+       "lv": "Nie powinieneś jeść wiśni."
+      },
+      {
+       "id": "g5.4",
+       "en": "You do not have to eat the cherries.",
+       "lv": "Nie musisz jeść wiśni (możesz też nie jeść)."
+      }
+     ]
+    },
+    {
+     "title": "*eat* — jeść",
+     "id": "g-eat",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "*eat* to zwykły czasownik: po *he* i *she* dodaje się -s."
+      },
+      {
+       "id": "g6.1",
+       "en": "I eat",
+       "lv": "ja jem"
+      },
+      {
+       "id": "g6.2",
+       "en": "you eat",
+       "lv": "ty jesz"
+      },
+      {
+       "id": "g6.3",
+       "en": "he / she eats",
+       "lv": "on / ona je"
+      },
+      {
+       "id": "g6.4",
+       "en": "we eat",
+       "lv": "my jemy"
+      },
+      {
+       "id": "g6.5",
+       "en": "you eat",
+       "lv": "wy jecie"
+      },
+      {
+       "id": "g6.6",
+       "en": "they eat",
+       "lv": "oni / one jedzą"
+      }
+     ]
+    },
+    {
+     "title": "Lubię coś robić",
+     "id": "g-like",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Po polsku mówi się „lubię jeść”. Po angielsku używa się *like* + czasownika z -ing. Można też powiedzieć *like to eat*."
+      },
+      {
+       "id": "g7.2",
+       "en": "I like eating cherries.",
+       "lv": "Lubię jeść wiśnie."
+      },
+      {
+       "id": "g7.3",
+       "en": "The children like eating pears.",
+       "lv": "Dzieci lubią jeść gruszki."
+      }
+     ]
+    },
+    {
+     "title": "*cut in half*",
+     "id": "g-half",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "„Przecinać na pół” to po angielsku *cut in half*. To, co się przecina, stawia się zaraz po *cut*. Jeśli jabłka nie wymienia się ponownie, mówi się *it*: *cut it in half*."
+      },
+      {
+       "id": "g8.2",
+       "en": "I cut the apple in half.",
+       "lv": "Przecinam jabłko na pół."
+      },
+      {
+       "id": "g8.3",
+       "en": "I may cut it in half.",
+       "lv": "Wolno mi je przeciąć na pół."
+      }
+     ]
+    },
+    {
+     "title": "*some* i *any*",
+     "id": "g-some",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Kilka, trochę — w zdaniu twierdzącym *some*, w pytaniu i przeczeniu zwykle *any*."
+      },
+      {
+       "id": "g9.2",
+       "en": "There are some pears here.",
+       "lv": "Tu jest kilka gruszek."
+      },
+      {
+       "id": "g9.3",
+       "en": "Are there any plums here?",
+       "lv": "Czy są tu śliwki?"
+      },
+      {
+       "id": "g9.4",
+       "en": "There are not any cherries here.",
+       "lv": "Tu nie ma wiśni."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Wymowa",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "W słowie *should* nie wymawia się litery l: *should* (szud)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Na początku słowa kn wymawia się jak n: *knife* (najf)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Litery ea mogą brzmieć różnie: *eat* (i:t), ale *pear* (pea)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Litery ch brzmią zwykle jak polskie cz: *cherry* (CZEry)."
+      },
+      {
+       "id": "i.5",
+       "lv": "W słowie *half* nie wymawia się litery l: *half* (ha:f)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Przetłumacz",
+   "intro": "Powiedz po angielsku. Potem na karcie zobaczysz odpowiedź.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kto jest zdrowy, komu wolno pracować?",
+       "en": "Who is healthy and who may work?",
+       "also": [
+        "Who is healthy and who can work?",
+        "Who is healthy, who may work?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Frank jest zdrowy, wolno mu pracować.",
+       "en": "Frank is healthy; he may work.",
+       "also": [
+        "Frank is healthy; he can work.",
+        "Frank is healthy, he may work."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Czy dziadkowi wolno pracować?",
+       "en": "May Grandfather work?",
+       "also": [
+        "Can Grandfather work?",
+        "May the grandfather work?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Nie, dziadkowi nie wolno pracować, bo jest chory.",
+       "en": "No, Grandfather must not work because he is ill.",
+       "also": [
+        "No, Grandfather mustn't work because he's ill.",
+        "No, Grandfather may not work because he is ill.",
+        "No, the grandfather must not work because he is ill.",
+        "No, Grandfather can't work because he's ill.",
+        "No, Grandfather cannot work because he is ill."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Mamo, czy mogę zjeść te śliwki?",
+       "en": "Mum, may I eat the plums?",
+       "also": [
+        "Mum, can I eat the plums?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Nie, tych śliwek nie powinieneś jeść, są niedojrzałe.",
+       "en": "No, you should not eat the plums; they are unripe.",
+       "also": [
+        "No, you shouldn't eat the plums; they're unripe.",
+        "No, you should not eat the plums; they are not ripe."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Czy jesz jabłko, czy gruszkę?",
+       "en": "Are you eating an apple or a pear?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Jem gruszkę.",
+       "en": "I am eating a pear.",
+       "also": [
+        "I'm eating a pear."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Jak smakuje gruszka?",
+       "en": "How does the pear taste?",
+       "also": [
+        "What does the pear taste like?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Gruszka smakuje bardzo dobrze.",
+       "en": "The pear tastes very good."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kto musi się uczyć?",
+       "en": "Who has to study?",
+       "also": [
+        "Who must study?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Uczeń musi się uczyć.",
+       "en": "The pupil has to study.",
+       "also": [
+        "The pupil must study."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Czy on chce robić postępy?",
+       "en": "Does he want to make progress?",
+       "also": [
+        "Does he want to get ahead?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Tak, chce robić postępy.",
+       "en": "Yes, he wants to make progress.",
+       "also": [
+        "Yes, he wants to get ahead."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Czy dziecku wolno wziąć nóż?",
+       "en": "May the child take the knife?",
+       "also": [
+        "Can the child take the knife?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Dziecko nie powinno brać noża, bo nóż jest ostry.",
+       "en": "The child should not take the knife because the knife is sharp.",
+       "also": [
+        "The child shouldn't take the knife because the knife is sharp."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

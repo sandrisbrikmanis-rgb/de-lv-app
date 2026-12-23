@@ -1,0 +1,663 @@
+{
+ "id": "pagePronunciation",
+ "title": "Wymowa: samogłoski i akcent",
+ "subtitle": "Samogłoski krótkie i długie; dyftongi; samogłoska nieakcentowana; akcent",
+ "intro": "W języku angielskim tę samą literę można wymawiać różnie. Dlatego każdego słowa ucz się razem z wymową i sylabą akcentowaną.",
+ "sections": [
+  {
+   "key": "isie",
+   "title": "Samogłoski krótkie",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.0",
+       "lv": "Wymowa w nawiasach jest przybliżona, zapisana polskimi literami. Sylaba akcentowana jest zapisana wielkimi literami. Znak ä to szerokie e, dźwięk pośredni między polskim e i a. Litera y oznacza krótkie angielskie i, ł — angielskie w, a h — lekki wydech. th i dh wymawia się z językiem przy górnych zębach: th bezdźwięcznie, dh dźwięcznie. ng to n jak w wyrazie „bank”."
+      },
+      {
+       "id": "v.1",
+       "en": "man",
+       "lv": "mężczyzna",
+       "ipa": "män"
+      },
+      {
+       "id": "v.2",
+       "en": "bed",
+       "lv": "łóżko",
+       "ipa": "bed"
+      },
+      {
+       "id": "v.3",
+       "en": "sit",
+       "lv": "siedzieć",
+       "ipa": "syt"
+      },
+      {
+       "id": "v.4",
+       "en": "not",
+       "lv": "nie",
+       "ipa": "not"
+      },
+      {
+       "id": "v.5",
+       "en": "clock",
+       "lv": "zegar",
+       "ipa": "klok"
+      },
+      {
+       "id": "v.6",
+       "en": "but",
+       "lv": "ale",
+       "ipa": "bat"
+      },
+      {
+       "id": "v.7",
+       "en": "book",
+       "lv": "książka",
+       "ipa": "buk"
+      },
+      {
+       "id": "v.8",
+       "lv": "W Wielkiej Brytanii w słowach *not* i *clock* jest krótkie, otwarte o."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "garie",
+   "title": "Samogłoski długie",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "g.0",
+       "lv": "Długie samogłoski zapisujemy z dwukropkiem: a:, e:, i:, o:, u:. W języku polskim takich długich samogłosek nie ma, więc wyraźnie je przeciągaj."
+      },
+      {
+       "id": "g.1",
+       "en": "see",
+       "lv": "widzieć",
+       "ipa": "si:"
+      },
+      {
+       "id": "g.2",
+       "en": "blue",
+       "lv": "niebieski",
+       "ipa": "blu:"
+      },
+      {
+       "id": "g.3",
+       "en": "car",
+       "lv": "samochód",
+       "ipa": "ka:"
+      },
+      {
+       "id": "g.4",
+       "en": "door",
+       "lv": "drzwi",
+       "ipa": "do:"
+      },
+      {
+       "id": "g.5",
+       "en": "girl",
+       "lv": "dziewczynka",
+       "ipa": "ge:l"
+      },
+      {
+       "id": "g.6",
+       "en": "word",
+       "lv": "słowo",
+       "ipa": "łe:d"
+      },
+      {
+       "id": "g.7",
+       "lv": "W Wielkiej Brytanii r w tych słowach się nie wymawia, tylko przedłuża ono samogłoskę. Dźwięk e: w słowach *girl* i *word* nie jest zwykłym polskim e: język leży w środku ust, wargi nie są zaokrąglone."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pari",
+   "title": "Dźwięk zmienia znaczenie",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Te słowa różnią się tylko samogłoską, dlatego wymawiaj je starannie."
+      },
+      {
+       "id": "p.1",
+       "en": "ship — sheep",
+       "lv": "statek — owca",
+       "ipa": "szyp — szi:p"
+      },
+      {
+       "id": "p.2",
+       "en": "live — leave",
+       "lv": "mieszkać, żyć — wyjeżdżać",
+       "ipa": "lyw — li:w"
+      },
+      {
+       "id": "p.3",
+       "en": "full — fool",
+       "lv": "pełny — głupiec",
+       "ipa": "ful — fu:l"
+      },
+      {
+       "id": "p.4",
+       "en": "man — men",
+       "lv": "mężczyzna — mężczyźni",
+       "ipa": "män — men"
+      },
+      {
+       "id": "p.5",
+       "en": "cat — cut",
+       "lv": "kot — ciąć",
+       "ipa": "kät — kat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "divskani",
+   "title": "Dyftongi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "w.1",
+       "en": "say",
+       "lv": "mówić, powiedzieć",
+       "ipa": "sej"
+      },
+      {
+       "id": "w.2",
+       "en": "name",
+       "lv": "słowo",
+       "ipa": "nejm"
+      },
+      {
+       "id": "w.3",
+       "en": "my",
+       "lv": "mój",
+       "ipa": "maj"
+      },
+      {
+       "id": "w.4",
+       "en": "go",
+       "lv": "iść",
+       "ipa": "goł"
+      },
+      {
+       "id": "w.5",
+       "en": "now",
+       "lv": "teraz",
+       "ipa": "nał"
+      },
+      {
+       "id": "w.6",
+       "en": "boy",
+       "lv": "chłopiec",
+       "ipa": "boj"
+      },
+      {
+       "id": "w.7",
+       "en": "here",
+       "lv": "tu, tutaj",
+       "ipa": "hija"
+      },
+      {
+       "id": "w.8",
+       "en": "chair",
+       "lv": "krzesło",
+       "ipa": "czea"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "neuzsverts",
+   "title": "Samogłoska nieakcentowana",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "x.0",
+       "lv": "W sylabie nieakcentowanej samogłoska jest często bardzo krótka i niewyraźna, bez względu na literę. W nawiasach zapisujemy ją jako e lub a."
+      },
+      {
+       "id": "x.1",
+       "en": "about",
+       "lv": "o; około",
+       "ipa": "eBAŁT"
+      },
+      {
+       "id": "x.2",
+       "en": "teacher",
+       "lv": "nauczyciel, nauczycielka",
+       "ipa": "TI:cza"
+      },
+      {
+       "id": "x.3",
+       "en": "banana",
+       "lv": "banan",
+       "ipa": "beNA:na"
+      },
+      {
+       "id": "x.4",
+       "en": "lemon",
+       "lv": "cytryna",
+       "ipa": "LEmen"
+      },
+      {
+       "id": "x.5",
+       "en": "a cup of tea",
+       "lv": "filiżanka herbaty",
+       "ipa": "e kap ew ti:"
+      },
+      {
+       "id": "x.6",
+       "lv": "Także małe słowa *a*, *the*, *of*, *to*, *and* wymawia się w zdaniu zwykle krótko i słabo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "e",
+   "title": "Nieme e na końcu słowa",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e.0",
+       "lv": "Litery e na końcu słowa zwykle się nie wymawia. Samogłoska przed nią często brzmi tak jak nazwa litery w alfabecie."
+      },
+      {
+       "id": "e.1",
+       "en": "hat — hate",
+       "lv": "kapelusz — nienawidzić",
+       "ipa": "hät — hejt"
+      },
+      {
+       "id": "e.2",
+       "en": "win — wine",
+       "lv": "wygrywać — wino",
+       "ipa": "łyn — łajn"
+      },
+      {
+       "id": "e.3",
+       "en": "not — note",
+       "lv": "nie — notatka",
+       "ipa": "not — nołt"
+      },
+      {
+       "id": "e.4",
+       "en": "cut — cute",
+       "lv": "ciąć — śliczny, uroczy",
+       "ipa": "kat — kju:t"
+      },
+      {
+       "id": "e.5",
+       "lv": "Są wyjątki: *come* (kam), *have* (häw), *give* (gyw), *love* (law)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "burti",
+   "title": "Najczęstsze połączenia liter",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "b.1",
+       "en": "tree, read",
+       "lv": "drzewo, czytać — ee, ea",
+       "ipa": "tri:, ri:d"
+      },
+      {
+       "id": "b.2",
+       "en": "school, book",
+       "lv": "szkoła, książka — oo jest długie lub krótkie",
+       "ipa": "sku:l, buk"
+      },
+      {
+       "id": "b.3",
+       "en": "rain, day",
+       "lv": "deszcz, dzień — ai, ay",
+       "ipa": "rejn, dej"
+      },
+      {
+       "id": "b.4",
+       "en": "night, light",
+       "lv": "noc, światło — igh",
+       "ipa": "najt, lajt"
+      },
+      {
+       "id": "b.5",
+       "en": "house, brown",
+       "lv": "dom, brązowy — ou, ow",
+       "ipa": "hałs, brałn"
+      },
+      {
+       "id": "b.6",
+       "en": "snow, boat",
+       "lv": "śnieg, łódź — ow, oa",
+       "ipa": "snoł, bołt"
+      },
+      {
+       "id": "b.7",
+       "en": "draw, autumn",
+       "lv": "rysować, jesień — aw, au",
+       "ipa": "dro:, O:tem"
+      },
+      {
+       "id": "b.8",
+       "en": "bird, nurse",
+       "lv": "ptak, pielęgniarka — ir, ur",
+       "ipa": "be:d, ne:s"
+      },
+      {
+       "id": "b.9",
+       "lv": "Tu także są wyjątki: *bread* (bred) — chleb, *friend* (frend) — przyjaciel."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "a",
+   "title": "Litera a w słowach *ask*, *bath*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.0",
+       "lv": "W kilku częstych słowach w Wielkiej Brytanii mówi się długie a, a w USA — szerokie e (ä)."
+      },
+      {
+       "id": "a.1",
+       "en": "ask",
+       "lv": "pytać",
+       "ipa": "a:sk"
+      },
+      {
+       "id": "a.2",
+       "en": "bath",
+       "lv": "wanna, kąpiel",
+       "ipa": "ba:th"
+      },
+      {
+       "id": "a.3",
+       "en": "class",
+       "lv": "klasa",
+       "ipa": "kla:s"
+      },
+      {
+       "id": "a.4",
+       "en": "dance",
+       "lv": "tańczyć",
+       "ipa": "da:ns"
+      },
+      {
+       "id": "a.5",
+       "en": "half",
+       "lv": "połowa",
+       "ipa": "ha:f"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "uzsvars",
+   "title": "Gdzie pada akcent?",
+   "groups": [
+    {
+     "title": "1. Rzeczowniki i przymiotniki dwusylabowe",
+     "items": [
+      {
+       "id": "u1.0",
+       "lv": "Akcent pada zwykle na pierwszą sylabę, tak jak w polskich słowach dwusylabowych."
+      },
+      {
+       "id": "u1.1",
+       "en": "table",
+       "lv": "stół",
+       "ipa": "TEJbl"
+      },
+      {
+       "id": "u1.2",
+       "en": "garden",
+       "lv": "ogród",
+       "ipa": "GA:den"
+      },
+      {
+       "id": "u1.3",
+       "en": "happy",
+       "lv": "szczęśliwy",
+       "ipa": "HÄpy"
+      }
+     ]
+    },
+    {
+     "title": "2. Czasowniki dwusylabowe",
+     "items": [
+      {
+       "id": "u2.0",
+       "lv": "Akcent często pada na drugą sylabę, ale nie zawsze: w *answer* i *listen* pada na pierwszą."
+      },
+      {
+       "id": "u2.1",
+       "en": "begin",
+       "lv": "zaczynać",
+       "ipa": "byGYN"
+      },
+      {
+       "id": "u2.2",
+       "en": "forget",
+       "lv": "zapominać",
+       "ipa": "feGET"
+      },
+      {
+       "id": "u2.3",
+       "en": "repeat",
+       "lv": "powtarzać",
+       "ipa": "ryPI:T"
+      }
+     ]
+    },
+    {
+     "title": "3. Słowa na -tion i -ic",
+     "items": [
+      {
+       "id": "u3.0",
+       "lv": "Akcent prawie zawsze pada tuż przed tą końcówką."
+      },
+      {
+       "id": "u3.1",
+       "en": "station",
+       "lv": "stacja",
+       "ipa": "STEJszn"
+      },
+      {
+       "id": "u3.2",
+       "en": "information",
+       "lv": "informacja",
+       "ipa": "ynfeMEJszn"
+      },
+      {
+       "id": "u3.3",
+       "en": "music",
+       "lv": "muzyka",
+       "ipa": "MJU:zyk"
+      }
+     ]
+    },
+    {
+     "title": "4. Wyrazy złożone",
+     "items": [
+      {
+       "id": "u4.0",
+       "lv": "W rzeczownikach złożonych z dwóch słów akcent pada zwykle na pierwszą część."
+      },
+      {
+       "id": "u4.1",
+       "en": "bedroom",
+       "lv": "sypialnia",
+       "ipa": "BEDru:m"
+      },
+      {
+       "id": "u4.2",
+       "en": "homework",
+       "lv": "praca domowa",
+       "ipa": "HOŁMłe:k"
+      }
+     ]
+    },
+    {
+     "title": "5. Akcent zmienia znaczenie",
+     "items": [
+      {
+       "id": "u5.1",
+       "en": "a present — to present",
+       "lv": "prezent — przedstawiać, wręczać",
+       "ipa": "e PREznt — tu pryZENT"
+      },
+      {
+       "id": "u5.2",
+       "en": "a record — to record",
+       "lv": "rekord; nagranie — nagrywać",
+       "ipa": "e REko:d — tu ryKO:D"
+      },
+      {
+       "id": "u5.3",
+       "en": "thirteen — thirty",
+       "lv": "trzynaście — trzydzieści",
+       "ipa": "the:TI:N — THE:ty"
+      },
+      {
+       "id": "u5.4",
+       "lv": "W języku angielskim nie zapisuje się znaków akcentu, a reguły mają wyjątki. Ucz się akcentu razem ze słowem."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gbusa",
+   "title": "W Wielkiej Brytanii i w USA",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "z.0",
+       "lv": "Najważniejsze różnice między wymową brytyjską a amerykańską. Obie są poprawne, ale wybierz jedną."
+      },
+      {
+       "id": "z.1",
+       "en": "door",
+       "lv": "drzwi: w Wielkiej Brytanii (do:), w USA (do:r)"
+      },
+      {
+       "id": "z.2",
+       "en": "not",
+       "lv": "nie: w Wielkiej Brytanii (not), w USA (na:t)"
+      },
+      {
+       "id": "z.3",
+       "en": "ask",
+       "lv": "pytać: w Wielkiej Brytanii (a:sk), w USA (äsk)"
+      },
+      {
+       "id": "z.4",
+       "en": "new",
+       "lv": "nowy: w Wielkiej Brytanii (nju:), w USA (nu:)"
+      },
+      {
+       "id": "z.5",
+       "en": "water",
+       "lv": "woda: w Wielkiej Brytanii (ŁO:ta), w USA (ŁO:der)"
+      },
+      {
+       "id": "z.6",
+       "en": "tomato",
+       "lv": "pomidor: w Wielkiej Brytanii (teMA:toł), w USA (teMEJdoł)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "lekcijas",
+   "title": "Uwagi o wymowie do lekcji 1 i 2",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "l.1",
+       "lv": "*come* (kam): litera o brzmi tu jak krótkie a, końcowego e się nie wymawia."
+      },
+      {
+       "id": "l.2",
+       "lv": "*go* (goł), ale *do* (du:): jedna litera, dwa dźwięki."
+      },
+      {
+       "id": "l.3",
+       "lv": "*goes* (gołz), ale *does* (daz)."
+      },
+      {
+       "id": "l.4",
+       "lv": "*work* (łe:k): or po w często brzmi jak długie e."
+      },
+      {
+       "id": "l.5",
+       "lv": "*ask* (a:sk) i *answer* (A:Nsa): długie a. Litery w w słowie *answer* się nie wymawia."
+      },
+      {
+       "id": "l.6",
+       "lv": "*draw* (dro:): aw brzmi jak długie o."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kopsavilkums",
+   "title": "Podsumowanie",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s.1",
+       "lv": "Długość i brzmienie samogłoski zmieniają znaczenie: *ship* — *sheep*, *man* — *men*."
+      },
+      {
+       "id": "s.2",
+       "lv": "Samogłoskę nieakcentowaną wymawia się krótko i niewyraźnie: *about*, *teacher*."
+      },
+      {
+       "id": "s.3",
+       "lv": "Nieme e na końcu zmienia poprzednią samogłoskę: *hat* — *hate*."
+      },
+      {
+       "id": "s.4",
+       "lv": "W rzeczownikach akcent pada częściej na początek, w czasownikach często na drugą sylabę."
+      },
+      {
+       "id": "s.5",
+       "lv": "W Wielkiej Brytanii r po samogłosce się nie wymawia, chyba że następuje kolejna samogłoska: *car* (ka:), *door* (do:)."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

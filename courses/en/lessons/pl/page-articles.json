@@ -1,0 +1,416 @@
+{
+ "id": "pageArticles",
+ "title": "Rodzajniki",
+ "subtitle": "the, a, an i brak rodzajnika",
+ "intro": "W języku angielskim rzeczowniki nie mają rodzaju, dlatego jest tylko jeden rodzajnik określony *the*. Trzeba się nauczyć, kiedy używa się *the*, kiedy *a* lub *an*, a kiedy rodzajnika nie ma.",
+ "sections": [
+  {
+   "key": "piemeri",
+   "title": "Przykłady rodzajników",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a1.1",
+       "en": "the table",
+       "lv": "stół"
+      },
+      {
+       "id": "a1.2",
+       "en": "the door",
+       "lv": "drzwi"
+      },
+      {
+       "id": "a1.3",
+       "en": "the knife",
+       "lv": "nóż"
+      },
+      {
+       "id": "a1.4",
+       "en": "the girl",
+       "lv": "dziewczynka"
+      }
+     ]
+    },
+    {
+     "title": "Formy rodzajników",
+     "items": [
+      {
+       "id": "a2.0",
+       "lv": "*the* jest takie samo dla wszystkich rzeczowników, w liczbie pojedynczej i mnogiej. *a* i *an* stosuje się tylko w liczbie pojedynczej."
+      },
+      {
+       "id": "a2.1",
+       "en": "the book — the books",
+       "lv": "(ta) książka — (te) książki"
+      },
+      {
+       "id": "a2.2",
+       "en": "the house — the houses",
+       "lv": "(ten) dom — (te) domy"
+      },
+      {
+       "id": "a2.3",
+       "en": "a book — books",
+       "lv": "(jakaś) książka — książki"
+      },
+      {
+       "id": "a2.4",
+       "en": "a house — some houses",
+       "lv": "(jakiś) dom — kilka domów"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "a",
+   "title": "Często A lub AN",
+   "intro": "*a* i *an* znaczą „jakiś, jeden”. Używa się ich, gdy o rzeczy lub osobie wspomina się po raz pierwszy albo gdy nie jest ważne, która dokładnie to jest.",
+   "groups": [
+    {
+     "title": "Reguły",
+     "items": [
+      {
+       "id": "b1.1",
+       "en": "a book, a dog",
+       "lv": "przed spółgłoską: *a*"
+      },
+      {
+       "id": "b1.2",
+       "en": "an apple, an egg",
+       "lv": "przed samogłoską: *an*"
+      },
+      {
+       "id": "b1.3",
+       "en": "an hour",
+       "lv": "*an*, bo litery h tutaj się nie wymawia"
+      },
+      {
+       "id": "b1.4",
+       "en": "a university",
+       "lv": "*a*, bo słowo zaczyna się od dźwięku j"
+      },
+      {
+       "id": "b1.5",
+       "en": "She is a teacher.",
+       "lv": "Ona jest nauczycielką. Przed nazwą zawodu potrzebne jest *a* lub *an*."
+      },
+      {
+       "id": "b1.6",
+       "en": "twice a week",
+       "lv": "dwa razy w tygodniu"
+      }
+     ]
+    },
+    {
+     "title": "Przykłady",
+     "items": [
+      {
+       "id": "b2.1",
+       "en": "a man",
+       "lv": "mężczyzna"
+      },
+      {
+       "id": "b2.2",
+       "en": "a woman",
+       "lv": "kobieta"
+      },
+      {
+       "id": "b2.3",
+       "en": "a child",
+       "lv": "dziecko"
+      },
+      {
+       "id": "b2.4",
+       "en": "an animal",
+       "lv": "zwierzę"
+      },
+      {
+       "id": "b2.5",
+       "en": "an old house",
+       "lv": "stary dom"
+      },
+      {
+       "id": "b2.6",
+       "en": "a computer",
+       "lv": "komputer"
+      },
+      {
+       "id": "b2.7",
+       "en": "an answer",
+       "lv": "odpowiedź"
+      },
+      {
+       "id": "b2.8",
+       "en": "a journey",
+       "lv": "podróż"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "the",
+   "title": "Często THE",
+   "intro": "*the* stosuje się, gdy obie rozmawiające osoby wiedzą, o czym mowa.",
+   "groups": [
+    {
+     "title": "Reguły",
+     "items": [
+      {
+       "id": "c1.1",
+       "en": "There is a book here. The book is thick.",
+       "lv": "Tu leży książka. Książka jest gruba. Za pierwszym razem *a*, potem *the*."
+      },
+      {
+       "id": "c1.2",
+       "en": "Close the door!",
+       "lv": "Zamknij drzwi! Wiadomo, które drzwi."
+      },
+      {
+       "id": "c1.3",
+       "en": "the sun, the moon",
+       "lv": "słońce, księżyc — jest tylko jedno takie"
+      },
+      {
+       "id": "c1.4",
+       "en": "the first day",
+       "lv": "pierwszy dzień — przed liczebnikami porządkowymi"
+      },
+      {
+       "id": "c1.5",
+       "en": "the oldest house",
+       "lv": "najstarszy dom — przed stopniem najwyższym"
+      },
+      {
+       "id": "c1.6",
+       "en": "the Thames, the Alps",
+       "lv": "Tamiza, Alpy — rzeki i łańcuchy górskie"
+      },
+      {
+       "id": "c1.7",
+       "en": "the piano",
+       "lv": "pianino: *She plays the piano.* — Ona gra na pianinie."
+      },
+      {
+       "id": "c1.8",
+       "en": "the United Kingdom, the USA",
+       "lv": "Zjednoczone Królestwo, USA"
+      }
+     ]
+    },
+    {
+     "title": "Przykłady",
+     "items": [
+      {
+       "id": "c2.1",
+       "en": "the father",
+       "lv": "ojciec"
+      },
+      {
+       "id": "c2.2",
+       "en": "the mother",
+       "lv": "matka"
+      },
+      {
+       "id": "c2.3",
+       "en": "the city",
+       "lv": "miasto"
+      },
+      {
+       "id": "c2.4",
+       "en": "the song",
+       "lv": "piosenka"
+      },
+      {
+       "id": "c2.5",
+       "en": "the weather",
+       "lv": "pogoda"
+      },
+      {
+       "id": "c2.6",
+       "en": "the window",
+       "lv": "okno"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "bez",
+   "title": "Bez rodzajnika",
+   "intro": "Czasem przed rzeczownikiem nie ma żadnego rodzajnika.",
+   "groups": [
+    {
+     "title": "Reguły",
+     "items": [
+      {
+       "id": "d1.1",
+       "en": "I like books.",
+       "lv": "Lubię książki. Liczba mnoga, mowa o książkach w ogóle."
+      },
+      {
+       "id": "d1.2",
+       "en": "I like milk.",
+       "lv": "Lubię mleko. Substancji nie można policzyć, dlatego nie ma *a*."
+      },
+      {
+       "id": "d1.3",
+       "en": "Anna, London, Latvia",
+       "lv": "imiona ludzi, nazwy miast i większości krajów"
+      },
+      {
+       "id": "d1.4",
+       "en": "on Monday, in August",
+       "lv": "w poniedziałek, w sierpniu"
+      },
+      {
+       "id": "d1.5",
+       "en": "at home, by bus",
+       "lv": "w domu, autobusem"
+      },
+      {
+       "id": "d1.6",
+       "en": "go to school, go to bed",
+       "lv": "iść do szkoły, iść spać"
+      },
+      {
+       "id": "d1.7",
+       "en": "my book, Anna's book",
+       "lv": "moja książka, książka Anny. Po *my*, *your* i słowie z *'s* nie ma rodzajnika."
+      }
+     ]
+    },
+    {
+     "title": "Przykłady",
+     "items": [
+      {
+       "id": "d2.1",
+       "en": "parents",
+       "lv": "rodzice (ojciec i matka)"
+      },
+      {
+       "id": "d2.2",
+       "en": "children",
+       "lv": "dzieci"
+      },
+      {
+       "id": "d2.3",
+       "en": "water",
+       "lv": "woda"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Jak wymawia się rodzajniki?",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e1.1",
+       "en": "the book",
+       "lv": "książka",
+       "ipa": "dhe buk"
+      },
+      {
+       "id": "e1.2",
+       "en": "the apple",
+       "lv": "jabłko",
+       "ipa": "dhi: äpl"
+      },
+      {
+       "id": "e1.3",
+       "lv": "Przed samogłoską *the* wymawia się (dhi:), przed spółgłoską — (dhe). Przy dźwięku dh czubek języka dotyka górnych zębów."
+      },
+      {
+       "id": "e1.4",
+       "en": "a book",
+       "lv": "książka",
+       "ipa": "e buk"
+      },
+      {
+       "id": "e1.5",
+       "en": "an apple",
+       "lv": "jabłko",
+       "ipa": "en äpl"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "iznemumi",
+   "title": "Ważne wyjątki / do nauczenia się razem",
+   "intro": "Tych wyrażeń najlepiej nauczyć się razem z rodzajnikiem lub bez niego.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "f1.1",
+       "en": "in the morning",
+       "lv": "rano"
+      },
+      {
+       "id": "f1.2",
+       "en": "in the evening",
+       "lv": "wieczorem"
+      },
+      {
+       "id": "f1.3",
+       "en": "at night",
+       "lv": "w nocy"
+      },
+      {
+       "id": "f1.4",
+       "en": "have breakfast",
+       "lv": "jeść śniadanie"
+      },
+      {
+       "id": "f1.5",
+       "en": "have a cold",
+       "lv": "być przeziębionym"
+      },
+      {
+       "id": "f1.6",
+       "en": "go to the cinema",
+       "lv": "iść do kina"
+      },
+      {
+       "id": "f1.7",
+       "en": "go to work",
+       "lv": "iść do pracy"
+      },
+      {
+       "id": "f1.8",
+       "en": "listen to the radio",
+       "lv": "słuchać radia"
+      },
+      {
+       "id": "f1.9",
+       "en": "watch television",
+       "lv": "oglądać telewizję"
+      },
+      {
+       "id": "f1.10",
+       "en": "in hospital",
+       "lv": "w szpitalu (jako pacjent)"
+      },
+      {
+       "id": "f1.11",
+       "en": "What a day!",
+       "lv": "Co za dzień!"
+      },
+      {
+       "id": "f1.12",
+       "lv": "Rodzaju rzeczowników nie trzeba się uczyć. O ludziach mówi się *he* lub *she*, o rzeczach — *it*."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

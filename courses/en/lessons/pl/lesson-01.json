@@ -1,0 +1,567 @@
+{
+ "id": "lesson1",
+ "title": "Lekcja 1",
+ "subtitle": "Czasowniki w czasie teraźniejszym, słówka, gramatyka i tłumaczenie",
+ "intro": "Lekcja pierwsza: czasowniki w czasie teraźniejszym, słówka, wymowa, gramatyka i tłumaczenie.",
+ "sections": [
+  {
+   "key": "verbi",
+   "title": "Czasowniki w czasie teraźniejszym",
+   "intro": "Czasowniki i ich formy w czasie teraźniejszym.",
+   "groups": [
+    {
+     "title": "*come* — przychodzić",
+     "items": [
+      {
+       "id": "k1.1",
+       "en": "I come",
+       "lv": "ja przychodzę"
+      },
+      {
+       "id": "k1.2",
+       "en": "you come",
+       "lv": "ty przychodzisz"
+      },
+      {
+       "id": "k1.3",
+       "en": "he / she comes",
+       "lv": "on / ona przychodzi"
+      },
+      {
+       "id": "k1.4",
+       "en": "we come",
+       "lv": "my przychodzimy"
+      },
+      {
+       "id": "k1.5",
+       "en": "you come",
+       "lv": "wy przychodzicie"
+      },
+      {
+       "id": "k1.6",
+       "en": "they come",
+       "lv": "oni / one przychodzą"
+      }
+     ]
+    },
+    {
+     "title": "*go* — iść, chodzić",
+     "items": [
+      {
+       "id": "k2.1",
+       "en": "I go",
+       "lv": "ja idę"
+      },
+      {
+       "id": "k2.2",
+       "en": "you go",
+       "lv": "ty idziesz"
+      },
+      {
+       "id": "k2.3",
+       "en": "he / she goes",
+       "lv": "on / ona idzie"
+      },
+      {
+       "id": "k2.4",
+       "en": "we go",
+       "lv": "my idziemy"
+      },
+      {
+       "id": "k2.5",
+       "en": "you go",
+       "lv": "wy idziecie"
+      },
+      {
+       "id": "k2.6",
+       "en": "they go",
+       "lv": "oni / one idą"
+      }
+     ]
+    },
+    {
+     "title": "*stand* — stać",
+     "items": [
+      {
+       "id": "k3.1",
+       "en": "I stand",
+       "lv": "ja stoję"
+      },
+      {
+       "id": "k3.2",
+       "en": "you stand",
+       "lv": "ty stoisz"
+      },
+      {
+       "id": "k3.3",
+       "en": "he / she stands",
+       "lv": "on / ona stoi"
+      },
+      {
+       "id": "k3.4",
+       "en": "we stand",
+       "lv": "my stoimy"
+      },
+      {
+       "id": "k3.5",
+       "en": "you stand",
+       "lv": "wy stoicie"
+      },
+      {
+       "id": "k3.6",
+       "en": "they stand",
+       "lv": "oni / one stoją"
+      }
+     ]
+    },
+    {
+     "title": "*sing* — śpiewać",
+     "items": [
+      {
+       "id": "k4.1",
+       "en": "I sing",
+       "lv": "ja śpiewam"
+      },
+      {
+       "id": "k4.2",
+       "en": "you sing",
+       "lv": "ty śpiewasz"
+      },
+      {
+       "id": "k4.3",
+       "en": "he / she sings",
+       "lv": "on / ona śpiewa"
+      },
+      {
+       "id": "k4.4",
+       "en": "we sing",
+       "lv": "my śpiewamy"
+      },
+      {
+       "id": "k4.5",
+       "en": "you sing",
+       "lv": "wy śpiewacie"
+      },
+      {
+       "id": "k4.6",
+       "en": "they sing",
+       "lv": "oni / one śpiewają"
+      }
+     ]
+    },
+    {
+     "title": "Przykłady",
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "O tym, co dzieje się właśnie teraz, mówi się po angielsku za pomocą *am*, *is* lub *are* i czasownika z -ing. Wyjaśnienie znajdziesz w części „Gramatyka”."
+      },
+      {
+       "id": "p.1",
+       "en": "Are you standing? Yes, I am standing.",
+       "lv": "Czy stoisz? Tak, stoję."
+      },
+      {
+       "id": "p.2",
+       "en": "Is Albert standing? Yes, he is standing.",
+       "lv": "Czy Albert stoi? Tak, stoi."
+      },
+      {
+       "id": "p.3",
+       "en": "Is Martha standing? Yes, she is standing.",
+       "lv": "Czy Martha stoi? Tak, stoi."
+      },
+      {
+       "id": "p.4",
+       "en": "Who is coming and singing? Albert and Martha are coming and singing.",
+       "lv": "Kto przychodzi i śpiewa? Albert i Martha przychodzą i śpiewają."
+      },
+      {
+       "id": "p.5",
+       "en": "Are you going? Yes, we are going.",
+       "lv": "Czy wy idziecie? Tak, idziemy."
+      },
+      {
+       "id": "p.6",
+       "en": "Who is standing and singing? Albert and Martha are standing and singing.",
+       "lv": "Kto stoi i śpiewa? Albert i Martha stoją i śpiewają."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Słówka",
+   "intro": "Przybliżoną wymowę słów podano w nawiasach polskimi literami. Dwukropek po samogłosce oznacza, że jest ona długa, a litera y oznacza krótkie angielskie i. Znaki th, dh, ng i ä to dźwięki, których polska pisownia nie zna; wyjaśniamy je w tej i w następnych lekcjach. Jeśli słowo ma kilka sylab, sylaba akcentowana jest zapisana wielkimi literami. Dotyczy to także dalszych lekcji.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "we",
+       "lv": "my",
+       "ipa": "łi:"
+      },
+      {
+       "id": "v.2",
+       "lv": "Literę w wymawia się jak polskie ł w wyrazie „ławka”, a nie jak polskie w. W nawiasach zapisujemy ją jako ł."
+      },
+      {
+       "id": "v.3",
+       "en": "come",
+       "lv": "przychodzić",
+       "ipa": "kam"
+      },
+      {
+       "id": "v.4",
+       "en": "go",
+       "lv": "iść",
+       "ipa": "goł"
+      },
+      {
+       "id": "v.5",
+       "en": "stand",
+       "lv": "stać",
+       "ipa": "ständ"
+      },
+      {
+       "id": "v.6",
+       "en": "sing",
+       "lv": "śpiewać",
+       "ipa": "syng"
+      },
+      {
+       "id": "v.7",
+       "en": "you come",
+       "lv": "ty przychodzisz",
+       "ipa": "ju: kam"
+      },
+      {
+       "id": "v.8",
+       "en": "he comes",
+       "lv": "on przychodzi",
+       "ipa": "hi: kamz"
+      },
+      {
+       "id": "v.9",
+       "en": "she comes",
+       "lv": "ona przychodzi",
+       "ipa": "szi: kamz"
+      },
+      {
+       "id": "v.10",
+       "en": "who?",
+       "lv": "kto?",
+       "ipa": "hu:"
+      },
+      {
+       "id": "v.11",
+       "en": "yes",
+       "lv": "tak",
+       "ipa": "jes"
+      },
+      {
+       "id": "v.12",
+       "en": "and",
+       "lv": "i",
+       "ipa": "änd"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Wymowa",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Poprawną wymowę słów, zapisaną polskimi literami, podano w lekcjach."
+      },
+      {
+       "id": "i.2",
+       "lv": "W języku angielskim słowo często pisze się inaczej, niż się je wymawia, dlatego ucz się wymowy razem ze słowem: *come* (kam), *who* (hu:)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Znak ä w nawiasach to szerokie e, dźwięk pośredni między polskim e i a: *stand* (ständ), *and* (änd)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Litery ng na końcu słowa wymawia się jako jeden dźwięk nosowy, taki jak n w polskim wyrazie „bank”; osobnego g nie słychać: *sing* (syng), *singing* (SYNGyng)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatyka",
+   "groups": [
+    {
+     "title": "Bezokolicznik",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Podstawowa forma czasownika. W języku angielskim nie ma ona żadnej szczególnej końcówki. Po innych czasownikach i w spisach słówek często stoi przed nią *to*."
+      },
+      {
+       "id": "g1.2",
+       "en": "to come, to go, to stand, to sing",
+       "lv": "przychodzić, iść, stać, śpiewać"
+      }
+     ]
+    },
+    {
+     "title": "Końcówki czasu teraźniejszego",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "W zwykłym czasie teraźniejszym prawie wszystkie osoby mają formę podstawową. Końcówkę -s dodaje się tylko wtedy, gdy czynność wykonuje *he*, *she*, *it* albo jedna osoba lub rzecz: *he sings*, *Martha sings*."
+      },
+      {
+       "id": "g2.2",
+       "en": "sing",
+       "lv": "ja śpiewam, ty śpiewasz, my śpiewamy, wy śpiewacie, oni śpiewają"
+      },
+      {
+       "id": "g2.3",
+       "en": "sing + s = sings",
+       "lv": "on / ona śpiewa"
+      },
+      {
+       "id": "g2.4",
+       "en": "go + es = goes",
+       "lv": "on / ona idzie"
+      },
+      {
+       "id": "g2.5",
+       "lv": "Tego czasu (*I sing*) używa się, gdy mowa o tym, co dzieje się często, zwykle lub zawsze: *Martha sings.* — Martha śpiewa (ma to w zwyczaju)."
+      }
+     ]
+    },
+    {
+     "title": "Co dzieje się właśnie teraz?",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "O tym, co dzieje się w tej chwili, mówi się: *am*, *is* lub *are* + czasownik z -ing. Po polsku w obu przypadkach używa się tego samego czasu teraźniejszego."
+      },
+      {
+       "id": "g3.2",
+       "en": "I am singing",
+       "lv": "ja (teraz) śpiewam"
+      },
+      {
+       "id": "g3.3",
+       "en": "you are singing",
+       "lv": "ty (teraz) śpiewasz"
+      },
+      {
+       "id": "g3.4",
+       "en": "he / she is singing",
+       "lv": "on / ona (teraz) śpiewa"
+      },
+      {
+       "id": "g3.5",
+       "en": "we are singing",
+       "lv": "my (teraz) śpiewamy"
+      },
+      {
+       "id": "g3.6",
+       "en": "you are singing",
+       "lv": "wy (teraz) śpiewacie"
+      },
+      {
+       "id": "g3.7",
+       "en": "they are singing",
+       "lv": "oni / one (teraz) śpiewają"
+      },
+      {
+       "id": "g3.8",
+       "lv": "Końcowe e w słowie *come* znika przed -ing: *come* → *coming*."
+      },
+      {
+       "id": "g3.9",
+       "lv": "W rozmowie używa się form skróconych: *I'm*, *you're*, *he's*, *she's*, *we're*, *they're*."
+      }
+     ]
+    },
+    {
+     "title": "Zdania pytające",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Jeśli w zdaniu jest *am*, *is* lub *are*, w pytaniu to słowo stawia się przed osobą."
+      },
+      {
+       "id": "g4.2",
+       "en": "You are coming. Are you coming?",
+       "lv": "Przychodzisz. Czy przychodzisz?"
+      },
+      {
+       "id": "g4.3",
+       "en": "He is singing. Is he singing?",
+       "lv": "On śpiewa. Czy on śpiewa?"
+      },
+      {
+       "id": "g4.4",
+       "lv": "W zwykłym czasie teraźniejszym pytanie zaczyna się od *do*, a jeśli osobą jest *he* lub *she* — od *does*. Czasownik jest wtedy bez -s."
+      },
+      {
+       "id": "g4.5",
+       "en": "You sing. Do you sing?",
+       "lv": "Śpiewasz. Czy śpiewasz?"
+      },
+      {
+       "id": "g4.6",
+       "en": "He sings. Does he sing?",
+       "lv": "On śpiewa. Czy on śpiewa?"
+      },
+      {
+       "id": "g4.7",
+       "lv": "Gdy pytamy za pomocą *who* — kto?, szyk wyrazów się nie zmienia: *Who is singing?* — Kto śpiewa?"
+      }
+     ]
+    },
+    {
+     "title": "Zaimka osobowego nie wolno opuszczać",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Po polsku można powiedzieć „Przychodzę”. Po angielsku zawsze trzeba podać także osobę, bo końcówka jej nie pokazuje: *I am coming.*"
+      },
+      {
+       "id": "g5.2",
+       "en": "Are you coming? Yes, I am coming.",
+       "lv": "Czy przychodzisz? Tak, przychodzę."
+      }
+     ]
+    },
+    {
+     "title": "Różnica między osobami",
+     "items": [
+      {
+       "id": "g6.1",
+       "en": "he comes",
+       "lv": "on przychodzi"
+      },
+      {
+       "id": "g6.2",
+       "en": "she comes",
+       "lv": "ona przychodzi"
+      },
+      {
+       "id": "g6.3",
+       "en": "they come",
+       "lv": "oni przychodzą, one przychodzą"
+      },
+      {
+       "id": "g6.4",
+       "lv": "*you* znaczy zarówno „ty”, jak i „wy”, a także grzecznościowe „pan”, „pani”, „państwo”. Znaczenie wynika z sytuacji."
+      },
+      {
+       "id": "g6.5",
+       "lv": "*I* — ja — pisze się zawsze wielką literą, także w środku zdania."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Przetłumacz",
+   "intro": "Powiedz po angielsku, co dzieje się właśnie teraz. Potem na karcie zobaczysz odpowiedź.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Czy przychodzisz?",
+       "en": "Are you coming?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Tak, przychodzę.",
+       "en": "Yes, I am coming.",
+       "also": [
+        "Yes, I'm coming."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kto śpiewa?",
+       "en": "Who is singing?",
+       "also": [
+        "Who's singing?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Martha śpiewa.",
+       "en": "Martha is singing."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Czy oni idą?",
+       "en": "Are they going?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Tak, oni idą.",
+       "en": "Yes, they are going.",
+       "also": [
+        "Yes, they're going."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Czy on stoi?",
+       "en": "Is he standing?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Tak, on stoi.",
+       "en": "Yes, he is standing.",
+       "also": [
+        "Yes, he's standing."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "My idziemy.",
+       "en": "We are going.",
+       "also": [
+        "We're going."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Czy wy idziecie?",
+       "en": "Are you going?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Albert i Martha przychodzą i odchodzą.",
+       "en": "Albert and Martha are coming and going."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

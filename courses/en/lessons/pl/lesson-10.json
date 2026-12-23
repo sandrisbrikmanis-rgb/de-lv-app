@@ -1,0 +1,780 @@
+{
+ "id": "lesson10",
+ "title": "Lekcja 10",
+ "subtitle": "be, can, zdrowie, wiek i zawody",
+ "intro": "Lekcja dziesiąta: be, can, tryb rozkazujący, zdrowie, wiek i zawody.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogi / zdania",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I am healthy.",
+       "lv": "Ja jestem zdrowy."
+      },
+      {
+       "id": "d.2",
+       "en": "You are healthy.",
+       "lv": "Ty jesteś zdrowy."
+      },
+      {
+       "id": "d.3",
+       "en": "He is healthy.",
+       "lv": "On jest zdrowy."
+      },
+      {
+       "id": "d.4",
+       "en": "She is healthy.",
+       "lv": "Ona jest zdrowa."
+      },
+      {
+       "id": "d.5",
+       "en": "The child is healthy.",
+       "lv": "Dziecko jest zdrowe."
+      },
+      {
+       "id": "d.6",
+       "en": "We are healthy.",
+       "lv": "My jesteśmy zdrowi."
+      },
+      {
+       "id": "d.7",
+       "en": "You are healthy.",
+       "lv": "Wy jesteście zdrowi."
+      },
+      {
+       "id": "d.8",
+       "en": "They are healthy.",
+       "lv": "Oni są zdrowi."
+      },
+      {
+       "id": "d.9",
+       "en": "I can work.",
+       "lv": "Ja mogę pracować."
+      },
+      {
+       "id": "d.10",
+       "en": "You can work.",
+       "lv": "Ty możesz pracować."
+      },
+      {
+       "id": "d.11",
+       "en": "He can work.",
+       "lv": "On może pracować."
+      },
+      {
+       "id": "d.12",
+       "en": "She can work.",
+       "lv": "Ona może pracować."
+      },
+      {
+       "id": "d.13",
+       "en": "The child can work.",
+       "lv": "Dziecko może pracować."
+      },
+      {
+       "id": "d.14",
+       "en": "We can work.",
+       "lv": "My możemy pracować."
+      },
+      {
+       "id": "d.15",
+       "en": "You can work.",
+       "lv": "Wy możecie pracować."
+      },
+      {
+       "id": "d.16",
+       "en": "They can work.",
+       "lv": "Oni mogą pracować."
+      },
+      {
+       "id": "d.17",
+       "en": "Oscar, stay healthy!",
+       "lv": "Oscar, bądź zdrowy!"
+      },
+      {
+       "id": "d.18",
+       "en": "Oscar and Frank, stay healthy!",
+       "lv": "Oscar i Frank, bądźcie zdrowi!"
+      },
+      {
+       "id": "d.19",
+       "en": "Mrs Miller, stay healthy!",
+       "lv": "Pani Miller, życzę zdrowia!"
+      },
+      {
+       "id": "d.20",
+       "en": "I am a boy.",
+       "lv": "Jestem chłopcem."
+      },
+      {
+       "id": "d.21",
+       "en": "You are a girl.",
+       "lv": "Jesteś dziewczynką."
+      },
+      {
+       "id": "d.22",
+       "en": "He is a pupil.",
+       "lv": "On jest uczniem."
+      },
+      {
+       "id": "d.23",
+       "en": "She is a pupil.",
+       "lv": "Ona jest uczennicą."
+      },
+      {
+       "id": "d.24",
+       "en": "What is the teacher? The teacher is a man.",
+       "lv": "Kim jest nauczyciel? Nauczyciel jest mężczyzną."
+      },
+      {
+       "id": "d.25",
+       "en": "Who is a man? The teacher is a man.",
+       "lv": "Kto jest mężczyzną? Nauczyciel jest mężczyzną."
+      },
+      {
+       "id": "d.26",
+       "en": "What is the teacher? The teacher is a woman.",
+       "lv": "Kim jest nauczycielka? Nauczycielka jest kobietą."
+      },
+      {
+       "id": "d.27",
+       "en": "Who is a woman? The teacher is a woman.",
+       "lv": "Kto jest kobietą? Nauczycielka jest kobietą."
+      },
+      {
+       "id": "d.28",
+       "en": "Who is healthy? I am healthy. We are healthy.",
+       "lv": "Kto jest zdrowy? Ja jestem zdrowy. My jesteśmy zdrowi."
+      },
+      {
+       "id": "d.29",
+       "en": "Is Grandfather healthy? No, Grandfather is ill. He cannot work.",
+       "lv": "Czy dziadek jest zdrowy? Nie, dziadek jest chory. Nie może pracować."
+      },
+      {
+       "id": "d.30",
+       "en": "Grandmother is healthy. She can work.",
+       "lv": "Babcia jest zdrowa. Może pracować."
+      },
+      {
+       "id": "d.31",
+       "en": "Jack and Frank, are you healthy? Yes, we are healthy. We can study hard.",
+       "lv": "Jack i Frank, czy jesteście zdrowi? Tak, jesteśmy zdrowi. Możemy się pilnie uczyć."
+      },
+      {
+       "id": "d.32",
+       "en": "All the children are healthy. They can study hard.",
+       "lv": "Wszystkie dzieci są zdrowe. Mogą się pilnie uczyć."
+      },
+      {
+       "id": "d.33",
+       "en": "Adam, how old are you? I am ten years old.",
+       "lv": "Adam, ile masz lat? Mam dziesięć lat."
+      },
+      {
+       "id": "d.34",
+       "en": "How old is Anna? Anna is eight years old.",
+       "lv": "Ile lat ma Anna? Anna ma osiem lat."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Słowa",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "healthy",
+       "lv": "zdrowy",
+       "ipa": "HELthy"
+      },
+      {
+       "id": "v.2",
+       "en": "I am healthy",
+       "lv": "jestem zdrowy",
+       "ipa": "aj äm HELthy"
+      },
+      {
+       "id": "v.3",
+       "en": "you are",
+       "lv": "ty jesteś",
+       "ipa": "ju: a:"
+      },
+      {
+       "id": "v.4",
+       "en": "we are",
+       "lv": "my jesteśmy",
+       "ipa": "łi: a:"
+      },
+      {
+       "id": "v.5",
+       "en": "you are",
+       "lv": "wy jesteście",
+       "ipa": "ju: a:"
+      },
+      {
+       "id": "v.6",
+       "en": "can",
+       "lv": "móc",
+       "ipa": "kän"
+      },
+      {
+       "id": "v.7",
+       "en": "I can",
+       "lv": "ja mogę",
+       "ipa": "aj kän"
+      },
+      {
+       "id": "v.8",
+       "en": "you can",
+       "lv": "ty możesz",
+       "ipa": "ju: kän"
+      },
+      {
+       "id": "v.9",
+       "en": "he can",
+       "lv": "on może",
+       "ipa": "hi: kän"
+      },
+      {
+       "id": "v.10",
+       "en": "we can",
+       "lv": "my możemy",
+       "ipa": "łi: kän"
+      },
+      {
+       "id": "v.11",
+       "en": "you can",
+       "lv": "wy możecie",
+       "ipa": "ju: kän"
+      },
+      {
+       "id": "v.12",
+       "en": "they can",
+       "lv": "oni mogą",
+       "ipa": "dhej kän"
+      },
+      {
+       "id": "v.12a",
+       "en": "he cannot",
+       "lv": "on nie może",
+       "ipa": "hi: KÄnot"
+      },
+      {
+       "id": "v.13",
+       "en": "stay healthy!",
+       "lv": "bądź zdrowy!",
+       "ipa": "stej HELthy"
+      },
+      {
+       "id": "v.14",
+       "en": "stay healthy!",
+       "lv": "bądźcie zdrowi!",
+       "ipa": "stej HELthy"
+      },
+      {
+       "id": "v.15",
+       "en": "stay healthy!",
+       "lv": "życzę zdrowia! (grzecznie)",
+       "ipa": "stej HELthy"
+      },
+      {
+       "id": "v.16",
+       "en": "the boy",
+       "lv": "chłopiec",
+       "ipa": "dhe boj"
+      },
+      {
+       "id": "v.17",
+       "en": "the man",
+       "lv": "mężczyzna",
+       "ipa": "dhe män"
+      },
+      {
+       "id": "v.18",
+       "en": "the woman",
+       "lv": "kobieta",
+       "ipa": "dhe ŁUmen"
+      },
+      {
+       "id": "v.19",
+       "en": "the grandfather",
+       "lv": "dziadek",
+       "ipa": "dhe GRÄNfa:dha"
+      },
+      {
+       "id": "v.20",
+       "en": "the grandmother",
+       "lv": "babcia",
+       "ipa": "dhe GRÄNmadha"
+      },
+      {
+       "id": "v.20a",
+       "lv": "Jeśli *Grandfather* lub *Grandmother* zastępuje imię członka własnej rodziny, nie ma rodzajnika i pisze się wielką literę: *Grandfather is old.* — Dziadek jest stary."
+      },
+      {
+       "id": "v.21",
+       "en": "ill",
+       "lv": "chory",
+       "ipa": "yl"
+      },
+      {
+       "id": "v.22",
+       "en": "hard-working",
+       "lv": "pracowity, pilny",
+       "ipa": "ha:d ŁE:kyng"
+      },
+      {
+       "id": "v.23",
+       "en": "hard",
+       "lv": "pilnie",
+       "ipa": "ha:d"
+      },
+      {
+       "id": "v.24",
+       "en": "study",
+       "lv": "uczyć się",
+       "ipa": "STAdy"
+      },
+      {
+       "id": "v.25",
+       "en": "old",
+       "lv": "stary",
+       "ipa": "ołld"
+      },
+      {
+       "id": "v.26",
+       "en": "the year",
+       "lv": "rok",
+       "ipa": "dhe jija"
+      },
+      {
+       "id": "v.27",
+       "en": "the years",
+       "lv": "lata",
+       "ipa": "dhe jijaz"
+      },
+      {
+       "id": "v.28",
+       "en": "how old are you?",
+       "lv": "ile masz lat?",
+       "ipa": "hał ołld a: ju:"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Wymowa",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "W środku zdania *can* wymawia się słabo, prawie (ken): *I can work.* Przeczenie *can't* wymawia się wyraźnie i długo: (ka:nt)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Litery th oznaczają dwa dźwięki: bezdźwięczny w słowie *healthy* (HELthy) i dźwięczny w słowie *grandfather* (GRÄNfa:dha). Czubek języka jest w obu przypadkach przy górnych zębach."
+      },
+      {
+       "id": "i.3",
+       "lv": "W słowie *woman* literę o wymawia się jak krótkie u: (ŁUmen). Liczba mnoga to *women* (ŁYmyn) — kobiety."
+      },
+      {
+       "id": "i.4",
+       "lv": "Literę y na końcu dłuższych słów wymawia się zwykle jak krótkie i: *healthy* (HELthy), *study* (STAdy), *very* (WEry)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatyka",
+   "groups": [
+    {
+     "title": "*be* — być",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Polskiemu „być” odpowiada po angielsku jeden czasownik *be*. Używa się go wszędzie: gdy mówimy, kim ktoś jest, jaki jest i gdzie jest. *be* odmienia się nieregularnie, dlatego jego formy trzeba dobrze zapamiętać. Czasownika nie wolno opuszczać: *He is ill.* — On jest chory."
+      }
+     ]
+    },
+    {
+     "title": "*be* — czas teraźniejszy",
+     "id": "g-ser",
+     "items": [
+      {
+       "id": "g2.1",
+       "en": "I am",
+       "lv": "ja jestem"
+      },
+      {
+       "id": "g2.2",
+       "en": "you are",
+       "lv": "ty jesteś"
+      },
+      {
+       "id": "g2.3",
+       "en": "he / she is",
+       "lv": "on / ona jest"
+      },
+      {
+       "id": "g2.4",
+       "en": "we are",
+       "lv": "my jesteśmy"
+      },
+      {
+       "id": "g2.5",
+       "en": "you are",
+       "lv": "wy jesteście"
+      },
+      {
+       "id": "g2.6",
+       "en": "they are",
+       "lv": "oni / one są"
+      }
+     ]
+    },
+    {
+     "title": "*be* — przeczenie",
+     "id": "g-estar",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Po *am*, *is* lub *are* stawia się *not*. W nawiasach podano formę skróconą, której używa się w rozmowie."
+      },
+      {
+       "id": "g3.2",
+       "en": "I am not (I'm not)",
+       "lv": "ja nie jestem"
+      },
+      {
+       "id": "g3.3",
+       "en": "you are not (you aren't)",
+       "lv": "ty nie jesteś"
+      },
+      {
+       "id": "g3.4",
+       "en": "he / she is not (he / she isn't)",
+       "lv": "on / ona nie jest"
+      },
+      {
+       "id": "g3.5",
+       "en": "we are not (we aren't)",
+       "lv": "my nie jesteśmy"
+      },
+      {
+       "id": "g3.6",
+       "en": "you are not (you aren't)",
+       "lv": "wy nie jesteście"
+      },
+      {
+       "id": "g3.7",
+       "en": "they are not (they aren't)",
+       "lv": "oni / one nie są"
+      }
+     ]
+    },
+    {
+     "title": "*be* — tryb rozkazujący",
+     "id": "g-imp",
+     "items": [
+      {
+       "id": "g4.1",
+       "en": "Be good!",
+       "lv": "Bądź grzeczny! Bądźcie grzeczni!"
+      },
+      {
+       "id": "g4.2",
+       "lv": "Życzeniu „bądź zdrowy!” dobrze odpowiada po angielsku czasownik *stay* (pozostawać): *Stay healthy!*"
+      }
+     ]
+    },
+    {
+     "title": "*can* — móc",
+     "id": "g-poder",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "*can* jest takie samo dla wszystkich osób: po *he* i *she* nie ma końcówki -s. Po *can* stawia się podstawową formę czasownika bez *to*."
+      },
+      {
+       "id": "g5.2",
+       "en": "I can",
+       "lv": "ja mogę"
+      },
+      {
+       "id": "g5.3",
+       "en": "you can",
+       "lv": "ty możesz"
+      },
+      {
+       "id": "g5.4",
+       "en": "he / she can",
+       "lv": "on / ona może"
+      },
+      {
+       "id": "g5.5",
+       "en": "we can",
+       "lv": "my możemy"
+      },
+      {
+       "id": "g5.6",
+       "en": "you can",
+       "lv": "wy możecie"
+      },
+      {
+       "id": "g5.7",
+       "en": "they can",
+       "lv": "oni / one mogą"
+      },
+      {
+       "id": "g5.8",
+       "lv": "Przeczenie to *cannot* (pisane łącznie), w rozmowie *can't*. W pytaniu *can* stawia się przed osobą, a *do* nie jest potrzebne."
+      },
+      {
+       "id": "g5.9",
+       "en": "He cannot work. Can he work?",
+       "lv": "On nie może pracować. Czy on może pracować?"
+      }
+     ]
+    },
+    {
+     "title": "Wiek",
+     "id": "g-age",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Po polsku mówi się „mam dziesięć lat”, ale po angielsku o wieku mówi się za pomocą *be*, a nie *have*: *I am ten years old.* Krótko można też powiedzieć *I am ten.*"
+      },
+      {
+       "id": "g6.2",
+       "en": "How old are you?",
+       "lv": "Ile masz lat?"
+      },
+      {
+       "id": "g6.3",
+       "en": "He is one year old.",
+       "lv": "On ma jeden rok."
+      }
+     ]
+    },
+    {
+     "title": "Zawody z *a* lub *an*",
+     "id": "g-jobs",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Gdy mówi się, kim ktoś jest z zawodu, przed słowem w liczbie pojedynczej potrzebne jest *a* lub *an*. W liczbie mnogiej rodzajnika nie ma."
+      },
+      {
+       "id": "g7.2",
+       "en": "He is a worker. She is a teacher.",
+       "lv": "On jest robotnikiem. Ona jest nauczycielką."
+      },
+      {
+       "id": "g7.3",
+       "en": "She is an engineer.",
+       "lv": "Ona jest inżynierką."
+      },
+      {
+       "id": "g7.4",
+       "en": "They are bakers.",
+       "lv": "Oni są piekarzami."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Przetłumacz",
+   "intro": "Powiedz po angielsku. Potem na karcie zobaczysz odpowiedź.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Czy jesteś zdrowy?",
+       "en": "Are you healthy?",
+       "also": [
+        "Are you well?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Tak, jestem zdrowy.",
+       "en": "Yes, I am healthy.",
+       "also": [
+        "Yes, I'm healthy.",
+        "Yes, I am well.",
+        "Yes, I'm well."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Czy Paul jest zdrowy?",
+       "en": "Is Paul healthy?",
+       "also": [
+        "Is Paul well?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Nie, Paul nie jest zdrowy, jest chory.",
+       "en": "No, Paul is not healthy; he is ill.",
+       "also": [
+        "No, Paul isn't healthy; he's ill.",
+        "No, Paul is not well; he is ill.",
+        "No, Paul isn't well; he's ill."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Czy on może pracować?",
+       "en": "Can he work?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Nie, on nie może pracować.",
+       "en": "No, he cannot work.",
+       "also": [
+        "No, he can't work."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Czy dziadek jest stary?",
+       "en": "Is Grandfather old?",
+       "also": [
+        "Is the grandfather old?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Tak, jest bardzo stary.",
+       "en": "Yes, he is very old.",
+       "also": [
+        "Yes, he's very old."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Dziadek i babcia są bardzo starzy.",
+       "en": "Grandfather and Grandmother are very old.",
+       "also": [
+        "The grandfather and the grandmother are very old."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ile lat ma Adam?",
+       "en": "How old is Adam?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Adam ma dziewięć lat.",
+       "en": "Adam is nine years old.",
+       "also": [
+        "Adam is nine."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Kim jesteś?",
+       "en": "Who are you?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Jestem mężczyzną.",
+       "en": "I am a man.",
+       "also": [
+        "I'm a man."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Czy on jest nauczycielem?",
+       "en": "Is he a teacher?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Nie, on jest robotnikiem.",
+       "en": "No, he is a worker.",
+       "also": [
+        "No, he's a worker."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Kim jest nauczyciel?",
+       "en": "What is the teacher?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Nauczyciel jest mężczyzną.",
+       "en": "The teacher is a man."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Kim jest nauczycielka?",
+       "en": "What is the teacher?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Nauczycielka jest kobietą.",
+       "en": "The teacher is a woman."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Kto może pracować?",
+       "en": "Who can work?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Wszyscy możemy pracować.",
+       "en": "We can all work.",
+       "also": [
+        "We all can work.",
+        "All of us can work."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

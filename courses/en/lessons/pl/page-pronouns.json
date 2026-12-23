@@ -1,0 +1,393 @@
+{
+ "id": "pagePronouns",
+ "title": "Zaimki",
+ "subtitle": "I, you, he …; me, you, him …; my, your, his …",
+ "intro": "Formy zaimków: kto? (podmiot), kogo? i komu? (dopełnienie), forma po przyimku i przynależność.",
+ "sections": [
+  {
+   "key": "kas",
+   "title": "Kto? — podmiot",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.1",
+       "en": "I",
+       "lv": "ja",
+       "ipa": "aj"
+      },
+      {
+       "id": "n.2",
+       "en": "you",
+       "lv": "ty",
+       "ipa": "ju:"
+      },
+      {
+       "id": "n.3",
+       "en": "he",
+       "lv": "on",
+       "ipa": "hi:"
+      },
+      {
+       "id": "n.4",
+       "en": "she",
+       "lv": "ona",
+       "ipa": "szi:"
+      },
+      {
+       "id": "n.5",
+       "en": "it",
+       "lv": "to; on, ona, ono (rzecz, zwierzę)",
+       "ipa": "yt"
+      },
+      {
+       "id": "n.6",
+       "en": "we",
+       "lv": "my",
+       "ipa": "łi:"
+      },
+      {
+       "id": "n.7",
+       "en": "you",
+       "lv": "wy; pan, pani, państwo (grzecznościowo)",
+       "ipa": "ju:"
+      },
+      {
+       "id": "n.8",
+       "en": "they",
+       "lv": "oni, one",
+       "ipa": "dhej"
+      },
+      {
+       "id": "n.9",
+       "lv": "*you* znaczy zarówno „ty”, jak i „wy”, a także grzecznościowe „pan”, „pani”, „państwo”. Znaczenie wynika z sytuacji."
+      },
+      {
+       "id": "n.10",
+       "lv": "*they* mówi się o mężczyznach, kobietach i rzeczach. Różnicy między „oni” i „one” w języku angielskim nie ma."
+      },
+      {
+       "id": "n.11",
+       "lv": "O rzeczach mówi się *it*, a nie *he* lub *she*: *The table is low. It is brown.* — Stół jest niski. Jest brązowy."
+      },
+      {
+       "id": "n.12",
+       "lv": "*I* pisze się zawsze wielką literą, a *you* w środku zdania — małą, także w zwrotach grzecznościowych."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ko",
+   "title": "Kogo? co? — dopełnienie bliższe",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.1",
+       "en": "me",
+       "lv": "mnie",
+       "ipa": "mi:"
+      },
+      {
+       "id": "a.2",
+       "en": "you",
+       "lv": "ciebie, cię",
+       "ipa": "ju:"
+      },
+      {
+       "id": "a.3",
+       "en": "him",
+       "lv": "go, jego (mężczyznę)",
+       "ipa": "hym"
+      },
+      {
+       "id": "a.4",
+       "en": "her",
+       "lv": "ją (kobietę)",
+       "ipa": "he:"
+      },
+      {
+       "id": "a.5",
+       "en": "it",
+       "lv": "to; go, ją, je (rzecz, zwierzę)",
+       "ipa": "yt"
+      },
+      {
+       "id": "a.6",
+       "en": "us",
+       "lv": "nas",
+       "ipa": "as"
+      },
+      {
+       "id": "a.7",
+       "en": "you",
+       "lv": "wy; pan, pani, państwo (grzecznościowo)",
+       "ipa": "ju:"
+      },
+      {
+       "id": "a.8",
+       "en": "them",
+       "lv": "ich, je",
+       "ipa": "dhem"
+      },
+      {
+       "id": "a.9",
+       "lv": "*you* i *it* się nie zmieniają: są takie same w odpowiedzi na pytanie „kto?” i na pytanie „kogo?”."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kam",
+   "title": "Komu? — dopełnienie dalsze",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.0",
+       "lv": "Po angielsku formy na pytania „kogo?” i „komu?” są takie same. *me* znaczy zarówno „mnie”, jak i „mi”."
+      },
+      {
+       "id": "d.1",
+       "en": "me",
+       "lv": "mnie, mi"
+      },
+      {
+       "id": "d.2",
+       "en": "you",
+       "lv": "tobie, ci"
+      },
+      {
+       "id": "d.3",
+       "en": "him",
+       "lv": "mu, jemu"
+      },
+      {
+       "id": "d.4",
+       "en": "her",
+       "lv": "jej"
+      },
+      {
+       "id": "d.5",
+       "en": "it",
+       "lv": "temu; mu, jej (rzeczy, zwierzęciu)"
+      },
+      {
+       "id": "d.6",
+       "en": "us",
+       "lv": "nam"
+      },
+      {
+       "id": "d.7",
+       "en": "you",
+       "lv": "wam; panu, pani, państwu (grzecznościowo)"
+      },
+      {
+       "id": "d.8",
+       "en": "them",
+       "lv": "im"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "priev",
+   "title": "Po przyimku",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Po przyimku (*for*, *with*, *to*, *from* …) używa się tych samych form: *me*, *him*, *her*, *us*, *them*."
+      },
+      {
+       "id": "p.1",
+       "en": "for me",
+       "lv": "mnie, mi"
+      },
+      {
+       "id": "p.2",
+       "en": "for you",
+       "lv": "dla ciebie, dla was, dla pana, dla pani"
+      },
+      {
+       "id": "p.3",
+       "en": "for him, for her",
+       "lv": "jemu (mu), jej"
+      },
+      {
+       "id": "p.4",
+       "en": "for us",
+       "lv": "nam"
+      },
+      {
+       "id": "p.5",
+       "en": "for them",
+       "lv": "im"
+      },
+      {
+       "id": "p.6",
+       "en": "with me, with you",
+       "lv": "ze mną, z tobą (lekcja 17)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "mans",
+   "title": "Czyj? — przynależność",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "m.0",
+       "lv": "Te słowa stoją przed rzeczownikiem i się nie zmieniają: *my book* — moja książka, *my books* — moje książki. Rodzajnika wtedy się nie używa."
+      },
+      {
+       "id": "m.1",
+       "en": "my",
+       "lv": "mój, moja",
+       "ipa": "maj"
+      },
+      {
+       "id": "m.2",
+       "en": "your",
+       "lv": "twój, twoja; wasz, wasza; pana, pani",
+       "ipa": "jo:"
+      },
+      {
+       "id": "m.3",
+       "en": "his",
+       "lv": "jego (mężczyzny)",
+       "ipa": "hyz"
+      },
+      {
+       "id": "m.4",
+       "en": "her",
+       "lv": "jej",
+       "ipa": "he:"
+      },
+      {
+       "id": "m.5",
+       "en": "its",
+       "lv": "jego, jej (rzeczy, zwierzęcia)",
+       "ipa": "yts"
+      },
+      {
+       "id": "m.6",
+       "en": "our",
+       "lv": "nasz, nasza",
+       "ipa": "ała"
+      },
+      {
+       "id": "m.7",
+       "en": "their",
+       "lv": "ich",
+       "ipa": "dhea"
+      },
+      {
+       "id": "m.8",
+       "lv": "*her* ma trzy znaczenia: ją (kogo?), jej (komu?) i jej (czyj?). *I see her.* — Widzę ją. *I am helping her.* — Pomagam jej. *her book* — jej książka"
+      },
+      {
+       "id": "m.9",
+       "lv": "Nie myl: *its* — jego, jej; *it's* = *it is* — to jest."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izvele",
+   "title": "Jak wybrać formę?",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.1",
+       "en": "I, he, she, we, they",
+       "lv": "kto wykonuje czynność? — podmiot, przed czasownikiem"
+      },
+      {
+       "id": "k.2",
+       "en": "me, him, her, us, them",
+       "lv": "kogo? komu? — dopełnienie, po czasowniku lub przyimku"
+      },
+      {
+       "id": "k.3",
+       "en": "my, his, her, our, their",
+       "lv": "czyj? — przynależność, przed rzeczownikiem"
+      },
+      {
+       "id": "k.4",
+       "lv": "Podmiotu po angielsku nie wolno opuszczać (z wyjątkiem trybu rozkazującego: *Come!*): *I am singing.* — Śpiewam."
+      },
+      {
+       "id": "k.5",
+       "lv": "Dopełnienie stoi po czasowniku, a nie przed nim: *I see you.* — Widzę cię."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "piemeri",
+   "title": "Przykłady",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e.1",
+       "en": "I see you.",
+       "lv": "Widzę cię."
+      },
+      {
+       "id": "e.2",
+       "en": "I see him.",
+       "lv": "Widzę go (mężczyznę)."
+      },
+      {
+       "id": "e.3",
+       "en": "I see her.",
+       "lv": "Widzę ją (kobietę)."
+      },
+      {
+       "id": "e.4",
+       "en": "I am helping you.",
+       "lv": "Pomagam ci."
+      },
+      {
+       "id": "e.5",
+       "en": "I am giving him a book.",
+       "lv": "Daję mu książkę."
+      },
+      {
+       "id": "e.6",
+       "en": "We thank you.",
+       "lv": "Dziękujemy wam."
+      },
+      {
+       "id": "e.7",
+       "en": "I like soup.",
+       "lv": "Smakuje mi zupa."
+      },
+      {
+       "id": "e.9",
+       "en": "We like you.",
+       "lv": "Lubimy was."
+      },
+      {
+       "id": "e.8",
+       "lv": "Uwaga na *like*: po polsku mówi się „smakuje mi”, ale po angielsku podmiotem jest *I*, a nie *me*."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
