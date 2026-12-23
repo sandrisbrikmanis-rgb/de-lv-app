@@ -1,0 +1,573 @@
+{
+ "id": "lesson5",
+ "title": "Lektion 5",
+ "subtitle": "Who?, him och her, sit och ett ord för båda könen",
+ "intro": "Femte lektionen: frågan who?, orden him och her, sitta och ett och samma ord för manlig och kvinnlig lärare.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialoger / meningar",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Who is sitting and asking? The teacher is sitting and asking.",
+       "lv": "Vem sitter och frågar? Läraren sitter och frågar."
+      },
+      {
+       "id": "d.2",
+       "en": "Who is standing and answering? The pupil is standing and answering.",
+       "lv": "Vem står och svarar? Eleven står och svarar."
+      },
+      {
+       "id": "d.3",
+       "en": "How is the pupil answering? The pupil is answering well.",
+       "lv": "Hur svarar eleven? Eleven svarar bra."
+      },
+      {
+       "id": "d.4",
+       "en": "Who is the teacher praising? The teacher is praising the pupil.",
+       "lv": "Vem är det läraren berömmer? Läraren berömmer eleven."
+      },
+      {
+       "id": "d.5",
+       "en": "What is the pupil like? The pupil is small.",
+       "lv": "Hur är eleven? Eleven är liten."
+      },
+      {
+       "id": "d.6",
+       "en": "Is the pupil small or big? He is small.",
+       "lv": "Är eleven liten eller stor? Han är liten."
+      },
+      {
+       "id": "d.7",
+       "en": "Who is the teacher asking? She is asking the pupil.",
+       "lv": "Vem är det läraren frågar? Hon frågar eleven."
+      },
+      {
+       "id": "d.8",
+       "en": "How is the pupil answering? She is answering badly.",
+       "lv": "Hur svarar eleven? Hon svarar dåligt."
+      },
+      {
+       "id": "d.9",
+       "en": "What is the teacher doing? She is scolding the pupil.",
+       "lv": "Vad gör läraren? Hon skäller på eleven."
+      },
+      {
+       "id": "d.10",
+       "en": "The pupil is not small; she is big.",
+       "lv": "Eleven är inte liten, hon är stor."
+      },
+      {
+       "id": "d.11",
+       "en": "A child is playing. The child is good.",
+       "lv": "Ett barn leker. Barnet är lydigt."
+      },
+      {
+       "id": "d.12",
+       "en": "The mother loves the child. The father praises the child.",
+       "lv": "Mamman älskar barnet. Pappan berömmer barnet."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Ord",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "sit",
+       "lv": "sitta",
+       "ipa": "sit"
+      },
+      {
+       "id": "v.2",
+       "en": "ask",
+       "lv": "fråga",
+       "ipa": "a:sk"
+      },
+      {
+       "id": "v.3",
+       "en": "the teacher",
+       "lv": "läraren (man eller kvinna)",
+       "ipa": "dhe TI:tsha"
+      },
+      {
+       "id": "v.4",
+       "en": "well",
+       "lv": "bra",
+       "ipa": "wel"
+      },
+      {
+       "id": "v.5",
+       "en": "who?",
+       "lv": "vem? (om människor)",
+       "ipa": "ho:"
+      },
+      {
+       "id": "v.6",
+       "en": "praise",
+       "lv": "berömma",
+       "ipa": "prejz"
+      },
+      {
+       "id": "v.7",
+       "en": "the pupil",
+       "lv": "eleven (pojke eller flicka)",
+       "ipa": "dhe PJO:pl"
+      },
+      {
+       "id": "v.8",
+       "en": "small",
+       "lv": "liten",
+       "ipa": "små:l"
+      },
+      {
+       "id": "v.9",
+       "en": "big",
+       "lv": "stor",
+       "ipa": "big"
+      },
+      {
+       "id": "v.10",
+       "en": "him",
+       "lv": "honom (om en man eller pojke)",
+       "ipa": "him"
+      },
+      {
+       "id": "v.11",
+       "en": "her",
+       "lv": "henne (om en kvinna eller flicka)",
+       "ipa": "hö:"
+      },
+      {
+       "id": "v.12",
+       "en": "badly",
+       "lv": "dåligt",
+       "ipa": "BÄDli"
+      },
+      {
+       "id": "v.13",
+       "en": "scold",
+       "lv": "skälla på, tillrättavisa",
+       "ipa": "skåold"
+      },
+      {
+       "id": "v.14",
+       "en": "or",
+       "lv": "eller",
+       "ipa": "å:"
+      },
+      {
+       "id": "v.15",
+       "en": "the child",
+       "lv": "barnet",
+       "ipa": "dhe tshajld"
+      },
+      {
+       "id": "v.16",
+       "en": "good",
+       "lv": "bra; snäll, lydig",
+       "ipa": "god"
+      },
+      {
+       "id": "v.17",
+       "en": "the mother",
+       "lv": "mamman, modern",
+       "ipa": "dhe MAdha"
+      },
+      {
+       "id": "v.18",
+       "en": "love",
+       "lv": "älska",
+       "ipa": "lav"
+      },
+      {
+       "id": "v.19",
+       "en": "the father",
+       "lv": "pappan, fadern",
+       "ipa": "dhe FA:dha"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uttal",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "I tvåstaviga substantiv betonas oftast den första stavelsen: *teacher* (TI:tsha), *pupil* (PJO:pl), *mother* (MAdha)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Bokstäverna ch uttalas oftast som i slutet av svenska ”match”: *teacher* (TI:tsha), *child* (tshajld)."
+      },
+      {
+       "id": "i.3",
+       "lv": "I orden *mother* och *father* uttalas th med röst: (MAdha), (FA:dha). Ändelsen -er är i brittiskt uttal en kort, obetonad vokal utan r."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatik",
+   "groups": [
+    {
+     "title": "1. Vem? Vad?",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Subjektet är den eller det som gör något. Objektet är den eller det som handlingen gäller. På svenska frågar man ”vem?” i båda fallen."
+      },
+      {
+       "id": "g1.2",
+       "lv": "På engelska frågar man i alla dessa fall *who?* om människor och *what?* om saker. I formellt skriftspråk kan det också heta *whom?* när man frågar efter objektet."
+      },
+      {
+       "id": "g1.3",
+       "en": "Who is asking? — The teacher.",
+       "lv": "Vem frågar? — Läraren."
+      },
+      {
+       "id": "g1.4",
+       "en": "Who is the teacher praising? — The pupil.",
+       "lv": "Vem är det läraren berömmer? — Eleven."
+      },
+      {
+       "id": "g1.5",
+       "en": "What is the teacher taking? — A book.",
+       "lv": "Vad tar läraren? — En bok."
+      },
+      {
+       "id": "g1.6",
+       "lv": "Ordföljden visar skillnaden. Om *who* är subjekt följer verbet direkt efter. Om *who* är objekt behövs *is*, *are*, *do* eller *does* och sedan personen."
+      },
+      {
+       "id": "g1.7",
+       "en": "Who loves the child? — The mother.",
+       "lv": "Vem är det som älskar barnet? — Mamman."
+      },
+      {
+       "id": "g1.8",
+       "en": "Who does the mother love? — The child.",
+       "lv": "Vem är det mamman älskar? — Barnet."
+      }
+     ]
+    },
+    {
+     "title": "2. *him*, *her*, *it*",
+     "id": "g-him",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Substantivet efter verbet ändras inte, men orden *he* och *she* ändras: *he* → *him*, *she* → *her*. Det är som svenska ”honom” och ”henne”. Om en sak säger man även här *it*."
+      },
+      {
+       "id": "g2.2",
+       "en": "The father praises him.",
+       "lv": "Pappan berömmer honom. (pojken)"
+      },
+      {
+       "id": "g2.3",
+       "en": "The mother loves her.",
+       "lv": "Mamman älskar henne. (flickan)"
+      },
+      {
+       "id": "g2.4",
+       "en": "The father takes it.",
+       "lv": "Pappan tar den. (boken)"
+      }
+     ]
+    },
+    {
+     "title": "3. *sit* — sitta",
+     "id": "g-sent",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "I sit",
+       "lv": "jag sitter"
+      },
+      {
+       "id": "g3.2",
+       "en": "you sit",
+       "lv": "du sitter"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she sits",
+       "lv": "han / hon sitter"
+      },
+      {
+       "id": "g3.4",
+       "en": "we sit",
+       "lv": "vi sitter"
+      },
+      {
+       "id": "g3.5",
+       "en": "you sit",
+       "lv": "ni sitter"
+      },
+      {
+       "id": "g3.6",
+       "en": "they sit",
+       "lv": "de sitter"
+      },
+      {
+       "id": "g3.7",
+       "lv": "Om någon sitter just nu säger man: *I am sitting*, *she is sitting*. Före -ing skriver man två t."
+      }
+     ]
+    },
+    {
+     "title": "4. *ask* — fråga",
+     "id": "g-ask",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Precis som på svenska sätter man personen direkt efter *ask*, utan *to*."
+      },
+      {
+       "id": "g4.2",
+       "en": "Who is the teacher asking?",
+       "lv": "Vem är det läraren frågar?"
+      },
+      {
+       "id": "g4.3",
+       "en": "The teacher is asking the pupil.",
+       "lv": "Läraren frågar eleven."
+      }
+     ]
+    },
+    {
+     "title": "5. Ett ord för båda könen",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Många ord för människor har en och samma form för män och kvinnor. Vem det handlar om förstår man av *he* eller *she*."
+      },
+      {
+       "id": "g5.2",
+       "en": "the teacher",
+       "lv": "läraren (man eller kvinna)"
+      },
+      {
+       "id": "g5.3",
+       "en": "the pupil",
+       "lv": "eleven (pojke eller flicka)"
+      },
+      {
+       "id": "g5.4",
+       "en": "the boy, the girl",
+       "lv": "pojken, flickan — här är orden olika"
+      }
+     ]
+    },
+    {
+     "title": "6. *well* och *good*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*well* och *badly* svarar på frågan hur man gör något: *She answers well.* — Hon svarar bra. *good* och *bad* beskriver hur någon eller något är: *a good pupil* — en bra elev."
+      },
+      {
+       "id": "g6.2",
+       "lv": "Om ett barn betyder *good* också ”snäll, lydig”. Man kan även säga *well-behaved* — lydig, väluppfostrad."
+      }
+     ]
+    },
+    {
+     "title": "7. Ordföljd",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "I en påståendesats är ordningen oftast: subjekt — verb — resten. Ordet *then* kan stå först i satsen eller före verbet."
+      },
+      {
+       "id": "g7.2",
+       "en": "Then the girl goes out and works.",
+       "lv": "Sedan går flickan ut och arbetar."
+      },
+      {
+       "id": "g7.3",
+       "en": "The girl then goes out and works.",
+       "lv": "Flickan går sedan ut och arbetar."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Översätt",
+   "intro": "Säg det på engelska. Efteråt visas svaret på kortet.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Vem är det pappan älskar? (person)",
+       "en": "Who does the father love?",
+       "also": [
+        "Whom does the father love?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Vem är det läraren berömmer? (person)",
+       "en": "Who is the teacher praising?",
+       "also": [
+        "Whom is the teacher praising?",
+        "Who's the teacher praising?",
+        "Who does the teacher praise?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Vad tar du?",
+       "en": "What are you taking?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Vem frågar du?",
+       "en": "Who are you asking?",
+       "also": [
+        "Whom are you asking?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Vem är det läraren skäller på? (person)",
+       "en": "Who is the teacher scolding?",
+       "also": [
+        "Whom is the teacher scolding?",
+        "Who's the teacher scolding?",
+        "Who does the teacher scold?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Läraren frågar eleven.",
+       "en": "The teacher is asking the pupil.",
+       "also": [
+        "The teacher asks the pupil."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Hur svarar eleven?",
+       "en": "How is the pupil answering?",
+       "also": [
+        "How does the pupil answer?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Eleven svarar dåligt.",
+       "en": "The pupil is answering badly.",
+       "also": [
+        "The pupil answers badly."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Svarar eleven dåligt?",
+       "en": "Is the pupil answering badly?",
+       "also": [
+        "Does the pupil answer badly?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Nej, eleven svarar inte dåligt, hon svarar bra.",
+       "en": "No, the pupil is not answering badly; she is answering well.",
+       "also": [
+        "No, the pupil isn't answering badly; she's answering well."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Flickan tar pennan, blyertspennan och kniven.",
+       "en": "The girl is taking the pen, the pencil and the knife.",
+       "also": [
+        "The girl is taking a pen, a pencil and a knife.",
+        "The girl takes the pen, the pencil and the knife."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Hon lägger ner kniven och pennan.",
+       "en": "She is putting down the knife and the pen.",
+       "also": [
+        "She's putting down the knife and the pen.",
+        "She is putting the knife and the pen down.",
+        "She puts down the knife and the pen."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Flickan går ut och arbetar.",
+       "en": "The girl goes out and works.",
+       "also": [
+        "The girl is going out and working.",
+        "The girl goes outside and works."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Hur är barnet?",
+       "en": "What is the child like?",
+       "also": [
+        "What's the child like?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Barnet är lydigt.",
+       "en": "The child is good.",
+       "also": [
+        "The child is well-behaved."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Pappan och mamman älskar barnet.",
+       "en": "The father and the mother love the child.",
+       "also": [
+        "The father and mother love the child."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

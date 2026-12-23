@@ -1,0 +1,824 @@
+{
+ "id": "pageConsonants",
+ "title": "Konsonanter och bokstavskombinationer",
+ "subtitle": "th, w, r, h, c, g, j, ch, sh, ph, gh, ng, s, t, x, qu",
+ "intro": "Några engelska konsonanter och bokstavskombinationer låter annorlunda än en svensktalande väntar sig, och några bokstäver uttalas inte alls. Här är de viktigaste exemplen för nybörjare.",
+ "sections": [
+  {
+   "key": "th",
+   "title": "th",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "th.0",
+       "lv": "Sätt tungspetsen mot de övre framtänderna och blås ut luft. Det tonlösa ljudet skriver vi th, det tonande dh. Säg inte s, z, t eller d!"
+      },
+      {
+       "id": "th.1",
+       "en": "thin",
+       "lv": "tunn, smal",
+       "ipa": "thin"
+      },
+      {
+       "id": "th.2",
+       "en": "three",
+       "lv": "tre",
+       "ipa": "thri:"
+      },
+      {
+       "id": "th.3",
+       "en": "mouth",
+       "lv": "mun",
+       "ipa": "maoth"
+      },
+      {
+       "id": "th.4",
+       "en": "this",
+       "lv": "den här, det här",
+       "ipa": "dhis"
+      },
+      {
+       "id": "th.5",
+       "en": "they",
+       "lv": "de",
+       "ipa": "dhej"
+      },
+      {
+       "id": "th.6",
+       "en": "mother",
+       "lv": "mamman, modern",
+       "ipa": "MAdha"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "w",
+   "title": "w och v",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "w.0",
+       "lv": "w är ett mycket kort o (som i ”bok”) med rundade läppar. v låter som svenskt v. Skillnaden ändrar betydelsen."
+      },
+      {
+       "id": "w.1",
+       "en": "we",
+       "lv": "vi",
+       "ipa": "wi:"
+      },
+      {
+       "id": "w.2",
+       "en": "window",
+       "lv": "fönstret",
+       "ipa": "WINdåo"
+      },
+      {
+       "id": "w.3",
+       "en": "what?",
+       "lv": "vad?",
+       "ipa": "wåt"
+      },
+      {
+       "id": "w.4",
+       "en": "very",
+       "lv": "mycket",
+       "ipa": "VEri"
+      },
+      {
+       "id": "w.5",
+       "en": "wine — vine",
+       "lv": "vin — vinranka",
+       "ipa": "wajn — vajn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "r",
+   "title": "r",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "r.0",
+       "lv": "Tungspetsen närmar sig tandvallen men rör den inte och vibrerar inte. I Storbritannien uttalas r bara före vokal."
+      },
+      {
+       "id": "r.1",
+       "en": "red",
+       "lv": "röd",
+       "ipa": "red"
+      },
+      {
+       "id": "r.2",
+       "en": "room",
+       "lv": "rummet",
+       "ipa": "ro:m"
+      },
+      {
+       "id": "r.3",
+       "en": "car",
+       "lv": "bilen",
+       "ipa": "ka:"
+      },
+      {
+       "id": "r.4",
+       "en": "door",
+       "lv": "dörren",
+       "ipa": "då:"
+      },
+      {
+       "id": "r.5",
+       "en": "work",
+       "lv": "arbeta",
+       "ipa": "wö:k"
+      },
+      {
+       "id": "r.6",
+       "en": "sister",
+       "lv": "systern",
+       "ipa": "SISta"
+      },
+      {
+       "id": "r.7",
+       "en": "far — far away",
+       "lv": "långt — långt bort",
+       "ipa": "fa: — fa:r eWEJ"
+      },
+      {
+       "id": "r.8",
+       "lv": "Om nästa ord börjar med en vokal hörs r igen: *far away*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "h",
+   "title": "h",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "h.0",
+       "lv": "h är en lätt utandning, som svenskt h. I några ord uttalas det inte."
+      },
+      {
+       "id": "h.1",
+       "en": "house",
+       "lv": "huset",
+       "ipa": "haos"
+      },
+      {
+       "id": "h.2",
+       "en": "help",
+       "lv": "hjälpa",
+       "ipa": "help"
+      },
+      {
+       "id": "h.3",
+       "en": "herb",
+       "lv": "ört",
+       "ipa": "hö:b"
+      },
+      {
+       "id": "h.4",
+       "en": "hour",
+       "lv": "timme",
+       "ipa": "aoa"
+      },
+      {
+       "id": "h.5",
+       "en": "honest",
+       "lv": "ärlig",
+       "ipa": "Ånist"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "c",
+   "title": "c",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "c.0",
+       "lv": "Före e, i och y låter bokstaven c oftast som s, annars oftast som k (om ch, se nedan). Det är som i svenska ”cykel” och ”café”."
+      },
+      {
+       "id": "c.1",
+       "en": "city",
+       "lv": "staden",
+       "ipa": "SIti"
+      },
+      {
+       "id": "c.2",
+       "en": "pencil",
+       "lv": "blyertspennan",
+       "ipa": "PENsl"
+      },
+      {
+       "id": "c.3",
+       "en": "cat",
+       "lv": "katt",
+       "ipa": "kät"
+      },
+      {
+       "id": "c.4",
+       "en": "cup",
+       "lv": "kopp",
+       "ipa": "kap"
+      },
+      {
+       "id": "c.5",
+       "en": "clean",
+       "lv": "ren",
+       "ipa": "kli:n"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "g",
+   "title": "g, j, dge och y",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "g.0",
+       "lv": "g låter oftast som hårt g i svenska ”gata”. Före e, i och y låter det ofta som dzh. j och dge låter alltid som dzh, men y i början av ett ord låter som svenskt j."
+      },
+      {
+       "id": "g.1",
+       "en": "garden",
+       "lv": "trädgården",
+       "ipa": "GA:den"
+      },
+      {
+       "id": "g.2",
+       "en": "page",
+       "lv": "sida",
+       "ipa": "pejdzh"
+      },
+      {
+       "id": "g.3",
+       "en": "orange",
+       "lv": "apelsin",
+       "ipa": "Årindzh"
+      },
+      {
+       "id": "g.4",
+       "en": "job",
+       "lv": "arbete, jobb",
+       "ipa": "dzhåb"
+      },
+      {
+       "id": "g.5",
+       "en": "bridge",
+       "lv": "bron",
+       "ipa": "bridzh"
+      },
+      {
+       "id": "g.6",
+       "en": "yes",
+       "lv": "ja",
+       "ipa": "jes"
+      },
+      {
+       "id": "g.7",
+       "en": "young",
+       "lv": "ung",
+       "ipa": "jang"
+      },
+      {
+       "id": "g.8",
+       "lv": "Undantag där g före e och i är hårt: *get* (ghet), *give* (ghiv), *girl* (ghö:l)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ch",
+   "title": "ch, tch och sh",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "ch.0",
+       "lv": "ch och tch låter oftast som tsh i ”match”, sh låter ungefär som rs i ”mars”. I några ord låter ch som k eller sh."
+      },
+      {
+       "id": "ch.1",
+       "en": "child",
+       "lv": "barnet",
+       "ipa": "tshajld"
+      },
+      {
+       "id": "ch.2",
+       "en": "lunch",
+       "lv": "lunch",
+       "ipa": "lantsh"
+      },
+      {
+       "id": "ch.3",
+       "en": "watch",
+       "lv": "titta på; armbandsur",
+       "ipa": "wåtsh"
+      },
+      {
+       "id": "ch.4",
+       "en": "shoe",
+       "lv": "sko",
+       "ipa": "sho:"
+      },
+      {
+       "id": "ch.5",
+       "en": "fish",
+       "lv": "fisk",
+       "ipa": "fish"
+      },
+      {
+       "id": "ch.6",
+       "en": "school",
+       "lv": "skola",
+       "ipa": "sko:l"
+      },
+      {
+       "id": "ch.7",
+       "en": "machine",
+       "lv": "maskin",
+       "ipa": "meSHI:N"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ph",
+   "title": "ph och gh",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "ph.0",
+       "lv": "ph låter som f. gh uttalas oftast inte, men i slutet av några ord låter det som f."
+      },
+      {
+       "id": "ph.1",
+       "en": "phone",
+       "lv": "telefon",
+       "ipa": "fåon"
+      },
+      {
+       "id": "ph.2",
+       "en": "photo",
+       "lv": "foto",
+       "ipa": "FÅOtåo"
+      },
+      {
+       "id": "ph.3",
+       "en": "night",
+       "lv": "natt",
+       "ipa": "najt"
+      },
+      {
+       "id": "ph.4",
+       "en": "daughter",
+       "lv": "dotter",
+       "ipa": "DÅ:ta"
+      },
+      {
+       "id": "ph.5",
+       "en": "enough",
+       "lv": "tillräckligt",
+       "ipa": "iNAF"
+      },
+      {
+       "id": "ph.6",
+       "en": "laugh",
+       "lv": "skratta",
+       "ipa": "la:f"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "klusie",
+   "title": "Bokstäver som inte uttalas",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.1",
+       "en": "knife",
+       "lv": "kniv — k före n",
+       "ipa": "najf"
+      },
+      {
+       "id": "k.2",
+       "en": "know",
+       "lv": "veta, kunna — k före n",
+       "ipa": "nåo"
+      },
+      {
+       "id": "k.3",
+       "en": "write",
+       "lv": "skriva — w före r",
+       "ipa": "rajt"
+      },
+      {
+       "id": "k.4",
+       "en": "who?",
+       "lv": "vem? — w",
+       "ipa": "ho:"
+      },
+      {
+       "id": "k.5",
+       "en": "climb",
+       "lv": "klättra — b efter m",
+       "ipa": "klajm"
+      },
+      {
+       "id": "k.6",
+       "en": "listen",
+       "lv": "lyssna — t",
+       "ipa": "LIsen"
+      },
+      {
+       "id": "k.7",
+       "en": "talk",
+       "lv": "tala, prata — l",
+       "ipa": "tå:k"
+      },
+      {
+       "id": "k.8",
+       "en": "answer",
+       "lv": "svara; svar — w",
+       "ipa": "A:Nsa"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ng",
+   "title": "ng",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "ng.0",
+       "lv": "ng i slutet av ett ord är ett enda ljud genom näsan, som i svenska ”sång”, och något särskilt g hörs inte. Inne i några ord uttalas däremot g."
+      },
+      {
+       "id": "ng.1",
+       "en": "sing",
+       "lv": "sjunga",
+       "ipa": "sing"
+      },
+      {
+       "id": "ng.2",
+       "en": "long",
+       "lv": "lång",
+       "ipa": "lång"
+      },
+      {
+       "id": "ng.3",
+       "en": "singing",
+       "lv": "sjungande; sång",
+       "ipa": "SINGing"
+      },
+      {
+       "id": "ng.4",
+       "en": "finger",
+       "lv": "fingret",
+       "ipa": "FINGga"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "s",
+   "title": "s och ändelsen -s",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s1.0",
+       "lv": "I början av ett ord låter s oftast som svenskt s. Mellan vokaler och i slutet av ord låter det ofta som z, alltså ett tonande s, i några ord som sh eller zh."
+      },
+      {
+       "id": "s1.1",
+       "en": "sister",
+       "lv": "systern",
+       "ipa": "SISta"
+      },
+      {
+       "id": "s1.2",
+       "en": "rose",
+       "lv": "ros",
+       "ipa": "råoz"
+      },
+      {
+       "id": "s1.3",
+       "en": "sugar",
+       "lv": "socker",
+       "ipa": "SHOga"
+      },
+      {
+       "id": "s1.4",
+       "en": "television",
+       "lv": "tv, television",
+       "ipa": "TElivizhn"
+      }
+     ]
+    },
+    {
+     "title": "Ändelsen -s",
+     "items": [
+      {
+       "id": "s2.0",
+       "lv": "Ändelsen -s låter som s efter p, t, k, f och th, annars som z. Efter s, z, sh, tsh, zh, dzh uttalas den som en egen stavelse (iz)."
+      },
+      {
+       "id": "s2.1",
+       "en": "books",
+       "lv": "böcker",
+       "ipa": "boks"
+      },
+      {
+       "id": "s2.2",
+       "en": "she works",
+       "lv": "hon arbetar",
+       "ipa": "shi: wö:ks"
+      },
+      {
+       "id": "s2.3",
+       "en": "beds",
+       "lv": "sängar",
+       "ipa": "bedz"
+      },
+      {
+       "id": "s2.4",
+       "en": "he plays",
+       "lv": "han leker, han spelar",
+       "ipa": "hi: plejz"
+      },
+      {
+       "id": "s2.5",
+       "en": "houses",
+       "lv": "hus (flera)",
+       "ipa": "HAOziz"
+      },
+      {
+       "id": "s2.6",
+       "en": "she watches",
+       "lv": "hon tittar på",
+       "ipa": "shi: WÅtshiz"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "t",
+   "title": "p, t, k",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.0",
+       "lv": "I början av en betonad stavelse uttalas p, t och k med en liten luftstöt, precis som på svenska. Efter s finns ingen luftstöt: *speak*."
+      },
+      {
+       "id": "t.1",
+       "en": "pen",
+       "lv": "pennan",
+       "ipa": "pen"
+      },
+      {
+       "id": "t.2",
+       "en": "tea",
+       "lv": "te",
+       "ipa": "ti:"
+      },
+      {
+       "id": "t.3",
+       "en": "key",
+       "lv": "nyckeln",
+       "ipa": "ki:"
+      },
+      {
+       "id": "t.4",
+       "en": "speak",
+       "lv": "tala",
+       "ipa": "spi:k"
+      }
+     ]
+    },
+    {
+     "title": "t inne i ord",
+     "items": [
+      {
+       "id": "t2.0",
+       "lv": "I Storbritannien uttalas t mellan vokaler oftast tydligt. I USA låter det före en obetonad stavelse snabbt och mjukt, nästan som d."
+      },
+      {
+       "id": "t2.1",
+       "en": "water",
+       "lv": "vattnet",
+       "ipa": "WÅ:ta"
+      },
+      {
+       "id": "t2.2",
+       "en": "letter",
+       "lv": "brevet",
+       "ipa": "LEta"
+      },
+      {
+       "id": "t2.3",
+       "en": "better",
+       "lv": "bättre",
+       "ipa": "BEta"
+      },
+      {
+       "id": "t2.4",
+       "en": "little",
+       "lv": "liten",
+       "ipa": "LItl"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ju",
+   "title": "new, student, Tuesday",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "j.0",
+       "lv": "När ett långt o: (som i ”bok”) skrivs med u, ue eller ew hör man i Storbritannien oftast ett j efter n, t och d. I USA säger man inte detta j. I orden *do*, *two* och *too* finns inget j någonstans."
+      },
+      {
+       "id": "j.1",
+       "en": "new",
+       "lv": "ung",
+       "ipa": "njo:"
+      },
+      {
+       "id": "j.2",
+       "en": "student",
+       "lv": "student",
+       "ipa": "STJO:dnt"
+      },
+      {
+       "id": "j.3",
+       "en": "Tuesday",
+       "lv": "tisdag",
+       "ipa": "TJO:Zdej"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "beigas",
+   "title": "Konsonanter i slutet av ord",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "b.0",
+       "lv": "Gör inte b, d, g och v i slutet av ett ord till p, t, k och f, för då ändras betydelsen. Vokalen före b, d, g och v uttalas längre."
+      },
+      {
+       "id": "b.1",
+       "en": "bed — bet",
+       "lv": "säng — slå vad",
+       "ipa": "bed — bet"
+      },
+      {
+       "id": "b.2",
+       "en": "bag — back",
+       "lv": "väska, påse — rygg",
+       "ipa": "bäg — bäk"
+      },
+      {
+       "id": "b.3",
+       "en": "leave — leaf",
+       "lv": "lämna, ge sig av — löv",
+       "ipa": "li:v — li:f"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "x",
+   "title": "x och qu",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "x.0",
+       "lv": "x låter oftast som ks, men före en betonad vokal ofta som gz. qu låter som kw."
+      },
+      {
+       "id": "x.1",
+       "en": "taxi",
+       "lv": "taxi",
+       "ipa": "TÄKsi"
+      },
+      {
+       "id": "x.2",
+       "en": "box",
+       "lv": "låda, ask",
+       "ipa": "båks"
+      },
+      {
+       "id": "x.3",
+       "en": "exam",
+       "lv": "prov, tentamen",
+       "ipa": "igZÄM"
+      },
+      {
+       "id": "x.4",
+       "en": "quick",
+       "lv": "snabb",
+       "ipa": "kwik"
+      },
+      {
+       "id": "x.5",
+       "en": "question",
+       "lv": "fråga",
+       "ipa": "KWEStshn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kopsavilkums",
+   "title": "Sammanfattning",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s.1",
+       "lv": "*th* → th eller dh, tungspetsen mot de övre framtänderna"
+      },
+      {
+       "id": "s.2",
+       "lv": "*w* → ett kort o med rundade läppar"
+      },
+      {
+       "id": "s.3",
+       "lv": "*r* → i Storbritannien bara före vokal, i USA alltid"
+      },
+      {
+       "id": "s.4",
+       "lv": "*ce*, *ci*, *cy* → s"
+      },
+      {
+       "id": "s.5",
+       "lv": "*j*, *dge* → dzh"
+      },
+      {
+       "id": "s.6",
+       "lv": "*ch*, *tch* → tsh; *sh* → sh"
+      },
+      {
+       "id": "s.7",
+       "lv": "*ph* → f; *gh* uttalas oftast inte"
+      },
+      {
+       "id": "s.8",
+       "lv": "*kn* → n; *wr* → r"
+      },
+      {
+       "id": "s.9",
+       "lv": "*qu* → kw; *x* → ks eller gz"
+      },
+      {
+       "id": "s.10",
+       "lv": "ändelsen *-s* → s, z eller iz"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

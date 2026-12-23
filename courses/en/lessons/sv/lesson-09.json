@@ -1,0 +1,620 @@
+{
+ "id": "lesson9",
+ "title": "Lektion 9",
+ "subtitle": "Flera föremål, this / that, singular och plural",
+ "intro": "Nionde lektionen: substantiv i plural, de demonstrativa pronomenen this, that, these och those, övningar och översättning.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialoger / meningar",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "There are several exercise books here.",
+       "lv": "Här ligger flera skrivhäften."
+      },
+      {
+       "id": "d.2",
+       "en": "There are several pencils over there.",
+       "lv": "Där ligger flera blyertspennor."
+      },
+      {
+       "id": "d.3",
+       "en": "I take an exercise book.",
+       "lv": "Jag tar ett skrivhäfte."
+      },
+      {
+       "id": "d.4",
+       "en": "I open the exercise book.",
+       "lv": "Jag öppnar skrivhäftet."
+      },
+      {
+       "id": "d.5",
+       "en": "I also take a pencil.",
+       "lv": "Jag tar också en blyertspenna."
+      },
+      {
+       "id": "d.6",
+       "en": "I sharpen the pencil.",
+       "lv": "Jag vässar blyertspennan."
+      },
+      {
+       "id": "d.7",
+       "en": "I sit down and write slowly.",
+       "lv": "Jag sätter mig och skriver långsamt."
+      },
+      {
+       "id": "d.8",
+       "en": "I write fast.",
+       "lv": "Jag skriver snabbt."
+      },
+      {
+       "id": "d.9",
+       "en": "I am no longer writing.",
+       "lv": "Jag skriver inte längre."
+      },
+      {
+       "id": "d.10",
+       "en": "I close the exercise book.",
+       "lv": "Jag stänger skrivhäftet."
+      },
+      {
+       "id": "d.11",
+       "en": "I put down the pencil.",
+       "lv": "Jag lägger ner blyertspennan."
+      },
+      {
+       "id": "d.12",
+       "en": "I am sitting calmly.",
+       "lv": "Jag sitter lugnt."
+      },
+      {
+       "id": "d.13",
+       "en": "This letter is long.",
+       "lv": "Det här brevet är långt."
+      },
+      {
+       "id": "d.14",
+       "en": "This book is thick.",
+       "lv": "Den här boken är tjock."
+      },
+      {
+       "id": "d.15",
+       "en": "This bowl is clean.",
+       "lv": "Den här skålen är ren."
+      },
+      {
+       "id": "d.16",
+       "en": "These letters are long.",
+       "lv": "De här breven är långa."
+      },
+      {
+       "id": "d.17",
+       "en": "That letter is short.",
+       "lv": "Det där brevet är kort."
+      },
+      {
+       "id": "d.18",
+       "en": "That book is thin.",
+       "lv": "Den där boken är tunn."
+      },
+      {
+       "id": "d.19",
+       "en": "That bowl is dirty.",
+       "lv": "Den där skålen är smutsig."
+      },
+      {
+       "id": "d.20",
+       "en": "Those letters are short.",
+       "lv": "De där breven är korta."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Ord",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "several",
+       "lv": "flera",
+       "ipa": "SEVrel"
+      },
+      {
+       "id": "v.2",
+       "en": "also",
+       "lv": "också",
+       "ipa": "Å:Lsåo"
+      },
+      {
+       "id": "v.3",
+       "en": "slowly",
+       "lv": "långsamt",
+       "ipa": "SLÅOli"
+      },
+      {
+       "id": "v.4",
+       "en": "fast",
+       "lv": "snabbt",
+       "ipa": "fa:st"
+      },
+      {
+       "id": "v.5",
+       "en": "more",
+       "lv": "mer",
+       "ipa": "må:"
+      },
+      {
+       "id": "v.6",
+       "en": "no longer",
+       "lv": "inte längre",
+       "ipa": "nåo LÅNGga"
+      },
+      {
+       "id": "v.7",
+       "en": "close",
+       "lv": "stänga",
+       "ipa": "klåoz"
+      },
+      {
+       "id": "v.8",
+       "en": "I close",
+       "lv": "jag stänger",
+       "ipa": "aj klåoz"
+      },
+      {
+       "id": "v.9",
+       "en": "calmly",
+       "lv": "lugnt",
+       "ipa": "KA:Mli"
+      },
+      {
+       "id": "v.10",
+       "en": "this",
+       "lv": "den här, det här",
+       "ipa": "dhis"
+      },
+      {
+       "id": "v.11",
+       "en": "that",
+       "lv": "den där, det där (längre bort)",
+       "ipa": "dhät"
+      },
+      {
+       "id": "v.11a",
+       "en": "these",
+       "lv": "de här",
+       "ipa": "dhi:z"
+      },
+      {
+       "id": "v.11b",
+       "en": "those",
+       "lv": "de där (längre bort)",
+       "ipa": "dhåoz"
+      },
+      {
+       "id": "v.12",
+       "en": "the letter",
+       "lv": "brevet",
+       "ipa": "dhe LEta"
+      },
+      {
+       "id": "v.13",
+       "en": "the letters",
+       "lv": "breven",
+       "ipa": "dhe LEtaz"
+      },
+      {
+       "id": "v.14",
+       "en": "long",
+       "lv": "lång",
+       "ipa": "lång"
+      },
+      {
+       "id": "v.15",
+       "en": "short",
+       "lv": "kort",
+       "ipa": "shå:t"
+      },
+      {
+       "id": "v.16",
+       "en": "clean",
+       "lv": "ren",
+       "ipa": "kli:n"
+      },
+      {
+       "id": "v.17",
+       "en": "dirty",
+       "lv": "smutsig",
+       "ipa": "DÖ:ti"
+      },
+      {
+       "id": "v.18",
+       "lv": "Bokstaven l i ordet *calmly* (KA:Mli) uttalas inte."
+      },
+      {
+       "id": "v.19",
+       "lv": "Bokstaven t i orden *letter* (LEta) och *dirty* (DÖ:ti) uttalas tydligt, men r hörs inte."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatik",
+   "groups": [
+    {
+     "title": "Demonstrativa pronomen",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "*this* (den här, det här) pekar på det som är nära, *that* (den där, det där) på det som är längre bort. Något genus finns inte: *this* betyder både ”den här” och ”det här”. I plural blir *this* till *these* och *that* till *those*."
+      },
+      {
+       "id": "g1.2",
+       "en": "this — these",
+       "lv": "den här, det här — de här"
+      },
+      {
+       "id": "g1.3",
+       "en": "that — those",
+       "lv": "den där, det där — de där"
+      },
+      {
+       "id": "g1.4",
+       "lv": "Lyssna på vokalens längd: *this* (dhis) har kort i, *these* (dhi:z) har långt i."
+      }
+     ]
+    },
+    {
+     "title": "Singular",
+     "id": "g-vsk",
+     "items": [
+      {
+       "id": "g2.1",
+       "en": "this pencil",
+       "lv": "den här blyertspennan"
+      },
+      {
+       "id": "g2.2",
+       "en": "that rubber",
+       "lv": "det där suddgummit"
+      },
+      {
+       "id": "g2.3",
+       "en": "this exercise book",
+       "lv": "det här skrivhäftet"
+      },
+      {
+       "id": "g2.4",
+       "lv": "Efter ett verb ändras inte formen: *I take this pencil.* — Jag tar den här blyertspennan."
+      }
+     ]
+    },
+    {
+     "title": "Plural",
+     "id": "g-dsk",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "these pencils",
+       "lv": "de här blyertspennorna"
+      },
+      {
+       "id": "g3.2",
+       "en": "those rubbers",
+       "lv": "de där suddgummina"
+      },
+      {
+       "id": "g3.3",
+       "en": "these exercise books",
+       "lv": "de här skrivhäftena"
+      },
+      {
+       "id": "g3.4",
+       "lv": "I plural ändras båda orden, och även verbet: *This letter is long.* — *These letters are long.*"
+      }
+     ]
+    },
+    {
+     "title": "Ingen artikel",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Om *this*, *that*, *these*, *those*, *many*, *several*, *some* eller ett räkneord står före substantivet använder man oftast ingen artikel. Efter *all* står ofta *the* när det handlar om bestämda saker."
+      },
+      {
+       "id": "g4.2",
+       "en": "many exercise books, several children, some books",
+       "lv": "många skrivhäften, flera barn, några böcker"
+      },
+      {
+       "id": "g4.3",
+       "en": "this pupil, that girl, this window, those knives",
+       "lv": "den här eleven, den där flickan, det här fönstret, de där knivarna"
+      },
+      {
+       "id": "g4.4",
+       "en": "all the pencils",
+       "lv": "alla blyertspennorna"
+      }
+     ]
+    },
+    {
+     "title": "*close* — stänga",
+     "id": "g-cerrar",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "I close",
+       "lv": "jag stänger"
+      },
+      {
+       "id": "g5.2",
+       "en": "you close",
+       "lv": "du stänger"
+      },
+      {
+       "id": "g5.3",
+       "en": "he / she closes",
+       "lv": "han / hon stänger"
+      },
+      {
+       "id": "g5.4",
+       "en": "we close",
+       "lv": "vi stänger"
+      },
+      {
+       "id": "g5.5",
+       "en": "you close",
+       "lv": "ni stänger"
+      },
+      {
+       "id": "g5.6",
+       "en": "they close",
+       "lv": "de stänger"
+      },
+      {
+       "id": "g5.7",
+       "lv": "Formen *closes* uttalas med två stavelser: (KLÅOziz)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Övning",
+   "intro": "Gör om satsen: 1) han, 2) vi, 3) substantivet i plural.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "I take an exercise book. → He takes an exercise book. → We take an exercise book. → I take some exercise books.",
+       "lv": "jag → han → vi → substantivet i plural"
+      },
+      {
+       "id": "u.2",
+       "en": "I open the exercise book. → He opens the exercise book. → We open the exercise book. → I open the exercise books.",
+       "lv": "jag → han → vi → substantivet i plural"
+      },
+      {
+       "id": "u.3",
+       "en": "I also take a pencil. → He also takes a pencil. → We also take a pencil. → I also take some pencils.",
+       "lv": "jag → han → vi → substantivet i plural"
+      },
+      {
+       "id": "u.4",
+       "en": "I sharpen the pencil. → He sharpens the pencil. → We sharpen the pencil. → I sharpen the pencils.",
+       "lv": "jag → han → vi → substantivet i plural"
+      },
+      {
+       "id": "u.5",
+       "en": "I sit down and write slowly. → He sits down and writes slowly. → We sit down and write slowly.",
+       "lv": "jag → han → vi (det finns inget substantiv att ändra)"
+      },
+      {
+       "id": "u.6",
+       "en": "I write fast. → He writes fast. → We write fast.",
+       "lv": "jag → han → vi (det finns inget substantiv att ändra)"
+      },
+      {
+       "id": "u.7",
+       "en": "I close the exercise book. → He closes the exercise book. → We close the exercise book. → I close the exercise books.",
+       "lv": "jag → han → vi → substantivet i plural"
+      },
+      {
+       "id": "u.8",
+       "en": "I put down the pencil. → He puts down the pencil. → We put down the pencil. → I put down the pencils.",
+       "lv": "jag → han → vi → substantivet i plural"
+      },
+      {
+       "id": "u.9",
+       "en": "I am sitting calmly. → He is sitting calmly. → We are sitting calmly.",
+       "lv": "jag → han → vi (det finns inget substantiv att ändra)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Översätt",
+   "intro": "Säg det på engelska. Efteråt visas svaret på kortet.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Flickan sätter sig och skriver ett brev.",
+       "en": "The girl sits down and writes a letter.",
+       "also": [
+        "The girl is sitting down and writing a letter."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Är brevet kort?",
+       "en": "Is the letter short?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Nej, brevet är inte kort, det är långt.",
+       "en": "No, the letter is not short; it is long.",
+       "also": [
+        "No, the letter isn't short; it's long."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Vad gör ni?",
+       "en": "What are you doing?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Vi sitter och läser.",
+       "en": "We are sitting and reading.",
+       "also": [
+        "We're sitting and reading."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Paul, sätt dig och läs!",
+       "en": "Paul, sit down and read!"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Herr lärare, sätt Er och läs!",
+       "en": "Sir, sit down and read!"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Hur skriver barnen?",
+       "en": "How do the children write?",
+       "also": [
+        "How are the children writing?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Skriver de snabbt eller långsamt?",
+       "en": "Do they write fast or slowly?",
+       "also": [
+        "Do they write quickly or slowly?",
+        "Are they writing fast or slowly?",
+        "Are they writing quickly or slowly?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "De skriver mycket långsamt.",
+       "en": "They write very slowly.",
+       "also": [
+        "They are writing very slowly.",
+        "They're writing very slowly."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Hur är den här tallriken?",
+       "en": "What is this plate like?",
+       "also": [
+        "What's this plate like?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Den här tallriken är inte ren, den är smutsig.",
+       "en": "This plate is not clean; it is dirty.",
+       "also": [
+        "This plate isn't clean; it's dirty."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Är breven långa eller korta?",
+       "en": "Are the letters long or short?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Anna, vässa den här blyertspennan!",
+       "en": "Anna, sharpen this pencil!"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Herr lärare, var snäll och vässa den här blyertspennan!",
+       "en": "Sir, please sharpen this pencil!",
+       "also": [
+        "Sir, sharpen this pencil, please!"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Lägg ner den där blyertspennan!",
+       "en": "Put down that pencil!",
+       "also": [
+        "Put that pencil down!"
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Stäng fönstret!",
+       "en": "Close the window!",
+       "also": [
+        "Shut the window!"
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Vad gör flickan till slut?",
+       "en": "What does the girl finally do?",
+       "also": [
+        "What is the girl finally doing?",
+        "What's the girl finally doing?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Hon stänger fönstret och går ut.",
+       "en": "She closes the window and goes out.",
+       "also": [
+        "She closes the window and goes outside.",
+        "She shuts the window and goes out.",
+        "She is closing the window and going out.",
+        "She's closing the window and going out."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

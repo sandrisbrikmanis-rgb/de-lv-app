@@ -1,0 +1,651 @@
+{
+ "id": "lesson14",
+ "title": "Lektion 14",
+ "subtitle": "have to / must, want to, like",
+ "intro": "Fjortonde lektionen: have to och must (måste), want to (vilja) och like (tycka om).",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Text / Läsning",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I have to study because I want to make progress.",
+       "lv": "Jag måste studera, för jag vill komma framåt."
+      },
+      {
+       "id": "d.2",
+       "en": "You have to study because you want to make progress.",
+       "lv": "Du måste studera, för du vill komma framåt."
+      },
+      {
+       "id": "d.3",
+       "en": "He has to study because he wants to make progress.",
+       "lv": "Han måste studera, för han vill komma framåt."
+      },
+      {
+       "id": "d.4",
+       "en": "She has to study because she wants to make progress.",
+       "lv": "Hon måste studera, för hon vill komma framåt."
+      },
+      {
+       "id": "d.5",
+       "en": "The child has to study because he wants to make progress.",
+       "lv": "Barnet måste studera, för det vill komma framåt."
+      },
+      {
+       "id": "d.6",
+       "en": "We have to study because we want to make progress.",
+       "lv": "Vi måste studera, för vi vill komma framåt."
+      },
+      {
+       "id": "d.7",
+       "en": "You have to study because you want to make progress.",
+       "lv": "Ni måste studera, för ni vill komma framåt."
+      },
+      {
+       "id": "d.8",
+       "en": "They have to study because they want to make progress.",
+       "lv": "De måste studera, för de vill komma framåt."
+      },
+      {
+       "id": "d.9",
+       "en": "I do not want to eat the soup because I do not like it.",
+       "lv": "Jag vill inte äta soppan, för jag tycker inte om den."
+      },
+      {
+       "id": "d.10",
+       "en": "You do not want to eat the soup because you do not like it.",
+       "lv": "Du vill inte äta soppan, för du tycker inte om den."
+      },
+      {
+       "id": "d.11",
+       "en": "He does not want to eat the soup because he does not like it.",
+       "lv": "Han vill inte äta soppan, för han tycker inte om den."
+      },
+      {
+       "id": "d.12",
+       "en": "She does not want to eat the soup because she does not like it.",
+       "lv": "Hon vill inte äta soppan, för hon tycker inte om den."
+      },
+      {
+       "id": "d.13",
+       "en": "The child does not want to eat the soup because he does not like it.",
+       "lv": "Barnet vill inte äta soppan, för det tycker inte om den."
+      },
+      {
+       "id": "d.14",
+       "en": "We do not want to eat the soup because we do not like it.",
+       "lv": "Vi vill inte äta soppan, för vi tycker inte om den."
+      },
+      {
+       "id": "d.15",
+       "en": "You do not want to eat the soup because you do not like it.",
+       "lv": "Ni vill inte äta soppan, för ni tycker inte om den."
+      },
+      {
+       "id": "d.16",
+       "en": "They do not want to eat the soup because they do not like it.",
+       "lv": "De vill inte äta soppan, för de tycker inte om den."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Ord",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "have to",
+       "lv": "måste, vara tvungen att",
+       "ipa": "häf to"
+      },
+      {
+       "id": "v.2",
+       "en": "I have to",
+       "lv": "jag måste",
+       "ipa": "aj häf to"
+      },
+      {
+       "id": "v.3",
+       "en": "you have to",
+       "lv": "du måste",
+       "ipa": "jo: häf to"
+      },
+      {
+       "id": "v.4",
+       "en": "he has to",
+       "lv": "han måste",
+       "ipa": "hi: häs to"
+      },
+      {
+       "id": "v.5",
+       "en": "she has to",
+       "lv": "hon måste",
+       "ipa": "shi: häs to"
+      },
+      {
+       "id": "v.6",
+       "en": "we have to",
+       "lv": "vi måste",
+       "ipa": "wi: häf to"
+      },
+      {
+       "id": "v.7",
+       "en": "you have to",
+       "lv": "ni måste",
+       "ipa": "jo: häf to"
+      },
+      {
+       "id": "v.8",
+       "en": "they have to",
+       "lv": "de måste",
+       "ipa": "dhej häf to"
+      },
+      {
+       "id": "v.9",
+       "en": "study",
+       "lv": "studera, lära sig",
+       "ipa": "STAdi"
+      },
+      {
+       "id": "v.10",
+       "en": "make progress",
+       "lv": "komma framåt",
+       "ipa": "mejk PRÅOgres"
+      },
+      {
+       "id": "v.11",
+       "en": "want to",
+       "lv": "vilja (göra något)",
+       "ipa": "wånt to"
+      },
+      {
+       "id": "v.12",
+       "en": "I want to",
+       "lv": "jag vill",
+       "ipa": "aj wånt to"
+      },
+      {
+       "id": "v.13",
+       "en": "you want to",
+       "lv": "du vill",
+       "ipa": "jo: wånt to"
+      },
+      {
+       "id": "v.14",
+       "en": "he wants to",
+       "lv": "han vill",
+       "ipa": "hi: wånts to"
+      },
+      {
+       "id": "v.15",
+       "en": "she wants to",
+       "lv": "hon vill",
+       "ipa": "shi: wånts to"
+      },
+      {
+       "id": "v.16",
+       "en": "we want to",
+       "lv": "vi vill",
+       "ipa": "wi: wånt to"
+      },
+      {
+       "id": "v.17",
+       "en": "you want to",
+       "lv": "ni vill",
+       "ipa": "jo: wånt to"
+      },
+      {
+       "id": "v.18",
+       "en": "they want to",
+       "lv": "de vill",
+       "ipa": "dhej wånt to"
+      },
+      {
+       "id": "v.19",
+       "en": "like",
+       "lv": "tycka om, falla i smaken",
+       "ipa": "lajk"
+      },
+      {
+       "id": "v.20",
+       "en": "I like it",
+       "lv": "jag tycker om det",
+       "ipa": "aj lajk it"
+      },
+      {
+       "id": "v.21",
+       "en": "I do not like it",
+       "lv": "jag tycker inte om det",
+       "ipa": "aj do: nåt lajk it"
+      },
+      {
+       "id": "v.22",
+       "en": "the soup",
+       "lv": "soppan",
+       "ipa": "dhe so:p"
+      },
+      {
+       "id": "v.23",
+       "en": "eat",
+       "lv": "äta",
+       "ipa": "i:t"
+      },
+      {
+       "id": "v.24",
+       "en": "me",
+       "lv": "mig",
+       "ipa": "mi:"
+      },
+      {
+       "id": "v.25",
+       "en": "you",
+       "lv": "dig",
+       "ipa": "jo:"
+      },
+      {
+       "id": "v.26",
+       "en": "him, her",
+       "lv": "honom; henne",
+       "ipa": "him, hö:"
+      },
+      {
+       "id": "v.27",
+       "en": "us",
+       "lv": "oss",
+       "ipa": "as"
+      },
+      {
+       "id": "v.28",
+       "en": "you",
+       "lv": "er",
+       "ipa": "jo:"
+      },
+      {
+       "id": "v.29",
+       "en": "them",
+       "lv": "dem",
+       "ipa": "dhem"
+      },
+      {
+       "id": "v.30",
+       "en": "because",
+       "lv": "för, eftersom",
+       "ipa": "biKÅZ"
+      },
+      {
+       "id": "v.31",
+       "en": "today",
+       "lv": "i dag",
+       "ipa": "teDEJ"
+      },
+      {
+       "id": "v.32",
+       "en": "buy",
+       "lv": "köpa",
+       "ipa": "baj"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatik",
+   "groups": [
+    {
+     "title": "*have to* — måste",
+     "id": "g-haveto",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "*have to* + verbets grundform betyder ”måste”. Man börjar med personen, precis som på svenska: *I have to study*. Efter *he* och *she* säger man *has to*."
+      },
+      {
+       "id": "g1.1",
+       "en": "I have to study",
+       "lv": "jag måste studera"
+      },
+      {
+       "id": "g1.2",
+       "en": "you have to study",
+       "lv": "du måste studera"
+      },
+      {
+       "id": "g1.3",
+       "en": "he / she has to study",
+       "lv": "han / hon måste studera"
+      },
+      {
+       "id": "g1.4",
+       "en": "we have to study",
+       "lv": "vi måste studera"
+      },
+      {
+       "id": "g1.5",
+       "en": "you have to study",
+       "lv": "ni måste studera"
+      },
+      {
+       "id": "g1.6",
+       "en": "they have to study",
+       "lv": "de måste studera"
+      },
+      {
+       "id": "g1.7",
+       "en": "Do you have to study?",
+       "lv": "Måste du studera?"
+      }
+     ]
+    },
+    {
+     "title": "*must* — också ”måste”",
+     "id": "g-must",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "*must* (mast) betyder nästan samma sak som *have to* men låter strängare. Det är likadant för alla personer, och efter det står inget *to*."
+      },
+      {
+       "id": "g2.2",
+       "en": "I must study.",
+       "lv": "Jag måste studera."
+      },
+      {
+       "id": "g2.3",
+       "en": "He must study.",
+       "lv": "Han måste studera."
+      },
+      {
+       "id": "g2.4",
+       "lv": "Var försiktig med negationen: *You do not have to come.* — Du behöver inte komma. Men *You must not come.* — Du får inte komma."
+      }
+     ]
+    },
+    {
+     "title": "*want to* — vilja",
+     "id": "g-want",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Om man vill göra något säger man *want to* + grundform. Om man vill ha en sak finns inget *to*: *I want the soup.* — Jag vill ha soppan."
+      },
+      {
+       "id": "g3.1",
+       "en": "I want to eat",
+       "lv": "jag vill äta"
+      },
+      {
+       "id": "g3.2",
+       "en": "you want to eat",
+       "lv": "du vill äta"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she wants to eat",
+       "lv": "han / hon vill äta"
+      },
+      {
+       "id": "g3.4",
+       "en": "we want to eat",
+       "lv": "vi vill äta"
+      },
+      {
+       "id": "g3.5",
+       "en": "you want to eat",
+       "lv": "ni vill äta"
+      },
+      {
+       "id": "g3.6",
+       "en": "they want to eat",
+       "lv": "de vill äta"
+      }
+     ]
+    },
+    {
+     "title": "*like* — tycka om",
+     "id": "g-like",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Precis som med svenska ”tycka om” är den som tycker om något subjekt: *I like the soup*, inte *me*. Det man tycker om står efter *like*."
+      },
+      {
+       "id": "g4.2",
+       "en": "I like the soup.",
+       "lv": "Jag tycker om soppan."
+      },
+      {
+       "id": "g4.3",
+       "en": "He does not like the soup.",
+       "lv": "Han tycker inte om soppan."
+      },
+      {
+       "id": "g4.4",
+       "en": "We like the flowers.",
+       "lv": "Vi tycker om blommorna."
+      }
+     ]
+    },
+    {
+     "title": "*me*, *you*, *him* ... efter verbet",
+     "id": "g-me",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Före verbet står *I, you, he, she, it, we, they*. Efter verbet står *me, you, him, her, it, us, them*."
+      },
+      {
+       "id": "g5.2",
+       "en": "I like him. He likes me.",
+       "lv": "Jag tycker om honom. Han tycker om mig."
+      },
+      {
+       "id": "g5.3",
+       "en": "We like her. She likes us.",
+       "lv": "Vi tycker om henne. Hon tycker om oss."
+      },
+      {
+       "id": "g5.4",
+       "en": "You like them. They like you.",
+       "lv": "Du tycker om dem. De tycker om dig."
+      }
+     ]
+    },
+    {
+     "title": "Viktigt",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "I svenska meningar som ”jag måste studera”, ”du måste skriva”, ”han måste komma” använder man på engelska *have to* eller *must*."
+      },
+      {
+       "id": "g6.2",
+       "en": "I have to study.",
+       "lv": "Jag måste studera."
+      },
+      {
+       "id": "g6.3",
+       "en": "You have to write the letter.",
+       "lv": "Du måste skriva brevet."
+      },
+      {
+       "id": "g6.4",
+       "en": "He has to come today.",
+       "lv": "Han måste komma i dag."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uttal",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "I orden *have to* låter bokstaven v före t oftast som f: (häf to). I orden *has to* låter bokstaven s oftast som s, inte som z: (häs to)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Bokstaven u i orden *study* (STAdi), *us* (as) och *must* (mast) uttalas som ett kort a."
+      },
+      {
+       "id": "i.3",
+       "lv": "Bokstaven a i ordet *want* uttalas som ett kort å: (wånt)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Bokstäverna ea i ordet *eat* uttalas som ett långt i: (i:t). Bokstäverna ou i ordet *soup* uttalas som ett långt o: som i ”bok”: (so:p)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Översätt",
+   "intro": "Säg det på engelska. Efteråt visas svaret på kortet.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Vem vill studera flitigt?",
+       "en": "Who wants to study hard?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Alla elever vill studera flitigt.",
+       "en": "All the pupils want to study hard.",
+       "also": [
+        "All pupils want to study hard."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Vem måste komma i dag?",
+       "en": "Who has to come today?",
+       "also": [
+        "Who must come today?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Jag måste komma i dag.",
+       "en": "I have to come today.",
+       "also": [
+        "I must come today."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Du måste skriva brevet.",
+       "en": "You have to write the letter.",
+       "also": [
+        "You have to write a letter.",
+        "You must write the letter.",
+        "You must write a letter."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Vem måste studera flitigt?",
+       "en": "Who has to study hard?",
+       "also": [
+        "Who must study hard?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Eleverna måste studera flitigt.",
+       "en": "The pupils have to study hard.",
+       "also": [
+        "The pupils must study hard."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Jag vill inte äta soppan, för jag tycker inte om den.",
+       "en": "I do not want to eat the soup because I do not like it.",
+       "also": [
+        "I don't want to eat the soup because I don't like it."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Vem vill äta soppan?",
+       "en": "Who wants to eat the soup?",
+       "also": [
+        "Who wants to eat soup?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ella vill äta soppan.",
+       "en": "Ella wants to eat the soup.",
+       "also": [
+        "Ella wants to eat soup."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Vem måste läsa boken?",
+       "en": "Who has to read the book?",
+       "also": [
+        "Who must read the book?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Brodern måste läsa boken.",
+       "en": "The brother has to read the book.",
+       "also": [
+        "The brother must read the book."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Jag vill inte sjunga.",
+       "en": "I do not want to sing.",
+       "also": [
+        "I don't want to sing."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Pappan måste köpa ett bord.",
+       "en": "The father has to buy a table.",
+       "also": [
+        "The father must buy a table."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

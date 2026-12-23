@@ -1,0 +1,950 @@
+{
+ "id": "lesson20",
+ "title": "Lektion 20",
+ "subtitle": "the house, våningar, made of (av vad), into / out of",
+ "intro": "Tjugonde lektionen: huset, våningar, ordningstal, material med made of och tidsuttryck.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Text / Läsning",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "This house is tall.",
+       "lv": "Det här huset är högt."
+      },
+      {
+       "id": "d.2",
+       "en": "It has four floors.",
+       "lv": "Det har fyra våningar."
+      },
+      {
+       "id": "d.3",
+       "en": "There are windows and doors in the outside walls.",
+       "lv": "I ytterväggarna finns fönster och dörrar."
+      },
+      {
+       "id": "d.4",
+       "en": "The outside walls are made of stone.",
+       "lv": "Ytterväggarna är av sten."
+      },
+      {
+       "id": "d.5",
+       "en": "The inside walls and the doors are made of wood.",
+       "lv": "Innerväggarna och dörrarna är av trä."
+      },
+      {
+       "id": "d.6",
+       "en": "The windows are made of glass.",
+       "lv": "Fönstren är av glas."
+      },
+      {
+       "id": "d.7",
+       "en": "There are ten flats in the house.",
+       "lv": "I huset finns tio lägenheter."
+      },
+      {
+       "id": "d.8",
+       "en": "Each flat has three rooms, a hall and a kitchen.",
+       "lv": "Varje lägenhet har tre rum, en hall och ett kök."
+      },
+      {
+       "id": "d.9",
+       "en": "Under the roof there is an attic.",
+       "lv": "Under taket ligger vinden."
+      },
+      {
+       "id": "d.10",
+       "en": "Under the house there is a cellar.",
+       "lv": "Under huset ligger källaren."
+      },
+      {
+       "id": "d.11",
+       "en": "There are three chimneys on the roof.",
+       "lv": "På taket finns tre skorstenar."
+      },
+      {
+       "id": "d.12",
+       "en": "The chimney sweep is climbing onto the roof. He is cleaning the chimneys.",
+       "lv": "Sotaren klättrar upp på taket. Han rensar skorstenarna."
+      },
+      {
+       "id": "d.13",
+       "en": "The city has many houses.",
+       "lv": "Staden har många hus."
+      },
+      {
+       "id": "d.14",
+       "en": "There are many flats in the houses.",
+       "lv": "I husen finns många lägenheter."
+      },
+      {
+       "id": "d.15",
+       "en": "Many people live in the flats.",
+       "lv": "I lägenheterna bor många människor."
+      },
+      {
+       "id": "d.16",
+       "en": "All the people work.",
+       "lv": "Alla människor arbetar."
+      },
+      {
+       "id": "d.17",
+       "en": "All the people have to work.",
+       "lv": "Alla människor måste arbeta."
+      },
+      {
+       "id": "d.18",
+       "en": "We live on the third floor.",
+       "lv": "Vi bor på fjärde våningen."
+      },
+      {
+       "id": "d.19",
+       "en": "I have to carry the firewood up to the third floor.",
+       "lv": "Jag måste bära upp veden till fjärde våningen."
+      },
+      {
+       "id": "d.20",
+       "en": "I am carrying the firewood to the kitchen.",
+       "lv": "Jag bär veden till köket."
+      },
+      {
+       "id": "d.21",
+       "en": "I am putting the firewood into the stove.",
+       "lv": "Jag lägger in veden i kaminen."
+      },
+      {
+       "id": "d.22",
+       "en": "I am lighting the firewood.",
+       "lv": "Jag tänder veden."
+      },
+      {
+       "id": "d.23",
+       "en": "Soon the firewood is burning with a clear, bright flame.",
+       "lv": "Snart brinner veden med klar och lysande låga."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Ord",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "the house",
+       "lv": "huset",
+       "ipa": "dhe haos"
+      },
+      {
+       "id": "v.2",
+       "en": "the floor",
+       "lv": "våningen; golvet",
+       "ipa": "dhe flå:"
+      },
+      {
+       "id": "v.3",
+       "en": "the stone wall",
+       "lv": "stenmuren",
+       "ipa": "dhe ståon wå:l"
+      },
+      {
+       "id": "v.4",
+       "en": "the stone",
+       "lv": "stenen",
+       "ipa": "dhe ståon"
+      },
+      {
+       "id": "v.5",
+       "en": "the wood",
+       "lv": "träet (materialet)",
+       "ipa": "dhe wod"
+      },
+      {
+       "id": "v.6",
+       "en": "the firewood",
+       "lv": "veden",
+       "ipa": "dhe FAJewod"
+      },
+      {
+       "id": "v.7",
+       "en": "the glass",
+       "lv": "glaset",
+       "ipa": "dhe gla:s"
+      },
+      {
+       "id": "v.8",
+       "en": "made of glass",
+       "lv": "av glas",
+       "ipa": "mejd åv gla:s"
+      },
+      {
+       "id": "v.9",
+       "en": "the flat",
+       "lv": "lägenheten",
+       "ipa": "dhe flät"
+      },
+      {
+       "id": "v.10",
+       "en": "the hall",
+       "lv": "hallen",
+       "ipa": "dhe hå:l"
+      },
+      {
+       "id": "v.11",
+       "en": "the kitchen",
+       "lv": "köket",
+       "ipa": "dhe KItshin"
+      },
+      {
+       "id": "v.12",
+       "en": "the roof",
+       "lv": "taket",
+       "ipa": "dhe ro:f"
+      },
+      {
+       "id": "v.13",
+       "en": "the attic",
+       "lv": "vinden",
+       "ipa": "dhi: ÄTik"
+      },
+      {
+       "id": "v.14",
+       "en": "the cellar",
+       "lv": "källaren",
+       "ipa": "dhe SEla"
+      },
+      {
+       "id": "v.15",
+       "en": "the chimney",
+       "lv": "skorstenen",
+       "ipa": "dhe TSHIMni"
+      },
+      {
+       "id": "v.16",
+       "en": "the chimney sweep",
+       "lv": "sotaren",
+       "ipa": "dhe TSHIMni swi:p"
+      },
+      {
+       "id": "v.17",
+       "en": "the city",
+       "lv": "staden",
+       "ipa": "dhe SIti"
+      },
+      {
+       "id": "v.18",
+       "en": "live",
+       "lv": "bo, leva",
+       "ipa": "liv"
+      },
+      {
+       "id": "v.19",
+       "en": "carry",
+       "lv": "bära",
+       "ipa": "KÄri"
+      },
+      {
+       "id": "v.20",
+       "en": "climb",
+       "lv": "klättra (upp)",
+       "ipa": "klajm"
+      },
+      {
+       "id": "v.21",
+       "en": "put into",
+       "lv": "lägga i, stoppa in",
+       "ipa": "pot INto"
+      },
+      {
+       "id": "v.22",
+       "en": "the stove",
+       "lv": "kaminen",
+       "ipa": "dhe ståov"
+      },
+      {
+       "id": "v.23",
+       "en": "light",
+       "lv": "tända",
+       "ipa": "lajt"
+      },
+      {
+       "id": "v.24",
+       "en": "soon",
+       "lv": "snart",
+       "ipa": "so:n"
+      },
+      {
+       "id": "v.25",
+       "en": "burn",
+       "lv": "brinna",
+       "ipa": "bö:n"
+      },
+      {
+       "id": "v.26",
+       "en": "the flame",
+       "lv": "lågan",
+       "ipa": "dhe flejm"
+      },
+      {
+       "id": "v.27",
+       "en": "clear",
+       "lv": "klar, ljus",
+       "ipa": "klia"
+      },
+      {
+       "id": "v.28",
+       "en": "bright",
+       "lv": "lysande, ljus",
+       "ipa": "brajt"
+      },
+      {
+       "id": "v.29",
+       "en": "the door",
+       "lv": "dörren",
+       "ipa": "dhe då:"
+      },
+      {
+       "id": "v.30",
+       "en": "the window",
+       "lv": "fönstret",
+       "ipa": "dhe WINdåo"
+      },
+      {
+       "id": "v.31",
+       "en": "the person, the people",
+       "lv": "människan, människorna",
+       "ipa": "dhe PÖ:sen, dhe PI:pl"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatik",
+   "groups": [
+    {
+     "title": "Våning och lägenhet",
+     "id": "g-stavs",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "I Storbritannien heter bottenvåningen *the ground floor*, och *the first floor* ligger en trappa upp, alltså på andra våningen enligt vanligt svenskt sätt att räkna. Därför är ”fjärde våningen” *the third floor*. I USA räknar man våningarna på samma sätt som i Sverige."
+      },
+      {
+       "id": "g1.2",
+       "en": "We live on the third floor.",
+       "lv": "Vi bor på fjärde våningen."
+      },
+      {
+       "id": "g1.3",
+       "en": "The flat has three rooms.",
+       "lv": "Lägenheten har tre rum."
+      },
+      {
+       "id": "g1.4",
+       "lv": "På en våning — *on*: *on the third floor*. I en lägenhet — *in*: *in the flat*. *floor* betyder också ”golv”."
+      }
+     ]
+    },
+    {
+     "title": "Ordningstal",
+     "id": "g-karta",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Ordningstal bildas oftast med -th: *four* → *fourth*. De tre första måste man lära sig. Före dem står oftast *the*: *the second house* — det andra huset. De böjs inte efter genus."
+      },
+      {
+       "id": "g2.2",
+       "en": "first",
+       "lv": "första"
+      },
+      {
+       "id": "g2.3",
+       "en": "second",
+       "lv": "andra"
+      },
+      {
+       "id": "g2.4",
+       "en": "third",
+       "lv": "tredje"
+      },
+      {
+       "id": "g2.5",
+       "en": "fourth",
+       "lv": "fjärde"
+      },
+      {
+       "id": "g2.6",
+       "en": "fifth",
+       "lv": "femte"
+      }
+     ]
+    },
+    {
+     "title": "Av vad? — *made of* + material",
+     "id": "g-de",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Materialet som något består av anges med *made of*, utan artikel. I en fråga står *of* sist: *What are the doors made of?* — Vad är dörrarna gjorda av?"
+      },
+      {
+       "id": "g3.2",
+       "en": "The outside walls are made of stone.",
+       "lv": "Ytterväggarna är av sten."
+      },
+      {
+       "id": "g3.3",
+       "en": "The doors are made of wood.",
+       "lv": "Dörrarna är av trä."
+      },
+      {
+       "id": "g3.4",
+       "en": "The windows are made of glass.",
+       "lv": "Fönstren är av glas."
+      },
+      {
+       "id": "g3.5",
+       "lv": "*wall* betyder både ”vägg” och ”mur”. Husets ytterväggar är *the outside walls*, men en fristående mur av sten är *a stone wall*."
+      }
+     ]
+    },
+    {
+     "title": "När? — tidsuttryck",
+     "id": "g-kad",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "På engelska heter ”när?” *when?*. Ordet *ago* (för … sedan) står efter tidsuttrycket, inte före. Vanliga tidsuttryck:"
+      },
+      {
+       "id": "g4.2",
+       "en": "during the day",
+       "lv": "på dagen"
+      },
+      {
+       "id": "g4.3",
+       "en": "at night",
+       "lv": "på natten"
+      },
+      {
+       "id": "g4.4",
+       "en": "in summer",
+       "lv": "på sommaren"
+      },
+      {
+       "id": "g4.5",
+       "en": "in January",
+       "lv": "i januari"
+      },
+      {
+       "id": "g4.6",
+       "en": "three days ago",
+       "lv": "för tre dagar sedan"
+      }
+     ]
+    },
+    {
+     "title": "*into*, *onto*, *out of*",
+     "id": "g-al",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Var? — *in* (i) och *on* (på). Vart? — *into* och *onto*. ”Ut ur” är *out of*."
+      },
+      {
+       "id": "g5.2",
+       "en": "He is climbing onto the roof.",
+       "lv": "Han klättrar upp på taket. (vart?)"
+      },
+      {
+       "id": "g5.3",
+       "en": "He is standing on the roof.",
+       "lv": "Han står på taket. (var?)"
+      },
+      {
+       "id": "g5.4",
+       "en": "into the kitchen, out of the house",
+       "lv": "in i köket (vart?), ut ur huset"
+      },
+      {
+       "id": "g5.5",
+       "en": "in the flat",
+       "lv": "i lägenheten (var?)"
+      }
+     ]
+    },
+    {
+     "title": "Substantiv + substantiv",
+     "id": "g-salikt",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "På engelska sätter man ofta två substantiv bredvid varandra. Huvudordet är det sista, det första talar om vilken sort det är. En del skrivs isär, andra ihop."
+      },
+      {
+       "id": "g6.2",
+       "en": "the kitchen door",
+       "lv": "köksdörren"
+      },
+      {
+       "id": "g6.3",
+       "en": "the stone house",
+       "lv": "stenhuset"
+      },
+      {
+       "id": "g6.4",
+       "en": "the chimney sweep",
+       "lv": "sotaren"
+      },
+      {
+       "id": "g6.5",
+       "en": "the fire + the wood = the firewood",
+       "lv": "veden"
+      }
+     ]
+    },
+    {
+     "title": "*light* — tända",
+     "id": "g-encender",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Ordet *light* har flera betydelser: ”tända”, ”ljus” och ”lätt”. Betydelsen förstår man av sammanhanget."
+      },
+      {
+       "id": "g7.1",
+       "en": "I light",
+       "lv": "jag tänder"
+      },
+      {
+       "id": "g7.2",
+       "en": "you light",
+       "lv": "du tänder"
+      },
+      {
+       "id": "g7.3",
+       "en": "he / she lights",
+       "lv": "han / hon tänder"
+      },
+      {
+       "id": "g7.4",
+       "en": "we light",
+       "lv": "vi tänder"
+      },
+      {
+       "id": "g7.5",
+       "en": "you light",
+       "lv": "ni tänder"
+      },
+      {
+       "id": "g7.6",
+       "en": "they light",
+       "lv": "de tänder"
+      }
+     ]
+    },
+    {
+     "title": "*carry* och *climb*",
+     "id": "g-subir",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "*carry* — bära, *climb* — klättra. Om man bär något uppåt lägger man till *up*. Efter *he* och *she*: *he carries* (y → ies), *he climbs*."
+      },
+      {
+       "id": "g8.2",
+       "en": "I am carrying the firewood up to the third floor.",
+       "lv": "Jag bär upp veden till fjärde våningen."
+      },
+      {
+       "id": "g8.3",
+       "en": "The chimney sweep is climbing onto the roof.",
+       "lv": "Sotaren klättrar upp på taket."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uttal",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Bokstaven b i slutet av ordet *climb* uttalas inte: (klajm)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Bokstäverna oo uttalas både långt och kort: *roof* (ro:f), *soon* (so:n), men *wood* (wod)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Bokstäverna tch låter som i svenska ”match”, och även ch låter oftast så: *chimney* (TSHIMni), *kitchen* (KItshin)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Bokstäverna gh i orden *light* (lajt) och *bright* (brajt) uttalas inte."
+      },
+      {
+       "id": "i.5",
+       "lv": "I orden *door* (då:) och *floor* (flå:) uttalas bokstäverna oo som ett långt å, men r uttalas inte i Storbritannien."
+      },
+      {
+       "id": "i.6",
+       "lv": "I ordet *live* är i kort, och det sista e uttalas inte: (liv)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Övning",
+   "intro": "Var? — *in* eller *on*, vart? — *into*. Kom ihåg: *in front of*, men *under* och *cross* står utan *of*.",
+   "groups": [
+    {
+     "title": "Sätt in *in*, *on*, *into*, *of* eller *the*",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "en": "The wolf lives ... the forest.",
+       "answer": "The wolf lives in the forest."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "en": "This man lives ... the house.",
+       "answer": "This man lives in the house."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "en": "The chimney sweep is standing ... the roof.",
+       "answer": "The chimney sweep is standing on the roof."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "en": "The farmer works ... the field.",
+       "answer": "The farmer works in the field."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "en": "The farmer is working ... the meadow.",
+       "answer": "The farmer is working in the meadow."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "en": "The woodcutter is sawing the wood ... the barn.",
+       "answer": "The woodcutter is sawing the wood in the barn."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "en": "The pupil is putting the glass ... the table.",
+       "answer": "The pupil is putting the glass on the table."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "en": "The hunter is going ... the forest.",
+       "answer": "The hunter is going into the forest."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "en": "The cat is crawling under ... bench.",
+       "answer": "The cat is crawling under the bench."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "en": "The ball is rolling under ... wardrobe.",
+       "answer": "The ball is rolling under the wardrobe."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "en": "This man is crossing ... bridge.",
+       "answer": "This man is crossing the bridge."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "en": "That man is standing under ... bridge.",
+       "answer": "That man is standing under the bridge."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "en": "There is a mirror ... the wall.",
+       "answer": "There is a mirror on the wall."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "en": "The brother is putting the vase in front ... the mirror.",
+       "answer": "The brother is putting the vase in front of the mirror."
+      },
+      {
+       "id": "f.15",
+       "type": "fill",
+       "en": "The child likes running ... the street.",
+       "answer": "The child likes running into the street."
+      },
+      {
+       "id": "f.16",
+       "type": "fill",
+       "en": "The child likes playing ... the street.",
+       "answer": "The child likes playing in the street."
+      },
+      {
+       "id": "f.17",
+       "type": "fill",
+       "en": "The child likes playing ... the garden.",
+       "answer": "The child likes playing in the garden."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Översätt",
+   "intro": "Säg det på engelska. Efteråt visas svaret på kortet.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Vad är högt?",
+       "en": "What is tall?",
+       "also": [
+        "What's tall?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Hur många våningar har huset?",
+       "en": "How many floors does the house have?",
+       "also": [
+        "How many floors has the house got?",
+        "How many floors are there in the house?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Var finns fönster och dörrar?",
+       "en": "Where are the windows and doors?",
+       "also": [
+        "Where are the windows and the doors?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Vad är ytterväggarna gjorda av?",
+       "en": "What are the outside walls made of?",
+       "also": [
+        "What are the walls made of?",
+        "What are the stone walls made of?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Vad är dörrarna gjorda av?",
+       "en": "What are the doors made of?",
+       "also": [
+        "What is the door made of?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Vad är fönstren gjorda av?",
+       "en": "What are the windows made of?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Var finns tio lägenheter?",
+       "en": "Where are there ten flats?",
+       "also": [
+        "Where are the ten flats?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Vad finns i varje lägenhet?",
+       "en": "What is there in each flat?",
+       "also": [
+        "What is in each flat?",
+        "What does each flat have?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Var är källaren?",
+       "en": "Where is the cellar?",
+       "also": [
+        "Where's the cellar?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Var är vinden?",
+       "en": "Where is the attic?",
+       "also": [
+        "Where's the attic?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Var finns tre skorstenar?",
+       "en": "Where are there three chimneys?",
+       "also": [
+        "Where are the three chimneys?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Vart klättrar sotaren?",
+       "en": "Where is the chimney sweep climbing?",
+       "also": [
+        "Where is the chimney sweep climbing to?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Var står han?",
+       "en": "Where is he standing?",
+       "also": [
+        "Where's he standing?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Vad gör han?",
+       "en": "What is he doing?",
+       "also": [
+        "What's he doing?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Vad finns i staden?",
+       "en": "What does the city have?",
+       "also": [
+        "What is there in the city?",
+        "What has the city got?",
+        "What is in the city?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Var finns många lägenheter?",
+       "en": "Where are there many flats?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Var bor många människor?",
+       "en": "Where do many people live?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Vem arbetar?",
+       "en": "Who works?",
+       "also": [
+        "Who is working?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Vem måste arbeta?",
+       "en": "Who has to work?",
+       "also": [
+        "Who must work?"
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "På vilken våning bor du?",
+       "en": "Which floor do you live on?",
+       "also": [
+        "What floor do you live on?"
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Vart måste du bära veden?",
+       "en": "Where do you have to carry the firewood?",
+       "also": [
+        "Where do you have to carry the firewood to?",
+        "Where must you carry the firewood?"
+       ]
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Var lägger du veden?",
+       "en": "Where are you putting the firewood?",
+       "also": [
+        "Where do you put the firewood?"
+       ]
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Vad tänder du?",
+       "en": "What are you lighting?",
+       "also": [
+        "What do you light?"
+       ]
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Vad brinner med klar låga?",
+       "en": "What is burning brightly?",
+       "also": [
+        "What burns brightly?"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

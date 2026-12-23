@@ -1,0 +1,416 @@
+{
+ "id": "pageArticles",
+ "title": "Artiklar",
+ "subtitle": "the, a, an och utan artikel",
+ "intro": "På engelska har substantiven inget genus, och därför finns det bara en bestämd artikel, *the*. Man måste lära sig när man använder *the*, när man använder *a* eller *an* och när det inte finns någon artikel.",
+ "sections": [
+  {
+   "key": "piemeri",
+   "title": "Exempel på artiklar",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a1.1",
+       "en": "the table",
+       "lv": "bordet"
+      },
+      {
+       "id": "a1.2",
+       "en": "the door",
+       "lv": "dörren"
+      },
+      {
+       "id": "a1.3",
+       "en": "the knife",
+       "lv": "kniven"
+      },
+      {
+       "id": "a1.4",
+       "en": "the girl",
+       "lv": "flickan"
+      }
+     ]
+    },
+    {
+     "title": "Artiklarnas former",
+     "items": [
+      {
+       "id": "a2.0",
+       "lv": "*the* är likadant för alla substantiv, i singular och plural. *a* och *an* används bara i singular."
+      },
+      {
+       "id": "a2.1",
+       "en": "the book — the books",
+       "lv": "boken — böckerna"
+      },
+      {
+       "id": "a2.2",
+       "en": "the house — the houses",
+       "lv": "huset — husen"
+      },
+      {
+       "id": "a2.3",
+       "en": "a book — books",
+       "lv": "en bok — böcker"
+      },
+      {
+       "id": "a2.4",
+       "en": "a house — some houses",
+       "lv": "ett hus — några hus"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "a",
+   "title": "Ofta A eller AN",
+   "intro": "*a* och *an* betyder ”en, ett”. De används när man nämner en sak eller en människa för första gången eller när det inte är viktigt exakt vilken det är.",
+   "groups": [
+    {
+     "title": "Regler",
+     "items": [
+      {
+       "id": "b1.1",
+       "en": "a book, a dog",
+       "lv": "före konsonant: *a*"
+      },
+      {
+       "id": "b1.2",
+       "en": "an apple, an egg",
+       "lv": "före vokal: *an*"
+      },
+      {
+       "id": "b1.3",
+       "en": "an hour",
+       "lv": "*an*, för bokstaven h uttalas inte här"
+      },
+      {
+       "id": "b1.4",
+       "en": "a university",
+       "lv": "*a*, för ordet börjar med ljudet j"
+      },
+      {
+       "id": "b1.5",
+       "en": "She is a teacher.",
+       "lv": "Hon är lärare. Före ett yrke behövs *a* eller *an*."
+      },
+      {
+       "id": "b1.6",
+       "en": "twice a week",
+       "lv": "två gånger i veckan"
+      }
+     ]
+    },
+    {
+     "title": "Exempel",
+     "items": [
+      {
+       "id": "b2.1",
+       "en": "a man",
+       "lv": "mannen"
+      },
+      {
+       "id": "b2.2",
+       "en": "a woman",
+       "lv": "kvinnan"
+      },
+      {
+       "id": "b2.3",
+       "en": "a child",
+       "lv": "barnet"
+      },
+      {
+       "id": "b2.4",
+       "en": "an animal",
+       "lv": "ett djur"
+      },
+      {
+       "id": "b2.5",
+       "en": "an old house",
+       "lv": "ett gammalt hus"
+      },
+      {
+       "id": "b2.6",
+       "en": "a computer",
+       "lv": "en dator"
+      },
+      {
+       "id": "b2.7",
+       "en": "an answer",
+       "lv": "ett svar"
+      },
+      {
+       "id": "b2.8",
+       "en": "a journey",
+       "lv": "en resa"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "the",
+   "title": "Ofta THE",
+   "intro": "*the* används när båda som talar vet vad det handlar om.",
+   "groups": [
+    {
+     "title": "Regler",
+     "items": [
+      {
+       "id": "c1.1",
+       "en": "There is a book here. The book is thick.",
+       "lv": "Här ligger en bok. Boken är tjock. Första gången *a*, sedan *the*."
+      },
+      {
+       "id": "c1.2",
+       "en": "Close the door!",
+       "lv": "Stäng dörren! Det är klart vilken dörr det gäller."
+      },
+      {
+       "id": "c1.3",
+       "en": "the sun, the moon",
+       "lv": "solen, månen — det finns bara en"
+      },
+      {
+       "id": "c1.4",
+       "en": "the first day",
+       "lv": "den första dagen — före ordningstal"
+      },
+      {
+       "id": "c1.5",
+       "en": "the oldest house",
+       "lv": "det äldsta huset — före superlativ"
+      },
+      {
+       "id": "c1.6",
+       "en": "the Thames, the Alps",
+       "lv": "Themsen, Alperna — floder och bergskedjor"
+      },
+      {
+       "id": "c1.7",
+       "en": "the piano",
+       "lv": "pianot: *She plays the piano.* — Hon spelar piano."
+      },
+      {
+       "id": "c1.8",
+       "en": "the United Kingdom, the USA",
+       "lv": "Storbritannien (Förenade kungariket), USA"
+      }
+     ]
+    },
+    {
+     "title": "Exempel",
+     "items": [
+      {
+       "id": "c2.1",
+       "en": "the father",
+       "lv": "pappan, fadern"
+      },
+      {
+       "id": "c2.2",
+       "en": "the mother",
+       "lv": "mamman, modern"
+      },
+      {
+       "id": "c2.3",
+       "en": "the city",
+       "lv": "staden"
+      },
+      {
+       "id": "c2.4",
+       "en": "the song",
+       "lv": "sången"
+      },
+      {
+       "id": "c2.5",
+       "en": "the weather",
+       "lv": "vädret"
+      },
+      {
+       "id": "c2.6",
+       "en": "the window",
+       "lv": "fönstret"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "bez",
+   "title": "Utan artikel",
+   "intro": "Ibland står det ingen artikel alls före substantivet.",
+   "groups": [
+    {
+     "title": "Regler",
+     "items": [
+      {
+       "id": "d1.1",
+       "en": "I like books.",
+       "lv": "Jag tycker om böcker. Plural, det handlar om böcker i allmänhet."
+      },
+      {
+       "id": "d1.2",
+       "en": "I like milk.",
+       "lv": "Jag tycker om mjölk. Ämnen kan man inte räkna, därför finns inget *a*."
+      },
+      {
+       "id": "d1.3",
+       "en": "Anna, London, Latvia",
+       "lv": "namn på människor, städer och de flesta länder"
+      },
+      {
+       "id": "d1.4",
+       "en": "on Monday, in August",
+       "lv": "på måndag, i augusti"
+      },
+      {
+       "id": "d1.5",
+       "en": "at home, by bus",
+       "lv": "hemma, med buss"
+      },
+      {
+       "id": "d1.6",
+       "en": "go to school, go to bed",
+       "lv": "gå till skolan, gå och lägga sig"
+      },
+      {
+       "id": "d1.7",
+       "en": "my book, Anna's book",
+       "lv": "min bok, Annas bok. Efter *my*, *your* och ord med *'s* står ingen artikel."
+      }
+     ]
+    },
+    {
+     "title": "Exempel",
+     "items": [
+      {
+       "id": "d2.1",
+       "en": "parents",
+       "lv": "föräldrar (pappa och mamma)"
+      },
+      {
+       "id": "d2.2",
+       "en": "children",
+       "lv": "barnen"
+      },
+      {
+       "id": "d2.3",
+       "en": "water",
+       "lv": "vattnet"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Hur uttalas artiklarna?",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e1.1",
+       "en": "the book",
+       "lv": "boken",
+       "ipa": "dhe bok"
+      },
+      {
+       "id": "e1.2",
+       "en": "the apple",
+       "lv": "äpplet",
+       "ipa": "dhi: äpl"
+      },
+      {
+       "id": "e1.3",
+       "lv": "Före vokal uttalas *the* (dhi:), före konsonant (dhe). För ljudet dh sätter man tungspetsen mot de övre framtänderna."
+      },
+      {
+       "id": "e1.4",
+       "en": "a book",
+       "lv": "boken",
+       "ipa": "e bok"
+      },
+      {
+       "id": "e1.5",
+       "en": "an apple",
+       "lv": "äpplet",
+       "ipa": "en äpl"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "iznemumi",
+   "title": "Viktiga undantag / att lära sig som helhet",
+   "intro": "De här fraserna lär man sig bäst tillsammans med artikeln eller utan den.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "f1.1",
+       "en": "in the morning",
+       "lv": "på morgonen"
+      },
+      {
+       "id": "f1.2",
+       "en": "in the evening",
+       "lv": "på kvällen"
+      },
+      {
+       "id": "f1.3",
+       "en": "at night",
+       "lv": "på natten"
+      },
+      {
+       "id": "f1.4",
+       "en": "have breakfast",
+       "lv": "äta frukost"
+      },
+      {
+       "id": "f1.5",
+       "en": "have a cold",
+       "lv": "vara förkyld"
+      },
+      {
+       "id": "f1.6",
+       "en": "go to the cinema",
+       "lv": "gå på bio"
+      },
+      {
+       "id": "f1.7",
+       "en": "go to work",
+       "lv": "gå till arbetet"
+      },
+      {
+       "id": "f1.8",
+       "en": "listen to the radio",
+       "lv": "lyssna på radio"
+      },
+      {
+       "id": "f1.9",
+       "en": "watch television",
+       "lv": "titta på tv"
+      },
+      {
+       "id": "f1.10",
+       "en": "in hospital",
+       "lv": "på sjukhus (som patient)"
+      },
+      {
+       "id": "f1.11",
+       "en": "What a day!",
+       "lv": "Vilken dag!"
+      },
+      {
+       "id": "f1.12",
+       "lv": "Man behöver inte lära sig något genus för substantiven. Om människor säger man *he* eller *she*, om saker *it*."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,393 @@
+{
+ "id": "pagePronouns",
+ "title": "Pronomen",
+ "subtitle": "I, you, he …; me, you, him …; my, your, his …",
+ "intro": "Pronomenens former: subjekt (vem?), objekt (vem? vad? till vem?), formen efter en preposition och ägande.",
+ "sections": [
+  {
+   "key": "kas",
+   "title": "Vem? — subjekt",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.1",
+       "en": "I",
+       "lv": "jag",
+       "ipa": "aj"
+      },
+      {
+       "id": "n.2",
+       "en": "you",
+       "lv": "du",
+       "ipa": "jo:"
+      },
+      {
+       "id": "n.3",
+       "en": "he",
+       "lv": "han",
+       "ipa": "hi:"
+      },
+      {
+       "id": "n.4",
+       "en": "she",
+       "lv": "hon",
+       "ipa": "shi:"
+      },
+      {
+       "id": "n.5",
+       "en": "it",
+       "lv": "den, det (sak, djur)",
+       "ipa": "it"
+      },
+      {
+       "id": "n.6",
+       "en": "we",
+       "lv": "vi",
+       "ipa": "wi:"
+      },
+      {
+       "id": "n.7",
+       "en": "you",
+       "lv": "ni; Ni (artigt)",
+       "ipa": "jo:"
+      },
+      {
+       "id": "n.8",
+       "en": "they",
+       "lv": "de",
+       "ipa": "dhej"
+      },
+      {
+       "id": "n.9",
+       "lv": "*you* betyder både ”du”, ”ni” och det artiga ”Ni”. Betydelsen framgår av situationen."
+      },
+      {
+       "id": "n.10",
+       "lv": "*they* säger man om män, kvinnor och saker, precis som svenska ”de”."
+      },
+      {
+       "id": "n.11",
+       "lv": "Om saker säger man *it*, inte *he* eller *she*: *The table is low. It is brown.* — Bordet är lågt. Det är brunt."
+      },
+      {
+       "id": "n.12",
+       "lv": "*I* skrivs alltid med stor bokstav, men *you* skrivs med liten bokstav mitt i en mening, även i artigt tilltal."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ko",
+   "title": "Vem? Vad? — direkt objekt",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.1",
+       "en": "me",
+       "lv": "mig",
+       "ipa": "mi:"
+      },
+      {
+       "id": "a.2",
+       "en": "you",
+       "lv": "dig",
+       "ipa": "jo:"
+      },
+      {
+       "id": "a.3",
+       "en": "him",
+       "lv": "honom",
+       "ipa": "him"
+      },
+      {
+       "id": "a.4",
+       "en": "her",
+       "lv": "henne",
+       "ipa": "hö:"
+      },
+      {
+       "id": "a.5",
+       "en": "it",
+       "lv": "den, det (sak, djur)",
+       "ipa": "it"
+      },
+      {
+       "id": "a.6",
+       "en": "us",
+       "lv": "oss",
+       "ipa": "as"
+      },
+      {
+       "id": "a.7",
+       "en": "you",
+       "lv": "ni; Ni (artigt)",
+       "ipa": "jo:"
+      },
+      {
+       "id": "a.8",
+       "en": "them",
+       "lv": "dem",
+       "ipa": "dhem"
+      },
+      {
+       "id": "a.9",
+       "lv": "*you* och *it* ändras inte: de är likadana som subjekt och som objekt."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kam",
+   "title": "Till vem? — indirekt objekt",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.0",
+       "lv": "På engelska är formerna för direkt och indirekt objekt likadana, precis som på svenska. *me* betyder ”mig” i båda fallen."
+      },
+      {
+       "id": "d.1",
+       "en": "me",
+       "lv": "mig"
+      },
+      {
+       "id": "d.2",
+       "en": "you",
+       "lv": "dig"
+      },
+      {
+       "id": "d.3",
+       "en": "him",
+       "lv": "honom, till honom"
+      },
+      {
+       "id": "d.4",
+       "en": "her",
+       "lv": "henne, till henne"
+      },
+      {
+       "id": "d.5",
+       "en": "it",
+       "lv": "den, det, till den, till det (sak, djur)"
+      },
+      {
+       "id": "d.6",
+       "en": "us",
+       "lv": "oss"
+      },
+      {
+       "id": "d.7",
+       "en": "you",
+       "lv": "er; Er (artigt)"
+      },
+      {
+       "id": "d.8",
+       "en": "them",
+       "lv": "dem, till dem"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "priev",
+   "title": "Efter preposition",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Efter en preposition (*for*, *with*, *to*, *from* …) använder man samma former: *me*, *him*, *her*, *us*, *them*."
+      },
+      {
+       "id": "p.1",
+       "en": "for me",
+       "lv": "mig"
+      },
+      {
+       "id": "p.2",
+       "en": "for you",
+       "lv": "för dig, för er, för Er"
+      },
+      {
+       "id": "p.3",
+       "en": "for him, for her",
+       "lv": "honom, henne"
+      },
+      {
+       "id": "p.4",
+       "en": "for us",
+       "lv": "oss"
+      },
+      {
+       "id": "p.5",
+       "en": "for them",
+       "lv": "dem"
+      },
+      {
+       "id": "p.6",
+       "en": "with me, with you",
+       "lv": "med mig, med dig (lektion 17)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "mans",
+   "title": "Vems? — ägande",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "m.0",
+       "lv": "De här orden står före substantivet och ändras inte: *my book* — min bok, *my books* — mina böcker. Då använder man ingen artikel."
+      },
+      {
+       "id": "m.1",
+       "en": "my",
+       "lv": "min, mitt, mina",
+       "ipa": "maj"
+      },
+      {
+       "id": "m.2",
+       "en": "your",
+       "lv": "din, ditt, dina; er, ert, era; Er, Ert, Era (artigt)",
+       "ipa": "jå:"
+      },
+      {
+       "id": "m.3",
+       "en": "his",
+       "lv": "hans",
+       "ipa": "hiz"
+      },
+      {
+       "id": "m.4",
+       "en": "her",
+       "lv": "hennes",
+       "ipa": "hö:"
+      },
+      {
+       "id": "m.5",
+       "en": "its",
+       "lv": "dess (om en sak eller ett djur)",
+       "ipa": "its"
+      },
+      {
+       "id": "m.6",
+       "en": "our",
+       "lv": "vår, vårt, våra",
+       "ipa": "aoa"
+      },
+      {
+       "id": "m.7",
+       "en": "their",
+       "lv": "deras",
+       "ipa": "dhäa"
+      },
+      {
+       "id": "m.8",
+       "lv": "*her* betyder både ”henne” (direkt och indirekt objekt) och ”hennes”. *I see her.* — Jag ser henne. *I am helping her.* — Jag hjälper henne. *her book* — hennes bok"
+      },
+      {
+       "id": "m.9",
+       "lv": "Blanda inte ihop: *its* — dess; *it's* = *it is* — den är, det är."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izvele",
+   "title": "Hur väljer man rätt form?",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.1",
+       "en": "I, he, she, we, they",
+       "lv": "vem gör det? — subjekt, före verbet"
+      },
+      {
+       "id": "k.2",
+       "en": "me, him, her, us, them",
+       "lv": "vem? vad? till vem? — objekt, efter verbet eller prepositionen"
+      },
+      {
+       "id": "k.3",
+       "en": "my, his, her, our, their",
+       "lv": "vems? — ägande, före substantivet"
+      },
+      {
+       "id": "k.4",
+       "lv": "Subjektet får inte utelämnas på engelska (utom i imperativ: *Come!*): *I am singing.* — Jag sjunger."
+      },
+      {
+       "id": "k.5",
+       "lv": "Objektet står efter verbet, inte före det: *I see you.* — Jag ser dig."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "piemeri",
+   "title": "Exempel",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e.1",
+       "en": "I see you.",
+       "lv": "Jag ser dig."
+      },
+      {
+       "id": "e.2",
+       "en": "I see him.",
+       "lv": "Jag ser honom."
+      },
+      {
+       "id": "e.3",
+       "en": "I see her.",
+       "lv": "Jag ser henne."
+      },
+      {
+       "id": "e.4",
+       "en": "I am helping you.",
+       "lv": "Jag hjälper dig."
+      },
+      {
+       "id": "e.5",
+       "en": "I am giving him a book.",
+       "lv": "Jag ger honom en bok."
+      },
+      {
+       "id": "e.6",
+       "en": "We thank you.",
+       "lv": "Vi tackar er."
+      },
+      {
+       "id": "e.7",
+       "en": "I like soup.",
+       "lv": "Jag tycker om soppan."
+      },
+      {
+       "id": "e.9",
+       "en": "We like you.",
+       "lv": "Vi tycker om er."
+      },
+      {
+       "id": "e.8",
+       "lv": "Var uppmärksam på *like*: den som tycker om något är subjekt, precis som i svenska ”jag tycker om”. Säg alltså *I*, inte *me*."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

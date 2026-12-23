@@ -1,0 +1,479 @@
+{
+ "id": "lesson7",
+ "title": "Lektion 7",
+ "subtitle": "Imperativ, artigt tilltal och plural",
+ "intro": "Sjunde lektionen: imperativ, artigt tilltal och plural.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialoger / meningar",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Jack, sing a song! What are you doing? I am singing a song.",
+       "lv": "Jack, sjung en sång! Vad gör du? Jag sjunger en sång."
+      },
+      {
+       "id": "d.2",
+       "en": "Jack and Helen, sing a song! What are you doing? We are singing a song.",
+       "lv": "Jack och Helen, sjung en sång! Vad gör ni? Vi sjunger en sång."
+      },
+      {
+       "id": "d.3",
+       "en": "Mrs Miller, please sing a song! What are you doing? I am singing a song.",
+       "lv": "Fru Miller, var snäll och sjung en sång! Vad gör Ni? Jag sjunger en sång."
+      },
+      {
+       "id": "d.4",
+       "en": "Jack, count the plates! What is Jack doing? He is counting the plates.",
+       "lv": "Jack, räkna tallrikarna! Vad gör Jack? Han räknar tallrikarna."
+      },
+      {
+       "id": "d.5",
+       "en": "Jack and Helen, count the plates! What are Jack and Helen doing? They are counting the plates.",
+       "lv": "Jack och Helen, räkna tallrikarna! Vad gör Jack och Helen? De räknar tallrikarna."
+      },
+      {
+       "id": "d.6",
+       "en": "Mrs Miller, please count the plates!",
+       "lv": "Fru Miller, var snäll och räkna tallrikarna!"
+      },
+      {
+       "id": "d.7",
+       "en": "Jack, open the window! What is Jack doing? He is opening the window.",
+       "lv": "Jack, öppna fönstret! Vad gör Jack? Han öppnar fönstret."
+      },
+      {
+       "id": "d.8",
+       "en": "Jack and Helen, open the windows! What are Jack and Helen doing? They are opening the windows.",
+       "lv": "Jack och Helen, öppna fönstren! Vad gör Jack och Helen? De öppnar fönstren."
+      },
+      {
+       "id": "d.9",
+       "en": "Mrs Miller, please open all the windows!",
+       "lv": "Fru Miller, var snäll och öppna alla fönster!"
+      },
+      {
+       "id": "d.10",
+       "en": "Mrs Miller is opening all the windows.",
+       "lv": "Fru Miller öppnar alla fönster."
+      },
+      {
+       "id": "d.0",
+       "lv": "När man visar eller nämner något säger man på engelska *This is …* om en sak och *These are …* om flera. På svenska säger man ”det är” i båda fallen."
+      },
+      {
+       "id": "d.11",
+       "en": "This is the mirror. These are the mirrors.",
+       "lv": "Det är spegeln. Det är speglarna."
+      },
+      {
+       "id": "d.12",
+       "en": "This is the cloth. These are the cloths.",
+       "lv": "Det är trasan. Det är trasorna."
+      },
+      {
+       "id": "d.13",
+       "en": "This is the spade. These are the spades.",
+       "lv": "Det är spaden. Det är spadarna."
+      },
+      {
+       "id": "d.14",
+       "en": "This is the broom. These are the brooms.",
+       "lv": "Det är kvasten. Det är kvastarna."
+      },
+      {
+       "id": "d.15",
+       "en": "This is the dustpan. These are the dustpans.",
+       "lv": "Det är sopskyffeln. Det är sopskyfflarna."
+      },
+      {
+       "id": "d.16",
+       "en": "This is the bowl. These are the bowls.",
+       "lv": "Det är skålen. Det är skålarna."
+      },
+      {
+       "id": "d.17",
+       "en": "This is the room. These are the rooms.",
+       "lv": "Det är rummet. Det är rummen."
+      },
+      {
+       "id": "d.18",
+       "en": "This is the bank. These are the banks.",
+       "lv": "Det är stranden. Det är stränderna."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Ord",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "sing",
+       "lv": "sjunga",
+       "ipa": "sing"
+      },
+      {
+       "id": "v.2",
+       "en": "sing!",
+       "lv": "sjung!",
+       "ipa": "sing"
+      },
+      {
+       "id": "v.3",
+       "en": "sing!",
+       "lv": "sjung! (till flera)",
+       "ipa": "sing"
+      },
+      {
+       "id": "v.4",
+       "en": "please sing!",
+       "lv": "var snäll och sjung! (artigt)",
+       "ipa": "pli:z sing"
+      },
+      {
+       "id": "v.5",
+       "en": "the song",
+       "lv": "sången",
+       "ipa": "dhe sång"
+      },
+      {
+       "id": "v.6",
+       "en": "you",
+       "lv": "Ni (artigt)",
+       "ipa": "jo:"
+      },
+      {
+       "id": "v.7",
+       "en": "count",
+       "lv": "räkna",
+       "ipa": "kaont"
+      },
+      {
+       "id": "v.8",
+       "en": "Mrs Miller",
+       "lv": "fru Miller",
+       "ipa": "MIsiz MIla"
+      },
+      {
+       "id": "v.9",
+       "en": "open",
+       "lv": "öppna",
+       "ipa": "ÅOpen"
+      },
+      {
+       "id": "v.10",
+       "en": "the window",
+       "lv": "fönstret",
+       "ipa": "dhe WINdåo"
+      },
+      {
+       "id": "v.11",
+       "en": "all",
+       "lv": "alla",
+       "ipa": "å:l"
+      },
+      {
+       "id": "v.12",
+       "en": "the mirror",
+       "lv": "spegeln",
+       "ipa": "dhe MIra"
+      },
+      {
+       "id": "v.13",
+       "en": "the cloth",
+       "lv": "trasan",
+       "ipa": "dhe klåth"
+      },
+      {
+       "id": "v.14",
+       "en": "the spade",
+       "lv": "spaden (att gräva med)",
+       "ipa": "dhe spejd"
+      },
+      {
+       "id": "v.15",
+       "en": "the broom",
+       "lv": "kvasten",
+       "ipa": "dhe bro:m"
+      },
+      {
+       "id": "v.16",
+       "en": "the dustpan",
+       "lv": "sopskyffeln (för damm)",
+       "ipa": "dhe DASTpän"
+      },
+      {
+       "id": "v.17",
+       "en": "the bowl",
+       "lv": "skålen",
+       "ipa": "dhe båol"
+      },
+      {
+       "id": "v.18",
+       "en": "the room",
+       "lv": "rummet",
+       "ipa": "dhe ro:m"
+      },
+      {
+       "id": "v.19",
+       "en": "the bank",
+       "lv": "stranden (vid en flod); samma ord betyder också ”bank”",
+       "ipa": "dhe bänk"
+      },
+      {
+       "id": "v.20",
+       "en": "please",
+       "lv": "tack; snälla",
+       "ipa": "pli:z"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uttal",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "De två bokstäverna oo i orden *broom* (bro:m) och *room* (ro:m) uttalas som ett långt o: som i ”bok”."
+      },
+      {
+       "id": "i.2",
+       "lv": "Bokstäverna ow i orden *window* (WINdåo) och *bowl* (båol) uttalas som åo. I ordet *now* (nao) låter de som ao."
+      },
+      {
+       "id": "i.3",
+       "lv": "Obetonat er och or i slutet av ett längre ord uttalas som ett kort a, och r hörs inte: *Miller* (MIla), *mirror* (MIra)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatik",
+   "groups": [
+    {
+     "title": "1. Imperativ till en person",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Imperativen på engelska är verbets grundform. Den har ingen ändelse, och ordet *you* säger man inte."
+      },
+      {
+       "id": "g1.2",
+       "en": "sing!, count!, open!, answer!",
+       "lv": "sjung!, räkna!, öppna!, svara!"
+      },
+      {
+       "id": "g1.3",
+       "lv": "Det finns nästan inga undantag: även verb som ändras i presens har grundformen i imperativ (*he goes*, men *Go!*)."
+      },
+      {
+       "id": "g1.4",
+       "en": "come!, go!, do!, go out!",
+       "lv": "kom!, gå!, gör!, gå ut!"
+      }
+     ]
+    },
+    {
+     "title": "2. Imperativ till flera personer",
+     "id": "g-vos",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Precis som på svenska är imperativen till flera personer exakt likadan. Vem man talar till förstår man av tilltalet: *Jack, sing!* — Jack, sjung! *Jack and Helen, sing!* — Jack och Helen, sjung!"
+      },
+      {
+       "id": "g2.2",
+       "en": "sing!, count!, open!, answer!, come!, go!",
+       "lv": "sjung!, räkna!, öppna!, svara!, kom!, gå! (till flera)"
+      }
+     ]
+    },
+    {
+     "title": "3. Artig imperativ",
+     "id": "g-usted",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Det finns ingen särskild artighetsform. För att be artigt lägger man till *please* — tack, var snäll. I början av satsen sätter man inget komma efter det, men i slutet står det ett komma före *please*."
+      },
+      {
+       "id": "g3.2",
+       "en": "Please sing! Sing, please!",
+       "lv": "Var snäll och sjung!"
+      },
+      {
+       "id": "g3.3",
+       "en": "Please open the window! Open the window, please!",
+       "lv": "Var snäll och öppna fönstret!"
+      },
+      {
+       "id": "g3.4",
+       "lv": "I tilltal betyder *Mrs* och efternamn ”fru”, *Mr* och efternamn ”herr”: *Mrs Miller* — fru Miller, *Mr Miller* — herr Miller. Före dem står ingen artikel."
+      }
+     ]
+    },
+    {
+     "title": "4. Nekande imperativ: *don't*",
+     "id": "g-dont",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Om man inte får eller inte behöver göra något sätter man *don't* före verbet. Den fullständiga formen är *do not*."
+      },
+      {
+       "id": "g4.2",
+       "en": "Don't sing! Don't open the window!",
+       "lv": "Sjung inte! Öppna inte fönstret!"
+      },
+      {
+       "id": "g4.3",
+       "en": "Please don't go!",
+       "lv": "Snälla, gå inte!"
+      }
+     ]
+    },
+    {
+     "title": "5. *count* — räkna",
+     "id": "g-contar",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "I count",
+       "lv": "jag räknar"
+      },
+      {
+       "id": "g5.2",
+       "en": "you count",
+       "lv": "du räknar"
+      },
+      {
+       "id": "g5.3",
+       "en": "he / she counts",
+       "lv": "han / hon räknar"
+      },
+      {
+       "id": "g5.4",
+       "en": "we count",
+       "lv": "vi räknar"
+      },
+      {
+       "id": "g5.5",
+       "en": "you count",
+       "lv": "ni räknar"
+      },
+      {
+       "id": "g5.6",
+       "en": "they count",
+       "lv": "de räknar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Övning",
+   "intro": "Säg tre imperativer: den vanliga, den nekande och den artiga.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "ask: Ask! / Don't ask! / Please ask!",
+       "lv": "fråga — fråga! / fråga inte! / var snäll och fråga!"
+      },
+      {
+       "id": "u.2",
+       "en": "answer: Answer! / Don't answer! / Please answer!",
+       "lv": "svara — svara! / svara inte! / var snäll och svara!"
+      },
+      {
+       "id": "u.3",
+       "en": "praise: Praise him! / Don't praise him! / Please praise him!",
+       "lv": "berömma — beröm honom! / beröm honom inte! / var snäll och beröm honom!"
+      },
+      {
+       "id": "u.4",
+       "en": "love: Love him! / Don't love him! / Please love him!",
+       "lv": "älska — älska honom! / älska honom inte! / var snäll och älska honom!"
+      },
+      {
+       "id": "u.5",
+       "en": "count: Count! / Don't count! / Please count!",
+       "lv": "räkna — räkna! / räkna inte! / var snäll och räkna!"
+      },
+      {
+       "id": "u.6",
+       "en": "show: Show it! / Don't show it! / Please show it!",
+       "lv": "visa — visa det! / visa det inte! / var snäll och visa det!"
+      },
+      {
+       "id": "u.7",
+       "en": "draw: Draw! / Don't draw! / Please draw!",
+       "lv": "rita — rita! / rita inte! / var snäll och rita!"
+      },
+      {
+       "id": "u.8",
+       "en": "do sums: Do sums! / Don't do sums! / Please do sums!",
+       "lv": "räkna (lösa räkneuppgifter) — räkna! / räkna inte! / var snäll och räkna!"
+      },
+      {
+       "id": "u.9",
+       "en": "work: Work! / Don't work! / Please work!",
+       "lv": "arbeta — arbeta! / arbeta inte! / var snäll och arbeta!"
+      },
+      {
+       "id": "u.10",
+       "en": "come: Come! / Don't come! / Please come!",
+       "lv": "komma — kom! / kom inte! / var snäll och kom!"
+      },
+      {
+       "id": "u.11",
+       "en": "go: Go! / Don't go! / Please go!",
+       "lv": "gå — gå! / gå inte! / var snäll och gå!"
+      },
+      {
+       "id": "u.12",
+       "en": "stand: Stand! / Don't stand! / Please stand!",
+       "lv": "stå — stå! / stå inte! / var snäll och stå!"
+      },
+      {
+       "id": "u.13",
+       "en": "open: Open it! / Don't open it! / Please open it!",
+       "lv": "öppna — öppna det! / öppna det inte! / var snäll och öppna det!"
+      },
+      {
+       "id": "u.14",
+       "en": "sing: Sing! / Don't sing! / Please sing!",
+       "lv": "sjunga — sjung! / sjung inte! / var snäll och sjung!"
+      },
+      {
+       "id": "u.15",
+       "en": "do: Do it! / Don't do it! / Please do it!",
+       "lv": "göra — gör det! / gör det inte! / var snäll och gör det!"
+      },
+      {
+       "id": "u.16",
+       "en": "take: Take it! / Don't take it! / Please take it!",
+       "lv": "ta — ta det! / ta det inte! / var snäll och ta det!"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

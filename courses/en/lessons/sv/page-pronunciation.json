@@ -1,0 +1,663 @@
+{
+ "id": "pagePronunciation",
+ "title": "Uttal: vokaler och betoning",
+ "subtitle": "Korta och långa vokaler; diftonger; den obetonade vokalen; betoning",
+ "intro": "På engelska kan en och samma bokstav uttalas olika. Lär dig därför varje ord tillsammans med uttalet och den betonade stavelsen.",
+ "sections": [
+  {
+   "key": "isie",
+   "title": "Korta vokaler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.0",
+       "lv": "Uttalet inom parentes är ungefärligt och skrivet med svenska bokstäver. Den betonade stavelsen är skriven med stora bokstäver. Tecknet ä är ett öppet ä som i ”lärka”. Kort o läses som i ”ost”, kort å som i ”åtta”. Tecknet z är ett tonande, surrande s. Tecknet sh låter ungefär som rs i ”mars”, zh är samma ljud med röst, tsh låter som slutet av ”match” och dzh är samma ljud med röst. Tecknen th och dh är läspljud med tungspetsen mot de övre framtänderna, utan och med röst. Tecknet w är ett mycket kort o som i ”bok”, gh är ett hårt g som i ”gata”, och k är alltid hårt."
+      },
+      {
+       "id": "v.1",
+       "en": "man",
+       "lv": "mannen",
+       "ipa": "män"
+      },
+      {
+       "id": "v.2",
+       "en": "bed",
+       "lv": "säng",
+       "ipa": "bed"
+      },
+      {
+       "id": "v.3",
+       "en": "sit",
+       "lv": "sitta",
+       "ipa": "sit"
+      },
+      {
+       "id": "v.4",
+       "en": "not",
+       "lv": "inte",
+       "ipa": "nåt"
+      },
+      {
+       "id": "v.5",
+       "en": "clock",
+       "lv": "klocka",
+       "ipa": "klåk"
+      },
+      {
+       "id": "v.6",
+       "en": "but",
+       "lv": "men",
+       "ipa": "bat"
+      },
+      {
+       "id": "v.7",
+       "en": "book",
+       "lv": "boken",
+       "ipa": "bok"
+      },
+      {
+       "id": "v.8",
+       "lv": "I Storbritannien har orden *not* och *clock* ett kort, öppet å."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "garie",
+   "title": "Långa vokaler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "g.0",
+       "lv": "Långa vokaler skriver vi med kolon: a:, ö:, i:, å:, o:. Tecknet o: läses som i ”bok”."
+      },
+      {
+       "id": "g.1",
+       "en": "see",
+       "lv": "se",
+       "ipa": "si:"
+      },
+      {
+       "id": "g.2",
+       "en": "blue",
+       "lv": "blå",
+       "ipa": "blo:"
+      },
+      {
+       "id": "g.3",
+       "en": "car",
+       "lv": "bilen",
+       "ipa": "ka:"
+      },
+      {
+       "id": "g.4",
+       "en": "door",
+       "lv": "dörren",
+       "ipa": "då:"
+      },
+      {
+       "id": "g.5",
+       "en": "girl",
+       "lv": "flickan",
+       "ipa": "ghö:l"
+      },
+      {
+       "id": "g.6",
+       "en": "word",
+       "lv": "ord",
+       "ipa": "wö:d"
+      },
+      {
+       "id": "g.7",
+       "lv": "I Storbritannien uttalas inte r i de här orden, det gör bara vokalen längre. Ljudet ö: i orden *girl* och *word* är inte riktigt ett svenskt ö: tungan ligger mitt i munnen och läpparna är inte rundade."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pari",
+   "title": "Ljudet ändrar betydelsen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "De här orden skiljer sig bara genom vokalen, så uttala dem noggrant."
+      },
+      {
+       "id": "p.1",
+       "en": "ship — sheep",
+       "lv": "skepp — får",
+       "ipa": "ship — shi:p"
+      },
+      {
+       "id": "p.2",
+       "en": "live — leave",
+       "lv": "bo, leva — lämna, ge sig av",
+       "ipa": "liv — li:v"
+      },
+      {
+       "id": "p.3",
+       "en": "full — fool",
+       "lv": "full — dumbom",
+       "ipa": "fol — fo:l"
+      },
+      {
+       "id": "p.4",
+       "en": "man — men",
+       "lv": "mannen — männen",
+       "ipa": "män — men"
+      },
+      {
+       "id": "p.5",
+       "en": "cat — cut",
+       "lv": "katt — skära",
+       "ipa": "kät — kat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "divskani",
+   "title": "Diftonger",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "w.1",
+       "en": "say",
+       "lv": "säga",
+       "ipa": "sej"
+      },
+      {
+       "id": "w.2",
+       "en": "name",
+       "lv": "ord",
+       "ipa": "nejm"
+      },
+      {
+       "id": "w.3",
+       "en": "my",
+       "lv": "min, mitt, mina",
+       "ipa": "maj"
+      },
+      {
+       "id": "w.4",
+       "en": "go",
+       "lv": "gå",
+       "ipa": "gåo"
+      },
+      {
+       "id": "w.5",
+       "en": "now",
+       "lv": "nu",
+       "ipa": "nao"
+      },
+      {
+       "id": "w.6",
+       "en": "boy",
+       "lv": "pojken",
+       "ipa": "båj"
+      },
+      {
+       "id": "w.7",
+       "en": "here",
+       "lv": "här",
+       "ipa": "hia"
+      },
+      {
+       "id": "w.8",
+       "en": "chair",
+       "lv": "stolen",
+       "ipa": "tshäa"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "neuzsverts",
+   "title": "Den obetonade vokalen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "x.0",
+       "lv": "I en obetonad stavelse är vokalen ofta mycket kort och otydlig, vilken bokstav det än är. Inom parentes skriver vi den med e eller a."
+      },
+      {
+       "id": "x.1",
+       "en": "about",
+       "lv": "om; ungefär",
+       "ipa": "eBAOT"
+      },
+      {
+       "id": "x.2",
+       "en": "teacher",
+       "lv": "läraren (man eller kvinna)",
+       "ipa": "TI:tsha"
+      },
+      {
+       "id": "x.3",
+       "en": "banana",
+       "lv": "banan",
+       "ipa": "beNA:na"
+      },
+      {
+       "id": "x.4",
+       "en": "lemon",
+       "lv": "citron",
+       "ipa": "LEmen"
+      },
+      {
+       "id": "x.5",
+       "en": "a cup of tea",
+       "lv": "en kopp te",
+       "ipa": "e kap ev ti:"
+      },
+      {
+       "id": "x.6",
+       "lv": "Även de små orden *a*, *the*, *of*, *to*, *and* uttalas oftast kort och svagt i en sats."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "e",
+   "title": "Det stumma e i slutet av ord",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e.0",
+       "lv": "Bokstaven e i slutet av ett ord uttalas oftast inte. Vokalen före den låter ofta som bokstavens namn i det engelska alfabetet."
+      },
+      {
+       "id": "e.1",
+       "en": "hat — hate",
+       "lv": "hatt — hata",
+       "ipa": "hät — hejt"
+      },
+      {
+       "id": "e.2",
+       "en": "win — wine",
+       "lv": "vinna — vin",
+       "ipa": "win — wajn"
+      },
+      {
+       "id": "e.3",
+       "en": "not — note",
+       "lv": "inte — anteckning",
+       "ipa": "nåt — nåot"
+      },
+      {
+       "id": "e.4",
+       "en": "cut — cute",
+       "lv": "skära — söt, gullig",
+       "ipa": "kat — kjo:t"
+      },
+      {
+       "id": "e.5",
+       "lv": "Det finns undantag: *come* (kam), *have* (häv), *give* (ghiv), *love* (lav)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "burti",
+   "title": "De vanligaste bokstavskombinationerna",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "b.1",
+       "en": "tree, read",
+       "lv": "träd, läsa — ee, ea",
+       "ipa": "tri:, ri:d"
+      },
+      {
+       "id": "b.2",
+       "en": "school, book",
+       "lv": "skola, bok — oo är långt eller kort",
+       "ipa": "sko:l, bok"
+      },
+      {
+       "id": "b.3",
+       "en": "rain, day",
+       "lv": "regn, dag — ai, ay",
+       "ipa": "rejn, dej"
+      },
+      {
+       "id": "b.4",
+       "en": "night, light",
+       "lv": "natt, ljus — igh",
+       "ipa": "najt, lajt"
+      },
+      {
+       "id": "b.5",
+       "en": "house, brown",
+       "lv": "hus, brun — ou, ow",
+       "ipa": "haos, braon"
+      },
+      {
+       "id": "b.6",
+       "en": "snow, boat",
+       "lv": "snö, båt — ow, oa",
+       "ipa": "snåo, båot"
+      },
+      {
+       "id": "b.7",
+       "en": "draw, autumn",
+       "lv": "rita, höst — aw, au",
+       "ipa": "drå:, Å:tem"
+      },
+      {
+       "id": "b.8",
+       "en": "bird, nurse",
+       "lv": "fågel, sjuksköterska — ir, ur",
+       "ipa": "bö:d, nö:s"
+      },
+      {
+       "id": "b.9",
+       "lv": "Även här finns undantag: *bread* (bred) — bröd, *friend* (frend) — vän."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "a",
+   "title": "Bokstaven a i orden *ask*, *bath*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.0",
+       "lv": "I flera vanliga ord säger man i Storbritannien ett långt a, men i USA ett öppet ä."
+      },
+      {
+       "id": "a.1",
+       "en": "ask",
+       "lv": "fråga",
+       "ipa": "a:sk"
+      },
+      {
+       "id": "a.2",
+       "en": "bath",
+       "lv": "bad",
+       "ipa": "ba:th"
+      },
+      {
+       "id": "a.3",
+       "en": "class",
+       "lv": "klass",
+       "ipa": "kla:s"
+      },
+      {
+       "id": "a.4",
+       "en": "dance",
+       "lv": "dansa",
+       "ipa": "da:ns"
+      },
+      {
+       "id": "a.5",
+       "en": "half",
+       "lv": "hälft, halva",
+       "ipa": "ha:f"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "uzsvars",
+   "title": "Var ligger betoningen?",
+   "groups": [
+    {
+     "title": "1. Substantiv och adjektiv med två stavelser",
+     "items": [
+      {
+       "id": "u1.0",
+       "lv": "Betoningen ligger oftast på den första stavelsen."
+      },
+      {
+       "id": "u1.1",
+       "en": "table",
+       "lv": "bordet",
+       "ipa": "TEJbl"
+      },
+      {
+       "id": "u1.2",
+       "en": "garden",
+       "lv": "trädgården",
+       "ipa": "GA:den"
+      },
+      {
+       "id": "u1.3",
+       "en": "happy",
+       "lv": "lycklig",
+       "ipa": "HÄpi"
+      }
+     ]
+    },
+    {
+     "title": "2. Verb med två stavelser",
+     "items": [
+      {
+       "id": "u2.0",
+       "lv": "Betoningen ligger ofta på den andra stavelsen, men inte alltid: *answer* och *listen* har den på den första."
+      },
+      {
+       "id": "u2.1",
+       "en": "begin",
+       "lv": "börja",
+       "ipa": "biGHIN"
+      },
+      {
+       "id": "u2.2",
+       "en": "forget",
+       "lv": "glömma",
+       "ipa": "feGHET"
+      },
+      {
+       "id": "u2.3",
+       "en": "repeat",
+       "lv": "upprepa",
+       "ipa": "riPI:T"
+      }
+     ]
+    },
+    {
+     "title": "3. Ord på -tion och -ic",
+     "items": [
+      {
+       "id": "u3.0",
+       "lv": "Betoningen ligger nästan alltid precis före den här ändelsen."
+      },
+      {
+       "id": "u3.1",
+       "en": "station",
+       "lv": "station",
+       "ipa": "STEJshn"
+      },
+      {
+       "id": "u3.2",
+       "en": "information",
+       "lv": "information",
+       "ipa": "infeMEJshn"
+      },
+      {
+       "id": "u3.3",
+       "en": "music",
+       "lv": "musik",
+       "ipa": "MJO:zik"
+      }
+     ]
+    },
+    {
+     "title": "4. Sammansatta ord",
+     "items": [
+      {
+       "id": "u4.0",
+       "lv": "I substantiv som är sammansatta av två ord ligger betoningen oftast på den första delen."
+      },
+      {
+       "id": "u4.1",
+       "en": "bedroom",
+       "lv": "sovrum",
+       "ipa": "BEDro:m"
+      },
+      {
+       "id": "u4.2",
+       "en": "homework",
+       "lv": "läxa",
+       "ipa": "HÅOMwö:k"
+      }
+     ]
+    },
+    {
+     "title": "5. Betoningen ändrar betydelsen",
+     "items": [
+      {
+       "id": "u5.1",
+       "en": "a present — to present",
+       "lv": "present — presentera, överlämna",
+       "ipa": "e PREznt — to priZENT"
+      },
+      {
+       "id": "u5.2",
+       "en": "a record — to record",
+       "lv": "rekord; inspelning — spela in",
+       "ipa": "e REkå:d — to riKÅ:D"
+      },
+      {
+       "id": "u5.3",
+       "en": "thirteen — thirty",
+       "lv": "tretton — trettio",
+       "ipa": "thö:TI:N — THÖ:ti"
+      },
+      {
+       "id": "u5.4",
+       "lv": "På engelska skriver man inga betoningstecken, och reglerna har undantag. Lär dig betoningen tillsammans med ordet."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gbusa",
+   "title": "I Storbritannien och i USA",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "z.0",
+       "lv": "De viktigaste skillnaderna mellan brittiskt och amerikanskt uttal. Båda är rätt, men välj ett av dem."
+      },
+      {
+       "id": "z.1",
+       "en": "door",
+       "lv": "dörr: i Storbritannien (då:), i USA (då:r)"
+      },
+      {
+       "id": "z.2",
+       "en": "not",
+       "lv": "inte: i Storbritannien (nåt), i USA (na:t)"
+      },
+      {
+       "id": "z.3",
+       "en": "ask",
+       "lv": "fråga: i Storbritannien (a:sk), i USA (äsk)"
+      },
+      {
+       "id": "z.4",
+       "en": "new",
+       "lv": "ny: i Storbritannien (njo:), i USA (no:)"
+      },
+      {
+       "id": "z.5",
+       "en": "water",
+       "lv": "vatten: i Storbritannien (WÅ:ta), i USA (WÅ:der)"
+      },
+      {
+       "id": "z.6",
+       "en": "tomato",
+       "lv": "tomat: i Storbritannien (teMA:tåo), i USA (teMEJdåo)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "lekcijas",
+   "title": "Uttalsanmärkningar till lektion 1 och 2",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "l.1",
+       "lv": "*come* (kam): bokstaven o låter här som ett kort a, det sista e uttalas inte."
+      },
+      {
+       "id": "l.2",
+       "lv": "*go* (gåo), men *do* (do:): en bokstav, två ljud."
+      },
+      {
+       "id": "l.3",
+       "lv": "*goes* (gåoz), men *does* (daz)."
+      },
+      {
+       "id": "l.4",
+       "lv": "*work* (wö:k): or efter w låter ofta som ett långt ö."
+      },
+      {
+       "id": "l.5",
+       "lv": "*ask* (a:sk) och *answer* (A:Nsa): långt a. Bokstaven w i ordet *answer* uttalas inte."
+      },
+      {
+       "id": "l.6",
+       "lv": "*draw* (drå:): aw låter som ett långt å."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kopsavilkums",
+   "title": "Sammanfattning",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s.1",
+       "lv": "Vokalens längd och ljud ändrar betydelsen: *ship* — *sheep*, *man* — *men*."
+      },
+      {
+       "id": "s.2",
+       "lv": "En obetonad vokal uttalas kort och otydligt: *about*, *teacher*."
+      },
+      {
+       "id": "s.3",
+       "lv": "Det stumma e i slutet ändrar vokalen före: *hat* — *hate*."
+      },
+      {
+       "id": "s.4",
+       "lv": "I substantiv ligger betoningen oftare i början, i verb ofta på den andra stavelsen."
+      },
+      {
+       "id": "s.5",
+       "lv": "I Storbritannien uttalas r efter vokal inte, om det inte följs av en annan vokal: *car* (ka:), *door* (då:)."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
