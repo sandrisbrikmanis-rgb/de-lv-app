@@ -1,0 +1,388 @@
+{
+ "id": "pagePronouns",
+ "title": "Vietniekvārdi",
+ "subtitle": "I, you, he …; me, you, him …; my, your, his …",
+ "intro": "Vietniekvārdu formas: kas? (teikuma priekšmets), ko? un kam? (papildinātājs), forma pēc prievārda un piederība.",
+ "sections": [
+  {
+   "key": "kas",
+   "title": "Kas? — teikuma priekšmets",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.1",
+       "en": "I",
+       "lv": "es",
+       "ipa": "ai"
+      },
+      {
+       "id": "n.2",
+       "en": "you",
+       "lv": "tu",
+       "ipa": "jū"
+      },
+      {
+       "id": "n.3",
+       "en": "he",
+       "lv": "viņš",
+       "ipa": "hī"
+      },
+      {
+       "id": "n.4",
+       "en": "she",
+       "lv": "viņa",
+       "ipa": "šī"
+      },
+      {
+       "id": "n.5",
+       "en": "it",
+       "lv": "tas, tā (lieta, dzīvnieks)",
+       "ipa": "it"
+      },
+      {
+       "id": "n.6",
+       "en": "we",
+       "lv": "mēs",
+       "ipa": "wī"
+      },
+      {
+       "id": "n.7",
+       "en": "you",
+       "lv": "jūs; Jūs (pieklājības)",
+       "ipa": "jū"
+      },
+      {
+       "id": "n.8",
+       "en": "they",
+       "lv": "viņi, viņas; tie, tās",
+       "ipa": "dhei"
+      },
+      {
+       "id": "n.9",
+       "lv": "*you* nozīmē gan „tu”, gan „jūs”, gan pieklājīgo „Jūs”. Nozīmi saprot no situācijas."
+      },
+      {
+       "id": "n.10",
+       "lv": "*they* saka par vīriešiem, sievietēm un lietām. Atšķirības starp „viņi” un „viņas” angliski nav."
+      },
+      {
+       "id": "n.11",
+       "lv": "Par lietām saka *it*, nevis *he* vai *she*: *The table is low. It is brown.* — Galds ir zems. Tas ir brūns."
+      },
+      {
+       "id": "n.12",
+       "lv": "*I* vienmēr raksta ar lielo burtu, bet *you* teikuma vidū — ar mazo burtu, arī pieklājīgā uzrunā."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ko",
+   "title": "Ko? — tiešais papildinātājs",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.1",
+       "en": "me",
+       "lv": "mani",
+       "ipa": "mī"
+      },
+      {
+       "id": "a.2",
+       "en": "you",
+       "lv": "tevi",
+       "ipa": "jū"
+      },
+      {
+       "id": "a.3",
+       "en": "him",
+       "lv": "viņu (vīrieti)",
+       "ipa": "him"
+      },
+      {
+       "id": "a.4",
+       "en": "her",
+       "lv": "viņu (sievieti)",
+       "ipa": "hē"
+      },
+      {
+       "id": "a.5",
+       "en": "it",
+       "lv": "to (lietu, dzīvnieku)",
+       "ipa": "it"
+      },
+      {
+       "id": "a.6",
+       "en": "us",
+       "lv": "mūs",
+       "ipa": "as"
+      },
+      {
+       "id": "a.7",
+       "en": "you",
+       "lv": "jūs; Jūs (pieklājības)",
+       "ipa": "jū"
+      },
+      {
+       "id": "a.8",
+       "en": "them",
+       "lv": "viņus, viņas; tos, tās",
+       "ipa": "dhem"
+      },
+      {
+       "id": "a.9",
+       "lv": "*you* un *it* nemainās: tie ir vienādi, kad jautā „kas?” un kad jautā „ko?”."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kam",
+   "title": "Kam? — netiešais papildinātājs",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.0",
+       "lv": "Angliski „ko?” un „kam?” formas ir vienādas. *me* nozīmē gan „mani”, gan „man”."
+      },
+      {
+       "id": "d.1",
+       "en": "me",
+       "lv": "man"
+      },
+      {
+       "id": "d.2",
+       "en": "you",
+       "lv": "tev"
+      },
+      {
+       "id": "d.3",
+       "en": "him",
+       "lv": "viņam"
+      },
+      {
+       "id": "d.4",
+       "en": "her",
+       "lv": "viņai"
+      },
+      {
+       "id": "d.5",
+       "en": "it",
+       "lv": "tam, tai (lietai, dzīvniekam)"
+      },
+      {
+       "id": "d.6",
+       "en": "us",
+       "lv": "mums"
+      },
+      {
+       "id": "d.7",
+       "en": "you",
+       "lv": "jums; Jums (pieklājības)"
+      },
+      {
+       "id": "d.8",
+       "en": "them",
+       "lv": "viņiem, viņām; tiem, tām"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "priev",
+   "title": "Pēc prievārda",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Pēc prievārda (*for*, *with*, *to*, *from* …) lieto tās pašas formas: *me*, *him*, *her*, *us*, *them*."
+      },
+      {
+       "id": "p.1",
+       "en": "for me",
+       "lv": "man, priekš manis"
+      },
+      {
+       "id": "p.2",
+       "en": "for you",
+       "lv": "tev, jums, Jums"
+      },
+      {
+       "id": "p.3",
+       "en": "for him, for her",
+       "lv": "viņam, viņai"
+      },
+      {
+       "id": "p.4",
+       "en": "for us",
+       "lv": "mums"
+      },
+      {
+       "id": "p.5",
+       "en": "for them",
+       "lv": "viņiem, viņām"
+      },
+      {
+       "id": "p.6",
+       "en": "with me, with you",
+       "lv": "ar mani, ar tevi (17. lekcija)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "mans",
+   "title": "Kā? — piederība",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "m.0",
+       "lv": "Šie vārdi stāv pirms lietvārda un nemainās: *my book* — mana grāmata, *my books* — manas grāmatas. Artikulu tad nelieto."
+      },
+      {
+       "id": "m.1",
+       "en": "my",
+       "lv": "mans, mana",
+       "ipa": "mai"
+      },
+      {
+       "id": "m.2",
+       "en": "your",
+       "lv": "tavs, tava; jūsu; Jūsu",
+       "ipa": "jō"
+      },
+      {
+       "id": "m.3",
+       "en": "his",
+       "lv": "viņa (vīrieša)",
+       "ipa": "hiz"
+      },
+      {
+       "id": "m.4",
+       "en": "her",
+       "lv": "viņas",
+       "ipa": "hē"
+      },
+      {
+       "id": "m.5",
+       "en": "its",
+       "lv": "tā, tās (lietas, dzīvnieka)",
+       "ipa": "its"
+      },
+      {
+       "id": "m.6",
+       "en": "our",
+       "lv": "mūsu",
+       "ipa": "aua"
+      },
+      {
+       "id": "m.7",
+       "en": "their",
+       "lv": "viņu",
+       "ipa": "dhea"
+      },
+      {
+       "id": "m.8",
+       "lv": "*her* ir trīs nozīmes: viņu, viņai un viņas. *I see her.* — Es viņu redzu. *I am helping her.* — Es viņai palīdzu. *her book* — viņas grāmata"
+      },
+      {
+       "id": "m.9",
+       "lv": "Nesajauc: *its* — tā, tās; *it's* = *it is* — tas ir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izvele",
+   "title": "Kā izvēlēties formu?",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.1",
+       "en": "I, he, she, we, they",
+       "lv": "kas dara? — teikuma priekšmets, pirms darbības vārda"
+      },
+      {
+       "id": "k.2",
+       "en": "me, him, her, us, them",
+       "lv": "ko? kam? — papildinātājs, aiz darbības vārda vai prievārda"
+      },
+      {
+       "id": "k.3",
+       "en": "my, his, her, our, their",
+       "lv": "kā? — piederība, pirms lietvārda"
+      },
+      {
+       "id": "k.4",
+       "lv": "Teikuma priekšmetu angliski nedrīkst izlaist: *I am singing.* — Es dziedu."
+      },
+      {
+       "id": "k.5",
+       "lv": "Papildinātājs stāv aiz darbības vārda, nevis pirms tā: *I see you.* — Es tevi redzu."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "piemeri",
+   "title": "Piemēri",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e.1",
+       "en": "I see you.",
+       "lv": "Es tevi redzu."
+      },
+      {
+       "id": "e.2",
+       "en": "I see him.",
+       "lv": "Es viņu (vīrieti) redzu."
+      },
+      {
+       "id": "e.3",
+       "en": "I see her.",
+       "lv": "Es viņu (sievieti) redzu."
+      },
+      {
+       "id": "e.4",
+       "en": "I am helping you.",
+       "lv": "Es tev palīdzu."
+      },
+      {
+       "id": "e.5",
+       "en": "I am giving him a book.",
+       "lv": "Es dodu viņam grāmatu."
+      },
+      {
+       "id": "e.6",
+       "en": "We thank you.",
+       "lv": "Mēs jums pateicamies."
+      },
+      {
+       "id": "e.7",
+       "en": "I like soup.",
+       "lv": "Man garšo zupa."
+      },
+      {
+       "id": "e.8",
+       "lv": "Uzmanīgi ar *like*: latviski saka „man garšo”, bet angliski teikuma priekšmets ir *I*, nevis *me*."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

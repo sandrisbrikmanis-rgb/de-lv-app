@@ -1,0 +1,416 @@
+{
+ "id": "pageArticles",
+ "title": "Artikuli",
+ "subtitle": "the, a, an un bez artikula",
+ "intro": "Angļu valodā lietvārdiem nav dzimtes, tāpēc ir tikai viens noteiktais artikuls *the*. Jāiemācās, kad lieto *the*, kad *a* vai *an* un kad artikula nav.",
+ "sections": [
+  {
+   "key": "piemeri",
+   "title": "Artikulu piemēri",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a1.1",
+       "en": "the table",
+       "lv": "galds"
+      },
+      {
+       "id": "a1.2",
+       "en": "the door",
+       "lv": "durvis"
+      },
+      {
+       "id": "a1.3",
+       "en": "the knife",
+       "lv": "nazis"
+      },
+      {
+       "id": "a1.4",
+       "en": "the girl",
+       "lv": "meitene"
+      }
+     ]
+    },
+    {
+     "title": "Artikulu formas",
+     "items": [
+      {
+       "id": "a2.0",
+       "lv": "*the* ir vienāds visiem lietvārdiem, vienskaitlī un daudzskaitlī. *a* un *an* lieto tikai vienskaitlī."
+      },
+      {
+       "id": "a2.1",
+       "en": "the book — the books",
+       "lv": "(tā) grāmata — (tās) grāmatas"
+      },
+      {
+       "id": "a2.2",
+       "en": "the house — the houses",
+       "lv": "(tā) māja — (tās) mājas"
+      },
+      {
+       "id": "a2.3",
+       "en": "a book — books",
+       "lv": "(kāda) grāmata — grāmatas"
+      },
+      {
+       "id": "a2.4",
+       "en": "a house — some houses",
+       "lv": "(kāda) māja — dažas mājas"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "a",
+   "title": "Bieži A vai AN",
+   "intro": "*a* un *an* nozīmē „kāds, viens”. Tos lieto, ja lietu vai cilvēku piemin pirmo reizi vai ja nav svarīgi, kurš tieši tas ir.",
+   "groups": [
+    {
+     "title": "Noteikumi",
+     "items": [
+      {
+       "id": "b1.1",
+       "en": "a book, a dog",
+       "lv": "pirms līdzskaņa: *a*"
+      },
+      {
+       "id": "b1.2",
+       "en": "an apple, an egg",
+       "lv": "pirms patskaņa: *an*"
+      },
+      {
+       "id": "b1.3",
+       "en": "an hour",
+       "lv": "*an*, jo burtu h šeit neizrunā"
+      },
+      {
+       "id": "b1.4",
+       "en": "a university",
+       "lv": "*a*, jo vārds skan ar j sākumā"
+      },
+      {
+       "id": "b1.5",
+       "en": "She is a teacher.",
+       "lv": "Viņa ir skolotāja. Pirms profesijas vajag *a* vai *an*."
+      },
+      {
+       "id": "b1.6",
+       "en": "twice a week",
+       "lv": "divas reizes nedēļā"
+      }
+     ]
+    },
+    {
+     "title": "Piemēri",
+     "items": [
+      {
+       "id": "b2.1",
+       "en": "a man",
+       "lv": "vīrietis"
+      },
+      {
+       "id": "b2.2",
+       "en": "a woman",
+       "lv": "sieviete"
+      },
+      {
+       "id": "b2.3",
+       "en": "a child",
+       "lv": "bērns"
+      },
+      {
+       "id": "b2.4",
+       "en": "an animal",
+       "lv": "dzīvnieks"
+      },
+      {
+       "id": "b2.5",
+       "en": "an old house",
+       "lv": "veca māja"
+      },
+      {
+       "id": "b2.6",
+       "en": "a computer",
+       "lv": "dators"
+      },
+      {
+       "id": "b2.7",
+       "en": "an answer",
+       "lv": "atbilde"
+      },
+      {
+       "id": "b2.8",
+       "en": "a journey",
+       "lv": "ceļojums"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "the",
+   "title": "Bieži THE",
+   "intro": "*the* lieto, ja abi runātāji zina, par ko ir runa.",
+   "groups": [
+    {
+     "title": "Noteikumi",
+     "items": [
+      {
+       "id": "c1.1",
+       "en": "There is a book here. The book is thick.",
+       "lv": "Šeit ir grāmata. Grāmata ir bieza. Pirmo reizi *a*, pēc tam *the*."
+      },
+      {
+       "id": "c1.2",
+       "en": "Close the door!",
+       "lv": "Aizver durvis! Skaidrs, kuras durvis."
+      },
+      {
+       "id": "c1.3",
+       "en": "the sun, the moon",
+       "lv": "saule, mēness — tāds ir tikai viens"
+      },
+      {
+       "id": "c1.4",
+       "en": "the first day",
+       "lv": "pirmā diena — pirms kārtas skaitļa vārdiem"
+      },
+      {
+       "id": "c1.5",
+       "en": "the oldest house",
+       "lv": "visvecākā māja — pirms vispārākās pakāpes"
+      },
+      {
+       "id": "c1.6",
+       "en": "the Thames, the Alps",
+       "lv": "Temza, Alpi — upes un kalnu grēdas"
+      },
+      {
+       "id": "c1.7",
+       "en": "the piano",
+       "lv": "klavieres: *She plays the piano.* — Viņa spēlē klavieres."
+      },
+      {
+       "id": "c1.8",
+       "en": "the United Kingdom, the USA",
+       "lv": "Apvienotā Karaliste, ASV"
+      }
+     ]
+    },
+    {
+     "title": "Piemēri",
+     "items": [
+      {
+       "id": "c2.1",
+       "en": "the father",
+       "lv": "tēvs"
+      },
+      {
+       "id": "c2.2",
+       "en": "the mother",
+       "lv": "māte"
+      },
+      {
+       "id": "c2.3",
+       "en": "the city",
+       "lv": "pilsēta"
+      },
+      {
+       "id": "c2.4",
+       "en": "the song",
+       "lv": "dziesma"
+      },
+      {
+       "id": "c2.5",
+       "en": "the weather",
+       "lv": "laiks (laikapstākļi)"
+      },
+      {
+       "id": "c2.6",
+       "en": "the window",
+       "lv": "logs"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "bez",
+   "title": "Bez artikula",
+   "intro": "Dažreiz pirms lietvārda nav nekāda artikula.",
+   "groups": [
+    {
+     "title": "Noteikumi",
+     "items": [
+      {
+       "id": "d1.1",
+       "en": "I like books.",
+       "lv": "Man patīk grāmatas. Daudzskaitlis, runa ir par grāmatām vispār."
+      },
+      {
+       "id": "d1.2",
+       "en": "I like milk.",
+       "lv": "Man garšo piens. Vielas nevar skaitīt, tāpēc nav *a*."
+      },
+      {
+       "id": "d1.3",
+       "en": "Anna, London, Latvia",
+       "lv": "cilvēku, pilsētu un lielākās daļas valstu nosaukumi"
+      },
+      {
+       "id": "d1.4",
+       "en": "on Monday, in August",
+       "lv": "pirmdien, augustā"
+      },
+      {
+       "id": "d1.5",
+       "en": "at home, by bus",
+       "lv": "mājās, ar autobusu"
+      },
+      {
+       "id": "d1.6",
+       "en": "go to school, go to bed",
+       "lv": "iet uz skolu, iet gulēt"
+      },
+      {
+       "id": "d1.7",
+       "en": "my book, Anna's book",
+       "lv": "mana grāmata, Annas grāmata. Pēc *my*, *your* un vārda ar *'s* artikula nav."
+      }
+     ]
+    },
+    {
+     "title": "Piemēri",
+     "items": [
+      {
+       "id": "d2.1",
+       "en": "parents",
+       "lv": "vecāki (tēvs un māte)"
+      },
+      {
+       "id": "d2.2",
+       "en": "children",
+       "lv": "bērni"
+      },
+      {
+       "id": "d2.3",
+       "en": "water",
+       "lv": "ūdens"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Kā izrunā artikulus?",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e1.1",
+       "en": "the book",
+       "lv": "grāmata",
+       "ipa": "dhe buk"
+      },
+      {
+       "id": "e1.2",
+       "en": "the apple",
+       "lv": "ābols",
+       "ipa": "dhī äpl"
+      },
+      {
+       "id": "e1.3",
+       "lv": "Pirms patskaņa *the* izrunā (dhī), pirms līdzskaņa — (dhe). Skaņai dh mēles galu pieliek pie augšzobiem."
+      },
+      {
+       "id": "e1.4",
+       "en": "a book",
+       "lv": "grāmata",
+       "ipa": "e buk"
+      },
+      {
+       "id": "e1.5",
+       "en": "an apple",
+       "lv": "ābols",
+       "ipa": "en äpl"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "iznemumi",
+   "title": "Svarīgi izņēmumi / jāiemācās kopā",
+   "intro": "Šīs frāzes vislabāk iemācīties kopā ar artikulu vai bez tā.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "f1.1",
+       "en": "in the morning",
+       "lv": "no rīta"
+      },
+      {
+       "id": "f1.2",
+       "en": "in the evening",
+       "lv": "vakarā"
+      },
+      {
+       "id": "f1.3",
+       "en": "at night",
+       "lv": "naktī"
+      },
+      {
+       "id": "f1.4",
+       "en": "have breakfast",
+       "lv": "brokastot"
+      },
+      {
+       "id": "f1.5",
+       "en": "have a cold",
+       "lv": "būt saaukstējies"
+      },
+      {
+       "id": "f1.6",
+       "en": "go to the cinema",
+       "lv": "iet uz kino"
+      },
+      {
+       "id": "f1.7",
+       "en": "go to work",
+       "lv": "iet uz darbu"
+      },
+      {
+       "id": "f1.8",
+       "en": "listen to the radio",
+       "lv": "klausīties radio"
+      },
+      {
+       "id": "f1.9",
+       "en": "watch television",
+       "lv": "skatīties televizoru"
+      },
+      {
+       "id": "f1.10",
+       "en": "in hospital",
+       "lv": "slimnīcā (kā pacients)"
+      },
+      {
+       "id": "f1.11",
+       "en": "What a day!",
+       "lv": "Kas par dienu!"
+      },
+      {
+       "id": "f1.12",
+       "lv": "Lietvārdu dzimtes mācīties nevajag. Par cilvēkiem saka *he* vai *she*, par lietām — *it*."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

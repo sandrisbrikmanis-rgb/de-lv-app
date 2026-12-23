@@ -1,0 +1,1022 @@
+{
+ "id": "lesson13",
+ "title": "Lekcija 13",
+ "subtitle": "The body — ķermeņa daļas, vingrošana, every / each / both un daudzskaitlis",
+ "intro": "Trīspadsmitā lekcija: ķermenis, ķermeņa daļas, vingrošana, every, each un both, daudzskaitlis.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Teksts / Lasīšana",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "A person has a head, a neck, a torso, two arms, two hands, two legs and two feet.",
+       "lv": "Cilvēkam ir galva, kakls, rumpis, divas rokas, divas plaukstas, divas kājas un divas pēdas."
+      },
+      {
+       "id": "d.2",
+       "en": "What is the head like? The head is round.",
+       "lv": "Kāda ir galva? Galva ir apaļa."
+      },
+      {
+       "id": "d.3",
+       "en": "The neck is short.",
+       "lv": "Kakls ir īss."
+      },
+      {
+       "id": "d.4",
+       "en": "The torso is long.",
+       "lv": "Rumpis ir garš."
+      },
+      {
+       "id": "d.5",
+       "en": "The arm is long too.",
+       "lv": "Roka arī ir gara."
+      },
+      {
+       "id": "d.6",
+       "en": "The hand is small.",
+       "lv": "Plauksta ir maza."
+      },
+      {
+       "id": "d.7",
+       "en": "The leg is thick.",
+       "lv": "Kāja ir resna."
+      },
+      {
+       "id": "d.8",
+       "en": "The foot is thin.",
+       "lv": "Pēda ir tieva."
+      },
+      {
+       "id": "d.9",
+       "en": "The chest is in front, but the back is behind.",
+       "lv": "Krūtis ir priekšā, bet mugura ir aizmugurē."
+      },
+      {
+       "id": "d.10",
+       "en": "Each hand has five fingers.",
+       "lv": "Katrai plaukstai ir pieci pirksti."
+      },
+      {
+       "id": "d.11",
+       "en": "Both hands together have ten fingers.",
+       "lv": "Abām plaukstām kopā ir desmit pirkstu."
+      },
+      {
+       "id": "d.12",
+       "en": "Each foot has five toes.",
+       "lv": "Katrai pēdai ir pieci pirksti."
+      },
+      {
+       "id": "d.13",
+       "en": "Both feet together have ten toes.",
+       "lv": "Abām pēdām kopā ir desmit pirkstu."
+      },
+      {
+       "id": "d.14",
+       "en": "Every finger and every toe has a nail.",
+       "lv": "Katram rokas un kājas pirkstam ir nags."
+      },
+      {
+       "id": "d.15",
+       "en": "I often cut and clean my nails.",
+       "lv": "Es bieži apgriežu un tīru nagus."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Vārdiņi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "the body",
+       "lv": "ķermenis",
+       "ipa": "dhe BODi"
+      },
+      {
+       "id": "v.2",
+       "en": "the person",
+       "lv": "cilvēks",
+       "ipa": "dhe PĒsen"
+      },
+      {
+       "id": "v.3",
+       "en": "the head",
+       "lv": "galva",
+       "ipa": "dhe hed"
+      },
+      {
+       "id": "v.4",
+       "en": "the neck",
+       "lv": "kakls",
+       "ipa": "dhe nek"
+      },
+      {
+       "id": "v.5",
+       "en": "the torso",
+       "lv": "rumpis",
+       "ipa": "dhe TŌsou"
+      },
+      {
+       "id": "v.6",
+       "en": "the arm",
+       "lv": "roka",
+       "ipa": "dhī ām"
+      },
+      {
+       "id": "v.7",
+       "en": "the hand, the hands",
+       "lv": "plauksta, plaukstas",
+       "ipa": "dhe händ, dhe händz"
+      },
+      {
+       "id": "v.8",
+       "en": "the leg, the legs",
+       "lv": "kāja, kājas",
+       "ipa": "dhe leg, dhe legz"
+      },
+      {
+       "id": "v.9",
+       "en": "the foot, the feet",
+       "lv": "pēda, pēdas",
+       "ipa": "dhe fut, dhe fīt"
+      },
+      {
+       "id": "v.10",
+       "en": "round",
+       "lv": "apaļš",
+       "ipa": "raund"
+      },
+      {
+       "id": "v.11",
+       "en": "long",
+       "lv": "garš",
+       "ipa": "long"
+      },
+      {
+       "id": "v.12",
+       "en": "short",
+       "lv": "īss",
+       "ipa": "šōt"
+      },
+      {
+       "id": "v.13",
+       "en": "thick",
+       "lv": "resns, biezs",
+       "ipa": "thik"
+      },
+      {
+       "id": "v.14",
+       "en": "thin",
+       "lv": "tievs, plāns",
+       "ipa": "thin"
+      },
+      {
+       "id": "v.15",
+       "en": "the chest",
+       "lv": "krūtis",
+       "ipa": "dhe čest"
+      },
+      {
+       "id": "v.16",
+       "en": "in front",
+       "lv": "priekšā",
+       "ipa": "in frant"
+      },
+      {
+       "id": "v.17",
+       "en": "the back",
+       "lv": "mugura",
+       "ipa": "dhe bäk"
+      },
+      {
+       "id": "v.18",
+       "en": "behind",
+       "lv": "aizmugurē",
+       "ipa": "biHAIND"
+      },
+      {
+       "id": "v.19",
+       "en": "where?",
+       "lv": "kur?",
+       "ipa": "wea"
+      },
+      {
+       "id": "v.20",
+       "en": "every, each",
+       "lv": "katrs, katra",
+       "ipa": "EVri, īč"
+      },
+      {
+       "id": "v.21",
+       "en": "the finger",
+       "lv": "pirksts",
+       "ipa": "dhe FINGga"
+      },
+      {
+       "id": "v.22",
+       "en": "the toe",
+       "lv": "kājas pirksts",
+       "ipa": "dhe tou"
+      },
+      {
+       "id": "v.23",
+       "en": "both",
+       "lv": "abi",
+       "ipa": "bouth"
+      },
+      {
+       "id": "v.24",
+       "en": "the nail, the nails",
+       "lv": "nags, nagi",
+       "ipa": "dhe neil, dhe neilz"
+      },
+      {
+       "id": "v.25",
+       "en": "cut",
+       "lv": "griezt, apgriezt",
+       "ipa": "kat"
+      },
+      {
+       "id": "v.26",
+       "en": "clean",
+       "lv": "tīrīt",
+       "ipa": "klīn"
+      },
+      {
+       "id": "v.27",
+       "en": "do exercises",
+       "lv": "vingrot",
+       "ipa": "dū EKsesaiziz"
+      },
+      {
+       "id": "v.28",
+       "en": "raise",
+       "lv": "celt",
+       "ipa": "reiz"
+      },
+      {
+       "id": "v.29",
+       "en": "take a step",
+       "lv": "spert soli",
+       "ipa": "teik e step"
+      },
+      {
+       "id": "v.30",
+       "en": "the step",
+       "lv": "solis",
+       "ipa": "dhe step"
+      },
+      {
+       "id": "v.31",
+       "en": "stay",
+       "lv": "palikt",
+       "ipa": "stei"
+      },
+      {
+       "id": "v.32",
+       "en": "turn round",
+       "lv": "apgriezties",
+       "ipa": "tēn raund"
+      },
+      {
+       "id": "v.33",
+       "en": "stretch out",
+       "lv": "izstiept",
+       "ipa": "streč aut"
+      },
+      {
+       "id": "v.34",
+       "en": "lower",
+       "lv": "nolaist",
+       "ipa": "LOUa"
+      },
+      {
+       "id": "v.35",
+       "en": "turn",
+       "lv": "griezt, pagriezt",
+       "ipa": "tēn"
+      },
+      {
+       "id": "v.36",
+       "en": "to the left",
+       "lv": "pa kreisi",
+       "ipa": "tu dhe left"
+      },
+      {
+       "id": "v.37",
+       "en": "to the right",
+       "lv": "pa labi",
+       "ipa": "tu dhe rait"
+      },
+      {
+       "id": "v.38",
+       "en": "hold",
+       "lv": "turēt",
+       "ipa": "hould"
+      },
+      {
+       "id": "v.39",
+       "en": "straight",
+       "lv": "taisns",
+       "ipa": "streit"
+      },
+      {
+       "id": "v.40",
+       "en": "breathe",
+       "lv": "elpot",
+       "ipa": "brīdh"
+      },
+      {
+       "id": "v.41",
+       "en": "deeply",
+       "lv": "dziļi",
+       "ipa": "DĪPli"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izruna",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Burtus th izrunā divējādi. Vārdos *thick* (thik), *thin* (thin) un *both* (bouth) skaņa ir bez balss, bet vārdā *breathe* (brīdh) — ar balsi."
+      },
+      {
+       "id": "i.2",
+       "lv": "Burtus ea bieži izrunā kā garu ī: *clean* (klīn), *each* (īč), *breathe* (brīdh). Bet *head* skan ar īsu e: (hed)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Burtus oo vārdā *foot* izrunā kā īsu u: (fut). Daudzskaitlī ir garš ī: *feet* (fīt)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Burtus gh neizrunā: *right* (rait), *straight* (streit)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "Darbības vārdi no divām daļām",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Dažiem darbības vārdiem ir otra daļa, piemēram, *out*, *up*, *down*. To nedrīkst izlaist, jo tā maina nozīmi. Personas galotni -s pieliek pirmajai daļai."
+      },
+      {
+       "id": "g1.2",
+       "en": "stretch out — I stretch out, he stretches out",
+       "lv": "izstiept — es izstiepju, viņš izstiepj"
+      },
+      {
+       "id": "g1.3",
+       "en": "stand up — I stand up, he stands up",
+       "lv": "piecelties — es pieceļos, viņš pieceļas"
+      },
+      {
+       "id": "g1.4",
+       "en": "sit down — I sit down, he sits down",
+       "lv": "apsēsties — es apsēžos, viņš apsēžas"
+      },
+      {
+       "id": "g1.5",
+       "lv": "Aiz ch galotne ir -es: *stretch* → *stretches*."
+      }
+     ]
+    },
+    {
+     "title": "*turn round* — apgriezties",
+     "id": "g-turn",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Latviski „apgriezties” ir atgriezenisks darbības vārds. Angliski nekāds „sevi” nav vajadzīgs."
+      },
+      {
+       "id": "g2.1",
+       "en": "I turn round",
+       "lv": "es apgriežos"
+      },
+      {
+       "id": "g2.2",
+       "en": "you turn round",
+       "lv": "tu apgriezies"
+      },
+      {
+       "id": "g2.3",
+       "en": "he / she turns round",
+       "lv": "viņš / viņa apgriežas"
+      },
+      {
+       "id": "g2.4",
+       "en": "we turn round",
+       "lv": "mēs apgriežamies"
+      },
+      {
+       "id": "g2.5",
+       "en": "you turn round",
+       "lv": "jūs apgriežaties"
+      },
+      {
+       "id": "g2.6",
+       "en": "they turn round",
+       "lv": "viņi / viņas apgriežas"
+      }
+     ]
+    },
+    {
+     "title": "Pavēle ar *turn round*",
+     "id": "g-pav1",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "Turn round!",
+       "lv": "Apgriezies!"
+      },
+      {
+       "id": "g3.2",
+       "en": "Turn round!",
+       "lv": "Apgriezieties! (draugiem)"
+      },
+      {
+       "id": "g3.3",
+       "en": "Mrs Miller, please turn round!",
+       "lv": "Millera kundze, lūdzu, apgriezieties!"
+      }
+     ]
+    },
+    {
+     "title": "*breathe* — elpot",
+     "id": "g-breathe",
+     "items": [
+      {
+       "id": "g4.1",
+       "en": "I breathe",
+       "lv": "es elpoju"
+      },
+      {
+       "id": "g4.2",
+       "en": "you breathe",
+       "lv": "tu elpo"
+      },
+      {
+       "id": "g4.3",
+       "en": "he / she breathes",
+       "lv": "viņš / viņa elpo"
+      },
+      {
+       "id": "g4.4",
+       "en": "we breathe",
+       "lv": "mēs elpojam"
+      },
+      {
+       "id": "g4.5",
+       "en": "you breathe",
+       "lv": "jūs elpojat"
+      },
+      {
+       "id": "g4.6",
+       "en": "they breathe",
+       "lv": "viņi / viņas elpo"
+      }
+     ]
+    },
+    {
+     "title": "Pavēle ar *breathe*",
+     "id": "g-pav2",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "Paul, breathe deeply!",
+       "lv": "Pol, elpo dziļi!"
+      },
+      {
+       "id": "g5.2",
+       "en": "Paul and Frank, breathe deeply!",
+       "lv": "Pol un Frenk, elpojiet dziļi!"
+      },
+      {
+       "id": "g5.3",
+       "en": "Mrs Miller, please breathe deeply!",
+       "lv": "Millera kundze, lūdzu, elpojiet dziļi!"
+      }
+     ]
+    },
+    {
+     "title": "Ķermeņa daļas ar *my*, *your*, *his*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Latviski sakām „es paceļu roku”. Angliski parasti pasaka arī, kura roka tā ir: *my* — mana, *your* — tava, jūsu, *his* — viņa, *her* — viņas, *our* — mūsu, *their* — viņu."
+      },
+      {
+       "id": "g6.2",
+       "en": "I raise my hand.",
+       "lv": "Es paceļu roku."
+      },
+      {
+       "id": "g6.3",
+       "en": "He raises his hand.",
+       "lv": "Viņš paceļ roku."
+      },
+      {
+       "id": "g6.4",
+       "en": "We cut our nails.",
+       "lv": "Mēs apgriežam nagus."
+      }
+     ]
+    },
+    {
+     "title": "*every*, *each* un *both*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*every* un *each* nozīmē „katrs”. Pēc tiem lietvārds ir vienskaitlī. *each* saka, ja domā par katru atsevišķi vai ja ir tikai divi; *every* — par visiem lielākā grupā."
+      },
+      {
+       "id": "g7.2",
+       "en": "every finger, each hand, each foot",
+       "lv": "katrs pirksts, katra plauksta, katra pēda"
+      },
+      {
+       "id": "g7.3",
+       "lv": "*both* nozīmē „abi”. Pēc tā lietvārds ir daudzskaitlī: *both hands* — abas plaukstas."
+      },
+      {
+       "id": "g7.4",
+       "lv": "„Visi” ir *all*: *all the fingers* — visi pirksti."
+      }
+     ]
+    },
+    {
+     "title": "Daudzskaitlis ar -s",
+     "items": [
+      {
+       "id": "g8.1",
+       "en": "the arm — the arms",
+       "lv": "roka — rokas"
+      },
+      {
+       "id": "g8.2",
+       "en": "the hand — the hands",
+       "lv": "plauksta — plaukstas"
+      },
+      {
+       "id": "g8.3",
+       "en": "the leg — the legs",
+       "lv": "kāja — kājas"
+      },
+      {
+       "id": "g8.4",
+       "en": "the toe — the toes",
+       "lv": "kājas pirksts — kāju pirksti"
+      }
+     ]
+    },
+    {
+     "title": "Neregulārs daudzskaitlis",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Dažiem vārdiem -s nepieliek, bet mainās pats vārds. Tie jāiemācās."
+      },
+      {
+       "id": "g9.2",
+       "en": "the foot — the feet",
+       "lv": "pēda — pēdas"
+      },
+      {
+       "id": "g9.3",
+       "en": "the tooth — the teeth",
+       "lv": "zobs — zobi"
+      },
+      {
+       "id": "g9.4",
+       "en": "the man — the men",
+       "lv": "vīrietis — vīrieši"
+      },
+      {
+       "id": "g9.5",
+       "en": "the woman — the women",
+       "lv": "sieviete — sievietes"
+      },
+      {
+       "id": "g9.6",
+       "en": "the child — the children",
+       "lv": "bērns — bērni"
+      }
+     ]
+    },
+    {
+     "title": "Viens vārds vīrietim un sievietei",
+     "items": [
+      {
+       "id": "g10.1",
+       "lv": "Angliski skolotājs un skolotāja ir viens un tas pats vārds. Arī daudzskaitlis ir viens."
+      },
+      {
+       "id": "g10.2",
+       "en": "the teacher — the teachers",
+       "lv": "skolotājs, skolotāja — skolotāji, skolotājas"
+      },
+      {
+       "id": "g10.3",
+       "en": "the pupil — the pupils",
+       "lv": "skolnieks, skolniece — skolnieki, skolnieces"
+      },
+      {
+       "id": "g10.4",
+       "en": "the worker — the workers",
+       "lv": "strādnieks, strādniece — strādnieki, strādnieces"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Vingrinājums",
+   "intro": "Pārveido teikumu: es → viņš → mēs. Mainās arī *my* → *his* → *our*.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "I raise my legs. → He raises his legs. → We raise our legs.",
+       "lv": "es → viņš → mēs"
+      },
+      {
+       "id": "u.2",
+       "en": "I raise my arms. → He raises his arms. → We raise our arms.",
+       "lv": "es → viņš → mēs"
+      },
+      {
+       "id": "u.3",
+       "en": "I take two steps. → He takes two steps. → We take two steps.",
+       "lv": "es → viņš → mēs"
+      },
+      {
+       "id": "u.4",
+       "en": "I stay standing. → He stays standing. → We stay standing.",
+       "lv": "es → viņš → mēs"
+      },
+      {
+       "id": "u.5",
+       "en": "I turn round. → He turns round. → We turn round.",
+       "lv": "es → viņš → mēs"
+      },
+      {
+       "id": "u.6",
+       "en": "I stretch out one arm. → He stretches out one arm. → We stretch out one arm.",
+       "lv": "es → viņš → mēs"
+      },
+      {
+       "id": "u.7",
+       "en": "I stretch out both arms. → He stretches out both arms. → We stretch out both arms.",
+       "lv": "es → viņš → mēs"
+      },
+      {
+       "id": "u.8",
+       "en": "I lower both arms. → He lowers both arms. → We lower both arms.",
+       "lv": "es → viņš → mēs"
+      },
+      {
+       "id": "u.9",
+       "en": "I turn my head to the left. → He turns his head to the left. → We turn our heads to the left.",
+       "lv": "es → viņš → mēs"
+      },
+      {
+       "id": "u.10",
+       "en": "I turn my head to the right. → He turns his head to the right. → We turn our heads to the right.",
+       "lv": "es → viņš → mēs"
+      },
+      {
+       "id": "u.11",
+       "en": "I hold my head straight. → He holds his head straight. → We hold our heads straight.",
+       "lv": "es → viņš → mēs"
+      },
+      {
+       "id": "u.12",
+       "en": "I breathe deeply. → He breathes deeply. → We breathe deeply.",
+       "lv": "es → viņš → mēs"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Pārtulko",
+   "intro": "Pasaki angliski. Kartītē pēc tam redzama atbilde.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Cik cilvēkam ir roku?",
+       "en": "How many arms does a person have?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Cik tev ir kāju?",
+       "en": "How many legs do you have?",
+       "also": [
+        "How many legs have you got?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kāda ir galva?",
+       "en": "What is the head like?",
+       "also": [
+        "What's the head like?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Kāds ir rumpis?",
+       "en": "What is the torso like?",
+       "also": [
+        "What's the torso like?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Kāda ir roka?",
+       "en": "What is the arm like?",
+       "also": [
+        "What's the arm like?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Kāda ir kāja?",
+       "en": "What is the leg like?",
+       "also": [
+        "What's the leg like?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Roka ir maza, bet kāja ir liela.",
+       "en": "The arm is small, but the leg is big."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Kur ir krūtis?",
+       "en": "Where is the chest?",
+       "also": [
+        "Where's the chest?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Kur ir mugura?",
+       "en": "Where is the back?",
+       "also": [
+        "Where's the back?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Krūtis ir priekšā, mugura ir aizmugurē.",
+       "en": "The chest is in front; the back is behind."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Cik pirkstu ir plaukstai?",
+       "en": "How many fingers does the hand have?",
+       "also": [
+        "How many fingers does a hand have?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Plaukstai ir pieci pirksti.",
+       "en": "The hand has five fingers.",
+       "also": [
+        "A hand has five fingers."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Cik pirkstu ir divām plaukstām?",
+       "en": "How many fingers do two hands have?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Divām plaukstām ir desmit pirkstu.",
+       "en": "Two hands have ten fingers."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Kas ir pirkstam?",
+       "en": "What does the finger have?",
+       "also": [
+        "What does a finger have?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Pirkstam ir nags.",
+       "en": "The finger has a nail.",
+       "also": [
+        "A finger has a nail."
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Ko tu dari?",
+       "en": "What are you doing?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Es apgriežu un tīru nagus.",
+       "en": "I am cutting and cleaning my nails.",
+       "also": [
+        "I'm cutting and cleaning my nails."
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Ko Pols dara?",
+       "en": "What is Paul doing?",
+       "also": [
+        "What's Paul doing?"
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Viņš vingro.",
+       "en": "He is doing exercises.",
+       "also": [
+        "He's doing exercises.",
+        "He is exercising."
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Kā viņi vingro?",
+       "en": "How are they doing their exercises?",
+       "also": [
+        "How are they doing exercises?",
+        "How are they exercising?"
+       ]
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Viņi ceļ kājas un rokas.",
+       "en": "They are raising their legs and arms.",
+       "also": [
+        "They're raising their legs and arms.",
+        "They are raising their legs and their arms."
+       ]
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Viņi izstiepj abas rokas.",
+       "en": "They are stretching out both arms.",
+       "also": [
+        "They're stretching out both arms."
+       ]
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Viņi nolaiž abas rokas.",
+       "en": "They are lowering both arms.",
+       "also": [
+        "They're lowering both arms."
+       ]
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "Viņi pagriež galvu pa labi.",
+       "en": "They are turning their heads to the right.",
+       "also": [
+        "They're turning their heads to the right."
+       ]
+      },
+      {
+       "id": "t.26",
+       "type": "translate",
+       "lv": "Kas elpo dziļi?",
+       "en": "Who is breathing deeply?",
+       "also": [
+        "Who's breathing deeply?"
+       ]
+      },
+      {
+       "id": "t.27",
+       "type": "translate",
+       "lv": "Pīters un Anna elpo dziļi.",
+       "en": "Peter and Anna are breathing deeply."
+      },
+      {
+       "id": "t.28",
+       "type": "translate",
+       "lv": "Vai Roberts arī vingro?",
+       "en": "Is Robert doing exercises too?",
+       "also": [
+        "Is Robert also doing exercises?",
+        "Is Robert exercising too?"
+       ]
+      },
+      {
+       "id": "t.29",
+       "type": "translate",
+       "lv": "Nē, Roberts un Džons nevingro.",
+       "en": "No, Robert and John are not doing exercises.",
+       "also": [
+        "No, Robert and John aren't doing exercises.",
+        "No, Robert and John are not exercising."
+       ]
+      },
+      {
+       "id": "t.30",
+       "type": "translate",
+       "lv": "Robert, vingro!",
+       "en": "Robert, do your exercises!",
+       "also": [
+        "Robert, do exercises!",
+        "Robert, exercise!"
+       ]
+      },
+      {
+       "id": "t.31",
+       "type": "translate",
+       "lv": "Robert un Džon, vingrojiet!",
+       "en": "Robert and John, do your exercises!",
+       "also": [
+        "Robert and John, do exercises!",
+        "Robert and John, exercise!"
+       ]
+      },
+      {
+       "id": "t.32",
+       "type": "translate",
+       "lv": "Millera kundze, vingrojiet!",
+       "en": "Mrs Miller, do your exercises!",
+       "also": [
+        "Mrs Miller, please do your exercises!",
+        "Mrs Miller, do exercises!"
+       ]
+      },
+      {
+       "id": "t.33",
+       "type": "translate",
+       "lv": "Pasperiet divus soļus un tad palieciet stāvam!",
+       "en": "Take two steps and then stay standing!",
+       "also": [
+        "Take two steps and then stand still!"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

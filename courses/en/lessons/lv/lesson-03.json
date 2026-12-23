@@ -1,0 +1,589 @@
+{
+ "id": "lesson3",
+ "title": "Lekcija 3",
+ "subtitle": "Dialogi, vārdi, izruna, gramatika un pārtulko",
+ "intro": "Trešā lekcija: dialogi, vārdi, izruna, gramatika un pārtulkošana.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogi / teikumi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Who is doing sums and drawing? We are doing sums and drawing.",
+       "lv": "Kas rēķina un zīmē? Mēs rēķinām un zīmējam."
+      },
+      {
+       "id": "d.2",
+       "en": "Who is coming? Paul and Anna are coming.",
+       "lv": "Kas nāk? Pols un Anna nāk."
+      },
+      {
+       "id": "d.3",
+       "en": "What is here? There is a table here.",
+       "lv": "Kas šeit stāv? Šeit stāv galds."
+      },
+      {
+       "id": "d.4",
+       "en": "What is there? There is a bench there.",
+       "lv": "Kas tur stāv? Tur stāv sols."
+      },
+      {
+       "id": "d.5",
+       "en": "What is here? There is a book here.",
+       "lv": "Kas šeit atrodas? Šeit atrodas grāmata."
+      },
+      {
+       "id": "d.6",
+       "en": "What is there? There is an exercise book there.",
+       "lv": "Kas tur atrodas? Tur atrodas burtnīca."
+      },
+      {
+       "id": "d.7",
+       "en": "What is hanging here? A picture is hanging here.",
+       "lv": "Kas šeit karājas? Šeit karājas bilde."
+      },
+      {
+       "id": "d.8",
+       "en": "What is hanging there? A board is hanging there.",
+       "lv": "Kas tur karājas? Tur karājas tāfele."
+      },
+      {
+       "id": "d.9",
+       "en": "What is the book like? The book is thick.",
+       "lv": "Kāda ir grāmata? Grāmata ir bieza."
+      },
+      {
+       "id": "d.10",
+       "en": "What is the exercise book like? The exercise book is thin.",
+       "lv": "Kāda ir burtnīca? Burtnīca ir plāna."
+      },
+      {
+       "id": "d.11",
+       "en": "What is the bench like? The bench is low.",
+       "lv": "Kāds ir sols? Sols ir zems."
+      },
+      {
+       "id": "d.12",
+       "en": "What is the table like? The table is high.",
+       "lv": "Kāds ir galds? Galds ir augsts."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Vārdi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "who",
+       "lv": "kas (par cilvēku)",
+       "ipa": "hū"
+      },
+      {
+       "id": "v.2",
+       "en": "what",
+       "lv": "kas, ko (par lietu)",
+       "ipa": "wot"
+      },
+      {
+       "id": "v.3",
+       "en": "here",
+       "lv": "šeit",
+       "ipa": "hia"
+      },
+      {
+       "id": "v.4",
+       "en": "there",
+       "lv": "tur",
+       "ipa": "dhea"
+      },
+      {
+       "id": "v.5",
+       "en": "the table",
+       "lv": "galds",
+       "ipa": "dhe TEIbl"
+      },
+      {
+       "id": "v.6",
+       "en": "a table",
+       "lv": "galds",
+       "ipa": "e TEIbl"
+      },
+      {
+       "id": "v.7",
+       "en": "the bench",
+       "lv": "sols",
+       "ipa": "dhe benč"
+      },
+      {
+       "id": "v.8",
+       "en": "a bench",
+       "lv": "sols",
+       "ipa": "e benč"
+      },
+      {
+       "id": "v.9",
+       "en": "there is",
+       "lv": "ir, atrodas",
+       "ipa": "dhear iz"
+      },
+      {
+       "id": "v.10",
+       "en": "is there a book here?",
+       "lv": "vai šeit ir / atrodas grāmata?",
+       "ipa": "iz dhear e buk hia"
+      },
+      {
+       "id": "v.11",
+       "en": "the book",
+       "lv": "grāmata",
+       "ipa": "dhe buk"
+      },
+      {
+       "id": "v.12",
+       "en": "a book",
+       "lv": "grāmata",
+       "ipa": "e buk"
+      },
+      {
+       "id": "v.13",
+       "en": "hang",
+       "lv": "karāties",
+       "ipa": "häng"
+      },
+      {
+       "id": "v.14",
+       "en": "hangs",
+       "lv": "karājas",
+       "ipa": "hängz"
+      },
+      {
+       "id": "v.15",
+       "en": "the picture",
+       "lv": "bilde",
+       "ipa": "dhe PIKča"
+      },
+      {
+       "id": "v.16",
+       "en": "a picture",
+       "lv": "bilde",
+       "ipa": "e PIKča"
+      },
+      {
+       "id": "v.17",
+       "en": "the board",
+       "lv": "tāfele",
+       "ipa": "dhe bōd"
+      },
+      {
+       "id": "v.18",
+       "en": "a board",
+       "lv": "tāfele",
+       "ipa": "e bōd"
+      },
+      {
+       "id": "v.19",
+       "en": "what is it like?",
+       "lv": "kāds tas ir? kāda tā ir?",
+       "ipa": "wot iz it laik"
+      },
+      {
+       "id": "v.20",
+       "en": "is",
+       "lv": "ir",
+       "ipa": "iz"
+      },
+      {
+       "id": "v.21",
+       "en": "thick",
+       "lv": "biezs, resns",
+       "ipa": "thik"
+      },
+      {
+       "id": "v.22",
+       "en": "the exercise book",
+       "lv": "burtnīca",
+       "ipa": "dhī EKsesaiz buk"
+      },
+      {
+       "id": "v.23",
+       "en": "an exercise book",
+       "lv": "burtnīca",
+       "ipa": "en EKsesaiz buk"
+      },
+      {
+       "id": "v.24",
+       "en": "thin",
+       "lv": "plāns, tievs",
+       "ipa": "thin"
+      },
+      {
+       "id": "v.25",
+       "en": "low",
+       "lv": "zems",
+       "ipa": "lou"
+      },
+      {
+       "id": "v.26",
+       "en": "high",
+       "lv": "augsts",
+       "ipa": "hai"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izruna",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Burtiem th ir divas skaņas. Mēles galu abos gadījumos pieliek pie augšzobiem. Bez balss: *thick* (thik), *thin* (thin). Ar balsi: *the* (dhe), *there* (dhea)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Burtu h vārda sākumā izrunā: *here* (hia), *hang* (häng). Vārdā *who* burtu w neizrunā: (hū)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Burtus gh vārdā *high* neizrunā: (hai)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Burtu r vārda beigās un pirms līdzskaņa britu izrunā nedzird: *here* (hia), *board* (bōd). Ja nākamais vārds sākas ar patskani, r dzird: *there is* (dhear iz)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "1. Teikuma priekšmets",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Teikuma priekšmets atbild uz jautājumu *who?* vai *what?*. Ar *who* jautā pēc cilvēkiem, ar *what* — pēc priekšmetiem."
+      },
+      {
+       "id": "g1.2",
+       "en": "Who is singing? — She is singing.",
+       "lv": "Kas dzied? — Viņa dzied."
+      },
+      {
+       "id": "g1.3",
+       "en": "What is here? — There is a book here.",
+       "lv": "Kas šeit atrodas? — Šeit atrodas grāmata."
+      }
+     ]
+    },
+    {
+     "title": "2. Artikuli",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Angļu valodā lietvārdiem nav dzimtes. Lietvārda priekšā parasti stāv artikuls. To netulko. Noteiktais artikuls ir *the*, nenoteiktais — *a* vai *an*."
+      },
+      {
+       "id": "g2.2",
+       "en": "the book — the books",
+       "lv": "noteiktais artikuls: grāmata — grāmatas"
+      },
+      {
+       "id": "g2.3",
+       "en": "the table — the tables",
+       "lv": "noteiktais artikuls: galds — galdi"
+      },
+      {
+       "id": "g2.4",
+       "en": "a book — some books",
+       "lv": "nenoteiktais artikuls: grāmata — dažas grāmatas"
+      },
+      {
+       "id": "g2.5",
+       "en": "an exercise book — some exercise books",
+       "lv": "*an* lieto pirms patskaņa: burtnīca — dažas burtnīcas"
+      },
+      {
+       "id": "g2.6",
+       "lv": "*a* un *an* lieto tikai vienskaitlī. Vairāk par artikuliem — gramatikas lapā „Artikuli”."
+      }
+     ]
+    },
+    {
+     "title": "3. Īpašvārdi",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Cilvēku vārdu priekšā artikulu nelieto."
+      },
+      {
+       "id": "g3.2",
+       "en": "Jack is playing, but Mary is singing.",
+       "lv": "Džeks spēlē, bet Mērija dzied."
+      }
+     ]
+    },
+    {
+     "title": "4. Darbības vārda vieta",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Stāstāmā teikumā vispirms ir teikuma priekšmets, tad darbības vārds. Vārdus *here* un *there* — šeit un tur — parasti liek teikuma beigās."
+      },
+      {
+       "id": "g4.2",
+       "en": "A picture is hanging here.",
+       "lv": "Šeit karājas bilde."
+      },
+      {
+       "id": "g4.3",
+       "en": "The picture is hanging here.",
+       "lv": "Bilde karājas šeit."
+      }
+     ]
+    },
+    {
+     "title": "5. *there is* un *there are*",
+     "id": "g-there",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Latviski saka, ka priekšmets stāv, atrodas vai ir. Angliski parasti saka vienkārši *there is* — ir, atrodas."
+      },
+      {
+       "id": "g5.2",
+       "en": "There is a table here.",
+       "lv": "Šeit stāv galds."
+      },
+      {
+       "id": "g5.3",
+       "en": "There is a book here.",
+       "lv": "Šeit atrodas grāmata."
+      },
+      {
+       "id": "g5.4",
+       "lv": "Vārds *there* teikuma sākumā nenozīmē „tur”. Ja grib pateikt „tur”, teikuma beigās liek vēl vienu *there*: *There is a bench there.* — Tur ir sols."
+      },
+      {
+       "id": "g5.5",
+       "lv": "Ja priekšmets karājas, var teikt *is hanging*."
+      },
+      {
+       "id": "g5.6",
+       "en": "A board is hanging there.",
+       "lv": "Tur karājas tāfele."
+      },
+      {
+       "id": "g5.7",
+       "lv": "Pēc *there is* parasti lieto *a* vai *an*, nevis *the*. Daudzskaitlī saka *there are*: *There are two books here.* — Šeit ir divas grāmatas."
+      },
+      {
+       "id": "g5.8",
+       "lv": "Jautājumā *is* un *are* ir pirmajā vietā: *Is there a book here?* — Vai šeit ir grāmata?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Pārtulko",
+   "intro": "Pasaki angliski. Kartītē pēc tam redzama atbilde.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Vai tu rēķini?",
+       "en": "Are you doing sums?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Nē, es nerēķinu, es zīmēju.",
+       "en": "No, I am not doing sums, I am drawing.",
+       "also": [
+        "No, I'm not doing sums, I'm drawing."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kas tur stāv?",
+       "en": "What is there?",
+       "also": [
+        "What's there?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Tur stāv galds.",
+       "en": "There is a table there.",
+       "also": [
+        "There's a table there."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Kas šeit atrodas?",
+       "en": "What is here?",
+       "also": [
+        "What's here?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Šeit atrodas grāmata.",
+       "en": "There is a book here.",
+       "also": [
+        "There's a book here."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Vai grāmata ir plāna?",
+       "en": "Is the book thin?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Nē, grāmata ir bieza.",
+       "en": "No, the book is thick."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Kas ir plāns?",
+       "en": "What is thin?",
+       "also": [
+        "What's thin?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Burtnīca ir plāna.",
+       "en": "The exercise book is thin."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kāds ir sols?",
+       "en": "What is the bench like?",
+       "also": [
+        "What's the bench like?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Sols ir zems.",
+       "en": "The bench is low."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Kāds ir galds?",
+       "en": "What is the table like?",
+       "also": [
+        "What's the table like?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Galds ir augsts.",
+       "en": "The table is high."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Vai tur ir / atrodas burtnīca?",
+       "en": "Is there an exercise book there?"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Jā, tur atrodas burtnīca.",
+       "en": "Yes, there is an exercise book there.",
+       "also": [
+        "Yes, there's an exercise book there."
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Vai Pols nāk?",
+       "en": "Is Paul coming?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Nē, Pols nenāk, viņš stāv.",
+       "en": "No, Paul is not coming, he is standing.",
+       "also": [
+        "No, Paul isn't coming, he's standing."
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Kas šeit karājas?",
+       "en": "What is hanging here?",
+       "also": [
+        "What's hanging here?"
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Šeit karājas bilde.",
+       "en": "A picture is hanging here.",
+       "also": [
+        "There is a picture hanging here.",
+        "There's a picture hanging here."
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Kas tur karājas?",
+       "en": "What is hanging there?",
+       "also": [
+        "What's hanging there?"
+       ]
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Tur karājas tāfele.",
+       "en": "A board is hanging there.",
+       "also": [
+        "There is a board hanging there.",
+        "There's a board hanging there."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

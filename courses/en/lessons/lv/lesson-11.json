@@ -1,0 +1,835 @@
+{
+ "id": "lesson11",
+ "title": "Lekcija 11",
+ "subtitle": "have, not any / no, piederība un saliktie lietvārdi",
+ "intro": "Vienpadsmitā lekcija: have, noliegums ar not any un no, piederības izteikšana, saliktie lietvārdi un vārdu kārtība ar because.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogi / teikumi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I have a brother.",
+       "lv": "Man ir brālis."
+      },
+      {
+       "id": "d.2",
+       "en": "You have a brother.",
+       "lv": "Tev ir brālis."
+      },
+      {
+       "id": "d.3",
+       "en": "He has a brother.",
+       "lv": "Viņam ir brālis."
+      },
+      {
+       "id": "d.4",
+       "en": "She has a brother.",
+       "lv": "Viņai ir brālis."
+      },
+      {
+       "id": "d.5",
+       "en": "The child has a brother.",
+       "lv": "Bērnam ir brālis."
+      },
+      {
+       "id": "d.6",
+       "en": "We have a brother.",
+       "lv": "Mums ir brālis."
+      },
+      {
+       "id": "d.7",
+       "en": "You have a brother.",
+       "lv": "Jums ir brālis."
+      },
+      {
+       "id": "d.8",
+       "en": "They have a brother.",
+       "lv": "Viņiem ir brālis."
+      },
+      {
+       "id": "d.9",
+       "en": "I do not have any brothers.",
+       "lv": "Man nav neviena brāļa."
+      },
+      {
+       "id": "d.10",
+       "en": "You do not have any brothers.",
+       "lv": "Tev nav neviena brāļa."
+      },
+      {
+       "id": "d.11",
+       "en": "He does not have any brothers.",
+       "lv": "Viņam nav neviena brāļa."
+      },
+      {
+       "id": "d.12",
+       "en": "She does not have any brothers.",
+       "lv": "Viņai nav neviena brāļa."
+      },
+      {
+       "id": "d.13",
+       "en": "The child does not have any brothers.",
+       "lv": "Bērnam nav neviena brāļa."
+      },
+      {
+       "id": "d.14",
+       "en": "We do not have any brothers.",
+       "lv": "Mums nav neviena brāļa."
+      },
+      {
+       "id": "d.15",
+       "en": "You do not have any brothers.",
+       "lv": "Jums nav neviena brāļa."
+      },
+      {
+       "id": "d.16",
+       "en": "They do not have any brothers.",
+       "lv": "Viņiem nav neviena brāļa."
+      },
+      {
+       "id": "d.17",
+       "en": "I have a room.",
+       "lv": "Man ir istaba."
+      },
+      {
+       "id": "d.18",
+       "en": "The room is not big, but it is bright and warm.",
+       "lv": "Istaba nav liela, bet tā ir gaiša un silta."
+      },
+      {
+       "id": "d.19",
+       "en": "The room has a window.",
+       "lv": "Istabā ir logs."
+      },
+      {
+       "id": "d.20",
+       "en": "The window is wide.",
+       "lv": "Logs ir plats."
+      },
+      {
+       "id": "d.21",
+       "en": "You have a desk.",
+       "lv": "Tev ir rakstāmgalds."
+      },
+      {
+       "id": "d.22",
+       "en": "There are three books there.",
+       "lv": "Tur atrodas trīs grāmatas."
+      },
+      {
+       "id": "d.23",
+       "en": "Anna has a pen, a pencil and a rubber.",
+       "lv": "Annai ir pildspalva, zīmulis un dzēšgumija."
+      },
+      {
+       "id": "d.24",
+       "en": "Anna is writing and asks, “Frank, are you writing too?”",
+       "lv": "Anna raksta un jautā: „Frenk, vai tu arī raksti?”"
+      },
+      {
+       "id": "d.25",
+       "en": "Frank answers, “I cannot write. I do not have an exercise book, a pencil or a rubber.”",
+       "lv": "Frenks atbild: „Es nevaru rakstīt. Man nav ne burtnīcas, ne zīmuļa, ne dzēšgumijas.”"
+      },
+      {
+       "id": "d.26",
+       "en": "Anna says, “Take this exercise book and this pencil. We will work together.”",
+       "lv": "Anna saka: „Ņem šo burtnīcu un šo zīmuli. Mēs strādāsim kopā.”"
+      },
+      {
+       "id": "d.27",
+       "en": "Anna and Frank often work together.",
+       "lv": "Anna un Frenks bieži strādā kopā."
+      },
+      {
+       "id": "d.28",
+       "en": "They are friends.",
+       "lv": "Viņi ir draugi."
+      },
+      {
+       "id": "d.29",
+       "en": "What do you have? I have a wardrobe, a table and two chairs.",
+       "lv": "Kas tev ir? Man ir skapis, galds un divi krēsli."
+      },
+      {
+       "id": "d.30",
+       "en": "What do you have? We have a table lamp, a bookshelf and a map.",
+       "lv": "Kas jums ir? Mums ir galda lampa, grāmatu plaukts un ģeogrāfijas karte."
+      },
+      {
+       "id": "d.31",
+       "en": "Who is happy?",
+       "lv": "Kas ir laimīgs?"
+      },
+      {
+       "id": "d.32",
+       "en": "I am happy because I have a father and a mother.",
+       "lv": "Es esmu laimīgs, jo man ir tēvs un māte."
+      },
+      {
+       "id": "d.33",
+       "en": "We are happy because we have brothers and sisters.",
+       "lv": "Mēs esam laimīgi, jo mums ir brāļi un māsas."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Vārdi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "I have",
+       "lv": "man ir",
+       "ipa": "ai häv"
+      },
+      {
+       "id": "v.2",
+       "en": "you have",
+       "lv": "tev ir",
+       "ipa": "jū häv"
+      },
+      {
+       "id": "v.3",
+       "en": "he has",
+       "lv": "viņam ir",
+       "ipa": "hī häz"
+      },
+      {
+       "id": "v.4",
+       "en": "we have",
+       "lv": "mums ir",
+       "ipa": "wī häv"
+      },
+      {
+       "id": "v.5",
+       "en": "you have",
+       "lv": "jums ir",
+       "ipa": "jū häv"
+      },
+      {
+       "id": "v.6",
+       "en": "they have",
+       "lv": "viņiem ir",
+       "ipa": "dhei häv"
+      },
+      {
+       "id": "v.7",
+       "en": "the brother",
+       "lv": "brālis",
+       "ipa": "dhe BRADHa"
+      },
+      {
+       "id": "v.8",
+       "en": "the brothers",
+       "lv": "brāļi",
+       "ipa": "dhe BRADHaz"
+      },
+      {
+       "id": "v.9",
+       "en": "the room",
+       "lv": "istaba",
+       "ipa": "dhe rūm"
+      },
+      {
+       "id": "v.10",
+       "en": "is not",
+       "lv": "nav",
+       "ipa": "iz not"
+      },
+      {
+       "id": "v.11",
+       "en": "big",
+       "lv": "liels",
+       "ipa": "big"
+      },
+      {
+       "id": "v.12",
+       "en": "bright",
+       "lv": "gaišs",
+       "ipa": "brait"
+      },
+      {
+       "id": "v.13",
+       "en": "warm",
+       "lv": "silts",
+       "ipa": "wōm"
+      },
+      {
+       "id": "v.14",
+       "en": "wide",
+       "lv": "plats",
+       "ipa": "waid"
+      },
+      {
+       "id": "v.15",
+       "en": "the desk",
+       "lv": "rakstāmgalds",
+       "ipa": "dhe desk"
+      },
+      {
+       "id": "v.16",
+       "en": "there",
+       "lv": "tur",
+       "ipa": "dhea"
+      },
+      {
+       "id": "v.17",
+       "en": "not any",
+       "lv": "neviens, neviena",
+       "ipa": "not ENi"
+      },
+      {
+       "id": "v.18",
+       "en": "together",
+       "lv": "kopā",
+       "ipa": "teGEDHa"
+      },
+      {
+       "id": "v.19",
+       "en": "often",
+       "lv": "bieži",
+       "ipa": "OFen"
+      },
+      {
+       "id": "v.20",
+       "en": "the friend",
+       "lv": "draugs",
+       "ipa": "dhe frend"
+      },
+      {
+       "id": "v.21",
+       "en": "the friends",
+       "lv": "draugi",
+       "ipa": "dhe frendz"
+      },
+      {
+       "id": "v.22",
+       "en": "the wardrobe",
+       "lv": "skapis",
+       "ipa": "dhe WŌdroub"
+      },
+      {
+       "id": "v.23",
+       "en": "the chair",
+       "lv": "krēsls",
+       "ipa": "dhe čea"
+      },
+      {
+       "id": "v.24",
+       "en": "the chairs",
+       "lv": "krēsli",
+       "ipa": "dhe čeaz"
+      },
+      {
+       "id": "v.25",
+       "en": "the table lamp",
+       "lv": "galda lampa",
+       "ipa": "dhe TEIBl lämp"
+      },
+      {
+       "id": "v.26",
+       "en": "the bookshelf",
+       "lv": "grāmatu plaukts",
+       "ipa": "dhe BUKšelf"
+      },
+      {
+       "id": "v.27",
+       "en": "the map",
+       "lv": "ģeogrāfijas karte",
+       "ipa": "dhe mäp"
+      },
+      {
+       "id": "v.28",
+       "en": "the rubber",
+       "lv": "dzēšgumija",
+       "ipa": "dhe RABa"
+      },
+      {
+       "id": "v.29",
+       "en": "happy",
+       "lv": "laimīgs",
+       "ipa": "HÄpi"
+      },
+      {
+       "id": "v.30",
+       "en": "because",
+       "lv": "jo",
+       "ipa": "biKOZ"
+      },
+      {
+       "id": "v.31",
+       "en": "the sister",
+       "lv": "māsa",
+       "ipa": "dhe SISta"
+      },
+      {
+       "id": "v.32",
+       "en": "the sisters",
+       "lv": "māsas",
+       "ipa": "dhe SIStaz"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izruna",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Burtu h vārda sākumā izrunā kā vieglu izelpu, maigāk nekā latviešu h: *have* (häv), *happy* (HÄpi)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Burtus th vārda vidū starp patskaņiem bieži izrunā balsīgi, kā dh: *brother* (BRADHa), *together* (teGEDHa)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Vārdā *friend* burtus ie izrunā kā īsu e: (frend). Vārdā *often* burtu t parasti neizrunā: (OFen)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "*have* — piederība",
+     "id": "g-have",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "Ar *have* angļu valodā izsaka piederību. Latviski to saka: man ir, tev ir, viņam ir u. t. t. Pēc *he*, *she* un *it* forma ir *has*."
+      },
+      {
+       "id": "g1.1",
+       "en": "I have",
+       "lv": "man ir"
+      },
+      {
+       "id": "g1.2",
+       "en": "you have",
+       "lv": "tev ir"
+      },
+      {
+       "id": "g1.3",
+       "en": "he / she has",
+       "lv": "viņam / viņai ir"
+      },
+      {
+       "id": "g1.4",
+       "en": "we have",
+       "lv": "mums ir"
+      },
+      {
+       "id": "g1.5",
+       "en": "you have",
+       "lv": "jums ir"
+      },
+      {
+       "id": "g1.6",
+       "en": "they have",
+       "lv": "viņiem / viņām ir"
+      }
+     ]
+    },
+    {
+     "title": "Latviešu datīvs un angļu teikuma priekšmets",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Latviešu valodā tas, kam pieder, ir datīvā (man, tēvam). Angliski tas ir teikuma priekšmets un stāv pirmais: *I*, *the father*."
+      },
+      {
+       "id": "g2.2",
+       "en": "I have a table.",
+       "lv": "Man ir galds."
+      },
+      {
+       "id": "g2.3",
+       "en": "The father has a book.",
+       "lv": "Tēvam ir grāmata."
+      },
+      {
+       "id": "g2.4",
+       "en": "They have a pencil.",
+       "lv": "Viņiem ir zīmulis."
+      }
+     ]
+    },
+    {
+     "title": "Jautājums un noliegums",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Tāpat kā citiem darbības vārdiem, palīgā ņem *do* vai *does*. Pēc *does* saka *have*, nevis *has*."
+      },
+      {
+       "id": "g3.2",
+       "en": "Do you have a desk?",
+       "lv": "Vai tev ir rakstāmgalds?"
+      },
+      {
+       "id": "g3.3",
+       "en": "Does he have a desk?",
+       "lv": "Vai viņam ir rakstāmgalds?"
+      },
+      {
+       "id": "g3.4",
+       "en": "He does not have a desk.",
+       "lv": "Viņam nav rakstāmgalda."
+      }
+     ]
+    },
+    {
+     "title": "*have got* — sarunvalodā",
+     "id": "g-got",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Lielbritānijā sarunā ļoti bieži saka *have got*. Nozīme ir tā pati: *I have got* = *I have*. Īsi: *I've got*, *he's got*."
+      },
+      {
+       "id": "g4.2",
+       "en": "I have got a brother.",
+       "lv": "Man ir brālis."
+      },
+      {
+       "id": "g4.3",
+       "en": "Have you got a brother?",
+       "lv": "Vai tev ir brālis?"
+      },
+      {
+       "id": "g4.4",
+       "en": "He has not got a brother.",
+       "lv": "Viņam nav brāļa."
+      }
+     ]
+    },
+    {
+     "title": "*have* — pavēle",
+     "id": "g-pav",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "Have patience!",
+       "lv": "Pacietību! (tev vai jums)"
+      },
+      {
+       "id": "g5.2",
+       "en": "Mrs Miller, please have patience!",
+       "lv": "Millera kundze, lūdzu, pacietību!"
+      },
+      {
+       "id": "g5.3",
+       "en": "Have a nice day!",
+       "lv": "Jauku dienu!"
+      }
+     ]
+    },
+    {
+     "title": "Noliegums ar *not any* un *no*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Latviski ir divkāršs noliegums: „nav neviena”. Angliski noliedz tikai vienu reizi: vai nu *not ... any*, vai *no*."
+      },
+      {
+       "id": "g6.2",
+       "en": "I do not have any brothers.",
+       "lv": "Man nav neviena brāļa."
+      },
+      {
+       "id": "g6.3",
+       "en": "I have no brothers.",
+       "lv": "Man nav neviena brāļa."
+      },
+      {
+       "id": "g6.4",
+       "lv": "Pēc *any* un *no* skaitāmus vārdus parasti liek daudzskaitlī. Ja noliedz vairākas lietas, tās savieno ar *or*: *I do not have a pen or a pencil.* — Man nav ne pildspalvas, ne zīmuļa."
+      }
+     ]
+    },
+    {
+     "title": "Vārdu kārtība ar *because*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*because* nozīmē „jo”. Pēc tā vārdu kārtība nemainās. Komatu pirms *because* parasti neliek."
+      },
+      {
+       "id": "g7.2",
+       "en": "I am happy because I have brothers.",
+       "lv": "Es esmu laimīgs, jo man ir brāļi."
+      },
+      {
+       "id": "g7.3",
+       "en": "We are happy because we have sisters.",
+       "lv": "Mēs esam laimīgi, jo mums ir māsas."
+      }
+     ]
+    },
+    {
+     "title": "Kam tas pieder? Galotne *'s*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Īpašnieku nosauc pirmo un pieliek *'s*. Ja vārds ir daudzskaitlī un beidzas ar -s, pieliek tikai apostrofu."
+      },
+      {
+       "id": "g8.2",
+       "en": "Anna's book",
+       "lv": "Annas grāmata"
+      },
+      {
+       "id": "g8.3",
+       "en": "the teacher's desk",
+       "lv": "skolotāja rakstāmgalds"
+      },
+      {
+       "id": "g8.4",
+       "en": "the pupils' books",
+       "lv": "skolnieku grāmatas"
+      }
+     ]
+    },
+    {
+     "title": "Saliktie lietvārdi",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Divus lietvārdus liek blakus. Galvenais ir pēdējais vārds, pirmais pasaka, kāds tas ir. Daļu salikto vārdu raksta kopā, daļu — atsevišķi. Uzsvars parasti ir uz pirmā vārda."
+      },
+      {
+       "id": "g9.2",
+       "en": "the table + the lamp = the table lamp",
+       "lv": "galda lampa"
+      },
+      {
+       "id": "g9.3",
+       "en": "the book + the shelf = the bookshelf",
+       "lv": "grāmatu plaukts"
+      },
+      {
+       "id": "g9.4",
+       "en": "the exercise + the book = the exercise book",
+       "lv": "burtnīca"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Pārtulko",
+   "intro": "Pasaki angliski. Kartītē pēc tam redzama atbilde.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kas tev ir?",
+       "en": "What do you have?",
+       "also": [
+        "What have you got?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Man ir grāmatas.",
+       "en": "I have books.",
+       "also": [
+        "I have some books.",
+        "I've got books."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kādas ir grāmatas?",
+       "en": "What are the books like?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Grāmatas ir biezas.",
+       "en": "The books are thick."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Millera kundze, vai Jums ir burtnīcas?",
+       "en": "Mrs Miller, do you have any exercise books?",
+       "also": [
+        "Mrs Miller, do you have exercise books?",
+        "Mrs Miller, have you got any exercise books?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Man nav nevienas burtnīcas.",
+       "en": "I do not have any exercise books.",
+       "also": [
+        "I don't have any exercise books.",
+        "I have no exercise books.",
+        "I haven't got any exercise books."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Frenkam nav neviena zīmuļa un nevienas dzēšgumijas.",
+       "en": "Frank does not have a pencil or a rubber.",
+       "also": [
+        "Frank doesn't have a pencil or a rubber.",
+        "Frank does not have any pencils or rubbers.",
+        "Frank has no pencil and no rubber."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Kāda ir istaba?",
+       "en": "What is the room like?",
+       "also": [
+        "What's the room like?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Istaba ir liela, gaiša un silta.",
+       "en": "The room is big, bright and warm.",
+       "also": [
+        "The room is large, bright and warm."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Vai tev ir rakstāmgalds?",
+       "en": "Do you have a desk?",
+       "also": [
+        "Have you got a desk?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Jā, man ir rakstāmgalds un galda lampa.",
+       "en": "Yes, I have a desk and a table lamp.",
+       "also": [
+        "Yes, I've got a desk and a table lamp."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Kas ir skolotājam?",
+       "en": "What does the teacher have?",
+       "also": [
+        "What has the teacher got?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Skolotājam ir daudz grāmatu un grāmatu plaukts.",
+       "en": "The teacher has many books and a bookshelf.",
+       "also": [
+        "The teacher has a lot of books and a bookshelf."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Kas ir laimīgs?",
+       "en": "Who is happy?",
+       "also": [
+        "Who's happy?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Bērns ir laimīgs, jo bērnam ir tēvs un māte.",
+       "en": "The child is happy because he has a father and a mother.",
+       "also": [
+        "The child is happy because she has a father and a mother.",
+        "The child is happy because the child has a father and a mother."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Ko dara Anna?",
+       "en": "What is Anna doing?",
+       "also": [
+        "What's Anna doing?"
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Viņa raksta.",
+       "en": "She is writing.",
+       "also": [
+        "She's writing."
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Vai Frenks arī raksta?",
+       "en": "Is Frank writing too?",
+       "also": [
+        "Is Frank also writing?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Nē, Frenks neraksta, viņš zīmē.",
+       "en": "No, Frank is not writing; he is drawing.",
+       "also": [
+        "No, Frank isn't writing; he's drawing."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Vai viņi stāv?",
+       "en": "Are they standing?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Nē, viņi apsēžas un mācās.",
+       "en": "No, they are sitting down and studying.",
+       "also": [
+        "No, they're sitting down and studying."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

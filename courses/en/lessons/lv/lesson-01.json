@@ -1,0 +1,567 @@
+{
+ "id": "lesson1",
+ "title": "Lekcija 1",
+ "subtitle": "Darbības vārdi tagadnē, vārdiņi, gramatika un pārtulko",
+ "intro": "Pirmā lekcija: darbības vārdi tagadnē, vārdiņi, izruna, gramatika un pārtulko.",
+ "sections": [
+  {
+   "key": "verbi",
+   "title": "Darbības vārdi tagadnē",
+   "intro": "Darbības vārdi un to formas tagadnē.",
+   "groups": [
+    {
+     "title": "*come* — nākt",
+     "items": [
+      {
+       "id": "k1.1",
+       "en": "I come",
+       "lv": "es nāku"
+      },
+      {
+       "id": "k1.2",
+       "en": "you come",
+       "lv": "tu nāc"
+      },
+      {
+       "id": "k1.3",
+       "en": "he / she comes",
+       "lv": "viņš / viņa nāk"
+      },
+      {
+       "id": "k1.4",
+       "en": "we come",
+       "lv": "mēs nākam"
+      },
+      {
+       "id": "k1.5",
+       "en": "you come",
+       "lv": "jūs nākat"
+      },
+      {
+       "id": "k1.6",
+       "en": "they come",
+       "lv": "viņi / viņas nāk"
+      }
+     ]
+    },
+    {
+     "title": "*go* — iet",
+     "items": [
+      {
+       "id": "k2.1",
+       "en": "I go",
+       "lv": "es eju"
+      },
+      {
+       "id": "k2.2",
+       "en": "you go",
+       "lv": "tu ej"
+      },
+      {
+       "id": "k2.3",
+       "en": "he / she goes",
+       "lv": "viņš / viņa iet"
+      },
+      {
+       "id": "k2.4",
+       "en": "we go",
+       "lv": "mēs ejam"
+      },
+      {
+       "id": "k2.5",
+       "en": "you go",
+       "lv": "jūs ejat"
+      },
+      {
+       "id": "k2.6",
+       "en": "they go",
+       "lv": "viņi / viņas iet"
+      }
+     ]
+    },
+    {
+     "title": "*stand* — stāvēt",
+     "items": [
+      {
+       "id": "k3.1",
+       "en": "I stand",
+       "lv": "es stāvu"
+      },
+      {
+       "id": "k3.2",
+       "en": "you stand",
+       "lv": "tu stāvi"
+      },
+      {
+       "id": "k3.3",
+       "en": "he / she stands",
+       "lv": "viņš / viņa stāv"
+      },
+      {
+       "id": "k3.4",
+       "en": "we stand",
+       "lv": "mēs stāvam"
+      },
+      {
+       "id": "k3.5",
+       "en": "you stand",
+       "lv": "jūs stāvat"
+      },
+      {
+       "id": "k3.6",
+       "en": "they stand",
+       "lv": "viņi / viņas stāv"
+      }
+     ]
+    },
+    {
+     "title": "*sing* — dziedāt",
+     "items": [
+      {
+       "id": "k4.1",
+       "en": "I sing",
+       "lv": "es dziedu"
+      },
+      {
+       "id": "k4.2",
+       "en": "you sing",
+       "lv": "tu dziedi"
+      },
+      {
+       "id": "k4.3",
+       "en": "he / she sings",
+       "lv": "viņš / viņa dzied"
+      },
+      {
+       "id": "k4.4",
+       "en": "we sing",
+       "lv": "mēs dziedam"
+      },
+      {
+       "id": "k4.5",
+       "en": "you sing",
+       "lv": "jūs dziedat"
+      },
+      {
+       "id": "k4.6",
+       "en": "they sing",
+       "lv": "viņi / viņas dzied"
+      }
+     ]
+    },
+    {
+     "title": "Piemēri",
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Par to, kas notiek tieši tagad, angliski saka *am*, *is* vai *are* un darbības vārdu ar -ing. Skaidrojums ir sadaļā „Gramatika”."
+      },
+      {
+       "id": "p.1",
+       "en": "Are you standing? Yes, I am standing.",
+       "lv": "Vai tu stāvi? Jā, es stāvu."
+      },
+      {
+       "id": "p.2",
+       "en": "Is Albert standing? Yes, he is standing.",
+       "lv": "Vai Alberts stāv? Jā, viņš stāv."
+      },
+      {
+       "id": "p.3",
+       "en": "Is Martha standing? Yes, she is standing.",
+       "lv": "Vai Marta stāv? Jā, viņa stāv."
+      },
+      {
+       "id": "p.4",
+       "en": "Who is coming and singing? Albert and Martha are coming and singing.",
+       "lv": "Kas nāk un dzied? Alberts un Marta nāk un dzied."
+      },
+      {
+       "id": "p.5",
+       "en": "Are you going? Yes, we are going.",
+       "lv": "Vai jūs ejat? Jā, mēs ejam."
+      },
+      {
+       "id": "p.6",
+       "en": "Who is standing and singing? Albert and Martha are standing and singing.",
+       "lv": "Kas stāv un dzied? Alberts un Marta stāv un dzied."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Vārdiņi",
+   "intro": "Vārdu aptuvenā izruna ir dota iekavās ar latviešu burtiem. Ja vārdā ir vairākas zilbes, uzsvērtā zilbe rakstīta ar lielajiem burtiem. Tas jāievēro arī turpmākajās lekcijās.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "we",
+       "lv": "mēs",
+       "ipa": "wī"
+      },
+      {
+       "id": "v.2",
+       "lv": "Burtu w izrunā kā ļoti īsu u ar noapaļotām lūpām, nevis kā latviešu v. Iekavās to rakstām ar w."
+      },
+      {
+       "id": "v.3",
+       "en": "come",
+       "lv": "nākt",
+       "ipa": "kam"
+      },
+      {
+       "id": "v.4",
+       "en": "go",
+       "lv": "iet",
+       "ipa": "gou"
+      },
+      {
+       "id": "v.5",
+       "en": "stand",
+       "lv": "stāvēt",
+       "ipa": "ständ"
+      },
+      {
+       "id": "v.6",
+       "en": "sing",
+       "lv": "dziedāt",
+       "ipa": "sing"
+      },
+      {
+       "id": "v.7",
+       "en": "you come",
+       "lv": "tu nāc",
+       "ipa": "jū kam"
+      },
+      {
+       "id": "v.8",
+       "en": "he comes",
+       "lv": "viņš nāk",
+       "ipa": "hī kamz"
+      },
+      {
+       "id": "v.9",
+       "en": "she comes",
+       "lv": "viņa nāk",
+       "ipa": "šī kamz"
+      },
+      {
+       "id": "v.10",
+       "en": "who?",
+       "lv": "kas?",
+       "ipa": "hū"
+      },
+      {
+       "id": "v.11",
+       "en": "yes",
+       "lv": "jā",
+       "ipa": "jes"
+      },
+      {
+       "id": "v.12",
+       "en": "and",
+       "lv": "un",
+       "ipa": "änd"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izruna",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Vārdu pareiza izruna, apzīmēta latviešu burtiem, ir dota lekcijās."
+      },
+      {
+       "id": "i.2",
+       "lv": "Angļu valodā vārdu bieži raksta citādi, nekā izrunā, tāpēc izrunu mācies kopā ar vārdu: *come* (kam), *who* (hū)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Zīme ä iekavās ir plats e kā vārdā „ezers”: *stand* (ständ), *and* (änd)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Burtus ng vārda beigās izrunā kā vienu skaņu caur degunu, g atsevišķi nedzird: *sing* (sing), *singing* (SINGing)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "Infinitīvs",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Darbības vārda pamatforma. Angļu valodā tai nav īpašas galotnes. Vārdnīcās un aiz citiem darbības vārdiem priekšā bieži ir *to*."
+      },
+      {
+       "id": "g1.2",
+       "en": "to come, to go, to stand, to sing",
+       "lv": "nākt, iet, stāvēt, dziedāt"
+      }
+     ]
+    },
+    {
+     "title": "Tagadnes galotnes",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Parastajā tagadnē gandrīz visām personām ir pamatforma. Galotni -s pieliek tikai pēc *he*, *she* un *it*."
+      },
+      {
+       "id": "g2.2",
+       "en": "sing",
+       "lv": "es dziedu, tu dziedi, mēs dziedam, jūs dziedat, viņi dzied"
+      },
+      {
+       "id": "g2.3",
+       "en": "sing + s = sings",
+       "lv": "viņš / viņa dzied"
+      },
+      {
+       "id": "g2.4",
+       "en": "go + es = goes",
+       "lv": "viņš / viņa iet"
+      },
+      {
+       "id": "g2.5",
+       "lv": "Šo tagadni (*I sing*) lieto par to, kas notiek bieži, parasti vai vienmēr: *Martha sings.* — Marta dzied (viņa to mēdz darīt)."
+      }
+     ]
+    },
+    {
+     "title": "Kas notiek tieši tagad?",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Par to, kas notiek šajā brīdī, saka: *am*, *is* vai *are* + darbības vārds ar -ing. Latviski abos gadījumos ir viena un tā pati tagadne."
+      },
+      {
+       "id": "g3.2",
+       "en": "I am singing",
+       "lv": "es (tagad) dziedu"
+      },
+      {
+       "id": "g3.3",
+       "en": "you are singing",
+       "lv": "tu (tagad) dziedi"
+      },
+      {
+       "id": "g3.4",
+       "en": "he / she is singing",
+       "lv": "viņš / viņa (tagad) dzied"
+      },
+      {
+       "id": "g3.5",
+       "en": "we are singing",
+       "lv": "mēs (tagad) dziedam"
+      },
+      {
+       "id": "g3.6",
+       "en": "you are singing",
+       "lv": "jūs (tagad) dziedat"
+      },
+      {
+       "id": "g3.7",
+       "en": "they are singing",
+       "lv": "viņi / viņas (tagad) dzied"
+      },
+      {
+       "id": "g3.8",
+       "lv": "Vārda *come* beigu e pirms -ing pazūd: *come* → *coming*."
+      },
+      {
+       "id": "g3.9",
+       "lv": "Sarunā saka īsi: *I'm*, *you're*, *he's*, *she's*, *we're*, *they're*."
+      }
+     ]
+    },
+    {
+     "title": "Jautājuma teikumi",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Ja teikumā ir *am*, *is* vai *are*, jautājumā šo vārdu liek pirms personas."
+      },
+      {
+       "id": "g4.2",
+       "en": "You are coming. Are you coming?",
+       "lv": "Tu nāc. Vai tu nāc?"
+      },
+      {
+       "id": "g4.3",
+       "en": "He is singing. Is he singing?",
+       "lv": "Viņš dzied. Vai viņš dzied?"
+      },
+      {
+       "id": "g4.4",
+       "lv": "Parastajā tagadnē jautājumu sāk ar *do*, bet pēc *he* un *she* — ar *does*. Darbības vārds tad ir bez -s."
+      },
+      {
+       "id": "g4.5",
+       "en": "You sing. Do you sing?",
+       "lv": "Tu dziedi. Vai tu dziedi?"
+      },
+      {
+       "id": "g4.6",
+       "en": "He sings. Does he sing?",
+       "lv": "Viņš dzied. Vai viņš dzied?"
+      },
+      {
+       "id": "g4.7",
+       "lv": "Ja jautā ar *who* — kas?, vārdu kārtība nemainās: *Who is singing?* — Kas dzied?"
+      }
+     ]
+    },
+    {
+     "title": "Personas vārdu nedrīkst izlaist",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Latviski var teikt „Nāku”. Angliski vienmēr jāpasaka arī persona, jo galotne to neparāda: *I am coming.*"
+      },
+      {
+       "id": "g5.2",
+       "en": "Are you coming? Yes, I am coming.",
+       "lv": "Vai tu nāc? Jā, es nāku."
+      }
+     ]
+    },
+    {
+     "title": "Personas atšķirība",
+     "items": [
+      {
+       "id": "g6.1",
+       "en": "he comes",
+       "lv": "viņš nāk"
+      },
+      {
+       "id": "g6.2",
+       "en": "she comes",
+       "lv": "viņa nāk"
+      },
+      {
+       "id": "g6.3",
+       "en": "they come",
+       "lv": "viņi nāk, viņas nāk"
+      },
+      {
+       "id": "g6.4",
+       "lv": "*you* nozīmē gan „tu”, gan „jūs”, gan pieklājīgo „Jūs”. Nozīmi saprot no situācijas."
+      },
+      {
+       "id": "g6.5",
+       "lv": "*I* — es — vienmēr raksta ar lielo burtu, arī teikuma vidū."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Pārtulko",
+   "intro": "Pasaki angliski. Kartītē pēc tam redzama atbilde.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Vai tu nāc?",
+       "en": "Are you coming?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Jā, es nāku.",
+       "en": "Yes, I am coming.",
+       "also": [
+        "Yes, I'm coming."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kas dzied?",
+       "en": "Who is singing?",
+       "also": [
+        "Who's singing?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Marta dzied.",
+       "en": "Martha is singing."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Vai viņi iet?",
+       "en": "Are they going?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Jā, viņi iet.",
+       "en": "Yes, they are going.",
+       "also": [
+        "Yes, they're going."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Vai viņš stāv?",
+       "en": "Is he standing?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Jā, viņš stāv.",
+       "en": "Yes, he is standing.",
+       "also": [
+        "Yes, he's standing."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Mēs ejam.",
+       "en": "We are going.",
+       "also": [
+        "We're going."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Vai jūs ejat?",
+       "en": "Are you going?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Alberts un Marta nāk un iet.",
+       "en": "Albert and Martha are coming and going."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

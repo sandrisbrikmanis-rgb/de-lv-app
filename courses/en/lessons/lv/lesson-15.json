@@ -1,0 +1,862 @@
+{
+ "id": "lesson15",
+ "title": "Lekcija 15",
+ "subtitle": "should, may, eat, augļi",
+ "intro": "Piecpadsmitā lekcija: should (vajag, pienākums), may (drīkstēt), eat (ēst) un augļu vārdi.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Teksts / Lasīšana",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I should not take the knife because I must not peel the apple.",
+       "lv": "Man nevajag ņemt nazi, jo es nedrīkstu mizot ābolu."
+      },
+      {
+       "id": "d.2",
+       "en": "You should not take the knife because you must not peel the apple.",
+       "lv": "Tev nevajag ņemt nazi, jo tu nedrīksti mizot ābolu."
+      },
+      {
+       "id": "d.3",
+       "en": "He should not take the knife because he must not peel the apple.",
+       "lv": "Viņam nevajag ņemt nazi, jo viņš nedrīkst mizot ābolu."
+      },
+      {
+       "id": "d.4",
+       "en": "She should not take the knife because she must not peel the apple.",
+       "lv": "Viņai nevajag ņemt nazi, jo viņa nedrīkst mizot ābolu."
+      },
+      {
+       "id": "d.5",
+       "en": "The child should not take the knife because the child must not peel the apple.",
+       "lv": "Bērnam nevajag ņemt nazi, jo bērns nedrīkst mizot ābolu."
+      },
+      {
+       "id": "d.6",
+       "en": "We should not take the knife because we must not peel the apple.",
+       "lv": "Mums nevajag ņemt nazi, jo mēs nedrīkstam mizot ābolu."
+      },
+      {
+       "id": "d.7",
+       "en": "You should not take the knife because you must not peel the apple.",
+       "lv": "Jums nevajag ņemt nazi, jo jūs nedrīkstat mizot ābolu."
+      },
+      {
+       "id": "d.8",
+       "en": "They should not take the knife because they must not peel the apple.",
+       "lv": "Viņiem nevajag ņemt nazi, jo viņi nedrīkst mizot ābolu."
+      },
+      {
+       "id": "d.9",
+       "en": "Fred, do you see the apples over there?",
+       "lv": "Fred, vai tu redzi tur ābolus?"
+      },
+      {
+       "id": "d.10",
+       "en": "May I take a knife?",
+       "lv": "Vai es drīkstu paņemt nazi?"
+      },
+      {
+       "id": "d.11",
+       "en": "Yes, take a knife!",
+       "lv": "Jā, ņem nazi!"
+      },
+      {
+       "id": "d.12",
+       "en": "What is the boy doing?",
+       "lv": "Ko dara zēns?"
+      },
+      {
+       "id": "d.13",
+       "en": "He is taking a knife.",
+       "lv": "Viņš ņem nazi."
+      },
+      {
+       "id": "d.14",
+       "en": "May Jack peel an apple?",
+       "lv": "Vai Džeks drīkst nomizot ābolu?"
+      },
+      {
+       "id": "d.15",
+       "en": "Yes, he may peel an apple.",
+       "lv": "Jā, viņš drīkst nomizot ābolu."
+      },
+      {
+       "id": "d.16",
+       "en": "May Carol and Robert also peel an apple and cut it in half?",
+       "lv": "Vai Kerola un Roberts arī drīkst nomizot ābolu un pārgriezt to uz pusēm?"
+      },
+      {
+       "id": "d.17",
+       "en": "Yes, they may peel the apple and cut it in half.",
+       "lv": "Jā, viņi drīkst nomizot ābolu un pārgriezt to uz pusēm."
+      },
+      {
+       "id": "d.18",
+       "en": "What do the children like eating?",
+       "lv": "Ko bērni labprāt ēd?"
+      },
+      {
+       "id": "d.19",
+       "en": "The children like eating apples, pears, plums and cherries.",
+       "lv": "Bērni labprāt ēd ābolus, bumbierus, plūmes un ķiršus."
+      },
+      {
+       "id": "d.20",
+       "en": "Eat the apple!",
+       "lv": "Ēd ābolu!"
+      },
+      {
+       "id": "d.21",
+       "en": "What is Lucy doing?",
+       "lv": "Ko dara Lūsija?"
+      },
+      {
+       "id": "d.22",
+       "en": "She is eating the apple.",
+       "lv": "Viņa ēd ābolu."
+      },
+      {
+       "id": "d.23",
+       "en": "Mrs Miller, please eat an apple too!",
+       "lv": "Millera kundze, lūdzu, ēdiet arī Jūs ābolu!"
+      },
+      {
+       "id": "d.24",
+       "en": "Mum, may we eat these pears?",
+       "lv": "Mamma, vai mēs drīkstam ēst šos bumbierus?"
+      },
+      {
+       "id": "d.25",
+       "en": "No, children, you should not eat these pears; they are not ripe, they are unripe.",
+       "lv": "Nē, bērni, šos bumbierus jums nevajag ēst; tie nav ienākušies, tie ir neienākušies."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Vārdiņi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "should",
+       "lv": "vajadzēt, būt pienākumam",
+       "ipa": "šud"
+      },
+      {
+       "id": "v.2",
+       "en": "I should",
+       "lv": "man vajag, man jādara",
+       "ipa": "ai šud"
+      },
+      {
+       "id": "v.3",
+       "en": "you should",
+       "lv": "tev vajag, tev jādara",
+       "ipa": "jū šud"
+      },
+      {
+       "id": "v.4",
+       "en": "he should",
+       "lv": "viņam vajag, viņam jādara",
+       "ipa": "hī šud"
+      },
+      {
+       "id": "v.5",
+       "en": "she should",
+       "lv": "viņai vajag, viņai jādara",
+       "ipa": "šī šud"
+      },
+      {
+       "id": "v.6",
+       "en": "we should",
+       "lv": "mums vajag, mums jādara",
+       "ipa": "wī šud"
+      },
+      {
+       "id": "v.7",
+       "en": "you should",
+       "lv": "jums vajag, jums jādara",
+       "ipa": "jū šud"
+      },
+      {
+       "id": "v.8",
+       "en": "they should",
+       "lv": "viņiem / viņām vajag",
+       "ipa": "dhei šud"
+      },
+      {
+       "id": "v.9",
+       "en": "may",
+       "lv": "drīkstēt",
+       "ipa": "mei"
+      },
+      {
+       "id": "v.10",
+       "en": "I may",
+       "lv": "es drīkstu",
+       "ipa": "ai mei"
+      },
+      {
+       "id": "v.11",
+       "en": "you may",
+       "lv": "tu drīksti",
+       "ipa": "jū mei"
+      },
+      {
+       "id": "v.12",
+       "en": "he may",
+       "lv": "viņš drīkst",
+       "ipa": "hī mei"
+      },
+      {
+       "id": "v.13",
+       "en": "she may",
+       "lv": "viņa drīkst",
+       "ipa": "šī mei"
+      },
+      {
+       "id": "v.14",
+       "en": "we may",
+       "lv": "mēs drīkstam",
+       "ipa": "wī mei"
+      },
+      {
+       "id": "v.15",
+       "en": "you may",
+       "lv": "jūs drīkstat",
+       "ipa": "jū mei"
+      },
+      {
+       "id": "v.16",
+       "en": "they may",
+       "lv": "viņi / viņas drīkst",
+       "ipa": "dhei mei"
+      },
+      {
+       "id": "v.43",
+       "en": "must not",
+       "lv": "nedrīkstēt",
+       "ipa": "mast not"
+      },
+      {
+       "id": "v.17",
+       "en": "not",
+       "lv": "ne",
+       "ipa": "not"
+      },
+      {
+       "id": "v.18",
+       "en": "the knife",
+       "lv": "nazis",
+       "ipa": "dhe naif"
+      },
+      {
+       "id": "v.19",
+       "en": "the apple",
+       "lv": "ābols",
+       "ipa": "dhī äpl"
+      },
+      {
+       "id": "v.20",
+       "en": "the apples",
+       "lv": "āboli",
+       "ipa": "dhī äplz"
+      },
+      {
+       "id": "v.21",
+       "en": "peel",
+       "lv": "mizot",
+       "ipa": "pīl"
+      },
+      {
+       "id": "v.22",
+       "en": "cut in half",
+       "lv": "pārgriezt uz pusēm",
+       "ipa": "kat in hāf"
+      },
+      {
+       "id": "v.23",
+       "en": "the pear",
+       "lv": "bumbieris",
+       "ipa": "dhe pea"
+      },
+      {
+       "id": "v.24",
+       "en": "the pears",
+       "lv": "bumbieri",
+       "ipa": "dhe peaz"
+      },
+      {
+       "id": "v.25",
+       "en": "the plum",
+       "lv": "plūme",
+       "ipa": "dhe plam"
+      },
+      {
+       "id": "v.26",
+       "en": "the plums",
+       "lv": "plūmes",
+       "ipa": "dhe plamz"
+      },
+      {
+       "id": "v.27",
+       "en": "the cherry",
+       "lv": "ķirsis",
+       "ipa": "dhe ČEri"
+      },
+      {
+       "id": "v.28",
+       "en": "the cherries",
+       "lv": "ķirši",
+       "ipa": "dhe ČEriz"
+      },
+      {
+       "id": "v.29",
+       "en": "I like eating",
+       "lv": "es labprāt ēdu",
+       "ipa": "ai laik ĪTing"
+      },
+      {
+       "id": "v.30",
+       "en": "ripe",
+       "lv": "ienācies, nogatavojies",
+       "ipa": "raip"
+      },
+      {
+       "id": "v.31",
+       "en": "unripe, not ripe",
+       "lv": "neienācies, nenogatavojies",
+       "ipa": "anRAIP, not raip"
+      },
+      {
+       "id": "v.32",
+       "en": "take",
+       "lv": "ņemt",
+       "ipa": "teik"
+      },
+      {
+       "id": "v.33",
+       "en": "I take",
+       "lv": "es ņemu",
+       "ipa": "ai teik"
+      },
+      {
+       "id": "v.34",
+       "en": "you take",
+       "lv": "tu ņem",
+       "ipa": "jū teik"
+      },
+      {
+       "id": "v.35",
+       "en": "he takes",
+       "lv": "viņš ņem",
+       "ipa": "hī teiks"
+      },
+      {
+       "id": "v.36",
+       "en": "eat",
+       "lv": "ēst",
+       "ipa": "īt"
+      },
+      {
+       "id": "v.37",
+       "en": "I eat",
+       "lv": "es ēdu",
+       "ipa": "ai īt"
+      },
+      {
+       "id": "v.38",
+       "en": "you eat",
+       "lv": "tu ēd",
+       "ipa": "jū īt"
+      },
+      {
+       "id": "v.39",
+       "en": "he eats",
+       "lv": "viņš ēd",
+       "ipa": "hī īts"
+      },
+      {
+       "id": "v.40",
+       "en": "we eat",
+       "lv": "mēs ēdam",
+       "ipa": "wī īt"
+      },
+      {
+       "id": "v.41",
+       "en": "you eat",
+       "lv": "jūs ēdat",
+       "ipa": "jū īt"
+      },
+      {
+       "id": "v.42",
+       "en": "they eat",
+       "lv": "viņi / viņas ēd",
+       "ipa": "dhei īt"
+      },
+      {
+       "id": "v.44",
+       "en": "taste",
+       "lv": "garšot (par ēdiena garšu)",
+       "ipa": "teist"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "*should* — vajadzēt (pienākums)",
+     "id": "g-should",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "*should* + darbības vārda pamatforma nozīmē „vajag” pienākuma vai padoma nozīmē: tā ir jādara, jo tā pieklājas vai tā ir pareizi. Latviski bieži saka arī „vajadzētu”."
+      },
+      {
+       "id": "g1.2",
+       "lv": "Aiz *should* nav *to*: *You should eat.* — Tev vajag ēst."
+      }
+     ]
+    },
+    {
+     "title": "Salīdzinājums",
+     "id": "g-salid",
+     "items": [
+      {
+       "id": "g2.1",
+       "en": "have to",
+       "lv": "vajadzēt aiz nepieciešamības"
+      },
+      {
+       "id": "g2.2",
+       "en": "should",
+       "lv": "vajadzēt pienākuma nozīmē"
+      },
+      {
+       "id": "g2.3",
+       "en": "I have to study.",
+       "lv": "Man jāmācās, jo tas ir nepieciešams."
+      },
+      {
+       "id": "g2.4",
+       "en": "I should study.",
+       "lv": "Man jāmācās, jo tas ir mans pienākums."
+      }
+     ]
+    },
+    {
+     "title": "*should* formas",
+     "id": "g-shouldf",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "*should* visās personās ir vienāds. Pēc *he* un *she* galotnes -s nav."
+      },
+      {
+       "id": "g3.1",
+       "en": "I should",
+       "lv": "man vajag"
+      },
+      {
+       "id": "g3.2",
+       "en": "you should",
+       "lv": "tev vajag"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she should",
+       "lv": "viņam / viņai vajag"
+      },
+      {
+       "id": "g3.4",
+       "en": "we should",
+       "lv": "mums vajag"
+      },
+      {
+       "id": "g3.5",
+       "en": "you should",
+       "lv": "jums vajag"
+      },
+      {
+       "id": "g3.6",
+       "en": "they should",
+       "lv": "viņiem / viņām vajag"
+      },
+      {
+       "id": "g3.7",
+       "lv": "Noliegumā pieliek *not*, jautājumā *should* liek priekšā. *do* nevajag: *You should not eat.* — Tev nevajag ēst. *Should I eat?* — Vai man vajag ēst?"
+      }
+     ]
+    },
+    {
+     "title": "*may* — drīkstēt",
+     "id": "g-may",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Arī *may* visās personās ir vienāds, un aiz tā nav *to*. Sarunā bieži saka arī *can*: *Can I eat?* — Vai es drīkstu ēst? *may* skan pieklājīgāk."
+      },
+      {
+       "id": "g4.1",
+       "en": "I may",
+       "lv": "es drīkstu"
+      },
+      {
+       "id": "g4.2",
+       "en": "you may",
+       "lv": "tu drīksti"
+      },
+      {
+       "id": "g4.3",
+       "en": "he / she may",
+       "lv": "viņš / viņa drīkst"
+      },
+      {
+       "id": "g4.4",
+       "en": "we may",
+       "lv": "mēs drīkstam"
+      },
+      {
+       "id": "g4.5",
+       "en": "you may",
+       "lv": "jūs drīkstat"
+      },
+      {
+       "id": "g4.6",
+       "en": "they may",
+       "lv": "viņi / viņas drīkst"
+      }
+     ]
+    },
+    {
+     "title": "Nedrīkst — *must not*",
+     "id": "g-mustnot",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "„Nedrīkst” angliski parasti ir *must not*. *may not* arī ir pareizi, bet to var saprast kā „varbūt ne”."
+      },
+      {
+       "id": "g5.2",
+       "en": "You must not eat the cherries.",
+       "lv": "Tu nedrīksti ēst ķiršus."
+      },
+      {
+       "id": "g5.3",
+       "en": "You should not eat the cherries.",
+       "lv": "Tev nevajag ēst ķiršus."
+      },
+      {
+       "id": "g5.4",
+       "en": "You do not have to eat the cherries.",
+       "lv": "Tev nav jāēd ķirši (vari arī neēst)."
+      }
+     ]
+    },
+    {
+     "title": "*eat* — ēst",
+     "id": "g-eat",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "*eat* ir parasts darbības vārds: pēc *he* un *she* pieliek -s."
+      },
+      {
+       "id": "g6.1",
+       "en": "I eat",
+       "lv": "es ēdu"
+      },
+      {
+       "id": "g6.2",
+       "en": "you eat",
+       "lv": "tu ēd"
+      },
+      {
+       "id": "g6.3",
+       "en": "he / she eats",
+       "lv": "viņš / viņa ēd"
+      },
+      {
+       "id": "g6.4",
+       "en": "we eat",
+       "lv": "mēs ēdam"
+      },
+      {
+       "id": "g6.5",
+       "en": "you eat",
+       "lv": "jūs ēdat"
+      },
+      {
+       "id": "g6.6",
+       "en": "they eat",
+       "lv": "viņi / viņas ēd"
+      }
+     ]
+    },
+    {
+     "title": "Labprāt",
+     "id": "g-like",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Vārda „labprāt” vietā angliski saka *like* + darbības vārds ar -ing. Var teikt arī *like to eat*."
+      },
+      {
+       "id": "g7.2",
+       "en": "I like eating cherries.",
+       "lv": "Es labprāt ēdu ķiršus."
+      },
+      {
+       "id": "g7.3",
+       "en": "The children like eating pears.",
+       "lv": "Bērni labprāt ēd bumbierus."
+      }
+     ]
+    },
+    {
+     "title": "*cut in half*",
+     "id": "g-half",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "„Pārgriezt uz pusēm” angliski ir *cut in half*. To, ko griež, liek tūlīt aiz *cut*. Ja ābolu nenosauc vēlreiz, saka *it*: *cut it in half*."
+      },
+      {
+       "id": "g8.2",
+       "en": "I cut the apple in half.",
+       "lv": "Es pārgriežu ābolu uz pusēm."
+      },
+      {
+       "id": "g8.3",
+       "en": "I may cut it in half.",
+       "lv": "Es drīkstu to pārgriezt uz pusēm."
+      }
+     ]
+    },
+    {
+     "title": "*some* un *any*",
+     "id": "g-some",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Daži, nedaudz — apgalvojumā *some*, jautājumā un noliegumā parasti *any*."
+      },
+      {
+       "id": "g9.2",
+       "en": "There are some pears here.",
+       "lv": "Šeit ir daži bumbieri."
+      },
+      {
+       "id": "g9.3",
+       "en": "Are there any plums here?",
+       "lv": "Vai šeit ir plūmes?"
+      },
+      {
+       "id": "g9.4",
+       "en": "There are not any cherries here.",
+       "lv": "Šeit nav ķiršu."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izruna",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Vārdā *should* burtu l neizrunā: *should* (šud)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Vārda sākumā kn izrunā kā n: *knife* (naif)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Burti ea var skanēt dažādi: *eat* (īt), bet *pear* (pea)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Burti ch skan kā latviešu č: *cherry* (ČEri)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Vārdā *half* burtu l neizrunā: *half* (hāf)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Pārtulko",
+   "intro": "Pasaki angliski. Kartītē pēc tam redzama atbilde.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kas ir vesels, kas drīkst strādāt?",
+       "en": "Who is healthy and who may work?",
+       "also": [
+        "Who is healthy and who can work?",
+        "Who is healthy, who may work?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Frenks ir vesels, viņš drīkst strādāt.",
+       "en": "Frank is healthy; he may work.",
+       "also": [
+        "Frank is healthy; he can work.",
+        "Frank is healthy, he may work."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Vai vectēvs drīkst strādāt?",
+       "en": "May Grandfather work?",
+       "also": [
+        "Can Grandfather work?",
+        "May the grandfather work?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Nē, vectēvs nedrīkst strādāt, jo viņš ir slims.",
+       "en": "No, Grandfather must not work because he is ill.",
+       "also": [
+        "No, Grandfather mustn't work because he's ill.",
+        "No, Grandfather may not work because he is ill.",
+        "No, the grandfather must not work because he is ill."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Mamma, vai es drīkstu ēst plūmes?",
+       "en": "Mum, may I eat the plums?",
+       "also": [
+        "Mum, can I eat the plums?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Nē, plūmes tev nevajag ēst, tās ir neienākušās.",
+       "en": "No, you should not eat the plums; they are unripe.",
+       "also": [
+        "No, you shouldn't eat the plums; they're unripe.",
+        "No, you should not eat the plums; they are not ripe."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Vai tu ēd ābolu vai bumbieri?",
+       "en": "Are you eating an apple or a pear?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Es ēdu bumbieri.",
+       "en": "I am eating a pear.",
+       "also": [
+        "I'm eating a pear."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Kā garšo bumbieris?",
+       "en": "How does the pear taste?",
+       "also": [
+        "What does the pear taste like?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Bumbieris garšo ļoti labi.",
+       "en": "The pear tastes very good."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kam jāmācās?",
+       "en": "Who has to study?",
+       "also": [
+        "Who must study?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Skolniekam jāmācās.",
+       "en": "The pupil has to study.",
+       "also": [
+        "The pupil must study."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Vai viņš grib tikt uz priekšu?",
+       "en": "Does he want to make progress?",
+       "also": [
+        "Does he want to get ahead?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Jā, viņš grib tikt uz priekšu.",
+       "en": "Yes, he wants to make progress.",
+       "also": [
+        "Yes, he wants to get ahead."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Vai bērns drīkst ņemt nazi?",
+       "en": "May the child take the knife?",
+       "also": [
+        "Can the child take the knife?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Bērnam nevajag ņemt nazi, jo nazis ir ass.",
+       "en": "The child should not take the knife because the knife is sharp.",
+       "also": [
+        "The child shouldn't take the knife because the knife is sharp."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,949 @@
+{
+ "id": "lesson20",
+ "title": "Lekcija 20",
+ "subtitle": "the house, stāvi, made of (no kā), into / out of",
+ "intro": "Divdesmitā lekcija: māja, stāvi, kārtas skaitļi, materiāls ar made of un laika vārdi.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Teksts / Lasīšana",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "This house is tall.",
+       "lv": "Šī māja ir augsta."
+      },
+      {
+       "id": "d.2",
+       "en": "It has three floors.",
+       "lv": "Tai ir trīs stāvi."
+      },
+      {
+       "id": "d.3",
+       "en": "There are windows and doors in the outside walls.",
+       "lv": "Mūros ir logi un durvis."
+      },
+      {
+       "id": "d.4",
+       "en": "The outside walls are made of stone.",
+       "lv": "Mūri ir no akmens."
+      },
+      {
+       "id": "d.5",
+       "en": "The inside walls and the doors are made of wood.",
+       "lv": "Iekšējās sienas un durvis ir no koka."
+      },
+      {
+       "id": "d.6",
+       "en": "The windows are made of glass.",
+       "lv": "Logi ir no stikla."
+      },
+      {
+       "id": "d.7",
+       "en": "There are ten flats in the house.",
+       "lv": "Mājā ir desmit dzīvokļu."
+      },
+      {
+       "id": "d.8",
+       "en": "Each flat has three rooms, a hall and a kitchen.",
+       "lv": "Katrā dzīvoklī ir trīs istabas, priekšnams un virtuve."
+      },
+      {
+       "id": "d.9",
+       "en": "Under the roof there is an attic.",
+       "lv": "Zem jumta ir bēniņi."
+      },
+      {
+       "id": "d.10",
+       "en": "Under the house there is a cellar.",
+       "lv": "Zem mājas ir pagrabs."
+      },
+      {
+       "id": "d.11",
+       "en": "There are three chimneys on the roof.",
+       "lv": "Uz jumta ir trīs skursteņi."
+      },
+      {
+       "id": "d.12",
+       "en": "The chimney sweep is climbing onto the roof. He is cleaning the chimneys.",
+       "lv": "Skursteņslaucītājs kāpj uz jumta. Viņš tīra skursteņus."
+      },
+      {
+       "id": "d.13",
+       "en": "The city has many houses.",
+       "lv": "Pilsētā ir daudz māju."
+      },
+      {
+       "id": "d.14",
+       "en": "There are many flats in the houses.",
+       "lv": "Mājās ir daudz dzīvokļu."
+      },
+      {
+       "id": "d.15",
+       "en": "Many people live in the flats.",
+       "lv": "Dzīvokļos dzīvo daudz cilvēku."
+      },
+      {
+       "id": "d.16",
+       "en": "All the people work.",
+       "lv": "Visi cilvēki strādā."
+      },
+      {
+       "id": "d.17",
+       "en": "All the people have to work.",
+       "lv": "Visiem cilvēkiem jāstrādā."
+      },
+      {
+       "id": "d.18",
+       "en": "We live on the third floor.",
+       "lv": "Mēs dzīvojam ceturtajā stāvā."
+      },
+      {
+       "id": "d.19",
+       "en": "I have to carry the firewood up to the third floor.",
+       "lv": "Man jānes malka uz ceturto stāvu."
+      },
+      {
+       "id": "d.20",
+       "en": "I am carrying the firewood to the kitchen.",
+       "lv": "Es nesu malku uz virtuvi."
+      },
+      {
+       "id": "d.21",
+       "en": "I am putting the firewood into the stove.",
+       "lv": "Es lieku malku krāsnī."
+      },
+      {
+       "id": "d.22",
+       "en": "I am lighting the firewood.",
+       "lv": "Es aizdedzinu malku."
+      },
+      {
+       "id": "d.23",
+       "en": "Soon the firewood is burning with a clear, bright flame.",
+       "lv": "Drīz malka deg gaišā, spožā liesmā."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Vārdiņi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "the house",
+       "lv": "māja",
+       "ipa": "dhe haus"
+      },
+      {
+       "id": "v.2",
+       "en": "the floor",
+       "lv": "stāvs; grīda",
+       "ipa": "dhe flō"
+      },
+      {
+       "id": "v.3",
+       "en": "the stone wall",
+       "lv": "mūris",
+       "ipa": "dhe stoun wōl"
+      },
+      {
+       "id": "v.4",
+       "en": "the stone",
+       "lv": "akmens",
+       "ipa": "dhe stoun"
+      },
+      {
+       "id": "v.5",
+       "en": "the wood",
+       "lv": "koks (materiāls)",
+       "ipa": "dhe wud"
+      },
+      {
+       "id": "v.6",
+       "en": "the firewood",
+       "lv": "malka",
+       "ipa": "dhe FAIewud"
+      },
+      {
+       "id": "v.7",
+       "en": "the glass",
+       "lv": "stikls",
+       "ipa": "dhe glās"
+      },
+      {
+       "id": "v.8",
+       "en": "made of glass",
+       "lv": "no stikla",
+       "ipa": "meid ov glās"
+      },
+      {
+       "id": "v.9",
+       "en": "the flat",
+       "lv": "dzīvoklis",
+       "ipa": "dhe flät"
+      },
+      {
+       "id": "v.10",
+       "en": "the hall",
+       "lv": "priekšnams",
+       "ipa": "dhe hōl"
+      },
+      {
+       "id": "v.11",
+       "en": "the kitchen",
+       "lv": "virtuve",
+       "ipa": "dhe KIčin"
+      },
+      {
+       "id": "v.12",
+       "en": "the roof",
+       "lv": "jumts",
+       "ipa": "dhe rūf"
+      },
+      {
+       "id": "v.13",
+       "en": "the attic",
+       "lv": "bēniņi",
+       "ipa": "dhī ÄTik"
+      },
+      {
+       "id": "v.14",
+       "en": "the cellar",
+       "lv": "pagrabs",
+       "ipa": "dhe SEle"
+      },
+      {
+       "id": "v.15",
+       "en": "the chimney",
+       "lv": "skurstenis",
+       "ipa": "dhe ČIMni"
+      },
+      {
+       "id": "v.16",
+       "en": "the chimney sweep",
+       "lv": "skursteņslaucītājs",
+       "ipa": "dhe ČIMni swīp"
+      },
+      {
+       "id": "v.17",
+       "en": "the city",
+       "lv": "pilsēta",
+       "ipa": "dhe SIti"
+      },
+      {
+       "id": "v.18",
+       "en": "live",
+       "lv": "dzīvot",
+       "ipa": "liv"
+      },
+      {
+       "id": "v.19",
+       "en": "carry",
+       "lv": "nest",
+       "ipa": "KÄri"
+      },
+      {
+       "id": "v.20",
+       "en": "climb",
+       "lv": "kāpt (augšā)",
+       "ipa": "klaim"
+      },
+      {
+       "id": "v.21",
+       "en": "put into",
+       "lv": "ielikt, iebāzt",
+       "ipa": "put INtu"
+      },
+      {
+       "id": "v.22",
+       "en": "the stove",
+       "lv": "krāsns",
+       "ipa": "dhe stouv"
+      },
+      {
+       "id": "v.23",
+       "en": "light",
+       "lv": "aizdedzināt",
+       "ipa": "lait"
+      },
+      {
+       "id": "v.24",
+       "en": "soon",
+       "lv": "drīz",
+       "ipa": "sūn"
+      },
+      {
+       "id": "v.25",
+       "en": "burn",
+       "lv": "degt",
+       "ipa": "bēn"
+      },
+      {
+       "id": "v.26",
+       "en": "the flame",
+       "lv": "liesma",
+       "ipa": "dhe fleim"
+      },
+      {
+       "id": "v.27",
+       "en": "clear",
+       "lv": "gaišs, skaidrs",
+       "ipa": "klia"
+      },
+      {
+       "id": "v.28",
+       "en": "bright",
+       "lv": "spožs, gaišs",
+       "ipa": "brait"
+      },
+      {
+       "id": "v.29",
+       "en": "the door",
+       "lv": "durvis",
+       "ipa": "dhe dō"
+      },
+      {
+       "id": "v.30",
+       "en": "the window",
+       "lv": "logs",
+       "ipa": "dhe WINdou"
+      },
+      {
+       "id": "v.31",
+       "en": "the person, the people",
+       "lv": "cilvēks, cilvēki",
+       "ipa": "dhe PĒsen, dhe PĪpl"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "Stāvs un dzīvoklis",
+     "id": "g-stavs",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Lielbritānijā pirmais stāvs ir *the ground floor*, bet *the first floor* ir mūsu otrais stāvs. Tāpēc „ceturtais stāvs” ir *the third floor*. ASV stāvus skaita tāpat kā latviski."
+      },
+      {
+       "id": "g1.2",
+       "en": "We live on the third floor.",
+       "lv": "Mēs dzīvojam ceturtajā stāvā."
+      },
+      {
+       "id": "g1.3",
+       "en": "The flat has three rooms.",
+       "lv": "Dzīvoklī ir trīs istabas."
+      },
+      {
+       "id": "g1.4",
+       "lv": "Stāvā — *on*: *on the third floor*. Dzīvoklī — *in*: *in the flat*. *floor* nozīmē arī „grīda”."
+      }
+     ]
+    },
+    {
+     "title": "Kārtas skaitļi",
+     "id": "g-karta",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Kārtas skaitli parasti darina ar -th: *four* → *fourth*. Pirmie trīs jāiemācās. Priekšā parasti ir *the*: *the second floor*. Pēc dzimtes tie nemainās."
+      },
+      {
+       "id": "g2.2",
+       "en": "first",
+       "lv": "pirmais, pirmā"
+      },
+      {
+       "id": "g2.3",
+       "en": "second",
+       "lv": "otrais, otrā"
+      },
+      {
+       "id": "g2.4",
+       "en": "third",
+       "lv": "trešais, trešā"
+      },
+      {
+       "id": "g2.5",
+       "en": "fourth",
+       "lv": "ceturtais, ceturtā"
+      },
+      {
+       "id": "g2.6",
+       "en": "fifth",
+       "lv": "piektais, piektā"
+      }
+     ]
+    },
+    {
+     "title": "No kā? — *made of* + materiāls",
+     "id": "g-de",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Materiālu, no kā kaut kas ir, sauc ar *made of*, bez artikula. Jautājumā *of* paliek beigās: *What are the doors made of?* — No kā ir durvis?"
+      },
+      {
+       "id": "g3.2",
+       "en": "The outside walls are made of stone.",
+       "lv": "Mūri ir no akmens."
+      },
+      {
+       "id": "g3.3",
+       "en": "The doors are made of wood.",
+       "lv": "Durvis ir no koka."
+      },
+      {
+       "id": "g3.4",
+       "en": "The windows are made of glass.",
+       "lv": "Logi ir no stikla."
+      },
+      {
+       "id": "g3.5",
+       "lv": "*wall* nozīmē gan „siena”, gan „mūris”. Mājas ārējie mūri ir *the outside walls*, bet atsevišķs akmens mūris — *a stone wall*."
+      }
+     ]
+    },
+    {
+     "title": "Kad? — laika vārdi",
+     "id": "g-kad",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Angliski „kad?” ir *when?*. Vārds *ago* (pirms) stāv aiz laika, nevis priekšā. Bieži lietotie laika vārdi:"
+      },
+      {
+       "id": "g4.2",
+       "en": "during the day",
+       "lv": "dienā"
+      },
+      {
+       "id": "g4.3",
+       "en": "at night",
+       "lv": "naktī"
+      },
+      {
+       "id": "g4.4",
+       "en": "in summer",
+       "lv": "vasarā"
+      },
+      {
+       "id": "g4.5",
+       "en": "in January",
+       "lv": "janvārī"
+      },
+      {
+       "id": "g4.6",
+       "en": "three days ago",
+       "lv": "pirms trim dienām"
+      }
+     ]
+    },
+    {
+     "title": "*into*, *onto*, *out of*",
+     "id": "g-al",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Kur? — *in* (iekšā) un *on* (uz). Kurp? — *into* un *onto*. „Ārā no” ir *out of*. Artikuls *the* vienmēr paliek atsevišķi."
+      },
+      {
+       "id": "g5.2",
+       "en": "He is climbing onto the roof.",
+       "lv": "Viņš kāpj uz jumta. (kurp?)"
+      },
+      {
+       "id": "g5.3",
+       "en": "He is standing on the roof.",
+       "lv": "Viņš stāv uz jumta. (kur?)"
+      },
+      {
+       "id": "g5.4",
+       "en": "into the kitchen, out of the house",
+       "lv": "virtuvē (kurp?), ārā no mājas"
+      },
+      {
+       "id": "g5.5",
+       "en": "in the flat",
+       "lv": "dzīvoklī (kur?)"
+      }
+     ]
+    },
+    {
+     "title": "Lietvārds + lietvārds",
+     "id": "g-salikt",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Divus lietvārdus angliski bieži liek blakus. Galvenais ir pēdējais vārds, pirmais pasaka, kāds tas ir. Daļu raksta atsevišķi, daļu — kopā."
+      },
+      {
+       "id": "g6.2",
+       "en": "the kitchen door",
+       "lv": "virtuves durvis"
+      },
+      {
+       "id": "g6.3",
+       "en": "the stone house",
+       "lv": "akmens māja"
+      },
+      {
+       "id": "g6.4",
+       "en": "the chimney sweep",
+       "lv": "skursteņslaucītājs"
+      },
+      {
+       "id": "g6.5",
+       "en": "the grandmother",
+       "lv": "vecmāmiņa"
+      }
+     ]
+    },
+    {
+     "title": "*light* — aizdedzināt",
+     "id": "g-encender",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "*light* ir vairākas nozīmes: „aizdedzināt”, „gaisma” un „viegls” vai „gaišs”. Nozīmi saprot no teikuma."
+      },
+      {
+       "id": "g7.1",
+       "en": "I light",
+       "lv": "es aizdedzinu"
+      },
+      {
+       "id": "g7.2",
+       "en": "you light",
+       "lv": "tu aizdedzini"
+      },
+      {
+       "id": "g7.3",
+       "en": "he / she lights",
+       "lv": "viņš / viņa aizdedzina"
+      },
+      {
+       "id": "g7.4",
+       "en": "we light",
+       "lv": "mēs aizdedzinām"
+      },
+      {
+       "id": "g7.5",
+       "en": "you light",
+       "lv": "jūs aizdedzināt"
+      },
+      {
+       "id": "g7.6",
+       "en": "they light",
+       "lv": "viņi / viņas aizdedzina"
+      }
+     ]
+    },
+    {
+     "title": "*carry* un *climb*",
+     "id": "g-subir",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "*carry* — nest, *climb* — kāpt. Ja nes augšā, pieliek *up*. Pēc *he* un *she*: *he carries* (y → ies), *he climbs*."
+      },
+      {
+       "id": "g8.2",
+       "en": "I am carrying the firewood up to the third floor.",
+       "lv": "Es nesu malku uz ceturto stāvu."
+      },
+      {
+       "id": "g8.3",
+       "en": "The chimney sweep is climbing onto the roof.",
+       "lv": "Skursteņslaucītājs kāpj uz jumta."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izruna",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Burtu b vārda *climb* beigās neizrunā: (klaim)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Burtus oo izrunā gan gari, gan īsi: *roof* (rūf), *soon* (sūn), bet *wood* (wud)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Burti ch un tch skan kā č: *chimney* (ČIMni), *kitchen* (KIčin)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Burtus gh vārdos *light* (lait) un *bright* (brait) neizrunā."
+      },
+      {
+       "id": "i.5",
+       "lv": "Vārdos *door* (dō) un *floor* (flō) burtus oo izrunā kā garu ō, bet r Lielbritānijā neizrunā."
+      },
+      {
+       "id": "i.6",
+       "lv": "Vārdā *live* i ir īss, un beigu e neizrunā: (liv)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Vingrinājums",
+   "intro": "Kur? — *in* vai *on*, kurp? — *into*. Atceries: *in front of*, bet *under* un *cross* ir bez *of*.",
+   "groups": [
+    {
+     "title": "Ieliec *in*, *on*, *into*, *of* vai *the*",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "en": "The wolf lives ... the forest.",
+       "answer": "The wolf lives in the forest."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "en": "This man lives ... the house.",
+       "answer": "This man lives in the house."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "en": "The chimney sweep is standing ... the roof.",
+       "answer": "The chimney sweep is standing on the roof."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "en": "The farmer works ... the field.",
+       "answer": "The farmer works in the field."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "en": "The farmer is working ... the meadow.",
+       "answer": "The farmer is working in the meadow."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "en": "The woodcutter is sawing the wood ... the barn.",
+       "answer": "The woodcutter is sawing the wood in the barn."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "en": "The pupil is putting the glass ... the table.",
+       "answer": "The pupil is putting the glass on the table."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "en": "The hunter is going ... the forest.",
+       "answer": "The hunter is going into the forest."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "en": "The cat is crawling under ... bench.",
+       "answer": "The cat is crawling under the bench."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "en": "The ball is rolling under ... wardrobe.",
+       "answer": "The ball is rolling under the wardrobe."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "en": "This man is crossing ... bridge.",
+       "answer": "This man is crossing the bridge."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "en": "That man is standing under ... bridge.",
+       "answer": "That man is standing under the bridge."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "en": "There is a mirror ... the wall.",
+       "answer": "There is a mirror on the wall."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "en": "The brother is putting the vase in front ... the mirror.",
+       "answer": "The brother is putting the vase in front of the mirror."
+      },
+      {
+       "id": "f.15",
+       "type": "fill",
+       "en": "The child likes going out ... the street.",
+       "answer": "The child likes going out into the street."
+      },
+      {
+       "id": "f.16",
+       "type": "fill",
+       "en": "The child likes playing ... the street.",
+       "answer": "The child likes playing in the street."
+      },
+      {
+       "id": "f.17",
+       "type": "fill",
+       "en": "The child likes playing ... the garden.",
+       "answer": "The child likes playing in the garden."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Pārtulko",
+   "intro": "Pasaki angliski. Kartītē pēc tam redzama atbilde.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kas ir augsts?",
+       "en": "What is tall?",
+       "also": [
+        "What's tall?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Cik stāvu ir mājai?",
+       "en": "How many floors does the house have?",
+       "also": [
+        "How many floors has the house got?",
+        "How many floors are there in the house?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kur ir logi un durvis?",
+       "en": "Where are the windows and doors?",
+       "also": [
+        "Where are the windows and the doors?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "No kā ir mūri?",
+       "en": "What are the outside walls made of?",
+       "also": [
+        "What are the walls made of?",
+        "What are the stone walls made of?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "No kā ir durvis?",
+       "en": "What are the doors made of?",
+       "also": [
+        "What is the door made of?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "No kā ir logi?",
+       "en": "What are the windows made of?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Kur ir desmit dzīvokļu?",
+       "en": "Where are there ten flats?",
+       "also": [
+        "Where are the ten flats?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Kas ir katrā dzīvoklī?",
+       "en": "What is there in each flat?",
+       "also": [
+        "What is in each flat?",
+        "What does each flat have?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Kur ir pagrabs?",
+       "en": "Where is the cellar?",
+       "also": [
+        "Where's the cellar?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Kur ir bēniņi?",
+       "en": "Where is the attic?",
+       "also": [
+        "Where's the attic?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kur ir trīs skursteņi?",
+       "en": "Where are there three chimneys?",
+       "also": [
+        "Where are the three chimneys?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Kurp kāpj skursteņslaucītājs?",
+       "en": "Where is the chimney sweep climbing?",
+       "also": [
+        "Where is the chimney sweep climbing to?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Kur viņš stāv?",
+       "en": "Where is he standing?",
+       "also": [
+        "Where's he standing?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Ko viņš dara?",
+       "en": "What is he doing?",
+       "also": [
+        "What's he doing?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Kas ir pilsētā?",
+       "en": "What does the city have?",
+       "also": [
+        "What is there in the city?",
+        "What has the city got?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Kur ir daudz dzīvokļu?",
+       "en": "Where are there many flats?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Kur dzīvo daudz cilvēku?",
+       "en": "Where do many people live?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Kas strādā?",
+       "en": "Who works?",
+       "also": [
+        "Who is working?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Kam jāstrādā?",
+       "en": "Who has to work?",
+       "also": [
+        "Who must work?"
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Kurā stāvā tu dzīvo?",
+       "en": "Which floor do you live on?",
+       "also": [
+        "What floor do you live on?"
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Kurp tev jānes malka?",
+       "en": "Where do you have to carry the firewood?",
+       "also": [
+        "Where do you have to carry the firewood to?",
+        "Where must you carry the firewood?"
+       ]
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Kurp tu liec malku?",
+       "en": "Where are you putting the firewood?",
+       "also": [
+        "Where do you put the firewood?"
+       ]
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Ko tu aizdedzini?",
+       "en": "What are you lighting?",
+       "also": [
+        "What do you light?"
+       ]
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Kas deg gaiši?",
+       "en": "What is burning brightly?",
+       "also": [
+        "What burns brightly?"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

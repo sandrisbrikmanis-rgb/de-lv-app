@@ -1,0 +1,479 @@
+{
+ "id": "lesson7",
+ "title": "Lekcija 7",
+ "subtitle": "Pavēles izteiksme, pieklājīga uzruna un daudzskaitlis",
+ "intro": "Septītā lekcija: pavēles izteiksme, pieklājīga uzruna un daudzskaitlis.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogi / teikumi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Jack, sing a song! What are you doing? I am singing a song.",
+       "lv": "Džek, dziedi dziesmu! Ko tu dari? Es dziedu dziesmu."
+      },
+      {
+       "id": "d.2",
+       "en": "Jack and Helen, sing a song! What are you doing? We are singing a song.",
+       "lv": "Džek un Helēna, dziediet dziesmu! Ko jūs darāt? Mēs dziedam dziesmu."
+      },
+      {
+       "id": "d.3",
+       "en": "Mrs Miller, please sing a song! What are you doing? I am singing a song.",
+       "lv": "Millera kundze, dziediet, lūdzu, dziesmu! Ko Jūs darāt? Es dziedu dziesmu."
+      },
+      {
+       "id": "d.4",
+       "en": "Jack, count the plates! What is Jack doing? He is counting the plates.",
+       "lv": "Džek, skaiti šķīvjus! Ko dara Džeks? Viņš skaita šķīvjus."
+      },
+      {
+       "id": "d.5",
+       "en": "Jack and Helen, count the plates! What are Jack and Helen doing? They are counting the plates.",
+       "lv": "Džek un Helēna, skaitiet šķīvjus! Ko dara Džeks un Helēna? Viņi skaita šķīvjus."
+      },
+      {
+       "id": "d.6",
+       "en": "Mrs Miller, please count the plates!",
+       "lv": "Millera kundze, skaitiet, lūdzu, šķīvjus!"
+      },
+      {
+       "id": "d.7",
+       "en": "Jack, open the window! What is Jack doing? He is opening the window.",
+       "lv": "Džek, atver logu! Ko dara Džeks? Viņš atver logu."
+      },
+      {
+       "id": "d.8",
+       "en": "Jack and Helen, open the windows! What are Jack and Helen doing? They are opening the windows.",
+       "lv": "Džek un Helēna, atveriet logus! Ko dara Džeks un Helēna? Viņi atver logus."
+      },
+      {
+       "id": "d.9",
+       "en": "Mrs Miller, please open all the windows!",
+       "lv": "Millera kundze, atveriet, lūdzu, visus logus!"
+      },
+      {
+       "id": "d.10",
+       "en": "Mrs Miller is opening all the windows.",
+       "lv": "Millera kundze atver visus logus."
+      },
+      {
+       "id": "d.0",
+       "lv": "Kad kaut ko rāda vai iepazīstina, angliski par vienu lietu saka *This is …*, par vairākām — *These are …*. Latviski šeit ir „tas ir” un „tie ir”."
+      },
+      {
+       "id": "d.11",
+       "en": "This is the mirror. These are the mirrors.",
+       "lv": "Tas ir spogulis. Tie ir spoguļi."
+      },
+      {
+       "id": "d.12",
+       "en": "This is the cloth. These are the cloths.",
+       "lv": "Tā ir lupata. Tās ir lupatas."
+      },
+      {
+       "id": "d.13",
+       "en": "This is the spade. These are the spades.",
+       "lv": "Tā ir lāpsta. Tās ir lāpstas."
+      },
+      {
+       "id": "d.14",
+       "en": "This is the broom. These are the brooms.",
+       "lv": "Tā ir slota. Tās ir slotas."
+      },
+      {
+       "id": "d.15",
+       "en": "This is the dustpan. These are the dustpans.",
+       "lv": "Tā ir lāpstiņa. Tās ir lāpstiņas."
+      },
+      {
+       "id": "d.16",
+       "en": "This is the bowl. These are the bowls.",
+       "lv": "Tā ir bļoda. Tās ir bļodas."
+      },
+      {
+       "id": "d.17",
+       "en": "This is the room. These are the rooms.",
+       "lv": "Tā ir istaba. Tās ir istabas."
+      },
+      {
+       "id": "d.18",
+       "en": "This is the bank. These are the banks.",
+       "lv": "Tas ir krasts. Tie ir krasti."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Vārdi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "sing",
+       "lv": "dziedāt",
+       "ipa": "sing"
+      },
+      {
+       "id": "v.2",
+       "en": "sing!",
+       "lv": "dziedi!",
+       "ipa": "sing"
+      },
+      {
+       "id": "v.3",
+       "en": "sing!",
+       "lv": "dziediet! (vairākiem)",
+       "ipa": "sing"
+      },
+      {
+       "id": "v.4",
+       "en": "please sing!",
+       "lv": "dziediet, lūdzu! (pieklājīgi)",
+       "ipa": "plīz sing"
+      },
+      {
+       "id": "v.5",
+       "en": "the song",
+       "lv": "dziesma",
+       "ipa": "dhe song"
+      },
+      {
+       "id": "v.6",
+       "en": "you",
+       "lv": "Jūs",
+       "ipa": "jū"
+      },
+      {
+       "id": "v.7",
+       "en": "count",
+       "lv": "skaitīt",
+       "ipa": "kaunt"
+      },
+      {
+       "id": "v.8",
+       "en": "Mrs Miller",
+       "lv": "Millera kundze",
+       "ipa": "MIsiz MIla"
+      },
+      {
+       "id": "v.9",
+       "en": "open",
+       "lv": "atvērt",
+       "ipa": "OUpen"
+      },
+      {
+       "id": "v.10",
+       "en": "the window",
+       "lv": "logs",
+       "ipa": "dhe WINdou"
+      },
+      {
+       "id": "v.11",
+       "en": "all",
+       "lv": "visi, visas",
+       "ipa": "ōl"
+      },
+      {
+       "id": "v.12",
+       "en": "the mirror",
+       "lv": "spogulis",
+       "ipa": "dhe MIra"
+      },
+      {
+       "id": "v.13",
+       "en": "the cloth",
+       "lv": "lupata",
+       "ipa": "dhe kloth"
+      },
+      {
+       "id": "v.14",
+       "en": "the spade",
+       "lv": "lāpsta (rakšanai)",
+       "ipa": "dhe speid"
+      },
+      {
+       "id": "v.15",
+       "en": "the broom",
+       "lv": "slota",
+       "ipa": "dhe brūm"
+      },
+      {
+       "id": "v.16",
+       "en": "the dustpan",
+       "lv": "lāpstiņa (putekļiem)",
+       "ipa": "dhe DASTpän"
+      },
+      {
+       "id": "v.17",
+       "en": "the bowl",
+       "lv": "bļoda",
+       "ipa": "dhe boul"
+      },
+      {
+       "id": "v.18",
+       "en": "the room",
+       "lv": "istaba",
+       "ipa": "dhe rūm"
+      },
+      {
+       "id": "v.19",
+       "en": "the bank",
+       "lv": "krasts (upes malā); tas pats vārds nozīmē arī „banka”",
+       "ipa": "dhe bänk"
+      },
+      {
+       "id": "v.20",
+       "en": "please",
+       "lv": "lūdzu",
+       "ipa": "plīz"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izruna",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Divus burtus oo vārdos *broom* (brūm) un *room* (rūm) izrunā kā garu ū."
+      },
+      {
+       "id": "i.2",
+       "lv": "Burtus ow vārdos *window* (WINdou) un *bowl* (boul) izrunā kā ou. Vārdā *now* (nau) tie skan kā au."
+      },
+      {
+       "id": "i.3",
+       "lv": "Burtus er un or vārda beigās izrunā kā īsu, neuzsvērtu a, un r nedzird: *Miller* (MIla), *mirror* (MIra)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "1. Pavēle vienam cilvēkam",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Pavēle angliski ir darbības vārda pamatforma. Galotnes nav, un vārdu *you* nesaka."
+      },
+      {
+       "id": "g1.2",
+       "en": "sing!, count!, open!, answer!",
+       "lv": "dziedi!, skaiti!, atver!, atbildi!"
+      },
+      {
+       "id": "g1.3",
+       "lv": "Izņēmumu gandrīz nav: arī vārdiem, kas tagadnē mainās, pavēlē ir pamatforma (*he goes*, bet *Go!*)."
+      },
+      {
+       "id": "g1.4",
+       "en": "come!, go!, do!, go out!",
+       "lv": "nāc!, ej!, dari!, ej ārā!"
+      }
+     ]
+    },
+    {
+     "title": "2. Pavēle vairākiem cilvēkiem",
+     "id": "g-vos",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Pavēle vairākiem cilvēkiem ir tieši tāda pati. Kam to saka, saprot no uzrunas: *Jack, sing!* — Džek, dziedi! *Jack and Helen, sing!* — Džek un Helēna, dziediet!"
+      },
+      {
+       "id": "g2.2",
+       "en": "sing!, count!, open!, answer!, come!, go!",
+       "lv": "dziediet!, skaitiet!, atveriet!, atbildiet!, nāciet!, ejiet!"
+      }
+     ]
+    },
+    {
+     "title": "3. Pieklājīga pavēle",
+     "id": "g-usted",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Īpašas pieklājības formas nav. Lai lūgtu pieklājīgi, pievieno *please* — lūdzu. Teikuma sākumā komatu aiz tā neliek, bet beigās pirms *please* komats ir."
+      },
+      {
+       "id": "g3.2",
+       "en": "Please sing! Sing, please!",
+       "lv": "Dziediet, lūdzu!"
+      },
+      {
+       "id": "g3.3",
+       "en": "Please open the window! Open the window, please!",
+       "lv": "Atveriet, lūdzu, logu!"
+      },
+      {
+       "id": "g3.4",
+       "lv": "Uzrunā *Mrs* un uzvārds nozīmē „kundze”, *Mr* un uzvārds — „kungs”: *Mrs Miller* — Millera kundze, *Mr Miller* — Millera kungs. Artikula pirms tiem nav."
+      }
+     ]
+    },
+    {
+     "title": "4. Noliegta pavēle: *don't*",
+     "id": "g-dont",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Ja kaut ko nedrīkst vai nevajag darīt, pirms darbības vārda liek *don't*. Pilnā forma ir *do not*."
+      },
+      {
+       "id": "g4.2",
+       "en": "Don't sing! Don't open the window!",
+       "lv": "Nedziedi! Neatver logu!"
+      },
+      {
+       "id": "g4.3",
+       "en": "Please don't go!",
+       "lv": "Lūdzu, neej! Lūdzu, neejiet!"
+      }
+     ]
+    },
+    {
+     "title": "5. *count* — skaitīt",
+     "id": "g-contar",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "I count",
+       "lv": "es skaitu"
+      },
+      {
+       "id": "g5.2",
+       "en": "you count",
+       "lv": "tu skaiti"
+      },
+      {
+       "id": "g5.3",
+       "en": "he / she counts",
+       "lv": "viņš / viņa skaita"
+      },
+      {
+       "id": "g5.4",
+       "en": "we count",
+       "lv": "mēs skaitām"
+      },
+      {
+       "id": "g5.5",
+       "en": "you count",
+       "lv": "jūs skaitāt"
+      },
+      {
+       "id": "g5.6",
+       "en": "they count",
+       "lv": "viņi / viņas skaita"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Vingrinājums",
+   "intro": "Nosauc trīs pavēles: parasto, noliegto un pieklājīgo.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "ask: Ask! / Don't ask! / Please ask!",
+       "lv": "jautāt — jautā! / nejautā! / jautājiet, lūdzu!"
+      },
+      {
+       "id": "u.2",
+       "en": "answer: Answer! / Don't answer! / Please answer!",
+       "lv": "atbildēt — atbildi! / neatbildi! / atbildiet, lūdzu!"
+      },
+      {
+       "id": "u.3",
+       "en": "praise: Praise him! / Don't praise him! / Please praise him!",
+       "lv": "slavēt — slavē viņu! / neslavē viņu! / slavējiet viņu, lūdzu!"
+      },
+      {
+       "id": "u.4",
+       "en": "love: Love him! / Don't love him! / Please love him!",
+       "lv": "mīlēt — mīli viņu! / nemīli viņu! / mīliet viņu, lūdzu!"
+      },
+      {
+       "id": "u.5",
+       "en": "count: Count! / Don't count! / Please count!",
+       "lv": "skaitīt — skaiti! / neskaiti! / skaitiet, lūdzu!"
+      },
+      {
+       "id": "u.6",
+       "en": "show: Show it! / Don't show it! / Please show it!",
+       "lv": "rādīt — rādi to! / nerādi to! / rādiet to, lūdzu!"
+      },
+      {
+       "id": "u.7",
+       "en": "draw: Draw! / Don't draw! / Please draw!",
+       "lv": "zīmēt — zīmē! / nezīmē! / zīmējiet, lūdzu!"
+      },
+      {
+       "id": "u.8",
+       "en": "do sums: Do sums! / Don't do sums! / Please do sums!",
+       "lv": "rēķināt — rēķini! / nerēķini! / rēķiniet, lūdzu!"
+      },
+      {
+       "id": "u.9",
+       "en": "work: Work! / Don't work! / Please work!",
+       "lv": "strādāt — strādā! / nestrādā! / strādājiet, lūdzu!"
+      },
+      {
+       "id": "u.10",
+       "en": "come: Come! / Don't come! / Please come!",
+       "lv": "nākt — nāc! / nenāc! / nāciet, lūdzu!"
+      },
+      {
+       "id": "u.11",
+       "en": "go: Go! / Don't go! / Please go!",
+       "lv": "iet — ej! / neej! / ejiet, lūdzu!"
+      },
+      {
+       "id": "u.12",
+       "en": "stand: Stand! / Don't stand! / Please stand!",
+       "lv": "stāvēt — stāvi! / nestāvi! / stāviet, lūdzu!"
+      },
+      {
+       "id": "u.13",
+       "en": "open: Open it! / Don't open it! / Please open it!",
+       "lv": "atvērt — atver to! / neatver to! / atveriet to, lūdzu!"
+      },
+      {
+       "id": "u.14",
+       "en": "sing: Sing! / Don't sing! / Please sing!",
+       "lv": "dziedāt — dziedi! / nedziedi! / dziediet, lūdzu!"
+      },
+      {
+       "id": "u.15",
+       "en": "do: Do it! / Don't do it! / Please do it!",
+       "lv": "darīt — dari to! / nedari to! / dariet to, lūdzu!"
+      },
+      {
+       "id": "u.16",
+       "en": "take: Take it! / Don't take it! / Please take it!",
+       "lv": "ņemt — ņem to! / neņem to! / ņemiet to, lūdzu!"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

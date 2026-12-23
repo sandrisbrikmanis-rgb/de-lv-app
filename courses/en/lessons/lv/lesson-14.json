@@ -1,0 +1,644 @@
+{
+ "id": "lesson14",
+ "title": "Lekcija 14",
+ "subtitle": "have to / must, want to, like",
+ "intro": "Četrpadsmitā lekcija: have to un must (vajag, jādara), want to (gribēt) un like (patikt, garšot).",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Teksts / Lasīšana",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I have to study because I want to make progress.",
+       "lv": "Man jāmācās, jo es gribu tikt uz priekšu."
+      },
+      {
+       "id": "d.2",
+       "en": "You have to study because you want to make progress.",
+       "lv": "Tev jāmācās, jo tu gribi tikt uz priekšu."
+      },
+      {
+       "id": "d.3",
+       "en": "He has to study because he wants to make progress.",
+       "lv": "Viņam jāmācās, jo viņš grib tikt uz priekšu."
+      },
+      {
+       "id": "d.4",
+       "en": "She has to study because she wants to make progress.",
+       "lv": "Viņai jāmācās, jo viņa grib tikt uz priekšu."
+      },
+      {
+       "id": "d.5",
+       "en": "The child has to study because he wants to make progress.",
+       "lv": "Bērnam jāmācās, jo viņš grib tikt uz priekšu."
+      },
+      {
+       "id": "d.6",
+       "en": "We have to study because we want to make progress.",
+       "lv": "Mums jāmācās, jo mēs gribam tikt uz priekšu."
+      },
+      {
+       "id": "d.7",
+       "en": "You have to study because you want to make progress.",
+       "lv": "Jums jāmācās, jo jūs gribat tikt uz priekšu."
+      },
+      {
+       "id": "d.8",
+       "en": "They have to study because they want to make progress.",
+       "lv": "Viņiem jāmācās, jo viņi grib tikt uz priekšu."
+      },
+      {
+       "id": "d.9",
+       "en": "I do not want to eat the soup because I do not like it.",
+       "lv": "Es negribu ēst zupu, jo tā man negaršo."
+      },
+      {
+       "id": "d.10",
+       "en": "You do not want to eat the soup because you do not like it.",
+       "lv": "Tu negribi ēst zupu, jo tā tev negaršo."
+      },
+      {
+       "id": "d.11",
+       "en": "He does not want to eat the soup because he does not like it.",
+       "lv": "Viņš negrib ēst zupu, jo tā viņam negaršo."
+      },
+      {
+       "id": "d.12",
+       "en": "She does not want to eat the soup because she does not like it.",
+       "lv": "Viņa negrib ēst zupu, jo tā viņai negaršo."
+      },
+      {
+       "id": "d.13",
+       "en": "The child does not want to eat the soup because he does not like it.",
+       "lv": "Bērns negrib ēst zupu, jo tā viņam negaršo."
+      },
+      {
+       "id": "d.14",
+       "en": "We do not want to eat the soup because we do not like it.",
+       "lv": "Mēs negribam ēst zupu, jo tā mums negaršo."
+      },
+      {
+       "id": "d.15",
+       "en": "You do not want to eat the soup because you do not like it.",
+       "lv": "Jūs negribat ēst zupu, jo tā jums negaršo."
+      },
+      {
+       "id": "d.16",
+       "en": "They do not want to eat the soup because they do not like it.",
+       "lv": "Viņi negrib ēst zupu, jo tā viņiem negaršo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Vārdiņi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "have to",
+       "lv": "vajadzēt, būt jādara",
+       "ipa": "häf tu"
+      },
+      {
+       "id": "v.2",
+       "en": "I have to",
+       "lv": "man vajag, man jādara",
+       "ipa": "ai häf tu"
+      },
+      {
+       "id": "v.3",
+       "en": "you have to",
+       "lv": "tev vajag, tev jādara",
+       "ipa": "jū häf tu"
+      },
+      {
+       "id": "v.4",
+       "en": "he has to",
+       "lv": "viņam vajag, viņam jādara",
+       "ipa": "hī häs tu"
+      },
+      {
+       "id": "v.5",
+       "en": "she has to",
+       "lv": "viņai vajag, viņai jādara",
+       "ipa": "šī häs tu"
+      },
+      {
+       "id": "v.6",
+       "en": "we have to",
+       "lv": "mums vajag, mums jādara",
+       "ipa": "wī häf tu"
+      },
+      {
+       "id": "v.7",
+       "en": "you have to",
+       "lv": "jums vajag, jums jādara",
+       "ipa": "jū häf tu"
+      },
+      {
+       "id": "v.8",
+       "en": "they have to",
+       "lv": "viņiem vajag, viņiem jādara",
+       "ipa": "dhei häf tu"
+      },
+      {
+       "id": "v.9",
+       "en": "study",
+       "lv": "mācīties",
+       "ipa": "STADi"
+      },
+      {
+       "id": "v.10",
+       "en": "make progress",
+       "lv": "tikt uz priekšu",
+       "ipa": "meik PROUgres"
+      },
+      {
+       "id": "v.11",
+       "en": "want to",
+       "lv": "gribēt (ko darīt)",
+       "ipa": "wont tu"
+      },
+      {
+       "id": "v.12",
+       "en": "I want to",
+       "lv": "es gribu",
+       "ipa": "ai wont tu"
+      },
+      {
+       "id": "v.13",
+       "en": "you want to",
+       "lv": "tu gribi",
+       "ipa": "jū wont tu"
+      },
+      {
+       "id": "v.14",
+       "en": "he wants to",
+       "lv": "viņš grib",
+       "ipa": "hī wonts tu"
+      },
+      {
+       "id": "v.15",
+       "en": "she wants to",
+       "lv": "viņa grib",
+       "ipa": "šī wonts tu"
+      },
+      {
+       "id": "v.16",
+       "en": "we want to",
+       "lv": "mēs gribam",
+       "ipa": "wī wont tu"
+      },
+      {
+       "id": "v.17",
+       "en": "you want to",
+       "lv": "jūs gribat",
+       "ipa": "jū wont tu"
+      },
+      {
+       "id": "v.18",
+       "en": "they want to",
+       "lv": "viņi / viņas grib",
+       "ipa": "dhei wont tu"
+      },
+      {
+       "id": "v.19",
+       "en": "like",
+       "lv": "patikt, garšot",
+       "ipa": "laik"
+      },
+      {
+       "id": "v.20",
+       "en": "I like it",
+       "lv": "man tas patīk, man tas garšo",
+       "ipa": "ai laik it"
+      },
+      {
+       "id": "v.21",
+       "en": "I do not like it",
+       "lv": "man tas nepatīk, man tas negaršo",
+       "ipa": "ai dū not laik it"
+      },
+      {
+       "id": "v.22",
+       "en": "the soup",
+       "lv": "zupa",
+       "ipa": "dhe sūp"
+      },
+      {
+       "id": "v.23",
+       "en": "eat",
+       "lv": "ēst",
+       "ipa": "īt"
+      },
+      {
+       "id": "v.24",
+       "en": "me",
+       "lv": "man, mani",
+       "ipa": "mī"
+      },
+      {
+       "id": "v.25",
+       "en": "you",
+       "lv": "tev, tevi",
+       "ipa": "jū"
+      },
+      {
+       "id": "v.26",
+       "en": "him, her",
+       "lv": "viņam, viņu; viņai, viņu",
+       "ipa": "him, hē"
+      },
+      {
+       "id": "v.27",
+       "en": "us",
+       "lv": "mums, mūs",
+       "ipa": "as"
+      },
+      {
+       "id": "v.28",
+       "en": "you",
+       "lv": "jums, jūs",
+       "ipa": "jū"
+      },
+      {
+       "id": "v.29",
+       "en": "them",
+       "lv": "viņiem, viņām; viņus, viņas",
+       "ipa": "dhem"
+      },
+      {
+       "id": "v.30",
+       "en": "because",
+       "lv": "jo",
+       "ipa": "biKOZ"
+      },
+      {
+       "id": "v.31",
+       "en": "today",
+       "lv": "šodien",
+       "ipa": "teDEI"
+      },
+      {
+       "id": "v.32",
+       "en": "buy",
+       "lv": "pirkt",
+       "ipa": "bai"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "*have to* — vajadzēt",
+     "id": "g-haveto",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "*have to* + darbības vārda pamatforma nozīmē „vajag”, „jādara”. Latviski sakām „man jāmācās”, bet angliski sāk ar personu: *I have to study*. Pēc *he* un *she* saka *has to*."
+      },
+      {
+       "id": "g1.1",
+       "en": "I have to study",
+       "lv": "man jāmācās"
+      },
+      {
+       "id": "g1.2",
+       "en": "you have to study",
+       "lv": "tev jāmācās"
+      },
+      {
+       "id": "g1.3",
+       "en": "he / she has to study",
+       "lv": "viņam / viņai jāmācās"
+      },
+      {
+       "id": "g1.4",
+       "en": "we have to study",
+       "lv": "mums jāmācās"
+      },
+      {
+       "id": "g1.5",
+       "en": "you have to study",
+       "lv": "jums jāmācās"
+      },
+      {
+       "id": "g1.6",
+       "en": "they have to study",
+       "lv": "viņiem / viņām jāmācās"
+      },
+      {
+       "id": "g1.7",
+       "en": "Do you have to study?",
+       "lv": "Vai tev jāmācās?"
+      }
+     ]
+    },
+    {
+     "title": "*must* — arī „jādara”",
+     "id": "g-must",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "*must* (mast) nozīmē gandrīz to pašu, ko *have to*, tikai skan stingrāk. Tas visām personām ir vienāds, un pēc tā nav *to*."
+      },
+      {
+       "id": "g2.2",
+       "en": "I must study.",
+       "lv": "Man jāmācās."
+      },
+      {
+       "id": "g2.3",
+       "en": "He must study.",
+       "lv": "Viņam jāmācās."
+      },
+      {
+       "id": "g2.4",
+       "lv": "Uzmanies ar noliegumu: *You do not have to come.* — Tev nav jānāk. Bet *You must not come.* — Tu nedrīksti nākt."
+      }
+     ]
+    },
+    {
+     "title": "*want to* — gribēt",
+     "id": "g-want",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Ja grib kaut ko darīt, saka *want to* + pamatforma. Ja grib kādu lietu, *to* nav: *I want the soup.* — Es gribu zupu."
+      },
+      {
+       "id": "g3.1",
+       "en": "I want to eat",
+       "lv": "es gribu ēst"
+      },
+      {
+       "id": "g3.2",
+       "en": "you want to eat",
+       "lv": "tu gribi ēst"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she wants to eat",
+       "lv": "viņš / viņa grib ēst"
+      },
+      {
+       "id": "g3.4",
+       "en": "we want to eat",
+       "lv": "mēs gribam ēst"
+      },
+      {
+       "id": "g3.5",
+       "en": "you want to eat",
+       "lv": "jūs gribat ēst"
+      },
+      {
+       "id": "g3.6",
+       "en": "they want to eat",
+       "lv": "viņi / viņas grib ēst"
+      }
+     ]
+    },
+    {
+     "title": "*like* — patikt, garšot",
+     "id": "g-like",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Latviski sakām „man garšo zupa”. Angliski tas, kam patīk vai garšo, ir teikuma priekšmets: *I like the soup*, nevis *me*. Tas, kas patīk, stāv aiz *like*."
+      },
+      {
+       "id": "g4.2",
+       "en": "I like the soup.",
+       "lv": "Man garšo zupa."
+      },
+      {
+       "id": "g4.3",
+       "en": "He does not like the soup.",
+       "lv": "Viņam negaršo zupa."
+      },
+      {
+       "id": "g4.4",
+       "en": "We like the flowers.",
+       "lv": "Mums patīk puķes."
+      }
+     ]
+    },
+    {
+     "title": "*me*, *you*, *him* ... aiz darbības vārda",
+     "id": "g-me",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Pirms darbības vārda ir *I, you, he, she, it, we, they*. Aiz darbības vārda ir *me, you, him, her, it, us, them*."
+      },
+      {
+       "id": "g5.2",
+       "en": "I like him. He likes me.",
+       "lv": "Man patīk viņš. Viņam patīku es."
+      },
+      {
+       "id": "g5.3",
+       "en": "We like her. She likes us.",
+       "lv": "Mums patīk viņa. Viņai patīkam mēs."
+      },
+      {
+       "id": "g5.4",
+       "en": "You like them. They like you.",
+       "lv": "Tev patīk viņi. Viņiem patīc tu."
+      }
+     ]
+    },
+    {
+     "title": "Svarīgi",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Latviski bieži sakām „man jāmācās”, „tev jāraksta”, „viņam jānāk”. Angliski šādos teikumos lieto *have to* vai *must*."
+      },
+      {
+       "id": "g6.2",
+       "en": "I have to study.",
+       "lv": "Man jāmācās."
+      },
+      {
+       "id": "g6.3",
+       "en": "You have to write the letter.",
+       "lv": "Tev jāraksta vēstule."
+      },
+      {
+       "id": "g6.4",
+       "en": "He has to come today.",
+       "lv": "Viņam šodien jānāk."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izruna",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Vārdos *have to* burts v pirms t skan kā f: (häf tu). Vārdos *has to* burts s skan kā s, nevis z: (häs tu)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Burtu u vārdos *study* (STADi), *us* (as) un *must* (mast) izrunā kā īsu a."
+      },
+      {
+       "id": "i.3",
+       "lv": "Burtu a vārdā *want* izrunā kā īsu o: (wont)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Burtus ea vārdā *eat* izrunā kā garu ī: (īt). Burtus ou vārdā *soup* izrunā kā garu ū: (sūp)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Pārtulko",
+   "intro": "Pasaki angliski. Kartītē pēc tam redzama atbilde.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kas grib čakli mācīties?",
+       "en": "Who wants to study hard?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Visi skolnieki grib čakli mācīties.",
+       "en": "All the pupils want to study hard.",
+       "also": [
+        "All pupils want to study hard."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kam šodien jānāk?",
+       "en": "Who has to come today?",
+       "also": [
+        "Who must come today?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Man šodien jānāk.",
+       "en": "I have to come today.",
+       "also": [
+        "I must come today."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Tev jāraksta vēstule.",
+       "en": "You have to write the letter.",
+       "also": [
+        "You have to write a letter.",
+        "You must write the letter."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Kam čakli jāmācās?",
+       "en": "Who has to study hard?",
+       "also": [
+        "Who must study hard?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Skolniekiem čakli jāmācās.",
+       "en": "The pupils have to study hard.",
+       "also": [
+        "The pupils must study hard."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Es negribu zupu ēst, jo tā man negaršo.",
+       "en": "I do not want to eat the soup because I do not like it.",
+       "also": [
+        "I don't want to eat the soup because I don't like it."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Kas grib zupu ēst?",
+       "en": "Who wants to eat the soup?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ella grib zupu ēst.",
+       "en": "Ella wants to eat the soup."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kam jālasa grāmata?",
+       "en": "Who has to read the book?",
+       "also": [
+        "Who must read the book?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Brālim jālasa grāmata.",
+       "en": "The brother has to read the book.",
+       "also": [
+        "The brother must read the book."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Es negribu dziedāt.",
+       "en": "I do not want to sing.",
+       "also": [
+        "I don't want to sing."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Tēvam jāpērk galds.",
+       "en": "The father has to buy a table.",
+       "also": [
+        "The father must buy a table."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

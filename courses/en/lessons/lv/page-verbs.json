@@ -1,0 +1,717 @@
+{
+ "id": "pageVerbs",
+ "title": "Darbības vārdu pamati",
+ "subtitle": "come, comes, coming; 1. un 2. lekcijas darbības vārdi",
+ "intro": "1. un 2. lekcijas darbības vārdi un to formas tagadnē.",
+ "sections": [
+  {
+   "key": "formas",
+   "title": "Trīs svarīgākās formas",
+   "groups": [
+    {
+     "title": "Pamatforma, -s un -ing",
+     "items": [
+      {
+       "id": "r.0",
+       "lv": "Angļu darbības vārdam tagadnē ir maz formu: pamatforma, forma ar -s un forma ar -ing."
+      },
+      {
+       "id": "r.1",
+       "en": "I sing, you sing, we sing, they sing",
+       "lv": "pamatforma — gandrīz visām personām"
+      },
+      {
+       "id": "r.2",
+       "en": "he sings, she sings, it sings",
+       "lv": "forma ar -s — tikai pēc *he*, *she* un *it*"
+      },
+      {
+       "id": "r.3",
+       "en": "I am singing",
+       "lv": "forma ar -ing — kopā ar *am*, *is* vai *are* par to, kas notiek tieši tagad"
+      },
+      {
+       "id": "r.4",
+       "lv": "Dažiem vārdiem pieliek -es: *go* → *goes*, *do* → *does*. Izrunā *goes* (gouz), bet *does* (daz)."
+      },
+      {
+       "id": "r.5",
+       "lv": "Vārdnīcā un aiz citiem darbības vārdiem pamatformai priekšā bieži ir *to*: *to sing* — dziedāt."
+      }
+     ]
+    },
+    {
+     "title": "*be* — būt",
+     "id": "g-be",
+     "items": [
+      {
+       "id": "be.0",
+       "lv": "Tikai darbības vārdam *be* tagadnē ir trīs dažādas formas: *am*, *is*, *are*. Tās jāiemācās."
+      },
+      {
+       "id": "be.1",
+       "en": "I am",
+       "lv": "es esmu"
+      },
+      {
+       "id": "be.2",
+       "en": "you are",
+       "lv": "tu esi"
+      },
+      {
+       "id": "be.3",
+       "en": "he / she / it is",
+       "lv": "viņš / viņa / tas ir"
+      },
+      {
+       "id": "be.4",
+       "en": "we are",
+       "lv": "mēs esam"
+      },
+      {
+       "id": "be.5",
+       "en": "you are",
+       "lv": "jūs esat"
+      },
+      {
+       "id": "be.6",
+       "en": "they are",
+       "lv": "viņi / viņas ir"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l1",
+   "title": "1. lekcijas darbības vārdi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v1.1",
+       "en": "come",
+       "lv": "nākt",
+       "ipa": "kam"
+      },
+      {
+       "id": "v1.2",
+       "en": "go",
+       "lv": "iet",
+       "ipa": "gou"
+      },
+      {
+       "id": "v1.3",
+       "en": "stand",
+       "lv": "stāvēt",
+       "ipa": "ständ"
+      },
+      {
+       "id": "v1.4",
+       "en": "sing",
+       "lv": "dziedāt",
+       "ipa": "sing"
+      }
+     ]
+    },
+    {
+     "title": "*come*",
+     "id": "g-come",
+     "items": [
+      {
+       "id": "come.1",
+       "en": "I come",
+       "lv": "es nāku"
+      },
+      {
+       "id": "come.2",
+       "en": "you come",
+       "lv": "tu nāc"
+      },
+      {
+       "id": "come.3",
+       "en": "he / she comes",
+       "lv": "viņš / viņa nāk"
+      },
+      {
+       "id": "come.4",
+       "en": "we come",
+       "lv": "mēs nākam"
+      },
+      {
+       "id": "come.5",
+       "en": "you come",
+       "lv": "jūs nākat"
+      },
+      {
+       "id": "come.6",
+       "en": "they come",
+       "lv": "viņi / viņas nāk"
+      }
+     ]
+    },
+    {
+     "title": "*go*",
+     "id": "g-go",
+     "items": [
+      {
+       "id": "go.1",
+       "en": "I go",
+       "lv": "es eju"
+      },
+      {
+       "id": "go.2",
+       "en": "you go",
+       "lv": "tu ej"
+      },
+      {
+       "id": "go.3",
+       "en": "he / she goes",
+       "lv": "viņš / viņa iet"
+      },
+      {
+       "id": "go.4",
+       "en": "we go",
+       "lv": "mēs ejam"
+      },
+      {
+       "id": "go.5",
+       "en": "you go",
+       "lv": "jūs ejat"
+      },
+      {
+       "id": "go.6",
+       "en": "they go",
+       "lv": "viņi / viņas iet"
+      }
+     ]
+    },
+    {
+     "title": "*stand*",
+     "id": "g-stand",
+     "items": [
+      {
+       "id": "stand.1",
+       "en": "I stand",
+       "lv": "es stāvu"
+      },
+      {
+       "id": "stand.2",
+       "en": "you stand",
+       "lv": "tu stāvi"
+      },
+      {
+       "id": "stand.3",
+       "en": "he / she stands",
+       "lv": "viņš / viņa stāv"
+      },
+      {
+       "id": "stand.4",
+       "en": "we stand",
+       "lv": "mēs stāvam"
+      },
+      {
+       "id": "stand.5",
+       "en": "you stand",
+       "lv": "jūs stāvat"
+      },
+      {
+       "id": "stand.6",
+       "en": "they stand",
+       "lv": "viņi / viņas stāv"
+      }
+     ]
+    },
+    {
+     "title": "*sing*",
+     "id": "g-sing",
+     "items": [
+      {
+       "id": "sing.1",
+       "en": "I sing",
+       "lv": "es dziedu"
+      },
+      {
+       "id": "sing.2",
+       "en": "you sing",
+       "lv": "tu dziedi"
+      },
+      {
+       "id": "sing.3",
+       "en": "he / she sings",
+       "lv": "viņš / viņa dzied"
+      },
+      {
+       "id": "sing.4",
+       "en": "we sing",
+       "lv": "mēs dziedam"
+      },
+      {
+       "id": "sing.5",
+       "en": "you sing",
+       "lv": "jūs dziedat"
+      },
+      {
+       "id": "sing.6",
+       "en": "they sing",
+       "lv": "viņi / viņas dzied"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "2. lekcijas darbības vārdi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v2.1",
+       "en": "play",
+       "lv": "spēlēt; rotaļāties",
+       "ipa": "plei"
+      },
+      {
+       "id": "v2.2",
+       "en": "work",
+       "lv": "strādāt",
+       "ipa": "wēk"
+      },
+      {
+       "id": "v2.3",
+       "en": "ask",
+       "lv": "jautāt",
+       "ipa": "āsk"
+      },
+      {
+       "id": "v2.4",
+       "en": "answer",
+       "lv": "atbildēt",
+       "ipa": "ĀNsa"
+      },
+      {
+       "id": "v2.5",
+       "en": "do sums",
+       "lv": "rēķināt",
+       "ipa": "dū samz"
+      },
+      {
+       "id": "v2.6",
+       "en": "draw",
+       "lv": "zīmēt",
+       "ipa": "drō"
+      },
+      {
+       "id": "v2.7",
+       "en": "do",
+       "lv": "darīt",
+       "ipa": "dū"
+      }
+     ]
+    },
+    {
+     "title": "*play*",
+     "id": "g-play",
+     "items": [
+      {
+       "id": "play.1",
+       "en": "I play",
+       "lv": "es spēlēju"
+      },
+      {
+       "id": "play.2",
+       "en": "you play",
+       "lv": "tu spēlē"
+      },
+      {
+       "id": "play.3",
+       "en": "he / she plays",
+       "lv": "viņš / viņa spēlē"
+      },
+      {
+       "id": "play.4",
+       "en": "we play",
+       "lv": "mēs spēlējam"
+      },
+      {
+       "id": "play.5",
+       "en": "you play",
+       "lv": "jūs spēlējat"
+      },
+      {
+       "id": "play.6",
+       "en": "they play",
+       "lv": "viņi / viņas spēlē"
+      }
+     ]
+    },
+    {
+     "title": "*work*",
+     "id": "g-work",
+     "items": [
+      {
+       "id": "work.1",
+       "en": "I work",
+       "lv": "es strādāju"
+      },
+      {
+       "id": "work.2",
+       "en": "you work",
+       "lv": "tu strādā"
+      },
+      {
+       "id": "work.3",
+       "en": "he / she works",
+       "lv": "viņš / viņa strādā"
+      },
+      {
+       "id": "work.4",
+       "en": "we work",
+       "lv": "mēs strādājam"
+      },
+      {
+       "id": "work.5",
+       "en": "you work",
+       "lv": "jūs strādājat"
+      },
+      {
+       "id": "work.6",
+       "en": "they work",
+       "lv": "viņi / viņas strādā"
+      }
+     ]
+    },
+    {
+     "title": "*ask*",
+     "id": "g-ask",
+     "items": [
+      {
+       "id": "ask.1",
+       "en": "I ask",
+       "lv": "es jautāju"
+      },
+      {
+       "id": "ask.2",
+       "en": "you ask",
+       "lv": "tu jautā"
+      },
+      {
+       "id": "ask.3",
+       "en": "he / she asks",
+       "lv": "viņš / viņa jautā"
+      },
+      {
+       "id": "ask.4",
+       "en": "we ask",
+       "lv": "mēs jautājam"
+      },
+      {
+       "id": "ask.5",
+       "en": "you ask",
+       "lv": "jūs jautājat"
+      },
+      {
+       "id": "ask.6",
+       "en": "they ask",
+       "lv": "viņi / viņas jautā"
+      }
+     ]
+    },
+    {
+     "title": "*answer*",
+     "id": "g-answer",
+     "items": [
+      {
+       "id": "answer.1",
+       "en": "I answer",
+       "lv": "es atbildu"
+      },
+      {
+       "id": "answer.2",
+       "en": "you answer",
+       "lv": "tu atbildi"
+      },
+      {
+       "id": "answer.3",
+       "en": "he / she answers",
+       "lv": "viņš / viņa atbild"
+      },
+      {
+       "id": "answer.4",
+       "en": "we answer",
+       "lv": "mēs atbildam"
+      },
+      {
+       "id": "answer.5",
+       "en": "you answer",
+       "lv": "jūs atbildat"
+      },
+      {
+       "id": "answer.6",
+       "en": "they answer",
+       "lv": "viņi / viņas atbild"
+      }
+     ]
+    },
+    {
+     "title": "*do sums*",
+     "id": "g-sums",
+     "items": [
+      {
+       "id": "sums.1",
+       "en": "I do sums",
+       "lv": "es rēķinu"
+      },
+      {
+       "id": "sums.2",
+       "en": "you do sums",
+       "lv": "tu rēķini"
+      },
+      {
+       "id": "sums.3",
+       "en": "he / she does sums",
+       "lv": "viņš / viņa rēķina"
+      },
+      {
+       "id": "sums.4",
+       "en": "we do sums",
+       "lv": "mēs rēķinām"
+      },
+      {
+       "id": "sums.5",
+       "en": "you do sums",
+       "lv": "jūs rēķināt"
+      },
+      {
+       "id": "sums.6",
+       "en": "they do sums",
+       "lv": "viņi / viņas rēķina"
+      }
+     ]
+    },
+    {
+     "title": "*draw*",
+     "id": "g-draw",
+     "items": [
+      {
+       "id": "draw.1",
+       "en": "I draw",
+       "lv": "es zīmēju"
+      },
+      {
+       "id": "draw.2",
+       "en": "you draw",
+       "lv": "tu zīmē"
+      },
+      {
+       "id": "draw.3",
+       "en": "he / she draws",
+       "lv": "viņš / viņa zīmē"
+      },
+      {
+       "id": "draw.4",
+       "en": "we draw",
+       "lv": "mēs zīmējam"
+      },
+      {
+       "id": "draw.5",
+       "en": "you draw",
+       "lv": "jūs zīmējat"
+      },
+      {
+       "id": "draw.6",
+       "en": "they draw",
+       "lv": "viņi / viņas zīmē"
+      }
+     ]
+    },
+    {
+     "title": "*do*",
+     "id": "g-do",
+     "items": [
+      {
+       "id": "do.1",
+       "en": "I do",
+       "lv": "es daru"
+      },
+      {
+       "id": "do.2",
+       "en": "you do",
+       "lv": "tu dari"
+      },
+      {
+       "id": "do.3",
+       "en": "he / she does",
+       "lv": "viņš / viņa dara"
+      },
+      {
+       "id": "do.4",
+       "en": "we do",
+       "lv": "mēs darām"
+      },
+      {
+       "id": "do.5",
+       "en": "you do",
+       "lv": "jūs darāt"
+      },
+      {
+       "id": "do.6",
+       "en": "they do",
+       "lv": "viņi / viņas dara"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ing",
+   "title": "Kas notiek tieši tagad?",
+   "groups": [
+    {
+     "title": "*play* ar -ing",
+     "id": "g-ing",
+     "items": [
+      {
+       "id": "i.0",
+       "lv": "Par to, kas notiek šajā brīdī, saka *am*, *is* vai *are* + darbības vārds ar -ing. Latviski tā ir tā pati tagadne."
+      },
+      {
+       "id": "i.1",
+       "en": "I am playing",
+       "lv": "es (tagad) spēlēju"
+      },
+      {
+       "id": "i.2",
+       "en": "you are playing",
+       "lv": "tu (tagad) spēlē"
+      },
+      {
+       "id": "i.3",
+       "en": "he / she is playing",
+       "lv": "viņš / viņa (tagad) spēlē"
+      },
+      {
+       "id": "i.4",
+       "en": "we are playing",
+       "lv": "mēs (tagad) spēlējam"
+      },
+      {
+       "id": "i.5",
+       "en": "you are playing",
+       "lv": "jūs (tagad) spēlējat"
+      },
+      {
+       "id": "i.6",
+       "en": "they are playing",
+       "lv": "viņi / viņas (tagad) spēlē"
+      }
+     ]
+    },
+    {
+     "title": "Visi 1. un 2. lekcijas vārdi ar -ing",
+     "items": [
+      {
+       "id": "i2.1",
+       "en": "coming, going, standing, singing",
+       "lv": "nākt, iet, stāvēt, dziedāt"
+      },
+      {
+       "id": "i2.2",
+       "en": "playing, working, asking, answering",
+       "lv": "spēlēt, strādāt, jautāt, atbildēt"
+      },
+      {
+       "id": "i2.3",
+       "en": "doing sums, drawing, doing",
+       "lv": "rēķināt, zīmēt, darīt"
+      },
+      {
+       "id": "i2.4",
+       "lv": "Beigu e pirms -ing pazūd: *come* → *coming*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pagatne",
+   "title": "Pagātnes formas",
+   "groups": [
+    {
+     "title": "Neregulārie",
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Vārdnīcā neregulāram darbības vārdam dod trīs formas: pamatformu, pagātni un pagātnes divdabi. Tās jāiemācās kopā, bet pirmajās lekcijās vēl nav vajadzīgas."
+      },
+      {
+       "id": "p.1",
+       "en": "come — came — come",
+       "lv": "nākt"
+      },
+      {
+       "id": "p.2",
+       "en": "go — went — gone",
+       "lv": "iet"
+      },
+      {
+       "id": "p.3",
+       "en": "stand — stood — stood",
+       "lv": "stāvēt"
+      },
+      {
+       "id": "p.4",
+       "en": "sing — sang — sung",
+       "lv": "dziedāt"
+      },
+      {
+       "id": "p.5",
+       "en": "draw — drew — drawn",
+       "lv": "zīmēt"
+      },
+      {
+       "id": "p.6",
+       "en": "do — did — done",
+       "lv": "darīt"
+      },
+      {
+       "id": "p.7",
+       "en": "be — was / were — been",
+       "lv": "būt"
+      }
+     ]
+    },
+    {
+     "title": "Regulārie",
+     "items": [
+      {
+       "id": "p2.0",
+       "lv": "Regulāram darbības vārdam pagātnē pieliek -ed, un abas pagātnes formas ir vienādas."
+      },
+      {
+       "id": "p2.1",
+       "en": "play — played — played",
+       "lv": "spēlēt"
+      },
+      {
+       "id": "p2.2",
+       "en": "work — worked — worked",
+       "lv": "strādāt"
+      },
+      {
+       "id": "p2.3",
+       "en": "ask — asked — asked",
+       "lv": "jautāt"
+      },
+      {
+       "id": "p2.4",
+       "en": "answer — answered — answered",
+       "lv": "atbildēt"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

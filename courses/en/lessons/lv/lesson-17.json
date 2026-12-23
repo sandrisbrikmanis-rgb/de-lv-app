@@ -1,0 +1,864 @@
+{
+ "id": "lesson17",
+ "title": "Lekcija 17",
+ "subtitle": "with, what … with? / who … with?, again",
+ "intro": "Septiņpadsmitā lekcija: with (ar), what … with? / who … with? (ar ko?), with me / with you un again (atkal).",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Teksts / Lasīšana",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "The boy has a spade.",
+       "lv": "Zēnam ir lāpsta."
+      },
+      {
+       "id": "d.2",
+       "en": "He wants to dig a hole.",
+       "lv": "Viņš grib izrakt bedri."
+      },
+      {
+       "id": "d.3",
+       "en": "What is he digging the hole with?",
+       "lv": "Ar ko viņš rok bedri?"
+      },
+      {
+       "id": "d.4",
+       "en": "He is digging the hole with the spade.",
+       "lv": "Viņš rok bedri ar lāpstu."
+      },
+      {
+       "id": "d.5",
+       "en": "The girl has a ball.",
+       "lv": "Meitenei ir bumba."
+      },
+      {
+       "id": "d.6",
+       "en": "The girl is playing with the ball.",
+       "lv": "Meitene spēlējas ar bumbu."
+      },
+      {
+       "id": "d.7",
+       "en": "She is throwing the ball.",
+       "lv": "Viņa met bumbu."
+      },
+      {
+       "id": "d.8",
+       "en": "What is the girl catching the ball with?",
+       "lv": "Ar ko meitene ķer bumbu?"
+      },
+      {
+       "id": "d.9",
+       "en": "The girl is catching the ball with her hands again.",
+       "lv": "Meitene atkal ķer bumbu ar rokām."
+      },
+      {
+       "id": "d.10",
+       "en": "The caretaker has a broom.",
+       "lv": "Skolas apkopējam ir slota."
+      },
+      {
+       "id": "d.11",
+       "en": "What is he sweeping the floor with?",
+       "lv": "Ar ko viņš slauka grīdu?"
+      },
+      {
+       "id": "d.12",
+       "en": "He is sweeping the floor with the broom.",
+       "lv": "Viņš slauka grīdu ar slotu."
+      },
+      {
+       "id": "d.13",
+       "en": "The caretaker has a cloth.",
+       "lv": "Skolas apkopējai ir lupata."
+      },
+      {
+       "id": "d.14",
+       "en": "She is dusting with the cloth.",
+       "lv": "Viņa slauka putekļus ar lupatu."
+      },
+      {
+       "id": "d.15",
+       "en": "Who is helping the caretaker?",
+       "lv": "Kas palīdz apkopējai?"
+      },
+      {
+       "id": "d.16",
+       "en": "The sister is helping the caretaker.",
+       "lv": "Māsa palīdz apkopējai."
+      },
+      {
+       "id": "d.17",
+       "en": "The caretaker is thanking the sister.",
+       "lv": "Apkopēja pateicas māsai."
+      },
+      {
+       "id": "d.18",
+       "en": "Who is the brother speaking to?",
+       "lv": "Ar ko runā brālis?"
+      },
+      {
+       "id": "d.19",
+       "en": "He is speaking to his friend Paul, to his friend Mary, to the girl.",
+       "lv": "Viņš runā ar draugu Polu, ar draudzeni Mēriju, ar meiteni."
+      },
+      {
+       "id": "d.20",
+       "en": "He is speaking to his friends and to the girls.",
+       "lv": "Viņš runā ar draugiem un draudzenēm un ar meitenēm."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Vārdiņi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "the spade",
+       "lv": "lāpsta",
+       "ipa": "dhe speid"
+      },
+      {
+       "id": "v.2",
+       "en": "the hole",
+       "lv": "bedre",
+       "ipa": "dhe houl"
+      },
+      {
+       "id": "v.3",
+       "en": "dig",
+       "lv": "rakt",
+       "ipa": "dig"
+      },
+      {
+       "id": "v.4",
+       "en": "what … with?",
+       "lv": "ar ko? (par lietām)",
+       "ipa": "wot … widh"
+      },
+      {
+       "id": "v.5",
+       "en": "the ball",
+       "lv": "bumba",
+       "ipa": "dhe bōl"
+      },
+      {
+       "id": "v.6",
+       "en": "throw",
+       "lv": "mest",
+       "ipa": "throu"
+      },
+      {
+       "id": "v.7",
+       "en": "catch",
+       "lv": "ķert, noķert",
+       "ipa": "käč"
+      },
+      {
+       "id": "v.8",
+       "en": "catch again",
+       "lv": "atkal noķert",
+       "ipa": "käč eGEN"
+      },
+      {
+       "id": "v.9",
+       "en": "again",
+       "lv": "atkal",
+       "ipa": "eGEN"
+      },
+      {
+       "id": "v.10",
+       "en": "the caretaker",
+       "lv": "skolas apkopējs",
+       "ipa": "dhe KEAteika"
+      },
+      {
+       "id": "v.11",
+       "en": "the caretaker",
+       "lv": "skolas apkopēja",
+       "ipa": "dhe KEAteika"
+      },
+      {
+       "id": "v.12",
+       "en": "the broom",
+       "lv": "slota",
+       "ipa": "dhe brūm"
+      },
+      {
+       "id": "v.13",
+       "en": "sweep",
+       "lv": "slaucīt ar slotu",
+       "ipa": "swīp"
+      },
+      {
+       "id": "v.14",
+       "en": "the floor",
+       "lv": "grīda",
+       "ipa": "dhe flō"
+      },
+      {
+       "id": "v.15",
+       "en": "the cloth",
+       "lv": "lupata",
+       "ipa": "dhe kloth"
+      },
+      {
+       "id": "v.16",
+       "en": "clean, wipe",
+       "lv": "tīrīt, slaucīt",
+       "ipa": "klīn, waip"
+      },
+      {
+       "id": "v.17",
+       "en": "dust",
+       "lv": "noslaucīt putekļus",
+       "ipa": "dast"
+      },
+      {
+       "id": "v.18",
+       "en": "help",
+       "lv": "palīdzēt",
+       "ipa": "help"
+      },
+      {
+       "id": "v.19",
+       "en": "thank",
+       "lv": "pateikties",
+       "ipa": "thänk"
+      },
+      {
+       "id": "v.20",
+       "en": "the friend",
+       "lv": "draugs",
+       "ipa": "dhe frend"
+      },
+      {
+       "id": "v.21",
+       "en": "the friend",
+       "lv": "draudzene",
+       "ipa": "dhe frend"
+      },
+      {
+       "id": "v.22",
+       "en": "the friends",
+       "lv": "draugi, draudzenes",
+       "ipa": "dhe frendz"
+      },
+      {
+       "id": "v.23",
+       "en": "with",
+       "lv": "ar",
+       "ipa": "widh"
+      },
+      {
+       "id": "v.24",
+       "en": "who … with?",
+       "lv": "ar ko? (par cilvēkiem)",
+       "ipa": "hū … widh"
+      },
+      {
+       "id": "v.29",
+       "en": "speak to",
+       "lv": "runāt ar",
+       "ipa": "spīk tu"
+      },
+      {
+       "id": "v.25",
+       "en": "the dust",
+       "lv": "putekļi",
+       "ipa": "dhe dast"
+      },
+      {
+       "id": "v.26",
+       "en": "the brother",
+       "lv": "brālis",
+       "ipa": "dhe BRADHa"
+      },
+      {
+       "id": "v.27",
+       "en": "the sister",
+       "lv": "māsa",
+       "ipa": "dhe SISta"
+      },
+      {
+       "id": "v.28",
+       "en": "with me, with you",
+       "lv": "ar mani, ar tevi",
+       "ipa": "widh mī, widh jū"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "*with* — ar",
+     "id": "g-with",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Prievārds *with* nozīmē „ar”. Lietvārds pēc tā nemainās: *with the spade* — ar lāpstu, *with the hands* — ar rokām."
+      }
+     ]
+    },
+    {
+     "title": "*who … with?* / *what … with?*",
+     "id": "g-withq",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Jautājumu „ar ko?” angliski izsaka divējādi: *who … with?* — par cilvēkiem, *what … with?* — par lietām. Vārds *with* parasti stāv teikuma beigās."
+      },
+      {
+       "id": "g2.2",
+       "en": "Who is the brother playing with?",
+       "lv": "Ar ko spēlējas brālis?"
+      },
+      {
+       "id": "g2.3",
+       "en": "What is the boy digging the hole with?",
+       "lv": "Ar ko zēns rok bedri?"
+      }
+     ]
+    },
+    {
+     "title": "Runāt ar — *speak to*",
+     "id": "g-speak",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Pēc *speak* latviešu „ar” vietā parasti saka *to*. Var dzirdēt arī *speak with*, īpaši ASV."
+      },
+      {
+       "id": "g3.2",
+       "en": "Who is the brother speaking to?",
+       "lv": "Ar ko runā brālis?"
+      },
+      {
+       "id": "g3.3",
+       "en": "He is speaking to the girl.",
+       "lv": "Viņš runā ar meiteni."
+      }
+     ]
+    },
+    {
+     "title": "*with* + lietvārds",
+     "id": "g-withl",
+     "items": [
+      {
+       "id": "g4.1",
+       "en": "with the spade",
+       "lv": "ar lāpstu"
+      },
+      {
+       "id": "g4.2",
+       "en": "with the ball",
+       "lv": "ar bumbu"
+      },
+      {
+       "id": "g4.3",
+       "en": "with the broom",
+       "lv": "ar slotu"
+      },
+      {
+       "id": "g4.4",
+       "en": "with the cloth",
+       "lv": "ar lupatu"
+      },
+      {
+       "id": "g4.5",
+       "en": "with my friend",
+       "lv": "ar (manu) draugu, ar (manu) draudzeni"
+      },
+      {
+       "id": "g4.6",
+       "en": "with my sister",
+       "lv": "ar (manu) māsu"
+      },
+      {
+       "id": "g4.7",
+       "en": "with my hands",
+       "lv": "ar (manām) rokām"
+      },
+      {
+       "id": "g4.8",
+       "en": "with my friends",
+       "lv": "ar (maniem) draugiem, ar (manām) draudzenēm"
+      },
+      {
+       "id": "g4.9",
+       "en": "with the girls",
+       "lv": "ar meitenēm"
+      },
+      {
+       "id": "g4.10",
+       "lv": "Pirms ķermeņa daļām un ģimenes locekļiem angliski parasti saka, kā tie ir: *my*, *his*, *her*, *our*. Latviski to nepasaka: *She is catching the ball with her hands.* — Viņa ķer bumbu ar rokām."
+      }
+     ]
+    },
+    {
+     "title": "*with me*, *with you*",
+     "id": "g-withme",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Pēc *with* lieto tās pašas formas, ko 14. lekcijā: *me, you, him, her, us, them*."
+      },
+      {
+       "id": "g5.2",
+       "en": "with me",
+       "lv": "ar mani"
+      },
+      {
+       "id": "g5.3",
+       "en": "with you",
+       "lv": "ar tevi, ar jums"
+      },
+      {
+       "id": "g5.4",
+       "en": "with him, with her",
+       "lv": "ar viņu"
+      },
+      {
+       "id": "g5.5",
+       "en": "with us",
+       "lv": "ar mums"
+      },
+      {
+       "id": "g5.6",
+       "en": "with them",
+       "lv": "ar viņiem, ar viņām"
+      },
+      {
+       "id": "g5.7",
+       "en": "Are you playing with me?",
+       "lv": "Vai tu spēlējies ar mani?"
+      },
+      {
+       "id": "g5.8",
+       "en": "Yes, I am playing with you.",
+       "lv": "Jā, es spēlējos ar tevi."
+      }
+     ]
+    },
+    {
+     "title": "*again* — atkal",
+     "id": "g-again",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "*again* parasti stāv teikuma beigās. Vārdam *catch* pēc *he* un *she* pieliek -es: *catches* (KÄčiz)."
+      },
+      {
+       "id": "g6.1",
+       "en": "I catch the ball again",
+       "lv": "es atkal noķeru bumbu"
+      },
+      {
+       "id": "g6.2",
+       "en": "you catch the ball again",
+       "lv": "tu atkal noķer bumbu"
+      },
+      {
+       "id": "g6.3",
+       "en": "he / she catches the ball again",
+       "lv": "viņš / viņa atkal noķer bumbu"
+      },
+      {
+       "id": "g6.4",
+       "en": "we catch the ball again",
+       "lv": "mēs atkal noķeram bumbu"
+      },
+      {
+       "id": "g6.5",
+       "en": "you catch the ball again",
+       "lv": "jūs atkal noķerat bumbu"
+      },
+      {
+       "id": "g6.6",
+       "en": "they catch the ball again",
+       "lv": "viņi / viņas atkal noķer bumbu"
+      }
+     ]
+    },
+    {
+     "title": "Darbības vārdi ar -s un -ing",
+     "id": "g-formas",
+     "items": [
+      {
+       "id": "g7.1",
+       "en": "I throw, you throw, he throws",
+       "lv": "es metu, tu met, viņš met"
+      },
+      {
+       "id": "g7.2",
+       "en": "I sweep, you sweep, he sweeps",
+       "lv": "es slauku, tu slauki, viņš slauka"
+      },
+      {
+       "id": "g7.3",
+       "en": "dig → he is digging",
+       "lv": "rakt → viņš (tagad) rok; g raksta divreiz"
+      },
+      {
+       "id": "g7.4",
+       "en": "wipe → she is wiping",
+       "lv": "slaucīt → viņa (tagad) slauka; e pazūd"
+      }
+     ]
+    },
+    {
+     "title": "*sweep* / *wipe* / *dust*",
+     "id": "g-sweep",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Visi trīs nozīmē slaucīt, bet lietojums atšķiras."
+      },
+      {
+       "id": "g8.2",
+       "en": "sweep",
+       "lv": "slaucīt ar slotu"
+      },
+      {
+       "id": "g8.3",
+       "en": "We are sweeping with the broom.",
+       "lv": "Mēs slaukām ar slotu."
+      },
+      {
+       "id": "g8.4",
+       "en": "wipe; dust",
+       "lv": "slaucīt ar lupatu; noslaucīt putekļus"
+      },
+      {
+       "id": "g8.5",
+       "en": "We are dusting.",
+       "lv": "Mēs slaukām putekļus."
+      },
+      {
+       "id": "g8.6",
+       "en": "We are wiping the board.",
+       "lv": "Mēs slaukām tāfeli."
+      }
+     ]
+    },
+    {
+     "title": "Pateikties un palīdzēt",
+     "id": "g-help",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Pēc *help* un *thank* cilvēku nosauc tūlīt, bez *to*: *help the brother* — palīdzēt brālim, *thank the sister* — pateikties māsai."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izruna",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Burti th var skanēt divējādi. Ar balsi: *with* (widh), *brother* (BRADHa). Bez balss: *throw* (throu), *thank* (thänk)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Vārda sākumā wh parasti izrunā kā w: *what* (wot), bet *who* izrunā (hū)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Vārdā *catch* burti tch skan kā č: *catch* (käč)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Burti ee skan kā garš ī: *sweep* (swīp)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Vārdā *friend* burtu i neizrunā: *friend* (frend)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Vingrinājums",
+   "intro": "Atbildi vienskaitlī, tad daudzskaitlī.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "Who does the farmer see? (the hunter, the miller, the carpenter) → The farmer sees the hunter, the miller, the carpenter. → The farmer sees the hunters, the millers, the carpenters.",
+       "lv": "jautājums → vienskaitlis → daudzskaitlis"
+      },
+      {
+       "id": "u.2",
+       "en": "What does the farmer see? (the broom, the spade, the garden) → The farmer sees the broom, the spade, the garden. → The farmer sees the brooms, the spades, the gardens.",
+       "lv": "jautājums → vienskaitlis → daudzskaitlis"
+      },
+      {
+       "id": "u.3",
+       "en": "Who is the farmer speaking to? (the cousin, the friend, the girl) → The farmer is speaking to the cousin, to the friend, to the girl. → The farmer is speaking to the cousins, to the friends, to the girls.",
+       "lv": "jautājums → vienskaitlis → daudzskaitlis"
+      },
+      {
+       "id": "u.4",
+       "en": "What is the farmer working with? (the spade, this axe, that saw) → The farmer is working with the spade, with this axe, with that saw. → The farmer is working with the spades, with these axes, with those saws.",
+       "lv": "jautājums → vienskaitlis → daudzskaitlis"
+      },
+      {
+       "id": "u.5",
+       "en": "Who is the farmer helping? (this carpenter, that woman, the young woman) → The farmer is helping this carpenter, that woman, the young woman. → The farmer is helping these carpenters, those women, the young women.",
+       "lv": "jautājums → vienskaitlis → daudzskaitlis"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Pārtulko",
+   "intro": "Pasaki angliski. Kartītē pēc tam redzama atbilde.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kas ir platāks, durvis vai logs?",
+       "en": "Which is wider, the door or the window?",
+       "also": [
+        "What is wider, the door or the window?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Durvis ir platākas par logu.",
+       "en": "The door is wider than the window."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Ko meitene slauka?",
+       "en": "What is the girl wiping?",
+       "also": [
+        "What's the girl wiping?",
+        "What is the girl cleaning?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Meitene slauka tāfeli.",
+       "en": "The girl is wiping the board.",
+       "also": [
+        "The girl is cleaning the board."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Ar ko meitene slauka putekļus?",
+       "en": "What is the girl dusting with?",
+       "also": [
+        "What's the girl dusting with?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Ar ko runā meitene?",
+       "en": "Who is the girl speaking to?",
+       "also": [
+        "Who's the girl speaking to?",
+        "Who is the girl talking to?",
+        "Who is the girl speaking with?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Viņa runā ar dārznieku.",
+       "en": "She is speaking to the gardener.",
+       "also": [
+        "She's speaking to the gardener.",
+        "She is talking to the gardener.",
+        "She is speaking with the gardener."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Vai viņa runā ar draugu?",
+       "en": "Is she speaking to her friend?",
+       "also": [
+        "Is she speaking to a friend?",
+        "Is she talking to her friend?",
+        "Is she speaking with her friend?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Nē, viņa runā ar draugiem.",
+       "en": "No, she is speaking to her friends.",
+       "also": [
+        "No, she's speaking to her friends.",
+        "No, she is talking to her friends.",
+        "No, she is speaking with her friends."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Kam palīdz zēns?",
+       "en": "Who is the boy helping?",
+       "also": [
+        "Who's the boy helping?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Viņš palīdz dārzniekam.",
+       "en": "He is helping the gardener.",
+       "also": [
+        "He's helping the gardener."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Ar ko viņš pārgriež papīru uz pusēm?",
+       "en": "What is he cutting the paper in half with?",
+       "also": [
+        "What's he cutting the paper in half with?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Viņš pārgriež papīru uz pusēm ar šķērēm.",
+       "en": "He is cutting the paper in half with the scissors.",
+       "also": [
+        "He's cutting the paper in half with the scissors.",
+        "He is cutting the paper in half with scissors."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Ar ko zīmē brālis?",
+       "en": "What is the brother drawing with?",
+       "also": [
+        "What's the brother drawing with?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Viņš zīmē ar zīmuli un krītu.",
+       "en": "He is drawing with a pencil and chalk.",
+       "also": [
+        "He's drawing with a pencil and chalk.",
+        "He is drawing with the pencil and the chalk."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Ar ko tu turi lāpstu?",
+       "en": "What are you holding the spade with?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Es turu lāpstu ar roku.",
+       "en": "I am holding the spade with my hand.",
+       "also": [
+        "I'm holding the spade with my hand."
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Ar ko mēs strādājam?",
+       "en": "What do we work with?",
+       "also": [
+        "What are we working with?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Mēs strādājam ar rokām.",
+       "en": "We work with our hands.",
+       "also": [
+        "We are working with our hands."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Ar ko mēs redzam?",
+       "en": "What do we see with?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Mēs redzam ar acīm.",
+       "en": "We see with our eyes."
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Ar ko mēs dzirdam?",
+       "en": "What do we hear with?"
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Mēs dzirdam ar ausīm.",
+       "en": "We hear with our ears."
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Ar ko iet brālis?",
+       "en": "Who is the brother going with?",
+       "also": [
+        "Who's the brother going with?"
+       ]
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "Brālis iet ar tēvu, ar māti, ar skolotāju, ar onkuli, ar tanti un ar brālēnu.",
+       "en": "The brother is going with his father, his mother, his teacher, his uncle, his aunt and his cousin.",
+       "also": [
+        "The brother is going with the father, the mother, the teacher, the uncle, the aunt and the cousin."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

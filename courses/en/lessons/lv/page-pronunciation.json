@@ -1,0 +1,663 @@
+{
+ "id": "pagePronunciation",
+ "title": "Izruna: patskaņi un uzsvars",
+ "subtitle": "Īsie un garie patskaņi; divskaņi; neuzsvērtais patskanis; uzsvars",
+ "intro": "Angļu valodā vienu un to pašu burtu var izrunāt dažādi. Tāpēc katru vārdu mācies kopā ar izrunu un uzsvērto zilbi.",
+ "sections": [
+  {
+   "key": "isie",
+   "title": "Īsie patskaņi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.0",
+       "lv": "Izruna iekavās ir aptuvena, ar latviešu burtiem. Uzsvērtā zilbe rakstīta ar lielajiem burtiem. Zīme ä ir plats e kā vārdā „ezers”."
+      },
+      {
+       "id": "v.1",
+       "en": "man",
+       "lv": "vīrietis",
+       "ipa": "män"
+      },
+      {
+       "id": "v.2",
+       "en": "bed",
+       "lv": "gulta",
+       "ipa": "bed"
+      },
+      {
+       "id": "v.3",
+       "en": "sit",
+       "lv": "sēdēt",
+       "ipa": "sit"
+      },
+      {
+       "id": "v.4",
+       "en": "not",
+       "lv": "ne",
+       "ipa": "not"
+      },
+      {
+       "id": "v.5",
+       "en": "clock",
+       "lv": "pulkstenis",
+       "ipa": "klok"
+      },
+      {
+       "id": "v.6",
+       "en": "but",
+       "lv": "bet",
+       "ipa": "bat"
+      },
+      {
+       "id": "v.7",
+       "en": "book",
+       "lv": "grāmata",
+       "ipa": "buk"
+      },
+      {
+       "id": "v.8",
+       "lv": "Lielbritānijā vārdos *not* un *clock* ir īss, atvērts o."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "garie",
+   "title": "Garie patskaņi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "g.0",
+       "lv": "Garos patskaņus rakstām ar garumzīmi: ā, ē, ī, ō, ū."
+      },
+      {
+       "id": "g.1",
+       "en": "see",
+       "lv": "redzēt",
+       "ipa": "sī"
+      },
+      {
+       "id": "g.2",
+       "en": "blue",
+       "lv": "zils",
+       "ipa": "blū"
+      },
+      {
+       "id": "g.3",
+       "en": "car",
+       "lv": "automašīna",
+       "ipa": "kā"
+      },
+      {
+       "id": "g.4",
+       "en": "door",
+       "lv": "durvis",
+       "ipa": "dō"
+      },
+      {
+       "id": "g.5",
+       "en": "girl",
+       "lv": "meitene",
+       "ipa": "gēl"
+      },
+      {
+       "id": "g.6",
+       "en": "word",
+       "lv": "vārds",
+       "ipa": "wēd"
+      },
+      {
+       "id": "g.7",
+       "lv": "Lielbritānijā r šajos vārdos neizrunā, tas tikai pagarina patskani. Skaņa ē vārdos *girl* un *word* nav gluži latviešu ē: mēle ir mutes vidū, lūpas nav noapaļotas."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pari",
+   "title": "Skaņa maina nozīmi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Šie vārdi atšķiras tikai ar patskani, tāpēc izrunā tos rūpīgi."
+      },
+      {
+       "id": "p.1",
+       "en": "ship — sheep",
+       "lv": "kuģis — aita",
+       "ipa": "šip — šīp"
+      },
+      {
+       "id": "p.2",
+       "en": "live — leave",
+       "lv": "dzīvot — aizbraukt",
+       "ipa": "liv — līv"
+      },
+      {
+       "id": "p.3",
+       "en": "full — fool",
+       "lv": "pilns — muļķis",
+       "ipa": "ful — fūl"
+      },
+      {
+       "id": "p.4",
+       "en": "man — men",
+       "lv": "vīrietis — vīrieši",
+       "ipa": "män — men"
+      },
+      {
+       "id": "p.5",
+       "en": "cat — cut",
+       "lv": "kaķis — griezt",
+       "ipa": "kät — kat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "divskani",
+   "title": "Divskaņi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "w.1",
+       "en": "say",
+       "lv": "teikt",
+       "ipa": "sei"
+      },
+      {
+       "id": "w.2",
+       "en": "name",
+       "lv": "vārds",
+       "ipa": "neim"
+      },
+      {
+       "id": "w.3",
+       "en": "my",
+       "lv": "mans",
+       "ipa": "mai"
+      },
+      {
+       "id": "w.4",
+       "en": "go",
+       "lv": "iet",
+       "ipa": "gou"
+      },
+      {
+       "id": "w.5",
+       "en": "now",
+       "lv": "tagad",
+       "ipa": "nau"
+      },
+      {
+       "id": "w.6",
+       "en": "boy",
+       "lv": "zēns",
+       "ipa": "boi"
+      },
+      {
+       "id": "w.7",
+       "en": "here",
+       "lv": "šeit",
+       "ipa": "hia"
+      },
+      {
+       "id": "w.8",
+       "en": "chair",
+       "lv": "krēsls",
+       "ipa": "čea"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "neuzsverts",
+   "title": "Neuzsvērtais patskanis",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "x.0",
+       "lv": "Neuzsvērtā zilbē patskanis bieži ir ļoti īss un neskaidrs, lai kāds būtu burts. Iekavās to rakstām kā e vai a."
+      },
+      {
+       "id": "x.1",
+       "en": "about",
+       "lv": "par; apmēram",
+       "ipa": "eBAUT"
+      },
+      {
+       "id": "x.2",
+       "en": "teacher",
+       "lv": "skolotājs, skolotāja",
+       "ipa": "TĪča"
+      },
+      {
+       "id": "x.3",
+       "en": "banana",
+       "lv": "banāns",
+       "ipa": "beNĀna"
+      },
+      {
+       "id": "x.4",
+       "en": "lemon",
+       "lv": "citrons",
+       "ipa": "LEmen"
+      },
+      {
+       "id": "x.5",
+       "en": "a cup of tea",
+       "lv": "tase tējas",
+       "ipa": "e kap ev tī"
+      },
+      {
+       "id": "x.6",
+       "lv": "Arī mazos vārdus *a*, *the*, *of*, *to*, *and* teikumā parasti izrunā īsi un vāji."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "e",
+   "title": "Klusais e vārda beigās",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e.0",
+       "lv": "Burtu e vārda beigās parasti neizrunā. Patskanis pirms tā bieži skan tāpat kā burta nosaukums alfabētā."
+      },
+      {
+       "id": "e.1",
+       "en": "hat — hate",
+       "lv": "cepure — ienīst",
+       "ipa": "hät — heit"
+      },
+      {
+       "id": "e.2",
+       "en": "win — wine",
+       "lv": "uzvarēt — vīns",
+       "ipa": "win — wain"
+      },
+      {
+       "id": "e.3",
+       "en": "not — note",
+       "lv": "ne — piezīme",
+       "ipa": "not — nout"
+      },
+      {
+       "id": "e.4",
+       "en": "cut — cute",
+       "lv": "griezt — jauks, mīlīgs",
+       "ipa": "kat — kjūt"
+      },
+      {
+       "id": "e.5",
+       "lv": "Ir izņēmumi: *come* (kam), *have* (häv), *give* (giv), *love* (lav)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "burti",
+   "title": "Biežākie burtu savienojumi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "b.1",
+       "en": "tree, read",
+       "lv": "koks, lasīt — ee, ea",
+       "ipa": "trī, rīd"
+      },
+      {
+       "id": "b.2",
+       "en": "school, book",
+       "lv": "skola, grāmata — oo ir garš vai īss",
+       "ipa": "skūl, buk"
+      },
+      {
+       "id": "b.3",
+       "en": "rain, day",
+       "lv": "lietus, diena — ai, ay",
+       "ipa": "rein, dei"
+      },
+      {
+       "id": "b.4",
+       "en": "night, light",
+       "lv": "nakts, gaisma — igh",
+       "ipa": "nait, lait"
+      },
+      {
+       "id": "b.5",
+       "en": "house, brown",
+       "lv": "māja, brūns — ou, ow",
+       "ipa": "haus, braun"
+      },
+      {
+       "id": "b.6",
+       "en": "snow, boat",
+       "lv": "sniegs, laiva — ow, oa",
+       "ipa": "snou, bout"
+      },
+      {
+       "id": "b.7",
+       "en": "draw, autumn",
+       "lv": "zīmēt, rudens — aw, au",
+       "ipa": "drō, Ōtem"
+      },
+      {
+       "id": "b.8",
+       "en": "bird, nurse",
+       "lv": "putns, medmāsa — ir, ur",
+       "ipa": "bēd, nēs"
+      },
+      {
+       "id": "b.9",
+       "lv": "Arī šeit ir izņēmumi: *bread* (bred) — maize, *friend* (frend) — draugs."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "a",
+   "title": "Burts a vārdos *ask*, *bath*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.0",
+       "lv": "Vairākos biežos vārdos Lielbritānijā saka garu ā, bet ASV — platu e (ä)."
+      },
+      {
+       "id": "a.1",
+       "en": "ask",
+       "lv": "jautāt",
+       "ipa": "āsk"
+      },
+      {
+       "id": "a.2",
+       "en": "bath",
+       "lv": "vanna",
+       "ipa": "bāth"
+      },
+      {
+       "id": "a.3",
+       "en": "class",
+       "lv": "klase",
+       "ipa": "klās"
+      },
+      {
+       "id": "a.4",
+       "en": "dance",
+       "lv": "dejot",
+       "ipa": "dāns"
+      },
+      {
+       "id": "a.5",
+       "en": "half",
+       "lv": "puse",
+       "ipa": "hāf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "uzsvars",
+   "title": "Kur ir uzsvars?",
+   "groups": [
+    {
+     "title": "1. Lietvārdi un īpašības vārdi ar divām zilbēm",
+     "items": [
+      {
+       "id": "u1.0",
+       "lv": "Uzsvars parasti ir pirmajā zilbē, tāpat kā latviski."
+      },
+      {
+       "id": "u1.1",
+       "en": "table",
+       "lv": "galds",
+       "ipa": "TEIbl"
+      },
+      {
+       "id": "u1.2",
+       "en": "garden",
+       "lv": "dārzs",
+       "ipa": "GĀden"
+      },
+      {
+       "id": "u1.3",
+       "en": "happy",
+       "lv": "laimīgs",
+       "ipa": "HÄpi"
+      }
+     ]
+    },
+    {
+     "title": "2. Darbības vārdi ar divām zilbēm",
+     "items": [
+      {
+       "id": "u2.0",
+       "lv": "Uzsvars bieži ir otrajā zilbē, bet ne vienmēr: *answer* un *listen* to liek pirmajā."
+      },
+      {
+       "id": "u2.1",
+       "en": "begin",
+       "lv": "sākt",
+       "ipa": "biGIN"
+      },
+      {
+       "id": "u2.2",
+       "en": "forget",
+       "lv": "aizmirst",
+       "ipa": "feGET"
+      },
+      {
+       "id": "u2.3",
+       "en": "repeat",
+       "lv": "atkārtot",
+       "ipa": "riPĪT"
+      }
+     ]
+    },
+    {
+     "title": "3. Vārdi ar -tion un -ic",
+     "items": [
+      {
+       "id": "u3.0",
+       "lv": "Uzsvars ir tieši pirms šīs galotnes."
+      },
+      {
+       "id": "u3.1",
+       "en": "station",
+       "lv": "stacija",
+       "ipa": "STEIšn"
+      },
+      {
+       "id": "u3.2",
+       "en": "information",
+       "lv": "informācija",
+       "ipa": "infeMEIšn"
+      },
+      {
+       "id": "u3.3",
+       "en": "music",
+       "lv": "mūzika",
+       "ipa": "MJŪzik"
+      }
+     ]
+    },
+    {
+     "title": "4. Salikteņi",
+     "items": [
+      {
+       "id": "u4.0",
+       "lv": "Lietvārdos, kas salikti no diviem vārdiem, uzsvars parasti ir pirmajā daļā."
+      },
+      {
+       "id": "u4.1",
+       "en": "bedroom",
+       "lv": "guļamistaba",
+       "ipa": "BEDrūm"
+      },
+      {
+       "id": "u4.2",
+       "en": "homework",
+       "lv": "mājasdarbs",
+       "ipa": "HOUMwēk"
+      }
+     ]
+    },
+    {
+     "title": "5. Uzsvars maina nozīmi",
+     "items": [
+      {
+       "id": "u5.1",
+       "en": "a present — to present",
+       "lv": "dāvana — iepazīstināt, pasniegt",
+       "ipa": "e PREznt — te priZENT"
+      },
+      {
+       "id": "u5.2",
+       "en": "a record — to record",
+       "lv": "rekords; ieraksts — ierakstīt",
+       "ipa": "e REkōd — te riKŌD"
+      },
+      {
+       "id": "u5.3",
+       "en": "thirteen — thirty",
+       "lv": "trīspadsmit — trīsdesmit",
+       "ipa": "thēTĪN — THĒti"
+      },
+      {
+       "id": "u5.4",
+       "lv": "Angļu valodā uzsvara zīmes neraksta un likumiem ir izņēmumi. Uzsvaru mācies kopā ar vārdu."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gbusa",
+   "title": "Lielbritānijā un ASV",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "z.0",
+       "lv": "Svarīgākās atšķirības starp britu un amerikāņu izrunu. Abas ir pareizas, bet izvēlies vienu."
+      },
+      {
+       "id": "z.1",
+       "en": "door",
+       "lv": "durvis: Lielbritānijā (dō), ASV (dōr)"
+      },
+      {
+       "id": "z.2",
+       "en": "not",
+       "lv": "ne: Lielbritānijā (not), ASV (nāt)"
+      },
+      {
+       "id": "z.3",
+       "en": "ask",
+       "lv": "jautāt: Lielbritānijā (āsk), ASV (äsk)"
+      },
+      {
+       "id": "z.4",
+       "en": "new",
+       "lv": "jauns: Lielbritānijā (njū), ASV (nū)"
+      },
+      {
+       "id": "z.5",
+       "en": "water",
+       "lv": "ūdens: Lielbritānijā (WŌta), ASV (WŌder)"
+      },
+      {
+       "id": "z.6",
+       "en": "tomato",
+       "lv": "tomāts: Lielbritānijā (teMĀtou), ASV (teMEIdou)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "lekcijas",
+   "title": "1. un 2. lekcijas izrunas piezīmes",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "l.1",
+       "lv": "*come* (kam): burts o šeit skan kā īss a, beigu e neizrunā."
+      },
+      {
+       "id": "l.2",
+       "lv": "*go* (gou), bet *do* (dū): viens burts, divas skaņas."
+      },
+      {
+       "id": "l.3",
+       "lv": "*goes* (gouz), bet *does* (daz)."
+      },
+      {
+       "id": "l.4",
+       "lv": "*work* (wēk): or pēc w skan kā garš ē."
+      },
+      {
+       "id": "l.5",
+       "lv": "*ask* (āsk) un *answer* (ĀNsa): garš ā. Burtu w vārdā *answer* neizrunā."
+      },
+      {
+       "id": "l.6",
+       "lv": "*draw* (drō): aw skan kā garš ō."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kopsavilkums",
+   "title": "Kopsavilkums",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s.1",
+       "lv": "Patskaņa garums un skaņa maina nozīmi: *ship* — *sheep*, *man* — *men*."
+      },
+      {
+       "id": "s.2",
+       "lv": "Neuzsvērtu patskani izrunā īsi un neskaidri: *about*, *teacher*."
+      },
+      {
+       "id": "s.3",
+       "lv": "Klusais e beigās maina iepriekšējo patskani: *hat* — *hate*."
+      },
+      {
+       "id": "s.4",
+       "lv": "Lietvārdos uzsvars biežāk ir sākumā, darbības vārdos bieži otrajā zilbē."
+      },
+      {
+       "id": "s.5",
+       "lv": "Lielbritānijā r aiz patskaņa neizrunā, ja neseko cits patskanis: *car* (kā), *door* (dō)."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

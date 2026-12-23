@@ -1,0 +1,352 @@
+{
+ "id": "pageSentences",
+ "title": "Teikuma uzbūve",
+ "subtitle": "Vārdu kārtība, jautājums, not",
+ "intro": "Angļu teikumā vārdu kārtība ir stingra: vispirms tas, kas dara, tad darbības vārds, tad pārējais. Jautājumam un noliegumam vajag palīgvārdu: *am*, *is*, *are* vai *do*, *does*.",
+ "sections": [
+  {
+   "key": "kartiba",
+   "title": "Vārdu kārtība",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.0",
+       "lv": "Kas dara? + darbības vārds + ko? + kur? vai kad? Lietvārdiem galotnes nerāda, kurš ko dara, tāpēc vārdus nedrīkst brīvi mainīt vietām."
+      },
+      {
+       "id": "k.1",
+       "en": "Mary is singing.",
+       "lv": "Mērija dzied."
+      },
+      {
+       "id": "k.2",
+       "en": "Paul is drawing a house.",
+       "lv": "Pols zīmē māju."
+      },
+      {
+       "id": "k.3",
+       "en": "Paul sees Mary.",
+       "lv": "Pols redz Mēriju."
+      },
+      {
+       "id": "k.4",
+       "en": "Mary sees Paul.",
+       "lv": "Mērija redz Polu."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautajums",
+   "title": "Jautājums ar *am*, *is*, *are*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "j.0",
+       "lv": "*am*, *is* vai *are* nostājas pirms tā, kas dara. Atsevišķa vārda „vai” angliski nav."
+      },
+      {
+       "id": "j.1",
+       "en": "You are coming.",
+       "lv": "Tu nāc."
+      },
+      {
+       "id": "j.2",
+       "en": "Are you coming?",
+       "lv": "Vai tu nāc?"
+      },
+      {
+       "id": "j.3",
+       "en": "He is singing.",
+       "lv": "Viņš dzied."
+      },
+      {
+       "id": "j.4",
+       "en": "Is he singing?",
+       "lv": "Vai viņš dzied?"
+      },
+      {
+       "id": "j.5",
+       "en": "Are you standing? Yes, I am standing.",
+       "lv": "Vai tu stāvi? Jā, es stāvu."
+      },
+      {
+       "id": "j.6",
+       "en": "Are you going? Yes, we are going.",
+       "lv": "Vai jūs ejat? Jā, mēs ejam."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "do",
+   "title": "Jautājums ar *do*, *does*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.0",
+       "lv": "Parastajā tagadnē (bieži, vienmēr, vispār) jautājumu sāk ar *do*, bet pēc *he*, *she*, *it* — ar *does*. Darbības vārds tad ir bez -s."
+      },
+      {
+       "id": "d.1",
+       "en": "You sing.",
+       "lv": "Tu dziedi."
+      },
+      {
+       "id": "d.2",
+       "en": "Do you sing?",
+       "lv": "Vai tu dziedi?"
+      },
+      {
+       "id": "d.3",
+       "en": "He works.",
+       "lv": "Viņš strādā."
+      },
+      {
+       "id": "d.4",
+       "en": "Does he work?",
+       "lv": "Vai viņš strādā?"
+      },
+      {
+       "id": "d.5",
+       "lv": "*am*, *is*, *are* un *do*, *does* vienā jautājumā kopā nelieto: *Are you singing?* vai *Do you sing?*"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "persona",
+   "title": "Personu nedrīkst izlaist",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.0",
+       "lv": "Latviski var teikt „Dziedu”. Angliski *I*, *you*, *he* … vienmēr jāpasaka, jo darbības vārda forma to neparāda."
+      },
+      {
+       "id": "i.1",
+       "en": "I am singing.",
+       "lv": "Es dziedu."
+      },
+      {
+       "id": "i.2",
+       "en": "Are you coming?",
+       "lv": "Vai tu nāc?"
+      },
+      {
+       "id": "i.3",
+       "en": "He is singing, but she is working.",
+       "lv": "Viņš dzied, bet viņa strādā."
+      },
+      {
+       "id": "i.4",
+       "en": "It is raining.",
+       "lv": "Līst lietus. Arī šeit vajag *it*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautvardi",
+   "title": "Jautājumi ar jautājamo vārdu",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "q.0",
+       "lv": "Jautājamais vārds (*what*, *who*, *where* …) ir pašā sākumā. Aiz tā ir tāda pati kārtība kā citos jautājumos."
+      },
+      {
+       "id": "q.1",
+       "en": "What are you doing?",
+       "lv": "Ko tu dari?"
+      },
+      {
+       "id": "q.2",
+       "en": "What is he doing?",
+       "lv": "Ko viņš dara?"
+      },
+      {
+       "id": "q.3",
+       "en": "What is she doing?",
+       "lv": "Ko viņa dara?"
+      },
+      {
+       "id": "q.4",
+       "en": "What are they doing?",
+       "lv": "Ko viņi dara?"
+      },
+      {
+       "id": "q.5",
+       "en": "Where do you work?",
+       "lv": "Kur tu strādā?"
+      },
+      {
+       "id": "q.6",
+       "en": "Who is singing?",
+       "lv": "Kas dzied?"
+      },
+      {
+       "id": "q.7",
+       "lv": "Ja *who* nozīmē „kas?”, *do* un *does* nevajag: *Who works here?* — Kas šeit strādā?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "noliegums",
+   "title": "Noliegums ar *not*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.0",
+       "lv": "*not* stāv aiz *am*, *is*, *are*. Parastajā tagadnē pirms darbības vārda saka *do not* vai *does not*."
+      },
+      {
+       "id": "n.1",
+       "en": "I am not playing.",
+       "lv": "Es (tagad) nespēlēju."
+      },
+      {
+       "id": "n.2",
+       "en": "Paul is not asking.",
+       "lv": "Pols nejautā."
+      },
+      {
+       "id": "n.3",
+       "en": "He is not coming.",
+       "lv": "Viņš nenāk."
+      },
+      {
+       "id": "n.4",
+       "en": "They are not singing.",
+       "lv": "Viņi / viņas nedzied."
+      },
+      {
+       "id": "n.5",
+       "en": "I do not play.",
+       "lv": "Es (vispār) nespēlēju."
+      },
+      {
+       "id": "n.6",
+       "en": "He does not work here.",
+       "lv": "Viņš šeit nestrādā."
+      },
+      {
+       "id": "n.7",
+       "lv": "Sarunā saka īsi: *isn't*, *aren't*, *don't*, *doesn't*. *I am not* saīsina citādi: *I'm not*."
+      },
+      {
+       "id": "n.8",
+       "lv": "„nē” ir *no*, bet „ne” ir *not*: *Are you playing? No, I am not playing.* — Vai tu spēlē? Nē, es nespēlēju."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "isi",
+   "title": "Īsās atbildes",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.0",
+       "lv": "Angliski bieži atbild īsi, bet ne tikai ar *yes* vai *no*. Atkārto personu un palīgvārdu."
+      },
+      {
+       "id": "a.1",
+       "en": "Are you coming? Yes, I am.",
+       "lv": "Vai tu nāc? Jā."
+      },
+      {
+       "id": "a.2",
+       "en": "Is he working? No, he is not.",
+       "lv": "Vai viņš strādā? Nē."
+      },
+      {
+       "id": "a.3",
+       "en": "Do you sing? Yes, I do.",
+       "lv": "Vai tu dziedi? Jā."
+      },
+      {
+       "id": "a.4",
+       "en": "Does she draw? No, she does not.",
+       "lv": "Vai viņa zīmē? Nē."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Teikumi no 2. lekcijas",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "en": "Are you playing? No, I am not playing, I am working.",
+       "lv": "Vai tu spēlē? Nē, es nespēlēju, es strādāju."
+      },
+      {
+       "id": "t.2",
+       "en": "Paul is not asking, he is working.",
+       "lv": "Pols nejautā, viņš strādā."
+      },
+      {
+       "id": "t.3",
+       "en": "Are you working? No, I am not working, I am singing.",
+       "lv": "Vai tu strādā? Nē, es nestrādāju, es dziedu."
+      },
+      {
+       "id": "t.4",
+       "en": "What is Paul doing? He is playing.",
+       "lv": "Ko dara Pols? Viņš spēlē."
+      },
+      {
+       "id": "t.5",
+       "en": "What is Mary doing? She is singing.",
+       "lv": "Ko dara Mērija? Viņa dzied."
+      },
+      {
+       "id": "t.6",
+       "en": "Paul is playing, but Mary is singing.",
+       "lv": "Pols spēlē, bet Mērija dzied."
+      },
+      {
+       "id": "t.7",
+       "en": "Are you singing? No, we are not singing, we are working.",
+       "lv": "Vai jūs dziedat? Nē, mēs nedziedam, mēs strādājam."
+      },
+      {
+       "id": "t.8",
+       "en": "What are Paul and Mary doing? They are asking. They are not answering.",
+       "lv": "Ko dara Pols un Mērija? Viņi jautā. Viņi neatbild."
+      },
+      {
+       "id": "t.9",
+       "en": "Who is working? We are working. We are doing sums and drawing.",
+       "lv": "Kas strādā? Mēs strādājam. Mēs rēķinām un zīmējam."
+      },
+      {
+       "id": "t.10",
+       "en": "They come, ask, answer, work, play, sing and go.",
+       "lv": "Viņi nāk, jautā, atbild, strādā, spēlē, dzied un iet."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

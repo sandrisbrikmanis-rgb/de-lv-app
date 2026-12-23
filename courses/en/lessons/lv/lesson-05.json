@@ -1,0 +1,571 @@
+{
+ "id": "lesson5",
+ "title": "Lekcija 5",
+ "subtitle": "Who?, him un her, sit un viens vārds abām dzimtēm",
+ "intro": "Piektā lekcija: jautājums who?, vārdi him un her, sēdēt un viens vārds skolotājam un skolotājai.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogi / teikumi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Who is sitting and asking? The teacher is sitting and asking.",
+       "lv": "Kas sēž un jautā? Skolotājs sēž un jautā."
+      },
+      {
+       "id": "d.2",
+       "en": "Who is standing and answering? The pupil is standing and answering.",
+       "lv": "Kas stāv un atbild? Skolnieks stāv un atbild."
+      },
+      {
+       "id": "d.3",
+       "en": "How is the pupil answering? The pupil is answering well.",
+       "lv": "Kā skolnieks atbild? Skolnieks atbild labi."
+      },
+      {
+       "id": "d.4",
+       "en": "Who is the teacher praising? The teacher is praising the pupil.",
+       "lv": "Ko slavē skolotājs? Skolotājs slavē skolnieku."
+      },
+      {
+       "id": "d.5",
+       "en": "What is the pupil like? The pupil is small.",
+       "lv": "Kāds ir skolnieks? Skolnieks ir mazs."
+      },
+      {
+       "id": "d.6",
+       "en": "Is the pupil small or big? He is small.",
+       "lv": "Vai skolnieks ir mazs vai liels? Viņš ir mazs."
+      },
+      {
+       "id": "d.7",
+       "en": "Who is the teacher asking? She is asking the pupil.",
+       "lv": "Kam jautā skolotāja? Viņa jautā skolniecei."
+      },
+      {
+       "id": "d.8",
+       "en": "How is the pupil answering? She is answering badly.",
+       "lv": "Kā skolniece atbild? Viņa atbild slikti."
+      },
+      {
+       "id": "d.9",
+       "en": "What is the teacher doing? She is scolding the pupil.",
+       "lv": "Ko dara skolotāja? Viņa peļ skolnieci."
+      },
+      {
+       "id": "d.10",
+       "en": "The pupil is not small, she is big.",
+       "lv": "Skolniece nav maza, viņa ir liela."
+      },
+      {
+       "id": "d.11",
+       "en": "A child is playing. The child is good.",
+       "lv": "Bērns spēlējas. Bērns ir rātns."
+      },
+      {
+       "id": "d.12",
+       "en": "The mother loves the child. The father praises the child.",
+       "lv": "Māte mīl bērnu. Tēvs slavē bērnu."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Vārdi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "sit",
+       "lv": "sēdēt",
+       "ipa": "sit"
+      },
+      {
+       "id": "v.2",
+       "en": "ask",
+       "lv": "jautāt",
+       "ipa": "āsk"
+      },
+      {
+       "id": "v.3",
+       "en": "the teacher",
+       "lv": "skolotājs, skolotāja",
+       "ipa": "dhe TĪča"
+      },
+      {
+       "id": "v.4",
+       "en": "well",
+       "lv": "labi",
+       "ipa": "wel"
+      },
+      {
+       "id": "v.5",
+       "en": "who?",
+       "lv": "kas? ko? kam? (par cilvēku)",
+       "ipa": "hū"
+      },
+      {
+       "id": "v.6",
+       "en": "praise",
+       "lv": "slavēt",
+       "ipa": "preiz"
+      },
+      {
+       "id": "v.7",
+       "en": "the pupil",
+       "lv": "skolnieks, skolniece",
+       "ipa": "dhe PJŪpl"
+      },
+      {
+       "id": "v.8",
+       "en": "small",
+       "lv": "mazs",
+       "ipa": "smōl"
+      },
+      {
+       "id": "v.9",
+       "en": "big",
+       "lv": "liels",
+       "ipa": "big"
+      },
+      {
+       "id": "v.10",
+       "en": "him",
+       "lv": "viņu, viņam (par vīrieti vai zēnu)",
+       "ipa": "him"
+      },
+      {
+       "id": "v.11",
+       "en": "her",
+       "lv": "viņu, viņai (par sievieti vai meiteni)",
+       "ipa": "hē"
+      },
+      {
+       "id": "v.12",
+       "en": "badly",
+       "lv": "slikti",
+       "ipa": "BÄDli"
+      },
+      {
+       "id": "v.13",
+       "en": "scold",
+       "lv": "pelt",
+       "ipa": "skould"
+      },
+      {
+       "id": "v.14",
+       "en": "or",
+       "lv": "vai",
+       "ipa": "ō"
+      },
+      {
+       "id": "v.15",
+       "en": "the child",
+       "lv": "bērns",
+       "ipa": "dhe čaild"
+      },
+      {
+       "id": "v.16",
+       "en": "good",
+       "lv": "labs; rātns",
+       "ipa": "gud"
+      },
+      {
+       "id": "v.17",
+       "en": "the mother",
+       "lv": "māte",
+       "ipa": "dhe MAdha"
+      },
+      {
+       "id": "v.18",
+       "en": "love",
+       "lv": "mīlēt",
+       "ipa": "lav"
+      },
+      {
+       "id": "v.19",
+       "en": "the father",
+       "lv": "tēvs",
+       "ipa": "dhe FĀdha"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izruna",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Divzilbju lietvārdos parasti uzsver pirmo zilbi: *teacher* (TĪča), *pupil* (PJŪpl), *mother* (MAdha)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Burtus ch parasti izrunā kā latviešu č: *teacher* (TĪča), *child* (čaild)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Vārdos *mother* un *father* burtus th izrunā ar balsi: (MAdha), (FĀdha). Beigu -er britu izrunā ir īss, neuzsvērts patskanis bez r."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "1. Kas? Ko? Kam?",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Latviešu valodā teikuma priekšmets atbild uz jautājumu kas?, bet papildinātājs — uz ko? vai kam?."
+      },
+      {
+       "id": "g1.2",
+       "lv": "Angliski pēc cilvēkiem visos šajos gadījumos jautā *who?*, pēc priekšmetiem — *what?*."
+      },
+      {
+       "id": "g1.3",
+       "en": "Who is asking? — The teacher.",
+       "lv": "Kas jautā? — Skolotājs."
+      },
+      {
+       "id": "g1.4",
+       "en": "Who is the teacher praising? — The pupil.",
+       "lv": "Ko slavē skolotājs? — Skolnieku."
+      },
+      {
+       "id": "g1.5",
+       "en": "What is the teacher taking? — A book.",
+       "lv": "Ko ņem skolotājs? — Grāmatu."
+      },
+      {
+       "id": "g1.6",
+       "lv": "Atšķirību rāda vārdu secība. Ja *who* nozīmē „kas?”, darbības vārds seko tūlīt. Ja *who* nozīmē „ko?” vai „kam?”, vajag *is*, *are*, *do* vai *does* un tad personu."
+      },
+      {
+       "id": "g1.7",
+       "en": "Who loves the child? — The mother.",
+       "lv": "Kas mīl bērnu? — Māte."
+      },
+      {
+       "id": "g1.8",
+       "en": "Who does the mother love? — The child.",
+       "lv": "Ko mīl māte? — Bērnu."
+      }
+     ]
+    },
+    {
+     "title": "2. *him*, *her*, *it*",
+     "id": "g-him",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Lietvārds aiz darbības vārda nemainās, bet vārdi *he* un *she* gan: *he* → *him*, *she* → *her*. Par lietu arī šeit saka *it*."
+      },
+      {
+       "id": "g2.2",
+       "en": "The father praises him.",
+       "lv": "Tēvs viņu slavē. (zēnu)"
+      },
+      {
+       "id": "g2.3",
+       "en": "The mother loves her.",
+       "lv": "Māte viņu mīl. (meiteni)"
+      },
+      {
+       "id": "g2.4",
+       "en": "The father takes it.",
+       "lv": "Tēvs to ņem. (grāmatu)"
+      }
+     ]
+    },
+    {
+     "title": "3. *sit* — sēdēt",
+     "id": "g-sent",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "I sit",
+       "lv": "es sēžu"
+      },
+      {
+       "id": "g3.2",
+       "en": "you sit",
+       "lv": "tu sēdi"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she sits",
+       "lv": "viņš / viņa sēž"
+      },
+      {
+       "id": "g3.4",
+       "en": "we sit",
+       "lv": "mēs sēžam"
+      },
+      {
+       "id": "g3.5",
+       "en": "you sit",
+       "lv": "jūs sēžat"
+      },
+      {
+       "id": "g3.6",
+       "en": "they sit",
+       "lv": "viņi / viņas sēž"
+      },
+      {
+       "id": "g3.7",
+       "lv": "Ja kāds sēž tieši tagad, saka: *I am sitting*, *she is sitting*. Pirms -ing raksta divus t."
+      }
+     ]
+    },
+    {
+     "title": "4. *ask* — jautāt",
+     "id": "g-ask",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Latviski jautā kādam. Angliski cilvēku liek tūlīt aiz *ask*, bez *to*."
+      },
+      {
+       "id": "g4.2",
+       "en": "Who is the teacher asking?",
+       "lv": "Kam jautā skolotājs?"
+      },
+      {
+       "id": "g4.3",
+       "en": "The teacher is asking the pupil.",
+       "lv": "Skolotājs jautā skolniekam."
+      }
+     ]
+    },
+    {
+     "title": "5. Viens vārds abām dzimtēm",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Daudziem vārdiem par cilvēkiem ir viena forma vīriešiem un sievietēm. Par ko ir runa, saprot no *he* vai *she*."
+      },
+      {
+       "id": "g5.2",
+       "en": "the teacher",
+       "lv": "skolotājs, skolotāja"
+      },
+      {
+       "id": "g5.3",
+       "en": "the pupil",
+       "lv": "skolnieks, skolniece"
+      },
+      {
+       "id": "g5.4",
+       "en": "the boy, the girl",
+       "lv": "zēns, meitene — šeit vārdi ir atšķirīgi"
+      }
+     ]
+    },
+    {
+     "title": "6. *well* un *good*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*well* un *badly* atbild uz jautājumu kā?: *She answers well.* — Viņa atbild labi. *good* un *bad* atbild uz jautājumu kāds?: *a good pupil* — labs skolnieks."
+      },
+      {
+       "id": "g6.2",
+       "lv": "Par bērnu *good* nozīmē arī „rātns”. Var teikt arī *well-behaved* — rātns, labi audzināts."
+      }
+     ]
+    },
+    {
+     "title": "7. Vārdu secība",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Stāstāmā teikumā parasti: teikuma priekšmets — darbības vārds — pārējais. Vārdu *then* var likt teikuma sākumā vai pirms darbības vārda."
+      },
+      {
+       "id": "g7.2",
+       "en": "Then the girl goes out and works.",
+       "lv": "Tad meitene iet ārā un strādā."
+      },
+      {
+       "id": "g7.3",
+       "en": "The girl then goes out and works.",
+       "lv": "Meitene tad iet ārā un strādā."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Pārtulko",
+   "intro": "Pasaki angliski. Kartītē pēc tam redzama atbilde.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Ko mīl tēvs?",
+       "en": "Who does the father love?",
+       "also": [
+        "Whom does the father love?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ko slavē skolotāja?",
+       "en": "Who is the teacher praising?",
+       "also": [
+        "Whom is the teacher praising?",
+        "Who's the teacher praising?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Ko tu ņem?",
+       "en": "What are you taking?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Kam tu jautā?",
+       "en": "Who are you asking?",
+       "also": [
+        "Whom are you asking?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Ko peļ skolotājs?",
+       "en": "Who is the teacher scolding?",
+       "also": [
+        "Whom is the teacher scolding?",
+        "Who's the teacher scolding?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Skolotājs jautā skolniekam.",
+       "en": "The teacher is asking the pupil.",
+       "also": [
+        "The teacher asks the pupil."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Kā skolnieks atbild?",
+       "en": "How is the pupil answering?",
+       "also": [
+        "How does the pupil answer?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Skolnieks atbild slikti.",
+       "en": "The pupil is answering badly.",
+       "also": [
+        "The pupil answers badly."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Vai skolniece atbild slikti?",
+       "en": "Is the pupil answering badly?",
+       "also": [
+        "Does the pupil answer badly?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Nē, skolniece neatbild slikti, viņa atbild labi.",
+       "en": "No, the pupil is not answering badly, she is answering well.",
+       "also": [
+        "No, the pupil isn't answering badly, she's answering well."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Meitene ņem pildspalvu, zīmuli un nazi.",
+       "en": "The girl is taking the pen, the pencil and the knife.",
+       "also": [
+        "The girl is taking a pen, a pencil and a knife.",
+        "The girl takes the pen, the pencil and the knife."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Viņa noliek nazi un pildspalvu.",
+       "en": "She is putting down the knife and the pen.",
+       "also": [
+        "She's putting down the knife and the pen.",
+        "She is putting the knife and the pen down.",
+        "She puts down the knife and the pen."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Meitene iziet ārā un strādā.",
+       "en": "The girl goes out and works.",
+       "also": [
+        "The girl is going out and working.",
+        "The girl goes outside and works."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Kāds ir bērns?",
+       "en": "What is the child like?",
+       "also": [
+        "What's the child like?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Bērns ir rātns.",
+       "en": "The child is good.",
+       "also": [
+        "The child is well-behaved."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Tēvs un māte mīl bērnu.",
+       "en": "The father and the mother love the child.",
+       "also": [
+        "The father and mother love the child."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

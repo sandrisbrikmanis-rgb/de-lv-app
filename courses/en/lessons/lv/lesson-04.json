@@ -1,0 +1,624 @@
+{
+ "id": "lesson4",
+ "title": "Lekcija 4",
+ "subtitle": "Tiešais papildinātājs, take, go out un īpašības vārdi",
+ "intro": "Ceturtā lekcija: tiešais papildinātājs, darbības vārdi take un go out un īpašības vārdi.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogi / teikumi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Paul comes and takes a pen.",
+       "lv": "Pols nāk un ņem pildspalvu."
+      },
+      {
+       "id": "d.2",
+       "en": "He shows the pen.",
+       "lv": "Viņš rāda pildspalvu."
+      },
+      {
+       "id": "d.3",
+       "en": "He asks: “What is the pen like?”",
+       "lv": "Viņš jautā: „Kāda ir pildspalva?”"
+      },
+      {
+       "id": "d.4",
+       "en": "Helen answers: “The pen is black.”",
+       "lv": "Helēna atbild: „Pildspalva ir melna.”"
+      },
+      {
+       "id": "d.5",
+       "en": "Is the pen white? No, the pen is not white, it is black.",
+       "lv": "Vai pildspalva ir balta? Nē, pildspalva nav balta, tā ir melna."
+      },
+      {
+       "id": "d.6",
+       "en": "Mary comes and takes a pencil.",
+       "lv": "Mērija nāk un ņem zīmuli."
+      },
+      {
+       "id": "d.7",
+       "en": "She asks: “What is the pencil like?”",
+       "lv": "Viņa jautā: „Kāds ir zīmulis?”"
+      },
+      {
+       "id": "d.8",
+       "en": "Helen answers: “The pencil is sharp.”",
+       "lv": "Helēna atbild: „Zīmulis ir smails.”"
+      },
+      {
+       "id": "d.9",
+       "en": "Is the pencil blunt? No, the pencil is not blunt, it is sharp.",
+       "lv": "Vai zīmulis ir neass? Nē, zīmulis nav neass, tas ir smails."
+      },
+      {
+       "id": "d.10",
+       "en": "What is the girl putting down? She is putting down the pencil.",
+       "lv": "Ko meitene noliek? Viņa noliek zīmuli."
+      },
+      {
+       "id": "d.11",
+       "en": "What are you taking? I am taking a knife.",
+       "lv": "Ko tu ņem? Es ņemu nazi."
+      },
+      {
+       "id": "d.12",
+       "en": "What is the knife like? The knife is sharp.",
+       "lv": "Kāds ir nazis? Nazis ir ass."
+      },
+      {
+       "id": "d.13",
+       "en": "Is the knife blunt? No, it is not blunt, it is sharp.",
+       "lv": "Vai nazis ir neass? Nē, tas nav neass, tas ir ass."
+      },
+      {
+       "id": "d.14",
+       "en": "What are you putting down? I am putting down the knife, the pencil and the pen.",
+       "lv": "Ko tu noliec? Es nolieku nazi, zīmuli un pildspalvu."
+      },
+      {
+       "id": "d.15",
+       "en": "Then I go out and work.",
+       "lv": "Tad es eju ārā un strādāju."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Vārdi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "take",
+       "lv": "ņemt",
+       "ipa": "teik"
+      },
+      {
+       "id": "v.2",
+       "en": "he takes",
+       "lv": "viņš ņem",
+       "ipa": "hī teiks"
+      },
+      {
+       "id": "v.3",
+       "en": "the pen",
+       "lv": "pildspalva",
+       "ipa": "dhe pen"
+      },
+      {
+       "id": "v.4",
+       "en": "a pen",
+       "lv": "pildspalva, pildspalvu",
+       "ipa": "e pen"
+      },
+      {
+       "id": "v.5",
+       "en": "show",
+       "lv": "rādīt",
+       "ipa": "šou"
+      },
+      {
+       "id": "v.6",
+       "en": "shows",
+       "lv": "rāda",
+       "ipa": "šouz"
+      },
+      {
+       "id": "v.7",
+       "en": "black",
+       "lv": "melns",
+       "ipa": "bläk"
+      },
+      {
+       "id": "v.8",
+       "en": "white",
+       "lv": "balts",
+       "ipa": "wait"
+      },
+      {
+       "id": "v.9",
+       "en": "the pencil",
+       "lv": "zīmulis",
+       "ipa": "dhe PENsl"
+      },
+      {
+       "id": "v.10",
+       "en": "a pencil",
+       "lv": "zīmulis, zīmuli",
+       "ipa": "e PENsl"
+      },
+      {
+       "id": "v.11",
+       "en": "blunt",
+       "lv": "neass, truls (par zīmuli un nazi)",
+       "ipa": "blant"
+      },
+      {
+       "id": "v.13",
+       "en": "put down",
+       "lv": "nolikt",
+       "ipa": "put daun"
+      },
+      {
+       "id": "v.14",
+       "en": "puts down",
+       "lv": "noliek",
+       "ipa": "puts daun"
+      },
+      {
+       "id": "v.15",
+       "en": "the girl",
+       "lv": "meitene",
+       "ipa": "dhe gēl"
+      },
+      {
+       "id": "v.16",
+       "en": "the knife",
+       "lv": "nazis",
+       "ipa": "dhe naif"
+      },
+      {
+       "id": "v.17",
+       "en": "a knife",
+       "lv": "nazis, nazi",
+       "ipa": "e naif"
+      },
+      {
+       "id": "v.18",
+       "en": "sharp",
+       "lv": "ass, smails",
+       "ipa": "šāp"
+      },
+      {
+       "id": "v.20",
+       "en": "then",
+       "lv": "tad, pēc tam",
+       "ipa": "dhen"
+      },
+      {
+       "id": "v.21",
+       "en": "outside",
+       "lv": "ārā",
+       "ipa": "autSAID"
+      },
+      {
+       "id": "v.22",
+       "en": "go out",
+       "lv": "iziet, iet ārā",
+       "ipa": "gou aut"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izruna",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Burtu k pirms n vārda sākumā neizrunā: *knife* (naif)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Burtu e vārda beigās parasti neizrunā, bet patskanis pirms tā skan kā alfabētā: *take* (teik), *white* (wait), *knife* (naif)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Burtus sh izrunā kā latviešu š: *show* (šou), *sharp* (šāp)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Burti ow var skanēt divējādi: *show* (šou), bet *down* (daun)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "1. Tiešais papildinātājs",
+     "id": "g-tp",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Latviešu valodā papildinātājam mainās galotne: pildspalva → pildspalvu. Angļu valodā lietvārds un artikuls nemainās. Papildinātāju pazīst pēc vietas: tas stāv aiz darbības vārda."
+      },
+      {
+       "id": "g1.2",
+       "en": "The pen is black.",
+       "lv": "Pildspalva ir melna."
+      },
+      {
+       "id": "g1.3",
+       "en": "Paul takes the pen.",
+       "lv": "Pols ņem pildspalvu."
+      },
+      {
+       "id": "g1.4",
+       "en": "The girl puts down the knife.",
+       "lv": "Meitene noliek nazi."
+      }
+     ]
+    },
+    {
+     "title": "2. *take* — ņemt",
+     "id": "g-take",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Pēc *he* un *she* pieliek -s. Pirms -ing beigu e pazūd: *take* → *taking*."
+      },
+      {
+       "id": "g2.1",
+       "en": "I take",
+       "lv": "es ņemu"
+      },
+      {
+       "id": "g2.2",
+       "en": "you take",
+       "lv": "tu ņem"
+      },
+      {
+       "id": "g2.3",
+       "en": "he / she takes",
+       "lv": "viņš / viņa ņem"
+      },
+      {
+       "id": "g2.4",
+       "en": "we take",
+       "lv": "mēs ņemam"
+      },
+      {
+       "id": "g2.5",
+       "en": "you take",
+       "lv": "jūs ņemat"
+      },
+      {
+       "id": "g2.6",
+       "en": "they take",
+       "lv": "viņi / viņas ņem"
+      },
+      {
+       "id": "g2.7",
+       "lv": "Ja stāsta, kā darbības seko cita citai, lieto šīs formas: *Paul comes and takes a pen.* Ja jautā, kas notiek tieši tagad, lieto -ing: *What are you taking?*"
+      }
+     ]
+    },
+    {
+     "title": "3. Vietniekvārdi",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "he",
+       "lv": "viņš (vīrietis vai zēns)"
+      },
+      {
+       "id": "g3.2",
+       "en": "she",
+       "lv": "viņa (sieviete vai meitene)"
+      },
+      {
+       "id": "g3.3",
+       "en": "it",
+       "lv": "tas, tā (lieta)"
+      },
+      {
+       "id": "g3.4",
+       "en": "they",
+       "lv": "viņi, viņas; tie, tās (cilvēki un lietas)"
+      },
+      {
+       "id": "g3.5",
+       "lv": "Par lietu vienmēr saka *it*, un šo vārdu nedrīkst izlaist: *What is the book like? It is small.* — Kāda ir grāmata? Tā ir maza."
+      }
+     ]
+    },
+    {
+     "title": "4. *go out* — iziet, iet ārā",
+     "id": "g-goout",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Šis darbības vārds sastāv no diviem vārdiem. Mainās tikai pirmais: *goes out*."
+      },
+      {
+       "id": "g4.1",
+       "en": "I go out",
+       "lv": "es eju ārā"
+      },
+      {
+       "id": "g4.2",
+       "en": "you go out",
+       "lv": "tu ej ārā"
+      },
+      {
+       "id": "g4.3",
+       "en": "he / she goes out",
+       "lv": "viņš / viņa iet ārā"
+      },
+      {
+       "id": "g4.4",
+       "en": "we go out",
+       "lv": "mēs ejam ārā"
+      },
+      {
+       "id": "g4.5",
+       "en": "you go out",
+       "lv": "jūs ejat ārā"
+      },
+      {
+       "id": "g4.6",
+       "en": "they go out",
+       "lv": "viņi / viņas iet ārā"
+      },
+      {
+       "id": "g4.7",
+       "lv": "Tāpat ir ar *put down* — nolikt. Var teikt *put down the pencil* un *put the pencil down*. Pirms -ing raksta divus t: *putting*."
+      }
+     ]
+    },
+    {
+     "title": "5. Īpašības vārdi",
+     "id": "g-ipv",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Angļu valodā īpašības vārds nemainās ne dzimtē, ne skaitlī."
+      },
+      {
+       "id": "g5.2",
+       "en": "the pen is small",
+       "lv": "pildspalva ir maza"
+      },
+      {
+       "id": "g5.3",
+       "en": "the girl is small",
+       "lv": "meitene ir maza"
+      },
+      {
+       "id": "g5.4",
+       "en": "the knife is small",
+       "lv": "nazis ir mazs"
+      },
+      {
+       "id": "g5.5",
+       "en": "the knives are small",
+       "lv": "naži ir mazi"
+      },
+      {
+       "id": "g5.6",
+       "lv": "Īpašības vārds nemainās arī pirms lietvārda: *a small book, small books* — maza grāmata, mazas grāmatas."
+      }
+     ]
+    },
+    {
+     "title": "6. Noliegums ar *not*",
+     "id": "g-no",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Arī ar īpašības vārdu *not* liek tūlīt aiz *is* vai *are*."
+      },
+      {
+       "id": "g6.2",
+       "en": "The pen is not white.",
+       "lv": "Pildspalva nav balta."
+      },
+      {
+       "id": "g6.3",
+       "en": "The knife is not sharp.",
+       "lv": "Nazis nav ass."
+      }
+     ]
+    },
+    {
+     "title": "7. *What is … like?*",
+     "id": "g-like",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Jautājumam „kāds ir?”, „kāda ir?” angliski ir *What is … like?* Vārds *like* stāv beigās: *What is the knife like?* — Kāds ir nazis? Atbildē *like* nav: *The knife is sharp.*"
+      }
+     ]
+    },
+    {
+     "title": "8. Mazs — *small* un *little*",
+     "id": "g-little",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Pamazināmās galotnes, kā latviešu vārdā „galdiņš”, angļu valodā lieto reti. Parasti pirms lietvārda liek *little* — mazs: *a little table* — galdiņš, *a little girl* — maza meitene, meitenīte."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Pārtulko",
+   "intro": "Pasaki angliski. Kartītē pēc tam redzama atbilde.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Meitene ņem pildspalvu.",
+       "en": "The girl is taking a pen.",
+       "also": [
+        "The girl takes a pen.",
+        "The girl is taking the pen."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Pildspalva nav balta, tā ir melna.",
+       "en": "The pen is not white, it is black.",
+       "also": [
+        "The pen isn't white, it's black."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Pols ņem zīmuli.",
+       "en": "Paul is taking a pencil.",
+       "also": [
+        "Paul takes a pencil.",
+        "Paul is taking the pencil."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Kāds ir zīmulis?",
+       "en": "What is the pencil like?",
+       "also": [
+        "What's the pencil like?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Vai zīmulis ir smails?",
+       "en": "Is the pencil sharp?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Vai viņš ņem nazi?",
+       "en": "Is he taking a knife?",
+       "also": [
+        "Is he taking the knife?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Nē, viņš ņem zīmuli.",
+       "en": "No, he is taking a pencil.",
+       "also": [
+        "No, he's taking a pencil.",
+        "No, he is taking the pencil."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Viņš noliek zīmuli.",
+       "en": "He is putting down the pencil.",
+       "also": [
+        "He is putting the pencil down.",
+        "He's putting down the pencil.",
+        "He puts down the pencil."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Vai nazis ir neass?",
+       "en": "Is the knife blunt?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Nē, tas ir ass.",
+       "en": "No, it is sharp.",
+       "also": [
+        "No, it's sharp."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Ko dara meitene?",
+       "en": "What is the girl doing?",
+       "also": [
+        "What's the girl doing?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Viņa iet ārā un strādā.",
+       "en": "She goes out and works.",
+       "also": [
+        "She is going out and working.",
+        "She goes outside and works."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Ko Helēna rāda?",
+       "en": "What is Helen showing?",
+       "also": [
+        "What's Helen showing?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Helēna rāda grāmatu.",
+       "en": "Helen is showing a book.",
+       "also": [
+        "Helen shows a book.",
+        "Helen is showing the book."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Kāda ir grāmata?",
+       "en": "What is the book like?",
+       "also": [
+        "What's the book like?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Grāmata ir maza.",
+       "en": "The book is small."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

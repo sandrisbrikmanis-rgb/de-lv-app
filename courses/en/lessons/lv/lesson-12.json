@@ -1,0 +1,801 @@
+{
+ "id": "lesson12",
+ "title": "Lekcija 12",
+ "subtitle": "Salīdzināmās pakāpes, than / as ... as, vecums, īpašības vārdi un krāsas",
+ "intro": "Divpadsmitā lekcija: salīdzināmās pakāpes, than un as ... as, vecums, īpašības vārdi un krāsas.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogi / teikumi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "What is your name? My name is Jack Pitt.",
+       "lv": "Kā tevi sauc? Mani sauc Džeks Pits."
+      },
+      {
+       "id": "d.2",
+       "en": "How many brothers do you have, Jack? I have one brother.",
+       "lv": "Cik tev ir brāļu, Džek? Man ir viens brālis."
+      },
+      {
+       "id": "d.3",
+       "en": "What is his name? His name is Max.",
+       "lv": "Kā viņu sauc? Viņu sauc Makss."
+      },
+      {
+       "id": "d.4",
+       "en": "Is Max tall? No, he is shorter than me.",
+       "lv": "Vai Makss ir liels? Nē, viņš ir mazāks par mani."
+      },
+      {
+       "id": "d.5",
+       "en": "How old are you? I am twelve years old.",
+       "lv": "Cik tev ir gadu? Man ir divpadsmit gadu."
+      },
+      {
+       "id": "d.6",
+       "en": "How old is Max? Max is ten years old.",
+       "lv": "Cik Maksam ir gadu? Maksam ir desmit gadu."
+      },
+      {
+       "id": "d.7",
+       "en": "How many sisters do you have? I have two sisters.",
+       "lv": "Cik tev ir māsu? Man ir divas māsas."
+      },
+      {
+       "id": "d.8",
+       "en": "What are their names? Their names are Ella and Ivy.",
+       "lv": "Kā viņas sauc? Viņas sauc Ella un Aivija."
+      },
+      {
+       "id": "d.9",
+       "en": "Ivy is older than me; she is thirteen years old.",
+       "lv": "Aivija ir vecāka par mani; viņai ir trīspadsmit gadu."
+      },
+      {
+       "id": "d.10",
+       "en": "She is as old as my cousin.",
+       "lv": "Viņa ir tikpat veca kā mans brālēns."
+      },
+      {
+       "id": "d.11",
+       "en": "Who is the oldest? The grandmother is the oldest.",
+       "lv": "Kas ir visvecākais? Vecmāmiņa ir visvecākā."
+      },
+      {
+       "id": "d.12",
+       "en": "Who is older, Mrs Miller or the teacher?",
+       "lv": "Kas ir vecāks, Millera kundze vai skolotājs?"
+      },
+      {
+       "id": "d.13",
+       "en": "Mrs Miller is as old as the teacher.",
+       "lv": "Millera kundze ir tikpat veca kā skolotājs."
+      },
+      {
+       "id": "d.14",
+       "en": "Who is the youngest? Ella is the youngest.",
+       "lv": "Kas ir visjaunākā? Ella ir visjaunākā."
+      },
+      {
+       "id": "d.15",
+       "en": "The brother is lazy, but the sister is hard-working.",
+       "lv": "Brālis ir slinks, bet māsa ir čakla."
+      },
+      {
+       "id": "d.16",
+       "en": "The pupil is short, but the teacher is tall.",
+       "lv": "Skolnieks ir mazs, bet skolotājs ir liels."
+      },
+      {
+       "id": "d.17",
+       "en": "The pupil is young, but the teacher is old.",
+       "lv": "Skolniece ir jauna, bet skolotāja ir veca."
+      },
+      {
+       "id": "d.18",
+       "en": "The son is healthy, but the daughter is ill.",
+       "lv": "Dēls ir vesels, bet meita ir slima."
+      },
+      {
+       "id": "d.19",
+       "en": "The pen is blue; the pencil is brown.",
+       "lv": "Pildspalva ir zila, zīmulis ir brūns."
+      },
+      {
+       "id": "d.20",
+       "en": "The ruler is yellow; the rubber is grey.",
+       "lv": "Lineāls ir dzeltens, dzēšgumija ir pelēka."
+      },
+      {
+       "id": "d.21",
+       "en": "The tree is green; the flower is red.",
+       "lv": "Koks ir zaļš, puķe ir sarkana."
+      },
+      {
+       "id": "d.22",
+       "en": "The ink is black; the chalk is white.",
+       "lv": "Tinte ir melna, krīts ir balts."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Vārdi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "be called",
+       "lv": "saukties",
+       "ipa": "bī kōld"
+      },
+      {
+       "id": "v.2",
+       "en": "what is your name?",
+       "lv": "kā tevi sauc?",
+       "ipa": "wot iz jō neim"
+      },
+      {
+       "id": "v.3",
+       "en": "my name is",
+       "lv": "mani sauc",
+       "ipa": "mai neim iz"
+      },
+      {
+       "id": "v.4",
+       "en": "the pit",
+       "lv": "bedre",
+       "ipa": "dhe pit"
+      },
+      {
+       "id": "v.5",
+       "en": "how many?",
+       "lv": "cik?",
+       "ipa": "hau MENi"
+      },
+      {
+       "id": "v.6",
+       "en": "tall",
+       "lv": "liels, garš (augumā)",
+       "ipa": "tōl"
+      },
+      {
+       "id": "v.7",
+       "en": "short",
+       "lv": "mazs (augumā)",
+       "ipa": "šōt"
+      },
+      {
+       "id": "v.8",
+       "en": "shorter than me",
+       "lv": "mazāks par mani",
+       "ipa": "ŠŌta dhän mī"
+      },
+      {
+       "id": "v.9",
+       "en": "older",
+       "lv": "vecāks",
+       "ipa": "OULda"
+      },
+      {
+       "id": "v.10",
+       "en": "young",
+       "lv": "jauns",
+       "ipa": "jang"
+      },
+      {
+       "id": "v.11",
+       "en": "younger",
+       "lv": "jaunāks",
+       "ipa": "JANGga"
+      },
+      {
+       "id": "v.12",
+       "en": "as old as",
+       "lv": "tikpat vecs kā",
+       "ipa": "äz ould äz"
+      },
+      {
+       "id": "v.13",
+       "en": "my",
+       "lv": "mans, mana",
+       "ipa": "mai"
+      },
+      {
+       "id": "v.14",
+       "en": "the cousin",
+       "lv": "brālēns (arī māsīca)",
+       "ipa": "dhe KAZen"
+      },
+      {
+       "id": "v.15",
+       "en": "the oldest",
+       "lv": "visvecākais, visvecākā",
+       "ipa": "dhī OULdist"
+      },
+      {
+       "id": "v.16",
+       "en": "the youngest",
+       "lv": "visjaunākais, visjaunākā",
+       "ipa": "dhe JANGgist"
+      },
+      {
+       "id": "v.17",
+       "en": "lazy",
+       "lv": "slinks",
+       "ipa": "LEIzi"
+      },
+      {
+       "id": "v.18",
+       "en": "hard-working",
+       "lv": "čakls",
+       "ipa": "hād WĒking"
+      },
+      {
+       "id": "v.19",
+       "en": "blue",
+       "lv": "zils",
+       "ipa": "blū"
+      },
+      {
+       "id": "v.20",
+       "en": "brown",
+       "lv": "brūns",
+       "ipa": "braun"
+      },
+      {
+       "id": "v.21",
+       "en": "yellow",
+       "lv": "dzeltens",
+       "ipa": "JELou"
+      },
+      {
+       "id": "v.22",
+       "en": "the ruler",
+       "lv": "lineāls",
+       "ipa": "dhe RŪla"
+      },
+      {
+       "id": "v.23",
+       "en": "grey",
+       "lv": "pelēks",
+       "ipa": "grei"
+      },
+      {
+       "id": "v.24",
+       "en": "the tree",
+       "lv": "koks",
+       "ipa": "dhe trī"
+      },
+      {
+       "id": "v.25",
+       "en": "green",
+       "lv": "zaļš",
+       "ipa": "grīn"
+      },
+      {
+       "id": "v.26",
+       "en": "the flower",
+       "lv": "puķe",
+       "ipa": "dhe FLAUa"
+      },
+      {
+       "id": "v.27",
+       "en": "red",
+       "lv": "sarkans",
+       "ipa": "red"
+      },
+      {
+       "id": "v.28",
+       "en": "the ink",
+       "lv": "tinte",
+       "ipa": "dhī ink"
+      },
+      {
+       "id": "v.29",
+       "en": "the chalk",
+       "lv": "krīts",
+       "ipa": "dhe čōk"
+      },
+      {
+       "id": "v.30",
+       "en": "white",
+       "lv": "balts",
+       "ipa": "wait"
+      },
+      {
+       "id": "v.31",
+       "en": "black",
+       "lv": "melns",
+       "ipa": "bläk"
+      },
+      {
+       "id": "v.32",
+       "en": "the son, the daughter",
+       "lv": "dēls, meita",
+       "ipa": "dhe san, dhe DŌta"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izruna",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Burtu o vārdā *old* izrunā kā ou: (ould). Tāpat skan ow vārda *yellow* beigās: (JELou)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Vārdā *chalk* burtu l neizrunā: (čōk). Vārdā *white* neizrunā h: (wait), un vārdā *daughter* neizrunā gh: (DŌta)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Vārdā *young* beigās ir tikai viena skaņa ng (jang), bet vārdos *younger* un *youngest* pēc tās dzird arī g: (JANGga), (JANGgist)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "Pārākā pakāpe",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Īsiem īpašības vārdiem pieliek -er. Garākiem vārdiem priekšā liek *more* (vairāk). Salīdzina ar *than* (nekā, par)."
+      },
+      {
+       "id": "g1.2",
+       "en": "tall — taller",
+       "lv": "garš — garāks"
+      },
+      {
+       "id": "g1.3",
+       "en": "short — shorter",
+       "lv": "īss, maza auguma — īsāks, mazāks"
+      },
+      {
+       "id": "g1.4",
+       "en": "big — bigger",
+       "lv": "liels — lielāks (g dubultojas)"
+      },
+      {
+       "id": "g1.5",
+       "en": "lazy — lazier",
+       "lv": "slinks — slinkāks (y pārvēršas par i)"
+      },
+      {
+       "id": "g1.6",
+       "en": "hard-working — more hard-working",
+       "lv": "čakls — čaklāks"
+      },
+      {
+       "id": "g1.7",
+       "en": "Max is shorter than me.",
+       "lv": "Makss ir mazāks par mani."
+      },
+      {
+       "id": "g1.8",
+       "lv": "Sarunā saka *than me*. Var teikt arī *than I am* — nekā es."
+      }
+     ]
+    },
+    {
+     "title": "Vienādība: *as ... as*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Vienādību izsaka ar *as ... as* (tikpat ... kā). Īpašības vārds paliek pamata pakāpē."
+      },
+      {
+       "id": "g2.2",
+       "en": "Ivy is as tall as my cousin.",
+       "lv": "Aivija ir tikpat gara kā mans brālēns."
+      },
+      {
+       "id": "g2.3",
+       "en": "Ivy is as old as my cousin.",
+       "lv": "Aivija ir tikpat veca kā mans brālēns."
+      },
+      {
+       "id": "g2.4",
+       "en": "Max is not as tall as Ralph.",
+       "lv": "Makss nav tik garš kā Ralfs."
+      }
+     ]
+    },
+    {
+     "title": "Vispārākā pakāpe",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Vispārāko pakāpi darina ar *the* un galotni -est: *the tallest*. Garākiem vārdiem priekšā liek *the most*: *the most hard-working*."
+      },
+      {
+       "id": "g3.2",
+       "en": "Ella is the youngest.",
+       "lv": "Ella ir visjaunākā."
+      },
+      {
+       "id": "g3.3",
+       "en": "The grandmother is the oldest.",
+       "lv": "Vecmāmiņa ir visvecākā."
+      }
+     ]
+    },
+    {
+     "title": "Vecums",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Latviski sakām „man ir desmit gadu”. Angliski vecumam nelieto *have*, bet *am*, *is* vai *are*."
+      },
+      {
+       "id": "g4.2",
+       "en": "I am ten years old.",
+       "lv": "Man ir desmit gadu."
+      },
+      {
+       "id": "g4.3",
+       "en": "Ivy is older than me.",
+       "lv": "Aivija ir vecāka par mani."
+      }
+     ]
+    },
+    {
+     "title": "Neregulārās salīdzināmās pakāpes",
+     "id": "g-irr",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "good — better — the best",
+       "lv": "labs — labāks — vislabākais"
+      },
+      {
+       "id": "g5.2",
+       "en": "bad — worse — the worst",
+       "lv": "slikts — sliktāks — vissliktākais"
+      },
+      {
+       "id": "g5.3",
+       "en": "much / many — more — the most",
+       "lv": "daudz — vairāk — visvairāk"
+      },
+      {
+       "id": "g5.4",
+       "en": "little — less — the least",
+       "lv": "maz — mazāk — vismazāk"
+      },
+      {
+       "id": "g5.5",
+       "en": "far — further — the furthest",
+       "lv": "tālu — tālāk — vistālāk"
+      }
+     ]
+    },
+    {
+     "title": "Krāsas",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Krāsas ir īpašības vārdi, un angliski tie nemainās: *the red flower* — sarkanā puķe, *the red flowers* — sarkanās puķes."
+      },
+      {
+       "id": "g6.2",
+       "en": "What colour is the flower? It is red.",
+       "lv": "Kādā krāsā ir puķe? Tā ir sarkana."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Pārtulko",
+   "intro": "Pasaki angliski. Kartītē pēc tam redzama atbilde.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kas ir vecāks, tu vai es?",
+       "en": "Who is older, you or me?",
+       "also": [
+        "Who is older, you or I?",
+        "Who's older, you or me?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Tu esi vecāks par mani.",
+       "en": "You are older than me.",
+       "also": [
+        "You're older than me.",
+        "You are older than I am."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kas ir visvecākais?",
+       "en": "Who is the oldest?",
+       "also": [
+        "Who's the oldest?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Pols ir visvecākais.",
+       "en": "Paul is the oldest."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Kā tevi sauc?",
+       "en": "What is your name?",
+       "also": [
+        "What's your name?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Mani sauc Pīters.",
+       "en": "My name is Peter.",
+       "also": [
+        "My name's Peter.",
+        "I am called Peter."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Kā viņu sauc?",
+       "en": "What is his name?",
+       "also": [
+        "What's his name?",
+        "What is he called?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Viņu sauc Džons.",
+       "en": "His name is John.",
+       "also": [
+        "His name's John.",
+        "He is called John."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Kā Jūs sauc?",
+       "en": "What is your name?",
+       "also": [
+        "What's your name?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Cik vecs Jūs esat?",
+       "en": "How old are you?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Es esmu 20 gadus vecs.",
+       "en": "I am twenty years old.",
+       "also": [
+        "I'm twenty years old.",
+        "I am twenty."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Vai Makss ir liels?",
+       "en": "Is Max tall?",
+       "also": [
+        "Is Max big?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Nē, Makss nav liels, Ralfs ir lielāks.",
+       "en": "No, Max is not tall; Ralph is taller.",
+       "also": [
+        "No, Max isn't tall; Ralph is taller.",
+        "No, Max is not big; Ralph is bigger."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Kas ir vislielākais?",
+       "en": "Who is the tallest?",
+       "also": [
+        "Who's the tallest?",
+        "Who is the biggest?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Frenks ir vislielākais.",
+       "en": "Frank is the tallest.",
+       "also": [
+        "Frank is the biggest."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Cik veca ir māte?",
+       "en": "How old is the mother?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Māte ir tikpat veca kā tēvs.",
+       "en": "The mother is as old as the father."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Cik tev māsu?",
+       "en": "How many sisters do you have?",
+       "also": [
+        "How many sisters have you got?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Man ir trīs māsas.",
+       "en": "I have three sisters.",
+       "also": [
+        "I've got three sisters."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Kā viņas sauc?",
+       "en": "What are their names?",
+       "also": [
+        "What are they called?"
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Viņas sauc Ella, Marta un Alise.",
+       "en": "Their names are Ella, Martha and Alice.",
+       "also": [
+        "They are called Ella, Martha and Alice."
+       ]
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Cik Jums brāļu?",
+       "en": "How many brothers do you have?",
+       "also": [
+        "How many brothers have you got?"
+       ]
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Man ir viens brālis.",
+       "en": "I have one brother.",
+       "also": [
+        "I have a brother.",
+        "I've got one brother."
+       ]
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Kādā krāsā ir tinte?",
+       "en": "What colour is the ink?"
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "Tā ir melna.",
+       "en": "It is black.",
+       "also": [
+        "It's black."
+       ]
+      },
+      {
+       "id": "t.26",
+       "type": "translate",
+       "lv": "Kādā krāsā ir krīts?",
+       "en": "What colour is the chalk?"
+      },
+      {
+       "id": "t.27",
+       "type": "translate",
+       "lv": "Tas ir balts.",
+       "en": "It is white.",
+       "also": [
+        "It's white."
+       ]
+      },
+      {
+       "id": "t.28",
+       "type": "translate",
+       "lv": "Kādā krāsā ir puķes?",
+       "en": "What colour are the flowers?"
+      },
+      {
+       "id": "t.29",
+       "type": "translate",
+       "lv": "Tās ir zilas, sarkanas, dzeltenas un baltas.",
+       "en": "They are blue, red, yellow and white.",
+       "also": [
+        "They're blue, red, yellow and white."
+       ]
+      },
+      {
+       "id": "t.30",
+       "type": "translate",
+       "lv": "Vai brālis ir vesels?",
+       "en": "Is the brother healthy?",
+       "also": [
+        "Is the brother well?"
+       ]
+      },
+      {
+       "id": "t.31",
+       "type": "translate",
+       "lv": "Jā, brālis ir vesels, bet māsa ir slima.",
+       "en": "Yes, the brother is healthy, but the sister is ill.",
+       "also": [
+        "Yes, the brother is well, but the sister is ill."
+       ]
+      },
+      {
+       "id": "t.32",
+       "type": "translate",
+       "lv": "Vai jūs esat laimīgi?",
+       "en": "Are you happy?"
+      },
+      {
+       "id": "t.33",
+       "type": "translate",
+       "lv": "Jā, mēs esam laimīgi, jo mēs esam veseli.",
+       "en": "Yes, we are happy because we are healthy.",
+       "also": [
+        "Yes, we're happy because we're healthy."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,545 @@
+{
+ "id": "lesson2",
+ "title": "Lekcija 2",
+ "subtitle": "Dialogi, vārdi, izruna, gramatika un pārtulko",
+ "intro": "Otrā lekcija: dialogi, vārdi, izruna, gramatika un pārtulkošana. Šeit atkārtojas arī 1. lekcijas vārdi.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogi / teikumi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Are you playing? No, I am not playing, I am working.",
+       "lv": "Vai tu spēlē? Nē, es nespēlēju, es strādāju."
+      },
+      {
+       "id": "d.2",
+       "en": "Paul is not asking, he is working.",
+       "lv": "Pols nejautā, viņš strādā."
+      },
+      {
+       "id": "d.3",
+       "en": "Are you working? No, I am not working, I am singing.",
+       "lv": "Vai tu strādā? Nē, es nestrādāju, es dziedu."
+      },
+      {
+       "id": "d.4",
+       "en": "What is Paul doing? He is playing.",
+       "lv": "Ko dara Pols? Viņš spēlē."
+      },
+      {
+       "id": "d.5",
+       "en": "What is Mary doing? She is singing.",
+       "lv": "Ko dara Mērija? Viņa dzied."
+      },
+      {
+       "id": "d.6",
+       "en": "Paul is playing, but Mary is singing.",
+       "lv": "Pols spēlē, bet Mērija dzied."
+      },
+      {
+       "id": "d.7",
+       "en": "Are you singing? No, we are not singing, we are working.",
+       "lv": "Vai jūs dziedat? Nē, mēs nedziedam, mēs strādājam."
+      },
+      {
+       "id": "d.8",
+       "en": "What are Paul and Mary doing? They are asking. They are not answering.",
+       "lv": "Ko dara Pols un Mērija? Viņi jautā. Viņi neatbild."
+      },
+      {
+       "id": "d.9",
+       "en": "Who is working? We are working. We are doing sums and drawing.",
+       "lv": "Kas strādā? Mēs strādājam. Mēs rēķinām un zīmējam."
+      },
+      {
+       "id": "d.10",
+       "en": "They are coming, asking, answering, working, playing, singing and going.",
+       "lv": "Viņi nāk, jautā, atbild, strādā, spēlē, dzied un iet."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Vārdi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "play",
+       "lv": "rotaļāties; spēlēt",
+       "ipa": "plei"
+      },
+      {
+       "id": "v.2",
+       "en": "no",
+       "lv": "nē",
+       "ipa": "nou"
+      },
+      {
+       "id": "v.3",
+       "en": "not",
+       "lv": "ne",
+       "ipa": "not"
+      },
+      {
+       "id": "v.4",
+       "en": "work",
+       "lv": "strādāt",
+       "ipa": "wēk"
+      },
+      {
+       "id": "v.5",
+       "en": "ask",
+       "lv": "jautāt",
+       "ipa": "āsk"
+      },
+      {
+       "id": "v.6",
+       "en": "what is he / she doing?",
+       "lv": "ko viņš / viņa dara?",
+       "ipa": "wot iz hī / šī DŪing"
+      },
+      {
+       "id": "v.7",
+       "en": "what are they doing?",
+       "lv": "ko viņi / viņas dara?",
+       "ipa": "wot ā dhei DŪing"
+      },
+      {
+       "id": "v.8",
+       "en": "but",
+       "lv": "bet",
+       "ipa": "bat"
+      },
+      {
+       "id": "v.9",
+       "en": "answer",
+       "lv": "atbildēt",
+       "ipa": "ĀNsa"
+      },
+      {
+       "id": "v.10",
+       "en": "do sums",
+       "lv": "rēķināt",
+       "ipa": "dū samz"
+      },
+      {
+       "id": "v.11",
+       "en": "draw",
+       "lv": "zīmēt",
+       "ipa": "drō"
+      },
+      {
+       "id": "v.12",
+       "en": "Mary",
+       "lv": "Mērija",
+       "ipa": "MEAri"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izruna",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Burtu r vārda beigās un pirms līdzskaņa britu izrunā nedzird: *work* (wēk), *answer* (ĀNsa)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Vārdā *answer* neizrunā arī burtu w. Burtus wh vārdā *what* izrunā kā w: (wot)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Vārdā *no* burts o skan kā ou: (nou). Vārdā *not* tas ir īss o: (not)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Zīme dh iekavās ir balsīga skaņa, kuru izrunā ar mēles galu pie augšzobiem: *they* (dhei)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "1. Galotnes -s un -ing",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Pēc *he* un *she* parastajā tagadnē ir galotne -s: *plays*, *works*, *asks*, *answers*, *draws*. Par to, kas notiek tagad, saka *am*, *is* vai *are* + -ing: *playing*, *working*, *asking*, *answering*, *drawing*, *doing*."
+      }
+     ]
+    },
+    {
+     "title": "*answer* — atbildēt",
+     "id": "g-resp",
+     "items": [
+      {
+       "id": "g2.1",
+       "en": "I answer",
+       "lv": "es atbildu"
+      },
+      {
+       "id": "g2.2",
+       "en": "you answer",
+       "lv": "tu atbildi"
+      },
+      {
+       "id": "g2.3",
+       "en": "he / she answers",
+       "lv": "viņš / viņa atbild"
+      },
+      {
+       "id": "g2.4",
+       "en": "we answer",
+       "lv": "mēs atbildam"
+      },
+      {
+       "id": "g2.5",
+       "en": "you answer",
+       "lv": "jūs atbildat"
+      },
+      {
+       "id": "g2.6",
+       "en": "they answer",
+       "lv": "viņi / viņas atbild"
+      }
+     ]
+    },
+    {
+     "title": "*work* — strādāt",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "I work",
+       "lv": "es strādāju"
+      },
+      {
+       "id": "g3.2",
+       "en": "you work",
+       "lv": "tu strādā"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she works",
+       "lv": "viņš / viņa strādā"
+      },
+      {
+       "id": "g3.4",
+       "en": "we work",
+       "lv": "mēs strādājam"
+      },
+      {
+       "id": "g3.5",
+       "en": "you work",
+       "lv": "jūs strādājat"
+      },
+      {
+       "id": "g3.6",
+       "en": "they work",
+       "lv": "viņi / viņas strādā"
+      }
+     ]
+    },
+    {
+     "title": "*do* — darīt",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Pēc *he* un *she* raksta -es: *does*. Mainās arī izruna: *do* (dū), bet *does* (daz)."
+      },
+      {
+       "id": "g4.1",
+       "en": "I do",
+       "lv": "es daru"
+      },
+      {
+       "id": "g4.2",
+       "en": "you do",
+       "lv": "tu dari"
+      },
+      {
+       "id": "g4.3",
+       "en": "he / she does",
+       "lv": "viņš / viņa dara"
+      },
+      {
+       "id": "g4.4",
+       "en": "we do",
+       "lv": "mēs darām"
+      },
+      {
+       "id": "g4.5",
+       "en": "you do",
+       "lv": "jūs darāt"
+      },
+      {
+       "id": "g4.6",
+       "en": "they do",
+       "lv": "viņi / viņas dara"
+      }
+     ]
+    },
+    {
+     "title": "*play* — spēlēt",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "Kas notiek tagad, to saka ar -ing: *I am playing.* Kas notiek bieži vai parasti, to saka ar formām no šīs tabulas: *I play.*"
+      },
+      {
+       "id": "g5.1",
+       "en": "I play",
+       "lv": "es spēlēju"
+      },
+      {
+       "id": "g5.2",
+       "en": "you play",
+       "lv": "tu spēlē"
+      },
+      {
+       "id": "g5.3",
+       "en": "he / she plays",
+       "lv": "viņš / viņa spēlē"
+      },
+      {
+       "id": "g5.4",
+       "en": "we play",
+       "lv": "mēs spēlējam"
+      },
+      {
+       "id": "g5.5",
+       "en": "you play",
+       "lv": "jūs spēlējat"
+      },
+      {
+       "id": "g5.6",
+       "en": "they play",
+       "lv": "viņi / viņas spēlē"
+      }
+     ]
+    },
+    {
+     "title": "2. Jautājamais vārds",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Jautājamais vārds, piemēram, *what* — ko? vai *who* — kas?, stāv teikuma sākumā. Aiz *what* liek *am*, *is* vai *are*, tad personu un beigās vārdu ar -ing."
+      },
+      {
+       "id": "g6.2",
+       "en": "What are you doing?",
+       "lv": "Ko tu dari?"
+      },
+      {
+       "id": "g6.3",
+       "en": "What is he doing?",
+       "lv": "Ko viņš dara?"
+      },
+      {
+       "id": "g6.4",
+       "en": "What is she doing?",
+       "lv": "Ko viņa dara?"
+      },
+      {
+       "id": "g6.5",
+       "en": "What are they doing?",
+       "lv": "Ko viņi / viņas dara?"
+      }
+     ]
+    },
+    {
+     "title": "3. Noliegums ar *not*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Ja teikumā ir *am*, *is* vai *are*, vārdu *not* liek tūlīt aiz tā."
+      },
+      {
+       "id": "g7.2",
+       "en": "He is not coming.",
+       "lv": "Viņš nenāk."
+      },
+      {
+       "id": "g7.3",
+       "en": "They are not singing.",
+       "lv": "Viņi nedzied."
+      },
+      {
+       "id": "g7.4",
+       "lv": "Sarunā saka īsi: *I'm not*, *he isn't*, *they aren't*."
+      },
+      {
+       "id": "g7.5",
+       "lv": "Parastajā tagadnē saka *do not* (īsi *don't*), bet pēc *he* un *she* — *does not* (īsi *doesn't*). Darbības vārds tad ir bez -s."
+      },
+      {
+       "id": "g7.6",
+       "en": "I do not play.",
+       "lv": "Es nespēlēju (nemēdzu spēlēt)."
+      },
+      {
+       "id": "g7.7",
+       "en": "He does not play.",
+       "lv": "Viņš nespēlē (nemēdz spēlēt)."
+      },
+      {
+       "id": "g7.8",
+       "lv": "*no* nozīmē „nē”, *not* nozīmē „ne”. Atbildē bieži ir abi."
+      },
+      {
+       "id": "g7.9",
+       "en": "No, I am not playing.",
+       "lv": "Nē, es nespēlēju."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Pārtulko",
+   "intro": "Pasaki angliski. Kartītē pēc tam redzama atbilde.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kas jautā?",
+       "en": "Who is asking?",
+       "also": [
+        "Who's asking?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Pols jautā.",
+       "en": "Paul is asking."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Viņi jautā.",
+       "en": "They are asking.",
+       "also": [
+        "They're asking."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Vai Pols atbild?",
+       "en": "Is Paul answering?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Nē, viņš neatbild, viņš jautā.",
+       "en": "No, he is not answering, he is asking.",
+       "also": [
+        "No, he isn't answering, he's asking.",
+        "No, he's not answering, he's asking."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Vai Pols un Mērija dzied?",
+       "en": "Are Paul and Mary singing?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Nē, viņi nedzied, viņi rēķina.",
+       "en": "No, they are not singing, they are doing sums.",
+       "also": [
+        "No, they aren't singing, they're doing sums.",
+        "No, they're not singing, they're doing sums."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Ko tu dari?",
+       "en": "What are you doing?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Es stāvu un dziedu.",
+       "en": "I am standing and singing.",
+       "also": [
+        "I'm standing and singing."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Vai jūs zīmējat?",
+       "en": "Are you drawing?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Jā, mēs zīmējam, bet Mērija spēlē.",
+       "en": "Yes, we are drawing, but Mary is playing.",
+       "also": [
+        "Yes, we're drawing, but Mary is playing."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Ko jūs darāt?",
+       "en": "What are you doing?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Mēs nākam un atbildam.",
+       "en": "We are coming and answering.",
+       "also": [
+        "We're coming and answering."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Kas iet?",
+       "en": "Who is going?",
+       "also": [
+        "Who's going?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Mēs ejam.",
+       "en": "We are going.",
+       "also": [
+        "We're going."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

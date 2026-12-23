@@ -1,0 +1,780 @@
+{
+ "id": "lesson10",
+ "title": "Lekcija 10",
+ "subtitle": "be, can, veselība, vecums un profesijas",
+ "intro": "Desmitā lekcija: be, can, pavēles formas, veselība, vecums un profesijas.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogi / teikumi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I am healthy.",
+       "lv": "Es esmu vesels."
+      },
+      {
+       "id": "d.2",
+       "en": "You are healthy.",
+       "lv": "Tu esi vesels."
+      },
+      {
+       "id": "d.3",
+       "en": "He is healthy.",
+       "lv": "Viņš ir vesels."
+      },
+      {
+       "id": "d.4",
+       "en": "She is healthy.",
+       "lv": "Viņa ir vesela."
+      },
+      {
+       "id": "d.5",
+       "en": "The child is healthy.",
+       "lv": "Bērns ir vesels."
+      },
+      {
+       "id": "d.6",
+       "en": "We are healthy.",
+       "lv": "Mēs esam veseli."
+      },
+      {
+       "id": "d.7",
+       "en": "You are healthy.",
+       "lv": "Jūs esat veseli."
+      },
+      {
+       "id": "d.8",
+       "en": "They are healthy.",
+       "lv": "Viņi ir veseli."
+      },
+      {
+       "id": "d.9",
+       "en": "I can work.",
+       "lv": "Es varu strādāt."
+      },
+      {
+       "id": "d.10",
+       "en": "You can work.",
+       "lv": "Tu vari strādāt."
+      },
+      {
+       "id": "d.11",
+       "en": "He can work.",
+       "lv": "Viņš var strādāt."
+      },
+      {
+       "id": "d.12",
+       "en": "She can work.",
+       "lv": "Viņa var strādāt."
+      },
+      {
+       "id": "d.13",
+       "en": "The child can work.",
+       "lv": "Bērns var strādāt."
+      },
+      {
+       "id": "d.14",
+       "en": "We can work.",
+       "lv": "Mēs varam strādāt."
+      },
+      {
+       "id": "d.15",
+       "en": "You can work.",
+       "lv": "Jūs varat strādāt."
+      },
+      {
+       "id": "d.16",
+       "en": "They can work.",
+       "lv": "Viņi var strādāt."
+      },
+      {
+       "id": "d.17",
+       "en": "Oscar, stay healthy!",
+       "lv": "Oskar, esi vesels!"
+      },
+      {
+       "id": "d.18",
+       "en": "Oscar and Frank, stay healthy!",
+       "lv": "Oskar un Frenk, esiet veseli!"
+      },
+      {
+       "id": "d.19",
+       "en": "Mrs Miller, stay healthy!",
+       "lv": "Millera kundze, esiet vesela!"
+      },
+      {
+       "id": "d.20",
+       "en": "I am a boy.",
+       "lv": "Es esmu zēns."
+      },
+      {
+       "id": "d.21",
+       "en": "You are a girl.",
+       "lv": "Tu esi meitene."
+      },
+      {
+       "id": "d.22",
+       "en": "He is a pupil.",
+       "lv": "Viņš ir skolnieks."
+      },
+      {
+       "id": "d.23",
+       "en": "She is a pupil.",
+       "lv": "Viņa ir skolniece."
+      },
+      {
+       "id": "d.24",
+       "en": "What is the teacher? The teacher is a man.",
+       "lv": "Kas ir skolotājs? Skolotājs ir vīrietis."
+      },
+      {
+       "id": "d.25",
+       "en": "Who is a man? The teacher is a man.",
+       "lv": "Kas ir vīrietis? Skolotājs ir vīrietis."
+      },
+      {
+       "id": "d.26",
+       "en": "What is the teacher? The teacher is a woman.",
+       "lv": "Kas ir skolotāja? Skolotāja ir sieviete."
+      },
+      {
+       "id": "d.27",
+       "en": "Who is a woman? The teacher is a woman.",
+       "lv": "Kas ir sieviete? Skolotāja ir sieviete."
+      },
+      {
+       "id": "d.28",
+       "en": "Who is healthy? I am healthy. We are healthy.",
+       "lv": "Kas ir vesels? Es esmu vesels. Mēs esam veseli."
+      },
+      {
+       "id": "d.29",
+       "en": "Is Grandfather healthy? No, Grandfather is ill. He cannot work.",
+       "lv": "Vai vectēvs ir vesels? Nē, vectēvs ir slims. Viņš nevar strādāt."
+      },
+      {
+       "id": "d.30",
+       "en": "Grandmother is healthy. She can work.",
+       "lv": "Vecmāmiņa ir vesela. Viņa var strādāt."
+      },
+      {
+       "id": "d.31",
+       "en": "Jack and Frank, are you healthy? Yes, we are healthy. We can study hard.",
+       "lv": "Džek un Frenk, vai jūs esat veseli? Jā, mēs esam veseli. Mēs varam čakli mācīties."
+      },
+      {
+       "id": "d.32",
+       "en": "All the children are healthy. They can study hard.",
+       "lv": "Visi bērni ir veseli. Viņi var čakli mācīties."
+      },
+      {
+       "id": "d.33",
+       "en": "Adam, how old are you? I am ten years old.",
+       "lv": "Adam, cik tev ir gadu? Man ir desmit gadu."
+      },
+      {
+       "id": "d.34",
+       "en": "How old is Anna? Anna is eight years old.",
+       "lv": "Cik gadu ir Annai? Annai ir astoņi gadi."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Vārdi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "healthy",
+       "lv": "vesels",
+       "ipa": "HELthi"
+      },
+      {
+       "id": "v.2",
+       "en": "I am healthy",
+       "lv": "es esmu vesels",
+       "ipa": "ai äm HELthi"
+      },
+      {
+       "id": "v.3",
+       "en": "you are",
+       "lv": "tu esi",
+       "ipa": "jū ā"
+      },
+      {
+       "id": "v.4",
+       "en": "we are",
+       "lv": "mēs esam",
+       "ipa": "wī ā"
+      },
+      {
+       "id": "v.5",
+       "en": "you are",
+       "lv": "jūs esat",
+       "ipa": "jū ā"
+      },
+      {
+       "id": "v.6",
+       "en": "can",
+       "lv": "varēt",
+       "ipa": "kän"
+      },
+      {
+       "id": "v.7",
+       "en": "I can",
+       "lv": "es varu",
+       "ipa": "ai kän"
+      },
+      {
+       "id": "v.8",
+       "en": "you can",
+       "lv": "tu vari",
+       "ipa": "jū kän"
+      },
+      {
+       "id": "v.9",
+       "en": "he can",
+       "lv": "viņš var",
+       "ipa": "hī kän"
+      },
+      {
+       "id": "v.10",
+       "en": "we can",
+       "lv": "mēs varam",
+       "ipa": "wī kän"
+      },
+      {
+       "id": "v.11",
+       "en": "you can",
+       "lv": "jūs varat",
+       "ipa": "jū kän"
+      },
+      {
+       "id": "v.12",
+       "en": "they can",
+       "lv": "viņi var",
+       "ipa": "dhei kän"
+      },
+      {
+       "id": "v.12a",
+       "en": "he cannot",
+       "lv": "viņš nevar",
+       "ipa": "hī KÄnot"
+      },
+      {
+       "id": "v.13",
+       "en": "stay healthy!",
+       "lv": "esi vesels!",
+       "ipa": "stei HELthi"
+      },
+      {
+       "id": "v.14",
+       "en": "stay healthy!",
+       "lv": "esiet veseli!",
+       "ipa": "stei HELthi"
+      },
+      {
+       "id": "v.15",
+       "en": "stay healthy!",
+       "lv": "esiet vesels! (pieklājīgi)",
+       "ipa": "stei HELthi"
+      },
+      {
+       "id": "v.16",
+       "en": "the boy",
+       "lv": "zēns",
+       "ipa": "dhe boi"
+      },
+      {
+       "id": "v.17",
+       "en": "the man",
+       "lv": "vīrietis",
+       "ipa": "dhe män"
+      },
+      {
+       "id": "v.18",
+       "en": "the woman",
+       "lv": "sieviete",
+       "ipa": "dhe WUmen"
+      },
+      {
+       "id": "v.19",
+       "en": "the grandfather",
+       "lv": "vectēvs",
+       "ipa": "dhe GRÄNfādha"
+      },
+      {
+       "id": "v.20",
+       "en": "the grandmother",
+       "lv": "vecmāmiņa",
+       "ipa": "dhe GRÄNmadha"
+      },
+      {
+       "id": "v.20a",
+       "lv": "Ja *Grandfather* vai *Grandmother* lieto kā savas ģimenes cilvēka vārdu, artikula nav un raksta ar lielo burtu: *Grandfather is old.* — Vectēvs ir vecs."
+      },
+      {
+       "id": "v.21",
+       "en": "ill",
+       "lv": "slims",
+       "ipa": "il"
+      },
+      {
+       "id": "v.22",
+       "en": "hard-working",
+       "lv": "čakls",
+       "ipa": "hād WĒking"
+      },
+      {
+       "id": "v.23",
+       "en": "hard",
+       "lv": "čakli",
+       "ipa": "hād"
+      },
+      {
+       "id": "v.24",
+       "en": "study",
+       "lv": "mācīties",
+       "ipa": "STAdi"
+      },
+      {
+       "id": "v.25",
+       "en": "old",
+       "lv": "vecs",
+       "ipa": "ould"
+      },
+      {
+       "id": "v.26",
+       "en": "the year",
+       "lv": "gads",
+       "ipa": "dhe jia"
+      },
+      {
+       "id": "v.27",
+       "en": "the years",
+       "lv": "gadi",
+       "ipa": "dhe jiaz"
+      },
+      {
+       "id": "v.28",
+       "en": "how old are you?",
+       "lv": "cik tev ir gadu?",
+       "ipa": "hau ould ā jū"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izruna",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Teikuma vidū *can* izrunā vāji, gandrīz (ken): *I can work.* Noliegumu *can't* izrunā skaidri un gari: (kānt)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Burtiem th ir divas skaņas: bezbalsīga vārdā *healthy* (HELthi) un balsīga vārdā *grandfather* (GRÄNfādha). Mēles gals abos gadījumos ir pie augšzobiem."
+      },
+      {
+       "id": "i.3",
+       "lv": "Vārdā *woman* burtu o izrunā kā īsu u: (WUmen). Daudzskaitlis ir *women* (WImin) — sievietes."
+      },
+      {
+       "id": "i.4",
+       "lv": "Burtu y vārda beigās izrunā kā i: *healthy* (HELthi), *study* (STAdi), *very* (VEri)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "*be* — būt",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Latviešu „būt” angliski ir viens darbības vārds *be*. To lieto visur: kas kāds ir, kāds viņš ir un kur viņš ir. *be* loka neregulāri, tāpēc formas labi jāiemācās. Darbības vārdu nedrīkst izlaist: *He is ill.* — Viņš slims."
+      }
+     ]
+    },
+    {
+     "title": "*be* — tagadne",
+     "id": "g-ser",
+     "items": [
+      {
+       "id": "g2.1",
+       "en": "I am",
+       "lv": "es esmu"
+      },
+      {
+       "id": "g2.2",
+       "en": "you are",
+       "lv": "tu esi"
+      },
+      {
+       "id": "g2.3",
+       "en": "he / she is",
+       "lv": "viņš / viņa ir"
+      },
+      {
+       "id": "g2.4",
+       "en": "we are",
+       "lv": "mēs esam"
+      },
+      {
+       "id": "g2.5",
+       "en": "you are",
+       "lv": "jūs esat"
+      },
+      {
+       "id": "g2.6",
+       "en": "they are",
+       "lv": "viņi / viņas ir"
+      }
+     ]
+    },
+    {
+     "title": "*be* — noliegums",
+     "id": "g-estar",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Aiz *am*, *is* vai *are* liek *not*. Iekavās ir īsā forma, ko lieto sarunā."
+      },
+      {
+       "id": "g3.2",
+       "en": "I am not (I'm not)",
+       "lv": "es neesmu"
+      },
+      {
+       "id": "g3.3",
+       "en": "you are not (you aren't)",
+       "lv": "tu neesi"
+      },
+      {
+       "id": "g3.4",
+       "en": "he / she is not (he / she isn't)",
+       "lv": "viņš / viņa nav"
+      },
+      {
+       "id": "g3.5",
+       "en": "we are not (we aren't)",
+       "lv": "mēs neesam"
+      },
+      {
+       "id": "g3.6",
+       "en": "you are not (you aren't)",
+       "lv": "jūs neesat"
+      },
+      {
+       "id": "g3.7",
+       "en": "they are not (they aren't)",
+       "lv": "viņi / viņas nav"
+      }
+     ]
+    },
+    {
+     "title": "*be* — pavēle",
+     "id": "g-imp",
+     "items": [
+      {
+       "id": "g4.1",
+       "en": "Be good!",
+       "lv": "Esi rātns! Esiet rātni!"
+      },
+      {
+       "id": "g4.2",
+       "lv": "Novēlējumam „esi vesels!” angliski parasti ņem citu darbības vārdu — *stay* (palikt): *Stay healthy!*"
+      }
+     ]
+    },
+    {
+     "title": "*can* — varēt",
+     "id": "g-poder",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "*can* visām personām ir vienāds: pēc *he* un *she* galotnes -s nav. Aiz *can* liek darbības vārda pamatformu bez *to*."
+      },
+      {
+       "id": "g5.2",
+       "en": "I can",
+       "lv": "es varu"
+      },
+      {
+       "id": "g5.3",
+       "en": "you can",
+       "lv": "tu vari"
+      },
+      {
+       "id": "g5.4",
+       "en": "he / she can",
+       "lv": "viņš / viņa var"
+      },
+      {
+       "id": "g5.5",
+       "en": "we can",
+       "lv": "mēs varam"
+      },
+      {
+       "id": "g5.6",
+       "en": "you can",
+       "lv": "jūs varat"
+      },
+      {
+       "id": "g5.7",
+       "en": "they can",
+       "lv": "viņi / viņas var"
+      },
+      {
+       "id": "g5.8",
+       "lv": "Noliegums ir *cannot* (raksta kopā), sarunā *can't*. Jautājumā *can* liek pirms personas, *do* nevajag."
+      },
+      {
+       "id": "g5.9",
+       "en": "He cannot work. Can he work?",
+       "lv": "Viņš nevar strādāt. Vai viņš var strādāt?"
+      }
+     ]
+    },
+    {
+     "title": "Vecums",
+     "id": "g-age",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Latviski saka „man ir desmit gadu”, bet angliski par vecumu lieto *be*, nevis *have*: *I am ten years old.* Īsi var teikt arī *I am ten.*"
+      },
+      {
+       "id": "g6.2",
+       "en": "How old are you?",
+       "lv": "Cik tev ir gadu?"
+      },
+      {
+       "id": "g6.3",
+       "en": "He is one year old.",
+       "lv": "Viņam ir viens gads."
+      }
+     ]
+    },
+    {
+     "title": "Profesijas ar *a* vai *an*",
+     "id": "g-jobs",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Ja pasaka, kas cilvēks ir pēc profesijas, pirms vārda vienskaitlī vajag *a* vai *an*. Daudzskaitlī artikula nav."
+      },
+      {
+       "id": "g7.2",
+       "en": "He is a worker. She is a teacher.",
+       "lv": "Viņš ir strādnieks. Viņa ir skolotāja."
+      },
+      {
+       "id": "g7.3",
+       "en": "She is an engineer.",
+       "lv": "Viņa ir inženiere."
+      },
+      {
+       "id": "g7.4",
+       "en": "They are bakers.",
+       "lv": "Viņi ir maiznieki."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Pārtulko",
+   "intro": "Pasaki angliski. Kartītē pēc tam redzama atbilde.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Vai tu esi vesels?",
+       "en": "Are you healthy?",
+       "also": [
+        "Are you well?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Jā, es esmu vesels.",
+       "en": "Yes, I am healthy.",
+       "also": [
+        "Yes, I'm healthy.",
+        "Yes, I am well.",
+        "Yes, I'm well."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Vai Pols ir vesels?",
+       "en": "Is Paul healthy?",
+       "also": [
+        "Is Paul well?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Nē, Pols nav vesels, viņš ir slims.",
+       "en": "No, Paul is not healthy, he is ill.",
+       "also": [
+        "No, Paul isn't healthy, he's ill.",
+        "No, Paul is not well, he is ill.",
+        "No, Paul isn't well, he's ill."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Vai viņš var strādāt?",
+       "en": "Can he work?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Nē, viņš nevar strādāt.",
+       "en": "No, he cannot work.",
+       "also": [
+        "No, he can't work."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Vai vectēvs ir vecs?",
+       "en": "Is Grandfather old?",
+       "also": [
+        "Is the grandfather old?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Jā, viņš ir ļoti vecs.",
+       "en": "Yes, he is very old.",
+       "also": [
+        "Yes, he's very old."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Vectēvs un vecmāmiņa ir ļoti veci.",
+       "en": "Grandfather and Grandmother are very old.",
+       "also": [
+        "The grandfather and the grandmother are very old."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Cik vecs ir Adams?",
+       "en": "How old is Adam?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Adams ir deviņus gadus vecs.",
+       "en": "Adam is nine years old.",
+       "also": [
+        "Adam is nine."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Kas tu esi?",
+       "en": "Who are you?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Es esmu vīrietis.",
+       "en": "I am a man.",
+       "also": [
+        "I'm a man."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Vai viņš ir skolotājs?",
+       "en": "Is he a teacher?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Nē, viņš ir strādnieks.",
+       "en": "No, he is a worker.",
+       "also": [
+        "No, he's a worker."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Kas ir skolotājs?",
+       "en": "What is the teacher?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Skolotājs ir vīrietis.",
+       "en": "The teacher is a man."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Kas ir skolotāja?",
+       "en": "What is the teacher?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Skolotāja ir sieviete.",
+       "en": "The teacher is a woman."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Kas var strādāt?",
+       "en": "Who can work?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Mēs visi varam strādāt.",
+       "en": "We can all work.",
+       "also": [
+        "We all can work.",
+        "All of us can work."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

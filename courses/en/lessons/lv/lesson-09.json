@@ -1,0 +1,611 @@
+{
+ "id": "lesson9",
+ "title": "Lekcija 9",
+ "subtitle": "Vairāki priekšmeti, this / that, vienskaitlis un daudzskaitlis",
+ "intro": "Devītā lekcija: lietvārdu daudzskaitlis, norādāmie vietniekvārdi this, that, these un those, vingrinājumi un pārtulkošana.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogi / teikumi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "There are several exercise books here.",
+       "lv": "Šeit atrodas vairākas burtnīcas."
+      },
+      {
+       "id": "d.2",
+       "en": "There are several pencils over there.",
+       "lv": "Tur atrodas vairāki zīmuļi."
+      },
+      {
+       "id": "d.3",
+       "en": "I take an exercise book.",
+       "lv": "Es ņemu burtnīcu."
+      },
+      {
+       "id": "d.4",
+       "en": "I open the exercise book.",
+       "lv": "Es atveru burtnīcu."
+      },
+      {
+       "id": "d.5",
+       "en": "I also take a pencil.",
+       "lv": "Es ņemu arī zīmuli."
+      },
+      {
+       "id": "d.6",
+       "en": "I sharpen the pencil.",
+       "lv": "Es uzasinu zīmuli."
+      },
+      {
+       "id": "d.7",
+       "en": "I sit down and write slowly.",
+       "lv": "Es apsēžos un rakstu lēni."
+      },
+      {
+       "id": "d.8",
+       "en": "I write fast.",
+       "lv": "Es rakstu ātri."
+      },
+      {
+       "id": "d.9",
+       "en": "I am no longer writing.",
+       "lv": "Es vairs nerakstu."
+      },
+      {
+       "id": "d.10",
+       "en": "I close the exercise book.",
+       "lv": "Es aiztaisu burtnīcu."
+      },
+      {
+       "id": "d.11",
+       "en": "I put down the pencil.",
+       "lv": "Es nolieku zīmuli."
+      },
+      {
+       "id": "d.12",
+       "en": "I am sitting calmly.",
+       "lv": "Es sēžu mierīgi."
+      },
+      {
+       "id": "d.13",
+       "en": "This letter is long.",
+       "lv": "Šī vēstule ir gara."
+      },
+      {
+       "id": "d.14",
+       "en": "This book is thick.",
+       "lv": "Šī grāmata ir bieza."
+      },
+      {
+       "id": "d.15",
+       "en": "This bowl is clean.",
+       "lv": "Šī bļoda ir tīra."
+      },
+      {
+       "id": "d.16",
+       "en": "These letters are long.",
+       "lv": "Šīs vēstules ir garas."
+      },
+      {
+       "id": "d.17",
+       "en": "That letter is short.",
+       "lv": "Tā vēstule ir īsa."
+      },
+      {
+       "id": "d.18",
+       "en": "That book is thin.",
+       "lv": "Tā grāmata ir plāna."
+      },
+      {
+       "id": "d.19",
+       "en": "That bowl is dirty.",
+       "lv": "Tā bļoda ir netīra."
+      },
+      {
+       "id": "d.20",
+       "en": "Those letters are short.",
+       "lv": "Tās vēstules ir īsas."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Vārdi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "several",
+       "lv": "vairāki, vairākas",
+       "ipa": "SEVrel"
+      },
+      {
+       "id": "v.2",
+       "en": "also",
+       "lv": "arī",
+       "ipa": "ŌLsou"
+      },
+      {
+       "id": "v.3",
+       "en": "slowly",
+       "lv": "lēni",
+       "ipa": "SLOUli"
+      },
+      {
+       "id": "v.4",
+       "en": "fast",
+       "lv": "ātri",
+       "ipa": "fāst"
+      },
+      {
+       "id": "v.5",
+       "en": "more",
+       "lv": "vairāk",
+       "ipa": "mō"
+      },
+      {
+       "id": "v.6",
+       "en": "no longer",
+       "lv": "vairs ne",
+       "ipa": "nou LONGga"
+      },
+      {
+       "id": "v.7",
+       "en": "close",
+       "lv": "aiztaisīt, aizvērt",
+       "ipa": "klouz"
+      },
+      {
+       "id": "v.8",
+       "en": "I close",
+       "lv": "es aiztaisu",
+       "ipa": "ai klouz"
+      },
+      {
+       "id": "v.9",
+       "en": "calmly",
+       "lv": "mierīgi",
+       "ipa": "KĀMli"
+      },
+      {
+       "id": "v.10",
+       "en": "this",
+       "lv": "šis, šī",
+       "ipa": "dhis"
+      },
+      {
+       "id": "v.11",
+       "en": "that",
+       "lv": "tas, tā (tālāk)",
+       "ipa": "dhät"
+      },
+      {
+       "id": "v.11a",
+       "en": "these",
+       "lv": "šie, šīs",
+       "ipa": "dhīz"
+      },
+      {
+       "id": "v.11b",
+       "en": "those",
+       "lv": "tie, tās (tālāk)",
+       "ipa": "dhouz"
+      },
+      {
+       "id": "v.12",
+       "en": "the letter",
+       "lv": "vēstule",
+       "ipa": "dhe LEta"
+      },
+      {
+       "id": "v.13",
+       "en": "the letters",
+       "lv": "vēstules",
+       "ipa": "dhe LEtaz"
+      },
+      {
+       "id": "v.14",
+       "en": "long",
+       "lv": "garš",
+       "ipa": "long"
+      },
+      {
+       "id": "v.15",
+       "en": "short",
+       "lv": "īss",
+       "ipa": "šōt"
+      },
+      {
+       "id": "v.16",
+       "en": "clean",
+       "lv": "tīrs",
+       "ipa": "klīn"
+      },
+      {
+       "id": "v.17",
+       "en": "dirty",
+       "lv": "netīrs",
+       "ipa": "DĒti"
+      },
+      {
+       "id": "v.18",
+       "lv": "Burtu l vārdā *calmly* (KĀMli) neizrunā."
+      },
+      {
+       "id": "v.19",
+       "lv": "Burtu t vārdos *letter* (LEta) un *dirty* (DĒti) izrunā skaidri, bet r nedzird."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "Norādāmie vietniekvārdi",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "*this* (šis, šī) norāda uz to, kas ir tuvu, *that* (tas, tā) — uz to, kas ir tālāk. Dzimtes nav: *this* der gan „šis”, gan „šī”. Daudzskaitlī *this* vietā ir *these*, *that* vietā — *those*."
+      },
+      {
+       "id": "g1.2",
+       "en": "this — these",
+       "lv": "šis, šī — šie, šīs"
+      },
+      {
+       "id": "g1.3",
+       "en": "that — those",
+       "lv": "tas, tā — tie, tās"
+      },
+      {
+       "id": "g1.4",
+       "lv": "Klausies patskaņa garumu: *this* (dhis) ir īss i, *these* (dhīz) — garš ī."
+      }
+     ]
+    },
+    {
+     "title": "Vienskaitlis",
+     "id": "g-vsk",
+     "items": [
+      {
+       "id": "g2.1",
+       "en": "this pencil",
+       "lv": "šis zīmulis"
+      },
+      {
+       "id": "g2.2",
+       "en": "that rubber",
+       "lv": "tā dzēšgumija"
+      },
+      {
+       "id": "g2.3",
+       "en": "this exercise book",
+       "lv": "šī burtnīca"
+      },
+      {
+       "id": "g2.4",
+       "lv": "Aiz darbības vārda forma nemainās: *I take this pencil.* — Es ņemu šo zīmuli."
+      }
+     ]
+    },
+    {
+     "title": "Daudzskaitlis",
+     "id": "g-dsk",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "these pencils",
+       "lv": "šie zīmuļi"
+      },
+      {
+       "id": "g3.2",
+       "en": "those rubbers",
+       "lv": "tās dzēšgumijas"
+      },
+      {
+       "id": "g3.3",
+       "en": "these exercise books",
+       "lv": "šīs burtnīcas"
+      },
+      {
+       "id": "g3.4",
+       "lv": "Daudzskaitlī mainās abi vārdi, un arī darbības vārds: *This letter is long.* — *These letters are long.*"
+      }
+     ]
+    },
+    {
+     "title": "Artikulu nelieto",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Ja lietvārda priekšā stāv *this*, *that*, *these*, *those*, *many*, *several*, *some* vai skaitļa vārds, artikulu parasti nelieto. Pēc *all* bieži ir *the*, ja runa ir par noteiktām lietām."
+      },
+      {
+       "id": "g4.2",
+       "en": "many exercise books, several children, some books",
+       "lv": "daudz burtnīcu, vairāki bērni, dažas grāmatas"
+      },
+      {
+       "id": "g4.3",
+       "en": "this pupil, that girl, this window, those knives",
+       "lv": "šis skolnieks, tā meitene, šis logs, tie naži"
+      },
+      {
+       "id": "g4.4",
+       "en": "all the pencils",
+       "lv": "visi zīmuļi"
+      }
+     ]
+    },
+    {
+     "title": "*close* — aiztaisīt",
+     "id": "g-cerrar",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "I close",
+       "lv": "es aiztaisu"
+      },
+      {
+       "id": "g5.2",
+       "en": "you close",
+       "lv": "tu aiztaisi"
+      },
+      {
+       "id": "g5.3",
+       "en": "he / she closes",
+       "lv": "viņš / viņa aiztaisa"
+      },
+      {
+       "id": "g5.4",
+       "en": "we close",
+       "lv": "mēs aiztaisām"
+      },
+      {
+       "id": "g5.5",
+       "en": "you close",
+       "lv": "jūs aiztaisāt"
+      },
+      {
+       "id": "g5.6",
+       "en": "they close",
+       "lv": "viņi / viņas aiztaisa"
+      },
+      {
+       "id": "g5.7",
+       "lv": "Formu *closes* izrunā divās zilbēs: (KLOUziz)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Vingrinājums",
+   "intro": "Pārveido teikumu: 1) viņš, 2) mēs, 3) lietvārds daudzskaitlī.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "I take an exercise book. → He takes an exercise book. → We take an exercise book. → I take some exercise books.",
+       "lv": "es → viņš → mēs → lietvārds daudzskaitlī"
+      },
+      {
+       "id": "u.2",
+       "en": "I open the exercise book. → He opens the exercise book. → We open the exercise book. → I open the exercise books.",
+       "lv": "es → viņš → mēs → lietvārds daudzskaitlī"
+      },
+      {
+       "id": "u.3",
+       "en": "I also take a pencil. → He also takes a pencil. → We also take a pencil. → I also take some pencils.",
+       "lv": "es → viņš → mēs → lietvārds daudzskaitlī"
+      },
+      {
+       "id": "u.4",
+       "en": "I sharpen the pencil. → He sharpens the pencil. → We sharpen the pencil. → I sharpen the pencils.",
+       "lv": "es → viņš → mēs → lietvārds daudzskaitlī"
+      },
+      {
+       "id": "u.5",
+       "en": "I sit down and write slowly. → He sits down and writes slowly. → We sit down and write slowly.",
+       "lv": "es → viņš → mēs (lietvārda teikumā nav)"
+      },
+      {
+       "id": "u.6",
+       "en": "I write fast. → He writes fast. → We write fast.",
+       "lv": "es → viņš → mēs (lietvārda teikumā nav)"
+      },
+      {
+       "id": "u.7",
+       "en": "I close the exercise book. → He closes the exercise book. → We close the exercise book. → I close the exercise books.",
+       "lv": "es → viņš → mēs → lietvārds daudzskaitlī"
+      },
+      {
+       "id": "u.8",
+       "en": "I put down the pencil. → He puts down the pencil. → We put down the pencil. → I put down the pencils.",
+       "lv": "es → viņš → mēs → lietvārds daudzskaitlī"
+      },
+      {
+       "id": "u.9",
+       "en": "I am sitting calmly. → He is sitting calmly. → We are sitting calmly.",
+       "lv": "es → viņš → mēs (lietvārda teikumā nav)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Pārtulko",
+   "intro": "Pasaki angliski. Kartītē pēc tam redzama atbilde.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Meitene apsēžas un raksta vēstuli.",
+       "en": "The girl sits down and writes a letter."
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Vai vēstule ir īsa?",
+       "en": "Is the letter short?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Nē, vēstule nav īsa, tā ir gara.",
+       "en": "No, the letter is not short, it is long.",
+       "also": [
+        "No, the letter isn't short, it's long."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Ko jūs darāt?",
+       "en": "What are you doing?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Mēs sēžam un lasām.",
+       "en": "We are sitting and reading.",
+       "also": [
+        "We're sitting and reading."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Pol, apsēdies un lasi!",
+       "en": "Paul, sit down and read!"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Skolotāja kungs, apsēdieties un lasiet!",
+       "en": "Sir, sit down and read!"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Kā bērni raksta?",
+       "en": "How do the children write?",
+       "also": [
+        "How are the children writing?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Vai viņi raksta ātri vai lēni?",
+       "en": "Do they write fast or slowly?",
+       "also": [
+        "Do they write quickly or slowly?",
+        "Are they writing fast or slowly?",
+        "Are they writing quickly or slowly?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Viņi raksta ļoti lēni.",
+       "en": "They write very slowly.",
+       "also": [
+        "They are writing very slowly.",
+        "They're writing very slowly."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kāds ir šis šķīvis?",
+       "en": "What is this plate like?",
+       "also": [
+        "What's this plate like?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Šis šķīvis nav tīrs, tas ir netīrs.",
+       "en": "This plate is not clean, it is dirty.",
+       "also": [
+        "This plate isn't clean, it's dirty."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Vai vēstules ir garas vai īsas?",
+       "en": "Are the letters long or short?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Anna, uzasini šo zīmuli!",
+       "en": "Anna, sharpen this pencil!"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Skolotāja kungs, lūdzu, uzasiniet šo zīmuli!",
+       "en": "Sir, please sharpen this pencil!",
+       "also": [
+        "Sir, sharpen this pencil, please!"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Noliec to zīmuli!",
+       "en": "Put down that pencil!",
+       "also": [
+        "Put that pencil down!"
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Aiztaisi logu!",
+       "en": "Close the window!",
+       "also": [
+        "Shut the window!"
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Ko meitene beidzot dara?",
+       "en": "What does the girl finally do?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Viņa aiztaisa logu un iziet ārā.",
+       "en": "She closes the window and goes out.",
+       "also": [
+        "She closes the window and goes outside.",
+        "She shuts the window and goes out."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,824 @@
+{
+ "id": "pageConsonants",
+ "title": "Līdzskaņi un burtu savienojumi",
+ "subtitle": "th, w, r, h, c, g, j, ch, sh, ph, gh, ng, s, t, x, qu",
+ "intro": "Daži angļu līdzskaņi un burtu savienojumi skan citādi, nekā latvietis gaidītu, un dažus burtus neizrunā nemaz. Šeit ir svarīgākie piemēri iesācējam.",
+ "sections": [
+  {
+   "key": "th",
+   "title": "th",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "th.0",
+       "lv": "Mēles galu pieliek pie augšzobiem un pūš gaisu. Bezbalsīgo skaņu rakstām th, balsīgo — dh. Nesaki s, z, t vai d!"
+      },
+      {
+       "id": "th.1",
+       "en": "thin",
+       "lv": "plāns, tievs",
+       "ipa": "thin"
+      },
+      {
+       "id": "th.2",
+       "en": "three",
+       "lv": "trīs",
+       "ipa": "thrī"
+      },
+      {
+       "id": "th.3",
+       "en": "mouth",
+       "lv": "mute",
+       "ipa": "mauth"
+      },
+      {
+       "id": "th.4",
+       "en": "this",
+       "lv": "šis, šī",
+       "ipa": "dhis"
+      },
+      {
+       "id": "th.5",
+       "en": "they",
+       "lv": "viņi, viņas",
+       "ipa": "dhei"
+      },
+      {
+       "id": "th.6",
+       "en": "mother",
+       "lv": "māte",
+       "ipa": "MAdha"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "w",
+   "title": "w un v",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "w.0",
+       "lv": "w ir ļoti īss u ar noapaļotām lūpām. v skan kā latviešu v. Tas maina nozīmi."
+      },
+      {
+       "id": "w.1",
+       "en": "we",
+       "lv": "mēs",
+       "ipa": "wī"
+      },
+      {
+       "id": "w.2",
+       "en": "window",
+       "lv": "logs",
+       "ipa": "WINdou"
+      },
+      {
+       "id": "w.3",
+       "en": "what?",
+       "lv": "kas? ko?",
+       "ipa": "wot"
+      },
+      {
+       "id": "w.4",
+       "en": "very",
+       "lv": "ļoti",
+       "ipa": "VEri"
+      },
+      {
+       "id": "w.5",
+       "en": "wine — vine",
+       "lv": "vīns — vīnogulājs",
+       "ipa": "wain — vain"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "r",
+   "title": "r",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "r.0",
+       "lv": "Mēles gals tuvojas smaganām, bet tām nepieskaras un nevibrē. Lielbritānijā r izrunā tikai pirms patskaņa."
+      },
+      {
+       "id": "r.1",
+       "en": "red",
+       "lv": "sarkans",
+       "ipa": "red"
+      },
+      {
+       "id": "r.2",
+       "en": "room",
+       "lv": "istaba",
+       "ipa": "rūm"
+      },
+      {
+       "id": "r.3",
+       "en": "car",
+       "lv": "automašīna",
+       "ipa": "kā"
+      },
+      {
+       "id": "r.4",
+       "en": "door",
+       "lv": "durvis",
+       "ipa": "dō"
+      },
+      {
+       "id": "r.5",
+       "en": "work",
+       "lv": "strādāt",
+       "ipa": "wēk"
+      },
+      {
+       "id": "r.6",
+       "en": "sister",
+       "lv": "māsa",
+       "ipa": "SISta"
+      },
+      {
+       "id": "r.7",
+       "en": "far — far away",
+       "lv": "tālu — tālu prom",
+       "ipa": "fā — fār eWEI"
+      },
+      {
+       "id": "r.8",
+       "lv": "Ja nākamais vārds sākas ar patskani, r atkal dzird: *far away*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "h",
+   "title": "h",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "h.0",
+       "lv": "h ir viegla izelpa, vājāka nekā latviešu h. Dažos vārdos to neizrunā."
+      },
+      {
+       "id": "h.1",
+       "en": "house",
+       "lv": "māja",
+       "ipa": "haus"
+      },
+      {
+       "id": "h.2",
+       "en": "help",
+       "lv": "palīdzēt",
+       "ipa": "help"
+      },
+      {
+       "id": "h.3",
+       "en": "herb",
+       "lv": "garšaugs",
+       "ipa": "hēb"
+      },
+      {
+       "id": "h.4",
+       "en": "hour",
+       "lv": "stunda",
+       "ipa": "aua"
+      },
+      {
+       "id": "h.5",
+       "en": "honest",
+       "lv": "godīgs",
+       "ipa": "Onist"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "c",
+   "title": "c",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "c.0",
+       "lv": "Pirms e, i un y burts c skan kā s, citur — kā k. Kā latviešu c tas neskan nekad."
+      },
+      {
+       "id": "c.1",
+       "en": "city",
+       "lv": "pilsēta",
+       "ipa": "SIti"
+      },
+      {
+       "id": "c.2",
+       "en": "pencil",
+       "lv": "zīmulis",
+       "ipa": "PENsl"
+      },
+      {
+       "id": "c.3",
+       "en": "cat",
+       "lv": "kaķis",
+       "ipa": "kät"
+      },
+      {
+       "id": "c.4",
+       "en": "cup",
+       "lv": "tase",
+       "ipa": "kap"
+      },
+      {
+       "id": "c.5",
+       "en": "clean",
+       "lv": "tīrs",
+       "ipa": "klīn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "g",
+   "title": "g, j, dge un y",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "g.0",
+       "lv": "g parasti skan kā latviešu g. Pirms e, i un y tas bieži skan kā dž. j un dge vienmēr skan kā dž, bet y vārda sākumā — kā latviešu j."
+      },
+      {
+       "id": "g.1",
+       "en": "garden",
+       "lv": "dārzs",
+       "ipa": "GĀden"
+      },
+      {
+       "id": "g.2",
+       "en": "page",
+       "lv": "lappuse",
+       "ipa": "peidž"
+      },
+      {
+       "id": "g.3",
+       "en": "orange",
+       "lv": "apelsīns",
+       "ipa": "Orindž"
+      },
+      {
+       "id": "g.4",
+       "en": "job",
+       "lv": "darbs",
+       "ipa": "džob"
+      },
+      {
+       "id": "g.5",
+       "en": "bridge",
+       "lv": "tilts",
+       "ipa": "bridž"
+      },
+      {
+       "id": "g.6",
+       "en": "yes",
+       "lv": "jā",
+       "ipa": "jes"
+      },
+      {
+       "id": "g.7",
+       "en": "young",
+       "lv": "jauns",
+       "ipa": "jang"
+      },
+      {
+       "id": "g.8",
+       "lv": "Izņēmumi, kur g pirms e un i skan kā g: *get* (get), *give* (giv), *girl* (gēl)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ch",
+   "title": "ch, tch un sh",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "ch.0",
+       "lv": "ch un tch parasti skan kā č, sh skan kā š. Dažos vārdos ch skan kā k vai š."
+      },
+      {
+       "id": "ch.1",
+       "en": "child",
+       "lv": "bērns",
+       "ipa": "čaild"
+      },
+      {
+       "id": "ch.2",
+       "en": "lunch",
+       "lv": "pusdienas",
+       "ipa": "lanč"
+      },
+      {
+       "id": "ch.3",
+       "en": "watch",
+       "lv": "skatīties; rokas pulkstenis",
+       "ipa": "woč"
+      },
+      {
+       "id": "ch.4",
+       "en": "shoe",
+       "lv": "kurpe",
+       "ipa": "šū"
+      },
+      {
+       "id": "ch.5",
+       "en": "fish",
+       "lv": "zivs",
+       "ipa": "fiš"
+      },
+      {
+       "id": "ch.6",
+       "en": "school",
+       "lv": "skola",
+       "ipa": "skūl"
+      },
+      {
+       "id": "ch.7",
+       "en": "machine",
+       "lv": "mašīna, ierīce",
+       "ipa": "meŠĪN"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ph",
+   "title": "ph un gh",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "ph.0",
+       "lv": "ph skan kā f. gh parasti neizrunā, bet dažu vārdu beigās tas skan kā f."
+      },
+      {
+       "id": "ph.1",
+       "en": "phone",
+       "lv": "tālrunis",
+       "ipa": "foun"
+      },
+      {
+       "id": "ph.2",
+       "en": "photo",
+       "lv": "fotogrāfija",
+       "ipa": "FOUtou"
+      },
+      {
+       "id": "ph.3",
+       "en": "night",
+       "lv": "nakts",
+       "ipa": "nait"
+      },
+      {
+       "id": "ph.4",
+       "en": "daughter",
+       "lv": "meita",
+       "ipa": "DŌta"
+      },
+      {
+       "id": "ph.5",
+       "en": "enough",
+       "lv": "pietiekami",
+       "ipa": "iNAF"
+      },
+      {
+       "id": "ph.6",
+       "en": "laugh",
+       "lv": "smieties",
+       "ipa": "lāf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "klusie",
+   "title": "Burti, ko neizrunā",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.1",
+       "en": "knife",
+       "lv": "nazis — k pirms n",
+       "ipa": "naif"
+      },
+      {
+       "id": "k.2",
+       "en": "know",
+       "lv": "zināt — k pirms n",
+       "ipa": "nou"
+      },
+      {
+       "id": "k.3",
+       "en": "write",
+       "lv": "rakstīt — w pirms r",
+       "ipa": "rait"
+      },
+      {
+       "id": "k.4",
+       "en": "who?",
+       "lv": "kas? — w",
+       "ipa": "hū"
+      },
+      {
+       "id": "k.5",
+       "en": "climb",
+       "lv": "kāpt — b pēc m",
+       "ipa": "klaim"
+      },
+      {
+       "id": "k.6",
+       "en": "listen",
+       "lv": "klausīties — t",
+       "ipa": "LIsn"
+      },
+      {
+       "id": "k.7",
+       "en": "talk",
+       "lv": "runāt — l",
+       "ipa": "tōk"
+      },
+      {
+       "id": "k.8",
+       "en": "answer",
+       "lv": "atbildēt; atbilde — w",
+       "ipa": "ĀNsa"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ng",
+   "title": "ng",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "ng.0",
+       "lv": "ng vārda beigās ir viena skaņa caur degunu, g atsevišķi nedzird. Dažu vārdu vidū g tomēr izrunā."
+      },
+      {
+       "id": "ng.1",
+       "en": "sing",
+       "lv": "dziedāt",
+       "ipa": "sing"
+      },
+      {
+       "id": "ng.2",
+       "en": "long",
+       "lv": "garš",
+       "ipa": "long"
+      },
+      {
+       "id": "ng.3",
+       "en": "singing",
+       "lv": "dziedot; dziedāšana",
+       "ipa": "SINGing"
+      },
+      {
+       "id": "ng.4",
+       "en": "finger",
+       "lv": "pirksts",
+       "ipa": "FINGga"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "s",
+   "title": "s un galotne -s",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s1.0",
+       "lv": "Vārda sākumā s parasti skan kā latviešu s. Starp patskaņiem un vārda beigās tas bieži skan kā z, dažos vārdos — kā š vai ž."
+      },
+      {
+       "id": "s1.1",
+       "en": "sister",
+       "lv": "māsa",
+       "ipa": "SISta"
+      },
+      {
+       "id": "s1.2",
+       "en": "rose",
+       "lv": "roze",
+       "ipa": "rouz"
+      },
+      {
+       "id": "s1.3",
+       "en": "sugar",
+       "lv": "cukurs",
+       "ipa": "ŠUga"
+      },
+      {
+       "id": "s1.4",
+       "en": "television",
+       "lv": "televīzija",
+       "ipa": "TElivižn"
+      }
+     ]
+    },
+    {
+     "title": "Galotne -s",
+     "items": [
+      {
+       "id": "s2.0",
+       "lv": "Galotne -s skan kā s pēc p, t, k, f un th, bet citur kā z. Pēc s, z, š, č, ž, dž to izrunā kā atsevišķu zilbi (iz)."
+      },
+      {
+       "id": "s2.1",
+       "en": "books",
+       "lv": "grāmatas",
+       "ipa": "buks"
+      },
+      {
+       "id": "s2.2",
+       "en": "she works",
+       "lv": "viņa strādā",
+       "ipa": "šī wēks"
+      },
+      {
+       "id": "s2.3",
+       "en": "beds",
+       "lv": "gultas",
+       "ipa": "bedz"
+      },
+      {
+       "id": "s2.4",
+       "en": "he plays",
+       "lv": "viņš spēlē",
+       "ipa": "hī pleiz"
+      },
+      {
+       "id": "s2.5",
+       "en": "houses",
+       "lv": "mājas",
+       "ipa": "HAUziz"
+      },
+      {
+       "id": "s2.6",
+       "en": "she watches",
+       "lv": "viņa skatās",
+       "ipa": "šī WOčiz"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "t",
+   "title": "p, t, k",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.0",
+       "lv": "Uzsvērtas zilbes sākumā p, t un k izrunā ar nelielu izelpu. Pēc s izelpas nav: *speak*."
+      },
+      {
+       "id": "t.1",
+       "en": "pen",
+       "lv": "pildspalva",
+       "ipa": "pen"
+      },
+      {
+       "id": "t.2",
+       "en": "tea",
+       "lv": "tēja",
+       "ipa": "tī"
+      },
+      {
+       "id": "t.3",
+       "en": "key",
+       "lv": "atslēga",
+       "ipa": "kī"
+      },
+      {
+       "id": "t.4",
+       "en": "speak",
+       "lv": "runāt",
+       "ipa": "spīk"
+      }
+     ]
+    },
+    {
+     "title": "t vārda vidū",
+     "items": [
+      {
+       "id": "t2.0",
+       "lv": "Lielbritānijā t starp patskaņiem parasti izrunā skaidri. ASV tas skan ātri un mīksti, gandrīz kā d."
+      },
+      {
+       "id": "t2.1",
+       "en": "water",
+       "lv": "ūdens",
+       "ipa": "WŌta"
+      },
+      {
+       "id": "t2.2",
+       "en": "letter",
+       "lv": "vēstule",
+       "ipa": "LEta"
+      },
+      {
+       "id": "t2.3",
+       "en": "better",
+       "lv": "labāks; labāk",
+       "ipa": "BEta"
+      },
+      {
+       "id": "t2.4",
+       "en": "little",
+       "lv": "mazs",
+       "ipa": "LItl"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ju",
+   "title": "new, student, Tuesday",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "j.0",
+       "lv": "Pēc n, t un d Lielbritānijā pirms garā ū parasti dzird j. ASV šo j nesaka."
+      },
+      {
+       "id": "j.1",
+       "en": "new",
+       "lv": "jauns",
+       "ipa": "njū"
+      },
+      {
+       "id": "j.2",
+       "en": "student",
+       "lv": "students, studente",
+       "ipa": "STJŪdnt"
+      },
+      {
+       "id": "j.3",
+       "en": "Tuesday",
+       "lv": "otrdiena",
+       "ipa": "TJŪZdei"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "beigas",
+   "title": "Līdzskaņi vārda beigās",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "b.0",
+       "lv": "b, d, g un v vārda beigās paliek balsīgi. Nepadari tos par p, t, k un f, jo tas maina nozīmi."
+      },
+      {
+       "id": "b.1",
+       "en": "bed — bet",
+       "lv": "gulta — derēt (slēgt derības)",
+       "ipa": "bed — bet"
+      },
+      {
+       "id": "b.2",
+       "en": "bag — back",
+       "lv": "soma — mugura",
+       "ipa": "bäg — bäk"
+      },
+      {
+       "id": "b.3",
+       "en": "leave — leaf",
+       "lv": "aizbraukt — koka lapa",
+       "ipa": "līv — līf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "x",
+   "title": "x un qu",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "x.0",
+       "lv": "x parasti skan kā ks, bet pirms uzsvērta patskaņa bieži kā gz. qu skan kā kw."
+      },
+      {
+       "id": "x.1",
+       "en": "taxi",
+       "lv": "taksometrs",
+       "ipa": "TÄKsi"
+      },
+      {
+       "id": "x.2",
+       "en": "box",
+       "lv": "kaste",
+       "ipa": "boks"
+      },
+      {
+       "id": "x.3",
+       "en": "exam",
+       "lv": "eksāmens",
+       "ipa": "igZÄM"
+      },
+      {
+       "id": "x.4",
+       "en": "quick",
+       "lv": "ātrs",
+       "ipa": "kwik"
+      },
+      {
+       "id": "x.5",
+       "en": "question",
+       "lv": "jautājums",
+       "ipa": "KWESčn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kopsavilkums",
+   "title": "Kopsavilkums",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s.1",
+       "lv": "*th* → th vai dh, mēles gals pie augšzobiem"
+      },
+      {
+       "id": "s.2",
+       "lv": "*w* → īss u ar noapaļotām lūpām"
+      },
+      {
+       "id": "s.3",
+       "lv": "*r* → Lielbritānijā tikai pirms patskaņa, ASV vienmēr"
+      },
+      {
+       "id": "s.4",
+       "lv": "*ce*, *ci*, *cy* → s"
+      },
+      {
+       "id": "s.5",
+       "lv": "*j*, *dge* → dž"
+      },
+      {
+       "id": "s.6",
+       "lv": "*ch*, *tch* → č; *sh* → š"
+      },
+      {
+       "id": "s.7",
+       "lv": "*ph* → f; *gh* parasti neizrunā"
+      },
+      {
+       "id": "s.8",
+       "lv": "*kn* → n; *wr* → r"
+      },
+      {
+       "id": "s.9",
+       "lv": "*qu* → kw; *x* → ks vai gz"
+      },
+      {
+       "id": "s.10",
+       "lv": "galotne *-s* → s, z vai iz"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
