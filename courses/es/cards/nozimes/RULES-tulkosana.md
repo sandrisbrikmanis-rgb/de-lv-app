@@ -27,7 +27,10 @@ I …(2 rindas)
 7. „Galvenā doma:” → valodas noteikumos dotais teksts.
 8. Gramatikas termini mērķvalodas skolas valodā; spāņu laiku nosaukumi paliek spāniski (indefinido, subjuntivo). „sarunvalodā” nav „sarunā”.
 9. Nepareizos spāņu paraugus („un medio litro”) atstāj pēdiņās bez krāsas, burtiski.
-10. Nekas netulkots, nekādu latviešu vārdu. Neko neizdomāt; ja LV šķiet kļūdains, tulko pareizi un pieraksti atskaitē.
+10. Domuzīme skaidrojumos „ — ” kā LV (LT, ET, HU, PL, CS, SK, NL: „ – ”). Nekas netulkots, nekādu latviešu vārdu. Neko neizdomāt; ja LV šķiet kļūdains, tulko pareizi un pieraksti atskaitē.
+
+11. **Latviešu saīsinātos teikumus izvērs dabiskā mērķvalodas teikumā**, nekopē konstrukciju: „Matus žāvē ar *secar*” = „matu žāvēšanai spāniski lieto vārdu *secar*” (nevis žāvē ar rīku!); „Kam, pasaka ar *a*”; „Nozīmi rāda papildinātājs” (nozīmi pazīst PĒC papildinātāja); „vārds nemaina dzimti” (= forma nemainās pēc dzimtes); „Par sekām saka…”.
+12. Vienā teikumā nejauc uzrunu („tu”) ar bezpersonas formu.
 
 ## Pārbaude
 No `courses/es`: `python3 tools/check_nozimes_lang.py <l> k-NN …` → KĻŪDAS 0; W rindas izskatīt katru.

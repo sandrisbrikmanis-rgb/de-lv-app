@@ -6,6 +6,7 @@ import check_cards_lang as K
 N='cards/nozimes/';l=sys.argv[1];cfg=K.LANG[l]
 B=sys.argv[2:]
 if B==['visi']:B=['paraugs']+[f'k-{i:02d}' for i in range(1,31)]
+DASH=l not in('lt','et','hu','pl','cs','sk','nl')
 MAIN={'de':'Hauptgedanke:'}.get(l,cfg['main'])
 E=W=0
 def err(*a):
@@ -58,7 +59,7 @@ for b in B:
                 if v!=w and not re.search('latvi',s,re.I):warn(b,n,'zilie atšķiras no LV: trūkst',sorted(w-v),'lieki',sorted(v-w))
                 if re.search('latvi',s,re.I):warn(b,n,'LV rinda par latviešu valodu, pārbaudi, vai patiesa:',u)
                 r=u
-                for z in sorted(d.get('blue',[]),key=len,reverse=True):r=r.replace(z,' ')
+                for z in sorted(d.get('blue',[]),key=len,reverse=True):r=re.sub(r'(?<!\w)'+re.escape(z)+r'(?!\w)',' ',r)
                 txts.append(r)
             elif k=='E':
                 es,lv=s.split(' = ');u,d=acc(t);e1,e2=acc(es)
@@ -79,6 +80,8 @@ for b in B:
         o['sectionAccents']=A;out.append(o)
         full=' ¦ '.join(txts)
         esw=set(w.lower() for w in WD.findall(' '.join([e['es'] for e in o['examples']]+[q['word']+' '+q['example'].split(' – ')[0] for q in o['comparison']]+o['forms']+[n]+sum([d.get('blue',[]) for f in('explanation','tip','important') for d in A[f]],[]))))
+        esw|=set(w.lower() for x in L for q in re.findall(r'„([^”“]*)[”“]',x) for w in WD.findall(q))
+        if DASH and ' – ' in ' ¦ '.join(txts):warn(b,n,'domuzīme „ – ”, vajag „ — ”')
         bad=[ch for ch in set(full) if ch in K.LV_LETTERS and ch not in cfg.get('letters','') and ch not in cfg.get('okletters','')]
         native=set('čšžČŠŽ') if l in('cs','sk','hr','sr','bs','sl','lt','et') else set()
         if l=='lt':native|=set('ėįųūĖĮŲŪ')
@@ -97,7 +100,7 @@ for b in B:
         for m in re.finditer(r'(?<!\w)([^\W\d_]{2,}) \1(?!\w)',full):warn(b,n,'vārds divreiz',m.group())
         ll=sum(len(x) for x in L);
         if SP:
-            for w in dict.fromkeys(WD.findall(re.sub(r'„[^“”]*[“”]|«[^»]*»|“[^”]*”|”[^”]*”|»[^«]*«',lambda m:m.group() if len(m.group())>60 else m.group(),full))):
+            for w in dict.fromkeys(WD.findall(full)):
                 if len(w)>1 and w.lower() not in esw and w not in OK and not known(w):warn(b,n,'rakstība:',w)
     os.makedirs(N+l,exist_ok=True);json.dump(out,open(f'{N}{l}/{b}.json','w'),ensure_ascii=False,indent=1);print(b,len(out),'kartītes')
 print('KĻŪDAS',E,'BRĪDINĀJUMI',W)
