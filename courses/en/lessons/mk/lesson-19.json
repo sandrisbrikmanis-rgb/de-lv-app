@@ -1,0 +1,895 @@
+{
+ "id": "lesson19",
+ "title": "Лекција 19",
+ "subtitle": "in front of, behind, under, above, next to, between",
+ "intro": "Деветнаесетта лекција: in front of, behind, under, above, next to и between — накаде? и каде?",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Текст / Читање",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Where is the woman going?",
+       "lv": "Накаде оди жената?"
+      },
+      {
+       "id": "d.2",
+       "en": "She is stepping in front of the mirror.",
+       "lv": "Таа застанува пред огледалото."
+      },
+      {
+       "id": "d.3",
+       "en": "Where is she standing?",
+       "lv": "Каде стои таа?"
+      },
+      {
+       "id": "d.4",
+       "en": "She is standing in front of the mirror.",
+       "lv": "Таа стои пред огледалото."
+      },
+      {
+       "id": "d.5",
+       "en": "Where is the child throwing the ball?",
+       "lv": "Накаде ја фрла детето топката?"
+      },
+      {
+       "id": "d.6",
+       "en": "He is throwing the ball behind the wardrobe.",
+       "lv": "Тоа ја фрла топката зад орманот."
+      },
+      {
+       "id": "d.7",
+       "en": "Where is the ball?",
+       "lv": "Каде е топката?"
+      },
+      {
+       "id": "d.8",
+       "en": "The ball is behind the wardrobe.",
+       "lv": "Топката е зад орманот."
+      },
+      {
+       "id": "d.9",
+       "en": "Where is the boy putting the bucket?",
+       "lv": "Каде ја става момчето кофата?"
+      },
+      {
+       "id": "d.10",
+       "en": "He is putting the bucket under the bench.",
+       "lv": "Тој ја става кофата под клупата."
+      },
+      {
+       "id": "d.11",
+       "en": "Where is the bucket?",
+       "lv": "Каде стои кофата?"
+      },
+      {
+       "id": "d.12",
+       "en": "The bucket is under the bench.",
+       "lv": "Кофата стои под клупата."
+      },
+      {
+       "id": "d.13",
+       "en": "Where is the father hanging the picture?",
+       "lv": "Каде ја закачува таткото сликата?"
+      },
+      {
+       "id": "d.14",
+       "en": "He is hanging the picture above the piano.",
+       "lv": "Тој ја закачува сликата над пијаното."
+      },
+      {
+       "id": "d.15",
+       "en": "Where is the picture hanging?",
+       "lv": "Каде виси сликата?"
+      },
+      {
+       "id": "d.16",
+       "en": "The picture is hanging above the piano.",
+       "lv": "Сликата виси над пијаното."
+      },
+      {
+       "id": "d.17",
+       "en": "Where is the boy sitting down?",
+       "lv": "Каде седнува момчето?"
+      },
+      {
+       "id": "d.18",
+       "en": "He is sitting down next to his grandfather and grandmother.",
+       "lv": "Тој седнува покрај дедото и бабата."
+      },
+      {
+       "id": "d.19",
+       "en": "Where is he sitting?",
+       "lv": "Каде седи тој?"
+      },
+      {
+       "id": "d.20",
+       "en": "He is sitting next to his grandfather and grandmother.",
+       "lv": "Тој седи покрај дедото и бабата."
+      },
+      {
+       "id": "d.21",
+       "en": "Where is the farmer putting the chair?",
+       "lv": "Каде го става фармерката столот?"
+      },
+      {
+       "id": "d.22",
+       "en": "She is putting the chair between the piano and the mirror.",
+       "lv": "Таа го става столот меѓу пијаното и огледалото."
+      },
+      {
+       "id": "d.23",
+       "en": "Where is the chair?",
+       "lv": "Каде стои столот?"
+      },
+      {
+       "id": "d.24",
+       "en": "The chair is between the piano and the mirror.",
+       "lv": "Столот стои меѓу пијаното и огледалото."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Зборови",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "in front of",
+       "lv": "напред",
+       "ipa": "ин франт ов"
+      },
+      {
+       "id": "v.2",
+       "en": "behind",
+       "lv": "зад",
+       "ipa": "биХАЈНД"
+      },
+      {
+       "id": "v.3",
+       "en": "under",
+       "lv": "под",
+       "ipa": "АНда"
+      },
+      {
+       "id": "v.4",
+       "en": "above, over",
+       "lv": "над",
+       "ipa": "еБАВ, ОУва"
+      },
+      {
+       "id": "v.5",
+       "en": "next to",
+       "lv": "покрај",
+       "ipa": "некст ту"
+      },
+      {
+       "id": "v.6",
+       "en": "between",
+       "lv": "меѓу",
+       "ipa": "биТУИ:Н"
+      },
+      {
+       "id": "v.7",
+       "en": "throw",
+       "lv": "фрла",
+       "ipa": "θроу"
+      },
+      {
+       "id": "v.8",
+       "en": "put",
+       "lv": "става, сместува",
+       "ipa": "пут"
+      },
+      {
+       "id": "v.9",
+       "en": "the mirror",
+       "lv": "огледало",
+       "ipa": "ðе МИра"
+      },
+      {
+       "id": "v.10",
+       "en": "the wardrobe",
+       "lv": "орман",
+       "ipa": "ðе УО:дроуб"
+      },
+      {
+       "id": "v.11",
+       "en": "the bucket",
+       "lv": "кофа",
+       "ipa": "ðе БАкит"
+      },
+      {
+       "id": "v.12",
+       "en": "the bench",
+       "lv": "клупа",
+       "ipa": "ðе бенч"
+      },
+      {
+       "id": "v.13",
+       "en": "the picture",
+       "lv": "слика",
+       "ipa": "ðе ПИКча"
+      },
+      {
+       "id": "v.14",
+       "en": "the piano",
+       "lv": "пијано",
+       "ipa": "ðе пиÆноу"
+      },
+      {
+       "id": "v.15",
+       "en": "the grandfather",
+       "lv": "дедо",
+       "ipa": "ðе ГРÆНфа:ðа"
+      },
+      {
+       "id": "v.16",
+       "en": "the grandmother",
+       "lv": "баба",
+       "ipa": "ðе ГРÆНмаðа"
+      },
+      {
+       "id": "v.17",
+       "en": "the chair",
+       "lv": "стол",
+       "ipa": "ðе чеа"
+      },
+      {
+       "id": "v.18",
+       "en": "hang",
+       "lv": "закачува; виси",
+       "ipa": "хæнг"
+      },
+      {
+       "id": "v.19",
+       "en": "the fence",
+       "lv": "ограда",
+       "ipa": "ðе фенс"
+      },
+      {
+       "id": "v.20",
+       "en": "the bridge",
+       "lv": "мост",
+       "ipa": "ðе бриџ"
+      },
+      {
+       "id": "v.21",
+       "en": "cross",
+       "lv": "преминува",
+       "ipa": "крос"
+      },
+      {
+       "id": "v.22",
+       "en": "plant",
+       "lv": "сади",
+       "ipa": "пла:нт"
+      },
+      {
+       "id": "v.23",
+       "en": "the bush",
+       "lv": "грмушка",
+       "ipa": "ðе буш"
+      },
+      {
+       "id": "v.24",
+       "en": "grow",
+       "lv": "расте",
+       "ipa": "гроу"
+      },
+      {
+       "id": "v.25",
+       "en": "the mill",
+       "lv": "воденица",
+       "ipa": "ðе мил"
+      },
+      {
+       "id": "v.26",
+       "en": "the barn",
+       "lv": "плевна",
+       "ipa": "ðе ба:н"
+      },
+      {
+       "id": "v.27",
+       "en": "the pond",
+       "lv": "езерце",
+       "ipa": "ðе понд"
+      },
+      {
+       "id": "v.28",
+       "en": "the garden",
+       "lv": "градина",
+       "ipa": "ðе ГА:ден"
+      },
+      {
+       "id": "v.29",
+       "en": "the field",
+       "lv": "поле",
+       "ipa": "ðе фи:лд"
+      },
+      {
+       "id": "v.30",
+       "en": "the gazebo",
+       "lv": "сеница",
+       "ipa": "ðе геЗИ:боу"
+      },
+      {
+       "id": "v.31",
+       "en": "the wall",
+       "lv": "ѕид",
+       "ipa": "ðе уо:л"
+      },
+      {
+       "id": "v.32",
+       "en": "the map",
+       "lv": "карта",
+       "ipa": "ðе мæп"
+      },
+      {
+       "id": "v.33",
+       "en": "the country",
+       "lv": "земја, држава",
+       "ipa": "ðе КАНтри"
+      },
+      {
+       "id": "v.34",
+       "en": "the city",
+       "lv": "град",
+       "ipa": "ðе СИти"
+      },
+      {
+       "id": "v.35",
+       "en": "the mountain",
+       "lv": "планина",
+       "ipa": "ðе МАУНтин"
+      },
+      {
+       "id": "v.36",
+       "en": "the lake",
+       "lv": "езеро",
+       "ipa": "ðе лејк"
+      },
+      {
+       "id": "v.37",
+       "en": "the river",
+       "lv": "река",
+       "ipa": "ðе РИва"
+      },
+      {
+       "id": "v.38",
+       "en": "show",
+       "lv": "покажува",
+       "ipa": "шоу"
+      },
+      {
+       "id": "v.39",
+       "en": "name",
+       "lv": "именува",
+       "ipa": "нејм"
+      },
+      {
+       "id": "v.40",
+       "en": "this is how",
+       "lv": "така, вака",
+       "ipa": "ðис из хау"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Граматика",
+   "groups": [
+    {
+     "title": "Предлози",
+     "id": "g-priev",
+     "items": [
+      {
+       "id": "g1.1",
+       "en": "in front of",
+       "lv": "напред"
+      },
+      {
+       "id": "g1.2",
+       "en": "behind",
+       "lv": "зад"
+      },
+      {
+       "id": "g1.3",
+       "en": "under",
+       "lv": "под"
+      },
+      {
+       "id": "g1.4",
+       "en": "above, over",
+       "lv": "над"
+      },
+      {
+       "id": "g1.5",
+       "en": "next to",
+       "lv": "покрај"
+      },
+      {
+       "id": "g1.6",
+       "en": "between",
+       "lv": "меѓу"
+      },
+      {
+       "id": "g1.7",
+       "lv": "Предлогот стои пред именката, исто како на македонски: *in front of the mirror* — пред огледалото. *in front* бара *of*, *next* бара *to*, а *behind*, *under*, *above* и *between* се без *of*."
+      },
+      {
+       "id": "g1.8",
+       "lv": "*above* и *over* значат „над“. *over* значи и „преку“: *go over the bridge* — оди преку мостот."
+      }
+     ]
+    },
+    {
+     "title": "Накаде? и каде? — истиот предлог",
+     "id": "g-kurp",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "На англиски *where?* значи и „каде?“ и „накаде?“. Именката не се менува, а овие предлози во двата случаја се исти. Дали има движење, покажува глаголот: *is putting* (става), *is sitting down* (седнува) — накаде?; *is* (е, се наоѓа), *is sitting* (седи) — каде?"
+      },
+      {
+       "id": "g2.2",
+       "en": "He is putting the bucket under the bench.",
+       "lv": "Тој ја става кофата под клупата."
+      },
+      {
+       "id": "g2.3",
+       "en": "The bucket is under the bench.",
+       "lv": "Кофата стои под клупата."
+      },
+      {
+       "id": "g2.4",
+       "en": "He is sitting down next to his grandfather.",
+       "lv": "Тој седнува покрај дедото."
+      },
+      {
+       "id": "g2.5",
+       "en": "He is sitting next to his grandfather.",
+       "lv": "Тој седи покрај дедото."
+      }
+     ]
+    },
+    {
+     "title": "Преглед: накаде?",
+     "id": "g-kopkurp",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "He is going into the room.",
+       "lv": "Тој оди во собата."
+      },
+      {
+       "id": "g3.2",
+       "en": "He is going to the piano.",
+       "lv": "Тој оди до пијаното."
+      },
+      {
+       "id": "g3.3",
+       "en": "He is going into the yard.",
+       "lv": "Тој оди во дворот."
+      },
+      {
+       "id": "g3.4",
+       "en": "He is stepping in front of the board.",
+       "lv": "Тој застанува пред таблата."
+      },
+      {
+       "id": "g3.5",
+       "en": "He is going behind the fence.",
+       "lv": "Тој оди зад оградата."
+      },
+      {
+       "id": "g3.6",
+       "en": "He is going under the tree.",
+       "lv": "Тој оди под дрвото."
+      },
+      {
+       "id": "g3.7",
+       "en": "He is crossing the bridge.",
+       "lv": "Тој го преминува мостот."
+      },
+      {
+       "id": "g3.8",
+       "en": "He is sitting down next to the gazebo.",
+       "lv": "Тој седнува покрај сеницата."
+      },
+      {
+       "id": "g3.9",
+       "en": "He is sitting down between his brother and his sister.",
+       "lv": "Тој седнува меѓу братот и сестрата."
+      }
+     ]
+    },
+    {
+     "title": "Преглед: каде?",
+     "id": "g-kopkur",
+     "items": [
+      {
+       "id": "g4.1",
+       "en": "He is in the room.",
+       "lv": "Тој е во собата."
+      },
+      {
+       "id": "g4.2",
+       "en": "He is at the piano.",
+       "lv": "Тој е кај пијаното."
+      },
+      {
+       "id": "g4.3",
+       "en": "He is in the yard.",
+       "lv": "Тој е во дворот."
+      },
+      {
+       "id": "g4.4",
+       "en": "He is standing in front of the board.",
+       "lv": "Тој стои пред таблата."
+      },
+      {
+       "id": "g4.5",
+       "en": "He is behind the fence.",
+       "lv": "Тој е зад оградата."
+      },
+      {
+       "id": "g4.6",
+       "en": "He is under the tree.",
+       "lv": "Тој е под дрвото."
+      },
+      {
+       "id": "g4.7",
+       "en": "He is on the bridge.",
+       "lv": "Тој е на мостот."
+      },
+      {
+       "id": "g4.8",
+       "en": "He is sitting next to the gazebo.",
+       "lv": "Тој седи покрај сеницата."
+      },
+      {
+       "id": "g4.9",
+       "en": "He is sitting between his brother and his sister.",
+       "lv": "Тој седи меѓу братот и сестрата."
+      }
+     ]
+    },
+    {
+     "title": "*go to* / *go into* / *go up to*",
+     "id": "g-entrar",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "*go to* — оди во, на; *go into* — влегува; *come into* — доаѓа внатре; *go up to* — приоѓа до; *go out of* — излегува од."
+      },
+      {
+       "id": "g5.2",
+       "en": "The pupil is going to school.",
+       "lv": "Ученикот оди на училиште."
+      },
+      {
+       "id": "g5.3",
+       "en": "The teacher is going into the classroom.",
+       "lv": "Учителот влегува во училницата."
+      },
+      {
+       "id": "g5.4",
+       "en": "We are going out of the house.",
+       "lv": "Излегуваме од куќата."
+      },
+      {
+       "id": "g5.5",
+       "en": "The pupil is going up to the board.",
+       "lv": "Ученикот приоѓа до таблата."
+      }
+     ]
+    },
+    {
+     "title": "*the map*",
+     "id": "g-mapa",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*map* е карта на која се гледаат земји, градови и реки. Карта за играње и честитка на англиски се друг збор — *card*."
+      }
+     ]
+    },
+    {
+     "title": "*show*, *hang*",
+     "id": "g-mostrar",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "По *he* и *she* се додава -s. По *show* обично прво се кажува кому му се покажува, а потоа — што се покажува: *He shows the teacher a map.* — Тој му покажува на учителот карта."
+      },
+      {
+       "id": "g7.1",
+       "en": "I show",
+       "lv": "јас покажувам"
+      },
+      {
+       "id": "g7.2",
+       "en": "you show",
+       "lv": "ти покажуваш"
+      },
+      {
+       "id": "g7.3",
+       "en": "he / she shows",
+       "lv": "тој / таа покажува"
+      },
+      {
+       "id": "g7.4",
+       "en": "we show",
+       "lv": "ние покажуваме"
+      },
+      {
+       "id": "g7.5",
+       "en": "you show",
+       "lv": "вие покажувате"
+      },
+      {
+       "id": "g7.6",
+       "en": "they show",
+       "lv": "тие покажуваат"
+      },
+      {
+       "id": "g7.7",
+       "en": "I hang, you hang, he hangs",
+       "lv": "јас закачувам, ти закачуваш, тој закачува"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Изговор",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Во зборовите *behind* и *between* нагласен е вториот слог: биХАЈНД, биТУИ:Н."
+      },
+      {
+       "id": "i.2",
+       "lv": "Буквите ow во зборовите *show*, *throw* и *grow* се изговараат како оу: (шоу), (θроу), (гроу)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Буквите ou во секој збор се изговараат поинаку: *country* (КАНтри), но *mountain* (МАУНтин)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Буквите dge се изговараат како џ: *bridge* (бриџ)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Буквата r на крајот од зборот во Велика Британија обично не се изговара (се слуша само ако следниот збор почнува со самогласка): *mirror* (МИра), *river* (РИва), *chair* (чеа)."
+      },
+      {
+       "id": "i.6",
+       "lv": "Буквите th во зборот *throw* се изговараат без глас (θроу), а во зборовите *the* и *grandfather* — со глас: (ðе), (ГРÆНфа:ðа)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Вежба",
+   "intro": "Запомни: *to* — во, на, до; *in* — внатре (и *in the field* — на полето); *at* — до, кај; *on* — на површина. Се вели *in front of*, но *behind* и *under* се без *of*.",
+   "groups": [
+    {
+     "title": "Накаде? — стави *to*, *of*, *the* или *and*",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "en": "Anna is going ... the garden.",
+       "answer": "Anna is going to the garden."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "en": "Anna is going ... the pond.",
+       "answer": "Anna is going to the pond."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "en": "Anna is stepping in front ... the mill.",
+       "answer": "Anna is stepping in front of the mill."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "en": "Anna is going behind ... barn.",
+       "answer": "Anna is going behind the barn."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "en": "Anna is going ... the field.",
+       "answer": "Anna is going to the field."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "en": "Anna is crossing ... bridge.",
+       "answer": "Anna is crossing the bridge."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "en": "Anna is sitting down under ... tree.",
+       "answer": "Anna is sitting down under the tree."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "en": "Anna is sitting down between the bush ... the gazebo.",
+       "answer": "Anna is sitting down between the bush and the gazebo."
+      }
+     ]
+    },
+    {
+     "title": "Каде? — стави *in*, *at*, *on*, *of*, *the* или *and*",
+     "items": [
+      {
+       "id": "f.9",
+       "type": "fill",
+       "en": "Anna is often ... the garden.",
+       "answer": "Anna is often in the garden."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "en": "Anna is often ... the pond.",
+       "answer": "Anna is often at the pond."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "en": "Anna is often in front ... the mill.",
+       "answer": "Anna is often in front of the mill."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "en": "Anna is often behind ... barn.",
+       "answer": "Anna is often behind the barn."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "en": "Anna is often ... the field.",
+       "answer": "Anna is often in the field."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "en": "Anna is often ... the bridge.",
+       "answer": "Anna is often on the bridge."
+      },
+      {
+       "id": "f.15",
+       "type": "fill",
+       "en": "Anna is often under ... tree.",
+       "answer": "Anna is often under the tree."
+      },
+      {
+       "id": "f.16",
+       "type": "fill",
+       "en": "Anna is often between the bush ... the gazebo.",
+       "answer": "Anna is often between the bush and the gazebo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Преведи",
+   "intro": "Кажи на англиски. Ова е приказна во која дејствата следат едно по друго, затоа се користи обичното сегашно време: *he comes*, *he shows*. На картичката потоа се гледа одговорот.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Учителот влегува во училницата.",
+       "en": "The teacher comes into the classroom.",
+       "also": [
+        "The teacher is coming into the classroom."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Тој има карта во раката.",
+       "en": "He has a map in his hand.",
+       "also": [
+        "He has got a map in his hand.",
+        "He's got a map in his hand."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Тој ја закачува картата на ѕидот.",
+       "en": "He hangs the map on the wall.",
+       "also": [
+        "He is hanging the map on the wall.",
+        "He's hanging the map on the wall."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Тој им покажува на учениците и ученичките многу земји, градови, планини, езера и реки.",
+       "en": "He shows the pupils many countries, cities, mountains, lakes and rivers.",
+       "also": [
+        "He is showing the pupils many countries, cities, mountains, lakes and rivers.",
+        "He's showing the pupils many countries, cities, mountains, lakes and rivers.",
+        "He shows the pupils a lot of countries, cities, mountains, lakes and rivers."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Потоа учителот повикува еден ученик.",
+       "en": "Then the teacher calls a pupil."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Ученикот приоѓа до картата.",
+       "en": "The pupil goes up to the map.",
+       "also": [
+        "The pupil is going up to the map."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Тој останува да стои пред картата.",
+       "en": "He stays standing in front of the map.",
+       "also": [
+        "He stops in front of the map."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Тој му ги именува и покажува на учителот градовите, планините и реките.",
+       "en": "He names the cities, mountains and rivers and shows them to the teacher.",
+       "also": [
+        "He names and shows the teacher the cities, mountains and rivers."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Така работи учителот во училницата.",
+       "en": "This is how the teacher works in the classroom.",
+       "also": [
+        "That is how the teacher works in the classroom."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

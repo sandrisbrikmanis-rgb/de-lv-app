@@ -1,0 +1,651 @@
+{
+ "id": "lesson14",
+ "title": "Лекција 14",
+ "subtitle": "have to / must, want to, like",
+ "intro": "Четиринаесетта лекција: have to и must (мора), want to (сака да) и like (се допаѓа, вкусно е).",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Текст / Читање",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I have to study because I want to make progress.",
+       "lv": "Јас морам да учам, бидејќи сакам да напредувам."
+      },
+      {
+       "id": "d.2",
+       "en": "You have to study because you want to make progress.",
+       "lv": "Ти мораш да учиш, бидејќи сакаш да напредуваш."
+      },
+      {
+       "id": "d.3",
+       "en": "He has to study because he wants to make progress.",
+       "lv": "Тој мора да учи, бидејќи сака да напредува."
+      },
+      {
+       "id": "d.4",
+       "en": "She has to study because she wants to make progress.",
+       "lv": "Таа мора да учи, бидејќи сака да напредува."
+      },
+      {
+       "id": "d.5",
+       "en": "The child has to study because he wants to make progress.",
+       "lv": "Детето мора да учи, бидејќи сака да напредува."
+      },
+      {
+       "id": "d.6",
+       "en": "We have to study because we want to make progress.",
+       "lv": "Ние мораме да учиме, бидејќи сакаме да напредуваме."
+      },
+      {
+       "id": "d.7",
+       "en": "You have to study because you want to make progress.",
+       "lv": "Вие морате да учите, бидејќи сакате да напредувате."
+      },
+      {
+       "id": "d.8",
+       "en": "They have to study because they want to make progress.",
+       "lv": "Тие мораат да учат, бидејќи сакаат да напредуваат."
+      },
+      {
+       "id": "d.9",
+       "en": "I do not want to eat the soup because I do not like it.",
+       "lv": "Јас не сакам да ја јадам супата, бидејќи не ми е вкусна."
+      },
+      {
+       "id": "d.10",
+       "en": "You do not want to eat the soup because you do not like it.",
+       "lv": "Ти не сакаш да ја јадеш супата, бидејќи не ти е вкусна."
+      },
+      {
+       "id": "d.11",
+       "en": "He does not want to eat the soup because he does not like it.",
+       "lv": "Тој не сака да ја јаде супата, бидејќи не му е вкусна."
+      },
+      {
+       "id": "d.12",
+       "en": "She does not want to eat the soup because she does not like it.",
+       "lv": "Таа не сака да ја јаде супата, бидејќи не ѝ е вкусна."
+      },
+      {
+       "id": "d.13",
+       "en": "The child does not want to eat the soup because he does not like it.",
+       "lv": "Детето не сака да ја јаде супата, бидејќи не му е вкусна."
+      },
+      {
+       "id": "d.14",
+       "en": "We do not want to eat the soup because we do not like it.",
+       "lv": "Ние не сакаме да ја јадеме супата, бидејќи не ни е вкусна."
+      },
+      {
+       "id": "d.15",
+       "en": "You do not want to eat the soup because you do not like it.",
+       "lv": "Вие не сакате да ја јадете супата, бидејќи не ви е вкусна."
+      },
+      {
+       "id": "d.16",
+       "en": "They do not want to eat the soup because they do not like it.",
+       "lv": "Тие не сакаат да ја јадат супата, бидејќи не им е вкусна."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Зборови",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "have to",
+       "lv": "мора (да)",
+       "ipa": "хæф ту"
+      },
+      {
+       "id": "v.2",
+       "en": "I have to",
+       "lv": "јас морам (да)",
+       "ipa": "ај хæф ту"
+      },
+      {
+       "id": "v.3",
+       "en": "you have to",
+       "lv": "ти мораш (да)",
+       "ipa": "ју: хæф ту"
+      },
+      {
+       "id": "v.4",
+       "en": "he has to",
+       "lv": "тој мора (да)",
+       "ipa": "хи: хæс ту"
+      },
+      {
+       "id": "v.5",
+       "en": "she has to",
+       "lv": "таа мора (да)",
+       "ipa": "ши: хæс ту"
+      },
+      {
+       "id": "v.6",
+       "en": "we have to",
+       "lv": "ние мораме (да)",
+       "ipa": "уи: хæф ту"
+      },
+      {
+       "id": "v.7",
+       "en": "you have to",
+       "lv": "вие морате (да)",
+       "ipa": "ју: хæф ту"
+      },
+      {
+       "id": "v.8",
+       "en": "they have to",
+       "lv": "тие мораат (да)",
+       "ipa": "ðеј хæф ту"
+      },
+      {
+       "id": "v.9",
+       "en": "study",
+       "lv": "учи",
+       "ipa": "СТАди"
+      },
+      {
+       "id": "v.10",
+       "en": "make progress",
+       "lv": "напредува",
+       "ipa": "мејк ПРОУгрес"
+      },
+      {
+       "id": "v.11",
+       "en": "want to",
+       "lv": "сака (да прави нешто)",
+       "ipa": "уонт ту"
+      },
+      {
+       "id": "v.12",
+       "en": "I want to",
+       "lv": "јас сакам",
+       "ipa": "ај уонт ту"
+      },
+      {
+       "id": "v.13",
+       "en": "you want to",
+       "lv": "ти сакаш",
+       "ipa": "ју: уонт ту"
+      },
+      {
+       "id": "v.14",
+       "en": "he wants to",
+       "lv": "тој сака",
+       "ipa": "хи: уонтс ту"
+      },
+      {
+       "id": "v.15",
+       "en": "she wants to",
+       "lv": "таа сака",
+       "ipa": "ши: уонтс ту"
+      },
+      {
+       "id": "v.16",
+       "en": "we want to",
+       "lv": "ние сакаме",
+       "ipa": "уи: уонт ту"
+      },
+      {
+       "id": "v.17",
+       "en": "you want to",
+       "lv": "вие сакате",
+       "ipa": "ју: уонт ту"
+      },
+      {
+       "id": "v.18",
+       "en": "they want to",
+       "lv": "тие сакаат",
+       "ipa": "ðеј уонт ту"
+      },
+      {
+       "id": "v.19",
+       "en": "like",
+       "lv": "се допаѓа, вкусно е",
+       "ipa": "лајк"
+      },
+      {
+       "id": "v.20",
+       "en": "I like it",
+       "lv": "тоа ми се допаѓа, тоа ми е вкусно",
+       "ipa": "ај лајк ит"
+      },
+      {
+       "id": "v.21",
+       "en": "I do not like it",
+       "lv": "тоа не ми се допаѓа, тоа не ми е вкусно",
+       "ipa": "ај ду: нот лајк ит"
+      },
+      {
+       "id": "v.22",
+       "en": "the soup",
+       "lv": "супа",
+       "ipa": "ðе су:п"
+      },
+      {
+       "id": "v.23",
+       "en": "eat",
+       "lv": "јаде",
+       "ipa": "и:т"
+      },
+      {
+       "id": "v.24",
+       "en": "me",
+       "lv": "мене, ме, ми",
+       "ipa": "ми:"
+      },
+      {
+       "id": "v.25",
+       "en": "you",
+       "lv": "тебе, те, ти",
+       "ipa": "ју:"
+      },
+      {
+       "id": "v.26",
+       "en": "him, her",
+       "lv": "него, го, му; неа, ја, ѝ",
+       "ipa": "хим, хе:"
+      },
+      {
+       "id": "v.27",
+       "en": "us",
+       "lv": "нас, нѐ, ни",
+       "ipa": "ас"
+      },
+      {
+       "id": "v.28",
+       "en": "you",
+       "lv": "вас, ве, ви",
+       "ipa": "ју:"
+      },
+      {
+       "id": "v.29",
+       "en": "them",
+       "lv": "нив, ги, им",
+       "ipa": "ðем"
+      },
+      {
+       "id": "v.30",
+       "en": "because",
+       "lv": "бидејќи",
+       "ipa": "биКОЗ"
+      },
+      {
+       "id": "v.31",
+       "en": "today",
+       "lv": "денес",
+       "ipa": "теДЕЈ"
+      },
+      {
+       "id": "v.32",
+       "en": "buy",
+       "lv": "купува",
+       "ipa": "бај"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Граматика",
+   "groups": [
+    {
+     "title": "*have to* — мора",
+     "id": "g-haveto",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "*have to* + основната форма на глаголот значи „мора да“. На македонски може да се каже „морам да учам“, а на англиски лицето секогаш се кажува: *I have to study*. По *he* и *she* се вели *has to*."
+      },
+      {
+       "id": "g1.1",
+       "en": "I have to study",
+       "lv": "јас морам да учам"
+      },
+      {
+       "id": "g1.2",
+       "en": "you have to study",
+       "lv": "ти мораш да учиш"
+      },
+      {
+       "id": "g1.3",
+       "en": "he / she has to study",
+       "lv": "тој / таа мора да учи"
+      },
+      {
+       "id": "g1.4",
+       "en": "we have to study",
+       "lv": "ние мораме да учиме"
+      },
+      {
+       "id": "g1.5",
+       "en": "you have to study",
+       "lv": "вие морате да учите"
+      },
+      {
+       "id": "g1.6",
+       "en": "they have to study",
+       "lv": "тие мораат да учат"
+      },
+      {
+       "id": "g1.7",
+       "en": "Do you have to study?",
+       "lv": "Дали мораш да учиш?"
+      }
+     ]
+    },
+    {
+     "title": "*must* — исто така „мора“",
+     "id": "g-must",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "*must* (маст) значи речиси исто што и *have to*, само звучи построго. За сите лица е ист и по него нема *to*."
+      },
+      {
+       "id": "g2.2",
+       "en": "I must study.",
+       "lv": "Морам да учам."
+      },
+      {
+       "id": "g2.3",
+       "en": "He must study.",
+       "lv": "Тој мора да учи."
+      },
+      {
+       "id": "g2.4",
+       "lv": "Внимавај со одрекувањето: *You do not have to come.* — Не мораш да дојдеш. Но *You must not come.* — Не смееш да дојдеш."
+      }
+     ]
+    },
+    {
+     "title": "*want to* — сака да",
+     "id": "g-want",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Ако некој сака да прави нешто, се вели *want to* + основната форма. Ако сака некој предмет, нема *to*: *I want the soup.* — Ја сакам супата."
+      },
+      {
+       "id": "g3.1",
+       "en": "I want to eat",
+       "lv": "јас сакам да јадам"
+      },
+      {
+       "id": "g3.2",
+       "en": "you want to eat",
+       "lv": "ти сакаш да јадеш"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she wants to eat",
+       "lv": "тој / таа сака да јаде"
+      },
+      {
+       "id": "g3.4",
+       "en": "we want to eat",
+       "lv": "ние сакаме да јадеме"
+      },
+      {
+       "id": "g3.5",
+       "en": "you want to eat",
+       "lv": "вие сакате да јадете"
+      },
+      {
+       "id": "g3.6",
+       "en": "they want to eat",
+       "lv": "тие сакаат да јадат"
+      }
+     ]
+    },
+    {
+     "title": "*like* — се допаѓа, вкусно е",
+     "id": "g-like",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "На македонски велиме „супата ми е вкусна“. На англиски оној на кого нешто му се допаѓа или му е вкусно е подмет: *I like the soup*, а не *me*. Она што се допаѓа стои по *like*."
+      },
+      {
+       "id": "g4.2",
+       "en": "I like the soup.",
+       "lv": "Супата ми е вкусна."
+      },
+      {
+       "id": "g4.3",
+       "en": "He does not like the soup.",
+       "lv": "Супата не му е вкусна."
+      },
+      {
+       "id": "g4.4",
+       "en": "We like the flowers.",
+       "lv": "Цвеќињата ни се допаѓаат."
+      }
+     ]
+    },
+    {
+     "title": "*me*, *you*, *him* ... по глаголот",
+     "id": "g-me",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Пред глаголот стои *I, you, he, she, it, we, they*. По глаголот стои *me, you, him, her, it, us, them*."
+      },
+      {
+       "id": "g5.2",
+       "en": "I like him. He likes me.",
+       "lv": "Тој ми се допаѓа. Јас му се допаѓам."
+      },
+      {
+       "id": "g5.3",
+       "en": "We like her. She likes us.",
+       "lv": "Таа ни се допаѓа. Ние ѝ се допаѓаме."
+      },
+      {
+       "id": "g5.4",
+       "en": "You like them. They like you.",
+       "lv": "Тие ти се допаѓаат. Ти им се допаѓаш."
+      }
+     ]
+    },
+    {
+     "title": "Важно",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "На македонски често велиме „морам да учам“, „мораш да пишуваш“, „тој мора да дојде“. На англиски во такви реченици се користи *have to* или *must*."
+      },
+      {
+       "id": "g6.2",
+       "en": "I have to study.",
+       "lv": "Морам да учам."
+      },
+      {
+       "id": "g6.3",
+       "en": "You have to write the letter.",
+       "lv": "Ти мораш да го напишеш писмото."
+      },
+      {
+       "id": "g6.4",
+       "en": "He has to come today.",
+       "lv": "Тој мора да дојде денес."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Изговор",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Во зборовите *have to* буквата v пред t обично звучи како ф: (хæф ту). Во зборовите *has to* буквата s обично звучи како с, а не како з: (хæс ту)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Буквата u во зборовите *study* (СТАди), *us* (ас) и *must* (маст) се изговара како кратко а."
+      },
+      {
+       "id": "i.3",
+       "lv": "Буквата a во зборот *want* се изговара како кратко о: (уонт)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Буквите ea во зборот *eat* се изговараат како долго и: (и:т). Буквите ou во зборот *soup* се изговараат како долго у: (су:п)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Преведи",
+   "intro": "Кажи на англиски. На картичката потоа се гледа одговорот.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Кој сака вредно да учи?",
+       "en": "Who wants to study hard?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Сите ученици сакаат вредно да учат.",
+       "en": "All the pupils want to study hard.",
+       "also": [
+        "All pupils want to study hard."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Кој мора да дојде денес?",
+       "en": "Who has to come today?",
+       "also": [
+        "Who must come today?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Јас морам да дојдам денес.",
+       "en": "I have to come today.",
+       "also": [
+        "I must come today."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Ти мораш да го напишеш писмото.",
+       "en": "You have to write the letter.",
+       "also": [
+        "You have to write a letter.",
+        "You must write the letter.",
+        "You must write a letter."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Кој мора вредно да учи?",
+       "en": "Who has to study hard?",
+       "also": [
+        "Who must study hard?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Учениците мораат вредно да учат.",
+       "en": "The pupils have to study hard.",
+       "also": [
+        "The pupils must study hard."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Не сакам да ја јадам супата, бидејќи не ми е вкусна.",
+       "en": "I do not want to eat the soup because I do not like it.",
+       "also": [
+        "I don't want to eat the soup because I don't like it."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Кој сака да ја јаде супата?",
+       "en": "Who wants to eat the soup?",
+       "also": [
+        "Who wants to eat soup?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ела сака да ја јаде супата.",
+       "en": "Ella wants to eat the soup.",
+       "also": [
+        "Ella wants to eat soup."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Кој мора да ја прочита книгата?",
+       "en": "Who has to read the book?",
+       "also": [
+        "Who must read the book?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Братот мора да ја прочита книгата.",
+       "en": "The brother has to read the book.",
+       "also": [
+        "The brother must read the book."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Не сакам да пеам.",
+       "en": "I do not want to sing.",
+       "also": [
+        "I don't want to sing."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Таткото мора да купи маса.",
+       "en": "The father has to buy a table.",
+       "also": [
+        "The father must buy a table."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

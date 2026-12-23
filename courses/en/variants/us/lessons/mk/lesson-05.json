@@ -1,0 +1,102 @@
+{
+ "d.2": {
+  "en": "Who is standing and answering? The student is standing and answering."
+ },
+ "d.3": {
+  "en": "How is the student answering? The student is answering well."
+ },
+ "d.4": {
+  "en": "Who is the teacher praising? The teacher is praising the student."
+ },
+ "d.5": {
+  "en": "What is the student like? The student is small."
+ },
+ "d.6": {
+  "en": "Is the student small or big? He is small."
+ },
+ "d.7": {
+  "en": "Who is the teacher asking? She is asking the student."
+ },
+ "d.8": {
+  "en": "How is the student answering? She is answering badly."
+ },
+ "d.9": {
+  "en": "What is the teacher doing? She is scolding the student."
+ },
+ "d.10": {
+  "en": "The student is not small; she is big."
+ },
+ "v.2": {
+  "ipa": "æск"
+ },
+ "v.3": {
+  "ipa": "ðе ТИ:чер"
+ },
+ "v.7": {
+  "en": "the student",
+  "ipa": "ðе СТУ:днт"
+ },
+ "v.11": {
+  "ipa": "хе:р"
+ },
+ "v.14": {
+  "ipa": "о:р"
+ },
+ "v.17": {
+  "ipa": "ðе МАðер"
+ },
+ "v.19": {
+  "ipa": "ðе ФА:ðер"
+ },
+ "i.1": {
+  "lv": "Кај двосложните именки обично се нагласува првиот слог: *teacher* (ТИ:чер), *student* (СТУ:днт), *mother* (МАðер)."
+ },
+ "i.2": {
+  "lv": "Буквите ch обично се изговараат како македонското ч: *teacher* (ТИ:чер), *child* (чајлд)."
+ },
+ "i.3": {
+  "lv": "Во зборовите *mother* и *father* буквите th се изговараат со глас: (МАðер), (ФА:ðер). Крајното -er е кратко и ненагласено, а r во американскиот изговор се слуша."
+ },
+ "g1.4": {
+  "en": "Who is the teacher praising? — The student."
+ },
+ "g4.3": {
+  "en": "The teacher is asking the student."
+ },
+ "g5.3": {
+  "en": "the student"
+ },
+ "g6.1": {
+  "lv": "*well* и *badly* одговараат на прашањето како?: *She answers well.* — Таа одговара добро. *good* и *bad* одговараат на прашањето каков?: *a good student* — добар ученик."
+ },
+ "t.6": {
+  "en": "The teacher is asking the student.",
+  "also": [
+   "The teacher asks the student."
+  ]
+ },
+ "t.7": {
+  "en": "How is the student answering?",
+  "also": [
+   "How does the student answer?"
+  ]
+ },
+ "t.8": {
+  "en": "The student is answering badly.",
+  "also": [
+   "The student answers badly."
+  ]
+ },
+ "t.9": {
+  "en": "Is the student answering badly?",
+  "also": [
+   "Does the student answer badly?"
+  ]
+ },
+ "t.10": {
+  "en": "No, the student is not answering badly; she is answering well.",
+  "also": [
+   "No, the student isn't answering badly; she's answering well."
+  ]
+ }
+}

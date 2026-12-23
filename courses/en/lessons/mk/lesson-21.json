@@ -1,0 +1,837 @@
+{
+ "id": "lesson21",
+ "title": "Лекција 21",
+ "subtitle": "where … from? / where … to? / where?, from / out of / with",
+ "intro": "Дваесет и прва лекција: where … from? (од каде?), where … to? (накаде?) и where? (каде?), предлозите from, out of и with.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Текст / Читање",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "The woodcutters are working in the barn.",
+       "lv": "Дрвосекачите работат во плевната."
+      },
+      {
+       "id": "d.2",
+       "en": "They are sawing and chopping wood.",
+       "lv": "Тие пилат и цепат дрва."
+      },
+      {
+       "id": "d.3",
+       "en": "They have saws and axes.",
+       "lv": "Тие имаат пили и секири."
+      },
+      {
+       "id": "d.4",
+       "en": "Two men are sawing with one saw; one man is chopping wood with an axe.",
+       "lv": "Двајца мажи пилат со една пила; еден маж цепи дрва со секира."
+      },
+      {
+       "id": "d.5",
+       "en": "The father is in the field.",
+       "lv": "Таткото е на полето."
+      },
+      {
+       "id": "d.6",
+       "en": "He is coming from the field.",
+       "lv": "Тој доаѓа од полето."
+      },
+      {
+       "id": "d.7",
+       "en": "He has an axe in his hand.",
+       "lv": "Тој има секира во раката."
+      },
+      {
+       "id": "d.8",
+       "en": "He wants to go to the barn.",
+       "lv": "Тој сака да оди во плевната."
+      },
+      {
+       "id": "d.9",
+       "en": "He wants to help the woodcutters.",
+       "lv": "Тој сака да им помогне на дрвосекачите."
+      },
+      {
+       "id": "d.10",
+       "en": "A man is climbing down from the mountain.",
+       "lv": "Еден маж слегува од планината."
+      },
+      {
+       "id": "d.11",
+       "en": "He is crossing the bridge and coming into the yard.",
+       "lv": "Тој го преминува мостот и стигнува во дворот."
+      },
+      {
+       "id": "d.12",
+       "en": "He wants to speak to the father.",
+       "lv": "Тој сака да зборува со таткото."
+      },
+      {
+       "id": "d.13",
+       "en": "The mother is coming out of the house.",
+       "lv": "Мајката излегува од куќата."
+      },
+      {
+       "id": "d.14",
+       "en": "She is going into the yard and calling the father.",
+       "lv": "Таа оди во дворот и го вика таткото."
+      },
+      {
+       "id": "d.15",
+       "en": "The father is coming out of the barn.",
+       "lv": "Таткото излегува од плевната."
+      },
+      {
+       "id": "d.16",
+       "en": "He is greeting the man and going into the room with him.",
+       "lv": "Тој го поздравува мажот и влегува со него во собата."
+      },
+      {
+       "id": "d.17",
+       "en": "The farmer is coming out of the kitchen.",
+       "lv": "Фармерката излегува од кујната."
+      },
+      {
+       "id": "d.18",
+       "en": "She has to fetch milk.",
+       "lv": "Таа мора да донесе млеко."
+      },
+      {
+       "id": "d.19",
+       "en": "She is hurrying to the cellar.",
+       "lv": "Таа брза кон подрумот."
+      },
+      {
+       "id": "d.20",
+       "en": "She is taking the milk.",
+       "lv": "Таа го зема млекото."
+      },
+      {
+       "id": "d.21",
+       "en": "She is climbing out of the cellar with a bucket.",
+       "lv": "Таа се качува од подрумот со кофа."
+      },
+      {
+       "id": "d.22",
+       "en": "She is going back to the kitchen.",
+       "lv": "Таа се враќа во кујната."
+      },
+      {
+       "id": "d.23",
+       "en": "She is working hard in the kitchen.",
+       "lv": "Таа вредно работи во кујната."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Зборови",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "the woodcutter",
+       "lv": "дрвосекач",
+       "ipa": "ðе УУДката"
+      },
+      {
+       "id": "v.2",
+       "en": "saw",
+       "lv": "пили",
+       "ipa": "со:"
+      },
+      {
+       "id": "v.3",
+       "en": "chop wood",
+       "lv": "цепи дрва",
+       "ipa": "чоп ууд"
+      },
+      {
+       "id": "v.4",
+       "en": "the axe",
+       "lv": "секира",
+       "ipa": "ðи: æкс"
+      },
+      {
+       "id": "v.5",
+       "en": "from",
+       "lv": "од",
+       "ipa": "фром"
+      },
+      {
+       "id": "v.6",
+       "en": "out of",
+       "lv": "од, надвор од",
+       "ipa": "аут ов"
+      },
+      {
+       "id": "v.7",
+       "en": "with",
+       "lv": "со",
+       "ipa": "уиð"
+      },
+      {
+       "id": "v.8",
+       "en": "help",
+       "lv": "помага",
+       "ipa": "хелп"
+      },
+      {
+       "id": "v.9",
+       "en": "come out of",
+       "lv": "излегува од",
+       "ipa": "кам аут ов"
+      },
+      {
+       "id": "v.10",
+       "en": "I come out",
+       "lv": "јас излегувам",
+       "ipa": "ај кам аут"
+      },
+      {
+       "id": "v.11",
+       "en": "you come out",
+       "lv": "ти излегуваш",
+       "ipa": "ју: кам аут"
+      },
+      {
+       "id": "v.12",
+       "en": "he comes out",
+       "lv": "тој излегува",
+       "ipa": "хи: камз аут"
+      },
+      {
+       "id": "v.13",
+       "en": "climb down from",
+       "lv": "слегува од",
+       "ipa": "клајм даун фром"
+      },
+      {
+       "id": "v.14",
+       "en": "call",
+       "lv": "вика",
+       "ipa": "ко:л"
+      },
+      {
+       "id": "v.15",
+       "en": "fetch",
+       "lv": "оди да земе, донесува",
+       "ipa": "феч"
+      },
+      {
+       "id": "v.16",
+       "en": "run, hurry",
+       "lv": "трча, брза",
+       "ipa": "ран, ХАри"
+      },
+      {
+       "id": "v.17",
+       "en": "come back, go back",
+       "lv": "се враќа",
+       "ipa": "кам бæк, гоу бæк"
+      },
+      {
+       "id": "v.18",
+       "en": "find",
+       "lv": "наоѓа",
+       "ipa": "фајнд"
+      },
+      {
+       "id": "v.19",
+       "en": "see",
+       "lv": "гледа",
+       "ipa": "си:"
+      },
+      {
+       "id": "v.20",
+       "en": "you see",
+       "lv": "ти гледаш",
+       "ipa": "ју: си:"
+      },
+      {
+       "id": "v.21",
+       "en": "he sees",
+       "lv": "тој гледа",
+       "ipa": "хи: си:з"
+      },
+      {
+       "id": "v.22",
+       "en": "work hard",
+       "lv": "вредно работи",
+       "ipa": "уе:к ха:д"
+      },
+      {
+       "id": "v.23",
+       "en": "the barn",
+       "lv": "плевна",
+       "ipa": "ðе ба:н"
+      },
+      {
+       "id": "v.24",
+       "en": "the field",
+       "lv": "поле",
+       "ipa": "ðе фи:лд"
+      },
+      {
+       "id": "v.25",
+       "en": "the mountain",
+       "lv": "планина",
+       "ipa": "ðе МАУНтин"
+      },
+      {
+       "id": "v.26",
+       "en": "the bridge",
+       "lv": "мост",
+       "ipa": "ðе бриџ"
+      },
+      {
+       "id": "v.27",
+       "en": "the yard",
+       "lv": "двор",
+       "ipa": "ðе ја:д"
+      },
+      {
+       "id": "v.28",
+       "en": "the cellar",
+       "lv": "подрум",
+       "ipa": "ðе СЕла"
+      },
+      {
+       "id": "v.29",
+       "en": "the kitchen",
+       "lv": "кујна",
+       "ipa": "ðе КИчин"
+      },
+      {
+       "id": "v.30",
+       "en": "the milk",
+       "lv": "млеко",
+       "ipa": "ðе милк"
+      },
+      {
+       "id": "v.31",
+       "en": "the bucket",
+       "lv": "кофа",
+       "ipa": "ðе БАкит"
+      },
+      {
+       "id": "v.32",
+       "en": "the saw",
+       "lv": "пила",
+       "ipa": "ðе со:"
+      },
+      {
+       "id": "v.33",
+       "en": "arrive",
+       "lv": "стигнува, пристигнува",
+       "ipa": "еРАЈВ"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Граматика",
+   "groups": [
+    {
+     "title": "*from*, *out of*, *with*",
+     "id": "g-de",
+     "items": [
+      {
+       "id": "g1.1",
+       "en": "from",
+       "lv": "од"
+      },
+      {
+       "id": "g1.2",
+       "en": "out of",
+       "lv": "од, надвор од (одвнатре)"
+      },
+      {
+       "id": "g1.3",
+       "en": "with",
+       "lv": "со"
+      },
+      {
+       "id": "g1.4",
+       "en": "with the man",
+       "lv": "со мажот"
+      },
+      {
+       "id": "g1.5",
+       "en": "from the field",
+       "lv": "од полето"
+      },
+      {
+       "id": "g1.6",
+       "en": "out of the kitchen",
+       "lv": "од кујната"
+      },
+      {
+       "id": "g1.7",
+       "lv": "Именката по предлог не се менува. Личните заменки имаат посебна форма: *with him* — со него, *from her* — од неа."
+      },
+      {
+       "id": "g1.8",
+       "lv": "Не секое македонско „со“ е *with*: *speak to the father* — зборува со таткото, *a bucket of milk* — кофа со млеко."
+      }
+     ]
+    },
+    {
+     "title": "Од каде? — *where … from?*",
+     "id": "g-dedonde",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Македонското „од“ на англиски се изразува различно: *from* — од некое место; *out of* — одвнатре нанадвор; *off* — од површина. Во прашање *from* останува на крајот."
+      },
+      {
+       "id": "g2.2",
+       "en": "The farmer is in the kitchen.",
+       "lv": "Фармерката е во кујната."
+      },
+      {
+       "id": "g2.3",
+       "en": "Where is she coming from?",
+       "lv": "Од каде доаѓа таа?"
+      },
+      {
+       "id": "g2.4",
+       "en": "She is coming out of the kitchen.",
+       "lv": "Таа излегува од кујната."
+      },
+      {
+       "id": "g2.5",
+       "en": "The book is in the wardrobe.",
+       "lv": "Книгата е во орманот."
+      },
+      {
+       "id": "g2.6",
+       "en": "I am taking the book out of the wardrobe.",
+       "lv": "Ја вадам книгата од орманот."
+      },
+      {
+       "id": "g2.7",
+       "en": "The boy is on the roof.",
+       "lv": "Момчето е на покривот."
+      },
+      {
+       "id": "g2.8",
+       "en": "He is climbing down from the roof.",
+       "lv": "Тој слегува од покривот."
+      },
+      {
+       "id": "g2.9",
+       "en": "I am taking the book off the wardrobe.",
+       "lv": "Ја симнувам книгата од орманот."
+      }
+     ]
+    },
+    {
+     "title": "*where … from?* / *where … to?* / *where?*",
+     "id": "g-trisj",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "Where is he coming from? — From the field.",
+       "lv": "Од каде доаѓа тој? — Од полето."
+      },
+      {
+       "id": "g3.2",
+       "en": "Where is he going? — To the barn.",
+       "lv": "Накаде оди тој? — Во плевната."
+      },
+      {
+       "id": "g3.3",
+       "en": "Where is he working? — In the barn.",
+       "lv": "Каде работи тој? — Во плевната."
+      },
+      {
+       "id": "g3.4",
+       "lv": "Во прашањето „накаде?“ зборот *to* обично не се кажува: *Where is he going?* Во прашањето „од каде?“ зборот *from* не смее да се изостави."
+      }
+     ]
+    },
+    {
+     "title": "Од некој човек — *'s house*",
+     "id": "g-casade",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Ако некој доаѓа од домот на некој човек, на англиски се додава *'s* и често и *house*: *We are coming from a friend's house.* — Доаѓаме од еден пријател. *friend* е и пријател и пријателка."
+      }
+     ]
+    },
+    {
+     "title": "Материјал",
+     "id": "g-mat",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Материјалот од кој е нешто се кажува со *made of* (лекција 20). Ако материјалот при изработката многу се менува, често се вели *made from*."
+      },
+      {
+       "id": "g5.2",
+       "en": "The doors are made of wood.",
+       "lv": "Вратите се од дрво."
+      },
+      {
+       "id": "g5.3",
+       "en": "The windows are made of glass.",
+       "lv": "Прозорците се од стакло."
+      },
+      {
+       "id": "g5.4",
+       "en": "The pillows are made of feathers.",
+       "lv": "Перниците се од пердуви."
+      },
+      {
+       "id": "g5.5",
+       "en": "Clothes are made from wool.",
+       "lv": "Од волна се прави облека."
+      }
+     ]
+    },
+    {
+     "title": "*back* и *again*",
+     "id": "g-volver",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*back* значи „назад“: *go back* — оди назад, *come back* — се враќа. *again* значи „повторно“ и обично стои на крајот од реченицата (лекција 17)."
+      },
+      {
+       "id": "g6.2",
+       "en": "She is going back to the kitchen.",
+       "lv": "Таа се враќа во кујната."
+      },
+      {
+       "id": "g6.3",
+       "en": "She is working again.",
+       "lv": "Таа повторно работи."
+      }
+     ]
+    },
+    {
+     "title": "*come out* — излегува",
+     "id": "g-salir",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "*come out* — излегува (кон оној што зборува), *go out* — излегува (подалеку од оној што зборува). Ако се кажува од каде, се додава *of*: *come out of the house*."
+      },
+      {
+       "id": "g7.1",
+       "en": "I come out",
+       "lv": "јас излегувам"
+      },
+      {
+       "id": "g7.2",
+       "en": "you come out",
+       "lv": "ти излегуваш"
+      },
+      {
+       "id": "g7.3",
+       "en": "he / she comes out",
+       "lv": "тој / таа излегува"
+      },
+      {
+       "id": "g7.4",
+       "en": "we come out",
+       "lv": "ние излегуваме"
+      },
+      {
+       "id": "g7.5",
+       "en": "you come out",
+       "lv": "вие излегувате"
+      },
+      {
+       "id": "g7.6",
+       "en": "they come out",
+       "lv": "тие излегуваат"
+      }
+     ]
+    },
+    {
+     "title": "*the axe*, *an axe*",
+     "id": "g-hacha",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "*axe* почнува со самогласка, затоа се вели *an axe*, а не *a*. Во множина — *axes*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Изговор",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Буквата x во зборот *axe* звучи како кс, а крајното e не се изговара: (æкс)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Буквите aw и a пред ll обично звучат како долго о: *saw* (со:), *call* (ко:л)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Буквите tch звучат како ч, а и ch обично звучи како ч: *chop* (чоп), *fetch* (феч)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Во зборовите *climb* (клајм), *find* (фајнд) и *arrive* (еРАЈВ) буквата i звучи како ај."
+      },
+      {
+       "id": "i.5",
+       "lv": "Буквата r пред согласка во Велика Британија не се изговара: *yard* (ја:д), *hard* (ха:д), *work* (уе:к)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Вежба",
+   "intro": "Одговори според текстот за читање.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "Where is the father coming from? → He is coming from the field.",
+       "lv": "прашање → одговор"
+      },
+      {
+       "id": "u.2",
+       "en": "Where does he want to go? → He wants to go to the barn.",
+       "lv": "прашање → одговор"
+      },
+      {
+       "id": "u.3",
+       "en": "Where is he speaking to the woodcutters? → He is speaking to the woodcutters in the barn.",
+       "lv": "прашање → одговор"
+      },
+      {
+       "id": "u.4",
+       "en": "Where is the man climbing down from? → He is climbing down from the mountain.",
+       "lv": "прашање → одговор"
+      },
+      {
+       "id": "u.5",
+       "en": "Where is he going? → He is going into the yard.",
+       "lv": "прашање → одговор"
+      },
+      {
+       "id": "u.6",
+       "en": "Where does he find the father? → He finds the father in the yard.",
+       "lv": "прашање → одговор"
+      },
+      {
+       "id": "u.7",
+       "en": "Where is the mother coming from? → She is coming out of the house.",
+       "lv": "прашање → одговор"
+      },
+      {
+       "id": "u.8",
+       "en": "Where is she going? → She is going into the yard.",
+       "lv": "прашање → одговор"
+      },
+      {
+       "id": "u.9",
+       "en": "Where does she see the man? → She sees the man in the yard.",
+       "lv": "прашање → одговор"
+      },
+      {
+       "id": "u.10",
+       "en": "Where is the farmer coming from? → She is coming out of the kitchen.",
+       "lv": "прашање → одговор"
+      },
+      {
+       "id": "u.11",
+       "en": "Where is she hurrying to? → She is hurrying to the cellar.",
+       "lv": "прашање → одговор"
+      },
+      {
+       "id": "u.12",
+       "en": "Where is there a bucket of milk? → There is a bucket of milk in the cellar.",
+       "lv": "прашање → одговор"
+      },
+      {
+       "id": "u.13",
+       "en": "Where is she climbing out of? → She is climbing out of the cellar.",
+       "lv": "прашање → одговор"
+      },
+      {
+       "id": "u.14",
+       "en": "Where is she going back to? → She is going back to the kitchen.",
+       "lv": "прашање → одговор"
+      },
+      {
+       "id": "u.15",
+       "en": "Where is she working hard? → She is working hard in the kitchen.",
+       "lv": "прашање → одговор"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Преведи",
+   "intro": "Кажи на англиски. На картичката потоа се гледа одговорот.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Сите тетратки се во чантата.",
+       "en": "All the exercise books are in the school bag.",
+       "also": [
+        "All the exercise books are in the bag."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ги вадам тетратките од чантата.",
+       "en": "I am taking the exercise books out of the school bag.",
+       "also": [
+        "I'm taking the exercise books out of the school bag.",
+        "I am taking the exercise books out of the bag.",
+        "I'm taking the exercise books out of the bag."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Го вадам часовникот од џебот.",
+       "en": "I am taking the watch out of my pocket.",
+       "also": [
+        "I'm taking the watch out of my pocket.",
+        "I am pulling the watch out of my pocket.",
+        "I'm pulling the watch out of my pocket."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Кофа со млеко стои во подрумот.",
+       "en": "There is a bucket of milk in the cellar.",
+       "also": [
+        "There's a bucket of milk in the cellar.",
+        "The bucket of milk is in the cellar."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Ја изнесувам кофата од подрумот.",
+       "en": "I am carrying the bucket out of the cellar.",
+       "also": [
+        "I'm carrying the bucket out of the cellar.",
+        "I am carrying the bucket from the cellar."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Ја симнувам капата од главата.",
+       "en": "I am taking the hat off my head.",
+       "also": [
+        "I'm taking the hat off my head.",
+        "I am taking off my hat.",
+        "I'm taking off my hat."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Сликата виси на ѕидот.",
+       "en": "The picture is hanging on the wall.",
+       "also": [
+        "The picture is on the wall."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Таткото ја симнува сликата од ѕидот.",
+       "en": "The father is taking the picture off the wall.",
+       "also": [
+        "The father is taking the picture down from the wall."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Нотите лежат на пијаното.",
+       "en": "The sheet music is on the piano."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ги симнувам нотите од пијаното.",
+       "en": "I am taking the sheet music off the piano.",
+       "also": [
+        "I'm taking the sheet music off the piano."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Доаѓаме од еден пријател.",
+       "en": "We are coming from a friend's house.",
+       "also": [
+        "We're coming from a friend's house.",
+        "We are coming from a friend's."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Доаѓаме од нашата пријателка.",
+       "en": "We are coming from our friend's house.",
+       "also": [
+        "We're coming from our friend's house.",
+        "We are coming from our friend's."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Доаѓаме од учителот.",
+       "en": "We are coming from the teacher's house.",
+       "also": [
+        "We're coming from the teacher's house.",
+        "We are coming from the teacher's."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Сите доаѓаат од некој пријател или од учителот.",
+       "en": "Everyone is coming from a friend's house or from the teacher's house.",
+       "also": [
+        "Everyone is coming from a friend's or the teacher's house."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

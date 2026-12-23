@@ -1,0 +1,620 @@
+{
+ "id": "lesson9",
+ "title": "Лекција 9",
+ "subtitle": "Повеќе предмети, this / that, еднина и множина",
+ "intro": "Деветта лекција: множина на именките, показните заменки this, that, these и those, вежби и преведување.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Дијалози / реченици",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "There are several exercise books here.",
+       "lv": "Тука има повеќе тетратки."
+      },
+      {
+       "id": "d.2",
+       "en": "There are several pencils over there.",
+       "lv": "Таму има повеќе моливи."
+      },
+      {
+       "id": "d.3",
+       "en": "I take an exercise book.",
+       "lv": "Земам тетратка."
+      },
+      {
+       "id": "d.4",
+       "en": "I open the exercise book.",
+       "lv": "Ја отворам тетратката."
+      },
+      {
+       "id": "d.5",
+       "en": "I also take a pencil.",
+       "lv": "Земам и молив."
+      },
+      {
+       "id": "d.6",
+       "en": "I sharpen the pencil.",
+       "lv": "Го шилам моливот."
+      },
+      {
+       "id": "d.7",
+       "en": "I sit down and write slowly.",
+       "lv": "Седнувам и пишувам бавно."
+      },
+      {
+       "id": "d.8",
+       "en": "I write fast.",
+       "lv": "Пишувам брзо."
+      },
+      {
+       "id": "d.9",
+       "en": "I am no longer writing.",
+       "lv": "Веќе не пишувам."
+      },
+      {
+       "id": "d.10",
+       "en": "I close the exercise book.",
+       "lv": "Ја затворам тетратката."
+      },
+      {
+       "id": "d.11",
+       "en": "I put down the pencil.",
+       "lv": "Го оставам моливот."
+      },
+      {
+       "id": "d.12",
+       "en": "I am sitting calmly.",
+       "lv": "Седам мирно."
+      },
+      {
+       "id": "d.13",
+       "en": "This letter is long.",
+       "lv": "Ова писмо е долго."
+      },
+      {
+       "id": "d.14",
+       "en": "This book is thick.",
+       "lv": "Оваа книга е дебела."
+      },
+      {
+       "id": "d.15",
+       "en": "This bowl is clean.",
+       "lv": "Овој сад е чист."
+      },
+      {
+       "id": "d.16",
+       "en": "These letters are long.",
+       "lv": "Овие писма се долги."
+      },
+      {
+       "id": "d.17",
+       "en": "That letter is short.",
+       "lv": "Она писмо е кратко."
+      },
+      {
+       "id": "d.18",
+       "en": "That book is thin.",
+       "lv": "Онаа книга е тенка."
+      },
+      {
+       "id": "d.19",
+       "en": "That bowl is dirty.",
+       "lv": "Оној сад е валкан."
+      },
+      {
+       "id": "d.20",
+       "en": "Those letters are short.",
+       "lv": "Оние писма се кратки."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Зборови",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "several",
+       "lv": "повеќе, неколку",
+       "ipa": "СЕВрел"
+      },
+      {
+       "id": "v.2",
+       "en": "also",
+       "lv": "исто така, и",
+       "ipa": "О:Лсоу"
+      },
+      {
+       "id": "v.3",
+       "en": "slowly",
+       "lv": "бавно",
+       "ipa": "СЛОУли"
+      },
+      {
+       "id": "v.4",
+       "en": "fast",
+       "lv": "брзо",
+       "ipa": "фа:ст"
+      },
+      {
+       "id": "v.5",
+       "en": "more",
+       "lv": "повеќе",
+       "ipa": "мо:"
+      },
+      {
+       "id": "v.6",
+       "en": "no longer",
+       "lv": "веќе не",
+       "ipa": "ноу ЛОНГга"
+      },
+      {
+       "id": "v.7",
+       "en": "close",
+       "lv": "затвора",
+       "ipa": "клоуз"
+      },
+      {
+       "id": "v.8",
+       "en": "I close",
+       "lv": "јас затворам",
+       "ipa": "ај клоуз"
+      },
+      {
+       "id": "v.9",
+       "en": "calmly",
+       "lv": "мирно",
+       "ipa": "КА:Мли"
+      },
+      {
+       "id": "v.10",
+       "en": "this",
+       "lv": "овој, оваа, ова",
+       "ipa": "ðис"
+      },
+      {
+       "id": "v.11",
+       "en": "that",
+       "lv": "оној, онаа, она (подалеку)",
+       "ipa": "ðæт"
+      },
+      {
+       "id": "v.11a",
+       "en": "these",
+       "lv": "овие",
+       "ipa": "ðи:з"
+      },
+      {
+       "id": "v.11b",
+       "en": "those",
+       "lv": "оние (подалеку)",
+       "ipa": "ðоуз"
+      },
+      {
+       "id": "v.12",
+       "en": "the letter",
+       "lv": "писмо",
+       "ipa": "ðе ЛЕта"
+      },
+      {
+       "id": "v.13",
+       "en": "the letters",
+       "lv": "писма",
+       "ipa": "ðе ЛЕтаз"
+      },
+      {
+       "id": "v.14",
+       "en": "long",
+       "lv": "долг",
+       "ipa": "лонг"
+      },
+      {
+       "id": "v.15",
+       "en": "short",
+       "lv": "краток",
+       "ipa": "шо:т"
+      },
+      {
+       "id": "v.16",
+       "en": "clean",
+       "lv": "чист",
+       "ipa": "кли:н"
+      },
+      {
+       "id": "v.17",
+       "en": "dirty",
+       "lv": "валкан",
+       "ipa": "ДЕ:ти"
+      },
+      {
+       "id": "v.18",
+       "lv": "Буквата l во зборот *calmly* (КА:Мли) не се изговара."
+      },
+      {
+       "id": "v.19",
+       "lv": "Буквата t во зборовите *letter* (ЛЕта) и *dirty* (ДЕ:ти) се изговара јасно, а r не се слуша."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Граматика",
+   "groups": [
+    {
+     "title": "Показни заменки",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "*this* (овој, оваа, ова) покажува на нешто што е блиску, а *that* (оној, онаа, она) — на нешто што е подалеку. Род нема: *this* одговара и за „овој“, и за „оваа“, и за „ова“. Во множина наместо *this* стои *these*, а наместо *that* — *those*."
+      },
+      {
+       "id": "g1.2",
+       "en": "this — these",
+       "lv": "овој, оваа, ова — овие"
+      },
+      {
+       "id": "g1.3",
+       "en": "that — those",
+       "lv": "оној, онаа, она — оние"
+      },
+      {
+       "id": "g1.4",
+       "lv": "Внимавај на должината на самогласката: *this* (ðис) има кратко и, *these* (ðи:з) — долго и."
+      }
+     ]
+    },
+    {
+     "title": "Еднина",
+     "id": "g-vsk",
+     "items": [
+      {
+       "id": "g2.1",
+       "en": "this pencil",
+       "lv": "овој молив"
+      },
+      {
+       "id": "g2.2",
+       "en": "that rubber",
+       "lv": "онаа гума за бришење"
+      },
+      {
+       "id": "g2.3",
+       "en": "this exercise book",
+       "lv": "оваа тетратка"
+      },
+      {
+       "id": "g2.4",
+       "lv": "По глаголот формата не се менува: *I take this pencil.* — Го земам овој молив."
+      }
+     ]
+    },
+    {
+     "title": "Множина",
+     "id": "g-dsk",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "these pencils",
+       "lv": "овие моливи"
+      },
+      {
+       "id": "g3.2",
+       "en": "those rubbers",
+       "lv": "оние гуми за бришење"
+      },
+      {
+       "id": "g3.3",
+       "en": "these exercise books",
+       "lv": "овие тетратки"
+      },
+      {
+       "id": "g3.4",
+       "lv": "Во множина се менуваат и двата збора, а и глаголот: *This letter is long.* — *These letters are long.*"
+      }
+     ]
+    },
+    {
+     "title": "Не се употребува член",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Ако пред именката стои *this*, *that*, *these*, *those*, *many*, *several*, *some* или број, членот обично не се користи. По *all* често стои *the*, ако станува збор за определени предмети."
+      },
+      {
+       "id": "g4.2",
+       "en": "many exercise books, several children, some books",
+       "lv": "многу тетратки, повеќе деца, неколку книги"
+      },
+      {
+       "id": "g4.3",
+       "en": "this pupil, that girl, this window, those knives",
+       "lv": "овој ученик, она девојче, овој прозорец, оние ножеви"
+      },
+      {
+       "id": "g4.4",
+       "en": "all the pencils",
+       "lv": "сите моливи"
+      }
+     ]
+    },
+    {
+     "title": "*close* — затвора",
+     "id": "g-cerrar",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "I close",
+       "lv": "јас затворам"
+      },
+      {
+       "id": "g5.2",
+       "en": "you close",
+       "lv": "ти затвораш"
+      },
+      {
+       "id": "g5.3",
+       "en": "he / she closes",
+       "lv": "тој / таа затвора"
+      },
+      {
+       "id": "g5.4",
+       "en": "we close",
+       "lv": "ние затвораме"
+      },
+      {
+       "id": "g5.5",
+       "en": "you close",
+       "lv": "вие затворате"
+      },
+      {
+       "id": "g5.6",
+       "en": "they close",
+       "lv": "тие затвораат"
+      },
+      {
+       "id": "g5.7",
+       "lv": "Формата *closes* се изговара во два слога: (КЛОУзиз)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Вежба",
+   "intro": "Преправи ја реченицата: 1) тој, 2) ние, 3) именката во множина.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "I take an exercise book. → He takes an exercise book. → We take an exercise book. → I take some exercise books.",
+       "lv": "јас → тој → ние → именка во множина"
+      },
+      {
+       "id": "u.2",
+       "en": "I open the exercise book. → He opens the exercise book. → We open the exercise book. → I open the exercise books.",
+       "lv": "јас → тој → ние → именка во множина"
+      },
+      {
+       "id": "u.3",
+       "en": "I also take a pencil. → He also takes a pencil. → We also take a pencil. → I also take some pencils.",
+       "lv": "јас → тој → ние → именка во множина"
+      },
+      {
+       "id": "u.4",
+       "en": "I sharpen the pencil. → He sharpens the pencil. → We sharpen the pencil. → I sharpen the pencils.",
+       "lv": "јас → тој → ние → именка во множина"
+      },
+      {
+       "id": "u.5",
+       "en": "I sit down and write slowly. → He sits down and writes slowly. → We sit down and write slowly.",
+       "lv": "јас → тој → ние (во реченицата нема именка)"
+      },
+      {
+       "id": "u.6",
+       "en": "I write fast. → He writes fast. → We write fast.",
+       "lv": "јас → тој → ние (во реченицата нема именка)"
+      },
+      {
+       "id": "u.7",
+       "en": "I close the exercise book. → He closes the exercise book. → We close the exercise book. → I close the exercise books.",
+       "lv": "јас → тој → ние → именка во множина"
+      },
+      {
+       "id": "u.8",
+       "en": "I put down the pencil. → He puts down the pencil. → We put down the pencil. → I put down the pencils.",
+       "lv": "јас → тој → ние → именка во множина"
+      },
+      {
+       "id": "u.9",
+       "en": "I am sitting calmly. → He is sitting calmly. → We are sitting calmly.",
+       "lv": "јас → тој → ние (во реченицата нема именка)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Преведи",
+   "intro": "Кажи на англиски. На картичката потоа се гледа одговорот.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Девојчето седнува и пишува писмо.",
+       "en": "The girl sits down and writes a letter.",
+       "also": [
+        "The girl is sitting down and writing a letter."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Дали писмото е кратко?",
+       "en": "Is the letter short?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Не, писмото не е кратко, тоа е долго.",
+       "en": "No, the letter is not short; it is long.",
+       "also": [
+        "No, the letter isn't short; it's long."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Што правите?",
+       "en": "What are you doing?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Ние седиме и читаме.",
+       "en": "We are sitting and reading.",
+       "also": [
+        "We're sitting and reading."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Пол, седни и читај!",
+       "en": "Paul, sit down and read!"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Господине учителу, седнете и читајте!",
+       "en": "Sir, sit down and read!"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Како пишуваат децата?",
+       "en": "How do the children write?",
+       "also": [
+        "How are the children writing?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Дали пишуваат брзо или бавно?",
+       "en": "Do they write fast or slowly?",
+       "also": [
+        "Do they write quickly or slowly?",
+        "Are they writing fast or slowly?",
+        "Are they writing quickly or slowly?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Тие пишуваат многу бавно.",
+       "en": "They write very slowly.",
+       "also": [
+        "They are writing very slowly.",
+        "They're writing very slowly."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Каква е оваа чинија?",
+       "en": "What is this plate like?",
+       "also": [
+        "What's this plate like?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Оваа чинија не е чиста, таа е валкана.",
+       "en": "This plate is not clean; it is dirty.",
+       "also": [
+        "This plate isn't clean; it's dirty."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Дали писмата се долги или кратки?",
+       "en": "Are the letters long or short?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Ана, зашили го овој молив!",
+       "en": "Anna, sharpen this pencil!"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Господине учителу, Ве молам, зашилете го овој молив!",
+       "en": "Sir, please sharpen this pencil!",
+       "also": [
+        "Sir, sharpen this pencil, please!"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Остави го оној молив!",
+       "en": "Put down that pencil!",
+       "also": [
+        "Put that pencil down!"
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Затвори го прозорецот!",
+       "en": "Close the window!",
+       "also": [
+        "Shut the window!"
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Што прави девојчето најпосле?",
+       "en": "What does the girl finally do?",
+       "also": [
+        "What is the girl finally doing?",
+        "What's the girl finally doing?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Таа го затвора прозорецот и излегува надвор.",
+       "en": "She closes the window and goes out.",
+       "also": [
+        "She closes the window and goes outside.",
+        "She shuts the window and goes out.",
+        "She is closing the window and going out.",
+        "She's closing the window and going out."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

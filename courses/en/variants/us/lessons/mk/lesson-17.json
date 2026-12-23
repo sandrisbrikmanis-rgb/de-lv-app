@@ -1,0 +1,80 @@
+{
+ "d.1": {
+  "en": "The boy has a shovel."
+ },
+ "d.4": {
+  "en": "He is digging the hole with the shovel."
+ },
+ "d.10": {
+  "en": "The janitor has a broom."
+ },
+ "d.13": {
+  "en": "The janitor has a cloth."
+ },
+ "d.15": {
+  "en": "Who is helping the janitor?"
+ },
+ "d.16": {
+  "en": "The sister is helping the janitor."
+ },
+ "d.17": {
+  "en": "The janitor is thanking the sister."
+ },
+ "v.1": {
+  "en": "the shovel",
+  "ipa": "ðе ШАвел"
+ },
+ "v.4": {
+  "ipa": "уат … уиð"
+ },
+ "v.10": {
+  "en": "the janitor",
+  "ipa": "ðе ЏÆнидер"
+ },
+ "v.11": {
+  "en": "the janitor",
+  "ipa": "ðе ЏÆнидер"
+ },
+ "v.14": {
+  "ipa": "ðе фло:р"
+ },
+ "v.15": {
+  "ipa": "ðе кло:θ"
+ },
+ "v.26": {
+  "ipa": "ðе БРАðер"
+ },
+ "v.27": {
+  "ipa": "ðе СИСтер"
+ },
+ "g1.1": {
+  "lv": "Предлогот *with* значи „со“. Именката по него не се менува: *with the shovel* — со лопатата, *with the hands* — со рацете."
+ },
+ "g3.1": {
+  "lv": "По *speak* наместо македонското „со“ обично се вели *to*. Во САД често се вели и *speak with*."
+ },
+ "g4.1": {
+  "en": "with the shovel"
+ },
+ "i.1": {
+  "lv": "Буквите th може да звучат на два начина. Со глас (ð): *with* (уиð), *brother* (БРАðер). Без глас (θ): *throw* (θроу), *thank* (θæнк)."
+ },
+ "i.2": {
+  "lv": "На почетокот од зборот wh обично се изговара како w, односно како многу кратко у: *what* (уат), но *who* се изговара (ху:)."
+ },
+ "u.2": {
+  "en": "What does the farmer see? (the broom, the shovel, the garden) → The farmer sees the broom, the shovel, the garden. → The farmer sees the brooms, the shovels, the gardens."
+ },
+ "u.4": {
+  "en": "What is the farmer working with? (the shovel, this ax, that saw) → The farmer is working with the shovel, with this ax, with that saw. → The farmer is working with the shovels, with these axes, with those saws."
+ },
+ "t.16": {
+  "en": "What are you holding the shovel with?"
+ },
+ "t.17": {
+  "en": "I am holding the shovel with my hand.",
+  "also": [
+   "I'm holding the shovel with my hand."
+  ]
+ }
+}

@@ -1,0 +1,837 @@
+{
+ "id": "lesson11",
+ "title": "Лекција 11",
+ "subtitle": "have, not any / no, припадност и сложени именки",
+ "intro": "Единаесетта лекција: have, одрекување со not any и no, изразување припадност, сложени именки и ред на зборовите со because.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Дијалози / реченици",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I have a brother.",
+       "lv": "Јас имам брат."
+      },
+      {
+       "id": "d.2",
+       "en": "You have a brother.",
+       "lv": "Ти имаш брат."
+      },
+      {
+       "id": "d.3",
+       "en": "He has a brother.",
+       "lv": "Тој има брат."
+      },
+      {
+       "id": "d.4",
+       "en": "She has a brother.",
+       "lv": "Таа има брат."
+      },
+      {
+       "id": "d.5",
+       "en": "The child has a brother.",
+       "lv": "Детето има брат."
+      },
+      {
+       "id": "d.6",
+       "en": "We have a brother.",
+       "lv": "Ние имаме брат."
+      },
+      {
+       "id": "d.7",
+       "en": "You have a brother.",
+       "lv": "Вие имате брат."
+      },
+      {
+       "id": "d.8",
+       "en": "They have a brother.",
+       "lv": "Тие имаат брат."
+      },
+      {
+       "id": "d.9",
+       "en": "I do not have any brothers.",
+       "lv": "Јас немам ниеден брат."
+      },
+      {
+       "id": "d.10",
+       "en": "You do not have any brothers.",
+       "lv": "Ти немаш ниеден брат."
+      },
+      {
+       "id": "d.11",
+       "en": "He does not have any brothers.",
+       "lv": "Тој нема ниеден брат."
+      },
+      {
+       "id": "d.12",
+       "en": "She does not have any brothers.",
+       "lv": "Таа нема ниеден брат."
+      },
+      {
+       "id": "d.13",
+       "en": "The child does not have any brothers.",
+       "lv": "Детето нема ниеден брат."
+      },
+      {
+       "id": "d.14",
+       "en": "We do not have any brothers.",
+       "lv": "Ние немаме ниеден брат."
+      },
+      {
+       "id": "d.15",
+       "en": "You do not have any brothers.",
+       "lv": "Вие немате ниеден брат."
+      },
+      {
+       "id": "d.16",
+       "en": "They do not have any brothers.",
+       "lv": "Тие немаат ниеден брат."
+      },
+      {
+       "id": "d.17",
+       "en": "I have a room.",
+       "lv": "Имам соба."
+      },
+      {
+       "id": "d.18",
+       "en": "The room is not big, but it is bright and warm.",
+       "lv": "Собата не е голема, но е светла и топла."
+      },
+      {
+       "id": "d.19",
+       "en": "The room has a window.",
+       "lv": "Собата има прозорец."
+      },
+      {
+       "id": "d.20",
+       "en": "The window is wide.",
+       "lv": "Прозорецот е широк."
+      },
+      {
+       "id": "d.21",
+       "en": "You have a desk.",
+       "lv": "Имаш писална маса."
+      },
+      {
+       "id": "d.22",
+       "en": "There are three books there.",
+       "lv": "Таму има три книги."
+      },
+      {
+       "id": "d.23",
+       "en": "Anna has a pen, a pencil and a rubber.",
+       "lv": "Ана има пенкало, молив и гума за бришење."
+      },
+      {
+       "id": "d.24",
+       "en": "Anna is writing and asks, “Frank, are you writing too?”",
+       "lv": "Ана пишува и прашува: „Френк, дали и ти пишуваш?“"
+      },
+      {
+       "id": "d.25",
+       "en": "Frank answers, “I cannot write. I do not have an exercise book, a pencil or a rubber.”",
+       "lv": "Френк одговара: „Не можам да пишувам. Немам ни тетратка, ни молив, ни гума за бришење.“"
+      },
+      {
+       "id": "d.26",
+       "en": "Anna says, “Take this exercise book and this pencil. We will work together.”",
+       "lv": "Ана вели: „Земи ја оваа тетратка и овој молив. Ќе работиме заедно.“"
+      },
+      {
+       "id": "d.27",
+       "en": "Anna and Frank often work together.",
+       "lv": "Ана и Френк често работат заедно."
+      },
+      {
+       "id": "d.28",
+       "en": "They are friends.",
+       "lv": "Тие се пријатели."
+      },
+      {
+       "id": "d.29",
+       "en": "What do you have? I have a wardrobe, a table and two chairs.",
+       "lv": "Што имаш? Имам орман, маса и два стола."
+      },
+      {
+       "id": "d.30",
+       "en": "What do you have? We have a table lamp, a bookshelf and a map.",
+       "lv": "Што имате? Имаме ламба за маса, полица за книги и географска карта."
+      },
+      {
+       "id": "d.31",
+       "en": "Who is happy?",
+       "lv": "Кој е среќен?"
+      },
+      {
+       "id": "d.32",
+       "en": "I am happy because I have a father and a mother.",
+       "lv": "Јас сум среќен, бидејќи имам татко и мајка."
+      },
+      {
+       "id": "d.33",
+       "en": "We are happy because we have brothers and sisters.",
+       "lv": "Ние сме среќни, бидејќи имаме браќа и сестри."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Зборови",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "I have",
+       "lv": "јас имам",
+       "ipa": "ај хæв"
+      },
+      {
+       "id": "v.2",
+       "en": "you have",
+       "lv": "ти имаш",
+       "ipa": "ју: хæв"
+      },
+      {
+       "id": "v.3",
+       "en": "he has",
+       "lv": "тој има",
+       "ipa": "хи: хæз"
+      },
+      {
+       "id": "v.4",
+       "en": "we have",
+       "lv": "ние имаме",
+       "ipa": "уи: хæв"
+      },
+      {
+       "id": "v.5",
+       "en": "you have",
+       "lv": "вие имате",
+       "ipa": "ју: хæв"
+      },
+      {
+       "id": "v.6",
+       "en": "they have",
+       "lv": "тие имаат",
+       "ipa": "ðеј хæв"
+      },
+      {
+       "id": "v.7",
+       "en": "the brother",
+       "lv": "брат",
+       "ipa": "ðе БРАðа"
+      },
+      {
+       "id": "v.8",
+       "en": "the brothers",
+       "lv": "браќа",
+       "ipa": "ðе БРАðаз"
+      },
+      {
+       "id": "v.9",
+       "en": "the room",
+       "lv": "соба",
+       "ipa": "ðе ру:м"
+      },
+      {
+       "id": "v.10",
+       "en": "is not",
+       "lv": "не е",
+       "ipa": "из нот"
+      },
+      {
+       "id": "v.11",
+       "en": "big",
+       "lv": "голем",
+       "ipa": "биг"
+      },
+      {
+       "id": "v.12",
+       "en": "bright",
+       "lv": "светол",
+       "ipa": "брајт"
+      },
+      {
+       "id": "v.13",
+       "en": "warm",
+       "lv": "топол",
+       "ipa": "уо:м"
+      },
+      {
+       "id": "v.14",
+       "en": "wide",
+       "lv": "широк",
+       "ipa": "уајд"
+      },
+      {
+       "id": "v.15",
+       "en": "the desk",
+       "lv": "писална маса",
+       "ipa": "ðе деск"
+      },
+      {
+       "id": "v.16",
+       "en": "there",
+       "lv": "таму",
+       "ipa": "ðеа"
+      },
+      {
+       "id": "v.17",
+       "en": "not any",
+       "lv": "ниеден, ниедна",
+       "ipa": "нот ЕНи"
+      },
+      {
+       "id": "v.18",
+       "en": "together",
+       "lv": "заедно",
+       "ipa": "теГЕðа"
+      },
+      {
+       "id": "v.19",
+       "en": "often",
+       "lv": "често",
+       "ipa": "ОФен"
+      },
+      {
+       "id": "v.20",
+       "en": "the friend",
+       "lv": "пријател",
+       "ipa": "ðе френд"
+      },
+      {
+       "id": "v.21",
+       "en": "the friends",
+       "lv": "пријатели",
+       "ipa": "ðе френдз"
+      },
+      {
+       "id": "v.22",
+       "en": "the wardrobe",
+       "lv": "орман",
+       "ipa": "ðе УО:дроуб"
+      },
+      {
+       "id": "v.23",
+       "en": "the chair",
+       "lv": "стол",
+       "ipa": "ðе чеа"
+      },
+      {
+       "id": "v.24",
+       "en": "the chairs",
+       "lv": "столови",
+       "ipa": "ðе чеаз"
+      },
+      {
+       "id": "v.25",
+       "en": "the table lamp",
+       "lv": "ламба за маса",
+       "ipa": "ðе ТЕЈБл лæмп"
+      },
+      {
+       "id": "v.26",
+       "en": "the bookshelf",
+       "lv": "полица за книги",
+       "ipa": "ðе БУКшелф"
+      },
+      {
+       "id": "v.27",
+       "en": "the map",
+       "lv": "географска карта",
+       "ipa": "ðе мæп"
+      },
+      {
+       "id": "v.28",
+       "en": "the rubber",
+       "lv": "гума за бришење",
+       "ipa": "ðе РАБа"
+      },
+      {
+       "id": "v.29",
+       "en": "happy",
+       "lv": "среќен",
+       "ipa": "ХÆпи"
+      },
+      {
+       "id": "v.30",
+       "en": "because",
+       "lv": "бидејќи",
+       "ipa": "биКОЗ"
+      },
+      {
+       "id": "v.31",
+       "en": "the sister",
+       "lv": "сестра",
+       "ipa": "ðе СИСта"
+      },
+      {
+       "id": "v.32",
+       "en": "the sisters",
+       "lv": "сестри",
+       "ipa": "ðе СИСтаз"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Изговор",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Буквата h на почетокот од зборот се изговара како лесен издив, понежно од македонското х: *have* (хæв), *happy* (ХÆпи)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Буквите th во средината на зборот меѓу самогласки често се изговараат звучно, како ð: *brother* (БРАðа), *together* (теГЕðа)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Во зборот *friend* буквите ie се изговараат како кратко е: (френд). Во зборот *often* многумина не ја изговараат буквата t: (ОФен). Правилно е и со t."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Граматика",
+   "groups": [
+    {
+     "title": "*have* — припадност",
+     "id": "g-have",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "Со *have* во англискиот јазик се изразува припадност, исто како со македонското „има“: имам, имаш, има итн. По *he*, *she* и *it* формата е *has*."
+      },
+      {
+       "id": "g1.1",
+       "en": "I have",
+       "lv": "јас имам"
+      },
+      {
+       "id": "g1.2",
+       "en": "you have",
+       "lv": "ти имаш"
+      },
+      {
+       "id": "g1.3",
+       "en": "he / she has",
+       "lv": "тој / таа има"
+      },
+      {
+       "id": "g1.4",
+       "en": "we have",
+       "lv": "ние имаме"
+      },
+      {
+       "id": "g1.5",
+       "en": "you have",
+       "lv": "вие имате"
+      },
+      {
+       "id": "g1.6",
+       "en": "they have",
+       "lv": "тие имаат"
+      }
+     ]
+    },
+    {
+     "title": "Оној што има нешто е подмет",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "На англиски оној што има нешто е подмет и стои прв: *I*, *the father*. Исто е и на македонски (јас имам, таткото има), само што на англиски подметот не смее да се изостави."
+      },
+      {
+       "id": "g2.2",
+       "en": "I have a table.",
+       "lv": "Имам маса."
+      },
+      {
+       "id": "g2.3",
+       "en": "The father has a book.",
+       "lv": "Таткото има книга."
+      },
+      {
+       "id": "g2.4",
+       "en": "They have a pencil.",
+       "lv": "Тие имаат молив."
+      }
+     ]
+    },
+    {
+     "title": "Прашање и одрекување",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Како и кај другите глаголи, помагаат *do* или *does*. По *does* се вели *have*, а не *has*."
+      },
+      {
+       "id": "g3.2",
+       "en": "Do you have a desk?",
+       "lv": "Дали имаш писална маса?"
+      },
+      {
+       "id": "g3.3",
+       "en": "Does he have a desk?",
+       "lv": "Дали тој има писална маса?"
+      },
+      {
+       "id": "g3.4",
+       "en": "He does not have a desk.",
+       "lv": "Тој нема писална маса."
+      }
+     ]
+    },
+    {
+     "title": "*have got* — во разговорниот јазик",
+     "id": "g-got",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Во Велика Британија во разговор многу често се вели *have got*. Значењето е исто: *I have got* = *I have*. Скратено: *I've got*, *he's got*."
+      },
+      {
+       "id": "g4.2",
+       "en": "I have got a brother.",
+       "lv": "Јас имам брат."
+      },
+      {
+       "id": "g4.3",
+       "en": "Have you got a brother?",
+       "lv": "Дали имаш брат?"
+      },
+      {
+       "id": "g4.4",
+       "en": "He has not got a brother.",
+       "lv": "Тој нема брат."
+      }
+     ]
+    },
+    {
+     "title": "*have* — заповед",
+     "id": "g-pav",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "Have patience!",
+       "lv": "Имај трпение! Имајте трпение!"
+      },
+      {
+       "id": "g5.2",
+       "en": "Mrs Miller, please have patience!",
+       "lv": "Госпоѓо Милер, имајте трпение, Ве молам!"
+      },
+      {
+       "id": "g5.3",
+       "en": "Have a nice day!",
+       "lv": "Убав ден!"
+      }
+     ]
+    },
+    {
+     "title": "Одрекување со *not any* и *no*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "На македонски има двојна негација: „немам ниеден“. На англиски се одрекува само еднаш: или со *not ... any*, или со *no*."
+      },
+      {
+       "id": "g6.2",
+       "en": "I do not have any brothers.",
+       "lv": "Јас немам ниеден брат."
+      },
+      {
+       "id": "g6.3",
+       "en": "I have no brothers.",
+       "lv": "Јас немам ниеден брат."
+      },
+      {
+       "id": "g6.4",
+       "lv": "По *any* и *no* именките што се бројат обично се ставаат во множина. Ако се одрекуваат повеќе предмети, тие се поврзуваат со *or*: *I do not have a pen or a pencil.* — Немам ни пенкало ни молив."
+      }
+     ]
+    },
+    {
+     "title": "Ред на зборовите со *because*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*because* значи „бидејќи“. По него редот на зборовите не се менува. Пред *because* обично не се става запирка."
+      },
+      {
+       "id": "g7.2",
+       "en": "I am happy because I have brothers.",
+       "lv": "Јас сум среќен, бидејќи имам браќа."
+      },
+      {
+       "id": "g7.3",
+       "en": "We are happy because we have sisters.",
+       "lv": "Ние сме среќни, бидејќи имаме сестри."
+      }
+     ]
+    },
+    {
+     "title": "Чие е тоа? Наставката *'s*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Сопственикот се кажува прв и му се додава *'s*. Ако зборот е во множина и завршува на -s, се додава само апостроф."
+      },
+      {
+       "id": "g8.2",
+       "en": "Anna's book",
+       "lv": "книгата на Ана"
+      },
+      {
+       "id": "g8.3",
+       "en": "the teacher's desk",
+       "lv": "писалната маса на учителот"
+      },
+      {
+       "id": "g8.4",
+       "en": "the pupils' books",
+       "lv": "книгите на учениците"
+      }
+     ]
+    },
+    {
+     "title": "Сложени именки",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Две именки се ставаат една до друга. Главен е последниот збор, а првиот кажува каков е предметот. Некои сложени зборови се пишуваат споено, а некои — одделно. Акцентот обично е на првиот збор."
+      },
+      {
+       "id": "g9.2",
+       "en": "the table + the lamp = the table lamp",
+       "lv": "ламба за маса"
+      },
+      {
+       "id": "g9.3",
+       "en": "the book + the shelf = the bookshelf",
+       "lv": "полица за книги"
+      },
+      {
+       "id": "g9.4",
+       "en": "the exercise + the book = the exercise book",
+       "lv": "тетратка"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Преведи",
+   "intro": "Кажи на англиски. На картичката потоа се гледа одговорот.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Што имаш?",
+       "en": "What do you have?",
+       "also": [
+        "What have you got?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Имам книги.",
+       "en": "I have books.",
+       "also": [
+        "I have some books.",
+        "I've got books."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Какви се книгите?",
+       "en": "What are the books like?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Книгите се дебели.",
+       "en": "The books are thick."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Госпоѓо Милер, дали имате тетратки?",
+       "en": "Mrs Miller, do you have any exercise books?",
+       "also": [
+        "Mrs Miller, do you have exercise books?",
+        "Mrs Miller, have you got any exercise books?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Немам ниедна тетратка.",
+       "en": "I do not have any exercise books.",
+       "also": [
+        "I don't have any exercise books.",
+        "I have no exercise books.",
+        "I haven't got any exercise books."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Френк нема ниеден молив и ниедна гума за бришење.",
+       "en": "Frank does not have a pencil or a rubber.",
+       "also": [
+        "Frank doesn't have a pencil or a rubber.",
+        "Frank does not have any pencils or rubbers.",
+        "Frank has no pencil and no rubber.",
+        "Frank hasn't got a pencil or a rubber."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Каква е собата?",
+       "en": "What is the room like?",
+       "also": [
+        "What's the room like?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Собата е голема, светла и топла.",
+       "en": "The room is big, bright and warm.",
+       "also": [
+        "The room is large, bright and warm."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Дали имаш писална маса?",
+       "en": "Do you have a desk?",
+       "also": [
+        "Have you got a desk?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Да, имам писална маса и ламба за маса.",
+       "en": "Yes, I have a desk and a table lamp.",
+       "also": [
+        "Yes, I've got a desk and a table lamp."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Што има учителот?",
+       "en": "What does the teacher have?",
+       "also": [
+        "What has the teacher got?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Учителот има многу книги и полица за книги.",
+       "en": "The teacher has many books and a bookshelf.",
+       "also": [
+        "The teacher has a lot of books and a bookshelf."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Кој е среќен?",
+       "en": "Who is happy?",
+       "also": [
+        "Who's happy?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Детето е среќно, бидејќи има татко и мајка.",
+       "en": "The child is happy because he has a father and a mother.",
+       "also": [
+        "The child is happy because she has a father and a mother.",
+        "The child is happy because the child has a father and a mother."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Што прави Ана?",
+       "en": "What is Anna doing?",
+       "also": [
+        "What's Anna doing?"
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Таа пишува.",
+       "en": "She is writing.",
+       "also": [
+        "She's writing."
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Дали и Френк пишува?",
+       "en": "Is Frank writing too?",
+       "also": [
+        "Is Frank also writing?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Не, Френк не пишува, тој црта.",
+       "en": "No, Frank is not writing; he is drawing.",
+       "also": [
+        "No, Frank isn't writing; he's drawing."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Дали тие стојат?",
+       "en": "Are they standing?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Не, тие седнуваат и учат.",
+       "en": "No, they are sitting down and studying.",
+       "also": [
+        "No, they're sitting down and studying.",
+        "No, they sit down and study."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
