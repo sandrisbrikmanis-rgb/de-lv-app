@@ -1891,7 +1891,7 @@
   ],
   "important": [
    "W Hiszpanii o prowadzeniu samochodu mówi się conducir: Conduzco un coche rojo.",
-   "Przed nazwą rzeczy nie ma przyimka: mówi się manejar una máquina, a nie „manejar con una máquina”."
+   "Po manejar przed nazwą rzeczy nie ma przyimka: mówi się manejar una máquina, a nie „manejar con una máquina”."
   ],
   "sectionAccents": {
    "explanation": [
@@ -2050,6 +2050,7 @@
     },
     {
      "blue": [
+      "manejar",
       "manejar una máquina"
      ]
     }
@@ -2086,7 +2087,7 @@
    },
    {
     "es": "Tu coche tiene un faro roto.",
-    "lv": "Twój samochód ma zepsuty reflektor."
+    "lv": "Twój samochód ma rozbity reflektor."
    },
    {
     "es": "Subimos a pie al faro de la isla.",
@@ -6416,7 +6417,7 @@
    },
    {
     "es": "El oficial saludó a los soldados.",
-    "lv": "Oficer pozdrowił żołnierzy."
+    "lv": "Oficer przywitał się z żołnierzami."
    },
    {
     "es": "Trabaja como oficial en una carpintería.",
@@ -8960,7 +8961,7 @@
    {
     "word": "el silbato",
     "meaning": "gwizdek",
-    "example": "El árbitro toca el silbato. – Sędzia używa gwizdka."
+    "example": "El árbitro toca el silbato. – Sędzia dmucha w gwizdek."
    },
    {
     "word": "el tubo",
@@ -9184,7 +9185,7 @@
    {
     "word": "cuidar",
     "meaning": "opiekować się; pilnować",
-    "example": "Cuido a mi sobrino los viernes. – W piątki opiekuję się siostrzeńcem."
+    "example": "Cuido a mi sobrino los viernes. – W piątki opiekuję się bratankiem."
    },
    {
     "word": "la atención",
@@ -9653,7 +9654,7 @@
   ],
   "tip": [
    "Butelka i wanna – korek jako zatyczka, droga i samochody – korek uliczny.",
-   "Tapones para los oídos to zatyczki do uszu."
+   "Zatyczki do uszu to tapones para los oídos."
   ],
   "important": [
    "Najczęstszym słowem na korek uliczny w Hiszpanii jest el atasco; el tapón jest bardziej potoczne.",
@@ -9793,7 +9794,7 @@
     },
     {
      "blue": [
-      "Tapones para los oídos"
+      "tapones para los oídos"
      ]
     }
    ],

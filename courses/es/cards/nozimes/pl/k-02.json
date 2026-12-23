@@ -1,0 +1,10761 @@
+[
+ {
+  "id": "a1:529",
+  "level": "A1",
+  "es": "el cerdo",
+  "type": "POLY",
+  "translation": "Świnia • Wieprzowina",
+  "forms": [
+   "cerdo",
+   "cerdos",
+   "cerda"
+  ],
+  "explanation": [
+   "Główna myśl: cerdo to zwierzę świnia, ale na talerzu lub w sklepie to wieprzowina.",
+   "Pełna nazwa wieprzowiny to la carne de cerdo, ale często mówi się po prostu cerdo: No como cerdo. – Nie jem wieprzowiny.",
+   "Rodzaj męski el cerdo oznacza świnię w ogóle; maciora to la cerda."
+  ],
+  "examples": [
+   {
+    "es": "El cerdo vive en la granja.",
+    "lv": "Świnia żyje w gospodarstwie."
+   },
+   {
+    "es": "Hoy comemos cerdo con patatas.",
+    "lv": "Dziś jemy wieprzowinę z ziemniakami."
+   },
+   {
+    "es": "Mis abuelos tienen tres cerdos.",
+    "lv": "Moi dziadkowie mają trzy świnie."
+   },
+   {
+    "es": "El cerdo es más barato que la ternera.",
+    "lv": "Wieprzowina jest tańsza niż cielęcina."
+   },
+   {
+    "es": "Los cerdos comen de todo.",
+    "lv": "Świnie jedzą wszystko."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el jamón",
+    "meaning": "szynka",
+    "example": "Quiero un bocadillo de jamón. – Chcę kanapkę z szynką."
+   },
+   {
+    "word": "la vaca",
+    "meaning": "krowa",
+    "example": "La vaca da leche. – Krowa daje mleko."
+   },
+   {
+    "word": "el pollo",
+    "meaning": "kurczak",
+    "example": "El pollo está muy rico. – Kurczak jest bardzo smaczny."
+   }
+  ],
+  "tip": [
+   "Przy comer, cocinar lub kilo to wieprzowina, a przy granja (gospodarstwo) – świnia.",
+   "Podobnie jest z pollo: to i zwierzę, i mięso."
+  ],
+  "important": [
+   "Uważaj: Eres un cerdo powiedziane do człowieka to ordynarna obelga.",
+   "Po hiszpańsku nie ma na to mięso osobnej nazwy takiej jak polska „wieprzowina”: mów carne de cerdo."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "cerdo"
+     ],
+     "purple": [
+      "świnia",
+      "wieprzowina"
+     ]
+    },
+    {
+     "blue": [
+      "la carne de cerdo",
+      "cerdo",
+      "No como cerdo."
+     ],
+     "purple": [
+      "wieprzowiny"
+     ]
+    },
+    {
+     "blue": [
+      "el cerdo",
+      "la cerda"
+     ],
+     "purple": [
+      "świnię"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "cerdo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Świnia"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cerdo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "wieprzowinę"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cerdos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "świnie"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cerdo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Wieprzowina"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cerdos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Świnie"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el jamón"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "szynka"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la vaca"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "krowa"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el pollo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kurczak"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "comer",
+      "cocinar",
+      "kilo",
+      "granja"
+     ],
+     "purple": [
+      "wieprzowina",
+      "świnia"
+     ]
+    },
+    {
+     "blue": [
+      "pollo"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Eres un cerdo"
+     ]
+    },
+    {
+     "blue": [
+      "carne de cerdo"
+     ],
+     "purple": [
+      "wieprzowina"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:543",
+  "level": "A1",
+  "es": "desde",
+  "type": "POLY",
+  "translation": "Od • Z",
+  "forms": [
+   "desde"
+  ],
+  "explanation": [
+   "Główna myśl: desde wskazuje punkt początkowy: w czasie to od, a w przestrzeni – z jakiegoś miejsca.",
+   "Z datą lub wydarzeniem używa się desde: desde enero. Z długością czasu używa się desde hace: desde hace dos años – od dwóch lat.",
+   "Para desde… hasta… znaczy „od… do…”: desde las nueve hasta las dos."
+  ],
+  "examples": [
+   {
+    "es": "Vivo aquí desde enero.",
+    "lv": "Mieszkam tu od stycznia."
+   },
+   {
+    "es": "Te llamo desde el aeropuerto.",
+    "lv": "Dzwonię do ciebie z lotniska."
+   },
+   {
+    "es": "No lo veo desde el lunes.",
+    "lv": "Nie widziałam go od poniedziałku."
+   },
+   {
+    "es": "Desde mi ventana se ve el mar.",
+    "lv": "Z mojego okna widać morze."
+   },
+   {
+    "es": "Fuimos a pie desde el hotel hasta la playa.",
+    "lv": "Poszliśmy pieszo z hotelu aż na plażę."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "de",
+    "meaning": "z",
+    "example": "Soy de Letonia. – Jestem z Łotwy."
+   },
+   {
+    "word": "hasta",
+    "meaning": "do",
+    "example": "Trabajo hasta las cinco. – Pracuję do piątej."
+   },
+   {
+    "word": "hace",
+    "meaning": "temu (o czasie)",
+    "example": "Llegué hace una hora. – Przyjechałem godzinę temu."
+   }
+  ],
+  "tip": [
+   "Jeśli po desde stoi rok, miesiąc lub dzień, to od, a jeśli miejsce – z.",
+   "Desde luego znaczy „oczywiście”, a desde ahora – „od teraz”."
+  ],
+  "important": [
+   "O pochodzeniu mówi się z de: Soy de Riga, a nie „Soy desde Riga”.",
+   "Przy długości czasu nie zapomnij o hace: desde hace un año, a nie „desde un año”."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "desde"
+     ],
+     "purple": [
+      "od",
+      "z"
+     ]
+    },
+    {
+     "blue": [
+      "desde",
+      "desde enero",
+      "desde hace",
+      "desde hace dos años"
+     ]
+    },
+    {
+     "blue": [
+      "desde… hasta…",
+      "desde las nueve hasta las dos"
+     ],
+     "purple": [
+      "od"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "desde"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "od"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desde"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "z"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desde"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "od"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Desde"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Z"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desde"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "z"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "z"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "hasta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "do"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "hace"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "temu"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "desde"
+     ],
+     "purple": [
+      "od",
+      "z"
+     ]
+    },
+    {
+     "blue": [
+      "Desde luego",
+      "desde ahora"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "de",
+      "Soy de Riga"
+     ]
+    },
+    {
+     "blue": [
+      "hace",
+      "desde hace un año"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:545",
+  "level": "A1",
+  "es": "el segundo",
+  "type": "POLY",
+  "translation": "Sekunda • Drugi",
+  "forms": [
+   "segundo",
+   "segunda",
+   "segundos"
+  ],
+  "explanation": [
+   "Główna myśl: el segundo to miara czasu sekunda, ale przy rzeczowniku segundo to drugi.",
+   "Jako liczebnik dopasowuje się do rzeczownika: el segundo día, la segunda calle.",
+   "W znaczeniu sekunda słowo ma tylko rodzaj męski: un segundo, treinta segundos."
+  ],
+  "examples": [
+   {
+    "es": "Un minuto tiene sesenta segundos.",
+    "lv": "Minuta ma sześćdziesiąt sekund."
+   },
+   {
+    "es": "El segundo capítulo es más interesante.",
+    "lv": "Drugi rozdział jest ciekawszy."
+   },
+   {
+    "es": "Espera un segundo.",
+    "lv": "Poczekaj sekundę."
+   },
+   {
+    "es": "Es mi segunda semana en este trabajo.",
+    "lv": "To mój drugi tydzień w tej pracy."
+   },
+   {
+    "es": "Mi hermano llegó segundo en la carrera.",
+    "lv": "Mój brat był drugi w wyścigu."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "dos",
+    "meaning": "dwa",
+    "example": "Tengo dos hermanos. – Mam dwóch braci."
+   },
+   {
+    "word": "el minuto",
+    "meaning": "minuta",
+    "example": "El autobús llega en un minuto. – Autobus przyjeżdża za minutę."
+   },
+   {
+    "word": "primero",
+    "meaning": "pierwszy",
+    "example": "Es mi primer día de clase. – To mój pierwszy dzień zajęć."
+   }
+  ],
+  "tip": [
+   "Jeśli można zapytać „jak długo?”, to sekunda, a jeśli „który z kolei?” – drugi.",
+   "W restauracji de segundo znaczy „na drugie danie”: De segundo quiero pescado."
+  ],
+  "important": [
+   "Primero i tercero przed rzeczownikiem rodzaju męskiego tracą o (primer, tercer), a segundo się nie zmienia: el segundo día.",
+   "W datach używa się liczebnika głównego: „drugi maja” to el dos de mayo, a nie „el segundo de mayo”."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el segundo",
+      "segundo"
+     ],
+     "purple": [
+      "sekunda",
+      "drugi"
+     ]
+    },
+    {
+     "blue": [
+      "el segundo día",
+      "la segunda calle"
+     ]
+    },
+    {
+     "blue": [
+      "un segundo",
+      "treinta segundos"
+     ],
+     "purple": [
+      "sekunda"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "segundos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sekund"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "segundo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Drugi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "segundo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sekundę"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "segunda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "drugi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "segundo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "drugi"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "dos"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "dwa"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el minuto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "minuta"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "primero"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pierwszy"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "sekunda",
+      "drugi"
+     ]
+    },
+    {
+     "blue": [
+      "de segundo",
+      "De segundo quiero pescado."
+     ],
+     "purple": [
+      "drugie"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Primero",
+      "tercero",
+      "o",
+      "primer",
+      "tercer",
+      "segundo",
+      "el segundo día"
+     ]
+    },
+    {
+     "blue": [
+      "el dos de mayo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:571",
+  "level": "A1",
+  "es": "el juego",
+  "type": "POLY",
+  "translation": "Gra • Komplet",
+  "forms": [
+   "juego",
+   "juegos"
+  ],
+  "explanation": [
+   "Główna myśl: juego to gra, w którą gra się dla przyjemności, ale też komplet – zestaw pasujących do siebie rzeczy.",
+   "Po słowie w znaczeniu komplet zwykle stoi de: un juego de llaves – komplet kluczy, un juego de sábanas – komplet pościeli.",
+   "Także un juego de mesa ma de, ale to gra planszowa."
+  ],
+  "examples": [
+   {
+    "es": "Este juego es para cuatro personas.",
+    "lv": "Ta gra jest dla czterech osób."
+   },
+   {
+    "es": "Tengo otro juego de llaves.",
+    "lv": "Mam drugi komplet kluczy."
+   },
+   {
+    "es": "Los niños han inventado un juego.",
+    "lv": "Dzieci wymyśliły grę."
+   },
+   {
+    "es": "Nos regalaron un juego de tazas.",
+    "lv": "Podarowali nam komplet filiżanek."
+   },
+   {
+    "es": "En el móvil tengo muchos juegos.",
+    "lv": "W telefonie mam dużo gier."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el partido",
+    "meaning": "mecz",
+    "example": "El partido termina a las diez. – Mecz kończy się o dziesiątej."
+   },
+   {
+    "word": "el juguete",
+    "meaning": "zabawka",
+    "example": "El juguete está debajo de la cama. – Zabawka jest pod łóżkiem."
+   },
+   {
+    "word": "jugar",
+    "meaning": "grać; bawić się",
+    "example": "Jugamos al ajedrez. – Gramy w szachy."
+   }
+  ],
+  "tip": [
+   "Jeśli po juego de stoi nazwa rzeczy (llaves, tazas, toallas), to komplet.",
+   "Hacer juego con znaczy „pasować do”: El bolso hace juego con los zapatos. – Torebka pasuje do butów."
+  ],
+  "important": [
+   "Mecz piłkarski między dwiema drużynami to el partido, a nie el juego.",
+   "Grać na instrumencie to tocar, a nie jugar, choć po polsku w obu przypadkach mówimy „grać”."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "juego"
+     ],
+     "purple": [
+      "gra",
+      "komplet"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "un juego de llaves",
+      "un juego de sábanas"
+     ],
+     "purple": [
+      "komplet"
+     ]
+    },
+    {
+     "blue": [
+      "un juego de mesa",
+      "de"
+     ],
+     "purple": [
+      "gra"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "juego"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gra"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "juego"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "komplet"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "juego"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "grę"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "juego"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "komplet"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "juegos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gier"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el partido"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "mecz"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el juguete"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "zabawka"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "jugar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "grać",
+       "bawić się"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "juego de",
+      "llaves",
+      "tazas",
+      "toallas"
+     ],
+     "purple": [
+      "komplet"
+     ]
+    },
+    {
+     "blue": [
+      "Hacer juego con",
+      "El bolso hace juego con los zapatos."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el partido",
+      "el juego"
+     ]
+    },
+    {
+     "blue": [
+      "tocar",
+      "jugar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:575",
+  "level": "A1",
+  "es": "fuerte",
+  "type": "POLY",
+  "translation": "Silny, mocny • Głośny • Twierdza",
+  "forms": [
+   "fuerte"
+  ],
+  "explanation": [
+   "Główna myśl: fuerte to silny lub mocny – o człowieku, wietrze, kawie albo bólu.",
+   "O głosie i muzyce to głośny, a przy czasowniku – głośno: hablar fuerte.",
+   "Jako rzeczownik el fuerte to twierdza: un fuerte antiguo – stara twierdza."
+  ],
+  "examples": [
+   {
+    "es": "Mi tío es muy fuerte.",
+    "lv": "Mój wujek jest bardzo silny."
+   },
+   {
+    "es": "La música está muy fuerte.",
+    "lv": "Muzyka jest bardzo głośna."
+   },
+   {
+    "es": "Los soldados defendieron el fuerte.",
+    "lv": "Żołnierze obronili twierdzę."
+   },
+   {
+    "es": "No me gusta el café tan fuerte.",
+    "lv": "Nie lubię tak mocnej kawy."
+   },
+   {
+    "es": "Habla más fuerte, no te oigo.",
+    "lv": "Mów głośniej, nie słyszę cię."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "débil",
+    "meaning": "słaby",
+    "example": "Todavía está débil después de la gripe. – Po grypie jest jeszcze słaba."
+   },
+   {
+    "word": "alto",
+    "meaning": "wysoki; głośny",
+    "example": "No hables tan alto. – Nie mów tak głośno."
+   },
+   {
+    "word": "el castillo",
+    "meaning": "zamek",
+    "example": "Visitamos un castillo medieval. – Zwiedziliśmy średniowieczny zamek."
+   }
+  ],
+  "tip": [
+   "Jeśli obok stoi música, voz lub hablar, to głośny albo głośno, z el i żołnierzami – twierdza, a poza tym zwykle silny lub mocny.",
+   "Jako przysłówek fuerte znaczy też „mocno”: Agárrate fuerte. – Trzymaj się mocno!"
+  ],
+  "important": [
+   "Forma jest taka sama w rodzaju męskim i żeńskim: un hombre fuerte, una mujer fuerte.",
+   "Nie myl z alto: una voz alta to też głośny głos, ale un hombre alto to wysoki mężczyzna, a nie silny mężczyzna."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "fuerte"
+     ],
+     "purple": [
+      "silny",
+      "mocny"
+     ]
+    },
+    {
+     "blue": [
+      "hablar fuerte"
+     ],
+     "purple": [
+      "głośny",
+      "głośno"
+     ]
+    },
+    {
+     "blue": [
+      "el fuerte",
+      "un fuerte antiguo"
+     ],
+     "purple": [
+      "twierdza"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "fuerte"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "silny"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fuerte"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "głośna"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fuerte"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "twierdzę"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fuerte"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mocnej"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fuerte"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "głośniej"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "débil"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "słaby"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "alto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "wysoki",
+       "głośny"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el castillo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "zamek"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "música",
+      "voz",
+      "hablar",
+      "el"
+     ],
+     "purple": [
+      "głośny",
+      "głośno",
+      "twierdza",
+      "silny",
+      "mocny"
+     ]
+    },
+    {
+     "blue": [
+      "fuerte",
+      "Agárrate fuerte."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "un hombre fuerte",
+      "una mujer fuerte"
+     ]
+    },
+    {
+     "blue": [
+      "alto",
+      "una voz alta",
+      "un hombre alto"
+     ],
+     "purple": [
+      "głośny",
+      "silny"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:577",
+  "level": "A1",
+  "es": "la estrella",
+  "type": "POLY",
+  "translation": "Gwiazda (na niebie) • Gwiazda (sławna osoba)",
+  "forms": [
+   "estrella",
+   "estrellas"
+  ],
+  "explanation": [
+   "Główna myśl: estrella to gwiazda na niebie, ale też gwiazda kina, muzyki lub sportu, czyli sławna osoba.",
+   "Dziedzinę, z której gwiazda jest znana, podaje się po przyimku de: una estrella de cine – gwiazda filmowa.",
+   "Rzeczownik zawsze jest rodzaju żeńskiego, także gdy mowa o mężczyźnie: Es una estrella del fútbol."
+  ],
+  "examples": [
+   {
+    "es": "Esta noche se ven muchas estrellas.",
+    "lv": "Dziś w nocy widać dużo gwiazd."
+   },
+   {
+    "es": "Es una estrella de cine muy famosa.",
+    "lv": "To bardzo znana gwiazda filmowa."
+   },
+   {
+    "es": "El Sol es una estrella.",
+    "lv": "Słońce to gwiazda."
+   },
+   {
+    "es": "La estrella del equipo no juega hoy.",
+    "lv": "Gwiazda drużyny dziś nie gra."
+   },
+   {
+    "es": "La niña dibuja una estrella amarilla.",
+    "lv": "Dziewczynka rysuje żółtą gwiazdę."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el sol",
+    "meaning": "słońce",
+    "example": "El sol sale a las siete. – Słońce wschodzi o siódmej."
+   },
+   {
+    "word": "la luna",
+    "meaning": "księżyc",
+    "example": "La luna está llena. – Księżyc jest w pełni."
+   },
+   {
+    "word": "famoso",
+    "meaning": "sławny",
+    "example": "Es un cantante famoso. – To sławny piosenkarz."
+   }
+  ],
+  "tip": [
+   "Po polsku „gwiazda” też może być sławną osobą, więc oba znaczenia łatwo zapamiętać.",
+   "Hotele mają gwiazdki: un hotel de cuatro estrellas."
+  ],
+  "important": [
+   "Także o mężczyźnie mów una estrella, a nie „un estrello”.",
+   "Spadająca gwiazda to una estrella fugaz, a rozgwiazda – una estrella de mar."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "estrella"
+     ],
+     "purple": [
+      "gwiazda"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "una estrella de cine"
+     ],
+     "purple": [
+      "gwiazda"
+     ]
+    },
+    {
+     "blue": [
+      "Es una estrella del fútbol."
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "estrellas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gwiazd"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "estrella"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gwiazda"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "estrella"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gwiazda"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "estrella"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Gwiazda"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "estrella"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gwiazdę"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el sol"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "słońce"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la luna"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "księżyc"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "famoso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sławny"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "gwiazda"
+     ]
+    },
+    {
+     "blue": [
+      "un hotel de cuatro estrellas"
+     ],
+     "purple": [
+      "gwiazdki"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "una estrella"
+     ]
+    },
+    {
+     "blue": [
+      "una estrella fugaz",
+      "una estrella de mar"
+     ],
+     "purple": [
+      "gwiazda"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:582",
+  "level": "A1",
+  "es": "la silla",
+  "type": "POLY",
+  "translation": "Krzesło • Siodło",
+  "forms": [
+   "silla",
+   "sillas"
+  ],
+  "explanation": [
+   "Główna myśl: silla to krzesło, na którym siedzi się przy stole, ale na grzbiecie konia to siodło.",
+   "Żeby nie było wątpliwości, siodło nazywa się pełną nazwą: la silla de montar.",
+   "Określenie de montar znaczy „do jazdy konnej”: una silla de montar to jedno siodło."
+  ],
+  "examples": [
+   {
+    "es": "Falta una silla en la cocina.",
+    "lv": "W kuchni brakuje jednego krzesła."
+   },
+   {
+    "es": "Ponle la silla al caballo.",
+    "lv": "Załóż koniowi siodło."
+   },
+   {
+    "es": "Las sillas del comedor son de madera.",
+    "lv": "Krzesła w jadalni są z drewna."
+   },
+   {
+    "es": "La silla de montar pesa mucho.",
+    "lv": "Siodło jest bardzo ciężkie."
+   },
+   {
+    "es": "Siéntate en esta silla.",
+    "lv": "Usiądź na tym krześle."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el sillón",
+    "meaning": "fotel",
+    "example": "El abuelo duerme en el sillón. – Dziadek śpi w fotelu."
+   },
+   {
+    "word": "el sofá",
+    "meaning": "sofa, kanapa",
+    "example": "El sofá es muy cómodo. – Kanapa jest bardzo wygodna."
+   },
+   {
+    "word": "la mesa",
+    "meaning": "stół",
+    "example": "La mesa es redonda. – Stół jest okrągły."
+   }
+  ],
+  "tip": [
+   "Jeśli w zdaniu jest caballo lub montar, to siodło, w innych przypadkach – krzesło.",
+   "Wózek inwalidzki to la silla de ruedas."
+  ],
+  "important": [
+   "Miękki fotel z podłokietnikami to el sillón, a nie la silla.",
+   "Siodełko roweru to el sillín, a nie la silla."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "silla"
+     ],
+     "purple": [
+      "krzesło",
+      "siodło"
+     ]
+    },
+    {
+     "blue": [
+      "la silla de montar"
+     ],
+     "purple": [
+      "siodło"
+     ]
+    },
+    {
+     "blue": [
+      "de montar",
+      "una silla de montar"
+     ],
+     "purple": [
+      "siodło"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "silla"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "krzesła"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "silla"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "siodło"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sillas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Krzesła"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "silla"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Siodło"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "silla"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "krześle"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el sillón"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "fotel"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el sofá"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sofa",
+       "kanapa"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la mesa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "stół"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "caballo",
+      "montar"
+     ],
+     "purple": [
+      "siodło",
+      "krzesło"
+     ]
+    },
+    {
+     "blue": [
+      "la silla de ruedas"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el sillón",
+      "la silla"
+     ]
+    },
+    {
+     "blue": [
+      "el sillín",
+      "la silla"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:583",
+  "level": "A1",
+  "es": "la hora",
+  "type": "POLY",
+  "translation": "Godzina (60 minut) • Godzina (na zegarze)",
+  "forms": [
+   "hora",
+   "horas"
+  ],
+  "explanation": [
+   "Główna myśl: hora to godzina, czyli sześćdziesiąt minut, ale też godzina, którą pokazuje zegar.",
+   "O godzinę na zegarze pyta się ¿Qué hora es? i ¿A qué hora…? O czas trwania pyta się ¿Cuántas horas…?",
+   "Es la hora de znaczy „pora na coś”: Es la hora de comer."
+  ],
+  "examples": [
+   {
+    "es": "La película dura dos horas.",
+    "lv": "Film trwa dwie godziny."
+   },
+   {
+    "es": "¿A qué hora sale el tren?",
+    "lv": "O której godzinie odjeżdża pociąg?"
+   },
+   {
+    "es": "Duermo ocho horas cada noche.",
+    "lv": "Każdej nocy śpię osiem godzin."
+   },
+   {
+    "es": "Mira la hora, ya es tarde.",
+    "lv": "Zobacz, która godzina, już jest późno."
+   },
+   {
+    "es": "Volvemos en media hora.",
+    "lv": "Wracamy za pół godziny."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el tiempo",
+    "meaning": "czas; pogoda",
+    "example": "No tengo tiempo para leer. – Nie mam czasu na czytanie."
+   },
+   {
+    "word": "el reloj",
+    "meaning": "zegar; zegarek",
+    "example": "Mi reloj va mal. – Mój zegarek źle chodzi."
+   },
+   {
+    "word": "la clase",
+    "meaning": "lekcja; klasa",
+    "example": "La clase de inglés es a las nueve. – Lekcja angielskiego jest o dziewiątej."
+   }
+  ],
+  "tip": [
+   "Z liczebnikiem (dos horas, media hora) chodzi o długość czasu, a z qué – o godzinę na zegarze.",
+   "A última hora znaczy „w ostatniej chwili”."
+  ],
+  "important": [
+   "Godzina lekcyjna w szkole to la clase, a nie la hora.",
+   "Litery h się nie wymawia. Nie myl hora z ahora, czyli „teraz”."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "hora"
+     ],
+     "purple": [
+      "godzina"
+     ]
+    },
+    {
+     "blue": [
+      "¿Qué hora es?",
+      "¿A qué hora…?",
+      "¿Cuántas horas…?"
+     ],
+     "purple": [
+      "godzinę"
+     ]
+    },
+    {
+     "blue": [
+      "Es la hora de",
+      "Es la hora de comer."
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "horas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "godziny"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hora"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "godzinie"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "horas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "godzin"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hora"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "godzina"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hora"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "godziny"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el tiempo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "czas",
+       "pogoda"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el reloj"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "zegar",
+       "zegarek"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la clase"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lekcja",
+       "klasa"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "dos horas",
+      "media hora",
+      "qué"
+     ],
+     "purple": [
+      "godzinę"
+     ]
+    },
+    {
+     "blue": [
+      "A última hora"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la clase",
+      "la hora"
+     ]
+    },
+    {
+     "blue": [
+      "h",
+      "hora",
+      "ahora"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:585",
+  "level": "A1",
+  "es": "dulce",
+  "type": "POLY",
+  "translation": "Słodki • Coś słodkiego, słodycze • Łagodny",
+  "forms": [
+   "dulce",
+   "dulces"
+  ],
+  "explanation": [
+   "Główna myśl: dulce o smaku znaczy słodki, a z rodzajnikiem un dulce to coś słodkiego, na przykład ciastko lub cukierek.",
+   "O głosie, spojrzeniu lub człowieku dulce znaczy łagodny: una voz dulce – łagodny głos.",
+   "Forma jest taka sama w rodzaju męskim i żeńskim: un vino dulce, una naranja dulce."
+  ],
+  "examples": [
+   {
+    "es": "Este melón está muy dulce.",
+    "lv": "Ten melon jest bardzo słodki."
+   },
+   {
+    "es": "Los niños comen demasiados dulces.",
+    "lv": "Dzieci jedzą za dużo słodyczy."
+   },
+   {
+    "es": "Mi abuela tiene una voz muy dulce.",
+    "lv": "Moja babcia ma bardzo łagodny głos."
+   },
+   {
+    "es": "Prefiero el desayuno dulce.",
+    "lv": "Wolę słodkie śniadanie."
+   },
+   {
+    "es": "Después de comer me apetece un dulce.",
+    "lv": "Po jedzeniu mam ochotę na coś słodkiego."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el azúcar",
+    "meaning": "cukier",
+    "example": "¿Quieres azúcar en el café? – Chcesz cukru do kawy?"
+   },
+   {
+    "word": "salado",
+    "meaning": "słony",
+    "example": "La sopa está muy salada. – Zupa jest bardzo słona."
+   },
+   {
+    "word": "suave",
+    "meaning": "miękki; delikatny",
+    "example": "Esta toalla es muy suave. – Ten ręcznik jest bardzo miękki."
+   }
+  ],
+  "tip": [
+   "Przy jedzeniu to słodki, z un lub w liczbie mnogiej los dulces – słodycze, a przy głosie lub charakterze – łagodny.",
+   "El agua dulce to słodka woda, tak samo jak po polsku."
+  ],
+  "important": [
+   "Miękką, delikatną tkaninę lub skórę określa się słowem suave, a nie dulce.",
+   "W rodzaju żeńskim nie dodawaj a: una tarta dulce, a nie „una tarta dulza”."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "dulce",
+      "un dulce"
+     ],
+     "purple": [
+      "słodki",
+      "coś słodkiego"
+     ]
+    },
+    {
+     "blue": [
+      "dulce",
+      "una voz dulce"
+     ],
+     "purple": [
+      "łagodny"
+     ]
+    },
+    {
+     "blue": [
+      "un vino dulce",
+      "una naranja dulce"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "dulce"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "słodki"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "dulces"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "słodyczy"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "dulce"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "łagodny"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "dulce"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "słodkie"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "dulce"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "coś słodkiego"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el azúcar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "cukier"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "salado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "słony"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "suave"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "miękki",
+       "delikatny"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "un",
+      "los dulces"
+     ],
+     "purple": [
+      "słodki",
+      "słodycze",
+      "łagodny"
+     ]
+    },
+    {
+     "blue": [
+      "El agua dulce"
+     ],
+     "purple": [
+      "słodka"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "suave",
+      "dulce"
+     ]
+    },
+    {
+     "blue": [
+      "a",
+      "una tarta dulce"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:589",
+  "level": "A1",
+  "es": "la bolsa",
+  "type": "POLY",
+  "translation": "Torba • Reklamówka, worek • Giełda",
+  "forms": [
+   "bolsa"
+  ],
+  "explanation": [
+   "Główna myśl: bolsa to reklamówka, worek albo zwykła torba, w której coś się nosi.",
+   "Rodzaj podaje się po przyimku de: una bolsa de plástico – foliowa reklamówka, una bolsa de viaje – torba podróżna.",
+   "W wiadomościach finansowych la Bolsa to giełda, na której handluje się akcjami. Często pisze się ją wielką literą."
+  ],
+  "examples": [
+   {
+    "es": "¿Me da una bolsa, por favor?",
+    "lv": "Czy może mi pani dać reklamówkę?"
+   },
+   {
+    "es": "He metido la ropa en una bolsa de viaje.",
+    "lv": "Włożyłem ubrania do torby podróżnej."
+   },
+   {
+    "es": "La Bolsa de Madrid ha bajado hoy.",
+    "lv": "Giełda w Madrycie dziś spadła."
+   },
+   {
+    "es": "La bolsa de basura está llena.",
+    "lv": "Worek na śmieci jest pełny."
+   },
+   {
+    "es": "Lleva la bolsa de deporte al hombro.",
+    "lv": "Niesie na ramieniu torbę sportową."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el bolso",
+    "meaning": "torebka (damska)",
+    "example": "Mi bolso es de piel. – Moja torebka jest ze skóry."
+   },
+   {
+    "word": "el bolsillo",
+    "meaning": "kieszeń",
+    "example": "Llevo las llaves en el bolsillo. – Mam klucze w kieszeni."
+   },
+   {
+    "word": "la mochila",
+    "meaning": "plecak",
+    "example": "La mochila pesa mucho. – Plecak jest bardzo ciężki."
+   }
+  ],
+  "tip": [
+   "W sklepie bolsa to reklamówka, z de viaje lub de deporte – torba, a w wiadomościach o pieniądzach – giełda.",
+   "Zapamiętaj szereg: bolsillo (kieszeń), bolso (torebka damska), bolsa (reklamówka, torba)."
+  ],
+  "important": [
+   "Damska torebka to w Hiszpanii el bolso, a nie la bolsa.",
+   "Jedna litera zmienia rodzaj i znaczenie: el bolso, ale la bolsa."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "bolsa"
+     ],
+     "purple": [
+      "reklamówka",
+      "worek",
+      "torba"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "una bolsa de plástico",
+      "una bolsa de viaje"
+     ],
+     "purple": [
+      "reklamówka",
+      "torba"
+     ]
+    },
+    {
+     "blue": [
+      "la Bolsa"
+     ],
+     "purple": [
+      "giełda"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "bolsa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "reklamówkę"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "bolsa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "torby"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Bolsa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Giełda"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "bolsa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Worek"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "bolsa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "torbę"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el bolso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "torebka"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el bolsillo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kieszeń"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la mochila"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "plecak"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "bolsa",
+      "de viaje",
+      "de deporte"
+     ],
+     "purple": [
+      "reklamówka",
+      "torba",
+      "giełda"
+     ]
+    },
+    {
+     "blue": [
+      "bolsillo",
+      "bolso",
+      "bolsa"
+     ],
+     "purple": [
+      "reklamówka",
+      "torba"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el bolso",
+      "la bolsa"
+     ]
+    },
+    {
+     "blue": [
+      "el bolso",
+      "la bolsa"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:601",
+  "level": "A1",
+  "es": "el aseo",
+  "type": "POLY",
+  "translation": "Toaleta • Higiena osobista",
+  "forms": [
+   "aseo",
+   "aseos"
+  ],
+  "explanation": [
+   "Główna myśl: el aseo to toaleta, zwłaszcza w restauracji, na dworcu lub w szkole.",
+   "El aseo personal to higiena osobista: mycie się, mycie zębów, czesanie.",
+   "Na drzwiach i tabliczkach często zobaczysz liczbę mnogą Aseos."
+  ],
+  "examples": [
+   {
+    "es": "¿Dónde está el aseo, por favor?",
+    "lv": "Przepraszam, gdzie jest toaleta?"
+   },
+   {
+    "es": "El aseo personal es importante.",
+    "lv": "Higiena osobista jest ważna."
+   },
+   {
+    "es": "Los aseos están al fondo a la derecha.",
+    "lv": "Toalety są na końcu po prawej."
+   },
+   {
+    "es": "El jabón es un producto de aseo.",
+    "lv": "Mydło to artykuł higieny osobistej."
+   },
+   {
+    "es": "El piso tiene un baño y un aseo.",
+    "lv": "W mieszkaniu jest łazienka i osobna toaleta."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el baño",
+    "meaning": "łazienka; toaleta",
+    "example": "Voy un momento al baño. – Idę na chwilę do łazienki."
+   },
+   {
+    "word": "el servicio",
+    "meaning": "toaleta; usługa",
+    "example": "¿El servicio, por favor? – Przepraszam, gdzie jest toaleta?"
+   },
+   {
+    "word": "la limpieza",
+    "meaning": "sprzątanie; czystość",
+    "example": "Los sábados hago la limpieza. – W soboty sprzątam."
+   }
+  ],
+  "tip": [
+   "Jeśli ktoś pyta „gdzie?”, to toaleta. Z personal lub productos de to higiena osobista.",
+   "W ogłoszeniach o mieszkaniach un aseo to małe pomieszczenie z sedesem i umywalką, bez wanny."
+  ],
+  "important": [
+   "Sprzątanie domu to la limpieza, a nie el aseo.",
+   "W domu u znajomych pyta się zwykle o el baño. Aseo częściej widać na tabliczkach."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el aseo"
+     ],
+     "purple": [
+      "toaleta"
+     ]
+    },
+    {
+     "blue": [
+      "El aseo personal"
+     ],
+     "purple": [
+      "higiena osobista"
+     ]
+    },
+    {
+     "blue": [
+      "Aseos"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "aseo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "toaleta"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "aseo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Higiena osobista"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "aseos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Toalety"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "aseo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "higieny osobistej"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "aseo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "toaleta"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el baño"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "łazienka",
+       "toaleta"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el servicio"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "toaleta",
+       "usługa"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la limpieza"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sprzątanie",
+       "czystość"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "personal",
+      "productos de"
+     ],
+     "purple": [
+      "toaleta",
+      "higiena osobista"
+     ]
+    },
+    {
+     "blue": [
+      "un aseo"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la limpieza",
+      "el aseo"
+     ]
+    },
+    {
+     "blue": [
+      "el baño",
+      "Aseo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:606",
+  "level": "A1",
+  "es": "la puerta",
+  "type": "POLY",
+  "translation": "Drzwi • Brama, bramka",
+  "forms": [
+   "puerta",
+   "puertas"
+  ],
+  "explanation": [
+   "Główna myśl: puerta to drzwi w domu, pokoju lub samochodzie, ale też duża brama w mieście lub ogrodzie.",
+   "Polskie „drzwi” mają tylko liczbę mnogą, a po hiszpańsku jedne drzwi to liczba pojedyncza: la puerta.",
+   "Na lotnisku la puerta de embarque to bramka, przez którą wchodzi się na pokład."
+  ],
+  "examples": [
+   {
+    "es": "Cierra la puerta, hace frío.",
+    "lv": "Zamknij drzwi, jest zimno."
+   },
+   {
+    "es": "La puerta del jardín es de hierro.",
+    "lv": "Brama ogrodu jest z żelaza."
+   },
+   {
+    "es": "Alguien llama a la puerta.",
+    "lv": "Ktoś puka do drzwi."
+   },
+   {
+    "es": "El vuelo sale por la puerta doce.",
+    "lv": "Odlot jest z bramki numer dwanaście."
+   },
+   {
+    "es": "El coche tiene cinco puertas.",
+    "lv": "Samochód ma pięcioro drzwi."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la ventana",
+    "meaning": "okno",
+    "example": "La ventana da a la calle. – Okno wychodzi na ulicę."
+   },
+   {
+    "word": "la entrada",
+    "meaning": "wejście; bilet",
+    "example": "Nos vemos en la entrada. – Widzimy się przy wejściu."
+   },
+   {
+    "word": "la portería",
+    "meaning": "bramka (piłkarska)",
+    "example": "El balón entró en la portería. – Piłka wpadła do bramki."
+   }
+  ],
+  "tip": [
+   "W domu i w samochodzie to drzwi, w ogrodzie i na starówce – brama, a na lotnisku – bramka.",
+   "La Puerta de Alcalá to słynna brama w Madrycie."
+  ],
+  "important": [
+   "O jednych drzwiach mów w liczbie pojedynczej: La puerta está abierta, a nie „Las puertas están abiertas”.",
+   "Bramka piłkarska z siatką to la portería, a bramkarz – el portero."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "puerta"
+     ],
+     "purple": [
+      "drzwi",
+      "brama"
+     ]
+    },
+    {
+     "blue": [
+      "la puerta"
+     ],
+     "purple": [
+      "drzwi"
+     ]
+    },
+    {
+     "blue": [
+      "la puerta de embarque"
+     ],
+     "purple": [
+      "bramka"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "puerta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "drzwi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "puerta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Brama"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "puerta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "drzwi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "puerta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bramki"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "puertas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "drzwi"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la ventana"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "okno"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la entrada"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "wejście",
+       "bilet"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la portería"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bramka"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "drzwi",
+      "brama",
+      "bramka"
+     ]
+    },
+    {
+     "blue": [
+      "La Puerta de Alcalá"
+     ],
+     "purple": [
+      "brama"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "La puerta está abierta"
+     ],
+     "purple": [
+      "drzwiach"
+     ]
+    },
+    {
+     "blue": [
+      "la portería",
+      "el portero"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:617",
+  "level": "A1",
+  "es": "el padre",
+  "type": "POLY",
+  "translation": "Ojciec • Rodzice • Ksiądz",
+  "forms": [
+   "padre",
+   "padres"
+  ],
+  "explanation": [
+   "Główna myśl: el padre to ojciec, ale liczba mnoga los padres to zwykle rodzice – matka i ojciec razem.",
+   "W kościele padre to ksiądz: el padre Antonio albo w bezpośrednim zwrocie po prostu Padre.",
+   "W rodzinie, zwracając się do ojca, mówi się papá, a mówiąc o nim – mi padre."
+  ],
+  "examples": [
+   {
+    "es": "Mi padre cocina los domingos.",
+    "lv": "W niedziele gotuje mój ojciec."
+   },
+   {
+    "es": "Mis padres viven en el campo.",
+    "lv": "Moi rodzice mieszkają na wsi."
+   },
+   {
+    "es": "El padre Antonio habla con la gente después de misa.",
+    "lv": "Po mszy ksiądz Antonio rozmawia z ludźmi."
+   },
+   {
+    "es": "El padre de Lucía es médico.",
+    "lv": "Ojciec Lucíi jest lekarzem."
+   },
+   {
+    "es": "¿Cómo están tus padres?",
+    "lv": "Jak się mają twoi rodzice?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la madre",
+    "meaning": "matka",
+    "example": "Mi madre se llama Rosa. – Moja matka ma na imię Rosa."
+   },
+   {
+    "word": "el cura",
+    "meaning": "ksiądz",
+    "example": "El cura del pueblo es joven. – Ksiądz w tej wsi jest młody."
+   },
+   {
+    "word": "los parientes",
+    "meaning": "krewni",
+    "example": "Tengo parientes en Alemania. – Mam krewnych w Niemczech."
+   }
+  ],
+  "tip": [
+   "W liczbie pojedynczej z mi, tu, su to ojciec, w liczbie mnogiej – rodzice, a z imieniem (el padre Luis) – ksiądz.",
+   "Tak samo działa liczba mnoga innych nazw krewnych: los abuelos – dziadkowie, los tíos – wujek i ciocia."
+  ],
+  "important": [
+   "Rodzice to los padres, a nie los parientes: parientes to krewni.",
+   "Jedno z rodziców to el padre albo la madre, a o obojgu razem mówi się los padres."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el padre",
+      "los padres"
+     ],
+     "purple": [
+      "ojciec",
+      "rodzice"
+     ]
+    },
+    {
+     "blue": [
+      "padre",
+      "el padre Antonio",
+      "Padre"
+     ],
+     "purple": [
+      "ksiądz"
+     ]
+    },
+    {
+     "blue": [
+      "papá",
+      "mi padre"
+     ],
+     "purple": [
+      "ojca"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "padre"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ojciec"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "padres"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "rodzice"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "padre"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ksiądz"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "padre"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Ojciec"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "padres"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "rodzice"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la madre"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "matka"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el cura"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ksiądz"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "los parientes"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "krewni"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "mi",
+      "tu",
+      "su",
+      "el padre Luis"
+     ],
+     "purple": [
+      "ojciec",
+      "rodzice",
+      "ksiądz"
+     ]
+    },
+    {
+     "blue": [
+      "los abuelos",
+      "los tíos"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "los padres",
+      "los parientes",
+      "parientes"
+     ],
+     "purple": [
+      "Rodzice"
+     ]
+    },
+    {
+     "blue": [
+      "el padre",
+      "la madre",
+      "los padres"
+     ],
+     "purple": [
+      "rodziców"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:623",
+  "level": "A1",
+  "es": "mucho",
+  "type": "POLY",
+  "translation": "Dużo • Bardzo",
+  "forms": [
+   "mucho",
+   "mucha",
+   "muchos",
+   "muchas"
+  ],
+  "explanation": [
+   "Główna myśl: przy rzeczowniku mucho to dużo, ale przy czasownikach takich jak gustar lub querer to bardzo.",
+   "Przed rzeczownikiem słowo się odmienia: mucho pan, mucha agua, muchos libros, muchas casas.",
+   "Przy czasowniku forma się nie zmienia: Trabaja mucho. – Dużo pracuje."
+  ],
+  "examples": [
+   {
+    "es": "Tengo muchos amigos en Valencia.",
+    "lv": "Mam w Walencji dużo przyjaciół."
+   },
+   {
+    "es": "Me gusta mucho esta canción.",
+    "lv": "Bardzo podoba mi się ta piosenka."
+   },
+   {
+    "es": "Mi vecino habla mucho.",
+    "lv": "Mój sąsiad dużo mówi."
+   },
+   {
+    "es": "Hoy hace mucho frío.",
+    "lv": "Dziś jest bardzo zimno."
+   },
+   {
+    "es": "En la nevera hay mucha fruta.",
+    "lv": "W lodówce jest dużo owoców."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "muy",
+    "meaning": "bardzo",
+    "example": "Tu casa es muy bonita. – Twój dom jest bardzo ładny."
+   },
+   {
+    "word": "poco",
+    "meaning": "mało",
+    "example": "Mi hijo come poco. – Mój syn mało je."
+   },
+   {
+    "word": "demasiado",
+    "meaning": "za dużo; zbyt",
+    "example": "Has comprado demasiado pan. – Kupiłeś za dużo chleba."
+   }
+  ],
+  "tip": [
+   "Jeśli po polsku pasuje „dużo”, to zwykle mucho. Jeśli pasuje „bardzo”, sprawdź następne słowo.",
+   "Z hambre, frío, calor, sueño używa się mucho, bo po hiszpańsku to rzeczowniki: Tengo mucha hambre."
+  ],
+  "important": [
+   "Przed przymiotnikiem „bardzo” to muy: muy grande, a nie „mucho grande”.",
+   "„Bardzo dużo” to nie „muy mucho”: mów muchísimo."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "mucho",
+      "gustar",
+      "querer"
+     ],
+     "purple": [
+      "dużo",
+      "bardzo"
+     ]
+    },
+    {
+     "blue": [
+      "mucho pan",
+      "mucha agua",
+      "muchos libros",
+      "muchas casas"
+     ]
+    },
+    {
+     "blue": [
+      "Trabaja mucho."
+     ],
+     "purple": [
+      "Dużo"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "muchos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dużo"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mucho"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Bardzo"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mucho"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dużo"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mucho"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bardzo"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mucha"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dużo"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "muy"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bardzo"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "poco"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "mało"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "demasiado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "za dużo",
+       "zbyt"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "mucho"
+     ],
+     "purple": [
+      "dużo",
+      "bardzo"
+     ]
+    },
+    {
+     "blue": [
+      "hambre",
+      "frío",
+      "calor",
+      "sueño",
+      "mucho",
+      "Tengo mucha hambre."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "muy",
+      "muy grande"
+     ]
+    },
+    {
+     "blue": [
+      "muchísimo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:627",
+  "level": "A1",
+  "es": "cuarto",
+  "type": "POLY",
+  "translation": "Czwarty • Pokój • Ćwierć, kwadrans",
+  "forms": [
+   "cuarto",
+   "cuarta"
+  ],
+  "explanation": [
+   "Główna myśl: cuarto przed rzeczownikiem to czwarty, a el cuarto w domu to pokój.",
+   "Z de to także ćwierć: un cuarto de hora – kwadrans, un cuarto de kilo – ćwierć kilograma.",
+   "W znaczeniu czwarty słowo dopasowuje się do rzeczownika: el cuarto día, la cuarta semana."
+  ],
+  "examples": [
+   {
+    "es": "Hoy es mi cuarto día en Sevilla.",
+    "lv": "Dziś jest mój czwarty dzień w Sewilli."
+   },
+   {
+    "es": "Los juguetes están en el cuarto de los niños.",
+    "lv": "Zabawki są w pokoju dzieci."
+   },
+   {
+    "es": "Póngame un cuarto de kilo de queso.",
+    "lv": "Poproszę ćwierć kilo sera."
+   },
+   {
+    "es": "Es la cuarta vez que llamo.",
+    "lv": "Dzwonię już czwarty raz."
+   },
+   {
+    "es": "Recoge tu cuarto, por favor.",
+    "lv": "Posprzątaj swój pokój, proszę."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "cuatro",
+    "meaning": "cztery",
+    "example": "Somos cuatro en la familia. – W rodzinie jest nas czworo."
+   },
+   {
+    "word": "la habitación",
+    "meaning": "pokój",
+    "example": "La habitación tiene dos camas. – W pokoju są dwa łóżka."
+   },
+   {
+    "word": "el cuarto de baño",
+    "meaning": "łazienka",
+    "example": "El cuarto de baño está ocupado. – Łazienka jest zajęta."
+   }
+  ],
+  "tip": [
+   "Na zegarze y cuarto to kwadrans po pełnej godzinie, a menos cuarto – kwadrans przed nią.",
+   "Z mi lub tu to pokój, z de hora lub de kilo – kwadrans albo ćwierć, a przed rzeczownikiem – czwarty."
+  ],
+  "important": [
+   "Nie myl cuarto (czwarty) z cuatro (cztery): litera r stoi w innym miejscu.",
+   "Pokój w hotelu to zwykle la habitación, a nie el cuarto."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "cuarto",
+      "el cuarto"
+     ],
+     "purple": [
+      "czwarty",
+      "pokój"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "un cuarto de hora",
+      "un cuarto de kilo"
+     ],
+     "purple": [
+      "ćwierć",
+      "kwadrans"
+     ]
+    },
+    {
+     "blue": [
+      "el cuarto día",
+      "la cuarta semana"
+     ],
+     "purple": [
+      "czwarty"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "cuarto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "czwarty"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuarto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pokoju"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuarto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ćwierć"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuarta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "czwarty"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuarto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pokój"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "cuatro"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "cztery"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la habitación"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pokój"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el cuarto de baño"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "łazienka"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "y cuarto",
+      "menos cuarto"
+     ],
+     "purple": [
+      "kwadrans"
+     ]
+    },
+    {
+     "blue": [
+      "mi",
+      "tu",
+      "de hora",
+      "de kilo"
+     ],
+     "purple": [
+      "pokój",
+      "kwadrans",
+      "ćwierć",
+      "czwarty"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "cuarto",
+      "cuatro",
+      "r"
+     ],
+     "purple": [
+      "czwarty"
+     ]
+    },
+    {
+     "blue": [
+      "la habitación",
+      "el cuarto"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:651",
+  "level": "A1",
+  "es": "blanco",
+  "type": "POLY",
+  "translation": "Biały • Cel (tarcza) • Puste miejsce",
+  "forms": [
+   "blanco",
+   "blanca",
+   "blancos"
+  ],
+  "explanation": [
+   "Główna myśl: blanco to kolor biały, ale w strzelaniu el blanco to cel, w który trzeba trafić.",
+   "En blanco znaczy „niewypełniony”: una página en blanco – pusta strona. W formularzu un blanco to puste miejsce.",
+   "Nazwa koloru dopasowuje się do rzeczownika: el perro blanco, la pared blanca, los zapatos blancos."
+  ],
+  "examples": [
+   {
+    "es": "La nieve es blanca.",
+    "lv": "Śnieg jest biały."
+   },
+   {
+    "es": "La flecha dio en el blanco.",
+    "lv": "Strzała trafiła w cel."
+   },
+   {
+    "es": "Deja un blanco entre las dos palabras.",
+    "lv": "Zostaw puste miejsce między tymi dwoma słowami."
+   },
+   {
+    "es": "Mi padre lleva una camisa blanca.",
+    "lv": "Mój ojciec ma na sobie białą koszulę."
+   },
+   {
+    "es": "Ningún disparo alcanzó el blanco.",
+    "lv": "Żaden strzał nie trafił w cel."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "negro",
+    "meaning": "czarny",
+    "example": "Tengo unos zapatos negros. – Mam czarne buty."
+   },
+   {
+    "word": "vacío",
+    "meaning": "pusty",
+    "example": "El vaso está vacío. – Szklanka jest pusta."
+   },
+   {
+    "word": "el objetivo",
+    "meaning": "cel (zamiar)",
+    "example": "Nuestro objetivo es ganar. – Naszym celem jest wygrać."
+   }
+  ],
+  "tip": [
+   "Po rzeczowniku to biały, z dar en el – cel, a z dejar lub en – puste miejsce.",
+   "Quedarse en blanco znaczy mieć nagłą pustkę w głowie, na przykład na egzaminie."
+  ],
+  "important": [
+   "Cel życiowy to el objetivo lub la meta, a nie el blanco.",
+   "Pusta szklanka to un vaso vacío, a nie „un vaso en blanco”."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "blanco",
+      "el blanco"
+     ],
+     "purple": [
+      "biały",
+      "cel"
+     ]
+    },
+    {
+     "blue": [
+      "En blanco",
+      "una página en blanco",
+      "un blanco"
+     ],
+     "purple": [
+      "puste miejsce"
+     ]
+    },
+    {
+     "blue": [
+      "el perro blanco",
+      "la pared blanca",
+      "los zapatos blancos"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "blanca"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "biały"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "blanco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "cel"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "blanco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "puste miejsce"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "blanca"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "białą"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "blanco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "cel"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "negro"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "czarny"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "vacío"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pusty"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el objetivo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "cel"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "dar en el",
+      "dejar",
+      "en"
+     ],
+     "purple": [
+      "biały",
+      "cel",
+      "puste miejsce"
+     ]
+    },
+    {
+     "blue": [
+      "Quedarse en blanco"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el objetivo",
+      "la meta",
+      "el blanco"
+     ]
+    },
+    {
+     "blue": [
+      "un vaso vacío"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:674",
+  "level": "A1",
+  "es": "atrás",
+  "type": "POLY",
+  "translation": "Do tyłu • Z tyłu • Temu",
+  "forms": [
+   "atrás"
+  ],
+  "explanation": [
+   "Główna myśl: atrás wskazuje kierunek do tyłu albo miejsce z tyłu.",
+   "Po określeniu czasu atrás znaczy temu: años atrás – lata temu, días atrás – kilka dni temu.",
+   "To przysłówek, dlatego jego forma się nie zmienia i nie stawia się po nim rzeczownika."
+  ],
+  "examples": [
+   {
+    "es": "Da un paso atrás.",
+    "lv": "Zrób krok do tyłu."
+   },
+   {
+    "es": "Los niños van atrás en el coche.",
+    "lv": "Dzieci jadą z tyłu samochodu."
+   },
+   {
+    "es": "Nos conocimos años atrás.",
+    "lv": "Poznaliśmy się lata temu."
+   },
+   {
+    "es": "No mires atrás.",
+    "lv": "Nie patrz do tyłu."
+   },
+   {
+    "es": "Prefiero sentarme atrás.",
+    "lv": "Wolę siedzieć z tyłu."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "detrás de",
+    "meaning": "za",
+    "example": "El gato está detrás de la puerta. – Kot jest za drzwiami."
+   },
+   {
+    "word": "adelante",
+    "meaning": "naprzód, dalej",
+    "example": "Sigue adelante. – Idź dalej."
+   },
+   {
+    "word": "hace",
+    "meaning": "temu (o czasie)",
+    "example": "Lo compré hace un mes. – Kupiłem to miesiąc temu."
+   }
+  ],
+  "tip": [
+   "Z ruchem (dar un paso, mirar) to do tyłu, z ir sentado lub estar – z tyłu, a po años lub días – temu.",
+   "La marcha atrás to bieg wsteczny w samochodzie."
+  ],
+  "important": [
+   "Jeśli dalej stoi nazwa rzeczy, mów detrás de: detrás de la casa, a nie „atrás de la casa”.",
+   "Wrócić do domu to volver a casa; słowo atrás nie jest tu potrzebne."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "atrás"
+     ],
+     "purple": [
+      "do tyłu",
+      "z tyłu"
+     ]
+    },
+    {
+     "blue": [
+      "atrás",
+      "años atrás",
+      "días atrás"
+     ],
+     "purple": [
+      "temu"
+     ]
+    },
+    {}
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "atrás"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "do tyłu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "atrás"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "z tyłu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "atrás"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "temu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "atrás"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "do tyłu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "atrás"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "z tyłu"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "detrás de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "za"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "adelante"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "naprzód",
+       "dalej"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "hace"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "temu"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "dar un paso",
+      "mirar",
+      "ir sentado",
+      "estar",
+      "años",
+      "días"
+     ],
+     "purple": [
+      "do tyłu",
+      "z tyłu",
+      "temu"
+     ]
+    },
+    {
+     "blue": [
+      "La marcha atrás"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "detrás de",
+      "detrás de la casa"
+     ]
+    },
+    {
+     "blue": [
+      "volver a casa",
+      "atrás"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:702",
+  "level": "A1",
+  "es": "despegar",
+  "type": "POLY",
+  "translation": "Startować • Odklejać",
+  "forms": [
+   "despegar",
+   "despega",
+   "despegó",
+   "despegado"
+  ],
+  "explanation": [
+   "Główna myśl: samolot despega, czyli startuje, a naklejkę lub plaster despegar znaczy odklejać.",
+   "Znaczenie poznasz po tym, czy jest dopełnienie: El avión despega go nie ma, a despegar una foto – ma.",
+   "Jeśli coś odkleja się samo, mówi się despegarse: La etiqueta se despega."
+  ],
+  "examples": [
+   {
+    "es": "El avión despega a las diez.",
+    "lv": "Samolot startuje o dziesiątej."
+   },
+   {
+    "es": "No puedo despegar la etiqueta.",
+    "lv": "Nie mogę odkleić etykiety."
+   },
+   {
+    "es": "El avión despegó con una hora de retraso.",
+    "lv": "Samolot wystartował z godzinnym opóźnieniem."
+   },
+   {
+    "es": "He despegado los carteles de la pared.",
+    "lv": "Odkleiłem plakaty ze ściany."
+   },
+   {
+    "es": "Vimos despegar un helicóptero.",
+    "lv": "Widzieliśmy, jak startuje helikopter."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "aterrizar",
+    "meaning": "lądować",
+    "example": "El avión aterriza en Riga. – Samolot ląduje w Rydze."
+   },
+   {
+    "word": "pegar",
+    "meaning": "przykleić; bić",
+    "example": "Pega el sello en el sobre. – Przyklej znaczek na kopertę."
+   },
+   {
+    "word": "volar",
+    "meaning": "lecieć, latać",
+    "example": "Mañana volamos a Roma. – Jutro lecimy do Rzymu."
+   }
+  ],
+  "tip": [
+   "Pegar to przyklejać, a des- oznacza coś odwrotnego: despegar – odklejać. Samolot też jakby „odkleja się” od ziemi.",
+   "Start samolotu jako rzeczownik to el despegue."
+  ],
+  "important": [
+   "O pasażerach lub godzinie wylotu częściej mówi się salir: Mi vuelo sale a las seis.",
+   "W formie „ja” czasu przeszłego pisze się gu: despegué, a nie „despegé”."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "despega",
+      "despegar"
+     ],
+     "purple": [
+      "startuje",
+      "odklejać"
+     ]
+    },
+    {
+     "blue": [
+      "El avión despega",
+      "despegar una foto"
+     ]
+    },
+    {
+     "blue": [
+      "despegarse",
+      "La etiqueta se despega."
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "despega"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "startuje"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "despegar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "odkleić"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "despegó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "wystartował"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "despegado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Odkleiłem"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "despegar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "startuje"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "aterrizar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lądować"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "pegar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "przykleić",
+       "bić"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "volar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lecieć",
+       "latać"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "Pegar",
+      "des-",
+      "despegar"
+     ],
+     "purple": [
+      "odklejać",
+      "odkleja"
+     ]
+    },
+    {
+     "blue": [
+      "el despegue"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "salir",
+      "Mi vuelo sale a las seis."
+     ]
+    },
+    {
+     "blue": [
+      "gu",
+      "despegué"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:708",
+  "level": "A1",
+  "es": "rellenar",
+  "type": "POLY",
+  "translation": "Nadziewać • Wypełniać",
+  "forms": [
+   "rellenar",
+   "rellena",
+   "relleno",
+   "rellenado",
+   "rellenamos"
+  ],
+  "explanation": [
+   "Główna myśl: rellenar formularz to wypełniać, a paprykę lub kurczaka – nadziewać czymś.",
+   "To, czym się nadziewa, podaje się po de lub con: rellenar los pimientos con arroz – nadziewać paprykę ryżem.",
+   "Czasownik jest regularny: relleno, rellenas, rellena."
+  ],
+  "examples": [
+   {
+    "es": "Tienes que rellenar este formulario.",
+    "lv": "Musisz wypełnić ten formularz."
+   },
+   {
+    "es": "Mi madre rellena los pimientos con carne.",
+    "lv": "Moja mama nadziewa paprykę mięsem."
+   },
+   {
+    "es": "Rellenamos la tarta de crema.",
+    "lv": "Nadziewamy ciasto kremem."
+   },
+   {
+    "es": "¿Has rellenado todos los datos?",
+    "lv": "Wypełniłeś wszystkie dane?"
+   },
+   {
+    "es": "Rellena los espacios con el verbo correcto.",
+    "lv": "Wypełnij luki właściwym czasownikiem."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "llenar",
+    "meaning": "napełniać",
+    "example": "Llena la botella de agua. – Napełnij butelkę wodą."
+   },
+   {
+    "word": "vaciar",
+    "meaning": "opróżniać",
+    "example": "Vacía la papelera. – Opróżnij kosz na papiery."
+   },
+   {
+    "word": "completar",
+    "meaning": "uzupełniać; ukończyć",
+    "example": "Completa las frases. – Uzupełnij zdania."
+   }
+  ],
+  "tip": [
+   "Jeśli dopełnieniem jest formulario, ficha lub datos, to wypełniać, a jeśli potrawa – nadziewać.",
+   "Relleno może być też przymiotnikiem: aceitunas rellenas – nadziewane oliwki."
+  ],
+  "important": [
+   "Napełnić wodą szklankę lub wannę to zwykle llenar, a nie rellenar.",
+   "Pisz podwójne l: rellenar. Nie opuszczaj żadnego l."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "rellenar"
+     ],
+     "purple": [
+      "wypełniać",
+      "nadziewać"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "con",
+      "rellenar los pimientos con arroz"
+     ],
+     "purple": [
+      "nadziewać"
+     ]
+    },
+    {
+     "blue": [
+      "relleno",
+      "rellenas",
+      "rellena"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "rellenar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "wypełnić"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rellena"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nadziewa"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Rellenamos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Nadziewamy"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rellenado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Wypełniłeś"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Rellena"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Wypełnij"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "llenar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "napełniać"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "vaciar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "opróżniać"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "completar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "uzupełniać",
+       "ukończyć"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "formulario",
+      "ficha",
+      "datos"
+     ],
+     "purple": [
+      "wypełniać",
+      "nadziewać"
+     ]
+    },
+    {
+     "blue": [
+      "Relleno",
+      "aceitunas rellenas"
+     ],
+     "purple": [
+      "nadziewane"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "llenar",
+      "rellenar"
+     ]
+    },
+    {
+     "blue": [
+      "l",
+      "rellenar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:709",
+  "level": "A1",
+  "es": "la salida",
+  "type": "POLY",
+  "translation": "Wyjście • Odjazd, odpłynięcie • Dowcipna odzywka",
+  "forms": [
+   "salida",
+   "salidas"
+  ],
+  "explanation": [
+   "Główna myśl: salida to wyjście z budynku, a także odjazd – chwila, gdy pociąg lub autobus rusza w drogę.",
+   "Na dworcu i lotnisku napis Salidas oznacza odjazdy lub odloty.",
+   "W języku potocznym una salida to też dowcipna odzywka – niespodziewana, zabawna odpowiedź: ¡Qué salidas tienes!"
+  ],
+  "examples": [
+   {
+    "es": "La salida está a la izquierda.",
+    "lv": "Wyjście jest po lewej."
+   },
+   {
+    "es": "La salida del autobús es a las siete.",
+    "lv": "Odjazd autobusu jest o siódmej."
+   },
+   {
+    "es": "El abuelo tiene unas salidas muy graciosas.",
+    "lv": "Dziadek miewa bardzo dowcipne odzywki."
+   },
+   {
+    "es": "El cine tiene dos salidas de emergencia.",
+    "lv": "Kino ma dwa wyjścia awaryjne."
+   },
+   {
+    "es": "Han retrasado la salida del barco.",
+    "lv": "Opóźniono odpłynięcie statku."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la entrada",
+    "meaning": "wejście; bilet",
+    "example": "La entrada es gratis. – Wejście jest bezpłatne."
+   },
+   {
+    "word": "la llegada",
+    "meaning": "przyjazd",
+    "example": "La llegada del tren es a las tres. – Przyjazd pociągu jest o trzeciej."
+   },
+   {
+    "word": "salir",
+    "meaning": "wychodzić; wyjeżdżać",
+    "example": "Salgo de casa a las ocho. – Wychodzę z domu o ósmej."
+   }
+  ],
+  "tip": [
+   "Na drzwiach to wyjście, przy pociągu, autobusie lub statku – odjazd albo odpłynięcie, a z tener i graciosa – dowcipna odzywka.",
+   "Una calle sin salida to ślepa uliczka, dosłownie „ulica bez wyjścia”."
+  ],
+  "important": [
+   "Nie myl wyjścia z el éxito: to słowo znaczy „sukces”, choć przypomina angielskie słowo na wyjście.",
+   "Wschód słońca to la salida del sol; nie ma tu ani drzwi, ani pociągu."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "salida"
+     ],
+     "purple": [
+      "wyjście",
+      "odjazd"
+     ]
+    },
+    {
+     "blue": [
+      "Salidas"
+     ],
+     "purple": [
+      "odjazdy"
+     ]
+    },
+    {
+     "blue": [
+      "una salida",
+      "¡Qué salidas tienes!"
+     ],
+     "purple": [
+      "dowcipna odzywka"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "salida"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Wyjście"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "salida"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Odjazd"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "salidas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dowcipne odzywki"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "salidas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "wyjścia"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "salida"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "odpłynięcie"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la entrada"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "wejście",
+       "bilet"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la llegada"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "przyjazd"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "salir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "wychodzić",
+       "wyjeżdżać"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "tener",
+      "graciosa"
+     ],
+     "purple": [
+      "wyjście",
+      "odjazd",
+      "odpłynięcie",
+      "dowcipna odzywka"
+     ]
+    },
+    {
+     "blue": [
+      "Una calle sin salida"
+     ],
+     "purple": [
+      "wyjścia"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el éxito"
+     ],
+     "purple": [
+      "wyjścia"
+     ]
+    },
+    {
+     "blue": [
+      "la salida del sol"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:731",
+  "level": "A1",
+  "es": "la disculpa",
+  "type": "POLY",
+  "translation": "Przeprosiny • Wymówka",
+  "forms": [
+   "disculpa",
+   "disculpas"
+  ],
+  "explanation": [
+   "Główna myśl: disculpa to przeprosiny, gdy ktoś mówi „przepraszam”, ale też wymówka, gdy ktoś szuka powodu, żeby czegoś nie zrobić.",
+   "Przepraszać to pedir disculpas, a słowo w tym wyrażeniu stoi w liczbie mnogiej.",
+   "Wymówce często towarzyszy poner lub buscar: Siempre pone disculpas. – Zawsze ma jakąś wymówkę."
+  ],
+  "examples": [
+   {
+    "es": "Te debo una disculpa.",
+    "lv": "Jestem ci winien przeprosiny."
+   },
+   {
+    "es": "Eso no es una disculpa, siempre llegas tarde.",
+    "lv": "To żadna wymówka, zawsze się spóźniasz."
+   },
+   {
+    "es": "El director nos pidió disculpas.",
+    "lv": "Dyrektor nas przeprosił."
+   },
+   {
+    "es": "No busques más disculpas y ven.",
+    "lv": "Nie szukaj już wymówek i chodź."
+   },
+   {
+    "es": "Acepto tus disculpas.",
+    "lv": "Przyjmuję twoje przeprosiny."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la excusa",
+    "meaning": "wymówka",
+    "example": "Tiene una excusa para todo. – Na wszystko ma wymówkę."
+   },
+   {
+    "word": "el perdón",
+    "meaning": "przebaczenie",
+    "example": "Te pido perdón. – Proszę cię o przebaczenie."
+   },
+   {
+    "word": "la culpa",
+    "meaning": "wina",
+    "example": "No es culpa tuya. – To nie twoja wina."
+   }
+  ],
+  "tip": [
+   "Z pedir i aceptar to przeprosiny, a z buscar i poner – wymówka.",
+   "Zwrot Disculpa znaczy „przepraszam”: Disculpa, ¿tienes hora? Do osoby, z którą jesteś na pan lub pani, mów Disculpe."
+  ],
+  "important": [
+   "„Przeprosić” to pedir disculpas, a nie „hacer disculpas”.",
+   "Nie myl la disculpa z la culpa: pierwsze to przeprosiny, drugie – wina."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "disculpa"
+     ],
+     "purple": [
+      "przeprosiny",
+      "wymówka"
+     ]
+    },
+    {
+     "blue": [
+      "pedir disculpas"
+     ]
+    },
+    {
+     "blue": [
+      "poner",
+      "buscar",
+      "Siempre pone disculpas."
+     ],
+     "purple": [
+      "Wymówce",
+      "wymówkę"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "disculpa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "przeprosiny"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "disculpa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "wymówka"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "disculpas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "przeprosił"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "disculpas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "wymówek"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "disculpas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "przeprosiny"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la excusa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "wymówka"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el perdón"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "przebaczenie"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la culpa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "wina"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "pedir",
+      "aceptar",
+      "buscar",
+      "poner"
+     ],
+     "purple": [
+      "przeprosiny",
+      "wymówka"
+     ]
+    },
+    {
+     "blue": [
+      "Disculpa",
+      "Disculpa, ¿tienes hora?",
+      "Disculpe"
+     ],
+     "purple": [
+      "przepraszam"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "pedir disculpas"
+     ]
+    },
+    {
+     "blue": [
+      "la disculpa",
+      "la culpa"
+     ],
+     "purple": [
+      "przeprosiny"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:748",
+  "level": "A1",
+  "es": "la afición",
+  "type": "POLY",
+  "translation": "Hobby • Zamiłowanie • Kibice",
+  "forms": [
+   "afición",
+   "aficiones"
+  ],
+  "explanation": [
+   "Główna myśl: afición to hobby na wolny czas, a także zamiłowanie do czegoś: la afición a la lectura.",
+   "W sporcie la afición to wszyscy kibice drużyny razem.",
+   "W liczbie mnogiej znak akcentu znika: la afición, las aficiones."
+  ],
+  "examples": [
+   {
+    "es": "Mi afición es la fotografía.",
+    "lv": "Moje hobby to fotografia."
+   },
+   {
+    "es": "La afición canta en el estadio.",
+    "lv": "Kibice śpiewają na stadionie."
+   },
+   {
+    "es": "Su afición a la música viene de su madre.",
+    "lv": "Zamiłowanie do muzyki ma po matce."
+   },
+   {
+    "es": "¿Qué aficiones tienes?",
+    "lv": "Jakie masz hobby?"
+   },
+   {
+    "es": "El equipo da las gracias a su afición.",
+    "lv": "Drużyna dziękuje swoim kibicom."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el aficionado",
+    "meaning": "kibic; amator",
+    "example": "Los aficionados llenan el estadio. – Kibice wypełniają stadion."
+   },
+   {
+    "word": "el pasatiempo",
+    "meaning": "rozrywka",
+    "example": "Leer es un buen pasatiempo. – Czytanie to dobra rozrywka."
+   },
+   {
+    "word": "la ficción",
+    "meaning": "literatura piękna; fikcja",
+    "example": "Me gusta leer ficción. – Lubię czytać literaturę piękną."
+   }
+  ],
+  "tip": [
+   "Z mi lub tus to zwykle hobby, z a po rzeczowniku – zamiłowanie, a przy stadionie lub drużynie – kibice.",
+   "Zapamiętaj związek: we wszystkich znaczeniach ktoś coś bardzo lubi."
+  ],
+  "important": [
+   "Polskie „kibice” to liczba mnoga, a la afición – pojedyncza: La afición canta, a nie „cantan”.",
+   "O jednym kibicu mów un aficionado, a nie „una afición”."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "afición",
+      "la afición a la lectura"
+     ],
+     "purple": [
+      "hobby",
+      "zamiłowanie"
+     ]
+    },
+    {
+     "blue": [
+      "la afición"
+     ],
+     "purple": [
+      "kibice"
+     ]
+    },
+    {
+     "blue": [
+      "la afición",
+      "las aficiones"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "afición"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hobby"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "afición"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kibice"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "afición"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Zamiłowanie"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "aficiones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hobby"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "afición"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kibicom"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el aficionado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kibic",
+       "amator"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el pasatiempo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "rozrywka"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la ficción"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "literatura piękna",
+       "fikcja"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "mi",
+      "tus",
+      "a"
+     ],
+     "purple": [
+      "hobby",
+      "zamiłowanie",
+      "kibice"
+     ]
+    },
+    {}
+   ],
+   "important": [
+    {
+     "blue": [
+      "la afición",
+      "La afición canta"
+     ],
+     "purple": [
+      "kibice"
+     ]
+    },
+    {
+     "blue": [
+      "un aficionado"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:753",
+  "level": "A1",
+  "es": "menos",
+  "type": "POLY",
+  "translation": "Mniej • Minus • Oprócz",
+  "forms": [
+   "menos"
+  ],
+  "explanation": [
+   "Główna myśl: menos to mniej – przeciwieństwo słowa más.",
+   "W matematyce i przy temperaturze to minus: diez menos dos. Na zegarze pokazuje, ile brakuje do pełnej godziny: las tres menos diez.",
+   "Po todos lub todo to często oprócz: todos menos Juan – wszyscy oprócz Juana."
+  ],
+  "examples": [
+   {
+    "es": "Este año gano menos dinero.",
+    "lv": "W tym roku zarabiam mniej pieniędzy."
+   },
+   {
+    "es": "Ocho menos tres son cinco.",
+    "lv": "Osiem minus trzy to pięć."
+   },
+   {
+    "es": "Me gusta toda la fruta menos el plátano.",
+    "lv": "Lubię wszystkie owoce oprócz bananów."
+   },
+   {
+    "es": "Abrimos todos los días menos el lunes.",
+    "lv": "Mamy otwarte codziennie oprócz poniedziałku."
+   },
+   {
+    "es": "Tienes que trabajar menos.",
+    "lv": "Musisz mniej pracować."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "más",
+    "meaning": "więcej; plus",
+    "example": "Quiero más pan. – Chcę więcej chleba."
+   },
+   {
+    "word": "excepto",
+    "meaning": "oprócz, z wyjątkiem",
+    "example": "Vinieron todos excepto Marta. – Przyszli wszyscy oprócz Marty."
+   },
+   {
+    "word": "sin",
+    "meaning": "bez",
+    "example": "Un café sin azúcar, por favor. – Poproszę kawę bez cukru."
+   }
+  ],
+  "tip": [
+   "Między dwiema liczbami to minus, po todo – oprócz, a poza tym zwykle mniej.",
+   "Naucz się por lo menos i al menos: oba znaczą „przynajmniej”. Menos mal to „na szczęście”."
+  ],
+  "important": [
+   "W porównaniach mów menos… que: Tengo menos tiempo que tú. Przed liczbą stawia się de: menos de diez euros.",
+   "Forma się nie zmienia: menos horas, menos agua, a nie „menas horas”."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "menos",
+      "más"
+     ],
+     "purple": [
+      "mniej"
+     ]
+    },
+    {
+     "blue": [
+      "diez menos dos",
+      "las tres menos diez"
+     ],
+     "purple": [
+      "minus"
+     ]
+    },
+    {
+     "blue": [
+      "todos",
+      "todo",
+      "todos menos Juan"
+     ],
+     "purple": [
+      "oprócz"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "menos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mniej"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "menos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "minus"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "menos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "oprócz"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "menos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "oprócz"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "menos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mniej"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "más"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "więcej",
+       "plus"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "excepto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "oprócz",
+       "z wyjątkiem"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "sin"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bez"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "todo"
+     ],
+     "purple": [
+      "minus",
+      "oprócz",
+      "mniej"
+     ]
+    },
+    {
+     "blue": [
+      "por lo menos",
+      "al menos",
+      "Menos mal"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "menos… que",
+      "Tengo menos tiempo que tú.",
+      "de",
+      "menos de diez euros"
+     ]
+    },
+    {
+     "blue": [
+      "menos horas",
+      "menos agua"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:765",
+  "level": "A1",
+  "es": "la prueba",
+  "type": "POLY",
+  "translation": "Test • Dowód • Zawody",
+  "forms": [
+   "prueba",
+   "pruebas"
+  ],
+  "explanation": [
+   "Główna myśl: prueba to test lub sprawdzian, który pokazuje, czy coś jest dobre albo prawidłowe.",
+   "Na policji i w sądzie prueba to dowód: No hay pruebas. – Nie ma dowodów.",
+   "W sporcie una prueba to zawody w jednej konkurencji: la prueba de cien metros."
+  ],
+  "examples": [
+   {
+    "es": "Mañana tenemos una prueba de vocabulario.",
+    "lv": "Jutro mamy test ze słówek."
+   },
+   {
+    "es": "La policía tiene una prueba importante.",
+    "lv": "Policja ma ważny dowód."
+   },
+   {
+    "es": "Ganó la prueba de natación.",
+    "lv": "Wygrała zawody pływackie."
+   },
+   {
+    "es": "El médico me ha hecho una prueba de alergia.",
+    "lv": "Lekarz zrobił mi test na alergię."
+   },
+   {
+    "es": "Sin pruebas nadie te va a creer.",
+    "lv": "Bez dowodów nikt ci nie uwierzy."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el examen",
+    "meaning": "egzamin",
+    "example": "El examen de matemáticas es el jueves. – Egzamin z matematyki jest w czwartek."
+   },
+   {
+    "word": "la competición",
+    "meaning": "zawody",
+    "example": "Participo en una competición de baile. – Biorę udział w zawodach tanecznych."
+   },
+   {
+    "word": "probar",
+    "meaning": "próbować, kosztować",
+    "example": "¿Quieres probar la sopa? – Chcesz spróbować zupy?"
+   }
+  ],
+  "tip": [
+   "W szkole i u lekarza to test, na policji i w sądzie – dowód, a na stadionie – zawody.",
+   "A prueba de agua znaczy „wodoodporny”."
+  ],
+  "important": [
+   "Duży, ważny egzamin to el examen. Una prueba to często mniejszy sprawdzian.",
+   "Forma prueba może też pochodzić od czasownika probar: Prueba esta tarta. – Spróbuj tego ciasta!"
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "prueba"
+     ],
+     "purple": [
+      "test"
+     ]
+    },
+    {
+     "blue": [
+      "prueba",
+      "No hay pruebas."
+     ],
+     "purple": [
+      "dowód",
+      "dowodów"
+     ]
+    },
+    {
+     "blue": [
+      "una prueba",
+      "la prueba de cien metros"
+     ],
+     "purple": [
+      "zawody"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "prueba"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "test"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "prueba"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dowód"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "prueba"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zawody"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "prueba"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "test"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pruebas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dowodów"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el examen"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "egzamin"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la competición"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "zawody"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "probar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "próbować",
+       "kosztować"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "test",
+      "dowód",
+      "zawody"
+     ]
+    },
+    {
+     "blue": [
+      "A prueba de agua"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el examen",
+      "Una prueba"
+     ]
+    },
+    {
+     "blue": [
+      "prueba",
+      "probar",
+      "Prueba esta tarta."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:775",
+  "level": "A1",
+  "es": "el piso",
+  "type": "POLY",
+  "translation": "Mieszkanie • Piętro • Podłoga",
+  "forms": [
+   "piso",
+   "pisos"
+  ],
+  "explanation": [
+   "Główna myśl: w Hiszpanii piso to najczęściej mieszkanie, ale z liczebnikiem porządkowym to piętro: el tercer piso.",
+   "Rzadziej piso to podłoga lub nawierzchnia, po której się chodzi: el piso mojado – mokra podłoga.",
+   "Compartir piso znaczy wynajmować mieszkanie razem z innymi."
+  ],
+  "examples": [
+   {
+    "es": "Hemos alquilado un piso en el centro.",
+    "lv": "Wynajęliśmy mieszkanie w centrum."
+   },
+   {
+    "es": "Mi despacho está en el último piso.",
+    "lv": "Mój gabinet jest na ostatnim piętrze."
+   },
+   {
+    "es": "Cuidado, el piso está mojado.",
+    "lv": "Uwaga, podłoga jest mokra."
+   },
+   {
+    "es": "El edificio tiene seis pisos.",
+    "lv": "Budynek ma sześć pięter."
+   },
+   {
+    "es": "Buscan un piso con dos habitaciones.",
+    "lv": "Szukają mieszkania z dwoma pokojami."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el suelo",
+    "meaning": "podłoga; ziemia",
+    "example": "El vaso se cayó al suelo. – Szklanka spadła na podłogę."
+   },
+   {
+    "word": "la planta",
+    "meaning": "piętro; roślina",
+    "example": "La cafetería está en la planta baja. – Kawiarnia jest na parterze."
+   },
+   {
+    "word": "la casa",
+    "meaning": "dom",
+    "example": "Tienen una casa con jardín. – Mają dom z ogrodem."
+   }
+  ],
+  "tip": [
+   "Z alquilar, comprar lub compartir to mieszkanie, z primer, segundo lub último – piętro, a z mojado – podłoga.",
+   "W adresie najpierw pisze się piętro, a potem mieszkanie: 3.º B znaczy tercer piso, mieszkanie B."
+  ],
+  "important": [
+   "Podłogę w domu w Hiszpanii nazywa się zwykle el suelo, a nie el piso.",
+   "El primer piso jest zwykle nad la planta baja (parterem), czyli to pierwsze piętro, tak samo jak w Polsce."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "piso",
+      "el tercer piso"
+     ],
+     "purple": [
+      "mieszkanie",
+      "piętro"
+     ]
+    },
+    {
+     "blue": [
+      "piso",
+      "el piso mojado"
+     ],
+     "purple": [
+      "podłoga"
+     ]
+    },
+    {
+     "blue": [
+      "Compartir piso"
+     ],
+     "purple": [
+      "mieszkanie"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "piso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mieszkanie"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "piso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "piętrze"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "piso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "podłoga"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pisos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pięter"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "piso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mieszkania"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el suelo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "podłoga",
+       "ziemia"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la planta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "piętro",
+       "roślina"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la casa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "dom"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "alquilar",
+      "comprar",
+      "compartir",
+      "primer",
+      "segundo",
+      "último",
+      "mojado"
+     ],
+     "purple": [
+      "mieszkanie",
+      "piętro",
+      "podłoga"
+     ]
+    },
+    {
+     "blue": [
+      "3.º B",
+      "tercer piso"
+     ],
+     "purple": [
+      "piętro",
+      "mieszkanie"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el suelo",
+      "el piso"
+     ]
+    },
+    {
+     "blue": [
+      "El primer piso",
+      "la planta baja"
+     ],
+     "purple": [
+      "piętro"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:779",
+  "level": "A1",
+  "es": "el periódico",
+  "type": "POLY",
+  "translation": "Gazeta • Okresowy",
+  "forms": [
+   "periódico",
+   "periódica",
+   "periódicos",
+   "periódicas"
+  ],
+  "explanation": [
+   "Główna myśl: el periódico to gazeta, ale po rzeczowniku periódico to okresowy – taki, który regularnie się powtarza.",
+   "Przymiotnik dopasowuje się do rzeczownika: un control periódico, una revisión periódica.",
+   "W chemii la tabla periódica to układ okresowy."
+  ],
+  "examples": [
+   {
+    "es": "Mi abuelo compra el periódico cada mañana.",
+    "lv": "Mój dziadek codziennie rano kupuje gazetę."
+   },
+   {
+    "es": "El coche necesita una revisión periódica.",
+    "lv": "Samochód wymaga okresowego przeglądu."
+   },
+   {
+    "es": "He leído la noticia en el periódico.",
+    "lv": "Przeczytałem tę wiadomość w gazecie."
+   },
+   {
+    "es": "Los periódicos hablan de las elecciones.",
+    "lv": "Gazety piszą o wyborach."
+   },
+   {
+    "es": "Hacemos reuniones periódicas.",
+    "lv": "Organizujemy okresowe zebrania."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la revista",
+    "meaning": "czasopismo",
+    "example": "Leo una revista de moda. – Czytam czasopismo o modzie."
+   },
+   {
+    "word": "el periodista",
+    "meaning": "dziennikarz",
+    "example": "La periodista hace muchas preguntas. – Dziennikarka zadaje dużo pytań."
+   },
+   {
+    "word": "las noticias",
+    "meaning": "wiadomości",
+    "example": "Vemos las noticias a las nueve. – O dziewiątej oglądamy wiadomości."
+   }
+  ],
+  "tip": [
+   "Z leer lub comprar to gazeta, a po innym rzeczowniku – okresowy.",
+   "Gazetę, która wychodzi codziennie, nazywa się też el diario."
+  ],
+  "important": [
+   "Czasopismo to la revista, a nie el periódico.",
+   "Mów Lo pone en el periódico – tak jest napisane w gazecie: potrzebny jest przyimek en."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el periódico",
+      "periódico"
+     ],
+     "purple": [
+      "gazeta",
+      "okresowy"
+     ]
+    },
+    {
+     "blue": [
+      "un control periódico",
+      "una revisión periódica"
+     ]
+    },
+    {
+     "blue": [
+      "la tabla periódica"
+     ],
+     "purple": [
+      "okresowy"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "periódico"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gazetę"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "periódica"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "okresowego"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "periódico"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gazecie"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "periódicos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Gazety"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "periódicas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "okresowe"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la revista"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "czasopismo"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el periodista"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "dziennikarz"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "las noticias"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "wiadomości"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "leer",
+      "comprar"
+     ],
+     "purple": [
+      "gazeta",
+      "okresowy"
+     ]
+    },
+    {
+     "blue": [
+      "el diario"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la revista",
+      "el periódico"
+     ]
+    },
+    {
+     "blue": [
+      "Lo pone en el periódico",
+      "en"
+     ],
+     "purple": [
+      "gazecie"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1",
+  "level": "A2",
+  "es": "la aventura",
+  "type": "POLY",
+  "translation": "Przygoda • Romans",
+  "forms": [
+   "aventura",
+   "aventuras"
+  ],
+  "explanation": [
+   "Główna myśl: aventura to przygoda – coś ekscytującego i niezwykłego, ale między dwojgiem ludzi może to być romans.",
+   "O romansie mówi się zwykle tener una aventura con: Tuvo una aventura con un compañero.",
+   "W liczbie mnogiej to prawie zawsze przygody: una película de aventuras."
+  ],
+  "examples": [
+   {
+    "es": "El viaje fue una aventura.",
+    "lv": "Podróż była prawdziwą przygodą."
+   },
+   {
+    "es": "Su marido tuvo una aventura con otra mujer.",
+    "lv": "Jej mąż miał romans z inną kobietą."
+   },
+   {
+    "es": "Me gustan los libros de aventuras.",
+    "lv": "Lubię książki przygodowe."
+   },
+   {
+    "es": "Cuéntame tus aventuras en África.",
+    "lv": "Opowiedz mi o swoich przygodach w Afryce."
+   },
+   {
+    "es": "Fue solo una aventura de verano.",
+    "lv": "To był tylko wakacyjny romans."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la experiencia",
+    "meaning": "doświadczenie",
+    "example": "Tengo experiencia con niños. – Mam doświadczenie w pracy z dziećmi."
+   },
+   {
+    "word": "el viaje",
+    "meaning": "podróż",
+    "example": "El viaje a Perú fue largo. – Podróż do Peru była długa."
+   },
+   {
+    "word": "el riesgo",
+    "meaning": "ryzyko",
+    "example": "No quiero correr riesgos. – Nie chcę ryzykować."
+   }
+  ],
+  "tip": [
+   "Z viaje, libro lub película to przygoda, a z tener i con przed nazwą osoby – romans.",
+   "Człowiek, który lubi przygody, to aventurero lub aventurera."
+  ],
+  "important": [
+   "Zdanie Tuvo una aventura con Ana zwykle oznacza romans, a nie wspólną podróż.",
+   "Poważny, długi związek to una relación, a nie una aventura."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "aventura"
+     ],
+     "purple": [
+      "przygoda",
+      "romans"
+     ]
+    },
+    {
+     "blue": [
+      "tener una aventura con",
+      "Tuvo una aventura con un compañero."
+     ],
+     "purple": [
+      "romansie"
+     ]
+    },
+    {
+     "blue": [
+      "una película de aventuras"
+     ],
+     "purple": [
+      "przygody"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "aventura"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "przygodą"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "aventura"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "romans"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "aventuras"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "przygodowe"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "aventuras"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "przygodach"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "aventura"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "romans"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la experiencia"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "doświadczenie"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el viaje"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "podróż"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el riesgo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ryzyko"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "viaje",
+      "libro",
+      "película",
+      "tener",
+      "con"
+     ],
+     "purple": [
+      "przygoda",
+      "romans"
+     ]
+    },
+    {
+     "blue": [
+      "aventurero",
+      "aventurera"
+     ],
+     "purple": [
+      "przygody"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Tuvo una aventura con Ana"
+     ],
+     "purple": [
+      "romans"
+     ]
+    },
+    {
+     "blue": [
+      "una relación",
+      "una aventura"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:33",
+  "level": "A2",
+  "es": "general",
+  "type": "POLY",
+  "translation": "Ogólny, generalny • Generał",
+  "forms": [
+   "general",
+   "generales"
+  ],
+  "explanation": [
+   "Główna myśl: general po rzeczowniku to ogólny, czyli dotyczący wszystkich lub wszystkiego, ale el general w wojsku to generał.",
+   "Przymiotnik ma taką samą formę w rodzaju męskim i żeńskim: un problema general, una regla general.",
+   "En general znaczy „na ogół, zwykle”."
+  ],
+  "examples": [
+   {
+    "es": "Mañana hay una huelga general.",
+    "lv": "Jutro jest strajk generalny."
+   },
+   {
+    "es": "El general habla con los soldados.",
+    "lv": "Generał rozmawia z żołnierzami."
+   },
+   {
+    "es": "Es una pregunta de cultura general.",
+    "lv": "To pytanie z wiedzy ogólnej."
+   },
+   {
+    "es": "Las normas generales están en la primera página.",
+    "lv": "Zasady ogólne są na pierwszej stronie."
+   },
+   {
+    "es": "Su abuelo fue general.",
+    "lv": "Jej dziadek był generałem."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "común",
+    "meaning": "wspólny; zwykły",
+    "example": "Tenemos un amigo común. – Mamy wspólnego przyjaciela."
+   },
+   {
+    "word": "normalmente",
+    "meaning": "zwykle",
+    "example": "Normalmente ceno en casa. – Zwykle jem kolację w domu."
+   },
+   {
+    "word": "el soldado",
+    "meaning": "żołnierz",
+    "example": "El soldado vuelve a casa. – Żołnierz wraca do domu."
+   }
+  ],
+  "tip": [
+   "Z el lub un i bez innego rzeczownika to generał, a po rzeczowniku – ogólny lub generalny.",
+   "La medicina general to medycyna ogólna, ale lekarza rodzinnego w Hiszpanii nazywa się zwykle el médico de cabecera lub el médico de familia."
+  ],
+  "important": [
+   "W rodzaju żeńskim nie dodawaj a: una idea general, a nie „una idea generala”.",
+   "Na początku zdania „na ogół” to en general, a nie samo general."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "general",
+      "el general"
+     ],
+     "purple": [
+      "ogólny",
+      "generał"
+     ]
+    },
+    {
+     "blue": [
+      "un problema general",
+      "una regla general"
+     ]
+    },
+    {
+     "blue": [
+      "En general"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "general"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "generalny"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "general"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Generał"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "general"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ogólnej"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "generales"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ogólne"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "general"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "generałem"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "común"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "wspólny",
+       "zwykły"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "normalmente"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "zwykle"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el soldado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "żołnierz"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "el",
+      "un"
+     ],
+     "purple": [
+      "generał",
+      "ogólny",
+      "generalny"
+     ]
+    },
+    {
+     "blue": [
+      "La medicina general",
+      "el médico de cabecera",
+      "el médico de familia"
+     ],
+     "purple": [
+      "ogólna"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "a",
+      "una idea general"
+     ]
+    },
+    {
+     "blue": [
+      "en general",
+      "general"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:43",
+  "level": "A2",
+  "es": "el ataque",
+  "type": "POLY",
+  "translation": "Atak (natarcie) • Napad, atak (choroby)",
+  "forms": [
+   "ataque",
+   "ataques"
+  ],
+  "explanation": [
+   "Główna myśl: ataque to atak na wojnie, w sporcie lub w kłótni, a w medycynie to napad lub atak choroby.",
+   "Rodzaj napadu podaje się po przyimku de: un ataque de tos – napad kaszlu, un ataque de pánico – atak paniki.",
+   "Un ataque al corazón to zawał, dosłownie atak serca."
+  ],
+  "examples": [
+   {
+    "es": "El ataque empezó de noche.",
+    "lv": "Atak zaczął się w nocy."
+   },
+   {
+    "es": "Le dio un ataque de tos en el teatro.",
+    "lv": "W teatrze dostał napadu kaszlu."
+   },
+   {
+    "es": "El equipo tiene un buen ataque.",
+    "lv": "Drużyna ma dobry atak."
+   },
+   {
+    "es": "Tuvo un ataque de pánico en el avión.",
+    "lv": "W samolocie miała atak paniki."
+   },
+   {
+    "es": "Los ataques de los perros son raros.",
+    "lv": "Ataki psów są rzadkie."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la defensa",
+    "meaning": "obrona",
+    "example": "La defensa del equipo es débil. – Obrona drużyny jest słaba."
+   },
+   {
+    "word": "atacar",
+    "meaning": "atakować",
+    "example": "El perro ataca al ladrón. – Pies atakuje złodzieja."
+   },
+   {
+    "word": "el infarto",
+    "meaning": "zawał",
+    "example": "Mi vecino ha tenido un infarto. – Mój sąsiad miał zawał."
+   }
+  ],
+  "tip": [
+   "Jeśli po ataque de stoi objaw lub uczucie (tos, risa, nervios), to napad, a jeśli mowa o żołnierzach lub przeciwniku – atak w sensie natarcia.",
+   "Un ataque de risa to napad śmiechu."
+  ],
+  "important": [
+   "Rzeczownik jest rodzaju męskiego: el ataque, a nie „la ataque”.",
+   "„Dostałem napadu” to me dio un ataque lub tuve un ataque, a nie „hice un ataque”."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "ataque"
+     ],
+     "purple": [
+      "atak",
+      "napad"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "un ataque de tos",
+      "un ataque de pánico"
+     ],
+     "purple": [
+      "napadu",
+      "napad",
+      "atak"
+     ]
+    },
+    {
+     "blue": [
+      "Un ataque al corazón"
+     ],
+     "purple": [
+      "atak"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "ataque"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Atak"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ataque"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "napadu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ataque"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "atak"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ataque"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "atak"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ataques"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Ataki"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la defensa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "obrona"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "atacar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "atakować"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el infarto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "zawał"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "ataque de",
+      "tos",
+      "risa",
+      "nervios"
+     ],
+     "purple": [
+      "napad",
+      "atak"
+     ]
+    },
+    {
+     "blue": [
+      "Un ataque de risa"
+     ],
+     "purple": [
+      "napad"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el ataque"
+     ]
+    },
+    {
+     "blue": [
+      "me dio un ataque",
+      "tuve un ataque"
+     ],
+     "purple": [
+      "napadu"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:66",
+  "level": "A2",
+  "es": "subrayar",
+  "type": "POLY",
+  "translation": "Podkreślać (linią) • Podkreślać (w wypowiedzi)",
+  "forms": [
+   "subrayar",
+   "subraya",
+   "subrayo",
+   "subrayó",
+   "subrayado"
+  ],
+  "explanation": [
+   "Główna myśl: subrayar to podkreślać linią słowo w tekście, a w mowie – podkreślać coś ważnego.",
+   "Gdy ktoś podkreśla coś w wypowiedzi, dalej często stoi que lub la importancia de: Subrayó que era urgente.",
+   "Czasownik jest regularny: subrayo, subrayas, subraya."
+  ],
+  "examples": [
+   {
+    "es": "Subraya los verbos con rojo.",
+    "lv": "Podkreśl czasowniki na czerwono."
+   },
+   {
+    "es": "La directora subrayó la importancia del proyecto.",
+    "lv": "Dyrektorka podkreśliła znaczenie projektu."
+   },
+   {
+    "es": "Siempre subrayo las palabras nuevas.",
+    "lv": "Zawsze podkreślam nowe słowa."
+   },
+   {
+    "es": "Quiero subrayar que el curso es gratis.",
+    "lv": "Chcę podkreślić, że kurs jest bezpłatny."
+   },
+   {
+    "es": "He subrayado tu nombre en la lista.",
+    "lv": "Podkreśliłem twoje imię na liście."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "destacar",
+    "meaning": "uwydatniać; wyróżniać się",
+    "example": "El autor destaca este problema. – Autor uwydatnia ten problem."
+   },
+   {
+    "word": "tachar",
+    "meaning": "skreślać",
+    "example": "Tacha la respuesta incorrecta. – Skreśl błędną odpowiedź."
+   },
+   {
+    "word": "la raya",
+    "meaning": "kreska; linia",
+    "example": "Dibuja una raya recta. – Narysuj prostą kreskę."
+   }
+  ],
+  "tip": [
+   "W tym słowie jest raya (kreska) i sub (pod): kreska pod słowem, tak jak w polskim „podkreślać”.",
+   "Jeśli jest książka, tekst lub ołówek, chodzi o linię, a jeśli ktoś mówi o ważnej myśli – o podkreślanie jej w wypowiedzi."
+  ],
+  "important": [
+   "Nie myl z tachar: to znaczy skreślić, a nie podkreślić.",
+   "Akcent w wymowie to el acento; z subrayar nie ma nic wspólnego."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "subrayar"
+     ],
+     "purple": [
+      "podkreślać"
+     ]
+    },
+    {
+     "blue": [
+      "que",
+      "la importancia de",
+      "Subrayó que era urgente."
+     ],
+     "purple": [
+      "podkreśla"
+     ]
+    },
+    {
+     "blue": [
+      "subrayo",
+      "subrayas",
+      "subraya"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Subraya"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Podkreśl"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "subrayó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "podkreśliła"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "subrayo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "podkreślam"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "subrayar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "podkreślić"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "subrayado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Podkreśliłem"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "destacar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "uwydatniać",
+       "wyróżniać się"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "tachar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "skreślać"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la raya"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kreska",
+       "linia"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "raya",
+      "sub"
+     ],
+     "purple": [
+      "podkreślać"
+     ]
+    },
+    {
+     "purple": [
+      "podkreślanie"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "tachar"
+     ],
+     "purple": [
+      "podkreślić"
+     ]
+    },
+    {
+     "blue": [
+      "el acento",
+      "subrayar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:70",
+  "level": "A2",
+  "es": "la aplicación",
+  "type": "POLY",
+  "translation": "Aplikacja • Zastosowanie • Nakładanie",
+  "forms": [
+   "aplicación",
+   "aplicaciones"
+  ],
+  "explanation": [
+   "Główna myśl: aplicación w telefonie to aplikacja, a w przypadku metody lub materiału – zastosowanie.",
+   "Gdy mowa o kremie, farbie lub maści, la aplicación to nakładanie: la aplicación de la crema – nakładanie kremu.",
+   "W liczbie mnogiej znak akcentu znika: la aplicación, las aplicaciones."
+  ],
+  "examples": [
+   {
+    "es": "He descargado una aplicación para aprender idiomas.",
+    "lv": "Pobrałem aplikację do nauki języków."
+   },
+   {
+    "es": "Este material tiene muchas aplicaciones.",
+    "lv": "Ten materiał ma wiele zastosowań."
+   },
+   {
+    "es": "Lávese las manos después de la aplicación de la crema.",
+    "lv": "Po nałożeniu kremu proszę umyć ręce."
+   },
+   {
+    "es": "La aplicación del banco no funciona.",
+    "lv": "Aplikacja banku nie działa."
+   },
+   {
+    "es": "El invento tiene una aplicación práctica.",
+    "lv": "Wynalazek ma praktyczne zastosowanie."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el programa",
+    "meaning": "program",
+    "example": "Este programa es para editar fotos. – Ten program służy do obróbki zdjęć."
+   },
+   {
+    "word": "el uso",
+    "meaning": "używanie",
+    "example": "El uso del móvil está prohibido. – Używanie telefonu jest zabronione."
+   },
+   {
+    "word": "aplicar",
+    "meaning": "stosować; nakładać",
+    "example": "Aplique la crema dos veces al día. – Proszę nakładać krem dwa razy dziennie."
+   }
+  ],
+  "tip": [
+   "Z descargar, móvil lub abrir to aplikacja, z práctica – zastosowanie, a z crema lub pintura – nakładanie.",
+   "W języku potocznym aplikację często nazywa się krótko: la app."
+  ],
+  "important": [
+   "Podanie o pracę, choć po polsku bywa nazywane „aplikacją”, to la solicitud, a nie la aplicación.",
+   "Rzeczownik jest rodzaju żeńskiego: una aplicación nueva."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "aplicación"
+     ],
+     "purple": [
+      "aplikacja",
+      "zastosowanie"
+     ]
+    },
+    {
+     "blue": [
+      "la aplicación",
+      "la aplicación de la crema"
+     ],
+     "purple": [
+      "nakładanie"
+     ]
+    },
+    {
+     "blue": [
+      "la aplicación",
+      "las aplicaciones"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "aplicación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "aplikację"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "aplicaciones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zastosowań"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "aplicación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nałożeniu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "aplicación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Aplikacja"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "aplicación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zastosowanie"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el programa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "program"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el uso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "używanie"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "aplicar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "stosować",
+       "nakładać"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "descargar",
+      "móvil",
+      "abrir",
+      "práctica",
+      "crema",
+      "pintura"
+     ],
+     "purple": [
+      "aplikacja",
+      "zastosowanie",
+      "nakładanie"
+     ]
+    },
+    {
+     "blue": [
+      "la app"
+     ],
+     "purple": [
+      "aplikację"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la solicitud",
+      "la aplicación"
+     ]
+    },
+    {
+     "blue": [
+      "una aplicación nueva"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:74",
+  "level": "A2",
+  "es": "el anuncio",
+  "type": "POLY",
+  "translation": "Ogłoszenie • Reklama • Oświadczenie, zapowiedź",
+  "forms": [
+   "anuncio",
+   "anuncios"
+  ],
+  "explanation": [
+   "Główna myśl: anuncio to ogłoszenie w gazecie lub internecie, a także reklama w telewizji.",
+   "W sytuacji oficjalnej to oświadczenie lub zapowiedź czegoś nowego: el anuncio de la boda – zapowiedź ślubu.",
+   "Zamieścić ogłoszenie to poner un anuncio."
+  ],
+  "examples": [
+   {
+    "es": "He puesto un anuncio para vender la moto.",
+    "lv": "Zamieściłem ogłoszenie, żeby sprzedać motocykl."
+   },
+   {
+    "es": "Hay demasiados anuncios en la tele.",
+    "lv": "W telewizji jest za dużo reklam."
+   },
+   {
+    "es": "El anuncio del presidente sorprendió a todos.",
+    "lv": "Oświadczenie prezydenta zaskoczyło wszystkich."
+   },
+   {
+    "es": "Encontré el piso por un anuncio.",
+    "lv": "Znalazłem mieszkanie z ogłoszenia."
+   },
+   {
+    "es": "Este anuncio de coches es muy divertido.",
+    "lv": "Ta reklama samochodów jest bardzo zabawna."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la publicidad",
+    "meaning": "reklama (ogólnie)",
+    "example": "La publicidad es cara. – Reklama jest droga."
+   },
+   {
+    "word": "el aviso",
+    "meaning": "komunikat; ostrzeżenie",
+    "example": "Hay un aviso en el ascensor. – W windzie wisi komunikat."
+   },
+   {
+    "word": "la noticia",
+    "meaning": "wiadomość",
+    "example": "Tengo una buena noticia. – Mam dobrą wiadomość."
+   }
+  ],
+  "tip": [
+   "Z vender, piso lub trabajo to ogłoszenie, z tele lub radio – reklama, a z presidente lub gobierno – oświadczenie.",
+   "Czasownik to anunciar: Anuncian lluvia para mañana. – Na jutro zapowiadają deszcz."
+  ],
+  "important": [
+   "Pojedyncza reklama to un anuncio. La publicidad to reklama ogólnie albo branża reklamowa.",
+   "Nie myl el anuncio z la noticia: wiadomość w gazecie to nie ogłoszenie."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "anuncio"
+     ],
+     "purple": [
+      "ogłoszenie",
+      "reklama"
+     ]
+    },
+    {
+     "blue": [
+      "el anuncio de la boda"
+     ],
+     "purple": [
+      "oświadczenie",
+      "zapowiedź"
+     ]
+    },
+    {
+     "blue": [
+      "poner un anuncio"
+     ],
+     "purple": [
+      "ogłoszenie"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "anuncio"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ogłoszenie"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "anuncios"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "reklam"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "anuncio"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Oświadczenie"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "anuncio"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ogłoszenia"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "anuncio"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "reklama"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la publicidad"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "reklama"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el aviso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "komunikat",
+       "ostrzeżenie"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la noticia"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "wiadomość"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "vender",
+      "piso",
+      "trabajo",
+      "tele",
+      "radio",
+      "presidente",
+      "gobierno"
+     ],
+     "purple": [
+      "ogłoszenie",
+      "reklama",
+      "oświadczenie"
+     ]
+    },
+    {
+     "blue": [
+      "anunciar",
+      "Anuncian lluvia para mañana."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "un anuncio",
+      "La publicidad"
+     ],
+     "purple": [
+      "reklama"
+     ]
+    },
+    {
+     "blue": [
+      "el anuncio",
+      "la noticia"
+     ],
+     "purple": [
+      "ogłoszenie"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:74",
+  "level": "A2",
+  "es": "el aviso",
+  "type": "POLY",
+  "translation": "Komunikat • Ostrzeżenie",
+  "forms": [
+   "aviso"
+  ],
+  "explanation": [
+   "Główna myśl: aviso to krótki komunikat, który o czymś informuje, ale jeśli grozi niebezpieczeństwo lub kara, to ostrzeżenie.",
+   "Sin previo aviso znaczy „bez wcześniejszego ostrzeżenia”.",
+   "Komunikat odczytany przez głośnik lub napisany na kartce to też un aviso."
+  ],
+  "examples": [
+   {
+    "es": "Hay un aviso en la puerta de la clase.",
+    "lv": "Na drzwiach klasy wisi komunikat."
+   },
+   {
+    "es": "Es el último aviso: no llegues tarde.",
+    "lv": "To ostatnie ostrzeżenie: nie spóźnij się."
+   },
+   {
+    "es": "Un aviso para los pasajeros: el vuelo sale con retraso.",
+    "lv": "Komunikat dla pasażerów: lot jest opóźniony."
+   },
+   {
+    "es": "Hay aviso de tormenta en la costa.",
+    "lv": "Na wybrzeżu obowiązuje ostrzeżenie przed burzą."
+   },
+   {
+    "es": "Cortaron el agua sin previo aviso.",
+    "lv": "Odcięli wodę bez wcześniejszego ostrzeżenia."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el anuncio",
+    "meaning": "ogłoszenie; reklama",
+    "example": "He visto tu anuncio en internet. – Widziałem twoje ogłoszenie w internecie."
+   },
+   {
+    "word": "avisar",
+    "meaning": "zawiadamiać; ostrzegać",
+    "example": "Avísame cuando llegues. – Daj mi znać, kiedy dojedziesz."
+   },
+   {
+    "word": "el consejo",
+    "meaning": "rada",
+    "example": "Gracias por el consejo. – Dziękuję za radę."
+   }
+  ],
+  "tip": [
+   "Jeśli jest burza, niebezpieczeństwo lub último, to ostrzeżenie, a jeśli zwykła informacja – komunikat.",
+   "Zapamiętaj czasownik avisar: Te aviso mañana. – Jutro dam ci znać."
+  ],
+  "important": [
+   "Ogłoszenie o sprzedaży to w Hiszpanii el anuncio, a nie el aviso.",
+   "Pisz przez v: aviso, a nie „abiso”; w wymowie v i b brzmią tak samo."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "aviso"
+     ],
+     "purple": [
+      "komunikat",
+      "ostrzeżenie"
+     ]
+    },
+    {
+     "blue": [
+      "Sin previo aviso"
+     ],
+     "purple": [
+      "ostrzeżenia"
+     ]
+    },
+    {
+     "blue": [
+      "un aviso"
+     ],
+     "purple": [
+      "Komunikat"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "aviso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "komunikat"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "aviso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ostrzeżenie"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "aviso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Komunikat"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "aviso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ostrzeżenie"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "aviso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ostrzeżenia"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el anuncio"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ogłoszenie",
+       "reklama"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "avisar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "zawiadamiać",
+       "ostrzegać"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el consejo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "rada"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "último"
+     ],
+     "purple": [
+      "ostrzeżenie",
+      "komunikat"
+     ]
+    },
+    {
+     "blue": [
+      "avisar",
+      "Te aviso mañana."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el anuncio",
+      "el aviso"
+     ]
+    },
+    {
+     "blue": [
+      "v",
+      "aviso",
+      "b"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:81",
+  "level": "A2",
+  "es": "el parado",
+  "type": "POLY",
+  "translation": "Bezrobotny • Stojący, nieruchomy",
+  "forms": [
+   "parado",
+   "parada",
+   "parados"
+  ],
+  "explanation": [
+   "Główna myśl: el parado to bezrobotny, czyli człowiek bez pracy, ale po rzeczowniku lub z estar to słowo znaczy stojący, nieruchomy.",
+   "Słowo pochodzi od parar (zatrzymać się) i dopasowuje się do rzeczownika: un tren parado, una moto parada.",
+   "Estar parado o człowieku może znaczyć „być bez pracy” albo „stać bez ruchu”."
+  ],
+  "examples": [
+   {
+    "es": "El parado busca trabajo en internet.",
+    "lv": "Bezrobotny szuka pracy w internecie."
+   },
+   {
+    "es": "Hay un coche parado en medio de la calle.",
+    "lv": "Na środku ulicy jest stojący samochód."
+   },
+   {
+    "es": "En esta región hay muchos parados.",
+    "lv": "W tym regionie jest wielu bezrobotnych."
+   },
+   {
+    "es": "El ascensor está parado.",
+    "lv": "Winda stoi."
+   },
+   {
+    "es": "Hacen un curso para parados.",
+    "lv": "Organizują kurs dla bezrobotnych."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el paro",
+    "meaning": "bezrobocie",
+    "example": "El paro ha bajado este año. – W tym roku bezrobocie spadło."
+   },
+   {
+    "word": "la parada",
+    "meaning": "przystanek",
+    "example": "Me bajo en la próxima parada. – Wysiadam na następnym przystanku."
+   },
+   {
+    "word": "jubilado",
+    "meaning": "emerytowany; emeryt",
+    "example": "Mi abuelo está jubilado. – Mój dziadek jest na emeryturze."
+   }
+  ],
+  "tip": [
+   "Z el, un lub muchos to człowiek – bezrobotny. Przy samochodzie, pociągu lub zegarze to stojący.",
+   "Estar en paro znaczy być bez pracy."
+  ],
+  "important": [
+   "Kobieta bez pracy to la parada; tak samo wygląda słowo la parada – przystanek autobusowy.",
+   "Bardziej oficjalnie bezrobotny to el desempleado."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el parado",
+      "estar"
+     ],
+     "purple": [
+      "bezrobotny",
+      "stojący",
+      "nieruchomy"
+     ]
+    },
+    {
+     "blue": [
+      "parar",
+      "un tren parado",
+      "una moto parada"
+     ]
+    },
+    {
+     "blue": [
+      "Estar parado"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "parado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Bezrobotny"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "parado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "stojący"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "parados"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bezrobotnych"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "parado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "stoi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "parados"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bezrobotnych"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el paro"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bezrobocie"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la parada"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "przystanek"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "jubilado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "emerytowany",
+       "emeryt"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "el",
+      "un",
+      "muchos"
+     ],
+     "purple": [
+      "bezrobotny",
+      "stojący"
+     ]
+    },
+    {
+     "blue": [
+      "Estar en paro"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la parada"
+     ]
+    },
+    {
+     "blue": [
+      "el desempleado"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:82",
+  "level": "A2",
+  "es": "la molestia",
+  "type": "POLY",
+  "translation": "Kłopot, utrudnienie • Lekki ból",
+  "forms": [
+   "molestia",
+   "molestias"
+  ],
+  "explanation": [
+   "Główna myśl: molestia to kłopot lub utrudnienie, a w ciele to lekki ból.",
+   "Na plakatach pisze się Perdonen las molestias – przepraszamy za utrudnienia.",
+   "O ciele mówi się zwykle w liczbie mnogiej i z en: molestias en la espalda – lekki ból pleców."
+  ],
+  "examples": [
+   {
+    "es": "Perdonen las molestias.",
+    "lv": "Przepraszamy za utrudnienia."
+   },
+   {
+    "es": "Tengo molestias en la rodilla.",
+    "lv": "Czuję lekki ból w kolanie."
+   },
+   {
+    "es": "El ruido es una molestia para los vecinos.",
+    "lv": "Hałas to kłopot dla sąsiadów."
+   },
+   {
+    "es": "No es ninguna molestia.",
+    "lv": "To żaden kłopot."
+   },
+   {
+    "es": "Después de comer siento molestias en el estómago.",
+    "lv": "Po jedzeniu czuję lekki ból żołądka."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el dolor",
+    "meaning": "ból",
+    "example": "Tengo dolor de cabeza. – Boli mnie głowa."
+   },
+   {
+    "word": "molestar",
+    "meaning": "przeszkadzać",
+    "example": "¿Te molesta la música? – Czy muzyka ci przeszkadza?"
+   },
+   {
+    "word": "el problema",
+    "meaning": "problem",
+    "example": "No hay ningún problema. – Nie ma żadnego problemu."
+   }
+  ],
+  "tip": [
+   "Jeśli po słowie stoi część ciała, to lekki ból, a jeśli mowa o hałasie lub remoncie – kłopot albo utrudnienie.",
+   "Tomarse la molestia de znaczy „zadać sobie trud”: Gracias por tomarte la molestia."
+  ],
+  "important": [
+   "Silny ból to el dolor, a nie la molestia.",
+   "Uważaj na czasownik molestar: znaczy „przeszkadzać” lub „drażnić”, a nie „molestować”."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "molestia"
+     ],
+     "purple": [
+      "kłopot",
+      "utrudnienie",
+      "lekki ból"
+     ]
+    },
+    {
+     "blue": [
+      "Perdonen las molestias"
+     ],
+     "purple": [
+      "utrudnienia"
+     ]
+    },
+    {
+     "blue": [
+      "en",
+      "molestias en la espalda"
+     ],
+     "purple": [
+      "lekki ból"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "molestias"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "utrudnienia"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "molestias"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lekki ból"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "molestia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kłopot"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "molestia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kłopot"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "molestias"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lekki ból"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el dolor"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ból"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "molestar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "przeszkadzać"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el problema"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "problem"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "lekki ból",
+      "kłopot",
+      "utrudnienie"
+     ]
+    },
+    {
+     "blue": [
+      "Tomarse la molestia de",
+      "Gracias por tomarte la molestia."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el dolor",
+      "la molestia"
+     ]
+    },
+    {
+     "blue": [
+      "molestar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:91",
+  "level": "A2",
+  "es": "el médico",
+  "type": "POLY",
+  "translation": "Lekarz • Lekarski, medyczny",
+  "forms": [
+   "médico",
+   "médica",
+   "médicos"
+  ],
+  "explanation": [
+   "Główna myśl: el médico to lekarz, ale po rzeczowniku médico to medyczny lub lekarski.",
+   "Przymiotnik dopasowuje się do rzeczownika: un informe médico, una prueba médica, los gastos médicos.",
+   "Lekarka to la médica; usłyszysz też la médico."
+  ],
+  "examples": [
+   {
+    "es": "El médico me ha dado una receta.",
+    "lv": "Lekarz dał mi receptę."
+   },
+   {
+    "es": "Necesito un certificado médico.",
+    "lv": "Potrzebuję zaświadczenia lekarskiego."
+   },
+   {
+    "es": "Mañana voy al médico.",
+    "lv": "Jutro idę do lekarza."
+   },
+   {
+    "es": "Recibe atención médica en casa.",
+    "lv": "Ma opiekę medyczną w domu."
+   },
+   {
+    "es": "Los médicos de este hospital son muy buenos.",
+    "lv": "Lekarze w tym szpitalu są bardzo dobrzy."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la medicina",
+    "meaning": "medycyna; lekarstwo",
+    "example": "Toma la medicina con agua. – Weź lekarstwo i popij wodą."
+   },
+   {
+    "word": "el enfermero",
+    "meaning": "pielęgniarz",
+    "example": "El enfermero me pone una inyección. – Pielęgniarz robi mi zastrzyk."
+   },
+   {
+    "word": "el doctor",
+    "meaning": "doktor",
+    "example": "Buenos días, doctor. – Dzień dobry, panie doktorze."
+   }
+  ],
+  "tip": [
+   "Z ir al lub llamar al to lekarz, a po rzeczowniku – lekarski lub medyczny.",
+   "Lekarz rodzinny to el médico de cabecera."
+  ],
+  "important": [
+   "Zwracając się do kogoś, mów doctor lub doctora, a nie médico: Gracias, doctora.",
+   "Lekarstwo to la medicina lub el medicamento, a nie „la médica”."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el médico",
+      "médico"
+     ],
+     "purple": [
+      "lekarz",
+      "medyczny",
+      "lekarski"
+     ]
+    },
+    {
+     "blue": [
+      "un informe médico",
+      "una prueba médica",
+      "los gastos médicos"
+     ]
+    },
+    {
+     "blue": [
+      "la médica",
+      "la médico"
+     ],
+     "purple": [
+      "Lekarka"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "médico"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Lekarz"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "médico"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lekarskiego"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "médico"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lekarza"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "médica"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "medyczną"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "médicos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Lekarze"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la medicina"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "medycyna",
+       "lekarstwo"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el enfermero"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pielęgniarz"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el doctor"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "doktor"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "ir al",
+      "llamar al"
+     ],
+     "purple": [
+      "lekarz",
+      "lekarski",
+      "medyczny"
+     ]
+    },
+    {
+     "blue": [
+      "el médico de cabecera"
+     ],
+     "purple": [
+      "Lekarz"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "doctor",
+      "doctora",
+      "médico",
+      "Gracias, doctora."
+     ]
+    },
+    {
+     "blue": [
+      "la medicina",
+      "el medicamento"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:94",
+  "level": "A2",
+  "es": "la rama",
+  "type": "POLY",
+  "translation": "Gałąź (drzewa) • Gałąź (nauki, przemysłu)",
+  "forms": [
+   "rama",
+   "ramas"
+  ],
+  "explanation": [
+   "Główna myśl: rama to gałąź drzewa, ale też gałąź nauki lub gospodarki, czyli dziedzina.",
+   "O jaką gałąź nauki chodzi, zwykle mówi się po przyimku de: una rama de la medicina – gałąź medycyny.",
+   "Rodzina też ma swoje gałęzie: la rama materna – krewni ze strony matki."
+  ],
+  "examples": [
+   {
+    "es": "El pájaro está en una rama.",
+    "lv": "Ptak siedzi na gałęzi."
+   },
+   {
+    "es": "La biología es una rama de la ciencia.",
+    "lv": "Biologia to gałąź nauki."
+   },
+   {
+    "es": "El viento ha roto muchas ramas.",
+    "lv": "Wiatr połamał wiele gałęzi."
+   },
+   {
+    "es": "Trabaja en otra rama de la industria.",
+    "lv": "Pracuje w innej gałęzi przemysłu."
+   },
+   {
+    "es": "No te subas a esa rama.",
+    "lv": "Nie wchodź na tę gałąź."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el ramo",
+    "meaning": "bukiet",
+    "example": "Le regaló un ramo de flores. – Podarował jej bukiet kwiatów."
+   },
+   {
+    "word": "el tronco",
+    "meaning": "pień",
+    "example": "El tronco del árbol es muy ancho. – Pień drzewa jest bardzo gruby."
+   },
+   {
+    "word": "la raíz",
+    "meaning": "korzeń",
+    "example": "El árbol tiene raíces largas. – Drzewo ma długie korzenie."
+   }
+  ],
+  "tip": [
+   "Wyobraź sobie naukę jako drzewo: każda dziedzina to jedna jego gałąź, tak samo jak po polsku.",
+   "Irse por las ramas znaczy mówić nie na temat, omijać sedno."
+  ],
+  "important": [
+   "Bukiet kwiatów to el ramo, a nie la rama.",
+   "Na początku słowa r wymawia się mocno, z długą wibracją, choć pisze się tylko jedną literę: rama."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "rama"
+     ],
+     "purple": [
+      "gałąź"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "una rama de la medicina"
+     ],
+     "purple": [
+      "gałąź"
+     ]
+    },
+    {
+     "blue": [
+      "la rama materna"
+     ],
+     "purple": [
+      "gałęzie"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "rama"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gałęzi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rama"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gałąź"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ramas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gałęzi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rama"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gałęzi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rama"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gałąź"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el ramo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bukiet"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el tronco"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pień"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la raíz"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "korzeń"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "gałąź"
+     ]
+    },
+    {
+     "blue": [
+      "Irse por las ramas"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el ramo",
+      "la rama"
+     ]
+    },
+    {
+     "blue": [
+      "r",
+      "rama"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:112",
+  "level": "A2",
+  "es": "interpretar",
+  "type": "POLY",
+  "translation": "Interpretować • Tłumaczyć ustnie • Grać (rolę)",
+  "forms": [
+   "interpretar",
+   "interpreta",
+   "interpretó",
+   "interpretas"
+  ],
+  "explanation": [
+   "Główna myśl: interpretar to interpretować – rozumieć i wyjaśniać, co coś znaczy.",
+   "Na scenie lub w filmie to grać rolę: interpretar a un rey – grać króla.",
+   "Na konferencji to tłumaczyć ustnie z jednego języka na drugi."
+  ],
+  "examples": [
+   {
+    "es": "¿Cómo interpretas esta frase?",
+    "lv": "Jak interpretujesz to zdanie?"
+   },
+   {
+    "es": "El actor interpreta a un detective.",
+    "lv": "Aktor gra detektywa."
+   },
+   {
+    "es": "Marta sabe interpretar del inglés al español.",
+    "lv": "Marta umie tłumaczyć ustnie z angielskiego na hiszpański."
+   },
+   {
+    "es": "Es difícil interpretar su silencio.",
+    "lv": "Trudno interpretować jego milczenie."
+   },
+   {
+    "es": "Mi actriz favorita interpretó a la reina.",
+    "lv": "Moja ulubiona aktorka zagrała królową."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "traducir",
+    "meaning": "tłumaczyć (pisemnie)",
+    "example": "Traduce este texto al letón. – Przetłumacz ten tekst na łotewski."
+   },
+   {
+    "word": "explicar",
+    "meaning": "wyjaśniać",
+    "example": "El profesor explica la regla. – Nauczyciel wyjaśnia zasadę."
+   },
+   {
+    "word": "actuar",
+    "meaning": "grać (w teatrze); działać",
+    "example": "Mi primo actúa en un teatro pequeño. – Mój kuzyn gra w małym teatrze."
+   }
+  ],
+  "tip": [
+   "Jeśli w zdaniu jest aktor, to grać, jeśli dwa języki (del… al…) – tłumaczyć ustnie, a jeśli tekst lub zachowanie – interpretować.",
+   "Tłumacz ustny to el intérprete, a tłumaczka – la intérprete."
+  ],
+  "important": [
+   "Tłumaczyć tekst pisany to traducir, a nie interpretar.",
+   "Jeśli rola to postać ludzka, stawia się przed nią a: interpreta a una médica."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "interpretar"
+     ],
+     "purple": [
+      "interpretować"
+     ]
+    },
+    {
+     "blue": [
+      "interpretar a un rey"
+     ],
+     "purple": [
+      "grać"
+     ]
+    },
+    {
+     "purple": [
+      "tłumaczyć ustnie"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "interpretas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "interpretujesz"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "interpreta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gra"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "interpretar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tłumaczyć ustnie"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "interpretar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "interpretować"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "interpretó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zagrała"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "traducir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tłumaczyć"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "explicar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "wyjaśniać"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "actuar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "grać",
+       "działać"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "del… al…"
+     ],
+     "purple": [
+      "grać",
+      "tłumaczyć ustnie",
+      "interpretować"
+     ]
+    },
+    {
+     "blue": [
+      "el intérprete",
+      "la intérprete"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "traducir",
+      "interpretar"
+     ]
+    },
+    {
+     "blue": [
+      "a",
+      "interpreta a una médica"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:120",
+  "level": "A2",
+  "es": "alcanzar",
+  "type": "POLY",
+  "translation": "Osiągnąć, dosięgnąć • Dogonić • Wystarczyć",
+  "forms": [
+   "alcanzar",
+   "alcanza",
+   "alcanzo",
+   "alcancé",
+   "alcanzado"
+  ],
+  "explanation": [
+   "Główna myśl: alcanzar to osiągnąć cel lub dosięgnąć do jakiegoś miejsca, a także dogonić kogoś, kto jest z przodu.",
+   "Jeśli mowa o pieniądzach lub jedzeniu, to wystarczyć: El dinero no alcanza.",
+   "Przed e litera z zmienia się w c: alcanzo, ale alcancé."
+  ],
+  "examples": [
+   {
+    "es": "Hemos alcanzado nuestro objetivo.",
+    "lv": "Osiągnęliśmy nasz cel."
+   },
+   {
+    "es": "Corre, que todavía puedes alcanzar a tu hermana.",
+    "lv": "Biegnij, możesz jeszcze dogonić siostrę."
+   },
+   {
+    "es": "El pan no alcanza para todos.",
+    "lv": "Chleba nie wystarcza dla wszystkich."
+   },
+   {
+    "es": "No alcanzo el estante de arriba.",
+    "lv": "Nie dosięgam do górnej półki."
+   },
+   {
+    "es": "Salí tarde, pero alcancé a mis amigos en el parque.",
+    "lv": "Wyszedłem późno, ale dogoniłem przyjaciół w parku."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "llegar",
+    "meaning": "przyjść, przyjechać; dotrzeć",
+    "example": "Llegamos a casa a medianoche. – Docieramy do domu o północy."
+   },
+   {
+    "word": "bastar",
+    "meaning": "wystarczać",
+    "example": "Con una maleta basta. – Wystarczy jedna walizka."
+   },
+   {
+    "word": "conseguir",
+    "meaning": "zdobyć; uzyskać",
+    "example": "Ha conseguido un trabajo nuevo. – Zdobyła nową pracę."
+   }
+  ],
+  "tip": [
+   "Z nazwą osoby i a to zwykle dogonić, z objetivo lub meta – osiągnąć, a z dinero lub pan i para – wystarczyć.",
+   "Estar al alcance de la mano znaczy, że czegoś można łatwo dosięgnąć ręką."
+  ],
+  "important": [
+   "Po prostu dotrzeć gdzieś to llegar a, a nie alcanzar: Llego a casa.",
+   "O pieniądzach, których nie wystarcza, w Hiszpanii częściej mówi się llegar: No me llega el dinero."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "alcanzar"
+     ],
+     "purple": [
+      "osiągnąć",
+      "dosięgnąć",
+      "dogonić"
+     ]
+    },
+    {
+     "blue": [
+      "El dinero no alcanza."
+     ],
+     "purple": [
+      "wystarczyć"
+     ]
+    },
+    {
+     "blue": [
+      "e",
+      "z",
+      "c",
+      "alcanzo",
+      "alcancé"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "alcanzado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Osiągnęliśmy"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "alcanzar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dogonić"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "alcanza"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "wystarcza"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "alcanzo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dosięgam"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "alcancé"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dogoniłem"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "llegar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "przyjść",
+       "przyjechać",
+       "dotrzeć"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "bastar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "wystarczać"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "conseguir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "zdobyć",
+       "uzyskać"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "a",
+      "objetivo",
+      "meta",
+      "dinero",
+      "pan",
+      "para"
+     ],
+     "purple": [
+      "dogonić",
+      "osiągnąć",
+      "wystarczyć"
+     ]
+    },
+    {
+     "blue": [
+      "Estar al alcance de la mano"
+     ],
+     "purple": [
+      "dosięgnąć"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "llegar a",
+      "alcanzar",
+      "Llego a casa."
+     ]
+    },
+    {
+     "blue": [
+      "llegar",
+      "No me llega el dinero."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:126",
+  "level": "A2",
+  "es": "cargar",
+  "type": "POLY",
+  "translation": "Ładować (baterię) • Ładować (towar) • Dźwigać",
+  "forms": [
+   "cargar",
+   "carga",
+   "cargo",
+   "cargué",
+   "cargamos",
+   "cargado"
+  ],
+  "explanation": [
+   "Główna myśl: cargar to ładować telefon, ale też ładować rzeczy na samochód.",
+   "Z con to dźwigać coś ciężkiego: cargar con las maletas – dźwigać walizki.",
+   "Przed e pisze się gu: cargo, ale cargué."
+  ],
+  "examples": [
+   {
+    "es": "Tengo que cargar el móvil.",
+    "lv": "Muszę naładować telefon."
+   },
+   {
+    "es": "Cargamos los muebles en el camión.",
+    "lv": "Ładujemy meble na ciężarówkę."
+   },
+   {
+    "es": "Siempre cargo yo con las bolsas.",
+    "lv": "To ja zawsze dźwigam torby."
+   },
+   {
+    "es": "¿Has cargado la batería de la cámara?",
+    "lv": "Naładowałeś baterię aparatu?"
+   },
+   {
+    "es": "Ayer cargué el coche con cajas.",
+    "lv": "Wczoraj załadowałem do samochodu pudła."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "descargar",
+    "meaning": "pobrać; rozładować",
+    "example": "Descarga la nueva versión. – Pobierz nową wersję."
+   },
+   {
+    "word": "llevar",
+    "meaning": "nieść; wieźć",
+    "example": "¿Te llevo la maleta? – Ponieść ci walizkę?"
+   },
+   {
+    "word": "encargar",
+    "meaning": "zamawiać",
+    "example": "Quiero encargar una tarta. – Chcę zamówić tort."
+   }
+  ],
+  "tip": [
+   "Z móvil lub batería chodzi o prąd, z camión lub coche – o ładowanie towaru, a z con i czymś ciężkim – dźwigać.",
+   "Ładowarka do telefonu to el cargador."
+  ],
+  "important": [
+   "Coś lekkiego nosi się z czasownikiem llevar. Cargar con podkreśla, że jest ciężko lub uciążliwie.",
+   "El cargo to także rzeczownik „stanowisko”, a la carga to „ładunek”."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "cargar"
+     ],
+     "purple": [
+      "ładować"
+     ]
+    },
+    {
+     "blue": [
+      "con",
+      "cargar con las maletas"
+     ],
+     "purple": [
+      "dźwigać"
+     ]
+    },
+    {
+     "blue": [
+      "e",
+      "gu",
+      "cargo",
+      "cargué"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "cargar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "naładować"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Cargamos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Ładujemy"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cargo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dźwigam"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cargado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Naładowałeś"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cargué"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "załadowałem"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "descargar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pobrać",
+       "rozładować"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "llevar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "nieść",
+       "wieźć"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "encargar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "zamawiać"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "móvil",
+      "batería",
+      "camión",
+      "coche",
+      "con"
+     ],
+     "purple": [
+      "ładowanie",
+      "dźwigać"
+     ]
+    },
+    {
+     "blue": [
+      "el cargador"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "llevar",
+      "Cargar con"
+     ]
+    },
+    {
+     "blue": [
+      "El cargo",
+      "la carga"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:129",
+  "level": "A2",
+  "es": "la marcha",
+  "type": "POLY",
+  "translation": "Marsz (pochód) • Marsz (utwór) • Przebieg • Odejście",
+  "forms": [
+   "marcha"
+  ],
+  "explanation": [
+   "Główna myśl: marcha to marsz, gdy ludzie idą razem, a w muzyce – marsz jako utwór.",
+   "La marcha de z nazwą przedsięwzięcia to przebieg: la marcha del proyecto – przebieg projektu.",
+   "Gdy mowa o człowieku, la marcha to odejście lub wyjazd, bo marcharse znaczy „odejść, wyjechać”."
+  ],
+  "examples": [
+   {
+    "es": "Miles de personas participaron en la marcha.",
+    "lv": "W marszu wzięły udział tysiące ludzi."
+   },
+   {
+    "es": "La banda toca una marcha militar.",
+    "lv": "Orkiestra gra marsz wojskowy."
+   },
+   {
+    "es": "El jefe está contento con la marcha del trabajo.",
+    "lv": "Szef jest zadowolony z przebiegu prac."
+   },
+   {
+    "es": "Tras la marcha de Pablo la oficina está muy tranquila.",
+    "lv": "Po odejściu Pabla w biurze jest bardzo spokojnie."
+   },
+   {
+    "es": "Hicimos una marcha de diez kilómetros por el monte.",
+    "lv": "Zrobiliśmy dziesięciokilometrowy marsz po górach."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la manifestación",
+    "meaning": "demonstracja",
+    "example": "La manifestación empieza en la plaza. – Demonstracja zaczyna się na placu."
+   },
+   {
+    "word": "el paseo",
+    "meaning": "spacer",
+    "example": "Damos un paseo por el río. – Spacerujemy wzdłuż rzeki."
+   },
+   {
+    "word": "la salida",
+    "meaning": "odjazd; wyjście",
+    "example": "La salida es a las seis. – Odjazd jest o szóstej."
+   }
+  ],
+  "tip": [
+   "Z participar lub kilometrami to marsz ludzi, z tocar – marsz jako muzyka, z del proyecto – przebieg, a z imieniem człowieka – odejście.",
+   "Poner en marcha znaczy „uruchomić”, a ir de marcha – „iść w nocy na imprezę”."
+  ],
+  "important": [
+   "W samochodzie la marcha to bieg: la marcha atrás – bieg wsteczny.",
+   "Spokojny spacer to el paseo, a nie la marcha."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "marcha"
+     ],
+     "purple": [
+      "marsz"
+     ]
+    },
+    {
+     "blue": [
+      "La marcha de",
+      "la marcha del proyecto"
+     ],
+     "purple": [
+      "przebieg"
+     ]
+    },
+    {
+     "blue": [
+      "la marcha",
+      "marcharse"
+     ],
+     "purple": [
+      "odejście"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "marcha"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "marszu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "marcha"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "marsz"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "marcha"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "przebiegu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "marcha"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "odejściu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "marcha"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "marsz"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la manifestación"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "demonstracja"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el paseo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "spacer"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la salida"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "odjazd",
+       "wyjście"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "participar",
+      "tocar",
+      "del proyecto"
+     ],
+     "purple": [
+      "marsz",
+      "przebieg",
+      "odejście"
+     ]
+    },
+    {
+     "blue": [
+      "Poner en marcha",
+      "ir de marcha"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la marcha",
+      "la marcha atrás"
+     ]
+    },
+    {
+     "blue": [
+      "el paseo",
+      "la marcha"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:129",
+  "level": "A2",
+  "es": "la manifestación",
+  "type": "POLY",
+  "translation": "Demonstracja • Przejaw",
+  "forms": [
+   "manifestación",
+   "manifestaciones"
+  ],
+  "explanation": [
+   "Główna myśl: manifestación to demonstracja, na której ludzie protestują na ulicy, ale też przejaw uczucia lub choroby.",
+   "W znaczeniu przejaw po rzeczowniku prawie zawsze stoi de: una manifestación de cariño – przejaw czułości.",
+   "W liczbie mnogiej znak akcentu znika: la manifestación, las manifestaciones."
+  ],
+  "examples": [
+   {
+    "es": "Hay una manifestación en el centro.",
+    "lv": "W centrum odbywa się demonstracja."
+   },
+   {
+    "es": "Un abrazo es una manifestación de cariño.",
+    "lv": "Uścisk to przejaw czułości."
+   },
+   {
+    "es": "Fuimos a la manifestación con pancartas.",
+    "lv": "Poszliśmy na demonstrację z transparentami."
+   },
+   {
+    "es": "La fiebre es una manifestación de la enfermedad.",
+    "lv": "Gorączka to przejaw choroby."
+   },
+   {
+    "es": "Las manifestaciones cortaron el tráfico.",
+    "lv": "Demonstracje zablokowały ruch."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la huelga",
+    "meaning": "strajk",
+    "example": "Los profesores están en huelga. – Nauczyciele strajkują."
+   },
+   {
+    "word": "la reunión",
+    "meaning": "zebranie",
+    "example": "La reunión dura una hora. – Zebranie trwa godzinę."
+   },
+   {
+    "word": "la demostración",
+    "meaning": "pokaz; dowód",
+    "example": "Nos hizo una demostración del robot. – Zrobił nam pokaz robota."
+   }
+  ],
+  "tip": [
+   "Z calle, protestar lub gente to demonstracja, a z de i nazwą uczucia lub choroby – przejaw.",
+   "W języku potocznym często się to skraca: la mani."
+  ],
+  "important": [
+   "Pokaz urządzenia lub towaru to la demostración, a nie la manifestación.",
+   "Brać udział w demonstracji to manifestarse: Los estudiantes se manifiestan."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "manifestación"
+     ],
+     "purple": [
+      "demonstracja",
+      "przejaw"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "una manifestación de cariño"
+     ],
+     "purple": [
+      "przejaw"
+     ]
+    },
+    {
+     "blue": [
+      "la manifestación",
+      "las manifestaciones"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "manifestación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "demonstracja"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "manifestación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "przejaw"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "manifestación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "demonstrację"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "manifestación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "przejaw"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "manifestaciones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Demonstracje"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la huelga"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "strajk"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la reunión"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "zebranie"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la demostración"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pokaz",
+       "dowód"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "calle",
+      "protestar",
+      "gente",
+      "de"
+     ],
+     "purple": [
+      "demonstracja",
+      "przejaw"
+     ]
+    },
+    {
+     "blue": [
+      "la mani"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la demostración",
+      "la manifestación"
+     ]
+    },
+    {
+     "blue": [
+      "manifestarse",
+      "Los estudiantes se manifiestan."
+     ],
+     "purple": [
+      "demonstracji"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:134",
+  "level": "A2",
+  "es": "el impacto",
+  "type": "POLY",
+  "translation": "Uderzenie • Wpływ",
+  "forms": [
+   "impacto",
+   "impactos"
+  ],
+  "explanation": [
+   "Główna myśl: impacto to silne uderzenie, gdy coś w coś trafia, a w przenośni – duży wpływ.",
+   "To, na co wywiera się wpływ, podaje się zwykle po en lub sobre: el impacto en la economía – wpływ na gospodarkę.",
+   "El impacto ambiental to wpływ na środowisko."
+  ],
+  "examples": [
+   {
+    "es": "El impacto rompió el cristal del coche.",
+    "lv": "Uderzenie rozbiło szybę samochodu."
+   },
+   {
+    "es": "Internet ha tenido un gran impacto en la sociedad.",
+    "lv": "Internet wywarł duży wpływ na społeczeństwo."
+   },
+   {
+    "es": "El casco protege la cabeza de los impactos.",
+    "lv": "Kask chroni głowę przed uderzeniami."
+   },
+   {
+    "es": "El turismo tiene un impacto negativo en la playa.",
+    "lv": "Turystyka ma negatywny wpływ na plażę."
+   },
+   {
+    "es": "El impacto del balón fue muy fuerte.",
+    "lv": "Uderzenie piłki było bardzo mocne."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el golpe",
+    "meaning": "uderzenie, cios",
+    "example": "Me di un golpe en la rodilla. – Uderzyłem się w kolano."
+   },
+   {
+    "word": "el choque",
+    "meaning": "zderzenie",
+    "example": "El choque de los dos coches fue terrible. – Zderzenie tych dwóch samochodów było straszne."
+   },
+   {
+    "word": "la influencia",
+    "meaning": "wpływ",
+    "example": "Sus amigos tienen buena influencia en él. – Przyjaciele mają na niego dobry wpływ."
+   }
+  ],
+  "tip": [
+   "Jeśli coś fizycznie uderza (piłka, kamień, samochód), to uderzenie, a jeśli mowa o skutkach – wpływ.",
+   "Causar impacto znaczy zrobić duże wrażenie."
+  ],
+  "important": [
+   "Zwykłe uderzenie lub stłuczenie na co dzień to un golpe. Impacto brzmi poważniej.",
+   "Po polsku mówimy „wpływ na”, a po hiszpańsku impacto en lub impacto sobre, a nie „impacto a”."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "impacto"
+     ],
+     "purple": [
+      "uderzenie",
+      "wpływ"
+     ]
+    },
+    {
+     "blue": [
+      "en",
+      "sobre",
+      "el impacto en la economía"
+     ],
+     "purple": [
+      "wpływ"
+     ]
+    },
+    {
+     "blue": [
+      "El impacto ambiental"
+     ],
+     "purple": [
+      "wpływ"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "impacto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Uderzenie"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "impacto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "wpływ"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "impactos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "uderzeniami"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "impacto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "wpływ"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "impacto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Uderzenie"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el golpe"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "uderzenie",
+       "cios"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el choque"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "zderzenie"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la influencia"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "wpływ"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "uderzenie",
+      "wpływ"
+     ]
+    },
+    {
+     "blue": [
+      "Causar impacto"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "un golpe",
+      "Impacto"
+     ]
+    },
+    {
+     "blue": [
+      "impacto en",
+      "impacto sobre"
+     ],
+     "purple": [
+      "wpływ"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:136",
+  "level": "A2",
+  "es": "alterar",
+  "type": "POLY",
+  "translation": "Zmieniać • Denerwować",
+  "forms": [
+   "alterar",
+   "altera",
+   "alteró",
+   "alteres",
+   "alterado"
+  ],
+  "explanation": [
+   "Główna myśl: alterar plan lub porządek to zmieniać, a człowieka – denerwować.",
+   "Jeśli ktoś sam się denerwuje, mówi się alterarse: Se altera por todo. – Denerwuje się wszystkim.",
+   "Zdenerwowany człowiek to alterado lub alterada."
+  ],
+  "examples": [
+   {
+    "es": "La lluvia ha alterado nuestros planes.",
+    "lv": "Deszcz zmienił nasze plany."
+   },
+   {
+    "es": "Las malas noticias alteran a mi madre.",
+    "lv": "Złe wiadomości denerwują moją mamę."
+   },
+   {
+    "es": "El calor altera el sabor del vino.",
+    "lv": "Upał zmienia smak wina."
+   },
+   {
+    "es": "No te alteres, no pasa nada.",
+    "lv": "Nie denerwuj się, nic się nie stało."
+   },
+   {
+    "es": "El ruido alteró al perro.",
+    "lv": "Hałas zdenerwował psa."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "cambiar",
+    "meaning": "zmieniać; wymieniać",
+    "example": "Quiero cambiar de trabajo. – Chcę zmienić pracę."
+   },
+   {
+    "word": "calmar",
+    "meaning": "uspokajać",
+    "example": "La música me calma. – Muzyka mnie uspokaja."
+   },
+   {
+    "word": "preocupar",
+    "meaning": "martwić",
+    "example": "Me preocupa tu salud. – Martwi mnie twoje zdrowie."
+   }
+  ],
+  "tip": [
+   "Zwróć uwagę na dopełnienie: planes, orden lub sabor – zmieniać, człowiek lub zwierzę – denerwować.",
+   "Alterar el orden público to zakłócać porządek publiczny. Tak pisze się w wiadomościach."
+  ],
+  "important": [
+   "Na co dzień „zmieniać” to zwykle cambiar. Alterar brzmi bardziej oficjalnie i często oznacza niepożądane zmiany.",
+   "Przebrać się to cambiarse de ropa, a nie „alterarse de ropa”."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "alterar"
+     ],
+     "purple": [
+      "zmieniać",
+      "denerwować"
+     ]
+    },
+    {
+     "blue": [
+      "alterarse",
+      "Se altera por todo."
+     ],
+     "purple": [
+      "się denerwuje",
+      "Denerwuje się"
+     ]
+    },
+    {
+     "blue": [
+      "alterado",
+      "alterada"
+     ],
+     "purple": [
+      "Zdenerwowany"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "alterado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zmienił"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "alteran"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "denerwują"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "altera"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zmienia"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "alteres"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "denerwuj się"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "alteró"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zdenerwował"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "cambiar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "zmieniać",
+       "wymieniać"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "calmar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "uspokajać"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "preocupar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "martwić"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "planes",
+      "orden",
+      "sabor"
+     ],
+     "purple": [
+      "zmieniać",
+      "denerwować"
+     ]
+    },
+    {
+     "blue": [
+      "Alterar el orden público"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "cambiar",
+      "Alterar"
+     ]
+    },
+    {
+     "blue": [
+      "cambiarse de ropa"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:143",
+  "level": "A2",
+  "es": "montar",
+  "type": "POLY",
+  "translation": "Jeździć (konno) • Wsiadać • Składać",
+  "forms": [
+   "montar",
+   "monta",
+   "montan",
+   "montado"
+  ],
+  "explanation": [
+   "Główna myśl: montar a caballo to jeździć konno, a montar en z nazwą pojazdu – wsiadać albo jechać.",
+   "O meblach lub namiocie montar znaczy składać z części, zmontować.",
+   "Pomaga przyimek: a caballo, en bici, en el coche, ale montar un armario jest bez przyimka."
+  ],
+  "examples": [
+   {
+    "es": "Mi prima monta a caballo los sábados.",
+    "lv": "Moja kuzynka w soboty jeździ konno."
+   },
+   {
+    "es": "Los niños montan en el autobús.",
+    "lv": "Dzieci wsiadają do autobusu."
+   },
+   {
+    "es": "Hemos montado el armario en dos horas.",
+    "lv": "Złożyliśmy szafę w dwie godziny."
+   },
+   {
+    "es": "De pequeño aprendí a montar a caballo.",
+    "lv": "Jako dziecko nauczyłem się jeździć konno."
+   },
+   {
+    "es": "¿Me ayudas a montar esta cama?",
+    "lv": "Pomożesz mi złożyć to łóżko?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "subir",
+    "meaning": "wchodzić na górę; wsiadać",
+    "example": "Sube al coche. – Wsiadaj do samochodu."
+   },
+   {
+    "word": "desmontar",
+    "meaning": "rozkładać na części",
+    "example": "Hay que desmontar la mesa. – Trzeba rozłożyć stół na części."
+   },
+   {
+    "word": "bajar",
+    "meaning": "schodzić; wysiadać",
+    "example": "Bajamos en la próxima estación. – Wysiadamy na następnej stacji."
+   }
+  ],
+  "tip": [
+   "Z a caballo to jeździć konno, z en – wsiadać lub jechać, a z meblami i urządzeniami – składać.",
+   "Montar en bici znaczy jeździć na rowerze."
+  ],
+  "important": [
+   "O jeździe konnej mówi się zwykle montar a caballo z przyimkiem a, a o rowerze montar en bici z en.",
+   "Wysiąść z autobusu to bajar del autobús, a desmontar to zwykle rozłożyć na części."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "montar a caballo",
+      "montar en"
+     ],
+     "purple": [
+      "jeździć",
+      "wsiadać"
+     ]
+    },
+    {
+     "blue": [
+      "montar"
+     ],
+     "purple": [
+      "składać"
+     ]
+    },
+    {
+     "blue": [
+      "a caballo",
+      "en bici",
+      "en el coche",
+      "montar un armario"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "monta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "jeździ"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "montan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "wsiadają"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "montado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Złożyliśmy"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "montar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "jeździć"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "montar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "złożyć"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "subir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "wchodzić na górę",
+       "wsiadać"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "desmontar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "rozkładać na części"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "bajar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "schodzić",
+       "wysiadać"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "a caballo",
+      "en"
+     ],
+     "purple": [
+      "jeździć",
+      "wsiadać",
+      "składać"
+     ]
+    },
+    {
+     "blue": [
+      "Montar en bici"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "montar a caballo",
+      "a",
+      "montar en bici",
+      "en"
+     ]
+    },
+    {
+     "blue": [
+      "bajar del autobús",
+      "desmontar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:151",
+  "level": "A2",
+  "es": "criar",
+  "type": "POLY",
+  "translation": "Wychowywać • Hodować",
+  "forms": [
+   "criar",
+   "cría",
+   "crían",
+   "crio",
+   "criado",
+   "criaron"
+  ],
+  "explanation": [
+   "Główna myśl: criar dziecko to wychowywać, a zwierzęta – hodować.",
+   "Przed słowem oznaczającym dzieci stoi a: criar a los hijos. Przy zwierzętach gospodarskich zwykle go nie ma: criar ovejas.",
+   "W tych formach akcent pada na í: crías, cría, crían, ale forma „ja” to crio bez znaku akcentu."
+  ],
+  "examples": [
+   {
+    "es": "Mis tíos crían ovejas.",
+    "lv": "Wujek i ciocia hodują owce."
+   },
+   {
+    "es": "Es difícil criar a tres hijos sola.",
+    "lv": "Trudno jest samej wychowywać troje dzieci."
+   },
+   {
+    "es": "A Diego lo criaron sus abuelos.",
+    "lv": "Diega wychowali dziadkowie."
+   },
+   {
+    "es": "Mi vecino cría perros.",
+    "lv": "Mój sąsiad hoduje psy."
+   },
+   {
+    "es": "Han criado a sus hijos en el campo.",
+    "lv": "Wychowali swoje dzieci na wsi."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "educar",
+    "meaning": "wychowywać; kształcić",
+    "example": "Educar a un niño lleva tiempo. – Wychowanie dziecka wymaga czasu."
+   },
+   {
+    "word": "cultivar",
+    "meaning": "uprawiać (rośliny)",
+    "example": "Cultivamos tomates en el jardín. – Uprawiamy w ogrodzie pomidory."
+   },
+   {
+    "word": "crear",
+    "meaning": "tworzyć",
+    "example": "Quiero crear una página web. – Chcę stworzyć stronę internetową."
+   }
+  ],
+  "tip": [
+   "Z hijos lub niño to wychowywać, a z ovejas, gallinas lub perros – hodować.",
+   "Criarse znaczy „wychować się, dorastać”: Me crie en Bilbao. – Wychowałem się w Bilbao."
+  ],
+  "important": [
+   "„Uprawiać pomidory lub kwiaty” to cultivar, a nie criar.",
+   "Nie myl criar z crear: crear to tworzyć coś nowego."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "criar"
+     ],
+     "purple": [
+      "wychowywać",
+      "hodować"
+     ]
+    },
+    {
+     "blue": [
+      "a",
+      "criar a los hijos",
+      "criar ovejas"
+     ]
+    },
+    {
+     "blue": [
+      "í",
+      "crías",
+      "cría",
+      "crían",
+      "crio"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "crían"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hodują"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "criar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "wychowywać"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "criaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "wychowali"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cría"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hoduje"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "criado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Wychowali"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "educar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "wychowywać",
+       "kształcić"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "cultivar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "uprawiać"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "crear"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tworzyć"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "hijos",
+      "niño",
+      "ovejas",
+      "gallinas",
+      "perros"
+     ],
+     "purple": [
+      "wychowywać",
+      "hodować"
+     ]
+    },
+    {
+     "blue": [
+      "Criarse",
+      "Me crie en Bilbao."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "cultivar",
+      "criar"
+     ]
+    },
+    {
+     "blue": [
+      "criar",
+      "crear"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:163",
+  "level": "A2",
+  "es": "la liquidación",
+  "type": "POLY",
+  "translation": "Wyprzedaż • Rozliczenie • Likwidacja",
+  "forms": [
+   "liquidación"
+  ],
+  "explanation": [
+   "Główna myśl: liquidación w sklepie to wyprzedaż, gdy towary sprzedaje się bardzo tanio, żeby się ich pozbyć.",
+   "W pracy i księgowości to rozliczenie – końcowa wypłata lub zapłata całej należności.",
+   "W przypadku firmy la liquidación to likwidacja: firma przestaje istnieć."
+  ],
+  "examples": [
+   {
+    "es": "La tienda está en liquidación por cierre.",
+    "lv": "W sklepie trwa wyprzedaż z powodu zamknięcia."
+   },
+   {
+    "es": "Al dejar el trabajo recibí la liquidación.",
+    "lv": "Odchodząc z pracy, dostałem końcowe rozliczenie."
+   },
+   {
+    "es": "Los socios decidieron la liquidación de la empresa.",
+    "lv": "Wspólnicy zdecydowali o likwidacji firmy."
+   },
+   {
+    "es": "Compré este abrigo en una liquidación.",
+    "lv": "Kupiłem ten płaszcz na wyprzedaży."
+   },
+   {
+    "es": "La liquidación de la deuda es en marzo.",
+    "lv": "Rozliczenie długu jest w marcu."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "las rebajas",
+    "meaning": "przeceny; wyprzedaż sezonowa",
+    "example": "Las rebajas empiezan en enero. – Przeceny zaczynają się w styczniu."
+   },
+   {
+    "word": "el descuento",
+    "meaning": "zniżka, rabat",
+    "example": "Me han hecho un descuento. – Dali mi zniżkę."
+   },
+   {
+    "word": "líquido",
+    "meaning": "płynny; płyn",
+    "example": "El jabón es líquido. – Mydło jest w płynie."
+   }
+  ],
+  "tip": [
+   "Na witrynie sklepu to wyprzedaż, z trabajo lub deuda – rozliczenie, a z empresa – likwidacja.",
+   "Liquidación total znaczy, że sprzedaje się absolutnie wszystko."
+  ],
+  "important": [
+   "Zwykłe przeceny sezonowe w styczniu i lipcu to las rebajas, a nie la liquidación.",
+   "Sylabę qui wymawia się „ki”: litery u w słowie liquidación się nie wymawia."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "liquidación"
+     ],
+     "purple": [
+      "wyprzedaż"
+     ]
+    },
+    {
+     "purple": [
+      "rozliczenie"
+     ]
+    },
+    {
+     "blue": [
+      "la liquidación"
+     ],
+     "purple": [
+      "likwidacja"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "liquidación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "wyprzedaż"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "liquidación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "rozliczenie"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "liquidación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "likwidacji"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "liquidación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "wyprzedaży"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "liquidación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Rozliczenie"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "las rebajas"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "przeceny",
+       "wyprzedaż sezonowa"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el descuento"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "zniżka",
+       "rabat"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "líquido"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "płynny",
+       "płyn"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "trabajo",
+      "deuda",
+      "empresa"
+     ],
+     "purple": [
+      "wyprzedaż",
+      "rozliczenie",
+      "likwidacja"
+     ]
+    },
+    {
+     "blue": [
+      "Liquidación total"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "las rebajas",
+      "la liquidación"
+     ]
+    },
+    {
+     "blue": [
+      "qui",
+      "u",
+      "liquidación"
+     ]
+    }
+   ]
+  }
+ }
+]

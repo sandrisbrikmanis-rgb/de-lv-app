@@ -58,7 +58,7 @@
    "Wyrażenie a la carta oznacza wybieranie potraw z karty dań zamiast brania menu dnia."
   ],
   "important": [
-   "Carta nie pokaże ci drogi: mapa to el mapa.",
+   "Drogi carta ci nie pokaże: mapa to el mapa.",
    "Do płacenia służy la tarjeta, a nie la carta, choć po polsku też mówimy „karta”."
   ],
   "sectionAccents": {
@@ -213,7 +213,7 @@
    "important": [
     {
      "blue": [
-      "Carta",
+      "carta",
       "el mapa"
      ]
     },
@@ -905,9 +905,6 @@
      "blue": [
       "el supermercado",
       "la tienda"
-     ],
-     "purple": [
-      "sklep"
      ]
     },
     {
