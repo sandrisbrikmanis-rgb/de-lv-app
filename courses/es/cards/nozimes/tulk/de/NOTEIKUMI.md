@@ -1,0 +1,11 @@
+# Vācu valoda (de)
+- 1. rinda sākas ar „Hauptgedanke:”; uzruna „du”; pēdiņas „…“, iekšējās ‚…‘; jaunā pareizrakstība (dass, muss, ß pēc gara patskaņa).
+- Virsrakstā lietvārdi bez artikula, darbības vārdi nenoteiksmē, īpašības vārdi pamatformā, viss ar lielo sākumburtu (kā LV).
+- **Stāvi skaita kā Spānijā:** planta baja = Erdgeschoss, primer piso = erster Stock, segundo piso = zweiter Stock. LV skaitlis ir par vienu lielāks, to NEpārnes. Piezīme „latviski tas ir otrais stāvs” vāciski neder: raksti, ka to skaita tāpat kā vāciski.
+- usted → Sie/Ihnen/Ihr; tú → du; vosotros → ihr; ustedes → Sie.
+- Pagātne: ikdienas teikumos dabiski Perfekt („Ich habe … gekauft“), ar sein/haben/modālajiem un stāstījumā Präteritum. Laiks pēc spāņu teikuma.
+- Violets saliktiem darbības vārdiem: „_ruft_ … _an_“ (abas daļas atsevišķi), „_hat_“ viens pats nav violets, violets ir divdabis („hat … _geheilt_“).
+- Termini: Substantiv, Verb, Adjektiv, Adverb, Präposition, Artikel, Einzahl, Mehrzahl, männlich, weiblich, Akzent; „sarunvalodā” = „umgangssprachlich“, „in der Umgangssprache“.
+- Dzimtes un artikula piezīmes: vācu valodā IR artikuls un trīs dzimtes; LV „nav artikula” nepārnes. Dzimtes atšķirības („la leche ir sieviešu dzimtē, vāciski die Milch arī“) apgalvo tikai, ja tas ir taisnība.
+- Vācu vārdi, kas paši ir daudznozīmīgi (Bank, Schloss, Karte, Decke, Zug, Blatt, Birne), spāņu vārdam ar tām pašām nozīmēm vajag precizējumu iekavās.
+- Viltus draugi, ko vērts pieminēt „I” rindā, ja LV slazds vāciski neder: carta/Karte, gimnasio/Gymnasium, regalo/Regal, mantel/Mantel, compás/Kompass, bombero/Bomber.
