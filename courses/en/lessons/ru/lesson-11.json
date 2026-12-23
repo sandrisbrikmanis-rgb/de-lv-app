@@ -1,0 +1,837 @@
+{
+ "id": "lesson11",
+ "title": "Урок 11",
+ "subtitle": "have, not any / no, принадлежность и сложные существительные",
+ "intro": "Одиннадцатый урок: have, отрицание с not any и no, выражение принадлежности, сложные существительные и порядок слов с because.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Диалоги / предложения",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I have a brother.",
+       "lv": "У меня есть брат."
+      },
+      {
+       "id": "d.2",
+       "en": "You have a brother.",
+       "lv": "У тебя есть брат."
+      },
+      {
+       "id": "d.3",
+       "en": "He has a brother.",
+       "lv": "У него есть брат."
+      },
+      {
+       "id": "d.4",
+       "en": "She has a brother.",
+       "lv": "У неё есть брат."
+      },
+      {
+       "id": "d.5",
+       "en": "The child has a brother.",
+       "lv": "У ребёнка есть брат."
+      },
+      {
+       "id": "d.6",
+       "en": "We have a brother.",
+       "lv": "У нас есть брат."
+      },
+      {
+       "id": "d.7",
+       "en": "You have a brother.",
+       "lv": "У вас есть брат."
+      },
+      {
+       "id": "d.8",
+       "en": "They have a brother.",
+       "lv": "У них есть брат."
+      },
+      {
+       "id": "d.9",
+       "en": "I do not have any brothers.",
+       "lv": "У меня нет ни одного брата."
+      },
+      {
+       "id": "d.10",
+       "en": "You do not have any brothers.",
+       "lv": "У тебя нет ни одного брата."
+      },
+      {
+       "id": "d.11",
+       "en": "He does not have any brothers.",
+       "lv": "У него нет ни одного брата."
+      },
+      {
+       "id": "d.12",
+       "en": "She does not have any brothers.",
+       "lv": "У неё нет ни одного брата."
+      },
+      {
+       "id": "d.13",
+       "en": "The child does not have any brothers.",
+       "lv": "У ребёнка нет ни одного брата."
+      },
+      {
+       "id": "d.14",
+       "en": "We do not have any brothers.",
+       "lv": "У нас нет ни одного брата."
+      },
+      {
+       "id": "d.15",
+       "en": "You do not have any brothers.",
+       "lv": "У вас нет ни одного брата."
+      },
+      {
+       "id": "d.16",
+       "en": "They do not have any brothers.",
+       "lv": "У них нет ни одного брата."
+      },
+      {
+       "id": "d.17",
+       "en": "I have a room.",
+       "lv": "У меня есть комната."
+      },
+      {
+       "id": "d.18",
+       "en": "The room is not big, but it is bright and warm.",
+       "lv": "Комната небольшая, но светлая и тёплая."
+      },
+      {
+       "id": "d.19",
+       "en": "The room has a window.",
+       "lv": "В комнате есть окно."
+      },
+      {
+       "id": "d.20",
+       "en": "The window is wide.",
+       "lv": "Окно широкое."
+      },
+      {
+       "id": "d.21",
+       "en": "You have a desk.",
+       "lv": "У тебя есть письменный стол."
+      },
+      {
+       "id": "d.22",
+       "en": "There are three books there.",
+       "lv": "Там лежат три книги."
+      },
+      {
+       "id": "d.23",
+       "en": "Anna has a pen, a pencil and a rubber.",
+       "lv": "У Анны есть ручка, карандаш и ластик."
+      },
+      {
+       "id": "d.24",
+       "en": "Anna is writing and asks, “Frank, are you writing too?”",
+       "lv": "Анна пишет и спрашивает: «Фрэнк, ты тоже пишешь?»"
+      },
+      {
+       "id": "d.25",
+       "en": "Frank answers, “I cannot write. I do not have an exercise book, a pencil or a rubber.”",
+       "lv": "Фрэнк отвечает: «Я не могу писать. У меня нет ни тетради, ни карандаша, ни ластика»."
+      },
+      {
+       "id": "d.26",
+       "en": "Anna says, “Take this exercise book and this pencil. We will work together.”",
+       "lv": "Анна говорит: «Возьми эту тетрадь и этот карандаш. Мы будем работать вместе»."
+      },
+      {
+       "id": "d.27",
+       "en": "Anna and Frank often work together.",
+       "lv": "Анна и Фрэнк часто работают вместе."
+      },
+      {
+       "id": "d.28",
+       "en": "They are friends.",
+       "lv": "Они друзья."
+      },
+      {
+       "id": "d.29",
+       "en": "What do you have? I have a wardrobe, a table and two chairs.",
+       "lv": "Что у тебя есть? У меня есть шкаф, стол и два стула."
+      },
+      {
+       "id": "d.30",
+       "en": "What do you have? We have a table lamp, a bookshelf and a map.",
+       "lv": "Что у вас есть? У нас есть настольная лампа, книжная полка и географическая карта."
+      },
+      {
+       "id": "d.31",
+       "en": "Who is happy?",
+       "lv": "Кто счастлив?"
+      },
+      {
+       "id": "d.32",
+       "en": "I am happy because I have a father and a mother.",
+       "lv": "Я счастлив, потому что у меня есть отец и мать."
+      },
+      {
+       "id": "d.33",
+       "en": "We are happy because we have brothers and sisters.",
+       "lv": "Мы счастливы, потому что у нас есть братья и сёстры."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Слова",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "I have",
+       "lv": "у меня есть",
+       "ipa": "ай хæв"
+      },
+      {
+       "id": "v.2",
+       "en": "you have",
+       "lv": "у тебя есть",
+       "ipa": "йу: хæв"
+      },
+      {
+       "id": "v.3",
+       "en": "he has",
+       "lv": "у него есть",
+       "ipa": "хи: хæз"
+      },
+      {
+       "id": "v.4",
+       "en": "we have",
+       "lv": "у нас есть",
+       "ipa": "уи: хæв"
+      },
+      {
+       "id": "v.5",
+       "en": "you have",
+       "lv": "у вас есть",
+       "ipa": "йу: хæв"
+      },
+      {
+       "id": "v.6",
+       "en": "they have",
+       "lv": "у них есть",
+       "ipa": "ðэй хæв"
+      },
+      {
+       "id": "v.7",
+       "en": "the brother",
+       "lv": "брат",
+       "ipa": "ðэ БРАÐа"
+      },
+      {
+       "id": "v.8",
+       "en": "the brothers",
+       "lv": "братья",
+       "ipa": "ðэ БРАÐаз"
+      },
+      {
+       "id": "v.9",
+       "en": "the room",
+       "lv": "комната",
+       "ipa": "ðэ ру:м"
+      },
+      {
+       "id": "v.10",
+       "en": "is not",
+       "lv": "не является",
+       "ipa": "из нот"
+      },
+      {
+       "id": "v.11",
+       "en": "big",
+       "lv": "большой",
+       "ipa": "биг"
+      },
+      {
+       "id": "v.12",
+       "en": "bright",
+       "lv": "светлый",
+       "ipa": "брайт"
+      },
+      {
+       "id": "v.13",
+       "en": "warm",
+       "lv": "тёплый",
+       "ipa": "уо:м"
+      },
+      {
+       "id": "v.14",
+       "en": "wide",
+       "lv": "широкий",
+       "ipa": "уайд"
+      },
+      {
+       "id": "v.15",
+       "en": "the desk",
+       "lv": "письменный стол",
+       "ipa": "ðэ дэск"
+      },
+      {
+       "id": "v.16",
+       "en": "there",
+       "lv": "там",
+       "ipa": "ðэа"
+      },
+      {
+       "id": "v.17",
+       "en": "not any",
+       "lv": "ни один, ни одна; никакой",
+       "ipa": "нот ЭНи"
+      },
+      {
+       "id": "v.18",
+       "en": "together",
+       "lv": "вместе",
+       "ipa": "тэГЭÐа"
+      },
+      {
+       "id": "v.19",
+       "en": "often",
+       "lv": "часто",
+       "ipa": "ОФэн"
+      },
+      {
+       "id": "v.20",
+       "en": "the friend",
+       "lv": "друг",
+       "ipa": "ðэ фрэнд"
+      },
+      {
+       "id": "v.21",
+       "en": "the friends",
+       "lv": "друзья",
+       "ipa": "ðэ фрэндз"
+      },
+      {
+       "id": "v.22",
+       "en": "the wardrobe",
+       "lv": "шкаф",
+       "ipa": "ðэ УО:дроуб"
+      },
+      {
+       "id": "v.23",
+       "en": "the chair",
+       "lv": "стул",
+       "ipa": "ðэ чэа"
+      },
+      {
+       "id": "v.24",
+       "en": "the chairs",
+       "lv": "стулья",
+       "ipa": "ðэ чэаз"
+      },
+      {
+       "id": "v.25",
+       "en": "the table lamp",
+       "lv": "настольная лампа",
+       "ipa": "ðэ ТЭЙБл лæмп"
+      },
+      {
+       "id": "v.26",
+       "en": "the bookshelf",
+       "lv": "книжная полка",
+       "ipa": "ðэ БУКшэлф"
+      },
+      {
+       "id": "v.27",
+       "en": "the map",
+       "lv": "географическая карта",
+       "ipa": "ðэ мæп"
+      },
+      {
+       "id": "v.28",
+       "en": "the rubber",
+       "lv": "ластик",
+       "ipa": "ðэ РАБа"
+      },
+      {
+       "id": "v.29",
+       "en": "happy",
+       "lv": "счастливый",
+       "ipa": "ХÆпи"
+      },
+      {
+       "id": "v.30",
+       "en": "because",
+       "lv": "потому что",
+       "ipa": "биКОЗ"
+      },
+      {
+       "id": "v.31",
+       "en": "the sister",
+       "lv": "сестра",
+       "ipa": "ðэ СИСта"
+      },
+      {
+       "id": "v.32",
+       "en": "the sisters",
+       "lv": "сёстры",
+       "ipa": "ðэ СИСтаз"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Произношение",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Букву h в начале слова произносят как лёгкий выдох, а не как русское х: *have* (хæв), *happy* (ХÆпи)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Буквы th в середине слова между гласными часто произносят звонко, в скобках ð: *brother* (БРАÐа), *together* (тэГЭÐа)."
+      },
+      {
+       "id": "i.3",
+       "lv": "В слове *friend* буквы ie произносят как краткое э: (фрэнд). В слове *often* букву t многие не произносят: (ОФэн). Правильно и с t."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Грамматика",
+   "groups": [
+    {
+     "title": "*have* — принадлежность",
+     "id": "g-have",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "С помощью *have* в английском языке выражают принадлежность. По-русски говорят: у меня есть, у тебя есть, у него есть и т. д. После *he*, *she* и *it* форма — *has*."
+      },
+      {
+       "id": "g1.1",
+       "en": "I have",
+       "lv": "у меня есть"
+      },
+      {
+       "id": "g1.2",
+       "en": "you have",
+       "lv": "у тебя есть"
+      },
+      {
+       "id": "g1.3",
+       "en": "he / she has",
+       "lv": "у него / у неё есть"
+      },
+      {
+       "id": "g1.4",
+       "en": "we have",
+       "lv": "у нас есть"
+      },
+      {
+       "id": "g1.5",
+       "en": "you have",
+       "lv": "у вас есть"
+      },
+      {
+       "id": "g1.6",
+       "en": "they have",
+       "lv": "у них есть"
+      }
+     ]
+    },
+    {
+     "title": "Русское «у меня» и английское подлежащее",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "В русском языке тот, кому что-то принадлежит, стоит в родительном падеже с предлогом «у» (у меня, у отца). В английском это подлежащее, и оно стоит первым: *I*, *the father*."
+      },
+      {
+       "id": "g2.2",
+       "en": "I have a table.",
+       "lv": "У меня есть стол."
+      },
+      {
+       "id": "g2.3",
+       "en": "The father has a book.",
+       "lv": "У отца есть книга."
+      },
+      {
+       "id": "g2.4",
+       "en": "They have a pencil.",
+       "lv": "У них есть карандаш."
+      }
+     ]
+    },
+    {
+     "title": "Вопрос и отрицание",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Как и с другими глаголами, на помощь берут *do* или *does*. После *does* говорят *have*, а не *has*."
+      },
+      {
+       "id": "g3.2",
+       "en": "Do you have a desk?",
+       "lv": "У тебя есть письменный стол?"
+      },
+      {
+       "id": "g3.3",
+       "en": "Does he have a desk?",
+       "lv": "У него есть письменный стол?"
+      },
+      {
+       "id": "g3.4",
+       "en": "He does not have a desk.",
+       "lv": "У него нет письменного стола."
+      }
+     ]
+    },
+    {
+     "title": "*have got* — в разговорной речи",
+     "id": "g-got",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "В Великобритании в разговоре очень часто говорят *have got*. Значение то же: *I have got* = *I have*. Коротко: *I've got*, *he's got*."
+      },
+      {
+       "id": "g4.2",
+       "en": "I have got a brother.",
+       "lv": "У меня есть брат."
+      },
+      {
+       "id": "g4.3",
+       "en": "Have you got a brother?",
+       "lv": "У тебя есть брат?"
+      },
+      {
+       "id": "g4.4",
+       "en": "He has not got a brother.",
+       "lv": "У него нет брата."
+      }
+     ]
+    },
+    {
+     "title": "*have* — повелительное наклонение",
+     "id": "g-pav",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "Have patience!",
+       "lv": "Терпение! (тебе или вам)"
+      },
+      {
+       "id": "g5.2",
+       "en": "Mrs Miller, please have patience!",
+       "lv": "Миссис Миллер, пожалуйста, терпение!"
+      },
+      {
+       "id": "g5.3",
+       "en": "Have a nice day!",
+       "lv": "Хорошего дня!"
+      }
+     ]
+    },
+    {
+     "title": "Отрицание с *not any* и *no*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "В русском языке отрицание двойное: «нет ни одного». В английском отрицают только один раз: либо *not ... any*, либо *no*."
+      },
+      {
+       "id": "g6.2",
+       "en": "I do not have any brothers.",
+       "lv": "У меня нет ни одного брата."
+      },
+      {
+       "id": "g6.3",
+       "en": "I have no brothers.",
+       "lv": "У меня нет ни одного брата."
+      },
+      {
+       "id": "g6.4",
+       "lv": "После *any* и *no* исчисляемые слова обычно ставят во множественном числе. Если отрицают несколько предметов, их соединяют словом *or*: *I do not have a pen or a pencil.* — У меня нет ни ручки, ни карандаша."
+      }
+     ]
+    },
+    {
+     "title": "Порядок слов с *because*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*because* означает «потому что». После него порядок слов не меняется. Запятую перед *because*, в отличие от русского языка, обычно не ставят."
+      },
+      {
+       "id": "g7.2",
+       "en": "I am happy because I have brothers.",
+       "lv": "Я счастлив, потому что у меня есть братья."
+      },
+      {
+       "id": "g7.3",
+       "en": "We are happy because we have sisters.",
+       "lv": "Мы счастливы, потому что у нас есть сёстры."
+      }
+     ]
+    },
+    {
+     "title": "Чьё это? Окончание *'s*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Владельца называют первым и добавляют *'s*. Если слово стоит во множественном числе и оканчивается на -s, добавляют только апостроф."
+      },
+      {
+       "id": "g8.2",
+       "en": "Anna's book",
+       "lv": "книга Анны"
+      },
+      {
+       "id": "g8.3",
+       "en": "the teacher's desk",
+       "lv": "письменный стол учителя"
+      },
+      {
+       "id": "g8.4",
+       "en": "the pupils' books",
+       "lv": "книги учеников"
+      }
+     ]
+    },
+    {
+     "title": "Сложные существительные",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Два существительных ставят рядом. Главное — последнее слово, а первое говорит, какое оно. Часть сложных слов пишут слитно, часть — раздельно. Ударение обычно падает на первое слово."
+      },
+      {
+       "id": "g9.2",
+       "en": "the table + the lamp = the table lamp",
+       "lv": "настольная лампа"
+      },
+      {
+       "id": "g9.3",
+       "en": "the book + the shelf = the bookshelf",
+       "lv": "книжная полка"
+      },
+      {
+       "id": "g9.4",
+       "en": "the exercise + the book = the exercise book",
+       "lv": "тетрадь"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Переведи",
+   "intro": "Скажи по-английски. Ответ потом будет виден на карточке.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Что у тебя есть?",
+       "en": "What do you have?",
+       "also": [
+        "What have you got?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "У меня есть книги.",
+       "en": "I have books.",
+       "also": [
+        "I have some books.",
+        "I've got books."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Какие книги?",
+       "en": "What are the books like?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Книги толстые.",
+       "en": "The books are thick."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Миссис Миллер, у Вас есть тетради?",
+       "en": "Mrs Miller, do you have any exercise books?",
+       "also": [
+        "Mrs Miller, do you have exercise books?",
+        "Mrs Miller, have you got any exercise books?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "У меня нет ни одной тетради.",
+       "en": "I do not have any exercise books.",
+       "also": [
+        "I don't have any exercise books.",
+        "I have no exercise books.",
+        "I haven't got any exercise books."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "У Фрэнка нет ни карандаша, ни ластика.",
+       "en": "Frank does not have a pencil or a rubber.",
+       "also": [
+        "Frank doesn't have a pencil or a rubber.",
+        "Frank does not have any pencils or rubbers.",
+        "Frank has no pencil and no rubber.",
+        "Frank hasn't got a pencil or a rubber."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Какая комната?",
+       "en": "What is the room like?",
+       "also": [
+        "What's the room like?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Комната большая, светлая и тёплая.",
+       "en": "The room is big, bright and warm.",
+       "also": [
+        "The room is large, bright and warm."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "У тебя есть письменный стол?",
+       "en": "Do you have a desk?",
+       "also": [
+        "Have you got a desk?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Да, у меня есть письменный стол и настольная лампа.",
+       "en": "Yes, I have a desk and a table lamp.",
+       "also": [
+        "Yes, I've got a desk and a table lamp."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Что есть у учителя?",
+       "en": "What does the teacher have?",
+       "also": [
+        "What has the teacher got?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "У учителя много книг и книжная полка.",
+       "en": "The teacher has many books and a bookshelf.",
+       "also": [
+        "The teacher has a lot of books and a bookshelf."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Кто счастлив?",
+       "en": "Who is happy?",
+       "also": [
+        "Who's happy?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Ребёнок счастлив, потому что у него есть отец и мать.",
+       "en": "The child is happy because he has a father and a mother.",
+       "also": [
+        "The child is happy because she has a father and a mother.",
+        "The child is happy because the child has a father and a mother."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Что делает Анна?",
+       "en": "What is Anna doing?",
+       "also": [
+        "What's Anna doing?"
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Она пишет.",
+       "en": "She is writing.",
+       "also": [
+        "She's writing."
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Фрэнк тоже пишет?",
+       "en": "Is Frank writing too?",
+       "also": [
+        "Is Frank also writing?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Нет, Фрэнк не пишет, он рисует.",
+       "en": "No, Frank is not writing; he is drawing.",
+       "also": [
+        "No, Frank isn't writing; he's drawing."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Они стоят?",
+       "en": "Are they standing?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Нет, они садятся и учатся.",
+       "en": "No, they are sitting down and studying.",
+       "also": [
+        "No, they're sitting down and studying.",
+        "No, they sit down and study."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

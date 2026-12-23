@@ -1,0 +1,829 @@
+{
+ "id": "lesson16",
+ "title": "Урок 16",
+ "subtitle": "кому? — who … to?, give, come closer",
+ "intro": "Шестнадцатый урок: кому? (who … to?), give (давать, дарить), belong to, come closer to и упражнения.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Текст / Чтение",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Who is the father giving a book to?",
+       "lv": "Кому отец дарит книгу?"
+      },
+      {
+       "id": "d.2",
+       "en": "The father is giving his son a book.",
+       "lv": "Отец дарит сыну книгу."
+      },
+      {
+       "id": "d.3",
+       "en": "The father is giving his sons books.",
+       "lv": "Отец дарит сыновьям книги."
+      },
+      {
+       "id": "d.4",
+       "en": "Who is the mother coming closer to?",
+       "lv": "К кому приближается мать?"
+      },
+      {
+       "id": "d.5",
+       "en": "The mother is coming closer to her daughter.",
+       "lv": "Мать приближается к дочери."
+      },
+      {
+       "id": "d.6",
+       "en": "The mother is coming closer to her daughters.",
+       "lv": "Мать приближается к дочерям."
+      },
+      {
+       "id": "d.7",
+       "en": "Who is the farmer giving bread and milk to?",
+       "lv": "Кому фермерша даёт хлеб и молоко?"
+      },
+      {
+       "id": "d.8",
+       "en": "The farmer is giving the child bread and milk.",
+       "lv": "Фермерша даёт ребёнку хлеб и молоко."
+      },
+      {
+       "id": "d.9",
+       "en": "The farmer is giving the children bread and milk.",
+       "lv": "Фермерша даёт детям хлеб и молоко."
+      },
+      {
+       "id": "d.10",
+       "en": "Who do the children obey?",
+       "lv": "Кого слушаются дети?"
+      },
+      {
+       "id": "d.11",
+       "en": "They obey their parents.",
+       "lv": "Они слушаются родителей."
+      },
+      {
+       "id": "d.12",
+       "en": "Who does the dog obey?",
+       "lv": "Кого слушается собака?"
+      },
+      {
+       "id": "d.13",
+       "en": "The dog obeys the farmer.",
+       "lv": "Собака слушается фермера."
+      },
+      {
+       "id": "d.14",
+       "en": "Who do the fields, the meadows and the forests belong to?",
+       "lv": "Кому принадлежат поля, луга и леса?"
+      },
+      {
+       "id": "d.15",
+       "en": "The fields, the meadows and the forests belong to the farmers.",
+       "lv": "Поля, луга и леса принадлежат крестьянам и крестьянкам."
+      },
+      {
+       "id": "d.16",
+       "en": "Who is the dog following?",
+       "lv": "За кем следует собака?"
+      },
+      {
+       "id": "d.17",
+       "en": "The dog is following the hunter.",
+       "lv": "Собака следует за охотником."
+      },
+      {
+       "id": "d.18",
+       "en": "The dog is loyal to the hunter.",
+       "lv": "Собака верна охотнику."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Слова",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "who … to?",
+       "lv": "кому?",
+       "ipa": "ху: … ту"
+      },
+      {
+       "id": "v.2",
+       "en": "give (as a present)",
+       "lv": "дарить",
+       "ipa": "гив (æз э ПРЭзнт)"
+      },
+      {
+       "id": "v.3",
+       "en": "to the son",
+       "lv": "сыну",
+       "ipa": "ту ðэ сан"
+      },
+      {
+       "id": "v.4",
+       "en": "to the sons",
+       "lv": "сыновьям",
+       "ipa": "ту ðэ санз"
+      },
+      {
+       "id": "v.5",
+       "en": "come closer (to)",
+       "lv": "приближаться",
+       "ipa": "кам КЛОУса (ту)"
+      },
+      {
+       "id": "v.6",
+       "en": "I come closer",
+       "lv": "я приближаюсь",
+       "ipa": "ай кам КЛОУса"
+      },
+      {
+       "id": "v.7",
+       "en": "you come closer",
+       "lv": "ты приближаешься",
+       "ipa": "йу: кам КЛОУса"
+      },
+      {
+       "id": "v.8",
+       "en": "give",
+       "lv": "давать",
+       "ipa": "гив"
+      },
+      {
+       "id": "v.9",
+       "en": "I give",
+       "lv": "я даю",
+       "ipa": "ай гив"
+      },
+      {
+       "id": "v.10",
+       "en": "you give",
+       "lv": "ты даёшь",
+       "ipa": "йу: гив"
+      },
+      {
+       "id": "v.11",
+       "en": "he gives",
+       "lv": "он даёт",
+       "ipa": "хи: гивз"
+      },
+      {
+       "id": "v.12",
+       "en": "the farmer",
+       "lv": "фермерша",
+       "ipa": "ðэ ФА:ма"
+      },
+      {
+       "id": "v.13",
+       "en": "the bread",
+       "lv": "хлеб",
+       "ipa": "ðэ брэд"
+      },
+      {
+       "id": "v.14",
+       "en": "the milk",
+       "lv": "молоко",
+       "ipa": "ðэ милк"
+      },
+      {
+       "id": "v.15",
+       "en": "obey",
+       "lv": "слушаться",
+       "ipa": "эБЭЙ"
+      },
+      {
+       "id": "v.16",
+       "en": "the farmer",
+       "lv": "фермер",
+       "ipa": "ðэ ФА:ма"
+      },
+      {
+       "id": "v.17",
+       "en": "belong to",
+       "lv": "принадлежать",
+       "ipa": "биЛОНГ ту"
+      },
+      {
+       "id": "v.18",
+       "en": "the field",
+       "lv": "поле",
+       "ipa": "ðэ фи:лд"
+      },
+      {
+       "id": "v.19",
+       "en": "the fields",
+       "lv": "поля",
+       "ipa": "ðэ фи:лдз"
+      },
+      {
+       "id": "v.20",
+       "en": "the meadow",
+       "lv": "луг",
+       "ipa": "ðэ МЭдоу"
+      },
+      {
+       "id": "v.21",
+       "en": "the meadows",
+       "lv": "луга",
+       "ipa": "ðэ МЭдоуз"
+      },
+      {
+       "id": "v.22",
+       "en": "the forest",
+       "lv": "лес",
+       "ipa": "ðэ ФОрист"
+      },
+      {
+       "id": "v.23",
+       "en": "the forests",
+       "lv": "леса",
+       "ipa": "ðэ ФОристс"
+      },
+      {
+       "id": "v.24",
+       "en": "the farmer",
+       "lv": "крестьянин",
+       "ipa": "ðэ ФА:ма"
+      },
+      {
+       "id": "v.25",
+       "en": "the farmer",
+       "lv": "крестьянка",
+       "ipa": "ðэ ФА:ма"
+      },
+      {
+       "id": "v.32",
+       "lv": "Фермер, фермерша, крестьянин и крестьянка по-английски — одно и то же слово: *farmer*."
+      },
+      {
+       "id": "v.26",
+       "en": "follow",
+       "lv": "следовать",
+       "ipa": "ФОлоу"
+      },
+      {
+       "id": "v.27",
+       "en": "the hunter",
+       "lv": "охотник",
+       "ipa": "ðэ ХАНта"
+      },
+      {
+       "id": "v.28",
+       "en": "loyal",
+       "lv": "верный",
+       "ipa": "ЛОЙэл"
+      },
+      {
+       "id": "v.29",
+       "en": "him, her",
+       "lv": "ему, ей",
+       "ipa": "хим, хэ:"
+      },
+      {
+       "id": "v.30",
+       "en": "them",
+       "lv": "им",
+       "ipa": "ðэм"
+      },
+      {
+       "id": "v.31",
+       "en": "the parents",
+       "lv": "родители",
+       "ipa": "ðэ ПЭАрэнтс"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Грамматика",
+   "groups": [
+    {
+     "title": "Кому? — *who … to?*",
+     "id": "g-kam",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "В английском языке существительное не меняется по падежам, только принадлежность (чей?) показывает *'s*. Русскому «кому?» соответствует порядок слов или предлог *to*. В вопросе *to* обычно стоит в конце предложения."
+      },
+      {
+       "id": "g1.2",
+       "en": "Who is the farmer giving bread to?",
+       "lv": "Кому фермерша даёт хлеб?"
+      },
+      {
+       "id": "g1.3",
+       "en": "The farmer is giving the child bread.",
+       "lv": "Фермерша даёт ребёнку хлеб."
+      }
+     ]
+    },
+    {
+     "title": "Единственное число",
+     "id": "g-vsk",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "С *to* меняется только то, что стоит перед существительным. Само слово остаётся таким же."
+      },
+      {
+       "id": "g2.1",
+       "en": "the son → to the son",
+       "lv": "сын → сыну"
+      },
+      {
+       "id": "g2.2",
+       "en": "the daughter → to the daughter",
+       "lv": "дочь → дочери"
+      },
+      {
+       "id": "g2.3",
+       "en": "the child → to the child",
+       "lv": "ребёнок → ребёнку"
+      },
+      {
+       "id": "g2.4",
+       "en": "a son → to a son",
+       "lv": "(какой-то) сын → (какому-то) сыну"
+      },
+      {
+       "id": "g2.5",
+       "en": "a mother → to a mother",
+       "lv": "(какая-то) мать → (какой-то) матери"
+      }
+     ]
+    },
+    {
+     "title": "Множественное число",
+     "id": "g-dsk",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Во множественном числе так же."
+      },
+      {
+       "id": "g3.1",
+       "en": "the sons → to the sons",
+       "lv": "сыновья → сыновьям"
+      },
+      {
+       "id": "g3.2",
+       "en": "the daughters → to the daughters",
+       "lv": "дочери → дочерям"
+      },
+      {
+       "id": "g3.3",
+       "en": "the children → to the children",
+       "lv": "дети → детям"
+      }
+     ]
+    },
+    {
+     "title": "Два порядка слов",
+     "id": "g-kartiba",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "После *give* можно сказать двояко. Если сначала называют, кому дают, *to* нет. Если сначала называют, что дают, перед человеком нужно *to*."
+      },
+      {
+       "id": "g4.2",
+       "en": "The father is giving his son a book.",
+       "lv": "Отец дарит сыну книгу. (кому + что)"
+      },
+      {
+       "id": "g4.3",
+       "en": "The father is giving a book to his son.",
+       "lv": "Отец дарит книгу сыну. (что + *to* + кому)"
+      },
+      {
+       "id": "g4.4",
+       "en": "The father is giving him a book.",
+       "lv": "Отец дарит ему книгу."
+      },
+      {
+       "id": "g4.5",
+       "lv": "По-русски достаточно слова «сыну», а по-английски обычно говорят, чей это сын: *his son*, *her daughter*, *their parents*."
+      }
+     ]
+    },
+    {
+     "title": "С *to* или без *to*?",
+     "id": "g-to",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Русское «кому?» — это не всегда *to*. Эти слова нужно выучить вместе с *to* или без него."
+      },
+      {
+       "id": "g5.2",
+       "en": "belong to, come closer to, be loyal to",
+       "lv": "принадлежать, приближаться, быть верным — с *to*"
+      },
+      {
+       "id": "g5.3",
+       "en": "obey, follow",
+       "lv": "слушаться, следовать — без *to*"
+      },
+      {
+       "id": "g5.4",
+       "en": "The father is calling his son.",
+       "lv": "Отец зовёт сына."
+      },
+      {
+       "id": "g5.5",
+       "en": "The father is coming closer to his son.",
+       "lv": "Отец приближается к сыну."
+      }
+     ]
+    },
+    {
+     "title": "*give* — давать",
+     "id": "g-give",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "*give* означает и «давать», и «дарить». Если нужно ясно сказать, что это подарок, добавляют *as a present*."
+      },
+      {
+       "id": "g6.1",
+       "en": "I give",
+       "lv": "я даю"
+      },
+      {
+       "id": "g6.2",
+       "en": "you give",
+       "lv": "ты даёшь"
+      },
+      {
+       "id": "g6.3",
+       "en": "he / she gives",
+       "lv": "он / она даёт"
+      },
+      {
+       "id": "g6.4",
+       "en": "we give",
+       "lv": "мы даём"
+      },
+      {
+       "id": "g6.5",
+       "en": "you give",
+       "lv": "вы даёте"
+      },
+      {
+       "id": "g6.6",
+       "en": "they give",
+       "lv": "они дают"
+      }
+     ]
+    },
+    {
+     "title": "*come closer* — приближаться",
+     "id": "g-closer",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Буквально это «подходить ближе». Меняется только *come*; перед человеком или предметом ставят *to*."
+      },
+      {
+       "id": "g7.1",
+       "en": "I come closer",
+       "lv": "я приближаюсь"
+      },
+      {
+       "id": "g7.2",
+       "en": "you come closer",
+       "lv": "ты приближаешься"
+      },
+      {
+       "id": "g7.3",
+       "en": "he / she comes closer",
+       "lv": "он / она приближается"
+      },
+      {
+       "id": "g7.4",
+       "en": "we come closer",
+       "lv": "мы приближаемся"
+      },
+      {
+       "id": "g7.5",
+       "en": "you come closer",
+       "lv": "вы приближаетесь"
+      },
+      {
+       "id": "g7.6",
+       "en": "they come closer",
+       "lv": "они приближаются"
+      }
+     ]
+    },
+    {
+     "title": "Где добавляют -s",
+     "id": "g-s",
+     "items": [
+      {
+       "id": "g8.1",
+       "en": "I follow, you follow, he follows",
+       "lv": "следовать"
+      },
+      {
+       "id": "g8.2",
+       "en": "I obey, you obey, he obeys",
+       "lv": "слушаться (перед y стоит гласная, поэтому y остаётся)"
+      },
+      {
+       "id": "g8.3",
+       "en": "it belongs, they belong",
+       "lv": "принадлежать"
+      },
+      {
+       "id": "g8.4",
+       "lv": "*belong* не используют с -ing: *The forest belongs to the farmer.* — Лес принадлежит крестьянину."
+      }
+     ]
+    },
+    {
+     "title": "Без артикля",
+     "id": "g-bez",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Вещества и многие продукты, например хлеб и молоко, нельзя посчитать, поэтому перед ними нет *a* (но: *an apple*). Если речь идёт о хлебе или молоке вообще, нет и *the*."
+      },
+      {
+       "id": "g9.2",
+       "en": "The farmer is giving the child bread and milk.",
+       "lv": "Фермерша даёт ребёнку хлеб и молоко."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Произношение",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Буквы ow в конце слова часто произносят как оу: *meadow* (МЭдоу), *follow* (ФОлоу)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Буквы ea могут звучать и как краткое э: *bread* (брэд), *meadow* (МЭдоу)."
+      },
+      {
+       "id": "i.3",
+       "lv": "В слове *closer* букву s произносят как с, а не з: *closer* (КЛОУса)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Буквы ie в середине слова часто звучат как долгое и: *field* (фи:лд)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Буквы ey в слове *obey* звучат как эй: *obey* (эБЭЙ)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Упражнение",
+   "intro": "После *call* (звать) человека называют сразу. После *come closer* (приближаться) нужно *to*.",
+   "groups": [
+    {
+     "title": "Вставь *the* или *to the*",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "en": "The father is calling ... man.",
+       "answer": "The father is calling the man."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "en": "The father is coming closer ... farmer.",
+       "answer": "The father is coming closer to the farmer."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "en": "The father is calling ... woman.",
+       "answer": "The father is calling the woman."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "en": "The father is calling ... child.",
+       "answer": "The father is calling the child."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "en": "The father is coming closer ... daughter.",
+       "answer": "The father is coming closer to the daughter."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "en": "The father is coming closer ... teacher.",
+       "answer": "The father is coming closer to the teacher."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "en": "The father is calling ... son.",
+       "answer": "The father is calling the son."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "en": "The father is coming closer ... carpenter.",
+       "answer": "The father is coming closer to the carpenter."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "en": "The father is calling ... young woman.",
+       "answer": "The father is calling the young woman."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "en": "The father is calling ... teacher.",
+       "answer": "The father is calling the teacher."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "en": "The father is coming closer ... girl.",
+       "answer": "The father is coming closer to the girl."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "en": "The father is calling ... aunt.",
+       "answer": "The father is calling the aunt."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "en": "The father is coming closer ... hunter.",
+       "answer": "The father is coming closer to the hunter."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "en": "The father is calling ... farmer.",
+       "answer": "The father is calling the farmer."
+      }
+     ]
+    },
+    {
+     "title": "Поставь во множественное число",
+     "items": [
+      {
+       "id": "u.1",
+       "en": "The father is calling the man, the woman, the child, the son, the young woman, the aunt. → The father is calling the men, the women, the children, the sons, the young women, the aunts.",
+       "lv": "единственное число → множественное число"
+      },
+      {
+       "id": "u.2",
+       "en": "The father is coming closer to the farmer, the daughter, the teacher, the carpenter, the girl, the hunter. → The father is coming closer to the farmers, the daughters, the teachers, the carpenters, the girls, the hunters.",
+       "lv": "единственное число → множественное число"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Переведи",
+   "intro": "Скажи по-английски. Ответ потом будет виден на карточке. Для мужчины и женщины в английском одно слово: фермеры и фермерши — *the farmers*.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Кого зовёт отец?",
+       "en": "Who is the father calling?",
+       "also": [
+        "Who's the father calling?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Он зовёт сына и дочь.",
+       "en": "He is calling his son and his daughter.",
+       "also": [
+        "He's calling his son and his daughter.",
+        "He is calling his son and daughter.",
+        "He is calling the son and the daughter."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Кому принадлежит этот лес?",
+       "en": "Who does this forest belong to?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Этот лес принадлежит крестьянину.",
+       "en": "This forest belongs to the farmer."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Кого слушается собака?",
+       "en": "Who does the dog obey?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Собака слушается фермеров и фермерш.",
+       "en": "The dog obeys the farmers."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Сколько собак у охотника?",
+       "en": "How many dogs does the hunter have?",
+       "also": [
+        "How many dogs has the hunter got?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "У охотника пять собак.",
+       "en": "The hunter has five dogs.",
+       "also": [
+        "The hunter has got five dogs."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Какая собака?",
+       "en": "What is the dog like?",
+       "also": [
+        "What's the dog like?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Собака верная.",
+       "en": "The dog is loyal."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Какие собаки?",
+       "en": "What are the dogs like?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Собаки верные.",
+       "en": "The dogs are loyal."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Кто приближается к ученикам и ученицам?",
+       "en": "Who is coming closer to the pupils?",
+       "also": [
+        "Who's coming closer to the pupils?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Учитель приближается к ученикам и ученицам.",
+       "en": "The teacher is coming closer to the pupils."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

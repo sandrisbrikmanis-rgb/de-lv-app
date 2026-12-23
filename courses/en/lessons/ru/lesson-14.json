@@ -1,0 +1,651 @@
+{
+ "id": "lesson14",
+ "title": "Урок 14",
+ "subtitle": "have to / must, want to, like",
+ "intro": "Четырнадцатый урок: have to и must (нужно, должен), want to (хотеть) и like (нравиться, в том числе о еде).",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Текст / Чтение",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I have to study because I want to make progress.",
+       "lv": "Мне нужно учиться, потому что я хочу продвигаться вперёд."
+      },
+      {
+       "id": "d.2",
+       "en": "You have to study because you want to make progress.",
+       "lv": "Тебе нужно учиться, потому что ты хочешь продвигаться вперёд."
+      },
+      {
+       "id": "d.3",
+       "en": "He has to study because he wants to make progress.",
+       "lv": "Ему нужно учиться, потому что он хочет продвигаться вперёд."
+      },
+      {
+       "id": "d.4",
+       "en": "She has to study because she wants to make progress.",
+       "lv": "Ей нужно учиться, потому что она хочет продвигаться вперёд."
+      },
+      {
+       "id": "d.5",
+       "en": "The child has to study because he wants to make progress.",
+       "lv": "Ребёнку нужно учиться, потому что он хочет продвигаться вперёд."
+      },
+      {
+       "id": "d.6",
+       "en": "We have to study because we want to make progress.",
+       "lv": "Нам нужно учиться, потому что мы хотим продвигаться вперёд."
+      },
+      {
+       "id": "d.7",
+       "en": "You have to study because you want to make progress.",
+       "lv": "Вам нужно учиться, потому что вы хотите продвигаться вперёд."
+      },
+      {
+       "id": "d.8",
+       "en": "They have to study because they want to make progress.",
+       "lv": "Им нужно учиться, потому что они хотят продвигаться вперёд."
+      },
+      {
+       "id": "d.9",
+       "en": "I do not want to eat the soup because I do not like it.",
+       "lv": "Я не хочу есть суп, потому что он мне не нравится."
+      },
+      {
+       "id": "d.10",
+       "en": "You do not want to eat the soup because you do not like it.",
+       "lv": "Ты не хочешь есть суп, потому что он тебе не нравится."
+      },
+      {
+       "id": "d.11",
+       "en": "He does not want to eat the soup because he does not like it.",
+       "lv": "Он не хочет есть суп, потому что он ему не нравится."
+      },
+      {
+       "id": "d.12",
+       "en": "She does not want to eat the soup because she does not like it.",
+       "lv": "Она не хочет есть суп, потому что он ей не нравится."
+      },
+      {
+       "id": "d.13",
+       "en": "The child does not want to eat the soup because he does not like it.",
+       "lv": "Ребёнок не хочет есть суп, потому что он ему не нравится."
+      },
+      {
+       "id": "d.14",
+       "en": "We do not want to eat the soup because we do not like it.",
+       "lv": "Мы не хотим есть суп, потому что он нам не нравится."
+      },
+      {
+       "id": "d.15",
+       "en": "You do not want to eat the soup because you do not like it.",
+       "lv": "Вы не хотите есть суп, потому что он вам не нравится."
+      },
+      {
+       "id": "d.16",
+       "en": "They do not want to eat the soup because they do not like it.",
+       "lv": "Они не хотят есть суп, потому что он им не нравится."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Слова",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "have to",
+       "lv": "нужно, быть должным (что-то сделать)",
+       "ipa": "хæф ту"
+      },
+      {
+       "id": "v.2",
+       "en": "I have to",
+       "lv": "мне нужно, я должен",
+       "ipa": "ай хæф ту"
+      },
+      {
+       "id": "v.3",
+       "en": "you have to",
+       "lv": "тебе нужно, ты должен",
+       "ipa": "йу: хæф ту"
+      },
+      {
+       "id": "v.4",
+       "en": "he has to",
+       "lv": "ему нужно, он должен",
+       "ipa": "хи: хæс ту"
+      },
+      {
+       "id": "v.5",
+       "en": "she has to",
+       "lv": "ей нужно, она должна",
+       "ipa": "ши: хæс ту"
+      },
+      {
+       "id": "v.6",
+       "en": "we have to",
+       "lv": "нам нужно, мы должны",
+       "ipa": "уи: хæф ту"
+      },
+      {
+       "id": "v.7",
+       "en": "you have to",
+       "lv": "вам нужно, вы должны",
+       "ipa": "йу: хæф ту"
+      },
+      {
+       "id": "v.8",
+       "en": "they have to",
+       "lv": "им нужно, они должны",
+       "ipa": "ðэй хæф ту"
+      },
+      {
+       "id": "v.9",
+       "en": "study",
+       "lv": "учиться",
+       "ipa": "СТАди"
+      },
+      {
+       "id": "v.10",
+       "en": "make progress",
+       "lv": "продвигаться вперёд",
+       "ipa": "мэйк ПРОУгрэс"
+      },
+      {
+       "id": "v.11",
+       "en": "want to",
+       "lv": "хотеть (что-то делать)",
+       "ipa": "уонт ту"
+      },
+      {
+       "id": "v.12",
+       "en": "I want to",
+       "lv": "я хочу",
+       "ipa": "ай уонт ту"
+      },
+      {
+       "id": "v.13",
+       "en": "you want to",
+       "lv": "ты хочешь",
+       "ipa": "йу: уонт ту"
+      },
+      {
+       "id": "v.14",
+       "en": "he wants to",
+       "lv": "он хочет",
+       "ipa": "хи: уонтс ту"
+      },
+      {
+       "id": "v.15",
+       "en": "she wants to",
+       "lv": "она хочет",
+       "ipa": "ши: уонтс ту"
+      },
+      {
+       "id": "v.16",
+       "en": "we want to",
+       "lv": "мы хотим",
+       "ipa": "уи: уонт ту"
+      },
+      {
+       "id": "v.17",
+       "en": "you want to",
+       "lv": "вы хотите",
+       "ipa": "йу: уонт ту"
+      },
+      {
+       "id": "v.18",
+       "en": "they want to",
+       "lv": "они хотят",
+       "ipa": "ðэй уонт ту"
+      },
+      {
+       "id": "v.19",
+       "en": "like",
+       "lv": "нравиться (также о еде)",
+       "ipa": "лайк"
+      },
+      {
+       "id": "v.20",
+       "en": "I like it",
+       "lv": "мне это нравится (также о еде)",
+       "ipa": "ай лайк ит"
+      },
+      {
+       "id": "v.21",
+       "en": "I do not like it",
+       "lv": "мне это не нравится (также о еде)",
+       "ipa": "ай ду: нот лайк ит"
+      },
+      {
+       "id": "v.22",
+       "en": "the soup",
+       "lv": "суп",
+       "ipa": "ðэ су:п"
+      },
+      {
+       "id": "v.23",
+       "en": "eat",
+       "lv": "есть",
+       "ipa": "и:т"
+      },
+      {
+       "id": "v.24",
+       "en": "me",
+       "lv": "мне, меня",
+       "ipa": "ми:"
+      },
+      {
+       "id": "v.25",
+       "en": "you",
+       "lv": "тебе, тебя",
+       "ipa": "йу:"
+      },
+      {
+       "id": "v.26",
+       "en": "him, her",
+       "lv": "ему, его; ей, её",
+       "ipa": "хим, хэ:"
+      },
+      {
+       "id": "v.27",
+       "en": "us",
+       "lv": "нам, нас",
+       "ipa": "ас"
+      },
+      {
+       "id": "v.28",
+       "en": "you",
+       "lv": "вам, вас",
+       "ipa": "йу:"
+      },
+      {
+       "id": "v.29",
+       "en": "them",
+       "lv": "им, их",
+       "ipa": "ðэм"
+      },
+      {
+       "id": "v.30",
+       "en": "because",
+       "lv": "потому что",
+       "ipa": "биКОЗ"
+      },
+      {
+       "id": "v.31",
+       "en": "today",
+       "lv": "сегодня",
+       "ipa": "тэДЭЙ"
+      },
+      {
+       "id": "v.32",
+       "en": "buy",
+       "lv": "покупать, купить",
+       "ipa": "бай"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Грамматика",
+   "groups": [
+    {
+     "title": "*have to* — быть должным",
+     "id": "g-haveto",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "*have to* + основная форма глагола означает «нужно», «должен». По-русски мы говорим «мне нужно учиться», а по-английски начинают с подлежащего: *I have to study*. После *he* и *she* говорят *has to*."
+      },
+      {
+       "id": "g1.1",
+       "en": "I have to study",
+       "lv": "мне нужно учиться"
+      },
+      {
+       "id": "g1.2",
+       "en": "you have to study",
+       "lv": "тебе нужно учиться"
+      },
+      {
+       "id": "g1.3",
+       "en": "he / she has to study",
+       "lv": "ему / ей нужно учиться"
+      },
+      {
+       "id": "g1.4",
+       "en": "we have to study",
+       "lv": "нам нужно учиться"
+      },
+      {
+       "id": "g1.5",
+       "en": "you have to study",
+       "lv": "вам нужно учиться"
+      },
+      {
+       "id": "g1.6",
+       "en": "they have to study",
+       "lv": "им нужно учиться"
+      },
+      {
+       "id": "g1.7",
+       "en": "Do you have to study?",
+       "lv": "Тебе нужно учиться?"
+      }
+     ]
+    },
+    {
+     "title": "*must* — тоже «должен»",
+     "id": "g-must",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "*must* (маст) означает почти то же, что *have to*, только звучит строже. Оно одинаково для всех лиц, и после него нет *to*."
+      },
+      {
+       "id": "g2.2",
+       "en": "I must study.",
+       "lv": "Я должен учиться."
+      },
+      {
+       "id": "g2.3",
+       "en": "He must study.",
+       "lv": "Он должен учиться."
+      },
+      {
+       "id": "g2.4",
+       "lv": "Будь внимателен с отрицанием: *You do not have to come.* — Тебе не нужно приходить. Но *You must not come.* — Тебе нельзя приходить."
+      }
+     ]
+    },
+    {
+     "title": "*want to* — хотеть",
+     "id": "g-want",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Если хотят что-то сделать, говорят *want to* + основная форма. Если хотят какой-то предмет, *to* нет: *I want the soup.* — Я хочу суп."
+      },
+      {
+       "id": "g3.1",
+       "en": "I want to eat",
+       "lv": "я хочу есть"
+      },
+      {
+       "id": "g3.2",
+       "en": "you want to eat",
+       "lv": "ты хочешь есть"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she wants to eat",
+       "lv": "он / она хочет есть"
+      },
+      {
+       "id": "g3.4",
+       "en": "we want to eat",
+       "lv": "мы хотим есть"
+      },
+      {
+       "id": "g3.5",
+       "en": "you want to eat",
+       "lv": "вы хотите есть"
+      },
+      {
+       "id": "g3.6",
+       "en": "they want to eat",
+       "lv": "они хотят есть"
+      }
+     ]
+    },
+    {
+     "title": "*like* — нравиться",
+     "id": "g-like",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "По-русски мы говорим «мне нравится суп». По-английски тот, кому что-то нравится, — это подлежащее: *I like the soup*, а не *me*. То, что нравится, стоит после *like*."
+      },
+      {
+       "id": "g4.2",
+       "en": "I like the soup.",
+       "lv": "Мне нравится суп."
+      },
+      {
+       "id": "g4.3",
+       "en": "He does not like the soup.",
+       "lv": "Ему не нравится суп."
+      },
+      {
+       "id": "g4.4",
+       "en": "We like the flowers.",
+       "lv": "Нам нравятся цветы."
+      }
+     ]
+    },
+    {
+     "title": "*me*, *you*, *him* ... после глагола",
+     "id": "g-me",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Перед глаголом стоят *I, you, he, she, it, we, they*. После глагола стоят *me, you, him, her, it, us, them*."
+      },
+      {
+       "id": "g5.2",
+       "en": "I like him. He likes me.",
+       "lv": "Он мне нравится. Я ему нравлюсь."
+      },
+      {
+       "id": "g5.3",
+       "en": "We like her. She likes us.",
+       "lv": "Она нам нравится. Мы ей нравимся."
+      },
+      {
+       "id": "g5.4",
+       "en": "You like them. They like you.",
+       "lv": "Они тебе нравятся. Ты им нравишься."
+      }
+     ]
+    },
+    {
+     "title": "Важно",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "По-русски мы часто говорим «мне нужно учиться», «тебе нужно писать», «ему нужно прийти». По-английски в таких предложениях используют *have to* или *must*."
+      },
+      {
+       "id": "g6.2",
+       "en": "I have to study.",
+       "lv": "Я должен учиться."
+      },
+      {
+       "id": "g6.3",
+       "en": "You have to write the letter.",
+       "lv": "Тебе нужно написать письмо."
+      },
+      {
+       "id": "g6.4",
+       "en": "He has to come today.",
+       "lv": "Ему нужно прийти сегодня."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Произношение",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "В словах *have to* буква v перед t обычно звучит как ф: (хæф ту). В словах *has to* буква s обычно звучит как с, а не з: (хæс ту)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Букву u в словах *study* (СТАди), *us* (ас) и *must* (маст) произносят как краткое а."
+      },
+      {
+       "id": "i.3",
+       "lv": "Букву a в слове *want* произносят как краткое о: (уонт)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Буквы ea в слове *eat* произносят как долгое и: (и:т). Буквы ou в слове *soup* произносят как долгое у: (су:п)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Переведи",
+   "intro": "Скажи по-английски. Ответ потом будет виден на карточке.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Кто хочет прилежно учиться?",
+       "en": "Who wants to study hard?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Все ученики хотят прилежно учиться.",
+       "en": "All the pupils want to study hard.",
+       "also": [
+        "All pupils want to study hard."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Кому нужно прийти сегодня?",
+       "en": "Who has to come today?",
+       "also": [
+        "Who must come today?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Мне нужно прийти сегодня.",
+       "en": "I have to come today.",
+       "also": [
+        "I must come today."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Тебе нужно написать письмо.",
+       "en": "You have to write the letter.",
+       "also": [
+        "You have to write a letter.",
+        "You must write the letter.",
+        "You must write a letter."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Кому нужно прилежно учиться?",
+       "en": "Who has to study hard?",
+       "also": [
+        "Who must study hard?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Ученикам нужно прилежно учиться.",
+       "en": "The pupils have to study hard.",
+       "also": [
+        "The pupils must study hard."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Я не хочу есть суп, потому что он мне не нравится.",
+       "en": "I do not want to eat the soup because I do not like it.",
+       "also": [
+        "I don't want to eat the soup because I don't like it."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Кто хочет есть суп?",
+       "en": "Who wants to eat the soup?",
+       "also": [
+        "Who wants to eat soup?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Элла хочет есть суп.",
+       "en": "Ella wants to eat the soup.",
+       "also": [
+        "Ella wants to eat soup."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Кому нужно прочитать книгу?",
+       "en": "Who has to read the book?",
+       "also": [
+        "Who must read the book?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Брату нужно прочитать книгу.",
+       "en": "The brother has to read the book.",
+       "also": [
+        "The brother must read the book."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Я не хочу петь.",
+       "en": "I do not want to sing.",
+       "also": [
+        "I don't want to sing."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Отцу нужно купить стол.",
+       "en": "The father has to buy a table.",
+       "also": [
+        "The father must buy a table."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

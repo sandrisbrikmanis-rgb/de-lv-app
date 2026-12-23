@@ -1,0 +1,591 @@
+{
+ "id": "lesson3",
+ "title": "Урок 3",
+ "subtitle": "Диалоги, слова, произношение, грамматика и перевод",
+ "intro": "Третий урок: диалоги, слова, произношение, грамматика и перевод.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Диалоги / предложения",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Who is doing sums and drawing? We are doing sums and drawing.",
+       "lv": "Кто решает примеры и рисует? Мы решаем примеры и рисуем."
+      },
+      {
+       "id": "d.2",
+       "en": "Who is coming? Paul and Anna are coming.",
+       "lv": "Кто идёт сюда? Сюда идут Пол и Анна."
+      },
+      {
+       "id": "d.3",
+       "en": "What is here? There is a table here.",
+       "lv": "Что здесь стоит? Здесь стоит стол."
+      },
+      {
+       "id": "d.4",
+       "en": "What is there? There is a bench there.",
+       "lv": "Что там стоит? Там стоит скамейка."
+      },
+      {
+       "id": "d.5",
+       "en": "What is here? There is a book here.",
+       "lv": "Что здесь лежит? Здесь лежит книга."
+      },
+      {
+       "id": "d.6",
+       "en": "What is there? There is an exercise book there.",
+       "lv": "Что там лежит? Там лежит тетрадь."
+      },
+      {
+       "id": "d.7",
+       "en": "What is hanging here? A picture is hanging here.",
+       "lv": "Что здесь висит? Здесь висит картина."
+      },
+      {
+       "id": "d.8",
+       "en": "What is hanging there? A board is hanging there.",
+       "lv": "Что там висит? Там висит доска."
+      },
+      {
+       "id": "d.9",
+       "en": "What is the book like? The book is thick.",
+       "lv": "Какая книга? Книга толстая."
+      },
+      {
+       "id": "d.10",
+       "en": "What is the exercise book like? The exercise book is thin.",
+       "lv": "Какая тетрадь? Тетрадь тонкая."
+      },
+      {
+       "id": "d.11",
+       "en": "What is the bench like? The bench is low.",
+       "lv": "Какая скамейка? Скамейка низкая."
+      },
+      {
+       "id": "d.12",
+       "en": "What is the table like? The table is high.",
+       "lv": "Какой стол? Стол высокий."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Слова",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "who",
+       "lv": "кто (о людях)",
+       "ipa": "ху:"
+      },
+      {
+       "id": "v.2",
+       "en": "what",
+       "lv": "что (о предметах)",
+       "ipa": "уот"
+      },
+      {
+       "id": "v.3",
+       "en": "here",
+       "lv": "здесь",
+       "ipa": "хиа"
+      },
+      {
+       "id": "v.4",
+       "en": "there",
+       "lv": "там",
+       "ipa": "ðэа"
+      },
+      {
+       "id": "v.5",
+       "en": "the table",
+       "lv": "стол",
+       "ipa": "ðэ ТЭЙбл"
+      },
+      {
+       "id": "v.6",
+       "en": "a table",
+       "lv": "стол",
+       "ipa": "э ТЭЙбл"
+      },
+      {
+       "id": "v.7",
+       "en": "the bench",
+       "lv": "скамейка",
+       "ipa": "ðэ бэнч"
+      },
+      {
+       "id": "v.8",
+       "en": "a bench",
+       "lv": "скамейка",
+       "ipa": "э бэнч"
+      },
+      {
+       "id": "v.9",
+       "en": "there is",
+       "lv": "есть, находится",
+       "ipa": "ðэар из"
+      },
+      {
+       "id": "v.10",
+       "en": "is there a book here?",
+       "lv": "здесь есть / лежит книга?",
+       "ipa": "из ðэар э бук хиа"
+      },
+      {
+       "id": "v.11",
+       "en": "the book",
+       "lv": "книга",
+       "ipa": "ðэ бук"
+      },
+      {
+       "id": "v.12",
+       "en": "a book",
+       "lv": "книга",
+       "ipa": "э бук"
+      },
+      {
+       "id": "v.13",
+       "en": "hang",
+       "lv": "висеть",
+       "ipa": "хæнг"
+      },
+      {
+       "id": "v.14",
+       "en": "hangs",
+       "lv": "висит",
+       "ipa": "хæнгз"
+      },
+      {
+       "id": "v.15",
+       "en": "the picture",
+       "lv": "картина",
+       "ipa": "ðэ ПИКча"
+      },
+      {
+       "id": "v.16",
+       "en": "a picture",
+       "lv": "картина",
+       "ipa": "э ПИКча"
+      },
+      {
+       "id": "v.17",
+       "en": "the board",
+       "lv": "доска",
+       "ipa": "ðэ бо:д"
+      },
+      {
+       "id": "v.18",
+       "en": "a board",
+       "lv": "доска",
+       "ipa": "э бо:д"
+      },
+      {
+       "id": "v.19",
+       "en": "what is it like?",
+       "lv": "какой он? какая она? какое оно?",
+       "ipa": "уот из ит лайк"
+      },
+      {
+       "id": "v.20",
+       "en": "is",
+       "lv": "есть, является (часто не переводится)",
+       "ipa": "из"
+      },
+      {
+       "id": "v.21",
+       "en": "thick",
+       "lv": "толстый",
+       "ipa": "θик"
+      },
+      {
+       "id": "v.22",
+       "en": "the exercise book",
+       "lv": "тетрадь",
+       "ipa": "ðи: ЭКсэсайз бук"
+      },
+      {
+       "id": "v.23",
+       "en": "an exercise book",
+       "lv": "тетрадь",
+       "ipa": "эн ЭКсэсайз бук"
+      },
+      {
+       "id": "v.24",
+       "en": "thin",
+       "lv": "тонкий",
+       "ipa": "θин"
+      },
+      {
+       "id": "v.25",
+       "en": "low",
+       "lv": "низкий",
+       "ipa": "лоу"
+      },
+      {
+       "id": "v.26",
+       "en": "high",
+       "lv": "высокий",
+       "ipa": "хай"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Произношение",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "У букв th два звука. В обоих случаях кончик языка касается верхних зубов. Глухой звук, в скобках θ: *thick* (θик), *thin* (θин). Звонкий звук, в скобках ð: *the* (ðэ), *there* (ðэа)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Букву h в начале слова обычно произносят, это лёгкий выдох: *here* (хиа), *hang* (хæнг). В слове *who* не произносится буква w: (ху:)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Буквы gh в слове *high* не произносятся: (хай)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Букву r в конце слова и перед согласной в британском произношении не слышно: *here* (хиа), *board* (бо:д). Если следующее слово начинается с гласной, r слышно: *there is* (ðэар из)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Грамматика",
+   "groups": [
+    {
+     "title": "1. Подлежащее",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Подлежащее отвечает на вопрос *who?* или *what?*. С *who* спрашивают о людях, с *what* — о предметах."
+      },
+      {
+       "id": "g1.2",
+       "en": "Who is singing? — She is singing.",
+       "lv": "Кто поёт? — Она поёт."
+      },
+      {
+       "id": "g1.3",
+       "en": "What is here? — There is a book here.",
+       "lv": "Что здесь лежит? — Здесь лежит книга."
+      }
+     ]
+    },
+    {
+     "title": "2. Артикли",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "В английском языке у существительных нет рода. Перед существительным обычно стоит артикль. Его не переводят. Определённый артикль — *the*, неопределённый — *a* или *an*."
+      },
+      {
+       "id": "g2.2",
+       "en": "the book — the books",
+       "lv": "определённый артикль: книга — книги"
+      },
+      {
+       "id": "g2.3",
+       "en": "the table — the tables",
+       "lv": "определённый артикль: стол — столы"
+      },
+      {
+       "id": "g2.4",
+       "en": "a book — some books",
+       "lv": "неопределённый артикль: книга — несколько книг"
+      },
+      {
+       "id": "g2.5",
+       "en": "an exercise book — some exercise books",
+       "lv": "*an* используют перед гласным звуком: тетрадь — несколько тетрадей"
+      },
+      {
+       "id": "g2.6",
+       "lv": "*a* и *an* используют только в единственном числе. Подробнее об артиклях — на странице грамматики «Артикли»."
+      }
+     ]
+    },
+    {
+     "title": "3. Имена собственные",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Перед именами людей артикль не используют."
+      },
+      {
+       "id": "g3.2",
+       "en": "Jack is playing, but Mary is singing.",
+       "lv": "Джек играет, а Мэри поёт."
+      }
+     ]
+    },
+    {
+     "title": "4. Место глагола",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "В повествовательном предложении сначала стоит подлежащее, потом глагол. Слова *here* и *there* — здесь и там — обычно ставят в конце предложения."
+      },
+      {
+       "id": "g4.2",
+       "en": "A picture is hanging here.",
+       "lv": "Здесь висит картина."
+      },
+      {
+       "id": "g4.3",
+       "en": "The picture is hanging here.",
+       "lv": "Картина висит здесь."
+      }
+     ]
+    },
+    {
+     "title": "5. *there is* и *there are*",
+     "id": "g-there",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "По-русски говорят, что предмет стоит, лежит или находится где-то. По-английски обычно говорят просто *there is* — есть, находится."
+      },
+      {
+       "id": "g5.2",
+       "en": "There is a table here.",
+       "lv": "Здесь стоит стол."
+      },
+      {
+       "id": "g5.3",
+       "en": "There is a book here.",
+       "lv": "Здесь лежит книга."
+      },
+      {
+       "id": "g5.4",
+       "lv": "Слово *there* в начале предложения не означает «там». Если нужно сказать «там», в конце предложения ставят ещё одно *there*: *There is a bench there.* — Там стоит скамейка."
+      },
+      {
+       "id": "g5.5",
+       "lv": "Если предмет висит, можно сказать *is hanging*."
+      },
+      {
+       "id": "g5.6",
+       "en": "A board is hanging there.",
+       "lv": "Там висит доска."
+      },
+      {
+       "id": "g5.7",
+       "lv": "После *there is* обычно используют *a* или *an*, а не *the*. Во множественном числе говорят *there are*: *There are two books here.* — Здесь две книги."
+      },
+      {
+       "id": "g5.8",
+       "lv": "В вопросе *is* и *are* стоят на первом месте: *Is there a book here?* — Здесь есть книга?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Переведи",
+   "intro": "Скажи по-английски, что происходит прямо сейчас. Ответ потом будет виден на карточке.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Ты решаешь примеры?",
+       "en": "Are you doing sums?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Нет, я не решаю примеры, я рисую.",
+       "en": "No, I am not doing sums; I am drawing.",
+       "also": [
+        "No, I'm not doing sums; I'm drawing."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Что там стоит? (предмет)",
+       "en": "What is there?",
+       "also": [
+        "What's there?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Там стоит стол.",
+       "en": "There is a table there.",
+       "also": [
+        "There's a table there."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Что здесь лежит? (предмет)",
+       "en": "What is here?",
+       "also": [
+        "What's here?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Здесь лежит книга.",
+       "en": "There is a book here.",
+       "also": [
+        "There's a book here.",
+        "Here is a book.",
+        "Here's a book."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Книга тонкая?",
+       "en": "Is the book thin?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Нет, книга толстая.",
+       "en": "No, the book is thick."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Что тонкое?",
+       "en": "What is thin?",
+       "also": [
+        "What's thin?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Тетрадь тонкая.",
+       "en": "The exercise book is thin."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Какая скамейка?",
+       "en": "What is the bench like?",
+       "also": [
+        "What's the bench like?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Скамейка низкая.",
+       "en": "The bench is low."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Какой стол?",
+       "en": "What is the table like?",
+       "also": [
+        "What's the table like?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Стол высокий.",
+       "en": "The table is high."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Там есть / лежит тетрадь?",
+       "en": "Is there an exercise book there?"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Да, там лежит тетрадь.",
+       "en": "Yes, there is an exercise book there.",
+       "also": [
+        "Yes, there's an exercise book there."
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Пол идёт сюда?",
+       "en": "Is Paul coming?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Нет, Пол не идёт сюда, он стоит.",
+       "en": "No, Paul is not coming; he is standing.",
+       "also": [
+        "No, Paul isn't coming; he's standing."
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Что здесь висит?",
+       "en": "What is hanging here?",
+       "also": [
+        "What's hanging here?"
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Здесь висит картина.",
+       "en": "A picture is hanging here.",
+       "also": [
+        "There is a picture hanging here.",
+        "There's a picture hanging here."
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Что там висит?",
+       "en": "What is hanging there?",
+       "also": [
+        "What's hanging there?"
+       ]
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Там висит доска.",
+       "en": "A board is hanging there.",
+       "also": [
+        "There is a board hanging there.",
+        "There's a board hanging there."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

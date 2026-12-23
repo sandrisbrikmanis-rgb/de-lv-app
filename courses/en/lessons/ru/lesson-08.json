@@ -1,0 +1,860 @@
+{
+ "id": "lesson8",
+ "title": "Урок 8",
+ "subtitle": "stand up и sit down, окончания -s, -es, -ies и say, tell, speak",
+ "intro": "Восьмой урок: глаголы без «себя» (stand up, sit down), окончания -s, -es и -ies, повелительное наклонение и профессии.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Диалоги / предложения",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "The teacher comes in. All the pupils stand up and greet the teacher. They say, “Good morning, sir!”",
+       "lv": "Учитель входит. Все ученики встают и приветствуют учителя. Они говорят: «Доброе утро, господин учитель!»"
+      },
+      {
+       "id": "d.2",
+       "en": "The teacher greets the pupils and says, “Children, sit down!”",
+       "lv": "Учитель приветствует учеников и говорит: «Дети, садитесь!»"
+      },
+      {
+       "id": "d.3",
+       "en": "The pupils sit down and take the books and the exercise books.",
+       "lv": "Ученики садятся и берут книги и тетради."
+      },
+      {
+       "id": "d.4",
+       "en": "The teacher asks the pupils questions, but Paul speaks very quietly.",
+       "lv": "Учитель спрашивает учеников, но Пол говорит очень тихо."
+      },
+      {
+       "id": "d.5",
+       "en": "The teacher says, “Paul, don't speak quietly, speak loudly!”",
+       "lv": "Учитель говорит: «Пол, не говори тихо, говори громко!»"
+      },
+      {
+       "id": "d.6",
+       "en": "Now Paul is speaking loudly; all the pupils are speaking loudly.",
+       "lv": "Теперь Пол говорит громко, все ученики говорят громко."
+      },
+      {
+       "id": "d.7",
+       "en": "The teacher says, “Jack, take the book and read!”",
+       "lv": "Учитель говорит: «Джек, возьми книгу и читай!»"
+      },
+      {
+       "id": "d.8",
+       "en": "Jack does not read well; he reads badly.",
+       "lv": "Джек читает не хорошо, он читает плохо."
+      },
+      {
+       "id": "d.9",
+       "en": "Two pupils do not read loudly. They read quietly.",
+       "lv": "Два ученика не читают громко. Они читают тихо."
+      },
+      {
+       "id": "d.10",
+       "en": "The teacher says, “Read loudly and clearly!”",
+       "lv": "Учитель говорит: «Читайте громко и отчётливо!»"
+      },
+      {
+       "id": "d.11",
+       "en": "Now all the pupils are reading loudly and clearly.",
+       "lv": "Теперь все ученики читают громко и отчётливо."
+      },
+      {
+       "id": "d.12",
+       "en": "Then the pupils write.",
+       "lv": "Потом ученики пишут."
+      },
+      {
+       "id": "d.13",
+       "en": "Finally the teacher tells a story, and the pupils listen.",
+       "lv": "Наконец учитель рассказывает историю, а ученики слушают."
+      },
+      {
+       "id": "d.14",
+       "en": "This is the worker. These are two workers.",
+       "lv": "Это рабочий. Это двое рабочих."
+      },
+      {
+       "id": "d.15",
+       "en": "This is the miller. These are three millers.",
+       "lv": "Это мельник. Это три мельника."
+      },
+      {
+       "id": "d.16",
+       "en": "This is the carpenter. These are some carpenters.",
+       "lv": "Это столяр. Это несколько столяров."
+      },
+      {
+       "id": "d.17",
+       "en": "This is the baker. There are many bakers here.",
+       "lv": "Это пекарь. Здесь много пекарей."
+      },
+      {
+       "id": "d.18",
+       "en": "This is the tailor. These are the tailors.",
+       "lv": "Это портной. Это портные."
+      },
+      {
+       "id": "d.19",
+       "en": "This is the gardener. These are the gardeners.",
+       "lv": "Это садовник. Это садовники."
+      },
+      {
+       "id": "d.20",
+       "en": "This is a shoemaker. These are shoemakers.",
+       "lv": "Это сапожник. Это сапожники."
+      },
+      {
+       "id": "d.21",
+       "lv": "Если рассказывают о событиях, которые происходят одно за другим, используют обычное настоящее время: *The teacher comes in. The pupils stand up.* Со словом *now* — сейчас — стоит форма с -ing: *Now Paul is speaking loudly.*"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Слова",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "all",
+       "lv": "все",
+       "ipa": "о:л"
+      },
+      {
+       "id": "v.2",
+       "en": "stand up",
+       "lv": "вставать (на ноги)",
+       "ipa": "стæнд ап"
+      },
+      {
+       "id": "v.3",
+       "en": "they stand up",
+       "lv": "они встают",
+       "ipa": "ðэй стæнд ап"
+      },
+      {
+       "id": "v.4",
+       "en": "greet",
+       "lv": "приветствовать, здороваться",
+       "ipa": "гри:т"
+      },
+      {
+       "id": "v.5",
+       "en": "good morning",
+       "lv": "доброе утро",
+       "ipa": "гуд МО:нинг"
+      },
+      {
+       "id": "v.6",
+       "en": "good",
+       "lv": "хороший",
+       "ipa": "гуд"
+      },
+      {
+       "id": "v.7",
+       "en": "the morning",
+       "lv": "утро",
+       "ipa": "ðэ МО:нинг"
+      },
+      {
+       "id": "v.8",
+       "en": "sir",
+       "lv": "господин (обращение без фамилии)",
+       "ipa": "сэ:"
+      },
+      {
+       "id": "v.8a",
+       "lv": "В школе к учителю часто обращаются *sir*, а к учительнице — *Miss*: *Good morning, Miss!*"
+      },
+      {
+       "id": "v.9",
+       "en": "the children",
+       "lv": "дети",
+       "ipa": "ðэ ЧИЛдрэн"
+      },
+      {
+       "id": "v.10",
+       "en": "sit down!",
+       "lv": "садитесь!",
+       "ipa": "сит даун"
+      },
+      {
+       "id": "v.11",
+       "en": "they sit down",
+       "lv": "они садятся",
+       "ipa": "ðэй сит даун"
+      },
+      {
+       "id": "v.12",
+       "en": "say",
+       "lv": "говорить, сказать",
+       "ipa": "сэй"
+      },
+      {
+       "id": "v.13",
+       "en": "he says",
+       "lv": "он говорит",
+       "ipa": "хи: сэз"
+      },
+      {
+       "id": "v.14",
+       "en": "speak",
+       "lv": "говорить",
+       "ipa": "спи:к"
+      },
+      {
+       "id": "v.15",
+       "en": "he speaks",
+       "lv": "он говорит",
+       "ipa": "хи: спи:кс"
+      },
+      {
+       "id": "v.16",
+       "en": "very",
+       "lv": "очень",
+       "ipa": "ВЭри"
+      },
+      {
+       "id": "v.17",
+       "en": "quietly",
+       "lv": "тихо",
+       "ipa": "КУАЙэтли"
+      },
+      {
+       "id": "v.18",
+       "en": "loudly",
+       "lv": "громко",
+       "ipa": "ЛАУДли"
+      },
+      {
+       "id": "v.19",
+       "en": "now",
+       "lv": "сейчас",
+       "ipa": "нау"
+      },
+      {
+       "id": "v.20",
+       "en": "read",
+       "lv": "читать",
+       "ipa": "ри:д"
+      },
+      {
+       "id": "v.21",
+       "en": "read!",
+       "lv": "читай!",
+       "ipa": "ри:д"
+      },
+      {
+       "id": "v.22",
+       "en": "clearly",
+       "lv": "ясно, отчётливо",
+       "ipa": "КЛИАли"
+      },
+      {
+       "id": "v.23",
+       "en": "write",
+       "lv": "писать",
+       "ipa": "райт"
+      },
+      {
+       "id": "v.24",
+       "en": "finally",
+       "lv": "наконец",
+       "ipa": "ФАЙНэли"
+      },
+      {
+       "id": "v.25",
+       "en": "tell",
+       "lv": "рассказывать; также сказать (кому-то)",
+       "ipa": "тэл"
+      },
+      {
+       "id": "v.26",
+       "en": "the story",
+       "lv": "рассказ, история",
+       "ipa": "ðэ СТО:ри"
+      },
+      {
+       "id": "v.27",
+       "en": "listen",
+       "lv": "слушать",
+       "ipa": "ЛИсэн"
+      },
+      {
+       "id": "v.28",
+       "en": "they listen",
+       "lv": "они слушают",
+       "ipa": "ðэй ЛИсэн"
+      },
+      {
+       "id": "v.29",
+       "en": "many",
+       "lv": "многие, много",
+       "ipa": "МЭни"
+      },
+      {
+       "id": "v.30",
+       "en": "the worker",
+       "lv": "рабочий",
+       "ipa": "ðэ УЭ:ка"
+      },
+      {
+       "id": "v.31",
+       "en": "the miller",
+       "lv": "мельник",
+       "ipa": "ðэ МИла"
+      },
+      {
+       "id": "v.32",
+       "en": "the carpenter",
+       "lv": "столяр",
+       "ipa": "ðэ КА:пэнта"
+      },
+      {
+       "id": "v.33",
+       "en": "the baker",
+       "lv": "пекарь",
+       "ipa": "ðэ БЭЙка"
+      },
+      {
+       "id": "v.34",
+       "en": "the tailor",
+       "lv": "портной",
+       "ipa": "ðэ ТЭЙла"
+      },
+      {
+       "id": "v.35",
+       "en": "the gardener",
+       "lv": "садовник",
+       "ipa": "ðэ ГА:Дна"
+      },
+      {
+       "id": "v.36",
+       "en": "the shoemaker",
+       "lv": "сапожник",
+       "ipa": "ðэ ШУ:мэйка"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Произношение",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Некоторые буквы пишут, но не произносят: w в слове *write* (райт), t в слове *listen* (ЛИсэн)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Слово *says* произносят кратко — (сэз), а не (сэйз). *say* — это (сэй)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Буквы ea в словах *read* (ри:д), *speak* (спи:к) и *please* (пли:з) произносят как долгое и, в скобках и:."
+      },
+      {
+       "id": "i.4",
+       "lv": "Названия многих профессий оканчиваются на -er. Это окончание произносят как краткое безударное а, и r не слышно: *worker* (УЭ:ка), *baker* (БЭЙка)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Грамматика",
+   "groups": [
+    {
+     "title": "1. Окончания -s, -es, -ies",
+     "id": "g-decir",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "После *he*, *she* и *it* к глаголу обычно добавляют -s. Образец — *say* (говорить):"
+      },
+      {
+       "id": "g1.2",
+       "en": "I say",
+       "lv": "я говорю"
+      },
+      {
+       "id": "g1.3",
+       "en": "you say",
+       "lv": "ты говоришь"
+      },
+      {
+       "id": "g1.4",
+       "en": "he / she says",
+       "lv": "он / она говорит"
+      },
+      {
+       "id": "g1.5",
+       "en": "we say",
+       "lv": "мы говорим"
+      },
+      {
+       "id": "g1.6",
+       "en": "you say",
+       "lv": "вы говорите"
+      },
+      {
+       "id": "g1.7",
+       "en": "they say",
+       "lv": "они говорят"
+      },
+      {
+       "id": "g1.8",
+       "lv": "Если слово оканчивается на -o, -s, -x, -sh или -ch, добавляют -es. Если в конце стоит согласная и y, вместо y пишут -ies."
+      },
+      {
+       "id": "g1.9",
+       "en": "go — he goes, do — he does, catch — he catches",
+       "lv": "идти — он идёт, делать — он делает, ловить — он ловит"
+      },
+      {
+       "id": "g1.10",
+       "en": "study — he studies, carry — he carries",
+       "lv": "учиться — он учится, нести — он несёт"
+      }
+     ]
+    },
+    {
+     "title": "2. *write* — писать",
+     "id": "g-ir",
+     "items": [
+      {
+       "id": "g2.1",
+       "en": "I write",
+       "lv": "я пишу"
+      },
+      {
+       "id": "g2.2",
+       "en": "you write",
+       "lv": "ты пишешь"
+      },
+      {
+       "id": "g2.3",
+       "en": "he / she writes",
+       "lv": "он / она пишет"
+      },
+      {
+       "id": "g2.4",
+       "en": "we write",
+       "lv": "мы пишем"
+      },
+      {
+       "id": "g2.5",
+       "en": "you write",
+       "lv": "вы пишете"
+      },
+      {
+       "id": "g2.6",
+       "en": "they write",
+       "lv": "они пишут"
+      }
+     ]
+    },
+    {
+     "title": "3. Вставать и садиться — без «себя»",
+     "id": "g-refl",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "В русском языке у возвратных глаголов есть частица -ся: садиться, поворачиваться. В английском такой частицы нет. Часто достаточно глагола и маленького слова: *stand up* — встать (на ноги), *get up* — встать (утром), *sit down* — сесть."
+      },
+      {
+       "id": "g3.2",
+       "en": "I stand up",
+       "lv": "я встаю"
+      },
+      {
+       "id": "g3.3",
+       "en": "you stand up",
+       "lv": "ты встаёшь"
+      },
+      {
+       "id": "g3.4",
+       "en": "he / she stands up",
+       "lv": "он / она встаёт"
+      },
+      {
+       "id": "g3.5",
+       "en": "we stand up",
+       "lv": "мы встаём"
+      },
+      {
+       "id": "g3.6",
+       "en": "you stand up",
+       "lv": "вы встаёте"
+      },
+      {
+       "id": "g3.7",
+       "en": "they stand up",
+       "lv": "они встают"
+      },
+      {
+       "id": "g3.8",
+       "lv": "Слово *myself* — себя — используют, если действие направлено на себя: *I see myself in the mirror.* — Я вижу себя в зеркале. Оно может означать и «сам»: *I do it myself.* — Я делаю это сам."
+      }
+     ]
+    },
+    {
+     "title": "4. Повелительное наклонение",
+     "id": "g-pav",
+     "items": [
+      {
+       "id": "g4.1",
+       "en": "speak!, read!, write!, say!",
+       "lv": "говори!, читай!, пиши!, скажи!"
+      },
+      {
+       "id": "g4.2",
+       "en": "speak!, read!, write!, say!",
+       "lv": "говорите!, читайте!, пишите!, скажите!"
+      },
+      {
+       "id": "g4.3",
+       "en": "Sit down! Please sit down!",
+       "lv": "Садись! Садитесь, пожалуйста!"
+      },
+      {
+       "id": "g4.4",
+       "lv": "В повелительном наклонении с отрицанием впереди стоит *don't*: *Don't speak quietly!* — Не говори тихо!"
+      }
+     ]
+    },
+    {
+     "title": "5. *say*, *tell* и *speak*",
+     "id": "g-say",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "*say* — сказать, говорить: *He says, “Sit down!”* — Он говорит: «Садитесь!»"
+      },
+      {
+       "id": "g5.2",
+       "lv": "*tell* — рассказывать или сказать кому-то: *She tells a story.* — Она рассказывает историю."
+      },
+      {
+       "id": "g5.3",
+       "lv": "*speak* — говорить, разговаривать: *He speaks loudly.* — Он говорит громко."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Упражнение",
+   "intro": "После *he*, *she* и существительного в единственном числе у глагола есть окончание -s. После *I*, *you*, *we*, *they* и существительного во множественном числе его нет.",
+   "groups": [
+    {
+     "title": "Вставь *greet* или *greets*",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "en": "The child ... the teacher.",
+       "answer": "The child greets the teacher."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "en": "The children ... the teacher.",
+       "answer": "The children greet the teacher."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "en": "The boy ... the girl.",
+       "answer": "The boy greets the girl."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "en": "We ... the pupil.",
+       "answer": "We greet the pupil."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "en": "She ... the pupils.",
+       "answer": "She greets the pupils."
+      }
+     ]
+    },
+    {
+     "title": "Вставь *take* или *takes*",
+     "items": [
+      {
+       "id": "f.6",
+       "type": "fill",
+       "en": "The pupil ... the bucket.",
+       "answer": "The pupil takes the bucket."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "en": "The pupils ... the plates.",
+       "answer": "The pupils take the plates."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "en": "Jack ... the hammer.",
+       "answer": "Jack takes the hammer."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "en": "I ... the key.",
+       "answer": "I take the key."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "en": "Helen ... the bowl.",
+       "answer": "Helen takes the bowl."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "en": "You ... the needle.",
+       "answer": "You take the needle."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "en": "They ... the knife.",
+       "answer": "They take the knife."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "en": "She ... the mirror.",
+       "answer": "She takes the mirror."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "en": "We ... the book.",
+       "answer": "We take the book."
+      },
+      {
+       "id": "f.15",
+       "type": "fill",
+       "en": "The pupil ... the exercise book.",
+       "answer": "The pupil takes the exercise book."
+      },
+      {
+       "id": "f.16",
+       "type": "fill",
+       "en": "The children ... the pencils.",
+       "answer": "The children take the pencils."
+      },
+      {
+       "id": "f.17",
+       "type": "fill",
+       "en": "The teacher ... the pen.",
+       "answer": "The teacher takes the pen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Переведи",
+   "intro": "Скажи по-английски. Ответ потом будет виден на карточке.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Поприветствуй учителя!",
+       "en": "Greet the teacher!"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Кого ты приветствуешь?",
+       "en": "Who are you greeting?",
+       "also": [
+        "Whom are you greeting?",
+        "Who do you greet?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Я приветствую молодую женщину.",
+       "en": "I am greeting the young woman.",
+       "also": [
+        "I'm greeting the young woman.",
+        "I greet the young woman."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Откройте все окна!",
+       "en": "Open all the windows!"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Мы открываем все окна.",
+       "en": "We are opening all the windows.",
+       "also": [
+        "We're opening all the windows.",
+        "We open all the windows."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Ты открыл окно?",
+       "en": "Did you open the window?",
+       "also": [
+        "Have you opened the window?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Нет, я не открывал окно.",
+       "en": "No, I did not open the window.",
+       "also": [
+        "No, I didn't open the window.",
+        "No, I have not opened the window.",
+        "No, I haven't opened the window."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Все ученики садятся.",
+       "en": "All the pupils sit down.",
+       "also": [
+        "All the pupils are sitting down."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Пол, садись!",
+       "en": "Paul, sit down!"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Дети, садитесь!",
+       "en": "Children, sit down!"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Не говори тихо!",
+       "en": "Don't speak quietly!",
+       "also": [
+        "Do not speak quietly!"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Как он говорит?",
+       "en": "How does he speak?",
+       "also": [
+        "How is he speaking?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Все ученики говорят громко.",
+       "en": "All the pupils are speaking loudly.",
+       "also": [
+        "All the pupils speak loudly."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Кто читает громко?",
+       "en": "Who is reading loudly?",
+       "also": [
+        "Who's reading loudly?",
+        "Who reads loudly?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Ученица читает громко и отчётливо.",
+       "en": "The pupil is reading loudly and clearly.",
+       "also": [
+        "The pupil reads loudly and clearly."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Читай хорошо!",
+       "en": "Read well!"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Читайте хорошо!",
+       "en": "Read well!"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Джек пишет хорошо, а Анна пишет плохо.",
+       "en": "Jack writes well, but Anna writes badly.",
+       "also": [
+        "Jack is writing well, but Anna is writing badly."
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Миссис Миллер, пожалуйста, пойте песню!",
+       "en": "Mrs Miller, please sing a song!",
+       "also": [
+        "Mrs Miller, sing a song, please!"
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Господин учитель, пожалуйста, садитесь!",
+       "en": "Sir, please sit down!",
+       "also": [
+        "Please sit down, sir!",
+        "Sir, sit down, please!"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

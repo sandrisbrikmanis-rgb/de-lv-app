@@ -1,0 +1,620 @@
+{
+ "id": "lesson9",
+ "title": "Урок 9",
+ "subtitle": "Несколько предметов, this / that, единственное и множественное число",
+ "intro": "Девятый урок: множественное число существительных, указательные местоимения this, that, these и those, упражнения и перевод.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Диалоги / предложения",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "There are several exercise books here.",
+       "lv": "Здесь лежит несколько тетрадей."
+      },
+      {
+       "id": "d.2",
+       "en": "There are several pencils over there.",
+       "lv": "Там лежит несколько карандашей."
+      },
+      {
+       "id": "d.3",
+       "en": "I take an exercise book.",
+       "lv": "Я беру тетрадь."
+      },
+      {
+       "id": "d.4",
+       "en": "I open the exercise book.",
+       "lv": "Я открываю тетрадь."
+      },
+      {
+       "id": "d.5",
+       "en": "I also take a pencil.",
+       "lv": "Я беру и карандаш."
+      },
+      {
+       "id": "d.6",
+       "en": "I sharpen the pencil.",
+       "lv": "Я точу карандаш."
+      },
+      {
+       "id": "d.7",
+       "en": "I sit down and write slowly.",
+       "lv": "Я сажусь и пишу медленно."
+      },
+      {
+       "id": "d.8",
+       "en": "I write fast.",
+       "lv": "Я пишу быстро."
+      },
+      {
+       "id": "d.9",
+       "en": "I am no longer writing.",
+       "lv": "Я больше не пишу."
+      },
+      {
+       "id": "d.10",
+       "en": "I close the exercise book.",
+       "lv": "Я закрываю тетрадь."
+      },
+      {
+       "id": "d.11",
+       "en": "I put down the pencil.",
+       "lv": "Я кладу карандаш."
+      },
+      {
+       "id": "d.12",
+       "en": "I am sitting calmly.",
+       "lv": "Я сижу спокойно."
+      },
+      {
+       "id": "d.13",
+       "en": "This letter is long.",
+       "lv": "Это письмо длинное."
+      },
+      {
+       "id": "d.14",
+       "en": "This book is thick.",
+       "lv": "Эта книга толстая."
+      },
+      {
+       "id": "d.15",
+       "en": "This bowl is clean.",
+       "lv": "Эта миска чистая."
+      },
+      {
+       "id": "d.16",
+       "en": "These letters are long.",
+       "lv": "Эти письма длинные."
+      },
+      {
+       "id": "d.17",
+       "en": "That letter is short.",
+       "lv": "То письмо короткое."
+      },
+      {
+       "id": "d.18",
+       "en": "That book is thin.",
+       "lv": "Та книга тонкая."
+      },
+      {
+       "id": "d.19",
+       "en": "That bowl is dirty.",
+       "lv": "Та миска грязная."
+      },
+      {
+       "id": "d.20",
+       "en": "Those letters are short.",
+       "lv": "Те письма короткие."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Слова",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "several",
+       "lv": "несколько",
+       "ipa": "СЭВрэл"
+      },
+      {
+       "id": "v.2",
+       "en": "also",
+       "lv": "тоже, также",
+       "ipa": "О:Лсоу"
+      },
+      {
+       "id": "v.3",
+       "en": "slowly",
+       "lv": "медленно",
+       "ipa": "СЛОУли"
+      },
+      {
+       "id": "v.4",
+       "en": "fast",
+       "lv": "быстро",
+       "ipa": "фа:ст"
+      },
+      {
+       "id": "v.5",
+       "en": "more",
+       "lv": "больше",
+       "ipa": "мо:"
+      },
+      {
+       "id": "v.6",
+       "en": "no longer",
+       "lv": "больше не",
+       "ipa": "ноу ЛОНГга"
+      },
+      {
+       "id": "v.7",
+       "en": "close",
+       "lv": "закрывать",
+       "ipa": "клоуз"
+      },
+      {
+       "id": "v.8",
+       "en": "I close",
+       "lv": "я закрываю",
+       "ipa": "ай клоуз"
+      },
+      {
+       "id": "v.9",
+       "en": "calmly",
+       "lv": "спокойно",
+       "ipa": "КА:Мли"
+      },
+      {
+       "id": "v.10",
+       "en": "this",
+       "lv": "этот, эта, это",
+       "ipa": "ðис"
+      },
+      {
+       "id": "v.11",
+       "en": "that",
+       "lv": "тот, та, то (дальше)",
+       "ipa": "ðæт"
+      },
+      {
+       "id": "v.11a",
+       "en": "these",
+       "lv": "эти",
+       "ipa": "ðи:з"
+      },
+      {
+       "id": "v.11b",
+       "en": "those",
+       "lv": "те (дальше)",
+       "ipa": "ðоуз"
+      },
+      {
+       "id": "v.12",
+       "en": "the letter",
+       "lv": "письмо",
+       "ipa": "ðэ ЛЭта"
+      },
+      {
+       "id": "v.13",
+       "en": "the letters",
+       "lv": "письма",
+       "ipa": "ðэ ЛЭтаз"
+      },
+      {
+       "id": "v.14",
+       "en": "long",
+       "lv": "длинный",
+       "ipa": "лонг"
+      },
+      {
+       "id": "v.15",
+       "en": "short",
+       "lv": "короткий",
+       "ipa": "шо:т"
+      },
+      {
+       "id": "v.16",
+       "en": "clean",
+       "lv": "чистый",
+       "ipa": "кли:н"
+      },
+      {
+       "id": "v.17",
+       "en": "dirty",
+       "lv": "грязный",
+       "ipa": "ДЭ:ти"
+      },
+      {
+       "id": "v.18",
+       "lv": "Букву l в слове *calmly* (КА:Мли) не произносят."
+      },
+      {
+       "id": "v.19",
+       "lv": "Букву t в словах *letter* (ЛЭта) и *dirty* (ДЭ:ти) произносят чётко, а r не слышно."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Грамматика",
+   "groups": [
+    {
+     "title": "Указательные местоимения",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "*this* (этот, эта, это) указывает на то, что близко, *that* (тот, та, то) — на то, что дальше. Рода нет: *this* подходит и для «этот», и для «эта». Во множественном числе вместо *this* говорят *these*, вместо *that* — *those*."
+      },
+      {
+       "id": "g1.2",
+       "en": "this — these",
+       "lv": "этот, эта, это — эти"
+      },
+      {
+       "id": "g1.3",
+       "en": "that — those",
+       "lv": "тот, та, то — те"
+      },
+      {
+       "id": "g1.4",
+       "lv": "Прислушайся к долготе гласного: в *this* (ðис) краткое и, в *these* (ðи:з) — долгое и."
+      }
+     ]
+    },
+    {
+     "title": "Единственное число",
+     "id": "g-vsk",
+     "items": [
+      {
+       "id": "g2.1",
+       "en": "this pencil",
+       "lv": "этот карандаш"
+      },
+      {
+       "id": "g2.2",
+       "en": "that rubber",
+       "lv": "тот ластик"
+      },
+      {
+       "id": "g2.3",
+       "en": "this exercise book",
+       "lv": "эта тетрадь"
+      },
+      {
+       "id": "g2.4",
+       "lv": "После глагола форма не меняется: *I take this pencil.* — Я беру этот карандаш."
+      }
+     ]
+    },
+    {
+     "title": "Множественное число",
+     "id": "g-dsk",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "these pencils",
+       "lv": "эти карандаши"
+      },
+      {
+       "id": "g3.2",
+       "en": "those rubbers",
+       "lv": "те ластики"
+      },
+      {
+       "id": "g3.3",
+       "en": "these exercise books",
+       "lv": "эти тетради"
+      },
+      {
+       "id": "g3.4",
+       "lv": "Во множественном числе меняются оба слова, а также глагол: *This letter is long.* — *These letters are long.*"
+      }
+     ]
+    },
+    {
+     "title": "Артикль не употребляется",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Если перед существительным стоит *this*, *that*, *these*, *those*, *many*, *several*, *some* или числительное, артикль обычно не используют. После *all* часто стоит *the*, если речь идёт об определённых предметах."
+      },
+      {
+       "id": "g4.2",
+       "en": "many exercise books, several children, some books",
+       "lv": "много тетрадей, несколько детей, несколько книг"
+      },
+      {
+       "id": "g4.3",
+       "en": "this pupil, that girl, this window, those knives",
+       "lv": "этот ученик, та девочка, это окно, те ножи"
+      },
+      {
+       "id": "g4.4",
+       "en": "all the pencils",
+       "lv": "все карандаши"
+      }
+     ]
+    },
+    {
+     "title": "*close* — закрывать",
+     "id": "g-cerrar",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "I close",
+       "lv": "я закрываю"
+      },
+      {
+       "id": "g5.2",
+       "en": "you close",
+       "lv": "ты закрываешь"
+      },
+      {
+       "id": "g5.3",
+       "en": "he / she closes",
+       "lv": "он / она закрывает"
+      },
+      {
+       "id": "g5.4",
+       "en": "we close",
+       "lv": "мы закрываем"
+      },
+      {
+       "id": "g5.5",
+       "en": "you close",
+       "lv": "вы закрываете"
+      },
+      {
+       "id": "g5.6",
+       "en": "they close",
+       "lv": "они закрывают"
+      },
+      {
+       "id": "g5.7",
+       "lv": "Форму *closes* произносят в два слога: (КЛОУзиз)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Упражнение",
+   "intro": "Измени предложение: 1) он, 2) мы, 3) существительное во множественном числе.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "I take an exercise book. → He takes an exercise book. → We take an exercise book. → I take some exercise books.",
+       "lv": "я → он → мы → существительное во множественном числе"
+      },
+      {
+       "id": "u.2",
+       "en": "I open the exercise book. → He opens the exercise book. → We open the exercise book. → I open the exercise books.",
+       "lv": "я → он → мы → существительное во множественном числе"
+      },
+      {
+       "id": "u.3",
+       "en": "I also take a pencil. → He also takes a pencil. → We also take a pencil. → I also take some pencils.",
+       "lv": "я → он → мы → существительное во множественном числе"
+      },
+      {
+       "id": "u.4",
+       "en": "I sharpen the pencil. → He sharpens the pencil. → We sharpen the pencil. → I sharpen the pencils.",
+       "lv": "я → он → мы → существительное во множественном числе"
+      },
+      {
+       "id": "u.5",
+       "en": "I sit down and write slowly. → He sits down and writes slowly. → We sit down and write slowly.",
+       "lv": "я → он → мы (в предложении нет существительного)"
+      },
+      {
+       "id": "u.6",
+       "en": "I write fast. → He writes fast. → We write fast.",
+       "lv": "я → он → мы (в предложении нет существительного)"
+      },
+      {
+       "id": "u.7",
+       "en": "I close the exercise book. → He closes the exercise book. → We close the exercise book. → I close the exercise books.",
+       "lv": "я → он → мы → существительное во множественном числе"
+      },
+      {
+       "id": "u.8",
+       "en": "I put down the pencil. → He puts down the pencil. → We put down the pencil. → I put down the pencils.",
+       "lv": "я → он → мы → существительное во множественном числе"
+      },
+      {
+       "id": "u.9",
+       "en": "I am sitting calmly. → He is sitting calmly. → We are sitting calmly.",
+       "lv": "я → он → мы (в предложении нет существительного)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Переведи",
+   "intro": "Скажи по-английски. Ответ потом будет виден на карточке.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Девочка садится и пишет письмо.",
+       "en": "The girl sits down and writes a letter.",
+       "also": [
+        "The girl is sitting down and writing a letter."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Письмо короткое?",
+       "en": "Is the letter short?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Нет, письмо не короткое, оно длинное.",
+       "en": "No, the letter is not short; it is long.",
+       "also": [
+        "No, the letter isn't short; it's long."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Что вы делаете?",
+       "en": "What are you doing?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Мы сидим и читаем.",
+       "en": "We are sitting and reading.",
+       "also": [
+        "We're sitting and reading."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Пол, садись и читай!",
+       "en": "Paul, sit down and read!"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Господин учитель, садитесь и читайте!",
+       "en": "Sir, sit down and read!"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Как пишут дети?",
+       "en": "How do the children write?",
+       "also": [
+        "How are the children writing?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Они пишут быстро или медленно?",
+       "en": "Do they write fast or slowly?",
+       "also": [
+        "Do they write quickly or slowly?",
+        "Are they writing fast or slowly?",
+        "Are they writing quickly or slowly?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Они пишут очень медленно.",
+       "en": "They write very slowly.",
+       "also": [
+        "They are writing very slowly.",
+        "They're writing very slowly."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Какая эта тарелка?",
+       "en": "What is this plate like?",
+       "also": [
+        "What's this plate like?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Эта тарелка не чистая, она грязная.",
+       "en": "This plate is not clean; it is dirty.",
+       "also": [
+        "This plate isn't clean; it's dirty."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Письма длинные или короткие?",
+       "en": "Are the letters long or short?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Анна, заточи этот карандаш!",
+       "en": "Anna, sharpen this pencil!"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Господин учитель, пожалуйста, заточите этот карандаш!",
+       "en": "Sir, please sharpen this pencil!",
+       "also": [
+        "Sir, sharpen this pencil, please!"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Положи тот карандаш!",
+       "en": "Put down that pencil!",
+       "also": [
+        "Put that pencil down!"
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Закрой окно!",
+       "en": "Close the window!",
+       "also": [
+        "Shut the window!"
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Что наконец делает девочка?",
+       "en": "What does the girl finally do?",
+       "also": [
+        "What is the girl finally doing?",
+        "What's the girl finally doing?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Она закрывает окно и выходит.",
+       "en": "She closes the window and goes out.",
+       "also": [
+        "She closes the window and goes outside.",
+        "She shuts the window and goes out.",
+        "She is closing the window and going out.",
+        "She's closing the window and going out."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

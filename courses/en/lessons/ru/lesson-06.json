@@ -1,0 +1,925 @@
+{
+ "id": "lesson6",
+ "title": "Урок 6",
+ "subtitle": "Числа, множественное число и формы существительных",
+ "intro": "Шестой урок: числа, множественное число, дифтонги и формы множественного числа существительных.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Диалоги / предложения",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "There is a pencil here.",
+       "lv": "Здесь лежит карандаш."
+      },
+      {
+       "id": "d.2",
+       "en": "There are some knives there.",
+       "lv": "Там лежит несколько ножей."
+      },
+      {
+       "id": "d.3",
+       "en": "Edward takes one knife, two knives, three knives.",
+       "lv": "Эдвард берёт один нож, два ножа, три ножа."
+      },
+      {
+       "id": "d.4",
+       "en": "He puts the knives down again.",
+       "lv": "Он снова кладёт ножи."
+      },
+      {
+       "id": "d.5",
+       "en": "All the knives are sharp.",
+       "lv": "Все ножи острые."
+      },
+      {
+       "id": "d.6",
+       "en": "Then he takes a knife again.",
+       "lv": "Потом он снова берёт нож."
+      },
+      {
+       "id": "d.7",
+       "en": "He opens the penknife.",
+       "lv": "Он открывает складной нож."
+      },
+      {
+       "id": "d.8",
+       "en": "He takes the pencil.",
+       "lv": "Он берёт карандаш."
+      },
+      {
+       "id": "d.9",
+       "en": "He sharpens the pencil.",
+       "lv": "Он точит карандаш."
+      },
+      {
+       "id": "d.10",
+       "en": "He puts down the penknife.",
+       "lv": "Он кладёт складной нож."
+      },
+      {
+       "id": "d.11",
+       "en": "He sits down and draws.",
+       "lv": "Он садится и рисует."
+      },
+      {
+       "id": "d.12",
+       "en": "What is he drawing? He is drawing a key.",
+       "lv": "Что он рисует? Он рисует ключ."
+      },
+      {
+       "id": "d.13",
+       "en": "Grace is drawing a window and a board.",
+       "lv": "Грейс рисует окно и доску."
+      },
+      {
+       "id": "d.14",
+       "en": "Anna is drawing a garden.",
+       "lv": "Анна рисует сад."
+      },
+      {
+       "id": "d.15",
+       "en": "There are four spoons here.",
+       "lv": "Здесь четыре ложки."
+      },
+      {
+       "id": "d.16",
+       "en": "There are five needles there.",
+       "lv": "Там пять иголок."
+      },
+      {
+       "id": "d.17",
+       "en": "Grace comes and counts the spoons: there is one spoon; there are two, three, four spoons.",
+       "lv": "Грейс приходит и считает ложки: одна ложка; две, три, четыре ложки."
+      },
+      {
+       "id": "d.18",
+       "en": "Anna counts the needles: there is one needle; there are two, three, four, five needles.",
+       "lv": "Анна считает иголки: одна иголка; две, три, четыре, пять иголок."
+      },
+      {
+       "id": "d.19",
+       "en": "How many needles are there here? There is one needle here. There are two, three, four needles there.",
+       "lv": "Сколько здесь иголок? Здесь одна иголка. Там две, три, четыре иголки."
+      },
+      {
+       "id": "d.20",
+       "en": "There are five keys here. There are six spoons there.",
+       "lv": "Здесь пять ключей. Там шесть ложек."
+      },
+      {
+       "id": "d.21",
+       "en": "What is this? This is a hammer. These are five hammers.",
+       "lv": "Что это? Это молоток. Это пять молотков."
+      },
+      {
+       "id": "d.22",
+       "en": "This is a lid. These are six lids.",
+       "lv": "Это крышка. Это шесть крышек."
+      },
+      {
+       "id": "d.23",
+       "en": "This is a bucket. These are seven buckets.",
+       "lv": "Это ведро. Это семь вёдер."
+      },
+      {
+       "id": "d.24",
+       "en": "This is a plate. These are eight plates.",
+       "lv": "Это тарелка. Это восемь тарелок."
+      },
+      {
+       "id": "d.25",
+       "en": "This is a car. These are nine cars.",
+       "lv": "Это машина. Это девять машин."
+      },
+      {
+       "id": "d.26",
+       "en": "This is a sledge. These are ten sledges.",
+       "lv": "Это сани. Это десять саней."
+      },
+      {
+       "id": "d.27",
+       "en": "What are the things like?",
+       "lv": "Какие вещи?"
+      },
+      {
+       "id": "d.28",
+       "en": "The hammer is small. The hammers are small.",
+       "lv": "Молоток маленький. Молотки маленькие."
+      },
+      {
+       "id": "d.29",
+       "en": "The lid is big. The lids are big.",
+       "lv": "Крышка большая. Крышки большие."
+      },
+      {
+       "id": "d.30",
+       "en": "The bucket is full. The buckets are full.",
+       "lv": "Ведро полное. Вёдра полные."
+      },
+      {
+       "id": "d.31",
+       "en": "The plate is empty. The plates are empty.",
+       "lv": "Тарелка пустая. Тарелки пустые."
+      },
+      {
+       "id": "d.32",
+       "en": "The car is heavy. The cars are heavy.",
+       "lv": "Машина тяжёлая. Машины тяжёлые."
+      },
+      {
+       "id": "d.33",
+       "en": "The sledge is light. The sledges are light.",
+       "lv": "Сани лёгкие. Сани лёгкие (несколько саней)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Слова",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "there is, there are",
+       "lv": "есть, находится",
+       "ipa": "ðэар из, ðэар а:"
+      },
+      {
+       "id": "v.3",
+       "en": "some",
+       "lv": "несколько, некоторые",
+       "ipa": "сам"
+      },
+      {
+       "id": "v.4",
+       "en": "put down",
+       "lv": "класть, положить",
+       "ipa": "пут даун"
+      },
+      {
+       "id": "v.5",
+       "en": "again",
+       "lv": "снова",
+       "ipa": "эГЭН"
+      },
+      {
+       "id": "v.6",
+       "en": "open",
+       "lv": "открывать",
+       "ipa": "ОУпэн"
+      },
+      {
+       "id": "v.7",
+       "en": "the penknife",
+       "lv": "складной нож",
+       "ipa": "ðэ ПЭНнайф"
+      },
+      {
+       "id": "v.8",
+       "en": "sharpen",
+       "lv": "точить, заточить",
+       "ipa": "ША:пэн"
+      },
+      {
+       "id": "v.9",
+       "en": "he sharpens",
+       "lv": "он точит",
+       "ipa": "хи: ША:пэнз"
+      },
+      {
+       "id": "v.10",
+       "en": "sit down",
+       "lv": "садиться",
+       "ipa": "сит даун"
+      },
+      {
+       "id": "v.11",
+       "en": "sits down",
+       "lv": "садится",
+       "ipa": "ситс даун"
+      },
+      {
+       "id": "v.12",
+       "en": "the key",
+       "lv": "ключ",
+       "ipa": "ðэ ки:"
+      },
+      {
+       "id": "v.13",
+       "en": "the window",
+       "lv": "окно",
+       "ipa": "ðэ УИНдоу"
+      },
+      {
+       "id": "v.14",
+       "en": "the board",
+       "lv": "доска",
+       "ipa": "ðэ бо:д"
+      },
+      {
+       "id": "v.15",
+       "en": "the garden",
+       "lv": "сад",
+       "ipa": "ðэ ГА:дэн"
+      },
+      {
+       "id": "v.16",
+       "en": "the spoon",
+       "lv": "ложка",
+       "ipa": "ðэ спу:н"
+      },
+      {
+       "id": "v.17",
+       "en": "count",
+       "lv": "считать",
+       "ipa": "каунт"
+      },
+      {
+       "id": "v.18",
+       "en": "the needle",
+       "lv": "иголка",
+       "ipa": "ðэ НИ:дл"
+      },
+      {
+       "id": "v.19",
+       "en": "what is this?",
+       "lv": "что это?",
+       "ipa": "уот из ðис"
+      },
+      {
+       "id": "v.20",
+       "en": "the hammer",
+       "lv": "молоток",
+       "ipa": "ðэ ХÆма"
+      },
+      {
+       "id": "v.21",
+       "en": "the hammers",
+       "lv": "молотки",
+       "ipa": "ðэ ХÆмаз"
+      },
+      {
+       "id": "v.22",
+       "en": "the lid",
+       "lv": "крышка",
+       "ipa": "ðэ лид"
+      },
+      {
+       "id": "v.23",
+       "en": "the plate",
+       "lv": "тарелка",
+       "ipa": "ðэ плэйт"
+      },
+      {
+       "id": "v.24",
+       "en": "the car",
+       "lv": "машина",
+       "ipa": "ðэ ка:"
+      },
+      {
+       "id": "v.25",
+       "en": "the sledge",
+       "lv": "сани",
+       "ipa": "ðэ слэдж"
+      },
+      {
+       "id": "v.26",
+       "en": "the thing",
+       "lv": "вещь",
+       "ipa": "ðэ θинг"
+      },
+      {
+       "id": "v.27",
+       "en": "the things",
+       "lv": "вещи",
+       "ipa": "ðэ θингз"
+      },
+      {
+       "id": "v.28",
+       "en": "what are the things like?",
+       "lv": "какие вещи?",
+       "ipa": "уот а: ðэ θингз лайк"
+      },
+      {
+       "id": "v.29",
+       "en": "full",
+       "lv": "полный",
+       "ipa": "фул"
+      },
+      {
+       "id": "v.30",
+       "en": "empty",
+       "lv": "пустой",
+       "ipa": "ЭМПти"
+      },
+      {
+       "id": "v.31",
+       "en": "heavy",
+       "lv": "тяжёлый",
+       "ipa": "ХЭви"
+      },
+      {
+       "id": "v.32",
+       "en": "light",
+       "lv": "лёгкий",
+       "ipa": "лайт"
+      },
+      {
+       "id": "v.33",
+       "en": "the bucket",
+       "lv": "ведро",
+       "ipa": "ðэ БАкит"
+      },
+      {
+       "id": "v.34",
+       "en": "how many?",
+       "lv": "сколько?",
+       "ipa": "хау МЭни"
+      },
+      {
+       "id": "v.35",
+       "en": "how many needles?",
+       "lv": "сколько иголок?",
+       "ipa": "хау МЭни НИ:длз"
+      },
+      {
+       "id": "v.36",
+       "en": "here, there",
+       "lv": "здесь, там",
+       "ipa": "хиа, ðэа"
+      },
+      {
+       "id": "v.37",
+       "en": "all",
+       "lv": "все",
+       "ipa": "о:л"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Произношение",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Дифтонги произносят в один слог: *five* (файв), *plate* (плэйт), *count* (каунт), *open* (ОУпэн)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Буквы gh в словах *eight* (эйт) и *light* (лайт) не произносятся."
+      },
+      {
+       "id": "i.3",
+       "lv": "Долгота гласного меняет слово, поэтому чётко различай краткие и долгие гласные (долгие отмечены двоеточием): *lid* (лид), *needle* (НИ:дл); *full* (фул), *spoon* (спу:н)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Окончание множественного числа -s после p, t, k, f произносят как с: *plates* (плэйтс). После гласных и звонких согласных оно звучит как з: *keys* (ки:з), *spoons* (спу:нз). Окончание -es после звуков с, з, ш, ч, дж произносят (из): *benches* (БЭНчиз)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Грамматика",
+   "groups": [
+    {
+     "title": "Числа 1–10",
+     "id": "g-num",
+     "items": [
+      {
+       "id": "g1.1",
+       "en": "one",
+       "lv": "один",
+       "ipa": "уан"
+      },
+      {
+       "id": "g1.2",
+       "en": "two",
+       "lv": "два, две",
+       "ipa": "ту:"
+      },
+      {
+       "id": "g1.3",
+       "en": "three",
+       "lv": "три",
+       "ipa": "θри:"
+      },
+      {
+       "id": "g1.4",
+       "en": "four",
+       "lv": "четыре",
+       "ipa": "фо:"
+      },
+      {
+       "id": "g1.5",
+       "en": "five",
+       "lv": "пять",
+       "ipa": "файв"
+      },
+      {
+       "id": "g1.6",
+       "en": "six",
+       "lv": "шесть",
+       "ipa": "сикс"
+      },
+      {
+       "id": "g1.7",
+       "en": "seven",
+       "lv": "семь",
+       "ipa": "СЭвн"
+      },
+      {
+       "id": "g1.8",
+       "en": "eight",
+       "lv": "восемь",
+       "ipa": "эйт"
+      },
+      {
+       "id": "g1.9",
+       "en": "nine",
+       "lv": "девять",
+       "ipa": "найн"
+      },
+      {
+       "id": "g1.10",
+       "en": "ten",
+       "lv": "десять",
+       "ipa": "тэн"
+      }
+     ]
+    },
+    {
+     "title": "Один: *one* и *a*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Число один — это *one*, и оно одинаково для всех существительных. Если количество не важно, говорят *a* или *an*: *a knife* — (какой-то) нож, *one knife* — один нож."
+      },
+      {
+       "id": "g2.2",
+       "en": "one pupil",
+       "lv": "один ученик, одна ученица"
+      },
+      {
+       "id": "g2.3",
+       "en": "one child",
+       "lv": "один ребёнок"
+      },
+      {
+       "id": "g2.4",
+       "en": "one needle",
+       "lv": "одна иголка"
+      }
+     ]
+    },
+    {
+     "title": "*is* и *are*",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "В единственном числе говорят *is*, во множественном — *are*. Так же и с *there is* и *there are*."
+      },
+      {
+       "id": "g3.2",
+       "en": "The pupil is small. The pupils are small.",
+       "lv": "Ученик маленький. Ученики маленькие."
+      },
+      {
+       "id": "g3.3",
+       "en": "There is a key here. There are two keys here.",
+       "lv": "Здесь ключ. Здесь два ключа."
+      }
+     ]
+    },
+    {
+     "title": "Что это?",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "По-русски и об одном, и о нескольких предметах говорят «это». По-английски спрашивают *What is this?* и отвечают в единственном числе с *This is*, во множественном — с *These are*. Рода нет."
+      },
+      {
+       "id": "g4.2",
+       "en": "This is a hammer.",
+       "lv": "Это молоток."
+      },
+      {
+       "id": "g4.3",
+       "en": "This is a needle.",
+       "lv": "Это иголка."
+      },
+      {
+       "id": "g4.4",
+       "en": "These are hammers.",
+       "lv": "Это молотки."
+      },
+      {
+       "id": "g4.5",
+       "en": "These are needles.",
+       "lv": "Это иголки."
+      },
+      {
+       "id": "g4.6",
+       "lv": "Ответить можно и с *It is* и *They are*: *It is a hammer.* Подробнее о *this* и *these* — в уроке 9."
+      }
+     ]
+    },
+    {
+     "title": "Сани",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Слово «сани» в русском языке бывает только во множественном числе, а английское *sledge* используют и в единственном, и во множественном: *one sledge, ten sledges*."
+      }
+     ]
+    },
+    {
+     "title": "Множественное число",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "У большинства слов во множественном числе добавляют -s."
+      },
+      {
+       "id": "g6.2",
+       "en": "the plate → the plates",
+       "lv": "тарелка → тарелки"
+      },
+      {
+       "id": "g6.3",
+       "en": "the key → the keys",
+       "lv": "ключ → ключи"
+      },
+      {
+       "id": "g6.4",
+       "lv": "После s, x, sh и ch добавляют -es. Если слово оканчивается на согласную и y, пишут -ies. В некоторых словах вместо f или fe стоит -ves."
+      },
+      {
+       "id": "g6.5",
+       "en": "the bench → the benches",
+       "lv": "скамейка → скамейки"
+      },
+      {
+       "id": "g6.6",
+       "en": "the city → the cities",
+       "lv": "город → города"
+      },
+      {
+       "id": "g6.7",
+       "en": "the knife → the knives",
+       "lv": "нож → ножи"
+      },
+      {
+       "id": "g6.8",
+       "lv": "Множественное число некоторых слов нужно выучить отдельно."
+      },
+      {
+       "id": "g6.9",
+       "en": "the child → the children",
+       "lv": "ребёнок → дети"
+      },
+      {
+       "id": "g6.10",
+       "en": "the man → the men",
+       "lv": "мужчина → мужчины"
+      },
+      {
+       "id": "g6.11",
+       "en": "the woman → the women",
+       "lv": "женщина → женщины"
+      },
+      {
+       "id": "g6.12",
+       "lv": "*a* и *an* во множественном числе не используют: *This is a car. — These are cars.*"
+      }
+     ]
+    },
+    {
+     "title": "Сколько?",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*how many?* используют со всеми существительными, которые можно посчитать. После него стоит множественное число."
+      },
+      {
+       "id": "g7.2",
+       "en": "How many plates?",
+       "lv": "Сколько тарелок?"
+      },
+      {
+       "id": "g7.3",
+       "en": "How many needles?",
+       "lv": "Сколько иголок?"
+      }
+     ]
+    },
+    {
+     "title": "*sit down* — садиться",
+     "id": "g-sent",
+     "items": [
+      {
+       "id": "g8.0",
+       "lv": "*sit* — это сидеть, *sit down* — садиться. Русскому -ся здесь в английском ничего не соответствует."
+      },
+      {
+       "id": "g8.1",
+       "en": "I sit down",
+       "lv": "я сажусь"
+      },
+      {
+       "id": "g8.2",
+       "en": "you sit down",
+       "lv": "ты садишься"
+      },
+      {
+       "id": "g8.3",
+       "en": "he / she sits down",
+       "lv": "он / она садится"
+      },
+      {
+       "id": "g8.4",
+       "en": "we sit down",
+       "lv": "мы садимся"
+      },
+      {
+       "id": "g8.5",
+       "en": "you sit down",
+       "lv": "вы садитесь"
+      },
+      {
+       "id": "g8.6",
+       "en": "they sit down",
+       "lv": "они садятся"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Переведи",
+   "intro": "Скажи по-английски. Ответ потом будет виден на карточке.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Пол берёт карандаш и рисует.",
+       "en": "Paul takes a pencil and draws.",
+       "also": [
+        "Paul is taking a pencil and drawing.",
+        "Paul takes the pencil and draws."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Что он рисует?",
+       "en": "What is he drawing?",
+       "also": [
+        "What's he drawing?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Он рисует ведро.",
+       "en": "He is drawing a bucket.",
+       "also": [
+        "He's drawing a bucket."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Кто рисует машину?",
+       "en": "Who is drawing a car?",
+       "also": [
+        "Who's drawing a car?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Девочка рисует сани.",
+       "en": "The girl is drawing a sledge.",
+       "also": [
+        "The girl is drawing the sledge."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Сколько здесь иголок?",
+       "en": "How many needles are there here?",
+       "also": [
+        "How many needles are here?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Здесь шесть иголок.",
+       "en": "There are six needles here."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Сколько тарелок?",
+       "en": "How many plates?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Я беру три иголки.",
+       "en": "I am taking three needles.",
+       "also": [
+        "I'm taking three needles.",
+        "I take three needles."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Я кладу две иголки.",
+       "en": "I am putting down two needles.",
+       "also": [
+        "I'm putting down two needles.",
+        "I am putting two needles down.",
+        "I put down two needles."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Кто считает ножи и тарелки?",
+       "en": "Who is counting the knives and the plates?",
+       "also": [
+        "Who's counting the knives and the plates?",
+        "Who is counting the knives and plates?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Это крышка.",
+       "en": "This is a lid.",
+       "also": [
+        "It is a lid.",
+        "It's a lid.",
+        "That is a lid.",
+        "That's a lid."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Это крышки.",
+       "en": "These are lids.",
+       "also": [
+        "They are lids.",
+        "They're lids.",
+        "Those are lids."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Это карандаш.",
+       "en": "This is a pencil.",
+       "also": [
+        "It is a pencil.",
+        "It's a pencil.",
+        "That is a pencil.",
+        "That's a pencil."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Это карандаши.",
+       "en": "These are pencils.",
+       "also": [
+        "They are pencils.",
+        "They're pencils.",
+        "Those are pencils."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Что делает учитель?",
+       "en": "What is the teacher doing?",
+       "also": [
+        "What's the teacher doing?"
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Учитель берёт нож и точит карандаш.",
+       "en": "The teacher is taking a knife and sharpening the pencil.",
+       "also": [
+        "The teacher takes a knife and sharpens the pencil.",
+        "The teacher is taking a knife and sharpening a pencil."
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Что это?",
+       "en": "What is this?",
+       "also": [
+        "What's this?",
+        "What is that?",
+        "What's that?",
+        "What is it?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Это ручка.",
+       "en": "This is a pen.",
+       "also": [
+        "It is a pen.",
+        "It's a pen.",
+        "That is a pen.",
+        "That's a pen."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Какая ручка?",
+       "en": "What is the pen like?",
+       "also": [
+        "What's the pen like?"
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Ручка чёрная.",
+       "en": "The pen is black."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

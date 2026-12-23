@@ -1,0 +1,950 @@
+{
+ "id": "lesson20",
+ "title": "Урок 20",
+ "subtitle": "the house, этажи, made of (из чего), into / out of",
+ "intro": "Двадцатый урок: дом, этажи, порядковые числительные, материал с made of и слова времени.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Текст / Чтение",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "This house is tall.",
+       "lv": "Этот дом высокий."
+      },
+      {
+       "id": "d.2",
+       "en": "It has four floors.",
+       "lv": "В нём четыре этажа."
+      },
+      {
+       "id": "d.3",
+       "en": "There are windows and doors in the outside walls.",
+       "lv": "В наружных стенах есть окна и двери."
+      },
+      {
+       "id": "d.4",
+       "en": "The outside walls are made of stone.",
+       "lv": "Наружные стены из камня."
+      },
+      {
+       "id": "d.5",
+       "en": "The inside walls and the doors are made of wood.",
+       "lv": "Внутренние стены и двери из дерева."
+      },
+      {
+       "id": "d.6",
+       "en": "The windows are made of glass.",
+       "lv": "Окна из стекла."
+      },
+      {
+       "id": "d.7",
+       "en": "There are ten flats in the house.",
+       "lv": "В доме десять квартир."
+      },
+      {
+       "id": "d.8",
+       "en": "Each flat has three rooms, a hall and a kitchen.",
+       "lv": "В каждой квартире три комнаты, прихожая и кухня."
+      },
+      {
+       "id": "d.9",
+       "en": "Under the roof there is an attic.",
+       "lv": "Под крышей находится чердак."
+      },
+      {
+       "id": "d.10",
+       "en": "Under the house there is a cellar.",
+       "lv": "Под домом находится подвал."
+      },
+      {
+       "id": "d.11",
+       "en": "There are three chimneys on the roof.",
+       "lv": "На крыше три дымовые трубы."
+      },
+      {
+       "id": "d.12",
+       "en": "The chimney sweep is climbing onto the roof. He is cleaning the chimneys.",
+       "lv": "Трубочист поднимается на крышу. Он чистит дымовые трубы."
+      },
+      {
+       "id": "d.13",
+       "en": "The city has many houses.",
+       "lv": "В городе много домов."
+      },
+      {
+       "id": "d.14",
+       "en": "There are many flats in the houses.",
+       "lv": "В домах много квартир."
+      },
+      {
+       "id": "d.15",
+       "en": "Many people live in the flats.",
+       "lv": "В квартирах живёт много людей."
+      },
+      {
+       "id": "d.16",
+       "en": "All the people work.",
+       "lv": "Все люди работают."
+      },
+      {
+       "id": "d.17",
+       "en": "All the people have to work.",
+       "lv": "Всем людям нужно работать."
+      },
+      {
+       "id": "d.18",
+       "en": "We live on the third floor.",
+       "lv": "Мы живём на четвёртом этаже."
+      },
+      {
+       "id": "d.19",
+       "en": "I have to carry the firewood up to the third floor.",
+       "lv": "Мне нужно отнести дрова на четвёртый этаж."
+      },
+      {
+       "id": "d.20",
+       "en": "I am carrying the firewood to the kitchen.",
+       "lv": "Я несу дрова на кухню."
+      },
+      {
+       "id": "d.21",
+       "en": "I am putting the firewood into the stove.",
+       "lv": "Я кладу дрова в печь."
+      },
+      {
+       "id": "d.22",
+       "en": "I am lighting the firewood.",
+       "lv": "Я зажигаю дрова."
+      },
+      {
+       "id": "d.23",
+       "en": "Soon the firewood is burning with a clear, bright flame.",
+       "lv": "Скоро дрова горят светлым, ярким пламенем."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Слова",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "the house",
+       "lv": "дом",
+       "ipa": "ðэ хаус"
+      },
+      {
+       "id": "v.2",
+       "en": "the floor",
+       "lv": "этаж; пол",
+       "ipa": "ðэ фло:"
+      },
+      {
+       "id": "v.3",
+       "en": "the stone wall",
+       "lv": "каменная стена",
+       "ipa": "ðэ стоун уо:л"
+      },
+      {
+       "id": "v.4",
+       "en": "the stone",
+       "lv": "камень",
+       "ipa": "ðэ стоун"
+      },
+      {
+       "id": "v.5",
+       "en": "the wood",
+       "lv": "дерево (материал)",
+       "ipa": "ðэ ууд"
+      },
+      {
+       "id": "v.6",
+       "en": "the firewood",
+       "lv": "дрова",
+       "ipa": "ðэ ФАЙэууд"
+      },
+      {
+       "id": "v.7",
+       "en": "the glass",
+       "lv": "стекло",
+       "ipa": "ðэ гла:с"
+      },
+      {
+       "id": "v.8",
+       "en": "made of glass",
+       "lv": "из стекла",
+       "ipa": "мэйд ов гла:с"
+      },
+      {
+       "id": "v.9",
+       "en": "the flat",
+       "lv": "квартира",
+       "ipa": "ðэ флæт"
+      },
+      {
+       "id": "v.10",
+       "en": "the hall",
+       "lv": "прихожая",
+       "ipa": "ðэ хо:л"
+      },
+      {
+       "id": "v.11",
+       "en": "the kitchen",
+       "lv": "кухня",
+       "ipa": "ðэ КИчин"
+      },
+      {
+       "id": "v.12",
+       "en": "the roof",
+       "lv": "крыша",
+       "ipa": "ðэ ру:ф"
+      },
+      {
+       "id": "v.13",
+       "en": "the attic",
+       "lv": "чердак",
+       "ipa": "ðи: ÆТик"
+      },
+      {
+       "id": "v.14",
+       "en": "the cellar",
+       "lv": "подвал",
+       "ipa": "ðэ СЭла"
+      },
+      {
+       "id": "v.15",
+       "en": "the chimney",
+       "lv": "дымовая труба",
+       "ipa": "ðэ ЧИМни"
+      },
+      {
+       "id": "v.16",
+       "en": "the chimney sweep",
+       "lv": "трубочист",
+       "ipa": "ðэ ЧИМни суи:п"
+      },
+      {
+       "id": "v.17",
+       "en": "the city",
+       "lv": "город",
+       "ipa": "ðэ СИти"
+      },
+      {
+       "id": "v.18",
+       "en": "live",
+       "lv": "жить",
+       "ipa": "лив"
+      },
+      {
+       "id": "v.19",
+       "en": "carry",
+       "lv": "нести",
+       "ipa": "КÆри"
+      },
+      {
+       "id": "v.20",
+       "en": "climb",
+       "lv": "подниматься, лезть (вверх)",
+       "ipa": "клайм"
+      },
+      {
+       "id": "v.21",
+       "en": "put into",
+       "lv": "класть внутрь, засовывать",
+       "ipa": "пут ИНту"
+      },
+      {
+       "id": "v.22",
+       "en": "the stove",
+       "lv": "печь",
+       "ipa": "ðэ стоув"
+      },
+      {
+       "id": "v.23",
+       "en": "light",
+       "lv": "зажигать",
+       "ipa": "лайт"
+      },
+      {
+       "id": "v.24",
+       "en": "soon",
+       "lv": "скоро",
+       "ipa": "су:н"
+      },
+      {
+       "id": "v.25",
+       "en": "burn",
+       "lv": "гореть",
+       "ipa": "бэ:н"
+      },
+      {
+       "id": "v.26",
+       "en": "the flame",
+       "lv": "пламя",
+       "ipa": "ðэ флэйм"
+      },
+      {
+       "id": "v.27",
+       "en": "clear",
+       "lv": "светлый, ясный",
+       "ipa": "клиа"
+      },
+      {
+       "id": "v.28",
+       "en": "bright",
+       "lv": "яркий, светлый",
+       "ipa": "брайт"
+      },
+      {
+       "id": "v.29",
+       "en": "the door",
+       "lv": "дверь",
+       "ipa": "ðэ до:"
+      },
+      {
+       "id": "v.30",
+       "en": "the window",
+       "lv": "окно",
+       "ipa": "ðэ УИНдоу"
+      },
+      {
+       "id": "v.31",
+       "en": "the person, the people",
+       "lv": "человек, люди",
+       "ipa": "ðэ ПЭ:сэн, ðэ ПИ:пл"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Грамматика",
+   "groups": [
+    {
+     "title": "Этаж и квартира",
+     "id": "g-stavs",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "В Великобритании первый этаж — это *the ground floor*, а *the first floor* — это наш второй этаж. Поэтому «четвёртый этаж» — это *the third floor*. В США этажи считают так же, как по-русски."
+      },
+      {
+       "id": "g1.2",
+       "en": "We live on the third floor.",
+       "lv": "Мы живём на четвёртом этаже."
+      },
+      {
+       "id": "g1.3",
+       "en": "The flat has three rooms.",
+       "lv": "В квартире три комнаты."
+      },
+      {
+       "id": "g1.4",
+       "lv": "На этаже — *on*: *on the third floor*. В квартире — *in*: *in the flat*. *floor* означает и «пол»."
+      }
+     ]
+    },
+    {
+     "title": "Порядковые числительные",
+     "id": "g-karta",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Порядковое числительное обычно образуют с помощью -th: *four* → *fourth*. Первые три нужно выучить. Впереди обычно стоит *the*: *the second house* — второй дом. По родам они не меняются."
+      },
+      {
+       "id": "g2.2",
+       "en": "first",
+       "lv": "первый, первая"
+      },
+      {
+       "id": "g2.3",
+       "en": "second",
+       "lv": "второй, вторая"
+      },
+      {
+       "id": "g2.4",
+       "en": "third",
+       "lv": "третий, третья"
+      },
+      {
+       "id": "g2.5",
+       "en": "fourth",
+       "lv": "четвёртый, четвёртая"
+      },
+      {
+       "id": "g2.6",
+       "en": "fifth",
+       "lv": "пятый, пятая"
+      }
+     ]
+    },
+    {
+     "title": "Из чего? — *made of* + материал",
+     "id": "g-de",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Материал, из которого что-то сделано, называют с помощью *made of*, без артикля. В вопросе *of* остаётся в конце: *What are the doors made of?* — Из чего двери?"
+      },
+      {
+       "id": "g3.2",
+       "en": "The outside walls are made of stone.",
+       "lv": "Наружные стены из камня."
+      },
+      {
+       "id": "g3.3",
+       "en": "The doors are made of wood.",
+       "lv": "Двери из дерева."
+      },
+      {
+       "id": "g3.4",
+       "en": "The windows are made of glass.",
+       "lv": "Окна из стекла."
+      },
+      {
+       "id": "g3.5",
+       "lv": "*wall* означает и стену внутри дома, и наружную стену. Наружные стены дома — *the outside walls*, а отдельная каменная стена — *a stone wall*."
+      }
+     ]
+    },
+    {
+     "title": "Когда? — слова времени",
+     "id": "g-kad",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "По-английски «когда?» — это *when?*. Слово *ago* (назад) стоит после времени, как и в русском языке. Часто используемые слова времени:"
+      },
+      {
+       "id": "g4.2",
+       "en": "during the day",
+       "lv": "днём"
+      },
+      {
+       "id": "g4.3",
+       "en": "at night",
+       "lv": "ночью"
+      },
+      {
+       "id": "g4.4",
+       "en": "in summer",
+       "lv": "летом"
+      },
+      {
+       "id": "g4.5",
+       "en": "in January",
+       "lv": "в январе"
+      },
+      {
+       "id": "g4.6",
+       "en": "three days ago",
+       "lv": "три дня назад"
+      }
+     ]
+    },
+    {
+     "title": "*into*, *onto*, *out of*",
+     "id": "g-al",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Где? — *in* (внутри) и *on* (на). Куда? — *into* и *onto*. «Наружу из» — это *out of*."
+      },
+      {
+       "id": "g5.2",
+       "en": "He is climbing onto the roof.",
+       "lv": "Он поднимается на крышу. (куда?)"
+      },
+      {
+       "id": "g5.3",
+       "en": "He is standing on the roof.",
+       "lv": "Он стоит на крыше. (где?)"
+      },
+      {
+       "id": "g5.4",
+       "en": "into the kitchen, out of the house",
+       "lv": "на кухню (куда?), из дома"
+      },
+      {
+       "id": "g5.5",
+       "en": "in the flat",
+       "lv": "в квартире (где?)"
+      }
+     ]
+    },
+    {
+     "title": "Существительное + существительное",
+     "id": "g-salikt",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Два существительных в английском часто ставят рядом. Главное — последнее слово, а первое говорит, какое оно. Часть пишут раздельно, часть — слитно."
+      },
+      {
+       "id": "g6.2",
+       "en": "the kitchen door",
+       "lv": "кухонная дверь"
+      },
+      {
+       "id": "g6.3",
+       "en": "the stone house",
+       "lv": "каменный дом"
+      },
+      {
+       "id": "g6.4",
+       "en": "the chimney sweep",
+       "lv": "трубочист"
+      },
+      {
+       "id": "g6.5",
+       "en": "the fire + the wood = the firewood",
+       "lv": "дрова"
+      }
+     ]
+    },
+    {
+     "title": "*light* — зажигать",
+     "id": "g-encender",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "У слова *light* несколько значений: «зажигать», «свет» и «лёгкий» или «светлый». Значение понимают из предложения."
+      },
+      {
+       "id": "g7.1",
+       "en": "I light",
+       "lv": "я зажигаю"
+      },
+      {
+       "id": "g7.2",
+       "en": "you light",
+       "lv": "ты зажигаешь"
+      },
+      {
+       "id": "g7.3",
+       "en": "he / she lights",
+       "lv": "он / она зажигает"
+      },
+      {
+       "id": "g7.4",
+       "en": "we light",
+       "lv": "мы зажигаем"
+      },
+      {
+       "id": "g7.5",
+       "en": "you light",
+       "lv": "вы зажигаете"
+      },
+      {
+       "id": "g7.6",
+       "en": "they light",
+       "lv": "они зажигают"
+      }
+     ]
+    },
+    {
+     "title": "*carry* и *climb*",
+     "id": "g-subir",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "*carry* — нести, *climb* — подниматься. Если несут вверх, добавляют *up*. После *he* и *she*: *he carries* (y → ies), *he climbs*."
+      },
+      {
+       "id": "g8.2",
+       "en": "I am carrying the firewood up to the third floor.",
+       "lv": "Я несу дрова на четвёртый этаж."
+      },
+      {
+       "id": "g8.3",
+       "en": "The chimney sweep is climbing onto the roof.",
+       "lv": "Трубочист поднимается на крышу."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Произношение",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Букву b в конце слова *climb* не произносят: (клайм)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Буквы oo произносят то долго, то кратко: *roof* (ру:ф), *soon* (су:н), но *wood* (ууд)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Буквы tch звучат как ч, и ch тоже обычно звучит как ч: *chimney* (ЧИМни), *kitchen* (КИчин)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Буквы gh в словах *light* (лайт) и *bright* (брайт) не произносят."
+      },
+      {
+       "id": "i.5",
+       "lv": "В словах *door* (до:) и *floor* (фло:) буквы oo произносят как долгое о, а r в Великобритании не произносят."
+      },
+      {
+       "id": "i.6",
+       "lv": "В слове *live* i краткое, а конечную e не произносят: (лив)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Упражнение",
+   "intro": "Где? — *in* или *on*, куда? — *into*. Запомни: *in front of*, но *under* и *cross* — без *of*.",
+   "groups": [
+    {
+     "title": "Вставь *in*, *on*, *into*, *of* или *the*",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "en": "The wolf lives ... the forest.",
+       "answer": "The wolf lives in the forest."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "en": "This man lives ... the house.",
+       "answer": "This man lives in the house."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "en": "The chimney sweep is standing ... the roof.",
+       "answer": "The chimney sweep is standing on the roof."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "en": "The farmer works ... the field.",
+       "answer": "The farmer works in the field."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "en": "The farmer is working ... the meadow.",
+       "answer": "The farmer is working in the meadow."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "en": "The woodcutter is sawing the wood ... the barn.",
+       "answer": "The woodcutter is sawing the wood in the barn."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "en": "The pupil is putting the glass ... the table.",
+       "answer": "The pupil is putting the glass on the table."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "en": "The hunter is going ... the forest.",
+       "answer": "The hunter is going into the forest."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "en": "The cat is crawling under ... bench.",
+       "answer": "The cat is crawling under the bench."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "en": "The ball is rolling under ... wardrobe.",
+       "answer": "The ball is rolling under the wardrobe."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "en": "This man is crossing ... bridge.",
+       "answer": "This man is crossing the bridge."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "en": "That man is standing under ... bridge.",
+       "answer": "That man is standing under the bridge."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "en": "There is a mirror ... the wall.",
+       "answer": "There is a mirror on the wall."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "en": "The brother is putting the vase in front ... the mirror.",
+       "answer": "The brother is putting the vase in front of the mirror."
+      },
+      {
+       "id": "f.15",
+       "type": "fill",
+       "en": "The child likes running ... the street.",
+       "answer": "The child likes running into the street."
+      },
+      {
+       "id": "f.16",
+       "type": "fill",
+       "en": "The child likes playing ... the street.",
+       "answer": "The child likes playing in the street."
+      },
+      {
+       "id": "f.17",
+       "type": "fill",
+       "en": "The child likes playing ... the garden.",
+       "answer": "The child likes playing in the garden."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Переведи",
+   "intro": "Скажи по-английски. Ответ потом будет виден на карточке.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Что высокое?",
+       "en": "What is tall?",
+       "also": [
+        "What's tall?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Сколько этажей в доме?",
+       "en": "How many floors does the house have?",
+       "also": [
+        "How many floors has the house got?",
+        "How many floors are there in the house?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Где окна и двери?",
+       "en": "Where are the windows and doors?",
+       "also": [
+        "Where are the windows and the doors?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Из чего наружные стены?",
+       "en": "What are the outside walls made of?",
+       "also": [
+        "What are the walls made of?",
+        "What are the stone walls made of?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Из чего двери?",
+       "en": "What are the doors made of?",
+       "also": [
+        "What is the door made of?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Из чего окна?",
+       "en": "What are the windows made of?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Где десять квартир?",
+       "en": "Where are there ten flats?",
+       "also": [
+        "Where are the ten flats?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Что есть в каждой квартире?",
+       "en": "What is there in each flat?",
+       "also": [
+        "What is in each flat?",
+        "What does each flat have?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Где подвал?",
+       "en": "Where is the cellar?",
+       "also": [
+        "Where's the cellar?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Где чердак?",
+       "en": "Where is the attic?",
+       "also": [
+        "Where's the attic?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Где находятся три дымовые трубы?",
+       "en": "Where are there three chimneys?",
+       "also": [
+        "Where are the three chimneys?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Куда поднимается трубочист?",
+       "en": "Where is the chimney sweep climbing?",
+       "also": [
+        "Where is the chimney sweep climbing to?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Где он стоит?",
+       "en": "Where is he standing?",
+       "also": [
+        "Where's he standing?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Что он делает?",
+       "en": "What is he doing?",
+       "also": [
+        "What's he doing?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Что есть в городе?",
+       "en": "What does the city have?",
+       "also": [
+        "What is there in the city?",
+        "What has the city got?",
+        "What is in the city?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Где много квартир?",
+       "en": "Where are there many flats?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Где живёт много людей?",
+       "en": "Where do many people live?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Кто работает?",
+       "en": "Who works?",
+       "also": [
+        "Who is working?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Кому нужно работать?",
+       "en": "Who has to work?",
+       "also": [
+        "Who must work?"
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "На каком этаже ты живёшь?",
+       "en": "Which floor do you live on?",
+       "also": [
+        "What floor do you live on?"
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Куда тебе нужно отнести дрова?",
+       "en": "Where do you have to carry the firewood?",
+       "also": [
+        "Where do you have to carry the firewood to?",
+        "Where must you carry the firewood?"
+       ]
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Куда ты кладёшь дрова?",
+       "en": "Where are you putting the firewood?",
+       "also": [
+        "Where do you put the firewood?"
+       ]
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Что ты зажигаешь?",
+       "en": "What are you lighting?",
+       "also": [
+        "What do you light?"
+       ]
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Что ярко горит?",
+       "en": "What is burning brightly?",
+       "also": [
+        "What burns brightly?"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

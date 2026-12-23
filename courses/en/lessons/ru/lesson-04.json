@@ -1,0 +1,633 @@
+{
+ "id": "lesson4",
+ "title": "Урок 4",
+ "subtitle": "Прямое дополнение, take, go out и прилагательные",
+ "intro": "Четвёртый урок: прямое дополнение, глаголы take и go out и прилагательные.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Диалоги / предложения",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Paul comes and takes a pen.",
+       "lv": "Пол приходит и берёт ручку."
+      },
+      {
+       "id": "d.2",
+       "en": "He shows the pen.",
+       "lv": "Он показывает ручку."
+      },
+      {
+       "id": "d.3",
+       "en": "He asks: “What is the pen like?”",
+       "lv": "Он спрашивает: «Какая ручка?»"
+      },
+      {
+       "id": "d.4",
+       "en": "Helen answers: “The pen is black.”",
+       "lv": "Хелен отвечает: «Ручка чёрная»."
+      },
+      {
+       "id": "d.5",
+       "en": "Is the pen white? No, the pen is not white; it is black.",
+       "lv": "Ручка белая? Нет, ручка не белая, она чёрная."
+      },
+      {
+       "id": "d.6",
+       "en": "Mary comes and takes a pencil.",
+       "lv": "Мэри приходит и берёт карандаш."
+      },
+      {
+       "id": "d.7",
+       "en": "She asks: “What is the pencil like?”",
+       "lv": "Она спрашивает: «Какой карандаш?»"
+      },
+      {
+       "id": "d.8",
+       "en": "Helen answers: “The pencil is sharp.”",
+       "lv": "Хелен отвечает: «Карандаш острый»."
+      },
+      {
+       "id": "d.9",
+       "en": "Is the pencil blunt? No, the pencil is not blunt; it is sharp.",
+       "lv": "Карандаш тупой? Нет, карандаш не тупой, он острый."
+      },
+      {
+       "id": "d.10",
+       "en": "What is the girl putting down? She is putting down the pencil.",
+       "lv": "Что кладёт девочка? Она кладёт карандаш."
+      },
+      {
+       "id": "d.11",
+       "en": "What are you taking? I am taking a knife.",
+       "lv": "Что ты берёшь? Я беру нож."
+      },
+      {
+       "id": "d.12",
+       "en": "What is the knife like? The knife is sharp.",
+       "lv": "Какой нож? Нож острый."
+      },
+      {
+       "id": "d.13",
+       "en": "Is the knife blunt? No, it is not blunt; it is sharp.",
+       "lv": "Нож тупой? Нет, он не тупой, он острый."
+      },
+      {
+       "id": "d.14",
+       "en": "What are you putting down? I am putting down the knife, the pencil and the pen.",
+       "lv": "Что ты кладёшь? Я кладу нож, карандаш и ручку."
+      },
+      {
+       "id": "d.15",
+       "en": "Then I go out and work.",
+       "lv": "Потом я выхожу на улицу и работаю."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Слова",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "take",
+       "lv": "брать",
+       "ipa": "тэйк"
+      },
+      {
+       "id": "v.2",
+       "en": "he takes",
+       "lv": "он берёт",
+       "ipa": "хи: тэйкс"
+      },
+      {
+       "id": "v.3",
+       "en": "the pen",
+       "lv": "ручка",
+       "ipa": "ðэ пэн"
+      },
+      {
+       "id": "v.4",
+       "en": "a pen",
+       "lv": "ручка, ручку",
+       "ipa": "э пэн"
+      },
+      {
+       "id": "v.5",
+       "en": "show",
+       "lv": "показывать",
+       "ipa": "шоу"
+      },
+      {
+       "id": "v.6",
+       "en": "shows",
+       "lv": "показывает",
+       "ipa": "шоуз"
+      },
+      {
+       "id": "v.7",
+       "en": "black",
+       "lv": "чёрный",
+       "ipa": "блæк"
+      },
+      {
+       "id": "v.8",
+       "en": "white",
+       "lv": "белый",
+       "ipa": "уайт"
+      },
+      {
+       "id": "v.9",
+       "en": "the pencil",
+       "lv": "карандаш",
+       "ipa": "ðэ ПЭНсл"
+      },
+      {
+       "id": "v.10",
+       "en": "a pencil",
+       "lv": "карандаш",
+       "ipa": "э ПЭНсл"
+      },
+      {
+       "id": "v.11",
+       "en": "blunt",
+       "lv": "тупой (о карандаше и ноже)",
+       "ipa": "блант"
+      },
+      {
+       "id": "v.13",
+       "en": "put down",
+       "lv": "класть, положить",
+       "ipa": "пут даун"
+      },
+      {
+       "id": "v.14",
+       "en": "puts down",
+       "lv": "кладёт",
+       "ipa": "путс даун"
+      },
+      {
+       "id": "v.15",
+       "en": "the girl",
+       "lv": "девочка",
+       "ipa": "ðэ гэ:л"
+      },
+      {
+       "id": "v.16",
+       "en": "the knife",
+       "lv": "нож",
+       "ipa": "ðэ найф"
+      },
+      {
+       "id": "v.17",
+       "en": "a knife",
+       "lv": "нож",
+       "ipa": "э найф"
+      },
+      {
+       "id": "v.18",
+       "en": "sharp",
+       "lv": "острый",
+       "ipa": "ша:п"
+      },
+      {
+       "id": "v.20",
+       "en": "then",
+       "lv": "потом, затем",
+       "ipa": "ðэн"
+      },
+      {
+       "id": "v.21",
+       "en": "outside",
+       "lv": "на улицу, на улице",
+       "ipa": "аутСАЙД"
+      },
+      {
+       "id": "v.22",
+       "en": "go out",
+       "lv": "выходить",
+       "ipa": "гоу аут"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Произношение",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Букву k перед n в начале слова не произносят: *knife* (найф)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Букву e в конце слова обычно не произносят, но гласная перед ней часто звучит как в алфавите: *take* (тэйк), *white* (уайт), *knife* (найф)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Буквы sh произносят как русское ш, только чуть мягче: *show* (шоу), *sharp* (ша:п)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Буквы ow могут звучать по-разному: *show* (шоу), но *down* (даун)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Грамматика",
+   "groups": [
+    {
+     "title": "1. Прямое дополнение",
+     "id": "g-tp",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "В русском языке у дополнения меняется окончание: ручка → ручку. В английском языке существительное и артикль не меняются. Дополнение узнают по месту: оно стоит после глагола."
+      },
+      {
+       "id": "g1.2",
+       "en": "The pen is black.",
+       "lv": "Ручка чёрная."
+      },
+      {
+       "id": "g1.3",
+       "en": "Paul takes the pen.",
+       "lv": "Пол берёт ручку."
+      },
+      {
+       "id": "g1.4",
+       "en": "The girl puts down the knife.",
+       "lv": "Девочка кладёт нож."
+      }
+     ]
+    },
+    {
+     "title": "2. *take* — брать",
+     "id": "g-take",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "После *he* и *she* добавляют -s. Перед -ing конечная e исчезает: *take* → *taking*."
+      },
+      {
+       "id": "g2.1",
+       "en": "I take",
+       "lv": "я беру"
+      },
+      {
+       "id": "g2.2",
+       "en": "you take",
+       "lv": "ты берёшь"
+      },
+      {
+       "id": "g2.3",
+       "en": "he / she takes",
+       "lv": "он / она берёт"
+      },
+      {
+       "id": "g2.4",
+       "en": "we take",
+       "lv": "мы берём"
+      },
+      {
+       "id": "g2.5",
+       "en": "you take",
+       "lv": "вы берёте"
+      },
+      {
+       "id": "g2.6",
+       "en": "they take",
+       "lv": "они берут"
+      },
+      {
+       "id": "g2.7",
+       "lv": "Если рассказывают, как действия следуют одно за другим, используют эти формы: *Paul comes and takes a pen.* Если спрашивают, что происходит прямо сейчас, используют -ing: *What are you taking?*"
+      }
+     ]
+    },
+    {
+     "title": "3. Местоимения",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "he",
+       "lv": "он (мужчина или мальчик)"
+      },
+      {
+       "id": "g3.2",
+       "en": "she",
+       "lv": "она (женщина или девочка)"
+      },
+      {
+       "id": "g3.3",
+       "en": "it",
+       "lv": "он, она, оно (предмет)"
+      },
+      {
+       "id": "g3.4",
+       "en": "they",
+       "lv": "они (люди и предметы)"
+      },
+      {
+       "id": "g3.5",
+       "lv": "Об одном предмете говорят *it*, о нескольких — *they*, и это слово нельзя пропускать: *What is the book like? It is small.* — Какая книга? Она маленькая."
+      }
+     ]
+    },
+    {
+     "title": "4. *go out* — выходить",
+     "id": "g-goout",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Этот глагол состоит из двух слов. Меняется только первое: *goes out*."
+      },
+      {
+       "id": "g4.1",
+       "en": "I go out",
+       "lv": "я выхожу"
+      },
+      {
+       "id": "g4.2",
+       "en": "you go out",
+       "lv": "ты выходишь"
+      },
+      {
+       "id": "g4.3",
+       "en": "he / she goes out",
+       "lv": "он / она выходит"
+      },
+      {
+       "id": "g4.4",
+       "en": "we go out",
+       "lv": "мы выходим"
+      },
+      {
+       "id": "g4.5",
+       "en": "you go out",
+       "lv": "вы выходите"
+      },
+      {
+       "id": "g4.6",
+       "en": "they go out",
+       "lv": "они выходят"
+      },
+      {
+       "id": "g4.7",
+       "lv": "Так же и с *put down* — класть. Можно сказать *put down the pencil* и *put the pencil down*. Перед -ing пишут две буквы t: *putting*."
+      }
+     ]
+    },
+    {
+     "title": "5. Прилагательные",
+     "id": "g-ipv",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "В английском языке прилагательное не меняется ни по родам, ни по числам."
+      },
+      {
+       "id": "g5.2",
+       "en": "the pen is small",
+       "lv": "ручка маленькая"
+      },
+      {
+       "id": "g5.3",
+       "en": "the girl is small",
+       "lv": "девочка маленькая"
+      },
+      {
+       "id": "g5.4",
+       "en": "the knife is small",
+       "lv": "нож маленький"
+      },
+      {
+       "id": "g5.5",
+       "en": "the knives are small",
+       "lv": "ножи маленькие"
+      },
+      {
+       "id": "g5.6",
+       "lv": "Прилагательное не меняется и перед существительным: *a small book, small books* — маленькая книга, маленькие книги."
+      }
+     ]
+    },
+    {
+     "title": "6. Отрицание с *not*",
+     "id": "g-no",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "С прилагательным *not* тоже ставят сразу после *is* или *are*."
+      },
+      {
+       "id": "g6.2",
+       "en": "The pen is not white.",
+       "lv": "Ручка не белая."
+      },
+      {
+       "id": "g6.3",
+       "en": "The knife is not sharp.",
+       "lv": "Нож не острый."
+      }
+     ]
+    },
+    {
+     "title": "7. *What is … like?*",
+     "id": "g-like",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Вопросам «какой?», «какая?», «какое?» в английском соответствует *What is … like?* Слово *like* стоит в конце: *What is the knife like?* — Какой нож? В ответе *like* нет: *The knife is sharp.*"
+      }
+     ]
+    },
+    {
+     "title": "8. Маленький — *small* и *little*",
+     "id": "g-little",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Уменьшительные окончания, как в русском слове «столик», в английском языке используют редко. Обычно перед существительным ставят *little* — маленький: *a little table* — столик, *a little girl* — маленькая девочка, девчушка."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Переведи",
+   "intro": "Скажи по-английски. Ответ потом будет виден на карточке.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Девочка берёт ручку.",
+       "en": "The girl is taking a pen.",
+       "also": [
+        "The girl takes a pen.",
+        "The girl is taking the pen.",
+        "The girl takes the pen."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ручка не белая, она чёрная.",
+       "en": "The pen is not white; it is black.",
+       "also": [
+        "The pen isn't white; it's black."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Пол берёт карандаш.",
+       "en": "Paul is taking a pencil.",
+       "also": [
+        "Paul takes a pencil.",
+        "Paul is taking the pencil.",
+        "Paul takes the pencil."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Какой карандаш?",
+       "en": "What is the pencil like?",
+       "also": [
+        "What's the pencil like?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Карандаш острый?",
+       "en": "Is the pencil sharp?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Он берёт нож?",
+       "en": "Is he taking a knife?",
+       "also": [
+        "Is he taking the knife?",
+        "Does he take a knife?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Нет, он берёт карандаш.",
+       "en": "No, he is taking a pencil.",
+       "also": [
+        "No, he's taking a pencil.",
+        "No, he is taking the pencil.",
+        "No, he's taking the pencil."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Он кладёт карандаш.",
+       "en": "He is putting down the pencil.",
+       "also": [
+        "He is putting the pencil down.",
+        "He's putting down the pencil.",
+        "He puts down the pencil.",
+        "He's putting the pencil down.",
+        "He puts the pencil down."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Нож тупой?",
+       "en": "Is the knife blunt?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Нет, он острый.",
+       "en": "No, it is sharp.",
+       "also": [
+        "No, it's sharp."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Что делает девочка?",
+       "en": "What is the girl doing?",
+       "also": [
+        "What's the girl doing?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Она выходит на улицу и работает.",
+       "en": "She is going out and working.",
+       "also": [
+        "She's going out and working.",
+        "She goes out and works.",
+        "She goes outside and works."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Что показывает Хелен?",
+       "en": "What is Helen showing?",
+       "also": [
+        "What's Helen showing?",
+        "What does Helen show?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Хелен показывает книгу.",
+       "en": "Helen is showing a book.",
+       "also": [
+        "Helen shows a book.",
+        "Helen is showing the book.",
+        "Helen shows the book."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Какая книга?",
+       "en": "What is the book like?",
+       "also": [
+        "What's the book like?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Книга маленькая.",
+       "en": "The book is small."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

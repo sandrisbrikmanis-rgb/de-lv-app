@@ -1,0 +1,861 @@
+{
+ "id": "lesson18",
+ "title": "Урок 18",
+ "subtitle": "куда? / где?, to / into / onto, in / on / at",
+ "intro": "Восемнадцатый урок: where? (куда? и где?), предлоги to, into, onto и in, on, at.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Текст / Чтение",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Where are you going?",
+       "lv": "Куда ты идёшь?"
+      },
+      {
+       "id": "d.2",
+       "en": "I am going to the table.",
+       "lv": "Я иду к столу."
+      },
+      {
+       "id": "d.3",
+       "en": "Where are you standing?",
+       "lv": "Где ты стоишь?"
+      },
+      {
+       "id": "d.4",
+       "en": "I am standing at the table.",
+       "lv": "Я стою у стола."
+      },
+      {
+       "id": "d.5",
+       "en": "What are you carrying?",
+       "lv": "Что ты несёшь?"
+      },
+      {
+       "id": "d.6",
+       "en": "I am carrying a basket of apples.",
+       "lv": "Я несу корзину с яблоками."
+      },
+      {
+       "id": "d.7",
+       "en": "Where are you putting the basket?",
+       "lv": "Куда ты ставишь корзину?"
+      },
+      {
+       "id": "d.8",
+       "en": "I am putting the basket on the bench.",
+       "lv": "Я ставлю корзину на скамейку."
+      },
+      {
+       "id": "d.9",
+       "en": "Where is the basket?",
+       "lv": "Где стоит корзина?"
+      },
+      {
+       "id": "d.10",
+       "en": "The basket is on the bench.",
+       "lv": "Корзина стоит на скамейке."
+      },
+      {
+       "id": "d.11",
+       "en": "There is a small basket on the floor.",
+       "lv": "На полу стоит корзинка."
+      },
+      {
+       "id": "d.12",
+       "en": "Where are you putting the ten apples?",
+       "lv": "Куда ты кладёшь десять яблок?"
+      },
+      {
+       "id": "d.13",
+       "en": "I am putting the ten apples into the small basket.",
+       "lv": "Я кладу десять яблок в корзинку."
+      },
+      {
+       "id": "d.14",
+       "en": "Where are the apples?",
+       "lv": "Где яблоки?"
+      },
+      {
+       "id": "d.15",
+       "en": "The apples are in the small basket.",
+       "lv": "Яблоки в корзинке."
+      },
+      {
+       "id": "d.16",
+       "en": "There is a bucket of water on the floor.",
+       "lv": "На полу стоит ведро с водой."
+      },
+      {
+       "id": "d.17",
+       "en": "Pour the water into the jug!",
+       "lv": "Налей воду в кувшин!"
+      },
+      {
+       "id": "d.18",
+       "en": "Where are you pouring the water?",
+       "lv": "Куда ты наливаешь воду?"
+      },
+      {
+       "id": "d.19",
+       "en": "I am pouring the water into the jug.",
+       "lv": "Я наливаю воду в кувшин."
+      },
+      {
+       "id": "d.20",
+       "en": "Where is the water now?",
+       "lv": "Где теперь вода?"
+      },
+      {
+       "id": "d.21",
+       "en": "The water is in the jug now.",
+       "lv": "Вода теперь в кувшине."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Слова",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "where … (to)?",
+       "lv": "куда?",
+       "ipa": "уэа … (ту)"
+      },
+      {
+       "id": "v.2",
+       "en": "where?",
+       "lv": "где?",
+       "ipa": "уэа"
+      },
+      {
+       "id": "v.3",
+       "en": "carry",
+       "lv": "нести",
+       "ipa": "КÆри"
+      },
+      {
+       "id": "v.4",
+       "en": "I carry",
+       "lv": "я несу",
+       "ipa": "ай КÆри"
+      },
+      {
+       "id": "v.5",
+       "en": "you carry",
+       "lv": "ты несёшь",
+       "ipa": "йу: КÆри"
+      },
+      {
+       "id": "v.6",
+       "en": "he / she carries",
+       "lv": "он / она несёт",
+       "ipa": "хи: / ши: КÆриз"
+      },
+      {
+       "id": "v.7",
+       "en": "the basket",
+       "lv": "корзина",
+       "ipa": "ðэ БА:скит"
+      },
+      {
+       "id": "v.8",
+       "en": "the baskets",
+       "lv": "корзины",
+       "ipa": "ðэ БА:скитс"
+      },
+      {
+       "id": "v.9",
+       "en": "the small basket",
+       "lv": "корзинка",
+       "ipa": "ðэ смо:л БА:скит"
+      },
+      {
+       "id": "v.10",
+       "en": "put",
+       "lv": "ставить, класть",
+       "ipa": "пут"
+      },
+      {
+       "id": "v.11",
+       "en": "I put",
+       "lv": "я ставлю, я кладу",
+       "ipa": "ай пут"
+      },
+      {
+       "id": "v.12",
+       "en": "put in, put into",
+       "lv": "класть внутрь, засовывать",
+       "ipa": "пут ин, пут ИНту"
+      },
+      {
+       "id": "v.13",
+       "en": "the water",
+       "lv": "вода",
+       "ipa": "ðэ УО:та"
+      },
+      {
+       "id": "v.14",
+       "en": "pour",
+       "lv": "лить",
+       "ipa": "по:"
+      },
+      {
+       "id": "v.15",
+       "en": "the jug",
+       "lv": "кувшин",
+       "ipa": "ðэ джаг"
+      },
+      {
+       "id": "v.16",
+       "en": "the jugs",
+       "lv": "кувшины",
+       "ipa": "ðэ джагз"
+      },
+      {
+       "id": "v.17",
+       "en": "now",
+       "lv": "сейчас",
+       "ipa": "нау"
+      },
+      {
+       "id": "v.18",
+       "en": "at, by",
+       "lv": "у, рядом с",
+       "ipa": "æт, бай"
+      },
+      {
+       "id": "v.19",
+       "en": "in",
+       "lv": "в, внутри (где?)",
+       "ipa": "ин"
+      },
+      {
+       "id": "v.27",
+       "en": "into",
+       "lv": "в, внутрь (куда?)",
+       "ipa": "ИНту"
+      },
+      {
+       "id": "v.20",
+       "en": "on, onto",
+       "lv": "на (на поверхности или на поверхность)",
+       "ipa": "он, ОНту"
+      },
+      {
+       "id": "v.21",
+       "en": "to",
+       "lv": "к, в, на (направление)",
+       "ipa": "ту"
+      },
+      {
+       "id": "v.22",
+       "en": "the table",
+       "lv": "стол",
+       "ipa": "ðэ ТЭЙбл"
+      },
+      {
+       "id": "v.23",
+       "en": "the bench",
+       "lv": "скамейка",
+       "ipa": "ðэ бэнч"
+      },
+      {
+       "id": "v.24",
+       "en": "the floor",
+       "lv": "пол",
+       "ipa": "ðэ фло:"
+      },
+      {
+       "id": "v.25",
+       "en": "the bucket",
+       "lv": "ведро",
+       "ipa": "ðэ БАкит"
+      },
+      {
+       "id": "v.26",
+       "en": "the school bag",
+       "lv": "школьный рюкзак",
+       "ipa": "ðэ ску:л бæг"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Грамматика",
+   "groups": [
+    {
+     "title": "Куда? и где? — *where?*",
+     "id": "g-where",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "*where?* в английском означает и «куда?», и «где?». Разницу показывают глагол и предлог: для направления *to*, *into*, *onto*, для места *in*, *on*, *at*."
+      },
+      {
+       "id": "g1.2",
+       "lv": "«Куда?» по-английски спрашивают так же, как «где?»: *Where are you going?* — Куда ты идёшь? В разговоре иногда слышно *to* в конце, но лучше его не говорить."
+      }
+     ]
+    },
+    {
+     "title": "Куда? — *to*",
+     "id": "g-to",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Если действие указывает направление (идти, приходить, бежать куда-то), используют *to*."
+      },
+      {
+       "id": "g2.1",
+       "en": "I am going to the table.",
+       "lv": "Я иду к столу."
+      },
+      {
+       "id": "g2.2",
+       "en": "The children are going to the forest.",
+       "lv": "Дети идут в лес."
+      },
+      {
+       "id": "g2.3",
+       "en": "The farmer is going to the kitchen.",
+       "lv": "Фермерша идёт на кухню."
+      }
+     ]
+    },
+    {
+     "title": "Где? — *in*, *on*, *at*",
+     "id": "g-in",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Если действие указывает местонахождение, используют *in* (внутри), *on* (на поверхности) или *at* (у)."
+      },
+      {
+       "id": "g3.1",
+       "en": "The basket is on the bench.",
+       "lv": "Корзина стоит на скамейке."
+      },
+      {
+       "id": "g3.2",
+       "en": "The apples are in the small basket.",
+       "lv": "Яблоки в корзинке."
+      },
+      {
+       "id": "g3.3",
+       "en": "I am standing at the table.",
+       "lv": "Я стою у стола."
+      }
+     ]
+    },
+    {
+     "title": "Ставить, класть, наливать",
+     "id": "g-put",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Если что-то попадает внутрь, говорят *into*; если на поверхность — *onto*. После *put* часто достаточно *in* и *on*."
+      },
+      {
+       "id": "g4.2",
+       "en": "I am putting the basket on the bench.",
+       "lv": "Я ставлю корзину на скамейку."
+      },
+      {
+       "id": "g4.3",
+       "en": "I am pouring the water into the jug.",
+       "lv": "Я наливаю воду в кувшин."
+      },
+      {
+       "id": "g4.4",
+       "en": "I am putting the exercise books into the school bag.",
+       "lv": "Я кладу тетради в рюкзак."
+      },
+      {
+       "id": "g4.5",
+       "en": "The dog is jumping onto the bench.",
+       "lv": "Собака прыгает на скамейку."
+      }
+     ]
+    },
+    {
+     "title": "*at*, *by* и *on top of*",
+     "id": "g-by",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "at the table",
+       "lv": "у стола"
+      },
+      {
+       "id": "g5.2",
+       "en": "by the tree",
+       "lv": "у дерева"
+      },
+      {
+       "id": "g5.3",
+       "en": "on top of the wardrobe",
+       "lv": "на шкафу"
+      },
+      {
+       "id": "g5.4",
+       "lv": "*by* означает «у, рядом с». *on top of* используют, если нужно ясно сказать, что что-то находится на самом верху."
+      }
+     ]
+    },
+    {
+     "title": "Глаголы с вопросом куда?",
+     "id": "g-virz",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "Эти глаголы часто указывают направление: после них идут *to*, *into* или *onto*."
+      },
+      {
+       "id": "g6.1",
+       "en": "go",
+       "lv": "идти"
+      },
+      {
+       "id": "g6.2",
+       "en": "come",
+       "lv": "приходить; идти (сюда)"
+      },
+      {
+       "id": "g6.3",
+       "en": "run",
+       "lv": "бежать"
+      },
+      {
+       "id": "g6.4",
+       "en": "fly",
+       "lv": "лететь"
+      },
+      {
+       "id": "g6.5",
+       "en": "jump",
+       "lv": "прыгать"
+      },
+      {
+       "id": "g6.6",
+       "en": "climb",
+       "lv": "подниматься"
+      }
+     ]
+    },
+    {
+     "title": "Глаголы с вопросом где?",
+     "id": "g-vieta",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Эти глаголы часто указывают место: после них идут *in*, *on* или *at*."
+      },
+      {
+       "id": "g7.1",
+       "en": "be",
+       "lv": "быть, находиться"
+      },
+      {
+       "id": "g7.2",
+       "en": "work",
+       "lv": "работать"
+      },
+      {
+       "id": "g7.3",
+       "en": "live",
+       "lv": "жить"
+      },
+      {
+       "id": "g7.4",
+       "en": "sit",
+       "lv": "сидеть"
+      },
+      {
+       "id": "g7.5",
+       "en": "play",
+       "lv": "играть"
+      },
+      {
+       "id": "g7.6",
+       "en": "stand",
+       "lv": "стоять"
+      }
+     ]
+    },
+    {
+     "title": "Без *to*",
+     "id": "g-home",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Перед *home* (домой), *here* (сюда) и *there* (туда) для направления *to* не используют: *I am going home.* — Я иду домой. *Come here!* — Иди сюда!"
+      }
+     ]
+    },
+    {
+     "title": "Названия веществ",
+     "id": "g-viela",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Названия веществ обычно стоят без артикля."
+      },
+      {
+       "id": "g9.2",
+       "en": "I drink milk.",
+       "lv": "Я пью молоко."
+      },
+      {
+       "id": "g9.3",
+       "en": "There is water in the bucket.",
+       "lv": "В ведре вода."
+      },
+      {
+       "id": "g9.4",
+       "lv": "Если говорят об определённом количестве вещества, используют *the*."
+      },
+      {
+       "id": "g9.5",
+       "en": "I am pouring the water into the jug.",
+       "lv": "Я наливаю воду в кувшин."
+      },
+      {
+       "id": "g9.6",
+       "lv": "Сосуд с содержимым называют с помощью *of*: *a basket of apples* — корзина с яблоками, *a bucket of water* — ведро с водой."
+      }
+     ]
+    },
+    {
+     "title": "*in* + место по-русски",
+     "id": "g-lok",
+     "items": [
+      {
+       "id": "g10.1",
+       "lv": "*in* + место по-русски — это обычно предлог «в» и предложный падеж."
+      },
+      {
+       "id": "g10.2",
+       "en": "in the bucket",
+       "lv": "в ведре"
+      },
+      {
+       "id": "g10.3",
+       "en": "in the room",
+       "lv": "в комнате"
+      }
+     ]
+    },
+    {
+     "title": "*put* и *carry*",
+     "id": "g-putf",
+     "items": [
+      {
+       "id": "g11.0",
+       "lv": "В слове *put* перед -ing удваивают букву t: *putting*. В слове *carry* после *he* и *she* y превращается в ie: *he carries*."
+      },
+      {
+       "id": "g11.1",
+       "en": "I put",
+       "lv": "я ставлю, я кладу"
+      },
+      {
+       "id": "g11.2",
+       "en": "you put",
+       "lv": "ты ставишь"
+      },
+      {
+       "id": "g11.3",
+       "en": "he / she puts",
+       "lv": "он / она ставит"
+      },
+      {
+       "id": "g11.4",
+       "en": "we put",
+       "lv": "мы ставим"
+      },
+      {
+       "id": "g11.5",
+       "en": "you put",
+       "lv": "вы ставите"
+      },
+      {
+       "id": "g11.6",
+       "en": "they put",
+       "lv": "они ставят"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Произношение",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "В слове *where* букву h не произносят: *where* (уэа)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Буква u в слове *put* звучит как у, а в словах *jug* и *bucket* — как краткое а: *put* (пут), *jug* (джаг), *bucket* (БАкит)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Буква j звучит как дж: *jug* (джаг), *jump* (джамп)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Буквы our в слове *pour* звучат как долгое о: *pour* (по:)."
+      },
+      {
+       "id": "i.5",
+       "lv": "В конце слова *climb* букву b не произносят: *climb* (клайм)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Упражнение",
+   "intro": "Куда идёт? — *to*. Куда ставит? — *on*. Где находится? — *in*, *on*, *at* или *by*. Ответь на вопрос.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "Where is the girl going? (the forest, the garden, the meadow, the yard) → The girl is going to the forest, to the garden, to the meadow, to the yard.",
+       "lv": "вопрос → ответ"
+      },
+      {
+       "id": "u.2",
+       "en": "Where is she playing? (the forest, the garden, the meadow, the yard) → She is playing in the forest, in the garden, in the meadow, in the yard.",
+       "lv": "вопрос → ответ"
+      },
+      {
+       "id": "u.3",
+       "en": "Where is the farmer going? (the kitchen, the room, the hall, the cellar) → The farmer is going to the kitchen, to the room, to the hall, to the cellar.",
+       "lv": "вопрос → ответ"
+      },
+      {
+       "id": "u.4",
+       "en": "Where is she working? (the kitchen, the room, the hall, the cellar) → She is working in the kitchen, in the room, in the hall, in the cellar.",
+       "lv": "вопрос → ответ"
+      },
+      {
+       "id": "u.5",
+       "en": "Where are you putting the plate? (the bench, the chair, the table, the windowsill) → I am putting the plate on the bench, on the chair, on the table, on the windowsill.",
+       "lv": "вопрос → ответ"
+      },
+      {
+       "id": "u.6",
+       "en": "Where is the plate? (the bench, the chair, the table, the windowsill) → The plate is on the bench, on the chair, on the table, on the windowsill.",
+       "lv": "вопрос → ответ"
+      },
+      {
+       "id": "u.7",
+       "en": "Where is the man going? (this window, that table, the wall, the tree) → The man is going to this window, to that table, to the wall, to the tree.",
+       "lv": "вопрос → ответ"
+      },
+      {
+       "id": "u.8",
+       "en": "Where is the man standing? (this window, that table, the wall, the tree) → The man is standing at this window, at that table, by the wall, by the tree.",
+       "lv": "вопрос → ответ"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Переведи",
+   "intro": "Скажи по-английски. Ответ потом будет виден на карточке.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Куда идёт уборщик?",
+       "en": "Where is the caretaker going?",
+       "also": [
+        "Where's the caretaker going?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Он идёт в комнату.",
+       "en": "He is going into the room.",
+       "also": [
+        "He's going into the room.",
+        "He is going to the room."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Где он работает?",
+       "en": "Where is he working?",
+       "also": [
+        "Where's he working?",
+        "Where does he work?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Он работает в комнате.",
+       "en": "He is working in the room.",
+       "also": [
+        "He's working in the room.",
+        "He works in the room."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Мужчина ставит скамейку к окну.",
+       "en": "The man is putting the bench by the window.",
+       "also": [
+        "The man is putting the bench at the window.",
+        "The man is putting the bench next to the window."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Скамейка стоит у окна.",
+       "en": "The bench is by the window.",
+       "also": [
+        "The bench is at the window.",
+        "The bench is next to the window."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Дети идут в лес.",
+       "en": "The children are going to the forest.",
+       "also": [
+        "The children are going into the forest."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Они собирают ягоды в лесу.",
+       "en": "They are picking berries in the forest.",
+       "also": [
+        "They're picking berries in the forest."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Они находят в лесу много ягод.",
+       "en": "They are finding a lot of berries in the forest.",
+       "also": [
+        "They're finding a lot of berries in the forest.",
+        "They find a lot of berries in the forest.",
+        "They find many berries in the forest."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Мать ставит корзину на шкаф.",
+       "en": "The mother is putting the basket on top of the wardrobe.",
+       "also": [
+        "The mother is putting the basket on the wardrobe."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Корзина стоит на шкафу.",
+       "en": "The basket is on top of the wardrobe.",
+       "also": [
+        "The basket is on the wardrobe."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Ученик кладёт тетради в рюкзак.",
+       "en": "The pupil is putting the exercise books into the school bag.",
+       "also": [
+        "The pupil is putting the exercise books in the school bag.",
+        "The pupil is putting his exercise books into his school bag."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Где тетради?",
+       "en": "Where are the exercise books?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Тетради сейчас в рюкзаке.",
+       "en": "The exercise books are in the school bag now.",
+       "also": [
+        "The exercise books are now in the school bag.",
+        "Now the exercise books are in the school bag."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Куда идёт учитель?",
+       "en": "Where is the teacher going?",
+       "also": [
+        "Where's the teacher going?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Он идёт в класс.",
+       "en": "He is going into the classroom.",
+       "also": [
+        "He's going into the classroom.",
+        "He is going to the classroom."
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Где сидит учитель?",
+       "en": "Where is the teacher sitting?",
+       "also": [
+        "Where's the teacher sitting?"
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Учитель сидит в классе.",
+       "en": "The teacher is sitting in the classroom."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
