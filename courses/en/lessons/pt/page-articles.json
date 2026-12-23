@@ -1,0 +1,416 @@
+{
+ "id": "pageArticles",
+ "title": "Artigos",
+ "subtitle": "the, a, an e sem artigo",
+ "intro": "Em inglês, os substantivos não têm género; por isso há um único artigo definido, *the*. É preciso aprender quando se usa *the*, quando *a* ou *an* e quando não há artigo.",
+ "sections": [
+  {
+   "key": "piemeri",
+   "title": "Exemplos de artigos",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a1.1",
+       "en": "the table",
+       "lv": "a mesa"
+      },
+      {
+       "id": "a1.2",
+       "en": "the door",
+       "lv": "a porta"
+      },
+      {
+       "id": "a1.3",
+       "en": "the knife",
+       "lv": "a faca"
+      },
+      {
+       "id": "a1.4",
+       "en": "the girl",
+       "lv": "a rapariga"
+      }
+     ]
+    },
+    {
+     "title": "Formas dos artigos",
+     "items": [
+      {
+       "id": "a2.0",
+       "lv": "*the* é igual para todos os substantivos, no singular e no plural. *a* e *an* usam-se só no singular."
+      },
+      {
+       "id": "a2.1",
+       "en": "the book — the books",
+       "lv": "o livro — os livros"
+      },
+      {
+       "id": "a2.2",
+       "en": "the house — the houses",
+       "lv": "a casa — as casas"
+      },
+      {
+       "id": "a2.3",
+       "en": "a book — books",
+       "lv": "um livro — livros"
+      },
+      {
+       "id": "a2.4",
+       "en": "a house — some houses",
+       "lv": "uma casa — algumas casas"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "a",
+   "title": "Muitas vezes A ou AN",
+   "intro": "*a* e *an* significam «um, uma». Usam-se quando se fala de uma coisa ou de uma pessoa pela primeira vez ou quando não importa qual é exatamente.",
+   "groups": [
+    {
+     "title": "Regras",
+     "items": [
+      {
+       "id": "b1.1",
+       "en": "a book, a dog",
+       "lv": "antes de consoante: *a*"
+      },
+      {
+       "id": "b1.2",
+       "en": "an apple, an egg",
+       "lv": "antes de vogal: *an*"
+      },
+      {
+       "id": "b1.3",
+       "en": "an hour",
+       "lv": "*an*, porque a letra h aqui não se pronuncia"
+      },
+      {
+       "id": "b1.4",
+       "en": "a university",
+       "lv": "*a*, porque a palavra começa com o som y (como o i de «iate»)"
+      },
+      {
+       "id": "b1.5",
+       "en": "She is a teacher.",
+       "lv": "Ela é professora. Antes da profissão é preciso *a* ou *an*."
+      },
+      {
+       "id": "b1.6",
+       "en": "twice a week",
+       "lv": "duas vezes por semana"
+      }
+     ]
+    },
+    {
+     "title": "Exemplos",
+     "items": [
+      {
+       "id": "b2.1",
+       "en": "a man",
+       "lv": "o homem"
+      },
+      {
+       "id": "b2.2",
+       "en": "a woman",
+       "lv": "a mulher"
+      },
+      {
+       "id": "b2.3",
+       "en": "a child",
+       "lv": "a criança"
+      },
+      {
+       "id": "b2.4",
+       "en": "an animal",
+       "lv": "um animal"
+      },
+      {
+       "id": "b2.5",
+       "en": "an old house",
+       "lv": "uma casa velha"
+      },
+      {
+       "id": "b2.6",
+       "en": "a computer",
+       "lv": "um computador"
+      },
+      {
+       "id": "b2.7",
+       "en": "an answer",
+       "lv": "uma resposta"
+      },
+      {
+       "id": "b2.8",
+       "en": "a journey",
+       "lv": "uma viagem"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "the",
+   "title": "Muitas vezes THE",
+   "intro": "*the* usa-se quando as duas pessoas que falam sabem do que se trata.",
+   "groups": [
+    {
+     "title": "Regras",
+     "items": [
+      {
+       "id": "c1.1",
+       "en": "There is a book here. The book is thick.",
+       "lv": "Aqui há um livro. O livro é grosso. Na primeira vez *a*, depois *the*."
+      },
+      {
+       "id": "c1.2",
+       "en": "Close the door!",
+       "lv": "Fecha a porta! É claro de que porta se trata."
+      },
+      {
+       "id": "c1.3",
+       "en": "the sun, the moon",
+       "lv": "o sol, a lua — só há um de cada"
+      },
+      {
+       "id": "c1.4",
+       "en": "the first day",
+       "lv": "o primeiro dia — antes dos numerais ordinais"
+      },
+      {
+       "id": "c1.5",
+       "en": "the oldest house",
+       "lv": "a casa mais velha — antes do superlativo"
+      },
+      {
+       "id": "c1.6",
+       "en": "the Thames, the Alps",
+       "lv": "o Tamisa, os Alpes — rios e cadeias de montanhas"
+      },
+      {
+       "id": "c1.7",
+       "en": "the piano",
+       "lv": "o piano: *She plays the piano.* — Ela toca piano."
+      },
+      {
+       "id": "c1.8",
+       "en": "the United Kingdom, the USA",
+       "lv": "o Reino Unido, os EUA"
+      }
+     ]
+    },
+    {
+     "title": "Exemplos",
+     "items": [
+      {
+       "id": "c2.1",
+       "en": "the father",
+       "lv": "o pai"
+      },
+      {
+       "id": "c2.2",
+       "en": "the mother",
+       "lv": "a mãe"
+      },
+      {
+       "id": "c2.3",
+       "en": "the city",
+       "lv": "a cidade"
+      },
+      {
+       "id": "c2.4",
+       "en": "the song",
+       "lv": "a canção"
+      },
+      {
+       "id": "c2.5",
+       "en": "the weather",
+       "lv": "o tempo (meteorológico)"
+      },
+      {
+       "id": "c2.6",
+       "en": "the window",
+       "lv": "a janela"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "bez",
+   "title": "Sem artigo",
+   "intro": "Às vezes não há nenhum artigo antes do substantivo.",
+   "groups": [
+    {
+     "title": "Regras",
+     "items": [
+      {
+       "id": "d1.1",
+       "en": "I like books.",
+       "lv": "Gosto de livros. Plural: fala-se de livros em geral."
+      },
+      {
+       "id": "d1.2",
+       "en": "I like milk.",
+       "lv": "Gosto de leite. As substâncias não se podem contar, por isso não há *a*."
+      },
+      {
+       "id": "d1.3",
+       "en": "Anna, London, Latvia",
+       "lv": "nomes de pessoas, de cidades e da maior parte dos países"
+      },
+      {
+       "id": "d1.4",
+       "en": "on Monday, in August",
+       "lv": "na segunda-feira, em agosto"
+      },
+      {
+       "id": "d1.5",
+       "en": "at home, by bus",
+       "lv": "em casa, de autocarro"
+      },
+      {
+       "id": "d1.6",
+       "en": "go to school, go to bed",
+       "lv": "ir para a escola, ir para a cama"
+      },
+      {
+       "id": "d1.7",
+       "en": "my book, Anna's book",
+       "lv": "o meu livro, o livro da Anna. Depois de *my*, *your* e de uma palavra com *'s* não há artigo."
+      }
+     ]
+    },
+    {
+     "title": "Exemplos",
+     "items": [
+      {
+       "id": "d2.1",
+       "en": "parents",
+       "lv": "os pais (pai e mãe)"
+      },
+      {
+       "id": "d2.2",
+       "en": "children",
+       "lv": "as crianças"
+      },
+      {
+       "id": "d2.3",
+       "en": "water",
+       "lv": "a água"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Como se pronunciam os artigos?",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e1.1",
+       "en": "the book",
+       "lv": "o livro",
+       "ipa": "dhe buk"
+      },
+      {
+       "id": "e1.2",
+       "en": "the apple",
+       "lv": "a maçã",
+       "ipa": "dhi: äpl"
+      },
+      {
+       "id": "e1.3",
+       "lv": "Antes de vogal, *the* pronuncia-se (dhi:), antes de consoante — (dhe). Para o som dh, a ponta da língua toca nos dentes de cima."
+      },
+      {
+       "id": "e1.4",
+       "en": "a book",
+       "lv": "o livro",
+       "ipa": "e buk"
+      },
+      {
+       "id": "e1.5",
+       "en": "an apple",
+       "lv": "a maçã",
+       "ipa": "en äpl"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "iznemumi",
+   "title": "Exceções importantes / para aprender em conjunto",
+   "intro": "É melhor aprender estas expressões já com o artigo ou sem ele.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "f1.1",
+       "en": "in the morning",
+       "lv": "de manhã"
+      },
+      {
+       "id": "f1.2",
+       "en": "in the evening",
+       "lv": "à noite, ao fim da tarde"
+      },
+      {
+       "id": "f1.3",
+       "en": "at night",
+       "lv": "à noite"
+      },
+      {
+       "id": "f1.4",
+       "en": "have breakfast",
+       "lv": "tomar o pequeno-almoço"
+      },
+      {
+       "id": "f1.5",
+       "en": "have a cold",
+       "lv": "estar constipado"
+      },
+      {
+       "id": "f1.6",
+       "en": "go to the cinema",
+       "lv": "ir ao cinema"
+      },
+      {
+       "id": "f1.7",
+       "en": "go to work",
+       "lv": "ir para o trabalho"
+      },
+      {
+       "id": "f1.8",
+       "en": "listen to the radio",
+       "lv": "ouvir rádio"
+      },
+      {
+       "id": "f1.9",
+       "en": "watch television",
+       "lv": "ver televisão"
+      },
+      {
+       "id": "f1.10",
+       "en": "in hospital",
+       "lv": "no hospital (como doente)"
+      },
+      {
+       "id": "f1.11",
+       "en": "What a day!",
+       "lv": "Que dia!"
+      },
+      {
+       "id": "f1.12",
+       "lv": "Não é preciso aprender o género dos substantivos. Para pessoas diz-se *he* ou *she*, para coisas — *it*."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,352 @@
+{
+ "id": "pageSentences",
+ "title": "Estrutura da frase",
+ "subtitle": "Ordem das palavras, pergunta, not",
+ "intro": "Na frase inglesa, a ordem das palavras é rígida: primeiro quem faz a ação, depois o verbo, depois o resto. A pergunta e a negação precisam de um auxiliar: *am*, *is*, *are* ou *do*, *does*.",
+ "sections": [
+  {
+   "key": "kartiba",
+   "title": "Ordem das palavras",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.0",
+       "lv": "Quem faz? + verbo + o quê? + onde? ou quando? Os substantivos não têm terminações que mostrem quem faz o quê, por isso não se pode trocar livremente a posição das palavras."
+      },
+      {
+       "id": "k.1",
+       "en": "Mary is singing.",
+       "lv": "A Mary está a cantar."
+      },
+      {
+       "id": "k.2",
+       "en": "Paul is drawing a house.",
+       "lv": "O Paul está a desenhar uma casa."
+      },
+      {
+       "id": "k.3",
+       "en": "Paul sees Mary.",
+       "lv": "O Paul vê a Mary."
+      },
+      {
+       "id": "k.4",
+       "en": "Mary sees Paul.",
+       "lv": "A Mary vê o Paul."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautajums",
+   "title": "Pergunta com *am*, *is*, *are*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "j.0",
+       "lv": "*am*, *is* ou *are* passa para antes de quem faz a ação. Ao contrário do português, não basta mudar a entoação."
+      },
+      {
+       "id": "j.1",
+       "en": "You are coming.",
+       "lv": "Tu vens."
+      },
+      {
+       "id": "j.2",
+       "en": "Are you coming?",
+       "lv": "Vens?"
+      },
+      {
+       "id": "j.3",
+       "en": "He is singing.",
+       "lv": "Ele está a cantar."
+      },
+      {
+       "id": "j.4",
+       "en": "Is he singing?",
+       "lv": "Ele está a cantar?"
+      },
+      {
+       "id": "j.5",
+       "en": "Are you standing? Yes, I am standing.",
+       "lv": "Estás de pé? Sim, estou de pé."
+      },
+      {
+       "id": "j.6",
+       "en": "Are you going? Yes, we are going.",
+       "lv": "Vocês vão? Sim, vamos."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "do",
+   "title": "Pergunta com *do*, *does*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.0",
+       "lv": "No presente simples (muitas vezes, sempre, em geral), a pergunta começa com *do* ou, se a pessoa for *he*, *she* ou *it*, com *does*. O verbo fica então sem -s."
+      },
+      {
+       "id": "d.1",
+       "en": "You sing.",
+       "lv": "Tu cantas."
+      },
+      {
+       "id": "d.2",
+       "en": "Do you sing?",
+       "lv": "Tu cantas?"
+      },
+      {
+       "id": "d.3",
+       "en": "He works.",
+       "lv": "Ele trabalha."
+      },
+      {
+       "id": "d.4",
+       "en": "Does he work?",
+       "lv": "Ele trabalha?"
+      },
+      {
+       "id": "d.5",
+       "lv": "*am*, *is*, *are* e *do*, *does* não se usam juntos na mesma pergunta: *Are you singing?* ou *Do you sing?*"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "persona",
+   "title": "A pessoa não se pode omitir",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.0",
+       "lv": "Em português pode dizer-se só «Canto». Em inglês é preciso dizer *I*, *you*, *he* … (exceto no imperativo), porque a forma do verbo não mostra a pessoa."
+      },
+      {
+       "id": "i.1",
+       "en": "I am singing.",
+       "lv": "Estou a cantar."
+      },
+      {
+       "id": "i.2",
+       "en": "Are you coming?",
+       "lv": "Vens?"
+      },
+      {
+       "id": "i.3",
+       "en": "He is singing, but she is working.",
+       "lv": "Ele está a cantar, mas ela está a trabalhar."
+      },
+      {
+       "id": "i.4",
+       "en": "It is raining.",
+       "lv": "Está a chover. Também aqui é preciso *it*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautvardi",
+   "title": "Perguntas com palavra interrogativa",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "q.0",
+       "lv": "A palavra interrogativa (*what*, *who*, *where* …) fica mesmo no início. A seguir, a ordem é a mesma das outras perguntas."
+      },
+      {
+       "id": "q.1",
+       "en": "What are you doing?",
+       "lv": "O que estás a fazer?"
+      },
+      {
+       "id": "q.2",
+       "en": "What is he doing?",
+       "lv": "O que está ele a fazer?"
+      },
+      {
+       "id": "q.3",
+       "en": "What is she doing?",
+       "lv": "O que está ela a fazer?"
+      },
+      {
+       "id": "q.4",
+       "en": "What are they doing?",
+       "lv": "O que estão eles a fazer?"
+      },
+      {
+       "id": "q.5",
+       "en": "Where do you work?",
+       "lv": "Onde trabalhas?"
+      },
+      {
+       "id": "q.6",
+       "en": "Who is singing?",
+       "lv": "Quem está a cantar?"
+      },
+      {
+       "id": "q.7",
+       "lv": "Se *who* for o sujeito, não são precisos *do* nem *does*: *Who works here?* — Quem trabalha aqui?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "noliegums",
+   "title": "Negação com *not*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.0",
+       "lv": "*not* vem depois de *am*, *is*, *are*. No presente simples diz-se *do not* ou *does not* antes do verbo."
+      },
+      {
+       "id": "n.1",
+       "en": "I am not playing.",
+       "lv": "Eu não estou a brincar (agora)."
+      },
+      {
+       "id": "n.2",
+       "en": "Paul is not asking.",
+       "lv": "O Paul não está a perguntar."
+      },
+      {
+       "id": "n.3",
+       "en": "He is not coming.",
+       "lv": "Ele não vem."
+      },
+      {
+       "id": "n.4",
+       "en": "They are not singing.",
+       "lv": "Eles / elas não estão a cantar."
+      },
+      {
+       "id": "n.5",
+       "en": "I do not play.",
+       "lv": "Eu não brinco (em geral)."
+      },
+      {
+       "id": "n.6",
+       "en": "He does not work here.",
+       "lv": "Ele não trabalha aqui."
+      },
+      {
+       "id": "n.7",
+       "lv": "Na conversa usam-se as formas curtas: *isn't*, *aren't*, *don't*, *doesn't*. *I am not* abrevia-se de outra maneira: *I'm not*."
+      },
+      {
+       "id": "n.8",
+       "lv": "O «não» da resposta é *no*, mas o «não» junto ao verbo é *not*: *Are you playing? No, I am not playing.* — Estás a brincar? Não, não estou a brincar."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "isi",
+   "title": "Respostas curtas",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.0",
+       "lv": "Em inglês responde-se muitas vezes de forma curta, mas não só com *yes* ou *no*. Repetem-se a pessoa e o auxiliar."
+      },
+      {
+       "id": "a.1",
+       "en": "Are you coming? Yes, I am.",
+       "lv": "Vens? Sim."
+      },
+      {
+       "id": "a.2",
+       "en": "Is he working? No, he is not.",
+       "lv": "Ele está a trabalhar? Não."
+      },
+      {
+       "id": "a.3",
+       "en": "Do you sing? Yes, I do.",
+       "lv": "Tu cantas? Sim."
+      },
+      {
+       "id": "a.4",
+       "en": "Does she draw? No, she does not.",
+       "lv": "Ela desenha? Não."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Frases da lição 2",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "en": "Are you playing? No, I am not playing; I am working.",
+       "lv": "Estás a brincar? Não, não estou a brincar, estou a trabalhar."
+      },
+      {
+       "id": "t.2",
+       "en": "Paul is not asking; he is working.",
+       "lv": "O Paul não está a perguntar, está a trabalhar."
+      },
+      {
+       "id": "t.3",
+       "en": "Are you working? No, I am not working; I am singing.",
+       "lv": "Estás a trabalhar? Não, não estou a trabalhar, estou a cantar."
+      },
+      {
+       "id": "t.4",
+       "en": "What is Paul doing? He is playing.",
+       "lv": "O que está o Paul a fazer? Está a brincar."
+      },
+      {
+       "id": "t.5",
+       "en": "What is Mary doing? She is singing.",
+       "lv": "O que está a Mary a fazer? Está a cantar."
+      },
+      {
+       "id": "t.6",
+       "en": "Paul is playing, but Mary is singing.",
+       "lv": "O Paul está a brincar, mas a Mary está a cantar."
+      },
+      {
+       "id": "t.7",
+       "en": "Are you singing? No, we are not singing; we are working.",
+       "lv": "Vocês estão a cantar? Não, não estamos a cantar, estamos a trabalhar."
+      },
+      {
+       "id": "t.8",
+       "en": "What are Paul and Mary doing? They are asking. They are not answering.",
+       "lv": "O que estão o Paul e a Mary a fazer? Estão a perguntar. Não estão a responder."
+      },
+      {
+       "id": "t.9",
+       "en": "Who is working? We are working. We are doing sums and drawing.",
+       "lv": "Quem está a trabalhar? Nós estamos a trabalhar. Estamos a fazer contas e a desenhar."
+      },
+      {
+       "id": "t.10",
+       "en": "They are coming, asking, answering, working, playing, singing and going.",
+       "lv": "Eles estão a vir, a perguntar, a responder, a trabalhar, a brincar, a cantar e a ir."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

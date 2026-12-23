@@ -1,0 +1,663 @@
+{
+ "id": "pagePronunciation",
+ "title": "Pronúncia: vogais e acento",
+ "subtitle": "Vogais breves e longas; ditongos; a vogal átona; o acento",
+ "intro": "Em inglês, a mesma letra pode pronunciar-se de maneiras diferentes. Por isso, aprende cada palavra com a pronúncia e a sílaba acentuada.",
+ "sections": [
+  {
+   "key": "isie",
+   "title": "Vogais breves",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.0",
+       "lv": "A pronúncia entre parênteses é aproximada, com letras portuguesas. A sílaba acentuada está escrita em maiúsculas. O sinal ä é um e muito aberto, ainda mais aberto do que em «pé». O ó é um o aberto, como em «avó». O h é um sopro, não é mudo. O s lê-se sempre como em «sol» e o z como em «zero», também no fim da palavra. O y lê-se como o i de «iate», ch como em «chave», tch como em «tchau», dj como um d seguido do j de «já». O th é um som surdo com a língua nos dentes de cima, o dh é sonoro, parecido com o d de «cada». O m e o n pronunciam-se sempre por inteiro, também depois de vogal: não tornam a vogal nasal."
+      },
+      {
+       "id": "v.1",
+       "en": "man",
+       "lv": "o homem",
+       "ipa": "män"
+      },
+      {
+       "id": "v.2",
+       "en": "bed",
+       "lv": "a cama",
+       "ipa": "bed"
+      },
+      {
+       "id": "v.3",
+       "en": "sit",
+       "lv": "estar sentado",
+       "ipa": "sit"
+      },
+      {
+       "id": "v.4",
+       "en": "not",
+       "lv": "não",
+       "ipa": "nót"
+      },
+      {
+       "id": "v.5",
+       "en": "clock",
+       "lv": "o relógio (de parede)",
+       "ipa": "klók"
+      },
+      {
+       "id": "v.6",
+       "en": "but",
+       "lv": "mas",
+       "ipa": "bat"
+      },
+      {
+       "id": "v.7",
+       "en": "book",
+       "lv": "o livro",
+       "ipa": "buk"
+      },
+      {
+       "id": "v.8",
+       "lv": "Na Grã-Bretanha, as palavras *not* e *clock* têm um o breve e aberto."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "garie",
+   "title": "Vogais longas",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "g.0",
+       "lv": "As vogais longas escrevemo-las com dois pontos: a:, e:, i:, ó:, u:."
+      },
+      {
+       "id": "g.1",
+       "en": "see",
+       "lv": "ver",
+       "ipa": "si:"
+      },
+      {
+       "id": "g.2",
+       "en": "blue",
+       "lv": "azul",
+       "ipa": "blu:"
+      },
+      {
+       "id": "g.3",
+       "en": "car",
+       "lv": "o carro",
+       "ipa": "ka:"
+      },
+      {
+       "id": "g.4",
+       "en": "door",
+       "lv": "a porta",
+       "ipa": "dó:"
+      },
+      {
+       "id": "g.5",
+       "en": "girl",
+       "lv": "a rapariga",
+       "ipa": "gue:l"
+      },
+      {
+       "id": "g.6",
+       "en": "word",
+       "lv": "a palavra",
+       "ipa": "ue:d"
+      },
+      {
+       "id": "g.7",
+       "lv": "Na Grã-Bretanha, o r não se pronuncia nestas palavras, só alonga a vogal. O som e: das palavras *girl* e *word* não existe em português: a língua fica no meio da boca e os lábios não se arredondam."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pari",
+   "title": "O som muda o significado",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Estas palavras distinguem-se só pela vogal, por isso pronuncia-as com cuidado."
+      },
+      {
+       "id": "p.1",
+       "en": "ship — sheep",
+       "lv": "o navio — a ovelha",
+       "ipa": "chip — chi:p"
+      },
+      {
+       "id": "p.2",
+       "en": "live — leave",
+       "lv": "viver — partir, ir-se embora",
+       "ipa": "liv — li:v"
+      },
+      {
+       "id": "p.3",
+       "en": "full — fool",
+       "lv": "cheio — o tolo",
+       "ipa": "ful — fu:l"
+      },
+      {
+       "id": "p.4",
+       "en": "man — men",
+       "lv": "o homem — os homens",
+       "ipa": "män — men"
+      },
+      {
+       "id": "p.5",
+       "en": "cat — cut",
+       "lv": "o gato — cortar",
+       "ipa": "kät — kat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "divskani",
+   "title": "Ditongos",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "w.1",
+       "en": "say",
+       "lv": "dizer",
+       "ipa": "sei"
+      },
+      {
+       "id": "w.2",
+       "en": "name",
+       "lv": "a palavra",
+       "ipa": "neim"
+      },
+      {
+       "id": "w.3",
+       "en": "my",
+       "lv": "meu, minha",
+       "ipa": "mai"
+      },
+      {
+       "id": "w.4",
+       "en": "go",
+       "lv": "ir",
+       "ipa": "gôu"
+      },
+      {
+       "id": "w.5",
+       "en": "now",
+       "lv": "agora",
+       "ipa": "nau"
+      },
+      {
+       "id": "w.6",
+       "en": "boy",
+       "lv": "o rapaz",
+       "ipa": "bói"
+      },
+      {
+       "id": "w.7",
+       "en": "here",
+       "lv": "aqui",
+       "ipa": "hia"
+      },
+      {
+       "id": "w.8",
+       "en": "chair",
+       "lv": "a cadeira",
+       "ipa": "tchéa"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "neuzsverts",
+   "title": "A vogal átona",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "x.0",
+       "lv": "Numa sílaba átona, a vogal é muitas vezes muito breve e pouco clara, seja qual for a letra. Entre parênteses escrevemo-la com e ou a."
+      },
+      {
+       "id": "x.1",
+       "en": "about",
+       "lv": "sobre; cerca de",
+       "ipa": "eBAUT"
+      },
+      {
+       "id": "x.2",
+       "en": "teacher",
+       "lv": "o professor, a professora",
+       "ipa": "TI:tcha"
+      },
+      {
+       "id": "x.3",
+       "en": "banana",
+       "lv": "a banana",
+       "ipa": "beNA:na"
+      },
+      {
+       "id": "x.4",
+       "en": "lemon",
+       "lv": "o limão",
+       "ipa": "LEmen"
+      },
+      {
+       "id": "x.5",
+       "en": "a cup of tea",
+       "lv": "uma chávena de chá",
+       "ipa": "e kap ev ti:"
+      },
+      {
+       "id": "x.6",
+       "lv": "As palavrinhas *a*, *the*, *of*, *to*, *and* também se pronunciam normalmente breves e fracas dentro da frase."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "e",
+   "title": "O e mudo no fim da palavra",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e.0",
+       "lv": "A letra e no fim da palavra normalmente não se pronuncia. A vogal anterior soa muitas vezes como o nome da letra no alfabeto inglês."
+      },
+      {
+       "id": "e.1",
+       "en": "hat — hate",
+       "lv": "o chapéu — odiar",
+       "ipa": "hät — heit"
+      },
+      {
+       "id": "e.2",
+       "en": "win — wine",
+       "lv": "ganhar — o vinho",
+       "ipa": "uin — uain"
+      },
+      {
+       "id": "e.3",
+       "en": "not — note",
+       "lv": "não — a nota",
+       "ipa": "nót — nôut"
+      },
+      {
+       "id": "e.4",
+       "en": "cut — cute",
+       "lv": "cortar — bonito, engraçado",
+       "ipa": "kat — kyu:t"
+      },
+      {
+       "id": "e.5",
+       "lv": "Há exceções: *come* (kam), *have* (häv), *give* (guiv), *love* (lav)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "burti",
+   "title": "As combinações de letras mais frequentes",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "b.1",
+       "en": "tree, read",
+       "lv": "a árvore, ler — ee, ea",
+       "ipa": "tri:, ri:d"
+      },
+      {
+       "id": "b.2",
+       "en": "school, book",
+       "lv": "a escola, o livro — oo é longo ou breve",
+       "ipa": "sku:l, buk"
+      },
+      {
+       "id": "b.3",
+       "en": "rain, day",
+       "lv": "a chuva, o dia — ai, ay",
+       "ipa": "rein, dei"
+      },
+      {
+       "id": "b.4",
+       "en": "night, light",
+       "lv": "a noite, a luz — igh",
+       "ipa": "nait, lait"
+      },
+      {
+       "id": "b.5",
+       "en": "house, brown",
+       "lv": "a casa, castanho — ou, ow",
+       "ipa": "haus, braun"
+      },
+      {
+       "id": "b.6",
+       "en": "snow, boat",
+       "lv": "a neve, o barco — ow, oa",
+       "ipa": "snôu, bôut"
+      },
+      {
+       "id": "b.7",
+       "en": "draw, autumn",
+       "lv": "desenhar, o outono — aw, au",
+       "ipa": "dró:, Ó:tem"
+      },
+      {
+       "id": "b.8",
+       "en": "bird, nurse",
+       "lv": "o pássaro, a enfermeira — ir, ur",
+       "ipa": "be:d, ne:s"
+      },
+      {
+       "id": "b.9",
+       "lv": "Aqui também há exceções: *bread* (bred) — o pão, *friend* (frend) — o amigo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "a",
+   "title": "A letra a em *ask*, *bath*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.0",
+       "lv": "Em várias palavras frequentes, na Grã-Bretanha diz-se um a longo (a:), mas nos EUA — um e muito aberto (ä)."
+      },
+      {
+       "id": "a.1",
+       "en": "ask",
+       "lv": "perguntar",
+       "ipa": "a:sk"
+      },
+      {
+       "id": "a.2",
+       "en": "bath",
+       "lv": "a banheira, o banho",
+       "ipa": "ba:th"
+      },
+      {
+       "id": "a.3",
+       "en": "class",
+       "lv": "a turma, a aula",
+       "ipa": "kla:s"
+      },
+      {
+       "id": "a.4",
+       "en": "dance",
+       "lv": "dançar",
+       "ipa": "da:ns"
+      },
+      {
+       "id": "a.5",
+       "en": "half",
+       "lv": "a metade",
+       "ipa": "ha:f"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "uzsvars",
+   "title": "Onde está o acento?",
+   "groups": [
+    {
+     "title": "1. Substantivos e adjetivos de duas sílabas",
+     "items": [
+      {
+       "id": "u1.0",
+       "lv": "O acento está normalmente na primeira sílaba, como em «casa»."
+      },
+      {
+       "id": "u1.1",
+       "en": "table",
+       "lv": "a mesa",
+       "ipa": "TEIbl"
+      },
+      {
+       "id": "u1.2",
+       "en": "garden",
+       "lv": "o jardim",
+       "ipa": "GA:den"
+      },
+      {
+       "id": "u1.3",
+       "en": "happy",
+       "lv": "feliz",
+       "ipa": "HÄpi"
+      }
+     ]
+    },
+    {
+     "title": "2. Verbos de duas sílabas",
+     "items": [
+      {
+       "id": "u2.0",
+       "lv": "O acento está muitas vezes na segunda sílaba, mas nem sempre: em *answer* e *listen* está na primeira."
+      },
+      {
+       "id": "u2.1",
+       "en": "begin",
+       "lv": "começar",
+       "ipa": "biGUIN"
+      },
+      {
+       "id": "u2.2",
+       "en": "forget",
+       "lv": "esquecer",
+       "ipa": "feGUET"
+      },
+      {
+       "id": "u2.3",
+       "en": "repeat",
+       "lv": "repetir",
+       "ipa": "riPI:T"
+      }
+     ]
+    },
+    {
+     "title": "3. Palavras com -tion e -ic",
+     "items": [
+      {
+       "id": "u3.0",
+       "lv": "O acento está quase sempre imediatamente antes desta terminação."
+      },
+      {
+       "id": "u3.1",
+       "en": "station",
+       "lv": "a estação",
+       "ipa": "STEIchn"
+      },
+      {
+       "id": "u3.2",
+       "en": "information",
+       "lv": "a informação",
+       "ipa": "infeMEIchn"
+      },
+      {
+       "id": "u3.3",
+       "en": "music",
+       "lv": "a música",
+       "ipa": "MYU:zik"
+      }
+     ]
+    },
+    {
+     "title": "4. Palavras compostas",
+     "items": [
+      {
+       "id": "u4.0",
+       "lv": "Nos substantivos compostos por duas palavras, o acento está normalmente na primeira parte."
+      },
+      {
+       "id": "u4.1",
+       "en": "bedroom",
+       "lv": "o quarto de dormir",
+       "ipa": "BEDru:m"
+      },
+      {
+       "id": "u4.2",
+       "en": "homework",
+       "lv": "os trabalhos de casa",
+       "ipa": "HÔUMue:k"
+      }
+     ]
+    },
+    {
+     "title": "5. O acento muda o significado",
+     "items": [
+      {
+       "id": "u5.1",
+       "en": "a present — to present",
+       "lv": "um presente — apresentar, entregar",
+       "ipa": "e PREznt — tu priZENT"
+      },
+      {
+       "id": "u5.2",
+       "en": "a record — to record",
+       "lv": "um recorde; uma gravação — gravar",
+       "ipa": "e REkó:d — tu riKÓ:D"
+      },
+      {
+       "id": "u5.3",
+       "en": "thirteen — thirty",
+       "lv": "treze — trinta",
+       "ipa": "the:TI:N — THE:ti"
+      },
+      {
+       "id": "u5.4",
+       "lv": "Em inglês não se escrevem acentos, e as regras têm exceções. Aprende o acento juntamente com a palavra."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gbusa",
+   "title": "Grã-Bretanha e EUA",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "z.0",
+       "lv": "As diferenças mais importantes entre a pronúncia britânica e a americana. As duas estão certas, mas escolhe uma."
+      },
+      {
+       "id": "z.1",
+       "en": "door",
+       "lv": "a porta: na Grã-Bretanha (dó:), nos EUA (dó:r)"
+      },
+      {
+       "id": "z.2",
+       "en": "not",
+       "lv": "não: na Grã-Bretanha (nót), nos EUA (na:t)"
+      },
+      {
+       "id": "z.3",
+       "en": "ask",
+       "lv": "perguntar: na Grã-Bretanha (a:sk), nos EUA (äsk)"
+      },
+      {
+       "id": "z.4",
+       "en": "new",
+       "lv": "novo: na Grã-Bretanha (nyu:), nos EUA (nu:)"
+      },
+      {
+       "id": "z.5",
+       "en": "water",
+       "lv": "a água: na Grã-Bretanha (UÓ:ta), nos EUA (UÓ:der)"
+      },
+      {
+       "id": "z.6",
+       "en": "tomato",
+       "lv": "o tomate: na Grã-Bretanha (teMA:tôu), nos EUA (teMEIdôu)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "lekcijas",
+   "title": "Notas de pronúncia das lições 1 e 2",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "l.1",
+       "lv": "*come* (kam): a letra o soa aqui como um a breve, o e final não se pronuncia."
+      },
+      {
+       "id": "l.2",
+       "lv": "*go* (gôu), mas *do* (du:): uma letra, dois sons."
+      },
+      {
+       "id": "l.3",
+       "lv": "*goes* (gôuz), mas *does* (daz)."
+      },
+      {
+       "id": "l.4",
+       "lv": "*work* (ue:k): or depois de w soa muitas vezes como o e: longo."
+      },
+      {
+       "id": "l.5",
+       "lv": "*ask* (a:sk) e *answer* (A:Nsa): a longo (a:). A letra w da palavra *answer* não se pronuncia."
+      },
+      {
+       "id": "l.6",
+       "lv": "*draw* (dró:): aw soa como um o aberto e longo (ó:)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kopsavilkums",
+   "title": "Resumo",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s.1",
+       "lv": "A duração e o som da vogal mudam o significado: *ship* — *sheep*, *man* — *men*."
+      },
+      {
+       "id": "s.2",
+       "lv": "A vogal átona pronuncia-se breve e pouco clara: *about*, *teacher*."
+      },
+      {
+       "id": "s.3",
+       "lv": "O e mudo no fim muda a vogal anterior: *hat* — *hate*."
+      },
+      {
+       "id": "s.4",
+       "lv": "Nos substantivos, o acento está mais vezes no início, nos verbos muitas vezes na segunda sílaba."
+      },
+      {
+       "id": "s.5",
+       "lv": "Na Grã-Bretanha, o r depois de vogal não se pronuncia, se não se seguir outra vogal: *car* (ka:), *door* (dó:)."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

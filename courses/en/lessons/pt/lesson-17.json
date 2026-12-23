@@ -1,0 +1,864 @@
+{
+ "id": "lesson17",
+ "title": "Lição 17",
+ "subtitle": "with, what … with? / who … with?, again",
+ "intro": "Décima sétima lição: with (com), what … with? / who … with? (com quê? com quem?), with me / with you e again (outra vez).",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Texto / Leitura",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "The boy has a spade.",
+       "lv": "O rapaz tem uma pá."
+      },
+      {
+       "id": "d.2",
+       "en": "He wants to dig a hole.",
+       "lv": "Ele quer cavar uma cova."
+      },
+      {
+       "id": "d.3",
+       "en": "What is he digging the hole with?",
+       "lv": "Com que está ele a cavar a cova?"
+      },
+      {
+       "id": "d.4",
+       "en": "He is digging the hole with the spade.",
+       "lv": "Ele está a cavar a cova com a pá."
+      },
+      {
+       "id": "d.5",
+       "en": "The girl has a ball.",
+       "lv": "A rapariga tem uma bola."
+      },
+      {
+       "id": "d.6",
+       "en": "The girl is playing with the ball.",
+       "lv": "A rapariga está a brincar com a bola."
+      },
+      {
+       "id": "d.7",
+       "en": "She is throwing the ball.",
+       "lv": "Ela está a atirar a bola."
+      },
+      {
+       "id": "d.8",
+       "en": "What is the girl catching the ball with?",
+       "lv": "Com que está a rapariga a apanhar a bola?"
+      },
+      {
+       "id": "d.9",
+       "en": "The girl is catching the ball with her hands again.",
+       "lv": "A rapariga está a apanhar outra vez a bola com as mãos."
+      },
+      {
+       "id": "d.10",
+       "en": "The caretaker has a broom.",
+       "lv": "O auxiliar da escola tem uma vassoura."
+      },
+      {
+       "id": "d.11",
+       "en": "What is he sweeping the floor with?",
+       "lv": "Com que está ele a varrer o chão?"
+      },
+      {
+       "id": "d.12",
+       "en": "He is sweeping the floor with the broom.",
+       "lv": "Ele está a varrer o chão com a vassoura."
+      },
+      {
+       "id": "d.13",
+       "en": "The caretaker has a cloth.",
+       "lv": "A auxiliar da escola tem um pano."
+      },
+      {
+       "id": "d.14",
+       "en": "She is dusting with the cloth.",
+       "lv": "Ela está a limpar o pó com o pano."
+      },
+      {
+       "id": "d.15",
+       "en": "Who is helping the caretaker?",
+       "lv": "Quem está a ajudar a auxiliar?"
+      },
+      {
+       "id": "d.16",
+       "en": "The sister is helping the caretaker.",
+       "lv": "A irmã está a ajudar a auxiliar."
+      },
+      {
+       "id": "d.17",
+       "en": "The caretaker is thanking the sister.",
+       "lv": "A auxiliar está a agradecer à irmã."
+      },
+      {
+       "id": "d.18",
+       "en": "Who is the brother speaking to?",
+       "lv": "Com quem está o irmão a falar?"
+      },
+      {
+       "id": "d.19",
+       "en": "He is speaking to his friend Paul, to his friend Mary, to the girl.",
+       "lv": "Está a falar com o amigo Paul, com a amiga Mary, com a rapariga."
+      },
+      {
+       "id": "d.20",
+       "en": "He is speaking to his friends and to the girls.",
+       "lv": "Está a falar com os amigos e as amigas e com as raparigas."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Palavras",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "the spade",
+       "lv": "a pá",
+       "ipa": "dhe speid"
+      },
+      {
+       "id": "v.2",
+       "en": "the hole",
+       "lv": "a cova, o buraco",
+       "ipa": "dhe hôul"
+      },
+      {
+       "id": "v.3",
+       "en": "dig",
+       "lv": "cavar",
+       "ipa": "dig"
+      },
+      {
+       "id": "v.4",
+       "en": "what … with?",
+       "lv": "com quê? (para coisas)",
+       "ipa": "uót … uidh"
+      },
+      {
+       "id": "v.5",
+       "en": "the ball",
+       "lv": "a bola",
+       "ipa": "dhe bó:l"
+      },
+      {
+       "id": "v.6",
+       "en": "throw",
+       "lv": "atirar",
+       "ipa": "thrôu"
+      },
+      {
+       "id": "v.7",
+       "en": "catch",
+       "lv": "apanhar, agarrar",
+       "ipa": "kätch"
+      },
+      {
+       "id": "v.8",
+       "en": "catch again",
+       "lv": "apanhar outra vez",
+       "ipa": "kätch eGUEN"
+      },
+      {
+       "id": "v.9",
+       "en": "again",
+       "lv": "outra vez",
+       "ipa": "eGUEN"
+      },
+      {
+       "id": "v.10",
+       "en": "the caretaker",
+       "lv": "o auxiliar da escola, o contínuo",
+       "ipa": "dhe KÉAteika"
+      },
+      {
+       "id": "v.11",
+       "en": "the caretaker",
+       "lv": "a auxiliar da escola, a contínua",
+       "ipa": "dhe KÉAteika"
+      },
+      {
+       "id": "v.12",
+       "en": "the broom",
+       "lv": "a vassoura",
+       "ipa": "dhe bru:m"
+      },
+      {
+       "id": "v.13",
+       "en": "sweep",
+       "lv": "varrer",
+       "ipa": "sui:p"
+      },
+      {
+       "id": "v.14",
+       "en": "the floor",
+       "lv": "o chão",
+       "ipa": "dhe fló:"
+      },
+      {
+       "id": "v.15",
+       "en": "the cloth",
+       "lv": "o pano",
+       "ipa": "dhe klóth"
+      },
+      {
+       "id": "v.16",
+       "en": "clean, wipe",
+       "lv": "limpar",
+       "ipa": "kli:n, uaip"
+      },
+      {
+       "id": "v.17",
+       "en": "dust",
+       "lv": "limpar o pó",
+       "ipa": "dast"
+      },
+      {
+       "id": "v.18",
+       "en": "help",
+       "lv": "ajudar",
+       "ipa": "help"
+      },
+      {
+       "id": "v.19",
+       "en": "thank",
+       "lv": "agradecer",
+       "ipa": "thänk"
+      },
+      {
+       "id": "v.20",
+       "en": "the friend",
+       "lv": "o amigo",
+       "ipa": "dhe frend"
+      },
+      {
+       "id": "v.21",
+       "en": "the friend",
+       "lv": "a amiga",
+       "ipa": "dhe frend"
+      },
+      {
+       "id": "v.22",
+       "en": "the friends",
+       "lv": "os amigos, as amigas",
+       "ipa": "dhe frendz"
+      },
+      {
+       "id": "v.23",
+       "en": "with",
+       "lv": "com",
+       "ipa": "uidh"
+      },
+      {
+       "id": "v.24",
+       "en": "who … with?",
+       "lv": "com quem? (para pessoas)",
+       "ipa": "hu: … uidh"
+      },
+      {
+       "id": "v.29",
+       "en": "speak to",
+       "lv": "falar com",
+       "ipa": "spi:k tu"
+      },
+      {
+       "id": "v.25",
+       "en": "the dust",
+       "lv": "o pó",
+       "ipa": "dhe dast"
+      },
+      {
+       "id": "v.26",
+       "en": "the brother",
+       "lv": "o irmão",
+       "ipa": "dhe BRAdha"
+      },
+      {
+       "id": "v.27",
+       "en": "the sister",
+       "lv": "a irmã",
+       "ipa": "dhe SISta"
+      },
+      {
+       "id": "v.28",
+       "en": "with me, with you",
+       "lv": "comigo, contigo",
+       "ipa": "uidh mi:, uidh yu:"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramática",
+   "groups": [
+    {
+     "title": "*with* — com",
+     "id": "g-with",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "A preposição *with* significa «com». O substantivo não muda a seguir: *with the spade* — com a pá, *with the hands* — com as mãos."
+      }
+     ]
+    },
+    {
+     "title": "*who … with?* / *what … with?*",
+     "id": "g-withq",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Tal como em português («com quem?», «com quê?»), há duas perguntas em inglês: *who … with?* — para pessoas, *what … with?* — para coisas. Na pergunta, a palavra *with* fica normalmente no fim da frase."
+      },
+      {
+       "id": "g2.2",
+       "en": "Who is the brother playing with?",
+       "lv": "Com quem está o irmão a brincar?"
+      },
+      {
+       "id": "g2.3",
+       "en": "What is the boy digging the hole with?",
+       "lv": "Com que está o rapaz a cavar a cova?"
+      }
+     ]
+    },
+    {
+     "title": "Falar com — *speak to*",
+     "id": "g-speak",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Depois de *speak*, em vez do «com» português diz-se normalmente *to*. Também se pode ouvir *speak with*, sobretudo nos EUA."
+      },
+      {
+       "id": "g3.2",
+       "en": "Who is the brother speaking to?",
+       "lv": "Com quem está o irmão a falar?"
+      },
+      {
+       "id": "g3.3",
+       "en": "He is speaking to the girl.",
+       "lv": "Ele está a falar com a rapariga."
+      }
+     ]
+    },
+    {
+     "title": "*with* + substantivo",
+     "id": "g-withl",
+     "items": [
+      {
+       "id": "g4.1",
+       "en": "with the spade",
+       "lv": "com a pá"
+      },
+      {
+       "id": "g4.2",
+       "en": "with the ball",
+       "lv": "com a bola"
+      },
+      {
+       "id": "g4.3",
+       "en": "with the broom",
+       "lv": "com a vassoura"
+      },
+      {
+       "id": "g4.4",
+       "en": "with the cloth",
+       "lv": "com o pano"
+      },
+      {
+       "id": "g4.5",
+       "en": "with my friend",
+       "lv": "com o meu amigo, com a minha amiga"
+      },
+      {
+       "id": "g4.6",
+       "en": "with my sister",
+       "lv": "com a minha irmã"
+      },
+      {
+       "id": "g4.7",
+       "en": "with my hands",
+       "lv": "com as minhas mãos"
+      },
+      {
+       "id": "g4.8",
+       "en": "with my friends",
+       "lv": "com os meus amigos, com as minhas amigas"
+      },
+      {
+       "id": "g4.9",
+       "en": "with the girls",
+       "lv": "com as raparigas"
+      },
+      {
+       "id": "g4.10",
+       "lv": "Antes das partes do corpo e dos membros da família diz-se normalmente em inglês de quem são: *my*, *his*, *her*, *our*. Em português basta muitas vezes o artigo: *She is catching the ball with her hands.* — Ela está a apanhar a bola com as mãos."
+      }
+     ]
+    },
+    {
+     "title": "*with me*, *with you*",
+     "id": "g-withme",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Depois de *with* usam-se as mesmas formas da lição 14: *me, you, him, her, us, them*."
+      },
+      {
+       "id": "g5.2",
+       "en": "with me",
+       "lv": "comigo"
+      },
+      {
+       "id": "g5.3",
+       "en": "with you",
+       "lv": "contigo, com vocês"
+      },
+      {
+       "id": "g5.4",
+       "en": "with him, with her",
+       "lv": "com ele, com ela"
+      },
+      {
+       "id": "g5.5",
+       "en": "with us",
+       "lv": "connosco"
+      },
+      {
+       "id": "g5.6",
+       "en": "with them",
+       "lv": "com eles, com elas"
+      },
+      {
+       "id": "g5.7",
+       "en": "Are you playing with me?",
+       "lv": "Estás a brincar comigo?"
+      },
+      {
+       "id": "g5.8",
+       "en": "Yes, I am playing with you.",
+       "lv": "Sim, estou a brincar contigo."
+      }
+     ]
+    },
+    {
+     "title": "*again* — outra vez",
+     "id": "g-again",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "*again* fica normalmente no fim da frase. À palavra *catch*, depois de *he* e *she*, acrescenta-se -es: *catches* (KÄtchiz)."
+      },
+      {
+       "id": "g6.1",
+       "en": "I catch the ball again",
+       "lv": "eu apanho outra vez a bola"
+      },
+      {
+       "id": "g6.2",
+       "en": "you catch the ball again",
+       "lv": "tu apanhas outra vez a bola"
+      },
+      {
+       "id": "g6.3",
+       "en": "he / she catches the ball again",
+       "lv": "ele / ela apanha outra vez a bola"
+      },
+      {
+       "id": "g6.4",
+       "en": "we catch the ball again",
+       "lv": "nós apanhamos outra vez a bola"
+      },
+      {
+       "id": "g6.5",
+       "en": "you catch the ball again",
+       "lv": "vocês apanham outra vez a bola"
+      },
+      {
+       "id": "g6.6",
+       "en": "they catch the ball again",
+       "lv": "eles / elas apanham outra vez a bola"
+      }
+     ]
+    },
+    {
+     "title": "Verbos com -s e -ing",
+     "id": "g-formas",
+     "items": [
+      {
+       "id": "g7.1",
+       "en": "I throw, you throw, he throws",
+       "lv": "eu atiro, tu atiras, ele atira"
+      },
+      {
+       "id": "g7.2",
+       "en": "I sweep, you sweep, he sweeps",
+       "lv": "eu varro, tu varres, ele varre"
+      },
+      {
+       "id": "g7.3",
+       "en": "dig → he is digging",
+       "lv": "cavar → ele está a cavar (agora); o g escreve-se duas vezes"
+      },
+      {
+       "id": "g7.4",
+       "en": "wipe → she is wiping",
+       "lv": "limpar → ela está a limpar (agora); o e desaparece"
+      }
+     ]
+    },
+    {
+     "title": "*sweep* / *wipe* / *dust*",
+     "id": "g-sweep",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Os três verbos servem para falar de limpeza, mas o uso é diferente."
+      },
+      {
+       "id": "g8.2",
+       "en": "sweep",
+       "lv": "varrer"
+      },
+      {
+       "id": "g8.3",
+       "en": "We are sweeping with the broom.",
+       "lv": "Estamos a varrer com a vassoura."
+      },
+      {
+       "id": "g8.4",
+       "en": "wipe; dust",
+       "lv": "limpar com um pano; limpar o pó"
+      },
+      {
+       "id": "g8.5",
+       "en": "We are dusting.",
+       "lv": "Estamos a limpar o pó."
+      },
+      {
+       "id": "g8.6",
+       "en": "We are wiping the board.",
+       "lv": "Estamos a limpar o quadro."
+      }
+     ]
+    },
+    {
+     "title": "Agradecer e ajudar",
+     "id": "g-help",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Depois de *help* e *thank*, a pessoa vem logo a seguir, sem *to*: *help the brother* — ajudar o irmão, *thank the sister* — agradecer à irmã."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronúncia",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "As letras th podem soar de duas maneiras. Com voz (dh): *with* (uidh), *brother* (BRAdha). Sem voz (th): *throw* (thrôu), *thank* (thänk)."
+      },
+      {
+       "id": "i.2",
+       "lv": "No início da palavra, wh pronuncia-se normalmente como um u breve: *what* (uót), mas *who* pronuncia-se (hu:)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Na palavra *catch*, as letras tch soam como em «tchau»: *catch* (kätch)."
+      },
+      {
+       "id": "i.4",
+       "lv": "As letras ee soam normalmente como um i longo (i:): *sweep* (sui:p)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Na palavra *friend* não se pronuncia a letra i: *friend* (frend)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Exercício",
+   "intro": "Responde no singular e depois no plural.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "Who does the farmer see? (the hunter, the miller, the carpenter) → The farmer sees the hunter, the miller, the carpenter. → The farmer sees the hunters, the millers, the carpenters.",
+       "lv": "pergunta → singular → plural"
+      },
+      {
+       "id": "u.2",
+       "en": "What does the farmer see? (the broom, the spade, the garden) → The farmer sees the broom, the spade, the garden. → The farmer sees the brooms, the spades, the gardens.",
+       "lv": "pergunta → singular → plural"
+      },
+      {
+       "id": "u.3",
+       "en": "Who is the farmer speaking to? (the cousin, the friend, the girl) → The farmer is speaking to the cousin, to the friend, to the girl. → The farmer is speaking to the cousins, to the friends, to the girls.",
+       "lv": "pergunta → singular → plural"
+      },
+      {
+       "id": "u.4",
+       "en": "What is the farmer working with? (the spade, this axe, that saw) → The farmer is working with the spade, with this axe, with that saw. → The farmer is working with the spades, with these axes, with those saws.",
+       "lv": "pergunta → singular → plural"
+      },
+      {
+       "id": "u.5",
+       "en": "Who is the farmer helping? (this carpenter, that woman, the young woman) → The farmer is helping this carpenter, that woman, the young woman. → The farmer is helping these carpenters, those women, the young women.",
+       "lv": "pergunta → singular → plural"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Traduz",
+   "intro": "Diz em inglês. Depois podes ver a resposta no cartão.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "O que é mais largo, a porta ou a janela?",
+       "en": "Which is wider, the door or the window?",
+       "also": [
+        "What is wider, the door or the window?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "A porta é mais larga do que a janela.",
+       "en": "The door is wider than the window."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "O que está a rapariga a limpar?",
+       "en": "What is the girl wiping?",
+       "also": [
+        "What's the girl wiping?",
+        "What is the girl cleaning?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "A rapariga está a limpar o quadro.",
+       "en": "The girl is wiping the board.",
+       "also": [
+        "The girl is cleaning the board."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Com que está a rapariga a limpar o pó?",
+       "en": "What is the girl dusting with?",
+       "also": [
+        "What's the girl dusting with?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Com quem está a rapariga a falar?",
+       "en": "Who is the girl speaking to?",
+       "also": [
+        "Who's the girl speaking to?",
+        "Who is the girl talking to?",
+        "Who is the girl speaking with?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Ela está a falar com o jardineiro.",
+       "en": "She is speaking to the gardener.",
+       "also": [
+        "She's speaking to the gardener.",
+        "She is talking to the gardener.",
+        "She is speaking with the gardener."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Ela está a falar com o amigo?",
+       "en": "Is she speaking to her friend?",
+       "also": [
+        "Is she speaking to a friend?",
+        "Is she talking to her friend?",
+        "Is she speaking with her friend?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Não, ela está a falar com os amigos.",
+       "en": "No, she is speaking to her friends.",
+       "also": [
+        "No, she's speaking to her friends.",
+        "No, she is talking to her friends.",
+        "No, she is speaking with her friends."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Quem é que o rapaz está a ajudar?",
+       "en": "Who is the boy helping?",
+       "also": [
+        "Who's the boy helping?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Ele está a ajudar o jardineiro.",
+       "en": "He is helping the gardener.",
+       "also": [
+        "He's helping the gardener."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Com que está ele a cortar o papel ao meio?",
+       "en": "What is he cutting the paper in half with?",
+       "also": [
+        "What's he cutting the paper in half with?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Ele está a cortar o papel ao meio com a tesoura.",
+       "en": "He is cutting the paper in half with the scissors.",
+       "also": [
+        "He's cutting the paper in half with the scissors.",
+        "He is cutting the paper in half with scissors."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Com que está o irmão a desenhar?",
+       "en": "What is the brother drawing with?",
+       "also": [
+        "What's the brother drawing with?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Ele está a desenhar com um lápis e com giz.",
+       "en": "He is drawing with a pencil and chalk.",
+       "also": [
+        "He's drawing with a pencil and chalk.",
+        "He is drawing with the pencil and the chalk."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Com que estás a segurar a pá?",
+       "en": "What are you holding the spade with?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Estou a segurar a pá com a mão.",
+       "en": "I am holding the spade with my hand.",
+       "also": [
+        "I'm holding the spade with my hand."
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Com que trabalhamos?",
+       "en": "What do we work with?",
+       "also": [
+        "What are we working with?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Trabalhamos com as mãos.",
+       "en": "We work with our hands.",
+       "also": [
+        "We are working with our hands."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Com que vemos?",
+       "en": "What do we see with?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Vemos com os olhos.",
+       "en": "We see with our eyes."
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Com que ouvimos?",
+       "en": "What do we hear with?"
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Ouvimos com os ouvidos.",
+       "en": "We hear with our ears."
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Com quem vai o irmão?",
+       "en": "Who is the brother going with?",
+       "also": [
+        "Who's the brother going with?"
+       ]
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "O irmão vai com o pai, com a mãe, com o professor, com o tio, com a tia e com o primo.",
+       "en": "The brother is going with his father, his mother, his teacher, his uncle, his aunt and his cousin.",
+       "also": [
+        "The brother is going with the father, the mother, the teacher, the uncle, the aunt and the cousin."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

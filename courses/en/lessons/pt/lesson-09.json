@@ -1,0 +1,620 @@
+{
+ "id": "lesson9",
+ "title": "Lição 9",
+ "subtitle": "Várias coisas, this / that, singular e plural",
+ "intro": "Nona lição: o plural dos substantivos, os pronomes demonstrativos this, that, these e those, exercícios e tradução.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Diálogos / frases",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "There are several exercise books here.",
+       "lv": "Aqui há vários cadernos."
+      },
+      {
+       "id": "d.2",
+       "en": "There are several pencils over there.",
+       "lv": "Ali há vários lápis."
+      },
+      {
+       "id": "d.3",
+       "en": "I take an exercise book.",
+       "lv": "Pego num caderno."
+      },
+      {
+       "id": "d.4",
+       "en": "I open the exercise book.",
+       "lv": "Abro o caderno."
+      },
+      {
+       "id": "d.5",
+       "en": "I also take a pencil.",
+       "lv": "Pego também num lápis."
+      },
+      {
+       "id": "d.6",
+       "en": "I sharpen the pencil.",
+       "lv": "Afio o lápis."
+      },
+      {
+       "id": "d.7",
+       "en": "I sit down and write slowly.",
+       "lv": "Sento-me e escrevo devagar."
+      },
+      {
+       "id": "d.8",
+       "en": "I write fast.",
+       "lv": "Escrevo depressa."
+      },
+      {
+       "id": "d.9",
+       "en": "I am no longer writing.",
+       "lv": "Já não estou a escrever."
+      },
+      {
+       "id": "d.10",
+       "en": "I close the exercise book.",
+       "lv": "Fecho o caderno."
+      },
+      {
+       "id": "d.11",
+       "en": "I put down the pencil.",
+       "lv": "Pouso o lápis."
+      },
+      {
+       "id": "d.12",
+       "en": "I am sitting calmly.",
+       "lv": "Estou sentado calmamente."
+      },
+      {
+       "id": "d.13",
+       "en": "This letter is long.",
+       "lv": "Esta carta é comprida."
+      },
+      {
+       "id": "d.14",
+       "en": "This book is thick.",
+       "lv": "Este livro é grosso."
+      },
+      {
+       "id": "d.15",
+       "en": "This bowl is clean.",
+       "lv": "Esta tigela está limpa."
+      },
+      {
+       "id": "d.16",
+       "en": "These letters are long.",
+       "lv": "Estas cartas são compridas."
+      },
+      {
+       "id": "d.17",
+       "en": "That letter is short.",
+       "lv": "Aquela carta é curta."
+      },
+      {
+       "id": "d.18",
+       "en": "That book is thin.",
+       "lv": "Aquele livro é fino."
+      },
+      {
+       "id": "d.19",
+       "en": "That bowl is dirty.",
+       "lv": "Aquela tigela está suja."
+      },
+      {
+       "id": "d.20",
+       "en": "Those letters are short.",
+       "lv": "Aquelas cartas são curtas."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Palavras",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "several",
+       "lv": "vários, várias",
+       "ipa": "SEVrel"
+      },
+      {
+       "id": "v.2",
+       "en": "also",
+       "lv": "também",
+       "ipa": "Ó:Lsôu"
+      },
+      {
+       "id": "v.3",
+       "en": "slowly",
+       "lv": "devagar",
+       "ipa": "SLÔUli"
+      },
+      {
+       "id": "v.4",
+       "en": "fast",
+       "lv": "depressa, rápido",
+       "ipa": "fa:st"
+      },
+      {
+       "id": "v.5",
+       "en": "more",
+       "lv": "mais",
+       "ipa": "mó:"
+      },
+      {
+       "id": "v.6",
+       "en": "no longer",
+       "lv": "já não",
+       "ipa": "nôu LÓNGga"
+      },
+      {
+       "id": "v.7",
+       "en": "close",
+       "lv": "fechar",
+       "ipa": "klôuz"
+      },
+      {
+       "id": "v.8",
+       "en": "I close",
+       "lv": "eu fecho",
+       "ipa": "ai klôuz"
+      },
+      {
+       "id": "v.9",
+       "en": "calmly",
+       "lv": "calmamente, tranquilamente",
+       "ipa": "KA:Mli"
+      },
+      {
+       "id": "v.10",
+       "en": "this",
+       "lv": "este, esta",
+       "ipa": "dhis"
+      },
+      {
+       "id": "v.11",
+       "en": "that",
+       "lv": "esse, essa, aquele, aquela (mais longe)",
+       "ipa": "dhät"
+      },
+      {
+       "id": "v.11a",
+       "en": "these",
+       "lv": "estes, estas",
+       "ipa": "dhi:z"
+      },
+      {
+       "id": "v.11b",
+       "en": "those",
+       "lv": "esses, essas, aqueles, aquelas (mais longe)",
+       "ipa": "dhôuz"
+      },
+      {
+       "id": "v.12",
+       "en": "the letter",
+       "lv": "a carta",
+       "ipa": "dhe LEta"
+      },
+      {
+       "id": "v.13",
+       "en": "the letters",
+       "lv": "as cartas",
+       "ipa": "dhe LEtaz"
+      },
+      {
+       "id": "v.14",
+       "en": "long",
+       "lv": "comprido",
+       "ipa": "lóng"
+      },
+      {
+       "id": "v.15",
+       "en": "short",
+       "lv": "curto",
+       "ipa": "chó:t"
+      },
+      {
+       "id": "v.16",
+       "en": "clean",
+       "lv": "limpo",
+       "ipa": "kli:n"
+      },
+      {
+       "id": "v.17",
+       "en": "dirty",
+       "lv": "sujo",
+       "ipa": "DE:ti"
+      },
+      {
+       "id": "v.18",
+       "lv": "A letra l da palavra *calmly* (KA:Mli) não se pronuncia."
+      },
+      {
+       "id": "v.19",
+       "lv": "A letra t das palavras *letter* (LEta) e *dirty* (DE:ti) pronuncia-se claramente, mas o r não se ouve."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramática",
+   "groups": [
+    {
+     "title": "Pronomes demonstrativos",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "*this* (este, esta) indica o que está perto, *that* (esse, essa, aquele, aquela) — o que está mais longe. Não há género: *this* serve para «este» e para «esta». No plural, em vez de *this* usa-se *these*, em vez de *that* — *those*."
+      },
+      {
+       "id": "g1.2",
+       "en": "this — these",
+       "lv": "este, esta — estes, estas"
+      },
+      {
+       "id": "g1.3",
+       "en": "that — those",
+       "lv": "aquele, aquela — aqueles, aquelas"
+      },
+      {
+       "id": "g1.4",
+       "lv": "Presta atenção à duração da vogal: *this* (dhis) tem um i breve, *these* (dhi:z) — um i longo (i:)."
+      }
+     ]
+    },
+    {
+     "title": "Singular",
+     "id": "g-vsk",
+     "items": [
+      {
+       "id": "g2.1",
+       "en": "this pencil",
+       "lv": "este lápis"
+      },
+      {
+       "id": "g2.2",
+       "en": "that rubber",
+       "lv": "aquela borracha"
+      },
+      {
+       "id": "g2.3",
+       "en": "this exercise book",
+       "lv": "este caderno"
+      },
+      {
+       "id": "g2.4",
+       "lv": "Depois do verbo, a forma não muda: *I take this pencil.* — Pego neste lápis."
+      }
+     ]
+    },
+    {
+     "title": "Plural",
+     "id": "g-dsk",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "these pencils",
+       "lv": "estes lápis"
+      },
+      {
+       "id": "g3.2",
+       "en": "those rubbers",
+       "lv": "aquelas borrachas"
+      },
+      {
+       "id": "g3.3",
+       "en": "these exercise books",
+       "lv": "estes cadernos"
+      },
+      {
+       "id": "g3.4",
+       "lv": "No plural mudam as duas palavras e também o verbo: *This letter is long.* — *These letters are long.*"
+      }
+     ]
+    },
+    {
+     "title": "Sem artigo",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Se antes do substantivo houver *this*, *that*, *these*, *those*, *many*, *several*, *some* ou um número, normalmente não se usa artigo. Depois de *all* há muitas vezes *the*, quando se fala de coisas determinadas."
+      },
+      {
+       "id": "g4.2",
+       "en": "many exercise books, several children, some books",
+       "lv": "muitos cadernos, várias crianças, alguns livros"
+      },
+      {
+       "id": "g4.3",
+       "en": "this pupil, that girl, this window, those knives",
+       "lv": "este aluno, aquela rapariga, esta janela, aquelas facas"
+      },
+      {
+       "id": "g4.4",
+       "en": "all the pencils",
+       "lv": "todos os lápis"
+      }
+     ]
+    },
+    {
+     "title": "*close* — fechar",
+     "id": "g-cerrar",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "I close",
+       "lv": "eu fecho"
+      },
+      {
+       "id": "g5.2",
+       "en": "you close",
+       "lv": "tu fechas"
+      },
+      {
+       "id": "g5.3",
+       "en": "he / she closes",
+       "lv": "ele / ela fecha"
+      },
+      {
+       "id": "g5.4",
+       "en": "we close",
+       "lv": "nós fechamos"
+      },
+      {
+       "id": "g5.5",
+       "en": "you close",
+       "lv": "vocês fecham"
+      },
+      {
+       "id": "g5.6",
+       "en": "they close",
+       "lv": "eles / elas fecham"
+      },
+      {
+       "id": "g5.7",
+       "lv": "A forma *closes* pronuncia-se em duas sílabas: (KLÔUziz)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Exercício",
+   "intro": "Transforma a frase: 1) ele, 2) nós, 3) substantivo no plural.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "I take an exercise book. → He takes an exercise book. → We take an exercise book. → I take some exercise books.",
+       "lv": "eu → ele → nós → substantivo no plural"
+      },
+      {
+       "id": "u.2",
+       "en": "I open the exercise book. → He opens the exercise book. → We open the exercise book. → I open the exercise books.",
+       "lv": "eu → ele → nós → substantivo no plural"
+      },
+      {
+       "id": "u.3",
+       "en": "I also take a pencil. → He also takes a pencil. → We also take a pencil. → I also take some pencils.",
+       "lv": "eu → ele → nós → substantivo no plural"
+      },
+      {
+       "id": "u.4",
+       "en": "I sharpen the pencil. → He sharpens the pencil. → We sharpen the pencil. → I sharpen the pencils.",
+       "lv": "eu → ele → nós → substantivo no plural"
+      },
+      {
+       "id": "u.5",
+       "en": "I sit down and write slowly. → He sits down and writes slowly. → We sit down and write slowly.",
+       "lv": "eu → ele → nós (não há substantivo no plural)"
+      },
+      {
+       "id": "u.6",
+       "en": "I write fast. → He writes fast. → We write fast.",
+       "lv": "eu → ele → nós (não há substantivo no plural)"
+      },
+      {
+       "id": "u.7",
+       "en": "I close the exercise book. → He closes the exercise book. → We close the exercise book. → I close the exercise books.",
+       "lv": "eu → ele → nós → substantivo no plural"
+      },
+      {
+       "id": "u.8",
+       "en": "I put down the pencil. → He puts down the pencil. → We put down the pencil. → I put down the pencils.",
+       "lv": "eu → ele → nós → substantivo no plural"
+      },
+      {
+       "id": "u.9",
+       "en": "I am sitting calmly. → He is sitting calmly. → We are sitting calmly.",
+       "lv": "eu → ele → nós (não há substantivo no plural)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Traduz",
+   "intro": "Diz em inglês. Depois podes ver a resposta no cartão.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "A rapariga senta-se e escreve uma carta.",
+       "en": "The girl sits down and writes a letter.",
+       "also": [
+        "The girl is sitting down and writing a letter."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "A carta é curta?",
+       "en": "Is the letter short?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Não, a carta não é curta, é comprida.",
+       "en": "No, the letter is not short; it is long.",
+       "also": [
+        "No, the letter isn't short; it's long."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "O que estão vocês a fazer?",
+       "en": "What are you doing?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Estamos sentados e a ler.",
+       "en": "We are sitting and reading.",
+       "also": [
+        "We're sitting and reading."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Paul, senta-te e lê!",
+       "en": "Paul, sit down and read!"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Senhor professor, sente-se e leia!",
+       "en": "Sir, sit down and read!"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Como escrevem as crianças?",
+       "en": "How do the children write?",
+       "also": [
+        "How are the children writing?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Elas escrevem depressa ou devagar?",
+       "en": "Do they write fast or slowly?",
+       "also": [
+        "Do they write quickly or slowly?",
+        "Are they writing fast or slowly?",
+        "Are they writing quickly or slowly?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Escrevem muito devagar.",
+       "en": "They write very slowly.",
+       "also": [
+        "They are writing very slowly.",
+        "They're writing very slowly."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Como está este prato?",
+       "en": "What is this plate like?",
+       "also": [
+        "What's this plate like?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Este prato não está limpo, está sujo.",
+       "en": "This plate is not clean; it is dirty.",
+       "also": [
+        "This plate isn't clean; it's dirty."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "As cartas são compridas ou curtas?",
+       "en": "Are the letters long or short?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Anna, afia este lápis!",
+       "en": "Anna, sharpen this pencil!"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Senhor professor, afie este lápis, por favor!",
+       "en": "Sir, please sharpen this pencil!",
+       "also": [
+        "Sir, sharpen this pencil, please!"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Pousa aquele lápis!",
+       "en": "Put down that pencil!",
+       "also": [
+        "Put that pencil down!"
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Fecha a janela!",
+       "en": "Close the window!",
+       "also": [
+        "Shut the window!"
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "O que faz finalmente a rapariga?",
+       "en": "What does the girl finally do?",
+       "also": [
+        "What is the girl finally doing?",
+        "What's the girl finally doing?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Ela fecha a janela e sai.",
+       "en": "She closes the window and goes out.",
+       "also": [
+        "She closes the window and goes outside.",
+        "She shuts the window and goes out.",
+        "She is closing the window and going out.",
+        "She's closing the window and going out."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
