@@ -1,0 +1,567 @@
+{
+ "id": "lesson1",
+ "title": "Lektion 1",
+ "subtitle": "Verber i nutid, gloser, grammatik og oversættelse",
+ "intro": "Første lektion: verber i nutid, gloser, udtale, grammatik og oversættelse.",
+ "sections": [
+  {
+   "key": "verbi",
+   "title": "Verber i nutid",
+   "intro": "Verber og deres former i nutid.",
+   "groups": [
+    {
+     "title": "*come* — komme",
+     "items": [
+      {
+       "id": "k1.1",
+       "en": "I come",
+       "lv": "jeg kommer"
+      },
+      {
+       "id": "k1.2",
+       "en": "you come",
+       "lv": "du kommer"
+      },
+      {
+       "id": "k1.3",
+       "en": "he / she comes",
+       "lv": "han / hun kommer"
+      },
+      {
+       "id": "k1.4",
+       "en": "we come",
+       "lv": "vi kommer"
+      },
+      {
+       "id": "k1.5",
+       "en": "you come",
+       "lv": "I kommer"
+      },
+      {
+       "id": "k1.6",
+       "en": "they come",
+       "lv": "de kommer"
+      }
+     ]
+    },
+    {
+     "title": "*go* — gå",
+     "items": [
+      {
+       "id": "k2.1",
+       "en": "I go",
+       "lv": "jeg går"
+      },
+      {
+       "id": "k2.2",
+       "en": "you go",
+       "lv": "du går"
+      },
+      {
+       "id": "k2.3",
+       "en": "he / she goes",
+       "lv": "han / hun går"
+      },
+      {
+       "id": "k2.4",
+       "en": "we go",
+       "lv": "vi går"
+      },
+      {
+       "id": "k2.5",
+       "en": "you go",
+       "lv": "I går"
+      },
+      {
+       "id": "k2.6",
+       "en": "they go",
+       "lv": "de går"
+      }
+     ]
+    },
+    {
+     "title": "*stand* — stå",
+     "items": [
+      {
+       "id": "k3.1",
+       "en": "I stand",
+       "lv": "jeg står"
+      },
+      {
+       "id": "k3.2",
+       "en": "you stand",
+       "lv": "du står"
+      },
+      {
+       "id": "k3.3",
+       "en": "he / she stands",
+       "lv": "han / hun står"
+      },
+      {
+       "id": "k3.4",
+       "en": "we stand",
+       "lv": "vi står"
+      },
+      {
+       "id": "k3.5",
+       "en": "you stand",
+       "lv": "I står"
+      },
+      {
+       "id": "k3.6",
+       "en": "they stand",
+       "lv": "de står"
+      }
+     ]
+    },
+    {
+     "title": "*sing* — synge",
+     "items": [
+      {
+       "id": "k4.1",
+       "en": "I sing",
+       "lv": "jeg synger"
+      },
+      {
+       "id": "k4.2",
+       "en": "you sing",
+       "lv": "du synger"
+      },
+      {
+       "id": "k4.3",
+       "en": "he / she sings",
+       "lv": "han / hun synger"
+      },
+      {
+       "id": "k4.4",
+       "en": "we sing",
+       "lv": "vi synger"
+      },
+      {
+       "id": "k4.5",
+       "en": "you sing",
+       "lv": "I synger"
+      },
+      {
+       "id": "k4.6",
+       "en": "they sing",
+       "lv": "de synger"
+      }
+     ]
+    },
+    {
+     "title": "Eksempler",
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Om det, der sker lige nu, siger man på engelsk *am*, *is* eller *are* og verbet med -ing. Forklaringen står i afsnittet »Grammatik«."
+      },
+      {
+       "id": "p.1",
+       "en": "Are you standing? Yes, I am standing.",
+       "lv": "Står du? Ja, jeg står."
+      },
+      {
+       "id": "p.2",
+       "en": "Is Albert standing? Yes, he is standing.",
+       "lv": "Står Albert? Ja, han står."
+      },
+      {
+       "id": "p.3",
+       "en": "Is Martha standing? Yes, she is standing.",
+       "lv": "Står Martha? Ja, hun står."
+      },
+      {
+       "id": "p.4",
+       "en": "Who is coming and singing? Albert and Martha are coming and singing.",
+       "lv": "Hvem kommer og synger? Albert og Martha kommer og synger."
+      },
+      {
+       "id": "p.5",
+       "en": "Are you going? Yes, we are going.",
+       "lv": "Går I? Ja, vi går."
+      },
+      {
+       "id": "p.6",
+       "en": "Who is standing and singing? Albert and Martha are standing and singing.",
+       "lv": "Hvem står og synger? Albert og Martha står og synger."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Gloser",
+   "intro": "Ordenes omtrentlige udtale står i parentes med danske bogstaver. Et kolon efter en vokal betyder, at vokalen er lang. Hvis et ord har flere stavelser, er den trykstærke stavelse skrevet med store bogstaver. Det gælder også i de følgende lektioner.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "we",
+       "lv": "vi",
+       "ipa": "wi:"
+      },
+      {
+       "id": "v.2",
+       "lv": "Bogstavet w udtales som et meget kort u med rundede læber, ikke som det danske v. I parentesen skriver vi det med w."
+      },
+      {
+       "id": "v.3",
+       "en": "come",
+       "lv": "komme",
+       "ipa": "kam"
+      },
+      {
+       "id": "v.4",
+       "en": "go",
+       "lv": "gå",
+       "ipa": "gåu"
+      },
+      {
+       "id": "v.5",
+       "en": "stand",
+       "lv": "stå",
+       "ipa": "stænd"
+      },
+      {
+       "id": "v.6",
+       "en": "sing",
+       "lv": "synge",
+       "ipa": "sing"
+      },
+      {
+       "id": "v.7",
+       "en": "you come",
+       "lv": "du kommer",
+       "ipa": "ju: kam"
+      },
+      {
+       "id": "v.8",
+       "en": "he comes",
+       "lv": "han kommer",
+       "ipa": "hi: kamz"
+      },
+      {
+       "id": "v.9",
+       "en": "she comes",
+       "lv": "hun kommer",
+       "ipa": "shi: kamz"
+      },
+      {
+       "id": "v.10",
+       "en": "who?",
+       "lv": "hvem?",
+       "ipa": "hu:"
+      },
+      {
+       "id": "v.11",
+       "en": "yes",
+       "lv": "ja",
+       "ipa": "jes"
+      },
+      {
+       "id": "v.12",
+       "en": "and",
+       "lv": "og",
+       "ipa": "ænd"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Udtale",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Ordenes rigtige udtale, skrevet med danske bogstaver, står i lektionerne. Læg mærke til disse tegn: z er et stemt, summende s; sh lyder som sj i »sjov«; tj lyder som i »tjekke«, og dj som j i »job«; th er en læspelyd uden stemme, og dh er den samme lyd med stemme; h høres altid tydeligt, når det står alene."
+      },
+      {
+       "id": "i.2",
+       "lv": "På engelsk skrives et ord ofte anderledes, end det udtales. Lær derfor udtalen sammen med ordet: *come* (kam), *who* (hu:)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Tegnet æ i parentesen er et meget åbent æ, næsten som a i »mand«: *stand* (stænd), *and* (ænd)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Bogstaverne ng sidst i et ord udtales som én lyd gennem næsen, ligesom i det danske »seng«; man hører ikke noget særskilt g: *sing* (sing), *singing* (SINGing)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatik",
+   "groups": [
+    {
+     "title": "Infinitiv",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Verbets grundform. På engelsk har den ingen særlig endelse. Efter andre verber og i ordlister står der ofte *to* foran."
+      },
+      {
+       "id": "g1.2",
+       "en": "to come, to go, to stand, to sing",
+       "lv": "komme, gå, stå, synge"
+      }
+     ]
+    },
+    {
+     "title": "Endelser i nutid",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "I almindelig nutid bruger næsten alle personer grundformen. Endelsen -s kommer kun på, når den, der gør noget, er *he*, *she*, *it* eller ét menneske eller én ting: *he sings*, *Martha sings*."
+      },
+      {
+       "id": "g2.2",
+       "en": "sing",
+       "lv": "jeg synger, du synger, vi synger, I synger, de synger"
+      },
+      {
+       "id": "g2.3",
+       "en": "sing + s = sings",
+       "lv": "han / hun synger"
+      },
+      {
+       "id": "g2.4",
+       "en": "go + es = goes",
+       "lv": "han / hun går"
+      },
+      {
+       "id": "g2.5",
+       "lv": "Denne nutid (*I sing*) bruges om det, der sker ofte, som regel eller altid: *Martha sings.* — Martha synger (hun plejer at gøre det)."
+      }
+     ]
+    },
+    {
+     "title": "Hvad sker der lige nu?",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Om det, der sker i dette øjeblik, siger man: *am*, *is* eller *are* + verbet med -ing. På dansk bruger man den samme nutid i begge tilfælde."
+      },
+      {
+       "id": "g3.2",
+       "en": "I am singing",
+       "lv": "jeg synger (nu)"
+      },
+      {
+       "id": "g3.3",
+       "en": "you are singing",
+       "lv": "du synger (nu)"
+      },
+      {
+       "id": "g3.4",
+       "en": "he / she is singing",
+       "lv": "han / hun synger (nu)"
+      },
+      {
+       "id": "g3.5",
+       "en": "we are singing",
+       "lv": "vi synger (nu)"
+      },
+      {
+       "id": "g3.6",
+       "en": "you are singing",
+       "lv": "I synger (nu)"
+      },
+      {
+       "id": "g3.7",
+       "en": "they are singing",
+       "lv": "de synger (nu)"
+      },
+      {
+       "id": "g3.8",
+       "lv": "I ordet *come* forsvinder det sidste e foran -ing: *come* → *coming*."
+      },
+      {
+       "id": "g3.9",
+       "lv": "I samtale siger man det kort: *I'm*, *you're*, *he's*, *she's*, *we're*, *they're*."
+      }
+     ]
+    },
+    {
+     "title": "Spørgende sætninger",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Hvis der er *am*, *is* eller *are* i sætningen, sættes dette ord foran personen i et spørgsmål."
+      },
+      {
+       "id": "g4.2",
+       "en": "You are coming. Are you coming?",
+       "lv": "Du kommer. Kommer du?"
+      },
+      {
+       "id": "g4.3",
+       "en": "He is singing. Is he singing?",
+       "lv": "Han synger. Synger han?"
+      },
+      {
+       "id": "g4.4",
+       "lv": "I almindelig nutid begynder spørgsmålet med *do*, men hvis personen er *he* eller *she*, begynder det med *does*. Verbet står da uden -s."
+      },
+      {
+       "id": "g4.5",
+       "en": "You sing. Do you sing?",
+       "lv": "Du synger. Synger du?"
+      },
+      {
+       "id": "g4.6",
+       "en": "He sings. Does he sing?",
+       "lv": "Han synger. Synger han?"
+      },
+      {
+       "id": "g4.7",
+       "lv": "Hvis man spørger med *who* — hvem?, ændres ordstillingen ikke: *Who is singing?* — Hvem synger?"
+      }
+     ]
+    },
+    {
+     "title": "Personordet må ikke udelades",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Ligesom på dansk skal man på engelsk altid sige, hvem der gør noget, for endelsen viser det ikke: *I am coming.*"
+      },
+      {
+       "id": "g5.2",
+       "en": "Are you coming? Yes, I am coming.",
+       "lv": "Kommer du? Ja, jeg kommer."
+      }
+     ]
+    },
+    {
+     "title": "Forskel på personerne",
+     "items": [
+      {
+       "id": "g6.1",
+       "en": "he comes",
+       "lv": "han kommer"
+      },
+      {
+       "id": "g6.2",
+       "en": "she comes",
+       "lv": "hun kommer"
+      },
+      {
+       "id": "g6.3",
+       "en": "they come",
+       "lv": "de kommer"
+      },
+      {
+       "id": "g6.4",
+       "lv": "*you* betyder både »du«, »I« og det høflige »De«. Betydningen fremgår af situationen."
+      },
+      {
+       "id": "g6.5",
+       "lv": "*I* — jeg — skrives altid med stort bogstav, også midt i en sætning."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Oversæt",
+   "intro": "Sig på engelsk, hvad der sker lige nu. Bagefter kan du se svaret på kortet.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kommer du?",
+       "en": "Are you coming?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ja, jeg kommer.",
+       "en": "Yes, I am coming.",
+       "also": [
+        "Yes, I'm coming."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Hvem synger?",
+       "en": "Who is singing?",
+       "also": [
+        "Who's singing?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Martha synger.",
+       "en": "Martha is singing."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Går de?",
+       "en": "Are they going?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Ja, de går.",
+       "en": "Yes, they are going.",
+       "also": [
+        "Yes, they're going."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Står han?",
+       "en": "Is he standing?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Ja, han står.",
+       "en": "Yes, he is standing.",
+       "also": [
+        "Yes, he's standing."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Vi går.",
+       "en": "We are going.",
+       "also": [
+        "We're going."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Går I?",
+       "en": "Are you going?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Albert og Martha kommer og går.",
+       "en": "Albert and Martha are coming and going."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

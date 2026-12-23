@@ -1,0 +1,780 @@
+{
+ "id": "lesson10",
+ "title": "Lektion 10",
+ "subtitle": "be, can, helbred, alder og erhverv",
+ "intro": "Tiende lektion: be, can, bydeformer, helbred, alder og erhverv.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialoger / sætninger",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I am healthy.",
+       "lv": "Jeg er rask."
+      },
+      {
+       "id": "d.2",
+       "en": "You are healthy.",
+       "lv": "Du er rask."
+      },
+      {
+       "id": "d.3",
+       "en": "He is healthy.",
+       "lv": "Han er rask."
+      },
+      {
+       "id": "d.4",
+       "en": "She is healthy.",
+       "lv": "Hun er rask."
+      },
+      {
+       "id": "d.5",
+       "en": "The child is healthy.",
+       "lv": "Barnet er raskt."
+      },
+      {
+       "id": "d.6",
+       "en": "We are healthy.",
+       "lv": "Vi er raske."
+      },
+      {
+       "id": "d.7",
+       "en": "You are healthy.",
+       "lv": "I er raske."
+      },
+      {
+       "id": "d.8",
+       "en": "They are healthy.",
+       "lv": "De er raske."
+      },
+      {
+       "id": "d.9",
+       "en": "I can work.",
+       "lv": "Jeg kan arbejde."
+      },
+      {
+       "id": "d.10",
+       "en": "You can work.",
+       "lv": "Du kan arbejde."
+      },
+      {
+       "id": "d.11",
+       "en": "He can work.",
+       "lv": "Han kan arbejde."
+      },
+      {
+       "id": "d.12",
+       "en": "She can work.",
+       "lv": "Hun kan arbejde."
+      },
+      {
+       "id": "d.13",
+       "en": "The child can work.",
+       "lv": "Barnet kan arbejde."
+      },
+      {
+       "id": "d.14",
+       "en": "We can work.",
+       "lv": "Vi kan arbejde."
+      },
+      {
+       "id": "d.15",
+       "en": "You can work.",
+       "lv": "I kan arbejde."
+      },
+      {
+       "id": "d.16",
+       "en": "They can work.",
+       "lv": "De kan arbejde."
+      },
+      {
+       "id": "d.17",
+       "en": "Oscar, stay healthy!",
+       "lv": "Oscar, hold dig rask!"
+      },
+      {
+       "id": "d.18",
+       "en": "Oscar and Frank, stay healthy!",
+       "lv": "Oscar og Frank, hold jer raske!"
+      },
+      {
+       "id": "d.19",
+       "en": "Mrs Miller, stay healthy!",
+       "lv": "Fru Miller, hold Dem rask!"
+      },
+      {
+       "id": "d.20",
+       "en": "I am a boy.",
+       "lv": "Jeg er en dreng."
+      },
+      {
+       "id": "d.21",
+       "en": "You are a girl.",
+       "lv": "Du er en pige."
+      },
+      {
+       "id": "d.22",
+       "en": "He is a pupil.",
+       "lv": "Han er elev."
+      },
+      {
+       "id": "d.23",
+       "en": "She is a pupil.",
+       "lv": "Hun er elev."
+      },
+      {
+       "id": "d.24",
+       "en": "What is the teacher? The teacher is a man.",
+       "lv": "Hvad er læreren? Læreren er en mand."
+      },
+      {
+       "id": "d.25",
+       "en": "Who is a man? The teacher is a man.",
+       "lv": "Hvem er en mand? Læreren er en mand."
+      },
+      {
+       "id": "d.26",
+       "en": "What is the teacher? The teacher is a woman.",
+       "lv": "Hvad er læreren? Læreren er en kvinde."
+      },
+      {
+       "id": "d.27",
+       "en": "Who is a woman? The teacher is a woman.",
+       "lv": "Hvem er en kvinde? Læreren er en kvinde."
+      },
+      {
+       "id": "d.28",
+       "en": "Who is healthy? I am healthy. We are healthy.",
+       "lv": "Hvem er rask? Jeg er rask. Vi er raske."
+      },
+      {
+       "id": "d.29",
+       "en": "Is Grandfather healthy? No, Grandfather is ill. He cannot work.",
+       "lv": "Er bedstefar rask? Nej, bedstefar er syg. Han kan ikke arbejde."
+      },
+      {
+       "id": "d.30",
+       "en": "Grandmother is healthy. She can work.",
+       "lv": "Bedstemor er rask. Hun kan arbejde."
+      },
+      {
+       "id": "d.31",
+       "en": "Jack and Frank, are you healthy? Yes, we are healthy. We can study hard.",
+       "lv": "Jack og Frank, er I raske? Ja, vi er raske. Vi kan studere flittigt."
+      },
+      {
+       "id": "d.32",
+       "en": "All the children are healthy. They can study hard.",
+       "lv": "Alle børnene er raske. De kan studere flittigt."
+      },
+      {
+       "id": "d.33",
+       "en": "Adam, how old are you? I am ten years old.",
+       "lv": "Adam, hvor gammel er du? Jeg er ti år gammel."
+      },
+      {
+       "id": "d.34",
+       "en": "How old is Anna? Anna is eight years old.",
+       "lv": "Hvor gammel er Anna? Anna er otte år gammel."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Ord",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "healthy",
+       "lv": "rask",
+       "ipa": "HELthi"
+      },
+      {
+       "id": "v.2",
+       "en": "I am healthy",
+       "lv": "jeg er rask",
+       "ipa": "aj æm HELthi"
+      },
+      {
+       "id": "v.3",
+       "en": "you are",
+       "lv": "du er",
+       "ipa": "ju: a:"
+      },
+      {
+       "id": "v.4",
+       "en": "we are",
+       "lv": "vi er",
+       "ipa": "wi: a:"
+      },
+      {
+       "id": "v.5",
+       "en": "you are",
+       "lv": "I er",
+       "ipa": "ju: a:"
+      },
+      {
+       "id": "v.6",
+       "en": "can",
+       "lv": "kunne",
+       "ipa": "kæn"
+      },
+      {
+       "id": "v.7",
+       "en": "I can",
+       "lv": "jeg kan",
+       "ipa": "aj kæn"
+      },
+      {
+       "id": "v.8",
+       "en": "you can",
+       "lv": "du kan",
+       "ipa": "ju: kæn"
+      },
+      {
+       "id": "v.9",
+       "en": "he can",
+       "lv": "han kan",
+       "ipa": "hi: kæn"
+      },
+      {
+       "id": "v.10",
+       "en": "we can",
+       "lv": "vi kan",
+       "ipa": "wi: kæn"
+      },
+      {
+       "id": "v.11",
+       "en": "you can",
+       "lv": "I kan",
+       "ipa": "ju: kæn"
+      },
+      {
+       "id": "v.12",
+       "en": "they can",
+       "lv": "de kan",
+       "ipa": "dhæi kæn"
+      },
+      {
+       "id": "v.12a",
+       "en": "he cannot",
+       "lv": "han kan ikke",
+       "ipa": "hi: KÆnåt"
+      },
+      {
+       "id": "v.13",
+       "en": "stay healthy!",
+       "lv": "hold dig rask!",
+       "ipa": "stæi HELthi"
+      },
+      {
+       "id": "v.14",
+       "en": "stay healthy!",
+       "lv": "hold jer raske!",
+       "ipa": "stæi HELthi"
+      },
+      {
+       "id": "v.15",
+       "en": "stay healthy!",
+       "lv": "hold Dem rask! (høfligt)",
+       "ipa": "stæi HELthi"
+      },
+      {
+       "id": "v.16",
+       "en": "the boy",
+       "lv": "dreng",
+       "ipa": "dhe båj"
+      },
+      {
+       "id": "v.17",
+       "en": "the man",
+       "lv": "mand",
+       "ipa": "dhe mæn"
+      },
+      {
+       "id": "v.18",
+       "en": "the woman",
+       "lv": "kvinde",
+       "ipa": "dhe WUmen"
+      },
+      {
+       "id": "v.19",
+       "en": "the grandfather",
+       "lv": "bedstefar",
+       "ipa": "dhe GRÆNfa:dha"
+      },
+      {
+       "id": "v.20",
+       "en": "the grandmother",
+       "lv": "bedstemor",
+       "ipa": "dhe GRÆNmadha"
+      },
+      {
+       "id": "v.20a",
+       "lv": "Når *Grandfather* eller *Grandmother* bruges som navn på en i ens egen familie, er der ikke noget kendeord, og ordet skrives med stort: *Grandfather is old.* — Bedstefar er gammel."
+      },
+      {
+       "id": "v.21",
+       "en": "ill",
+       "lv": "syg",
+       "ipa": "il"
+      },
+      {
+       "id": "v.22",
+       "en": "hard-working",
+       "lv": "flittig",
+       "ipa": "ha:d WØ:king"
+      },
+      {
+       "id": "v.23",
+       "en": "hard",
+       "lv": "flittigt",
+       "ipa": "ha:d"
+      },
+      {
+       "id": "v.24",
+       "en": "study",
+       "lv": "studere, læse lektier",
+       "ipa": "STAdi"
+      },
+      {
+       "id": "v.25",
+       "en": "old",
+       "lv": "gammel",
+       "ipa": "åuld"
+      },
+      {
+       "id": "v.26",
+       "en": "the year",
+       "lv": "år",
+       "ipa": "dhe jia"
+      },
+      {
+       "id": "v.27",
+       "en": "the years",
+       "lv": "år",
+       "ipa": "dhe jiaz"
+      },
+      {
+       "id": "v.28",
+       "en": "how old are you?",
+       "lv": "hvor gammel er du?",
+       "ipa": "hau åuld a: ju:"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Udtale",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Midt i en sætning udtales *can* svagt, næsten (ken): *I can work.* Nægtelsen *can't* udtales tydeligt og langt: (ka:nt)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Bogstaverne th har to lyde: en ustemt i ordet *healthy* (HELthi) og en stemt i ordet *grandfather* (GRÆNfa:dha). I begge tilfælde er tungespidsen ved fortænderne i overmunden."
+      },
+      {
+       "id": "i.3",
+       "lv": "I ordet *woman* udtales bogstavet o som et kort u: (WUmen). Flertal er *women* (WImin) — kvinder."
+      },
+      {
+       "id": "i.4",
+       "lv": "Bogstavet y sidst i længere ord udtales som regel som i: *healthy* (HELthi), *study* (STAdi), *very* (VEri)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatik",
+   "groups": [
+    {
+     "title": "*be* — være",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Det danske »være« svarer til verbet *be*. Det bruges overalt: om hvad nogen er, hvordan nogen er, og hvor nogen er. *be* bøjes uregelmæssigt, så formerne skal læres godt. Verbet må ikke udelades: *He is ill.* — Han er syg."
+      }
+     ]
+    },
+    {
+     "title": "*be* — nutid",
+     "id": "g-ser",
+     "items": [
+      {
+       "id": "g2.1",
+       "en": "I am",
+       "lv": "jeg er"
+      },
+      {
+       "id": "g2.2",
+       "en": "you are",
+       "lv": "du er"
+      },
+      {
+       "id": "g2.3",
+       "en": "he / she is",
+       "lv": "han / hun er"
+      },
+      {
+       "id": "g2.4",
+       "en": "we are",
+       "lv": "vi er"
+      },
+      {
+       "id": "g2.5",
+       "en": "you are",
+       "lv": "I er"
+      },
+      {
+       "id": "g2.6",
+       "en": "they are",
+       "lv": "de er"
+      }
+     ]
+    },
+    {
+     "title": "*be* — nægtelse",
+     "id": "g-estar",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Efter *am*, *is* eller *are* sætter man *not*. I parentesen står den korte form, som bruges i samtale."
+      },
+      {
+       "id": "g3.2",
+       "en": "I am not (I'm not)",
+       "lv": "jeg er ikke"
+      },
+      {
+       "id": "g3.3",
+       "en": "you are not (you aren't)",
+       "lv": "du er ikke"
+      },
+      {
+       "id": "g3.4",
+       "en": "he / she is not (he / she isn't)",
+       "lv": "han / hun er ikke"
+      },
+      {
+       "id": "g3.5",
+       "en": "we are not (we aren't)",
+       "lv": "vi er ikke"
+      },
+      {
+       "id": "g3.6",
+       "en": "you are not (you aren't)",
+       "lv": "I er ikke"
+      },
+      {
+       "id": "g3.7",
+       "en": "they are not (they aren't)",
+       "lv": "de er ikke"
+      }
+     ]
+    },
+    {
+     "title": "*be* — bydeform",
+     "id": "g-imp",
+     "items": [
+      {
+       "id": "g4.1",
+       "en": "Be good!",
+       "lv": "Vær artig! Vær artige!"
+      },
+      {
+       "id": "g4.2",
+       "lv": "Til ønsket »hold dig rask!« passer det engelske verbum *stay* (blive, forblive) godt: *Stay healthy!*"
+      }
+     ]
+    },
+    {
+     "title": "*can* — kunne",
+     "id": "g-poder",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "*can* er ens for alle personer: efter *he* og *she* er der ikke noget -s. Efter *can* sætter man verbets grundform uden *to*."
+      },
+      {
+       "id": "g5.2",
+       "en": "I can",
+       "lv": "jeg kan"
+      },
+      {
+       "id": "g5.3",
+       "en": "you can",
+       "lv": "du kan"
+      },
+      {
+       "id": "g5.4",
+       "en": "he / she can",
+       "lv": "han / hun kan"
+      },
+      {
+       "id": "g5.5",
+       "en": "we can",
+       "lv": "vi kan"
+      },
+      {
+       "id": "g5.6",
+       "en": "you can",
+       "lv": "I kan"
+      },
+      {
+       "id": "g5.7",
+       "en": "they can",
+       "lv": "de kan"
+      },
+      {
+       "id": "g5.8",
+       "lv": "Nægtelsen er *cannot* (skrives i ét ord), i samtale *can't*. I spørgsmål sætter man *can* foran personen, og *do* er ikke nødvendigt."
+      },
+      {
+       "id": "g5.9",
+       "en": "He cannot work. Can he work?",
+       "lv": "Han kan ikke arbejde. Kan han arbejde?"
+      }
+     ]
+    },
+    {
+     "title": "Alder",
+     "id": "g-age",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Ligesom man på dansk siger »jeg er ti år«, bruger man på engelsk *be* om alder, ikke *have*: *I am ten years old.* Kort kan man også sige *I am ten.*"
+      },
+      {
+       "id": "g6.2",
+       "en": "How old are you?",
+       "lv": "Hvor gammel er du?"
+      },
+      {
+       "id": "g6.3",
+       "en": "He is one year old.",
+       "lv": "Han er ét år gammel."
+      }
+     ]
+    },
+    {
+     "title": "Erhverv med *a* eller *an*",
+     "id": "g-jobs",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Når man siger, hvilket erhverv et menneske har, skal der på engelsk stå *a* eller *an* foran ordet i ental. På dansk er der ikke noget kendeord her. I flertal er der heller ikke kendeord på engelsk."
+      },
+      {
+       "id": "g7.2",
+       "en": "He is a worker. She is a teacher.",
+       "lv": "Han er arbejder. Hun er lærer."
+      },
+      {
+       "id": "g7.3",
+       "en": "She is an engineer.",
+       "lv": "Hun er ingeniør."
+      },
+      {
+       "id": "g7.4",
+       "en": "They are bakers.",
+       "lv": "De er bagere."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Oversæt",
+   "intro": "Sig det på engelsk. Bagefter kan du se svaret på kortet.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Er du rask?",
+       "en": "Are you healthy?",
+       "also": [
+        "Are you well?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ja, jeg er rask.",
+       "en": "Yes, I am healthy.",
+       "also": [
+        "Yes, I'm healthy.",
+        "Yes, I am well.",
+        "Yes, I'm well."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Er Paul rask?",
+       "en": "Is Paul healthy?",
+       "also": [
+        "Is Paul well?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Nej, Paul er ikke rask, han er syg.",
+       "en": "No, Paul is not healthy; he is ill.",
+       "also": [
+        "No, Paul isn't healthy; he's ill.",
+        "No, Paul is not well; he is ill.",
+        "No, Paul isn't well; he's ill."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Kan han arbejde?",
+       "en": "Can he work?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Nej, han kan ikke arbejde.",
+       "en": "No, he cannot work.",
+       "also": [
+        "No, he can't work."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Er bedstefar gammel?",
+       "en": "Is Grandfather old?",
+       "also": [
+        "Is the grandfather old?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Ja, han er meget gammel.",
+       "en": "Yes, he is very old.",
+       "also": [
+        "Yes, he's very old."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Bedstefar og bedstemor er meget gamle.",
+       "en": "Grandfather and Grandmother are very old.",
+       "also": [
+        "The grandfather and the grandmother are very old."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Hvor gammel er Adam?",
+       "en": "How old is Adam?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Adam er ni år gammel.",
+       "en": "Adam is nine years old.",
+       "also": [
+        "Adam is nine."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Hvem er du?",
+       "en": "Who are you?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Jeg er en mand.",
+       "en": "I am a man.",
+       "also": [
+        "I'm a man."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Er han lærer?",
+       "en": "Is he a teacher?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Nej, han er arbejder.",
+       "en": "No, he is a worker.",
+       "also": [
+        "No, he's a worker."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Hvad er læreren?",
+       "en": "What is the teacher?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Læreren er en mand.",
+       "en": "The teacher is a man."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Hvad er læreren?",
+       "en": "What is the teacher?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Læreren er en kvinde.",
+       "en": "The teacher is a woman."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Hvem kan arbejde?",
+       "en": "Who can work?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Vi kan alle arbejde.",
+       "en": "We can all work.",
+       "also": [
+        "We all can work.",
+        "All of us can work."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

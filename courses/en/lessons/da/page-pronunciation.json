@@ -1,0 +1,663 @@
+{
+ "id": "pagePronunciation",
+ "title": "Udtale: vokaler og tryk",
+ "subtitle": "Korte og lange vokaler; diftonger; den tryksvage vokal; tryk",
+ "intro": "På engelsk kan det samme bogstav udtales forskelligt. Lær derfor hvert ord sammen med udtalen og den trykstærke stavelse.",
+ "sections": [
+  {
+   "key": "isie",
+   "title": "Korte vokaler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.0",
+       "lv": "Udtalen i parentes er omtrentlig og skrevet med danske bogstaver. Den trykstærke stavelse er skrevet med store bogstaver. Tegnet æ er et meget åbent æ, næsten som a i »mand«. z er et stemt, summende s, w er et kort u med rundede læber, og th og dh er læspelyde uden og med stemme."
+      },
+      {
+       "id": "v.1",
+       "en": "man",
+       "lv": "mand",
+       "ipa": "mæn"
+      },
+      {
+       "id": "v.2",
+       "en": "bed",
+       "lv": "seng",
+       "ipa": "bed"
+      },
+      {
+       "id": "v.3",
+       "en": "sit",
+       "lv": "sidde",
+       "ipa": "sit"
+      },
+      {
+       "id": "v.4",
+       "en": "not",
+       "lv": "ikke",
+       "ipa": "nåt"
+      },
+      {
+       "id": "v.5",
+       "en": "clock",
+       "lv": "ur",
+       "ipa": "klåk"
+      },
+      {
+       "id": "v.6",
+       "en": "but",
+       "lv": "men",
+       "ipa": "bat"
+      },
+      {
+       "id": "v.7",
+       "en": "book",
+       "lv": "bog",
+       "ipa": "buk"
+      },
+      {
+       "id": "v.8",
+       "lv": "I Storbritannien har ordene *not* og *clock* et kort, åbent å."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "garie",
+   "title": "Lange vokaler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "g.0",
+       "lv": "Lange vokaler skriver vi med et kolon: a:, ø:, i:, å:, u:."
+      },
+      {
+       "id": "g.1",
+       "en": "see",
+       "lv": "se",
+       "ipa": "si:"
+      },
+      {
+       "id": "g.2",
+       "en": "blue",
+       "lv": "blå",
+       "ipa": "blu:"
+      },
+      {
+       "id": "g.3",
+       "en": "car",
+       "lv": "bil",
+       "ipa": "ka:"
+      },
+      {
+       "id": "g.4",
+       "en": "door",
+       "lv": "dør",
+       "ipa": "då:"
+      },
+      {
+       "id": "g.5",
+       "en": "girl",
+       "lv": "pige",
+       "ipa": "gø:l"
+      },
+      {
+       "id": "g.6",
+       "en": "word",
+       "lv": "ord",
+       "ipa": "wø:d"
+      },
+      {
+       "id": "g.7",
+       "lv": "I Storbritannien udtales r ikke i disse ord, det gør kun vokalen længere. Lyden ø: i ordene *girl* og *word* er ikke helt det danske ø: tungen ligger midt i munden, og læberne er ikke rundede."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pari",
+   "title": "Lyden ændrer betydningen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Disse ord adskiller sig kun ved vokalen, så udtal dem omhyggeligt."
+      },
+      {
+       "id": "p.1",
+       "en": "ship — sheep",
+       "lv": "skib — får",
+       "ipa": "ship — shi:p"
+      },
+      {
+       "id": "p.2",
+       "en": "live — leave",
+       "lv": "bo, leve — tage af sted",
+       "ipa": "liv — li:v"
+      },
+      {
+       "id": "p.3",
+       "en": "full — fool",
+       "lv": "fuld — fjols",
+       "ipa": "ful — fu:l"
+      },
+      {
+       "id": "p.4",
+       "en": "man — men",
+       "lv": "mand — mænd",
+       "ipa": "mæn — men"
+      },
+      {
+       "id": "p.5",
+       "en": "cat — cut",
+       "lv": "kat — skære",
+       "ipa": "kæt — kat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "divskani",
+   "title": "Diftonger",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "w.1",
+       "en": "say",
+       "lv": "sige",
+       "ipa": "sæi"
+      },
+      {
+       "id": "w.2",
+       "en": "name",
+       "lv": "ord",
+       "ipa": "næim"
+      },
+      {
+       "id": "w.3",
+       "en": "my",
+       "lv": "min, mit, mine",
+       "ipa": "maj"
+      },
+      {
+       "id": "w.4",
+       "en": "go",
+       "lv": "gå",
+       "ipa": "gåu"
+      },
+      {
+       "id": "w.5",
+       "en": "now",
+       "lv": "nu",
+       "ipa": "nau"
+      },
+      {
+       "id": "w.6",
+       "en": "boy",
+       "lv": "dreng",
+       "ipa": "båj"
+      },
+      {
+       "id": "w.7",
+       "en": "here",
+       "lv": "her",
+       "ipa": "hia"
+      },
+      {
+       "id": "w.8",
+       "en": "chair",
+       "lv": "stol",
+       "ipa": "tjæa"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "neuzsverts",
+   "title": "Den tryksvage vokal",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "x.0",
+       "lv": "I en tryksvag stavelse er vokalen ofte meget kort og utydelig, uanset hvilket bogstav der står. I parentesen skriver vi den som e eller a."
+      },
+      {
+       "id": "x.1",
+       "en": "about",
+       "lv": "om; omkring",
+       "ipa": "eBAUT"
+      },
+      {
+       "id": "x.2",
+       "en": "teacher",
+       "lv": "lærer (mand eller kvinde)",
+       "ipa": "TI:tja"
+      },
+      {
+       "id": "x.3",
+       "en": "banana",
+       "lv": "banan",
+       "ipa": "beNA:na"
+      },
+      {
+       "id": "x.4",
+       "en": "lemon",
+       "lv": "citron",
+       "ipa": "LEmen"
+      },
+      {
+       "id": "x.5",
+       "en": "a cup of tea",
+       "lv": "en kop te",
+       "ipa": "e kap ev ti:"
+      },
+      {
+       "id": "x.6",
+       "lv": "Også de små ord *a*, *the*, *of*, *to*, *and* udtales som regel kort og svagt i en sætning."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "e",
+   "title": "Stumt e sidst i et ord",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e.0",
+       "lv": "Bogstavet e sidst i et ord udtales som regel ikke. Vokalen foran det lyder ofte som bogstavets navn i alfabetet."
+      },
+      {
+       "id": "e.1",
+       "en": "hat — hate",
+       "lv": "hat — hade",
+       "ipa": "hæt — hæit"
+      },
+      {
+       "id": "e.2",
+       "en": "win — wine",
+       "lv": "vinde — vin",
+       "ipa": "win — wajn"
+      },
+      {
+       "id": "e.3",
+       "en": "not — note",
+       "lv": "ikke — note",
+       "ipa": "nåt — nåut"
+      },
+      {
+       "id": "e.4",
+       "en": "cut — cute",
+       "lv": "skære — sød, nuttet",
+       "ipa": "kat — kju:t"
+      },
+      {
+       "id": "e.5",
+       "lv": "Der er undtagelser: *come* (kam), *have* (hæv), *give* (giv), *love* (lav)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "burti",
+   "title": "De hyppigste bogstavforbindelser",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "b.1",
+       "en": "tree, read",
+       "lv": "træ, læse — ee, ea",
+       "ipa": "tri:, ri:d"
+      },
+      {
+       "id": "b.2",
+       "en": "school, book",
+       "lv": "skole, bog — oo er langt eller kort",
+       "ipa": "sku:l, buk"
+      },
+      {
+       "id": "b.3",
+       "en": "rain, day",
+       "lv": "regn, dag — ai, ay",
+       "ipa": "ræin, dæi"
+      },
+      {
+       "id": "b.4",
+       "en": "night, light",
+       "lv": "nat, lys — igh",
+       "ipa": "najt, lajt"
+      },
+      {
+       "id": "b.5",
+       "en": "house, brown",
+       "lv": "hus, brun — ou, ow",
+       "ipa": "haus, braun"
+      },
+      {
+       "id": "b.6",
+       "en": "snow, boat",
+       "lv": "sne, båd — ow, oa",
+       "ipa": "snåu, båut"
+      },
+      {
+       "id": "b.7",
+       "en": "draw, autumn",
+       "lv": "tegne, efterår — aw, au",
+       "ipa": "drå:, Å:tem"
+      },
+      {
+       "id": "b.8",
+       "en": "bird, nurse",
+       "lv": "fugl, sygeplejerske — ir, ur",
+       "ipa": "bø:d, nø:s"
+      },
+      {
+       "id": "b.9",
+       "lv": "Også her er der undtagelser: *bread* (bred) — brød, *friend* (frend) — ven."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "a",
+   "title": "Bogstavet a i ordene *ask*, *bath*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.0",
+       "lv": "I flere almindelige ord siger man et langt a (a:) i Storbritannien, men et åbent æ i USA."
+      },
+      {
+       "id": "a.1",
+       "en": "ask",
+       "lv": "spørge",
+       "ipa": "a:sk"
+      },
+      {
+       "id": "a.2",
+       "en": "bath",
+       "lv": "badekar",
+       "ipa": "ba:th"
+      },
+      {
+       "id": "a.3",
+       "en": "class",
+       "lv": "klasse",
+       "ipa": "kla:s"
+      },
+      {
+       "id": "a.4",
+       "en": "dance",
+       "lv": "danse",
+       "ipa": "da:ns"
+      },
+      {
+       "id": "a.5",
+       "en": "half",
+       "lv": "halvdel",
+       "ipa": "ha:f"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "uzsvars",
+   "title": "Hvor ligger trykket?",
+   "groups": [
+    {
+     "title": "1. Navneord og tillægsord med to stavelser",
+     "items": [
+      {
+       "id": "u1.0",
+       "lv": "Trykket ligger som regel på første stavelse, ligesom i mange danske ord."
+      },
+      {
+       "id": "u1.1",
+       "en": "table",
+       "lv": "bord",
+       "ipa": "TÆIbl"
+      },
+      {
+       "id": "u1.2",
+       "en": "garden",
+       "lv": "have",
+       "ipa": "GA:den"
+      },
+      {
+       "id": "u1.3",
+       "en": "happy",
+       "lv": "lykkelig",
+       "ipa": "HÆpi"
+      }
+     ]
+    },
+    {
+     "title": "2. Verber med to stavelser",
+     "items": [
+      {
+       "id": "u2.0",
+       "lv": "Trykket ligger ofte på anden stavelse, men ikke altid: *answer* og *listen* har det på første stavelse."
+      },
+      {
+       "id": "u2.1",
+       "en": "begin",
+       "lv": "begynde",
+       "ipa": "biGIN"
+      },
+      {
+       "id": "u2.2",
+       "en": "forget",
+       "lv": "glemme",
+       "ipa": "feGET"
+      },
+      {
+       "id": "u2.3",
+       "en": "repeat",
+       "lv": "gentage",
+       "ipa": "riPI:T"
+      }
+     ]
+    },
+    {
+     "title": "3. Ord med -tion og -ic",
+     "items": [
+      {
+       "id": "u3.0",
+       "lv": "Trykket ligger næsten altid lige foran denne endelse."
+      },
+      {
+       "id": "u3.1",
+       "en": "station",
+       "lv": "station",
+       "ipa": "STÆIshn"
+      },
+      {
+       "id": "u3.2",
+       "en": "information",
+       "lv": "information",
+       "ipa": "infeMÆIshn"
+      },
+      {
+       "id": "u3.3",
+       "en": "music",
+       "lv": "musik",
+       "ipa": "MJU:zik"
+      }
+     ]
+    },
+    {
+     "title": "4. Sammensatte ord",
+     "items": [
+      {
+       "id": "u4.0",
+       "lv": "I navneord, der er sat sammen af to ord, ligger trykket som regel på første del."
+      },
+      {
+       "id": "u4.1",
+       "en": "bedroom",
+       "lv": "soveværelse",
+       "ipa": "BEDru:m"
+      },
+      {
+       "id": "u4.2",
+       "en": "homework",
+       "lv": "lektier",
+       "ipa": "HÅUMwø:k"
+      }
+     ]
+    },
+    {
+     "title": "5. Trykket ændrer betydningen",
+     "items": [
+      {
+       "id": "u5.1",
+       "en": "a present — to present",
+       "lv": "gave — præsentere, overrække",
+       "ipa": "e PREznt — tu priZENT"
+      },
+      {
+       "id": "u5.2",
+       "en": "a record — to record",
+       "lv": "rekord; optagelse — optage",
+       "ipa": "e REkå:d — tu riKÅ:D"
+      },
+      {
+       "id": "u5.3",
+       "en": "thirteen — thirty",
+       "lv": "tretten — tredive",
+       "ipa": "thø:TI:N — THØ:ti"
+      },
+      {
+       "id": "u5.4",
+       "lv": "På engelsk skriver man ikke tryktegn, og reglerne har undtagelser. Lær trykket sammen med ordet."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gbusa",
+   "title": "I Storbritannien og USA",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "z.0",
+       "lv": "De vigtigste forskelle mellem britisk og amerikansk udtale. Begge er rigtige, men vælg én af dem."
+      },
+      {
+       "id": "z.1",
+       "en": "door",
+       "lv": "dør: i Storbritannien (då:), i USA (då:r)"
+      },
+      {
+       "id": "z.2",
+       "en": "not",
+       "lv": "ikke: i Storbritannien (nåt), i USA (na:t)"
+      },
+      {
+       "id": "z.3",
+       "en": "ask",
+       "lv": "spørge: i Storbritannien (a:sk), i USA (æsk)"
+      },
+      {
+       "id": "z.4",
+       "en": "new",
+       "lv": "ny: i Storbritannien (nju:), i USA (nu:)"
+      },
+      {
+       "id": "z.5",
+       "en": "water",
+       "lv": "vand: i Storbritannien (WÅ:ta), i USA (WÅ:der)"
+      },
+      {
+       "id": "z.6",
+       "en": "tomato",
+       "lv": "tomat: i Storbritannien (teMA:tåu), i USA (teMÆIdåu)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "lekcijas",
+   "title": "Bemærkninger om udtalen i lektion 1 og 2",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "l.1",
+       "lv": "*come* (kam): bogstavet o lyder her som et kort a, og det sidste e udtales ikke."
+      },
+      {
+       "id": "l.2",
+       "lv": "*go* (gåu), men *do* (du:): ét bogstav, to lyde."
+      },
+      {
+       "id": "l.3",
+       "lv": "*goes* (gåuz), men *does* (daz)."
+      },
+      {
+       "id": "l.4",
+       "lv": "*work* (wø:k): or efter w lyder ofte som et langt ø (ø:)."
+      },
+      {
+       "id": "l.5",
+       "lv": "*ask* (a:sk) og *answer* (A:Nsa): langt a (a:). Bogstavet w i ordet *answer* udtales ikke."
+      },
+      {
+       "id": "l.6",
+       "lv": "*draw* (drå:): aw lyder som et langt å (å:)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kopsavilkums",
+   "title": "Oversigt",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s.1",
+       "lv": "Vokalens længde og lyd ændrer betydningen: *ship* — *sheep*, *man* — *men*."
+      },
+      {
+       "id": "s.2",
+       "lv": "En tryksvag vokal udtales kort og utydeligt: *about*, *teacher*."
+      },
+      {
+       "id": "s.3",
+       "lv": "Et stumt e til sidst ændrer den foregående vokal: *hat* — *hate*."
+      },
+      {
+       "id": "s.4",
+       "lv": "I navneord ligger trykket oftest i begyndelsen, i verber ofte på anden stavelse."
+      },
+      {
+       "id": "s.5",
+       "lv": "I Storbritannien udtales r ikke efter en vokal, medmindre der følger en ny vokal: *car* (ka:), *door* (då:)."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

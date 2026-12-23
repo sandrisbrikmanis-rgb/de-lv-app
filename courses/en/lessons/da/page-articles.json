@@ -1,0 +1,416 @@
+{
+ "id": "pageArticles",
+ "title": "Kendeord",
+ "subtitle": "the, a, an og uden kendeord",
+ "intro": "På engelsk har navneordene ikke køn, og derfor er der kun ét bestemt kendeord, *the*. Man må lære, hvornår man bruger *the*, hvornår *a* eller *an*, og hvornår der ikke er noget kendeord.",
+ "sections": [
+  {
+   "key": "piemeri",
+   "title": "Eksempler på kendeord",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a1.1",
+       "en": "the table",
+       "lv": "bord"
+      },
+      {
+       "id": "a1.2",
+       "en": "the door",
+       "lv": "dør"
+      },
+      {
+       "id": "a1.3",
+       "en": "the knife",
+       "lv": "kniv"
+      },
+      {
+       "id": "a1.4",
+       "en": "the girl",
+       "lv": "pige"
+      }
+     ]
+    },
+    {
+     "title": "Kendeordenes former",
+     "items": [
+      {
+       "id": "a2.0",
+       "lv": "*the* er ens for alle navneord, i ental og flertal. *a* og *an* bruges kun i ental."
+      },
+      {
+       "id": "a2.1",
+       "en": "the book — the books",
+       "lv": "bogen — bøgerne"
+      },
+      {
+       "id": "a2.2",
+       "en": "the house — the houses",
+       "lv": "huset — husene"
+      },
+      {
+       "id": "a2.3",
+       "en": "a book — books",
+       "lv": "en bog — bøger"
+      },
+      {
+       "id": "a2.4",
+       "en": "a house — some houses",
+       "lv": "et hus — nogle huse"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "a",
+   "title": "Ofte A eller AN",
+   "intro": "*a* og *an* betyder »en, et«. De bruges, når man nævner en ting eller et menneske for første gang, eller når det ikke er vigtigt, præcis hvem eller hvad det er.",
+   "groups": [
+    {
+     "title": "Regler",
+     "items": [
+      {
+       "id": "b1.1",
+       "en": "a book, a dog",
+       "lv": "foran en konsonant: *a*"
+      },
+      {
+       "id": "b1.2",
+       "en": "an apple, an egg",
+       "lv": "foran en vokal: *an*"
+      },
+      {
+       "id": "b1.3",
+       "en": "an hour",
+       "lv": "*an*, fordi bogstavet h ikke udtales her"
+      },
+      {
+       "id": "b1.4",
+       "en": "a university",
+       "lv": "*a*, fordi ordet begynder med lyden j"
+      },
+      {
+       "id": "b1.5",
+       "en": "She is a teacher.",
+       "lv": "Hun er lærer. Foran et erhverv skal der på engelsk stå *a* eller *an*."
+      },
+      {
+       "id": "b1.6",
+       "en": "twice a week",
+       "lv": "to gange om ugen"
+      }
+     ]
+    },
+    {
+     "title": "Eksempler",
+     "items": [
+      {
+       "id": "b2.1",
+       "en": "a man",
+       "lv": "mand"
+      },
+      {
+       "id": "b2.2",
+       "en": "a woman",
+       "lv": "kvinde"
+      },
+      {
+       "id": "b2.3",
+       "en": "a child",
+       "lv": "barn"
+      },
+      {
+       "id": "b2.4",
+       "en": "an animal",
+       "lv": "et dyr"
+      },
+      {
+       "id": "b2.5",
+       "en": "an old house",
+       "lv": "et gammelt hus"
+      },
+      {
+       "id": "b2.6",
+       "en": "a computer",
+       "lv": "en computer"
+      },
+      {
+       "id": "b2.7",
+       "en": "an answer",
+       "lv": "et svar"
+      },
+      {
+       "id": "b2.8",
+       "en": "a journey",
+       "lv": "en rejse"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "the",
+   "title": "Ofte THE",
+   "intro": "*the* bruges, når begge, der taler, ved, hvad det handler om.",
+   "groups": [
+    {
+     "title": "Regler",
+     "items": [
+      {
+       "id": "c1.1",
+       "en": "There is a book here. The book is thick.",
+       "lv": "Her ligger en bog. Bogen er tyk. Første gang *a*, derefter *the*."
+      },
+      {
+       "id": "c1.2",
+       "en": "Close the door!",
+       "lv": "Luk døren! Det er klart, hvilken dør det er."
+      },
+      {
+       "id": "c1.3",
+       "en": "the sun, the moon",
+       "lv": "solen, månen — der findes kun én"
+      },
+      {
+       "id": "c1.4",
+       "en": "the first day",
+       "lv": "den første dag — foran ordenstal"
+      },
+      {
+       "id": "c1.5",
+       "en": "the oldest house",
+       "lv": "det ældste hus — foran højeste grad"
+      },
+      {
+       "id": "c1.6",
+       "en": "the Thames, the Alps",
+       "lv": "Themsen, Alperne — floder og bjergkæder"
+      },
+      {
+       "id": "c1.7",
+       "en": "the piano",
+       "lv": "klaveret: *She plays the piano.* — Hun spiller klaver."
+      },
+      {
+       "id": "c1.8",
+       "en": "the United Kingdom, the USA",
+       "lv": "Det Forenede Kongerige, USA"
+      }
+     ]
+    },
+    {
+     "title": "Eksempler",
+     "items": [
+      {
+       "id": "c2.1",
+       "en": "the father",
+       "lv": "far"
+      },
+      {
+       "id": "c2.2",
+       "en": "the mother",
+       "lv": "mor"
+      },
+      {
+       "id": "c2.3",
+       "en": "the city",
+       "lv": "by"
+      },
+      {
+       "id": "c2.4",
+       "en": "the song",
+       "lv": "sang"
+      },
+      {
+       "id": "c2.5",
+       "en": "the weather",
+       "lv": "vejret"
+      },
+      {
+       "id": "c2.6",
+       "en": "the window",
+       "lv": "vindue"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "bez",
+   "title": "Uden kendeord",
+   "intro": "Nogle gange står der slet ikke noget kendeord foran navneordet.",
+   "groups": [
+    {
+     "title": "Regler",
+     "items": [
+      {
+       "id": "d1.1",
+       "en": "I like books.",
+       "lv": "Jeg kan lide bøger. Flertal, der er tale om bøger i almindelighed."
+      },
+      {
+       "id": "d1.2",
+       "en": "I like milk.",
+       "lv": "Jeg kan lide mælk. Stoffer kan man ikke tælle, og derfor er der ikke noget *a*."
+      },
+      {
+       "id": "d1.3",
+       "en": "Anna, London, Latvia",
+       "lv": "navne på mennesker, byer og de fleste lande"
+      },
+      {
+       "id": "d1.4",
+       "en": "on Monday, in August",
+       "lv": "på mandag, i august"
+      },
+      {
+       "id": "d1.5",
+       "en": "at home, by bus",
+       "lv": "hjemme, med bus"
+      },
+      {
+       "id": "d1.6",
+       "en": "go to school, go to bed",
+       "lv": "gå i skole, gå i seng"
+      },
+      {
+       "id": "d1.7",
+       "en": "my book, Anna's book",
+       "lv": "min bog, Annas bog. Efter *my*, *your* og et ord med *'s* er der ikke noget kendeord."
+      }
+     ]
+    },
+    {
+     "title": "Eksempler",
+     "items": [
+      {
+       "id": "d2.1",
+       "en": "parents",
+       "lv": "forældre (far og mor)"
+      },
+      {
+       "id": "d2.2",
+       "en": "children",
+       "lv": "børn"
+      },
+      {
+       "id": "d2.3",
+       "en": "water",
+       "lv": "vand"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Hvordan udtales kendeordene?",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e1.1",
+       "en": "the book",
+       "lv": "bog",
+       "ipa": "dhe buk"
+      },
+      {
+       "id": "e1.2",
+       "en": "the apple",
+       "lv": "æble",
+       "ipa": "dhi: æpl"
+      },
+      {
+       "id": "e1.3",
+       "lv": "Foran en vokal udtales *the* (dhi:), foran en konsonant — (dhe). Ved lyden dh sættes tungespidsen mod fortænderne i overmunden."
+      },
+      {
+       "id": "e1.4",
+       "en": "a book",
+       "lv": "bog",
+       "ipa": "e buk"
+      },
+      {
+       "id": "e1.5",
+       "en": "an apple",
+       "lv": "æble",
+       "ipa": "en æpl"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "iznemumi",
+   "title": "Vigtige undtagelser / læres samlet",
+   "intro": "Disse udtryk læres bedst sammen med kendeordet eller uden det.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "f1.1",
+       "en": "in the morning",
+       "lv": "om morgenen"
+      },
+      {
+       "id": "f1.2",
+       "en": "in the evening",
+       "lv": "om aftenen"
+      },
+      {
+       "id": "f1.3",
+       "en": "at night",
+       "lv": "om natten"
+      },
+      {
+       "id": "f1.4",
+       "en": "have breakfast",
+       "lv": "spise morgenmad"
+      },
+      {
+       "id": "f1.5",
+       "en": "have a cold",
+       "lv": "være forkølet"
+      },
+      {
+       "id": "f1.6",
+       "en": "go to the cinema",
+       "lv": "gå i biografen"
+      },
+      {
+       "id": "f1.7",
+       "en": "go to work",
+       "lv": "gå på arbejde"
+      },
+      {
+       "id": "f1.8",
+       "en": "listen to the radio",
+       "lv": "høre radio"
+      },
+      {
+       "id": "f1.9",
+       "en": "watch television",
+       "lv": "se fjernsyn"
+      },
+      {
+       "id": "f1.10",
+       "en": "in hospital",
+       "lv": "på hospitalet (som patient)"
+      },
+      {
+       "id": "f1.11",
+       "en": "What a day!",
+       "lv": "Sikke en dag!"
+      },
+      {
+       "id": "f1.12",
+       "lv": "Man behøver ikke at lære navneordenes køn. Om mennesker siger man *he* eller *she*, om ting — *it*."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

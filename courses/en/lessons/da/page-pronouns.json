@@ -1,0 +1,393 @@
+{
+ "id": "pagePronouns",
+ "title": "Stedord",
+ "subtitle": "I, you, he …; me, you, him …; my, your, his …",
+ "intro": "Stedordenes former: hvem? (grundled), hvem? og til hvem? (genstandsled og hensynsled), formen efter et forholdsord og ejerskab.",
+ "sections": [
+  {
+   "key": "kas",
+   "title": "Hvem? — grundled",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.1",
+       "en": "I",
+       "lv": "jeg",
+       "ipa": "aj"
+      },
+      {
+       "id": "n.2",
+       "en": "you",
+       "lv": "du",
+       "ipa": "ju:"
+      },
+      {
+       "id": "n.3",
+       "en": "he",
+       "lv": "han",
+       "ipa": "hi:"
+      },
+      {
+       "id": "n.4",
+       "en": "she",
+       "lv": "hun",
+       "ipa": "shi:"
+      },
+      {
+       "id": "n.5",
+       "en": "it",
+       "lv": "den, det (en ting, et dyr)",
+       "ipa": "it"
+      },
+      {
+       "id": "n.6",
+       "en": "we",
+       "lv": "vi",
+       "ipa": "wi:"
+      },
+      {
+       "id": "n.7",
+       "en": "you",
+       "lv": "I; De (høfligt)",
+       "ipa": "ju:"
+      },
+      {
+       "id": "n.8",
+       "en": "they",
+       "lv": "de",
+       "ipa": "dhæi"
+      },
+      {
+       "id": "n.9",
+       "lv": "*you* betyder både »du«, »I« og det høflige »De«. Betydningen fremgår af situationen."
+      },
+      {
+       "id": "n.10",
+       "lv": "*they* bruges om mænd, kvinder og ting, ligesom »de« på dansk."
+      },
+      {
+       "id": "n.11",
+       "lv": "Om ting siger man *it*, ikke *he* eller *she*: *The table is low. It is brown.* — Bordet er lavt. Det er brunt."
+      },
+      {
+       "id": "n.12",
+       "lv": "*I* skrives altid med stort bogstav, men *you* midt i en sætning — med lille bogstav, også i høflig tiltale."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ko",
+   "title": "Hvem? Hvad? — genstandsled",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.1",
+       "en": "me",
+       "lv": "mig",
+       "ipa": "mi:"
+      },
+      {
+       "id": "a.2",
+       "en": "you",
+       "lv": "dig",
+       "ipa": "ju:"
+      },
+      {
+       "id": "a.3",
+       "en": "him",
+       "lv": "ham",
+       "ipa": "him"
+      },
+      {
+       "id": "a.4",
+       "en": "her",
+       "lv": "hende",
+       "ipa": "hø:"
+      },
+      {
+       "id": "a.5",
+       "en": "it",
+       "lv": "den, det (en ting, et dyr)",
+       "ipa": "it"
+      },
+      {
+       "id": "a.6",
+       "en": "us",
+       "lv": "os",
+       "ipa": "as"
+      },
+      {
+       "id": "a.7",
+       "en": "you",
+       "lv": "I; De (høfligt)",
+       "ipa": "ju:"
+      },
+      {
+       "id": "a.8",
+       "en": "them",
+       "lv": "dem",
+       "ipa": "dhem"
+      },
+      {
+       "id": "a.9",
+       "lv": "*you* og *it* ændrer sig ikke: de er ens som grundled og som genstandsled."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kam",
+   "title": "Til hvem? — hensynsled",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.0",
+       "lv": "Ligesom på dansk er formerne for genstandsled og hensynsled ens. *me* betyder »mig« i begge tilfælde."
+      },
+      {
+       "id": "d.1",
+       "en": "me",
+       "lv": "mig"
+      },
+      {
+       "id": "d.2",
+       "en": "you",
+       "lv": "dig"
+      },
+      {
+       "id": "d.3",
+       "en": "him",
+       "lv": "ham"
+      },
+      {
+       "id": "d.4",
+       "en": "her",
+       "lv": "hende"
+      },
+      {
+       "id": "d.5",
+       "en": "it",
+       "lv": "den, det (en ting, et dyr)"
+      },
+      {
+       "id": "d.6",
+       "en": "us",
+       "lv": "os"
+      },
+      {
+       "id": "d.7",
+       "en": "you",
+       "lv": "jer; Dem (høfligt)"
+      },
+      {
+       "id": "d.8",
+       "en": "them",
+       "lv": "dem"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "priev",
+   "title": "Efter et forholdsord",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Efter et forholdsord (*for*, *with*, *to*, *from* …) bruger man de samme former: *me*, *him*, *her*, *us*, *them*."
+      },
+      {
+       "id": "p.1",
+       "en": "for me",
+       "lv": "mig"
+      },
+      {
+       "id": "p.2",
+       "en": "for you",
+       "lv": "til dig, til jer, til Dem"
+      },
+      {
+       "id": "p.3",
+       "en": "for him, for her",
+       "lv": "ham, hende"
+      },
+      {
+       "id": "p.4",
+       "en": "for us",
+       "lv": "os"
+      },
+      {
+       "id": "p.5",
+       "en": "for them",
+       "lv": "dem"
+      },
+      {
+       "id": "p.6",
+       "en": "with me, with you",
+       "lv": "med mig, med dig (lektion 17)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "mans",
+   "title": "Hvis? — ejerskab",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "m.0",
+       "lv": "Disse ord står foran navneordet og ændrer sig ikke: *my book* — min bog, *my books* — mine bøger. Man bruger så ikke noget kendeord."
+      },
+      {
+       "id": "m.1",
+       "en": "my",
+       "lv": "min, mit",
+       "ipa": "maj"
+      },
+      {
+       "id": "m.2",
+       "en": "your",
+       "lv": "din, dit, dine; jeres; Deres",
+       "ipa": "jå:"
+      },
+      {
+       "id": "m.3",
+       "en": "his",
+       "lv": "hans",
+       "ipa": "hiz"
+      },
+      {
+       "id": "m.4",
+       "en": "her",
+       "lv": "hendes",
+       "ipa": "hø:"
+      },
+      {
+       "id": "m.5",
+       "en": "its",
+       "lv": "dens, dets (en tings, et dyrs)",
+       "ipa": "its"
+      },
+      {
+       "id": "m.6",
+       "en": "our",
+       "lv": "vores",
+       "ipa": "aua"
+      },
+      {
+       "id": "m.7",
+       "en": "their",
+       "lv": "deres",
+       "ipa": "dhæa"
+      },
+      {
+       "id": "m.8",
+       "lv": "*her* svarer både til »hende« og »hendes«: *I see her.* — Jeg ser hende. *I am helping her.* — Jeg hjælper hende. *her book* — hendes bog"
+      },
+      {
+       "id": "m.9",
+       "lv": "Bland dem ikke sammen: *its* — dens, dets; *it's* = *it is* — det er."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izvele",
+   "title": "Hvordan vælger man den rigtige form?",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.1",
+       "en": "I, he, she, we, they",
+       "lv": "hvem gør noget? — grundled, foran verbet"
+      },
+      {
+       "id": "k.2",
+       "en": "me, him, her, us, them",
+       "lv": "hvem? til hvem? — genstandsled eller hensynsled, efter verbet eller forholdsordet"
+      },
+      {
+       "id": "k.3",
+       "en": "my, his, her, our, their",
+       "lv": "hvis? — ejerskab, foran navneordet"
+      },
+      {
+       "id": "k.4",
+       "lv": "Grundleddet må ikke udelades på engelsk (undtagen i bydeform: *Come!*): *I am singing.* — Jeg synger."
+      },
+      {
+       "id": "k.5",
+       "lv": "Genstandsleddet står efter verbet, ikke foran det: *I see you.* — Jeg ser dig."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "piemeri",
+   "title": "Eksempler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e.1",
+       "en": "I see you.",
+       "lv": "Jeg ser dig."
+      },
+      {
+       "id": "e.2",
+       "en": "I see him.",
+       "lv": "Jeg ser ham."
+      },
+      {
+       "id": "e.3",
+       "en": "I see her.",
+       "lv": "Jeg ser hende."
+      },
+      {
+       "id": "e.4",
+       "en": "I am helping you.",
+       "lv": "Jeg hjælper dig."
+      },
+      {
+       "id": "e.5",
+       "en": "I am giving him a book.",
+       "lv": "Jeg giver ham en bog."
+      },
+      {
+       "id": "e.6",
+       "en": "We thank you.",
+       "lv": "Vi takker jer."
+      },
+      {
+       "id": "e.7",
+       "en": "I like soup.",
+       "lv": "Jeg kan lide suppen."
+      },
+      {
+       "id": "e.9",
+       "en": "We like you.",
+       "lv": "Vi kan lide jer."
+      },
+      {
+       "id": "e.8",
+       "lv": "Pas på med *like*: den, der kan lide noget, er grundled, så man siger *I*, ikke *me*."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

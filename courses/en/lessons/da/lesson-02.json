@@ -1,0 +1,545 @@
+{
+ "id": "lesson2",
+ "title": "Lektion 2",
+ "subtitle": "Dialoger, ord, udtale, grammatik og oversættelse",
+ "intro": "Anden lektion: dialoger, ord, udtale, grammatik og oversættelse. Her gentages også ordene fra lektion 1.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialoger / sætninger",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Are you playing? No, I am not playing; I am working.",
+       "lv": "Leger du? Nej, jeg leger ikke, jeg arbejder."
+      },
+      {
+       "id": "d.2",
+       "en": "Paul is not asking; he is working.",
+       "lv": "Paul spørger ikke, han arbejder."
+      },
+      {
+       "id": "d.3",
+       "en": "Are you working? No, I am not working; I am singing.",
+       "lv": "Arbejder du? Nej, jeg arbejder ikke, jeg synger."
+      },
+      {
+       "id": "d.4",
+       "en": "What is Paul doing? He is playing.",
+       "lv": "Hvad laver Paul? Han leger."
+      },
+      {
+       "id": "d.5",
+       "en": "What is Mary doing? She is singing.",
+       "lv": "Hvad laver Mary? Hun synger."
+      },
+      {
+       "id": "d.6",
+       "en": "Paul is playing, but Mary is singing.",
+       "lv": "Paul leger, men Mary synger."
+      },
+      {
+       "id": "d.7",
+       "en": "Are you singing? No, we are not singing; we are working.",
+       "lv": "Synger I? Nej, vi synger ikke, vi arbejder."
+      },
+      {
+       "id": "d.8",
+       "en": "What are Paul and Mary doing? They are asking. They are not answering.",
+       "lv": "Hvad laver Paul og Mary? De spørger. De svarer ikke."
+      },
+      {
+       "id": "d.9",
+       "en": "Who is working? We are working. We are doing sums and drawing.",
+       "lv": "Hvem arbejder? Vi arbejder. Vi regner og tegner."
+      },
+      {
+       "id": "d.10",
+       "en": "They are coming, asking, answering, working, playing, singing and going.",
+       "lv": "De kommer, spørger, svarer, arbejder, leger, synger og går."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Ord",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "play",
+       "lv": "lege; spille",
+       "ipa": "plæi"
+      },
+      {
+       "id": "v.2",
+       "en": "no",
+       "lv": "nej",
+       "ipa": "nåu"
+      },
+      {
+       "id": "v.3",
+       "en": "not",
+       "lv": "ikke",
+       "ipa": "nåt"
+      },
+      {
+       "id": "v.4",
+       "en": "work",
+       "lv": "arbejde",
+       "ipa": "wø:k"
+      },
+      {
+       "id": "v.5",
+       "en": "ask",
+       "lv": "spørge",
+       "ipa": "a:sk"
+      },
+      {
+       "id": "v.6",
+       "en": "what is he / she doing?",
+       "lv": "hvad laver han / hun?",
+       "ipa": "wåt iz hi: / shi: DU:ing"
+      },
+      {
+       "id": "v.7",
+       "en": "what are they doing?",
+       "lv": "hvad laver de?",
+       "ipa": "wåt a: dhæi DU:ing"
+      },
+      {
+       "id": "v.8",
+       "en": "but",
+       "lv": "men",
+       "ipa": "bat"
+      },
+      {
+       "id": "v.9",
+       "en": "answer",
+       "lv": "svare",
+       "ipa": "A:Nsa"
+      },
+      {
+       "id": "v.10",
+       "en": "do sums",
+       "lv": "regne",
+       "ipa": "du: samz"
+      },
+      {
+       "id": "v.11",
+       "en": "draw",
+       "lv": "tegne",
+       "ipa": "drå:"
+      },
+      {
+       "id": "v.12",
+       "en": "Mary",
+       "lv": "Mary",
+       "ipa": "MÆAri"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Udtale",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Bogstavet r høres ikke i britisk udtale sidst i et ord og foran en konsonant: *work* (wø:k), *answer* (A:Nsa)."
+      },
+      {
+       "id": "i.2",
+       "lv": "I ordet *answer* udtales bogstavet w heller ikke. Bogstaverne wh i ordet *what* udtales som w: (wåt)."
+      },
+      {
+       "id": "i.3",
+       "lv": "I ordet *no* lyder bogstavet o som åu: (nåu). I ordet *not* er det et kort å: (nåt)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Tegnet dh i parentesen er en stemt lyd, som udtales med tungespidsen mod fortænderne i overmunden. Den minder om det bløde d i »mad«: *they* (dhæi)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatik",
+   "groups": [
+    {
+     "title": "1. Endelserne -s og -ing",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Efter *he* og *she* har verbet i almindelig nutid endelsen -s: *plays*, *works*, *asks*, *answers*, *draws*. Om det, der sker nu, siger man *am*, *is* eller *are* + -ing: *playing*, *working*, *asking*, *answering*, *drawing*, *doing*."
+      }
+     ]
+    },
+    {
+     "title": "*answer* — svare",
+     "id": "g-resp",
+     "items": [
+      {
+       "id": "g2.1",
+       "en": "I answer",
+       "lv": "jeg svarer"
+      },
+      {
+       "id": "g2.2",
+       "en": "you answer",
+       "lv": "du svarer"
+      },
+      {
+       "id": "g2.3",
+       "en": "he / she answers",
+       "lv": "han / hun svarer"
+      },
+      {
+       "id": "g2.4",
+       "en": "we answer",
+       "lv": "vi svarer"
+      },
+      {
+       "id": "g2.5",
+       "en": "you answer",
+       "lv": "I svarer"
+      },
+      {
+       "id": "g2.6",
+       "en": "they answer",
+       "lv": "de svarer"
+      }
+     ]
+    },
+    {
+     "title": "*work* — arbejde",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "I work",
+       "lv": "jeg arbejder"
+      },
+      {
+       "id": "g3.2",
+       "en": "you work",
+       "lv": "du arbejder"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she works",
+       "lv": "han / hun arbejder"
+      },
+      {
+       "id": "g3.4",
+       "en": "we work",
+       "lv": "vi arbejder"
+      },
+      {
+       "id": "g3.5",
+       "en": "you work",
+       "lv": "I arbejder"
+      },
+      {
+       "id": "g3.6",
+       "en": "they work",
+       "lv": "de arbejder"
+      }
+     ]
+    },
+    {
+     "title": "*do* — gøre, lave",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Efter *he* og *she* skriver man -es: *does*. Udtalen ændrer sig også: *do* (du:), men *does* (daz)."
+      },
+      {
+       "id": "g4.1",
+       "en": "I do",
+       "lv": "jeg gør"
+      },
+      {
+       "id": "g4.2",
+       "en": "you do",
+       "lv": "du gør"
+      },
+      {
+       "id": "g4.3",
+       "en": "he / she does",
+       "lv": "han / hun gør"
+      },
+      {
+       "id": "g4.4",
+       "en": "we do",
+       "lv": "vi gør"
+      },
+      {
+       "id": "g4.5",
+       "en": "you do",
+       "lv": "I gør"
+      },
+      {
+       "id": "g4.6",
+       "en": "they do",
+       "lv": "de gør"
+      }
+     ]
+    },
+    {
+     "title": "*play* — lege, spille",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "Det, der sker nu, udtrykkes med -ing: *I am playing.* Det, der sker ofte eller som regel, udtrykkes med formerne i denne tabel: *I play.*"
+      },
+      {
+       "id": "g5.1",
+       "en": "I play",
+       "lv": "jeg leger"
+      },
+      {
+       "id": "g5.2",
+       "en": "you play",
+       "lv": "du leger"
+      },
+      {
+       "id": "g5.3",
+       "en": "he / she plays",
+       "lv": "han / hun leger"
+      },
+      {
+       "id": "g5.4",
+       "en": "we play",
+       "lv": "vi leger"
+      },
+      {
+       "id": "g5.5",
+       "en": "you play",
+       "lv": "I leger"
+      },
+      {
+       "id": "g5.6",
+       "en": "they play",
+       "lv": "de leger"
+      }
+     ]
+    },
+    {
+     "title": "2. Spørgeord",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Spørgeordet, for eksempel *what* — hvad? eller *who* — hvem?, står først i sætningen. Efter *what* sætter man *am*, *is* eller *are*, derefter personen og til sidst ordet med -ing."
+      },
+      {
+       "id": "g6.2",
+       "en": "What are you doing?",
+       "lv": "Hvad laver du?"
+      },
+      {
+       "id": "g6.3",
+       "en": "What is he doing?",
+       "lv": "Hvad laver han?"
+      },
+      {
+       "id": "g6.4",
+       "en": "What is she doing?",
+       "lv": "Hvad laver hun?"
+      },
+      {
+       "id": "g6.5",
+       "en": "What are they doing?",
+       "lv": "Hvad laver de?"
+      }
+     ]
+    },
+    {
+     "title": "3. Nægtelse med *not*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Hvis der er *am*, *is* eller *are* i sætningen, sættes ordet *not* lige efter det."
+      },
+      {
+       "id": "g7.2",
+       "en": "He is not coming.",
+       "lv": "Han kommer ikke."
+      },
+      {
+       "id": "g7.3",
+       "en": "They are not singing.",
+       "lv": "De synger ikke."
+      },
+      {
+       "id": "g7.4",
+       "lv": "I samtale siger man det kort: *I'm not*, *he isn't*, *they aren't*."
+      },
+      {
+       "id": "g7.5",
+       "lv": "I almindelig nutid siger man *do not* (kort *don't*), men efter *he* og *she* — *does not* (kort *doesn't*). Verbet står da uden -s."
+      },
+      {
+       "id": "g7.6",
+       "en": "I do not play.",
+       "lv": "Jeg leger ikke (jeg plejer ikke at lege)."
+      },
+      {
+       "id": "g7.7",
+       "en": "He does not play.",
+       "lv": "Han leger ikke (han plejer ikke at lege)."
+      },
+      {
+       "id": "g7.8",
+       "lv": "*no* betyder »nej«, *not* betyder »ikke«. I svar bruges ofte begge."
+      },
+      {
+       "id": "g7.9",
+       "en": "No, I am not playing.",
+       "lv": "Nej, jeg leger ikke."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Oversæt",
+   "intro": "Sig på engelsk, hvad der sker lige nu. Bagefter kan du se svaret på kortet.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Hvem spørger?",
+       "en": "Who is asking?",
+       "also": [
+        "Who's asking?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Paul spørger.",
+       "en": "Paul is asking."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "De spørger.",
+       "en": "They are asking.",
+       "also": [
+        "They're asking."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Svarer Paul?",
+       "en": "Is Paul answering?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Nej, han svarer ikke, han spørger.",
+       "en": "No, he is not answering; he is asking.",
+       "also": [
+        "No, he isn't answering; he's asking.",
+        "No, he's not answering; he's asking."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Synger Paul og Mary?",
+       "en": "Are Paul and Mary singing?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Nej, de synger ikke, de regner.",
+       "en": "No, they are not singing; they are doing sums.",
+       "also": [
+        "No, they aren't singing; they're doing sums.",
+        "No, they're not singing; they're doing sums."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Hvad laver du?",
+       "en": "What are you doing?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Jeg står og synger.",
+       "en": "I am standing and singing.",
+       "also": [
+        "I'm standing and singing."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Tegner I?",
+       "en": "Are you drawing?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Ja, vi tegner, men Mary leger.",
+       "en": "Yes, we are drawing, but Mary is playing.",
+       "also": [
+        "Yes, we're drawing, but Mary is playing."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Hvad laver I?",
+       "en": "What are you doing?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Vi kommer og svarer.",
+       "en": "We are coming and answering.",
+       "also": [
+        "We're coming and answering."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Hvem går?",
+       "en": "Who is going?",
+       "also": [
+        "Who's going?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Vi går.",
+       "en": "We are going.",
+       "also": [
+        "We're going."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

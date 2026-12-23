@@ -1,0 +1,620 @@
+{
+ "id": "lesson9",
+ "title": "Lektion 9",
+ "subtitle": "Flere ting, this / that, ental og flertal",
+ "intro": "Niende lektion: navneord i flertal, de påpegende stedord this, that, these og those, øvelser og oversættelse.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialoger / sætninger",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "There are several exercise books here.",
+       "lv": "Her ligger flere hæfter."
+      },
+      {
+       "id": "d.2",
+       "en": "There are several pencils over there.",
+       "lv": "Dér ligger flere blyanter."
+      },
+      {
+       "id": "d.3",
+       "en": "I take an exercise book.",
+       "lv": "Jeg tager et hæfte."
+      },
+      {
+       "id": "d.4",
+       "en": "I open the exercise book.",
+       "lv": "Jeg åbner hæftet."
+      },
+      {
+       "id": "d.5",
+       "en": "I also take a pencil.",
+       "lv": "Jeg tager også en blyant."
+      },
+      {
+       "id": "d.6",
+       "en": "I sharpen the pencil.",
+       "lv": "Jeg spidser blyanten."
+      },
+      {
+       "id": "d.7",
+       "en": "I sit down and write slowly.",
+       "lv": "Jeg sætter mig og skriver langsomt."
+      },
+      {
+       "id": "d.8",
+       "en": "I write fast.",
+       "lv": "Jeg skriver hurtigt."
+      },
+      {
+       "id": "d.9",
+       "en": "I am no longer writing.",
+       "lv": "Jeg skriver ikke mere."
+      },
+      {
+       "id": "d.10",
+       "en": "I close the exercise book.",
+       "lv": "Jeg lukker hæftet."
+      },
+      {
+       "id": "d.11",
+       "en": "I put down the pencil.",
+       "lv": "Jeg lægger blyanten fra mig."
+      },
+      {
+       "id": "d.12",
+       "en": "I am sitting calmly.",
+       "lv": "Jeg sidder roligt."
+      },
+      {
+       "id": "d.13",
+       "en": "This letter is long.",
+       "lv": "Dette brev er langt."
+      },
+      {
+       "id": "d.14",
+       "en": "This book is thick.",
+       "lv": "Denne bog er tyk."
+      },
+      {
+       "id": "d.15",
+       "en": "This bowl is clean.",
+       "lv": "Denne skål er ren."
+      },
+      {
+       "id": "d.16",
+       "en": "These letters are long.",
+       "lv": "Disse breve er lange."
+      },
+      {
+       "id": "d.17",
+       "en": "That letter is short.",
+       "lv": "Det brev dér er kort."
+      },
+      {
+       "id": "d.18",
+       "en": "That book is thin.",
+       "lv": "Den bog dér er tynd."
+      },
+      {
+       "id": "d.19",
+       "en": "That bowl is dirty.",
+       "lv": "Den skål dér er snavset."
+      },
+      {
+       "id": "d.20",
+       "en": "Those letters are short.",
+       "lv": "De breve dér er korte."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Ord",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "several",
+       "lv": "flere",
+       "ipa": "SEVrel"
+      },
+      {
+       "id": "v.2",
+       "en": "also",
+       "lv": "også",
+       "ipa": "Å:Lsåu"
+      },
+      {
+       "id": "v.3",
+       "en": "slowly",
+       "lv": "langsomt",
+       "ipa": "SLÅUli"
+      },
+      {
+       "id": "v.4",
+       "en": "fast",
+       "lv": "hurtigt",
+       "ipa": "fa:st"
+      },
+      {
+       "id": "v.5",
+       "en": "more",
+       "lv": "mere, flere",
+       "ipa": "må:"
+      },
+      {
+       "id": "v.6",
+       "en": "no longer",
+       "lv": "ikke mere, ikke længere",
+       "ipa": "nåu LÅNGga"
+      },
+      {
+       "id": "v.7",
+       "en": "close",
+       "lv": "lukke",
+       "ipa": "klåuz"
+      },
+      {
+       "id": "v.8",
+       "en": "I close",
+       "lv": "jeg lukker",
+       "ipa": "aj klåuz"
+      },
+      {
+       "id": "v.9",
+       "en": "calmly",
+       "lv": "roligt",
+       "ipa": "KA:Mli"
+      },
+      {
+       "id": "v.10",
+       "en": "this",
+       "lv": "denne, dette",
+       "ipa": "dhis"
+      },
+      {
+       "id": "v.11",
+       "en": "that",
+       "lv": "den der, det der (længere væk)",
+       "ipa": "dhæt"
+      },
+      {
+       "id": "v.11a",
+       "en": "these",
+       "lv": "disse",
+       "ipa": "dhi:z"
+      },
+      {
+       "id": "v.11b",
+       "en": "those",
+       "lv": "de der (længere væk)",
+       "ipa": "dhåuz"
+      },
+      {
+       "id": "v.12",
+       "en": "the letter",
+       "lv": "brev",
+       "ipa": "dhe LEta"
+      },
+      {
+       "id": "v.13",
+       "en": "the letters",
+       "lv": "breve",
+       "ipa": "dhe LEtaz"
+      },
+      {
+       "id": "v.14",
+       "en": "long",
+       "lv": "lang",
+       "ipa": "lång"
+      },
+      {
+       "id": "v.15",
+       "en": "short",
+       "lv": "kort",
+       "ipa": "shå:t"
+      },
+      {
+       "id": "v.16",
+       "en": "clean",
+       "lv": "ren",
+       "ipa": "kli:n"
+      },
+      {
+       "id": "v.17",
+       "en": "dirty",
+       "lv": "snavset",
+       "ipa": "DØ:ti"
+      },
+      {
+       "id": "v.18",
+       "lv": "Bogstavet l i ordet *calmly* (KA:Mli) udtales ikke."
+      },
+      {
+       "id": "v.19",
+       "lv": "Bogstavet t i ordene *letter* (LEta) og *dirty* (DØ:ti) udtales tydeligt, men r høres ikke."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatik",
+   "groups": [
+    {
+     "title": "Påpegende stedord",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "*this* (denne, dette) peger på det, der er tæt på, *that* (den der, det der) — på det, der er længere væk. Der er ingen køn: *this* betyder både »denne« og »dette«. I flertal bliver *this* til *these* og *that* til *those*."
+      },
+      {
+       "id": "g1.2",
+       "en": "this — these",
+       "lv": "denne, dette — disse"
+      },
+      {
+       "id": "g1.3",
+       "en": "that — those",
+       "lv": "den der, det der — de der"
+      },
+      {
+       "id": "g1.4",
+       "lv": "Lyt efter vokalens længde: *this* (dhis) har et kort i, *these* (dhi:z) — et langt i (i:)."
+      }
+     ]
+    },
+    {
+     "title": "Ental",
+     "id": "g-vsk",
+     "items": [
+      {
+       "id": "g2.1",
+       "en": "this pencil",
+       "lv": "denne blyant"
+      },
+      {
+       "id": "g2.2",
+       "en": "that rubber",
+       "lv": "det viskelæder dér"
+      },
+      {
+       "id": "g2.3",
+       "en": "this exercise book",
+       "lv": "dette hæfte"
+      },
+      {
+       "id": "g2.4",
+       "lv": "Efter verbet ændrer formen sig ikke: *I take this pencil.* — Jeg tager denne blyant."
+      }
+     ]
+    },
+    {
+     "title": "Flertal",
+     "id": "g-dsk",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "these pencils",
+       "lv": "disse blyanter"
+      },
+      {
+       "id": "g3.2",
+       "en": "those rubbers",
+       "lv": "de viskelædere dér"
+      },
+      {
+       "id": "g3.3",
+       "en": "these exercise books",
+       "lv": "disse hæfter"
+      },
+      {
+       "id": "g3.4",
+       "lv": "I flertal ændrer begge ord sig, og det gør verbet også: *This letter is long.* — *These letters are long.*"
+      }
+     ]
+    },
+    {
+     "title": "Intet kendeord",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Når *this*, *that*, *these*, *those*, *many*, *several*, *some* eller et talord står foran navneordet, bruger man som regel ikke kendeord. Efter *all* står der ofte *the*, når der er tale om bestemte ting."
+      },
+      {
+       "id": "g4.2",
+       "en": "many exercise books, several children, some books",
+       "lv": "mange hæfter, flere børn, nogle bøger"
+      },
+      {
+       "id": "g4.3",
+       "en": "this pupil, that girl, this window, those knives",
+       "lv": "denne elev, den pige dér, dette vindue, de knive dér"
+      },
+      {
+       "id": "g4.4",
+       "en": "all the pencils",
+       "lv": "alle blyanterne"
+      }
+     ]
+    },
+    {
+     "title": "*close* — lukke",
+     "id": "g-cerrar",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "I close",
+       "lv": "jeg lukker"
+      },
+      {
+       "id": "g5.2",
+       "en": "you close",
+       "lv": "du lukker"
+      },
+      {
+       "id": "g5.3",
+       "en": "he / she closes",
+       "lv": "han / hun lukker"
+      },
+      {
+       "id": "g5.4",
+       "en": "we close",
+       "lv": "vi lukker"
+      },
+      {
+       "id": "g5.5",
+       "en": "you close",
+       "lv": "I lukker"
+      },
+      {
+       "id": "g5.6",
+       "en": "they close",
+       "lv": "de lukker"
+      },
+      {
+       "id": "g5.7",
+       "lv": "Formen *closes* udtales i to stavelser: (KLÅUziz)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Øvelse",
+   "intro": "Lav sætningen om: 1) han, 2) vi, 3) navneordet i flertal.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "I take an exercise book. → He takes an exercise book. → We take an exercise book. → I take some exercise books.",
+       "lv": "jeg → han → vi → navneordet i flertal"
+      },
+      {
+       "id": "u.2",
+       "en": "I open the exercise book. → He opens the exercise book. → We open the exercise book. → I open the exercise books.",
+       "lv": "jeg → han → vi → navneordet i flertal"
+      },
+      {
+       "id": "u.3",
+       "en": "I also take a pencil. → He also takes a pencil. → We also take a pencil. → I also take some pencils.",
+       "lv": "jeg → han → vi → navneordet i flertal"
+      },
+      {
+       "id": "u.4",
+       "en": "I sharpen the pencil. → He sharpens the pencil. → We sharpen the pencil. → I sharpen the pencils.",
+       "lv": "jeg → han → vi → navneordet i flertal"
+      },
+      {
+       "id": "u.5",
+       "en": "I sit down and write slowly. → He sits down and writes slowly. → We sit down and write slowly.",
+       "lv": "jeg → han → vi (der er ikke noget navneord i sætningen)"
+      },
+      {
+       "id": "u.6",
+       "en": "I write fast. → He writes fast. → We write fast.",
+       "lv": "jeg → han → vi (der er ikke noget navneord i sætningen)"
+      },
+      {
+       "id": "u.7",
+       "en": "I close the exercise book. → He closes the exercise book. → We close the exercise book. → I close the exercise books.",
+       "lv": "jeg → han → vi → navneordet i flertal"
+      },
+      {
+       "id": "u.8",
+       "en": "I put down the pencil. → He puts down the pencil. → We put down the pencil. → I put down the pencils.",
+       "lv": "jeg → han → vi → navneordet i flertal"
+      },
+      {
+       "id": "u.9",
+       "en": "I am sitting calmly. → He is sitting calmly. → We are sitting calmly.",
+       "lv": "jeg → han → vi (der er ikke noget navneord i sætningen)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Oversæt",
+   "intro": "Sig det på engelsk. Bagefter kan du se svaret på kortet.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Pigen sætter sig og skriver et brev.",
+       "en": "The girl sits down and writes a letter.",
+       "also": [
+        "The girl is sitting down and writing a letter."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Er brevet kort?",
+       "en": "Is the letter short?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Nej, brevet er ikke kort, det er langt.",
+       "en": "No, the letter is not short; it is long.",
+       "also": [
+        "No, the letter isn't short; it's long."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Hvad laver I?",
+       "en": "What are you doing?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Vi sidder og læser.",
+       "en": "We are sitting and reading.",
+       "also": [
+        "We're sitting and reading."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Paul, sæt dig og læs!",
+       "en": "Paul, sit down and read!"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Hr. lærer, sæt Dem og læs!",
+       "en": "Sir, sit down and read!"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Hvordan skriver børnene?",
+       "en": "How do the children write?",
+       "also": [
+        "How are the children writing?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Skriver de hurtigt eller langsomt?",
+       "en": "Do they write fast or slowly?",
+       "also": [
+        "Do they write quickly or slowly?",
+        "Are they writing fast or slowly?",
+        "Are they writing quickly or slowly?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "De skriver meget langsomt.",
+       "en": "They write very slowly.",
+       "also": [
+        "They are writing very slowly.",
+        "They're writing very slowly."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Hvordan er denne tallerken?",
+       "en": "What is this plate like?",
+       "also": [
+        "What's this plate like?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Denne tallerken er ikke ren, den er snavset.",
+       "en": "This plate is not clean; it is dirty.",
+       "also": [
+        "This plate isn't clean; it's dirty."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Er brevene lange eller korte?",
+       "en": "Are the letters long or short?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Anna, spids denne blyant!",
+       "en": "Anna, sharpen this pencil!"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Hr. lærer, vær så venlig at spidse denne blyant!",
+       "en": "Sir, please sharpen this pencil!",
+       "also": [
+        "Sir, sharpen this pencil, please!"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Læg den blyant dér fra dig!",
+       "en": "Put down that pencil!",
+       "also": [
+        "Put that pencil down!"
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Luk vinduet!",
+       "en": "Close the window!",
+       "also": [
+        "Shut the window!"
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Hvad gør pigen til sidst?",
+       "en": "What does the girl finally do?",
+       "also": [
+        "What is the girl finally doing?",
+        "What's the girl finally doing?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Hun lukker vinduet og går ud.",
+       "en": "She closes the window and goes out.",
+       "also": [
+        "She closes the window and goes outside.",
+        "She shuts the window and goes out.",
+        "She is closing the window and going out.",
+        "She's closing the window and going out."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

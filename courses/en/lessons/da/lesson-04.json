@@ -1,0 +1,633 @@
+{
+ "id": "lesson4",
+ "title": "Lektion 4",
+ "subtitle": "Genstandsled, take, go out og tillægsord",
+ "intro": "Fjerde lektion: genstandsled, verberne take og go out og tillægsord.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialoger / sætninger",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Paul comes and takes a pen.",
+       "lv": "Paul kommer og tager en kuglepen."
+      },
+      {
+       "id": "d.2",
+       "en": "He shows the pen.",
+       "lv": "Han viser kuglepennen."
+      },
+      {
+       "id": "d.3",
+       "en": "He asks: “What is the pen like?”",
+       "lv": "Han spørger: »Hvordan er kuglepennen?«"
+      },
+      {
+       "id": "d.4",
+       "en": "Helen answers: “The pen is black.”",
+       "lv": "Helen svarer: »Kuglepennen er sort.«"
+      },
+      {
+       "id": "d.5",
+       "en": "Is the pen white? No, the pen is not white; it is black.",
+       "lv": "Er kuglepennen hvid? Nej, kuglepennen er ikke hvid, den er sort."
+      },
+      {
+       "id": "d.6",
+       "en": "Mary comes and takes a pencil.",
+       "lv": "Mary kommer og tager en blyant."
+      },
+      {
+       "id": "d.7",
+       "en": "She asks: “What is the pencil like?”",
+       "lv": "Hun spørger: »Hvordan er blyanten?«"
+      },
+      {
+       "id": "d.8",
+       "en": "Helen answers: “The pencil is sharp.”",
+       "lv": "Helen svarer: »Blyanten er spids.«"
+      },
+      {
+       "id": "d.9",
+       "en": "Is the pencil blunt? No, the pencil is not blunt; it is sharp.",
+       "lv": "Er blyanten stump? Nej, blyanten er ikke stump, den er spids."
+      },
+      {
+       "id": "d.10",
+       "en": "What is the girl putting down? She is putting down the pencil.",
+       "lv": "Hvad lægger pigen fra sig? Hun lægger blyanten fra sig."
+      },
+      {
+       "id": "d.11",
+       "en": "What are you taking? I am taking a knife.",
+       "lv": "Hvad tager du? Jeg tager en kniv."
+      },
+      {
+       "id": "d.12",
+       "en": "What is the knife like? The knife is sharp.",
+       "lv": "Hvordan er kniven? Kniven er skarp."
+      },
+      {
+       "id": "d.13",
+       "en": "Is the knife blunt? No, it is not blunt; it is sharp.",
+       "lv": "Er kniven sløv? Nej, den er ikke sløv, den er skarp."
+      },
+      {
+       "id": "d.14",
+       "en": "What are you putting down? I am putting down the knife, the pencil and the pen.",
+       "lv": "Hvad lægger du fra dig? Jeg lægger kniven, blyanten og kuglepennen fra mig."
+      },
+      {
+       "id": "d.15",
+       "en": "Then I go out and work.",
+       "lv": "Så går jeg ud og arbejder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Ord",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "take",
+       "lv": "tage",
+       "ipa": "tæik"
+      },
+      {
+       "id": "v.2",
+       "en": "he takes",
+       "lv": "han tager",
+       "ipa": "hi: tæiks"
+      },
+      {
+       "id": "v.3",
+       "en": "the pen",
+       "lv": "kuglepen",
+       "ipa": "dhe pen"
+      },
+      {
+       "id": "v.4",
+       "en": "a pen",
+       "lv": "en kuglepen",
+       "ipa": "e pen"
+      },
+      {
+       "id": "v.5",
+       "en": "show",
+       "lv": "vise",
+       "ipa": "shåu"
+      },
+      {
+       "id": "v.6",
+       "en": "shows",
+       "lv": "viser",
+       "ipa": "shåuz"
+      },
+      {
+       "id": "v.7",
+       "en": "black",
+       "lv": "sort",
+       "ipa": "blæk"
+      },
+      {
+       "id": "v.8",
+       "en": "white",
+       "lv": "hvid",
+       "ipa": "wajt"
+      },
+      {
+       "id": "v.9",
+       "en": "the pencil",
+       "lv": "blyant",
+       "ipa": "dhe PENsl"
+      },
+      {
+       "id": "v.10",
+       "en": "a pencil",
+       "lv": "en blyant",
+       "ipa": "e PENsl"
+      },
+      {
+       "id": "v.11",
+       "en": "blunt",
+       "lv": "stump, sløv (om blyant og kniv)",
+       "ipa": "blant"
+      },
+      {
+       "id": "v.13",
+       "en": "put down",
+       "lv": "lægge fra sig",
+       "ipa": "put daun"
+      },
+      {
+       "id": "v.14",
+       "en": "puts down",
+       "lv": "lægger fra sig",
+       "ipa": "puts daun"
+      },
+      {
+       "id": "v.15",
+       "en": "the girl",
+       "lv": "pige",
+       "ipa": "dhe gø:l"
+      },
+      {
+       "id": "v.16",
+       "en": "the knife",
+       "lv": "kniv",
+       "ipa": "dhe najf"
+      },
+      {
+       "id": "v.17",
+       "en": "a knife",
+       "lv": "en kniv",
+       "ipa": "e najf"
+      },
+      {
+       "id": "v.18",
+       "en": "sharp",
+       "lv": "skarp, spids",
+       "ipa": "sha:p"
+      },
+      {
+       "id": "v.20",
+       "en": "then",
+       "lv": "så, bagefter",
+       "ipa": "dhen"
+      },
+      {
+       "id": "v.21",
+       "en": "outside",
+       "lv": "ud, ude",
+       "ipa": "autSAJD"
+      },
+      {
+       "id": "v.22",
+       "en": "go out",
+       "lv": "gå ud",
+       "ipa": "gåu aut"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Udtale",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Bogstavet k foran n først i et ord udtales ikke, modsat i det danske »kniv«: *knife* (najf)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Bogstavet e sidst i et ord udtales som regel ikke, men vokalen foran det lyder ofte som i alfabetet: *take* (tæik), *white* (wajt), *knife* (najf)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Bogstaverne sh udtales som sj i »sjov«: *show* (shåu), *sharp* (sha:p)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Bogstaverne ow kan lyde på to måder: *show* (shåu), men *down* (daun)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatik",
+   "groups": [
+    {
+     "title": "1. Genstandsled",
+     "id": "g-tp",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Ligesom på dansk ændrer navneordet sig ikke, når det er genstandsled. Kendeordet ændrer sig heller ikke. Man kender genstandsleddet på dets plads: det står efter verbet."
+      },
+      {
+       "id": "g1.2",
+       "en": "The pen is black.",
+       "lv": "Kuglepennen er sort."
+      },
+      {
+       "id": "g1.3",
+       "en": "Paul takes the pen.",
+       "lv": "Paul tager kuglepennen."
+      },
+      {
+       "id": "g1.4",
+       "en": "The girl puts down the knife.",
+       "lv": "Pigen lægger kniven fra sig."
+      }
+     ]
+    },
+    {
+     "title": "2. *take* — tage",
+     "id": "g-take",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Efter *he* og *she* tilføjer man -s. Foran -ing forsvinder det sidste e: *take* → *taking*."
+      },
+      {
+       "id": "g2.1",
+       "en": "I take",
+       "lv": "jeg tager"
+      },
+      {
+       "id": "g2.2",
+       "en": "you take",
+       "lv": "du tager"
+      },
+      {
+       "id": "g2.3",
+       "en": "he / she takes",
+       "lv": "han / hun tager"
+      },
+      {
+       "id": "g2.4",
+       "en": "we take",
+       "lv": "vi tager"
+      },
+      {
+       "id": "g2.5",
+       "en": "you take",
+       "lv": "I tager"
+      },
+      {
+       "id": "g2.6",
+       "en": "they take",
+       "lv": "de tager"
+      },
+      {
+       "id": "g2.7",
+       "lv": "Når man fortæller, hvordan handlinger følger efter hinanden, bruger man disse former: *Paul comes and takes a pen.* Når man spørger, hvad der sker lige nu, bruger man -ing: *What are you taking?*"
+      }
+     ]
+    },
+    {
+     "title": "3. Stedord",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "he",
+       "lv": "han (en mand eller en dreng)"
+      },
+      {
+       "id": "g3.2",
+       "en": "she",
+       "lv": "hun (en kvinde eller en pige)"
+      },
+      {
+       "id": "g3.3",
+       "en": "it",
+       "lv": "den, det (en ting)"
+      },
+      {
+       "id": "g3.4",
+       "en": "they",
+       "lv": "de (mennesker og ting)"
+      },
+      {
+       "id": "g3.5",
+       "lv": "Om én ting siger man *it*, om flere — *they*, og dette ord må ikke udelades: *What is the book like? It is small.* — Hvordan er bogen? Den er lille."
+      }
+     ]
+    },
+    {
+     "title": "4. *go out* — gå ud",
+     "id": "g-goout",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Dette verbum består af to ord. Kun det første ændrer sig: *goes out*."
+      },
+      {
+       "id": "g4.1",
+       "en": "I go out",
+       "lv": "jeg går ud"
+      },
+      {
+       "id": "g4.2",
+       "en": "you go out",
+       "lv": "du går ud"
+      },
+      {
+       "id": "g4.3",
+       "en": "he / she goes out",
+       "lv": "han / hun går ud"
+      },
+      {
+       "id": "g4.4",
+       "en": "we go out",
+       "lv": "vi går ud"
+      },
+      {
+       "id": "g4.5",
+       "en": "you go out",
+       "lv": "I går ud"
+      },
+      {
+       "id": "g4.6",
+       "en": "they go out",
+       "lv": "de går ud"
+      },
+      {
+       "id": "g4.7",
+       "lv": "Det samme gælder *put down* — lægge fra sig. Man kan sige *put down the pencil* og *put the pencil down*. Foran -ing skriver man to t'er: *putting*."
+      }
+     ]
+    },
+    {
+     "title": "5. Tillægsord",
+     "id": "g-ipv",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "På engelsk ændrer tillægsordet sig hverken efter køn eller tal. På dansk gør det: stor, stort, store."
+      },
+      {
+       "id": "g5.2",
+       "en": "the pen is small",
+       "lv": "kuglepennen er lille"
+      },
+      {
+       "id": "g5.3",
+       "en": "the girl is small",
+       "lv": "pigen er lille"
+      },
+      {
+       "id": "g5.4",
+       "en": "the knife is small",
+       "lv": "kniven er lille"
+      },
+      {
+       "id": "g5.5",
+       "en": "the knives are small",
+       "lv": "knivene er små"
+      },
+      {
+       "id": "g5.6",
+       "lv": "Tillægsordet ændrer sig heller ikke foran et navneord: *a small book, small books* — en lille bog, små bøger."
+      }
+     ]
+    },
+    {
+     "title": "6. Nægtelse med *not*",
+     "id": "g-no",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Også sammen med et tillægsord sætter man *not* lige efter *is* eller *are*."
+      },
+      {
+       "id": "g6.2",
+       "en": "The pen is not white.",
+       "lv": "Kuglepennen er ikke hvid."
+      },
+      {
+       "id": "g6.3",
+       "en": "The knife is not sharp.",
+       "lv": "Kniven er ikke skarp."
+      }
+     ]
+    },
+    {
+     "title": "7. *What is … like?*",
+     "id": "g-like",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Spørgsmålet »hvordan er …?« hedder på engelsk *What is … like?* Ordet *like* står til sidst: *What is the knife like?* — Hvordan er kniven? I svaret er der ikke noget *like*: *The knife is sharp.*"
+      }
+     ]
+    },
+    {
+     "title": "8. Lille — *small* og *little*",
+     "id": "g-little",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Særlige endelser, der gør et ord »lille«, bruges sjældent på engelsk. Som regel sætter man *little* — lille — foran navneordet, ligesom på dansk: *a little table* — et lille bord, *a little girl* — en lille pige."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Oversæt",
+   "intro": "Sig det på engelsk. Bagefter kan du se svaret på kortet.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Pigen tager en kuglepen.",
+       "en": "The girl is taking a pen.",
+       "also": [
+        "The girl takes a pen.",
+        "The girl is taking the pen.",
+        "The girl takes the pen."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Kuglepennen er ikke hvid, den er sort.",
+       "en": "The pen is not white; it is black.",
+       "also": [
+        "The pen isn't white; it's black."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Paul tager en blyant.",
+       "en": "Paul is taking a pencil.",
+       "also": [
+        "Paul takes a pencil.",
+        "Paul is taking the pencil.",
+        "Paul takes the pencil."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Hvordan er blyanten?",
+       "en": "What is the pencil like?",
+       "also": [
+        "What's the pencil like?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Er blyanten spids?",
+       "en": "Is the pencil sharp?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Tager han en kniv?",
+       "en": "Is he taking a knife?",
+       "also": [
+        "Is he taking the knife?",
+        "Does he take a knife?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Nej, han tager en blyant.",
+       "en": "No, he is taking a pencil.",
+       "also": [
+        "No, he's taking a pencil.",
+        "No, he is taking the pencil.",
+        "No, he's taking the pencil."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Han lægger blyanten fra sig.",
+       "en": "He is putting down the pencil.",
+       "also": [
+        "He is putting the pencil down.",
+        "He's putting down the pencil.",
+        "He puts down the pencil.",
+        "He's putting the pencil down.",
+        "He puts the pencil down."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Er kniven sløv?",
+       "en": "Is the knife blunt?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Nej, den er skarp.",
+       "en": "No, it is sharp.",
+       "also": [
+        "No, it's sharp."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Hvad laver pigen?",
+       "en": "What is the girl doing?",
+       "also": [
+        "What's the girl doing?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Hun går ud og arbejder.",
+       "en": "She is going out and working.",
+       "also": [
+        "She's going out and working.",
+        "She goes out and works.",
+        "She goes outside and works."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Hvad viser Helen?",
+       "en": "What is Helen showing?",
+       "also": [
+        "What's Helen showing?",
+        "What does Helen show?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Helen viser en bog.",
+       "en": "Helen is showing a book.",
+       "also": [
+        "Helen shows a book.",
+        "Helen is showing the book.",
+        "Helen shows the book."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Hvordan er bogen?",
+       "en": "What is the book like?",
+       "also": [
+        "What's the book like?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Bogen er lille.",
+       "en": "The book is small."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

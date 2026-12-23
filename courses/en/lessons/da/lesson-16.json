@@ -1,0 +1,829 @@
+{
+ "id": "lesson16",
+ "title": "Lektion 16",
+ "subtitle": "til hvem? — who … to?, give, come closer",
+ "intro": "Sekstende lektion: til hvem? (who … to?), give (give, forære), belong to, come closer to og øvelser.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekst / Læsning",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Who is the father giving a book to?",
+       "lv": "Hvem forærer faren en bog til?"
+      },
+      {
+       "id": "d.2",
+       "en": "The father is giving his son a book.",
+       "lv": "Faren forærer sin søn en bog."
+      },
+      {
+       "id": "d.3",
+       "en": "The father is giving his sons books.",
+       "lv": "Faren forærer sine sønner bøger."
+      },
+      {
+       "id": "d.4",
+       "en": "Who is the mother coming closer to?",
+       "lv": "Hvem nærmer moren sig?"
+      },
+      {
+       "id": "d.5",
+       "en": "The mother is coming closer to her daughter.",
+       "lv": "Moren nærmer sig sin datter."
+      },
+      {
+       "id": "d.6",
+       "en": "The mother is coming closer to her daughters.",
+       "lv": "Moren nærmer sig sine døtre."
+      },
+      {
+       "id": "d.7",
+       "en": "Who is the farmer giving bread and milk to?",
+       "lv": "Hvem giver landmanden brød og mælk til?"
+      },
+      {
+       "id": "d.8",
+       "en": "The farmer is giving the child bread and milk.",
+       "lv": "Landmanden giver barnet brød og mælk."
+      },
+      {
+       "id": "d.9",
+       "en": "The farmer is giving the children bread and milk.",
+       "lv": "Landmanden giver børnene brød og mælk."
+      },
+      {
+       "id": "d.10",
+       "en": "Who do the children obey?",
+       "lv": "Hvem adlyder børnene?"
+      },
+      {
+       "id": "d.11",
+       "en": "They obey their parents.",
+       "lv": "De adlyder deres forældre."
+      },
+      {
+       "id": "d.12",
+       "en": "Who does the dog obey?",
+       "lv": "Hvem adlyder hunden?"
+      },
+      {
+       "id": "d.13",
+       "en": "The dog obeys the farmer.",
+       "lv": "Hunden adlyder landmanden."
+      },
+      {
+       "id": "d.14",
+       "en": "Who do the fields, the meadows and the forests belong to?",
+       "lv": "Hvem tilhører markerne, engene og skovene?"
+      },
+      {
+       "id": "d.15",
+       "en": "The fields, the meadows and the forests belong to the farmers.",
+       "lv": "Markerne, engene og skovene tilhører bønderne."
+      },
+      {
+       "id": "d.16",
+       "en": "Who is the dog following?",
+       "lv": "Hvem følger hunden efter?"
+      },
+      {
+       "id": "d.17",
+       "en": "The dog is following the hunter.",
+       "lv": "Hunden følger efter jægeren."
+      },
+      {
+       "id": "d.18",
+       "en": "The dog is loyal to the hunter.",
+       "lv": "Hunden er tro mod jægeren."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Gloser",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "who … to?",
+       "lv": "til hvem?",
+       "ipa": "hu: … tu"
+      },
+      {
+       "id": "v.2",
+       "en": "give (as a present)",
+       "lv": "forære, give i gave",
+       "ipa": "giv (æz e PREznt)"
+      },
+      {
+       "id": "v.3",
+       "en": "to the son",
+       "lv": "(til) sønnen",
+       "ipa": "tu dhe san"
+      },
+      {
+       "id": "v.4",
+       "en": "to the sons",
+       "lv": "(til) sønnerne",
+       "ipa": "tu dhe sanz"
+      },
+      {
+       "id": "v.5",
+       "en": "come closer (to)",
+       "lv": "nærme sig",
+       "ipa": "kam KLÅUsa (tu)"
+      },
+      {
+       "id": "v.6",
+       "en": "I come closer",
+       "lv": "jeg nærmer mig",
+       "ipa": "aj kam KLÅUsa"
+      },
+      {
+       "id": "v.7",
+       "en": "you come closer",
+       "lv": "du nærmer dig",
+       "ipa": "ju: kam KLÅUsa"
+      },
+      {
+       "id": "v.8",
+       "en": "give",
+       "lv": "give",
+       "ipa": "giv"
+      },
+      {
+       "id": "v.9",
+       "en": "I give",
+       "lv": "jeg giver",
+       "ipa": "aj giv"
+      },
+      {
+       "id": "v.10",
+       "en": "you give",
+       "lv": "du giver",
+       "ipa": "ju: giv"
+      },
+      {
+       "id": "v.11",
+       "en": "he gives",
+       "lv": "han giver",
+       "ipa": "hi: givz"
+      },
+      {
+       "id": "v.12",
+       "en": "the farmer",
+       "lv": "landmand (kvinde)",
+       "ipa": "dhe FA:ma"
+      },
+      {
+       "id": "v.13",
+       "en": "the bread",
+       "lv": "brød",
+       "ipa": "dhe bred"
+      },
+      {
+       "id": "v.14",
+       "en": "the milk",
+       "lv": "mælk",
+       "ipa": "dhe milk"
+      },
+      {
+       "id": "v.15",
+       "en": "obey",
+       "lv": "adlyde",
+       "ipa": "eBÆI"
+      },
+      {
+       "id": "v.16",
+       "en": "the farmer",
+       "lv": "landmand (mand)",
+       "ipa": "dhe FA:ma"
+      },
+      {
+       "id": "v.17",
+       "en": "belong to",
+       "lv": "tilhøre",
+       "ipa": "biLÅNG tu"
+      },
+      {
+       "id": "v.18",
+       "en": "the field",
+       "lv": "mark",
+       "ipa": "dhe fi:ld"
+      },
+      {
+       "id": "v.19",
+       "en": "the fields",
+       "lv": "marker",
+       "ipa": "dhe fi:ldz"
+      },
+      {
+       "id": "v.20",
+       "en": "the meadow",
+       "lv": "eng",
+       "ipa": "dhe MEdåu"
+      },
+      {
+       "id": "v.21",
+       "en": "the meadows",
+       "lv": "enge",
+       "ipa": "dhe MEdåuz"
+      },
+      {
+       "id": "v.22",
+       "en": "the forest",
+       "lv": "skov",
+       "ipa": "dhe FÅrist"
+      },
+      {
+       "id": "v.23",
+       "en": "the forests",
+       "lv": "skove",
+       "ipa": "dhe FÅrists"
+      },
+      {
+       "id": "v.24",
+       "en": "the farmer",
+       "lv": "bonde (mand)",
+       "ipa": "dhe FA:ma"
+      },
+      {
+       "id": "v.25",
+       "en": "the farmer",
+       "lv": "bonde (kvinde)",
+       "ipa": "dhe FA:ma"
+      },
+      {
+       "id": "v.32",
+       "lv": "Landmand og bonde, både mand og kvinde, er på engelsk ét og samme ord: *farmer*."
+      },
+      {
+       "id": "v.26",
+       "en": "follow",
+       "lv": "følge (efter)",
+       "ipa": "FÅlåu"
+      },
+      {
+       "id": "v.27",
+       "en": "the hunter",
+       "lv": "jæger",
+       "ipa": "dhe HANta"
+      },
+      {
+       "id": "v.28",
+       "en": "loyal",
+       "lv": "tro, trofast",
+       "ipa": "LÅJel"
+      },
+      {
+       "id": "v.29",
+       "en": "him, her",
+       "lv": "ham, hende",
+       "ipa": "him, hø:"
+      },
+      {
+       "id": "v.30",
+       "en": "them",
+       "lv": "dem",
+       "ipa": "dhem"
+      },
+      {
+       "id": "v.31",
+       "en": "the parents",
+       "lv": "forældre",
+       "ipa": "dhe PÆArents"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatik",
+   "groups": [
+    {
+     "title": "Til hvem? — *who … to?*",
+     "id": "g-kam",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Ligesom på dansk bøjes engelske navneord ikke i kasus; kun ejerskab (hvis?) vises med *'s*. Ordstillingen eller forholdsordet *to* viser, hvem der får noget. I spørgsmål står *to* som regel sidst i sætningen."
+      },
+      {
+       "id": "g1.2",
+       "en": "Who is the farmer giving bread to?",
+       "lv": "Hvem giver landmanden brød til?"
+      },
+      {
+       "id": "g1.3",
+       "en": "The farmer is giving the child bread.",
+       "lv": "Landmanden giver barnet brød."
+      }
+     ]
+    },
+    {
+     "title": "Ental",
+     "id": "g-vsk",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Med *to* ændres kun det, der står foran navneordet. Selve ordet forbliver det samme."
+      },
+      {
+       "id": "g2.1",
+       "en": "the son → to the son",
+       "lv": "sønnen → til sønnen"
+      },
+      {
+       "id": "g2.2",
+       "en": "the daughter → to the daughter",
+       "lv": "datteren → til datteren"
+      },
+      {
+       "id": "g2.3",
+       "en": "the child → to the child",
+       "lv": "barnet → til barnet"
+      },
+      {
+       "id": "g2.4",
+       "en": "a son → to a son",
+       "lv": "en søn → til en søn"
+      },
+      {
+       "id": "g2.5",
+       "en": "a mother → to a mother",
+       "lv": "en mor → til en mor"
+      }
+     ]
+    },
+    {
+     "title": "Flertal",
+     "id": "g-dsk",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "I flertal er det på samme måde."
+      },
+      {
+       "id": "g3.1",
+       "en": "the sons → to the sons",
+       "lv": "sønnerne → til sønnerne"
+      },
+      {
+       "id": "g3.2",
+       "en": "the daughters → to the daughters",
+       "lv": "døtrene → til døtrene"
+      },
+      {
+       "id": "g3.3",
+       "en": "the children → to the children",
+       "lv": "børnene → til børnene"
+      }
+     ]
+    },
+    {
+     "title": "To ordstillinger",
+     "id": "g-kartiba",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Efter *give* kan man sige det på to måder. Hvis man først nævner, hvem der får noget, er der ikke noget *to*. Hvis man først nævner, hvad man giver, skal der *to* foran personen."
+      },
+      {
+       "id": "g4.2",
+       "en": "The father is giving his son a book.",
+       "lv": "Faren forærer sin søn en bog. (til hvem + hvad)"
+      },
+      {
+       "id": "g4.3",
+       "en": "The father is giving a book to his son.",
+       "lv": "Faren forærer en bog til sin søn. (hvad + *to* + til hvem)"
+      },
+      {
+       "id": "g4.4",
+       "en": "The father is giving him a book.",
+       "lv": "Faren forærer ham en bog."
+      },
+      {
+       "id": "g4.5",
+       "lv": "På dansk kan man nøjes med »sønnen«, men på engelsk siger man som regel, hvis søn det er: *his son*, *her daughter*, *their parents*."
+      }
+     ]
+    },
+    {
+     "title": "Med *to* eller uden *to*?",
+     "id": "g-to",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Man kan ikke altid gætte, om der skal *to* foran personen. Disse ord skal læres sammen med *to* eller uden."
+      },
+      {
+       "id": "g5.2",
+       "en": "belong to, come closer to, be loyal to",
+       "lv": "tilhøre, nærme sig, være tro mod — med *to*"
+      },
+      {
+       "id": "g5.3",
+       "en": "obey, follow",
+       "lv": "adlyde, følge efter — uden *to*"
+      },
+      {
+       "id": "g5.4",
+       "en": "The father is calling his son.",
+       "lv": "Faren kalder på sin søn."
+      },
+      {
+       "id": "g5.5",
+       "en": "The father is coming closer to his son.",
+       "lv": "Faren nærmer sig sin søn."
+      }
+     ]
+    },
+    {
+     "title": "*give* — give",
+     "id": "g-give",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "*give* betyder både »give« og »forære«. Hvis man vil sige tydeligt, at det er en gave, tilføjer man *as a present*."
+      },
+      {
+       "id": "g6.1",
+       "en": "I give",
+       "lv": "jeg giver"
+      },
+      {
+       "id": "g6.2",
+       "en": "you give",
+       "lv": "du giver"
+      },
+      {
+       "id": "g6.3",
+       "en": "he / she gives",
+       "lv": "han / hun giver"
+      },
+      {
+       "id": "g6.4",
+       "en": "we give",
+       "lv": "vi giver"
+      },
+      {
+       "id": "g6.5",
+       "en": "you give",
+       "lv": "I giver"
+      },
+      {
+       "id": "g6.6",
+       "en": "they give",
+       "lv": "de giver"
+      }
+     ]
+    },
+    {
+     "title": "*come closer* — nærme sig",
+     "id": "g-closer",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Ordret betyder det »komme tættere på«. Kun *come* ændrer sig; foran personen eller tingen sætter man *to*."
+      },
+      {
+       "id": "g7.1",
+       "en": "I come closer",
+       "lv": "jeg nærmer mig"
+      },
+      {
+       "id": "g7.2",
+       "en": "you come closer",
+       "lv": "du nærmer dig"
+      },
+      {
+       "id": "g7.3",
+       "en": "he / she comes closer",
+       "lv": "han / hun nærmer sig"
+      },
+      {
+       "id": "g7.4",
+       "en": "we come closer",
+       "lv": "vi nærmer os"
+      },
+      {
+       "id": "g7.5",
+       "en": "you come closer",
+       "lv": "I nærmer jer"
+      },
+      {
+       "id": "g7.6",
+       "en": "they come closer",
+       "lv": "de nærmer sig"
+      }
+     ]
+    },
+    {
+     "title": "Hvor man tilføjer -s",
+     "id": "g-s",
+     "items": [
+      {
+       "id": "g8.1",
+       "en": "I follow, you follow, he follows",
+       "lv": "følge (efter)"
+      },
+      {
+       "id": "g8.2",
+       "en": "I obey, you obey, he obeys",
+       "lv": "adlyde (foran y står der en vokal, derfor bliver y stående)"
+      },
+      {
+       "id": "g8.3",
+       "en": "it belongs, they belong",
+       "lv": "tilhøre"
+      },
+      {
+       "id": "g8.4",
+       "lv": "*belong* bruges ikke med -ing: *The forest belongs to the farmer.* — Skoven tilhører bonden."
+      }
+     ]
+    },
+    {
+     "title": "Uden kendeord",
+     "id": "g-bez",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Stoffer og mange madvarer, for eksempel brød og mælk, kan man ikke tælle, og derfor står der ikke *a* foran dem (men: *an apple*). Når man taler om brød eller mælk i almindelighed, er der heller ikke noget *the*."
+      },
+      {
+       "id": "g9.2",
+       "en": "The farmer is giving the child bread and milk.",
+       "lv": "Landmanden giver barnet brød og mælk."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Udtale",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Bogstaverne ow sidst i et ord udtales ofte som åu: *meadow* (MEdåu), *follow* (FÅlåu)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Bogstaverne ea kan også lyde som et kort e: *bread* (bred), *meadow* (MEdåu)."
+      },
+      {
+       "id": "i.3",
+       "lv": "I ordet *closer* udtales bogstavet s som s, ikke z: *closer* (KLÅUsa)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Bogstaverne ie midt i et ord lyder ofte som et langt i (i:): *field* (fi:ld)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Bogstaverne ey i ordet *obey* lyder som æi: *obey* (eBÆI)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Øvelse",
+   "intro": "Efter *call* (kalde på) nævner man personen med det samme. Efter *come closer* (nærme sig) skal der *to*.",
+   "groups": [
+    {
+     "title": "Indsæt *the* eller *to the*",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "en": "The father is calling ... man.",
+       "answer": "The father is calling the man."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "en": "The father is coming closer ... farmer.",
+       "answer": "The father is coming closer to the farmer."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "en": "The father is calling ... woman.",
+       "answer": "The father is calling the woman."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "en": "The father is calling ... child.",
+       "answer": "The father is calling the child."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "en": "The father is coming closer ... daughter.",
+       "answer": "The father is coming closer to the daughter."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "en": "The father is coming closer ... teacher.",
+       "answer": "The father is coming closer to the teacher."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "en": "The father is calling ... son.",
+       "answer": "The father is calling the son."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "en": "The father is coming closer ... carpenter.",
+       "answer": "The father is coming closer to the carpenter."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "en": "The father is calling ... young woman.",
+       "answer": "The father is calling the young woman."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "en": "The father is calling ... teacher.",
+       "answer": "The father is calling the teacher."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "en": "The father is coming closer ... girl.",
+       "answer": "The father is coming closer to the girl."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "en": "The father is calling ... aunt.",
+       "answer": "The father is calling the aunt."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "en": "The father is coming closer ... hunter.",
+       "answer": "The father is coming closer to the hunter."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "en": "The father is calling ... farmer.",
+       "answer": "The father is calling the farmer."
+      }
+     ]
+    },
+    {
+     "title": "Sæt i flertal",
+     "items": [
+      {
+       "id": "u.1",
+       "en": "The father is calling the man, the woman, the child, the son, the young woman, the aunt. → The father is calling the men, the women, the children, the sons, the young women, the aunts.",
+       "lv": "ental → flertal"
+      },
+      {
+       "id": "u.2",
+       "en": "The father is coming closer to the farmer, the daughter, the teacher, the carpenter, the girl, the hunter. → The father is coming closer to the farmers, the daughters, the teachers, the carpenters, the girls, the hunters.",
+       "lv": "ental → flertal"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Oversæt",
+   "intro": "Sig det på engelsk. Bagefter kan du se svaret på kortet. På engelsk er der ét ord for mand og kvinde: både mandlige og kvindelige landmænd er *the farmers*.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Hvem kalder faren på?",
+       "en": "Who is the father calling?",
+       "also": [
+        "Who's the father calling?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Han kalder på sin søn og sin datter.",
+       "en": "He is calling his son and his daughter.",
+       "also": [
+        "He's calling his son and his daughter.",
+        "He is calling his son and daughter.",
+        "He is calling the son and the daughter."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Hvem tilhører denne skov?",
+       "en": "Who does this forest belong to?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Denne skov tilhører bonden.",
+       "en": "This forest belongs to the farmer."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Hvem adlyder hunden?",
+       "en": "Who does the dog obey?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Hunden adlyder landmændene.",
+       "en": "The dog obeys the farmers."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Hvor mange hunde har jægeren?",
+       "en": "How many dogs does the hunter have?",
+       "also": [
+        "How many dogs has the hunter got?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Jægeren har fem hunde.",
+       "en": "The hunter has five dogs.",
+       "also": [
+        "The hunter has got five dogs."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Hvordan er hunden?",
+       "en": "What is the dog like?",
+       "also": [
+        "What's the dog like?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Hunden er trofast.",
+       "en": "The dog is loyal."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Hvordan er hundene?",
+       "en": "What are the dogs like?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Hundene er trofaste.",
+       "en": "The dogs are loyal."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Hvem nærmer sig eleverne?",
+       "en": "Who is coming closer to the pupils?",
+       "also": [
+        "Who's coming closer to the pupils?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Læreren nærmer sig eleverne.",
+       "en": "The teacher is coming closer to the pupils."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

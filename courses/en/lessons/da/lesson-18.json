@@ -1,0 +1,861 @@
+{
+ "id": "lesson18",
+ "title": "Lektion 18",
+ "subtitle": "hvorhen? / hvor?, to / into / onto, in / on / at",
+ "intro": "Attende lektion: where? (hvorhen? og hvor?), forholdsordene to, into, onto og in, on, at.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekst / Læsning",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Where are you going?",
+       "lv": "Hvor går du hen?"
+      },
+      {
+       "id": "d.2",
+       "en": "I am going to the table.",
+       "lv": "Jeg går hen til bordet."
+      },
+      {
+       "id": "d.3",
+       "en": "Where are you standing?",
+       "lv": "Hvor står du?"
+      },
+      {
+       "id": "d.4",
+       "en": "I am standing at the table.",
+       "lv": "Jeg står ved bordet."
+      },
+      {
+       "id": "d.5",
+       "en": "What are you carrying?",
+       "lv": "Hvad bærer du?"
+      },
+      {
+       "id": "d.6",
+       "en": "I am carrying a basket of apples.",
+       "lv": "Jeg bærer en kurv med æbler."
+      },
+      {
+       "id": "d.7",
+       "en": "Where are you putting the basket?",
+       "lv": "Hvor stiller du kurven?"
+      },
+      {
+       "id": "d.8",
+       "en": "I am putting the basket on the bench.",
+       "lv": "Jeg stiller kurven på bænken."
+      },
+      {
+       "id": "d.9",
+       "en": "Where is the basket?",
+       "lv": "Hvor står kurven?"
+      },
+      {
+       "id": "d.10",
+       "en": "The basket is on the bench.",
+       "lv": "Kurven står på bænken."
+      },
+      {
+       "id": "d.11",
+       "en": "There is a small basket on the floor.",
+       "lv": "På gulvet står der en lille kurv."
+      },
+      {
+       "id": "d.12",
+       "en": "Where are you putting the ten apples?",
+       "lv": "Hvor lægger du de ti æbler?"
+      },
+      {
+       "id": "d.13",
+       "en": "I am putting the ten apples into the small basket.",
+       "lv": "Jeg lægger de ti æbler i den lille kurv."
+      },
+      {
+       "id": "d.14",
+       "en": "Where are the apples?",
+       "lv": "Hvor er æblerne?"
+      },
+      {
+       "id": "d.15",
+       "en": "The apples are in the small basket.",
+       "lv": "Æblerne er i den lille kurv."
+      },
+      {
+       "id": "d.16",
+       "en": "There is a bucket of water on the floor.",
+       "lv": "På gulvet står der en spand med vand."
+      },
+      {
+       "id": "d.17",
+       "en": "Pour the water into the jug!",
+       "lv": "Hæld vandet i kanden!"
+      },
+      {
+       "id": "d.18",
+       "en": "Where are you pouring the water?",
+       "lv": "Hvor hælder du vandet?"
+      },
+      {
+       "id": "d.19",
+       "en": "I am pouring the water into the jug.",
+       "lv": "Jeg hælder vandet i kanden."
+      },
+      {
+       "id": "d.20",
+       "en": "Where is the water now?",
+       "lv": "Hvor er vandet nu?"
+      },
+      {
+       "id": "d.21",
+       "en": "The water is in the jug now.",
+       "lv": "Vandet er nu i kanden."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Gloser",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "where … (to)?",
+       "lv": "hvorhen?",
+       "ipa": "wæa … (tu)"
+      },
+      {
+       "id": "v.2",
+       "en": "where?",
+       "lv": "hvor?",
+       "ipa": "wæa"
+      },
+      {
+       "id": "v.3",
+       "en": "carry",
+       "lv": "bære",
+       "ipa": "KÆri"
+      },
+      {
+       "id": "v.4",
+       "en": "I carry",
+       "lv": "jeg bærer",
+       "ipa": "aj KÆri"
+      },
+      {
+       "id": "v.5",
+       "en": "you carry",
+       "lv": "du bærer",
+       "ipa": "ju: KÆri"
+      },
+      {
+       "id": "v.6",
+       "en": "he / she carries",
+       "lv": "han / hun bærer",
+       "ipa": "hi: / shi: KÆriz"
+      },
+      {
+       "id": "v.7",
+       "en": "the basket",
+       "lv": "kurv",
+       "ipa": "dhe BA:skit"
+      },
+      {
+       "id": "v.8",
+       "en": "the baskets",
+       "lv": "kurve",
+       "ipa": "dhe BA:skits"
+      },
+      {
+       "id": "v.9",
+       "en": "the small basket",
+       "lv": "lille kurv",
+       "ipa": "dhe små:l BA:skit"
+      },
+      {
+       "id": "v.10",
+       "en": "put",
+       "lv": "stille, lægge, sætte",
+       "ipa": "put"
+      },
+      {
+       "id": "v.11",
+       "en": "I put",
+       "lv": "jeg stiller, jeg lægger",
+       "ipa": "aj put"
+      },
+      {
+       "id": "v.12",
+       "en": "put in, put into",
+       "lv": "lægge i, stikke i",
+       "ipa": "put in, put INtu"
+      },
+      {
+       "id": "v.13",
+       "en": "the water",
+       "lv": "vand",
+       "ipa": "dhe WÅ:ta"
+      },
+      {
+       "id": "v.14",
+       "en": "pour",
+       "lv": "hælde",
+       "ipa": "på:"
+      },
+      {
+       "id": "v.15",
+       "en": "the jug",
+       "lv": "kande",
+       "ipa": "dhe djag"
+      },
+      {
+       "id": "v.16",
+       "en": "the jugs",
+       "lv": "kander",
+       "ipa": "dhe djagz"
+      },
+      {
+       "id": "v.17",
+       "en": "now",
+       "lv": "nu",
+       "ipa": "nau"
+      },
+      {
+       "id": "v.18",
+       "en": "at, by",
+       "lv": "ved, ved siden af",
+       "ipa": "æt, baj"
+      },
+      {
+       "id": "v.19",
+       "en": "in",
+       "lv": "i (hvor?)",
+       "ipa": "in"
+      },
+      {
+       "id": "v.27",
+       "en": "into",
+       "lv": "ind i, ned i (hvorhen?)",
+       "ipa": "INtu"
+      },
+      {
+       "id": "v.20",
+       "en": "on, onto",
+       "lv": "på (oven på noget)",
+       "ipa": "ån, ÅNtu"
+      },
+      {
+       "id": "v.21",
+       "en": "to",
+       "lv": "til, hen til (om retning)",
+       "ipa": "tu"
+      },
+      {
+       "id": "v.22",
+       "en": "the table",
+       "lv": "bord",
+       "ipa": "dhe TÆIbl"
+      },
+      {
+       "id": "v.23",
+       "en": "the bench",
+       "lv": "bænk",
+       "ipa": "dhe bentj"
+      },
+      {
+       "id": "v.24",
+       "en": "the floor",
+       "lv": "gulv",
+       "ipa": "dhe flå:"
+      },
+      {
+       "id": "v.25",
+       "en": "the bucket",
+       "lv": "spand",
+       "ipa": "dhe BAkit"
+      },
+      {
+       "id": "v.26",
+       "en": "the school bag",
+       "lv": "skoletaske",
+       "ipa": "dhe sku:l bæg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatik",
+   "groups": [
+    {
+     "title": "Hvorhen? og hvor? — *where?*",
+     "id": "g-where",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "*where?* betyder på engelsk både »hvorhen?« og »hvor?«. Verbet og forholdsordet viser forskellen: om retning *to*, *into*, *onto*, om sted *in*, *on*, *at*."
+      },
+      {
+       "id": "g1.2",
+       "lv": "»Hvor … hen?« hedder på engelsk det samme som »hvor?«: *Where are you going?* — Hvor går du hen? I samtale hører man nogle gange *to* til sidst, men det er bedre at lade være med at sige det."
+      }
+     ]
+    },
+    {
+     "title": "Hvorhen? — *to*",
+     "id": "g-to",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Når handlingen viser en retning (gå, komme, løbe et sted hen), bruger man *to*."
+      },
+      {
+       "id": "g2.1",
+       "en": "I am going to the table.",
+       "lv": "Jeg går hen til bordet."
+      },
+      {
+       "id": "g2.2",
+       "en": "The children are going to the forest.",
+       "lv": "Børnene går ud i skoven."
+      },
+      {
+       "id": "g2.3",
+       "en": "The farmer is going to the kitchen.",
+       "lv": "Landmanden går ud i køkkenet."
+      }
+     ]
+    },
+    {
+     "title": "Hvor? — *in*, *on*, *at*",
+     "id": "g-in",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Når det handler om, hvor noget er, bruger man *in* (inde i), *on* (på, oven på) eller *at* (ved)."
+      },
+      {
+       "id": "g3.1",
+       "en": "The basket is on the bench.",
+       "lv": "Kurven står på bænken."
+      },
+      {
+       "id": "g3.2",
+       "en": "The apples are in the small basket.",
+       "lv": "Æblerne er i den lille kurv."
+      },
+      {
+       "id": "g3.3",
+       "en": "I am standing at the table.",
+       "lv": "Jeg står ved bordet."
+      }
+     ]
+    },
+    {
+     "title": "Stille, lægge og hælde",
+     "id": "g-put",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Hvis noget kommer ind i noget, siger man *into*; hvis det kommer op på noget — *onto*. Efter *put* er *in* og *on* ofte nok."
+      },
+      {
+       "id": "g4.2",
+       "en": "I am putting the basket on the bench.",
+       "lv": "Jeg stiller kurven på bænken."
+      },
+      {
+       "id": "g4.3",
+       "en": "I am pouring the water into the jug.",
+       "lv": "Jeg hælder vandet i kanden."
+      },
+      {
+       "id": "g4.4",
+       "en": "I am putting the exercise books into the school bag.",
+       "lv": "Jeg lægger hæfterne i skoletasken."
+      },
+      {
+       "id": "g4.5",
+       "en": "The dog is jumping onto the bench.",
+       "lv": "Hunden springer op på bænken."
+      }
+     ]
+    },
+    {
+     "title": "*at*, *by* og *on top of*",
+     "id": "g-by",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "at the table",
+       "lv": "ved bordet"
+      },
+      {
+       "id": "g5.2",
+       "en": "by the tree",
+       "lv": "ved træet"
+      },
+      {
+       "id": "g5.3",
+       "en": "on top of the wardrobe",
+       "lv": "oven på skabet"
+      },
+      {
+       "id": "g5.4",
+       "lv": "*by* betyder »ved, ved siden af«. *on top of* bruges, når man vil sige tydeligt, at noget er helt oppe på noget."
+      }
+     ]
+    },
+    {
+     "title": "Verber med hvorhen?",
+     "id": "g-virz",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "Disse verber viser ofte en retning: efter dem kommer *to*, *into* eller *onto*."
+      },
+      {
+       "id": "g6.1",
+       "en": "go",
+       "lv": "gå"
+      },
+      {
+       "id": "g6.2",
+       "en": "come",
+       "lv": "komme"
+      },
+      {
+       "id": "g6.3",
+       "en": "run",
+       "lv": "løbe"
+      },
+      {
+       "id": "g6.4",
+       "en": "fly",
+       "lv": "flyve"
+      },
+      {
+       "id": "g6.5",
+       "en": "jump",
+       "lv": "springe"
+      },
+      {
+       "id": "g6.6",
+       "en": "climb",
+       "lv": "gå op, klatre op"
+      }
+     ]
+    },
+    {
+     "title": "Verber med hvor?",
+     "id": "g-vieta",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Disse verber viser ofte et sted: efter dem kommer *in*, *on* eller *at*."
+      },
+      {
+       "id": "g7.1",
+       "en": "be",
+       "lv": "være, befinde sig"
+      },
+      {
+       "id": "g7.2",
+       "en": "work",
+       "lv": "arbejde"
+      },
+      {
+       "id": "g7.3",
+       "en": "live",
+       "lv": "bo, leve"
+      },
+      {
+       "id": "g7.4",
+       "en": "sit",
+       "lv": "sidde"
+      },
+      {
+       "id": "g7.5",
+       "en": "play",
+       "lv": "spille, lege"
+      },
+      {
+       "id": "g7.6",
+       "en": "stand",
+       "lv": "stå"
+      }
+     ]
+    },
+    {
+     "title": "Uden *to*",
+     "id": "g-home",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Foran *home* (hjem), *here* (herhen) og *there* (derhen) bruger man ikke *to* om retning: *I am going home.* — Jeg går hjem. *Come here!* — Kom her!"
+      }
+     ]
+    },
+    {
+     "title": "Ord for stoffer",
+     "id": "g-viela",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Ord for stoffer står som regel uden kendeord."
+      },
+      {
+       "id": "g9.2",
+       "en": "I drink milk.",
+       "lv": "Jeg drikker mælk."
+      },
+      {
+       "id": "g9.3",
+       "en": "There is water in the bucket.",
+       "lv": "Der er vand i spanden."
+      },
+      {
+       "id": "g9.4",
+       "lv": "Når man taler om en bestemt mængde af et stof, bruger man *the*."
+      },
+      {
+       "id": "g9.5",
+       "en": "I am pouring the water into the jug.",
+       "lv": "Jeg hælder vandet i kanden."
+      },
+      {
+       "id": "g9.6",
+       "lv": "En beholder med indhold betegnes med *of*: *a basket of apples* — en kurv med æbler, *a bucket of water* — en spand med vand."
+      }
+     ]
+    },
+    {
+     "title": "*in* + sted på dansk",
+     "id": "g-lok",
+     "items": [
+      {
+       "id": "g10.1",
+       "lv": "*in* + sted svarer på dansk ofte til »i«."
+      },
+      {
+       "id": "g10.2",
+       "en": "in the bucket",
+       "lv": "i spanden"
+      },
+      {
+       "id": "g10.3",
+       "en": "in the room",
+       "lv": "i værelset"
+      }
+     ]
+    },
+    {
+     "title": "*put* og *carry*",
+     "id": "g-putf",
+     "items": [
+      {
+       "id": "g11.0",
+       "lv": "Foran -ing fordobler *put* bogstavet t: *putting*. I *carry* bliver y til ie efter *he* og *she*: *he carries*."
+      },
+      {
+       "id": "g11.1",
+       "en": "I put",
+       "lv": "jeg stiller, jeg lægger"
+      },
+      {
+       "id": "g11.2",
+       "en": "you put",
+       "lv": "du stiller, du lægger"
+      },
+      {
+       "id": "g11.3",
+       "en": "he / she puts",
+       "lv": "han / hun stiller, lægger"
+      },
+      {
+       "id": "g11.4",
+       "en": "we put",
+       "lv": "vi stiller, vi lægger"
+      },
+      {
+       "id": "g11.5",
+       "en": "you put",
+       "lv": "I stiller, I lægger"
+      },
+      {
+       "id": "g11.6",
+       "en": "they put",
+       "lv": "de stiller, de lægger"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Udtale",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "I ordet *where* udtales bogstavet h ikke: *where* (wæa)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Bogstavet u i ordet *put* lyder som u, men i ordene *jug* og *bucket* som et kort a: *put* (put), *jug* (djag), *bucket* (BAkit)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Bogstavet j lyder som dj, ligesom j i »job«: *jug* (djag), *jump* (djamp)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Bogstaverne our i ordet *pour* lyder som et langt å (å:): *pour* (på:)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Sidst i ordet *climb* udtales b ikke: *climb* (klajm)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Øvelse",
+   "intro": "Hvor går man hen? — *to*. Hvor stiller man noget? — *on*. Hvor er noget? — *in*, *on*, *at* eller *by*. Svar på spørgsmålet.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "Where is the girl going? (the forest, the garden, the meadow, the yard) → The girl is going to the forest, to the garden, to the meadow, to the yard.",
+       "lv": "spørgsmål → svar"
+      },
+      {
+       "id": "u.2",
+       "en": "Where is she playing? (the forest, the garden, the meadow, the yard) → She is playing in the forest, in the garden, in the meadow, in the yard.",
+       "lv": "spørgsmål → svar"
+      },
+      {
+       "id": "u.3",
+       "en": "Where is the farmer going? (the kitchen, the room, the hall, the cellar) → The farmer is going to the kitchen, to the room, to the hall, to the cellar.",
+       "lv": "spørgsmål → svar"
+      },
+      {
+       "id": "u.4",
+       "en": "Where is she working? (the kitchen, the room, the hall, the cellar) → She is working in the kitchen, in the room, in the hall, in the cellar.",
+       "lv": "spørgsmål → svar"
+      },
+      {
+       "id": "u.5",
+       "en": "Where are you putting the plate? (the bench, the chair, the table, the windowsill) → I am putting the plate on the bench, on the chair, on the table, on the windowsill.",
+       "lv": "spørgsmål → svar"
+      },
+      {
+       "id": "u.6",
+       "en": "Where is the plate? (the bench, the chair, the table, the windowsill) → The plate is on the bench, on the chair, on the table, on the windowsill.",
+       "lv": "spørgsmål → svar"
+      },
+      {
+       "id": "u.7",
+       "en": "Where is the man going? (this window, that table, the wall, the tree) → The man is going to this window, to that table, to the wall, to the tree.",
+       "lv": "spørgsmål → svar"
+      },
+      {
+       "id": "u.8",
+       "en": "Where is the man standing? (this window, that table, the wall, the tree) → The man is standing at this window, at that table, by the wall, by the tree.",
+       "lv": "spørgsmål → svar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Oversæt",
+   "intro": "Sig det på engelsk. Bagefter kan du se svaret på kortet.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Hvor går pedellen hen?",
+       "en": "Where is the caretaker going?",
+       "also": [
+        "Where's the caretaker going?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Han går ind i værelset.",
+       "en": "He is going into the room.",
+       "also": [
+        "He's going into the room.",
+        "He is going to the room."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Hvor arbejder han?",
+       "en": "Where is he working?",
+       "also": [
+        "Where's he working?",
+        "Where does he work?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Han arbejder i værelset.",
+       "en": "He is working in the room.",
+       "also": [
+        "He's working in the room.",
+        "He works in the room."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Manden stiller bænken ved vinduet.",
+       "en": "The man is putting the bench by the window.",
+       "also": [
+        "The man is putting the bench at the window.",
+        "The man is putting the bench next to the window."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Bænken står ved vinduet.",
+       "en": "The bench is by the window.",
+       "also": [
+        "The bench is at the window.",
+        "The bench is next to the window."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Børnene går ud i skoven.",
+       "en": "The children are going to the forest.",
+       "also": [
+        "The children are going into the forest."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "De plukker bær i skoven.",
+       "en": "They are picking berries in the forest.",
+       "also": [
+        "They're picking berries in the forest."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "De finder mange bær i skoven.",
+       "en": "They are finding a lot of berries in the forest.",
+       "also": [
+        "They're finding a lot of berries in the forest.",
+        "They find a lot of berries in the forest.",
+        "They find many berries in the forest."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Moren stiller kurven op på skabet.",
+       "en": "The mother is putting the basket on top of the wardrobe.",
+       "also": [
+        "The mother is putting the basket on the wardrobe."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kurven står på skabet.",
+       "en": "The basket is on top of the wardrobe.",
+       "also": [
+        "The basket is on the wardrobe."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Eleven lægger hæfterne i skoletasken.",
+       "en": "The pupil is putting the exercise books into the school bag.",
+       "also": [
+        "The pupil is putting the exercise books in the school bag.",
+        "The pupil is putting his exercise books into his school bag."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Hvor er hæfterne?",
+       "en": "Where are the exercise books?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Hæfterne er nu i skoletasken.",
+       "en": "The exercise books are in the school bag now.",
+       "also": [
+        "The exercise books are now in the school bag.",
+        "Now the exercise books are in the school bag."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Hvor går læreren hen?",
+       "en": "Where is the teacher going?",
+       "also": [
+        "Where's the teacher going?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Han går ind i klassen.",
+       "en": "He is going into the classroom.",
+       "also": [
+        "He's going into the classroom.",
+        "He is going to the classroom."
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Hvor sidder læreren?",
+       "en": "Where is the teacher sitting?",
+       "also": [
+        "Where's the teacher sitting?"
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Læreren sidder i klassen.",
+       "en": "The teacher is sitting in the classroom."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

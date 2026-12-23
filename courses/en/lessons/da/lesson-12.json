@@ -1,0 +1,801 @@
+{
+ "id": "lesson12",
+ "title": "Lektion 12",
+ "subtitle": "Gradbøjning, than / as ... as, alder, tillægsord og farver",
+ "intro": "Tolvte lektion: gradbøjning, than og as ... as, alder, tillægsord og farver.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialoger / sætninger",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "What is your name? My name is Jack Pitt.",
+       "lv": "Hvad hedder du? Jeg hedder Jack Pitt."
+      },
+      {
+       "id": "d.2",
+       "en": "How many brothers do you have, Jack? I have one brother.",
+       "lv": "Hvor mange brødre har du, Jack? Jeg har én bror."
+      },
+      {
+       "id": "d.3",
+       "en": "What is his name? His name is Max.",
+       "lv": "Hvad hedder han? Han hedder Max."
+      },
+      {
+       "id": "d.4",
+       "en": "Is Max tall? No, he is shorter than me.",
+       "lv": "Er Max høj? Nej, han er lavere end mig."
+      },
+      {
+       "id": "d.5",
+       "en": "How old are you? I am twelve years old.",
+       "lv": "Hvor gammel er du? Jeg er tolv år."
+      },
+      {
+       "id": "d.6",
+       "en": "How old is Max? Max is ten years old.",
+       "lv": "Hvor gammel er Max? Max er ti år gammel."
+      },
+      {
+       "id": "d.7",
+       "en": "How many sisters do you have? I have two sisters.",
+       "lv": "Hvor mange søstre har du? Jeg har to søstre."
+      },
+      {
+       "id": "d.8",
+       "en": "What are their names? Their names are Ella and Ivy.",
+       "lv": "Hvad hedder de? De hedder Ella og Ivy."
+      },
+      {
+       "id": "d.9",
+       "en": "Ivy is older than me; she is thirteen years old.",
+       "lv": "Ivy er ældre end mig; hun er tretten år gammel."
+      },
+      {
+       "id": "d.10",
+       "en": "She is as old as my cousin.",
+       "lv": "Hun er lige så gammel som min fætter."
+      },
+      {
+       "id": "d.11",
+       "en": "Who is the oldest? The grandmother is the oldest.",
+       "lv": "Hvem er ældst? Bedstemoren er ældst."
+      },
+      {
+       "id": "d.12",
+       "en": "Who is older, Mrs Miller or the teacher?",
+       "lv": "Hvem er ældst, fru Miller eller læreren?"
+      },
+      {
+       "id": "d.13",
+       "en": "Mrs Miller is as old as the teacher.",
+       "lv": "Fru Miller er lige så gammel som læreren."
+      },
+      {
+       "id": "d.14",
+       "en": "Who is the youngest? Ella is the youngest.",
+       "lv": "Hvem er yngst? Ella er yngst."
+      },
+      {
+       "id": "d.15",
+       "en": "The brother is lazy, but the sister is hard-working.",
+       "lv": "Broren er doven, men søsteren er flittig."
+      },
+      {
+       "id": "d.16",
+       "en": "The pupil is short, but the teacher is tall.",
+       "lv": "Eleven er lav, men læreren er høj."
+      },
+      {
+       "id": "d.17",
+       "en": "The pupil is young, but the teacher is old.",
+       "lv": "Eleven er ung, men læreren er gammel."
+      },
+      {
+       "id": "d.18",
+       "en": "The son is healthy, but the daughter is ill.",
+       "lv": "Sønnen er rask, men datteren er syg."
+      },
+      {
+       "id": "d.19",
+       "en": "The pen is blue; the pencil is brown.",
+       "lv": "Kuglepennen er blå, blyanten er brun."
+      },
+      {
+       "id": "d.20",
+       "en": "The ruler is yellow; the rubber is grey.",
+       "lv": "Linealen er gul, viskelæderet er gråt."
+      },
+      {
+       "id": "d.21",
+       "en": "The tree is green; the flower is red.",
+       "lv": "Træet er grønt, blomsten er rød."
+      },
+      {
+       "id": "d.22",
+       "en": "The ink is black; the chalk is white.",
+       "lv": "Blækket er sort, kridtet er hvidt."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Ord",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "be called",
+       "lv": "hedde",
+       "ipa": "bi: kå:ld"
+      },
+      {
+       "id": "v.2",
+       "en": "what is your name?",
+       "lv": "hvad hedder du?",
+       "ipa": "wåt iz jå: næim"
+      },
+      {
+       "id": "v.3",
+       "en": "my name is",
+       "lv": "jeg hedder",
+       "ipa": "maj næim iz"
+      },
+      {
+       "id": "v.4",
+       "en": "the pit",
+       "lv": "hul",
+       "ipa": "dhe pit"
+      },
+      {
+       "id": "v.5",
+       "en": "how many?",
+       "lv": "hvor mange?",
+       "ipa": "hau MEni"
+      },
+      {
+       "id": "v.6",
+       "en": "tall",
+       "lv": "høj (om et menneske)",
+       "ipa": "tå:l"
+      },
+      {
+       "id": "v.7",
+       "en": "short",
+       "lv": "lav (om et menneske)",
+       "ipa": "shå:t"
+      },
+      {
+       "id": "v.8",
+       "en": "shorter than me",
+       "lv": "lavere end mig",
+       "ipa": "SHÅ:ta dhæn mi:"
+      },
+      {
+       "id": "v.9",
+       "en": "older",
+       "lv": "ældre",
+       "ipa": "ÅULda"
+      },
+      {
+       "id": "v.10",
+       "en": "young",
+       "lv": "ung",
+       "ipa": "jang"
+      },
+      {
+       "id": "v.11",
+       "en": "younger",
+       "lv": "yngre",
+       "ipa": "JANGga"
+      },
+      {
+       "id": "v.12",
+       "en": "as old as",
+       "lv": "lige så gammel som",
+       "ipa": "æz åuld æz"
+      },
+      {
+       "id": "v.13",
+       "en": "my",
+       "lv": "min, mit",
+       "ipa": "maj"
+      },
+      {
+       "id": "v.14",
+       "en": "the cousin",
+       "lv": "fætter (også kusine)",
+       "ipa": "dhe KAZen"
+      },
+      {
+       "id": "v.15",
+       "en": "the oldest",
+       "lv": "den ældste",
+       "ipa": "dhi: ÅULdist"
+      },
+      {
+       "id": "v.16",
+       "en": "the youngest",
+       "lv": "den yngste",
+       "ipa": "dhe JANGgist"
+      },
+      {
+       "id": "v.17",
+       "en": "lazy",
+       "lv": "doven",
+       "ipa": "LÆIzi"
+      },
+      {
+       "id": "v.18",
+       "en": "hard-working",
+       "lv": "flittig",
+       "ipa": "ha:d WØ:king"
+      },
+      {
+       "id": "v.19",
+       "en": "blue",
+       "lv": "blå",
+       "ipa": "blu:"
+      },
+      {
+       "id": "v.20",
+       "en": "brown",
+       "lv": "brun",
+       "ipa": "braun"
+      },
+      {
+       "id": "v.21",
+       "en": "yellow",
+       "lv": "gul",
+       "ipa": "JELåu"
+      },
+      {
+       "id": "v.22",
+       "en": "the ruler",
+       "lv": "lineal",
+       "ipa": "dhe RU:la"
+      },
+      {
+       "id": "v.23",
+       "en": "grey",
+       "lv": "grå",
+       "ipa": "græi"
+      },
+      {
+       "id": "v.24",
+       "en": "the tree",
+       "lv": "træ",
+       "ipa": "dhe tri:"
+      },
+      {
+       "id": "v.25",
+       "en": "green",
+       "lv": "grøn",
+       "ipa": "gri:n"
+      },
+      {
+       "id": "v.26",
+       "en": "the flower",
+       "lv": "blomst",
+       "ipa": "dhe FLAUa"
+      },
+      {
+       "id": "v.27",
+       "en": "red",
+       "lv": "rød",
+       "ipa": "red"
+      },
+      {
+       "id": "v.28",
+       "en": "the ink",
+       "lv": "blæk",
+       "ipa": "dhi: ink"
+      },
+      {
+       "id": "v.29",
+       "en": "the chalk",
+       "lv": "kridt",
+       "ipa": "dhe tjå:k"
+      },
+      {
+       "id": "v.30",
+       "en": "white",
+       "lv": "hvid",
+       "ipa": "wajt"
+      },
+      {
+       "id": "v.31",
+       "en": "black",
+       "lv": "sort",
+       "ipa": "blæk"
+      },
+      {
+       "id": "v.32",
+       "en": "the son, the daughter",
+       "lv": "søn, datter",
+       "ipa": "dhe san, dhe DÅ:ta"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Udtale",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Bogstavet o i ordet *old* udtales som åu: (åuld). På samme måde lyder ow sidst i ordet *yellow*: (JELåu)."
+      },
+      {
+       "id": "i.2",
+       "lv": "I ordet *chalk* udtales bogstavet l ikke: (tjå:k). I ordet *white* udtales h ikke: (wajt), og i ordet *daughter* udtales gh ikke: (DÅ:ta)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Sidst i ordet *young* er der kun én lyd, ng (jang), men i ordene *younger* og *youngest* hører man også et g efter den: (JANGga), (JANGgist)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatik",
+   "groups": [
+    {
+     "title": "Højere grad (komparativ)",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Korte tillægsord får endelsen -er. Foran længere ord sætter man *more* (mere). Man sammenligner med *than* (end)."
+      },
+      {
+       "id": "g1.2",
+       "en": "tall — taller",
+       "lv": "høj — højere"
+      },
+      {
+       "id": "g1.3",
+       "en": "short — shorter",
+       "lv": "kort, lav — kortere, lavere"
+      },
+      {
+       "id": "g1.4",
+       "en": "big — bigger",
+       "lv": "stor — større (g fordobles)"
+      },
+      {
+       "id": "g1.5",
+       "en": "lazy — lazier",
+       "lv": "doven — dovnere (y bliver til i)"
+      },
+      {
+       "id": "g1.6",
+       "en": "hard-working — more hard-working",
+       "lv": "flittig — flittigere"
+      },
+      {
+       "id": "g1.7",
+       "en": "Max is shorter than me.",
+       "lv": "Max er lavere end mig."
+      },
+      {
+       "id": "g1.8",
+       "lv": "I samtale siger man *than me*. Man kan også sige *than I am* — end jeg er."
+      }
+     ]
+    },
+    {
+     "title": "Lighed: *as ... as*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Lighed udtrykkes med *as ... as* (lige så ... som). Tillægsordet står i grundformen."
+      },
+      {
+       "id": "g2.2",
+       "en": "Ivy is as tall as my cousin.",
+       "lv": "Ivy er lige så høj som min fætter."
+      },
+      {
+       "id": "g2.3",
+       "en": "Ivy is as old as my cousin.",
+       "lv": "Ivy er lige så gammel som min fætter."
+      },
+      {
+       "id": "g2.4",
+       "en": "Max is not as tall as Ralph.",
+       "lv": "Max er ikke så høj som Ralph."
+      }
+     ]
+    },
+    {
+     "title": "Højeste grad (superlativ)",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Den højeste grad dannes med *the* og endelsen -est: *the tallest*. Foran længere ord sætter man *the most*: *the most hard-working*."
+      },
+      {
+       "id": "g3.2",
+       "en": "Ella is the youngest.",
+       "lv": "Ella er den yngste."
+      },
+      {
+       "id": "g3.3",
+       "en": "The grandmother is the oldest.",
+       "lv": "Bedstemoren er den ældste."
+      }
+     ]
+    },
+    {
+     "title": "Alder",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Om alder bruger man ikke *have*, men *am*, *is* eller *are*, ligesom man på dansk siger »jeg er ti år«."
+      },
+      {
+       "id": "g4.2",
+       "en": "I am ten years old.",
+       "lv": "Jeg er ti år gammel."
+      },
+      {
+       "id": "g4.3",
+       "en": "Ivy is older than me.",
+       "lv": "Ivy er ældre end mig."
+      }
+     ]
+    },
+    {
+     "title": "Uregelmæssig gradbøjning",
+     "id": "g-irr",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "good — better — the best",
+       "lv": "god — bedre — bedst"
+      },
+      {
+       "id": "g5.2",
+       "en": "bad — worse — the worst",
+       "lv": "dårlig — dårligere — dårligst"
+      },
+      {
+       "id": "g5.3",
+       "en": "much / many — more — the most",
+       "lv": "meget / mange — mere / flere — mest / flest"
+      },
+      {
+       "id": "g5.4",
+       "en": "little — less — the least",
+       "lv": "lidt — mindre — mindst"
+      },
+      {
+       "id": "g5.5",
+       "en": "far — further — the furthest",
+       "lv": "langt — længere — længst"
+      }
+     ]
+    },
+    {
+     "title": "Farver",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Farver er tillægsord, og på engelsk ændrer de sig ikke: *the red flower* — den røde blomst, *the red flowers* — de røde blomster."
+      },
+      {
+       "id": "g6.2",
+       "en": "What colour is the flower? It is red.",
+       "lv": "Hvilken farve har blomsten? Den er rød."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Oversæt",
+   "intro": "Sig det på engelsk. Bagefter kan du se svaret på kortet.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Hvem er ældst, du eller jeg?",
+       "en": "Who is older, you or me?",
+       "also": [
+        "Who is older, you or I?",
+        "Who's older, you or me?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Du er ældre end mig.",
+       "en": "You are older than me.",
+       "also": [
+        "You're older than me.",
+        "You are older than I am."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Hvem er ældst?",
+       "en": "Who is the oldest?",
+       "also": [
+        "Who's the oldest?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Paul er ældst.",
+       "en": "Paul is the oldest."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Hvad hedder du?",
+       "en": "What is your name?",
+       "also": [
+        "What's your name?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Jeg hedder Peter.",
+       "en": "My name is Peter.",
+       "also": [
+        "My name's Peter.",
+        "I am called Peter."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Hvad hedder han?",
+       "en": "What is his name?",
+       "also": [
+        "What's his name?",
+        "What is he called?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Han hedder John.",
+       "en": "His name is John.",
+       "also": [
+        "His name's John.",
+        "He is called John."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Hvad hedder De?",
+       "en": "What is your name?",
+       "also": [
+        "What's your name?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Hvor gammel er De?",
+       "en": "How old are you?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Jeg er 20 år gammel.",
+       "en": "I am twenty years old.",
+       "also": [
+        "I'm twenty years old.",
+        "I am twenty."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Er Max høj?",
+       "en": "Is Max tall?",
+       "also": [
+        "Is Max big?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Nej, Max er ikke høj, Ralph er højere.",
+       "en": "No, Max is not tall; Ralph is taller.",
+       "also": [
+        "No, Max isn't tall; Ralph is taller.",
+        "No, Max is not big; Ralph is bigger."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Hvem er højest?",
+       "en": "Who is the tallest?",
+       "also": [
+        "Who's the tallest?",
+        "Who is the biggest?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Frank er højest.",
+       "en": "Frank is the tallest.",
+       "also": [
+        "Frank is the biggest."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Hvor gammel er moren?",
+       "en": "How old is the mother?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Moren er lige så gammel som faren.",
+       "en": "The mother is as old as the father."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Hvor mange søstre har du?",
+       "en": "How many sisters do you have?",
+       "also": [
+        "How many sisters have you got?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Jeg har tre søstre.",
+       "en": "I have three sisters.",
+       "also": [
+        "I've got three sisters."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Hvad hedder de?",
+       "en": "What are their names?",
+       "also": [
+        "What are they called?"
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "De hedder Ella, Martha og Alice.",
+       "en": "Their names are Ella, Martha and Alice.",
+       "also": [
+        "They are called Ella, Martha and Alice."
+       ]
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Hvor mange brødre har De?",
+       "en": "How many brothers do you have?",
+       "also": [
+        "How many brothers have you got?"
+       ]
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Jeg har én bror.",
+       "en": "I have one brother.",
+       "also": [
+        "I have a brother.",
+        "I've got one brother."
+       ]
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Hvilken farve har blækket?",
+       "en": "What colour is the ink?"
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "Det er sort.",
+       "en": "It is black.",
+       "also": [
+        "It's black."
+       ]
+      },
+      {
+       "id": "t.26",
+       "type": "translate",
+       "lv": "Hvilken farve har kridtet?",
+       "en": "What colour is the chalk?"
+      },
+      {
+       "id": "t.27",
+       "type": "translate",
+       "lv": "Det er hvidt.",
+       "en": "It is white.",
+       "also": [
+        "It's white."
+       ]
+      },
+      {
+       "id": "t.28",
+       "type": "translate",
+       "lv": "Hvilken farve har blomsterne?",
+       "en": "What colour are the flowers?"
+      },
+      {
+       "id": "t.29",
+       "type": "translate",
+       "lv": "De er blå, røde, gule og hvide.",
+       "en": "They are blue, red, yellow and white.",
+       "also": [
+        "They're blue, red, yellow and white."
+       ]
+      },
+      {
+       "id": "t.30",
+       "type": "translate",
+       "lv": "Er broren rask?",
+       "en": "Is the brother healthy?",
+       "also": [
+        "Is the brother well?"
+       ]
+      },
+      {
+       "id": "t.31",
+       "type": "translate",
+       "lv": "Ja, broren er rask, men søsteren er syg.",
+       "en": "Yes, the brother is healthy, but the sister is ill.",
+       "also": [
+        "Yes, the brother is well, but the sister is ill."
+       ]
+      },
+      {
+       "id": "t.32",
+       "type": "translate",
+       "lv": "Er I lykkelige?",
+       "en": "Are you happy?"
+      },
+      {
+       "id": "t.33",
+       "type": "translate",
+       "lv": "Ja, vi er lykkelige, fordi vi er raske.",
+       "en": "Yes, we are happy because we are healthy.",
+       "also": [
+        "Yes, we're happy because we're healthy."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

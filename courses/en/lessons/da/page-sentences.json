@@ -1,0 +1,352 @@
+{
+ "id": "pageSentences",
+ "title": "Sætningens opbygning",
+ "subtitle": "Ordstilling, spørgsmål, not",
+ "intro": "I en engelsk sætning er ordstillingen fast: først den, der gør noget, så verbet og så resten. I spørgsmål og nægtelser skal man bruge et hjælpeord: *am*, *is*, *are* eller *do*, *does*.",
+ "sections": [
+  {
+   "key": "kartiba",
+   "title": "Ordstilling",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.0",
+       "lv": "Hvem gør noget? + verbum + hvad? + hvor? eller hvornår? Navneordenes endelser viser ikke, hvem der gør hvad, og derfor må man ikke bytte frit om på ordene."
+      },
+      {
+       "id": "k.1",
+       "en": "Mary is singing.",
+       "lv": "Mary synger."
+      },
+      {
+       "id": "k.2",
+       "en": "Paul is drawing a house.",
+       "lv": "Paul tegner et hus."
+      },
+      {
+       "id": "k.3",
+       "en": "Paul sees Mary.",
+       "lv": "Paul ser Mary."
+      },
+      {
+       "id": "k.4",
+       "en": "Mary sees Paul.",
+       "lv": "Mary ser Paul."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautajums",
+   "title": "Spørgsmål med *am*, *is*, *are*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "j.0",
+       "lv": "*am*, *is* eller *are* sættes foran den, der gør noget. Ligesom på dansk bruger man ikke noget ekstra ord for at vise, at det er et spørgsmål."
+      },
+      {
+       "id": "j.1",
+       "en": "You are coming.",
+       "lv": "Du kommer."
+      },
+      {
+       "id": "j.2",
+       "en": "Are you coming?",
+       "lv": "Kommer du?"
+      },
+      {
+       "id": "j.3",
+       "en": "He is singing.",
+       "lv": "Han synger."
+      },
+      {
+       "id": "j.4",
+       "en": "Is he singing?",
+       "lv": "Synger han?"
+      },
+      {
+       "id": "j.5",
+       "en": "Are you standing? Yes, I am standing.",
+       "lv": "Står du? Ja, jeg står."
+      },
+      {
+       "id": "j.6",
+       "en": "Are you going? Yes, we are going.",
+       "lv": "Går I? Ja, vi går."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "do",
+   "title": "Spørgsmål med *do*, *does*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.0",
+       "lv": "I almindelig nutid (ofte, altid, i almindelighed) begynder spørgsmålet med *do*, men hvis personen er *he*, *she* eller *it*, begynder det med *does*. Verbet står da uden -s."
+      },
+      {
+       "id": "d.1",
+       "en": "You sing.",
+       "lv": "Du synger."
+      },
+      {
+       "id": "d.2",
+       "en": "Do you sing?",
+       "lv": "Synger du?"
+      },
+      {
+       "id": "d.3",
+       "en": "He works.",
+       "lv": "Han arbejder."
+      },
+      {
+       "id": "d.4",
+       "en": "Does he work?",
+       "lv": "Arbejder han?"
+      },
+      {
+       "id": "d.5",
+       "lv": "*am*, *is*, *are* og *do*, *does* bruges ikke sammen i ét spørgsmål: *Are you singing?* eller *Do you sing?*"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "persona",
+   "title": "Personen må ikke udelades",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.0",
+       "lv": "Ligesom på dansk skal *I*, *you*, *he* … altid siges på engelsk (undtagen i bydeform), for verbets form viser ikke, hvem der gør noget."
+      },
+      {
+       "id": "i.1",
+       "en": "I am singing.",
+       "lv": "Jeg synger."
+      },
+      {
+       "id": "i.2",
+       "en": "Are you coming?",
+       "lv": "Kommer du?"
+      },
+      {
+       "id": "i.3",
+       "en": "He is singing, but she is working.",
+       "lv": "Han synger, men hun arbejder."
+      },
+      {
+       "id": "i.4",
+       "en": "It is raining.",
+       "lv": "Det regner. Også her skal man bruge *it*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautvardi",
+   "title": "Spørgsmål med spørgeord",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "q.0",
+       "lv": "Spørgeordet (*what*, *who*, *where* …) står allerførst. Efter det er ordstillingen den samme som i andre spørgsmål."
+      },
+      {
+       "id": "q.1",
+       "en": "What are you doing?",
+       "lv": "Hvad laver du?"
+      },
+      {
+       "id": "q.2",
+       "en": "What is he doing?",
+       "lv": "Hvad laver han?"
+      },
+      {
+       "id": "q.3",
+       "en": "What is she doing?",
+       "lv": "Hvad laver hun?"
+      },
+      {
+       "id": "q.4",
+       "en": "What are they doing?",
+       "lv": "Hvad laver de?"
+      },
+      {
+       "id": "q.5",
+       "en": "Where do you work?",
+       "lv": "Hvor arbejder du?"
+      },
+      {
+       "id": "q.6",
+       "en": "Who is singing?",
+       "lv": "Hvem synger?"
+      },
+      {
+       "id": "q.7",
+       "lv": "Hvis *who* er grundled, er *do* og *does* ikke nødvendige: *Who works here?* — Hvem arbejder her?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "noliegums",
+   "title": "Nægtelse med *not*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.0",
+       "lv": "*not* står efter *am*, *is*, *are*. I almindelig nutid siger man *do not* eller *does not* foran verbet."
+      },
+      {
+       "id": "n.1",
+       "en": "I am not playing.",
+       "lv": "Jeg leger ikke (nu)."
+      },
+      {
+       "id": "n.2",
+       "en": "Paul is not asking.",
+       "lv": "Paul spørger ikke."
+      },
+      {
+       "id": "n.3",
+       "en": "He is not coming.",
+       "lv": "Han kommer ikke."
+      },
+      {
+       "id": "n.4",
+       "en": "They are not singing.",
+       "lv": "De synger ikke."
+      },
+      {
+       "id": "n.5",
+       "en": "I do not play.",
+       "lv": "Jeg leger ikke (i almindelighed)."
+      },
+      {
+       "id": "n.6",
+       "en": "He does not work here.",
+       "lv": "Han arbejder ikke her."
+      },
+      {
+       "id": "n.7",
+       "lv": "I samtale siger man det kort: *isn't*, *aren't*, *don't*, *doesn't*. *I am not* forkortes anderledes: *I'm not*."
+      },
+      {
+       "id": "n.8",
+       "lv": "»nej« er *no*, men »ikke« er *not*: *Are you playing? No, I am not playing.* — Leger du? Nej, jeg leger ikke."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "isi",
+   "title": "Korte svar",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.0",
+       "lv": "På engelsk svarer man ofte kort, men ikke kun med *yes* eller *no*. Man gentager personen og hjælpeordet, omtrent som »ja, det gør jeg« på dansk."
+      },
+      {
+       "id": "a.1",
+       "en": "Are you coming? Yes, I am.",
+       "lv": "Kommer du? Ja, det gør jeg."
+      },
+      {
+       "id": "a.2",
+       "en": "Is he working? No, he is not.",
+       "lv": "Arbejder han? Nej, det gør han ikke."
+      },
+      {
+       "id": "a.3",
+       "en": "Do you sing? Yes, I do.",
+       "lv": "Synger du? Ja, det gør jeg."
+      },
+      {
+       "id": "a.4",
+       "en": "Does she draw? No, she does not.",
+       "lv": "Tegner hun? Nej, det gør hun ikke."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Sætninger fra lektion 2",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "en": "Are you playing? No, I am not playing; I am working.",
+       "lv": "Leger du? Nej, jeg leger ikke, jeg arbejder."
+      },
+      {
+       "id": "t.2",
+       "en": "Paul is not asking; he is working.",
+       "lv": "Paul spørger ikke, han arbejder."
+      },
+      {
+       "id": "t.3",
+       "en": "Are you working? No, I am not working; I am singing.",
+       "lv": "Arbejder du? Nej, jeg arbejder ikke, jeg synger."
+      },
+      {
+       "id": "t.4",
+       "en": "What is Paul doing? He is playing.",
+       "lv": "Hvad laver Paul? Han leger."
+      },
+      {
+       "id": "t.5",
+       "en": "What is Mary doing? She is singing.",
+       "lv": "Hvad laver Mary? Hun synger."
+      },
+      {
+       "id": "t.6",
+       "en": "Paul is playing, but Mary is singing.",
+       "lv": "Paul leger, men Mary synger."
+      },
+      {
+       "id": "t.7",
+       "en": "Are you singing? No, we are not singing; we are working.",
+       "lv": "Synger I? Nej, vi synger ikke, vi arbejder."
+      },
+      {
+       "id": "t.8",
+       "en": "What are Paul and Mary doing? They are asking. They are not answering.",
+       "lv": "Hvad laver Paul og Mary? De spørger. De svarer ikke."
+      },
+      {
+       "id": "t.9",
+       "en": "Who is working? We are working. We are doing sums and drawing.",
+       "lv": "Hvem arbejder? Vi arbejder. Vi regner og tegner."
+      },
+      {
+       "id": "t.10",
+       "en": "They are coming, asking, answering, working, playing, singing and going.",
+       "lv": "De kommer, spørger, svarer, arbejder, leger, synger og går."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

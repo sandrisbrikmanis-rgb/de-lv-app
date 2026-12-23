@@ -1,0 +1,864 @@
+{
+ "id": "lesson17",
+ "title": "Lektion 17",
+ "subtitle": "with, what … with? / who … with?, again",
+ "intro": "Syttende lektion: with (med), what … with? / who … with? (hvad / hvem … med?), with me / with you og again (igen).",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekst / Læsning",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "The boy has a spade.",
+       "lv": "Drengen har en spade."
+      },
+      {
+       "id": "d.2",
+       "en": "He wants to dig a hole.",
+       "lv": "Han vil grave et hul."
+      },
+      {
+       "id": "d.3",
+       "en": "What is he digging the hole with?",
+       "lv": "Hvad graver han hullet med?"
+      },
+      {
+       "id": "d.4",
+       "en": "He is digging the hole with the spade.",
+       "lv": "Han graver hullet med spaden."
+      },
+      {
+       "id": "d.5",
+       "en": "The girl has a ball.",
+       "lv": "Pigen har en bold."
+      },
+      {
+       "id": "d.6",
+       "en": "The girl is playing with the ball.",
+       "lv": "Pigen leger med bolden."
+      },
+      {
+       "id": "d.7",
+       "en": "She is throwing the ball.",
+       "lv": "Hun kaster bolden."
+      },
+      {
+       "id": "d.8",
+       "en": "What is the girl catching the ball with?",
+       "lv": "Hvad griber pigen bolden med?"
+      },
+      {
+       "id": "d.9",
+       "en": "The girl is catching the ball with her hands again.",
+       "lv": "Pigen griber bolden med hænderne igen."
+      },
+      {
+       "id": "d.10",
+       "en": "The caretaker has a broom.",
+       "lv": "Pedellen har en kost."
+      },
+      {
+       "id": "d.11",
+       "en": "What is he sweeping the floor with?",
+       "lv": "Hvad fejer han gulvet med?"
+      },
+      {
+       "id": "d.12",
+       "en": "He is sweeping the floor with the broom.",
+       "lv": "Han fejer gulvet med kosten."
+      },
+      {
+       "id": "d.13",
+       "en": "The caretaker has a cloth.",
+       "lv": "Pedellen har en klud."
+      },
+      {
+       "id": "d.14",
+       "en": "She is dusting with the cloth.",
+       "lv": "Hun tørrer støv af med kluden."
+      },
+      {
+       "id": "d.15",
+       "en": "Who is helping the caretaker?",
+       "lv": "Hvem hjælper pedellen?"
+      },
+      {
+       "id": "d.16",
+       "en": "The sister is helping the caretaker.",
+       "lv": "Søsteren hjælper pedellen."
+      },
+      {
+       "id": "d.17",
+       "en": "The caretaker is thanking the sister.",
+       "lv": "Pedellen takker søsteren."
+      },
+      {
+       "id": "d.18",
+       "en": "Who is the brother speaking to?",
+       "lv": "Hvem taler broren med?"
+      },
+      {
+       "id": "d.19",
+       "en": "He is speaking to his friend Paul, to his friend Mary, to the girl.",
+       "lv": "Han taler med sin ven Paul, med sin veninde Mary, med pigen."
+      },
+      {
+       "id": "d.20",
+       "en": "He is speaking to his friends and to the girls.",
+       "lv": "Han taler med sine venner og veninder og med pigerne."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Gloser",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "the spade",
+       "lv": "spade",
+       "ipa": "dhe spæid"
+      },
+      {
+       "id": "v.2",
+       "en": "the hole",
+       "lv": "hul",
+       "ipa": "dhe håul"
+      },
+      {
+       "id": "v.3",
+       "en": "dig",
+       "lv": "grave",
+       "ipa": "dig"
+      },
+      {
+       "id": "v.4",
+       "en": "what … with?",
+       "lv": "hvad … med? (om ting)",
+       "ipa": "wåt … widh"
+      },
+      {
+       "id": "v.5",
+       "en": "the ball",
+       "lv": "bold",
+       "ipa": "dhe bå:l"
+      },
+      {
+       "id": "v.6",
+       "en": "throw",
+       "lv": "kaste",
+       "ipa": "thråu"
+      },
+      {
+       "id": "v.7",
+       "en": "catch",
+       "lv": "fange, gribe",
+       "ipa": "kætj"
+      },
+      {
+       "id": "v.8",
+       "en": "catch again",
+       "lv": "gribe igen",
+       "ipa": "kætj eGEN"
+      },
+      {
+       "id": "v.9",
+       "en": "again",
+       "lv": "igen",
+       "ipa": "eGEN"
+      },
+      {
+       "id": "v.10",
+       "en": "the caretaker",
+       "lv": "pedel",
+       "ipa": "dhe KÆAtæika"
+      },
+      {
+       "id": "v.11",
+       "en": "the caretaker",
+       "lv": "pedel (kvinde)",
+       "ipa": "dhe KÆAtæika"
+      },
+      {
+       "id": "v.12",
+       "en": "the broom",
+       "lv": "kost",
+       "ipa": "dhe bru:m"
+      },
+      {
+       "id": "v.13",
+       "en": "sweep",
+       "lv": "feje med en kost",
+       "ipa": "swi:p"
+      },
+      {
+       "id": "v.14",
+       "en": "the floor",
+       "lv": "gulv",
+       "ipa": "dhe flå:"
+      },
+      {
+       "id": "v.15",
+       "en": "the cloth",
+       "lv": "klud",
+       "ipa": "dhe klåth"
+      },
+      {
+       "id": "v.16",
+       "en": "clean, wipe",
+       "lv": "gøre ren, tørre af",
+       "ipa": "kli:n, wajp"
+      },
+      {
+       "id": "v.17",
+       "en": "dust",
+       "lv": "tørre støv af",
+       "ipa": "dast"
+      },
+      {
+       "id": "v.18",
+       "en": "help",
+       "lv": "hjælpe",
+       "ipa": "help"
+      },
+      {
+       "id": "v.19",
+       "en": "thank",
+       "lv": "takke",
+       "ipa": "thænk"
+      },
+      {
+       "id": "v.20",
+       "en": "the friend",
+       "lv": "ven",
+       "ipa": "dhe frend"
+      },
+      {
+       "id": "v.21",
+       "en": "the friend",
+       "lv": "veninde",
+       "ipa": "dhe frend"
+      },
+      {
+       "id": "v.22",
+       "en": "the friends",
+       "lv": "venner, veninder",
+       "ipa": "dhe frendz"
+      },
+      {
+       "id": "v.23",
+       "en": "with",
+       "lv": "med",
+       "ipa": "widh"
+      },
+      {
+       "id": "v.24",
+       "en": "who … with?",
+       "lv": "hvem … med? (om mennesker)",
+       "ipa": "hu: … widh"
+      },
+      {
+       "id": "v.29",
+       "en": "speak to",
+       "lv": "tale med",
+       "ipa": "spi:k tu"
+      },
+      {
+       "id": "v.25",
+       "en": "the dust",
+       "lv": "støv",
+       "ipa": "dhe dast"
+      },
+      {
+       "id": "v.26",
+       "en": "the brother",
+       "lv": "bror",
+       "ipa": "dhe BRAdha"
+      },
+      {
+       "id": "v.27",
+       "en": "the sister",
+       "lv": "søster",
+       "ipa": "dhe SISta"
+      },
+      {
+       "id": "v.28",
+       "en": "with me, with you",
+       "lv": "med mig, med dig",
+       "ipa": "widh mi:, widh ju:"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatik",
+   "groups": [
+    {
+     "title": "*with* — med",
+     "id": "g-with",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Forholdsordet *with* betyder »med«. Navneordet efter det ændrer sig ikke: *with the spade* — med spaden, *with the hands* — med hænderne."
+      }
+     ]
+    },
+    {
+     "title": "*who … with?* / *what … with?*",
+     "id": "g-withq",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Spørgsmålet stilles på to måder på engelsk: *who … with?* — om mennesker, *what … with?* — om ting. Ligesom på dansk står ordet *with* som regel sidst i spørgsmålet."
+      },
+      {
+       "id": "g2.2",
+       "en": "Who is the brother playing with?",
+       "lv": "Hvem leger broren med?"
+      },
+      {
+       "id": "g2.3",
+       "en": "What is the boy digging the hole with?",
+       "lv": "Hvad graver drengen hullet med?"
+      }
+     ]
+    },
+    {
+     "title": "Tale med — *speak to*",
+     "id": "g-speak",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Efter *speak* siger man som regel *to*, hvor man på dansk siger »med«. Man kan også høre *speak with*, især i USA."
+      },
+      {
+       "id": "g3.2",
+       "en": "Who is the brother speaking to?",
+       "lv": "Hvem taler broren med?"
+      },
+      {
+       "id": "g3.3",
+       "en": "He is speaking to the girl.",
+       "lv": "Han taler med pigen."
+      }
+     ]
+    },
+    {
+     "title": "*with* + navneord",
+     "id": "g-withl",
+     "items": [
+      {
+       "id": "g4.1",
+       "en": "with the spade",
+       "lv": "med spaden"
+      },
+      {
+       "id": "g4.2",
+       "en": "with the ball",
+       "lv": "med bolden"
+      },
+      {
+       "id": "g4.3",
+       "en": "with the broom",
+       "lv": "med kosten"
+      },
+      {
+       "id": "g4.4",
+       "en": "with the cloth",
+       "lv": "med kluden"
+      },
+      {
+       "id": "g4.5",
+       "en": "with my friend",
+       "lv": "med min ven, med min veninde"
+      },
+      {
+       "id": "g4.6",
+       "en": "with my sister",
+       "lv": "med min søster"
+      },
+      {
+       "id": "g4.7",
+       "en": "with my hands",
+       "lv": "med mine hænder"
+      },
+      {
+       "id": "g4.8",
+       "en": "with my friends",
+       "lv": "med mine venner, med mine veninder"
+      },
+      {
+       "id": "g4.9",
+       "en": "with the girls",
+       "lv": "med pigerne"
+      },
+      {
+       "id": "g4.10",
+       "lv": "Foran kropsdele og familiemedlemmer siger man på engelsk som regel, hvis de er: *my*, *his*, *her*, *our*. På dansk er det ofte ikke nødvendigt: *She is catching the ball with her hands.* — Hun griber bolden med hænderne."
+      }
+     ]
+    },
+    {
+     "title": "*with me*, *with you*",
+     "id": "g-withme",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Efter *with* bruger man de samme former som i lektion 14: *me, you, him, her, us, them*."
+      },
+      {
+       "id": "g5.2",
+       "en": "with me",
+       "lv": "med mig"
+      },
+      {
+       "id": "g5.3",
+       "en": "with you",
+       "lv": "med dig, med jer"
+      },
+      {
+       "id": "g5.4",
+       "en": "with him, with her",
+       "lv": "med ham, med hende"
+      },
+      {
+       "id": "g5.5",
+       "en": "with us",
+       "lv": "med os"
+      },
+      {
+       "id": "g5.6",
+       "en": "with them",
+       "lv": "med dem"
+      },
+      {
+       "id": "g5.7",
+       "en": "Are you playing with me?",
+       "lv": "Leger du med mig?"
+      },
+      {
+       "id": "g5.8",
+       "en": "Yes, I am playing with you.",
+       "lv": "Ja, jeg leger med dig."
+      }
+     ]
+    },
+    {
+     "title": "*again* — igen",
+     "id": "g-again",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "*again* står som regel sidst i sætningen. Efter *he* og *she* får verbet *catch* endelsen -es: *catches* (KÆtjiz)."
+      },
+      {
+       "id": "g6.1",
+       "en": "I catch the ball again",
+       "lv": "jeg griber bolden igen"
+      },
+      {
+       "id": "g6.2",
+       "en": "you catch the ball again",
+       "lv": "du griber bolden igen"
+      },
+      {
+       "id": "g6.3",
+       "en": "he / she catches the ball again",
+       "lv": "han / hun griber bolden igen"
+      },
+      {
+       "id": "g6.4",
+       "en": "we catch the ball again",
+       "lv": "vi griber bolden igen"
+      },
+      {
+       "id": "g6.5",
+       "en": "you catch the ball again",
+       "lv": "I griber bolden igen"
+      },
+      {
+       "id": "g6.6",
+       "en": "they catch the ball again",
+       "lv": "de griber bolden igen"
+      }
+     ]
+    },
+    {
+     "title": "Verber med -s og -ing",
+     "id": "g-formas",
+     "items": [
+      {
+       "id": "g7.1",
+       "en": "I throw, you throw, he throws",
+       "lv": "jeg kaster, du kaster, han kaster"
+      },
+      {
+       "id": "g7.2",
+       "en": "I sweep, you sweep, he sweeps",
+       "lv": "jeg fejer, du fejer, han fejer"
+      },
+      {
+       "id": "g7.3",
+       "en": "dig → he is digging",
+       "lv": "grave → han graver (nu); g skrives to gange"
+      },
+      {
+       "id": "g7.4",
+       "en": "wipe → she is wiping",
+       "lv": "tørre af → hun tørrer af (nu); e forsvinder"
+      }
+     ]
+    },
+    {
+     "title": "*sweep* / *wipe* / *dust*",
+     "id": "g-sweep",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Alle tre ord handler om at gøre rent, men de bruges forskelligt."
+      },
+      {
+       "id": "g8.2",
+       "en": "sweep",
+       "lv": "feje med en kost"
+      },
+      {
+       "id": "g8.3",
+       "en": "We are sweeping with the broom.",
+       "lv": "Vi fejer med kosten."
+      },
+      {
+       "id": "g8.4",
+       "en": "wipe; dust",
+       "lv": "tørre af med en klud; tørre støv af"
+      },
+      {
+       "id": "g8.5",
+       "en": "We are dusting.",
+       "lv": "Vi tørrer støv af."
+      },
+      {
+       "id": "g8.6",
+       "en": "We are wiping the board.",
+       "lv": "Vi tørrer tavlen af."
+      }
+     ]
+    },
+    {
+     "title": "Takke og hjælpe",
+     "id": "g-help",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Efter *help* og *thank* nævner man personen med det samme, uden *to*: *help the brother* — hjælpe broren, *thank the sister* — takke søsteren."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Udtale",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Bogstaverne th kan lyde på to måder. Med stemme: *with* (widh), *brother* (BRAdha). Uden stemme: *throw* (thråu), *thank* (thænk)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Først i et ord udtales wh som regel som w: *what* (wåt), men *who* udtales (hu:)."
+      },
+      {
+       "id": "i.3",
+       "lv": "I ordet *catch* lyder bogstaverne tch som tj: *catch* (kætj)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Bogstaverne ee lyder som regel som et langt i (i:): *sweep* (swi:p)."
+      },
+      {
+       "id": "i.5",
+       "lv": "I ordet *friend* udtales bogstavet i ikke: *friend* (frend)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Øvelse",
+   "intro": "Svar i ental og derefter i flertal.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "Who does the farmer see? (the hunter, the miller, the carpenter) → The farmer sees the hunter, the miller, the carpenter. → The farmer sees the hunters, the millers, the carpenters.",
+       "lv": "spørgsmål → ental → flertal"
+      },
+      {
+       "id": "u.2",
+       "en": "What does the farmer see? (the broom, the spade, the garden) → The farmer sees the broom, the spade, the garden. → The farmer sees the brooms, the spades, the gardens.",
+       "lv": "spørgsmål → ental → flertal"
+      },
+      {
+       "id": "u.3",
+       "en": "Who is the farmer speaking to? (the cousin, the friend, the girl) → The farmer is speaking to the cousin, to the friend, to the girl. → The farmer is speaking to the cousins, to the friends, to the girls.",
+       "lv": "spørgsmål → ental → flertal"
+      },
+      {
+       "id": "u.4",
+       "en": "What is the farmer working with? (the spade, this axe, that saw) → The farmer is working with the spade, with this axe, with that saw. → The farmer is working with the spades, with these axes, with those saws.",
+       "lv": "spørgsmål → ental → flertal"
+      },
+      {
+       "id": "u.5",
+       "en": "Who is the farmer helping? (this carpenter, that woman, the young woman) → The farmer is helping this carpenter, that woman, the young woman. → The farmer is helping these carpenters, those women, the young women.",
+       "lv": "spørgsmål → ental → flertal"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Oversæt",
+   "intro": "Sig det på engelsk. Bagefter kan du se svaret på kortet.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Hvad er bredest, døren eller vinduet?",
+       "en": "Which is wider, the door or the window?",
+       "also": [
+        "What is wider, the door or the window?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Døren er bredere end vinduet.",
+       "en": "The door is wider than the window."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Hvad tørrer pigen af?",
+       "en": "What is the girl wiping?",
+       "also": [
+        "What's the girl wiping?",
+        "What is the girl cleaning?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Pigen tørrer tavlen af.",
+       "en": "The girl is wiping the board.",
+       "also": [
+        "The girl is cleaning the board."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Hvad tørrer pigen støv af med?",
+       "en": "What is the girl dusting with?",
+       "also": [
+        "What's the girl dusting with?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Hvem taler pigen med?",
+       "en": "Who is the girl speaking to?",
+       "also": [
+        "Who's the girl speaking to?",
+        "Who is the girl talking to?",
+        "Who is the girl speaking with?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Hun taler med gartneren.",
+       "en": "She is speaking to the gardener.",
+       "also": [
+        "She's speaking to the gardener.",
+        "She is talking to the gardener.",
+        "She is speaking with the gardener."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Taler hun med sin ven?",
+       "en": "Is she speaking to her friend?",
+       "also": [
+        "Is she speaking to a friend?",
+        "Is she talking to her friend?",
+        "Is she speaking with her friend?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Nej, hun taler med sine venner.",
+       "en": "No, she is speaking to her friends.",
+       "also": [
+        "No, she's speaking to her friends.",
+        "No, she is talking to her friends.",
+        "No, she is speaking with her friends."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Hvem hjælper drengen?",
+       "en": "Who is the boy helping?",
+       "also": [
+        "Who's the boy helping?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Han hjælper gartneren.",
+       "en": "He is helping the gardener.",
+       "also": [
+        "He's helping the gardener."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Hvad klipper han papiret over i to med?",
+       "en": "What is he cutting the paper in half with?",
+       "also": [
+        "What's he cutting the paper in half with?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Han klipper papiret over i to med saksen.",
+       "en": "He is cutting the paper in half with the scissors.",
+       "also": [
+        "He's cutting the paper in half with the scissors.",
+        "He is cutting the paper in half with scissors."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Hvad tegner broren med?",
+       "en": "What is the brother drawing with?",
+       "also": [
+        "What's the brother drawing with?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Han tegner med en blyant og kridt.",
+       "en": "He is drawing with a pencil and chalk.",
+       "also": [
+        "He's drawing with a pencil and chalk.",
+        "He is drawing with the pencil and the chalk."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Hvad holder du spaden med?",
+       "en": "What are you holding the spade with?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Jeg holder spaden med hånden.",
+       "en": "I am holding the spade with my hand.",
+       "also": [
+        "I'm holding the spade with my hand."
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Hvad arbejder vi med?",
+       "en": "What do we work with?",
+       "also": [
+        "What are we working with?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Vi arbejder med hænderne.",
+       "en": "We work with our hands.",
+       "also": [
+        "We are working with our hands."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Hvad ser vi med?",
+       "en": "What do we see with?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Vi ser med øjnene.",
+       "en": "We see with our eyes."
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Hvad hører vi med?",
+       "en": "What do we hear with?"
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Vi hører med ørerne.",
+       "en": "We hear with our ears."
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Hvem går broren med?",
+       "en": "Who is the brother going with?",
+       "also": [
+        "Who's the brother going with?"
+       ]
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "Broren går med sin far, sin mor, sin lærer, sin onkel, sin tante og sin fætter.",
+       "en": "The brother is going with his father, his mother, his teacher, his uncle, his aunt and his cousin.",
+       "also": [
+        "The brother is going with the father, the mother, the teacher, the uncle, the aunt and the cousin."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
