@@ -1,0 +1,567 @@
+{
+ "id": "lesson1",
+ "title": "Oppitunti 1",
+ "subtitle": "Verbit preesensissä, sanasto, kielioppi ja kääntäminen",
+ "intro": "Ensimmäinen oppitunti: verbit preesensissä, sanasto, ääntäminen, kielioppi ja kääntäminen.",
+ "sections": [
+  {
+   "key": "verbi",
+   "title": "Verbit preesensissä",
+   "intro": "Verbit ja niiden muodot preesensissä.",
+   "groups": [
+    {
+     "title": "*come* — tulla",
+     "items": [
+      {
+       "id": "k1.1",
+       "en": "I come",
+       "lv": "minä tulen"
+      },
+      {
+       "id": "k1.2",
+       "en": "you come",
+       "lv": "sinä tulet"
+      },
+      {
+       "id": "k1.3",
+       "en": "he / she comes",
+       "lv": "hän tulee"
+      },
+      {
+       "id": "k1.4",
+       "en": "we come",
+       "lv": "me tulemme"
+      },
+      {
+       "id": "k1.5",
+       "en": "you come",
+       "lv": "te tulette"
+      },
+      {
+       "id": "k1.6",
+       "en": "they come",
+       "lv": "he tulevat"
+      }
+     ]
+    },
+    {
+     "title": "*go* — mennä",
+     "items": [
+      {
+       "id": "k2.1",
+       "en": "I go",
+       "lv": "minä menen"
+      },
+      {
+       "id": "k2.2",
+       "en": "you go",
+       "lv": "sinä menet"
+      },
+      {
+       "id": "k2.3",
+       "en": "he / she goes",
+       "lv": "hän menee"
+      },
+      {
+       "id": "k2.4",
+       "en": "we go",
+       "lv": "me menemme"
+      },
+      {
+       "id": "k2.5",
+       "en": "you go",
+       "lv": "te menette"
+      },
+      {
+       "id": "k2.6",
+       "en": "they go",
+       "lv": "he menevät"
+      }
+     ]
+    },
+    {
+     "title": "*stand* — seistä",
+     "items": [
+      {
+       "id": "k3.1",
+       "en": "I stand",
+       "lv": "minä seison"
+      },
+      {
+       "id": "k3.2",
+       "en": "you stand",
+       "lv": "sinä seisot"
+      },
+      {
+       "id": "k3.3",
+       "en": "he / she stands",
+       "lv": "hän seisoo"
+      },
+      {
+       "id": "k3.4",
+       "en": "we stand",
+       "lv": "me seisomme"
+      },
+      {
+       "id": "k3.5",
+       "en": "you stand",
+       "lv": "te seisotte"
+      },
+      {
+       "id": "k3.6",
+       "en": "they stand",
+       "lv": "he seisovat"
+      }
+     ]
+    },
+    {
+     "title": "*sing* — laulaa",
+     "items": [
+      {
+       "id": "k4.1",
+       "en": "I sing",
+       "lv": "minä laulan"
+      },
+      {
+       "id": "k4.2",
+       "en": "you sing",
+       "lv": "sinä laulat"
+      },
+      {
+       "id": "k4.3",
+       "en": "he / she sings",
+       "lv": "hän laulaa"
+      },
+      {
+       "id": "k4.4",
+       "en": "we sing",
+       "lv": "me laulamme"
+      },
+      {
+       "id": "k4.5",
+       "en": "you sing",
+       "lv": "te laulatte"
+      },
+      {
+       "id": "k4.6",
+       "en": "they sing",
+       "lv": "he laulavat"
+      }
+     ]
+    },
+    {
+     "title": "Esimerkit",
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Siitä, mitä tapahtuu juuri nyt, sanotaan englanniksi *am*, *is* tai *are* ja verbi, jossa on -ing. Selitys on osiossa ”Kielioppi”."
+      },
+      {
+       "id": "p.1",
+       "en": "Are you standing? Yes, I am standing.",
+       "lv": "Seisotko sinä? Kyllä, minä seison."
+      },
+      {
+       "id": "p.2",
+       "en": "Is Albert standing? Yes, he is standing.",
+       "lv": "Seisooko Albert? Kyllä, hän seisoo."
+      },
+      {
+       "id": "p.3",
+       "en": "Is Martha standing? Yes, she is standing.",
+       "lv": "Seisooko Martha? Kyllä, hän seisoo."
+      },
+      {
+       "id": "p.4",
+       "en": "Who is coming and singing? Albert and Martha are coming and singing.",
+       "lv": "Kuka tulee ja laulaa? Albert ja Martha tulevat ja laulavat."
+      },
+      {
+       "id": "p.5",
+       "en": "Are you going? Yes, we are going.",
+       "lv": "Menettekö te? Kyllä, me menemme."
+      },
+      {
+       "id": "p.6",
+       "en": "Who is standing and singing? Albert and Martha are standing and singing.",
+       "lv": "Kuka seisoo ja laulaa? Albert ja Martha seisovat ja laulavat."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Sanasto",
+   "intro": "Sanan likimääräinen ääntäminen on annettu suluissa suomen kirjaimilla. Pitkä vokaali on kirjoitettu kahdella kirjaimella kuten suomessa. Jos sanassa on useita tavuja, painollinen tavu on kirjoitettu isoilla kirjaimilla. Merkki z on soinnillinen s, š on suhu-s kuten sanassa ”šakki” ja ž on soinnillinen š. Merkit th ja dh ovat kumpikin yksi äänne, joka lausutaan kielen kärki ylähampaita vasten: th ilman ääntä, dh äänen kanssa. Sama koskee myös seuraavia oppitunteja.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "we",
+       "lv": "me",
+       "ipa": "wii"
+      },
+      {
+       "id": "v.2",
+       "lv": "Kirjain w lausutaan hyvin lyhyenä u:na huulet pyöristettyinä, ei kuten suomen v. Suluissa sen merkkinä on w."
+      },
+      {
+       "id": "v.3",
+       "en": "come",
+       "lv": "tulla",
+       "ipa": "kam"
+      },
+      {
+       "id": "v.4",
+       "en": "go",
+       "lv": "mennä",
+       "ipa": "gou"
+      },
+      {
+       "id": "v.5",
+       "en": "stand",
+       "lv": "seistä",
+       "ipa": "ständ"
+      },
+      {
+       "id": "v.6",
+       "en": "sing",
+       "lv": "laulaa",
+       "ipa": "sing"
+      },
+      {
+       "id": "v.7",
+       "en": "you come",
+       "lv": "sinä tulet",
+       "ipa": "juu kam"
+      },
+      {
+       "id": "v.8",
+       "en": "he comes",
+       "lv": "hän (mies) tulee",
+       "ipa": "hii kamz"
+      },
+      {
+       "id": "v.9",
+       "en": "she comes",
+       "lv": "hän (nainen) tulee",
+       "ipa": "šii kamz"
+      },
+      {
+       "id": "v.10",
+       "en": "who?",
+       "lv": "kuka?",
+       "ipa": "huu"
+      },
+      {
+       "id": "v.11",
+       "en": "yes",
+       "lv": "kyllä",
+       "ipa": "jes"
+      },
+      {
+       "id": "v.12",
+       "en": "and",
+       "lv": "ja",
+       "ipa": "änd"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Ääntäminen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Sanojen oikea ääntäminen on merkitty oppitunneilla suomen kirjaimilla."
+      },
+      {
+       "id": "i.2",
+       "lv": "Englannissa sana kirjoitetaan usein toisin kuin se äännetään, joten opettele ääntäminen yhdessä sanan kanssa: *come* (kam), *who* (huu)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Merkki ä suluissa äännetään kuten suomen ä sanassa ”käsi”: *stand* (ständ), *and* (änd)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Kirjaimet ng lausutaan sanan lopussa yhtenä nenä-äänteenä kuten sanassa ”kengät”, eikä g:tä kuulu erikseen: *sing* (sing), *singing* (SINGing)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Kielioppi",
+   "groups": [
+    {
+     "title": "Infinitiivi",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Verbin perusmuoto. Englannissa sillä ei ole omaa päätettä. Muiden verbien jäljessä ja sanaluetteloissa sen edessä on usein *to*."
+      },
+      {
+       "id": "g1.2",
+       "en": "to come, to go, to stand, to sing",
+       "lv": "tulla, mennä, seistä, laulaa"
+      }
+     ]
+    },
+    {
+     "title": "Preesensin päätteet",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Tavallisessa preesensissä on lähes kaikissa persoonissa perusmuoto. Pääte -s lisätään vain, kun tekijä on *he*, *she*, *it* tai yksi ihminen tai asia: *he sings*, *Martha sings*."
+      },
+      {
+       "id": "g2.2",
+       "en": "sing",
+       "lv": "minä laulan, sinä laulat, me laulamme, te laulatte, he laulavat"
+      },
+      {
+       "id": "g2.3",
+       "en": "sing + s = sings",
+       "lv": "hän laulaa"
+      },
+      {
+       "id": "g2.4",
+       "en": "go + es = goes",
+       "lv": "hän menee"
+      },
+      {
+       "id": "g2.5",
+       "lv": "Tätä preesensiä (*I sing*) käytetään siitä, mitä tapahtuu usein, tavallisesti tai aina: *Martha sings.* — Martha laulaa (hänellä on tapana laulaa)."
+      }
+     ]
+    },
+    {
+     "title": "Mitä tapahtuu juuri nyt?",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Siitä, mitä tapahtuu tällä hetkellä, sanotaan *am*, *is* tai *are* + verbi, jossa on -ing. Suomessa molemmissa tapauksissa käytetään samaa preesensiä."
+      },
+      {
+       "id": "g3.2",
+       "en": "I am singing",
+       "lv": "minä laulan (nyt)"
+      },
+      {
+       "id": "g3.3",
+       "en": "you are singing",
+       "lv": "sinä laulat (nyt)"
+      },
+      {
+       "id": "g3.4",
+       "en": "he / she is singing",
+       "lv": "hän laulaa (nyt)"
+      },
+      {
+       "id": "g3.5",
+       "en": "we are singing",
+       "lv": "me laulamme (nyt)"
+      },
+      {
+       "id": "g3.6",
+       "en": "you are singing",
+       "lv": "te laulatte (nyt)"
+      },
+      {
+       "id": "g3.7",
+       "en": "they are singing",
+       "lv": "he laulavat (nyt)"
+      },
+      {
+       "id": "g3.8",
+       "lv": "Sanan *come* lopun e katoaa ennen -ing-päätettä: *come* → *coming*."
+      },
+      {
+       "id": "g3.9",
+       "lv": "Puheessa käytetään lyhyitä muotoja: *I'm*, *you're*, *he's*, *she's*, *we're*, *they're*."
+      }
+     ]
+    },
+    {
+     "title": "Kysymyslauseet",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Jos lauseessa on *am*, *is* tai *are*, tämä sana tulee kysymyksessä persoonan eteen."
+      },
+      {
+       "id": "g4.2",
+       "en": "You are coming. Are you coming?",
+       "lv": "Sinä tulet. Tuletko sinä?"
+      },
+      {
+       "id": "g4.3",
+       "en": "He is singing. Is he singing?",
+       "lv": "Hän laulaa. Laulaako hän?"
+      },
+      {
+       "id": "g4.4",
+       "lv": "Tavallisessa preesensissä kysymys alkaa sanalla *do*, mutta jos persoona on *he* tai *she*, sanalla *does*. Verbissä ei silloin ole -s-päätettä."
+      },
+      {
+       "id": "g4.5",
+       "en": "You sing. Do you sing?",
+       "lv": "Sinä laulat. Laulatko sinä?"
+      },
+      {
+       "id": "g4.6",
+       "en": "He sings. Does he sing?",
+       "lv": "Hän laulaa. Laulaako hän?"
+      },
+      {
+       "id": "g4.7",
+       "lv": "Jos kysytään sanalla *who* — kuka?, sanajärjestys ei muutu: *Who is singing?* — Kuka laulaa?"
+      }
+     ]
+    },
+    {
+     "title": "Persoonapronominia ei saa jättää pois",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Suomeksi voi sanoa ”Tulen”. Englanniksi on aina sanottava myös persoona, koska pääte ei näytä sitä: *I am coming.*"
+      },
+      {
+       "id": "g5.2",
+       "en": "Are you coming? Yes, I am coming.",
+       "lv": "Tuletko sinä? Kyllä, minä tulen."
+      }
+     ]
+    },
+    {
+     "title": "Persoonien erot",
+     "items": [
+      {
+       "id": "g6.1",
+       "en": "he comes",
+       "lv": "hän (mies) tulee"
+      },
+      {
+       "id": "g6.2",
+       "en": "she comes",
+       "lv": "hän (nainen) tulee"
+      },
+      {
+       "id": "g6.3",
+       "en": "they come",
+       "lv": "he tulevat (miehet tai naiset)"
+      },
+      {
+       "id": "g6.4",
+       "lv": "*you* tarkoittaa ”sinä”, ”te” ja myös kohteliasta ”Te”. Merkitys selviää tilanteesta."
+      },
+      {
+       "id": "g6.5",
+       "lv": "*I* — minä — kirjoitetaan aina isolla kirjaimella, myös lauseen keskellä."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Käännä",
+   "intro": "Sano englanniksi, mitä tapahtuu juuri nyt. Vastaus näkyy sen jälkeen kortissa.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Tuletko sinä?",
+       "en": "Are you coming?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Kyllä, minä tulen.",
+       "en": "Yes, I am coming.",
+       "also": [
+        "Yes, I'm coming."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kuka laulaa?",
+       "en": "Who is singing?",
+       "also": [
+        "Who's singing?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Martha laulaa.",
+       "en": "Martha is singing."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Menevätkö he?",
+       "en": "Are they going?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Kyllä, he menevät.",
+       "en": "Yes, they are going.",
+       "also": [
+        "Yes, they're going."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Seisooko hän?",
+       "en": "Is he standing?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Kyllä, hän seisoo.",
+       "en": "Yes, he is standing.",
+       "also": [
+        "Yes, he's standing."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Me menemme.",
+       "en": "We are going.",
+       "also": [
+        "We're going."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Menettekö te?",
+       "en": "Are you going?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Albert ja Martha tulevat ja menevät.",
+       "en": "Albert and Martha are coming and going."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

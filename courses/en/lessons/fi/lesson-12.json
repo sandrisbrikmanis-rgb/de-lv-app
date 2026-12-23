@@ -1,0 +1,801 @@
+{
+ "id": "lesson12",
+ "title": "Oppitunti 12",
+ "subtitle": "Vertailuasteet, than / as ... as, ikä, adjektiivit ja värit",
+ "intro": "Kahdestoista oppitunti: vertailuasteet, than ja as ... as, ikä, adjektiivit ja värit.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogit / lauseet",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "What is your name? My name is Jack Pitt.",
+       "lv": "Mikä sinun nimesi on? Minun nimeni on Jack Pitt."
+      },
+      {
+       "id": "d.2",
+       "en": "How many brothers do you have, Jack? I have one brother.",
+       "lv": "Montako veljeä sinulla on, Jack? Minulla on yksi veli."
+      },
+      {
+       "id": "d.3",
+       "en": "What is his name? His name is Max.",
+       "lv": "Mikä hänen nimensä on? Hänen nimensä on Max."
+      },
+      {
+       "id": "d.4",
+       "en": "Is Max tall? No, he is shorter than me.",
+       "lv": "Onko Max pitkä? Ei, hän on minua lyhyempi."
+      },
+      {
+       "id": "d.5",
+       "en": "How old are you? I am twelve years old.",
+       "lv": "Kuinka vanha sinä olet? Minä olen kaksitoista vuotta vanha."
+      },
+      {
+       "id": "d.6",
+       "en": "How old is Max? Max is ten years old.",
+       "lv": "Kuinka vanha Max on? Max on kymmenen vuotta vanha."
+      },
+      {
+       "id": "d.7",
+       "en": "How many sisters do you have? I have two sisters.",
+       "lv": "Montako sisarta sinulla on? Minulla on kaksi sisarta."
+      },
+      {
+       "id": "d.8",
+       "en": "What are their names? Their names are Ella and Ivy.",
+       "lv": "Mitkä heidän nimensä ovat? Heidän nimensä ovat Ella ja Ivy."
+      },
+      {
+       "id": "d.9",
+       "en": "Ivy is older than me; she is thirteen years old.",
+       "lv": "Ivy on minua vanhempi; hän on kolmetoista vuotta vanha."
+      },
+      {
+       "id": "d.10",
+       "en": "She is as old as my cousin.",
+       "lv": "Hän on yhtä vanha kuin minun serkkuni."
+      },
+      {
+       "id": "d.11",
+       "en": "Who is the oldest? The grandmother is the oldest.",
+       "lv": "Kuka on vanhin? Isoäiti on vanhin."
+      },
+      {
+       "id": "d.12",
+       "en": "Who is older, Mrs Miller or the teacher?",
+       "lv": "Kumpi on vanhempi, rouva Miller vai opettaja?"
+      },
+      {
+       "id": "d.13",
+       "en": "Mrs Miller is as old as the teacher.",
+       "lv": "Rouva Miller on yhtä vanha kuin opettaja."
+      },
+      {
+       "id": "d.14",
+       "en": "Who is the youngest? Ella is the youngest.",
+       "lv": "Kuka on nuorin? Ella on nuorin."
+      },
+      {
+       "id": "d.15",
+       "en": "The brother is lazy, but the sister is hard-working.",
+       "lv": "Veli on laiska, mutta sisar on ahkera."
+      },
+      {
+       "id": "d.16",
+       "en": "The pupil is short, but the teacher is tall.",
+       "lv": "Oppilas on lyhyt, mutta opettaja on pitkä."
+      },
+      {
+       "id": "d.17",
+       "en": "The pupil is young, but the teacher is old.",
+       "lv": "Tyttöoppilas on nuori, mutta naisopettaja on vanha."
+      },
+      {
+       "id": "d.18",
+       "en": "The son is healthy, but the daughter is ill.",
+       "lv": "Poika on terve, mutta tytär on sairas."
+      },
+      {
+       "id": "d.19",
+       "en": "The pen is blue; the pencil is brown.",
+       "lv": "Kynä on sininen, lyijykynä on ruskea."
+      },
+      {
+       "id": "d.20",
+       "en": "The ruler is yellow; the rubber is grey.",
+       "lv": "Viivoitin on keltainen, pyyhekumi on harmaa."
+      },
+      {
+       "id": "d.21",
+       "en": "The tree is green; the flower is red.",
+       "lv": "Puu on vihreä, kukka on punainen."
+      },
+      {
+       "id": "d.22",
+       "en": "The ink is black; the chalk is white.",
+       "lv": "Muste on mustaa, liitu on valkoista."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Sanasto",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "be called",
+       "lv": "olla nimeltään",
+       "ipa": "bii koold"
+      },
+      {
+       "id": "v.2",
+       "en": "what is your name?",
+       "lv": "mikä sinun nimesi on?",
+       "ipa": "wot iz joo neim"
+      },
+      {
+       "id": "v.3",
+       "en": "my name is",
+       "lv": "minun nimeni on",
+       "ipa": "mai neim iz"
+      },
+      {
+       "id": "v.4",
+       "en": "the pit",
+       "lv": "kuoppa",
+       "ipa": "dhe pit"
+      },
+      {
+       "id": "v.5",
+       "en": "how many?",
+       "lv": "montako?",
+       "ipa": "hau MEni"
+      },
+      {
+       "id": "v.6",
+       "en": "tall",
+       "lv": "pitkä (ihmisestä)",
+       "ipa": "tool"
+      },
+      {
+       "id": "v.7",
+       "en": "short",
+       "lv": "lyhyt (ihmisestä)",
+       "ipa": "šoot"
+      },
+      {
+       "id": "v.8",
+       "en": "shorter than me",
+       "lv": "minua lyhyempi",
+       "ipa": "ŠOOta dhän mii"
+      },
+      {
+       "id": "v.9",
+       "en": "older",
+       "lv": "vanhempi",
+       "ipa": "OULda"
+      },
+      {
+       "id": "v.10",
+       "en": "young",
+       "lv": "nuori",
+       "ipa": "jang"
+      },
+      {
+       "id": "v.11",
+       "en": "younger",
+       "lv": "nuorempi",
+       "ipa": "JANGga"
+      },
+      {
+       "id": "v.12",
+       "en": "as old as",
+       "lv": "yhtä vanha kuin",
+       "ipa": "äz ould äz"
+      },
+      {
+       "id": "v.13",
+       "en": "my",
+       "lv": "minun",
+       "ipa": "mai"
+      },
+      {
+       "id": "v.14",
+       "en": "the cousin",
+       "lv": "serkku (mies tai nainen)",
+       "ipa": "dhe KAZen"
+      },
+      {
+       "id": "v.15",
+       "en": "the oldest",
+       "lv": "vanhin",
+       "ipa": "dhii OULdist"
+      },
+      {
+       "id": "v.16",
+       "en": "the youngest",
+       "lv": "nuorin",
+       "ipa": "dhe JANGgist"
+      },
+      {
+       "id": "v.17",
+       "en": "lazy",
+       "lv": "laiska",
+       "ipa": "LEIzi"
+      },
+      {
+       "id": "v.18",
+       "en": "hard-working",
+       "lv": "ahkera",
+       "ipa": "haad WÖÖking"
+      },
+      {
+       "id": "v.19",
+       "en": "blue",
+       "lv": "sininen",
+       "ipa": "bluu"
+      },
+      {
+       "id": "v.20",
+       "en": "brown",
+       "lv": "ruskea",
+       "ipa": "braun"
+      },
+      {
+       "id": "v.21",
+       "en": "yellow",
+       "lv": "keltainen",
+       "ipa": "JELou"
+      },
+      {
+       "id": "v.22",
+       "en": "the ruler",
+       "lv": "viivoitin",
+       "ipa": "dhe RUUla"
+      },
+      {
+       "id": "v.23",
+       "en": "grey",
+       "lv": "harmaa",
+       "ipa": "grei"
+      },
+      {
+       "id": "v.24",
+       "en": "the tree",
+       "lv": "puu",
+       "ipa": "dhe trii"
+      },
+      {
+       "id": "v.25",
+       "en": "green",
+       "lv": "vihreä",
+       "ipa": "griin"
+      },
+      {
+       "id": "v.26",
+       "en": "the flower",
+       "lv": "kukka",
+       "ipa": "dhe FLAUa"
+      },
+      {
+       "id": "v.27",
+       "en": "red",
+       "lv": "punainen",
+       "ipa": "red"
+      },
+      {
+       "id": "v.28",
+       "en": "the ink",
+       "lv": "muste",
+       "ipa": "dhii ink"
+      },
+      {
+       "id": "v.29",
+       "en": "the chalk",
+       "lv": "liitu",
+       "ipa": "dhe tšook"
+      },
+      {
+       "id": "v.30",
+       "en": "white",
+       "lv": "valkoinen",
+       "ipa": "wait"
+      },
+      {
+       "id": "v.31",
+       "en": "black",
+       "lv": "musta",
+       "ipa": "bläk"
+      },
+      {
+       "id": "v.32",
+       "en": "the son, the daughter",
+       "lv": "poika, tytär",
+       "ipa": "dhe san, dhe DOOta"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Ääntäminen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Kirjain o äännetään sanassa *old* ou: (ould). Samoin ääntyy ow sanan *yellow* lopussa: (JELou)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Sanassa *chalk* ei äännetä kirjainta l: (tšook). Sanassa *white* ei äännetä h:ta: (wait), eikä sanassa *daughter* äännetä kirjaimia gh: (DOOta)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Sanan *young* lopussa on vain yksi äänne ng (jang), mutta sanoissa *younger* ja *youngest* sen jälkeen kuuluu myös g: (JANGga), (JANGgist)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Kielioppi",
+   "groups": [
+    {
+     "title": "Komparatiivi",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Lyhyisiin adjektiiveihin lisätään -er. Pidempien sanojen eteen tulee *more* (enemmän). Vertailussa käytetään sanaa *than* (kuin)."
+      },
+      {
+       "id": "g1.2",
+       "en": "tall — taller",
+       "lv": "pitkä — pidempi"
+      },
+      {
+       "id": "g1.3",
+       "en": "short — shorter",
+       "lv": "lyhyt — lyhyempi"
+      },
+      {
+       "id": "g1.4",
+       "en": "big — bigger",
+       "lv": "suuri — suurempi (g kahdentuu)"
+      },
+      {
+       "id": "g1.5",
+       "en": "lazy — lazier",
+       "lv": "laiska — laiskempi (y muuttuu i:ksi)"
+      },
+      {
+       "id": "g1.6",
+       "en": "hard-working — more hard-working",
+       "lv": "ahkera — ahkerampi"
+      },
+      {
+       "id": "g1.7",
+       "en": "Max is shorter than me.",
+       "lv": "Max on minua lyhyempi."
+      },
+      {
+       "id": "g1.8",
+       "lv": "Puheessa sanotaan *than me*. Voi sanoa myös *than I am* — kuin minä olen."
+      }
+     ]
+    },
+    {
+     "title": "Samanlaisuus: *as ... as*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Samanlaisuus ilmaistaan rakenteella *as ... as* (yhtä ... kuin). Adjektiivi pysyy perusmuodossa."
+      },
+      {
+       "id": "g2.2",
+       "en": "Ivy is as tall as my cousin.",
+       "lv": "Ivy on yhtä pitkä kuin minun serkkuni."
+      },
+      {
+       "id": "g2.3",
+       "en": "Ivy is as old as my cousin.",
+       "lv": "Ivy on yhtä vanha kuin minun serkkuni."
+      },
+      {
+       "id": "g2.4",
+       "en": "Max is not as tall as Ralph.",
+       "lv": "Max ei ole yhtä pitkä kuin Ralph."
+      }
+     ]
+    },
+    {
+     "title": "Superlatiivi",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Superlatiivi muodostetaan sanalla *the* ja päätteellä -est: *the tallest*. Pidempien sanojen eteen tulee *the most*: *the most hard-working*."
+      },
+      {
+       "id": "g3.2",
+       "en": "Ella is the youngest.",
+       "lv": "Ella on nuorin."
+      },
+      {
+       "id": "g3.3",
+       "en": "The grandmother is the oldest.",
+       "lv": "Isoäiti on vanhin."
+      }
+     ]
+    },
+    {
+     "title": "Ikä",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Suomessa sanotaan ”minä olen kymmenen vuotta vanha”. Myöskään englannissa iästä ei käytetä verbiä *have*, vaan muotoja *am*, *is* tai *are*."
+      },
+      {
+       "id": "g4.2",
+       "en": "I am ten years old.",
+       "lv": "Minä olen kymmenen vuotta vanha."
+      },
+      {
+       "id": "g4.3",
+       "en": "Ivy is older than me.",
+       "lv": "Ivy on minua vanhempi."
+      }
+     ]
+    },
+    {
+     "title": "Epäsäännölliset vertailuasteet",
+     "id": "g-irr",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "good — better — the best",
+       "lv": "hyvä — parempi — paras"
+      },
+      {
+       "id": "g5.2",
+       "en": "bad — worse — the worst",
+       "lv": "huono — huonompi — huonoin"
+      },
+      {
+       "id": "g5.3",
+       "en": "much / many — more — the most",
+       "lv": "paljon — enemmän — eniten"
+      },
+      {
+       "id": "g5.4",
+       "en": "little — less — the least",
+       "lv": "vähän — vähemmän — vähiten"
+      },
+      {
+       "id": "g5.5",
+       "en": "far — further — the furthest",
+       "lv": "kaukana — kauempana — kauimpana"
+      }
+     ]
+    },
+    {
+     "title": "Värit",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Värit ovat adjektiiveja, eivätkä ne englannissa muutu: *the red flower* — punainen kukka, *the red flowers* — punaiset kukat."
+      },
+      {
+       "id": "g6.2",
+       "en": "What colour is the flower? It is red.",
+       "lv": "Minkä värinen kukka on? Se on punainen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Käännä",
+   "intro": "Sano englanniksi. Vastaus näkyy sen jälkeen kortissa.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kuka on vanhempi, sinä vai minä?",
+       "en": "Who is older, you or me?",
+       "also": [
+        "Who is older, you or I?",
+        "Who's older, you or me?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Sinä olet minua vanhempi.",
+       "en": "You are older than me.",
+       "also": [
+        "You're older than me.",
+        "You are older than I am."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kuka on vanhin?",
+       "en": "Who is the oldest?",
+       "also": [
+        "Who's the oldest?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Paul on vanhin.",
+       "en": "Paul is the oldest."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Mikä sinun nimesi on?",
+       "en": "What is your name?",
+       "also": [
+        "What's your name?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Minun nimeni on Peter.",
+       "en": "My name is Peter.",
+       "also": [
+        "My name's Peter.",
+        "I am called Peter."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Mikä hänen nimensä on?",
+       "en": "What is his name?",
+       "also": [
+        "What's his name?",
+        "What is he called?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Hänen nimensä on John.",
+       "en": "His name is John.",
+       "also": [
+        "His name's John.",
+        "He is called John."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Mikä Teidän nimenne on?",
+       "en": "What is your name?",
+       "also": [
+        "What's your name?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Kuinka vanha Te olette?",
+       "en": "How old are you?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Minä olen 20 vuotta vanha.",
+       "en": "I am twenty years old.",
+       "also": [
+        "I'm twenty years old.",
+        "I am twenty."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Onko Max pitkä?",
+       "en": "Is Max tall?",
+       "also": [
+        "Is Max big?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Ei, Max ei ole pitkä; Ralph on pidempi.",
+       "en": "No, Max is not tall; Ralph is taller.",
+       "also": [
+        "No, Max isn't tall; Ralph is taller.",
+        "No, Max is not big; Ralph is bigger."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Kuka on pisin?",
+       "en": "Who is the tallest?",
+       "also": [
+        "Who's the tallest?",
+        "Who is the biggest?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Frank on pisin.",
+       "en": "Frank is the tallest.",
+       "also": [
+        "Frank is the biggest."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Kuinka vanha äiti on?",
+       "en": "How old is the mother?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Äiti on yhtä vanha kuin isä.",
+       "en": "The mother is as old as the father."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Montako sisarta sinulla on?",
+       "en": "How many sisters do you have?",
+       "also": [
+        "How many sisters have you got?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Minulla on kolme sisarta.",
+       "en": "I have three sisters.",
+       "also": [
+        "I've got three sisters."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Mitkä heidän nimensä ovat?",
+       "en": "What are their names?",
+       "also": [
+        "What are they called?"
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Heidän nimensä ovat Ella, Martha ja Alice.",
+       "en": "Their names are Ella, Martha and Alice.",
+       "also": [
+        "They are called Ella, Martha and Alice."
+       ]
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Montako veljeä Teillä on?",
+       "en": "How many brothers do you have?",
+       "also": [
+        "How many brothers have you got?"
+       ]
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Minulla on yksi veli.",
+       "en": "I have one brother.",
+       "also": [
+        "I have a brother.",
+        "I've got one brother."
+       ]
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Minkä väristä muste on?",
+       "en": "What colour is the ink?"
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "Se on mustaa.",
+       "en": "It is black.",
+       "also": [
+        "It's black."
+       ]
+      },
+      {
+       "id": "t.26",
+       "type": "translate",
+       "lv": "Minkä väristä liitu on?",
+       "en": "What colour is the chalk?"
+      },
+      {
+       "id": "t.27",
+       "type": "translate",
+       "lv": "Se on valkoista.",
+       "en": "It is white.",
+       "also": [
+        "It's white."
+       ]
+      },
+      {
+       "id": "t.28",
+       "type": "translate",
+       "lv": "Minkä värisiä kukat ovat?",
+       "en": "What colour are the flowers?"
+      },
+      {
+       "id": "t.29",
+       "type": "translate",
+       "lv": "Ne ovat sinisiä, punaisia, keltaisia ja valkoisia.",
+       "en": "They are blue, red, yellow and white.",
+       "also": [
+        "They're blue, red, yellow and white."
+       ]
+      },
+      {
+       "id": "t.30",
+       "type": "translate",
+       "lv": "Onko veli terve?",
+       "en": "Is the brother healthy?",
+       "also": [
+        "Is the brother well?"
+       ]
+      },
+      {
+       "id": "t.31",
+       "type": "translate",
+       "lv": "Kyllä, veli on terve, mutta sisar on sairas.",
+       "en": "Yes, the brother is healthy, but the sister is ill.",
+       "also": [
+        "Yes, the brother is well, but the sister is ill."
+       ]
+      },
+      {
+       "id": "t.32",
+       "type": "translate",
+       "lv": "Oletteko te onnellisia?",
+       "en": "Are you happy?"
+      },
+      {
+       "id": "t.33",
+       "type": "translate",
+       "lv": "Kyllä, me olemme onnellisia, koska me olemme terveitä.",
+       "en": "Yes, we are happy because we are healthy.",
+       "also": [
+        "Yes, we're happy because we're healthy."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

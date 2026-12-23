@@ -1,0 +1,80 @@
+{
+ "d.1": {
+  "en": "The boy has a shovel."
+ },
+ "d.4": {
+  "en": "He is digging the hole with the shovel."
+ },
+ "d.10": {
+  "en": "The janitor has a broom."
+ },
+ "d.13": {
+  "en": "The janitor has a cloth."
+ },
+ "d.15": {
+  "en": "Who is helping the janitor?"
+ },
+ "d.16": {
+  "en": "The sister is helping the janitor."
+ },
+ "d.17": {
+  "en": "The janitor is thanking the sister."
+ },
+ "v.1": {
+  "en": "the shovel",
+  "ipa": "dhe ŠAvel"
+ },
+ "v.4": {
+  "ipa": "wat … widh"
+ },
+ "v.10": {
+  "en": "the janitor",
+  "ipa": "dhe DŽÄnider"
+ },
+ "v.11": {
+  "en": "the janitor",
+  "ipa": "dhe DŽÄnider"
+ },
+ "v.14": {
+  "ipa": "dhe floor"
+ },
+ "v.15": {
+  "ipa": "dhe klooth"
+ },
+ "v.26": {
+  "ipa": "dhe BRAdher"
+ },
+ "v.27": {
+  "ipa": "dhe SISter"
+ },
+ "g1.1": {
+  "lv": "Prepositio *with* vastaa suomen sanaa ”kanssa” tai päätettä -lla/-llä. Substantiivi ei muutu sen jäljessä: *with the shovel* — lapiolla, *with the hands* — käsillä."
+ },
+ "g3.1": {
+  "lv": "Verbin *speak* jälkeen suomen sanaa ”kanssa” vastaa tavallisesti *to*. Yhdysvalloissa sanotaan usein myös *speak with*."
+ },
+ "g4.1": {
+  "en": "with the shovel"
+ },
+ "i.1": {
+  "lv": "Kirjaimet th voivat ääntyä kahdella tavalla. Soinnillinen: *with* (widh), *brother* (BRAdher). Soinniton: *throw* (throu), *thank* (thänk)."
+ },
+ "i.2": {
+  "lv": "Sanan alussa wh äännetään tavallisesti w:nä: *what* (wat), mutta *who* äännetään (huu)."
+ },
+ "u.2": {
+  "en": "What does the farmer see? (the broom, the shovel, the garden) → The farmer sees the broom, the shovel, the garden. → The farmer sees the brooms, the shovels, the gardens."
+ },
+ "u.4": {
+  "en": "What is the farmer working with? (the shovel, this ax, that saw) → The farmer is working with the shovel, with this ax, with that saw. → The farmer is working with the shovels, with these axes, with those saws."
+ },
+ "t.16": {
+  "en": "What are you holding the shovel with?"
+ },
+ "t.17": {
+  "en": "I am holding the shovel with my hand.",
+  "also": [
+   "I'm holding the shovel with my hand."
+  ]
+ }
+}

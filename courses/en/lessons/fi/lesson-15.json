@@ -1,0 +1,864 @@
+{
+ "id": "lesson15",
+ "title": "Oppitunti 15",
+ "subtitle": "should, may, eat, hedelmät",
+ "intro": "Viidestoista oppitunti: should (pitäisi, velvollisuus), may (saada, olla lupa), eat (syödä) ja hedelmien nimet.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Teksti / Lukeminen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I should not take the knife because I must not peel the apple.",
+       "lv": "Minun ei pitäisi ottaa veistä, koska minä en saa kuoria omenaa."
+      },
+      {
+       "id": "d.2",
+       "en": "You should not take the knife because you must not peel the apple.",
+       "lv": "Sinun ei pitäisi ottaa veistä, koska sinä et saa kuoria omenaa."
+      },
+      {
+       "id": "d.3",
+       "en": "He should not take the knife because he must not peel the apple.",
+       "lv": "Hänen (miehen) ei pitäisi ottaa veistä, koska hän ei saa kuoria omenaa."
+      },
+      {
+       "id": "d.4",
+       "en": "She should not take the knife because she must not peel the apple.",
+       "lv": "Hänen (naisen) ei pitäisi ottaa veistä, koska hän ei saa kuoria omenaa."
+      },
+      {
+       "id": "d.5",
+       "en": "The child should not take the knife because the child must not peel the apple.",
+       "lv": "Lapsen ei pitäisi ottaa veistä, koska lapsi ei saa kuoria omenaa."
+      },
+      {
+       "id": "d.6",
+       "en": "We should not take the knife because we must not peel the apple.",
+       "lv": "Meidän ei pitäisi ottaa veistä, koska me emme saa kuoria omenaa."
+      },
+      {
+       "id": "d.7",
+       "en": "You should not take the knife because you must not peel the apple.",
+       "lv": "Teidän ei pitäisi ottaa veistä, koska te ette saa kuoria omenaa."
+      },
+      {
+       "id": "d.8",
+       "en": "They should not take the knife because they must not peel the apple.",
+       "lv": "Heidän ei pitäisi ottaa veistä, koska he eivät saa kuoria omenaa."
+      },
+      {
+       "id": "d.9",
+       "en": "Fred, do you see the apples over there?",
+       "lv": "Fred, näetkö sinä omenat tuolla?"
+      },
+      {
+       "id": "d.10",
+       "en": "May I take a knife?",
+       "lv": "Saanko minä ottaa veitsen?"
+      },
+      {
+       "id": "d.11",
+       "en": "Yes, take a knife!",
+       "lv": "Kyllä, ota veitsi!"
+      },
+      {
+       "id": "d.12",
+       "en": "What is the boy doing?",
+       "lv": "Mitä poika tekee?"
+      },
+      {
+       "id": "d.13",
+       "en": "He is taking a knife.",
+       "lv": "Hän ottaa veitsen."
+      },
+      {
+       "id": "d.14",
+       "en": "May Jack peel an apple?",
+       "lv": "Saako Jack kuoria omenan?"
+      },
+      {
+       "id": "d.15",
+       "en": "Yes, he may peel an apple.",
+       "lv": "Kyllä, hän saa kuoria omenan."
+      },
+      {
+       "id": "d.16",
+       "en": "May Carol and Robert also peel an apple and cut it in half?",
+       "lv": "Saavatko myös Carol ja Robert kuoria omenan ja leikata sen kahtia?"
+      },
+      {
+       "id": "d.17",
+       "en": "Yes, they may peel the apple and cut it in half.",
+       "lv": "Kyllä, he saavat kuoria omenan ja leikata sen kahtia."
+      },
+      {
+       "id": "d.18",
+       "en": "What do the children like eating?",
+       "lv": "Mitä lapset syövät mielellään?"
+      },
+      {
+       "id": "d.19",
+       "en": "The children like eating apples, pears, plums and cherries.",
+       "lv": "Lapset syövät mielellään omenoita, päärynöitä, luumuja ja kirsikoita."
+      },
+      {
+       "id": "d.20",
+       "en": "Eat the apple!",
+       "lv": "Syö omena!"
+      },
+      {
+       "id": "d.21",
+       "en": "What is Lucy doing?",
+       "lv": "Mitä Lucy tekee?"
+      },
+      {
+       "id": "d.22",
+       "en": "She is eating the apple.",
+       "lv": "Hän syö omenan."
+      },
+      {
+       "id": "d.23",
+       "en": "Mrs Miller, please eat an apple too!",
+       "lv": "Rouva Miller, olkaa hyvä ja syökää Tekin omena!"
+      },
+      {
+       "id": "d.24",
+       "en": "Mum, may we eat these pears?",
+       "lv": "Äiti, saammeko me syödä nämä päärynät?"
+      },
+      {
+       "id": "d.25",
+       "en": "No, children, you should not eat these pears; they are not ripe, they are unripe.",
+       "lv": "Ei, lapset, teidän ei pitäisi syödä näitä päärynöitä; ne eivät ole kypsiä, ne ovat raakoja."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Sanasto",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "should",
+       "lv": "pitäisi, olla velvollisuus",
+       "ipa": "šud"
+      },
+      {
+       "id": "v.2",
+       "en": "I should",
+       "lv": "minun täytyy",
+       "ipa": "ai šud"
+      },
+      {
+       "id": "v.3",
+       "en": "you should",
+       "lv": "sinun täytyy",
+       "ipa": "juu šud"
+      },
+      {
+       "id": "v.4",
+       "en": "he should",
+       "lv": "hänen (miehen) täytyy",
+       "ipa": "hii šud"
+      },
+      {
+       "id": "v.5",
+       "en": "she should",
+       "lv": "hänen (naisen) täytyy",
+       "ipa": "šii šud"
+      },
+      {
+       "id": "v.6",
+       "en": "we should",
+       "lv": "meidän täytyy",
+       "ipa": "wii šud"
+      },
+      {
+       "id": "v.7",
+       "en": "you should",
+       "lv": "teidän täytyy",
+       "ipa": "juu šud"
+      },
+      {
+       "id": "v.8",
+       "en": "they should",
+       "lv": "heidän pitäisi",
+       "ipa": "dhei šud"
+      },
+      {
+       "id": "v.9",
+       "en": "may",
+       "lv": "saada (tehdä jotakin), olla lupa",
+       "ipa": "mei"
+      },
+      {
+       "id": "v.10",
+       "en": "I may",
+       "lv": "minä saan, minulla on lupa",
+       "ipa": "ai mei"
+      },
+      {
+       "id": "v.11",
+       "en": "you may",
+       "lv": "sinä saat, sinulla on lupa",
+       "ipa": "juu mei"
+      },
+      {
+       "id": "v.12",
+       "en": "he may",
+       "lv": "hän saa, hänellä on lupa",
+       "ipa": "hii mei"
+      },
+      {
+       "id": "v.13",
+       "en": "she may",
+       "lv": "hän (nainen) saa, hänellä on lupa",
+       "ipa": "šii mei"
+      },
+      {
+       "id": "v.14",
+       "en": "we may",
+       "lv": "me saamme, meillä on lupa",
+       "ipa": "wii mei"
+      },
+      {
+       "id": "v.15",
+       "en": "you may",
+       "lv": "te saatte, teillä on lupa",
+       "ipa": "juu mei"
+      },
+      {
+       "id": "v.16",
+       "en": "they may",
+       "lv": "he saavat, heillä on lupa",
+       "ipa": "dhei mei"
+      },
+      {
+       "id": "v.43",
+       "en": "must not",
+       "lv": "ei saa (tehdä jotakin)",
+       "ipa": "mast not"
+      },
+      {
+       "id": "v.17",
+       "en": "not",
+       "lv": "ei",
+       "ipa": "not"
+      },
+      {
+       "id": "v.18",
+       "en": "the knife",
+       "lv": "veitsi",
+       "ipa": "dhe naif"
+      },
+      {
+       "id": "v.19",
+       "en": "the apple",
+       "lv": "omena",
+       "ipa": "dhii äpl"
+      },
+      {
+       "id": "v.20",
+       "en": "the apples",
+       "lv": "omenat",
+       "ipa": "dhii äplz"
+      },
+      {
+       "id": "v.21",
+       "en": "peel",
+       "lv": "kuoria",
+       "ipa": "piil"
+      },
+      {
+       "id": "v.22",
+       "en": "cut in half",
+       "lv": "leikata kahtia",
+       "ipa": "kat in haaf"
+      },
+      {
+       "id": "v.23",
+       "en": "the pear",
+       "lv": "päärynä",
+       "ipa": "dhe peä"
+      },
+      {
+       "id": "v.24",
+       "en": "the pears",
+       "lv": "päärynät",
+       "ipa": "dhe peäz"
+      },
+      {
+       "id": "v.25",
+       "en": "the plum",
+       "lv": "luumu",
+       "ipa": "dhe plam"
+      },
+      {
+       "id": "v.26",
+       "en": "the plums",
+       "lv": "luumut",
+       "ipa": "dhe plamz"
+      },
+      {
+       "id": "v.27",
+       "en": "the cherry",
+       "lv": "kirsikka",
+       "ipa": "dhe TŠEri"
+      },
+      {
+       "id": "v.28",
+       "en": "the cherries",
+       "lv": "kirsikat",
+       "ipa": "dhe TŠEriz"
+      },
+      {
+       "id": "v.29",
+       "en": "I like eating",
+       "lv": "minä syön mielelläni",
+       "ipa": "ai laik IITing"
+      },
+      {
+       "id": "v.30",
+       "en": "ripe",
+       "lv": "kypsä",
+       "ipa": "raip"
+      },
+      {
+       "id": "v.31",
+       "en": "unripe, not ripe",
+       "lv": "raaka, ei kypsä",
+       "ipa": "anRAIP, not raip"
+      },
+      {
+       "id": "v.32",
+       "en": "take",
+       "lv": "ottaa",
+       "ipa": "teik"
+      },
+      {
+       "id": "v.33",
+       "en": "I take",
+       "lv": "minä otan",
+       "ipa": "ai teik"
+      },
+      {
+       "id": "v.34",
+       "en": "you take",
+       "lv": "sinä otat",
+       "ipa": "juu teik"
+      },
+      {
+       "id": "v.35",
+       "en": "he takes",
+       "lv": "hän ottaa",
+       "ipa": "hii teiks"
+      },
+      {
+       "id": "v.36",
+       "en": "eat",
+       "lv": "syödä",
+       "ipa": "iit"
+      },
+      {
+       "id": "v.37",
+       "en": "I eat",
+       "lv": "minä syön",
+       "ipa": "ai iit"
+      },
+      {
+       "id": "v.38",
+       "en": "you eat",
+       "lv": "sinä syöt",
+       "ipa": "juu iit"
+      },
+      {
+       "id": "v.39",
+       "en": "he eats",
+       "lv": "hän syö",
+       "ipa": "hii iits"
+      },
+      {
+       "id": "v.40",
+       "en": "we eat",
+       "lv": "me syömme",
+       "ipa": "wii iit"
+      },
+      {
+       "id": "v.41",
+       "en": "you eat",
+       "lv": "te syötte",
+       "ipa": "juu iit"
+      },
+      {
+       "id": "v.42",
+       "en": "they eat",
+       "lv": "he syövät",
+       "ipa": "dhei iit"
+      },
+      {
+       "id": "v.44",
+       "en": "taste",
+       "lv": "maistua (ruoan mausta)",
+       "ipa": "teist"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Kielioppi",
+   "groups": [
+    {
+     "title": "*should* — pitäisi (velvollisuus)",
+     "id": "g-should",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "*should* + verbin perusmuoto tarkoittaa ”pitäisi” velvollisuuden tai neuvon merkityksessä: niin kuuluu tehdä, koska se on sopivaa tai oikein. Se on lievempi kuin ”täytyy”."
+      },
+      {
+       "id": "g1.2",
+       "lv": "Sanan *should* jälkeen ei tule sanaa *to*: *You should eat.* — Sinun pitäisi syödä."
+      }
+     ]
+    },
+    {
+     "title": "Vertailu",
+     "id": "g-salid",
+     "items": [
+      {
+       "id": "g2.1",
+       "en": "have to",
+       "lv": "täytyä (olla välttämätöntä)"
+      },
+      {
+       "id": "g2.2",
+       "en": "should",
+       "lv": "pitäisi (velvollisuuden merkityksessä)"
+      },
+      {
+       "id": "g2.3",
+       "en": "I have to study.",
+       "lv": "Minun täytyy opiskella, koska se on välttämätöntä."
+      },
+      {
+       "id": "g2.4",
+       "en": "I should study.",
+       "lv": "Minun pitäisi opiskella, koska se on velvollisuuteni."
+      }
+     ]
+    },
+    {
+     "title": "*should*-verbin muodot",
+     "id": "g-shouldf",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "*should* on kaikissa persoonissa samanlainen. Sanojen *he* ja *she* jälkeen ei ole -s-päätettä."
+      },
+      {
+       "id": "g3.1",
+       "en": "I should",
+       "lv": "minun pitäisi"
+      },
+      {
+       "id": "g3.2",
+       "en": "you should",
+       "lv": "sinun pitäisi"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she should",
+       "lv": "hänen pitäisi"
+      },
+      {
+       "id": "g3.4",
+       "en": "we should",
+       "lv": "meidän pitäisi"
+      },
+      {
+       "id": "g3.5",
+       "en": "you should",
+       "lv": "teidän pitäisi"
+      },
+      {
+       "id": "g3.6",
+       "en": "they should",
+       "lv": "heidän pitäisi"
+      },
+      {
+       "id": "g3.7",
+       "lv": "Kiellossa lisätään *not*, kysymyksessä *should* tulee alkuun. Sanaa *do* ei tarvita: *You should not eat.* — Sinun ei pitäisi syödä. *Should I eat?* — Pitäisikö minun syödä?"
+      }
+     ]
+    },
+    {
+     "title": "*may* — saada, olla lupa",
+     "id": "g-may",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Myös *may* on kaikissa persoonissa samanlainen, eikä sen jälkeen tule sanaa *to*. Puheessa sanotaan usein myös *can*: *Can I eat?* — Saanko minä syödä? *may* kuulostaa kohteliaammalta."
+      },
+      {
+       "id": "g4.1",
+       "en": "I may",
+       "lv": "minä saan, minulla on lupa"
+      },
+      {
+       "id": "g4.2",
+       "en": "you may",
+       "lv": "sinä saat, sinulla on lupa"
+      },
+      {
+       "id": "g4.3",
+       "en": "he / she may",
+       "lv": "hän saa, hänellä on lupa"
+      },
+      {
+       "id": "g4.4",
+       "en": "we may",
+       "lv": "me saamme, meillä on lupa"
+      },
+      {
+       "id": "g4.5",
+       "en": "you may",
+       "lv": "te saatte, teillä on lupa"
+      },
+      {
+       "id": "g4.6",
+       "en": "they may",
+       "lv": "he saavat, heillä on lupa"
+      }
+     ]
+    },
+    {
+     "title": "Ei saa — *must not*",
+     "id": "g-mustnot",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "”Ei saa” on englanniksi *must not*. Puheessa sanotaan usein myös *can't*. Myös *may not* on oikein, mutta sen voi ymmärtää merkityksessä ”ehkä ei”."
+      },
+      {
+       "id": "g5.2",
+       "en": "You must not eat the cherries.",
+       "lv": "Sinä et saa syödä kirsikoita."
+      },
+      {
+       "id": "g5.3",
+       "en": "You should not eat the cherries.",
+       "lv": "Sinun ei pitäisi syödä kirsikoita."
+      },
+      {
+       "id": "g5.4",
+       "en": "You do not have to eat the cherries.",
+       "lv": "Sinun ei tarvitse syödä kirsikoita (voit myös jättää ne syömättä)."
+      }
+     ]
+    },
+    {
+     "title": "*eat* — syödä",
+     "id": "g-eat",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "*eat* on tavallinen verbi: sanojen *he* ja *she* jälkeen lisätään -s."
+      },
+      {
+       "id": "g6.1",
+       "en": "I eat",
+       "lv": "minä syön"
+      },
+      {
+       "id": "g6.2",
+       "en": "you eat",
+       "lv": "sinä syöt"
+      },
+      {
+       "id": "g6.3",
+       "en": "he / she eats",
+       "lv": "hän syö"
+      },
+      {
+       "id": "g6.4",
+       "en": "we eat",
+       "lv": "me syömme"
+      },
+      {
+       "id": "g6.5",
+       "en": "you eat",
+       "lv": "te syötte"
+      },
+      {
+       "id": "g6.6",
+       "en": "they eat",
+       "lv": "he syövät"
+      }
+     ]
+    },
+    {
+     "title": "Mielellään",
+     "id": "g-like",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Sanan ”mielellään” sijasta englannissa sanotaan *like* + -ing-muoto. Voi sanoa myös *like to eat*."
+      },
+      {
+       "id": "g7.2",
+       "en": "I like eating cherries.",
+       "lv": "Syön mielelläni kirsikoita."
+      },
+      {
+       "id": "g7.3",
+       "en": "The children like eating pears.",
+       "lv": "Lapset syövät mielellään päärynöitä."
+      }
+     ]
+    },
+    {
+     "title": "*cut in half*",
+     "id": "g-half",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "”Leikata kahtia” on englanniksi *cut in half*. Se, mitä leikataan, tulee heti sanan *cut* jälkeen. Jos omenaa ei mainita uudelleen, sanotaan *it*: *cut it in half*."
+      },
+      {
+       "id": "g8.2",
+       "en": "I cut the apple in half.",
+       "lv": "Leikkaan omenan kahtia."
+      },
+      {
+       "id": "g8.3",
+       "en": "I may cut it in half.",
+       "lv": "Saan leikata sen kahtia."
+      }
+     ]
+    },
+    {
+     "title": "*some* ja *any*",
+     "id": "g-some",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Muutama, vähän — väitelauseessa *some*, kysymyksessä ja kiellossa tavallisesti *any*."
+      },
+      {
+       "id": "g9.2",
+       "en": "There are some pears here.",
+       "lv": "Tässä on muutamia päärynöitä."
+      },
+      {
+       "id": "g9.3",
+       "en": "Are there any plums here?",
+       "lv": "Onko tässä luumuja?"
+      },
+      {
+       "id": "g9.4",
+       "en": "There are not any cherries here.",
+       "lv": "Tässä ei ole kirsikoita."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Ääntäminen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Sanassa *should* ei äännetä kirjainta l: *should* (šud)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Sanan alussa kn äännetään n:nä: *knife* (naif)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Kirjaimet ea voivat ääntyä eri tavoin: *eat* (iit), mutta *pear* (peä)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Kirjaimet ch ääntyvät tavallisesti tš kuten sanassa ”tšekki”: *cherry* (TŠEri)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Sanassa *half* ei äännetä kirjainta l: *half* (haaf)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Käännä",
+   "intro": "Sano englanniksi. Vastaus näkyy sen jälkeen kortissa.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kuka on terve, kuka saa tehdä työtä?",
+       "en": "Who is healthy and who may work?",
+       "also": [
+        "Who is healthy and who can work?",
+        "Who is healthy, who may work?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Frank on terve, hän saa tehdä työtä.",
+       "en": "Frank is healthy; he may work.",
+       "also": [
+        "Frank is healthy; he can work.",
+        "Frank is healthy, he may work."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Saako isoisä tehdä työtä?",
+       "en": "May Grandfather work?",
+       "also": [
+        "Can Grandfather work?",
+        "May the grandfather work?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Ei, isoisä ei saa tehdä työtä, koska hän on sairas.",
+       "en": "No, Grandfather must not work because he is ill.",
+       "also": [
+        "No, Grandfather mustn't work because he's ill.",
+        "No, Grandfather may not work because he is ill.",
+        "No, the grandfather must not work because he is ill.",
+        "No, Grandfather can't work because he's ill.",
+        "No, Grandfather cannot work because he is ill."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Äiti, saanko minä syödä luumut?",
+       "en": "Mum, may I eat the plums?",
+       "also": [
+        "Mum, can I eat the plums?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Ei, luumuja sinun ei pitäisi syödä, ne ovat raakoja.",
+       "en": "No, you should not eat the plums; they are unripe.",
+       "also": [
+        "No, you shouldn't eat the plums; they're unripe.",
+        "No, you should not eat the plums; they are not ripe."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Syötkö omenan vai päärynän?",
+       "en": "Are you eating an apple or a pear?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Syön päärynän.",
+       "en": "I am eating a pear.",
+       "also": [
+        "I'm eating a pear."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Miltä päärynä maistuu?",
+       "en": "How does the pear taste?",
+       "also": [
+        "What does the pear taste like?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Päärynä maistuu erittäin hyvältä.",
+       "en": "The pear tastes very good."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kenen täytyy opiskella?",
+       "en": "Who has to study?",
+       "also": [
+        "Who must study?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Oppilaan täytyy opiskella.",
+       "en": "The pupil has to study.",
+       "also": [
+        "The pupil must study."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Haluaako hän päästä eteenpäin?",
+       "en": "Does he want to make progress?",
+       "also": [
+        "Does he want to get ahead?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Kyllä, hän haluaa päästä eteenpäin.",
+       "en": "Yes, he wants to make progress.",
+       "also": [
+        "Yes, he wants to get ahead."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Saako lapsi ottaa veitsen?",
+       "en": "May the child take the knife?",
+       "also": [
+        "Can the child take the knife?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Lapsen ei pitäisi ottaa veistä, koska veitsi on terävä.",
+       "en": "The child should not take the knife because the knife is sharp.",
+       "also": [
+        "The child shouldn't take the knife because the knife is sharp."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

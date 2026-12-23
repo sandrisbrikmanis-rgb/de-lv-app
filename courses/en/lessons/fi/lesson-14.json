@@ -1,0 +1,651 @@
+{
+ "id": "lesson14",
+ "title": "Oppitunti 14",
+ "subtitle": "have to / must, want to, like",
+ "intro": "Neljästoista oppitunti: have to ja must (täytyy), want to (haluta) ja like (pitää, maistua).",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Teksti / Lukeminen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I have to study because I want to make progress.",
+       "lv": "Minun täytyy opiskella, koska minä haluan päästä eteenpäin."
+      },
+      {
+       "id": "d.2",
+       "en": "You have to study because you want to make progress.",
+       "lv": "Sinun täytyy opiskella, koska sinä haluat päästä eteenpäin."
+      },
+      {
+       "id": "d.3",
+       "en": "He has to study because he wants to make progress.",
+       "lv": "Hänen (miehen) täytyy opiskella, koska hän haluaa päästä eteenpäin."
+      },
+      {
+       "id": "d.4",
+       "en": "She has to study because she wants to make progress.",
+       "lv": "Hänen (naisen) täytyy opiskella, koska hän haluaa päästä eteenpäin."
+      },
+      {
+       "id": "d.5",
+       "en": "The child has to study because he wants to make progress.",
+       "lv": "Lapsen täytyy opiskella, koska hän haluaa päästä eteenpäin."
+      },
+      {
+       "id": "d.6",
+       "en": "We have to study because we want to make progress.",
+       "lv": "Meidän täytyy opiskella, koska me haluamme päästä eteenpäin."
+      },
+      {
+       "id": "d.7",
+       "en": "You have to study because you want to make progress.",
+       "lv": "Teidän täytyy opiskella, koska te haluatte päästä eteenpäin."
+      },
+      {
+       "id": "d.8",
+       "en": "They have to study because they want to make progress.",
+       "lv": "Heidän täytyy opiskella, koska he haluavat päästä eteenpäin."
+      },
+      {
+       "id": "d.9",
+       "en": "I do not want to eat the soup because I do not like it.",
+       "lv": "Minä en halua syödä keittoa, koska se ei maistu minulle."
+      },
+      {
+       "id": "d.10",
+       "en": "You do not want to eat the soup because you do not like it.",
+       "lv": "Sinä et halua syödä keittoa, koska se ei maistu sinulle."
+      },
+      {
+       "id": "d.11",
+       "en": "He does not want to eat the soup because he does not like it.",
+       "lv": "Hän (mies) ei halua syödä keittoa, koska se ei maistu hänelle."
+      },
+      {
+       "id": "d.12",
+       "en": "She does not want to eat the soup because she does not like it.",
+       "lv": "Hän (nainen) ei halua syödä keittoa, koska se ei maistu hänelle."
+      },
+      {
+       "id": "d.13",
+       "en": "The child does not want to eat the soup because he does not like it.",
+       "lv": "Lapsi ei halua syödä keittoa, koska se ei maistu hänelle."
+      },
+      {
+       "id": "d.14",
+       "en": "We do not want to eat the soup because we do not like it.",
+       "lv": "Me emme halua syödä keittoa, koska se ei maistu meille."
+      },
+      {
+       "id": "d.15",
+       "en": "You do not want to eat the soup because you do not like it.",
+       "lv": "Te ette halua syödä keittoa, koska se ei maistu teille."
+      },
+      {
+       "id": "d.16",
+       "en": "They do not want to eat the soup because they do not like it.",
+       "lv": "He eivät halua syödä keittoa, koska se ei maistu heille."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Sanasto",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "have to",
+       "lv": "täytyä, olla pakko",
+       "ipa": "häf tu"
+      },
+      {
+       "id": "v.2",
+       "en": "I have to",
+       "lv": "minun täytyy",
+       "ipa": "ai häf tu"
+      },
+      {
+       "id": "v.3",
+       "en": "you have to",
+       "lv": "sinun täytyy",
+       "ipa": "juu häf tu"
+      },
+      {
+       "id": "v.4",
+       "en": "he has to",
+       "lv": "hänen (miehen) täytyy",
+       "ipa": "hii häs tu"
+      },
+      {
+       "id": "v.5",
+       "en": "she has to",
+       "lv": "hänen (naisen) täytyy",
+       "ipa": "šii häs tu"
+      },
+      {
+       "id": "v.6",
+       "en": "we have to",
+       "lv": "meidän täytyy",
+       "ipa": "wii häf tu"
+      },
+      {
+       "id": "v.7",
+       "en": "you have to",
+       "lv": "teidän täytyy",
+       "ipa": "juu häf tu"
+      },
+      {
+       "id": "v.8",
+       "en": "they have to",
+       "lv": "heidän täytyy",
+       "ipa": "dhei häf tu"
+      },
+      {
+       "id": "v.9",
+       "en": "study",
+       "lv": "oppia, opiskella",
+       "ipa": "STAdi"
+      },
+      {
+       "id": "v.10",
+       "en": "make progress",
+       "lv": "päästä eteenpäin",
+       "ipa": "meik PROUgres"
+      },
+      {
+       "id": "v.11",
+       "en": "want to",
+       "lv": "haluta (tehdä jotakin)",
+       "ipa": "wont tu"
+      },
+      {
+       "id": "v.12",
+       "en": "I want to",
+       "lv": "minä haluan",
+       "ipa": "ai wont tu"
+      },
+      {
+       "id": "v.13",
+       "en": "you want to",
+       "lv": "sinä haluat",
+       "ipa": "juu wont tu"
+      },
+      {
+       "id": "v.14",
+       "en": "he wants to",
+       "lv": "hän (mies) haluaa",
+       "ipa": "hii wonts tu"
+      },
+      {
+       "id": "v.15",
+       "en": "she wants to",
+       "lv": "hän (nainen) haluaa",
+       "ipa": "šii wonts tu"
+      },
+      {
+       "id": "v.16",
+       "en": "we want to",
+       "lv": "me haluamme",
+       "ipa": "wii wont tu"
+      },
+      {
+       "id": "v.17",
+       "en": "you want to",
+       "lv": "te haluatte",
+       "ipa": "juu wont tu"
+      },
+      {
+       "id": "v.18",
+       "en": "they want to",
+       "lv": "he haluavat",
+       "ipa": "dhei wont tu"
+      },
+      {
+       "id": "v.19",
+       "en": "like",
+       "lv": "pitää jostakin; maistua",
+       "ipa": "laik"
+      },
+      {
+       "id": "v.20",
+       "en": "I like it",
+       "lv": "minä pidän siitä, se maistuu minulle",
+       "ipa": "ai laik it"
+      },
+      {
+       "id": "v.21",
+       "en": "I do not like it",
+       "lv": "minä en pidä siitä, se ei maistu minulle",
+       "ipa": "ai duu not laik it"
+      },
+      {
+       "id": "v.22",
+       "en": "the soup",
+       "lv": "keitto",
+       "ipa": "dhe suup"
+      },
+      {
+       "id": "v.23",
+       "en": "eat",
+       "lv": "syödä",
+       "ipa": "iit"
+      },
+      {
+       "id": "v.24",
+       "en": "me",
+       "lv": "minulle; minut, minua",
+       "ipa": "mii"
+      },
+      {
+       "id": "v.25",
+       "en": "you",
+       "lv": "sinulle; sinut, sinua",
+       "ipa": "juu"
+      },
+      {
+       "id": "v.26",
+       "en": "him, her",
+       "lv": "hänelle; hänet, häntä (mies); hänelle; hänet, häntä (nainen)",
+       "ipa": "him, höö"
+      },
+      {
+       "id": "v.27",
+       "en": "us",
+       "lv": "meille; meidät, meitä",
+       "ipa": "as"
+      },
+      {
+       "id": "v.28",
+       "en": "you",
+       "lv": "teille; teidät, teitä",
+       "ipa": "juu"
+      },
+      {
+       "id": "v.29",
+       "en": "them",
+       "lv": "heille; heidät, heitä",
+       "ipa": "dhem"
+      },
+      {
+       "id": "v.30",
+       "en": "because",
+       "lv": "koska",
+       "ipa": "biKOZ"
+      },
+      {
+       "id": "v.31",
+       "en": "today",
+       "lv": "tänään",
+       "ipa": "teDEI"
+      },
+      {
+       "id": "v.32",
+       "en": "buy",
+       "lv": "ostaa",
+       "ipa": "bai"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Kielioppi",
+   "groups": [
+    {
+     "title": "*have to* — täytyä",
+     "id": "g-haveto",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "*have to* + verbin perusmuoto tarkoittaa ”täytyy”. Suomessa sanotaan ”minun täytyy opiskella”, mutta englannissa persoona on subjekti ja tulee alkuun: *I have to study*. Sanojen *he* ja *she* jälkeen sanotaan *has to*."
+      },
+      {
+       "id": "g1.1",
+       "en": "I have to study",
+       "lv": "minun täytyy opiskella"
+      },
+      {
+       "id": "g1.2",
+       "en": "you have to study",
+       "lv": "sinun täytyy opiskella"
+      },
+      {
+       "id": "g1.3",
+       "en": "he / she has to study",
+       "lv": "hänen täytyy opiskella"
+      },
+      {
+       "id": "g1.4",
+       "en": "we have to study",
+       "lv": "meidän täytyy opiskella"
+      },
+      {
+       "id": "g1.5",
+       "en": "you have to study",
+       "lv": "teidän täytyy opiskella"
+      },
+      {
+       "id": "g1.6",
+       "en": "they have to study",
+       "lv": "heidän täytyy opiskella"
+      },
+      {
+       "id": "g1.7",
+       "en": "Do you have to study?",
+       "lv": "Täytyykö sinun opiskella?"
+      }
+     ]
+    },
+    {
+     "title": "*must* — myös ”täytyy”",
+     "id": "g-must",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "*must* (mast) tarkoittaa melkein samaa kuin *have to*, mutta kuulostaa ankarammalta. Se on kaikissa persoonissa samanlainen, eikä sen jälkeen tule sanaa *to*."
+      },
+      {
+       "id": "g2.2",
+       "en": "I must study.",
+       "lv": "Minun täytyy opiskella."
+      },
+      {
+       "id": "g2.3",
+       "en": "He must study.",
+       "lv": "Hänen täytyy opiskella."
+      },
+      {
+       "id": "g2.4",
+       "lv": "Ole tarkka kiellon kanssa: *You do not have to come.* — Sinun ei tarvitse tulla. Mutta *You must not come.* — Sinä et saa tulla."
+      }
+     ]
+    },
+    {
+     "title": "*want to* — haluta",
+     "id": "g-want",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Kun haluaa tehdä jotakin, sanotaan *want to* + perusmuoto. Kun haluaa jonkin asian, sanaa *to* ei ole: *I want the soup.* — Minä haluan keiton."
+      },
+      {
+       "id": "g3.1",
+       "en": "I want to eat",
+       "lv": "minä haluan syödä"
+      },
+      {
+       "id": "g3.2",
+       "en": "you want to eat",
+       "lv": "sinä haluat syödä"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she wants to eat",
+       "lv": "hän haluaa syödä"
+      },
+      {
+       "id": "g3.4",
+       "en": "we want to eat",
+       "lv": "me haluamme syödä"
+      },
+      {
+       "id": "g3.5",
+       "en": "you want to eat",
+       "lv": "te haluatte syödä"
+      },
+      {
+       "id": "g3.6",
+       "en": "they want to eat",
+       "lv": "he haluavat syödä"
+      }
+     ]
+    },
+    {
+     "title": "*like* — pitää, maistua",
+     "id": "g-like",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Suomessa voi sanoa ”keitto maistuu minulle”. Englannissa se, joka pitää jostakin, on subjekti: *I like the soup*, ei *me*. Se, mistä pidetään, tulee sanan *like* jälkeen."
+      },
+      {
+       "id": "g4.2",
+       "en": "I like the soup.",
+       "lv": "Keitto maistuu minulle."
+      },
+      {
+       "id": "g4.3",
+       "en": "He does not like the soup.",
+       "lv": "Keitto ei maistu hänelle."
+      },
+      {
+       "id": "g4.4",
+       "en": "We like the flowers.",
+       "lv": "Me pidämme kukista."
+      }
+     ]
+    },
+    {
+     "title": "*me*, *you*, *him* ... verbin jäljessä",
+     "id": "g-me",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Verbin edessä on *I, you, he, she, it, we, they*. Verbin jäljessä on *me, you, him, her, it, us, them*."
+      },
+      {
+       "id": "g5.2",
+       "en": "I like him. He likes me.",
+       "lv": "Minä pidän hänestä. Hän pitää minusta."
+      },
+      {
+       "id": "g5.3",
+       "en": "We like her. She likes us.",
+       "lv": "Me pidämme hänestä. Hän pitää meistä."
+      },
+      {
+       "id": "g5.4",
+       "en": "You like them. They like you.",
+       "lv": "Sinä pidät heistä. He pitävät sinusta."
+      }
+     ]
+    },
+    {
+     "title": "Tärkeää",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Suomessa sanotaan usein ”minun täytyy opiskella”, ”sinun täytyy kirjoittaa”, ”hänen täytyy tulla”. Englannissa tällaisissa lauseissa käytetään ilmausta *have to* tai *must*."
+      },
+      {
+       "id": "g6.2",
+       "en": "I have to study.",
+       "lv": "Minun täytyy opiskella."
+      },
+      {
+       "id": "g6.3",
+       "en": "You have to write the letter.",
+       "lv": "Sinun täytyy kirjoittaa kirje."
+      },
+      {
+       "id": "g6.4",
+       "en": "He has to come today.",
+       "lv": "Hänen täytyy tulla tänään."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Ääntäminen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Sanoissa *have to* kirjain v ääntyy ennen t:tä tavallisesti f:nä: (häf tu). Sanoissa *has to* kirjain s ääntyy tavallisesti s:nä, ei z:na: (häs tu)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Kirjain u äännetään sanoissa *study* (STAdi), *us* (as) ja *must* (mast) lyhyenä a:na."
+      },
+      {
+       "id": "i.3",
+       "lv": "Kirjain a äännetään sanassa *want* lyhyenä o:na: (wont)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Kirjaimet ea äännetään sanassa *eat* pitkänä ii:nä: (iit). Kirjaimet ou äännetään sanassa *soup* pitkänä uu:na: (suup)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Käännä",
+   "intro": "Sano englanniksi. Vastaus näkyy sen jälkeen kortissa.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kuka haluaa opiskella ahkerasti?",
+       "en": "Who wants to study hard?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Kaikki oppilaat haluavat opiskella ahkerasti.",
+       "en": "All the pupils want to study hard.",
+       "also": [
+        "All pupils want to study hard."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kenen täytyy tulla tänään?",
+       "en": "Who has to come today?",
+       "also": [
+        "Who must come today?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Minun täytyy tulla tänään.",
+       "en": "I have to come today.",
+       "also": [
+        "I must come today."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Sinun täytyy kirjoittaa kirje.",
+       "en": "You have to write the letter.",
+       "also": [
+        "You have to write a letter.",
+        "You must write the letter.",
+        "You must write a letter."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Kenen täytyy opiskella ahkerasti?",
+       "en": "Who has to study hard?",
+       "also": [
+        "Who must study hard?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Oppilaiden täytyy opiskella ahkerasti.",
+       "en": "The pupils have to study hard.",
+       "also": [
+        "The pupils must study hard."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "En halua syödä keittoa, koska se ei maistu minulle.",
+       "en": "I do not want to eat the soup because I do not like it.",
+       "also": [
+        "I don't want to eat the soup because I don't like it."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Kuka haluaa syödä keiton?",
+       "en": "Who wants to eat the soup?",
+       "also": [
+        "Who wants to eat soup?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ella haluaa syödä keiton.",
+       "en": "Ella wants to eat the soup.",
+       "also": [
+        "Ella wants to eat soup."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kenen täytyy lukea kirja?",
+       "en": "Who has to read the book?",
+       "also": [
+        "Who must read the book?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Veljen täytyy lukea kirja.",
+       "en": "The brother has to read the book.",
+       "also": [
+        "The brother must read the book."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "En halua laulaa.",
+       "en": "I do not want to sing.",
+       "also": [
+        "I don't want to sing."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Isän täytyy ostaa pöytä.",
+       "en": "The father has to buy a table.",
+       "also": [
+        "The father must buy a table."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

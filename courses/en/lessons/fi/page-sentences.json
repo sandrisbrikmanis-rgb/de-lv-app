@@ -1,0 +1,352 @@
+{
+ "id": "pageSentences",
+ "title": "Lauseen rakenne",
+ "subtitle": "Sanajärjestys, kysymys, not",
+ "intro": "Englannin lauseessa sanajärjestys on tiukka: ensin tekijä, sitten verbi, sitten muut sanat. Kysymykseen ja kieltoon tarvitaan apusana: *am*, *is*, *are* tai *do*, *does*.",
+ "sections": [
+  {
+   "key": "kartiba",
+   "title": "Sanajärjestys",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.0",
+       "lv": "Kuka tekee? + verbi + mitä? + missä? tai milloin? Substantiiveissa ei ole suomen kaltaisia päätteitä, jotka näyttäisivät, kuka tekee mitä, joten sanojen paikkaa ei saa vaihtaa vapaasti."
+      },
+      {
+       "id": "k.1",
+       "en": "Mary is singing.",
+       "lv": "Mary laulaa."
+      },
+      {
+       "id": "k.2",
+       "en": "Paul is drawing a house.",
+       "lv": "Paul piirtää taloa."
+      },
+      {
+       "id": "k.3",
+       "en": "Paul sees Mary.",
+       "lv": "Paul näkee Maryn."
+      },
+      {
+       "id": "k.4",
+       "en": "Mary sees Paul.",
+       "lv": "Mary näkee Paulin."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautajums",
+   "title": "Kysymys sanoilla *am*, *is*, *are*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "j.0",
+       "lv": "*am*, *is* tai *are* siirtyy tekijän eteen. Suomen päätteelle -ko/-kö ei ole englannissa omaa vastinetta."
+      },
+      {
+       "id": "j.1",
+       "en": "You are coming.",
+       "lv": "Sinä tulet."
+      },
+      {
+       "id": "j.2",
+       "en": "Are you coming?",
+       "lv": "Tuletko sinä?"
+      },
+      {
+       "id": "j.3",
+       "en": "He is singing.",
+       "lv": "Hän laulaa."
+      },
+      {
+       "id": "j.4",
+       "en": "Is he singing?",
+       "lv": "Laulaako hän?"
+      },
+      {
+       "id": "j.5",
+       "en": "Are you standing? Yes, I am standing.",
+       "lv": "Seisotko sinä? Kyllä, minä seison."
+      },
+      {
+       "id": "j.6",
+       "en": "Are you going? Yes, we are going.",
+       "lv": "Menettekö te? Kyllä, me menemme."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "do",
+   "title": "Kysymys sanoilla *do*, *does*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.0",
+       "lv": "Tavallisessa preesensissä (usein, aina, yleensä) kysymys alkaa sanalla *do*, mutta jos persoona on *he*, *she* tai *it*, sanalla *does*. Verbissä ei silloin ole -s-päätettä."
+      },
+      {
+       "id": "d.1",
+       "en": "You sing.",
+       "lv": "Sinä laulat."
+      },
+      {
+       "id": "d.2",
+       "en": "Do you sing?",
+       "lv": "Laulatko sinä?"
+      },
+      {
+       "id": "d.3",
+       "en": "He works.",
+       "lv": "Hän tekee työtä."
+      },
+      {
+       "id": "d.4",
+       "en": "Does he work?",
+       "lv": "Tekeekö hän työtä?"
+      },
+      {
+       "id": "d.5",
+       "lv": "Sanoja *am*, *is*, *are* ja *do*, *does* ei käytetä yhdessä samassa kysymyksessä: *Are you singing?* tai *Do you sing?*"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "persona",
+   "title": "Persoonaa ei saa jättää pois",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.0",
+       "lv": "Suomeksi voi sanoa ”Laulan”. Englanniksi *I*, *you*, *he* … on sanottava (paitsi käskyssä), koska verbin muoto ei näytä sitä."
+      },
+      {
+       "id": "i.1",
+       "en": "I am singing.",
+       "lv": "Minä laulan."
+      },
+      {
+       "id": "i.2",
+       "en": "Are you coming?",
+       "lv": "Tuletko sinä?"
+      },
+      {
+       "id": "i.3",
+       "en": "He is singing, but she is working.",
+       "lv": "Hän (mies) laulaa, mutta hän (nainen) tekee työtä."
+      },
+      {
+       "id": "i.4",
+       "en": "It is raining.",
+       "lv": "Sataa. Tässäkin tarvitaan *it*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautvardi",
+   "title": "Kysymykset, joissa on kysymyssana",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "q.0",
+       "lv": "Kysymyssana (*what*, *who*, *where* …) on aivan alussa. Sen jälkeen järjestys on sama kuin muissa kysymyksissä."
+      },
+      {
+       "id": "q.1",
+       "en": "What are you doing?",
+       "lv": "Mitä sinä teet?"
+      },
+      {
+       "id": "q.2",
+       "en": "What is he doing?",
+       "lv": "Mitä hän tekee?"
+      },
+      {
+       "id": "q.3",
+       "en": "What is she doing?",
+       "lv": "Mitä hän tekee?"
+      },
+      {
+       "id": "q.4",
+       "en": "What are they doing?",
+       "lv": "Mitä he tekevät?"
+      },
+      {
+       "id": "q.5",
+       "en": "Where do you work?",
+       "lv": "Missä sinä teet työtä?"
+      },
+      {
+       "id": "q.6",
+       "en": "Who is singing?",
+       "lv": "Kuka laulaa?"
+      },
+      {
+       "id": "q.7",
+       "lv": "Jos *who* tarkoittaa ”kuka?”, sanoja *do* ja *does* ei tarvita: *Who works here?* — Kuka tekee työtä täällä?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "noliegums",
+   "title": "Kielto sanalla *not*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.0",
+       "lv": "*not* on sanojen *am*, *is*, *are* jäljessä. Tavallisessa preesensissä verbin edessä sanotaan *do not* tai *does not*."
+      },
+      {
+       "id": "n.1",
+       "en": "I am not playing.",
+       "lv": "Minä en leiki (nyt)."
+      },
+      {
+       "id": "n.2",
+       "en": "Paul is not asking.",
+       "lv": "Paul ei kysy."
+      },
+      {
+       "id": "n.3",
+       "en": "He is not coming.",
+       "lv": "Hän ei tule."
+      },
+      {
+       "id": "n.4",
+       "en": "They are not singing.",
+       "lv": "He eivät laula."
+      },
+      {
+       "id": "n.5",
+       "en": "I do not play.",
+       "lv": "Minä en leiki (yleensä)."
+      },
+      {
+       "id": "n.6",
+       "en": "He does not work here.",
+       "lv": "Hän ei tee työtä täällä."
+      },
+      {
+       "id": "n.7",
+       "lv": "Puheessa käytetään lyhyitä muotoja: *isn't*, *aren't*, *don't*, *doesn't*. *I am not* lyhennetään toisin: *I'm not*."
+      },
+      {
+       "id": "n.8",
+       "lv": "Vastaussana ”ei” on *no*, mutta verbin kieltosana on *not*: *Are you playing? No, I am not playing.* — Leikitkö sinä? Ei, minä en leiki."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "isi",
+   "title": "Lyhyet vastaukset",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.0",
+       "lv": "Englannissa vastataan usein lyhyesti, mutta ei pelkästään *yes* tai *no*. Persoona ja apusana toistetaan."
+      },
+      {
+       "id": "a.1",
+       "en": "Are you coming? Yes, I am.",
+       "lv": "Tuletko sinä? Kyllä."
+      },
+      {
+       "id": "a.2",
+       "en": "Is he working? No, he is not.",
+       "lv": "Tekeekö hän työtä? Ei."
+      },
+      {
+       "id": "a.3",
+       "en": "Do you sing? Yes, I do.",
+       "lv": "Laulatko sinä? Kyllä."
+      },
+      {
+       "id": "a.4",
+       "en": "Does she draw? No, she does not.",
+       "lv": "Piirtääkö hän? Ei."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Lauseita oppitunnilta 2",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "en": "Are you playing? No, I am not playing; I am working.",
+       "lv": "Leikitkö sinä? Ei, minä en leiki, minä teen työtä."
+      },
+      {
+       "id": "t.2",
+       "en": "Paul is not asking; he is working.",
+       "lv": "Paul ei kysy, hän tekee työtä."
+      },
+      {
+       "id": "t.3",
+       "en": "Are you working? No, I am not working; I am singing.",
+       "lv": "Teetkö sinä työtä? Ei, minä en tee työtä, minä laulan."
+      },
+      {
+       "id": "t.4",
+       "en": "What is Paul doing? He is playing.",
+       "lv": "Mitä Paul tekee? Hän leikkii."
+      },
+      {
+       "id": "t.5",
+       "en": "What is Mary doing? She is singing.",
+       "lv": "Mitä Mary tekee? Hän laulaa."
+      },
+      {
+       "id": "t.6",
+       "en": "Paul is playing, but Mary is singing.",
+       "lv": "Paul leikkii, mutta Mary laulaa."
+      },
+      {
+       "id": "t.7",
+       "en": "Are you singing? No, we are not singing; we are working.",
+       "lv": "Laulatteko te? Ei, me emme laula, me teemme työtä."
+      },
+      {
+       "id": "t.8",
+       "en": "What are Paul and Mary doing? They are asking. They are not answering.",
+       "lv": "Mitä Paul ja Mary tekevät? He kysyvät. He eivät vastaa."
+      },
+      {
+       "id": "t.9",
+       "en": "Who is working? We are working. We are doing sums and drawing.",
+       "lv": "Kuka tekee työtä? Me teemme työtä. Me laskemme laskuja ja piirrämme."
+      },
+      {
+       "id": "t.10",
+       "en": "They are coming, asking, answering, working, playing, singing and going.",
+       "lv": "He tulevat, kysyvät, vastaavat, tekevät työtä, leikkivät, laulavat ja menevät."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

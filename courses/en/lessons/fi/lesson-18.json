@@ -1,0 +1,861 @@
+{
+ "id": "lesson18",
+ "title": "Oppitunti 18",
+ "subtitle": "mihin? / missä?, to / into / onto, in / on / at",
+ "intro": "Kahdeksastoista oppitunti: where? (mihin? ja missä?), prepositiot to, into, onto ja in, on, at.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Teksti / Lukeminen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Where are you going?",
+       "lv": "Mihin sinä menet?"
+      },
+      {
+       "id": "d.2",
+       "en": "I am going to the table.",
+       "lv": "Menen pöydän ääreen."
+      },
+      {
+       "id": "d.3",
+       "en": "Where are you standing?",
+       "lv": "Missä sinä seisot?"
+      },
+      {
+       "id": "d.4",
+       "en": "I am standing at the table.",
+       "lv": "Seison pöydän ääressä."
+      },
+      {
+       "id": "d.5",
+       "en": "What are you carrying?",
+       "lv": "Mitä sinä kannat?"
+      },
+      {
+       "id": "d.6",
+       "en": "I am carrying a basket of apples.",
+       "lv": "Kannan koria, jossa on omenoita."
+      },
+      {
+       "id": "d.7",
+       "en": "Where are you putting the basket?",
+       "lv": "Mihin panet korin?"
+      },
+      {
+       "id": "d.8",
+       "en": "I am putting the basket on the bench.",
+       "lv": "Panen korin penkille."
+      },
+      {
+       "id": "d.9",
+       "en": "Where is the basket?",
+       "lv": "Missä kori on?"
+      },
+      {
+       "id": "d.10",
+       "en": "The basket is on the bench.",
+       "lv": "Kori on penkillä."
+      },
+      {
+       "id": "d.11",
+       "en": "There is a small basket on the floor.",
+       "lv": "Lattialla on pieni kori."
+      },
+      {
+       "id": "d.12",
+       "en": "Where are you putting the ten apples?",
+       "lv": "Mihin panet kymmenen omenaa?"
+      },
+      {
+       "id": "d.13",
+       "en": "I am putting the ten apples into the small basket.",
+       "lv": "Panen kymmenen omenaa pieneen koriin."
+      },
+      {
+       "id": "d.14",
+       "en": "Where are the apples?",
+       "lv": "Missä omenat ovat?"
+      },
+      {
+       "id": "d.15",
+       "en": "The apples are in the small basket.",
+       "lv": "Omenat ovat pienessä korissa."
+      },
+      {
+       "id": "d.16",
+       "en": "There is a bucket of water on the floor.",
+       "lv": "Lattialla on ämpäri, jossa on vettä."
+      },
+      {
+       "id": "d.17",
+       "en": "Pour the water into the jug!",
+       "lv": "Kaada vesi kannuun!"
+      },
+      {
+       "id": "d.18",
+       "en": "Where are you pouring the water?",
+       "lv": "Mihin kaadat veden?"
+      },
+      {
+       "id": "d.19",
+       "en": "I am pouring the water into the jug.",
+       "lv": "Kaadan veden kannuun."
+      },
+      {
+       "id": "d.20",
+       "en": "Where is the water now?",
+       "lv": "Missä vesi on nyt?"
+      },
+      {
+       "id": "d.21",
+       "en": "The water is in the jug now.",
+       "lv": "Vesi on nyt kannussa."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Sanasto",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "where … (to)?",
+       "lv": "minne? mihin?",
+       "ipa": "weä … (tu)"
+      },
+      {
+       "id": "v.2",
+       "en": "where?",
+       "lv": "missä?",
+       "ipa": "weä"
+      },
+      {
+       "id": "v.3",
+       "en": "carry",
+       "lv": "kantaa",
+       "ipa": "KÄri"
+      },
+      {
+       "id": "v.4",
+       "en": "I carry",
+       "lv": "minä kannan",
+       "ipa": "ai KÄri"
+      },
+      {
+       "id": "v.5",
+       "en": "you carry",
+       "lv": "sinä kannat",
+       "ipa": "juu KÄri"
+      },
+      {
+       "id": "v.6",
+       "en": "he / she carries",
+       "lv": "hän kantaa",
+       "ipa": "hii / šii KÄriz"
+      },
+      {
+       "id": "v.7",
+       "en": "the basket",
+       "lv": "kori",
+       "ipa": "dhe BAAskit"
+      },
+      {
+       "id": "v.8",
+       "en": "the baskets",
+       "lv": "korit",
+       "ipa": "dhe BAAskits"
+      },
+      {
+       "id": "v.9",
+       "en": "the small basket",
+       "lv": "pieni kori",
+       "ipa": "dhe smool BAAskit"
+      },
+      {
+       "id": "v.10",
+       "en": "put",
+       "lv": "panna, asettaa",
+       "ipa": "put"
+      },
+      {
+       "id": "v.11",
+       "en": "I put",
+       "lv": "minä panen",
+       "ipa": "ai put"
+      },
+      {
+       "id": "v.12",
+       "en": "put in, put into",
+       "lv": "panna sisään, työntää",
+       "ipa": "put in, put INtu"
+      },
+      {
+       "id": "v.13",
+       "en": "the water",
+       "lv": "vesi",
+       "ipa": "dhe WOOta"
+      },
+      {
+       "id": "v.14",
+       "en": "pour",
+       "lv": "kaataa",
+       "ipa": "poo"
+      },
+      {
+       "id": "v.15",
+       "en": "the jug",
+       "lv": "kannu",
+       "ipa": "dhe džag"
+      },
+      {
+       "id": "v.16",
+       "en": "the jugs",
+       "lv": "kannut",
+       "ipa": "dhe džagz"
+      },
+      {
+       "id": "v.17",
+       "en": "now",
+       "lv": "nyt",
+       "ipa": "nau"
+      },
+      {
+       "id": "v.18",
+       "en": "at, by",
+       "lv": "vieressä, ääressä",
+       "ipa": "ät, bai"
+      },
+      {
+       "id": "v.19",
+       "en": "in",
+       "lv": "sisällä, -ssa/-ssä (missä?)",
+       "ipa": "in"
+      },
+      {
+       "id": "v.27",
+       "en": "into",
+       "lv": "sisään (mihin?)",
+       "ipa": "INtu"
+      },
+      {
+       "id": "v.20",
+       "en": "on, onto",
+       "lv": "päällä, päälle (pinnalla, pinnalle)",
+       "ipa": "on, ONtu"
+      },
+      {
+       "id": "v.21",
+       "en": "to",
+       "lv": "luo, jonnekin päin (suunta)",
+       "ipa": "tu"
+      },
+      {
+       "id": "v.22",
+       "en": "the table",
+       "lv": "pöytä",
+       "ipa": "dhe TEIbl"
+      },
+      {
+       "id": "v.23",
+       "en": "the bench",
+       "lv": "penkki",
+       "ipa": "dhe bentš"
+      },
+      {
+       "id": "v.24",
+       "en": "the floor",
+       "lv": "lattia",
+       "ipa": "dhe floo"
+      },
+      {
+       "id": "v.25",
+       "en": "the bucket",
+       "lv": "ämpäri",
+       "ipa": "dhe BAkit"
+      },
+      {
+       "id": "v.26",
+       "en": "the school bag",
+       "lv": "koululaukku, reppu",
+       "ipa": "dhe skuul bäg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Kielioppi",
+   "groups": [
+    {
+     "title": "Mihin? ja missä? — *where?*",
+     "id": "g-where",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "*where?* tarkoittaa englannissa sekä ”mihin?” että ”missä?”. Eron näyttävät verbi ja prepositio: suunta *to*, *into*, *onto*, paikka *in*, *on*, *at*."
+      },
+      {
+       "id": "g1.2",
+       "lv": "”Mihin?” kysytään englannissa samalla tavalla kuin ”missä?”: *Where are you going?* — Mihin sinä menet? Puheessa kuulee joskus lopussa sanan *to*, mutta sitä on parempi olla sanomatta."
+      }
+     ]
+    },
+    {
+     "title": "Mihin? — *to*",
+     "id": "g-to",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Jos teko osoittaa suuntaa (mennä, tulla, juosta jonnekin), käytetään sanaa *to*."
+      },
+      {
+       "id": "g2.1",
+       "en": "I am going to the table.",
+       "lv": "Menen pöydän ääreen."
+      },
+      {
+       "id": "g2.2",
+       "en": "The children are going to the forest.",
+       "lv": "Lapset menevät metsään."
+      },
+      {
+       "id": "g2.3",
+       "en": "The farmer is going to the kitchen.",
+       "lv": "Emäntä menee keittiöön."
+      }
+     ]
+    },
+    {
+     "title": "Missä? — *in*, *on*, *at*",
+     "id": "g-in",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Jos teko osoittaa paikkaa, käytetään sanaa *in* (sisällä), *on* (päällä, pinnalla) tai *at* (ääressä, luona)."
+      },
+      {
+       "id": "g3.1",
+       "en": "The basket is on the bench.",
+       "lv": "Kori on penkillä."
+      },
+      {
+       "id": "g3.2",
+       "en": "The apples are in the small basket.",
+       "lv": "Omenat ovat pienessä korissa."
+      },
+      {
+       "id": "g3.3",
+       "en": "I am standing at the table.",
+       "lv": "Seison pöydän ääressä."
+      }
+     ]
+    },
+    {
+     "title": "Panna päälle, panna sisään, kaataa sisään",
+     "id": "g-put",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Jos jokin päätyy sisään, sanotaan *into*; jos päälle, *onto*. Verbin *put* jälkeen riittää usein *in* tai *on*."
+      },
+      {
+       "id": "g4.2",
+       "en": "I am putting the basket on the bench.",
+       "lv": "Panen korin penkille."
+      },
+      {
+       "id": "g4.3",
+       "en": "I am pouring the water into the jug.",
+       "lv": "Kaadan veden kannuun."
+      },
+      {
+       "id": "g4.4",
+       "en": "I am putting the exercise books into the school bag.",
+       "lv": "Panen vihot koululaukkuun."
+      },
+      {
+       "id": "g4.5",
+       "en": "The dog is jumping onto the bench.",
+       "lv": "Koira hyppää penkille."
+      }
+     ]
+    },
+    {
+     "title": "*at*, *by* ja *on top of*",
+     "id": "g-by",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "at the table",
+       "lv": "pöydän ääressä"
+      },
+      {
+       "id": "g5.2",
+       "en": "by the tree",
+       "lv": "puun vieressä"
+      },
+      {
+       "id": "g5.3",
+       "en": "on top of the wardrobe",
+       "lv": "kaapin päällä"
+      },
+      {
+       "id": "g5.4",
+       "lv": "*by* tarkoittaa ”vieressä, lähellä”. *on top of* sopii, kun halutaan sanoa selvästi, että jokin on aivan ylimpänä."
+      }
+     ]
+    },
+    {
+     "title": "Verbejä: mihin?",
+     "id": "g-virz",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "Nämä verbit osoittavat usein suuntaa: niiden jälkeen tulee *to*, *into* tai *onto*."
+      },
+      {
+       "id": "g6.1",
+       "en": "go",
+       "lv": "mennä"
+      },
+      {
+       "id": "g6.2",
+       "en": "come",
+       "lv": "tulla"
+      },
+      {
+       "id": "g6.3",
+       "en": "run",
+       "lv": "juosta"
+      },
+      {
+       "id": "g6.4",
+       "en": "fly",
+       "lv": "lentää"
+      },
+      {
+       "id": "g6.5",
+       "en": "jump",
+       "lv": "hypätä"
+      },
+      {
+       "id": "g6.6",
+       "en": "climb",
+       "lv": "nousta, kiivetä ylös"
+      }
+     ]
+    },
+    {
+     "title": "Verbejä: missä?",
+     "id": "g-vieta",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Nämä verbit osoittavat usein paikkaa: niiden jälkeen tulee *in*, *on* tai *at*."
+      },
+      {
+       "id": "g7.1",
+       "en": "be",
+       "lv": "olla (jossakin)"
+      },
+      {
+       "id": "g7.2",
+       "en": "work",
+       "lv": "tehdä työtä"
+      },
+      {
+       "id": "g7.3",
+       "en": "live",
+       "lv": "elää, asua"
+      },
+      {
+       "id": "g7.4",
+       "en": "sit",
+       "lv": "istua"
+      },
+      {
+       "id": "g7.5",
+       "en": "play",
+       "lv": "leikkiä, pelata"
+      },
+      {
+       "id": "g7.6",
+       "en": "stand",
+       "lv": "seistä"
+      }
+     ]
+    },
+    {
+     "title": "Ilman sanaa *to*",
+     "id": "g-home",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Sanojen *home* (kotiin), *here* (tänne) ja *there* (sinne) edessä ei suuntaa ilmaistaessa käytetä sanaa *to*: *I am going home.* — Minä menen kotiin. *Come here!* — Tule tänne!"
+      }
+     ]
+    },
+    {
+     "title": "Ainesanat",
+     "id": "g-viela",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Ainesanat ovat yleensä ilman artikkelia."
+      },
+      {
+       "id": "g9.2",
+       "en": "I drink milk.",
+       "lv": "Juon maitoa."
+      },
+      {
+       "id": "g9.3",
+       "en": "There is water in the bucket.",
+       "lv": "Ämpärissä on vettä."
+      },
+      {
+       "id": "g9.4",
+       "lv": "Jos puhutaan tietystä määrästä ainetta, käytetään artikkelia *the*."
+      },
+      {
+       "id": "g9.5",
+       "en": "I am pouring the water into the jug.",
+       "lv": "Kaadan veden kannuun."
+      },
+      {
+       "id": "g9.6",
+       "lv": "Astia ja sen sisältö yhdistetään sanalla *of*: *a basket of apples* — korillinen omenoita, *a bucket of water* — ämpärillinen vettä."
+      }
+     ]
+    },
+    {
+     "title": "*in* + paikka suomeksi",
+     "id": "g-lok",
+     "items": [
+      {
+       "id": "g10.1",
+       "lv": "*in* + paikka on suomeksi usein sijamuoto, jonka pääte on -ssa/-ssä."
+      },
+      {
+       "id": "g10.2",
+       "en": "in the bucket",
+       "lv": "ämpärissä"
+      },
+      {
+       "id": "g10.3",
+       "en": "in the room",
+       "lv": "huoneessa"
+      }
+     ]
+    },
+    {
+     "title": "*put* ja *carry*",
+     "id": "g-putf",
+     "items": [
+      {
+       "id": "g11.0",
+       "lv": "Verbissä *put* t kahdentuu ennen -ing-päätettä: *putting*. Verbissä *carry* y muuttuu sanojen *he* ja *she* jälkeen ie:ksi: *he carries*."
+      },
+      {
+       "id": "g11.1",
+       "en": "I put",
+       "lv": "minä panen"
+      },
+      {
+       "id": "g11.2",
+       "en": "you put",
+       "lv": "sinä panet"
+      },
+      {
+       "id": "g11.3",
+       "en": "he / she puts",
+       "lv": "hän panee"
+      },
+      {
+       "id": "g11.4",
+       "en": "we put",
+       "lv": "me panemme"
+      },
+      {
+       "id": "g11.5",
+       "en": "you put",
+       "lv": "te panette"
+      },
+      {
+       "id": "g11.6",
+       "en": "they put",
+       "lv": "he panevat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Ääntäminen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Sanassa *where* ei äännetä kirjainta h: *where* (weä)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Kirjain u ääntyy sanassa *put* u:na, mutta sanoissa *jug* ja *bucket* lyhyenä a:na: *put* (put), *jug* (džag), *bucket* (BAkit)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Kirjain j ääntyy dž kuten sanassa ”džonkki”: *jug* (džag), *jump* (džamp)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Kirjaimet our ääntyvät sanassa *pour* pitkänä oo:na: *pour* (poo)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Sanan *climb* lopussa b:tä ei äännetä: *climb* (klaim)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Harjoitus",
+   "intro": "Mihin mennään? — *to*. Mihin pannaan? — *on*. Missä jokin on? — *in*, *on*, *at* tai *by*. Vastaa kysymykseen.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "Where is the girl going? (the forest, the garden, the meadow, the yard) → The girl is going to the forest, to the garden, to the meadow, to the yard.",
+       "lv": "kysymys → vastaus"
+      },
+      {
+       "id": "u.2",
+       "en": "Where is she playing? (the forest, the garden, the meadow, the yard) → She is playing in the forest, in the garden, in the meadow, in the yard.",
+       "lv": "kysymys → vastaus"
+      },
+      {
+       "id": "u.3",
+       "en": "Where is the farmer going? (the kitchen, the room, the hall, the cellar) → The farmer is going to the kitchen, to the room, to the hall, to the cellar.",
+       "lv": "kysymys → vastaus"
+      },
+      {
+       "id": "u.4",
+       "en": "Where is she working? (the kitchen, the room, the hall, the cellar) → She is working in the kitchen, in the room, in the hall, in the cellar.",
+       "lv": "kysymys → vastaus"
+      },
+      {
+       "id": "u.5",
+       "en": "Where are you putting the plate? (the bench, the chair, the table, the windowsill) → I am putting the plate on the bench, on the chair, on the table, on the windowsill.",
+       "lv": "kysymys → vastaus"
+      },
+      {
+       "id": "u.6",
+       "en": "Where is the plate? (the bench, the chair, the table, the windowsill) → The plate is on the bench, on the chair, on the table, on the windowsill.",
+       "lv": "kysymys → vastaus"
+      },
+      {
+       "id": "u.7",
+       "en": "Where is the man going? (this window, that table, the wall, the tree) → The man is going to this window, to that table, to the wall, to the tree.",
+       "lv": "kysymys → vastaus"
+      },
+      {
+       "id": "u.8",
+       "en": "Where is the man standing? (this window, that table, the wall, the tree) → The man is standing at this window, at that table, by the wall, by the tree.",
+       "lv": "kysymys → vastaus"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Käännä",
+   "intro": "Sano englanniksi. Vastaus näkyy sen jälkeen kortissa.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Mihin vahtimestari menee?",
+       "en": "Where is the caretaker going?",
+       "also": [
+        "Where's the caretaker going?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Hän menee huoneeseen.",
+       "en": "He is going into the room.",
+       "also": [
+        "He's going into the room.",
+        "He is going to the room."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Missä hän tekee työtä?",
+       "en": "Where is he working?",
+       "also": [
+        "Where's he working?",
+        "Where does he work?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Hän tekee työtä huoneessa.",
+       "en": "He is working in the room.",
+       "also": [
+        "He's working in the room.",
+        "He works in the room."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Mies panee penkin ikkunan ääreen.",
+       "en": "The man is putting the bench by the window.",
+       "also": [
+        "The man is putting the bench at the window.",
+        "The man is putting the bench next to the window."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Penkki on ikkunan ääressä.",
+       "en": "The bench is by the window.",
+       "also": [
+        "The bench is at the window.",
+        "The bench is next to the window."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Lapset menevät metsään.",
+       "en": "The children are going to the forest.",
+       "also": [
+        "The children are going into the forest."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "He poimivat marjoja metsässä.",
+       "en": "They are picking berries in the forest.",
+       "also": [
+        "They're picking berries in the forest."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "He löytävät metsässä paljon marjoja.",
+       "en": "They are finding a lot of berries in the forest.",
+       "also": [
+        "They're finding a lot of berries in the forest.",
+        "They find a lot of berries in the forest.",
+        "They find many berries in the forest."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Äiti panee korin kaapin päälle.",
+       "en": "The mother is putting the basket on top of the wardrobe.",
+       "also": [
+        "The mother is putting the basket on the wardrobe."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kori on kaapin päällä.",
+       "en": "The basket is on top of the wardrobe.",
+       "also": [
+        "The basket is on the wardrobe."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Oppilas panee vihot koululaukkuun.",
+       "en": "The pupil is putting the exercise books into the school bag.",
+       "also": [
+        "The pupil is putting the exercise books in the school bag.",
+        "The pupil is putting his exercise books into his school bag."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Missä vihot ovat?",
+       "en": "Where are the exercise books?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Vihot ovat nyt koululaukussa.",
+       "en": "The exercise books are in the school bag now.",
+       "also": [
+        "The exercise books are now in the school bag.",
+        "Now the exercise books are in the school bag."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Mihin opettaja menee?",
+       "en": "Where is the teacher going?",
+       "also": [
+        "Where's the teacher going?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Hän menee luokkaan.",
+       "en": "He is going into the classroom.",
+       "also": [
+        "He's going into the classroom.",
+        "He is going to the classroom."
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Missä opettaja istuu?",
+       "en": "Where is the teacher sitting?",
+       "also": [
+        "Where's the teacher sitting?"
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Opettaja istuu luokassa.",
+       "en": "The teacher is sitting in the classroom."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

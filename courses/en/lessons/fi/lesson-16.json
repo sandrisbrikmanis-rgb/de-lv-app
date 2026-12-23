@@ -1,0 +1,829 @@
+{
+ "id": "lesson16",
+ "title": "Oppitunti 16",
+ "subtitle": "kenelle? — who … to?, give, come closer",
+ "intro": "Kuudestoista oppitunti: kenelle? (who … to?), give (antaa, antaa lahjaksi), belong to, come closer to ja harjoituksia.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Teksti / Lukeminen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Who is the father giving a book to?",
+       "lv": "Kenelle isä antaa kirjan lahjaksi?"
+      },
+      {
+       "id": "d.2",
+       "en": "The father is giving his son a book.",
+       "lv": "Isä antaa pojalle kirjan lahjaksi."
+      },
+      {
+       "id": "d.3",
+       "en": "The father is giving his sons books.",
+       "lv": "Isä antaa pojille kirjoja lahjaksi."
+      },
+      {
+       "id": "d.4",
+       "en": "Who is the mother coming closer to?",
+       "lv": "Ketä äiti lähestyy?"
+      },
+      {
+       "id": "d.5",
+       "en": "The mother is coming closer to her daughter.",
+       "lv": "Äiti lähestyy tytärtä."
+      },
+      {
+       "id": "d.6",
+       "en": "The mother is coming closer to her daughters.",
+       "lv": "Äiti lähestyy tyttäriä."
+      },
+      {
+       "id": "d.7",
+       "en": "Who is the farmer giving bread and milk to?",
+       "lv": "Kenelle emäntä antaa leipää ja maitoa?"
+      },
+      {
+       "id": "d.8",
+       "en": "The farmer is giving the child bread and milk.",
+       "lv": "Emäntä antaa lapselle leipää ja maitoa."
+      },
+      {
+       "id": "d.9",
+       "en": "The farmer is giving the children bread and milk.",
+       "lv": "Emäntä antaa lapsille leipää ja maitoa."
+      },
+      {
+       "id": "d.10",
+       "en": "Who do the children obey?",
+       "lv": "Ketä lapset tottelevat?"
+      },
+      {
+       "id": "d.11",
+       "en": "They obey their parents.",
+       "lv": "He tottelevat vanhempia."
+      },
+      {
+       "id": "d.12",
+       "en": "Who does the dog obey?",
+       "lv": "Ketä koira tottelee?"
+      },
+      {
+       "id": "d.13",
+       "en": "The dog obeys the farmer.",
+       "lv": "Koira tottelee maanviljelijää."
+      },
+      {
+       "id": "d.14",
+       "en": "Who do the fields, the meadows and the forests belong to?",
+       "lv": "Kenelle pellot, niityt ja metsät kuuluvat?"
+      },
+      {
+       "id": "d.15",
+       "en": "The fields, the meadows and the forests belong to the farmers.",
+       "lv": "Pellot, niityt ja metsät kuuluvat talonpojille ja talonemännille."
+      },
+      {
+       "id": "d.16",
+       "en": "Who is the dog following?",
+       "lv": "Ketä koira seuraa?"
+      },
+      {
+       "id": "d.17",
+       "en": "The dog is following the hunter.",
+       "lv": "Koira seuraa metsästäjää."
+      },
+      {
+       "id": "d.18",
+       "en": "The dog is loyal to the hunter.",
+       "lv": "Koira on uskollinen metsästäjälle."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Sanasto",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "who … to?",
+       "lv": "kenelle?",
+       "ipa": "huu … tu"
+      },
+      {
+       "id": "v.2",
+       "en": "give (as a present)",
+       "lv": "antaa lahjaksi",
+       "ipa": "giv (äz e PREznt)"
+      },
+      {
+       "id": "v.3",
+       "en": "to the son",
+       "lv": "pojalle",
+       "ipa": "tu dhe san"
+      },
+      {
+       "id": "v.4",
+       "en": "to the sons",
+       "lv": "pojille",
+       "ipa": "tu dhe sanz"
+      },
+      {
+       "id": "v.5",
+       "en": "come closer (to)",
+       "lv": "lähestyä",
+       "ipa": "kam KLOUsa (tu)"
+      },
+      {
+       "id": "v.6",
+       "en": "I come closer",
+       "lv": "minä lähestyn",
+       "ipa": "ai kam KLOUsa"
+      },
+      {
+       "id": "v.7",
+       "en": "you come closer",
+       "lv": "sinä lähestyt",
+       "ipa": "juu kam KLOUsa"
+      },
+      {
+       "id": "v.8",
+       "en": "give",
+       "lv": "antaa",
+       "ipa": "giv"
+      },
+      {
+       "id": "v.9",
+       "en": "I give",
+       "lv": "minä annan",
+       "ipa": "ai giv"
+      },
+      {
+       "id": "v.10",
+       "en": "you give",
+       "lv": "sinä annat",
+       "ipa": "juu giv"
+      },
+      {
+       "id": "v.11",
+       "en": "he gives",
+       "lv": "hän antaa",
+       "ipa": "hii givz"
+      },
+      {
+       "id": "v.12",
+       "en": "the farmer",
+       "lv": "maatilan emäntä",
+       "ipa": "dhe FAAma"
+      },
+      {
+       "id": "v.13",
+       "en": "the bread",
+       "lv": "leipä",
+       "ipa": "dhe bred"
+      },
+      {
+       "id": "v.14",
+       "en": "the milk",
+       "lv": "maito",
+       "ipa": "dhe milk"
+      },
+      {
+       "id": "v.15",
+       "en": "obey",
+       "lv": "totella",
+       "ipa": "eBEI"
+      },
+      {
+       "id": "v.16",
+       "en": "the farmer",
+       "lv": "maanviljelijä",
+       "ipa": "dhe FAAma"
+      },
+      {
+       "id": "v.17",
+       "en": "belong to",
+       "lv": "kuulua",
+       "ipa": "biLONG tu"
+      },
+      {
+       "id": "v.18",
+       "en": "the field",
+       "lv": "pelto",
+       "ipa": "dhe fiild"
+      },
+      {
+       "id": "v.19",
+       "en": "the fields",
+       "lv": "pellot",
+       "ipa": "dhe fiildz"
+      },
+      {
+       "id": "v.20",
+       "en": "the meadow",
+       "lv": "niitty",
+       "ipa": "dhe MEdou"
+      },
+      {
+       "id": "v.21",
+       "en": "the meadows",
+       "lv": "niityt",
+       "ipa": "dhe MEdouz"
+      },
+      {
+       "id": "v.22",
+       "en": "the forest",
+       "lv": "metsä",
+       "ipa": "dhe FOrist"
+      },
+      {
+       "id": "v.23",
+       "en": "the forests",
+       "lv": "metsät",
+       "ipa": "dhe FOrists"
+      },
+      {
+       "id": "v.24",
+       "en": "the farmer",
+       "lv": "talonpoika",
+       "ipa": "dhe FAAma"
+      },
+      {
+       "id": "v.25",
+       "en": "the farmer",
+       "lv": "talonemäntä",
+       "ipa": "dhe FAAma"
+      },
+      {
+       "id": "v.32",
+       "lv": "Maanviljelijä, maatilan emäntä, talonpoika ja talonemäntä ovat englanniksi yksi ja sama sana: *farmer*."
+      },
+      {
+       "id": "v.26",
+       "en": "follow",
+       "lv": "seurata",
+       "ipa": "FOlou"
+      },
+      {
+       "id": "v.27",
+       "en": "the hunter",
+       "lv": "metsästäjä",
+       "ipa": "dhe HANta"
+      },
+      {
+       "id": "v.28",
+       "en": "loyal",
+       "lv": "uskollinen",
+       "ipa": "LOIel"
+      },
+      {
+       "id": "v.29",
+       "en": "him, her",
+       "lv": "hänelle",
+       "ipa": "him, höö"
+      },
+      {
+       "id": "v.30",
+       "en": "them",
+       "lv": "heille",
+       "ipa": "dhem"
+      },
+      {
+       "id": "v.31",
+       "en": "the parents",
+       "lv": "vanhemmat (isä ja äiti)",
+       "ipa": "dhe PEÄrents"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Kielioppi",
+   "groups": [
+    {
+     "title": "Kenelle? — *who … to?*",
+     "id": "g-kam",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Englannissa substantiivi ei taivu sijamuodoissa, vain omistajan (kenen?) näyttää *'s*. Suomen ”kenelle?” ilmaistaan sanajärjestyksellä tai prepositiolla *to*. Kysymyksessä *to* on tavallisesti lauseen lopussa."
+      },
+      {
+       "id": "g1.2",
+       "en": "Who is the farmer giving bread to?",
+       "lv": "Kenelle emäntä antaa leipää?"
+      },
+      {
+       "id": "g1.3",
+       "en": "The farmer is giving the child bread.",
+       "lv": "Emäntä antaa lapselle leipää."
+      }
+     ]
+    },
+    {
+     "title": "Yksikkö",
+     "id": "g-vsk",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Kun käytetään sanaa *to*, muuttuu vain se, mitä substantiivin edessä on. Itse sana pysyy samana."
+      },
+      {
+       "id": "g2.1",
+       "en": "the son → to the son",
+       "lv": "poika → pojalle"
+      },
+      {
+       "id": "g2.2",
+       "en": "the daughter → to the daughter",
+       "lv": "tytär → tyttärelle"
+      },
+      {
+       "id": "g2.3",
+       "en": "the child → to the child",
+       "lv": "lapsi → lapselle"
+      },
+      {
+       "id": "g2.4",
+       "en": "a son → to a son",
+       "lv": "poika → eräälle pojalle"
+      },
+      {
+       "id": "g2.5",
+       "en": "a mother → to a mother",
+       "lv": "äiti → eräälle äidille"
+      }
+     ]
+    },
+    {
+     "title": "Monikko",
+     "id": "g-dsk",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Monikossa on samoin."
+      },
+      {
+       "id": "g3.1",
+       "en": "the sons → to the sons",
+       "lv": "pojat → pojille"
+      },
+      {
+       "id": "g3.2",
+       "en": "the daughters → to the daughters",
+       "lv": "tyttäret → tyttärille"
+      },
+      {
+       "id": "g3.3",
+       "en": "the children → to the children",
+       "lv": "lapset → lapsille"
+      }
+     ]
+    },
+    {
+     "title": "Kaksi sanajärjestystä",
+     "id": "g-kartiba",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Verbin *give* jälkeen voi sanoa kahdella tavalla. Jos ensin mainitaan, kenelle annetaan, sanaa *to* ei ole. Jos ensin mainitaan, mitä annetaan, ihmisen edessä tarvitaan *to*."
+      },
+      {
+       "id": "g4.2",
+       "en": "The father is giving his son a book.",
+       "lv": "Isä antaa pojalle kirjan lahjaksi. (kenelle + mitä)"
+      },
+      {
+       "id": "g4.3",
+       "en": "The father is giving a book to his son.",
+       "lv": "Isä antaa kirjan lahjaksi pojalle. (mitä + *to* + kenelle)"
+      },
+      {
+       "id": "g4.4",
+       "en": "The father is giving him a book.",
+       "lv": "Isä antaa hänelle kirjan lahjaksi."
+      },
+      {
+       "id": "g4.5",
+       "lv": "Suomessa riittää ”pojalle”, mutta englannissa sanotaan tavallisesti, kenen poika hän on: *his son*, *her daughter*, *their parents*."
+      }
+     ]
+    },
+    {
+     "title": "Sanan *to* kanssa vai ilman sanaa *to*?",
+     "id": "g-to",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Englannin *to* ei aina vastaa suomen kysymystä ”kenelle?”. Nämä verbit on opeteltava yhdessä sanan *to* kanssa tai ilman sitä."
+      },
+      {
+       "id": "g5.2",
+       "en": "belong to, come closer to, be loyal to",
+       "lv": "kuulua, lähestyä, olla uskollinen — sanan *to* kanssa"
+      },
+      {
+       "id": "g5.3",
+       "en": "obey, follow",
+       "lv": "totella, seurata — ilman sanaa *to*"
+      },
+      {
+       "id": "g5.4",
+       "en": "The father is calling his son.",
+       "lv": "Isä kutsuu poikaa."
+      },
+      {
+       "id": "g5.5",
+       "en": "The father is coming closer to his son.",
+       "lv": "Isä lähestyy poikaa."
+      }
+     ]
+    },
+    {
+     "title": "*give* — antaa",
+     "id": "g-give",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "*give* tarkoittaa sekä ”antaa” että ”antaa lahjaksi”. Jos pitää sanoa selvästi, että kyseessä on lahja, lisätään *as a present*."
+      },
+      {
+       "id": "g6.1",
+       "en": "I give",
+       "lv": "minä annan"
+      },
+      {
+       "id": "g6.2",
+       "en": "you give",
+       "lv": "sinä annat"
+      },
+      {
+       "id": "g6.3",
+       "en": "he / she gives",
+       "lv": "hän antaa"
+      },
+      {
+       "id": "g6.4",
+       "en": "we give",
+       "lv": "me annamme"
+      },
+      {
+       "id": "g6.5",
+       "en": "you give",
+       "lv": "te annatte"
+      },
+      {
+       "id": "g6.6",
+       "en": "they give",
+       "lv": "he antavat"
+      }
+     ]
+    },
+    {
+     "title": "*come closer* — lähestyä",
+     "id": "g-closer",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Sanatarkasti se on ”tulla lähemmäs”. Vain *come* muuttuu; ihmisen tai asian eteen tulee *to*."
+      },
+      {
+       "id": "g7.1",
+       "en": "I come closer",
+       "lv": "minä lähestyn"
+      },
+      {
+       "id": "g7.2",
+       "en": "you come closer",
+       "lv": "sinä lähestyt"
+      },
+      {
+       "id": "g7.3",
+       "en": "he / she comes closer",
+       "lv": "hän lähestyy"
+      },
+      {
+       "id": "g7.4",
+       "en": "we come closer",
+       "lv": "me lähestymme"
+      },
+      {
+       "id": "g7.5",
+       "en": "you come closer",
+       "lv": "te lähestytte"
+      },
+      {
+       "id": "g7.6",
+       "en": "they come closer",
+       "lv": "he lähestyvät"
+      }
+     ]
+    },
+    {
+     "title": "Mihin lisätään -s",
+     "id": "g-s",
+     "items": [
+      {
+       "id": "g8.1",
+       "en": "I follow, you follow, he follows",
+       "lv": "seurata"
+      },
+      {
+       "id": "g8.2",
+       "en": "I obey, you obey, he obeys",
+       "lv": "totella (y:n edessä on vokaali, joten y säilyy)"
+      },
+      {
+       "id": "g8.3",
+       "en": "it belongs, they belong",
+       "lv": "kuulua"
+      },
+      {
+       "id": "g8.4",
+       "lv": "Verbiä *belong* ei käytetä -ing-muodossa: *The forest belongs to the farmer.* — Metsä kuuluu talonpojalle."
+      }
+     ]
+    },
+    {
+     "title": "Ilman artikkelia",
+     "id": "g-bez",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Aineita ja monia ruokia, esimerkiksi leipää ja maitoa, ei voi laskea, joten niiden edessä ei ole artikkelia *a* (mutta: *an apple*). Jos puhutaan leivästä tai maidosta yleensä, ei käytetä myöskään artikkelia *the*."
+      },
+      {
+       "id": "g9.2",
+       "en": "The farmer is giving the child bread and milk.",
+       "lv": "Emäntä antaa lapselle leipää ja maitoa."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Ääntäminen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Kirjaimet ow äännetään sanan lopussa usein ou: *meadow* (MEdou), *follow* (FOlou)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Kirjaimet ea voivat ääntyä myös lyhyenä e:nä: *bread* (bred), *meadow* (MEdou)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Sanassa *closer* kirjain s äännetään s:nä, ei z:na: *closer* (KLOUsa)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Kirjaimet ie ääntyvät sanan keskellä usein pitkänä ii:nä: *field* (fiild)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Kirjaimet ey ääntyvät sanassa *obey* ei: *obey* (eBEI)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Harjoitus",
+   "intro": "Verbin *call* (kutsua) jälkeen ihminen mainitaan heti. Ilmauksen *come closer* (lähestyä) jälkeen tarvitaan *to*.",
+   "groups": [
+    {
+     "title": "Lisää *the* tai *to the*",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "en": "The father is calling ... man.",
+       "answer": "The father is calling the man."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "en": "The father is coming closer ... farmer.",
+       "answer": "The father is coming closer to the farmer."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "en": "The father is calling ... woman.",
+       "answer": "The father is calling the woman."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "en": "The father is calling ... child.",
+       "answer": "The father is calling the child."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "en": "The father is coming closer ... daughter.",
+       "answer": "The father is coming closer to the daughter."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "en": "The father is coming closer ... teacher.",
+       "answer": "The father is coming closer to the teacher."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "en": "The father is calling ... son.",
+       "answer": "The father is calling the son."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "en": "The father is coming closer ... carpenter.",
+       "answer": "The father is coming closer to the carpenter."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "en": "The father is calling ... young woman.",
+       "answer": "The father is calling the young woman."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "en": "The father is calling ... teacher.",
+       "answer": "The father is calling the teacher."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "en": "The father is coming closer ... girl.",
+       "answer": "The father is coming closer to the girl."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "en": "The father is calling ... aunt.",
+       "answer": "The father is calling the aunt."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "en": "The father is coming closer ... hunter.",
+       "answer": "The father is coming closer to the hunter."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "en": "The father is calling ... farmer.",
+       "answer": "The father is calling the farmer."
+      }
+     ]
+    },
+    {
+     "title": "Muuta monikkoon",
+     "items": [
+      {
+       "id": "u.1",
+       "en": "The father is calling the man, the woman, the child, the son, the young woman, the aunt. → The father is calling the men, the women, the children, the sons, the young women, the aunts.",
+       "lv": "yksikkö → monikko"
+      },
+      {
+       "id": "u.2",
+       "en": "The father is coming closer to the farmer, the daughter, the teacher, the carpenter, the girl, the hunter. → The father is coming closer to the farmers, the daughters, the teachers, the carpenters, the girls, the hunters.",
+       "lv": "yksikkö → monikko"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Käännä",
+   "intro": "Sano englanniksi. Vastaus näkyy sen jälkeen kortissa. Miehelle ja naiselle on englannissa yksi sana: maanviljelijät ja emännät — *the farmers*.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Ketä isä kutsuu?",
+       "en": "Who is the father calling?",
+       "also": [
+        "Who's the father calling?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Hän kutsuu poikaa ja tytärtä.",
+       "en": "He is calling his son and his daughter.",
+       "also": [
+        "He's calling his son and his daughter.",
+        "He is calling his son and daughter.",
+        "He is calling the son and the daughter."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kenelle tämä metsä kuuluu?",
+       "en": "Who does this forest belong to?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Tämä metsä kuuluu talonpojalle.",
+       "en": "This forest belongs to the farmer."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Ketä koira tottelee?",
+       "en": "Who does the dog obey?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Koira tottelee maanviljelijöitä ja emäntiä.",
+       "en": "The dog obeys the farmers."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Montako koiraa metsästäjällä on?",
+       "en": "How many dogs does the hunter have?",
+       "also": [
+        "How many dogs has the hunter got?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Metsästäjällä on viisi koiraa.",
+       "en": "The hunter has five dogs.",
+       "also": [
+        "The hunter has got five dogs."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Millainen koira on?",
+       "en": "What is the dog like?",
+       "also": [
+        "What's the dog like?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Koira on uskollinen.",
+       "en": "The dog is loyal."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Millaisia koirat ovat?",
+       "en": "What are the dogs like?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Koirat ovat uskollisia.",
+       "en": "The dogs are loyal."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Kuka lähestyy poika- ja tyttöoppilaita?",
+       "en": "Who is coming closer to the pupils?",
+       "also": [
+        "Who's coming closer to the pupils?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Opettaja lähestyy poika- ja tyttöoppilaita.",
+       "en": "The teacher is coming closer to the pupils."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

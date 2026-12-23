@@ -1,0 +1,633 @@
+{
+ "id": "lesson4",
+ "title": "Oppitunti 4",
+ "subtitle": "Suora objekti, take, go out ja adjektiivit",
+ "intro": "Neljäs oppitunti: suora objekti, verbit take ja go out sekä adjektiivit.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogit / lauseet",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Paul comes and takes a pen.",
+       "lv": "Paul tulee ja ottaa kynän."
+      },
+      {
+       "id": "d.2",
+       "en": "He shows the pen.",
+       "lv": "Hän näyttää kynää."
+      },
+      {
+       "id": "d.3",
+       "en": "He asks: “What is the pen like?”",
+       "lv": "Hän kysyy: ”Millainen kynä on?”"
+      },
+      {
+       "id": "d.4",
+       "en": "Helen answers: “The pen is black.”",
+       "lv": "Helen vastaa: ”Kynä on musta.”"
+      },
+      {
+       "id": "d.5",
+       "en": "Is the pen white? No, the pen is not white; it is black.",
+       "lv": "Onko kynä valkoinen? Ei, kynä ei ole valkoinen, se on musta."
+      },
+      {
+       "id": "d.6",
+       "en": "Mary comes and takes a pencil.",
+       "lv": "Mary tulee ja ottaa lyijykynän."
+      },
+      {
+       "id": "d.7",
+       "en": "She asks: “What is the pencil like?”",
+       "lv": "Hän kysyy: ”Millainen lyijykynä on?”"
+      },
+      {
+       "id": "d.8",
+       "en": "Helen answers: “The pencil is sharp.”",
+       "lv": "Helen vastaa: ”Lyijykynä on terävä.”"
+      },
+      {
+       "id": "d.9",
+       "en": "Is the pencil blunt? No, the pencil is not blunt; it is sharp.",
+       "lv": "Onko lyijykynä tylppä? Ei, lyijykynä ei ole tylppä, se on terävä."
+      },
+      {
+       "id": "d.10",
+       "en": "What is the girl putting down? She is putting down the pencil.",
+       "lv": "Minkä tyttö panee pois? Hän panee pois lyijykynän."
+      },
+      {
+       "id": "d.11",
+       "en": "What are you taking? I am taking a knife.",
+       "lv": "Mitä sinä otat? Minä otan veitsen."
+      },
+      {
+       "id": "d.12",
+       "en": "What is the knife like? The knife is sharp.",
+       "lv": "Millainen veitsi on? Veitsi on terävä."
+      },
+      {
+       "id": "d.13",
+       "en": "Is the knife blunt? No, it is not blunt; it is sharp.",
+       "lv": "Onko veitsi tylsä? Ei, se ei ole tylsä, se on terävä."
+      },
+      {
+       "id": "d.14",
+       "en": "What are you putting down? I am putting down the knife, the pencil and the pen.",
+       "lv": "Mitä sinä panet pois? Minä panen pois veitsen, lyijykynän ja kynän."
+      },
+      {
+       "id": "d.15",
+       "en": "Then I go out and work.",
+       "lv": "Sitten minä menen ulos ja teen työtä."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Sanasto",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "take",
+       "lv": "ottaa",
+       "ipa": "teik"
+      },
+      {
+       "id": "v.2",
+       "en": "he takes",
+       "lv": "hän ottaa",
+       "ipa": "hii teiks"
+      },
+      {
+       "id": "v.3",
+       "en": "the pen",
+       "lv": "kynä",
+       "ipa": "dhe pen"
+      },
+      {
+       "id": "v.4",
+       "en": "a pen",
+       "lv": "kynä, kynän",
+       "ipa": "e pen"
+      },
+      {
+       "id": "v.5",
+       "en": "show",
+       "lv": "näyttää",
+       "ipa": "šou"
+      },
+      {
+       "id": "v.6",
+       "en": "shows",
+       "lv": "näyttää (hän)",
+       "ipa": "šouz"
+      },
+      {
+       "id": "v.7",
+       "en": "black",
+       "lv": "musta",
+       "ipa": "bläk"
+      },
+      {
+       "id": "v.8",
+       "en": "white",
+       "lv": "valkoinen",
+       "ipa": "wait"
+      },
+      {
+       "id": "v.9",
+       "en": "the pencil",
+       "lv": "lyijykynä",
+       "ipa": "dhe PENsl"
+      },
+      {
+       "id": "v.10",
+       "en": "a pencil",
+       "lv": "lyijykynä, lyijykynän",
+       "ipa": "e PENsl"
+      },
+      {
+       "id": "v.11",
+       "en": "blunt",
+       "lv": "tylppä, tylsä (lyijykynästä ja veitsestä)",
+       "ipa": "blant"
+      },
+      {
+       "id": "v.13",
+       "en": "put down",
+       "lv": "panna pois, laskea kädestä",
+       "ipa": "put daun"
+      },
+      {
+       "id": "v.14",
+       "en": "puts down",
+       "lv": "panee pois",
+       "ipa": "puts daun"
+      },
+      {
+       "id": "v.15",
+       "en": "the girl",
+       "lv": "tyttö",
+       "ipa": "dhe gööl"
+      },
+      {
+       "id": "v.16",
+       "en": "the knife",
+       "lv": "veitsi",
+       "ipa": "dhe naif"
+      },
+      {
+       "id": "v.17",
+       "en": "a knife",
+       "lv": "veitsi, veitsen",
+       "ipa": "e naif"
+      },
+      {
+       "id": "v.18",
+       "en": "sharp",
+       "lv": "terävä",
+       "ipa": "šaap"
+      },
+      {
+       "id": "v.20",
+       "en": "then",
+       "lv": "sitten, sen jälkeen",
+       "ipa": "dhen"
+      },
+      {
+       "id": "v.21",
+       "en": "outside",
+       "lv": "ulkona, ulos",
+       "ipa": "autSAID"
+      },
+      {
+       "id": "v.22",
+       "en": "go out",
+       "lv": "mennä ulos",
+       "ipa": "gou aut"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Ääntäminen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Kirjainta k ei äännetä sanan alussa ennen n:ää: *knife* (naif)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Sanan lopun e:tä ei tavallisesti äännetä, mutta sitä edeltävä vokaali ääntyy usein kuten aakkosissa: *take* (teik), *white* (wait), *knife* (naif)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Kirjaimet sh äännetään kuten š sanassa ”šakki”: *show* (šou), *sharp* (šaap)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Kirjaimet ow voivat ääntyä kahdella tavalla: *show* (šou), mutta *down* (daun)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Kielioppi",
+   "groups": [
+    {
+     "title": "1. Suora objekti",
+     "id": "g-tp",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Suomessa objektin pääte muuttuu: kynä → kynän. Englannissa substantiivi ja artikkeli eivät muutu. Objektin tunnistaa paikasta: se on verbin jäljessä."
+      },
+      {
+       "id": "g1.2",
+       "en": "The pen is black.",
+       "lv": "Kynä on musta."
+      },
+      {
+       "id": "g1.3",
+       "en": "Paul takes the pen.",
+       "lv": "Paul ottaa kynän."
+      },
+      {
+       "id": "g1.4",
+       "en": "The girl puts down the knife.",
+       "lv": "Tyttö panee veitsen pois."
+      }
+     ]
+    },
+    {
+     "title": "2. *take* — ottaa",
+     "id": "g-take",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Sanojen *he* ja *she* jälkeen lisätään -s. Ennen -ing-päätettä lopun e katoaa: *take* → *taking*."
+      },
+      {
+       "id": "g2.1",
+       "en": "I take",
+       "lv": "minä otan"
+      },
+      {
+       "id": "g2.2",
+       "en": "you take",
+       "lv": "sinä otat"
+      },
+      {
+       "id": "g2.3",
+       "en": "he / she takes",
+       "lv": "hän ottaa"
+      },
+      {
+       "id": "g2.4",
+       "en": "we take",
+       "lv": "me otamme"
+      },
+      {
+       "id": "g2.5",
+       "en": "you take",
+       "lv": "te otatte"
+      },
+      {
+       "id": "g2.6",
+       "en": "they take",
+       "lv": "he ottavat"
+      },
+      {
+       "id": "g2.7",
+       "lv": "Kun kerrotaan, miten teot seuraavat toisiaan, käytetään näitä muotoja: *Paul comes and takes a pen.* Kun kysytään, mitä tapahtuu juuri nyt, käytetään -ing-muotoa: *What are you taking?*"
+      }
+     ]
+    },
+    {
+     "title": "3. Pronominit",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "he",
+       "lv": "hän (mies tai poika)"
+      },
+      {
+       "id": "g3.2",
+       "en": "she",
+       "lv": "hän (nainen tai tyttö)"
+      },
+      {
+       "id": "g3.3",
+       "en": "it",
+       "lv": "se (esine)"
+      },
+      {
+       "id": "g3.4",
+       "en": "they",
+       "lv": "he; ne (ihmiset ja esineet)"
+      },
+      {
+       "id": "g3.5",
+       "lv": "Yhdestä esineestä sanotaan *it*, useista *they*, eikä tätä sanaa saa jättää pois: *What is the book like? It is small.* — Millainen kirja on? Se on pieni."
+      }
+     ]
+    },
+    {
+     "title": "4. *go out* — mennä ulos",
+     "id": "g-goout",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Tämä verbi koostuu kahdesta sanasta. Vain ensimmäinen muuttuu: *goes out*."
+      },
+      {
+       "id": "g4.1",
+       "en": "I go out",
+       "lv": "minä menen ulos"
+      },
+      {
+       "id": "g4.2",
+       "en": "you go out",
+       "lv": "sinä menet ulos"
+      },
+      {
+       "id": "g4.3",
+       "en": "he / she goes out",
+       "lv": "hän menee ulos"
+      },
+      {
+       "id": "g4.4",
+       "en": "we go out",
+       "lv": "me menemme ulos"
+      },
+      {
+       "id": "g4.5",
+       "en": "you go out",
+       "lv": "te menette ulos"
+      },
+      {
+       "id": "g4.6",
+       "en": "they go out",
+       "lv": "he menevät ulos"
+      },
+      {
+       "id": "g4.7",
+       "lv": "Samoin on verbin *put down* — panna pois — laita. Voi sanoa *put down the pencil* ja *put the pencil down*. Ennen -ing-päätettä kirjoitetaan kaksi t:tä: *putting*."
+      }
+     ]
+    },
+    {
+     "title": "5. Adjektiivit",
+     "id": "g-ipv",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Englannissa adjektiivi ei taivu, ei edes monikossa, toisin kuin suomessa."
+      },
+      {
+       "id": "g5.2",
+       "en": "the pen is small",
+       "lv": "kynä on pieni"
+      },
+      {
+       "id": "g5.3",
+       "en": "the girl is small",
+       "lv": "tyttö on pieni"
+      },
+      {
+       "id": "g5.4",
+       "en": "the knife is small",
+       "lv": "veitsi on pieni"
+      },
+      {
+       "id": "g5.5",
+       "en": "the knives are small",
+       "lv": "veitset ovat pieniä"
+      },
+      {
+       "id": "g5.6",
+       "lv": "Adjektiivi ei muutu myöskään substantiivin edessä: *a small book, small books* — pieni kirja, pieniä kirjoja."
+      }
+     ]
+    },
+    {
+     "title": "6. Kielto sanalla *not*",
+     "id": "g-no",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Myös adjektiivin kanssa *not* tulee heti sanan *is* tai *are* jälkeen."
+      },
+      {
+       "id": "g6.2",
+       "en": "The pen is not white.",
+       "lv": "Kynä ei ole valkoinen."
+      },
+      {
+       "id": "g6.3",
+       "en": "The knife is not sharp.",
+       "lv": "Veitsi ei ole terävä."
+      }
+     ]
+    },
+    {
+     "title": "7. *What is … like?*",
+     "id": "g-like",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Kysymys ”millainen on?” on englanniksi *What is … like?* Sana *like* on lopussa: *What is the knife like?* — Millainen veitsi on? Vastauksessa sanaa *like* ei ole: *The knife is sharp.*"
+      }
+     ]
+    },
+    {
+     "title": "8. Pieni — *small* ja *little*",
+     "id": "g-little",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Pienentäviä päätteitä, kuten suomen sanassa ”tyttönen”, käytetään englannissa harvoin. Tavallisesti substantiivin edessä on *little* — pieni: *a little table* — pieni pöytä, *a little girl* — pieni tyttö, tyttönen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Käännä",
+   "intro": "Sano englanniksi. Vastaus näkyy sen jälkeen kortissa.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Tyttö ottaa kynän.",
+       "en": "The girl is taking a pen.",
+       "also": [
+        "The girl takes a pen.",
+        "The girl is taking the pen.",
+        "The girl takes the pen."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Kynä ei ole valkoinen, se on musta.",
+       "en": "The pen is not white; it is black.",
+       "also": [
+        "The pen isn't white; it's black."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Paul ottaa lyijykynän.",
+       "en": "Paul is taking a pencil.",
+       "also": [
+        "Paul takes a pencil.",
+        "Paul is taking the pencil.",
+        "Paul takes the pencil."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Millainen lyijykynä on?",
+       "en": "What is the pencil like?",
+       "also": [
+        "What's the pencil like?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Onko lyijykynä terävä?",
+       "en": "Is the pencil sharp?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Ottaako hän veitsen?",
+       "en": "Is he taking a knife?",
+       "also": [
+        "Is he taking the knife?",
+        "Does he take a knife?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Ei, hän ottaa lyijykynän.",
+       "en": "No, he is taking a pencil.",
+       "also": [
+        "No, he's taking a pencil.",
+        "No, he is taking the pencil.",
+        "No, he's taking the pencil."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Hän panee lyijykynän pois.",
+       "en": "He is putting down the pencil.",
+       "also": [
+        "He is putting the pencil down.",
+        "He's putting down the pencil.",
+        "He puts down the pencil.",
+        "He's putting the pencil down.",
+        "He puts the pencil down."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Onko veitsi tylsä?",
+       "en": "Is the knife blunt?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ei, se on terävä.",
+       "en": "No, it is sharp.",
+       "also": [
+        "No, it's sharp."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Mitä tyttö tekee?",
+       "en": "What is the girl doing?",
+       "also": [
+        "What's the girl doing?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Hän menee ulos ja tekee työtä.",
+       "en": "She is going out and working.",
+       "also": [
+        "She's going out and working.",
+        "She goes out and works.",
+        "She goes outside and works."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Mitä Helen näyttää?",
+       "en": "What is Helen showing?",
+       "also": [
+        "What's Helen showing?",
+        "What does Helen show?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Helen näyttää kirjaa.",
+       "en": "Helen is showing a book.",
+       "also": [
+        "Helen shows a book.",
+        "Helen is showing the book.",
+        "Helen shows the book."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Millainen kirja on?",
+       "en": "What is the book like?",
+       "also": [
+        "What's the book like?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Kirja on pieni.",
+       "en": "The book is small."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

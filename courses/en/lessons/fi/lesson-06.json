@@ -1,0 +1,925 @@
+{
+ "id": "lesson6",
+ "title": "Oppitunti 6",
+ "subtitle": "Luvut, monikko ja substantiivien monikkomuodot",
+ "intro": "Kuudes oppitunti: luvut, monikko, diftongit ja substantiivien monikkomuodot.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogit / lauseet",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "There is a pencil here.",
+       "lv": "Tässä on lyijykynä."
+      },
+      {
+       "id": "d.2",
+       "en": "There are some knives there.",
+       "lv": "Tuolla on muutamia veitsiä."
+      },
+      {
+       "id": "d.3",
+       "en": "Edward takes one knife, two knives, three knives.",
+       "lv": "Edward ottaa yhden veitsen, kaksi veistä, kolme veistä."
+      },
+      {
+       "id": "d.4",
+       "en": "He puts the knives down again.",
+       "lv": "Hän panee veitset taas pois."
+      },
+      {
+       "id": "d.5",
+       "en": "All the knives are sharp.",
+       "lv": "Kaikki veitset ovat teräviä."
+      },
+      {
+       "id": "d.6",
+       "en": "Then he takes a knife again.",
+       "lv": "Sitten hän ottaa taas veitsen."
+      },
+      {
+       "id": "d.7",
+       "en": "He opens the penknife.",
+       "lv": "Hän avaa taskuveitsen."
+      },
+      {
+       "id": "d.8",
+       "en": "He takes the pencil.",
+       "lv": "Hän ottaa lyijykynän."
+      },
+      {
+       "id": "d.9",
+       "en": "He sharpens the pencil.",
+       "lv": "Hän teroittaa lyijykynän."
+      },
+      {
+       "id": "d.10",
+       "en": "He puts down the penknife.",
+       "lv": "Hän panee taskuveitsen pois."
+      },
+      {
+       "id": "d.11",
+       "en": "He sits down and draws.",
+       "lv": "Hän istuutuu ja piirtää."
+      },
+      {
+       "id": "d.12",
+       "en": "What is he drawing? He is drawing a key.",
+       "lv": "Mitä hän piirtää? Hän piirtää avaimen."
+      },
+      {
+       "id": "d.13",
+       "en": "Grace is drawing a window and a board.",
+       "lv": "Grace piirtää ikkunan ja liitutaulun."
+      },
+      {
+       "id": "d.14",
+       "en": "Anna is drawing a garden.",
+       "lv": "Anna piirtää puutarhan."
+      },
+      {
+       "id": "d.15",
+       "en": "There are four spoons here.",
+       "lv": "Tässä on neljä lusikkaa."
+      },
+      {
+       "id": "d.16",
+       "en": "There are five needles there.",
+       "lv": "Tuolla on viisi neulaa."
+      },
+      {
+       "id": "d.17",
+       "en": "Grace comes and counts the spoons: there is one spoon; there are two, three, four spoons.",
+       "lv": "Grace tulee ja laskee lusikat: on yksi lusikka; on kaksi, kolme, neljä lusikkaa."
+      },
+      {
+       "id": "d.18",
+       "en": "Anna counts the needles: there is one needle; there are two, three, four, five needles.",
+       "lv": "Anna laskee neulat: on yksi neula; on kaksi, kolme, neljä, viisi neulaa."
+      },
+      {
+       "id": "d.19",
+       "en": "How many needles are there here? There is one needle here. There are two, three, four needles there.",
+       "lv": "Montako neulaa tässä on? Tässä on yksi neula. Tuolla on kaksi, kolme, neljä neulaa."
+      },
+      {
+       "id": "d.20",
+       "en": "There are five keys here. There are six spoons there.",
+       "lv": "Tässä on viisi avainta. Tuolla on kuusi lusikkaa."
+      },
+      {
+       "id": "d.21",
+       "en": "What is this? This is a hammer. These are five hammers.",
+       "lv": "Mikä tämä on? Tämä on vasara. Tässä on viisi vasaraa."
+      },
+      {
+       "id": "d.22",
+       "en": "This is a lid. These are six lids.",
+       "lv": "Tämä on kansi. Tässä on kuusi kantta."
+      },
+      {
+       "id": "d.23",
+       "en": "This is a bucket. These are seven buckets.",
+       "lv": "Tämä on ämpäri. Tässä on seitsemän ämpäriä."
+      },
+      {
+       "id": "d.24",
+       "en": "This is a plate. These are eight plates.",
+       "lv": "Tämä on lautanen. Tässä on kahdeksan lautasta."
+      },
+      {
+       "id": "d.25",
+       "en": "This is a car. These are nine cars.",
+       "lv": "Tämä on auto. Tässä on yhdeksän autoa."
+      },
+      {
+       "id": "d.26",
+       "en": "This is a sledge. These are ten sledges.",
+       "lv": "Tämä on kelkka. Tässä on kymmenen kelkkaa."
+      },
+      {
+       "id": "d.27",
+       "en": "What are the things like?",
+       "lv": "Millaisia esineet ovat?"
+      },
+      {
+       "id": "d.28",
+       "en": "The hammer is small. The hammers are small.",
+       "lv": "Vasara on pieni. Vasarat ovat pieniä."
+      },
+      {
+       "id": "d.29",
+       "en": "The lid is big. The lids are big.",
+       "lv": "Kansi on suuri. Kannet ovat suuria."
+      },
+      {
+       "id": "d.30",
+       "en": "The bucket is full. The buckets are full.",
+       "lv": "Ämpäri on täysi. Ämpärit ovat täysiä."
+      },
+      {
+       "id": "d.31",
+       "en": "The plate is empty. The plates are empty.",
+       "lv": "Lautanen on tyhjä. Lautaset ovat tyhjiä."
+      },
+      {
+       "id": "d.32",
+       "en": "The car is heavy. The cars are heavy.",
+       "lv": "Auto on painava. Autot ovat painavia."
+      },
+      {
+       "id": "d.33",
+       "en": "The sledge is light. The sledges are light.",
+       "lv": "Kelkka on kevyt. Kelkat ovat kevyitä."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Sanasto",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "there is, there are",
+       "lv": "on (jossakin)",
+       "ipa": "dheär iz, dheär aa"
+      },
+      {
+       "id": "v.3",
+       "en": "some",
+       "lv": "muutamat, jotkut",
+       "ipa": "sam"
+      },
+      {
+       "id": "v.4",
+       "en": "put down",
+       "lv": "panna pois, laskea kädestä",
+       "ipa": "put daun"
+      },
+      {
+       "id": "v.5",
+       "en": "again",
+       "lv": "taas, jälleen",
+       "ipa": "eGEN"
+      },
+      {
+       "id": "v.6",
+       "en": "open",
+       "lv": "avata",
+       "ipa": "OUpen"
+      },
+      {
+       "id": "v.7",
+       "en": "the penknife",
+       "lv": "taskuveitsi, linkkuveitsi",
+       "ipa": "dhe PENnaif"
+      },
+      {
+       "id": "v.8",
+       "en": "sharpen",
+       "lv": "teroittaa",
+       "ipa": "ŠAApen"
+      },
+      {
+       "id": "v.9",
+       "en": "he sharpens",
+       "lv": "hän teroittaa",
+       "ipa": "hii ŠAApenz"
+      },
+      {
+       "id": "v.10",
+       "en": "sit down",
+       "lv": "istuutua",
+       "ipa": "sit daun"
+      },
+      {
+       "id": "v.11",
+       "en": "sits down",
+       "lv": "istuutuu",
+       "ipa": "sits daun"
+      },
+      {
+       "id": "v.12",
+       "en": "the key",
+       "lv": "avain",
+       "ipa": "dhe kii"
+      },
+      {
+       "id": "v.13",
+       "en": "the window",
+       "lv": "ikkuna",
+       "ipa": "dhe WINdou"
+      },
+      {
+       "id": "v.14",
+       "en": "the board",
+       "lv": "liitutaulu",
+       "ipa": "dhe bood"
+      },
+      {
+       "id": "v.15",
+       "en": "the garden",
+       "lv": "puutarha",
+       "ipa": "dhe GAAden"
+      },
+      {
+       "id": "v.16",
+       "en": "the spoon",
+       "lv": "lusikka",
+       "ipa": "dhe spuun"
+      },
+      {
+       "id": "v.17",
+       "en": "count",
+       "lv": "laskea (lukumäärä)",
+       "ipa": "kaunt"
+      },
+      {
+       "id": "v.18",
+       "en": "the needle",
+       "lv": "neula",
+       "ipa": "dhe NIIdl"
+      },
+      {
+       "id": "v.19",
+       "en": "what is this?",
+       "lv": "mikä tämä on?",
+       "ipa": "wot iz dhis"
+      },
+      {
+       "id": "v.20",
+       "en": "the hammer",
+       "lv": "vasara",
+       "ipa": "dhe HÄma"
+      },
+      {
+       "id": "v.21",
+       "en": "the hammers",
+       "lv": "vasarat",
+       "ipa": "dhe HÄmaz"
+      },
+      {
+       "id": "v.22",
+       "en": "the lid",
+       "lv": "kansi",
+       "ipa": "dhe lid"
+      },
+      {
+       "id": "v.23",
+       "en": "the plate",
+       "lv": "lautanen",
+       "ipa": "dhe pleit"
+      },
+      {
+       "id": "v.24",
+       "en": "the car",
+       "lv": "auto",
+       "ipa": "dhe kaa"
+      },
+      {
+       "id": "v.25",
+       "en": "the sledge",
+       "lv": "kelkka, reki",
+       "ipa": "dhe sledž"
+      },
+      {
+       "id": "v.26",
+       "en": "the thing",
+       "lv": "esine, asia",
+       "ipa": "dhe thing"
+      },
+      {
+       "id": "v.27",
+       "en": "the things",
+       "lv": "esineet, asiat",
+       "ipa": "dhe thingz"
+      },
+      {
+       "id": "v.28",
+       "en": "what are the things like?",
+       "lv": "millaisia esineet ovat?",
+       "ipa": "wot aa dhe thingz laik"
+      },
+      {
+       "id": "v.29",
+       "en": "full",
+       "lv": "täysi",
+       "ipa": "ful"
+      },
+      {
+       "id": "v.30",
+       "en": "empty",
+       "lv": "tyhjä",
+       "ipa": "EMPti"
+      },
+      {
+       "id": "v.31",
+       "en": "heavy",
+       "lv": "painava, raskas",
+       "ipa": "HEvi"
+      },
+      {
+       "id": "v.32",
+       "en": "light",
+       "lv": "kevyt",
+       "ipa": "lait"
+      },
+      {
+       "id": "v.33",
+       "en": "the bucket",
+       "lv": "ämpäri",
+       "ipa": "dhe BAkit"
+      },
+      {
+       "id": "v.34",
+       "en": "how many?",
+       "lv": "montako?",
+       "ipa": "hau MEni"
+      },
+      {
+       "id": "v.35",
+       "en": "how many needles?",
+       "lv": "montako neulaa?",
+       "ipa": "hau MEni NIIdlz"
+      },
+      {
+       "id": "v.36",
+       "en": "here, there",
+       "lv": "tässä, tuolla",
+       "ipa": "hia, dheä"
+      },
+      {
+       "id": "v.37",
+       "en": "all",
+       "lv": "kaikki",
+       "ipa": "ool"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Ääntäminen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Diftongit äännetään yhdessä tavussa: *five* (faiv), *plate* (pleit), *count* (kaunt), *open* (OUpen)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Kirjaimia gh ei äännetä sanoissa *eight* (eit) ja *light* (lait)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Vokaalin pituus muuttaa sanan merkitystä, kuten suomessakin, joten erota lyhyet ja pitkät vokaalit selvästi: *lid* (lid), *needle* (NIIdl); *full* (ful), *spoon* (spuun)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Monikon -s äännetään p:n, t:n, k:n ja f:n jälkeen s:nä: *plates* (pleits). Vokaalien ja soinnillisten konsonanttien jälkeen se ääntyy soinnillisena z:na: *keys* (kiiz), *spoons* (spuunz). Pääte -es äännetään äänteiden s, z, š, tš ja dž jälkeen (iz): *benches* (BENtšiz)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Kielioppi",
+   "groups": [
+    {
+     "title": "Luvut 1–10",
+     "id": "g-num",
+     "items": [
+      {
+       "id": "g1.1",
+       "en": "one",
+       "lv": "yksi",
+       "ipa": "wan"
+      },
+      {
+       "id": "g1.2",
+       "en": "two",
+       "lv": "kaksi",
+       "ipa": "tuu"
+      },
+      {
+       "id": "g1.3",
+       "en": "three",
+       "lv": "kolme",
+       "ipa": "thrii"
+      },
+      {
+       "id": "g1.4",
+       "en": "four",
+       "lv": "neljä",
+       "ipa": "foo"
+      },
+      {
+       "id": "g1.5",
+       "en": "five",
+       "lv": "viisi",
+       "ipa": "faiv"
+      },
+      {
+       "id": "g1.6",
+       "en": "six",
+       "lv": "kuusi",
+       "ipa": "siks"
+      },
+      {
+       "id": "g1.7",
+       "en": "seven",
+       "lv": "seitsemän",
+       "ipa": "SEvn"
+      },
+      {
+       "id": "g1.8",
+       "en": "eight",
+       "lv": "kahdeksan",
+       "ipa": "eit"
+      },
+      {
+       "id": "g1.9",
+       "en": "nine",
+       "lv": "yhdeksän",
+       "ipa": "nain"
+      },
+      {
+       "id": "g1.10",
+       "en": "ten",
+       "lv": "kymmenen",
+       "ipa": "ten"
+      }
+     ]
+    },
+    {
+     "title": "Yksi: *one* ja *a*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Luku yksi on *one*, ja se on sama kaikille substantiiveille. Jos lukumäärä ei ole tärkeä, sanotaan *a* tai *an*: *a knife* — (eräs) veitsi, *one knife* — yksi veitsi."
+      },
+      {
+       "id": "g2.2",
+       "en": "one pupil",
+       "lv": "yksi oppilas (poika tai tyttö)"
+      },
+      {
+       "id": "g2.3",
+       "en": "one child",
+       "lv": "yksi lapsi"
+      },
+      {
+       "id": "g2.4",
+       "en": "one needle",
+       "lv": "yksi neula"
+      }
+     ]
+    },
+    {
+     "title": "*is* ja *are*",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Yksikössä sanotaan *is*, monikossa *are*. Samoin on ilmauksissa *there is* ja *there are*."
+      },
+      {
+       "id": "g3.2",
+       "en": "The pupil is small. The pupils are small.",
+       "lv": "Oppilas on pieni. Oppilaat ovat pieniä."
+      },
+      {
+       "id": "g3.3",
+       "en": "There is a key here. There are two keys here.",
+       "lv": "Tässä on avain. Tässä on kaksi avainta."
+      }
+     ]
+    },
+    {
+     "title": "Mikä tämä on?",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Suomessa sanotaan ”tämä on” ja ”nämä ovat”. Englanniksi kysytään *What is this?* ja vastataan yksikössä *This is*, monikossa *These are*. Sukua ei ole kummassakaan kielessä."
+      },
+      {
+       "id": "g4.2",
+       "en": "This is a hammer.",
+       "lv": "Tämä on vasara."
+      },
+      {
+       "id": "g4.3",
+       "en": "This is a needle.",
+       "lv": "Tämä on neula."
+      },
+      {
+       "id": "g4.4",
+       "en": "These are hammers.",
+       "lv": "Nämä ovat vasaroita."
+      },
+      {
+       "id": "g4.5",
+       "en": "These are needles.",
+       "lv": "Nämä ovat neuloja."
+      },
+      {
+       "id": "g4.6",
+       "lv": "Vastata voi myös sanoilla *It is* ja *They are*: *It is a hammer.* Lisää sanoista *this* ja *these* on oppitunnilla 9."
+      }
+     ]
+    },
+    {
+     "title": "Kelkka",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Sanalla *sledge* on yksikkö ja monikko, kuten suomen sanalla ”kelkka”. Luvun jälkeen englannissa on kuitenkin monikko: *one sledge, ten sledges*."
+      }
+     ]
+    },
+    {
+     "title": "Monikko",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Useimpiin sanoihin lisätään monikossa -s."
+      },
+      {
+       "id": "g6.2",
+       "en": "the plate → the plates",
+       "lv": "lautanen → lautaset"
+      },
+      {
+       "id": "g6.3",
+       "en": "the key → the keys",
+       "lv": "avain → avaimet"
+      },
+      {
+       "id": "g6.4",
+       "lv": "Kirjainten s, x, sh ja ch jälkeen lisätään -es. Jos sana päättyy konsonanttiin ja y:hyn, kirjoitetaan -ies. Joissakin sanoissa f:n tai fe:n tilalla on -ves."
+      },
+      {
+       "id": "g6.5",
+       "en": "the bench → the benches",
+       "lv": "penkki → penkit"
+      },
+      {
+       "id": "g6.6",
+       "en": "the city → the cities",
+       "lv": "kaupunki → kaupungit"
+      },
+      {
+       "id": "g6.7",
+       "en": "the knife → the knives",
+       "lv": "veitsi → veitset"
+      },
+      {
+       "id": "g6.8",
+       "lv": "Joidenkin sanojen monikko on opeteltava erikseen."
+      },
+      {
+       "id": "g6.9",
+       "en": "the child → the children",
+       "lv": "lapsi → lapset"
+      },
+      {
+       "id": "g6.10",
+       "en": "the man → the men",
+       "lv": "mies → miehet"
+      },
+      {
+       "id": "g6.11",
+       "en": "the woman → the women",
+       "lv": "nainen → naiset"
+      },
+      {
+       "id": "g6.12",
+       "lv": "*a* ja *an* eivät ole käytössä monikossa: *This is a car. — These are cars.*"
+      }
+     ]
+    },
+    {
+     "title": "Montako?",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*how many?* sopii kaikkiin substantiiveihin, jotka voi laskea. Sen jälkeen on monikko, toisin kuin suomen sanan ”montako” jälkeen."
+      },
+      {
+       "id": "g7.2",
+       "en": "How many plates?",
+       "lv": "Montako lautasta?"
+      },
+      {
+       "id": "g7.3",
+       "en": "How many needles?",
+       "lv": "Montako neulaa?"
+      }
+     ]
+    },
+    {
+     "title": "*sit down* — istuutua",
+     "id": "g-sent",
+     "items": [
+      {
+       "id": "g8.0",
+       "lv": "*sit* on istua, *sit down* on istuutua. Sanaa ”itsensä” ei englannissa tässä sanota."
+      },
+      {
+       "id": "g8.1",
+       "en": "I sit down",
+       "lv": "minä istuudun"
+      },
+      {
+       "id": "g8.2",
+       "en": "you sit down",
+       "lv": "sinä istuudut"
+      },
+      {
+       "id": "g8.3",
+       "en": "he / she sits down",
+       "lv": "hän istuutuu"
+      },
+      {
+       "id": "g8.4",
+       "en": "we sit down",
+       "lv": "me istuudumme"
+      },
+      {
+       "id": "g8.5",
+       "en": "you sit down",
+       "lv": "te istuudutte"
+      },
+      {
+       "id": "g8.6",
+       "en": "they sit down",
+       "lv": "he istuutuvat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Käännä",
+   "intro": "Sano englanniksi. Vastaus näkyy sen jälkeen kortissa.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Paul ottaa lyijykynän ja piirtää.",
+       "en": "Paul takes a pencil and draws.",
+       "also": [
+        "Paul is taking a pencil and drawing.",
+        "Paul takes the pencil and draws."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Mitä hän piirtää?",
+       "en": "What is he drawing?",
+       "also": [
+        "What's he drawing?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Hän piirtää ämpärin.",
+       "en": "He is drawing a bucket.",
+       "also": [
+        "He's drawing a bucket."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Kuka piirtää auton?",
+       "en": "Who is drawing a car?",
+       "also": [
+        "Who's drawing a car?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Tyttö piirtää kelkan.",
+       "en": "The girl is drawing a sledge.",
+       "also": [
+        "The girl is drawing the sledge."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Montako neulaa tässä on?",
+       "en": "How many needles are there here?",
+       "also": [
+        "How many needles are here?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Tässä on kuusi neulaa.",
+       "en": "There are six needles here."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Montako lautasta?",
+       "en": "How many plates?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Minä otan kolme neulaa.",
+       "en": "I am taking three needles.",
+       "also": [
+        "I'm taking three needles.",
+        "I take three needles."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Minä panen pois kaksi neulaa.",
+       "en": "I am putting down two needles.",
+       "also": [
+        "I'm putting down two needles.",
+        "I am putting two needles down.",
+        "I put down two needles."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kuka laskee veitset ja lautaset?",
+       "en": "Who is counting the knives and the plates?",
+       "also": [
+        "Who's counting the knives and the plates?",
+        "Who is counting the knives and plates?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Tämä on kansi.",
+       "en": "This is a lid.",
+       "also": [
+        "It is a lid.",
+        "It's a lid.",
+        "That is a lid.",
+        "That's a lid."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Nämä ovat kansia.",
+       "en": "These are lids.",
+       "also": [
+        "They are lids.",
+        "They're lids.",
+        "Those are lids."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Tämä on lyijykynä.",
+       "en": "This is a pencil.",
+       "also": [
+        "It is a pencil.",
+        "It's a pencil.",
+        "That is a pencil.",
+        "That's a pencil."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Nämä ovat lyijykyniä.",
+       "en": "These are pencils.",
+       "also": [
+        "They are pencils.",
+        "They're pencils.",
+        "Those are pencils."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Mitä opettaja tekee?",
+       "en": "What is the teacher doing?",
+       "also": [
+        "What's the teacher doing?"
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Opettaja ottaa veitsen ja teroittaa lyijykynän.",
+       "en": "The teacher is taking a knife and sharpening the pencil.",
+       "also": [
+        "The teacher takes a knife and sharpens the pencil.",
+        "The teacher is taking a knife and sharpening a pencil."
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Mikä tämä on?",
+       "en": "What is this?",
+       "also": [
+        "What's this?",
+        "What is that?",
+        "What's that?",
+        "What is it?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Tämä on kynä.",
+       "en": "This is a pen.",
+       "also": [
+        "It is a pen.",
+        "It's a pen.",
+        "That is a pen.",
+        "That's a pen."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Millainen kynä on?",
+       "en": "What is the pen like?",
+       "also": [
+        "What's the pen like?"
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Kynä on musta.",
+       "en": "The pen is black."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1029 @@
+{
+ "id": "lesson13",
+ "title": "Oppitunti 13",
+ "subtitle": "The body — kehon osat, voimistelu, every / each / both ja monikko",
+ "intro": "Kolmastoista oppitunti: keho, kehon osat, voimistelu, every, each ja both, monikko.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Teksti / Lukeminen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "A person has a head, a neck, a torso, two arms, two hands, two legs and two feet.",
+       "lv": "Ihmisellä on pää, kaula, vartalo, kaksi käsivartta, kaksi kättä, kaksi jalkaa ja kaksi jalkaterää."
+      },
+      {
+       "id": "d.2",
+       "en": "What is the head like? The head is round.",
+       "lv": "Millainen pää on? Pää on pyöreä."
+      },
+      {
+       "id": "d.3",
+       "en": "The neck is short.",
+       "lv": "Kaula on lyhyt."
+      },
+      {
+       "id": "d.4",
+       "en": "The torso is long.",
+       "lv": "Vartalo on pitkä."
+      },
+      {
+       "id": "d.5",
+       "en": "The arm is long too.",
+       "lv": "Käsivarsikin on pitkä."
+      },
+      {
+       "id": "d.6",
+       "en": "The hand is small.",
+       "lv": "Käsi on pieni."
+      },
+      {
+       "id": "d.7",
+       "en": "The leg is thick.",
+       "lv": "Jalka on paksu."
+      },
+      {
+       "id": "d.8",
+       "en": "The foot is thin.",
+       "lv": "Jalkaterä on kapea."
+      },
+      {
+       "id": "d.9",
+       "en": "The chest is in front, but the back is behind.",
+       "lv": "Rinta on edessä, mutta selkä on takana."
+      },
+      {
+       "id": "d.10",
+       "en": "Each hand has five fingers.",
+       "lv": "Joka kädessä on viisi sormea."
+      },
+      {
+       "id": "d.11",
+       "en": "Both hands together have ten fingers.",
+       "lv": "Molemmissa käsissä on yhteensä kymmenen sormea."
+      },
+      {
+       "id": "d.12",
+       "en": "Each foot has five toes.",
+       "lv": "Joka jalkaterässä on viisi varvasta."
+      },
+      {
+       "id": "d.13",
+       "en": "Both feet together have ten toes.",
+       "lv": "Molemmissa jalkaterissä on yhteensä kymmenen varvasta."
+      },
+      {
+       "id": "d.14",
+       "en": "Every finger and every toe has a nail.",
+       "lv": "Joka sormessa ja joka varpaassa on kynsi."
+      },
+      {
+       "id": "d.15",
+       "en": "I often cut and clean my nails.",
+       "lv": "Minä leikkaan ja puhdistan kynnet usein."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Sanasto",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "the body",
+       "lv": "keho",
+       "ipa": "dhe BODi"
+      },
+      {
+       "id": "v.2",
+       "en": "the person",
+       "lv": "ihminen",
+       "ipa": "dhe PÖÖsen"
+      },
+      {
+       "id": "v.3",
+       "en": "the head",
+       "lv": "pää",
+       "ipa": "dhe hed"
+      },
+      {
+       "id": "v.4",
+       "en": "the neck",
+       "lv": "kaula",
+       "ipa": "dhe nek"
+      },
+      {
+       "id": "v.5",
+       "en": "the torso",
+       "lv": "vartalo",
+       "ipa": "dhe TOOsou"
+      },
+      {
+       "id": "v.6",
+       "en": "the arm",
+       "lv": "käsivarsi",
+       "ipa": "dhii aam"
+      },
+      {
+       "id": "v.7",
+       "en": "the hand, the hands",
+       "lv": "käsi, kädet",
+       "ipa": "dhe händ, dhe händz"
+      },
+      {
+       "id": "v.8",
+       "en": "the leg, the legs",
+       "lv": "jalka, jalat",
+       "ipa": "dhe leg, dhe legz"
+      },
+      {
+       "id": "v.9",
+       "en": "the foot, the feet",
+       "lv": "jalkaterä, jalkaterät",
+       "ipa": "dhe fut, dhe fiit"
+      },
+      {
+       "id": "v.10",
+       "en": "round",
+       "lv": "pyöreä",
+       "ipa": "raund"
+      },
+      {
+       "id": "v.11",
+       "en": "long",
+       "lv": "pitkä",
+       "ipa": "long"
+      },
+      {
+       "id": "v.12",
+       "en": "short",
+       "lv": "lyhyt",
+       "ipa": "šoot"
+      },
+      {
+       "id": "v.13",
+       "en": "thick",
+       "lv": "paksu",
+       "ipa": "thik"
+      },
+      {
+       "id": "v.14",
+       "en": "thin",
+       "lv": "ohut, kapea",
+       "ipa": "thin"
+      },
+      {
+       "id": "v.15",
+       "en": "the chest",
+       "lv": "rinta",
+       "ipa": "dhe tšest"
+      },
+      {
+       "id": "v.16",
+       "en": "in front",
+       "lv": "edessä",
+       "ipa": "in frant"
+      },
+      {
+       "id": "v.17",
+       "en": "the back",
+       "lv": "selkä",
+       "ipa": "dhe bäk"
+      },
+      {
+       "id": "v.18",
+       "en": "behind",
+       "lv": "takana",
+       "ipa": "biHAIND"
+      },
+      {
+       "id": "v.19",
+       "en": "where?",
+       "lv": "missä?",
+       "ipa": "weä"
+      },
+      {
+       "id": "v.20",
+       "en": "every, each",
+       "lv": "joka, jokainen",
+       "ipa": "EVri, iitš"
+      },
+      {
+       "id": "v.21",
+       "en": "the finger",
+       "lv": "sormi",
+       "ipa": "dhe FINGga"
+      },
+      {
+       "id": "v.22",
+       "en": "the toe",
+       "lv": "varvas",
+       "ipa": "dhe tou"
+      },
+      {
+       "id": "v.23",
+       "en": "both",
+       "lv": "molemmat",
+       "ipa": "bouth"
+      },
+      {
+       "id": "v.24",
+       "en": "the nail, the nails",
+       "lv": "kynsi, kynnet",
+       "ipa": "dhe neil, dhe neilz"
+      },
+      {
+       "id": "v.25",
+       "en": "cut",
+       "lv": "leikata",
+       "ipa": "kat"
+      },
+      {
+       "id": "v.26",
+       "en": "clean",
+       "lv": "puhdistaa",
+       "ipa": "kliin"
+      },
+      {
+       "id": "v.27",
+       "en": "do exercises",
+       "lv": "voimistella",
+       "ipa": "duu EKsesaiziz"
+      },
+      {
+       "id": "v.28",
+       "en": "raise",
+       "lv": "nostaa",
+       "ipa": "reiz"
+      },
+      {
+       "id": "v.29",
+       "en": "take a step",
+       "lv": "ottaa askel",
+       "ipa": "teik e step"
+      },
+      {
+       "id": "v.30",
+       "en": "the step",
+       "lv": "askel",
+       "ipa": "dhe step"
+      },
+      {
+       "id": "v.31",
+       "en": "stay",
+       "lv": "jäädä",
+       "ipa": "stei"
+      },
+      {
+       "id": "v.32",
+       "en": "turn round",
+       "lv": "kääntyä ympäri",
+       "ipa": "töön raund"
+      },
+      {
+       "id": "v.33",
+       "en": "stretch out",
+       "lv": "ojentaa",
+       "ipa": "stretš aut"
+      },
+      {
+       "id": "v.34",
+       "en": "lower",
+       "lv": "laskea alas",
+       "ipa": "LOUa"
+      },
+      {
+       "id": "v.35",
+       "en": "turn",
+       "lv": "kääntää",
+       "ipa": "töön"
+      },
+      {
+       "id": "v.36",
+       "en": "to the left",
+       "lv": "vasemmalle",
+       "ipa": "tu dhe left"
+      },
+      {
+       "id": "v.37",
+       "en": "to the right",
+       "lv": "oikealle",
+       "ipa": "tu dhe rait"
+      },
+      {
+       "id": "v.38",
+       "en": "hold",
+       "lv": "pitää",
+       "ipa": "hould"
+      },
+      {
+       "id": "v.39",
+       "en": "straight",
+       "lv": "suora; suorassa, suoraan",
+       "ipa": "streit"
+      },
+      {
+       "id": "v.40",
+       "en": "breathe",
+       "lv": "hengittää",
+       "ipa": "briidh"
+      },
+      {
+       "id": "v.41",
+       "en": "deeply",
+       "lv": "syvään",
+       "ipa": "DIIPli"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Ääntäminen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Kirjaimet th äännetään kahdella tavalla. Sanoissa *thick* (thik), *thin* (thin) ja *both* (bouth) äänne on soinniton, mutta sanassa *breathe* (briidh) soinnillinen."
+      },
+      {
+       "id": "i.2",
+       "lv": "Kirjaimet ea äännetään usein pitkänä ii:nä: *clean* (kliin), *each* (iitš), *breathe* (briidh). Mutta sanassa *head* on lyhyt e: (hed)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Kirjaimet oo äännetään sanassa *foot* lyhyenä u:na: (fut). Monikossa on pitkä ii: *feet* (fiit)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Kirjaimia gh ei äännetä: *right* (rait), *straight* (streit)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Kielioppi",
+   "groups": [
+    {
+     "title": "Kaksiosaiset verbit",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Joillakin verbeillä on toinen osa, esimerkiksi *out*, *up*, *down*. Sitä ei saa jättää pois, koska se muuttaa usein merkitystä. Persoonapääte -s lisätään ensimmäiseen osaan."
+      },
+      {
+       "id": "g1.2",
+       "en": "stretch out — I stretch out, he stretches out",
+       "lv": "ojentaa — minä ojennan, hän ojentaa"
+      },
+      {
+       "id": "g1.3",
+       "en": "stand up — I stand up, he stands up",
+       "lv": "nousta ylös — minä nousen ylös, hän nousee ylös"
+      },
+      {
+       "id": "g1.4",
+       "en": "sit down — I sit down, he sits down",
+       "lv": "istuutua — minä istuudun, hän istuutuu"
+      },
+      {
+       "id": "g1.5",
+       "lv": "Kirjainten ch jälkeen pääte on -es: *stretch* → *stretches*."
+      }
+     ]
+    },
+    {
+     "title": "*turn round* — kääntyä ympäri",
+     "id": "g-turn",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Suomessa on oma verbi ”kääntyä” verbin ”kääntää” rinnalla. Englannissa verbi on sama, eikä sanaa ”itsensä” tarvita."
+      },
+      {
+       "id": "g2.1",
+       "en": "I turn round",
+       "lv": "minä käännyn ympäri"
+      },
+      {
+       "id": "g2.2",
+       "en": "you turn round",
+       "lv": "sinä käännyt ympäri"
+      },
+      {
+       "id": "g2.3",
+       "en": "he / she turns round",
+       "lv": "hän kääntyy ympäri"
+      },
+      {
+       "id": "g2.4",
+       "en": "we turn round",
+       "lv": "me käännymme ympäri"
+      },
+      {
+       "id": "g2.5",
+       "en": "you turn round",
+       "lv": "te käännytte ympäri"
+      },
+      {
+       "id": "g2.6",
+       "en": "they turn round",
+       "lv": "he kääntyvät ympäri"
+      }
+     ]
+    },
+    {
+     "title": "*turn round* -verbin imperatiivi",
+     "id": "g-pav1",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "Turn round!",
+       "lv": "Käänny ympäri!"
+      },
+      {
+       "id": "g3.2",
+       "en": "Turn round!",
+       "lv": "Kääntykää ympäri! (ystäville)"
+      },
+      {
+       "id": "g3.3",
+       "en": "Mrs Miller, please turn round!",
+       "lv": "Rouva Miller, olkaa hyvä ja kääntykää ympäri!"
+      }
+     ]
+    },
+    {
+     "title": "*breathe* — hengittää",
+     "id": "g-breathe",
+     "items": [
+      {
+       "id": "g4.1",
+       "en": "I breathe",
+       "lv": "minä hengitän"
+      },
+      {
+       "id": "g4.2",
+       "en": "you breathe",
+       "lv": "sinä hengität"
+      },
+      {
+       "id": "g4.3",
+       "en": "he / she breathes",
+       "lv": "hän hengittää"
+      },
+      {
+       "id": "g4.4",
+       "en": "we breathe",
+       "lv": "me hengitämme"
+      },
+      {
+       "id": "g4.5",
+       "en": "you breathe",
+       "lv": "te hengitätte"
+      },
+      {
+       "id": "g4.6",
+       "en": "they breathe",
+       "lv": "he hengittävät"
+      }
+     ]
+    },
+    {
+     "title": "*breathe*-verbin imperatiivi",
+     "id": "g-pav2",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "Paul, breathe deeply!",
+       "lv": "Paul, hengitä syvään!"
+      },
+      {
+       "id": "g5.2",
+       "en": "Paul and Frank, breathe deeply!",
+       "lv": "Paul ja Frank, hengittäkää syvään!"
+      },
+      {
+       "id": "g5.3",
+       "en": "Mrs Miller, please breathe deeply!",
+       "lv": "Rouva Miller, olkaa hyvä ja hengittäkää syvään!"
+      }
+     ]
+    },
+    {
+     "title": "Kehon osat ja *my*, *your*, *his*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Suomessa voi sanoa ”minä nostan käden”. Englannissa sanotaan tavallisesti myös, kenen käsi se on: *my* — minun, *your* — sinun, teidän, *his* — hänen (miehen), *her* — hänen (naisen), *our* — meidän, *their* — heidän."
+      },
+      {
+       "id": "g6.2",
+       "en": "I raise my hand.",
+       "lv": "Minä nostan käden."
+      },
+      {
+       "id": "g6.3",
+       "en": "He raises his hand.",
+       "lv": "Hän nostaa käden."
+      },
+      {
+       "id": "g6.4",
+       "en": "We cut our nails.",
+       "lv": "Me leikkaamme kynnet."
+      }
+     ]
+    },
+    {
+     "title": "*every*, *each* ja *both*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*every* ja *each* tarkoittavat ”joka, jokainen”. Niiden jälkeen substantiivi on yksikössä. *each* sopii, kun ajatellaan jokaista erikseen tai kun niitä on vain kaksi; *every* sopii kaikkiin suuremmassa ryhmässä."
+      },
+      {
+       "id": "g7.2",
+       "en": "every finger, each hand, each foot",
+       "lv": "joka sormi, joka käsi, joka jalkaterä"
+      },
+      {
+       "id": "g7.3",
+       "lv": "*both* tarkoittaa ”molemmat”. Sen jälkeen substantiivi on monikossa: *both hands* — molemmat kädet."
+      },
+      {
+       "id": "g7.4",
+       "lv": "”Kaikki” on *all*: *all the fingers* — kaikki sormet."
+      }
+     ]
+    },
+    {
+     "title": "Monikko päätteellä -s",
+     "items": [
+      {
+       "id": "g8.1",
+       "en": "the arm — the arms",
+       "lv": "käsivarsi — käsivarret"
+      },
+      {
+       "id": "g8.2",
+       "en": "the hand — the hands",
+       "lv": "käsi — kädet"
+      },
+      {
+       "id": "g8.3",
+       "en": "the leg — the legs",
+       "lv": "jalka — jalat"
+      },
+      {
+       "id": "g8.4",
+       "en": "the toe — the toes",
+       "lv": "varvas — varpaat"
+      }
+     ]
+    },
+    {
+     "title": "Epäsäännöllinen monikko",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Joihinkin sanoihin ei lisätä -s-päätettä, vaan itse sana muuttuu. Ne on opeteltava ulkoa."
+      },
+      {
+       "id": "g9.2",
+       "en": "the foot — the feet",
+       "lv": "jalkaterä — jalkaterät"
+      },
+      {
+       "id": "g9.3",
+       "en": "the tooth — the teeth",
+       "lv": "hammas — hampaat"
+      },
+      {
+       "id": "g9.4",
+       "en": "the man — the men",
+       "lv": "mies — miehet"
+      },
+      {
+       "id": "g9.5",
+       "en": "the woman — the women",
+       "lv": "nainen — naiset"
+      },
+      {
+       "id": "g9.6",
+       "en": "the child — the children",
+       "lv": "lapsi — lapset"
+      }
+     ]
+    },
+    {
+     "title": "Yksi sana miehelle ja naiselle",
+     "items": [
+      {
+       "id": "g10.1",
+       "lv": "Englannissa, kuten suomessakin, mies- ja naisopettajasta voi käyttää samaa sanaa. Myös monikko on sama."
+      },
+      {
+       "id": "g10.2",
+       "en": "the teacher — the teachers",
+       "lv": "opettaja — opettajat"
+      },
+      {
+       "id": "g10.3",
+       "en": "the pupil — the pupils",
+       "lv": "oppilas — oppilaat"
+      },
+      {
+       "id": "g10.4",
+       "en": "the worker — the workers",
+       "lv": "työmies, työntekijä — työmiehet, työntekijät"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Harjoitus",
+   "intro": "Muuta lause: minä → hän → me. Myös *my* → *his* → *our* muuttuu.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "I raise my legs. → He raises his legs. → We raise our legs.",
+       "lv": "minä → hän → me"
+      },
+      {
+       "id": "u.2",
+       "en": "I raise my arms. → He raises his arms. → We raise our arms.",
+       "lv": "minä → hän → me"
+      },
+      {
+       "id": "u.3",
+       "en": "I take two steps. → He takes two steps. → We take two steps.",
+       "lv": "minä → hän → me"
+      },
+      {
+       "id": "u.4",
+       "en": "I stay standing. → He stays standing. → We stay standing.",
+       "lv": "minä → hän → me"
+      },
+      {
+       "id": "u.5",
+       "en": "I turn round. → He turns round. → We turn round.",
+       "lv": "minä → hän → me"
+      },
+      {
+       "id": "u.6",
+       "en": "I stretch out one arm. → He stretches out one arm. → We stretch out one arm.",
+       "lv": "minä → hän → me"
+      },
+      {
+       "id": "u.7",
+       "en": "I stretch out both arms. → He stretches out both arms. → We stretch out both arms.",
+       "lv": "minä → hän → me"
+      },
+      {
+       "id": "u.8",
+       "en": "I lower both arms. → He lowers both arms. → We lower both arms.",
+       "lv": "minä → hän → me"
+      },
+      {
+       "id": "u.9",
+       "en": "I turn my head to the left. → He turns his head to the left. → We turn our heads to the left.",
+       "lv": "minä → hän → me"
+      },
+      {
+       "id": "u.10",
+       "en": "I turn my head to the right. → He turns his head to the right. → We turn our heads to the right.",
+       "lv": "minä → hän → me"
+      },
+      {
+       "id": "u.11",
+       "en": "I hold my head straight. → He holds his head straight. → We hold our heads straight.",
+       "lv": "minä → hän → me"
+      },
+      {
+       "id": "u.12",
+       "en": "I breathe deeply. → He breathes deeply. → We breathe deeply.",
+       "lv": "minä → hän → me"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Käännä",
+   "intro": "Sano englanniksi. Vastaus näkyy sen jälkeen kortissa.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Montako käsivartta ihmisellä on?",
+       "en": "How many arms does a person have?",
+       "also": [
+        "How many arms has a person got?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Montako jalkaa sinulla on?",
+       "en": "How many legs do you have?",
+       "also": [
+        "How many legs have you got?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Millainen pää on?",
+       "en": "What is the head like?",
+       "also": [
+        "What's the head like?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Millainen vartalo on?",
+       "en": "What is the torso like?",
+       "also": [
+        "What's the torso like?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Millainen käsivarsi on?",
+       "en": "What is the arm like?",
+       "also": [
+        "What's the arm like?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Millainen jalka on?",
+       "en": "What is the leg like?",
+       "also": [
+        "What's the leg like?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Käsivarsi on pieni, mutta jalka on iso.",
+       "en": "The arm is small, but the leg is big."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Missä rinta on?",
+       "en": "Where is the chest?",
+       "also": [
+        "Where's the chest?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Missä selkä on?",
+       "en": "Where is the back?",
+       "also": [
+        "Where's the back?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Rinta on edessä, selkä on takana.",
+       "en": "The chest is in front; the back is behind."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Montako sormea kädessä on?",
+       "en": "How many fingers does the hand have?",
+       "also": [
+        "How many fingers does a hand have?",
+        "How many fingers has the hand got?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Kädessä on viisi sormea.",
+       "en": "The hand has five fingers.",
+       "also": [
+        "A hand has five fingers."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Montako sormea kahdessa kädessä on?",
+       "en": "How many fingers do two hands have?",
+       "also": [
+        "How many fingers have two hands got?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Kahdessa kädessä on kymmenen sormea.",
+       "en": "Two hands have ten fingers."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Mitä sormessa on?",
+       "en": "What does the finger have?",
+       "also": [
+        "What does a finger have?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Sormessa on kynsi.",
+       "en": "The finger has a nail.",
+       "also": [
+        "A finger has a nail."
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Mitä sinä teet?",
+       "en": "What are you doing?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Minä leikkaan ja puhdistan kynnet.",
+       "en": "I am cutting and cleaning my nails.",
+       "also": [
+        "I'm cutting and cleaning my nails."
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Mitä Paul tekee?",
+       "en": "What is Paul doing?",
+       "also": [
+        "What's Paul doing?"
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Hän voimistelee.",
+       "en": "He is doing exercises.",
+       "also": [
+        "He's doing exercises.",
+        "He is exercising."
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Miten he voimistelevat?",
+       "en": "How are they doing their exercises?",
+       "also": [
+        "How are they doing exercises?",
+        "How are they exercising?"
+       ]
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "He nostavat jalat ja käsivarret.",
+       "en": "They are raising their legs and arms.",
+       "also": [
+        "They're raising their legs and arms.",
+        "They are raising their legs and their arms."
+       ]
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "He ojentavat molemmat käsivarret.",
+       "en": "They are stretching out both arms.",
+       "also": [
+        "They're stretching out both arms."
+       ]
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "He laskevat molemmat käsivarret alas.",
+       "en": "They are lowering both arms.",
+       "also": [
+        "They're lowering both arms."
+       ]
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "He kääntävät pään oikealle.",
+       "en": "They are turning their heads to the right.",
+       "also": [
+        "They're turning their heads to the right."
+       ]
+      },
+      {
+       "id": "t.26",
+       "type": "translate",
+       "lv": "Kuka hengittää syvään?",
+       "en": "Who is breathing deeply?",
+       "also": [
+        "Who's breathing deeply?"
+       ]
+      },
+      {
+       "id": "t.27",
+       "type": "translate",
+       "lv": "Peter ja Anna hengittävät syvään.",
+       "en": "Peter and Anna are breathing deeply."
+      },
+      {
+       "id": "t.28",
+       "type": "translate",
+       "lv": "Voimisteleeko Robertkin?",
+       "en": "Is Robert doing exercises too?",
+       "also": [
+        "Is Robert also doing exercises?",
+        "Is Robert exercising too?"
+       ]
+      },
+      {
+       "id": "t.29",
+       "type": "translate",
+       "lv": "Ei, Robert ja John eivät voimistele.",
+       "en": "No, Robert and John are not doing exercises.",
+       "also": [
+        "No, Robert and John aren't doing exercises.",
+        "No, Robert and John are not exercising."
+       ]
+      },
+      {
+       "id": "t.30",
+       "type": "translate",
+       "lv": "Robert, voimistele!",
+       "en": "Robert, do your exercises!",
+       "also": [
+        "Robert, do exercises!",
+        "Robert, exercise!"
+       ]
+      },
+      {
+       "id": "t.31",
+       "type": "translate",
+       "lv": "Robert ja John, voimistelkaa!",
+       "en": "Robert and John, do your exercises!",
+       "also": [
+        "Robert and John, do exercises!",
+        "Robert and John, exercise!"
+       ]
+      },
+      {
+       "id": "t.32",
+       "type": "translate",
+       "lv": "Rouva Miller, voimistelkaa!",
+       "en": "Mrs Miller, do your exercises!",
+       "also": [
+        "Mrs Miller, please do your exercises!",
+        "Mrs Miller, do exercises!"
+       ]
+      },
+      {
+       "id": "t.33",
+       "type": "translate",
+       "lv": "Ottakaa kaksi askelta ja jääkää sitten seisomaan!",
+       "en": "Take two steps and then stay standing!",
+       "also": [
+        "Take two steps and then stand still!"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

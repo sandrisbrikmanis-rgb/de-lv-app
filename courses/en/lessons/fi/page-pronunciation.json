@@ -1,0 +1,663 @@
+{
+ "id": "pagePronunciation",
+ "title": "Ääntäminen: vokaalit ja paino",
+ "subtitle": "Lyhyet ja pitkät vokaalit; diftongit; painoton vokaali; paino",
+ "intro": "Englannissa yksi ja sama kirjain voidaan ääntää eri tavoin. Opettele siksi jokainen sana yhdessä ääntämisen ja painollisen tavun kanssa.",
+ "sections": [
+  {
+   "key": "isie",
+   "title": "Lyhyet vokaalit",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.0",
+       "lv": "Suluissa oleva ääntäminen on likimääräinen ja merkitty suomen kirjaimilla. Painollinen tavu on kirjoitettu isoilla kirjaimilla. Merkki ä äännetään kuten suomen ä sanassa ”käsi”. Merkki z on soinnillinen s, š on kuten sanassa ”šakki”, ž on soinnillinen š ja w on hyvin lyhyt u huulet pyöristettyinä. Merkit th (soinniton) ja dh (soinnillinen) lausutaan kielen kärki ylähampaita vasten."
+      },
+      {
+       "id": "v.1",
+       "en": "man",
+       "lv": "mies",
+       "ipa": "män"
+      },
+      {
+       "id": "v.2",
+       "en": "bed",
+       "lv": "sänky",
+       "ipa": "bed"
+      },
+      {
+       "id": "v.3",
+       "en": "sit",
+       "lv": "istua",
+       "ipa": "sit"
+      },
+      {
+       "id": "v.4",
+       "en": "not",
+       "lv": "ei",
+       "ipa": "not"
+      },
+      {
+       "id": "v.5",
+       "en": "clock",
+       "lv": "kello",
+       "ipa": "klok"
+      },
+      {
+       "id": "v.6",
+       "en": "but",
+       "lv": "mutta",
+       "ipa": "bat"
+      },
+      {
+       "id": "v.7",
+       "en": "book",
+       "lv": "kirja",
+       "ipa": "buk"
+      },
+      {
+       "id": "v.8",
+       "lv": "Isossa-Britanniassa sanoissa *not* ja *clock* on lyhyt, avoin o."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "garie",
+   "title": "Pitkät vokaalit",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "g.0",
+       "lv": "Pitkät vokaalit merkitään kahdella kirjaimella kuten suomessa: aa, öö, ii, oo, uu."
+      },
+      {
+       "id": "g.1",
+       "en": "see",
+       "lv": "nähdä",
+       "ipa": "sii"
+      },
+      {
+       "id": "g.2",
+       "en": "blue",
+       "lv": "sininen",
+       "ipa": "bluu"
+      },
+      {
+       "id": "g.3",
+       "en": "car",
+       "lv": "auto",
+       "ipa": "kaa"
+      },
+      {
+       "id": "g.4",
+       "en": "door",
+       "lv": "ovi",
+       "ipa": "doo"
+      },
+      {
+       "id": "g.5",
+       "en": "girl",
+       "lv": "tyttö",
+       "ipa": "gööl"
+      },
+      {
+       "id": "g.6",
+       "en": "word",
+       "lv": "sana",
+       "ipa": "wööd"
+      },
+      {
+       "id": "g.7",
+       "lv": "Isossa-Britanniassa r:ää ei näissä sanoissa äännetä, se vain pidentää vokaalia. Äänne öö sanoissa *girl* ja *word* ei ole aivan suomen öö: kieli on suun keskellä, eivätkä huulet ole pyöristyneet."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pari",
+   "title": "Äänne muuttaa merkitystä",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Nämä sanat eroavat toisistaan vain vokaalin osalta, joten äännä ne huolellisesti."
+      },
+      {
+       "id": "p.1",
+       "en": "ship — sheep",
+       "lv": "laiva — lammas",
+       "ipa": "šip — šiip"
+      },
+      {
+       "id": "p.2",
+       "en": "live — leave",
+       "lv": "asua, elää — lähteä",
+       "ipa": "liv — liiv"
+      },
+      {
+       "id": "p.3",
+       "en": "full — fool",
+       "lv": "täysi — hölmö",
+       "ipa": "ful — fuul"
+      },
+      {
+       "id": "p.4",
+       "en": "man — men",
+       "lv": "mies — miehet",
+       "ipa": "män — men"
+      },
+      {
+       "id": "p.5",
+       "en": "cat — cut",
+       "lv": "kissa — leikata",
+       "ipa": "kät — kat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "divskani",
+   "title": "Diftongit",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "w.1",
+       "en": "say",
+       "lv": "sanoa",
+       "ipa": "sei"
+      },
+      {
+       "id": "w.2",
+       "en": "name",
+       "lv": "sana",
+       "ipa": "neim"
+      },
+      {
+       "id": "w.3",
+       "en": "my",
+       "lv": "minun",
+       "ipa": "mai"
+      },
+      {
+       "id": "w.4",
+       "en": "go",
+       "lv": "mennä",
+       "ipa": "gou"
+      },
+      {
+       "id": "w.5",
+       "en": "now",
+       "lv": "nyt",
+       "ipa": "nau"
+      },
+      {
+       "id": "w.6",
+       "en": "boy",
+       "lv": "poika",
+       "ipa": "boi"
+      },
+      {
+       "id": "w.7",
+       "en": "here",
+       "lv": "täällä, tässä",
+       "ipa": "hia"
+      },
+      {
+       "id": "w.8",
+       "en": "chair",
+       "lv": "tuoli",
+       "ipa": "tšeä"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "neuzsverts",
+   "title": "Painoton vokaali",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "x.0",
+       "lv": "Painottomassa tavussa vokaali on usein hyvin lyhyt ja epäselvä, olipa kirjain mikä tahansa. Suluissa sen merkkinä on e tai a."
+      },
+      {
+       "id": "x.1",
+       "en": "about",
+       "lv": "jostakin (kertoa); noin",
+       "ipa": "eBAUT"
+      },
+      {
+       "id": "x.2",
+       "en": "teacher",
+       "lv": "opettaja (mies tai nainen)",
+       "ipa": "TIItša"
+      },
+      {
+       "id": "x.3",
+       "en": "banana",
+       "lv": "banaani",
+       "ipa": "beNAAna"
+      },
+      {
+       "id": "x.4",
+       "en": "lemon",
+       "lv": "sitruuna",
+       "ipa": "LEmen"
+      },
+      {
+       "id": "x.5",
+       "en": "a cup of tea",
+       "lv": "kuppi teetä",
+       "ipa": "e kap ev tii"
+      },
+      {
+       "id": "x.6",
+       "lv": "Myös pienet sanat *a*, *the*, *of*, *to*, *and* äännetään lauseessa tavallisesti lyhyesti ja heikosti."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "e",
+   "title": "Mykkä e sanan lopussa",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e.0",
+       "lv": "Sanan lopun e:tä ei tavallisesti äännetä. Sitä edeltävä vokaali ääntyy usein samoin kuin kirjaimen nimi aakkosissa."
+      },
+      {
+       "id": "e.1",
+       "en": "hat — hate",
+       "lv": "hattu — vihata",
+       "ipa": "hät — heit"
+      },
+      {
+       "id": "e.2",
+       "en": "win — wine",
+       "lv": "voittaa — viini",
+       "ipa": "win — wain"
+      },
+      {
+       "id": "e.3",
+       "en": "not — note",
+       "lv": "ei — muistiinpano",
+       "ipa": "not — nout"
+      },
+      {
+       "id": "e.4",
+       "en": "cut — cute",
+       "lv": "leikata — söpö",
+       "ipa": "kat — kjuut"
+      },
+      {
+       "id": "e.5",
+       "lv": "On poikkeuksia: *come* (kam), *have* (häv), *give* (giv), *love* (lav)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "burti",
+   "title": "Tavallisimmat kirjainyhdistelmät",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "b.1",
+       "en": "tree, read",
+       "lv": "puu, lukea — ee, ea",
+       "ipa": "trii, riid"
+      },
+      {
+       "id": "b.2",
+       "en": "school, book",
+       "lv": "koulu, kirja — oo on pitkä tai lyhyt",
+       "ipa": "skuul, buk"
+      },
+      {
+       "id": "b.3",
+       "en": "rain, day",
+       "lv": "sade, päivä — ai, ay",
+       "ipa": "rein, dei"
+      },
+      {
+       "id": "b.4",
+       "en": "night, light",
+       "lv": "yö, valo — igh",
+       "ipa": "nait, lait"
+      },
+      {
+       "id": "b.5",
+       "en": "house, brown",
+       "lv": "talo, ruskea — ou, ow",
+       "ipa": "haus, braun"
+      },
+      {
+       "id": "b.6",
+       "en": "snow, boat",
+       "lv": "lumi, vene — ow, oa",
+       "ipa": "snou, bout"
+      },
+      {
+       "id": "b.7",
+       "en": "draw, autumn",
+       "lv": "piirtää, syksy — aw, au",
+       "ipa": "droo, OOtem"
+      },
+      {
+       "id": "b.8",
+       "en": "bird, nurse",
+       "lv": "lintu, sairaanhoitaja — ir, ur",
+       "ipa": "bööd, nöös"
+      },
+      {
+       "id": "b.9",
+       "lv": "Tässäkin on poikkeuksia: *bread* (bred) — leipä, *friend* (frend) — ystävä."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "a",
+   "title": "Kirjain a sanoissa *ask*, *bath*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.0",
+       "lv": "Monissa tavallisissa sanoissa Isossa-Britanniassa sanotaan pitkä aa, mutta Yhdysvalloissa ä."
+      },
+      {
+       "id": "a.1",
+       "en": "ask",
+       "lv": "kysyä",
+       "ipa": "aask"
+      },
+      {
+       "id": "a.2",
+       "en": "bath",
+       "lv": "kylpyamme",
+       "ipa": "baath"
+      },
+      {
+       "id": "a.3",
+       "en": "class",
+       "lv": "luokka",
+       "ipa": "klaas"
+      },
+      {
+       "id": "a.4",
+       "en": "dance",
+       "lv": "tanssia",
+       "ipa": "daans"
+      },
+      {
+       "id": "a.5",
+       "en": "half",
+       "lv": "puolikas",
+       "ipa": "haaf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "uzsvars",
+   "title": "Missä paino on?",
+   "groups": [
+    {
+     "title": "1. Kaksitavuiset substantiivit ja adjektiivit",
+     "items": [
+      {
+       "id": "u1.0",
+       "lv": "Paino on tavallisesti ensimmäisellä tavulla, kuten suomessakin."
+      },
+      {
+       "id": "u1.1",
+       "en": "table",
+       "lv": "pöytä",
+       "ipa": "TEIbl"
+      },
+      {
+       "id": "u1.2",
+       "en": "garden",
+       "lv": "puutarha",
+       "ipa": "GAAden"
+      },
+      {
+       "id": "u1.3",
+       "en": "happy",
+       "lv": "onnellinen",
+       "ipa": "HÄpi"
+      }
+     ]
+    },
+    {
+     "title": "2. Kaksitavuiset verbit",
+     "items": [
+      {
+       "id": "u2.0",
+       "lv": "Paino on usein toisella tavulla, mutta ei aina: sanoissa *answer* ja *listen* se on ensimmäisellä."
+      },
+      {
+       "id": "u2.1",
+       "en": "begin",
+       "lv": "alkaa, aloittaa",
+       "ipa": "biGIN"
+      },
+      {
+       "id": "u2.2",
+       "en": "forget",
+       "lv": "unohtaa",
+       "ipa": "feGET"
+      },
+      {
+       "id": "u2.3",
+       "en": "repeat",
+       "lv": "toistaa",
+       "ipa": "riPIIT"
+      }
+     ]
+    },
+    {
+     "title": "3. Sanat, joiden lopussa on -tion tai -ic",
+     "items": [
+      {
+       "id": "u3.0",
+       "lv": "Paino on lähes aina juuri tämän päätteen edellä."
+      },
+      {
+       "id": "u3.1",
+       "en": "station",
+       "lv": "asema",
+       "ipa": "STEIšn"
+      },
+      {
+       "id": "u3.2",
+       "en": "information",
+       "lv": "tieto, tiedot",
+       "ipa": "infeMEIšn"
+      },
+      {
+       "id": "u3.3",
+       "en": "music",
+       "lv": "musiikki",
+       "ipa": "MJUUzik"
+      }
+     ]
+    },
+    {
+     "title": "4. Yhdyssanat",
+     "items": [
+      {
+       "id": "u4.0",
+       "lv": "Kahdesta sanasta muodostetuissa substantiiveissa paino on tavallisesti ensimmäisellä osalla."
+      },
+      {
+       "id": "u4.1",
+       "en": "bedroom",
+       "lv": "makuuhuone",
+       "ipa": "BEDruum"
+      },
+      {
+       "id": "u4.2",
+       "en": "homework",
+       "lv": "kotitehtävä",
+       "ipa": "HOUMwöök"
+      }
+     ]
+    },
+    {
+     "title": "5. Paino muuttaa merkitystä",
+     "items": [
+      {
+       "id": "u5.1",
+       "en": "a present — to present",
+       "lv": "lahja — esitellä, ojentaa",
+       "ipa": "e PREznt — tu priZENT"
+      },
+      {
+       "id": "u5.2",
+       "en": "a record — to record",
+       "lv": "ennätys; tallenne — tallentaa",
+       "ipa": "e REkood — tu riKOOD"
+      },
+      {
+       "id": "u5.3",
+       "en": "thirteen — thirty",
+       "lv": "kolmetoista — kolmekymmentä",
+       "ipa": "thööTIIN — THÖÖti"
+      },
+      {
+       "id": "u5.4",
+       "lv": "Englannissa painoa ei merkitä kirjoitukseen, ja säännöillä on poikkeuksia. Opettele paino yhdessä sanan kanssa."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gbusa",
+   "title": "Iso-Britannia ja Yhdysvallat",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "z.0",
+       "lv": "Tärkeimmät erot brittiläisen ja amerikkalaisen ääntämisen välillä. Molemmat ovat oikein, mutta valitse toinen."
+      },
+      {
+       "id": "z.1",
+       "en": "door",
+       "lv": "ovi: Isossa-Britanniassa (doo), Yhdysvalloissa (door)"
+      },
+      {
+       "id": "z.2",
+       "en": "not",
+       "lv": "ei: Isossa-Britanniassa (not), Yhdysvalloissa (naat)"
+      },
+      {
+       "id": "z.3",
+       "en": "ask",
+       "lv": "kysyä: Isossa-Britanniassa (aask), Yhdysvalloissa (äsk)"
+      },
+      {
+       "id": "z.4",
+       "en": "new",
+       "lv": "uusi: Isossa-Britanniassa (njuu), Yhdysvalloissa (nuu)"
+      },
+      {
+       "id": "z.5",
+       "en": "water",
+       "lv": "vesi: Isossa-Britanniassa (WOOta), Yhdysvalloissa (WOOder)"
+      },
+      {
+       "id": "z.6",
+       "en": "tomato",
+       "lv": "tomaatti: Isossa-Britanniassa (teMAAtou), Yhdysvalloissa (teMEIdou)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "lekcijas",
+   "title": "Oppituntien 1 ja 2 ääntämishuomautukset",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "l.1",
+       "lv": "*come* (kam): kirjain o ääntyy tässä lyhyenä a:na, lopun e:tä ei äännetä."
+      },
+      {
+       "id": "l.2",
+       "lv": "*go* (gou), mutta *do* (duu): yksi kirjain, kaksi äännettä."
+      },
+      {
+       "id": "l.3",
+       "lv": "*goes* (gouz), mutta *does* (daz)."
+      },
+      {
+       "id": "l.4",
+       "lv": "*work* (wöök): or ääntyy w:n jälkeen usein pitkänä öö:nä."
+      },
+      {
+       "id": "l.5",
+       "lv": "*ask* (aask) ja *answer* (AANsa): pitkä aa. Kirjainta w ei äännetä sanassa *answer*."
+      },
+      {
+       "id": "l.6",
+       "lv": "*draw* (droo): aw ääntyy pitkänä oo:na."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kopsavilkums",
+   "title": "Yhteenveto",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s.1",
+       "lv": "Vokaalin pituus ja äänne muuttavat merkitystä: *ship* — *sheep*, *man* — *men*."
+      },
+      {
+       "id": "s.2",
+       "lv": "Painoton vokaali äännetään lyhyesti ja epäselvästi: *about*, *teacher*."
+      },
+      {
+       "id": "s.3",
+       "lv": "Mykkä e lopussa muuttaa edellistä vokaalia: *hat* — *hate*."
+      },
+      {
+       "id": "s.4",
+       "lv": "Substantiiveissa paino on useimmiten alussa, verbeissä usein toisella tavulla."
+      },
+      {
+       "id": "s.5",
+       "lv": "Isossa-Britanniassa r:ää ei äännetä vokaalin jälkeen, ellei toinen vokaali seuraa: *car* (kaa), *door* (doo)."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

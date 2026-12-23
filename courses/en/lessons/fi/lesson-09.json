@@ -1,0 +1,620 @@
+{
+ "id": "lesson9",
+ "title": "Oppitunti 9",
+ "subtitle": "Useita esineitä, this / that, yksikkö ja monikko",
+ "intro": "Yhdeksäs oppitunti: substantiivien monikko, osoittavat pronominit this, that, these ja those, harjoituksia ja kääntämistä.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogit / lauseet",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "There are several exercise books here.",
+       "lv": "Tässä on useita vihkoja."
+      },
+      {
+       "id": "d.2",
+       "en": "There are several pencils over there.",
+       "lv": "Tuolla on useita lyijykyniä."
+      },
+      {
+       "id": "d.3",
+       "en": "I take an exercise book.",
+       "lv": "Minä otan vihon."
+      },
+      {
+       "id": "d.4",
+       "en": "I open the exercise book.",
+       "lv": "Minä avaan vihon."
+      },
+      {
+       "id": "d.5",
+       "en": "I also take a pencil.",
+       "lv": "Minä otan myös lyijykynän."
+      },
+      {
+       "id": "d.6",
+       "en": "I sharpen the pencil.",
+       "lv": "Minä teroitan lyijykynän."
+      },
+      {
+       "id": "d.7",
+       "en": "I sit down and write slowly.",
+       "lv": "Minä istuudun ja kirjoitan hitaasti."
+      },
+      {
+       "id": "d.8",
+       "en": "I write fast.",
+       "lv": "Minä kirjoitan nopeasti."
+      },
+      {
+       "id": "d.9",
+       "en": "I am no longer writing.",
+       "lv": "Minä en enää kirjoita."
+      },
+      {
+       "id": "d.10",
+       "en": "I close the exercise book.",
+       "lv": "Minä suljen vihon."
+      },
+      {
+       "id": "d.11",
+       "en": "I put down the pencil.",
+       "lv": "Minä panen lyijykynän pois."
+      },
+      {
+       "id": "d.12",
+       "en": "I am sitting calmly.",
+       "lv": "Minä istun rauhallisesti."
+      },
+      {
+       "id": "d.13",
+       "en": "This letter is long.",
+       "lv": "Tämä kirje on pitkä."
+      },
+      {
+       "id": "d.14",
+       "en": "This book is thick.",
+       "lv": "Tämä kirja on paksu."
+      },
+      {
+       "id": "d.15",
+       "en": "This bowl is clean.",
+       "lv": "Tämä kulho on puhdas."
+      },
+      {
+       "id": "d.16",
+       "en": "These letters are long.",
+       "lv": "Nämä kirjeet ovat pitkiä."
+      },
+      {
+       "id": "d.17",
+       "en": "That letter is short.",
+       "lv": "Tuo kirje on lyhyt."
+      },
+      {
+       "id": "d.18",
+       "en": "That book is thin.",
+       "lv": "Tuo kirja on ohut."
+      },
+      {
+       "id": "d.19",
+       "en": "That bowl is dirty.",
+       "lv": "Tuo kulho on likainen."
+      },
+      {
+       "id": "d.20",
+       "en": "Those letters are short.",
+       "lv": "Nuo kirjeet ovat lyhyitä."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Sanasto",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "several",
+       "lv": "useat, useita",
+       "ipa": "SEVrel"
+      },
+      {
+       "id": "v.2",
+       "en": "also",
+       "lv": "myös",
+       "ipa": "OOLsou"
+      },
+      {
+       "id": "v.3",
+       "en": "slowly",
+       "lv": "hitaasti",
+       "ipa": "SLOUli"
+      },
+      {
+       "id": "v.4",
+       "en": "fast",
+       "lv": "nopeasti",
+       "ipa": "faast"
+      },
+      {
+       "id": "v.5",
+       "en": "more",
+       "lv": "enemmän",
+       "ipa": "moo"
+      },
+      {
+       "id": "v.6",
+       "en": "no longer",
+       "lv": "ei enää",
+       "ipa": "nou LONGga"
+      },
+      {
+       "id": "v.7",
+       "en": "close",
+       "lv": "sulkea",
+       "ipa": "klouz"
+      },
+      {
+       "id": "v.8",
+       "en": "I close",
+       "lv": "minä suljen",
+       "ipa": "ai klouz"
+      },
+      {
+       "id": "v.9",
+       "en": "calmly",
+       "lv": "rauhallisesti",
+       "ipa": "KAAMli"
+      },
+      {
+       "id": "v.10",
+       "en": "this",
+       "lv": "tämä",
+       "ipa": "dhis"
+      },
+      {
+       "id": "v.11",
+       "en": "that",
+       "lv": "tuo (kauempana)",
+       "ipa": "dhät"
+      },
+      {
+       "id": "v.11a",
+       "en": "these",
+       "lv": "nämä",
+       "ipa": "dhiiz"
+      },
+      {
+       "id": "v.11b",
+       "en": "those",
+       "lv": "nuo (kauempana)",
+       "ipa": "dhouz"
+      },
+      {
+       "id": "v.12",
+       "en": "the letter",
+       "lv": "kirje",
+       "ipa": "dhe LEta"
+      },
+      {
+       "id": "v.13",
+       "en": "the letters",
+       "lv": "kirjeet",
+       "ipa": "dhe LEtaz"
+      },
+      {
+       "id": "v.14",
+       "en": "long",
+       "lv": "pitkä",
+       "ipa": "long"
+      },
+      {
+       "id": "v.15",
+       "en": "short",
+       "lv": "lyhyt",
+       "ipa": "šoot"
+      },
+      {
+       "id": "v.16",
+       "en": "clean",
+       "lv": "puhdas",
+       "ipa": "kliin"
+      },
+      {
+       "id": "v.17",
+       "en": "dirty",
+       "lv": "likainen",
+       "ipa": "DÖÖti"
+      },
+      {
+       "id": "v.18",
+       "lv": "Kirjainta l ei äännetä sanassa *calmly* (KAAMli)."
+      },
+      {
+       "id": "v.19",
+       "lv": "Kirjain t äännetään sanoissa *letter* (LEta) ja *dirty* (DÖÖti) selvästi, mutta r ei kuulu."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Kielioppi",
+   "groups": [
+    {
+     "title": "Osoittavat pronominit",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "*this* (tämä) osoittaa jotakin, mikä on lähellä, *that* (tuo) jotakin, mikä on kauempana. Sukua ei ole: *this* on sama kaikille substantiiveille. Monikossa sanan *this* tilalla on *these* ja sanan *that* tilalla *those*."
+      },
+      {
+       "id": "g1.2",
+       "en": "this — these",
+       "lv": "tämä — nämä"
+      },
+      {
+       "id": "g1.3",
+       "en": "that — those",
+       "lv": "tuo — nuo"
+      },
+      {
+       "id": "g1.4",
+       "lv": "Kuuntele vokaalin pituutta: *this* (dhis) lausutaan lyhyellä i:llä, *these* (dhiiz) pitkällä ii:llä."
+      }
+     ]
+    },
+    {
+     "title": "Yksikkö",
+     "id": "g-vsk",
+     "items": [
+      {
+       "id": "g2.1",
+       "en": "this pencil",
+       "lv": "tämä lyijykynä"
+      },
+      {
+       "id": "g2.2",
+       "en": "that rubber",
+       "lv": "tuo pyyhekumi"
+      },
+      {
+       "id": "g2.3",
+       "en": "this exercise book",
+       "lv": "tämä vihko"
+      },
+      {
+       "id": "g2.4",
+       "lv": "Verbin jäljessä muoto ei muutu: *I take this pencil.* — Minä otan tämän lyijykynän."
+      }
+     ]
+    },
+    {
+     "title": "Monikko",
+     "id": "g-dsk",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "these pencils",
+       "lv": "nämä lyijykynät"
+      },
+      {
+       "id": "g3.2",
+       "en": "those rubbers",
+       "lv": "nuo pyyhekumit"
+      },
+      {
+       "id": "g3.3",
+       "en": "these exercise books",
+       "lv": "nämä vihot"
+      },
+      {
+       "id": "g3.4",
+       "lv": "Monikossa muuttuvat molemmat sanat ja myös verbi: *This letter is long.* — *These letters are long.*"
+      }
+     ]
+    },
+    {
+     "title": "Artikkelia ei käytetä",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Jos substantiivin edessä on *this*, *that*, *these*, *those*, *many*, *several*, *some* tai lukusana, artikkelia ei tavallisesti käytetä. Sanan *all* jälkeen on usein *the*, jos puhutaan tietyistä asioista."
+      },
+      {
+       "id": "g4.2",
+       "en": "many exercise books, several children, some books",
+       "lv": "monta vihkoa, useita lapsia, muutamia kirjoja"
+      },
+      {
+       "id": "g4.3",
+       "en": "this pupil, that girl, this window, those knives",
+       "lv": "tämä oppilas, tuo tyttö, tämä ikkuna, nuo veitset"
+      },
+      {
+       "id": "g4.4",
+       "en": "all the pencils",
+       "lv": "kaikki lyijykynät"
+      }
+     ]
+    },
+    {
+     "title": "*close* — sulkea",
+     "id": "g-cerrar",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "I close",
+       "lv": "minä suljen"
+      },
+      {
+       "id": "g5.2",
+       "en": "you close",
+       "lv": "sinä suljet"
+      },
+      {
+       "id": "g5.3",
+       "en": "he / she closes",
+       "lv": "hän sulkee"
+      },
+      {
+       "id": "g5.4",
+       "en": "we close",
+       "lv": "me suljemme"
+      },
+      {
+       "id": "g5.5",
+       "en": "you close",
+       "lv": "te suljette"
+      },
+      {
+       "id": "g5.6",
+       "en": "they close",
+       "lv": "he sulkevat"
+      },
+      {
+       "id": "g5.7",
+       "lv": "Muoto *closes* äännetään kahtena tavuna: (KLOUziz)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Harjoitus",
+   "intro": "Muuta lause: 1) hän, 2) me, 3) substantiivi monikossa.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "I take an exercise book. → He takes an exercise book. → We take an exercise book. → I take some exercise books.",
+       "lv": "minä → hän → me → substantiivi monikossa"
+      },
+      {
+       "id": "u.2",
+       "en": "I open the exercise book. → He opens the exercise book. → We open the exercise book. → I open the exercise books.",
+       "lv": "minä → hän → me → substantiivi monikossa"
+      },
+      {
+       "id": "u.3",
+       "en": "I also take a pencil. → He also takes a pencil. → We also take a pencil. → I also take some pencils.",
+       "lv": "minä → hän → me → substantiivi monikossa"
+      },
+      {
+       "id": "u.4",
+       "en": "I sharpen the pencil. → He sharpens the pencil. → We sharpen the pencil. → I sharpen the pencils.",
+       "lv": "minä → hän → me → substantiivi monikossa"
+      },
+      {
+       "id": "u.5",
+       "en": "I sit down and write slowly. → He sits down and writes slowly. → We sit down and write slowly.",
+       "lv": "minä → hän → me (lauseessa ei ole substantiivia tekijänä)"
+      },
+      {
+       "id": "u.6",
+       "en": "I write fast. → He writes fast. → We write fast.",
+       "lv": "minä → hän → me (lauseessa ei ole substantiivia tekijänä)"
+      },
+      {
+       "id": "u.7",
+       "en": "I close the exercise book. → He closes the exercise book. → We close the exercise book. → I close the exercise books.",
+       "lv": "minä → hän → me → substantiivi monikossa"
+      },
+      {
+       "id": "u.8",
+       "en": "I put down the pencil. → He puts down the pencil. → We put down the pencil. → I put down the pencils.",
+       "lv": "minä → hän → me → substantiivi monikossa"
+      },
+      {
+       "id": "u.9",
+       "en": "I am sitting calmly. → He is sitting calmly. → We are sitting calmly.",
+       "lv": "minä → hän → me (lauseessa ei ole substantiivia tekijänä)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Käännä",
+   "intro": "Sano englanniksi. Vastaus näkyy sen jälkeen kortissa.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Tyttö istuutuu ja kirjoittaa kirjeen.",
+       "en": "The girl sits down and writes a letter.",
+       "also": [
+        "The girl is sitting down and writing a letter."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Onko kirje lyhyt?",
+       "en": "Is the letter short?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Ei, kirje ei ole lyhyt, se on pitkä.",
+       "en": "No, the letter is not short; it is long.",
+       "also": [
+        "No, the letter isn't short; it's long."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Mitä te teette?",
+       "en": "What are you doing?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Me istumme ja luemme.",
+       "en": "We are sitting and reading.",
+       "also": [
+        "We're sitting and reading."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Paul, istuudu ja lue!",
+       "en": "Paul, sit down and read!"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Herra opettaja, istuutukaa ja lukekaa!",
+       "en": "Sir, sit down and read!"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Miten lapset kirjoittavat?",
+       "en": "How do the children write?",
+       "also": [
+        "How are the children writing?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Kirjoittavatko he nopeasti vai hitaasti?",
+       "en": "Do they write fast or slowly?",
+       "also": [
+        "Do they write quickly or slowly?",
+        "Are they writing fast or slowly?",
+        "Are they writing quickly or slowly?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "He kirjoittavat hyvin hitaasti.",
+       "en": "They write very slowly.",
+       "also": [
+        "They are writing very slowly.",
+        "They're writing very slowly."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Millainen tämä lautanen on?",
+       "en": "What is this plate like?",
+       "also": [
+        "What's this plate like?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Tämä lautanen ei ole puhdas, se on likainen.",
+       "en": "This plate is not clean; it is dirty.",
+       "also": [
+        "This plate isn't clean; it's dirty."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Ovatko kirjeet pitkiä vai lyhyitä?",
+       "en": "Are the letters long or short?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Anna, teroita tämä lyijykynä!",
+       "en": "Anna, sharpen this pencil!"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Herra opettaja, olkaa hyvä ja teroittakaa tämä lyijykynä!",
+       "en": "Sir, please sharpen this pencil!",
+       "also": [
+        "Sir, sharpen this pencil, please!"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Pane tuo lyijykynä pois!",
+       "en": "Put down that pencil!",
+       "also": [
+        "Put that pencil down!"
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Sulje ikkuna!",
+       "en": "Close the window!",
+       "also": [
+        "Shut the window!"
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Mitä tyttö lopulta tekee?",
+       "en": "What does the girl finally do?",
+       "also": [
+        "What is the girl finally doing?",
+        "What's the girl finally doing?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Hän sulkee ikkunan ja menee ulos.",
+       "en": "She closes the window and goes out.",
+       "also": [
+        "She closes the window and goes outside.",
+        "She shuts the window and goes out.",
+        "She is closing the window and going out.",
+        "She's closing the window and going out."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

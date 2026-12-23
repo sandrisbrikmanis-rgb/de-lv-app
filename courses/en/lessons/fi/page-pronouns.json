@@ -1,0 +1,393 @@
+{
+ "id": "pagePronouns",
+ "title": "Pronominit",
+ "subtitle": "I, you, he …; me, you, him …; my, your, his …",
+ "intro": "Pronominien muodot: kuka? (subjekti), kenet? ja kenelle? (objekti), muoto preposition jälkeen ja omistaminen.",
+ "sections": [
+  {
+   "key": "kas",
+   "title": "Kuka? — subjekti",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.1",
+       "en": "I",
+       "lv": "minä",
+       "ipa": "ai"
+      },
+      {
+       "id": "n.2",
+       "en": "you",
+       "lv": "sinä",
+       "ipa": "juu"
+      },
+      {
+       "id": "n.3",
+       "en": "he",
+       "lv": "hän (mies)",
+       "ipa": "hii"
+      },
+      {
+       "id": "n.4",
+       "en": "she",
+       "lv": "hän (nainen)",
+       "ipa": "šii"
+      },
+      {
+       "id": "n.5",
+       "en": "it",
+       "lv": "se (esine, eläin)",
+       "ipa": "it"
+      },
+      {
+       "id": "n.6",
+       "en": "we",
+       "lv": "me",
+       "ipa": "wii"
+      },
+      {
+       "id": "n.7",
+       "en": "you",
+       "lv": "te; Te (kohteliaasti)",
+       "ipa": "juu"
+      },
+      {
+       "id": "n.8",
+       "en": "they",
+       "lv": "he; ne",
+       "ipa": "dhei"
+      },
+      {
+       "id": "n.9",
+       "lv": "*you* tarkoittaa ”sinä”, ”te” ja myös kohteliasta ”Te”. Merkitys selviää tilanteesta."
+      },
+      {
+       "id": "n.10",
+       "lv": "*they* sanotaan miehistä, naisista ja esineistä. Miehille ja naisille ei ole eri sanaa, kuten ei suomen sanassa ”he”."
+      },
+      {
+       "id": "n.11",
+       "lv": "Esineistä sanotaan *it*, ei *he* tai *she*: *The table is low. It is brown.* — Pöytä on matala. Se on ruskea."
+      },
+      {
+       "id": "n.12",
+       "lv": "*I* kirjoitetaan aina isolla kirjaimella, mutta *you* lauseen keskellä pienellä, myös kohteliaassa puhuttelussa."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ko",
+   "title": "Kenet? Minkä? — suora objekti",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.1",
+       "en": "me",
+       "lv": "minut, minua",
+       "ipa": "mii"
+      },
+      {
+       "id": "a.2",
+       "en": "you",
+       "lv": "sinut, sinua",
+       "ipa": "juu"
+      },
+      {
+       "id": "a.3",
+       "en": "him",
+       "lv": "hänet, häntä (mies)",
+       "ipa": "him"
+      },
+      {
+       "id": "a.4",
+       "en": "her",
+       "lv": "hänet, häntä (nainen)",
+       "ipa": "höö"
+      },
+      {
+       "id": "a.5",
+       "en": "it",
+       "lv": "sen, se, sitä (esine, eläin)",
+       "ipa": "it"
+      },
+      {
+       "id": "a.6",
+       "en": "us",
+       "lv": "meidät, meitä",
+       "ipa": "as"
+      },
+      {
+       "id": "a.7",
+       "en": "you",
+       "lv": "te; Te (kohteliaasti)",
+       "ipa": "juu"
+      },
+      {
+       "id": "a.8",
+       "en": "them",
+       "lv": "heidät, heitä; ne, niitä",
+       "ipa": "dhem"
+      },
+      {
+       "id": "a.9",
+       "lv": "*you* ja *it* eivät muutu: ne ovat samat, kun kysytään ”kuka?” ja kun kysytään ”kenet?”."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kam",
+   "title": "Kenelle? — epäsuora objekti",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.0",
+       "lv": "Englannissa muodot kysymyksiin ”kenet?” ja ”kenelle?” ovat samat. *me* tarkoittaa sekä ”minut” että ”minulle”."
+      },
+      {
+       "id": "d.1",
+       "en": "me",
+       "lv": "minulle"
+      },
+      {
+       "id": "d.2",
+       "en": "you",
+       "lv": "sinulle"
+      },
+      {
+       "id": "d.3",
+       "en": "him",
+       "lv": "hänelle (mies)"
+      },
+      {
+       "id": "d.4",
+       "en": "her",
+       "lv": "hänelle (nainen)"
+      },
+      {
+       "id": "d.5",
+       "en": "it",
+       "lv": "sille (esine, eläin)"
+      },
+      {
+       "id": "d.6",
+       "en": "us",
+       "lv": "meille"
+      },
+      {
+       "id": "d.7",
+       "en": "you",
+       "lv": "teille; Teille (kohteliaasti)"
+      },
+      {
+       "id": "d.8",
+       "en": "them",
+       "lv": "heille; niille"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "priev",
+   "title": "Preposition jälkeen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Preposition (*for*, *with*, *to*, *from* …) jälkeen käytetään samoja muotoja: *me*, *him*, *her*, *us*, *them*."
+      },
+      {
+       "id": "p.1",
+       "en": "for me",
+       "lv": "minulle"
+      },
+      {
+       "id": "p.2",
+       "en": "for you",
+       "lv": "sinulle, teille, Teille"
+      },
+      {
+       "id": "p.3",
+       "en": "for him, for her",
+       "lv": "hänelle"
+      },
+      {
+       "id": "p.4",
+       "en": "for us",
+       "lv": "meille"
+      },
+      {
+       "id": "p.5",
+       "en": "for them",
+       "lv": "heille"
+      },
+      {
+       "id": "p.6",
+       "en": "with me, with you",
+       "lv": "minun kanssani, sinun kanssasi (oppitunti 17)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "mans",
+   "title": "Kenen? — omistaminen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "m.0",
+       "lv": "Nämä sanat ovat substantiivin edessä eivätkä muutu: *my book* — minun kirjani, *my books* — minun kirjani (monikko). Artikkelia ei silloin käytetä."
+      },
+      {
+       "id": "m.1",
+       "en": "my",
+       "lv": "minun",
+       "ipa": "mai"
+      },
+      {
+       "id": "m.2",
+       "en": "your",
+       "lv": "sinun; teidän; Teidän",
+       "ipa": "joo"
+      },
+      {
+       "id": "m.3",
+       "en": "his",
+       "lv": "hänen (miehen)",
+       "ipa": "hiz"
+      },
+      {
+       "id": "m.4",
+       "en": "her",
+       "lv": "hänen (naisen)",
+       "ipa": "höö"
+      },
+      {
+       "id": "m.5",
+       "en": "its",
+       "lv": "sen (esineen, eläimen)",
+       "ipa": "its"
+      },
+      {
+       "id": "m.6",
+       "en": "our",
+       "lv": "meidän",
+       "ipa": "aua"
+      },
+      {
+       "id": "m.7",
+       "en": "their",
+       "lv": "heidän",
+       "ipa": "dheä"
+      },
+      {
+       "id": "m.8",
+       "lv": "*her* vastaa kolmea merkitystä: ”hänet” tai ”häntä”, ”hänelle” ja ”hänen”. *I see her.* — Minä näen hänet. *I am helping her.* — Minä autan häntä. *her book* — hänen kirjansa"
+      },
+      {
+       "id": "m.9",
+       "lv": "Älä sekoita: *its* — sen; *it's* = *it is* — se on."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izvele",
+   "title": "Miten muoto valitaan?",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.1",
+       "en": "I, he, she, we, they",
+       "lv": "kuka tekee? — subjekti, verbin edessä"
+      },
+      {
+       "id": "k.2",
+       "en": "me, him, her, us, them",
+       "lv": "kenet? kenelle? — objekti, verbin tai preposition jäljessä"
+      },
+      {
+       "id": "k.3",
+       "en": "my, his, her, our, their",
+       "lv": "kenen? — omistaminen, substantiivin edessä"
+      },
+      {
+       "id": "k.4",
+       "lv": "Subjektia ei englannissa saa jättää pois (paitsi käskyssä: *Come!*): *I am singing.* — Minä laulan."
+      },
+      {
+       "id": "k.5",
+       "lv": "Objekti on verbin jäljessä, ei sen edessä: *I see you.* — Minä näen sinut."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "piemeri",
+   "title": "Esimerkit",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e.1",
+       "en": "I see you.",
+       "lv": "Näen sinut."
+      },
+      {
+       "id": "e.2",
+       "en": "I see him.",
+       "lv": "Näen hänet (miehen)."
+      },
+      {
+       "id": "e.3",
+       "en": "I see her.",
+       "lv": "Näen hänet (naisen)."
+      },
+      {
+       "id": "e.4",
+       "en": "I am helping you.",
+       "lv": "Autan sinua."
+      },
+      {
+       "id": "e.5",
+       "en": "I am giving him a book.",
+       "lv": "Annan hänelle kirjan."
+      },
+      {
+       "id": "e.6",
+       "en": "We thank you.",
+       "lv": "Kiitämme teitä."
+      },
+      {
+       "id": "e.7",
+       "en": "I like soup.",
+       "lv": "Keitto maistuu minulle."
+      },
+      {
+       "id": "e.9",
+       "en": "We like you.",
+       "lv": "Pidämme teistä."
+      },
+      {
+       "id": "e.8",
+       "lv": "Ole tarkka verbin *like* kanssa: suomessa voi sanoa ”se maistuu minulle”, mutta englannissa subjekti on *I*, ei *me*."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

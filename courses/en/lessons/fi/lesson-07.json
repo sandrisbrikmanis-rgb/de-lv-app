@@ -1,0 +1,479 @@
+{
+ "id": "lesson7",
+ "title": "Oppitunti 7",
+ "subtitle": "Imperatiivi, kohtelias puhuttelu ja monikko",
+ "intro": "Seitsemäs oppitunti: imperatiivi, kohtelias puhuttelu ja monikko.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogit / lauseet",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Jack, sing a song! What are you doing? I am singing a song.",
+       "lv": "Jack, laula laulu! Mitä sinä teet? Minä laulan laulua."
+      },
+      {
+       "id": "d.2",
+       "en": "Jack and Helen, sing a song! What are you doing? We are singing a song.",
+       "lv": "Jack ja Helen, laulakaa laulu! Mitä te teette? Me laulamme laulua."
+      },
+      {
+       "id": "d.3",
+       "en": "Mrs Miller, please sing a song! What are you doing? I am singing a song.",
+       "lv": "Rouva Miller, olkaa hyvä ja laulakaa laulu! Mitä Te teette? Minä laulan laulua."
+      },
+      {
+       "id": "d.4",
+       "en": "Jack, count the plates! What is Jack doing? He is counting the plates.",
+       "lv": "Jack, laske lautaset! Mitä Jack tekee? Hän laskee lautasia."
+      },
+      {
+       "id": "d.5",
+       "en": "Jack and Helen, count the plates! What are Jack and Helen doing? They are counting the plates.",
+       "lv": "Jack ja Helen, laskekaa lautaset! Mitä Jack ja Helen tekevät? He laskevat lautasia."
+      },
+      {
+       "id": "d.6",
+       "en": "Mrs Miller, please count the plates!",
+       "lv": "Rouva Miller, olkaa hyvä ja laskekaa lautaset!"
+      },
+      {
+       "id": "d.7",
+       "en": "Jack, open the window! What is Jack doing? He is opening the window.",
+       "lv": "Jack, avaa ikkuna! Mitä Jack tekee? Hän avaa ikkunaa."
+      },
+      {
+       "id": "d.8",
+       "en": "Jack and Helen, open the windows! What are Jack and Helen doing? They are opening the windows.",
+       "lv": "Jack ja Helen, avatkaa ikkunat! Mitä Jack ja Helen tekevät? He avaavat ikkunoita."
+      },
+      {
+       "id": "d.9",
+       "en": "Mrs Miller, please open all the windows!",
+       "lv": "Rouva Miller, olkaa hyvä ja avatkaa kaikki ikkunat!"
+      },
+      {
+       "id": "d.10",
+       "en": "Mrs Miller is opening all the windows.",
+       "lv": "Rouva Miller avaa kaikki ikkunat."
+      },
+      {
+       "id": "d.0",
+       "lv": "Kun jotakin näytetään tai nimetään, englanniksi sanotaan yhdestä esineestä *This is …*, useista *These are …*. Suomeksi sanotaan ”tämä on” ja ”nämä ovat”."
+      },
+      {
+       "id": "d.11",
+       "en": "This is the mirror. These are the mirrors.",
+       "lv": "Tämä on peili. Nämä ovat peilejä."
+      },
+      {
+       "id": "d.12",
+       "en": "This is the cloth. These are the cloths.",
+       "lv": "Tämä on rätti. Nämä ovat rättejä."
+      },
+      {
+       "id": "d.13",
+       "en": "This is the spade. These are the spades.",
+       "lv": "Tämä on lapio. Nämä ovat lapioita."
+      },
+      {
+       "id": "d.14",
+       "en": "This is the broom. These are the brooms.",
+       "lv": "Tämä on luuta. Nämä ovat luutia."
+      },
+      {
+       "id": "d.15",
+       "en": "This is the dustpan. These are the dustpans.",
+       "lv": "Tämä on rikkalapio. Nämä ovat rikkalapioita."
+      },
+      {
+       "id": "d.16",
+       "en": "This is the bowl. These are the bowls.",
+       "lv": "Tämä on kulho. Nämä ovat kulhoja."
+      },
+      {
+       "id": "d.17",
+       "en": "This is the room. These are the rooms.",
+       "lv": "Tämä on huone. Nämä ovat huoneita."
+      },
+      {
+       "id": "d.18",
+       "en": "This is the bank. These are the banks.",
+       "lv": "Tämä on joenranta. Nämä ovat joenrantoja."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Sanasto",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "sing",
+       "lv": "laulaa",
+       "ipa": "sing"
+      },
+      {
+       "id": "v.2",
+       "en": "sing!",
+       "lv": "laula!",
+       "ipa": "sing"
+      },
+      {
+       "id": "v.3",
+       "en": "sing!",
+       "lv": "laulakaa! (monelle)",
+       "ipa": "sing"
+      },
+      {
+       "id": "v.4",
+       "en": "please sing!",
+       "lv": "olkaa hyvä ja laulakaa! (kohteliaasti)",
+       "ipa": "pliiz sing"
+      },
+      {
+       "id": "v.5",
+       "en": "the song",
+       "lv": "laulu",
+       "ipa": "dhe song"
+      },
+      {
+       "id": "v.6",
+       "en": "you",
+       "lv": "Te (kohteliaasti)",
+       "ipa": "juu"
+      },
+      {
+       "id": "v.7",
+       "en": "count",
+       "lv": "laskea (lukumäärä)",
+       "ipa": "kaunt"
+      },
+      {
+       "id": "v.8",
+       "en": "Mrs Miller",
+       "lv": "rouva Miller",
+       "ipa": "MIsiz MIla"
+      },
+      {
+       "id": "v.9",
+       "en": "open",
+       "lv": "avata",
+       "ipa": "OUpen"
+      },
+      {
+       "id": "v.10",
+       "en": "the window",
+       "lv": "ikkuna",
+       "ipa": "dhe WINdou"
+      },
+      {
+       "id": "v.11",
+       "en": "all",
+       "lv": "kaikki",
+       "ipa": "ool"
+      },
+      {
+       "id": "v.12",
+       "en": "the mirror",
+       "lv": "peili",
+       "ipa": "dhe MIra"
+      },
+      {
+       "id": "v.13",
+       "en": "the cloth",
+       "lv": "rätti",
+       "ipa": "dhe kloth"
+      },
+      {
+       "id": "v.14",
+       "en": "the spade",
+       "lv": "lapio (kaivamiseen)",
+       "ipa": "dhe speid"
+      },
+      {
+       "id": "v.15",
+       "en": "the broom",
+       "lv": "luuta",
+       "ipa": "dhe bruum"
+      },
+      {
+       "id": "v.16",
+       "en": "the dustpan",
+       "lv": "rikkalapio",
+       "ipa": "dhe DASTpän"
+      },
+      {
+       "id": "v.17",
+       "en": "the bowl",
+       "lv": "kulho",
+       "ipa": "dhe boul"
+      },
+      {
+       "id": "v.18",
+       "en": "the room",
+       "lv": "huone",
+       "ipa": "dhe ruum"
+      },
+      {
+       "id": "v.19",
+       "en": "the bank",
+       "lv": "ranta (joen); sama sana tarkoittaa myös pankkia",
+       "ipa": "dhe bänk"
+      },
+      {
+       "id": "v.20",
+       "en": "please",
+       "lv": "ole hyvä, olkaa hyvä (pyydettäessä)",
+       "ipa": "pliiz"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Ääntäminen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Kaksi o-kirjainta sanoissa *broom* (bruum) ja *room* (ruum) äännetään pitkänä uu:na."
+      },
+      {
+       "id": "i.2",
+       "lv": "Kirjaimet ow äännetään sanoissa *window* (WINdou) ja *bowl* (boul) ou. Sanassa *now* (nau) ne ääntyvät au."
+      },
+      {
+       "id": "i.3",
+       "lv": "Painoton er ja or pidemmän sanan lopussa äännetään lyhyenä a:na, eikä r kuulu: *Miller* (MIla), *mirror* (MIra)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Kielioppi",
+   "groups": [
+    {
+     "title": "1. Käsky yhdelle ihmiselle",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Käsky eli imperatiivi on englannissa verbin perusmuoto. Päätettä ei ole, eikä sanaa *you* sanota."
+      },
+      {
+       "id": "g1.2",
+       "en": "sing!, count!, open!, answer!",
+       "lv": "laula!, laske!, avaa!, vastaa!"
+      },
+      {
+       "id": "g1.3",
+       "lv": "Poikkeuksia ei juuri ole: myös verbeillä, jotka muuttuvat preesensissä, imperatiivi on perusmuoto (*he goes*, mutta *Go!*)."
+      },
+      {
+       "id": "g1.4",
+       "en": "come!, go!, do!, go out!",
+       "lv": "tule!, mene!, tee!, mene ulos!"
+      }
+     ]
+    },
+    {
+     "title": "2. Käsky monelle ihmiselle",
+     "id": "g-vos",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Käsky monelle ihmiselle on täsmälleen samanlainen. Puhuttelusta selviää, kenelle se sanotaan: *Jack, sing!* — Jack, laula! *Jack and Helen, sing!* — Jack ja Helen, laulakaa!"
+      },
+      {
+       "id": "g2.2",
+       "en": "sing!, count!, open!, answer!, come!, go!",
+       "lv": "laulakaa!, laskekaa!, avatkaa!, vastatkaa!, tulkaa!, menkää!"
+      }
+     ]
+    },
+    {
+     "title": "3. Kohtelias käsky",
+     "id": "g-usted",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Erityistä kohteliasta muotoa ei ole. Kun pyydetään kohteliaasti, lisätään *please* — ole hyvä, olkaa hyvä. Lauseen alussa sen jälkeen ei tule pilkkua, mutta lopussa pilkku on ennen sanaa *please*."
+      },
+      {
+       "id": "g3.2",
+       "en": "Please sing! Sing, please!",
+       "lv": "Olkaa hyvä ja laulakaa!"
+      },
+      {
+       "id": "g3.3",
+       "en": "Please open the window! Open the window, please!",
+       "lv": "Olkaa hyvä ja avatkaa ikkuna!"
+      },
+      {
+       "id": "g3.4",
+       "lv": "Puhuttelussa *Mrs* ja sukunimi tarkoittaa ”rouva”, *Mr* ja sukunimi ”herra”: *Mrs Miller* — rouva Miller, *Mr Miller* — herra Miller. Niiden edessä ei ole artikkelia."
+      }
+     ]
+    },
+    {
+     "title": "4. Kielteinen käsky: *don't*",
+     "id": "g-dont",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Jos jotakin ei saa tai ei pidä tehdä, verbin eteen tulee *don't*. Täysi muoto on *do not*."
+      },
+      {
+       "id": "g4.2",
+       "en": "Don't sing! Don't open the window!",
+       "lv": "Älä laula! Älä avaa ikkunaa!"
+      },
+      {
+       "id": "g4.3",
+       "en": "Please don't go!",
+       "lv": "Ole hyvä ja älä mene! Olkaa hyvä ja älkää menkö!"
+      }
+     ]
+    },
+    {
+     "title": "5. *count* — laskea",
+     "id": "g-contar",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "I count",
+       "lv": "minä lasken"
+      },
+      {
+       "id": "g5.2",
+       "en": "you count",
+       "lv": "sinä lasket"
+      },
+      {
+       "id": "g5.3",
+       "en": "he / she counts",
+       "lv": "hän laskee"
+      },
+      {
+       "id": "g5.4",
+       "en": "we count",
+       "lv": "me laskemme"
+      },
+      {
+       "id": "g5.5",
+       "en": "you count",
+       "lv": "te laskette"
+      },
+      {
+       "id": "g5.6",
+       "en": "they count",
+       "lv": "he laskevat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Harjoitus",
+   "intro": "Sano kolme käskyä: tavallinen, kielteinen ja kohtelias.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "ask: Ask! / Don't ask! / Please ask!",
+       "lv": "kysyä — kysy! / älä kysy! / olkaa hyvä ja kysykää!"
+      },
+      {
+       "id": "u.2",
+       "en": "answer: Answer! / Don't answer! / Please answer!",
+       "lv": "vastata — vastaa! / älä vastaa! / olkaa hyvä ja vastatkaa!"
+      },
+      {
+       "id": "u.3",
+       "en": "praise: Praise him! / Don't praise him! / Please praise him!",
+       "lv": "kehua — kehu häntä! / älä kehu häntä! / olkaa hyvä ja kehukaa häntä!"
+      },
+      {
+       "id": "u.4",
+       "en": "love: Love him! / Don't love him! / Please love him!",
+       "lv": "rakastaa — rakasta häntä! / älä rakasta häntä! / olkaa hyvä ja rakastakaa häntä!"
+      },
+      {
+       "id": "u.5",
+       "en": "count: Count! / Don't count! / Please count!",
+       "lv": "laskea (lukumäärä) — laske! / älä laske! / olkaa hyvä ja laskekaa!"
+      },
+      {
+       "id": "u.6",
+       "en": "show: Show it! / Don't show it! / Please show it!",
+       "lv": "näyttää — näytä se! / älä näytä sitä! / olkaa hyvä ja näyttäkää se!"
+      },
+      {
+       "id": "u.7",
+       "en": "draw: Draw! / Don't draw! / Please draw!",
+       "lv": "piirtää — piirrä! / älä piirrä! / olkaa hyvä ja piirtäkää!"
+      },
+      {
+       "id": "u.8",
+       "en": "do sums: Do sums! / Don't do sums! / Please do sums!",
+       "lv": "laskea laskuja — laske laskuja! / älä laske laskuja! / olkaa hyvä ja laskekaa laskuja!"
+      },
+      {
+       "id": "u.9",
+       "en": "work: Work! / Don't work! / Please work!",
+       "lv": "tehdä työtä — tee työtä! / älä tee työtä! / olkaa hyvä ja tehkää työtä!"
+      },
+      {
+       "id": "u.10",
+       "en": "come: Come! / Don't come! / Please come!",
+       "lv": "tulla — tule! / älä tule! / olkaa hyvä ja tulkaa!"
+      },
+      {
+       "id": "u.11",
+       "en": "go: Go! / Don't go! / Please go!",
+       "lv": "mennä — mene! / älä mene! / olkaa hyvä ja menkää!"
+      },
+      {
+       "id": "u.12",
+       "en": "stand: Stand! / Don't stand! / Please stand!",
+       "lv": "seistä — seiso! / älä seiso! / olkaa hyvä ja seisokaa!"
+      },
+      {
+       "id": "u.13",
+       "en": "open: Open it! / Don't open it! / Please open it!",
+       "lv": "avata — avaa se! / älä avaa sitä! / olkaa hyvä ja avatkaa se!"
+      },
+      {
+       "id": "u.14",
+       "en": "sing: Sing! / Don't sing! / Please sing!",
+       "lv": "laulaa — laula! / älä laula! / olkaa hyvä ja laulakaa!"
+      },
+      {
+       "id": "u.15",
+       "en": "do: Do it! / Don't do it! / Please do it!",
+       "lv": "tehdä — tee se! / älä tee sitä! / olkaa hyvä ja tehkää se!"
+      },
+      {
+       "id": "u.16",
+       "en": "take: Take it! / Don't take it! / Please take it!",
+       "lv": "ottaa — ota se! / älä ota sitä! / olkaa hyvä ja ottakaa se!"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

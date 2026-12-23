@@ -1,0 +1,780 @@
+{
+ "id": "lesson10",
+ "title": "Oppitunti 10",
+ "subtitle": "be, can, terveys, ikä ja ammatit",
+ "intro": "Kymmenes oppitunti: be, can, imperatiivimuodot, terveys, ikä ja ammatit.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogit / lauseet",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I am healthy.",
+       "lv": "Minä olen terve."
+      },
+      {
+       "id": "d.2",
+       "en": "You are healthy.",
+       "lv": "Sinä olet terve."
+      },
+      {
+       "id": "d.3",
+       "en": "He is healthy.",
+       "lv": "Hän (mies) on terve."
+      },
+      {
+       "id": "d.4",
+       "en": "She is healthy.",
+       "lv": "Hän (nainen) on terve."
+      },
+      {
+       "id": "d.5",
+       "en": "The child is healthy.",
+       "lv": "Lapsi on terve."
+      },
+      {
+       "id": "d.6",
+       "en": "We are healthy.",
+       "lv": "Me olemme terveitä."
+      },
+      {
+       "id": "d.7",
+       "en": "You are healthy.",
+       "lv": "Te olette terveitä."
+      },
+      {
+       "id": "d.8",
+       "en": "They are healthy.",
+       "lv": "He ovat terveitä."
+      },
+      {
+       "id": "d.9",
+       "en": "I can work.",
+       "lv": "Minä voin tehdä työtä."
+      },
+      {
+       "id": "d.10",
+       "en": "You can work.",
+       "lv": "Sinä voit tehdä työtä."
+      },
+      {
+       "id": "d.11",
+       "en": "He can work.",
+       "lv": "Hän (mies) voi tehdä työtä."
+      },
+      {
+       "id": "d.12",
+       "en": "She can work.",
+       "lv": "Hän (nainen) voi tehdä työtä."
+      },
+      {
+       "id": "d.13",
+       "en": "The child can work.",
+       "lv": "Lapsi voi tehdä työtä."
+      },
+      {
+       "id": "d.14",
+       "en": "We can work.",
+       "lv": "Me voimme tehdä työtä."
+      },
+      {
+       "id": "d.15",
+       "en": "You can work.",
+       "lv": "Te voitte tehdä työtä."
+      },
+      {
+       "id": "d.16",
+       "en": "They can work.",
+       "lv": "He voivat tehdä työtä."
+      },
+      {
+       "id": "d.17",
+       "en": "Oscar, stay healthy!",
+       "lv": "Oscar, ole terve!"
+      },
+      {
+       "id": "d.18",
+       "en": "Oscar and Frank, stay healthy!",
+       "lv": "Oscar ja Frank, olkaa terveitä!"
+      },
+      {
+       "id": "d.19",
+       "en": "Mrs Miller, stay healthy!",
+       "lv": "Rouva Miller, olkaa terve!"
+      },
+      {
+       "id": "d.20",
+       "en": "I am a boy.",
+       "lv": "Minä olen poika."
+      },
+      {
+       "id": "d.21",
+       "en": "You are a girl.",
+       "lv": "Sinä olet tyttö."
+      },
+      {
+       "id": "d.22",
+       "en": "He is a pupil.",
+       "lv": "Hän on oppilas (poika)."
+      },
+      {
+       "id": "d.23",
+       "en": "She is a pupil.",
+       "lv": "Hän on oppilas (tyttö)."
+      },
+      {
+       "id": "d.24",
+       "en": "What is the teacher? The teacher is a man.",
+       "lv": "Mikä opettaja on? Opettaja on mies."
+      },
+      {
+       "id": "d.25",
+       "en": "Who is a man? The teacher is a man.",
+       "lv": "Kuka on mies? Opettaja on mies."
+      },
+      {
+       "id": "d.26",
+       "en": "What is the teacher? The teacher is a woman.",
+       "lv": "Mikä naisopettaja on? Naisopettaja on nainen."
+      },
+      {
+       "id": "d.27",
+       "en": "Who is a woman? The teacher is a woman.",
+       "lv": "Kuka on nainen? Naisopettaja on nainen."
+      },
+      {
+       "id": "d.28",
+       "en": "Who is healthy? I am healthy. We are healthy.",
+       "lv": "Kuka on terve? Minä olen terve. Me olemme terveitä."
+      },
+      {
+       "id": "d.29",
+       "en": "Is Grandfather healthy? No, Grandfather is ill. He cannot work.",
+       "lv": "Onko isoisä terve? Ei, isoisä on sairas. Hän ei voi tehdä työtä."
+      },
+      {
+       "id": "d.30",
+       "en": "Grandmother is healthy. She can work.",
+       "lv": "Isoäiti on terve. Hän voi tehdä työtä."
+      },
+      {
+       "id": "d.31",
+       "en": "Jack and Frank, are you healthy? Yes, we are healthy. We can study hard.",
+       "lv": "Jack ja Frank, oletteko te terveitä? Kyllä, me olemme terveitä. Me voimme opiskella ahkerasti."
+      },
+      {
+       "id": "d.32",
+       "en": "All the children are healthy. They can study hard.",
+       "lv": "Kaikki lapset ovat terveitä. He voivat opiskella ahkerasti."
+      },
+      {
+       "id": "d.33",
+       "en": "Adam, how old are you? I am ten years old.",
+       "lv": "Adam, kuinka vanha sinä olet? Minä olen kymmenen vuotta vanha."
+      },
+      {
+       "id": "d.34",
+       "en": "How old is Anna? Anna is eight years old.",
+       "lv": "Kuinka vanha Anna on? Anna on kahdeksan vuotta vanha."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Sanasto",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "healthy",
+       "lv": "terve",
+       "ipa": "HELthi"
+      },
+      {
+       "id": "v.2",
+       "en": "I am healthy",
+       "lv": "minä olen terve",
+       "ipa": "ai äm HELthi"
+      },
+      {
+       "id": "v.3",
+       "en": "you are",
+       "lv": "sinä olet",
+       "ipa": "juu aa"
+      },
+      {
+       "id": "v.4",
+       "en": "we are",
+       "lv": "me olemme",
+       "ipa": "wii aa"
+      },
+      {
+       "id": "v.5",
+       "en": "you are",
+       "lv": "te olette",
+       "ipa": "juu aa"
+      },
+      {
+       "id": "v.6",
+       "en": "can",
+       "lv": "voida",
+       "ipa": "kän"
+      },
+      {
+       "id": "v.7",
+       "en": "I can",
+       "lv": "minä voin",
+       "ipa": "ai kän"
+      },
+      {
+       "id": "v.8",
+       "en": "you can",
+       "lv": "sinä voit",
+       "ipa": "juu kän"
+      },
+      {
+       "id": "v.9",
+       "en": "he can",
+       "lv": "hän voi",
+       "ipa": "hii kän"
+      },
+      {
+       "id": "v.10",
+       "en": "we can",
+       "lv": "me voimme",
+       "ipa": "wii kän"
+      },
+      {
+       "id": "v.11",
+       "en": "you can",
+       "lv": "te voitte",
+       "ipa": "juu kän"
+      },
+      {
+       "id": "v.12",
+       "en": "they can",
+       "lv": "he voivat",
+       "ipa": "dhei kän"
+      },
+      {
+       "id": "v.12a",
+       "en": "he cannot",
+       "lv": "hän ei voi",
+       "ipa": "hii KÄnot"
+      },
+      {
+       "id": "v.13",
+       "en": "stay healthy!",
+       "lv": "ole terve!",
+       "ipa": "stei HELthi"
+      },
+      {
+       "id": "v.14",
+       "en": "stay healthy!",
+       "lv": "olkaa terveitä!",
+       "ipa": "stei HELthi"
+      },
+      {
+       "id": "v.15",
+       "en": "stay healthy!",
+       "lv": "olkaa terve! (kohteliaasti)",
+       "ipa": "stei HELthi"
+      },
+      {
+       "id": "v.16",
+       "en": "the boy",
+       "lv": "poika",
+       "ipa": "dhe boi"
+      },
+      {
+       "id": "v.17",
+       "en": "the man",
+       "lv": "mies",
+       "ipa": "dhe män"
+      },
+      {
+       "id": "v.18",
+       "en": "the woman",
+       "lv": "nainen",
+       "ipa": "dhe WUmen"
+      },
+      {
+       "id": "v.19",
+       "en": "the grandfather",
+       "lv": "isoisä",
+       "ipa": "dhe GRÄNfaadha"
+      },
+      {
+       "id": "v.20",
+       "en": "the grandmother",
+       "lv": "isoäiti",
+       "ipa": "dhe GRÄNmadha"
+      },
+      {
+       "id": "v.20a",
+       "lv": "Kun sanoja *Grandfather* tai *Grandmother* käytetään oman perheenjäsenen nimenä, artikkelia ei ole ja sana kirjoitetaan isolla alkukirjaimella: *Grandfather is old.* — Isoisä on vanha."
+      },
+      {
+       "id": "v.21",
+       "en": "ill",
+       "lv": "sairas",
+       "ipa": "il"
+      },
+      {
+       "id": "v.22",
+       "en": "hard-working",
+       "lv": "ahkera",
+       "ipa": "haad WÖÖking"
+      },
+      {
+       "id": "v.23",
+       "en": "hard",
+       "lv": "ahkerasti",
+       "ipa": "haad"
+      },
+      {
+       "id": "v.24",
+       "en": "study",
+       "lv": "oppia, opiskella",
+       "ipa": "STAdi"
+      },
+      {
+       "id": "v.25",
+       "en": "old",
+       "lv": "vanha",
+       "ipa": "ould"
+      },
+      {
+       "id": "v.26",
+       "en": "the year",
+       "lv": "vuosi",
+       "ipa": "dhe jia"
+      },
+      {
+       "id": "v.27",
+       "en": "the years",
+       "lv": "vuodet",
+       "ipa": "dhe jiaz"
+      },
+      {
+       "id": "v.28",
+       "en": "how old are you?",
+       "lv": "kuinka vanha sinä olet?",
+       "ipa": "hau ould aa juu"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Ääntäminen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Lauseen keskellä *can* äännetään heikosti, melkein (ken): *I can work.* Kieltomuoto *can't* äännetään selvästi ja pitkään: (kaant)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Kirjaimilla th on kaksi äännettä: soinniton sanassa *healthy* (HELthi) ja soinnillinen sanassa *grandfather* (GRÄNfaadha). Kielen kärki on molemmissa ylähampaita vasten."
+      },
+      {
+       "id": "i.3",
+       "lv": "Sanassa *woman* kirjain o äännetään lyhyenä u:na: (WUmen). Monikko on *women* (WImin) — naiset."
+      },
+      {
+       "id": "i.4",
+       "lv": "Kirjain y äännetään pidempien sanojen lopussa tavallisesti i:nä: *healthy* (HELthi), *study* (STAdi), *very* (VEri)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Kielioppi",
+   "groups": [
+    {
+     "title": "*be* — olla",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Suomen ”olla” on englanniksi verbi *be*. Sitä käytetään aina, kun sanotaan, kuka joku on, millainen hän on ja missä hän on. *be* taipuu epäsäännöllisesti, joten muodot on opeteltava hyvin. Verbiä ei saa jättää pois: *He is ill.* — Hän on sairas."
+      }
+     ]
+    },
+    {
+     "title": "*be* — preesens",
+     "id": "g-ser",
+     "items": [
+      {
+       "id": "g2.1",
+       "en": "I am",
+       "lv": "minä olen"
+      },
+      {
+       "id": "g2.2",
+       "en": "you are",
+       "lv": "sinä olet"
+      },
+      {
+       "id": "g2.3",
+       "en": "he / she is",
+       "lv": "hän on"
+      },
+      {
+       "id": "g2.4",
+       "en": "we are",
+       "lv": "me olemme"
+      },
+      {
+       "id": "g2.5",
+       "en": "you are",
+       "lv": "te olette"
+      },
+      {
+       "id": "g2.6",
+       "en": "they are",
+       "lv": "he ovat"
+      }
+     ]
+    },
+    {
+     "title": "*be* — kielto",
+     "id": "g-estar",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Sanan *am*, *is* tai *are* jälkeen tulee *not*. Suluissa on lyhyt muoto, jota käytetään puheessa."
+      },
+      {
+       "id": "g3.2",
+       "en": "I am not (I'm not)",
+       "lv": "minä en ole"
+      },
+      {
+       "id": "g3.3",
+       "en": "you are not (you aren't)",
+       "lv": "sinä et ole"
+      },
+      {
+       "id": "g3.4",
+       "en": "he / she is not (he / she isn't)",
+       "lv": "hän ei ole"
+      },
+      {
+       "id": "g3.5",
+       "en": "we are not (we aren't)",
+       "lv": "me emme ole"
+      },
+      {
+       "id": "g3.6",
+       "en": "you are not (you aren't)",
+       "lv": "te ette ole"
+      },
+      {
+       "id": "g3.7",
+       "en": "they are not (they aren't)",
+       "lv": "he eivät ole"
+      }
+     ]
+    },
+    {
+     "title": "*be* — imperatiivi",
+     "id": "g-imp",
+     "items": [
+      {
+       "id": "g4.1",
+       "en": "Be good!",
+       "lv": "Ole kiltti! Olkaa kilttejä!"
+      },
+      {
+       "id": "g4.2",
+       "lv": "Toivotukseen ”ole terve!” sopii englannissa hyvin verbi *stay* (pysyä): *Stay healthy!*"
+      }
+     ]
+    },
+    {
+     "title": "*can* — voida",
+     "id": "g-poder",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "*can* on kaikissa persoonissa samanlainen: sanojen *he* ja *she* jälkeen ei ole -s-päätettä. Sanan *can* jälkeen tulee verbin perusmuoto ilman sanaa *to*."
+      },
+      {
+       "id": "g5.2",
+       "en": "I can",
+       "lv": "minä voin"
+      },
+      {
+       "id": "g5.3",
+       "en": "you can",
+       "lv": "sinä voit"
+      },
+      {
+       "id": "g5.4",
+       "en": "he / she can",
+       "lv": "hän voi"
+      },
+      {
+       "id": "g5.5",
+       "en": "we can",
+       "lv": "me voimme"
+      },
+      {
+       "id": "g5.6",
+       "en": "you can",
+       "lv": "te voitte"
+      },
+      {
+       "id": "g5.7",
+       "en": "they can",
+       "lv": "he voivat"
+      },
+      {
+       "id": "g5.8",
+       "lv": "Kieltomuoto on *cannot* (kirjoitetaan yhteen), puheessa *can't*. Kysymyksessä *can* tulee persoonan eteen, sanaa *do* ei tarvita."
+      },
+      {
+       "id": "g5.9",
+       "en": "He cannot work. Can he work?",
+       "lv": "Hän ei voi tehdä työtä. Voiko hän tehdä työtä?"
+      }
+     ]
+    },
+    {
+     "title": "Ikä",
+     "id": "g-age",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Suomessa sanotaan ”minä olen kymmenen vuotta vanha”. Myös englannissa iästä puhuttaessa käytetään verbiä *be*, ei verbiä *have*: *I am ten years old.* Lyhyesti voi sanoa myös *I am ten.*"
+      },
+      {
+       "id": "g6.2",
+       "en": "How old are you?",
+       "lv": "Kuinka vanha sinä olet?"
+      },
+      {
+       "id": "g6.3",
+       "en": "He is one year old.",
+       "lv": "Hän on yhden vuoden vanha."
+      }
+     ]
+    },
+    {
+     "title": "Ammatit: *a* tai *an*",
+     "id": "g-jobs",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Kun sanotaan, mikä ihminen on ammatiltaan, yksikössä tarvitaan sanan eteen *a* tai *an*. Monikossa artikkelia ei ole."
+      },
+      {
+       "id": "g7.2",
+       "en": "He is a worker. She is a teacher.",
+       "lv": "Hän on työmies. Hän on opettaja."
+      },
+      {
+       "id": "g7.3",
+       "en": "She is an engineer.",
+       "lv": "Hän on insinööri."
+      },
+      {
+       "id": "g7.4",
+       "en": "They are bakers.",
+       "lv": "He ovat leipureita."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Käännä",
+   "intro": "Sano englanniksi. Vastaus näkyy sen jälkeen kortissa.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Oletko sinä terve?",
+       "en": "Are you healthy?",
+       "also": [
+        "Are you well?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Kyllä, minä olen terve.",
+       "en": "Yes, I am healthy.",
+       "also": [
+        "Yes, I'm healthy.",
+        "Yes, I am well.",
+        "Yes, I'm well."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Onko Paul terve?",
+       "en": "Is Paul healthy?",
+       "also": [
+        "Is Paul well?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Ei, Paul ei ole terve, hän on sairas.",
+       "en": "No, Paul is not healthy; he is ill.",
+       "also": [
+        "No, Paul isn't healthy; he's ill.",
+        "No, Paul is not well; he is ill.",
+        "No, Paul isn't well; he's ill."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Voiko hän tehdä työtä?",
+       "en": "Can he work?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Ei, hän ei voi tehdä työtä.",
+       "en": "No, he cannot work.",
+       "also": [
+        "No, he can't work."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Onko isoisä vanha?",
+       "en": "Is Grandfather old?",
+       "also": [
+        "Is the grandfather old?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Kyllä, hän on hyvin vanha.",
+       "en": "Yes, he is very old.",
+       "also": [
+        "Yes, he's very old."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Isoisä ja isoäiti ovat hyvin vanhoja.",
+       "en": "Grandfather and Grandmother are very old.",
+       "also": [
+        "The grandfather and the grandmother are very old."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Kuinka vanha Adam on?",
+       "en": "How old is Adam?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Adam on yhdeksän vuotta vanha.",
+       "en": "Adam is nine years old.",
+       "also": [
+        "Adam is nine."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Kuka sinä olet?",
+       "en": "Who are you?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Minä olen mies.",
+       "en": "I am a man.",
+       "also": [
+        "I'm a man."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Onko hän opettaja?",
+       "en": "Is he a teacher?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Ei, hän on työmies.",
+       "en": "No, he is a worker.",
+       "also": [
+        "No, he's a worker."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Mikä opettaja on?",
+       "en": "What is the teacher?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Opettaja on mies.",
+       "en": "The teacher is a man."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Mikä naisopettaja on?",
+       "en": "What is the teacher?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Naisopettaja on nainen.",
+       "en": "The teacher is a woman."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Kuka voi tehdä työtä?",
+       "en": "Who can work?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Me kaikki voimme tehdä työtä.",
+       "en": "We can all work.",
+       "also": [
+        "We all can work.",
+        "All of us can work."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

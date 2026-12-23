@@ -1,0 +1,416 @@
+{
+ "id": "pageArticles",
+ "title": "Artikkelit",
+ "subtitle": "the, a, an ja ilman artikkelia",
+ "intro": "Englannin substantiiveilla ei ole sukua, joten määräisiä artikkeleita on vain yksi, *the*. On opeteltava, milloin käytetään artikkelia *the*, milloin artikkelia *a* tai *an* ja milloin artikkelia ei ole.",
+ "sections": [
+  {
+   "key": "piemeri",
+   "title": "Esimerkkejä artikkeleista",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a1.1",
+       "en": "the table",
+       "lv": "pöytä"
+      },
+      {
+       "id": "a1.2",
+       "en": "the door",
+       "lv": "ovi"
+      },
+      {
+       "id": "a1.3",
+       "en": "the knife",
+       "lv": "veitsi"
+      },
+      {
+       "id": "a1.4",
+       "en": "the girl",
+       "lv": "tyttö"
+      }
+     ]
+    },
+    {
+     "title": "Artikkelien muodot",
+     "items": [
+      {
+       "id": "a2.0",
+       "lv": "*the* on sama kaikille substantiiveille yksikössä ja monikossa. *a* ja *an* ovat käytössä vain yksikössä."
+      },
+      {
+       "id": "a2.1",
+       "en": "the book — the books",
+       "lv": "(se) kirja — (ne) kirjat"
+      },
+      {
+       "id": "a2.2",
+       "en": "the house — the houses",
+       "lv": "(se) talo — (ne) talot"
+      },
+      {
+       "id": "a2.3",
+       "en": "a book — books",
+       "lv": "(eräs) kirja — kirjoja"
+      },
+      {
+       "id": "a2.4",
+       "en": "a house — some houses",
+       "lv": "(eräs) talo — muutamia taloja"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "a",
+   "title": "Usein A tai AN",
+   "intro": "*a* ja *an* tarkoittavat ”eräs, yksi”. Niitä käytetään, kun asia tai ihminen mainitaan ensimmäistä kertaa tai kun ei ole tärkeää, mikä tai kuka se tarkalleen on.",
+   "groups": [
+    {
+     "title": "Säännöt",
+     "items": [
+      {
+       "id": "b1.1",
+       "en": "a book, a dog",
+       "lv": "ennen konsonanttia: *a*"
+      },
+      {
+       "id": "b1.2",
+       "en": "an apple, an egg",
+       "lv": "ennen vokaalia: *an*"
+      },
+      {
+       "id": "b1.3",
+       "en": "an hour",
+       "lv": "*an*, koska h:ta ei tässä äännetä"
+      },
+      {
+       "id": "b1.4",
+       "en": "a university",
+       "lv": "*a*, koska sana alkaa äänteellä j"
+      },
+      {
+       "id": "b1.5",
+       "en": "She is a teacher.",
+       "lv": "Hän on opettaja. Ammatin edessä tarvitaan *a* tai *an*."
+      },
+      {
+       "id": "b1.6",
+       "en": "twice a week",
+       "lv": "kaksi kertaa viikossa"
+      }
+     ]
+    },
+    {
+     "title": "Esimerkit",
+     "items": [
+      {
+       "id": "b2.1",
+       "en": "a man",
+       "lv": "mies"
+      },
+      {
+       "id": "b2.2",
+       "en": "a woman",
+       "lv": "nainen"
+      },
+      {
+       "id": "b2.3",
+       "en": "a child",
+       "lv": "lapsi"
+      },
+      {
+       "id": "b2.4",
+       "en": "an animal",
+       "lv": "eläin"
+      },
+      {
+       "id": "b2.5",
+       "en": "an old house",
+       "lv": "vanha talo"
+      },
+      {
+       "id": "b2.6",
+       "en": "a computer",
+       "lv": "tietokone"
+      },
+      {
+       "id": "b2.7",
+       "en": "an answer",
+       "lv": "vastaus"
+      },
+      {
+       "id": "b2.8",
+       "en": "a journey",
+       "lv": "matka"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "the",
+   "title": "Usein THE",
+   "intro": "*the* on käytössä, kun molemmat puhujat tietävät, mistä on kyse.",
+   "groups": [
+    {
+     "title": "Säännöt",
+     "items": [
+      {
+       "id": "c1.1",
+       "en": "There is a book here. The book is thick.",
+       "lv": "Tässä on kirja. Kirja on paksu. Ensimmäisellä kerralla *a*, sen jälkeen *the*."
+      },
+      {
+       "id": "c1.2",
+       "en": "Close the door!",
+       "lv": "Sulje ovi! On selvää, mikä ovi."
+      },
+      {
+       "id": "c1.3",
+       "en": "the sun, the moon",
+       "lv": "aurinko, kuu — niitä on vain yksi"
+      },
+      {
+       "id": "c1.4",
+       "en": "the first day",
+       "lv": "ensimmäinen päivä — järjestysluvun edessä"
+      },
+      {
+       "id": "c1.5",
+       "en": "the oldest house",
+       "lv": "vanhin talo — superlatiivin edessä"
+      },
+      {
+       "id": "c1.6",
+       "en": "the Thames, the Alps",
+       "lv": "Thames, Alpit — joet ja vuoristot"
+      },
+      {
+       "id": "c1.7",
+       "en": "the piano",
+       "lv": "piano: *She plays the piano.* — Hän soittaa pianoa."
+      },
+      {
+       "id": "c1.8",
+       "en": "the United Kingdom, the USA",
+       "lv": "Yhdistynyt kuningaskunta, Yhdysvallat"
+      }
+     ]
+    },
+    {
+     "title": "Esimerkit",
+     "items": [
+      {
+       "id": "c2.1",
+       "en": "the father",
+       "lv": "isä"
+      },
+      {
+       "id": "c2.2",
+       "en": "the mother",
+       "lv": "äiti"
+      },
+      {
+       "id": "c2.3",
+       "en": "the city",
+       "lv": "kaupunki"
+      },
+      {
+       "id": "c2.4",
+       "en": "the song",
+       "lv": "laulu"
+      },
+      {
+       "id": "c2.5",
+       "en": "the weather",
+       "lv": "sää"
+      },
+      {
+       "id": "c2.6",
+       "en": "the window",
+       "lv": "ikkuna"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "bez",
+   "title": "Ilman artikkelia",
+   "intro": "Joskus substantiivin edessä ei ole mitään artikkelia.",
+   "groups": [
+    {
+     "title": "Säännöt",
+     "items": [
+      {
+       "id": "d1.1",
+       "en": "I like books.",
+       "lv": "Minä pidän kirjoista. Monikko, puhutaan kirjoista yleensä."
+      },
+      {
+       "id": "d1.2",
+       "en": "I like milk.",
+       "lv": "Minä pidän maidosta. Aineita ei voi laskea, joten artikkelia *a* ei ole."
+      },
+      {
+       "id": "d1.3",
+       "en": "Anna, London, Latvia",
+       "lv": "ihmisten, kaupunkien ja useimpien maiden nimet"
+      },
+      {
+       "id": "d1.4",
+       "en": "on Monday, in August",
+       "lv": "maanantaina, elokuussa"
+      },
+      {
+       "id": "d1.5",
+       "en": "at home, by bus",
+       "lv": "kotona, bussilla"
+      },
+      {
+       "id": "d1.6",
+       "en": "go to school, go to bed",
+       "lv": "mennä kouluun, mennä nukkumaan"
+      },
+      {
+       "id": "d1.7",
+       "en": "my book, Anna's book",
+       "lv": "minun kirjani, Annan kirja. Sanojen *my*, *your* ja *'s*-päätteisen sanan jälkeen ei ole artikkelia."
+      }
+     ]
+    },
+    {
+     "title": "Esimerkit",
+     "items": [
+      {
+       "id": "d2.1",
+       "en": "parents",
+       "lv": "vanhemmat (isä ja äiti)"
+      },
+      {
+       "id": "d2.2",
+       "en": "children",
+       "lv": "lapset"
+      },
+      {
+       "id": "d2.3",
+       "en": "water",
+       "lv": "vesi"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Miten artikkelit äännetään?",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e1.1",
+       "en": "the book",
+       "lv": "kirja",
+       "ipa": "dhe buk"
+      },
+      {
+       "id": "e1.2",
+       "en": "the apple",
+       "lv": "omena",
+       "ipa": "dhii äpl"
+      },
+      {
+       "id": "e1.3",
+       "lv": "Vokaalin edessä *the* äännetään (dhii), konsonantin edessä (dhe). Äänteessä dh kielen kärki pannaan ylähampaita vasten."
+      },
+      {
+       "id": "e1.4",
+       "en": "a book",
+       "lv": "kirja",
+       "ipa": "e buk"
+      },
+      {
+       "id": "e1.5",
+       "en": "an apple",
+       "lv": "omena",
+       "ipa": "en äpl"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "iznemumi",
+   "title": "Tärkeitä poikkeuksia / opeteltava yhdessä",
+   "intro": "Nämä ilmaukset on parasta opetella yhdessä artikkelin kanssa tai ilman sitä.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "f1.1",
+       "en": "in the morning",
+       "lv": "aamulla"
+      },
+      {
+       "id": "f1.2",
+       "en": "in the evening",
+       "lv": "illalla"
+      },
+      {
+       "id": "f1.3",
+       "en": "at night",
+       "lv": "yöllä"
+      },
+      {
+       "id": "f1.4",
+       "en": "have breakfast",
+       "lv": "syödä aamiaista"
+      },
+      {
+       "id": "f1.5",
+       "en": "have a cold",
+       "lv": "olla vilustunut"
+      },
+      {
+       "id": "f1.6",
+       "en": "go to the cinema",
+       "lv": "mennä elokuviin"
+      },
+      {
+       "id": "f1.7",
+       "en": "go to work",
+       "lv": "mennä työhön"
+      },
+      {
+       "id": "f1.8",
+       "en": "listen to the radio",
+       "lv": "kuunnella radiota"
+      },
+      {
+       "id": "f1.9",
+       "en": "watch television",
+       "lv": "katsella televisiota"
+      },
+      {
+       "id": "f1.10",
+       "en": "in hospital",
+       "lv": "sairaalassa (potilaana)"
+      },
+      {
+       "id": "f1.11",
+       "en": "What a day!",
+       "lv": "Mikä päivä!"
+      },
+      {
+       "id": "f1.12",
+       "lv": "Substantiivien sukua ei tarvitse opetella. Ihmisistä sanotaan *he* tai *she*, esineistä *it*."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

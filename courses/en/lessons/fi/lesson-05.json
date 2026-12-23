@@ -1,0 +1,573 @@
+{
+ "id": "lesson5",
+ "title": "Oppitunti 5",
+ "subtitle": "Who?, him ja her, sit ja yksi sana miehelle ja naiselle",
+ "intro": "Viides oppitunti: kysymys who?, sanat him ja her, istua ja yksi sana mies- ja naisopettajalle.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogit / lauseet",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Who is sitting and asking? The teacher is sitting and asking.",
+       "lv": "Kuka istuu ja kysyy? Opettaja istuu ja kysyy."
+      },
+      {
+       "id": "d.2",
+       "en": "Who is standing and answering? The pupil is standing and answering.",
+       "lv": "Kuka seisoo ja vastaa? Oppilas seisoo ja vastaa."
+      },
+      {
+       "id": "d.3",
+       "en": "How is the pupil answering? The pupil is answering well.",
+       "lv": "Miten oppilas vastaa? Oppilas vastaa hyvin."
+      },
+      {
+       "id": "d.4",
+       "en": "Who is the teacher praising? The teacher is praising the pupil.",
+       "lv": "Ketä opettaja kehuu? Opettaja kehuu oppilasta."
+      },
+      {
+       "id": "d.5",
+       "en": "What is the pupil like? The pupil is small.",
+       "lv": "Millainen oppilas on? Oppilas on pieni."
+      },
+      {
+       "id": "d.6",
+       "en": "Is the pupil small or big? He is small.",
+       "lv": "Onko oppilas pieni vai suuri? Hän on pieni."
+      },
+      {
+       "id": "d.7",
+       "en": "Who is the teacher asking? She is asking the pupil.",
+       "lv": "Keneltä naisopettaja kysyy? Hän kysyy tyttöoppilaalta."
+      },
+      {
+       "id": "d.8",
+       "en": "How is the pupil answering? She is answering badly.",
+       "lv": "Miten tyttöoppilas vastaa? Hän vastaa huonosti."
+      },
+      {
+       "id": "d.9",
+       "en": "What is the teacher doing? She is scolding the pupil.",
+       "lv": "Mitä naisopettaja tekee? Hän moittii tyttöoppilasta."
+      },
+      {
+       "id": "d.10",
+       "en": "The pupil is not small; she is big.",
+       "lv": "Tyttöoppilas ei ole pieni, hän on suuri."
+      },
+      {
+       "id": "d.11",
+       "en": "A child is playing. The child is good.",
+       "lv": "Lapsi leikkii. Lapsi on kiltti."
+      },
+      {
+       "id": "d.12",
+       "en": "The mother loves the child. The father praises the child.",
+       "lv": "Äiti rakastaa lasta. Isä kehuu lasta."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Sanasto",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "sit",
+       "lv": "istua",
+       "ipa": "sit"
+      },
+      {
+       "id": "v.2",
+       "en": "ask",
+       "lv": "kysyä",
+       "ipa": "aask"
+      },
+      {
+       "id": "v.3",
+       "en": "the teacher",
+       "lv": "opettaja (mies tai nainen)",
+       "ipa": "dhe TIItša"
+      },
+      {
+       "id": "v.4",
+       "en": "well",
+       "lv": "hyvin",
+       "ipa": "wel"
+      },
+      {
+       "id": "v.5",
+       "en": "who?",
+       "lv": "kuka? kenet, ketä? keneltä? (ihmisestä)",
+       "ipa": "huu"
+      },
+      {
+       "id": "v.6",
+       "en": "praise",
+       "lv": "kehua",
+       "ipa": "preiz"
+      },
+      {
+       "id": "v.7",
+       "en": "the pupil",
+       "lv": "oppilas (poika tai tyttö)",
+       "ipa": "dhe PJUUpl"
+      },
+      {
+       "id": "v.8",
+       "en": "small",
+       "lv": "pieni",
+       "ipa": "smool"
+      },
+      {
+       "id": "v.9",
+       "en": "big",
+       "lv": "suuri, iso",
+       "ipa": "big"
+      },
+      {
+       "id": "v.10",
+       "en": "him",
+       "lv": "hänet, häntä; häneltä (miehestä tai pojasta)",
+       "ipa": "him"
+      },
+      {
+       "id": "v.11",
+       "en": "her",
+       "lv": "hänet, häntä; häneltä (naisesta tai tytöstä)",
+       "ipa": "höö"
+      },
+      {
+       "id": "v.12",
+       "en": "badly",
+       "lv": "huonosti",
+       "ipa": "BÄDli"
+      },
+      {
+       "id": "v.13",
+       "en": "scold",
+       "lv": "moittia",
+       "ipa": "skould"
+      },
+      {
+       "id": "v.14",
+       "en": "or",
+       "lv": "vai, tai",
+       "ipa": "oo"
+      },
+      {
+       "id": "v.15",
+       "en": "the child",
+       "lv": "lapsi",
+       "ipa": "dhe tšaild"
+      },
+      {
+       "id": "v.16",
+       "en": "good",
+       "lv": "hyvä; kiltti",
+       "ipa": "gud"
+      },
+      {
+       "id": "v.17",
+       "en": "the mother",
+       "lv": "äiti",
+       "ipa": "dhe MAdha"
+      },
+      {
+       "id": "v.18",
+       "en": "love",
+       "lv": "rakastaa",
+       "ipa": "lav"
+      },
+      {
+       "id": "v.19",
+       "en": "the father",
+       "lv": "isä",
+       "ipa": "dhe FAAdha"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Ääntäminen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Kaksitavuisissa substantiiveissa paino on tavallisesti ensimmäisellä tavulla: *teacher* (TIItša), *pupil* (PJUUpl), *mother* (MAdha)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Kirjaimet ch äännetään tavallisesti tš kuten sanassa ”tšekki”: *teacher* (TIItša), *child* (tšaild)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Sanoissa *mother* ja *father* kirjaimet th äännetään soinnillisina: (MAdha), (FAAdha). Lopun -er on brittiläisessä ääntämisessä lyhyt, painoton vokaali ilman r:ää."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Kielioppi",
+   "groups": [
+    {
+     "title": "1. Kuka? Ketä? Keneltä?",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Suomessa subjekti vastaa kysymykseen kuka? tai mikä?, objekti taas kysymykseen kenet? ketä? tai mitä?."
+      },
+      {
+       "id": "g1.2",
+       "lv": "Englanniksi ihmisistä kysytään kaikissa näissä tapauksissa *who?*, esineistä *what?*. Muodollisessa kirjakielessä objektia kysyttäessä voi olla myös *whom?*."
+      },
+      {
+       "id": "g1.3",
+       "en": "Who is asking? — The teacher.",
+       "lv": "Kuka kysyy? — Opettaja."
+      },
+      {
+       "id": "g1.4",
+       "en": "Who is the teacher praising? — The pupil.",
+       "lv": "Ketä opettaja kehuu? — Oppilasta."
+      },
+      {
+       "id": "g1.5",
+       "en": "What is the teacher taking? — A book.",
+       "lv": "Mitä opettaja ottaa? — Kirjan."
+      },
+      {
+       "id": "g1.6",
+       "lv": "Eron näyttää sanajärjestys. Jos *who* tarkoittaa ”kuka?”, verbi seuraa heti. Jos *who* tarkoittaa ”kenet?”, ”ketä?” tai ”keneltä?”, tarvitaan *is*, *are*, *do* tai *does* ja sitten persoona."
+      },
+      {
+       "id": "g1.7",
+       "en": "Who loves the child? — The mother.",
+       "lv": "Kuka rakastaa lasta? — Äiti."
+      },
+      {
+       "id": "g1.8",
+       "en": "Who does the mother love? — The child.",
+       "lv": "Ketä äiti rakastaa? — Lasta."
+      }
+     ]
+    },
+    {
+     "title": "2. *him*, *her*, *it*",
+     "id": "g-him",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Substantiivi ei muutu verbin jäljessä, mutta sanat *he* ja *she* muuttuvat: *he* → *him*, *she* → *her*. Esineestä sanotaan tässäkin *it*."
+      },
+      {
+       "id": "g2.2",
+       "en": "The father praises him.",
+       "lv": "Isä kehuu häntä. (poikaa)"
+      },
+      {
+       "id": "g2.3",
+       "en": "The mother loves her.",
+       "lv": "Äiti rakastaa häntä. (tyttöä)"
+      },
+      {
+       "id": "g2.4",
+       "en": "The father takes it.",
+       "lv": "Isä ottaa sen. (kirjan)"
+      }
+     ]
+    },
+    {
+     "title": "3. *sit* — istua",
+     "id": "g-sent",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "I sit",
+       "lv": "minä istun"
+      },
+      {
+       "id": "g3.2",
+       "en": "you sit",
+       "lv": "sinä istut"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she sits",
+       "lv": "hän istuu"
+      },
+      {
+       "id": "g3.4",
+       "en": "we sit",
+       "lv": "me istumme"
+      },
+      {
+       "id": "g3.5",
+       "en": "you sit",
+       "lv": "te istutte"
+      },
+      {
+       "id": "g3.6",
+       "en": "they sit",
+       "lv": "he istuvat"
+      },
+      {
+       "id": "g3.7",
+       "lv": "Jos joku istuu juuri nyt, sanotaan: *I am sitting*, *she is sitting*. Ennen -ing-päätettä kirjoitetaan kaksi t:tä."
+      }
+     ]
+    },
+    {
+     "title": "4. *ask* — kysyä",
+     "id": "g-ask",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Suomessa kysytään joltakulta. Englannissa ihminen mainitaan heti verbin *ask* jälkeen, ilman sanaa *to*."
+      },
+      {
+       "id": "g4.2",
+       "en": "Who is the teacher asking?",
+       "lv": "Keneltä opettaja kysyy?"
+      },
+      {
+       "id": "g4.3",
+       "en": "The teacher is asking the pupil.",
+       "lv": "Opettaja kysyy oppilaalta."
+      }
+     ]
+    },
+    {
+     "title": "5. Yksi sana miehelle ja naiselle",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Monilla ihmistä tarkoittavilla sanoilla on sama muoto miehistä ja naisista. Kummasta puhutaan, selviää sanasta *he* tai *she*, joista suomessa on vain yksi vastine: ”hän”."
+      },
+      {
+       "id": "g5.2",
+       "en": "the teacher",
+       "lv": "opettaja (mies tai nainen)"
+      },
+      {
+       "id": "g5.3",
+       "en": "the pupil",
+       "lv": "oppilas (poika tai tyttö)"
+      },
+      {
+       "id": "g5.4",
+       "en": "the boy, the girl",
+       "lv": "poika, tyttö — tässä sanat ovat erilaiset"
+      }
+     ]
+    },
+    {
+     "title": "6. *well* ja *good*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*well* ja *badly* vastaavat kysymykseen miten?: *She answers well.* — Hän vastaa hyvin. *good* ja *bad* vastaavat kysymykseen millainen?: *a good pupil* — hyvä oppilas."
+      },
+      {
+       "id": "g6.2",
+       "lv": "Lapsesta puhuttaessa *good* tarkoittaa myös ”kiltti”. Voi sanoa myös *well-behaved* — kiltti, hyvin kasvatettu."
+      }
+     ]
+    },
+    {
+     "title": "7. Sanajärjestys",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Väitelauseessa on tavallisesti: subjekti — verbi — muut sanat. Sanan *then* voi panna lauseen alkuun tai verbin eteen."
+      },
+      {
+       "id": "g7.2",
+       "en": "Then the girl goes out and works.",
+       "lv": "Sitten tyttö menee ulos ja tekee työtä."
+      },
+      {
+       "id": "g7.3",
+       "en": "The girl then goes out and works.",
+       "lv": "Tyttö menee sitten ulos ja tekee työtä."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Käännä",
+   "intro": "Sano englanniksi. Vastaus näkyy sen jälkeen kortissa.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Ketä isä rakastaa?",
+       "en": "Who does the father love?",
+       "also": [
+        "Whom does the father love?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ketä naisopettaja kehuu?",
+       "en": "Who is the teacher praising?",
+       "also": [
+        "Whom is the teacher praising?",
+        "Who's the teacher praising?",
+        "Who does the teacher praise?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Mitä sinä otat?",
+       "en": "What are you taking?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Keneltä sinä kysyt?",
+       "en": "Who are you asking?",
+       "also": [
+        "Whom are you asking?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Ketä opettaja moittii?",
+       "en": "Who is the teacher scolding?",
+       "also": [
+        "Whom is the teacher scolding?",
+        "Who's the teacher scolding?",
+        "Who does the teacher scold?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Opettaja kysyy oppilaalta.",
+       "en": "The teacher is asking the pupil.",
+       "also": [
+        "The teacher asks the pupil."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Miten oppilas vastaa?",
+       "en": "How is the pupil answering?",
+       "also": [
+        "How does the pupil answer?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Oppilas vastaa huonosti.",
+       "en": "The pupil is answering badly.",
+       "also": [
+        "The pupil answers badly."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Vastaako tyttöoppilas huonosti?",
+       "en": "Is the pupil answering badly?",
+       "also": [
+        "Does the pupil answer badly?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ei, tyttöoppilas ei vastaa huonosti, hän vastaa hyvin.",
+       "en": "No, the pupil is not answering badly; she is answering well.",
+       "also": [
+        "No, the pupil isn't answering badly; she's answering well."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Tyttö ottaa kynän, lyijykynän ja veitsen.",
+       "en": "The girl is taking the pen, the pencil and the knife.",
+       "also": [
+        "The girl is taking a pen, a pencil and a knife.",
+        "The girl takes the pen, the pencil and the knife."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Hän panee pois veitsen ja kynän.",
+       "en": "She is putting down the knife and the pen.",
+       "also": [
+        "She's putting down the knife and the pen.",
+        "She is putting the knife and the pen down.",
+        "She puts down the knife and the pen."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Tyttö menee ulos ja tekee työtä.",
+       "en": "The girl goes out and works.",
+       "also": [
+        "The girl is going out and working.",
+        "The girl goes outside and works."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Millainen lapsi on?",
+       "en": "What is the child like?",
+       "also": [
+        "What's the child like?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Lapsi on kiltti.",
+       "en": "The child is good.",
+       "also": [
+        "The child is well-behaved."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Isä ja äiti rakastavat lasta.",
+       "en": "The father and the mother love the child.",
+       "also": [
+        "The father and mother love the child."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

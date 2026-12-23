@@ -1,0 +1,864 @@
+{
+ "id": "lesson17",
+ "title": "Oppitunti 17",
+ "subtitle": "with, what … with? / who … with?, again",
+ "intro": "Seitsemästoista oppitunti: with (kanssa, -lla/-llä), what … with? / who … with? (millä? kenen kanssa?), with me / with you ja again (taas).",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Teksti / Lukeminen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "The boy has a spade.",
+       "lv": "Pojalla on lapio."
+      },
+      {
+       "id": "d.2",
+       "en": "He wants to dig a hole.",
+       "lv": "Hän haluaa kaivaa kuopan."
+      },
+      {
+       "id": "d.3",
+       "en": "What is he digging the hole with?",
+       "lv": "Millä hän kaivaa kuoppaa?"
+      },
+      {
+       "id": "d.4",
+       "en": "He is digging the hole with the spade.",
+       "lv": "Hän kaivaa kuoppaa lapiolla."
+      },
+      {
+       "id": "d.5",
+       "en": "The girl has a ball.",
+       "lv": "Tytöllä on pallo."
+      },
+      {
+       "id": "d.6",
+       "en": "The girl is playing with the ball.",
+       "lv": "Tyttö leikkii pallolla."
+      },
+      {
+       "id": "d.7",
+       "en": "She is throwing the ball.",
+       "lv": "Hän heittää palloa."
+      },
+      {
+       "id": "d.8",
+       "en": "What is the girl catching the ball with?",
+       "lv": "Millä tyttö ottaa pallon kiinni?"
+      },
+      {
+       "id": "d.9",
+       "en": "The girl is catching the ball with her hands again.",
+       "lv": "Tyttö ottaa pallon taas kiinni käsillä."
+      },
+      {
+       "id": "d.10",
+       "en": "The caretaker has a broom.",
+       "lv": "Vahtimestarilla on luuta."
+      },
+      {
+       "id": "d.11",
+       "en": "What is he sweeping the floor with?",
+       "lv": "Millä hän lakaisee lattian?"
+      },
+      {
+       "id": "d.12",
+       "en": "He is sweeping the floor with the broom.",
+       "lv": "Hän lakaisee lattian luudalla."
+      },
+      {
+       "id": "d.13",
+       "en": "The caretaker has a cloth.",
+       "lv": "Naisvahtimestarilla on rätti."
+      },
+      {
+       "id": "d.14",
+       "en": "She is dusting with the cloth.",
+       "lv": "Hän pyyhkii pölyt rätillä."
+      },
+      {
+       "id": "d.15",
+       "en": "Who is helping the caretaker?",
+       "lv": "Kuka auttaa naisvahtimestaria?"
+      },
+      {
+       "id": "d.16",
+       "en": "The sister is helping the caretaker.",
+       "lv": "Sisar auttaa naisvahtimestaria."
+      },
+      {
+       "id": "d.17",
+       "en": "The caretaker is thanking the sister.",
+       "lv": "Naisvahtimestari kiittää sisarta."
+      },
+      {
+       "id": "d.18",
+       "en": "Who is the brother speaking to?",
+       "lv": "Kenen kanssa veli puhuu?"
+      },
+      {
+       "id": "d.19",
+       "en": "He is speaking to his friend Paul, to his friend Mary, to the girl.",
+       "lv": "Hän puhuu ystävänsä Paulin kanssa, ystävänsä Maryn kanssa ja tytön kanssa."
+      },
+      {
+       "id": "d.20",
+       "en": "He is speaking to his friends and to the girls.",
+       "lv": "Hän puhuu ystäviensä kanssa ja tyttöjen kanssa."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Sanasto",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "the spade",
+       "lv": "lapio",
+       "ipa": "dhe speid"
+      },
+      {
+       "id": "v.2",
+       "en": "the hole",
+       "lv": "kuoppa",
+       "ipa": "dhe houl"
+      },
+      {
+       "id": "v.3",
+       "en": "dig",
+       "lv": "kaivaa",
+       "ipa": "dig"
+      },
+      {
+       "id": "v.4",
+       "en": "what … with?",
+       "lv": "millä? (esineistä)",
+       "ipa": "wot … widh"
+      },
+      {
+       "id": "v.5",
+       "en": "the ball",
+       "lv": "pallo",
+       "ipa": "dhe bool"
+      },
+      {
+       "id": "v.6",
+       "en": "throw",
+       "lv": "heittää",
+       "ipa": "throu"
+      },
+      {
+       "id": "v.7",
+       "en": "catch",
+       "lv": "napata, ottaa kiinni",
+       "ipa": "kätš"
+      },
+      {
+       "id": "v.8",
+       "en": "catch again",
+       "lv": "napata taas",
+       "ipa": "kätš eGEN"
+      },
+      {
+       "id": "v.9",
+       "en": "again",
+       "lv": "taas, jälleen",
+       "ipa": "eGEN"
+      },
+      {
+       "id": "v.10",
+       "en": "the caretaker",
+       "lv": "(koulun) vahtimestari",
+       "ipa": "dhe KEÄteika"
+      },
+      {
+       "id": "v.11",
+       "en": "the caretaker",
+       "lv": "(koulun) naisvahtimestari",
+       "ipa": "dhe KEÄteika"
+      },
+      {
+       "id": "v.12",
+       "en": "the broom",
+       "lv": "luuta",
+       "ipa": "dhe bruum"
+      },
+      {
+       "id": "v.13",
+       "en": "sweep",
+       "lv": "lakaista",
+       "ipa": "swiip"
+      },
+      {
+       "id": "v.14",
+       "en": "the floor",
+       "lv": "lattia",
+       "ipa": "dhe floo"
+      },
+      {
+       "id": "v.15",
+       "en": "the cloth",
+       "lv": "rätti",
+       "ipa": "dhe kloth"
+      },
+      {
+       "id": "v.16",
+       "en": "clean, wipe",
+       "lv": "puhdistaa, pyyhkiä",
+       "ipa": "kliin, waip"
+      },
+      {
+       "id": "v.17",
+       "en": "dust",
+       "lv": "pyyhkiä pölyt",
+       "ipa": "dast"
+      },
+      {
+       "id": "v.18",
+       "en": "help",
+       "lv": "auttaa",
+       "ipa": "help"
+      },
+      {
+       "id": "v.19",
+       "en": "thank",
+       "lv": "kiittää",
+       "ipa": "thänk"
+      },
+      {
+       "id": "v.20",
+       "en": "the friend",
+       "lv": "ystävä",
+       "ipa": "dhe frend"
+      },
+      {
+       "id": "v.21",
+       "en": "the friend",
+       "lv": "ystävätär",
+       "ipa": "dhe frend"
+      },
+      {
+       "id": "v.22",
+       "en": "the friends",
+       "lv": "ystävät (miehet ja naiset)",
+       "ipa": "dhe frendz"
+      },
+      {
+       "id": "v.23",
+       "en": "with",
+       "lv": "kanssa, -lla/-llä",
+       "ipa": "widh"
+      },
+      {
+       "id": "v.24",
+       "en": "who … with?",
+       "lv": "kenen kanssa? (ihmisistä)",
+       "ipa": "huu … widh"
+      },
+      {
+       "id": "v.29",
+       "en": "speak to",
+       "lv": "puhua jonkun kanssa",
+       "ipa": "spiik tu"
+      },
+      {
+       "id": "v.25",
+       "en": "the dust",
+       "lv": "pöly",
+       "ipa": "dhe dast"
+      },
+      {
+       "id": "v.26",
+       "en": "the brother",
+       "lv": "veli",
+       "ipa": "dhe BRAdha"
+      },
+      {
+       "id": "v.27",
+       "en": "the sister",
+       "lv": "sisko, sisar",
+       "ipa": "dhe SISta"
+      },
+      {
+       "id": "v.28",
+       "en": "with me, with you",
+       "lv": "minun kanssani, sinun kanssasi",
+       "ipa": "widh mii, widh juu"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Kielioppi",
+   "groups": [
+    {
+     "title": "*with* — kanssa, -lla/-llä",
+     "id": "g-with",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Prepositio *with* vastaa suomen sanaa ”kanssa” tai päätettä -lla/-llä. Substantiivi ei muutu sen jäljessä: *with the spade* — lapiolla, *with the hands* — käsillä."
+      }
+     ]
+    },
+    {
+     "title": "*who … with?* / *what … with?*",
+     "id": "g-withq",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Englannissa on kaksi kysymystä: *who … with?* — kenen kanssa? (ihmisistä), *what … with?* — millä? (esineistä). Kysymyksessä sana *with* on tavallisesti lauseen lopussa."
+      },
+      {
+       "id": "g2.2",
+       "en": "Who is the brother playing with?",
+       "lv": "Kenen kanssa veli leikkii?"
+      },
+      {
+       "id": "g2.3",
+       "en": "What is the boy digging the hole with?",
+       "lv": "Millä poika kaivaa kuoppaa?"
+      }
+     ]
+    },
+    {
+     "title": "Puhua jonkun kanssa — *speak to*",
+     "id": "g-speak",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Verbin *speak* jälkeen suomen sanaa ”kanssa” vastaa tavallisesti *to*. Voi kuulla myös muodon *speak with*, varsinkin Yhdysvalloissa."
+      },
+      {
+       "id": "g3.2",
+       "en": "Who is the brother speaking to?",
+       "lv": "Kenen kanssa veli puhuu?"
+      },
+      {
+       "id": "g3.3",
+       "en": "He is speaking to the girl.",
+       "lv": "Hän puhuu tytön kanssa."
+      }
+     ]
+    },
+    {
+     "title": "*with* + substantiivi",
+     "id": "g-withl",
+     "items": [
+      {
+       "id": "g4.1",
+       "en": "with the spade",
+       "lv": "lapiolla"
+      },
+      {
+       "id": "g4.2",
+       "en": "with the ball",
+       "lv": "pallolla"
+      },
+      {
+       "id": "g4.3",
+       "en": "with the broom",
+       "lv": "luudalla"
+      },
+      {
+       "id": "g4.4",
+       "en": "with the cloth",
+       "lv": "rätillä"
+      },
+      {
+       "id": "g4.5",
+       "en": "with my friend",
+       "lv": "ystäväni kanssa"
+      },
+      {
+       "id": "g4.6",
+       "en": "with my sister",
+       "lv": "sisareni kanssa"
+      },
+      {
+       "id": "g4.7",
+       "en": "with my hands",
+       "lv": "käsilläni"
+      },
+      {
+       "id": "g4.8",
+       "en": "with my friends",
+       "lv": "ystävieni kanssa"
+      },
+      {
+       "id": "g4.9",
+       "en": "with the girls",
+       "lv": "tyttöjen kanssa"
+      },
+      {
+       "id": "g4.10",
+       "lv": "Kehon osien ja perheenjäsenten edessä sanotaan englannissa tavallisesti, kenen ne ovat: *my*, *his*, *her*, *our*. Suomessa sen voi jättää sanomatta: *She is catching the ball with her hands.* — Hän ottaa pallon kiinni käsillä."
+      }
+     ]
+    },
+    {
+     "title": "*with me*, *with you*",
+     "id": "g-withme",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Sanan *with* jälkeen käytetään samoja muotoja kuin oppitunnilla 14: *me, you, him, her, us, them*."
+      },
+      {
+       "id": "g5.2",
+       "en": "with me",
+       "lv": "minun kanssani"
+      },
+      {
+       "id": "g5.3",
+       "en": "with you",
+       "lv": "sinun kanssasi, teidän kanssanne"
+      },
+      {
+       "id": "g5.4",
+       "en": "with him, with her",
+       "lv": "hänen kanssaan"
+      },
+      {
+       "id": "g5.5",
+       "en": "with us",
+       "lv": "meidän kanssamme"
+      },
+      {
+       "id": "g5.6",
+       "en": "with them",
+       "lv": "heidän kanssaan"
+      },
+      {
+       "id": "g5.7",
+       "en": "Are you playing with me?",
+       "lv": "Leikitkö minun kanssani?"
+      },
+      {
+       "id": "g5.8",
+       "en": "Yes, I am playing with you.",
+       "lv": "Kyllä, leikin sinun kanssasi."
+      }
+     ]
+    },
+    {
+     "title": "*again* — taas",
+     "id": "g-again",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "*again* on tavallisesti lauseen lopussa. Verbiin *catch* lisätään sanojen *he* ja *she* jälkeen -es: *catches* (KÄtšiz)."
+      },
+      {
+       "id": "g6.1",
+       "en": "I catch the ball again",
+       "lv": "minä otan pallon taas kiinni"
+      },
+      {
+       "id": "g6.2",
+       "en": "you catch the ball again",
+       "lv": "sinä otat pallon taas kiinni"
+      },
+      {
+       "id": "g6.3",
+       "en": "he / she catches the ball again",
+       "lv": "hän ottaa pallon taas kiinni"
+      },
+      {
+       "id": "g6.4",
+       "en": "we catch the ball again",
+       "lv": "me otamme pallon taas kiinni"
+      },
+      {
+       "id": "g6.5",
+       "en": "you catch the ball again",
+       "lv": "te otatte pallon taas kiinni"
+      },
+      {
+       "id": "g6.6",
+       "en": "they catch the ball again",
+       "lv": "he ottavat pallon taas kiinni"
+      }
+     ]
+    },
+    {
+     "title": "Verbit, joissa on -s ja -ing",
+     "id": "g-formas",
+     "items": [
+      {
+       "id": "g7.1",
+       "en": "I throw, you throw, he throws",
+       "lv": "minä heitän, sinä heität, hän heittää"
+      },
+      {
+       "id": "g7.2",
+       "en": "I sweep, you sweep, he sweeps",
+       "lv": "minä lakaisen, sinä lakaiset, hän lakaisee"
+      },
+      {
+       "id": "g7.3",
+       "en": "dig → he is digging",
+       "lv": "kaivaa → hän kaivaa (nyt); g kirjoitetaan kahdesti"
+      },
+      {
+       "id": "g7.4",
+       "en": "wipe → she is wiping",
+       "lv": "pyyhkiä → hän pyyhkii (nyt); e katoaa"
+      }
+     ]
+    },
+    {
+     "title": "*sweep* / *wipe* / *dust*",
+     "id": "g-sweep",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Kaikki kolme tarkoittavat puhdistamista, mutta niitä käytetään eri tavoin: lakaista, pyyhkiä, pyyhkiä pölyt."
+      },
+      {
+       "id": "g8.2",
+       "en": "sweep",
+       "lv": "lakaista"
+      },
+      {
+       "id": "g8.3",
+       "en": "We are sweeping with the broom.",
+       "lv": "Lakaisemme luudalla."
+      },
+      {
+       "id": "g8.4",
+       "en": "wipe; dust",
+       "lv": "pyyhkiä rätillä; pyyhkiä pölyt"
+      },
+      {
+       "id": "g8.5",
+       "en": "We are dusting.",
+       "lv": "Me pyyhimme pölyjä."
+      },
+      {
+       "id": "g8.6",
+       "en": "We are wiping the board.",
+       "lv": "Me pyyhimme liitutaulua."
+      }
+     ]
+    },
+    {
+     "title": "Kiittää ja auttaa",
+     "id": "g-help",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Verbien *help* ja *thank* jälkeen ihminen mainitaan heti, ilman sanaa *to*: *help the brother* — auttaa veljeä, *thank the sister* — kiittää sisarta."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Ääntäminen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Kirjaimet th voivat ääntyä kahdella tavalla. Soinnillinen: *with* (widh), *brother* (BRAdha). Soinniton: *throw* (throu), *thank* (thänk)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Sanan alussa wh äännetään tavallisesti w:nä: *what* (wot), mutta *who* äännetään (huu)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Sanassa *catch* kirjaimet tch ääntyvät tš: *catch* (kätš)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Kirjaimet ee ääntyvät tavallisesti pitkänä ii:nä: *sweep* (swiip)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Sanassa *friend* ei äännetä kirjainta i: *friend* (frend)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Harjoitus",
+   "intro": "Vastaa yksikössä, sitten monikossa.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "Who does the farmer see? (the hunter, the miller, the carpenter) → The farmer sees the hunter, the miller, the carpenter. → The farmer sees the hunters, the millers, the carpenters.",
+       "lv": "kysymys → yksikkö → monikko"
+      },
+      {
+       "id": "u.2",
+       "en": "What does the farmer see? (the broom, the spade, the garden) → The farmer sees the broom, the spade, the garden. → The farmer sees the brooms, the spades, the gardens.",
+       "lv": "kysymys → yksikkö → monikko"
+      },
+      {
+       "id": "u.3",
+       "en": "Who is the farmer speaking to? (the cousin, the friend, the girl) → The farmer is speaking to the cousin, to the friend, to the girl. → The farmer is speaking to the cousins, to the friends, to the girls.",
+       "lv": "kysymys → yksikkö → monikko"
+      },
+      {
+       "id": "u.4",
+       "en": "What is the farmer working with? (the spade, this axe, that saw) → The farmer is working with the spade, with this axe, with that saw. → The farmer is working with the spades, with these axes, with those saws.",
+       "lv": "kysymys → yksikkö → monikko"
+      },
+      {
+       "id": "u.5",
+       "en": "Who is the farmer helping? (this carpenter, that woman, the young woman) → The farmer is helping this carpenter, that woman, the young woman. → The farmer is helping these carpenters, those women, the young women.",
+       "lv": "kysymys → yksikkö → monikko"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Käännä",
+   "intro": "Sano englanniksi. Vastaus näkyy sen jälkeen kortissa.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kumpi on leveämpi, ovi vai ikkuna?",
+       "en": "Which is wider, the door or the window?",
+       "also": [
+        "What is wider, the door or the window?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ovi on leveämpi kuin ikkuna.",
+       "en": "The door is wider than the window."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Mitä tyttö pyyhkii?",
+       "en": "What is the girl wiping?",
+       "also": [
+        "What's the girl wiping?",
+        "What is the girl cleaning?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Tyttö pyyhkii liitutaulua.",
+       "en": "The girl is wiping the board.",
+       "also": [
+        "The girl is cleaning the board."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Millä tyttö pyyhkii pölyt?",
+       "en": "What is the girl dusting with?",
+       "also": [
+        "What's the girl dusting with?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Kenen kanssa tyttö puhuu?",
+       "en": "Who is the girl speaking to?",
+       "also": [
+        "Who's the girl speaking to?",
+        "Who is the girl talking to?",
+        "Who is the girl speaking with?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Hän puhuu puutarhurin kanssa.",
+       "en": "She is speaking to the gardener.",
+       "also": [
+        "She's speaking to the gardener.",
+        "She is talking to the gardener.",
+        "She is speaking with the gardener."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Puhuuko hän ystävän kanssa?",
+       "en": "Is she speaking to her friend?",
+       "also": [
+        "Is she speaking to a friend?",
+        "Is she talking to her friend?",
+        "Is she speaking with her friend?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Ei, hän puhuu ystävien kanssa.",
+       "en": "No, she is speaking to her friends.",
+       "also": [
+        "No, she's speaking to her friends.",
+        "No, she is talking to her friends.",
+        "No, she is speaking with her friends."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ketä poika auttaa?",
+       "en": "Who is the boy helping?",
+       "also": [
+        "Who's the boy helping?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Hän auttaa puutarhuria.",
+       "en": "He is helping the gardener.",
+       "also": [
+        "He's helping the gardener."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Millä hän leikkaa paperin kahtia?",
+       "en": "What is he cutting the paper in half with?",
+       "also": [
+        "What's he cutting the paper in half with?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Hän leikkaa paperin kahtia saksilla.",
+       "en": "He is cutting the paper in half with the scissors.",
+       "also": [
+        "He's cutting the paper in half with the scissors.",
+        "He is cutting the paper in half with scissors."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Millä veli piirtää?",
+       "en": "What is the brother drawing with?",
+       "also": [
+        "What's the brother drawing with?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Hän piirtää lyijykynällä ja liidulla.",
+       "en": "He is drawing with a pencil and chalk.",
+       "also": [
+        "He's drawing with a pencil and chalk.",
+        "He is drawing with the pencil and the chalk."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Millä pidät lapiota?",
+       "en": "What are you holding the spade with?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Pidän lapiota kädellä.",
+       "en": "I am holding the spade with my hand.",
+       "also": [
+        "I'm holding the spade with my hand."
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Millä me teemme työtä?",
+       "en": "What do we work with?",
+       "also": [
+        "What are we working with?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Teemme työtä käsillä.",
+       "en": "We work with our hands.",
+       "also": [
+        "We are working with our hands."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Millä me näemme?",
+       "en": "What do we see with?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Näemme silmillä.",
+       "en": "We see with our eyes."
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Millä me kuulemme?",
+       "en": "What do we hear with?"
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Kuulemme korvilla.",
+       "en": "We hear with our ears."
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Kenen kanssa veli menee?",
+       "en": "Who is the brother going with?",
+       "also": [
+        "Who's the brother going with?"
+       ]
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "Veli menee isän, äidin, opettajan, sedän, tädin ja serkun kanssa.",
+       "en": "The brother is going with his father, his mother, his teacher, his uncle, his aunt and his cousin.",
+       "also": [
+        "The brother is going with the father, the mother, the teacher, the uncle, the aunt and the cousin."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

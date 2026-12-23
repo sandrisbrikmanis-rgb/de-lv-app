@@ -1,0 +1,591 @@
+{
+ "id": "lesson3",
+ "title": "Oppitunti 3",
+ "subtitle": "Dialogit, sanasto, ääntäminen, kielioppi ja kääntäminen",
+ "intro": "Kolmas oppitunti: dialogit, sanasto, ääntäminen, kielioppi ja kääntäminen.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogit / lauseet",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Who is doing sums and drawing? We are doing sums and drawing.",
+       "lv": "Kuka laskee laskuja ja piirtää? Me laskemme laskuja ja piirrämme."
+      },
+      {
+       "id": "d.2",
+       "en": "Who is coming? Paul and Anna are coming.",
+       "lv": "Kuka tulee? Paul ja Anna tulevat."
+      },
+      {
+       "id": "d.3",
+       "en": "What is here? There is a table here.",
+       "lv": "Mitä tässä on? Tässä on pöytä."
+      },
+      {
+       "id": "d.4",
+       "en": "What is there? There is a bench there.",
+       "lv": "Mitä tuolla on? Tuolla on penkki."
+      },
+      {
+       "id": "d.5",
+       "en": "What is here? There is a book here.",
+       "lv": "Mitä tässä on? Tässä on kirja."
+      },
+      {
+       "id": "d.6",
+       "en": "What is there? There is an exercise book there.",
+       "lv": "Mitä tuolla on? Tuolla on vihko."
+      },
+      {
+       "id": "d.7",
+       "en": "What is hanging here? A picture is hanging here.",
+       "lv": "Mitä tässä riippuu? Tässä riippuu kuva."
+      },
+      {
+       "id": "d.8",
+       "en": "What is hanging there? A board is hanging there.",
+       "lv": "Mitä tuolla riippuu? Tuolla riippuu liitutaulu."
+      },
+      {
+       "id": "d.9",
+       "en": "What is the book like? The book is thick.",
+       "lv": "Millainen kirja on? Kirja on paksu."
+      },
+      {
+       "id": "d.10",
+       "en": "What is the exercise book like? The exercise book is thin.",
+       "lv": "Millainen vihko on? Vihko on ohut."
+      },
+      {
+       "id": "d.11",
+       "en": "What is the bench like? The bench is low.",
+       "lv": "Millainen penkki on? Penkki on matala."
+      },
+      {
+       "id": "d.12",
+       "en": "What is the table like? The table is high.",
+       "lv": "Millainen pöytä on? Pöytä on korkea."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Sanasto",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "who",
+       "lv": "kuka (ihmisestä)",
+       "ipa": "huu"
+      },
+      {
+       "id": "v.2",
+       "en": "what",
+       "lv": "mikä, mitä (esineestä)",
+       "ipa": "wot"
+      },
+      {
+       "id": "v.3",
+       "en": "here",
+       "lv": "täällä, tässä",
+       "ipa": "hia"
+      },
+      {
+       "id": "v.4",
+       "en": "there",
+       "lv": "siellä, tuolla",
+       "ipa": "dheä"
+      },
+      {
+       "id": "v.5",
+       "en": "the table",
+       "lv": "pöytä",
+       "ipa": "dhe TEIbl"
+      },
+      {
+       "id": "v.6",
+       "en": "a table",
+       "lv": "pöytä",
+       "ipa": "e TEIbl"
+      },
+      {
+       "id": "v.7",
+       "en": "the bench",
+       "lv": "penkki",
+       "ipa": "dhe bentš"
+      },
+      {
+       "id": "v.8",
+       "en": "a bench",
+       "lv": "penkki",
+       "ipa": "e bentš"
+      },
+      {
+       "id": "v.9",
+       "en": "there is",
+       "lv": "on (jossakin)",
+       "ipa": "dheär iz"
+      },
+      {
+       "id": "v.10",
+       "en": "is there a book here?",
+       "lv": "onko tässä kirja?",
+       "ipa": "iz dheär e buk hia"
+      },
+      {
+       "id": "v.11",
+       "en": "the book",
+       "lv": "kirja",
+       "ipa": "dhe buk"
+      },
+      {
+       "id": "v.12",
+       "en": "a book",
+       "lv": "kirja",
+       "ipa": "e buk"
+      },
+      {
+       "id": "v.13",
+       "en": "hang",
+       "lv": "riippua",
+       "ipa": "häng"
+      },
+      {
+       "id": "v.14",
+       "en": "hangs",
+       "lv": "riippuu",
+       "ipa": "hängz"
+      },
+      {
+       "id": "v.15",
+       "en": "the picture",
+       "lv": "kuva",
+       "ipa": "dhe PIKtša"
+      },
+      {
+       "id": "v.16",
+       "en": "a picture",
+       "lv": "kuva",
+       "ipa": "e PIKtša"
+      },
+      {
+       "id": "v.17",
+       "en": "the board",
+       "lv": "liitutaulu",
+       "ipa": "dhe bood"
+      },
+      {
+       "id": "v.18",
+       "en": "a board",
+       "lv": "liitutaulu",
+       "ipa": "e bood"
+      },
+      {
+       "id": "v.19",
+       "en": "what is it like?",
+       "lv": "millainen se on?",
+       "ipa": "wot iz it laik"
+      },
+      {
+       "id": "v.20",
+       "en": "is",
+       "lv": "on",
+       "ipa": "iz"
+      },
+      {
+       "id": "v.21",
+       "en": "thick",
+       "lv": "paksu",
+       "ipa": "thik"
+      },
+      {
+       "id": "v.22",
+       "en": "the exercise book",
+       "lv": "vihko",
+       "ipa": "dhii EKsesaiz buk"
+      },
+      {
+       "id": "v.23",
+       "en": "an exercise book",
+       "lv": "vihko",
+       "ipa": "en EKsesaiz buk"
+      },
+      {
+       "id": "v.24",
+       "en": "thin",
+       "lv": "ohut",
+       "ipa": "thin"
+      },
+      {
+       "id": "v.25",
+       "en": "low",
+       "lv": "matala",
+       "ipa": "lou"
+      },
+      {
+       "id": "v.26",
+       "en": "high",
+       "lv": "korkea",
+       "ipa": "hai"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Ääntäminen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Kirjaimilla th on kaksi äännettä. Molemmissa kielen kärki pannaan ylähampaita vasten. Soinniton: *thick* (thik), *thin* (thin). Soinnillinen: *the* (dhe), *there* (dheä)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Kirjain h äännetään sanan alussa tavallisesti: *here* (hia), *hang* (häng). Sanassa *who* kirjainta w ei äännetä: (huu)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Kirjaimia gh ei äännetä sanassa *high*: (hai)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Kirjainta r ei brittiläisessä ääntämisessä kuulu sanan lopussa eikä ennen konsonanttia: *here* (hia), *board* (bood). Jos seuraava sana alkaa vokaalilla, r kuuluu: *there is* (dheär iz)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Kielioppi",
+   "groups": [
+    {
+     "title": "1. Lauseen subjekti",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Lauseen subjekti vastaa kysymykseen *who?* tai *what?*. Sanalla *who* kysytään ihmisiä, sanalla *what* esineitä."
+      },
+      {
+       "id": "g1.2",
+       "en": "Who is singing? — She is singing.",
+       "lv": "Kuka laulaa? — Hän (nainen) laulaa."
+      },
+      {
+       "id": "g1.3",
+       "en": "What is here? — There is a book here.",
+       "lv": "Mitä tässä on? — Tässä on kirja."
+      }
+     ]
+    },
+    {
+     "title": "2. Artikkelit",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Englannin substantiiveilla ei ole sukua, kuten ei suomessakaan. Substantiivin edessä on kuitenkin tavallisesti artikkeli. Sitä ei käännetä. Määräinen artikkeli on *the*, epämääräinen *a* tai *an*."
+      },
+      {
+       "id": "g2.2",
+       "en": "the book — the books",
+       "lv": "määräinen artikkeli: kirja — kirjat"
+      },
+      {
+       "id": "g2.3",
+       "en": "the table — the tables",
+       "lv": "määräinen artikkeli: pöytä — pöydät"
+      },
+      {
+       "id": "g2.4",
+       "en": "a book — some books",
+       "lv": "epämääräinen artikkeli: kirja — muutamia kirjoja"
+      },
+      {
+       "id": "g2.5",
+       "en": "an exercise book — some exercise books",
+       "lv": "*an* on käytössä ennen vokaalia: vihko — muutamia vihkoja"
+      },
+      {
+       "id": "g2.6",
+       "lv": "*a* ja *an* ovat käytössä vain yksikössä. Lisää artikkeleista on kielioppisivulla ”Artikkelit”."
+      }
+     ]
+    },
+    {
+     "title": "3. Erisnimet",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Ihmisten nimien edessä ei käytetä artikkelia."
+      },
+      {
+       "id": "g3.2",
+       "en": "Jack is playing, but Mary is singing.",
+       "lv": "Jack leikkii, mutta Mary laulaa."
+      }
+     ]
+    },
+    {
+     "title": "4. Verbin paikka",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Väitelauseessa on ensin subjekti, sitten verbi. Sanat *here* ja *there* — tässä ja tuolla — ovat tavallisesti lauseen lopussa."
+      },
+      {
+       "id": "g4.2",
+       "en": "A picture is hanging here.",
+       "lv": "Tässä riippuu kuva."
+      },
+      {
+       "id": "g4.3",
+       "en": "The picture is hanging here.",
+       "lv": "Kuva riippuu tässä."
+      }
+     ]
+    },
+    {
+     "title": "5. *there is* ja *there are*",
+     "id": "g-there",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Suomeksi sanotaan, että jossakin on jotakin: ”tässä on pöytä”. Englanniksi lause alkaa tavallisesti sanoilla *there is* — on (jossakin)."
+      },
+      {
+       "id": "g5.2",
+       "en": "There is a table here.",
+       "lv": "Tässä on pöytä."
+      },
+      {
+       "id": "g5.3",
+       "en": "There is a book here.",
+       "lv": "Tässä on kirja."
+      },
+      {
+       "id": "g5.4",
+       "lv": "Sana *there* lauseen alussa ei tarkoita ”tuolla”. Jos haluaa sanoa ”tuolla”, lauseen loppuun pannaan vielä toinen *there*: *There is a bench there.* — Tuolla on penkki."
+      },
+      {
+       "id": "g5.5",
+       "lv": "Jos esine riippuu, voi sanoa *is hanging*."
+      },
+      {
+       "id": "g5.6",
+       "en": "A board is hanging there.",
+       "lv": "Tuolla riippuu liitutaulu."
+      },
+      {
+       "id": "g5.7",
+       "lv": "Ilmauksen *there is* jälkeen tulee tavallisesti *a* tai *an*, ei *the*. Monikossa sanotaan *there are*: *There are two books here.* — Tässä on kaksi kirjaa."
+      },
+      {
+       "id": "g5.8",
+       "lv": "Kysymyksessä *is* ja *are* ovat ensimmäisenä: *Is there a book here?* — Onko tässä kirja?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Käännä",
+   "intro": "Sano englanniksi, mitä tapahtuu juuri nyt. Vastaus näkyy sen jälkeen kortissa.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Lasketko sinä laskuja?",
+       "en": "Are you doing sums?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ei, minä en laske laskuja, minä piirrän.",
+       "en": "No, I am not doing sums; I am drawing.",
+       "also": [
+        "No, I'm not doing sums; I'm drawing."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Mitä tuolla on? (esine)",
+       "en": "What is there?",
+       "also": [
+        "What's there?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Tuolla on pöytä.",
+       "en": "There is a table there.",
+       "also": [
+        "There's a table there."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Mitä tässä on? (esine)",
+       "en": "What is here?",
+       "also": [
+        "What's here?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Tässä on kirja.",
+       "en": "There is a book here.",
+       "also": [
+        "There's a book here.",
+        "Here is a book.",
+        "Here's a book."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Onko kirja ohut?",
+       "en": "Is the book thin?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Ei, kirja on paksu.",
+       "en": "No, the book is thick."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Mikä on ohut?",
+       "en": "What is thin?",
+       "also": [
+        "What's thin?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Vihko on ohut.",
+       "en": "The exercise book is thin."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Millainen penkki on?",
+       "en": "What is the bench like?",
+       "also": [
+        "What's the bench like?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Penkki on matala.",
+       "en": "The bench is low."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Millainen pöytä on?",
+       "en": "What is the table like?",
+       "also": [
+        "What's the table like?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Pöytä on korkea.",
+       "en": "The table is high."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Onko tuolla vihko?",
+       "en": "Is there an exercise book there?"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Kyllä, tuolla on vihko.",
+       "en": "Yes, there is an exercise book there.",
+       "also": [
+        "Yes, there's an exercise book there."
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Tuleeko Paul?",
+       "en": "Is Paul coming?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Ei, Paul ei tule, hän seisoo.",
+       "en": "No, Paul is not coming; he is standing.",
+       "also": [
+        "No, Paul isn't coming; he's standing."
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Mitä tässä riippuu?",
+       "en": "What is hanging here?",
+       "also": [
+        "What's hanging here?"
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Tässä riippuu kuva.",
+       "en": "A picture is hanging here.",
+       "also": [
+        "There is a picture hanging here.",
+        "There's a picture hanging here."
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Mitä tuolla riippuu?",
+       "en": "What is hanging there?",
+       "also": [
+        "What's hanging there?"
+       ]
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Tuolla riippuu liitutaulu.",
+       "en": "A board is hanging there.",
+       "also": [
+        "There is a board hanging there.",
+        "There's a board hanging there."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

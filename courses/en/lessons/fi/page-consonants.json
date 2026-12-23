@@ -1,0 +1,824 @@
+{
+ "id": "pageConsonants",
+ "title": "Konsonantit ja kirjainyhdistelmät",
+ "subtitle": "th, w, r, h, c, g, j, ch, sh, ph, gh, ng, s, t, x, qu",
+ "intro": "Jotkin englannin konsonantit ja kirjainyhdistelmät ääntyvät toisin kuin suomenkielinen odottaisi, ja joitakin kirjaimia ei äännetä lainkaan. Tässä ovat tärkeimmät esimerkit aloittelijalle.",
+ "sections": [
+  {
+   "key": "th",
+   "title": "th",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "th.0",
+       "lv": "Kielen kärki pannaan ylähampaita vasten ja puhalletaan ilmaa. Soinnittoman äänteen merkki on th, soinnillisen dh. Älä sano s, z, t tai d!"
+      },
+      {
+       "id": "th.1",
+       "en": "thin",
+       "lv": "ohut",
+       "ipa": "thin"
+      },
+      {
+       "id": "th.2",
+       "en": "three",
+       "lv": "kolme",
+       "ipa": "thrii"
+      },
+      {
+       "id": "th.3",
+       "en": "mouth",
+       "lv": "suu",
+       "ipa": "mauth"
+      },
+      {
+       "id": "th.4",
+       "en": "this",
+       "lv": "tämä",
+       "ipa": "dhis"
+      },
+      {
+       "id": "th.5",
+       "en": "they",
+       "lv": "he",
+       "ipa": "dhei"
+      },
+      {
+       "id": "th.6",
+       "en": "mother",
+       "lv": "äiti",
+       "ipa": "MAdha"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "w",
+   "title": "w ja v",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "w.0",
+       "lv": "w on hyvin lyhyt u huulet pyöristettyinä. v ääntyy kuten suomen v. Tämä muuttaa merkitystä."
+      },
+      {
+       "id": "w.1",
+       "en": "we",
+       "lv": "me",
+       "ipa": "wii"
+      },
+      {
+       "id": "w.2",
+       "en": "window",
+       "lv": "ikkuna",
+       "ipa": "WINdou"
+      },
+      {
+       "id": "w.3",
+       "en": "what?",
+       "lv": "mikä? mitä?",
+       "ipa": "wot"
+      },
+      {
+       "id": "w.4",
+       "en": "very",
+       "lv": "hyvin, erittäin",
+       "ipa": "VEri"
+      },
+      {
+       "id": "w.5",
+       "en": "wine — vine",
+       "lv": "viini — viiniköynnös",
+       "ipa": "wain — vain"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "r",
+   "title": "r",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "r.0",
+       "lv": "Kielen kärki lähestyy hammasvallia, mutta ei kosketa sitä eikä tärise kuten suomen r:ssä. Isossa-Britanniassa r äännetään vain ennen vokaalia."
+      },
+      {
+       "id": "r.1",
+       "en": "red",
+       "lv": "punainen",
+       "ipa": "red"
+      },
+      {
+       "id": "r.2",
+       "en": "room",
+       "lv": "huone",
+       "ipa": "ruum"
+      },
+      {
+       "id": "r.3",
+       "en": "car",
+       "lv": "auto",
+       "ipa": "kaa"
+      },
+      {
+       "id": "r.4",
+       "en": "door",
+       "lv": "ovi",
+       "ipa": "doo"
+      },
+      {
+       "id": "r.5",
+       "en": "work",
+       "lv": "tehdä työtä",
+       "ipa": "wöök"
+      },
+      {
+       "id": "r.6",
+       "en": "sister",
+       "lv": "sisko, sisar",
+       "ipa": "SISta"
+      },
+      {
+       "id": "r.7",
+       "en": "far — far away",
+       "lv": "kaukana — hyvin kaukana",
+       "ipa": "faa — faar eWEI"
+      },
+      {
+       "id": "r.8",
+       "lv": "Jos seuraava sana alkaa vokaalilla, r kuuluu taas: *far away*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "h",
+   "title": "h",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "h.0",
+       "lv": "h on kevyt uloshengitys, kuten suomen h sanan alussa. Joissakin sanoissa sitä ei äännetä."
+      },
+      {
+       "id": "h.1",
+       "en": "house",
+       "lv": "talo",
+       "ipa": "haus"
+      },
+      {
+       "id": "h.2",
+       "en": "help",
+       "lv": "auttaa",
+       "ipa": "help"
+      },
+      {
+       "id": "h.3",
+       "en": "herb",
+       "lv": "yrtti",
+       "ipa": "hööb"
+      },
+      {
+       "id": "h.4",
+       "en": "hour",
+       "lv": "tunti",
+       "ipa": "aua"
+      },
+      {
+       "id": "h.5",
+       "en": "honest",
+       "lv": "rehellinen",
+       "ipa": "Onist"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "c",
+   "title": "c",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "c.0",
+       "lv": "Ennen kirjaimia e, i ja y kirjain c ääntyy tavallisesti s:nä, muualla tavallisesti k:na (ch on käsitelty erikseen). Se ei koskaan äänny ts."
+      },
+      {
+       "id": "c.1",
+       "en": "city",
+       "lv": "kaupunki",
+       "ipa": "SIti"
+      },
+      {
+       "id": "c.2",
+       "en": "pencil",
+       "lv": "lyijykynä",
+       "ipa": "PENsl"
+      },
+      {
+       "id": "c.3",
+       "en": "cat",
+       "lv": "kissa",
+       "ipa": "kät"
+      },
+      {
+       "id": "c.4",
+       "en": "cup",
+       "lv": "kuppi",
+       "ipa": "kap"
+      },
+      {
+       "id": "c.5",
+       "en": "clean",
+       "lv": "puhdas",
+       "ipa": "kliin"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "g",
+   "title": "g, j, dge ja y",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "g.0",
+       "lv": "g ääntyy tavallisesti kuten g sanassa ”gorilla”. Ennen kirjaimia e, i ja y se ääntyy usein dž. j ja dge ääntyvät aina dž, mutta y sanan alussa kuten suomen j."
+      },
+      {
+       "id": "g.1",
+       "en": "garden",
+       "lv": "puutarha",
+       "ipa": "GAAden"
+      },
+      {
+       "id": "g.2",
+       "en": "page",
+       "lv": "sivu",
+       "ipa": "peidž"
+      },
+      {
+       "id": "g.3",
+       "en": "orange",
+       "lv": "appelsiini",
+       "ipa": "Orindž"
+      },
+      {
+       "id": "g.4",
+       "en": "job",
+       "lv": "työpaikka, työ",
+       "ipa": "džob"
+      },
+      {
+       "id": "g.5",
+       "en": "bridge",
+       "lv": "silta",
+       "ipa": "bridž"
+      },
+      {
+       "id": "g.6",
+       "en": "yes",
+       "lv": "kyllä",
+       "ipa": "jes"
+      },
+      {
+       "id": "g.7",
+       "en": "young",
+       "lv": "nuori",
+       "ipa": "jang"
+      },
+      {
+       "id": "g.8",
+       "lv": "Poikkeuksia, joissa g ääntyy g:nä ennen kirjaimia e ja i: *get* (get), *give* (giv), *girl* (gööl)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ch",
+   "title": "ch, tch ja sh",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "ch.0",
+       "lv": "ch ja tch ääntyvät tavallisesti tš, sh ääntyy š. Joissakin sanoissa ch ääntyy k:na tai š:nä."
+      },
+      {
+       "id": "ch.1",
+       "en": "child",
+       "lv": "lapsi",
+       "ipa": "tšaild"
+      },
+      {
+       "id": "ch.2",
+       "en": "lunch",
+       "lv": "lounas",
+       "ipa": "lantš"
+      },
+      {
+       "id": "ch.3",
+       "en": "watch",
+       "lv": "katsella; rannekello",
+       "ipa": "wotš"
+      },
+      {
+       "id": "ch.4",
+       "en": "shoe",
+       "lv": "kenkä",
+       "ipa": "šuu"
+      },
+      {
+       "id": "ch.5",
+       "en": "fish",
+       "lv": "kala",
+       "ipa": "fiš"
+      },
+      {
+       "id": "ch.6",
+       "en": "school",
+       "lv": "koulu",
+       "ipa": "skuul"
+      },
+      {
+       "id": "ch.7",
+       "en": "machine",
+       "lv": "kone, laite",
+       "ipa": "meŠIIN"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ph",
+   "title": "ph ja gh",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "ph.0",
+       "lv": "ph ääntyy f:nä. Kirjaimia gh ei tavallisesti äännetä, mutta joidenkin sanojen lopussa ne ääntyvät f:nä."
+      },
+      {
+       "id": "ph.1",
+       "en": "phone",
+       "lv": "puhelin",
+       "ipa": "foun"
+      },
+      {
+       "id": "ph.2",
+       "en": "photo",
+       "lv": "valokuva",
+       "ipa": "FOUtou"
+      },
+      {
+       "id": "ph.3",
+       "en": "night",
+       "lv": "yö",
+       "ipa": "nait"
+      },
+      {
+       "id": "ph.4",
+       "en": "daughter",
+       "lv": "tytär",
+       "ipa": "DOOta"
+      },
+      {
+       "id": "ph.5",
+       "en": "enough",
+       "lv": "tarpeeksi",
+       "ipa": "iNAF"
+      },
+      {
+       "id": "ph.6",
+       "en": "laugh",
+       "lv": "nauraa",
+       "ipa": "laaf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "klusie",
+   "title": "Kirjaimet, joita ei äännetä",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.1",
+       "en": "knife",
+       "lv": "veitsi — k ennen n:ää",
+       "ipa": "naif"
+      },
+      {
+       "id": "k.2",
+       "en": "know",
+       "lv": "tietää — k ennen n:ää",
+       "ipa": "nou"
+      },
+      {
+       "id": "k.3",
+       "en": "write",
+       "lv": "kirjoittaa — w ennen r:ää",
+       "ipa": "rait"
+      },
+      {
+       "id": "k.4",
+       "en": "who?",
+       "lv": "kuka? — w",
+       "ipa": "huu"
+      },
+      {
+       "id": "k.5",
+       "en": "climb",
+       "lv": "kiivetä — b m:n jälkeen",
+       "ipa": "klaim"
+      },
+      {
+       "id": "k.6",
+       "en": "listen",
+       "lv": "kuunnella — t",
+       "ipa": "LIsen"
+      },
+      {
+       "id": "k.7",
+       "en": "talk",
+       "lv": "puhua — l",
+       "ipa": "took"
+      },
+      {
+       "id": "k.8",
+       "en": "answer",
+       "lv": "vastata; vastaus — w",
+       "ipa": "AANsa"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ng",
+   "title": "ng",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "ng.0",
+       "lv": "ng on sanan lopussa yksi nenä-äänne, eikä g:tä kuulu erikseen. Joidenkin sanojen keskellä g kuitenkin äännetään."
+      },
+      {
+       "id": "ng.1",
+       "en": "sing",
+       "lv": "laulaa",
+       "ipa": "sing"
+      },
+      {
+       "id": "ng.2",
+       "en": "long",
+       "lv": "pitkä",
+       "ipa": "long"
+      },
+      {
+       "id": "ng.3",
+       "en": "singing",
+       "lv": "laulaen; laulaminen",
+       "ipa": "SINGing"
+      },
+      {
+       "id": "ng.4",
+       "en": "finger",
+       "lv": "sormi",
+       "ipa": "FINGga"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "s",
+   "title": "s ja pääte -s",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s1.0",
+       "lv": "Sanan alussa s ääntyy tavallisesti kuten suomen s. Vokaalien välissä ja sanan lopussa se ääntyy usein z:na, joissakin sanoissa š:nä tai ž:nä."
+      },
+      {
+       "id": "s1.1",
+       "en": "sister",
+       "lv": "sisko, sisar",
+       "ipa": "SISta"
+      },
+      {
+       "id": "s1.2",
+       "en": "rose",
+       "lv": "ruusu",
+       "ipa": "rouz"
+      },
+      {
+       "id": "s1.3",
+       "en": "sugar",
+       "lv": "sokeri",
+       "ipa": "ŠUga"
+      },
+      {
+       "id": "s1.4",
+       "en": "television",
+       "lv": "televisio",
+       "ipa": "TElivižn"
+      }
+     ]
+    },
+    {
+     "title": "Pääte -s",
+     "items": [
+      {
+       "id": "s2.0",
+       "lv": "Pääte -s ääntyy s:nä äänteiden p, t, k, f ja th jälkeen, mutta muualla z:na. Äänteiden s, z, š, tš, ž, dž jälkeen se äännetään omana tavunaan (iz)."
+      },
+      {
+       "id": "s2.1",
+       "en": "books",
+       "lv": "kirjat",
+       "ipa": "buks"
+      },
+      {
+       "id": "s2.2",
+       "en": "she works",
+       "lv": "hän tekee työtä",
+       "ipa": "šii wööks"
+      },
+      {
+       "id": "s2.3",
+       "en": "beds",
+       "lv": "sängyt",
+       "ipa": "bedz"
+      },
+      {
+       "id": "s2.4",
+       "en": "he plays",
+       "lv": "hän leikkii",
+       "ipa": "hii pleiz"
+      },
+      {
+       "id": "s2.5",
+       "en": "houses",
+       "lv": "talot",
+       "ipa": "HAUziz"
+      },
+      {
+       "id": "s2.6",
+       "en": "she watches",
+       "lv": "hän katselee",
+       "ipa": "šii WOtšiz"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "t",
+   "title": "p, t, k",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.0",
+       "lv": "Painollisen tavun alussa p, t ja k äännetään pienen uloshengityksen kanssa, toisin kuin suomessa. Äänteen s jälkeen uloshengitystä ei ole: *speak*."
+      },
+      {
+       "id": "t.1",
+       "en": "pen",
+       "lv": "kynä",
+       "ipa": "pen"
+      },
+      {
+       "id": "t.2",
+       "en": "tea",
+       "lv": "tee",
+       "ipa": "tii"
+      },
+      {
+       "id": "t.3",
+       "en": "key",
+       "lv": "avain",
+       "ipa": "kii"
+      },
+      {
+       "id": "t.4",
+       "en": "speak",
+       "lv": "puhua",
+       "ipa": "spiik"
+      }
+     ]
+    },
+    {
+     "title": "t sanan keskellä",
+     "items": [
+      {
+       "id": "t2.0",
+       "lv": "Isossa-Britanniassa vokaalien välissä oleva t äännetään tavallisesti selvästi. Yhdysvalloissa se ääntyy ennen painotonta tavua nopeasti ja pehmeästi, melkein kuten d."
+      },
+      {
+       "id": "t2.1",
+       "en": "water",
+       "lv": "vesi",
+       "ipa": "WOOta"
+      },
+      {
+       "id": "t2.2",
+       "en": "letter",
+       "lv": "kirje",
+       "ipa": "LEta"
+      },
+      {
+       "id": "t2.3",
+       "en": "better",
+       "lv": "parempi; paremmin",
+       "ipa": "BEta"
+      },
+      {
+       "id": "t2.4",
+       "en": "little",
+       "lv": "pieni",
+       "ipa": "LItl"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ju",
+   "title": "new, student, Tuesday",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "j.0",
+       "lv": "Jos pitkä uu kirjoitetaan kirjaimilla u, ue tai ew, Isossa-Britanniassa kuuluu äänteiden n, t ja d jälkeen tavallisesti j. Yhdysvalloissa tätä j:tä ei sanota. Sanoissa *do*, *two* ja *too* ei ole j:tä missään."
+      },
+      {
+       "id": "j.1",
+       "en": "new",
+       "lv": "nuori",
+       "ipa": "njuu"
+      },
+      {
+       "id": "j.2",
+       "en": "student",
+       "lv": "opiskelija",
+       "ipa": "STJUUdnt"
+      },
+      {
+       "id": "j.3",
+       "en": "Tuesday",
+       "lv": "tiistai",
+       "ipa": "TJUUZdei"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "beigas",
+   "title": "Konsonantit sanan lopussa",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "b.0",
+       "lv": "Älä muuta sanan lopussa äänteitä b, d, g ja v äänteiksi p, t, k ja f, koska se muuttaa merkitystä. Vokaali äännetään pidempänä ennen äänteitä b, d, g ja v."
+      },
+      {
+       "id": "b.1",
+       "en": "bed — bet",
+       "lv": "sänky — lyödä vetoa",
+       "ipa": "bed — bet"
+      },
+      {
+       "id": "b.2",
+       "en": "bag — back",
+       "lv": "laukku — selkä",
+       "ipa": "bäg — bäk"
+      },
+      {
+       "id": "b.3",
+       "en": "leave — leaf",
+       "lv": "lähteä — puun lehti",
+       "ipa": "liiv — liif"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "x",
+   "title": "x ja qu",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "x.0",
+       "lv": "x ääntyy tavallisesti ks, mutta ennen painollista vokaalia usein gz. qu ääntyy kw."
+      },
+      {
+       "id": "x.1",
+       "en": "taxi",
+       "lv": "taksi",
+       "ipa": "TÄKsi"
+      },
+      {
+       "id": "x.2",
+       "en": "box",
+       "lv": "laatikko",
+       "ipa": "boks"
+      },
+      {
+       "id": "x.3",
+       "en": "exam",
+       "lv": "koe, tentti",
+       "ipa": "igZÄM"
+      },
+      {
+       "id": "x.4",
+       "en": "quick",
+       "lv": "nopea",
+       "ipa": "kwik"
+      },
+      {
+       "id": "x.5",
+       "en": "question",
+       "lv": "kysymys",
+       "ipa": "KWEStšn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kopsavilkums",
+   "title": "Yhteenveto",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s.1",
+       "lv": "*th* → th tai dh, kielen kärki ylähampaita vasten"
+      },
+      {
+       "id": "s.2",
+       "lv": "*w* → lyhyt u huulet pyöristettyinä"
+      },
+      {
+       "id": "s.3",
+       "lv": "*r* → Isossa-Britanniassa vain ennen vokaalia, Yhdysvalloissa aina"
+      },
+      {
+       "id": "s.4",
+       "lv": "*ce*, *ci*, *cy* → s"
+      },
+      {
+       "id": "s.5",
+       "lv": "*j*, *dge* → dž"
+      },
+      {
+       "id": "s.6",
+       "lv": "*ch*, *tch* → tš; *sh* → š"
+      },
+      {
+       "id": "s.7",
+       "lv": "*ph* → f; kirjaimia *gh* ei tavallisesti äännetä"
+      },
+      {
+       "id": "s.8",
+       "lv": "*kn* → n; *wr* → r"
+      },
+      {
+       "id": "s.9",
+       "lv": "*qu* → kw; *x* → ks tai gz"
+      },
+      {
+       "id": "s.10",
+       "lv": "pääte *-s* → s, z tai iz"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

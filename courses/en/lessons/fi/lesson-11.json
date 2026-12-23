@@ -1,0 +1,837 @@
+{
+ "id": "lesson11",
+ "title": "Oppitunti 11",
+ "subtitle": "have, not any / no, omistaminen ja yhdyssubstantiivit",
+ "intro": "Yhdestoista oppitunti: have, kielto sanoilla not any ja no, omistamisen ilmaiseminen, yhdyssubstantiivit ja sanajärjestys sanan because kanssa.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogit / lauseet",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I have a brother.",
+       "lv": "Minulla on veli."
+      },
+      {
+       "id": "d.2",
+       "en": "You have a brother.",
+       "lv": "Sinulla on veli."
+      },
+      {
+       "id": "d.3",
+       "en": "He has a brother.",
+       "lv": "Hänellä (miehellä) on veli."
+      },
+      {
+       "id": "d.4",
+       "en": "She has a brother.",
+       "lv": "Hänellä (naisella) on veli."
+      },
+      {
+       "id": "d.5",
+       "en": "The child has a brother.",
+       "lv": "Lapsella on veli."
+      },
+      {
+       "id": "d.6",
+       "en": "We have a brother.",
+       "lv": "Meillä on veli."
+      },
+      {
+       "id": "d.7",
+       "en": "You have a brother.",
+       "lv": "Teillä on veli."
+      },
+      {
+       "id": "d.8",
+       "en": "They have a brother.",
+       "lv": "Heillä on veli."
+      },
+      {
+       "id": "d.9",
+       "en": "I do not have any brothers.",
+       "lv": "Minulla ei ole yhtään veljeä."
+      },
+      {
+       "id": "d.10",
+       "en": "You do not have any brothers.",
+       "lv": "Sinulla ei ole yhtään veljeä."
+      },
+      {
+       "id": "d.11",
+       "en": "He does not have any brothers.",
+       "lv": "Hänellä (miehellä) ei ole yhtään veljeä."
+      },
+      {
+       "id": "d.12",
+       "en": "She does not have any brothers.",
+       "lv": "Hänellä (naisella) ei ole yhtään veljeä."
+      },
+      {
+       "id": "d.13",
+       "en": "The child does not have any brothers.",
+       "lv": "Lapsella ei ole yhtään veljeä."
+      },
+      {
+       "id": "d.14",
+       "en": "We do not have any brothers.",
+       "lv": "Meillä ei ole yhtään veljeä."
+      },
+      {
+       "id": "d.15",
+       "en": "You do not have any brothers.",
+       "lv": "Teillä ei ole yhtään veljeä."
+      },
+      {
+       "id": "d.16",
+       "en": "They do not have any brothers.",
+       "lv": "Heillä ei ole yhtään veljeä."
+      },
+      {
+       "id": "d.17",
+       "en": "I have a room.",
+       "lv": "Minulla on huone."
+      },
+      {
+       "id": "d.18",
+       "en": "The room is not big, but it is bright and warm.",
+       "lv": "Huone ei ole suuri, mutta se on valoisa ja lämmin."
+      },
+      {
+       "id": "d.19",
+       "en": "The room has a window.",
+       "lv": "Huoneessa on ikkuna."
+      },
+      {
+       "id": "d.20",
+       "en": "The window is wide.",
+       "lv": "Ikkuna on leveä."
+      },
+      {
+       "id": "d.21",
+       "en": "You have a desk.",
+       "lv": "Sinulla on kirjoituspöytä."
+      },
+      {
+       "id": "d.22",
+       "en": "There are three books there.",
+       "lv": "Tuolla on kolme kirjaa."
+      },
+      {
+       "id": "d.23",
+       "en": "Anna has a pen, a pencil and a rubber.",
+       "lv": "Annalla on kynä, lyijykynä ja pyyhekumi."
+      },
+      {
+       "id": "d.24",
+       "en": "Anna is writing and asks, “Frank, are you writing too?”",
+       "lv": "Anna kirjoittaa ja kysyy: ”Frank, kirjoitatko sinäkin?”"
+      },
+      {
+       "id": "d.25",
+       "en": "Frank answers, “I cannot write. I do not have an exercise book, a pencil or a rubber.”",
+       "lv": "Frank vastaa: ”Minä en voi kirjoittaa. Minulla ei ole vihkoa, lyijykynää eikä pyyhekumia.”"
+      },
+      {
+       "id": "d.26",
+       "en": "Anna says, “Take this exercise book and this pencil. We will work together.”",
+       "lv": "Anna sanoo: ”Ota tämä vihko ja tämä lyijykynä. Me teemme työtä yhdessä.”"
+      },
+      {
+       "id": "d.27",
+       "en": "Anna and Frank often work together.",
+       "lv": "Anna ja Frank tekevät usein työtä yhdessä."
+      },
+      {
+       "id": "d.28",
+       "en": "They are friends.",
+       "lv": "He ovat ystäviä."
+      },
+      {
+       "id": "d.29",
+       "en": "What do you have? I have a wardrobe, a table and two chairs.",
+       "lv": "Mitä sinulla on? Minulla on kaappi, pöytä ja kaksi tuolia."
+      },
+      {
+       "id": "d.30",
+       "en": "What do you have? We have a table lamp, a bookshelf and a map.",
+       "lv": "Mitä teillä on? Meillä on pöytälamppu, kirjahylly ja kartta."
+      },
+      {
+       "id": "d.31",
+       "en": "Who is happy?",
+       "lv": "Kuka on onnellinen?"
+      },
+      {
+       "id": "d.32",
+       "en": "I am happy because I have a father and a mother.",
+       "lv": "Minä olen onnellinen, koska minulla on isä ja äiti."
+      },
+      {
+       "id": "d.33",
+       "en": "We are happy because we have brothers and sisters.",
+       "lv": "Me olemme onnellisia, koska meillä on veljiä ja sisaria."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Sanasto",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "I have",
+       "lv": "minulla on",
+       "ipa": "ai häv"
+      },
+      {
+       "id": "v.2",
+       "en": "you have",
+       "lv": "sinulla on",
+       "ipa": "juu häv"
+      },
+      {
+       "id": "v.3",
+       "en": "he has",
+       "lv": "hänellä on",
+       "ipa": "hii häz"
+      },
+      {
+       "id": "v.4",
+       "en": "we have",
+       "lv": "meillä on",
+       "ipa": "wii häv"
+      },
+      {
+       "id": "v.5",
+       "en": "you have",
+       "lv": "teillä on",
+       "ipa": "juu häv"
+      },
+      {
+       "id": "v.6",
+       "en": "they have",
+       "lv": "heillä on",
+       "ipa": "dhei häv"
+      },
+      {
+       "id": "v.7",
+       "en": "the brother",
+       "lv": "veli",
+       "ipa": "dhe BRAdha"
+      },
+      {
+       "id": "v.8",
+       "en": "the brothers",
+       "lv": "veljet",
+       "ipa": "dhe BRAdhaz"
+      },
+      {
+       "id": "v.9",
+       "en": "the room",
+       "lv": "huone",
+       "ipa": "dhe ruum"
+      },
+      {
+       "id": "v.10",
+       "en": "is not",
+       "lv": "ei ole",
+       "ipa": "iz not"
+      },
+      {
+       "id": "v.11",
+       "en": "big",
+       "lv": "suuri, iso",
+       "ipa": "big"
+      },
+      {
+       "id": "v.12",
+       "en": "bright",
+       "lv": "valoisa",
+       "ipa": "brait"
+      },
+      {
+       "id": "v.13",
+       "en": "warm",
+       "lv": "lämmin",
+       "ipa": "woom"
+      },
+      {
+       "id": "v.14",
+       "en": "wide",
+       "lv": "leveä",
+       "ipa": "waid"
+      },
+      {
+       "id": "v.15",
+       "en": "the desk",
+       "lv": "kirjoituspöytä",
+       "ipa": "dhe desk"
+      },
+      {
+       "id": "v.16",
+       "en": "there",
+       "lv": "siellä, tuolla",
+       "ipa": "dheä"
+      },
+      {
+       "id": "v.17",
+       "en": "not any",
+       "lv": "ei yhtään, ei mikään",
+       "ipa": "not ENi"
+      },
+      {
+       "id": "v.18",
+       "en": "together",
+       "lv": "yhdessä",
+       "ipa": "teGEdha"
+      },
+      {
+       "id": "v.19",
+       "en": "often",
+       "lv": "usein",
+       "ipa": "OFen"
+      },
+      {
+       "id": "v.20",
+       "en": "the friend",
+       "lv": "ystävä",
+       "ipa": "dhe frend"
+      },
+      {
+       "id": "v.21",
+       "en": "the friends",
+       "lv": "ystävät",
+       "ipa": "dhe frendz"
+      },
+      {
+       "id": "v.22",
+       "en": "the wardrobe",
+       "lv": "kaappi",
+       "ipa": "dhe WOOdroub"
+      },
+      {
+       "id": "v.23",
+       "en": "the chair",
+       "lv": "tuoli",
+       "ipa": "dhe tšeä"
+      },
+      {
+       "id": "v.24",
+       "en": "the chairs",
+       "lv": "tuolit",
+       "ipa": "dhe tšeäz"
+      },
+      {
+       "id": "v.25",
+       "en": "the table lamp",
+       "lv": "pöytälamppu",
+       "ipa": "dhe TEIBl lämp"
+      },
+      {
+       "id": "v.26",
+       "en": "the bookshelf",
+       "lv": "kirjahylly",
+       "ipa": "dhe BUKšelf"
+      },
+      {
+       "id": "v.27",
+       "en": "the map",
+       "lv": "kartta",
+       "ipa": "dhe mäp"
+      },
+      {
+       "id": "v.28",
+       "en": "the rubber",
+       "lv": "pyyhekumi",
+       "ipa": "dhe RABa"
+      },
+      {
+       "id": "v.29",
+       "en": "happy",
+       "lv": "onnellinen",
+       "ipa": "HÄpi"
+      },
+      {
+       "id": "v.30",
+       "en": "because",
+       "lv": "koska",
+       "ipa": "biKOZ"
+      },
+      {
+       "id": "v.31",
+       "en": "the sister",
+       "lv": "sisko, sisar",
+       "ipa": "dhe SISta"
+      },
+      {
+       "id": "v.32",
+       "en": "the sisters",
+       "lv": "sisaret",
+       "ipa": "dhe SIStaz"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Ääntäminen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Kirjain h äännetään sanan alussa kevyenä uloshengityksenä kuten suomen h sanassa ”hattu”: *have* (häv), *happy* (HÄpi)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Kirjaimet th äännetään sanan keskellä vokaalien välissä usein soinnillisina, merkkinä dh: *brother* (BRAdha), *together* (teGEdha)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Sanassa *friend* kirjaimet ie äännetään lyhyenä e:nä: (frend). Sanassa *often* monet eivät äännä t:tä: (OFen). Myös t:n kanssa se on oikein."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Kielioppi",
+   "groups": [
+    {
+     "title": "*have* — omistaminen",
+     "id": "g-have",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "Verbillä *have* ilmaistaan englannissa omistamista. Suomessa sanotaan: minulla on, sinulla on, hänellä on jne. Sanojen *he*, *she* ja *it* jälkeen muoto on *has*."
+      },
+      {
+       "id": "g1.1",
+       "en": "I have",
+       "lv": "minulla on"
+      },
+      {
+       "id": "g1.2",
+       "en": "you have",
+       "lv": "sinulla on"
+      },
+      {
+       "id": "g1.3",
+       "en": "he / she has",
+       "lv": "hänellä on"
+      },
+      {
+       "id": "g1.4",
+       "en": "we have",
+       "lv": "meillä on"
+      },
+      {
+       "id": "g1.5",
+       "en": "you have",
+       "lv": "teillä on"
+      },
+      {
+       "id": "g1.6",
+       "en": "they have",
+       "lv": "heillä on"
+      }
+     ]
+    },
+    {
+     "title": "Suomen ”minulla” ja englannin subjekti",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Suomessa omistaja on adessiivissa (minulla, isällä). Englannissa se on subjekti ja tulee ensimmäisenä: *I*, *the father*."
+      },
+      {
+       "id": "g2.2",
+       "en": "I have a table.",
+       "lv": "Minulla on pöytä."
+      },
+      {
+       "id": "g2.3",
+       "en": "The father has a book.",
+       "lv": "Isällä on kirja."
+      },
+      {
+       "id": "g2.4",
+       "en": "They have a pencil.",
+       "lv": "Heillä on lyijykynä."
+      }
+     ]
+    },
+    {
+     "title": "Kysymys ja kielto",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Kuten muidenkin verbien kanssa, apuna on *do* tai *does*. Sanan *does* jälkeen sanotaan *have*, ei *has*."
+      },
+      {
+       "id": "g3.2",
+       "en": "Do you have a desk?",
+       "lv": "Onko sinulla kirjoituspöytä?"
+      },
+      {
+       "id": "g3.3",
+       "en": "Does he have a desk?",
+       "lv": "Onko hänellä kirjoituspöytä?"
+      },
+      {
+       "id": "g3.4",
+       "en": "He does not have a desk.",
+       "lv": "Hänellä ei ole kirjoituspöytää."
+      }
+     ]
+    },
+    {
+     "title": "*have got* — puhekielessä",
+     "id": "g-got",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Isossa-Britanniassa sanotaan puheessa hyvin usein *have got*. Merkitys on sama: *I have got* = *I have*. Lyhyesti: *I've got*, *he's got*."
+      },
+      {
+       "id": "g4.2",
+       "en": "I have got a brother.",
+       "lv": "Minulla on veli."
+      },
+      {
+       "id": "g4.3",
+       "en": "Have you got a brother?",
+       "lv": "Onko sinulla veli?"
+      },
+      {
+       "id": "g4.4",
+       "en": "He has not got a brother.",
+       "lv": "Hänellä ei ole veljeä."
+      }
+     ]
+    },
+    {
+     "title": "*have* — imperatiivi",
+     "id": "g-pav",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "Have patience!",
+       "lv": "Kärsivällisyyttä! (sinulle tai teille)"
+      },
+      {
+       "id": "g5.2",
+       "en": "Mrs Miller, please have patience!",
+       "lv": "Rouva Miller, kärsivällisyyttä, olkaa hyvä!"
+      },
+      {
+       "id": "g5.3",
+       "en": "Have a nice day!",
+       "lv": "Hyvää päivänjatkoa!"
+      }
+     ]
+    },
+    {
+     "title": "Kielto sanoilla *not any* ja *no*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Suomessa sanotaan ”ei ole yhtään”. Samoin englannissa kielto ilmaistaan vain kerran: joko *not ... any* tai *no*."
+      },
+      {
+       "id": "g6.2",
+       "en": "I do not have any brothers.",
+       "lv": "Minulla ei ole yhtään veljeä."
+      },
+      {
+       "id": "g6.3",
+       "en": "I have no brothers.",
+       "lv": "Minulla ei ole yhtään veljeä."
+      },
+      {
+       "id": "g6.4",
+       "lv": "Sanojen *any* ja *no* jälkeen laskettavat substantiivit ovat tavallisesti monikossa. Jos kielletään useita asioita, ne yhdistetään sanalla *or*: *I do not have a pen or a pencil.* — Minulla ei ole kynää eikä lyijykynää."
+      }
+     ]
+    },
+    {
+     "title": "Sanajärjestys sanan *because* kanssa",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*because* tarkoittaa ”koska”. Sen jälkeen sanajärjestys ei muutu. Toisin kuin suomessa, sanan *because* edessä ei tavallisesti ole pilkkua."
+      },
+      {
+       "id": "g7.2",
+       "en": "I am happy because I have brothers.",
+       "lv": "Minä olen onnellinen, koska minulla on veljiä."
+      },
+      {
+       "id": "g7.3",
+       "en": "We are happy because we have sisters.",
+       "lv": "Me olemme onnellisia, koska meillä on sisaria."
+      }
+     ]
+    },
+    {
+     "title": "Kenen se on? Pääte *'s*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Omistaja mainitaan ensin ja siihen lisätään *'s*. Jos sana on monikossa ja sen lopussa on -s, lisätään vain heittomerkki."
+      },
+      {
+       "id": "g8.2",
+       "en": "Anna's book",
+       "lv": "Annan kirja"
+      },
+      {
+       "id": "g8.3",
+       "en": "the teacher's desk",
+       "lv": "opettajan kirjoituspöytä"
+      },
+      {
+       "id": "g8.4",
+       "en": "the pupils' books",
+       "lv": "oppilaiden kirjat"
+      }
+     ]
+    },
+    {
+     "title": "Yhdyssubstantiivit",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Kaksi substantiivia pannaan peräkkäin. Viimeinen sana on pääsana, ensimmäinen kertoo, millainen se on. Osa yhdyssanoista kirjoitetaan yhteen, osa erikseen. Paino on tavallisesti ensimmäisellä sanalla."
+      },
+      {
+       "id": "g9.2",
+       "en": "the table + the lamp = the table lamp",
+       "lv": "pöytälamppu"
+      },
+      {
+       "id": "g9.3",
+       "en": "the book + the shelf = the bookshelf",
+       "lv": "kirjahylly"
+      },
+      {
+       "id": "g9.4",
+       "en": "the exercise + the book = the exercise book",
+       "lv": "vihko"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Käännä",
+   "intro": "Sano englanniksi. Vastaus näkyy sen jälkeen kortissa.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Mitä sinulla on?",
+       "en": "What do you have?",
+       "also": [
+        "What have you got?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Minulla on kirjoja.",
+       "en": "I have books.",
+       "also": [
+        "I have some books.",
+        "I've got books."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Millaisia kirjat ovat?",
+       "en": "What are the books like?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Kirjat ovat paksuja.",
+       "en": "The books are thick."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Rouva Miller, onko Teillä vihkoja?",
+       "en": "Mrs Miller, do you have any exercise books?",
+       "also": [
+        "Mrs Miller, do you have exercise books?",
+        "Mrs Miller, have you got any exercise books?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Minulla ei ole yhtään vihkoa.",
+       "en": "I do not have any exercise books.",
+       "also": [
+        "I don't have any exercise books.",
+        "I have no exercise books.",
+        "I haven't got any exercise books."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Frankilla ei ole lyijykynää eikä pyyhekumia.",
+       "en": "Frank does not have a pencil or a rubber.",
+       "also": [
+        "Frank doesn't have a pencil or a rubber.",
+        "Frank does not have any pencils or rubbers.",
+        "Frank has no pencil and no rubber.",
+        "Frank hasn't got a pencil or a rubber."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Millainen huone on?",
+       "en": "What is the room like?",
+       "also": [
+        "What's the room like?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Huone on suuri, valoisa ja lämmin.",
+       "en": "The room is big, bright and warm.",
+       "also": [
+        "The room is large, bright and warm."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Onko sinulla kirjoituspöytä?",
+       "en": "Do you have a desk?",
+       "also": [
+        "Have you got a desk?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kyllä, minulla on kirjoituspöytä ja pöytälamppu.",
+       "en": "Yes, I have a desk and a table lamp.",
+       "also": [
+        "Yes, I've got a desk and a table lamp."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Mitä opettajalla on?",
+       "en": "What does the teacher have?",
+       "also": [
+        "What has the teacher got?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Opettajalla on paljon kirjoja ja kirjahylly.",
+       "en": "The teacher has many books and a bookshelf.",
+       "also": [
+        "The teacher has a lot of books and a bookshelf."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Kuka on onnellinen?",
+       "en": "Who is happy?",
+       "also": [
+        "Who's happy?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Lapsi on onnellinen, koska hänellä on isä ja äiti.",
+       "en": "The child is happy because he has a father and a mother.",
+       "also": [
+        "The child is happy because she has a father and a mother.",
+        "The child is happy because the child has a father and a mother."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Mitä Anna tekee?",
+       "en": "What is Anna doing?",
+       "also": [
+        "What's Anna doing?"
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Hän kirjoittaa.",
+       "en": "She is writing.",
+       "also": [
+        "She's writing."
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Kirjoittaako myös Frank?",
+       "en": "Is Frank writing too?",
+       "also": [
+        "Is Frank also writing?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Ei, Frank ei kirjoita, hän piirtää.",
+       "en": "No, Frank is not writing; he is drawing.",
+       "also": [
+        "No, Frank isn't writing; he's drawing."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Seisovatko he?",
+       "en": "Are they standing?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Ei, he istuutuvat ja opiskelevat.",
+       "en": "No, they are sitting down and studying.",
+       "also": [
+        "No, they're sitting down and studying.",
+        "No, they sit down and study."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

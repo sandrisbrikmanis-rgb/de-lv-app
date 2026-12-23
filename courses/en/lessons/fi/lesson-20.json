@@ -1,0 +1,950 @@
+{
+ "id": "lesson20",
+ "title": "Oppitunti 20",
+ "subtitle": "the house, kerrokset, made of (mistä?), into / out of",
+ "intro": "Kahdeskymmenes oppitunti: talo, kerrokset, järjestysluvut, materiaali ja made of sekä ajan ilmaukset.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Teksti / Lukeminen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "This house is tall.",
+       "lv": "Tämä talo on korkea."
+      },
+      {
+       "id": "d.2",
+       "en": "It has four floors.",
+       "lv": "Siinä on neljä kerrosta."
+      },
+      {
+       "id": "d.3",
+       "en": "There are windows and doors in the outside walls.",
+       "lv": "Ulkoseinissä on ikkunoita ja ovia."
+      },
+      {
+       "id": "d.4",
+       "en": "The outside walls are made of stone.",
+       "lv": "Ulkoseinät ovat kivestä."
+      },
+      {
+       "id": "d.5",
+       "en": "The inside walls and the doors are made of wood.",
+       "lv": "Sisäseinät ja ovet ovat puusta."
+      },
+      {
+       "id": "d.6",
+       "en": "The windows are made of glass.",
+       "lv": "Ikkunat ovat lasista."
+      },
+      {
+       "id": "d.7",
+       "en": "There are ten flats in the house.",
+       "lv": "Talossa on kymmenen asuntoa."
+      },
+      {
+       "id": "d.8",
+       "en": "Each flat has three rooms, a hall and a kitchen.",
+       "lv": "Joka asunnossa on kolme huonetta, eteinen ja keittiö."
+      },
+      {
+       "id": "d.9",
+       "en": "Under the roof there is an attic.",
+       "lv": "Katon alla on ullakko."
+      },
+      {
+       "id": "d.10",
+       "en": "Under the house there is a cellar.",
+       "lv": "Talon alla on kellari."
+      },
+      {
+       "id": "d.11",
+       "en": "There are three chimneys on the roof.",
+       "lv": "Katolla on kolme savupiippua."
+      },
+      {
+       "id": "d.12",
+       "en": "The chimney sweep is climbing onto the roof. He is cleaning the chimneys.",
+       "lv": "Nuohooja kiipeää katolle. Hän puhdistaa savupiippuja."
+      },
+      {
+       "id": "d.13",
+       "en": "The city has many houses.",
+       "lv": "Kaupungissa on paljon taloja."
+      },
+      {
+       "id": "d.14",
+       "en": "There are many flats in the houses.",
+       "lv": "Taloissa on paljon asuntoja."
+      },
+      {
+       "id": "d.15",
+       "en": "Many people live in the flats.",
+       "lv": "Asunnoissa asuu paljon ihmisiä."
+      },
+      {
+       "id": "d.16",
+       "en": "All the people work.",
+       "lv": "Kaikki ihmiset tekevät työtä."
+      },
+      {
+       "id": "d.17",
+       "en": "All the people have to work.",
+       "lv": "Kaikkien ihmisten täytyy tehdä työtä."
+      },
+      {
+       "id": "d.18",
+       "en": "We live on the third floor.",
+       "lv": "Asumme neljännessä kerroksessa."
+      },
+      {
+       "id": "d.19",
+       "en": "I have to carry the firewood up to the third floor.",
+       "lv": "Minun täytyy kantaa polttopuut neljänteen kerrokseen."
+      },
+      {
+       "id": "d.20",
+       "en": "I am carrying the firewood to the kitchen.",
+       "lv": "Kannan polttopuut keittiöön."
+      },
+      {
+       "id": "d.21",
+       "en": "I am putting the firewood into the stove.",
+       "lv": "Panen polttopuut uuniin."
+      },
+      {
+       "id": "d.22",
+       "en": "I am lighting the firewood.",
+       "lv": "Sytytän polttopuut."
+      },
+      {
+       "id": "d.23",
+       "en": "Soon the firewood is burning with a clear, bright flame.",
+       "lv": "Pian polttopuut palavat kirkkaalla, loistavalla liekillä."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Sanasto",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "the house",
+       "lv": "talo",
+       "ipa": "dhe haus"
+      },
+      {
+       "id": "v.2",
+       "en": "the floor",
+       "lv": "kerros; lattia",
+       "ipa": "dhe floo"
+      },
+      {
+       "id": "v.3",
+       "en": "the stone wall",
+       "lv": "kivimuuri",
+       "ipa": "dhe stoun wool"
+      },
+      {
+       "id": "v.4",
+       "en": "the stone",
+       "lv": "kivi",
+       "ipa": "dhe stoun"
+      },
+      {
+       "id": "v.5",
+       "en": "the wood",
+       "lv": "puu (materiaali)",
+       "ipa": "dhe wud"
+      },
+      {
+       "id": "v.6",
+       "en": "the firewood",
+       "lv": "polttopuut",
+       "ipa": "dhe FAIewud"
+      },
+      {
+       "id": "v.7",
+       "en": "the glass",
+       "lv": "lasi",
+       "ipa": "dhe glaas"
+      },
+      {
+       "id": "v.8",
+       "en": "made of glass",
+       "lv": "lasista",
+       "ipa": "meid ov glaas"
+      },
+      {
+       "id": "v.9",
+       "en": "the flat",
+       "lv": "asunto",
+       "ipa": "dhe flät"
+      },
+      {
+       "id": "v.10",
+       "en": "the hall",
+       "lv": "eteinen",
+       "ipa": "dhe hool"
+      },
+      {
+       "id": "v.11",
+       "en": "the kitchen",
+       "lv": "keittiö",
+       "ipa": "dhe KItšin"
+      },
+      {
+       "id": "v.12",
+       "en": "the roof",
+       "lv": "katto",
+       "ipa": "dhe ruuf"
+      },
+      {
+       "id": "v.13",
+       "en": "the attic",
+       "lv": "ullakko",
+       "ipa": "dhii ÄTik"
+      },
+      {
+       "id": "v.14",
+       "en": "the cellar",
+       "lv": "kellari",
+       "ipa": "dhe SEla"
+      },
+      {
+       "id": "v.15",
+       "en": "the chimney",
+       "lv": "savupiippu",
+       "ipa": "dhe TŠIMni"
+      },
+      {
+       "id": "v.16",
+       "en": "the chimney sweep",
+       "lv": "nuohooja",
+       "ipa": "dhe TŠIMni swiip"
+      },
+      {
+       "id": "v.17",
+       "en": "the city",
+       "lv": "kaupunki",
+       "ipa": "dhe SIti"
+      },
+      {
+       "id": "v.18",
+       "en": "live",
+       "lv": "elää, asua",
+       "ipa": "liv"
+      },
+      {
+       "id": "v.19",
+       "en": "carry",
+       "lv": "kantaa",
+       "ipa": "KÄri"
+      },
+      {
+       "id": "v.20",
+       "en": "climb",
+       "lv": "kiivetä, nousta (ylös)",
+       "ipa": "klaim"
+      },
+      {
+       "id": "v.21",
+       "en": "put into",
+       "lv": "panna sisään, työntää",
+       "ipa": "put INtu"
+      },
+      {
+       "id": "v.22",
+       "en": "the stove",
+       "lv": "uuni",
+       "ipa": "dhe stouv"
+      },
+      {
+       "id": "v.23",
+       "en": "light",
+       "lv": "sytyttää",
+       "ipa": "lait"
+      },
+      {
+       "id": "v.24",
+       "en": "soon",
+       "lv": "pian",
+       "ipa": "suun"
+      },
+      {
+       "id": "v.25",
+       "en": "burn",
+       "lv": "palaa",
+       "ipa": "böön"
+      },
+      {
+       "id": "v.26",
+       "en": "the flame",
+       "lv": "liekki",
+       "ipa": "dhe fleim"
+      },
+      {
+       "id": "v.27",
+       "en": "clear",
+       "lv": "kirkas, selkeä",
+       "ipa": "klia"
+      },
+      {
+       "id": "v.28",
+       "en": "bright",
+       "lv": "loistava, kirkas",
+       "ipa": "brait"
+      },
+      {
+       "id": "v.29",
+       "en": "the door",
+       "lv": "ovi",
+       "ipa": "dhe doo"
+      },
+      {
+       "id": "v.30",
+       "en": "the window",
+       "lv": "ikkuna",
+       "ipa": "dhe WINdou"
+      },
+      {
+       "id": "v.31",
+       "en": "the person, the people",
+       "lv": "ihminen, ihmiset",
+       "ipa": "dhe PÖÖsen, dhe PIIpl"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Kielioppi",
+   "groups": [
+    {
+     "title": "Kerros ja asunto",
+     "id": "g-stavs",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Isossa-Britanniassa ensimmäinen kerros on *the ground floor*, ja *the first floor* on meidän toinen kerroksemme. Siksi ”neljäs kerros” on *the third floor*. Yhdysvalloissa kerrokset lasketaan samoin kuin Suomessa."
+      },
+      {
+       "id": "g1.2",
+       "en": "We live on the third floor.",
+       "lv": "Asumme neljännessä kerroksessa."
+      },
+      {
+       "id": "g1.3",
+       "en": "The flat has three rooms.",
+       "lv": "Asunnossa on kolme huonetta."
+      },
+      {
+       "id": "g1.4",
+       "lv": "Kerroksessa — *on*: *on the third floor*. Asunnossa — *in*: *in the flat*. *floor* tarkoittaa myös ”lattia”."
+      }
+     ]
+    },
+    {
+     "title": "Järjestysluvut",
+     "id": "g-karta",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Järjestysluku muodostetaan tavallisesti päätteellä -th: *four* → *fourth*. Kolme ensimmäistä on opeteltava ulkoa. Edessä on tavallisesti *the*: *the second house* — toinen talo. Järjestysluvut eivät taivu."
+      },
+      {
+       "id": "g2.2",
+       "en": "first",
+       "lv": "ensimmäinen"
+      },
+      {
+       "id": "g2.3",
+       "en": "second",
+       "lv": "toinen"
+      },
+      {
+       "id": "g2.4",
+       "en": "third",
+       "lv": "kolmas"
+      },
+      {
+       "id": "g2.5",
+       "en": "fourth",
+       "lv": "neljäs"
+      },
+      {
+       "id": "g2.6",
+       "en": "fifth",
+       "lv": "viides"
+      }
+     ]
+    },
+    {
+     "title": "Mistä? — *made of* + materiaali",
+     "id": "g-de",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Materiaali, josta jokin on tehty, ilmaistaan sanoilla *made of*, ilman artikkelia. Kysymyksessä *of* jää loppuun: *What are the doors made of?* — Mistä ovet ovat?"
+      },
+      {
+       "id": "g3.2",
+       "en": "The outside walls are made of stone.",
+       "lv": "Ulkoseinät ovat kivestä."
+      },
+      {
+       "id": "g3.3",
+       "en": "The doors are made of wood.",
+       "lv": "Ovet ovat puusta."
+      },
+      {
+       "id": "g3.4",
+       "en": "The windows are made of glass.",
+       "lv": "Ikkunat ovat lasista."
+      },
+      {
+       "id": "g3.5",
+       "lv": "*wall* tarkoittaa sekä ”seinä” että ”muuri”. Talon ulkoseinät ovat *the outside walls*, mutta erillinen kivimuuri on *a stone wall*."
+      }
+     ]
+    },
+    {
+     "title": "Milloin? — ajan ilmaukset",
+     "id": "g-kad",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "”Milloin?” on englanniksi *when?*. Sana *ago* (sitten) on ajan jäljessä, ei edessä, kuten suomessakin. Usein käytettyjä ajan ilmauksia:"
+      },
+      {
+       "id": "g4.2",
+       "en": "during the day",
+       "lv": "päivällä"
+      },
+      {
+       "id": "g4.3",
+       "en": "at night",
+       "lv": "yöllä"
+      },
+      {
+       "id": "g4.4",
+       "en": "in summer",
+       "lv": "kesällä"
+      },
+      {
+       "id": "g4.5",
+       "en": "in January",
+       "lv": "tammikuussa"
+      },
+      {
+       "id": "g4.6",
+       "en": "three days ago",
+       "lv": "kolme päivää sitten"
+      }
+     ]
+    },
+    {
+     "title": "*into*, *onto*, *out of*",
+     "id": "g-al",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Missä? — *in* (sisällä) ja *on* (päällä). Mihin? — *into* ja *onto*. ”Ulos jostakin” on *out of*."
+      },
+      {
+       "id": "g5.2",
+       "en": "He is climbing onto the roof.",
+       "lv": "Hän kiipeää katolle. (mihin?)"
+      },
+      {
+       "id": "g5.3",
+       "en": "He is standing on the roof.",
+       "lv": "Hän seisoo katolla. (missä?)"
+      },
+      {
+       "id": "g5.4",
+       "en": "into the kitchen, out of the house",
+       "lv": "keittiöön (mihin?), ulos talosta"
+      },
+      {
+       "id": "g5.5",
+       "en": "in the flat",
+       "lv": "asunnossa (missä?)"
+      }
+     ]
+    },
+    {
+     "title": "Substantiivi + substantiivi",
+     "id": "g-salikt",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Englannissa kaksi substantiivia pannaan usein peräkkäin. Viimeinen sana on pääsana, ensimmäinen kertoo, millainen se on. Osa kirjoitetaan erikseen, osa yhteen."
+      },
+      {
+       "id": "g6.2",
+       "en": "the kitchen door",
+       "lv": "keittiön ovi"
+      },
+      {
+       "id": "g6.3",
+       "en": "the stone house",
+       "lv": "kivitalo"
+      },
+      {
+       "id": "g6.4",
+       "en": "the chimney sweep",
+       "lv": "nuohooja"
+      },
+      {
+       "id": "g6.5",
+       "en": "the fire + the wood = the firewood",
+       "lv": "polttopuut"
+      }
+     ]
+    },
+    {
+     "title": "*light* — sytyttää",
+     "id": "g-encender",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Sanalla *light* on useita merkityksiä: ”sytyttää”, ”valo” ja ”kevyt” tai ”vaalea”. Merkitys selviää lauseesta."
+      },
+      {
+       "id": "g7.1",
+       "en": "I light",
+       "lv": "minä sytytän"
+      },
+      {
+       "id": "g7.2",
+       "en": "you light",
+       "lv": "sinä sytytät"
+      },
+      {
+       "id": "g7.3",
+       "en": "he / she lights",
+       "lv": "hän sytyttää"
+      },
+      {
+       "id": "g7.4",
+       "en": "we light",
+       "lv": "me sytytämme"
+      },
+      {
+       "id": "g7.5",
+       "en": "you light",
+       "lv": "te sytytätte"
+      },
+      {
+       "id": "g7.6",
+       "en": "they light",
+       "lv": "he sytyttävät"
+      }
+     ]
+    },
+    {
+     "title": "*carry* ja *climb*",
+     "id": "g-subir",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "*carry* — kantaa, *climb* — kiivetä. Jos jotakin kannetaan ylös, lisätään *up*. Sanojen *he* ja *she* jälkeen: *he carries* (y → ies), *he climbs*."
+      },
+      {
+       "id": "g8.2",
+       "en": "I am carrying the firewood up to the third floor.",
+       "lv": "Kannan polttopuut neljänteen kerrokseen."
+      },
+      {
+       "id": "g8.3",
+       "en": "The chimney sweep is climbing onto the roof.",
+       "lv": "Nuohooja kiipeää katolle."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Ääntäminen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Kirjainta b ei äännetä sanan *climb* lopussa: (klaim)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Kirjaimet oo äännetään joko pitkänä tai lyhyenä: *roof* (ruuf), *soon* (suun), mutta *wood* (wud)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Kirjaimet tch ääntyvät tš, ja myös ch ääntyy tavallisesti tš: *chimney* (TŠIMni), *kitchen* (KItšin)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Kirjaimia gh ei äännetä sanoissa *light* (lait) ja *bright* (brait)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Sanoissa *door* (doo) ja *floor* (floo) kirjaimet oo äännetään pitkänä oo:na, mutta r:ää ei Isossa-Britanniassa äännetä."
+      },
+      {
+       "id": "i.6",
+       "lv": "Sanassa *live* i on lyhyt, eikä lopun e:tä äännetä: (liv)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Harjoitus",
+   "intro": "Missä? — *in* tai *on*, mihin? — *into*. Muista: *in front of*, mutta *under* ja *cross* ovat ilman sanaa *of*.",
+   "groups": [
+    {
+     "title": "Lisää *in*, *on*, *into*, *of* tai *the*",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "en": "The wolf lives ... the forest.",
+       "answer": "The wolf lives in the forest."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "en": "This man lives ... the house.",
+       "answer": "This man lives in the house."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "en": "The chimney sweep is standing ... the roof.",
+       "answer": "The chimney sweep is standing on the roof."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "en": "The farmer works ... the field.",
+       "answer": "The farmer works in the field."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "en": "The farmer is working ... the meadow.",
+       "answer": "The farmer is working in the meadow."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "en": "The woodcutter is sawing the wood ... the barn.",
+       "answer": "The woodcutter is sawing the wood in the barn."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "en": "The pupil is putting the glass ... the table.",
+       "answer": "The pupil is putting the glass on the table."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "en": "The hunter is going ... the forest.",
+       "answer": "The hunter is going into the forest."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "en": "The cat is crawling under ... bench.",
+       "answer": "The cat is crawling under the bench."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "en": "The ball is rolling under ... wardrobe.",
+       "answer": "The ball is rolling under the wardrobe."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "en": "This man is crossing ... bridge.",
+       "answer": "This man is crossing the bridge."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "en": "That man is standing under ... bridge.",
+       "answer": "That man is standing under the bridge."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "en": "There is a mirror ... the wall.",
+       "answer": "There is a mirror on the wall."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "en": "The brother is putting the vase in front ... the mirror.",
+       "answer": "The brother is putting the vase in front of the mirror."
+      },
+      {
+       "id": "f.15",
+       "type": "fill",
+       "en": "The child likes running ... the street.",
+       "answer": "The child likes running into the street."
+      },
+      {
+       "id": "f.16",
+       "type": "fill",
+       "en": "The child likes playing ... the street.",
+       "answer": "The child likes playing in the street."
+      },
+      {
+       "id": "f.17",
+       "type": "fill",
+       "en": "The child likes playing ... the garden.",
+       "answer": "The child likes playing in the garden."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Käännä",
+   "intro": "Sano englanniksi. Vastaus näkyy sen jälkeen kortissa.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Mikä on korkea?",
+       "en": "What is tall?",
+       "also": [
+        "What's tall?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Montako kerrosta talossa on?",
+       "en": "How many floors does the house have?",
+       "also": [
+        "How many floors has the house got?",
+        "How many floors are there in the house?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Missä ikkunat ja ovet ovat?",
+       "en": "Where are the windows and doors?",
+       "also": [
+        "Where are the windows and the doors?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Mistä ulkoseinät ovat?",
+       "en": "What are the outside walls made of?",
+       "also": [
+        "What are the walls made of?",
+        "What are the stone walls made of?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Mistä ovet ovat?",
+       "en": "What are the doors made of?",
+       "also": [
+        "What is the door made of?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Mistä ikkunat ovat?",
+       "en": "What are the windows made of?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Missä on kymmenen asuntoa?",
+       "en": "Where are there ten flats?",
+       "also": [
+        "Where are the ten flats?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Mitä joka asunnossa on?",
+       "en": "What is there in each flat?",
+       "also": [
+        "What is in each flat?",
+        "What does each flat have?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Missä kellari on?",
+       "en": "Where is the cellar?",
+       "also": [
+        "Where's the cellar?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Missä ullakko on?",
+       "en": "Where is the attic?",
+       "also": [
+        "Where's the attic?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Missä on kolme savupiippua?",
+       "en": "Where are there three chimneys?",
+       "also": [
+        "Where are the three chimneys?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Minne nuohooja kiipeää?",
+       "en": "Where is the chimney sweep climbing?",
+       "also": [
+        "Where is the chimney sweep climbing to?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Missä hän seisoo?",
+       "en": "Where is he standing?",
+       "also": [
+        "Where's he standing?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Mitä hän tekee?",
+       "en": "What is he doing?",
+       "also": [
+        "What's he doing?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Mitä kaupungissa on?",
+       "en": "What does the city have?",
+       "also": [
+        "What is there in the city?",
+        "What has the city got?",
+        "What is in the city?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Missä on paljon asuntoja?",
+       "en": "Where are there many flats?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Missä asuu paljon ihmisiä?",
+       "en": "Where do many people live?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Kuka tekee työtä?",
+       "en": "Who works?",
+       "also": [
+        "Who is working?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Kenen täytyy tehdä työtä?",
+       "en": "Who has to work?",
+       "also": [
+        "Who must work?"
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Missä kerroksessa asut?",
+       "en": "Which floor do you live on?",
+       "also": [
+        "What floor do you live on?"
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Minne sinun täytyy kantaa polttopuut?",
+       "en": "Where do you have to carry the firewood?",
+       "also": [
+        "Where do you have to carry the firewood to?",
+        "Where must you carry the firewood?"
+       ]
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Minne panet polttopuut?",
+       "en": "Where are you putting the firewood?",
+       "also": [
+        "Where do you put the firewood?"
+       ]
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Mitä sinä sytytät?",
+       "en": "What are you lighting?",
+       "also": [
+        "What do you light?"
+       ]
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Mikä palaa kirkkaasti?",
+       "en": "What is burning brightly?",
+       "also": [
+        "What burns brightly?"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
