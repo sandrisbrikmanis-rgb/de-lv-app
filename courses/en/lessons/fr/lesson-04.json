@@ -1,0 +1,633 @@
+{
+ "id": "lesson4",
+ "title": "Leçon 4",
+ "subtitle": "Le complément d’objet direct, take, go out et les adjectifs",
+ "intro": "Quatrième leçon : le complément d’objet direct, les verbes take et go out et les adjectifs.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogues / phrases",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Paul comes and takes a pen.",
+       "lv": "Paul vient et prend un stylo."
+      },
+      {
+       "id": "d.2",
+       "en": "He shows the pen.",
+       "lv": "Il montre le stylo."
+      },
+      {
+       "id": "d.3",
+       "en": "He asks: “What is the pen like?”",
+       "lv": "Il demande : « Comment est le stylo ? »"
+      },
+      {
+       "id": "d.4",
+       "en": "Helen answers: “The pen is black.”",
+       "lv": "Helen répond : « Le stylo est noir. »"
+      },
+      {
+       "id": "d.5",
+       "en": "Is the pen white? No, the pen is not white; it is black.",
+       "lv": "Le stylo est-il blanc ? Non, le stylo n’est pas blanc, il est noir."
+      },
+      {
+       "id": "d.6",
+       "en": "Mary comes and takes a pencil.",
+       "lv": "Mary vient et prend un crayon."
+      },
+      {
+       "id": "d.7",
+       "en": "She asks: “What is the pencil like?”",
+       "lv": "Elle demande : « Comment est le crayon ? »"
+      },
+      {
+       "id": "d.8",
+       "en": "Helen answers: “The pencil is sharp.”",
+       "lv": "Helen répond : « Le crayon est bien taillé. »"
+      },
+      {
+       "id": "d.9",
+       "en": "Is the pencil blunt? No, the pencil is not blunt; it is sharp.",
+       "lv": "Le crayon est-il émoussé ? Non, le crayon n’est pas émoussé, il est bien taillé."
+      },
+      {
+       "id": "d.10",
+       "en": "What is the girl putting down? She is putting down the pencil.",
+       "lv": "Que pose la fille ? Elle pose le crayon."
+      },
+      {
+       "id": "d.11",
+       "en": "What are you taking? I am taking a knife.",
+       "lv": "Que prends-tu ? Je prends un couteau."
+      },
+      {
+       "id": "d.12",
+       "en": "What is the knife like? The knife is sharp.",
+       "lv": "Comment est le couteau ? Le couteau est tranchant."
+      },
+      {
+       "id": "d.13",
+       "en": "Is the knife blunt? No, it is not blunt; it is sharp.",
+       "lv": "Le couteau est-il émoussé ? Non, il n’est pas émoussé, il est tranchant."
+      },
+      {
+       "id": "d.14",
+       "en": "What are you putting down? I am putting down the knife, the pencil and the pen.",
+       "lv": "Que poses-tu ? Je pose le couteau, le crayon et le stylo."
+      },
+      {
+       "id": "d.15",
+       "en": "Then I go out and work.",
+       "lv": "Ensuite, je sors et je travaille."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Vocabulaire",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "take",
+       "lv": "prendre",
+       "ipa": "tèïk"
+      },
+      {
+       "id": "v.2",
+       "en": "he takes",
+       "lv": "il prend",
+       "ipa": "hi: tèïks"
+      },
+      {
+       "id": "v.3",
+       "en": "the pen",
+       "lv": "le stylo",
+       "ipa": "dhe pènn"
+      },
+      {
+       "id": "v.4",
+       "en": "a pen",
+       "lv": "un stylo",
+       "ipa": "e pènn"
+      },
+      {
+       "id": "v.5",
+       "en": "show",
+       "lv": "montrer",
+       "ipa": "chôou"
+      },
+      {
+       "id": "v.6",
+       "en": "shows",
+       "lv": "montre",
+       "ipa": "chôouz"
+      },
+      {
+       "id": "v.7",
+       "en": "black",
+       "lv": "noir",
+       "ipa": "bläk"
+      },
+      {
+       "id": "v.8",
+       "en": "white",
+       "lv": "blanc",
+       "ipa": "waït"
+      },
+      {
+       "id": "v.9",
+       "en": "the pencil",
+       "lv": "le crayon",
+       "ipa": "dhe PÈNNsl"
+      },
+      {
+       "id": "v.10",
+       "en": "a pencil",
+       "lv": "un crayon",
+       "ipa": "e PÈNNsl"
+      },
+      {
+       "id": "v.11",
+       "en": "blunt",
+       "lv": "émoussé, mal taillé (crayon ou couteau)",
+       "ipa": "blannt"
+      },
+      {
+       "id": "v.13",
+       "en": "put down",
+       "lv": "poser",
+       "ipa": "pout daounn"
+      },
+      {
+       "id": "v.14",
+       "en": "puts down",
+       "lv": "pose",
+       "ipa": "pouts daounn"
+      },
+      {
+       "id": "v.15",
+       "en": "the girl",
+       "lv": "la fille, la fillette",
+       "ipa": "dhe gueu:l"
+      },
+      {
+       "id": "v.16",
+       "en": "the knife",
+       "lv": "le couteau",
+       "ipa": "dhe naïf"
+      },
+      {
+       "id": "v.17",
+       "en": "a knife",
+       "lv": "un couteau",
+       "ipa": "e naïf"
+      },
+      {
+       "id": "v.18",
+       "en": "sharp",
+       "lv": "tranchant ; bien taillé, pointu",
+       "ipa": "cha:p"
+      },
+      {
+       "id": "v.20",
+       "en": "then",
+       "lv": "ensuite, puis",
+       "ipa": "dhenn"
+      },
+      {
+       "id": "v.21",
+       "en": "outside",
+       "lv": "dehors",
+       "ipa": "aoutSAÏD"
+      },
+      {
+       "id": "v.22",
+       "en": "go out",
+       "lv": "sortir",
+       "ipa": "gôou aout"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Prononciation",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Au début d’un mot, on ne prononce pas la lettre k devant n : *knife* (naïf)."
+      },
+      {
+       "id": "i.2",
+       "lv": "À la fin d’un mot, la lettre e ne se prononce généralement pas, mais la voyelle qui la précède a souvent le son de son nom dans l’alphabet anglais : *take* (tèïk), *white* (waït), *knife* (naïf)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Les lettres sh se prononcent comme le « ch » de « chat » : *show* (chôou), *sharp* (cha:p)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Les lettres ow peuvent se prononcer de deux façons : *show* (chôou), mais *down* (daounn)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammaire",
+   "groups": [
+    {
+     "title": "1. Le complément d’objet direct",
+     "id": "g-tp",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Comme en français, le nom et l’article ne changent pas quand ils sont compléments d’objet. On reconnaît le complément à sa place : il suit le verbe."
+      },
+      {
+       "id": "g1.2",
+       "en": "The pen is black.",
+       "lv": "Le stylo est noir."
+      },
+      {
+       "id": "g1.3",
+       "en": "Paul takes the pen.",
+       "lv": "Paul prend le stylo."
+      },
+      {
+       "id": "g1.4",
+       "en": "The girl puts down the knife.",
+       "lv": "La fille pose le couteau."
+      }
+     ]
+    },
+    {
+     "title": "2. *take* — prendre",
+     "id": "g-take",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Après *he* et *she*, on ajoute -s. Devant -ing, le e final disparaît : *take* → *taking*."
+      },
+      {
+       "id": "g2.1",
+       "en": "I take",
+       "lv": "je prends"
+      },
+      {
+       "id": "g2.2",
+       "en": "you take",
+       "lv": "tu prends"
+      },
+      {
+       "id": "g2.3",
+       "en": "he / she takes",
+       "lv": "il / elle prend"
+      },
+      {
+       "id": "g2.4",
+       "en": "we take",
+       "lv": "nous prenons"
+      },
+      {
+       "id": "g2.5",
+       "en": "you take",
+       "lv": "vous prenez"
+      },
+      {
+       "id": "g2.6",
+       "en": "they take",
+       "lv": "ils / elles prennent"
+      },
+      {
+       "id": "g2.7",
+       "lv": "Pour raconter des actions qui se suivent, on emploie ces formes : *Paul comes and takes a pen.* Pour demander ce qui se passe en ce moment, on emploie -ing : *What are you taking?*"
+      }
+     ]
+    },
+    {
+     "title": "3. Les pronoms",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "he",
+       "lv": "il (un homme ou un garçon)"
+      },
+      {
+       "id": "g3.2",
+       "en": "she",
+       "lv": "elle (une femme ou une fille)"
+      },
+      {
+       "id": "g3.3",
+       "en": "it",
+       "lv": "il, elle, ce (une chose)"
+      },
+      {
+       "id": "g3.4",
+       "en": "they",
+       "lv": "ils, elles (des personnes et des choses)"
+      },
+      {
+       "id": "g3.5",
+       "lv": "Pour une seule chose, on dit *it*, pour plusieurs, *they*, et l’on ne peut pas omettre ce mot : *What is the book like? It is small.* — Comment est le livre ? Il est petit."
+      }
+     ]
+    },
+    {
+     "title": "4. *go out* — sortir",
+     "id": "g-goout",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Ce verbe se compose de deux mots. Seul le premier change : *goes out*."
+      },
+      {
+       "id": "g4.1",
+       "en": "I go out",
+       "lv": "je sors"
+      },
+      {
+       "id": "g4.2",
+       "en": "you go out",
+       "lv": "tu sors"
+      },
+      {
+       "id": "g4.3",
+       "en": "he / she goes out",
+       "lv": "il / elle sort"
+      },
+      {
+       "id": "g4.4",
+       "en": "we go out",
+       "lv": "nous sortons"
+      },
+      {
+       "id": "g4.5",
+       "en": "you go out",
+       "lv": "vous sortez"
+      },
+      {
+       "id": "g4.6",
+       "en": "they go out",
+       "lv": "ils / elles sortent"
+      },
+      {
+       "id": "g4.7",
+       "lv": "Il en va de même pour *put down* — poser. On peut dire *put down the pencil* et *put the pencil down*. Devant -ing, on écrit deux t : *putting*."
+      }
+     ]
+    },
+    {
+     "title": "5. Les adjectifs",
+     "id": "g-ipv",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "En anglais, contrairement au français, l’adjectif ne change ni en genre ni en nombre."
+      },
+      {
+       "id": "g5.2",
+       "en": "the pen is small",
+       "lv": "le stylo est petit"
+      },
+      {
+       "id": "g5.3",
+       "en": "the girl is small",
+       "lv": "la fille est petite"
+      },
+      {
+       "id": "g5.4",
+       "en": "the knife is small",
+       "lv": "le couteau est petit"
+      },
+      {
+       "id": "g5.5",
+       "en": "the knives are small",
+       "lv": "les couteaux sont petits"
+      },
+      {
+       "id": "g5.6",
+       "lv": "L’adjectif ne change pas non plus devant le nom : *a small book, small books* — un petit livre, de petits livres."
+      }
+     ]
+    },
+    {
+     "title": "6. La négation avec *not*",
+     "id": "g-no",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Avec un adjectif aussi, on place *not* juste après *is* ou *are*."
+      },
+      {
+       "id": "g6.2",
+       "en": "The pen is not white.",
+       "lv": "Le stylo n’est pas blanc."
+      },
+      {
+       "id": "g6.3",
+       "en": "The knife is not sharp.",
+       "lv": "Le couteau n’est pas tranchant."
+      }
+     ]
+    },
+    {
+     "title": "7. *What is … like?*",
+     "id": "g-like",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Pour demander « comment est … ? », l’anglais dit *What is … like?* Le mot *like* se place à la fin : *What is the knife like?* — Comment est le couteau ? Il n’y a pas de *like* dans la réponse : *The knife is sharp.*"
+      }
+     ]
+    },
+    {
+     "title": "8. Petit — *small* et *little*",
+     "id": "g-little",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Les diminutifs, comme « maisonnette » en français, sont rares en anglais. On met généralement *little* — petit — devant le nom : *a little table* — une petite table, *a little girl* — une petite fille, une fillette."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Traduis",
+   "intro": "Dis-le en anglais. La réponse apparaît ensuite sur la carte.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "La fille prend un stylo.",
+       "en": "The girl is taking a pen.",
+       "also": [
+        "The girl takes a pen.",
+        "The girl is taking the pen.",
+        "The girl takes the pen."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Le stylo n’est pas blanc, il est noir.",
+       "en": "The pen is not white; it is black.",
+       "also": [
+        "The pen isn't white; it's black."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Paul prend un crayon.",
+       "en": "Paul is taking a pencil.",
+       "also": [
+        "Paul takes a pencil.",
+        "Paul is taking the pencil.",
+        "Paul takes the pencil."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Comment est le crayon ?",
+       "en": "What is the pencil like?",
+       "also": [
+        "What's the pencil like?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Le crayon est-il bien taillé ?",
+       "en": "Is the pencil sharp?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Prend-il un couteau ?",
+       "en": "Is he taking a knife?",
+       "also": [
+        "Is he taking the knife?",
+        "Does he take a knife?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Non, il prend un crayon.",
+       "en": "No, he is taking a pencil.",
+       "also": [
+        "No, he's taking a pencil.",
+        "No, he is taking the pencil.",
+        "No, he's taking the pencil."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Il pose le crayon.",
+       "en": "He is putting down the pencil.",
+       "also": [
+        "He is putting the pencil down.",
+        "He's putting down the pencil.",
+        "He puts down the pencil.",
+        "He's putting the pencil down.",
+        "He puts the pencil down."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Le couteau est-il émoussé ?",
+       "en": "Is the knife blunt?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Non, il est tranchant.",
+       "en": "No, it is sharp.",
+       "also": [
+        "No, it's sharp."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Que fait la fille ?",
+       "en": "What is the girl doing?",
+       "also": [
+        "What's the girl doing?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Elle sort et travaille.",
+       "en": "She is going out and working.",
+       "also": [
+        "She's going out and working.",
+        "She goes out and works.",
+        "She goes outside and works."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Que montre Helen ?",
+       "en": "What is Helen showing?",
+       "also": [
+        "What's Helen showing?",
+        "What does Helen show?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Helen montre un livre.",
+       "en": "Helen is showing a book.",
+       "also": [
+        "Helen shows a book.",
+        "Helen is showing the book.",
+        "Helen shows the book."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Comment est le livre ?",
+       "en": "What is the book like?",
+       "also": [
+        "What's the book like?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Le livre est petit.",
+       "en": "The book is small."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

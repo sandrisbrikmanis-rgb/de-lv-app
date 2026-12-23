@@ -1,0 +1,824 @@
+{
+ "id": "pageConsonants",
+ "title": "Les consonnes et les groupes de lettres",
+ "subtitle": "th, w, r, h, c, g, j, ch, sh, ph, gh, ng, s, t, x, qu",
+ "intro": "Certaines consonnes et certains groupes de lettres anglais se prononcent autrement qu’un francophone ne s’y attend, et certaines lettres ne se prononcent pas du tout. Voici les principaux exemples pour débutants.",
+ "sections": [
+  {
+   "key": "th",
+   "title": "th",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "th.0",
+       "lv": "On met la pointe de la langue contre les dents du haut et l’on souffle. Nous notons th le son sans voix et dh le son avec voix. Ne dis pas s, z, t ni d !"
+      },
+      {
+       "id": "th.1",
+       "en": "thin",
+       "lv": "mince, fin",
+       "ipa": "thinn"
+      },
+      {
+       "id": "th.2",
+       "en": "three",
+       "lv": "trois",
+       "ipa": "thri:"
+      },
+      {
+       "id": "th.3",
+       "en": "mouth",
+       "lv": "bouche",
+       "ipa": "maouth"
+      },
+      {
+       "id": "th.4",
+       "en": "this",
+       "lv": "ce, cette (tout près)",
+       "ipa": "dhiss"
+      },
+      {
+       "id": "th.5",
+       "en": "they",
+       "lv": "ils, elles",
+       "ipa": "dhèï"
+      },
+      {
+       "id": "th.6",
+       "en": "mother",
+       "lv": "la mère",
+       "ipa": "MAdha"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "w",
+   "title": "w et v",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "w.0",
+       "lv": "w est un « ou » très bref, les lèvres arrondies, comme dans « oui ». v se prononce comme le v français. Cela change le sens."
+      },
+      {
+       "id": "w.1",
+       "en": "we",
+       "lv": "nous",
+       "ipa": "wi:"
+      },
+      {
+       "id": "w.2",
+       "en": "window",
+       "lv": "la fenêtre",
+       "ipa": "WINNdôou"
+      },
+      {
+       "id": "w.3",
+       "en": "what?",
+       "lv": "qu’est-ce qui ? que ? quoi ?",
+       "ipa": "wot"
+      },
+      {
+       "id": "w.4",
+       "en": "very",
+       "lv": "très",
+       "ipa": "VÈri"
+      },
+      {
+       "id": "w.5",
+       "en": "wine — vine",
+       "lv": "vin — vigne",
+       "ipa": "waïnn — vaïnn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "r",
+   "title": "r",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "r.0",
+       "lv": "La pointe de la langue s’approche des gencives sans les toucher ni vibrer ; le son ne vient pas de la gorge comme le r français. En Grande-Bretagne, le r ne se prononce que devant une voyelle."
+      },
+      {
+       "id": "r.1",
+       "en": "red",
+       "lv": "rouge",
+       "ipa": "rèd"
+      },
+      {
+       "id": "r.2",
+       "en": "room",
+       "lv": "la pièce, la chambre",
+       "ipa": "rou:mm"
+      },
+      {
+       "id": "r.3",
+       "en": "car",
+       "lv": "la voiture",
+       "ipa": "ka:"
+      },
+      {
+       "id": "r.4",
+       "en": "door",
+       "lv": "la porte",
+       "ipa": "do:"
+      },
+      {
+       "id": "r.5",
+       "en": "work",
+       "lv": "travailler",
+       "ipa": "weu:k"
+      },
+      {
+       "id": "r.6",
+       "en": "sister",
+       "lv": "la sœur",
+       "ipa": "SISta"
+      },
+      {
+       "id": "r.7",
+       "en": "far — far away",
+       "lv": "loin — très loin",
+       "ipa": "fa: — fa:r eWÈÏ"
+      },
+      {
+       "id": "r.8",
+       "lv": "Si le mot suivant commence par une voyelle, on entend de nouveau le r : *far away*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "h",
+   "title": "h",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "h.0",
+       "lv": "h est un léger souffle, alors que le h français est muet. Dans quelques mots, on ne le prononce pas."
+      },
+      {
+       "id": "h.1",
+       "en": "house",
+       "lv": "la maison",
+       "ipa": "haouss"
+      },
+      {
+       "id": "h.2",
+       "en": "help",
+       "lv": "aider",
+       "ipa": "hèlp"
+      },
+      {
+       "id": "h.3",
+       "en": "herb",
+       "lv": "herbe aromatique",
+       "ipa": "heu:b"
+      },
+      {
+       "id": "h.4",
+       "en": "hour",
+       "lv": "heure",
+       "ipa": "aoua"
+      },
+      {
+       "id": "h.5",
+       "en": "honest",
+       "lv": "honnête",
+       "ipa": "Onist"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "c",
+   "title": "c",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "c.0",
+       "lv": "Comme en français, la lettre c se prononce généralement s devant e, i et y, et le plus souvent k ailleurs (pour ch, voir plus bas)."
+      },
+      {
+       "id": "c.1",
+       "en": "city",
+       "lv": "la ville",
+       "ipa": "SIti"
+      },
+      {
+       "id": "c.2",
+       "en": "pencil",
+       "lv": "le crayon",
+       "ipa": "PÈNNsl"
+      },
+      {
+       "id": "c.3",
+       "en": "cat",
+       "lv": "chat",
+       "ipa": "kät"
+      },
+      {
+       "id": "c.4",
+       "en": "cup",
+       "lv": "tasse",
+       "ipa": "kap"
+      },
+      {
+       "id": "c.5",
+       "en": "clean",
+       "lv": "propre",
+       "ipa": "kli:nn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "g",
+   "title": "g, j, dge et y",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "g.0",
+       "lv": "g se prononce généralement comme dans « gare ». Devant e, i et y, il se prononce souvent « dj ». j et dge se prononcent toujours « dj », et y au début d’un mot se prononce comme dans « yaourt »."
+      },
+      {
+       "id": "g.1",
+       "en": "garden",
+       "lv": "le jardin",
+       "ipa": "GA:denn"
+      },
+      {
+       "id": "g.2",
+       "en": "page",
+       "lv": "page",
+       "ipa": "pèïdj"
+      },
+      {
+       "id": "g.3",
+       "en": "orange",
+       "lv": "orange",
+       "ipa": "Orinndj"
+      },
+      {
+       "id": "g.4",
+       "en": "job",
+       "lv": "travail, emploi",
+       "ipa": "djob"
+      },
+      {
+       "id": "g.5",
+       "en": "bridge",
+       "lv": "le pont",
+       "ipa": "bridj"
+      },
+      {
+       "id": "g.6",
+       "en": "yes",
+       "lv": "oui",
+       "ipa": "yèss"
+      },
+      {
+       "id": "g.7",
+       "en": "young",
+       "lv": "jeune",
+       "ipa": "yanng"
+      },
+      {
+       "id": "g.8",
+       "lv": "Exceptions où g se prononce comme dans « gare » devant e et i : *get* (guèt), *give* (guiv), *girl* (gueu:l)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ch",
+   "title": "ch, tch et sh",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "ch.0",
+       "lv": "ch et tch se prononcent généralement « tch » comme dans « match », sh se prononce comme le « ch » de « chat ». Dans quelques mots, ch se prononce k ou comme le « ch » de « chat »."
+      },
+      {
+       "id": "ch.1",
+       "en": "child",
+       "lv": "l’enfant",
+       "ipa": "tchaïld"
+      },
+      {
+       "id": "ch.2",
+       "en": "lunch",
+       "lv": "déjeuner",
+       "ipa": "lanntch"
+      },
+      {
+       "id": "ch.3",
+       "en": "watch",
+       "lv": "regarder ; montre",
+       "ipa": "wotch"
+      },
+      {
+       "id": "ch.4",
+       "en": "shoe",
+       "lv": "chaussure",
+       "ipa": "chou:"
+      },
+      {
+       "id": "ch.5",
+       "en": "fish",
+       "lv": "poisson",
+       "ipa": "fich"
+      },
+      {
+       "id": "ch.6",
+       "en": "school",
+       "lv": "école",
+       "ipa": "skou:l"
+      },
+      {
+       "id": "ch.7",
+       "en": "machine",
+       "lv": "machine, appareil",
+       "ipa": "meCHI:NN"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ph",
+   "title": "ph et gh",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "ph.0",
+       "lv": "ph se prononce f. gh ne se prononce généralement pas, mais il se prononce f à la fin de quelques mots."
+      },
+      {
+       "id": "ph.1",
+       "en": "phone",
+       "lv": "téléphone",
+       "ipa": "fôounn"
+      },
+      {
+       "id": "ph.2",
+       "en": "photo",
+       "lv": "photo",
+       "ipa": "FÔOUtôou"
+      },
+      {
+       "id": "ph.3",
+       "en": "night",
+       "lv": "nuit",
+       "ipa": "naït"
+      },
+      {
+       "id": "ph.4",
+       "en": "daughter",
+       "lv": "fille (de quelqu’un)",
+       "ipa": "DO:ta"
+      },
+      {
+       "id": "ph.5",
+       "en": "enough",
+       "lv": "assez",
+       "ipa": "iNAF"
+      },
+      {
+       "id": "ph.6",
+       "en": "laugh",
+       "lv": "rire",
+       "ipa": "la:f"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "klusie",
+   "title": "Les lettres muettes",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.1",
+       "en": "knife",
+       "lv": "couteau — k devant n",
+       "ipa": "naïf"
+      },
+      {
+       "id": "k.2",
+       "en": "know",
+       "lv": "savoir — k devant n",
+       "ipa": "nôou"
+      },
+      {
+       "id": "k.3",
+       "en": "write",
+       "lv": "écrire — w devant r",
+       "ipa": "raït"
+      },
+      {
+       "id": "k.4",
+       "en": "who?",
+       "lv": "qui ? — w",
+       "ipa": "hou:"
+      },
+      {
+       "id": "k.5",
+       "en": "climb",
+       "lv": "grimper — b après m",
+       "ipa": "klaïmm"
+      },
+      {
+       "id": "k.6",
+       "en": "listen",
+       "lv": "écouter — t",
+       "ipa": "LIssenn"
+      },
+      {
+       "id": "k.7",
+       "en": "talk",
+       "lv": "parler — l",
+       "ipa": "to:k"
+      },
+      {
+       "id": "k.8",
+       "en": "answer",
+       "lv": "répondre ; réponse — w",
+       "ipa": "A:NNsa"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ng",
+   "title": "ng",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "ng.0",
+       "lv": "À la fin d’un mot, ng est un seul son nasal, comme dans « parking » ; on n’entend pas de g séparé. Au milieu de certains mots, le g se prononce quand même."
+      },
+      {
+       "id": "ng.1",
+       "en": "sing",
+       "lv": "chanter",
+       "ipa": "sinng"
+      },
+      {
+       "id": "ng.2",
+       "en": "long",
+       "lv": "long",
+       "ipa": "lonng"
+      },
+      {
+       "id": "ng.3",
+       "en": "singing",
+       "lv": "en chantant ; le chant",
+       "ipa": "SINNGinng"
+      },
+      {
+       "id": "ng.4",
+       "en": "finger",
+       "lv": "le doigt",
+       "ipa": "FINNGga"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "s",
+   "title": "s et la terminaison -s",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s1.0",
+       "lv": "Au début d’un mot, s se prononce généralement comme le s français. Entre deux voyelles et à la fin d’un mot, il se prononce souvent z, et dans quelques mots comme le « ch » de « chat » ou le « j » de « jour »."
+      },
+      {
+       "id": "s1.1",
+       "en": "sister",
+       "lv": "la sœur",
+       "ipa": "SISta"
+      },
+      {
+       "id": "s1.2",
+       "en": "rose",
+       "lv": "rose",
+       "ipa": "rôouz"
+      },
+      {
+       "id": "s1.3",
+       "en": "sugar",
+       "lv": "sucre",
+       "ipa": "CHOUga"
+      },
+      {
+       "id": "s1.4",
+       "en": "television",
+       "lv": "télévision",
+       "ipa": "TÈlivijn"
+      }
+     ]
+    },
+    {
+     "title": "La terminaison -s",
+     "items": [
+      {
+       "id": "s2.0",
+       "lv": "La terminaison -s se prononce s après p, t, k, f et th, mais z ailleurs. Après les sons s, z, ch, tch, j, dj, elle forme une syllabe à part (iz)."
+      },
+      {
+       "id": "s2.1",
+       "en": "books",
+       "lv": "livres",
+       "ipa": "bouks"
+      },
+      {
+       "id": "s2.2",
+       "en": "she works",
+       "lv": "elle travaille",
+       "ipa": "chi: weu:ks"
+      },
+      {
+       "id": "s2.3",
+       "en": "beds",
+       "lv": "lits",
+       "ipa": "bèdz"
+      },
+      {
+       "id": "s2.4",
+       "en": "he plays",
+       "lv": "il joue",
+       "ipa": "hi: plèïz"
+      },
+      {
+       "id": "s2.5",
+       "en": "houses",
+       "lv": "maisons",
+       "ipa": "HAOUziz"
+      },
+      {
+       "id": "s2.6",
+       "en": "she watches",
+       "lv": "elle regarde",
+       "ipa": "chi: WOtchiz"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "t",
+   "title": "p, t, k",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.0",
+       "lv": "Au début d’une syllabe accentuée, p, t et k se prononcent avec un petit souffle, contrairement au français. Après s, il n’y a pas de souffle : *speak*."
+      },
+      {
+       "id": "t.1",
+       "en": "pen",
+       "lv": "le stylo",
+       "ipa": "pènn"
+      },
+      {
+       "id": "t.2",
+       "en": "tea",
+       "lv": "thé",
+       "ipa": "ti:"
+      },
+      {
+       "id": "t.3",
+       "en": "key",
+       "lv": "la clé",
+       "ipa": "ki:"
+      },
+      {
+       "id": "t.4",
+       "en": "speak",
+       "lv": "parler",
+       "ipa": "spi:k"
+      }
+     ]
+    },
+    {
+     "title": "t au milieu d’un mot",
+     "items": [
+      {
+       "id": "t2.0",
+       "lv": "En Grande-Bretagne, le t entre deux voyelles se prononce généralement clairement. Aux États-Unis, devant une syllabe non accentuée, il est rapide et doux, presque comme un d."
+      },
+      {
+       "id": "t2.1",
+       "en": "water",
+       "lv": "l’eau",
+       "ipa": "WO:ta"
+      },
+      {
+       "id": "t2.2",
+       "en": "letter",
+       "lv": "la lettre",
+       "ipa": "LÈta"
+      },
+      {
+       "id": "t2.3",
+       "en": "better",
+       "lv": "meilleur ; mieux",
+       "ipa": "BÈta"
+      },
+      {
+       "id": "t2.4",
+       "en": "little",
+       "lv": "petit",
+       "ipa": "LItl"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ju",
+   "title": "new, student, Tuesday",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "j.0",
+       "lv": "Si le « ou » long s’écrit u, ue ou ew, on entend généralement en Grande-Bretagne un y après n, t et d. Aux États-Unis, on ne prononce pas ce y. Dans *do*, *two* et *too*, il n’y a de y nulle part."
+      },
+      {
+       "id": "j.1",
+       "en": "new",
+       "lv": "jeune",
+       "ipa": "nyou:"
+      },
+      {
+       "id": "j.2",
+       "en": "student",
+       "lv": "étudiant, étudiante",
+       "ipa": "STYOU:dnt"
+      },
+      {
+       "id": "j.3",
+       "en": "Tuesday",
+       "lv": "mardi",
+       "ipa": "TYOU:Zdèï"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "beigas",
+   "title": "Les consonnes à la fin d’un mot",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "b.0",
+       "lv": "À la fin d’un mot, ne transforme pas b, d, g et v en p, t, k et f, car cela change le sens. Devant b, d, g et v, la voyelle se prononce plus longue."
+      },
+      {
+       "id": "b.1",
+       "en": "bed — bet",
+       "lv": "lit — parier",
+       "ipa": "bèd — bèt"
+      },
+      {
+       "id": "b.2",
+       "en": "bag — back",
+       "lv": "sac — dos",
+       "ipa": "bäg — bäk"
+      },
+      {
+       "id": "b.3",
+       "en": "leave — leaf",
+       "lv": "partir — feuille (d’arbre)",
+       "ipa": "li:v — li:f"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "x",
+   "title": "x et qu",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "x.0",
+       "lv": "x se prononce généralement ks, mais souvent gz devant une voyelle accentuée. qu se prononce kw."
+      },
+      {
+       "id": "x.1",
+       "en": "taxi",
+       "lv": "taxi",
+       "ipa": "TÄKsi"
+      },
+      {
+       "id": "x.2",
+       "en": "box",
+       "lv": "boîte",
+       "ipa": "boks"
+      },
+      {
+       "id": "x.3",
+       "en": "exam",
+       "lv": "examen",
+       "ipa": "igZÄM"
+      },
+      {
+       "id": "x.4",
+       "en": "quick",
+       "lv": "rapide",
+       "ipa": "kwik"
+      },
+      {
+       "id": "x.5",
+       "en": "question",
+       "lv": "question",
+       "ipa": "KWÈStchn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kopsavilkums",
+   "title": "Résumé",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s.1",
+       "lv": "*th* → th ou dh, la pointe de la langue contre les dents du haut"
+      },
+      {
+       "id": "s.2",
+       "lv": "*w* → « ou » bref, les lèvres arrondies"
+      },
+      {
+       "id": "s.3",
+       "lv": "*r* → en Grande-Bretagne, seulement devant une voyelle, aux États-Unis, toujours"
+      },
+      {
+       "id": "s.4",
+       "lv": "*ce*, *ci*, *cy* → s"
+      },
+      {
+       "id": "s.5",
+       "lv": "*j*, *dge* → dj"
+      },
+      {
+       "id": "s.6",
+       "lv": "*ch*, *tch* → tch ; *sh* → ch"
+      },
+      {
+       "id": "s.7",
+       "lv": "*ph* → f ; *gh* ne se prononce généralement pas"
+      },
+      {
+       "id": "s.8",
+       "lv": "*kn* → n ; *wr* → r"
+      },
+      {
+       "id": "s.9",
+       "lv": "*qu* → kw ; *x* → ks ou gz"
+      },
+      {
+       "id": "s.10",
+       "lv": "terminaison *-s* → s, z ou iz"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

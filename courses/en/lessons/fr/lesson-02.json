@@ -1,0 +1,545 @@
+{
+ "id": "lesson2",
+ "title": "Leçon 2",
+ "subtitle": "Dialogues, vocabulaire, prononciation, grammaire et traduction",
+ "intro": "Deuxième leçon : dialogues, vocabulaire, prononciation, grammaire et traduction. On y révise aussi les mots de la leçon 1.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogues / phrases",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Are you playing? No, I am not playing; I am working.",
+       "lv": "Joues-tu ? Non, je ne joue pas, je travaille."
+      },
+      {
+       "id": "d.2",
+       "en": "Paul is not asking; he is working.",
+       "lv": "Paul ne pose pas de question, il travaille."
+      },
+      {
+       "id": "d.3",
+       "en": "Are you working? No, I am not working; I am singing.",
+       "lv": "Travailles-tu ? Non, je ne travaille pas, je chante."
+      },
+      {
+       "id": "d.4",
+       "en": "What is Paul doing? He is playing.",
+       "lv": "Que fait Paul ? Il joue."
+      },
+      {
+       "id": "d.5",
+       "en": "What is Mary doing? She is singing.",
+       "lv": "Que fait Mary ? Elle chante."
+      },
+      {
+       "id": "d.6",
+       "en": "Paul is playing, but Mary is singing.",
+       "lv": "Paul joue, mais Mary chante."
+      },
+      {
+       "id": "d.7",
+       "en": "Are you singing? No, we are not singing; we are working.",
+       "lv": "Chantez-vous ? Non, nous ne chantons pas, nous travaillons."
+      },
+      {
+       "id": "d.8",
+       "en": "What are Paul and Mary doing? They are asking. They are not answering.",
+       "lv": "Que font Paul et Mary ? Ils posent des questions. Ils ne répondent pas."
+      },
+      {
+       "id": "d.9",
+       "en": "Who is working? We are working. We are doing sums and drawing.",
+       "lv": "Qui travaille ? Nous travaillons. Nous calculons et nous dessinons."
+      },
+      {
+       "id": "d.10",
+       "en": "They are coming, asking, answering, working, playing, singing and going.",
+       "lv": "Ils viennent, posent des questions, répondent, travaillent, jouent, chantent et s’en vont."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Vocabulaire",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "play",
+       "lv": "jouer",
+       "ipa": "plèï"
+      },
+      {
+       "id": "v.2",
+       "en": "no",
+       "lv": "non",
+       "ipa": "nôou"
+      },
+      {
+       "id": "v.3",
+       "en": "not",
+       "lv": "ne … pas",
+       "ipa": "not"
+      },
+      {
+       "id": "v.4",
+       "en": "work",
+       "lv": "travailler",
+       "ipa": "weu:k"
+      },
+      {
+       "id": "v.5",
+       "en": "ask",
+       "lv": "demander, poser une question",
+       "ipa": "a:sk"
+      },
+      {
+       "id": "v.6",
+       "en": "what is he / she doing?",
+       "lv": "que fait-il / elle ?",
+       "ipa": "wot iz hi: / chi: DOU:inng"
+      },
+      {
+       "id": "v.7",
+       "en": "what are they doing?",
+       "lv": "que font-ils / elles ?",
+       "ipa": "wot a: dhèï DOU:inng"
+      },
+      {
+       "id": "v.8",
+       "en": "but",
+       "lv": "mais",
+       "ipa": "bat"
+      },
+      {
+       "id": "v.9",
+       "en": "answer",
+       "lv": "répondre",
+       "ipa": "A:NNsa"
+      },
+      {
+       "id": "v.10",
+       "en": "do sums",
+       "lv": "calculer",
+       "ipa": "dou: sammz"
+      },
+      {
+       "id": "v.11",
+       "en": "draw",
+       "lv": "dessiner",
+       "ipa": "dro:"
+      },
+      {
+       "id": "v.12",
+       "en": "Mary",
+       "lv": "Mary",
+       "ipa": "MÈAri"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Prononciation",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Dans la prononciation britannique, on n’entend pas la lettre r à la fin d’un mot ni devant une consonne : *work* (weu:k), *answer* (A:NNsa)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Dans *answer*, on ne prononce pas non plus la lettre w. Dans *what*, les lettres wh se prononcent w : (wot)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Dans *no*, la lettre o se prononce « ôou » : (nôou). Dans *not*, c’est un o bref : (not)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Le signe dh entre parenthèses note un son avec voix, un peu comme z, que l’on prononce avec la pointe de la langue contre les dents du haut : *they* (dhèï)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammaire",
+   "groups": [
+    {
+     "title": "1. Les terminaisons -s et -ing",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Après *he* et *she*, le présent simple prend la terminaison -s : *plays*, *works*, *asks*, *answers*, *draws*. Pour ce qui se passe maintenant, on dit *am*, *is* ou *are* + -ing : *playing*, *working*, *asking*, *answering*, *drawing*, *doing*."
+      }
+     ]
+    },
+    {
+     "title": "*answer* — répondre",
+     "id": "g-resp",
+     "items": [
+      {
+       "id": "g2.1",
+       "en": "I answer",
+       "lv": "je réponds"
+      },
+      {
+       "id": "g2.2",
+       "en": "you answer",
+       "lv": "tu réponds"
+      },
+      {
+       "id": "g2.3",
+       "en": "he / she answers",
+       "lv": "il / elle répond"
+      },
+      {
+       "id": "g2.4",
+       "en": "we answer",
+       "lv": "nous répondons"
+      },
+      {
+       "id": "g2.5",
+       "en": "you answer",
+       "lv": "vous répondez"
+      },
+      {
+       "id": "g2.6",
+       "en": "they answer",
+       "lv": "ils / elles répondent"
+      }
+     ]
+    },
+    {
+     "title": "*work* — travailler",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "I work",
+       "lv": "je travaille"
+      },
+      {
+       "id": "g3.2",
+       "en": "you work",
+       "lv": "tu travailles"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she works",
+       "lv": "il / elle travaille"
+      },
+      {
+       "id": "g3.4",
+       "en": "we work",
+       "lv": "nous travaillons"
+      },
+      {
+       "id": "g3.5",
+       "en": "you work",
+       "lv": "vous travaillez"
+      },
+      {
+       "id": "g3.6",
+       "en": "they work",
+       "lv": "ils / elles travaillent"
+      }
+     ]
+    },
+    {
+     "title": "*do* — faire",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Après *he* et *she*, on écrit -es : *does*. La prononciation change aussi : *do* (dou:), mais *does* (daz)."
+      },
+      {
+       "id": "g4.1",
+       "en": "I do",
+       "lv": "je fais"
+      },
+      {
+       "id": "g4.2",
+       "en": "you do",
+       "lv": "tu fais"
+      },
+      {
+       "id": "g4.3",
+       "en": "he / she does",
+       "lv": "il / elle fait"
+      },
+      {
+       "id": "g4.4",
+       "en": "we do",
+       "lv": "nous faisons"
+      },
+      {
+       "id": "g4.5",
+       "en": "you do",
+       "lv": "vous faites"
+      },
+      {
+       "id": "g4.6",
+       "en": "they do",
+       "lv": "ils / elles font"
+      }
+     ]
+    },
+    {
+     "title": "*play* — jouer",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "Ce qui se passe maintenant s’exprime avec -ing : *I am playing.* Ce qui se passe souvent ou d’habitude s’exprime avec les formes de ce tableau : *I play.*"
+      },
+      {
+       "id": "g5.1",
+       "en": "I play",
+       "lv": "je joue"
+      },
+      {
+       "id": "g5.2",
+       "en": "you play",
+       "lv": "tu joues"
+      },
+      {
+       "id": "g5.3",
+       "en": "he / she plays",
+       "lv": "il / elle joue"
+      },
+      {
+       "id": "g5.4",
+       "en": "we play",
+       "lv": "nous jouons"
+      },
+      {
+       "id": "g5.5",
+       "en": "you play",
+       "lv": "vous jouez"
+      },
+      {
+       "id": "g5.6",
+       "en": "they play",
+       "lv": "ils / elles jouent"
+      }
+     ]
+    },
+    {
+     "title": "2. Le mot interrogatif",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Le mot interrogatif, par exemple *what* — que ? ou *who* — qui ?, se place au début de la phrase. Après *what*, on met *am*, *is* ou *are*, puis le sujet et enfin le verbe avec -ing."
+      },
+      {
+       "id": "g6.2",
+       "en": "What are you doing?",
+       "lv": "Que fais-tu ?"
+      },
+      {
+       "id": "g6.3",
+       "en": "What is he doing?",
+       "lv": "Que fait-il ?"
+      },
+      {
+       "id": "g6.4",
+       "en": "What is she doing?",
+       "lv": "Que fait-elle ?"
+      },
+      {
+       "id": "g6.5",
+       "en": "What are they doing?",
+       "lv": "Que font-ils / elles ?"
+      }
+     ]
+    },
+    {
+     "title": "3. La négation avec *not*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Si la phrase contient *am*, *is* ou *are*, on place *not* juste après."
+      },
+      {
+       "id": "g7.2",
+       "en": "He is not coming.",
+       "lv": "Il ne vient pas."
+      },
+      {
+       "id": "g7.3",
+       "en": "They are not singing.",
+       "lv": "Ils ne chantent pas."
+      },
+      {
+       "id": "g7.4",
+       "lv": "Dans la conversation, on emploie les formes courtes : *I'm not*, *he isn't*, *they aren't*."
+      },
+      {
+       "id": "g7.5",
+       "lv": "Au présent simple, on dit *do not* (forme courte *don't*), mais *does not* (forme courte *doesn't*) après *he* et *she*. Le verbe est alors sans -s."
+      },
+      {
+       "id": "g7.6",
+       "en": "I do not play.",
+       "lv": "Je ne joue pas (d’habitude)."
+      },
+      {
+       "id": "g7.7",
+       "en": "He does not play.",
+       "lv": "Il ne joue pas (d’habitude)."
+      },
+      {
+       "id": "g7.8",
+       "lv": "*no* signifie « non », *not* signifie « ne … pas ». Dans une réponse, on trouve souvent les deux."
+      },
+      {
+       "id": "g7.9",
+       "en": "No, I am not playing.",
+       "lv": "Non, je ne joue pas."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Traduis",
+   "intro": "Dis en anglais ce qui se passe en ce moment. La réponse apparaît ensuite sur la carte.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Qui pose une question ?",
+       "en": "Who is asking?",
+       "also": [
+        "Who's asking?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Paul pose une question.",
+       "en": "Paul is asking."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Ils posent des questions.",
+       "en": "They are asking.",
+       "also": [
+        "They're asking."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Paul répond-il ?",
+       "en": "Is Paul answering?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Non, il ne répond pas, il pose une question.",
+       "en": "No, he is not answering; he is asking.",
+       "also": [
+        "No, he isn't answering; he's asking.",
+        "No, he's not answering; he's asking."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Paul et Mary chantent-ils ?",
+       "en": "Are Paul and Mary singing?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Non, ils ne chantent pas, ils calculent.",
+       "en": "No, they are not singing; they are doing sums.",
+       "also": [
+        "No, they aren't singing; they're doing sums.",
+        "No, they're not singing; they're doing sums."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Que fais-tu ?",
+       "en": "What are you doing?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Je suis debout et je chante.",
+       "en": "I am standing and singing.",
+       "also": [
+        "I'm standing and singing."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Dessinez-vous ?",
+       "en": "Are you drawing?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Oui, nous dessinons, mais Mary joue.",
+       "en": "Yes, we are drawing, but Mary is playing.",
+       "also": [
+        "Yes, we're drawing, but Mary is playing."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Que faites-vous ?",
+       "en": "What are you doing?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Nous venons et nous répondons.",
+       "en": "We are coming and answering.",
+       "also": [
+        "We're coming and answering."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Qui y va ?",
+       "en": "Who is going?",
+       "also": [
+        "Who's going?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Nous y allons.",
+       "en": "We are going.",
+       "also": [
+        "We're going."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

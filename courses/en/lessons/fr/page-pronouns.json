@@ -1,0 +1,393 @@
+{
+ "id": "pagePronouns",
+ "title": "Les pronoms",
+ "subtitle": "I, you, he … ; me, you, him … ; my, your, his …",
+ "intro": "Les formes des pronoms : qui ? (le sujet), qui ? quoi ? et à qui ? (le complément d’objet), la forme après une préposition et la possession.",
+ "sections": [
+  {
+   "key": "kas",
+   "title": "Qui est-ce qui ? — le sujet",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.1",
+       "en": "I",
+       "lv": "je",
+       "ipa": "aï"
+      },
+      {
+       "id": "n.2",
+       "en": "you",
+       "lv": "tu",
+       "ipa": "you:"
+      },
+      {
+       "id": "n.3",
+       "en": "he",
+       "lv": "il",
+       "ipa": "hi:"
+      },
+      {
+       "id": "n.4",
+       "en": "she",
+       "lv": "elle",
+       "ipa": "chi:"
+      },
+      {
+       "id": "n.5",
+       "en": "it",
+       "lv": "il, elle, ce (une chose, un animal)",
+       "ipa": "it"
+      },
+      {
+       "id": "n.6",
+       "en": "we",
+       "lv": "nous",
+       "ipa": "wi:"
+      },
+      {
+       "id": "n.7",
+       "en": "you",
+       "lv": "vous ; vous (politesse)",
+       "ipa": "you:"
+      },
+      {
+       "id": "n.8",
+       "en": "they",
+       "lv": "ils, elles",
+       "ipa": "dhèï"
+      },
+      {
+       "id": "n.9",
+       "lv": "*you* signifie à la fois « tu », « vous » (plusieurs personnes) et le « vous » de politesse. La situation permet de comprendre le sens."
+      },
+      {
+       "id": "n.10",
+       "lv": "*they* s’emploie pour les hommes, les femmes et les choses. En anglais, il n’y a pas de différence entre « ils » et « elles »."
+      },
+      {
+       "id": "n.11",
+       "lv": "Pour les choses, on dit *it*, et non *he* ou *she* : *The table is low. It is brown.* — La table est basse. Elle est marron."
+      },
+      {
+       "id": "n.12",
+       "lv": "*I* s’écrit toujours avec une majuscule, mais *you* s’écrit avec une minuscule au milieu de la phrase, même par politesse."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ko",
+   "title": "Qui ? Quoi ? — le complément d’objet direct",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.1",
+       "en": "me",
+       "lv": "me",
+       "ipa": "mi:"
+      },
+      {
+       "id": "a.2",
+       "en": "you",
+       "lv": "te",
+       "ipa": "you:"
+      },
+      {
+       "id": "a.3",
+       "en": "him",
+       "lv": "le (un homme)",
+       "ipa": "himm"
+      },
+      {
+       "id": "a.4",
+       "en": "her",
+       "lv": "la (une femme)",
+       "ipa": "heu:"
+      },
+      {
+       "id": "a.5",
+       "en": "it",
+       "lv": "le, la (une chose, un animal)",
+       "ipa": "it"
+      },
+      {
+       "id": "a.6",
+       "en": "us",
+       "lv": "nous",
+       "ipa": "ass"
+      },
+      {
+       "id": "a.7",
+       "en": "you",
+       "lv": "vous ; vous (politesse)",
+       "ipa": "you:"
+      },
+      {
+       "id": "a.8",
+       "en": "them",
+       "lv": "les",
+       "ipa": "dhèmm"
+      },
+      {
+       "id": "a.9",
+       "lv": "*you* et *it* ne changent pas : ils sont identiques comme sujet et comme complément d’objet."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kam",
+   "title": "À qui ? — le complément d’objet indirect",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.0",
+       "lv": "En anglais, les formes du complément direct et du complément indirect sont les mêmes. *me* signifie « me », direct ou indirect, et « à moi »."
+      },
+      {
+       "id": "d.1",
+       "en": "me",
+       "lv": "me, à moi"
+      },
+      {
+       "id": "d.2",
+       "en": "you",
+       "lv": "te, à toi"
+      },
+      {
+       "id": "d.3",
+       "en": "him",
+       "lv": "lui, à lui"
+      },
+      {
+       "id": "d.4",
+       "en": "her",
+       "lv": "lui, à elle"
+      },
+      {
+       "id": "d.5",
+       "en": "it",
+       "lv": "lui (à une chose, à un animal)"
+      },
+      {
+       "id": "d.6",
+       "en": "us",
+       "lv": "nous, à nous"
+      },
+      {
+       "id": "d.7",
+       "en": "you",
+       "lv": "vous, à vous ; vous (politesse)"
+      },
+      {
+       "id": "d.8",
+       "en": "them",
+       "lv": "leur, à eux, à elles"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "priev",
+   "title": "Après une préposition",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Après une préposition (*for*, *with*, *to*, *from* …), on emploie les mêmes formes : *me*, *him*, *her*, *us*, *them*."
+      },
+      {
+       "id": "p.1",
+       "en": "for me",
+       "lv": "me, à moi"
+      },
+      {
+       "id": "p.2",
+       "en": "for you",
+       "lv": "pour toi, pour vous"
+      },
+      {
+       "id": "p.3",
+       "en": "for him, for her",
+       "lv": "lui, à lui, à elle"
+      },
+      {
+       "id": "p.4",
+       "en": "for us",
+       "lv": "nous, à nous"
+      },
+      {
+       "id": "p.5",
+       "en": "for them",
+       "lv": "leur, à eux, à elles"
+      },
+      {
+       "id": "p.6",
+       "en": "with me, with you",
+       "lv": "avec moi, avec toi (leçon 17)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "mans",
+   "title": "À qui ? — la possession",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "m.0",
+       "lv": "Ces mots se placent devant le nom et ne changent pas : *my book* — mon livre, *my books* — mes livres. On n’emploie alors pas d’article."
+      },
+      {
+       "id": "m.1",
+       "en": "my",
+       "lv": "mon, ma",
+       "ipa": "maï"
+      },
+      {
+       "id": "m.2",
+       "en": "your",
+       "lv": "ton, ta, tes ; votre, vos ; votre, vos (politesse)",
+       "ipa": "yo:"
+      },
+      {
+       "id": "m.3",
+       "en": "his",
+       "lv": "son, sa, ses (à un homme)",
+       "ipa": "hiz"
+      },
+      {
+       "id": "m.4",
+       "en": "her",
+       "lv": "son, sa, ses (à une femme)",
+       "ipa": "heu:"
+      },
+      {
+       "id": "m.5",
+       "en": "its",
+       "lv": "son, sa, ses (à une chose, à un animal)",
+       "ipa": "its"
+      },
+      {
+       "id": "m.6",
+       "en": "our",
+       "lv": "notre, nos",
+       "ipa": "aoua"
+      },
+      {
+       "id": "m.7",
+       "en": "their",
+       "lv": "leur, leurs",
+       "ipa": "dhèa"
+      },
+      {
+       "id": "m.8",
+       "lv": "*her* a trois sens : « la », « lui » et « son, sa, ses » (à elle). *I see her.* — Je la vois. *I am helping her.* — Je lui viens en aide. *her book* — son livre (à elle)"
+      },
+      {
+       "id": "m.9",
+       "lv": "Ne confonds pas : *its* — son, sa, ses ; *it's* = *it is* — c’est, il est, elle est."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izvele",
+   "title": "Comment choisir la forme ?",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.1",
+       "en": "I, he, she, we, they",
+       "lv": "qui fait l’action ? — le sujet, devant le verbe"
+      },
+      {
+       "id": "k.2",
+       "en": "me, him, her, us, them",
+       "lv": "qui ? quoi ? à qui ? — le complément, après le verbe ou la préposition"
+      },
+      {
+       "id": "k.3",
+       "en": "my, his, her, our, their",
+       "lv": "à qui est-ce ? — la possession, devant le nom"
+      },
+      {
+       "id": "k.4",
+       "lv": "Comme en français, on ne peut pas omettre le sujet en anglais (sauf à l’impératif : *Come!*) : *I am singing.* — Je chante."
+      },
+      {
+       "id": "k.5",
+       "lv": "Contrairement au français, le pronom complément se place après le verbe, et non devant : *I see you.* — Je te vois."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "piemeri",
+   "title": "Exemples",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e.1",
+       "en": "I see you.",
+       "lv": "Je te vois."
+      },
+      {
+       "id": "e.2",
+       "en": "I see him.",
+       "lv": "Je le vois (un homme)."
+      },
+      {
+       "id": "e.3",
+       "en": "I see her.",
+       "lv": "Je la vois (une femme)."
+      },
+      {
+       "id": "e.4",
+       "en": "I am helping you.",
+       "lv": "Je t’aide."
+      },
+      {
+       "id": "e.5",
+       "en": "I am giving him a book.",
+       "lv": "Je lui donne un livre."
+      },
+      {
+       "id": "e.6",
+       "en": "We thank you.",
+       "lv": "Nous vous remercions."
+      },
+      {
+       "id": "e.7",
+       "en": "I like soup.",
+       "lv": "J’aime la soupe. (La soupe me plaît.)"
+      },
+      {
+       "id": "e.9",
+       "en": "We like you.",
+       "lv": "Nous vous aimons bien."
+      },
+      {
+       "id": "e.8",
+       "lv": "Attention avec *like* : on peut dire en français « ça me plaît », mais en anglais, le sujet est *I*, et non *me*."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

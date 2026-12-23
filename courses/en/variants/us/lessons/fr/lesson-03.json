@@ -1,0 +1,83 @@
+{
+ "d.1": {
+  "en": "Who is doing math and drawing? We are doing math and drawing."
+ },
+ "d.6": {
+  "en": "What is there? There is a notebook there."
+ },
+ "d.10": {
+  "en": "What is the notebook like? The notebook is thin."
+ },
+ "v.2": {
+  "ipa": "wat"
+ },
+ "v.3": {
+  "ipa": "hir"
+ },
+ "v.4": {
+  "ipa": "dhèr"
+ },
+ "v.9": {
+  "ipa": "dhèr iz"
+ },
+ "v.10": {
+  "ipa": "iz dhèr e bouk hir"
+ },
+ "v.15": {
+  "ipa": "dhe PIKtcher"
+ },
+ "v.16": {
+  "ipa": "e PIKtcher"
+ },
+ "v.17": {
+  "ipa": "dhe bo:rd"
+ },
+ "v.18": {
+  "ipa": "e bo:rd"
+ },
+ "v.19": {
+  "ipa": "wat iz it laïk"
+ },
+ "v.22": {
+  "en": "the notebook",
+  "ipa": "dhe NÔOUTbouk"
+ },
+ "v.23": {
+  "en": "a notebook",
+  "ipa": "e NÔOUTbouk"
+ },
+ "i.1": {
+  "lv": "Les lettres th notent deux sons. Dans les deux cas, on met la pointe de la langue contre les dents du haut. Sans voix : *thick* (thik), *thin* (thinn). Avec voix : *the* (dhe), *there* (dhèr)."
+ },
+ "i.2": {
+  "lv": "Au début d’un mot, la lettre h se prononce en général, comme un léger souffle : *here* (hir), *hang* (hänng). Dans *who*, on ne prononce pas la lettre w : (hou:)."
+ },
+ "i.4": {
+  "lv": "Dans la prononciation américaine, on entend toujours la lettre r : *here* (hir), *board* (bo:rd), *there is* (dhèr iz)."
+ },
+ "g2.5": {
+  "en": "an eraser — some erasers",
+  "lv": "*an* s’emploie devant une voyelle : une gomme — quelques gommes"
+ },
+ "t.1": {
+  "en": "Are you doing math?"
+ },
+ "t.2": {
+  "en": "No, I am not doing math; I am drawing.",
+  "also": [
+   "No, I'm not doing math; I'm drawing."
+  ]
+ },
+ "t.10": {
+  "en": "The notebook is thin."
+ },
+ "t.15": {
+  "en": "Is there a notebook there?"
+ },
+ "t.16": {
+  "en": "Yes, there is a notebook there.",
+  "also": [
+   "Yes, there's a notebook there."
+  ]
+ }
+}

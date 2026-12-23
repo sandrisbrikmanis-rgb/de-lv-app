@@ -1,0 +1,663 @@
+{
+ "id": "pagePronunciation",
+ "title": "Prononciation : les voyelles et l’accent",
+ "subtitle": "Voyelles brèves et longues ; diphtongues ; la voyelle non accentuée ; l’accent",
+ "intro": "En anglais, une même lettre peut se prononcer de plusieurs façons. Apprends donc chaque mot avec sa prononciation et sa syllabe accentuée.",
+ "sections": [
+  {
+   "key": "isie",
+   "title": "Les voyelles brèves",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.0",
+       "lv": "La prononciation entre parenthèses est approximative et notée avec des lettres françaises. La syllabe accentuée est en majuscules. Le signe ä note un son entre le « è » de « mère » et le « a » de « patte ». Toutes les lettres notées se prononcent ; nn et mm notent un n ou un m sans voyelle nasale, w le « ou » bref de « oui », h un léger souffle. Pour th (sans voix) et dh (avec voix), la pointe de la langue touche les dents du haut."
+      },
+      {
+       "id": "v.1",
+       "en": "man",
+       "lv": "l’homme",
+       "ipa": "männ"
+      },
+      {
+       "id": "v.2",
+       "en": "bed",
+       "lv": "lit",
+       "ipa": "bèd"
+      },
+      {
+       "id": "v.3",
+       "en": "sit",
+       "lv": "être assis",
+       "ipa": "sit"
+      },
+      {
+       "id": "v.4",
+       "en": "not",
+       "lv": "ne … pas",
+       "ipa": "not"
+      },
+      {
+       "id": "v.5",
+       "en": "clock",
+       "lv": "horloge",
+       "ipa": "klok"
+      },
+      {
+       "id": "v.6",
+       "en": "but",
+       "lv": "mais",
+       "ipa": "bat"
+      },
+      {
+       "id": "v.7",
+       "en": "book",
+       "lv": "le livre",
+       "ipa": "bouk"
+      },
+      {
+       "id": "v.8",
+       "lv": "En Grande-Bretagne, *not* et *clock* ont un o bref et ouvert."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "garie",
+   "title": "Les voyelles longues",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "g.0",
+       "lv": "Les voyelles longues sont suivies du signe « : » : a:, eu:, i:, o:, ou:."
+      },
+      {
+       "id": "g.1",
+       "en": "see",
+       "lv": "voir",
+       "ipa": "si:"
+      },
+      {
+       "id": "g.2",
+       "en": "blue",
+       "lv": "bleu",
+       "ipa": "blou:"
+      },
+      {
+       "id": "g.3",
+       "en": "car",
+       "lv": "la voiture",
+       "ipa": "ka:"
+      },
+      {
+       "id": "g.4",
+       "en": "door",
+       "lv": "la porte",
+       "ipa": "do:"
+      },
+      {
+       "id": "g.5",
+       "en": "girl",
+       "lv": "la fille, la fillette",
+       "ipa": "gueu:l"
+      },
+      {
+       "id": "g.6",
+       "en": "word",
+       "lv": "mot",
+       "ipa": "weu:d"
+      },
+      {
+       "id": "g.7",
+       "lv": "En Grande-Bretagne, le r ne se prononce pas dans ces mots, il allonge seulement la voyelle. Le son noté eu: dans *girl* et *word* ressemble au « eu » de « beurre », mais il n’est pas tout à fait le même : la langue est au milieu de la bouche et les lèvres ne sont pas arrondies."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pari",
+   "title": "Le son change le sens",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Ces mots ne diffèrent que par la voyelle ; prononce-les donc avec soin."
+      },
+      {
+       "id": "p.1",
+       "en": "ship — sheep",
+       "lv": "bateau — mouton",
+       "ipa": "chip — chi:p"
+      },
+      {
+       "id": "p.2",
+       "en": "live — leave",
+       "lv": "vivre — partir",
+       "ipa": "liv — li:v"
+      },
+      {
+       "id": "p.3",
+       "en": "full — fool",
+       "lv": "plein — idiot",
+       "ipa": "foul — fou:l"
+      },
+      {
+       "id": "p.4",
+       "en": "man — men",
+       "lv": "l’homme — les hommes",
+       "ipa": "männ — mènn"
+      },
+      {
+       "id": "p.5",
+       "en": "cat — cut",
+       "lv": "chat — couper",
+       "ipa": "kät — kat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "divskani",
+   "title": "Les diphtongues",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "w.1",
+       "en": "say",
+       "lv": "dire",
+       "ipa": "sèï"
+      },
+      {
+       "id": "w.2",
+       "en": "name",
+       "lv": "mot",
+       "ipa": "nèïmm"
+      },
+      {
+       "id": "w.3",
+       "en": "my",
+       "lv": "mon, ma, mes",
+       "ipa": "maï"
+      },
+      {
+       "id": "w.4",
+       "en": "go",
+       "lv": "aller",
+       "ipa": "gôou"
+      },
+      {
+       "id": "w.5",
+       "en": "now",
+       "lv": "maintenant",
+       "ipa": "naou"
+      },
+      {
+       "id": "w.6",
+       "en": "boy",
+       "lv": "le garçon",
+       "ipa": "boï"
+      },
+      {
+       "id": "w.7",
+       "en": "here",
+       "lv": "ici",
+       "ipa": "hia"
+      },
+      {
+       "id": "w.8",
+       "en": "chair",
+       "lv": "la chaise",
+       "ipa": "tchèa"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "neuzsverts",
+   "title": "La voyelle non accentuée",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "x.0",
+       "lv": "Dans une syllabe non accentuée, la voyelle est souvent très brève et peu nette, quelle que soit la lettre. Entre parenthèses, nous la notons e, comme dans « petit », ou a."
+      },
+      {
+       "id": "x.1",
+       "en": "about",
+       "lv": "au sujet de ; environ",
+       "ipa": "eBAOUT"
+      },
+      {
+       "id": "x.2",
+       "en": "teacher",
+       "lv": "le professeur, la professeure",
+       "ipa": "TI:tcha"
+      },
+      {
+       "id": "x.3",
+       "en": "banana",
+       "lv": "banane",
+       "ipa": "beNA:na"
+      },
+      {
+       "id": "x.4",
+       "en": "lemon",
+       "lv": "citron",
+       "ipa": "LÈmenn"
+      },
+      {
+       "id": "x.5",
+       "en": "a cup of tea",
+       "lv": "une tasse de thé",
+       "ipa": "e kap ev ti:"
+      },
+      {
+       "id": "x.6",
+       "lv": "Les petits mots *a*, *the*, *of*, *to*, *and* sont eux aussi généralement brefs et faibles dans la phrase."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "e",
+   "title": "Le e muet à la fin d’un mot",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e.0",
+       "lv": "La lettre e à la fin d’un mot ne se prononce généralement pas. La voyelle qui la précède se prononce souvent comme le nom de la lettre dans l’alphabet anglais."
+      },
+      {
+       "id": "e.1",
+       "en": "hat — hate",
+       "lv": "chapeau — haïr",
+       "ipa": "hät — hèït"
+      },
+      {
+       "id": "e.2",
+       "en": "win — wine",
+       "lv": "gagner — vin",
+       "ipa": "winn — waïnn"
+      },
+      {
+       "id": "e.3",
+       "en": "not — note",
+       "lv": "ne … pas — note",
+       "ipa": "not — nôout"
+      },
+      {
+       "id": "e.4",
+       "en": "cut — cute",
+       "lv": "couper — mignon",
+       "ipa": "kat — kyou:t"
+      },
+      {
+       "id": "e.5",
+       "lv": "Il y a des exceptions : *come* (kamm), *have* (häv), *give* (guiv), *love* (lav)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "burti",
+   "title": "Les groupes de lettres les plus fréquents",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "b.1",
+       "en": "tree, read",
+       "lv": "arbre, lire — ee, ea",
+       "ipa": "tri:, ri:d"
+      },
+      {
+       "id": "b.2",
+       "en": "school, book",
+       "lv": "école, livre — oo est long ou bref",
+       "ipa": "skou:l, bouk"
+      },
+      {
+       "id": "b.3",
+       "en": "rain, day",
+       "lv": "pluie, jour — ai, ay",
+       "ipa": "rèïnn, dèï"
+      },
+      {
+       "id": "b.4",
+       "en": "night, light",
+       "lv": "nuit, lumière — igh",
+       "ipa": "naït, laït"
+      },
+      {
+       "id": "b.5",
+       "en": "house, brown",
+       "lv": "maison, marron — ou, ow",
+       "ipa": "haouss, braounn"
+      },
+      {
+       "id": "b.6",
+       "en": "snow, boat",
+       "lv": "neige, bateau — ow, oa",
+       "ipa": "snôou, bôout"
+      },
+      {
+       "id": "b.7",
+       "en": "draw, autumn",
+       "lv": "dessiner, automne — aw, au",
+       "ipa": "dro:, O:temm"
+      },
+      {
+       "id": "b.8",
+       "en": "bird, nurse",
+       "lv": "oiseau, infirmière — ir, ur",
+       "ipa": "beu:d, neu:ss"
+      },
+      {
+       "id": "b.9",
+       "lv": "Ici aussi, il y a des exceptions : *bread* (brèd) — pain, *friend* (frènnd) — ami."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "a",
+   "title": "La lettre a dans *ask*, *bath*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.0",
+       "lv": "Dans plusieurs mots fréquents, on prononce un a long (a:) en Grande-Bretagne, mais ä aux États-Unis."
+      },
+      {
+       "id": "a.1",
+       "en": "ask",
+       "lv": "demander, poser une question",
+       "ipa": "a:sk"
+      },
+      {
+       "id": "a.2",
+       "en": "bath",
+       "lv": "bain, baignoire",
+       "ipa": "ba:th"
+      },
+      {
+       "id": "a.3",
+       "en": "class",
+       "lv": "classe",
+       "ipa": "kla:ss"
+      },
+      {
+       "id": "a.4",
+       "en": "dance",
+       "lv": "danser",
+       "ipa": "da:nns"
+      },
+      {
+       "id": "a.5",
+       "en": "half",
+       "lv": "moitié",
+       "ipa": "ha:f"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "uzsvars",
+   "title": "Où est l’accent ?",
+   "groups": [
+    {
+     "title": "1. Noms et adjectifs de deux syllabes",
+     "items": [
+      {
+       "id": "u1.0",
+       "lv": "L’accent est généralement sur la première syllabe, alors qu’en français, il tombe à la fin du mot."
+      },
+      {
+       "id": "u1.1",
+       "en": "table",
+       "lv": "la table",
+       "ipa": "TÈÏbl"
+      },
+      {
+       "id": "u1.2",
+       "en": "garden",
+       "lv": "le jardin",
+       "ipa": "GA:denn"
+      },
+      {
+       "id": "u1.3",
+       "en": "happy",
+       "lv": "heureux",
+       "ipa": "HÄpi"
+      }
+     ]
+    },
+    {
+     "title": "2. Verbes de deux syllabes",
+     "items": [
+      {
+       "id": "u2.0",
+       "lv": "L’accent est souvent sur la deuxième syllabe, mais pas toujours : dans *answer* et *listen*, il est sur la première."
+      },
+      {
+       "id": "u2.1",
+       "en": "begin",
+       "lv": "commencer",
+       "ipa": "biGUINN"
+      },
+      {
+       "id": "u2.2",
+       "en": "forget",
+       "lv": "oublier",
+       "ipa": "feGUÈT"
+      },
+      {
+       "id": "u2.3",
+       "en": "repeat",
+       "lv": "répéter",
+       "ipa": "riPI:T"
+      }
+     ]
+    },
+    {
+     "title": "3. Mots en -tion et -ic",
+     "items": [
+      {
+       "id": "u3.0",
+       "lv": "L’accent est presque toujours juste avant cette terminaison."
+      },
+      {
+       "id": "u3.1",
+       "en": "station",
+       "lv": "gare, station",
+       "ipa": "STÈÏchn"
+      },
+      {
+       "id": "u3.2",
+       "en": "information",
+       "lv": "information",
+       "ipa": "innfeMÈÏchn"
+      },
+      {
+       "id": "u3.3",
+       "en": "music",
+       "lv": "musique",
+       "ipa": "MYOU:zik"
+      }
+     ]
+    },
+    {
+     "title": "4. Les mots composés",
+     "items": [
+      {
+       "id": "u4.0",
+       "lv": "Dans les noms composés de deux mots, l’accent est généralement sur la première partie."
+      },
+      {
+       "id": "u4.1",
+       "en": "bedroom",
+       "lv": "chambre à coucher",
+       "ipa": "BÈDrou:mm"
+      },
+      {
+       "id": "u4.2",
+       "en": "homework",
+       "lv": "devoirs",
+       "ipa": "HÔOUMweu:k"
+      }
+     ]
+    },
+    {
+     "title": "5. L’accent change le sens",
+     "items": [
+      {
+       "id": "u5.1",
+       "en": "a present — to present",
+       "lv": "un cadeau — présenter, remettre",
+       "ipa": "e PRÈznt — tou priZÈNNT"
+      },
+      {
+       "id": "u5.2",
+       "en": "a record — to record",
+       "lv": "un record ; un enregistrement — enregistrer",
+       "ipa": "e RÈko:d — tou riKO:D"
+      },
+      {
+       "id": "u5.3",
+       "en": "thirteen — thirty",
+       "lv": "treize — trente",
+       "ipa": "theu:TI:NN — THEU:ti"
+      },
+      {
+       "id": "u5.4",
+       "lv": "En anglais, on n’écrit pas l’accent tonique et les règles ont des exceptions. Apprends l’accent avec le mot."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gbusa",
+   "title": "En Grande-Bretagne et aux États-Unis",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "z.0",
+       "lv": "Voici les principales différences entre la prononciation britannique et la prononciation américaine. Les deux sont correctes, mais choisis-en une."
+      },
+      {
+       "id": "z.1",
+       "en": "door",
+       "lv": "porte : en Grande-Bretagne (do:), aux États-Unis (do:r)"
+      },
+      {
+       "id": "z.2",
+       "en": "not",
+       "lv": "ne … pas : en Grande-Bretagne (not), aux États-Unis (na:t)"
+      },
+      {
+       "id": "z.3",
+       "en": "ask",
+       "lv": "demander : en Grande-Bretagne (a:sk), aux États-Unis (äsk)"
+      },
+      {
+       "id": "z.4",
+       "en": "new",
+       "lv": "nouveau : en Grande-Bretagne (nyou:), aux États-Unis (nou:)"
+      },
+      {
+       "id": "z.5",
+       "en": "water",
+       "lv": "eau : en Grande-Bretagne (WO:ta), aux États-Unis (WO:der)"
+      },
+      {
+       "id": "z.6",
+       "en": "tomato",
+       "lv": "tomate : en Grande-Bretagne (teMA:tôou), aux États-Unis (teMÈÏdôou)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "lekcijas",
+   "title": "Notes de prononciation des leçons 1 et 2",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "l.1",
+       "lv": "*come* (kamm) : la lettre o se prononce ici comme un a bref, le e final ne se prononce pas."
+      },
+      {
+       "id": "l.2",
+       "lv": "*go* (gôou), mais *do* (dou:) : une seule lettre, deux sons."
+      },
+      {
+       "id": "l.3",
+       "lv": "*goes* (gôouz), mais *does* (daz)."
+      },
+      {
+       "id": "l.4",
+       "lv": "*work* (weu:k) : or après w se prononce souvent comme le « eu » long de « beurre », noté eu:."
+      },
+      {
+       "id": "l.5",
+       "lv": "*ask* (a:sk) et *answer* (A:NNsa) : a long. Dans *answer*, on ne prononce pas la lettre w."
+      },
+      {
+       "id": "l.6",
+       "lv": "*draw* (dro:) : aw se prononce comme un o long."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kopsavilkums",
+   "title": "Résumé",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s.1",
+       "lv": "La longueur et le son de la voyelle changent le sens : *ship* — *sheep*, *man* — *men*."
+      },
+      {
+       "id": "s.2",
+       "lv": "La voyelle non accentuée est brève et peu nette : *about*, *teacher*."
+      },
+      {
+       "id": "s.3",
+       "lv": "Le e muet final change la voyelle qui précède : *hat* — *hate*."
+      },
+      {
+       "id": "s.4",
+       "lv": "Dans les noms, l’accent est le plus souvent au début ; dans les verbes, souvent sur la deuxième syllabe."
+      },
+      {
+       "id": "s.5",
+       "lv": "En Grande-Bretagne, le r ne se prononce pas après une voyelle, sauf si une autre voyelle suit : *car* (ka:), *door* (do:)."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

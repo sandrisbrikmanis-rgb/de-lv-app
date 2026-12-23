@@ -1,0 +1,104 @@
+{
+ "d.4": {
+  "en": "Two men are sawing with one saw; one man is chopping wood with an ax."
+ },
+ "d.7": {
+  "en": "He has an ax in his hand."
+ },
+ "d.18": {
+  "en": "She has to get milk."
+ },
+ "d.19": {
+  "en": "She is hurrying to the basement."
+ },
+ "d.21": {
+  "en": "She is climbing out of the basement with a bucket."
+ },
+ "v.1": {
+  "ipa": "dhe WOUDkader"
+ },
+ "v.3": {
+  "ipa": "tcha:p woud"
+ },
+ "v.4": {
+  "en": "the ax"
+ },
+ "v.5": {
+  "ipa": "framm"
+ },
+ "v.13": {
+  "ipa": "klaïmm daounn framm"
+ },
+ "v.15": {
+  "en": "get",
+  "ipa": "guèt"
+ },
+ "v.16": {
+  "ipa": "rann, HEU:ri"
+ },
+ "v.22": {
+  "ipa": "weu:rk ha:rd"
+ },
+ "v.23": {
+  "ipa": "dhe ba:rn"
+ },
+ "v.27": {
+  "ipa": "dhe ya:rd"
+ },
+ "v.28": {
+  "en": "the basement",
+  "ipa": "dhe BÈÏSmennt"
+ },
+ "g-hacha": {
+  "title": "*the ax*, *an ax*"
+ },
+ "g8.1": {
+  "lv": "*ax* commence par une voyelle ; on dit donc *an ax*, et non *a*. Au pluriel — *axes*. En Grande-Bretagne, le singulier s’écrit avec un e final : *axe*."
+ },
+ "i.1": {
+  "lv": "Dans *ax*, la lettre x se prononce ks : (äks)."
+ },
+ "i.3": {
+  "lv": "Les lettres tch se prononcent comme dans « match », et ch aussi se prononce généralement ainsi : *chop* (tcha:p), *kitchen* (KItchinn)."
+ },
+ "i.5": {
+  "lv": "Aux États-Unis, la lettre r se prononce toujours, même devant une consonne : *yard* (ya:rd), *hard* (ha:rd), *work* (weu:rk)."
+ },
+ "u.11": {
+  "en": "Where is she hurrying to? → She is hurrying to the basement."
+ },
+ "u.12": {
+  "en": "Where is there a bucket of milk? → There is a bucket of milk in the basement."
+ },
+ "u.13": {
+  "en": "Where is she climbing out of? → She is climbing out of the basement."
+ },
+ "t.1": {
+  "en": "All the notebooks are in the backpack.",
+  "also": [
+   "All the notebooks are in the bag."
+  ]
+ },
+ "t.2": {
+  "en": "I am taking the notebooks out of the backpack.",
+  "also": [
+   "I'm taking the notebooks out of the backpack.",
+   "I am taking the notebooks out of the bag.",
+   "I'm taking the notebooks out of the bag."
+  ]
+ },
+ "t.4": {
+  "en": "There is a bucket of milk in the basement.",
+  "also": [
+   "There's a bucket of milk in the basement.",
+   "The bucket of milk is in the basement."
+  ]
+ },
+ "t.5": {
+  "en": "I am carrying the bucket out of the basement.",
+  "also": [
+   "I'm carrying the bucket out of the basement.",
+   "I am carrying the bucket from the basement."
+  ]
+ }
+}

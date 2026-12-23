@@ -1,0 +1,837 @@
+{
+ "id": "lesson21",
+ "title": "Leçon 21",
+ "subtitle": "where … from? / where … to? / where?, from / out of / with",
+ "intro": "Vingt et unième leçon : where … from? (d’où ?), where … to? (vers où ?) et where? (où ?), les prépositions from, out of et with.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Texte / Lecture",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "The woodcutters are working in the barn.",
+       "lv": "Les bûcherons travaillent dans la grange."
+      },
+      {
+       "id": "d.2",
+       "en": "They are sawing and chopping wood.",
+       "lv": "Ils scient et fendent du bois."
+      },
+      {
+       "id": "d.3",
+       "en": "They have saws and axes.",
+       "lv": "Ils ont des scies et des haches."
+      },
+      {
+       "id": "d.4",
+       "en": "Two men are sawing with one saw; one man is chopping wood with an axe.",
+       "lv": "Deux hommes scient avec une seule scie ; un homme fend du bois avec une hache."
+      },
+      {
+       "id": "d.5",
+       "en": "The father is in the field.",
+       "lv": "Le père est dans le champ."
+      },
+      {
+       "id": "d.6",
+       "en": "He is coming from the field.",
+       "lv": "Il vient du champ."
+      },
+      {
+       "id": "d.7",
+       "en": "He has an axe in his hand.",
+       "lv": "Il a une hache à la main."
+      },
+      {
+       "id": "d.8",
+       "en": "He wants to go to the barn.",
+       "lv": "Il veut aller à la grange."
+      },
+      {
+       "id": "d.9",
+       "en": "He wants to help the woodcutters.",
+       "lv": "Il veut aider les bûcherons."
+      },
+      {
+       "id": "d.10",
+       "en": "A man is climbing down from the mountain.",
+       "lv": "Un homme descend de la montagne."
+      },
+      {
+       "id": "d.11",
+       "en": "He is crossing the bridge and coming into the yard.",
+       "lv": "Il traverse le pont et arrive dans la cour."
+      },
+      {
+       "id": "d.12",
+       "en": "He wants to speak to the father.",
+       "lv": "Il veut parler avec le père."
+      },
+      {
+       "id": "d.13",
+       "en": "The mother is coming out of the house.",
+       "lv": "La mère sort de la maison."
+      },
+      {
+       "id": "d.14",
+       "en": "She is going into the yard and calling the father.",
+       "lv": "Elle va dans la cour et appelle le père."
+      },
+      {
+       "id": "d.15",
+       "en": "The father is coming out of the barn.",
+       "lv": "Le père sort de la grange."
+      },
+      {
+       "id": "d.16",
+       "en": "He is greeting the man and going into the room with him.",
+       "lv": "Il salue l’homme et entre avec lui dans la pièce."
+      },
+      {
+       "id": "d.17",
+       "en": "The farmer is coming out of the kitchen.",
+       "lv": "La fermière sort de la cuisine."
+      },
+      {
+       "id": "d.18",
+       "en": "She has to fetch milk.",
+       "lv": "Elle doit aller chercher du lait."
+      },
+      {
+       "id": "d.19",
+       "en": "She is hurrying to the cellar.",
+       "lv": "Elle se dépêche d’aller à la cave."
+      },
+      {
+       "id": "d.20",
+       "en": "She is taking the milk.",
+       "lv": "Elle prend le lait."
+      },
+      {
+       "id": "d.21",
+       "en": "She is climbing out of the cellar with a bucket.",
+       "lv": "Elle remonte de la cave avec un seau."
+      },
+      {
+       "id": "d.22",
+       "en": "She is going back to the kitchen.",
+       "lv": "Elle retourne à la cuisine."
+      },
+      {
+       "id": "d.23",
+       "en": "She is working hard in the kitchen.",
+       "lv": "Elle travaille avec application dans la cuisine."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Vocabulaire",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "the woodcutter",
+       "lv": "le bûcheron",
+       "ipa": "dhe WOUDkata"
+      },
+      {
+       "id": "v.2",
+       "en": "saw",
+       "lv": "scier",
+       "ipa": "so:"
+      },
+      {
+       "id": "v.3",
+       "en": "chop wood",
+       "lv": "fendre du bois",
+       "ipa": "tchop woud"
+      },
+      {
+       "id": "v.4",
+       "en": "the axe",
+       "lv": "la hache",
+       "ipa": "dhi: äks"
+      },
+      {
+       "id": "v.5",
+       "en": "from",
+       "lv": "de, depuis",
+       "ipa": "fromm"
+      },
+      {
+       "id": "v.6",
+       "en": "out of",
+       "lv": "de, hors de",
+       "ipa": "aout ov"
+      },
+      {
+       "id": "v.7",
+       "en": "with",
+       "lv": "avec",
+       "ipa": "widh"
+      },
+      {
+       "id": "v.8",
+       "en": "help",
+       "lv": "aider",
+       "ipa": "hèlp"
+      },
+      {
+       "id": "v.9",
+       "en": "come out of",
+       "lv": "sortir de",
+       "ipa": "kamm aout ov"
+      },
+      {
+       "id": "v.10",
+       "en": "I come out",
+       "lv": "je sors",
+       "ipa": "aï kamm aout"
+      },
+      {
+       "id": "v.11",
+       "en": "you come out",
+       "lv": "tu sors",
+       "ipa": "you: kamm aout"
+      },
+      {
+       "id": "v.12",
+       "en": "he comes out",
+       "lv": "il sort",
+       "ipa": "hi: kammz aout"
+      },
+      {
+       "id": "v.13",
+       "en": "climb down from",
+       "lv": "descendre de",
+       "ipa": "klaïmm daounn fromm"
+      },
+      {
+       "id": "v.14",
+       "en": "call",
+       "lv": "appeler",
+       "ipa": "ko:l"
+      },
+      {
+       "id": "v.15",
+       "en": "fetch",
+       "lv": "aller chercher",
+       "ipa": "fètch"
+      },
+      {
+       "id": "v.16",
+       "en": "run, hurry",
+       "lv": "courir, se dépêcher",
+       "ipa": "rann, HAri"
+      },
+      {
+       "id": "v.17",
+       "en": "come back, go back",
+       "lv": "revenir, retourner",
+       "ipa": "kamm bäk, gôou bäk"
+      },
+      {
+       "id": "v.18",
+       "en": "find",
+       "lv": "trouver",
+       "ipa": "faïnnd"
+      },
+      {
+       "id": "v.19",
+       "en": "see",
+       "lv": "voir",
+       "ipa": "si:"
+      },
+      {
+       "id": "v.20",
+       "en": "you see",
+       "lv": "tu vois",
+       "ipa": "you: si:"
+      },
+      {
+       "id": "v.21",
+       "en": "he sees",
+       "lv": "il voit",
+       "ipa": "hi: si:z"
+      },
+      {
+       "id": "v.22",
+       "en": "work hard",
+       "lv": "travailler avec application",
+       "ipa": "weu:k ha:d"
+      },
+      {
+       "id": "v.23",
+       "en": "the barn",
+       "lv": "la grange",
+       "ipa": "dhe ba:nn"
+      },
+      {
+       "id": "v.24",
+       "en": "the field",
+       "lv": "le champ",
+       "ipa": "dhe fi:ld"
+      },
+      {
+       "id": "v.25",
+       "en": "the mountain",
+       "lv": "la montagne",
+       "ipa": "dhe MAOUNNtinn"
+      },
+      {
+       "id": "v.26",
+       "en": "the bridge",
+       "lv": "le pont",
+       "ipa": "dhe bridj"
+      },
+      {
+       "id": "v.27",
+       "en": "the yard",
+       "lv": "la cour",
+       "ipa": "dhe ya:d"
+      },
+      {
+       "id": "v.28",
+       "en": "the cellar",
+       "lv": "la cave",
+       "ipa": "dhe SÈla"
+      },
+      {
+       "id": "v.29",
+       "en": "the kitchen",
+       "lv": "la cuisine",
+       "ipa": "dhe KItchinn"
+      },
+      {
+       "id": "v.30",
+       "en": "the milk",
+       "lv": "le lait",
+       "ipa": "dhe milk"
+      },
+      {
+       "id": "v.31",
+       "en": "the bucket",
+       "lv": "le seau",
+       "ipa": "dhe BAkit"
+      },
+      {
+       "id": "v.32",
+       "en": "the saw",
+       "lv": "la scie",
+       "ipa": "dhe so:"
+      },
+      {
+       "id": "v.33",
+       "en": "arrive",
+       "lv": "arriver",
+       "ipa": "eRAÏV"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammaire",
+   "groups": [
+    {
+     "title": "*from*, *out of*, *with*",
+     "id": "g-de",
+     "items": [
+      {
+       "id": "g1.1",
+       "en": "from",
+       "lv": "de, depuis"
+      },
+      {
+       "id": "g1.2",
+       "en": "out of",
+       "lv": "de, hors de (de l’intérieur)"
+      },
+      {
+       "id": "g1.3",
+       "en": "with",
+       "lv": "avec"
+      },
+      {
+       "id": "g1.4",
+       "en": "with the man",
+       "lv": "avec l’homme"
+      },
+      {
+       "id": "g1.5",
+       "en": "from the field",
+       "lv": "du champ"
+      },
+      {
+       "id": "g1.6",
+       "en": "out of the kitchen",
+       "lv": "de la cuisine"
+      },
+      {
+       "id": "g1.7",
+       "lv": "Le nom qui suit une préposition ne change pas. Les pronoms personnels ont une forme particulière : *with him* — avec lui, *from her* — d’elle."
+      },
+      {
+       "id": "g1.8",
+       "lv": "« Avec » ne se dit pas toujours *with* : *speak to the father* — parler avec le père. Et le contenu s’exprime avec « de », en anglais « of » : *a bucket of milk* — un seau de lait."
+      }
+     ]
+    },
+    {
+     "title": "D’où ? — *where … from?*",
+     "id": "g-dedonde",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Le « de » du français s’exprime en anglais de plusieurs façons : *from* — d’un endroit ; *out of* — de l’intérieur vers l’extérieur ; *off* — d’une surface. Dans la question, *from* reste à la fin."
+      },
+      {
+       "id": "g2.2",
+       "en": "The farmer is in the kitchen.",
+       "lv": "La fermière est dans la cuisine."
+      },
+      {
+       "id": "g2.3",
+       "en": "Where is she coming from?",
+       "lv": "D’où vient-elle ?"
+      },
+      {
+       "id": "g2.4",
+       "en": "She is coming out of the kitchen.",
+       "lv": "Elle sort de la cuisine."
+      },
+      {
+       "id": "g2.5",
+       "en": "The book is in the wardrobe.",
+       "lv": "Le livre est dans l’armoire."
+      },
+      {
+       "id": "g2.6",
+       "en": "I am taking the book out of the wardrobe.",
+       "lv": "Je sors le livre de l’armoire."
+      },
+      {
+       "id": "g2.7",
+       "en": "The boy is on the roof.",
+       "lv": "Le garçon est sur le toit."
+      },
+      {
+       "id": "g2.8",
+       "en": "He is climbing down from the roof.",
+       "lv": "Il descend du toit."
+      },
+      {
+       "id": "g2.9",
+       "en": "I am taking the book off the wardrobe.",
+       "lv": "J’enlève le livre de dessus l’armoire."
+      }
+     ]
+    },
+    {
+     "title": "*where … from?* / *where … to?* / *where?*",
+     "id": "g-trisj",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "Where is he coming from? — From the field.",
+       "lv": "D’où vient-il ? — Il vient du champ."
+      },
+      {
+       "id": "g3.2",
+       "en": "Where is he going? — To the barn.",
+       "lv": "Où va-t-il ? — Il va à la grange."
+      },
+      {
+       "id": "g3.3",
+       "en": "Where is he working? — In the barn.",
+       "lv": "Où travaille-t-il ? — Il travaille dans la grange."
+      },
+      {
+       "id": "g3.4",
+       "lv": "Dans la question « vers où ? », on ne dit généralement pas *to* : *Where is he going?* Dans la question « d’où ? », on ne peut pas omettre *from*."
+      }
+     ]
+    },
+    {
+     "title": "De chez quelqu’un — *'s house*",
+     "id": "g-casade",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Si l’on vient de chez quelqu’un, on ajoute en anglais *'s* et souvent aussi *house* : *We are coming from a friend's house.* — Nous venons de chez un ami. *friend* signifie à la fois ami et amie."
+      }
+     ]
+    },
+    {
+     "title": "La matière",
+     "id": "g-mat",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "La matière dont une chose est faite s’exprime avec *made of* (leçon 20). Si la matière est fortement transformée pendant la fabrication, on dit souvent *made from*."
+      },
+      {
+       "id": "g5.2",
+       "en": "The doors are made of wood.",
+       "lv": "Les portes sont en bois."
+      },
+      {
+       "id": "g5.3",
+       "en": "The windows are made of glass.",
+       "lv": "Les fenêtres sont en verre."
+      },
+      {
+       "id": "g5.4",
+       "en": "The pillows are made of feathers.",
+       "lv": "Les oreillers sont en plumes."
+      },
+      {
+       "id": "g5.5",
+       "en": "Clothes are made from wool.",
+       "lv": "Avec la laine, on fait des vêtements."
+      }
+     ]
+    },
+    {
+     "title": "*back* et *again*",
+     "id": "g-volver",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*back* exprime le retour : *go back* — retourner, *come back* — revenir. *again* signifie « de nouveau » et se place généralement à la fin de la phrase (leçon 17)."
+      },
+      {
+       "id": "g6.2",
+       "en": "She is going back to the kitchen.",
+       "lv": "Elle retourne à la cuisine."
+      },
+      {
+       "id": "g6.3",
+       "en": "She is working again.",
+       "lv": "Elle travaille de nouveau."
+      }
+     ]
+    },
+    {
+     "title": "*come out* — sortir",
+     "id": "g-salir",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "*come out* — sortir (vers celui qui parle), *go out* — sortir (en s’éloignant de celui qui parle). Si l’on dit d’où, on ajoute *of* : *come out of the house*."
+      },
+      {
+       "id": "g7.1",
+       "en": "I come out",
+       "lv": "je sors"
+      },
+      {
+       "id": "g7.2",
+       "en": "you come out",
+       "lv": "tu sors"
+      },
+      {
+       "id": "g7.3",
+       "en": "he / she comes out",
+       "lv": "il / elle sort"
+      },
+      {
+       "id": "g7.4",
+       "en": "we come out",
+       "lv": "nous sortons"
+      },
+      {
+       "id": "g7.5",
+       "en": "you come out",
+       "lv": "vous sortez"
+      },
+      {
+       "id": "g7.6",
+       "en": "they come out",
+       "lv": "ils / elles sortent"
+      }
+     ]
+    },
+    {
+     "title": "*the axe*, *an axe*",
+     "id": "g-hacha",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "*axe* commence par une voyelle ; on dit donc *an axe*, et non *a*. Au pluriel — *axes*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Prononciation",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Dans *axe*, la lettre x se prononce ks et le e final ne se prononce pas : (äks)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Les lettres aw et le a devant ll se prononcent généralement comme un o long, noté o: : *saw* (so:), *call* (ko:l)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Les lettres tch se prononcent comme dans « match », et ch aussi se prononce généralement ainsi : *chop* (tchop), *fetch* (fètch)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Dans *climb* (klaïmm), *find* (faïnnd) et *arrive* (eRAÏV), la lettre i se prononce « aï »."
+      },
+      {
+       "id": "i.5",
+       "lv": "En Grande-Bretagne, on ne prononce pas la lettre r devant une consonne : *yard* (ya:d), *hard* (ha:d), *work* (weu:k)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Exercice",
+   "intro": "Réponds d’après le texte de lecture.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "Where is the father coming from? → He is coming from the field.",
+       "lv": "question → réponse"
+      },
+      {
+       "id": "u.2",
+       "en": "Where does he want to go? → He wants to go to the barn.",
+       "lv": "question → réponse"
+      },
+      {
+       "id": "u.3",
+       "en": "Where is he speaking to the woodcutters? → He is speaking to the woodcutters in the barn.",
+       "lv": "question → réponse"
+      },
+      {
+       "id": "u.4",
+       "en": "Where is the man climbing down from? → He is climbing down from the mountain.",
+       "lv": "question → réponse"
+      },
+      {
+       "id": "u.5",
+       "en": "Where is he going? → He is going into the yard.",
+       "lv": "question → réponse"
+      },
+      {
+       "id": "u.6",
+       "en": "Where does he find the father? → He finds the father in the yard.",
+       "lv": "question → réponse"
+      },
+      {
+       "id": "u.7",
+       "en": "Where is the mother coming from? → She is coming out of the house.",
+       "lv": "question → réponse"
+      },
+      {
+       "id": "u.8",
+       "en": "Where is she going? → She is going into the yard.",
+       "lv": "question → réponse"
+      },
+      {
+       "id": "u.9",
+       "en": "Where does she see the man? → She sees the man in the yard.",
+       "lv": "question → réponse"
+      },
+      {
+       "id": "u.10",
+       "en": "Where is the farmer coming from? → She is coming out of the kitchen.",
+       "lv": "question → réponse"
+      },
+      {
+       "id": "u.11",
+       "en": "Where is she hurrying to? → She is hurrying to the cellar.",
+       "lv": "question → réponse"
+      },
+      {
+       "id": "u.12",
+       "en": "Where is there a bucket of milk? → There is a bucket of milk in the cellar.",
+       "lv": "question → réponse"
+      },
+      {
+       "id": "u.13",
+       "en": "Where is she climbing out of? → She is climbing out of the cellar.",
+       "lv": "question → réponse"
+      },
+      {
+       "id": "u.14",
+       "en": "Where is she going back to? → She is going back to the kitchen.",
+       "lv": "question → réponse"
+      },
+      {
+       "id": "u.15",
+       "en": "Where is she working hard? → She is working hard in the kitchen.",
+       "lv": "question → réponse"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Traduis",
+   "intro": "Dis-le en anglais. La réponse apparaît ensuite sur la carte.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Tous les cahiers sont dans le cartable.",
+       "en": "All the exercise books are in the school bag.",
+       "also": [
+        "All the exercise books are in the bag."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Je sors les cahiers du cartable.",
+       "en": "I am taking the exercise books out of the school bag.",
+       "also": [
+        "I'm taking the exercise books out of the school bag.",
+        "I am taking the exercise books out of the bag.",
+        "I'm taking the exercise books out of the bag."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Je sors la montre de ma poche.",
+       "en": "I am taking the watch out of my pocket.",
+       "also": [
+        "I'm taking the watch out of my pocket.",
+        "I am pulling the watch out of my pocket.",
+        "I'm pulling the watch out of my pocket."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Il y a un seau de lait à la cave.",
+       "en": "There is a bucket of milk in the cellar.",
+       "also": [
+        "There's a bucket of milk in the cellar.",
+        "The bucket of milk is in the cellar."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Je sors le seau de la cave.",
+       "en": "I am carrying the bucket out of the cellar.",
+       "also": [
+        "I'm carrying the bucket out of the cellar.",
+        "I am carrying the bucket from the cellar."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "J’enlève le chapeau de ma tête.",
+       "en": "I am taking the hat off my head.",
+       "also": [
+        "I'm taking the hat off my head.",
+        "I am taking off my hat.",
+        "I'm taking off my hat."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "L’image est accrochée au mur.",
+       "en": "The picture is hanging on the wall.",
+       "also": [
+        "The picture is on the wall."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Le père décroche l’image du mur.",
+       "en": "The father is taking the picture off the wall.",
+       "also": [
+        "The father is taking the picture down from the wall."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Les partitions sont posées sur le piano.",
+       "en": "The sheet music is on the piano."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "J’enlève les partitions du piano.",
+       "en": "I am taking the sheet music off the piano.",
+       "also": [
+        "I'm taking the sheet music off the piano."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Nous venons de chez un ami.",
+       "en": "We are coming from a friend's house.",
+       "also": [
+        "We're coming from a friend's house.",
+        "We are coming from a friend's."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Nous venons de chez notre amie.",
+       "en": "We are coming from our friend's house.",
+       "also": [
+        "We're coming from our friend's house.",
+        "We are coming from our friend's."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Nous venons de chez le professeur.",
+       "en": "We are coming from the teacher's house.",
+       "also": [
+        "We're coming from the teacher's house.",
+        "We are coming from the teacher's."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Tout le monde vient de chez un ami ou de chez le professeur.",
+       "en": "Everyone is coming from a friend's house or from the teacher's house.",
+       "also": [
+        "Everyone is coming from a friend's or the teacher's house."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,895 @@
+{
+ "id": "lesson19",
+ "title": "Leçon 19",
+ "subtitle": "in front of, behind, under, above, next to, between",
+ "intro": "Dix-neuvième leçon : in front of, behind, under, above, next to et between — vers où ? et où ?",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Texte / Lecture",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Where is the woman going?",
+       "lv": "Où va la femme ?"
+      },
+      {
+       "id": "d.2",
+       "en": "She is stepping in front of the mirror.",
+       "lv": "Elle se met devant le miroir."
+      },
+      {
+       "id": "d.3",
+       "en": "Where is she standing?",
+       "lv": "Où se tient-elle ?"
+      },
+      {
+       "id": "d.4",
+       "en": "She is standing in front of the mirror.",
+       "lv": "Elle se tient devant le miroir."
+      },
+      {
+       "id": "d.5",
+       "en": "Where is the child throwing the ball?",
+       "lv": "Où l’enfant lance-t-il le ballon ?"
+      },
+      {
+       "id": "d.6",
+       "en": "He is throwing the ball behind the wardrobe.",
+       "lv": "Il lance le ballon derrière l’armoire."
+      },
+      {
+       "id": "d.7",
+       "en": "Where is the ball?",
+       "lv": "Où est le ballon ?"
+      },
+      {
+       "id": "d.8",
+       "en": "The ball is behind the wardrobe.",
+       "lv": "Le ballon est derrière l’armoire."
+      },
+      {
+       "id": "d.9",
+       "en": "Where is the boy putting the bucket?",
+       "lv": "Où le garçon pose-t-il le seau ?"
+      },
+      {
+       "id": "d.10",
+       "en": "He is putting the bucket under the bench.",
+       "lv": "Il pose le seau sous le banc."
+      },
+      {
+       "id": "d.11",
+       "en": "Where is the bucket?",
+       "lv": "Où est le seau ?"
+      },
+      {
+       "id": "d.12",
+       "en": "The bucket is under the bench.",
+       "lv": "Le seau est sous le banc."
+      },
+      {
+       "id": "d.13",
+       "en": "Where is the father hanging the picture?",
+       "lv": "Où le père accroche-t-il l’image ?"
+      },
+      {
+       "id": "d.14",
+       "en": "He is hanging the picture above the piano.",
+       "lv": "Il accroche l’image au-dessus du piano."
+      },
+      {
+       "id": "d.15",
+       "en": "Where is the picture hanging?",
+       "lv": "Où l’image est-elle accrochée ?"
+      },
+      {
+       "id": "d.16",
+       "en": "The picture is hanging above the piano.",
+       "lv": "L’image est accrochée au-dessus du piano."
+      },
+      {
+       "id": "d.17",
+       "en": "Where is the boy sitting down?",
+       "lv": "Où le garçon s’assoit-il ?"
+      },
+      {
+       "id": "d.18",
+       "en": "He is sitting down next to his grandfather and grandmother.",
+       "lv": "Il s’assoit à côté de son grand-père et de sa grand-mère."
+      },
+      {
+       "id": "d.19",
+       "en": "Where is he sitting?",
+       "lv": "Où est-il assis ?"
+      },
+      {
+       "id": "d.20",
+       "en": "He is sitting next to his grandfather and grandmother.",
+       "lv": "Il est assis à côté de son grand-père et de sa grand-mère."
+      },
+      {
+       "id": "d.21",
+       "en": "Where is the farmer putting the chair?",
+       "lv": "Où la fermière met-elle la chaise ?"
+      },
+      {
+       "id": "d.22",
+       "en": "She is putting the chair between the piano and the mirror.",
+       "lv": "Elle met la chaise entre le piano et le miroir."
+      },
+      {
+       "id": "d.23",
+       "en": "Where is the chair?",
+       "lv": "Où est la chaise ?"
+      },
+      {
+       "id": "d.24",
+       "en": "The chair is between the piano and the mirror.",
+       "lv": "La chaise est entre le piano et le miroir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Vocabulaire",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "in front of",
+       "lv": "devant",
+       "ipa": "inn frannt ov"
+      },
+      {
+       "id": "v.2",
+       "en": "behind",
+       "lv": "derrière",
+       "ipa": "biHAÏNND"
+      },
+      {
+       "id": "v.3",
+       "en": "under",
+       "lv": "sous",
+       "ipa": "ANNda"
+      },
+      {
+       "id": "v.4",
+       "en": "above, over",
+       "lv": "au-dessus de",
+       "ipa": "eBAV, ÔOUva"
+      },
+      {
+       "id": "v.5",
+       "en": "next to",
+       "lv": "à côté de",
+       "ipa": "nèkst tou"
+      },
+      {
+       "id": "v.6",
+       "en": "between",
+       "lv": "entre",
+       "ipa": "biTWI:NN"
+      },
+      {
+       "id": "v.7",
+       "en": "throw",
+       "lv": "lancer, jeter",
+       "ipa": "thrôou"
+      },
+      {
+       "id": "v.8",
+       "en": "put",
+       "lv": "poser, mettre",
+       "ipa": "pout"
+      },
+      {
+       "id": "v.9",
+       "en": "the mirror",
+       "lv": "le miroir",
+       "ipa": "dhe MIra"
+      },
+      {
+       "id": "v.10",
+       "en": "the wardrobe",
+       "lv": "l’armoire",
+       "ipa": "dhe WO:drôoub"
+      },
+      {
+       "id": "v.11",
+       "en": "the bucket",
+       "lv": "le seau",
+       "ipa": "dhe BAkit"
+      },
+      {
+       "id": "v.12",
+       "en": "the bench",
+       "lv": "le banc",
+       "ipa": "dhe bènntch"
+      },
+      {
+       "id": "v.13",
+       "en": "the picture",
+       "lv": "l’image, le tableau (peinture)",
+       "ipa": "dhe PIKtcha"
+      },
+      {
+       "id": "v.14",
+       "en": "the piano",
+       "lv": "le piano",
+       "ipa": "dhe piÄnôou"
+      },
+      {
+       "id": "v.15",
+       "en": "the grandfather",
+       "lv": "le grand-père",
+       "ipa": "dhe GRÄNNfa:dha"
+      },
+      {
+       "id": "v.16",
+       "en": "the grandmother",
+       "lv": "la grand-mère",
+       "ipa": "dhe GRÄNNmadha"
+      },
+      {
+       "id": "v.17",
+       "en": "the chair",
+       "lv": "la chaise",
+       "ipa": "dhe tchèa"
+      },
+      {
+       "id": "v.18",
+       "en": "hang",
+       "lv": "accrocher ; être accroché, pendre",
+       "ipa": "hänng"
+      },
+      {
+       "id": "v.19",
+       "en": "the fence",
+       "lv": "la clôture",
+       "ipa": "dhe fènns"
+      },
+      {
+       "id": "v.20",
+       "en": "the bridge",
+       "lv": "le pont",
+       "ipa": "dhe bridj"
+      },
+      {
+       "id": "v.21",
+       "en": "cross",
+       "lv": "traverser",
+       "ipa": "kross"
+      },
+      {
+       "id": "v.22",
+       "en": "plant",
+       "lv": "planter",
+       "ipa": "pla:nnt"
+      },
+      {
+       "id": "v.23",
+       "en": "the bush",
+       "lv": "l’arbuste, le buisson",
+       "ipa": "dhe bouch"
+      },
+      {
+       "id": "v.24",
+       "en": "grow",
+       "lv": "pousser, grandir",
+       "ipa": "grôou"
+      },
+      {
+       "id": "v.25",
+       "en": "the mill",
+       "lv": "le moulin",
+       "ipa": "dhe mil"
+      },
+      {
+       "id": "v.26",
+       "en": "the barn",
+       "lv": "la grange",
+       "ipa": "dhe ba:nn"
+      },
+      {
+       "id": "v.27",
+       "en": "the pond",
+       "lv": "l’étang",
+       "ipa": "dhe ponnd"
+      },
+      {
+       "id": "v.28",
+       "en": "the garden",
+       "lv": "le jardin",
+       "ipa": "dhe GA:denn"
+      },
+      {
+       "id": "v.29",
+       "en": "the field",
+       "lv": "le champ",
+       "ipa": "dhe fi:ld"
+      },
+      {
+       "id": "v.30",
+       "en": "the gazebo",
+       "lv": "la tonnelle",
+       "ipa": "dhe gueZI:bôou"
+      },
+      {
+       "id": "v.31",
+       "en": "the wall",
+       "lv": "le mur",
+       "ipa": "dhe wo:l"
+      },
+      {
+       "id": "v.32",
+       "en": "the map",
+       "lv": "la carte",
+       "ipa": "dhe mäp"
+      },
+      {
+       "id": "v.33",
+       "en": "the country",
+       "lv": "le pays",
+       "ipa": "dhe KANNtri"
+      },
+      {
+       "id": "v.34",
+       "en": "the city",
+       "lv": "la ville",
+       "ipa": "dhe SIti"
+      },
+      {
+       "id": "v.35",
+       "en": "the mountain",
+       "lv": "la montagne",
+       "ipa": "dhe MAOUNNtinn"
+      },
+      {
+       "id": "v.36",
+       "en": "the lake",
+       "lv": "le lac",
+       "ipa": "dhe lèïk"
+      },
+      {
+       "id": "v.37",
+       "en": "the river",
+       "lv": "la rivière, le fleuve",
+       "ipa": "dhe RIva"
+      },
+      {
+       "id": "v.38",
+       "en": "show",
+       "lv": "montrer",
+       "ipa": "chôou"
+      },
+      {
+       "id": "v.39",
+       "en": "name",
+       "lv": "nommer",
+       "ipa": "nèïmm"
+      },
+      {
+       "id": "v.40",
+       "en": "this is how",
+       "lv": "ainsi, de cette façon",
+       "ipa": "dhiss iz haou"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammaire",
+   "groups": [
+    {
+     "title": "Les prépositions",
+     "id": "g-priev",
+     "items": [
+      {
+       "id": "g1.1",
+       "en": "in front of",
+       "lv": "devant"
+      },
+      {
+       "id": "g1.2",
+       "en": "behind",
+       "lv": "derrière"
+      },
+      {
+       "id": "g1.3",
+       "en": "under",
+       "lv": "sous"
+      },
+      {
+       "id": "g1.4",
+       "en": "above, over",
+       "lv": "au-dessus de"
+      },
+      {
+       "id": "g1.5",
+       "en": "next to",
+       "lv": "à côté de"
+      },
+      {
+       "id": "g1.6",
+       "en": "between",
+       "lv": "entre"
+      },
+      {
+       "id": "g1.7",
+       "lv": "La préposition se place devant le nom : *in front of the mirror* — devant le miroir. *in front* demande *of*, *next* demande *to*, mais *behind*, *under*, *above* et *between* s’emploient sans *of*."
+      },
+      {
+       "id": "g1.8",
+       "lv": "*above* et *over* signifient tous deux « au-dessus de ». *over* indique aussi que l’on traverse : *go over the bridge* — traverser le pont."
+      }
+     ]
+    },
+    {
+     "title": "Vers où ? et où ? — la même préposition",
+     "id": "g-kurp",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "En anglais, *where?* s’emploie pour la direction et pour le lieu, comme « où ? » en français. Le nom ne change pas et ces prépositions sont les mêmes dans les deux cas. C’est le verbe qui montre s’il y a un mouvement : *is putting* (pose), *is sitting down* (s’assoit) — vers où ? ; *is* (est, se trouve), *is sitting* (est assis) — où ?"
+      },
+      {
+       "id": "g2.2",
+       "en": "He is putting the bucket under the bench.",
+       "lv": "Il pose le seau sous le banc."
+      },
+      {
+       "id": "g2.3",
+       "en": "The bucket is under the bench.",
+       "lv": "Le seau est sous le banc."
+      },
+      {
+       "id": "g2.4",
+       "en": "He is sitting down next to his grandfather.",
+       "lv": "Il s’assoit à côté de son grand-père."
+      },
+      {
+       "id": "g2.5",
+       "en": "He is sitting next to his grandfather.",
+       "lv": "Il est assis à côté de son grand-père."
+      }
+     ]
+    },
+    {
+     "title": "Résumé : vers où ?",
+     "id": "g-kopkurp",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "He is going into the room.",
+       "lv": "Il va dans la pièce."
+      },
+      {
+       "id": "g3.2",
+       "en": "He is going to the piano.",
+       "lv": "Il va vers le piano."
+      },
+      {
+       "id": "g3.3",
+       "en": "He is going into the yard.",
+       "lv": "Il va dans la cour."
+      },
+      {
+       "id": "g3.4",
+       "en": "He is stepping in front of the board.",
+       "lv": "Il se met devant le tableau."
+      },
+      {
+       "id": "g3.5",
+       "en": "He is going behind the fence.",
+       "lv": "Il va derrière la clôture."
+      },
+      {
+       "id": "g3.6",
+       "en": "He is going under the tree.",
+       "lv": "Il va sous l’arbre."
+      },
+      {
+       "id": "g3.7",
+       "en": "He is crossing the bridge.",
+       "lv": "Il traverse le pont."
+      },
+      {
+       "id": "g3.8",
+       "en": "He is sitting down next to the gazebo.",
+       "lv": "Il s’assoit à côté de la tonnelle."
+      },
+      {
+       "id": "g3.9",
+       "en": "He is sitting down between his brother and his sister.",
+       "lv": "Il s’assoit entre son frère et sa sœur."
+      }
+     ]
+    },
+    {
+     "title": "Résumé : où ?",
+     "id": "g-kopkur",
+     "items": [
+      {
+       "id": "g4.1",
+       "en": "He is in the room.",
+       "lv": "Il est dans la pièce."
+      },
+      {
+       "id": "g4.2",
+       "en": "He is at the piano.",
+       "lv": "Il est au piano."
+      },
+      {
+       "id": "g4.3",
+       "en": "He is in the yard.",
+       "lv": "Il est dans la cour."
+      },
+      {
+       "id": "g4.4",
+       "en": "He is standing in front of the board.",
+       "lv": "Il se tient devant le tableau."
+      },
+      {
+       "id": "g4.5",
+       "en": "He is behind the fence.",
+       "lv": "Il est derrière la clôture."
+      },
+      {
+       "id": "g4.6",
+       "en": "He is under the tree.",
+       "lv": "Il est sous l’arbre."
+      },
+      {
+       "id": "g4.7",
+       "en": "He is on the bridge.",
+       "lv": "Il est sur le pont."
+      },
+      {
+       "id": "g4.8",
+       "en": "He is sitting next to the gazebo.",
+       "lv": "Il est assis à côté de la tonnelle."
+      },
+      {
+       "id": "g4.9",
+       "en": "He is sitting between his brother and his sister.",
+       "lv": "Il est assis entre son frère et sa sœur."
+      }
+     ]
+    },
+    {
+     "title": "*go to* / *go into* / *go up to*",
+     "id": "g-entrar",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "*go to* — aller à ; *go into* — entrer dans ; *come into* — entrer (en venant vers celui qui parle) ; *go up to* — s’approcher de ; *go out of* — sortir de."
+      },
+      {
+       "id": "g5.2",
+       "en": "The pupil is going to school.",
+       "lv": "L’élève va à l’école."
+      },
+      {
+       "id": "g5.3",
+       "en": "The teacher is going into the classroom.",
+       "lv": "Le professeur entre dans la classe."
+      },
+      {
+       "id": "g5.4",
+       "en": "We are going out of the house.",
+       "lv": "Nous sortons de la maison."
+      },
+      {
+       "id": "g5.5",
+       "en": "The pupil is going up to the board.",
+       "lv": "L’élève s’approche du tableau."
+      }
+     ]
+    },
+    {
+     "title": "*the map*",
+     "id": "g-mapa",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*map* est une carte où l’on voit les pays, les villes et les rivières. Une carte à jouer et une carte de vœux se disent en anglais par un autre mot — *card*."
+      }
+     ]
+    },
+    {
+     "title": "*show*, *hang*",
+     "id": "g-mostrar",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Après *he* et *she*, on ajoute -s. Après *show*, on nomme généralement d’abord la personne à qui l’on montre, puis ce que l’on montre : *He shows the teacher a map.* — Il montre une carte au professeur."
+      },
+      {
+       "id": "g7.1",
+       "en": "I show",
+       "lv": "je montre"
+      },
+      {
+       "id": "g7.2",
+       "en": "you show",
+       "lv": "tu montres"
+      },
+      {
+       "id": "g7.3",
+       "en": "he / she shows",
+       "lv": "il / elle montre"
+      },
+      {
+       "id": "g7.4",
+       "en": "we show",
+       "lv": "nous montrons"
+      },
+      {
+       "id": "g7.5",
+       "en": "you show",
+       "lv": "vous montrez"
+      },
+      {
+       "id": "g7.6",
+       "en": "they show",
+       "lv": "ils / elles montrent"
+      },
+      {
+       "id": "g7.7",
+       "en": "I hang, you hang, he hangs",
+       "lv": "j’accroche, tu accroches, il accroche"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Prononciation",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Dans *behind* et *between*, c’est la deuxième syllabe qui est accentuée : biHAÏNND, biTWI:NN."
+      },
+      {
+       "id": "i.2",
+       "lv": "Dans *show*, *throw* et *grow*, les lettres ow se prononcent « ôou » : (chôou), (thrôou), (grôou)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Les lettres ou se prononcent différemment selon le mot : *country* (KANNtri), mais *mountain* (MAOUNNtinn)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Les lettres dge se prononcent « dj » : *bridge* (bridj)."
+      },
+      {
+       "id": "i.5",
+       "lv": "En Grande-Bretagne, la lettre r ne se prononce généralement pas à la fin d’un mot (on ne l’entend que si le mot suivant commence par une voyelle) : *mirror* (MIra), *river* (RIva), *chair* (tchèa)."
+      },
+      {
+       "id": "i.6",
+       "lv": "Dans *throw*, les lettres th se prononcent sans voix (thrôou), mais dans *the* et *grandfather*, avec voix : (dhe), (GRÄNNfa:dha)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Exercice",
+   "intro": "Retiens : *to* — à, vers, jusqu’à ; *in* — dans (aussi *in the field* — dans le champ) ; *at* — à, près de ; *on* — sur une surface. On dit *in front of*, mais *behind* et *under* s’emploient sans *of*.",
+   "groups": [
+    {
+     "title": "Vers où ? — mets *to*, *of*, *the* ou *and*",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "en": "Anna is going ... the garden.",
+       "answer": "Anna is going to the garden."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "en": "Anna is going ... the pond.",
+       "answer": "Anna is going to the pond."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "en": "Anna is stepping in front ... the mill.",
+       "answer": "Anna is stepping in front of the mill."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "en": "Anna is going behind ... barn.",
+       "answer": "Anna is going behind the barn."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "en": "Anna is going ... the field.",
+       "answer": "Anna is going to the field."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "en": "Anna is crossing ... bridge.",
+       "answer": "Anna is crossing the bridge."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "en": "Anna is sitting down under ... tree.",
+       "answer": "Anna is sitting down under the tree."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "en": "Anna is sitting down between the bush ... the gazebo.",
+       "answer": "Anna is sitting down between the bush and the gazebo."
+      }
+     ]
+    },
+    {
+     "title": "Où ? — mets *in*, *at*, *on*, *of*, *the* ou *and*",
+     "items": [
+      {
+       "id": "f.9",
+       "type": "fill",
+       "en": "Anna is often ... the garden.",
+       "answer": "Anna is often in the garden."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "en": "Anna is often ... the pond.",
+       "answer": "Anna is often at the pond."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "en": "Anna is often in front ... the mill.",
+       "answer": "Anna is often in front of the mill."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "en": "Anna is often behind ... barn.",
+       "answer": "Anna is often behind the barn."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "en": "Anna is often ... the field.",
+       "answer": "Anna is often in the field."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "en": "Anna is often ... the bridge.",
+       "answer": "Anna is often on the bridge."
+      },
+      {
+       "id": "f.15",
+       "type": "fill",
+       "en": "Anna is often under ... tree.",
+       "answer": "Anna is often under the tree."
+      },
+      {
+       "id": "f.16",
+       "type": "fill",
+       "en": "Anna is often between the bush ... the gazebo.",
+       "answer": "Anna is often between the bush and the gazebo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Traduis",
+   "intro": "Dis-le en anglais. C’est un récit où les actions se suivent ; on emploie donc le présent simple : *he comes*, *he shows*. La réponse apparaît ensuite sur la carte.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Le professeur entre dans la classe.",
+       "en": "The teacher comes into the classroom.",
+       "also": [
+        "The teacher is coming into the classroom."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Il a une carte à la main.",
+       "en": "He has a map in his hand.",
+       "also": [
+        "He has got a map in his hand.",
+        "He's got a map in his hand."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Il accroche la carte au mur.",
+       "en": "He hangs the map on the wall.",
+       "also": [
+        "He is hanging the map on the wall.",
+        "He's hanging the map on the wall."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Il montre aux élèves beaucoup de pays, de villes, de montagnes, de lacs et de rivières.",
+       "en": "He shows the pupils many countries, cities, mountains, lakes and rivers.",
+       "also": [
+        "He is showing the pupils many countries, cities, mountains, lakes and rivers.",
+        "He's showing the pupils many countries, cities, mountains, lakes and rivers.",
+        "He shows the pupils a lot of countries, cities, mountains, lakes and rivers."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Ensuite, le professeur appelle un élève.",
+       "en": "Then the teacher calls a pupil."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "L’élève s’approche de la carte.",
+       "en": "The pupil goes up to the map.",
+       "also": [
+        "The pupil is going up to the map."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Il reste debout devant la carte.",
+       "en": "He stays standing in front of the map.",
+       "also": [
+        "He stops in front of the map."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Il nomme et montre au professeur les villes, les montagnes et les rivières.",
+       "en": "He names the cities, mountains and rivers and shows them to the teacher.",
+       "also": [
+        "He names and shows the teacher the cities, mountains and rivers."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "C’est ainsi que le professeur travaille dans la classe.",
+       "en": "This is how the teacher works in the classroom.",
+       "also": [
+        "That is how the teacher works in the classroom."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
