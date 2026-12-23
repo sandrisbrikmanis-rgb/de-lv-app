@@ -33,7 +33,6 @@ sano	vesels • veselīgs	A1	1	NAV_KARTITES			a1:237
 hierba	zāle • garšaugs	A1	1	NAV_KARTITES			a1:248
 medio	puse • vidus • vidējs • līdzeklis	A1	1	NAV_KARTITES			a1:262
 cuello	kakls • apkakle	A1	1	NAV_KARTITES			a1:264
-educado	pieklājīgs • izglītots	A1	1	NAV_KARTITES			a1:286
 comprar	pirkt • uzpirkt	A1	2	NAV_KARTITES			a1:307
 niño	bērns • zēns	A1	1	NAV_KARTITES			a1:314
 gallina	vista • gļēvulis	A1	2	NAV_KARTITES			a1:326
@@ -45,7 +44,6 @@ cabeza	galva • gals, priekšgals	A1	2	NAV_KARTITES			a1:342
 cocina	virtuve • plīts • ēdienu gatavošana	A1	1	NAV_KARTITES			a1:344
 pastel	kūka • pastelis	A1	2	NAV_KARTITES			a1:345
 vaca	govs • liellopu gaļa	A1	2	NAV_KARTITES			a1:346
-lámpara	lampa • tauku traips	A1	2	NAV_KARTITES			a1:350
 vivir	dzīvot • pārdzīvot	A1	2	NAV_KARTITES			a1:360
 sabroso	garšīgs • asprātīgs	A1	2	NAV_KARTITES			a1:361
 fácil	viegls • iespējams, ticams	A1	2	NAV_KARTITES			a1:366
@@ -61,7 +59,6 @@ número	skaitlis • numurs • daudzums	A1	1	NAV_KARTITES			a1:455
 tío	tēvocis • večs (sarunvalodā)	A1	2	NAV_KARTITES			a1:465
 par	pāris • pāra (skaitlis)	A1	1	NAV_KARTITES			a1:468
 pareja	pāris • partneris	A1	1	NAV_KARTITES			a1:468
-caballo	zirgs • zirdziņš (šahā)	A1	2	NAV_KARTITES			a1:474
 planta	augs • stāvs • pēdas apakša • rūpnīca	A1	1	NAV_KARTITES			a1:475
 sitio	vieta • aplenkums	A1	1	NAV_KARTITES			a1:478
 policía	policija • policists	A1	1	NAV_KARTITES			a1:479
@@ -71,7 +68,6 @@ limpiar	tīrīt • nozagt (sarunvalodā)	A1	2	NAV_KARTITES			a1:487
 rosa	rozā • roze	A1	1	NAV_KARTITES			a1:498
 mandar	sūtīt • pavēlēt	A1	1	NAV_KARTITES			a1:511
 llave	atslēga • krāns • uzgriežņu atslēga	A1	1	NAV_KARTITES			a1:514
-rápido	ātrs • ātri	A1	1	NAV_KARTITES			a1:519
 cerdo	cūka • cūkgaļa	A1	1	NAV_KARTITES			a1:529
 desde	kopš • no (vietas)	A1	1	NAV_KARTITES			a1:543
 segundo	sekunde • otrais	A1	1	NAV_KARTITES			a1:545
@@ -85,7 +81,6 @@ hora	stunda • pulksteņa laiks	A1	1	NAV_KARTITES			a1:583
 dulce	salds • saldums • maigs	A1	1	NAV_KARTITES			a1:585
 bolsa	soma • maisiņš • birža	A1	1	NAV_KARTITES			a1:589
 aseo	tualete • tīrība, kopšana	A1	1	NAV_KARTITES			a1:601
-escalera	kāpnes • trepes (pārnēsājamās)	A1	2	NAV_KARTITES			a1:603
 puerta	durvis • vārti	A1	1	NAV_KARTITES			a1:606
 abajo	lejā • nost ar!	A1	2	NAV_KARTITES			a1:614
 padre	tēvs • priesteris • lielisks (sarunvalodā)	A1	1	NAV_KARTITES			a1:617
@@ -93,7 +88,6 @@ mucho	daudz • ļoti	A1	1	NAV_KARTITES			a1:623
 cuarto	ceturtais • istaba • ceturtdaļa	A1	1	NAV_KARTITES			a1:627
 blanco	balts • mērķis (šaušanā) • tukša vieta	A1	1	NAV_KARTITES			a1:651
 atrás	atpakaļ • aizmugurē • agrāk (pirms)	A1	1	NAV_KARTITES			a1:674
-demasiado	pārāk • pārāk daudz	A1	1	NAV_KARTITES			a1:676
 despegar	pacelties (lidmašīna) • atlīmēt	A1	1	NAV_KARTITES			a1:702
 rellenar	pildīt • aizpildīt	A1	1	NAV_KARTITES			a1:708
 salida	izeja • izbraukšana • asprātība	A1	1	NAV_KARTITES			a1:709
@@ -141,11 +135,9 @@ pila	baterija • kaudze • izlietne, baseins	A2	1	NAV_KARTITES			a2:203
 algodón	kokvilna • vate	A2	1	NAV_KARTITES			a2:209
 acompañar	pavadīt • pievienot (pielikumā)	A2	2	NAV_KARTITES			a2:218
 cómodo	ērts • kūtrs, ērtības mīlošs	A2	2	NAV_KARTITES			a2:232
-pedido	pasūtījums • lūgts	A2	2	NAV_KARTITES			a2:243
 rezar	lūgt Dievu • skanēt (par tekstu)	A2	2	NAV_KARTITES			a2:246
 abonar	samaksāt • mēslot • abonēt	A2	1	NAV_KARTITES			a2:251
 soplar	pūst • teikt priekšā • nozagt (sarunvalodā)	A2	1	NAV_KARTITES			a2:259
-ciego	akls • aizsērējis	A2	2	NAV_KARTITES			a2:262
 novio	draugs (mīļotais) • līgavainis	A2	1	NAV_KARTITES			a2:284
 plancha	gludeklis • plāksne • grils (a la plancha)	A2	1	NAV_KARTITES			a2:298
 cepillo	suka • ēvele	A2	1	NAV_KARTITES			a2:303
@@ -160,7 +152,6 @@ cubo	spainis • kubs	A2	1	NAV_KARTITES			a2:380
 recuerdo	atmiņas • suvenīrs • sveicieni	A2	1	NAV_KARTITES			a2:421
 memoria	atmiņa • atskaite • memuāri	A2	1	NAV_KARTITES			a2:421
 permiso	atļauja • atvaļinājums	A2	1	NAV_KARTITES			a2:426
-burro	ēzelis • muļķis	A2	2	NAV_KARTITES			a2:434
 etiqueta	etiķete (uzlīme) • etiķete (uzvedības normas)	A2	1	NAV_KARTITES			a2:438
 búho	pūce • nakts autobuss	A2	2	NAV_KARTITES			a2:440
 hilo	diegs • pavediens (sarunas) • stieple	A2	1	NAV_KARTITES			a2:446
@@ -173,13 +164,10 @@ pescar	zvejot, makšķerēt • noķert, saķert	A2	1	NAV_KARTITES			a2:492
 plano	plakans • plāns (karte) • plakne	A2	1	NAV_KARTITES			a2:495
 mosca	muša • tāds, kam ir aizdomas (estar mosca)	A2	2	NAV_KARTITES			a2:499
 forma	forma • veids	A2	1	NAV_KARTITES			a2:510
-formulario	veidlapa • formāls	A2	2	NAV_KARTITES			a2:512
 alegre	priecīgs • iereibis	A2	2	NAV_KARTITES			a2:532
-zorro	lapsa • viltnieks	A2	2	NAV_KARTITES			a2:537
 llenar	pildīt • piesātināt • aizpildīt	A2	2	NAV_KARTITES			a2:540
 ganso	zoss • muļķis	A2	2	NAV_KARTITES			a2:552
 sensación	sajūta • sensācija	A2	1	NAV_KARTITES			a2:567
-sentimiento	jūtas • nožēla	A2	2	NAV_KARTITES			a2:567
 secreto	noslēpums • slepens	A2	1	NAV_KARTITES			a2:571
 común	kopīgs • parasts	A2	1	NAV_KARTITES			a2:574
 peso	svars • nozīme • peso (valūta)	A2	1	NAV_KARTITES			a2:590
@@ -201,11 +189,9 @@ entrar	ieiet • ietilpt • sākties	A2	1	NAV_KARTITES			a2:669
 altura	augstums • augums	A2	1	NAV_KARTITES			a2:679
 humor	humors • garastāvoklis	A2	1	NAV_KARTITES			a2:687
 interés	interese • procenti (bankā)	A2	1	NAV_KARTITES			a2:713
-canal	kanāls (ūdens) • kanāls (TV)	A2	1	NAV_KARTITES			a2:756
 caja	kaste • kase	A2	1	NAV_KARTITES			a2:772
 taquilla	kase (biļešu) • skapītis	A2	1	NAV_KARTITES			a2:772
 timbre	zvans • tembrs	A2	2	NAV_KARTITES			a2:816
-botón	poga • taustiņš	A2	1	NAV_KARTITES			a2:824
 cuenta	konts • rēķins • aprēķins	A2	1	NAV_KARTITES			a2:830
 copia	kopija • eksemplārs	A2	2	NAV_KARTITES			a2:832
 grano	grauds • pūtīte	A2	1	NAV_KARTITES			a2:834
@@ -224,7 +210,6 @@ máquina	mašīna • automāts • lokomotīve	A2	2	NAV_KARTITES			a2:916
 maestro	skolotājs • meistars	A2	1	NAV_KARTITES			a2:930
 comunicar	paziņot • savienot • sazināties	A2	1	NAV_KARTITES			a2:931
 menú	ēdienkarte • dienas piedāvājums	A2	1	NAV_KARTITES			a2:934
-alquiler	īre • īres maksa	A2	1	NAV_KARTITES			a2:938
 alquilar	īrēt • izīrēt	A2	1	NAV_KARTITES			a2:939
 miembro	biedrs • loceklis	A2	1	NAV_KARTITES			a2:946
 mueble	mēbele • kustams (īpašums)	A2	2	NAV_KARTITES			a2:953
@@ -261,7 +246,6 @@ ayuntamiento	rātsnams • pašvaldība	A2	1	NAV_KARTITES			a2:1125
 espacio	telpa • vieta • kosmoss	A2	1	NAV_KARTITES			a2:1129
 derecho	tiesības • labais • taisns • taisni	A2	1	NAV_KARTITES			a2:1132
 impermeable	lietusmētelis • ūdensnecaurlaidīgs	A2	1	NAV_KARTITES			a2:1139
-fila	rinda • dusmas	A2	2	NAV_KARTITES			a2:1143
 puro	tīrs • cigārs	A2	1	NAV_KARTITES			a2:1144
 carrera	skrējiens • sacīkstes • studijas • karjera	A2	1	NAV_KARTITES			a2:1152
 reservar	rezervēt • paturēt	A2	2	NAV_KARTITES			a2:1157
@@ -270,14 +254,12 @@ sentido	jēga • virziens • maņa • sajūta	A2	1	NAV_KARTITES			a2:1162
 falda	svārki • klēpis • kalna nogāze	A2	1	NAV_KARTITES			a2:1166
 crudo	jēls • jēlnafta • skarbs	A2	1	NAV_KARTITES			a2:1169
 radio	radio • rādiuss • spieķis	A2	1	NAV_KARTITES			a2:1180
-saco	maiss • žakete (Lat. Am.)	A2	2	NAV_KARTITES			a2:1183
 sierra	zāģis • kalnu grēda	A2	1	NAV_KARTITES			a2:1184
 nata	saldais krējums • plēvīte	A2	2	NAV_KARTITES			a2:1185
 arena	smiltis • arēna	A2	1	NAV_KARTITES			a2:1189
 pelar	mizot • griezt matus	A2	1	NAV_KARTITES			a2:1201
 pala	lāpsta • rakete (sportā)	A2	1	NAV_KARTITES			a2:1208
 actor	aktieris • prasītājs (tiesā)	A2	2	NAV_KARTITES			a2:1212
-regalar	dāvināt • lutināt	A2	2	NAV_KARTITES			a2:1215
 sueño	miegs • sapnis	A2	1	NAV_KARTITES			a2:1224
 grave	nopietns • smags • zems (skaņa)	A2	1	NAV_KARTITES			a2:1230
 tragar	norīt • ciest (kādu)	A2	2	NAV_KARTITES			a2:1235
@@ -399,7 +381,6 @@ contribución	ieguldījums • nodoklis	B1	1	NAV_KARTITES			b1:321
 trato	apiešanās • vienošanās	B1	1	NAV_KARTITES			b1:325
 calcular	aprēķināt • novērtēt	B1	2	NAV_KARTITES			b1:350
 cálculo	aprēķins • akmens (nierēs)	B1	1	NAV_KARTITES			b1:351
-informe	ziņojums • bezveidīgs	B1	2	NAV_KARTITES			b1:362
 rozar	skart • berzt	B1	2	NAV_KARTITES			b1:371
 roce	berze • saskarsme • sīks strīds	B1	2	NAV_KARTITES			b1:373
 resolución	lēmums • apņēmība • izšķirtspēja	B1	2	NAV_KARTITES			b1:380
@@ -570,7 +551,6 @@ correa	siksna • jostasvieta, josta	B1	2	NAV_KARTITES			b1:1757
 lienzo	audekls • glezna	B1	2	NAV_KARTITES			b1:1759
 manejar	vadīt • rīkoties ar • manipulēt	B1	1	NAV_KARTITES			b1:1762
 faro	bāka • lukturis	B1	1	NAV_KARTITES			b1:1768
-lente	lēca • brilles	B1	1	NAV_KARTITES			b1:1784
 licencia	atļauja, licence • atvaļinājums	B1	2	NAV_KARTITES			b1:1785
 logia	lodžija • loža (masonu)	B1	2	NAV_KARTITES			b1:1793
 pintura	krāsa • glezniecība • glezna	B1	1	NAV_KARTITES			b1:1826
@@ -622,7 +602,6 @@ espléndido	krāšņs • devīgs	B1	2	NAV_KARTITES			b1:2150
 preciso	precīzs • nepieciešams	B1	1	NAV_KARTITES			b1:2155
 prensa	prese • spiede	B1	1	NAV_KARTITES			b1:2159
 bomba	bumba (spridzeklis) • sūknis	B1	1	NAV_KARTITES			b1:2183
-bombear	sūknēt • bombardēt	B1	1	NAV_KARTITES			b1:2184
 descanso	atpūta • starpbrīdis, puslaiks	B1	1	NAV_KARTITES			b1:2221
 arrebatar	izraut • aizraut	B1	2	NAV_KARTITES			b1:2231
 madurar	nogatavoties • nobriest • apsvērt	B1	2	NAV_KARTITES			b1:2265
@@ -635,7 +614,6 @@ revolución	revolūcija • apgrieziens	B1	1	NAV_KARTITES			b1:2303
 consideración	apsvērums • cieņa	B1	1	NAV_KARTITES			b1:2343
 desplumar	plūkt • aplaupīt	B1	2	NAV_KARTITES			b1:2362
 trompa	snuķis • mežrags	B1	1	NAV_KARTITES			b1:2364
-tobogán	slidkalniņš • ragavas	B1	2	NAV_KARTITES			b1:2367
 agitar	kratīt • uztraukt	B1	1	NAV_KARTITES			b1:2368
 sanitario	sanitārs • tualetes pods • mediķis	B1	1	NAV_KARTITES			b1:2384
 ácido	skābe • skābs	B1	1	NAV_KARTITES			b1:2397
@@ -726,7 +704,6 @@ emplear	lietot • nodarbināt	B1	1	NAV_KARTITES			b1:3129
 pueblo	tauta • ciems	B1	1	NAV_KARTITES			b1:3139
 íntegro	pilnīgs • godīgs	B1	1	NAV_KARTITES			b1:3144
 apuntar	pierakstīt • tēmēt • teikt priekšā	B1	1	NAV_KARTITES			b1:3158
-advertencia	brīdinājums • norāde	B1	2	NAV_KARTITES			b1:3191
 estanco	tabakas veikals • necaurlaidīgs	B1	1	NAV_KARTITES			b1:3197
 retirar	noņemt, aizvākt • atsaukt (vārdus) • izņemt (naudu)	B1	1	NAV_KARTITES			b1:3210
 giro	pagrieziens • naudas pārvedums • izteiciens	B1	1	NAV_KARTITES			b1:3235
@@ -762,7 +739,6 @@ espectáculo	izrāde • skats	B1	1	NAV_KARTITES			b1:3635
 terminal	terminālis • galastacija • nedziedināms	B1	1	NAV_KARTITES			b1:3676
 siniestro	baismīgs • avārija	B1	1	NAV_KARTITES			b1:3703
 charla	saruna • lekcija	B1	1	NAV_KARTITES			b1:3705
-distinto	atšķirīgs • skaidrs	B1	1	NAV_KARTITES			b1:3708
 efecto	efekts, iedarbība • vērtspapīrs	B1	2	NAV_KARTITES			b1:3741
 economía	ekonomika • taupība	B1	1	NAV_KARTITES			b1:3743
 científico	zinātnieks • zinātnisks	B1	1	NAV_KARTITES			b1:3745
@@ -800,7 +776,6 @@ blanquear	balināt • atmazgāt (naudu)	B2	1	NAV_KARTITES			b2:263
 desteñirse	izbalēt • nokrāsot (citu veļu)	B2	1	NAV_KARTITES			b2:263
 incubar	perēt • inkubēties (slimība)	B2	2	NAV_KARTITES			b2:304
 dique	dambis • doks	B2	1	NAV_KARTITES			b2:340
-anochecer	satumst • krēsla	B2	2	NAV_KARTITES			b2:341
 amanecer	aust (gaisma) • rītausma • pamosties	B2	1	NAV_KARTITES			b2:341
 interpretación	interpretācija • mutiskā tulkošana • lomas atveide	B2	1	NAV_KARTITES			b2:348
 préstamo	aizdevums • aizguvums	B2	1	NAV_KARTITES			b2:350
@@ -816,7 +791,6 @@ calar	izmērcēt • redzēt cauri • iesakņoties	B2	2	NAV_KARTITES			b2:483
 colar	izkāst • pašaut (viltotu)	B2	2	NAV_KARTITES			b2:484
 noble	cēls • dižciltīgs	B2	1	NAV_KARTITES			b2:497
 presunción	iedomība • pieņēmums	B2	1	NAV_KARTITES			b2:534
-congelar	sasaldēt • iesaldēt (cenas, kontu)	B2	1	NAV_KARTITES			b2:543
 encogerse	sarauties • paraustīt (plecus)	B2	1	NAV_KARTITES			b2:549
 reconocimiento	atzīšana • izlūkošana • pateicība • apskate (medicīniska)	B2	1	NAV_KARTITES			b2:553
 intervención	iejaukšanās • operācija	B2	1	NAV_KARTITES			b2:559
@@ -866,7 +840,6 @@ sacar	izņemt • iegūt • izlaist (tirgū) • uzņemt (foto)	B2	1	NAV_KARTIT
 defraudar	krāpt • pievilt	B2	1	NAV_KARTITES			b2:1124
 secuestrar	nolaupīt • apķīlāt	B2	2	NAV_KARTITES			b2:1176
 convertir	pārvērst • pievērst (ticībai)	B2	1	NAV_KARTITES			b2:1195
-cáncer	vēzis (slimība) • Vēzis (zodiaks)	B2	1	NAV_KARTITES			b2:1201
 pasarela	mēle (modes) • trapa • gājēju tiltiņš	B2	1	NAV_KARTITES			b2:1220
 editor	redaktors • izdevējs	B2	1	NAV_KARTITES			b2:1239
 negar	noliegt • atteikt	B2	1	NAV_KARTITES			b2:1243
@@ -886,7 +859,6 @@ partícula	daļiņa • partikula	B2	1	NAV_KARTITES			b2:1433
 embargar	aprakstīt mantu • pārņemt (jūtas)	B2	1	NAV_KARTITES			b2:1442
 acuñar	kalt (monētas) • ieviest (terminu)	B2	2	NAV_KARTITES			b2:1462
 propaganda	propaganda • reklāma	B2	1	NAV_KARTITES			b2:1471
-cupo	kvota • vieta (kursos)	B2	2	NAV_KARTITES			b2:1483
 áspero	raupjš • skarbs • rūgts	B2	1	NAV_KARTITES			b2:1491
 respaldo	atzveltne • atbalsts	B2	1	NAV_KARTITES			b2:1529
 neutro	neitrāls • nekatra dzimte	B2	1	NAV_KARTITES			b2:1542
@@ -951,7 +923,6 @@ encanto	burvestība • šarms	B2	2	NAV_KARTITES			b2:2281
 inodoro	pods, tualete • bez smaržas	B2	1	NAV_KARTITES			b2:2286
 arruinar	sabojāt • izputināt	B2	1	NAV_KARTITES			b2:2287
 pitar	svilpt • iet labi (sarunvalodā)	B2	2	NAV_KARTITES			b2:2292
-cohete	raķete • uguņošanas raķete	B2	2	NAV_KARTITES			b2:2298
 visión	redze • vīzija • skatījums	B2	1	NAV_KARTITES			b2:2303
 caballero	bruņinieks • kungs • džentlmenis	B2	1	NAV_KARTITES			b2:2305
 criatura	radījums • zīdainis	B2	1	NAV_KARTITES			b2:2308
@@ -959,7 +930,6 @@ lección	mācību stunda, nodarbība • mācība (pamācība)	B2	1	NAV_KARTITES
 soportar	izturēt • balstīt	B2	1	NAV_KARTITES			b2:2354
 cumplido	kompliments • izpildīts	B2	2	NAV_KARTITES			b2:2376
 diario	dienasgrāmata • avīze • ikdienas	B2	1	NAV_KARTITES			b2:2379
-versión	versija • tulkojums	B2	2	NAV_KARTITES			b2:2383
 asistente	asistents • dalībnieks	B2	1	NAV_KARTITES			b2:2390
 teniente	leitnants • kurls (sarunvalodā)	B2	2	NAV_KARTITES			b2:2395
 vaquero	kovbojs • džinsi	B2	1	NAV_KARTITES			b2:2397
@@ -1012,9 +982,7 @@ agenda	kalendārs, dienasgrāmata • darba kārtība	C1	1	NAV_KARTITES			c1:157
 pasado	pagātne • pagājušais • sabojājies (ēdiens)	C1	1	NAV_KARTITES			c1:171
 concurso	konkurss • spēļu šovs	C1	2	NAV_KARTITES			c1:184
 discriminar	diskriminēt • atšķirt	C1	1	NAV_KARTITES			c1:220
-sustancial	būtisks • barojošs	C1	2	NAV_KARTITES			c1:235
 escultura	skulptūra • tēlniecība	C1	1	NAV_KARTITES			c1:244
-resistente	izturīgs • pretošanās dalībnieks	C1	2	NAV_KARTITES			c1:255
 delegación	delegācija • pārstāvniecība, filiāle	C1	1	NAV_KARTITES			c1:259
 diplomático	diplomāts • diplomātisks	C1	1	NAV_KARTITES			c1:271
 descalificar	diskvalificēt • nomelnot	C1	1	NAV_KARTITES			c1:274
@@ -1025,7 +993,6 @@ sanción	sankcija, sods • apstiprinājums	C1	1	NAV_KARTITES			c1:460
 sancionar	sodīt • apstiprināt	C1	1	NAV_KARTITES			c1:461
 fiscal	prokurors • nodokļu	C1	1	NAV_KARTITES			c1:481
 coincidir	sakrist • satikties • būt vienisprātis	C1	1	NAV_KARTITES			c1:492
-excedente	pārpalikums • bezalgas atvaļinājums	C1	2	NAV_KARTITES			c1:493
 inconveniente	šķērslis • nepiedienīgs • trūkums	C1	1	NAV_KARTITES			c1:495
 estimar	cienīt • lēst	C1	1	NAV_KARTITES			c1:502
 constitución	konstitūcija • izveide • miesasbūve	C1	1	NAV_KARTITES			c1:505
@@ -1047,7 +1014,6 @@ de	no • par • -a, -as (kā?)	A1	1	LABOT	a1:57	no	a1:57
 coche	automašīna • vagons	A1	2	KOPEJA_KARTITE	a2:1548	el coche • el vagón = automašīna; vagons	a1:63
 bañarse	peldēties • mazgāties vannā	A1	1	DER	a1:68	peldēties; mazgāties vannā	a1:68
 recibir	saņemt • uzņemt (viesus)	A1	1	KOPEJA_KARTITE	b1:433	recibir • instalarse = saņemt • pārvilkt • ievākties	a1:82
-mejor	labāks • labāk	A1	1	DER	a1:85	labāks; labāk	a1:85
 visita	apmeklējums • ciemiņš	A1	1	DER	a1:87	apmeklējums; ciemiņš	a1:87
 hasta	līdz • pat	A1	1	LABOT	a1:91	līdz	a1:91
 pedir	lūgt • pasūtīt • prasīt	A1	1	LABOT	a1:98	lūgt; pasūtīt	a1:98
@@ -1223,7 +1189,6 @@ enseñar	mācīt • rādīt	A2	1	LABOT	a2:874	mācīt	a2:874
 lucir	spīdēt • izrādīt, valkāt	A2	2	LABOT	a2:883	spīdēt	a2:883
 suelto	vaļīgs • sīknauda • atsevišķs	A2	1	LABOT	a2:898	brīvs; atraisīts	a2:898
 medir	mērīt • būt (garam)	A2	2	LABOT	a2:936	mērīt	a2:936
-participar	piedalīties • paziņot	A2	2	LABOT	a2:947	piedalīties	a2:947
 muestra	paraugs • apliecinājums (jūtu)	A2	2	KOPEJA_KARTITE	b1:2164	la muestra • el ensayo = pārbaude • paraugs • mēģinājums	a2:970
 clavo	nagla • krustnagliņa	A2	1	KOPEJA_KARTITE	a2:988	la uña • el clavo = pirksta nags; nagla	a2:988
 nota	atzīme • zīmīte • nots	A2	1	LABOT	a2:1018	atzīme	a2:1018
@@ -1348,7 +1313,6 @@ exposición	izstāde • izklāsts	B1	1	KOPEJA_KARTITE	b2:353	la representación
 maduro	nogatavojies • nobriedis	B1	1	LABOT	b1:2264	nobriedis	b1:2264
 rodar	ripot • filmēt	B1	1	LABOT	b1:2330	ripot	b1:2330
 capa	slānis • apmetnis	B1	1	LABOT	b1:2426	slānis	b1:2426
-moho	pelējums • rūsa	B1	2	LABOT	b1:2435	pelējums	b1:2435
 golpe	sitiens • trieciens • apvērsums (golpe de Estado)	B1	1	LABOT	b1:2446	sitiens	b1:2446
 untar	smērēt • uzpirkt	B1	2	LABOT	b1:2483	smērēt	b1:2483
 corte	griezums • pārtraukums (strāvas) • galms	B1	1	LABOT	b1:2499	griezums	b1:2499
@@ -1378,7 +1342,6 @@ representar	pārstāvēt • attēlot • izrādīt	B1	1	LABOT	b1:3121	pārstāv
 confundir	sajaukt • samulsināt	B1	1	LABOT	b1:3128	sajaukt	b1:3128
 perdón	piedošana • atvainojiet!	B1	2	KOPEJA_KARTITE	b2:1005	la misericordia • el perdón = žēlastība • apžēlošana	b1:3131
 demostrar	pierādīt • parādīt	B1	2	LABOT	b1:3148	demonstrēt	b1:3148
-proceso	process • tiesas process	B1	2	KOPEJA_KARTITE	c1:126	el proceso • el pleito = process • prāva	b1:3149
 representación	izrāde • attēlojums • pārstāvība	B1	1	KOPEJA_KARTITE	b1:3165 b2:353	la representación • la idea = izrāde • priekšstats • iepazīstināšana	b1:3165
 guardia	sardze • dežūra • policists, sargs	B1	1	LABOT	b1:3172	sardze	b1:3172
 boletín	biļetens • liecība (skolas)	B1	1	KOPEJA_KARTITE	b1:3262	el boletín • el testimonio = liecība	b1:3262
