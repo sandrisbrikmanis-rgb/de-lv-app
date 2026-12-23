@@ -1,0 +1,829 @@
+{
+ "id": "lesson16",
+ "title": "Lekcija 16",
+ "subtitle": "kome? — who … to?, give, come closer",
+ "intro": "Šesnaesta lekcija: kome? (who … to?), give (dati, pokloniti), belong to, come closer to i vježbe.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekst / Čitanje",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Who is the father giving a book to?",
+       "lv": "Kome otac poklanja knjigu?"
+      },
+      {
+       "id": "d.2",
+       "en": "The father is giving his son a book.",
+       "lv": "Otac poklanja sinu knjigu."
+      },
+      {
+       "id": "d.3",
+       "en": "The father is giving his sons books.",
+       "lv": "Otac poklanja sinovima knjige."
+      },
+      {
+       "id": "d.4",
+       "en": "Who is the mother coming closer to?",
+       "lv": "Kome se približava majka?"
+      },
+      {
+       "id": "d.5",
+       "en": "The mother is coming closer to her daughter.",
+       "lv": "Majka se približava kćerki."
+      },
+      {
+       "id": "d.6",
+       "en": "The mother is coming closer to her daughters.",
+       "lv": "Majka se približava kćerkama."
+      },
+      {
+       "id": "d.7",
+       "en": "Who is the farmer giving bread and milk to?",
+       "lv": "Kome farmerka daje hljeb i mlijeko?"
+      },
+      {
+       "id": "d.8",
+       "en": "The farmer is giving the child bread and milk.",
+       "lv": "Farmerka daje djetetu hljeb i mlijeko."
+      },
+      {
+       "id": "d.9",
+       "en": "The farmer is giving the children bread and milk.",
+       "lv": "Farmerka daje djeci hljeb i mlijeko."
+      },
+      {
+       "id": "d.10",
+       "en": "Who do the children obey?",
+       "lv": "Koga slušaju djeca?"
+      },
+      {
+       "id": "d.11",
+       "en": "They obey their parents.",
+       "lv": "Ona slušaju roditelje."
+      },
+      {
+       "id": "d.12",
+       "en": "Who does the dog obey?",
+       "lv": "Koga sluša pas?"
+      },
+      {
+       "id": "d.13",
+       "en": "The dog obeys the farmer.",
+       "lv": "Pas sluša farmera."
+      },
+      {
+       "id": "d.14",
+       "en": "Who do the fields, the meadows and the forests belong to?",
+       "lv": "Kome pripadaju polja, livade i šume?"
+      },
+      {
+       "id": "d.15",
+       "en": "The fields, the meadows and the forests belong to the farmers.",
+       "lv": "Polja, livade i šume pripadaju seljacima i seljankama."
+      },
+      {
+       "id": "d.16",
+       "en": "Who is the dog following?",
+       "lv": "Koga slijedi pas?"
+      },
+      {
+       "id": "d.17",
+       "en": "The dog is following the hunter.",
+       "lv": "Pas slijedi lovca."
+      },
+      {
+       "id": "d.18",
+       "en": "The dog is loyal to the hunter.",
+       "lv": "Pas je vjeran lovcu."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Riječi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "who … to?",
+       "lv": "kome?",
+       "ipa": "hu: … tu"
+      },
+      {
+       "id": "v.2",
+       "en": "give (as a present)",
+       "lv": "pokloniti",
+       "ipa": "giv (äz e PREznt)"
+      },
+      {
+       "id": "v.3",
+       "en": "to the son",
+       "lv": "sinu",
+       "ipa": "tu dhe san"
+      },
+      {
+       "id": "v.4",
+       "en": "to the sons",
+       "lv": "sinovima",
+       "ipa": "tu dhe sanz"
+      },
+      {
+       "id": "v.5",
+       "en": "come closer (to)",
+       "lv": "približavati se",
+       "ipa": "kam KLOUsa (tu)"
+      },
+      {
+       "id": "v.6",
+       "en": "I come closer",
+       "lv": "ja se približavam",
+       "ipa": "aj kam KLOUsa"
+      },
+      {
+       "id": "v.7",
+       "en": "you come closer",
+       "lv": "ti se približavaš",
+       "ipa": "ju: kam KLOUsa"
+      },
+      {
+       "id": "v.8",
+       "en": "give",
+       "lv": "davati",
+       "ipa": "giv"
+      },
+      {
+       "id": "v.9",
+       "en": "I give",
+       "lv": "ja dajem",
+       "ipa": "aj giv"
+      },
+      {
+       "id": "v.10",
+       "en": "you give",
+       "lv": "ti daješ",
+       "ipa": "ju: giv"
+      },
+      {
+       "id": "v.11",
+       "en": "he gives",
+       "lv": "on daje",
+       "ipa": "hi: givz"
+      },
+      {
+       "id": "v.12",
+       "en": "the farmer",
+       "lv": "farmerka",
+       "ipa": "dhe FA:ma"
+      },
+      {
+       "id": "v.13",
+       "en": "the bread",
+       "lv": "hljeb",
+       "ipa": "dhe bred"
+      },
+      {
+       "id": "v.14",
+       "en": "the milk",
+       "lv": "mlijeko",
+       "ipa": "dhe milk"
+      },
+      {
+       "id": "v.15",
+       "en": "obey",
+       "lv": "slušati, biti poslušan",
+       "ipa": "eBEJ"
+      },
+      {
+       "id": "v.16",
+       "en": "the farmer",
+       "lv": "farmer",
+       "ipa": "dhe FA:ma"
+      },
+      {
+       "id": "v.17",
+       "en": "belong to",
+       "lv": "pripadati",
+       "ipa": "biLONG tu"
+      },
+      {
+       "id": "v.18",
+       "en": "the field",
+       "lv": "polje, njiva",
+       "ipa": "dhe fi:ld"
+      },
+      {
+       "id": "v.19",
+       "en": "the fields",
+       "lv": "polja, njive",
+       "ipa": "dhe fi:ldz"
+      },
+      {
+       "id": "v.20",
+       "en": "the meadow",
+       "lv": "livada",
+       "ipa": "dhe MEdou"
+      },
+      {
+       "id": "v.21",
+       "en": "the meadows",
+       "lv": "livade",
+       "ipa": "dhe MEdouz"
+      },
+      {
+       "id": "v.22",
+       "en": "the forest",
+       "lv": "šuma",
+       "ipa": "dhe FOrist"
+      },
+      {
+       "id": "v.23",
+       "en": "the forests",
+       "lv": "šume",
+       "ipa": "dhe FOrists"
+      },
+      {
+       "id": "v.24",
+       "en": "the farmer",
+       "lv": "seljak",
+       "ipa": "dhe FA:ma"
+      },
+      {
+       "id": "v.25",
+       "en": "the farmer",
+       "lv": "seljanka",
+       "ipa": "dhe FA:ma"
+      },
+      {
+       "id": "v.32",
+       "lv": "Farmer, farmerka, seljak i seljanka su u engleskom jedna te ista riječ: *farmer*."
+      },
+      {
+       "id": "v.26",
+       "en": "follow",
+       "lv": "slijediti",
+       "ipa": "FOlou"
+      },
+      {
+       "id": "v.27",
+       "en": "the hunter",
+       "lv": "lovac",
+       "ipa": "dhe HANta"
+      },
+      {
+       "id": "v.28",
+       "en": "loyal",
+       "lv": "vjeran",
+       "ipa": "LOJel"
+      },
+      {
+       "id": "v.29",
+       "en": "him, her",
+       "lv": "mu, joj (njemu, njoj)",
+       "ipa": "him, he:"
+      },
+      {
+       "id": "v.30",
+       "en": "them",
+       "lv": "im, njima",
+       "ipa": "dhem"
+      },
+      {
+       "id": "v.31",
+       "en": "the parents",
+       "lv": "roditelji",
+       "ipa": "dhe PEArents"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "Kome? — *who … to?*",
+     "id": "g-kam",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "U engleskom se imenica ne mijenja po padežima, samo pripadanje (čiji?) pokazuje *'s*. Bosansko „kome?“ izražava se redom riječi ili prijedlogom *to*. U pitanju *to* obično stoji na kraju rečenice."
+      },
+      {
+       "id": "g1.2",
+       "en": "Who is the farmer giving bread to?",
+       "lv": "Kome farmerka daje hljeb?"
+      },
+      {
+       "id": "g1.3",
+       "en": "The farmer is giving the child bread.",
+       "lv": "Farmerka daje djetetu hljeb."
+      }
+     ]
+    },
+    {
+     "title": "Jednina",
+     "id": "g-vsk",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Uz *to* se mijenja samo ono što stoji ispred imenice. Sama riječ ostaje ista."
+      },
+      {
+       "id": "g2.1",
+       "en": "the son → to the son",
+       "lv": "sin → sinu"
+      },
+      {
+       "id": "g2.2",
+       "en": "the daughter → to the daughter",
+       "lv": "kćerka → kćerki"
+      },
+      {
+       "id": "g2.3",
+       "en": "the child → to the child",
+       "lv": "dijete → djetetu"
+      },
+      {
+       "id": "g2.4",
+       "en": "a son → to a son",
+       "lv": "sin → nekom sinu"
+      },
+      {
+       "id": "g2.5",
+       "en": "a mother → to a mother",
+       "lv": "majka → nekoj majci"
+      }
+     ]
+    },
+    {
+     "title": "Množina",
+     "id": "g-dsk",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "U množini je isto."
+      },
+      {
+       "id": "g3.1",
+       "en": "the sons → to the sons",
+       "lv": "sinovi → sinovima"
+      },
+      {
+       "id": "g3.2",
+       "en": "the daughters → to the daughters",
+       "lv": "kćerke → kćerkama"
+      },
+      {
+       "id": "g3.3",
+       "en": "the children → to the children",
+       "lv": "djeca → djeci"
+      }
+     ]
+    },
+    {
+     "title": "Dva reda riječi",
+     "id": "g-kartiba",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Iza *give* se može reći na dva načina. Ako se prvo kaže kome se daje, nema *to*. Ako se prvo kaže šta se daje, ispred osobe treba *to*."
+      },
+      {
+       "id": "g4.2",
+       "en": "The father is giving his son a book.",
+       "lv": "Otac poklanja sinu knjigu. (kome + šta)"
+      },
+      {
+       "id": "g4.3",
+       "en": "The father is giving a book to his son.",
+       "lv": "Otac poklanja knjigu sinu. (šta + *to* + kome)"
+      },
+      {
+       "id": "g4.4",
+       "en": "The father is giving him a book.",
+       "lv": "Otac mu poklanja knjigu."
+      },
+      {
+       "id": "g4.5",
+       "lv": "U bosanskom je dovoljno „sinu“, a u engleskom se obično kaže i čiji je to sin: *his son*, *her daughter*, *their parents*."
+      }
+     ]
+    },
+    {
+     "title": "Sa *to* ili bez *to*?",
+     "id": "g-to",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Bosanskom „kome?“ ne odgovara uvijek *to*. Ove riječi treba naučiti zajedno sa *to* ili bez njega."
+      },
+      {
+       "id": "g5.2",
+       "en": "belong to, come closer to, be loyal to",
+       "lv": "pripadati, približavati se, biti vjeran — sa *to*"
+      },
+      {
+       "id": "g5.3",
+       "en": "obey, follow",
+       "lv": "slušati, slijediti — bez *to*"
+      },
+      {
+       "id": "g5.4",
+       "en": "The father is calling his son.",
+       "lv": "Otac zove sina."
+      },
+      {
+       "id": "g5.5",
+       "en": "The father is coming closer to his son.",
+       "lv": "Otac se približava sinu."
+      }
+     ]
+    },
+    {
+     "title": "*give* — dati, davati",
+     "id": "g-give",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "*give* znači i „dati“ i „pokloniti“. Ako treba jasno reći da je to poklon, dodaje se *as a present*."
+      },
+      {
+       "id": "g6.1",
+       "en": "I give",
+       "lv": "ja dajem"
+      },
+      {
+       "id": "g6.2",
+       "en": "you give",
+       "lv": "ti daješ"
+      },
+      {
+       "id": "g6.3",
+       "en": "he / she gives",
+       "lv": "on / ona daje"
+      },
+      {
+       "id": "g6.4",
+       "en": "we give",
+       "lv": "mi dajemo"
+      },
+      {
+       "id": "g6.5",
+       "en": "you give",
+       "lv": "vi dajete"
+      },
+      {
+       "id": "g6.6",
+       "en": "they give",
+       "lv": "oni / one daju"
+      }
+     ]
+    },
+    {
+     "title": "*come closer* — približavati se",
+     "id": "g-closer",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Doslovno je to „doći bliže“. Mijenja se samo *come*; ispred osobe ili stvari stavlja se *to*."
+      },
+      {
+       "id": "g7.1",
+       "en": "I come closer",
+       "lv": "ja se približavam"
+      },
+      {
+       "id": "g7.2",
+       "en": "you come closer",
+       "lv": "ti se približavaš"
+      },
+      {
+       "id": "g7.3",
+       "en": "he / she comes closer",
+       "lv": "on / ona se približava"
+      },
+      {
+       "id": "g7.4",
+       "en": "we come closer",
+       "lv": "mi se približavamo"
+      },
+      {
+       "id": "g7.5",
+       "en": "you come closer",
+       "lv": "vi se približavate"
+      },
+      {
+       "id": "g7.6",
+       "en": "they come closer",
+       "lv": "oni / one se približavaju"
+      }
+     ]
+    },
+    {
+     "title": "Gdje se dodaje -s",
+     "id": "g-s",
+     "items": [
+      {
+       "id": "g8.1",
+       "en": "I follow, you follow, he follows",
+       "lv": "slijediti"
+      },
+      {
+       "id": "g8.2",
+       "en": "I obey, you obey, he obeys",
+       "lv": "slušati, biti poslušan (ispred y je samoglasnik, zato y ostaje)"
+      },
+      {
+       "id": "g8.3",
+       "en": "it belongs, they belong",
+       "lv": "pripadati"
+      },
+      {
+       "id": "g8.4",
+       "lv": "*belong* se ne koristi sa -ing: *The forest belongs to the farmer.* — Šuma pripada seljaku."
+      }
+     ]
+    },
+    {
+     "title": "Bez člana",
+     "id": "g-bez",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Tvari i mnoga jela, na primjer hljeb i mlijeko, ne mogu se brojati, zato ispred njih nema *a* (ali: *an apple*). Ako se govori o hljebu ili mlijeku uopće, nema ni *the*."
+      },
+      {
+       "id": "g9.2",
+       "en": "The farmer is giving the child bread and milk.",
+       "lv": "Farmerka daje djetetu hljeb i mlijeko."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izgovor",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Slova ow na kraju riječi često se izgovaraju kao ou: *meadow* (MEdou), *follow* (FOlou)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Slova ea mogu zvučati i kao kratko e: *bread* (bred), *meadow* (MEdou)."
+      },
+      {
+       "id": "i.3",
+       "lv": "U riječi *closer* slovo s izgovara se kao s, a ne kao z: *closer* (KLOUsa)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Slova ie usred riječi često zvuče kao dugo i (i:): *field* (fi:ld)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Slova ey u riječi *obey* zvuče kao ej: *obey* (eBEJ)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Vježba",
+   "intro": "Iza *call* (zvati) osoba se navodi odmah. Iza *come closer* (približavati se) treba *to*.",
+   "groups": [
+    {
+     "title": "Umetni *the* ili *to the*",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "en": "The father is calling ... man.",
+       "answer": "The father is calling the man."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "en": "The father is coming closer ... farmer.",
+       "answer": "The father is coming closer to the farmer."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "en": "The father is calling ... woman.",
+       "answer": "The father is calling the woman."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "en": "The father is calling ... child.",
+       "answer": "The father is calling the child."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "en": "The father is coming closer ... daughter.",
+       "answer": "The father is coming closer to the daughter."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "en": "The father is coming closer ... teacher.",
+       "answer": "The father is coming closer to the teacher."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "en": "The father is calling ... son.",
+       "answer": "The father is calling the son."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "en": "The father is coming closer ... carpenter.",
+       "answer": "The father is coming closer to the carpenter."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "en": "The father is calling ... young woman.",
+       "answer": "The father is calling the young woman."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "en": "The father is calling ... teacher.",
+       "answer": "The father is calling the teacher."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "en": "The father is coming closer ... girl.",
+       "answer": "The father is coming closer to the girl."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "en": "The father is calling ... aunt.",
+       "answer": "The father is calling the aunt."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "en": "The father is coming closer ... hunter.",
+       "answer": "The father is coming closer to the hunter."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "en": "The father is calling ... farmer.",
+       "answer": "The father is calling the farmer."
+      }
+     ]
+    },
+    {
+     "title": "Preoblikuj u množinu",
+     "items": [
+      {
+       "id": "u.1",
+       "en": "The father is calling the man, the woman, the child, the son, the young woman, the aunt. → The father is calling the men, the women, the children, the sons, the young women, the aunts.",
+       "lv": "jednina → množina"
+      },
+      {
+       "id": "u.2",
+       "en": "The father is coming closer to the farmer, the daughter, the teacher, the carpenter, the girl, the hunter. → The father is coming closer to the farmers, the daughters, the teachers, the carpenters, the girls, the hunters.",
+       "lv": "jednina → množina"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Prevedi",
+   "intro": "Reci na engleskom. Na kartici se zatim vidi odgovor. Za muškarca i ženu u engleskom je jedna riječ: farmeri i farmerke — *the farmers*.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Koga zove otac?",
+       "en": "Who is the father calling?",
+       "also": [
+        "Who's the father calling?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "On zove sina i kćerku.",
+       "en": "He is calling his son and his daughter.",
+       "also": [
+        "He's calling his son and his daughter.",
+        "He is calling his son and daughter.",
+        "He is calling the son and the daughter."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kome pripada ova šuma?",
+       "en": "Who does this forest belong to?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Ova šuma pripada seljaku.",
+       "en": "This forest belongs to the farmer."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Koga sluša pas?",
+       "en": "Who does the dog obey?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Pas sluša farmere i farmerke.",
+       "en": "The dog obeys the farmers."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Koliko pasa ima lovac?",
+       "en": "How many dogs does the hunter have?",
+       "also": [
+        "How many dogs has the hunter got?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Lovac ima pet pasa.",
+       "en": "The hunter has five dogs.",
+       "also": [
+        "The hunter has got five dogs."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Kakav je pas?",
+       "en": "What is the dog like?",
+       "also": [
+        "What's the dog like?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Pas je vjeran.",
+       "en": "The dog is loyal."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kakvi su psi?",
+       "en": "What are the dogs like?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Psi su vjerni.",
+       "en": "The dogs are loyal."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Ko se približava učenicima i učenicama?",
+       "en": "Who is coming closer to the pupils?",
+       "also": [
+        "Who's coming closer to the pupils?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Učitelj se približava učenicima i učenicama.",
+       "en": "The teacher is coming closer to the pupils."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

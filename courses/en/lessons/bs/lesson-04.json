@@ -1,0 +1,633 @@
+{
+ "id": "lesson4",
+ "title": "Lekcija 4",
+ "subtitle": "Direktni objekat, take, go out i pridjevi",
+ "intro": "Četvrta lekcija: direktni objekat, glagoli take i go out i pridjevi.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dijalozi / rečenice",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Paul comes and takes a pen.",
+       "lv": "Paul dolazi i uzima hemijsku olovku."
+      },
+      {
+       "id": "d.2",
+       "en": "He shows the pen.",
+       "lv": "On pokazuje hemijsku olovku."
+      },
+      {
+       "id": "d.3",
+       "en": "He asks: “What is the pen like?”",
+       "lv": "On pita: „Kakva je hemijska olovka?“"
+      },
+      {
+       "id": "d.4",
+       "en": "Helen answers: “The pen is black.”",
+       "lv": "Helen odgovara: „Hemijska olovka je crna.“"
+      },
+      {
+       "id": "d.5",
+       "en": "Is the pen white? No, the pen is not white; it is black.",
+       "lv": "Je li hemijska olovka bijela? Ne, hemijska olovka nije bijela, ona je crna."
+      },
+      {
+       "id": "d.6",
+       "en": "Mary comes and takes a pencil.",
+       "lv": "Mary dolazi i uzima olovku."
+      },
+      {
+       "id": "d.7",
+       "en": "She asks: “What is the pencil like?”",
+       "lv": "Ona pita: „Kakva je olovka?“"
+      },
+      {
+       "id": "d.8",
+       "en": "Helen answers: “The pencil is sharp.”",
+       "lv": "Helen odgovara: „Olovka je zašiljena.“"
+      },
+      {
+       "id": "d.9",
+       "en": "Is the pencil blunt? No, the pencil is not blunt; it is sharp.",
+       "lv": "Je li olovka tupa? Ne, olovka nije tupa, ona je zašiljena."
+      },
+      {
+       "id": "d.10",
+       "en": "What is the girl putting down? She is putting down the pencil.",
+       "lv": "Šta djevojčica odlaže? Ona odlaže olovku."
+      },
+      {
+       "id": "d.11",
+       "en": "What are you taking? I am taking a knife.",
+       "lv": "Šta uzimaš? Uzimam nož."
+      },
+      {
+       "id": "d.12",
+       "en": "What is the knife like? The knife is sharp.",
+       "lv": "Kakav je nož? Nož je oštar."
+      },
+      {
+       "id": "d.13",
+       "en": "Is the knife blunt? No, it is not blunt; it is sharp.",
+       "lv": "Je li nož tup? Ne, on nije tup, on je oštar."
+      },
+      {
+       "id": "d.14",
+       "en": "What are you putting down? I am putting down the knife, the pencil and the pen.",
+       "lv": "Šta odlažeš? Odlažem nož, olovku i hemijsku olovku."
+      },
+      {
+       "id": "d.15",
+       "en": "Then I go out and work.",
+       "lv": "Zatim izlazim van i radim."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Riječi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "take",
+       "lv": "uzeti",
+       "ipa": "tejk"
+      },
+      {
+       "id": "v.2",
+       "en": "he takes",
+       "lv": "on uzima",
+       "ipa": "hi: tejks"
+      },
+      {
+       "id": "v.3",
+       "en": "the pen",
+       "lv": "hemijska olovka",
+       "ipa": "dhe pen"
+      },
+      {
+       "id": "v.4",
+       "en": "a pen",
+       "lv": "hemijska olovka, hemijsku olovku",
+       "ipa": "e pen"
+      },
+      {
+       "id": "v.5",
+       "en": "show",
+       "lv": "pokazivati",
+       "ipa": "šou"
+      },
+      {
+       "id": "v.6",
+       "en": "shows",
+       "lv": "pokazuje",
+       "ipa": "šouz"
+      },
+      {
+       "id": "v.7",
+       "en": "black",
+       "lv": "crn",
+       "ipa": "bläk"
+      },
+      {
+       "id": "v.8",
+       "en": "white",
+       "lv": "bijel",
+       "ipa": "wajt"
+      },
+      {
+       "id": "v.9",
+       "en": "the pencil",
+       "lv": "olovka",
+       "ipa": "dhe PENsl"
+      },
+      {
+       "id": "v.10",
+       "en": "a pencil",
+       "lv": "olovka, olovku",
+       "ipa": "e PENsl"
+      },
+      {
+       "id": "v.11",
+       "en": "blunt",
+       "lv": "tup (za olovku i nož)",
+       "ipa": "blant"
+      },
+      {
+       "id": "v.13",
+       "en": "put down",
+       "lv": "odložiti",
+       "ipa": "put daun"
+      },
+      {
+       "id": "v.14",
+       "en": "puts down",
+       "lv": "odlaže",
+       "ipa": "puts daun"
+      },
+      {
+       "id": "v.15",
+       "en": "the girl",
+       "lv": "djevojčica",
+       "ipa": "dhe ge:l"
+      },
+      {
+       "id": "v.16",
+       "en": "the knife",
+       "lv": "nož",
+       "ipa": "dhe najf"
+      },
+      {
+       "id": "v.17",
+       "en": "a knife",
+       "lv": "nož",
+       "ipa": "e najf"
+      },
+      {
+       "id": "v.18",
+       "en": "sharp",
+       "lv": "oštar, zašiljen",
+       "ipa": "ša:p"
+      },
+      {
+       "id": "v.20",
+       "en": "then",
+       "lv": "zatim, poslije",
+       "ipa": "dhen"
+      },
+      {
+       "id": "v.21",
+       "en": "outside",
+       "lv": "vani, napolju",
+       "ipa": "autSAJD"
+      },
+      {
+       "id": "v.22",
+       "en": "go out",
+       "lv": "izaći, izlaziti",
+       "ipa": "gou aut"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izgovor",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Slovo k ispred n na početku riječi se ne izgovara: *knife* (najf)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Slovo e na kraju riječi obično se ne izgovara, ali samoglasnik ispred njega često zvuči kao u abecedi: *take* (tejk), *white* (wajt), *knife* (najf)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Slova sh izgovaraju se kao bosansko š: *show* (šou), *sharp* (ša:p)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Slova ow mogu zvučati na dva načina: *show* (šou), ali *down* (daun)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "1. Direktni objekat",
+     "id": "g-tp",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "U bosanskom objekat često mijenja nastavak: olovka → olovku. U engleskom se imenica i član ne mijenjaju. Objekat se prepoznaje po mjestu: stoji iza glagola."
+      },
+      {
+       "id": "g1.2",
+       "en": "The pen is black.",
+       "lv": "Hemijska olovka je crna."
+      },
+      {
+       "id": "g1.3",
+       "en": "Paul takes the pen.",
+       "lv": "Paul uzima hemijsku olovku."
+      },
+      {
+       "id": "g1.4",
+       "en": "The girl puts down the knife.",
+       "lv": "Djevojčica odlaže nož."
+      }
+     ]
+    },
+    {
+     "title": "2. *take* — uzimati",
+     "id": "g-take",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Iza *he* i *she* dodaje se -s. Ispred -ing krajnje e nestaje: *take* → *taking*."
+      },
+      {
+       "id": "g2.1",
+       "en": "I take",
+       "lv": "ja uzimam"
+      },
+      {
+       "id": "g2.2",
+       "en": "you take",
+       "lv": "ti uzimaš"
+      },
+      {
+       "id": "g2.3",
+       "en": "he / she takes",
+       "lv": "on / ona uzima"
+      },
+      {
+       "id": "g2.4",
+       "en": "we take",
+       "lv": "mi uzimamo"
+      },
+      {
+       "id": "g2.5",
+       "en": "you take",
+       "lv": "vi uzimate"
+      },
+      {
+       "id": "g2.6",
+       "en": "they take",
+       "lv": "oni / one uzimaju"
+      },
+      {
+       "id": "g2.7",
+       "lv": "Ako se priča kako radnje slijede jedna za drugom, koriste se ovi oblici: *Paul comes and takes a pen.* Ako se pita šta se dešava upravo sada, koristi se -ing: *What are you taking?*"
+      }
+     ]
+    },
+    {
+     "title": "3. Zamjenice",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "he",
+       "lv": "on (muškarac ili dječak)"
+      },
+      {
+       "id": "g3.2",
+       "en": "she",
+       "lv": "ona (žena ili djevojčica)"
+      },
+      {
+       "id": "g3.3",
+       "en": "it",
+       "lv": "to; on, ona, ono (stvar)"
+      },
+      {
+       "id": "g3.4",
+       "en": "they",
+       "lv": "oni, one, ona (ljudi i stvari)"
+      },
+      {
+       "id": "g3.5",
+       "lv": "Za jednu stvar kaže se *it*, za više stvari *they*, i ta se riječ ne smije izostaviti: *What is the book like? It is small.* — Kakva je knjiga? Mala je."
+      }
+     ]
+    },
+    {
+     "title": "4. *go out* — izaći, izlaziti",
+     "id": "g-goout",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Ovaj glagol se sastoji od dvije riječi. Mijenja se samo prva: *goes out*."
+      },
+      {
+       "id": "g4.1",
+       "en": "I go out",
+       "lv": "ja izlazim"
+      },
+      {
+       "id": "g4.2",
+       "en": "you go out",
+       "lv": "ti izlaziš"
+      },
+      {
+       "id": "g4.3",
+       "en": "he / she goes out",
+       "lv": "on / ona izlazi"
+      },
+      {
+       "id": "g4.4",
+       "en": "we go out",
+       "lv": "mi izlazimo"
+      },
+      {
+       "id": "g4.5",
+       "en": "you go out",
+       "lv": "vi izlazite"
+      },
+      {
+       "id": "g4.6",
+       "en": "they go out",
+       "lv": "oni / one izlaze"
+      },
+      {
+       "id": "g4.7",
+       "lv": "Isto je i sa *put down* — odložiti. Može se reći *put down the pencil* i *put the pencil down*. Ispred -ing pišu se dva t: *putting*."
+      }
+     ]
+    },
+    {
+     "title": "5. Pridjevi",
+     "id": "g-ipv",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "U engleskom se pridjev ne mijenja ni po rodu ni po broju."
+      },
+      {
+       "id": "g5.2",
+       "en": "the pen is small",
+       "lv": "hemijska olovka je mala"
+      },
+      {
+       "id": "g5.3",
+       "en": "the girl is small",
+       "lv": "djevojčica je mala"
+      },
+      {
+       "id": "g5.4",
+       "en": "the knife is small",
+       "lv": "nož je mali"
+      },
+      {
+       "id": "g5.5",
+       "en": "the knives are small",
+       "lv": "noževi su mali"
+      },
+      {
+       "id": "g5.6",
+       "lv": "Pridjev se ne mijenja ni ispred imenice: *a small book, small books* — mala knjiga, male knjige."
+      }
+     ]
+    },
+    {
+     "title": "6. Negacija sa *not*",
+     "id": "g-no",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "I uz pridjev se *not* stavlja odmah iza *is* ili *are*."
+      },
+      {
+       "id": "g6.2",
+       "en": "The pen is not white.",
+       "lv": "Hemijska olovka nije bijela."
+      },
+      {
+       "id": "g6.3",
+       "en": "The knife is not sharp.",
+       "lv": "Nož nije oštar."
+      }
+     ]
+    },
+    {
+     "title": "7. *What is … like?*",
+     "id": "g-like",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Za pitanje „kakav je?“, „kakva je?“ u engleskom se kaže *What is … like?* Riječ *like* stoji na kraju: *What is the knife like?* — Kakav je nož? U odgovoru nema riječi *like*: *The knife is sharp.*"
+      }
+     ]
+    },
+    {
+     "title": "8. Mali — *small* i *little*",
+     "id": "g-little",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Umanjenice, kao bosanska riječ „stočić“, u engleskom su rijetke. Obično se ispred imenice stavlja *little* — mali: *a little table* — stočić, *a little girl* — mala djevojčica, curica."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Prevedi",
+   "intro": "Reci na engleskom. Na kartici se zatim vidi odgovor.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Djevojčica uzima hemijsku olovku.",
+       "en": "The girl is taking a pen.",
+       "also": [
+        "The girl takes a pen.",
+        "The girl is taking the pen.",
+        "The girl takes the pen."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Hemijska olovka nije bijela, ona je crna.",
+       "en": "The pen is not white; it is black.",
+       "also": [
+        "The pen isn't white; it's black."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Paul uzima olovku.",
+       "en": "Paul is taking a pencil.",
+       "also": [
+        "Paul takes a pencil.",
+        "Paul is taking the pencil.",
+        "Paul takes the pencil."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Kakva je olovka?",
+       "en": "What is the pencil like?",
+       "also": [
+        "What's the pencil like?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Je li olovka zašiljena?",
+       "en": "Is the pencil sharp?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Uzima li on nož?",
+       "en": "Is he taking a knife?",
+       "also": [
+        "Is he taking the knife?",
+        "Does he take a knife?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Ne, on uzima olovku.",
+       "en": "No, he is taking a pencil.",
+       "also": [
+        "No, he's taking a pencil.",
+        "No, he is taking the pencil.",
+        "No, he's taking the pencil."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "On odlaže olovku.",
+       "en": "He is putting down the pencil.",
+       "also": [
+        "He is putting the pencil down.",
+        "He's putting down the pencil.",
+        "He puts down the pencil.",
+        "He's putting the pencil down.",
+        "He puts the pencil down."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Je li nož tup?",
+       "en": "Is the knife blunt?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ne, on je oštar.",
+       "en": "No, it is sharp.",
+       "also": [
+        "No, it's sharp."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Šta radi djevojčica?",
+       "en": "What is the girl doing?",
+       "also": [
+        "What's the girl doing?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Ona izlazi van i radi.",
+       "en": "She is going out and working.",
+       "also": [
+        "She's going out and working.",
+        "She goes out and works.",
+        "She goes outside and works."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Šta pokazuje Helen?",
+       "en": "What is Helen showing?",
+       "also": [
+        "What's Helen showing?",
+        "What does Helen show?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Helen pokazuje knjigu.",
+       "en": "Helen is showing a book.",
+       "also": [
+        "Helen shows a book.",
+        "Helen is showing the book.",
+        "Helen shows the book."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Kakva je knjiga?",
+       "en": "What is the book like?",
+       "also": [
+        "What's the book like?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Knjiga je mala.",
+       "en": "The book is small."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

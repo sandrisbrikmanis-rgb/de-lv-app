@@ -1,0 +1,801 @@
+{
+ "id": "lesson12",
+ "title": "Lekcija 12",
+ "subtitle": "Stepeni poređenja, than / as ... as, godine, pridjevi i boje",
+ "intro": "Dvanaesta lekcija: stepeni poređenja, than i as ... as, godine, pridjevi i boje.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dijalozi / rečenice",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "What is your name? My name is Jack Pitt.",
+       "lv": "Kako se zoveš? Zovem se Jack Pitt."
+      },
+      {
+       "id": "d.2",
+       "en": "How many brothers do you have, Jack? I have one brother.",
+       "lv": "Koliko braće imaš, Jack? Imam jednog brata."
+      },
+      {
+       "id": "d.3",
+       "en": "What is his name? His name is Max.",
+       "lv": "Kako se on zove? Zove se Max."
+      },
+      {
+       "id": "d.4",
+       "en": "Is Max tall? No, he is shorter than me.",
+       "lv": "Je li Max visok? Ne, on je niži od mene."
+      },
+      {
+       "id": "d.5",
+       "en": "How old are you? I am twelve years old.",
+       "lv": "Koliko imaš godina? Imam dvanaest godina."
+      },
+      {
+       "id": "d.6",
+       "en": "How old is Max? Max is ten years old.",
+       "lv": "Koliko godina ima Max? Max ima deset godina."
+      },
+      {
+       "id": "d.7",
+       "en": "How many sisters do you have? I have two sisters.",
+       "lv": "Koliko sestara imaš? Imam dvije sestre."
+      },
+      {
+       "id": "d.8",
+       "en": "What are their names? Their names are Ella and Ivy.",
+       "lv": "Kako se one zovu? Zovu se Ella i Ivy."
+      },
+      {
+       "id": "d.9",
+       "en": "Ivy is older than me; she is thirteen years old.",
+       "lv": "Ivy je starija od mene; ona ima trinaest godina."
+      },
+      {
+       "id": "d.10",
+       "en": "She is as old as my cousin.",
+       "lv": "Ona ima isto godina kao i moj rođak."
+      },
+      {
+       "id": "d.11",
+       "en": "Who is the oldest? The grandmother is the oldest.",
+       "lv": "Ko je najstariji? Baka je najstarija."
+      },
+      {
+       "id": "d.12",
+       "en": "Who is older, Mrs Miller or the teacher?",
+       "lv": "Ko je stariji, gospođa Miller ili učitelj?"
+      },
+      {
+       "id": "d.13",
+       "en": "Mrs Miller is as old as the teacher.",
+       "lv": "Gospođa Miller ima isto godina kao i učitelj."
+      },
+      {
+       "id": "d.14",
+       "en": "Who is the youngest? Ella is the youngest.",
+       "lv": "Ko je najmlađi? Ella je najmlađa."
+      },
+      {
+       "id": "d.15",
+       "en": "The brother is lazy, but the sister is hard-working.",
+       "lv": "Brat je lijen, ali sestra je marljiva."
+      },
+      {
+       "id": "d.16",
+       "en": "The pupil is short, but the teacher is tall.",
+       "lv": "Učenik je nizak, ali učitelj je visok."
+      },
+      {
+       "id": "d.17",
+       "en": "The pupil is young, but the teacher is old.",
+       "lv": "Učenica je mlada, ali učiteljica je stara."
+      },
+      {
+       "id": "d.18",
+       "en": "The son is healthy, but the daughter is ill.",
+       "lv": "Sin je zdrav, ali kćerka je bolesna."
+      },
+      {
+       "id": "d.19",
+       "en": "The pen is blue; the pencil is brown.",
+       "lv": "Hemijska olovka je plava, olovka je smeđa."
+      },
+      {
+       "id": "d.20",
+       "en": "The ruler is yellow; the rubber is grey.",
+       "lv": "Lenjir je žut, gumica za brisanje je siva."
+      },
+      {
+       "id": "d.21",
+       "en": "The tree is green; the flower is red.",
+       "lv": "Drvo je zeleno, cvijet je crven."
+      },
+      {
+       "id": "d.22",
+       "en": "The ink is black; the chalk is white.",
+       "lv": "Tinta je crna, kreda je bijela."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Riječi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "be called",
+       "lv": "zvati se",
+       "ipa": "bi: ko:ld"
+      },
+      {
+       "id": "v.2",
+       "en": "what is your name?",
+       "lv": "kako se zoveš?",
+       "ipa": "wot iz jo: nejm"
+      },
+      {
+       "id": "v.3",
+       "en": "my name is",
+       "lv": "zovem se",
+       "ipa": "maj nejm iz"
+      },
+      {
+       "id": "v.4",
+       "en": "the pit",
+       "lv": "jama",
+       "ipa": "dhe pit"
+      },
+      {
+       "id": "v.5",
+       "en": "how many?",
+       "lv": "koliko?",
+       "ipa": "hau MEni"
+      },
+      {
+       "id": "v.6",
+       "en": "tall",
+       "lv": "visok (rastom)",
+       "ipa": "to:l"
+      },
+      {
+       "id": "v.7",
+       "en": "short",
+       "lv": "nizak (rastom)",
+       "ipa": "šo:t"
+      },
+      {
+       "id": "v.8",
+       "en": "shorter than me",
+       "lv": "niži od mene",
+       "ipa": "ŠO:ta dhän mi:"
+      },
+      {
+       "id": "v.9",
+       "en": "older",
+       "lv": "stariji",
+       "ipa": "OULda"
+      },
+      {
+       "id": "v.10",
+       "en": "young",
+       "lv": "mlad",
+       "ipa": "jang"
+      },
+      {
+       "id": "v.11",
+       "en": "younger",
+       "lv": "mlađi",
+       "ipa": "JANGga"
+      },
+      {
+       "id": "v.12",
+       "en": "as old as",
+       "lv": "isto godina kao",
+       "ipa": "äz ould äz"
+      },
+      {
+       "id": "v.13",
+       "en": "my",
+       "lv": "moj, moja",
+       "ipa": "maj"
+      },
+      {
+       "id": "v.14",
+       "en": "the cousin",
+       "lv": "rođak (i rođakinja)",
+       "ipa": "dhe KAZen"
+      },
+      {
+       "id": "v.15",
+       "en": "the oldest",
+       "lv": "najstariji, najstarija",
+       "ipa": "dhi: OULdist"
+      },
+      {
+       "id": "v.16",
+       "en": "the youngest",
+       "lv": "najmlađi, najmlađa",
+       "ipa": "dhe JANGgist"
+      },
+      {
+       "id": "v.17",
+       "en": "lazy",
+       "lv": "lijen",
+       "ipa": "LEJzi"
+      },
+      {
+       "id": "v.18",
+       "en": "hard-working",
+       "lv": "marljiv",
+       "ipa": "ha:d WE:king"
+      },
+      {
+       "id": "v.19",
+       "en": "blue",
+       "lv": "plav",
+       "ipa": "blu:"
+      },
+      {
+       "id": "v.20",
+       "en": "brown",
+       "lv": "smeđ",
+       "ipa": "braun"
+      },
+      {
+       "id": "v.21",
+       "en": "yellow",
+       "lv": "žut",
+       "ipa": "JELou"
+      },
+      {
+       "id": "v.22",
+       "en": "the ruler",
+       "lv": "lenjir",
+       "ipa": "dhe RU:la"
+      },
+      {
+       "id": "v.23",
+       "en": "grey",
+       "lv": "siv",
+       "ipa": "grej"
+      },
+      {
+       "id": "v.24",
+       "en": "the tree",
+       "lv": "drvo",
+       "ipa": "dhe tri:"
+      },
+      {
+       "id": "v.25",
+       "en": "green",
+       "lv": "zelen",
+       "ipa": "gri:n"
+      },
+      {
+       "id": "v.26",
+       "en": "the flower",
+       "lv": "cvijet",
+       "ipa": "dhe FLAUa"
+      },
+      {
+       "id": "v.27",
+       "en": "red",
+       "lv": "crven",
+       "ipa": "red"
+      },
+      {
+       "id": "v.28",
+       "en": "the ink",
+       "lv": "tinta",
+       "ipa": "dhi: ink"
+      },
+      {
+       "id": "v.29",
+       "en": "the chalk",
+       "lv": "kreda",
+       "ipa": "dhe čo:k"
+      },
+      {
+       "id": "v.30",
+       "en": "white",
+       "lv": "bijel",
+       "ipa": "wajt"
+      },
+      {
+       "id": "v.31",
+       "en": "black",
+       "lv": "crn",
+       "ipa": "bläk"
+      },
+      {
+       "id": "v.32",
+       "en": "the son, the daughter",
+       "lv": "sin, kćerka",
+       "ipa": "dhe san, dhe DO:ta"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izgovor",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Slovo o u riječi *old* izgovara se kao ou: (ould). Isto zvuči ow na kraju riječi *yellow*: (JELou)."
+      },
+      {
+       "id": "i.2",
+       "lv": "U riječi *chalk* slovo l se ne izgovara: (čo:k). U riječi *white* ne izgovara se h: (wajt), a u riječi *daughter* ne izgovara se gh: (DO:ta)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Na kraju riječi *young* je samo jedan glas ng (jang), a u riječima *younger* i *youngest* iza njega se čuje i g: (JANGga), (JANGgist)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "Komparativ",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Kratkim pridjevima dodaje se -er. Ispred dužih pridjeva stavlja se *more* (više). Poredi se sa *than* (nego, od)."
+      },
+      {
+       "id": "g1.2",
+       "en": "tall — taller",
+       "lv": "visok — viši"
+      },
+      {
+       "id": "g1.3",
+       "en": "short — shorter",
+       "lv": "kratak, niskog rasta — kraći, niži"
+      },
+      {
+       "id": "g1.4",
+       "en": "big — bigger",
+       "lv": "velik — veći (g se udvostručuje)"
+      },
+      {
+       "id": "g1.5",
+       "en": "lazy — lazier",
+       "lv": "lijen — ljeniji (y prelazi u i)"
+      },
+      {
+       "id": "g1.6",
+       "en": "hard-working — more hard-working",
+       "lv": "marljiv — marljiviji"
+      },
+      {
+       "id": "g1.7",
+       "en": "Max is shorter than me.",
+       "lv": "Max je niži od mene."
+      },
+      {
+       "id": "g1.8",
+       "lv": "U razgovoru se kaže *than me*. Može se reći i *than I am* — nego ja."
+      }
+     ]
+    },
+    {
+     "title": "Jednakost: *as ... as*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Jednakost se izražava sa *as ... as* (isto tako ... kao). Pridjev ostaje u osnovnom stepenu."
+      },
+      {
+       "id": "g2.2",
+       "en": "Ivy is as tall as my cousin.",
+       "lv": "Ivy je isto tako visoka kao moj rođak."
+      },
+      {
+       "id": "g2.3",
+       "en": "Ivy is as old as my cousin.",
+       "lv": "Ivy ima isto godina kao moj rođak."
+      },
+      {
+       "id": "g2.4",
+       "en": "Max is not as tall as Ralph.",
+       "lv": "Max nije tako visok kao Ralph."
+      }
+     ]
+    },
+    {
+     "title": "Superlativ",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Superlativ se tvori sa *the* i nastavkom -est: *the tallest*. Ispred dužih pridjeva stavlja se *the most*: *the most hard-working*."
+      },
+      {
+       "id": "g3.2",
+       "en": "Ella is the youngest.",
+       "lv": "Ella je najmlađa."
+      },
+      {
+       "id": "g3.3",
+       "en": "The grandmother is the oldest.",
+       "lv": "Baka je najstarija."
+      }
+     ]
+    },
+    {
+     "title": "Godine",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "U bosanskom se kaže „imam deset godina“. U engleskom se za godine ne koristi *have*, nego *am*, *is* ili *are*."
+      },
+      {
+       "id": "g4.2",
+       "en": "I am ten years old.",
+       "lv": "Imam deset godina."
+      },
+      {
+       "id": "g4.3",
+       "en": "Ivy is older than me.",
+       "lv": "Ivy je starija od mene."
+      }
+     ]
+    },
+    {
+     "title": "Nepravilno poređenje",
+     "id": "g-irr",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "good — better — the best",
+       "lv": "dobar — bolji — najbolji"
+      },
+      {
+       "id": "g5.2",
+       "en": "bad — worse — the worst",
+       "lv": "loš — lošiji — najlošiji"
+      },
+      {
+       "id": "g5.3",
+       "en": "much / many — more — the most",
+       "lv": "mnogo — više — najviše"
+      },
+      {
+       "id": "g5.4",
+       "en": "little — less — the least",
+       "lv": "malo — manje — najmanje"
+      },
+      {
+       "id": "g5.5",
+       "en": "far — further — the furthest",
+       "lv": "daleko — dalje — najdalje"
+      }
+     ]
+    },
+    {
+     "title": "Boje",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Boje su pridjevi, a oni se u engleskom ne mijenjaju: *the red flower* — crveni cvijet, *the red flowers* — crveni cvjetovi."
+      },
+      {
+       "id": "g6.2",
+       "en": "What colour is the flower? It is red.",
+       "lv": "Koje je boje cvijet? Crven je."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Prevedi",
+   "intro": "Reci na engleskom. Na kartici se zatim vidi odgovor.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Ko je stariji, ti ili ja?",
+       "en": "Who is older, you or me?",
+       "also": [
+        "Who is older, you or I?",
+        "Who's older, you or me?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ti si stariji od mene.",
+       "en": "You are older than me.",
+       "also": [
+        "You're older than me.",
+        "You are older than I am."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Ko je najstariji?",
+       "en": "Who is the oldest?",
+       "also": [
+        "Who's the oldest?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Paul je najstariji.",
+       "en": "Paul is the oldest."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Kako se zoveš?",
+       "en": "What is your name?",
+       "also": [
+        "What's your name?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Zovem se Peter.",
+       "en": "My name is Peter.",
+       "also": [
+        "My name's Peter.",
+        "I am called Peter."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Kako se on zove?",
+       "en": "What is his name?",
+       "also": [
+        "What's his name?",
+        "What is he called?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Zove se John.",
+       "en": "His name is John.",
+       "also": [
+        "His name's John.",
+        "He is called John."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Kako se Vi zovete?",
+       "en": "What is your name?",
+       "also": [
+        "What's your name?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Koliko Vi imate godina?",
+       "en": "How old are you?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Imam 20 godina.",
+       "en": "I am twenty years old.",
+       "also": [
+        "I'm twenty years old.",
+        "I am twenty."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Je li Max visok?",
+       "en": "Is Max tall?",
+       "also": [
+        "Is Max big?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Ne, Max nije visok, Ralph je viši.",
+       "en": "No, Max is not tall; Ralph is taller.",
+       "also": [
+        "No, Max isn't tall; Ralph is taller.",
+        "No, Max is not big; Ralph is bigger."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Ko je najviši?",
+       "en": "Who is the tallest?",
+       "also": [
+        "Who's the tallest?",
+        "Who is the biggest?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Frank je najviši.",
+       "en": "Frank is the tallest.",
+       "also": [
+        "Frank is the biggest."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Koliko godina ima majka?",
+       "en": "How old is the mother?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Majka ima isto godina kao i otac.",
+       "en": "The mother is as old as the father."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Koliko sestara imaš?",
+       "en": "How many sisters do you have?",
+       "also": [
+        "How many sisters have you got?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Imam tri sestre.",
+       "en": "I have three sisters.",
+       "also": [
+        "I've got three sisters."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Kako se one zovu?",
+       "en": "What are their names?",
+       "also": [
+        "What are they called?"
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Zovu se Ella, Martha i Alice.",
+       "en": "Their names are Ella, Martha and Alice.",
+       "also": [
+        "They are called Ella, Martha and Alice."
+       ]
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Koliko braće imate?",
+       "en": "How many brothers do you have?",
+       "also": [
+        "How many brothers have you got?"
+       ]
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Imam jednog brata.",
+       "en": "I have one brother.",
+       "also": [
+        "I have a brother.",
+        "I've got one brother."
+       ]
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Koje je boje tinta?",
+       "en": "What colour is the ink?"
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "Ona je crna.",
+       "en": "It is black.",
+       "also": [
+        "It's black."
+       ]
+      },
+      {
+       "id": "t.26",
+       "type": "translate",
+       "lv": "Koje je boje kreda?",
+       "en": "What colour is the chalk?"
+      },
+      {
+       "id": "t.27",
+       "type": "translate",
+       "lv": "Ona je bijela.",
+       "en": "It is white.",
+       "also": [
+        "It's white."
+       ]
+      },
+      {
+       "id": "t.28",
+       "type": "translate",
+       "lv": "Koje su boje cvjetovi?",
+       "en": "What colour are the flowers?"
+      },
+      {
+       "id": "t.29",
+       "type": "translate",
+       "lv": "Oni su plavi, crveni, žuti i bijeli.",
+       "en": "They are blue, red, yellow and white.",
+       "also": [
+        "They're blue, red, yellow and white."
+       ]
+      },
+      {
+       "id": "t.30",
+       "type": "translate",
+       "lv": "Je li brat zdrav?",
+       "en": "Is the brother healthy?",
+       "also": [
+        "Is the brother well?"
+       ]
+      },
+      {
+       "id": "t.31",
+       "type": "translate",
+       "lv": "Da, brat je zdrav, ali sestra je bolesna.",
+       "en": "Yes, the brother is healthy, but the sister is ill.",
+       "also": [
+        "Yes, the brother is well, but the sister is ill."
+       ]
+      },
+      {
+       "id": "t.32",
+       "type": "translate",
+       "lv": "Jeste li sretni?",
+       "en": "Are you happy?"
+      },
+      {
+       "id": "t.33",
+       "type": "translate",
+       "lv": "Da, sretni smo jer smo zdravi.",
+       "en": "Yes, we are happy because we are healthy.",
+       "also": [
+        "Yes, we're happy because we're healthy."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

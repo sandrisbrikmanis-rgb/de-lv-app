@@ -1,0 +1,393 @@
+{
+ "id": "pagePronouns",
+ "title": "Zamjenice",
+ "subtitle": "I, you, he …; me, you, him …; my, your, his …",
+ "intro": "Oblici zamjenica: ko? (subjekat), koga?, šta? i kome? (objekat), oblik iza prijedloga i pripadanje.",
+ "sections": [
+  {
+   "key": "kas",
+   "title": "Ko? — subjekat",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.1",
+       "en": "I",
+       "lv": "ja",
+       "ipa": "aj"
+      },
+      {
+       "id": "n.2",
+       "en": "you",
+       "lv": "ti",
+       "ipa": "ju:"
+      },
+      {
+       "id": "n.3",
+       "en": "he",
+       "lv": "on",
+       "ipa": "hi:"
+      },
+      {
+       "id": "n.4",
+       "en": "she",
+       "lv": "ona",
+       "ipa": "ši:"
+      },
+      {
+       "id": "n.5",
+       "en": "it",
+       "lv": "ono, to; on, ona (stvar, životinja)",
+       "ipa": "it"
+      },
+      {
+       "id": "n.6",
+       "en": "we",
+       "lv": "mi",
+       "ipa": "wi:"
+      },
+      {
+       "id": "n.7",
+       "en": "you",
+       "lv": "vi; Vi (učtivo)",
+       "ipa": "ju:"
+      },
+      {
+       "id": "n.8",
+       "en": "they",
+       "lv": "oni, one, ona",
+       "ipa": "dhej"
+      },
+      {
+       "id": "n.9",
+       "lv": "*you* znači i „ti“ i „vi“ i učtivo „Vi“. Značenje se razumije iz situacije."
+      },
+      {
+       "id": "n.10",
+       "lv": "*they* se kaže za muškarce, žene i stvari. Razlike između „oni“ i „one“ u engleskom nema."
+      },
+      {
+       "id": "n.11",
+       "lv": "Za stvari se kaže *it*, a ne *he* ili *she*: *The table is low. It is brown.* — Sto je nizak. On je smeđ."
+      },
+      {
+       "id": "n.12",
+       "lv": "*I* se uvijek piše velikim slovom, a *you* usred rečenice malim slovom, i u učtivom obraćanju."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ko",
+   "title": "Koga? Šta? — direktni objekat",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.1",
+       "en": "me",
+       "lv": "mene, me",
+       "ipa": "mi:"
+      },
+      {
+       "id": "a.2",
+       "en": "you",
+       "lv": "tebe, te",
+       "ipa": "ju:"
+      },
+      {
+       "id": "a.3",
+       "en": "him",
+       "lv": "njega, ga (muškarca)",
+       "ipa": "him"
+      },
+      {
+       "id": "a.4",
+       "en": "her",
+       "lv": "nju, je (ženu)",
+       "ipa": "he:"
+      },
+      {
+       "id": "a.5",
+       "en": "it",
+       "lv": "to; njega, nju (stvar, životinju)",
+       "ipa": "it"
+      },
+      {
+       "id": "a.6",
+       "en": "us",
+       "lv": "nas",
+       "ipa": "as"
+      },
+      {
+       "id": "a.7",
+       "en": "you",
+       "lv": "vi; Vi (učtivo)",
+       "ipa": "ju:"
+      },
+      {
+       "id": "a.8",
+       "en": "them",
+       "lv": "njih, ih",
+       "ipa": "dhem"
+      },
+      {
+       "id": "a.9",
+       "lv": "*you* i *it* se ne mijenjaju: isti su i kad se pita „ko?“ i kad se pita „koga?“ ili „šta?“."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kam",
+   "title": "Kome? — indirektni objekat",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.0",
+       "lv": "U engleskom su oblici za „koga?“ i „kome?“ isti. *me* znači i „mene“ i „meni“."
+      },
+      {
+       "id": "d.1",
+       "en": "me",
+       "lv": "mi, meni"
+      },
+      {
+       "id": "d.2",
+       "en": "you",
+       "lv": "ti, tebi"
+      },
+      {
+       "id": "d.3",
+       "en": "him",
+       "lv": "njemu, mu"
+      },
+      {
+       "id": "d.4",
+       "en": "her",
+       "lv": "njoj, joj"
+      },
+      {
+       "id": "d.5",
+       "en": "it",
+       "lv": "tome; njemu, njoj (stvari, životinji)"
+      },
+      {
+       "id": "d.6",
+       "en": "us",
+       "lv": "nam, nama"
+      },
+      {
+       "id": "d.7",
+       "en": "you",
+       "lv": "vama, vam; Vama, Vam (učtivo)"
+      },
+      {
+       "id": "d.8",
+       "en": "them",
+       "lv": "njima, im"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "priev",
+   "title": "Iza prijedloga",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Iza prijedloga (*for*, *with*, *to*, *from* …) koriste se isti oblici: *me*, *him*, *her*, *us*, *them*."
+      },
+      {
+       "id": "p.1",
+       "en": "for me",
+       "lv": "mi, meni"
+      },
+      {
+       "id": "p.2",
+       "en": "for you",
+       "lv": "za tebe, za vas, za Vas"
+      },
+      {
+       "id": "p.3",
+       "en": "for him, for her",
+       "lv": "mu, joj (njemu, njoj)"
+      },
+      {
+       "id": "p.4",
+       "en": "for us",
+       "lv": "nam, nama"
+      },
+      {
+       "id": "p.5",
+       "en": "for them",
+       "lv": "im, njima"
+      },
+      {
+       "id": "p.6",
+       "en": "with me, with you",
+       "lv": "sa mnom, s tobom (17. lekcija)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "mans",
+   "title": "Čiji? — pripadanje",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "m.0",
+       "lv": "Ove riječi stoje ispred imenice i ne mijenjaju se: *my book* — moja knjiga, *my books* — moje knjige. Član se tada ne koristi."
+      },
+      {
+       "id": "m.1",
+       "en": "my",
+       "lv": "moj, moja",
+       "ipa": "maj"
+      },
+      {
+       "id": "m.2",
+       "en": "your",
+       "lv": "tvoj, tvoja; vaš, vaša; Vaš, Vaša",
+       "ipa": "jo:"
+      },
+      {
+       "id": "m.3",
+       "en": "his",
+       "lv": "njegov, njegova (od muškarca)",
+       "ipa": "hiz"
+      },
+      {
+       "id": "m.4",
+       "en": "her",
+       "lv": "njen, njena (od žene)",
+       "ipa": "he:"
+      },
+      {
+       "id": "m.5",
+       "en": "its",
+       "lv": "njegov, njen (od stvari, životinje)",
+       "ipa": "its"
+      },
+      {
+       "id": "m.6",
+       "en": "our",
+       "lv": "naš, naša",
+       "ipa": "aua"
+      },
+      {
+       "id": "m.7",
+       "en": "their",
+       "lv": "njihov, njihova",
+       "ipa": "dhea"
+      },
+      {
+       "id": "m.8",
+       "lv": "*her* ima tri značenja: nju (je), njoj (joj) i njen. *I see her.* — Vidim je. *I am helping her.* — Pomažem joj. *her book* — njena knjiga"
+      },
+      {
+       "id": "m.9",
+       "lv": "Ne miješaj: *its* — njegov, njen (od stvari); *it's* = *it is* — to je."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izvele",
+   "title": "Kako odabrati oblik?",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.1",
+       "en": "I, he, she, we, they",
+       "lv": "ko vrši radnju? — subjekat, ispred glagola"
+      },
+      {
+       "id": "k.2",
+       "en": "me, him, her, us, them",
+       "lv": "koga? šta? kome? — objekat, iza glagola ili prijedloga"
+      },
+      {
+       "id": "k.3",
+       "en": "my, his, her, our, their",
+       "lv": "čiji? — pripadanje, ispred imenice"
+      },
+      {
+       "id": "k.4",
+       "lv": "Subjekat se u engleskom ne smije izostaviti (osim u zapovijedi: *Come!*): *I am singing.* — Pjevam."
+      },
+      {
+       "id": "k.5",
+       "lv": "Objekat stoji iza glagola, a ne ispred njega: *I see you.* — Vidim te."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "piemeri",
+   "title": "Primjeri",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e.1",
+       "en": "I see you.",
+       "lv": "Vidim te."
+      },
+      {
+       "id": "e.2",
+       "en": "I see him.",
+       "lv": "Vidim ga (muškarca)."
+      },
+      {
+       "id": "e.3",
+       "en": "I see her.",
+       "lv": "Vidim je (ženu)."
+      },
+      {
+       "id": "e.4",
+       "en": "I am helping you.",
+       "lv": "Pomažem ti."
+      },
+      {
+       "id": "e.5",
+       "en": "I am giving him a book.",
+       "lv": "Dajem mu knjigu."
+      },
+      {
+       "id": "e.6",
+       "en": "We thank you.",
+       "lv": "Zahvaljujemo vam se."
+      },
+      {
+       "id": "e.7",
+       "en": "I like soup.",
+       "lv": "Supa mi je ukusna."
+      },
+      {
+       "id": "e.9",
+       "en": "We like you.",
+       "lv": "Sviđate nam se."
+      },
+      {
+       "id": "e.8",
+       "lv": "Pazi kod *like*: u bosanskom se kaže „sviđa mi se“, a u engleskom je subjekat *I*, a ne *me*."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
