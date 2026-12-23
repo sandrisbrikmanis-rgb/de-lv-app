@@ -1,0 +1,663 @@
+{
+ "id": "pagePronunciation",
+ "title": "Framburður: sérhljóðar og áhersla",
+ "subtitle": "Stuttir og langir sérhljóðar; tvíhljóð; áherslulausi sérhljóðinn; áhersla",
+ "intro": "Í ensku má bera sama stafinn fram á ólíka vegu. Lærðu því hvert orð með framburði og áhersluatkvæði.",
+ "sections": [
+  {
+   "key": "isie",
+   "title": "Stuttir sérhljóðar",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.0",
+       "lv": "Framburðurinn í svigum er um það bil réttur og skrifaður með íslenskum stöfum. Áhersluatkvæðið er skrifað með hástöfum. Táknið ä er opið hljóð á milli a og e. Svona eru önnur tákn lesin: w er mjög stutt ú með kringdum vörum; z er raddað s; sh er líkt og sj í „sjór“ og zh er sama hljóð raddað; tsh er líkt og tj í „tjald“ og dzh líkt og dj í „djús“; þ, ð og h eru eins og í íslensku; f er alltaf borið fram eins og í „fara“, aldrei sem v; b, d og g eru rödduð. Á undan ng eru a, e og i borin fram óbreytt, ekki sem á, ei og í."
+      },
+      {
+       "id": "v.1",
+       "en": "man",
+       "lv": "karlmaðurinn",
+       "ipa": "män"
+      },
+      {
+       "id": "v.2",
+       "en": "bed",
+       "lv": "rúm",
+       "ipa": "bed"
+      },
+      {
+       "id": "v.3",
+       "en": "sit",
+       "lv": "sitja",
+       "ipa": "sit"
+      },
+      {
+       "id": "v.4",
+       "en": "not",
+       "lv": "ekki",
+       "ipa": "not"
+      },
+      {
+       "id": "v.5",
+       "en": "clock",
+       "lv": "klukka",
+       "ipa": "klok"
+      },
+      {
+       "id": "v.6",
+       "en": "but",
+       "lv": "en",
+       "ipa": "bat"
+      },
+      {
+       "id": "v.7",
+       "en": "book",
+       "lv": "bókin",
+       "ipa": "búk"
+      },
+      {
+       "id": "v.8",
+       "lv": "Í Bretlandi er stutt, opið o í orðunum *not* og *clock*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "garie",
+   "title": "Langir sérhljóðar",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "g.0",
+       "lv": "Langa sérhljóða táknum við með tvípunkti: a:, ö:, o:, ú:. Langt í er skrifað án tvípunkts: í."
+      },
+      {
+       "id": "g.1",
+       "en": "see",
+       "lv": "sjá",
+       "ipa": "sí"
+      },
+      {
+       "id": "g.2",
+       "en": "blue",
+       "lv": "blár",
+       "ipa": "blú:"
+      },
+      {
+       "id": "g.3",
+       "en": "car",
+       "lv": "bíllinn",
+       "ipa": "ka:"
+      },
+      {
+       "id": "g.4",
+       "en": "door",
+       "lv": "hurðin",
+       "ipa": "do:"
+      },
+      {
+       "id": "g.5",
+       "en": "girl",
+       "lv": "stúlkan",
+       "ipa": "gö:l"
+      },
+      {
+       "id": "g.6",
+       "en": "word",
+       "lv": "orð",
+       "ipa": "wö:d"
+      },
+      {
+       "id": "g.7",
+       "lv": "Í Bretlandi er r ekki borið fram í þessum orðum, það lengir aðeins sérhljóðann. Hljóðið ö: í orðunum *girl* og *word* er ekki alveg eins og íslenskt ö: tungan er í miðjum munninum og varirnar eru ekki kringdar."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pari",
+   "title": "Hljóðið breytir merkingunni",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Aðeins sérhljóðinn greinir þessi orð að. Berðu þau því vandlega fram."
+      },
+      {
+       "id": "p.1",
+       "en": "ship — sheep",
+       "lv": "skip — kind",
+       "ipa": "ship — shíp"
+      },
+      {
+       "id": "p.2",
+       "en": "live — leave",
+       "lv": "búa, lifa — fara burt",
+       "ipa": "liv — lív"
+      },
+      {
+       "id": "p.3",
+       "en": "full — fool",
+       "lv": "fullur — flón",
+       "ipa": "fúl — fú:l"
+      },
+      {
+       "id": "p.4",
+       "en": "man — men",
+       "lv": "karlmaðurinn — karlmennirnir",
+       "ipa": "män — men"
+      },
+      {
+       "id": "p.5",
+       "en": "cat — cut",
+       "lv": "köttur — skera",
+       "ipa": "kät — kat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "divskani",
+   "title": "Tvíhljóð",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "w.1",
+       "en": "say",
+       "lv": "segja",
+       "ipa": "sei"
+      },
+      {
+       "id": "w.2",
+       "en": "name",
+       "lv": "orð",
+       "ipa": "neim"
+      },
+      {
+       "id": "w.3",
+       "en": "my",
+       "lv": "minn",
+       "ipa": "mæ"
+      },
+      {
+       "id": "w.4",
+       "en": "go",
+       "lv": "fara, ganga",
+       "ipa": "gó"
+      },
+      {
+       "id": "w.5",
+       "en": "now",
+       "lv": "núna",
+       "ipa": "ná"
+      },
+      {
+       "id": "w.6",
+       "en": "boy",
+       "lv": "drengurinn",
+       "ipa": "boj"
+      },
+      {
+       "id": "w.7",
+       "en": "here",
+       "lv": "hér",
+       "ipa": "hía"
+      },
+      {
+       "id": "w.8",
+       "en": "chair",
+       "lv": "stóllinn",
+       "ipa": "tshea"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "neuzsverts",
+   "title": "Áherslulausi sérhljóðinn",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "x.0",
+       "lv": "Í áherslulausu atkvæði er sérhljóðinn oft mjög stuttur og óskýr, hver sem stafurinn er. Í svigum skrifum við hann sem e eða a."
+      },
+      {
+       "id": "x.1",
+       "en": "about",
+       "lv": "um; um það bil",
+       "ipa": "eBÁT"
+      },
+      {
+       "id": "x.2",
+       "en": "teacher",
+       "lv": "kennarinn, kennslukonan",
+       "ipa": "TÍtsha"
+      },
+      {
+       "id": "x.3",
+       "en": "banana",
+       "lv": "banani",
+       "ipa": "beNA:na"
+      },
+      {
+       "id": "x.4",
+       "en": "lemon",
+       "lv": "sítróna",
+       "ipa": "LEmen"
+      },
+      {
+       "id": "x.5",
+       "en": "a cup of tea",
+       "lv": "bolli af tei",
+       "ipa": "e kap ev tí"
+      },
+      {
+       "id": "x.6",
+       "lv": "Smáorðin *a*, *the*, *of*, *to*, *and* eru líka yfirleitt borin fram stutt og veikt í setningu."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "e",
+   "title": "Hljóðlaust e í lok orðs",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e.0",
+       "lv": "Stafurinn e í lok orðs er yfirleitt ekki borinn fram. Sérhljóðinn á undan hljómar oft eins og hann heitir í enska stafrófinu."
+      },
+      {
+       "id": "e.1",
+       "en": "hat — hate",
+       "lv": "hattur — hata",
+       "ipa": "hät — heit"
+      },
+      {
+       "id": "e.2",
+       "en": "win — wine",
+       "lv": "vinna, sigra — vín",
+       "ipa": "win — wæn"
+      },
+      {
+       "id": "e.3",
+       "en": "not — note",
+       "lv": "ekki — minnismiði",
+       "ipa": "not — nót"
+      },
+      {
+       "id": "e.4",
+       "en": "cut — cute",
+       "lv": "skera — sætur, krúttlegur",
+       "ipa": "kat — kjú:t"
+      },
+      {
+       "id": "e.5",
+       "lv": "Til eru undantekningar: *come* (kam), *have* (häv), *give* (giv), *love* (lav)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "burti",
+   "title": "Algengustu stafasamböndin",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "b.1",
+       "en": "tree, read",
+       "lv": "tré, lesa — ee, ea",
+       "ipa": "trí, ríd"
+      },
+      {
+       "id": "b.2",
+       "en": "school, book",
+       "lv": "skóli, bók — oo er langt eða stutt",
+       "ipa": "skú:l, búk"
+      },
+      {
+       "id": "b.3",
+       "en": "rain, day",
+       "lv": "rigning, dagur — ai, ay",
+       "ipa": "rein, dei"
+      },
+      {
+       "id": "b.4",
+       "en": "night, light",
+       "lv": "nótt, ljós — igh",
+       "ipa": "næt, læt"
+      },
+      {
+       "id": "b.5",
+       "en": "house, brown",
+       "lv": "hús, brúnn — ou, ow",
+       "ipa": "hás, brán"
+      },
+      {
+       "id": "b.6",
+       "en": "snow, boat",
+       "lv": "snjór, bátur — ow, oa",
+       "ipa": "snó, bót"
+      },
+      {
+       "id": "b.7",
+       "en": "draw, autumn",
+       "lv": "teikna, haust — aw, au",
+       "ipa": "dro:, O:tem"
+      },
+      {
+       "id": "b.8",
+       "en": "bird, nurse",
+       "lv": "fugl, hjúkrunarfræðingur — ir, ur",
+       "ipa": "bö:d, nö:s"
+      },
+      {
+       "id": "b.9",
+       "lv": "Hér eru líka undantekningar: *bread* (bred) — brauð, *friend* (frend) — vinur."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "a",
+   "title": "Stafurinn a í orðunum *ask*, *bath*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.0",
+       "lv": "Í nokkrum algengum orðum er sagt langt a (a:) í Bretlandi en opið ä í Bandaríkjunum."
+      },
+      {
+       "id": "a.1",
+       "en": "ask",
+       "lv": "spyrja",
+       "ipa": "a:sk"
+      },
+      {
+       "id": "a.2",
+       "en": "bath",
+       "lv": "bað, baðkar",
+       "ipa": "ba:þ"
+      },
+      {
+       "id": "a.3",
+       "en": "class",
+       "lv": "bekkur (í skóla)",
+       "ipa": "kla:s"
+      },
+      {
+       "id": "a.4",
+       "en": "dance",
+       "lv": "dansa",
+       "ipa": "da:ns"
+      },
+      {
+       "id": "a.5",
+       "en": "half",
+       "lv": "helmingur",
+       "ipa": "ha:f"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "uzsvars",
+   "title": "Hvar er áherslan?",
+   "groups": [
+    {
+     "title": "1. Nafnorð og lýsingarorð með tveimur atkvæðum",
+     "items": [
+      {
+       "id": "u1.0",
+       "lv": "Áherslan er yfirleitt á fyrsta atkvæði, eins og í íslensku."
+      },
+      {
+       "id": "u1.1",
+       "en": "table",
+       "lv": "borðið",
+       "ipa": "TEIbl"
+      },
+      {
+       "id": "u1.2",
+       "en": "garden",
+       "lv": "garðurinn",
+       "ipa": "GA:den"
+      },
+      {
+       "id": "u1.3",
+       "en": "happy",
+       "lv": "hamingjusamur",
+       "ipa": "HÄpi"
+      }
+     ]
+    },
+    {
+     "title": "2. Sagnir með tveimur atkvæðum",
+     "items": [
+      {
+       "id": "u2.0",
+       "lv": "Áherslan er oft á öðru atkvæði en ekki alltaf: í *answer* og *listen* er hún á því fyrsta."
+      },
+      {
+       "id": "u2.1",
+       "en": "begin",
+       "lv": "byrja",
+       "ipa": "biGIN"
+      },
+      {
+       "id": "u2.2",
+       "en": "forget",
+       "lv": "gleyma",
+       "ipa": "feGET"
+      },
+      {
+       "id": "u2.3",
+       "en": "repeat",
+       "lv": "endurtaka",
+       "ipa": "riPÍT"
+      }
+     ]
+    },
+    {
+     "title": "3. Orð með -tion og -ic",
+     "items": [
+      {
+       "id": "u3.0",
+       "lv": "Áherslan er næstum alltaf rétt á undan þessari endingu."
+      },
+      {
+       "id": "u3.1",
+       "en": "station",
+       "lv": "stöð",
+       "ipa": "STEIshn"
+      },
+      {
+       "id": "u3.2",
+       "en": "information",
+       "lv": "upplýsingar",
+       "ipa": "infeMEIshn"
+      },
+      {
+       "id": "u3.3",
+       "en": "music",
+       "lv": "tónlist",
+       "ipa": "MJÚ:zik"
+      }
+     ]
+    },
+    {
+     "title": "4. Samsett orð",
+     "items": [
+      {
+       "id": "u4.0",
+       "lv": "Í nafnorðum sem eru sett saman úr tveimur orðum er áherslan yfirleitt á fyrri hlutanum."
+      },
+      {
+       "id": "u4.1",
+       "en": "bedroom",
+       "lv": "svefnherbergi",
+       "ipa": "BEDrú:m"
+      },
+      {
+       "id": "u4.2",
+       "en": "homework",
+       "lv": "heimavinna",
+       "ipa": "HÓMwö:k"
+      }
+     ]
+    },
+    {
+     "title": "5. Áherslan breytir merkingunni",
+     "items": [
+      {
+       "id": "u5.1",
+       "en": "a present — to present",
+       "lv": "gjöf — kynna, afhenda",
+       "ipa": "e PREznt — tú priZENT"
+      },
+      {
+       "id": "u5.2",
+       "en": "a record — to record",
+       "lv": "met; upptaka — taka upp",
+       "ipa": "e REko:d — tú riKO:D"
+      },
+      {
+       "id": "u5.3",
+       "en": "thirteen — thirty",
+       "lv": "þrettán — þrjátíu",
+       "ipa": "þö:TÍN — ÞÖ:ti"
+      },
+      {
+       "id": "u5.4",
+       "lv": "Í ensku eru áherslumerki ekki skrifuð og reglurnar hafa undantekningar. Lærðu áhersluna um leið og orðið."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gbusa",
+   "title": "Í Bretlandi og Bandaríkjunum",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "z.0",
+       "lv": "Helsti munur á breskum og bandarískum framburði. Báðir eru réttir en veldu annan þeirra."
+      },
+      {
+       "id": "z.1",
+       "en": "door",
+       "lv": "hurð: í Bretlandi (do:), í Bandaríkjunum (do:r)"
+      },
+      {
+       "id": "z.2",
+       "en": "not",
+       "lv": "ekki: í Bretlandi (not), í Bandaríkjunum (na:t)"
+      },
+      {
+       "id": "z.3",
+       "en": "ask",
+       "lv": "spyrja: í Bretlandi (a:sk), í Bandaríkjunum (äsk)"
+      },
+      {
+       "id": "z.4",
+       "en": "new",
+       "lv": "nýr: í Bretlandi (njú:), í Bandaríkjunum (nú:)"
+      },
+      {
+       "id": "z.5",
+       "en": "water",
+       "lv": "vatn: í Bretlandi (WO:ta), í Bandaríkjunum (WO:der)"
+      },
+      {
+       "id": "z.6",
+       "en": "tomato",
+       "lv": "tómatur: í Bretlandi (teMA:tó), í Bandaríkjunum (teMEIdó)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "lekcijas",
+   "title": "Framburðarreglur úr 1. og 2. kennslustund",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "l.1",
+       "lv": "*come* (kam): stafurinn o hljómar hér eins og stutt a, síðasta e er ekki borið fram."
+      },
+      {
+       "id": "l.2",
+       "lv": "*go* (gó), en *do* (dú:): einn stafur, tvö hljóð."
+      },
+      {
+       "id": "l.3",
+       "lv": "*goes* (góz), en *does* (daz)."
+      },
+      {
+       "id": "l.4",
+       "lv": "*work* (wö:k): or á eftir w hljómar oft eins og langt ö (ö:)."
+      },
+      {
+       "id": "l.5",
+       "lv": "*ask* (a:sk) og *answer* (A:Nsa): langt a (a:). Stafurinn w í orðinu *answer* er ekki borinn fram."
+      },
+      {
+       "id": "l.6",
+       "lv": "*draw* (dro:): aw hljómar eins og langt o (o:)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kopsavilkums",
+   "title": "Samantekt",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s.1",
+       "lv": "Lengd og hljómur sérhljóðans breyta merkingunni: *ship* — *sheep*, *man* — *men*."
+      },
+      {
+       "id": "s.2",
+       "lv": "Áherslulaus sérhljóði er borinn fram stutt og óskýrt: *about*, *teacher*."
+      },
+      {
+       "id": "s.3",
+       "lv": "Hljóðlaust e í lokin breytir sérhljóðanum á undan: *hat* — *hate*."
+      },
+      {
+       "id": "s.4",
+       "lv": "Í nafnorðum er áherslan oftast fremst, í sögnum oft á öðru atkvæði."
+      },
+      {
+       "id": "s.5",
+       "lv": "Í Bretlandi er r á eftir sérhljóða ekki borið fram nema annar sérhljóði komi á eftir: *car* (ka:), *door* (do:)."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

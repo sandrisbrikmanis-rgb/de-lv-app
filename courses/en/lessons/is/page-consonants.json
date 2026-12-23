@@ -1,0 +1,824 @@
+{
+ "id": "pageConsonants",
+ "title": "Samhljóðar og stafasambönd",
+ "subtitle": "th, w, r, h, c, g, j, ch, sh, ph, gh, ng, s, t, x, qu",
+ "intro": "Sumir enskir samhljóðar og stafasambönd hljóma öðruvísi en Íslendingur býst við og sumir stafir eru alls ekki bornir fram. Hér eru mikilvægustu dæmin fyrir byrjendur.",
+ "sections": [
+  {
+   "key": "th",
+   "title": "th",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "th.0",
+       "lv": "Leggðu tungubroddinn að efri framtönnunum og blástu. Óraddaða hljóðið skrifum við þ, eins og í „þak“, raddaða hljóðið — ð, eins og í „maður“. Segðu ekki s, z, t eða d!"
+      },
+      {
+       "id": "th.1",
+       "en": "thin",
+       "lv": "þunnur, mjór",
+       "ipa": "þin"
+      },
+      {
+       "id": "th.2",
+       "en": "three",
+       "lv": "þrír, þrjár, þrjú",
+       "ipa": "þrí"
+      },
+      {
+       "id": "th.3",
+       "en": "mouth",
+       "lv": "munnur",
+       "ipa": "máþ"
+      },
+      {
+       "id": "th.4",
+       "en": "this",
+       "lv": "þessi, þetta",
+       "ipa": "ðis"
+      },
+      {
+       "id": "th.5",
+       "en": "they",
+       "lv": "þeir, þær, þau",
+       "ipa": "ðei"
+      },
+      {
+       "id": "th.6",
+       "en": "mother",
+       "lv": "móðirin",
+       "ipa": "MAða"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "w",
+   "title": "w og v",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "w.0",
+       "lv": "w er mjög stutt ú með kringdum vörum. v hljómar eins og íslenskt v. Þetta breytir merkingunni."
+      },
+      {
+       "id": "w.1",
+       "en": "we",
+       "lv": "við",
+       "ipa": "wí"
+      },
+      {
+       "id": "w.2",
+       "en": "window",
+       "lv": "glugginn",
+       "ipa": "WINdó"
+      },
+      {
+       "id": "w.3",
+       "en": "what?",
+       "lv": "hvað?",
+       "ipa": "wot"
+      },
+      {
+       "id": "w.4",
+       "en": "very",
+       "lv": "mjög",
+       "ipa": "VEri"
+      },
+      {
+       "id": "w.5",
+       "en": "wine — vine",
+       "lv": "vín — vínviður",
+       "ipa": "wæn — væn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "r",
+   "title": "r",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "r.0",
+       "lv": "Tungubroddurinn nálgast tannholdið en snertir það ekki og titrar ekki, ólíkt íslensku r. Í Bretlandi er r aðeins borið fram á undan sérhljóða."
+      },
+      {
+       "id": "r.1",
+       "en": "red",
+       "lv": "rauður",
+       "ipa": "red"
+      },
+      {
+       "id": "r.2",
+       "en": "room",
+       "lv": "herbergið",
+       "ipa": "rú:m"
+      },
+      {
+       "id": "r.3",
+       "en": "car",
+       "lv": "bíllinn",
+       "ipa": "ka:"
+      },
+      {
+       "id": "r.4",
+       "en": "door",
+       "lv": "hurðin",
+       "ipa": "do:"
+      },
+      {
+       "id": "r.5",
+       "en": "work",
+       "lv": "vinna",
+       "ipa": "wö:k"
+      },
+      {
+       "id": "r.6",
+       "en": "sister",
+       "lv": "systirin",
+       "ipa": "SISta"
+      },
+      {
+       "id": "r.7",
+       "en": "far — far away",
+       "lv": "langt — langt í burtu",
+       "ipa": "fa: — fa:r eWEI"
+      },
+      {
+       "id": "r.8",
+       "lv": "Ef næsta orð hefst á sérhljóða heyrist r aftur: *far away*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "h",
+   "title": "h",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "h.0",
+       "lv": "h er léttur blástur eins og í íslensku. Í sumum orðum er það ekki borið fram."
+      },
+      {
+       "id": "h.1",
+       "en": "house",
+       "lv": "húsið",
+       "ipa": "hás"
+      },
+      {
+       "id": "h.2",
+       "en": "help",
+       "lv": "hjálpa",
+       "ipa": "help"
+      },
+      {
+       "id": "h.3",
+       "en": "herb",
+       "lv": "kryddjurt",
+       "ipa": "hö:b"
+      },
+      {
+       "id": "h.4",
+       "en": "hour",
+       "lv": "klukkustund",
+       "ipa": "áa"
+      },
+      {
+       "id": "h.5",
+       "en": "honest",
+       "lv": "heiðarlegur",
+       "ipa": "Onist"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "c",
+   "title": "c",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "c.0",
+       "lv": "Á undan e, i og y hljómar c yfirleitt eins og s, annars yfirleitt eins og k (um ch er fjallað sérstaklega)."
+      },
+      {
+       "id": "c.1",
+       "en": "city",
+       "lv": "borgin",
+       "ipa": "SIti"
+      },
+      {
+       "id": "c.2",
+       "en": "pencil",
+       "lv": "blýanturinn",
+       "ipa": "PENsl"
+      },
+      {
+       "id": "c.3",
+       "en": "cat",
+       "lv": "köttur",
+       "ipa": "kät"
+      },
+      {
+       "id": "c.4",
+       "en": "cup",
+       "lv": "bolli",
+       "ipa": "kap"
+      },
+      {
+       "id": "c.5",
+       "en": "clean",
+       "lv": "hreinn",
+       "ipa": "klín"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "g",
+   "title": "g, j, dge og y",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "g.0",
+       "lv": "g hljómar yfirleitt líkt og íslenskt g í „gata“ en er raddað. Á undan e, i og y hljómar það oft eins og dzh. j og dge hljóma alltaf eins og dzh, en y í upphafi orðs — eins og íslenskt j."
+      },
+      {
+       "id": "g.1",
+       "en": "garden",
+       "lv": "garðurinn",
+       "ipa": "GA:den"
+      },
+      {
+       "id": "g.2",
+       "en": "page",
+       "lv": "blaðsíða",
+       "ipa": "peidzh"
+      },
+      {
+       "id": "g.3",
+       "en": "orange",
+       "lv": "appelsína",
+       "ipa": "Orindzh"
+      },
+      {
+       "id": "g.4",
+       "en": "job",
+       "lv": "starf, vinna",
+       "ipa": "dzhob"
+      },
+      {
+       "id": "g.5",
+       "en": "bridge",
+       "lv": "brúin",
+       "ipa": "bridzh"
+      },
+      {
+       "id": "g.6",
+       "en": "yes",
+       "lv": "já",
+       "ipa": "jes"
+      },
+      {
+       "id": "g.7",
+       "en": "young",
+       "lv": "ungur",
+       "ipa": "jang"
+      },
+      {
+       "id": "g.8",
+       "lv": "Undantekningar þar sem g á undan e og i hljómar eins og g: *get* (get), *give* (giv), *girl* (gö:l)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ch",
+   "title": "ch, tch og sh",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "ch.0",
+       "lv": "ch og tch hljóma yfirleitt eins og tsh (líkt og tj í „tjald“), sh hljómar líkt og sj í „sjór“. Í sumum orðum hljómar ch eins og k eða sh."
+      },
+      {
+       "id": "ch.1",
+       "en": "child",
+       "lv": "barnið",
+       "ipa": "tshæld"
+      },
+      {
+       "id": "ch.2",
+       "en": "lunch",
+       "lv": "hádegismatur",
+       "ipa": "lantsh"
+      },
+      {
+       "id": "ch.3",
+       "en": "watch",
+       "lv": "horfa á; armbandsúr",
+       "ipa": "wotsh"
+      },
+      {
+       "id": "ch.4",
+       "en": "shoe",
+       "lv": "skór",
+       "ipa": "shú:"
+      },
+      {
+       "id": "ch.5",
+       "en": "fish",
+       "lv": "fiskur",
+       "ipa": "fish"
+      },
+      {
+       "id": "ch.6",
+       "en": "school",
+       "lv": "skóli",
+       "ipa": "skú:l"
+      },
+      {
+       "id": "ch.7",
+       "en": "machine",
+       "lv": "vél, tæki",
+       "ipa": "meSHÍN"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ph",
+   "title": "ph og gh",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "ph.0",
+       "lv": "ph hljómar eins og f. gh er yfirleitt ekki borið fram en í lok sumra orða hljómar það eins og f."
+      },
+      {
+       "id": "ph.1",
+       "en": "phone",
+       "lv": "sími",
+       "ipa": "fón"
+      },
+      {
+       "id": "ph.2",
+       "en": "photo",
+       "lv": "ljósmynd",
+       "ipa": "FÓtó"
+      },
+      {
+       "id": "ph.3",
+       "en": "night",
+       "lv": "nótt",
+       "ipa": "næt"
+      },
+      {
+       "id": "ph.4",
+       "en": "daughter",
+       "lv": "dóttir",
+       "ipa": "DO:ta"
+      },
+      {
+       "id": "ph.5",
+       "en": "enough",
+       "lv": "nóg",
+       "ipa": "iNAF"
+      },
+      {
+       "id": "ph.6",
+       "en": "laugh",
+       "lv": "hlæja",
+       "ipa": "la:f"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "klusie",
+   "title": "Stafir sem eru ekki bornir fram",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.1",
+       "en": "knife",
+       "lv": "hnífur — k á undan n",
+       "ipa": "næf"
+      },
+      {
+       "id": "k.2",
+       "en": "know",
+       "lv": "vita — k á undan n",
+       "ipa": "nó"
+      },
+      {
+       "id": "k.3",
+       "en": "write",
+       "lv": "skrifa — w á undan r",
+       "ipa": "ræt"
+      },
+      {
+       "id": "k.4",
+       "en": "who?",
+       "lv": "hver? — w",
+       "ipa": "hú:"
+      },
+      {
+       "id": "k.5",
+       "en": "climb",
+       "lv": "klifra — b á eftir m",
+       "ipa": "klæm"
+      },
+      {
+       "id": "k.6",
+       "en": "listen",
+       "lv": "hlusta — t",
+       "ipa": "LIsen"
+      },
+      {
+       "id": "k.7",
+       "en": "talk",
+       "lv": "tala — l",
+       "ipa": "to:k"
+      },
+      {
+       "id": "k.8",
+       "en": "answer",
+       "lv": "svara; svar — w",
+       "ipa": "A:Nsa"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ng",
+   "title": "ng",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "ng.0",
+       "lv": "ng í lok orðs er eitt hljóð gegnum nefið og ekkert g eða k heyrist á eftir. Inni í sumum orðum er g þó borið fram."
+      },
+      {
+       "id": "ng.1",
+       "en": "sing",
+       "lv": "syngja",
+       "ipa": "sing"
+      },
+      {
+       "id": "ng.2",
+       "en": "long",
+       "lv": "langur",
+       "ipa": "long"
+      },
+      {
+       "id": "ng.3",
+       "en": "singing",
+       "lv": "syngjandi; söngur",
+       "ipa": "SINGing"
+      },
+      {
+       "id": "ng.4",
+       "en": "finger",
+       "lv": "fingurinn",
+       "ipa": "FINGga"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "s",
+   "title": "s og endingin -s",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s1.0",
+       "lv": "Í upphafi orðs hljómar s yfirleitt eins og íslenskt s. Á milli sérhljóða og í lok orðs hljómar það oft eins og z (raddað s), í sumum orðum — eins og sh eða zh (raddað sh)."
+      },
+      {
+       "id": "s1.1",
+       "en": "sister",
+       "lv": "systirin",
+       "ipa": "SISta"
+      },
+      {
+       "id": "s1.2",
+       "en": "rose",
+       "lv": "rós",
+       "ipa": "róz"
+      },
+      {
+       "id": "s1.3",
+       "en": "sugar",
+       "lv": "sykur",
+       "ipa": "SHÚga"
+      },
+      {
+       "id": "s1.4",
+       "en": "television",
+       "lv": "sjónvarp",
+       "ipa": "TElivizhn"
+      }
+     ]
+    },
+    {
+     "title": "Endingin -s",
+     "items": [
+      {
+       "id": "s2.0",
+       "lv": "Endingin -s hljómar eins og s á eftir p, t, k, f og þ, en annars eins og z. Á eftir hljóðunum s, z, sh, tsh, zh, dzh er hún borin fram sem sérstakt atkvæði (iz)."
+      },
+      {
+       "id": "s2.1",
+       "en": "books",
+       "lv": "bækur",
+       "ipa": "búks"
+      },
+      {
+       "id": "s2.2",
+       "en": "she works",
+       "lv": "hún vinnur",
+       "ipa": "shí wö:ks"
+      },
+      {
+       "id": "s2.3",
+       "en": "beds",
+       "lv": "rúm (fleiri en eitt)",
+       "ipa": "bedz"
+      },
+      {
+       "id": "s2.4",
+       "en": "he plays",
+       "lv": "hann leikur sér",
+       "ipa": "hí pleiz"
+      },
+      {
+       "id": "s2.5",
+       "en": "houses",
+       "lv": "hús (fleiri en eitt)",
+       "ipa": "HÁziz"
+      },
+      {
+       "id": "s2.6",
+       "en": "she watches",
+       "lv": "hún horfir á",
+       "ipa": "shí WOtshiz"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "t",
+   "title": "p, t, k",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.0",
+       "lv": "Í upphafi áhersluatkvæðis eru p, t og k borin fram með dálitlum blæstri, eins og í íslensku. Á eftir s er enginn blástur: *speak*."
+      },
+      {
+       "id": "t.1",
+       "en": "pen",
+       "lv": "penninn",
+       "ipa": "pen"
+      },
+      {
+       "id": "t.2",
+       "en": "tea",
+       "lv": "te",
+       "ipa": "tí"
+      },
+      {
+       "id": "t.3",
+       "en": "key",
+       "lv": "lykillinn",
+       "ipa": "kí"
+      },
+      {
+       "id": "t.4",
+       "en": "speak",
+       "lv": "tala",
+       "ipa": "spík"
+      }
+     ]
+    },
+    {
+     "title": "t inni í orði",
+     "items": [
+      {
+       "id": "t2.0",
+       "lv": "Í Bretlandi er t á milli sérhljóða yfirleitt borið skýrt fram. Í Bandaríkjunum hljómar það hratt og mjúkt á undan áherslulausu atkvæði, næstum eins og d."
+      },
+      {
+       "id": "t2.1",
+       "en": "water",
+       "lv": "vatnið",
+       "ipa": "WO:ta"
+      },
+      {
+       "id": "t2.2",
+       "en": "letter",
+       "lv": "bréfið",
+       "ipa": "LEta"
+      },
+      {
+       "id": "t2.3",
+       "en": "better",
+       "lv": "betri; betur",
+       "ipa": "BEta"
+      },
+      {
+       "id": "t2.4",
+       "en": "little",
+       "lv": "lítill",
+       "ipa": "LItl"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ju",
+   "title": "new, student, Tuesday",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "j.0",
+       "lv": "Ef langt ú er skrifað með u, ue eða ew heyrist í Bretlandi yfirleitt j á eftir n, t og d. Í Bandaríkjunum er þetta j ekki sagt. Í orðunum *do*, *two* og *too* er hvergi j."
+      },
+      {
+       "id": "j.1",
+       "en": "new",
+       "lv": "ungur",
+       "ipa": "njú:"
+      },
+      {
+       "id": "j.2",
+       "en": "student",
+       "lv": "námsmaður, stúdent",
+       "ipa": "STJÚ:dnt"
+      },
+      {
+       "id": "j.3",
+       "en": "Tuesday",
+       "lv": "þriðjudagur",
+       "ipa": "TJÚ:Zdei"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "beigas",
+   "title": "Samhljóðar í lok orðs",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "b.0",
+       "lv": "Láttu b, d, g og v í lok orðs ekki verða að p, t, k og f, því að það breytir merkingunni. Sérhljóði á undan b, d, g og v er borinn fram lengri."
+      },
+      {
+       "id": "b.1",
+       "en": "bed — bet",
+       "lv": "rúm — veðja",
+       "ipa": "bed — bet"
+      },
+      {
+       "id": "b.2",
+       "en": "bag — back",
+       "lv": "poki, taska — bak",
+       "ipa": "bäg — bäk"
+      },
+      {
+       "id": "b.3",
+       "en": "leave — leaf",
+       "lv": "fara burt — laufblað",
+       "ipa": "lív — líf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "x",
+   "title": "x og qu",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "x.0",
+       "lv": "x hljómar yfirleitt eins og ks, en á undan áherslusérhljóða oft eins og gz. qu hljómar eins og kw."
+      },
+      {
+       "id": "x.1",
+       "en": "taxi",
+       "lv": "leigubíll",
+       "ipa": "TÄKsi"
+      },
+      {
+       "id": "x.2",
+       "en": "box",
+       "lv": "kassi",
+       "ipa": "boks"
+      },
+      {
+       "id": "x.3",
+       "en": "exam",
+       "lv": "próf",
+       "ipa": "igZÄM"
+      },
+      {
+       "id": "x.4",
+       "en": "quick",
+       "lv": "fljótur",
+       "ipa": "kwik"
+      },
+      {
+       "id": "x.5",
+       "en": "question",
+       "lv": "spurning",
+       "ipa": "KWEStshn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kopsavilkums",
+   "title": "Samantekt",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s.1",
+       "lv": "*th* → þ eða ð, tungubroddurinn við efri framtennurnar"
+      },
+      {
+       "id": "s.2",
+       "lv": "*w* → stutt ú með kringdum vörum"
+      },
+      {
+       "id": "s.3",
+       "lv": "*r* → í Bretlandi aðeins á undan sérhljóða, í Bandaríkjunum alltaf"
+      },
+      {
+       "id": "s.4",
+       "lv": "*ce*, *ci*, *cy* → s"
+      },
+      {
+       "id": "s.5",
+       "lv": "*j*, *dge* → dzh"
+      },
+      {
+       "id": "s.6",
+       "lv": "*ch*, *tch* → tsh; *sh* → sh"
+      },
+      {
+       "id": "s.7",
+       "lv": "*ph* → f; *gh* er yfirleitt ekki borið fram"
+      },
+      {
+       "id": "s.8",
+       "lv": "*kn* → n; *wr* → r"
+      },
+      {
+       "id": "s.9",
+       "lv": "*qu* → kw; *x* → ks eða gz"
+      },
+      {
+       "id": "s.10",
+       "lv": "endingin *-s* → s, z eða iz"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

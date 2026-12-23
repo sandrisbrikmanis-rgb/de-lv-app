@@ -1,0 +1,620 @@
+{
+ "id": "lesson9",
+ "title": "Kennslustund 9",
+ "subtitle": "Fleiri en einn hlutur, this / that, eintala og fleirtala",
+ "intro": "Níunda kennslustund: fleirtala nafnorða, ábendingarfornöfnin this, that, these og those, æfingar og þýðing.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Samtöl / setningar",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "There are several exercise books here.",
+       "lv": "Hér eru nokkrar stílabækur."
+      },
+      {
+       "id": "d.2",
+       "en": "There are several pencils over there.",
+       "lv": "Þar eru nokkrir blýantar."
+      },
+      {
+       "id": "d.3",
+       "en": "I take an exercise book.",
+       "lv": "Ég tek stílabók."
+      },
+      {
+       "id": "d.4",
+       "en": "I open the exercise book.",
+       "lv": "Ég opna stílabókina."
+      },
+      {
+       "id": "d.5",
+       "en": "I also take a pencil.",
+       "lv": "Ég tek líka blýant."
+      },
+      {
+       "id": "d.6",
+       "en": "I sharpen the pencil.",
+       "lv": "Ég ydda blýantinn."
+      },
+      {
+       "id": "d.7",
+       "en": "I sit down and write slowly.",
+       "lv": "Ég sest og skrifa hægt."
+      },
+      {
+       "id": "d.8",
+       "en": "I write fast.",
+       "lv": "Ég skrifa hratt."
+      },
+      {
+       "id": "d.9",
+       "en": "I am no longer writing.",
+       "lv": "Ég er ekki lengur að skrifa."
+      },
+      {
+       "id": "d.10",
+       "en": "I close the exercise book.",
+       "lv": "Ég loka stílabókinni."
+      },
+      {
+       "id": "d.11",
+       "en": "I put down the pencil.",
+       "lv": "Ég legg frá mér blýantinn."
+      },
+      {
+       "id": "d.12",
+       "en": "I am sitting calmly.",
+       "lv": "Ég sit rólega."
+      },
+      {
+       "id": "d.13",
+       "en": "This letter is long.",
+       "lv": "Þetta bréf er langt."
+      },
+      {
+       "id": "d.14",
+       "en": "This book is thick.",
+       "lv": "Þessi bók er þykk."
+      },
+      {
+       "id": "d.15",
+       "en": "This bowl is clean.",
+       "lv": "Þessi skál er hrein."
+      },
+      {
+       "id": "d.16",
+       "en": "These letters are long.",
+       "lv": "Þessi bréf eru löng."
+      },
+      {
+       "id": "d.17",
+       "en": "That letter is short.",
+       "lv": "Bréfið þarna er stutt."
+      },
+      {
+       "id": "d.18",
+       "en": "That book is thin.",
+       "lv": "Bókin þarna er þunn."
+      },
+      {
+       "id": "d.19",
+       "en": "That bowl is dirty.",
+       "lv": "Skálin þarna er óhrein."
+      },
+      {
+       "id": "d.20",
+       "en": "Those letters are short.",
+       "lv": "Bréfin þarna eru stutt."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Orð",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "several",
+       "lv": "nokkrir, nokkrar",
+       "ipa": "SEVrel"
+      },
+      {
+       "id": "v.2",
+       "en": "also",
+       "lv": "líka",
+       "ipa": "O:Lsó"
+      },
+      {
+       "id": "v.3",
+       "en": "slowly",
+       "lv": "hægt",
+       "ipa": "SLÓli"
+      },
+      {
+       "id": "v.4",
+       "en": "fast",
+       "lv": "hratt",
+       "ipa": "fa:st"
+      },
+      {
+       "id": "v.5",
+       "en": "more",
+       "lv": "meira",
+       "ipa": "mo:"
+      },
+      {
+       "id": "v.6",
+       "en": "no longer",
+       "lv": "ekki lengur",
+       "ipa": "nó LONGga"
+      },
+      {
+       "id": "v.7",
+       "en": "close",
+       "lv": "loka",
+       "ipa": "klóz"
+      },
+      {
+       "id": "v.8",
+       "en": "I close",
+       "lv": "ég loka",
+       "ipa": "æ klóz"
+      },
+      {
+       "id": "v.9",
+       "en": "calmly",
+       "lv": "rólega",
+       "ipa": "KA:Mli"
+      },
+      {
+       "id": "v.10",
+       "en": "this",
+       "lv": "þessi, þetta",
+       "ipa": "ðis"
+      },
+      {
+       "id": "v.11",
+       "en": "that",
+       "lv": "sá, sú, það (þarna)",
+       "ipa": "ðät"
+      },
+      {
+       "id": "v.11a",
+       "en": "these",
+       "lv": "þessir, þessar, þessi",
+       "ipa": "ðíz"
+      },
+      {
+       "id": "v.11b",
+       "en": "those",
+       "lv": "þeir, þær, þau (þarna)",
+       "ipa": "ðóz"
+      },
+      {
+       "id": "v.12",
+       "en": "the letter",
+       "lv": "bréfið",
+       "ipa": "ðe LEta"
+      },
+      {
+       "id": "v.13",
+       "en": "the letters",
+       "lv": "bréfin",
+       "ipa": "ðe LEtaz"
+      },
+      {
+       "id": "v.14",
+       "en": "long",
+       "lv": "langur",
+       "ipa": "long"
+      },
+      {
+       "id": "v.15",
+       "en": "short",
+       "lv": "stuttur",
+       "ipa": "sho:t"
+      },
+      {
+       "id": "v.16",
+       "en": "clean",
+       "lv": "hreinn",
+       "ipa": "klín"
+      },
+      {
+       "id": "v.17",
+       "en": "dirty",
+       "lv": "óhreinn",
+       "ipa": "DÖ:ti"
+      },
+      {
+       "id": "v.18",
+       "lv": "Stafurinn l í orðinu *calmly* (KA:Mli) er ekki borinn fram."
+      },
+      {
+       "id": "v.19",
+       "lv": "Stafurinn t í orðunum *letter* (LEta) og *dirty* (DÖ:ti) er borinn skýrt fram en r heyrist ekki."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Málfræði",
+   "groups": [
+    {
+     "title": "Ábendingarfornöfn",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "*this* (þessi, þetta) vísar til þess sem er nálægt, *that* (sá, sú, það) — til þess sem er fjær. Kyn skiptir ekki máli: *this* er bæði „þessi“ og „þetta“. Í fleirtölu kemur *these* í stað *this* og *those* í stað *that*."
+      },
+      {
+       "id": "g1.2",
+       "en": "this — these",
+       "lv": "þessi, þetta — þessir, þessar, þessi"
+      },
+      {
+       "id": "g1.3",
+       "en": "that — those",
+       "lv": "sá, sú, það — þeir, þær, þau"
+      },
+      {
+       "id": "g1.4",
+       "lv": "Taktu eftir lengd sérhljóðans: í *this* (ðis) er stutt i, í *these* (ðíz) — langt í."
+      }
+     ]
+    },
+    {
+     "title": "Eintala",
+     "id": "g-vsk",
+     "items": [
+      {
+       "id": "g2.1",
+       "en": "this pencil",
+       "lv": "þessi blýantur"
+      },
+      {
+       "id": "g2.2",
+       "en": "that rubber",
+       "lv": "strokleðrið þarna"
+      },
+      {
+       "id": "g2.3",
+       "en": "this exercise book",
+       "lv": "þessi stílabók"
+      },
+      {
+       "id": "g2.4",
+       "lv": "Á eftir sögn breytist myndin ekki: *I take this pencil.* — Ég tek þennan blýant."
+      }
+     ]
+    },
+    {
+     "title": "Fleirtala",
+     "id": "g-dsk",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "these pencils",
+       "lv": "þessir blýantar"
+      },
+      {
+       "id": "g3.2",
+       "en": "those rubbers",
+       "lv": "strokleðrin þarna"
+      },
+      {
+       "id": "g3.3",
+       "en": "these exercise books",
+       "lv": "þessar stílabækur"
+      },
+      {
+       "id": "g3.4",
+       "lv": "Í fleirtölu breytast bæði orðin og líka sögnin: *This letter is long.* — *These letters are long.*"
+      }
+     ]
+    },
+    {
+     "title": "Enginn greinir",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Ef *this*, *that*, *these*, *those*, *many*, *several*, *some* eða töluorð stendur á undan nafnorði er greinir yfirleitt ekki notaður. Á eftir *all* er oft *the* ef átt er við ákveðna hluti."
+      },
+      {
+       "id": "g4.2",
+       "en": "many exercise books, several children, some books",
+       "lv": "margar stílabækur, nokkur börn, nokkrar bækur"
+      },
+      {
+       "id": "g4.3",
+       "en": "this pupil, that girl, this window, those knives",
+       "lv": "þessi nemandi, stúlkan þarna, þessi gluggi, hnífarnir þarna"
+      },
+      {
+       "id": "g4.4",
+       "en": "all the pencils",
+       "lv": "allir blýantarnir"
+      }
+     ]
+    },
+    {
+     "title": "*close* — loka",
+     "id": "g-cerrar",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "I close",
+       "lv": "ég loka"
+      },
+      {
+       "id": "g5.2",
+       "en": "you close",
+       "lv": "þú lokar"
+      },
+      {
+       "id": "g5.3",
+       "en": "he / she closes",
+       "lv": "hann / hún lokar"
+      },
+      {
+       "id": "g5.4",
+       "en": "we close",
+       "lv": "við lokum"
+      },
+      {
+       "id": "g5.5",
+       "en": "you close",
+       "lv": "þið lokið"
+      },
+      {
+       "id": "g5.6",
+       "en": "they close",
+       "lv": "þeir / þær loka"
+      },
+      {
+       "id": "g5.7",
+       "lv": "Myndin *closes* er borin fram í tveimur atkvæðum: (KLÓziz)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Æfing",
+   "intro": "Breyttu setningunni: 1) hann, 2) við, 3) nafnorðið í fleirtölu.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "I take an exercise book. → He takes an exercise book. → We take an exercise book. → I take some exercise books.",
+       "lv": "ég → hann → við → nafnorðið í fleirtölu"
+      },
+      {
+       "id": "u.2",
+       "en": "I open the exercise book. → He opens the exercise book. → We open the exercise book. → I open the exercise books.",
+       "lv": "ég → hann → við → nafnorðið í fleirtölu"
+      },
+      {
+       "id": "u.3",
+       "en": "I also take a pencil. → He also takes a pencil. → We also take a pencil. → I also take some pencils.",
+       "lv": "ég → hann → við → nafnorðið í fleirtölu"
+      },
+      {
+       "id": "u.4",
+       "en": "I sharpen the pencil. → He sharpens the pencil. → We sharpen the pencil. → I sharpen the pencils.",
+       "lv": "ég → hann → við → nafnorðið í fleirtölu"
+      },
+      {
+       "id": "u.5",
+       "en": "I sit down and write slowly. → He sits down and writes slowly. → We sit down and write slowly.",
+       "lv": "ég → hann → við (ekkert nafnorð er í setningunni)"
+      },
+      {
+       "id": "u.6",
+       "en": "I write fast. → He writes fast. → We write fast.",
+       "lv": "ég → hann → við (ekkert nafnorð er í setningunni)"
+      },
+      {
+       "id": "u.7",
+       "en": "I close the exercise book. → He closes the exercise book. → We close the exercise book. → I close the exercise books.",
+       "lv": "ég → hann → við → nafnorðið í fleirtölu"
+      },
+      {
+       "id": "u.8",
+       "en": "I put down the pencil. → He puts down the pencil. → We put down the pencil. → I put down the pencils.",
+       "lv": "ég → hann → við → nafnorðið í fleirtölu"
+      },
+      {
+       "id": "u.9",
+       "en": "I am sitting calmly. → He is sitting calmly. → We are sitting calmly.",
+       "lv": "ég → hann → við (ekkert nafnorð er í setningunni)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Þýddu",
+   "intro": "Segðu á ensku. Svarið birtist síðan á spjaldinu.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Stúlkan sest og skrifar bréf.",
+       "en": "The girl sits down and writes a letter.",
+       "also": [
+        "The girl is sitting down and writing a letter."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Er bréfið stutt?",
+       "en": "Is the letter short?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Nei, bréfið er ekki stutt, það er langt.",
+       "en": "No, the letter is not short; it is long.",
+       "also": [
+        "No, the letter isn't short; it's long."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Hvað eruð þið að gera?",
+       "en": "What are you doing?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Við sitjum og lesum.",
+       "en": "We are sitting and reading.",
+       "also": [
+        "We're sitting and reading."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Paul, sestu og lestu!",
+       "en": "Paul, sit down and read!"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Herra kennari, setjist þér og lesið!",
+       "en": "Sir, sit down and read!"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Hvernig skrifa börnin?",
+       "en": "How do the children write?",
+       "also": [
+        "How are the children writing?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Skrifa þau hratt eða hægt?",
+       "en": "Do they write fast or slowly?",
+       "also": [
+        "Do they write quickly or slowly?",
+        "Are they writing fast or slowly?",
+        "Are they writing quickly or slowly?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Þau skrifa mjög hægt.",
+       "en": "They write very slowly.",
+       "also": [
+        "They are writing very slowly.",
+        "They're writing very slowly."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Hvernig er þessi diskur?",
+       "en": "What is this plate like?",
+       "also": [
+        "What's this plate like?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Þessi diskur er ekki hreinn, hann er óhreinn.",
+       "en": "This plate is not clean; it is dirty.",
+       "also": [
+        "This plate isn't clean; it's dirty."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Eru bréfin löng eða stutt?",
+       "en": "Are the letters long or short?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Anna, yddaðu þennan blýant!",
+       "en": "Anna, sharpen this pencil!"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Herra kennari, vinsamlegast yddið þennan blýant!",
+       "en": "Sir, please sharpen this pencil!",
+       "also": [
+        "Sir, sharpen this pencil, please!"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Leggðu frá þér blýantinn þarna!",
+       "en": "Put down that pencil!",
+       "also": [
+        "Put that pencil down!"
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Lokaðu glugganum!",
+       "en": "Close the window!",
+       "also": [
+        "Shut the window!"
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Hvað gerir stúlkan loksins?",
+       "en": "What does the girl finally do?",
+       "also": [
+        "What is the girl finally doing?",
+        "What's the girl finally doing?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Hún lokar glugganum og fer út.",
+       "en": "She closes the window and goes out.",
+       "also": [
+        "She closes the window and goes outside.",
+        "She shuts the window and goes out.",
+        "She is closing the window and going out.",
+        "She's closing the window and going out."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

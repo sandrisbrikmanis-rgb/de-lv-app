@@ -1,0 +1,829 @@
+{
+ "id": "lesson16",
+ "title": "Kennslustund 16",
+ "subtitle": "hverjum? — who … to?, give, come closer",
+ "intro": "Sextánda kennslustund: hverjum? (who … to?), give (gefa), belong to, come closer to og æfingar.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Texti / Lestur",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Who is the father giving a book to?",
+       "lv": "Hverjum er faðirinn að gefa bók?"
+      },
+      {
+       "id": "d.2",
+       "en": "The father is giving his son a book.",
+       "lv": "Faðirinn er að gefa syninum bók."
+      },
+      {
+       "id": "d.3",
+       "en": "The father is giving his sons books.",
+       "lv": "Faðirinn er að gefa sonunum bækur."
+      },
+      {
+       "id": "d.4",
+       "en": "Who is the mother coming closer to?",
+       "lv": "Hvern er móðirin að nálgast?"
+      },
+      {
+       "id": "d.5",
+       "en": "The mother is coming closer to her daughter.",
+       "lv": "Móðirin er að nálgast dótturina."
+      },
+      {
+       "id": "d.6",
+       "en": "The mother is coming closer to her daughters.",
+       "lv": "Móðirin er að nálgast dæturnar."
+      },
+      {
+       "id": "d.7",
+       "en": "Who is the farmer giving bread and milk to?",
+       "lv": "Hverjum er bóndakonan að gefa brauð og mjólk?"
+      },
+      {
+       "id": "d.8",
+       "en": "The farmer is giving the child bread and milk.",
+       "lv": "Bóndakonan er að gefa barninu brauð og mjólk."
+      },
+      {
+       "id": "d.9",
+       "en": "The farmer is giving the children bread and milk.",
+       "lv": "Bóndakonan er að gefa börnunum brauð og mjólk."
+      },
+      {
+       "id": "d.10",
+       "en": "Who do the children obey?",
+       "lv": "Hverjum hlýða börnin?"
+      },
+      {
+       "id": "d.11",
+       "en": "They obey their parents.",
+       "lv": "Þau hlýða foreldrunum."
+      },
+      {
+       "id": "d.12",
+       "en": "Who does the dog obey?",
+       "lv": "Hverjum hlýðir hundurinn?"
+      },
+      {
+       "id": "d.13",
+       "en": "The dog obeys the farmer.",
+       "lv": "Hundurinn hlýðir bóndanum."
+      },
+      {
+       "id": "d.14",
+       "en": "Who do the fields, the meadows and the forests belong to?",
+       "lv": "Hverjum tilheyra akrarnir, engin og skógarnir?"
+      },
+      {
+       "id": "d.15",
+       "en": "The fields, the meadows and the forests belong to the farmers.",
+       "lv": "Akrarnir, engin og skógarnir tilheyra bændunum og bóndakonunum."
+      },
+      {
+       "id": "d.16",
+       "en": "Who is the dog following?",
+       "lv": "Hverjum fylgir hundurinn?"
+      },
+      {
+       "id": "d.17",
+       "en": "The dog is following the hunter.",
+       "lv": "Hundurinn fylgir veiðimanninum."
+      },
+      {
+       "id": "d.18",
+       "en": "The dog is loyal to the hunter.",
+       "lv": "Hundurinn er veiðimanninum tryggur."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Orð",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "who … to?",
+       "lv": "hverjum?",
+       "ipa": "hú: … tú"
+      },
+      {
+       "id": "v.2",
+       "en": "give (as a present)",
+       "lv": "gefa (að gjöf)",
+       "ipa": "giv (äz e PREznt)"
+      },
+      {
+       "id": "v.3",
+       "en": "to the son",
+       "lv": "syninum",
+       "ipa": "tú ðe san"
+      },
+      {
+       "id": "v.4",
+       "en": "to the sons",
+       "lv": "sonunum",
+       "ipa": "tú ðe sanz"
+      },
+      {
+       "id": "v.5",
+       "en": "come closer (to)",
+       "lv": "nálgast",
+       "ipa": "kam KLÓsa (tú)"
+      },
+      {
+       "id": "v.6",
+       "en": "I come closer",
+       "lv": "ég nálgast",
+       "ipa": "æ kam KLÓsa"
+      },
+      {
+       "id": "v.7",
+       "en": "you come closer",
+       "lv": "þú nálgast",
+       "ipa": "jú: kam KLÓsa"
+      },
+      {
+       "id": "v.8",
+       "en": "give",
+       "lv": "gefa",
+       "ipa": "giv"
+      },
+      {
+       "id": "v.9",
+       "en": "I give",
+       "lv": "ég gef",
+       "ipa": "æ giv"
+      },
+      {
+       "id": "v.10",
+       "en": "you give",
+       "lv": "þú gefur",
+       "ipa": "jú: giv"
+      },
+      {
+       "id": "v.11",
+       "en": "he gives",
+       "lv": "hann gefur",
+       "ipa": "hí givz"
+      },
+      {
+       "id": "v.12",
+       "en": "the farmer",
+       "lv": "bóndakonan",
+       "ipa": "ðe FA:ma"
+      },
+      {
+       "id": "v.13",
+       "en": "the bread",
+       "lv": "brauðið",
+       "ipa": "ðe bred"
+      },
+      {
+       "id": "v.14",
+       "en": "the milk",
+       "lv": "mjólkin",
+       "ipa": "ðe milk"
+      },
+      {
+       "id": "v.15",
+       "en": "obey",
+       "lv": "hlýða",
+       "ipa": "eBEI"
+      },
+      {
+       "id": "v.16",
+       "en": "the farmer",
+       "lv": "bóndinn",
+       "ipa": "ðe FA:ma"
+      },
+      {
+       "id": "v.17",
+       "en": "belong to",
+       "lv": "tilheyra",
+       "ipa": "biLONG tú"
+      },
+      {
+       "id": "v.18",
+       "en": "the field",
+       "lv": "akurinn",
+       "ipa": "ðe fíld"
+      },
+      {
+       "id": "v.19",
+       "en": "the fields",
+       "lv": "akrarnir",
+       "ipa": "ðe fíldz"
+      },
+      {
+       "id": "v.20",
+       "en": "the meadow",
+       "lv": "engið",
+       "ipa": "ðe MEdó"
+      },
+      {
+       "id": "v.21",
+       "en": "the meadows",
+       "lv": "engin",
+       "ipa": "ðe MEdóz"
+      },
+      {
+       "id": "v.22",
+       "en": "the forest",
+       "lv": "skógurinn",
+       "ipa": "ðe FOrist"
+      },
+      {
+       "id": "v.23",
+       "en": "the forests",
+       "lv": "skógarnir",
+       "ipa": "ðe FOrists"
+      },
+      {
+       "id": "v.24",
+       "en": "the farmer",
+       "lv": "bóndinn",
+       "ipa": "ðe FA:ma"
+      },
+      {
+       "id": "v.25",
+       "en": "the farmer",
+       "lv": "bóndakonan",
+       "ipa": "ðe FA:ma"
+      },
+      {
+       "id": "v.32",
+       "lv": "Bóndi og bóndakona eru eitt og sama orðið í ensku: *farmer*."
+      },
+      {
+       "id": "v.26",
+       "en": "follow",
+       "lv": "fylgja",
+       "ipa": "FOló"
+      },
+      {
+       "id": "v.27",
+       "en": "the hunter",
+       "lv": "veiðimaðurinn",
+       "ipa": "ðe HANta"
+      },
+      {
+       "id": "v.28",
+       "en": "loyal",
+       "lv": "tryggur",
+       "ipa": "LOJel"
+      },
+      {
+       "id": "v.29",
+       "en": "him, her",
+       "lv": "honum, henni",
+       "ipa": "him, hö:"
+      },
+      {
+       "id": "v.30",
+       "en": "them",
+       "lv": "þeim",
+       "ipa": "ðem"
+      },
+      {
+       "id": "v.31",
+       "en": "the parents",
+       "lv": "foreldrarnir",
+       "ipa": "ðe PEArents"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Málfræði",
+   "groups": [
+    {
+     "title": "Hverjum? — *who … to?*",
+     "id": "g-kam",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Ensk nafnorð breytast ekki eftir föllum; aðeins eign (hvers?) er táknuð með *'s*. Það sem í íslensku er þágufall („hverjum?“) er í ensku sýnt með orðaröð eða forsetningunni *to*. Í spurningu stendur *to* yfirleitt aftast í setningunni."
+      },
+      {
+       "id": "g1.2",
+       "en": "Who is the farmer giving bread to?",
+       "lv": "Hverjum er bóndakonan að gefa brauð?"
+      },
+      {
+       "id": "g1.3",
+       "en": "The farmer is giving the child bread.",
+       "lv": "Bóndakonan er að gefa barninu brauð."
+      }
+     ]
+    },
+    {
+     "title": "Eintala",
+     "id": "g-vsk",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Með *to* breytist aðeins það sem stendur á undan nafnorðinu. Orðið sjálft er óbreytt."
+      },
+      {
+       "id": "g2.1",
+       "en": "the son → to the son",
+       "lv": "sonurinn → syninum"
+      },
+      {
+       "id": "g2.2",
+       "en": "the daughter → to the daughter",
+       "lv": "dóttirin → dótturinni"
+      },
+      {
+       "id": "g2.3",
+       "en": "the child → to the child",
+       "lv": "barnið → barninu"
+      },
+      {
+       "id": "g2.4",
+       "en": "a son → to a son",
+       "lv": "sonur → syni"
+      },
+      {
+       "id": "g2.5",
+       "en": "a mother → to a mother",
+       "lv": "móðir → móður"
+      }
+     ]
+    },
+    {
+     "title": "Fleirtala",
+     "id": "g-dsk",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Fleirtalan er eins."
+      },
+      {
+       "id": "g3.1",
+       "en": "the sons → to the sons",
+       "lv": "synirnir → sonunum"
+      },
+      {
+       "id": "g3.2",
+       "en": "the daughters → to the daughters",
+       "lv": "dæturnar → dætrunum"
+      },
+      {
+       "id": "g3.3",
+       "en": "the children → to the children",
+       "lv": "börnin → börnunum"
+      }
+     ]
+    },
+    {
+     "title": "Tvenns konar orðaröð",
+     "id": "g-kartiba",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Á eftir *give* má segja þetta á tvo vegu. Ef fyrst er nefnt hverjum er gefið er ekkert *to*. Ef fyrst er nefnt hvað er gefið þarf *to* á undan manninum."
+      },
+      {
+       "id": "g4.2",
+       "en": "The father is giving his son a book.",
+       "lv": "Faðirinn er að gefa syninum bók. (hverjum + hvað)"
+      },
+      {
+       "id": "g4.3",
+       "en": "The father is giving a book to his son.",
+       "lv": "Faðirinn er að gefa syninum bók. (hvað + *to* + hverjum)"
+      },
+      {
+       "id": "g4.4",
+       "en": "The father is giving him a book.",
+       "lv": "Faðirinn er að gefa honum bók."
+      },
+      {
+       "id": "g4.5",
+       "lv": "Í íslensku nægir „syninum“, en í ensku er yfirleitt sagt hvers sonur það er: *his son*, *her daughter*, *their parents*."
+      }
+     ]
+    },
+    {
+     "title": "Með *to* eða án *to*?",
+     "id": "g-to",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Íslenska þágufallið („hverjum?“) er ekki alltaf *to*. Þessi orð þarf að læra með *to* eða án þess."
+      },
+      {
+       "id": "g5.2",
+       "en": "belong to, come closer to, be loyal to",
+       "lv": "tilheyra, nálgast, vera tryggur — með *to*"
+      },
+      {
+       "id": "g5.3",
+       "en": "obey, follow",
+       "lv": "hlýða, fylgja — án *to*"
+      },
+      {
+       "id": "g5.4",
+       "en": "The father is calling his son.",
+       "lv": "Faðirinn er að kalla á soninn."
+      },
+      {
+       "id": "g5.5",
+       "en": "The father is coming closer to his son.",
+       "lv": "Faðirinn er að nálgast soninn."
+      }
+     ]
+    },
+    {
+     "title": "*give* — gefa",
+     "id": "g-give",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "*give* merkir bæði „láta fá“ og „gefa að gjöf“. Ef taka þarf skýrt fram að um gjöf sé að ræða er *as a present* bætt við."
+      },
+      {
+       "id": "g6.1",
+       "en": "I give",
+       "lv": "ég gef"
+      },
+      {
+       "id": "g6.2",
+       "en": "you give",
+       "lv": "þú gefur"
+      },
+      {
+       "id": "g6.3",
+       "en": "he / she gives",
+       "lv": "hann / hún gefur"
+      },
+      {
+       "id": "g6.4",
+       "en": "we give",
+       "lv": "við gefum"
+      },
+      {
+       "id": "g6.5",
+       "en": "you give",
+       "lv": "þið gefið"
+      },
+      {
+       "id": "g6.6",
+       "en": "they give",
+       "lv": "þeir / þær gefa"
+      }
+     ]
+    },
+    {
+     "title": "*come closer* — nálgast",
+     "id": "g-closer",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Orðrétt merkir þetta „koma nær“. Aðeins *come* breytist; á undan manni eða hlut kemur *to*."
+      },
+      {
+       "id": "g7.1",
+       "en": "I come closer",
+       "lv": "ég nálgast"
+      },
+      {
+       "id": "g7.2",
+       "en": "you come closer",
+       "lv": "þú nálgast"
+      },
+      {
+       "id": "g7.3",
+       "en": "he / she comes closer",
+       "lv": "hann / hún nálgast"
+      },
+      {
+       "id": "g7.4",
+       "en": "we come closer",
+       "lv": "við nálgumst"
+      },
+      {
+       "id": "g7.5",
+       "en": "you come closer",
+       "lv": "þið nálgist"
+      },
+      {
+       "id": "g7.6",
+       "en": "they come closer",
+       "lv": "þeir / þær nálgast"
+      }
+     ]
+    },
+    {
+     "title": "Hvar -s er bætt við",
+     "id": "g-s",
+     "items": [
+      {
+       "id": "g8.1",
+       "en": "I follow, you follow, he follows",
+       "lv": "fylgja"
+      },
+      {
+       "id": "g8.2",
+       "en": "I obey, you obey, he obeys",
+       "lv": "hlýða (á undan y er sérhljóði og því helst y)"
+      },
+      {
+       "id": "g8.3",
+       "en": "it belongs, they belong",
+       "lv": "tilheyra"
+      },
+      {
+       "id": "g8.4",
+       "lv": "*belong* er ekki notað með -ing: *The forest belongs to the farmer.* — Skógurinn tilheyrir bóndanum."
+      }
+     ]
+    },
+    {
+     "title": "Án greinis",
+     "id": "g-bez",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Efni og margar matvörur, til dæmis brauð og mjólk, er ekki hægt að telja. Þess vegna er ekki *a* á undan þeim (en: *an apple*). Ef talað er um brauð eða mjólk almennt er ekki heldur *the*."
+      },
+      {
+       "id": "g9.2",
+       "en": "The farmer is giving the child bread and milk.",
+       "lv": "Bóndakonan er að gefa barninu brauð og mjólk."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Framburður",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Stafirnir ow í lok orðs eru oft bornir fram eins og ó: *meadow* (MEdó), *follow* (FOló)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Stafirnir ea geta líka hljómað eins og stutt e: *bread* (bred), *meadow* (MEdó)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Í orðinu *closer* er s borið fram eins og s en ekki z: *closer* (KLÓsa)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Stafirnir ie inni í orði hljóma oft eins og langt í: *field* (fíld)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Stafirnir ey í orðinu *obey* hljóma eins og ei: *obey* (eBEI)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Æfing",
+   "intro": "Á eftir *call* (kalla á) er maðurinn nefndur strax. Á eftir *come closer* (nálgast) þarf *to*.",
+   "groups": [
+    {
+     "title": "Settu inn *the* eða *to the*",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "en": "The father is calling ... man.",
+       "answer": "The father is calling the man."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "en": "The father is coming closer ... farmer.",
+       "answer": "The father is coming closer to the farmer."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "en": "The father is calling ... woman.",
+       "answer": "The father is calling the woman."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "en": "The father is calling ... child.",
+       "answer": "The father is calling the child."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "en": "The father is coming closer ... daughter.",
+       "answer": "The father is coming closer to the daughter."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "en": "The father is coming closer ... teacher.",
+       "answer": "The father is coming closer to the teacher."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "en": "The father is calling ... son.",
+       "answer": "The father is calling the son."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "en": "The father is coming closer ... carpenter.",
+       "answer": "The father is coming closer to the carpenter."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "en": "The father is calling ... young woman.",
+       "answer": "The father is calling the young woman."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "en": "The father is calling ... teacher.",
+       "answer": "The father is calling the teacher."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "en": "The father is coming closer ... girl.",
+       "answer": "The father is coming closer to the girl."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "en": "The father is calling ... aunt.",
+       "answer": "The father is calling the aunt."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "en": "The father is coming closer ... hunter.",
+       "answer": "The father is coming closer to the hunter."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "en": "The father is calling ... farmer.",
+       "answer": "The father is calling the farmer."
+      }
+     ]
+    },
+    {
+     "title": "Breyttu í fleirtölu",
+     "items": [
+      {
+       "id": "u.1",
+       "en": "The father is calling the man, the woman, the child, the son, the young woman, the aunt. → The father is calling the men, the women, the children, the sons, the young women, the aunts.",
+       "lv": "eintala → fleirtala"
+      },
+      {
+       "id": "u.2",
+       "en": "The father is coming closer to the farmer, the daughter, the teacher, the carpenter, the girl, the hunter. → The father is coming closer to the farmers, the daughters, the teachers, the carpenters, the girls, the hunters.",
+       "lv": "eintala → fleirtala"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Þýddu",
+   "intro": "Segðu á ensku. Svarið birtist síðan á spjaldinu. Í ensku er eitt orð um karl og konu: bændur og bóndakonur — *the farmers*.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Á hvern er faðirinn að kalla?",
+       "en": "Who is the father calling?",
+       "also": [
+        "Who's the father calling?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Hann er að kalla á soninn og dótturina.",
+       "en": "He is calling his son and his daughter.",
+       "also": [
+        "He's calling his son and his daughter.",
+        "He is calling his son and daughter.",
+        "He is calling the son and the daughter."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Hverjum tilheyrir þessi skógur?",
+       "en": "Who does this forest belong to?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Þessi skógur tilheyrir bóndanum.",
+       "en": "This forest belongs to the farmer."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Hverjum hlýðir hundurinn?",
+       "en": "Who does the dog obey?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Hundurinn hlýðir bændunum og bóndakonunum.",
+       "en": "The dog obeys the farmers."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Hvað á veiðimaðurinn marga hunda?",
+       "en": "How many dogs does the hunter have?",
+       "also": [
+        "How many dogs has the hunter got?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Veiðimaðurinn á fimm hunda.",
+       "en": "The hunter has five dogs.",
+       "also": [
+        "The hunter has got five dogs."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Hvernig er hundurinn?",
+       "en": "What is the dog like?",
+       "also": [
+        "What's the dog like?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Hundurinn er tryggur.",
+       "en": "The dog is loyal."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Hvernig eru hundarnir?",
+       "en": "What are the dogs like?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Hundarnir eru tryggir.",
+       "en": "The dogs are loyal."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Hver er að nálgast nemendurna og skólastúlkurnar?",
+       "en": "Who is coming closer to the pupils?",
+       "also": [
+        "Who's coming closer to the pupils?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Kennarinn er að nálgast nemendurna og skólastúlkurnar.",
+       "en": "The teacher is coming closer to the pupils."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

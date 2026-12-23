@@ -1,0 +1,864 @@
+{
+ "id": "lesson17",
+ "title": "Kennslustund 17",
+ "subtitle": "with, what … with? / who … with?, again",
+ "intro": "Sautjánda kennslustund: with (með), what … with? / who … with? (með hverju? með hverjum?), with me / with you og again (aftur).",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Texti / Lestur",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "The boy has a spade.",
+       "lv": "Drengurinn er með skóflu."
+      },
+      {
+       "id": "d.2",
+       "en": "He wants to dig a hole.",
+       "lv": "Hann vill grafa holu."
+      },
+      {
+       "id": "d.3",
+       "en": "What is he digging the hole with?",
+       "lv": "Með hverju er hann að grafa holuna?"
+      },
+      {
+       "id": "d.4",
+       "en": "He is digging the hole with the spade.",
+       "lv": "Hann er að grafa holuna með skóflunni."
+      },
+      {
+       "id": "d.5",
+       "en": "The girl has a ball.",
+       "lv": "Stúlkan er með bolta."
+      },
+      {
+       "id": "d.6",
+       "en": "The girl is playing with the ball.",
+       "lv": "Stúlkan er að leika sér með boltann."
+      },
+      {
+       "id": "d.7",
+       "en": "She is throwing the ball.",
+       "lv": "Hún er að kasta boltanum."
+      },
+      {
+       "id": "d.8",
+       "en": "What is the girl catching the ball with?",
+       "lv": "Með hverju grípur stúlkan boltann?"
+      },
+      {
+       "id": "d.9",
+       "en": "The girl is catching the ball with her hands again.",
+       "lv": "Stúlkan grípur boltann aftur með höndunum."
+      },
+      {
+       "id": "d.10",
+       "en": "The caretaker has a broom.",
+       "lv": "Ræstingamaðurinn er með kúst."
+      },
+      {
+       "id": "d.11",
+       "en": "What is he sweeping the floor with?",
+       "lv": "Með hverju er hann að sópa gólfið?"
+      },
+      {
+       "id": "d.12",
+       "en": "He is sweeping the floor with the broom.",
+       "lv": "Hann er að sópa gólfið með kústinum."
+      },
+      {
+       "id": "d.13",
+       "en": "The caretaker has a cloth.",
+       "lv": "Ræstingakonan er með tusku."
+      },
+      {
+       "id": "d.14",
+       "en": "She is dusting with the cloth.",
+       "lv": "Hún er að þurrka rykið af með tuskunni."
+      },
+      {
+       "id": "d.15",
+       "en": "Who is helping the caretaker?",
+       "lv": "Hver er að hjálpa ræstingakonunni?"
+      },
+      {
+       "id": "d.16",
+       "en": "The sister is helping the caretaker.",
+       "lv": "Systirin er að hjálpa ræstingakonunni."
+      },
+      {
+       "id": "d.17",
+       "en": "The caretaker is thanking the sister.",
+       "lv": "Ræstingakonan er að þakka systurinni."
+      },
+      {
+       "id": "d.18",
+       "en": "Who is the brother speaking to?",
+       "lv": "Við hvern er bróðirinn að tala?"
+      },
+      {
+       "id": "d.19",
+       "en": "He is speaking to his friend Paul, to his friend Mary, to the girl.",
+       "lv": "Hann er að tala við vin sinn Paul, við vinkonu sína Mary, við stúlkuna."
+      },
+      {
+       "id": "d.20",
+       "en": "He is speaking to his friends and to the girls.",
+       "lv": "Hann er að tala við vini sína og vinkonur og við stúlkurnar."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Orð",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "the spade",
+       "lv": "skóflan",
+       "ipa": "ðe speid"
+      },
+      {
+       "id": "v.2",
+       "en": "the hole",
+       "lv": "holan",
+       "ipa": "ðe hól"
+      },
+      {
+       "id": "v.3",
+       "en": "dig",
+       "lv": "grafa",
+       "ipa": "dig"
+      },
+      {
+       "id": "v.4",
+       "en": "what … with?",
+       "lv": "með hverju? (um hluti)",
+       "ipa": "wot … wið"
+      },
+      {
+       "id": "v.5",
+       "en": "the ball",
+       "lv": "boltinn",
+       "ipa": "ðe bo:l"
+      },
+      {
+       "id": "v.6",
+       "en": "throw",
+       "lv": "kasta",
+       "ipa": "þró"
+      },
+      {
+       "id": "v.7",
+       "en": "catch",
+       "lv": "grípa",
+       "ipa": "kätsh"
+      },
+      {
+       "id": "v.8",
+       "en": "catch again",
+       "lv": "grípa aftur",
+       "ipa": "kätsh eGEN"
+      },
+      {
+       "id": "v.9",
+       "en": "again",
+       "lv": "aftur",
+       "ipa": "eGEN"
+      },
+      {
+       "id": "v.10",
+       "en": "the caretaker",
+       "lv": "ræstingamaðurinn (í skóla)",
+       "ipa": "ðe KEAteika"
+      },
+      {
+       "id": "v.11",
+       "en": "the caretaker",
+       "lv": "ræstingakonan (í skóla)",
+       "ipa": "ðe KEAteika"
+      },
+      {
+       "id": "v.12",
+       "en": "the broom",
+       "lv": "kústurinn",
+       "ipa": "ðe brú:m"
+      },
+      {
+       "id": "v.13",
+       "en": "sweep",
+       "lv": "sópa",
+       "ipa": "swíp"
+      },
+      {
+       "id": "v.14",
+       "en": "the floor",
+       "lv": "gólfið",
+       "ipa": "ðe flo:"
+      },
+      {
+       "id": "v.15",
+       "en": "the cloth",
+       "lv": "tuskan",
+       "ipa": "ðe kloþ"
+      },
+      {
+       "id": "v.16",
+       "en": "clean, wipe",
+       "lv": "hreinsa, þurrka af",
+       "ipa": "klín, wæp"
+      },
+      {
+       "id": "v.17",
+       "en": "dust",
+       "lv": "þurrka rykið af",
+       "ipa": "dast"
+      },
+      {
+       "id": "v.18",
+       "en": "help",
+       "lv": "hjálpa",
+       "ipa": "help"
+      },
+      {
+       "id": "v.19",
+       "en": "thank",
+       "lv": "þakka",
+       "ipa": "þänk"
+      },
+      {
+       "id": "v.20",
+       "en": "the friend",
+       "lv": "vinurinn",
+       "ipa": "ðe frend"
+      },
+      {
+       "id": "v.21",
+       "en": "the friend",
+       "lv": "vinkonan",
+       "ipa": "ðe frend"
+      },
+      {
+       "id": "v.22",
+       "en": "the friends",
+       "lv": "vinirnir, vinkonurnar",
+       "ipa": "ðe frendz"
+      },
+      {
+       "id": "v.23",
+       "en": "with",
+       "lv": "með",
+       "ipa": "wið"
+      },
+      {
+       "id": "v.24",
+       "en": "who … with?",
+       "lv": "með hverjum? (um fólk)",
+       "ipa": "hú: … wið"
+      },
+      {
+       "id": "v.29",
+       "en": "speak to",
+       "lv": "tala við",
+       "ipa": "spík tú"
+      },
+      {
+       "id": "v.25",
+       "en": "the dust",
+       "lv": "rykið",
+       "ipa": "ðe dast"
+      },
+      {
+       "id": "v.26",
+       "en": "the brother",
+       "lv": "bróðirinn",
+       "ipa": "ðe BRAða"
+      },
+      {
+       "id": "v.27",
+       "en": "the sister",
+       "lv": "systirin",
+       "ipa": "ðe SISta"
+      },
+      {
+       "id": "v.28",
+       "en": "with me, with you",
+       "lv": "með mér, með þér",
+       "ipa": "wið mí, wið jú:"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Málfræði",
+   "groups": [
+    {
+     "title": "*with* — með",
+     "id": "g-with",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Forsetningin *with* merkir „með“. Nafnorðið breytist ekki á eftir henni: *with the spade* — með skóflunni, *with the hands* — með höndunum."
+      }
+     ]
+    },
+    {
+     "title": "*who … with?* / *what … with?*",
+     "id": "g-withq",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Eins og íslenska greinir á milli „með hverjum?“ og „með hverju?“ er enskan með tvær spurningar: *who … with?* — um fólk, *what … with?* — um hluti. Í spurningu stendur *with* yfirleitt aftast."
+      },
+      {
+       "id": "g2.2",
+       "en": "Who is the brother playing with?",
+       "lv": "Með hverjum er bróðirinn að leika sér?"
+      },
+      {
+       "id": "g2.3",
+       "en": "What is the boy digging the hole with?",
+       "lv": "Með hverju er drengurinn að grafa holuna?"
+      }
+     ]
+    },
+    {
+     "title": "Tala við — *speak to*",
+     "id": "g-speak",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Á eftir *speak* er yfirleitt sagt *to* þar sem í íslensku er „við“. Líka má heyra *speak with*, einkum í Bandaríkjunum."
+      },
+      {
+       "id": "g3.2",
+       "en": "Who is the brother speaking to?",
+       "lv": "Við hvern er bróðirinn að tala?"
+      },
+      {
+       "id": "g3.3",
+       "en": "He is speaking to the girl.",
+       "lv": "Hann er að tala við stúlkuna."
+      }
+     ]
+    },
+    {
+     "title": "*with* + nafnorð",
+     "id": "g-withl",
+     "items": [
+      {
+       "id": "g4.1",
+       "en": "with the spade",
+       "lv": "með skóflunni"
+      },
+      {
+       "id": "g4.2",
+       "en": "with the ball",
+       "lv": "með boltanum"
+      },
+      {
+       "id": "g4.3",
+       "en": "with the broom",
+       "lv": "með kústinum"
+      },
+      {
+       "id": "g4.4",
+       "en": "with the cloth",
+       "lv": "með tuskunni"
+      },
+      {
+       "id": "g4.5",
+       "en": "with my friend",
+       "lv": "með vini mínum, með vinkonu minni"
+      },
+      {
+       "id": "g4.6",
+       "en": "with my sister",
+       "lv": "með systur minni"
+      },
+      {
+       "id": "g4.7",
+       "en": "with my hands",
+       "lv": "með höndunum (mínum)"
+      },
+      {
+       "id": "g4.8",
+       "en": "with my friends",
+       "lv": "með vinum mínum, með vinkonum mínum"
+      },
+      {
+       "id": "g4.9",
+       "en": "with the girls",
+       "lv": "með stúlkunum"
+      },
+      {
+       "id": "g4.10",
+       "lv": "Á undan líkamshlutum og fjölskyldumeðlimum er í ensku yfirleitt sagt hvers þeir eru: *my*, *his*, *her*, *our*. Í íslensku er því oft sleppt: *She is catching the ball with her hands.* — Hún grípur boltann með höndunum."
+      }
+     ]
+    },
+    {
+     "title": "*with me*, *with you*",
+     "id": "g-withme",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Á eftir *with* eru notaðar sömu myndir og í 14. kennslustund: *me, you, him, her, us, them*."
+      },
+      {
+       "id": "g5.2",
+       "en": "with me",
+       "lv": "með mér"
+      },
+      {
+       "id": "g5.3",
+       "en": "with you",
+       "lv": "með þér, með ykkur"
+      },
+      {
+       "id": "g5.4",
+       "en": "with him, with her",
+       "lv": "með honum, með henni"
+      },
+      {
+       "id": "g5.5",
+       "en": "with us",
+       "lv": "með okkur"
+      },
+      {
+       "id": "g5.6",
+       "en": "with them",
+       "lv": "með þeim"
+      },
+      {
+       "id": "g5.7",
+       "en": "Are you playing with me?",
+       "lv": "Ert þú að leika þér með mér?"
+      },
+      {
+       "id": "g5.8",
+       "en": "Yes, I am playing with you.",
+       "lv": "Já, ég er að leika mér með þér."
+      }
+     ]
+    },
+    {
+     "title": "*again* — aftur",
+     "id": "g-again",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "*again* stendur yfirleitt aftast í setningunni. Orðið *catch* fær -es á eftir *he* og *she*: *catches* (KÄtshiz)."
+      },
+      {
+       "id": "g6.1",
+       "en": "I catch the ball again",
+       "lv": "ég gríp boltann aftur"
+      },
+      {
+       "id": "g6.2",
+       "en": "you catch the ball again",
+       "lv": "þú grípur boltann aftur"
+      },
+      {
+       "id": "g6.3",
+       "en": "he / she catches the ball again",
+       "lv": "hann / hún grípur boltann aftur"
+      },
+      {
+       "id": "g6.4",
+       "en": "we catch the ball again",
+       "lv": "við grípum boltann aftur"
+      },
+      {
+       "id": "g6.5",
+       "en": "you catch the ball again",
+       "lv": "þið grípið boltann aftur"
+      },
+      {
+       "id": "g6.6",
+       "en": "they catch the ball again",
+       "lv": "þeir / þær grípa boltann aftur"
+      }
+     ]
+    },
+    {
+     "title": "Sagnir með -s og -ing",
+     "id": "g-formas",
+     "items": [
+      {
+       "id": "g7.1",
+       "en": "I throw, you throw, he throws",
+       "lv": "ég kasta, þú kastar, hann kastar"
+      },
+      {
+       "id": "g7.2",
+       "en": "I sweep, you sweep, he sweeps",
+       "lv": "ég sópa, þú sópar, hann sópar"
+      },
+      {
+       "id": "g7.3",
+       "en": "dig → he is digging",
+       "lv": "grafa → hann er (núna) að grafa; g er skrifað tvisvar"
+      },
+      {
+       "id": "g7.4",
+       "en": "wipe → she is wiping",
+       "lv": "þurrka → hún er (núna) að þurrka; e fellur brott"
+      }
+     ]
+    },
+    {
+     "title": "*sweep* / *wipe* / *dust*",
+     "id": "g-sweep",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Öll þrjú orðin merkja að þrífa eða þurrka en notkunin er ólík."
+      },
+      {
+       "id": "g8.2",
+       "en": "sweep",
+       "lv": "sópa"
+      },
+      {
+       "id": "g8.3",
+       "en": "We are sweeping with the broom.",
+       "lv": "Við erum að sópa með kústinum."
+      },
+      {
+       "id": "g8.4",
+       "en": "wipe; dust",
+       "lv": "þurrka með tusku; þurrka rykið af"
+      },
+      {
+       "id": "g8.5",
+       "en": "We are dusting.",
+       "lv": "Við erum að þurrka rykið af."
+      },
+      {
+       "id": "g8.6",
+       "en": "We are wiping the board.",
+       "lv": "Við erum að þurrka töfluna."
+      }
+     ]
+    },
+    {
+     "title": "Að þakka og hjálpa",
+     "id": "g-help",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Á eftir *help* og *thank* er maðurinn nefndur strax, án *to*: *help the brother* — hjálpa bróðurnum, *thank the sister* — þakka systurinni."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Framburður",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Stafirnir th geta hljómað á tvo vegu. Raddað: *with* (wið), *brother* (BRAða). Óraddað: *throw* (þró), *thank* (þänk)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Í upphafi orðs er wh yfirleitt borið fram eins og w: *what* (wot), en *who* er borið fram (hú:)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Í orðinu *catch* hljóma stafirnir tch eins og tsh: *catch* (kätsh)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Stafirnir ee hljóma yfirleitt eins og langt í: *sweep* (swíp)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Í orðinu *friend* er i ekki borið fram: *friend* (frend)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Æfing",
+   "intro": "Svaraðu í eintölu og síðan í fleirtölu.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "Who does the farmer see? (the hunter, the miller, the carpenter) → The farmer sees the hunter, the miller, the carpenter. → The farmer sees the hunters, the millers, the carpenters.",
+       "lv": "spurning → eintala → fleirtala"
+      },
+      {
+       "id": "u.2",
+       "en": "What does the farmer see? (the broom, the spade, the garden) → The farmer sees the broom, the spade, the garden. → The farmer sees the brooms, the spades, the gardens.",
+       "lv": "spurning → eintala → fleirtala"
+      },
+      {
+       "id": "u.3",
+       "en": "Who is the farmer speaking to? (the cousin, the friend, the girl) → The farmer is speaking to the cousin, to the friend, to the girl. → The farmer is speaking to the cousins, to the friends, to the girls.",
+       "lv": "spurning → eintala → fleirtala"
+      },
+      {
+       "id": "u.4",
+       "en": "What is the farmer working with? (the spade, this axe, that saw) → The farmer is working with the spade, with this axe, with that saw. → The farmer is working with the spades, with these axes, with those saws.",
+       "lv": "spurning → eintala → fleirtala"
+      },
+      {
+       "id": "u.5",
+       "en": "Who is the farmer helping? (this carpenter, that woman, the young woman) → The farmer is helping this carpenter, that woman, the young woman. → The farmer is helping these carpenters, those women, the young women.",
+       "lv": "spurning → eintala → fleirtala"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Þýddu",
+   "intro": "Segðu á ensku. Svarið birtist síðan á spjaldinu.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Hvort er breiðara, hurðin eða glugginn?",
+       "en": "Which is wider, the door or the window?",
+       "also": [
+        "What is wider, the door or the window?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Hurðin er breiðari en glugginn.",
+       "en": "The door is wider than the window."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Hvað er stúlkan að þurrka?",
+       "en": "What is the girl wiping?",
+       "also": [
+        "What's the girl wiping?",
+        "What is the girl cleaning?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Stúlkan er að þurrka töfluna.",
+       "en": "The girl is wiping the board.",
+       "also": [
+        "The girl is cleaning the board."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Með hverju er stúlkan að þurrka rykið af?",
+       "en": "What is the girl dusting with?",
+       "also": [
+        "What's the girl dusting with?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Við hvern er stúlkan að tala?",
+       "en": "Who is the girl speaking to?",
+       "also": [
+        "Who's the girl speaking to?",
+        "Who is the girl talking to?",
+        "Who is the girl speaking with?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Hún er að tala við garðyrkjumanninn.",
+       "en": "She is speaking to the gardener.",
+       "also": [
+        "She's speaking to the gardener.",
+        "She is talking to the gardener.",
+        "She is speaking with the gardener."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Er hún að tala við vin sinn?",
+       "en": "Is she speaking to her friend?",
+       "also": [
+        "Is she speaking to a friend?",
+        "Is she talking to her friend?",
+        "Is she speaking with her friend?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Nei, hún er að tala við vini sína.",
+       "en": "No, she is speaking to her friends.",
+       "also": [
+        "No, she's speaking to her friends.",
+        "No, she is talking to her friends.",
+        "No, she is speaking with her friends."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Hverjum er drengurinn að hjálpa?",
+       "en": "Who is the boy helping?",
+       "also": [
+        "Who's the boy helping?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Hann er að hjálpa garðyrkjumanninum.",
+       "en": "He is helping the gardener.",
+       "also": [
+        "He's helping the gardener."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Með hverju er hann að klippa pappírinn í tvennt?",
+       "en": "What is he cutting the paper in half with?",
+       "also": [
+        "What's he cutting the paper in half with?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Hann er að klippa pappírinn í tvennt með skærunum.",
+       "en": "He is cutting the paper in half with the scissors.",
+       "also": [
+        "He's cutting the paper in half with the scissors.",
+        "He is cutting the paper in half with scissors."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Með hverju er bróðirinn að teikna?",
+       "en": "What is the brother drawing with?",
+       "also": [
+        "What's the brother drawing with?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Hann er að teikna með blýanti og krít.",
+       "en": "He is drawing with a pencil and chalk.",
+       "also": [
+        "He's drawing with a pencil and chalk.",
+        "He is drawing with the pencil and the chalk."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Með hverju heldur þú á skóflunni?",
+       "en": "What are you holding the spade with?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Ég held á skóflunni með hendinni.",
+       "en": "I am holding the spade with my hand.",
+       "also": [
+        "I'm holding the spade with my hand."
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Með hverju vinnum við?",
+       "en": "What do we work with?",
+       "also": [
+        "What are we working with?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Við vinnum með höndunum.",
+       "en": "We work with our hands.",
+       "also": [
+        "We are working with our hands."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Með hverju sjáum við?",
+       "en": "What do we see with?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Við sjáum með augunum.",
+       "en": "We see with our eyes."
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Með hverju heyrum við?",
+       "en": "What do we hear with?"
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Við heyrum með eyrunum.",
+       "en": "We hear with our ears."
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Með hverjum er bróðirinn að fara?",
+       "en": "Who is the brother going with?",
+       "also": [
+        "Who's the brother going with?"
+       ]
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "Bróðirinn er að fara með föður sínum, móður sinni, kennara sínum, föðurbróður sínum, föðursystur sinni og frænda sínum.",
+       "en": "The brother is going with his father, his mother, his teacher, his uncle, his aunt and his cousin.",
+       "also": [
+        "The brother is going with the father, the mother, the teacher, the uncle, the aunt and the cousin."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

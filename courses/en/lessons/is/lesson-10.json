@@ -1,0 +1,780 @@
+{
+ "id": "lesson10",
+ "title": "Kennslustund 10",
+ "subtitle": "be, can, heilsa, aldur og starfsgreinar",
+ "intro": "Tíunda kennslustund: be, can, boðháttur, heilsa, aldur og starfsgreinar.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Samtöl / setningar",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I am healthy.",
+       "lv": "Ég er heilbrigður."
+      },
+      {
+       "id": "d.2",
+       "en": "You are healthy.",
+       "lv": "Þú ert heilbrigður."
+      },
+      {
+       "id": "d.3",
+       "en": "He is healthy.",
+       "lv": "Hann er heilbrigður."
+      },
+      {
+       "id": "d.4",
+       "en": "She is healthy.",
+       "lv": "Hún er heilbrigð."
+      },
+      {
+       "id": "d.5",
+       "en": "The child is healthy.",
+       "lv": "Barnið er heilbrigt."
+      },
+      {
+       "id": "d.6",
+       "en": "We are healthy.",
+       "lv": "Við erum heilbrigð."
+      },
+      {
+       "id": "d.7",
+       "en": "You are healthy.",
+       "lv": "Þið eruð heilbrigð."
+      },
+      {
+       "id": "d.8",
+       "en": "They are healthy.",
+       "lv": "Þeir eru heilbrigðir."
+      },
+      {
+       "id": "d.9",
+       "en": "I can work.",
+       "lv": "Ég get unnið."
+      },
+      {
+       "id": "d.10",
+       "en": "You can work.",
+       "lv": "Þú getur unnið."
+      },
+      {
+       "id": "d.11",
+       "en": "He can work.",
+       "lv": "Hann getur unnið."
+      },
+      {
+       "id": "d.12",
+       "en": "She can work.",
+       "lv": "Hún getur unnið."
+      },
+      {
+       "id": "d.13",
+       "en": "The child can work.",
+       "lv": "Barnið getur unnið."
+      },
+      {
+       "id": "d.14",
+       "en": "We can work.",
+       "lv": "Við getum unnið."
+      },
+      {
+       "id": "d.15",
+       "en": "You can work.",
+       "lv": "Þið getið unnið."
+      },
+      {
+       "id": "d.16",
+       "en": "They can work.",
+       "lv": "Þeir geta unnið."
+      },
+      {
+       "id": "d.17",
+       "en": "Oscar, stay healthy!",
+       "lv": "Oscar, vertu heilbrigður!"
+      },
+      {
+       "id": "d.18",
+       "en": "Oscar and Frank, stay healthy!",
+       "lv": "Oscar og Frank, verið heilbrigðir!"
+      },
+      {
+       "id": "d.19",
+       "en": "Mrs Miller, stay healthy!",
+       "lv": "Frú Miller, verið þér heilbrigð!"
+      },
+      {
+       "id": "d.20",
+       "en": "I am a boy.",
+       "lv": "Ég er drengur."
+      },
+      {
+       "id": "d.21",
+       "en": "You are a girl.",
+       "lv": "Þú ert stúlka."
+      },
+      {
+       "id": "d.22",
+       "en": "He is a pupil.",
+       "lv": "Hann er nemandi."
+      },
+      {
+       "id": "d.23",
+       "en": "She is a pupil.",
+       "lv": "Hún er skólastúlka."
+      },
+      {
+       "id": "d.24",
+       "en": "What is the teacher? The teacher is a man.",
+       "lv": "Hvað er kennarinn? Kennarinn er karlmaður."
+      },
+      {
+       "id": "d.25",
+       "en": "Who is a man? The teacher is a man.",
+       "lv": "Hver er karlmaður? Kennarinn er karlmaður."
+      },
+      {
+       "id": "d.26",
+       "en": "What is the teacher? The teacher is a woman.",
+       "lv": "Hvað er kennslukonan? Kennslukonan er kona."
+      },
+      {
+       "id": "d.27",
+       "en": "Who is a woman? The teacher is a woman.",
+       "lv": "Hver er kona? Kennslukonan er kona."
+      },
+      {
+       "id": "d.28",
+       "en": "Who is healthy? I am healthy. We are healthy.",
+       "lv": "Hver er heilbrigður? Ég er heilbrigður. Við erum heilbrigð."
+      },
+      {
+       "id": "d.29",
+       "en": "Is Grandfather healthy? No, Grandfather is ill. He cannot work.",
+       "lv": "Er afi heilbrigður? Nei, afi er veikur. Hann getur ekki unnið."
+      },
+      {
+       "id": "d.30",
+       "en": "Grandmother is healthy. She can work.",
+       "lv": "Amma er heilbrigð. Hún getur unnið."
+      },
+      {
+       "id": "d.31",
+       "en": "Jack and Frank, are you healthy? Yes, we are healthy. We can study hard.",
+       "lv": "Jack og Frank, eruð þið heilbrigðir? Já, við erum heilbrigðir. Við getum lært af kappi."
+      },
+      {
+       "id": "d.32",
+       "en": "All the children are healthy. They can study hard.",
+       "lv": "Öll börnin eru heilbrigð. Þau geta lært af kappi."
+      },
+      {
+       "id": "d.33",
+       "en": "Adam, how old are you? I am ten years old.",
+       "lv": "Adam, hvað ert þú gamall? Ég er tíu ára."
+      },
+      {
+       "id": "d.34",
+       "en": "How old is Anna? Anna is eight years old.",
+       "lv": "Hvað er Anna gömul? Anna er átta ára."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Orð",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "healthy",
+       "lv": "heilbrigður",
+       "ipa": "HELþi"
+      },
+      {
+       "id": "v.2",
+       "en": "I am healthy",
+       "lv": "ég er heilbrigður",
+       "ipa": "æ äm HELþi"
+      },
+      {
+       "id": "v.3",
+       "en": "you are",
+       "lv": "þú ert",
+       "ipa": "jú: a:"
+      },
+      {
+       "id": "v.4",
+       "en": "we are",
+       "lv": "við erum",
+       "ipa": "wí a:"
+      },
+      {
+       "id": "v.5",
+       "en": "you are",
+       "lv": "þið eruð",
+       "ipa": "jú: a:"
+      },
+      {
+       "id": "v.6",
+       "en": "can",
+       "lv": "geta",
+       "ipa": "kän"
+      },
+      {
+       "id": "v.7",
+       "en": "I can",
+       "lv": "ég get",
+       "ipa": "æ kän"
+      },
+      {
+       "id": "v.8",
+       "en": "you can",
+       "lv": "þú getur",
+       "ipa": "jú: kän"
+      },
+      {
+       "id": "v.9",
+       "en": "he can",
+       "lv": "hann getur",
+       "ipa": "hí kän"
+      },
+      {
+       "id": "v.10",
+       "en": "we can",
+       "lv": "við getum",
+       "ipa": "wí kän"
+      },
+      {
+       "id": "v.11",
+       "en": "you can",
+       "lv": "þið getið",
+       "ipa": "jú: kän"
+      },
+      {
+       "id": "v.12",
+       "en": "they can",
+       "lv": "þeir geta",
+       "ipa": "ðei kän"
+      },
+      {
+       "id": "v.12a",
+       "en": "he cannot",
+       "lv": "hann getur ekki",
+       "ipa": "hí KÄnot"
+      },
+      {
+       "id": "v.13",
+       "en": "stay healthy!",
+       "lv": "vertu heilbrigður!",
+       "ipa": "stei HELþi"
+      },
+      {
+       "id": "v.14",
+       "en": "stay healthy!",
+       "lv": "verið heilbrigð!",
+       "ipa": "stei HELþi"
+      },
+      {
+       "id": "v.15",
+       "en": "stay healthy!",
+       "lv": "verið þér heilbrigður! (kurteislega)",
+       "ipa": "stei HELþi"
+      },
+      {
+       "id": "v.16",
+       "en": "the boy",
+       "lv": "drengurinn",
+       "ipa": "ðe boj"
+      },
+      {
+       "id": "v.17",
+       "en": "the man",
+       "lv": "karlmaðurinn",
+       "ipa": "ðe män"
+      },
+      {
+       "id": "v.18",
+       "en": "the woman",
+       "lv": "konan",
+       "ipa": "ðe WÚmen"
+      },
+      {
+       "id": "v.19",
+       "en": "the grandfather",
+       "lv": "afinn",
+       "ipa": "ðe GRÄNfa:ða"
+      },
+      {
+       "id": "v.20",
+       "en": "the grandmother",
+       "lv": "amman",
+       "ipa": "ðe GRÄNmaða"
+      },
+      {
+       "id": "v.20a",
+       "lv": "Ef *Grandfather* eða *Grandmother* er notað eins og nafn á eigin ættingja er enginn greinir og orðið skrifað með stórum staf: *Grandfather is old.* — Afi er gamall."
+      },
+      {
+       "id": "v.21",
+       "en": "ill",
+       "lv": "veikur",
+       "ipa": "il"
+      },
+      {
+       "id": "v.22",
+       "en": "hard-working",
+       "lv": "duglegur",
+       "ipa": "ha:d WÖ:king"
+      },
+      {
+       "id": "v.23",
+       "en": "hard",
+       "lv": "duglega",
+       "ipa": "ha:d"
+      },
+      {
+       "id": "v.24",
+       "en": "study",
+       "lv": "læra",
+       "ipa": "STAdi"
+      },
+      {
+       "id": "v.25",
+       "en": "old",
+       "lv": "gamall",
+       "ipa": "óld"
+      },
+      {
+       "id": "v.26",
+       "en": "the year",
+       "lv": "árið",
+       "ipa": "ðe jía"
+      },
+      {
+       "id": "v.27",
+       "en": "the years",
+       "lv": "árin",
+       "ipa": "ðe jíaz"
+      },
+      {
+       "id": "v.28",
+       "en": "how old are you?",
+       "lv": "hvað ert þú gamall?",
+       "ipa": "há óld a: jú:"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Framburður",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Inni í setningu er *can* borið fram veikt, næstum (ken): *I can work.* Neitunin *can't* er borin fram skýrt og með löngu a: (ka:nt)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Stafirnir th tákna tvö hljóð: óraddað í orðinu *healthy* (HELþi) og raddað í orðinu *grandfather* (GRÄNfa:ða). Tungubroddurinn er í báðum við efri framtennurnar."
+      },
+      {
+       "id": "i.3",
+       "lv": "Í orðinu *woman* er o borið fram eins og stutt ú: (WÚmen). Fleirtalan er *women* (WImin) — konur."
+      },
+      {
+       "id": "i.4",
+       "lv": "Stafurinn y í lok lengri orða er yfirleitt borinn fram eins og i: *healthy* (HELþi), *study* (STAdi), *very* (VEri)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Málfræði",
+   "groups": [
+    {
+     "title": "*be* — vera",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Íslenska sögnin „vera“ er *be* á ensku. Hún er notuð alls staðar: um það hver einhver er, hvernig hann er og hvar hann er. *be* beygist óreglulega og því þarf að læra myndirnar vel. Ekki má sleppa sögninni: *He is ill.* — Hann er veikur."
+      }
+     ]
+    },
+    {
+     "title": "*be* — nútíð",
+     "id": "g-ser",
+     "items": [
+      {
+       "id": "g2.1",
+       "en": "I am",
+       "lv": "ég er"
+      },
+      {
+       "id": "g2.2",
+       "en": "you are",
+       "lv": "þú ert"
+      },
+      {
+       "id": "g2.3",
+       "en": "he / she is",
+       "lv": "hann / hún er"
+      },
+      {
+       "id": "g2.4",
+       "en": "we are",
+       "lv": "við erum"
+      },
+      {
+       "id": "g2.5",
+       "en": "you are",
+       "lv": "þið eruð"
+      },
+      {
+       "id": "g2.6",
+       "en": "they are",
+       "lv": "þeir / þær eru"
+      }
+     ]
+    },
+    {
+     "title": "*be* — neitun",
+     "id": "g-estar",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Á eftir *am*, *is* eða *are* kemur *not*. Í svigum er stutta myndin sem er notuð í samtali."
+      },
+      {
+       "id": "g3.2",
+       "en": "I am not (I'm not)",
+       "lv": "ég er ekki"
+      },
+      {
+       "id": "g3.3",
+       "en": "you are not (you aren't)",
+       "lv": "þú ert ekki"
+      },
+      {
+       "id": "g3.4",
+       "en": "he / she is not (he / she isn't)",
+       "lv": "hann / hún er ekki"
+      },
+      {
+       "id": "g3.5",
+       "en": "we are not (we aren't)",
+       "lv": "við erum ekki"
+      },
+      {
+       "id": "g3.6",
+       "en": "you are not (you aren't)",
+       "lv": "þið eruð ekki"
+      },
+      {
+       "id": "g3.7",
+       "en": "they are not (they aren't)",
+       "lv": "þeir / þær eru ekki"
+      }
+     ]
+    },
+    {
+     "title": "*be* — boðháttur",
+     "id": "g-imp",
+     "items": [
+      {
+       "id": "g4.1",
+       "en": "Be good!",
+       "lv": "Vertu þægur! Verið þægir!"
+      },
+      {
+       "id": "g4.2",
+       "lv": "Í óskinni „vertu heilbrigður!“ fer vel á því að nota ensku sögnina *stay* (vera áfram, haldast): *Stay healthy!*"
+      }
+     ]
+    },
+    {
+     "title": "*can* — geta",
+     "id": "g-poder",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "*can* er eins í öllum persónum: á eftir *he* og *she* er engin ending -s. Á eftir *can* kemur grunnmynd sagnar án *to*."
+      },
+      {
+       "id": "g5.2",
+       "en": "I can",
+       "lv": "ég get"
+      },
+      {
+       "id": "g5.3",
+       "en": "you can",
+       "lv": "þú getur"
+      },
+      {
+       "id": "g5.4",
+       "en": "he / she can",
+       "lv": "hann / hún getur"
+      },
+      {
+       "id": "g5.5",
+       "en": "we can",
+       "lv": "við getum"
+      },
+      {
+       "id": "g5.6",
+       "en": "you can",
+       "lv": "þið getið"
+      },
+      {
+       "id": "g5.7",
+       "en": "they can",
+       "lv": "þeir / þær geta"
+      },
+      {
+       "id": "g5.8",
+       "lv": "Neitunin er *cannot* (skrifað í einu orði), í samtali *can't*. Í spurningu er *can* sett á undan persónunni og *do* þarf ekki."
+      },
+      {
+       "id": "g5.9",
+       "en": "He cannot work. Can he work?",
+       "lv": "Hann getur ekki unnið. Getur hann unnið?"
+      }
+     ]
+    },
+    {
+     "title": "Aldur",
+     "id": "g-age",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Um aldur er *be* notað í ensku, eins og „vera“ í íslensku, en ekki *have*: *I am ten years old.* Stutt má líka segja *I am ten.*"
+      },
+      {
+       "id": "g6.2",
+       "en": "How old are you?",
+       "lv": "Hvað ert þú gamall?"
+      },
+      {
+       "id": "g6.3",
+       "en": "He is one year old.",
+       "lv": "Hann er eins árs."
+      }
+     ]
+    },
+    {
+     "title": "Starfsheiti með *a* eða *an*",
+     "id": "g-jobs",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Þegar sagt er hvað maður starfar þarf *a* eða *an* á undan orðinu í eintölu, þótt ekkert orð sé þar í íslensku. Í fleirtölu er enginn greinir."
+      },
+      {
+       "id": "g7.2",
+       "en": "He is a worker. She is a teacher.",
+       "lv": "Hann er verkamaður. Hún er kennslukona."
+      },
+      {
+       "id": "g7.3",
+       "en": "She is an engineer.",
+       "lv": "Hún er verkfræðingur."
+      },
+      {
+       "id": "g7.4",
+       "en": "They are bakers.",
+       "lv": "Þeir eru bakarar."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Þýddu",
+   "intro": "Segðu á ensku. Svarið birtist síðan á spjaldinu.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Ert þú heilbrigður?",
+       "en": "Are you healthy?",
+       "also": [
+        "Are you well?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Já, ég er heilbrigður.",
+       "en": "Yes, I am healthy.",
+       "also": [
+        "Yes, I'm healthy.",
+        "Yes, I am well.",
+        "Yes, I'm well."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Er Paul heilbrigður?",
+       "en": "Is Paul healthy?",
+       "also": [
+        "Is Paul well?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Nei, Paul er ekki heilbrigður, hann er veikur.",
+       "en": "No, Paul is not healthy; he is ill.",
+       "also": [
+        "No, Paul isn't healthy; he's ill.",
+        "No, Paul is not well; he is ill.",
+        "No, Paul isn't well; he's ill."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Getur hann unnið?",
+       "en": "Can he work?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Nei, hann getur ekki unnið.",
+       "en": "No, he cannot work.",
+       "also": [
+        "No, he can't work."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Er afi gamall?",
+       "en": "Is Grandfather old?",
+       "also": [
+        "Is the grandfather old?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Já, hann er mjög gamall.",
+       "en": "Yes, he is very old.",
+       "also": [
+        "Yes, he's very old."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Afi og amma eru mjög gömul.",
+       "en": "Grandfather and Grandmother are very old.",
+       "also": [
+        "The grandfather and the grandmother are very old."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Hvað er Adam gamall?",
+       "en": "How old is Adam?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Adam er níu ára gamall.",
+       "en": "Adam is nine years old.",
+       "also": [
+        "Adam is nine."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Hver ert þú?",
+       "en": "Who are you?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Ég er karlmaður.",
+       "en": "I am a man.",
+       "also": [
+        "I'm a man."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Er hann kennari?",
+       "en": "Is he a teacher?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Nei, hann er verkamaður.",
+       "en": "No, he is a worker.",
+       "also": [
+        "No, he's a worker."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Hvað er kennarinn?",
+       "en": "What is the teacher?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Kennarinn er karlmaður.",
+       "en": "The teacher is a man."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Hvað er kennslukonan?",
+       "en": "What is the teacher?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Kennslukonan er kona.",
+       "en": "The teacher is a woman."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Hver getur unnið?",
+       "en": "Who can work?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Við getum öll unnið.",
+       "en": "We can all work.",
+       "also": [
+        "We all can work.",
+        "All of us can work."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

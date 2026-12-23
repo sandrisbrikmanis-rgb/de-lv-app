@@ -1,0 +1,479 @@
+{
+ "id": "lesson7",
+ "title": "Kennslustund 7",
+ "subtitle": "Boðháttur, kurteislegt ávarp og fleirtala",
+ "intro": "Sjöunda kennslustund: boðháttur, kurteislegt ávarp og fleirtala.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Samtöl / setningar",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Jack, sing a song! What are you doing? I am singing a song.",
+       "lv": "Jack, syngdu lag! Hvað ert þú að gera? Ég er að syngja lag."
+      },
+      {
+       "id": "d.2",
+       "en": "Jack and Helen, sing a song! What are you doing? We are singing a song.",
+       "lv": "Jack og Helen, syngið lag! Hvað eruð þið að gera? Við erum að syngja lag."
+      },
+      {
+       "id": "d.3",
+       "en": "Mrs Miller, please sing a song! What are you doing? I am singing a song.",
+       "lv": "Frú Miller, vinsamlegast syngið lag! Hvað eruð þér að gera? Ég er að syngja lag."
+      },
+      {
+       "id": "d.4",
+       "en": "Jack, count the plates! What is Jack doing? He is counting the plates.",
+       "lv": "Jack, teldu diskana! Hvað er Jack að gera? Hann er að telja diskana."
+      },
+      {
+       "id": "d.5",
+       "en": "Jack and Helen, count the plates! What are Jack and Helen doing? They are counting the plates.",
+       "lv": "Jack og Helen, teljið diskana! Hvað eru Jack og Helen að gera? Þau eru að telja diskana."
+      },
+      {
+       "id": "d.6",
+       "en": "Mrs Miller, please count the plates!",
+       "lv": "Frú Miller, vinsamlegast teljið diskana!"
+      },
+      {
+       "id": "d.7",
+       "en": "Jack, open the window! What is Jack doing? He is opening the window.",
+       "lv": "Jack, opnaðu gluggann! Hvað er Jack að gera? Hann er að opna gluggann."
+      },
+      {
+       "id": "d.8",
+       "en": "Jack and Helen, open the windows! What are Jack and Helen doing? They are opening the windows.",
+       "lv": "Jack og Helen, opnið gluggana! Hvað eru Jack og Helen að gera? Þau eru að opna gluggana."
+      },
+      {
+       "id": "d.9",
+       "en": "Mrs Miller, please open all the windows!",
+       "lv": "Frú Miller, vinsamlegast opnið alla gluggana!"
+      },
+      {
+       "id": "d.10",
+       "en": "Mrs Miller is opening all the windows.",
+       "lv": "Frú Miller er að opna alla gluggana."
+      },
+      {
+       "id": "d.0",
+       "lv": "Þegar eitthvað er sýnt eða nefnt er í ensku sagt *This is …* um einn hlut en *These are …* um fleiri. Í íslensku er hér sagt „þetta er“ og „þetta eru“."
+      },
+      {
+       "id": "d.11",
+       "en": "This is the mirror. These are the mirrors.",
+       "lv": "Þetta er spegillinn. Þetta eru speglarnir."
+      },
+      {
+       "id": "d.12",
+       "en": "This is the cloth. These are the cloths.",
+       "lv": "Þetta er tuskan. Þetta eru tuskurnar."
+      },
+      {
+       "id": "d.13",
+       "en": "This is the spade. These are the spades.",
+       "lv": "Þetta er skóflan. Þetta eru skóflurnar."
+      },
+      {
+       "id": "d.14",
+       "en": "This is the broom. These are the brooms.",
+       "lv": "Þetta er kústurinn. Þetta eru kústarnir."
+      },
+      {
+       "id": "d.15",
+       "en": "This is the dustpan. These are the dustpans.",
+       "lv": "Þetta er fægiskóflan. Þetta eru fægiskóflurnar."
+      },
+      {
+       "id": "d.16",
+       "en": "This is the bowl. These are the bowls.",
+       "lv": "Þetta er skálin. Þetta eru skálarnar."
+      },
+      {
+       "id": "d.17",
+       "en": "This is the room. These are the rooms.",
+       "lv": "Þetta er herbergið. Þetta eru herbergin."
+      },
+      {
+       "id": "d.18",
+       "en": "This is the bank. These are the banks.",
+       "lv": "Þetta er bakkinn. Þetta eru bakkarnir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Orð",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "sing",
+       "lv": "syngja",
+       "ipa": "sing"
+      },
+      {
+       "id": "v.2",
+       "en": "sing!",
+       "lv": "syngdu!",
+       "ipa": "sing"
+      },
+      {
+       "id": "v.3",
+       "en": "sing!",
+       "lv": "syngið! (við fleiri en einn)",
+       "ipa": "sing"
+      },
+      {
+       "id": "v.4",
+       "en": "please sing!",
+       "lv": "vinsamlegast syngið! (kurteislega)",
+       "ipa": "plíz sing"
+      },
+      {
+       "id": "v.5",
+       "en": "the song",
+       "lv": "lagið",
+       "ipa": "ðe song"
+      },
+      {
+       "id": "v.6",
+       "en": "you",
+       "lv": "þér",
+       "ipa": "jú:"
+      },
+      {
+       "id": "v.7",
+       "en": "count",
+       "lv": "telja",
+       "ipa": "kánt"
+      },
+      {
+       "id": "v.8",
+       "en": "Mrs Miller",
+       "lv": "frú Miller",
+       "ipa": "MIsiz MIla"
+      },
+      {
+       "id": "v.9",
+       "en": "open",
+       "lv": "opna",
+       "ipa": "Ópen"
+      },
+      {
+       "id": "v.10",
+       "en": "the window",
+       "lv": "glugginn",
+       "ipa": "ðe WINdó"
+      },
+      {
+       "id": "v.11",
+       "en": "all",
+       "lv": "allir, allar",
+       "ipa": "o:l"
+      },
+      {
+       "id": "v.12",
+       "en": "the mirror",
+       "lv": "spegillinn",
+       "ipa": "ðe MIra"
+      },
+      {
+       "id": "v.13",
+       "en": "the cloth",
+       "lv": "tuskan",
+       "ipa": "ðe kloþ"
+      },
+      {
+       "id": "v.14",
+       "en": "the spade",
+       "lv": "skóflan (til að grafa með)",
+       "ipa": "ðe speid"
+      },
+      {
+       "id": "v.15",
+       "en": "the broom",
+       "lv": "kústurinn",
+       "ipa": "ðe brú:m"
+      },
+      {
+       "id": "v.16",
+       "en": "the dustpan",
+       "lv": "fægiskóflan (fyrir ryk)",
+       "ipa": "ðe DASTpän"
+      },
+      {
+       "id": "v.17",
+       "en": "the bowl",
+       "lv": "skálin",
+       "ipa": "ðe ból"
+      },
+      {
+       "id": "v.18",
+       "en": "the room",
+       "lv": "herbergið",
+       "ipa": "ðe rú:m"
+      },
+      {
+       "id": "v.19",
+       "en": "the bank",
+       "lv": "bakkinn (við á); sama orð merkir líka „banki“",
+       "ipa": "ðe bänk"
+      },
+      {
+       "id": "v.20",
+       "en": "please",
+       "lv": "vinsamlegast",
+       "ipa": "plíz"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Framburður",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Tveir stafir, oo, í orðunum *broom* (brú:m) og *room* (rú:m) eru bornir fram eins og langt ú (ú:)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Stafirnir ow í orðunum *window* (WINdó) og *bowl* (ból) eru bornir fram eins og ó. Í orðinu *now* (ná) hljóma þeir eins og á."
+      },
+      {
+       "id": "i.3",
+       "lv": "Áherslulaust er og or í lok lengra orðs er borið fram eins og stutt a og r heyrist ekki: *Miller* (MIla), *mirror* (MIra)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Málfræði",
+   "groups": [
+    {
+     "title": "1. Boðháttur við einn mann",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Boðháttur í ensku er grunnmynd sagnarinnar. Engin ending er á henni og orðið *you* er ekki sagt."
+      },
+      {
+       "id": "g1.2",
+       "en": "sing!, count!, open!, answer!",
+       "lv": "syngdu!, teldu!, opnaðu!, svaraðu!"
+      },
+      {
+       "id": "g1.3",
+       "lv": "Undantekningar eru næstum engar: sagnir sem breytast í nútíð eru líka í grunnmynd í boðhætti (*he goes*, en *Go!*)."
+      },
+      {
+       "id": "g1.4",
+       "en": "come!, go!, do!, go out!",
+       "lv": "komdu!, farðu!, gerðu!, farðu út!"
+      }
+     ]
+    },
+    {
+     "title": "2. Boðháttur við fleiri en einn",
+     "id": "g-vos",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Boðháttur við fleiri en einn er alveg eins. Af ávarpinu sést við hvern er talað: *Jack, sing!* — Jack, syngdu! *Jack and Helen, sing!* — Jack og Helen, syngið!"
+      },
+      {
+       "id": "g2.2",
+       "en": "sing!, count!, open!, answer!, come!, go!",
+       "lv": "syngið!, teljið!, opnið!, svarið!, komið!, farið!"
+      }
+     ]
+    },
+    {
+     "title": "3. Kurteisleg skipun",
+     "id": "g-usted",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Engin sérstök kurteisismynd er til. Til að biðja kurteislega er *please* — vinsamlegast — bætt við. Fremst í setningu er ekki sett komma á eftir því, en aftast er komma á undan *please*."
+      },
+      {
+       "id": "g3.2",
+       "en": "Please sing! Sing, please!",
+       "lv": "Vinsamlegast syngið!"
+      },
+      {
+       "id": "g3.3",
+       "en": "Please open the window! Open the window, please!",
+       "lv": "Vinsamlegast opnið gluggann!"
+      },
+      {
+       "id": "g3.4",
+       "lv": "Í ávarpi merkir *Mrs* með ættarnafni „frú“ og *Mr* með ættarnafni „herra“: *Mrs Miller* — frú Miller, *Mr Miller* — herra Miller. Enginn greinir er á undan þeim."
+      }
+     ]
+    },
+    {
+     "title": "4. Neitaður boðháttur: *don't*",
+     "id": "g-dont",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Ef eitthvað má ekki eða á ekki að gera er *don't* sett á undan sögninni. Óstytta myndin er *do not*."
+      },
+      {
+       "id": "g4.2",
+       "en": "Don't sing! Don't open the window!",
+       "lv": "Syngdu ekki! Opnaðu ekki gluggann!"
+      },
+      {
+       "id": "g4.3",
+       "en": "Please don't go!",
+       "lv": "Vinsamlegast farðu ekki! Vinsamlegast farið ekki!"
+      }
+     ]
+    },
+    {
+     "title": "5. *count* — telja",
+     "id": "g-contar",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "I count",
+       "lv": "ég tel"
+      },
+      {
+       "id": "g5.2",
+       "en": "you count",
+       "lv": "þú telur"
+      },
+      {
+       "id": "g5.3",
+       "en": "he / she counts",
+       "lv": "hann / hún telur"
+      },
+      {
+       "id": "g5.4",
+       "en": "we count",
+       "lv": "við teljum"
+      },
+      {
+       "id": "g5.5",
+       "en": "you count",
+       "lv": "þið teljið"
+      },
+      {
+       "id": "g5.6",
+       "en": "they count",
+       "lv": "þeir / þær telja"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Æfing",
+   "intro": "Nefndu þrjár skipanir: venjulega, neitaða og kurteislega.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "ask: Ask! / Don't ask! / Please ask!",
+       "lv": "spyrja — spyrðu! / spyrðu ekki! / vinsamlegast spyrjið!"
+      },
+      {
+       "id": "u.2",
+       "en": "answer: Answer! / Don't answer! / Please answer!",
+       "lv": "svara — svaraðu! / svaraðu ekki! / vinsamlegast svarið!"
+      },
+      {
+       "id": "u.3",
+       "en": "praise: Praise him! / Don't praise him! / Please praise him!",
+       "lv": "hrósa — hrósaðu honum! / hrósaðu honum ekki! / vinsamlegast hrósið honum!"
+      },
+      {
+       "id": "u.4",
+       "en": "love: Love him! / Don't love him! / Please love him!",
+       "lv": "elska — elskaðu hann! / elskaðu hann ekki! / vinsamlegast elskið hann!"
+      },
+      {
+       "id": "u.5",
+       "en": "count: Count! / Don't count! / Please count!",
+       "lv": "telja — teldu! / teldu ekki! / vinsamlegast teljið!"
+      },
+      {
+       "id": "u.6",
+       "en": "show: Show it! / Don't show it! / Please show it!",
+       "lv": "sýna — sýndu það! / sýndu það ekki! / vinsamlegast sýnið það!"
+      },
+      {
+       "id": "u.7",
+       "en": "draw: Draw! / Don't draw! / Please draw!",
+       "lv": "teikna — teiknaðu! / teiknaðu ekki! / vinsamlegast teiknið!"
+      },
+      {
+       "id": "u.8",
+       "en": "do sums: Do sums! / Don't do sums! / Please do sums!",
+       "lv": "reikna — reiknaðu! / reiknaðu ekki! / vinsamlegast reiknið!"
+      },
+      {
+       "id": "u.9",
+       "en": "work: Work! / Don't work! / Please work!",
+       "lv": "vinna — vinndu! / vinndu ekki! / vinsamlegast vinnið!"
+      },
+      {
+       "id": "u.10",
+       "en": "come: Come! / Don't come! / Please come!",
+       "lv": "koma — komdu! / komdu ekki! / vinsamlegast komið!"
+      },
+      {
+       "id": "u.11",
+       "en": "go: Go! / Don't go! / Please go!",
+       "lv": "fara — farðu! / farðu ekki! / vinsamlegast farið!"
+      },
+      {
+       "id": "u.12",
+       "en": "stand: Stand! / Don't stand! / Please stand!",
+       "lv": "standa — stattu! / stattu ekki! / vinsamlegast standið!"
+      },
+      {
+       "id": "u.13",
+       "en": "open: Open it! / Don't open it! / Please open it!",
+       "lv": "opna — opnaðu það! / opnaðu það ekki! / vinsamlegast opnið það!"
+      },
+      {
+       "id": "u.14",
+       "en": "sing: Sing! / Don't sing! / Please sing!",
+       "lv": "syngja — syngdu! / syngdu ekki! / vinsamlegast syngið!"
+      },
+      {
+       "id": "u.15",
+       "en": "do: Do it! / Don't do it! / Please do it!",
+       "lv": "gera — gerðu það! / gerðu það ekki! / vinsamlegast gerið það!"
+      },
+      {
+       "id": "u.16",
+       "en": "take: Take it! / Don't take it! / Please take it!",
+       "lv": "taka — taktu það! / taktu það ekki! / vinsamlegast takið það!"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

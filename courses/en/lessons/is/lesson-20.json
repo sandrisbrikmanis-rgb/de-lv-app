@@ -1,0 +1,950 @@
+{
+ "id": "lesson20",
+ "title": "Kennslustund 20",
+ "subtitle": "the house, hæðir, made of (úr hverju), into / out of",
+ "intro": "Tuttugasta kennslustund: hús, hæðir, raðtölur, efni með made of og tímaorð.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Texti / Lestur",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "This house is tall.",
+       "lv": "Þetta hús er hátt."
+      },
+      {
+       "id": "d.2",
+       "en": "It has four floors.",
+       "lv": "Það hefur fjórar hæðir."
+      },
+      {
+       "id": "d.3",
+       "en": "There are windows and doors in the outside walls.",
+       "lv": "Á útveggjunum eru gluggar og dyr."
+      },
+      {
+       "id": "d.4",
+       "en": "The outside walls are made of stone.",
+       "lv": "Útveggirnir eru úr steini."
+      },
+      {
+       "id": "d.5",
+       "en": "The inside walls and the doors are made of wood.",
+       "lv": "Innveggirnir og hurðirnar eru úr viði."
+      },
+      {
+       "id": "d.6",
+       "en": "The windows are made of glass.",
+       "lv": "Gluggarnir eru úr gleri."
+      },
+      {
+       "id": "d.7",
+       "en": "There are ten flats in the house.",
+       "lv": "Í húsinu eru tíu íbúðir."
+      },
+      {
+       "id": "d.8",
+       "en": "Each flat has three rooms, a hall and a kitchen.",
+       "lv": "Í hverri íbúð eru þrjú herbergi, forstofa og eldhús."
+      },
+      {
+       "id": "d.9",
+       "en": "Under the roof there is an attic.",
+       "lv": "Undir þakinu er háaloft."
+      },
+      {
+       "id": "d.10",
+       "en": "Under the house there is a cellar.",
+       "lv": "Undir húsinu er kjallari."
+      },
+      {
+       "id": "d.11",
+       "en": "There are three chimneys on the roof.",
+       "lv": "Á þakinu eru þrír reykháfar."
+      },
+      {
+       "id": "d.12",
+       "en": "The chimney sweep is climbing onto the roof. He is cleaning the chimneys.",
+       "lv": "Sótarinn er að klifra upp á þakið. Hann er að hreinsa reykháfana."
+      },
+      {
+       "id": "d.13",
+       "en": "The city has many houses.",
+       "lv": "Í borginni eru mörg hús."
+      },
+      {
+       "id": "d.14",
+       "en": "There are many flats in the houses.",
+       "lv": "Í húsunum eru margar íbúðir."
+      },
+      {
+       "id": "d.15",
+       "en": "Many people live in the flats.",
+       "lv": "Í íbúðunum býr margt fólk."
+      },
+      {
+       "id": "d.16",
+       "en": "All the people work.",
+       "lv": "Allt fólkið vinnur."
+      },
+      {
+       "id": "d.17",
+       "en": "All the people have to work.",
+       "lv": "Allt fólkið þarf að vinna."
+      },
+      {
+       "id": "d.18",
+       "en": "We live on the third floor.",
+       "lv": "Við búum á fjórðu hæð."
+      },
+      {
+       "id": "d.19",
+       "en": "I have to carry the firewood up to the third floor.",
+       "lv": "Ég þarf að bera eldiviðinn upp á fjórðu hæð."
+      },
+      {
+       "id": "d.20",
+       "en": "I am carrying the firewood to the kitchen.",
+       "lv": "Ég er að bera eldiviðinn í eldhúsið."
+      },
+      {
+       "id": "d.21",
+       "en": "I am putting the firewood into the stove.",
+       "lv": "Ég er að setja eldiviðinn í ofninn."
+      },
+      {
+       "id": "d.22",
+       "en": "I am lighting the firewood.",
+       "lv": "Ég er að kveikja í eldiviðnum."
+      },
+      {
+       "id": "d.23",
+       "en": "Soon the firewood is burning with a clear, bright flame.",
+       "lv": "Bráðum brennur eldiviðurinn með björtum og skærum loga."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Orð",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "the house",
+       "lv": "húsið",
+       "ipa": "ðe hás"
+      },
+      {
+       "id": "v.2",
+       "en": "the floor",
+       "lv": "hæðin; gólfið",
+       "ipa": "ðe flo:"
+      },
+      {
+       "id": "v.3",
+       "en": "the stone wall",
+       "lv": "steinveggurinn",
+       "ipa": "ðe stón wo:l"
+      },
+      {
+       "id": "v.4",
+       "en": "the stone",
+       "lv": "steinninn",
+       "ipa": "ðe stón"
+      },
+      {
+       "id": "v.5",
+       "en": "the wood",
+       "lv": "viðurinn (efni)",
+       "ipa": "ðe wúd"
+      },
+      {
+       "id": "v.6",
+       "en": "the firewood",
+       "lv": "eldiviðurinn",
+       "ipa": "ðe FÆewúd"
+      },
+      {
+       "id": "v.7",
+       "en": "the glass",
+       "lv": "glerið",
+       "ipa": "ðe gla:s"
+      },
+      {
+       "id": "v.8",
+       "en": "made of glass",
+       "lv": "úr gleri",
+       "ipa": "meid ov gla:s"
+      },
+      {
+       "id": "v.9",
+       "en": "the flat",
+       "lv": "íbúðin",
+       "ipa": "ðe flät"
+      },
+      {
+       "id": "v.10",
+       "en": "the hall",
+       "lv": "forstofan",
+       "ipa": "ðe ho:l"
+      },
+      {
+       "id": "v.11",
+       "en": "the kitchen",
+       "lv": "eldhúsið",
+       "ipa": "ðe KItshin"
+      },
+      {
+       "id": "v.12",
+       "en": "the roof",
+       "lv": "þakið",
+       "ipa": "ðe rú:f"
+      },
+      {
+       "id": "v.13",
+       "en": "the attic",
+       "lv": "háaloftið",
+       "ipa": "ðí ÄTik"
+      },
+      {
+       "id": "v.14",
+       "en": "the cellar",
+       "lv": "kjallarinn",
+       "ipa": "ðe SEla"
+      },
+      {
+       "id": "v.15",
+       "en": "the chimney",
+       "lv": "reykháfurinn",
+       "ipa": "ðe TSHIMni"
+      },
+      {
+       "id": "v.16",
+       "en": "the chimney sweep",
+       "lv": "sótarinn",
+       "ipa": "ðe TSHIMni swíp"
+      },
+      {
+       "id": "v.17",
+       "en": "the city",
+       "lv": "borgin",
+       "ipa": "ðe SIti"
+      },
+      {
+       "id": "v.18",
+       "en": "live",
+       "lv": "búa, lifa",
+       "ipa": "liv"
+      },
+      {
+       "id": "v.19",
+       "en": "carry",
+       "lv": "bera",
+       "ipa": "KÄri"
+      },
+      {
+       "id": "v.20",
+       "en": "climb",
+       "lv": "klifra, fara (upp)",
+       "ipa": "klæm"
+      },
+      {
+       "id": "v.21",
+       "en": "put into",
+       "lv": "setja í, stinga í",
+       "ipa": "pút INtú"
+      },
+      {
+       "id": "v.22",
+       "en": "the stove",
+       "lv": "ofninn",
+       "ipa": "ðe stóv"
+      },
+      {
+       "id": "v.23",
+       "en": "light",
+       "lv": "kveikja í",
+       "ipa": "læt"
+      },
+      {
+       "id": "v.24",
+       "en": "soon",
+       "lv": "bráðum",
+       "ipa": "sú:n"
+      },
+      {
+       "id": "v.25",
+       "en": "burn",
+       "lv": "brenna, loga",
+       "ipa": "bö:n"
+      },
+      {
+       "id": "v.26",
+       "en": "the flame",
+       "lv": "loginn",
+       "ipa": "ðe fleim"
+      },
+      {
+       "id": "v.27",
+       "en": "clear",
+       "lv": "bjartur, tær",
+       "ipa": "klía"
+      },
+      {
+       "id": "v.28",
+       "en": "bright",
+       "lv": "skær, bjartur",
+       "ipa": "bræt"
+      },
+      {
+       "id": "v.29",
+       "en": "the door",
+       "lv": "hurðin",
+       "ipa": "ðe do:"
+      },
+      {
+       "id": "v.30",
+       "en": "the window",
+       "lv": "glugginn",
+       "ipa": "ðe WINdó"
+      },
+      {
+       "id": "v.31",
+       "en": "the person, the people",
+       "lv": "manneskjan, fólkið",
+       "ipa": "ðe PÖ:sen, ðe PÍpl"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Málfræði",
+   "groups": [
+    {
+     "title": "Hæð og íbúð",
+     "id": "g-stavs",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Í Bretlandi er fyrsta hæðin *the ground floor*, en *the first floor* er sú sem við köllum aðra hæð. Þess vegna er „fjórða hæð“ *the third floor*. Í Bandaríkjunum eru hæðir taldar eins og í íslensku."
+      },
+      {
+       "id": "g1.2",
+       "en": "We live on the third floor.",
+       "lv": "Við búum á fjórðu hæð."
+      },
+      {
+       "id": "g1.3",
+       "en": "The flat has three rooms.",
+       "lv": "Íbúðin er með þrjú herbergi."
+      },
+      {
+       "id": "g1.4",
+       "lv": "Á hæð — *on*: *on the third floor*. Í íbúð — *in*: *in the flat*. *floor* merkir líka „gólf“."
+      }
+     ]
+    },
+    {
+     "title": "Raðtölur",
+     "id": "g-karta",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Raðtölur eru yfirleitt myndaðar með -th: *four* → *fourth*. Þrjár þær fyrstu þarf að læra. Á undan er yfirleitt *the*: *the second house* — annað húsið. Þær breytast ekki eftir kyni."
+      },
+      {
+       "id": "g2.2",
+       "en": "first",
+       "lv": "fyrsti, fyrsta"
+      },
+      {
+       "id": "g2.3",
+       "en": "second",
+       "lv": "annar, önnur"
+      },
+      {
+       "id": "g2.4",
+       "en": "third",
+       "lv": "þriðji, þriðja"
+      },
+      {
+       "id": "g2.5",
+       "en": "fourth",
+       "lv": "fjórði, fjórða"
+      },
+      {
+       "id": "g2.6",
+       "en": "fifth",
+       "lv": "fimmti, fimmta"
+      }
+     ]
+    },
+    {
+     "title": "Úr hverju? — *made of* + efni",
+     "id": "g-de",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Efnið sem eitthvað er úr er nefnt með *made of*, án greinis. Í spurningu er *of* aftast: *What are the doors made of?* — Úr hverju eru hurðirnar?"
+      },
+      {
+       "id": "g3.2",
+       "en": "The outside walls are made of stone.",
+       "lv": "Útveggirnir eru úr steini."
+      },
+      {
+       "id": "g3.3",
+       "en": "The doors are made of wood.",
+       "lv": "Hurðirnar eru úr viði."
+      },
+      {
+       "id": "g3.4",
+       "en": "The windows are made of glass.",
+       "lv": "Gluggarnir eru úr gleri."
+      },
+      {
+       "id": "g3.5",
+       "lv": "*wall* er notað bæði um veggi inni í húsi og um múra. Útveggir húss eru *the outside walls*, en stakur steinveggur — *a stone wall*."
+      }
+     ]
+    },
+    {
+     "title": "Hvenær? — tímaorð",
+     "id": "g-kad",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Í ensku er „hvenær?“ *when?*. Orðið *ago* (fyrir …) stendur á eftir tímanum, ekki á undan. Algeng tímaorð:"
+      },
+      {
+       "id": "g4.2",
+       "en": "during the day",
+       "lv": "á daginn"
+      },
+      {
+       "id": "g4.3",
+       "en": "at night",
+       "lv": "á nóttunni"
+      },
+      {
+       "id": "g4.4",
+       "en": "in summer",
+       "lv": "á sumrin"
+      },
+      {
+       "id": "g4.5",
+       "en": "in January",
+       "lv": "í janúar"
+      },
+      {
+       "id": "g4.6",
+       "en": "three days ago",
+       "lv": "fyrir þremur dögum"
+      }
+     ]
+    },
+    {
+     "title": "*into*, *onto*, *out of*",
+     "id": "g-al",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Hvar? — *in* (í) og *on* (á). Hvert? — *into* og *onto*. „Út úr“ er *out of*."
+      },
+      {
+       "id": "g5.2",
+       "en": "He is climbing onto the roof.",
+       "lv": "Hann er að klifra upp á þakið. (hvert?)"
+      },
+      {
+       "id": "g5.3",
+       "en": "He is standing on the roof.",
+       "lv": "Hann stendur á þakinu. (hvar?)"
+      },
+      {
+       "id": "g5.4",
+       "en": "into the kitchen, out of the house",
+       "lv": "inn í eldhúsið (hvert?), út úr húsinu"
+      },
+      {
+       "id": "g5.5",
+       "en": "in the flat",
+       "lv": "í íbúðinni (hvar?)"
+      }
+     ]
+    },
+    {
+     "title": "Nafnorð + nafnorð",
+     "id": "g-salikt",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Í ensku eru tvö nafnorð oft sett hlið við hlið. Aðalorðið er það síðara en það fyrra segir af hvaða tagi hluturinn er. Sum eru skrifuð í tvennu lagi, önnur í einu."
+      },
+      {
+       "id": "g6.2",
+       "en": "the kitchen door",
+       "lv": "eldhúshurðin"
+      },
+      {
+       "id": "g6.3",
+       "en": "the stone house",
+       "lv": "steinhúsið"
+      },
+      {
+       "id": "g6.4",
+       "en": "the chimney sweep",
+       "lv": "sótarinn"
+      },
+      {
+       "id": "g6.5",
+       "en": "the fire + the wood = the firewood",
+       "lv": "eldiviðurinn"
+      }
+     ]
+    },
+    {
+     "title": "*light* — kveikja í",
+     "id": "g-encender",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Orðið *light* hefur nokkrar merkingar: „kveikja í“, „ljós“ og „léttur“ eða „bjartur“. Merkingin sést af setningunni."
+      },
+      {
+       "id": "g7.1",
+       "en": "I light",
+       "lv": "ég kveiki í"
+      },
+      {
+       "id": "g7.2",
+       "en": "you light",
+       "lv": "þú kveikir í"
+      },
+      {
+       "id": "g7.3",
+       "en": "he / she lights",
+       "lv": "hann / hún kveikir í"
+      },
+      {
+       "id": "g7.4",
+       "en": "we light",
+       "lv": "við kveikjum í"
+      },
+      {
+       "id": "g7.5",
+       "en": "you light",
+       "lv": "þið kveikið í"
+      },
+      {
+       "id": "g7.6",
+       "en": "they light",
+       "lv": "þeir / þær kveikja í"
+      }
+     ]
+    },
+    {
+     "title": "*carry* og *climb*",
+     "id": "g-subir",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "*carry* — bera, *climb* — klifra. Ef borið er upp er *up* bætt við. Á eftir *he* og *she*: *he carries* (y → ies), *he climbs*."
+      },
+      {
+       "id": "g8.2",
+       "en": "I am carrying the firewood up to the third floor.",
+       "lv": "Ég er að bera eldiviðinn upp á fjórðu hæð."
+      },
+      {
+       "id": "g8.3",
+       "en": "The chimney sweep is climbing onto the roof.",
+       "lv": "Sótarinn er að klifra upp á þakið."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Framburður",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Stafurinn b í lok orðsins *climb* er ekki borinn fram: (klæm)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Stafirnir oo eru bornir fram ýmist langir eða stuttir: *roof* (rú:f), *soon* (sú:n), en *wood* (wúd)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Stafirnir tch hljóma eins og tsh og ch hljómar líka yfirleitt eins og tsh: *chimney* (TSHIMni), *kitchen* (KItshin)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Stafirnir gh í orðunum *light* (læt) og *bright* (bræt) eru ekki bornir fram."
+      },
+      {
+       "id": "i.5",
+       "lv": "Í orðunum *door* (do:) og *floor* (flo:) eru oo borin fram eins og langt o (o:), en r er ekki borið fram í Bretlandi."
+      },
+      {
+       "id": "i.6",
+       "lv": "Í orðinu *live* er i stutt og síðasta e er ekki borið fram: (liv)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Æfing",
+   "intro": "Hvar? — *in* eða *on*, hvert? — *into*. Mundu: *in front of*, en *under* og *cross* eru án *of*.",
+   "groups": [
+    {
+     "title": "Settu inn *in*, *on*, *into*, *of* eða *the*",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "en": "The wolf lives ... the forest.",
+       "answer": "The wolf lives in the forest."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "en": "This man lives ... the house.",
+       "answer": "This man lives in the house."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "en": "The chimney sweep is standing ... the roof.",
+       "answer": "The chimney sweep is standing on the roof."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "en": "The farmer works ... the field.",
+       "answer": "The farmer works in the field."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "en": "The farmer is working ... the meadow.",
+       "answer": "The farmer is working in the meadow."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "en": "The woodcutter is sawing the wood ... the barn.",
+       "answer": "The woodcutter is sawing the wood in the barn."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "en": "The pupil is putting the glass ... the table.",
+       "answer": "The pupil is putting the glass on the table."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "en": "The hunter is going ... the forest.",
+       "answer": "The hunter is going into the forest."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "en": "The cat is crawling under ... bench.",
+       "answer": "The cat is crawling under the bench."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "en": "The ball is rolling under ... wardrobe.",
+       "answer": "The ball is rolling under the wardrobe."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "en": "This man is crossing ... bridge.",
+       "answer": "This man is crossing the bridge."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "en": "That man is standing under ... bridge.",
+       "answer": "That man is standing under the bridge."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "en": "There is a mirror ... the wall.",
+       "answer": "There is a mirror on the wall."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "en": "The brother is putting the vase in front ... the mirror.",
+       "answer": "The brother is putting the vase in front of the mirror."
+      },
+      {
+       "id": "f.15",
+       "type": "fill",
+       "en": "The child likes running ... the street.",
+       "answer": "The child likes running into the street."
+      },
+      {
+       "id": "f.16",
+       "type": "fill",
+       "en": "The child likes playing ... the street.",
+       "answer": "The child likes playing in the street."
+      },
+      {
+       "id": "f.17",
+       "type": "fill",
+       "en": "The child likes playing ... the garden.",
+       "answer": "The child likes playing in the garden."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Þýddu",
+   "intro": "Segðu á ensku. Svarið birtist síðan á spjaldinu.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Hvað er hátt?",
+       "en": "What is tall?",
+       "also": [
+        "What's tall?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Hvað hefur húsið margar hæðir?",
+       "en": "How many floors does the house have?",
+       "also": [
+        "How many floors has the house got?",
+        "How many floors are there in the house?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Hvar eru gluggar og dyr?",
+       "en": "Where are the windows and doors?",
+       "also": [
+        "Where are the windows and the doors?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Úr hverju eru útveggirnir?",
+       "en": "What are the outside walls made of?",
+       "also": [
+        "What are the walls made of?",
+        "What are the stone walls made of?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Úr hverju eru hurðirnar?",
+       "en": "What are the doors made of?",
+       "also": [
+        "What is the door made of?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Úr hverju eru gluggarnir?",
+       "en": "What are the windows made of?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Hvar eru tíu íbúðir?",
+       "en": "Where are there ten flats?",
+       "also": [
+        "Where are the ten flats?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Hvað er í hverri íbúð?",
+       "en": "What is there in each flat?",
+       "also": [
+        "What is in each flat?",
+        "What does each flat have?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Hvar er kjallarinn?",
+       "en": "Where is the cellar?",
+       "also": [
+        "Where's the cellar?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Hvar er háaloftið?",
+       "en": "Where is the attic?",
+       "also": [
+        "Where's the attic?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Hvar eru þrír reykháfar?",
+       "en": "Where are there three chimneys?",
+       "also": [
+        "Where are the three chimneys?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Hvert er sótarinn að klifra?",
+       "en": "Where is the chimney sweep climbing?",
+       "also": [
+        "Where is the chimney sweep climbing to?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Hvar stendur hann?",
+       "en": "Where is he standing?",
+       "also": [
+        "Where's he standing?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Hvað er hann að gera?",
+       "en": "What is he doing?",
+       "also": [
+        "What's he doing?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Hvað er í borginni?",
+       "en": "What does the city have?",
+       "also": [
+        "What is there in the city?",
+        "What has the city got?",
+        "What is in the city?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Hvar eru margar íbúðir?",
+       "en": "Where are there many flats?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Hvar býr margt fólk?",
+       "en": "Where do many people live?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Hver vinnur?",
+       "en": "Who works?",
+       "also": [
+        "Who is working?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Hver þarf að vinna?",
+       "en": "Who has to work?",
+       "also": [
+        "Who must work?"
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Á hvaða hæð býrð þú?",
+       "en": "Which floor do you live on?",
+       "also": [
+        "What floor do you live on?"
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Hvert þarft þú að bera eldiviðinn?",
+       "en": "Where do you have to carry the firewood?",
+       "also": [
+        "Where do you have to carry the firewood to?",
+        "Where must you carry the firewood?"
+       ]
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Hvert ert þú að setja eldiviðinn?",
+       "en": "Where are you putting the firewood?",
+       "also": [
+        "Where do you put the firewood?"
+       ]
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Í hverju ert þú að kveikja?",
+       "en": "What are you lighting?",
+       "also": [
+        "What do you light?"
+       ]
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Hvað logar skært?",
+       "en": "What is burning brightly?",
+       "also": [
+        "What burns brightly?"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

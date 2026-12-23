@@ -1,0 +1,717 @@
+{
+ "id": "pageVerbs",
+ "title": "Undirstöðuatriði um sagnir",
+ "subtitle": "come, comes, coming; sagnir úr 1. og 2. kennslustund",
+ "intro": "Sagnir úr 1. og 2. kennslustund og myndir þeirra í nútíð.",
+ "sections": [
+  {
+   "key": "formas",
+   "title": "Þrjár mikilvægustu myndirnar",
+   "groups": [
+    {
+     "title": "Grunnmynd, -s og -ing",
+     "items": [
+      {
+       "id": "r.0",
+       "lv": "Ensk sögn hefur fáar myndir í nútíð: grunnmynd, mynd með -s og mynd með -ing."
+      },
+      {
+       "id": "r.1",
+       "en": "I sing, you sing, we sing, they sing",
+       "lv": "grunnmynd — í næstum öllum persónum"
+      },
+      {
+       "id": "r.2",
+       "en": "he sings, she sings, it sings",
+       "lv": "mynd með -s — aðeins á eftir *he*, *she* og *it*"
+      },
+      {
+       "id": "r.3",
+       "en": "I am singing",
+       "lv": "mynd með -ing — með *am*, *is* eða *are* um það sem gerist einmitt núna"
+      },
+      {
+       "id": "r.4",
+       "lv": "Sumar sagnir fá -es: *go* → *goes*, *do* → *does*. Framburðurinn er *goes* (góz), en *does* (daz)."
+      },
+      {
+       "id": "r.5",
+       "lv": "Á eftir öðrum sögnum og í orðalistum stendur oft *to* á undan grunnmyndinni: *to sing* — að syngja. Í orðabók er leitað án *to*."
+      }
+     ]
+    },
+    {
+     "title": "*be* — vera",
+     "id": "g-be",
+     "items": [
+      {
+       "id": "be.0",
+       "lv": "Aðeins sögnin *be* hefur þrjár ólíkar myndir í nútíð: *am*, *is*, *are*. Þær þarf að læra."
+      },
+      {
+       "id": "be.1",
+       "en": "I am",
+       "lv": "ég er"
+      },
+      {
+       "id": "be.2",
+       "en": "you are",
+       "lv": "þú ert"
+      },
+      {
+       "id": "be.3",
+       "en": "he / she / it is",
+       "lv": "hann / hún / það er"
+      },
+      {
+       "id": "be.4",
+       "en": "we are",
+       "lv": "við erum"
+      },
+      {
+       "id": "be.5",
+       "en": "you are",
+       "lv": "þið eruð"
+      },
+      {
+       "id": "be.6",
+       "en": "they are",
+       "lv": "þeir / þær eru"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l1",
+   "title": "Sagnir úr 1. kennslustund",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v1.1",
+       "en": "come",
+       "lv": "koma",
+       "ipa": "kam"
+      },
+      {
+       "id": "v1.2",
+       "en": "go",
+       "lv": "fara, ganga",
+       "ipa": "gó"
+      },
+      {
+       "id": "v1.3",
+       "en": "stand",
+       "lv": "standa",
+       "ipa": "ständ"
+      },
+      {
+       "id": "v1.4",
+       "en": "sing",
+       "lv": "syngja",
+       "ipa": "sing"
+      }
+     ]
+    },
+    {
+     "title": "*come*",
+     "id": "g-come",
+     "items": [
+      {
+       "id": "come.1",
+       "en": "I come",
+       "lv": "ég kem"
+      },
+      {
+       "id": "come.2",
+       "en": "you come",
+       "lv": "þú kemur"
+      },
+      {
+       "id": "come.3",
+       "en": "he / she comes",
+       "lv": "hann / hún kemur"
+      },
+      {
+       "id": "come.4",
+       "en": "we come",
+       "lv": "við komum"
+      },
+      {
+       "id": "come.5",
+       "en": "you come",
+       "lv": "þið komið"
+      },
+      {
+       "id": "come.6",
+       "en": "they come",
+       "lv": "þeir / þær koma"
+      }
+     ]
+    },
+    {
+     "title": "*go*",
+     "id": "g-go",
+     "items": [
+      {
+       "id": "go.1",
+       "en": "I go",
+       "lv": "ég fer"
+      },
+      {
+       "id": "go.2",
+       "en": "you go",
+       "lv": "þú ferð"
+      },
+      {
+       "id": "go.3",
+       "en": "he / she goes",
+       "lv": "hann / hún fer"
+      },
+      {
+       "id": "go.4",
+       "en": "we go",
+       "lv": "við förum"
+      },
+      {
+       "id": "go.5",
+       "en": "you go",
+       "lv": "þið farið"
+      },
+      {
+       "id": "go.6",
+       "en": "they go",
+       "lv": "þeir / þær fara"
+      }
+     ]
+    },
+    {
+     "title": "*stand*",
+     "id": "g-stand",
+     "items": [
+      {
+       "id": "stand.1",
+       "en": "I stand",
+       "lv": "ég stend"
+      },
+      {
+       "id": "stand.2",
+       "en": "you stand",
+       "lv": "þú stendur"
+      },
+      {
+       "id": "stand.3",
+       "en": "he / she stands",
+       "lv": "hann / hún stendur"
+      },
+      {
+       "id": "stand.4",
+       "en": "we stand",
+       "lv": "við stöndum"
+      },
+      {
+       "id": "stand.5",
+       "en": "you stand",
+       "lv": "þið standið"
+      },
+      {
+       "id": "stand.6",
+       "en": "they stand",
+       "lv": "þeir / þær standa"
+      }
+     ]
+    },
+    {
+     "title": "*sing*",
+     "id": "g-sing",
+     "items": [
+      {
+       "id": "sing.1",
+       "en": "I sing",
+       "lv": "ég syng"
+      },
+      {
+       "id": "sing.2",
+       "en": "you sing",
+       "lv": "þú syngur"
+      },
+      {
+       "id": "sing.3",
+       "en": "he / she sings",
+       "lv": "hann / hún syngur"
+      },
+      {
+       "id": "sing.4",
+       "en": "we sing",
+       "lv": "við syngjum"
+      },
+      {
+       "id": "sing.5",
+       "en": "you sing",
+       "lv": "þið syngið"
+      },
+      {
+       "id": "sing.6",
+       "en": "they sing",
+       "lv": "þeir / þær syngja"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Sagnir úr 2. kennslustund",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v2.1",
+       "en": "play",
+       "lv": "leika sér; spila",
+       "ipa": "plei"
+      },
+      {
+       "id": "v2.2",
+       "en": "work",
+       "lv": "vinna",
+       "ipa": "wö:k"
+      },
+      {
+       "id": "v2.3",
+       "en": "ask",
+       "lv": "spyrja",
+       "ipa": "a:sk"
+      },
+      {
+       "id": "v2.4",
+       "en": "answer",
+       "lv": "svara",
+       "ipa": "A:Nsa"
+      },
+      {
+       "id": "v2.5",
+       "en": "do sums",
+       "lv": "reikna",
+       "ipa": "dú: samz"
+      },
+      {
+       "id": "v2.6",
+       "en": "draw",
+       "lv": "teikna",
+       "ipa": "dro:"
+      },
+      {
+       "id": "v2.7",
+       "en": "do",
+       "lv": "gera",
+       "ipa": "dú:"
+      }
+     ]
+    },
+    {
+     "title": "*play*",
+     "id": "g-play",
+     "items": [
+      {
+       "id": "play.1",
+       "en": "I play",
+       "lv": "ég leik mér"
+      },
+      {
+       "id": "play.2",
+       "en": "you play",
+       "lv": "þú leikur þér"
+      },
+      {
+       "id": "play.3",
+       "en": "he / she plays",
+       "lv": "hann / hún leikur sér"
+      },
+      {
+       "id": "play.4",
+       "en": "we play",
+       "lv": "við leikum okkur"
+      },
+      {
+       "id": "play.5",
+       "en": "you play",
+       "lv": "þið leikið ykkur"
+      },
+      {
+       "id": "play.6",
+       "en": "they play",
+       "lv": "þeir / þær leika sér"
+      }
+     ]
+    },
+    {
+     "title": "*work*",
+     "id": "g-work",
+     "items": [
+      {
+       "id": "work.1",
+       "en": "I work",
+       "lv": "ég vinn"
+      },
+      {
+       "id": "work.2",
+       "en": "you work",
+       "lv": "þú vinnur"
+      },
+      {
+       "id": "work.3",
+       "en": "he / she works",
+       "lv": "hann / hún vinnur"
+      },
+      {
+       "id": "work.4",
+       "en": "we work",
+       "lv": "við vinnum"
+      },
+      {
+       "id": "work.5",
+       "en": "you work",
+       "lv": "þið vinnið"
+      },
+      {
+       "id": "work.6",
+       "en": "they work",
+       "lv": "þeir / þær vinna"
+      }
+     ]
+    },
+    {
+     "title": "*ask*",
+     "id": "g-ask",
+     "items": [
+      {
+       "id": "ask.1",
+       "en": "I ask",
+       "lv": "ég spyr"
+      },
+      {
+       "id": "ask.2",
+       "en": "you ask",
+       "lv": "þú spyrð"
+      },
+      {
+       "id": "ask.3",
+       "en": "he / she asks",
+       "lv": "hann / hún spyr"
+      },
+      {
+       "id": "ask.4",
+       "en": "we ask",
+       "lv": "við spyrjum"
+      },
+      {
+       "id": "ask.5",
+       "en": "you ask",
+       "lv": "þið spyrjið"
+      },
+      {
+       "id": "ask.6",
+       "en": "they ask",
+       "lv": "þeir / þær spyrja"
+      }
+     ]
+    },
+    {
+     "title": "*answer*",
+     "id": "g-answer",
+     "items": [
+      {
+       "id": "answer.1",
+       "en": "I answer",
+       "lv": "ég svara"
+      },
+      {
+       "id": "answer.2",
+       "en": "you answer",
+       "lv": "þú svarar"
+      },
+      {
+       "id": "answer.3",
+       "en": "he / she answers",
+       "lv": "hann / hún svarar"
+      },
+      {
+       "id": "answer.4",
+       "en": "we answer",
+       "lv": "við svörum"
+      },
+      {
+       "id": "answer.5",
+       "en": "you answer",
+       "lv": "þið svarið"
+      },
+      {
+       "id": "answer.6",
+       "en": "they answer",
+       "lv": "þeir / þær svara"
+      }
+     ]
+    },
+    {
+     "title": "*do sums*",
+     "id": "g-sums",
+     "items": [
+      {
+       "id": "sums.1",
+       "en": "I do sums",
+       "lv": "ég reikna"
+      },
+      {
+       "id": "sums.2",
+       "en": "you do sums",
+       "lv": "þú reiknar"
+      },
+      {
+       "id": "sums.3",
+       "en": "he / she does sums",
+       "lv": "hann / hún reiknar"
+      },
+      {
+       "id": "sums.4",
+       "en": "we do sums",
+       "lv": "við reiknum"
+      },
+      {
+       "id": "sums.5",
+       "en": "you do sums",
+       "lv": "þið reiknið"
+      },
+      {
+       "id": "sums.6",
+       "en": "they do sums",
+       "lv": "þeir / þær reikna"
+      }
+     ]
+    },
+    {
+     "title": "*draw*",
+     "id": "g-draw",
+     "items": [
+      {
+       "id": "draw.1",
+       "en": "I draw",
+       "lv": "ég teikna"
+      },
+      {
+       "id": "draw.2",
+       "en": "you draw",
+       "lv": "þú teiknar"
+      },
+      {
+       "id": "draw.3",
+       "en": "he / she draws",
+       "lv": "hann / hún teiknar"
+      },
+      {
+       "id": "draw.4",
+       "en": "we draw",
+       "lv": "við teiknum"
+      },
+      {
+       "id": "draw.5",
+       "en": "you draw",
+       "lv": "þið teiknið"
+      },
+      {
+       "id": "draw.6",
+       "en": "they draw",
+       "lv": "þeir / þær teikna"
+      }
+     ]
+    },
+    {
+     "title": "*do*",
+     "id": "g-do",
+     "items": [
+      {
+       "id": "do.1",
+       "en": "I do",
+       "lv": "ég geri"
+      },
+      {
+       "id": "do.2",
+       "en": "you do",
+       "lv": "þú gerir"
+      },
+      {
+       "id": "do.3",
+       "en": "he / she does",
+       "lv": "hann / hún gerir"
+      },
+      {
+       "id": "do.4",
+       "en": "we do",
+       "lv": "við gerum"
+      },
+      {
+       "id": "do.5",
+       "en": "you do",
+       "lv": "þið gerið"
+      },
+      {
+       "id": "do.6",
+       "en": "they do",
+       "lv": "þeir / þær gera"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ing",
+   "title": "Hvað gerist einmitt núna?",
+   "groups": [
+    {
+     "title": "*play* með -ing",
+     "id": "g-ing",
+     "items": [
+      {
+       "id": "i.0",
+       "lv": "Um það sem gerist á þessari stundu er sagt *am*, *is* eða *are* + sögn með -ing. Í íslensku er þá oft notað „vera að“ og nafnháttur."
+      },
+      {
+       "id": "i.1",
+       "en": "I am playing",
+       "lv": "ég er (núna) að leika mér"
+      },
+      {
+       "id": "i.2",
+       "en": "you are playing",
+       "lv": "þú ert (núna) að leika þér"
+      },
+      {
+       "id": "i.3",
+       "en": "he / she is playing",
+       "lv": "hann / hún er (núna) að leika sér"
+      },
+      {
+       "id": "i.4",
+       "en": "we are playing",
+       "lv": "við erum (núna) að leika okkur"
+      },
+      {
+       "id": "i.5",
+       "en": "you are playing",
+       "lv": "þið eruð (núna) að leika ykkur"
+      },
+      {
+       "id": "i.6",
+       "en": "they are playing",
+       "lv": "þeir / þær eru (núna) að leika sér"
+      }
+     ]
+    },
+    {
+     "title": "Allar sagnir úr 1. og 2. kennslustund með -ing",
+     "items": [
+      {
+       "id": "i2.1",
+       "en": "coming, going, standing, singing",
+       "lv": "koma, fara, standa, syngja"
+      },
+      {
+       "id": "i2.2",
+       "en": "playing, working, asking, answering",
+       "lv": "leika sér, vinna, spyrja, svara"
+      },
+      {
+       "id": "i2.3",
+       "en": "doing sums, drawing, doing",
+       "lv": "reikna, teikna, gera"
+      },
+      {
+       "id": "i2.4",
+       "lv": "Hljóðlaust e í lok orðs fellur brott á undan -ing: *come* → *coming*. En: *be* → *being*, *see* → *seeing*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pagatne",
+   "title": "Myndir í þátíð",
+   "groups": [
+    {
+     "title": "Óreglulegar sagnir",
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Í orðabók eru gefnar þrjár myndir óreglulegrar sagnar: grunnmynd, þátíð og lýsingarháttur þátíðar. Þær þarf að læra saman en í fyrstu kennslustundunum eru þær ekki enn nauðsynlegar."
+      },
+      {
+       "id": "p.1",
+       "en": "come — came — come",
+       "lv": "koma"
+      },
+      {
+       "id": "p.2",
+       "en": "go — went — gone",
+       "lv": "fara, ganga"
+      },
+      {
+       "id": "p.3",
+       "en": "stand — stood — stood",
+       "lv": "standa"
+      },
+      {
+       "id": "p.4",
+       "en": "sing — sang — sung",
+       "lv": "syngja"
+      },
+      {
+       "id": "p.5",
+       "en": "draw — drew — drawn",
+       "lv": "teikna"
+      },
+      {
+       "id": "p.6",
+       "en": "do — did — done",
+       "lv": "gera"
+      },
+      {
+       "id": "p.7",
+       "en": "be — was / were — been",
+       "lv": "vera"
+      }
+     ]
+    },
+    {
+     "title": "Reglulegar sagnir",
+     "items": [
+      {
+       "id": "p2.0",
+       "lv": "Regluleg sögn fær -ed í þátíð og báðar þátíðarmyndirnar eru eins."
+      },
+      {
+       "id": "p2.1",
+       "en": "play — played — played",
+       "lv": "leika sér, spila"
+      },
+      {
+       "id": "p2.2",
+       "en": "work — worked — worked",
+       "lv": "vinna"
+      },
+      {
+       "id": "p2.3",
+       "en": "ask — asked — asked",
+       "lv": "spyrja"
+      },
+      {
+       "id": "p2.4",
+       "en": "answer — answered — answered",
+       "lv": "svara"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,567 @@
+{
+ "id": "lesson1",
+ "title": "Kennslustund 1",
+ "subtitle": "Sagnir í nútíð, orð, málfræði og þýðing",
+ "intro": "Fyrsta kennslustund: sagnir í nútíð, orð, framburður, málfræði og þýðing.",
+ "sections": [
+  {
+   "key": "verbi",
+   "title": "Sagnir í nútíð",
+   "intro": "Sagnir og myndir þeirra í nútíð.",
+   "groups": [
+    {
+     "title": "*come* — koma",
+     "items": [
+      {
+       "id": "k1.1",
+       "en": "I come",
+       "lv": "ég kem"
+      },
+      {
+       "id": "k1.2",
+       "en": "you come",
+       "lv": "þú kemur"
+      },
+      {
+       "id": "k1.3",
+       "en": "he / she comes",
+       "lv": "hann / hún kemur"
+      },
+      {
+       "id": "k1.4",
+       "en": "we come",
+       "lv": "við komum"
+      },
+      {
+       "id": "k1.5",
+       "en": "you come",
+       "lv": "þið komið"
+      },
+      {
+       "id": "k1.6",
+       "en": "they come",
+       "lv": "þeir / þær koma"
+      }
+     ]
+    },
+    {
+     "title": "*go* — fara",
+     "items": [
+      {
+       "id": "k2.1",
+       "en": "I go",
+       "lv": "ég fer"
+      },
+      {
+       "id": "k2.2",
+       "en": "you go",
+       "lv": "þú ferð"
+      },
+      {
+       "id": "k2.3",
+       "en": "he / she goes",
+       "lv": "hann / hún fer"
+      },
+      {
+       "id": "k2.4",
+       "en": "we go",
+       "lv": "við förum"
+      },
+      {
+       "id": "k2.5",
+       "en": "you go",
+       "lv": "þið farið"
+      },
+      {
+       "id": "k2.6",
+       "en": "they go",
+       "lv": "þeir / þær fara"
+      }
+     ]
+    },
+    {
+     "title": "*stand* — standa",
+     "items": [
+      {
+       "id": "k3.1",
+       "en": "I stand",
+       "lv": "ég stend"
+      },
+      {
+       "id": "k3.2",
+       "en": "you stand",
+       "lv": "þú stendur"
+      },
+      {
+       "id": "k3.3",
+       "en": "he / she stands",
+       "lv": "hann / hún stendur"
+      },
+      {
+       "id": "k3.4",
+       "en": "we stand",
+       "lv": "við stöndum"
+      },
+      {
+       "id": "k3.5",
+       "en": "you stand",
+       "lv": "þið standið"
+      },
+      {
+       "id": "k3.6",
+       "en": "they stand",
+       "lv": "þeir / þær standa"
+      }
+     ]
+    },
+    {
+     "title": "*sing* — syngja",
+     "items": [
+      {
+       "id": "k4.1",
+       "en": "I sing",
+       "lv": "ég syng"
+      },
+      {
+       "id": "k4.2",
+       "en": "you sing",
+       "lv": "þú syngur"
+      },
+      {
+       "id": "k4.3",
+       "en": "he / she sings",
+       "lv": "hann / hún syngur"
+      },
+      {
+       "id": "k4.4",
+       "en": "we sing",
+       "lv": "við syngjum"
+      },
+      {
+       "id": "k4.5",
+       "en": "you sing",
+       "lv": "þið syngið"
+      },
+      {
+       "id": "k4.6",
+       "en": "they sing",
+       "lv": "þeir / þær syngja"
+      }
+     ]
+    },
+    {
+     "title": "Dæmi",
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Um það sem gerist einmitt núna er í ensku sagt *am*, *is* eða *are* og sögn með -ing. Útskýringin er í kaflanum „Málfræði“."
+      },
+      {
+       "id": "p.1",
+       "en": "Are you standing? Yes, I am standing.",
+       "lv": "Stendur þú? Já, ég stend."
+      },
+      {
+       "id": "p.2",
+       "en": "Is Albert standing? Yes, he is standing.",
+       "lv": "Stendur Albert? Já, hann stendur."
+      },
+      {
+       "id": "p.3",
+       "en": "Is Martha standing? Yes, she is standing.",
+       "lv": "Stendur Martha? Já, hún stendur."
+      },
+      {
+       "id": "p.4",
+       "en": "Who is coming and singing? Albert and Martha are coming and singing.",
+       "lv": "Hver kemur og syngur? Albert og Martha koma og syngja."
+      },
+      {
+       "id": "p.5",
+       "en": "Are you going? Yes, we are going.",
+       "lv": "Eruð þið að fara? Já, við erum að fara."
+      },
+      {
+       "id": "p.6",
+       "en": "Who is standing and singing? Albert and Martha are standing and singing.",
+       "lv": "Hver stendur og syngur? Albert og Martha standa og syngja."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Orð",
+   "intro": "Framburður orðanna er sýndur í svigum, um það bil, með íslenskum stöfum. Tvípunktur á eftir sérhljóða merkir að hann er langur: a:, ö:, o:, ú:. Langt í er skrifað án tvípunkts. Ef orð er fleiri en eitt atkvæði er áhersluatkvæðið skrifað með hástöfum. Þetta gildir líka í næstu kennslustundum.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "we",
+       "lv": "við",
+       "ipa": "wí"
+      },
+      {
+       "id": "v.2",
+       "lv": "Stafurinn w er borinn fram eins og mjög stutt ú með kringdum vörum, ekki eins og íslenskt v. Í svigum skrifum við hann með w."
+      },
+      {
+       "id": "v.3",
+       "en": "come",
+       "lv": "koma",
+       "ipa": "kam"
+      },
+      {
+       "id": "v.4",
+       "en": "go",
+       "lv": "fara, ganga",
+       "ipa": "gó"
+      },
+      {
+       "id": "v.5",
+       "en": "stand",
+       "lv": "standa",
+       "ipa": "ständ"
+      },
+      {
+       "id": "v.6",
+       "en": "sing",
+       "lv": "syngja",
+       "ipa": "sing"
+      },
+      {
+       "id": "v.7",
+       "en": "you come",
+       "lv": "þú kemur",
+       "ipa": "jú: kam"
+      },
+      {
+       "id": "v.8",
+       "en": "he comes",
+       "lv": "hann kemur",
+       "ipa": "hí kamz"
+      },
+      {
+       "id": "v.9",
+       "en": "she comes",
+       "lv": "hún kemur",
+       "ipa": "shí kamz"
+      },
+      {
+       "id": "v.10",
+       "en": "who?",
+       "lv": "hver?",
+       "ipa": "hú:"
+      },
+      {
+       "id": "v.11",
+       "en": "yes",
+       "lv": "já",
+       "ipa": "jes"
+      },
+      {
+       "id": "v.12",
+       "en": "and",
+       "lv": "og",
+       "ipa": "änd"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Framburður",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Réttur framburður orðanna er sýndur í kennslustundunum með íslenskum stöfum."
+      },
+      {
+       "id": "i.2",
+       "lv": "Í ensku eru orð oft skrifuð öðruvísi en þau eru borin fram. Lærðu því framburðinn um leið og orðið: *come* (kam), *who* (hú:)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Táknið ä í svigum er opið hljóð á milli a og e; opnaðu munninn vel: *stand* (ständ), *and* (änd)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Stafirnir ng í lok orðs eru eitt hljóð gegnum nefið og ekkert g eða k heyrist á eftir, ólíkt því sem er í íslensku. Á undan ng eru a, e og i borin fram óbreytt, ekki sem á, ei og í: *sing* (sing), *singing* (SINGing)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Málfræði",
+   "groups": [
+    {
+     "title": "Nafnháttur",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Grunnmynd sagnar. Í ensku hefur hún enga sérstaka endingu. Á eftir öðrum sögnum og í orðalistum stendur oft *to* á undan henni."
+      },
+      {
+       "id": "g1.2",
+       "en": "to come, to go, to stand, to sing",
+       "lv": "koma, fara, standa, syngja"
+      }
+     ]
+    },
+    {
+     "title": "Endingar í nútíð",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Í venjulegri nútíð er grunnmyndin notuð í næstum öllum persónum. Endingunni -s er aðeins bætt við ef gerandinn er *he*, *she*, *it* eða einn maður eða hlutur: *he sings*, *Martha sings*."
+      },
+      {
+       "id": "g2.2",
+       "en": "sing",
+       "lv": "ég syng, þú syngur, við syngjum, þið syngið, þeir syngja"
+      },
+      {
+       "id": "g2.3",
+       "en": "sing + s = sings",
+       "lv": "hann / hún syngur"
+      },
+      {
+       "id": "g2.4",
+       "en": "go + es = goes",
+       "lv": "hann / hún fer"
+      },
+      {
+       "id": "g2.5",
+       "lv": "Þessi nútíð (*I sing*) er notuð um það sem gerist oft, yfirleitt eða alltaf: *Martha sings.* — Martha syngur (hún gerir það oft)."
+      }
+     ]
+    },
+    {
+     "title": "Hvað gerist einmitt núna?",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Um það sem gerist á þessari stundu er sagt: *am*, *is* eða *are* + sögn með -ing. Í íslensku er þá oft notað „vera að“ og nafnháttur: ég er að syngja. Með sögnum eins og standa og sitja er þó notuð venjuleg nútíð: ég stend."
+      },
+      {
+       "id": "g3.2",
+       "en": "I am singing",
+       "lv": "ég er (núna) að syngja"
+      },
+      {
+       "id": "g3.3",
+       "en": "you are singing",
+       "lv": "þú ert (núna) að syngja"
+      },
+      {
+       "id": "g3.4",
+       "en": "he / she is singing",
+       "lv": "hann / hún er (núna) að syngja"
+      },
+      {
+       "id": "g3.5",
+       "en": "we are singing",
+       "lv": "við erum (núna) að syngja"
+      },
+      {
+       "id": "g3.6",
+       "en": "you are singing",
+       "lv": "þið eruð (núna) að syngja"
+      },
+      {
+       "id": "g3.7",
+       "en": "they are singing",
+       "lv": "þeir / þær eru (núna) að syngja"
+      },
+      {
+       "id": "g3.8",
+       "lv": "Síðasta e í orðinu *come* fellur brott á undan -ing: *come* → *coming*."
+      },
+      {
+       "id": "g3.9",
+       "lv": "Í samtali er sagt stutt: *I'm*, *you're*, *he's*, *she's*, *we're*, *they're*."
+      }
+     ]
+    },
+    {
+     "title": "Spurnarsetningar",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Ef *am*, *is* eða *are* er í setningunni er það orð sett á undan persónunni í spurningu."
+      },
+      {
+       "id": "g4.2",
+       "en": "You are coming. Are you coming?",
+       "lv": "Þú ert að koma. Ert þú að koma?"
+      },
+      {
+       "id": "g4.3",
+       "en": "He is singing. Is he singing?",
+       "lv": "Hann er að syngja. Er hann að syngja?"
+      },
+      {
+       "id": "g4.4",
+       "lv": "Í venjulegri nútíð hefst spurning á *do*, en á *does* ef persónan er *he* eða *she*. Sögnin er þá án -s."
+      },
+      {
+       "id": "g4.5",
+       "en": "You sing. Do you sing?",
+       "lv": "Þú syngur. Syngur þú?"
+      },
+      {
+       "id": "g4.6",
+       "en": "He sings. Does he sing?",
+       "lv": "Hann er að syngja. Er hann að syngja?"
+      },
+      {
+       "id": "g4.7",
+       "lv": "Ef spurt er með *who* — hver?, breytist orðaröðin ekki: *Who is singing?* — Hver er að syngja?"
+      }
+     ]
+    },
+    {
+     "title": "Ekki má sleppa persónunni",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Í ensku þarf alltaf að nefna persónuna, eins og í íslensku, því að ending sagnarinnar sýnir hana ekki: *I am coming.*"
+      },
+      {
+       "id": "g5.2",
+       "en": "Are you coming? Yes, I am coming.",
+       "lv": "Ert þú að koma? Já, ég er að koma."
+      }
+     ]
+    },
+    {
+     "title": "Munur á persónum",
+     "items": [
+      {
+       "id": "g6.1",
+       "en": "he comes",
+       "lv": "hann kemur"
+      },
+      {
+       "id": "g6.2",
+       "en": "she comes",
+       "lv": "hún kemur"
+      },
+      {
+       "id": "g6.3",
+       "en": "they come",
+       "lv": "þeir koma, þær koma"
+      },
+      {
+       "id": "g6.4",
+       "lv": "*you* merkir bæði „þú“ og „þið“ og líka „þér“ í kurteislegu ávarpi. Merkingin sést af aðstæðum."
+      },
+      {
+       "id": "g6.5",
+       "lv": "*I* — ég — er alltaf skrifað með stórum staf, líka inni í setningu."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Þýddu",
+   "intro": "Segðu á ensku hvað er að gerast einmitt núna. Svarið birtist síðan á spjaldinu.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Ert þú að koma?",
+       "en": "Are you coming?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Já, ég er að koma.",
+       "en": "Yes, I am coming.",
+       "also": [
+        "Yes, I'm coming."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Hver er að syngja?",
+       "en": "Who is singing?",
+       "also": [
+        "Who's singing?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Martha er að syngja.",
+       "en": "Martha is singing."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Eru þeir að fara?",
+       "en": "Are they going?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Já, þeir eru að fara.",
+       "en": "Yes, they are going.",
+       "also": [
+        "Yes, they're going."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Stendur hann?",
+       "en": "Is he standing?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Já, hann stendur.",
+       "en": "Yes, he is standing.",
+       "also": [
+        "Yes, he's standing."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Við erum að fara.",
+       "en": "We are going.",
+       "also": [
+        "We're going."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Eruð þið að fara?",
+       "en": "Are you going?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Albert og Martha koma og fara.",
+       "en": "Albert and Martha are coming and going."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

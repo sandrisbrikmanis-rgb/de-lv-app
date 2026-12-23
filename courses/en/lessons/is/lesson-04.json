@@ -1,0 +1,633 @@
+{
+ "id": "lesson4",
+ "title": "Kennslustund 4",
+ "subtitle": "Beint andlag, take, go out og lýsingarorð",
+ "intro": "Fjórða kennslustund: beint andlag, sagnirnar take og go out og lýsingarorð.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Samtöl / setningar",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Paul comes and takes a pen.",
+       "lv": "Paul kemur og tekur penna."
+      },
+      {
+       "id": "d.2",
+       "en": "He shows the pen.",
+       "lv": "Hann sýnir pennann."
+      },
+      {
+       "id": "d.3",
+       "en": "He asks: “What is the pen like?”",
+       "lv": "Hann spyr: „Hvernig er penninn?“"
+      },
+      {
+       "id": "d.4",
+       "en": "Helen answers: “The pen is black.”",
+       "lv": "Helen svarar: „Penninn er svartur.“"
+      },
+      {
+       "id": "d.5",
+       "en": "Is the pen white? No, the pen is not white; it is black.",
+       "lv": "Er penninn hvítur? Nei, penninn er ekki hvítur, hann er svartur."
+      },
+      {
+       "id": "d.6",
+       "en": "Mary comes and takes a pencil.",
+       "lv": "Mary kemur og tekur blýant."
+      },
+      {
+       "id": "d.7",
+       "en": "She asks: “What is the pencil like?”",
+       "lv": "Hún spyr: „Hvernig er blýanturinn?“"
+      },
+      {
+       "id": "d.8",
+       "en": "Helen answers: “The pencil is sharp.”",
+       "lv": "Helen svarar: „Blýanturinn er yddaður.“"
+      },
+      {
+       "id": "d.9",
+       "en": "Is the pencil blunt? No, the pencil is not blunt; it is sharp.",
+       "lv": "Er blýanturinn óyddaður? Nei, blýanturinn er ekki óyddaður, hann er yddaður."
+      },
+      {
+       "id": "d.10",
+       "en": "What is the girl putting down? She is putting down the pencil.",
+       "lv": "Hvað er stúlkan að leggja frá sér? Hún er að leggja frá sér blýantinn."
+      },
+      {
+       "id": "d.11",
+       "en": "What are you taking? I am taking a knife.",
+       "lv": "Hvað ert þú að taka? Ég er að taka hníf."
+      },
+      {
+       "id": "d.12",
+       "en": "What is the knife like? The knife is sharp.",
+       "lv": "Hvernig er hnífurinn? Hnífurinn er beittur."
+      },
+      {
+       "id": "d.13",
+       "en": "Is the knife blunt? No, it is not blunt; it is sharp.",
+       "lv": "Er hnífurinn bitlaus? Nei, hann er ekki bitlaus, hann er beittur."
+      },
+      {
+       "id": "d.14",
+       "en": "What are you putting down? I am putting down the knife, the pencil and the pen.",
+       "lv": "Hvað ert þú að leggja frá þér? Ég er að leggja frá mér hnífinn, blýantinn og pennann."
+      },
+      {
+       "id": "d.15",
+       "en": "Then I go out and work.",
+       "lv": "Síðan fer ég út og vinn."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Orð",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "take",
+       "lv": "taka",
+       "ipa": "teik"
+      },
+      {
+       "id": "v.2",
+       "en": "he takes",
+       "lv": "hann tekur",
+       "ipa": "hí teiks"
+      },
+      {
+       "id": "v.3",
+       "en": "the pen",
+       "lv": "penninn",
+       "ipa": "ðe pen"
+      },
+      {
+       "id": "v.4",
+       "en": "a pen",
+       "lv": "penni, penna",
+       "ipa": "e pen"
+      },
+      {
+       "id": "v.5",
+       "en": "show",
+       "lv": "sýna",
+       "ipa": "shó"
+      },
+      {
+       "id": "v.6",
+       "en": "shows",
+       "lv": "sýnir",
+       "ipa": "shóz"
+      },
+      {
+       "id": "v.7",
+       "en": "black",
+       "lv": "svartur",
+       "ipa": "bläk"
+      },
+      {
+       "id": "v.8",
+       "en": "white",
+       "lv": "hvítur",
+       "ipa": "wæt"
+      },
+      {
+       "id": "v.9",
+       "en": "the pencil",
+       "lv": "blýanturinn",
+       "ipa": "ðe PENsl"
+      },
+      {
+       "id": "v.10",
+       "en": "a pencil",
+       "lv": "blýantur, blýant",
+       "ipa": "e PENsl"
+      },
+      {
+       "id": "v.11",
+       "en": "blunt",
+       "lv": "óyddaður, bitlaus (um blýant og hníf)",
+       "ipa": "blant"
+      },
+      {
+       "id": "v.13",
+       "en": "put down",
+       "lv": "leggja frá sér",
+       "ipa": "pút dán"
+      },
+      {
+       "id": "v.14",
+       "en": "puts down",
+       "lv": "leggur frá sér",
+       "ipa": "púts dán"
+      },
+      {
+       "id": "v.15",
+       "en": "the girl",
+       "lv": "stúlkan",
+       "ipa": "ðe gö:l"
+      },
+      {
+       "id": "v.16",
+       "en": "the knife",
+       "lv": "hnífurinn",
+       "ipa": "ðe næf"
+      },
+      {
+       "id": "v.17",
+       "en": "a knife",
+       "lv": "hnífur, hníf",
+       "ipa": "e næf"
+      },
+      {
+       "id": "v.18",
+       "en": "sharp",
+       "lv": "beittur, yddaður",
+       "ipa": "sha:p"
+      },
+      {
+       "id": "v.20",
+       "en": "then",
+       "lv": "síðan, á eftir",
+       "ipa": "ðen"
+      },
+      {
+       "id": "v.21",
+       "en": "outside",
+       "lv": "út, úti",
+       "ipa": "átSÆD"
+      },
+      {
+       "id": "v.22",
+       "en": "go out",
+       "lv": "fara út",
+       "ipa": "gó át"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Framburður",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Stafurinn k á undan n í upphafi orðs er ekki borinn fram: *knife* (næf). Í svigum er f alltaf borið fram eins og í „fara“, líka í lok orðs, aldrei sem v."
+      },
+      {
+       "id": "i.2",
+       "lv": "Stafurinn e í lok orðs er yfirleitt ekki borinn fram, en sérhljóðinn á undan hljómar oft eins og hann heitir í enska stafrófinu: *take* (teik), *white* (wæt), *knife* (næf)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Stafirnir sh eru bornir fram líkt og sj í „sjór“; í svigum skrifum við sh: *show* (shó), *sharp* (sha:p)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Stafirnir ow geta hljómað á tvo vegu: *show* (shó), en *down* (dán)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Málfræði",
+   "groups": [
+    {
+     "title": "1. Beint andlag",
+     "id": "g-tp",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Í íslensku breytist orðið þegar það er andlag: penninn → pennann. Í ensku breytast nafnorðið og greinirinn ekki. Andlagið þekkist af stöðunni: það stendur á eftir sögninni."
+      },
+      {
+       "id": "g1.2",
+       "en": "The pen is black.",
+       "lv": "Penninn er svartur."
+      },
+      {
+       "id": "g1.3",
+       "en": "Paul takes the pen.",
+       "lv": "Paul tekur pennann."
+      },
+      {
+       "id": "g1.4",
+       "en": "The girl puts down the knife.",
+       "lv": "Stúlkan leggur frá sér hnífinn."
+      }
+     ]
+    },
+    {
+     "title": "2. *take* — taka",
+     "id": "g-take",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Á eftir *he* og *she* er -s bætt við. Á undan -ing fellur síðasta e brott: *take* → *taking*."
+      },
+      {
+       "id": "g2.1",
+       "en": "I take",
+       "lv": "ég tek"
+      },
+      {
+       "id": "g2.2",
+       "en": "you take",
+       "lv": "þú tekur"
+      },
+      {
+       "id": "g2.3",
+       "en": "he / she takes",
+       "lv": "hann / hún tekur"
+      },
+      {
+       "id": "g2.4",
+       "en": "we take",
+       "lv": "við tökum"
+      },
+      {
+       "id": "g2.5",
+       "en": "you take",
+       "lv": "þið takið"
+      },
+      {
+       "id": "g2.6",
+       "en": "they take",
+       "lv": "þeir / þær taka"
+      },
+      {
+       "id": "g2.7",
+       "lv": "Þegar sagt er frá því hvernig eitt gerist á eftir öðru eru þessar myndir notaðar: *Paul comes and takes a pen.* Þegar spurt er hvað er að gerast einmitt núna er -ing notað: *What are you taking?*"
+      }
+     ]
+    },
+    {
+     "title": "3. Fornöfn",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "he",
+       "lv": "hann (karlmaður eða drengur)"
+      },
+      {
+       "id": "g3.2",
+       "en": "she",
+       "lv": "hún (kona eða stúlka)"
+      },
+      {
+       "id": "g3.3",
+       "en": "it",
+       "lv": "það, hann, hún (hlutur)"
+      },
+      {
+       "id": "g3.4",
+       "en": "they",
+       "lv": "þeir, þær, þau (fólk og hlutir)"
+      },
+      {
+       "id": "g3.5",
+       "lv": "Um einn hlut er sagt *it*, um fleiri — *they*, og þessu orði má ekki sleppa: *What is the book like? It is small.* — Hvernig er bókin? Hún er lítil."
+      }
+     ]
+    },
+    {
+     "title": "4. *go out* — fara út",
+     "id": "g-goout",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Þessi sögn er gerð úr tveimur orðum. Aðeins fyrra orðið breytist: *goes out*."
+      },
+      {
+       "id": "g4.1",
+       "en": "I go out",
+       "lv": "ég fer út"
+      },
+      {
+       "id": "g4.2",
+       "en": "you go out",
+       "lv": "þú ferð út"
+      },
+      {
+       "id": "g4.3",
+       "en": "he / she goes out",
+       "lv": "hann / hún fer út"
+      },
+      {
+       "id": "g4.4",
+       "en": "we go out",
+       "lv": "við förum út"
+      },
+      {
+       "id": "g4.5",
+       "en": "you go out",
+       "lv": "þið farið út"
+      },
+      {
+       "id": "g4.6",
+       "en": "they go out",
+       "lv": "þeir / þær fara út"
+      },
+      {
+       "id": "g4.7",
+       "lv": "Eins er með *put down* — leggja frá sér. Segja má bæði *put down the pencil* og *put the pencil down*. Á undan -ing eru skrifuð tvö t: *putting*."
+      }
+     ]
+    },
+    {
+     "title": "5. Lýsingarorð",
+     "id": "g-ipv",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Í ensku breytast lýsingarorð hvorki eftir kyni né tölu."
+      },
+      {
+       "id": "g5.2",
+       "en": "the pen is small",
+       "lv": "penninn er lítill"
+      },
+      {
+       "id": "g5.3",
+       "en": "the girl is small",
+       "lv": "stúlkan er lítil"
+      },
+      {
+       "id": "g5.4",
+       "en": "the knife is small",
+       "lv": "hnífurinn er lítill"
+      },
+      {
+       "id": "g5.5",
+       "en": "the knives are small",
+       "lv": "hnífarnir eru litlir"
+      },
+      {
+       "id": "g5.6",
+       "lv": "Lýsingarorðið breytist ekki heldur á undan nafnorði: *a small book, small books* — lítil bók, litlar bækur."
+      }
+     ]
+    },
+    {
+     "title": "6. Neitun með *not*",
+     "id": "g-no",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Einnig með lýsingarorði kemur *not* strax á eftir *is* eða *are*."
+      },
+      {
+       "id": "g6.2",
+       "en": "The pen is not white.",
+       "lv": "Penninn er ekki hvítur."
+      },
+      {
+       "id": "g6.3",
+       "en": "The knife is not sharp.",
+       "lv": "Hnífurinn er ekki beittur."
+      }
+     ]
+    },
+    {
+     "title": "7. *What is … like?*",
+     "id": "g-like",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Spurningin „hvernig er …?“ er á ensku *What is … like?* Orðið *like* stendur aftast: *What is the knife like?* — Hvernig er hnífurinn? Í svarinu er *like* ekki notað: *The knife is sharp.*"
+      }
+     ]
+    },
+    {
+     "title": "8. Lítill — *small* og *little*",
+     "id": "g-little",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Smækkunarendingar eru sjaldan notaðar í ensku. Yfirleitt er *little* — lítill — sett á undan nafnorðinu: *a little table* — lítið borð, *a little girl* — lítil stúlka, telpa."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Þýddu",
+   "intro": "Segðu á ensku. Svarið birtist síðan á spjaldinu.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Stúlkan er að taka penna.",
+       "en": "The girl is taking a pen.",
+       "also": [
+        "The girl takes a pen.",
+        "The girl is taking the pen.",
+        "The girl takes the pen."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Penninn er ekki hvítur, hann er svartur.",
+       "en": "The pen is not white; it is black.",
+       "also": [
+        "The pen isn't white; it's black."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Paul er að taka blýant.",
+       "en": "Paul is taking a pencil.",
+       "also": [
+        "Paul takes a pencil.",
+        "Paul is taking the pencil.",
+        "Paul takes the pencil."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Hvernig er blýanturinn?",
+       "en": "What is the pencil like?",
+       "also": [
+        "What's the pencil like?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Er blýanturinn yddaður?",
+       "en": "Is the pencil sharp?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Er hann að taka hníf?",
+       "en": "Is he taking a knife?",
+       "also": [
+        "Is he taking the knife?",
+        "Does he take a knife?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Nei, hann er að taka blýant.",
+       "en": "No, he is taking a pencil.",
+       "also": [
+        "No, he's taking a pencil.",
+        "No, he is taking the pencil.",
+        "No, he's taking the pencil."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Hann er að leggja frá sér blýantinn.",
+       "en": "He is putting down the pencil.",
+       "also": [
+        "He is putting the pencil down.",
+        "He's putting down the pencil.",
+        "He puts down the pencil.",
+        "He's putting the pencil down.",
+        "He puts the pencil down."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Er hnífurinn bitlaus?",
+       "en": "Is the knife blunt?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Nei, hann er beittur.",
+       "en": "No, it is sharp.",
+       "also": [
+        "No, it's sharp."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Hvað er stúlkan að gera?",
+       "en": "What is the girl doing?",
+       "also": [
+        "What's the girl doing?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Hún er að fara út og vinna.",
+       "en": "She is going out and working.",
+       "also": [
+        "She's going out and working.",
+        "She goes out and works.",
+        "She goes outside and works."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Hvað er Helen að sýna?",
+       "en": "What is Helen showing?",
+       "also": [
+        "What's Helen showing?",
+        "What does Helen show?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Helen er að sýna bók.",
+       "en": "Helen is showing a book.",
+       "also": [
+        "Helen shows a book.",
+        "Helen is showing the book.",
+        "Helen shows the book."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Hvernig er bókin?",
+       "en": "What is the book like?",
+       "also": [
+        "What's the book like?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Bókin er lítil.",
+       "en": "The book is small."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

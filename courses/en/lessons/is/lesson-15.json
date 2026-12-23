@@ -1,0 +1,864 @@
+{
+ "id": "lesson15",
+ "title": "Kennslustund 15",
+ "subtitle": "should, may, eat, ávextir",
+ "intro": "Fimmtánda kennslustund: should (ætti að, skylda), may (mega), eat (borða) og heiti á ávöxtum.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Texti / Lestur",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I should not take the knife because I must not peel the apple.",
+       "lv": "Ég ætti ekki að taka hnífinn, því að ég má ekki afhýða eplið."
+      },
+      {
+       "id": "d.2",
+       "en": "You should not take the knife because you must not peel the apple.",
+       "lv": "Þú ættir ekki að taka hnífinn, því að þú mátt ekki afhýða eplið."
+      },
+      {
+       "id": "d.3",
+       "en": "He should not take the knife because he must not peel the apple.",
+       "lv": "Hann ætti ekki að taka hnífinn, því að hann má ekki afhýða eplið."
+      },
+      {
+       "id": "d.4",
+       "en": "She should not take the knife because she must not peel the apple.",
+       "lv": "Hún ætti ekki að taka hnífinn, því að hún má ekki afhýða eplið."
+      },
+      {
+       "id": "d.5",
+       "en": "The child should not take the knife because the child must not peel the apple.",
+       "lv": "Barnið ætti ekki að taka hnífinn, því að barnið má ekki afhýða eplið."
+      },
+      {
+       "id": "d.6",
+       "en": "We should not take the knife because we must not peel the apple.",
+       "lv": "Við ættum ekki að taka hnífinn, því að við megum ekki afhýða eplið."
+      },
+      {
+       "id": "d.7",
+       "en": "You should not take the knife because you must not peel the apple.",
+       "lv": "Þið ættuð ekki að taka hnífinn, því að þið megið ekki afhýða eplið."
+      },
+      {
+       "id": "d.8",
+       "en": "They should not take the knife because they must not peel the apple.",
+       "lv": "Þeir ættu ekki að taka hnífinn, því að þeir mega ekki afhýða eplið."
+      },
+      {
+       "id": "d.9",
+       "en": "Fred, do you see the apples over there?",
+       "lv": "Fred, sérð þú eplin þarna?"
+      },
+      {
+       "id": "d.10",
+       "en": "May I take a knife?",
+       "lv": "Má ég taka hníf?"
+      },
+      {
+       "id": "d.11",
+       "en": "Yes, take a knife!",
+       "lv": "Já, taktu hníf!"
+      },
+      {
+       "id": "d.12",
+       "en": "What is the boy doing?",
+       "lv": "Hvað er drengurinn að gera?"
+      },
+      {
+       "id": "d.13",
+       "en": "He is taking a knife.",
+       "lv": "Hann er að taka hníf."
+      },
+      {
+       "id": "d.14",
+       "en": "May Jack peel an apple?",
+       "lv": "Má Jack afhýða epli?"
+      },
+      {
+       "id": "d.15",
+       "en": "Yes, he may peel an apple.",
+       "lv": "Já, hann má afhýða epli."
+      },
+      {
+       "id": "d.16",
+       "en": "May Carol and Robert also peel an apple and cut it in half?",
+       "lv": "Mega Carol og Robert líka afhýða epli og skera það í tvennt?"
+      },
+      {
+       "id": "d.17",
+       "en": "Yes, they may peel the apple and cut it in half.",
+       "lv": "Já, þau mega afhýða eplið og skera það í tvennt."
+      },
+      {
+       "id": "d.18",
+       "en": "What do the children like eating?",
+       "lv": "Hvað þykir börnunum gott að borða?"
+      },
+      {
+       "id": "d.19",
+       "en": "The children like eating apples, pears, plums and cherries.",
+       "lv": "Börnunum þykir gott að borða epli, perur, plómur og kirsuber."
+      },
+      {
+       "id": "d.20",
+       "en": "Eat the apple!",
+       "lv": "Borðaðu eplið!"
+      },
+      {
+       "id": "d.21",
+       "en": "What is Lucy doing?",
+       "lv": "Hvað er Lucy að gera?"
+      },
+      {
+       "id": "d.22",
+       "en": "She is eating the apple.",
+       "lv": "Hún er að borða eplið."
+      },
+      {
+       "id": "d.23",
+       "en": "Mrs Miller, please eat an apple too!",
+       "lv": "Frú Miller, vinsamlegast borðið þér líka epli!"
+      },
+      {
+       "id": "d.24",
+       "en": "Mum, may we eat these pears?",
+       "lv": "Mamma, megum við borða þessar perur?"
+      },
+      {
+       "id": "d.25",
+       "en": "No, children, you should not eat these pears; they are not ripe, they are unripe.",
+       "lv": "Nei, börn, þið ættuð ekki að borða þessar perur; þær eru ekki þroskaðar, þær eru óþroskaðar."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Orð",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "should",
+       "lv": "ætti að, vera skylt",
+       "ipa": "shúd"
+      },
+      {
+       "id": "v.2",
+       "en": "I should",
+       "lv": "ég þarf að, ég verð að",
+       "ipa": "æ shúd"
+      },
+      {
+       "id": "v.3",
+       "en": "you should",
+       "lv": "þú þarft að, þú verður að",
+       "ipa": "jú: shúd"
+      },
+      {
+       "id": "v.4",
+       "en": "he should",
+       "lv": "hann þarf að, hann verður að",
+       "ipa": "hí shúd"
+      },
+      {
+       "id": "v.5",
+       "en": "she should",
+       "lv": "hún þarf að, hún verður að",
+       "ipa": "shí shúd"
+      },
+      {
+       "id": "v.6",
+       "en": "we should",
+       "lv": "við þurfum að, við verðum að",
+       "ipa": "wí shúd"
+      },
+      {
+       "id": "v.7",
+       "en": "you should",
+       "lv": "þið þurfið að, þið verðið að",
+       "ipa": "jú: shúd"
+      },
+      {
+       "id": "v.8",
+       "en": "they should",
+       "lv": "þeir / þær ættu að",
+       "ipa": "ðei shúd"
+      },
+      {
+       "id": "v.9",
+       "en": "may",
+       "lv": "mega",
+       "ipa": "mei"
+      },
+      {
+       "id": "v.10",
+       "en": "I may",
+       "lv": "ég má",
+       "ipa": "æ mei"
+      },
+      {
+       "id": "v.11",
+       "en": "you may",
+       "lv": "þú mátt",
+       "ipa": "jú: mei"
+      },
+      {
+       "id": "v.12",
+       "en": "he may",
+       "lv": "hann má",
+       "ipa": "hí mei"
+      },
+      {
+       "id": "v.13",
+       "en": "she may",
+       "lv": "hún má",
+       "ipa": "shí mei"
+      },
+      {
+       "id": "v.14",
+       "en": "we may",
+       "lv": "við megum",
+       "ipa": "wí mei"
+      },
+      {
+       "id": "v.15",
+       "en": "you may",
+       "lv": "þið megið",
+       "ipa": "jú: mei"
+      },
+      {
+       "id": "v.16",
+       "en": "they may",
+       "lv": "þeir / þær mega",
+       "ipa": "ðei mei"
+      },
+      {
+       "id": "v.43",
+       "en": "must not",
+       "lv": "mega ekki",
+       "ipa": "mast not"
+      },
+      {
+       "id": "v.17",
+       "en": "not",
+       "lv": "ekki",
+       "ipa": "not"
+      },
+      {
+       "id": "v.18",
+       "en": "the knife",
+       "lv": "hnífurinn",
+       "ipa": "ðe næf"
+      },
+      {
+       "id": "v.19",
+       "en": "the apple",
+       "lv": "eplið",
+       "ipa": "ðí äpl"
+      },
+      {
+       "id": "v.20",
+       "en": "the apples",
+       "lv": "eplin",
+       "ipa": "ðí äplz"
+      },
+      {
+       "id": "v.21",
+       "en": "peel",
+       "lv": "afhýða",
+       "ipa": "píl"
+      },
+      {
+       "id": "v.22",
+       "en": "cut in half",
+       "lv": "skera í tvennt",
+       "ipa": "kat in ha:f"
+      },
+      {
+       "id": "v.23",
+       "en": "the pear",
+       "lv": "peran",
+       "ipa": "ðe pea"
+      },
+      {
+       "id": "v.24",
+       "en": "the pears",
+       "lv": "perurnar",
+       "ipa": "ðe peaz"
+      },
+      {
+       "id": "v.25",
+       "en": "the plum",
+       "lv": "plóman",
+       "ipa": "ðe plam"
+      },
+      {
+       "id": "v.26",
+       "en": "the plums",
+       "lv": "plómurnar",
+       "ipa": "ðe plamz"
+      },
+      {
+       "id": "v.27",
+       "en": "the cherry",
+       "lv": "kirsuberið",
+       "ipa": "ðe TSHEri"
+      },
+      {
+       "id": "v.28",
+       "en": "the cherries",
+       "lv": "kirsuberin",
+       "ipa": "ðe TSHEriz"
+      },
+      {
+       "id": "v.29",
+       "en": "I like eating",
+       "lv": "mér þykir gott að borða",
+       "ipa": "æ læk ÍTing"
+      },
+      {
+       "id": "v.30",
+       "en": "ripe",
+       "lv": "þroskaður, þroskuð",
+       "ipa": "ræp"
+      },
+      {
+       "id": "v.31",
+       "en": "unripe, not ripe",
+       "lv": "óþroskaður, ekki þroskaður",
+       "ipa": "anRÆP, not ræp"
+      },
+      {
+       "id": "v.32",
+       "en": "take",
+       "lv": "taka",
+       "ipa": "teik"
+      },
+      {
+       "id": "v.33",
+       "en": "I take",
+       "lv": "ég tek",
+       "ipa": "æ teik"
+      },
+      {
+       "id": "v.34",
+       "en": "you take",
+       "lv": "þú tekur",
+       "ipa": "jú: teik"
+      },
+      {
+       "id": "v.35",
+       "en": "he takes",
+       "lv": "hann tekur",
+       "ipa": "hí teiks"
+      },
+      {
+       "id": "v.36",
+       "en": "eat",
+       "lv": "borða",
+       "ipa": "ít"
+      },
+      {
+       "id": "v.37",
+       "en": "I eat",
+       "lv": "ég borða",
+       "ipa": "æ ít"
+      },
+      {
+       "id": "v.38",
+       "en": "you eat",
+       "lv": "þú borðar",
+       "ipa": "jú: ít"
+      },
+      {
+       "id": "v.39",
+       "en": "he eats",
+       "lv": "hann borðar",
+       "ipa": "hí íts"
+      },
+      {
+       "id": "v.40",
+       "en": "we eat",
+       "lv": "við borðum",
+       "ipa": "wí ít"
+      },
+      {
+       "id": "v.41",
+       "en": "you eat",
+       "lv": "þið borðið",
+       "ipa": "jú: ít"
+      },
+      {
+       "id": "v.42",
+       "en": "they eat",
+       "lv": "þeir / þær borða",
+       "ipa": "ðei ít"
+      },
+      {
+       "id": "v.44",
+       "en": "taste",
+       "lv": "bragðast (um bragð af mat)",
+       "ipa": "teist"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Málfræði",
+   "groups": [
+    {
+     "title": "*should* — ætti að (skylda)",
+     "id": "g-should",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "*should* + grunnmynd sagnar merkir „ætti að“ og táknar skyldu eða ráð: þetta á að gera af því að það er viðeigandi eða rétt."
+      },
+      {
+       "id": "g1.2",
+       "lv": "Á eftir *should* er ekki *to*: *You should eat.* — Þú ættir að borða."
+      }
+     ]
+    },
+    {
+     "title": "Samanburður",
+     "id": "g-salid",
+     "items": [
+      {
+       "id": "g2.1",
+       "en": "have to",
+       "lv": "þurfa að, af nauðsyn"
+      },
+      {
+       "id": "g2.2",
+       "en": "should",
+       "lv": "ætti að, um skyldu eða ráð"
+      },
+      {
+       "id": "g2.3",
+       "en": "I have to study.",
+       "lv": "Ég verð að læra, því að það er nauðsynlegt."
+      },
+      {
+       "id": "g2.4",
+       "en": "I should study.",
+       "lv": "Ég ætti að læra, því að það er skylda mín."
+      }
+     ]
+    },
+    {
+     "title": "Myndir af *should*",
+     "id": "g-shouldf",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "*should* er eins í öllum persónum. Á eftir *he* og *she* er engin ending -s."
+      },
+      {
+       "id": "g3.1",
+       "en": "I should",
+       "lv": "ég ætti að"
+      },
+      {
+       "id": "g3.2",
+       "en": "you should",
+       "lv": "þú ættir að"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she should",
+       "lv": "hann / hún ætti að"
+      },
+      {
+       "id": "g3.4",
+       "en": "we should",
+       "lv": "við ættum að"
+      },
+      {
+       "id": "g3.5",
+       "en": "you should",
+       "lv": "þið ættuð að"
+      },
+      {
+       "id": "g3.6",
+       "en": "they should",
+       "lv": "þeir / þær ættu að"
+      },
+      {
+       "id": "g3.7",
+       "lv": "Í neitun er *not* bætt við, í spurningu er *should* sett fremst. *do* þarf ekki: *You should not eat.* — Þú ættir ekki að borða. *Should I eat?* — Ætti ég að borða?"
+      }
+     ]
+    },
+    {
+     "title": "*may* — mega",
+     "id": "g-may",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "*may* er líka eins í öllum persónum og á eftir því er ekki *to*. Í samtali er líka oft sagt *can*: *Can I eat?* — Má ég borða? *may* hljómar kurteislegar."
+      },
+      {
+       "id": "g4.1",
+       "en": "I may",
+       "lv": "ég má"
+      },
+      {
+       "id": "g4.2",
+       "en": "you may",
+       "lv": "þú mátt"
+      },
+      {
+       "id": "g4.3",
+       "en": "he / she may",
+       "lv": "hann / hún má"
+      },
+      {
+       "id": "g4.4",
+       "en": "we may",
+       "lv": "við megum"
+      },
+      {
+       "id": "g4.5",
+       "en": "you may",
+       "lv": "þið megið"
+      },
+      {
+       "id": "g4.6",
+       "en": "they may",
+       "lv": "þeir / þær mega"
+      }
+     ]
+    },
+    {
+     "title": "Má ekki — *must not*",
+     "id": "g-mustnot",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "„Má ekki“ er *must not* á ensku. Í samtali er líka oft sagt *can't*. *may not* er líka rétt en má skilja sem „kannski ekki“."
+      },
+      {
+       "id": "g5.2",
+       "en": "You must not eat the cherries.",
+       "lv": "Þú mátt ekki borða kirsuberin."
+      },
+      {
+       "id": "g5.3",
+       "en": "You should not eat the cherries.",
+       "lv": "Þú ættir ekki að borða kirsuberin."
+      },
+      {
+       "id": "g5.4",
+       "en": "You do not have to eat the cherries.",
+       "lv": "Þú þarft ekki að borða kirsuberin (þú mátt líka sleppa því)."
+      }
+     ]
+    },
+    {
+     "title": "*eat* — borða",
+     "id": "g-eat",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "*eat* er venjuleg sögn: á eftir *he* og *she* er -s bætt við."
+      },
+      {
+       "id": "g6.1",
+       "en": "I eat",
+       "lv": "ég borða"
+      },
+      {
+       "id": "g6.2",
+       "en": "you eat",
+       "lv": "þú borðar"
+      },
+      {
+       "id": "g6.3",
+       "en": "he / she eats",
+       "lv": "hann / hún borðar"
+      },
+      {
+       "id": "g6.4",
+       "en": "we eat",
+       "lv": "við borðum"
+      },
+      {
+       "id": "g6.5",
+       "en": "you eat",
+       "lv": "þið borðið"
+      },
+      {
+       "id": "g6.6",
+       "en": "they eat",
+       "lv": "þeir / þær borða"
+      }
+     ]
+    },
+    {
+     "title": "Að þykja gott að gera eitthvað",
+     "id": "g-like",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Þar sem í íslensku er sagt „þykja gott að“ eða „þykja gaman að“ er í ensku sagt *like* + sögn með -ing. Líka má segja *like to eat*."
+      },
+      {
+       "id": "g7.2",
+       "en": "I like eating cherries.",
+       "lv": "Mér þykir gott að borða kirsuber."
+      },
+      {
+       "id": "g7.3",
+       "en": "The children like eating pears.",
+       "lv": "Börnunum þykir gott að borða perur."
+      }
+     ]
+    },
+    {
+     "title": "*cut in half*",
+     "id": "g-half",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "„Skera í tvennt“ er *cut in half* á ensku. Það sem er skorið kemur strax á eftir *cut*. Ef eplið er ekki nefnt aftur er sagt *it*: *cut it in half*."
+      },
+      {
+       "id": "g8.2",
+       "en": "I cut the apple in half.",
+       "lv": "Ég sker eplið í tvennt."
+      },
+      {
+       "id": "g8.3",
+       "en": "I may cut it in half.",
+       "lv": "Ég má skera það í tvennt."
+      }
+     ]
+    },
+    {
+     "title": "*some* og *any*",
+     "id": "g-some",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Nokkrir, dálítið — í fullyrðingu *some*, í spurningu og neitun yfirleitt *any*."
+      },
+      {
+       "id": "g9.2",
+       "en": "There are some pears here.",
+       "lv": "Hér eru nokkrar perur."
+      },
+      {
+       "id": "g9.3",
+       "en": "Are there any plums here?",
+       "lv": "Eru einhverjar plómur hér?"
+      },
+      {
+       "id": "g9.4",
+       "en": "There are not any cherries here.",
+       "lv": "Hér eru engin kirsuber."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Framburður",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Í orðinu *should* er l ekki borið fram: *should* (shúd)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Í upphafi orðs er kn borið fram eins og n: *knife* (næf)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Stafirnir ea geta hljómað á ólíka vegu: *eat* (ít), en *pear* (pea)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Stafirnir ch hljóma yfirleitt líkt og tj í „tjald“: *cherry* (TSHEri)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Í orðinu *half* er l ekki borið fram: *half* (ha:f)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Þýddu",
+   "intro": "Segðu á ensku. Svarið birtist síðan á spjaldinu.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Hver er heilbrigður og hver má vinna?",
+       "en": "Who is healthy and who may work?",
+       "also": [
+        "Who is healthy and who can work?",
+        "Who is healthy, who may work?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Frank er heilbrigður, hann má vinna.",
+       "en": "Frank is healthy; he may work.",
+       "also": [
+        "Frank is healthy; he can work.",
+        "Frank is healthy, he may work."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Má afi vinna?",
+       "en": "May Grandfather work?",
+       "also": [
+        "Can Grandfather work?",
+        "May the grandfather work?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Nei, afi má ekki vinna, því að hann er veikur.",
+       "en": "No, Grandfather must not work because he is ill.",
+       "also": [
+        "No, Grandfather mustn't work because he's ill.",
+        "No, Grandfather may not work because he is ill.",
+        "No, the grandfather must not work because he is ill.",
+        "No, Grandfather can't work because he's ill.",
+        "No, Grandfather cannot work because he is ill."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Mamma, má ég borða plómurnar?",
+       "en": "Mum, may I eat the plums?",
+       "also": [
+        "Mum, can I eat the plums?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Nei, þú ættir ekki að borða plómurnar, þær eru óþroskaðar.",
+       "en": "No, you should not eat the plums; they are unripe.",
+       "also": [
+        "No, you shouldn't eat the plums; they're unripe.",
+        "No, you should not eat the plums; they are not ripe."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Ert þú að borða epli eða peru?",
+       "en": "Are you eating an apple or a pear?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Ég er að borða peru.",
+       "en": "I am eating a pear.",
+       "also": [
+        "I'm eating a pear."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Hvernig bragðast peran?",
+       "en": "How does the pear taste?",
+       "also": [
+        "What does the pear taste like?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Peran bragðast mjög vel.",
+       "en": "The pear tastes very good."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Hver þarf að læra?",
+       "en": "Who has to study?",
+       "also": [
+        "Who must study?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Nemandinn þarf að læra.",
+       "en": "The pupil has to study.",
+       "also": [
+        "The pupil must study."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Vill hann taka framförum?",
+       "en": "Does he want to make progress?",
+       "also": [
+        "Does he want to get ahead?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Já, hann vill taka framförum.",
+       "en": "Yes, he wants to make progress.",
+       "also": [
+        "Yes, he wants to get ahead."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Má barnið taka hnífinn?",
+       "en": "May the child take the knife?",
+       "also": [
+        "Can the child take the knife?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Barnið ætti ekki að taka hnífinn, því að hnífurinn er beittur.",
+       "en": "The child should not take the knife because the knife is sharp.",
+       "also": [
+        "The child shouldn't take the knife because the knife is sharp."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

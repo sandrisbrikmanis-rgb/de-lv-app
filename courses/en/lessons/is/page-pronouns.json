@@ -1,0 +1,393 @@
+{
+ "id": "pagePronouns",
+ "title": "Fornöfn",
+ "subtitle": "I, you, he …; me, you, him …; my, your, his …",
+ "intro": "Myndir fornafna: hver? (frumlag), hvern? og hverjum? (andlag), myndin á eftir forsetningu og eign.",
+ "sections": [
+  {
+   "key": "kas",
+   "title": "Hver? — frumlag",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.1",
+       "en": "I",
+       "lv": "ég",
+       "ipa": "æ"
+      },
+      {
+       "id": "n.2",
+       "en": "you",
+       "lv": "þú",
+       "ipa": "jú:"
+      },
+      {
+       "id": "n.3",
+       "en": "he",
+       "lv": "hann",
+       "ipa": "hí"
+      },
+      {
+       "id": "n.4",
+       "en": "she",
+       "lv": "hún",
+       "ipa": "shí"
+      },
+      {
+       "id": "n.5",
+       "en": "it",
+       "lv": "það, hann, hún (hlutur, dýr)",
+       "ipa": "it"
+      },
+      {
+       "id": "n.6",
+       "en": "we",
+       "lv": "við",
+       "ipa": "wí"
+      },
+      {
+       "id": "n.7",
+       "en": "you",
+       "lv": "þið; þér (kurteislega)",
+       "ipa": "jú:"
+      },
+      {
+       "id": "n.8",
+       "en": "they",
+       "lv": "þeir, þær, þau",
+       "ipa": "ðei"
+      },
+      {
+       "id": "n.9",
+       "lv": "*you* merkir bæði „þú“ og „þið“ og líka „þér“ í kurteislegu ávarpi. Merkingin sést af aðstæðum."
+      },
+      {
+       "id": "n.10",
+       "lv": "*they* er sagt um karla, konur og hluti. Enginn munur er á „þeir“, „þær“ og „þau“ í ensku."
+      },
+      {
+       "id": "n.11",
+       "lv": "Um hluti er sagt *it*, ekki *he* eða *she*: *The table is low. It is brown.* — Borðið er lágt. Það er brúnt."
+      },
+      {
+       "id": "n.12",
+       "lv": "*I* er alltaf skrifað með stórum staf, en *you* inni í setningu — með litlum staf, líka í kurteislegu ávarpi."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ko",
+   "title": "Hvern? Hvað? — beint andlag",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.1",
+       "en": "me",
+       "lv": "mig",
+       "ipa": "mí"
+      },
+      {
+       "id": "a.2",
+       "en": "you",
+       "lv": "þig",
+       "ipa": "jú:"
+      },
+      {
+       "id": "a.3",
+       "en": "him",
+       "lv": "hann (karlmann)",
+       "ipa": "him"
+      },
+      {
+       "id": "a.4",
+       "en": "her",
+       "lv": "hana (konu)",
+       "ipa": "hö:"
+      },
+      {
+       "id": "a.5",
+       "en": "it",
+       "lv": "það, hann, hana (hlut, dýr)",
+       "ipa": "it"
+      },
+      {
+       "id": "a.6",
+       "en": "us",
+       "lv": "okkur",
+       "ipa": "as"
+      },
+      {
+       "id": "a.7",
+       "en": "you",
+       "lv": "þið; þér (kurteislega)",
+       "ipa": "jú:"
+      },
+      {
+       "id": "a.8",
+       "en": "them",
+       "lv": "þá, þær, þau",
+       "ipa": "ðem"
+      },
+      {
+       "id": "a.9",
+       "lv": "*you* og *it* breytast ekki: þau eru eins hvort sem spurt er „hver?“ eða „hvern?“."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kam",
+   "title": "Hverjum? — óbeint andlag",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.0",
+       "lv": "Í ensku eru myndirnar fyrir „hvern?“ og „hverjum?“ eins. *me* merkir bæði „mig“ og „mér“."
+      },
+      {
+       "id": "d.1",
+       "en": "me",
+       "lv": "mér"
+      },
+      {
+       "id": "d.2",
+       "en": "you",
+       "lv": "þér"
+      },
+      {
+       "id": "d.3",
+       "en": "him",
+       "lv": "honum"
+      },
+      {
+       "id": "d.4",
+       "en": "her",
+       "lv": "henni"
+      },
+      {
+       "id": "d.5",
+       "en": "it",
+       "lv": "því, honum, henni (hlut, dýri)"
+      },
+      {
+       "id": "d.6",
+       "en": "us",
+       "lv": "okkur"
+      },
+      {
+       "id": "d.7",
+       "en": "you",
+       "lv": "ykkur; yður (kurteislega)"
+      },
+      {
+       "id": "d.8",
+       "en": "them",
+       "lv": "þeim"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "priev",
+   "title": "Á eftir forsetningu",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Á eftir forsetningu (*for*, *with*, *to*, *from* …) eru sömu myndir notaðar: *me*, *him*, *her*, *us*, *them*."
+      },
+      {
+       "id": "p.1",
+       "en": "for me",
+       "lv": "mér"
+      },
+      {
+       "id": "p.2",
+       "en": "for you",
+       "lv": "fyrir þig, fyrir ykkur, fyrir yður"
+      },
+      {
+       "id": "p.3",
+       "en": "for him, for her",
+       "lv": "honum, henni"
+      },
+      {
+       "id": "p.4",
+       "en": "for us",
+       "lv": "okkur"
+      },
+      {
+       "id": "p.5",
+       "en": "for them",
+       "lv": "þeim"
+      },
+      {
+       "id": "p.6",
+       "en": "with me, with you",
+       "lv": "með mér, með þér (17. kennslustund)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "mans",
+   "title": "Hver á? — eign",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "m.0",
+       "lv": "Þessi orð standa á undan nafnorðinu og breytast ekki: *my book* — bókin mín, *my books* — bækurnar mínar. Greinir er þá ekki notaður."
+      },
+      {
+       "id": "m.1",
+       "en": "my",
+       "lv": "minn, mín",
+       "ipa": "mæ"
+      },
+      {
+       "id": "m.2",
+       "en": "your",
+       "lv": "þinn, þín, þitt; ykkar; yðar",
+       "ipa": "jo:"
+      },
+      {
+       "id": "m.3",
+       "en": "his",
+       "lv": "hans (karlmanns)",
+       "ipa": "hiz"
+      },
+      {
+       "id": "m.4",
+       "en": "her",
+       "lv": "hennar",
+       "ipa": "hö:"
+      },
+      {
+       "id": "m.5",
+       "en": "its",
+       "lv": "þess, hans, hennar (hlutar, dýrs)",
+       "ipa": "its"
+      },
+      {
+       "id": "m.6",
+       "en": "our",
+       "lv": "okkar",
+       "ipa": "áa"
+      },
+      {
+       "id": "m.7",
+       "en": "their",
+       "lv": "þeirra",
+       "ipa": "ðea"
+      },
+      {
+       "id": "m.8",
+       "lv": "*her* hefur þrjár merkingar: hana, henni og hennar. *I see her.* — Ég sé hana. *I am helping her.* — Ég er að hjálpa henni. *her book* — bókin hennar"
+      },
+      {
+       "id": "m.9",
+       "lv": "Ekki rugla saman: *its* — þess, hans, hennar; *it's* = *it is* — það er."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izvele",
+   "title": "Hvernig á að velja myndina?",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.1",
+       "en": "I, he, she, we, they",
+       "lv": "hver gerir? — frumlag, á undan sögn"
+      },
+      {
+       "id": "k.2",
+       "en": "me, him, her, us, them",
+       "lv": "hvern? hverjum? — andlag, á eftir sögn eða forsetningu"
+      },
+      {
+       "id": "k.3",
+       "en": "my, his, her, our, their",
+       "lv": "hver á? — eign, á undan nafnorði"
+      },
+      {
+       "id": "k.4",
+       "lv": "Í ensku má ekki sleppa frumlaginu (nema í boðhætti: *Come!*): *I am singing.* — Ég er að syngja."
+      },
+      {
+       "id": "k.5",
+       "lv": "Andlagið stendur á eftir sögninni, ekki á undan henni: *I see you.* — Ég sé þig."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "piemeri",
+   "title": "Dæmi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e.1",
+       "en": "I see you.",
+       "lv": "Ég sé þig."
+      },
+      {
+       "id": "e.2",
+       "en": "I see him.",
+       "lv": "Ég sé hann (karlmanninn)."
+      },
+      {
+       "id": "e.3",
+       "en": "I see her.",
+       "lv": "Ég sé hana (konuna)."
+      },
+      {
+       "id": "e.4",
+       "en": "I am helping you.",
+       "lv": "Ég er að hjálpa þér."
+      },
+      {
+       "id": "e.5",
+       "en": "I am giving him a book.",
+       "lv": "Ég er að gefa honum bók."
+      },
+      {
+       "id": "e.6",
+       "en": "We thank you.",
+       "lv": "Við þökkum ykkur."
+      },
+      {
+       "id": "e.7",
+       "en": "I like soup.",
+       "lv": "Mér þykir súpan góð."
+      },
+      {
+       "id": "e.9",
+       "en": "We like you.",
+       "lv": "Okkur líkar vel við ykkur."
+      },
+      {
+       "id": "e.8",
+       "lv": "Gættu að *like*: í íslensku er sagt „mér þykir gott“, en í ensku er frumlagið *I*, ekki *me*."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

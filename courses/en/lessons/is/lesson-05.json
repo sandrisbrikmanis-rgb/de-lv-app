@@ -1,0 +1,573 @@
+{
+ "id": "lesson5",
+ "title": "Kennslustund 5",
+ "subtitle": "Who?, him og her, sit og eitt orð fyrir bæði kynin",
+ "intro": "Fimmta kennslustund: spurningin who?, orðin him og her, að sitja og eitt orð fyrir kennara og kennslukonu.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Samtöl / setningar",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Who is sitting and asking? The teacher is sitting and asking.",
+       "lv": "Hver situr og spyr? Kennarinn situr og spyr."
+      },
+      {
+       "id": "d.2",
+       "en": "Who is standing and answering? The pupil is standing and answering.",
+       "lv": "Hver stendur og svarar? Nemandinn stendur og svarar."
+      },
+      {
+       "id": "d.3",
+       "en": "How is the pupil answering? The pupil is answering well.",
+       "lv": "Hvernig svarar nemandinn? Nemandinn svarar vel."
+      },
+      {
+       "id": "d.4",
+       "en": "Who is the teacher praising? The teacher is praising the pupil.",
+       "lv": "Hverjum er kennarinn að hrósa? Kennarinn er að hrósa nemandanum."
+      },
+      {
+       "id": "d.5",
+       "en": "What is the pupil like? The pupil is small.",
+       "lv": "Hvernig er nemandinn? Nemandinn er lítill."
+      },
+      {
+       "id": "d.6",
+       "en": "Is the pupil small or big? He is small.",
+       "lv": "Er nemandinn lítill eða stór? Hann er lítill."
+      },
+      {
+       "id": "d.7",
+       "en": "Who is the teacher asking? She is asking the pupil.",
+       "lv": "Hvern er kennslukonan að spyrja? Hún er að spyrja skólastúlkuna."
+      },
+      {
+       "id": "d.8",
+       "en": "How is the pupil answering? She is answering badly.",
+       "lv": "Hvernig svarar skólastúlkan? Hún svarar illa."
+      },
+      {
+       "id": "d.9",
+       "en": "What is the teacher doing? She is scolding the pupil.",
+       "lv": "Hvað er kennslukonan að gera? Hún er að skamma skólastúlkuna."
+      },
+      {
+       "id": "d.10",
+       "en": "The pupil is not small; she is big.",
+       "lv": "Skólastúlkan er ekki lítil, hún er stór."
+      },
+      {
+       "id": "d.11",
+       "en": "A child is playing. The child is good.",
+       "lv": "Barn er að leika sér. Barnið er þægt."
+      },
+      {
+       "id": "d.12",
+       "en": "The mother loves the child. The father praises the child.",
+       "lv": "Móðirin elskar barnið. Faðirinn hrósar barninu."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Orð",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "sit",
+       "lv": "sitja",
+       "ipa": "sit"
+      },
+      {
+       "id": "v.2",
+       "en": "ask",
+       "lv": "spyrja",
+       "ipa": "a:sk"
+      },
+      {
+       "id": "v.3",
+       "en": "the teacher",
+       "lv": "kennarinn, kennslukonan",
+       "ipa": "ðe TÍtsha"
+      },
+      {
+       "id": "v.4",
+       "en": "well",
+       "lv": "vel",
+       "ipa": "wel"
+      },
+      {
+       "id": "v.5",
+       "en": "who?",
+       "lv": "hver? hvern? hverjum? (um mann)",
+       "ipa": "hú:"
+      },
+      {
+       "id": "v.6",
+       "en": "praise",
+       "lv": "hrósa",
+       "ipa": "preiz"
+      },
+      {
+       "id": "v.7",
+       "en": "the pupil",
+       "lv": "nemandinn, skólastúlkan",
+       "ipa": "ðe PJÚ:pl"
+      },
+      {
+       "id": "v.8",
+       "en": "small",
+       "lv": "lítill",
+       "ipa": "smo:l"
+      },
+      {
+       "id": "v.9",
+       "en": "big",
+       "lv": "stór",
+       "ipa": "big"
+      },
+      {
+       "id": "v.10",
+       "en": "him",
+       "lv": "hann, honum (um karlmann eða dreng)",
+       "ipa": "him"
+      },
+      {
+       "id": "v.11",
+       "en": "her",
+       "lv": "hana, henni (um konu eða stúlku)",
+       "ipa": "hö:"
+      },
+      {
+       "id": "v.12",
+       "en": "badly",
+       "lv": "illa",
+       "ipa": "BÄDli"
+      },
+      {
+       "id": "v.13",
+       "en": "scold",
+       "lv": "skamma",
+       "ipa": "skóld"
+      },
+      {
+       "id": "v.14",
+       "en": "or",
+       "lv": "eða",
+       "ipa": "o:"
+      },
+      {
+       "id": "v.15",
+       "en": "the child",
+       "lv": "barnið",
+       "ipa": "ðe tshæld"
+      },
+      {
+       "id": "v.16",
+       "en": "good",
+       "lv": "góður; þægur",
+       "ipa": "gúd"
+      },
+      {
+       "id": "v.17",
+       "en": "the mother",
+       "lv": "móðirin",
+       "ipa": "ðe MAða"
+      },
+      {
+       "id": "v.18",
+       "en": "love",
+       "lv": "elska",
+       "ipa": "lav"
+      },
+      {
+       "id": "v.19",
+       "en": "the father",
+       "lv": "faðirinn",
+       "ipa": "ðe FA:ða"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Framburður",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Í tveggja atkvæða nafnorðum er áherslan yfirleitt á fyrsta atkvæði: *teacher* (TÍtsha), *pupil* (PJÚ:pl), *mother* (MAða)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Stafirnir ch eru yfirleitt bornir fram líkt og tj í „tjald“; í svigum skrifum við tsh: *teacher* (TÍtsha), *child* (tshæld)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Í orðunum *mother* og *father* er th raddað: (MAða), (FA:ða). Endingin -er er í breskum framburði stuttur, áherslulaus sérhljóði án r."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Málfræði",
+   "groups": [
+    {
+     "title": "1. Hver? Hvern? Hverjum?",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Í íslensku svarar frumlagið spurningunni hver? eða hvað?, en andlagið spurningunni hvern?, hvað? eða hverjum?."
+      },
+      {
+       "id": "g1.2",
+       "lv": "Í ensku er í öllum þessum tilvikum spurt *who?* um fólk og *what?* um hluti. Í formlegu ritmáli má líka nota *whom?* þar sem í íslensku er „hvern?“ eða „hverjum?“."
+      },
+      {
+       "id": "g1.3",
+       "en": "Who is asking? — The teacher.",
+       "lv": "Hver er að spyrja? — Kennarinn."
+      },
+      {
+       "id": "g1.4",
+       "en": "Who is the teacher praising? — The pupil.",
+       "lv": "Hverjum er kennarinn að hrósa? — Nemandanum."
+      },
+      {
+       "id": "g1.5",
+       "en": "What is the teacher taking? — A book.",
+       "lv": "Hvað er kennarinn að taka? — Bók."
+      },
+      {
+       "id": "g1.6",
+       "lv": "Orðaröðin sýnir muninn. Ef *who* merkir „hver?“ kemur sögnin strax á eftir. Ef *who* merkir „hvern?“ eða „hverjum?“ þarf *is*, *are*, *do* eða *does* og síðan persónuna."
+      },
+      {
+       "id": "g1.7",
+       "en": "Who loves the child? — The mother.",
+       "lv": "Hver elskar barnið? — Móðirin."
+      },
+      {
+       "id": "g1.8",
+       "en": "Who does the mother love? — The child.",
+       "lv": "Hvern elskar móðirin? — Barnið."
+      }
+     ]
+    },
+    {
+     "title": "2. *him*, *her*, *it*",
+     "id": "g-him",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Nafnorð á eftir sögn breytist ekki, en orðin *he* og *she* breytast: *he* → *him*, *she* → *her*. Um hlut er hér líka sagt *it*."
+      },
+      {
+       "id": "g2.2",
+       "en": "The father praises him.",
+       "lv": "Faðirinn hrósar honum. (drengnum)"
+      },
+      {
+       "id": "g2.3",
+       "en": "The mother loves her.",
+       "lv": "Móðirin elskar hana. (stúlkuna)"
+      },
+      {
+       "id": "g2.4",
+       "en": "The father takes it.",
+       "lv": "Faðirinn tekur hana. (bókina)"
+      }
+     ]
+    },
+    {
+     "title": "3. *sit* — sitja",
+     "id": "g-sent",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "I sit",
+       "lv": "ég sit"
+      },
+      {
+       "id": "g3.2",
+       "en": "you sit",
+       "lv": "þú situr"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she sits",
+       "lv": "hann / hún situr"
+      },
+      {
+       "id": "g3.4",
+       "en": "we sit",
+       "lv": "við sitjum"
+      },
+      {
+       "id": "g3.5",
+       "en": "you sit",
+       "lv": "þið sitjið"
+      },
+      {
+       "id": "g3.6",
+       "en": "they sit",
+       "lv": "þeir / þær sitja"
+      },
+      {
+       "id": "g3.7",
+       "lv": "Ef einhver situr einmitt núna er sagt: *I am sitting*, *she is sitting*. Á undan -ing eru skrifuð tvö t."
+      }
+     ]
+    },
+    {
+     "title": "4. *ask* — spyrja",
+     "id": "g-ask",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Í ensku kemur sá sem er spurður strax á eftir *ask*, án *to*. Þetta er eins og í íslensku: spyrja kennarann."
+      },
+      {
+       "id": "g4.2",
+       "en": "Who is the teacher asking?",
+       "lv": "Hvern er kennarinn að spyrja?"
+      },
+      {
+       "id": "g4.3",
+       "en": "The teacher is asking the pupil.",
+       "lv": "Kennarinn er að spyrja nemandann."
+      }
+     ]
+    },
+    {
+     "title": "5. Eitt orð fyrir bæði kynin",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Mörg orð um fólk hafa eina mynd fyrir bæði karla og konur. Af *he* eða *she* sést um hvern er talað."
+      },
+      {
+       "id": "g5.2",
+       "en": "the teacher",
+       "lv": "kennarinn, kennslukonan"
+      },
+      {
+       "id": "g5.3",
+       "en": "the pupil",
+       "lv": "nemandinn, skólastúlkan"
+      },
+      {
+       "id": "g5.4",
+       "en": "the boy, the girl",
+       "lv": "drengurinn, stúlkan — hér eru orðin ólík"
+      }
+     ]
+    },
+    {
+     "title": "6. *well* og *good*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*well* og *badly* svara spurningunni hvernig er eitthvað gert?: *She answers well.* — Hún svarar vel. *good* og *bad* lýsa manni eða hlut: *a good pupil* — góður nemandi."
+      },
+      {
+       "id": "g6.2",
+       "lv": "Um barn merkir *good* líka „þægur“. Einnig má segja *well-behaved* — þægur, vel upp alinn."
+      }
+     ]
+    },
+    {
+     "title": "7. Orðaröð",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Í fullyrðingu er röðin yfirleitt: frumlag — sögn — annað. Orðið *then* má setja fremst í setninguna eða á undan sögninni."
+      },
+      {
+       "id": "g7.2",
+       "en": "Then the girl goes out and works.",
+       "lv": "Síðan fer stúlkan út og vinnur."
+      },
+      {
+       "id": "g7.3",
+       "en": "The girl then goes out and works.",
+       "lv": "Stúlkan fer síðan út og vinnur."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Þýddu",
+   "intro": "Segðu á ensku. Svarið birtist síðan á spjaldinu.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Hvern elskar faðirinn? (manneskju)",
+       "en": "Who does the father love?",
+       "also": [
+        "Whom does the father love?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Hverjum er kennslukonan að hrósa? (manneskju)",
+       "en": "Who is the teacher praising?",
+       "also": [
+        "Whom is the teacher praising?",
+        "Who's the teacher praising?",
+        "Who does the teacher praise?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Hvað ert þú að taka?",
+       "en": "What are you taking?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Hvern ert þú að spyrja?",
+       "en": "Who are you asking?",
+       "also": [
+        "Whom are you asking?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Hvern er kennarinn að skamma? (manneskju)",
+       "en": "Who is the teacher scolding?",
+       "also": [
+        "Whom is the teacher scolding?",
+        "Who's the teacher scolding?",
+        "Who does the teacher scold?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Kennarinn er að spyrja nemandann.",
+       "en": "The teacher is asking the pupil.",
+       "also": [
+        "The teacher asks the pupil."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Hvernig svarar nemandinn?",
+       "en": "How is the pupil answering?",
+       "also": [
+        "How does the pupil answer?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Nemandinn svarar illa.",
+       "en": "The pupil is answering badly.",
+       "also": [
+        "The pupil answers badly."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Svarar skólastúlkan illa?",
+       "en": "Is the pupil answering badly?",
+       "also": [
+        "Does the pupil answer badly?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Nei, skólastúlkan svarar ekki illa, hún svarar vel.",
+       "en": "No, the pupil is not answering badly; she is answering well.",
+       "also": [
+        "No, the pupil isn't answering badly; she's answering well."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Stúlkan er að taka pennann, blýantinn og hnífinn.",
+       "en": "The girl is taking the pen, the pencil and the knife.",
+       "also": [
+        "The girl is taking a pen, a pencil and a knife.",
+        "The girl takes the pen, the pencil and the knife."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Hún er að leggja frá sér hnífinn og pennann.",
+       "en": "She is putting down the knife and the pen.",
+       "also": [
+        "She's putting down the knife and the pen.",
+        "She is putting the knife and the pen down.",
+        "She puts down the knife and the pen."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Stúlkan fer út og vinnur.",
+       "en": "The girl goes out and works.",
+       "also": [
+        "The girl is going out and working.",
+        "The girl goes outside and works."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Hvernig er barnið?",
+       "en": "What is the child like?",
+       "also": [
+        "What's the child like?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Barnið er þægt.",
+       "en": "The child is good.",
+       "also": [
+        "The child is well-behaved."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Faðirinn og móðirin elska barnið.",
+       "en": "The father and the mother love the child.",
+       "also": [
+        "The father and mother love the child."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

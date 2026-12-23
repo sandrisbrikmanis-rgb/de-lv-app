@@ -1,0 +1,651 @@
+{
+ "id": "lesson14",
+ "title": "Kennslustund 14",
+ "subtitle": "have to / must, want to, like",
+ "intro": "Fjórtánda kennslustund: have to og must (þurfa að, verða að), want to (vilja) og like (líka, þykja gott).",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Texti / Lestur",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I have to study because I want to make progress.",
+       "lv": "Ég þarf að læra, því að ég vil taka framförum."
+      },
+      {
+       "id": "d.2",
+       "en": "You have to study because you want to make progress.",
+       "lv": "Þú þarft að læra, því að þú vilt taka framförum."
+      },
+      {
+       "id": "d.3",
+       "en": "He has to study because he wants to make progress.",
+       "lv": "Hann þarf að læra, því að hann vill taka framförum."
+      },
+      {
+       "id": "d.4",
+       "en": "She has to study because she wants to make progress.",
+       "lv": "Hún þarf að læra, því að hún vill taka framförum."
+      },
+      {
+       "id": "d.5",
+       "en": "The child has to study because he wants to make progress.",
+       "lv": "Barnið þarf að læra, því að það vill taka framförum."
+      },
+      {
+       "id": "d.6",
+       "en": "We have to study because we want to make progress.",
+       "lv": "Við þurfum að læra, því að við viljum taka framförum."
+      },
+      {
+       "id": "d.7",
+       "en": "You have to study because you want to make progress.",
+       "lv": "Þið þurfið að læra, því að þið viljið taka framförum."
+      },
+      {
+       "id": "d.8",
+       "en": "They have to study because they want to make progress.",
+       "lv": "Þeir þurfa að læra, því að þeir vilja taka framförum."
+      },
+      {
+       "id": "d.9",
+       "en": "I do not want to eat the soup because I do not like it.",
+       "lv": "Ég vil ekki borða súpuna, því að mér þykir hún ekki góð."
+      },
+      {
+       "id": "d.10",
+       "en": "You do not want to eat the soup because you do not like it.",
+       "lv": "Þú vilt ekki borða súpuna, því að þér þykir hún ekki góð."
+      },
+      {
+       "id": "d.11",
+       "en": "He does not want to eat the soup because he does not like it.",
+       "lv": "Hann vill ekki borða súpuna, því að honum þykir hún ekki góð."
+      },
+      {
+       "id": "d.12",
+       "en": "She does not want to eat the soup because she does not like it.",
+       "lv": "Hún vill ekki borða súpuna, því að henni þykir hún ekki góð."
+      },
+      {
+       "id": "d.13",
+       "en": "The child does not want to eat the soup because he does not like it.",
+       "lv": "Barnið vill ekki borða súpuna, því að því þykir hún ekki góð."
+      },
+      {
+       "id": "d.14",
+       "en": "We do not want to eat the soup because we do not like it.",
+       "lv": "Við viljum ekki borða súpuna, því að okkur þykir hún ekki góð."
+      },
+      {
+       "id": "d.15",
+       "en": "You do not want to eat the soup because you do not like it.",
+       "lv": "Þið viljið ekki borða súpuna, því að ykkur þykir hún ekki góð."
+      },
+      {
+       "id": "d.16",
+       "en": "They do not want to eat the soup because they do not like it.",
+       "lv": "Þeir vilja ekki borða súpuna, því að þeim þykir hún ekki góð."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Orð",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "have to",
+       "lv": "þurfa að, verða að",
+       "ipa": "häf tú"
+      },
+      {
+       "id": "v.2",
+       "en": "I have to",
+       "lv": "ég þarf að, ég verð að",
+       "ipa": "æ häf tú"
+      },
+      {
+       "id": "v.3",
+       "en": "you have to",
+       "lv": "þú þarft að, þú verður að",
+       "ipa": "jú: häf tú"
+      },
+      {
+       "id": "v.4",
+       "en": "he has to",
+       "lv": "hann þarf að, hann verður að",
+       "ipa": "hí häs tú"
+      },
+      {
+       "id": "v.5",
+       "en": "she has to",
+       "lv": "hún þarf að, hún verður að",
+       "ipa": "shí häs tú"
+      },
+      {
+       "id": "v.6",
+       "en": "we have to",
+       "lv": "við þurfum að, við verðum að",
+       "ipa": "wí häf tú"
+      },
+      {
+       "id": "v.7",
+       "en": "you have to",
+       "lv": "þið þurfið að, þið verðið að",
+       "ipa": "jú: häf tú"
+      },
+      {
+       "id": "v.8",
+       "en": "they have to",
+       "lv": "þeir þurfa að, þeir verða að",
+       "ipa": "ðei häf tú"
+      },
+      {
+       "id": "v.9",
+       "en": "study",
+       "lv": "læra",
+       "ipa": "STAdi"
+      },
+      {
+       "id": "v.10",
+       "en": "make progress",
+       "lv": "taka framförum",
+       "ipa": "meik PRÓgres"
+      },
+      {
+       "id": "v.11",
+       "en": "want to",
+       "lv": "vilja (gera eitthvað)",
+       "ipa": "wont tú"
+      },
+      {
+       "id": "v.12",
+       "en": "I want to",
+       "lv": "ég vil",
+       "ipa": "æ wont tú"
+      },
+      {
+       "id": "v.13",
+       "en": "you want to",
+       "lv": "þú vilt",
+       "ipa": "jú: wont tú"
+      },
+      {
+       "id": "v.14",
+       "en": "he wants to",
+       "lv": "hann vill",
+       "ipa": "hí wonts tú"
+      },
+      {
+       "id": "v.15",
+       "en": "she wants to",
+       "lv": "hún vill",
+       "ipa": "shí wonts tú"
+      },
+      {
+       "id": "v.16",
+       "en": "we want to",
+       "lv": "við viljum",
+       "ipa": "wí wont tú"
+      },
+      {
+       "id": "v.17",
+       "en": "you want to",
+       "lv": "þið viljið",
+       "ipa": "jú: wont tú"
+      },
+      {
+       "id": "v.18",
+       "en": "they want to",
+       "lv": "þeir / þær vilja",
+       "ipa": "ðei wont tú"
+      },
+      {
+       "id": "v.19",
+       "en": "like",
+       "lv": "líka, þykja gott",
+       "ipa": "læk"
+      },
+      {
+       "id": "v.20",
+       "en": "I like it",
+       "lv": "mér líkar það, mér þykir það gott",
+       "ipa": "æ læk it"
+      },
+      {
+       "id": "v.21",
+       "en": "I do not like it",
+       "lv": "mér líkar það ekki, mér þykir það ekki gott",
+       "ipa": "æ dú: not læk it"
+      },
+      {
+       "id": "v.22",
+       "en": "the soup",
+       "lv": "súpan",
+       "ipa": "ðe sú:p"
+      },
+      {
+       "id": "v.23",
+       "en": "eat",
+       "lv": "borða",
+       "ipa": "ít"
+      },
+      {
+       "id": "v.24",
+       "en": "me",
+       "lv": "mér, mig",
+       "ipa": "mí"
+      },
+      {
+       "id": "v.25",
+       "en": "you",
+       "lv": "þér, þig",
+       "ipa": "jú:"
+      },
+      {
+       "id": "v.26",
+       "en": "him, her",
+       "lv": "honum, hann; henni, hana",
+       "ipa": "him, hö:"
+      },
+      {
+       "id": "v.27",
+       "en": "us",
+       "lv": "okkur",
+       "ipa": "as"
+      },
+      {
+       "id": "v.28",
+       "en": "you",
+       "lv": "ykkur",
+       "ipa": "jú:"
+      },
+      {
+       "id": "v.29",
+       "en": "them",
+       "lv": "þeim; þá, þær, þau",
+       "ipa": "ðem"
+      },
+      {
+       "id": "v.30",
+       "en": "because",
+       "lv": "því að, af því að",
+       "ipa": "biKOZ"
+      },
+      {
+       "id": "v.31",
+       "en": "today",
+       "lv": "í dag",
+       "ipa": "teDEI"
+      },
+      {
+       "id": "v.32",
+       "en": "buy",
+       "lv": "kaupa",
+       "ipa": "bæ"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Málfræði",
+   "groups": [
+    {
+     "title": "*have to* — þurfa að, verða að",
+     "id": "g-haveto",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "*have to* + grunnmynd sagnar merkir „þurfa að“, „verða að“. Setningin hefst á persónunni, eins og í íslensku „ég þarf að læra“: *I have to study*. Á eftir *he* og *she* er sagt *has to*."
+      },
+      {
+       "id": "g1.1",
+       "en": "I have to study",
+       "lv": "ég þarf að læra"
+      },
+      {
+       "id": "g1.2",
+       "en": "you have to study",
+       "lv": "þú þarft að læra"
+      },
+      {
+       "id": "g1.3",
+       "en": "he / she has to study",
+       "lv": "hann / hún þarf að læra"
+      },
+      {
+       "id": "g1.4",
+       "en": "we have to study",
+       "lv": "við þurfum að læra"
+      },
+      {
+       "id": "g1.5",
+       "en": "you have to study",
+       "lv": "þið þurfið að læra"
+      },
+      {
+       "id": "g1.6",
+       "en": "they have to study",
+       "lv": "þeir / þær þurfa að læra"
+      },
+      {
+       "id": "g1.7",
+       "en": "Do you have to study?",
+       "lv": "Þarft þú að læra?"
+      }
+     ]
+    },
+    {
+     "title": "*must* — líka „verða að“",
+     "id": "g-must",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "*must* (mast) merkir næstum það sama og *have to* en hljómar strangara. Það er eins í öllum persónum og á eftir því er ekki *to*."
+      },
+      {
+       "id": "g2.2",
+       "en": "I must study.",
+       "lv": "Ég verð að læra."
+      },
+      {
+       "id": "g2.3",
+       "en": "He must study.",
+       "lv": "Hann verður að læra."
+      },
+      {
+       "id": "g2.4",
+       "lv": "Gættu að neituninni: *You do not have to come.* — Þú þarft ekki að koma. En *You must not come.* — Þú mátt ekki koma."
+      }
+     ]
+    },
+    {
+     "title": "*want to* — vilja",
+     "id": "g-want",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Ef maður vill gera eitthvað er sagt *want to* + grunnmynd. Ef maður vill fá einhvern hlut er ekkert *to*: *I want the soup.* — Ég vil súpuna."
+      },
+      {
+       "id": "g3.1",
+       "en": "I want to eat",
+       "lv": "ég vil borða"
+      },
+      {
+       "id": "g3.2",
+       "en": "you want to eat",
+       "lv": "þú vilt borða"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she wants to eat",
+       "lv": "hann / hún vill borða"
+      },
+      {
+       "id": "g3.4",
+       "en": "we want to eat",
+       "lv": "við viljum borða"
+      },
+      {
+       "id": "g3.5",
+       "en": "you want to eat",
+       "lv": "þið viljið borða"
+      },
+      {
+       "id": "g3.6",
+       "en": "they want to eat",
+       "lv": "þeir / þær vilja borða"
+      }
+     ]
+    },
+    {
+     "title": "*like* — líka, þykja gott",
+     "id": "g-like",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Í íslensku er sagt „mér þykir súpan góð“. Í ensku er sá sem líkar eitthvað frumlag: *I like the soup*, ekki *me*. Það sem honum líkar stendur á eftir *like*."
+      },
+      {
+       "id": "g4.2",
+       "en": "I like the soup.",
+       "lv": "Mér þykir súpan góð."
+      },
+      {
+       "id": "g4.3",
+       "en": "He does not like the soup.",
+       "lv": "Honum þykir súpan ekki góð."
+      },
+      {
+       "id": "g4.4",
+       "en": "We like the flowers.",
+       "lv": "Okkur líka blómin."
+      }
+     ]
+    },
+    {
+     "title": "*me*, *you*, *him* ... á eftir sögn",
+     "id": "g-me",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Á undan sögn standa *I, you, he, she, it, we, they*. Á eftir sögn standa *me, you, him, her, it, us, them*."
+      },
+      {
+       "id": "g5.2",
+       "en": "I like him. He likes me.",
+       "lv": "Mér líkar vel við hann. Honum líkar vel við mig."
+      },
+      {
+       "id": "g5.3",
+       "en": "We like her. She likes us.",
+       "lv": "Okkur líkar vel við hana. Henni líkar vel við okkur."
+      },
+      {
+       "id": "g5.4",
+       "en": "You like them. They like you.",
+       "lv": "Þér líkar vel við þá. Þeim líkar vel við þig."
+      }
+     ]
+    },
+    {
+     "title": "Mikilvægt",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Í íslensku er oft sagt „ég þarf að læra“, „þú verður að skrifa“, „hann þarf að koma“. Í ensku er *have to* eða *must* notað í slíkum setningum."
+      },
+      {
+       "id": "g6.2",
+       "en": "I have to study.",
+       "lv": "Ég verð að læra."
+      },
+      {
+       "id": "g6.3",
+       "en": "You have to write the letter.",
+       "lv": "Þú þarft að skrifa bréfið."
+      },
+      {
+       "id": "g6.4",
+       "en": "He has to come today.",
+       "lv": "Hann þarf að koma í dag."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Framburður",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Í *have to* hljómar v á undan t yfirleitt eins og f: (häf tú). Í *has to* hljómar s yfirleitt eins og s en ekki z: (häs tú)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Stafurinn u í orðunum *study* (STAdi), *us* (as) og *must* (mast) er borinn fram eins og stutt a."
+      },
+      {
+       "id": "i.3",
+       "lv": "Stafurinn a í orðinu *want* er borinn fram eins og stutt o: (wont)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Stafirnir ea í orðinu *eat* eru bornir fram eins og langt í: (ít). Stafirnir ou í orðinu *soup* eru bornir fram eins og langt ú (ú:): (sú:p)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Þýddu",
+   "intro": "Segðu á ensku. Svarið birtist síðan á spjaldinu.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Hver vill læra af kappi?",
+       "en": "Who wants to study hard?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Allir nemendurnir vilja læra af kappi.",
+       "en": "All the pupils want to study hard.",
+       "also": [
+        "All pupils want to study hard."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Hver þarf að koma í dag?",
+       "en": "Who has to come today?",
+       "also": [
+        "Who must come today?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Ég þarf að koma í dag.",
+       "en": "I have to come today.",
+       "also": [
+        "I must come today."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Þú þarft að skrifa bréfið.",
+       "en": "You have to write the letter.",
+       "also": [
+        "You have to write a letter.",
+        "You must write the letter.",
+        "You must write a letter."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Hver þarf að læra af kappi?",
+       "en": "Who has to study hard?",
+       "also": [
+        "Who must study hard?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Nemendurnir þurfa að læra af kappi.",
+       "en": "The pupils have to study hard.",
+       "also": [
+        "The pupils must study hard."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Ég vil ekki borða súpuna, því að mér þykir hún ekki góð.",
+       "en": "I do not want to eat the soup because I do not like it.",
+       "also": [
+        "I don't want to eat the soup because I don't like it."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Hver vill borða súpuna?",
+       "en": "Who wants to eat the soup?",
+       "also": [
+        "Who wants to eat soup?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ella vill borða súpuna.",
+       "en": "Ella wants to eat the soup.",
+       "also": [
+        "Ella wants to eat soup."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Hver þarf að lesa bókina?",
+       "en": "Who has to read the book?",
+       "also": [
+        "Who must read the book?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Bróðirinn þarf að lesa bókina.",
+       "en": "The brother has to read the book.",
+       "also": [
+        "The brother must read the book."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Ég vil ekki syngja.",
+       "en": "I do not want to sing.",
+       "also": [
+        "I don't want to sing."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Faðirinn þarf að kaupa borð.",
+       "en": "The father has to buy a table.",
+       "also": [
+        "The father must buy a table."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

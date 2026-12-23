@@ -1,0 +1,416 @@
+{
+ "id": "pageArticles",
+ "title": "Greinir",
+ "subtitle": "the, a, an og án greinis",
+ "intro": "Nafnorð hafa ekkert kyn í ensku og því er aðeins til einn ákveðinn greinir, *the*. Læra þarf hvenær *the* er notað, hvenær *a* eða *an* og hvenær enginn greinir er.",
+ "sections": [
+  {
+   "key": "piemeri",
+   "title": "Dæmi um greininn",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a1.1",
+       "en": "the table",
+       "lv": "borðið"
+      },
+      {
+       "id": "a1.2",
+       "en": "the door",
+       "lv": "hurðin"
+      },
+      {
+       "id": "a1.3",
+       "en": "the knife",
+       "lv": "hnífurinn"
+      },
+      {
+       "id": "a1.4",
+       "en": "the girl",
+       "lv": "stúlkan"
+      }
+     ]
+    },
+    {
+     "title": "Myndir greinisins",
+     "items": [
+      {
+       "id": "a2.0",
+       "lv": "*the* er eins með öllum nafnorðum, í eintölu og fleirtölu. *a* og *an* eru aðeins notuð í eintölu."
+      },
+      {
+       "id": "a2.1",
+       "en": "the book — the books",
+       "lv": "bókin — bækurnar"
+      },
+      {
+       "id": "a2.2",
+       "en": "the house — the houses",
+       "lv": "húsið — húsin"
+      },
+      {
+       "id": "a2.3",
+       "en": "a book — books",
+       "lv": "(einhver) bók — bækur"
+      },
+      {
+       "id": "a2.4",
+       "en": "a house — some houses",
+       "lv": "(eitthvert) hús — nokkur hús"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "a",
+   "title": "Oft A eða AN",
+   "intro": "*a* og *an* merkja „einhver, einn“. Þau eru notuð þegar hlutur eða maður er nefndur í fyrsta sinn eða þegar ekki skiptir máli hver það er nákvæmlega.",
+   "groups": [
+    {
+     "title": "Reglur",
+     "items": [
+      {
+       "id": "b1.1",
+       "en": "a book, a dog",
+       "lv": "á undan samhljóða: *a*"
+      },
+      {
+       "id": "b1.2",
+       "en": "an apple, an egg",
+       "lv": "á undan sérhljóða: *an*"
+      },
+      {
+       "id": "b1.3",
+       "en": "an hour",
+       "lv": "*an*, því að h er ekki borið fram hér"
+      },
+      {
+       "id": "b1.4",
+       "en": "a university",
+       "lv": "*a*, því að orðið hefst á hljóðinu j"
+      },
+      {
+       "id": "b1.5",
+       "en": "She is a teacher.",
+       "lv": "Hún er kennari. Á undan starfsheiti þarf *a* eða *an*."
+      },
+      {
+       "id": "b1.6",
+       "en": "twice a week",
+       "lv": "tvisvar í viku"
+      }
+     ]
+    },
+    {
+     "title": "Dæmi",
+     "items": [
+      {
+       "id": "b2.1",
+       "en": "a man",
+       "lv": "karlmaðurinn"
+      },
+      {
+       "id": "b2.2",
+       "en": "a woman",
+       "lv": "konan"
+      },
+      {
+       "id": "b2.3",
+       "en": "a child",
+       "lv": "barnið"
+      },
+      {
+       "id": "b2.4",
+       "en": "an animal",
+       "lv": "dýr"
+      },
+      {
+       "id": "b2.5",
+       "en": "an old house",
+       "lv": "gamalt hús"
+      },
+      {
+       "id": "b2.6",
+       "en": "a computer",
+       "lv": "tölva"
+      },
+      {
+       "id": "b2.7",
+       "en": "an answer",
+       "lv": "svar"
+      },
+      {
+       "id": "b2.8",
+       "en": "a journey",
+       "lv": "ferð"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "the",
+   "title": "Oft THE",
+   "intro": "*the* er notað þegar báðir viðmælendur vita um hvað er talað.",
+   "groups": [
+    {
+     "title": "Reglur",
+     "items": [
+      {
+       "id": "c1.1",
+       "en": "There is a book here. The book is thick.",
+       "lv": "Hér er bók. Bókin er þykk. Í fyrsta sinn *a*, síðan *the*."
+      },
+      {
+       "id": "c1.2",
+       "en": "Close the door!",
+       "lv": "Lokaðu hurðinni! Ljóst er um hvaða hurð er að ræða."
+      },
+      {
+       "id": "c1.3",
+       "en": "the sun, the moon",
+       "lv": "sólin, tunglið — aðeins eitt er til af hvoru"
+      },
+      {
+       "id": "c1.4",
+       "en": "the first day",
+       "lv": "fyrsti dagurinn — á undan raðtölum"
+      },
+      {
+       "id": "c1.5",
+       "en": "the oldest house",
+       "lv": "elsta húsið — á undan efsta stigi"
+      },
+      {
+       "id": "c1.6",
+       "en": "the Thames, the Alps",
+       "lv": "Thames, Alparnir — ár og fjallgarðar"
+      },
+      {
+       "id": "c1.7",
+       "en": "the piano",
+       "lv": "píanóið: *She plays the piano.* — Hún spilar á píanó."
+      },
+      {
+       "id": "c1.8",
+       "en": "the United Kingdom, the USA",
+       "lv": "Bretland (Sameinaða konungsríkið), Bandaríkin"
+      }
+     ]
+    },
+    {
+     "title": "Dæmi",
+     "items": [
+      {
+       "id": "c2.1",
+       "en": "the father",
+       "lv": "faðirinn"
+      },
+      {
+       "id": "c2.2",
+       "en": "the mother",
+       "lv": "móðirin"
+      },
+      {
+       "id": "c2.3",
+       "en": "the city",
+       "lv": "borgin"
+      },
+      {
+       "id": "c2.4",
+       "en": "the song",
+       "lv": "lagið"
+      },
+      {
+       "id": "c2.5",
+       "en": "the weather",
+       "lv": "veðrið"
+      },
+      {
+       "id": "c2.6",
+       "en": "the window",
+       "lv": "glugginn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "bez",
+   "title": "Án greinis",
+   "intro": "Stundum er enginn greinir á undan nafnorði.",
+   "groups": [
+    {
+     "title": "Reglur",
+     "items": [
+      {
+       "id": "d1.1",
+       "en": "I like books.",
+       "lv": "Mér líkar við bækur. Fleirtala, talað er um bækur almennt."
+      },
+      {
+       "id": "d1.2",
+       "en": "I like milk.",
+       "lv": "Mér þykir mjólk góð. Efni er ekki hægt að telja og því er ekki *a*."
+      },
+      {
+       "id": "d1.3",
+       "en": "Anna, London, Latvia",
+       "lv": "nöfn fólks, borga og flestra landa"
+      },
+      {
+       "id": "d1.4",
+       "en": "on Monday, in August",
+       "lv": "á mánudaginn, í ágúst"
+      },
+      {
+       "id": "d1.5",
+       "en": "at home, by bus",
+       "lv": "heima, með strætó"
+      },
+      {
+       "id": "d1.6",
+       "en": "go to school, go to bed",
+       "lv": "fara í skólann, fara að sofa"
+      },
+      {
+       "id": "d1.7",
+       "en": "my book, Anna's book",
+       "lv": "bókin mín, bók Önnu. Á eftir *my*, *your* og orði með *'s* er enginn greinir."
+      }
+     ]
+    },
+    {
+     "title": "Dæmi",
+     "items": [
+      {
+       "id": "d2.1",
+       "en": "parents",
+       "lv": "foreldrar (faðir og móðir)"
+      },
+      {
+       "id": "d2.2",
+       "en": "children",
+       "lv": "börnin"
+      },
+      {
+       "id": "d2.3",
+       "en": "water",
+       "lv": "vatnið"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Hvernig er greinirinn borinn fram?",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e1.1",
+       "en": "the book",
+       "lv": "bókin",
+       "ipa": "ðe búk"
+      },
+      {
+       "id": "e1.2",
+       "en": "the apple",
+       "lv": "eplið",
+       "ipa": "ðí äpl"
+      },
+      {
+       "id": "e1.3",
+       "lv": "Á undan sérhljóða er *the* borið fram (ðí), á undan samhljóða — (ðe). Þegar ð er borið fram er tungubroddurinn við efri framtennurnar."
+      },
+      {
+       "id": "e1.4",
+       "en": "a book",
+       "lv": "bókin",
+       "ipa": "e búk"
+      },
+      {
+       "id": "e1.5",
+       "en": "an apple",
+       "lv": "eplið",
+       "ipa": "en äpl"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "iznemumi",
+   "title": "Mikilvægar undantekningar / þarf að læra saman",
+   "intro": "Best er að læra þessi orðasambönd með greininum eða án hans.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "f1.1",
+       "en": "in the morning",
+       "lv": "á morgnana"
+      },
+      {
+       "id": "f1.2",
+       "en": "in the evening",
+       "lv": "á kvöldin"
+      },
+      {
+       "id": "f1.3",
+       "en": "at night",
+       "lv": "á nóttunni"
+      },
+      {
+       "id": "f1.4",
+       "en": "have breakfast",
+       "lv": "borða morgunmat"
+      },
+      {
+       "id": "f1.5",
+       "en": "have a cold",
+       "lv": "vera með kvef"
+      },
+      {
+       "id": "f1.6",
+       "en": "go to the cinema",
+       "lv": "fara í bíó"
+      },
+      {
+       "id": "f1.7",
+       "en": "go to work",
+       "lv": "fara í vinnuna"
+      },
+      {
+       "id": "f1.8",
+       "en": "listen to the radio",
+       "lv": "hlusta á útvarpið"
+      },
+      {
+       "id": "f1.9",
+       "en": "watch television",
+       "lv": "horfa á sjónvarpið"
+      },
+      {
+       "id": "f1.10",
+       "en": "in hospital",
+       "lv": "á sjúkrahúsi (sem sjúklingur)"
+      },
+      {
+       "id": "f1.11",
+       "en": "What a day!",
+       "lv": "Þvílíkur dagur!"
+      },
+      {
+       "id": "f1.12",
+       "lv": "Ekki þarf að læra kyn nafnorða. Um fólk er sagt *he* eða *she*, um hluti — *it*."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

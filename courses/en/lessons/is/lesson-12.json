@@ -1,0 +1,801 @@
+{
+ "id": "lesson12",
+ "title": "Kennslustund 12",
+ "subtitle": "Stigbreyting, than / as ... as, aldur, lýsingarorð og litir",
+ "intro": "Tólfta kennslustund: stigbreyting, than og as ... as, aldur, lýsingarorð og litir.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Samtöl / setningar",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "What is your name? My name is Jack Pitt.",
+       "lv": "Hvað heitir þú? Ég heiti Jack Pitt."
+      },
+      {
+       "id": "d.2",
+       "en": "How many brothers do you have, Jack? I have one brother.",
+       "lv": "Hvað átt þú marga bræður, Jack? Ég á einn bróður."
+      },
+      {
+       "id": "d.3",
+       "en": "What is his name? His name is Max.",
+       "lv": "Hvað heitir hann? Hann heitir Max."
+      },
+      {
+       "id": "d.4",
+       "en": "Is Max tall? No, he is shorter than me.",
+       "lv": "Er Max stór? Nei, hann er minni en ég."
+      },
+      {
+       "id": "d.5",
+       "en": "How old are you? I am twelve years old.",
+       "lv": "Hvað ert þú gamall? Ég er tólf ára."
+      },
+      {
+       "id": "d.6",
+       "en": "How old is Max? Max is ten years old.",
+       "lv": "Hvað er Max gamall? Max er tíu ára."
+      },
+      {
+       "id": "d.7",
+       "en": "How many sisters do you have? I have two sisters.",
+       "lv": "Hvað átt þú margar systur? Ég á tvær systur."
+      },
+      {
+       "id": "d.8",
+       "en": "What are their names? Their names are Ella and Ivy.",
+       "lv": "Hvað heita þær? Þær heita Ella og Ivy."
+      },
+      {
+       "id": "d.9",
+       "en": "Ivy is older than me; she is thirteen years old.",
+       "lv": "Ivy er eldri en ég, hún er þrettán ára."
+      },
+      {
+       "id": "d.10",
+       "en": "She is as old as my cousin.",
+       "lv": "Hún er jafngömul og frændi minn."
+      },
+      {
+       "id": "d.11",
+       "en": "Who is the oldest? The grandmother is the oldest.",
+       "lv": "Hver er elstur? Amman er elst."
+      },
+      {
+       "id": "d.12",
+       "en": "Who is older, Mrs Miller or the teacher?",
+       "lv": "Hvor er eldri, frú Miller eða kennarinn?"
+      },
+      {
+       "id": "d.13",
+       "en": "Mrs Miller is as old as the teacher.",
+       "lv": "Frú Miller er jafngömul og kennarinn."
+      },
+      {
+       "id": "d.14",
+       "en": "Who is the youngest? Ella is the youngest.",
+       "lv": "Hver er yngst? Ella er yngst."
+      },
+      {
+       "id": "d.15",
+       "en": "The brother is lazy, but the sister is hard-working.",
+       "lv": "Bróðirinn er latur en systirin er dugleg."
+      },
+      {
+       "id": "d.16",
+       "en": "The pupil is short, but the teacher is tall.",
+       "lv": "Nemandinn er lítill en kennarinn er stór."
+      },
+      {
+       "id": "d.17",
+       "en": "The pupil is young, but the teacher is old.",
+       "lv": "Skólastúlkan er ung en kennslukonan er gömul."
+      },
+      {
+       "id": "d.18",
+       "en": "The son is healthy, but the daughter is ill.",
+       "lv": "Sonurinn er heilbrigður en dóttirin er veik."
+      },
+      {
+       "id": "d.19",
+       "en": "The pen is blue; the pencil is brown.",
+       "lv": "Penninn er blár, blýanturinn er brúnn."
+      },
+      {
+       "id": "d.20",
+       "en": "The ruler is yellow; the rubber is grey.",
+       "lv": "Reglustikan er gul, strokleðrið er grátt."
+      },
+      {
+       "id": "d.21",
+       "en": "The tree is green; the flower is red.",
+       "lv": "Tréð er grænt, blómið er rautt."
+      },
+      {
+       "id": "d.22",
+       "en": "The ink is black; the chalk is white.",
+       "lv": "Blekið er svart, krítin er hvít."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Orð",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "be called",
+       "lv": "heita",
+       "ipa": "bí ko:ld"
+      },
+      {
+       "id": "v.2",
+       "en": "what is your name?",
+       "lv": "hvað heitir þú?",
+       "ipa": "wot iz jo: neim"
+      },
+      {
+       "id": "v.3",
+       "en": "my name is",
+       "lv": "ég heiti",
+       "ipa": "mæ neim iz"
+      },
+      {
+       "id": "v.4",
+       "en": "the pit",
+       "lv": "holan",
+       "ipa": "ðe pit"
+      },
+      {
+       "id": "v.5",
+       "en": "how many?",
+       "lv": "hversu margir?, hversu margar?",
+       "ipa": "há MEni"
+      },
+      {
+       "id": "v.6",
+       "en": "tall",
+       "lv": "stór, hávaxinn",
+       "ipa": "to:l"
+      },
+      {
+       "id": "v.7",
+       "en": "short",
+       "lv": "lítill, lágvaxinn",
+       "ipa": "sho:t"
+      },
+      {
+       "id": "v.8",
+       "en": "shorter than me",
+       "lv": "minni en ég",
+       "ipa": "SHO:ta ðän mí"
+      },
+      {
+       "id": "v.9",
+       "en": "older",
+       "lv": "eldri",
+       "ipa": "ÓLda"
+      },
+      {
+       "id": "v.10",
+       "en": "young",
+       "lv": "ungur",
+       "ipa": "jang"
+      },
+      {
+       "id": "v.11",
+       "en": "younger",
+       "lv": "yngri",
+       "ipa": "JANGga"
+      },
+      {
+       "id": "v.12",
+       "en": "as old as",
+       "lv": "jafngamall og",
+       "ipa": "äz óld äz"
+      },
+      {
+       "id": "v.13",
+       "en": "my",
+       "lv": "minn, mín",
+       "ipa": "mæ"
+      },
+      {
+       "id": "v.14",
+       "en": "the cousin",
+       "lv": "frændinn (líka frænkan)",
+       "ipa": "ðe KAZen"
+      },
+      {
+       "id": "v.15",
+       "en": "the oldest",
+       "lv": "elstur, elst",
+       "ipa": "ðí ÓLdist"
+      },
+      {
+       "id": "v.16",
+       "en": "the youngest",
+       "lv": "yngstur, yngst",
+       "ipa": "ðe JANGgist"
+      },
+      {
+       "id": "v.17",
+       "en": "lazy",
+       "lv": "latur",
+       "ipa": "LEIzi"
+      },
+      {
+       "id": "v.18",
+       "en": "hard-working",
+       "lv": "duglegur",
+       "ipa": "ha:d WÖ:king"
+      },
+      {
+       "id": "v.19",
+       "en": "blue",
+       "lv": "blár",
+       "ipa": "blú:"
+      },
+      {
+       "id": "v.20",
+       "en": "brown",
+       "lv": "brúnn",
+       "ipa": "brán"
+      },
+      {
+       "id": "v.21",
+       "en": "yellow",
+       "lv": "gulur",
+       "ipa": "JELó"
+      },
+      {
+       "id": "v.22",
+       "en": "the ruler",
+       "lv": "reglustikan",
+       "ipa": "ðe RÚ:la"
+      },
+      {
+       "id": "v.23",
+       "en": "grey",
+       "lv": "grár",
+       "ipa": "grei"
+      },
+      {
+       "id": "v.24",
+       "en": "the tree",
+       "lv": "tréð",
+       "ipa": "ðe trí"
+      },
+      {
+       "id": "v.25",
+       "en": "green",
+       "lv": "grænn",
+       "ipa": "grín"
+      },
+      {
+       "id": "v.26",
+       "en": "the flower",
+       "lv": "blómið",
+       "ipa": "ðe FLÁa"
+      },
+      {
+       "id": "v.27",
+       "en": "red",
+       "lv": "rauður",
+       "ipa": "red"
+      },
+      {
+       "id": "v.28",
+       "en": "the ink",
+       "lv": "blekið",
+       "ipa": "ðí ink"
+      },
+      {
+       "id": "v.29",
+       "en": "the chalk",
+       "lv": "krítin",
+       "ipa": "ðe tsho:k"
+      },
+      {
+       "id": "v.30",
+       "en": "white",
+       "lv": "hvítur",
+       "ipa": "wæt"
+      },
+      {
+       "id": "v.31",
+       "en": "black",
+       "lv": "svartur",
+       "ipa": "bläk"
+      },
+      {
+       "id": "v.32",
+       "en": "the son, the daughter",
+       "lv": "sonurinn, dóttirin",
+       "ipa": "ðe san, ðe DO:ta"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Framburður",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Stafurinn o í orðinu *old* er borinn fram eins og ó: (óld). Eins hljómar ow í lok orðsins *yellow*: (JELó)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Í orðinu *chalk* er l ekki borið fram: (tsho:k). Í orðinu *white* er h ekki borið fram: (wæt), og í orðinu *daughter* er gh ekki borið fram: (DO:ta)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Í lok orðsins *young* er aðeins eitt hljóð, ng (jang), en í orðunum *younger* og *youngest* heyrist líka g á eftir því: (JANGga), (JANGgist)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Málfræði",
+   "groups": [
+    {
+     "title": "Miðstig",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Stutt lýsingarorð fá -er. Á undan lengri orðum er sett *more* (meira). Borið er saman með *than* (en)."
+      },
+      {
+       "id": "g1.2",
+       "en": "tall — taller",
+       "lv": "stór, hávaxinn — stærri, hávaxnari"
+      },
+      {
+       "id": "g1.3",
+       "en": "short — shorter",
+       "lv": "stuttur, lágvaxinn — styttri, lágvaxnari"
+      },
+      {
+       "id": "g1.4",
+       "en": "big — bigger",
+       "lv": "stór — stærri (g tvöfaldast)"
+      },
+      {
+       "id": "g1.5",
+       "en": "lazy — lazier",
+       "lv": "latur — latari (y breytist í i)"
+      },
+      {
+       "id": "g1.6",
+       "en": "hard-working — more hard-working",
+       "lv": "duglegur — duglegri"
+      },
+      {
+       "id": "g1.7",
+       "en": "Max is shorter than me.",
+       "lv": "Max er minni en ég."
+      },
+      {
+       "id": "g1.8",
+       "lv": "Í samtali er sagt *than me*. Líka má segja *than I am* — en ég er."
+      }
+     ]
+    },
+    {
+     "title": "Jafnt: *as ... as*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Þegar tvennt er jafnt er sagt *as ... as* (eins ... og). Lýsingarorðið er áfram í frumstigi."
+      },
+      {
+       "id": "g2.2",
+       "en": "Ivy is as tall as my cousin.",
+       "lv": "Ivy er jafnstór og frændi minn."
+      },
+      {
+       "id": "g2.3",
+       "en": "Ivy is as old as my cousin.",
+       "lv": "Ivy er jafngömul og frændi minn."
+      },
+      {
+       "id": "g2.4",
+       "en": "Max is not as tall as Ralph.",
+       "lv": "Max er ekki eins stór og Ralph."
+      }
+     ]
+    },
+    {
+     "title": "Efsta stig",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Efsta stig er myndað með *the* og endingunni -est: *the tallest*. Á undan lengri orðum er sett *the most*: *the most hard-working*."
+      },
+      {
+       "id": "g3.2",
+       "en": "Ella is the youngest.",
+       "lv": "Ella er yngst."
+      },
+      {
+       "id": "g3.3",
+       "en": "The grandmother is the oldest.",
+       "lv": "Amman er elst."
+      }
+     ]
+    },
+    {
+     "title": "Aldur",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Um aldur er ekki notað *have* í ensku heldur *am*, *is* eða *are*, eins og í íslensku: ég er tíu ára."
+      },
+      {
+       "id": "g4.2",
+       "en": "I am ten years old.",
+       "lv": "Ég er tíu ára."
+      },
+      {
+       "id": "g4.3",
+       "en": "Ivy is older than me.",
+       "lv": "Ivy er eldri en ég."
+      }
+     ]
+    },
+    {
+     "title": "Óregluleg stigbreyting",
+     "id": "g-irr",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "good — better — the best",
+       "lv": "góður — betri — bestur"
+      },
+      {
+       "id": "g5.2",
+       "en": "bad — worse — the worst",
+       "lv": "slæmur — verri — verstur"
+      },
+      {
+       "id": "g5.3",
+       "en": "much / many — more — the most",
+       "lv": "mikið — meira — mest"
+      },
+      {
+       "id": "g5.4",
+       "en": "little — less — the least",
+       "lv": "lítið — minna — minnst"
+      },
+      {
+       "id": "g5.5",
+       "en": "far — further — the furthest",
+       "lv": "langt — lengra — lengst"
+      }
+     ]
+    },
+    {
+     "title": "Litir",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Litir eru lýsingarorð og í ensku breytast þeir ekki: *the red flower* — rauða blómið, *the red flowers* — rauðu blómin."
+      },
+      {
+       "id": "g6.2",
+       "en": "What colour is the flower? It is red.",
+       "lv": "Hvernig er blómið á litinn? Það er rautt."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Þýddu",
+   "intro": "Segðu á ensku. Svarið birtist síðan á spjaldinu.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Hvor er eldri, þú eða ég?",
+       "en": "Who is older, you or me?",
+       "also": [
+        "Who is older, you or I?",
+        "Who's older, you or me?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Þú ert eldri en ég.",
+       "en": "You are older than me.",
+       "also": [
+        "You're older than me.",
+        "You are older than I am."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Hver er elstur?",
+       "en": "Who is the oldest?",
+       "also": [
+        "Who's the oldest?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Paul er elstur.",
+       "en": "Paul is the oldest."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Hvað heitir þú?",
+       "en": "What is your name?",
+       "also": [
+        "What's your name?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Ég heiti Peter.",
+       "en": "My name is Peter.",
+       "also": [
+        "My name's Peter.",
+        "I am called Peter."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Hvað heitir hann?",
+       "en": "What is his name?",
+       "also": [
+        "What's his name?",
+        "What is he called?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Hann heitir John.",
+       "en": "His name is John.",
+       "also": [
+        "His name's John.",
+        "He is called John."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Hvað heitið þér?",
+       "en": "What is your name?",
+       "also": [
+        "What's your name?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Hvað eruð þér gamall?",
+       "en": "How old are you?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Ég er 20 ára gamall.",
+       "en": "I am twenty years old.",
+       "also": [
+        "I'm twenty years old.",
+        "I am twenty."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Er Max stór?",
+       "en": "Is Max tall?",
+       "also": [
+        "Is Max big?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Nei, Max er ekki stór, Ralph er stærri.",
+       "en": "No, Max is not tall; Ralph is taller.",
+       "also": [
+        "No, Max isn't tall; Ralph is taller.",
+        "No, Max is not big; Ralph is bigger."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Hver er stærstur?",
+       "en": "Who is the tallest?",
+       "also": [
+        "Who's the tallest?",
+        "Who is the biggest?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Frank er stærstur.",
+       "en": "Frank is the tallest.",
+       "also": [
+        "Frank is the biggest."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Hvað er móðirin gömul?",
+       "en": "How old is the mother?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Móðirin er jafngömul og faðirinn.",
+       "en": "The mother is as old as the father."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Hvað átt þú margar systur?",
+       "en": "How many sisters do you have?",
+       "also": [
+        "How many sisters have you got?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Ég á þrjár systur.",
+       "en": "I have three sisters.",
+       "also": [
+        "I've got three sisters."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Hvað heita þær?",
+       "en": "What are their names?",
+       "also": [
+        "What are they called?"
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Þær heita Ella, Martha og Alice.",
+       "en": "Their names are Ella, Martha and Alice.",
+       "also": [
+        "They are called Ella, Martha and Alice."
+       ]
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Hvað eigið þér marga bræður?",
+       "en": "How many brothers do you have?",
+       "also": [
+        "How many brothers have you got?"
+       ]
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Ég á einn bróður.",
+       "en": "I have one brother.",
+       "also": [
+        "I have a brother.",
+        "I've got one brother."
+       ]
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Hvernig er blekið á litinn?",
+       "en": "What colour is the ink?"
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "Það er svart.",
+       "en": "It is black.",
+       "also": [
+        "It's black."
+       ]
+      },
+      {
+       "id": "t.26",
+       "type": "translate",
+       "lv": "Hvernig er krítin á litinn?",
+       "en": "What colour is the chalk?"
+      },
+      {
+       "id": "t.27",
+       "type": "translate",
+       "lv": "Hún er hvít.",
+       "en": "It is white.",
+       "also": [
+        "It's white."
+       ]
+      },
+      {
+       "id": "t.28",
+       "type": "translate",
+       "lv": "Hvernig eru blómin á litinn?",
+       "en": "What colour are the flowers?"
+      },
+      {
+       "id": "t.29",
+       "type": "translate",
+       "lv": "Þau eru blá, rauð, gul og hvít.",
+       "en": "They are blue, red, yellow and white.",
+       "also": [
+        "They're blue, red, yellow and white."
+       ]
+      },
+      {
+       "id": "t.30",
+       "type": "translate",
+       "lv": "Er bróðirinn heilbrigður?",
+       "en": "Is the brother healthy?",
+       "also": [
+        "Is the brother well?"
+       ]
+      },
+      {
+       "id": "t.31",
+       "type": "translate",
+       "lv": "Já, bróðirinn er heilbrigður, en systirin er veik.",
+       "en": "Yes, the brother is healthy, but the sister is ill.",
+       "also": [
+        "Yes, the brother is well, but the sister is ill."
+       ]
+      },
+      {
+       "id": "t.32",
+       "type": "translate",
+       "lv": "Eruð þið hamingjusöm?",
+       "en": "Are you happy?"
+      },
+      {
+       "id": "t.33",
+       "type": "translate",
+       "lv": "Já, við erum hamingjusöm, því að við erum heilbrigð.",
+       "en": "Yes, we are happy because we are healthy.",
+       "also": [
+        "Yes, we're happy because we're healthy."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
